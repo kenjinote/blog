@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/android-os-architecture-history/index.en.md": {
+      "source": "post/android-os-architecture-history/index.md",
+      "sourceHash": "ae186b600ff53f7662f6919829f2d65521f784310a81e1cc03b63c8ef4c8bdf4",
+      "translationHash": "66419a2cf1fa1bb2564b01700a2bb61998641b229466f0bc5db81fff67db53ab",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "The English translation was checked against all sections of the Japanese source; a fragment in the conclusion was repaired.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all eleven headings and the full discussion of Android layers, Linux resource management and sandboxing, HAL, Dalvik/JIT, ART/AOT/PGO, AOSP, and the conclusion. Content and chronology are preserved."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Linux kernel, LMK, UID, Application Sandbox, HAL, API, Dalvik, DEX, JIT, ART, AOT, PGO, AOSP, Apache License and GPL terminology."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The source and translation contain no mathematical equations. Numeric/version claims (five layers, Android 2.2/4.4/5.0/7.0, .dex, and 2.0 license) were compared."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the single Mermaid architecture diagram; layer components and seven directed relationships match. No executable code."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Both internal links are present and localized to /en/: Linux kernel history and garbage collection."
+        }
+      },
+      "limitations": [
+        "AI proofreading by Codex; not human editorial review or Android engineering approval.",
+        "Technical and historical claims were compared to the Japanese source, not independently fact-checked.",
+        "Hugo production build and multilingual validation passed on 156 pages with unique reciprocal hreflang and matching sidebar URLs. No public deployment or post-publication verification has occurred; other locales and site articles remain in review."
+      ]
+    }
+  }
+}

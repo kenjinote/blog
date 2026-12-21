@@ -1,0 +1,449 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/technology-quantum-computer/index.ar.md": {
+      "source": "post/technology-quantum-computer/index.md",
+      "sourceHash": "beb3de58a83b89ad34e6ba3e56f3ab61049726f2007af90f0b74a2735860cda5",
+      "translationHash": "96d88ffdc122c66cebb27ade3843f6022def7cdf187e3572ed3d99759249f38b",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。全状態の同時読出し、光速を超える通信、最適化の即時解決という誤解を修正。Shorの適用条件と実験の比較条件を明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版で量子ビット、振幅、測定、ベル状態Φ⁺、干渉、誤り耐性、耐量子計算機暗号の対応を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "振幅の正規化、Φ⁺の確率、2³⁰⁰≈2.04×10⁹⁰を再計算。HとCNOTを基底00に作用させたベクトルをPythonで検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。MermaidのH、CNOT、Φ⁺の順序を本文と照合し、Edgeで13版の図を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "IBM教材、GoogleのNature論文、IBMの比較見積もり、NIST PQC、13版のムーアの法則記事を確認。17 URLがHTTPS HEADで200。"
+        }
+      },
+      "summary": "量子状態の読出し、もつれの相関、用途の条件を修正。2019年の実験と古典計算の見積もりを区別し、誤り耐性とPQCを補足。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を確認し、英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。公開CDNの動作、全サイトビルド、公開、公開後確認は未確認。",
+        "量子アルゴリズムの実機実行や実験結果の独立再現は未実施。"
+      ]
+    },
+    "post/technology-quantum-computer/index.de.md": {
+      "source": "post/technology-quantum-computer/index.md",
+      "sourceHash": "beb3de58a83b89ad34e6ba3e56f3ab61049726f2007af90f0b74a2735860cda5",
+      "translationHash": "480f36760e5ee0f6201b0aa4044422072d5ef97a5d619b5ef669419823df4dce",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。全状態の同時読出し、光速を超える通信、最適化の即時解決という誤解を修正。Shorの適用条件と実験の比較条件を明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版で量子ビット、振幅、測定、ベル状態Φ⁺、干渉、誤り耐性、耐量子計算機暗号の対応を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "振幅の正規化、Φ⁺の確率、2³⁰⁰≈2.04×10⁹⁰を再計算。HとCNOTを基底00に作用させたベクトルをPythonで検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。MermaidのH、CNOT、Φ⁺の順序を本文と照合し、Edgeで13版の図を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "IBM教材、GoogleのNature論文、IBMの比較見積もり、NIST PQC、13版のムーアの法則記事を確認。17 URLがHTTPS HEADで200。"
+        }
+      },
+      "summary": "量子状態の読出し、もつれの相関、用途の条件を修正。2019年の実験と古典計算の見積もりを区別し、誤り耐性とPQCを補足。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を確認し、英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。公開CDNの動作、全サイトビルド、公開、公開後確認は未確認。",
+        "量子アルゴリズムの実機実行や実験結果の独立再現は未実施。"
+      ]
+    },
+    "post/technology-quantum-computer/index.en.md": {
+      "source": "post/technology-quantum-computer/index.md",
+      "sourceHash": "beb3de58a83b89ad34e6ba3e56f3ab61049726f2007af90f0b74a2735860cda5",
+      "translationHash": "770850dc206d1b411391dbce1f85ae48fd47f3b11bf93c29533cfb4d335b745b",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。全状態の同時読出し、光速を超える通信、最適化の即時解決という誤解を修正。Shorの適用条件と実験の比較条件を明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版で量子ビット、振幅、測定、ベル状態Φ⁺、干渉、誤り耐性、耐量子計算機暗号の対応を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "振幅の正規化、Φ⁺の確率、2³⁰⁰≈2.04×10⁹⁰を再計算。HとCNOTを基底00に作用させたベクトルをPythonで検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。MermaidのH、CNOT、Φ⁺の順序を本文と照合し、Edgeで13版の図を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "IBM教材、GoogleのNature論文、IBMの比較見積もり、NIST PQC、13版のムーアの法則記事を確認。17 URLがHTTPS HEADで200。"
+        }
+      },
+      "summary": "量子状態の読出し、もつれの相関、用途の条件を修正。2019年の実験と古典計算の見積もりを区別し、誤り耐性とPQCを補足。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を確認し、英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。公開CDNの動作、全サイトビルド、公開、公開後確認は未確認。",
+        "量子アルゴリズムの実機実行や実験結果の独立再現は未実施。"
+      ]
+    },
+    "post/technology-quantum-computer/index.es.md": {
+      "source": "post/technology-quantum-computer/index.md",
+      "sourceHash": "beb3de58a83b89ad34e6ba3e56f3ab61049726f2007af90f0b74a2735860cda5",
+      "translationHash": "2508916860e4b92c9be4a400156615c51227067b8463b54940d18173c0eb24b3",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。全状態の同時読出し、光速を超える通信、最適化の即時解決という誤解を修正。Shorの適用条件と実験の比較条件を明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版で量子ビット、振幅、測定、ベル状態Φ⁺、干渉、誤り耐性、耐量子計算機暗号の対応を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "振幅の正規化、Φ⁺の確率、2³⁰⁰≈2.04×10⁹⁰を再計算。HとCNOTを基底00に作用させたベクトルをPythonで検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。MermaidのH、CNOT、Φ⁺の順序を本文と照合し、Edgeで13版の図を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "IBM教材、GoogleのNature論文、IBMの比較見積もり、NIST PQC、13版のムーアの法則記事を確認。17 URLがHTTPS HEADで200。"
+        }
+      },
+      "summary": "量子状態の読出し、もつれの相関、用途の条件を修正。2019年の実験と古典計算の見積もりを区別し、誤り耐性とPQCを補足。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を確認し、英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。公開CDNの動作、全サイトビルド、公開、公開後確認は未確認。",
+        "量子アルゴリズムの実機実行や実験結果の独立再現は未実施。"
+      ]
+    },
+    "post/technology-quantum-computer/index.fr.md": {
+      "source": "post/technology-quantum-computer/index.md",
+      "sourceHash": "beb3de58a83b89ad34e6ba3e56f3ab61049726f2007af90f0b74a2735860cda5",
+      "translationHash": "e27053d8ae834c7a65120ceff09e1dbe2db17be90101cf0452580b4e1148d147",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。全状態の同時読出し、光速を超える通信、最適化の即時解決という誤解を修正。Shorの適用条件と実験の比較条件を明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版で量子ビット、振幅、測定、ベル状態Φ⁺、干渉、誤り耐性、耐量子計算機暗号の対応を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "振幅の正規化、Φ⁺の確率、2³⁰⁰≈2.04×10⁹⁰を再計算。HとCNOTを基底00に作用させたベクトルをPythonで検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。MermaidのH、CNOT、Φ⁺の順序を本文と照合し、Edgeで13版の図を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "IBM教材、GoogleのNature論文、IBMの比較見積もり、NIST PQC、13版のムーアの法則記事を確認。17 URLがHTTPS HEADで200。"
+        }
+      },
+      "summary": "量子状態の読出し、もつれの相関、用途の条件を修正。2019年の実験と古典計算の見積もりを区別し、誤り耐性とPQCを補足。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を確認し、英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。公開CDNの動作、全サイトビルド、公開、公開後確認は未確認。",
+        "量子アルゴリズムの実機実行や実験結果の独立再現は未実施。"
+      ]
+    },
+    "post/technology-quantum-computer/index.hi.md": {
+      "source": "post/technology-quantum-computer/index.md",
+      "sourceHash": "beb3de58a83b89ad34e6ba3e56f3ab61049726f2007af90f0b74a2735860cda5",
+      "translationHash": "91bbe5e82da800fd43cb31f7c3d4f0f67c822ac9d7d8214f1f8c245e57b64157",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。全状態の同時読出し、光速を超える通信、最適化の即時解決という誤解を修正。Shorの適用条件と実験の比較条件を明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版で量子ビット、振幅、測定、ベル状態Φ⁺、干渉、誤り耐性、耐量子計算機暗号の対応を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "振幅の正規化、Φ⁺の確率、2³⁰⁰≈2.04×10⁹⁰を再計算。HとCNOTを基底00に作用させたベクトルをPythonで検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。MermaidのH、CNOT、Φ⁺の順序を本文と照合し、Edgeで13版の図を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "IBM教材、GoogleのNature論文、IBMの比較見積もり、NIST PQC、13版のムーアの法則記事を確認。17 URLがHTTPS HEADで200。"
+        }
+      },
+      "summary": "量子状態の読出し、もつれの相関、用途の条件を修正。2019年の実験と古典計算の見積もりを区別し、誤り耐性とPQCを補足。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を確認し、英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。公開CDNの動作、全サイトビルド、公開、公開後確認は未確認。",
+        "量子アルゴリズムの実機実行や実験結果の独立再現は未実施。"
+      ]
+    },
+    "post/technology-quantum-computer/index.id.md": {
+      "source": "post/technology-quantum-computer/index.md",
+      "sourceHash": "beb3de58a83b89ad34e6ba3e56f3ab61049726f2007af90f0b74a2735860cda5",
+      "translationHash": "4c71288a924e5925dacf5ede9d207ebb0b947c006929aef08d065bddd4b4195c",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。全状態の同時読出し、光速を超える通信、最適化の即時解決という誤解を修正。Shorの適用条件と実験の比較条件を明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版で量子ビット、振幅、測定、ベル状態Φ⁺、干渉、誤り耐性、耐量子計算機暗号の対応を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "振幅の正規化、Φ⁺の確率、2³⁰⁰≈2.04×10⁹⁰を再計算。HとCNOTを基底00に作用させたベクトルをPythonで検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。MermaidのH、CNOT、Φ⁺の順序を本文と照合し、Edgeで13版の図を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "IBM教材、GoogleのNature論文、IBMの比較見積もり、NIST PQC、13版のムーアの法則記事を確認。17 URLがHTTPS HEADで200。"
+        }
+      },
+      "summary": "量子状態の読出し、もつれの相関、用途の条件を修正。2019年の実験と古典計算の見積もりを区別し、誤り耐性とPQCを補足。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を確認し、英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。公開CDNの動作、全サイトビルド、公開、公開後確認は未確認。",
+        "量子アルゴリズムの実機実行や実験結果の独立再現は未実施。"
+      ]
+    },
+    "post/technology-quantum-computer/index.ko.md": {
+      "source": "post/technology-quantum-computer/index.md",
+      "sourceHash": "beb3de58a83b89ad34e6ba3e56f3ab61049726f2007af90f0b74a2735860cda5",
+      "translationHash": "44a3ea09931bd279b459388fa677dce74cb47407da4b101fa4f50a3a94a8f8f2",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。全状態の同時読出し、光速を超える通信、最適化の即時解決という誤解を修正。Shorの適用条件と実験の比較条件を明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版で量子ビット、振幅、測定、ベル状態Φ⁺、干渉、誤り耐性、耐量子計算機暗号の対応を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "振幅の正規化、Φ⁺の確率、2³⁰⁰≈2.04×10⁹⁰を再計算。HとCNOTを基底00に作用させたベクトルをPythonで検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。MermaidのH、CNOT、Φ⁺の順序を本文と照合し、Edgeで13版の図を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "IBM教材、GoogleのNature論文、IBMの比較見積もり、NIST PQC、13版のムーアの法則記事を確認。17 URLがHTTPS HEADで200。"
+        }
+      },
+      "summary": "量子状態の読出し、もつれの相関、用途の条件を修正。2019年の実験と古典計算の見積もりを区別し、誤り耐性とPQCを補足。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を確認し、英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。公開CDNの動作、全サイトビルド、公開、公開後確認は未確認。",
+        "量子アルゴリズムの実機実行や実験結果の独立再現は未実施。"
+      ]
+    },
+    "post/technology-quantum-computer/index.pt.md": {
+      "source": "post/technology-quantum-computer/index.md",
+      "sourceHash": "beb3de58a83b89ad34e6ba3e56f3ab61049726f2007af90f0b74a2735860cda5",
+      "translationHash": "244868123984d9d69ba9ee24f84f27484f800839744fbfa98b26644bb50ea80d",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。全状態の同時読出し、光速を超える通信、最適化の即時解決という誤解を修正。Shorの適用条件と実験の比較条件を明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版で量子ビット、振幅、測定、ベル状態Φ⁺、干渉、誤り耐性、耐量子計算機暗号の対応を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "振幅の正規化、Φ⁺の確率、2³⁰⁰≈2.04×10⁹⁰を再計算。HとCNOTを基底00に作用させたベクトルをPythonで検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。MermaidのH、CNOT、Φ⁺の順序を本文と照合し、Edgeで13版の図を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "IBM教材、GoogleのNature論文、IBMの比較見積もり、NIST PQC、13版のムーアの法則記事を確認。17 URLがHTTPS HEADで200。"
+        }
+      },
+      "summary": "量子状態の読出し、もつれの相関、用途の条件を修正。2019年の実験と古典計算の見積もりを区別し、誤り耐性とPQCを補足。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を確認し、英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。公開CDNの動作、全サイトビルド、公開、公開後確認は未確認。",
+        "量子アルゴリズムの実機実行や実験結果の独立再現は未実施。"
+      ]
+    },
+    "post/technology-quantum-computer/index.ru.md": {
+      "source": "post/technology-quantum-computer/index.md",
+      "sourceHash": "beb3de58a83b89ad34e6ba3e56f3ab61049726f2007af90f0b74a2735860cda5",
+      "translationHash": "c0dad70fa10a705b60af0bf203138f6d082109b27da09db581203a51ed318dc9",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。全状態の同時読出し、光速を超える通信、最適化の即時解決という誤解を修正。Shorの適用条件と実験の比較条件を明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版で量子ビット、振幅、測定、ベル状態Φ⁺、干渉、誤り耐性、耐量子計算機暗号の対応を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "振幅の正規化、Φ⁺の確率、2³⁰⁰≈2.04×10⁹⁰を再計算。HとCNOTを基底00に作用させたベクトルをPythonで検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。MermaidのH、CNOT、Φ⁺の順序を本文と照合し、Edgeで13版の図を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "IBM教材、GoogleのNature論文、IBMの比較見積もり、NIST PQC、13版のムーアの法則記事を確認。17 URLがHTTPS HEADで200。"
+        }
+      },
+      "summary": "量子状態の読出し、もつれの相関、用途の条件を修正。2019年の実験と古典計算の見積もりを区別し、誤り耐性とPQCを補足。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を確認し、英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。公開CDNの動作、全サイトビルド、公開、公開後確認は未確認。",
+        "量子アルゴリズムの実機実行や実験結果の独立再現は未実施。"
+      ]
+    },
+    "post/technology-quantum-computer/index.zh-cn.md": {
+      "source": "post/technology-quantum-computer/index.md",
+      "sourceHash": "beb3de58a83b89ad34e6ba3e56f3ab61049726f2007af90f0b74a2735860cda5",
+      "translationHash": "ea9112710211586b2119581e8dfecc548c300045474b9826a4c4deb53ecdab95",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。全状態の同時読出し、光速を超える通信、最適化の即時解決という誤解を修正。Shorの適用条件と実験の比較条件を明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版で量子ビット、振幅、測定、ベル状態Φ⁺、干渉、誤り耐性、耐量子計算機暗号の対応を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "振幅の正規化、Φ⁺の確率、2³⁰⁰≈2.04×10⁹⁰を再計算。HとCNOTを基底00に作用させたベクトルをPythonで検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。MermaidのH、CNOT、Φ⁺の順序を本文と照合し、Edgeで13版の図を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "IBM教材、GoogleのNature論文、IBMの比較見積もり、NIST PQC、13版のムーアの法則記事を確認。17 URLがHTTPS HEADで200。"
+        }
+      },
+      "summary": "量子状態の読出し、もつれの相関、用途の条件を修正。2019年の実験と古典計算の見積もりを区別し、誤り耐性とPQCを補足。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を確認し、英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。公開CDNの動作、全サイトビルド、公開、公開後確認は未確認。",
+        "量子アルゴリズムの実機実行や実験結果の独立再現は未実施。"
+      ]
+    },
+    "post/technology-quantum-computer/index.zh-tw.md": {
+      "source": "post/technology-quantum-computer/index.md",
+      "sourceHash": "beb3de58a83b89ad34e6ba3e56f3ab61049726f2007af90f0b74a2735860cda5",
+      "translationHash": "0f24edaf453ae5ffed6382f75d2851bad8487ba7d963f333c354adfb59b6619c",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。全状態の同時読出し、光速を超える通信、最適化の即時解決という誤解を修正。Shorの適用条件と実験の比較条件を明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版で量子ビット、振幅、測定、ベル状態Φ⁺、干渉、誤り耐性、耐量子計算機暗号の対応を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "振幅の正規化、Φ⁺の確率、2³⁰⁰≈2.04×10⁹⁰を再計算。HとCNOTを基底00に作用させたベクトルをPythonで検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。MermaidのH、CNOT、Φ⁺の順序を本文と照合し、Edgeで13版の図を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "IBM教材、GoogleのNature論文、IBMの比較見積もり、NIST PQC、13版のムーアの法則記事を確認。17 URLがHTTPS HEADで200。"
+        }
+      },
+      "summary": "量子状態の読出し、もつれの相関、用途の条件を修正。2019年の実験と古典計算の見積もりを区別し、誤り耐性とPQCを補足。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を確認し、英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。公開CDNの動作、全サイトビルド、公開、公開後確認は未確認。",
+        "量子アルゴリズムの実機実行や実験結果の独立再現は未実施。"
+      ]
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-laozi/index.ar.md": {
+      "source": "post/biography-laozi/index.md",
+      "sourceHash": "d21b6dc5ff2b9730d7c9aff8071a0fbc7c2ef76a0ee167db16193d797ec34528",
+      "translationHash": "1c2bedff7f96dc545cedfec1fe92a1efe93aafa157b16c57a00331370b6778a7",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the entire Arabic translation and its Mermaid diagram against Japanese; removed an unsupported ox-riding detail and clarified “approximately five thousand Chinese characters.”"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Laozi/Daodejing, Dao, wu wei, ziran, Confucian and Daoist terms, and the historical descriptions against the Japanese wording; retained the article’s explicit uncertainty about Laozi’s historicity."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations or mathematical derivations appear."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The Mermaid diagram is conceptual; no executable code appears."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Removed a malformed, unrelated Markdown link embedded in an Arabic sentence; the source has no corresponding link and no inline links remain."
+        }
+      },
+      "summary": "Reviewed the full Arabic edition against Japanese; removed an unrelated malformed link and an ungrounded detail, corrected a character-count term, and removed a duplicate date field from the source and all language editions.",
+      "limitations": [
+        "AI-only review; no independent Arabic native-speaker or Daoist-studies specialist review.",
+        "Public rendering and external verification remain pending."
+      ]
+    }
+  }
+}

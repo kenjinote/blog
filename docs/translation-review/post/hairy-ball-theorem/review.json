@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/hairy-ball-theorem/index.ar.md": {
+      "source": "post/hairy-ball-theorem/index.md",
+      "sourceHash": "679ceb554094d72a26eedb7f30e94306f86fe7e2be43f8b9b251482e23d53f40",
+      "translationHash": "10183a50dda478d472e8b79b46a885130aee92a2a3bcaed4dbf97dc67da0c3e2",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の定理、球面とトーラス、風とCGの例、磁場との関係を照合。数学的仮定と現実のモデルを区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "接ベクトル場、孤立零点、指数、オイラー標数の用語を確認。ポアンカレの2次元の場合とブラウワーの一般化を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "ポアンカレ・ホップの定理にコンパクト・境界なし・孤立零点の条件を追加。球面の標数2とトーラスの標数0、トーラス上の非零場の存在を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版のMermaid 2図と数式をEdgeで描画確認。核融合容器の形を定理だけで決められるという説明を修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Stanfordの定理資料とPoincaré・Brouwerの歴史資料を参照。33件のサイト内パスが既存全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "毛玉の定理とポアンカレ・ホップの条件を明記。風の理想化、トーラス上の場、核融合装置への適用範囲を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    },
+    "post/hairy-ball-theorem/index.de.md": {
+      "source": "post/hairy-ball-theorem/index.md",
+      "sourceHash": "679ceb554094d72a26eedb7f30e94306f86fe7e2be43f8b9b251482e23d53f40",
+      "translationHash": "52b09f630acbd25444131225fa8ad35dbecac8d370ef1b892ea197496dad5bf3",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の定理、球面とトーラス、風とCGの例、磁場との関係を照合。数学的仮定と現実のモデルを区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "接ベクトル場、孤立零点、指数、オイラー標数の用語を確認。ポアンカレの2次元の場合とブラウワーの一般化を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "ポアンカレ・ホップの定理にコンパクト・境界なし・孤立零点の条件を追加。球面の標数2とトーラスの標数0、トーラス上の非零場の存在を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版のMermaid 2図と数式をEdgeで描画確認。核融合容器の形を定理だけで決められるという説明を修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Stanfordの定理資料とPoincaré・Brouwerの歴史資料を参照。33件のサイト内パスが既存全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "毛玉の定理とポアンカレ・ホップの条件を明記。風の理想化、トーラス上の場、核融合装置への適用範囲を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    },
+    "post/hairy-ball-theorem/index.en.md": {
+      "source": "post/hairy-ball-theorem/index.md",
+      "sourceHash": "679ceb554094d72a26eedb7f30e94306f86fe7e2be43f8b9b251482e23d53f40",
+      "translationHash": "dcc7cdca9e1a0dcc81553647e13a820f464b8be96a59092cf052523ca76cbd3f",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の定理、球面とトーラス、風とCGの例、磁場との関係を照合。数学的仮定と現実のモデルを区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "接ベクトル場、孤立零点、指数、オイラー標数の用語を確認。ポアンカレの2次元の場合とブラウワーの一般化を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "ポアンカレ・ホップの定理にコンパクト・境界なし・孤立零点の条件を追加。球面の標数2とトーラスの標数0、トーラス上の非零場の存在を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版のMermaid 2図と数式をEdgeで描画確認。核融合容器の形を定理だけで決められるという説明を修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Stanfordの定理資料とPoincaré・Brouwerの歴史資料を参照。33件のサイト内パスが既存全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "毛玉の定理とポアンカレ・ホップの条件を明記。風の理想化、トーラス上の場、核融合装置への適用範囲を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    },
+    "post/hairy-ball-theorem/index.es.md": {
+      "source": "post/hairy-ball-theorem/index.md",
+      "sourceHash": "679ceb554094d72a26eedb7f30e94306f86fe7e2be43f8b9b251482e23d53f40",
+      "translationHash": "460a5b9d797e20a07362368f6e28506f31cce9f18e3c0f3d2005a3a18126929c",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の定理、球面とトーラス、風とCGの例、磁場との関係を照合。数学的仮定と現実のモデルを区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "接ベクトル場、孤立零点、指数、オイラー標数の用語を確認。ポアンカレの2次元の場合とブラウワーの一般化を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "ポアンカレ・ホップの定理にコンパクト・境界なし・孤立零点の条件を追加。球面の標数2とトーラスの標数0、トーラス上の非零場の存在を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版のMermaid 2図と数式をEdgeで描画確認。核融合容器の形を定理だけで決められるという説明を修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Stanfordの定理資料とPoincaré・Brouwerの歴史資料を参照。33件のサイト内パスが既存全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "毛玉の定理とポアンカレ・ホップの条件を明記。風の理想化、トーラス上の場、核融合装置への適用範囲を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    },
+    "post/hairy-ball-theorem/index.fr.md": {
+      "source": "post/hairy-ball-theorem/index.md",
+      "sourceHash": "679ceb554094d72a26eedb7f30e94306f86fe7e2be43f8b9b251482e23d53f40",
+      "translationHash": "55f9ea0a79f2ecd71d3ff5fbf5ac4c67a3286649fddb2cc4fb3825420c2d2254",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の定理、球面とトーラス、風とCGの例、磁場との関係を照合。数学的仮定と現実のモデルを区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "接ベクトル場、孤立零点、指数、オイラー標数の用語を確認。ポアンカレの2次元の場合とブラウワーの一般化を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "ポアンカレ・ホップの定理にコンパクト・境界なし・孤立零点の条件を追加。球面の標数2とトーラスの標数0、トーラス上の非零場の存在を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版のMermaid 2図と数式をEdgeで描画確認。核融合容器の形を定理だけで決められるという説明を修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Stanfordの定理資料とPoincaré・Brouwerの歴史資料を参照。33件のサイト内パスが既存全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "毛玉の定理とポアンカレ・ホップの条件を明記。風の理想化、トーラス上の場、核融合装置への適用範囲を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    },
+    "post/hairy-ball-theorem/index.hi.md": {
+      "source": "post/hairy-ball-theorem/index.md",
+      "sourceHash": "679ceb554094d72a26eedb7f30e94306f86fe7e2be43f8b9b251482e23d53f40",
+      "translationHash": "5591ebb765cce2ae585cb4bce10fd8eb6202534931d91fa9cd6e4efe20659556",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の定理、球面とトーラス、風とCGの例、磁場との関係を照合。数学的仮定と現実のモデルを区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "接ベクトル場、孤立零点、指数、オイラー標数の用語を確認。ポアンカレの2次元の場合とブラウワーの一般化を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "ポアンカレ・ホップの定理にコンパクト・境界なし・孤立零点の条件を追加。球面の標数2とトーラスの標数0、トーラス上の非零場の存在を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版のMermaid 2図と数式をEdgeで描画確認。核融合容器の形を定理だけで決められるという説明を修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Stanfordの定理資料とPoincaré・Brouwerの歴史資料を参照。33件のサイト内パスが既存全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "毛玉の定理とポアンカレ・ホップの条件を明記。風の理想化、トーラス上の場、核融合装置への適用範囲を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    },
+    "post/hairy-ball-theorem/index.id.md": {
+      "source": "post/hairy-ball-theorem/index.md",
+      "sourceHash": "679ceb554094d72a26eedb7f30e94306f86fe7e2be43f8b9b251482e23d53f40",
+      "translationHash": "e04e315c4e6aa57659a20bad19215df32cae4a8e46a2e1a420a9d94a17ac1a1d",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の定理、球面とトーラス、風とCGの例、磁場との関係を照合。数学的仮定と現実のモデルを区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "接ベクトル場、孤立零点、指数、オイラー標数の用語を確認。ポアンカレの2次元の場合とブラウワーの一般化を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "ポアンカレ・ホップの定理にコンパクト・境界なし・孤立零点の条件を追加。球面の標数2とトーラスの標数0、トーラス上の非零場の存在を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版のMermaid 2図と数式をEdgeで描画確認。核融合容器の形を定理だけで決められるという説明を修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Stanfordの定理資料とPoincaré・Brouwerの歴史資料を参照。33件のサイト内パスが既存全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "毛玉の定理とポアンカレ・ホップの条件を明記。風の理想化、トーラス上の場、核融合装置への適用範囲を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    },
+    "post/hairy-ball-theorem/index.ko.md": {
+      "source": "post/hairy-ball-theorem/index.md",
+      "sourceHash": "679ceb554094d72a26eedb7f30e94306f86fe7e2be43f8b9b251482e23d53f40",
+      "translationHash": "30dc7ad11062807b3fe12e4647bf18954ac2703c5d05067ee537a84d563846d0",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の定理、球面とトーラス、風とCGの例、磁場との関係を照合。数学的仮定と現実のモデルを区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "接ベクトル場、孤立零点、指数、オイラー標数の用語を確認。ポアンカレの2次元の場合とブラウワーの一般化を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "ポアンカレ・ホップの定理にコンパクト・境界なし・孤立零点の条件を追加。球面の標数2とトーラスの標数0、トーラス上の非零場の存在を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版のMermaid 2図と数式をEdgeで描画確認。核融合容器の形を定理だけで決められるという説明を修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Stanfordの定理資料とPoincaré・Brouwerの歴史資料を参照。33件のサイト内パスが既存全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "毛玉の定理とポアンカレ・ホップの条件を明記。風の理想化、トーラス上の場、核融合装置への適用範囲を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    },
+    "post/hairy-ball-theorem/index.pt.md": {
+      "source": "post/hairy-ball-theorem/index.md",
+      "sourceHash": "679ceb554094d72a26eedb7f30e94306f86fe7e2be43f8b9b251482e23d53f40",
+      "translationHash": "8793328c38f7b4a69d1b123337f0fffe5192eeb425aa2ad0c271c221deafec34",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の定理、球面とトーラス、風とCGの例、磁場との関係を照合。数学的仮定と現実のモデルを区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "接ベクトル場、孤立零点、指数、オイラー標数の用語を確認。ポアンカレの2次元の場合とブラウワーの一般化を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "ポアンカレ・ホップの定理にコンパクト・境界なし・孤立零点の条件を追加。球面の標数2とトーラスの標数0、トーラス上の非零場の存在を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版のMermaid 2図と数式をEdgeで描画確認。核融合容器の形を定理だけで決められるという説明を修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Stanfordの定理資料とPoincaré・Brouwerの歴史資料を参照。33件のサイト内パスが既存全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "毛玉の定理とポアンカレ・ホップの条件を明記。風の理想化、トーラス上の場、核融合装置への適用範囲を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    },
+    "post/hairy-ball-theorem/index.ru.md": {
+      "source": "post/hairy-ball-theorem/index.md",
+      "sourceHash": "679ceb554094d72a26eedb7f30e94306f86fe7e2be43f8b9b251482e23d53f40",
+      "translationHash": "4bacac282a9b1aa399534b7377a91ca0bbe0510370bbbb18f5ed66ca7b818d3e",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の定理、球面とトーラス、風とCGの例、磁場との関係を照合。数学的仮定と現実のモデルを区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "接ベクトル場、孤立零点、指数、オイラー標数の用語を確認。ポアンカレの2次元の場合とブラウワーの一般化を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "ポアンカレ・ホップの定理にコンパクト・境界なし・孤立零点の条件を追加。球面の標数2とトーラスの標数0、トーラス上の非零場の存在を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版のMermaid 2図と数式をEdgeで描画確認。核融合容器の形を定理だけで決められるという説明を修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Stanfordの定理資料とPoincaré・Brouwerの歴史資料を参照。33件のサイト内パスが既存全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "毛玉の定理とポアンカレ・ホップの条件を明記。風の理想化、トーラス上の場、核融合装置への適用範囲を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    },
+    "post/hairy-ball-theorem/index.zh-cn.md": {
+      "source": "post/hairy-ball-theorem/index.md",
+      "sourceHash": "679ceb554094d72a26eedb7f30e94306f86fe7e2be43f8b9b251482e23d53f40",
+      "translationHash": "5b8f9ac0d44be81ed92f02d5f658f6e58a0743f957455be910c9b92d1546e4eb",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の定理、球面とトーラス、風とCGの例、磁場との関係を照合。数学的仮定と現実のモデルを区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "接ベクトル場、孤立零点、指数、オイラー標数の用語を確認。ポアンカレの2次元の場合とブラウワーの一般化を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "ポアンカレ・ホップの定理にコンパクト・境界なし・孤立零点の条件を追加。球面の標数2とトーラスの標数0、トーラス上の非零場の存在を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版のMermaid 2図と数式をEdgeで描画確認。核融合容器の形を定理だけで決められるという説明を修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Stanfordの定理資料とPoincaré・Brouwerの歴史資料を参照。33件のサイト内パスが既存全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "毛玉の定理とポアンカレ・ホップの条件を明記。風の理想化、トーラス上の場、核融合装置への適用範囲を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    },
+    "post/hairy-ball-theorem/index.zh-tw.md": {
+      "source": "post/hairy-ball-theorem/index.md",
+      "sourceHash": "679ceb554094d72a26eedb7f30e94306f86fe7e2be43f8b9b251482e23d53f40",
+      "translationHash": "3db539e23ea1cc32716e202c7b0f196495ebb356ca19969e219bb7f7c681b119",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の定理、球面とトーラス、風とCGの例、磁場との関係を照合。数学的仮定と現実のモデルを区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "接ベクトル場、孤立零点、指数、オイラー標数の用語を確認。ポアンカレの2次元の場合とブラウワーの一般化を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "ポアンカレ・ホップの定理にコンパクト・境界なし・孤立零点の条件を追加。球面の標数2とトーラスの標数0、トーラス上の非零場の存在を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版のMermaid 2図と数式をEdgeで描画確認。核融合容器の形を定理だけで決められるという説明を修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Stanfordの定理資料とPoincaré・Brouwerの歴史資料を参照。33件のサイト内パスが既存全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "毛玉の定理とポアンカレ・ホップの条件を明記。風の理想化、トーラス上の場、核融合装置への適用範囲を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/auction-theory-game-theory-vickrey-mechanism-design-guide/index.hi.md": {
+      "source": "post/auction-theory-game-theory-vickrey-mechanism-design-guide/index.ja.md",
+      "sourceHash": "f787af42e90bc8a8fdc3028e6be33ca87bdedb6bfae0cc5e5733b42a07581d87",
+      "translationHash": "47b3d0d6c73293d3c945e3bebfc7c7a5bd82b155cd85bfeb0a996eeffc6cb38a",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared and revised the complete Hindi article against the Japanese source. Restored all seven main sections, 17 subsections, seven sub-subsections, and nine Mermaid diagrams. Reviewed auction-format distinctions, truth-telling incentives, VCG allocation and pivot payment, revenue-equivalence assumptions, the first-price equilibrium derivation, the winner's-curse conditioning, SMRA, and GSP/header-bidding terminology. Corrected an overstatement that the highest signal must always exceed the true common value, and added government and AEA citations for the New Zealand examples.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full seven-section source outline and restored omitted strategic equivalence, private/common-value structures, VCG, equilibrium derivation, New Zealand case, header bidding, and conclusion. Rephrased the winner's-curse statement to describe a selection effect rather than a guaranteed outcome."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Hindi usage and English technical labels for English/Dutch and first-/second-price formats, weakly dominant strategy, bid shading, VCG/Clarke pivot, revenue equivalence, winner's curse, SMRA, GSP, and header bidding. Native Hindi editorial review is still advisable."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the Vickrey payoff and deviation cases, VCG allocation/payment/utility, revenue-equivalence assumptions, uniform-value first-price expected utility and equilibrium derivation, conditional common-value reasoning, and GSP slot-price equation. The Hindi version has 15 display-math blocks against 24 in the source because some intermediate source expressions are explained in prose rather than replicated one-for-one."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all nine Mermaid diagrams for the timeline, four formats, Vickrey incentives, VCG, revenue equivalence, winner's curse, SMRA, GSP, and header bidding. No executable code appears in the article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The Japanese source has no body links. Added and opened two supporting references for the New Zealand spectrum auction: the New Zealand Radio Spectrum Management report and John McMillan's American Economic Association article."
+        }
+      },
+      "limitations": [
+        "AI review by Codex, not human proofreading; a native Hindi editor should review style and specialist terminology.",
+        "The New Zealand examples were checked against the cited government report and AEA article. Other historical and empirical claims were not independently fact-checked.",
+        "This is locale 8 of 12 for the article; Arabic, German, French, and Indonesian remain unreviewed. Publication verification is pending; no deployment was performed."
+      ]
+    }
+  }
+}

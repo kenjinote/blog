@@ -1,0 +1,449 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/belousov-zhabotinsky-reaction-chemical-oscillations-dissipative-structures-nonequilibrium/index.en.md": {
+      "source": "post/belousov-zhabotinsky-reaction-chemical-oscillations-dissipative-structures-nonequilibrium/index.ja.md",
+      "sourceHash": "423724fc4f3150c3e24c062d9d475d3d207b4d240cee0d4127fbc19e28e0bb34",
+      "translationHash": "6928350b968b5ec197394dee12df8b2706380de25338c38c203d05ce93181e44",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete seven-section translation with the Japanese source across meaning, terminology, equations, diagrams/code, and links. Applied the documented translation corrections. This is an AI review, not human proofreading.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read and compared all seven complete sections with the Japanese source, including discovery/history, thermodynamics scope, reagents and oxidation states, FKN mechanism, Oregonator assumptions/stability, reaction-diffusion waves, biological analogies, gels, chemical computing, and the conclusion. Corrections and section-level evidence are recorded in the article progress file."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale terminology for reaction species, catalyst/oxidation states, kinetic processes, local stability, waves/spirals, Turing patterns, fibrillation analogies, and gel swelling/shrinking; corrected identified errors as documented in the progress file."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the translated reaction equations and Oregonator/rate/stability/wave formulas against the source and cited formulations; confirmed required math delimiters and that equation labels and parameter qualifications were retained."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams and translated labels/relationships with the source concepts. No executable code blocks are present; Mermaid diagrams were included in this check."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared subsection citation URL sets across all 13 locales and reviewed the article reference set; the 25 distinct source URLs were checked for reachability in prior work recorded in the progress file."
+        }
+      },
+      "limitations": [
+        "AI review by Codex; no human or native-speaker proofreading is recorded.",
+        "Claims were checked against the Japanese source and the primary references noted in the progress record; this is not an independent exhaustive scientific peer review.",
+        "Production-template HTML was generated for all 13 locales and the English page was visually checked locally for KaTeX and Mermaid rendering. Other locales were statically inspected in rendered output; browser-side visual inspection was not performed for every locale.",
+        "The current public deployment was not verified after these local changes. Live verification remains pending deployment and authorization."
+      ]
+    },
+    "post/belousov-zhabotinsky-reaction-chemical-oscillations-dissipative-structures-nonequilibrium/index.ar.md": {
+      "source": "post/belousov-zhabotinsky-reaction-chemical-oscillations-dissipative-structures-nonequilibrium/index.ja.md",
+      "sourceHash": "423724fc4f3150c3e24c062d9d475d3d207b4d240cee0d4127fbc19e28e0bb34",
+      "translationHash": "3a650f2ee7101969cc1b8467b90941fbbfd6b43f58ed9cf180737c0bbee51b54",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete seven-section translation with the Japanese source across meaning, terminology, equations, diagrams/code, and links. Applied the documented translation corrections. This is an AI review, not human proofreading.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read and compared all seven complete sections with the Japanese source, including discovery/history, thermodynamics scope, reagents and oxidation states, FKN mechanism, Oregonator assumptions/stability, reaction-diffusion waves, biological analogies, gels, chemical computing, and the conclusion. Corrections and section-level evidence are recorded in the article progress file."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale terminology for reaction species, catalyst/oxidation states, kinetic processes, local stability, waves/spirals, Turing patterns, fibrillation analogies, and gel swelling/shrinking; corrected identified errors as documented in the progress file."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the translated reaction equations and Oregonator/rate/stability/wave formulas against the source and cited formulations; confirmed required math delimiters and that equation labels and parameter qualifications were retained."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams and translated labels/relationships with the source concepts. No executable code blocks are present; Mermaid diagrams were included in this check."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared subsection citation URL sets across all 13 locales and reviewed the article reference set; the 25 distinct source URLs were checked for reachability in prior work recorded in the progress file."
+        }
+      },
+      "limitations": [
+        "AI review by Codex; no human or native-speaker proofreading is recorded.",
+        "Claims were checked against the Japanese source and the primary references noted in the progress record; this is not an independent exhaustive scientific peer review.",
+        "Production-template HTML was generated for all 13 locales and the English page was visually checked locally for KaTeX and Mermaid rendering. Other locales were statically inspected in rendered output; browser-side visual inspection was not performed for every locale.",
+        "The current public deployment was not verified after these local changes. Live verification remains pending deployment and authorization."
+      ]
+    },
+    "post/belousov-zhabotinsky-reaction-chemical-oscillations-dissipative-structures-nonequilibrium/index.de.md": {
+      "source": "post/belousov-zhabotinsky-reaction-chemical-oscillations-dissipative-structures-nonequilibrium/index.ja.md",
+      "sourceHash": "423724fc4f3150c3e24c062d9d475d3d207b4d240cee0d4127fbc19e28e0bb34",
+      "translationHash": "ce2e460145c37ef72774d5b6124d2dea9ea7b0a6d9c59588018f399410107456",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete seven-section translation with the Japanese source across meaning, terminology, equations, diagrams/code, and links. Applied the documented translation corrections. This is an AI review, not human proofreading.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read and compared all seven complete sections with the Japanese source, including discovery/history, thermodynamics scope, reagents and oxidation states, FKN mechanism, Oregonator assumptions/stability, reaction-diffusion waves, biological analogies, gels, chemical computing, and the conclusion. Corrections and section-level evidence are recorded in the article progress file."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale terminology for reaction species, catalyst/oxidation states, kinetic processes, local stability, waves/spirals, Turing patterns, fibrillation analogies, and gel swelling/shrinking; corrected identified errors as documented in the progress file."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the translated reaction equations and Oregonator/rate/stability/wave formulas against the source and cited formulations; confirmed required math delimiters and that equation labels and parameter qualifications were retained."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams and translated labels/relationships with the source concepts. No executable code blocks are present; Mermaid diagrams were included in this check."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared subsection citation URL sets across all 13 locales and reviewed the article reference set; the 25 distinct source URLs were checked for reachability in prior work recorded in the progress file."
+        }
+      },
+      "limitations": [
+        "AI review by Codex; no human or native-speaker proofreading is recorded.",
+        "Claims were checked against the Japanese source and the primary references noted in the progress record; this is not an independent exhaustive scientific peer review.",
+        "Production-template HTML was generated for all 13 locales and the English page was visually checked locally for KaTeX and Mermaid rendering. Other locales were statically inspected in rendered output; browser-side visual inspection was not performed for every locale.",
+        "The current public deployment was not verified after these local changes. Live verification remains pending deployment and authorization."
+      ]
+    },
+    "post/belousov-zhabotinsky-reaction-chemical-oscillations-dissipative-structures-nonequilibrium/index.es.md": {
+      "source": "post/belousov-zhabotinsky-reaction-chemical-oscillations-dissipative-structures-nonequilibrium/index.ja.md",
+      "sourceHash": "423724fc4f3150c3e24c062d9d475d3d207b4d240cee0d4127fbc19e28e0bb34",
+      "translationHash": "d07cbd0d60ee2def0e2840a70fe74ca1ba8bbf4b3176fab9740ca9f3dc7cfd7b",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete seven-section translation with the Japanese source across meaning, terminology, equations, diagrams/code, and links. Applied the documented translation corrections. This is an AI review, not human proofreading.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read and compared all seven complete sections with the Japanese source, including discovery/history, thermodynamics scope, reagents and oxidation states, FKN mechanism, Oregonator assumptions/stability, reaction-diffusion waves, biological analogies, gels, chemical computing, and the conclusion. Corrections and section-level evidence are recorded in the article progress file."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale terminology for reaction species, catalyst/oxidation states, kinetic processes, local stability, waves/spirals, Turing patterns, fibrillation analogies, and gel swelling/shrinking; corrected identified errors as documented in the progress file."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the translated reaction equations and Oregonator/rate/stability/wave formulas against the source and cited formulations; confirmed required math delimiters and that equation labels and parameter qualifications were retained."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams and translated labels/relationships with the source concepts. No executable code blocks are present; Mermaid diagrams were included in this check."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared subsection citation URL sets across all 13 locales and reviewed the article reference set; the 25 distinct source URLs were checked for reachability in prior work recorded in the progress file."
+        }
+      },
+      "limitations": [
+        "AI review by Codex; no human or native-speaker proofreading is recorded.",
+        "Claims were checked against the Japanese source and the primary references noted in the progress record; this is not an independent exhaustive scientific peer review.",
+        "Production-template HTML was generated for all 13 locales and the English page was visually checked locally for KaTeX and Mermaid rendering. Other locales were statically inspected in rendered output; browser-side visual inspection was not performed for every locale.",
+        "The current public deployment was not verified after these local changes. Live verification remains pending deployment and authorization."
+      ]
+    },
+    "post/belousov-zhabotinsky-reaction-chemical-oscillations-dissipative-structures-nonequilibrium/index.fr.md": {
+      "source": "post/belousov-zhabotinsky-reaction-chemical-oscillations-dissipative-structures-nonequilibrium/index.ja.md",
+      "sourceHash": "423724fc4f3150c3e24c062d9d475d3d207b4d240cee0d4127fbc19e28e0bb34",
+      "translationHash": "c3cb16ace6f5dbc1e613d5b7de99c32b280e9b1920b847587bec17a73344ec6f",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete seven-section translation with the Japanese source across meaning, terminology, equations, diagrams/code, and links. Applied the documented translation corrections. This is an AI review, not human proofreading.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read and compared all seven complete sections with the Japanese source, including discovery/history, thermodynamics scope, reagents and oxidation states, FKN mechanism, Oregonator assumptions/stability, reaction-diffusion waves, biological analogies, gels, chemical computing, and the conclusion. Corrections and section-level evidence are recorded in the article progress file."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale terminology for reaction species, catalyst/oxidation states, kinetic processes, local stability, waves/spirals, Turing patterns, fibrillation analogies, and gel swelling/shrinking; corrected identified errors as documented in the progress file."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the translated reaction equations and Oregonator/rate/stability/wave formulas against the source and cited formulations; confirmed required math delimiters and that equation labels and parameter qualifications were retained."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams and translated labels/relationships with the source concepts. No executable code blocks are present; Mermaid diagrams were included in this check."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared subsection citation URL sets across all 13 locales and reviewed the article reference set; the 25 distinct source URLs were checked for reachability in prior work recorded in the progress file."
+        }
+      },
+      "limitations": [
+        "AI review by Codex; no human or native-speaker proofreading is recorded.",
+        "Claims were checked against the Japanese source and the primary references noted in the progress record; this is not an independent exhaustive scientific peer review.",
+        "Production-template HTML was generated for all 13 locales and the English page was visually checked locally for KaTeX and Mermaid rendering. Other locales were statically inspected in rendered output; browser-side visual inspection was not performed for every locale.",
+        "The current public deployment was not verified after these local changes. Live verification remains pending deployment and authorization."
+      ]
+    },
+    "post/belousov-zhabotinsky-reaction-chemical-oscillations-dissipative-structures-nonequilibrium/index.hi.md": {
+      "source": "post/belousov-zhabotinsky-reaction-chemical-oscillations-dissipative-structures-nonequilibrium/index.ja.md",
+      "sourceHash": "423724fc4f3150c3e24c062d9d475d3d207b4d240cee0d4127fbc19e28e0bb34",
+      "translationHash": "47b63e531dd0efc42b5c89e29218ca6191030c4fa3b73fe3a109091a628d891d",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete seven-section translation with the Japanese source across meaning, terminology, equations, diagrams/code, and links. Applied the documented translation corrections. This is an AI review, not human proofreading.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read and compared all seven complete sections with the Japanese source, including discovery/history, thermodynamics scope, reagents and oxidation states, FKN mechanism, Oregonator assumptions/stability, reaction-diffusion waves, biological analogies, gels, chemical computing, and the conclusion. Corrections and section-level evidence are recorded in the article progress file."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale terminology for reaction species, catalyst/oxidation states, kinetic processes, local stability, waves/spirals, Turing patterns, fibrillation analogies, and gel swelling/shrinking; corrected identified errors as documented in the progress file."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the translated reaction equations and Oregonator/rate/stability/wave formulas against the source and cited formulations; confirmed required math delimiters and that equation labels and parameter qualifications were retained."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams and translated labels/relationships with the source concepts. No executable code blocks are present; Mermaid diagrams were included in this check."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared subsection citation URL sets across all 13 locales and reviewed the article reference set; the 25 distinct source URLs were checked for reachability in prior work recorded in the progress file."
+        }
+      },
+      "limitations": [
+        "AI review by Codex; no human or native-speaker proofreading is recorded.",
+        "Claims were checked against the Japanese source and the primary references noted in the progress record; this is not an independent exhaustive scientific peer review.",
+        "Production-template HTML was generated for all 13 locales and the English page was visually checked locally for KaTeX and Mermaid rendering. Other locales were statically inspected in rendered output; browser-side visual inspection was not performed for every locale.",
+        "The current public deployment was not verified after these local changes. Live verification remains pending deployment and authorization."
+      ]
+    },
+    "post/belousov-zhabotinsky-reaction-chemical-oscillations-dissipative-structures-nonequilibrium/index.id.md": {
+      "source": "post/belousov-zhabotinsky-reaction-chemical-oscillations-dissipative-structures-nonequilibrium/index.ja.md",
+      "sourceHash": "423724fc4f3150c3e24c062d9d475d3d207b4d240cee0d4127fbc19e28e0bb34",
+      "translationHash": "7af54d8dafe01752bf828f6fabdd8cf5bc20dd224e4dd0e94fe8a10b0f66cfcc",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete seven-section translation with the Japanese source across meaning, terminology, equations, diagrams/code, and links. Applied the documented translation corrections. This is an AI review, not human proofreading.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read and compared all seven complete sections with the Japanese source, including discovery/history, thermodynamics scope, reagents and oxidation states, FKN mechanism, Oregonator assumptions/stability, reaction-diffusion waves, biological analogies, gels, chemical computing, and the conclusion. Corrections and section-level evidence are recorded in the article progress file."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale terminology for reaction species, catalyst/oxidation states, kinetic processes, local stability, waves/spirals, Turing patterns, fibrillation analogies, and gel swelling/shrinking; corrected identified errors as documented in the progress file."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the translated reaction equations and Oregonator/rate/stability/wave formulas against the source and cited formulations; confirmed required math delimiters and that equation labels and parameter qualifications were retained."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams and translated labels/relationships with the source concepts. No executable code blocks are present; Mermaid diagrams were included in this check."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared subsection citation URL sets across all 13 locales and reviewed the article reference set; the 25 distinct source URLs were checked for reachability in prior work recorded in the progress file."
+        }
+      },
+      "limitations": [
+        "AI review by Codex; no human or native-speaker proofreading is recorded.",
+        "Claims were checked against the Japanese source and the primary references noted in the progress record; this is not an independent exhaustive scientific peer review.",
+        "Production-template HTML was generated for all 13 locales and the English page was visually checked locally for KaTeX and Mermaid rendering. Other locales were statically inspected in rendered output; browser-side visual inspection was not performed for every locale.",
+        "The current public deployment was not verified after these local changes. Live verification remains pending deployment and authorization."
+      ]
+    },
+    "post/belousov-zhabotinsky-reaction-chemical-oscillations-dissipative-structures-nonequilibrium/index.ko.md": {
+      "source": "post/belousov-zhabotinsky-reaction-chemical-oscillations-dissipative-structures-nonequilibrium/index.ja.md",
+      "sourceHash": "423724fc4f3150c3e24c062d9d475d3d207b4d240cee0d4127fbc19e28e0bb34",
+      "translationHash": "2b38f5647e747c0cc45ece2b1e381f62de9097f9fe302fde71aeb7742f6b26c0",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete seven-section translation with the Japanese source across meaning, terminology, equations, diagrams/code, and links. Applied the documented translation corrections. This is an AI review, not human proofreading.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read and compared all seven complete sections with the Japanese source, including discovery/history, thermodynamics scope, reagents and oxidation states, FKN mechanism, Oregonator assumptions/stability, reaction-diffusion waves, biological analogies, gels, chemical computing, and the conclusion. Corrections and section-level evidence are recorded in the article progress file."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale terminology for reaction species, catalyst/oxidation states, kinetic processes, local stability, waves/spirals, Turing patterns, fibrillation analogies, and gel swelling/shrinking; corrected identified errors as documented in the progress file."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the translated reaction equations and Oregonator/rate/stability/wave formulas against the source and cited formulations; confirmed required math delimiters and that equation labels and parameter qualifications were retained."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams and translated labels/relationships with the source concepts. No executable code blocks are present; Mermaid diagrams were included in this check."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared subsection citation URL sets across all 13 locales and reviewed the article reference set; the 25 distinct source URLs were checked for reachability in prior work recorded in the progress file."
+        }
+      },
+      "limitations": [
+        "AI review by Codex; no human or native-speaker proofreading is recorded.",
+        "Claims were checked against the Japanese source and the primary references noted in the progress record; this is not an independent exhaustive scientific peer review.",
+        "Production-template HTML was generated for all 13 locales and the English page was visually checked locally for KaTeX and Mermaid rendering. Other locales were statically inspected in rendered output; browser-side visual inspection was not performed for every locale.",
+        "The current public deployment was not verified after these local changes. Live verification remains pending deployment and authorization."
+      ]
+    },
+    "post/belousov-zhabotinsky-reaction-chemical-oscillations-dissipative-structures-nonequilibrium/index.pt.md": {
+      "source": "post/belousov-zhabotinsky-reaction-chemical-oscillations-dissipative-structures-nonequilibrium/index.ja.md",
+      "sourceHash": "423724fc4f3150c3e24c062d9d475d3d207b4d240cee0d4127fbc19e28e0bb34",
+      "translationHash": "7f1c16204d26efc78185457cfb55d5578078f0057db2e07f4760cc4b0c2ea1bb",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete seven-section translation with the Japanese source across meaning, terminology, equations, diagrams/code, and links. Applied the documented translation corrections. This is an AI review, not human proofreading.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read and compared all seven complete sections with the Japanese source, including discovery/history, thermodynamics scope, reagents and oxidation states, FKN mechanism, Oregonator assumptions/stability, reaction-diffusion waves, biological analogies, gels, chemical computing, and the conclusion. Corrections and section-level evidence are recorded in the article progress file."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale terminology for reaction species, catalyst/oxidation states, kinetic processes, local stability, waves/spirals, Turing patterns, fibrillation analogies, and gel swelling/shrinking; corrected identified errors as documented in the progress file."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the translated reaction equations and Oregonator/rate/stability/wave formulas against the source and cited formulations; confirmed required math delimiters and that equation labels and parameter qualifications were retained."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams and translated labels/relationships with the source concepts. No executable code blocks are present; Mermaid diagrams were included in this check."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared subsection citation URL sets across all 13 locales and reviewed the article reference set; the 25 distinct source URLs were checked for reachability in prior work recorded in the progress file."
+        }
+      },
+      "limitations": [
+        "AI review by Codex; no human or native-speaker proofreading is recorded.",
+        "Claims were checked against the Japanese source and the primary references noted in the progress record; this is not an independent exhaustive scientific peer review.",
+        "Production-template HTML was generated for all 13 locales and the English page was visually checked locally for KaTeX and Mermaid rendering. Other locales were statically inspected in rendered output; browser-side visual inspection was not performed for every locale.",
+        "The current public deployment was not verified after these local changes. Live verification remains pending deployment and authorization."
+      ]
+    },
+    "post/belousov-zhabotinsky-reaction-chemical-oscillations-dissipative-structures-nonequilibrium/index.ru.md": {
+      "source": "post/belousov-zhabotinsky-reaction-chemical-oscillations-dissipative-structures-nonequilibrium/index.ja.md",
+      "sourceHash": "423724fc4f3150c3e24c062d9d475d3d207b4d240cee0d4127fbc19e28e0bb34",
+      "translationHash": "015d00593ecb3e30412fa6d0e47be9d40ba015abf21196cacb149bbeb212f0bd",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete seven-section translation with the Japanese source across meaning, terminology, equations, diagrams/code, and links. Applied the documented translation corrections. This is an AI review, not human proofreading.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read and compared all seven complete sections with the Japanese source, including discovery/history, thermodynamics scope, reagents and oxidation states, FKN mechanism, Oregonator assumptions/stability, reaction-diffusion waves, biological analogies, gels, chemical computing, and the conclusion. Corrections and section-level evidence are recorded in the article progress file."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale terminology for reaction species, catalyst/oxidation states, kinetic processes, local stability, waves/spirals, Turing patterns, fibrillation analogies, and gel swelling/shrinking; corrected identified errors as documented in the progress file."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the translated reaction equations and Oregonator/rate/stability/wave formulas against the source and cited formulations; confirmed required math delimiters and that equation labels and parameter qualifications were retained."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams and translated labels/relationships with the source concepts. No executable code blocks are present; Mermaid diagrams were included in this check."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared subsection citation URL sets across all 13 locales and reviewed the article reference set; the 25 distinct source URLs were checked for reachability in prior work recorded in the progress file."
+        }
+      },
+      "limitations": [
+        "AI review by Codex; no human or native-speaker proofreading is recorded.",
+        "Claims were checked against the Japanese source and the primary references noted in the progress record; this is not an independent exhaustive scientific peer review.",
+        "Production-template HTML was generated for all 13 locales and the English page was visually checked locally for KaTeX and Mermaid rendering. Other locales were statically inspected in rendered output; browser-side visual inspection was not performed for every locale.",
+        "The current public deployment was not verified after these local changes. Live verification remains pending deployment and authorization."
+      ]
+    },
+    "post/belousov-zhabotinsky-reaction-chemical-oscillations-dissipative-structures-nonequilibrium/index.zh-cn.md": {
+      "source": "post/belousov-zhabotinsky-reaction-chemical-oscillations-dissipative-structures-nonequilibrium/index.ja.md",
+      "sourceHash": "423724fc4f3150c3e24c062d9d475d3d207b4d240cee0d4127fbc19e28e0bb34",
+      "translationHash": "2aa7fc662298e0f054812c2c39c7804a3fc61d044b4c837b2bfd99f7881a7bfd",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete seven-section translation with the Japanese source across meaning, terminology, equations, diagrams/code, and links. Applied the documented translation corrections. This is an AI review, not human proofreading.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read and compared all seven complete sections with the Japanese source, including discovery/history, thermodynamics scope, reagents and oxidation states, FKN mechanism, Oregonator assumptions/stability, reaction-diffusion waves, biological analogies, gels, chemical computing, and the conclusion. Corrections and section-level evidence are recorded in the article progress file."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale terminology for reaction species, catalyst/oxidation states, kinetic processes, local stability, waves/spirals, Turing patterns, fibrillation analogies, and gel swelling/shrinking; corrected identified errors as documented in the progress file."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the translated reaction equations and Oregonator/rate/stability/wave formulas against the source and cited formulations; confirmed required math delimiters and that equation labels and parameter qualifications were retained."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams and translated labels/relationships with the source concepts. No executable code blocks are present; Mermaid diagrams were included in this check."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared subsection citation URL sets across all 13 locales and reviewed the article reference set; the 25 distinct source URLs were checked for reachability in prior work recorded in the progress file."
+        }
+      },
+      "limitations": [
+        "AI review by Codex; no human or native-speaker proofreading is recorded.",
+        "Claims were checked against the Japanese source and the primary references noted in the progress record; this is not an independent exhaustive scientific peer review.",
+        "Production-template HTML was generated for all 13 locales and the English page was visually checked locally for KaTeX and Mermaid rendering. Other locales were statically inspected in rendered output; browser-side visual inspection was not performed for every locale.",
+        "The current public deployment was not verified after these local changes. Live verification remains pending deployment and authorization."
+      ]
+    },
+    "post/belousov-zhabotinsky-reaction-chemical-oscillations-dissipative-structures-nonequilibrium/index.zh-tw.md": {
+      "source": "post/belousov-zhabotinsky-reaction-chemical-oscillations-dissipative-structures-nonequilibrium/index.ja.md",
+      "sourceHash": "423724fc4f3150c3e24c062d9d475d3d207b4d240cee0d4127fbc19e28e0bb34",
+      "translationHash": "5fcc621163a566eca98594c76735b9af10ef19c484fc263a20e3052c614a9707",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete seven-section translation with the Japanese source across meaning, terminology, equations, diagrams/code, and links. Applied the documented translation corrections. This is an AI review, not human proofreading.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read and compared all seven complete sections with the Japanese source, including discovery/history, thermodynamics scope, reagents and oxidation states, FKN mechanism, Oregonator assumptions/stability, reaction-diffusion waves, biological analogies, gels, chemical computing, and the conclusion. Corrections and section-level evidence are recorded in the article progress file."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale terminology for reaction species, catalyst/oxidation states, kinetic processes, local stability, waves/spirals, Turing patterns, fibrillation analogies, and gel swelling/shrinking; corrected identified errors as documented in the progress file."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the translated reaction equations and Oregonator/rate/stability/wave formulas against the source and cited formulations; confirmed required math delimiters and that equation labels and parameter qualifications were retained."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams and translated labels/relationships with the source concepts. No executable code blocks are present; Mermaid diagrams were included in this check."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared subsection citation URL sets across all 13 locales and reviewed the article reference set; the 25 distinct source URLs were checked for reachability in prior work recorded in the progress file."
+        }
+      },
+      "limitations": [
+        "AI review by Codex; no human or native-speaker proofreading is recorded.",
+        "Claims were checked against the Japanese source and the primary references noted in the progress record; this is not an independent exhaustive scientific peer review.",
+        "Production-template HTML was generated for all 13 locales and the English page was visually checked locally for KaTeX and Mermaid rendering. Other locales were statically inspected in rendered output; browser-side visual inspection was not performed for every locale.",
+        "The current public deployment was not verified after these local changes. Live verification remains pending deployment and authorization."
+      ]
+    }
+  }
+}

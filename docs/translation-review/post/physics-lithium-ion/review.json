@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/physics-lithium-ion/index.ar.md": {
+      "source": "post/physics-lithium-ion/index.md",
+      "sourceHash": "d05dad1e086348c8720142f240ba425a8f34a0a699ea0e0a941a0bb6923e64e3",
+      "translationHash": "6cddbdfb80850d1f647e1b76a87d69d19b0bb2087998e25259e97bf520443f55",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で商用化、充放電、材料、安全性の説明を照合。全固体電池の安全性と速度の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "石油コークスと黒鉛、電極電位、電解質、セパレーター、ロッキングチェアモデルをノーベル賞資料と総説に照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。図の電子とLi+の移動方向を照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "Mermaidの放電図を修正し、13版でEdgeの描画とエラーの有無を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ノーベル賞の科学的背景資料とNature Communicationsの総説を追加。"
+        }
+      },
+      "summary": "初期の炭素材料を石油コークスと明記し、電圧と電極材料、充放電、全固体電池の安全性に関する説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画確認し、英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/physics-lithium-ion/index.de.md": {
+      "source": "post/physics-lithium-ion/index.md",
+      "sourceHash": "d05dad1e086348c8720142f240ba425a8f34a0a699ea0e0a941a0bb6923e64e3",
+      "translationHash": "f24908fafe8b724b3bb66fbdfd6ecade48e4963a4ab70f82c195d0aef4a2af58",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で商用化、充放電、材料、安全性の説明を照合。全固体電池の安全性と速度の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "石油コークスと黒鉛、電極電位、電解質、セパレーター、ロッキングチェアモデルをノーベル賞資料と総説に照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。図の電子とLi+の移動方向を照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "Mermaidの放電図を修正し、13版でEdgeの描画とエラーの有無を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ノーベル賞の科学的背景資料とNature Communicationsの総説を追加。"
+        }
+      },
+      "summary": "初期の炭素材料を石油コークスと明記し、電圧と電極材料、充放電、全固体電池の安全性に関する説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画確認し、英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/physics-lithium-ion/index.en.md": {
+      "source": "post/physics-lithium-ion/index.md",
+      "sourceHash": "d05dad1e086348c8720142f240ba425a8f34a0a699ea0e0a941a0bb6923e64e3",
+      "translationHash": "713b54b4834277e964455b8c02f7ead17058673e90abdb094ab20fa32a263d75",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で商用化、充放電、材料、安全性の説明を照合。全固体電池の安全性と速度の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "石油コークスと黒鉛、電極電位、電解質、セパレーター、ロッキングチェアモデルをノーベル賞資料と総説に照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。図の電子とLi+の移動方向を照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "Mermaidの放電図を修正し、13版でEdgeの描画とエラーの有無を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ノーベル賞の科学的背景資料とNature Communicationsの総説を追加。"
+        }
+      },
+      "summary": "初期の炭素材料を石油コークスと明記し、電圧と電極材料、充放電、全固体電池の安全性に関する説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画確認し、英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/physics-lithium-ion/index.es.md": {
+      "source": "post/physics-lithium-ion/index.md",
+      "sourceHash": "d05dad1e086348c8720142f240ba425a8f34a0a699ea0e0a941a0bb6923e64e3",
+      "translationHash": "d89f73fdc8019d20670fd26c5de5c684bfba8850862f3a8a7b88fd8766fe7c8c",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で商用化、充放電、材料、安全性の説明を照合。全固体電池の安全性と速度の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "石油コークスと黒鉛、電極電位、電解質、セパレーター、ロッキングチェアモデルをノーベル賞資料と総説に照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。図の電子とLi+の移動方向を照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "Mermaidの放電図を修正し、13版でEdgeの描画とエラーの有無を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ノーベル賞の科学的背景資料とNature Communicationsの総説を追加。"
+        }
+      },
+      "summary": "初期の炭素材料を石油コークスと明記し、電圧と電極材料、充放電、全固体電池の安全性に関する説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画確認し、英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/physics-lithium-ion/index.fr.md": {
+      "source": "post/physics-lithium-ion/index.md",
+      "sourceHash": "d05dad1e086348c8720142f240ba425a8f34a0a699ea0e0a941a0bb6923e64e3",
+      "translationHash": "79849292837824c6157dd27496f94e21a3a9fe8e72f8e7ab10f78f3e9a9ee355",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で商用化、充放電、材料、安全性の説明を照合。全固体電池の安全性と速度の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "石油コークスと黒鉛、電極電位、電解質、セパレーター、ロッキングチェアモデルをノーベル賞資料と総説に照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。図の電子とLi+の移動方向を照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "Mermaidの放電図を修正し、13版でEdgeの描画とエラーの有無を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ノーベル賞の科学的背景資料とNature Communicationsの総説を追加。"
+        }
+      },
+      "summary": "初期の炭素材料を石油コークスと明記し、電圧と電極材料、充放電、全固体電池の安全性に関する説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画確認し、英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/physics-lithium-ion/index.hi.md": {
+      "source": "post/physics-lithium-ion/index.md",
+      "sourceHash": "d05dad1e086348c8720142f240ba425a8f34a0a699ea0e0a941a0bb6923e64e3",
+      "translationHash": "cacfb6069b2d436fe8c8a534e7417e5b997156a51a5f9848736938f2fa27d4d6",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で商用化、充放電、材料、安全性の説明を照合。全固体電池の安全性と速度の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "石油コークスと黒鉛、電極電位、電解質、セパレーター、ロッキングチェアモデルをノーベル賞資料と総説に照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。図の電子とLi+の移動方向を照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "Mermaidの放電図を修正し、13版でEdgeの描画とエラーの有無を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ノーベル賞の科学的背景資料とNature Communicationsの総説を追加。"
+        }
+      },
+      "summary": "初期の炭素材料を石油コークスと明記し、電圧と電極材料、充放電、全固体電池の安全性に関する説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画確認し、英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/physics-lithium-ion/index.id.md": {
+      "source": "post/physics-lithium-ion/index.md",
+      "sourceHash": "d05dad1e086348c8720142f240ba425a8f34a0a699ea0e0a941a0bb6923e64e3",
+      "translationHash": "6c9a3b54292570b26f3bc047041a21a6496504c7f53649c2cdc829abd43f04ad",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で商用化、充放電、材料、安全性の説明を照合。全固体電池の安全性と速度の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "石油コークスと黒鉛、電極電位、電解質、セパレーター、ロッキングチェアモデルをノーベル賞資料と総説に照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。図の電子とLi+の移動方向を照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "Mermaidの放電図を修正し、13版でEdgeの描画とエラーの有無を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ノーベル賞の科学的背景資料とNature Communicationsの総説を追加。"
+        }
+      },
+      "summary": "初期の炭素材料を石油コークスと明記し、電圧と電極材料、充放電、全固体電池の安全性に関する説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画確認し、英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/physics-lithium-ion/index.ko.md": {
+      "source": "post/physics-lithium-ion/index.md",
+      "sourceHash": "d05dad1e086348c8720142f240ba425a8f34a0a699ea0e0a941a0bb6923e64e3",
+      "translationHash": "fef808735c7c53fe96791b986f7173b0b050647cfe4f68a09a591481b67a9a73",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で商用化、充放電、材料、安全性の説明を照合。全固体電池の安全性と速度の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "石油コークスと黒鉛、電極電位、電解質、セパレーター、ロッキングチェアモデルをノーベル賞資料と総説に照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。図の電子とLi+の移動方向を照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "Mermaidの放電図を修正し、13版でEdgeの描画とエラーの有無を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ノーベル賞の科学的背景資料とNature Communicationsの総説を追加。"
+        }
+      },
+      "summary": "初期の炭素材料を石油コークスと明記し、電圧と電極材料、充放電、全固体電池の安全性に関する説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画確認し、英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/physics-lithium-ion/index.pt.md": {
+      "source": "post/physics-lithium-ion/index.md",
+      "sourceHash": "d05dad1e086348c8720142f240ba425a8f34a0a699ea0e0a941a0bb6923e64e3",
+      "translationHash": "02077c9f10c610fa531edee2860fdeae788241d55c07ffc5104596a44222b72a",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で商用化、充放電、材料、安全性の説明を照合。全固体電池の安全性と速度の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "石油コークスと黒鉛、電極電位、電解質、セパレーター、ロッキングチェアモデルをノーベル賞資料と総説に照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。図の電子とLi+の移動方向を照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "Mermaidの放電図を修正し、13版でEdgeの描画とエラーの有無を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ノーベル賞の科学的背景資料とNature Communicationsの総説を追加。"
+        }
+      },
+      "summary": "初期の炭素材料を石油コークスと明記し、電圧と電極材料、充放電、全固体電池の安全性に関する説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画確認し、英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/physics-lithium-ion/index.ru.md": {
+      "source": "post/physics-lithium-ion/index.md",
+      "sourceHash": "d05dad1e086348c8720142f240ba425a8f34a0a699ea0e0a941a0bb6923e64e3",
+      "translationHash": "d9f1bc923a281ad05411911a156ca05a2cf0e1706d8734918a5ef607dac36291",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で商用化、充放電、材料、安全性の説明を照合。全固体電池の安全性と速度の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "石油コークスと黒鉛、電極電位、電解質、セパレーター、ロッキングチェアモデルをノーベル賞資料と総説に照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。図の電子とLi+の移動方向を照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "Mermaidの放電図を修正し、13版でEdgeの描画とエラーの有無を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ノーベル賞の科学的背景資料とNature Communicationsの総説を追加。"
+        }
+      },
+      "summary": "初期の炭素材料を石油コークスと明記し、電圧と電極材料、充放電、全固体電池の安全性に関する説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画確認し、英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/physics-lithium-ion/index.zh-cn.md": {
+      "source": "post/physics-lithium-ion/index.md",
+      "sourceHash": "d05dad1e086348c8720142f240ba425a8f34a0a699ea0e0a941a0bb6923e64e3",
+      "translationHash": "bc988be799d3425659869bfa374b4c77b949cd07296a9e663428c2e9dee12261",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で商用化、充放電、材料、安全性の説明を照合。全固体電池の安全性と速度の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "石油コークスと黒鉛、電極電位、電解質、セパレーター、ロッキングチェアモデルをノーベル賞資料と総説に照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。図の電子とLi+の移動方向を照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "Mermaidの放電図を修正し、13版でEdgeの描画とエラーの有無を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ノーベル賞の科学的背景資料とNature Communicationsの総説を追加。"
+        }
+      },
+      "summary": "初期の炭素材料を石油コークスと明記し、電圧と電極材料、充放電、全固体電池の安全性に関する説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画確認し、英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/physics-lithium-ion/index.zh-tw.md": {
+      "source": "post/physics-lithium-ion/index.md",
+      "sourceHash": "d05dad1e086348c8720142f240ba425a8f34a0a699ea0e0a941a0bb6923e64e3",
+      "translationHash": "eb333e13463d1de64f9ba2c4ad30e786d7d39f9394791cf4db6c30ef48bfde43",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で商用化、充放電、材料、安全性の説明を照合。全固体電池の安全性と速度の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "石油コークスと黒鉛、電極電位、電解質、セパレーター、ロッキングチェアモデルをノーベル賞資料と総説に照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。図の電子とLi+の移動方向を照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "Mermaidの放電図を修正し、13版でEdgeの描画とエラーの有無を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ノーベル賞の科学的背景資料とNature Communicationsの総説を追加。"
+        }
+      },
+      "summary": "初期の炭素材料を石油コークスと明記し、電圧と電極材料、充放電、全固体電池の安全性に関する説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画確認し、英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    }
+  }
+}

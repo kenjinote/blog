@@ -1,0 +1,449 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/game-chess-rules/index.ar.md": {
+      "source": "post/game-chess-rules/index.md",
+      "sourceHash": "31969d3e4bfbb4b23b7b1764c71cca32d00e8cc6dd0be2835181c59865e02595",
+      "translationHash": "686bdbdb362dc5c28f6477e66ce061a3b09b19847864d58aabf4c0675b360729",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳のルール、駒の動き、特殊手、序盤、終盤をFIDE規則と照合。キャスリングの条件、アンパッサン、昇格先、ステイルメイトを明示。オープニングの勝率に関する根拠のない断定を削除。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版で6種類の駒、チェック、チェックメイト、キャスリング、アンパッサン、昇格、ステイルメイトと代数式記譜の対応を確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式や数学的導出はありません。8×8盤と棋譜の表記はルールの照合に含めました。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはありません。ルイ・ロペスの 1.e4 e5 2.Nf3 Nc6 3.Bb5 の合法性とMermaidの手順を照合。Edgeで13版の図を確認し、ラベルのMarkdown誤解釈を修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "FIDE Laws of Chess 2023の規則1、3、5を参照。公式ハンドブックのHTTPS URLはHEADで200。"
+        }
+      },
+      "summary": "全版で合法手、キャスリング、アンパッサン、昇格、ステイルメイトを明確化。代表的な序盤の棋譜と記号を統一し、勝率の断定を除去。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を確認。日本語の初期画面と英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。公開CDNの動作、全サイトビルド、公開、公開後確認は未確認。",
+        "Hugoは既存のポルトガル語テーマ翻訳文字列7件について警告を出した。"
+      ]
+    },
+    "post/game-chess-rules/index.de.md": {
+      "source": "post/game-chess-rules/index.md",
+      "sourceHash": "31969d3e4bfbb4b23b7b1764c71cca32d00e8cc6dd0be2835181c59865e02595",
+      "translationHash": "6dfa93513bbc433a27c9c79b3a82c4a148748ed6d8750294fe79d268f40febf9",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳のルール、駒の動き、特殊手、序盤、終盤をFIDE規則と照合。キャスリングの条件、アンパッサン、昇格先、ステイルメイトを明示。オープニングの勝率に関する根拠のない断定を削除。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版で6種類の駒、チェック、チェックメイト、キャスリング、アンパッサン、昇格、ステイルメイトと代数式記譜の対応を確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式や数学的導出はありません。8×8盤と棋譜の表記はルールの照合に含めました。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはありません。ルイ・ロペスの 1.e4 e5 2.Nf3 Nc6 3.Bb5 の合法性とMermaidの手順を照合。Edgeで13版の図を確認し、ラベルのMarkdown誤解釈を修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "FIDE Laws of Chess 2023の規則1、3、5を参照。公式ハンドブックのHTTPS URLはHEADで200。"
+        }
+      },
+      "summary": "全版で合法手、キャスリング、アンパッサン、昇格、ステイルメイトを明確化。代表的な序盤の棋譜と記号を統一し、勝率の断定を除去。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を確認。日本語の初期画面と英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。公開CDNの動作、全サイトビルド、公開、公開後確認は未確認。",
+        "Hugoは既存のポルトガル語テーマ翻訳文字列7件について警告を出した。"
+      ]
+    },
+    "post/game-chess-rules/index.en.md": {
+      "source": "post/game-chess-rules/index.md",
+      "sourceHash": "31969d3e4bfbb4b23b7b1764c71cca32d00e8cc6dd0be2835181c59865e02595",
+      "translationHash": "6bf6ba6148d5ed8c8a62bb4bd4fbdd4488ea48142bfb77c952760ed36435757f",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳のルール、駒の動き、特殊手、序盤、終盤をFIDE規則と照合。キャスリングの条件、アンパッサン、昇格先、ステイルメイトを明示。オープニングの勝率に関する根拠のない断定を削除。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版で6種類の駒、チェック、チェックメイト、キャスリング、アンパッサン、昇格、ステイルメイトと代数式記譜の対応を確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式や数学的導出はありません。8×8盤と棋譜の表記はルールの照合に含めました。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはありません。ルイ・ロペスの 1.e4 e5 2.Nf3 Nc6 3.Bb5 の合法性とMermaidの手順を照合。Edgeで13版の図を確認し、ラベルのMarkdown誤解釈を修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "FIDE Laws of Chess 2023の規則1、3、5を参照。公式ハンドブックのHTTPS URLはHEADで200。"
+        }
+      },
+      "summary": "全版で合法手、キャスリング、アンパッサン、昇格、ステイルメイトを明確化。代表的な序盤の棋譜と記号を統一し、勝率の断定を除去。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を確認。日本語の初期画面と英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。公開CDNの動作、全サイトビルド、公開、公開後確認は未確認。",
+        "Hugoは既存のポルトガル語テーマ翻訳文字列7件について警告を出した。"
+      ]
+    },
+    "post/game-chess-rules/index.es.md": {
+      "source": "post/game-chess-rules/index.md",
+      "sourceHash": "31969d3e4bfbb4b23b7b1764c71cca32d00e8cc6dd0be2835181c59865e02595",
+      "translationHash": "35fe14ec52a153fdee278f1fedca001a52ba8813f1eb91ebf6d5f03502ee8f2d",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳のルール、駒の動き、特殊手、序盤、終盤をFIDE規則と照合。キャスリングの条件、アンパッサン、昇格先、ステイルメイトを明示。オープニングの勝率に関する根拠のない断定を削除。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版で6種類の駒、チェック、チェックメイト、キャスリング、アンパッサン、昇格、ステイルメイトと代数式記譜の対応を確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式や数学的導出はありません。8×8盤と棋譜の表記はルールの照合に含めました。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはありません。ルイ・ロペスの 1.e4 e5 2.Nf3 Nc6 3.Bb5 の合法性とMermaidの手順を照合。Edgeで13版の図を確認し、ラベルのMarkdown誤解釈を修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "FIDE Laws of Chess 2023の規則1、3、5を参照。公式ハンドブックのHTTPS URLはHEADで200。"
+        }
+      },
+      "summary": "全版で合法手、キャスリング、アンパッサン、昇格、ステイルメイトを明確化。代表的な序盤の棋譜と記号を統一し、勝率の断定を除去。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を確認。日本語の初期画面と英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。公開CDNの動作、全サイトビルド、公開、公開後確認は未確認。",
+        "Hugoは既存のポルトガル語テーマ翻訳文字列7件について警告を出した。"
+      ]
+    },
+    "post/game-chess-rules/index.fr.md": {
+      "source": "post/game-chess-rules/index.md",
+      "sourceHash": "31969d3e4bfbb4b23b7b1764c71cca32d00e8cc6dd0be2835181c59865e02595",
+      "translationHash": "bc9634fcbbb89ad32024fec6ea9d934f8a6f597fc844b17a85732f651d408a20",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳のルール、駒の動き、特殊手、序盤、終盤をFIDE規則と照合。キャスリングの条件、アンパッサン、昇格先、ステイルメイトを明示。オープニングの勝率に関する根拠のない断定を削除。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版で6種類の駒、チェック、チェックメイト、キャスリング、アンパッサン、昇格、ステイルメイトと代数式記譜の対応を確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式や数学的導出はありません。8×8盤と棋譜の表記はルールの照合に含めました。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはありません。ルイ・ロペスの 1.e4 e5 2.Nf3 Nc6 3.Bb5 の合法性とMermaidの手順を照合。Edgeで13版の図を確認し、ラベルのMarkdown誤解釈を修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "FIDE Laws of Chess 2023の規則1、3、5を参照。公式ハンドブックのHTTPS URLはHEADで200。"
+        }
+      },
+      "summary": "全版で合法手、キャスリング、アンパッサン、昇格、ステイルメイトを明確化。代表的な序盤の棋譜と記号を統一し、勝率の断定を除去。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を確認。日本語の初期画面と英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。公開CDNの動作、全サイトビルド、公開、公開後確認は未確認。",
+        "Hugoは既存のポルトガル語テーマ翻訳文字列7件について警告を出した。"
+      ]
+    },
+    "post/game-chess-rules/index.hi.md": {
+      "source": "post/game-chess-rules/index.md",
+      "sourceHash": "31969d3e4bfbb4b23b7b1764c71cca32d00e8cc6dd0be2835181c59865e02595",
+      "translationHash": "0f276c1f48919ac4f96e27820e3c53631e222d645af247b23e72695978e6f812",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳のルール、駒の動き、特殊手、序盤、終盤をFIDE規則と照合。キャスリングの条件、アンパッサン、昇格先、ステイルメイトを明示。オープニングの勝率に関する根拠のない断定を削除。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版で6種類の駒、チェック、チェックメイト、キャスリング、アンパッサン、昇格、ステイルメイトと代数式記譜の対応を確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式や数学的導出はありません。8×8盤と棋譜の表記はルールの照合に含めました。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはありません。ルイ・ロペスの 1.e4 e5 2.Nf3 Nc6 3.Bb5 の合法性とMermaidの手順を照合。Edgeで13版の図を確認し、ラベルのMarkdown誤解釈を修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "FIDE Laws of Chess 2023の規則1、3、5を参照。公式ハンドブックのHTTPS URLはHEADで200。"
+        }
+      },
+      "summary": "全版で合法手、キャスリング、アンパッサン、昇格、ステイルメイトを明確化。代表的な序盤の棋譜と記号を統一し、勝率の断定を除去。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を確認。日本語の初期画面と英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。公開CDNの動作、全サイトビルド、公開、公開後確認は未確認。",
+        "Hugoは既存のポルトガル語テーマ翻訳文字列7件について警告を出した。"
+      ]
+    },
+    "post/game-chess-rules/index.id.md": {
+      "source": "post/game-chess-rules/index.md",
+      "sourceHash": "31969d3e4bfbb4b23b7b1764c71cca32d00e8cc6dd0be2835181c59865e02595",
+      "translationHash": "1fe3101bcfb7cdb64d2073b81584e97fc286a1a71b1ca8d804e2841a69ce3747",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳のルール、駒の動き、特殊手、序盤、終盤をFIDE規則と照合。キャスリングの条件、アンパッサン、昇格先、ステイルメイトを明示。オープニングの勝率に関する根拠のない断定を削除。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版で6種類の駒、チェック、チェックメイト、キャスリング、アンパッサン、昇格、ステイルメイトと代数式記譜の対応を確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式や数学的導出はありません。8×8盤と棋譜の表記はルールの照合に含めました。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはありません。ルイ・ロペスの 1.e4 e5 2.Nf3 Nc6 3.Bb5 の合法性とMermaidの手順を照合。Edgeで13版の図を確認し、ラベルのMarkdown誤解釈を修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "FIDE Laws of Chess 2023の規則1、3、5を参照。公式ハンドブックのHTTPS URLはHEADで200。"
+        }
+      },
+      "summary": "全版で合法手、キャスリング、アンパッサン、昇格、ステイルメイトを明確化。代表的な序盤の棋譜と記号を統一し、勝率の断定を除去。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を確認。日本語の初期画面と英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。公開CDNの動作、全サイトビルド、公開、公開後確認は未確認。",
+        "Hugoは既存のポルトガル語テーマ翻訳文字列7件について警告を出した。"
+      ]
+    },
+    "post/game-chess-rules/index.ko.md": {
+      "source": "post/game-chess-rules/index.md",
+      "sourceHash": "31969d3e4bfbb4b23b7b1764c71cca32d00e8cc6dd0be2835181c59865e02595",
+      "translationHash": "35e19ec9b06326652695d0cf520670c969e73a1ad486fabd51f0cec76b790836",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳のルール、駒の動き、特殊手、序盤、終盤をFIDE規則と照合。キャスリングの条件、アンパッサン、昇格先、ステイルメイトを明示。オープニングの勝率に関する根拠のない断定を削除。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版で6種類の駒、チェック、チェックメイト、キャスリング、アンパッサン、昇格、ステイルメイトと代数式記譜の対応を確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式や数学的導出はありません。8×8盤と棋譜の表記はルールの照合に含めました。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはありません。ルイ・ロペスの 1.e4 e5 2.Nf3 Nc6 3.Bb5 の合法性とMermaidの手順を照合。Edgeで13版の図を確認し、ラベルのMarkdown誤解釈を修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "FIDE Laws of Chess 2023の規則1、3、5を参照。公式ハンドブックのHTTPS URLはHEADで200。"
+        }
+      },
+      "summary": "全版で合法手、キャスリング、アンパッサン、昇格、ステイルメイトを明確化。代表的な序盤の棋譜と記号を統一し、勝率の断定を除去。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を確認。日本語の初期画面と英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。公開CDNの動作、全サイトビルド、公開、公開後確認は未確認。",
+        "Hugoは既存のポルトガル語テーマ翻訳文字列7件について警告を出した。"
+      ]
+    },
+    "post/game-chess-rules/index.pt.md": {
+      "source": "post/game-chess-rules/index.md",
+      "sourceHash": "31969d3e4bfbb4b23b7b1764c71cca32d00e8cc6dd0be2835181c59865e02595",
+      "translationHash": "31ddb419c59a0ad0a2237a99c22ae5ec790a3c8b18d2bbe662d29441df3c88aa",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳のルール、駒の動き、特殊手、序盤、終盤をFIDE規則と照合。キャスリングの条件、アンパッサン、昇格先、ステイルメイトを明示。オープニングの勝率に関する根拠のない断定を削除。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版で6種類の駒、チェック、チェックメイト、キャスリング、アンパッサン、昇格、ステイルメイトと代数式記譜の対応を確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式や数学的導出はありません。8×8盤と棋譜の表記はルールの照合に含めました。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはありません。ルイ・ロペスの 1.e4 e5 2.Nf3 Nc6 3.Bb5 の合法性とMermaidの手順を照合。Edgeで13版の図を確認し、ラベルのMarkdown誤解釈を修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "FIDE Laws of Chess 2023の規則1、3、5を参照。公式ハンドブックのHTTPS URLはHEADで200。"
+        }
+      },
+      "summary": "全版で合法手、キャスリング、アンパッサン、昇格、ステイルメイトを明確化。代表的な序盤の棋譜と記号を統一し、勝率の断定を除去。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を確認。日本語の初期画面と英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。公開CDNの動作、全サイトビルド、公開、公開後確認は未確認。",
+        "Hugoは既存のポルトガル語テーマ翻訳文字列7件について警告を出した。"
+      ]
+    },
+    "post/game-chess-rules/index.ru.md": {
+      "source": "post/game-chess-rules/index.md",
+      "sourceHash": "31969d3e4bfbb4b23b7b1764c71cca32d00e8cc6dd0be2835181c59865e02595",
+      "translationHash": "d1ef939021e9d8d79ffc45fc9f3391f2c219b37ce69a154e5d415cf5f9bde790",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳のルール、駒の動き、特殊手、序盤、終盤をFIDE規則と照合。キャスリングの条件、アンパッサン、昇格先、ステイルメイトを明示。オープニングの勝率に関する根拠のない断定を削除。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版で6種類の駒、チェック、チェックメイト、キャスリング、アンパッサン、昇格、ステイルメイトと代数式記譜の対応を確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式や数学的導出はありません。8×8盤と棋譜の表記はルールの照合に含めました。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはありません。ルイ・ロペスの 1.e4 e5 2.Nf3 Nc6 3.Bb5 の合法性とMermaidの手順を照合。Edgeで13版の図を確認し、ラベルのMarkdown誤解釈を修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "FIDE Laws of Chess 2023の規則1、3、5を参照。公式ハンドブックのHTTPS URLはHEADで200。"
+        }
+      },
+      "summary": "全版で合法手、キャスリング、アンパッサン、昇格、ステイルメイトを明確化。代表的な序盤の棋譜と記号を統一し、勝率の断定を除去。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を確認。日本語の初期画面と英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。公開CDNの動作、全サイトビルド、公開、公開後確認は未確認。",
+        "Hugoは既存のポルトガル語テーマ翻訳文字列7件について警告を出した。"
+      ]
+    },
+    "post/game-chess-rules/index.zh-cn.md": {
+      "source": "post/game-chess-rules/index.md",
+      "sourceHash": "31969d3e4bfbb4b23b7b1764c71cca32d00e8cc6dd0be2835181c59865e02595",
+      "translationHash": "082b362bd38147d89aa4cd730fc8a10ae65f569ea8c145d917e3e743c4d73f1f",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳のルール、駒の動き、特殊手、序盤、終盤をFIDE規則と照合。キャスリングの条件、アンパッサン、昇格先、ステイルメイトを明示。オープニングの勝率に関する根拠のない断定を削除。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版で6種類の駒、チェック、チェックメイト、キャスリング、アンパッサン、昇格、ステイルメイトと代数式記譜の対応を確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式や数学的導出はありません。8×8盤と棋譜の表記はルールの照合に含めました。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはありません。ルイ・ロペスの 1.e4 e5 2.Nf3 Nc6 3.Bb5 の合法性とMermaidの手順を照合。Edgeで13版の図を確認し、ラベルのMarkdown誤解釈を修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "FIDE Laws of Chess 2023の規則1、3、5を参照。公式ハンドブックのHTTPS URLはHEADで200。"
+        }
+      },
+      "summary": "全版で合法手、キャスリング、アンパッサン、昇格、ステイルメイトを明確化。代表的な序盤の棋譜と記号を統一し、勝率の断定を除去。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を確認。日本語の初期画面と英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。公開CDNの動作、全サイトビルド、公開、公開後確認は未確認。",
+        "Hugoは既存のポルトガル語テーマ翻訳文字列7件について警告を出した。"
+      ]
+    },
+    "post/game-chess-rules/index.zh-tw.md": {
+      "source": "post/game-chess-rules/index.md",
+      "sourceHash": "31969d3e4bfbb4b23b7b1764c71cca32d00e8cc6dd0be2835181c59865e02595",
+      "translationHash": "2b9ffcfa164479d7ea230bb7528f79b77d4cc657fed33fb9954166694848b885",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳のルール、駒の動き、特殊手、序盤、終盤をFIDE規則と照合。キャスリングの条件、アンパッサン、昇格先、ステイルメイトを明示。オープニングの勝率に関する根拠のない断定を削除。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版で6種類の駒、チェック、チェックメイト、キャスリング、アンパッサン、昇格、ステイルメイトと代数式記譜の対応を確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式や数学的導出はありません。8×8盤と棋譜の表記はルールの照合に含めました。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはありません。ルイ・ロペスの 1.e4 e5 2.Nf3 Nc6 3.Bb5 の合法性とMermaidの手順を照合。Edgeで13版の図を確認し、ラベルのMarkdown誤解釈を修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "FIDE Laws of Chess 2023の規則1、3、5を参照。公式ハンドブックのHTTPS URLはHEADで200。"
+        }
+      },
+      "summary": "全版で合法手、キャスリング、アンパッサン、昇格、ステイルメイトを明確化。代表的な序盤の棋譜と記号を統一し、勝率の断定を除去。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を確認。日本語の初期画面と英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。公開CDNの動作、全サイトビルド、公開、公開後確認は未確認。",
+        "Hugoは既存のポルトガル語テーマ翻訳文字列7件について警告を出した。"
+      ]
+    }
+  }
+}

@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/ケプラー予想をわかりやすく解説/index.ar.md": {
+      "source": "post/ケプラー予想をわかりやすく解説/index.md",
+      "sourceHash": "122aa67652cb1095c036a11fd5df090bd21f738c6d7ebb3562a4b9b7ee52ed69",
+      "translationHash": "cf1df7099a52743d89c5948b744551b84b521e7267251cc52c1260a3efa1e104",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。無限空間の密度上限と有限容器の制約、FCCとHCPの関係を明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "球充填、面心立方、六方最密充填、形式化をHalesらの論文と照合。1998年の投稿、2005年の掲載、2014年の形式化完了を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "FCC単位胞の4球と一辺2√2rから密度π/√18を導出し数値検算。全版の式を照合。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードと図はなし。13版の数式をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Annals of Mathematicsの掲載情報とFlyspeck形式証明の論文を参照。各版の既存の広告表示とリンクを保持。"
+        }
+      },
+      "summary": "球充填密度とFCC・HCPを説明し、証明と形式化の時期を区別。有限容器への適用上の注意を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "既存の広告表示とリンクを保持。広告先の購入手続きは確認していない。"
+      ]
+    },
+    "post/ケプラー予想をわかりやすく解説/index.de.md": {
+      "source": "post/ケプラー予想をわかりやすく解説/index.md",
+      "sourceHash": "122aa67652cb1095c036a11fd5df090bd21f738c6d7ebb3562a4b9b7ee52ed69",
+      "translationHash": "345fc2aea39957bb46ee4fd0d2653580b4b44dd5444200243324414fdd508a59",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。無限空間の密度上限と有限容器の制約、FCCとHCPの関係を明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "球充填、面心立方、六方最密充填、形式化をHalesらの論文と照合。1998年の投稿、2005年の掲載、2014年の形式化完了を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "FCC単位胞の4球と一辺2√2rから密度π/√18を導出し数値検算。全版の式を照合。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードと図はなし。13版の数式をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Annals of Mathematicsの掲載情報とFlyspeck形式証明の論文を参照。各版の既存の広告表示とリンクを保持。"
+        }
+      },
+      "summary": "球充填密度とFCC・HCPを説明し、証明と形式化の時期を区別。有限容器への適用上の注意を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "既存の広告表示とリンクを保持。広告先の購入手続きは確認していない。"
+      ]
+    },
+    "post/ケプラー予想をわかりやすく解説/index.en.md": {
+      "source": "post/ケプラー予想をわかりやすく解説/index.md",
+      "sourceHash": "122aa67652cb1095c036a11fd5df090bd21f738c6d7ebb3562a4b9b7ee52ed69",
+      "translationHash": "f534e1aa5536c9f696d89b6704e02a46fd1bd2bc9e8922892d0abf5c3e175b97",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。無限空間の密度上限と有限容器の制約、FCCとHCPの関係を明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "球充填、面心立方、六方最密充填、形式化をHalesらの論文と照合。1998年の投稿、2005年の掲載、2014年の形式化完了を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "FCC単位胞の4球と一辺2√2rから密度π/√18を導出し数値検算。全版の式を照合。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードと図はなし。13版の数式をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Annals of Mathematicsの掲載情報とFlyspeck形式証明の論文を参照。各版の既存の広告表示とリンクを保持。"
+        }
+      },
+      "summary": "球充填密度とFCC・HCPを説明し、証明と形式化の時期を区別。有限容器への適用上の注意を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "既存の広告表示とリンクを保持。広告先の購入手続きは確認していない。"
+      ]
+    },
+    "post/ケプラー予想をわかりやすく解説/index.es.md": {
+      "source": "post/ケプラー予想をわかりやすく解説/index.md",
+      "sourceHash": "122aa67652cb1095c036a11fd5df090bd21f738c6d7ebb3562a4b9b7ee52ed69",
+      "translationHash": "5b07ffc138a93c09559275c110596a27e8672455772e8dd1f951798a4a443477",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。無限空間の密度上限と有限容器の制約、FCCとHCPの関係を明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "球充填、面心立方、六方最密充填、形式化をHalesらの論文と照合。1998年の投稿、2005年の掲載、2014年の形式化完了を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "FCC単位胞の4球と一辺2√2rから密度π/√18を導出し数値検算。全版の式を照合。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードと図はなし。13版の数式をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Annals of Mathematicsの掲載情報とFlyspeck形式証明の論文を参照。各版の既存の広告表示とリンクを保持。"
+        }
+      },
+      "summary": "球充填密度とFCC・HCPを説明し、証明と形式化の時期を区別。有限容器への適用上の注意を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "既存の広告表示とリンクを保持。広告先の購入手続きは確認していない。"
+      ]
+    },
+    "post/ケプラー予想をわかりやすく解説/index.fr.md": {
+      "source": "post/ケプラー予想をわかりやすく解説/index.md",
+      "sourceHash": "122aa67652cb1095c036a11fd5df090bd21f738c6d7ebb3562a4b9b7ee52ed69",
+      "translationHash": "361c45e6a0788e6cc3ccf7054f0e377920c2f3f8ee993654c0cebb23974da259",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。無限空間の密度上限と有限容器の制約、FCCとHCPの関係を明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "球充填、面心立方、六方最密充填、形式化をHalesらの論文と照合。1998年の投稿、2005年の掲載、2014年の形式化完了を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "FCC単位胞の4球と一辺2√2rから密度π/√18を導出し数値検算。全版の式を照合。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードと図はなし。13版の数式をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Annals of Mathematicsの掲載情報とFlyspeck形式証明の論文を参照。各版の既存の広告表示とリンクを保持。"
+        }
+      },
+      "summary": "球充填密度とFCC・HCPを説明し、証明と形式化の時期を区別。有限容器への適用上の注意を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "既存の広告表示とリンクを保持。広告先の購入手続きは確認していない。"
+      ]
+    },
+    "post/ケプラー予想をわかりやすく解説/index.hi.md": {
+      "source": "post/ケプラー予想をわかりやすく解説/index.md",
+      "sourceHash": "122aa67652cb1095c036a11fd5df090bd21f738c6d7ebb3562a4b9b7ee52ed69",
+      "translationHash": "ef8afcd75af60723fb65922bb376cb2b7460982e8a3af436a43270f0fb5717b9",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。無限空間の密度上限と有限容器の制約、FCCとHCPの関係を明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "球充填、面心立方、六方最密充填、形式化をHalesらの論文と照合。1998年の投稿、2005年の掲載、2014年の形式化完了を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "FCC単位胞の4球と一辺2√2rから密度π/√18を導出し数値検算。全版の式を照合。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードと図はなし。13版の数式をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Annals of Mathematicsの掲載情報とFlyspeck形式証明の論文を参照。各版の既存の広告表示とリンクを保持。"
+        }
+      },
+      "summary": "球充填密度とFCC・HCPを説明し、証明と形式化の時期を区別。有限容器への適用上の注意を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "既存の広告表示とリンクを保持。広告先の購入手続きは確認していない。"
+      ]
+    },
+    "post/ケプラー予想をわかりやすく解説/index.id.md": {
+      "source": "post/ケプラー予想をわかりやすく解説/index.md",
+      "sourceHash": "122aa67652cb1095c036a11fd5df090bd21f738c6d7ebb3562a4b9b7ee52ed69",
+      "translationHash": "72e9221eec6546d1f124410a9444209afd656c28d6d21eae06f04575ede7ca17",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。無限空間の密度上限と有限容器の制約、FCCとHCPの関係を明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "球充填、面心立方、六方最密充填、形式化をHalesらの論文と照合。1998年の投稿、2005年の掲載、2014年の形式化完了を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "FCC単位胞の4球と一辺2√2rから密度π/√18を導出し数値検算。全版の式を照合。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードと図はなし。13版の数式をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Annals of Mathematicsの掲載情報とFlyspeck形式証明の論文を参照。各版の既存の広告表示とリンクを保持。"
+        }
+      },
+      "summary": "球充填密度とFCC・HCPを説明し、証明と形式化の時期を区別。有限容器への適用上の注意を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "既存の広告表示とリンクを保持。広告先の購入手続きは確認していない。"
+      ]
+    },
+    "post/ケプラー予想をわかりやすく解説/index.ko.md": {
+      "source": "post/ケプラー予想をわかりやすく解説/index.md",
+      "sourceHash": "122aa67652cb1095c036a11fd5df090bd21f738c6d7ebb3562a4b9b7ee52ed69",
+      "translationHash": "731ca75ee98bbcbda366274f78ed015ef81526ee8902804b3222160696930d5a",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。無限空間の密度上限と有限容器の制約、FCCとHCPの関係を明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "球充填、面心立方、六方最密充填、形式化をHalesらの論文と照合。1998年の投稿、2005年の掲載、2014年の形式化完了を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "FCC単位胞の4球と一辺2√2rから密度π/√18を導出し数値検算。全版の式を照合。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードと図はなし。13版の数式をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Annals of Mathematicsの掲載情報とFlyspeck形式証明の論文を参照。各版の既存の広告表示とリンクを保持。"
+        }
+      },
+      "summary": "球充填密度とFCC・HCPを説明し、証明と形式化の時期を区別。有限容器への適用上の注意を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "既存の広告表示とリンクを保持。広告先の購入手続きは確認していない。"
+      ]
+    },
+    "post/ケプラー予想をわかりやすく解説/index.pt.md": {
+      "source": "post/ケプラー予想をわかりやすく解説/index.md",
+      "sourceHash": "122aa67652cb1095c036a11fd5df090bd21f738c6d7ebb3562a4b9b7ee52ed69",
+      "translationHash": "5fed34366f7832f570e59147eab009fb1ae14f438867633cd890c8c2a0543827",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。無限空間の密度上限と有限容器の制約、FCCとHCPの関係を明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "球充填、面心立方、六方最密充填、形式化をHalesらの論文と照合。1998年の投稿、2005年の掲載、2014年の形式化完了を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "FCC単位胞の4球と一辺2√2rから密度π/√18を導出し数値検算。全版の式を照合。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードと図はなし。13版の数式をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Annals of Mathematicsの掲載情報とFlyspeck形式証明の論文を参照。各版の既存の広告表示とリンクを保持。"
+        }
+      },
+      "summary": "球充填密度とFCC・HCPを説明し、証明と形式化の時期を区別。有限容器への適用上の注意を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "既存の広告表示とリンクを保持。広告先の購入手続きは確認していない。"
+      ]
+    },
+    "post/ケプラー予想をわかりやすく解説/index.ru.md": {
+      "source": "post/ケプラー予想をわかりやすく解説/index.md",
+      "sourceHash": "122aa67652cb1095c036a11fd5df090bd21f738c6d7ebb3562a4b9b7ee52ed69",
+      "translationHash": "6ecc801710848d7783983cdcc64577c0bd59b5f8b6b70963425a626abfdebfcf",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。無限空間の密度上限と有限容器の制約、FCCとHCPの関係を明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "球充填、面心立方、六方最密充填、形式化をHalesらの論文と照合。1998年の投稿、2005年の掲載、2014年の形式化完了を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "FCC単位胞の4球と一辺2√2rから密度π/√18を導出し数値検算。全版の式を照合。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードと図はなし。13版の数式をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Annals of Mathematicsの掲載情報とFlyspeck形式証明の論文を参照。各版の既存の広告表示とリンクを保持。"
+        }
+      },
+      "summary": "球充填密度とFCC・HCPを説明し、証明と形式化の時期を区別。有限容器への適用上の注意を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "既存の広告表示とリンクを保持。広告先の購入手続きは確認していない。"
+      ]
+    },
+    "post/ケプラー予想をわかりやすく解説/index.zh-cn.md": {
+      "source": "post/ケプラー予想をわかりやすく解説/index.md",
+      "sourceHash": "122aa67652cb1095c036a11fd5df090bd21f738c6d7ebb3562a4b9b7ee52ed69",
+      "translationHash": "ebe4c738ef21ec842d86f2398056a619c94104e706207346f1e4a81cfaa7d608",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。無限空間の密度上限と有限容器の制約、FCCとHCPの関係を明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "球充填、面心立方、六方最密充填、形式化をHalesらの論文と照合。1998年の投稿、2005年の掲載、2014年の形式化完了を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "FCC単位胞の4球と一辺2√2rから密度π/√18を導出し数値検算。全版の式を照合。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードと図はなし。13版の数式をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Annals of Mathematicsの掲載情報とFlyspeck形式証明の論文を参照。各版の既存の広告表示とリンクを保持。"
+        }
+      },
+      "summary": "球充填密度とFCC・HCPを説明し、証明と形式化の時期を区別。有限容器への適用上の注意を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "既存の広告表示とリンクを保持。広告先の購入手続きは確認していない。"
+      ]
+    },
+    "post/ケプラー予想をわかりやすく解説/index.zh-tw.md": {
+      "source": "post/ケプラー予想をわかりやすく解説/index.md",
+      "sourceHash": "122aa67652cb1095c036a11fd5df090bd21f738c6d7ebb3562a4b9b7ee52ed69",
+      "translationHash": "ddb65f733466930414c22cab30252f88980f8590e2a4142c6a0a32b315eac02e",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。無限空間の密度上限と有限容器の制約、FCCとHCPの関係を明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "球充填、面心立方、六方最密充填、形式化をHalesらの論文と照合。1998年の投稿、2005年の掲載、2014年の形式化完了を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "FCC単位胞の4球と一辺2√2rから密度π/√18を導出し数値検算。全版の式を照合。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードと図はなし。13版の数式をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Annals of Mathematicsの掲載情報とFlyspeck形式証明の論文を参照。各版の既存の広告表示とリンクを保持。"
+        }
+      },
+      "summary": "球充填密度とFCC・HCPを説明し、証明と形式化の時期を区別。有限容器への適用上の注意を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "既存の広告表示とリンクを保持。広告先の購入手続きは確認していない。"
+      ]
+    }
+  }
+}

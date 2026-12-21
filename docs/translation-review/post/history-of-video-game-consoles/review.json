@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/history-of-video-game-consoles/index.ar.md": {
+      "source": "post/history-of-video-game-consoles/index.md",
+      "sourceHash": "3878a7cdf5c25cd8ae966088e00f39cd1be826e7c1c2b3e0e04bbd6eda652c1b",
+      "translationHash": "5c23275cf1859bf189ebe47828fdb62f96778b1f85e08949ccfa88ddaa2aaadc",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の世代、発売地域、映像出力、保存媒体と通信の説明を照合。全機種が同一機能を持つという誤解を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "PPU、スプライト、Mode 7、CD-ROM、DVD、HD、SSD、レイトレーシングの意味と各版の表記を照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。発売年、RAM容量、映像出力の数値を本文と年表で確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaid年表の年代順を確認し、13版をEdgeで描画。英語の図と初期画面を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Smithsonian、Computer History Museum、Nintendo、PlayStationの資料を参照し、全版にHTTPSリンクを追加。"
+        }
+      },
+      "summary": "AtariのRAM容量、地域別発売年、2D作品の継続、Wiiの映像出力とSSDの効果に関する説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画確認。英語の図と初期画面を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-video-game-consoles/index.de.md": {
+      "source": "post/history-of-video-game-consoles/index.md",
+      "sourceHash": "3878a7cdf5c25cd8ae966088e00f39cd1be826e7c1c2b3e0e04bbd6eda652c1b",
+      "translationHash": "a5786d5c380ab6d6c5d8ec6f7dd9fcf119f1da24ed8477da1687a6cf701e6116",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の世代、発売地域、映像出力、保存媒体と通信の説明を照合。全機種が同一機能を持つという誤解を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "PPU、スプライト、Mode 7、CD-ROM、DVD、HD、SSD、レイトレーシングの意味と各版の表記を照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。発売年、RAM容量、映像出力の数値を本文と年表で確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaid年表の年代順を確認し、13版をEdgeで描画。英語の図と初期画面を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Smithsonian、Computer History Museum、Nintendo、PlayStationの資料を参照し、全版にHTTPSリンクを追加。"
+        }
+      },
+      "summary": "AtariのRAM容量、地域別発売年、2D作品の継続、Wiiの映像出力とSSDの効果に関する説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画確認。英語の図と初期画面を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-video-game-consoles/index.en.md": {
+      "source": "post/history-of-video-game-consoles/index.md",
+      "sourceHash": "3878a7cdf5c25cd8ae966088e00f39cd1be826e7c1c2b3e0e04bbd6eda652c1b",
+      "translationHash": "e0c1da180b30f10cde0ee0a9a5610d9a2b886729ffed6b0a5aec873d7ed183c0",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の世代、発売地域、映像出力、保存媒体と通信の説明を照合。全機種が同一機能を持つという誤解を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "PPU、スプライト、Mode 7、CD-ROM、DVD、HD、SSD、レイトレーシングの意味と各版の表記を照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。発売年、RAM容量、映像出力の数値を本文と年表で確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaid年表の年代順を確認し、13版をEdgeで描画。英語の図と初期画面を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Smithsonian、Computer History Museum、Nintendo、PlayStationの資料を参照し、全版にHTTPSリンクを追加。"
+        }
+      },
+      "summary": "AtariのRAM容量、地域別発売年、2D作品の継続、Wiiの映像出力とSSDの効果に関する説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画確認。英語の図と初期画面を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-video-game-consoles/index.es.md": {
+      "source": "post/history-of-video-game-consoles/index.md",
+      "sourceHash": "3878a7cdf5c25cd8ae966088e00f39cd1be826e7c1c2b3e0e04bbd6eda652c1b",
+      "translationHash": "8c50b06fa425398e908bdae3ba8b3929626f28cc9b258e1eb469f24cdbba438a",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の世代、発売地域、映像出力、保存媒体と通信の説明を照合。全機種が同一機能を持つという誤解を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "PPU、スプライト、Mode 7、CD-ROM、DVD、HD、SSD、レイトレーシングの意味と各版の表記を照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。発売年、RAM容量、映像出力の数値を本文と年表で確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaid年表の年代順を確認し、13版をEdgeで描画。英語の図と初期画面を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Smithsonian、Computer History Museum、Nintendo、PlayStationの資料を参照し、全版にHTTPSリンクを追加。"
+        }
+      },
+      "summary": "AtariのRAM容量、地域別発売年、2D作品の継続、Wiiの映像出力とSSDの効果に関する説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画確認。英語の図と初期画面を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-video-game-consoles/index.fr.md": {
+      "source": "post/history-of-video-game-consoles/index.md",
+      "sourceHash": "3878a7cdf5c25cd8ae966088e00f39cd1be826e7c1c2b3e0e04bbd6eda652c1b",
+      "translationHash": "e38dd4a0114f70834139ff4d63434cf0b7f20e1fb7fcb5da7c64eac7a63af73c",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の世代、発売地域、映像出力、保存媒体と通信の説明を照合。全機種が同一機能を持つという誤解を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "PPU、スプライト、Mode 7、CD-ROM、DVD、HD、SSD、レイトレーシングの意味と各版の表記を照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。発売年、RAM容量、映像出力の数値を本文と年表で確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaid年表の年代順を確認し、13版をEdgeで描画。英語の図と初期画面を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Smithsonian、Computer History Museum、Nintendo、PlayStationの資料を参照し、全版にHTTPSリンクを追加。"
+        }
+      },
+      "summary": "AtariのRAM容量、地域別発売年、2D作品の継続、Wiiの映像出力とSSDの効果に関する説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画確認。英語の図と初期画面を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-video-game-consoles/index.hi.md": {
+      "source": "post/history-of-video-game-consoles/index.md",
+      "sourceHash": "3878a7cdf5c25cd8ae966088e00f39cd1be826e7c1c2b3e0e04bbd6eda652c1b",
+      "translationHash": "1d8bf1f6589635c46aaf9a155027a38bd7318ccce46b340bb840ce89e9cb21e6",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の世代、発売地域、映像出力、保存媒体と通信の説明を照合。全機種が同一機能を持つという誤解を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "PPU、スプライト、Mode 7、CD-ROM、DVD、HD、SSD、レイトレーシングの意味と各版の表記を照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。発売年、RAM容量、映像出力の数値を本文と年表で確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaid年表の年代順を確認し、13版をEdgeで描画。英語の図と初期画面を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Smithsonian、Computer History Museum、Nintendo、PlayStationの資料を参照し、全版にHTTPSリンクを追加。"
+        }
+      },
+      "summary": "AtariのRAM容量、地域別発売年、2D作品の継続、Wiiの映像出力とSSDの効果に関する説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画確認。英語の図と初期画面を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-video-game-consoles/index.id.md": {
+      "source": "post/history-of-video-game-consoles/index.md",
+      "sourceHash": "3878a7cdf5c25cd8ae966088e00f39cd1be826e7c1c2b3e0e04bbd6eda652c1b",
+      "translationHash": "456b6ef8b6c46257e1e8aab9fa9f0b4d9c0bd72490dc716a800a606f0e37919c",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の世代、発売地域、映像出力、保存媒体と通信の説明を照合。全機種が同一機能を持つという誤解を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "PPU、スプライト、Mode 7、CD-ROM、DVD、HD、SSD、レイトレーシングの意味と各版の表記を照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。発売年、RAM容量、映像出力の数値を本文と年表で確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaid年表の年代順を確認し、13版をEdgeで描画。英語の図と初期画面を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Smithsonian、Computer History Museum、Nintendo、PlayStationの資料を参照し、全版にHTTPSリンクを追加。"
+        }
+      },
+      "summary": "AtariのRAM容量、地域別発売年、2D作品の継続、Wiiの映像出力とSSDの効果に関する説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画確認。英語の図と初期画面を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-video-game-consoles/index.ko.md": {
+      "source": "post/history-of-video-game-consoles/index.md",
+      "sourceHash": "3878a7cdf5c25cd8ae966088e00f39cd1be826e7c1c2b3e0e04bbd6eda652c1b",
+      "translationHash": "1b8a18929874b09bfdfd92818d811b2f43d634311b9430e2807ae976bf32fd7b",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の世代、発売地域、映像出力、保存媒体と通信の説明を照合。全機種が同一機能を持つという誤解を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "PPU、スプライト、Mode 7、CD-ROM、DVD、HD、SSD、レイトレーシングの意味と各版の表記を照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。発売年、RAM容量、映像出力の数値を本文と年表で確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaid年表の年代順を確認し、13版をEdgeで描画。英語の図と初期画面を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Smithsonian、Computer History Museum、Nintendo、PlayStationの資料を参照し、全版にHTTPSリンクを追加。"
+        }
+      },
+      "summary": "AtariのRAM容量、地域別発売年、2D作品の継続、Wiiの映像出力とSSDの効果に関する説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画確認。英語の図と初期画面を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-video-game-consoles/index.pt.md": {
+      "source": "post/history-of-video-game-consoles/index.md",
+      "sourceHash": "3878a7cdf5c25cd8ae966088e00f39cd1be826e7c1c2b3e0e04bbd6eda652c1b",
+      "translationHash": "90640ae4b337f98e8cd144398f7623478471a1da37ebb63fcecf9415888df357",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の世代、発売地域、映像出力、保存媒体と通信の説明を照合。全機種が同一機能を持つという誤解を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "PPU、スプライト、Mode 7、CD-ROM、DVD、HD、SSD、レイトレーシングの意味と各版の表記を照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。発売年、RAM容量、映像出力の数値を本文と年表で確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaid年表の年代順を確認し、13版をEdgeで描画。英語の図と初期画面を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Smithsonian、Computer History Museum、Nintendo、PlayStationの資料を参照し、全版にHTTPSリンクを追加。"
+        }
+      },
+      "summary": "AtariのRAM容量、地域別発売年、2D作品の継続、Wiiの映像出力とSSDの効果に関する説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画確認。英語の図と初期画面を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-video-game-consoles/index.ru.md": {
+      "source": "post/history-of-video-game-consoles/index.md",
+      "sourceHash": "3878a7cdf5c25cd8ae966088e00f39cd1be826e7c1c2b3e0e04bbd6eda652c1b",
+      "translationHash": "503ecf6171149fb1a2c9991eff31fc1348b0947655f5ce36e83b36b7fd16d224",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の世代、発売地域、映像出力、保存媒体と通信の説明を照合。全機種が同一機能を持つという誤解を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "PPU、スプライト、Mode 7、CD-ROM、DVD、HD、SSD、レイトレーシングの意味と各版の表記を照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。発売年、RAM容量、映像出力の数値を本文と年表で確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaid年表の年代順を確認し、13版をEdgeで描画。英語の図と初期画面を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Smithsonian、Computer History Museum、Nintendo、PlayStationの資料を参照し、全版にHTTPSリンクを追加。"
+        }
+      },
+      "summary": "AtariのRAM容量、地域別発売年、2D作品の継続、Wiiの映像出力とSSDの効果に関する説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画確認。英語の図と初期画面を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-video-game-consoles/index.zh-cn.md": {
+      "source": "post/history-of-video-game-consoles/index.md",
+      "sourceHash": "3878a7cdf5c25cd8ae966088e00f39cd1be826e7c1c2b3e0e04bbd6eda652c1b",
+      "translationHash": "9988c1ed2f7c995e04acc09dc0dd76a217003abd368912d0bf7dcb71bbb8a143",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の世代、発売地域、映像出力、保存媒体と通信の説明を照合。全機種が同一機能を持つという誤解を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "PPU、スプライト、Mode 7、CD-ROM、DVD、HD、SSD、レイトレーシングの意味と各版の表記を照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。発売年、RAM容量、映像出力の数値を本文と年表で確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaid年表の年代順を確認し、13版をEdgeで描画。英語の図と初期画面を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Smithsonian、Computer History Museum、Nintendo、PlayStationの資料を参照し、全版にHTTPSリンクを追加。"
+        }
+      },
+      "summary": "AtariのRAM容量、地域別発売年、2D作品の継続、Wiiの映像出力とSSDの効果に関する説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画確認。英語の図と初期画面を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-video-game-consoles/index.zh-tw.md": {
+      "source": "post/history-of-video-game-consoles/index.md",
+      "sourceHash": "3878a7cdf5c25cd8ae966088e00f39cd1be826e7c1c2b3e0e04bbd6eda652c1b",
+      "translationHash": "b8b3e3fe2b635617919014001a4c63f6234b787f9150feb19c63443279959067",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の世代、発売地域、映像出力、保存媒体と通信の説明を照合。全機種が同一機能を持つという誤解を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "PPU、スプライト、Mode 7、CD-ROM、DVD、HD、SSD、レイトレーシングの意味と各版の表記を照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。発売年、RAM容量、映像出力の数値を本文と年表で確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaid年表の年代順を確認し、13版をEdgeで描画。英語の図と初期画面を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Smithsonian、Computer History Museum、Nintendo、PlayStationの資料を参照し、全版にHTTPSリンクを追加。"
+        }
+      },
+      "summary": "AtariのRAM容量、地域別発売年、2D作品の継続、Wiiの映像出力とSSDの効果に関する説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画確認。英語の図と初期画面を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-coco-chanel/index.ru.md": {
+      "source": "post/biography-coco-chanel/index.md",
+      "sourceHash": "3e4d35f3257313ea3cacff2a2e45e23d673df6c734b5ebb55bea93a34f1fd5fc",
+      "translationHash": "f116fa52c60287e602c9f2a6a0645459a0283e808115eab76eae39a900be0fc7",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Russian edition with the revised Japanese source. Corrected mother’s death and age, Aubazine chronology, uncertain Coco-name and aesthetic-origin claims, shop timeline, Beaux’s authorship of N°5, the 1926 Vogue dress context, contested wartime events, and return dating."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Russian transliteration and consistent use of Saumur, Aubazine, rue Cambon, jersey, Ernest Beaux, N°5, маленькое черное платье, высокая мода and костюм Шанель."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No formulas or mathematical claims occur; dates and ages were checked."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code occurs. Mermaid chronology was checked against the revised article; its generated SVG was not separately inspected."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Reviewed the eight references shared with Japanese: Met Museum, CHANEL biography and timeline, V&A sources, Independent wartime-history report and Cambridge University Press study. No internal article links."
+        }
+      },
+      "summary": "AI proofreading of the complete Russian translation against the revised Japanese source. Replaced unsupported hero narrative, corrected chronology, terminology and authorship, qualified contested wartime history, updated timeline and sources.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent Russian native-speaker copyedit is claimed.",
+        "Evidence applies only to the exact source and Russian translation hashes listed.",
+        "All twelve translations now have AI review records for their current hashes; Hugo rendering, deployment and live verification remain pending."
+      ]
+    }
+  }
+}

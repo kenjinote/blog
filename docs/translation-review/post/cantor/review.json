@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/cantor/index.en.md": {
+      "source": "post/cantor/index.md",
+      "sourceHash": "d42813f941c460d50f5489861be799ec1bd767f910e8dd6741d0bda2ca0bd47e",
+      "translationHash": "4c7d27dc0538b70d09b103931d797ca56e71a3d33c88b456d126cafdf6beb212",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all sections, biographical claims, the countability discussion, diagonal construction, Cantor theorem, continuum hypothesis, and conclusion against the Japanese original. Removed an added claim that Kronecker held a constructivist position, which the source does not state."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the English terms for potential/actual infinity, bijection, countability, cardinality, power set, diagonal argument, and the continuum hypothesis."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared both displayed arrays and the relations aleph-zero < continuum and |A| < |P(A)| against the source. Checked the decimal digit construction uses a choice (1 or 2) that differs from every diagonal digit."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Inspected both Mermaid diagrams and their labels. The Kronecker diagram faithfully includes the source label identifying his constructivist standpoint. No executable code examples occur; browser rendering was not performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all 17 localized internal links for Cantor, Weierstrass, Kronecker, Hilbert, the continuum hypothesis, Gödel, and the Cantor diagonal argument; all corresponding localized pages exist."
+        }
+      },
+      "summary": "Proofread the full English article against the Japanese source across all ten headings, two Mermaid diagrams, four displayed math blocks, and 17 localized internal links. No confirmed translation error remained after restoring the source-supported constructivist label in the diagram.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native English-language editor; native-speaker editorial review remains advisable.",
+        "This review checks fidelity and internal mathematical consistency, not an independent historical or foundational-mathematics fact-check of the Japanese source.",
+        "Mermaid diagrams were inspected as text but not rendered in a browser. The site has not been rebuilt or published in this task; live URL and rendered-page verification remain pending."
+      ]
+    },
+    "post/cantor/index.ar.md": {
+      "source": "post/cantor/index.md",
+      "sourceHash": "d42813f941c460d50f5489861be799ec1bd767f910e8dd6741d0bda2ca0bd47e",
+      "translationHash": "0bf13c520b78212596aa87c323f5e47d1bc2cd767f5f45094cc97388a56650c2",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all sections, biographical claims, countability, diagonal construction, Cantor theorem, continuum hypothesis, and conclusion with the Japanese source. Added the omitted Weierstrass mention and continuum-hypothesis internal link."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Replaced the ambiguous literal rendering of cardinality with قوة المجموعة (set cardinality), used الأعداد النسبية for rational numbers, and standardized one-to-one correspondence as التقابل واحد لواحد."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the two displayed arrays, the cardinal inequalities, and the decimal diagonal digit construction against the source; the digit rule always chooses a digit different from the corresponding diagonal digit."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Inspected both Mermaid diagrams and their labels. No executable code samples occur; browser rendering was not performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all nine Arabic internal links for Cantor, Weierstrass, Kronecker, Hilbert, the continuum hypothesis, and Gödel. All corresponding Arabic article files exist."
+        }
+      },
+      "summary": "Proofread the complete Arabic article against the Japanese source across all ten headings, two Mermaid diagrams, four displayed math blocks, and nine localized internal links. Improved the cardinality and rational-number terminology and restored the missing Weierstrass and continuum-hypothesis links.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native Arabic-language editor; native-speaker editorial review remains advisable.",
+        "This is a translation-fidelity and internal-consistency review, not an independent biography or set-theory fact-check of the Japanese source.",
+        "Mermaid diagrams were inspected as text but not rendered in a browser. The site has not been rebuilt or published in this task; live URL and rendered-page verification remain pending."
+      ]
+    },
+    "post/cantor/index.de.md": {
+      "source": "post/cantor/index.md",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all sections, biographical narrative, countability, diagonal argument, Cantor theorem, continuum hypothesis, and conclusion against the Japanese original. No confirmed omission or added claim found."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked German terms for potential/actual infinity, Mächtigkeit, Eins-zu-Eins-Zuordnung/Bijektion, abzählbare Unendlichkeit, Potenzmenge, Diagonalargument, and Kontinuumshypothese."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared both displayed arrays, the diagonal digit rule, aleph-zero < continuum, and |A| < |P(A)| against the source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Inspected both Mermaid diagrams and their labels; the constructivist-standpoint label is present in the Japanese source and faithfully translated. No executable code samples occur; browser rendering was not performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all 15 German internal-link occurrences across six localized targets: Cantor, Weierstrass, Kronecker, Hilbert, the continuum hypothesis, and Gödel. Each target article file exists."
+        }
+      },
+      "summary": "Proofread the full German article against the Japanese source across all ten headings, two Mermaid diagrams, four displayed math blocks, and 15 localized internal-link occurrences. No confirmed translation error remained.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native German-language editor; native-speaker editorial review remains advisable.",
+        "This review checks translation fidelity and internal consistency, not an independent historical or set-theory fact-check of the Japanese source.",
+        "Mermaid diagrams were inspected as text but not rendered in a browser. The site has not been rebuilt or published in this task; live URL and rendered-page verification remain pending."
+      ],
+      "sourceHash": "d42813f941c460d50f5489861be799ec1bd767f910e8dd6741d0bda2ca0bd47e",
+      "translationHash": "5725bb24735ac6a1e075c1cf18b957dc3323fe1fed79f04bb1f5501ab7f0f498"
+    },
+    "post/cantor/index.es.md": {
+      "source": "post/cantor/index.md",
+      "sourceHash": "d42813f941c460d50f5489861be799ec1bd767f910e8dd6741d0bda2ca0bd47e",
+      "translationHash": "3fb3a33da1122dd773cbf01aec84628378ec2b0fcd79e9f9916b5460000be00e",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all sections, the biographical narrative, countability discussion, diagonal construction, Cantor theorem, continuum hypothesis, and conclusion with the Japanese source. Improved several literal or awkward sentences while preserving the meaning."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Spanish mathematical terminology for infinito potencial/actual, cardinalidad, correspondencia uno a uno/biyección, conjunto infinito numerable, conjunto potencia, argumento diagonal, and hipótesis del continuo."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared both displayed arrays, the diagonal digit rule, aleph-zero < continuum, and |A| < |P(A)| against the source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Inspected both Mermaid diagrams and labels; the constructivist-standpoint label matches the source. No executable code examples occur; browser rendering was not performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all 15 Spanish internal-link occurrences across 6 localized targets; every target article file exists."
+        }
+      },
+      "summary": "Proofread the full Spanish article against the Japanese source across all ten headings, two Mermaid diagrams, four displayed math blocks, and 15 localized internal-link occurrences. Improved wording in the opening, diagonal argument setup, and diagram labels.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native Spanish-language editor; native-speaker editorial review remains advisable.",
+        "This review checks translation fidelity and internal consistency, not an independent historical or set-theory fact-check of the Japanese source.",
+        "Mermaid diagrams were inspected as text but not rendered in a browser. The site has not been rebuilt or published in this task; live URL and rendered-page verification remain pending."
+      ]
+    },
+    "post/cantor/index.fr.md": {
+      "source": "post/cantor/index.md",
+      "sourceHash": "d42813f941c460d50f5489861be799ec1bd767f910e8dd6741d0bda2ca0bd47e",
+      "translationHash": "8923292aec19927c5970d8892a0a9adae09b68bbf47385dfa8c8070f55930c7f",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all sections, biographical narrative, countability discussion, diagonal construction, Cantor theorem, continuum hypothesis, and conclusion with the Japanese source. Revised literal or awkward phrasing while preserving meaning."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked French mathematical terminology for infini potentiel/actuel, cardinalité, correspondance biunivoque/bijection, ensemble infini dénombrable, ensemble des parties, argument diagonal, and hypothèse du continu."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared both displayed arrays, the diagonal digit rule, aleph-zero < continuum, and |A| < |P(A)| against the source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Inspected both Mermaid diagrams and labels; the constructivist-standpoint label matches the source. No executable code examples occur; browser rendering was not performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all 15 French internal-link occurrences across 6 localized targets; every target article file exists."
+        }
+      },
+      "summary": "Proofread the full French article against the Japanese source across all ten headings, two Mermaid diagrams, four displayed math blocks, and 15 localized internal-link occurrences. Improved French phrasing in the introduction, diagonal-argument explanation, and continuum-hypothesis sentence.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native French-language editor; native-speaker editorial review remains advisable.",
+        "This review checks translation fidelity and internal consistency, not an independent historical or set-theory fact-check of the Japanese source.",
+        "Mermaid diagrams were inspected as text but not rendered in a browser. The site has not been rebuilt or published in this task; live URL and rendered-page verification remain pending."
+      ]
+    },
+    "post/cantor/index.hi.md": {
+      "source": "post/cantor/index.md",
+      "sourceHash": "d42813f941c460d50f5489861be799ec1bd767f910e8dd6741d0bda2ca0bd47e",
+      "translationHash": "6386a1cc5d501834295dcaa283076718a0755432a64b9f7345b159e5c9cfe796",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all sections and the biographical narrative, countability discussion, diagonal construction, Cantor theorem, continuum hypothesis, and conclusion with the Japanese original. Improved awkward wording and added omitted localized internal links for Weierstrass, Kronecker, and the continuum hypothesis."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Hindi mathematical terms for potential/actual infinity, समुच्चय, कार्डिनैलिटी, एक-से-एक पत्राचार/बाइजेक्शन, गणनीय अनंत, घात समुच्चय, and विकर्ण तर्क; clarified घात समुच्चय (पावर सेट) on first use."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared both displayed arrays, the diagonal digit rule, aleph-zero < continuum, and |A| < |P(A)| against the source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Inspected both Mermaid diagrams and labels; the constructivist-standpoint label matches the Japanese source. No executable code samples occur; browser rendering was not performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all 13 Hindi internal-link occurrences across 6 localized targets (Cantor, Weierstrass, Kronecker, Hilbert, Gödel, and the continuum hypothesis); every target article file exists."
+        }
+      },
+      "summary": "Proofread the full Hindi article against the Japanese source across all ten headings, two Mermaid diagrams, four displayed math blocks, and 13 localized internal-link occurrences. Improved cardinality comparisons and terminology and restored three missing localized internal links.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native Hindi-language editor; native-speaker editorial review remains advisable.",
+        "This review checks translation fidelity and internal consistency, not an independent historical or set-theory fact-check of the Japanese source.",
+        "Mermaid diagrams were inspected as text but not rendered in a browser. The site has not been rebuilt or published in this task; live URL and rendered-page verification remain pending."
+      ]
+    },
+    "post/cantor/index.id.md": {
+      "source": "post/cantor/index.md",
+      "sourceHash": "d42813f941c460d50f5489861be799ec1bd767f910e8dd6741d0bda2ca0bd47e",
+      "translationHash": "be0c0743a0ad7ee3bb1d4a1614fed5126e972d16c7ec2a6ae1b63753fb78f387",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all sections, biographical narrative, countability discussion, diagonal construction, Cantor theorem, continuum hypothesis, and conclusion with the Japanese source. Improved literal phrasing and corrected translations of strict cardinality inequalities."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Indonesian terms for ketakterhinggaan potensial/aktual, kardinalitas, korespondensi satu-ke-satu/bijeksi, himpunan terhitung, himpunan kuasa, and argumen diagonal."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared both displayed arrays, diagonal digit rule, aleph-zero < continuum, and |A| < |P(A)| against the source; made strict-greater wording explicit in prose."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Inspected both Mermaid diagrams and labels; the constructivist-standpoint label matches the Japanese source. No executable code samples occur; browser rendering was not performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all 15 Indonesian internal-link occurrences across 6 localized targets (Cantor, Weierstrass, Kronecker, Hilbert, continuum hypothesis, and Gödel); every target article file exists."
+        }
+      },
+      "summary": "Proofread the full Indonesian article against the Japanese source across all ten headings, two Mermaid diagrams, four displayed math blocks, and 15 localized internal-link occurrences. Improved literal prose and clarified strict inequality terminology.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native Indonesian-language editor; native-speaker editorial review remains advisable.",
+        "This review checks translation fidelity and internal consistency, not an independent historical or set-theory fact-check of the Japanese source.",
+        "Mermaid diagrams were inspected as text but not rendered in a browser. The site has not been rebuilt or published in this task; live URL and rendered-page verification remain pending."
+      ]
+    },
+    "post/cantor/index.ko.md": {
+      "source": "post/cantor/index.md",
+      "sourceHash": "d42813f941c460d50f5489861be799ec1bd767f910e8dd6741d0bda2ca0bd47e",
+      "translationHash": "ac63a6c7574ac8e4a0a7caa8842fb55b5ff8d2954a669a3546306124125aa87b",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all sections, biographical narrative, countability discussion, diagonal argument, Cantor theorem, continuum hypothesis, and conclusion with the Japanese original. No confirmed omission found."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Korean terminology for 잠재적 무한/실제적 무한, 기수, 일대일 대응/전단사, 가산 무한, 멱집합, 대각선 논법, and 연속체 가설; clarified the actual-infinity term."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared both displayed arrays, the diagonal digit rule, aleph-zero < continuum, and |A| < |P(A)| against the source. Clarified all strict-cardinality comparisons as 엄격히 더 큰."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Inspected both Mermaid diagrams and labels; the constructivist-position label matches the Japanese source. No executable code samples occur; browser rendering was not performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all 13 Korean internal-link occurrences across 6 localized targets; each corresponding article file exists."
+        }
+      },
+      "summary": "Proofread the full Korean article against the Japanese source across all ten headings, two Mermaid diagrams, four displayed math blocks, and 13 localized internal-link occurrences. Standardized the actual-infinity term and made strict cardinality comparisons explicit.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native Korean-language editor; native-speaker editorial review remains advisable.",
+        "This review checks translation fidelity and internal consistency, not an independent historical or set-theory fact-check of the Japanese source.",
+        "Mermaid diagrams were inspected as text but not rendered in a browser. The site has not been rebuilt or published in this task; live URL and rendered-page verification remain pending."
+      ]
+    },
+    "post/cantor/index.pt.md": {
+      "source": "post/cantor/index.md",
+      "sourceHash": "d42813f941c460d50f5489861be799ec1bd767f910e8dd6741d0bda2ca0bd47e",
+      "translationHash": "b035aaf0e8a8a5e355043604b1e115acdd4cdaf771b533ceeb5b58c32174225e",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all sections, biographical narrative, countability discussion, diagonal construction, Cantor theorem, continuum hypothesis, and conclusion with the Japanese source. Replaced literal or awkward phrases while preserving meaning."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Portuguese mathematical terminology for infinito potencial/atual, cardinalidade, correspondência biunívoca/bijeção, conjunto infinito enumerável, conjunto das partes, diagonalização, and hipótese do contínuo."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared both displayed arrays, the diagonal digit rule, aleph-zero < continuum, and |A| < |P(A)| against the source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Inspected both Mermaid diagrams and labels; the constructivist-standpoint label matches the Japanese source. No executable code examples occur; browser rendering was not performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all 17 Portuguese internal-link occurrences across 7 localized targets; all corresponding article files exist, including the contextual Cantor diagonal argument link."
+        }
+      },
+      "summary": "Proofread the full Portuguese article against the Japanese source across all ten headings, two Mermaid diagrams, four displayed math blocks, and 17 localized internal-link occurrences. Improved literal prose and aligned the diagonal argument and power-set diagram wording.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native Portuguese-language editor; native-speaker editorial review remains advisable.",
+        "This review checks translation fidelity and internal consistency, not an independent historical or set-theory fact-check of the Japanese source.",
+        "Mermaid diagrams were inspected as text but not rendered in a browser. The site has not been rebuilt or published in this task; live URL and rendered-page verification remain pending."
+      ]
+    },
+    "post/cantor/index.ru.md": {
+      "source": "post/cantor/index.md",
+      "sourceHash": "d42813f941c460d50f5489861be799ec1bd767f910e8dd6741d0bda2ca0bd47e",
+      "translationHash": "95a15ae3ed8b40adf0e06e1cc313d55afece88aaa73254c1cedf2e01116e705c",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all sections, biography, countability discussion, diagonal construction, Cantor theorem, continuum hypothesis, and conclusion with the Japanese source. Corrected a cardinality-term typo and restored the omitted localized Gödel link."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Russian terms for потенциальная/актуальная бесконечность, мощность множества, взаимно однозначное соответствие/биекция, счётная бесконечность, булеан, диагональный аргумент, and континуум-гипотеза."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared both displayed arrays, diagonal digit rule, aleph-zero < continuum, and |A| < |P(A)| against the source; verified the prose preserves strict inequality."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Inspected both Mermaid diagrams and labels; the constructivist-position label matches the Japanese source. No executable code samples occur; browser rendering was not performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all 10 Russian internal-link occurrences across 6 localized targets; every target article file exists."
+        }
+      },
+      "summary": "Proofread the full Russian article against the Japanese source across all ten headings, two Mermaid diagrams, four displayed math blocks, and 10 localized internal-link occurrences. Fixed a typo and added the missing Russian Gödel link.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native Russian-language editor; native-speaker editorial review remains advisable.",
+        "This review checks translation fidelity and internal consistency, not an independent historical or set-theory fact-check of the Japanese source.",
+        "Mermaid diagrams were inspected as text but not rendered in a browser. The site has not been rebuilt or published in this task; live URL and rendered-page verification remain pending."
+      ]
+    },
+    "post/cantor/index.zh-cn.md": {
+      "source": "post/cantor/index.md",
+      "sourceHash": "d42813f941c460d50f5489861be799ec1bd767f910e8dd6741d0bda2ca0bd47e",
+      "translationHash": "8918ae03eb70751ecbade7ed6acd9b7068d2267d18236432d59856b92fc03da4",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all sections, biography, countability discussion, diagonal construction, Cantor theorem, continuum hypothesis, and conclusion against the Japanese original. Repaired a malformed nested internal link and made the strict cardinal comparison wording explicit."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Simplified Chinese terms for 潜无穷/实无穷, 基数, 一一对应/双射, 可数无穷, 幂集, 对角线论证, and 连续统假设."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared both displayed arrays, diagonal digit rule, aleph-zero < continuum, and |A| < |P(A)| against the source; preserved strict inequality in prose."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Inspected both Mermaid diagrams and labels; the 构造主义立场 label matches the Japanese source. No executable code examples occur; browser rendering was not performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all 12 Simplified Chinese internal-link occurrences across 6 localized targets; each target article file exists."
+        }
+      },
+      "summary": "Proofread the full Simplified Chinese article against the Japanese source across all ten headings, two Mermaid diagrams, four displayed math blocks, and 12 localized internal-link occurrences. Fixed the nested Kronecker link markup and clarified strict cardinality wording.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native Simplified Chinese-language editor; native-speaker editorial review remains advisable.",
+        "This review checks translation fidelity and internal consistency, not an independent historical or set-theory fact-check of the Japanese source.",
+        "Mermaid diagrams were inspected as text but not rendered in a browser. The site has not been rebuilt or published in this task; live URL and rendered-page verification remain pending."
+      ]
+    },
+    "post/cantor/index.zh-tw.md": {
+      "source": "post/cantor/index.md",
+      "sourceHash": "d42813f941c460d50f5489861be799ec1bd767f910e8dd6741d0bda2ca0bd47e",
+      "translationHash": "089baef85be1a6a2a19237a8ed2177699286e13d38b7f99506b0167250e894ef",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all sections, biography, countability discussion, diagonal construction, Cantor theorem, continuum hypothesis, and conclusion with the Japanese original. Fixed nested link markup and a Simplified-character typo in the Traditional Chinese prose."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Traditional Chinese terms for 潛無窮/實無窮, 基數, 一一對應/雙射, 可數無窮, 冪集, 對角線論證, and 連續統假設."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared both displayed arrays, diagonal digit rule, aleph-zero < continuum, and |A| < |P(A)| against the source; clarified the strict cardinality inequality in prose."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Inspected both Mermaid diagrams and labels; the 構造主義立場 label matches the Japanese source. No executable code examples occur; browser rendering was not performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all 12 Traditional Chinese internal-link occurrences across 6 localized targets; each target article file exists."
+        }
+      },
+      "summary": "Proofread the full Traditional Chinese article against the Japanese source across all ten headings, two Mermaid diagrams, four displayed math blocks, and 12 localized internal-link occurrences. Fixed the malformed Kronecker link and one Simplified-character typo, and clarified strict cardinality wording.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native Traditional Chinese-language editor; native-speaker editorial review remains advisable.",
+        "This review checks translation fidelity and internal consistency, not an independent historical or set-theory fact-check of the Japanese source.",
+        "Mermaid diagrams were inspected as text but not rendered in a browser. The site has not been rebuilt or published in this task; live URL and rendered-page verification remain pending."
+      ]
+    }
+  }
+}

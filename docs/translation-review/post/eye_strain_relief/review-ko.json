@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/eye_strain_relief/index.ko.md": {
+      "reviewKind": "ai",
+      "source": "post/eye_strain_relief/index.md",
+      "sourceHash": "853c55acea4fffa4e974c1c228e0b47d241f329714cde38a0780db6ff5964c0c",
+      "translationHash": "5aaa8b966556dc57660d726c284307241c9b6d73af1e6c87daf6c296038cc498",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "한국어 전체를 개정된 일본어 원문과 장·절별로 대조. 증상·요인, 청색광, 색수차, 근거리 조절, PWM, 주사율, 명암비, 색 관리, 야간 설정, 조명, E-Ink, 자세, 휴식, 결론의 의미를 확인하고 근거가 부족한 건강 효과와 인과 단정을 수정."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "디지털 눈 피로/CVS, 색수차, 조절 수요, PWM/시간적 광량 변조, ICC 프로필, E-Ink, 20-20-20 규칙과 제목·절 제목의 표현을 원문과 대조하고 보장적 표현을 완화."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Planck-Einstein 광자 에너지, Cauchy 분산 근사, A≈1/d와 거리 예시, PWM 듀티비 모델, tanθ=h/d와 60cm/15° 계산을 확인. 적용 범위를 덧붙이고 부적절한 Weber-Fechner 식을 제거."
+        },
+        "code": {
+          "status": "checked",
+          "note": "선택적 휴식 알림 Tkinter 예제를 검토하고 after/mainloop 기반 비차단 구현으로 수정. 원인 관계도, 색상 설정 시퀀스, 조명 조정 Mermaid 그림 3개를 원문에 맞춰 확인."
+        },
+        "links": {
+          "status": "checked",
+          "note": "한국어 Cauchy 내부 번역 페이지의 존재를 확인. AAO, Cochrane, 유럽연합 집행위원회 SCHEER, OSHA, AOA 자료 5건의 인용 내용과 링크를 대조. 외부 URL의 전수 접속성 및 생성 HTML 클릭 동작은 확인하지 않음."
+        }
+      },
+      "summary": "개정 일본어 원문과 전체를 비교해 청색광의 망막 산화 손상, 화면 색수차로 인한 초점 이동, 모양체근 경련, 저주파 PWM에 따른 메스꺼움, 120Hz 이상에서의 피로 감소 등 근거 없는 단정을 수정. 원인 비율 원그래프와 가공된 스펙트럼 도표를 제거하고 개념도, 색 관리, 야간 설정, ScreenBar/E-Ink 설명, 자세와 휴식, Tkinter 예제를 갱신. 참고 자료 5건 추가.",
+      "limitations": [
+        "검토자는 Codex (AI)이며 한국어 모어 화자의 편집 교정은 수행하지 않음.",
+        "외부 URL 전수 접속성, 생성 HTML의 그림·링크 렌더링, 빌드, 공개, 공개 후 확인은 미완료."
+      ]
+    }
+  }
+}

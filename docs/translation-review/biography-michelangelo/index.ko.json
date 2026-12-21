@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-michelangelo/index.ko.md": {
+      "source": "post/biography-michelangelo/index.md",
+      "sourceHash": "199f66d21efc42baa5a5860af7d7d5f9d90d643356591c83b5a88cefd63084e3",
+      "translationHash": "69e3075bf302507cb6676c66f49c0ecb30bea6e3682acda7210685f7a42338ea",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete article prose, claims, quotation attribution, dates, and the six-section argument structure against Japanese; the inaccurate supine posture was corrected and the motto attribution qualified."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized names and art terms for Michelangelo, the Medici, Pietà, David, Sistine Chapel, Genesis, The Last Judgment, Neoplatonism, unfinished Slaves/Prisoners, figura serpentinata, and Mannerism, including their diagram labels."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations or mathematical derivations occur; dates and ages were compared as prose details."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code occurs. The only fenced block is a conceptual Mermaid relationship diagram; all localized node labels were checked."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The Japanese source and all translations contain no Markdown links, so there were no article link targets to validate."
+        }
+      },
+      "summary": "Compared the complete prose and conceptual Mermaid diagram with the Japanese source. Confirmed the shared chronology and named works, and updated the account of the Sistine Chapel painting posture to describe work from scaffolding with the head tilted back, consistent with the cited restoration account. Changed the “Ancora imparo” wording to state that it is attributed to Michelangelo but is not securely verified as his own words. Removed the duplicate date from all editions and completed the truncated English and Hindi descriptions.",
+      "limitations": [
+        "AI-only proofreading; no native-speaker, professional translator, or art historian independently reviewed any language edition.",
+        "Historical source claims were checked only where directly noted in source-notes.md; the full biography and art-historical interpretation were not independently fact-checked.",
+        "The isolated Hugo staging build passed. No publication was performed, and public rendering/post-publication verification remain pending."
+      ]
+    }
+  }
+}

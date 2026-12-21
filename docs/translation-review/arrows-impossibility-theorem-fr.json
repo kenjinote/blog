@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/arrows-impossibility-theorem/index.fr.md": {
+      "source": "post/arrows-impossibility-theorem/index.md",
+      "sourceHash": "805d0da79e557003f3d113bb79a744aa62f82c293e938cf505f3d294f901882c",
+      "translationHash": "c1476b8a2c6ea70633f64328b7a94f2ef3a103c385ba6bcfc9b57404349d9633",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Reviewed the French translation against the full Japanese source, including the fairness criteria, Condorcet cycle, Borda calculation, formal expressions, diagrams, and localized links. Corrected the voter threshold, malformed prerequisite notation, French IIA terminology, aggregation wording, dictatorship phrasing, and preference-acceptability terminology. Duplicate publication-date metadata was removed in this reviewed revision; the article body is unchanged.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the introduction, all six second-level sections, seven subsections, worked examples, and conclusion; no sections were omitted. Removed the erroneous duplicate date added by the 2026-09-24 batch update; retained the prior, source-backed publication date. Article text was unchanged."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked French terms for domaine non restreint, principe de Pareto/unanimité, indépendance vis-à-vis des alternatives non pertinentes, non-dictature, paradoxe de Condorcet, and méthode Borda."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the social welfare function definitions, all four Arrow conditions, the two-voter and three-alternative threshold, the theorem implication, and each Borda score; arithmetic and conclusions match the source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all three Mermaid diagrams for the fairness criteria, Condorcet cycle, and logical consequence. No executable code occurs."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all seven French-route Markdown links; added localized theorem links in the introduction, section heading, and formalization section."
+        }
+      },
+      "limitations": [
+        "AI review by Codex, not human proofreading; a native French editor may refine style and specialist terminology.",
+        "The voter threshold was checked against the formal statement in the Japanese source and a formal proof for two individuals and three alternatives; other historical claims were compared with the source, not independently fact-checked.",
+        "This is locale 5 of 12 for the article; 7 locales remain. Publication verification is pending; no deployment was performed."
+      ]
+    }
+  }
+}

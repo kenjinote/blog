@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/augmented-reality-ar-virtual-reality-vr/index.de.md": {
+      "source": "post/augmented-reality-ar-virtual-reality-vr/index.md",
+      "sourceHash": "3f631f2ad3e44059a72cf26855e767056368b4c8b79e8560cbe44aa4d3f93108",
+      "translationHash": "32200037265e7f84fdca153c582ca2d190f537e617a03f729f88cb42afbde9f5",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Reviewed the German translation against Japanese and corrected overstatements in stereo-rendering savings, motion-to-photon thresholds, ATW/ASW effects, LiDAR-based SLAM, foveated rendering, VRS, and visual-quality guarantees. Section structure and both diagrams match.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the introduction, all four technical sections and conclusion. Preserved binocular disparity, stereo rendering, motion-to-photon latency, simulator sickness, ATW/ASW, visual-inertial SLAM, foveated rendering, and their constraints; qualified implementation-dependent claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked German technical terms for Stereo-Rendering, Motion-to-Photon-Latenz, vestibuläres System, Asynchronous Timewarp, Asynchronous Spacewarp, visuell-inertiales SLAM, IMU, LiDAR, Foveated Rendering, Eye-Tracking, and Variable Rate Shading."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "Neither source nor German article contains displayed equations or mathematical derivations; numerical and performance claims were reviewed and qualified."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "Neither source nor German article contains executable code. Both Mermaid diagrams were checked under links."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared the stereo-rendering and SLAM Mermaid diagrams; both preserve the source flow. Neither article body contains Markdown hyperlinks."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native German editor proofread the prose.",
+        "Hardware and vendor behavior were checked against the Japanese source but not independently verified against current primary documentation.",
+        "No deployment or post-publication verification was performed."
+      ]
+    }
+  }
+}

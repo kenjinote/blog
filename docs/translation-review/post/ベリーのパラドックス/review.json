@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/ベリーのパラドックス/index.ar.md": {
+      "source": "post/ベリーのパラドックス/index.md",
+      "sourceHash": "b12fbf7f58747b71635d5775b01260e9f4cadea9a408823747b214ac15105385",
+      "translationHash": "9b45033350d372d6bceeedddfd31a94d77467366944558cd1bad8a4eb48d38a9",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で正整数の命名と自己言及を照合。文字数の誤り、ラッセルによる帰属の記述を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "文字、モーラ、英語の音節と定義対象の言語を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "十九文字以内で表せない最小の整数は16文字。仮名例は28文字または25モーラ、ひゃくの10ぶんの1は10文字と再計数。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版のMermaid図と数式をEdgeで確認。英語図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ラッセル1908年論文の原文へのリンクを追加。"
+        }
+      },
+      "summary": "仮名の文字数とモーラ数を修正し、正整数の前提とラッセルによる帰属を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/ベリーのパラドックス/index.de.md": {
+      "source": "post/ベリーのパラドックス/index.md",
+      "sourceHash": "b12fbf7f58747b71635d5775b01260e9f4cadea9a408823747b214ac15105385",
+      "translationHash": "c12902019ea0f8864b159ffcb7513d0520f7fa4c74c93b40215b273b47364b15",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で正整数の命名と自己言及を照合。文字数の誤り、ラッセルによる帰属の記述を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "文字、モーラ、英語の音節と定義対象の言語を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "十九文字以内で表せない最小の整数は16文字。仮名例は28文字または25モーラ、ひゃくの10ぶんの1は10文字と再計数。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版のMermaid図と数式をEdgeで確認。英語図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ラッセル1908年論文の原文へのリンクを追加。"
+        }
+      },
+      "summary": "仮名の文字数とモーラ数を修正し、正整数の前提とラッセルによる帰属を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/ベリーのパラドックス/index.en.md": {
+      "source": "post/ベリーのパラドックス/index.md",
+      "sourceHash": "b12fbf7f58747b71635d5775b01260e9f4cadea9a408823747b214ac15105385",
+      "translationHash": "1b27ba4b3b9db97383a33b531adb4f0642f5451395893c37885701c21f2aaed6",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で正整数の命名と自己言及を照合。文字数の誤り、ラッセルによる帰属の記述を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "文字、モーラ、英語の音節と定義対象の言語を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "十九文字以内で表せない最小の整数は16文字。仮名例は28文字または25モーラ、ひゃくの10ぶんの1は10文字と再計数。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版のMermaid図と数式をEdgeで確認。英語図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ラッセル1908年論文の原文へのリンクを追加。"
+        }
+      },
+      "summary": "仮名の文字数とモーラ数を修正し、正整数の前提とラッセルによる帰属を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/ベリーのパラドックス/index.es.md": {
+      "source": "post/ベリーのパラドックス/index.md",
+      "sourceHash": "b12fbf7f58747b71635d5775b01260e9f4cadea9a408823747b214ac15105385",
+      "translationHash": "dc1c0f9813f001930f00322d535deacd24d0e3dd05954976acdb89d8023fdb0b",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で正整数の命名と自己言及を照合。文字数の誤り、ラッセルによる帰属の記述を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "文字、モーラ、英語の音節と定義対象の言語を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "十九文字以内で表せない最小の整数は16文字。仮名例は28文字または25モーラ、ひゃくの10ぶんの1は10文字と再計数。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版のMermaid図と数式をEdgeで確認。英語図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ラッセル1908年論文の原文へのリンクを追加。"
+        }
+      },
+      "summary": "仮名の文字数とモーラ数を修正し、正整数の前提とラッセルによる帰属を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/ベリーのパラドックス/index.fr.md": {
+      "source": "post/ベリーのパラドックス/index.md",
+      "sourceHash": "b12fbf7f58747b71635d5775b01260e9f4cadea9a408823747b214ac15105385",
+      "translationHash": "1911010de25e753f5d839533940f47f16cf26a75c89d29e70111e91e2f32bdf2",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で正整数の命名と自己言及を照合。文字数の誤り、ラッセルによる帰属の記述を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "文字、モーラ、英語の音節と定義対象の言語を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "十九文字以内で表せない最小の整数は16文字。仮名例は28文字または25モーラ、ひゃくの10ぶんの1は10文字と再計数。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版のMermaid図と数式をEdgeで確認。英語図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ラッセル1908年論文の原文へのリンクを追加。"
+        }
+      },
+      "summary": "仮名の文字数とモーラ数を修正し、正整数の前提とラッセルによる帰属を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/ベリーのパラドックス/index.hi.md": {
+      "source": "post/ベリーのパラドックス/index.md",
+      "sourceHash": "b12fbf7f58747b71635d5775b01260e9f4cadea9a408823747b214ac15105385",
+      "translationHash": "f1766d11e1c176b435b7bee69c7cce77b6be553f7ea99c0634f95833f3dd693f",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で正整数の命名と自己言及を照合。文字数の誤り、ラッセルによる帰属の記述を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "文字、モーラ、英語の音節と定義対象の言語を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "十九文字以内で表せない最小の整数は16文字。仮名例は28文字または25モーラ、ひゃくの10ぶんの1は10文字と再計数。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版のMermaid図と数式をEdgeで確認。英語図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ラッセル1908年論文の原文へのリンクを追加。"
+        }
+      },
+      "summary": "仮名の文字数とモーラ数を修正し、正整数の前提とラッセルによる帰属を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/ベリーのパラドックス/index.id.md": {
+      "source": "post/ベリーのパラドックス/index.md",
+      "sourceHash": "b12fbf7f58747b71635d5775b01260e9f4cadea9a408823747b214ac15105385",
+      "translationHash": "97a37446d663959c6663f79b114440e2f588ef55e70c860fb27f627de8b493d7",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で正整数の命名と自己言及を照合。文字数の誤り、ラッセルによる帰属の記述を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "文字、モーラ、英語の音節と定義対象の言語を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "十九文字以内で表せない最小の整数は16文字。仮名例は28文字または25モーラ、ひゃくの10ぶんの1は10文字と再計数。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版のMermaid図と数式をEdgeで確認。英語図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ラッセル1908年論文の原文へのリンクを追加。"
+        }
+      },
+      "summary": "仮名の文字数とモーラ数を修正し、正整数の前提とラッセルによる帰属を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/ベリーのパラドックス/index.ko.md": {
+      "source": "post/ベリーのパラドックス/index.md",
+      "sourceHash": "b12fbf7f58747b71635d5775b01260e9f4cadea9a408823747b214ac15105385",
+      "translationHash": "f071404353e05c8ac0109ea9c243ebbac840397c91900bd8fbcdbcd4186a70b3",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で正整数の命名と自己言及を照合。文字数の誤り、ラッセルによる帰属の記述を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "文字、モーラ、英語の音節と定義対象の言語を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "十九文字以内で表せない最小の整数は16文字。仮名例は28文字または25モーラ、ひゃくの10ぶんの1は10文字と再計数。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版のMermaid図と数式をEdgeで確認。英語図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ラッセル1908年論文の原文へのリンクを追加。"
+        }
+      },
+      "summary": "仮名の文字数とモーラ数を修正し、正整数の前提とラッセルによる帰属を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/ベリーのパラドックス/index.pt.md": {
+      "source": "post/ベリーのパラドックス/index.md",
+      "sourceHash": "b12fbf7f58747b71635d5775b01260e9f4cadea9a408823747b214ac15105385",
+      "translationHash": "1855162aac7f1ef2d6225aa0abe9dc21c905c17d7e6372bec163b727a291d135",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で正整数の命名と自己言及を照合。文字数の誤り、ラッセルによる帰属の記述を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "文字、モーラ、英語の音節と定義対象の言語を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "十九文字以内で表せない最小の整数は16文字。仮名例は28文字または25モーラ、ひゃくの10ぶんの1は10文字と再計数。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版のMermaid図と数式をEdgeで確認。英語図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ラッセル1908年論文の原文へのリンクを追加。"
+        }
+      },
+      "summary": "仮名の文字数とモーラ数を修正し、正整数の前提とラッセルによる帰属を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/ベリーのパラドックス/index.ru.md": {
+      "source": "post/ベリーのパラドックス/index.md",
+      "sourceHash": "b12fbf7f58747b71635d5775b01260e9f4cadea9a408823747b214ac15105385",
+      "translationHash": "2b6ee9338fc567c25f1da8b2560f2b60912729f9640f0b65bd7447b9a822db61",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で正整数の命名と自己言及を照合。文字数の誤り、ラッセルによる帰属の記述を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "文字、モーラ、英語の音節と定義対象の言語を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "十九文字以内で表せない最小の整数は16文字。仮名例は28文字または25モーラ、ひゃくの10ぶんの1は10文字と再計数。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版のMermaid図と数式をEdgeで確認。英語図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ラッセル1908年論文の原文へのリンクを追加。"
+        }
+      },
+      "summary": "仮名の文字数とモーラ数を修正し、正整数の前提とラッセルによる帰属を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/ベリーのパラドックス/index.zh-cn.md": {
+      "source": "post/ベリーのパラドックス/index.md",
+      "sourceHash": "b12fbf7f58747b71635d5775b01260e9f4cadea9a408823747b214ac15105385",
+      "translationHash": "fbf4ee513fcbd86d84ea3802d63c027aaa10b1425522fed7999838ae639315c9",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で正整数の命名と自己言及を照合。文字数の誤り、ラッセルによる帰属の記述を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "文字、モーラ、英語の音節と定義対象の言語を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "十九文字以内で表せない最小の整数は16文字。仮名例は28文字または25モーラ、ひゃくの10ぶんの1は10文字と再計数。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版のMermaid図と数式をEdgeで確認。英語図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ラッセル1908年論文の原文へのリンクを追加。"
+        }
+      },
+      "summary": "仮名の文字数とモーラ数を修正し、正整数の前提とラッセルによる帰属を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/ベリーのパラドックス/index.zh-tw.md": {
+      "source": "post/ベリーのパラドックス/index.md",
+      "sourceHash": "b12fbf7f58747b71635d5775b01260e9f4cadea9a408823747b214ac15105385",
+      "translationHash": "db098adbbe78c7e835115a17e86db983c90affb62bb75c854d5eae9a59305d54",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で正整数の命名と自己言及を照合。文字数の誤り、ラッセルによる帰属の記述を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "文字、モーラ、英語の音節と定義対象の言語を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "十九文字以内で表せない最小の整数は16文字。仮名例は28文字または25モーラ、ひゃくの10ぶんの1は10文字と再計数。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版のMermaid図と数式をEdgeで確認。英語図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ラッセル1908年論文の原文へのリンクを追加。"
+        }
+      },
+      "summary": "仮名の文字数とモーラ数を修正し、正整数の前提とラッセルによる帰属を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    }
+  }
+}

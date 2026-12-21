@@ -1,0 +1,596 @@
+{
+  "version": 1,
+  "article": "post/finance-fx-algo/index.md",
+  "reviewer": "Codex (AI)",
+  "reviewedAt": "2026-12-15",
+  "reviews": {
+    "post/finance-fx-algo/index.ar.md": {
+      "source": "post/finance-fx-algo/index.md",
+      "sourceHash": "954d9c9dfb7b692ba704c22c611e6cd754e454032bc7937d3302134231c99591",
+      "translationHash": "d14638d15f4840ccb3cd77a6d2ad9695e5b658a4cdbffcdc597f65d5b32aab90",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete localized article against the revised Japanese source: seven numbered sections, conclusion and references. Checked the distinction between global OTC FX and retail margin products, venue fragmentation, the 1971–1973 transition, Japan-specific retail timeline and risk, algorithm/HFT scope, and the multicausal 2016 sterling event."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the ar edition for consistent distinctions among FX market, OTC trading, bilateral dealing, internalization, margin/leverage, algorithmic execution, HFT and colocation. Specialized locale wording still merits native-language editorial review."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no mathematical equations or numerical derivations. Dates, survey turnover and event percentage claims were checked against the cited institutional sources and source edition."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Checked the one Mermaid flowchart against the prose: it depicts bilateral dealer trading and multiple venue-specific order books leading to a fragmented OTC market. No executable code sample occurs."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed parity of all 9 bibliography URLs across all thirteen editions and in each generated page. References cover BIS FX turnover/execution, Bretton Woods transition, Japan FX rules and the 2016 sterling event. URL presence does not certify future availability or every linked page detail."
+        }
+      },
+      "summary": "Full-scope AI alignment review of this translation against the current Japanese source. Corrected claims around market centralization, turnover, historical transition, retail regulation, algorithmic trading and the sterling flash event; aligned the diagram and bibliography.",
+      "limitations": [
+        "AI review is not native-speaker proofreading or specialist financial editorial sign-off.",
+        "No human language-editor confirmation is recorded.",
+        "Isolated Hugo output was structurally checked; browser-executed visual inspection of the Mermaid rendering was not completed.",
+        "No public deployment or post-publication parity check was performed."
+      ],
+      "sources": [
+        "https://www.bis.org/media-releases/20250930-global-fx-trading-hits-96-trillion-day-april-2025-and-otc-interest-rate-derivatives-surge-79",
+        "https://www.bis.org/publications/qr-202512/fx-trade-execution-landscape-through-prism-2025-bis-triennial-survey",
+        "https://history.state.gov/milestones/1969-1976/nixon-shock",
+        "https://www.mof.go.jp/english/about_mof/councils/customs_foreign_exchange/e1b064c3.htm",
+        "https://www.bis.org/publications/working-paper-1094-foreign-exchange-market",
+        "https://www.boj.or.jp/en/research/wps_rev/rev_2023/data/rev23e07.pdf",
+        "https://www.fsa.go.jp/ordinary/iwagai/index.html",
+        "https://www.bis.org/publications/fx-execution-algorithms-and-market-functioning",
+        "https://www.bis.org/publications/sterling-flash-event-7-october-2016"
+      ],
+      "renderedPage": "Hugo 0.139.0 isolated bundle build, 2026-12-15. All 13 generated article pages contain all nine reference URLs, nine h2 tags including the article title, one Mermaid block and no replacement characters."
+    },
+    "post/finance-fx-algo/index.de.md": {
+      "source": "post/finance-fx-algo/index.md",
+      "sourceHash": "954d9c9dfb7b692ba704c22c611e6cd754e454032bc7937d3302134231c99591",
+      "translationHash": "2ae7102a75c6e4fb787ae2291811fa2b59c17925c4e6585559ccfa4a90fb3799",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete localized article against the revised Japanese source: seven numbered sections, conclusion and references. Checked the distinction between global OTC FX and retail margin products, venue fragmentation, the 1971–1973 transition, Japan-specific retail timeline and risk, algorithm/HFT scope, and the multicausal 2016 sterling event."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the de edition for consistent distinctions among FX market, OTC trading, bilateral dealing, internalization, margin/leverage, algorithmic execution, HFT and colocation. Specialized locale wording still merits native-language editorial review."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no mathematical equations or numerical derivations. Dates, survey turnover and event percentage claims were checked against the cited institutional sources and source edition."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Checked the one Mermaid flowchart against the prose: it depicts bilateral dealer trading and multiple venue-specific order books leading to a fragmented OTC market. No executable code sample occurs."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed parity of all 9 bibliography URLs across all thirteen editions and in each generated page. References cover BIS FX turnover/execution, Bretton Woods transition, Japan FX rules and the 2016 sterling event. URL presence does not certify future availability or every linked page detail."
+        }
+      },
+      "summary": "Full-scope AI alignment review of this translation against the current Japanese source. Corrected claims around market centralization, turnover, historical transition, retail regulation, algorithmic trading and the sterling flash event; aligned the diagram and bibliography.",
+      "limitations": [
+        "AI review is not native-speaker proofreading or specialist financial editorial sign-off.",
+        "No human language-editor confirmation is recorded.",
+        "Isolated Hugo output was structurally checked; browser-executed visual inspection of the Mermaid rendering was not completed.",
+        "No public deployment or post-publication parity check was performed."
+      ],
+      "sources": [
+        "https://www.bis.org/media-releases/20250930-global-fx-trading-hits-96-trillion-day-april-2025-and-otc-interest-rate-derivatives-surge-79",
+        "https://www.bis.org/publications/qr-202512/fx-trade-execution-landscape-through-prism-2025-bis-triennial-survey",
+        "https://history.state.gov/milestones/1969-1976/nixon-shock",
+        "https://www.mof.go.jp/english/about_mof/councils/customs_foreign_exchange/e1b064c3.htm",
+        "https://www.bis.org/publications/working-paper-1094-foreign-exchange-market",
+        "https://www.boj.or.jp/en/research/wps_rev/rev_2023/data/rev23e07.pdf",
+        "https://www.fsa.go.jp/ordinary/iwagai/index.html",
+        "https://www.bis.org/publications/fx-execution-algorithms-and-market-functioning",
+        "https://www.bis.org/publications/sterling-flash-event-7-october-2016"
+      ],
+      "renderedPage": "Hugo 0.139.0 isolated bundle build, 2026-12-15. All 13 generated article pages contain all nine reference URLs, nine h2 tags including the article title, one Mermaid block and no replacement characters."
+    },
+    "post/finance-fx-algo/index.en.md": {
+      "source": "post/finance-fx-algo/index.md",
+      "sourceHash": "954d9c9dfb7b692ba704c22c611e6cd754e454032bc7937d3302134231c99591",
+      "translationHash": "1fe41faa5f24aa58dc9e3dd2bea5ac63174d6be0cf5a6ae5e07c2b7ca76dee60",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete localized article against the revised Japanese source: seven numbered sections, conclusion and references. Checked the distinction between global OTC FX and retail margin products, venue fragmentation, the 1971–1973 transition, Japan-specific retail timeline and risk, algorithm/HFT scope, and the multicausal 2016 sterling event."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the en edition for consistent distinctions among FX market, OTC trading, bilateral dealing, internalization, margin/leverage, algorithmic execution, HFT and colocation. Specialized locale wording still merits native-language editorial review."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no mathematical equations or numerical derivations. Dates, survey turnover and event percentage claims were checked against the cited institutional sources and source edition."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Checked the one Mermaid flowchart against the prose: it depicts bilateral dealer trading and multiple venue-specific order books leading to a fragmented OTC market. No executable code sample occurs."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed parity of all 9 bibliography URLs across all thirteen editions and in each generated page. References cover BIS FX turnover/execution, Bretton Woods transition, Japan FX rules and the 2016 sterling event. URL presence does not certify future availability or every linked page detail."
+        }
+      },
+      "summary": "Full-scope AI alignment review of this translation against the current Japanese source. Corrected claims around market centralization, turnover, historical transition, retail regulation, algorithmic trading and the sterling flash event; aligned the diagram and bibliography.",
+      "limitations": [
+        "AI review is not native-speaker proofreading or specialist financial editorial sign-off.",
+        "No human language-editor confirmation is recorded.",
+        "Isolated Hugo output was structurally checked; browser-executed visual inspection of the Mermaid rendering was not completed.",
+        "No public deployment or post-publication parity check was performed."
+      ],
+      "sources": [
+        "https://www.bis.org/media-releases/20250930-global-fx-trading-hits-96-trillion-day-april-2025-and-otc-interest-rate-derivatives-surge-79",
+        "https://www.bis.org/publications/qr-202512/fx-trade-execution-landscape-through-prism-2025-bis-triennial-survey",
+        "https://history.state.gov/milestones/1969-1976/nixon-shock",
+        "https://www.mof.go.jp/english/about_mof/councils/customs_foreign_exchange/e1b064c3.htm",
+        "https://www.bis.org/publications/working-paper-1094-foreign-exchange-market",
+        "https://www.boj.or.jp/en/research/wps_rev/rev_2023/data/rev23e07.pdf",
+        "https://www.fsa.go.jp/ordinary/iwagai/index.html",
+        "https://www.bis.org/publications/fx-execution-algorithms-and-market-functioning",
+        "https://www.bis.org/publications/sterling-flash-event-7-october-2016"
+      ],
+      "renderedPage": "Hugo 0.139.0 isolated bundle build, 2026-12-15. All 13 generated article pages contain all nine reference URLs, nine h2 tags including the article title, one Mermaid block and no replacement characters."
+    },
+    "post/finance-fx-algo/index.es.md": {
+      "source": "post/finance-fx-algo/index.md",
+      "sourceHash": "954d9c9dfb7b692ba704c22c611e6cd754e454032bc7937d3302134231c99591",
+      "translationHash": "a399a4251a22b8df0d77615c6096d9d5a40bda99b1760e2159fbc094bc656129",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete localized article against the revised Japanese source: seven numbered sections, conclusion and references. Checked the distinction between global OTC FX and retail margin products, venue fragmentation, the 1971–1973 transition, Japan-specific retail timeline and risk, algorithm/HFT scope, and the multicausal 2016 sterling event."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the es edition for consistent distinctions among FX market, OTC trading, bilateral dealing, internalization, margin/leverage, algorithmic execution, HFT and colocation. Specialized locale wording still merits native-language editorial review."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no mathematical equations or numerical derivations. Dates, survey turnover and event percentage claims were checked against the cited institutional sources and source edition."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Checked the one Mermaid flowchart against the prose: it depicts bilateral dealer trading and multiple venue-specific order books leading to a fragmented OTC market. No executable code sample occurs."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed parity of all 9 bibliography URLs across all thirteen editions and in each generated page. References cover BIS FX turnover/execution, Bretton Woods transition, Japan FX rules and the 2016 sterling event. URL presence does not certify future availability or every linked page detail."
+        }
+      },
+      "summary": "Full-scope AI alignment review of this translation against the current Japanese source. Corrected claims around market centralization, turnover, historical transition, retail regulation, algorithmic trading and the sterling flash event; aligned the diagram and bibliography.",
+      "limitations": [
+        "AI review is not native-speaker proofreading or specialist financial editorial sign-off.",
+        "No human language-editor confirmation is recorded.",
+        "Isolated Hugo output was structurally checked; browser-executed visual inspection of the Mermaid rendering was not completed.",
+        "No public deployment or post-publication parity check was performed."
+      ],
+      "sources": [
+        "https://www.bis.org/media-releases/20250930-global-fx-trading-hits-96-trillion-day-april-2025-and-otc-interest-rate-derivatives-surge-79",
+        "https://www.bis.org/publications/qr-202512/fx-trade-execution-landscape-through-prism-2025-bis-triennial-survey",
+        "https://history.state.gov/milestones/1969-1976/nixon-shock",
+        "https://www.mof.go.jp/english/about_mof/councils/customs_foreign_exchange/e1b064c3.htm",
+        "https://www.bis.org/publications/working-paper-1094-foreign-exchange-market",
+        "https://www.boj.or.jp/en/research/wps_rev/rev_2023/data/rev23e07.pdf",
+        "https://www.fsa.go.jp/ordinary/iwagai/index.html",
+        "https://www.bis.org/publications/fx-execution-algorithms-and-market-functioning",
+        "https://www.bis.org/publications/sterling-flash-event-7-october-2016"
+      ],
+      "renderedPage": "Hugo 0.139.0 isolated bundle build, 2026-12-15. All 13 generated article pages contain all nine reference URLs, nine h2 tags including the article title, one Mermaid block and no replacement characters."
+    },
+    "post/finance-fx-algo/index.fr.md": {
+      "source": "post/finance-fx-algo/index.md",
+      "sourceHash": "954d9c9dfb7b692ba704c22c611e6cd754e454032bc7937d3302134231c99591",
+      "translationHash": "22776097ca0077bb1d1db300fa2f6ddc4b8c6831e746bd88fb09030fb789e725",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete localized article against the revised Japanese source: seven numbered sections, conclusion and references. Checked the distinction between global OTC FX and retail margin products, venue fragmentation, the 1971–1973 transition, Japan-specific retail timeline and risk, algorithm/HFT scope, and the multicausal 2016 sterling event."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the fr edition for consistent distinctions among FX market, OTC trading, bilateral dealing, internalization, margin/leverage, algorithmic execution, HFT and colocation. Specialized locale wording still merits native-language editorial review."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no mathematical equations or numerical derivations. Dates, survey turnover and event percentage claims were checked against the cited institutional sources and source edition."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Checked the one Mermaid flowchart against the prose: it depicts bilateral dealer trading and multiple venue-specific order books leading to a fragmented OTC market. No executable code sample occurs."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed parity of all 9 bibliography URLs across all thirteen editions and in each generated page. References cover BIS FX turnover/execution, Bretton Woods transition, Japan FX rules and the 2016 sterling event. URL presence does not certify future availability or every linked page detail."
+        }
+      },
+      "summary": "Full-scope AI alignment review of this translation against the current Japanese source. Corrected claims around market centralization, turnover, historical transition, retail regulation, algorithmic trading and the sterling flash event; aligned the diagram and bibliography.",
+      "limitations": [
+        "AI review is not native-speaker proofreading or specialist financial editorial sign-off.",
+        "No human language-editor confirmation is recorded.",
+        "Isolated Hugo output was structurally checked; browser-executed visual inspection of the Mermaid rendering was not completed.",
+        "No public deployment or post-publication parity check was performed."
+      ],
+      "sources": [
+        "https://www.bis.org/media-releases/20250930-global-fx-trading-hits-96-trillion-day-april-2025-and-otc-interest-rate-derivatives-surge-79",
+        "https://www.bis.org/publications/qr-202512/fx-trade-execution-landscape-through-prism-2025-bis-triennial-survey",
+        "https://history.state.gov/milestones/1969-1976/nixon-shock",
+        "https://www.mof.go.jp/english/about_mof/councils/customs_foreign_exchange/e1b064c3.htm",
+        "https://www.bis.org/publications/working-paper-1094-foreign-exchange-market",
+        "https://www.boj.or.jp/en/research/wps_rev/rev_2023/data/rev23e07.pdf",
+        "https://www.fsa.go.jp/ordinary/iwagai/index.html",
+        "https://www.bis.org/publications/fx-execution-algorithms-and-market-functioning",
+        "https://www.bis.org/publications/sterling-flash-event-7-october-2016"
+      ],
+      "renderedPage": "Hugo 0.139.0 isolated bundle build, 2026-12-15. All 13 generated article pages contain all nine reference URLs, nine h2 tags including the article title, one Mermaid block and no replacement characters."
+    },
+    "post/finance-fx-algo/index.hi.md": {
+      "source": "post/finance-fx-algo/index.md",
+      "sourceHash": "954d9c9dfb7b692ba704c22c611e6cd754e454032bc7937d3302134231c99591",
+      "translationHash": "e09ffee75404542a6d6c2749d720efcfb6447602e6c933e8d87d5ace4ccbe4c8",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete localized article against the revised Japanese source: seven numbered sections, conclusion and references. Checked the distinction between global OTC FX and retail margin products, venue fragmentation, the 1971–1973 transition, Japan-specific retail timeline and risk, algorithm/HFT scope, and the multicausal 2016 sterling event."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the hi edition for consistent distinctions among FX market, OTC trading, bilateral dealing, internalization, margin/leverage, algorithmic execution, HFT and colocation. Specialized locale wording still merits native-language editorial review."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no mathematical equations or numerical derivations. Dates, survey turnover and event percentage claims were checked against the cited institutional sources and source edition."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Checked the one Mermaid flowchart against the prose: it depicts bilateral dealer trading and multiple venue-specific order books leading to a fragmented OTC market. No executable code sample occurs."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed parity of all 9 bibliography URLs across all thirteen editions and in each generated page. References cover BIS FX turnover/execution, Bretton Woods transition, Japan FX rules and the 2016 sterling event. URL presence does not certify future availability or every linked page detail."
+        }
+      },
+      "summary": "Full-scope AI alignment review of this translation against the current Japanese source. Corrected claims around market centralization, turnover, historical transition, retail regulation, algorithmic trading and the sterling flash event; aligned the diagram and bibliography.",
+      "limitations": [
+        "AI review is not native-speaker proofreading or specialist financial editorial sign-off.",
+        "No human language-editor confirmation is recorded.",
+        "Isolated Hugo output was structurally checked; browser-executed visual inspection of the Mermaid rendering was not completed.",
+        "No public deployment or post-publication parity check was performed."
+      ],
+      "sources": [
+        "https://www.bis.org/media-releases/20250930-global-fx-trading-hits-96-trillion-day-april-2025-and-otc-interest-rate-derivatives-surge-79",
+        "https://www.bis.org/publications/qr-202512/fx-trade-execution-landscape-through-prism-2025-bis-triennial-survey",
+        "https://history.state.gov/milestones/1969-1976/nixon-shock",
+        "https://www.mof.go.jp/english/about_mof/councils/customs_foreign_exchange/e1b064c3.htm",
+        "https://www.bis.org/publications/working-paper-1094-foreign-exchange-market",
+        "https://www.boj.or.jp/en/research/wps_rev/rev_2023/data/rev23e07.pdf",
+        "https://www.fsa.go.jp/ordinary/iwagai/index.html",
+        "https://www.bis.org/publications/fx-execution-algorithms-and-market-functioning",
+        "https://www.bis.org/publications/sterling-flash-event-7-october-2016"
+      ],
+      "renderedPage": "Hugo 0.139.0 isolated bundle build, 2026-12-15. All 13 generated article pages contain all nine reference URLs, nine h2 tags including the article title, one Mermaid block and no replacement characters."
+    },
+    "post/finance-fx-algo/index.id.md": {
+      "source": "post/finance-fx-algo/index.md",
+      "sourceHash": "954d9c9dfb7b692ba704c22c611e6cd754e454032bc7937d3302134231c99591",
+      "translationHash": "2c15c0b8098087c6a2ff6103ab34180b929fda24ea5ee8417ac5da98821fe271",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete localized article against the revised Japanese source: seven numbered sections, conclusion and references. Checked the distinction between global OTC FX and retail margin products, venue fragmentation, the 1971–1973 transition, Japan-specific retail timeline and risk, algorithm/HFT scope, and the multicausal 2016 sterling event."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the id edition for consistent distinctions among FX market, OTC trading, bilateral dealing, internalization, margin/leverage, algorithmic execution, HFT and colocation. Specialized locale wording still merits native-language editorial review."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no mathematical equations or numerical derivations. Dates, survey turnover and event percentage claims were checked against the cited institutional sources and source edition."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Checked the one Mermaid flowchart against the prose: it depicts bilateral dealer trading and multiple venue-specific order books leading to a fragmented OTC market. No executable code sample occurs."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed parity of all 9 bibliography URLs across all thirteen editions and in each generated page. References cover BIS FX turnover/execution, Bretton Woods transition, Japan FX rules and the 2016 sterling event. URL presence does not certify future availability or every linked page detail."
+        }
+      },
+      "summary": "Full-scope AI alignment review of this translation against the current Japanese source. Corrected claims around market centralization, turnover, historical transition, retail regulation, algorithmic trading and the sterling flash event; aligned the diagram and bibliography.",
+      "limitations": [
+        "AI review is not native-speaker proofreading or specialist financial editorial sign-off.",
+        "No human language-editor confirmation is recorded.",
+        "Isolated Hugo output was structurally checked; browser-executed visual inspection of the Mermaid rendering was not completed.",
+        "No public deployment or post-publication parity check was performed."
+      ],
+      "sources": [
+        "https://www.bis.org/media-releases/20250930-global-fx-trading-hits-96-trillion-day-april-2025-and-otc-interest-rate-derivatives-surge-79",
+        "https://www.bis.org/publications/qr-202512/fx-trade-execution-landscape-through-prism-2025-bis-triennial-survey",
+        "https://history.state.gov/milestones/1969-1976/nixon-shock",
+        "https://www.mof.go.jp/english/about_mof/councils/customs_foreign_exchange/e1b064c3.htm",
+        "https://www.bis.org/publications/working-paper-1094-foreign-exchange-market",
+        "https://www.boj.or.jp/en/research/wps_rev/rev_2023/data/rev23e07.pdf",
+        "https://www.fsa.go.jp/ordinary/iwagai/index.html",
+        "https://www.bis.org/publications/fx-execution-algorithms-and-market-functioning",
+        "https://www.bis.org/publications/sterling-flash-event-7-october-2016"
+      ],
+      "renderedPage": "Hugo 0.139.0 isolated bundle build, 2026-12-15. All 13 generated article pages contain all nine reference URLs, nine h2 tags including the article title, one Mermaid block and no replacement characters."
+    },
+    "post/finance-fx-algo/index.ko.md": {
+      "source": "post/finance-fx-algo/index.md",
+      "sourceHash": "954d9c9dfb7b692ba704c22c611e6cd754e454032bc7937d3302134231c99591",
+      "translationHash": "89a56f6c30a4fc22cf27a1ad86c855ef6bfeb5a570cf2741b3d0ab111ab6a926",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete localized article against the revised Japanese source: seven numbered sections, conclusion and references. Checked the distinction between global OTC FX and retail margin products, venue fragmentation, the 1971–1973 transition, Japan-specific retail timeline and risk, algorithm/HFT scope, and the multicausal 2016 sterling event."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the ko edition for consistent distinctions among FX market, OTC trading, bilateral dealing, internalization, margin/leverage, algorithmic execution, HFT and colocation. Specialized locale wording still merits native-language editorial review."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no mathematical equations or numerical derivations. Dates, survey turnover and event percentage claims were checked against the cited institutional sources and source edition."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Checked the one Mermaid flowchart against the prose: it depicts bilateral dealer trading and multiple venue-specific order books leading to a fragmented OTC market. No executable code sample occurs."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed parity of all 9 bibliography URLs across all thirteen editions and in each generated page. References cover BIS FX turnover/execution, Bretton Woods transition, Japan FX rules and the 2016 sterling event. URL presence does not certify future availability or every linked page detail."
+        }
+      },
+      "summary": "Full-scope AI alignment review of this translation against the current Japanese source. Corrected claims around market centralization, turnover, historical transition, retail regulation, algorithmic trading and the sterling flash event; aligned the diagram and bibliography.",
+      "limitations": [
+        "AI review is not native-speaker proofreading or specialist financial editorial sign-off.",
+        "No human language-editor confirmation is recorded.",
+        "Isolated Hugo output was structurally checked; browser-executed visual inspection of the Mermaid rendering was not completed.",
+        "No public deployment or post-publication parity check was performed."
+      ],
+      "sources": [
+        "https://www.bis.org/media-releases/20250930-global-fx-trading-hits-96-trillion-day-april-2025-and-otc-interest-rate-derivatives-surge-79",
+        "https://www.bis.org/publications/qr-202512/fx-trade-execution-landscape-through-prism-2025-bis-triennial-survey",
+        "https://history.state.gov/milestones/1969-1976/nixon-shock",
+        "https://www.mof.go.jp/english/about_mof/councils/customs_foreign_exchange/e1b064c3.htm",
+        "https://www.bis.org/publications/working-paper-1094-foreign-exchange-market",
+        "https://www.boj.or.jp/en/research/wps_rev/rev_2023/data/rev23e07.pdf",
+        "https://www.fsa.go.jp/ordinary/iwagai/index.html",
+        "https://www.bis.org/publications/fx-execution-algorithms-and-market-functioning",
+        "https://www.bis.org/publications/sterling-flash-event-7-october-2016"
+      ],
+      "renderedPage": "Hugo 0.139.0 isolated bundle build, 2026-12-15. All 13 generated article pages contain all nine reference URLs, nine h2 tags including the article title, one Mermaid block and no replacement characters."
+    },
+    "post/finance-fx-algo/index.pt.md": {
+      "source": "post/finance-fx-algo/index.md",
+      "sourceHash": "954d9c9dfb7b692ba704c22c611e6cd754e454032bc7937d3302134231c99591",
+      "translationHash": "2ea5b7e1b673b72f8b45601f1800e404e77456a746e3b67d97ab1a2776b0b363",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete localized article against the revised Japanese source: seven numbered sections, conclusion and references. Checked the distinction between global OTC FX and retail margin products, venue fragmentation, the 1971–1973 transition, Japan-specific retail timeline and risk, algorithm/HFT scope, and the multicausal 2016 sterling event."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the pt edition for consistent distinctions among FX market, OTC trading, bilateral dealing, internalization, margin/leverage, algorithmic execution, HFT and colocation. Specialized locale wording still merits native-language editorial review."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no mathematical equations or numerical derivations. Dates, survey turnover and event percentage claims were checked against the cited institutional sources and source edition."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Checked the one Mermaid flowchart against the prose: it depicts bilateral dealer trading and multiple venue-specific order books leading to a fragmented OTC market. No executable code sample occurs."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed parity of all 9 bibliography URLs across all thirteen editions and in each generated page. References cover BIS FX turnover/execution, Bretton Woods transition, Japan FX rules and the 2016 sterling event. URL presence does not certify future availability or every linked page detail."
+        }
+      },
+      "summary": "Full-scope AI alignment review of this translation against the current Japanese source. Corrected claims around market centralization, turnover, historical transition, retail regulation, algorithmic trading and the sterling flash event; aligned the diagram and bibliography.",
+      "limitations": [
+        "AI review is not native-speaker proofreading or specialist financial editorial sign-off.",
+        "No human language-editor confirmation is recorded.",
+        "Isolated Hugo output was structurally checked; browser-executed visual inspection of the Mermaid rendering was not completed.",
+        "No public deployment or post-publication parity check was performed."
+      ],
+      "sources": [
+        "https://www.bis.org/media-releases/20250930-global-fx-trading-hits-96-trillion-day-april-2025-and-otc-interest-rate-derivatives-surge-79",
+        "https://www.bis.org/publications/qr-202512/fx-trade-execution-landscape-through-prism-2025-bis-triennial-survey",
+        "https://history.state.gov/milestones/1969-1976/nixon-shock",
+        "https://www.mof.go.jp/english/about_mof/councils/customs_foreign_exchange/e1b064c3.htm",
+        "https://www.bis.org/publications/working-paper-1094-foreign-exchange-market",
+        "https://www.boj.or.jp/en/research/wps_rev/rev_2023/data/rev23e07.pdf",
+        "https://www.fsa.go.jp/ordinary/iwagai/index.html",
+        "https://www.bis.org/publications/fx-execution-algorithms-and-market-functioning",
+        "https://www.bis.org/publications/sterling-flash-event-7-october-2016"
+      ],
+      "renderedPage": "Hugo 0.139.0 isolated bundle build, 2026-12-15. All 13 generated article pages contain all nine reference URLs, nine h2 tags including the article title, one Mermaid block and no replacement characters."
+    },
+    "post/finance-fx-algo/index.ru.md": {
+      "source": "post/finance-fx-algo/index.md",
+      "sourceHash": "954d9c9dfb7b692ba704c22c611e6cd754e454032bc7937d3302134231c99591",
+      "translationHash": "da776909f7b3943fd1361b84e04371f442b4d543bf899edf7ee0c42a03a01ab5",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete localized article against the revised Japanese source: seven numbered sections, conclusion and references. Checked the distinction between global OTC FX and retail margin products, venue fragmentation, the 1971–1973 transition, Japan-specific retail timeline and risk, algorithm/HFT scope, and the multicausal 2016 sterling event."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the ru edition for consistent distinctions among FX market, OTC trading, bilateral dealing, internalization, margin/leverage, algorithmic execution, HFT and colocation. Specialized locale wording still merits native-language editorial review."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no mathematical equations or numerical derivations. Dates, survey turnover and event percentage claims were checked against the cited institutional sources and source edition."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Checked the one Mermaid flowchart against the prose: it depicts bilateral dealer trading and multiple venue-specific order books leading to a fragmented OTC market. No executable code sample occurs."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed parity of all 9 bibliography URLs across all thirteen editions and in each generated page. References cover BIS FX turnover/execution, Bretton Woods transition, Japan FX rules and the 2016 sterling event. URL presence does not certify future availability or every linked page detail."
+        }
+      },
+      "summary": "Full-scope AI alignment review of this translation against the current Japanese source. Corrected claims around market centralization, turnover, historical transition, retail regulation, algorithmic trading and the sterling flash event; aligned the diagram and bibliography.",
+      "limitations": [
+        "AI review is not native-speaker proofreading or specialist financial editorial sign-off.",
+        "No human language-editor confirmation is recorded.",
+        "Isolated Hugo output was structurally checked; browser-executed visual inspection of the Mermaid rendering was not completed.",
+        "No public deployment or post-publication parity check was performed."
+      ],
+      "sources": [
+        "https://www.bis.org/media-releases/20250930-global-fx-trading-hits-96-trillion-day-april-2025-and-otc-interest-rate-derivatives-surge-79",
+        "https://www.bis.org/publications/qr-202512/fx-trade-execution-landscape-through-prism-2025-bis-triennial-survey",
+        "https://history.state.gov/milestones/1969-1976/nixon-shock",
+        "https://www.mof.go.jp/english/about_mof/councils/customs_foreign_exchange/e1b064c3.htm",
+        "https://www.bis.org/publications/working-paper-1094-foreign-exchange-market",
+        "https://www.boj.or.jp/en/research/wps_rev/rev_2023/data/rev23e07.pdf",
+        "https://www.fsa.go.jp/ordinary/iwagai/index.html",
+        "https://www.bis.org/publications/fx-execution-algorithms-and-market-functioning",
+        "https://www.bis.org/publications/sterling-flash-event-7-october-2016"
+      ],
+      "renderedPage": "Hugo 0.139.0 isolated bundle build, 2026-12-15. All 13 generated article pages contain all nine reference URLs, nine h2 tags including the article title, one Mermaid block and no replacement characters."
+    },
+    "post/finance-fx-algo/index.zh-cn.md": {
+      "source": "post/finance-fx-algo/index.md",
+      "sourceHash": "954d9c9dfb7b692ba704c22c611e6cd754e454032bc7937d3302134231c99591",
+      "translationHash": "25ef3782cf3a56488812a0ce7677fb116663f7e12ff1a3575b30eca8649896a4",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete localized article against the revised Japanese source: seven numbered sections, conclusion and references. Checked the distinction between global OTC FX and retail margin products, venue fragmentation, the 1971–1973 transition, Japan-specific retail timeline and risk, algorithm/HFT scope, and the multicausal 2016 sterling event."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the zh-cn edition for consistent distinctions among FX market, OTC trading, bilateral dealing, internalization, margin/leverage, algorithmic execution, HFT and colocation. Specialized locale wording still merits native-language editorial review."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no mathematical equations or numerical derivations. Dates, survey turnover and event percentage claims were checked against the cited institutional sources and source edition."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Checked the one Mermaid flowchart against the prose: it depicts bilateral dealer trading and multiple venue-specific order books leading to a fragmented OTC market. No executable code sample occurs."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed parity of all 9 bibliography URLs across all thirteen editions and in each generated page. References cover BIS FX turnover/execution, Bretton Woods transition, Japan FX rules and the 2016 sterling event. URL presence does not certify future availability or every linked page detail."
+        }
+      },
+      "summary": "Full-scope AI alignment review of this translation against the current Japanese source. Corrected claims around market centralization, turnover, historical transition, retail regulation, algorithmic trading and the sterling flash event; aligned the diagram and bibliography.",
+      "limitations": [
+        "AI review is not native-speaker proofreading or specialist financial editorial sign-off.",
+        "No human language-editor confirmation is recorded.",
+        "Isolated Hugo output was structurally checked; browser-executed visual inspection of the Mermaid rendering was not completed.",
+        "No public deployment or post-publication parity check was performed."
+      ],
+      "sources": [
+        "https://www.bis.org/media-releases/20250930-global-fx-trading-hits-96-trillion-day-april-2025-and-otc-interest-rate-derivatives-surge-79",
+        "https://www.bis.org/publications/qr-202512/fx-trade-execution-landscape-through-prism-2025-bis-triennial-survey",
+        "https://history.state.gov/milestones/1969-1976/nixon-shock",
+        "https://www.mof.go.jp/english/about_mof/councils/customs_foreign_exchange/e1b064c3.htm",
+        "https://www.bis.org/publications/working-paper-1094-foreign-exchange-market",
+        "https://www.boj.or.jp/en/research/wps_rev/rev_2023/data/rev23e07.pdf",
+        "https://www.fsa.go.jp/ordinary/iwagai/index.html",
+        "https://www.bis.org/publications/fx-execution-algorithms-and-market-functioning",
+        "https://www.bis.org/publications/sterling-flash-event-7-october-2016"
+      ],
+      "renderedPage": "Hugo 0.139.0 isolated bundle build, 2026-12-15. All 13 generated article pages contain all nine reference URLs, nine h2 tags including the article title, one Mermaid block and no replacement characters."
+    },
+    "post/finance-fx-algo/index.zh-tw.md": {
+      "source": "post/finance-fx-algo/index.md",
+      "sourceHash": "954d9c9dfb7b692ba704c22c611e6cd754e454032bc7937d3302134231c99591",
+      "translationHash": "c2ce615500c4a52234528814e4a48453e2daaafa46f1bc3a2ca4de415e24cdaa",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete localized article against the revised Japanese source: seven numbered sections, conclusion and references. Checked the distinction between global OTC FX and retail margin products, venue fragmentation, the 1971–1973 transition, Japan-specific retail timeline and risk, algorithm/HFT scope, and the multicausal 2016 sterling event."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the zh-tw edition for consistent distinctions among FX market, OTC trading, bilateral dealing, internalization, margin/leverage, algorithmic execution, HFT and colocation. Specialized locale wording still merits native-language editorial review."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no mathematical equations or numerical derivations. Dates, survey turnover and event percentage claims were checked against the cited institutional sources and source edition."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Checked the one Mermaid flowchart against the prose: it depicts bilateral dealer trading and multiple venue-specific order books leading to a fragmented OTC market. No executable code sample occurs."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed parity of all 9 bibliography URLs across all thirteen editions and in each generated page. References cover BIS FX turnover/execution, Bretton Woods transition, Japan FX rules and the 2016 sterling event. URL presence does not certify future availability or every linked page detail."
+        }
+      },
+      "summary": "Full-scope AI alignment review of this translation against the current Japanese source. Corrected claims around market centralization, turnover, historical transition, retail regulation, algorithmic trading and the sterling flash event; aligned the diagram and bibliography.",
+      "limitations": [
+        "AI review is not native-speaker proofreading or specialist financial editorial sign-off.",
+        "No human language-editor confirmation is recorded.",
+        "Isolated Hugo output was structurally checked; browser-executed visual inspection of the Mermaid rendering was not completed.",
+        "No public deployment or post-publication parity check was performed."
+      ],
+      "sources": [
+        "https://www.bis.org/media-releases/20250930-global-fx-trading-hits-96-trillion-day-april-2025-and-otc-interest-rate-derivatives-surge-79",
+        "https://www.bis.org/publications/qr-202512/fx-trade-execution-landscape-through-prism-2025-bis-triennial-survey",
+        "https://history.state.gov/milestones/1969-1976/nixon-shock",
+        "https://www.mof.go.jp/english/about_mof/councils/customs_foreign_exchange/e1b064c3.htm",
+        "https://www.bis.org/publications/working-paper-1094-foreign-exchange-market",
+        "https://www.boj.or.jp/en/research/wps_rev/rev_2023/data/rev23e07.pdf",
+        "https://www.fsa.go.jp/ordinary/iwagai/index.html",
+        "https://www.bis.org/publications/fx-execution-algorithms-and-market-functioning",
+        "https://www.bis.org/publications/sterling-flash-event-7-october-2016"
+      ],
+      "renderedPage": "Hugo 0.139.0 isolated bundle build, 2026-12-15. All 13 generated article pages contain all nine reference URLs, nine h2 tags including the article title, one Mermaid block and no replacement characters."
+    }
+  }
+}

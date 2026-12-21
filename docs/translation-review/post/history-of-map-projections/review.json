@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/history-of-map-projections/index.ar.md": {
+      "source": "post/history-of-map-projections/index.md",
+      "sourceHash": "17d651a0465f23fe1565f7b531af0bb6d92edc23f9bdc8abcc0ae5eba3d5d316",
+      "translationHash": "a17ec9f6d73bb6a40b4c4e4c385829d984a14bd3263fc5eeedb56691cd127327",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳のメルカトル、ガル・ピーターズ、折衷図法、AuthaGraph、Equal Earthの説明を照合。航路が常に最短という誤解、厳密な正積性の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ガウス曲率、正角、正積、等角航路、折衷図法の用語をUSGS、Esri、PROJ、Good Design資料と照合。ガルの先行例と磁気偏角を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "曲率保存の前提を局所距離を保つ変形に限定。面積比、緯度による歪み、アフリカとグリーンランドの約14倍の比較を確認。独立した数式はない。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。投影法の分類図を全13版で照合し、Hugo出力をEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "USGS、National Geographic、Esri、Good Design、PROJと関連記事2件の計7 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "航海での一定方位と最短経路の違い、ガル・ピーターズの先行例、AuthaGraphの面積精度を修正。曲率と投影法の性質を整理。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と地図学の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/history-of-map-projections/index.de.md": {
+      "source": "post/history-of-map-projections/index.md",
+      "sourceHash": "17d651a0465f23fe1565f7b531af0bb6d92edc23f9bdc8abcc0ae5eba3d5d316",
+      "translationHash": "e36d387b4f9c502d05bd5bd595f6a229f6b1092f628ee55b365455b553bde0aa",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳のメルカトル、ガル・ピーターズ、折衷図法、AuthaGraph、Equal Earthの説明を照合。航路が常に最短という誤解、厳密な正積性の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ガウス曲率、正角、正積、等角航路、折衷図法の用語をUSGS、Esri、PROJ、Good Design資料と照合。ガルの先行例と磁気偏角を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "曲率保存の前提を局所距離を保つ変形に限定。面積比、緯度による歪み、アフリカとグリーンランドの約14倍の比較を確認。独立した数式はない。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。投影法の分類図を全13版で照合し、Hugo出力をEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "USGS、National Geographic、Esri、Good Design、PROJと関連記事2件の計7 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "航海での一定方位と最短経路の違い、ガル・ピーターズの先行例、AuthaGraphの面積精度を修正。曲率と投影法の性質を整理。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と地図学の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/history-of-map-projections/index.en.md": {
+      "source": "post/history-of-map-projections/index.md",
+      "sourceHash": "17d651a0465f23fe1565f7b531af0bb6d92edc23f9bdc8abcc0ae5eba3d5d316",
+      "translationHash": "f906ddcd4efe3a6794a26096ba42174b6577471b4208af735a9ba852b1e6da97",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳のメルカトル、ガル・ピーターズ、折衷図法、AuthaGraph、Equal Earthの説明を照合。航路が常に最短という誤解、厳密な正積性の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ガウス曲率、正角、正積、等角航路、折衷図法の用語をUSGS、Esri、PROJ、Good Design資料と照合。ガルの先行例と磁気偏角を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "曲率保存の前提を局所距離を保つ変形に限定。面積比、緯度による歪み、アフリカとグリーンランドの約14倍の比較を確認。独立した数式はない。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。投影法の分類図を全13版で照合し、Hugo出力をEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "USGS、National Geographic、Esri、Good Design、PROJと関連記事2件の計7 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "航海での一定方位と最短経路の違い、ガル・ピーターズの先行例、AuthaGraphの面積精度を修正。曲率と投影法の性質を整理。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と地図学の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/history-of-map-projections/index.es.md": {
+      "source": "post/history-of-map-projections/index.md",
+      "sourceHash": "17d651a0465f23fe1565f7b531af0bb6d92edc23f9bdc8abcc0ae5eba3d5d316",
+      "translationHash": "296032e334ad72141c53f93fbc3fc7577d47db75fdf49c94749ff152eb8ebb96",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳のメルカトル、ガル・ピーターズ、折衷図法、AuthaGraph、Equal Earthの説明を照合。航路が常に最短という誤解、厳密な正積性の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ガウス曲率、正角、正積、等角航路、折衷図法の用語をUSGS、Esri、PROJ、Good Design資料と照合。ガルの先行例と磁気偏角を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "曲率保存の前提を局所距離を保つ変形に限定。面積比、緯度による歪み、アフリカとグリーンランドの約14倍の比較を確認。独立した数式はない。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。投影法の分類図を全13版で照合し、Hugo出力をEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "USGS、National Geographic、Esri、Good Design、PROJと関連記事2件の計7 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "航海での一定方位と最短経路の違い、ガル・ピーターズの先行例、AuthaGraphの面積精度を修正。曲率と投影法の性質を整理。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と地図学の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/history-of-map-projections/index.fr.md": {
+      "source": "post/history-of-map-projections/index.md",
+      "sourceHash": "17d651a0465f23fe1565f7b531af0bb6d92edc23f9bdc8abcc0ae5eba3d5d316",
+      "translationHash": "dd7cb7396316f305c3aec3d4b6046a84e1af46cfd33a1e8387d08b01bc94fd62",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳のメルカトル、ガル・ピーターズ、折衷図法、AuthaGraph、Equal Earthの説明を照合。航路が常に最短という誤解、厳密な正積性の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ガウス曲率、正角、正積、等角航路、折衷図法の用語をUSGS、Esri、PROJ、Good Design資料と照合。ガルの先行例と磁気偏角を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "曲率保存の前提を局所距離を保つ変形に限定。面積比、緯度による歪み、アフリカとグリーンランドの約14倍の比較を確認。独立した数式はない。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。投影法の分類図を全13版で照合し、Hugo出力をEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "USGS、National Geographic、Esri、Good Design、PROJと関連記事2件の計7 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "航海での一定方位と最短経路の違い、ガル・ピーターズの先行例、AuthaGraphの面積精度を修正。曲率と投影法の性質を整理。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と地図学の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/history-of-map-projections/index.hi.md": {
+      "source": "post/history-of-map-projections/index.md",
+      "sourceHash": "17d651a0465f23fe1565f7b531af0bb6d92edc23f9bdc8abcc0ae5eba3d5d316",
+      "translationHash": "133b74833554137e370918554f6ad5381bf2151937f75682818d354e95a6cd0b",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳のメルカトル、ガル・ピーターズ、折衷図法、AuthaGraph、Equal Earthの説明を照合。航路が常に最短という誤解、厳密な正積性の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ガウス曲率、正角、正積、等角航路、折衷図法の用語をUSGS、Esri、PROJ、Good Design資料と照合。ガルの先行例と磁気偏角を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "曲率保存の前提を局所距離を保つ変形に限定。面積比、緯度による歪み、アフリカとグリーンランドの約14倍の比較を確認。独立した数式はない。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。投影法の分類図を全13版で照合し、Hugo出力をEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "USGS、National Geographic、Esri、Good Design、PROJと関連記事2件の計7 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "航海での一定方位と最短経路の違い、ガル・ピーターズの先行例、AuthaGraphの面積精度を修正。曲率と投影法の性質を整理。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と地図学の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/history-of-map-projections/index.id.md": {
+      "source": "post/history-of-map-projections/index.md",
+      "sourceHash": "17d651a0465f23fe1565f7b531af0bb6d92edc23f9bdc8abcc0ae5eba3d5d316",
+      "translationHash": "b33ffa6b6aa8996f8b929465a3657797b61a09c75909b932967fba92e6da2d8d",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳のメルカトル、ガル・ピーターズ、折衷図法、AuthaGraph、Equal Earthの説明を照合。航路が常に最短という誤解、厳密な正積性の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ガウス曲率、正角、正積、等角航路、折衷図法の用語をUSGS、Esri、PROJ、Good Design資料と照合。ガルの先行例と磁気偏角を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "曲率保存の前提を局所距離を保つ変形に限定。面積比、緯度による歪み、アフリカとグリーンランドの約14倍の比較を確認。独立した数式はない。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。投影法の分類図を全13版で照合し、Hugo出力をEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "USGS、National Geographic、Esri、Good Design、PROJと関連記事2件の計7 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "航海での一定方位と最短経路の違い、ガル・ピーターズの先行例、AuthaGraphの面積精度を修正。曲率と投影法の性質を整理。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と地図学の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/history-of-map-projections/index.ko.md": {
+      "source": "post/history-of-map-projections/index.md",
+      "sourceHash": "17d651a0465f23fe1565f7b531af0bb6d92edc23f9bdc8abcc0ae5eba3d5d316",
+      "translationHash": "4ac643cb7bedaac6ba28b42377229cf8d1143f0c1a294377b67bf09dd009b283",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳のメルカトル、ガル・ピーターズ、折衷図法、AuthaGraph、Equal Earthの説明を照合。航路が常に最短という誤解、厳密な正積性の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ガウス曲率、正角、正積、等角航路、折衷図法の用語をUSGS、Esri、PROJ、Good Design資料と照合。ガルの先行例と磁気偏角を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "曲率保存の前提を局所距離を保つ変形に限定。面積比、緯度による歪み、アフリカとグリーンランドの約14倍の比較を確認。独立した数式はない。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。投影法の分類図を全13版で照合し、Hugo出力をEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "USGS、National Geographic、Esri、Good Design、PROJと関連記事2件の計7 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "航海での一定方位と最短経路の違い、ガル・ピーターズの先行例、AuthaGraphの面積精度を修正。曲率と投影法の性質を整理。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と地図学の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/history-of-map-projections/index.pt.md": {
+      "source": "post/history-of-map-projections/index.md",
+      "sourceHash": "17d651a0465f23fe1565f7b531af0bb6d92edc23f9bdc8abcc0ae5eba3d5d316",
+      "translationHash": "ecee4c1342b658b525806afe2bb1b48598d9ee5b0f5e828e926a36be51b1cdd5",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳のメルカトル、ガル・ピーターズ、折衷図法、AuthaGraph、Equal Earthの説明を照合。航路が常に最短という誤解、厳密な正積性の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ガウス曲率、正角、正積、等角航路、折衷図法の用語をUSGS、Esri、PROJ、Good Design資料と照合。ガルの先行例と磁気偏角を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "曲率保存の前提を局所距離を保つ変形に限定。面積比、緯度による歪み、アフリカとグリーンランドの約14倍の比較を確認。独立した数式はない。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。投影法の分類図を全13版で照合し、Hugo出力をEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "USGS、National Geographic、Esri、Good Design、PROJと関連記事2件の計7 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "航海での一定方位と最短経路の違い、ガル・ピーターズの先行例、AuthaGraphの面積精度を修正。曲率と投影法の性質を整理。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と地図学の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/history-of-map-projections/index.ru.md": {
+      "source": "post/history-of-map-projections/index.md",
+      "sourceHash": "17d651a0465f23fe1565f7b531af0bb6d92edc23f9bdc8abcc0ae5eba3d5d316",
+      "translationHash": "bee47163a78feee53a6424aeacf1a04bd45475f39ca6b323a48d9455e6a7d55d",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳のメルカトル、ガル・ピーターズ、折衷図法、AuthaGraph、Equal Earthの説明を照合。航路が常に最短という誤解、厳密な正積性の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ガウス曲率、正角、正積、等角航路、折衷図法の用語をUSGS、Esri、PROJ、Good Design資料と照合。ガルの先行例と磁気偏角を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "曲率保存の前提を局所距離を保つ変形に限定。面積比、緯度による歪み、アフリカとグリーンランドの約14倍の比較を確認。独立した数式はない。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。投影法の分類図を全13版で照合し、Hugo出力をEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "USGS、National Geographic、Esri、Good Design、PROJと関連記事2件の計7 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "航海での一定方位と最短経路の違い、ガル・ピーターズの先行例、AuthaGraphの面積精度を修正。曲率と投影法の性質を整理。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と地図学の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/history-of-map-projections/index.zh-cn.md": {
+      "source": "post/history-of-map-projections/index.md",
+      "sourceHash": "17d651a0465f23fe1565f7b531af0bb6d92edc23f9bdc8abcc0ae5eba3d5d316",
+      "translationHash": "4c26d4d5d386c9feae6958443ffa8753b44f46f12b9a0a93ab696b793bf2005c",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳のメルカトル、ガル・ピーターズ、折衷図法、AuthaGraph、Equal Earthの説明を照合。航路が常に最短という誤解、厳密な正積性の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ガウス曲率、正角、正積、等角航路、折衷図法の用語をUSGS、Esri、PROJ、Good Design資料と照合。ガルの先行例と磁気偏角を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "曲率保存の前提を局所距離を保つ変形に限定。面積比、緯度による歪み、アフリカとグリーンランドの約14倍の比較を確認。独立した数式はない。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。投影法の分類図を全13版で照合し、Hugo出力をEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "USGS、National Geographic、Esri、Good Design、PROJと関連記事2件の計7 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "航海での一定方位と最短経路の違い、ガル・ピーターズの先行例、AuthaGraphの面積精度を修正。曲率と投影法の性質を整理。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と地図学の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/history-of-map-projections/index.zh-tw.md": {
+      "source": "post/history-of-map-projections/index.md",
+      "sourceHash": "17d651a0465f23fe1565f7b531af0bb6d92edc23f9bdc8abcc0ae5eba3d5d316",
+      "translationHash": "d3fad8aecddaef2db8539e8b7b6e0c5e51911e2c4308260c46e474f9108d6ce9",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳のメルカトル、ガル・ピーターズ、折衷図法、AuthaGraph、Equal Earthの説明を照合。航路が常に最短という誤解、厳密な正積性の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ガウス曲率、正角、正積、等角航路、折衷図法の用語をUSGS、Esri、PROJ、Good Design資料と照合。ガルの先行例と磁気偏角を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "曲率保存の前提を局所距離を保つ変形に限定。面積比、緯度による歪み、アフリカとグリーンランドの約14倍の比較を確認。独立した数式はない。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。投影法の分類図を全13版で照合し、Hugo出力をEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "USGS、National Geographic、Esri、Good Design、PROJと関連記事2件の計7 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "航海での一定方位と最短経路の違い、ガル・ピーターズの先行例、AuthaGraphの面積精度を修正。曲率と投影法の性質を整理。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と地図学の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    }
+  }
+}

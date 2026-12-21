@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/windows-os-history-architecture/index.ar.md": {
+      "source": "post/windows-os-history-architecture/index.md",
+      "sourceHash": "229667e5aab88828b0bedbbcf9b1d3a6dfd4ddc114edcffd3f0eb0594a47bc67",
+      "translationHash": "6345372785b15dce0093e971c65073b483bd27baa77986304acfb5cd845a254d",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の主要なWindows史と構成説明を照合。NTと9xの並行開発を明確化。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "DOS、GUI、プリエンプティブと協調スケジューリング、仮想アドレス空間、HAL、レジストリを区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はありません。年号、バージョン、ビット数を資料と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "DOSコマンドは例示として確認。13版のMermaid図をEdgeで描画。実機の旧OSは未実行。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "内部リンクを検査。Microsoft Learnの3件はHTTP 200。Microsoft Community記事はGETで200、HEADで400。"
+        }
+      },
+      "summary": "DOSとWindowsの経緯、9xとNTの関係、メモリ保護の限界、32ビット互換性とレジストリの説明を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/windows-os-history-architecture/index.de.md": {
+      "source": "post/windows-os-history-architecture/index.md",
+      "sourceHash": "229667e5aab88828b0bedbbcf9b1d3a6dfd4ddc114edcffd3f0eb0594a47bc67",
+      "translationHash": "28d993888a466d43537a60a9922a20fd8c39af7b158c4f1ae302e7961b7a7f5a",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の主要なWindows史と構成説明を照合。NTと9xの並行開発を明確化。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "DOS、GUI、プリエンプティブと協調スケジューリング、仮想アドレス空間、HAL、レジストリを区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はありません。年号、バージョン、ビット数を資料と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "DOSコマンドは例示として確認。13版のMermaid図をEdgeで描画。実機の旧OSは未実行。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "内部リンクを検査。Microsoft Learnの3件はHTTP 200。Microsoft Community記事はGETで200、HEADで400。"
+        }
+      },
+      "summary": "DOSとWindowsの経緯、9xとNTの関係、メモリ保護の限界、32ビット互換性とレジストリの説明を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/windows-os-history-architecture/index.en.md": {
+      "source": "post/windows-os-history-architecture/index.md",
+      "sourceHash": "229667e5aab88828b0bedbbcf9b1d3a6dfd4ddc114edcffd3f0eb0594a47bc67",
+      "translationHash": "dbac57ecacc8a165dcc2e86e644b7bfbed4202e95399fbad93b0dd56b088be0c",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の主要なWindows史と構成説明を照合。NTと9xの並行開発を明確化。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "DOS、GUI、プリエンプティブと協調スケジューリング、仮想アドレス空間、HAL、レジストリを区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はありません。年号、バージョン、ビット数を資料と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "DOSコマンドは例示として確認。13版のMermaid図をEdgeで描画。実機の旧OSは未実行。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "内部リンクを検査。Microsoft Learnの3件はHTTP 200。Microsoft Community記事はGETで200、HEADで400。"
+        }
+      },
+      "summary": "DOSとWindowsの経緯、9xとNTの関係、メモリ保護の限界、32ビット互換性とレジストリの説明を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/windows-os-history-architecture/index.es.md": {
+      "source": "post/windows-os-history-architecture/index.md",
+      "sourceHash": "229667e5aab88828b0bedbbcf9b1d3a6dfd4ddc114edcffd3f0eb0594a47bc67",
+      "translationHash": "b3367a6a59db2d5c469d06c60955e516a9908036ef01a231a6d9277c62ecbce9",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の主要なWindows史と構成説明を照合。NTと9xの並行開発を明確化。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "DOS、GUI、プリエンプティブと協調スケジューリング、仮想アドレス空間、HAL、レジストリを区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はありません。年号、バージョン、ビット数を資料と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "DOSコマンドは例示として確認。13版のMermaid図をEdgeで描画。実機の旧OSは未実行。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "内部リンクを検査。Microsoft Learnの3件はHTTP 200。Microsoft Community記事はGETで200、HEADで400。"
+        }
+      },
+      "summary": "DOSとWindowsの経緯、9xとNTの関係、メモリ保護の限界、32ビット互換性とレジストリの説明を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/windows-os-history-architecture/index.fr.md": {
+      "source": "post/windows-os-history-architecture/index.md",
+      "sourceHash": "229667e5aab88828b0bedbbcf9b1d3a6dfd4ddc114edcffd3f0eb0594a47bc67",
+      "translationHash": "1946bb1b5a75aeb9203e5b7caba078c2183cbad43d3d7f93a333fcb9f678c4e0",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の主要なWindows史と構成説明を照合。NTと9xの並行開発を明確化。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "DOS、GUI、プリエンプティブと協調スケジューリング、仮想アドレス空間、HAL、レジストリを区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はありません。年号、バージョン、ビット数を資料と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "DOSコマンドは例示として確認。13版のMermaid図をEdgeで描画。実機の旧OSは未実行。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "内部リンクを検査。Microsoft Learnの3件はHTTP 200。Microsoft Community記事はGETで200、HEADで400。"
+        }
+      },
+      "summary": "DOSとWindowsの経緯、9xとNTの関係、メモリ保護の限界、32ビット互換性とレジストリの説明を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/windows-os-history-architecture/index.hi.md": {
+      "source": "post/windows-os-history-architecture/index.md",
+      "sourceHash": "229667e5aab88828b0bedbbcf9b1d3a6dfd4ddc114edcffd3f0eb0594a47bc67",
+      "translationHash": "bdba588729ce783d2de96a61a212deef3dc46687fac558bdb94ce0bea9ec40d8",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の主要なWindows史と構成説明を照合。NTと9xの並行開発を明確化。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "DOS、GUI、プリエンプティブと協調スケジューリング、仮想アドレス空間、HAL、レジストリを区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はありません。年号、バージョン、ビット数を資料と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "DOSコマンドは例示として確認。13版のMermaid図をEdgeで描画。実機の旧OSは未実行。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "内部リンクを検査。Microsoft Learnの3件はHTTP 200。Microsoft Community記事はGETで200、HEADで400。"
+        }
+      },
+      "summary": "DOSとWindowsの経緯、9xとNTの関係、メモリ保護の限界、32ビット互換性とレジストリの説明を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/windows-os-history-architecture/index.id.md": {
+      "source": "post/windows-os-history-architecture/index.md",
+      "sourceHash": "229667e5aab88828b0bedbbcf9b1d3a6dfd4ddc114edcffd3f0eb0594a47bc67",
+      "translationHash": "b952a50a03a7382f561dcc5857a76e86004119ea30671eafe766d431a9aff6c7",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の主要なWindows史と構成説明を照合。NTと9xの並行開発を明確化。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "DOS、GUI、プリエンプティブと協調スケジューリング、仮想アドレス空間、HAL、レジストリを区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はありません。年号、バージョン、ビット数を資料と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "DOSコマンドは例示として確認。13版のMermaid図をEdgeで描画。実機の旧OSは未実行。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "内部リンクを検査。Microsoft Learnの3件はHTTP 200。Microsoft Community記事はGETで200、HEADで400。"
+        }
+      },
+      "summary": "DOSとWindowsの経緯、9xとNTの関係、メモリ保護の限界、32ビット互換性とレジストリの説明を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/windows-os-history-architecture/index.ko.md": {
+      "source": "post/windows-os-history-architecture/index.md",
+      "sourceHash": "229667e5aab88828b0bedbbcf9b1d3a6dfd4ddc114edcffd3f0eb0594a47bc67",
+      "translationHash": "b01bff2193a7e47792e09f1181373b2c5a982cdfa1b1cb60f150498dc5e8034d",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の主要なWindows史と構成説明を照合。NTと9xの並行開発を明確化。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "DOS、GUI、プリエンプティブと協調スケジューリング、仮想アドレス空間、HAL、レジストリを区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はありません。年号、バージョン、ビット数を資料と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "DOSコマンドは例示として確認。13版のMermaid図をEdgeで描画。実機の旧OSは未実行。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "内部リンクを検査。Microsoft Learnの3件はHTTP 200。Microsoft Community記事はGETで200、HEADで400。"
+        }
+      },
+      "summary": "DOSとWindowsの経緯、9xとNTの関係、メモリ保護の限界、32ビット互換性とレジストリの説明を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/windows-os-history-architecture/index.pt.md": {
+      "source": "post/windows-os-history-architecture/index.md",
+      "sourceHash": "229667e5aab88828b0bedbbcf9b1d3a6dfd4ddc114edcffd3f0eb0594a47bc67",
+      "translationHash": "78669a036209fb5fcb3b9aa76d56da4a660c234eb0a4a8ec92c1361cdd7a4c14",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の主要なWindows史と構成説明を照合。NTと9xの並行開発を明確化。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "DOS、GUI、プリエンプティブと協調スケジューリング、仮想アドレス空間、HAL、レジストリを区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はありません。年号、バージョン、ビット数を資料と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "DOSコマンドは例示として確認。13版のMermaid図をEdgeで描画。実機の旧OSは未実行。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "内部リンクを検査。Microsoft Learnの3件はHTTP 200。Microsoft Community記事はGETで200、HEADで400。"
+        }
+      },
+      "summary": "DOSとWindowsの経緯、9xとNTの関係、メモリ保護の限界、32ビット互換性とレジストリの説明を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/windows-os-history-architecture/index.ru.md": {
+      "source": "post/windows-os-history-architecture/index.md",
+      "sourceHash": "229667e5aab88828b0bedbbcf9b1d3a6dfd4ddc114edcffd3f0eb0594a47bc67",
+      "translationHash": "2e6e0b54ef712b84ca79eaab28d279978d6abd42850fc830c7139c6290bbca65",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の主要なWindows史と構成説明を照合。NTと9xの並行開発を明確化。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "DOS、GUI、プリエンプティブと協調スケジューリング、仮想アドレス空間、HAL、レジストリを区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はありません。年号、バージョン、ビット数を資料と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "DOSコマンドは例示として確認。13版のMermaid図をEdgeで描画。実機の旧OSは未実行。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "内部リンクを検査。Microsoft Learnの3件はHTTP 200。Microsoft Community記事はGETで200、HEADで400。"
+        }
+      },
+      "summary": "DOSとWindowsの経緯、9xとNTの関係、メモリ保護の限界、32ビット互換性とレジストリの説明を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/windows-os-history-architecture/index.zh-cn.md": {
+      "source": "post/windows-os-history-architecture/index.md",
+      "sourceHash": "229667e5aab88828b0bedbbcf9b1d3a6dfd4ddc114edcffd3f0eb0594a47bc67",
+      "translationHash": "3137c2fff1f124c1373e39573f5d9ca3ab1e85eeee238e40c472eb6050e79c5e",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の主要なWindows史と構成説明を照合。NTと9xの並行開発を明確化。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "DOS、GUI、プリエンプティブと協調スケジューリング、仮想アドレス空間、HAL、レジストリを区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はありません。年号、バージョン、ビット数を資料と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "DOSコマンドは例示として確認。13版のMermaid図をEdgeで描画。実機の旧OSは未実行。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "内部リンクを検査。Microsoft Learnの3件はHTTP 200。Microsoft Community記事はGETで200、HEADで400。"
+        }
+      },
+      "summary": "DOSとWindowsの経緯、9xとNTの関係、メモリ保護の限界、32ビット互換性とレジストリの説明を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/windows-os-history-architecture/index.zh-tw.md": {
+      "source": "post/windows-os-history-architecture/index.md",
+      "sourceHash": "229667e5aab88828b0bedbbcf9b1d3a6dfd4ddc114edcffd3f0eb0594a47bc67",
+      "translationHash": "9e890139833431de9088de3c55c69cef1dd9ebc00147e6c1c3e3d416c699bd15",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の主要なWindows史と構成説明を照合。NTと9xの並行開発を明確化。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "DOS、GUI、プリエンプティブと協調スケジューリング、仮想アドレス空間、HAL、レジストリを区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はありません。年号、バージョン、ビット数を資料と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "DOSコマンドは例示として確認。13版のMermaid図をEdgeで描画。実機の旧OSは未実行。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "内部リンクを検査。Microsoft Learnの3件はHTTP 200。Microsoft Community記事はGETで200、HEADで400。"
+        }
+      },
+      "summary": "DOSとWindowsの経緯、9xとNTの関係、メモリ保護の限界、32ビット互換性とレジストリの説明を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    }
+  }
+}

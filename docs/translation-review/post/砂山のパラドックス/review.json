@@ -1,0 +1,449 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/砂山のパラドックス/index.en.md": {
+      "source": "post/砂山のパラドックス/index.md",
+      "sourceHash": "379b393784455567c7dd164fbf8d3c12e8c1b1cc14c6f3b24e6fd71d835fdecf",
+      "translationHash": "fea03411a4a8d8dad03e98fee4450c8bed2040bf7ba865b0df5a0a1a6e156c9f",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と導入、論証、曖昧述語、認識論的立場、ファジィ論理、超評価意味論、制度上の線引き、結論を照合。通常の三段論法という説明を連鎖推論に修正し、解決不能との断定や法的閾値と語義の混同を整理。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Sorites、vague predicate、epistemicism、fuzzy logic、supervaluationism、admissible precisification、supertruth/superfalsityの意味と各版での使い分けをStanford Encyclopedia of Philosophyと照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "10,000粒から1粒までの推論を、2≤n≤10,000に対するP(n)→P(n−1)として確認。ファジィ真理値の0〜1を確認し、粒数から値を決める未定義の関数・恣意的な数値例を削除。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全13版のMermaidソースを確認。10,000→9,999→9,998のみを1粒除去とし、100→10→1は反復と表示するよう修正。生成HTMLに各1個のMermaidブロックが存在。ブラウザーでのSVG描画は未確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "英語版で哲学のheapからプログラミングのheapへ誤リンクしていた2箇所を削除。Stanford Encyclopedia of PhilosophyのSorites Paradox、Fuzzy Logic、Vaguenessを全版に共通参照として追加し、内容とURLを確認。"
+        }
+      },
+      "summary": "日本語原文と全節を照合し、ソリテス推論の量化、曖昧さをめぐる立場、ファジィ値の例、制度上の閾値と意味論の違い、図の矢印、参考リンクを修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "記事単体のHugoビルドと13版のHTML構造・Mermaidソース存在確認を実施。ブラウザー操作環境は kernel assets のパス欠落で初期化に失敗し、SVGの視覚確認・アクセシビリティ確認は未実施。",
+        "共有ワークスペースへ統合済み、未公開。全サイトビルド、公開、公開後確認は未完了。",
+        "Hugoから既存のポルトガル語(pt)テーマ翻訳文字列7件の警告が出ました。"
+      ]
+    },
+    "post/砂山のパラドックス/index.de.md": {
+      "source": "post/砂山のパラドックス/index.md",
+      "sourceHash": "379b393784455567c7dd164fbf8d3c12e8c1b1cc14c6f3b24e6fd71d835fdecf",
+      "translationHash": "abd70e05f05c3e70714ed931c2dc38c787a52aedf3f7fbb9aa4d5a8df0b3586a",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と導入、論証、曖昧述語、認識論的立場、ファジィ論理、超評価意味論、制度上の線引き、結論を照合。通常の三段論法という説明を連鎖推論に修正し、解決不能との断定や法的閾値と語義の混同を整理。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Sorites、vague predicate、epistemicism、fuzzy logic、supervaluationism、admissible precisification、supertruth/superfalsityの意味と各版での使い分けをStanford Encyclopedia of Philosophyと照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "10,000粒から1粒までの推論を、2≤n≤10,000に対するP(n)→P(n−1)として確認。ファジィ真理値の0〜1を確認し、粒数から値を決める未定義の関数・恣意的な数値例を削除。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全13版のMermaidソースを確認。10,000→9,999→9,998のみを1粒除去とし、100→10→1は反復と表示するよう修正。生成HTMLに各1個のMermaidブロックが存在。ブラウザーでのSVG描画は未確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "英語版で哲学のheapからプログラミングのheapへ誤リンクしていた2箇所を削除。Stanford Encyclopedia of PhilosophyのSorites Paradox、Fuzzy Logic、Vaguenessを全版に共通参照として追加し、内容とURLを確認。"
+        }
+      },
+      "summary": "日本語原文と全節を照合し、ソリテス推論の量化、曖昧さをめぐる立場、ファジィ値の例、制度上の閾値と意味論の違い、図の矢印、参考リンクを修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "記事単体のHugoビルドと13版のHTML構造・Mermaidソース存在確認を実施。ブラウザー操作環境は kernel assets のパス欠落で初期化に失敗し、SVGの視覚確認・アクセシビリティ確認は未実施。",
+        "共有ワークスペースへ統合済み、未公開。全サイトビルド、公開、公開後確認は未完了。",
+        "Hugoから既存のポルトガル語(pt)テーマ翻訳文字列7件の警告が出ました。"
+      ]
+    },
+    "post/砂山のパラドックス/index.es.md": {
+      "source": "post/砂山のパラドックス/index.md",
+      "sourceHash": "379b393784455567c7dd164fbf8d3c12e8c1b1cc14c6f3b24e6fd71d835fdecf",
+      "translationHash": "1c95e1da3ad78866ba8c2d8677a49b4b9a3c7d4ea5cece362c797bafeae53acc",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と導入、論証、曖昧述語、認識論的立場、ファジィ論理、超評価意味論、制度上の線引き、結論を照合。通常の三段論法という説明を連鎖推論に修正し、解決不能との断定や法的閾値と語義の混同を整理。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Sorites、vague predicate、epistemicism、fuzzy logic、supervaluationism、admissible precisification、supertruth/superfalsityの意味と各版での使い分けをStanford Encyclopedia of Philosophyと照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "10,000粒から1粒までの推論を、2≤n≤10,000に対するP(n)→P(n−1)として確認。ファジィ真理値の0〜1を確認し、粒数から値を決める未定義の関数・恣意的な数値例を削除。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全13版のMermaidソースを確認。10,000→9,999→9,998のみを1粒除去とし、100→10→1は反復と表示するよう修正。生成HTMLに各1個のMermaidブロックが存在。ブラウザーでのSVG描画は未確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "英語版で哲学のheapからプログラミングのheapへ誤リンクしていた2箇所を削除。Stanford Encyclopedia of PhilosophyのSorites Paradox、Fuzzy Logic、Vaguenessを全版に共通参照として追加し、内容とURLを確認。"
+        }
+      },
+      "summary": "日本語原文と全節を照合し、ソリテス推論の量化、曖昧さをめぐる立場、ファジィ値の例、制度上の閾値と意味論の違い、図の矢印、参考リンクを修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "記事単体のHugoビルドと13版のHTML構造・Mermaidソース存在確認を実施。ブラウザー操作環境は kernel assets のパス欠落で初期化に失敗し、SVGの視覚確認・アクセシビリティ確認は未実施。",
+        "共有ワークスペースへ統合済み、未公開。全サイトビルド、公開、公開後確認は未完了。",
+        "Hugoから既存のポルトガル語(pt)テーマ翻訳文字列7件の警告が出ました。"
+      ]
+    },
+    "post/砂山のパラドックス/index.fr.md": {
+      "source": "post/砂山のパラドックス/index.md",
+      "sourceHash": "379b393784455567c7dd164fbf8d3c12e8c1b1cc14c6f3b24e6fd71d835fdecf",
+      "translationHash": "5ca22a6a7bf3ac387f7b2380040e9586a06b7b01979d5f61c584ac00e1fddcca",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と導入、論証、曖昧述語、認識論的立場、ファジィ論理、超評価意味論、制度上の線引き、結論を照合。通常の三段論法という説明を連鎖推論に修正し、解決不能との断定や法的閾値と語義の混同を整理。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Sorites、vague predicate、epistemicism、fuzzy logic、supervaluationism、admissible precisification、supertruth/superfalsityの意味と各版での使い分けをStanford Encyclopedia of Philosophyと照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "10,000粒から1粒までの推論を、2≤n≤10,000に対するP(n)→P(n−1)として確認。ファジィ真理値の0〜1を確認し、粒数から値を決める未定義の関数・恣意的な数値例を削除。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全13版のMermaidソースを確認。10,000→9,999→9,998のみを1粒除去とし、100→10→1は反復と表示するよう修正。生成HTMLに各1個のMermaidブロックが存在。ブラウザーでのSVG描画は未確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "英語版で哲学のheapからプログラミングのheapへ誤リンクしていた2箇所を削除。Stanford Encyclopedia of PhilosophyのSorites Paradox、Fuzzy Logic、Vaguenessを全版に共通参照として追加し、内容とURLを確認。"
+        }
+      },
+      "summary": "日本語原文と全節を照合し、ソリテス推論の量化、曖昧さをめぐる立場、ファジィ値の例、制度上の閾値と意味論の違い、図の矢印、参考リンクを修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "記事単体のHugoビルドと13版のHTML構造・Mermaidソース存在確認を実施。ブラウザー操作環境は kernel assets のパス欠落で初期化に失敗し、SVGの視覚確認・アクセシビリティ確認は未実施。",
+        "共有ワークスペースへ統合済み、未公開。全サイトビルド、公開、公開後確認は未完了。",
+        "Hugoから既存のポルトガル語(pt)テーマ翻訳文字列7件の警告が出ました。"
+      ]
+    },
+    "post/砂山のパラドックス/index.hi.md": {
+      "source": "post/砂山のパラドックス/index.md",
+      "sourceHash": "379b393784455567c7dd164fbf8d3c12e8c1b1cc14c6f3b24e6fd71d835fdecf",
+      "translationHash": "df7293a67396d14ff706df80c0aa2530559e2414f04b5ae9c005bc387aea3afd",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と導入、論証、曖昧述語、認識論的立場、ファジィ論理、超評価意味論、制度上の線引き、結論を照合。通常の三段論法という説明を連鎖推論に修正し、解決不能との断定や法的閾値と語義の混同を整理。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Sorites、vague predicate、epistemicism、fuzzy logic、supervaluationism、admissible precisification、supertruth/superfalsityの意味と各版での使い分けをStanford Encyclopedia of Philosophyと照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "10,000粒から1粒までの推論を、2≤n≤10,000に対するP(n)→P(n−1)として確認。ファジィ真理値の0〜1を確認し、粒数から値を決める未定義の関数・恣意的な数値例を削除。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全13版のMermaidソースを確認。10,000→9,999→9,998のみを1粒除去とし、100→10→1は反復と表示するよう修正。生成HTMLに各1個のMermaidブロックが存在。ブラウザーでのSVG描画は未確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "英語版で哲学のheapからプログラミングのheapへ誤リンクしていた2箇所を削除。Stanford Encyclopedia of PhilosophyのSorites Paradox、Fuzzy Logic、Vaguenessを全版に共通参照として追加し、内容とURLを確認。"
+        }
+      },
+      "summary": "日本語原文と全節を照合し、ソリテス推論の量化、曖昧さをめぐる立場、ファジィ値の例、制度上の閾値と意味論の違い、図の矢印、参考リンクを修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "記事単体のHugoビルドと13版のHTML構造・Mermaidソース存在確認を実施。ブラウザー操作環境は kernel assets のパス欠落で初期化に失敗し、SVGの視覚確認・アクセシビリティ確認は未実施。",
+        "共有ワークスペースへ統合済み、未公開。全サイトビルド、公開、公開後確認は未完了。",
+        "Hugoから既存のポルトガル語(pt)テーマ翻訳文字列7件の警告が出ました。"
+      ]
+    },
+    "post/砂山のパラドックス/index.id.md": {
+      "source": "post/砂山のパラドックス/index.md",
+      "sourceHash": "379b393784455567c7dd164fbf8d3c12e8c1b1cc14c6f3b24e6fd71d835fdecf",
+      "translationHash": "738dbcbab1f4537c099a9742d6c571f3ca0d93f354f218ad419fafbee3641d17",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と導入、論証、曖昧述語、認識論的立場、ファジィ論理、超評価意味論、制度上の線引き、結論を照合。通常の三段論法という説明を連鎖推論に修正し、解決不能との断定や法的閾値と語義の混同を整理。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Sorites、vague predicate、epistemicism、fuzzy logic、supervaluationism、admissible precisification、supertruth/superfalsityの意味と各版での使い分けをStanford Encyclopedia of Philosophyと照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "10,000粒から1粒までの推論を、2≤n≤10,000に対するP(n)→P(n−1)として確認。ファジィ真理値の0〜1を確認し、粒数から値を決める未定義の関数・恣意的な数値例を削除。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全13版のMermaidソースを確認。10,000→9,999→9,998のみを1粒除去とし、100→10→1は反復と表示するよう修正。生成HTMLに各1個のMermaidブロックが存在。ブラウザーでのSVG描画は未確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "英語版で哲学のheapからプログラミングのheapへ誤リンクしていた2箇所を削除。Stanford Encyclopedia of PhilosophyのSorites Paradox、Fuzzy Logic、Vaguenessを全版に共通参照として追加し、内容とURLを確認。"
+        }
+      },
+      "summary": "日本語原文と全節を照合し、ソリテス推論の量化、曖昧さをめぐる立場、ファジィ値の例、制度上の閾値と意味論の違い、図の矢印、参考リンクを修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "記事単体のHugoビルドと13版のHTML構造・Mermaidソース存在確認を実施。ブラウザー操作環境は kernel assets のパス欠落で初期化に失敗し、SVGの視覚確認・アクセシビリティ確認は未実施。",
+        "共有ワークスペースへ統合済み、未公開。全サイトビルド、公開、公開後確認は未完了。",
+        "Hugoから既存のポルトガル語(pt)テーマ翻訳文字列7件の警告が出ました。"
+      ]
+    },
+    "post/砂山のパラドックス/index.ko.md": {
+      "source": "post/砂山のパラドックス/index.md",
+      "sourceHash": "379b393784455567c7dd164fbf8d3c12e8c1b1cc14c6f3b24e6fd71d835fdecf",
+      "translationHash": "16eb8dbdff94043e71dff5d7ab9ad2618f4d417172f803f78cbbd0894552d4df",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と導入、論証、曖昧述語、認識論的立場、ファジィ論理、超評価意味論、制度上の線引き、結論を照合。通常の三段論法という説明を連鎖推論に修正し、解決不能との断定や法的閾値と語義の混同を整理。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Sorites、vague predicate、epistemicism、fuzzy logic、supervaluationism、admissible precisification、supertruth/superfalsityの意味と各版での使い分けをStanford Encyclopedia of Philosophyと照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "10,000粒から1粒までの推論を、2≤n≤10,000に対するP(n)→P(n−1)として確認。ファジィ真理値の0〜1を確認し、粒数から値を決める未定義の関数・恣意的な数値例を削除。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全13版のMermaidソースを確認。10,000→9,999→9,998のみを1粒除去とし、100→10→1は反復と表示するよう修正。生成HTMLに各1個のMermaidブロックが存在。ブラウザーでのSVG描画は未確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "英語版で哲学のheapからプログラミングのheapへ誤リンクしていた2箇所を削除。Stanford Encyclopedia of PhilosophyのSorites Paradox、Fuzzy Logic、Vaguenessを全版に共通参照として追加し、内容とURLを確認。"
+        }
+      },
+      "summary": "日本語原文と全節を照合し、ソリテス推論の量化、曖昧さをめぐる立場、ファジィ値の例、制度上の閾値と意味論の違い、図の矢印、参考リンクを修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "記事単体のHugoビルドと13版のHTML構造・Mermaidソース存在確認を実施。ブラウザー操作環境は kernel assets のパス欠落で初期化に失敗し、SVGの視覚確認・アクセシビリティ確認は未実施。",
+        "共有ワークスペースへ統合済み、未公開。全サイトビルド、公開、公開後確認は未完了。",
+        "Hugoから既存のポルトガル語(pt)テーマ翻訳文字列7件の警告が出ました。"
+      ]
+    },
+    "post/砂山のパラドックス/index.pt.md": {
+      "source": "post/砂山のパラドックス/index.md",
+      "sourceHash": "379b393784455567c7dd164fbf8d3c12e8c1b1cc14c6f3b24e6fd71d835fdecf",
+      "translationHash": "82c14ebf4c94ddaa4a53f3f7f6ca23bfccf88d9d29fbd46af1c9dd7c3ccdf9af",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と導入、論証、曖昧述語、認識論的立場、ファジィ論理、超評価意味論、制度上の線引き、結論を照合。通常の三段論法という説明を連鎖推論に修正し、解決不能との断定や法的閾値と語義の混同を整理。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Sorites、vague predicate、epistemicism、fuzzy logic、supervaluationism、admissible precisification、supertruth/superfalsityの意味と各版での使い分けをStanford Encyclopedia of Philosophyと照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "10,000粒から1粒までの推論を、2≤n≤10,000に対するP(n)→P(n−1)として確認。ファジィ真理値の0〜1を確認し、粒数から値を決める未定義の関数・恣意的な数値例を削除。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全13版のMermaidソースを確認。10,000→9,999→9,998のみを1粒除去とし、100→10→1は反復と表示するよう修正。生成HTMLに各1個のMermaidブロックが存在。ブラウザーでのSVG描画は未確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "英語版で哲学のheapからプログラミングのheapへ誤リンクしていた2箇所を削除。Stanford Encyclopedia of PhilosophyのSorites Paradox、Fuzzy Logic、Vaguenessを全版に共通参照として追加し、内容とURLを確認。"
+        }
+      },
+      "summary": "日本語原文と全節を照合し、ソリテス推論の量化、曖昧さをめぐる立場、ファジィ値の例、制度上の閾値と意味論の違い、図の矢印、参考リンクを修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "記事単体のHugoビルドと13版のHTML構造・Mermaidソース存在確認を実施。ブラウザー操作環境は kernel assets のパス欠落で初期化に失敗し、SVGの視覚確認・アクセシビリティ確認は未実施。",
+        "共有ワークスペースへ統合済み、未公開。全サイトビルド、公開、公開後確認は未完了。",
+        "Hugoから既存のポルトガル語(pt)テーマ翻訳文字列7件の警告が出ました。"
+      ]
+    },
+    "post/砂山のパラドックス/index.ru.md": {
+      "source": "post/砂山のパラドックス/index.md",
+      "sourceHash": "379b393784455567c7dd164fbf8d3c12e8c1b1cc14c6f3b24e6fd71d835fdecf",
+      "translationHash": "bed42c55dc42808901bdd5e9906ca9938607cf9b09c65a09caf1525521ab40a2",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と導入、論証、曖昧述語、認識論的立場、ファジィ論理、超評価意味論、制度上の線引き、結論を照合。通常の三段論法という説明を連鎖推論に修正し、解決不能との断定や法的閾値と語義の混同を整理。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Sorites、vague predicate、epistemicism、fuzzy logic、supervaluationism、admissible precisification、supertruth/superfalsityの意味と各版での使い分けをStanford Encyclopedia of Philosophyと照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "10,000粒から1粒までの推論を、2≤n≤10,000に対するP(n)→P(n−1)として確認。ファジィ真理値の0〜1を確認し、粒数から値を決める未定義の関数・恣意的な数値例を削除。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全13版のMermaidソースを確認。10,000→9,999→9,998のみを1粒除去とし、100→10→1は反復と表示するよう修正。生成HTMLに各1個のMermaidブロックが存在。ブラウザーでのSVG描画は未確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "英語版で哲学のheapからプログラミングのheapへ誤リンクしていた2箇所を削除。Stanford Encyclopedia of PhilosophyのSorites Paradox、Fuzzy Logic、Vaguenessを全版に共通参照として追加し、内容とURLを確認。"
+        }
+      },
+      "summary": "日本語原文と全節を照合し、ソリテス推論の量化、曖昧さをめぐる立場、ファジィ値の例、制度上の閾値と意味論の違い、図の矢印、参考リンクを修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "記事単体のHugoビルドと13版のHTML構造・Mermaidソース存在確認を実施。ブラウザー操作環境は kernel assets のパス欠落で初期化に失敗し、SVGの視覚確認・アクセシビリティ確認は未実施。",
+        "共有ワークスペースへ統合済み、未公開。全サイトビルド、公開、公開後確認は未完了。",
+        "Hugoから既存のポルトガル語(pt)テーマ翻訳文字列7件の警告が出ました。"
+      ]
+    },
+    "post/砂山のパラドックス/index.zh-cn.md": {
+      "source": "post/砂山のパラドックス/index.md",
+      "sourceHash": "379b393784455567c7dd164fbf8d3c12e8c1b1cc14c6f3b24e6fd71d835fdecf",
+      "translationHash": "ce2e6f81704c411c9cde135175142b0e6c269eb65f6f1b09cb92935002b7eff2",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と導入、論証、曖昧述語、認識論的立場、ファジィ論理、超評価意味論、制度上の線引き、結論を照合。通常の三段論法という説明を連鎖推論に修正し、解決不能との断定や法的閾値と語義の混同を整理。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Sorites、vague predicate、epistemicism、fuzzy logic、supervaluationism、admissible precisification、supertruth/superfalsityの意味と各版での使い分けをStanford Encyclopedia of Philosophyと照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "10,000粒から1粒までの推論を、2≤n≤10,000に対するP(n)→P(n−1)として確認。ファジィ真理値の0〜1を確認し、粒数から値を決める未定義の関数・恣意的な数値例を削除。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全13版のMermaidソースを確認。10,000→9,999→9,998のみを1粒除去とし、100→10→1は反復と表示するよう修正。生成HTMLに各1個のMermaidブロックが存在。ブラウザーでのSVG描画は未確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "英語版で哲学のheapからプログラミングのheapへ誤リンクしていた2箇所を削除。Stanford Encyclopedia of PhilosophyのSorites Paradox、Fuzzy Logic、Vaguenessを全版に共通参照として追加し、内容とURLを確認。"
+        }
+      },
+      "summary": "日本語原文と全節を照合し、ソリテス推論の量化、曖昧さをめぐる立場、ファジィ値の例、制度上の閾値と意味論の違い、図の矢印、参考リンクを修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "記事単体のHugoビルドと13版のHTML構造・Mermaidソース存在確認を実施。ブラウザー操作環境は kernel assets のパス欠落で初期化に失敗し、SVGの視覚確認・アクセシビリティ確認は未実施。",
+        "共有ワークスペースへ統合済み、未公開。全サイトビルド、公開、公開後確認は未完了。",
+        "Hugoから既存のポルトガル語(pt)テーマ翻訳文字列7件の警告が出ました。"
+      ]
+    },
+    "post/砂山のパラドックス/index.zh-tw.md": {
+      "source": "post/砂山のパラドックス/index.md",
+      "sourceHash": "379b393784455567c7dd164fbf8d3c12e8c1b1cc14c6f3b24e6fd71d835fdecf",
+      "translationHash": "5170cab078191e7c90458e33f0f76b6967d9b8ec18fe7f0faaab3c52c3d85812",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と導入、論証、曖昧述語、認識論的立場、ファジィ論理、超評価意味論、制度上の線引き、結論を照合。通常の三段論法という説明を連鎖推論に修正し、解決不能との断定や法的閾値と語義の混同を整理。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Sorites、vague predicate、epistemicism、fuzzy logic、supervaluationism、admissible precisification、supertruth/superfalsityの意味と各版での使い分けをStanford Encyclopedia of Philosophyと照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "10,000粒から1粒までの推論を、2≤n≤10,000に対するP(n)→P(n−1)として確認。ファジィ真理値の0〜1を確認し、粒数から値を決める未定義の関数・恣意的な数値例を削除。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全13版のMermaidソースを確認。10,000→9,999→9,998のみを1粒除去とし、100→10→1は反復と表示するよう修正。生成HTMLに各1個のMermaidブロックが存在。ブラウザーでのSVG描画は未確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "英語版で哲学のheapからプログラミングのheapへ誤リンクしていた2箇所を削除。Stanford Encyclopedia of PhilosophyのSorites Paradox、Fuzzy Logic、Vaguenessを全版に共通参照として追加し、内容とURLを確認。"
+        }
+      },
+      "summary": "日本語原文と全節を照合し、ソリテス推論の量化、曖昧さをめぐる立場、ファジィ値の例、制度上の閾値と意味論の違い、図の矢印、参考リンクを修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "記事単体のHugoビルドと13版のHTML構造・Mermaidソース存在確認を実施。ブラウザー操作環境は kernel assets のパス欠落で初期化に失敗し、SVGの視覚確認・アクセシビリティ確認は未実施。",
+        "共有ワークスペースへ統合済み、未公開。全サイトビルド、公開、公開後確認は未完了。",
+        "Hugoから既存のポルトガル語(pt)テーマ翻訳文字列7件の警告が出ました。"
+      ]
+    },
+    "post/砂山のパラドックス/index.ar.md": {
+      "source": "post/砂山のパラドックス/index.md",
+      "sourceHash": "379b393784455567c7dd164fbf8d3c12e8c1b1cc14c6f3b24e6fd71d835fdecf",
+      "translationHash": "f37eccabf2d0d9c3cb307011236b1960bd12f64f91a15bacadafe1b581bdef02",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と導入、論証、曖昧述語、認識論的立場、ファジィ論理、超評価意味論、制度上の線引き、結論を照合。通常の三段論法という説明を連鎖推論に修正し、解決不能との断定や法的閾値と語義の混同を整理。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Sorites、vague predicate、epistemicism、fuzzy logic、supervaluationism、admissible precisification、supertruth/superfalsityの意味と各版での使い分けをStanford Encyclopedia of Philosophyと照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "10,000粒から1粒までの推論を、2≤n≤10,000に対するP(n)→P(n−1)として確認。ファジィ真理値の0〜1を確認し、粒数から値を決める未定義の関数・恣意的な数値例を削除。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全13版のMermaidソースを確認。10,000→9,999→9,998のみを1粒除去とし、100→10→1は反復と表示するよう修正。生成HTMLに各1個のMermaidブロックが存在。ブラウザーでのSVG描画は未確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "英語版で哲学のheapからプログラミングのheapへ誤リンクしていた2箇所を削除。Stanford Encyclopedia of PhilosophyのSorites Paradox、Fuzzy Logic、Vaguenessを全版に共通参照として追加し、内容とURLを確認。"
+        }
+      },
+      "summary": "日本語原文と全節を照合し、ソリテス推論の量化、曖昧さをめぐる立場、ファジィ値の例、制度上の閾値と意味論の違い、図の矢印、参考リンクを修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "記事単体のHugoビルドと13版のHTML構造・Mermaidソース存在確認を実施。ブラウザー操作環境は kernel assets のパス欠落で初期化に失敗し、SVGの視覚確認・アクセシビリティ確認は未実施。",
+        "共有ワークスペースへ統合済み、未公開。全サイトビルド、公開、公開後確認は未完了。",
+        "Hugoから既存のポルトガル語(pt)テーマ翻訳文字列7件の警告が出ました。"
+      ]
+    }
+  }
+}

@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/friedrich-engels-biography-philosophy/index.ar.md": {
+      "source": "post/friedrich-engels-biography-philosophy/index.md",
+      "sourceHash": "784fb2bfbb872fba7a8aaf1b2a436ef6f5699721f26f2a1239ef0fbbfad8bb37",
+      "translationHash": "099595bc079bd5d07b53e310be5a930c06d60e0ac4b5009d0ad4d14b54b768e4",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版の経歴と共同作業を照合。バーンズの生涯、パリでの再会、家業への復帰、草稿編集に関する断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "歴史的唯物論と『ドイツ・イデオロギー』の関係、草稿の刊行状況を照合。後世の編集と解釈の論点を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数式はなし。生没年、著作の刊行年と時系列を資料と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。13版の人物・著作の関係図をローカル表示で確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Stanford Encyclopedia of Philosophy、Dictionary of Irish Biography、資本論第2巻序文の記述を参照。参考リンクを追加。"
+        }
+      },
+      "summary": "バーンズとの関係、マルクスとの協業時期、草稿と『資本論』の編集過程を資料に沿って修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "歴史解釈には異説がある。13版の図をローカル確認。公開後確認は未実施。"
+      ]
+    },
+    "post/friedrich-engels-biography-philosophy/index.de.md": {
+      "source": "post/friedrich-engels-biography-philosophy/index.md",
+      "sourceHash": "784fb2bfbb872fba7a8aaf1b2a436ef6f5699721f26f2a1239ef0fbbfad8bb37",
+      "translationHash": "eff22ee1025372e2764e7d86c02cd0165d8cd45b36cfecc27857e38bf0a57fac",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版の経歴と共同作業を照合。バーンズの生涯、パリでの再会、家業への復帰、草稿編集に関する断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "歴史的唯物論と『ドイツ・イデオロギー』の関係、草稿の刊行状況を照合。後世の編集と解釈の論点を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数式はなし。生没年、著作の刊行年と時系列を資料と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。13版の人物・著作の関係図をローカル表示で確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Stanford Encyclopedia of Philosophy、Dictionary of Irish Biography、資本論第2巻序文の記述を参照。参考リンクを追加。"
+        }
+      },
+      "summary": "バーンズとの関係、マルクスとの協業時期、草稿と『資本論』の編集過程を資料に沿って修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "歴史解釈には異説がある。13版の図をローカル確認。公開後確認は未実施。"
+      ]
+    },
+    "post/friedrich-engels-biography-philosophy/index.en.md": {
+      "source": "post/friedrich-engels-biography-philosophy/index.md",
+      "sourceHash": "784fb2bfbb872fba7a8aaf1b2a436ef6f5699721f26f2a1239ef0fbbfad8bb37",
+      "translationHash": "589ce52c2444335a46861e33299d9affe2af00beba186c5f6946f5b791ee494e",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版の経歴と共同作業を照合。バーンズの生涯、パリでの再会、家業への復帰、草稿編集に関する断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "歴史的唯物論と『ドイツ・イデオロギー』の関係、草稿の刊行状況を照合。後世の編集と解釈の論点を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数式はなし。生没年、著作の刊行年と時系列を資料と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。13版の人物・著作の関係図をローカル表示で確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Stanford Encyclopedia of Philosophy、Dictionary of Irish Biography、資本論第2巻序文の記述を参照。参考リンクを追加。"
+        }
+      },
+      "summary": "バーンズとの関係、マルクスとの協業時期、草稿と『資本論』の編集過程を資料に沿って修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "歴史解釈には異説がある。13版の図をローカル確認。公開後確認は未実施。"
+      ]
+    },
+    "post/friedrich-engels-biography-philosophy/index.es.md": {
+      "source": "post/friedrich-engels-biography-philosophy/index.md",
+      "sourceHash": "784fb2bfbb872fba7a8aaf1b2a436ef6f5699721f26f2a1239ef0fbbfad8bb37",
+      "translationHash": "77cf97ad25b18d410ebfc0bc7c6a81f9bf2ddf55304e69f33d950f41a9fcc44d",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版の経歴と共同作業を照合。バーンズの生涯、パリでの再会、家業への復帰、草稿編集に関する断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "歴史的唯物論と『ドイツ・イデオロギー』の関係、草稿の刊行状況を照合。後世の編集と解釈の論点を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数式はなし。生没年、著作の刊行年と時系列を資料と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。13版の人物・著作の関係図をローカル表示で確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Stanford Encyclopedia of Philosophy、Dictionary of Irish Biography、資本論第2巻序文の記述を参照。参考リンクを追加。"
+        }
+      },
+      "summary": "バーンズとの関係、マルクスとの協業時期、草稿と『資本論』の編集過程を資料に沿って修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "歴史解釈には異説がある。13版の図をローカル確認。公開後確認は未実施。"
+      ]
+    },
+    "post/friedrich-engels-biography-philosophy/index.fr.md": {
+      "source": "post/friedrich-engels-biography-philosophy/index.md",
+      "sourceHash": "784fb2bfbb872fba7a8aaf1b2a436ef6f5699721f26f2a1239ef0fbbfad8bb37",
+      "translationHash": "ad58a728028d6c7edef4fc68fd4e51009efef3f9622d70d2fb90c76e8f9fd976",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版の経歴と共同作業を照合。バーンズの生涯、パリでの再会、家業への復帰、草稿編集に関する断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "歴史的唯物論と『ドイツ・イデオロギー』の関係、草稿の刊行状況を照合。後世の編集と解釈の論点を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数式はなし。生没年、著作の刊行年と時系列を資料と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。13版の人物・著作の関係図をローカル表示で確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Stanford Encyclopedia of Philosophy、Dictionary of Irish Biography、資本論第2巻序文の記述を参照。参考リンクを追加。"
+        }
+      },
+      "summary": "バーンズとの関係、マルクスとの協業時期、草稿と『資本論』の編集過程を資料に沿って修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "歴史解釈には異説がある。13版の図をローカル確認。公開後確認は未実施。"
+      ]
+    },
+    "post/friedrich-engels-biography-philosophy/index.hi.md": {
+      "source": "post/friedrich-engels-biography-philosophy/index.md",
+      "sourceHash": "784fb2bfbb872fba7a8aaf1b2a436ef6f5699721f26f2a1239ef0fbbfad8bb37",
+      "translationHash": "be16cc5631bb358877000714e28f631a11f3e6c0efae92f2684a717fe1b10a75",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版の経歴と共同作業を照合。バーンズの生涯、パリでの再会、家業への復帰、草稿編集に関する断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "歴史的唯物論と『ドイツ・イデオロギー』の関係、草稿の刊行状況を照合。後世の編集と解釈の論点を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数式はなし。生没年、著作の刊行年と時系列を資料と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。13版の人物・著作の関係図をローカル表示で確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Stanford Encyclopedia of Philosophy、Dictionary of Irish Biography、資本論第2巻序文の記述を参照。参考リンクを追加。"
+        }
+      },
+      "summary": "バーンズとの関係、マルクスとの協業時期、草稿と『資本論』の編集過程を資料に沿って修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "歴史解釈には異説がある。13版の図をローカル確認。公開後確認は未実施。"
+      ]
+    },
+    "post/friedrich-engels-biography-philosophy/index.id.md": {
+      "source": "post/friedrich-engels-biography-philosophy/index.md",
+      "sourceHash": "784fb2bfbb872fba7a8aaf1b2a436ef6f5699721f26f2a1239ef0fbbfad8bb37",
+      "translationHash": "ca303e36ae8fd06122baf6b084781338b49a535a3b659db6c6483502278a1aa9",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版の経歴と共同作業を照合。バーンズの生涯、パリでの再会、家業への復帰、草稿編集に関する断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "歴史的唯物論と『ドイツ・イデオロギー』の関係、草稿の刊行状況を照合。後世の編集と解釈の論点を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数式はなし。生没年、著作の刊行年と時系列を資料と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。13版の人物・著作の関係図をローカル表示で確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Stanford Encyclopedia of Philosophy、Dictionary of Irish Biography、資本論第2巻序文の記述を参照。参考リンクを追加。"
+        }
+      },
+      "summary": "バーンズとの関係、マルクスとの協業時期、草稿と『資本論』の編集過程を資料に沿って修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "歴史解釈には異説がある。13版の図をローカル確認。公開後確認は未実施。"
+      ]
+    },
+    "post/friedrich-engels-biography-philosophy/index.ko.md": {
+      "source": "post/friedrich-engels-biography-philosophy/index.md",
+      "sourceHash": "784fb2bfbb872fba7a8aaf1b2a436ef6f5699721f26f2a1239ef0fbbfad8bb37",
+      "translationHash": "901c2c83dce086a7629738d68cb2f70a0d5d0e665e0a6d7f280865d449144707",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版の経歴と共同作業を照合。バーンズの生涯、パリでの再会、家業への復帰、草稿編集に関する断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "歴史的唯物論と『ドイツ・イデオロギー』の関係、草稿の刊行状況を照合。後世の編集と解釈の論点を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数式はなし。生没年、著作の刊行年と時系列を資料と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。13版の人物・著作の関係図をローカル表示で確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Stanford Encyclopedia of Philosophy、Dictionary of Irish Biography、資本論第2巻序文の記述を参照。参考リンクを追加。"
+        }
+      },
+      "summary": "バーンズとの関係、マルクスとの協業時期、草稿と『資本論』の編集過程を資料に沿って修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "歴史解釈には異説がある。13版の図をローカル確認。公開後確認は未実施。"
+      ]
+    },
+    "post/friedrich-engels-biography-philosophy/index.pt.md": {
+      "source": "post/friedrich-engels-biography-philosophy/index.md",
+      "sourceHash": "784fb2bfbb872fba7a8aaf1b2a436ef6f5699721f26f2a1239ef0fbbfad8bb37",
+      "translationHash": "16bd638b0adbd6be68e033d370cccb3c23419dab987fca42fc7005debf0712d9",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版の経歴と共同作業を照合。バーンズの生涯、パリでの再会、家業への復帰、草稿編集に関する断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "歴史的唯物論と『ドイツ・イデオロギー』の関係、草稿の刊行状況を照合。後世の編集と解釈の論点を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数式はなし。生没年、著作の刊行年と時系列を資料と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。13版の人物・著作の関係図をローカル表示で確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Stanford Encyclopedia of Philosophy、Dictionary of Irish Biography、資本論第2巻序文の記述を参照。参考リンクを追加。"
+        }
+      },
+      "summary": "バーンズとの関係、マルクスとの協業時期、草稿と『資本論』の編集過程を資料に沿って修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "歴史解釈には異説がある。13版の図をローカル確認。公開後確認は未実施。"
+      ]
+    },
+    "post/friedrich-engels-biography-philosophy/index.ru.md": {
+      "source": "post/friedrich-engels-biography-philosophy/index.md",
+      "sourceHash": "784fb2bfbb872fba7a8aaf1b2a436ef6f5699721f26f2a1239ef0fbbfad8bb37",
+      "translationHash": "41b77e2863a1cbc5ff0b9aff0ceca43f0aa0f299c2bd30e4948be0d5d5efb6d2",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版の経歴と共同作業を照合。バーンズの生涯、パリでの再会、家業への復帰、草稿編集に関する断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "歴史的唯物論と『ドイツ・イデオロギー』の関係、草稿の刊行状況を照合。後世の編集と解釈の論点を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数式はなし。生没年、著作の刊行年と時系列を資料と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。13版の人物・著作の関係図をローカル表示で確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Stanford Encyclopedia of Philosophy、Dictionary of Irish Biography、資本論第2巻序文の記述を参照。参考リンクを追加。"
+        }
+      },
+      "summary": "バーンズとの関係、マルクスとの協業時期、草稿と『資本論』の編集過程を資料に沿って修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "歴史解釈には異説がある。13版の図をローカル確認。公開後確認は未実施。"
+      ]
+    },
+    "post/friedrich-engels-biography-philosophy/index.zh-cn.md": {
+      "source": "post/friedrich-engels-biography-philosophy/index.md",
+      "sourceHash": "784fb2bfbb872fba7a8aaf1b2a436ef6f5699721f26f2a1239ef0fbbfad8bb37",
+      "translationHash": "49c212591bb0e4f1e104a10b970d614e8595fdd32168c956072f07350b369987",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版の経歴と共同作業を照合。バーンズの生涯、パリでの再会、家業への復帰、草稿編集に関する断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "歴史的唯物論と『ドイツ・イデオロギー』の関係、草稿の刊行状況を照合。後世の編集と解釈の論点を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数式はなし。生没年、著作の刊行年と時系列を資料と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。13版の人物・著作の関係図をローカル表示で確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Stanford Encyclopedia of Philosophy、Dictionary of Irish Biography、資本論第2巻序文の記述を参照。参考リンクを追加。"
+        }
+      },
+      "summary": "バーンズとの関係、マルクスとの協業時期、草稿と『資本論』の編集過程を資料に沿って修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "歴史解釈には異説がある。13版の図をローカル確認。公開後確認は未実施。"
+      ]
+    },
+    "post/friedrich-engels-biography-philosophy/index.zh-tw.md": {
+      "source": "post/friedrich-engels-biography-philosophy/index.md",
+      "sourceHash": "784fb2bfbb872fba7a8aaf1b2a436ef6f5699721f26f2a1239ef0fbbfad8bb37",
+      "translationHash": "0d3bc1a5f7343052a3566e3a775585c8aa3b554419fb3e43517aeeeab59ccfa3",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版の経歴と共同作業を照合。バーンズの生涯、パリでの再会、家業への復帰、草稿編集に関する断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "歴史的唯物論と『ドイツ・イデオロギー』の関係、草稿の刊行状況を照合。後世の編集と解釈の論点を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数式はなし。生没年、著作の刊行年と時系列を資料と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。13版の人物・著作の関係図をローカル表示で確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Stanford Encyclopedia of Philosophy、Dictionary of Irish Biography、資本論第2巻序文の記述を参照。参考リンクを追加。"
+        }
+      },
+      "summary": "バーンズとの関係、マルクスとの協業時期、草稿と『資本論』の編集過程を資料に沿って修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "歴史解釈には異説がある。13版の図をローカル確認。公開後確認は未実施。"
+      ]
+    }
+  }
+}

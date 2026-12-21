@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/history-of-nec/index.ar.md": {
+      "source": "post/history-of-nec/index.md",
+      "sourceHash": "62f389237d04c0ff9c06dcf6b69c76d6343c1f5b3f5f80377366bb69d9e9a50d",
+      "translationHash": "d6288a5b5b543e3e199fffb88a7fce30dd7f53238f88784fe4f5542a4e0a64fd",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語の創業、通信、宇宙、C&C、PC-98、事業再編を照合し、要点のみだった12翻訳に年代と経緯を補った。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "小林宏治の役職、C&C、DOS/VとPC/AT互換機、PC98-NX、Lenovoとの合弁を確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。製品名と年を年表および資料と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。機種の関係図を13版でHugoとEdgeにより検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NEC社史は検索閲覧で確認。自動HTTP検査では403。情報処理学会とLenovoの2 URLはHTTP 200。"
+        }
+      },
+      "summary": "創業へのWestern Electricの参加、C&C提唱時の役職、PC-98からPC98-NXへの転換、Lenovo合弁の説明を修正。翻訳の欠落を補完。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と企業史の専門家による独立校閲は未実施。",
+        "NEC社史は検索閲覧で参照。自動HTTP検査は403。13版のローカル描画を検査し、公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/history-of-nec/index.de.md": {
+      "source": "post/history-of-nec/index.md",
+      "sourceHash": "62f389237d04c0ff9c06dcf6b69c76d6343c1f5b3f5f80377366bb69d9e9a50d",
+      "translationHash": "221c4150a3a436b41525b5f492b56da701f1dc6264144e4e022a181ee1a3f62b",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語の創業、通信、宇宙、C&C、PC-98、事業再編を照合し、要点のみだった12翻訳に年代と経緯を補った。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "小林宏治の役職、C&C、DOS/VとPC/AT互換機、PC98-NX、Lenovoとの合弁を確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。製品名と年を年表および資料と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。機種の関係図を13版でHugoとEdgeにより検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NEC社史は検索閲覧で確認。自動HTTP検査では403。情報処理学会とLenovoの2 URLはHTTP 200。"
+        }
+      },
+      "summary": "創業へのWestern Electricの参加、C&C提唱時の役職、PC-98からPC98-NXへの転換、Lenovo合弁の説明を修正。翻訳の欠落を補完。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と企業史の専門家による独立校閲は未実施。",
+        "NEC社史は検索閲覧で参照。自動HTTP検査は403。13版のローカル描画を検査し、公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/history-of-nec/index.en.md": {
+      "source": "post/history-of-nec/index.md",
+      "sourceHash": "62f389237d04c0ff9c06dcf6b69c76d6343c1f5b3f5f80377366bb69d9e9a50d",
+      "translationHash": "f6a83520e065c3e70d8b52ec49d6984cd6b3bc534074c4f68e495907b2c10ea0",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語の創業、通信、宇宙、C&C、PC-98、事業再編を照合し、要点のみだった12翻訳に年代と経緯を補った。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "小林宏治の役職、C&C、DOS/VとPC/AT互換機、PC98-NX、Lenovoとの合弁を確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。製品名と年を年表および資料と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。機種の関係図を13版でHugoとEdgeにより検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NEC社史は検索閲覧で確認。自動HTTP検査では403。情報処理学会とLenovoの2 URLはHTTP 200。"
+        }
+      },
+      "summary": "創業へのWestern Electricの参加、C&C提唱時の役職、PC-98からPC98-NXへの転換、Lenovo合弁の説明を修正。翻訳の欠落を補完。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と企業史の専門家による独立校閲は未実施。",
+        "NEC社史は検索閲覧で参照。自動HTTP検査は403。13版のローカル描画を検査し、公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/history-of-nec/index.es.md": {
+      "source": "post/history-of-nec/index.md",
+      "sourceHash": "62f389237d04c0ff9c06dcf6b69c76d6343c1f5b3f5f80377366bb69d9e9a50d",
+      "translationHash": "9652e1c47c3f9e5b24549d1b764e6256e856f2fd2b44415d6eb19ae5206db7c7",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語の創業、通信、宇宙、C&C、PC-98、事業再編を照合し、要点のみだった12翻訳に年代と経緯を補った。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "小林宏治の役職、C&C、DOS/VとPC/AT互換機、PC98-NX、Lenovoとの合弁を確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。製品名と年を年表および資料と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。機種の関係図を13版でHugoとEdgeにより検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NEC社史は検索閲覧で確認。自動HTTP検査では403。情報処理学会とLenovoの2 URLはHTTP 200。"
+        }
+      },
+      "summary": "創業へのWestern Electricの参加、C&C提唱時の役職、PC-98からPC98-NXへの転換、Lenovo合弁の説明を修正。翻訳の欠落を補完。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と企業史の専門家による独立校閲は未実施。",
+        "NEC社史は検索閲覧で参照。自動HTTP検査は403。13版のローカル描画を検査し、公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/history-of-nec/index.fr.md": {
+      "source": "post/history-of-nec/index.md",
+      "sourceHash": "62f389237d04c0ff9c06dcf6b69c76d6343c1f5b3f5f80377366bb69d9e9a50d",
+      "translationHash": "c6a5463cf476989905d630a3a823d9ad2ac40c090017d1134dfa1ea55eea4ee0",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語の創業、通信、宇宙、C&C、PC-98、事業再編を照合し、要点のみだった12翻訳に年代と経緯を補った。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "小林宏治の役職、C&C、DOS/VとPC/AT互換機、PC98-NX、Lenovoとの合弁を確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。製品名と年を年表および資料と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。機種の関係図を13版でHugoとEdgeにより検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NEC社史は検索閲覧で確認。自動HTTP検査では403。情報処理学会とLenovoの2 URLはHTTP 200。"
+        }
+      },
+      "summary": "創業へのWestern Electricの参加、C&C提唱時の役職、PC-98からPC98-NXへの転換、Lenovo合弁の説明を修正。翻訳の欠落を補完。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と企業史の専門家による独立校閲は未実施。",
+        "NEC社史は検索閲覧で参照。自動HTTP検査は403。13版のローカル描画を検査し、公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/history-of-nec/index.hi.md": {
+      "source": "post/history-of-nec/index.md",
+      "sourceHash": "62f389237d04c0ff9c06dcf6b69c76d6343c1f5b3f5f80377366bb69d9e9a50d",
+      "translationHash": "fadf5239a0f530c2bcf4cb35ae8a1eca84695c03217f0e8fa1e82a026b927188",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語の創業、通信、宇宙、C&C、PC-98、事業再編を照合し、要点のみだった12翻訳に年代と経緯を補った。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "小林宏治の役職、C&C、DOS/VとPC/AT互換機、PC98-NX、Lenovoとの合弁を確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。製品名と年を年表および資料と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。機種の関係図を13版でHugoとEdgeにより検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NEC社史は検索閲覧で確認。自動HTTP検査では403。情報処理学会とLenovoの2 URLはHTTP 200。"
+        }
+      },
+      "summary": "創業へのWestern Electricの参加、C&C提唱時の役職、PC-98からPC98-NXへの転換、Lenovo合弁の説明を修正。翻訳の欠落を補完。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と企業史の専門家による独立校閲は未実施。",
+        "NEC社史は検索閲覧で参照。自動HTTP検査は403。13版のローカル描画を検査し、公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/history-of-nec/index.id.md": {
+      "source": "post/history-of-nec/index.md",
+      "sourceHash": "62f389237d04c0ff9c06dcf6b69c76d6343c1f5b3f5f80377366bb69d9e9a50d",
+      "translationHash": "fb048621b4e2e624cac798ec07566ab05b91ef2aec192363420b49702f0cf035",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語の創業、通信、宇宙、C&C、PC-98、事業再編を照合し、要点のみだった12翻訳に年代と経緯を補った。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "小林宏治の役職、C&C、DOS/VとPC/AT互換機、PC98-NX、Lenovoとの合弁を確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。製品名と年を年表および資料と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。機種の関係図を13版でHugoとEdgeにより検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NEC社史は検索閲覧で確認。自動HTTP検査では403。情報処理学会とLenovoの2 URLはHTTP 200。"
+        }
+      },
+      "summary": "創業へのWestern Electricの参加、C&C提唱時の役職、PC-98からPC98-NXへの転換、Lenovo合弁の説明を修正。翻訳の欠落を補完。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と企業史の専門家による独立校閲は未実施。",
+        "NEC社史は検索閲覧で参照。自動HTTP検査は403。13版のローカル描画を検査し、公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/history-of-nec/index.ko.md": {
+      "source": "post/history-of-nec/index.md",
+      "sourceHash": "62f389237d04c0ff9c06dcf6b69c76d6343c1f5b3f5f80377366bb69d9e9a50d",
+      "translationHash": "09492ddbabf1df2724d30f6ffa05ee7dc1b2f08c8ce5f061abc6461f9ea568ef",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語の創業、通信、宇宙、C&C、PC-98、事業再編を照合し、要点のみだった12翻訳に年代と経緯を補った。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "小林宏治の役職、C&C、DOS/VとPC/AT互換機、PC98-NX、Lenovoとの合弁を確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。製品名と年を年表および資料と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。機種の関係図を13版でHugoとEdgeにより検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NEC社史は検索閲覧で確認。自動HTTP検査では403。情報処理学会とLenovoの2 URLはHTTP 200。"
+        }
+      },
+      "summary": "創業へのWestern Electricの参加、C&C提唱時の役職、PC-98からPC98-NXへの転換、Lenovo合弁の説明を修正。翻訳の欠落を補完。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と企業史の専門家による独立校閲は未実施。",
+        "NEC社史は検索閲覧で参照。自動HTTP検査は403。13版のローカル描画を検査し、公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/history-of-nec/index.pt.md": {
+      "source": "post/history-of-nec/index.md",
+      "sourceHash": "62f389237d04c0ff9c06dcf6b69c76d6343c1f5b3f5f80377366bb69d9e9a50d",
+      "translationHash": "c48e722844f8fb9d1b582e32ca25d4541f632451d2338fb57d175b9b481b961e",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語の創業、通信、宇宙、C&C、PC-98、事業再編を照合し、要点のみだった12翻訳に年代と経緯を補った。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "小林宏治の役職、C&C、DOS/VとPC/AT互換機、PC98-NX、Lenovoとの合弁を確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。製品名と年を年表および資料と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。機種の関係図を13版でHugoとEdgeにより検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NEC社史は検索閲覧で確認。自動HTTP検査では403。情報処理学会とLenovoの2 URLはHTTP 200。"
+        }
+      },
+      "summary": "創業へのWestern Electricの参加、C&C提唱時の役職、PC-98からPC98-NXへの転換、Lenovo合弁の説明を修正。翻訳の欠落を補完。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と企業史の専門家による独立校閲は未実施。",
+        "NEC社史は検索閲覧で参照。自動HTTP検査は403。13版のローカル描画を検査し、公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/history-of-nec/index.ru.md": {
+      "source": "post/history-of-nec/index.md",
+      "sourceHash": "62f389237d04c0ff9c06dcf6b69c76d6343c1f5b3f5f80377366bb69d9e9a50d",
+      "translationHash": "389d9936db80ad2e9b62df6c8ad6b26552af215ea732f6d97bd012bc7212d2c2",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語の創業、通信、宇宙、C&C、PC-98、事業再編を照合し、要点のみだった12翻訳に年代と経緯を補った。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "小林宏治の役職、C&C、DOS/VとPC/AT互換機、PC98-NX、Lenovoとの合弁を確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。製品名と年を年表および資料と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。機種の関係図を13版でHugoとEdgeにより検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NEC社史は検索閲覧で確認。自動HTTP検査では403。情報処理学会とLenovoの2 URLはHTTP 200。"
+        }
+      },
+      "summary": "創業へのWestern Electricの参加、C&C提唱時の役職、PC-98からPC98-NXへの転換、Lenovo合弁の説明を修正。翻訳の欠落を補完。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と企業史の専門家による独立校閲は未実施。",
+        "NEC社史は検索閲覧で参照。自動HTTP検査は403。13版のローカル描画を検査し、公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/history-of-nec/index.zh-cn.md": {
+      "source": "post/history-of-nec/index.md",
+      "sourceHash": "62f389237d04c0ff9c06dcf6b69c76d6343c1f5b3f5f80377366bb69d9e9a50d",
+      "translationHash": "35298e6f0eacc7c3b5b2bb67cd0dc2ce91120323096902995a9bf4ba4a70f31f",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語の創業、通信、宇宙、C&C、PC-98、事業再編を照合し、要点のみだった12翻訳に年代と経緯を補った。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "小林宏治の役職、C&C、DOS/VとPC/AT互換機、PC98-NX、Lenovoとの合弁を確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。製品名と年を年表および資料と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。機種の関係図を13版でHugoとEdgeにより検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NEC社史は検索閲覧で確認。自動HTTP検査では403。情報処理学会とLenovoの2 URLはHTTP 200。"
+        }
+      },
+      "summary": "創業へのWestern Electricの参加、C&C提唱時の役職、PC-98からPC98-NXへの転換、Lenovo合弁の説明を修正。翻訳の欠落を補完。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と企業史の専門家による独立校閲は未実施。",
+        "NEC社史は検索閲覧で参照。自動HTTP検査は403。13版のローカル描画を検査し、公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/history-of-nec/index.zh-tw.md": {
+      "source": "post/history-of-nec/index.md",
+      "sourceHash": "62f389237d04c0ff9c06dcf6b69c76d6343c1f5b3f5f80377366bb69d9e9a50d",
+      "translationHash": "032685df2d628a6006fbbb6da7050e125fd9d3a43ba06319064b6e2d08f28f4f",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語の創業、通信、宇宙、C&C、PC-98、事業再編を照合し、要点のみだった12翻訳に年代と経緯を補った。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "小林宏治の役職、C&C、DOS/VとPC/AT互換機、PC98-NX、Lenovoとの合弁を確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。製品名と年を年表および資料と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。機種の関係図を13版でHugoとEdgeにより検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NEC社史は検索閲覧で確認。自動HTTP検査では403。情報処理学会とLenovoの2 URLはHTTP 200。"
+        }
+      },
+      "summary": "創業へのWestern Electricの参加、C&C提唱時の役職、PC-98からPC98-NXへの転換、Lenovo合弁の説明を修正。翻訳の欠落を補完。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と企業史の専門家による独立校閲は未実施。",
+        "NEC社史は検索閲覧で参照。自動HTTP検査は403。13版のローカル描画を検査し、公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    }
+  }
+}

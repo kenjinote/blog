@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-mother-teresa/index.fr.md": {
+      "source": "post/biography-mother-teresa/index.md",
+      "sourceHash": "1bb0e63c6e0a1390b00639b299398a4daaf35787a73220bd311b22e62712fb23",
+      "translationHash": "f9c4ebdc270d89ed93102eb2f085875e0b50c0b690d88e3efeea3274318445de",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete prose and localized chronology against Japanese, including the vocation account, named institutions, foundation milestones, philosophical/faith statements, criticisms, death, age, and 2016 canonization; revised uncertain quote attribution consistently."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked names and terms for Agnes/Gonxha/Anjezë Bojaxhiu, North Macedonia/Skopje, Sisters of Loreto, “call within a call,” Missionaries of Charity, Nirmal Hriday, Shishu Bhavan, Shanti Nagar, caste, Nobel Peace Prize, and canonization; checked localized timeline labels."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No formulas or mathematical derivations occur; dates and ages were checked as narrative details."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code occurs. The only fenced block is a conceptual Mermaid timeline; event names and dates were compared across the localized diagrams."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the only Markdown link found: an unrelated Arabic link to a Windows file-path tutorial was removed. The Japanese source and the other translations contain no Markdown links."
+        }
+      },
+      "summary": "Compared the full translation and localized relationship diagram with Japanese. Removed duplicate dates, repaired truncated descriptions, corrected the Traditional Chinese Kolkata typo, and removed an unrelated Arabic link to a Windows tutorial. Reframed “The opposite of love is indifference” as a frequently attributed but unverified quotation, noting Elie Wiesel’s documented use of a similar formulation. Removed the unverified current “130+ countries” figure and softened the legacy paragraph to acknowledge criticism and recipient experience.",
+      "limitations": [
+        "AI-only proofreading; no native-speaker, professional translator, religious historian, medical professional, or people served by the organization independently reviewed the language editions.",
+        "Historical verification was limited to the milestones and attribution issues identified in source-notes.md. Broader biographical, theological, medical-care, and evaluative claims were not comprehensively fact-checked.",
+        "An isolated Hugo staging build passed. No publication was performed; public rendering and post-publication verification remain pending."
+      ]
+    }
+  }
+}

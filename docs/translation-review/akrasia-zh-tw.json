@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/akrasia-weakness-of-will-socrates-aristotle-davidson-practical-rationality/index.zh-tw.md": {
+      "source": "post/akrasia-weakness-of-will-socrates-aristotle-davidson-practical-rationality/index.ja.md",
+      "sourceHash": "2b8226675bf3882c8fb07bbc10bbb5d26ba38b3b45d0869106f85689fc64086b",
+      "translationHash": "b707302274d27d141b3e9052b96e4a62793b26b3f56c22e3d79b18e170af028a",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete Traditional Chinese edition with the Japanese source across meaning, terminology, mathematics, diagrams/code, references and links. Restored the procrastination example, Medea context and roadmap; clarified the limits of the neuroeconomic evidence in the conclusion.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete edition by corresponding sections (the translation groups source sections under different numbering). Checked the strict definition, Socratic/Medea/Ovid framing, Plato/Aristotle arguments, Davidson, Watson/Holton/Rorty/Mele, discounting, neuroimaging caveats, self-control strategies and conclusion. Restored the omitted procrastination example, Euripides context/translated lament and the article roadmap."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked consistent terms and distinctions for akrasia/weakness of will/continence, Socratic measurement, Platonic soul parts, Aristotelian character and practical syllogism, conditional/all-out judgments, valuation/motivation, Holton’s resolutions, exponential/hyperbolic discounting, precommitment and bundling."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked exponential value ratio and time consistency, hyperbolic value/rate equations, beta-delta notation, reversal at t*=7 and the t=0/4/7/9/10 table. Independently recalculated all table values and the five-choice N=4, tau=10 bundle at t=9 (LL≈52.68, SS≈50.73)."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared Mermaid diagrams with the source: practical-syllogism graph 7 actual nodes/6 edges; self-control graph 9 actual nodes/8 edges. Node labels and edge relationships correspond. No executable fenced code occurs in either edition."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All 32 bibliography rows exactly match the Japanese source, including the seven Markdown DOI labels and destination URLs. Publisher landing pages could not be independently fetched because review-browser requests encountered redirects/403 responses."
+        }
+      },
+      "limitations": [
+        "AI review by Codex; no human or native-speaker certification.",
+        "Evidence is tied to these exact source and translation hashes; later edits make the record stale.",
+        "Publisher DOI landing-page content was not independently fetched; IDs, targets and bibliography parity were compared.",
+        "Public deployment/post-publication verification remain pending; six other translations of this article plus the site-wide queue remain unfinished."
+      ]
+    }
+  }
+}

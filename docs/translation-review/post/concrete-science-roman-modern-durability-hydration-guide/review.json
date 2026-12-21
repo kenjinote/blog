@@ -1,0 +1,449 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/concrete-science-roman-modern-durability-hydration-guide/index.fr.md": {
+      "source": "post/concrete-science-roman-modern-durability-hydration-guide/index.ja.md",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "37a0c136a546e61072dfa79911e1fa3ac36cd66419599122628dfea600d3343c",
+      "translationHash": "3bffb6624645e06ce77fb62ad4a8935fbeb6c5ab6259e59e9db9150a086463d2",
+      "reviewKind": "ai",
+      "summary": "Expanded and reviewed the French short draft against the revised Japanese source. Corrected unsupported consumption, curing, Roman-concrete, passivation, corrosion, UHPC and emissions claims; restored omitted subsections, equations, diagrams and a matching bibliography.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all seven source chapters and subsections with French. Added Pantheon load behavior, variable Roman mixes and marine-mineral evidence, Abrams' relation, RC design, carbonation/chloride/ASR/freeze-thaw, UHPC, supplementary materials, mineralization and microbial-repair limitations."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked French terminology for pouzzolane, chaux vive, clastes de chaux, clinker phases, C-S-H, rapport eau/ciment, béton armé, passivation, carbonatation, corrosion localisée par chlorures, réaction alcali-silice, gel-dégel, BFUP, matériaux cimentaires complémentaires, minéralisation and microbial repair."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 11 equations: quicklime and C3S/C2S hydration, Abrams relation, nominal RC moment, carbonation reaction and depth approximation, anodic/cathodic corrosion, mineral carbonation, and balanced calcium-lactate oxidation. Localized E/C notation represents source W/C."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Inspected all eight French Mermaid diagrams against Japanese; corrected claims about self-healing, passivation, chloride thresholds, corrosion, UHPC and emissions. There are no executable code examples. Mermaid was inspected but not rendered in a browser."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared the four bibliography URLs with Japanese and checked the primary research, IEA, FHWA and Portland Cement Association references. The four targets match; there are no inline article links."
+        }
+      },
+      "limitations": [
+        "Reviewer is Codex (AI); no human French editor or native-speaker sign-off has been obtained.",
+        "Mathematical notation was inspected in source but not rendered by the site's math engine.",
+        "Mermaid diagrams were inspected but not rendered in the site's browser environment.",
+        "No site build, publication or post-publication verification has been performed."
+      ]
+    },
+    "post/concrete-science-roman-modern-durability-hydration-guide/index.es.md": {
+      "source": "post/concrete-science-roman-modern-durability-hydration-guide/index.ja.md",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "37a0c136a546e61072dfa79911e1fa3ac36cd66419599122628dfea600d3343c",
+      "translationHash": "589f98b5291331270a2d7b37aabdff9a0051bc49f007bc91fd7a4d194000f7c7",
+      "reviewKind": "ai",
+      "summary": "Expanded and reviewed the Spanish short draft against the revised Japanese source. Removed unsupported usage, hydration, Roman-concrete, passivation, corrosion, freeze-thaw, UHPC, and emissions claims; restored missing subsections and equations; and aligned the diagrams and bibliography.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the seven source chapters and subsections against Spanish. Restored the Pantheon load-path explanation, variation in Roman recipes and marine samples, Abrams relation, RC design, corrosion mechanisms, ASR/freeze-thaw, UHPC table, SCMs, CO2 curing and microbial-repair limits."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Spanish terms for puzolana, cal viva, clastos de cal, fases del clínker, C-S-H, relación agua/cemento, hormigón armado, pasivación, carbonatación, corrosión localizada por cloruros, RAS, hielo-deshielo, UHPC, materiales cementicios suplementarios, mineralización y reparación microbiana."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 11 equations: hydration of quicklime and C3S/C2S, Abrams relation, nominal RC moment, carbonation reaction and depth approximation, anodic/cathodic corrosion, mineral carbonation, and balanced calcium-lactate oxidation. The localized a/c notation expresses the source W/C relation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Inspected all eight Spanish Mermaid diagrams against Japanese and corrected overstatements about self-healing, passivation, chloride limits, corrosion, UHPC and emissions. There are no executable code examples. Mermaid was inspected but not rendered in a browser."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared the four bibliography URLs with Japanese and checked the primary research, IEA, FHWA and Portland Cement Association references. Both versions contain the same four source links; there are no inline article links."
+        }
+      },
+      "limitations": [
+        "Reviewer is Codex (AI); no human Spanish-language editor or native-speaker sign-off has been obtained.",
+        "Mathematical notation was inspected in source but not rendered by the site's math engine.",
+        "Mermaid diagrams were inspected but not rendered in the site's browser environment.",
+        "No site build, publication or post-publication verification has been performed."
+      ]
+    },
+    "post/concrete-science-roman-modern-durability-hydration-guide/index.en.md": {
+      "source": "post/concrete-science-roman-modern-durability-hydration-guide/index.ja.md",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "37a0c136a546e61072dfa79911e1fa3ac36cd66419599122628dfea600d3343c",
+      "translationHash": "629f96eb7b0f94cd4dc99fc8b1e2a36b19a98a33889fc2a8e467cc264f97cf00",
+      "reviewKind": "ai",
+      "summary": "Reviewed the English translation against the revised Japanese source. Removed unsupported consumption, curing, Roman-concrete, passivation, corrosion, freeze-thaw, UHPC, and emissions claims; aligned the section structure, equations, figures, and primary/official references.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all seven source chapters and subsections with English. Corrected the introduction, Pantheon mechanics, variability of Roman mixes and marine samples, cement hydration, Abrams relation, RC behavior, carbonation/chloride/ASR/freeze-thaw, UHPC, SCMs, CO2 curing, and microbial repair."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked terms for opus caementicium, pozzolana, lime clasts, clinker phases, C-S-H, water-cement ratio, reinforced concrete, thermal expansion, passivation, carbonation, chloride-induced pitting, ASR, freeze-thaw, UHPC, supplementary cementitious materials, mineral carbonation, and microbial crack repair."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 11 equations: quicklime hydration, C3S/C2S hydration, Abrams relation, nominal RC moment, carbonation reaction and depth model, anodic/cathodic corrosion reactions, mineral carbonation, and balanced calcium-lactate oxidation. Values and stoichiometry match the source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Inspected all eight English Mermaid diagrams against Japanese, correcting self-healing, passivation, corrosion, UHPC, and emissions labels. There are no executable code examples. Mermaid was inspected but not rendered in a browser."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared the four unique bibliography targets with Japanese and checked the primary research, IEA, FHWA, and Portland Cement Association references. Both versions contain the same four source links; there are no inline links in the article body."
+        }
+      },
+      "limitations": [
+        "Reviewer is Codex (AI); no human English-language editor has signed off.",
+        "Mathematical notation was checked in source but not rendered by the site's math engine.",
+        "Mermaid diagrams were inspected but not rendered in the site's browser environment.",
+        "No site build, publication, or post-publication verification has been performed."
+      ]
+    },
+    "post/concrete-science-roman-modern-durability-hydration-guide/index.de.md": {
+      "source": "post/concrete-science-roman-modern-durability-hydration-guide/index.ja.md",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "37a0c136a546e61072dfa79911e1fa3ac36cd66419599122628dfea600d3343c",
+      "translationHash": "2f7130d98a0a56ec3f57a29c8d02074843aa240aa3ebcbbca1dba05f50a80f80",
+      "reviewKind": "ai",
+      "summary": "Reviewed the German translation against the revised Japanese source. Replaced unsupported consumption, hydration, Roman-concrete, reinforcement, corrosion, UHPC and cement-emissions claims; restored omitted subsection topics, equations, qualified mechanisms and a matching bibliography; aligned all diagrams with the source.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all seven source chapters and subsections against German, including Pantheon geometry, variable Roman mixes, marine-mineral evidence, Abrams' relation, RC design, corrosion processes, ASR/freeze-thaw, PCE/UHPC, emissions, supplementary materials, mineralization and microbial repair. Corrected absolute or inaccurate statements."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked German technical terms for cement clinker phases, hydration, pozzolana, lime clasts, C-S-H, Wasser-Zement-Wert, Stahlbeton, Passivierung, Karbonatisierung, Chlorid-Lochkorrosion, AKR, Frost-Tau-Wechsel, UHPC, Hüttensand, Flugasche, mineralische CO2-Bindung and microbial repair."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 11 formulas: quicklime and C3S/C2S hydration, Abrams relation, nominal RC moment, carbonation reaction and square-root model, anodic/cathodic corrosion, mineral carbonation, and balanced calcium-lactate oxidation. German W/Z is the localized equivalent of source W/C; values and stoichiometry match."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Inspected all eight German Mermaid diagrams against Japanese. Corrected overclaiming in Roman self-healing, reinforcement passivation, chloride thresholds, rust expansion, UHPC and cement-emissions figures. The article has no executable code examples. Mermaid was not rendered in a browser."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all four unique bibliography URLs with the Japanese source and checked the primary research, IEA, FHWA and Portland Cement Association references. The article body has no inline external links; the four references match in both versions."
+        }
+      },
+      "limitations": [
+        "Reviewer is Codex (AI); no human German editor or native-speaker sign-off has been obtained.",
+        "Mathematical notation was inspected in source but not rendered by the site's math engine.",
+        "Mermaid diagrams were inspected but not rendered in the site's browser environment.",
+        "No site build, publication or post-publication verification has been performed."
+      ]
+    },
+    "post/concrete-science-roman-modern-durability-hydration-guide/index.ar.md": {
+      "source": "post/concrete-science-roman-modern-durability-hydration-guide/index.ja.md",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "37a0c136a546e61072dfa79911e1fa3ac36cd66419599122628dfea600d3343c",
+      "translationHash": "502d6b2cdaae306550fef3c1b1b04da28d5937c6b242afa0f55d2c3078c25699",
+      "reviewKind": "ai",
+      "summary": "Reviewed the Arabic translation against the revised Japanese source. Replaced unsupported consumption, curing, Roman-concrete, reinforcement, corrosion, UHPC and cement-emissions claims; restored omitted section topics, balanced corrosion and bacterial reaction formulas, qualified models and summarized findings, and aligned the diagrams and reference list.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all seven source chapters and their subsections with Arabic. Restored the Pantheon, marine Roman minerals, water-cement ratio/Abrams, reinforcement behavior, carbonation/chloride/ASR/freeze-thaw, UHPC, SCM, CO2 curing and microbial repair topics. Replaced absolute or inaccurate claims with the source's condition-dependent meanings."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Arabic terminology for hydration, clinker phases, pozzolana, lime clasts, C-S-H, water-cement ratio, reinforced concrete, passivation, carbonation, chloride-induced pitting, ASR, freeze-thaw, UHPC, supplementary cementitious materials, mineral carbonation and microbial crack repair."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 11 source equations: quicklime hydration, C3S/C2S hydration, Abrams relation, nominal RC moment, carbonation reaction and depth model, anodic and cathodic corrosion reactions, mineral carbonation, and the balanced calcium-lactate oxidation example. Arabic values and stoichiometry match the source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Inspected all eight Arabic Mermaid diagrams against their Japanese counterparts and corrected overstated passivation, corrosion thresholds, self-healing and UHPC/emissions flow labels. There are no executable code examples in this article. Diagrams were not rendered in a browser."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared the four external bibliography targets with the Japanese source and opened/checked the primary research, IEA, FHWA and Portland Cement Association references. The original article body had no inline external links; both versions now use the same four source references."
+        }
+      },
+      "limitations": [
+        "Reviewer is Codex (AI); no human Arabic editor or native-speaker sign-off has been obtained.",
+        "The article's mathematical notation was inspected as source text but not rendered by the site's math engine.",
+        "Mermaid diagrams were inspected but not rendered in the site's browser environment.",
+        "No site build, publication or post-publication verification has been performed."
+      ]
+    },
+    "post/concrete-science-roman-modern-durability-hydration-guide/index.pt.md": {
+      "source": "post/concrete-science-roman-modern-durability-hydration-guide/index.ja.md",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "37a0c136a546e61072dfa79911e1fa3ac36cd66419599122628dfea600d3343c",
+      "translationHash": "ae64b6dd651ede0fa92213e47db8c9f41dfbd31621e6aec74fedd1c9cb742353",
+      "reviewKind": "ai",
+      "summary": "Expanded and reviewed the Brazilian Portuguese draft against the revised Japanese source. Corrected unsupported Roman-concrete, hydration, reinforcement/passivation, corrosion, UHPC and emissions claims; restored omitted subsections, equations, diagram topics and the four bibliography references.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the introduction, all seven source chapters, subsections and conclusion. Restored Pantheon structural context, hot-mixing limits, marine mineral evidence, clinker/hydration topics, Abrams relation, reinforced-concrete behavior, deterioration mechanisms, UHPC, supplementary cementitious materials, mineral carbonation and microbial repair limitations."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Brazilian Portuguese terms including concreto, cura, pozolana, cal virgem, clínquer, relação água/cimento, concreto armado, passivação, carbonatação, corrosão localizada por cloretos, reação álcali-sílica, gelo-degelo, superplastificante, UHPC, escória de alto-forno and cinzas volantes."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 11 displayed equations: quicklime hydration, C3S/C2S hydration, Abrams relation, nominal RC moment, carbonation reaction/depth approximation, anodic/cathodic corrosion, mineral carbonation and balanced calcium-lactate oxidation. Stoichiometry and formula meanings match the Japanese source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Inspected all eight Portuguese Mermaid diagrams against Japanese and revised claims about full self-healing, passivation, fixed corrosion thresholds, corrosion-product expansion and fixed emissions shares. There are no executable code samples. Diagrams were not rendered in a browser."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared the four bibliography URLs with Japanese; they match the Science Advances Roman-concrete study, IEA cement/concrete report, FHWA corrosion guidance and Portland Cement Association sulfate-control reference. No inline article links are present."
+        }
+      },
+      "limitations": [
+        "Reviewer is Codex (AI); no human Portuguese editor or native-speaker sign-off has been obtained.",
+        "Mathematical notation was inspected as source text but not rendered by the site's math engine.",
+        "Mermaid diagrams were inspected but not rendered in the site's browser environment.",
+        "No site build, publication or post-publication verification has been performed."
+      ]
+    },
+    "post/concrete-science-roman-modern-durability-hydration-guide/index.hi.md": {
+      "source": "post/concrete-science-roman-modern-durability-hydration-guide/index.ja.md",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "37a0c136a546e61072dfa79911e1fa3ac36cd66419599122628dfea600d3343c",
+      "translationHash": "488f1d89d6e72cf5905b3c113f056f9e65ed631b2214e57415d95d68bfac33d1",
+      "reviewKind": "ai",
+      "summary": "Expanded and reviewed the Hindi draft against the revised Japanese source. Replaced unsupported consumption, curing, Roman-concrete, passivation, corrosion, UHPC and emissions claims; restored omitted subsections, equations, diagrams and bibliography references.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the introduction, all seven chapters, subsections and conclusion. Restored Pantheon structural context, limited hot-mixing and self-healing claims, marine-mineral evidence, clinker/hydration topics, Abrams relation, reinforced-concrete behavior, deterioration mechanisms, UHPC, supplementary cementitious materials, mineral carbonation and microbial-repair limitations."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Hindi terminology for concrete curing, pozzolana, quicklime, clinker phases, C-S-H, water-cement ratio, reinforced concrete, passivation, carbonation, chloride-induced corrosion, alkali-silica reaction, freeze-thaw, superplasticizer, UHPC, blast-furnace slag and fly ash."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 11 displayed equations: quicklime hydration, C3S/C2S hydration, Abrams relation, nominal RC moment, carbonation reaction/depth approximation, anodic/cathodic corrosion, mineral carbonation and balanced calcium-lactate oxidation. Stoichiometry, variables and qualified model meaning match the Japanese source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Inspected all eight Hindi Mermaid diagrams against Japanese and corrected absolute self-healing, passivation, corrosion-threshold, corrosion-product expansion and emissions-share claims. There are no executable code examples. Mermaid was inspected but not browser-rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared the four bibliography URLs with Japanese and checked their alignment with the cited Science Advances research, IEA report, FHWA guidance and Portland Cement Association reference. No inline article links are present."
+        }
+      },
+      "limitations": [
+        "Reviewer is Codex (AI); no human Hindi editor or native-speaker sign-off has been obtained.",
+        "Mathematical notation was inspected as source text but not rendered by the site's math engine.",
+        "Mermaid diagrams were inspected but not rendered in the site's browser environment.",
+        "No site build, publication or post-publication verification has been performed."
+      ]
+    },
+    "post/concrete-science-roman-modern-durability-hydration-guide/index.id.md": {
+      "source": "post/concrete-science-roman-modern-durability-hydration-guide/index.ja.md",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "37a0c136a546e61072dfa79911e1fa3ac36cd66419599122628dfea600d3343c",
+      "translationHash": "d9f135ab449eff9aa9b63ebac6f735058aa396dcb51e5ddfde0ed1bf22c54ea8",
+      "reviewKind": "ai",
+      "summary": "Expanded and reviewed the Indonesian draft against the revised Japanese source. Corrected unsupported usage, curing, Roman-concrete, passivation, corrosion, UHPC and emissions claims; restored omitted subsections, equations, diagrams and bibliography references.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the introduction, all seven chapters, subsections and conclusion. Restored Pantheon structural context, limited hot-mixing/self-healing claims, marine-mineral findings, clinker/hydration topics, Abrams relation, reinforced-concrete behavior, deterioration mechanisms, UHPC, supplementary cementitious materials, mineral carbonation and microbial-repair limitations."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Indonesian terminology for beton, perawatan, pozzolana, kapur tohor, klinker, rasio air-semen, beton bertulang, pasivasi, karbonasi, korosi lokal akibat klorida, reaksi alkali-silika, beku-cair, superplasticizer, UHPC, terak tanur tinggi and abu terbang."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 11 displayed equations: quicklime hydration, C3S/C2S hydration, Abrams relation, nominal RC moment, carbonation reaction/depth approximation, anodic/cathodic corrosion, mineral carbonation and balanced calcium-lactate oxidation. Stoichiometry and meanings match the Japanese source. Local w/c notation represents source W/C."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Inspected all eight Indonesian Mermaid diagrams against Japanese and corrected absolute self-healing, passivation, fixed corrosion-threshold, corrosion-expansion and emissions-share claims. There are no executable code examples. Diagrams were not browser-rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared the four bibliography URLs with Japanese and verified their correspondence to the Science Advances study, IEA report, FHWA corrosion guidance and Portland Cement Association reference. No inline article links are present."
+        }
+      },
+      "limitations": [
+        "Reviewer is Codex (AI); no human Indonesian editor or native-speaker sign-off has been obtained.",
+        "Mathematical notation was inspected as source text but not rendered by the site's math engine.",
+        "Mermaid diagrams were inspected but not rendered in the site's browser environment.",
+        "No site build, publication or post-publication verification has been performed."
+      ]
+    },
+    "post/concrete-science-roman-modern-durability-hydration-guide/index.ko.md": {
+      "source": "post/concrete-science-roman-modern-durability-hydration-guide/index.ja.md",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "37a0c136a546e61072dfa79911e1fa3ac36cd66419599122628dfea600d3343c",
+      "translationHash": "4f04996daed2fd408246ec4e2d628f8c9252072839e155193a7309d19ddd6ee2",
+      "reviewKind": "ai",
+      "summary": "Expanded and reviewed the Korean draft against the revised Japanese source. Replaced unsupported consumption, curing, Roman-concrete, passivation, corrosion, UHPC and emissions claims; restored omitted subsections, equations, diagrams and bibliography references.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the introduction, seven chapters, subsections and conclusion. Restored Pantheon structural context, restricted hot-mixing/self-healing claims, marine-mineral findings, clinker and hydration topics, Abrams relationship, reinforced-concrete behavior, degradation mechanisms, UHPC, supplementary cementitious materials, mineral carbonation and microbial-repair limitations."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Korean terminology for 시멘트 수화, 양생, 포졸라나, 생석회, 클링커, 물-시멘트비, 철근콘크리트, 부동태화, 중성화, 염화물 국부 부식, 알칼리-실리카 반응, 동결융해, 고성능 감수제, UHPC, 고로슬래그 and 플라이애시."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 11 displayed equations: quicklime hydration, C3S/C2S hydration, Abrams relationship, nominal RC moment, carbonation reaction/depth approximation, anodic/cathodic corrosion, mineral carbonation and balanced calcium-lactate oxidation. Stoichiometry and model qualifications match the Japanese source. Local W/C notation preserves the source meaning."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Inspected all eight Korean Mermaid diagrams against Japanese and corrected absolute self-healing, identical expansion, passivation, chloride-threshold, corrosion-expansion and emissions-share claims. There are no executable code samples. Mermaid diagrams were not browser-rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added and compared the four bibliography URLs with Japanese; they correspond to the Science Advances study, IEA report, FHWA guidance and Portland Cement Association reference. No inline article links are present."
+        }
+      },
+      "limitations": [
+        "Reviewer is Codex (AI); no human Korean editor or native-speaker sign-off has been obtained.",
+        "Mathematical notation was inspected as source text but not rendered by the site's math engine.",
+        "Mermaid diagrams were inspected but not rendered in the site's browser environment.",
+        "No site build, publication or post-publication verification has been performed."
+      ]
+    },
+    "post/concrete-science-roman-modern-durability-hydration-guide/index.ru.md": {
+      "source": "post/concrete-science-roman-modern-durability-hydration-guide/index.ja.md",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "37a0c136a546e61072dfa79911e1fa3ac36cd66419599122628dfea600d3343c",
+      "translationHash": "1d7eb141511554cdf5707647d1ebf5f590bf410a0da9e4222cecdcdc2f1196dd",
+      "reviewKind": "ai",
+      "summary": "Expanded and reviewed the Russian draft against the revised Japanese source. Corrected unsupported consumption, curing, Roman-concrete, passivation, corrosion, UHPC and emissions claims; restored omitted subsections, equations, diagrams and bibliography references.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the introduction, all seven chapters, subsections and conclusion. Restored Pantheon structural context, limits on hot mixing/self-healing, marine-mineral findings, clinker/hydration topics, Abrams relation, reinforced-concrete behavior, deterioration mechanisms, UHPC, supplementary cementitious materials, mineral carbonation and microbial-repair limits."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Russian terminology for гидратация, уход за бетоном, пуццолан, негашеная известь, клинкер, водоцементное отношение, железобетон, пассивация, карбонизация, локальная хлоридная коррозия, щелочно-кремнеземная реакция, замораживание-оттаивание, суперпластификаторы, UHPC, доменный шлак and летучая зола."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 11 displayed equations: quicklime hydration, C3S/C2S hydration, Abrams relation, nominal RC moment, carbonation reaction/depth approximation, anodic/cathodic corrosion, mineral carbonation and balanced calcium-lactate oxidation. Stoichiometry and qualified model meanings match the Japanese source. Local W/C notation retains the source meaning."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Inspected all eight Russian Mermaid diagrams against Japanese and corrected absolute self-healing, passivation, chloride-threshold, corrosion-expansion and emissions-share claims. There are no executable code examples. Mermaid was inspected but not browser-rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared the four bibliography URLs with Japanese; they correspond to the Science Advances study, IEA report, FHWA corrosion guidance and Portland Cement Association reference. No inline article links are present."
+        }
+      },
+      "limitations": [
+        "Reviewer is Codex (AI); no human Russian editor or native-speaker sign-off has been obtained.",
+        "Mathematical notation was inspected as source text but not rendered by the site's math engine.",
+        "Mermaid diagrams were inspected but not rendered in the site's browser environment.",
+        "No site build, publication or post-publication verification has been performed."
+      ]
+    },
+    "post/concrete-science-roman-modern-durability-hydration-guide/index.zh-cn.md": {
+      "source": "post/concrete-science-roman-modern-durability-hydration-guide/index.ja.md",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "37a0c136a546e61072dfa79911e1fa3ac36cd66419599122628dfea600d3343c",
+      "translationHash": "562e6bec89bef25e6b09bc28b2bdee509e028da0a7789ed5be31d8ceab3704c8",
+      "reviewKind": "ai",
+      "summary": "Expanded and reviewed the simplified Chinese draft against the revised Japanese source. Removed unsupported usage, curing, Roman-concrete, passivation, corrosion, UHPC and emissions claims; restored omitted subsections, equations, diagrams and bibliography.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the introduction, all seven chapters, subsections and conclusion. Restored Pantheon structural context, constrained hot-mixing and self-healing claims, marine-mineral findings, clinker/hydration topics, Abrams relation, reinforced-concrete behavior, degradation mechanisms, UHPC, supplementary cementitious materials, mineral carbonation and microbial-repair limitations."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked simplified Chinese terms for 水化、养护、火山灰、生石灰、熟料、 水灰比、钢筋混凝土、钝化、碳化、氯盐局部腐蚀、碱-硅反应、冻融、高性能减水剂、UHPC、高炉矿渣 and 粉煤灰."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 11 displayed equations: quicklime hydration, C3S/C2S hydration, Abrams relation, nominal RC moment, carbonation reaction/depth approximation, anodic/cathodic corrosion, mineral carbonation and balanced calcium-lactate oxidation. Stoichiometry, variables and qualifications match the Japanese source. W/C notation retains the source meaning."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Inspected all eight simplified Chinese Mermaid diagrams against Japanese and corrected absolute self-healing, passivation, chloride-threshold, corrosion-expansion and emissions-share claims. There are no executable code examples. Diagrams were not browser-rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added and compared the four bibliography URLs with Japanese; they correspond to the Science Advances study, IEA report, FHWA guidance and Portland Cement Association reference. No inline article links are present."
+        }
+      },
+      "limitations": [
+        "Reviewer is Codex (AI); no human simplified Chinese editor or native-speaker sign-off has been obtained.",
+        "Mathematical notation was inspected as source text but not rendered by the site's math engine.",
+        "Mermaid diagrams were inspected but not rendered in the site's browser environment.",
+        "No site build, publication or post-publication verification has been performed."
+      ]
+    },
+    "post/concrete-science-roman-modern-durability-hydration-guide/index.zh-tw.md": {
+      "source": "post/concrete-science-roman-modern-durability-hydration-guide/index.ja.md",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "37a0c136a546e61072dfa79911e1fa3ac36cd66419599122628dfea600d3343c",
+      "translationHash": "73269ffff315b5de02965a69c377349bdb56844060484ebff2c78894a6ba2d13",
+      "reviewKind": "ai",
+      "summary": "Expanded and reviewed the traditional Chinese draft against the revised Japanese source. Removed unsupported consumption, curing, Roman-concrete, passivation, corrosion, UHPC and emissions claims; restored omitted subsections, equations, diagrams and bibliography.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the introduction, all seven chapters, subsections and conclusion. Restored Pantheon structural context, bounded hot-mixing/self-healing claims, marine-mineral findings, clinker/hydration topics, Abrams relation, reinforced-concrete behavior, deterioration mechanisms, UHPC, supplementary cementitious materials, mineral carbonation and microbial-repair limitations."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Traditional Chinese terms for 水化、養護、火山灰、生石灰、熟料、水灰比、鋼筋混凝土、鈍化、中性化、氯鹽局部腐蝕、鹼-矽反應、凍融、高性能減水劑、UHPC、高爐礦渣 and 飛灰."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 11 displayed equations: quicklime hydration, C3S/C2S hydration, Abrams relation, nominal RC moment, carbonation reaction/depth approximation, anodic/cathodic corrosion, mineral carbonation and balanced calcium-lactate oxidation. Stoichiometry and assumptions match the Japanese source. W/C notation retains the source meaning."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Inspected all eight Traditional Chinese Mermaid diagrams against Japanese and corrected absolute self-healing, passivation, chloride-threshold, corrosion-expansion and emissions-share claims. There are no executable code examples. Diagrams were not browser-rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added and compared the four bibliography URLs with Japanese; they correspond to the Science Advances study, IEA report, FHWA guidance and Portland Cement Association reference. No inline article links are present."
+        }
+      },
+      "limitations": [
+        "Reviewer is Codex (AI); no human Traditional Chinese editor or native-speaker sign-off has been obtained.",
+        "Mathematical notation was inspected as source text but not rendered by the site's math engine.",
+        "Mermaid diagrams were inspected but not rendered in the site's browser environment.",
+        "No site build, publication or post-publication verification has been performed."
+      ]
+    }
+  }
+}

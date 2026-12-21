@@ -1,0 +1,467 @@
+{
+  "version": 1,
+  "article": "post/docker-container-architecture-usage",
+  "source": "post/docker-container-architecture-usage/index.md",
+  "sourceHash": "fede93c929a29bf8d8f1590d866f6f573ac937d882c536ccd94a48d6cc9d0be2",
+  "reviewedAt": "2026-12-12",
+  "reviewer": "Codex (AI)",
+  "reviewKind": "ai",
+  "reviews": {
+    "post/docker-container-architecture-usage/index.ar.md": {
+      "source": "post/docker-container-architecture-usage/index.md",
+      "sourceHash": "fede93c929a29bf8d8f1590d866f6f573ac937d882c536ccd94a48d6cc9d0be2",
+      "translationHash": "72abe1b708b7751c6606f5c0f666b500246ded905d171ad13891485b8ed5f75e",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete edition with the Japanese source across all 7 main sections and 5 subsections. Corrected historical claims, container/VM boundaries, namespace and cgroup behavior, storage-driver/snapshotter distinctions, Docker Engine/runtime roles, Kubernetes history and CRI, and overbroad portability and performance claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terminology for intermodal shipping, guest kernel, PID/mount/network/user namespaces, cgroups, writable and image layers, bind mounts/volumes, daemon/client, OCI runtime, CRI and Kubernetes. Preserved product names and code identifiers consistently."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical derivations or equations occur in this article. Checked the factual 1956 count of 58 truck trailers against the Federal Reserve paper and the ISO history."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code examples occur. Reviewed both Mermaid diagram sources for matching topology and language-localized labels; the isolated Hugo build emitted two Mermaid containers per locale. Browser-side Mermaid execution was not verified."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked in-article references to ISO standardization history, the Federal Reserve containerization paper, Docker container/resource/storage/Engine documentation, and Kubernetes history/runtime documentation. Newly added citations render in every locale. No exhaustive HTTP status or every-fragment crawl was run."
+        }
+      },
+      "summary": "Full AI comparison of post/docker-container-architecture-usage/index.ar.md against post/docker-container-architecture-usage/index.md, including all prose, headings, factual statements, terminology, and both Mermaid diagrams. Corrections were applied before these normalized file hashes were captured.",
+      "limitations": [
+        "Reviewer is Codex (AI); native-speaker proofreading remains outstanding for all translations.",
+        "No executable code or mathematical derivations are present. Browser-side Mermaid execution was not checked.",
+        "The cited primary references were checked, but external link status and heading fragments were not exhaustively crawled.",
+        "Only an isolated 13-locale Hugo build was run; a full-site production build, deployment, and post-publication checks remain pending.",
+        "The isolated build retains existing warnings for absent search/archive/home JSON layouts and missing Portuguese theme UI strings."
+      ]
+    },
+    "post/docker-container-architecture-usage/index.de.md": {
+      "source": "post/docker-container-architecture-usage/index.md",
+      "sourceHash": "fede93c929a29bf8d8f1590d866f6f573ac937d882c536ccd94a48d6cc9d0be2",
+      "translationHash": "5d63c8f4c3cb194242777a322d4ff06bcf15b3f71687c9fee219bee25f0fbc07",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete edition with the Japanese source across all 7 main sections and 5 subsections. Corrected historical claims, container/VM boundaries, namespace and cgroup behavior, storage-driver/snapshotter distinctions, Docker Engine/runtime roles, Kubernetes history and CRI, and overbroad portability and performance claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terminology for intermodal shipping, guest kernel, PID/mount/network/user namespaces, cgroups, writable and image layers, bind mounts/volumes, daemon/client, OCI runtime, CRI and Kubernetes. Preserved product names and code identifiers consistently."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical derivations or equations occur in this article. Checked the factual 1956 count of 58 truck trailers against the Federal Reserve paper and the ISO history."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code examples occur. Reviewed both Mermaid diagram sources for matching topology and language-localized labels; the isolated Hugo build emitted two Mermaid containers per locale. Browser-side Mermaid execution was not verified."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked in-article references to ISO standardization history, the Federal Reserve containerization paper, Docker container/resource/storage/Engine documentation, and Kubernetes history/runtime documentation. Newly added citations render in every locale. No exhaustive HTTP status or every-fragment crawl was run."
+        }
+      },
+      "summary": "Full AI comparison of post/docker-container-architecture-usage/index.de.md against post/docker-container-architecture-usage/index.md, including all prose, headings, factual statements, terminology, and both Mermaid diagrams. Corrections were applied before these normalized file hashes were captured.",
+      "limitations": [
+        "Reviewer is Codex (AI); native-speaker proofreading remains outstanding for all translations.",
+        "No executable code or mathematical derivations are present. Browser-side Mermaid execution was not checked.",
+        "The cited primary references were checked, but external link status and heading fragments were not exhaustively crawled.",
+        "Only an isolated 13-locale Hugo build was run; a full-site production build, deployment, and post-publication checks remain pending.",
+        "The isolated build retains existing warnings for absent search/archive/home JSON layouts and missing Portuguese theme UI strings."
+      ]
+    },
+    "post/docker-container-architecture-usage/index.en.md": {
+      "source": "post/docker-container-architecture-usage/index.md",
+      "sourceHash": "fede93c929a29bf8d8f1590d866f6f573ac937d882c536ccd94a48d6cc9d0be2",
+      "translationHash": "4634b341d2ad602b6cbcbc4a364e1872e5afdb13d274063eb5439694af7e2832",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete edition with the Japanese source across all 7 main sections and 5 subsections. Corrected historical claims, container/VM boundaries, namespace and cgroup behavior, storage-driver/snapshotter distinctions, Docker Engine/runtime roles, Kubernetes history and CRI, and overbroad portability and performance claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terminology for intermodal shipping, guest kernel, PID/mount/network/user namespaces, cgroups, writable and image layers, bind mounts/volumes, daemon/client, OCI runtime, CRI and Kubernetes. Preserved product names and code identifiers consistently."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical derivations or equations occur in this article. Checked the factual 1956 count of 58 truck trailers against the Federal Reserve paper and the ISO history."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code examples occur. Reviewed both Mermaid diagram sources for matching topology and language-localized labels; the isolated Hugo build emitted two Mermaid containers per locale. Browser-side Mermaid execution was not verified."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked in-article references to ISO standardization history, the Federal Reserve containerization paper, Docker container/resource/storage/Engine documentation, and Kubernetes history/runtime documentation. Newly added citations render in every locale. No exhaustive HTTP status or every-fragment crawl was run."
+        }
+      },
+      "summary": "Full AI comparison of post/docker-container-architecture-usage/index.en.md against post/docker-container-architecture-usage/index.md, including all prose, headings, factual statements, terminology, and both Mermaid diagrams. Corrections were applied before these normalized file hashes were captured.",
+      "limitations": [
+        "Reviewer is Codex (AI); native-speaker proofreading remains outstanding for all translations.",
+        "No executable code or mathematical derivations are present. Browser-side Mermaid execution was not checked.",
+        "The cited primary references were checked, but external link status and heading fragments were not exhaustively crawled.",
+        "Only an isolated 13-locale Hugo build was run; a full-site production build, deployment, and post-publication checks remain pending.",
+        "The isolated build retains existing warnings for absent search/archive/home JSON layouts and missing Portuguese theme UI strings."
+      ]
+    },
+    "post/docker-container-architecture-usage/index.es.md": {
+      "source": "post/docker-container-architecture-usage/index.md",
+      "sourceHash": "fede93c929a29bf8d8f1590d866f6f573ac937d882c536ccd94a48d6cc9d0be2",
+      "translationHash": "92a7b36d77fd9c41d47bd66563be082febbeecc8d9f67d2936574d86b9a49c2a",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete edition with the Japanese source across all 7 main sections and 5 subsections. Corrected historical claims, container/VM boundaries, namespace and cgroup behavior, storage-driver/snapshotter distinctions, Docker Engine/runtime roles, Kubernetes history and CRI, and overbroad portability and performance claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terminology for intermodal shipping, guest kernel, PID/mount/network/user namespaces, cgroups, writable and image layers, bind mounts/volumes, daemon/client, OCI runtime, CRI and Kubernetes. Preserved product names and code identifiers consistently."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical derivations or equations occur in this article. Checked the factual 1956 count of 58 truck trailers against the Federal Reserve paper and the ISO history."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code examples occur. Reviewed both Mermaid diagram sources for matching topology and language-localized labels; the isolated Hugo build emitted two Mermaid containers per locale. Browser-side Mermaid execution was not verified."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked in-article references to ISO standardization history, the Federal Reserve containerization paper, Docker container/resource/storage/Engine documentation, and Kubernetes history/runtime documentation. Newly added citations render in every locale. No exhaustive HTTP status or every-fragment crawl was run."
+        }
+      },
+      "summary": "Full AI comparison of post/docker-container-architecture-usage/index.es.md against post/docker-container-architecture-usage/index.md, including all prose, headings, factual statements, terminology, and both Mermaid diagrams. Corrections were applied before these normalized file hashes were captured.",
+      "limitations": [
+        "Reviewer is Codex (AI); native-speaker proofreading remains outstanding for all translations.",
+        "No executable code or mathematical derivations are present. Browser-side Mermaid execution was not checked.",
+        "The cited primary references were checked, but external link status and heading fragments were not exhaustively crawled.",
+        "Only an isolated 13-locale Hugo build was run; a full-site production build, deployment, and post-publication checks remain pending.",
+        "The isolated build retains existing warnings for absent search/archive/home JSON layouts and missing Portuguese theme UI strings."
+      ]
+    },
+    "post/docker-container-architecture-usage/index.fr.md": {
+      "source": "post/docker-container-architecture-usage/index.md",
+      "sourceHash": "fede93c929a29bf8d8f1590d866f6f573ac937d882c536ccd94a48d6cc9d0be2",
+      "translationHash": "fdd1529a3848411aed67e8ed9e8b1f72d50a2f4029ddda968f6d4eefcd0af76c",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete edition with the Japanese source across all 7 main sections and 5 subsections. Corrected historical claims, container/VM boundaries, namespace and cgroup behavior, storage-driver/snapshotter distinctions, Docker Engine/runtime roles, Kubernetes history and CRI, and overbroad portability and performance claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terminology for intermodal shipping, guest kernel, PID/mount/network/user namespaces, cgroups, writable and image layers, bind mounts/volumes, daemon/client, OCI runtime, CRI and Kubernetes. Preserved product names and code identifiers consistently."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical derivations or equations occur in this article. Checked the factual 1956 count of 58 truck trailers against the Federal Reserve paper and the ISO history."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code examples occur. Reviewed both Mermaid diagram sources for matching topology and language-localized labels; the isolated Hugo build emitted two Mermaid containers per locale. Browser-side Mermaid execution was not verified."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked in-article references to ISO standardization history, the Federal Reserve containerization paper, Docker container/resource/storage/Engine documentation, and Kubernetes history/runtime documentation. Newly added citations render in every locale. No exhaustive HTTP status or every-fragment crawl was run."
+        }
+      },
+      "summary": "Full AI comparison of post/docker-container-architecture-usage/index.fr.md against post/docker-container-architecture-usage/index.md, including all prose, headings, factual statements, terminology, and both Mermaid diagrams. Corrections were applied before these normalized file hashes were captured.",
+      "limitations": [
+        "Reviewer is Codex (AI); native-speaker proofreading remains outstanding for all translations.",
+        "No executable code or mathematical derivations are present. Browser-side Mermaid execution was not checked.",
+        "The cited primary references were checked, but external link status and heading fragments were not exhaustively crawled.",
+        "Only an isolated 13-locale Hugo build was run; a full-site production build, deployment, and post-publication checks remain pending.",
+        "The isolated build retains existing warnings for absent search/archive/home JSON layouts and missing Portuguese theme UI strings."
+      ]
+    },
+    "post/docker-container-architecture-usage/index.hi.md": {
+      "source": "post/docker-container-architecture-usage/index.md",
+      "sourceHash": "fede93c929a29bf8d8f1590d866f6f573ac937d882c536ccd94a48d6cc9d0be2",
+      "translationHash": "41fec36795967f0be32523a0f892e15ab29023783449e2375fb8b0fc8dd2a7c9",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete edition with the Japanese source across all 7 main sections and 5 subsections. Corrected historical claims, container/VM boundaries, namespace and cgroup behavior, storage-driver/snapshotter distinctions, Docker Engine/runtime roles, Kubernetes history and CRI, and overbroad portability and performance claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terminology for intermodal shipping, guest kernel, PID/mount/network/user namespaces, cgroups, writable and image layers, bind mounts/volumes, daemon/client, OCI runtime, CRI and Kubernetes. Preserved product names and code identifiers consistently."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical derivations or equations occur in this article. Checked the factual 1956 count of 58 truck trailers against the Federal Reserve paper and the ISO history."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code examples occur. Reviewed both Mermaid diagram sources for matching topology and language-localized labels; the isolated Hugo build emitted two Mermaid containers per locale. Browser-side Mermaid execution was not verified."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked in-article references to ISO standardization history, the Federal Reserve containerization paper, Docker container/resource/storage/Engine documentation, and Kubernetes history/runtime documentation. Newly added citations render in every locale. No exhaustive HTTP status or every-fragment crawl was run."
+        }
+      },
+      "summary": "Full AI comparison of post/docker-container-architecture-usage/index.hi.md against post/docker-container-architecture-usage/index.md, including all prose, headings, factual statements, terminology, and both Mermaid diagrams. Corrections were applied before these normalized file hashes were captured.",
+      "limitations": [
+        "Reviewer is Codex (AI); native-speaker proofreading remains outstanding for all translations.",
+        "No executable code or mathematical derivations are present. Browser-side Mermaid execution was not checked.",
+        "The cited primary references were checked, but external link status and heading fragments were not exhaustively crawled.",
+        "Only an isolated 13-locale Hugo build was run; a full-site production build, deployment, and post-publication checks remain pending.",
+        "The isolated build retains existing warnings for absent search/archive/home JSON layouts and missing Portuguese theme UI strings."
+      ]
+    },
+    "post/docker-container-architecture-usage/index.id.md": {
+      "source": "post/docker-container-architecture-usage/index.md",
+      "sourceHash": "fede93c929a29bf8d8f1590d866f6f573ac937d882c536ccd94a48d6cc9d0be2",
+      "translationHash": "20029553d2383895c3a1179f6c12d9680048d2678fd4b2ff169bc1e2158a8500",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete edition with the Japanese source across all 7 main sections and 5 subsections. Corrected historical claims, container/VM boundaries, namespace and cgroup behavior, storage-driver/snapshotter distinctions, Docker Engine/runtime roles, Kubernetes history and CRI, and overbroad portability and performance claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terminology for intermodal shipping, guest kernel, PID/mount/network/user namespaces, cgroups, writable and image layers, bind mounts/volumes, daemon/client, OCI runtime, CRI and Kubernetes. Preserved product names and code identifiers consistently."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical derivations or equations occur in this article. Checked the factual 1956 count of 58 truck trailers against the Federal Reserve paper and the ISO history."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code examples occur. Reviewed both Mermaid diagram sources for matching topology and language-localized labels; the isolated Hugo build emitted two Mermaid containers per locale. Browser-side Mermaid execution was not verified."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked in-article references to ISO standardization history, the Federal Reserve containerization paper, Docker container/resource/storage/Engine documentation, and Kubernetes history/runtime documentation. Newly added citations render in every locale. No exhaustive HTTP status or every-fragment crawl was run."
+        }
+      },
+      "summary": "Full AI comparison of post/docker-container-architecture-usage/index.id.md against post/docker-container-architecture-usage/index.md, including all prose, headings, factual statements, terminology, and both Mermaid diagrams. Corrections were applied before these normalized file hashes were captured.",
+      "limitations": [
+        "Reviewer is Codex (AI); native-speaker proofreading remains outstanding for all translations.",
+        "No executable code or mathematical derivations are present. Browser-side Mermaid execution was not checked.",
+        "The cited primary references were checked, but external link status and heading fragments were not exhaustively crawled.",
+        "Only an isolated 13-locale Hugo build was run; a full-site production build, deployment, and post-publication checks remain pending.",
+        "The isolated build retains existing warnings for absent search/archive/home JSON layouts and missing Portuguese theme UI strings."
+      ]
+    },
+    "post/docker-container-architecture-usage/index.ko.md": {
+      "source": "post/docker-container-architecture-usage/index.md",
+      "sourceHash": "fede93c929a29bf8d8f1590d866f6f573ac937d882c536ccd94a48d6cc9d0be2",
+      "translationHash": "0a5152e30ef9582173b348a375f8d115ef0f846469e68e0df2240ce0e5b1e610",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete edition with the Japanese source across all 7 main sections and 5 subsections. Corrected historical claims, container/VM boundaries, namespace and cgroup behavior, storage-driver/snapshotter distinctions, Docker Engine/runtime roles, Kubernetes history and CRI, and overbroad portability and performance claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terminology for intermodal shipping, guest kernel, PID/mount/network/user namespaces, cgroups, writable and image layers, bind mounts/volumes, daemon/client, OCI runtime, CRI and Kubernetes. Preserved product names and code identifiers consistently."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical derivations or equations occur in this article. Checked the factual 1956 count of 58 truck trailers against the Federal Reserve paper and the ISO history."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code examples occur. Reviewed both Mermaid diagram sources for matching topology and language-localized labels; the isolated Hugo build emitted two Mermaid containers per locale. Browser-side Mermaid execution was not verified."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked in-article references to ISO standardization history, the Federal Reserve containerization paper, Docker container/resource/storage/Engine documentation, and Kubernetes history/runtime documentation. Newly added citations render in every locale. No exhaustive HTTP status or every-fragment crawl was run."
+        }
+      },
+      "summary": "Full AI comparison of post/docker-container-architecture-usage/index.ko.md against post/docker-container-architecture-usage/index.md, including all prose, headings, factual statements, terminology, and both Mermaid diagrams. Corrections were applied before these normalized file hashes were captured.",
+      "limitations": [
+        "Reviewer is Codex (AI); native-speaker proofreading remains outstanding for all translations.",
+        "No executable code or mathematical derivations are present. Browser-side Mermaid execution was not checked.",
+        "The cited primary references were checked, but external link status and heading fragments were not exhaustively crawled.",
+        "Only an isolated 13-locale Hugo build was run; a full-site production build, deployment, and post-publication checks remain pending.",
+        "The isolated build retains existing warnings for absent search/archive/home JSON layouts and missing Portuguese theme UI strings."
+      ]
+    },
+    "post/docker-container-architecture-usage/index.pt.md": {
+      "source": "post/docker-container-architecture-usage/index.md",
+      "sourceHash": "fede93c929a29bf8d8f1590d866f6f573ac937d882c536ccd94a48d6cc9d0be2",
+      "translationHash": "5fe5ff014a5b74b95f73400958135f162ac630d40ffa4c667516e79b617ada1f",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete edition with the Japanese source across all 7 main sections and 5 subsections. Corrected historical claims, container/VM boundaries, namespace and cgroup behavior, storage-driver/snapshotter distinctions, Docker Engine/runtime roles, Kubernetes history and CRI, and overbroad portability and performance claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terminology for intermodal shipping, guest kernel, PID/mount/network/user namespaces, cgroups, writable and image layers, bind mounts/volumes, daemon/client, OCI runtime, CRI and Kubernetes. Preserved product names and code identifiers consistently."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical derivations or equations occur in this article. Checked the factual 1956 count of 58 truck trailers against the Federal Reserve paper and the ISO history."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code examples occur. Reviewed both Mermaid diagram sources for matching topology and language-localized labels; the isolated Hugo build emitted two Mermaid containers per locale. Browser-side Mermaid execution was not verified."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked in-article references to ISO standardization history, the Federal Reserve containerization paper, Docker container/resource/storage/Engine documentation, and Kubernetes history/runtime documentation. Newly added citations render in every locale. No exhaustive HTTP status or every-fragment crawl was run."
+        }
+      },
+      "summary": "Full AI comparison of post/docker-container-architecture-usage/index.pt.md against post/docker-container-architecture-usage/index.md, including all prose, headings, factual statements, terminology, and both Mermaid diagrams. Corrections were applied before these normalized file hashes were captured.",
+      "limitations": [
+        "Reviewer is Codex (AI); native-speaker proofreading remains outstanding for all translations.",
+        "No executable code or mathematical derivations are present. Browser-side Mermaid execution was not checked.",
+        "The cited primary references were checked, but external link status and heading fragments were not exhaustively crawled.",
+        "Only an isolated 13-locale Hugo build was run; a full-site production build, deployment, and post-publication checks remain pending.",
+        "The isolated build retains existing warnings for absent search/archive/home JSON layouts and missing Portuguese theme UI strings."
+      ]
+    },
+    "post/docker-container-architecture-usage/index.ru.md": {
+      "source": "post/docker-container-architecture-usage/index.md",
+      "sourceHash": "fede93c929a29bf8d8f1590d866f6f573ac937d882c536ccd94a48d6cc9d0be2",
+      "translationHash": "e972a2328cee7222388cb1776af2fbbaea4dd1e2bc419b38c895600e19dcf15c",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete edition with the Japanese source across all 7 main sections and 5 subsections. Corrected historical claims, container/VM boundaries, namespace and cgroup behavior, storage-driver/snapshotter distinctions, Docker Engine/runtime roles, Kubernetes history and CRI, and overbroad portability and performance claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terminology for intermodal shipping, guest kernel, PID/mount/network/user namespaces, cgroups, writable and image layers, bind mounts/volumes, daemon/client, OCI runtime, CRI and Kubernetes. Preserved product names and code identifiers consistently."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical derivations or equations occur in this article. Checked the factual 1956 count of 58 truck trailers against the Federal Reserve paper and the ISO history."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code examples occur. Reviewed both Mermaid diagram sources for matching topology and language-localized labels; the isolated Hugo build emitted two Mermaid containers per locale. Browser-side Mermaid execution was not verified."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked in-article references to ISO standardization history, the Federal Reserve containerization paper, Docker container/resource/storage/Engine documentation, and Kubernetes history/runtime documentation. Newly added citations render in every locale. No exhaustive HTTP status or every-fragment crawl was run."
+        }
+      },
+      "summary": "Full AI comparison of post/docker-container-architecture-usage/index.ru.md against post/docker-container-architecture-usage/index.md, including all prose, headings, factual statements, terminology, and both Mermaid diagrams. Corrections were applied before these normalized file hashes were captured.",
+      "limitations": [
+        "Reviewer is Codex (AI); native-speaker proofreading remains outstanding for all translations.",
+        "No executable code or mathematical derivations are present. Browser-side Mermaid execution was not checked.",
+        "The cited primary references were checked, but external link status and heading fragments were not exhaustively crawled.",
+        "Only an isolated 13-locale Hugo build was run; a full-site production build, deployment, and post-publication checks remain pending.",
+        "The isolated build retains existing warnings for absent search/archive/home JSON layouts and missing Portuguese theme UI strings."
+      ]
+    },
+    "post/docker-container-architecture-usage/index.zh-cn.md": {
+      "source": "post/docker-container-architecture-usage/index.md",
+      "sourceHash": "fede93c929a29bf8d8f1590d866f6f573ac937d882c536ccd94a48d6cc9d0be2",
+      "translationHash": "38b0368d80ac2aeaedbe3ced520d531fb158f22e84ca47a011fc91819d5485d4",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete edition with the Japanese source across all 7 main sections and 5 subsections. Corrected historical claims, container/VM boundaries, namespace and cgroup behavior, storage-driver/snapshotter distinctions, Docker Engine/runtime roles, Kubernetes history and CRI, and overbroad portability and performance claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terminology for intermodal shipping, guest kernel, PID/mount/network/user namespaces, cgroups, writable and image layers, bind mounts/volumes, daemon/client, OCI runtime, CRI and Kubernetes. Preserved product names and code identifiers consistently."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical derivations or equations occur in this article. Checked the factual 1956 count of 58 truck trailers against the Federal Reserve paper and the ISO history."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code examples occur. Reviewed both Mermaid diagram sources for matching topology and language-localized labels; the isolated Hugo build emitted two Mermaid containers per locale. Browser-side Mermaid execution was not verified."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked in-article references to ISO standardization history, the Federal Reserve containerization paper, Docker container/resource/storage/Engine documentation, and Kubernetes history/runtime documentation. Newly added citations render in every locale. No exhaustive HTTP status or every-fragment crawl was run."
+        }
+      },
+      "summary": "Full AI comparison of post/docker-container-architecture-usage/index.zh-cn.md against post/docker-container-architecture-usage/index.md, including all prose, headings, factual statements, terminology, and both Mermaid diagrams. Corrections were applied before these normalized file hashes were captured.",
+      "limitations": [
+        "Reviewer is Codex (AI); native-speaker proofreading remains outstanding for all translations.",
+        "No executable code or mathematical derivations are present. Browser-side Mermaid execution was not checked.",
+        "The cited primary references were checked, but external link status and heading fragments were not exhaustively crawled.",
+        "Only an isolated 13-locale Hugo build was run; a full-site production build, deployment, and post-publication checks remain pending.",
+        "The isolated build retains existing warnings for absent search/archive/home JSON layouts and missing Portuguese theme UI strings."
+      ]
+    },
+    "post/docker-container-architecture-usage/index.zh-tw.md": {
+      "source": "post/docker-container-architecture-usage/index.md",
+      "sourceHash": "fede93c929a29bf8d8f1590d866f6f573ac937d882c536ccd94a48d6cc9d0be2",
+      "translationHash": "837a0a33006d2c96e8a6afc55f8ed95a1eaf9715e61be91b8825d12fdda66ae5",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete edition with the Japanese source across all 7 main sections and 5 subsections. Corrected historical claims, container/VM boundaries, namespace and cgroup behavior, storage-driver/snapshotter distinctions, Docker Engine/runtime roles, Kubernetes history and CRI, and overbroad portability and performance claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terminology for intermodal shipping, guest kernel, PID/mount/network/user namespaces, cgroups, writable and image layers, bind mounts/volumes, daemon/client, OCI runtime, CRI and Kubernetes. Preserved product names and code identifiers consistently."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical derivations or equations occur in this article. Checked the factual 1956 count of 58 truck trailers against the Federal Reserve paper and the ISO history."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code examples occur. Reviewed both Mermaid diagram sources for matching topology and language-localized labels; the isolated Hugo build emitted two Mermaid containers per locale. Browser-side Mermaid execution was not verified."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked in-article references to ISO standardization history, the Federal Reserve containerization paper, Docker container/resource/storage/Engine documentation, and Kubernetes history/runtime documentation. Newly added citations render in every locale. No exhaustive HTTP status or every-fragment crawl was run."
+        }
+      },
+      "summary": "Full AI comparison of post/docker-container-architecture-usage/index.zh-tw.md against post/docker-container-architecture-usage/index.md, including all prose, headings, factual statements, terminology, and both Mermaid diagrams. Corrections were applied before these normalized file hashes were captured.",
+      "limitations": [
+        "Reviewer is Codex (AI); native-speaker proofreading remains outstanding for all translations.",
+        "No executable code or mathematical derivations are present. Browser-side Mermaid execution was not checked.",
+        "The cited primary references were checked, but external link status and heading fragments were not exhaustively crawled.",
+        "Only an isolated 13-locale Hugo build was run; a full-site production build, deployment, and post-publication checks remain pending.",
+        "The isolated build retains existing warnings for absent search/archive/home JSON layouts and missing Portuguese theme UI strings."
+      ]
+    }
+  }
+}

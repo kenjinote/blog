@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/business-metcalfes-law/index.ar.md": {
+      "source": "post/business-metcalfes-law/index.md",
+      "sourceHash": "63e34ddc72fec458fad111aeb9f6d8e5cfcf4757d43f90f70b53114ba3fa3102",
+      "translationHash": "acb67df5e435a69f41c3093980d558b077c9e1f5d354a9b7b55069364f3da5b5",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "The complete ar translation was compared with the Japanese source across the explanation of Metcalfe’s Law, network effects, Sarnoff/Metcalfe/Reed comparisons, critical mass, business tactics, limits, and conclusion. Corrected “exponential” growth to quadratic growth in the diagram and added the missing localized blockchain link."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked network effects/externalities, nodes, direct and indirect effects, two-sided platforms, critical mass, cold start, sustaining and disruptive growth, Zipf/Odlyzko, Reed’s Law, and Dunbar’s number."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared C=n(n−1)/2, V∝n², V∝n, V∝2ⁿ, and n log n with the source. Verified 2 nodes→1 pair, 100→4,950, 10,000→49,995,000 (about 50 million), 100 billion yen versus 1 billion yen in the PayPay campaign, and 1 billion SNS users. Corrected the diagram to say quadratic rather than exponential growth."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared both Mermaid diagrams with the source: each has 6 nodes and 3 directed edges; labels and flow structure align. Diagrams were not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the localized blockchain article link against the Japanese source and confirmed the /ar/p/blockchain-technology-smart-contract-distributed-ledger/ route exists in the checked-in public output."
+        }
+      },
+      "summary": "Complete static review of the ar translation. Compared the formulas, numerical examples, two flow diagrams, core network-theory terminology, and localized blockchain link with the Japanese source; corrected confirmed discrepancies noted above.",
+      "limitations": [
+        "AI review; a native-language editor or network-economics specialist has not confirmed the translation.",
+        "Static review only: Mermaid diagrams were not rendered, Hugo was not rebuilt, and the changed published page was not checked. Link routes were checked in the existing public output."
+      ]
+    },
+    "post/business-metcalfes-law/index.de.md": {
+      "source": "post/business-metcalfes-law/index.md",
+      "sourceHash": "63e34ddc72fec458fad111aeb9f6d8e5cfcf4757d43f90f70b53114ba3fa3102",
+      "translationHash": "56e7de544790450eed48f35f43c8f888b19341f02c64af38c3d821fef66de8dc",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "The complete de translation was compared with the Japanese source across the explanation of Metcalfe’s Law, network effects, Sarnoff/Metcalfe/Reed comparisons, critical mass, business tactics, limits, and conclusion. Corrected “exponential” growth to quadratic growth in the diagram and added the missing localized blockchain link."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked network effects/externalities, nodes, direct and indirect effects, two-sided platforms, critical mass, cold start, sustaining and disruptive growth, Zipf/Odlyzko, Reed’s Law, and Dunbar’s number."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared C=n(n−1)/2, V∝n², V∝n, V∝2ⁿ, and n log n with the source. Verified 2 nodes→1 pair, 100→4,950, 10,000→49,995,000 (about 50 million), 100 billion yen versus 1 billion yen in the PayPay campaign, and 1 billion SNS users. Corrected the diagram to say quadratic rather than exponential growth."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared both Mermaid diagrams with the source: each has 6 nodes and 3 directed edges; labels and flow structure align. Diagrams were not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the localized blockchain article link against the Japanese source and confirmed the /de/p/blockchain-technology-smart-contract-distributed-ledger/ route exists in the checked-in public output."
+        }
+      },
+      "summary": "Complete static review of the de translation. Compared the formulas, numerical examples, two flow diagrams, core network-theory terminology, and localized blockchain link with the Japanese source; corrected confirmed discrepancies noted above.",
+      "limitations": [
+        "AI review; a native-language editor or network-economics specialist has not confirmed the translation.",
+        "Static review only: Mermaid diagrams were not rendered, Hugo was not rebuilt, and the changed published page was not checked. Link routes were checked in the existing public output."
+      ]
+    },
+    "post/business-metcalfes-law/index.en.md": {
+      "source": "post/business-metcalfes-law/index.md",
+      "sourceHash": "63e34ddc72fec458fad111aeb9f6d8e5cfcf4757d43f90f70b53114ba3fa3102",
+      "translationHash": "04e0ce4e10b19c1e18de306278ca6b5c1547129abbf958d16273ee84bbcf49bb",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "The complete en translation was compared with the Japanese source across the explanation of Metcalfe’s Law, network effects, Sarnoff/Metcalfe/Reed comparisons, critical mass, business tactics, limits, and conclusion. Corrected “exponential” to quadratic growth in the diagram, matching the formula and text."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked network effects/externalities, nodes, direct and indirect effects, two-sided platforms, critical mass, cold start, sustaining and disruptive growth, Zipf/Odlyzko, Reed’s Law, and Dunbar’s number."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared C=n(n−1)/2, V∝n², V∝n, V∝2ⁿ, and n log n with the source. Verified 2 nodes→1 pair, 100→4,950, 10,000→49,995,000 (about 50 million), 100 billion yen versus 1 billion yen in the PayPay campaign, and 1 billion SNS users. Corrected the diagram to say quadratic rather than exponential growth."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared both Mermaid diagrams with the source: each has 6 nodes and 3 directed edges; labels and flow structure align. Diagrams were not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the localized blockchain article link against the Japanese source and confirmed the /en/p/blockchain-technology-smart-contract-distributed-ledger/ route exists in the checked-in public output."
+        }
+      },
+      "summary": "Complete static review of the en translation. Compared the formulas, numerical examples, two flow diagrams, core network-theory terminology, and localized blockchain link with the Japanese source; corrected confirmed discrepancies noted above.",
+      "limitations": [
+        "AI review; a native-language editor or network-economics specialist has not confirmed the translation.",
+        "Static review only: Mermaid diagrams were not rendered, Hugo was not rebuilt, and the changed published page was not checked. Link routes were checked in the existing public output."
+      ]
+    },
+    "post/business-metcalfes-law/index.es.md": {
+      "source": "post/business-metcalfes-law/index.md",
+      "sourceHash": "63e34ddc72fec458fad111aeb9f6d8e5cfcf4757d43f90f70b53114ba3fa3102",
+      "translationHash": "36c4b23241c07ae4758655f4bd1e87671ef01603e6383a11612146d3c72214a0",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "The complete es translation was compared with the Japanese source across the explanation of Metcalfe’s Law, network effects, Sarnoff/Metcalfe/Reed comparisons, critical mass, business tactics, limits, and conclusion. Corrected “exponential” growth to quadratic growth in the diagram."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked network effects/externalities, nodes, direct and indirect effects, two-sided platforms, critical mass, cold start, sustaining and disruptive growth, Zipf/Odlyzko, Reed’s Law, and Dunbar’s number."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared C=n(n−1)/2, V∝n², V∝n, V∝2ⁿ, and n log n with the source. Verified 2 nodes→1 pair, 100→4,950, 10,000→49,995,000 (about 50 million), 100 billion yen versus 1 billion yen in the PayPay campaign, and 1 billion SNS users. Corrected the diagram to say quadratic rather than exponential growth."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared both Mermaid diagrams with the source: each has 6 nodes and 3 directed edges; labels and flow structure align. Diagrams were not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the localized blockchain article link against the Japanese source and confirmed the /es/p/blockchain-technology-smart-contract-distributed-ledger/ route exists in the checked-in public output."
+        }
+      },
+      "summary": "Complete static review of the es translation. Compared the formulas, numerical examples, two flow diagrams, core network-theory terminology, and localized blockchain link with the Japanese source; corrected confirmed discrepancies noted above.",
+      "limitations": [
+        "AI review; a native-language editor or network-economics specialist has not confirmed the translation.",
+        "Static review only: Mermaid diagrams were not rendered, Hugo was not rebuilt, and the changed published page was not checked. Link routes were checked in the existing public output."
+      ]
+    },
+    "post/business-metcalfes-law/index.fr.md": {
+      "source": "post/business-metcalfes-law/index.md",
+      "sourceHash": "63e34ddc72fec458fad111aeb9f6d8e5cfcf4757d43f90f70b53114ba3fa3102",
+      "translationHash": "240ef2b71a020dffdf4e36f7ea258ec2ac1d994d201d616f73faa1264e41e88c",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "The complete fr translation was compared with the Japanese source across the explanation of Metcalfe’s Law, network effects, Sarnoff/Metcalfe/Reed comparisons, critical mass, business tactics, limits, and conclusion. Corrected the diagram’s exponential wording to quadratic growth and softened an exponential overstatement in the example paragraph to match the source’s accelerating-growth description."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked network effects/externalities, nodes, direct and indirect effects, two-sided platforms, critical mass, cold start, sustaining and disruptive growth, Zipf/Odlyzko, Reed’s Law, and Dunbar’s number."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared C=n(n−1)/2, V∝n², V∝n, V∝2ⁿ, and n log n with the source. Verified 2 nodes→1 pair, 100→4,950, 10,000→49,995,000 (about 50 million), 100 billion yen versus 1 billion yen in the PayPay campaign, and 1 billion SNS users. Corrected the diagram to say quadratic rather than exponential growth."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared both Mermaid diagrams with the source: each has 6 nodes and 3 directed edges; labels and flow structure align. Diagrams were not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the localized blockchain article link against the Japanese source and confirmed the /fr/p/blockchain-technology-smart-contract-distributed-ledger/ route exists in the checked-in public output."
+        }
+      },
+      "summary": "Complete static review of the fr translation. Compared the formulas, numerical examples, two flow diagrams, core network-theory terminology, and localized blockchain link with the Japanese source; corrected confirmed discrepancies noted above.",
+      "limitations": [
+        "AI review; a native-language editor or network-economics specialist has not confirmed the translation.",
+        "Static review only: Mermaid diagrams were not rendered, Hugo was not rebuilt, and the changed published page was not checked. Link routes were checked in the existing public output."
+      ]
+    },
+    "post/business-metcalfes-law/index.hi.md": {
+      "source": "post/business-metcalfes-law/index.md",
+      "sourceHash": "63e34ddc72fec458fad111aeb9f6d8e5cfcf4757d43f90f70b53114ba3fa3102",
+      "translationHash": "7537b2a54be4ceb8e6412b58de64b31e03ba39c976731c670d383e3bc5e14638",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "The complete hi translation was compared with the Japanese source across the explanation of Metcalfe’s Law, network effects, Sarnoff/Metcalfe/Reed comparisons, critical mass, business tactics, limits, and conclusion. Corrected “exponential” growth to quadratic growth in the diagram."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked network effects/externalities, nodes, direct and indirect effects, two-sided platforms, critical mass, cold start, sustaining and disruptive growth, Zipf/Odlyzko, Reed’s Law, and Dunbar’s number."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared C=n(n−1)/2, V∝n², V∝n, V∝2ⁿ, and n log n with the source. Verified 2 nodes→1 pair, 100→4,950, 10,000→49,995,000 (about 50 million), 100 billion yen versus 1 billion yen in the PayPay campaign, and 1 billion SNS users. Corrected the diagram to say quadratic rather than exponential growth."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared both Mermaid diagrams with the source: each has 6 nodes and 3 directed edges; labels and flow structure align. Diagrams were not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the localized blockchain article link against the Japanese source and confirmed the /hi/p/blockchain-technology-smart-contract-distributed-ledger/ route exists in the checked-in public output."
+        }
+      },
+      "summary": "Complete static review of the hi translation. Compared the formulas, numerical examples, two flow diagrams, core network-theory terminology, and localized blockchain link with the Japanese source; corrected confirmed discrepancies noted above.",
+      "limitations": [
+        "AI review; a native-language editor or network-economics specialist has not confirmed the translation.",
+        "Static review only: Mermaid diagrams were not rendered, Hugo was not rebuilt, and the changed published page was not checked. Link routes were checked in the existing public output."
+      ]
+    },
+    "post/business-metcalfes-law/index.id.md": {
+      "source": "post/business-metcalfes-law/index.md",
+      "sourceHash": "63e34ddc72fec458fad111aeb9f6d8e5cfcf4757d43f90f70b53114ba3fa3102",
+      "translationHash": "3accd6498ca0017937b09b0739b1defc6d2f1964ff7e8cb940ed5158894a75e7",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "The complete id translation was compared with the Japanese source across the explanation of Metcalfe’s Law, network effects, Sarnoff/Metcalfe/Reed comparisons, critical mass, business tactics, limits, and conclusion. Corrected “exponential” to quadratic growth in the diagram and prose; added the missing localized blockchain link."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked network effects/externalities, nodes, direct and indirect effects, two-sided platforms, critical mass, cold start, sustaining and disruptive growth, Zipf/Odlyzko, Reed’s Law, and Dunbar’s number."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared C=n(n−1)/2, V∝n², V∝n, V∝2ⁿ, and n log n with the source. Verified 2 nodes→1 pair, 100→4,950, 10,000→49,995,000 (about 50 million), 100 billion yen versus 1 billion yen in the PayPay campaign, and 1 billion SNS users. Corrected the diagram to say quadratic rather than exponential growth."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared both Mermaid diagrams with the source: each has 6 nodes and 3 directed edges; labels and flow structure align. Diagrams were not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the localized blockchain article link against the Japanese source and confirmed the /id/p/blockchain-technology-smart-contract-distributed-ledger/ route exists in the checked-in public output."
+        }
+      },
+      "summary": "Complete static review of the id translation. Compared the formulas, numerical examples, two flow diagrams, core network-theory terminology, and localized blockchain link with the Japanese source; corrected confirmed discrepancies noted above.",
+      "limitations": [
+        "AI review; a native-language editor or network-economics specialist has not confirmed the translation.",
+        "Static review only: Mermaid diagrams were not rendered, Hugo was not rebuilt, and the changed published page was not checked. Link routes were checked in the existing public output."
+      ]
+    },
+    "post/business-metcalfes-law/index.ko.md": {
+      "source": "post/business-metcalfes-law/index.md",
+      "sourceHash": "63e34ddc72fec458fad111aeb9f6d8e5cfcf4757d43f90f70b53114ba3fa3102",
+      "translationHash": "fbf360541c2103a2b2e166077a3377cfe8aa9e48db787517e401aa793cfa0f40",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "The complete ko translation was compared with the Japanese source across the explanation of Metcalfe’s Law, network effects, Sarnoff/Metcalfe/Reed comparisons, critical mass, business tactics, limits, and conclusion. Corrected “exponential” growth to quadratic growth in the diagram."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked network effects/externalities, nodes, direct and indirect effects, two-sided platforms, critical mass, cold start, sustaining and disruptive growth, Zipf/Odlyzko, Reed’s Law, and Dunbar’s number."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared C=n(n−1)/2, V∝n², V∝n, V∝2ⁿ, and n log n with the source. Verified 2 nodes→1 pair, 100→4,950, 10,000→49,995,000 (about 50 million), 100 billion yen versus 1 billion yen in the PayPay campaign, and 1 billion SNS users. Corrected the diagram to say quadratic rather than exponential growth."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared both Mermaid diagrams with the source: each has 6 nodes and 3 directed edges; labels and flow structure align. Diagrams were not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the localized blockchain article link against the Japanese source and confirmed the /ko/p/blockchain-technology-smart-contract-distributed-ledger/ route exists in the checked-in public output."
+        }
+      },
+      "summary": "Complete static review of the ko translation. Compared the formulas, numerical examples, two flow diagrams, core network-theory terminology, and localized blockchain link with the Japanese source; corrected confirmed discrepancies noted above.",
+      "limitations": [
+        "AI review; a native-language editor or network-economics specialist has not confirmed the translation.",
+        "Static review only: Mermaid diagrams were not rendered, Hugo was not rebuilt, and the changed published page was not checked. Link routes were checked in the existing public output."
+      ]
+    },
+    "post/business-metcalfes-law/index.pt.md": {
+      "source": "post/business-metcalfes-law/index.md",
+      "sourceHash": "63e34ddc72fec458fad111aeb9f6d8e5cfcf4757d43f90f70b53114ba3fa3102",
+      "translationHash": "4bbd632b6a0ca841b141fa915d0d1540e45580655d663f66629b63bb37149856",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "The complete pt translation was compared with the Japanese source across the explanation of Metcalfe’s Law, network effects, Sarnoff/Metcalfe/Reed comparisons, critical mass, business tactics, limits, and conclusion. Corrected “exponential” growth to quadratic growth in the diagram, clarified Reed’s law as 2 raised to the number of participants, and added the missing localized blockchain link."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked network effects/externalities, nodes, direct and indirect effects, two-sided platforms, critical mass, cold start, sustaining and disruptive growth, Zipf/Odlyzko, Reed’s Law, and Dunbar’s number."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared C=n(n−1)/2, V∝n², V∝n, V∝2ⁿ, and n log n with the source. Verified 2 nodes→1 pair, 100→4,950, 10,000→49,995,000 (about 50 million), 100 billion yen versus 1 billion yen in the PayPay campaign, and 1 billion SNS users. Corrected the diagram to say quadratic rather than exponential growth."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared both Mermaid diagrams with the source: each has 6 nodes and 3 directed edges; labels and flow structure align. Diagrams were not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the localized blockchain article link against the Japanese source and confirmed the /pt/p/blockchain-technology-smart-contract-distributed-ledger/ route exists in the checked-in public output."
+        }
+      },
+      "summary": "Complete static review of the pt translation. Compared the formulas, numerical examples, two flow diagrams, core network-theory terminology, and localized blockchain link with the Japanese source; corrected confirmed discrepancies noted above.",
+      "limitations": [
+        "AI review; a native-language editor or network-economics specialist has not confirmed the translation.",
+        "Static review only: Mermaid diagrams were not rendered, Hugo was not rebuilt, and the changed published page was not checked. Link routes were checked in the existing public output."
+      ]
+    },
+    "post/business-metcalfes-law/index.ru.md": {
+      "source": "post/business-metcalfes-law/index.md",
+      "sourceHash": "63e34ddc72fec458fad111aeb9f6d8e5cfcf4757d43f90f70b53114ba3fa3102",
+      "translationHash": "cd6f629d926828fb8cde642061f5443516a7949a85ab617b1f88857ae2bafd13",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "The complete ru translation was compared with the Japanese source across the explanation of Metcalfe’s Law, network effects, Sarnoff/Metcalfe/Reed comparisons, critical mass, business tactics, limits, and conclusion. Corrected “exponential” growth to quadratic growth in the diagram and added the missing localized blockchain link."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked network effects/externalities, nodes, direct and indirect effects, two-sided platforms, critical mass, cold start, sustaining and disruptive growth, Zipf/Odlyzko, Reed’s Law, and Dunbar’s number."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared C=n(n−1)/2, V∝n², V∝n, V∝2ⁿ, and n log n with the source. Verified 2 nodes→1 pair, 100→4,950, 10,000→49,995,000 (about 50 million), 100 billion yen versus 1 billion yen in the PayPay campaign, and 1 billion SNS users. Corrected the diagram to say quadratic rather than exponential growth."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared both Mermaid diagrams with the source: each has 6 nodes and 3 directed edges; labels and flow structure align. Diagrams were not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the localized blockchain article link against the Japanese source and confirmed the /ru/p/blockchain-technology-smart-contract-distributed-ledger/ route exists in the checked-in public output."
+        }
+      },
+      "summary": "Complete static review of the ru translation. Compared the formulas, numerical examples, two flow diagrams, core network-theory terminology, and localized blockchain link with the Japanese source; corrected confirmed discrepancies noted above.",
+      "limitations": [
+        "AI review; a native-language editor or network-economics specialist has not confirmed the translation.",
+        "Static review only: Mermaid diagrams were not rendered, Hugo was not rebuilt, and the changed published page was not checked. Link routes were checked in the existing public output."
+      ]
+    },
+    "post/business-metcalfes-law/index.zh-cn.md": {
+      "source": "post/business-metcalfes-law/index.md",
+      "sourceHash": "63e34ddc72fec458fad111aeb9f6d8e5cfcf4757d43f90f70b53114ba3fa3102",
+      "translationHash": "d925d1ea8f82b78dd36ef9cec14f162575946582667e812ac9824c4a602a0e16",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "The complete zh-cn translation was compared with the Japanese source across the explanation of Metcalfe’s Law, network effects, Sarnoff/Metcalfe/Reed comparisons, critical mass, business tactics, limits, and conclusion. Corrected “exponential” growth to quadratic growth in the diagram."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked network effects/externalities, nodes, direct and indirect effects, two-sided platforms, critical mass, cold start, sustaining and disruptive growth, Zipf/Odlyzko, Reed’s Law, and Dunbar’s number."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared C=n(n−1)/2, V∝n², V∝n, V∝2ⁿ, and n log n with the source. Verified 2 nodes→1 pair, 100→4,950, 10,000→49,995,000 (about 50 million), 100 billion yen versus 1 billion yen in the PayPay campaign, and 1 billion SNS users. Corrected the diagram to say quadratic rather than exponential growth."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared both Mermaid diagrams with the source: each has 6 nodes and 3 directed edges; labels and flow structure align. Diagrams were not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the localized blockchain article link against the Japanese source and confirmed the /zh-cn/p/blockchain-technology-smart-contract-distributed-ledger/ route exists in the checked-in public output."
+        }
+      },
+      "summary": "Complete static review of the zh-cn translation. Compared the formulas, numerical examples, two flow diagrams, core network-theory terminology, and localized blockchain link with the Japanese source; corrected confirmed discrepancies noted above.",
+      "limitations": [
+        "AI review; a native-language editor or network-economics specialist has not confirmed the translation.",
+        "Static review only: Mermaid diagrams were not rendered, Hugo was not rebuilt, and the changed published page was not checked. Link routes were checked in the existing public output."
+      ]
+    },
+    "post/business-metcalfes-law/index.zh-tw.md": {
+      "source": "post/business-metcalfes-law/index.md",
+      "sourceHash": "63e34ddc72fec458fad111aeb9f6d8e5cfcf4757d43f90f70b53114ba3fa3102",
+      "translationHash": "58682335d3d3917f9781eea8e65ca704a07cbf080da29d3f446bf1a0f469d188",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "The complete zh-tw translation was compared with the Japanese source across the explanation of Metcalfe’s Law, network effects, Sarnoff/Metcalfe/Reed comparisons, critical mass, business tactics, limits, and conclusion. Corrected “exponential” growth to quadratic growth in the diagram."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked network effects/externalities, nodes, direct and indirect effects, two-sided platforms, critical mass, cold start, sustaining and disruptive growth, Zipf/Odlyzko, Reed’s Law, and Dunbar’s number."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared C=n(n−1)/2, V∝n², V∝n, V∝2ⁿ, and n log n with the source. Verified 2 nodes→1 pair, 100→4,950, 10,000→49,995,000 (about 50 million), 100 billion yen versus 1 billion yen in the PayPay campaign, and 1 billion SNS users. Corrected the diagram to say quadratic rather than exponential growth."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared both Mermaid diagrams with the source: each has 6 nodes and 3 directed edges; labels and flow structure align. Diagrams were not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the localized blockchain article link against the Japanese source and confirmed the /zh-tw/p/blockchain-technology-smart-contract-distributed-ledger/ route exists in the checked-in public output."
+        }
+      },
+      "summary": "Complete static review of the zh-tw translation. Compared the formulas, numerical examples, two flow diagrams, core network-theory terminology, and localized blockchain link with the Japanese source; corrected confirmed discrepancies noted above.",
+      "limitations": [
+        "AI review; a native-language editor or network-economics specialist has not confirmed the translation.",
+        "Static review only: Mermaid diagrams were not rendered, Hugo was not rebuilt, and the changed published page was not checked. Link routes were checked in the existing public output."
+      ]
+    }
+  }
+}

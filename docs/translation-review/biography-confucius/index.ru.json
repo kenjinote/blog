@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-confucius/index.ru.md": {
+      "source": "post/biography-confucius/index.md",
+      "sourceHash": "2af9bc153bcddf105bd25c600ad33bdd03f22234aadd9c373243b3a4504c04c1",
+      "translationHash": "596ca499f06f951f547b69a4cc03a05d41f5988d1dd02de691c3c1da7e1de8fa",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Russian edition with the revised Japanese source. Corrected uncertain biographical details, disputed Lu offices, travel duration and traditional pupil counts; distinguished the Analects from later tradition; revised ren/li, Han-era status, examinations and regional reception."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Russian names and terms for Kong Qiu, Zhongni, Lu, Lunyu/Analects, ren, li, Sikou, Han, Sui and Tang; distinguished historical claims from modern analogies."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations or mathematical reasoning. Checked traditional dates and qualified reported counts."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code. Revised Mermaid diagram to reflect later tradition and modern comparisons; SVG rendering was not separately inspected."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all five bibliography links against the Japanese source: Stanford Encyclopedia of Philosophy, Columbia University primary sources, Oxford Research Encyclopedia and U.S. Government Publishing Office."
+        }
+      },
+      "summary": "AI proofreading of the complete Russian edition against the revised Japanese source. Revised biography, source attribution, philosophical terminology, historical timeline, regional influence and contemporary analogies; updated Mermaid diagram and bibliography.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent Russian native-speaker copyedit is claimed.",
+        "Evidence applies only to the exact Japanese source and Russian translation hashes listed.",
+        "Two translations remain to be checked against this source revision. Hugo validation of the rendered page and public deployment/live verification remain pending."
+      ]
+    }
+  }
+}

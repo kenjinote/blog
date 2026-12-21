@@ -1,0 +1,468 @@
+{
+  "version": 1,
+  "article": "post/ramsey-theory",
+  "reviewer": "Codex (AI)",
+  "reviewedAt": "2026-12-13",
+  "source": "post/ramsey-theory/index.md",
+  "sourceHash": "dc77781f0c1adddfa0db94cfe8853aeb4e90e053de5c1c62481507f0b8066111",
+  "translations": [
+    "ar",
+    "de",
+    "en",
+    "es",
+    "fr",
+    "hi",
+    "id",
+    "ko",
+    "pt",
+    "ru",
+    "zh-cn",
+    "zh-tw"
+  ],
+  "reviews": {
+    "post/ramsey-theory/index.en.md": {
+      "source": "post/ramsey-theory/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "dc77781f0c1adddfa0db94cfe8853aeb4e90e053de5c1c62481507f0b8066111",
+      "translationHash": "13df201de2bbc724ffea94bf99f65feb8051251cc7e0bcafb7eee5e259becd6b",
+      "reviewKind": "ai",
+      "summary": "Read the complete translation against the Japanese source and checked the complete combinatorial argument, formulas, enumeration table, Python code, illustrations and references. Corrected the unrelated internal link embedded in the Ohio State University name.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete localized article and compared its definitions, two-color Ramsey argument, five-vertex counterexample, recurrence proof, probability table, network application, sequence application, and conclusion with the Japanese source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terminology for complete graph, vertex, edge, monochromatic clique/triangle, Ramsey number, pigeonhole principle, expectation, and subsequence."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Manually checked the edge-count and ceiling equations, R(3,3)=6 argument and five-vertex lower-bound example, recurrence and boundary cases, enumeration table, expectation formula, minimum-two-triangles inequality, and increasing/decreasing subsequence implications. No formulas were computed by executing code."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically inspected the translated Python enumeration against the source: edge indexing, triple edge selection, exhaustive 2^choose(n,2) loop, all output rows, and the minimum count. Code was not executed. Mermaid/image source was not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Reviewed local article, pigeonhole-principle, graph-theory, figure, script, data, Ohio State Ximera, and ETH lecture links. Removed an unrelated internal Terraform link embedded in the Ohio State University name. External links were spot-checked, not exhaustively crawled."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native-language mathematician independently reviewed the wording.",
+        "Code was statically inspected but not executed; figure SVGs were not rendered in the production site.",
+        "The Ximera and ETH course references are in English.",
+        "Production build, publication, and post-publication verification remain pending."
+      ]
+    },
+    "post/ramsey-theory/index.fr.md": {
+      "source": "post/ramsey-theory/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "dc77781f0c1adddfa0db94cfe8853aeb4e90e053de5c1c62481507f0b8066111",
+      "translationHash": "8206b1bc3886cdeefc634d5cd2b81258274178e2d869a5e74f672905c72e99b3",
+      "reviewKind": "ai",
+      "summary": "Read the complete translation against the Japanese source and checked the complete combinatorial argument, formulas, enumeration table, Python code, illustrations and references. Corrected the unrelated internal link embedded in the Ohio State University name.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete localized article and compared its definitions, two-color Ramsey argument, five-vertex counterexample, recurrence proof, probability table, network application, sequence application, and conclusion with the Japanese source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terminology for complete graph, vertex, edge, monochromatic clique/triangle, Ramsey number, pigeonhole principle, expectation, and subsequence."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Manually checked the edge-count and ceiling equations, R(3,3)=6 argument and five-vertex lower-bound example, recurrence and boundary cases, enumeration table, expectation formula, minimum-two-triangles inequality, and increasing/decreasing subsequence implications. No formulas were computed by executing code."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically inspected the translated Python enumeration against the source: edge indexing, triple edge selection, exhaustive 2^choose(n,2) loop, all output rows, and the minimum count. Code was not executed. Mermaid/image source was not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Reviewed local article, pigeonhole-principle, graph-theory, figure, script, data, Ohio State Ximera, and ETH lecture links. Removed an unrelated internal Terraform link embedded in the Ohio State University name. External links were spot-checked, not exhaustively crawled."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native-language mathematician independently reviewed the wording.",
+        "Code was statically inspected but not executed; figure SVGs were not rendered in the production site.",
+        "The Ximera and ETH course references are in English.",
+        "Production build, publication, and post-publication verification remain pending."
+      ]
+    },
+    "post/ramsey-theory/index.de.md": {
+      "source": "post/ramsey-theory/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "dc77781f0c1adddfa0db94cfe8853aeb4e90e053de5c1c62481507f0b8066111",
+      "translationHash": "eb9822456f5edf98108b3c3ee93090154973d36958fc7cc80ab4de8528eecba3",
+      "reviewKind": "ai",
+      "summary": "Read the complete German translation against the Japanese source and checked its full mathematical argument, formulas, enumeration, Python code, illustrations and references. Removed the unrelated internal link embedded in the Ohio State University name.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete German translation and compared its definitions, two-color Ramsey argument, five-vertex counterexample, recurrence proof, probability table, network application, sequence application, and conclusion with the Japanese source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked German terminology for vollständiger Graph, Knoten, Kante, monochromatisches Dreieck, Ramsey-Zahl, Schubfachprinzip, Erwartungswert and Teilfolge."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Manually checked edge-count and ceiling equations, R(3,3)=6 proof and lower-bound example, recurrence and boundary values, enumeration table, expectation, minimum-two-triangles inequality, and monotone-subsequence implications."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically inspected the translated Python enumeration against the source, including edge indexing, triple checks, exhaustive loop bounds and reported values. Code was not executed; diagrams were not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Reviewed translated internal and local asset links, Ohio State Ximera and ETH lecture links. Removed the unrelated Terraform article link embedded in the Ohio State University name."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native-language mathematician independently reviewed the German wording.",
+        "Code was statically inspected but not executed; SVGs were not rendered in the production site.",
+        "The cited Ximera and ETH course references are in English.",
+        "Production build, publication and post-publication verification remain pending."
+      ]
+    },
+    "post/ramsey-theory/index.es.md": {
+      "source": "post/ramsey-theory/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "dc77781f0c1adddfa0db94cfe8853aeb4e90e053de5c1c62481507f0b8066111",
+      "translationHash": "946cb213b88644d97869d86a515b527054c0a2396582a045082c926f74555b14",
+      "reviewKind": "ai",
+      "summary": "Read the complete Spanish translation against the Japanese source; checked the proof, formulas, enumeration, Python code, applications and references. Corrected a broken split-word internal link and removed the unrelated Terraform link embedded in the Ohio State University name.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete Spanish translation and compared definitions, proof, counterexample, recurrence, probability/count table, expectation, network example, sequence application, and conclusion with the Japanese source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Spanish terms for grafo completo, vértice, arista, triángulo monocromático, número de Ramsey, principio del palomar, esperanza, and subsecuencia."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Manually checked edge-count/ceiling equations, R(3,3)=6 and five-vertex construction, recurrence, enumeration values and percentages, expectation, minimum-two-triangle inequality, and subsequence argument."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically inspected the Python example against the source, including edge indexing, all triples, exhaustive loop and expected output. Code was not executed; SVGs were not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Reviewed local article/pigeonhole/graph and asset links, plus Ximera and ETH references. Removed an unrelated internal link embedded in Ohio State University and repaired a split-word internal link in the translated graph table."
+        }
+      },
+      "limitations": [
+        "AI-only review; no Spanish-speaking mathematician independently reviewed the wording.",
+        "Code was statically inspected, not executed; diagrams were not rendered in the production site.",
+        "The cited Ximera and ETH materials are in English.",
+        "Production build, publication and post-publication verification remain pending."
+      ]
+    },
+    "post/ramsey-theory/index.pt.md": {
+      "source": "post/ramsey-theory/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "dc77781f0c1adddfa0db94cfe8853aeb4e90e053de5c1c62481507f0b8066111",
+      "translationHash": "f5b3ccc14166f7859d58ae3fc4f9ba70efa231fc7f3b3ff712ef2905b2620422",
+      "reviewKind": "ai",
+      "summary": "Read the complete Portuguese translation against the Japanese source and reviewed its mathematical proof, formulas, enumeration table, Python code, applications and references. Clarified several awkward phrases about probability and exactness, and repaired the split-word link.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete Portuguese translation and compared definitions, proof, five-vertex counterexample, recurrence, random-coloring table, expectation, network application, sequence application and conclusion with the Japanese source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Portuguese terms for grafo completo, vértice, aresta, triângulo monocromático, número de Ramsey, princípio da Casa dos Pombos, esperança and subsequência."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Manually checked the edge-count and ceiling equations, R(3,3)=6 proof, recurrence and boundary cases, enumeration values and percentages, expectation formula, minimum-two-triangles inequality, and sequence argument."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically inspected the Python enumeration against the source, including edge indexing, triple selection, loop range and printed outputs. Code was not executed; diagrams were not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Reviewed local asset and graph-theory links, Ximera and ETH references. Removed the unrelated internal Terraform link embedded in Ohio State University and the split-word link in the diagram table."
+        }
+      },
+      "limitations": [
+        "AI-only review; no Portuguese-language mathematician independently confirmed every wording choice.",
+        "Python was statically reviewed but not executed; SVGs were not rendered in the production site.",
+        "The cited Ximera and ETH materials are in English.",
+        "Production build, publication and post-publication verification remain pending."
+      ]
+    },
+    "post/ramsey-theory/index.zh-cn.md": {
+      "source": "post/ramsey-theory/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "dc77781f0c1adddfa0db94cfe8853aeb4e90e053de5c1c62481507f0b8066111",
+      "translationHash": "81904ff28d51f0a62e62b2c8ad3e93eba5cfea09c535b57d98999421973379e8",
+      "reviewKind": "ai",
+      "summary": "Read the complete Simplified Chinese translation against the Japanese source; checked proof, formulas, enumeration, code, applications and references. Corrected an inaccurate “double exponential” description of the coloring count, and removed the unrelated Terraform link embedded in Ohio State University.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete Simplified Chinese translation and compared definitions, proof, five-vertex counterexample, recurrence, probability/count table, expectation, network application, sequence application and conclusion with the Japanese source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Chinese graph-theory terms and Ramsey vocabulary, including 完全图, 顶点, 边, 单色三角形, 拉姆齐数, 鸽巢原理, 期望 and 子序列."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Manually checked the edge-count/ceiling equations, R(3,3)=6 proof, recurrence and boundary values, enumeration data, expectation, minimum-two-triangles inequality, and sequence argument."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically inspected the Python example against the source, including edge indexing, triple checks, loop range and displayed outputs. Code was not executed; diagrams were not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Reviewed localized links to the Ramsey article, pigeonhole principle, local assets/scripts/data, Ximera and ETH sources. Removed the unrelated Terraform link embedded in Ohio State University."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native-language mathematician independently confirmed the translation.",
+        "Code was reviewed statically, not executed; SVGs were not rendered in production.",
+        "The cited Ximera and ETH references are in English.",
+        "Production build, publication and post-publication verification remain pending."
+      ]
+    },
+    "post/ramsey-theory/index.id.md": {
+      "source": "post/ramsey-theory/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "dc77781f0c1adddfa0db94cfe8853aeb4e90e053de5c1c62481507f0b8066111",
+      "translationHash": "d6555f6bbf32fc4a7e2928504181a58fae175555193c2bfa2227a59dc4164817",
+      "reviewKind": "ai",
+      "summary": "Read the complete Indonesian translation against the Japanese source and reviewed its proof, equations, enumeration table, Python example, applications and references. Removed the unrelated internal Terraform link embedded in Ohio State University.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete Indonesian translation and compared definitions, proof, five-vertex construction, recurrence, random-coloring table, expectation, network and sequence applications, and conclusion with the Japanese source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Indonesian use of graf lengkap, simpul, sisi, segitiga monokromatik, bilangan Ramsey, Prinsip Sarang Merpati, nilai harapan and subbarisan."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Manually checked edge-count and ceiling equations, R(3,3)=6 proof and counterexample, recurrence, coloring totals and ratios, expectation, minimum-two-triangles inequality, and subsequence derivation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically inspected the translated Python enumeration for consistency with source, edge indexing, triple checks, loop range and outputs. Code was not executed; figures were not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Reviewed localized internal links and local assets/scripts/data plus Ohio State Ximera and ETH materials. Removed the unrelated Terraform link embedded in Ohio State University."
+        }
+      },
+      "limitations": [
+        "AI-only review; no Indonesian-speaking mathematician independently confirmed the wording.",
+        "Code was reviewed statically, not executed; SVGs were not rendered in production.",
+        "The cited Ximera and ETH materials are in English.",
+        "Production build, publication and post-publication verification remain pending."
+      ]
+    },
+    "post/ramsey-theory/index.ko.md": {
+      "source": "post/ramsey-theory/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "dc77781f0c1adddfa0db94cfe8853aeb4e90e053de5c1c62481507f0b8066111",
+      "translationHash": "8c6e28c663965995dfc71d64c917036c01d73d2e3cad16f7201f2f77667bab29",
+      "reviewKind": "ai",
+      "summary": "Read the complete Korean translation against the Japanese source; checked the entire proof, formulas, enumeration, code, applications and references. Removed the unrelated Terraform link embedded in Ohio State University.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete Korean translation and compared the definition, proof, five-person counterexample, recurrence, probability table, expectation, network application, sequence application and conclusion with the Japanese source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Korean terms for 완전 그래프, 꼭짓점, 변, 단색 삼각형, 램지 수, 비둘기집 원리, 기댓값 and 부분수열."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Manually checked edge-count and ceiling equations, R(3,3)=6 argument, recurrence/boundary values, enumeration table, expectation formula, minimum-two-triangles inequality, and sequence implications."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically checked the translated Python enumeration against the Japanese source, including edge indexing, triple selection, exhaustive loop and outputs. Code was not executed; diagrams were not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Reviewed local links to the Ramsey article, pigeonhole principle and assets, plus Ximera and ETH references. Removed the unrelated Terraform article link embedded in Ohio State University."
+        }
+      },
+      "limitations": [
+        "AI-only review; no Korean-speaking mathematics editor independently checked every wording choice.",
+        "Code was statically checked but not executed; figures were not rendered in production.",
+        "The Ximera and ETH teaching materials are in English.",
+        "Production build, publication and post-publication verification remain pending."
+      ]
+    },
+    "post/ramsey-theory/index.zh-tw.md": {
+      "source": "post/ramsey-theory/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "dc77781f0c1adddfa0db94cfe8853aeb4e90e053de5c1c62481507f0b8066111",
+      "translationHash": "01c4b5cd9e2c8f12304c5fc4c91df7457373b40418434fbd7f4e1eac5ef489c2",
+      "reviewKind": "ai",
+      "summary": "Read the complete Traditional Chinese translation against the Japanese source and checked the proof, formulas, counts, Python code, applications and references. Corrected wording that called the coloring enumeration a permutation enumeration, and removed the unrelated Terraform link embedded in Ohio State University.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete Traditional Chinese translation and compared its definition, two-color proof, five-person construction, recurrence, probability table, expectation, network and sequence applications, and conclusion with the Japanese source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Traditional Chinese graph and Ramsey terminology, including 完全圖, 頂點, 邊, 單色三角形, 拉姆齊數, 鴿籠原理, 期望值 and 子序列."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Manually checked edge-count and ceiling equations, R(3,3)=6 proof, recurrence and boundary values, coloring counts and percentages, expectation, minimum-two-triangle inequality, and sequence argument."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically checked the translated Python example against the source, including edge indexing, triple selection, exhaustive loop and printed values. Code was not run; diagrams were not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Reviewed local article, graph, pigeonhole, asset/script/data links and Ximera/ETH references. Removed the unrelated Terraform link embedded in Ohio State University."
+        }
+      },
+      "limitations": [
+        "AI-only review; no Traditional Chinese mathematics editor independently confirmed all wording.",
+        "Code was statically reviewed but not executed; diagrams were not rendered in the production site.",
+        "The Ximera and ETH teaching resources are in English.",
+        "Production build, publication and post-publication verification remain pending."
+      ]
+    },
+    "post/ramsey-theory/index.ru.md": {
+      "source": "post/ramsey-theory/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "dc77781f0c1adddfa0db94cfe8853aeb4e90e053de5c1c62481507f0b8066111",
+      "translationHash": "11c82cd3fa1e2b68bf51183a93bc6207be06b1a07210039180c37e7e0a26da28",
+      "reviewKind": "ai",
+      "summary": "Read the complete Russian translation against the Japanese source and reviewed the full proof, equations, enumeration, code, network/sequence applications and references. Removed the unrelated internal Terraform link embedded in Ohio State University.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete Russian translation and compared the model, proof, five-person counterexample, Ramsey recurrence, probability table, expectation, network application, monotone subsequence application and conclusion with the Japanese source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Russian graph and combinatorics terminology: полный граф, вершина, ребро, одноцветный треугольник, число Рамсея, принцип Дирихле, математическое ожидание and подпоследовательность."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Manually checked the edge-count and ceiling equations, R(3,3)=6 proof, recurrence and boundary values, enumeration figures, expected-value formula, minimum-two-triangles inequality, and sequence argument."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically inspected the translated Python enumeration for consistency with source and outputs. Code was not executed; SVG diagrams were not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Reviewed local asset/script/data and pigeonhole links, plus Ximera and ETH references. Removed the unrelated Terraform link embedded in Ohio State University."
+        }
+      },
+      "limitations": [
+        "AI-only review; no Russian-language mathematician independently confirmed the wording.",
+        "Python was statically reviewed but not executed; figures were not rendered in production.",
+        "The cited Ximera and ETH materials are in English.",
+        "Production build, publication and post-publication verification remain pending."
+      ]
+    },
+    "post/ramsey-theory/index.ar.md": {
+      "source": "post/ramsey-theory/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "dc77781f0c1adddfa0db94cfe8853aeb4e90e053de5c1c62481507f0b8066111",
+      "translationHash": "a7a1fbc981ecad530cab047a621ed5bb5617c0fa57bcfcde60d2ca8e6503c50d",
+      "reviewKind": "ai",
+      "summary": "Read the complete Arabic translation against the Japanese source; checked its proof, mathematics, enumeration, Python code, network/sequence applications and references. Removed the unrelated Terraform link embedded in Ohio State University.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete Arabic translation and compared the social-relation model, proof, five-person construction, recurrence, probability table, expectation, network example, sequence application and conclusion with the Japanese source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Arabic graph and mathematics terminology for مخطط كامل, رأس, ضلع, مثلث أحادي اللون, عدد رامزي, مبدأ جحر الحمام, القيمة المتوقعة and متتالية جزئية."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Manually checked the edge-count and ceiling equations, R(3,3)=6 proof, recurrence and boundary values, table counts/ratios, expectation, minimum-two-triangles inequality, and monotone subsequence implication."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically inspected the Python example against the source, including edge indexing, triple selection, exhaustive loop and output values. Code was not executed; illustrations were not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Reviewed localized internal/relative asset links plus Ximera and ETH references. Removed the unrelated Terraform link embedded in Ohio State University."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native Arabic-speaking mathematics editor independently confirmed all phrasing.",
+        "Code was statically inspected but not executed; SVGs were not rendered in production.",
+        "The Ximera and ETH teaching sources are in English.",
+        "Production build, publication and post-publication verification remain pending."
+      ]
+    },
+    "post/ramsey-theory/index.hi.md": {
+      "source": "post/ramsey-theory/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "dc77781f0c1adddfa0db94cfe8853aeb4e90e053de5c1c62481507f0b8066111",
+      "translationHash": "3137b517219062678696c81f6d8b2040542116225b0c3046f3c6bdb822d50937",
+      "reviewKind": "ai",
+      "summary": "Read the complete Hindi translation against the Japanese source; checked the proof, mathematics, enumeration, Python example, applications and references. Corrected the Hindi term for an undirected connection and removed the unrelated Terraform link embedded in Ohio State University.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete Hindi translation, including all previously inspected sections, against the Japanese source: model, proof, counterexample, recurrence, probability/count table, expectation, code, network and sequence applications, and conclusion."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Hindi graph terms and consistency; corrected अदिश (scalar) to अनिर्देशित (undirected) for the network condition. Reviewed रामसे संख्या, एकवर्णी त्रिभुज, प्रत्याशा and उप-अनुक्रम."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Manually checked edge-count and ceiling equations, Ramsey recurrence, table counts and percentages, expectation formula, minimum-two-triangles inequality, and the subsequence implication."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically inspected the translated Python example against the source, including edge indexing, triple checks, exhaustive loop and printed values. Code was not executed; figures were not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Reviewed translated internal/relative links to the Ramsey article, graph article, principle, illustrations/scripts/data and external Ximera/ETH references. Removed the unrelated Terraform link embedded in Ohio State University."
+        }
+      },
+      "limitations": [
+        "AI-only review; no Hindi-speaking mathematics editor independently confirmed all phrasing.",
+        "Code was statically reviewed but not executed; SVGs were not rendered in production.",
+        "The Ximera and ETH materials are in English.",
+        "Production build, publication and post-publication verification remain pending."
+      ]
+    }
+  }
+}

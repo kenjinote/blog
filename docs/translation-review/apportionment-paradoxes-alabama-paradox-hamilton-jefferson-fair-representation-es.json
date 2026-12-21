@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/apportionment-paradoxes-alabama-paradox-hamilton-jefferson-fair-representation/index.es.md": {
+      "source": "post/apportionment-paradoxes-alabama-paradox-hamilton-jefferson-fair-representation/index.ja.md",
+      "sourceHash": "831ced1f165a1bfdea82825d4ac962f9358b4dd21ccd5a3a3a9e776b59506d94",
+      "translationHash": "f01a8cf94b78d3e05b6437a5c7e0a2c63414c7e2831c5e7e404161261bdd2a43",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete Spanish article with the Japanese source. Restored the Hamilton algorithm and Vinton history; historical Alabama values, full population and new-state tables; divisor-method details; Webster quota counterexamples; proof outline and Arrow comparison. Corrected the signpost boundary/tie rule, false equivalence in the priority equation, theorem assumptions, and an unsupported regional naming claim.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all seven source chapters. Restored the omitted standalone Hamilton procedure, historical seat examples, separate paradox tables, proof discussion and Arrow chapter; aligned the opening theorem statement with population monotonicity."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Spanish terminology for cuota inferior/superior, resto mayor, método de divisores, función hito, promedios mayores, monotonía, consistencia and theorem names."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked all five table structures and numerical values, quota definitions, signpost interval with tie handling, priority-value definition, Webster counterexamples, theorem conditions and Huntington-Hill comparison. Preserved Spanish decimal-comma formatting."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the two Mermaid diagrams; both are present with source-matched node relationships and edges, with Spanish labels."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "Neither source nor Spanish translation contains Markdown links or HTML anchors."
+        }
+      },
+      "limitations": [
+        "This is an AI review by Codex, not a human review; a native Spanish editor and mathematical specialist may further refine style.",
+        "Historical and legal assertions were compared with the supplied Japanese source, not independently verified against external references.",
+        "This is the fourth of 12 translated locales reviewed for this article; 8 locales remain. No public deployment was performed."
+      ]
+    }
+  }
+}

@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/バナッハ＝タルスキのパラドックス/index.ar.md": {
+      "source": "post/バナッハ＝タルスキのパラドックス/index.md",
+      "sourceHash": "a2e5f280b721992635d0285b9a4f01ace3fe2aaefa95808a0e2bb8c3dd74a586",
+      "translationHash": "c6ffe9b9533aec5f3ef8b789ee3ff71f4b9b48e62b8561faa640ba2da4359494",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で三次元球体の有限分割、回転・平行移動、強い形、選択公理と物理的切断の区別を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ルベーグ可測性、有限加法性、自由群の作用、軌道の代表点、選択関数の用語を確認。完全な選択公理が必要という断定を避けた。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "n と 2n の全単射、球体積 4πr³/3、可測なら V=2V となる矛盾を照合。無限集合の濃度だけでは定理を証明できない点を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。分割図を点集合の概念図に変更し、13版の数式とMermaid図をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "数学資料3件と選択公理記事の13言語URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "球体自体は体積を持つこと、分割片のすべてが可測とは限らないこと、有限加法性との関係を明確化。物理的な切断や選択公理の必要性に関する断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。数学専門家と母語話者の独立校閲は未実施。",
+        "証明は概略。自由群作用から球体への拡張の全証明は掲載していない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    },
+    "post/バナッハ＝タルスキのパラドックス/index.de.md": {
+      "source": "post/バナッハ＝タルスキのパラドックス/index.md",
+      "sourceHash": "a2e5f280b721992635d0285b9a4f01ace3fe2aaefa95808a0e2bb8c3dd74a586",
+      "translationHash": "7774cb32f84c279d1c9ec44b2e68eb42268c9839941ffe410e6782517a0f952d",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で三次元球体の有限分割、回転・平行移動、強い形、選択公理と物理的切断の区別を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ルベーグ可測性、有限加法性、自由群の作用、軌道の代表点、選択関数の用語を確認。完全な選択公理が必要という断定を避けた。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "n と 2n の全単射、球体積 4πr³/3、可測なら V=2V となる矛盾を照合。無限集合の濃度だけでは定理を証明できない点を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。分割図を点集合の概念図に変更し、13版の数式とMermaid図をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "数学資料3件と選択公理記事の13言語URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "球体自体は体積を持つこと、分割片のすべてが可測とは限らないこと、有限加法性との関係を明確化。物理的な切断や選択公理の必要性に関する断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。数学専門家と母語話者の独立校閲は未実施。",
+        "証明は概略。自由群作用から球体への拡張の全証明は掲載していない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    },
+    "post/バナッハ＝タルスキのパラドックス/index.en.md": {
+      "source": "post/バナッハ＝タルスキのパラドックス/index.md",
+      "sourceHash": "a2e5f280b721992635d0285b9a4f01ace3fe2aaefa95808a0e2bb8c3dd74a586",
+      "translationHash": "a4b6faf0ac668bf1c704e475c69f5a0d088b10e235c172659d2fed60e3f7e5ea",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で三次元球体の有限分割、回転・平行移動、強い形、選択公理と物理的切断の区別を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ルベーグ可測性、有限加法性、自由群の作用、軌道の代表点、選択関数の用語を確認。完全な選択公理が必要という断定を避けた。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "n と 2n の全単射、球体積 4πr³/3、可測なら V=2V となる矛盾を照合。無限集合の濃度だけでは定理を証明できない点を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。分割図を点集合の概念図に変更し、13版の数式とMermaid図をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "数学資料3件と選択公理記事の13言語URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "球体自体は体積を持つこと、分割片のすべてが可測とは限らないこと、有限加法性との関係を明確化。物理的な切断や選択公理の必要性に関する断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。数学専門家と母語話者の独立校閲は未実施。",
+        "証明は概略。自由群作用から球体への拡張の全証明は掲載していない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    },
+    "post/バナッハ＝タルスキのパラドックス/index.es.md": {
+      "source": "post/バナッハ＝タルスキのパラドックス/index.md",
+      "sourceHash": "a2e5f280b721992635d0285b9a4f01ace3fe2aaefa95808a0e2bb8c3dd74a586",
+      "translationHash": "6ec2e5ca1d9b29019c4e12dcc76b04d6b4dc948ebfd6dd1dff8a733a749580a2",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で三次元球体の有限分割、回転・平行移動、強い形、選択公理と物理的切断の区別を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ルベーグ可測性、有限加法性、自由群の作用、軌道の代表点、選択関数の用語を確認。完全な選択公理が必要という断定を避けた。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "n と 2n の全単射、球体積 4πr³/3、可測なら V=2V となる矛盾を照合。無限集合の濃度だけでは定理を証明できない点を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。分割図を点集合の概念図に変更し、13版の数式とMermaid図をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "数学資料3件と選択公理記事の13言語URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "球体自体は体積を持つこと、分割片のすべてが可測とは限らないこと、有限加法性との関係を明確化。物理的な切断や選択公理の必要性に関する断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。数学専門家と母語話者の独立校閲は未実施。",
+        "証明は概略。自由群作用から球体への拡張の全証明は掲載していない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    },
+    "post/バナッハ＝タルスキのパラドックス/index.fr.md": {
+      "source": "post/バナッハ＝タルスキのパラドックス/index.md",
+      "sourceHash": "a2e5f280b721992635d0285b9a4f01ace3fe2aaefa95808a0e2bb8c3dd74a586",
+      "translationHash": "f54774d6c7611ca8400e96a32a48796da20659a69aad2616028a6f87ea56f099",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で三次元球体の有限分割、回転・平行移動、強い形、選択公理と物理的切断の区別を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ルベーグ可測性、有限加法性、自由群の作用、軌道の代表点、選択関数の用語を確認。完全な選択公理が必要という断定を避けた。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "n と 2n の全単射、球体積 4πr³/3、可測なら V=2V となる矛盾を照合。無限集合の濃度だけでは定理を証明できない点を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。分割図を点集合の概念図に変更し、13版の数式とMermaid図をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "数学資料3件と選択公理記事の13言語URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "球体自体は体積を持つこと、分割片のすべてが可測とは限らないこと、有限加法性との関係を明確化。物理的な切断や選択公理の必要性に関する断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。数学専門家と母語話者の独立校閲は未実施。",
+        "証明は概略。自由群作用から球体への拡張の全証明は掲載していない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    },
+    "post/バナッハ＝タルスキのパラドックス/index.hi.md": {
+      "source": "post/バナッハ＝タルスキのパラドックス/index.md",
+      "sourceHash": "a2e5f280b721992635d0285b9a4f01ace3fe2aaefa95808a0e2bb8c3dd74a586",
+      "translationHash": "1fb14ffd7130c957f9366874ea4b1cd6afe27ccb81f6bc6368e29dda003e9fdf",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で三次元球体の有限分割、回転・平行移動、強い形、選択公理と物理的切断の区別を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ルベーグ可測性、有限加法性、自由群の作用、軌道の代表点、選択関数の用語を確認。完全な選択公理が必要という断定を避けた。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "n と 2n の全単射、球体積 4πr³/3、可測なら V=2V となる矛盾を照合。無限集合の濃度だけでは定理を証明できない点を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。分割図を点集合の概念図に変更し、13版の数式とMermaid図をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "数学資料3件と選択公理記事の13言語URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "球体自体は体積を持つこと、分割片のすべてが可測とは限らないこと、有限加法性との関係を明確化。物理的な切断や選択公理の必要性に関する断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。数学専門家と母語話者の独立校閲は未実施。",
+        "証明は概略。自由群作用から球体への拡張の全証明は掲載していない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    },
+    "post/バナッハ＝タルスキのパラドックス/index.id.md": {
+      "source": "post/バナッハ＝タルスキのパラドックス/index.md",
+      "sourceHash": "a2e5f280b721992635d0285b9a4f01ace3fe2aaefa95808a0e2bb8c3dd74a586",
+      "translationHash": "0d3130181bd3126cc8687d6f6ba8cc61520171740b474c900dbd2b528a80264e",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で三次元球体の有限分割、回転・平行移動、強い形、選択公理と物理的切断の区別を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ルベーグ可測性、有限加法性、自由群の作用、軌道の代表点、選択関数の用語を確認。完全な選択公理が必要という断定を避けた。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "n と 2n の全単射、球体積 4πr³/3、可測なら V=2V となる矛盾を照合。無限集合の濃度だけでは定理を証明できない点を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。分割図を点集合の概念図に変更し、13版の数式とMermaid図をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "数学資料3件と選択公理記事の13言語URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "球体自体は体積を持つこと、分割片のすべてが可測とは限らないこと、有限加法性との関係を明確化。物理的な切断や選択公理の必要性に関する断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。数学専門家と母語話者の独立校閲は未実施。",
+        "証明は概略。自由群作用から球体への拡張の全証明は掲載していない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    },
+    "post/バナッハ＝タルスキのパラドックス/index.ko.md": {
+      "source": "post/バナッハ＝タルスキのパラドックス/index.md",
+      "sourceHash": "a2e5f280b721992635d0285b9a4f01ace3fe2aaefa95808a0e2bb8c3dd74a586",
+      "translationHash": "42f6771030d3790b17111d51be115435201d930cabbc2c1bbb808fc0a96dc60a",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で三次元球体の有限分割、回転・平行移動、強い形、選択公理と物理的切断の区別を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ルベーグ可測性、有限加法性、自由群の作用、軌道の代表点、選択関数の用語を確認。完全な選択公理が必要という断定を避けた。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "n と 2n の全単射、球体積 4πr³/3、可測なら V=2V となる矛盾を照合。無限集合の濃度だけでは定理を証明できない点を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。分割図を点集合の概念図に変更し、13版の数式とMermaid図をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "数学資料3件と選択公理記事の13言語URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "球体自体は体積を持つこと、分割片のすべてが可測とは限らないこと、有限加法性との関係を明確化。物理的な切断や選択公理の必要性に関する断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。数学専門家と母語話者の独立校閲は未実施。",
+        "証明は概略。自由群作用から球体への拡張の全証明は掲載していない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    },
+    "post/バナッハ＝タルスキのパラドックス/index.pt.md": {
+      "source": "post/バナッハ＝タルスキのパラドックス/index.md",
+      "sourceHash": "a2e5f280b721992635d0285b9a4f01ace3fe2aaefa95808a0e2bb8c3dd74a586",
+      "translationHash": "798fa3f0dad61a425414c1c23ab077a91a663196765d8bc1a0fe2133ef01beda",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で三次元球体の有限分割、回転・平行移動、強い形、選択公理と物理的切断の区別を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ルベーグ可測性、有限加法性、自由群の作用、軌道の代表点、選択関数の用語を確認。完全な選択公理が必要という断定を避けた。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "n と 2n の全単射、球体積 4πr³/3、可測なら V=2V となる矛盾を照合。無限集合の濃度だけでは定理を証明できない点を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。分割図を点集合の概念図に変更し、13版の数式とMermaid図をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "数学資料3件と選択公理記事の13言語URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "球体自体は体積を持つこと、分割片のすべてが可測とは限らないこと、有限加法性との関係を明確化。物理的な切断や選択公理の必要性に関する断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。数学専門家と母語話者の独立校閲は未実施。",
+        "証明は概略。自由群作用から球体への拡張の全証明は掲載していない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    },
+    "post/バナッハ＝タルスキのパラドックス/index.ru.md": {
+      "source": "post/バナッハ＝タルスキのパラドックス/index.md",
+      "sourceHash": "a2e5f280b721992635d0285b9a4f01ace3fe2aaefa95808a0e2bb8c3dd74a586",
+      "translationHash": "92e689acee1bf7f71c2b6c170c75cc3be145be1ca1affb74eb95bc1368aa39f5",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で三次元球体の有限分割、回転・平行移動、強い形、選択公理と物理的切断の区別を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ルベーグ可測性、有限加法性、自由群の作用、軌道の代表点、選択関数の用語を確認。完全な選択公理が必要という断定を避けた。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "n と 2n の全単射、球体積 4πr³/3、可測なら V=2V となる矛盾を照合。無限集合の濃度だけでは定理を証明できない点を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。分割図を点集合の概念図に変更し、13版の数式とMermaid図をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "数学資料3件と選択公理記事の13言語URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "球体自体は体積を持つこと、分割片のすべてが可測とは限らないこと、有限加法性との関係を明確化。物理的な切断や選択公理の必要性に関する断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。数学専門家と母語話者の独立校閲は未実施。",
+        "証明は概略。自由群作用から球体への拡張の全証明は掲載していない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    },
+    "post/バナッハ＝タルスキのパラドックス/index.zh-cn.md": {
+      "source": "post/バナッハ＝タルスキのパラドックス/index.md",
+      "sourceHash": "a2e5f280b721992635d0285b9a4f01ace3fe2aaefa95808a0e2bb8c3dd74a586",
+      "translationHash": "89748816ffb905b14234f499794c7afc4eb7d3c0c01d8e97704f61a57fe95ef7",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で三次元球体の有限分割、回転・平行移動、強い形、選択公理と物理的切断の区別を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ルベーグ可測性、有限加法性、自由群の作用、軌道の代表点、選択関数の用語を確認。完全な選択公理が必要という断定を避けた。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "n と 2n の全単射、球体積 4πr³/3、可測なら V=2V となる矛盾を照合。無限集合の濃度だけでは定理を証明できない点を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。分割図を点集合の概念図に変更し、13版の数式とMermaid図をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "数学資料3件と選択公理記事の13言語URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "球体自体は体積を持つこと、分割片のすべてが可測とは限らないこと、有限加法性との関係を明確化。物理的な切断や選択公理の必要性に関する断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。数学専門家と母語話者の独立校閲は未実施。",
+        "証明は概略。自由群作用から球体への拡張の全証明は掲載していない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    },
+    "post/バナッハ＝タルスキのパラドックス/index.zh-tw.md": {
+      "source": "post/バナッハ＝タルスキのパラドックス/index.md",
+      "sourceHash": "a2e5f280b721992635d0285b9a4f01ace3fe2aaefa95808a0e2bb8c3dd74a586",
+      "translationHash": "f43a231eb78b228d28ec1c9e388e7db44fd49369db5656ee514eccb1670539b4",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で三次元球体の有限分割、回転・平行移動、強い形、選択公理と物理的切断の区別を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ルベーグ可測性、有限加法性、自由群の作用、軌道の代表点、選択関数の用語を確認。完全な選択公理が必要という断定を避けた。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "n と 2n の全単射、球体積 4πr³/3、可測なら V=2V となる矛盾を照合。無限集合の濃度だけでは定理を証明できない点を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。分割図を点集合の概念図に変更し、13版の数式とMermaid図をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "数学資料3件と選択公理記事の13言語URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "球体自体は体積を持つこと、分割片のすべてが可測とは限らないこと、有限加法性との関係を明確化。物理的な切断や選択公理の必要性に関する断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。数学専門家と母語話者の独立校閲は未実施。",
+        "証明は概略。自由群作用から球体への拡張の全証明は掲載していない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    }
+  }
+}

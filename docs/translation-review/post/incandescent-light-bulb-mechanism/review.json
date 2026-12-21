@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/incandescent-light-bulb-mechanism/index.ar.md": {
+      "source": "post/incandescent-light-bulb-mechanism/index.md",
+      "sourceHash": "a083575cc12578302f02fa1d1339e9d81dde453de327f4edf5951a6e0d96fd73",
+      "translationHash": "2d5143a6678d6e02d3f6ddbaaaf7a1cb6c4907ff32f0f96327de70467c3396a7",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の白熱灯の発光、材料、寿命、LEDの説明を照合。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "熱放射と黒体近似、放射率、ハロゲンサイクル、突入電流を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "ジュール熱の一定条件とウィーンの変位則を確認。2773 Kで約1.05 µmとなることを検算。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはありません。13版の図と数式をEdgeで描画。図の重複IDを修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Edison Papersと米国エネルギー省の資料はHTTP 200。歴史とLEDの説明を資料と照合。"
+        }
+      },
+      "summary": "黒体放射の近似、可視光の割合、タングステンの移動と寿命を修正。歴史と規制の説明を整理。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/incandescent-light-bulb-mechanism/index.de.md": {
+      "source": "post/incandescent-light-bulb-mechanism/index.md",
+      "sourceHash": "a083575cc12578302f02fa1d1339e9d81dde453de327f4edf5951a6e0d96fd73",
+      "translationHash": "e437da335078f366d1f27bc7415cf29fc449987001712116a83aaf3ea5caf3e5",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の白熱灯の発光、材料、寿命、LEDの説明を照合。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "熱放射と黒体近似、放射率、ハロゲンサイクル、突入電流を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "ジュール熱の一定条件とウィーンの変位則を確認。2773 Kで約1.05 µmとなることを検算。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはありません。13版の図と数式をEdgeで描画。図の重複IDを修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Edison Papersと米国エネルギー省の資料はHTTP 200。歴史とLEDの説明を資料と照合。"
+        }
+      },
+      "summary": "黒体放射の近似、可視光の割合、タングステンの移動と寿命を修正。歴史と規制の説明を整理。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/incandescent-light-bulb-mechanism/index.en.md": {
+      "source": "post/incandescent-light-bulb-mechanism/index.md",
+      "sourceHash": "a083575cc12578302f02fa1d1339e9d81dde453de327f4edf5951a6e0d96fd73",
+      "translationHash": "8c5d1730c2dbb0beda39d82b02d9186185e540ea1fb34860fb2e1d2fd0bec677",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の白熱灯の発光、材料、寿命、LEDの説明を照合。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "熱放射と黒体近似、放射率、ハロゲンサイクル、突入電流を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "ジュール熱の一定条件とウィーンの変位則を確認。2773 Kで約1.05 µmとなることを検算。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはありません。13版の図と数式をEdgeで描画。図の重複IDを修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Edison Papersと米国エネルギー省の資料はHTTP 200。歴史とLEDの説明を資料と照合。"
+        }
+      },
+      "summary": "黒体放射の近似、可視光の割合、タングステンの移動と寿命を修正。歴史と規制の説明を整理。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/incandescent-light-bulb-mechanism/index.es.md": {
+      "source": "post/incandescent-light-bulb-mechanism/index.md",
+      "sourceHash": "a083575cc12578302f02fa1d1339e9d81dde453de327f4edf5951a6e0d96fd73",
+      "translationHash": "65febe5ec9e2836c1ab64a8b4466cb679bc55ccc651d5090cd9029de080b7082",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の白熱灯の発光、材料、寿命、LEDの説明を照合。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "熱放射と黒体近似、放射率、ハロゲンサイクル、突入電流を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "ジュール熱の一定条件とウィーンの変位則を確認。2773 Kで約1.05 µmとなることを検算。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはありません。13版の図と数式をEdgeで描画。図の重複IDを修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Edison Papersと米国エネルギー省の資料はHTTP 200。歴史とLEDの説明を資料と照合。"
+        }
+      },
+      "summary": "黒体放射の近似、可視光の割合、タングステンの移動と寿命を修正。歴史と規制の説明を整理。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/incandescent-light-bulb-mechanism/index.fr.md": {
+      "source": "post/incandescent-light-bulb-mechanism/index.md",
+      "sourceHash": "a083575cc12578302f02fa1d1339e9d81dde453de327f4edf5951a6e0d96fd73",
+      "translationHash": "06e9b41eeaf2385a959a5440b2e6364f36e67098e2ff785ea71bf69e96d65e15",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の白熱灯の発光、材料、寿命、LEDの説明を照合。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "熱放射と黒体近似、放射率、ハロゲンサイクル、突入電流を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "ジュール熱の一定条件とウィーンの変位則を確認。2773 Kで約1.05 µmとなることを検算。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはありません。13版の図と数式をEdgeで描画。図の重複IDを修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Edison Papersと米国エネルギー省の資料はHTTP 200。歴史とLEDの説明を資料と照合。"
+        }
+      },
+      "summary": "黒体放射の近似、可視光の割合、タングステンの移動と寿命を修正。歴史と規制の説明を整理。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/incandescent-light-bulb-mechanism/index.hi.md": {
+      "source": "post/incandescent-light-bulb-mechanism/index.md",
+      "sourceHash": "a083575cc12578302f02fa1d1339e9d81dde453de327f4edf5951a6e0d96fd73",
+      "translationHash": "257ca1a8f4aa0615528e9e7a1986de051ee521b5fd94c7030fdb28b59a15a70a",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の白熱灯の発光、材料、寿命、LEDの説明を照合。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "熱放射と黒体近似、放射率、ハロゲンサイクル、突入電流を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "ジュール熱の一定条件とウィーンの変位則を確認。2773 Kで約1.05 µmとなることを検算。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはありません。13版の図と数式をEdgeで描画。図の重複IDを修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Edison Papersと米国エネルギー省の資料はHTTP 200。歴史とLEDの説明を資料と照合。"
+        }
+      },
+      "summary": "黒体放射の近似、可視光の割合、タングステンの移動と寿命を修正。歴史と規制の説明を整理。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/incandescent-light-bulb-mechanism/index.id.md": {
+      "source": "post/incandescent-light-bulb-mechanism/index.md",
+      "sourceHash": "a083575cc12578302f02fa1d1339e9d81dde453de327f4edf5951a6e0d96fd73",
+      "translationHash": "802f532067d0b901d47d3c1c6d47e8f16e2c004957dd681e4bc05f240ff9a281",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の白熱灯の発光、材料、寿命、LEDの説明を照合。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "熱放射と黒体近似、放射率、ハロゲンサイクル、突入電流を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "ジュール熱の一定条件とウィーンの変位則を確認。2773 Kで約1.05 µmとなることを検算。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはありません。13版の図と数式をEdgeで描画。図の重複IDを修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Edison Papersと米国エネルギー省の資料はHTTP 200。歴史とLEDの説明を資料と照合。"
+        }
+      },
+      "summary": "黒体放射の近似、可視光の割合、タングステンの移動と寿命を修正。歴史と規制の説明を整理。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/incandescent-light-bulb-mechanism/index.ko.md": {
+      "source": "post/incandescent-light-bulb-mechanism/index.md",
+      "sourceHash": "a083575cc12578302f02fa1d1339e9d81dde453de327f4edf5951a6e0d96fd73",
+      "translationHash": "1415f5e2af63bcb66dcb0e8ec793ffbb0967b921dbff0e4786d0aa708564885e",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の白熱灯の発光、材料、寿命、LEDの説明を照合。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "熱放射と黒体近似、放射率、ハロゲンサイクル、突入電流を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "ジュール熱の一定条件とウィーンの変位則を確認。2773 Kで約1.05 µmとなることを検算。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはありません。13版の図と数式をEdgeで描画。図の重複IDを修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Edison Papersと米国エネルギー省の資料はHTTP 200。歴史とLEDの説明を資料と照合。"
+        }
+      },
+      "summary": "黒体放射の近似、可視光の割合、タングステンの移動と寿命を修正。歴史と規制の説明を整理。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/incandescent-light-bulb-mechanism/index.pt.md": {
+      "source": "post/incandescent-light-bulb-mechanism/index.md",
+      "sourceHash": "a083575cc12578302f02fa1d1339e9d81dde453de327f4edf5951a6e0d96fd73",
+      "translationHash": "f6785c0e85a4cb8e5384c15fa5e754ea8530140fba2402a801a356aa16f812fc",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の白熱灯の発光、材料、寿命、LEDの説明を照合。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "熱放射と黒体近似、放射率、ハロゲンサイクル、突入電流を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "ジュール熱の一定条件とウィーンの変位則を確認。2773 Kで約1.05 µmとなることを検算。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはありません。13版の図と数式をEdgeで描画。図の重複IDを修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Edison Papersと米国エネルギー省の資料はHTTP 200。歴史とLEDの説明を資料と照合。"
+        }
+      },
+      "summary": "黒体放射の近似、可視光の割合、タングステンの移動と寿命を修正。歴史と規制の説明を整理。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/incandescent-light-bulb-mechanism/index.ru.md": {
+      "source": "post/incandescent-light-bulb-mechanism/index.md",
+      "sourceHash": "a083575cc12578302f02fa1d1339e9d81dde453de327f4edf5951a6e0d96fd73",
+      "translationHash": "d10e8fb73f31af093e40a186ced2714c4d56499315caf81e4763696e569d0c8e",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の白熱灯の発光、材料、寿命、LEDの説明を照合。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "熱放射と黒体近似、放射率、ハロゲンサイクル、突入電流を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "ジュール熱の一定条件とウィーンの変位則を確認。2773 Kで約1.05 µmとなることを検算。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはありません。13版の図と数式をEdgeで描画。図の重複IDを修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Edison Papersと米国エネルギー省の資料はHTTP 200。歴史とLEDの説明を資料と照合。"
+        }
+      },
+      "summary": "黒体放射の近似、可視光の割合、タングステンの移動と寿命を修正。歴史と規制の説明を整理。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/incandescent-light-bulb-mechanism/index.zh-cn.md": {
+      "source": "post/incandescent-light-bulb-mechanism/index.md",
+      "sourceHash": "a083575cc12578302f02fa1d1339e9d81dde453de327f4edf5951a6e0d96fd73",
+      "translationHash": "aeeac454a086a3b603d081871431609efa0d6745ff0cf0c377422a96a579e070",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の白熱灯の発光、材料、寿命、LEDの説明を照合。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "熱放射と黒体近似、放射率、ハロゲンサイクル、突入電流を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "ジュール熱の一定条件とウィーンの変位則を確認。2773 Kで約1.05 µmとなることを検算。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはありません。13版の図と数式をEdgeで描画。図の重複IDを修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Edison Papersと米国エネルギー省の資料はHTTP 200。歴史とLEDの説明を資料と照合。"
+        }
+      },
+      "summary": "黒体放射の近似、可視光の割合、タングステンの移動と寿命を修正。歴史と規制の説明を整理。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/incandescent-light-bulb-mechanism/index.zh-tw.md": {
+      "source": "post/incandescent-light-bulb-mechanism/index.md",
+      "sourceHash": "a083575cc12578302f02fa1d1339e9d81dde453de327f4edf5951a6e0d96fd73",
+      "translationHash": "05958185d3f21f50561bea3145aa2b440691f408c8d04d0c020ed55eb2ad997a",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の白熱灯の発光、材料、寿命、LEDの説明を照合。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "熱放射と黒体近似、放射率、ハロゲンサイクル、突入電流を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "ジュール熱の一定条件とウィーンの変位則を確認。2773 Kで約1.05 µmとなることを検算。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはありません。13版の図と数式をEdgeで描画。図の重複IDを修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Edison Papersと米国エネルギー省の資料はHTTP 200。歴史とLEDの説明を資料と照合。"
+        }
+      },
+      "summary": "黒体放射の近似、可視光の割合、タングステンの移動と寿命を修正。歴史と規制の説明を整理。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    }
+  }
+}

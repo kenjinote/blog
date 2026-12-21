@@ -1,0 +1,449 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/moving-sofa-problem/index.ar.md": {
+      "source": "post/moving-sofa-problem/index.md",
+      "sourceHash": "c3d4425eb09c95959e92a175cd48409ed1ebce15fa16e7729818d33e5285abee",
+      "translationHash": "95c083e959f78010d92823ae20c42e3f8ae4fd1cf401c7bbe0c03cd307742251",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳で問題の定義、下限と上限、Baekの2024年プレプリント、両利き版の条件を照合。未解決と断定した記述を更新し、2026年6月時点の査読状況と独立検証の範囲を明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版でHammersley、Gerver、Kallus、Romik、Baekの対応、単位幅、剛体運動、下限、上限、両利き版を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "π/2 + 2/π ≈ 2.207416、2√2 ≈ 2.828427 と、長方形4/πから半径2/πの半円盤を除く面積を再計算。幅の二乗による面積の拡大と各境界値を資料に照合。Baekの証明全体の独立検証は未実施。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。全版のMermaid年表の年と人物を本文に照合し、Edgeで13版の描画を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Kallus・Romikの論文、Baekのプレプリント、KIASの2026年6月の紹介、Romikの両利き版研究を参照。HTTPS HEADで4件とも200。"
+        }
+      },
+      "summary": "2024年の最適性研究と査読状況を追加。下限の構成、面積の計算、上限と両利き版の違いを全版で整理。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Baekの証明全体は独立に検証していない。査読状況は2026年6月のKIAS資料に基づく。",
+        "Edgeで13版の図を確認し、英語の図と初期画面、アラビア語の初期画面を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。公開CDNの動作、全サイトビルド、公開、公開後確認は未確認。"
+      ]
+    },
+    "post/moving-sofa-problem/index.de.md": {
+      "source": "post/moving-sofa-problem/index.md",
+      "sourceHash": "c3d4425eb09c95959e92a175cd48409ed1ebce15fa16e7729818d33e5285abee",
+      "translationHash": "3c646dfaf2c31b180be94a16c4ffd4ad7735cd7f96f061f789fa18e4e4d3788a",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳で問題の定義、下限と上限、Baekの2024年プレプリント、両利き版の条件を照合。未解決と断定した記述を更新し、2026年6月時点の査読状況と独立検証の範囲を明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版でHammersley、Gerver、Kallus、Romik、Baekの対応、単位幅、剛体運動、下限、上限、両利き版を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "π/2 + 2/π ≈ 2.207416、2√2 ≈ 2.828427 と、長方形4/πから半径2/πの半円盤を除く面積を再計算。幅の二乗による面積の拡大と各境界値を資料に照合。Baekの証明全体の独立検証は未実施。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。全版のMermaid年表の年と人物を本文に照合し、Edgeで13版の描画を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Kallus・Romikの論文、Baekのプレプリント、KIASの2026年6月の紹介、Romikの両利き版研究を参照。HTTPS HEADで4件とも200。"
+        }
+      },
+      "summary": "2024年の最適性研究と査読状況を追加。下限の構成、面積の計算、上限と両利き版の違いを全版で整理。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Baekの証明全体は独立に検証していない。査読状況は2026年6月のKIAS資料に基づく。",
+        "Edgeで13版の図を確認し、英語の図と初期画面、アラビア語の初期画面を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。公開CDNの動作、全サイトビルド、公開、公開後確認は未確認。"
+      ]
+    },
+    "post/moving-sofa-problem/index.en.md": {
+      "source": "post/moving-sofa-problem/index.md",
+      "sourceHash": "c3d4425eb09c95959e92a175cd48409ed1ebce15fa16e7729818d33e5285abee",
+      "translationHash": "0a36c689430bf7d934ec90d10a3104d7543bce755d3d20e7b017c49edac7c6ad",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳で問題の定義、下限と上限、Baekの2024年プレプリント、両利き版の条件を照合。未解決と断定した記述を更新し、2026年6月時点の査読状況と独立検証の範囲を明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版でHammersley、Gerver、Kallus、Romik、Baekの対応、単位幅、剛体運動、下限、上限、両利き版を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "π/2 + 2/π ≈ 2.207416、2√2 ≈ 2.828427 と、長方形4/πから半径2/πの半円盤を除く面積を再計算。幅の二乗による面積の拡大と各境界値を資料に照合。Baekの証明全体の独立検証は未実施。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。全版のMermaid年表の年と人物を本文に照合し、Edgeで13版の描画を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Kallus・Romikの論文、Baekのプレプリント、KIASの2026年6月の紹介、Romikの両利き版研究を参照。HTTPS HEADで4件とも200。"
+        }
+      },
+      "summary": "2024年の最適性研究と査読状況を追加。下限の構成、面積の計算、上限と両利き版の違いを全版で整理。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Baekの証明全体は独立に検証していない。査読状況は2026年6月のKIAS資料に基づく。",
+        "Edgeで13版の図を確認し、英語の図と初期画面、アラビア語の初期画面を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。公開CDNの動作、全サイトビルド、公開、公開後確認は未確認。"
+      ]
+    },
+    "post/moving-sofa-problem/index.es.md": {
+      "source": "post/moving-sofa-problem/index.md",
+      "sourceHash": "c3d4425eb09c95959e92a175cd48409ed1ebce15fa16e7729818d33e5285abee",
+      "translationHash": "e9e41c93ea89028701bbf3ba64727a97f46e4c46abbd4924c085c1bfb6710a97",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳で問題の定義、下限と上限、Baekの2024年プレプリント、両利き版の条件を照合。未解決と断定した記述を更新し、2026年6月時点の査読状況と独立検証の範囲を明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版でHammersley、Gerver、Kallus、Romik、Baekの対応、単位幅、剛体運動、下限、上限、両利き版を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "π/2 + 2/π ≈ 2.207416、2√2 ≈ 2.828427 と、長方形4/πから半径2/πの半円盤を除く面積を再計算。幅の二乗による面積の拡大と各境界値を資料に照合。Baekの証明全体の独立検証は未実施。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。全版のMermaid年表の年と人物を本文に照合し、Edgeで13版の描画を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Kallus・Romikの論文、Baekのプレプリント、KIASの2026年6月の紹介、Romikの両利き版研究を参照。HTTPS HEADで4件とも200。"
+        }
+      },
+      "summary": "2024年の最適性研究と査読状況を追加。下限の構成、面積の計算、上限と両利き版の違いを全版で整理。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Baekの証明全体は独立に検証していない。査読状況は2026年6月のKIAS資料に基づく。",
+        "Edgeで13版の図を確認し、英語の図と初期画面、アラビア語の初期画面を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。公開CDNの動作、全サイトビルド、公開、公開後確認は未確認。"
+      ]
+    },
+    "post/moving-sofa-problem/index.fr.md": {
+      "source": "post/moving-sofa-problem/index.md",
+      "sourceHash": "c3d4425eb09c95959e92a175cd48409ed1ebce15fa16e7729818d33e5285abee",
+      "translationHash": "71ec77919fde45d3e8e03b124bd10b255669a8509c4284614a5b4b0ad0481c40",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳で問題の定義、下限と上限、Baekの2024年プレプリント、両利き版の条件を照合。未解決と断定した記述を更新し、2026年6月時点の査読状況と独立検証の範囲を明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版でHammersley、Gerver、Kallus、Romik、Baekの対応、単位幅、剛体運動、下限、上限、両利き版を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "π/2 + 2/π ≈ 2.207416、2√2 ≈ 2.828427 と、長方形4/πから半径2/πの半円盤を除く面積を再計算。幅の二乗による面積の拡大と各境界値を資料に照合。Baekの証明全体の独立検証は未実施。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。全版のMermaid年表の年と人物を本文に照合し、Edgeで13版の描画を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Kallus・Romikの論文、Baekのプレプリント、KIASの2026年6月の紹介、Romikの両利き版研究を参照。HTTPS HEADで4件とも200。"
+        }
+      },
+      "summary": "2024年の最適性研究と査読状況を追加。下限の構成、面積の計算、上限と両利き版の違いを全版で整理。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Baekの証明全体は独立に検証していない。査読状況は2026年6月のKIAS資料に基づく。",
+        "Edgeで13版の図を確認し、英語の図と初期画面、アラビア語の初期画面を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。公開CDNの動作、全サイトビルド、公開、公開後確認は未確認。"
+      ]
+    },
+    "post/moving-sofa-problem/index.hi.md": {
+      "source": "post/moving-sofa-problem/index.md",
+      "sourceHash": "c3d4425eb09c95959e92a175cd48409ed1ebce15fa16e7729818d33e5285abee",
+      "translationHash": "aae57358f673caa48156b6647a9c249ca89ea5bafce01104182b7429c48b6db9",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳で問題の定義、下限と上限、Baekの2024年プレプリント、両利き版の条件を照合。未解決と断定した記述を更新し、2026年6月時点の査読状況と独立検証の範囲を明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版でHammersley、Gerver、Kallus、Romik、Baekの対応、単位幅、剛体運動、下限、上限、両利き版を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "π/2 + 2/π ≈ 2.207416、2√2 ≈ 2.828427 と、長方形4/πから半径2/πの半円盤を除く面積を再計算。幅の二乗による面積の拡大と各境界値を資料に照合。Baekの証明全体の独立検証は未実施。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。全版のMermaid年表の年と人物を本文に照合し、Edgeで13版の描画を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Kallus・Romikの論文、Baekのプレプリント、KIASの2026年6月の紹介、Romikの両利き版研究を参照。HTTPS HEADで4件とも200。"
+        }
+      },
+      "summary": "2024年の最適性研究と査読状況を追加。下限の構成、面積の計算、上限と両利き版の違いを全版で整理。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Baekの証明全体は独立に検証していない。査読状況は2026年6月のKIAS資料に基づく。",
+        "Edgeで13版の図を確認し、英語の図と初期画面、アラビア語の初期画面を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。公開CDNの動作、全サイトビルド、公開、公開後確認は未確認。"
+      ]
+    },
+    "post/moving-sofa-problem/index.id.md": {
+      "source": "post/moving-sofa-problem/index.md",
+      "sourceHash": "c3d4425eb09c95959e92a175cd48409ed1ebce15fa16e7729818d33e5285abee",
+      "translationHash": "d62379316eef3e6badecc76194b835fecf9437bd38b45d3ba98e769ff1014857",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳で問題の定義、下限と上限、Baekの2024年プレプリント、両利き版の条件を照合。未解決と断定した記述を更新し、2026年6月時点の査読状況と独立検証の範囲を明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版でHammersley、Gerver、Kallus、Romik、Baekの対応、単位幅、剛体運動、下限、上限、両利き版を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "π/2 + 2/π ≈ 2.207416、2√2 ≈ 2.828427 と、長方形4/πから半径2/πの半円盤を除く面積を再計算。幅の二乗による面積の拡大と各境界値を資料に照合。Baekの証明全体の独立検証は未実施。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。全版のMermaid年表の年と人物を本文に照合し、Edgeで13版の描画を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Kallus・Romikの論文、Baekのプレプリント、KIASの2026年6月の紹介、Romikの両利き版研究を参照。HTTPS HEADで4件とも200。"
+        }
+      },
+      "summary": "2024年の最適性研究と査読状況を追加。下限の構成、面積の計算、上限と両利き版の違いを全版で整理。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Baekの証明全体は独立に検証していない。査読状況は2026年6月のKIAS資料に基づく。",
+        "Edgeで13版の図を確認し、英語の図と初期画面、アラビア語の初期画面を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。公開CDNの動作、全サイトビルド、公開、公開後確認は未確認。"
+      ]
+    },
+    "post/moving-sofa-problem/index.ko.md": {
+      "source": "post/moving-sofa-problem/index.md",
+      "sourceHash": "c3d4425eb09c95959e92a175cd48409ed1ebce15fa16e7729818d33e5285abee",
+      "translationHash": "f4c269402484b184b9f8a66d4711d846be57d2075d388e70386a5eb3bbaa4054",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳で問題の定義、下限と上限、Baekの2024年プレプリント、両利き版の条件を照合。未解決と断定した記述を更新し、2026年6月時点の査読状況と独立検証の範囲を明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版でHammersley、Gerver、Kallus、Romik、Baekの対応、単位幅、剛体運動、下限、上限、両利き版を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "π/2 + 2/π ≈ 2.207416、2√2 ≈ 2.828427 と、長方形4/πから半径2/πの半円盤を除く面積を再計算。幅の二乗による面積の拡大と各境界値を資料に照合。Baekの証明全体の独立検証は未実施。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。全版のMermaid年表の年と人物を本文に照合し、Edgeで13版の描画を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Kallus・Romikの論文、Baekのプレプリント、KIASの2026年6月の紹介、Romikの両利き版研究を参照。HTTPS HEADで4件とも200。"
+        }
+      },
+      "summary": "2024年の最適性研究と査読状況を追加。下限の構成、面積の計算、上限と両利き版の違いを全版で整理。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Baekの証明全体は独立に検証していない。査読状況は2026年6月のKIAS資料に基づく。",
+        "Edgeで13版の図を確認し、英語の図と初期画面、アラビア語の初期画面を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。公開CDNの動作、全サイトビルド、公開、公開後確認は未確認。"
+      ]
+    },
+    "post/moving-sofa-problem/index.pt.md": {
+      "source": "post/moving-sofa-problem/index.md",
+      "sourceHash": "c3d4425eb09c95959e92a175cd48409ed1ebce15fa16e7729818d33e5285abee",
+      "translationHash": "7058deaedfed3888403b4d1c07332bcfdd00f847ae733728bd2d696378f241e2",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳で問題の定義、下限と上限、Baekの2024年プレプリント、両利き版の条件を照合。未解決と断定した記述を更新し、2026年6月時点の査読状況と独立検証の範囲を明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版でHammersley、Gerver、Kallus、Romik、Baekの対応、単位幅、剛体運動、下限、上限、両利き版を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "π/2 + 2/π ≈ 2.207416、2√2 ≈ 2.828427 と、長方形4/πから半径2/πの半円盤を除く面積を再計算。幅の二乗による面積の拡大と各境界値を資料に照合。Baekの証明全体の独立検証は未実施。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。全版のMermaid年表の年と人物を本文に照合し、Edgeで13版の描画を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Kallus・Romikの論文、Baekのプレプリント、KIASの2026年6月の紹介、Romikの両利き版研究を参照。HTTPS HEADで4件とも200。"
+        }
+      },
+      "summary": "2024年の最適性研究と査読状況を追加。下限の構成、面積の計算、上限と両利き版の違いを全版で整理。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Baekの証明全体は独立に検証していない。査読状況は2026年6月のKIAS資料に基づく。",
+        "Edgeで13版の図を確認し、英語の図と初期画面、アラビア語の初期画面を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。公開CDNの動作、全サイトビルド、公開、公開後確認は未確認。"
+      ]
+    },
+    "post/moving-sofa-problem/index.ru.md": {
+      "source": "post/moving-sofa-problem/index.md",
+      "sourceHash": "c3d4425eb09c95959e92a175cd48409ed1ebce15fa16e7729818d33e5285abee",
+      "translationHash": "0e49edada3ccab0a75c0ff24e11e9dda39556eaed21246551a6813781fa5cf3b",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳で問題の定義、下限と上限、Baekの2024年プレプリント、両利き版の条件を照合。未解決と断定した記述を更新し、2026年6月時点の査読状況と独立検証の範囲を明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版でHammersley、Gerver、Kallus、Romik、Baekの対応、単位幅、剛体運動、下限、上限、両利き版を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "π/2 + 2/π ≈ 2.207416、2√2 ≈ 2.828427 と、長方形4/πから半径2/πの半円盤を除く面積を再計算。幅の二乗による面積の拡大と各境界値を資料に照合。Baekの証明全体の独立検証は未実施。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。全版のMermaid年表の年と人物を本文に照合し、Edgeで13版の描画を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Kallus・Romikの論文、Baekのプレプリント、KIASの2026年6月の紹介、Romikの両利き版研究を参照。HTTPS HEADで4件とも200。"
+        }
+      },
+      "summary": "2024年の最適性研究と査読状況を追加。下限の構成、面積の計算、上限と両利き版の違いを全版で整理。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Baekの証明全体は独立に検証していない。査読状況は2026年6月のKIAS資料に基づく。",
+        "Edgeで13版の図を確認し、英語の図と初期画面、アラビア語の初期画面を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。公開CDNの動作、全サイトビルド、公開、公開後確認は未確認。"
+      ]
+    },
+    "post/moving-sofa-problem/index.zh-cn.md": {
+      "source": "post/moving-sofa-problem/index.md",
+      "sourceHash": "c3d4425eb09c95959e92a175cd48409ed1ebce15fa16e7729818d33e5285abee",
+      "translationHash": "9c2723229c71dcf6dc19556b1125fde0c043edf3d98bf583f0c67f4d4db60fc8",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳で問題の定義、下限と上限、Baekの2024年プレプリント、両利き版の条件を照合。未解決と断定した記述を更新し、2026年6月時点の査読状況と独立検証の範囲を明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版でHammersley、Gerver、Kallus、Romik、Baekの対応、単位幅、剛体運動、下限、上限、両利き版を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "π/2 + 2/π ≈ 2.207416、2√2 ≈ 2.828427 と、長方形4/πから半径2/πの半円盤を除く面積を再計算。幅の二乗による面積の拡大と各境界値を資料に照合。Baekの証明全体の独立検証は未実施。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。全版のMermaid年表の年と人物を本文に照合し、Edgeで13版の描画を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Kallus・Romikの論文、Baekのプレプリント、KIASの2026年6月の紹介、Romikの両利き版研究を参照。HTTPS HEADで4件とも200。"
+        }
+      },
+      "summary": "2024年の最適性研究と査読状況を追加。下限の構成、面積の計算、上限と両利き版の違いを全版で整理。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Baekの証明全体は独立に検証していない。査読状況は2026年6月のKIAS資料に基づく。",
+        "Edgeで13版の図を確認し、英語の図と初期画面、アラビア語の初期画面を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。公開CDNの動作、全サイトビルド、公開、公開後確認は未確認。"
+      ]
+    },
+    "post/moving-sofa-problem/index.zh-tw.md": {
+      "source": "post/moving-sofa-problem/index.md",
+      "sourceHash": "c3d4425eb09c95959e92a175cd48409ed1ebce15fa16e7729818d33e5285abee",
+      "translationHash": "250c32eb0639620149a0b8605e7bfcbc7da05903263435a1eeb99a463d5b3042",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳で問題の定義、下限と上限、Baekの2024年プレプリント、両利き版の条件を照合。未解決と断定した記述を更新し、2026年6月時点の査読状況と独立検証の範囲を明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版でHammersley、Gerver、Kallus、Romik、Baekの対応、単位幅、剛体運動、下限、上限、両利き版を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "π/2 + 2/π ≈ 2.207416、2√2 ≈ 2.828427 と、長方形4/πから半径2/πの半円盤を除く面積を再計算。幅の二乗による面積の拡大と各境界値を資料に照合。Baekの証明全体の独立検証は未実施。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。全版のMermaid年表の年と人物を本文に照合し、Edgeで13版の描画を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Kallus・Romikの論文、Baekのプレプリント、KIASの2026年6月の紹介、Romikの両利き版研究を参照。HTTPS HEADで4件とも200。"
+        }
+      },
+      "summary": "2024年の最適性研究と査読状況を追加。下限の構成、面積の計算、上限と両利き版の違いを全版で整理。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Baekの証明全体は独立に検証していない。査読状況は2026年6月のKIAS資料に基づく。",
+        "Edgeで13版の図を確認し、英語の図と初期画面、アラビア語の初期画面を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。公開CDNの動作、全サイトビルド、公開、公開後確認は未確認。"
+      ]
+    }
+  }
+}

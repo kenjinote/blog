@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/android-os-architecture-history/index.ko.md": {
+      "source": "post/android-os-architecture-history/index.md",
+      "sourceHash": "ae186b600ff53f7662f6919829f2d65521f784310a81e1cc03b63c8ef4c8bdf4",
+      "translationHash": "d66933edd3f478bc35b0c80b8389e235ef917fa9bda2c8e3a6152d4baecf0133",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "한국어 번역의 11개 절을 원문과 대조했으며, PGO 용어를 정확한 표현으로 수정했습니다.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Android 계층, Linux 프로세스/메모리와 LMK, UID 격리, HAL, Dalvik/JIT, ART/AOT, AOSP 및 결론까지 대조했습니다. 빠진 절이나 핵심 설명은 없습니다."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Linux kernel, LMK, UID, Application Sandbox, HAL/API, Dalvik, .dex, JIT, ART, AOT, PGO, AOSP, Apache License, GPL 용어를 확인하고 “프로필 가이드 기반 컴파일”을 “프로파일 기반 최적화”로 고쳤습니다."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "수식은 원문과 번역에 모두 없습니다. 5개 계층, Android 2.2/4.4/5.0/7.0, .dex 및 라이선스 버전 등 숫자/버전을 확인했습니다."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Mermaid 아키텍처 다이어그램의 계층과 7개 방향 관계가 원문과 일치합니다. 실행 코드는 없습니다."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Linux 커널 역사와 가비지 컬렉션의 내부 링크 2개가 /ko/ 경로로 유지됩니다."
+        }
+      },
+      "limitations": [
+        "本次校閱由Codex AI進行，未經母語編輯或Android專家人工核准。",
+        "技術與歷史主張只和日文原文比對，未作獨立外部查證。",
+        "Hugo建置及多語檢查已通過156頁，hreflang唯一互惠且側欄URL一致。尚未公開發布或做發布後確認；其他語言與文章仍待校閱。"
+      ]
+    }
+  }
+}

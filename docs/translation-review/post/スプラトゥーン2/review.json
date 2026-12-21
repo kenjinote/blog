@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/スプラトゥーン2/index.ar.md": {
+      "source": "post/スプラトゥーン2/index.md",
+      "sourceHash": "020fff4b8052486531dd82e519fac3e4ec35d4ff954f8e34ea1f2a493dc1b0dc",
+      "translationHash": "30eb88be8c61fdf073a5a97aef5553a622820fbbf70973d876dde96aa0a6f54d",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "記事全体を日本語原文と照合。4対4の対戦の感想、愛用ブキの順序、5種類の塗りポイント、A+～S+のランク、2,500時間超、2023年時点のプレイ日記としての今後の希望が対応していることを確認。見出しと紹介文を記事の実際の内容に合わせ、修正箇所を反映。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ゲーム名、ランク表記、武器の通常版とフォイル版、塗りポイントなどを記事内で照合。武器名はstat.inkのSplatoon 2ローカライズ一覧（https://stat.ink/api-info/weapon2?_lang_=en-US）と確認。 ネイティブ話者の独立確認は未実施。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数学的主張なし。塗りポイントの数値5件は原文と照合。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "コード例・実行可能なコード・コード図なし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "記事本文に外部・内部リンクなし。リンク先の確認対象なし。"
+        }
+      },
+      "summary": "Splatoon 2の個人的なプレイ記録を原文と照合。タイトルの内容整合性、武器名と通常版・フォイル版、数値、プレイ時間とランクを確認し、明確な表記不備を修正。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語のネイティブ話者による独立校閲は未実施。",
+        "マッチング状況は記事執筆時（2023年）の筆者の体験談であり、現在のサービス状況を確認した記述ではない。",
+        "当該記事と当該翻訳版だけを対象とする。公開・公開後の確認は未実施。"
+      ]
+    },
+    "post/スプラトゥーン2/index.de.md": {
+      "source": "post/スプラトゥーン2/index.md",
+      "sourceHash": "020fff4b8052486531dd82e519fac3e4ec35d4ff954f8e34ea1f2a493dc1b0dc",
+      "translationHash": "54b7839cff096d0ad8570c0cc0698c3e2da61965c06a85d2d07c8606ec3d06ae",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "記事全体を日本語原文と照合。4対4の対戦の感想、愛用ブキの順序、5種類の塗りポイント、A+～S+のランク、2,500時間超、2023年時点のプレイ日記としての今後の希望が対応していることを確認。見出しと紹介文を記事の実際の内容に合わせ、修正箇所を反映。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ゲーム名、ランク表記、武器の通常版とフォイル版、塗りポイントなどを記事内で照合。武器名はstat.inkのSplatoon 2ローカライズ一覧（https://stat.ink/api-info/weapon2?_lang_=en-US）と確認。表の先頭行を基礎版Flex-Rollerに修正（本文で愛用しているFoil版とは別）。プレイ時間の不自然な重複表現も修正。 ネイティブ話者の独立確認は未実施。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数学的主張なし。塗りポイントの数値5件は原文と照合。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "コード例・実行可能なコード・コード図なし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "記事本文に外部・内部リンクなし。リンク先の確認対象なし。"
+        }
+      },
+      "summary": "Splatoon 2の個人的なプレイ記録を原文と照合。タイトルの内容整合性、武器名と通常版・フォイル版、数値、プレイ時間とランクを確認し、明確な表記不備を修正。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語のネイティブ話者による独立校閲は未実施。",
+        "マッチング状況は記事執筆時（2023年）の筆者の体験談であり、現在のサービス状況を確認した記述ではない。",
+        "当該記事と当該翻訳版だけを対象とする。公開・公開後の確認は未実施。"
+      ]
+    },
+    "post/スプラトゥーン2/index.en.md": {
+      "source": "post/スプラトゥーン2/index.md",
+      "sourceHash": "020fff4b8052486531dd82e519fac3e4ec35d4ff954f8e34ea1f2a493dc1b0dc",
+      "translationHash": "8e1ac19df4736b3597f845d82e134ff791741259cf3eb356af8963afdc685ac6",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "記事全体を日本語原文と照合。4対4の対戦の感想、愛用ブキの順序、5種類の塗りポイント、A+～S+のランク、2,500時間超、2023年時点のプレイ日記としての今後の希望が対応していることを確認。見出しと紹介文を記事の実際の内容に合わせ、修正箇所を反映。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ゲーム名、ランク表記、武器の通常版とフォイル版、塗りポイントなどを記事内で照合。武器名はstat.inkのSplatoon 2ローカライズ一覧（https://stat.ink/api-info/weapon2?_lang_=en-US）と確認。 ネイティブ話者の独立確認は未実施。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数学的主張なし。塗りポイントの数値5件は原文と照合。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "コード例・実行可能なコード・コード図なし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "記事本文に外部・内部リンクなし。リンク先の確認対象なし。"
+        }
+      },
+      "summary": "Splatoon 2の個人的なプレイ記録を原文と照合。タイトルの内容整合性、武器名と通常版・フォイル版、数値、プレイ時間とランクを確認し、明確な表記不備を修正。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語のネイティブ話者による独立校閲は未実施。",
+        "マッチング状況は記事執筆時（2023年）の筆者の体験談であり、現在のサービス状況を確認した記述ではない。",
+        "当該記事と当該翻訳版だけを対象とする。公開・公開後の確認は未実施。"
+      ]
+    },
+    "post/スプラトゥーン2/index.es.md": {
+      "source": "post/スプラトゥーン2/index.md",
+      "sourceHash": "020fff4b8052486531dd82e519fac3e4ec35d4ff954f8e34ea1f2a493dc1b0dc",
+      "translationHash": "cc45bdc31d13c90dacf72bb9758071eba6d302da606ecf629b200f410297297f",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "記事全体を日本語原文と照合。4対4の対戦の感想、愛用ブキの順序、5種類の塗りポイント、A+～S+のランク、2,500時間超、2023年時点のプレイ日記としての今後の希望が対応していることを確認。見出しと紹介文を記事の実際の内容に合わせ、修正箇所を反映。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ゲーム名、ランク表記、武器の通常版とフォイル版、塗りポイントなどを記事内で照合。武器名はstat.inkのSplatoon 2ローカライズ一覧（https://stat.ink/api-info/weapon2?_lang_=en-US）と確認。 ネイティブ話者の独立確認は未実施。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数学的主張なし。塗りポイントの数値5件は原文と照合。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "コード例・実行可能なコード・コード図なし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "記事本文に外部・内部リンクなし。リンク先の確認対象なし。"
+        }
+      },
+      "summary": "Splatoon 2の個人的なプレイ記録を原文と照合。タイトルの内容整合性、武器名と通常版・フォイル版、数値、プレイ時間とランクを確認し、明確な表記不備を修正。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語のネイティブ話者による独立校閲は未実施。",
+        "マッチング状況は記事執筆時（2023年）の筆者の体験談であり、現在のサービス状況を確認した記述ではない。",
+        "当該記事と当該翻訳版だけを対象とする。公開・公開後の確認は未実施。"
+      ]
+    },
+    "post/スプラトゥーン2/index.fr.md": {
+      "source": "post/スプラトゥーン2/index.md",
+      "sourceHash": "020fff4b8052486531dd82e519fac3e4ec35d4ff954f8e34ea1f2a493dc1b0dc",
+      "translationHash": "0e35406283efac909f9e156f30a9c41019275a32795163f606da06ffc9db4822",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "記事全体を日本語原文と照合。4対4の対戦の感想、愛用ブキの順序、5種類の塗りポイント、A+～S+のランク、2,500時間超、2023年時点のプレイ日記としての今後の希望が対応していることを確認。見出しと紹介文を記事の実際の内容に合わせ、修正箇所を反映。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ゲーム名、ランク表記、武器の通常版とフォイル版、塗りポイントなどを記事内で照合。武器名はstat.inkのSplatoon 2ローカライズ一覧（https://stat.ink/api-info/weapon2?_lang_=en-US）と確認。表の先頭行を基礎版Flexi-rouleauに修正（本文のFlexi-rouleau aluとは別）。 ネイティブ話者の独立確認は未実施。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数学的主張なし。塗りポイントの数値5件は原文と照合。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "コード例・実行可能なコード・コード図なし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "記事本文に外部・内部リンクなし。リンク先の確認対象なし。"
+        }
+      },
+      "summary": "Splatoon 2の個人的なプレイ記録を原文と照合。タイトルの内容整合性、武器名と通常版・フォイル版、数値、プレイ時間とランクを確認し、明確な表記不備を修正。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語のネイティブ話者による独立校閲は未実施。",
+        "マッチング状況は記事執筆時（2023年）の筆者の体験談であり、現在のサービス状況を確認した記述ではない。",
+        "当該記事と当該翻訳版だけを対象とする。公開・公開後の確認は未実施。"
+      ]
+    },
+    "post/スプラトゥーン2/index.hi.md": {
+      "source": "post/スプラトゥーン2/index.md",
+      "sourceHash": "020fff4b8052486531dd82e519fac3e4ec35d4ff954f8e34ea1f2a493dc1b0dc",
+      "translationHash": "cb4f14a65290b3e3af17dab53f14b4b6d46abadb6d52230312ae8adf0df41a27",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "記事全体を日本語原文と照合。4対4の対戦の感想、愛用ブキの順序、5種類の塗りポイント、A+～S+のランク、2,500時間超、2023年時点のプレイ日記としての今後の希望が対応していることを確認。見出しと紹介文を記事の実際の内容に合わせ、修正箇所を反映。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ゲーム名、ランク表記、武器の通常版とフォイル版、塗りポイントなどを記事内で照合。武器名はstat.inkのSplatoon 2ローカライズ一覧（https://stat.ink/api-info/weapon2?_lang_=en-US）と確認。 ネイティブ話者の独立確認は未実施。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数学的主張なし。塗りポイントの数値5件は原文と照合。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "コード例・実行可能なコード・コード図なし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "記事本文に外部・内部リンクなし。リンク先の確認対象なし。"
+        }
+      },
+      "summary": "Splatoon 2の個人的なプレイ記録を原文と照合。タイトルの内容整合性、武器名と通常版・フォイル版、数値、プレイ時間とランクを確認し、明確な表記不備を修正。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語のネイティブ話者による独立校閲は未実施。",
+        "マッチング状況は記事執筆時（2023年）の筆者の体験談であり、現在のサービス状況を確認した記述ではない。",
+        "当該記事と当該翻訳版だけを対象とする。公開・公開後の確認は未実施。"
+      ]
+    },
+    "post/スプラトゥーン2/index.id.md": {
+      "source": "post/スプラトゥーン2/index.md",
+      "sourceHash": "020fff4b8052486531dd82e519fac3e4ec35d4ff954f8e34ea1f2a493dc1b0dc",
+      "translationHash": "0df9ed76454ecd91296108bb03eaeaebb31f30219488dde8f406e08038d99a50",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "記事全体を日本語原文と照合。4対4の対戦の感想、愛用ブキの順序、5種類の塗りポイント、A+～S+のランク、2,500時間超、2023年時点のプレイ日記としての今後の希望が対応していることを確認。見出しと紹介文を記事の実際の内容に合わせ、修正箇所を反映。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ゲーム名、ランク表記、武器の通常版とフォイル版、塗りポイントなどを記事内で照合。武器名はstat.inkのSplatoon 2ローカライズ一覧（https://stat.ink/api-info/weapon2?_lang_=en-US）と確認。 ネイティブ話者の独立確認は未実施。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数学的主張なし。塗りポイントの数値5件は原文と照合。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "コード例・実行可能なコード・コード図なし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "記事本文に外部・内部リンクなし。リンク先の確認対象なし。"
+        }
+      },
+      "summary": "Splatoon 2の個人的なプレイ記録を原文と照合。タイトルの内容整合性、武器名と通常版・フォイル版、数値、プレイ時間とランクを確認し、明確な表記不備を修正。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語のネイティブ話者による独立校閲は未実施。",
+        "マッチング状況は記事執筆時（2023年）の筆者の体験談であり、現在のサービス状況を確認した記述ではない。",
+        "当該記事と当該翻訳版だけを対象とする。公開・公開後の確認は未実施。"
+      ]
+    },
+    "post/スプラトゥーン2/index.ko.md": {
+      "source": "post/スプラトゥーン2/index.md",
+      "sourceHash": "020fff4b8052486531dd82e519fac3e4ec35d4ff954f8e34ea1f2a493dc1b0dc",
+      "translationHash": "27ce4ebbbfffb29372b662606e7fb4d157a2e00403ac205f8bec09b0f3a1108f",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "記事全体を日本語原文と照合。4対4の対戦の感想、愛用ブキの順序、5種類の塗りポイント、A+～S+のランク、2,500時間超、2023年時点のプレイ日記としての今後の希望が対応していることを確認。見出しと紹介文を記事の実際の内容に合わせ、修正箇所を反映。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ゲーム名、ランク表記、武器の通常版とフォイル版、塗りポイントなどを記事内で照合。武器名はstat.inkのSplatoon 2ローカライズ一覧（https://stat.ink/api-info/weapon2?_lang_=en-US）と確認。 ネイティブ話者の独立確認は未実施。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数学的主張なし。塗りポイントの数値5件は原文と照合。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "コード例・実行可能なコード・コード図なし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "記事本文に外部・内部リンクなし。リンク先の確認対象なし。"
+        }
+      },
+      "summary": "Splatoon 2の個人的なプレイ記録を原文と照合。タイトルの内容整合性、武器名と通常版・フォイル版、数値、プレイ時間とランクを確認し、明確な表記不備を修正。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語のネイティブ話者による独立校閲は未実施。",
+        "マッチング状況は記事執筆時（2023年）の筆者の体験談であり、現在のサービス状況を確認した記述ではない。",
+        "当該記事と当該翻訳版だけを対象とする。公開・公開後の確認は未実施。"
+      ]
+    },
+    "post/スプラトゥーン2/index.pt.md": {
+      "source": "post/スプラトゥーン2/index.md",
+      "sourceHash": "020fff4b8052486531dd82e519fac3e4ec35d4ff954f8e34ea1f2a493dc1b0dc",
+      "translationHash": "73cac10bf18631ae9dbd763aaa5103e9dd3a8bf7df3939e719a8dae546100b12",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "記事全体を日本語原文と照合。4対4の対戦の感想、愛用ブキの順序、5種類の塗りポイント、A+～S+のランク、2,500時間超、2023年時点のプレイ日記としての今後の希望が対応していることを確認。見出しと紹介文を記事の実際の内容に合わせ、修正箇所を反映。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ゲーム名、ランク表記、武器の通常版とフォイル版、塗りポイントなどを記事内で照合。武器名はstat.inkのSplatoon 2ローカライズ一覧（https://stat.ink/api-info/weapon2?_lang_=en-US）と確認。表の先頭行を基礎版Flingza Rollerに修正（本文のFoil Flingza Rollerとは別）。 ネイティブ話者の独立確認は未実施。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数学的主張なし。塗りポイントの数値5件は原文と照合。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "コード例・実行可能なコード・コード図なし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "記事本文に外部・内部リンクなし。リンク先の確認対象なし。"
+        }
+      },
+      "summary": "Splatoon 2の個人的なプレイ記録を原文と照合。タイトルの内容整合性、武器名と通常版・フォイル版、数値、プレイ時間とランクを確認し、明確な表記不備を修正。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語のネイティブ話者による独立校閲は未実施。",
+        "マッチング状況は記事執筆時（2023年）の筆者の体験談であり、現在のサービス状況を確認した記述ではない。",
+        "当該記事と当該翻訳版だけを対象とする。公開・公開後の確認は未実施。"
+      ]
+    },
+    "post/スプラトゥーン2/index.ru.md": {
+      "source": "post/スプラトゥーン2/index.md",
+      "sourceHash": "020fff4b8052486531dd82e519fac3e4ec35d4ff954f8e34ea1f2a493dc1b0dc",
+      "translationHash": "74557f7f9798ccb4eb8dbc1d53e728159e8e64babb50e1b0c212e56e6dd9d137",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "記事全体を日本語原文と照合。4対4の対戦の感想、愛用ブキの順序、5種類の塗りポイント、A+～S+のランク、2,500時間超、2023年時点のプレイ日記としての今後の希望が対応していることを確認。見出しと紹介文を記事の実際の内容に合わせ、修正箇所を反映。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ゲーム名、ランク表記、武器の通常版とフォイル版、塗りポイントなどを記事内で照合。武器名はstat.inkのSplatoon 2ローカライズ一覧（https://stat.ink/api-info/weapon2?_lang_=en-US）と確認。 ネイティブ話者の独立確認は未実施。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数学的主張なし。塗りポイントの数値5件は原文と照合。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "コード例・実行可能なコード・コード図なし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "記事本文に外部・内部リンクなし。リンク先の確認対象なし。"
+        }
+      },
+      "summary": "Splatoon 2の個人的なプレイ記録を原文と照合。タイトルの内容整合性、武器名と通常版・フォイル版、数値、プレイ時間とランクを確認し、明確な表記不備を修正。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語のネイティブ話者による独立校閲は未実施。",
+        "マッチング状況は記事執筆時（2023年）の筆者の体験談であり、現在のサービス状況を確認した記述ではない。",
+        "当該記事と当該翻訳版だけを対象とする。公開・公開後の確認は未実施。"
+      ]
+    },
+    "post/スプラトゥーン2/index.zh-cn.md": {
+      "source": "post/スプラトゥーン2/index.md",
+      "sourceHash": "020fff4b8052486531dd82e519fac3e4ec35d4ff954f8e34ea1f2a493dc1b0dc",
+      "translationHash": "683739e40cbc321bb17e34f949118dab61c007d55d64821d5a6f31520dd7f94a",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "記事全体を日本語原文と照合。4対4の対戦の感想、愛用ブキの順序、5種類の塗りポイント、A+～S+のランク、2,500時間超、2023年時点のプレイ日記としての今後の希望が対応していることを確認。見出しと紹介文を記事の実際の内容に合わせ、修正箇所を反映。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ゲーム名、ランク表記、武器の通常版とフォイル版、塗りポイントなどを記事内で照合。武器名はstat.inkのSplatoon 2ローカライズ一覧（https://stat.ink/api-info/weapon2?_lang_=en-US）と確認。 ネイティブ話者の独立確認は未実施。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数学的主張なし。塗りポイントの数値5件は原文と照合。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "コード例・実行可能なコード・コード図なし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "記事本文に外部・内部リンクなし。リンク先の確認対象なし。"
+        }
+      },
+      "summary": "Splatoon 2の個人的なプレイ記録を原文と照合。タイトルの内容整合性、武器名と通常版・フォイル版、数値、プレイ時間とランクを確認し、明確な表記不備を修正。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語のネイティブ話者による独立校閲は未実施。",
+        "マッチング状況は記事執筆時（2023年）の筆者の体験談であり、現在のサービス状況を確認した記述ではない。",
+        "当該記事と当該翻訳版だけを対象とする。公開・公開後の確認は未実施。"
+      ]
+    },
+    "post/スプラトゥーン2/index.zh-tw.md": {
+      "source": "post/スプラトゥーン2/index.md",
+      "sourceHash": "020fff4b8052486531dd82e519fac3e4ec35d4ff954f8e34ea1f2a493dc1b0dc",
+      "translationHash": "f7143fa18394cf67fe9ba5ec984ad40919014f04d64f644a995852e60b9acd02",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "記事全体を日本語原文と照合。4対4の対戦の感想、愛用ブキの順序、5種類の塗りポイント、A+～S+のランク、2,500時間超、2023年時点のプレイ日記としての今後の希望が対応していることを確認。見出しと紹介文を記事の実際の内容に合わせ、修正箇所を反映。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ゲーム名、ランク表記、武器の通常版とフォイル版、塗りポイントなどを記事内で照合。武器名はstat.inkのSplatoon 2ローカライズ一覧（https://stat.ink/api-info/weapon2?_lang_=en-US）と確認。表の先頭行を基礎版「可變式滾筒」に修正（本文の「可變式滾筒（貼牌）」とは別）。 ネイティブ話者の独立確認は未実施。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数学的主張なし。塗りポイントの数値5件は原文と照合。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "コード例・実行可能なコード・コード図なし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "記事本文に外部・内部リンクなし。リンク先の確認対象なし。"
+        }
+      },
+      "summary": "Splatoon 2の個人的なプレイ記録を原文と照合。タイトルの内容整合性、武器名と通常版・フォイル版、数値、プレイ時間とランクを確認し、明確な表記不備を修正。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語のネイティブ話者による独立校閲は未実施。",
+        "マッチング状況は記事執筆時（2023年）の筆者の体験談であり、現在のサービス状況を確認した記述ではない。",
+        "当該記事と当該翻訳版だけを対象とする。公開・公開後の確認は未実施。"
+      ]
+    }
+  }
+}

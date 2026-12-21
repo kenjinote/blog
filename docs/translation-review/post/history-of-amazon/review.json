@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/history-of-amazon/index.ar.md": {
+      "source": "post/history-of-amazon/index.md",
+      "sourceHash": "80f0709c0a927847887729350df57cb9fc2853b75a141c2702518d7e60dde4fd",
+      "translationHash": "88c51c92d2fc2bf3cb117b18894fc843d6979491700467116c8123705dcf9328",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で創業、IPO、四半期利益、Marketplace、物流、Prime、AWS、端末、実店舗、経営交代を照合。歴史上の数値と現在の状況を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "第三者の販売総額とAmazonの収益、米国会計基準と通年利益、AWSの名称とS3・EC2の開始時期、Whole Foods発表額の純負債を区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。IPO価格、2001年四半期利益、Prime開始時の年会費、買収発表額は資料と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。保管、取り出し、梱包、配送網の概略図を12翻訳と日本語に反映し、13版をローカル描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Amazonの発表・株主書簡とWBURの記事など14 URLをHTTP 200で確認。アクセスできない投資家FAQはIPO発表に変更。"
+        }
+      },
+      "summary": "創業と書店開設、IPO価格、四半期利益、第三者売上の扱い、AWSの開始時期、Prime会員数の報告時点を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。企業史・会計の専門家と母語話者の独立校閲は未実施。",
+        "企業資料を多く使用。労働・競争・環境に関する個別紛争の事実認定は対象外。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-amazon/index.de.md": {
+      "source": "post/history-of-amazon/index.md",
+      "sourceHash": "80f0709c0a927847887729350df57cb9fc2853b75a141c2702518d7e60dde4fd",
+      "translationHash": "071f41002420ef46e335953fc910d8e4a3d17a3a9019642927c9892ed9102101",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で創業、IPO、四半期利益、Marketplace、物流、Prime、AWS、端末、実店舗、経営交代を照合。歴史上の数値と現在の状況を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "第三者の販売総額とAmazonの収益、米国会計基準と通年利益、AWSの名称とS3・EC2の開始時期、Whole Foods発表額の純負債を区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。IPO価格、2001年四半期利益、Prime開始時の年会費、買収発表額は資料と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。保管、取り出し、梱包、配送網の概略図を12翻訳と日本語に反映し、13版をローカル描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Amazonの発表・株主書簡とWBURの記事など14 URLをHTTP 200で確認。アクセスできない投資家FAQはIPO発表に変更。"
+        }
+      },
+      "summary": "創業と書店開設、IPO価格、四半期利益、第三者売上の扱い、AWSの開始時期、Prime会員数の報告時点を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。企業史・会計の専門家と母語話者の独立校閲は未実施。",
+        "企業資料を多く使用。労働・競争・環境に関する個別紛争の事実認定は対象外。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-amazon/index.en.md": {
+      "source": "post/history-of-amazon/index.md",
+      "sourceHash": "80f0709c0a927847887729350df57cb9fc2853b75a141c2702518d7e60dde4fd",
+      "translationHash": "979d38fe0044e529f189b3590ec090c3b8992c65b9b41bdb900d00cfc02cd42b",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で創業、IPO、四半期利益、Marketplace、物流、Prime、AWS、端末、実店舗、経営交代を照合。歴史上の数値と現在の状況を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "第三者の販売総額とAmazonの収益、米国会計基準と通年利益、AWSの名称とS3・EC2の開始時期、Whole Foods発表額の純負債を区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。IPO価格、2001年四半期利益、Prime開始時の年会費、買収発表額は資料と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。保管、取り出し、梱包、配送網の概略図を12翻訳と日本語に反映し、13版をローカル描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Amazonの発表・株主書簡とWBURの記事など14 URLをHTTP 200で確認。アクセスできない投資家FAQはIPO発表に変更。"
+        }
+      },
+      "summary": "創業と書店開設、IPO価格、四半期利益、第三者売上の扱い、AWSの開始時期、Prime会員数の報告時点を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。企業史・会計の専門家と母語話者の独立校閲は未実施。",
+        "企業資料を多く使用。労働・競争・環境に関する個別紛争の事実認定は対象外。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-amazon/index.es.md": {
+      "source": "post/history-of-amazon/index.md",
+      "sourceHash": "80f0709c0a927847887729350df57cb9fc2853b75a141c2702518d7e60dde4fd",
+      "translationHash": "5d5f29cffee7f70af731daff060128fca7214310bd7d6ee9eab0c84069ba7335",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で創業、IPO、四半期利益、Marketplace、物流、Prime、AWS、端末、実店舗、経営交代を照合。歴史上の数値と現在の状況を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "第三者の販売総額とAmazonの収益、米国会計基準と通年利益、AWSの名称とS3・EC2の開始時期、Whole Foods発表額の純負債を区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。IPO価格、2001年四半期利益、Prime開始時の年会費、買収発表額は資料と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。保管、取り出し、梱包、配送網の概略図を12翻訳と日本語に反映し、13版をローカル描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Amazonの発表・株主書簡とWBURの記事など14 URLをHTTP 200で確認。アクセスできない投資家FAQはIPO発表に変更。"
+        }
+      },
+      "summary": "創業と書店開設、IPO価格、四半期利益、第三者売上の扱い、AWSの開始時期、Prime会員数の報告時点を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。企業史・会計の専門家と母語話者の独立校閲は未実施。",
+        "企業資料を多く使用。労働・競争・環境に関する個別紛争の事実認定は対象外。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-amazon/index.fr.md": {
+      "source": "post/history-of-amazon/index.md",
+      "sourceHash": "80f0709c0a927847887729350df57cb9fc2853b75a141c2702518d7e60dde4fd",
+      "translationHash": "2f7449e16b2545037f52c6c78c2a84fae7ae67cc959e094c70e4cd3ba456631f",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で創業、IPO、四半期利益、Marketplace、物流、Prime、AWS、端末、実店舗、経営交代を照合。歴史上の数値と現在の状況を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "第三者の販売総額とAmazonの収益、米国会計基準と通年利益、AWSの名称とS3・EC2の開始時期、Whole Foods発表額の純負債を区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。IPO価格、2001年四半期利益、Prime開始時の年会費、買収発表額は資料と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。保管、取り出し、梱包、配送網の概略図を12翻訳と日本語に反映し、13版をローカル描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Amazonの発表・株主書簡とWBURの記事など14 URLをHTTP 200で確認。アクセスできない投資家FAQはIPO発表に変更。"
+        }
+      },
+      "summary": "創業と書店開設、IPO価格、四半期利益、第三者売上の扱い、AWSの開始時期、Prime会員数の報告時点を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。企業史・会計の専門家と母語話者の独立校閲は未実施。",
+        "企業資料を多く使用。労働・競争・環境に関する個別紛争の事実認定は対象外。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-amazon/index.hi.md": {
+      "source": "post/history-of-amazon/index.md",
+      "sourceHash": "80f0709c0a927847887729350df57cb9fc2853b75a141c2702518d7e60dde4fd",
+      "translationHash": "f665f653f35c6adba66fb55ce54fa7af46604b480b026426071a898960cc80ea",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で創業、IPO、四半期利益、Marketplace、物流、Prime、AWS、端末、実店舗、経営交代を照合。歴史上の数値と現在の状況を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "第三者の販売総額とAmazonの収益、米国会計基準と通年利益、AWSの名称とS3・EC2の開始時期、Whole Foods発表額の純負債を区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。IPO価格、2001年四半期利益、Prime開始時の年会費、買収発表額は資料と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。保管、取り出し、梱包、配送網の概略図を12翻訳と日本語に反映し、13版をローカル描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Amazonの発表・株主書簡とWBURの記事など14 URLをHTTP 200で確認。アクセスできない投資家FAQはIPO発表に変更。"
+        }
+      },
+      "summary": "創業と書店開設、IPO価格、四半期利益、第三者売上の扱い、AWSの開始時期、Prime会員数の報告時点を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。企業史・会計の専門家と母語話者の独立校閲は未実施。",
+        "企業資料を多く使用。労働・競争・環境に関する個別紛争の事実認定は対象外。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-amazon/index.id.md": {
+      "source": "post/history-of-amazon/index.md",
+      "sourceHash": "80f0709c0a927847887729350df57cb9fc2853b75a141c2702518d7e60dde4fd",
+      "translationHash": "3e5a7e5d4f632babc53c1cf3fc1a9ec7622524ff6e778928913e5a177da59766",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で創業、IPO、四半期利益、Marketplace、物流、Prime、AWS、端末、実店舗、経営交代を照合。歴史上の数値と現在の状況を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "第三者の販売総額とAmazonの収益、米国会計基準と通年利益、AWSの名称とS3・EC2の開始時期、Whole Foods発表額の純負債を区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。IPO価格、2001年四半期利益、Prime開始時の年会費、買収発表額は資料と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。保管、取り出し、梱包、配送網の概略図を12翻訳と日本語に反映し、13版をローカル描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Amazonの発表・株主書簡とWBURの記事など14 URLをHTTP 200で確認。アクセスできない投資家FAQはIPO発表に変更。"
+        }
+      },
+      "summary": "創業と書店開設、IPO価格、四半期利益、第三者売上の扱い、AWSの開始時期、Prime会員数の報告時点を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。企業史・会計の専門家と母語話者の独立校閲は未実施。",
+        "企業資料を多く使用。労働・競争・環境に関する個別紛争の事実認定は対象外。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-amazon/index.ko.md": {
+      "source": "post/history-of-amazon/index.md",
+      "sourceHash": "80f0709c0a927847887729350df57cb9fc2853b75a141c2702518d7e60dde4fd",
+      "translationHash": "0b0dcadedccc810f73fd99581e7de1a65b24570fd97de37eb5955bf5d15de9a6",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で創業、IPO、四半期利益、Marketplace、物流、Prime、AWS、端末、実店舗、経営交代を照合。歴史上の数値と現在の状況を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "第三者の販売総額とAmazonの収益、米国会計基準と通年利益、AWSの名称とS3・EC2の開始時期、Whole Foods発表額の純負債を区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。IPO価格、2001年四半期利益、Prime開始時の年会費、買収発表額は資料と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。保管、取り出し、梱包、配送網の概略図を12翻訳と日本語に反映し、13版をローカル描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Amazonの発表・株主書簡とWBURの記事など14 URLをHTTP 200で確認。アクセスできない投資家FAQはIPO発表に変更。"
+        }
+      },
+      "summary": "創業と書店開設、IPO価格、四半期利益、第三者売上の扱い、AWSの開始時期、Prime会員数の報告時点を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。企業史・会計の専門家と母語話者の独立校閲は未実施。",
+        "企業資料を多く使用。労働・競争・環境に関する個別紛争の事実認定は対象外。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-amazon/index.pt.md": {
+      "source": "post/history-of-amazon/index.md",
+      "sourceHash": "80f0709c0a927847887729350df57cb9fc2853b75a141c2702518d7e60dde4fd",
+      "translationHash": "6e77c5fdb5aee64dcb24c136249e42ff98c78dfa5bbf6960ca21abbe82b32e35",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で創業、IPO、四半期利益、Marketplace、物流、Prime、AWS、端末、実店舗、経営交代を照合。歴史上の数値と現在の状況を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "第三者の販売総額とAmazonの収益、米国会計基準と通年利益、AWSの名称とS3・EC2の開始時期、Whole Foods発表額の純負債を区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。IPO価格、2001年四半期利益、Prime開始時の年会費、買収発表額は資料と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。保管、取り出し、梱包、配送網の概略図を12翻訳と日本語に反映し、13版をローカル描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Amazonの発表・株主書簡とWBURの記事など14 URLをHTTP 200で確認。アクセスできない投資家FAQはIPO発表に変更。"
+        }
+      },
+      "summary": "創業と書店開設、IPO価格、四半期利益、第三者売上の扱い、AWSの開始時期、Prime会員数の報告時点を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。企業史・会計の専門家と母語話者の独立校閲は未実施。",
+        "企業資料を多く使用。労働・競争・環境に関する個別紛争の事実認定は対象外。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-amazon/index.ru.md": {
+      "source": "post/history-of-amazon/index.md",
+      "sourceHash": "80f0709c0a927847887729350df57cb9fc2853b75a141c2702518d7e60dde4fd",
+      "translationHash": "72671e4414ed25462a1ce9119361087f589080c8227d3ff01049ec283178b3fd",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で創業、IPO、四半期利益、Marketplace、物流、Prime、AWS、端末、実店舗、経営交代を照合。歴史上の数値と現在の状況を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "第三者の販売総額とAmazonの収益、米国会計基準と通年利益、AWSの名称とS3・EC2の開始時期、Whole Foods発表額の純負債を区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。IPO価格、2001年四半期利益、Prime開始時の年会費、買収発表額は資料と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。保管、取り出し、梱包、配送網の概略図を12翻訳と日本語に反映し、13版をローカル描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Amazonの発表・株主書簡とWBURの記事など14 URLをHTTP 200で確認。アクセスできない投資家FAQはIPO発表に変更。"
+        }
+      },
+      "summary": "創業と書店開設、IPO価格、四半期利益、第三者売上の扱い、AWSの開始時期、Prime会員数の報告時点を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。企業史・会計の専門家と母語話者の独立校閲は未実施。",
+        "企業資料を多く使用。労働・競争・環境に関する個別紛争の事実認定は対象外。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-amazon/index.zh-cn.md": {
+      "source": "post/history-of-amazon/index.md",
+      "sourceHash": "80f0709c0a927847887729350df57cb9fc2853b75a141c2702518d7e60dde4fd",
+      "translationHash": "6f178d9cd5652e8fc777529db71198a4c1d426adbeef4de2844f95584bd8a49a",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で創業、IPO、四半期利益、Marketplace、物流、Prime、AWS、端末、実店舗、経営交代を照合。歴史上の数値と現在の状況を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "第三者の販売総額とAmazonの収益、米国会計基準と通年利益、AWSの名称とS3・EC2の開始時期、Whole Foods発表額の純負債を区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。IPO価格、2001年四半期利益、Prime開始時の年会費、買収発表額は資料と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。保管、取り出し、梱包、配送網の概略図を12翻訳と日本語に反映し、13版をローカル描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Amazonの発表・株主書簡とWBURの記事など14 URLをHTTP 200で確認。アクセスできない投資家FAQはIPO発表に変更。"
+        }
+      },
+      "summary": "創業と書店開設、IPO価格、四半期利益、第三者売上の扱い、AWSの開始時期、Prime会員数の報告時点を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。企業史・会計の専門家と母語話者の独立校閲は未実施。",
+        "企業資料を多く使用。労働・競争・環境に関する個別紛争の事実認定は対象外。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-amazon/index.zh-tw.md": {
+      "source": "post/history-of-amazon/index.md",
+      "sourceHash": "80f0709c0a927847887729350df57cb9fc2853b75a141c2702518d7e60dde4fd",
+      "translationHash": "6e18148d32b0a5861d643f43f7633d5be79a8f68a9fc63ec2ed1e9b7ddb41e84",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で創業、IPO、四半期利益、Marketplace、物流、Prime、AWS、端末、実店舗、経営交代を照合。歴史上の数値と現在の状況を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "第三者の販売総額とAmazonの収益、米国会計基準と通年利益、AWSの名称とS3・EC2の開始時期、Whole Foods発表額の純負債を区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。IPO価格、2001年四半期利益、Prime開始時の年会費、買収発表額は資料と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。保管、取り出し、梱包、配送網の概略図を12翻訳と日本語に反映し、13版をローカル描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Amazonの発表・株主書簡とWBURの記事など14 URLをHTTP 200で確認。アクセスできない投資家FAQはIPO発表に変更。"
+        }
+      },
+      "summary": "創業と書店開設、IPO価格、四半期利益、第三者売上の扱い、AWSの開始時期、Prime会員数の報告時点を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。企業史・会計の専門家と母語話者の独立校閲は未実施。",
+        "企業資料を多く使用。労働・競争・環境に関する個別紛争の事実認定は対象外。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    }
+  }
+}

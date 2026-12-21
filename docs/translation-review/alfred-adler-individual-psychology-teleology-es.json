@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/alfred-adler-individual-psychology-teleology/index.es.md": {
+      "source": "post/alfred-adler-individual-psychology-teleology/index.md",
+      "sourceHash": "cc9ef755ac449833603ef374d85e49f69d520d5a91a8b2b7bd89f1c027aed092",
+      "translationHash": "6fcf3324c3fab34de7d68862ff0c977a60bca4062abe69c54e35080b0841256a",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Comparé la edición española completa, sección por sección, con el original japonés. No encontré errores de traducción verificables en esta revisión.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Contrasté la introducción, las diez secciones, subsecciones, ejemplos históricos y clínicos, explicaciones y conclusión. Revisé las distinciones entre causalidad/teleología y sentimiento/complejo de inferioridad, así como estilo de vida, interés social, separación de tareas, aliento, constelación familiar, asesoramiento y TCC. Las listas y reformulaciones se cotejaron en contexto; los ejemplos de 100 puntos, 30 clínicas y 80% de avance mantienen el contenido de la fuente."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Comprobé el uso de Psicología Individual, teleología/causalidad, inferioridad de órgano, sentimiento y complejo de inferioridad, afán de superación, estilo de vida, sentimiento de comunidad, tareas vitales, separación de tareas, aliento, primeros recuerdos, constelación familiar y reorientación. El título «psicología del valor» usa valor en el sentido de coraje y el cuerpo desarrolla ese sentido."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No hay ecuaciones ni modelos matemáticos en ninguna de las dos versiones. Comprobé fechas, edades y ejemplos numéricos: nacimiento en 1870, estudio de inferioridad orgánica en 1907, cronología de 1902/1910/1911/1912, 100 puntos, 30 clínicas y 80% sin cambios numéricos verificados."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Las cuatro gráficas Mermaid conservan estructura, nodos y relaciones respecto del original (7/4, 6/4, 6/6 y 4/2). Cotejé el contenido y el orden de los ocho diagramas de texto; las diferencias de número de líneas reflejan el ajuste del texto español y no la omisión de filas informativas. No hay código ejecutable."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "Ni el original japonés ni la edición española contienen destinos de hipervínculos ni una bibliografía que comparar."
+        }
+      },
+      "limitations": [
+        "Revisión realizada por Codex como IA; no está certificada por una persona ni por un hablante nativo de español.",
+        "El original contiene afirmaciones históricas, psicológicas y científicas sin citas; esta revisión comprueba la fidelidad de la traducción, no verifica esas afirmaciones de forma independiente.",
+        "La publicación y la comprobación posterior al despliegue están pendientes; quedan diez traducciones de este artículo y el resto de la cola global sin revisar."
+      ]
+    }
+  }
+}

@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/bsd-conjecture/index.ar.md": {
+      "source": "post/bsd-conjecture/index.md",
+      "sourceHash": "f809cd3a598101cc258157318c6bb5c35e87127466ec6d9d0d8d306bcad3335d",
+      "translationHash": "3beb2797d463ff6db1ef38c022aa7cd888f21b009dbff9727af52c33cc3fb9c1",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "قورنت المقالة العربية كاملة بالمصدر الياباني والنسخة الإنجليزية. صُححت صياغات عن مبرهنة هاس، ومجموعات Sha، ونتائج الرتبة المنخفضة، ونسبة 66.48% مع الحفاظ على بنية الأقسام."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "رُوجعت مصطلحات المنحنى الإهليلجي، ورتبة الرتبة الجبرية والتحليلية، ودالة L، وtorsor، ومبدأ هاس، ومجموعة تيت-شافاريفيتش، مع التمييز بين BSD الضعيفة والقوية."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "طوبقت المعادلات المعروضة الثلاثة عشر مع الأصل؛ جميعها متطابقة. أُصلح رمز Lambda المكسور، وصُحح وصف مبدأ هاس وحدّ نطاق نتيجة Bhargava–Skinner–Zhang إلى تخمين الرتبة. لم تُشتق كل الصيغ المتقدمة استقلاليًا."
+        },
+        "code": {
+          "status": "checked",
+          "note": "فُحصت كتل Mermaid ومصدر Markdown بصورة ثابتة؛ توازن سياج الكود سليم. لم تُعرض المخططات ولم يُنفذ بناء للموقع."
+        },
+        "links": {
+          "status": "checked",
+          "note": "فُحصت 5 روابط داخلية عربية مقابل slugs محلية وكانت كلها موجودة؛ أُضيف رابط الورقة الأولية على arXiv لنتيجة 66.48%."
+        }
+      },
+      "summary": "صُححت أخطاء ترجمة وادعاءات رياضية في المقالة العربية، بما فيها صيغة Lambda، ومبدأ هاس، وحدود مبرهنة كوليفاجين، ونتيجة 66.48%. سُجلت بصمة المصدر والترجمة بعد التعديل.",
+      "limitations": [
+        "مراجعة بالذكاء الاصطناعي؛ لم يراجع محرر عربي أو مختص بشري في نظرية الأعداد طبيعية اللغة أو الصيغ المتقدمة.",
+        "لم يُنفذ Hugo أو Mermaid، ولم تُنشر التعديلات أو يُفحص الموقع العام."
+      ]
+    },
+    "post/bsd-conjecture/index.de.md": {
+      "source": "post/bsd-conjecture/index.md",
+      "sourceHash": "f809cd3a598101cc258157318c6bb5c35e87127466ec6d9d0d8d306bcad3335d",
+      "translationHash": "d3f13138984935c5479007fd9ec93c358d55d611dd5d52a7f5046b08dd0f55c4",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Die vollständige deutsche Übersetzung wurde mit der japanischen Quelle verglichen. Korrigiert wurden Aussagen zum Lokal-Global-Prinzip, zur Endlichkeit von Sha bei Rang 0/1, zum Rang-2-Forschungsstand und zum Umfang der 66,48-%-Aussage."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Geprüft wurden elliptische Kurve, algebraischer/analytischer Rang, L-Funktion, Torsor, Hasse-Prinzip, Tate-Shafarevich-Gruppe sowie die Abgrenzung zwischen schwacher und starker BSD."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Alle 13 angezeigten Gleichungen wurden strukturell mit der japanischen Quelle verglichen; mathematische Symbole und Operatoren stimmen überein, übersetzter Text in einem TeX-Term wurde lokalisiert. Das fehlerhafte Lambda-Markup wurde repariert; Hasse-Grundsatz und Geltungsbereich des 66,48-%-Resultats wurden anhand der Primärarbeit präzisiert. Fortgeschrittene Formeln wurden nicht vollständig unabhängig hergeleitet."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Mermaid-Diagramme und Markdown-Codeblöcke wurden statisch geprüft; Codezäune sind ausgeglichen. Diagramme wurden nicht gerendert, Code nicht ausgeführt."
+        },
+        "links": {
+          "status": "checked",
+          "note": "5 eindeutige deutsche interne Links wurden mit lokalen Slugs abgeglichen und sind vorhanden. Die Primärarbeit von Bhargava–Skinner–Zhang wurde verlinkt."
+        }
+      },
+      "summary": "Die deutsche Übersetzung wurde vollständig geprüft. Behauptungen zu Hasse-Prinzip, Kolyvagins Resultat und hohen Rängen wurden eingegrenzt; die 66,48-%-Aussage wurde als Resultat zur Rangvermutung präzisiert. Lambda-Markup und Primärquelle wurden korrigiert.",
+      "limitations": [
+        "KI-Prüfung; ein deutschsprachiger Mathematikfachlektor hat Fachsprache und Stil nicht bestätigt.",
+        "Kein Hugo-Build, keine Mermaid-Darstellung, keine Codeausführung, Veröffentlichung oder öffentliche Seitenprüfung."
+      ]
+    },
+    "post/bsd-conjecture/index.en.md": {
+      "source": "post/bsd-conjecture/index.md",
+      "sourceHash": "f809cd3a598101cc258157318c6bb5c35e87127466ec6d9d0d8d306bcad3335d",
+      "translationHash": "03732f07c93c8670264235841ef29ecd108634b5e405d5d2ca392ba4bfaab0b1",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete English translation against the Japanese source. Corrected claims about the Hasse principle, Sha finiteness, high-rank BSD status, and the scope of the 66.48% result."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed elliptic curve, algebraic/analytic rank, L-function, torsor, Hasse principle, Tate–Shafarevich group, and the distinction between weak and strong BSD."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Structurally compared all 13 displayed equations with the Japanese source; mathematical symbols and operators match, with descriptive text localized in one TeX term. Repaired malformed Lambda markup and qualified the Hasse principle and the 66.48% theorem using the primary paper. Advanced formulas were not independently derived in full."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically reviewed Mermaid diagrams and Markdown code fences; fences are balanced. Diagrams were not rendered and code was not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked 5 unique English internal links against local slugs (all mapped) and added the primary Bhargava–Skinner–Zhang paper."
+        }
+      },
+      "summary": "Reviewed the full English article and corrected the Lambda markup, local-global principle, Kolyvagin claim, high-rank status, and scope of the 66.48% result. Linked the primary paper.",
+      "limitations": [
+        "AI review; no human English-language or number-theory editor confirmed style and advanced mathematical details.",
+        "No Hugo build, Mermaid render, code execution, deployment, or public-site verification was performed."
+      ]
+    },
+    "post/bsd-conjecture/index.es.md": {
+      "source": "post/bsd-conjecture/index.md",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Se comparó el artículo completo con la fuente japonesa. Se corrigieron la explicación del principio local-global, el alcance del resultado de Kolyvagin y las afirmaciones sobre rango alto y el resultado estadístico."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Se revisaron los términos de curva elíptica, rango algebraico/analítico, función L, torsor, principio de Hasse, grupo de Tate-Shafarevich y BSD débil/fuerte."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Se cotejaron estructuralmente las 13 ecuaciones mostradas con la fuente; símbolos y operadores coinciden. Se repararon las dos apariciones de Lambda dañadas por enlaces. El resultado de más del 66,48 % se delimitó a la conjetura del rango y se añadió la referencia primaria de Bhargava–Skinner–Zhang."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Se revisaron estáticamente los diagramas Mermaid y el Markdown; las cuatro marcas de bloque de código están equilibradas. No se renderizaron los diagramas ni se ejecutó una compilación."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Se comprobaron cinco slugs internos en español frente al contenido local; todos existen. Se añadió el enlace al artículo primario en arXiv."
+        }
+      },
+      "summary": "Se revisó el artículo completo en español. Se corrigieron errores de marcado de Lambda y afirmaciones excesivas sobre Hasse, Kolyvagin, el rango alto y el resultado de 66,48 %; se agregó la fuente primaria.",
+      "limitations": [
+        "Revisión con IA; un editor humano de español y un especialista en teoría de números no confirmaron el estilo ni los detalles matemáticos avanzados.",
+        "No se ejecutaron Hugo ni Mermaid, no se publicó el cambio y no se comprobó la página pública."
+      ],
+      "sourceHash": "f809cd3a598101cc258157318c6bb5c35e87127466ec6d9d0d8d306bcad3335d",
+      "translationHash": "1750e841ac9f51a22ea59c08baf53c9bef29d910228b899f3bfa8d69d752496d"
+    },
+    "post/bsd-conjecture/index.zh-cn.md": {
+      "source": "post/bsd-conjecture/index.md",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "全文を日本語原文と照合し、局所・大域原理、Kolyvaginの結果、高ランクの課題、66.48%の範囲を修正した。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "楕円曲線、代数的・解析的ランク、torsor、BSD弱予想・強予想、テイト・シャファレヴィッチ群などの用語を確認した。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "表示数式13個を原文と構造比較し、記号・演算子が一致することを確認した。誤ったLambdaリンク2件と、展開式内の英語句を修正した。66.48%超は高さ順のBSDランク予想に関する結果と明示し、一次論文を追加した。高度な式を独立に全導出したわけではない。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "Mermaid図とMarkdownを静的に確認し、コードフェンス4個の対が整合することを確認した。図の描画・サイトビルドは未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "簡体字中国語の内部リンク5個をローカルslugと照合し、全て解決することを確認した。一次論文へのarXivリンクを追加した。"
+        }
+      },
+      "summary": "簡体字中国語版全体を校閲し、Lambdaの誤リンク、局所・大域原理、Kolyvaginの主張、高ランクの説明、66.48%の範囲を修正した。展開式の英語残存表現も中国語化した。",
+      "limitations": [
+        "AIによる確認であり、中国語の数学編集者や数論専門家による確認はない。",
+        "Hugoビルド、Mermaid描画、公開、公開ページの確認は行っていない。"
+      ],
+      "sourceHash": "f809cd3a598101cc258157318c6bb5c35e87127466ec6d9d0d8d306bcad3335d",
+      "translationHash": "4d02addb169248e201eef8f39990140b2f0f44fdf3455cefd7eef5fae7102818"
+    },
+    "post/bsd-conjecture/index.zh-tw.md": {
+      "source": "post/bsd-conjecture/index.md",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "全文を日本語原文と照合し、局所・大域原理の対象範囲、Kolyvaginの結果、高ランクの説明、統計結果の範囲を修正した。意味を変える明確な誤訳として「是否存能」も訂正した。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "楕円曲線、代数的・解析的ランク、torsor、BSD弱予想・強予想、テイト・シャファレヴィッチ群などを確認した。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "表示数式13個を原文と構造比較し、記号・演算子が一致することを確認した。誤ったLambdaリンク2件を修正し、66.48%超を高さ順のBSDランク予想の結果と明確化して一次論文を追加した。高度な式を独立に全導出したわけではない。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "Mermaid図とMarkdownを静的に確認し、コードフェンス4個の対が整合することを確認した。図の描画・サイトビルドは未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "繁體中文內部連結5個をローカルslugと照合し、全て解決することを確認した。一次論文へのarXivリンクを追加した。"
+        }
+      },
+      "summary": "繁体字中国語版全体を校閲し、Lambdaの誤リンク、局所・大域原理、Kolyvaginの主張、高ランクの説明、66.48%の範囲を修正した。誤字も訂正し、一次論文を追加した。",
+      "limitations": [
+        "AIによる確認であり、繁体字中国語の数学編集者や数論専門家による確認はない。",
+        "Hugoビルド、Mermaid描画、公開、公開ページの確認は行っていない。"
+      ],
+      "sourceHash": "f809cd3a598101cc258157318c6bb5c35e87127466ec6d9d0d8d306bcad3335d",
+      "translationHash": "7f5cfdcb0da947db64750a5f61164dbfa9b2aef9bd178828bf0adf5521b564ce"
+    },
+    "post/bsd-conjecture/index.ko.md": {
+      "source": "post/bsd-conjecture/index.md",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "한국어 번역 전체를 일본어 원문과 대조했다. 국소-대역 원리, Kolyvagin 결과, 고랭크 설명 및 66.48% 결과의 범위를 수정했다."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Mordell/Mordell–Weil, 타원곡선, 대수적·해석적 랭크, torsor, 약한·강한 BSD, Tate–Shafarevich 용어를 검토하고 오역된 정리 이름을 바로잡았다."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "표시 수식 13개를 원문과 구조적으로 비교하여 기호와 연산자가 일치함을 확인했다. 잘못된 Lambda 링크 2개를 수정하고 66.48% 초과 결과에 원 논문을 연결했다. 고급 수식을 모두 독립적으로 유도하지는 않았다."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Mermaid 도식과 Markdown을 정적으로 확인했고 코드 펜스 4개가 균형을 이룬다. 도식 렌더링 및 사이트 빌드는 하지 않았다."
+        },
+        "links": {
+          "status": "checked",
+          "note": "한국어 내부 링크 4개를 로컬 slug와 대조해 모두 해석됨을 확인했다. Bhargava–Skinner–Zhang 원 논문 링크를 추가했다."
+        }
+      },
+      "summary": "한국어판 전체를 교정했다. Mordell 용어와 Lambda 링크, 국소-대역 원리, Kolyvagin 주장, 고랭크 관련 서술, 66.48% 결과의 적용 범위를 수정하고 원 논문 링크를 추가했다.",
+      "limitations": [
+        "AI 검토이며 한국어 수학 편집자 또는 수론 전문가의 별도 확인은 없다.",
+        "Hugo 빌드, Mermaid 렌더링, 배포, 공개 페이지 확인은 하지 않았다."
+      ],
+      "sourceHash": "f809cd3a598101cc258157318c6bb5c35e87127466ec6d9d0d8d306bcad3335d",
+      "translationHash": "4fcb5375d216121c3a28ce517e2bfc3b7bec2cd21804cc214a752b3d0f525335"
+    },
+    "post/bsd-conjecture/index.pt.md": {
+      "source": "post/bsd-conjecture/index.md",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "O artigo completo foi comparado com a fonte japonesa. Foram corrigidos o princípio local-global, o alcance do resultado de Kolyvagin, a descrição dos postos altos e a afirmação estatística de 66,48%; removi também uma frase redundante que continuava a dizer incorretamente que o princípio falha para curvas elípticas."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Foram revistos curva elíptica, posto algébrico/analítico, torsor, princípio de Hasse, grupo de Tate–Shafarevich e a distinção entre BSD fraca e forte."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "As 13 equações apresentadas foram comparadas estruturalmente com a fonte; símbolos e operadores coincidem. Corrigi as duas referências Lambda malformadas e delimitei o resultado de mais de 66,48% à conjectura do posto, acrescentando a fonte primária. Fórmulas avançadas não foram todas derivadas de forma independente."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Diagramas Mermaid e Markdown foram verificados estaticamente; os quatro delimitadores de blocos de código estão equilibrados. Não renderizei os diagramas nem executei uma compilação."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Cinco slugs internos em português foram comparados com os slugs locais e todos resolvem. Foi adicionado o artigo primário no arXiv."
+        }
+      },
+      "summary": "A tradução portuguesa completa foi revista. Corrigi o Lambda, explicações sobre o princípio local-global, Kolyvagin e postos altos, e o alcance do resultado de 66,48%; adicionei a fonte primária.",
+      "limitations": [
+        "Revisão por IA; um revisor humano de português e um especialista em teoria dos números não confirmaram o estilo ou os detalhes matemáticos avançados.",
+        "Sem compilação Hugo, renderização Mermaid, publicação ou verificação do site público."
+      ],
+      "sourceHash": "f809cd3a598101cc258157318c6bb5c35e87127466ec6d9d0d8d306bcad3335d",
+      "translationHash": "1478f7379ff6dc42b4040aa8a49366f5dcdc21a1cb8dc61496552c2999113869"
+    },
+    "post/bsd-conjecture/index.hi.md": {
+      "source": "post/bsd-conjecture/index.md",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "हिंदी अनुवाद की पूरी सामग्री जापानी स्रोत से मिलाई। स्थानीय-वैश्विक सिद्धांत, Kolyvagin परिणाम, उच्च रैंक और 66.48% दावे की सीमा सुधारी; एक गंभीर मिश्रित-लिपि टाइपो भी ठीक किया।"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "दीर्घवृत्तीय वक्र, बीजगणितीय/विश्लेषणात्मक रैंक, principal homogeneous space (torsor), कमजोर/मजबूत BSD और Tate–Shafarevich समूह के शब्दों की जाँच की।"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "सभी 13 प्रदर्शित समीकरणों की संरचना स्रोत से मिलाई; प्रतीक और संक्रियाएँ मेल खाते हैं। दोनों टूटे Lambda लिंक सुधारे और 66.48% परिणाम के लिए मूल शोधपत्र जोड़ा। उन्नत सूत्रों की स्वतंत्र पूर्ण व्युत्पत्ति नहीं की।"
+        },
+        "code": {
+          "status": "checked",
+          "note": "Mermaid आरेख और Markdown की स्थिर जाँच की; चार code-fence चिह्न संतुलित हैं। आरेख रेंडर या Hugo build नहीं किया।"
+        },
+        "links": {
+          "status": "checked",
+          "note": "हिंदी में तीन पूर्ण kenji.blog लिंक तथा एक सापेक्ष आंतरिक लिंक को स्थानीय slug से मिलाया; सभी लक्ष्य मौजूद हैं। टूटा हुआ Abelian शब्द-लिंक हटाया और arXiv मूल स्रोत जोड़ा।"
+        }
+      },
+      "summary": "हिंदी लेख को पूरा जाँचा और ठीक किया: Lambda के टूटे लिंक, स्थानीय-वैश्विक सिद्धांत, Kolyvagin की सीमा, उच्च रैंक का वर्णन तथा 66.48% परिणाम सुधारे। Abelian शब्द का टूटा लिंक और एक मिश्रित-लिपि टाइपो भी ठीक किया।",
+      "limitations": [
+        "AI समीक्षा; हिंदी गणित संपादक या संख्या सिद्धांत विशेषज्ञ की अलग मानवीय पुष्टि नहीं हुई।",
+        "Hugo build, Mermaid render, प्रकाशन या सार्वजनिक पृष्ठ की जाँच नहीं की गई।"
+      ],
+      "sourceHash": "f809cd3a598101cc258157318c6bb5c35e87127466ec6d9d0d8d306bcad3335d",
+      "translationHash": "23519eba0c920f3e323916cd152c644f3feaa62231668e54fdcd92833efb69b3"
+    },
+    "post/bsd-conjecture/index.fr.md": {
+      "source": "post/bsd-conjecture/index.md",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "L’article français a été comparé à la source japonaise. Les affirmations sur le principe local-global, Kolyvagin, les rangs élevés et le résultat statistique de 66,48 % ont été corrigées; le paragraphe contradictoire sur les courbes elliptiques a été retiré."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Vérification des termes courbe elliptique, rang algébrique/analytique, espace homogène principal (torseur), principe de Hasse, groupe de Tate–Shafarevich et BSD faible/forte."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Les 13 équations affichées ont été comparées structurellement à la source; symboles et opérateurs correspondent. Les deux liens Lambda incorrects ont été réparés et la source primaire arXiv ajoutée. Les formules avancées n’ont pas toutes été redérivées indépendamment."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Les diagrammes Mermaid et le Markdown ont été vérifiés statiquement; les quatre marqueurs de blocs de code sont équilibrés. Aucun rendu de diagramme ni build du site."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Cinq slugs internes en français ont été comparés aux slugs locaux; tous les articles cibles existent. La source primaire sur arXiv a été ajoutée."
+        }
+      },
+      "summary": "La traduction française complète a été relue et corrigée sur les erreurs de Lambda, le principe local-global, Kolyvagin, les hauts rangs et la portée du résultat de 66,48 %. La référence primaire a été ajoutée.",
+      "limitations": [
+        "Révision par IA; aucun éditeur francophone ni spécialiste humain en théorie des nombres n’a confirmé le style et les détails avancés.",
+        "Pas de build Hugo, rendu Mermaid, publication ni vérification du site public."
+      ],
+      "sourceHash": "f809cd3a598101cc258157318c6bb5c35e87127466ec6d9d0d8d306bcad3335d",
+      "translationHash": "7138043990362448ca8d9bba0c3a7abcf27157686b18ec728d0b9f5f71de5729"
+    },
+    "post/bsd-conjecture/index.ru.md": {
+      "source": "post/bsd-conjecture/index.md",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Полный русский перевод сопоставлен с японским оригиналом. Исправлены область действия принципа Хассе, вывод Колывагина, описание высокого ранга и утверждение о 66,48%."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Проверены термины эллиптической кривой, алгебраического/аналитического ранга, главного однородного пространства (торсора), слабой/сильной BSD и группы Тейта–Шафаревича."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Структурно сопоставлены все 13 отображаемых формул; символы и операторы совпадают. Исправлены два поврежденных Lambda-ссылками места и локализована фраза в разложении. Результат более 66,48% ограничен гипотезой о ранге; добавлена первичная статья. Продвинутые формулы не выводились полностью независимо."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Диаграммы Mermaid и Markdown проверены статически; четыре маркера блоков кода сбалансированы. Диаграммы не рендерились, сборка сайта не запускалась."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Три внутренних русскоязычных ссылки сопоставлены с локальными slug; все цели существуют. Добавлена ссылка на первичную статью в arXiv."
+        }
+      },
+      "summary": "Полный русский перевод вычитан и исправлен: разметка Lambda, принцип Хассе, вывод Колывагина, описание высоких рангов и границы результата 66,48%. Добавлена первичная статья.",
+      "limitations": [
+        "Проверка выполнена ИИ; отдельный редактор русского языка и специалист по теории чисел не подтверждали стиль и продвинутые математические детали.",
+        "Сборка Hugo, рендеринг Mermaid, публикация и проверка публичной страницы не выполнялись."
+      ],
+      "sourceHash": "f809cd3a598101cc258157318c6bb5c35e87127466ec6d9d0d8d306bcad3335d",
+      "translationHash": "49c54a6025ab2359d59ea46517a986de700ae58fc77cd5972daf15823316ce97"
+    },
+    "post/bsd-conjecture/index.id.md": {
+      "source": "post/bsd-conjecture/index.md",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Seluruh terjemahan bahasa Indonesia dibandingkan dengan sumber bahasa Jepang. Prinsip lokal-global, hasil Kolyvagin, pembahasan rank tinggi, dan klaim statistik 66,48% diperbaiki."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Istilah kurva eliptik, rank aljabar/analitik, ruang homogen utama (torsor), prinsip Hasse, BSD lemah/kuat, dan grup Tate–Shafarevich diperiksa."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Ketiga belas persamaan tampilan dibandingkan secara struktural dengan sumber; simbol dan operator cocok. Dua tautan Lambda yang rusak diperbaiki, cakupan hasil lebih dari 66,48% diperjelas, dan artikel primer ditautkan. Rumus lanjut tidak seluruhnya diturunkan secara mandiri."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Diagram Mermaid dan Markdown diperiksa secara statis; empat penanda blok kode berpasangan. Diagram tidak dirender dan situs tidak dibangun."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Lima slug internal berbahasa Indonesia dicocokkan dengan slug lokal dan semua target tersedia. Tautan artikel primer arXiv ditambahkan."
+        }
+      },
+      "summary": "Terjemahan bahasa Indonesia ditelaah penuh. Lambda, prinsip lokal-global, pernyataan Kolyvagin, uraian rank tinggi, dan cakupan hasil 66,48% diperbaiki; sumber primer ditambahkan.",
+      "limitations": [
+        "Tinjauan oleh AI; editor matematika bahasa Indonesia dan pakar teori bilangan manusia belum mengonfirmasi gaya atau rincian matematis lanjut.",
+        "Tidak menjalankan build Hugo, render Mermaid, publikasi, atau pemeriksaan halaman publik."
+      ],
+      "sourceHash": "f809cd3a598101cc258157318c6bb5c35e87127466ec6d9d0d8d306bcad3335d",
+      "translationHash": "ba61fded6f1f8ff4724a2961e5af32b1a48e8076a4ce2fe045dabc2cb4bde677"
+    }
+  }
+}

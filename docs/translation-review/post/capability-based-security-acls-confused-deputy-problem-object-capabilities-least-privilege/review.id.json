@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/capability-based-security-acls-confused-deputy-problem-object-capabilities-least-privilege/index.id.md": {
+      "source": "post/capability-based-security-acls-confused-deputy-problem-object-capabilities-least-privilege/index.ja.md",
+      "sourceHash": "0133f8ffadabcea0fc4b4e72c5c2d372a5d6b7cb0fe338125817a71619874fe8",
+      "translationHash": "8c67d6dd91790239428f1bdbc07a4c307c3255b37107fa487c76b862cfc58258",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Indonesian article with the Japanese source across all 32 headings and through the conclusion. Expanded the condensed source with ACL workarounds and capability solution, OCap invariants and introduction laws, all delegation/attenuation/revocation patterns, and detailed kernel, hardware, WASI, SES, and Macaroon sections."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Indonesian terms for ACL, kewenangan ambient, designasi/otoritas, kapabilitas/OCap, POLA, TOCTOU, CSRF, SSRF, facet, Caretaker, Membrane, Sealer/Unsealer, CSpace, seL4, Capsicum, CHERI, WASI, SES, Macaroons, and Biscuit. Removed an extra illustrative right that was absent from the source."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared six displayed formulas: access-control matrix, ACL(o), CSpace(s), introduction rule, CHERI payload layout, and Macaroon HMAC chain. The 128-bit payload is separate from its out-of-band 1-bit validity tag. Final formula pass normalized LaTeX command escaping so the restored inline and displayed formulas use valid commands."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared three JavaScript code examples and both Mermaid diagrams. Restored source coverage for quota-limited facets and mediated revocation; the membrane sketch is explicitly limited and does not implement argument/callback, write, reflection, or receiver mediation. Code was inspected, not run; diagrams were inspected as text, not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Neither source nor translation contains Markdown link targets. Compared illustrative URL and endpoint examples; live availability was not checked."
+        }
+      },
+      "summary": "Proofread the complete Indonesian capability-security article against the Japanese source: 32 headings, six displayed formulas, three JavaScript code fences, two Mermaid diagrams, and content through the conclusion. Expanded the former condensed version and aligned terminology, rights, formulas, and examples. Verified and corrected LaTeX escaping after restoring the full article.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native Indonesian editor; native-speaker review remains useful for idiom and publication polish.",
+        "This was a translation-fidelity review, not independent fact-checking of all historical, hardware, cryptographic, or security claims in the Japanese source.",
+        "Code was inspected but not run; Mermaid was inspected as text but not rendered. No site build, deployment, or public-page check was performed."
+      ]
+    }
+  }
+}

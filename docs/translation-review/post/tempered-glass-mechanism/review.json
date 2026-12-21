@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/tempered-glass-mechanism/index.ar.md": {
+      "source": "post/tempered-glass-mechanism/index.md",
+      "sourceHash": "96c9b50cee6ada676e619e5261c4efa1681ed0dfe0cf120fa9223cba3f286956",
+      "translationHash": "02c016ed5b7776221e9e8c013a7ee1ad4eeccf77310ee77c7659a6e374eb23bc",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版の熱強化、化学強化、フロート法、破砕の説明を照合。破片による傷害がなくなるという断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "焼なまし、圧縮・引張残留応力、合わせガラス、ヒートソーク試験を区別。自動車やスマートフォンでの一律の使用を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "強度の目安を同条件の焼なましガラスに対する約4倍とし、傷と荷重への依存を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。断定的な破砕図を除き、13版のローカル表示を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "National Glass Associationの技術資料とヒートソーク試験の資料を参照。試験でリスクが残ることを明記。"
+        }
+      },
+      "summary": "熱強化の残留応力と破砕の説明を修正し、強度比較とヒートソーク試験の限界を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/tempered-glass-mechanism/index.de.md": {
+      "source": "post/tempered-glass-mechanism/index.md",
+      "sourceHash": "96c9b50cee6ada676e619e5261c4efa1681ed0dfe0cf120fa9223cba3f286956",
+      "translationHash": "5d1522488cbdf187eebfe41113e6d48a612333475ad91efc69303d133202472f",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版の熱強化、化学強化、フロート法、破砕の説明を照合。破片による傷害がなくなるという断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "焼なまし、圧縮・引張残留応力、合わせガラス、ヒートソーク試験を区別。自動車やスマートフォンでの一律の使用を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "強度の目安を同条件の焼なましガラスに対する約4倍とし、傷と荷重への依存を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。断定的な破砕図を除き、13版のローカル表示を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "National Glass Associationの技術資料とヒートソーク試験の資料を参照。試験でリスクが残ることを明記。"
+        }
+      },
+      "summary": "熱強化の残留応力と破砕の説明を修正し、強度比較とヒートソーク試験の限界を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/tempered-glass-mechanism/index.en.md": {
+      "source": "post/tempered-glass-mechanism/index.md",
+      "sourceHash": "96c9b50cee6ada676e619e5261c4efa1681ed0dfe0cf120fa9223cba3f286956",
+      "translationHash": "b08119edd7166aba09f56f35e13c08f9d32adc5809f96d78a9f066d6f6289046",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版の熱強化、化学強化、フロート法、破砕の説明を照合。破片による傷害がなくなるという断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "焼なまし、圧縮・引張残留応力、合わせガラス、ヒートソーク試験を区別。自動車やスマートフォンでの一律の使用を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "強度の目安を同条件の焼なましガラスに対する約4倍とし、傷と荷重への依存を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。断定的な破砕図を除き、13版のローカル表示を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "National Glass Associationの技術資料とヒートソーク試験の資料を参照。試験でリスクが残ることを明記。"
+        }
+      },
+      "summary": "熱強化の残留応力と破砕の説明を修正し、強度比較とヒートソーク試験の限界を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/tempered-glass-mechanism/index.es.md": {
+      "source": "post/tempered-glass-mechanism/index.md",
+      "sourceHash": "96c9b50cee6ada676e619e5261c4efa1681ed0dfe0cf120fa9223cba3f286956",
+      "translationHash": "4fd5254977ddec4bfa96a8c22a5c27c8460959b55d6e97c6a0fcbc161b6db7c7",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版の熱強化、化学強化、フロート法、破砕の説明を照合。破片による傷害がなくなるという断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "焼なまし、圧縮・引張残留応力、合わせガラス、ヒートソーク試験を区別。自動車やスマートフォンでの一律の使用を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "強度の目安を同条件の焼なましガラスに対する約4倍とし、傷と荷重への依存を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。断定的な破砕図を除き、13版のローカル表示を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "National Glass Associationの技術資料とヒートソーク試験の資料を参照。試験でリスクが残ることを明記。"
+        }
+      },
+      "summary": "熱強化の残留応力と破砕の説明を修正し、強度比較とヒートソーク試験の限界を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/tempered-glass-mechanism/index.fr.md": {
+      "source": "post/tempered-glass-mechanism/index.md",
+      "sourceHash": "96c9b50cee6ada676e619e5261c4efa1681ed0dfe0cf120fa9223cba3f286956",
+      "translationHash": "7a543e63ed285c4c5d742dc22c388fe003ed48a463988073e605c5a3435a5a64",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版の熱強化、化学強化、フロート法、破砕の説明を照合。破片による傷害がなくなるという断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "焼なまし、圧縮・引張残留応力、合わせガラス、ヒートソーク試験を区別。自動車やスマートフォンでの一律の使用を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "強度の目安を同条件の焼なましガラスに対する約4倍とし、傷と荷重への依存を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。断定的な破砕図を除き、13版のローカル表示を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "National Glass Associationの技術資料とヒートソーク試験の資料を参照。試験でリスクが残ることを明記。"
+        }
+      },
+      "summary": "熱強化の残留応力と破砕の説明を修正し、強度比較とヒートソーク試験の限界を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/tempered-glass-mechanism/index.hi.md": {
+      "source": "post/tempered-glass-mechanism/index.md",
+      "sourceHash": "96c9b50cee6ada676e619e5261c4efa1681ed0dfe0cf120fa9223cba3f286956",
+      "translationHash": "4cc9d72a942b5b095f764a799702724fcf45c2eae99f4ffa5a0e42b1d4f6e0f5",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版の熱強化、化学強化、フロート法、破砕の説明を照合。破片による傷害がなくなるという断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "焼なまし、圧縮・引張残留応力、合わせガラス、ヒートソーク試験を区別。自動車やスマートフォンでの一律の使用を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "強度の目安を同条件の焼なましガラスに対する約4倍とし、傷と荷重への依存を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。断定的な破砕図を除き、13版のローカル表示を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "National Glass Associationの技術資料とヒートソーク試験の資料を参照。試験でリスクが残ることを明記。"
+        }
+      },
+      "summary": "熱強化の残留応力と破砕の説明を修正し、強度比較とヒートソーク試験の限界を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/tempered-glass-mechanism/index.id.md": {
+      "source": "post/tempered-glass-mechanism/index.md",
+      "sourceHash": "96c9b50cee6ada676e619e5261c4efa1681ed0dfe0cf120fa9223cba3f286956",
+      "translationHash": "22e90c88e317ebf17c585b87d4c3b375a1c3c230095d8b8a1465bb2bebda017e",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版の熱強化、化学強化、フロート法、破砕の説明を照合。破片による傷害がなくなるという断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "焼なまし、圧縮・引張残留応力、合わせガラス、ヒートソーク試験を区別。自動車やスマートフォンでの一律の使用を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "強度の目安を同条件の焼なましガラスに対する約4倍とし、傷と荷重への依存を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。断定的な破砕図を除き、13版のローカル表示を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "National Glass Associationの技術資料とヒートソーク試験の資料を参照。試験でリスクが残ることを明記。"
+        }
+      },
+      "summary": "熱強化の残留応力と破砕の説明を修正し、強度比較とヒートソーク試験の限界を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/tempered-glass-mechanism/index.ko.md": {
+      "source": "post/tempered-glass-mechanism/index.md",
+      "sourceHash": "96c9b50cee6ada676e619e5261c4efa1681ed0dfe0cf120fa9223cba3f286956",
+      "translationHash": "07a0e225db42392180d314e72da80c93703f4ef60e630e801f8bb639ba52324b",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版の熱強化、化学強化、フロート法、破砕の説明を照合。破片による傷害がなくなるという断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "焼なまし、圧縮・引張残留応力、合わせガラス、ヒートソーク試験を区別。自動車やスマートフォンでの一律の使用を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "強度の目安を同条件の焼なましガラスに対する約4倍とし、傷と荷重への依存を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。断定的な破砕図を除き、13版のローカル表示を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "National Glass Associationの技術資料とヒートソーク試験の資料を参照。試験でリスクが残ることを明記。"
+        }
+      },
+      "summary": "熱強化の残留応力と破砕の説明を修正し、強度比較とヒートソーク試験の限界を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/tempered-glass-mechanism/index.pt.md": {
+      "source": "post/tempered-glass-mechanism/index.md",
+      "sourceHash": "96c9b50cee6ada676e619e5261c4efa1681ed0dfe0cf120fa9223cba3f286956",
+      "translationHash": "5a36e570fbbdf8586e7abb30bd0b33460ee13ed1688809673c3ff0e022a22b4b",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版の熱強化、化学強化、フロート法、破砕の説明を照合。破片による傷害がなくなるという断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "焼なまし、圧縮・引張残留応力、合わせガラス、ヒートソーク試験を区別。自動車やスマートフォンでの一律の使用を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "強度の目安を同条件の焼なましガラスに対する約4倍とし、傷と荷重への依存を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。断定的な破砕図を除き、13版のローカル表示を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "National Glass Associationの技術資料とヒートソーク試験の資料を参照。試験でリスクが残ることを明記。"
+        }
+      },
+      "summary": "熱強化の残留応力と破砕の説明を修正し、強度比較とヒートソーク試験の限界を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/tempered-glass-mechanism/index.ru.md": {
+      "source": "post/tempered-glass-mechanism/index.md",
+      "sourceHash": "96c9b50cee6ada676e619e5261c4efa1681ed0dfe0cf120fa9223cba3f286956",
+      "translationHash": "e152b6207eb7c925d745d6428823cb443e10cf0b2efe981b69c9c89a21430c2b",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版の熱強化、化学強化、フロート法、破砕の説明を照合。破片による傷害がなくなるという断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "焼なまし、圧縮・引張残留応力、合わせガラス、ヒートソーク試験を区別。自動車やスマートフォンでの一律の使用を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "強度の目安を同条件の焼なましガラスに対する約4倍とし、傷と荷重への依存を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。断定的な破砕図を除き、13版のローカル表示を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "National Glass Associationの技術資料とヒートソーク試験の資料を参照。試験でリスクが残ることを明記。"
+        }
+      },
+      "summary": "熱強化の残留応力と破砕の説明を修正し、強度比較とヒートソーク試験の限界を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/tempered-glass-mechanism/index.zh-cn.md": {
+      "source": "post/tempered-glass-mechanism/index.md",
+      "sourceHash": "96c9b50cee6ada676e619e5261c4efa1681ed0dfe0cf120fa9223cba3f286956",
+      "translationHash": "fc2562cdc873fc05653fb17902129534d0935ced359f9e40edcdf4cbe9a22928",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版の熱強化、化学強化、フロート法、破砕の説明を照合。破片による傷害がなくなるという断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "焼なまし、圧縮・引張残留応力、合わせガラス、ヒートソーク試験を区別。自動車やスマートフォンでの一律の使用を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "強度の目安を同条件の焼なましガラスに対する約4倍とし、傷と荷重への依存を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。断定的な破砕図を除き、13版のローカル表示を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "National Glass Associationの技術資料とヒートソーク試験の資料を参照。試験でリスクが残ることを明記。"
+        }
+      },
+      "summary": "熱強化の残留応力と破砕の説明を修正し、強度比較とヒートソーク試験の限界を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/tempered-glass-mechanism/index.zh-tw.md": {
+      "source": "post/tempered-glass-mechanism/index.md",
+      "sourceHash": "96c9b50cee6ada676e619e5261c4efa1681ed0dfe0cf120fa9223cba3f286956",
+      "translationHash": "b55a4e7deb35cb595e4b6c6d3450fc383f0886107984022c0c333fcf3345e8d9",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版の熱強化、化学強化、フロート法、破砕の説明を照合。破片による傷害がなくなるという断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "焼なまし、圧縮・引張残留応力、合わせガラス、ヒートソーク試験を区別。自動車やスマートフォンでの一律の使用を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "強度の目安を同条件の焼なましガラスに対する約4倍とし、傷と荷重への依存を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。断定的な破砕図を除き、13版のローカル表示を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "National Glass Associationの技術資料とヒートソーク試験の資料を参照。試験でリスクが残ることを明記。"
+        }
+      },
+      "summary": "熱強化の残留応力と破砕の説明を修正し、強度比較とヒートソーク試験の限界を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    }
+  }
+}

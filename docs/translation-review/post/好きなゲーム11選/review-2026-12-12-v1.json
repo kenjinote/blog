@@ -1,0 +1,581 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/好きなゲーム11選/index.ar.md": {
+      "source": "post/好きなゲーム11選/index.md",
+      "sourceHash": "401611be2c2395c6c6d49ced86958c38fff39458c0eaa8fc303248b604fd24d1",
+      "translationHash": "73fe3998b82331d956488d874b66f8ce1780c25c4e3c54775ae5ab8c07bb2890",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translated article with Japanese: introduction, three platform sections, all 11 game profiles, personal commentary, and headings. Updated each title/description to include the Game Boy, Super Famicom, and Nintendo Switch coverage; corrected the Pokémon Red/Green developer and publisher attribution."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized console and game titles, platform names, publishers, developers, franchise terms, and game-mechanic descriptions; retained original release-year scope (Japan where applicable)."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations, numerical derivations, or quantitative claims requiring mathematical review appear in this article."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code samples or diagrams appear in this article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the Zelda series reference in the Japanese article and its English counterpart in translated versions. Confirmed link meaning and destination consistency across the bundle."
+        }
+      },
+      "summary": "Proofread the full translation against the Japanese article. Made platform coverage explicit in the title and summary, corrected the Pokémon Red/Green credit line, and aligned the Zelda reference for international readers.",
+      "limitations": [
+        "AI review; no native-language editor has signed off.",
+        "Historical release years and credits were checked against the cited Nintendo, Pokémon, Game Freak, and Japanese game archive sources; personal game preferences remain the author’s opinion.",
+        "Hugo isolated rendering validates route and image output, not native-speaker fluency.",
+        "The rest of the site queue remains incomplete; publication and post-publication verification remain pending."
+      ],
+      "references": [
+        "https://careers.nintendo.com/our-history/",
+        "https://corporate.pokemon.co.jp/en/aboutus/history/",
+        "https://www.gamefreak.co.jp/works/pokemon/page/2/",
+        "https://iwataasks.nintendo.com/interviews/wii/mario25th/2/0/",
+        "https://collection.rcgs.jp/page/PACKAGE0001496",
+        "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Splatoon-2-1173295.html?fromApp=splatoon2",
+        "https://www.nintendo.co.jp/corporate/release/en/2022/220912.html",
+        "https://ja.wikipedia.org/wiki/%E3%82%BC%E3%83%AB%E3%83%80%E3%81%AE%E4%BC%9D%E8%AA%AC%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA%E3%81%AE%E4%BD%9C%E5%93%81%E3%83%BB%E9%96%A2%E9%80%A3%E4%BD%9C%E5%93%81%E3%81%AE%E4%B8%80%E8%A6%A7",
+        "https://en.wikipedia.org/wiki/List_of_The_Legend_of_Zelda_media"
+      ]
+    },
+    "post/好きなゲーム11選/index.de.md": {
+      "source": "post/好きなゲーム11選/index.md",
+      "sourceHash": "401611be2c2395c6c6d49ced86958c38fff39458c0eaa8fc303248b604fd24d1",
+      "translationHash": "6a9d92f5b2c31587b3b2cabfb6b134db0b2c37e76bfa717ac76e56e5d4b3cd17",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translated article with Japanese: introduction, three platform sections, all 11 game profiles, personal commentary, and headings. Updated each title/description to include the Game Boy, Super Famicom, and Nintendo Switch coverage; corrected the Pokémon Red/Green developer and publisher attribution."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized console and game titles, platform names, publishers, developers, franchise terms, and game-mechanic descriptions; retained original release-year scope (Japan where applicable)."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations, numerical derivations, or quantitative claims requiring mathematical review appear in this article."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code samples or diagrams appear in this article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the Zelda series reference in the Japanese article and its English counterpart in translated versions. Confirmed link meaning and destination consistency across the bundle."
+        }
+      },
+      "summary": "Proofread the full translation against the Japanese article. Made platform coverage explicit in the title and summary, corrected the Pokémon Red/Green credit line, and aligned the Zelda reference for international readers.",
+      "limitations": [
+        "AI review; no native-language editor has signed off.",
+        "Historical release years and credits were checked against the cited Nintendo, Pokémon, Game Freak, and Japanese game archive sources; personal game preferences remain the author’s opinion.",
+        "Hugo isolated rendering validates route and image output, not native-speaker fluency.",
+        "The rest of the site queue remains incomplete; publication and post-publication verification remain pending."
+      ],
+      "references": [
+        "https://careers.nintendo.com/our-history/",
+        "https://corporate.pokemon.co.jp/en/aboutus/history/",
+        "https://www.gamefreak.co.jp/works/pokemon/page/2/",
+        "https://iwataasks.nintendo.com/interviews/wii/mario25th/2/0/",
+        "https://collection.rcgs.jp/page/PACKAGE0001496",
+        "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Splatoon-2-1173295.html?fromApp=splatoon2",
+        "https://www.nintendo.co.jp/corporate/release/en/2022/220912.html",
+        "https://ja.wikipedia.org/wiki/%E3%82%BC%E3%83%AB%E3%83%80%E3%81%AE%E4%BC%9D%E8%AA%AC%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA%E3%81%AE%E4%BD%9C%E5%93%81%E3%83%BB%E9%96%A2%E9%80%A3%E4%BD%9C%E5%93%81%E3%81%AE%E4%B8%80%E8%A6%A7",
+        "https://en.wikipedia.org/wiki/List_of_The_Legend_of_Zelda_media"
+      ]
+    },
+    "post/好きなゲーム11選/index.en.md": {
+      "source": "post/好きなゲーム11選/index.md",
+      "sourceHash": "401611be2c2395c6c6d49ced86958c38fff39458c0eaa8fc303248b604fd24d1",
+      "translationHash": "cac6b8a7ef71e84dd292b4475c99badfe88d42377c711ad067f9a256b3bf4595",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translated article with Japanese: introduction, three platform sections, all 11 game profiles, personal commentary, and headings. Updated each title/description to include the Game Boy, Super Famicom, and Nintendo Switch coverage; corrected the Pokémon Red/Green developer and publisher attribution."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized console and game titles, platform names, publishers, developers, franchise terms, and game-mechanic descriptions; retained original release-year scope (Japan where applicable)."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations, numerical derivations, or quantitative claims requiring mathematical review appear in this article."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code samples or diagrams appear in this article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the Zelda series reference in the Japanese article and its English counterpart in translated versions. Confirmed link meaning and destination consistency across the bundle."
+        }
+      },
+      "summary": "Proofread the full translation against the Japanese article. Made platform coverage explicit in the title and summary, corrected the Pokémon Red/Green credit line, and aligned the Zelda reference for international readers.",
+      "limitations": [
+        "AI review; no native-language editor has signed off.",
+        "Historical release years and credits were checked against the cited Nintendo, Pokémon, Game Freak, and Japanese game archive sources; personal game preferences remain the author’s opinion.",
+        "Hugo isolated rendering validates route and image output, not native-speaker fluency.",
+        "The rest of the site queue remains incomplete; publication and post-publication verification remain pending."
+      ],
+      "references": [
+        "https://careers.nintendo.com/our-history/",
+        "https://corporate.pokemon.co.jp/en/aboutus/history/",
+        "https://www.gamefreak.co.jp/works/pokemon/page/2/",
+        "https://iwataasks.nintendo.com/interviews/wii/mario25th/2/0/",
+        "https://collection.rcgs.jp/page/PACKAGE0001496",
+        "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Splatoon-2-1173295.html?fromApp=splatoon2",
+        "https://www.nintendo.co.jp/corporate/release/en/2022/220912.html",
+        "https://ja.wikipedia.org/wiki/%E3%82%BC%E3%83%AB%E3%83%80%E3%81%AE%E4%BC%9D%E8%AA%AC%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA%E3%81%AE%E4%BD%9C%E5%93%81%E3%83%BB%E9%96%A2%E9%80%A3%E4%BD%9C%E5%93%81%E3%81%AE%E4%B8%80%E8%A6%A7",
+        "https://en.wikipedia.org/wiki/List_of_The_Legend_of_Zelda_media"
+      ]
+    },
+    "post/好きなゲーム11選/index.es.md": {
+      "source": "post/好きなゲーム11選/index.md",
+      "sourceHash": "401611be2c2395c6c6d49ced86958c38fff39458c0eaa8fc303248b604fd24d1",
+      "translationHash": "508827b42e466d88617b2e207097cd70428c215f9614e10689c86c24ea748800",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translated article with Japanese: introduction, three platform sections, all 11 game profiles, personal commentary, and headings. Updated each title/description to include the Game Boy, Super Famicom, and Nintendo Switch coverage; corrected the Pokémon Red/Green developer and publisher attribution."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized console and game titles, platform names, publishers, developers, franchise terms, and game-mechanic descriptions; retained original release-year scope (Japan where applicable)."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations, numerical derivations, or quantitative claims requiring mathematical review appear in this article."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code samples or diagrams appear in this article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the Zelda series reference in the Japanese article and its English counterpart in translated versions. Confirmed link meaning and destination consistency across the bundle."
+        }
+      },
+      "summary": "Proofread the full translation against the Japanese article. Made platform coverage explicit in the title and summary, corrected the Pokémon Red/Green credit line, and aligned the Zelda reference for international readers.",
+      "limitations": [
+        "AI review; no native-language editor has signed off.",
+        "Historical release years and credits were checked against the cited Nintendo, Pokémon, Game Freak, and Japanese game archive sources; personal game preferences remain the author’s opinion.",
+        "Hugo isolated rendering validates route and image output, not native-speaker fluency.",
+        "The rest of the site queue remains incomplete; publication and post-publication verification remain pending."
+      ],
+      "references": [
+        "https://careers.nintendo.com/our-history/",
+        "https://corporate.pokemon.co.jp/en/aboutus/history/",
+        "https://www.gamefreak.co.jp/works/pokemon/page/2/",
+        "https://iwataasks.nintendo.com/interviews/wii/mario25th/2/0/",
+        "https://collection.rcgs.jp/page/PACKAGE0001496",
+        "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Splatoon-2-1173295.html?fromApp=splatoon2",
+        "https://www.nintendo.co.jp/corporate/release/en/2022/220912.html",
+        "https://ja.wikipedia.org/wiki/%E3%82%BC%E3%83%AB%E3%83%80%E3%81%AE%E4%BC%9D%E8%AA%AC%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA%E3%81%AE%E4%BD%9C%E5%93%81%E3%83%BB%E9%96%A2%E9%80%A3%E4%BD%9C%E5%93%81%E3%81%AE%E4%B8%80%E8%A6%A7",
+        "https://en.wikipedia.org/wiki/List_of_The_Legend_of_Zelda_media"
+      ]
+    },
+    "post/好きなゲーム11選/index.fr.md": {
+      "source": "post/好きなゲーム11選/index.md",
+      "sourceHash": "401611be2c2395c6c6d49ced86958c38fff39458c0eaa8fc303248b604fd24d1",
+      "translationHash": "e2ed7bcc1c4f6f7ecec5a8865a5b7972a25954022140873e6fe23deff770ef07",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translated article with Japanese: introduction, three platform sections, all 11 game profiles, personal commentary, and headings. Updated each title/description to include the Game Boy, Super Famicom, and Nintendo Switch coverage; corrected the Pokémon Red/Green developer and publisher attribution."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized console and game titles, platform names, publishers, developers, franchise terms, and game-mechanic descriptions; retained original release-year scope (Japan where applicable)."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations, numerical derivations, or quantitative claims requiring mathematical review appear in this article."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code samples or diagrams appear in this article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the Zelda series reference in the Japanese article and its English counterpart in translated versions. Confirmed link meaning and destination consistency across the bundle."
+        }
+      },
+      "summary": "Proofread the full translation against the Japanese article. Made platform coverage explicit in the title and summary, corrected the Pokémon Red/Green credit line, and aligned the Zelda reference for international readers.",
+      "limitations": [
+        "AI review; no native-language editor has signed off.",
+        "Historical release years and credits were checked against the cited Nintendo, Pokémon, Game Freak, and Japanese game archive sources; personal game preferences remain the author’s opinion.",
+        "Hugo isolated rendering validates route and image output, not native-speaker fluency.",
+        "The rest of the site queue remains incomplete; publication and post-publication verification remain pending."
+      ],
+      "references": [
+        "https://careers.nintendo.com/our-history/",
+        "https://corporate.pokemon.co.jp/en/aboutus/history/",
+        "https://www.gamefreak.co.jp/works/pokemon/page/2/",
+        "https://iwataasks.nintendo.com/interviews/wii/mario25th/2/0/",
+        "https://collection.rcgs.jp/page/PACKAGE0001496",
+        "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Splatoon-2-1173295.html?fromApp=splatoon2",
+        "https://www.nintendo.co.jp/corporate/release/en/2022/220912.html",
+        "https://ja.wikipedia.org/wiki/%E3%82%BC%E3%83%AB%E3%83%80%E3%81%AE%E4%BC%9D%E8%AA%AC%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA%E3%81%AE%E4%BD%9C%E5%93%81%E3%83%BB%E9%96%A2%E9%80%A3%E4%BD%9C%E5%93%81%E3%81%AE%E4%B8%80%E8%A6%A7",
+        "https://en.wikipedia.org/wiki/List_of_The_Legend_of_Zelda_media"
+      ]
+    },
+    "post/好きなゲーム11選/index.hi.md": {
+      "source": "post/好きなゲーム11選/index.md",
+      "sourceHash": "401611be2c2395c6c6d49ced86958c38fff39458c0eaa8fc303248b604fd24d1",
+      "translationHash": "e0b1c7cc260ffb92f06da0485f333fae01ea8943a51c7c150bb5edc69beeaf03",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translated article with Japanese: introduction, three platform sections, all 11 game profiles, personal commentary, and headings. Updated each title/description to include the Game Boy, Super Famicom, and Nintendo Switch coverage; corrected the Pokémon Red/Green developer and publisher attribution."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized console and game titles, platform names, publishers, developers, franchise terms, and game-mechanic descriptions; retained original release-year scope (Japan where applicable)."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations, numerical derivations, or quantitative claims requiring mathematical review appear in this article."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code samples or diagrams appear in this article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the Zelda series reference in the Japanese article and its English counterpart in translated versions. Confirmed link meaning and destination consistency across the bundle."
+        }
+      },
+      "summary": "Proofread the full translation against the Japanese article. Made platform coverage explicit in the title and summary, corrected the Pokémon Red/Green credit line, and aligned the Zelda reference for international readers.",
+      "limitations": [
+        "AI review; no native-language editor has signed off.",
+        "Historical release years and credits were checked against the cited Nintendo, Pokémon, Game Freak, and Japanese game archive sources; personal game preferences remain the author’s opinion.",
+        "Hugo isolated rendering validates route and image output, not native-speaker fluency.",
+        "The rest of the site queue remains incomplete; publication and post-publication verification remain pending."
+      ],
+      "references": [
+        "https://careers.nintendo.com/our-history/",
+        "https://corporate.pokemon.co.jp/en/aboutus/history/",
+        "https://www.gamefreak.co.jp/works/pokemon/page/2/",
+        "https://iwataasks.nintendo.com/interviews/wii/mario25th/2/0/",
+        "https://collection.rcgs.jp/page/PACKAGE0001496",
+        "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Splatoon-2-1173295.html?fromApp=splatoon2",
+        "https://www.nintendo.co.jp/corporate/release/en/2022/220912.html",
+        "https://ja.wikipedia.org/wiki/%E3%82%BC%E3%83%AB%E3%83%80%E3%81%AE%E4%BC%9D%E8%AA%AC%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA%E3%81%AE%E4%BD%9C%E5%93%81%E3%83%BB%E9%96%A2%E9%80%A3%E4%BD%9C%E5%93%81%E3%81%AE%E4%B8%80%E8%A6%A7",
+        "https://en.wikipedia.org/wiki/List_of_The_Legend_of_Zelda_media"
+      ]
+    },
+    "post/好きなゲーム11選/index.id.md": {
+      "source": "post/好きなゲーム11選/index.md",
+      "sourceHash": "401611be2c2395c6c6d49ced86958c38fff39458c0eaa8fc303248b604fd24d1",
+      "translationHash": "56b20bd93dbf7236529aeb70737e8cd3a66b3d5bfd262e59a4db1b8ccd0a872e",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translated article with Japanese: introduction, three platform sections, all 11 game profiles, personal commentary, and headings. Updated each title/description to include the Game Boy, Super Famicom, and Nintendo Switch coverage; corrected the Pokémon Red/Green developer and publisher attribution."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized console and game titles, platform names, publishers, developers, franchise terms, and game-mechanic descriptions; retained original release-year scope (Japan where applicable)."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations, numerical derivations, or quantitative claims requiring mathematical review appear in this article."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code samples or diagrams appear in this article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the Zelda series reference in the Japanese article and its English counterpart in translated versions. Confirmed link meaning and destination consistency across the bundle."
+        }
+      },
+      "summary": "Proofread the full translation against the Japanese article. Made platform coverage explicit in the title and summary, corrected the Pokémon Red/Green credit line, and aligned the Zelda reference for international readers.",
+      "limitations": [
+        "AI review; no native-language editor has signed off.",
+        "Historical release years and credits were checked against the cited Nintendo, Pokémon, Game Freak, and Japanese game archive sources; personal game preferences remain the author’s opinion.",
+        "Hugo isolated rendering validates route and image output, not native-speaker fluency.",
+        "The rest of the site queue remains incomplete; publication and post-publication verification remain pending."
+      ],
+      "references": [
+        "https://careers.nintendo.com/our-history/",
+        "https://corporate.pokemon.co.jp/en/aboutus/history/",
+        "https://www.gamefreak.co.jp/works/pokemon/page/2/",
+        "https://iwataasks.nintendo.com/interviews/wii/mario25th/2/0/",
+        "https://collection.rcgs.jp/page/PACKAGE0001496",
+        "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Splatoon-2-1173295.html?fromApp=splatoon2",
+        "https://www.nintendo.co.jp/corporate/release/en/2022/220912.html",
+        "https://ja.wikipedia.org/wiki/%E3%82%BC%E3%83%AB%E3%83%80%E3%81%AE%E4%BC%9D%E8%AA%AC%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA%E3%81%AE%E4%BD%9C%E5%93%81%E3%83%BB%E9%96%A2%E9%80%A3%E4%BD%9C%E5%93%81%E3%81%AE%E4%B8%80%E8%A6%A7",
+        "https://en.wikipedia.org/wiki/List_of_The_Legend_of_Zelda_media"
+      ]
+    },
+    "post/好きなゲーム11選/index.ko.md": {
+      "source": "post/好きなゲーム11選/index.md",
+      "sourceHash": "401611be2c2395c6c6d49ced86958c38fff39458c0eaa8fc303248b604fd24d1",
+      "translationHash": "3afecbe3517f27aa666b71f1b5f4645657db8d354d52abae15dcfa3822212ffb",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translated article with Japanese: introduction, three platform sections, all 11 game profiles, personal commentary, and headings. Updated each title/description to include the Game Boy, Super Famicom, and Nintendo Switch coverage; corrected the Pokémon Red/Green developer and publisher attribution."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized console and game titles, platform names, publishers, developers, franchise terms, and game-mechanic descriptions; retained original release-year scope (Japan where applicable)."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations, numerical derivations, or quantitative claims requiring mathematical review appear in this article."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code samples or diagrams appear in this article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the Zelda series reference in the Japanese article and its English counterpart in translated versions. Confirmed link meaning and destination consistency across the bundle."
+        }
+      },
+      "summary": "Proofread the full translation against the Japanese article. Made platform coverage explicit in the title and summary, corrected the Pokémon Red/Green credit line, and aligned the Zelda reference for international readers.",
+      "limitations": [
+        "AI review; no native-language editor has signed off.",
+        "Historical release years and credits were checked against the cited Nintendo, Pokémon, Game Freak, and Japanese game archive sources; personal game preferences remain the author’s opinion.",
+        "Hugo isolated rendering validates route and image output, not native-speaker fluency.",
+        "The rest of the site queue remains incomplete; publication and post-publication verification remain pending."
+      ],
+      "references": [
+        "https://careers.nintendo.com/our-history/",
+        "https://corporate.pokemon.co.jp/en/aboutus/history/",
+        "https://www.gamefreak.co.jp/works/pokemon/page/2/",
+        "https://iwataasks.nintendo.com/interviews/wii/mario25th/2/0/",
+        "https://collection.rcgs.jp/page/PACKAGE0001496",
+        "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Splatoon-2-1173295.html?fromApp=splatoon2",
+        "https://www.nintendo.co.jp/corporate/release/en/2022/220912.html",
+        "https://ja.wikipedia.org/wiki/%E3%82%BC%E3%83%AB%E3%83%80%E3%81%AE%E4%BC%9D%E8%AA%AC%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA%E3%81%AE%E4%BD%9C%E5%93%81%E3%83%BB%E9%96%A2%E9%80%A3%E4%BD%9C%E5%93%81%E3%81%AE%E4%B8%80%E8%A6%A7",
+        "https://en.wikipedia.org/wiki/List_of_The_Legend_of_Zelda_media"
+      ]
+    },
+    "post/好きなゲーム11選/index.pt.md": {
+      "source": "post/好きなゲーム11選/index.md",
+      "sourceHash": "401611be2c2395c6c6d49ced86958c38fff39458c0eaa8fc303248b604fd24d1",
+      "translationHash": "ed9f6d04120b8afd28252387af202db12b9739eba6519f0f977b2d758a2eb611",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translated article with Japanese: introduction, three platform sections, all 11 game profiles, personal commentary, and headings. Updated each title/description to include the Game Boy, Super Famicom, and Nintendo Switch coverage; corrected the Pokémon Red/Green developer and publisher attribution."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized console and game titles, platform names, publishers, developers, franchise terms, and game-mechanic descriptions; retained original release-year scope (Japan where applicable)."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations, numerical derivations, or quantitative claims requiring mathematical review appear in this article."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code samples or diagrams appear in this article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the Zelda series reference in the Japanese article and its English counterpart in translated versions. Confirmed link meaning and destination consistency across the bundle."
+        }
+      },
+      "summary": "Proofread the full translation against the Japanese article. Made platform coverage explicit in the title and summary, corrected the Pokémon Red/Green credit line, and aligned the Zelda reference for international readers.",
+      "limitations": [
+        "AI review; no native-language editor has signed off.",
+        "Historical release years and credits were checked against the cited Nintendo, Pokémon, Game Freak, and Japanese game archive sources; personal game preferences remain the author’s opinion.",
+        "Hugo isolated rendering validates route and image output, not native-speaker fluency.",
+        "The rest of the site queue remains incomplete; publication and post-publication verification remain pending."
+      ],
+      "references": [
+        "https://careers.nintendo.com/our-history/",
+        "https://corporate.pokemon.co.jp/en/aboutus/history/",
+        "https://www.gamefreak.co.jp/works/pokemon/page/2/",
+        "https://iwataasks.nintendo.com/interviews/wii/mario25th/2/0/",
+        "https://collection.rcgs.jp/page/PACKAGE0001496",
+        "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Splatoon-2-1173295.html?fromApp=splatoon2",
+        "https://www.nintendo.co.jp/corporate/release/en/2022/220912.html",
+        "https://ja.wikipedia.org/wiki/%E3%82%BC%E3%83%AB%E3%83%80%E3%81%AE%E4%BC%9D%E8%AA%AC%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA%E3%81%AE%E4%BD%9C%E5%93%81%E3%83%BB%E9%96%A2%E9%80%A3%E4%BD%9C%E5%93%81%E3%81%AE%E4%B8%80%E8%A6%A7",
+        "https://en.wikipedia.org/wiki/List_of_The_Legend_of_Zelda_media"
+      ]
+    },
+    "post/好きなゲーム11選/index.ru.md": {
+      "source": "post/好きなゲーム11選/index.md",
+      "sourceHash": "401611be2c2395c6c6d49ced86958c38fff39458c0eaa8fc303248b604fd24d1",
+      "translationHash": "1c015ebb0203c3ec479e7bb35af2738cd4dffbadede2cdb5f0cd2870653ebe2d",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translated article with Japanese: introduction, three platform sections, all 11 game profiles, personal commentary, and headings. Updated each title/description to include the Game Boy, Super Famicom, and Nintendo Switch coverage; corrected the Pokémon Red/Green developer and publisher attribution."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized console and game titles, platform names, publishers, developers, franchise terms, and game-mechanic descriptions; retained original release-year scope (Japan where applicable)."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations, numerical derivations, or quantitative claims requiring mathematical review appear in this article."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code samples or diagrams appear in this article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the Zelda series reference in the Japanese article and its English counterpart in translated versions. Confirmed link meaning and destination consistency across the bundle."
+        }
+      },
+      "summary": "Proofread the full translation against the Japanese article. Made platform coverage explicit in the title and summary, corrected the Pokémon Red/Green credit line, and aligned the Zelda reference for international readers.",
+      "limitations": [
+        "AI review; no native-language editor has signed off.",
+        "Historical release years and credits were checked against the cited Nintendo, Pokémon, Game Freak, and Japanese game archive sources; personal game preferences remain the author’s opinion.",
+        "Hugo isolated rendering validates route and image output, not native-speaker fluency.",
+        "The rest of the site queue remains incomplete; publication and post-publication verification remain pending."
+      ],
+      "references": [
+        "https://careers.nintendo.com/our-history/",
+        "https://corporate.pokemon.co.jp/en/aboutus/history/",
+        "https://www.gamefreak.co.jp/works/pokemon/page/2/",
+        "https://iwataasks.nintendo.com/interviews/wii/mario25th/2/0/",
+        "https://collection.rcgs.jp/page/PACKAGE0001496",
+        "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Splatoon-2-1173295.html?fromApp=splatoon2",
+        "https://www.nintendo.co.jp/corporate/release/en/2022/220912.html",
+        "https://ja.wikipedia.org/wiki/%E3%82%BC%E3%83%AB%E3%83%80%E3%81%AE%E4%BC%9D%E8%AA%AC%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA%E3%81%AE%E4%BD%9C%E5%93%81%E3%83%BB%E9%96%A2%E9%80%A3%E4%BD%9C%E5%93%81%E3%81%AE%E4%B8%80%E8%A6%A7",
+        "https://en.wikipedia.org/wiki/List_of_The_Legend_of_Zelda_media"
+      ]
+    },
+    "post/好きなゲーム11選/index.zh-cn.md": {
+      "source": "post/好きなゲーム11選/index.md",
+      "sourceHash": "401611be2c2395c6c6d49ced86958c38fff39458c0eaa8fc303248b604fd24d1",
+      "translationHash": "b74a07a80d858c1880e5dd3f22d10bf91dd4e3207fc576c1b9893b6b3f624f19",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translated article with Japanese: introduction, three platform sections, all 11 game profiles, personal commentary, and headings. Updated each title/description to include the Game Boy, Super Famicom, and Nintendo Switch coverage; corrected the Pokémon Red/Green developer and publisher attribution."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized console and game titles, platform names, publishers, developers, franchise terms, and game-mechanic descriptions; retained original release-year scope (Japan where applicable)."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations, numerical derivations, or quantitative claims requiring mathematical review appear in this article."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code samples or diagrams appear in this article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the Zelda series reference in the Japanese article and its English counterpart in translated versions. Confirmed link meaning and destination consistency across the bundle."
+        }
+      },
+      "summary": "Proofread the full translation against the Japanese article. Made platform coverage explicit in the title and summary, corrected the Pokémon Red/Green credit line, and aligned the Zelda reference for international readers.",
+      "limitations": [
+        "AI review; no native-language editor has signed off.",
+        "Historical release years and credits were checked against the cited Nintendo, Pokémon, Game Freak, and Japanese game archive sources; personal game preferences remain the author’s opinion.",
+        "Hugo isolated rendering validates route and image output, not native-speaker fluency.",
+        "The rest of the site queue remains incomplete; publication and post-publication verification remain pending."
+      ],
+      "references": [
+        "https://careers.nintendo.com/our-history/",
+        "https://corporate.pokemon.co.jp/en/aboutus/history/",
+        "https://www.gamefreak.co.jp/works/pokemon/page/2/",
+        "https://iwataasks.nintendo.com/interviews/wii/mario25th/2/0/",
+        "https://collection.rcgs.jp/page/PACKAGE0001496",
+        "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Splatoon-2-1173295.html?fromApp=splatoon2",
+        "https://www.nintendo.co.jp/corporate/release/en/2022/220912.html",
+        "https://ja.wikipedia.org/wiki/%E3%82%BC%E3%83%AB%E3%83%80%E3%81%AE%E4%BC%9D%E8%AA%AC%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA%E3%81%AE%E4%BD%9C%E5%93%81%E3%83%BB%E9%96%A2%E9%80%A3%E4%BD%9C%E5%93%81%E3%81%AE%E4%B8%80%E8%A6%A7",
+        "https://en.wikipedia.org/wiki/List_of_The_Legend_of_Zelda_media"
+      ]
+    },
+    "post/好きなゲーム11選/index.zh-tw.md": {
+      "source": "post/好きなゲーム11選/index.md",
+      "sourceHash": "401611be2c2395c6c6d49ced86958c38fff39458c0eaa8fc303248b604fd24d1",
+      "translationHash": "54722bbbbe2779b3925f5e0f48dc2740eefe2fcf2b897a3d49fbb8fdb945746a",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translated article with Japanese: introduction, three platform sections, all 11 game profiles, personal commentary, and headings. Updated each title/description to include the Game Boy, Super Famicom, and Nintendo Switch coverage; corrected the Pokémon Red/Green developer and publisher attribution."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized console and game titles, platform names, publishers, developers, franchise terms, and game-mechanic descriptions; retained original release-year scope (Japan where applicable)."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations, numerical derivations, or quantitative claims requiring mathematical review appear in this article."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code samples or diagrams appear in this article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the Zelda series reference in the Japanese article and its English counterpart in translated versions. Confirmed link meaning and destination consistency across the bundle."
+        }
+      },
+      "summary": "Proofread the full translation against the Japanese article. Made platform coverage explicit in the title and summary, corrected the Pokémon Red/Green credit line, and aligned the Zelda reference for international readers.",
+      "limitations": [
+        "AI review; no native-language editor has signed off.",
+        "Historical release years and credits were checked against the cited Nintendo, Pokémon, Game Freak, and Japanese game archive sources; personal game preferences remain the author’s opinion.",
+        "Hugo isolated rendering validates route and image output, not native-speaker fluency.",
+        "The rest of the site queue remains incomplete; publication and post-publication verification remain pending."
+      ],
+      "references": [
+        "https://careers.nintendo.com/our-history/",
+        "https://corporate.pokemon.co.jp/en/aboutus/history/",
+        "https://www.gamefreak.co.jp/works/pokemon/page/2/",
+        "https://iwataasks.nintendo.com/interviews/wii/mario25th/2/0/",
+        "https://collection.rcgs.jp/page/PACKAGE0001496",
+        "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Splatoon-2-1173295.html?fromApp=splatoon2",
+        "https://www.nintendo.co.jp/corporate/release/en/2022/220912.html",
+        "https://ja.wikipedia.org/wiki/%E3%82%BC%E3%83%AB%E3%83%80%E3%81%AE%E4%BC%9D%E8%AA%AC%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA%E3%81%AE%E4%BD%9C%E5%93%81%E3%83%BB%E9%96%A2%E9%80%A3%E4%BD%9C%E5%93%81%E3%81%AE%E4%B8%80%E8%A6%A7",
+        "https://en.wikipedia.org/wiki/List_of_The_Legend_of_Zelda_media"
+      ]
+    }
+  }
+}

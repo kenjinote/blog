@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/theorema-egregium/index.ar.md": {
+      "source": "post/theorema-egregium/index.md",
+      "sourceHash": "78c7cdd085bfeedf2b16544e8c9641117c84b210d1fa68a6a6a4bc2201a118c6",
+      "translationHash": "c5477c36bb85540c130a9ea393fac66fe0f4d884241da4887bcdfe9d55d47c1d",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版で内在的な曲率とピザの例を照合。等長な曲げの仮定と実物のたわみの限界を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "法線断面、主曲率、ガウス曲率、計量の説明を各版で調整。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "K=κ1κ2、球面と円柱の例を確認。主曲率の積と局所等長性を区別して説明。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。各版の曲率分類図と数式をブラウザで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "各版の参照先を確認し、計量と曲率の根拠としてUCLA講義資料を追加。"
+        }
+      },
+      "summary": "曲面の法曲率と計量の説明を整え、ピザの例で定理から導ける範囲を明確化。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/theorema-egregium/index.de.md": {
+      "source": "post/theorema-egregium/index.md",
+      "sourceHash": "78c7cdd085bfeedf2b16544e8c9641117c84b210d1fa68a6a6a4bc2201a118c6",
+      "translationHash": "d75aaab6e6fd1abf5dec4fb734a9775e6038190f0fc158f1b4311e0b5b9cd3b3",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版で内在的な曲率とピザの例を照合。等長な曲げの仮定と実物のたわみの限界を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "法線断面、主曲率、ガウス曲率、計量の説明を各版で調整。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "K=κ1κ2、球面と円柱の例を確認。主曲率の積と局所等長性を区別して説明。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。各版の曲率分類図と数式をブラウザで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "各版の参照先を確認し、計量と曲率の根拠としてUCLA講義資料を追加。"
+        }
+      },
+      "summary": "曲面の法曲率と計量の説明を整え、ピザの例で定理から導ける範囲を明確化。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/theorema-egregium/index.en.md": {
+      "source": "post/theorema-egregium/index.md",
+      "sourceHash": "78c7cdd085bfeedf2b16544e8c9641117c84b210d1fa68a6a6a4bc2201a118c6",
+      "translationHash": "7ecdefc335a420403bb676a2b653bab74f6314703c526c8c9cb045f06c61c9b2",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版で内在的な曲率とピザの例を照合。等長な曲げの仮定と実物のたわみの限界を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "法線断面、主曲率、ガウス曲率、計量の説明を各版で調整。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "K=κ1κ2、球面と円柱の例を確認。主曲率の積と局所等長性を区別して説明。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。各版の曲率分類図と数式をブラウザで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "各版の参照先を確認し、計量と曲率の根拠としてUCLA講義資料を追加。"
+        }
+      },
+      "summary": "曲面の法曲率と計量の説明を整え、ピザの例で定理から導ける範囲を明確化。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/theorema-egregium/index.es.md": {
+      "source": "post/theorema-egregium/index.md",
+      "sourceHash": "78c7cdd085bfeedf2b16544e8c9641117c84b210d1fa68a6a6a4bc2201a118c6",
+      "translationHash": "9843236cbcae5911f661a84a0b76e7b7cc4959ab516c0280229dcb984c311a3d",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版で内在的な曲率とピザの例を照合。等長な曲げの仮定と実物のたわみの限界を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "法線断面、主曲率、ガウス曲率、計量の説明を各版で調整。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "K=κ1κ2、球面と円柱の例を確認。主曲率の積と局所等長性を区別して説明。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。各版の曲率分類図と数式をブラウザで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "各版の参照先を確認し、計量と曲率の根拠としてUCLA講義資料を追加。"
+        }
+      },
+      "summary": "曲面の法曲率と計量の説明を整え、ピザの例で定理から導ける範囲を明確化。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/theorema-egregium/index.fr.md": {
+      "source": "post/theorema-egregium/index.md",
+      "sourceHash": "78c7cdd085bfeedf2b16544e8c9641117c84b210d1fa68a6a6a4bc2201a118c6",
+      "translationHash": "706c9efadc04d5d15f9f06e8f8966b10d6a2e1a0e48669100d949d0710b7da21",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版で内在的な曲率とピザの例を照合。等長な曲げの仮定と実物のたわみの限界を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "法線断面、主曲率、ガウス曲率、計量の説明を各版で調整。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "K=κ1κ2、球面と円柱の例を確認。主曲率の積と局所等長性を区別して説明。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。各版の曲率分類図と数式をブラウザで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "各版の参照先を確認し、計量と曲率の根拠としてUCLA講義資料を追加。"
+        }
+      },
+      "summary": "曲面の法曲率と計量の説明を整え、ピザの例で定理から導ける範囲を明確化。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/theorema-egregium/index.hi.md": {
+      "source": "post/theorema-egregium/index.md",
+      "sourceHash": "78c7cdd085bfeedf2b16544e8c9641117c84b210d1fa68a6a6a4bc2201a118c6",
+      "translationHash": "3e31e9436521df38b2225502eda072671bc990af64d20def1bdc18dac0b9f2ca",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版で内在的な曲率とピザの例を照合。等長な曲げの仮定と実物のたわみの限界を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "法線断面、主曲率、ガウス曲率、計量の説明を各版で調整。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "K=κ1κ2、球面と円柱の例を確認。主曲率の積と局所等長性を区別して説明。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。各版の曲率分類図と数式をブラウザで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "各版の参照先を確認し、計量と曲率の根拠としてUCLA講義資料を追加。"
+        }
+      },
+      "summary": "曲面の法曲率と計量の説明を整え、ピザの例で定理から導ける範囲を明確化。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/theorema-egregium/index.id.md": {
+      "source": "post/theorema-egregium/index.md",
+      "sourceHash": "78c7cdd085bfeedf2b16544e8c9641117c84b210d1fa68a6a6a4bc2201a118c6",
+      "translationHash": "78dea144a0a30a0868ca62ea3330d7930e9955e9769c677e94e94e34399993ed",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版で内在的な曲率とピザの例を照合。等長な曲げの仮定と実物のたわみの限界を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "法線断面、主曲率、ガウス曲率、計量の説明を各版で調整。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "K=κ1κ2、球面と円柱の例を確認。主曲率の積と局所等長性を区別して説明。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。各版の曲率分類図と数式をブラウザで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "各版の参照先を確認し、計量と曲率の根拠としてUCLA講義資料を追加。"
+        }
+      },
+      "summary": "曲面の法曲率と計量の説明を整え、ピザの例で定理から導ける範囲を明確化。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/theorema-egregium/index.ko.md": {
+      "source": "post/theorema-egregium/index.md",
+      "sourceHash": "78c7cdd085bfeedf2b16544e8c9641117c84b210d1fa68a6a6a4bc2201a118c6",
+      "translationHash": "31efd9c2bc8867e0c20d6d09ae8dcd3c7d6a1c5c8a3eb29ef013d81d95603e23",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版で内在的な曲率とピザの例を照合。等長な曲げの仮定と実物のたわみの限界を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "法線断面、主曲率、ガウス曲率、計量の説明を各版で調整。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "K=κ1κ2、球面と円柱の例を確認。主曲率の積と局所等長性を区別して説明。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。各版の曲率分類図と数式をブラウザで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "各版の参照先を確認し、計量と曲率の根拠としてUCLA講義資料を追加。"
+        }
+      },
+      "summary": "曲面の法曲率と計量の説明を整え、ピザの例で定理から導ける範囲を明確化。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/theorema-egregium/index.pt.md": {
+      "source": "post/theorema-egregium/index.md",
+      "sourceHash": "78c7cdd085bfeedf2b16544e8c9641117c84b210d1fa68a6a6a4bc2201a118c6",
+      "translationHash": "26cfbaad5f8ce5a3ccb0bb044df397e71b1a244a2054dec4afcb118f70276b50",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版で内在的な曲率とピザの例を照合。等長な曲げの仮定と実物のたわみの限界を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "法線断面、主曲率、ガウス曲率、計量の説明を各版で調整。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "K=κ1κ2、球面と円柱の例を確認。主曲率の積と局所等長性を区別して説明。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。各版の曲率分類図と数式をブラウザで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "各版の参照先を確認し、計量と曲率の根拠としてUCLA講義資料を追加。"
+        }
+      },
+      "summary": "曲面の法曲率と計量の説明を整え、ピザの例で定理から導ける範囲を明確化。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/theorema-egregium/index.ru.md": {
+      "source": "post/theorema-egregium/index.md",
+      "sourceHash": "78c7cdd085bfeedf2b16544e8c9641117c84b210d1fa68a6a6a4bc2201a118c6",
+      "translationHash": "d731179c8a5ef709ed391163e9c47b25531051745e03a85cd8469441b5a0dbb2",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版で内在的な曲率とピザの例を照合。等長な曲げの仮定と実物のたわみの限界を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "法線断面、主曲率、ガウス曲率、計量の説明を各版で調整。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "K=κ1κ2、球面と円柱の例を確認。主曲率の積と局所等長性を区別して説明。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。各版の曲率分類図と数式をブラウザで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "各版の参照先を確認し、計量と曲率の根拠としてUCLA講義資料を追加。"
+        }
+      },
+      "summary": "曲面の法曲率と計量の説明を整え、ピザの例で定理から導ける範囲を明確化。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/theorema-egregium/index.zh-cn.md": {
+      "source": "post/theorema-egregium/index.md",
+      "sourceHash": "78c7cdd085bfeedf2b16544e8c9641117c84b210d1fa68a6a6a4bc2201a118c6",
+      "translationHash": "58197866f6ccdafd7933095b170162687a922ce63bcd8a6161b78dea975c6936",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版で内在的な曲率とピザの例を照合。等長な曲げの仮定と実物のたわみの限界を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "法線断面、主曲率、ガウス曲率、計量の説明を各版で調整。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "K=κ1κ2、球面と円柱の例を確認。主曲率の積と局所等長性を区別して説明。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。各版の曲率分類図と数式をブラウザで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "各版の参照先を確認し、計量と曲率の根拠としてUCLA講義資料を追加。"
+        }
+      },
+      "summary": "曲面の法曲率と計量の説明を整え、ピザの例で定理から導ける範囲を明確化。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/theorema-egregium/index.zh-tw.md": {
+      "source": "post/theorema-egregium/index.md",
+      "sourceHash": "78c7cdd085bfeedf2b16544e8c9641117c84b210d1fa68a6a6a4bc2201a118c6",
+      "translationHash": "d12a6da0ea09d5e7bf3a44e2d126e4ceba3ac8040bb68b8dd0bf83078f20fcc0",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版で内在的な曲率とピザの例を照合。等長な曲げの仮定と実物のたわみの限界を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "法線断面、主曲率、ガウス曲率、計量の説明を各版で調整。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "K=κ1κ2、球面と円柱の例を確認。主曲率の積と局所等長性を区別して説明。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。各版の曲率分類図と数式をブラウザで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "各版の参照先を確認し、計量と曲率の根拠としてUCLA講義資料を追加。"
+        }
+      },
+      "summary": "曲面の法曲率と計量の説明を整え、ピザの例で定理から導ける範囲を明確化。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    }
+  }
+}

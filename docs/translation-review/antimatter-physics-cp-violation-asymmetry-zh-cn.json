@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/antimatter-physics-cp-violation-asymmetry/index.zh-cn.md": {
+      "source": "post/antimatter-physics-cp-violation-asymmetry/index.md",
+      "sourceHash": "77e7df8eee8e37de10b33bba45b15fa66f30b630fd7678280f1720283a4d6672",
+      "translationHash": "57503220d1dbd3f520744820e957c584517d8f0c1a403c4a5567437261f3096d",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the Simplified Chinese article with the Japanese source across all six chapters and conclusion. All 24 headings and all 15 displayed equations are present; the equations match exactly. Checked the historical dates, experiment conditions, particle terminology, numerical claims, and conceptual descriptions. No translation correction was required.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all six chapters and conclusion, including Dirac/Klein–Gordon difficulties, positron and antiproton discovery, PET, C/P/CP/CPT, Sakharov conditions, CKM/Jarlskog, CERN/ALPHA-g and AMS-02. Key dates and quantitative claims align with the source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Chinese particle-physics terms including 正电子, 反质子, 反氢, 云室, 对产生/对湮灭, 手征性, 重子不对称性, CKM矩阵 and 雅尔斯科格不变量."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "All 15 displayed equations were compared textually with the Japanese source and match exactly, including Dirac/gamma-matrix relations, pair annihilation, CKM matrix and Jarlskog invariant."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "Neither source nor translation contains Mermaid diagrams or executable code."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "Neither the Japanese source nor Simplified Chinese translation contains Markdown links."
+        }
+      },
+      "limitations": [
+        "This is an AI review by Codex, not human editorial or particle-physics review.",
+        "Scientific and historical claims were checked for fidelity to the Japanese source, not independently verified against external references.",
+        "The article has not been publicly deployed; seven other locales for this article and the wider review queue remain open."
+      ]
+    }
+  }
+}

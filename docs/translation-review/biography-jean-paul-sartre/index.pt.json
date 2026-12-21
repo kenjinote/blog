@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-jean-paul-sartre/index.pt.md": {
+      "source": "post/biography-jean-paul-sartre/index.md",
+      "sourceHash": "737c65ba0a9d6b2bfdaf893330e91be829872c67744fbc4410430f8505b7e5ba",
+      "translationHash": "4b0688f147958d6957f9f309aea4f7d74389fe4d2f1e00fed0a7d7d6892fa5a5",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared full locale edition with the Japanese source for chronology, concepts, caveats, and relationships."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked philosophical terms, publication titles, names, and translated concepts for consistent meaning."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "Neither source nor translation contains equations or quantitative reasoning."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "Neither source nor translation contains code samples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All four reference URLs were checked against the Japanese edition and match."
+        }
+      },
+      "summary": "Revised and compared the full translation; corrected dates, philosophical qualifications, relationship framing, political chronology, and award history.",
+      "limitations": [
+        "AI-only review; no independent human or native-speaker proofreading.",
+        "Rendered public pages and external URL availability have not been checked after publication."
+      ]
+    }
+  }
+}

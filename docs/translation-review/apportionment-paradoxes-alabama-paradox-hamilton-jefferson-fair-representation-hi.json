@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/apportionment-paradoxes-alabama-paradox-hamilton-jefferson-fair-representation/index.hi.md": {
+      "source": "post/apportionment-paradoxes-alabama-paradox-hamilton-jefferson-fair-representation/index.ja.md",
+      "sourceHash": "831ced1f165a1bfdea82825d4ac962f9358b4dd21ccd5a3a3a9e776b59506d94",
+      "translationHash": "5c15692b71c28cdae2f65f8d950b4b2a81f0e362cd7566bafd4735dd55098358",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete Hindi article with the Japanese source. Restored the Hamilton algorithm and Vinton history, historical Alabama data, separate population and new-state examples with tables, the theorem proof outline/diagram, and the Arrow comparison. Corrected overbroad monotonicity wording, translated formula annotations, and fixed signpost bounds and priority-value presentation.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Checked the seven source chapters; restored missing algorithm, historical/numerical examples, separate paradox explanations, theorem reasoning, Arrow comparison, and conclusion."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed Hindi terms for lower/upper/exact quota, largest remainder, divisor/signpost/highest-averages methods, house/population monotonicity, consistency, and theorem names."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all five tables, numeric examples, signpost formula and ties, divisor interval, priority formula, Webster quota counterexamples, and theorem conditions; specified the zero-seat interval convention."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams with the source argument flow. No executable code blocks occur in either article."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "Neither article contains Markdown links or HTML anchors."
+        }
+      },
+      "limitations": [
+        "AI review by Codex, not human proofreading; a native Hindi editor and apportionment specialist can refine wording and terminology.",
+        "Historical claims were compared with the Japanese source, not independently fact-checked against outside references.",
+        "This is locale 8 of 12 for this article; 4 locales remain. No public deployment was performed."
+      ]
+    }
+  }
+}

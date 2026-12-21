@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-benjamin-franklin/index.fr.md": {
+      "source": "post/biography-benjamin-franklin/index.md",
+      "sourceHash": "ed94cfe8bcb5bdf695bfb467f33ab39ee01edcae444ca3c25af365ffe8566f6e",
+      "translationHash": "58cbffbf5a4fbabe924a27438c4ab6feb80d5e546327e8a523b2d469c316296a",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete locale edition with the Japanese source: metadata, introduction, all five sections, chronology, caveats, closing, and diagram. Corrected the kite-experiment account; Franklin's role in the Declaration, French alliance, peace treaty, and Constitution; and over-attributed institutional history."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Franklin's roles as printer, natural philosopher, inventor, diplomat, and civic organizer; names and dates for Poor Richard's Almanack, the Declaration, Treaty of Alliance, Treaty of Paris, Library Company of Philadelphia, Academy of Philadelphia, and University of Pennsylvania."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked numerical and chronological claims, including 1706–1790, age 84, the 1752 experiment, 1776/1778/1783/1787 events, and the thirteen virtues. No equations or calculations occur."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code occurs. Reviewed the Mermaid timeline and institutional labels against the prose and rendered it in the staged build for all locale pages."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Reviewed the article's institutional references for biographical claims, kite experiment, inventions, French alliance, autobiography, Library Company history, and the University of Pennsylvania's institutional history; URLs are retained in each locale edition."
+        }
+      },
+      "summary": "AI proofreading of the complete fr Benjamin Franklin edition against the complete Japanese source. Corrected historical overclaims, chronology, institutional attributions, translation wording, and Mermaid labels; reduced Hugo and multilingual checks passed.",
+      "limitations": [
+        "The reviewer is an AI system; no independent native-speaker copyedit is claimed.",
+        "Evidence covers only the exact Japanese source and locale hashes recorded here. Later edits make the corresponding ledger record stale.",
+        "Validation used a reduced build containing this article bundle and repository tags. It is not a full-site build or post-deployment verification."
+      ]
+    }
+  }
+}

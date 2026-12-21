@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/lambda-calculus-functional-programming/index.ar.md": {
+      "source": "post/lambda-calculus-functional-programming/index.md",
+      "sourceHash": "6655daaa4fe6588888fda81e6fa7330936f529b50d03e37f39869196f0104879",
+      "translationHash": "79b454a0435016b8304b0c17334a49b8d2d0fbcb8166976190a5ea8c6f58edde",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳で決定問題、ラムダ計算、Lisp、Haskellの説明を照合。ChurchによるTuringの博士指導の時系列を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "変数捕獲、アルファ・ベータ・イータ変換、固定点、型と命題、IO、必要呼びの用語を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "イータ変換の自由変数条件、Yのベータ同値と評価順序、単純型の自己適用制限、カリー＝ハワードの適用範囲を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全13版のPython例を実行し2+3=5を確認。Scheme形式とCommon Lispの差を明記。HaskellとLisp例は構文を照合、実行環境は未導入。図と数式をEdgeで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "StanfordとInternet Encyclopedia of Philosophyを参照。AWS Lambdaへの誤リンクを除去。54件のサイト内パスが全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "変数捕獲、イータ変換、Yの評価順序、型とIOの説明を修正。Lisp方言とHaskellの必要呼びを明記し、AWSへの誤リンクを除去。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。",
+        "LispとHaskellの実行環境は未導入。"
+      ]
+    },
+    "post/lambda-calculus-functional-programming/index.de.md": {
+      "source": "post/lambda-calculus-functional-programming/index.md",
+      "sourceHash": "6655daaa4fe6588888fda81e6fa7330936f529b50d03e37f39869196f0104879",
+      "translationHash": "b9cf6d15621f1ad52d007f648138d3dde16475c104728873fc357ad5e9689042",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳で決定問題、ラムダ計算、Lisp、Haskellの説明を照合。ChurchによるTuringの博士指導の時系列を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "変数捕獲、アルファ・ベータ・イータ変換、固定点、型と命題、IO、必要呼びの用語を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "イータ変換の自由変数条件、Yのベータ同値と評価順序、単純型の自己適用制限、カリー＝ハワードの適用範囲を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全13版のPython例を実行し2+3=5を確認。Scheme形式とCommon Lispの差を明記。HaskellとLisp例は構文を照合、実行環境は未導入。図と数式をEdgeで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "StanfordとInternet Encyclopedia of Philosophyを参照。AWS Lambdaへの誤リンクを除去。54件のサイト内パスが全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "変数捕獲、イータ変換、Yの評価順序、型とIOの説明を修正。Lisp方言とHaskellの必要呼びを明記し、AWSへの誤リンクを除去。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。",
+        "LispとHaskellの実行環境は未導入。"
+      ]
+    },
+    "post/lambda-calculus-functional-programming/index.en.md": {
+      "source": "post/lambda-calculus-functional-programming/index.md",
+      "sourceHash": "6655daaa4fe6588888fda81e6fa7330936f529b50d03e37f39869196f0104879",
+      "translationHash": "fb94a664b1b3e0f90b97da4c8810d49a49949d894b770e6572a08de9dd240e8c",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳で決定問題、ラムダ計算、Lisp、Haskellの説明を照合。ChurchによるTuringの博士指導の時系列を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "変数捕獲、アルファ・ベータ・イータ変換、固定点、型と命題、IO、必要呼びの用語を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "イータ変換の自由変数条件、Yのベータ同値と評価順序、単純型の自己適用制限、カリー＝ハワードの適用範囲を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全13版のPython例を実行し2+3=5を確認。Scheme形式とCommon Lispの差を明記。HaskellとLisp例は構文を照合、実行環境は未導入。図と数式をEdgeで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "StanfordとInternet Encyclopedia of Philosophyを参照。AWS Lambdaへの誤リンクを除去。54件のサイト内パスが全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "変数捕獲、イータ変換、Yの評価順序、型とIOの説明を修正。Lisp方言とHaskellの必要呼びを明記し、AWSへの誤リンクを除去。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。",
+        "LispとHaskellの実行環境は未導入。"
+      ]
+    },
+    "post/lambda-calculus-functional-programming/index.es.md": {
+      "source": "post/lambda-calculus-functional-programming/index.md",
+      "sourceHash": "6655daaa4fe6588888fda81e6fa7330936f529b50d03e37f39869196f0104879",
+      "translationHash": "32a50e65a2fb62569141345d4a08a03e5956bac94ddd1e21f6e8d93cdf559d47",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳で決定問題、ラムダ計算、Lisp、Haskellの説明を照合。ChurchによるTuringの博士指導の時系列を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "変数捕獲、アルファ・ベータ・イータ変換、固定点、型と命題、IO、必要呼びの用語を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "イータ変換の自由変数条件、Yのベータ同値と評価順序、単純型の自己適用制限、カリー＝ハワードの適用範囲を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全13版のPython例を実行し2+3=5を確認。Scheme形式とCommon Lispの差を明記。HaskellとLisp例は構文を照合、実行環境は未導入。図と数式をEdgeで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "StanfordとInternet Encyclopedia of Philosophyを参照。AWS Lambdaへの誤リンクを除去。54件のサイト内パスが全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "変数捕獲、イータ変換、Yの評価順序、型とIOの説明を修正。Lisp方言とHaskellの必要呼びを明記し、AWSへの誤リンクを除去。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。",
+        "LispとHaskellの実行環境は未導入。"
+      ]
+    },
+    "post/lambda-calculus-functional-programming/index.fr.md": {
+      "source": "post/lambda-calculus-functional-programming/index.md",
+      "sourceHash": "6655daaa4fe6588888fda81e6fa7330936f529b50d03e37f39869196f0104879",
+      "translationHash": "e0b7aa7b0f2d9ded4fc60566139a4a4b2a08b6d06351ae5119abc8713e0385d0",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳で決定問題、ラムダ計算、Lisp、Haskellの説明を照合。ChurchによるTuringの博士指導の時系列を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "変数捕獲、アルファ・ベータ・イータ変換、固定点、型と命題、IO、必要呼びの用語を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "イータ変換の自由変数条件、Yのベータ同値と評価順序、単純型の自己適用制限、カリー＝ハワードの適用範囲を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全13版のPython例を実行し2+3=5を確認。Scheme形式とCommon Lispの差を明記。HaskellとLisp例は構文を照合、実行環境は未導入。図と数式をEdgeで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "StanfordとInternet Encyclopedia of Philosophyを参照。AWS Lambdaへの誤リンクを除去。54件のサイト内パスが全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "変数捕獲、イータ変換、Yの評価順序、型とIOの説明を修正。Lisp方言とHaskellの必要呼びを明記し、AWSへの誤リンクを除去。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。",
+        "LispとHaskellの実行環境は未導入。"
+      ]
+    },
+    "post/lambda-calculus-functional-programming/index.hi.md": {
+      "source": "post/lambda-calculus-functional-programming/index.md",
+      "sourceHash": "6655daaa4fe6588888fda81e6fa7330936f529b50d03e37f39869196f0104879",
+      "translationHash": "a73638bb9e3aee95308db5e7ae51d650b98de29f8f53e8fb9e7f44a960903857",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳で決定問題、ラムダ計算、Lisp、Haskellの説明を照合。ChurchによるTuringの博士指導の時系列を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "変数捕獲、アルファ・ベータ・イータ変換、固定点、型と命題、IO、必要呼びの用語を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "イータ変換の自由変数条件、Yのベータ同値と評価順序、単純型の自己適用制限、カリー＝ハワードの適用範囲を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全13版のPython例を実行し2+3=5を確認。Scheme形式とCommon Lispの差を明記。HaskellとLisp例は構文を照合、実行環境は未導入。図と数式をEdgeで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "StanfordとInternet Encyclopedia of Philosophyを参照。AWS Lambdaへの誤リンクを除去。54件のサイト内パスが全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "変数捕獲、イータ変換、Yの評価順序、型とIOの説明を修正。Lisp方言とHaskellの必要呼びを明記し、AWSへの誤リンクを除去。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。",
+        "LispとHaskellの実行環境は未導入。"
+      ]
+    },
+    "post/lambda-calculus-functional-programming/index.id.md": {
+      "source": "post/lambda-calculus-functional-programming/index.md",
+      "sourceHash": "6655daaa4fe6588888fda81e6fa7330936f529b50d03e37f39869196f0104879",
+      "translationHash": "242623bf64a42629b3c2b9ab23031bf89c1ae6ac8360ba07c7242f02e2372e4f",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳で決定問題、ラムダ計算、Lisp、Haskellの説明を照合。ChurchによるTuringの博士指導の時系列を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "変数捕獲、アルファ・ベータ・イータ変換、固定点、型と命題、IO、必要呼びの用語を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "イータ変換の自由変数条件、Yのベータ同値と評価順序、単純型の自己適用制限、カリー＝ハワードの適用範囲を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全13版のPython例を実行し2+3=5を確認。Scheme形式とCommon Lispの差を明記。HaskellとLisp例は構文を照合、実行環境は未導入。図と数式をEdgeで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "StanfordとInternet Encyclopedia of Philosophyを参照。AWS Lambdaへの誤リンクを除去。54件のサイト内パスが全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "変数捕獲、イータ変換、Yの評価順序、型とIOの説明を修正。Lisp方言とHaskellの必要呼びを明記し、AWSへの誤リンクを除去。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。",
+        "LispとHaskellの実行環境は未導入。"
+      ]
+    },
+    "post/lambda-calculus-functional-programming/index.ko.md": {
+      "source": "post/lambda-calculus-functional-programming/index.md",
+      "sourceHash": "6655daaa4fe6588888fda81e6fa7330936f529b50d03e37f39869196f0104879",
+      "translationHash": "925b3da74479fbd7e4cfc544c25b2c35d8b1d68eda983d03b90bac348c8f9027",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳で決定問題、ラムダ計算、Lisp、Haskellの説明を照合。ChurchによるTuringの博士指導の時系列を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "変数捕獲、アルファ・ベータ・イータ変換、固定点、型と命題、IO、必要呼びの用語を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "イータ変換の自由変数条件、Yのベータ同値と評価順序、単純型の自己適用制限、カリー＝ハワードの適用範囲を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全13版のPython例を実行し2+3=5を確認。Scheme形式とCommon Lispの差を明記。HaskellとLisp例は構文を照合、実行環境は未導入。図と数式をEdgeで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "StanfordとInternet Encyclopedia of Philosophyを参照。AWS Lambdaへの誤リンクを除去。54件のサイト内パスが全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "変数捕獲、イータ変換、Yの評価順序、型とIOの説明を修正。Lisp方言とHaskellの必要呼びを明記し、AWSへの誤リンクを除去。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。",
+        "LispとHaskellの実行環境は未導入。"
+      ]
+    },
+    "post/lambda-calculus-functional-programming/index.pt.md": {
+      "source": "post/lambda-calculus-functional-programming/index.md",
+      "sourceHash": "6655daaa4fe6588888fda81e6fa7330936f529b50d03e37f39869196f0104879",
+      "translationHash": "75c6c5cf60306485d14982f3d29324ef6699baf83588957f5ec5e22c35252969",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳で決定問題、ラムダ計算、Lisp、Haskellの説明を照合。ChurchによるTuringの博士指導の時系列を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "変数捕獲、アルファ・ベータ・イータ変換、固定点、型と命題、IO、必要呼びの用語を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "イータ変換の自由変数条件、Yのベータ同値と評価順序、単純型の自己適用制限、カリー＝ハワードの適用範囲を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全13版のPython例を実行し2+3=5を確認。Scheme形式とCommon Lispの差を明記。HaskellとLisp例は構文を照合、実行環境は未導入。図と数式をEdgeで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "StanfordとInternet Encyclopedia of Philosophyを参照。AWS Lambdaへの誤リンクを除去。54件のサイト内パスが全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "変数捕獲、イータ変換、Yの評価順序、型とIOの説明を修正。Lisp方言とHaskellの必要呼びを明記し、AWSへの誤リンクを除去。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。",
+        "LispとHaskellの実行環境は未導入。"
+      ]
+    },
+    "post/lambda-calculus-functional-programming/index.ru.md": {
+      "source": "post/lambda-calculus-functional-programming/index.md",
+      "sourceHash": "6655daaa4fe6588888fda81e6fa7330936f529b50d03e37f39869196f0104879",
+      "translationHash": "7e2e0af8b31c6d6aaabf18ff59adeaea0e2773ce43513da6dd73d712ecd9c0d6",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳で決定問題、ラムダ計算、Lisp、Haskellの説明を照合。ChurchによるTuringの博士指導の時系列を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "変数捕獲、アルファ・ベータ・イータ変換、固定点、型と命題、IO、必要呼びの用語を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "イータ変換の自由変数条件、Yのベータ同値と評価順序、単純型の自己適用制限、カリー＝ハワードの適用範囲を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全13版のPython例を実行し2+3=5を確認。Scheme形式とCommon Lispの差を明記。HaskellとLisp例は構文を照合、実行環境は未導入。図と数式をEdgeで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "StanfordとInternet Encyclopedia of Philosophyを参照。AWS Lambdaへの誤リンクを除去。54件のサイト内パスが全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "変数捕獲、イータ変換、Yの評価順序、型とIOの説明を修正。Lisp方言とHaskellの必要呼びを明記し、AWSへの誤リンクを除去。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。",
+        "LispとHaskellの実行環境は未導入。"
+      ]
+    },
+    "post/lambda-calculus-functional-programming/index.zh-cn.md": {
+      "source": "post/lambda-calculus-functional-programming/index.md",
+      "sourceHash": "6655daaa4fe6588888fda81e6fa7330936f529b50d03e37f39869196f0104879",
+      "translationHash": "39af068f0b8f08c679666d0a17079eecd3c8d75512bd14c542f3c91a288c7f4e",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳で決定問題、ラムダ計算、Lisp、Haskellの説明を照合。ChurchによるTuringの博士指導の時系列を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "変数捕獲、アルファ・ベータ・イータ変換、固定点、型と命題、IO、必要呼びの用語を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "イータ変換の自由変数条件、Yのベータ同値と評価順序、単純型の自己適用制限、カリー＝ハワードの適用範囲を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全13版のPython例を実行し2+3=5を確認。Scheme形式とCommon Lispの差を明記。HaskellとLisp例は構文を照合、実行環境は未導入。図と数式をEdgeで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "StanfordとInternet Encyclopedia of Philosophyを参照。AWS Lambdaへの誤リンクを除去。54件のサイト内パスが全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "変数捕獲、イータ変換、Yの評価順序、型とIOの説明を修正。Lisp方言とHaskellの必要呼びを明記し、AWSへの誤リンクを除去。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。",
+        "LispとHaskellの実行環境は未導入。"
+      ]
+    },
+    "post/lambda-calculus-functional-programming/index.zh-tw.md": {
+      "source": "post/lambda-calculus-functional-programming/index.md",
+      "sourceHash": "6655daaa4fe6588888fda81e6fa7330936f529b50d03e37f39869196f0104879",
+      "translationHash": "82031cd6edda6ae2cb70bf807e9aec6f5cdc2528c6d3208040bc0cf1ab4d84b5",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳で決定問題、ラムダ計算、Lisp、Haskellの説明を照合。ChurchによるTuringの博士指導の時系列を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "変数捕獲、アルファ・ベータ・イータ変換、固定点、型と命題、IO、必要呼びの用語を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "イータ変換の自由変数条件、Yのベータ同値と評価順序、単純型の自己適用制限、カリー＝ハワードの適用範囲を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全13版のPython例を実行し2+3=5を確認。Scheme形式とCommon Lispの差を明記。HaskellとLisp例は構文を照合、実行環境は未導入。図と数式をEdgeで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "StanfordとInternet Encyclopedia of Philosophyを参照。AWS Lambdaへの誤リンクを除去。54件のサイト内パスが全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "変数捕獲、イータ変換、Yの評価順序、型とIOの説明を修正。Lisp方言とHaskellの必要呼びを明記し、AWSへの誤リンクを除去。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。",
+        "LispとHaskellの実行環境は未導入。"
+      ]
+    }
+  }
+}

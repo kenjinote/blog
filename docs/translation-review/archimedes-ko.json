@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/archimedes/index.ko.md": {
+      "source": "post/archimedes/index.md",
+      "sourceHash": "0449602debb7255e979416381d469f337357bb841f92befd6c0f5e4a4d7dbf9a",
+      "translationHash": "3ec45aa5a6c86db4d90e2e567a049feaf2b07724a074f526e94eece479c67246",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared all six Korean chapters against the Japanese source, including terminology, formulas, diagrams, and links. Corrected the crown-purity wording, “do not disturb” quote, cylinder base-area count, and scientific estimate wording; removed an untranslated English parenthetical and added a localized first-mention link.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all six chapters and 12 subsections; the biography, mathematics, physics, engineering, and conclusion are present."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Korean terms for exhaustion method, sphere/cylinder geometry, parabolic segment, Archimedean solids, buoyancy, lever, and center of gravity."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared pi bounds, sphere/cylinder volume and total surface formulas, geometric series, and numeric claims; both Mermaid diagrams and all equation blocks match."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams with source concepts. Neither article contains executable code."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Removed leftover English link label, added localized first-mention link, and verified localized Archimedes, Newton, Leibniz, and Descartes links resolve to Korean bundles."
+        }
+      },
+      "limitations": [
+        "AI review by Codex, not human proofreading. A native Korean editor and mathematics historian may refine prose and terminology.",
+        "Claims were compared with the supplied Japanese source, not independently fact-checked against outside references.",
+        "This is locale 8 of 12 for this article; 4 locales remain. No publication or deployment verification was performed."
+      ]
+    }
+  }
+}

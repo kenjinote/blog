@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-konosuke-matsushita/index.zh-tw.md": {
+      "source": "post/biography-konosuke-matsushita/index.md",
+      "sourceHash": "9ee17ed1491e131955ca542421c7e2612e95d1c432195e9266763b2eb4d6320c",
+      "translationHash": "098d010fb8d951628f8393835e88aa1efe5c0b4148dda4421edf50143f3483d2",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete edition and conceptual diagram with Japanese; clarified that GHQ ordered resignation from company leadership and reversed that order in 1947."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Corrected the product name 改良アタッチメントプラグ as an improved attachment plug rather than a socket; rendered 二灯用差込みプラグ as a two-lamp plug. Reframed 産業報国 as service to society through industry and described the Shōwa-era economic crisis."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations or mathematical derivations appear."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The Mermaid diagram is conceptual; no executable code appears."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "Neither edition contains inline links; no link destinations require comparison."
+        }
+      },
+      "summary": "Reviewed the complete Chinese translation against Japanese and Panasonic primary history; corrected postwar wording and plug-versus-socket product terminology.",
+      "limitations": [
+        "AI-only review; no independent Traditional Chinese native-speaker or Matsushita historian review.",
+        "Public rendering and external verification remain pending."
+      ]
+    }
+  }
+}

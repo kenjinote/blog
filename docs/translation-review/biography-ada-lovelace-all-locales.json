@@ -1,0 +1,453 @@
+{
+  "version": 1,
+  "article": "post/biography-ada-lovelace",
+  "sourceLocale": "default",
+  "reviewedAt": "2026-11-26",
+  "reviewer": "Codex (AI)",
+  "reviews": {
+    "post/biography-ada-lovelace/index.ar.md": {
+      "source": "post/biography-ada-lovelace/index.md",
+      "sourceHash": "378011920671fee38c462e4a2de8f53729fd79f87d7962ee41a4f35117d4bdef",
+      "translationHash": "537eac3032edaeedb4c50568c7999689fe6ff80535dacd2589adaad3a3e4e1b3",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the ar edition with the Japanese source across the introduction, article structure, translation-and-notes account, Note G, the interpretation of symbolic computation, Ada language/Ada Lovelace Day statements, and conclusion. Corrected the unsupported “first programmer” certainty, the claimed 20,000-word/three-times note length, the alleged bug-free program/conditional branching/perfect simulation, and oversimplified statements about Babbage. Checked that the Mermaid explanations preserve the source meaning. Full prose remains AI-reviewed and is not a substitute for specialist historical peer review."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized names and technical terms for Analytical Engine, Difference Engine, Note G, Bernoulli numbers, execution trace, programming, symbolic representation, Ada, and Ada Lovelace Day. Updated the language title and description to avoid stating a debated attribution as fact."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Reviewed the Bernoulli-number algorithm claim and mathematical terminology. The article supplies no formula or worked numeric values to recalculate; no quantitative derivation is presented. Removed the unsupported exact word-count claim and avoided inferring modern conditionals from the historical table."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable source code is present. Inspected both Mermaid diagrams and their fenced blocks; Hugo rendered the article in all 12 translation locales."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the Oxford mathematics-history project and Mathematical Association of America pages on the attribution debate and Note G interpretation, the Computer History Museum biography/history pages, and the Ada Lovelace Day organizer date page. Citations are attached to the relevant translated claims; all references use HTTPS."
+        }
+      },
+      "summary": "AI proofreading recorded for the ar Ada Lovelace edition against the corrected Japanese source. Corrected disputed historical claims, metadata, technical framing, and citations, then verified the rendered multilingual article and reciprocal links.",
+      "limitations": [
+        "Reviewer is an AI system; no independent native-speaker copyedit is claimed.",
+        "Evidence applies only to the exact Japanese source and translation hashes recorded; any later edit invalidates this record.",
+        "Historical attribution around Note G and the “first programmer” label remains debated; the article now states this explicitly.",
+        "The linked institutional and scholarly summaries were checked; this review is not a full collation against the original 1843 publication or all archival manuscripts."
+      ]
+    },
+    "post/biography-ada-lovelace/index.de.md": {
+      "source": "post/biography-ada-lovelace/index.md",
+      "sourceHash": "378011920671fee38c462e4a2de8f53729fd79f87d7962ee41a4f35117d4bdef",
+      "translationHash": "e431115f883c132bb43dafd1e2a1e98692799ddbead262c413a92ac5aa6477c6",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the de edition with the Japanese source across the introduction, article structure, translation-and-notes account, Note G, the interpretation of symbolic computation, Ada language/Ada Lovelace Day statements, and conclusion. Corrected the unsupported “first programmer” certainty, the claimed 20,000-word/three-times note length, the alleged bug-free program/conditional branching/perfect simulation, and oversimplified statements about Babbage. Checked that the Mermaid explanations preserve the source meaning. Full prose remains AI-reviewed and is not a substitute for specialist historical peer review."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized names and technical terms for Analytical Engine, Difference Engine, Note G, Bernoulli numbers, execution trace, programming, symbolic representation, Ada, and Ada Lovelace Day. Updated the language title and description to avoid stating a debated attribution as fact."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Reviewed the Bernoulli-number algorithm claim and mathematical terminology. The article supplies no formula or worked numeric values to recalculate; no quantitative derivation is presented. Removed the unsupported exact word-count claim and avoided inferring modern conditionals from the historical table."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable source code is present. Inspected both Mermaid diagrams and their fenced blocks; Hugo rendered the article in all 12 translation locales."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the Oxford mathematics-history project and Mathematical Association of America pages on the attribution debate and Note G interpretation, the Computer History Museum biography/history pages, and the Ada Lovelace Day organizer date page. Citations are attached to the relevant translated claims; all references use HTTPS."
+        }
+      },
+      "summary": "AI proofreading recorded for the de Ada Lovelace edition against the corrected Japanese source. Corrected disputed historical claims, metadata, technical framing, and citations, then verified the rendered multilingual article and reciprocal links.",
+      "limitations": [
+        "Reviewer is an AI system; no independent native-speaker copyedit is claimed.",
+        "Evidence applies only to the exact Japanese source and translation hashes recorded; any later edit invalidates this record.",
+        "Historical attribution around Note G and the “first programmer” label remains debated; the article now states this explicitly.",
+        "The linked institutional and scholarly summaries were checked; this review is not a full collation against the original 1843 publication or all archival manuscripts."
+      ]
+    },
+    "post/biography-ada-lovelace/index.en.md": {
+      "source": "post/biography-ada-lovelace/index.md",
+      "sourceHash": "378011920671fee38c462e4a2de8f53729fd79f87d7962ee41a4f35117d4bdef",
+      "translationHash": "785aefabe59d5357e7e9bf4ffd582a3bd5469a63103158140c2758f9205d83c7",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the en edition with the Japanese source across the introduction, article structure, translation-and-notes account, Note G, the interpretation of symbolic computation, Ada language/Ada Lovelace Day statements, and conclusion. Corrected the unsupported “first programmer” certainty, the claimed 20,000-word/three-times note length, the alleged bug-free program/conditional branching/perfect simulation, and oversimplified statements about Babbage. Checked that the Mermaid explanations preserve the source meaning. Full prose remains AI-reviewed and is not a substitute for specialist historical peer review."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized names and technical terms for Analytical Engine, Difference Engine, Note G, Bernoulli numbers, execution trace, programming, symbolic representation, Ada, and Ada Lovelace Day. Updated the language title and description to avoid stating a debated attribution as fact."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Reviewed the Bernoulli-number algorithm claim and mathematical terminology. The article supplies no formula or worked numeric values to recalculate; no quantitative derivation is presented. Removed the unsupported exact word-count claim and avoided inferring modern conditionals from the historical table."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable source code is present. Inspected both Mermaid diagrams and their fenced blocks; Hugo rendered the article in all 12 translation locales."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the Oxford mathematics-history project and Mathematical Association of America pages on the attribution debate and Note G interpretation, the Computer History Museum biography/history pages, and the Ada Lovelace Day organizer date page. Citations are attached to the relevant translated claims; all references use HTTPS."
+        }
+      },
+      "summary": "AI proofreading recorded for the en Ada Lovelace edition against the corrected Japanese source. Corrected disputed historical claims, metadata, technical framing, and citations, then verified the rendered multilingual article and reciprocal links.",
+      "limitations": [
+        "Reviewer is an AI system; no independent native-speaker copyedit is claimed.",
+        "Evidence applies only to the exact Japanese source and translation hashes recorded; any later edit invalidates this record.",
+        "Historical attribution around Note G and the “first programmer” label remains debated; the article now states this explicitly.",
+        "The linked institutional and scholarly summaries were checked; this review is not a full collation against the original 1843 publication or all archival manuscripts."
+      ]
+    },
+    "post/biography-ada-lovelace/index.es.md": {
+      "source": "post/biography-ada-lovelace/index.md",
+      "sourceHash": "378011920671fee38c462e4a2de8f53729fd79f87d7962ee41a4f35117d4bdef",
+      "translationHash": "48c7a4636fc75cc6c0151f3b5507045adbbfd808fdf73a4186a8b91ac547fb8f",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the es edition with the Japanese source across the introduction, article structure, translation-and-notes account, Note G, the interpretation of symbolic computation, Ada language/Ada Lovelace Day statements, and conclusion. Corrected the unsupported “first programmer” certainty, the claimed 20,000-word/three-times note length, the alleged bug-free program/conditional branching/perfect simulation, and oversimplified statements about Babbage. Checked that the Mermaid explanations preserve the source meaning. Full prose remains AI-reviewed and is not a substitute for specialist historical peer review."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized names and technical terms for Analytical Engine, Difference Engine, Note G, Bernoulli numbers, execution trace, programming, symbolic representation, Ada, and Ada Lovelace Day. Updated the language title and description to avoid stating a debated attribution as fact."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Reviewed the Bernoulli-number algorithm claim and mathematical terminology. The article supplies no formula or worked numeric values to recalculate; no quantitative derivation is presented. Removed the unsupported exact word-count claim and avoided inferring modern conditionals from the historical table."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable source code is present. Inspected both Mermaid diagrams and their fenced blocks; Hugo rendered the article in all 12 translation locales."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the Oxford mathematics-history project and Mathematical Association of America pages on the attribution debate and Note G interpretation, the Computer History Museum biography/history pages, and the Ada Lovelace Day organizer date page. Citations are attached to the relevant translated claims; all references use HTTPS."
+        }
+      },
+      "summary": "AI proofreading recorded for the es Ada Lovelace edition against the corrected Japanese source. Corrected disputed historical claims, metadata, technical framing, and citations, then verified the rendered multilingual article and reciprocal links.",
+      "limitations": [
+        "Reviewer is an AI system; no independent native-speaker copyedit is claimed.",
+        "Evidence applies only to the exact Japanese source and translation hashes recorded; any later edit invalidates this record.",
+        "Historical attribution around Note G and the “first programmer” label remains debated; the article now states this explicitly.",
+        "The linked institutional and scholarly summaries were checked; this review is not a full collation against the original 1843 publication or all archival manuscripts."
+      ]
+    },
+    "post/biography-ada-lovelace/index.fr.md": {
+      "source": "post/biography-ada-lovelace/index.md",
+      "sourceHash": "378011920671fee38c462e4a2de8f53729fd79f87d7962ee41a4f35117d4bdef",
+      "translationHash": "bf8e9a3e3d61aedee316dd8da7b2599f1df8bfef4b74ca9bf0429f082c5d53f4",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the fr edition with the Japanese source across the introduction, article structure, translation-and-notes account, Note G, the interpretation of symbolic computation, Ada language/Ada Lovelace Day statements, and conclusion. Corrected the unsupported “first programmer” certainty, the claimed 20,000-word/three-times note length, the alleged bug-free program/conditional branching/perfect simulation, and oversimplified statements about Babbage. Checked that the Mermaid explanations preserve the source meaning. Full prose remains AI-reviewed and is not a substitute for specialist historical peer review."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized names and technical terms for Analytical Engine, Difference Engine, Note G, Bernoulli numbers, execution trace, programming, symbolic representation, Ada, and Ada Lovelace Day. Updated the language title and description to avoid stating a debated attribution as fact."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Reviewed the Bernoulli-number algorithm claim and mathematical terminology. The article supplies no formula or worked numeric values to recalculate; no quantitative derivation is presented. Removed the unsupported exact word-count claim and avoided inferring modern conditionals from the historical table."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable source code is present. Inspected both Mermaid diagrams and their fenced blocks; Hugo rendered the article in all 12 translation locales."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the Oxford mathematics-history project and Mathematical Association of America pages on the attribution debate and Note G interpretation, the Computer History Museum biography/history pages, and the Ada Lovelace Day organizer date page. Citations are attached to the relevant translated claims; all references use HTTPS."
+        }
+      },
+      "summary": "AI proofreading recorded for the fr Ada Lovelace edition against the corrected Japanese source. Corrected disputed historical claims, metadata, technical framing, and citations, then verified the rendered multilingual article and reciprocal links.",
+      "limitations": [
+        "Reviewer is an AI system; no independent native-speaker copyedit is claimed.",
+        "Evidence applies only to the exact Japanese source and translation hashes recorded; any later edit invalidates this record.",
+        "Historical attribution around Note G and the “first programmer” label remains debated; the article now states this explicitly.",
+        "The linked institutional and scholarly summaries were checked; this review is not a full collation against the original 1843 publication or all archival manuscripts."
+      ]
+    },
+    "post/biography-ada-lovelace/index.hi.md": {
+      "source": "post/biography-ada-lovelace/index.md",
+      "sourceHash": "378011920671fee38c462e4a2de8f53729fd79f87d7962ee41a4f35117d4bdef",
+      "translationHash": "a60a1fc3bb068b138f803a2dff1f1fba1653e2dde92e694e4915d8d4129e0193",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the hi edition with the Japanese source across the introduction, article structure, translation-and-notes account, Note G, the interpretation of symbolic computation, Ada language/Ada Lovelace Day statements, and conclusion. Corrected the unsupported “first programmer” certainty, the claimed 20,000-word/three-times note length, the alleged bug-free program/conditional branching/perfect simulation, and oversimplified statements about Babbage. Checked that the Mermaid explanations preserve the source meaning. Full prose remains AI-reviewed and is not a substitute for specialist historical peer review."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized names and technical terms for Analytical Engine, Difference Engine, Note G, Bernoulli numbers, execution trace, programming, symbolic representation, Ada, and Ada Lovelace Day. Updated the language title and description to avoid stating a debated attribution as fact."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Reviewed the Bernoulli-number algorithm claim and mathematical terminology. The article supplies no formula or worked numeric values to recalculate; no quantitative derivation is presented. Removed the unsupported exact word-count claim and avoided inferring modern conditionals from the historical table."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable source code is present. Inspected both Mermaid diagrams and their fenced blocks; Hugo rendered the article in all 12 translation locales."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the Oxford mathematics-history project and Mathematical Association of America pages on the attribution debate and Note G interpretation, the Computer History Museum biography/history pages, and the Ada Lovelace Day organizer date page. Citations are attached to the relevant translated claims; all references use HTTPS."
+        }
+      },
+      "summary": "AI proofreading recorded for the hi Ada Lovelace edition against the corrected Japanese source. Corrected disputed historical claims, metadata, technical framing, and citations, then verified the rendered multilingual article and reciprocal links.",
+      "limitations": [
+        "Reviewer is an AI system; no independent native-speaker copyedit is claimed.",
+        "Evidence applies only to the exact Japanese source and translation hashes recorded; any later edit invalidates this record.",
+        "Historical attribution around Note G and the “first programmer” label remains debated; the article now states this explicitly.",
+        "The linked institutional and scholarly summaries were checked; this review is not a full collation against the original 1843 publication or all archival manuscripts."
+      ]
+    },
+    "post/biography-ada-lovelace/index.id.md": {
+      "source": "post/biography-ada-lovelace/index.md",
+      "sourceHash": "378011920671fee38c462e4a2de8f53729fd79f87d7962ee41a4f35117d4bdef",
+      "translationHash": "28a14054bcf2cb7a120e606de6b2b07d095e02aa2f28010e67995079fac7a794",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the id edition with the Japanese source across the introduction, article structure, translation-and-notes account, Note G, the interpretation of symbolic computation, Ada language/Ada Lovelace Day statements, and conclusion. Corrected the unsupported “first programmer” certainty, the claimed 20,000-word/three-times note length, the alleged bug-free program/conditional branching/perfect simulation, and oversimplified statements about Babbage. Checked that the Mermaid explanations preserve the source meaning. Full prose remains AI-reviewed and is not a substitute for specialist historical peer review."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized names and technical terms for Analytical Engine, Difference Engine, Note G, Bernoulli numbers, execution trace, programming, symbolic representation, Ada, and Ada Lovelace Day. Updated the language title and description to avoid stating a debated attribution as fact."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Reviewed the Bernoulli-number algorithm claim and mathematical terminology. The article supplies no formula or worked numeric values to recalculate; no quantitative derivation is presented. Removed the unsupported exact word-count claim and avoided inferring modern conditionals from the historical table."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable source code is present. Inspected both Mermaid diagrams and their fenced blocks; Hugo rendered the article in all 12 translation locales."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the Oxford mathematics-history project and Mathematical Association of America pages on the attribution debate and Note G interpretation, the Computer History Museum biography/history pages, and the Ada Lovelace Day organizer date page. Citations are attached to the relevant translated claims; all references use HTTPS."
+        }
+      },
+      "summary": "AI proofreading recorded for the id Ada Lovelace edition against the corrected Japanese source. Corrected disputed historical claims, metadata, technical framing, and citations, then verified the rendered multilingual article and reciprocal links.",
+      "limitations": [
+        "Reviewer is an AI system; no independent native-speaker copyedit is claimed.",
+        "Evidence applies only to the exact Japanese source and translation hashes recorded; any later edit invalidates this record.",
+        "Historical attribution around Note G and the “first programmer” label remains debated; the article now states this explicitly.",
+        "The linked institutional and scholarly summaries were checked; this review is not a full collation against the original 1843 publication or all archival manuscripts."
+      ]
+    },
+    "post/biography-ada-lovelace/index.ko.md": {
+      "source": "post/biography-ada-lovelace/index.md",
+      "sourceHash": "378011920671fee38c462e4a2de8f53729fd79f87d7962ee41a4f35117d4bdef",
+      "translationHash": "1c5dcce52c1cc8bcf1b9ff21c4c484217589edd34b49cc142d5fcdec04b1f127",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the ko edition with the Japanese source across the introduction, article structure, translation-and-notes account, Note G, the interpretation of symbolic computation, Ada language/Ada Lovelace Day statements, and conclusion. Corrected the unsupported “first programmer” certainty, the claimed 20,000-word/three-times note length, the alleged bug-free program/conditional branching/perfect simulation, and oversimplified statements about Babbage. Checked that the Mermaid explanations preserve the source meaning. Full prose remains AI-reviewed and is not a substitute for specialist historical peer review."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized names and technical terms for Analytical Engine, Difference Engine, Note G, Bernoulli numbers, execution trace, programming, symbolic representation, Ada, and Ada Lovelace Day. Updated the language title and description to avoid stating a debated attribution as fact."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Reviewed the Bernoulli-number algorithm claim and mathematical terminology. The article supplies no formula or worked numeric values to recalculate; no quantitative derivation is presented. Removed the unsupported exact word-count claim and avoided inferring modern conditionals from the historical table."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable source code is present. Inspected both Mermaid diagrams and their fenced blocks; Hugo rendered the article in all 12 translation locales."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the Oxford mathematics-history project and Mathematical Association of America pages on the attribution debate and Note G interpretation, the Computer History Museum biography/history pages, and the Ada Lovelace Day organizer date page. Citations are attached to the relevant translated claims; all references use HTTPS."
+        }
+      },
+      "summary": "AI proofreading recorded for the ko Ada Lovelace edition against the corrected Japanese source. Corrected disputed historical claims, metadata, technical framing, and citations, then verified the rendered multilingual article and reciprocal links.",
+      "limitations": [
+        "Reviewer is an AI system; no independent native-speaker copyedit is claimed.",
+        "Evidence applies only to the exact Japanese source and translation hashes recorded; any later edit invalidates this record.",
+        "Historical attribution around Note G and the “first programmer” label remains debated; the article now states this explicitly.",
+        "The linked institutional and scholarly summaries were checked; this review is not a full collation against the original 1843 publication or all archival manuscripts."
+      ]
+    },
+    "post/biography-ada-lovelace/index.pt.md": {
+      "source": "post/biography-ada-lovelace/index.md",
+      "sourceHash": "378011920671fee38c462e4a2de8f53729fd79f87d7962ee41a4f35117d4bdef",
+      "translationHash": "4fb34597df6e8eb16bd9a613fa5e28552707acfafbe8c4bf4cd1cf9cfa56e9c5",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the pt edition with the Japanese source across the introduction, article structure, translation-and-notes account, Note G, the interpretation of symbolic computation, Ada language/Ada Lovelace Day statements, and conclusion. Corrected the unsupported “first programmer” certainty, the claimed 20,000-word/three-times note length, the alleged bug-free program/conditional branching/perfect simulation, and oversimplified statements about Babbage. Checked that the Mermaid explanations preserve the source meaning. Full prose remains AI-reviewed and is not a substitute for specialist historical peer review."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized names and technical terms for Analytical Engine, Difference Engine, Note G, Bernoulli numbers, execution trace, programming, symbolic representation, Ada, and Ada Lovelace Day. Updated the language title and description to avoid stating a debated attribution as fact."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Reviewed the Bernoulli-number algorithm claim and mathematical terminology. The article supplies no formula or worked numeric values to recalculate; no quantitative derivation is presented. Removed the unsupported exact word-count claim and avoided inferring modern conditionals from the historical table."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable source code is present. Inspected both Mermaid diagrams and their fenced blocks; Hugo rendered the article in all 12 translation locales."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the Oxford mathematics-history project and Mathematical Association of America pages on the attribution debate and Note G interpretation, the Computer History Museum biography/history pages, and the Ada Lovelace Day organizer date page. Citations are attached to the relevant translated claims; all references use HTTPS."
+        }
+      },
+      "summary": "AI proofreading recorded for the pt Ada Lovelace edition against the corrected Japanese source. Corrected disputed historical claims, metadata, technical framing, and citations, then verified the rendered multilingual article and reciprocal links.",
+      "limitations": [
+        "Reviewer is an AI system; no independent native-speaker copyedit is claimed.",
+        "Evidence applies only to the exact Japanese source and translation hashes recorded; any later edit invalidates this record.",
+        "Historical attribution around Note G and the “first programmer” label remains debated; the article now states this explicitly.",
+        "The linked institutional and scholarly summaries were checked; this review is not a full collation against the original 1843 publication or all archival manuscripts."
+      ]
+    },
+    "post/biography-ada-lovelace/index.ru.md": {
+      "source": "post/biography-ada-lovelace/index.md",
+      "sourceHash": "378011920671fee38c462e4a2de8f53729fd79f87d7962ee41a4f35117d4bdef",
+      "translationHash": "574b5bac0e1ccb73078ae2bfbeb017fa9eec537bd1f57922495dfd236bb13dbb",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the ru edition with the Japanese source across the introduction, article structure, translation-and-notes account, Note G, the interpretation of symbolic computation, Ada language/Ada Lovelace Day statements, and conclusion. Corrected the unsupported “first programmer” certainty, the claimed 20,000-word/three-times note length, the alleged bug-free program/conditional branching/perfect simulation, and oversimplified statements about Babbage. Checked that the Mermaid explanations preserve the source meaning. Full prose remains AI-reviewed and is not a substitute for specialist historical peer review."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized names and technical terms for Analytical Engine, Difference Engine, Note G, Bernoulli numbers, execution trace, programming, symbolic representation, Ada, and Ada Lovelace Day. Updated the language title and description to avoid stating a debated attribution as fact."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Reviewed the Bernoulli-number algorithm claim and mathematical terminology. The article supplies no formula or worked numeric values to recalculate; no quantitative derivation is presented. Removed the unsupported exact word-count claim and avoided inferring modern conditionals from the historical table."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable source code is present. Inspected both Mermaid diagrams and their fenced blocks; Hugo rendered the article in all 12 translation locales."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the Oxford mathematics-history project and Mathematical Association of America pages on the attribution debate and Note G interpretation, the Computer History Museum biography/history pages, and the Ada Lovelace Day organizer date page. Citations are attached to the relevant translated claims; all references use HTTPS."
+        }
+      },
+      "summary": "AI proofreading recorded for the ru Ada Lovelace edition against the corrected Japanese source. Corrected disputed historical claims, metadata, technical framing, and citations, then verified the rendered multilingual article and reciprocal links.",
+      "limitations": [
+        "Reviewer is an AI system; no independent native-speaker copyedit is claimed.",
+        "Evidence applies only to the exact Japanese source and translation hashes recorded; any later edit invalidates this record.",
+        "Historical attribution around Note G and the “first programmer” label remains debated; the article now states this explicitly.",
+        "The linked institutional and scholarly summaries were checked; this review is not a full collation against the original 1843 publication or all archival manuscripts."
+      ]
+    },
+    "post/biography-ada-lovelace/index.zh-cn.md": {
+      "source": "post/biography-ada-lovelace/index.md",
+      "sourceHash": "378011920671fee38c462e4a2de8f53729fd79f87d7962ee41a4f35117d4bdef",
+      "translationHash": "4bbbd67bf9ba0d63223fabdb42ea9a3ef1d0c3dd0be746c5f58707e99435596f",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the zh-cn edition with the Japanese source across the introduction, article structure, translation-and-notes account, Note G, the interpretation of symbolic computation, Ada language/Ada Lovelace Day statements, and conclusion. Corrected the unsupported “first programmer” certainty, the claimed 20,000-word/three-times note length, the alleged bug-free program/conditional branching/perfect simulation, and oversimplified statements about Babbage. Checked that the Mermaid explanations preserve the source meaning. Full prose remains AI-reviewed and is not a substitute for specialist historical peer review."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized names and technical terms for Analytical Engine, Difference Engine, Note G, Bernoulli numbers, execution trace, programming, symbolic representation, Ada, and Ada Lovelace Day. Updated the language title and description to avoid stating a debated attribution as fact."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Reviewed the Bernoulli-number algorithm claim and mathematical terminology. The article supplies no formula or worked numeric values to recalculate; no quantitative derivation is presented. Removed the unsupported exact word-count claim and avoided inferring modern conditionals from the historical table."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable source code is present. Inspected both Mermaid diagrams and their fenced blocks; Hugo rendered the article in all 12 translation locales."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the Oxford mathematics-history project and Mathematical Association of America pages on the attribution debate and Note G interpretation, the Computer History Museum biography/history pages, and the Ada Lovelace Day organizer date page. Citations are attached to the relevant translated claims; all references use HTTPS."
+        }
+      },
+      "summary": "AI proofreading recorded for the zh-cn Ada Lovelace edition against the corrected Japanese source. Corrected disputed historical claims, metadata, technical framing, and citations, then verified the rendered multilingual article and reciprocal links.",
+      "limitations": [
+        "Reviewer is an AI system; no independent native-speaker copyedit is claimed.",
+        "Evidence applies only to the exact Japanese source and translation hashes recorded; any later edit invalidates this record.",
+        "Historical attribution around Note G and the “first programmer” label remains debated; the article now states this explicitly.",
+        "The linked institutional and scholarly summaries were checked; this review is not a full collation against the original 1843 publication or all archival manuscripts."
+      ]
+    },
+    "post/biography-ada-lovelace/index.zh-tw.md": {
+      "source": "post/biography-ada-lovelace/index.md",
+      "sourceHash": "378011920671fee38c462e4a2de8f53729fd79f87d7962ee41a4f35117d4bdef",
+      "translationHash": "c6c4d793bfd71c2778f1d12b49aa6a548b29052f26491c22fbcc981b179a701d",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the zh-tw edition with the Japanese source across the introduction, article structure, translation-and-notes account, Note G, the interpretation of symbolic computation, Ada language/Ada Lovelace Day statements, and conclusion. Corrected the unsupported “first programmer” certainty, the claimed 20,000-word/three-times note length, the alleged bug-free program/conditional branching/perfect simulation, and oversimplified statements about Babbage. Checked that the Mermaid explanations preserve the source meaning. Full prose remains AI-reviewed and is not a substitute for specialist historical peer review."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized names and technical terms for Analytical Engine, Difference Engine, Note G, Bernoulli numbers, execution trace, programming, symbolic representation, Ada, and Ada Lovelace Day. Updated the language title and description to avoid stating a debated attribution as fact."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Reviewed the Bernoulli-number algorithm claim and mathematical terminology. The article supplies no formula or worked numeric values to recalculate; no quantitative derivation is presented. Removed the unsupported exact word-count claim and avoided inferring modern conditionals from the historical table."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable source code is present. Inspected both Mermaid diagrams and their fenced blocks; Hugo rendered the article in all 12 translation locales."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the Oxford mathematics-history project and Mathematical Association of America pages on the attribution debate and Note G interpretation, the Computer History Museum biography/history pages, and the Ada Lovelace Day organizer date page. Citations are attached to the relevant translated claims; all references use HTTPS."
+        }
+      },
+      "summary": "AI proofreading recorded for the zh-tw Ada Lovelace edition against the corrected Japanese source. Corrected disputed historical claims, metadata, technical framing, and citations, then verified the rendered multilingual article and reciprocal links.",
+      "limitations": [
+        "Reviewer is an AI system; no independent native-speaker copyedit is claimed.",
+        "Evidence applies only to the exact Japanese source and translation hashes recorded; any later edit invalidates this record.",
+        "Historical attribution around Note G and the “first programmer” label remains debated; the article now states this explicitly.",
+        "The linked institutional and scholarly summaries were checked; this review is not a full collation against the original 1843 publication or all archival manuscripts."
+      ]
+    }
+  }
+}

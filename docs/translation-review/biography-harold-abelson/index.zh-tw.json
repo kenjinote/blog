@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-harold-abelson/index.zh-tw.md": {
+      "source": "post/biography-harold-abelson/index.md",
+      "sourceHash": "5d3b9e663a0f3d68f7020ee43d49c4cd0fe64c84b25f4a9d4638bec4fe636fdd",
+      "translationHash": "e0880bfdc0729e74b07ae8355a2dc417fe5c3cbd50d0b4bf5aa97ac181133217",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared every translation in full with the revised Japanese source. Corrected claims about Logo, SICP and the MIT course, clarified shared authorship and institutional roles, described App Inventor as a joint Google/MIT project led by Abelson at MIT, and removed unsupported slogans and claims that credited broad cultural movements to one person."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Logo and turtle geometry, Scheme and SICP, MIT 6.001, Free Software Foundation, Creative Commons, Public Knowledge, OpenCourseWare, DSpace and App Inventor across all editions."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations or mathematical derivations. Checked degree, publication and course chronology as factual claims; removed the uncertain exact course end date."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code samples in the revised article. The former Mermaid diagram was removed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed the same five bibliography URLs in all thirteen editions. Presence and parity were checked; persistent availability was not."
+        }
+      },
+      "summary": "Revised and compared the full edition with the fact-checked Japanese source, including education history, shared authorship of SICP and institutional initiatives, App Inventor’s joint origin, and the limits of individual attribution; synchronized the five references.",
+      "limitations": [
+        "AI proofreading only; independent human or native-speaker review is not claimed.",
+        "Checked against public institutional references; this is not exhaustive archival research.",
+        "Hugo staging verifies rendering only for the staged content bundle, not visual review of every locale, persistent URL availability, live publication, or public-page correctness."
+      ]
+    }
+  }
+}

@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/braess-paradox-selfish-routing-wardrop-equilibrium-price-of-anarchy-networks/index.en.md": {
+      "source": "post/braess-paradox-selfish-routing-wardrop-equilibrium-price-of-anarchy-networks/index.ja.md",
+      "sourceHash": "086d4c4e5c1746fca6a066bca6bcdcfb2e6b2fe2b677650eea7de8da2cb46d90",
+      "translationHash": "c651dd3028416f931457088fe43bd5466290f4c9c25f101ec34e6e970f9dbbae",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all prose currently present in this locale with the Japanese source, especially the Wardrop equilibrium example and the urban cases. Corrected NYC taxi-speed figures (speed, not travel-time reduction), qualified the 2009 pilot/2010 permanent plaza, and described Cheonggyecheon findings as a multi-part project rather than a direct Braess-equilibrium experiment."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized names and usage for Braess’s Paradox, Wardrop user equilibrium and social optimum, latency, marginal congestion externality, Price of Anarchy, and Pigouvian tolls in prose, formulas, and diagrams."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked all 54 display-math blocks present in this file against the model and source. Independently verified the 4,000-car example (65 to 80 minutes; a unilateral deviation costs 85), the 65-minute social optimum, Wardrop conditions, Beckmann potential, affine-latency 4/3 bound, polynomial-degree bound, and marginal-cost toll expression. The Japanese and English versions each contain 54 display equations; this locale has 54. Omitted text from the Japanese source is outside this file’s translated scope."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Inspected all 3 Mermaid code blocks and confirmed fences are closed; the full article pages generated Mermaid containers for all locales. No executable code examples occur. Browser rendering remains unchecked because Playwright is not installed in this workspace."
+        },
+        "links": {
+          "status": "checked",
+          "note": "NYC DOT, Seoul Metropolitan Government, and the peer-reviewed Cheonggyecheon Transport Policy study are linked; generated HTML confirms the cited sources are rendered. The multilingual build check verifies reciprocal language links. Existing external endpoints were not all independently probed."
+        }
+      },
+      "summary": "Reviewed this locale against the Japanese original, corrected factual overstatements and citations in the urban case study, and checked the formulas, terminology, Mermaid source, and rendered references. Review status applies only to the content currently present in this translation file.",
+      "limitations": [
+        "This is an AI review, not a native-speaker human editorial sign-off. Locale-specific wording may still benefit from native review.",
+        "This locale is a shorter/adapted article (28 Markdown headings and 54 display equations) compared with the Japanese source (29 headings and 54 display equations). Review covers all text and formulas present in this file; source sections with no translated counterpart were not reviewed and are not claimed as complete.",
+        "The site has not been published, so live post-publication URL and rendering verification remains pending. Browser-based Mermaid rendering remains unverified because Playwright is unavailable; generated HTML contains the expected Mermaid containers. Older external links were not all individually checked for current availability."
+      ]
+    },
+    "post/braess-paradox-selfish-routing-wardrop-equilibrium-price-of-anarchy-networks/index.ar.md": {
+      "source": "post/braess-paradox-selfish-routing-wardrop-equilibrium-price-of-anarchy-networks/index.ja.md",
+      "sourceHash": "086d4c4e5c1746fca6a066bca6bcdcfb2e6b2fe2b677650eea7de8da2cb46d90",
+      "translationHash": "c09281683ae7d8086dc1bf4fcac61f741de82708cb5e0edbffd14efaf9317258",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all prose currently present in this locale with the Japanese source, especially the Wardrop equilibrium example and the urban cases. Corrected NYC taxi-speed figures (speed, not travel-time reduction), qualified the 2009 pilot/2010 permanent plaza, and described Cheonggyecheon findings as a multi-part project rather than a direct Braess-equilibrium experiment."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized names and usage for Braess’s Paradox, Wardrop user equilibrium and social optimum, latency, marginal congestion externality, Price of Anarchy, and Pigouvian tolls in prose, formulas, and diagrams."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked all 17 display-math blocks present in this file against the model and source. Independently verified the 4,000-car example (65 to 80 minutes; a unilateral deviation costs 85), the 65-minute social optimum, Wardrop conditions, Beckmann potential, affine-latency 4/3 bound, polynomial-degree bound, and marginal-cost toll expression. The Japanese and English versions each contain 54 display equations; this locale has 17. Omitted text from the Japanese source is outside this file’s translated scope."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Inspected all 2 Mermaid code blocks and confirmed fences are closed; the full article pages generated Mermaid containers for all locales. No executable code examples occur. Browser rendering remains unchecked because Playwright is not installed in this workspace."
+        },
+        "links": {
+          "status": "checked",
+          "note": "NYC DOT, Seoul Metropolitan Government, and the peer-reviewed Cheonggyecheon Transport Policy study are linked; generated HTML confirms the cited sources are rendered. The multilingual build check verifies reciprocal language links. Existing external endpoints were not all independently probed."
+        }
+      },
+      "summary": "Reviewed this locale against the Japanese original, corrected factual overstatements and citations in the urban case study, and checked the formulas, terminology, Mermaid source, and rendered references. Review status applies only to the content currently present in this translation file.",
+      "limitations": [
+        "This is an AI review, not a native-speaker human editorial sign-off. Locale-specific wording may still benefit from native review.",
+        "This locale is a shorter/adapted article (12 Markdown headings and 17 display equations) compared with the Japanese source (29 headings and 54 display equations). Review covers all text and formulas present in this file; source sections with no translated counterpart were not reviewed and are not claimed as complete.",
+        "The site has not been published, so live post-publication URL and rendering verification remains pending. Browser-based Mermaid rendering remains unverified because Playwright is unavailable; generated HTML contains the expected Mermaid containers. Older external links were not all individually checked for current availability."
+      ]
+    },
+    "post/braess-paradox-selfish-routing-wardrop-equilibrium-price-of-anarchy-networks/index.de.md": {
+      "source": "post/braess-paradox-selfish-routing-wardrop-equilibrium-price-of-anarchy-networks/index.ja.md",
+      "sourceHash": "086d4c4e5c1746fca6a066bca6bcdcfb2e6b2fe2b677650eea7de8da2cb46d90",
+      "translationHash": "ebc2853824ab6f2ec5d267b9069baadea7807859a9b96041374eff3409dda86f",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all prose currently present in this locale with the Japanese source, especially the Wardrop equilibrium example and the urban cases. Corrected NYC taxi-speed figures (speed, not travel-time reduction), qualified the 2009 pilot/2010 permanent plaza, and described Cheonggyecheon findings as a multi-part project rather than a direct Braess-equilibrium experiment."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized names and usage for Braess’s Paradox, Wardrop user equilibrium and social optimum, latency, marginal congestion externality, Price of Anarchy, and Pigouvian tolls in prose, formulas, and diagrams."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked all 20 display-math blocks present in this file against the model and source. Independently verified the 4,000-car example (65 to 80 minutes; a unilateral deviation costs 85), the 65-minute social optimum, Wardrop conditions, Beckmann potential, affine-latency 4/3 bound, polynomial-degree bound, and marginal-cost toll expression. The Japanese and English versions each contain 54 display equations; this locale has 20. Omitted text from the Japanese source is outside this file’s translated scope."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Inspected all 2 Mermaid code blocks and confirmed fences are closed; the full article pages generated Mermaid containers for all locales. No executable code examples occur. Browser rendering remains unchecked because Playwright is not installed in this workspace."
+        },
+        "links": {
+          "status": "checked",
+          "note": "NYC DOT, Seoul Metropolitan Government, and the peer-reviewed Cheonggyecheon Transport Policy study are linked; generated HTML confirms the cited sources are rendered. The multilingual build check verifies reciprocal language links. Existing external endpoints were not all independently probed."
+        }
+      },
+      "summary": "Reviewed this locale against the Japanese original, corrected factual overstatements and citations in the urban case study, and checked the formulas, terminology, Mermaid source, and rendered references. Review status applies only to the content currently present in this translation file.",
+      "limitations": [
+        "This is an AI review, not a native-speaker human editorial sign-off. Locale-specific wording may still benefit from native review.",
+        "This locale is a shorter/adapted article (12 Markdown headings and 20 display equations) compared with the Japanese source (29 headings and 54 display equations). Review covers all text and formulas present in this file; source sections with no translated counterpart were not reviewed and are not claimed as complete.",
+        "The site has not been published, so live post-publication URL and rendering verification remains pending. Browser-based Mermaid rendering remains unverified because Playwright is unavailable; generated HTML contains the expected Mermaid containers. Older external links were not all individually checked for current availability."
+      ]
+    },
+    "post/braess-paradox-selfish-routing-wardrop-equilibrium-price-of-anarchy-networks/index.es.md": {
+      "source": "post/braess-paradox-selfish-routing-wardrop-equilibrium-price-of-anarchy-networks/index.ja.md",
+      "sourceHash": "086d4c4e5c1746fca6a066bca6bcdcfb2e6b2fe2b677650eea7de8da2cb46d90",
+      "translationHash": "0ddd8005cae8748affbdfbdb12af5246bb568c589c1a98927f39db5218e125c2",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all prose currently present in this locale with the Japanese source, especially the Wardrop equilibrium example and the urban cases. Corrected NYC taxi-speed figures (speed, not travel-time reduction), qualified the 2009 pilot/2010 permanent plaza, and described Cheonggyecheon findings as a multi-part project rather than a direct Braess-equilibrium experiment."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized names and usage for Braess’s Paradox, Wardrop user equilibrium and social optimum, latency, marginal congestion externality, Price of Anarchy, and Pigouvian tolls in prose, formulas, and diagrams."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked all 17 display-math blocks present in this file against the model and source. Independently verified the 4,000-car example (65 to 80 minutes; a unilateral deviation costs 85), the 65-minute social optimum, Wardrop conditions, Beckmann potential, affine-latency 4/3 bound, polynomial-degree bound, and marginal-cost toll expression. The Japanese and English versions each contain 54 display equations; this locale has 17. Omitted text from the Japanese source is outside this file’s translated scope."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Inspected all 2 Mermaid code blocks and confirmed fences are closed; the full article pages generated Mermaid containers for all locales. No executable code examples occur. Browser rendering remains unchecked because Playwright is not installed in this workspace."
+        },
+        "links": {
+          "status": "checked",
+          "note": "NYC DOT, Seoul Metropolitan Government, and the peer-reviewed Cheonggyecheon Transport Policy study are linked; generated HTML confirms the cited sources are rendered. The multilingual build check verifies reciprocal language links. Existing external endpoints were not all independently probed."
+        }
+      },
+      "summary": "Reviewed this locale against the Japanese original, corrected factual overstatements and citations in the urban case study, and checked the formulas, terminology, Mermaid source, and rendered references. Review status applies only to the content currently present in this translation file.",
+      "limitations": [
+        "This is an AI review, not a native-speaker human editorial sign-off. Locale-specific wording may still benefit from native review.",
+        "This locale is a shorter/adapted article (12 Markdown headings and 17 display equations) compared with the Japanese source (29 headings and 54 display equations). Review covers all text and formulas present in this file; source sections with no translated counterpart were not reviewed and are not claimed as complete.",
+        "The site has not been published, so live post-publication URL and rendering verification remains pending. Browser-based Mermaid rendering remains unverified because Playwright is unavailable; generated HTML contains the expected Mermaid containers. Older external links were not all individually checked for current availability."
+      ]
+    },
+    "post/braess-paradox-selfish-routing-wardrop-equilibrium-price-of-anarchy-networks/index.fr.md": {
+      "source": "post/braess-paradox-selfish-routing-wardrop-equilibrium-price-of-anarchy-networks/index.ja.md",
+      "sourceHash": "086d4c4e5c1746fca6a066bca6bcdcfb2e6b2fe2b677650eea7de8da2cb46d90",
+      "translationHash": "75c431721c2e334c51d2fb27ae2772b047d74340113e06ac7e66e56f6b320558",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all prose currently present in this locale with the Japanese source, especially the Wardrop equilibrium example and the urban cases. Corrected NYC taxi-speed figures (speed, not travel-time reduction), qualified the 2009 pilot/2010 permanent plaza, and described Cheonggyecheon findings as a multi-part project rather than a direct Braess-equilibrium experiment."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized names and usage for Braess’s Paradox, Wardrop user equilibrium and social optimum, latency, marginal congestion externality, Price of Anarchy, and Pigouvian tolls in prose, formulas, and diagrams."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked all 19 display-math blocks present in this file against the model and source. Independently verified the 4,000-car example (65 to 80 minutes; a unilateral deviation costs 85), the 65-minute social optimum, Wardrop conditions, Beckmann potential, affine-latency 4/3 bound, polynomial-degree bound, and marginal-cost toll expression. The Japanese and English versions each contain 54 display equations; this locale has 19. Omitted text from the Japanese source is outside this file’s translated scope."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Inspected all 2 Mermaid code blocks and confirmed fences are closed; the full article pages generated Mermaid containers for all locales. No executable code examples occur. Browser rendering remains unchecked because Playwright is not installed in this workspace."
+        },
+        "links": {
+          "status": "checked",
+          "note": "NYC DOT, Seoul Metropolitan Government, and the peer-reviewed Cheonggyecheon Transport Policy study are linked; generated HTML confirms the cited sources are rendered. The multilingual build check verifies reciprocal language links. Existing external endpoints were not all independently probed."
+        }
+      },
+      "summary": "Reviewed this locale against the Japanese original, corrected factual overstatements and citations in the urban case study, and checked the formulas, terminology, Mermaid source, and rendered references. Review status applies only to the content currently present in this translation file.",
+      "limitations": [
+        "This is an AI review, not a native-speaker human editorial sign-off. Locale-specific wording may still benefit from native review.",
+        "This locale is a shorter/adapted article (12 Markdown headings and 19 display equations) compared with the Japanese source (29 headings and 54 display equations). Review covers all text and formulas present in this file; source sections with no translated counterpart were not reviewed and are not claimed as complete.",
+        "The site has not been published, so live post-publication URL and rendering verification remains pending. Browser-based Mermaid rendering remains unverified because Playwright is unavailable; generated HTML contains the expected Mermaid containers. Older external links were not all individually checked for current availability."
+      ]
+    },
+    "post/braess-paradox-selfish-routing-wardrop-equilibrium-price-of-anarchy-networks/index.hi.md": {
+      "source": "post/braess-paradox-selfish-routing-wardrop-equilibrium-price-of-anarchy-networks/index.ja.md",
+      "sourceHash": "086d4c4e5c1746fca6a066bca6bcdcfb2e6b2fe2b677650eea7de8da2cb46d90",
+      "translationHash": "a9aa25ec959fd93fcdcc367c8d44851cda3bf415c257aa9074cca84d6b949bb7",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all prose currently present in this locale with the Japanese source, especially the Wardrop equilibrium example and the urban cases. Corrected NYC taxi-speed figures (speed, not travel-time reduction), qualified the 2009 pilot/2010 permanent plaza, and described Cheonggyecheon findings as a multi-part project rather than a direct Braess-equilibrium experiment."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized names and usage for Braess’s Paradox, Wardrop user equilibrium and social optimum, latency, marginal congestion externality, Price of Anarchy, and Pigouvian tolls in prose, formulas, and diagrams."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked all 17 display-math blocks present in this file against the model and source. Independently verified the 4,000-car example (65 to 80 minutes; a unilateral deviation costs 85), the 65-minute social optimum, Wardrop conditions, Beckmann potential, affine-latency 4/3 bound, polynomial-degree bound, and marginal-cost toll expression. The Japanese and English versions each contain 54 display equations; this locale has 17. Omitted text from the Japanese source is outside this file’s translated scope."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Inspected all 2 Mermaid code blocks and confirmed fences are closed; the full article pages generated Mermaid containers for all locales. No executable code examples occur. Browser rendering remains unchecked because Playwright is not installed in this workspace."
+        },
+        "links": {
+          "status": "checked",
+          "note": "NYC DOT, Seoul Metropolitan Government, and the peer-reviewed Cheonggyecheon Transport Policy study are linked; generated HTML confirms the cited sources are rendered. The multilingual build check verifies reciprocal language links. Existing external endpoints were not all independently probed."
+        }
+      },
+      "summary": "Reviewed this locale against the Japanese original, corrected factual overstatements and citations in the urban case study, and checked the formulas, terminology, Mermaid source, and rendered references. Review status applies only to the content currently present in this translation file.",
+      "limitations": [
+        "This is an AI review, not a native-speaker human editorial sign-off. Locale-specific wording may still benefit from native review.",
+        "This locale is a shorter/adapted article (12 Markdown headings and 17 display equations) compared with the Japanese source (29 headings and 54 display equations). Review covers all text and formulas present in this file; source sections with no translated counterpart were not reviewed and are not claimed as complete.",
+        "The site has not been published, so live post-publication URL and rendering verification remains pending. Browser-based Mermaid rendering remains unverified because Playwright is unavailable; generated HTML contains the expected Mermaid containers. Older external links were not all individually checked for current availability."
+      ]
+    },
+    "post/braess-paradox-selfish-routing-wardrop-equilibrium-price-of-anarchy-networks/index.id.md": {
+      "source": "post/braess-paradox-selfish-routing-wardrop-equilibrium-price-of-anarchy-networks/index.ja.md",
+      "sourceHash": "086d4c4e5c1746fca6a066bca6bcdcfb2e6b2fe2b677650eea7de8da2cb46d90",
+      "translationHash": "1571e326b5d461ac8ffa5b17b26088dcd8bc8fac57c7a372a21b8f3918c836a6",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all prose currently present in this locale with the Japanese source, especially the Wardrop equilibrium example and the urban cases. Corrected NYC taxi-speed figures (speed, not travel-time reduction), qualified the 2009 pilot/2010 permanent plaza, and described Cheonggyecheon findings as a multi-part project rather than a direct Braess-equilibrium experiment."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized names and usage for Braess’s Paradox, Wardrop user equilibrium and social optimum, latency, marginal congestion externality, Price of Anarchy, and Pigouvian tolls in prose, formulas, and diagrams."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked all 17 display-math blocks present in this file against the model and source. Independently verified the 4,000-car example (65 to 80 minutes; a unilateral deviation costs 85), the 65-minute social optimum, Wardrop conditions, Beckmann potential, affine-latency 4/3 bound, polynomial-degree bound, and marginal-cost toll expression. The Japanese and English versions each contain 54 display equations; this locale has 17. Omitted text from the Japanese source is outside this file’s translated scope."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Inspected all 2 Mermaid code blocks and confirmed fences are closed; the full article pages generated Mermaid containers for all locales. No executable code examples occur. Browser rendering remains unchecked because Playwright is not installed in this workspace."
+        },
+        "links": {
+          "status": "checked",
+          "note": "NYC DOT, Seoul Metropolitan Government, and the peer-reviewed Cheonggyecheon Transport Policy study are linked; generated HTML confirms the cited sources are rendered. The multilingual build check verifies reciprocal language links. Existing external endpoints were not all independently probed."
+        }
+      },
+      "summary": "Reviewed this locale against the Japanese original, corrected factual overstatements and citations in the urban case study, and checked the formulas, terminology, Mermaid source, and rendered references. Review status applies only to the content currently present in this translation file.",
+      "limitations": [
+        "This is an AI review, not a native-speaker human editorial sign-off. Locale-specific wording may still benefit from native review.",
+        "This locale is a shorter/adapted article (12 Markdown headings and 17 display equations) compared with the Japanese source (29 headings and 54 display equations). Review covers all text and formulas present in this file; source sections with no translated counterpart were not reviewed and are not claimed as complete.",
+        "The site has not been published, so live post-publication URL and rendering verification remains pending. Browser-based Mermaid rendering remains unverified because Playwright is unavailable; generated HTML contains the expected Mermaid containers. Older external links were not all individually checked for current availability."
+      ]
+    },
+    "post/braess-paradox-selfish-routing-wardrop-equilibrium-price-of-anarchy-networks/index.ko.md": {
+      "source": "post/braess-paradox-selfish-routing-wardrop-equilibrium-price-of-anarchy-networks/index.ja.md",
+      "sourceHash": "086d4c4e5c1746fca6a066bca6bcdcfb2e6b2fe2b677650eea7de8da2cb46d90",
+      "translationHash": "414d6b5a452b9002caa4bfe767f410f4e408bd6390804940283ae3ac9fe8eea2",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all prose currently present in this locale with the Japanese source, especially the Wardrop equilibrium example and the urban cases. Corrected NYC taxi-speed figures (speed, not travel-time reduction), qualified the 2009 pilot/2010 permanent plaza, and described Cheonggyecheon findings as a multi-part project rather than a direct Braess-equilibrium experiment."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized names and usage for Braess’s Paradox, Wardrop user equilibrium and social optimum, latency, marginal congestion externality, Price of Anarchy, and Pigouvian tolls in prose, formulas, and diagrams."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked all 21 display-math blocks present in this file against the model and source. Independently verified the 4,000-car example (65 to 80 minutes; a unilateral deviation costs 85), the 65-minute social optimum, Wardrop conditions, Beckmann potential, affine-latency 4/3 bound, polynomial-degree bound, and marginal-cost toll expression. The Japanese and English versions each contain 54 display equations; this locale has 21. Omitted text from the Japanese source is outside this file’s translated scope."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Inspected all 2 Mermaid code blocks and confirmed fences are closed; the full article pages generated Mermaid containers for all locales. No executable code examples occur. Browser rendering remains unchecked because Playwright is not installed in this workspace."
+        },
+        "links": {
+          "status": "checked",
+          "note": "NYC DOT, Seoul Metropolitan Government, and the peer-reviewed Cheonggyecheon Transport Policy study are linked; generated HTML confirms the cited sources are rendered. The multilingual build check verifies reciprocal language links. Existing external endpoints were not all independently probed."
+        }
+      },
+      "summary": "Reviewed this locale against the Japanese original, corrected factual overstatements and citations in the urban case study, and checked the formulas, terminology, Mermaid source, and rendered references. Review status applies only to the content currently present in this translation file.",
+      "limitations": [
+        "This is an AI review, not a native-speaker human editorial sign-off. Locale-specific wording may still benefit from native review.",
+        "This locale is a shorter/adapted article (13 Markdown headings and 21 display equations) compared with the Japanese source (29 headings and 54 display equations). Review covers all text and formulas present in this file; source sections with no translated counterpart were not reviewed and are not claimed as complete.",
+        "The site has not been published, so live post-publication URL and rendering verification remains pending. Browser-based Mermaid rendering remains unverified because Playwright is unavailable; generated HTML contains the expected Mermaid containers. Older external links were not all individually checked for current availability."
+      ]
+    },
+    "post/braess-paradox-selfish-routing-wardrop-equilibrium-price-of-anarchy-networks/index.pt.md": {
+      "source": "post/braess-paradox-selfish-routing-wardrop-equilibrium-price-of-anarchy-networks/index.ja.md",
+      "sourceHash": "086d4c4e5c1746fca6a066bca6bcdcfb2e6b2fe2b677650eea7de8da2cb46d90",
+      "translationHash": "dc43f4c6dfb251bd4427a9cc5d6246dbe434cc60b841e3186d34adf5cd62caf2",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all prose currently present in this locale with the Japanese source, especially the Wardrop equilibrium example and the urban cases. Corrected NYC taxi-speed figures (speed, not travel-time reduction), qualified the 2009 pilot/2010 permanent plaza, and described Cheonggyecheon findings as a multi-part project rather than a direct Braess-equilibrium experiment."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized names and usage for Braess’s Paradox, Wardrop user equilibrium and social optimum, latency, marginal congestion externality, Price of Anarchy, and Pigouvian tolls in prose, formulas, and diagrams."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked all 17 display-math blocks present in this file against the model and source. Independently verified the 4,000-car example (65 to 80 minutes; a unilateral deviation costs 85), the 65-minute social optimum, Wardrop conditions, Beckmann potential, affine-latency 4/3 bound, polynomial-degree bound, and marginal-cost toll expression. The Japanese and English versions each contain 54 display equations; this locale has 17. Omitted text from the Japanese source is outside this file’s translated scope."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Inspected all 2 Mermaid code blocks and confirmed fences are closed; the full article pages generated Mermaid containers for all locales. No executable code examples occur. Browser rendering remains unchecked because Playwright is not installed in this workspace."
+        },
+        "links": {
+          "status": "checked",
+          "note": "NYC DOT, Seoul Metropolitan Government, and the peer-reviewed Cheonggyecheon Transport Policy study are linked; generated HTML confirms the cited sources are rendered. The multilingual build check verifies reciprocal language links. Existing external endpoints were not all independently probed."
+        }
+      },
+      "summary": "Reviewed this locale against the Japanese original, corrected factual overstatements and citations in the urban case study, and checked the formulas, terminology, Mermaid source, and rendered references. Review status applies only to the content currently present in this translation file.",
+      "limitations": [
+        "This is an AI review, not a native-speaker human editorial sign-off. Locale-specific wording may still benefit from native review.",
+        "This locale is a shorter/adapted article (12 Markdown headings and 17 display equations) compared with the Japanese source (29 headings and 54 display equations). Review covers all text and formulas present in this file; source sections with no translated counterpart were not reviewed and are not claimed as complete.",
+        "The site has not been published, so live post-publication URL and rendering verification remains pending. Browser-based Mermaid rendering remains unverified because Playwright is unavailable; generated HTML contains the expected Mermaid containers. Older external links were not all individually checked for current availability."
+      ]
+    },
+    "post/braess-paradox-selfish-routing-wardrop-equilibrium-price-of-anarchy-networks/index.ru.md": {
+      "source": "post/braess-paradox-selfish-routing-wardrop-equilibrium-price-of-anarchy-networks/index.ja.md",
+      "sourceHash": "086d4c4e5c1746fca6a066bca6bcdcfb2e6b2fe2b677650eea7de8da2cb46d90",
+      "translationHash": "71d7a1678f5fad0b8213fcaefd8283da6a81fea5df63698424d74a80858822f7",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all prose currently present in this locale with the Japanese source, especially the Wardrop equilibrium example and the urban cases. Corrected NYC taxi-speed figures (speed, not travel-time reduction), qualified the 2009 pilot/2010 permanent plaza, and described Cheonggyecheon findings as a multi-part project rather than a direct Braess-equilibrium experiment."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized names and usage for Braess’s Paradox, Wardrop user equilibrium and social optimum, latency, marginal congestion externality, Price of Anarchy, and Pigouvian tolls in prose, formulas, and diagrams."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked all 17 display-math blocks present in this file against the model and source. Independently verified the 4,000-car example (65 to 80 minutes; a unilateral deviation costs 85), the 65-minute social optimum, Wardrop conditions, Beckmann potential, affine-latency 4/3 bound, polynomial-degree bound, and marginal-cost toll expression. The Japanese and English versions each contain 54 display equations; this locale has 17. Omitted text from the Japanese source is outside this file’s translated scope."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Inspected all 2 Mermaid code blocks and confirmed fences are closed; the full article pages generated Mermaid containers for all locales. No executable code examples occur. Browser rendering remains unchecked because Playwright is not installed in this workspace."
+        },
+        "links": {
+          "status": "checked",
+          "note": "NYC DOT, Seoul Metropolitan Government, and the peer-reviewed Cheonggyecheon Transport Policy study are linked; generated HTML confirms the cited sources are rendered. The multilingual build check verifies reciprocal language links. Existing external endpoints were not all independently probed."
+        }
+      },
+      "summary": "Reviewed this locale against the Japanese original, corrected factual overstatements and citations in the urban case study, and checked the formulas, terminology, Mermaid source, and rendered references. Review status applies only to the content currently present in this translation file.",
+      "limitations": [
+        "This is an AI review, not a native-speaker human editorial sign-off. Locale-specific wording may still benefit from native review.",
+        "This locale is a shorter/adapted article (12 Markdown headings and 17 display equations) compared with the Japanese source (29 headings and 54 display equations). Review covers all text and formulas present in this file; source sections with no translated counterpart were not reviewed and are not claimed as complete.",
+        "The site has not been published, so live post-publication URL and rendering verification remains pending. Browser-based Mermaid rendering remains unverified because Playwright is unavailable; generated HTML contains the expected Mermaid containers. Older external links were not all individually checked for current availability."
+      ]
+    },
+    "post/braess-paradox-selfish-routing-wardrop-equilibrium-price-of-anarchy-networks/index.zh-cn.md": {
+      "source": "post/braess-paradox-selfish-routing-wardrop-equilibrium-price-of-anarchy-networks/index.ja.md",
+      "sourceHash": "086d4c4e5c1746fca6a066bca6bcdcfb2e6b2fe2b677650eea7de8da2cb46d90",
+      "translationHash": "ad1620ba6149c65ba030df34392c76470c05d3e808214a55347b593272abe18d",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all prose currently present in this locale with the Japanese source, especially the Wardrop equilibrium example and the urban cases. Corrected NYC taxi-speed figures (speed, not travel-time reduction), qualified the 2009 pilot/2010 permanent plaza, and described Cheonggyecheon findings as a multi-part project rather than a direct Braess-equilibrium experiment."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized names and usage for Braess’s Paradox, Wardrop user equilibrium and social optimum, latency, marginal congestion externality, Price of Anarchy, and Pigouvian tolls in prose, formulas, and diagrams."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked all 24 display-math blocks present in this file against the model and source. Independently verified the 4,000-car example (65 to 80 minutes; a unilateral deviation costs 85), the 65-minute social optimum, Wardrop conditions, Beckmann potential, affine-latency 4/3 bound, polynomial-degree bound, and marginal-cost toll expression. The Japanese and English versions each contain 54 display equations; this locale has 24. Omitted text from the Japanese source is outside this file’s translated scope."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Inspected all 2 Mermaid code blocks and confirmed fences are closed; the full article pages generated Mermaid containers for all locales. No executable code examples occur. Browser rendering remains unchecked because Playwright is not installed in this workspace."
+        },
+        "links": {
+          "status": "checked",
+          "note": "NYC DOT, Seoul Metropolitan Government, and the peer-reviewed Cheonggyecheon Transport Policy study are linked; generated HTML confirms the cited sources are rendered. The multilingual build check verifies reciprocal language links. Existing external endpoints were not all independently probed."
+        }
+      },
+      "summary": "Reviewed this locale against the Japanese original, corrected factual overstatements and citations in the urban case study, and checked the formulas, terminology, Mermaid source, and rendered references. Review status applies only to the content currently present in this translation file.",
+      "limitations": [
+        "This is an AI review, not a native-speaker human editorial sign-off. Locale-specific wording may still benefit from native review.",
+        "This locale is a shorter/adapted article (13 Markdown headings and 24 display equations) compared with the Japanese source (29 headings and 54 display equations). Review covers all text and formulas present in this file; source sections with no translated counterpart were not reviewed and are not claimed as complete.",
+        "The site has not been published, so live post-publication URL and rendering verification remains pending. Browser-based Mermaid rendering remains unverified because Playwright is unavailable; generated HTML contains the expected Mermaid containers. Older external links were not all individually checked for current availability."
+      ]
+    },
+    "post/braess-paradox-selfish-routing-wardrop-equilibrium-price-of-anarchy-networks/index.zh-tw.md": {
+      "source": "post/braess-paradox-selfish-routing-wardrop-equilibrium-price-of-anarchy-networks/index.ja.md",
+      "sourceHash": "086d4c4e5c1746fca6a066bca6bcdcfb2e6b2fe2b677650eea7de8da2cb46d90",
+      "translationHash": "6c2ffa0fe039c82486e7f3fb7033b1bf4a177c09b6975e99714f3486e38eae8a",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all prose currently present in this locale with the Japanese source, especially the Wardrop equilibrium example and the urban cases. Corrected NYC taxi-speed figures (speed, not travel-time reduction), qualified the 2009 pilot/2010 permanent plaza, and described Cheonggyecheon findings as a multi-part project rather than a direct Braess-equilibrium experiment."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized names and usage for Braess’s Paradox, Wardrop user equilibrium and social optimum, latency, marginal congestion externality, Price of Anarchy, and Pigouvian tolls in prose, formulas, and diagrams."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked all 24 display-math blocks present in this file against the model and source. Independently verified the 4,000-car example (65 to 80 minutes; a unilateral deviation costs 85), the 65-minute social optimum, Wardrop conditions, Beckmann potential, affine-latency 4/3 bound, polynomial-degree bound, and marginal-cost toll expression. The Japanese and English versions each contain 54 display equations; this locale has 24. Omitted text from the Japanese source is outside this file’s translated scope."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Inspected all 2 Mermaid code blocks and confirmed fences are closed; the full article pages generated Mermaid containers for all locales. No executable code examples occur. Browser rendering remains unchecked because Playwright is not installed in this workspace."
+        },
+        "links": {
+          "status": "checked",
+          "note": "NYC DOT, Seoul Metropolitan Government, and the peer-reviewed Cheonggyecheon Transport Policy study are linked; generated HTML confirms the cited sources are rendered. The multilingual build check verifies reciprocal language links. Existing external endpoints were not all independently probed."
+        }
+      },
+      "summary": "Reviewed this locale against the Japanese original, corrected factual overstatements and citations in the urban case study, and checked the formulas, terminology, Mermaid source, and rendered references. Review status applies only to the content currently present in this translation file.",
+      "limitations": [
+        "This is an AI review, not a native-speaker human editorial sign-off. Locale-specific wording may still benefit from native review.",
+        "This locale is a shorter/adapted article (13 Markdown headings and 24 display equations) compared with the Japanese source (29 headings and 54 display equations). Review covers all text and formulas present in this file; source sections with no translated counterpart were not reviewed and are not claimed as complete.",
+        "The site has not been published, so live post-publication URL and rendering verification remains pending. Browser-based Mermaid rendering remains unverified because Playwright is unavailable; generated HTML contains the expected Mermaid containers. Older external links were not all individually checked for current availability."
+      ]
+    }
+  }
+}

@@ -1,0 +1,451 @@
+{
+  "version": 1,
+  "article": "post/fermats-last-theorem/index.md",
+  "scope": "Full-section comparison of the current Japanese source with the Arabic edition: title/metadata, all six sections, equations, historical claims, both Mermaid diagrams, and internal links. Other 12 translations are not covered.",
+  "reviews": {
+    "post/fermats-last-theorem/index.ar.md": {
+      "reviewKind": "ai",
+      "source": "post/fermats-last-theorem/index.md",
+      "sourceHash": "2877cb5aeb554f0b51829f0ea0eec005d0a2e29eb8f6d06872fd98ca82fed119",
+      "translationHash": "97a6ea5591d9566b6dbea287fd2362a4ff3e4e85ed3e0bfdb13c0053dfa5ad18",
+      "reviewedAt": "2026-12-14",
+      "reviewer": "Codex (AI)",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete Arabic edition against all sections of the current Japanese source. Corrected the elapsed-years distinction (about 330 years after Fermat’s death versus about 360 years from the marginal note), refined the Frey–Ribet implication and Wiles’s semistable modularity result, and made the Sophie Germain claim precise."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Arabic terminology for Fermat’s Last Theorem, modular elliptic curves, modular forms (الأشكال المعيارية), semistability, and Sophie Germain primes. Replaced the mistranslation “modular models” with “modular forms”."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the displayed Fermat equation, exponent/domain statement, elliptic-curve equation, conditional Frey-curve argument and the logic connecting semistable modularity to Fermat’s Last Theorem. Updated both Mermaid diagrams to specify semistable curves."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code blocks. Two Mermaid diagrams are present; their labels and logical direction were text-checked. Client-side rendering and accessibility remain unchecked."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared normalized internal destinations against the source. Added Arabic links to Diophantus and Euler; no source destinations are missing. All eight target slugs exist in content/post. No generated-page click-through or external-reference audit."
+        }
+      },
+      "summary": "Full-scope AI review of the current Arabic Fermat Last Theorem edition completed. Source and translation chronology, mathematical history and diagram terminology were corrected; internal destinations now match the source.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native Arabic editor or number-theory historian has approved the text.",
+        "Visual review of Arabic right-to-left layout, KaTeX and Mermaid remains pending.",
+        "The other 12 translations remain unreviewed.",
+        "Full-site build, publication and production post-publication checks remain pending."
+      ]
+    },
+    "post/fermats-last-theorem/index.de.md": {
+      "reviewKind": "ai",
+      "source": "post/fermats-last-theorem/index.md",
+      "sourceHash": "2877cb5aeb554f0b51829f0ea0eec005d0a2e29eb8f6d06872fd98ca82fed119",
+      "translationHash": "ae1ce13055371bee9b8a59aea0f9907e0c4675f04bc2b0c16c775bd0310fd9e3",
+      "reviewedAt": "2026-12-14",
+      "reviewer": "Codex (AI)",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete German edition against the current Japanese source, including all sections, mathematical statements, history and conclusion. Corrected the description chronology, Sophie Germain scope, the distinction between the 330 years from Fermat’s death and about 360 years from the marginal note, and the exact semistable result proved by Wiles."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked German mathematical terminology for Fermat’s Last Theorem, semistable elliptic curves, modularity, modular forms and the Sophie Germain prime condition. Refined “modular forms are the same thing” to describe a mathematical connection."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the Fermat equation/domain, modular elliptic-curve argument, Frey–Ribet implication and logic leading from the semistable modularity theorem to Fermat’s Last Theorem. Updated both Mermaid diagrams to match this scope."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code blocks. Both Mermaid diagrams were checked for text and logical consistency; visual rendering/accessibility remain unchecked."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared normalized internal destinations with the current Japanese source; no source destination is missing and no extra destination was found. Repository slugs exist; generated-page click-through remains unchecked."
+        }
+      },
+      "summary": "Full-scope AI comparison of the current Japanese source and German translation completed. The translation’s title, chronological claim, theorem history and proof diagram were corrected before recording this exact revision.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor or number-theory historian has approved the German text.",
+        "Rendered layout, MathJax and Mermaid behavior/accessibility are not visually reviewed.",
+        "The other 11 translations remain unreviewed.",
+        "Full-site build, publication and production checks remain pending."
+      ]
+    },
+    "post/fermats-last-theorem/index.en.md": {
+      "reviewKind": "ai",
+      "source": "post/fermats-last-theorem/index.md",
+      "sourceHash": "2877cb5aeb554f0b51829f0ea0eec005d0a2e29eb8f6d06872fd98ca82fed119",
+      "translationHash": "6d18514497170cfbabb851cde9091fc491e25a4e1458c15373f0236586fc4075",
+      "reviewedAt": "2026-12-14",
+      "reviewer": "Codex (AI)",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the entire English edition against the current Japanese source. Corrected the description’s 330/360-year chronology, Sophie Germain’s result, the distinction between modular forms and elliptic curves, and the semistable scope of the Frey–Ribet–Wiles argument."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked English terms for Fermat’s Last Theorem, modular forms, semistable elliptic curves, modularity and Sophie Germain primes."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the Fermat equation/domain, elliptic-curve and modular-form relationship, Frey–Ribet implication, and why the semistable modularity result yields Fermat’s Last Theorem. Updated both diagram labels to match."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code blocks. Two Mermaid diagrams were checked for label and logic consistency; rendered diagrams/accessibility remain unchecked."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared normalized internal destinations with the current Japanese source. No source destination is missing and no extra destination was found. Repository slugs exist; generated-page click-through remains unchecked."
+        }
+      },
+      "summary": "Full-scope AI comparison of the current Japanese source and English translation completed. Timeline, mathematical history, diagram statements and language issues were corrected before recording this revision.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor or number-theory historian has approved the English text.",
+        "Rendered page, MathJax and Mermaid behavior/accessibility have not been visually checked.",
+        "The other 10 translations remain unreviewed.",
+        "Full-site build, publication and production checks remain pending."
+      ]
+    },
+    "post/fermats-last-theorem/index.es.md": {
+      "reviewKind": "ai",
+      "source": "post/fermats-last-theorem/index.md",
+      "sourceHash": "2877cb5aeb554f0b51829f0ea0eec005d0a2e29eb8f6d06872fd98ca82fed119",
+      "translationHash": "19dfb0b79702aff6f05b5611a043aba8817f3b668ccc13226bbe4a01e522df8e",
+      "reviewedAt": "2026-12-14",
+      "reviewer": "Codex (AI)",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete Spanish translation against the current Japanese source. Corrected the 330/360-year chronology, Sophie Germain result, misleading claim that modular forms and elliptic curves are the same object, and the scope of the Frey–Ribet–Wiles argument."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Spanish terminology for Fermat’s Last Theorem, semistable elliptic curves, modular forms and Sophie Germain primes."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked equation and domain, the connection between elliptic curves and modular forms, the Frey–Ribet implication, and the semistable modularity result needed for Fermat’s Last Theorem. Updated both diagrams to match."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code blocks. Both Mermaid diagrams’ labels and logical flow were text-checked; rendering/accessibility remain unchecked."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared normalized internal article destinations to the source; none are missing and there are no extras. Repository slugs exist; generated-page click-through remains unchecked."
+        }
+      },
+      "summary": "Full-scope AI comparison of the current Japanese source and Spanish translation completed. Corrected chronology, technical history, term choices and diagrams before this exact revision was recorded.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor or number-theory historian has approved the Spanish text.",
+        "Rendered page, MathJax and Mermaid visuals/accessibility remain unchecked.",
+        "The other nine translations remain unreviewed.",
+        "Full-site build, publication and production checks remain pending."
+      ]
+    },
+    "post/fermats-last-theorem/index.fr.md": {
+      "reviewKind": "ai",
+      "source": "post/fermats-last-theorem/index.md",
+      "sourceHash": "2877cb5aeb554f0b51829f0ea0eec005d0a2e29eb8f6d06872fd98ca82fed119",
+      "translationHash": "065c538a272cd8e747867a9dcf676089005350b20477d34375a3bc46bc32c5cb",
+      "reviewedAt": "2026-12-14",
+      "reviewer": "Codex (AI)",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete French translation against the current Japanese source. Corrected the chronology, Sophie Germain theorem scope, the relationship between elliptic curves and modular forms, and the Frey–Ribet/Wiles proof scope."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked French terminology for Fermat’s Last Theorem, modular forms, semistable elliptic curves and Sophie Germain primes."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the displayed equation/domain and the semistable modularity argument. Corrected both Mermaid diagrams so their statements match the result Wiles proved."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code blocks. Both Mermaid diagrams’ text and logical flow were compared with the source; visual rendering/accessibility remain unchecked."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared normalized internal destinations with the current Japanese source; none is missing and no extra destinations were found. Repository slugs exist; click-through remains unchecked."
+        }
+      },
+      "summary": "Full-scope AI comparison of the current Japanese source and French edition completed. Chronology, theorem history, technical terms and both proof diagrams were corrected before recording the exact revision.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor or number-theory historian has approved this French text.",
+        "Rendered page, MathJax and Mermaid visual/accessibility checks remain pending.",
+        "The other eight translations remain unreviewed.",
+        "Full-site build, publication and production checks remain pending."
+      ]
+    },
+    "post/fermats-last-theorem/index.hi.md": {
+      "reviewKind": "ai",
+      "source": "post/fermats-last-theorem/index.md",
+      "sourceHash": "2877cb5aeb554f0b51829f0ea0eec005d0a2e29eb8f6d06872fd98ca82fed119",
+      "translationHash": "801e31b00a0905fecaa6a0d449afbcff3ee3757fca88b31d1499f0a56d0b64d1",
+      "reviewedAt": "2026-12-14",
+      "reviewer": "Codex (AI)",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete Hindi edition against the current Japanese source. Corrected chronology, Sophie Germain theorem scope, the relationship between elliptic curves and modular forms, and the Frey–Ribet–Wiles semistable proof argument."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Hindi terms for modular forms, semistable elliptic curves and Sophie Germain primes; clarified the definition of modular forms."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked displayed equation and domain, the modularity argument, Frey–Ribet implication and the semistable result needed for Fermat’s Last Theorem. Updated both Mermaid diagrams to state the semistable scope."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code blocks. Two Mermaid diagrams were text-checked for content and logical consistency; rendering/accessibility remain unchecked."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared normalized internal destinations against the Japanese source; no source destination is missing and no extras were found. Repository slugs exist; page click-through remains unchecked."
+        }
+      },
+      "summary": "Full-scope AI comparison of the current Japanese source and Hindi edition completed. Corrected mathematical history, terminology, diagram labels and missing links before recording this revision.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native Hindi editor or number-theory historian has approved the translation.",
+        "Rendered page, MathJax and Mermaid behavior/accessibility remain unchecked.",
+        "The other eight translations remain unreviewed.",
+        "Full-site build, publication and production checks remain pending."
+      ]
+    },
+    "post/fermats-last-theorem/index.id.md": {
+      "reviewKind": "ai",
+      "source": "post/fermats-last-theorem/index.md",
+      "sourceHash": "2877cb5aeb554f0b51829f0ea0eec005d0a2e29eb8f6d06872fd98ca82fed119",
+      "translationHash": "c844c7fe4e21e5956f089d6f044a8613d49fe02d72e2da784c2d5efabb7878f0",
+      "reviewedAt": "2026-12-14",
+      "reviewer": "Codex (AI)",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the full Indonesian edition against the current Japanese source. Corrected the 330/360-year chronology, Sophie Germain result, the relationship between modular forms and elliptic curves, and the Frey–Ribet–Wiles semistable proof scope."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Indonesian mathematical terms for Fermat’s Last Theorem, modular forms, semistable elliptic curves, modularity and Sophie Germain primes."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the equation/domain, elliptic-curve/modularity relationship, Frey–Ribet implication, and why semistable modularity yields Fermat’s Last Theorem. Updated both Mermaid diagrams."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code blocks. The two Mermaid diagrams’ text and logic were checked; rendering/accessibility remain unchecked."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared normalized internal destinations with the current Japanese source; none is missing and no extra destinations were found. Repository slugs exist; generated-page click-through remains unchecked."
+        }
+      },
+      "summary": "Full-scope AI comparison of the current Japanese source and Indonesian translation completed. Corrected chronology, historical scope, diagram claims and terminology before recording this revision.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor or number-theory historian has approved the Indonesian text.",
+        "Rendered page, MathJax and Mermaid behavior/accessibility remain unchecked.",
+        "The other seven translations remain unreviewed.",
+        "Full-site build, publication and production checks remain pending."
+      ]
+    },
+    "post/fermats-last-theorem/index.ko.md": {
+      "reviewKind": "ai",
+      "source": "post/fermats-last-theorem/index.md",
+      "sourceHash": "2877cb5aeb554f0b51829f0ea0eec005d0a2e29eb8f6d06872fd98ca82fed119",
+      "translationHash": "b797a03e4f9e4fdd4b5e7dafeb09cf24519a7e1980c824efe6009483da2fd44f",
+      "reviewedAt": "2026-12-14",
+      "reviewer": "Codex (AI)",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete Korean edition against the current Japanese source. Corrected chronology, Sophie Germain’s first-case result, modular-forms terminology, and the semistable Frey–Ribet–Wiles argument."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Korean mathematical terms for modular forms, semistable elliptic curves and Sophie Germain primes."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the equation/domain, Frey curve implication and the semistable modularity result needed for Fermat’s Last Theorem. Updated both Mermaid diagrams to state the semistable scope."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code blocks. Two Mermaid diagrams were checked textually for logical consistency; rendering/accessibility remain unchecked."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared normalized internal destinations with the Japanese source; none is missing and there are no extra destinations. Repository slugs exist; generated-page click-through remains unchecked."
+        }
+      },
+      "summary": "Full-scope AI comparison of the current Japanese source and Korean edition completed. Corrected chronology, theorem history, terminology, diagrams and missing Kummer/Wiles links before recording this exact revision.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor or number-theory historian has approved the Korean text.",
+        "Rendered page, MathJax and Mermaid behavior/accessibility remain unchecked.",
+        "The other six translations remain unreviewed.",
+        "Full-site build, publication and production checks remain pending."
+      ]
+    },
+    "post/fermats-last-theorem/index.pt.md": {
+      "reviewKind": "ai",
+      "source": "post/fermats-last-theorem/index.md",
+      "sourceHash": "2877cb5aeb554f0b51829f0ea0eec005d0a2e29eb8f6d06872fd98ca82fed119",
+      "translationHash": "7585ad9c318490ff4e38066823705c2f488738348c6416696a21cb7dfbec854b",
+      "reviewedAt": "2026-12-14",
+      "reviewer": "Codex (AI)",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the full Portuguese edition against the current Japanese source. Corrected the 330/360-year chronology, Sophie Germain first-case result, the relationship between modular forms and elliptic curves, and the semistable Frey–Ribet–Wiles proof scope."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Portuguese terminology for the Last Theorem, modular forms, semistable elliptic curves, modularity and Sophie Germain primes."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the equation/domain, modularity argument and why the semistable modularity result yields Fermat’s Last Theorem. Updated both Mermaid diagrams to reflect semistability."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code blocks. The two Mermaid diagrams’ labels and logical flow were text-checked; rendered accessibility remains unchecked."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared normalized internal destinations with the Japanese source; none is missing and there are no extras. Repository slugs exist; generated-page click-through remains unchecked."
+        }
+      },
+      "summary": "Full-scope AI comparison of the current Japanese source and Portuguese edition completed. Chronology, theorem history, technical terms and both proof diagrams were corrected before recording this exact revision.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor or number-theory historian has approved the Portuguese text.",
+        "Rendered page, MathJax and Mermaid behavior/accessibility remain unchecked.",
+        "The other five translations remain unreviewed.",
+        "Full-site build, publication and production checks remain pending."
+      ]
+    },
+    "post/fermats-last-theorem/index.zh-cn.md": {
+      "reviewKind": "ai",
+      "source": "post/fermats-last-theorem/index.md",
+      "sourceHash": "2877cb5aeb554f0b51829f0ea0eec005d0a2e29eb8f6d06872fd98ca82fed119",
+      "translationHash": "3444aa1f8afad51cffd907f159998ec23ad8a3d6e0c779dda5f2c604eafac5f2",
+      "reviewedAt": "2026-12-14",
+      "reviewer": "Codex (AI)",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the full Simplified Chinese edition against the current Japanese source. Corrected the chronology, Sophie Germain first-case result, the connection between modular forms and elliptic curves, and the semistable Frey–Ribet–Wiles proof scope."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Simplified Chinese terminology for modular forms, semistable elliptic curves, modularity and Sophie Germain primes."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the equation/domain, Frey-curve implication and why semistable modularity suffices for Fermat’s Last Theorem. Updated both Mermaid diagrams to reflect semistability."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code blocks. Both Mermaid diagrams were text-checked for labels and logical direction; visual rendering/accessibility remain unchecked."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared normalized internal destinations against the Japanese source; no source destination is missing and there are no extras. Repository slugs exist; generated-page click-through remains unchecked."
+        }
+      },
+      "summary": "Full-scope AI comparison of the current Japanese source and Simplified Chinese edition completed. Corrected chronology, theorem history, terminology, diagram statements and verified internal destinations before recording this exact revision.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor or number-theory historian has approved this text.",
+        "Rendered page, MathJax and Mermaid behavior/accessibility remain unchecked.",
+        "The other four translations remain unreviewed.",
+        "Full-site build, publication and production checks remain pending."
+      ]
+    },
+    "post/fermats-last-theorem/index.zh-tw.md": {
+      "reviewKind": "ai",
+      "source": "post/fermats-last-theorem/index.md",
+      "sourceHash": "2877cb5aeb554f0b51829f0ea0eec005d0a2e29eb8f6d06872fd98ca82fed119",
+      "translationHash": "846c68a7e125b4d6f8862b122821c8643b6a2cc6c7889e8294343bbf37c4dafb",
+      "reviewedAt": "2026-12-14",
+      "reviewer": "Codex (AI)",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete Traditional Chinese edition against the current Japanese source. Corrected the death/publication chronology, Sophie Germain result, modular-forms explanation, and the semistable Frey–Ribet–Wiles argument."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Traditional Chinese terms for modular forms, semistable elliptic curves, modularity and Sophie Germain primes."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the equation/domain, the Frey curve implication and the semistable modularity result that yields Fermat’s Last Theorem. Updated both Mermaid diagrams to match this scope."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code blocks. Both Mermaid diagrams were text-checked for labels and logical consistency; rendered behavior/accessibility remain unchecked."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared normalized internal destinations with the Japanese source; no source destination is missing and no extra destinations were found. Repository slugs exist; generated-page click-through remains unchecked."
+        }
+      },
+      "summary": "Full-scope AI comparison of the current Japanese source and Traditional Chinese edition completed. Corrected chronology, theorem history, technical terms and diagram statements before recording this exact revision.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor or number-theory historian has approved this text.",
+        "Rendered page, MathJax and Mermaid behavior/accessibility remain unchecked.",
+        "The other three translations remain unreviewed.",
+        "Full-site build, publication and production checks remain pending."
+      ]
+    },
+    "post/fermats-last-theorem/index.ru.md": {
+      "reviewKind": "ai",
+      "source": "post/fermats-last-theorem/index.md",
+      "sourceHash": "2877cb5aeb554f0b51829f0ea0eec005d0a2e29eb8f6d06872fd98ca82fed119",
+      "translationHash": "0bf1f45179435041f606cf6d599220ca42c3a39376abb88f9a9d695ea29ea674",
+      "reviewedAt": "2026-12-14",
+      "reviewer": "Codex (AI)",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete Russian edition against the current Japanese source. Corrected chronology, Sophie Germain’s first-case result, the relationship between elliptic curves and modular forms, and the semistable Frey–Ribet–Wiles argument."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Russian terminology for modular forms, semistable elliptic curves, modularity and Sophie Germain primes."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the Fermat equation/domain, the Frey curve implication and why the semistable modularity result proves Fermat’s Last Theorem. Updated both Mermaid diagrams."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code blocks. Two Mermaid diagrams were text-checked for logic; rendering/accessibility remain unchecked."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared normalized internal destinations with the Japanese source; no source destination is missing and no extra destinations were found. Repository slugs exist; generated-page click-through remains unchecked."
+        }
+      },
+      "summary": "Full-scope AI comparison of the current Japanese source and Russian edition completed. Corrected chronology, theorem history, terminology and proof diagrams before recording this exact revision.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor or number-theory historian has approved the Russian text.",
+        "Rendered page, MathJax and Mermaid behavior/accessibility remain unchecked.",
+        "The other two translations remain unreviewed.",
+        "Full-site build, publication and production checks remain pending."
+      ]
+    }
+  }
+}

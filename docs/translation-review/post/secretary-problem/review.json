@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/secretary-problem/index.ar.md": {
+      "source": "post/secretary-problem/index.md",
+      "sourceHash": "f63f3acb6a2fc4e39457f9f804486446461f4fde450f105aaabf91acdb7b08ac",
+      "translationHash": "0086a6a5c25af99774e660e829f3a8b7562e9298c8d0b5b1e3a454b152787d29",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳で一様な順序、相対順位、即決、選択なしを照合。住居・駐車・結婚への無条件な適用を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "r を選択開始位置、m=r−1 を観察人数として統一。OxfordとPennの資料を参照。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "有限Nの確率、r=1の例外、極限1/eを照合。N≤7の全順列で確率式を検証。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全版に同一のPythonシミュレーションを追加。固定乱数と厳密確率を実行し、フロー図を13版で確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Oxfordの講義資料とPennの論考を参照として追加。"
+        }
+      },
+      "summary": "有限人数での例外、選択しない場合、37%の条件を明記し、実行可能なシミュレーションを追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "13版の図と数式をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/secretary-problem/index.de.md": {
+      "source": "post/secretary-problem/index.md",
+      "sourceHash": "f63f3acb6a2fc4e39457f9f804486446461f4fde450f105aaabf91acdb7b08ac",
+      "translationHash": "92fa08b2158d12c839a99c09b84114c27974105f12e69c38dfec4349cc4da129",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳で一様な順序、相対順位、即決、選択なしを照合。住居・駐車・結婚への無条件な適用を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "r を選択開始位置、m=r−1 を観察人数として統一。OxfordとPennの資料を参照。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "有限Nの確率、r=1の例外、極限1/eを照合。N≤7の全順列で確率式を検証。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全版に同一のPythonシミュレーションを追加。固定乱数と厳密確率を実行し、フロー図を13版で確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Oxfordの講義資料とPennの論考を参照として追加。"
+        }
+      },
+      "summary": "有限人数での例外、選択しない場合、37%の条件を明記し、実行可能なシミュレーションを追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "13版の図と数式をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/secretary-problem/index.en.md": {
+      "source": "post/secretary-problem/index.md",
+      "sourceHash": "f63f3acb6a2fc4e39457f9f804486446461f4fde450f105aaabf91acdb7b08ac",
+      "translationHash": "a2ba19aa43fcbd5ca28db6b0b7ec42c32905fdd4b42e49d94bfde63c17ebfc37",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳で一様な順序、相対順位、即決、選択なしを照合。住居・駐車・結婚への無条件な適用を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "r を選択開始位置、m=r−1 を観察人数として統一。OxfordとPennの資料を参照。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "有限Nの確率、r=1の例外、極限1/eを照合。N≤7の全順列で確率式を検証。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全版に同一のPythonシミュレーションを追加。固定乱数と厳密確率を実行し、フロー図を13版で確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Oxfordの講義資料とPennの論考を参照として追加。"
+        }
+      },
+      "summary": "有限人数での例外、選択しない場合、37%の条件を明記し、実行可能なシミュレーションを追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "13版の図と数式をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/secretary-problem/index.es.md": {
+      "source": "post/secretary-problem/index.md",
+      "sourceHash": "f63f3acb6a2fc4e39457f9f804486446461f4fde450f105aaabf91acdb7b08ac",
+      "translationHash": "986f693efa10545790d5b07da7af22bf473afda4989d639095ece4b6cd380766",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳で一様な順序、相対順位、即決、選択なしを照合。住居・駐車・結婚への無条件な適用を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "r を選択開始位置、m=r−1 を観察人数として統一。OxfordとPennの資料を参照。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "有限Nの確率、r=1の例外、極限1/eを照合。N≤7の全順列で確率式を検証。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全版に同一のPythonシミュレーションを追加。固定乱数と厳密確率を実行し、フロー図を13版で確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Oxfordの講義資料とPennの論考を参照として追加。"
+        }
+      },
+      "summary": "有限人数での例外、選択しない場合、37%の条件を明記し、実行可能なシミュレーションを追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "13版の図と数式をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/secretary-problem/index.fr.md": {
+      "source": "post/secretary-problem/index.md",
+      "sourceHash": "f63f3acb6a2fc4e39457f9f804486446461f4fde450f105aaabf91acdb7b08ac",
+      "translationHash": "638a69d500950432455d92da85e1349c6d69bb7bdd65ee6c38d949cd20f90226",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳で一様な順序、相対順位、即決、選択なしを照合。住居・駐車・結婚への無条件な適用を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "r を選択開始位置、m=r−1 を観察人数として統一。OxfordとPennの資料を参照。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "有限Nの確率、r=1の例外、極限1/eを照合。N≤7の全順列で確率式を検証。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全版に同一のPythonシミュレーションを追加。固定乱数と厳密確率を実行し、フロー図を13版で確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Oxfordの講義資料とPennの論考を参照として追加。"
+        }
+      },
+      "summary": "有限人数での例外、選択しない場合、37%の条件を明記し、実行可能なシミュレーションを追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "13版の図と数式をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/secretary-problem/index.hi.md": {
+      "source": "post/secretary-problem/index.md",
+      "sourceHash": "f63f3acb6a2fc4e39457f9f804486446461f4fde450f105aaabf91acdb7b08ac",
+      "translationHash": "39cefcf91e142672663b8ec11af312a9410158dfe413058a858e4e4bc944be46",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳で一様な順序、相対順位、即決、選択なしを照合。住居・駐車・結婚への無条件な適用を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "r を選択開始位置、m=r−1 を観察人数として統一。OxfordとPennの資料を参照。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "有限Nの確率、r=1の例外、極限1/eを照合。N≤7の全順列で確率式を検証。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全版に同一のPythonシミュレーションを追加。固定乱数と厳密確率を実行し、フロー図を13版で確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Oxfordの講義資料とPennの論考を参照として追加。"
+        }
+      },
+      "summary": "有限人数での例外、選択しない場合、37%の条件を明記し、実行可能なシミュレーションを追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "13版の図と数式をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/secretary-problem/index.id.md": {
+      "source": "post/secretary-problem/index.md",
+      "sourceHash": "f63f3acb6a2fc4e39457f9f804486446461f4fde450f105aaabf91acdb7b08ac",
+      "translationHash": "05e530be8757923029d86f5ed7581ee2619f1195e2182c4a04497cf1951989e5",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳で一様な順序、相対順位、即決、選択なしを照合。住居・駐車・結婚への無条件な適用を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "r を選択開始位置、m=r−1 を観察人数として統一。OxfordとPennの資料を参照。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "有限Nの確率、r=1の例外、極限1/eを照合。N≤7の全順列で確率式を検証。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全版に同一のPythonシミュレーションを追加。固定乱数と厳密確率を実行し、フロー図を13版で確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Oxfordの講義資料とPennの論考を参照として追加。"
+        }
+      },
+      "summary": "有限人数での例外、選択しない場合、37%の条件を明記し、実行可能なシミュレーションを追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "13版の図と数式をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/secretary-problem/index.ko.md": {
+      "source": "post/secretary-problem/index.md",
+      "sourceHash": "f63f3acb6a2fc4e39457f9f804486446461f4fde450f105aaabf91acdb7b08ac",
+      "translationHash": "5cd93225e8518540b77429dee57b88d22c179a59b00ae28f7bdba5f7eddef36a",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳で一様な順序、相対順位、即決、選択なしを照合。住居・駐車・結婚への無条件な適用を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "r を選択開始位置、m=r−1 を観察人数として統一。OxfordとPennの資料を参照。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "有限Nの確率、r=1の例外、極限1/eを照合。N≤7の全順列で確率式を検証。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全版に同一のPythonシミュレーションを追加。固定乱数と厳密確率を実行し、フロー図を13版で確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Oxfordの講義資料とPennの論考を参照として追加。"
+        }
+      },
+      "summary": "有限人数での例外、選択しない場合、37%の条件を明記し、実行可能なシミュレーションを追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "13版の図と数式をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/secretary-problem/index.pt.md": {
+      "source": "post/secretary-problem/index.md",
+      "sourceHash": "f63f3acb6a2fc4e39457f9f804486446461f4fde450f105aaabf91acdb7b08ac",
+      "translationHash": "d5fc11c9a14b100b67ee1cb009eee4d3d70a5d990256dbf32ad7b0fbed03e171",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳で一様な順序、相対順位、即決、選択なしを照合。住居・駐車・結婚への無条件な適用を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "r を選択開始位置、m=r−1 を観察人数として統一。OxfordとPennの資料を参照。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "有限Nの確率、r=1の例外、極限1/eを照合。N≤7の全順列で確率式を検証。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全版に同一のPythonシミュレーションを追加。固定乱数と厳密確率を実行し、フロー図を13版で確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Oxfordの講義資料とPennの論考を参照として追加。"
+        }
+      },
+      "summary": "有限人数での例外、選択しない場合、37%の条件を明記し、実行可能なシミュレーションを追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "13版の図と数式をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/secretary-problem/index.ru.md": {
+      "source": "post/secretary-problem/index.md",
+      "sourceHash": "f63f3acb6a2fc4e39457f9f804486446461f4fde450f105aaabf91acdb7b08ac",
+      "translationHash": "d17922740cbb2b07e4d16c5a86d072616e3724d5eefd870fff6b01231cde9dd7",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳で一様な順序、相対順位、即決、選択なしを照合。住居・駐車・結婚への無条件な適用を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "r を選択開始位置、m=r−1 を観察人数として統一。OxfordとPennの資料を参照。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "有限Nの確率、r=1の例外、極限1/eを照合。N≤7の全順列で確率式を検証。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全版に同一のPythonシミュレーションを追加。固定乱数と厳密確率を実行し、フロー図を13版で確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Oxfordの講義資料とPennの論考を参照として追加。"
+        }
+      },
+      "summary": "有限人数での例外、選択しない場合、37%の条件を明記し、実行可能なシミュレーションを追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "13版の図と数式をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/secretary-problem/index.zh-cn.md": {
+      "source": "post/secretary-problem/index.md",
+      "sourceHash": "f63f3acb6a2fc4e39457f9f804486446461f4fde450f105aaabf91acdb7b08ac",
+      "translationHash": "40361df44a997de564ac92cfc3d373624ffeb7cb6ccf613549e16fc7ff43b60b",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳で一様な順序、相対順位、即決、選択なしを照合。住居・駐車・結婚への無条件な適用を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "r を選択開始位置、m=r−1 を観察人数として統一。OxfordとPennの資料を参照。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "有限Nの確率、r=1の例外、極限1/eを照合。N≤7の全順列で確率式を検証。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全版に同一のPythonシミュレーションを追加。固定乱数と厳密確率を実行し、フロー図を13版で確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Oxfordの講義資料とPennの論考を参照として追加。"
+        }
+      },
+      "summary": "有限人数での例外、選択しない場合、37%の条件を明記し、実行可能なシミュレーションを追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "13版の図と数式をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/secretary-problem/index.zh-tw.md": {
+      "source": "post/secretary-problem/index.md",
+      "sourceHash": "f63f3acb6a2fc4e39457f9f804486446461f4fde450f105aaabf91acdb7b08ac",
+      "translationHash": "8ae212c878ec0e2337c5e58f4cd0ef7657ccc472accc8329359705ab1ea7dd52",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳で一様な順序、相対順位、即決、選択なしを照合。住居・駐車・結婚への無条件な適用を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "r を選択開始位置、m=r−1 を観察人数として統一。OxfordとPennの資料を参照。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "有限Nの確率、r=1の例外、極限1/eを照合。N≤7の全順列で確率式を検証。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全版に同一のPythonシミュレーションを追加。固定乱数と厳密確率を実行し、フロー図を13版で確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Oxfordの講義資料とPennの論考を参照として追加。"
+        }
+      },
+      "summary": "有限人数での例外、選択しない場合、37%の条件を明記し、実行可能なシミュレーションを追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "13版の図と数式をローカルで確認。公開後確認は未実施。"
+      ]
+    }
+  }
+}

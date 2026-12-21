@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "article": "post/ヘーゲルの弁証法",
+  "sourceLocale": "ja",
+  "reviewedAt": "2026-11-28",
+  "reviewer": "Codex (AI)",
+  "reviews": {
+    "post/ヘーゲルの弁証法/index.id.md": {
+      "source": "post/ヘーゲルの弁証法/index.md",
+      "sourceHash": "f126d01b86ec98cb8ecd11bcd9cc08085f2456f5d565fd7bb66954d8551c385a",
+      "translationHash": "7b7c6ed3933ee7af6a57f00837b74488852ae14e34de626f9630ce2a545fbf6a",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full text with the Japanese source; revised the interpretation as personal and introductory, and aligned the nature and software analogies with the source’s new qualifications."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Hegel, dialectic, Aufhebung/sublation, contradiction, Newton’s third law, friction, software defect, test, requirement, and design terms in the target language."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical expressions or derivations occur in the article."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code blocks, configuration, or diagrams occur; software is discussed only in prose."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all four link targets with the Japanese source; Kotobank, Stanford Encyclopedia of Philosophy, and both OpenStax targets match. Sources and review scope are recorded in source-notes.md."
+        }
+      },
+      "summary": "ヘーゲルの説明を筆者の入門的解釈と明示し、三段階公式への還元を避ける注意を追加。自然科学の比喩を物理法則の証明と混同しないようにし、ニュートン第三法則・摩擦の説明と、ソフトウェアのバグに関する断定を12言語すべてで修正。",
+      "limitations": [
+        "Reviewer is AI (Codex); no native-speaker or independent Hegel-scholar signoff is claimed.",
+        "Applies only to exact Japanese source and translation hashes recorded here.",
+        "The article is an introductory personal interpretation, not an exhaustive scholarly commentary on Hegel.",
+        "Nature and software are presented as analogies; the text does not claim that physics proves Hegel’s philosophy.",
+        "No build, deployment, or post-publication inspection is claimed.",
+        "Thai is absent from this bundle and is not represented as reviewed."
+      ]
+    }
+  }
+}

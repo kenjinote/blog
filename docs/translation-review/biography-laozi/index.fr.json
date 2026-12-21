@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-laozi/index.fr.md": {
+      "source": "post/biography-laozi/index.md",
+      "sourceHash": "d21b6dc5ff2b9730d7c9aff8071a0fbc7c2ef76a0ee167db16193d797ec34528",
+      "translationHash": "6ac192cfb9334663541ad1fa180e5c85450f4fc65820e2cc3c9cd679934a8f3d",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the entire French edition and its diagram with Japanese, including the source’s uncertainty about Laozi’s historicity and its distinction between Daojia and Daojiao; no verified meaning defect was found."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed Dao, Wuwei, Ziran, Daodejing, Daojia/Daojiao, Lao-Zhuang and Taishang Laojun; terminology preserves the source’s philosophical and religious distinctions."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations or mathematical derivations appear."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The Mermaid diagram is conceptual; no executable code appears."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "Neither edition contains inline links; no destinations require comparison."
+        }
+      },
+      "summary": "Reviewed the full French edition against Japanese; no verified translation defect requiring an edit was found. The duplicate date field was removed from all editions before review.",
+      "limitations": [
+        "AI-only review; no independent French native-speaker or Daoist-studies specialist review.",
+        "Public rendering and external verification remain pending."
+      ]
+    }
+  }
+}

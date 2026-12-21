@@ -1,0 +1,458 @@
+{
+  "version": 1,
+  "slug": "css-houdini-rendering-pipeline",
+  "reviewer": "Codex (AI)",
+  "reviewerKind": "ai",
+  "reviewedAt": "2026-12-01",
+  "source": "post/css-houdini-rendering-pipeline/index.md",
+  "sourceHash": "fe9352e0a31b800f51f3f8bc89e3dfb5ce3a34fba3c6768741025a45e7a22d05",
+  "comparisonBase": {
+    "japanese": "post/css-houdini-rendering-pipeline/index.md",
+    "japaneseHash": "fe9352e0a31b800f51f3f8bc89e3dfb5ce3a34fba3c6768741025a45e7a22d05"
+  },
+  "scope": [
+    "meaning",
+    "terminology",
+    "mathematics",
+    "code and diagrams",
+    "links"
+  ],
+  "sourcesConsulted": [
+    "W3C CSS Painting API Level 1: https://www.w3.org/TR/css-paint-api-1/",
+    "W3C CSS Typed OM Level 1: https://www.w3.org/TR/css-typed-om-1/",
+    "W3C CSS Properties and Values API Level 1: https://www.w3.org/TR/css-properties-values-api-1/",
+    "W3C CSS Layout API Level 1: https://www.w3.org/TR/css-layout-api-1/",
+    "W3C CSS Houdini drafts: https://github.com/w3c/css-houdini-drafts",
+    "Chrome for Developers, Houdini overview: https://developer.chrome.com/docs/css-ui/houdini"
+  ],
+  "reviews": {
+    "post/css-houdini-rendering-pipeline/index.en.md": {
+      "source": "post/css-houdini-rendering-pipeline/index.md",
+      "sourceHash": "fe9352e0a31b800f51f3f8bc89e3dfb5ce3a34fba3c6768741025a45e7a22d05",
+      "translationHash": "cc74b92934532b2859d97028d3570d000d850a59d370592738df9ce45db9ceb3",
+      "reviewedAt": "2026-12-01",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "The full English translation was compared with the revised Japanese source. Technical overclaims about Worklets, main-thread execution, performance, API maturity, and browser support were corrected.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full article from introduction through conclusion. Clarified that Houdini APIs expose specific extension points and that Worklet execution and availability vary by API and browser."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked CSS Houdini, Worklet versus Web Worker, CSS Painting API, Typed OM, Properties and Values API, CSS Layout API, Animation Worklet, compositor, and layout thrashing usage."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations. The frame-time example was corrected to state that a 60 Hz frame is approximately 16.7 ms, with actual duration depending on refresh rate and workload."
+        },
+        "code": {
+          "status": "checked",
+          "note": "There are no executable code blocks. The single Mermaid rendering-pipeline diagram and inline API examples were inspected statically; they were not executed or rendered."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The article contains no hyperlinks to check."
+        }
+      },
+      "limitations": [
+        "AI review; a native English editor has not confirmed the translation.",
+        "The site build, rendered Mermaid diagram, runtime behavior across browsers, and post-publication display have not been checked."
+      ]
+    },
+    "post/css-houdini-rendering-pipeline/index.de.md": {
+      "source": "post/css-houdini-rendering-pipeline/index.md",
+      "sourceHash": "fe9352e0a31b800f51f3f8bc89e3dfb5ce3a34fba3c6768741025a45e7a22d05",
+      "translationHash": "6031192c0a0c5cd756c853e2350df1781097f61c3c70410500cb0a8a19a19ddb",
+      "reviewedAt": "2026-12-01",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Die vollständige deutsche Übersetzung wurde mit der überarbeiteten japanischen Quelle verglichen. Übertreibungen zu Worklets, Thread-Ausführung, Leistung und API-Verfügbarkeit wurden korrigiert; Begriffe, Diagramm und Übersetzungstreue wurden geprüft.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Einleitung bis Schluss vollständig mit der japanischen Quelle verglichen. Zweck und Grenzen der Houdini-APIs, Worklet-Ausführung, Paint, Typed OM, registrierte Eigenschaften, Layout API und Animation Worklet geprüft und angepasst."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "CSS Houdini, Worklet und Web Worker, CSS Painting API, Typed OM, Properties and Values API, CSS Layout API, Animation Worklet, Compositor und Layout Thrashing geprüft."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Keine Gleichungen. Der Zeitwert wurde als ungefähr 16,7 ms pro Frame bei 60 Hz eingeordnet; die tatsächliche Frame-Dauer hängt von Bildwiederholrate und Auslastung ab."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Kein ausführbarer Codeblock. Ein Mermaid-Diagramm und Inline-API-Beispiele statisch geprüft; weder Diagramm noch Beispiele wurden ausgeführt."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "Keine Hyperlinks im Artikel."
+        }
+      },
+      "limitations": [
+        "校閲はAIによる。ドイツ語／スペイン語のネイティブ校閲者は確認していない。",
+        "サイトビルド、Mermaid実描画、ブラウザ横断実行、公開後表示は未確認。"
+      ]
+    },
+    "post/css-houdini-rendering-pipeline/index.es.md": {
+      "source": "post/css-houdini-rendering-pipeline/index.md",
+      "sourceHash": "fe9352e0a31b800f51f3f8bc89e3dfb5ce3a34fba3c6768741025a45e7a22d05",
+      "translationHash": "e3c9f5c98583c2a5f2e8eec65a437586a7b32f80c6f2b98f65b3e6113dbcbce3",
+      "reviewedAt": "2026-12-01",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Se comparó íntegramente la traducción española con el original japonés actualizado. Se corrigieron exageraciones sobre Worklets, ejecución en hilos, rendimiento y disponibilidad de las API; se revisaron la terminología, el diagrama y la correspondencia.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Comparación completa desde la introducción hasta la conclusión. Se comprobaron y ajustaron el propósito y los límites de las API Houdini, Worklets, Paint, Typed OM, propiedades registradas, Layout API y Animation Worklet."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Se revisaron CSS Houdini, Worklet frente a Web Worker, CSS Painting API, Typed OM, Properties and Values API, CSS Layout API, Animation Worklet, compositor y Layout Thrashing."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No hay ecuaciones. Se precisó que un fotograma dura aproximadamente 16,7 ms a 60 Hz; el tiempo real depende de la frecuencia de refresco y de la carga."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No hay bloques de código ejecutable. Se revisaron estáticamente un diagrama Mermaid y ejemplos de API en línea; no se ejecutaron ni renderizaron."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "El artículo no contiene hipervínculos."
+        }
+      },
+      "limitations": [
+        "校閲はAIによる。ドイツ語／スペイン語のネイティブ校閲者は確認していない。",
+        "サイトビルド、Mermaid実描画、ブラウザ横断実行、公開後表示は未確認。"
+      ]
+    },
+    "post/css-houdini-rendering-pipeline/index.fr.md": {
+      "source": "post/css-houdini-rendering-pipeline/index.md",
+      "sourceHash": "fe9352e0a31b800f51f3f8bc89e3dfb5ce3a34fba3c6768741025a45e7a22d05",
+      "translationHash": "cedf051d9bead4f7cebb606930088644f70242a7c06f7131d52bc7207a79e582",
+      "reviewedAt": "2026-12-01",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "La traduction française a été comparée intégralement à la source japonaise actualisée. Les affirmations excessives sur les Worklets, les threads, les performances et la disponibilité ont été corrigées ; terminologie, diagramme et correspondance ont été vérifiés.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Comparaison complète de l’introduction à la conclusion. Vérification et correction des objectifs et limites de Houdini, des Worklets, de Paint, Typed OM, des propriétés enregistrées, de Layout API et Animation Worklet."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Vérification de CSS Houdini, Worklet/Worker, CSS Painting API, Typed OM, Properties and Values API, CSS Layout API, Animation Worklet, compositeur et Layout Thrashing."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Aucune équation. La durée a été précisée à environ 16,7 ms pour une image à 60 Hz ; la durée réelle varie selon le taux de rafraîchissement et la charge."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Aucun bloc de code exécutable. Un diagramme Mermaid et les exemples API intégrés ont été vérifiés statiquement, sans exécution ni rendu."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "L’article ne contient aucun hyperlien."
+        }
+      },
+      "limitations": [
+        "Relecture par IA ; aucun éditeur natif francophone n’a confirmé le texte.",
+        "Compilation du site, rendu Mermaid, essais sur plusieurs navigateurs et affichage après publication non vérifiés."
+      ]
+    },
+    "post/css-houdini-rendering-pipeline/index.ar.md": {
+      "source": "post/css-houdini-rendering-pipeline/index.md",
+      "sourceHash": "fe9352e0a31b800f51f3f8bc89e3dfb5ce3a34fba3c6768741025a45e7a22d05",
+      "translationHash": "5a8cf76a543e09a2606ae0f62a3f0d074f4cf26db57a214fc6f4fa5f58f7fa1c",
+      "reviewedAt": "2026-12-01",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "アラビア語版を日本語原文と冒頭から結論まで全文照合。Houdini APIの拡張範囲、Workletの実行環境、性能保証、API成熟度とブラウザ対応の断定を修正し、用語・図・コード例を確認。",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "導入から結論まで全文照合。HoudiniのAPIごとの拡張範囲、Polyfill、レイアウトスラッシング、Paint、Typed OM、登録プロパティ、Layout API、Animation Workletの説明を原文と突合した。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "CSS Houdini、WorkletとWeb Worker、CSS Painting API、Typed OM、Properties and Values API、CSS Layout API、Animation Worklet、compositor、Layout Thrashingを確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数式なし。60Hzで1フレーム約16.7msという例を確認し、実際のフレーム時間はリフレッシュレートと負荷に依存すると明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行可能コードブロックなし。Mermaid図1点の構造とインラインAPI例を静的確認。描画・実行は未実施。"
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "記事にハイパーリンクなし。"
+        }
+      },
+      "limitations": [
+        "校閲はAIによる。アラビア語のネイティブ話者による確認は未実施。",
+        "サイトビルド、Mermaid実描画、複数ブラウザ実行、公開後表示は未確認。"
+      ]
+    },
+    "post/css-houdini-rendering-pipeline/index.hi.md": {
+      "source": "post/css-houdini-rendering-pipeline/index.md",
+      "sourceHash": "fe9352e0a31b800f51f3f8bc89e3dfb5ce3a34fba3c6768741025a45e7a22d05",
+      "translationHash": "0593e285993181b15a5ad3b1c7945461625d1af5b30d5074f73cecc5cc74ba83",
+      "reviewedAt": "2026-12-01",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "ヒンディー語版を日本語原文と冒頭から結論まで全文照合。Houdini APIの拡張範囲、Workletの実行環境、性能保証、API成熟度とブラウザ対応の断定を修正し、用語・図・コード例を確認。",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "導入から結論まで全文照合。HoudiniのAPIごとの拡張範囲、Polyfill、レイアウトスラッシング、Paint、Typed OM、登録プロパティ、Layout API、Animation Workletの説明を原文と突合した。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "CSS Houdini、WorkletとWeb Worker、CSS Painting API、Typed OM、Properties and Values API、CSS Layout API、Animation Worklet、compositor、Layout Thrashingを確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数式なし。60Hzで1フレーム約16.7msという例を確認し、実際のフレーム時間はリフレッシュレートと負荷に依存すると明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行可能コードブロックなし。Mermaid図1点の構造とインラインAPI例を静的確認。描画・実行は未実施。"
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "記事にハイパーリンクなし。"
+        }
+      },
+      "limitations": [
+        "校閲はAIによる。ヒンディー語のネイティブ話者による確認は未実施。",
+        "サイトビルド、Mermaid実描画、複数ブラウザ実行、公開後表示は未確認。"
+      ]
+    },
+    "post/css-houdini-rendering-pipeline/index.id.md": {
+      "source": "post/css-houdini-rendering-pipeline/index.md",
+      "sourceHash": "fe9352e0a31b800f51f3f8bc89e3dfb5ce3a34fba3c6768741025a45e7a22d05",
+      "translationHash": "5aeb6aa2327c4ce101d0a1d7a627ada283bf6e2f7877b28d593639e2e1183427",
+      "reviewedAt": "2026-12-01",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "インドネシア語版を日本語原文と冒頭から結論まで全文照合。Houdini APIの拡張範囲、Workletの実行環境、性能保証、API成熟度とブラウザ対応の断定を修正し、用語・図・コード例を確認。",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "導入から結論まで全文照合。HoudiniのAPIごとの拡張範囲、Polyfill、レイアウトスラッシング、Paint、Typed OM、登録プロパティ、Layout API、Animation Workletの説明を原文と突合した。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "CSS Houdini、WorkletとWeb Worker、CSS Painting API、Typed OM、Properties and Values API、CSS Layout API、Animation Worklet、compositor、Layout Thrashingを確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数式なし。60Hzで1フレーム約16.7msという例を確認し、実際のフレーム時間はリフレッシュレートと負荷に依存すると明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行可能コードブロックなし。Mermaid図1点の構造とインラインAPI例を静的確認。描画・実行は未実施。"
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "記事にハイパーリンクなし。"
+        }
+      },
+      "limitations": [
+        "校閲はAIによる。インドネシア語のネイティブ話者による確認は未実施。",
+        "サイトビルド、Mermaid実描画、複数ブラウザ実行、公開後表示は未確認。"
+      ]
+    },
+    "post/css-houdini-rendering-pipeline/index.ko.md": {
+      "source": "post/css-houdini-rendering-pipeline/index.md",
+      "sourceHash": "fe9352e0a31b800f51f3f8bc89e3dfb5ce3a34fba3c6768741025a45e7a22d05",
+      "translationHash": "b993801a48aba67b3a9138c973be8df75d5863779ae8b6ccefedea6529289108",
+      "reviewedAt": "2026-12-01",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "韓国語版を日本語原文と冒頭から結論まで全文照合。Houdini APIの拡張範囲、Workletの実行環境、性能保証、API成熟度とブラウザ対応の断定を修正し、用語・図・コード例を確認。",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "導入から結論まで全文照合。HoudiniのAPIごとの拡張範囲、Polyfill、レイアウトスラッシング、Paint、Typed OM、登録プロパティ、Layout API、Animation Workletの説明を原文と突合した。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "CSS Houdini、WorkletとWeb Worker、CSS Painting API、Typed OM、Properties and Values API、CSS Layout API、Animation Worklet、compositor、Layout Thrashingを確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数式なし。60Hzで1フレーム約16.7msという例を確認し、実際のフレーム時間はリフレッシュレートと負荷に依存すると明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行可能コードブロックなし。Mermaid図1点の構造とインラインAPI例を静的確認。描画・実行は未実施。"
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "記事にハイパーリンクなし。"
+        }
+      },
+      "limitations": [
+        "校閲はAIによる。韓国語のネイティブ話者による確認は未実施。",
+        "サイトビルド、Mermaid実描画、複数ブラウザ実行、公開後表示は未確認。"
+      ]
+    },
+    "post/css-houdini-rendering-pipeline/index.pt.md": {
+      "source": "post/css-houdini-rendering-pipeline/index.md",
+      "sourceHash": "fe9352e0a31b800f51f3f8bc89e3dfb5ce3a34fba3c6768741025a45e7a22d05",
+      "translationHash": "68757af09da6ba27f8cdb1b077d6e643e28f71a25d5002d8b73debd1127a3aa8",
+      "reviewedAt": "2026-12-01",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "ポルトガル語版を日本語原文と冒頭から結論まで全文照合。Houdini APIの拡張範囲、Workletの実行環境、性能保証、API成熟度とブラウザ対応の断定を修正し、用語・図・コード例を確認。",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "導入から結論まで全文照合。HoudiniのAPIごとの拡張範囲、Polyfill、レイアウトスラッシング、Paint、Typed OM、登録プロパティ、Layout API、Animation Workletの説明を原文と突合した。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "CSS Houdini、WorkletとWeb Worker、CSS Painting API、Typed OM、Properties and Values API、CSS Layout API、Animation Worklet、compositor、Layout Thrashingを確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数式なし。60Hzで1フレーム約16.7msという例を確認し、実際のフレーム時間はリフレッシュレートと負荷に依存すると明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行可能コードブロックなし。Mermaid図1点の構造とインラインAPI例を静的確認。描画・実行は未実施。"
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "記事にハイパーリンクなし。"
+        }
+      },
+      "limitations": [
+        "校閲はAIによる。ポルトガル語のネイティブ話者による確認は未実施。",
+        "サイトビルド、Mermaid実描画、複数ブラウザ実行、公開後表示は未確認。"
+      ]
+    },
+    "post/css-houdini-rendering-pipeline/index.ru.md": {
+      "source": "post/css-houdini-rendering-pipeline/index.md",
+      "sourceHash": "fe9352e0a31b800f51f3f8bc89e3dfb5ce3a34fba3c6768741025a45e7a22d05",
+      "translationHash": "acded02c96ea1040ad15d0a668500d7772408cacec1b34e63d4c6a1678fd105a",
+      "reviewedAt": "2026-12-01",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "ロシア語版を日本語原文と冒頭から結論まで全文照合。Houdini APIの拡張範囲、Workletの実行環境、性能保証、API成熟度とブラウザ対応の断定を修正し、用語・図・コード例を確認。",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "導入から結論まで全文照合。HoudiniのAPIごとの拡張範囲、Polyfill、レイアウトスラッシング、Paint、Typed OM、登録プロパティ、Layout API、Animation Workletの説明を原文と突合した。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "CSS Houdini、WorkletとWeb Worker、CSS Painting API、Typed OM、Properties and Values API、CSS Layout API、Animation Worklet、compositor、Layout Thrashingを確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数式なし。60Hzで1フレーム約16.7msという例を確認し、実際のフレーム時間はリフレッシュレートと負荷に依存すると明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行可能コードブロックなし。Mermaid図1点の構造とインラインAPI例を静的確認。描画・実行は未実施。"
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "記事にハイパーリンクなし。"
+        }
+      },
+      "limitations": [
+        "校閲はAIによる。ロシア語のネイティブ話者による確認は未実施。",
+        "サイトビルド、Mermaid実描画、複数ブラウザ実行、公開後表示は未確認。"
+      ]
+    },
+    "post/css-houdini-rendering-pipeline/index.zh-cn.md": {
+      "source": "post/css-houdini-rendering-pipeline/index.md",
+      "sourceHash": "fe9352e0a31b800f51f3f8bc89e3dfb5ce3a34fba3c6768741025a45e7a22d05",
+      "translationHash": "fb7f44fd031fa20fb231b9994da7c73889297e89fa9af31c682f937f90275248",
+      "reviewedAt": "2026-12-01",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "簡体字中国語版を日本語原文と冒頭から結論まで全文照合。Houdini APIの拡張範囲、Workletの実行環境、性能保証、API成熟度とブラウザ対応の断定を修正し、用語・図・コード例を確認。",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "導入から結論まで全文照合。HoudiniのAPIごとの拡張範囲、Polyfill、レイアウトスラッシング、Paint、Typed OM、登録プロパティ、Layout API、Animation Workletの説明を原文と突合した。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "CSS Houdini、WorkletとWeb Worker、CSS Painting API、Typed OM、Properties and Values API、CSS Layout API、Animation Worklet、compositor、Layout Thrashingを確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数式なし。60Hzで1フレーム約16.7msという例を確認し、実際のフレーム時間はリフレッシュレートと負荷に依存すると明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行可能コードブロックなし。Mermaid図1点の構造とインラインAPI例を静的確認。描画・実行は未実施。"
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "記事にハイパーリンクなし。"
+        }
+      },
+      "limitations": [
+        "校閲はAIによる。簡体字中国語のネイティブ話者による確認は未実施。",
+        "サイトビルド、Mermaid実描画、複数ブラウザ実行、公開後表示は未確認。"
+      ]
+    },
+    "post/css-houdini-rendering-pipeline/index.zh-tw.md": {
+      "source": "post/css-houdini-rendering-pipeline/index.md",
+      "sourceHash": "fe9352e0a31b800f51f3f8bc89e3dfb5ce3a34fba3c6768741025a45e7a22d05",
+      "translationHash": "70eb522f52283fc207885354cb2e396ff8bffb4ab5ed96a7e65f2c6eea7a5161",
+      "reviewedAt": "2026-12-01",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "繁体字中国語版を日本語原文と冒頭から結論まで全文照合。Houdini APIの拡張範囲、Workletの実行環境、性能保証、API成熟度とブラウザ対応の断定を修正し、用語・図・コード例を確認。",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "導入から結論まで全文照合。HoudiniのAPIごとの拡張範囲、Polyfill、レイアウトスラッシング、Paint、Typed OM、登録プロパティ、Layout API、Animation Workletの説明を原文と突合した。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "CSS Houdini、WorkletとWeb Worker、CSS Painting API、Typed OM、Properties and Values API、CSS Layout API、Animation Worklet、compositor、Layout Thrashingを確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数式なし。60Hzで1フレーム約16.7msという例を確認し、実際のフレーム時間はリフレッシュレートと負荷に依存すると明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行可能コードブロックなし。Mermaid図1点の構造とインラインAPI例を静的確認。描画・実行は未実施。"
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "記事にハイパーリンクなし。"
+        }
+      },
+      "limitations": [
+        "校閲はAIによる。繁体字中国語のネイティブ話者による確認は未実施。",
+        "サイトビルド、Mermaid実描画、複数ブラウザ実行、公開後表示は未確認。"
+      ]
+    }
+  },
+  "remaining": [
+    "Render the Mermaid diagram, build the site, and check the published page.",
+    "Continue the whole-site translation review and its overall validation."
+  ],
+  "limitations": [
+    "AI review; no native English editor confirmation.",
+    "Cross-browser runtime testing, full site build, Mermaid rendering, and post-publication check remain outstanding."
+  ]
+}

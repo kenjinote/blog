@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/philosophy-lisp-s-expressions/index.ar.md": {
+      "source": "post/philosophy-lisp-s-expressions/index.md",
+      "sourceHash": "7bf13d558f01d325d5d15e4d4b73f1960de40faa3b3f48698967d8562adc6c8e",
+      "translationHash": "48350f43f3c01ab5c1ca2a539e60a9cb807fe958c13d61978d8b34b57fc24028",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でLispの成立、S式、評価、マクロ、普及と系譜を照合し、過度な一般化を修正した。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "同図像性、引用、特殊形式、マクロ展開、クロージャと第一級関数の区別を確認した。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "独立した数式はない。階乗の例の入力を非負整数に限定して説明した。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版の掲載Lispコードが一致することを確認し、SBCL 2.2.9で加算と階乗0、1、5のアサーションを実行。2図を13版で描画検査した。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "13 URLをHTTP検査して200を確認。McCarthyの1960年論文とCommon Lisp HyperSpecを参照した。"
+        }
+      },
+      "summary": "S式と構文木、引用と評価、マクロ展開の時期、Lispの歴史的貢献を明確化。図の処理手順とリンクを修正した。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者とLisp史の専門家による独立校閲は未実施。",
+        "13版をローカル描画検査。公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/philosophy-lisp-s-expressions/index.de.md": {
+      "source": "post/philosophy-lisp-s-expressions/index.md",
+      "sourceHash": "7bf13d558f01d325d5d15e4d4b73f1960de40faa3b3f48698967d8562adc6c8e",
+      "translationHash": "bde55f8d01c35391a47c4eb0a553201d75af827da47b6d3dec5f09dab0ab6a8e",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でLispの成立、S式、評価、マクロ、普及と系譜を照合し、過度な一般化を修正した。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "同図像性、引用、特殊形式、マクロ展開、クロージャと第一級関数の区別を確認した。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "独立した数式はない。階乗の例の入力を非負整数に限定して説明した。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版の掲載Lispコードが一致することを確認し、SBCL 2.2.9で加算と階乗0、1、5のアサーションを実行。2図を13版で描画検査した。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "13 URLをHTTP検査して200を確認。McCarthyの1960年論文とCommon Lisp HyperSpecを参照した。"
+        }
+      },
+      "summary": "S式と構文木、引用と評価、マクロ展開の時期、Lispの歴史的貢献を明確化。図の処理手順とリンクを修正した。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者とLisp史の専門家による独立校閲は未実施。",
+        "13版をローカル描画検査。公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/philosophy-lisp-s-expressions/index.en.md": {
+      "source": "post/philosophy-lisp-s-expressions/index.md",
+      "sourceHash": "7bf13d558f01d325d5d15e4d4b73f1960de40faa3b3f48698967d8562adc6c8e",
+      "translationHash": "86d8358b6e0c22fdd738737358a5ccf110793cb463629a59450a4990db130c6c",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でLispの成立、S式、評価、マクロ、普及と系譜を照合し、過度な一般化を修正した。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "同図像性、引用、特殊形式、マクロ展開、クロージャと第一級関数の区別を確認した。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "独立した数式はない。階乗の例の入力を非負整数に限定して説明した。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版の掲載Lispコードが一致することを確認し、SBCL 2.2.9で加算と階乗0、1、5のアサーションを実行。2図を13版で描画検査した。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "13 URLをHTTP検査して200を確認。McCarthyの1960年論文とCommon Lisp HyperSpecを参照した。"
+        }
+      },
+      "summary": "S式と構文木、引用と評価、マクロ展開の時期、Lispの歴史的貢献を明確化。図の処理手順とリンクを修正した。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者とLisp史の専門家による独立校閲は未実施。",
+        "13版をローカル描画検査。公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/philosophy-lisp-s-expressions/index.es.md": {
+      "source": "post/philosophy-lisp-s-expressions/index.md",
+      "sourceHash": "7bf13d558f01d325d5d15e4d4b73f1960de40faa3b3f48698967d8562adc6c8e",
+      "translationHash": "5f4f705f2cb72e675dd9668136e239c58c9d4793364bcd6ed9be6fdfb0e108e1",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でLispの成立、S式、評価、マクロ、普及と系譜を照合し、過度な一般化を修正した。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "同図像性、引用、特殊形式、マクロ展開、クロージャと第一級関数の区別を確認した。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "独立した数式はない。階乗の例の入力を非負整数に限定して説明した。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版の掲載Lispコードが一致することを確認し、SBCL 2.2.9で加算と階乗0、1、5のアサーションを実行。2図を13版で描画検査した。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "13 URLをHTTP検査して200を確認。McCarthyの1960年論文とCommon Lisp HyperSpecを参照した。"
+        }
+      },
+      "summary": "S式と構文木、引用と評価、マクロ展開の時期、Lispの歴史的貢献を明確化。図の処理手順とリンクを修正した。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者とLisp史の専門家による独立校閲は未実施。",
+        "13版をローカル描画検査。公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/philosophy-lisp-s-expressions/index.fr.md": {
+      "source": "post/philosophy-lisp-s-expressions/index.md",
+      "sourceHash": "7bf13d558f01d325d5d15e4d4b73f1960de40faa3b3f48698967d8562adc6c8e",
+      "translationHash": "e09f5eba0b788099ee2af01c547f105794e5d6fb4aec550962382132984b4f3a",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でLispの成立、S式、評価、マクロ、普及と系譜を照合し、過度な一般化を修正した。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "同図像性、引用、特殊形式、マクロ展開、クロージャと第一級関数の区別を確認した。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "独立した数式はない。階乗の例の入力を非負整数に限定して説明した。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版の掲載Lispコードが一致することを確認し、SBCL 2.2.9で加算と階乗0、1、5のアサーションを実行。2図を13版で描画検査した。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "13 URLをHTTP検査して200を確認。McCarthyの1960年論文とCommon Lisp HyperSpecを参照した。"
+        }
+      },
+      "summary": "S式と構文木、引用と評価、マクロ展開の時期、Lispの歴史的貢献を明確化。図の処理手順とリンクを修正した。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者とLisp史の専門家による独立校閲は未実施。",
+        "13版をローカル描画検査。公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/philosophy-lisp-s-expressions/index.hi.md": {
+      "source": "post/philosophy-lisp-s-expressions/index.md",
+      "sourceHash": "7bf13d558f01d325d5d15e4d4b73f1960de40faa3b3f48698967d8562adc6c8e",
+      "translationHash": "418b6ba3220e2ee40395777c3a29f8cfbd8bfbd9f52f664f1e9105e21a1f8a20",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でLispの成立、S式、評価、マクロ、普及と系譜を照合し、過度な一般化を修正した。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "同図像性、引用、特殊形式、マクロ展開、クロージャと第一級関数の区別を確認した。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "独立した数式はない。階乗の例の入力を非負整数に限定して説明した。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版の掲載Lispコードが一致することを確認し、SBCL 2.2.9で加算と階乗0、1、5のアサーションを実行。2図を13版で描画検査した。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "13 URLをHTTP検査して200を確認。McCarthyの1960年論文とCommon Lisp HyperSpecを参照した。"
+        }
+      },
+      "summary": "S式と構文木、引用と評価、マクロ展開の時期、Lispの歴史的貢献を明確化。図の処理手順とリンクを修正した。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者とLisp史の専門家による独立校閲は未実施。",
+        "13版をローカル描画検査。公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/philosophy-lisp-s-expressions/index.id.md": {
+      "source": "post/philosophy-lisp-s-expressions/index.md",
+      "sourceHash": "7bf13d558f01d325d5d15e4d4b73f1960de40faa3b3f48698967d8562adc6c8e",
+      "translationHash": "90ab62e790270ddf0c953b653e4369b6ae0c2ae130b5d51aa430e7102fbb9c2a",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でLispの成立、S式、評価、マクロ、普及と系譜を照合し、過度な一般化を修正した。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "同図像性、引用、特殊形式、マクロ展開、クロージャと第一級関数の区別を確認した。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "独立した数式はない。階乗の例の入力を非負整数に限定して説明した。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版の掲載Lispコードが一致することを確認し、SBCL 2.2.9で加算と階乗0、1、5のアサーションを実行。2図を13版で描画検査した。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "13 URLをHTTP検査して200を確認。McCarthyの1960年論文とCommon Lisp HyperSpecを参照した。"
+        }
+      },
+      "summary": "S式と構文木、引用と評価、マクロ展開の時期、Lispの歴史的貢献を明確化。図の処理手順とリンクを修正した。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者とLisp史の専門家による独立校閲は未実施。",
+        "13版をローカル描画検査。公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/philosophy-lisp-s-expressions/index.ko.md": {
+      "source": "post/philosophy-lisp-s-expressions/index.md",
+      "sourceHash": "7bf13d558f01d325d5d15e4d4b73f1960de40faa3b3f48698967d8562adc6c8e",
+      "translationHash": "d1f415737d15c25c77e5e3a56e57a871f7929cff5ef89423a72272d6bd6b3f02",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でLispの成立、S式、評価、マクロ、普及と系譜を照合し、過度な一般化を修正した。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "同図像性、引用、特殊形式、マクロ展開、クロージャと第一級関数の区別を確認した。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "独立した数式はない。階乗の例の入力を非負整数に限定して説明した。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版の掲載Lispコードが一致することを確認し、SBCL 2.2.9で加算と階乗0、1、5のアサーションを実行。2図を13版で描画検査した。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "13 URLをHTTP検査して200を確認。McCarthyの1960年論文とCommon Lisp HyperSpecを参照した。"
+        }
+      },
+      "summary": "S式と構文木、引用と評価、マクロ展開の時期、Lispの歴史的貢献を明確化。図の処理手順とリンクを修正した。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者とLisp史の専門家による独立校閲は未実施。",
+        "13版をローカル描画検査。公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/philosophy-lisp-s-expressions/index.pt.md": {
+      "source": "post/philosophy-lisp-s-expressions/index.md",
+      "sourceHash": "7bf13d558f01d325d5d15e4d4b73f1960de40faa3b3f48698967d8562adc6c8e",
+      "translationHash": "8832aa41914336c13db0aa678544eaf8bfc6d2cac2f6b87f1321c4ddc888a61d",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でLispの成立、S式、評価、マクロ、普及と系譜を照合し、過度な一般化を修正した。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "同図像性、引用、特殊形式、マクロ展開、クロージャと第一級関数の区別を確認した。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "独立した数式はない。階乗の例の入力を非負整数に限定して説明した。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版の掲載Lispコードが一致することを確認し、SBCL 2.2.9で加算と階乗0、1、5のアサーションを実行。2図を13版で描画検査した。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "13 URLをHTTP検査して200を確認。McCarthyの1960年論文とCommon Lisp HyperSpecを参照した。"
+        }
+      },
+      "summary": "S式と構文木、引用と評価、マクロ展開の時期、Lispの歴史的貢献を明確化。図の処理手順とリンクを修正した。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者とLisp史の専門家による独立校閲は未実施。",
+        "13版をローカル描画検査。公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/philosophy-lisp-s-expressions/index.ru.md": {
+      "source": "post/philosophy-lisp-s-expressions/index.md",
+      "sourceHash": "7bf13d558f01d325d5d15e4d4b73f1960de40faa3b3f48698967d8562adc6c8e",
+      "translationHash": "d72bd3c007db61453f2b5b560757bb2c39d53554e843791b9d5dcaaf9e803cfa",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でLispの成立、S式、評価、マクロ、普及と系譜を照合し、過度な一般化を修正した。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "同図像性、引用、特殊形式、マクロ展開、クロージャと第一級関数の区別を確認した。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "独立した数式はない。階乗の例の入力を非負整数に限定して説明した。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版の掲載Lispコードが一致することを確認し、SBCL 2.2.9で加算と階乗0、1、5のアサーションを実行。2図を13版で描画検査した。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "13 URLをHTTP検査して200を確認。McCarthyの1960年論文とCommon Lisp HyperSpecを参照した。"
+        }
+      },
+      "summary": "S式と構文木、引用と評価、マクロ展開の時期、Lispの歴史的貢献を明確化。図の処理手順とリンクを修正した。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者とLisp史の専門家による独立校閲は未実施。",
+        "13版をローカル描画検査。公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/philosophy-lisp-s-expressions/index.zh-cn.md": {
+      "source": "post/philosophy-lisp-s-expressions/index.md",
+      "sourceHash": "7bf13d558f01d325d5d15e4d4b73f1960de40faa3b3f48698967d8562adc6c8e",
+      "translationHash": "ea07a400ac8b2a26ea429d1793247135ed45146861d284b9f0838c405bbd7be7",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でLispの成立、S式、評価、マクロ、普及と系譜を照合し、過度な一般化を修正した。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "同図像性、引用、特殊形式、マクロ展開、クロージャと第一級関数の区別を確認した。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "独立した数式はない。階乗の例の入力を非負整数に限定して説明した。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版の掲載Lispコードが一致することを確認し、SBCL 2.2.9で加算と階乗0、1、5のアサーションを実行。2図を13版で描画検査した。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "13 URLをHTTP検査して200を確認。McCarthyの1960年論文とCommon Lisp HyperSpecを参照した。"
+        }
+      },
+      "summary": "S式と構文木、引用と評価、マクロ展開の時期、Lispの歴史的貢献を明確化。図の処理手順とリンクを修正した。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者とLisp史の専門家による独立校閲は未実施。",
+        "13版をローカル描画検査。公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/philosophy-lisp-s-expressions/index.zh-tw.md": {
+      "source": "post/philosophy-lisp-s-expressions/index.md",
+      "sourceHash": "7bf13d558f01d325d5d15e4d4b73f1960de40faa3b3f48698967d8562adc6c8e",
+      "translationHash": "2aace4a180391890923bcc1338e060a12c9b1474e1fa8c633e07685a1cbb59aa",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でLispの成立、S式、評価、マクロ、普及と系譜を照合し、過度な一般化を修正した。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "同図像性、引用、特殊形式、マクロ展開、クロージャと第一級関数の区別を確認した。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "独立した数式はない。階乗の例の入力を非負整数に限定して説明した。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版の掲載Lispコードが一致することを確認し、SBCL 2.2.9で加算と階乗0、1、5のアサーションを実行。2図を13版で描画検査した。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "13 URLをHTTP検査して200を確認。McCarthyの1960年論文とCommon Lisp HyperSpecを参照した。"
+        }
+      },
+      "summary": "S式と構文木、引用と評価、マクロ展開の時期、Lispの歴史的貢献を明確化。図の処理手順とリンクを修正した。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者とLisp史の専門家による独立校閲は未実施。",
+        "13版をローカル描画検査。公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    }
+  }
+}

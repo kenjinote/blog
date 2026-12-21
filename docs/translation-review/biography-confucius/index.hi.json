@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-confucius/index.hi.md": {
+      "source": "post/biography-confucius/index.md",
+      "sourceHash": "2af9bc153bcddf105bd25c600ad33bdd03f22234aadd9c373243b3a4504c04c1",
+      "translationHash": "248af3202afe8cce38482982539a312e395e68e8773e047673cf6a5890a6951b",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Hindi edition with the revised Japanese source. Corrected uncertain biographical details, disputed Lu offices, travel duration and traditional pupil counts; distinguished the Analects from later tradition; revised discussion of ren/li, Han-era status, examinations and regional reception."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Hindi explanations and transliterations for Kong Qiu, Zhongni, Lu, Analects, ren, li, Sikou, Han, Sui and Tang; distinguished historical terms from modern analogies."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations or mathematical reasoning. Checked traditional dates and qualified reported counts."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code. Revised the Mermaid diagram to mark later tradition and modern comparisons; SVG output was not separately inspected."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all five bibliography links against the Japanese source: Stanford Encyclopedia of Philosophy, Columbia University primary sources, Oxford Research Encyclopedia and U.S. Government Publishing Office."
+        }
+      },
+      "summary": "AI proofreading of the complete Hindi edition against the revised Japanese source. Revised biography, attribution, philosophical terms, historical timeline, regional influence and contemporary analogies; updated the Mermaid diagram and bibliography.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent Hindi native-speaker copyedit is claimed.",
+        "Evidence applies only to the exact Japanese source and Hindi translation hashes listed.",
+        "Six translations remain to be checked against this source revision. Hugo validation of the rendered page and public deployment/live verification remain pending."
+      ]
+    }
+  }
+}

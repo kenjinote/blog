@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/audio-fingerprinting-shazam-constellation-map-blind-source-separation-ica-dsp/index.en.md": {
+      "source": "post/audio-fingerprinting-shazam-constellation-map-blind-source-separation-ica-dsp/index.ja.md",
+      "sourceHash": "b8d33d4f10136948b6a6e9619ae5fd85d0ebdb64e17c4da29dc40fe3669a6ed5",
+      "translationHash": "0e2bea8ffa0f63ce7df4ca811dc938e051b28cf32ff28130adc3292ae931f10e",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Reviewed the complete English Shazam and blind-source-separation article against the Japanese source. All 11 main sections, 19 subsections, two sub-subsections, two Mermaid diagrams, and the Python implementation are present. Restored four omitted displayed equations in the ICA discussion (mutual information, two contrast functions, and FastICA normalization) and checked the core DSP, hashing, temporal matching, PCA whitening, ICA, and FastICA equations. Also corrected the normalized cross-correlation equation in the Japanese source and reviewed English translation.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete article outline and major claims across acoustic fingerprinting, constellation maps, anchor-target hashing, temporal offset voting, blind source separation, PCA, ICA, frequency-domain ICA, neural fingerprints, and the conclusion."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked terminology for STFT, Gabor-Heisenberg uncertainty, constellation maps, combinatorial hashes, inverted indexes, temporal coherence, whitening, kurtosis, negentropy, FastICA, FD-ICA, permutation ambiguity, and IVA."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the cross-correlation cost, STFT and power spectrum, uncertainty relations, local-maximum condition, 30-bit hash packing and offset invariance, temporal histogram equations, covariance whitening, orthogonal ambiguity, ICA contrasts, and FastICA updates. The source has 34 displayed-math blocks and English has 38; English includes additional explicit cost, Hann-window, index, and Jacobian equations, and the four omitted ICA display equations were restored. Fixed the source/translation mismatch where the text called the cross-correlation normalized but its displayed formula omitted the signal-energy denominator; denominator is now explicit in Japanese, English, and Arabic."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the single Python code block's indexing, STFT, peak extraction, hash generation, offset histogram, FastICA whitening/iteration, and benchmark flow. Names and labels are localized; the inverted-index lookup uses dict.get instead of an explicit membership check, and the deterministic benchmark seed differs (Japanese 42, English 2026). No code was executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Neither the Japanese source nor English translation contains Markdown hyperlinks in the article body."
+        }
+      },
+      "limitations": [
+        "AI review by Codex, not human proofreading; a native English editor should review style and specialist terminology.",
+        "This review checked the translation against the supplied Japanese source; it was not an independent fact-check of all technical, historical, or performance claims.",
+        "This is locale 1 of 12 for the article; Arabic, German, Spanish, French, Hindi, Indonesian, Korean, Portuguese, Russian, Simplified Chinese, and Traditional Chinese remain unreviewed. Publication verification is pending; no deployment was performed."
+      ]
+    }
+  }
+}

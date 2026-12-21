@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-ludwig-wittgenstein/index.ar.md": {
+      "source": "post/biography-ludwig-wittgenstein/index.md",
+      "sourceHash": "b50c8fd36e5b7ff24290d678d8e344836c7e1723a41c6e8c1d7ea3468edf2a50",
+      "translationHash": "e612ce5bc30693017e8adf874c17dff88dee14d7524295ba0a059989c22fe98f",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all prose, life chronology, philosophical transitions, book summaries and the full conceptual Mermaid diagram with the Japanese source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Arabic titles and transliterations for Tractatus Logico-Philosophicus, Philosophical Investigations, language games, Vienna Circle and logical positivism."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "Mathematics is mentioned as a field of study, but no equations, formulas or derivations appear."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The single Mermaid diagram is conceptual; the article contains no executable code."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "Neither the Japanese source nor this translation contains Markdown links."
+        }
+      },
+      "summary": "Reviewed the complete Arabic article and diagram against Japanese. Clarified the Tractatus quotation so it preserves both clauses and the claim that what can be said can be said clearly.",
+      "limitations": [
+        "AI-only translation review; no independent native-speaker or Wittgenstein-scholar review.",
+        "Historical and philosophical claims in the Japanese source were compared for translation fidelity, not independently fact-checked.",
+        "Public rendering and external-link verification remain pending."
+      ]
+    }
+  }
+}

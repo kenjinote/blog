@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-soichiro-honda/index.fr.md": {
+      "source": "post/biography-soichiro-honda/index.md",
+      "sourceHash": "e35b3a2f20f9c25aa7f3d38bec9032401d0f7e0be3b7cf6702482bca2f0495c2",
+      "translationHash": "e83621a685a06069b8a6b30c78ac31fa8dedde265d7353970683ec0dd49c367a",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Japanese article and all 12 available translations: apprenticeship, Tokai Seiki, Honda's founding, racing milestones, Super Cub production, CVCC testing and certification, retirement, and legacy."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Aligned place names and current administrative location, company and product names, race classes, the Three Joys, and the distinction between emissions-engine tests and whole-vehicle certification."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical expressions or calculations occur. Dates and engine-class figures are prose facts and were checked against Honda sources."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code occurs. Checked the single Mermaid timeline labels and order; the reduced Hugo build included its source on all 13 localized article pages."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The Japanese source and 12 translations contain no Markdown links in the article body, so there are no link destinations to compare. The reduced build checked generated localized pages."
+        }
+      },
+      "summary": "Honda公式社史と照合し、現在の地名、創業前後の年表、TT/F1実績、スーパーカブ累計生産、CVCC試験と車両認証、会社理念と共同創業者の役割を修正。",
+      "limitations": [
+        "Reviewer is AI; no independent native-speaker, historian, or professional human proofreading is claimed.",
+        "This record applies only to the exact Japanese source and translation hashes recorded here.",
+        "Facts were checked against Honda corporate histories and the references listed in source-notes.md; this is not independent archival research.",
+        "No mathematical content, executable code, or inline article links are present. Mermaid source and reduced-build output were checked.",
+        "The deployed public pages were not inspected. Publication and post-publication verification remain pending.",
+        "A Thai translation is not present in the repository and remains unreviewed."
+      ]
+    }
+  }
+}

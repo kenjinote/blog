@@ -1,0 +1,449 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/camping-gear-equipment-complete-guide-outdoor-survival/index.hi.md": {
+      "source": "post/camping-gear-equipment-complete-guide-outdoor-survival/index.md",
+      "sourceHash": "372f5e9daf30eacea11857eb420c2bff0b8c00726f65af62255f0e96c5d3f964",
+      "translationHash": "1d1469f5c43c80422b72bf872bfdcdda5e573e422bdcd78fdd82b1aa29e0a5b6",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all localized body text, headings, examples, and safety guidance with the Japanese source. Added the omitted Hindi 3.1 heading/lead-in; corrected over-narrow fixed-blade wording and a few strengthened or misrendered statements (including “almost zero,” CO effects, and smoke reduction)."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed localized terms for tent structures, hydrostatic head/hydrolysis, R-value, combustion stages, fuel canisters, tangs/grinds, LNT, condensation, and CO. Removed an unsupported JIS/ISO expansion and kept source terminology and alloy details aligned."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared both display formulas (R-value and CO binding equation), the four heat-loss percentages, and numerical values across technical tables/diagrams, including temperature bands, fill-power ranges, gas boiling points, alloy values, stake angles, lantern output/duration, and sharpening grits. Translation values match source; independent scientific validation of source formulas/claims was outside scope."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Inspected all 20 fenced text/table/Mermaid blocks and compared structure and numerical data with the source. No executable code occurs. Mermaid diagrams were not browser-rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the full source and Hindi article for Markdown links; neither contains any, so there are no targets to validate."
+        }
+      },
+      "summary": "Reviewed the full Hindi camping-gear article against Japanese, corrected one missing subsection heading and several meaning/term/data mismatches, and aligned the translation details to the source.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native Hindi editorial review was recorded.",
+        "This was translation proofreading, not an independent engineering, medical, product, or outdoor-safety fact-check of claims in the Japanese source.",
+        "Fenced tables/diagrams were checked statically; diagrams were not browser-rendered and no executable code was present to run.",
+        "The edited article has not been rebuilt or published. Live post-publication URL and rendering confirmation remains pending."
+      ]
+    },
+    "post/camping-gear-equipment-complete-guide-outdoor-survival/index.en.md": {
+      "source": "post/camping-gear-equipment-complete-guide-outdoor-survival/index.md",
+      "sourceHash": "372f5e9daf30eacea11857eb420c2bff0b8c00726f65af62255f0e96c5d3f964",
+      "translationHash": "0fe7bd7c9f5060bfc89eb7783757df491a6c67faaa0412ee2e69cba5903bdd26",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete English article against Japanese, including all seven main sections and appended subsections. Corrected several overstatements/omissions around human cold defenses, tent head testing, smoke reduction, CO effects and symptoms, and aligned species/examples and stake alloy details."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked terms for tent architectures, hydrostatic head/hydrolysis, sleeping-system insulation, wood combustion, gas canisters/regulators, knife grinds and steel properties, LNT, stake mechanics, condensation, and CO. Standardized wood species names to reflect the source."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared both display equations (R-value and CO-binding formula) and checked the numeric tables and thresholds across fabric, insulation, combustion temperatures/moisture, fuel blend/boiling points, cookware, stake selection, lantern output/runtime, cooler conductivity/temperature, and sharpening grits. Translation values match the source; source claims were not independently fact-checked."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Inspected all 20 fenced ASCII tables/diagrams and Mermaid blocks; block count and type sequence match the source. Compared numeric values in the blocks and aligned the added 7075-T6 alloy detail back to the source’s 7075 aluminum alloy. Static review only; no executable code is present."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the full Japanese and English files; neither contains Markdown links, so there are no link targets to validate."
+        }
+      },
+      "summary": "Reviewed the complete English adaptation against the Japanese source, corrected confirmed meaning drift and technical-detail additions, and checked structures, equations, and tables.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native English editorial review was recorded.",
+        "This review checks translation fidelity and does not independently validate the source article’s engineering, medical, product, or outdoor-safety claims.",
+        "Diagrams were inspected statically, not browser-rendered; no executable code was present to run.",
+        "The edited article has not been rebuilt or published. Live post-publication URL and rendering confirmation remains pending."
+      ]
+    },
+    "post/camping-gear-equipment-complete-guide-outdoor-survival/index.zh-cn.md": {
+      "source": "post/camping-gear-equipment-complete-guide-outdoor-survival/index.md",
+      "sourceHash": "372f5e9daf30eacea11857eb420c2bff0b8c00726f65af62255f0e96c5d3f964",
+      "translationHash": "d655b9a7aff528d80c1c9d3a19d4d778457cbf3a19d67cb53ade7da96bfa610c",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all Chinese prose, headings and examples with the Japanese source. Corrected unsupported sleeping-body-temperature and ASTM/ISO wording; reduced absolute smoke/CO claims; aligned tent-canister descriptions, cooler brand, CO symptoms, vent detector count, and sharpening language."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for tent/hydrostatic head/hydrolysis, sleep-system thermodynamics, secondary combustion, fuel drop-down, knife grinds, LNT, stake mechanics, lantern mantles, condensation and CO. Corrected the mistaken “frog blade” term and repeated “jungle skills” wording."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared both display equations (R-value and CO binding formula), and numerical data across fabric, R-value ranges, fill power, combustion, gas blends/boiling points, cookware alloys, stake angles/materials, lantern output/runtime, cooler conductivity and sharpening grits. Numbers align; “3 seasons” is written out in Chinese."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Inspected all 20 fenced tables/diagrams/Mermaid blocks; sequence and block types match source. Compared technical values and corrected an unsupported 7075-T6 alloy specification to 7075 aluminum alloy. Static inspection only; diagrams were not browser-rendered and no executable code occurs."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked both Japanese source and Simplified Chinese translation; neither contains Markdown links, so there are no link destinations to validate."
+        }
+      },
+      "summary": "Reviewed the full Simplified Chinese article against Japanese, corrected confirmed translation drift and terminology/data additions, and checked the section structure, formulas and technical tables.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native Simplified Chinese editorial review was recorded.",
+        "This was translation proofreading, not an independent engineering, medical, product, or outdoor-safety fact-check of the Japanese source.",
+        "Tables and diagrams were checked statically, not browser-rendered; no executable code was present.",
+        "The edited article has not been rebuilt or published. Live post-publication URL and rendering verification remains pending."
+      ]
+    },
+    "post/camping-gear-equipment-complete-guide-outdoor-survival/index.zh-tw.md": {
+      "source": "post/camping-gear-equipment-complete-guide-outdoor-survival/index.md",
+      "sourceHash": "372f5e9daf30eacea11857eb420c2bff0b8c00726f65af62255f0e96c5d3f964",
+      "translationHash": "7c468a62e63cba2de8aca10990968aff547a04ecc3f5f0243e3fb380202fc7ec",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full Traditional Chinese article with Japanese, including safety guidance and appended sections. Corrected core-temperature overstatement, ASTM standard-body wording, smoke-free overstatement, gas-canister description and regulator claims, knife terminology/restrictions, CO symptom/strength wording, and added “at least two” detector meaning."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed Taiwan-specific terms for tent poles/pegs, hydrostatic head, condensation, sleeping pads, fuel canisters, campfire, knives, LNT, lanterns, coolers, CO and strops. Corrected “frog blade” to the appropriate convex/clam-shell blade term, the Drop-down label, duplicate gasoline-lantern wording, and genericized over-narrow knife wording."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked both display formulas and key values/ranges in the technical tables: fabric, R-value, fill power, temperatures/moisture, fuel blends and boiling points, cookware, stakes, lanterns, cooler conductivity, CO-detector density, condensation volume and sharpening grits. Values match the source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Reviewed all 20 fenced tables/ASCII diagrams/Mermaid blocks; their types/order match the source. Corrected the unsupported 7075-T6 material addition to 7075 aluminum alloy. Static review only; no browser rendering and no executable code."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the source and Traditional Chinese article; neither contains Markdown links, so no link targets require validation."
+        }
+      },
+      "summary": "Reviewed the full Traditional Chinese article against the Japanese original, corrected confirmed meaning, terminology and material-detail drift, and checked formulas, tables and diagrams.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native Traditional Chinese editorial review was recorded.",
+        "This was translation proofreading, not an independent engineering, medical, product or outdoor-safety fact-check of the source.",
+        "Tables/diagrams were checked statically, not browser-rendered; no executable code was present.",
+        "The edited article has not been rebuilt or published. Live post-publication URL and rendering confirmation remains pending."
+      ]
+    },
+    "post/camping-gear-equipment-complete-guide-outdoor-survival/index.ko.md": {
+      "source": "post/camping-gear-equipment-complete-guide-outdoor-survival/index.md",
+      "sourceHash": "372f5e9daf30eacea11857eb420c2bff0b8c00726f65af62255f0e96c5d3f964",
+      "translationHash": "e3f21d1ea87156361a23ce12a9b78f494a90736d952440bd28905438618dc645",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full Korean article with Japanese, including technical explanations and safety material. Corrected stronger-than-source smoke/temperature/sleep claims, aligned firewood examples and equipment details, and corrected the CO blood-effect wording and symptom list."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked tent structures, hydrostatic head, hydrolysis, sleeping-system/R-value vocabulary, wood combustion, fuel canisters/drop-down, knife grinds, LNT, pegs, condensation, CO and stropping. Standardized the hardwood-grind description and changed cooler example to match the source."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared both equations and numerical values in the article, including R-value/ASTM, moisture thresholds, wood density, gas blends/temperatures, alloy data, peg geometry, lantern and cooler specifications, CO constants and sharpening grits. Values align; some values such as 900+ use different punctuation only."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Inspected all 20 fenced technical tables/diagrams/Mermaid blocks; count and type order match the source. Reviewed numerical data and changed 7075-T6 back to the source’s 7075 aluminum alloy. Static review only; diagrams not browser-rendered and there is no executable code."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the source and Korean translation; neither contains Markdown links, so no destinations require validation."
+        }
+      },
+      "summary": "Reviewed the full Korean article against Japanese, corrected confirmed meaning drift in the camping, fuel, cookware and CO passages, and checked the equations, tables, diagrams and technical values.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native Korean editorial review was recorded.",
+        "This was translation proofreading, not an independent engineering, medical, product, or outdoor-safety fact-check of source claims.",
+        "Tables and diagrams were checked statically, not browser-rendered; no executable code was present.",
+        "The edited article has not been rebuilt or published; live URL and rendering confirmation remains pending."
+      ]
+    },
+    "post/camping-gear-equipment-complete-guide-outdoor-survival/index.pt.md": {
+      "source": "post/camping-gear-equipment-complete-guide-outdoor-survival/index.md",
+      "sourceHash": "372f5e9daf30eacea11857eb420c2bff0b8c00726f65af62255f0e96c5d3f964",
+      "translationHash": "cae2c56b0b449dd67903786571234553f1614f780385deb389689298afcb3526",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Portuguese article with the Japanese source, including headings, examples, safety instructions and appended subsections. Corrected confirmed drift and exaggeration in cold exposure, smoke reduction, knife descriptions, cooler examples and the CO poisoning effects/symptoms."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for tent construction and hydrolysis, R-value and sleeping systems, wood combustion, gas canisters/regulators, cookware, knife tangs and grinds, LNT, tent stakes, lanterns, coolers, condensation and CO. Removed unsupported alloy/material details and aligned wood-species examples with the source."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared both displayed equations and numerical details across all 20 fenced tables/diagrams, including insulation R ranges, fill-power bands, combustion temperatures, fuel blends/boiling points, cookware conductivity/density, stake lengths/angles and alloy, lantern output/runtime, cooler values, CO density and sharpening grits. No translation-only numerical change requiring a further correction remains. Source claims/formulas were not independently fact-checked."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all 20 fenced blocks; the Japanese and Portuguese files each contain 40 fence markers, the same 36 headings, and matching Mermaid/text-block sequence. There is no executable code. Tables/diagrams were checked statically and not browser-rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the full Japanese source and Portuguese article for Markdown links; neither contains any links or targets to validate."
+        }
+      },
+      "summary": "Proofread the full Portuguese camping-gear article against Japanese and corrected confirmed fidelity, terminology and safety-language issues. Compared headings, both displayed equations, and all 20 tables/diagrams and their numeric content.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native Portuguese editorial review was recorded.",
+        "This was translation proofreading only, not an independent engineering, medical, product or outdoor-safety fact-check of the Japanese source claims.",
+        "Diagrams and preformatted tables were checked statically, not browser-rendered. No executable code was present to run.",
+        "The edited translation has not been rebuilt or published. Live post-publication URL and rendering confirmation remain pending."
+      ]
+    },
+    "post/camping-gear-equipment-complete-guide-outdoor-survival/index.es.md": {
+      "source": "post/camping-gear-equipment-complete-guide-outdoor-survival/index.md",
+      "sourceHash": "372f5e9daf30eacea11857eb420c2bff0b8c00726f65af62255f0e96c5d3f964",
+      "translationHash": "66561b30f8cf198d71908b2b598429f3005ad4b494dd5612dd0c50927633e7c2",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full Spanish article with the Japanese source, including the safety section and appended sections. Corrected confirmed overstatements and drift in cold exposure, R-value outcomes, smoke claims, wood species, knife descriptions, lantern details, cooler examples and CO poisoning effects/symptoms."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Spanish terms for tent structures and hydrostatic head/hydrolysis, sleeping systems, combustion, gas canisters/regulators, cookware, knife tangs/grinds/steels, LNT, stakes, lanterns, coolers, condensation and carbon monoxide. Removed an unsupported JIS/ISO expansion and alloy/material additions."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the two displayed equations and numeric details across all 20 fenced blocks, including R-value bands, fill-power, combustion temperatures, gas blends/boiling points, metal conductivity/density, stake length/alloy/angles, lantern output/runtime, cooler values, CO density and sharpening grits. No additional translated value mismatch was found. Source claims and equations were not independently validated."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all 20 fenced ASCII table/diagram/Mermaid blocks. Source and translation each contain 40 fence markers, 36 headings, two displayed equations, and matching block type sequence. There is no executable code. Diagrams were inspected statically, not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the complete Japanese and Spanish articles for Markdown links; neither contains links or targets to validate."
+        }
+      },
+      "summary": "Proofread the complete Spanish camping-gear article against Japanese and corrected confirmed fidelity, terminology and safety-language issues. Compared all headings, equations, and fenced tables/diagrams, including their numeric details.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native Spanish editorial review was recorded.",
+        "This checks translation fidelity only, not the independent engineering, medical, product or outdoor-safety validity of the Japanese source claims.",
+        "Tables and diagrams were inspected statically, not browser-rendered; no executable code was present to run.",
+        "The edited translation has not been rebuilt or published. Live post-publication URL and rendering confirmation remain pending."
+      ]
+    },
+    "post/camping-gear-equipment-complete-guide-outdoor-survival/index.fr.md": {
+      "source": "post/camping-gear-equipment-complete-guide-outdoor-survival/index.md",
+      "sourceHash": "372f5e9daf30eacea11857eb420c2bff0b8c00726f65af62255f0e96c5d3f964",
+      "translationHash": "38235edccb187240dfb98702f17a8ffcc9718571734304d488db2e1091422335",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete French article against Japanese, including all sections and appended subsections. Corrected confirmed overstatements and drift in cold exposure, condensation claims, smoke reduction, wood species, fuel-regulator behavior, knife-grind descriptions, lantern emission, cooler examples and CO poisoning effects/symptoms."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked French terms for tent structures, hydrostatic head/hydrolysis, sleeping systems/R-value, combustion, gas canisters and microrégulateur, cookware, knife tangs/grinds/steels, LNT, stakes, lanterns, coolers, condensation and carbon monoxide. Removed an unsupported ISO test-method expansion and alloy temper detail."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared both displayed equations and numeric content across all 20 fenced blocks, including R-value bands, fill-power, combustion temperatures, fuel blends/boiling points, cookware conductivity/density, stake lengths/alloy/angles, lantern output/runtime, cooler values, CO density and sharpening grits. Numeric differences were typographic/locale formatting; no substantive mismatch remains. Source claims/formulas were not independently fact-checked."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all 20 fenced text/table/Mermaid blocks. Japanese and French files each have 40 fence markers, 36 headings, two displayed equations and matching block type sequence. No executable code is present. Tables and diagrams were reviewed statically, not browser-rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the full Japanese and French files for Markdown links; neither contains links or targets to validate."
+        }
+      },
+      "summary": "Proofread the full French camping-gear article against the Japanese source and corrected confirmed meaning, terminology and safety-language drift. Compared the headings, equations and all tables/diagrams, including numerical values.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native French editorial review was recorded.",
+        "This checks translation fidelity only and is not an independent engineering, medical, product or outdoor-safety fact-check of the Japanese source claims.",
+        "Fenced tables and diagrams were reviewed statically, not browser-rendered; no executable code was present to run.",
+        "The edited translation has not been rebuilt or published. Live post-publication URL and rendering confirmation remain pending."
+      ]
+    },
+    "post/camping-gear-equipment-complete-guide-outdoor-survival/index.de.md": {
+      "source": "post/camping-gear-equipment-complete-guide-outdoor-survival/index.md",
+      "sourceHash": "372f5e9daf30eacea11857eb420c2bff0b8c00726f65af62255f0e96c5d3f964",
+      "translationHash": "212f212c307ef4d96d26b8cba654aa7d7ec9e2a03ca911174824b094e6968714",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Full article compared with Japanese source; claims and scope were aligned, including corrected overstatements."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Outdoor equipment, materials, combustion, cooling, and safety terminology reviewed."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Displayed equations and technical values cross-checked; 20 fenced blocks have matching numerical inventories."
+        },
+        "code": {
+          "status": "checked",
+          "note": "All 20 fenced tables/diagrams and code-like blocks statically compared; no executable code was present."
+        },
+        "links": {
+          "status": "checked",
+          "note": "No Markdown links in either source or translation; link targets therefore not applicable."
+        }
+      },
+      "summary": "Full German translation proofread against Japanese source. Corrected confirmed exaggerations and unsupported details in cold/weather claims, stove performance, wood species, knife grinds, cooler examples, CO safety, tent condensation, and sharpening guidance.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native German editorial review was recorded.",
+        "This was translation proofreading, not an independent engineering, medical, product, or outdoor-safety fact-check of claims in the Japanese source.",
+        "Fenced tables and diagrams were checked statically; diagrams were not browser-rendered and no executable code was present to run.",
+        "The edited article has not been rebuilt or published. Live post-publication URL and rendering confirmation remains pending."
+      ]
+    },
+    "post/camping-gear-equipment-complete-guide-outdoor-survival/index.ar.md": {
+      "source": "post/camping-gear-equipment-complete-guide-outdoor-survival/index.md",
+      "sourceHash": "372f5e9daf30eacea11857eb420c2bff0b8c00726f65af62255f0e96c5d3f964",
+      "translationHash": "81c29ced3abce00e6c7d9b88103a6d088774456360aa9df6b7f8574df2c0c412",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Full Arabic article compared against the Japanese source; identified overstatements, changed examples and safety directions were aligned."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Tent, fuel, combustion, R-value, knife, cooling and CO-sensor terms checked; electrochemical CO detector wording corrected."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Displayed equations and technical figures were compared, including ranges and units in the 20 fenced blocks."
+        },
+        "code": {
+          "status": "checked",
+          "note": "All 20 fenced tables, Mermaid diagrams and schematic blocks were inspected statically; no executable code was present."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Neither source nor translation contains Markdown links; link target comparison was not applicable."
+        }
+      },
+      "summary": "Full Arabic translation proofread against Japanese source. Corrected confirmed additions or exaggerations in hypothermia, R-value use, combustion performance, wood species, stove regulation, knife grinds, lantern mantle, cooler examples, CO monitoring and fire practices.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native Arabic editorial review was recorded.",
+        "This was translation proofreading, not an independent engineering, medical, product, or outdoor-safety fact-check of claims in the Japanese source.",
+        "Fenced tables and diagrams were checked statically; diagrams were not browser-rendered and no executable code was present to run.",
+        "The edited article has not been rebuilt or published. Live post-publication URL and rendering confirmation remains pending."
+      ]
+    },
+    "post/camping-gear-equipment-complete-guide-outdoor-survival/index.id.md": {
+      "source": "post/camping-gear-equipment-complete-guide-outdoor-survival/index.md",
+      "sourceHash": "372f5e9daf30eacea11857eb420c2bff0b8c00726f65af62255f0e96c5d3f964",
+      "translationHash": "51e659e70e1bc93f2971a2d937ba41a7a9d92efac3b2bd6371665d1d20bbcf40",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Full Indonesian article compared against the Japanese source; corrected overstatements, changed species/examples and safety wording."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Camping, shelter, fuel, combustion, knife, thermal and CO-safety terms reviewed."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Displayed equations and technical ranges, units, and figures compared across the article."
+        },
+        "code": {
+          "status": "checked",
+          "note": "All 20 fenced tables, Mermaid diagrams and schematic blocks reviewed statically; no executable code was present."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Neither source nor translation contains Markdown links; link target comparison was not applicable."
+        }
+      },
+      "summary": "Full Indonesian translation proofread against Japanese source. Corrected confirmed drift in hypothermia/weather claims, tent stakes and hydrostatic standards, R-value guidance, combustion and wood species, stove-regulator output, knife descriptions, fire practices, lantern mantle, cooler examples, and CO safety.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native Indonesian editorial review was recorded.",
+        "This was translation proofreading, not an independent engineering, medical, product, or outdoor-safety fact-check of claims in the Japanese source.",
+        "Fenced tables and diagrams were checked statically; diagrams were not browser-rendered and no executable code was present to run.",
+        "The edited article has not been rebuilt or published. Live post-publication URL and rendering confirmation remains pending."
+      ]
+    },
+    "post/camping-gear-equipment-complete-guide-outdoor-survival/index.ru.md": {
+      "source": "post/camping-gear-equipment-complete-guide-outdoor-survival/index.md",
+      "sourceHash": "372f5e9daf30eacea11857eb420c2bff0b8c00726f65af62255f0e96c5d3f964",
+      "translationHash": "773da37b1f2e75e072948c8a10d24cebf8d30843f0db4b99bb9983dd3a56e238",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Full Russian article compared against the Japanese source; corrected overstatements, species/examples, and safety claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Shelter, fabrics, R-value, combustion, fuel regulator, knife grinds, lantern, cooler and CO-safety terms checked."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Displayed equations and numeric specifications, ranges, units and comparisons checked across the article."
+        },
+        "code": {
+          "status": "checked",
+          "note": "All 20 fenced tables, Mermaid diagrams and schematic blocks were reviewed statically; no executable code was present."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Neither source nor translation contains Markdown links; link target comparison was not applicable."
+        }
+      },
+      "summary": "Full Russian translation proofread against Japanese source. Corrected confirmed drift in cold/weather claims, tent anchoring and hydrostatic standard references, R-value guidance, combustion claims, wood species, knife descriptions, fire-use directions, lantern mantle, cooler examples, and CO exposure/safety wording.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native Russian editorial review was recorded.",
+        "This was translation proofreading, not an independent engineering, medical, product, or outdoor-safety fact-check of claims in the Japanese source.",
+        "Fenced tables and diagrams were checked statically; diagrams were not browser-rendered and no executable code was present to run.",
+        "The edited article has not been rebuilt or published. Live post-publication URL and rendering confirmation remains pending."
+      ]
+    }
+  }
+}

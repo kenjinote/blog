@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/history-of-salesforce/index.ar.md": {
+      "source": "post/history-of-salesforce/index.md",
+      "sourceHash": "bb33383eec7b6a9af93806e4e44dcb51d8f425853cc993d72db948d05a6de059",
+      "translationHash": "078c642bf79747841c9568a10663389ad839489d9d7cfd1f3be61c8bf2f3c4df",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で創業、2000年の製品発表、上場、開発基盤、買収、AIの年代と意味を照合。SaaSの唯一の発明者という断定を除いた。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "CRM、SaaS、1-1-1、AppExchange、Force.com、MuleSoft、Tableau、Slack、Einsteinの用語と区別を会社資料で確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。1-1-1の各1%とSlack発表時の企業価値の条件を確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードと図はない。13版のローカルHTMLを検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Salesforceの歴史、Pledge、買収、Slack、Einsteinの5 URLをHTTP 200で確認。403となった投資家サイトは同社の公開発表へ変更。"
+        }
+      },
+      "summary": "創業と上場、AppExchangeとForce.comの時期、1-1-1の意味、Slackの発表額と完了時期を整理。最初のPaaSという断定を除いた。",
+      "limitations": [
+        "Codex (AI) による校閲。企業史・会計の専門家と母語話者の独立校閲は未実施。",
+        "主にSalesforce自身の資料を使用。製品名称と提供範囲は時期や契約で変わる。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-salesforce/index.de.md": {
+      "source": "post/history-of-salesforce/index.md",
+      "sourceHash": "bb33383eec7b6a9af93806e4e44dcb51d8f425853cc993d72db948d05a6de059",
+      "translationHash": "b8ae6da64ccd39997798cbacedb6a9e1ecb5610544b0c024b761e8ee86220981",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で創業、2000年の製品発表、上場、開発基盤、買収、AIの年代と意味を照合。SaaSの唯一の発明者という断定を除いた。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "CRM、SaaS、1-1-1、AppExchange、Force.com、MuleSoft、Tableau、Slack、Einsteinの用語と区別を会社資料で確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。1-1-1の各1%とSlack発表時の企業価値の条件を確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードと図はない。13版のローカルHTMLを検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Salesforceの歴史、Pledge、買収、Slack、Einsteinの5 URLをHTTP 200で確認。403となった投資家サイトは同社の公開発表へ変更。"
+        }
+      },
+      "summary": "創業と上場、AppExchangeとForce.comの時期、1-1-1の意味、Slackの発表額と完了時期を整理。最初のPaaSという断定を除いた。",
+      "limitations": [
+        "Codex (AI) による校閲。企業史・会計の専門家と母語話者の独立校閲は未実施。",
+        "主にSalesforce自身の資料を使用。製品名称と提供範囲は時期や契約で変わる。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-salesforce/index.en.md": {
+      "source": "post/history-of-salesforce/index.md",
+      "sourceHash": "bb33383eec7b6a9af93806e4e44dcb51d8f425853cc993d72db948d05a6de059",
+      "translationHash": "1060016d2b4f63bd683cec612697e04450769d7cf38fae1dd0563b2a658375f2",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で創業、2000年の製品発表、上場、開発基盤、買収、AIの年代と意味を照合。SaaSの唯一の発明者という断定を除いた。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "CRM、SaaS、1-1-1、AppExchange、Force.com、MuleSoft、Tableau、Slack、Einsteinの用語と区別を会社資料で確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。1-1-1の各1%とSlack発表時の企業価値の条件を確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードと図はない。13版のローカルHTMLを検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Salesforceの歴史、Pledge、買収、Slack、Einsteinの5 URLをHTTP 200で確認。403となった投資家サイトは同社の公開発表へ変更。"
+        }
+      },
+      "summary": "創業と上場、AppExchangeとForce.comの時期、1-1-1の意味、Slackの発表額と完了時期を整理。最初のPaaSという断定を除いた。",
+      "limitations": [
+        "Codex (AI) による校閲。企業史・会計の専門家と母語話者の独立校閲は未実施。",
+        "主にSalesforce自身の資料を使用。製品名称と提供範囲は時期や契約で変わる。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-salesforce/index.es.md": {
+      "source": "post/history-of-salesforce/index.md",
+      "sourceHash": "bb33383eec7b6a9af93806e4e44dcb51d8f425853cc993d72db948d05a6de059",
+      "translationHash": "94ecfcfa1064d2f2fb7efa40065b837354e9e55951f966308b9dde40a00ec2dc",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で創業、2000年の製品発表、上場、開発基盤、買収、AIの年代と意味を照合。SaaSの唯一の発明者という断定を除いた。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "CRM、SaaS、1-1-1、AppExchange、Force.com、MuleSoft、Tableau、Slack、Einsteinの用語と区別を会社資料で確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。1-1-1の各1%とSlack発表時の企業価値の条件を確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードと図はない。13版のローカルHTMLを検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Salesforceの歴史、Pledge、買収、Slack、Einsteinの5 URLをHTTP 200で確認。403となった投資家サイトは同社の公開発表へ変更。"
+        }
+      },
+      "summary": "創業と上場、AppExchangeとForce.comの時期、1-1-1の意味、Slackの発表額と完了時期を整理。最初のPaaSという断定を除いた。",
+      "limitations": [
+        "Codex (AI) による校閲。企業史・会計の専門家と母語話者の独立校閲は未実施。",
+        "主にSalesforce自身の資料を使用。製品名称と提供範囲は時期や契約で変わる。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-salesforce/index.fr.md": {
+      "source": "post/history-of-salesforce/index.md",
+      "sourceHash": "bb33383eec7b6a9af93806e4e44dcb51d8f425853cc993d72db948d05a6de059",
+      "translationHash": "981084bb69a5d2c9ed7e5e2ffb22ca3cc02848d391fd27170d34c86a5e40d9db",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で創業、2000年の製品発表、上場、開発基盤、買収、AIの年代と意味を照合。SaaSの唯一の発明者という断定を除いた。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "CRM、SaaS、1-1-1、AppExchange、Force.com、MuleSoft、Tableau、Slack、Einsteinの用語と区別を会社資料で確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。1-1-1の各1%とSlack発表時の企業価値の条件を確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードと図はない。13版のローカルHTMLを検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Salesforceの歴史、Pledge、買収、Slack、Einsteinの5 URLをHTTP 200で確認。403となった投資家サイトは同社の公開発表へ変更。"
+        }
+      },
+      "summary": "創業と上場、AppExchangeとForce.comの時期、1-1-1の意味、Slackの発表額と完了時期を整理。最初のPaaSという断定を除いた。",
+      "limitations": [
+        "Codex (AI) による校閲。企業史・会計の専門家と母語話者の独立校閲は未実施。",
+        "主にSalesforce自身の資料を使用。製品名称と提供範囲は時期や契約で変わる。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-salesforce/index.hi.md": {
+      "source": "post/history-of-salesforce/index.md",
+      "sourceHash": "bb33383eec7b6a9af93806e4e44dcb51d8f425853cc993d72db948d05a6de059",
+      "translationHash": "8003ca59d8edf4b8d8be63d74fe8a22c76c84ac9c8c2ce553b95e8cb364327bb",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で創業、2000年の製品発表、上場、開発基盤、買収、AIの年代と意味を照合。SaaSの唯一の発明者という断定を除いた。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "CRM、SaaS、1-1-1、AppExchange、Force.com、MuleSoft、Tableau、Slack、Einsteinの用語と区別を会社資料で確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。1-1-1の各1%とSlack発表時の企業価値の条件を確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードと図はない。13版のローカルHTMLを検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Salesforceの歴史、Pledge、買収、Slack、Einsteinの5 URLをHTTP 200で確認。403となった投資家サイトは同社の公開発表へ変更。"
+        }
+      },
+      "summary": "創業と上場、AppExchangeとForce.comの時期、1-1-1の意味、Slackの発表額と完了時期を整理。最初のPaaSという断定を除いた。",
+      "limitations": [
+        "Codex (AI) による校閲。企業史・会計の専門家と母語話者の独立校閲は未実施。",
+        "主にSalesforce自身の資料を使用。製品名称と提供範囲は時期や契約で変わる。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-salesforce/index.id.md": {
+      "source": "post/history-of-salesforce/index.md",
+      "sourceHash": "bb33383eec7b6a9af93806e4e44dcb51d8f425853cc993d72db948d05a6de059",
+      "translationHash": "b27c20f60e89a98df1cc6e7d427956b9160f401bacd083f83c95766997aaed54",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で創業、2000年の製品発表、上場、開発基盤、買収、AIの年代と意味を照合。SaaSの唯一の発明者という断定を除いた。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "CRM、SaaS、1-1-1、AppExchange、Force.com、MuleSoft、Tableau、Slack、Einsteinの用語と区別を会社資料で確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。1-1-1の各1%とSlack発表時の企業価値の条件を確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードと図はない。13版のローカルHTMLを検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Salesforceの歴史、Pledge、買収、Slack、Einsteinの5 URLをHTTP 200で確認。403となった投資家サイトは同社の公開発表へ変更。"
+        }
+      },
+      "summary": "創業と上場、AppExchangeとForce.comの時期、1-1-1の意味、Slackの発表額と完了時期を整理。最初のPaaSという断定を除いた。",
+      "limitations": [
+        "Codex (AI) による校閲。企業史・会計の専門家と母語話者の独立校閲は未実施。",
+        "主にSalesforce自身の資料を使用。製品名称と提供範囲は時期や契約で変わる。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-salesforce/index.ko.md": {
+      "source": "post/history-of-salesforce/index.md",
+      "sourceHash": "bb33383eec7b6a9af93806e4e44dcb51d8f425853cc993d72db948d05a6de059",
+      "translationHash": "4472bd55edcc8f495fc2f2cb60e723ffa0254a1f89e177b74fcbe2c94986a475",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で創業、2000年の製品発表、上場、開発基盤、買収、AIの年代と意味を照合。SaaSの唯一の発明者という断定を除いた。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "CRM、SaaS、1-1-1、AppExchange、Force.com、MuleSoft、Tableau、Slack、Einsteinの用語と区別を会社資料で確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。1-1-1の各1%とSlack発表時の企業価値の条件を確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードと図はない。13版のローカルHTMLを検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Salesforceの歴史、Pledge、買収、Slack、Einsteinの5 URLをHTTP 200で確認。403となった投資家サイトは同社の公開発表へ変更。"
+        }
+      },
+      "summary": "創業と上場、AppExchangeとForce.comの時期、1-1-1の意味、Slackの発表額と完了時期を整理。最初のPaaSという断定を除いた。",
+      "limitations": [
+        "Codex (AI) による校閲。企業史・会計の専門家と母語話者の独立校閲は未実施。",
+        "主にSalesforce自身の資料を使用。製品名称と提供範囲は時期や契約で変わる。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-salesforce/index.pt.md": {
+      "source": "post/history-of-salesforce/index.md",
+      "sourceHash": "bb33383eec7b6a9af93806e4e44dcb51d8f425853cc993d72db948d05a6de059",
+      "translationHash": "eede2fd81c3bd3af9c0affa8c3bd7ed0c7304923f8a512ba84716ff8d859e05d",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で創業、2000年の製品発表、上場、開発基盤、買収、AIの年代と意味を照合。SaaSの唯一の発明者という断定を除いた。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "CRM、SaaS、1-1-1、AppExchange、Force.com、MuleSoft、Tableau、Slack、Einsteinの用語と区別を会社資料で確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。1-1-1の各1%とSlack発表時の企業価値の条件を確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードと図はない。13版のローカルHTMLを検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Salesforceの歴史、Pledge、買収、Slack、Einsteinの5 URLをHTTP 200で確認。403となった投資家サイトは同社の公開発表へ変更。"
+        }
+      },
+      "summary": "創業と上場、AppExchangeとForce.comの時期、1-1-1の意味、Slackの発表額と完了時期を整理。最初のPaaSという断定を除いた。",
+      "limitations": [
+        "Codex (AI) による校閲。企業史・会計の専門家と母語話者の独立校閲は未実施。",
+        "主にSalesforce自身の資料を使用。製品名称と提供範囲は時期や契約で変わる。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-salesforce/index.ru.md": {
+      "source": "post/history-of-salesforce/index.md",
+      "sourceHash": "bb33383eec7b6a9af93806e4e44dcb51d8f425853cc993d72db948d05a6de059",
+      "translationHash": "0867b0edf0387f0ec0c441242a3373338b57065a9d08c2a029d1f915c29a0439",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で創業、2000年の製品発表、上場、開発基盤、買収、AIの年代と意味を照合。SaaSの唯一の発明者という断定を除いた。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "CRM、SaaS、1-1-1、AppExchange、Force.com、MuleSoft、Tableau、Slack、Einsteinの用語と区別を会社資料で確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。1-1-1の各1%とSlack発表時の企業価値の条件を確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードと図はない。13版のローカルHTMLを検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Salesforceの歴史、Pledge、買収、Slack、Einsteinの5 URLをHTTP 200で確認。403となった投資家サイトは同社の公開発表へ変更。"
+        }
+      },
+      "summary": "創業と上場、AppExchangeとForce.comの時期、1-1-1の意味、Slackの発表額と完了時期を整理。最初のPaaSという断定を除いた。",
+      "limitations": [
+        "Codex (AI) による校閲。企業史・会計の専門家と母語話者の独立校閲は未実施。",
+        "主にSalesforce自身の資料を使用。製品名称と提供範囲は時期や契約で変わる。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-salesforce/index.zh-cn.md": {
+      "source": "post/history-of-salesforce/index.md",
+      "sourceHash": "bb33383eec7b6a9af93806e4e44dcb51d8f425853cc993d72db948d05a6de059",
+      "translationHash": "4780633bf0ad125d439e294622eb84b617d7a25f8672d016e9118647c9d543d9",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で創業、2000年の製品発表、上場、開発基盤、買収、AIの年代と意味を照合。SaaSの唯一の発明者という断定を除いた。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "CRM、SaaS、1-1-1、AppExchange、Force.com、MuleSoft、Tableau、Slack、Einsteinの用語と区別を会社資料で確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。1-1-1の各1%とSlack発表時の企業価値の条件を確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードと図はない。13版のローカルHTMLを検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Salesforceの歴史、Pledge、買収、Slack、Einsteinの5 URLをHTTP 200で確認。403となった投資家サイトは同社の公開発表へ変更。"
+        }
+      },
+      "summary": "創業と上場、AppExchangeとForce.comの時期、1-1-1の意味、Slackの発表額と完了時期を整理。最初のPaaSという断定を除いた。",
+      "limitations": [
+        "Codex (AI) による校閲。企業史・会計の専門家と母語話者の独立校閲は未実施。",
+        "主にSalesforce自身の資料を使用。製品名称と提供範囲は時期や契約で変わる。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-salesforce/index.zh-tw.md": {
+      "source": "post/history-of-salesforce/index.md",
+      "sourceHash": "bb33383eec7b6a9af93806e4e44dcb51d8f425853cc993d72db948d05a6de059",
+      "translationHash": "1558fea726b80a43209d46a424a63ff043398da9699104e2cb15cd18562be2ec",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で創業、2000年の製品発表、上場、開発基盤、買収、AIの年代と意味を照合。SaaSの唯一の発明者という断定を除いた。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "CRM、SaaS、1-1-1、AppExchange、Force.com、MuleSoft、Tableau、Slack、Einsteinの用語と区別を会社資料で確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。1-1-1の各1%とSlack発表時の企業価値の条件を確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードと図はない。13版のローカルHTMLを検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Salesforceの歴史、Pledge、買収、Slack、Einsteinの5 URLをHTTP 200で確認。403となった投資家サイトは同社の公開発表へ変更。"
+        }
+      },
+      "summary": "創業と上場、AppExchangeとForce.comの時期、1-1-1の意味、Slackの発表額と完了時期を整理。最初のPaaSという断定を除いた。",
+      "limitations": [
+        "Codex (AI) による校閲。企業史・会計の専門家と母語話者の独立校閲は未実施。",
+        "主にSalesforce自身の資料を使用。製品名称と提供範囲は時期や契約で変わる。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    }
+  }
+}

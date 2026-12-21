@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/physics-rfid-nfc/index.ar.md": {
+      "source": "post/physics-rfid-nfc/index.md",
+      "sourceHash": "b8c0a8adb749e096c1c42037300062d4f657f9d34e37efe971176fe1f186e405",
+      "translationHash": "ec6488ed0c7b2a486f451690a36a73cc63f2df5b31f39da6e987822e9068f41b",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。受動型カードの給電、負荷変調、NFCとUHFの距離、FeliCaの処理時間と安全性の説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版の電磁誘導、磁束、負荷変調、後方散乱、NFC-FをNFC Forum、GS1、Sonyの資料と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "ファラデーの法則の符号、巻数N、1巻き当たりの磁束Φを照合。全版で同一の式を使用。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaidの4ノードと矢印を説明に照合。13版をEdgeで描画し、英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NFC Forum、OpenStax、GS1の周波数・受動タグ資料、SonyのFeliCa資料を参照。各版に同一の出典を追加。"
+        }
+      },
+      "summary": "誘導電圧と負荷変調を整理し、通信距離やFeliCaの処理時間について条件を明示。短距離通信の安全性に関する断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の数式と図をEdgeで確認し、英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "公開と公開後確認は未実施。全サイトビルドはこの記事の変更前の版で実施。"
+      ]
+    },
+    "post/physics-rfid-nfc/index.de.md": {
+      "source": "post/physics-rfid-nfc/index.md",
+      "sourceHash": "b8c0a8adb749e096c1c42037300062d4f657f9d34e37efe971176fe1f186e405",
+      "translationHash": "b71daeffb7582cfc77b2d57f055e4221715b2147284a0083aea7b8411fb5705a",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。受動型カードの給電、負荷変調、NFCとUHFの距離、FeliCaの処理時間と安全性の説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版の電磁誘導、磁束、負荷変調、後方散乱、NFC-FをNFC Forum、GS1、Sonyの資料と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "ファラデーの法則の符号、巻数N、1巻き当たりの磁束Φを照合。全版で同一の式を使用。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaidの4ノードと矢印を説明に照合。13版をEdgeで描画し、英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NFC Forum、OpenStax、GS1の周波数・受動タグ資料、SonyのFeliCa資料を参照。各版に同一の出典を追加。"
+        }
+      },
+      "summary": "誘導電圧と負荷変調を整理し、通信距離やFeliCaの処理時間について条件を明示。短距離通信の安全性に関する断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の数式と図をEdgeで確認し、英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "公開と公開後確認は未実施。全サイトビルドはこの記事の変更前の版で実施。"
+      ]
+    },
+    "post/physics-rfid-nfc/index.en.md": {
+      "source": "post/physics-rfid-nfc/index.md",
+      "sourceHash": "b8c0a8adb749e096c1c42037300062d4f657f9d34e37efe971176fe1f186e405",
+      "translationHash": "ea759490fe8e33b70689cb897816af2cb84f8cc16ea98af6d17619e3d476c76b",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。受動型カードの給電、負荷変調、NFCとUHFの距離、FeliCaの処理時間と安全性の説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版の電磁誘導、磁束、負荷変調、後方散乱、NFC-FをNFC Forum、GS1、Sonyの資料と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "ファラデーの法則の符号、巻数N、1巻き当たりの磁束Φを照合。全版で同一の式を使用。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaidの4ノードと矢印を説明に照合。13版をEdgeで描画し、英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NFC Forum、OpenStax、GS1の周波数・受動タグ資料、SonyのFeliCa資料を参照。各版に同一の出典を追加。"
+        }
+      },
+      "summary": "誘導電圧と負荷変調を整理し、通信距離やFeliCaの処理時間について条件を明示。短距離通信の安全性に関する断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の数式と図をEdgeで確認し、英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "公開と公開後確認は未実施。全サイトビルドはこの記事の変更前の版で実施。"
+      ]
+    },
+    "post/physics-rfid-nfc/index.es.md": {
+      "source": "post/physics-rfid-nfc/index.md",
+      "sourceHash": "b8c0a8adb749e096c1c42037300062d4f657f9d34e37efe971176fe1f186e405",
+      "translationHash": "d86701feb8a63343e34a7b433be74feb6cf3aaad0094aec9af49c718607ca8a8",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。受動型カードの給電、負荷変調、NFCとUHFの距離、FeliCaの処理時間と安全性の説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版の電磁誘導、磁束、負荷変調、後方散乱、NFC-FをNFC Forum、GS1、Sonyの資料と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "ファラデーの法則の符号、巻数N、1巻き当たりの磁束Φを照合。全版で同一の式を使用。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaidの4ノードと矢印を説明に照合。13版をEdgeで描画し、英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NFC Forum、OpenStax、GS1の周波数・受動タグ資料、SonyのFeliCa資料を参照。各版に同一の出典を追加。"
+        }
+      },
+      "summary": "誘導電圧と負荷変調を整理し、通信距離やFeliCaの処理時間について条件を明示。短距離通信の安全性に関する断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の数式と図をEdgeで確認し、英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "公開と公開後確認は未実施。全サイトビルドはこの記事の変更前の版で実施。"
+      ]
+    },
+    "post/physics-rfid-nfc/index.fr.md": {
+      "source": "post/physics-rfid-nfc/index.md",
+      "sourceHash": "b8c0a8adb749e096c1c42037300062d4f657f9d34e37efe971176fe1f186e405",
+      "translationHash": "59870a136c17daaedd6109d04244c1276854fdd1e42d640d3739f16d7bfd39dc",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。受動型カードの給電、負荷変調、NFCとUHFの距離、FeliCaの処理時間と安全性の説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版の電磁誘導、磁束、負荷変調、後方散乱、NFC-FをNFC Forum、GS1、Sonyの資料と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "ファラデーの法則の符号、巻数N、1巻き当たりの磁束Φを照合。全版で同一の式を使用。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaidの4ノードと矢印を説明に照合。13版をEdgeで描画し、英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NFC Forum、OpenStax、GS1の周波数・受動タグ資料、SonyのFeliCa資料を参照。各版に同一の出典を追加。"
+        }
+      },
+      "summary": "誘導電圧と負荷変調を整理し、通信距離やFeliCaの処理時間について条件を明示。短距離通信の安全性に関する断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の数式と図をEdgeで確認し、英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "公開と公開後確認は未実施。全サイトビルドはこの記事の変更前の版で実施。"
+      ]
+    },
+    "post/physics-rfid-nfc/index.hi.md": {
+      "source": "post/physics-rfid-nfc/index.md",
+      "sourceHash": "b8c0a8adb749e096c1c42037300062d4f657f9d34e37efe971176fe1f186e405",
+      "translationHash": "f9fe44f36f80a63dd12bac872eae358603779469d246166917e02b98a4fc704e",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。受動型カードの給電、負荷変調、NFCとUHFの距離、FeliCaの処理時間と安全性の説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版の電磁誘導、磁束、負荷変調、後方散乱、NFC-FをNFC Forum、GS1、Sonyの資料と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "ファラデーの法則の符号、巻数N、1巻き当たりの磁束Φを照合。全版で同一の式を使用。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaidの4ノードと矢印を説明に照合。13版をEdgeで描画し、英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NFC Forum、OpenStax、GS1の周波数・受動タグ資料、SonyのFeliCa資料を参照。各版に同一の出典を追加。"
+        }
+      },
+      "summary": "誘導電圧と負荷変調を整理し、通信距離やFeliCaの処理時間について条件を明示。短距離通信の安全性に関する断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の数式と図をEdgeで確認し、英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "公開と公開後確認は未実施。全サイトビルドはこの記事の変更前の版で実施。"
+      ]
+    },
+    "post/physics-rfid-nfc/index.id.md": {
+      "source": "post/physics-rfid-nfc/index.md",
+      "sourceHash": "b8c0a8adb749e096c1c42037300062d4f657f9d34e37efe971176fe1f186e405",
+      "translationHash": "ae4d45d1b51fde5a2e085529ebf4e7dda882dc98aaa3b4cc68b1f3bc6c96718c",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。受動型カードの給電、負荷変調、NFCとUHFの距離、FeliCaの処理時間と安全性の説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版の電磁誘導、磁束、負荷変調、後方散乱、NFC-FをNFC Forum、GS1、Sonyの資料と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "ファラデーの法則の符号、巻数N、1巻き当たりの磁束Φを照合。全版で同一の式を使用。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaidの4ノードと矢印を説明に照合。13版をEdgeで描画し、英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NFC Forum、OpenStax、GS1の周波数・受動タグ資料、SonyのFeliCa資料を参照。各版に同一の出典を追加。"
+        }
+      },
+      "summary": "誘導電圧と負荷変調を整理し、通信距離やFeliCaの処理時間について条件を明示。短距離通信の安全性に関する断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の数式と図をEdgeで確認し、英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "公開と公開後確認は未実施。全サイトビルドはこの記事の変更前の版で実施。"
+      ]
+    },
+    "post/physics-rfid-nfc/index.ko.md": {
+      "source": "post/physics-rfid-nfc/index.md",
+      "sourceHash": "b8c0a8adb749e096c1c42037300062d4f657f9d34e37efe971176fe1f186e405",
+      "translationHash": "1e38d3c23d25da4392d6e039f5b444e4ac675cf6b7102b28bbc6557d9130348b",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。受動型カードの給電、負荷変調、NFCとUHFの距離、FeliCaの処理時間と安全性の説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版の電磁誘導、磁束、負荷変調、後方散乱、NFC-FをNFC Forum、GS1、Sonyの資料と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "ファラデーの法則の符号、巻数N、1巻き当たりの磁束Φを照合。全版で同一の式を使用。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaidの4ノードと矢印を説明に照合。13版をEdgeで描画し、英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NFC Forum、OpenStax、GS1の周波数・受動タグ資料、SonyのFeliCa資料を参照。各版に同一の出典を追加。"
+        }
+      },
+      "summary": "誘導電圧と負荷変調を整理し、通信距離やFeliCaの処理時間について条件を明示。短距離通信の安全性に関する断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の数式と図をEdgeで確認し、英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "公開と公開後確認は未実施。全サイトビルドはこの記事の変更前の版で実施。"
+      ]
+    },
+    "post/physics-rfid-nfc/index.pt.md": {
+      "source": "post/physics-rfid-nfc/index.md",
+      "sourceHash": "b8c0a8adb749e096c1c42037300062d4f657f9d34e37efe971176fe1f186e405",
+      "translationHash": "33a2e28decac5bfd2e5929f73a298074d2a23137916b93c35328e80e57c7585d",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。受動型カードの給電、負荷変調、NFCとUHFの距離、FeliCaの処理時間と安全性の説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版の電磁誘導、磁束、負荷変調、後方散乱、NFC-FをNFC Forum、GS1、Sonyの資料と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "ファラデーの法則の符号、巻数N、1巻き当たりの磁束Φを照合。全版で同一の式を使用。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaidの4ノードと矢印を説明に照合。13版をEdgeで描画し、英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NFC Forum、OpenStax、GS1の周波数・受動タグ資料、SonyのFeliCa資料を参照。各版に同一の出典を追加。"
+        }
+      },
+      "summary": "誘導電圧と負荷変調を整理し、通信距離やFeliCaの処理時間について条件を明示。短距離通信の安全性に関する断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の数式と図をEdgeで確認し、英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "公開と公開後確認は未実施。全サイトビルドはこの記事の変更前の版で実施。"
+      ]
+    },
+    "post/physics-rfid-nfc/index.ru.md": {
+      "source": "post/physics-rfid-nfc/index.md",
+      "sourceHash": "b8c0a8adb749e096c1c42037300062d4f657f9d34e37efe971176fe1f186e405",
+      "translationHash": "7d7f9a3e65259c8d03e02e0aff1b1b07509c6fc26859bdf328f227b169056f26",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。受動型カードの給電、負荷変調、NFCとUHFの距離、FeliCaの処理時間と安全性の説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版の電磁誘導、磁束、負荷変調、後方散乱、NFC-FをNFC Forum、GS1、Sonyの資料と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "ファラデーの法則の符号、巻数N、1巻き当たりの磁束Φを照合。全版で同一の式を使用。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaidの4ノードと矢印を説明に照合。13版をEdgeで描画し、英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NFC Forum、OpenStax、GS1の周波数・受動タグ資料、SonyのFeliCa資料を参照。各版に同一の出典を追加。"
+        }
+      },
+      "summary": "誘導電圧と負荷変調を整理し、通信距離やFeliCaの処理時間について条件を明示。短距離通信の安全性に関する断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の数式と図をEdgeで確認し、英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "公開と公開後確認は未実施。全サイトビルドはこの記事の変更前の版で実施。"
+      ]
+    },
+    "post/physics-rfid-nfc/index.zh-cn.md": {
+      "source": "post/physics-rfid-nfc/index.md",
+      "sourceHash": "b8c0a8adb749e096c1c42037300062d4f657f9d34e37efe971176fe1f186e405",
+      "translationHash": "f292fccb81ec4e5d5e0ff692d5f35ddb9813495e5dfe0b520923a0ec1039d9ab",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。受動型カードの給電、負荷変調、NFCとUHFの距離、FeliCaの処理時間と安全性の説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版の電磁誘導、磁束、負荷変調、後方散乱、NFC-FをNFC Forum、GS1、Sonyの資料と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "ファラデーの法則の符号、巻数N、1巻き当たりの磁束Φを照合。全版で同一の式を使用。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaidの4ノードと矢印を説明に照合。13版をEdgeで描画し、英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NFC Forum、OpenStax、GS1の周波数・受動タグ資料、SonyのFeliCa資料を参照。各版に同一の出典を追加。"
+        }
+      },
+      "summary": "誘導電圧と負荷変調を整理し、通信距離やFeliCaの処理時間について条件を明示。短距離通信の安全性に関する断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の数式と図をEdgeで確認し、英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "公開と公開後確認は未実施。全サイトビルドはこの記事の変更前の版で実施。"
+      ]
+    },
+    "post/physics-rfid-nfc/index.zh-tw.md": {
+      "source": "post/physics-rfid-nfc/index.md",
+      "sourceHash": "b8c0a8adb749e096c1c42037300062d4f657f9d34e37efe971176fe1f186e405",
+      "translationHash": "c4ee508898ae9dab7c55b59f260902ca8f2e37f8ee36a96334231baafa543d23",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。受動型カードの給電、負荷変調、NFCとUHFの距離、FeliCaの処理時間と安全性の説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版の電磁誘導、磁束、負荷変調、後方散乱、NFC-FをNFC Forum、GS1、Sonyの資料と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "ファラデーの法則の符号、巻数N、1巻き当たりの磁束Φを照合。全版で同一の式を使用。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaidの4ノードと矢印を説明に照合。13版をEdgeで描画し、英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NFC Forum、OpenStax、GS1の周波数・受動タグ資料、SonyのFeliCa資料を参照。各版に同一の出典を追加。"
+        }
+      },
+      "summary": "誘導電圧と負荷変調を整理し、通信距離やFeliCaの処理時間について条件を明示。短距離通信の安全性に関する断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の数式と図をEdgeで確認し、英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "公開と公開後確認は未実施。全サイトビルドはこの記事の変更前の版で実施。"
+      ]
+    }
+  }
+}

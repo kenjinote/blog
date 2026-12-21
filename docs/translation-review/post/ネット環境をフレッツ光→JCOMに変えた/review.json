@@ -1,0 +1,461 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/ネット環境をフレッツ光→JCOMに変えた/index.ar.md": {
+      "source": "post/ネット環境をフレッツ光→JCOMに変えた/index.md",
+      "sourceHash": "ae9e324c8b73645764d0b647342961b8cb2abd1678f1e39d72096ba0dd818e30",
+      "translationHash": "46283ebbea674184fdc0da0ec9967c57817d8b156e782a053139684edb4ec9fc",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared switch rationale, one-week experience, outages, measurements, service promotion context, and support chronology with the Japanese source. Explicitly dated this as a September 2022 personal account and separated plan maximum download speed from home speed-test observations."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Corrected MBps (bytes/s) to Mbps (bits/s) throughout. Described 100→320 Mbps as the subscribed plan’s maximum downstream speed; retained the author’s recorded 60→just-under-320 Mbps download and 40→10 Mbps upload measurements as historical personal results."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical content beyond prices and speed values; those figures and units were checked against the source."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code examples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Scoped the P2P claim to specific file-sharing apps named in J:COM’s service terms, clarified that this is not a blanket limit on P2P/WebRTC, and disclosed that the article has no P2P speed test. Added the official historical service-terms PDF, retained the related P2P and DNS links, removed an unrelated Kubernetes Service link from the German version, and checked the three local screenshot assets and descriptive alt text."
+        }
+      },
+      "summary": "Compared the Japanese source with all 12 available translations. Added a 2022 historical/personal-experience notice; corrected all MBps errors to Mbps; clarified plan maximum download speed versus unmethoded home measurements; narrowed the J:COM P2P claim to specific file-sharing applications in its service terms, removed the unsupported generalization, and linked the official terms. Clarified the September 6 outage-log date, removed a stray unrelated link in German, and added descriptive alt text for all screenshots.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker review.",
+        "Exact speed-test method, equipment, and conditions were not recorded; measurements are not representative guarantees.",
+        "Prices and promotions are historical and may no longer be available.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/ネット環境をフレッツ光→JCOMに変えた/index.de.md": {
+      "source": "post/ネット環境をフレッツ光→JCOMに変えた/index.md",
+      "sourceHash": "ae9e324c8b73645764d0b647342961b8cb2abd1678f1e39d72096ba0dd818e30",
+      "translationHash": "7844882a5fb5820f5fbf80b7908bcd7eff2d3a0783d8bc4e4919553c0a9203bc",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared switch rationale, one-week experience, outages, measurements, service promotion context, and support chronology with the Japanese source. Explicitly dated this as a September 2022 personal account and separated plan maximum download speed from home speed-test observations."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Corrected MBps (bytes/s) to Mbps (bits/s) throughout. Described 100→320 Mbps as the subscribed plan’s maximum downstream speed; retained the author’s recorded 60→just-under-320 Mbps download and 40→10 Mbps upload measurements as historical personal results."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical content beyond prices and speed values; those figures and units were checked against the source."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code examples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Scoped the P2P claim to specific file-sharing apps named in J:COM’s service terms, clarified that this is not a blanket limit on P2P/WebRTC, and disclosed that the article has no P2P speed test. Added the official historical service-terms PDF, retained the related P2P and DNS links, removed an unrelated Kubernetes Service link from the German version, and checked the three local screenshot assets and descriptive alt text."
+        }
+      },
+      "summary": "Compared the Japanese source with all 12 available translations. Added a 2022 historical/personal-experience notice; corrected all MBps errors to Mbps; clarified plan maximum download speed versus unmethoded home measurements; narrowed the J:COM P2P claim to specific file-sharing applications in its service terms, removed the unsupported generalization, and linked the official terms. Clarified the September 6 outage-log date, removed a stray unrelated link in German, and added descriptive alt text for all screenshots.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker review.",
+        "Exact speed-test method, equipment, and conditions were not recorded; measurements are not representative guarantees.",
+        "Prices and promotions are historical and may no longer be available.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/ネット環境をフレッツ光→JCOMに変えた/index.en.md": {
+      "source": "post/ネット環境をフレッツ光→JCOMに変えた/index.md",
+      "sourceHash": "ae9e324c8b73645764d0b647342961b8cb2abd1678f1e39d72096ba0dd818e30",
+      "translationHash": "7650770df319ae89def24d2dee032fda557acc7f71204596dc5e73da66ac68d8",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared switch rationale, one-week experience, outages, measurements, service promotion context, and support chronology with the Japanese source. Explicitly dated this as a September 2022 personal account and separated plan maximum download speed from home speed-test observations."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Corrected MBps (bytes/s) to Mbps (bits/s) throughout. Described 100→320 Mbps as the subscribed plan’s maximum downstream speed; retained the author’s recorded 60→just-under-320 Mbps download and 40→10 Mbps upload measurements as historical personal results."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical content beyond prices and speed values; those figures and units were checked against the source."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code examples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Scoped the P2P claim to specific file-sharing apps named in J:COM’s service terms, clarified that this is not a blanket limit on P2P/WebRTC, and disclosed that the article has no P2P speed test. Added the official historical service-terms PDF, retained the related P2P and DNS links, removed an unrelated Kubernetes Service link from the German version, and checked the three local screenshot assets and descriptive alt text."
+        }
+      },
+      "summary": "Compared the Japanese source with all 12 available translations. Added a 2022 historical/personal-experience notice; corrected all MBps errors to Mbps; clarified plan maximum download speed versus unmethoded home measurements; narrowed the J:COM P2P claim to specific file-sharing applications in its service terms, removed the unsupported generalization, and linked the official terms. Clarified the September 6 outage-log date, removed a stray unrelated link in German, and added descriptive alt text for all screenshots.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker review.",
+        "Exact speed-test method, equipment, and conditions were not recorded; measurements are not representative guarantees.",
+        "Prices and promotions are historical and may no longer be available.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/ネット環境をフレッツ光→JCOMに変えた/index.es.md": {
+      "source": "post/ネット環境をフレッツ光→JCOMに変えた/index.md",
+      "sourceHash": "ae9e324c8b73645764d0b647342961b8cb2abd1678f1e39d72096ba0dd818e30",
+      "translationHash": "ab781aa8932e86bd2f31ff4205d0ef0337fc7e3b0ed5d680da3c17d729a3af57",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared switch rationale, one-week experience, outages, measurements, service promotion context, and support chronology with the Japanese source. Explicitly dated this as a September 2022 personal account and separated plan maximum download speed from home speed-test observations."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Corrected MBps (bytes/s) to Mbps (bits/s) throughout. Described 100→320 Mbps as the subscribed plan’s maximum downstream speed; retained the author’s recorded 60→just-under-320 Mbps download and 40→10 Mbps upload measurements as historical personal results."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical content beyond prices and speed values; those figures and units were checked against the source."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code examples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Scoped the P2P claim to specific file-sharing apps named in J:COM’s service terms, clarified that this is not a blanket limit on P2P/WebRTC, and disclosed that the article has no P2P speed test. Added the official historical service-terms PDF, retained the related P2P and DNS links, removed an unrelated Kubernetes Service link from the German version, and checked the three local screenshot assets and descriptive alt text."
+        }
+      },
+      "summary": "Compared the Japanese source with all 12 available translations. Added a 2022 historical/personal-experience notice; corrected all MBps errors to Mbps; clarified plan maximum download speed versus unmethoded home measurements; narrowed the J:COM P2P claim to specific file-sharing applications in its service terms, removed the unsupported generalization, and linked the official terms. Clarified the September 6 outage-log date, removed a stray unrelated link in German, and added descriptive alt text for all screenshots.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker review.",
+        "Exact speed-test method, equipment, and conditions were not recorded; measurements are not representative guarantees.",
+        "Prices and promotions are historical and may no longer be available.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/ネット環境をフレッツ光→JCOMに変えた/index.fr.md": {
+      "source": "post/ネット環境をフレッツ光→JCOMに変えた/index.md",
+      "sourceHash": "ae9e324c8b73645764d0b647342961b8cb2abd1678f1e39d72096ba0dd818e30",
+      "translationHash": "a7d867b9ffaa0695e040cef016180d9a2f6d66108d98579f4d8418c68227044f",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared switch rationale, one-week experience, outages, measurements, service promotion context, and support chronology with the Japanese source. Explicitly dated this as a September 2022 personal account and separated plan maximum download speed from home speed-test observations."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Corrected MBps (bytes/s) to Mbps (bits/s) throughout. Described 100→320 Mbps as the subscribed plan’s maximum downstream speed; retained the author’s recorded 60→just-under-320 Mbps download and 40→10 Mbps upload measurements as historical personal results."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical content beyond prices and speed values; those figures and units were checked against the source."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code examples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Scoped the P2P claim to specific file-sharing apps named in J:COM’s service terms, clarified that this is not a blanket limit on P2P/WebRTC, and disclosed that the article has no P2P speed test. Added the official historical service-terms PDF, retained the related P2P and DNS links, removed an unrelated Kubernetes Service link from the German version, and checked the three local screenshot assets and descriptive alt text."
+        }
+      },
+      "summary": "Compared the Japanese source with all 12 available translations. Added a 2022 historical/personal-experience notice; corrected all MBps errors to Mbps; clarified plan maximum download speed versus unmethoded home measurements; narrowed the J:COM P2P claim to specific file-sharing applications in its service terms, removed the unsupported generalization, and linked the official terms. Clarified the September 6 outage-log date, removed a stray unrelated link in German, and added descriptive alt text for all screenshots.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker review.",
+        "Exact speed-test method, equipment, and conditions were not recorded; measurements are not representative guarantees.",
+        "Prices and promotions are historical and may no longer be available.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/ネット環境をフレッツ光→JCOMに変えた/index.hi.md": {
+      "source": "post/ネット環境をフレッツ光→JCOMに変えた/index.md",
+      "sourceHash": "ae9e324c8b73645764d0b647342961b8cb2abd1678f1e39d72096ba0dd818e30",
+      "translationHash": "026814670fd1409f28c226380a5009506cf01ab9807a5f6ec90355ed0a740b65",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared switch rationale, one-week experience, outages, measurements, service promotion context, and support chronology with the Japanese source. Explicitly dated this as a September 2022 personal account and separated plan maximum download speed from home speed-test observations."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Corrected MBps (bytes/s) to Mbps (bits/s) throughout. Described 100→320 Mbps as the subscribed plan’s maximum downstream speed; retained the author’s recorded 60→just-under-320 Mbps download and 40→10 Mbps upload measurements as historical personal results."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical content beyond prices and speed values; those figures and units were checked against the source."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code examples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Scoped the P2P claim to specific file-sharing apps named in J:COM’s service terms, clarified that this is not a blanket limit on P2P/WebRTC, and disclosed that the article has no P2P speed test. Added the official historical service-terms PDF, retained the related P2P and DNS links, removed an unrelated Kubernetes Service link from the German version, and checked the three local screenshot assets and descriptive alt text."
+        }
+      },
+      "summary": "Compared the Japanese source with all 12 available translations. Added a 2022 historical/personal-experience notice; corrected all MBps errors to Mbps; clarified plan maximum download speed versus unmethoded home measurements; narrowed the J:COM P2P claim to specific file-sharing applications in its service terms, removed the unsupported generalization, and linked the official terms. Clarified the September 6 outage-log date, removed a stray unrelated link in German, and added descriptive alt text for all screenshots.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker review.",
+        "Exact speed-test method, equipment, and conditions were not recorded; measurements are not representative guarantees.",
+        "Prices and promotions are historical and may no longer be available.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/ネット環境をフレッツ光→JCOMに変えた/index.id.md": {
+      "source": "post/ネット環境をフレッツ光→JCOMに変えた/index.md",
+      "sourceHash": "ae9e324c8b73645764d0b647342961b8cb2abd1678f1e39d72096ba0dd818e30",
+      "translationHash": "bef1ab56d6e3f63b37ded59b537a13473588c189b57ab7cd84f79ce3d5aeaeec",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared switch rationale, one-week experience, outages, measurements, service promotion context, and support chronology with the Japanese source. Explicitly dated this as a September 2022 personal account and separated plan maximum download speed from home speed-test observations."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Corrected MBps (bytes/s) to Mbps (bits/s) throughout. Described 100→320 Mbps as the subscribed plan’s maximum downstream speed; retained the author’s recorded 60→just-under-320 Mbps download and 40→10 Mbps upload measurements as historical personal results."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical content beyond prices and speed values; those figures and units were checked against the source."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code examples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Scoped the P2P claim to specific file-sharing apps named in J:COM’s service terms, clarified that this is not a blanket limit on P2P/WebRTC, and disclosed that the article has no P2P speed test. Added the official historical service-terms PDF, retained the related P2P and DNS links, removed an unrelated Kubernetes Service link from the German version, and checked the three local screenshot assets and descriptive alt text."
+        }
+      },
+      "summary": "Compared the Japanese source with all 12 available translations. Added a 2022 historical/personal-experience notice; corrected all MBps errors to Mbps; clarified plan maximum download speed versus unmethoded home measurements; narrowed the J:COM P2P claim to specific file-sharing applications in its service terms, removed the unsupported generalization, and linked the official terms. Clarified the September 6 outage-log date, removed a stray unrelated link in German, and added descriptive alt text for all screenshots.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker review.",
+        "Exact speed-test method, equipment, and conditions were not recorded; measurements are not representative guarantees.",
+        "Prices and promotions are historical and may no longer be available.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/ネット環境をフレッツ光→JCOMに変えた/index.ko.md": {
+      "source": "post/ネット環境をフレッツ光→JCOMに変えた/index.md",
+      "sourceHash": "ae9e324c8b73645764d0b647342961b8cb2abd1678f1e39d72096ba0dd818e30",
+      "translationHash": "e093131c10dbd1fec16d14ca10668f3827cfafac2b4e23c86666b24b47e8679e",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared switch rationale, one-week experience, outages, measurements, service promotion context, and support chronology with the Japanese source. Explicitly dated this as a September 2022 personal account and separated plan maximum download speed from home speed-test observations."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Corrected MBps (bytes/s) to Mbps (bits/s) throughout. Described 100→320 Mbps as the subscribed plan’s maximum downstream speed; retained the author’s recorded 60→just-under-320 Mbps download and 40→10 Mbps upload measurements as historical personal results."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical content beyond prices and speed values; those figures and units were checked against the source."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code examples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Scoped the P2P claim to specific file-sharing apps named in J:COM’s service terms, clarified that this is not a blanket limit on P2P/WebRTC, and disclosed that the article has no P2P speed test. Added the official historical service-terms PDF, retained the related P2P and DNS links, removed an unrelated Kubernetes Service link from the German version, and checked the three local screenshot assets and descriptive alt text."
+        }
+      },
+      "summary": "Compared the Japanese source with all 12 available translations. Added a 2022 historical/personal-experience notice; corrected all MBps errors to Mbps; clarified plan maximum download speed versus unmethoded home measurements; narrowed the J:COM P2P claim to specific file-sharing applications in its service terms, removed the unsupported generalization, and linked the official terms. Clarified the September 6 outage-log date, removed a stray unrelated link in German, and added descriptive alt text for all screenshots.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker review.",
+        "Exact speed-test method, equipment, and conditions were not recorded; measurements are not representative guarantees.",
+        "Prices and promotions are historical and may no longer be available.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/ネット環境をフレッツ光→JCOMに変えた/index.pt.md": {
+      "source": "post/ネット環境をフレッツ光→JCOMに変えた/index.md",
+      "sourceHash": "ae9e324c8b73645764d0b647342961b8cb2abd1678f1e39d72096ba0dd818e30",
+      "translationHash": "f34290aa126a83993d3ee742f3ab65672371d9e4c7db3679947073b1a4d0b479",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared switch rationale, one-week experience, outages, measurements, service promotion context, and support chronology with the Japanese source. Explicitly dated this as a September 2022 personal account and separated plan maximum download speed from home speed-test observations."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Corrected MBps (bytes/s) to Mbps (bits/s) throughout. Described 100→320 Mbps as the subscribed plan’s maximum downstream speed; retained the author’s recorded 60→just-under-320 Mbps download and 40→10 Mbps upload measurements as historical personal results."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical content beyond prices and speed values; those figures and units were checked against the source."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code examples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Scoped the P2P claim to specific file-sharing apps named in J:COM’s service terms, clarified that this is not a blanket limit on P2P/WebRTC, and disclosed that the article has no P2P speed test. Added the official historical service-terms PDF, retained the related P2P and DNS links, removed an unrelated Kubernetes Service link from the German version, and checked the three local screenshot assets and descriptive alt text."
+        }
+      },
+      "summary": "Compared the Japanese source with all 12 available translations. Added a 2022 historical/personal-experience notice; corrected all MBps errors to Mbps; clarified plan maximum download speed versus unmethoded home measurements; narrowed the J:COM P2P claim to specific file-sharing applications in its service terms, removed the unsupported generalization, and linked the official terms. Clarified the September 6 outage-log date, removed a stray unrelated link in German, and added descriptive alt text for all screenshots.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker review.",
+        "Exact speed-test method, equipment, and conditions were not recorded; measurements are not representative guarantees.",
+        "Prices and promotions are historical and may no longer be available.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/ネット環境をフレッツ光→JCOMに変えた/index.ru.md": {
+      "source": "post/ネット環境をフレッツ光→JCOMに変えた/index.md",
+      "sourceHash": "ae9e324c8b73645764d0b647342961b8cb2abd1678f1e39d72096ba0dd818e30",
+      "translationHash": "34735dbdd70950c2443abee79f2452ba5e1dffbd775b26c267c1821d8d712351",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared switch rationale, one-week experience, outages, measurements, service promotion context, and support chronology with the Japanese source. Explicitly dated this as a September 2022 personal account and separated plan maximum download speed from home speed-test observations."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Corrected MBps (bytes/s) to Mbps (bits/s) throughout. Described 100→320 Mbps as the subscribed plan’s maximum downstream speed; retained the author’s recorded 60→just-under-320 Mbps download and 40→10 Mbps upload measurements as historical personal results."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical content beyond prices and speed values; those figures and units were checked against the source."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code examples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Scoped the P2P claim to specific file-sharing apps named in J:COM’s service terms, clarified that this is not a blanket limit on P2P/WebRTC, and disclosed that the article has no P2P speed test. Added the official historical service-terms PDF, retained the related P2P and DNS links, removed an unrelated Kubernetes Service link from the German version, and checked the three local screenshot assets and descriptive alt text."
+        }
+      },
+      "summary": "Compared the Japanese source with all 12 available translations. Added a 2022 historical/personal-experience notice; corrected all MBps errors to Mbps; clarified plan maximum download speed versus unmethoded home measurements; narrowed the J:COM P2P claim to specific file-sharing applications in its service terms, removed the unsupported generalization, and linked the official terms. Clarified the September 6 outage-log date, removed a stray unrelated link in German, and added descriptive alt text for all screenshots.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker review.",
+        "Exact speed-test method, equipment, and conditions were not recorded; measurements are not representative guarantees.",
+        "Prices and promotions are historical and may no longer be available.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/ネット環境をフレッツ光→JCOMに変えた/index.zh-cn.md": {
+      "source": "post/ネット環境をフレッツ光→JCOMに変えた/index.md",
+      "sourceHash": "ae9e324c8b73645764d0b647342961b8cb2abd1678f1e39d72096ba0dd818e30",
+      "translationHash": "b458308e422863ac3b048a7c22afaae9f3c41af41616b2abdade7b2c7543ca38",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared switch rationale, one-week experience, outages, measurements, service promotion context, and support chronology with the Japanese source. Explicitly dated this as a September 2022 personal account and separated plan maximum download speed from home speed-test observations."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Corrected MBps (bytes/s) to Mbps (bits/s) throughout. Described 100→320 Mbps as the subscribed plan’s maximum downstream speed; retained the author’s recorded 60→just-under-320 Mbps download and 40→10 Mbps upload measurements as historical personal results."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical content beyond prices and speed values; those figures and units were checked against the source."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code examples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Scoped the P2P claim to specific file-sharing apps named in J:COM’s service terms, clarified that this is not a blanket limit on P2P/WebRTC, and disclosed that the article has no P2P speed test. Added the official historical service-terms PDF, retained the related P2P and DNS links, removed an unrelated Kubernetes Service link from the German version, and checked the three local screenshot assets and descriptive alt text."
+        }
+      },
+      "summary": "Compared the Japanese source with all 12 available translations. Added a 2022 historical/personal-experience notice; corrected all MBps errors to Mbps; clarified plan maximum download speed versus unmethoded home measurements; narrowed the J:COM P2P claim to specific file-sharing applications in its service terms, removed the unsupported generalization, and linked the official terms. Clarified the September 6 outage-log date, removed a stray unrelated link in German, and added descriptive alt text for all screenshots.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker review.",
+        "Exact speed-test method, equipment, and conditions were not recorded; measurements are not representative guarantees.",
+        "Prices and promotions are historical and may no longer be available.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/ネット環境をフレッツ光→JCOMに変えた/index.zh-tw.md": {
+      "source": "post/ネット環境をフレッツ光→JCOMに変えた/index.md",
+      "sourceHash": "ae9e324c8b73645764d0b647342961b8cb2abd1678f1e39d72096ba0dd818e30",
+      "translationHash": "926332c9e6b327754c71d13c86d13a1e448dbef88ebdfde1763072a1e3bfab44",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared switch rationale, one-week experience, outages, measurements, service promotion context, and support chronology with the Japanese source. Explicitly dated this as a September 2022 personal account and separated plan maximum download speed from home speed-test observations."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Corrected MBps (bytes/s) to Mbps (bits/s) throughout. Described 100→320 Mbps as the subscribed plan’s maximum downstream speed; retained the author’s recorded 60→just-under-320 Mbps download and 40→10 Mbps upload measurements as historical personal results."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical content beyond prices and speed values; those figures and units were checked against the source."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code examples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Scoped the P2P claim to specific file-sharing apps named in J:COM’s service terms, clarified that this is not a blanket limit on P2P/WebRTC, and disclosed that the article has no P2P speed test. Added the official historical service-terms PDF, retained the related P2P and DNS links, removed an unrelated Kubernetes Service link from the German version, and checked the three local screenshot assets and descriptive alt text."
+        }
+      },
+      "summary": "Compared the Japanese source with all 12 available translations. Added a 2022 historical/personal-experience notice; corrected all MBps errors to Mbps; clarified plan maximum download speed versus unmethoded home measurements; narrowed the J:COM P2P claim to specific file-sharing applications in its service terms, removed the unsupported generalization, and linked the official terms. Clarified the September 6 outage-log date, removed a stray unrelated link in German, and added descriptive alt text for all screenshots.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker review.",
+        "Exact speed-test method, equipment, and conditions were not recorded; measurements are not representative guarantees.",
+        "Prices and promotions are historical and may no longer be available.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    }
+  }
+}

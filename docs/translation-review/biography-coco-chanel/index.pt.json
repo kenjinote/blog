@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-coco-chanel/index.pt.md": {
+      "source": "post/biography-coco-chanel/index.md",
+      "sourceHash": "3e4d35f3257313ea3cacff2a2e45e23d673df6c734b5ebb55bea93a34f1fd5fc",
+      "translationHash": "c23a648916536e71fc96ba09f9cafccb346b49daeedb3148a1add033887e397a",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Portuguese edition with the revised Japanese source. Corrected age and Aubazine chronology, uncertain Coco nickname/aesthetic-origin claims, 1909/1910 shops, Beaux’s N°5 authorship, 1926 Vogue context, wartime record and 1953/1954 return."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed Portuguese names and terms: Saumur, Aubazine, café-concerto, rue Cambon, jersey, Ernest Beaux, N°5, vestido preto, alta-costura and fato Chanel."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No formulas or mathematical claims occur; checked dates and age references."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code occurs. Mermaid chronology was reviewed, though the generated diagram was not separately rendered and inspected."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Reviewed the eight references shared with Japanese: Met Museum, CHANEL biography and chronology, V&A article and exhibition, Independent wartime report, and Cambridge University Press study. No internal article links."
+        }
+      },
+      "summary": "AI proofreading of the complete Portuguese translation against the revised Japanese source. Removed unsupported claims, corrected chronology and attribution, qualified wartime record, revised the timeline and added references.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent Portuguese native-speaker copyedit is claimed.",
+        "Evidence applies only to the exact source and Portuguese translation hashes listed.",
+        "Three translations remain unreviewed. Hugo rendering and live publication verification are pending."
+      ]
+    }
+  }
+}

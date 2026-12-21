@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/ios-architecture-history/index.ar.md": {
+      "source": "post/ios-architecture-history/index.md",
+      "sourceHash": "2c08b17864edafe97ff7a5b260ac31d3b34c0257e38b49c9204eca42ef280104",
+      "translationHash": "18bfa23ae009005604042842b0ec335c4d29c74dab94172d1320833dd0addfbc",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でNeXTSTEPからの系譜、4層モデル、XNU、主要フレームワーク、アプリとデータ保護の説明を照合。現行APIの分類と性能の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Darwin、Mach由来の機能、BSD、I/O Kit、APFS、Core Data、CloudKit、GCD、UIKit、SwiftUIをApple資料と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。4層とSwiftUIの発表年を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。DispatchQueueの順序と並行性の条件、2つのMermaid図を確認。図のノードID重複を修正し、13版をローカル描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Apple等の参照6件と内部39 URLをHTTP 200で確認。Apple Support 3件は取得時に429。該当文書はAppleの検索結果で内容を照合。"
+        }
+      },
+      "summary": "歴史的な層モデルと現在のAPIを区別。XNU、同期設定、更新率、サンドボックスの例外、ファイル保護クラスの説明を12翻訳と整合。",
+      "limitations": [
+        "Codex (AI) による校閲。Appleプラットフォーム専門家と母語話者の独立校閲は未実施。",
+        "Apple Supportの3リンクはHTTP 429で直接取得できず、検索結果で文書内容を確認。",
+        "13版をローカルHugoとEdgeで検査。実機動作、全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/ios-architecture-history/index.de.md": {
+      "source": "post/ios-architecture-history/index.md",
+      "sourceHash": "2c08b17864edafe97ff7a5b260ac31d3b34c0257e38b49c9204eca42ef280104",
+      "translationHash": "d1231d542b7bb433bcf21f2a735db3287ee4b9cc8212009b14b9c12cb536c88f",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でNeXTSTEPからの系譜、4層モデル、XNU、主要フレームワーク、アプリとデータ保護の説明を照合。現行APIの分類と性能の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Darwin、Mach由来の機能、BSD、I/O Kit、APFS、Core Data、CloudKit、GCD、UIKit、SwiftUIをApple資料と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。4層とSwiftUIの発表年を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。DispatchQueueの順序と並行性の条件、2つのMermaid図を確認。図のノードID重複を修正し、13版をローカル描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Apple等の参照6件と内部39 URLをHTTP 200で確認。Apple Support 3件は取得時に429。該当文書はAppleの検索結果で内容を照合。"
+        }
+      },
+      "summary": "歴史的な層モデルと現在のAPIを区別。XNU、同期設定、更新率、サンドボックスの例外、ファイル保護クラスの説明を12翻訳と整合。",
+      "limitations": [
+        "Codex (AI) による校閲。Appleプラットフォーム専門家と母語話者の独立校閲は未実施。",
+        "Apple Supportの3リンクはHTTP 429で直接取得できず、検索結果で文書内容を確認。",
+        "13版をローカルHugoとEdgeで検査。実機動作、全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/ios-architecture-history/index.en.md": {
+      "source": "post/ios-architecture-history/index.md",
+      "sourceHash": "2c08b17864edafe97ff7a5b260ac31d3b34c0257e38b49c9204eca42ef280104",
+      "translationHash": "8bef4cf6c65a5712f1bef413b7841d43e2a21eb2093ea9b762d1cdf7ab988602",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でNeXTSTEPからの系譜、4層モデル、XNU、主要フレームワーク、アプリとデータ保護の説明を照合。現行APIの分類と性能の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Darwin、Mach由来の機能、BSD、I/O Kit、APFS、Core Data、CloudKit、GCD、UIKit、SwiftUIをApple資料と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。4層とSwiftUIの発表年を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。DispatchQueueの順序と並行性の条件、2つのMermaid図を確認。図のノードID重複を修正し、13版をローカル描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Apple等の参照6件と内部39 URLをHTTP 200で確認。Apple Support 3件は取得時に429。該当文書はAppleの検索結果で内容を照合。"
+        }
+      },
+      "summary": "歴史的な層モデルと現在のAPIを区別。XNU、同期設定、更新率、サンドボックスの例外、ファイル保護クラスの説明を12翻訳と整合。",
+      "limitations": [
+        "Codex (AI) による校閲。Appleプラットフォーム専門家と母語話者の独立校閲は未実施。",
+        "Apple Supportの3リンクはHTTP 429で直接取得できず、検索結果で文書内容を確認。",
+        "13版をローカルHugoとEdgeで検査。実機動作、全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/ios-architecture-history/index.es.md": {
+      "source": "post/ios-architecture-history/index.md",
+      "sourceHash": "2c08b17864edafe97ff7a5b260ac31d3b34c0257e38b49c9204eca42ef280104",
+      "translationHash": "8c477c22b90defbba769584032a69251b3149bd15e39d366e7c8048cf0c95db0",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でNeXTSTEPからの系譜、4層モデル、XNU、主要フレームワーク、アプリとデータ保護の説明を照合。現行APIの分類と性能の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Darwin、Mach由来の機能、BSD、I/O Kit、APFS、Core Data、CloudKit、GCD、UIKit、SwiftUIをApple資料と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。4層とSwiftUIの発表年を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。DispatchQueueの順序と並行性の条件、2つのMermaid図を確認。図のノードID重複を修正し、13版をローカル描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Apple等の参照6件と内部39 URLをHTTP 200で確認。Apple Support 3件は取得時に429。該当文書はAppleの検索結果で内容を照合。"
+        }
+      },
+      "summary": "歴史的な層モデルと現在のAPIを区別。XNU、同期設定、更新率、サンドボックスの例外、ファイル保護クラスの説明を12翻訳と整合。",
+      "limitations": [
+        "Codex (AI) による校閲。Appleプラットフォーム専門家と母語話者の独立校閲は未実施。",
+        "Apple Supportの3リンクはHTTP 429で直接取得できず、検索結果で文書内容を確認。",
+        "13版をローカルHugoとEdgeで検査。実機動作、全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/ios-architecture-history/index.fr.md": {
+      "source": "post/ios-architecture-history/index.md",
+      "sourceHash": "2c08b17864edafe97ff7a5b260ac31d3b34c0257e38b49c9204eca42ef280104",
+      "translationHash": "31fc8aed17359c6bab17ae20c23f7982559bada236f15722533410927b142985",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でNeXTSTEPからの系譜、4層モデル、XNU、主要フレームワーク、アプリとデータ保護の説明を照合。現行APIの分類と性能の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Darwin、Mach由来の機能、BSD、I/O Kit、APFS、Core Data、CloudKit、GCD、UIKit、SwiftUIをApple資料と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。4層とSwiftUIの発表年を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。DispatchQueueの順序と並行性の条件、2つのMermaid図を確認。図のノードID重複を修正し、13版をローカル描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Apple等の参照6件と内部39 URLをHTTP 200で確認。Apple Support 3件は取得時に429。該当文書はAppleの検索結果で内容を照合。"
+        }
+      },
+      "summary": "歴史的な層モデルと現在のAPIを区別。XNU、同期設定、更新率、サンドボックスの例外、ファイル保護クラスの説明を12翻訳と整合。",
+      "limitations": [
+        "Codex (AI) による校閲。Appleプラットフォーム専門家と母語話者の独立校閲は未実施。",
+        "Apple Supportの3リンクはHTTP 429で直接取得できず、検索結果で文書内容を確認。",
+        "13版をローカルHugoとEdgeで検査。実機動作、全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/ios-architecture-history/index.hi.md": {
+      "source": "post/ios-architecture-history/index.md",
+      "sourceHash": "2c08b17864edafe97ff7a5b260ac31d3b34c0257e38b49c9204eca42ef280104",
+      "translationHash": "b3d08d86b549b7c48e5e5f37d00307d8fdf5eefeea64a30af66d7997ab716544",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でNeXTSTEPからの系譜、4層モデル、XNU、主要フレームワーク、アプリとデータ保護の説明を照合。現行APIの分類と性能の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Darwin、Mach由来の機能、BSD、I/O Kit、APFS、Core Data、CloudKit、GCD、UIKit、SwiftUIをApple資料と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。4層とSwiftUIの発表年を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。DispatchQueueの順序と並行性の条件、2つのMermaid図を確認。図のノードID重複を修正し、13版をローカル描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Apple等の参照6件と内部39 URLをHTTP 200で確認。Apple Support 3件は取得時に429。該当文書はAppleの検索結果で内容を照合。"
+        }
+      },
+      "summary": "歴史的な層モデルと現在のAPIを区別。XNU、同期設定、更新率、サンドボックスの例外、ファイル保護クラスの説明を12翻訳と整合。",
+      "limitations": [
+        "Codex (AI) による校閲。Appleプラットフォーム専門家と母語話者の独立校閲は未実施。",
+        "Apple Supportの3リンクはHTTP 429で直接取得できず、検索結果で文書内容を確認。",
+        "13版をローカルHugoとEdgeで検査。実機動作、全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/ios-architecture-history/index.id.md": {
+      "source": "post/ios-architecture-history/index.md",
+      "sourceHash": "2c08b17864edafe97ff7a5b260ac31d3b34c0257e38b49c9204eca42ef280104",
+      "translationHash": "855abbb0b9cb60b31404413b398f47fb218cdf8c3fafa0ca02915816f16bdf52",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でNeXTSTEPからの系譜、4層モデル、XNU、主要フレームワーク、アプリとデータ保護の説明を照合。現行APIの分類と性能の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Darwin、Mach由来の機能、BSD、I/O Kit、APFS、Core Data、CloudKit、GCD、UIKit、SwiftUIをApple資料と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。4層とSwiftUIの発表年を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。DispatchQueueの順序と並行性の条件、2つのMermaid図を確認。図のノードID重複を修正し、13版をローカル描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Apple等の参照6件と内部39 URLをHTTP 200で確認。Apple Support 3件は取得時に429。該当文書はAppleの検索結果で内容を照合。"
+        }
+      },
+      "summary": "歴史的な層モデルと現在のAPIを区別。XNU、同期設定、更新率、サンドボックスの例外、ファイル保護クラスの説明を12翻訳と整合。",
+      "limitations": [
+        "Codex (AI) による校閲。Appleプラットフォーム専門家と母語話者の独立校閲は未実施。",
+        "Apple Supportの3リンクはHTTP 429で直接取得できず、検索結果で文書内容を確認。",
+        "13版をローカルHugoとEdgeで検査。実機動作、全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/ios-architecture-history/index.ko.md": {
+      "source": "post/ios-architecture-history/index.md",
+      "sourceHash": "2c08b17864edafe97ff7a5b260ac31d3b34c0257e38b49c9204eca42ef280104",
+      "translationHash": "7087189d71eeea18df29536f58745ba0a9424f6a4a7484148f11a9412a4c4121",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でNeXTSTEPからの系譜、4層モデル、XNU、主要フレームワーク、アプリとデータ保護の説明を照合。現行APIの分類と性能の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Darwin、Mach由来の機能、BSD、I/O Kit、APFS、Core Data、CloudKit、GCD、UIKit、SwiftUIをApple資料と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。4層とSwiftUIの発表年を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。DispatchQueueの順序と並行性の条件、2つのMermaid図を確認。図のノードID重複を修正し、13版をローカル描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Apple等の参照6件と内部39 URLをHTTP 200で確認。Apple Support 3件は取得時に429。該当文書はAppleの検索結果で内容を照合。"
+        }
+      },
+      "summary": "歴史的な層モデルと現在のAPIを区別。XNU、同期設定、更新率、サンドボックスの例外、ファイル保護クラスの説明を12翻訳と整合。",
+      "limitations": [
+        "Codex (AI) による校閲。Appleプラットフォーム専門家と母語話者の独立校閲は未実施。",
+        "Apple Supportの3リンクはHTTP 429で直接取得できず、検索結果で文書内容を確認。",
+        "13版をローカルHugoとEdgeで検査。実機動作、全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/ios-architecture-history/index.pt.md": {
+      "source": "post/ios-architecture-history/index.md",
+      "sourceHash": "2c08b17864edafe97ff7a5b260ac31d3b34c0257e38b49c9204eca42ef280104",
+      "translationHash": "874ecec054debeb541736e2a7f5ab62cc363f1da7c6a1dd53a7ddd98a010f77b",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でNeXTSTEPからの系譜、4層モデル、XNU、主要フレームワーク、アプリとデータ保護の説明を照合。現行APIの分類と性能の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Darwin、Mach由来の機能、BSD、I/O Kit、APFS、Core Data、CloudKit、GCD、UIKit、SwiftUIをApple資料と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。4層とSwiftUIの発表年を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。DispatchQueueの順序と並行性の条件、2つのMermaid図を確認。図のノードID重複を修正し、13版をローカル描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Apple等の参照6件と内部39 URLをHTTP 200で確認。Apple Support 3件は取得時に429。該当文書はAppleの検索結果で内容を照合。"
+        }
+      },
+      "summary": "歴史的な層モデルと現在のAPIを区別。XNU、同期設定、更新率、サンドボックスの例外、ファイル保護クラスの説明を12翻訳と整合。",
+      "limitations": [
+        "Codex (AI) による校閲。Appleプラットフォーム専門家と母語話者の独立校閲は未実施。",
+        "Apple Supportの3リンクはHTTP 429で直接取得できず、検索結果で文書内容を確認。",
+        "13版をローカルHugoとEdgeで検査。実機動作、全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/ios-architecture-history/index.ru.md": {
+      "source": "post/ios-architecture-history/index.md",
+      "sourceHash": "2c08b17864edafe97ff7a5b260ac31d3b34c0257e38b49c9204eca42ef280104",
+      "translationHash": "03dfee8d7e06eb52e55efcb6805a129104f161bf3aeba11ed3952061a207d781",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でNeXTSTEPからの系譜、4層モデル、XNU、主要フレームワーク、アプリとデータ保護の説明を照合。現行APIの分類と性能の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Darwin、Mach由来の機能、BSD、I/O Kit、APFS、Core Data、CloudKit、GCD、UIKit、SwiftUIをApple資料と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。4層とSwiftUIの発表年を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。DispatchQueueの順序と並行性の条件、2つのMermaid図を確認。図のノードID重複を修正し、13版をローカル描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Apple等の参照6件と内部39 URLをHTTP 200で確認。Apple Support 3件は取得時に429。該当文書はAppleの検索結果で内容を照合。"
+        }
+      },
+      "summary": "歴史的な層モデルと現在のAPIを区別。XNU、同期設定、更新率、サンドボックスの例外、ファイル保護クラスの説明を12翻訳と整合。",
+      "limitations": [
+        "Codex (AI) による校閲。Appleプラットフォーム専門家と母語話者の独立校閲は未実施。",
+        "Apple Supportの3リンクはHTTP 429で直接取得できず、検索結果で文書内容を確認。",
+        "13版をローカルHugoとEdgeで検査。実機動作、全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/ios-architecture-history/index.zh-cn.md": {
+      "source": "post/ios-architecture-history/index.md",
+      "sourceHash": "2c08b17864edafe97ff7a5b260ac31d3b34c0257e38b49c9204eca42ef280104",
+      "translationHash": "40967b44f0f03eb2cb3bca45f99c04e3cd1a3e583d95742bb124e06d54e84d5c",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でNeXTSTEPからの系譜、4層モデル、XNU、主要フレームワーク、アプリとデータ保護の説明を照合。現行APIの分類と性能の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Darwin、Mach由来の機能、BSD、I/O Kit、APFS、Core Data、CloudKit、GCD、UIKit、SwiftUIをApple資料と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。4層とSwiftUIの発表年を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。DispatchQueueの順序と並行性の条件、2つのMermaid図を確認。図のノードID重複を修正し、13版をローカル描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Apple等の参照6件と内部39 URLをHTTP 200で確認。Apple Support 3件は取得時に429。該当文書はAppleの検索結果で内容を照合。"
+        }
+      },
+      "summary": "歴史的な層モデルと現在のAPIを区別。XNU、同期設定、更新率、サンドボックスの例外、ファイル保護クラスの説明を12翻訳と整合。",
+      "limitations": [
+        "Codex (AI) による校閲。Appleプラットフォーム専門家と母語話者の独立校閲は未実施。",
+        "Apple Supportの3リンクはHTTP 429で直接取得できず、検索結果で文書内容を確認。",
+        "13版をローカルHugoとEdgeで検査。実機動作、全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/ios-architecture-history/index.zh-tw.md": {
+      "source": "post/ios-architecture-history/index.md",
+      "sourceHash": "2c08b17864edafe97ff7a5b260ac31d3b34c0257e38b49c9204eca42ef280104",
+      "translationHash": "cb42b3e44c71067333a3551d3a43137ae10d4c33418d70c7b3ffc82697cbfb60",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でNeXTSTEPからの系譜、4層モデル、XNU、主要フレームワーク、アプリとデータ保護の説明を照合。現行APIの分類と性能の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Darwin、Mach由来の機能、BSD、I/O Kit、APFS、Core Data、CloudKit、GCD、UIKit、SwiftUIをApple資料と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。4層とSwiftUIの発表年を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。DispatchQueueの順序と並行性の条件、2つのMermaid図を確認。図のノードID重複を修正し、13版をローカル描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Apple等の参照6件と内部39 URLをHTTP 200で確認。Apple Support 3件は取得時に429。該当文書はAppleの検索結果で内容を照合。"
+        }
+      },
+      "summary": "歴史的な層モデルと現在のAPIを区別。XNU、同期設定、更新率、サンドボックスの例外、ファイル保護クラスの説明を12翻訳と整合。",
+      "limitations": [
+        "Codex (AI) による校閲。Appleプラットフォーム専門家と母語話者の独立校閲は未実施。",
+        "Apple Supportの3リンクはHTTP 429で直接取得できず、検索結果で文書内容を確認。",
+        "13版をローカルHugoとEdgeで検査。実機動作、全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    }
+  }
+}

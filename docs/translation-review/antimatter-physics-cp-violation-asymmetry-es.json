@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/antimatter-physics-cp-violation-asymmetry/index.es.md": {
+      "source": "post/antimatter-physics-cp-violation-asymmetry/index.md",
+      "sourceHash": "77e7df8eee8e37de10b33bba45b15fa66f30b630fd7678280f1720283a4d6672",
+      "translationHash": "f99148c2326d388b35385d9d5dc8ab6035aae09160ad4b4a59369d127192c576",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the Spanish article across all six chapters and conclusion. All 24 headings and 15 displayed equations are present; equations match exactly. Checked core concepts, historical dates, experiment descriptions, terminology, and quantitative claims. Corrected the Chapter 6 heading so it identifies antimatter falling in Earth’s gravitational field.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the six chapters and conclusion, including Dirac/Klein–Gordon difficulties, positron and antiproton discovery, pair production/PET, C/P/CP/CPT, Sakharov conditions, CKM/Jarlskog, CERN/ALPHA-g and AMS-02. Corrected an ambiguous heading that incorrectly made Earth the falling object."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Spanish terminology for positrón, antiprotón, antihidrógeno, cámara de niebla, aniquilación/producción de pares, quiralidad, asimetría bariónica, matriz CKM and invariante de Jarlskog."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "All 15 displayed equations were compared textually with the Japanese source and match exactly, including Dirac/gamma-matrix relations, pair-annihilation reaction, CKM matrix and Jarlskog invariant."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "Neither source nor translation contains Mermaid diagrams or executable code."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "Neither the Japanese source nor Spanish translation contains Markdown links."
+        }
+      },
+      "limitations": [
+        "This is an AI review by Codex, not human editorial or particle-physics review.",
+        "Scientific and historical claims were compared with the Japanese source, not independently checked against external references. The Spanish article contains supplementary explanatory material.",
+        "The article has not been publicly deployed; six other locales for this article and the wider review queue remain open."
+      ]
+    }
+  }
+}

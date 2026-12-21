@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/cmakeクロスプラットフォーム構築/index.ar.md": {
+      "source": "post/cmakeクロスプラットフォーム構築/index.md",
+      "sourceHash": "f52eb867554372f368e214a8ec99f99b1c8c220861b2d3e8a0e1cf581a7a03a4",
+      "translationHash": "6b7d3e614c5f142531e8bfc271d045b648a08cde2cee5e0561bd3af9108d555b",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Japanese source and all 12 translations section by section. Corrected the claim that the final linker step is inherently sequential: its parallelism depends on the linker and configuration, so the text now treats the hard-to-parallelize share as a simplifying Amdahl-model assumption. Checked explanations of meta-build generation, target properties and scope propagation, out-of-source builds, package integration, CTest, Amdahl’s Law, and directory organization."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Compared CMake and C++ terms across each translation, including meta-build system, target/property, usage requirements, PUBLIC/PRIVATE/INTERFACE, BUILD_INTERFACE/INSTALL_INTERFACE, FetchContent, vcpkg, generator expressions, CTest, Amdahl’s Law, linker, and static/shared libraries. Localized diagram and code comments were checked for their corresponding technical meaning."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified both Amdahl equations and their symbols P, 1-P, N, and S(N) match the Japanese source in all 12 translations. The equations were inspected as text and not rendered."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared all 16 fenced blocks per document. The CMake and shell command blocks match the source apart from localized comments; all documents use target-scoped C++20 requirements, separate compiler-specific warning options, and GoogleTest v1.18.0. Corrected two closing fences that had been attached to the preceding code line. Examples were not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the single object-oriented-programming link in the source and each translation. Each translation uses the matching language path, and the linked post bundle exists for all 12 locales."
+        }
+      },
+      "summary": "AI proofreading of the complete ar translation against the Japanese source, covering meaning, CMake terminology, both equations, all code examples, diagrams, and localized internal links; corrected identified accuracy and Markdown issues.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native-language editor; idiom and publication polish should receive native-speaker review.",
+        "This review focused on source-to-translation fidelity and internal consistency. All general CMake ecosystem recommendations and external package/version claims were not independently re-audited as a complete factual review.",
+        "CMake examples and mathematical rendering were inspected statically, not executed or rendered. No site build, deployment, or post-publication verification was performed."
+      ]
+    },
+    "post/cmakeクロスプラットフォーム構築/index.de.md": {
+      "source": "post/cmakeクロスプラットフォーム構築/index.md",
+      "sourceHash": "f52eb867554372f368e214a8ec99f99b1c8c220861b2d3e8a0e1cf581a7a03a4",
+      "translationHash": "c6eb8f40acf25a6cae1c9f6ab3609e68fefab931006fb7688683821a28610b0f",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Japanese source and all 12 translations section by section. Corrected the claim that the final linker step is inherently sequential: its parallelism depends on the linker and configuration, so the text now treats the hard-to-parallelize share as a simplifying Amdahl-model assumption. Checked explanations of meta-build generation, target properties and scope propagation, out-of-source builds, package integration, CTest, Amdahl’s Law, and directory organization."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Compared CMake and C++ terms across each translation, including meta-build system, target/property, usage requirements, PUBLIC/PRIVATE/INTERFACE, BUILD_INTERFACE/INSTALL_INTERFACE, FetchContent, vcpkg, generator expressions, CTest, Amdahl’s Law, linker, and static/shared libraries. Localized diagram and code comments were checked for their corresponding technical meaning."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified both Amdahl equations and their symbols P, 1-P, N, and S(N) match the Japanese source in all 12 translations. The equations were inspected as text and not rendered."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared all 16 fenced blocks per document. The CMake and shell command blocks match the source apart from localized comments; all documents use target-scoped C++20 requirements, separate compiler-specific warning options, and GoogleTest v1.18.0. Corrected two closing fences that had been attached to the preceding code line. Examples were not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the single object-oriented-programming link in the source and each translation. Each translation uses the matching language path, and the linked post bundle exists for all 12 locales."
+        }
+      },
+      "summary": "AI proofreading of the complete de translation against the Japanese source, covering meaning, CMake terminology, both equations, all code examples, diagrams, and localized internal links; corrected identified accuracy and Markdown issues.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native-language editor; idiom and publication polish should receive native-speaker review.",
+        "This review focused on source-to-translation fidelity and internal consistency. All general CMake ecosystem recommendations and external package/version claims were not independently re-audited as a complete factual review.",
+        "CMake examples and mathematical rendering were inspected statically, not executed or rendered. No site build, deployment, or post-publication verification was performed."
+      ]
+    },
+    "post/cmakeクロスプラットフォーム構築/index.en.md": {
+      "source": "post/cmakeクロスプラットフォーム構築/index.md",
+      "sourceHash": "f52eb867554372f368e214a8ec99f99b1c8c220861b2d3e8a0e1cf581a7a03a4",
+      "translationHash": "7d9f4e2875021fb2363c41a75241edb6f4c7b8c4a75bbc9daab9519638738913",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Japanese source and all 12 translations section by section. Corrected the claim that the final linker step is inherently sequential: its parallelism depends on the linker and configuration, so the text now treats the hard-to-parallelize share as a simplifying Amdahl-model assumption. Checked explanations of meta-build generation, target properties and scope propagation, out-of-source builds, package integration, CTest, Amdahl’s Law, and directory organization."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Compared CMake and C++ terms across each translation, including meta-build system, target/property, usage requirements, PUBLIC/PRIVATE/INTERFACE, BUILD_INTERFACE/INSTALL_INTERFACE, FetchContent, vcpkg, generator expressions, CTest, Amdahl’s Law, linker, and static/shared libraries. Localized diagram and code comments were checked for their corresponding technical meaning."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified both Amdahl equations and their symbols P, 1-P, N, and S(N) match the Japanese source in all 12 translations. The equations were inspected as text and not rendered."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared all 16 fenced blocks per document. The CMake and shell command blocks match the source apart from localized comments; all documents use target-scoped C++20 requirements, separate compiler-specific warning options, and GoogleTest v1.18.0. Corrected two closing fences that had been attached to the preceding code line. Examples were not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the single object-oriented-programming link in the source and each translation. Each translation uses the matching language path, and the linked post bundle exists for all 12 locales."
+        }
+      },
+      "summary": "AI proofreading of the complete en translation against the Japanese source, covering meaning, CMake terminology, both equations, all code examples, diagrams, and localized internal links; corrected identified accuracy and Markdown issues.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native-language editor; idiom and publication polish should receive native-speaker review.",
+        "This review focused on source-to-translation fidelity and internal consistency. All general CMake ecosystem recommendations and external package/version claims were not independently re-audited as a complete factual review.",
+        "CMake examples and mathematical rendering were inspected statically, not executed or rendered. No site build, deployment, or post-publication verification was performed."
+      ]
+    },
+    "post/cmakeクロスプラットフォーム構築/index.es.md": {
+      "source": "post/cmakeクロスプラットフォーム構築/index.md",
+      "sourceHash": "f52eb867554372f368e214a8ec99f99b1c8c220861b2d3e8a0e1cf581a7a03a4",
+      "translationHash": "30a34642fed6d80201e5adf38b421b474f84be459d0bd3a2a6acd73cb0a8236c",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Japanese source and all 12 translations section by section. Corrected the claim that the final linker step is inherently sequential: its parallelism depends on the linker and configuration, so the text now treats the hard-to-parallelize share as a simplifying Amdahl-model assumption. Checked explanations of meta-build generation, target properties and scope propagation, out-of-source builds, package integration, CTest, Amdahl’s Law, and directory organization."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Compared CMake and C++ terms across each translation, including meta-build system, target/property, usage requirements, PUBLIC/PRIVATE/INTERFACE, BUILD_INTERFACE/INSTALL_INTERFACE, FetchContent, vcpkg, generator expressions, CTest, Amdahl’s Law, linker, and static/shared libraries. Localized diagram and code comments were checked for their corresponding technical meaning."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified both Amdahl equations and their symbols P, 1-P, N, and S(N) match the Japanese source in all 12 translations. The equations were inspected as text and not rendered."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared all 16 fenced blocks per document. The CMake and shell command blocks match the source apart from localized comments; all documents use target-scoped C++20 requirements, separate compiler-specific warning options, and GoogleTest v1.18.0. Corrected two closing fences that had been attached to the preceding code line. Examples were not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the single object-oriented-programming link in the source and each translation. Each translation uses the matching language path, and the linked post bundle exists for all 12 locales."
+        }
+      },
+      "summary": "AI proofreading of the complete es translation against the Japanese source, covering meaning, CMake terminology, both equations, all code examples, diagrams, and localized internal links; corrected identified accuracy and Markdown issues.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native-language editor; idiom and publication polish should receive native-speaker review.",
+        "This review focused on source-to-translation fidelity and internal consistency. All general CMake ecosystem recommendations and external package/version claims were not independently re-audited as a complete factual review.",
+        "CMake examples and mathematical rendering were inspected statically, not executed or rendered. No site build, deployment, or post-publication verification was performed."
+      ]
+    },
+    "post/cmakeクロスプラットフォーム構築/index.fr.md": {
+      "source": "post/cmakeクロスプラットフォーム構築/index.md",
+      "sourceHash": "f52eb867554372f368e214a8ec99f99b1c8c220861b2d3e8a0e1cf581a7a03a4",
+      "translationHash": "010f34265eb9b82db13059f8363e1948f9b6b5593fc5fc0f5c04c1c1945d61e3",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Japanese source and all 12 translations section by section. Corrected the claim that the final linker step is inherently sequential: its parallelism depends on the linker and configuration, so the text now treats the hard-to-parallelize share as a simplifying Amdahl-model assumption. Checked explanations of meta-build generation, target properties and scope propagation, out-of-source builds, package integration, CTest, Amdahl’s Law, and directory organization."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Compared CMake and C++ terms across each translation, including meta-build system, target/property, usage requirements, PUBLIC/PRIVATE/INTERFACE, BUILD_INTERFACE/INSTALL_INTERFACE, FetchContent, vcpkg, generator expressions, CTest, Amdahl’s Law, linker, and static/shared libraries. Localized diagram and code comments were checked for their corresponding technical meaning."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified both Amdahl equations and their symbols P, 1-P, N, and S(N) match the Japanese source in all 12 translations. The equations were inspected as text and not rendered."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared all 16 fenced blocks per document. The CMake and shell command blocks match the source apart from localized comments; all documents use target-scoped C++20 requirements, separate compiler-specific warning options, and GoogleTest v1.18.0. Corrected two closing fences that had been attached to the preceding code line. Examples were not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the single object-oriented-programming link in the source and each translation. Each translation uses the matching language path, and the linked post bundle exists for all 12 locales."
+        }
+      },
+      "summary": "AI proofreading of the complete fr translation against the Japanese source, covering meaning, CMake terminology, both equations, all code examples, diagrams, and localized internal links; corrected identified accuracy and Markdown issues.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native-language editor; idiom and publication polish should receive native-speaker review.",
+        "This review focused on source-to-translation fidelity and internal consistency. All general CMake ecosystem recommendations and external package/version claims were not independently re-audited as a complete factual review.",
+        "CMake examples and mathematical rendering were inspected statically, not executed or rendered. No site build, deployment, or post-publication verification was performed."
+      ]
+    },
+    "post/cmakeクロスプラットフォーム構築/index.hi.md": {
+      "source": "post/cmakeクロスプラットフォーム構築/index.md",
+      "sourceHash": "f52eb867554372f368e214a8ec99f99b1c8c220861b2d3e8a0e1cf581a7a03a4",
+      "translationHash": "20da356a92230803c7194edf3aed5fcbf9dcccc05baf14bc9ee1392890388ffc",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Japanese source and all 12 translations section by section. Corrected the claim that the final linker step is inherently sequential: its parallelism depends on the linker and configuration, so the text now treats the hard-to-parallelize share as a simplifying Amdahl-model assumption. Checked explanations of meta-build generation, target properties and scope propagation, out-of-source builds, package integration, CTest, Amdahl’s Law, and directory organization."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Compared CMake and C++ terms across each translation, including meta-build system, target/property, usage requirements, PUBLIC/PRIVATE/INTERFACE, BUILD_INTERFACE/INSTALL_INTERFACE, FetchContent, vcpkg, generator expressions, CTest, Amdahl’s Law, linker, and static/shared libraries. Localized diagram and code comments were checked for their corresponding technical meaning."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified both Amdahl equations and their symbols P, 1-P, N, and S(N) match the Japanese source in all 12 translations. The equations were inspected as text and not rendered."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared all 16 fenced blocks per document. The CMake and shell command blocks match the source apart from localized comments; all documents use target-scoped C++20 requirements, separate compiler-specific warning options, and GoogleTest v1.18.0. Corrected two closing fences that had been attached to the preceding code line. Examples were not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the single object-oriented-programming link in the source and each translation. Each translation uses the matching language path, and the linked post bundle exists for all 12 locales."
+        }
+      },
+      "summary": "AI proofreading of the complete hi translation against the Japanese source, covering meaning, CMake terminology, both equations, all code examples, diagrams, and localized internal links; corrected identified accuracy and Markdown issues.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native-language editor; idiom and publication polish should receive native-speaker review.",
+        "This review focused on source-to-translation fidelity and internal consistency. All general CMake ecosystem recommendations and external package/version claims were not independently re-audited as a complete factual review.",
+        "CMake examples and mathematical rendering were inspected statically, not executed or rendered. No site build, deployment, or post-publication verification was performed."
+      ]
+    },
+    "post/cmakeクロスプラットフォーム構築/index.id.md": {
+      "source": "post/cmakeクロスプラットフォーム構築/index.md",
+      "sourceHash": "f52eb867554372f368e214a8ec99f99b1c8c220861b2d3e8a0e1cf581a7a03a4",
+      "translationHash": "f499bea4efa461c6bd3a81801845c7071eab45f4665be9b2975d7f6a32fe0c70",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Japanese source and all 12 translations section by section. Corrected the claim that the final linker step is inherently sequential: its parallelism depends on the linker and configuration, so the text now treats the hard-to-parallelize share as a simplifying Amdahl-model assumption. Checked explanations of meta-build generation, target properties and scope propagation, out-of-source builds, package integration, CTest, Amdahl’s Law, and directory organization."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Compared CMake and C++ terms across each translation, including meta-build system, target/property, usage requirements, PUBLIC/PRIVATE/INTERFACE, BUILD_INTERFACE/INSTALL_INTERFACE, FetchContent, vcpkg, generator expressions, CTest, Amdahl’s Law, linker, and static/shared libraries. Localized diagram and code comments were checked for their corresponding technical meaning."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified both Amdahl equations and their symbols P, 1-P, N, and S(N) match the Japanese source in all 12 translations. The equations were inspected as text and not rendered."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared all 16 fenced blocks per document. The CMake and shell command blocks match the source apart from localized comments; all documents use target-scoped C++20 requirements, separate compiler-specific warning options, and GoogleTest v1.18.0. Corrected two closing fences that had been attached to the preceding code line. Examples were not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the single object-oriented-programming link in the source and each translation. Each translation uses the matching language path, and the linked post bundle exists for all 12 locales."
+        }
+      },
+      "summary": "AI proofreading of the complete id translation against the Japanese source, covering meaning, CMake terminology, both equations, all code examples, diagrams, and localized internal links; corrected identified accuracy and Markdown issues.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native-language editor; idiom and publication polish should receive native-speaker review.",
+        "This review focused on source-to-translation fidelity and internal consistency. All general CMake ecosystem recommendations and external package/version claims were not independently re-audited as a complete factual review.",
+        "CMake examples and mathematical rendering were inspected statically, not executed or rendered. No site build, deployment, or post-publication verification was performed."
+      ]
+    },
+    "post/cmakeクロスプラットフォーム構築/index.ko.md": {
+      "source": "post/cmakeクロスプラットフォーム構築/index.md",
+      "sourceHash": "f52eb867554372f368e214a8ec99f99b1c8c220861b2d3e8a0e1cf581a7a03a4",
+      "translationHash": "8f30c705487303e80452a239f1886a861eb6c1a4101a29782de3576d4f5d6a73",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Japanese source and all 12 translations section by section. Corrected the claim that the final linker step is inherently sequential: its parallelism depends on the linker and configuration, so the text now treats the hard-to-parallelize share as a simplifying Amdahl-model assumption. Checked explanations of meta-build generation, target properties and scope propagation, out-of-source builds, package integration, CTest, Amdahl’s Law, and directory organization."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Compared CMake and C++ terms across each translation, including meta-build system, target/property, usage requirements, PUBLIC/PRIVATE/INTERFACE, BUILD_INTERFACE/INSTALL_INTERFACE, FetchContent, vcpkg, generator expressions, CTest, Amdahl’s Law, linker, and static/shared libraries. Localized diagram and code comments were checked for their corresponding technical meaning."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified both Amdahl equations and their symbols P, 1-P, N, and S(N) match the Japanese source in all 12 translations. The equations were inspected as text and not rendered."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared all 16 fenced blocks per document. The CMake and shell command blocks match the source apart from localized comments; all documents use target-scoped C++20 requirements, separate compiler-specific warning options, and GoogleTest v1.18.0. Corrected two closing fences that had been attached to the preceding code line. Examples were not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the single object-oriented-programming link in the source and each translation. Each translation uses the matching language path, and the linked post bundle exists for all 12 locales."
+        }
+      },
+      "summary": "AI proofreading of the complete ko translation against the Japanese source, covering meaning, CMake terminology, both equations, all code examples, diagrams, and localized internal links; corrected identified accuracy and Markdown issues.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native-language editor; idiom and publication polish should receive native-speaker review.",
+        "This review focused on source-to-translation fidelity and internal consistency. All general CMake ecosystem recommendations and external package/version claims were not independently re-audited as a complete factual review.",
+        "CMake examples and mathematical rendering were inspected statically, not executed or rendered. No site build, deployment, or post-publication verification was performed."
+      ]
+    },
+    "post/cmakeクロスプラットフォーム構築/index.pt.md": {
+      "source": "post/cmakeクロスプラットフォーム構築/index.md",
+      "sourceHash": "f52eb867554372f368e214a8ec99f99b1c8c220861b2d3e8a0e1cf581a7a03a4",
+      "translationHash": "a4796d295f440b773a7024432c260979dcaea4c9f90981b9f31bb8655763559d",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Japanese source and all 12 translations section by section. Corrected the claim that the final linker step is inherently sequential: its parallelism depends on the linker and configuration, so the text now treats the hard-to-parallelize share as a simplifying Amdahl-model assumption. Checked explanations of meta-build generation, target properties and scope propagation, out-of-source builds, package integration, CTest, Amdahl’s Law, and directory organization."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Compared CMake and C++ terms across each translation, including meta-build system, target/property, usage requirements, PUBLIC/PRIVATE/INTERFACE, BUILD_INTERFACE/INSTALL_INTERFACE, FetchContent, vcpkg, generator expressions, CTest, Amdahl’s Law, linker, and static/shared libraries. Localized diagram and code comments were checked for their corresponding technical meaning."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified both Amdahl equations and their symbols P, 1-P, N, and S(N) match the Japanese source in all 12 translations. The equations were inspected as text and not rendered."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared all 16 fenced blocks per document. The CMake and shell command blocks match the source apart from localized comments; all documents use target-scoped C++20 requirements, separate compiler-specific warning options, and GoogleTest v1.18.0. Corrected two closing fences that had been attached to the preceding code line. Examples were not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the single object-oriented-programming link in the source and each translation. Each translation uses the matching language path, and the linked post bundle exists for all 12 locales."
+        }
+      },
+      "summary": "AI proofreading of the complete pt translation against the Japanese source, covering meaning, CMake terminology, both equations, all code examples, diagrams, and localized internal links; corrected identified accuracy and Markdown issues.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native-language editor; idiom and publication polish should receive native-speaker review.",
+        "This review focused on source-to-translation fidelity and internal consistency. All general CMake ecosystem recommendations and external package/version claims were not independently re-audited as a complete factual review.",
+        "CMake examples and mathematical rendering were inspected statically, not executed or rendered. No site build, deployment, or post-publication verification was performed."
+      ]
+    },
+    "post/cmakeクロスプラットフォーム構築/index.ru.md": {
+      "source": "post/cmakeクロスプラットフォーム構築/index.md",
+      "sourceHash": "f52eb867554372f368e214a8ec99f99b1c8c220861b2d3e8a0e1cf581a7a03a4",
+      "translationHash": "c3d1c91872a9288c460007cf8af86c583e0a36be643bbd8b329873a3eda074b7",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Japanese source and all 12 translations section by section. Corrected the claim that the final linker step is inherently sequential: its parallelism depends on the linker and configuration, so the text now treats the hard-to-parallelize share as a simplifying Amdahl-model assumption. Checked explanations of meta-build generation, target properties and scope propagation, out-of-source builds, package integration, CTest, Amdahl’s Law, and directory organization."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Compared CMake and C++ terms across each translation, including meta-build system, target/property, usage requirements, PUBLIC/PRIVATE/INTERFACE, BUILD_INTERFACE/INSTALL_INTERFACE, FetchContent, vcpkg, generator expressions, CTest, Amdahl’s Law, linker, and static/shared libraries. Localized diagram and code comments were checked for their corresponding technical meaning."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified both Amdahl equations and their symbols P, 1-P, N, and S(N) match the Japanese source in all 12 translations. The equations were inspected as text and not rendered."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared all 16 fenced blocks per document. The CMake and shell command blocks match the source apart from localized comments; all documents use target-scoped C++20 requirements, separate compiler-specific warning options, and GoogleTest v1.18.0. Corrected two closing fences that had been attached to the preceding code line. Examples were not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the single object-oriented-programming link in the source and each translation. Each translation uses the matching language path, and the linked post bundle exists for all 12 locales."
+        }
+      },
+      "summary": "AI proofreading of the complete ru translation against the Japanese source, covering meaning, CMake terminology, both equations, all code examples, diagrams, and localized internal links; corrected identified accuracy and Markdown issues.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native-language editor; idiom and publication polish should receive native-speaker review.",
+        "This review focused on source-to-translation fidelity and internal consistency. All general CMake ecosystem recommendations and external package/version claims were not independently re-audited as a complete factual review.",
+        "CMake examples and mathematical rendering were inspected statically, not executed or rendered. No site build, deployment, or post-publication verification was performed."
+      ]
+    },
+    "post/cmakeクロスプラットフォーム構築/index.zh-cn.md": {
+      "source": "post/cmakeクロスプラットフォーム構築/index.md",
+      "sourceHash": "f52eb867554372f368e214a8ec99f99b1c8c220861b2d3e8a0e1cf581a7a03a4",
+      "translationHash": "4eabb635db65b9cc41acf873c5e35b392996e4ec5ed92fe4689115f9def04285",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Japanese source and all 12 translations section by section. Corrected the claim that the final linker step is inherently sequential: its parallelism depends on the linker and configuration, so the text now treats the hard-to-parallelize share as a simplifying Amdahl-model assumption. Checked explanations of meta-build generation, target properties and scope propagation, out-of-source builds, package integration, CTest, Amdahl’s Law, and directory organization."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Compared CMake and C++ terms across each translation, including meta-build system, target/property, usage requirements, PUBLIC/PRIVATE/INTERFACE, BUILD_INTERFACE/INSTALL_INTERFACE, FetchContent, vcpkg, generator expressions, CTest, Amdahl’s Law, linker, and static/shared libraries. Localized diagram and code comments were checked for their corresponding technical meaning."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified both Amdahl equations and their symbols P, 1-P, N, and S(N) match the Japanese source in all 12 translations. The equations were inspected as text and not rendered."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared all 16 fenced blocks per document. The CMake and shell command blocks match the source apart from localized comments; all documents use target-scoped C++20 requirements, separate compiler-specific warning options, and GoogleTest v1.18.0. Corrected two closing fences that had been attached to the preceding code line. Examples were not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the single object-oriented-programming link in the source and each translation. Each translation uses the matching language path, and the linked post bundle exists for all 12 locales."
+        }
+      },
+      "summary": "AI proofreading of the complete zh-cn translation against the Japanese source, covering meaning, CMake terminology, both equations, all code examples, diagrams, and localized internal links; corrected identified accuracy and Markdown issues.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native-language editor; idiom and publication polish should receive native-speaker review.",
+        "This review focused on source-to-translation fidelity and internal consistency. All general CMake ecosystem recommendations and external package/version claims were not independently re-audited as a complete factual review.",
+        "CMake examples and mathematical rendering were inspected statically, not executed or rendered. No site build, deployment, or post-publication verification was performed."
+      ]
+    },
+    "post/cmakeクロスプラットフォーム構築/index.zh-tw.md": {
+      "source": "post/cmakeクロスプラットフォーム構築/index.md",
+      "sourceHash": "f52eb867554372f368e214a8ec99f99b1c8c220861b2d3e8a0e1cf581a7a03a4",
+      "translationHash": "27e649434bc868df2f032eab347a8de8324c0efd2abb41d35d87ed6b06119094",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Japanese source and all 12 translations section by section. Corrected the claim that the final linker step is inherently sequential: its parallelism depends on the linker and configuration, so the text now treats the hard-to-parallelize share as a simplifying Amdahl-model assumption. Checked explanations of meta-build generation, target properties and scope propagation, out-of-source builds, package integration, CTest, Amdahl’s Law, and directory organization."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Compared CMake and C++ terms across each translation, including meta-build system, target/property, usage requirements, PUBLIC/PRIVATE/INTERFACE, BUILD_INTERFACE/INSTALL_INTERFACE, FetchContent, vcpkg, generator expressions, CTest, Amdahl’s Law, linker, and static/shared libraries. Localized diagram and code comments were checked for their corresponding technical meaning."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified both Amdahl equations and their symbols P, 1-P, N, and S(N) match the Japanese source in all 12 translations. The equations were inspected as text and not rendered."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared all 16 fenced blocks per document. The CMake and shell command blocks match the source apart from localized comments; all documents use target-scoped C++20 requirements, separate compiler-specific warning options, and GoogleTest v1.18.0. Corrected two closing fences that had been attached to the preceding code line. Examples were not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the single object-oriented-programming link in the source and each translation. Each translation uses the matching language path, and the linked post bundle exists for all 12 locales."
+        }
+      },
+      "summary": "AI proofreading of the complete zh-tw translation against the Japanese source, covering meaning, CMake terminology, both equations, all code examples, diagrams, and localized internal links; corrected identified accuracy and Markdown issues.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native-language editor; idiom and publication polish should receive native-speaker review.",
+        "This review focused on source-to-translation fidelity and internal consistency. All general CMake ecosystem recommendations and external package/version claims were not independently re-audited as a complete factual review.",
+        "CMake examples and mathematical rendering were inspected statically, not executed or rendered. No site build, deployment, or post-publication verification was performed."
+      ]
+    }
+  }
+}

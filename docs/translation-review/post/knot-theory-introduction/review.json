@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/knot-theory-introduction/index.ar.md": {
+      "source": "post/knot-theory-introduction/index.md",
+      "sourceHash": "5ea197b538f7f6ca6c5c32bb2616c983840b851886e00d7107727c71b492b2e1",
+      "translationHash": "66d32d3e1007e6d76d0c25000414d22500b7c6c826c323a678511fc6a4f8c295",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の定義、渦原子説、ライデマイスター移動、不変量、DNA、量子計算を照合。等しい不変量で同値を保証しない点と誤り耐性の限界を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "自明な結び目、I〜III型移動、ジョーンズ・アレクサンダー多項式、トポイソメラーゼ、非可換エニオンの対応を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "自明な結び目の通常のジョーンズ多項式の正規化が1となることを確認。移動と不変量の必要条件を区別。13版の数式を描画確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。誤解を招く元素への対応図と未翻訳の移動図を整理し、13版のMermaid図をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "数学史、数学資料、IMU、NCBI、量子計算資料の外部8件と既存の内部5 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "不変量の一致の限界、DNA酵素の分類と作用の違い、非可換エニオンと誤り訂正の必要性を明確化。原文の正確な導入と歴史的説明を残し、図と参考文献を整備。",
+      "limitations": [
+        "Codex (AI) による校閲。数学・生物学の専門家および母語話者の独立校閲は未実施。",
+        "DNAと量子計算は概念説明の照合。実験や実装の検証は行っていない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    },
+    "post/knot-theory-introduction/index.de.md": {
+      "source": "post/knot-theory-introduction/index.md",
+      "sourceHash": "5ea197b538f7f6ca6c5c32bb2616c983840b851886e00d7107727c71b492b2e1",
+      "translationHash": "1dba41f87dca18c698c38001859db3fbc7660d35746f3bc21f1fcc4ee87e67b3",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の定義、渦原子説、ライデマイスター移動、不変量、DNA、量子計算を照合。等しい不変量で同値を保証しない点と誤り耐性の限界を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "自明な結び目、I〜III型移動、ジョーンズ・アレクサンダー多項式、トポイソメラーゼ、非可換エニオンの対応を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "自明な結び目の通常のジョーンズ多項式の正規化が1となることを確認。移動と不変量の必要条件を区別。13版の数式を描画確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。誤解を招く元素への対応図と未翻訳の移動図を整理し、13版のMermaid図をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "数学史、数学資料、IMU、NCBI、量子計算資料の外部8件と既存の内部5 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "不変量の一致の限界、DNA酵素の分類と作用の違い、非可換エニオンと誤り訂正の必要性を明確化。原文の正確な導入と歴史的説明を残し、図と参考文献を整備。",
+      "limitations": [
+        "Codex (AI) による校閲。数学・生物学の専門家および母語話者の独立校閲は未実施。",
+        "DNAと量子計算は概念説明の照合。実験や実装の検証は行っていない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    },
+    "post/knot-theory-introduction/index.en.md": {
+      "source": "post/knot-theory-introduction/index.md",
+      "sourceHash": "5ea197b538f7f6ca6c5c32bb2616c983840b851886e00d7107727c71b492b2e1",
+      "translationHash": "faf9f692a2b73351c5bde81a8ac9bb8221adbd79984a4d0cdfdbbe6a144ee2cb",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の定義、渦原子説、ライデマイスター移動、不変量、DNA、量子計算を照合。等しい不変量で同値を保証しない点と誤り耐性の限界を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "自明な結び目、I〜III型移動、ジョーンズ・アレクサンダー多項式、トポイソメラーゼ、非可換エニオンの対応を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "自明な結び目の通常のジョーンズ多項式の正規化が1となることを確認。移動と不変量の必要条件を区別。13版の数式を描画確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。誤解を招く元素への対応図と未翻訳の移動図を整理し、13版のMermaid図をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "数学史、数学資料、IMU、NCBI、量子計算資料の外部8件と既存の内部5 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "不変量の一致の限界、DNA酵素の分類と作用の違い、非可換エニオンと誤り訂正の必要性を明確化。原文の正確な導入と歴史的説明を残し、図と参考文献を整備。",
+      "limitations": [
+        "Codex (AI) による校閲。数学・生物学の専門家および母語話者の独立校閲は未実施。",
+        "DNAと量子計算は概念説明の照合。実験や実装の検証は行っていない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    },
+    "post/knot-theory-introduction/index.es.md": {
+      "source": "post/knot-theory-introduction/index.md",
+      "sourceHash": "5ea197b538f7f6ca6c5c32bb2616c983840b851886e00d7107727c71b492b2e1",
+      "translationHash": "4d06793a518e5283d80c4bd4a358215df1f410d06e079129aa53bd237984720c",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の定義、渦原子説、ライデマイスター移動、不変量、DNA、量子計算を照合。等しい不変量で同値を保証しない点と誤り耐性の限界を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "自明な結び目、I〜III型移動、ジョーンズ・アレクサンダー多項式、トポイソメラーゼ、非可換エニオンの対応を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "自明な結び目の通常のジョーンズ多項式の正規化が1となることを確認。移動と不変量の必要条件を区別。13版の数式を描画確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。誤解を招く元素への対応図と未翻訳の移動図を整理し、13版のMermaid図をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "数学史、数学資料、IMU、NCBI、量子計算資料の外部8件と既存の内部5 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "不変量の一致の限界、DNA酵素の分類と作用の違い、非可換エニオンと誤り訂正の必要性を明確化。原文の正確な導入と歴史的説明を残し、図と参考文献を整備。",
+      "limitations": [
+        "Codex (AI) による校閲。数学・生物学の専門家および母語話者の独立校閲は未実施。",
+        "DNAと量子計算は概念説明の照合。実験や実装の検証は行っていない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    },
+    "post/knot-theory-introduction/index.fr.md": {
+      "source": "post/knot-theory-introduction/index.md",
+      "sourceHash": "5ea197b538f7f6ca6c5c32bb2616c983840b851886e00d7107727c71b492b2e1",
+      "translationHash": "0caf452f3f96493742a4a6e6ad23ec24d1bc877f46b11205c67e30dbf0428733",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の定義、渦原子説、ライデマイスター移動、不変量、DNA、量子計算を照合。等しい不変量で同値を保証しない点と誤り耐性の限界を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "自明な結び目、I〜III型移動、ジョーンズ・アレクサンダー多項式、トポイソメラーゼ、非可換エニオンの対応を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "自明な結び目の通常のジョーンズ多項式の正規化が1となることを確認。移動と不変量の必要条件を区別。13版の数式を描画確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。誤解を招く元素への対応図と未翻訳の移動図を整理し、13版のMermaid図をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "数学史、数学資料、IMU、NCBI、量子計算資料の外部8件と既存の内部5 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "不変量の一致の限界、DNA酵素の分類と作用の違い、非可換エニオンと誤り訂正の必要性を明確化。原文の正確な導入と歴史的説明を残し、図と参考文献を整備。",
+      "limitations": [
+        "Codex (AI) による校閲。数学・生物学の専門家および母語話者の独立校閲は未実施。",
+        "DNAと量子計算は概念説明の照合。実験や実装の検証は行っていない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    },
+    "post/knot-theory-introduction/index.hi.md": {
+      "source": "post/knot-theory-introduction/index.md",
+      "sourceHash": "5ea197b538f7f6ca6c5c32bb2616c983840b851886e00d7107727c71b492b2e1",
+      "translationHash": "31ac72d1d9b9a399367cbda579b759027f8ed20d67a00569dc6823d9505b5548",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の定義、渦原子説、ライデマイスター移動、不変量、DNA、量子計算を照合。等しい不変量で同値を保証しない点と誤り耐性の限界を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "自明な結び目、I〜III型移動、ジョーンズ・アレクサンダー多項式、トポイソメラーゼ、非可換エニオンの対応を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "自明な結び目の通常のジョーンズ多項式の正規化が1となることを確認。移動と不変量の必要条件を区別。13版の数式を描画確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。誤解を招く元素への対応図と未翻訳の移動図を整理し、13版のMermaid図をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "数学史、数学資料、IMU、NCBI、量子計算資料の外部8件と既存の内部5 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "不変量の一致の限界、DNA酵素の分類と作用の違い、非可換エニオンと誤り訂正の必要性を明確化。原文の正確な導入と歴史的説明を残し、図と参考文献を整備。",
+      "limitations": [
+        "Codex (AI) による校閲。数学・生物学の専門家および母語話者の独立校閲は未実施。",
+        "DNAと量子計算は概念説明の照合。実験や実装の検証は行っていない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    },
+    "post/knot-theory-introduction/index.id.md": {
+      "source": "post/knot-theory-introduction/index.md",
+      "sourceHash": "5ea197b538f7f6ca6c5c32bb2616c983840b851886e00d7107727c71b492b2e1",
+      "translationHash": "fa16d996399c4b5158880f27869ae63aa7ea40466c1749716501e9c169f06139",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の定義、渦原子説、ライデマイスター移動、不変量、DNA、量子計算を照合。等しい不変量で同値を保証しない点と誤り耐性の限界を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "自明な結び目、I〜III型移動、ジョーンズ・アレクサンダー多項式、トポイソメラーゼ、非可換エニオンの対応を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "自明な結び目の通常のジョーンズ多項式の正規化が1となることを確認。移動と不変量の必要条件を区別。13版の数式を描画確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。誤解を招く元素への対応図と未翻訳の移動図を整理し、13版のMermaid図をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "数学史、数学資料、IMU、NCBI、量子計算資料の外部8件と既存の内部5 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "不変量の一致の限界、DNA酵素の分類と作用の違い、非可換エニオンと誤り訂正の必要性を明確化。原文の正確な導入と歴史的説明を残し、図と参考文献を整備。",
+      "limitations": [
+        "Codex (AI) による校閲。数学・生物学の専門家および母語話者の独立校閲は未実施。",
+        "DNAと量子計算は概念説明の照合。実験や実装の検証は行っていない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    },
+    "post/knot-theory-introduction/index.ko.md": {
+      "source": "post/knot-theory-introduction/index.md",
+      "sourceHash": "5ea197b538f7f6ca6c5c32bb2616c983840b851886e00d7107727c71b492b2e1",
+      "translationHash": "d88cadc7e7995b23a4bf100f65aac73636d2938fd44e536761dc76549bbfec9d",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の定義、渦原子説、ライデマイスター移動、不変量、DNA、量子計算を照合。等しい不変量で同値を保証しない点と誤り耐性の限界を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "自明な結び目、I〜III型移動、ジョーンズ・アレクサンダー多項式、トポイソメラーゼ、非可換エニオンの対応を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "自明な結び目の通常のジョーンズ多項式の正規化が1となることを確認。移動と不変量の必要条件を区別。13版の数式を描画確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。誤解を招く元素への対応図と未翻訳の移動図を整理し、13版のMermaid図をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "数学史、数学資料、IMU、NCBI、量子計算資料の外部8件と既存の内部5 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "不変量の一致の限界、DNA酵素の分類と作用の違い、非可換エニオンと誤り訂正の必要性を明確化。原文の正確な導入と歴史的説明を残し、図と参考文献を整備。",
+      "limitations": [
+        "Codex (AI) による校閲。数学・生物学の専門家および母語話者の独立校閲は未実施。",
+        "DNAと量子計算は概念説明の照合。実験や実装の検証は行っていない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    },
+    "post/knot-theory-introduction/index.pt.md": {
+      "source": "post/knot-theory-introduction/index.md",
+      "sourceHash": "5ea197b538f7f6ca6c5c32bb2616c983840b851886e00d7107727c71b492b2e1",
+      "translationHash": "468c1f74b6965d20f6ee2f805e309842aa5698ea4ad3176d53adda29c388d5b0",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の定義、渦原子説、ライデマイスター移動、不変量、DNA、量子計算を照合。等しい不変量で同値を保証しない点と誤り耐性の限界を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "自明な結び目、I〜III型移動、ジョーンズ・アレクサンダー多項式、トポイソメラーゼ、非可換エニオンの対応を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "自明な結び目の通常のジョーンズ多項式の正規化が1となることを確認。移動と不変量の必要条件を区別。13版の数式を描画確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。誤解を招く元素への対応図と未翻訳の移動図を整理し、13版のMermaid図をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "数学史、数学資料、IMU、NCBI、量子計算資料の外部8件と既存の内部5 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "不変量の一致の限界、DNA酵素の分類と作用の違い、非可換エニオンと誤り訂正の必要性を明確化。原文の正確な導入と歴史的説明を残し、図と参考文献を整備。",
+      "limitations": [
+        "Codex (AI) による校閲。数学・生物学の専門家および母語話者の独立校閲は未実施。",
+        "DNAと量子計算は概念説明の照合。実験や実装の検証は行っていない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    },
+    "post/knot-theory-introduction/index.ru.md": {
+      "source": "post/knot-theory-introduction/index.md",
+      "sourceHash": "5ea197b538f7f6ca6c5c32bb2616c983840b851886e00d7107727c71b492b2e1",
+      "translationHash": "71f8016dd91d804d7dd7318bdd548da69c149567786e590e8f729653b6f57c9b",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の定義、渦原子説、ライデマイスター移動、不変量、DNA、量子計算を照合。等しい不変量で同値を保証しない点と誤り耐性の限界を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "自明な結び目、I〜III型移動、ジョーンズ・アレクサンダー多項式、トポイソメラーゼ、非可換エニオンの対応を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "自明な結び目の通常のジョーンズ多項式の正規化が1となることを確認。移動と不変量の必要条件を区別。13版の数式を描画確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。誤解を招く元素への対応図と未翻訳の移動図を整理し、13版のMermaid図をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "数学史、数学資料、IMU、NCBI、量子計算資料の外部8件と既存の内部5 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "不変量の一致の限界、DNA酵素の分類と作用の違い、非可換エニオンと誤り訂正の必要性を明確化。原文の正確な導入と歴史的説明を残し、図と参考文献を整備。",
+      "limitations": [
+        "Codex (AI) による校閲。数学・生物学の専門家および母語話者の独立校閲は未実施。",
+        "DNAと量子計算は概念説明の照合。実験や実装の検証は行っていない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    },
+    "post/knot-theory-introduction/index.zh-cn.md": {
+      "source": "post/knot-theory-introduction/index.md",
+      "sourceHash": "5ea197b538f7f6ca6c5c32bb2616c983840b851886e00d7107727c71b492b2e1",
+      "translationHash": "ec660c832823d40e44c38fea387636d9c2cf0ce1cbb20fcfb39cf6b8cfd46832",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の定義、渦原子説、ライデマイスター移動、不変量、DNA、量子計算を照合。等しい不変量で同値を保証しない点と誤り耐性の限界を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "自明な結び目、I〜III型移動、ジョーンズ・アレクサンダー多項式、トポイソメラーゼ、非可換エニオンの対応を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "自明な結び目の通常のジョーンズ多項式の正規化が1となることを確認。移動と不変量の必要条件を区別。13版の数式を描画確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。誤解を招く元素への対応図と未翻訳の移動図を整理し、13版のMermaid図をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "数学史、数学資料、IMU、NCBI、量子計算資料の外部8件と既存の内部5 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "不変量の一致の限界、DNA酵素の分類と作用の違い、非可換エニオンと誤り訂正の必要性を明確化。原文の正確な導入と歴史的説明を残し、図と参考文献を整備。",
+      "limitations": [
+        "Codex (AI) による校閲。数学・生物学の専門家および母語話者の独立校閲は未実施。",
+        "DNAと量子計算は概念説明の照合。実験や実装の検証は行っていない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    },
+    "post/knot-theory-introduction/index.zh-tw.md": {
+      "source": "post/knot-theory-introduction/index.md",
+      "sourceHash": "5ea197b538f7f6ca6c5c32bb2616c983840b851886e00d7107727c71b492b2e1",
+      "translationHash": "25b6e7b9f08862bb246c283cf1fe3ead95c3f46f411969e867f6b4ed2509fc66",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の定義、渦原子説、ライデマイスター移動、不変量、DNA、量子計算を照合。等しい不変量で同値を保証しない点と誤り耐性の限界を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "自明な結び目、I〜III型移動、ジョーンズ・アレクサンダー多項式、トポイソメラーゼ、非可換エニオンの対応を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "自明な結び目の通常のジョーンズ多項式の正規化が1となることを確認。移動と不変量の必要条件を区別。13版の数式を描画確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。誤解を招く元素への対応図と未翻訳の移動図を整理し、13版のMermaid図をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "数学史、数学資料、IMU、NCBI、量子計算資料の外部8件と既存の内部5 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "不変量の一致の限界、DNA酵素の分類と作用の違い、非可換エニオンと誤り訂正の必要性を明確化。原文の正確な導入と歴史的説明を残し、図と参考文献を整備。",
+      "limitations": [
+        "Codex (AI) による校閲。数学・生物学の専門家および母語話者の独立校閲は未実施。",
+        "DNAと量子計算は概念説明の照合。実験や実装の検証は行っていない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    }
+  }
+}

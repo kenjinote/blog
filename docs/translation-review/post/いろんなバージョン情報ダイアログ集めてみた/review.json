@@ -1,0 +1,449 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/いろんなバージョン情報ダイアログ集めてみた/index.ar.md": {
+      "source": "post/いろんなバージョン情報ダイアログ集めてみた/index.md",
+      "sourceHash": "731def001f69477162f94574ba84548b8bd2fadb76063159b4294c67a6054d25",
+      "translationHash": "f0979d53f27a78d5a9682569b74916d642222178ffca905711705653d2d41a26",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the article purpose, product list, user-context statements, dated snapshot framing, and descriptions across the Japanese source and each translation. Clarified that screenshots and usage notes record March 2024; corrected Dependency Walker’s inaccurate Windows SDK inclusion claim."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Normalized names including Paint.NET, Dependency Walker, Resource Hacker, Bandicam, WinMerge, Notepad++, and macOS. Preserved IntelliJ IDEA Community Edition. The malformed Paint link to an unrelated DOM article was removed."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical content."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code examples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Removed the unrelated malformed Paint-to-DOM article link. Checked that all 25 local image files exist, have descriptive alt text, and appear in the same order in all 13 editions; no external citations are needed for this archival screenshot gallery."
+        }
+      },
+      "summary": "Compared the Japanese source with all 12 available translations. Reframed the page as a March 2024 snapshot, corrected Dependency Walker’s inaccurate inclusion in the Windows SDK, normalized software product names and macOS spelling, removed an unrelated malformed Paint link, and replaced filename-only image alt text with descriptive labels for all 25 screenshots. Updated localized search descriptions and lastmod.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker review.",
+        "Screenshots and personal usage observations are historical and may not reflect current releases.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/いろんなバージョン情報ダイアログ集めてみた/index.de.md": {
+      "source": "post/いろんなバージョン情報ダイアログ集めてみた/index.md",
+      "sourceHash": "731def001f69477162f94574ba84548b8bd2fadb76063159b4294c67a6054d25",
+      "translationHash": "8112fce8b7b79acbfb10d26f86560745858e2d7fc307c933cb5f6f75bea932e1",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the article purpose, product list, user-context statements, dated snapshot framing, and descriptions across the Japanese source and each translation. Clarified that screenshots and usage notes record March 2024; corrected Dependency Walker’s inaccurate Windows SDK inclusion claim."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Normalized names including Paint.NET, Dependency Walker, Resource Hacker, Bandicam, WinMerge, Notepad++, and macOS. Preserved IntelliJ IDEA Community Edition. The malformed Paint link to an unrelated DOM article was removed."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical content."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code examples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Removed the unrelated malformed Paint-to-DOM article link. Checked that all 25 local image files exist, have descriptive alt text, and appear in the same order in all 13 editions; no external citations are needed for this archival screenshot gallery."
+        }
+      },
+      "summary": "Compared the Japanese source with all 12 available translations. Reframed the page as a March 2024 snapshot, corrected Dependency Walker’s inaccurate inclusion in the Windows SDK, normalized software product names and macOS spelling, removed an unrelated malformed Paint link, and replaced filename-only image alt text with descriptive labels for all 25 screenshots. Updated localized search descriptions and lastmod.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker review.",
+        "Screenshots and personal usage observations are historical and may not reflect current releases.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/いろんなバージョン情報ダイアログ集めてみた/index.en.md": {
+      "source": "post/いろんなバージョン情報ダイアログ集めてみた/index.md",
+      "sourceHash": "731def001f69477162f94574ba84548b8bd2fadb76063159b4294c67a6054d25",
+      "translationHash": "028d8a7a8a19c86a99db713e617b7cb63594c83278b104075edbe07b0b4e021c",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the article purpose, product list, user-context statements, dated snapshot framing, and descriptions across the Japanese source and each translation. Clarified that screenshots and usage notes record March 2024; corrected Dependency Walker’s inaccurate Windows SDK inclusion claim."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Normalized names including Paint.NET, Dependency Walker, Resource Hacker, Bandicam, WinMerge, Notepad++, and macOS. Preserved IntelliJ IDEA Community Edition. The malformed Paint link to an unrelated DOM article was removed."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical content."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code examples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Removed the unrelated malformed Paint-to-DOM article link. Checked that all 25 local image files exist, have descriptive alt text, and appear in the same order in all 13 editions; no external citations are needed for this archival screenshot gallery."
+        }
+      },
+      "summary": "Compared the Japanese source with all 12 available translations. Reframed the page as a March 2024 snapshot, corrected Dependency Walker’s inaccurate inclusion in the Windows SDK, normalized software product names and macOS spelling, removed an unrelated malformed Paint link, and replaced filename-only image alt text with descriptive labels for all 25 screenshots. Updated localized search descriptions and lastmod.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker review.",
+        "Screenshots and personal usage observations are historical and may not reflect current releases.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/いろんなバージョン情報ダイアログ集めてみた/index.es.md": {
+      "source": "post/いろんなバージョン情報ダイアログ集めてみた/index.md",
+      "sourceHash": "731def001f69477162f94574ba84548b8bd2fadb76063159b4294c67a6054d25",
+      "translationHash": "1fad256428cd580d70d4e81d94d78f38424c9c6f388a17aa98bfbdebe01d2001",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the article purpose, product list, user-context statements, dated snapshot framing, and descriptions across the Japanese source and each translation. Clarified that screenshots and usage notes record March 2024; corrected Dependency Walker’s inaccurate Windows SDK inclusion claim."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Normalized names including Paint.NET, Dependency Walker, Resource Hacker, Bandicam, WinMerge, Notepad++, and macOS. Preserved IntelliJ IDEA Community Edition. The malformed Paint link to an unrelated DOM article was removed."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical content."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code examples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Removed the unrelated malformed Paint-to-DOM article link. Checked that all 25 local image files exist, have descriptive alt text, and appear in the same order in all 13 editions; no external citations are needed for this archival screenshot gallery."
+        }
+      },
+      "summary": "Compared the Japanese source with all 12 available translations. Reframed the page as a March 2024 snapshot, corrected Dependency Walker’s inaccurate inclusion in the Windows SDK, normalized software product names and macOS spelling, removed an unrelated malformed Paint link, and replaced filename-only image alt text with descriptive labels for all 25 screenshots. Updated localized search descriptions and lastmod.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker review.",
+        "Screenshots and personal usage observations are historical and may not reflect current releases.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/いろんなバージョン情報ダイアログ集めてみた/index.fr.md": {
+      "source": "post/いろんなバージョン情報ダイアログ集めてみた/index.md",
+      "sourceHash": "731def001f69477162f94574ba84548b8bd2fadb76063159b4294c67a6054d25",
+      "translationHash": "dccd34cf7e6727740579183d600bc10f4c9520f7d139f536f707d7853294b655",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the article purpose, product list, user-context statements, dated snapshot framing, and descriptions across the Japanese source and each translation. Clarified that screenshots and usage notes record March 2024; corrected Dependency Walker’s inaccurate Windows SDK inclusion claim."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Normalized names including Paint.NET, Dependency Walker, Resource Hacker, Bandicam, WinMerge, Notepad++, and macOS. Preserved IntelliJ IDEA Community Edition. The malformed Paint link to an unrelated DOM article was removed."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical content."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code examples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Removed the unrelated malformed Paint-to-DOM article link. Checked that all 25 local image files exist, have descriptive alt text, and appear in the same order in all 13 editions; no external citations are needed for this archival screenshot gallery."
+        }
+      },
+      "summary": "Compared the Japanese source with all 12 available translations. Reframed the page as a March 2024 snapshot, corrected Dependency Walker’s inaccurate inclusion in the Windows SDK, normalized software product names and macOS spelling, removed an unrelated malformed Paint link, and replaced filename-only image alt text with descriptive labels for all 25 screenshots. Updated localized search descriptions and lastmod.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker review.",
+        "Screenshots and personal usage observations are historical and may not reflect current releases.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/いろんなバージョン情報ダイアログ集めてみた/index.hi.md": {
+      "source": "post/いろんなバージョン情報ダイアログ集めてみた/index.md",
+      "sourceHash": "731def001f69477162f94574ba84548b8bd2fadb76063159b4294c67a6054d25",
+      "translationHash": "4e16ae391cd41b315b9df629f281ce183adef93b9ca758778fa4e409028f89f6",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the article purpose, product list, user-context statements, dated snapshot framing, and descriptions across the Japanese source and each translation. Clarified that screenshots and usage notes record March 2024; corrected Dependency Walker’s inaccurate Windows SDK inclusion claim."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Normalized names including Paint.NET, Dependency Walker, Resource Hacker, Bandicam, WinMerge, Notepad++, and macOS. Preserved IntelliJ IDEA Community Edition. The malformed Paint link to an unrelated DOM article was removed."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical content."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code examples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Removed the unrelated malformed Paint-to-DOM article link. Checked that all 25 local image files exist, have descriptive alt text, and appear in the same order in all 13 editions; no external citations are needed for this archival screenshot gallery."
+        }
+      },
+      "summary": "Compared the Japanese source with all 12 available translations. Reframed the page as a March 2024 snapshot, corrected Dependency Walker’s inaccurate inclusion in the Windows SDK, normalized software product names and macOS spelling, removed an unrelated malformed Paint link, and replaced filename-only image alt text with descriptive labels for all 25 screenshots. Updated localized search descriptions and lastmod.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker review.",
+        "Screenshots and personal usage observations are historical and may not reflect current releases.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/いろんなバージョン情報ダイアログ集めてみた/index.id.md": {
+      "source": "post/いろんなバージョン情報ダイアログ集めてみた/index.md",
+      "sourceHash": "731def001f69477162f94574ba84548b8bd2fadb76063159b4294c67a6054d25",
+      "translationHash": "2c06fce9770a51fbc51576bda0cc49960bc7d82942331ca421fdae9fed454c15",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the article purpose, product list, user-context statements, dated snapshot framing, and descriptions across the Japanese source and each translation. Clarified that screenshots and usage notes record March 2024; corrected Dependency Walker’s inaccurate Windows SDK inclusion claim."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Normalized names including Paint.NET, Dependency Walker, Resource Hacker, Bandicam, WinMerge, Notepad++, and macOS. Preserved IntelliJ IDEA Community Edition. The malformed Paint link to an unrelated DOM article was removed."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical content."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code examples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Removed the unrelated malformed Paint-to-DOM article link. Checked that all 25 local image files exist, have descriptive alt text, and appear in the same order in all 13 editions; no external citations are needed for this archival screenshot gallery."
+        }
+      },
+      "summary": "Compared the Japanese source with all 12 available translations. Reframed the page as a March 2024 snapshot, corrected Dependency Walker’s inaccurate inclusion in the Windows SDK, normalized software product names and macOS spelling, removed an unrelated malformed Paint link, and replaced filename-only image alt text with descriptive labels for all 25 screenshots. Updated localized search descriptions and lastmod.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker review.",
+        "Screenshots and personal usage observations are historical and may not reflect current releases.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/いろんなバージョン情報ダイアログ集めてみた/index.ko.md": {
+      "source": "post/いろんなバージョン情報ダイアログ集めてみた/index.md",
+      "sourceHash": "731def001f69477162f94574ba84548b8bd2fadb76063159b4294c67a6054d25",
+      "translationHash": "31938567aadc59651032db3e37625c18cd04afe9de4ca9e4c82965c7c1374f84",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the article purpose, product list, user-context statements, dated snapshot framing, and descriptions across the Japanese source and each translation. Clarified that screenshots and usage notes record March 2024; corrected Dependency Walker’s inaccurate Windows SDK inclusion claim."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Normalized names including Paint.NET, Dependency Walker, Resource Hacker, Bandicam, WinMerge, Notepad++, and macOS. Preserved IntelliJ IDEA Community Edition. The malformed Paint link to an unrelated DOM article was removed."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical content."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code examples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Removed the unrelated malformed Paint-to-DOM article link. Checked that all 25 local image files exist, have descriptive alt text, and appear in the same order in all 13 editions; no external citations are needed for this archival screenshot gallery."
+        }
+      },
+      "summary": "Compared the Japanese source with all 12 available translations. Reframed the page as a March 2024 snapshot, corrected Dependency Walker’s inaccurate inclusion in the Windows SDK, normalized software product names and macOS spelling, removed an unrelated malformed Paint link, and replaced filename-only image alt text with descriptive labels for all 25 screenshots. Updated localized search descriptions and lastmod.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker review.",
+        "Screenshots and personal usage observations are historical and may not reflect current releases.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/いろんなバージョン情報ダイアログ集めてみた/index.pt.md": {
+      "source": "post/いろんなバージョン情報ダイアログ集めてみた/index.md",
+      "sourceHash": "731def001f69477162f94574ba84548b8bd2fadb76063159b4294c67a6054d25",
+      "translationHash": "283c123b694d7ebd7e95c4e67347b125a314462a18e42138a72ba460d2f53f92",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the article purpose, product list, user-context statements, dated snapshot framing, and descriptions across the Japanese source and each translation. Clarified that screenshots and usage notes record March 2024; corrected Dependency Walker’s inaccurate Windows SDK inclusion claim."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Normalized names including Paint.NET, Dependency Walker, Resource Hacker, Bandicam, WinMerge, Notepad++, and macOS. Preserved IntelliJ IDEA Community Edition. The malformed Paint link to an unrelated DOM article was removed."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical content."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code examples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Removed the unrelated malformed Paint-to-DOM article link. Checked that all 25 local image files exist, have descriptive alt text, and appear in the same order in all 13 editions; no external citations are needed for this archival screenshot gallery."
+        }
+      },
+      "summary": "Compared the Japanese source with all 12 available translations. Reframed the page as a March 2024 snapshot, corrected Dependency Walker’s inaccurate inclusion in the Windows SDK, normalized software product names and macOS spelling, removed an unrelated malformed Paint link, and replaced filename-only image alt text with descriptive labels for all 25 screenshots. Updated localized search descriptions and lastmod.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker review.",
+        "Screenshots and personal usage observations are historical and may not reflect current releases.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/いろんなバージョン情報ダイアログ集めてみた/index.ru.md": {
+      "source": "post/いろんなバージョン情報ダイアログ集めてみた/index.md",
+      "sourceHash": "731def001f69477162f94574ba84548b8bd2fadb76063159b4294c67a6054d25",
+      "translationHash": "8563d1b81e0ce440627ce861ec2bca78e33b1d5627f39fe989238519de3038e3",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the article purpose, product list, user-context statements, dated snapshot framing, and descriptions across the Japanese source and each translation. Clarified that screenshots and usage notes record March 2024; corrected Dependency Walker’s inaccurate Windows SDK inclusion claim."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Normalized names including Paint.NET, Dependency Walker, Resource Hacker, Bandicam, WinMerge, Notepad++, and macOS. Preserved IntelliJ IDEA Community Edition. The malformed Paint link to an unrelated DOM article was removed."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical content."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code examples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Removed the unrelated malformed Paint-to-DOM article link. Checked that all 25 local image files exist, have descriptive alt text, and appear in the same order in all 13 editions; no external citations are needed for this archival screenshot gallery."
+        }
+      },
+      "summary": "Compared the Japanese source with all 12 available translations. Reframed the page as a March 2024 snapshot, corrected Dependency Walker’s inaccurate inclusion in the Windows SDK, normalized software product names and macOS spelling, removed an unrelated malformed Paint link, and replaced filename-only image alt text with descriptive labels for all 25 screenshots. Updated localized search descriptions and lastmod.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker review.",
+        "Screenshots and personal usage observations are historical and may not reflect current releases.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/いろんなバージョン情報ダイアログ集めてみた/index.zh-cn.md": {
+      "source": "post/いろんなバージョン情報ダイアログ集めてみた/index.md",
+      "sourceHash": "731def001f69477162f94574ba84548b8bd2fadb76063159b4294c67a6054d25",
+      "translationHash": "f28ede78c07d52e5e73564ef90cb791d60edfb00e13314e5604a1bfdc19858ad",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the article purpose, product list, user-context statements, dated snapshot framing, and descriptions across the Japanese source and each translation. Clarified that screenshots and usage notes record March 2024; corrected Dependency Walker’s inaccurate Windows SDK inclusion claim."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Normalized names including Paint.NET, Dependency Walker, Resource Hacker, Bandicam, WinMerge, Notepad++, and macOS. Preserved IntelliJ IDEA Community Edition. The malformed Paint link to an unrelated DOM article was removed."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical content."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code examples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Removed the unrelated malformed Paint-to-DOM article link. Checked that all 25 local image files exist, have descriptive alt text, and appear in the same order in all 13 editions; no external citations are needed for this archival screenshot gallery."
+        }
+      },
+      "summary": "Compared the Japanese source with all 12 available translations. Reframed the page as a March 2024 snapshot, corrected Dependency Walker’s inaccurate inclusion in the Windows SDK, normalized software product names and macOS spelling, removed an unrelated malformed Paint link, and replaced filename-only image alt text with descriptive labels for all 25 screenshots. Updated localized search descriptions and lastmod.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker review.",
+        "Screenshots and personal usage observations are historical and may not reflect current releases.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/いろんなバージョン情報ダイアログ集めてみた/index.zh-tw.md": {
+      "source": "post/いろんなバージョン情報ダイアログ集めてみた/index.md",
+      "sourceHash": "731def001f69477162f94574ba84548b8bd2fadb76063159b4294c67a6054d25",
+      "translationHash": "19b94cc1ed15efbd7191040ebea365790582f0d6328a8ab43a974d45d35e3f37",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the article purpose, product list, user-context statements, dated snapshot framing, and descriptions across the Japanese source and each translation. Clarified that screenshots and usage notes record March 2024; corrected Dependency Walker’s inaccurate Windows SDK inclusion claim."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Normalized names including Paint.NET, Dependency Walker, Resource Hacker, Bandicam, WinMerge, Notepad++, and macOS. Preserved IntelliJ IDEA Community Edition. The malformed Paint link to an unrelated DOM article was removed."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical content."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code examples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Removed the unrelated malformed Paint-to-DOM article link. Checked that all 25 local image files exist, have descriptive alt text, and appear in the same order in all 13 editions; no external citations are needed for this archival screenshot gallery."
+        }
+      },
+      "summary": "Compared the Japanese source with all 12 available translations. Reframed the page as a March 2024 snapshot, corrected Dependency Walker’s inaccurate inclusion in the Windows SDK, normalized software product names and macOS spelling, removed an unrelated malformed Paint link, and replaced filename-only image alt text with descriptive labels for all 25 screenshots. Updated localized search descriptions and lastmod.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker review.",
+        "Screenshots and personal usage observations are historical and may not reflect current releases.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    }
+  }
+}

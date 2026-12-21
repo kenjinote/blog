@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/auction-theory-game-theory-vickrey-mechanism-design-guide/index.en.md": {
+      "source": "post/auction-theory-game-theory-vickrey-mechanism-design-guide/index.ja.md",
+      "sourceHash": "f787af42e90bc8a8fdc3028e6be33ca87bdedb6bfae0cc5e5733b42a07581d87",
+      "translationHash": "d9a0b91c440c7cd8c9c2f9bea501f96d15489e828ab0f648844598a1898f6611",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Reviewed the complete English translation against the Japanese source, including all seven main sections, 17 subsections, seven sub-subsections, auction formats, incentive and revenue-equivalence claims, VCG payments, equilibrium derivation, spectrum examples, GSP, and header bidding. Restored five omitted subsections with their mathematical reasoning and diagrams.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete article structure and examples. Restored previously missing VCG, symmetric first-price equilibrium derivation, 1990 New Zealand case, and header-bidding sections; no source section is omitted."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked English terminology for independent private values, common values, bid shading, dominant strategy, VCG/Clarke pivot payments, revenue equivalence, winner’s curse, SMRA, GSP, and header bidding."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the second-price payoff, VCG allocation and externality payment, first-price expected utility and symmetric equilibrium derivation, winner’s-curse conditional expectation, and GSP pricing equations with the source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all nine Mermaid diagrams and their content; no executable code occurs in the article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The Japanese source and English translation contain no Markdown links in the article body."
+        }
+      },
+      "limitations": [
+        "AI review by Codex, not human proofreading; a native English editor may refine style and specialist terminology.",
+        "The translation was checked against the supplied Japanese source. Historical and empirical claims were not independently fact-checked.",
+        "This is locale 1 of 12 for the article; 11 locales remain. Publication verification is pending; no deployment was performed."
+      ]
+    }
+  }
+}

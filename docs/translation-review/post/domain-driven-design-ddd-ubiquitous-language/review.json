@@ -1,0 +1,472 @@
+{
+  "version": 1,
+  "article": "post/domain-driven-design-ddd-ubiquitous-language",
+  "source": "post/domain-driven-design-ddd-ubiquitous-language/index.md",
+  "sourceHash": "8c35b1467b9c41e57d9d63a2313ed6434219d57954532a13baa2d7923fd827f6",
+  "reviewedAt": "2026-12-12",
+  "reviewer": "Codex (AI)",
+  "reviewKind": "ai",
+  "reviews": {
+    "post/domain-driven-design-ddd-ubiquitous-language/index.ar.md": {
+      "source": "post/domain-driven-design-ddd-ubiquitous-language/index.md",
+      "sourceHash": "8c35b1467b9c41e57d9d63a2313ed6434219d57954532a13baa2d7923fd827f6",
+      "translationHash": "1a108256fac47cb9a75c2df9a2b771d29fc548d3a7526d935528e8d087d0ff1d",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full edition with the Japanese source across all seven H2 and two H3 sections. Corrected the fabricated direct attribution to Eric Evans into a sourced paraphrase; qualified claims that shared language removes misunderstanding, that every business term must become a code identifier, and that a single system-wide model inevitably fails. Marked the customer-withdrawal contract behavior as an example business assumption."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Ubiquitous Language, Bounded Context, domain model, persistence schema, Transaction Script, data-driven design, and microservice-boundary terminology. Clarified that Transaction Script is a separate pattern that can suit simple business logic, database schemas do not inherently conflict with DDD, and a Bounded Context does not automatically define one microservice."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations or quantitative claims requiring calculation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the TypeScript example and Mermaid diagram in all 13 editions. The TypeScript code is byte-for-byte identical; static inspection confirmed initialized status, explicit Contract type, and safe iteration. Mermaid topology matches (A→B, B→C, B→D; same four styled nodes). No TypeScript compiler or Mermaid browser rendering was available, so runtime/rendering behavior was not verified."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Reviewed link syntax and localized internal post routes; there are no internal post-route links in these editions. Confirmed the DDD Reference from its official indexed page, opened Microsoft domain-analysis guidance, and checked Martin Fowler’s Transaction Script definition in his pattern catalog. Existing external URLs and all heading fragments were not exhaustively crawled; direct access to the DDD Reference page failed in the web fetcher, though its indexed official page was available."
+        }
+      },
+      "summary": "Full AI comparison of the ar edition with the Japanese source, including all article prose, terminology, TypeScript, Mermaid topology, and cited links. Confirmed corrections are reflected in this exact file hash.",
+      "limitations": [
+        "Reviewer is Codex (AI); native-speaker proofreading remains outstanding for all 12 translated editions.",
+        "A TypeScript compiler was unavailable; code was compared statically. Mermaid graph structure was compared, but browser rendering was not checked.",
+        "Only the cited reference links were checked selectively; other existing external URLs and heading fragments were not exhaustively crawled.",
+        "The isolated Hugo build generated 15 pre-existing site/theme diagnostics (missing search/archive layouts, JSON home layout, and 12 Portuguese theme UI translations). Full production build, deployment, and post-publication verification remain outstanding."
+      ]
+    },
+    "post/domain-driven-design-ddd-ubiquitous-language/index.de.md": {
+      "source": "post/domain-driven-design-ddd-ubiquitous-language/index.md",
+      "sourceHash": "8c35b1467b9c41e57d9d63a2313ed6434219d57954532a13baa2d7923fd827f6",
+      "translationHash": "59a71952777cf1a91547fea7048995c2c5d90adcb826cd4ff4ca40bbf8ea91b9",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full edition with the Japanese source across all seven H2 and two H3 sections. Corrected the fabricated direct attribution to Eric Evans into a sourced paraphrase; qualified claims that shared language removes misunderstanding, that every business term must become a code identifier, and that a single system-wide model inevitably fails. Marked the customer-withdrawal contract behavior as an example business assumption."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Ubiquitous Language, Bounded Context, domain model, persistence schema, Transaction Script, data-driven design, and microservice-boundary terminology. Clarified that Transaction Script is a separate pattern that can suit simple business logic, database schemas do not inherently conflict with DDD, and a Bounded Context does not automatically define one microservice."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations or quantitative claims requiring calculation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the TypeScript example and Mermaid diagram in all 13 editions. The TypeScript code is byte-for-byte identical; static inspection confirmed initialized status, explicit Contract type, and safe iteration. Mermaid topology matches (A→B, B→C, B→D; same four styled nodes). No TypeScript compiler or Mermaid browser rendering was available, so runtime/rendering behavior was not verified."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Reviewed link syntax and localized internal post routes; there are no internal post-route links in these editions. Confirmed the DDD Reference from its official indexed page, opened Microsoft domain-analysis guidance, and checked Martin Fowler’s Transaction Script definition in his pattern catalog. Existing external URLs and all heading fragments were not exhaustively crawled; direct access to the DDD Reference page failed in the web fetcher, though its indexed official page was available."
+        }
+      },
+      "summary": "Full AI comparison of the de edition with the Japanese source, including all article prose, terminology, TypeScript, Mermaid topology, and cited links. Confirmed corrections are reflected in this exact file hash.",
+      "limitations": [
+        "Reviewer is Codex (AI); native-speaker proofreading remains outstanding for all 12 translated editions.",
+        "A TypeScript compiler was unavailable; code was compared statically. Mermaid graph structure was compared, but browser rendering was not checked.",
+        "Only the cited reference links were checked selectively; other existing external URLs and heading fragments were not exhaustively crawled.",
+        "The isolated Hugo build generated 15 pre-existing site/theme diagnostics (missing search/archive layouts, JSON home layout, and 12 Portuguese theme UI translations). Full production build, deployment, and post-publication verification remain outstanding."
+      ]
+    },
+    "post/domain-driven-design-ddd-ubiquitous-language/index.en.md": {
+      "source": "post/domain-driven-design-ddd-ubiquitous-language/index.md",
+      "sourceHash": "8c35b1467b9c41e57d9d63a2313ed6434219d57954532a13baa2d7923fd827f6",
+      "translationHash": "d4f6c075940df285c1fcf1069d77d901267b852fa9412c943d24749599061ed1",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full edition with the Japanese source across all seven H2 and two H3 sections. Corrected the fabricated direct attribution to Eric Evans into a sourced paraphrase; qualified claims that shared language removes misunderstanding, that every business term must become a code identifier, and that a single system-wide model inevitably fails. Marked the customer-withdrawal contract behavior as an example business assumption."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Ubiquitous Language, Bounded Context, domain model, persistence schema, Transaction Script, data-driven design, and microservice-boundary terminology. Clarified that Transaction Script is a separate pattern that can suit simple business logic, database schemas do not inherently conflict with DDD, and a Bounded Context does not automatically define one microservice."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations or quantitative claims requiring calculation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the TypeScript example and Mermaid diagram in all 13 editions. The TypeScript code is byte-for-byte identical; static inspection confirmed initialized status, explicit Contract type, and safe iteration. Mermaid topology matches (A→B, B→C, B→D; same four styled nodes). No TypeScript compiler or Mermaid browser rendering was available, so runtime/rendering behavior was not verified."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Reviewed link syntax and localized internal post routes; there are no internal post-route links in these editions. Confirmed the DDD Reference from its official indexed page, opened Microsoft domain-analysis guidance, and checked Martin Fowler’s Transaction Script definition in his pattern catalog. Existing external URLs and all heading fragments were not exhaustively crawled; direct access to the DDD Reference page failed in the web fetcher, though its indexed official page was available."
+        }
+      },
+      "summary": "Full AI comparison of the en edition with the Japanese source, including all article prose, terminology, TypeScript, Mermaid topology, and cited links. Confirmed corrections are reflected in this exact file hash.",
+      "limitations": [
+        "Reviewer is Codex (AI); native-speaker proofreading remains outstanding for all 12 translated editions.",
+        "A TypeScript compiler was unavailable; code was compared statically. Mermaid graph structure was compared, but browser rendering was not checked.",
+        "Only the cited reference links were checked selectively; other existing external URLs and heading fragments were not exhaustively crawled.",
+        "The isolated Hugo build generated 15 pre-existing site/theme diagnostics (missing search/archive layouts, JSON home layout, and 12 Portuguese theme UI translations). Full production build, deployment, and post-publication verification remain outstanding."
+      ]
+    },
+    "post/domain-driven-design-ddd-ubiquitous-language/index.es.md": {
+      "source": "post/domain-driven-design-ddd-ubiquitous-language/index.md",
+      "sourceHash": "8c35b1467b9c41e57d9d63a2313ed6434219d57954532a13baa2d7923fd827f6",
+      "translationHash": "7eb1f86ba682e9f6fd6b584701f1c583cf17f75cb9b17328c22be13c6631e741",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full edition with the Japanese source across all seven H2 and two H3 sections. Corrected the fabricated direct attribution to Eric Evans into a sourced paraphrase; qualified claims that shared language removes misunderstanding, that every business term must become a code identifier, and that a single system-wide model inevitably fails. Marked the customer-withdrawal contract behavior as an example business assumption."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Ubiquitous Language, Bounded Context, domain model, persistence schema, Transaction Script, data-driven design, and microservice-boundary terminology. Clarified that Transaction Script is a separate pattern that can suit simple business logic, database schemas do not inherently conflict with DDD, and a Bounded Context does not automatically define one microservice."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations or quantitative claims requiring calculation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the TypeScript example and Mermaid diagram in all 13 editions. The TypeScript code is byte-for-byte identical; static inspection confirmed initialized status, explicit Contract type, and safe iteration. Mermaid topology matches (A→B, B→C, B→D; same four styled nodes). No TypeScript compiler or Mermaid browser rendering was available, so runtime/rendering behavior was not verified."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Reviewed link syntax and localized internal post routes; there are no internal post-route links in these editions. Confirmed the DDD Reference from its official indexed page, opened Microsoft domain-analysis guidance, and checked Martin Fowler’s Transaction Script definition in his pattern catalog. Existing external URLs and all heading fragments were not exhaustively crawled; direct access to the DDD Reference page failed in the web fetcher, though its indexed official page was available."
+        }
+      },
+      "summary": "Full AI comparison of the es edition with the Japanese source, including all article prose, terminology, TypeScript, Mermaid topology, and cited links. Confirmed corrections are reflected in this exact file hash.",
+      "limitations": [
+        "Reviewer is Codex (AI); native-speaker proofreading remains outstanding for all 12 translated editions.",
+        "A TypeScript compiler was unavailable; code was compared statically. Mermaid graph structure was compared, but browser rendering was not checked.",
+        "Only the cited reference links were checked selectively; other existing external URLs and heading fragments were not exhaustively crawled.",
+        "The isolated Hugo build generated 15 pre-existing site/theme diagnostics (missing search/archive layouts, JSON home layout, and 12 Portuguese theme UI translations). Full production build, deployment, and post-publication verification remain outstanding."
+      ]
+    },
+    "post/domain-driven-design-ddd-ubiquitous-language/index.fr.md": {
+      "source": "post/domain-driven-design-ddd-ubiquitous-language/index.md",
+      "sourceHash": "8c35b1467b9c41e57d9d63a2313ed6434219d57954532a13baa2d7923fd827f6",
+      "translationHash": "5b9f23c15a872ffc0a17424424f5800a44fcdfb99fcab5994d142dd640e469ad",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full edition with the Japanese source across all seven H2 and two H3 sections. Corrected the fabricated direct attribution to Eric Evans into a sourced paraphrase; qualified claims that shared language removes misunderstanding, that every business term must become a code identifier, and that a single system-wide model inevitably fails. Marked the customer-withdrawal contract behavior as an example business assumption."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Ubiquitous Language, Bounded Context, domain model, persistence schema, Transaction Script, data-driven design, and microservice-boundary terminology. Clarified that Transaction Script is a separate pattern that can suit simple business logic, database schemas do not inherently conflict with DDD, and a Bounded Context does not automatically define one microservice."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations or quantitative claims requiring calculation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the TypeScript example and Mermaid diagram in all 13 editions. The TypeScript code is byte-for-byte identical; static inspection confirmed initialized status, explicit Contract type, and safe iteration. Mermaid topology matches (A→B, B→C, B→D; same four styled nodes). No TypeScript compiler or Mermaid browser rendering was available, so runtime/rendering behavior was not verified."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Reviewed link syntax and localized internal post routes; there are no internal post-route links in these editions. Confirmed the DDD Reference from its official indexed page, opened Microsoft domain-analysis guidance, and checked Martin Fowler’s Transaction Script definition in his pattern catalog. Existing external URLs and all heading fragments were not exhaustively crawled; direct access to the DDD Reference page failed in the web fetcher, though its indexed official page was available."
+        }
+      },
+      "summary": "Full AI comparison of the fr edition with the Japanese source, including all article prose, terminology, TypeScript, Mermaid topology, and cited links. Confirmed corrections are reflected in this exact file hash.",
+      "limitations": [
+        "Reviewer is Codex (AI); native-speaker proofreading remains outstanding for all 12 translated editions.",
+        "A TypeScript compiler was unavailable; code was compared statically. Mermaid graph structure was compared, but browser rendering was not checked.",
+        "Only the cited reference links were checked selectively; other existing external URLs and heading fragments were not exhaustively crawled.",
+        "The isolated Hugo build generated 15 pre-existing site/theme diagnostics (missing search/archive layouts, JSON home layout, and 12 Portuguese theme UI translations). Full production build, deployment, and post-publication verification remain outstanding."
+      ]
+    },
+    "post/domain-driven-design-ddd-ubiquitous-language/index.hi.md": {
+      "source": "post/domain-driven-design-ddd-ubiquitous-language/index.md",
+      "sourceHash": "8c35b1467b9c41e57d9d63a2313ed6434219d57954532a13baa2d7923fd827f6",
+      "translationHash": "ef7daf410fd172143d3ccd94b71e80a95d78de054892baee4dc8478aadb786f0",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full edition with the Japanese source across all seven H2 and two H3 sections. Corrected the fabricated direct attribution to Eric Evans into a sourced paraphrase; qualified claims that shared language removes misunderstanding, that every business term must become a code identifier, and that a single system-wide model inevitably fails. Marked the customer-withdrawal contract behavior as an example business assumption."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Ubiquitous Language, Bounded Context, domain model, persistence schema, Transaction Script, data-driven design, and microservice-boundary terminology. Clarified that Transaction Script is a separate pattern that can suit simple business logic, database schemas do not inherently conflict with DDD, and a Bounded Context does not automatically define one microservice."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations or quantitative claims requiring calculation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the TypeScript example and Mermaid diagram in all 13 editions. The TypeScript code is byte-for-byte identical; static inspection confirmed initialized status, explicit Contract type, and safe iteration. Mermaid topology matches (A→B, B→C, B→D; same four styled nodes). No TypeScript compiler or Mermaid browser rendering was available, so runtime/rendering behavior was not verified."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Reviewed link syntax and localized internal post routes; there are no internal post-route links in these editions. Confirmed the DDD Reference from its official indexed page, opened Microsoft domain-analysis guidance, and checked Martin Fowler’s Transaction Script definition in his pattern catalog. Existing external URLs and all heading fragments were not exhaustively crawled; direct access to the DDD Reference page failed in the web fetcher, though its indexed official page was available."
+        }
+      },
+      "summary": "Full AI comparison of the hi edition with the Japanese source, including all article prose, terminology, TypeScript, Mermaid topology, and cited links. Confirmed corrections are reflected in this exact file hash.",
+      "limitations": [
+        "Reviewer is Codex (AI); native-speaker proofreading remains outstanding for all 12 translated editions.",
+        "A TypeScript compiler was unavailable; code was compared statically. Mermaid graph structure was compared, but browser rendering was not checked.",
+        "Only the cited reference links were checked selectively; other existing external URLs and heading fragments were not exhaustively crawled.",
+        "The isolated Hugo build generated 15 pre-existing site/theme diagnostics (missing search/archive layouts, JSON home layout, and 12 Portuguese theme UI translations). Full production build, deployment, and post-publication verification remain outstanding."
+      ]
+    },
+    "post/domain-driven-design-ddd-ubiquitous-language/index.id.md": {
+      "source": "post/domain-driven-design-ddd-ubiquitous-language/index.md",
+      "sourceHash": "8c35b1467b9c41e57d9d63a2313ed6434219d57954532a13baa2d7923fd827f6",
+      "translationHash": "6544e462bf484a110ee4c1e0ad45b6095d9508b94dd140f7e2c909afc0684529",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full edition with the Japanese source across all seven H2 and two H3 sections. Corrected the fabricated direct attribution to Eric Evans into a sourced paraphrase; qualified claims that shared language removes misunderstanding, that every business term must become a code identifier, and that a single system-wide model inevitably fails. Marked the customer-withdrawal contract behavior as an example business assumption."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Ubiquitous Language, Bounded Context, domain model, persistence schema, Transaction Script, data-driven design, and microservice-boundary terminology. Clarified that Transaction Script is a separate pattern that can suit simple business logic, database schemas do not inherently conflict with DDD, and a Bounded Context does not automatically define one microservice."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations or quantitative claims requiring calculation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the TypeScript example and Mermaid diagram in all 13 editions. The TypeScript code is byte-for-byte identical; static inspection confirmed initialized status, explicit Contract type, and safe iteration. Mermaid topology matches (A→B, B→C, B→D; same four styled nodes). No TypeScript compiler or Mermaid browser rendering was available, so runtime/rendering behavior was not verified."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Reviewed link syntax and localized internal post routes; there are no internal post-route links in these editions. Confirmed the DDD Reference from its official indexed page, opened Microsoft domain-analysis guidance, and checked Martin Fowler’s Transaction Script definition in his pattern catalog. Existing external URLs and all heading fragments were not exhaustively crawled; direct access to the DDD Reference page failed in the web fetcher, though its indexed official page was available."
+        }
+      },
+      "summary": "Full AI comparison of the id edition with the Japanese source, including all article prose, terminology, TypeScript, Mermaid topology, and cited links. Confirmed corrections are reflected in this exact file hash.",
+      "limitations": [
+        "Reviewer is Codex (AI); native-speaker proofreading remains outstanding for all 12 translated editions.",
+        "A TypeScript compiler was unavailable; code was compared statically. Mermaid graph structure was compared, but browser rendering was not checked.",
+        "Only the cited reference links were checked selectively; other existing external URLs and heading fragments were not exhaustively crawled.",
+        "The isolated Hugo build generated 15 pre-existing site/theme diagnostics (missing search/archive layouts, JSON home layout, and 12 Portuguese theme UI translations). Full production build, deployment, and post-publication verification remain outstanding."
+      ]
+    },
+    "post/domain-driven-design-ddd-ubiquitous-language/index.ko.md": {
+      "source": "post/domain-driven-design-ddd-ubiquitous-language/index.md",
+      "sourceHash": "8c35b1467b9c41e57d9d63a2313ed6434219d57954532a13baa2d7923fd827f6",
+      "translationHash": "b6c013fc51e24925980296d55ea26b22a19dd03c2e33ad08ebffad3d295724fa",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full edition with the Japanese source across all seven H2 and two H3 sections. Corrected the fabricated direct attribution to Eric Evans into a sourced paraphrase; qualified claims that shared language removes misunderstanding, that every business term must become a code identifier, and that a single system-wide model inevitably fails. Marked the customer-withdrawal contract behavior as an example business assumption."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Ubiquitous Language, Bounded Context, domain model, persistence schema, Transaction Script, data-driven design, and microservice-boundary terminology. Clarified that Transaction Script is a separate pattern that can suit simple business logic, database schemas do not inherently conflict with DDD, and a Bounded Context does not automatically define one microservice."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations or quantitative claims requiring calculation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the TypeScript example and Mermaid diagram in all 13 editions. The TypeScript code is byte-for-byte identical; static inspection confirmed initialized status, explicit Contract type, and safe iteration. Mermaid topology matches (A→B, B→C, B→D; same four styled nodes). No TypeScript compiler or Mermaid browser rendering was available, so runtime/rendering behavior was not verified."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Reviewed link syntax and localized internal post routes; there are no internal post-route links in these editions. Confirmed the DDD Reference from its official indexed page, opened Microsoft domain-analysis guidance, and checked Martin Fowler’s Transaction Script definition in his pattern catalog. Existing external URLs and all heading fragments were not exhaustively crawled; direct access to the DDD Reference page failed in the web fetcher, though its indexed official page was available."
+        }
+      },
+      "summary": "Full AI comparison of the ko edition with the Japanese source, including all article prose, terminology, TypeScript, Mermaid topology, and cited links. Confirmed corrections are reflected in this exact file hash.",
+      "limitations": [
+        "Reviewer is Codex (AI); native-speaker proofreading remains outstanding for all 12 translated editions.",
+        "A TypeScript compiler was unavailable; code was compared statically. Mermaid graph structure was compared, but browser rendering was not checked.",
+        "Only the cited reference links were checked selectively; other existing external URLs and heading fragments were not exhaustively crawled.",
+        "The isolated Hugo build generated 15 pre-existing site/theme diagnostics (missing search/archive layouts, JSON home layout, and 12 Portuguese theme UI translations). Full production build, deployment, and post-publication verification remain outstanding."
+      ]
+    },
+    "post/domain-driven-design-ddd-ubiquitous-language/index.pt.md": {
+      "source": "post/domain-driven-design-ddd-ubiquitous-language/index.md",
+      "sourceHash": "8c35b1467b9c41e57d9d63a2313ed6434219d57954532a13baa2d7923fd827f6",
+      "translationHash": "1d25c710e942f8a79097d2f0d5286f5371775e11c48ceae6523ccb57c8fd3c65",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full edition with the Japanese source across all seven H2 and two H3 sections. Corrected the fabricated direct attribution to Eric Evans into a sourced paraphrase; qualified claims that shared language removes misunderstanding, that every business term must become a code identifier, and that a single system-wide model inevitably fails. Marked the customer-withdrawal contract behavior as an example business assumption."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Ubiquitous Language, Bounded Context, domain model, persistence schema, Transaction Script, data-driven design, and microservice-boundary terminology. Clarified that Transaction Script is a separate pattern that can suit simple business logic, database schemas do not inherently conflict with DDD, and a Bounded Context does not automatically define one microservice."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations or quantitative claims requiring calculation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the TypeScript example and Mermaid diagram in all 13 editions. The TypeScript code is byte-for-byte identical; static inspection confirmed initialized status, explicit Contract type, and safe iteration. Mermaid topology matches (A→B, B→C, B→D; same four styled nodes). No TypeScript compiler or Mermaid browser rendering was available, so runtime/rendering behavior was not verified."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Reviewed link syntax and localized internal post routes; there are no internal post-route links in these editions. Confirmed the DDD Reference from its official indexed page, opened Microsoft domain-analysis guidance, and checked Martin Fowler’s Transaction Script definition in his pattern catalog. Existing external URLs and all heading fragments were not exhaustively crawled; direct access to the DDD Reference page failed in the web fetcher, though its indexed official page was available."
+        }
+      },
+      "summary": "Full AI comparison of the pt edition with the Japanese source, including all article prose, terminology, TypeScript, Mermaid topology, and cited links. Confirmed corrections are reflected in this exact file hash.",
+      "limitations": [
+        "Reviewer is Codex (AI); native-speaker proofreading remains outstanding for all 12 translated editions.",
+        "A TypeScript compiler was unavailable; code was compared statically. Mermaid graph structure was compared, but browser rendering was not checked.",
+        "Only the cited reference links were checked selectively; other existing external URLs and heading fragments were not exhaustively crawled.",
+        "The isolated Hugo build generated 15 pre-existing site/theme diagnostics (missing search/archive layouts, JSON home layout, and 12 Portuguese theme UI translations). Full production build, deployment, and post-publication verification remain outstanding."
+      ]
+    },
+    "post/domain-driven-design-ddd-ubiquitous-language/index.ru.md": {
+      "source": "post/domain-driven-design-ddd-ubiquitous-language/index.md",
+      "sourceHash": "8c35b1467b9c41e57d9d63a2313ed6434219d57954532a13baa2d7923fd827f6",
+      "translationHash": "2a21be549c75306b52e7f26cb53021c220b667c5a7163a882b2fd6014041a693",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full edition with the Japanese source across all seven H2 and two H3 sections. Corrected the fabricated direct attribution to Eric Evans into a sourced paraphrase; qualified claims that shared language removes misunderstanding, that every business term must become a code identifier, and that a single system-wide model inevitably fails. Marked the customer-withdrawal contract behavior as an example business assumption."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Ubiquitous Language, Bounded Context, domain model, persistence schema, Transaction Script, data-driven design, and microservice-boundary terminology. Clarified that Transaction Script is a separate pattern that can suit simple business logic, database schemas do not inherently conflict with DDD, and a Bounded Context does not automatically define one microservice."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations or quantitative claims requiring calculation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the TypeScript example and Mermaid diagram in all 13 editions. The TypeScript code is byte-for-byte identical; static inspection confirmed initialized status, explicit Contract type, and safe iteration. Mermaid topology matches (A→B, B→C, B→D; same four styled nodes). No TypeScript compiler or Mermaid browser rendering was available, so runtime/rendering behavior was not verified."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Reviewed link syntax and localized internal post routes; there are no internal post-route links in these editions. Confirmed the DDD Reference from its official indexed page, opened Microsoft domain-analysis guidance, and checked Martin Fowler’s Transaction Script definition in his pattern catalog. Existing external URLs and all heading fragments were not exhaustively crawled; direct access to the DDD Reference page failed in the web fetcher, though its indexed official page was available."
+        }
+      },
+      "summary": "Full AI comparison of the ru edition with the Japanese source, including all article prose, terminology, TypeScript, Mermaid topology, and cited links. Confirmed corrections are reflected in this exact file hash.",
+      "limitations": [
+        "Reviewer is Codex (AI); native-speaker proofreading remains outstanding for all 12 translated editions.",
+        "A TypeScript compiler was unavailable; code was compared statically. Mermaid graph structure was compared, but browser rendering was not checked.",
+        "Only the cited reference links were checked selectively; other existing external URLs and heading fragments were not exhaustively crawled.",
+        "The isolated Hugo build generated 15 pre-existing site/theme diagnostics (missing search/archive layouts, JSON home layout, and 12 Portuguese theme UI translations). Full production build, deployment, and post-publication verification remain outstanding."
+      ]
+    },
+    "post/domain-driven-design-ddd-ubiquitous-language/index.zh-cn.md": {
+      "source": "post/domain-driven-design-ddd-ubiquitous-language/index.md",
+      "sourceHash": "8c35b1467b9c41e57d9d63a2313ed6434219d57954532a13baa2d7923fd827f6",
+      "translationHash": "83eae343f3ae2ac92821d9e6f3772191e3600f6df17932d70891458a661a7f89",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full edition with the Japanese source across all seven H2 and two H3 sections. Corrected the fabricated direct attribution to Eric Evans into a sourced paraphrase; qualified claims that shared language removes misunderstanding, that every business term must become a code identifier, and that a single system-wide model inevitably fails. Marked the customer-withdrawal contract behavior as an example business assumption."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Ubiquitous Language, Bounded Context, domain model, persistence schema, Transaction Script, data-driven design, and microservice-boundary terminology. Clarified that Transaction Script is a separate pattern that can suit simple business logic, database schemas do not inherently conflict with DDD, and a Bounded Context does not automatically define one microservice."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations or quantitative claims requiring calculation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the TypeScript example and Mermaid diagram in all 13 editions. The TypeScript code is byte-for-byte identical; static inspection confirmed initialized status, explicit Contract type, and safe iteration. Mermaid topology matches (A→B, B→C, B→D; same four styled nodes). No TypeScript compiler or Mermaid browser rendering was available, so runtime/rendering behavior was not verified."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Reviewed link syntax and localized internal post routes; there are no internal post-route links in these editions. Confirmed the DDD Reference from its official indexed page, opened Microsoft domain-analysis guidance, and checked Martin Fowler’s Transaction Script definition in his pattern catalog. Existing external URLs and all heading fragments were not exhaustively crawled; direct access to the DDD Reference page failed in the web fetcher, though its indexed official page was available."
+        }
+      },
+      "summary": "Full AI comparison of the zh-cn edition with the Japanese source, including all article prose, terminology, TypeScript, Mermaid topology, and cited links. Confirmed corrections are reflected in this exact file hash.",
+      "limitations": [
+        "Reviewer is Codex (AI); native-speaker proofreading remains outstanding for all 12 translated editions.",
+        "A TypeScript compiler was unavailable; code was compared statically. Mermaid graph structure was compared, but browser rendering was not checked.",
+        "Only the cited reference links were checked selectively; other existing external URLs and heading fragments were not exhaustively crawled.",
+        "The isolated Hugo build generated 15 pre-existing site/theme diagnostics (missing search/archive layouts, JSON home layout, and 12 Portuguese theme UI translations). Full production build, deployment, and post-publication verification remain outstanding."
+      ]
+    },
+    "post/domain-driven-design-ddd-ubiquitous-language/index.zh-tw.md": {
+      "source": "post/domain-driven-design-ddd-ubiquitous-language/index.md",
+      "sourceHash": "8c35b1467b9c41e57d9d63a2313ed6434219d57954532a13baa2d7923fd827f6",
+      "translationHash": "418cd131fcb490243a278ab087012f1ada62794a6715506afab1b8bd56158ca1",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full edition with the Japanese source across all seven H2 and two H3 sections. Corrected the fabricated direct attribution to Eric Evans into a sourced paraphrase; qualified claims that shared language removes misunderstanding, that every business term must become a code identifier, and that a single system-wide model inevitably fails. Marked the customer-withdrawal contract behavior as an example business assumption."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Ubiquitous Language, Bounded Context, domain model, persistence schema, Transaction Script, data-driven design, and microservice-boundary terminology. Clarified that Transaction Script is a separate pattern that can suit simple business logic, database schemas do not inherently conflict with DDD, and a Bounded Context does not automatically define one microservice."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations or quantitative claims requiring calculation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the TypeScript example and Mermaid diagram in all 13 editions. The TypeScript code is byte-for-byte identical; static inspection confirmed initialized status, explicit Contract type, and safe iteration. Mermaid topology matches (A→B, B→C, B→D; same four styled nodes). No TypeScript compiler or Mermaid browser rendering was available, so runtime/rendering behavior was not verified."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Reviewed link syntax and localized internal post routes; there are no internal post-route links in these editions. Confirmed the DDD Reference from its official indexed page, opened Microsoft domain-analysis guidance, and checked Martin Fowler’s Transaction Script definition in his pattern catalog. Existing external URLs and all heading fragments were not exhaustively crawled; direct access to the DDD Reference page failed in the web fetcher, though its indexed official page was available."
+        }
+      },
+      "summary": "Full AI comparison of the zh-tw edition with the Japanese source, including all article prose, terminology, TypeScript, Mermaid topology, and cited links. Confirmed corrections are reflected in this exact file hash.",
+      "limitations": [
+        "Reviewer is Codex (AI); native-speaker proofreading remains outstanding for all 12 translated editions.",
+        "A TypeScript compiler was unavailable; code was compared statically. Mermaid graph structure was compared, but browser rendering was not checked.",
+        "Only the cited reference links were checked selectively; other existing external URLs and heading fragments were not exhaustively crawled.",
+        "The isolated Hugo build generated 15 pre-existing site/theme diagnostics (missing search/archive layouts, JSON home layout, and 12 Portuguese theme UI translations). Full production build, deployment, and post-publication verification remain outstanding."
+      ]
+    }
+  },
+  "build": {
+    "command": "hugo --contentDir <temporary staged content> --destination <temporary output> --baseURL https://kenji.blog/",
+    "builder": "Hugo v0.139.0 extended",
+    "result": "Isolated build succeeded; all 13 edition pages rendered with one canonical URL and 14 hreflang references each. Static checks found 7 H2, 2 H3, identical TypeScript blocks, and matching Mermaid edge/style topology in every edition.",
+    "warnings": [
+      "Missing search page layout.",
+      "Missing archives page layout.",
+      "No JSON home layout.",
+      "Twelve missing Portuguese theme UI strings."
+    ]
+  },
+  "limits": [
+    "Reviewer is Codex (AI); native-speaker proofreading remains outstanding for all 12 translated editions.",
+    "A TypeScript compiler was unavailable; code was compared statically. Mermaid graph structure was compared, but browser rendering was not checked.",
+    "Only the cited reference links were checked selectively; other existing external URLs and heading fragments were not exhaustively crawled.",
+    "The isolated Hugo build generated 15 pre-existing site/theme diagnostics (missing search/archive layouts, JSON home layout, and 12 Portuguese theme UI translations). Full production build, deployment, and post-publication verification remain outstanding."
+  ]
+}

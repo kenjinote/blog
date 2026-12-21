@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-leslie-lamport/index.es.md": {
+      "source": "post/biography-leslie-lamport/index.md",
+      "sourceHash": "6ee4f6b4fcebf393c93a8549dce6d9effc88f58b41df6e582d28db142b314f64",
+      "translationHash": "07f6fce5288701a039cc70c94854b845625a6f5be30d000faa8fdb9bda82f4fb",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Spanish edition and all three diagrams with Japanese, including the technical narrative, chronology and relationships; meaning is preserved."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked reloj lógico, relación happens-before, proposer/acceptor/learner, quórum, tolerancia a fallos bizantinos, LaTeX and TLA+."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "The expression N >= 3f + 1 is identical in both editions and N and f retain their meanings."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all three Mermaid diagrams; node relationships and the Spanish labels match the source content."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The sole Markdown target in both editions is the local portrait image Leslie_Lamport.jpg, which exists; no article hyperlinks appear."
+        }
+      },
+      "summary": "Reviewed the full Spanish edition against Japanese, checked the resilience threshold and diagrams, and verified the portrait target; no confirmed translation defect requiring an edit was found.",
+      "limitations": [
+        "AI-only review; no independent Spanish native-speaker or distributed-systems specialist review.",
+        "Public rendering and external verification remain pending."
+      ]
+    }
+  }
+}

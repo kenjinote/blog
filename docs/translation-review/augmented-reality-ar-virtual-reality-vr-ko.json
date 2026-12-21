@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/augmented-reality-ar-virtual-reality-vr/index.ko.md": {
+      "source": "post/augmented-reality-ar-virtual-reality-vr/index.md",
+      "sourceHash": "3f631f2ad3e44059a72cf26855e767056368b4c8b79e8560cbe44aa4d3f93108",
+      "translationHash": "7c6fdabd5c74aebf6a0bf61e110e1b4b093143296e20eaf12eb9610ec246bf96",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete Korean article with Japanese and corrected overclaims about immersion, stereo-rendering cost, latency thresholds, ATW/ASW, VI-SLAM and LiDAR, GPU scaling, foveal vision, gaze tracking, VRS, and performance savings. Section structure and both diagrams match.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the Korean introduction, technical sections, diagrams, and conclusion against Japanese. Preserved the technical explanations while qualifying performance and perception claims that depend on device, environment, or user."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Korean terms for binocular disparity, stereo rendering, Motion-to-Photon, vestibular system, ATW, ASW, SLAM, VI-SLAM, IMU, LiDAR, foveated rendering, eye tracking, and VRS."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "Neither article contains displayed equations or derivations. Reviewed numerical latency, visual-angle, and performance claims and qualified them."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "Neither article contains executable code. Both Mermaid diagrams were checked under links."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams; each article has two. Neither body contains Markdown hyperlinks."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native Korean editor proofread the prose.",
+        "Hardware and vendor behavior were compared with Japanese but not independently verified against current primary documentation.",
+        "Isolated Hugo output was checked; no deployment or post-publication verification was performed."
+      ]
+    }
+  }
+}

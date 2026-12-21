@@ -1,0 +1,444 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/cpu-cache-coherence-mesi-protocol/index.ar.md": {
+      "source": "post/cpu-cache-coherence-mesi-protocol/index.md",
+      "sourceHash": "bcbeb092315c18c79b785f687c8e9d3709b3ff387eedb5db0b1ba3abb649ab91",
+      "translationHash": "50ee7991ea8ae469dd40fac762cc8b0017f9d8aff748c8c3974f4f0285be81f2",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と翻訳の全節を照合。キャッシュコヒーレンスとプログラミング言語のメモリモデルを分離し、物理距離、MESI状態、ストアバッファ、無効化キュー、false sharingの断定を修正。原子変数でない共有例はC++ data raceとなることを明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "cache coherence/consistency、MESIのM/E/S/I、snooping/directory、store buffer/invalidate queue、C++ atomics、acquire/release/relaxed、false sharingの用語と使い分けを照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "明示的な数式はない。32-bit address、64-KB cache、4-way、64-byte lineの例を検算し、1024 lines、256 sets、offset 6 bits、index 8 bits、tag 18 bitsを確認。レイテンシ値は周波数依存の周期数を削り、概算として明示。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "3件のC++例を日本語原文と翻訳間で静的比較。共有カウンターとstore-buffer litmus testをatomicにし、C++データ競合を回避。hardware_destructive_interference_sizeの固定64-byte fallbackを除去し、必要なヘッダーを追加。コンパイル・実行は未実施。Mermaid 1図のM遷移を修正し、DRAMへの必須writebackを主張しない。描画確認は未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "7件の公式仕様・OS・メーカー資料を参照し、全13版で同一の外部参照を確認。記事内リンクは0件。C++ working draft、Linux memory-barrier文書、Intel資料、AMD Family 15h資料を照合。"
+        }
+      },
+      "summary": "日本語原文と当該翻訳の導入から結論まで全節を照合し、意味・用語・数値・コード・リンクを確認。技術上の誤りと移植性を損なう断定を修正した。",
+      "limitations": [
+        "校閲者はCodex (AI)。対象言語の母語話者・専門家による独立校閲は未実施。",
+        "C++例とMermaid図は静的比較のみ。コンパイル・実行・図の描画確認は未実施。",
+        "サイト全体のビルドと公開後確認は未実施。",
+        "タイ語版は存在しないため対象外。"
+      ]
+    },
+    "post/cpu-cache-coherence-mesi-protocol/index.de.md": {
+      "source": "post/cpu-cache-coherence-mesi-protocol/index.md",
+      "sourceHash": "bcbeb092315c18c79b785f687c8e9d3709b3ff387eedb5db0b1ba3abb649ab91",
+      "translationHash": "bbd84da81722a6a03d79c6d11a3f525bd325e586625cd91d07cd37dd14f370ff",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と翻訳の全節を照合。キャッシュコヒーレンスとプログラミング言語のメモリモデルを分離し、物理距離、MESI状態、ストアバッファ、無効化キュー、false sharingの断定を修正。原子変数でない共有例はC++ data raceとなることを明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "cache coherence/consistency、MESIのM/E/S/I、snooping/directory、store buffer/invalidate queue、C++ atomics、acquire/release/relaxed、false sharingの用語と使い分けを照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "明示的な数式はない。32-bit address、64-KB cache、4-way、64-byte lineの例を検算し、1024 lines、256 sets、offset 6 bits、index 8 bits、tag 18 bitsを確認。レイテンシ値は周波数依存の周期数を削り、概算として明示。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "3件のC++例を日本語原文と翻訳間で静的比較。共有カウンターとstore-buffer litmus testをatomicにし、C++データ競合を回避。hardware_destructive_interference_sizeの固定64-byte fallbackを除去し、必要なヘッダーを追加。コンパイル・実行は未実施。Mermaid 1図のM遷移を修正し、DRAMへの必須writebackを主張しない。描画確認は未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "7件の公式仕様・OS・メーカー資料を参照し、全13版で同一の外部参照を確認。記事内リンクは0件。C++ working draft、Linux memory-barrier文書、Intel資料、AMD Family 15h資料を照合。"
+        }
+      },
+      "summary": "日本語原文と当該翻訳の導入から結論まで全節を照合し、意味・用語・数値・コード・リンクを確認。技術上の誤りと移植性を損なう断定を修正した。",
+      "limitations": [
+        "校閲者はCodex (AI)。対象言語の母語話者・専門家による独立校閲は未実施。",
+        "C++例とMermaid図は静的比較のみ。コンパイル・実行・図の描画確認は未実施。",
+        "サイト全体のビルドと公開後確認は未実施。",
+        "タイ語版は存在しないため対象外。"
+      ]
+    },
+    "post/cpu-cache-coherence-mesi-protocol/index.en.md": {
+      "source": "post/cpu-cache-coherence-mesi-protocol/index.md",
+      "sourceHash": "bcbeb092315c18c79b785f687c8e9d3709b3ff387eedb5db0b1ba3abb649ab91",
+      "translationHash": "ab2f4d9b27a65c89574430c98a071bbb2aa0f9331c0436cb5b8c946aa9f1d96f",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と翻訳の全節を照合。キャッシュコヒーレンスとプログラミング言語のメモリモデルを分離し、物理距離、MESI状態、ストアバッファ、無効化キュー、false sharingの断定を修正。原子変数でない共有例はC++ data raceとなることを明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "cache coherence/consistency、MESIのM/E/S/I、snooping/directory、store buffer/invalidate queue、C++ atomics、acquire/release/relaxed、false sharingの用語と使い分けを照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "明示的な数式はない。32-bit address、64-KB cache、4-way、64-byte lineの例を検算し、1024 lines、256 sets、offset 6 bits、index 8 bits、tag 18 bitsを確認。レイテンシ値は周波数依存の周期数を削り、概算として明示。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "3件のC++例を日本語原文と翻訳間で静的比較。共有カウンターとstore-buffer litmus testをatomicにし、C++データ競合を回避。hardware_destructive_interference_sizeの固定64-byte fallbackを除去し、必要なヘッダーを追加。コンパイル・実行は未実施。Mermaid 1図のM遷移を修正し、DRAMへの必須writebackを主張しない。描画確認は未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "7件の公式仕様・OS・メーカー資料を参照し、全13版で同一の外部参照を確認。記事内リンクは0件。C++ working draft、Linux memory-barrier文書、Intel資料、AMD Family 15h資料を照合。"
+        }
+      },
+      "summary": "日本語原文と当該翻訳の導入から結論まで全節を照合し、意味・用語・数値・コード・リンクを確認。技術上の誤りと移植性を損なう断定を修正した。",
+      "limitations": [
+        "校閲者はCodex (AI)。対象言語の母語話者・専門家による独立校閲は未実施。",
+        "C++例とMermaid図は静的比較のみ。コンパイル・実行・図の描画確認は未実施。",
+        "サイト全体のビルドと公開後確認は未実施。",
+        "タイ語版は存在しないため対象外。"
+      ]
+    },
+    "post/cpu-cache-coherence-mesi-protocol/index.es.md": {
+      "source": "post/cpu-cache-coherence-mesi-protocol/index.md",
+      "sourceHash": "bcbeb092315c18c79b785f687c8e9d3709b3ff387eedb5db0b1ba3abb649ab91",
+      "translationHash": "d38751c51ce8069ebb2ff3fa4f8291ae174e6e15298a91671e2402bbd271995b",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と翻訳の全節を照合。キャッシュコヒーレンスとプログラミング言語のメモリモデルを分離し、物理距離、MESI状態、ストアバッファ、無効化キュー、false sharingの断定を修正。原子変数でない共有例はC++ data raceとなることを明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "cache coherence/consistency、MESIのM/E/S/I、snooping/directory、store buffer/invalidate queue、C++ atomics、acquire/release/relaxed、false sharingの用語と使い分けを照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "明示的な数式はない。32-bit address、64-KB cache、4-way、64-byte lineの例を検算し、1024 lines、256 sets、offset 6 bits、index 8 bits、tag 18 bitsを確認。レイテンシ値は周波数依存の周期数を削り、概算として明示。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "3件のC++例を日本語原文と翻訳間で静的比較。共有カウンターとstore-buffer litmus testをatomicにし、C++データ競合を回避。hardware_destructive_interference_sizeの固定64-byte fallbackを除去し、必要なヘッダーを追加。コンパイル・実行は未実施。Mermaid 1図のM遷移を修正し、DRAMへの必須writebackを主張しない。描画確認は未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "7件の公式仕様・OS・メーカー資料を参照し、全13版で同一の外部参照を確認。記事内リンクは0件。C++ working draft、Linux memory-barrier文書、Intel資料、AMD Family 15h資料を照合。"
+        }
+      },
+      "summary": "日本語原文と当該翻訳の導入から結論まで全節を照合し、意味・用語・数値・コード・リンクを確認。技術上の誤りと移植性を損なう断定を修正した。",
+      "limitations": [
+        "校閲者はCodex (AI)。対象言語の母語話者・専門家による独立校閲は未実施。",
+        "C++例とMermaid図は静的比較のみ。コンパイル・実行・図の描画確認は未実施。",
+        "サイト全体のビルドと公開後確認は未実施。",
+        "タイ語版は存在しないため対象外。"
+      ]
+    },
+    "post/cpu-cache-coherence-mesi-protocol/index.fr.md": {
+      "source": "post/cpu-cache-coherence-mesi-protocol/index.md",
+      "sourceHash": "bcbeb092315c18c79b785f687c8e9d3709b3ff387eedb5db0b1ba3abb649ab91",
+      "translationHash": "d02313fffaddedc46f3d6117bf56db50c10e55c6c715d080c4a3293b1d40dbd4",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "全文を原文と照合。コヒーレンスとメモリモデルを分け、MESI・キャッシュ遅延・状態遷移・実装差の過度な断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "cache coherence/consistency、MESI states、snooping/directory、atomics、store buffer、acquire/release、false sharingの用語を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "明示式はない。32-bit address、64-KB、4-way、64-byte lineの算術とbit分割を検算。レイテンシは概算と明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "3件のC++例とMermaid図を原文・全言語で静的照合。C++ data raceを避けるatomic例に修正。コンパイル・実行・図描画は未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "外部公式資料7件を確認。記事内リンクは0件。外部リンクは全版で同一。"
+        }
+      },
+      "summary": "フランス語版の全節を日本語原文と照合し、意味・用語・数値・コード・リンクを確認して技術上の誤りを修正。",
+      "limitations": [
+        "校閲者はCodex (AI)。対象言語の母語話者・専門家による独立校閲は未実施。",
+        "C++コードとMermaid図は静的確認のみ。コンパイル・実行・描画確認は未実施。",
+        "サイト全体ビルドと公開後確認は未実施。",
+        "タイ語版は存在しないため対象外。"
+      ]
+    },
+    "post/cpu-cache-coherence-mesi-protocol/index.hi.md": {
+      "source": "post/cpu-cache-coherence-mesi-protocol/index.md",
+      "sourceHash": "bcbeb092315c18c79b785f687c8e9d3709b3ff387eedb5db0b1ba3abb649ab91",
+      "translationHash": "6ccad13bd1f57a88c96241632a7542cc008edb2f234a0d3c1ee2f314b16f6faf",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "全文を原文と照合し、MESIを概念モデルとして説明。キャッシュコヒーレンスとC++の言語メモリモデルを分離し、誤った保証範囲と物理的断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "cache coherence、memory model、MESI states、snooping/directory、atomic、false sharing、memory_order用語を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "明示式はない。64-KB/64-byte/4-wayのcache例とoffset/index/tagのビット数を検算。レイテンシ値は目安に限定。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "3件のC++例とMermaid図を原文・全言語で静的比較。atomicを使いdata raceを回避、interference sizeの移植性注意を追加。コンパイル・実行・描画は未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "公式資料7件を確認し、全版の外部リンクが同じことを静的確認。内部リンク0件。"
+        }
+      },
+      "summary": "ヒンディー語版の全節を日本語原文と照合し、意味・用語・数値・コード・リンクを確認して技術上の誤りを修正。",
+      "limitations": [
+        "校閲者はCodex (AI)。対象言語の母語話者・専門家による独立校閲は未実施。",
+        "コードとMermaid図は静的確認のみ。コンパイル・実行・描画確認は未実施。",
+        "サイト全体ビルドと公開後確認は未実施。",
+        "タイ語版は存在しないため対象外。"
+      ]
+    },
+    "post/cpu-cache-coherence-mesi-protocol/index.id.md": {
+      "source": "post/cpu-cache-coherence-mesi-protocol/index.md",
+      "sourceHash": "bcbeb092315c18c79b785f687c8e9d3709b3ff387eedb5db0b1ba3abb649ab91",
+      "translationHash": "c03eca746667ef1eb71e375a0b9cddeb2edf226ad18569e394ffbb3fcb9f0099",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "全文を原文と照合。MESIを概念モデルとして説明し、コヒーレンスとC++メモリ順序、DRAM転送の断定範囲を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "cache coherence/consistency、MESI states、snooping/directory、atomics、store buffer、acquire/release、false sharingを照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "明示式はない。32-bit、64KB、4-way、64-byte lineの算術とbit分解を検算。遅延値は概算と明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "3件のC++例とMermaid図を全版で静的比較。data raceを避けるatomic例、移植可能性を考慮したalignment例に修正。コンパイル・実行・描画は未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "外部公式資料7件を確認し、全版で同一であることを静的比較。内部リンク0件。"
+        }
+      },
+      "summary": "インドネシア語版の全節を日本語原文と照合し、意味・用語・数値・コード・リンクを確認して技術上の誤りを修正。",
+      "limitations": [
+        "校閲者はCodex (AI)。母語話者・専門家による独立校閲は未実施。",
+        "C++コードとMermaidは静的確認のみ。コンパイル・実行・描画確認は未実施。",
+        "サイト全体ビルドと公開後確認は未実施。",
+        "タイ語版は存在しないため対象外。"
+      ]
+    },
+    "post/cpu-cache-coherence-mesi-protocol/index.ko.md": {
+      "source": "post/cpu-cache-coherence-mesi-protocol/index.md",
+      "sourceHash": "bcbeb092315c18c79b785f687c8e9d3709b3ff387eedb5db0b1ba3abb649ab91",
+      "translationHash": "8d1ea1a59892dfb813aa8154a78ad55b42d8fb84045f12ee3ce3f6b6253544ce",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と全節を照合。キャッシュ一貫性とC++メモリモデルの区別、状態説明、因果関係、断定の範囲を確認し、確認できた過剰な性能・保証表現を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "MESI状態名、キャッシュライン、store buffer、invalidate queue、atomic/order用語を文脈に沿って確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "32-bit address / 64 KiB / 4-way / 64-byte line の例を照合: 1024 lines、256 sets、offset 6 bits、index 8 bits、tag 18 bits。レイテンシ値は概数として記載。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "3つのC++コードブロックを原文および翻訳間で静的比較。atomicの利用、memory_order、hardware_destructive_interference_size例の意味を確認。コンパイル・実行は未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "7件の参考資料URLを確認し、C++ draft、Linux kernel、Intel/AMD一次資料への対応とリンク構文を確認。"
+        }
+      },
+      "summary": "原文と全節を照合し、意味・専門用語・数値例・コード・図・参考リンクを確認。残存していた断定的な性能表現や64-byte前提の不正確さを修正した。",
+      "limitations": [
+        "校閲者はAI（Codex）。対象言語の母語話者または専門家による独立校閲は未実施。",
+        "C++コードは静的照合のみで、コンパイル・実行は未実施。Mermaid図のレンダリングも未確認。",
+        "サイト全体のビルド・公開および公開後確認は未実施。"
+      ]
+    },
+    "post/cpu-cache-coherence-mesi-protocol/index.pt.md": {
+      "source": "post/cpu-cache-coherence-mesi-protocol/index.md",
+      "sourceHash": "bcbeb092315c18c79b785f687c8e9d3709b3ff387eedb5db0b1ba3abb649ab91",
+      "translationHash": "1b1ca96387fed81869973ca7ab5b830ee22927623906c5b46c0a20724a82d6ac",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と全節を照合。キャッシュ一貫性とC++メモリモデルの区別、状態説明、因果関係、断定の範囲を確認し、確認できた過剰な性能・保証表現を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "MESI状態名、キャッシュライン、store buffer、invalidate queue、atomic/order用語を文脈に沿って確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "32-bit address / 64 KiB / 4-way / 64-byte line の例を照合: 1024 lines、256 sets、offset 6 bits、index 8 bits、tag 18 bits。レイテンシ値は概数として記載。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "3つのC++コードブロックを原文および翻訳間で静的比較。atomicの利用、memory_order、hardware_destructive_interference_size例の意味を確認。コンパイル・実行は未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "7件の参考資料URLを確認し、C++ draft、Linux kernel、Intel/AMD一次資料への対応とリンク構文を確認。"
+        }
+      },
+      "summary": "原文と全節を照合し、意味・専門用語・数値例・コード・図・参考リンクを確認。残存していた断定的な性能表現や64-byte前提の不正確さを修正した。",
+      "limitations": [
+        "校閲者はAI（Codex）。対象言語の母語話者または専門家による独立校閲は未実施。",
+        "C++コードは静的照合のみで、コンパイル・実行は未実施。Mermaid図のレンダリングも未確認。",
+        "サイト全体のビルド・公開および公開後確認は未実施。"
+      ]
+    },
+    "post/cpu-cache-coherence-mesi-protocol/index.ru.md": {
+      "source": "post/cpu-cache-coherence-mesi-protocol/index.md",
+      "sourceHash": "bcbeb092315c18c79b785f687c8e9d3709b3ff387eedb5db0b1ba3abb649ab91",
+      "translationHash": "60a59d8522848bf918d013266c59075f94293f626dacd14e111b2550cfa85868",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と全節を照合。キャッシュ一貫性とC++メモリモデルの区別、状態説明、因果関係、断定の範囲を確認し、確認できた過剰な性能・保証表現を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "MESI状態名、キャッシュライン、store buffer、invalidate queue、atomic/order用語を文脈に沿って確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "32-bit address / 64 KiB / 4-way / 64-byte line の例を照合: 1024 lines、256 sets、offset 6 bits、index 8 bits、tag 18 bits。レイテンシ値は概数として記載。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "3つのC++コードブロックを原文および翻訳間で静的比較。atomicの利用、memory_order、hardware_destructive_interference_size例の意味を確認。コンパイル・実行は未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "7件の参考資料URLを確認し、C++ draft、Linux kernel、Intel/AMD一次資料への対応とリンク構文を確認。"
+        }
+      },
+      "summary": "原文と全節を照合し、意味・専門用語・数値例・コード・図・参考リンクを確認。残存していた断定的な性能表現や64-byte前提の不正確さを修正した。",
+      "limitations": [
+        "校閲者はAI（Codex）。対象言語の母語話者または専門家による独立校閲は未実施。",
+        "C++コードは静的照合のみで、コンパイル・実行は未実施。Mermaid図のレンダリングも未確認。",
+        "サイト全体のビルド・公開および公開後確認は未実施。"
+      ]
+    },
+    "post/cpu-cache-coherence-mesi-protocol/index.zh-cn.md": {
+      "source": "post/cpu-cache-coherence-mesi-protocol/index.md",
+      "sourceHash": "bcbeb092315c18c79b785f687c8e9d3709b3ff387eedb5db0b1ba3abb649ab91",
+      "translationHash": "d5b6ab663d23b23630931deaa7c2075d632c353270b6a56e8248455ee3a27115",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と全節を照合。キャッシュ一貫性とC++メモリモデルの区別、状態説明、因果関係、断定の範囲を確認し、確認できた過剰な性能・保証表現を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "MESI状態名、キャッシュライン、store buffer、invalidate queue、atomic/order用語を文脈に沿って確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "32-bit address / 64 KiB / 4-way / 64-byte line の例を照合: 1024 lines、256 sets、offset 6 bits、index 8 bits、tag 18 bits。レイテンシ値は概数として記載。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "3つのC++コードブロックを原文および翻訳間で静的比較。atomicの利用、memory_order、hardware_destructive_interference_size例の意味を確認。コンパイル・実行は未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "7件の参考資料URLを確認し、C++ draft、Linux kernel、Intel/AMD一次資料への対応とリンク構文を確認。"
+        }
+      },
+      "summary": "原文と全節を照合し、意味・専門用語・数値例・コード・図・参考リンクを確認。残存していた断定的な性能表現や64-byte前提の不正確さを修正した。",
+      "limitations": [
+        "校閲者はAI（Codex）。対象言語の母語話者または専門家による独立校閲は未実施。",
+        "C++コードは静的照合のみで、コンパイル・実行は未実施。Mermaid図のレンダリングも未確認。",
+        "サイト全体のビルド・公開および公開後確認は未実施。"
+      ]
+    },
+    "post/cpu-cache-coherence-mesi-protocol/index.zh-tw.md": {
+      "source": "post/cpu-cache-coherence-mesi-protocol/index.md",
+      "sourceHash": "bcbeb092315c18c79b785f687c8e9d3709b3ff387eedb5db0b1ba3abb649ab91",
+      "translationHash": "ada2f652cbfb78ff9905501f3fd17986a5c370f54d1c8e65e126cfc5fcf8fb52",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と全節を照合。キャッシュ一貫性とC++メモリモデルの区別、状態説明、因果関係、断定の範囲を確認し、確認できた過剰な性能・保証表現を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "MESI状態名、キャッシュライン、store buffer、invalidate queue、atomic/order用語を文脈に沿って確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "32-bit address / 64 KiB / 4-way / 64-byte line の例を照合: 1024 lines、256 sets、offset 6 bits、index 8 bits、tag 18 bits。レイテンシ値は概数として記載。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "3つのC++コードブロックを原文および翻訳間で静的比較。atomicの利用、memory_order、hardware_destructive_interference_size例の意味を確認。コンパイル・実行は未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "7件の参考資料URLを確認し、C++ draft、Linux kernel、Intel/AMD一次資料への対応とリンク構文を確認。"
+        }
+      },
+      "summary": "原文と全節を照合し、意味・専門用語・数値例・コード・図・参考リンクを確認。残存していた断定的な性能表現や64-byte前提の不正確さを修正した。",
+      "limitations": [
+        "校閲者はAI（Codex）。対象言語の母語話者または専門家による独立校閲は未実施。",
+        "C++コードは静的照合のみで、コンパイル・実行は未実施。Mermaid図のレンダリングも未確認。",
+        "サイト全体のビルド・公開および公開後確認は未実施。"
+      ]
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-laozi/index.zh-tw.md": {
+      "source": "post/biography-laozi/index.md",
+      "sourceHash": "d21b6dc5ff2b9730d7c9aff8071a0fbc7c2ef76a0ee167db16193d797ec34528",
+      "translationHash": "41e8491bf19bf50d7a66d215140710ebed0f4f6f4445e2078e62037b3df834cc",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the entire Traditional Chinese edition and diagram with Japanese, including the uncertain biographical account, central concepts, and historical distinction between philosophical and religious Daoism; corrected the deity description to avoid unsupported specificity."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked 道/道家/道教, 無為自然, 道德經, 太上老君 and later Daoist influence terminology against the source; changed the Three Pure Ones claim to the source’s broader description."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations or mathematical derivations appear."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The Mermaid diagram is conceptual; no executable code appears."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "Neither edition contains inline links; no destinations require comparison."
+        }
+      },
+      "summary": "Reviewed the complete Traditional Chinese translation against Japanese; corrected an over-specific claim about Laozi’s status among Daoist deities. The duplicate date was removed bundle-wide.",
+      "limitations": [
+        "AI-only review; no independent Traditional Chinese native-speaker or Daoist-studies specialist review.",
+        "Public rendering and external verification remain pending."
+      ]
+    }
+  }
+}

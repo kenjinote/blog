@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-confucius/index.zh-tw.md": {
+      "source": "post/biography-confucius/index.md",
+      "sourceHash": "2af9bc153bcddf105bd25c600ad33bdd03f22234aadd9c373243b3a4504c04c1",
+      "translationHash": "a4c061529644482cf1a2131384eb99f777bbec90ee26746e5bf5d11a79b75af5",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Traditional Chinese edition with the revised Japanese source. Corrected uncertain biographical details, disputed Lu offices, travel duration and traditional pupil counts; distinguished the Analects from later tradition; revised ren/li, Han-era status, examinations and regional reception."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Traditional Chinese names and historical terms for Kong Qiu, Zhongni, Lu, Lunyu, ren, li, Sikou, Han, Sui and Tang; separated historical concepts from modern analogies."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations or mathematical reasoning. Checked traditional dates and qualified reported counts."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code. Revised Mermaid diagram to reflect later tradition and modern comparisons; SVG rendering was not separately inspected."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all five bibliography links against the Japanese source: Stanford Encyclopedia of Philosophy, Columbia University primary sources, Oxford Research Encyclopedia and U.S. Government Publishing Office."
+        }
+      },
+      "summary": "AI proofreading of the complete Traditional Chinese edition against the revised Japanese source. Revised biography, source attribution, philosophical terminology, historical timeline, regional influence and contemporary analogies; updated Mermaid diagram and bibliography.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent Traditional Chinese native-speaker copyedit is claimed.",
+        "Evidence applies only to the exact Japanese source and Traditional Chinese translation hashes listed.",
+        "All translations in this article bundle have now been reviewed against the current source revision; sitewide work, production audits, deployment and live verification remain pending."
+      ]
+    }
+  }
+}

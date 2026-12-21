@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-konosuke-matsushita/index.ar.md": {
+      "source": "post/biography-konosuke-matsushita/index.md",
+      "sourceHash": "9ee17ed1491e131955ca542421c7e2612e95d1c432195e9266763b2eb4d6320c",
+      "translationHash": "3886c629d88784bb9044649e79bcb7af32d1f40a07cdb05a3ea7b8e79cde0814",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Arabic edition with the Japanese source, including childhood, company founding, wartime wording, postwar purge and appeal, philosophy, and later institutions."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Corrected the literal transliteration of Shōwa-era economic crisis; checked product names, Tap Water Philosophy, management creed, and Matsushita Institute terms."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article includes no equations or mathematical derivations."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The Mermaid diagram is conceptual; no executable code appears."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Neither the Japanese source nor Arabic edition contains inline article links; no translation-only link was introduced."
+        }
+      },
+      "summary": "Corrected an Arabic mistranslation of the Shōwa-era economic crisis and checked the article against the Japanese source and company chronology for founding, philosophy, and the 1946–47 purge episode.",
+      "limitations": [
+        "AI-only review; no independent Arabic native-speaker or business historian proofreading.",
+        "Public rendered page and external source availability have not been checked after publication."
+      ]
+    }
+  }
+}

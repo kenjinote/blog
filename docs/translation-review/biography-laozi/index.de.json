@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-laozi/index.de.md": {
+      "source": "post/biography-laozi/index.md",
+      "sourceHash": "d21b6dc5ff2b9730d7c9aff8071a0fbc7c2ef76a0ee167db16193d797ec34528",
+      "translationHash": "e03cda028817f41e5730af09bd0e532346dd2c88b82653cea3c09b89a20daf65",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full German edition and diagram with Japanese; narrowed introductory claims about Laozi’s status, aligned his Zhou role with the source’s archive-keeper description, and removed an unsupported oak-tree detail."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Dao, Wu Wei, Ziran, Daodejing, Daojia/Daojiao and the distinction between philosophical thought and religious Daoism against Japanese."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations or mathematical derivations appear."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The Mermaid diagram is conceptual; no executable code appears."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "Neither edition contains inline links; no destinations require comparison."
+        }
+      },
+      "summary": "Reviewed the complete German translation against Japanese; corrected several over-specific additions and preserved the source’s more careful account of Laozi and his historical role.",
+      "limitations": [
+        "AI-only review; no independent German native-speaker or Daoist-studies specialist review.",
+        "Public rendering and external verification remain pending."
+      ]
+    }
+  }
+}

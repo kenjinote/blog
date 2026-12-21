@@ -1,0 +1,449 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/history-of-visual-studio/index.en.md": {
+      "source": "post/history-of-visual-studio/index.md",
+      "sourceHash": "38bf5c2fe64b14978cfdb2210afbc3b4d7b1da0f2c63b72659b3db7ab1eec451",
+      "translationHash": "5bb5f90f69a90413f2f5b8e6e3711ba3b02a6ddc489d42ad193ca74395294695",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the introduction and all six sections with the Japanese edition. Corrected the 1991/1997/2002 chronology, distinguished Visual Studio IDE from VS Code, separated Azure DevOps Server from Azure DevOps Services, and clarified the Windows-only IDE versus cross-platform .NET/VS Code. Checked both Mermaid diagrams against the surrounding explanations."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked IDE, Visual Basic, Visual C++, MFC, .NET Framework, CLR, managed code, garbage collection, TFS, Azure DevOps Server/Services, Visual Studio Code, .NET Core and GitHub Copilot usage across editions."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations, numerical derivations, or quantitative claims requiring mathematical verification are present."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the C example in all editions: each retains the same include, main function, printf call and return value; only its explanatory comment is localized. Confirmed Mermaid diagrams remain source markup and are present in each edition."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added and cross-checked the same eight official references across all editions: Microsoft history (1991), Visual Studio 97 announcement, C#/.NET 2002, .NET Core, VS Code 1.0, Visual Studio 2026 system requirements, TFS rebrand, and GitHub Copilot documentation."
+        }
+      },
+      "summary": "Corrected product-history and product-scope overstatements across all editions. Clarified announcement/release dates, current Azure DevOps naming, the distinction between Visual Studio IDE and VS Code, Windows support, .NET Core portability, and the limits of AI-assistance claims; added official references.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "A focused Hugo build rendered all 13 language versions; structural HTML checks passed. Browser visual, Mermaid SVG, full-height and assistive-technology checks remain pending.",
+        "Changes are integrated in the shared workspace but unpublished; full-site build, publication and deployed-page checks remain pending.",
+        "Hugo emitted seven existing missing Portuguese (pt) theme translation warnings."
+      ]
+    },
+    "post/history-of-visual-studio/index.de.md": {
+      "source": "post/history-of-visual-studio/index.md",
+      "sourceHash": "38bf5c2fe64b14978cfdb2210afbc3b4d7b1da0f2c63b72659b3db7ab1eec451",
+      "translationHash": "f2c712b29da2d8ef6e8d34f3ccdfe62af02d8727a4df21a3c14814dd340f951e",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the introduction and all six sections with the Japanese edition. Corrected the 1991/1997/2002 chronology, distinguished Visual Studio IDE from VS Code, separated Azure DevOps Server from Azure DevOps Services, and clarified the Windows-only IDE versus cross-platform .NET/VS Code. Checked both Mermaid diagrams against the surrounding explanations."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked IDE, Visual Basic, Visual C++, MFC, .NET Framework, CLR, managed code, garbage collection, TFS, Azure DevOps Server/Services, Visual Studio Code, .NET Core and GitHub Copilot usage across editions."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations, numerical derivations, or quantitative claims requiring mathematical verification are present."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the C example in all editions: each retains the same include, main function, printf call and return value; only its explanatory comment is localized. Confirmed Mermaid diagrams remain source markup and are present in each edition."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added and cross-checked the same eight official references across all editions: Microsoft history (1991), Visual Studio 97 announcement, C#/.NET 2002, .NET Core, VS Code 1.0, Visual Studio 2026 system requirements, TFS rebrand, and GitHub Copilot documentation."
+        }
+      },
+      "summary": "Corrected product-history and product-scope overstatements across all editions. Clarified announcement/release dates, current Azure DevOps naming, the distinction between Visual Studio IDE and VS Code, Windows support, .NET Core portability, and the limits of AI-assistance claims; added official references.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "A focused Hugo build rendered all 13 language versions; structural HTML checks passed. Browser visual, Mermaid SVG, full-height and assistive-technology checks remain pending.",
+        "Changes are integrated in the shared workspace but unpublished; full-site build, publication and deployed-page checks remain pending.",
+        "Hugo emitted seven existing missing Portuguese (pt) theme translation warnings."
+      ]
+    },
+    "post/history-of-visual-studio/index.es.md": {
+      "source": "post/history-of-visual-studio/index.md",
+      "sourceHash": "38bf5c2fe64b14978cfdb2210afbc3b4d7b1da0f2c63b72659b3db7ab1eec451",
+      "translationHash": "94f6482ec4aedb1074f490b85eb922ca5668ba6264ac1acfe523e4e79be53a9f",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the introduction and all six sections with the Japanese edition. Corrected the 1991/1997/2002 chronology, distinguished Visual Studio IDE from VS Code, separated Azure DevOps Server from Azure DevOps Services, and clarified the Windows-only IDE versus cross-platform .NET/VS Code. Checked both Mermaid diagrams against the surrounding explanations."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked IDE, Visual Basic, Visual C++, MFC, .NET Framework, CLR, managed code, garbage collection, TFS, Azure DevOps Server/Services, Visual Studio Code, .NET Core and GitHub Copilot usage across editions."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations, numerical derivations, or quantitative claims requiring mathematical verification are present."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the C example in all editions: each retains the same include, main function, printf call and return value; only its explanatory comment is localized. Confirmed Mermaid diagrams remain source markup and are present in each edition."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added and cross-checked the same eight official references across all editions: Microsoft history (1991), Visual Studio 97 announcement, C#/.NET 2002, .NET Core, VS Code 1.0, Visual Studio 2026 system requirements, TFS rebrand, and GitHub Copilot documentation."
+        }
+      },
+      "summary": "Corrected product-history and product-scope overstatements across all editions. Clarified announcement/release dates, current Azure DevOps naming, the distinction between Visual Studio IDE and VS Code, Windows support, .NET Core portability, and the limits of AI-assistance claims; added official references.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "A focused Hugo build rendered all 13 language versions; structural HTML checks passed. Browser visual, Mermaid SVG, full-height and assistive-technology checks remain pending.",
+        "Changes are integrated in the shared workspace but unpublished; full-site build, publication and deployed-page checks remain pending.",
+        "Hugo emitted seven existing missing Portuguese (pt) theme translation warnings."
+      ]
+    },
+    "post/history-of-visual-studio/index.fr.md": {
+      "source": "post/history-of-visual-studio/index.md",
+      "sourceHash": "38bf5c2fe64b14978cfdb2210afbc3b4d7b1da0f2c63b72659b3db7ab1eec451",
+      "translationHash": "82ec1ac53a809ea5927671add0718313169fe433c6195f1b8c19defa5f4ef24d",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the introduction and all six sections with the Japanese edition. Corrected the 1991/1997/2002 chronology, distinguished Visual Studio IDE from VS Code, separated Azure DevOps Server from Azure DevOps Services, and clarified the Windows-only IDE versus cross-platform .NET/VS Code. Checked both Mermaid diagrams against the surrounding explanations."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked IDE, Visual Basic, Visual C++, MFC, .NET Framework, CLR, managed code, garbage collection, TFS, Azure DevOps Server/Services, Visual Studio Code, .NET Core and GitHub Copilot usage across editions."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations, numerical derivations, or quantitative claims requiring mathematical verification are present."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the C example in all editions: each retains the same include, main function, printf call and return value; only its explanatory comment is localized. Confirmed Mermaid diagrams remain source markup and are present in each edition."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added and cross-checked the same eight official references across all editions: Microsoft history (1991), Visual Studio 97 announcement, C#/.NET 2002, .NET Core, VS Code 1.0, Visual Studio 2026 system requirements, TFS rebrand, and GitHub Copilot documentation."
+        }
+      },
+      "summary": "Corrected product-history and product-scope overstatements across all editions. Clarified announcement/release dates, current Azure DevOps naming, the distinction between Visual Studio IDE and VS Code, Windows support, .NET Core portability, and the limits of AI-assistance claims; added official references.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "A focused Hugo build rendered all 13 language versions; structural HTML checks passed. Browser visual, Mermaid SVG, full-height and assistive-technology checks remain pending.",
+        "Changes are integrated in the shared workspace but unpublished; full-site build, publication and deployed-page checks remain pending.",
+        "Hugo emitted seven existing missing Portuguese (pt) theme translation warnings."
+      ]
+    },
+    "post/history-of-visual-studio/index.hi.md": {
+      "source": "post/history-of-visual-studio/index.md",
+      "sourceHash": "38bf5c2fe64b14978cfdb2210afbc3b4d7b1da0f2c63b72659b3db7ab1eec451",
+      "translationHash": "132b01f50e4ed6692a9b23c5056ec485afcd0fbe40ef8efe9345f6c621f65551",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the introduction and all six sections with the Japanese edition. Corrected the 1991/1997/2002 chronology, distinguished Visual Studio IDE from VS Code, separated Azure DevOps Server from Azure DevOps Services, and clarified the Windows-only IDE versus cross-platform .NET/VS Code. Checked both Mermaid diagrams against the surrounding explanations."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked IDE, Visual Basic, Visual C++, MFC, .NET Framework, CLR, managed code, garbage collection, TFS, Azure DevOps Server/Services, Visual Studio Code, .NET Core and GitHub Copilot usage across editions."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations, numerical derivations, or quantitative claims requiring mathematical verification are present."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the C example in all editions: each retains the same include, main function, printf call and return value; only its explanatory comment is localized. Confirmed Mermaid diagrams remain source markup and are present in each edition."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added and cross-checked the same eight official references across all editions: Microsoft history (1991), Visual Studio 97 announcement, C#/.NET 2002, .NET Core, VS Code 1.0, Visual Studio 2026 system requirements, TFS rebrand, and GitHub Copilot documentation."
+        }
+      },
+      "summary": "Corrected product-history and product-scope overstatements across all editions. Clarified announcement/release dates, current Azure DevOps naming, the distinction between Visual Studio IDE and VS Code, Windows support, .NET Core portability, and the limits of AI-assistance claims; added official references.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "A focused Hugo build rendered all 13 language versions; structural HTML checks passed. Browser visual, Mermaid SVG, full-height and assistive-technology checks remain pending.",
+        "Changes are integrated in the shared workspace but unpublished; full-site build, publication and deployed-page checks remain pending.",
+        "Hugo emitted seven existing missing Portuguese (pt) theme translation warnings."
+      ]
+    },
+    "post/history-of-visual-studio/index.id.md": {
+      "source": "post/history-of-visual-studio/index.md",
+      "sourceHash": "38bf5c2fe64b14978cfdb2210afbc3b4d7b1da0f2c63b72659b3db7ab1eec451",
+      "translationHash": "f3adbe416db3f88fd72d9547e8e334aeea08eaa405e9327277d8a05d05b5da3e",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the introduction and all six sections with the Japanese edition. Corrected the 1991/1997/2002 chronology, distinguished Visual Studio IDE from VS Code, separated Azure DevOps Server from Azure DevOps Services, and clarified the Windows-only IDE versus cross-platform .NET/VS Code. Checked both Mermaid diagrams against the surrounding explanations."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked IDE, Visual Basic, Visual C++, MFC, .NET Framework, CLR, managed code, garbage collection, TFS, Azure DevOps Server/Services, Visual Studio Code, .NET Core and GitHub Copilot usage across editions."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations, numerical derivations, or quantitative claims requiring mathematical verification are present."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the C example in all editions: each retains the same include, main function, printf call and return value; only its explanatory comment is localized. Confirmed Mermaid diagrams remain source markup and are present in each edition."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added and cross-checked the same eight official references across all editions: Microsoft history (1991), Visual Studio 97 announcement, C#/.NET 2002, .NET Core, VS Code 1.0, Visual Studio 2026 system requirements, TFS rebrand, and GitHub Copilot documentation."
+        }
+      },
+      "summary": "Corrected product-history and product-scope overstatements across all editions. Clarified announcement/release dates, current Azure DevOps naming, the distinction between Visual Studio IDE and VS Code, Windows support, .NET Core portability, and the limits of AI-assistance claims; added official references.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "A focused Hugo build rendered all 13 language versions; structural HTML checks passed. Browser visual, Mermaid SVG, full-height and assistive-technology checks remain pending.",
+        "Changes are integrated in the shared workspace but unpublished; full-site build, publication and deployed-page checks remain pending.",
+        "Hugo emitted seven existing missing Portuguese (pt) theme translation warnings."
+      ]
+    },
+    "post/history-of-visual-studio/index.ko.md": {
+      "source": "post/history-of-visual-studio/index.md",
+      "sourceHash": "38bf5c2fe64b14978cfdb2210afbc3b4d7b1da0f2c63b72659b3db7ab1eec451",
+      "translationHash": "384eaaea33652bc37bd15515da680b7ef0b8d483a4e49b969944bf59eed6c2f2",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the introduction and all six sections with the Japanese edition. Corrected the 1991/1997/2002 chronology, distinguished Visual Studio IDE from VS Code, separated Azure DevOps Server from Azure DevOps Services, and clarified the Windows-only IDE versus cross-platform .NET/VS Code. Checked both Mermaid diagrams against the surrounding explanations."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked IDE, Visual Basic, Visual C++, MFC, .NET Framework, CLR, managed code, garbage collection, TFS, Azure DevOps Server/Services, Visual Studio Code, .NET Core and GitHub Copilot usage across editions."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations, numerical derivations, or quantitative claims requiring mathematical verification are present."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the C example in all editions: each retains the same include, main function, printf call and return value; only its explanatory comment is localized. Confirmed Mermaid diagrams remain source markup and are present in each edition."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added and cross-checked the same eight official references across all editions: Microsoft history (1991), Visual Studio 97 announcement, C#/.NET 2002, .NET Core, VS Code 1.0, Visual Studio 2026 system requirements, TFS rebrand, and GitHub Copilot documentation."
+        }
+      },
+      "summary": "Corrected product-history and product-scope overstatements across all editions. Clarified announcement/release dates, current Azure DevOps naming, the distinction between Visual Studio IDE and VS Code, Windows support, .NET Core portability, and the limits of AI-assistance claims; added official references.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "A focused Hugo build rendered all 13 language versions; structural HTML checks passed. Browser visual, Mermaid SVG, full-height and assistive-technology checks remain pending.",
+        "Changes are integrated in the shared workspace but unpublished; full-site build, publication and deployed-page checks remain pending.",
+        "Hugo emitted seven existing missing Portuguese (pt) theme translation warnings."
+      ]
+    },
+    "post/history-of-visual-studio/index.pt.md": {
+      "source": "post/history-of-visual-studio/index.md",
+      "sourceHash": "38bf5c2fe64b14978cfdb2210afbc3b4d7b1da0f2c63b72659b3db7ab1eec451",
+      "translationHash": "875f2629b8a10d5828269c299364c1a20f296a6cde70bf99104820874b1381a2",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the introduction and all six sections with the Japanese edition. Corrected the 1991/1997/2002 chronology, distinguished Visual Studio IDE from VS Code, separated Azure DevOps Server from Azure DevOps Services, and clarified the Windows-only IDE versus cross-platform .NET/VS Code. Checked both Mermaid diagrams against the surrounding explanations."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked IDE, Visual Basic, Visual C++, MFC, .NET Framework, CLR, managed code, garbage collection, TFS, Azure DevOps Server/Services, Visual Studio Code, .NET Core and GitHub Copilot usage across editions."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations, numerical derivations, or quantitative claims requiring mathematical verification are present."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the C example in all editions: each retains the same include, main function, printf call and return value; only its explanatory comment is localized. Confirmed Mermaid diagrams remain source markup and are present in each edition."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added and cross-checked the same eight official references across all editions: Microsoft history (1991), Visual Studio 97 announcement, C#/.NET 2002, .NET Core, VS Code 1.0, Visual Studio 2026 system requirements, TFS rebrand, and GitHub Copilot documentation."
+        }
+      },
+      "summary": "Corrected product-history and product-scope overstatements across all editions. Clarified announcement/release dates, current Azure DevOps naming, the distinction between Visual Studio IDE and VS Code, Windows support, .NET Core portability, and the limits of AI-assistance claims; added official references.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "A focused Hugo build rendered all 13 language versions; structural HTML checks passed. Browser visual, Mermaid SVG, full-height and assistive-technology checks remain pending.",
+        "Changes are integrated in the shared workspace but unpublished; full-site build, publication and deployed-page checks remain pending.",
+        "Hugo emitted seven existing missing Portuguese (pt) theme translation warnings."
+      ]
+    },
+    "post/history-of-visual-studio/index.ru.md": {
+      "source": "post/history-of-visual-studio/index.md",
+      "sourceHash": "38bf5c2fe64b14978cfdb2210afbc3b4d7b1da0f2c63b72659b3db7ab1eec451",
+      "translationHash": "6f6731ffcccd0afea8aeed0d95ce729a81becd9095161e01dec5d41da261e74d",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the introduction and all six sections with the Japanese edition. Corrected the 1991/1997/2002 chronology, distinguished Visual Studio IDE from VS Code, separated Azure DevOps Server from Azure DevOps Services, and clarified the Windows-only IDE versus cross-platform .NET/VS Code. Checked both Mermaid diagrams against the surrounding explanations."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked IDE, Visual Basic, Visual C++, MFC, .NET Framework, CLR, managed code, garbage collection, TFS, Azure DevOps Server/Services, Visual Studio Code, .NET Core and GitHub Copilot usage across editions."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations, numerical derivations, or quantitative claims requiring mathematical verification are present."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the C example in all editions: each retains the same include, main function, printf call and return value; only its explanatory comment is localized. Confirmed Mermaid diagrams remain source markup and are present in each edition."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added and cross-checked the same eight official references across all editions: Microsoft history (1991), Visual Studio 97 announcement, C#/.NET 2002, .NET Core, VS Code 1.0, Visual Studio 2026 system requirements, TFS rebrand, and GitHub Copilot documentation."
+        }
+      },
+      "summary": "Corrected product-history and product-scope overstatements across all editions. Clarified announcement/release dates, current Azure DevOps naming, the distinction between Visual Studio IDE and VS Code, Windows support, .NET Core portability, and the limits of AI-assistance claims; added official references.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "A focused Hugo build rendered all 13 language versions; structural HTML checks passed. Browser visual, Mermaid SVG, full-height and assistive-technology checks remain pending.",
+        "Changes are integrated in the shared workspace but unpublished; full-site build, publication and deployed-page checks remain pending.",
+        "Hugo emitted seven existing missing Portuguese (pt) theme translation warnings."
+      ]
+    },
+    "post/history-of-visual-studio/index.zh-cn.md": {
+      "source": "post/history-of-visual-studio/index.md",
+      "sourceHash": "38bf5c2fe64b14978cfdb2210afbc3b4d7b1da0f2c63b72659b3db7ab1eec451",
+      "translationHash": "1a29bb8883bb48619d1550286fe4a261769a18a9b42b8a1480258e684a13fede",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the introduction and all six sections with the Japanese edition. Corrected the 1991/1997/2002 chronology, distinguished Visual Studio IDE from VS Code, separated Azure DevOps Server from Azure DevOps Services, and clarified the Windows-only IDE versus cross-platform .NET/VS Code. Checked both Mermaid diagrams against the surrounding explanations."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked IDE, Visual Basic, Visual C++, MFC, .NET Framework, CLR, managed code, garbage collection, TFS, Azure DevOps Server/Services, Visual Studio Code, .NET Core and GitHub Copilot usage across editions."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations, numerical derivations, or quantitative claims requiring mathematical verification are present."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the C example in all editions: each retains the same include, main function, printf call and return value; only its explanatory comment is localized. Confirmed Mermaid diagrams remain source markup and are present in each edition."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added and cross-checked the same eight official references across all editions: Microsoft history (1991), Visual Studio 97 announcement, C#/.NET 2002, .NET Core, VS Code 1.0, Visual Studio 2026 system requirements, TFS rebrand, and GitHub Copilot documentation."
+        }
+      },
+      "summary": "Corrected product-history and product-scope overstatements across all editions. Clarified announcement/release dates, current Azure DevOps naming, the distinction between Visual Studio IDE and VS Code, Windows support, .NET Core portability, and the limits of AI-assistance claims; added official references.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "A focused Hugo build rendered all 13 language versions; structural HTML checks passed. Browser visual, Mermaid SVG, full-height and assistive-technology checks remain pending.",
+        "Changes are integrated in the shared workspace but unpublished; full-site build, publication and deployed-page checks remain pending.",
+        "Hugo emitted seven existing missing Portuguese (pt) theme translation warnings."
+      ]
+    },
+    "post/history-of-visual-studio/index.zh-tw.md": {
+      "source": "post/history-of-visual-studio/index.md",
+      "sourceHash": "38bf5c2fe64b14978cfdb2210afbc3b4d7b1da0f2c63b72659b3db7ab1eec451",
+      "translationHash": "9141853ebac0bf3c4f2857f33da59b4d8a886b265086f16eaaa59463ce744b85",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the introduction and all six sections with the Japanese edition. Corrected the 1991/1997/2002 chronology, distinguished Visual Studio IDE from VS Code, separated Azure DevOps Server from Azure DevOps Services, and clarified the Windows-only IDE versus cross-platform .NET/VS Code. Checked both Mermaid diagrams against the surrounding explanations."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked IDE, Visual Basic, Visual C++, MFC, .NET Framework, CLR, managed code, garbage collection, TFS, Azure DevOps Server/Services, Visual Studio Code, .NET Core and GitHub Copilot usage across editions."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations, numerical derivations, or quantitative claims requiring mathematical verification are present."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the C example in all editions: each retains the same include, main function, printf call and return value; only its explanatory comment is localized. Confirmed Mermaid diagrams remain source markup and are present in each edition."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added and cross-checked the same eight official references across all editions: Microsoft history (1991), Visual Studio 97 announcement, C#/.NET 2002, .NET Core, VS Code 1.0, Visual Studio 2026 system requirements, TFS rebrand, and GitHub Copilot documentation."
+        }
+      },
+      "summary": "Corrected product-history and product-scope overstatements across all editions. Clarified announcement/release dates, current Azure DevOps naming, the distinction between Visual Studio IDE and VS Code, Windows support, .NET Core portability, and the limits of AI-assistance claims; added official references.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "A focused Hugo build rendered all 13 language versions; structural HTML checks passed. Browser visual, Mermaid SVG, full-height and assistive-technology checks remain pending.",
+        "Changes are integrated in the shared workspace but unpublished; full-site build, publication and deployed-page checks remain pending.",
+        "Hugo emitted seven existing missing Portuguese (pt) theme translation warnings."
+      ]
+    },
+    "post/history-of-visual-studio/index.ar.md": {
+      "source": "post/history-of-visual-studio/index.md",
+      "sourceHash": "38bf5c2fe64b14978cfdb2210afbc3b4d7b1da0f2c63b72659b3db7ab1eec451",
+      "translationHash": "ae9829da53fda482953891e9898d81180c5fb143d724cbbe2bb63c812a72074f",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the introduction and all six sections with the Japanese edition. Corrected the 1991/1997/2002 chronology, distinguished Visual Studio IDE from VS Code, separated Azure DevOps Server from Azure DevOps Services, and clarified the Windows-only IDE versus cross-platform .NET/VS Code. Checked both Mermaid diagrams against the surrounding explanations."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked IDE, Visual Basic, Visual C++, MFC, .NET Framework, CLR, managed code, garbage collection, TFS, Azure DevOps Server/Services, Visual Studio Code, .NET Core and GitHub Copilot usage across editions."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations, numerical derivations, or quantitative claims requiring mathematical verification are present."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the C example in all editions: each retains the same include, main function, printf call and return value; only its explanatory comment is localized. Confirmed Mermaid diagrams remain source markup and are present in each edition."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added and cross-checked the same eight official references across all editions: Microsoft history (1991), Visual Studio 97 announcement, C#/.NET 2002, .NET Core, VS Code 1.0, Visual Studio 2026 system requirements, TFS rebrand, and GitHub Copilot documentation."
+        }
+      },
+      "summary": "Corrected product-history and product-scope overstatements across all editions. Clarified announcement/release dates, current Azure DevOps naming, the distinction between Visual Studio IDE and VS Code, Windows support, .NET Core portability, and the limits of AI-assistance claims; added official references.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "A focused Hugo build rendered all 13 language versions; structural HTML checks passed. Browser visual, Mermaid SVG, full-height and assistive-technology checks remain pending.",
+        "Changes are integrated in the shared workspace but unpublished; full-site build, publication and deployed-page checks remain pending.",
+        "Hugo emitted seven existing missing Portuguese (pt) theme translation warnings."
+      ]
+    }
+  }
+}

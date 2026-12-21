@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/types-of-leather-products-guide/index.en.md": {
+      "source": "post/types-of-leather-products-guide/index.md",
+      "sourceHash": "6c595a8d9389cf19a161da4bb3d6e8768468c6a7b1b5a70d6b1e7fc1d25915fe",
+      "translationHash": "f1139a85ad548844e0db88042f0b222a8c844f0d1c605caa79266756efee3af2",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full translation against the Japanese source, including tanning chemistry, trade-name caveats, aging, care, wildlife trade, and environmental impact; corrected overgeneralized chemical and sustainability claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked equivalents for vegetable tanning, chromium(III) complexes, calf/kip, shell cordovan, patina, life-cycle assessment, LWG certification, and wildlife-derived materials in each edition."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations, calculations, or quantitative comparison claims remain; age cutoffs and unsupported strength multipliers were removed."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code or diagrams remain in the article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed the same nine destinations and meaningful labels in every edition; checked source scope against PubMed, RSC, Boston Leather Guild, Shinki Hikaku, npj Heritage Science, LWG, ACS, and CITES sources."
+        }
+      },
+      "summary": "Reworked the Japanese article and all 12 translations to explain tanning chemistry with appropriate limits, qualify trade categories and material properties, describe aging without a universal patina claim, and distinguish facility certification from product life-cycle performance.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "The isolated Hugo article build and static HTML checks passed; browser visual, full-height, and assistive-technology checks remain pending.",
+        "Changes are integrated in the shared workspace but unpublished; full-site build, publication, and deployed-page checks remain pending."
+      ]
+    },
+    "post/types-of-leather-products-guide/index.zh-cn.md": {
+      "source": "post/types-of-leather-products-guide/index.md",
+      "sourceHash": "6c595a8d9389cf19a161da4bb3d6e8768468c6a7b1b5a70d6b1e7fc1d25915fe",
+      "translationHash": "d034eebe3673dd76c1caebfabe5e03a54dd1a1c2c91b4b99ddc3f7051574df0b",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full translation against the Japanese source, including tanning chemistry, trade-name caveats, aging, care, wildlife trade, and environmental impact; corrected overgeneralized chemical and sustainability claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked equivalents for vegetable tanning, chromium(III) complexes, calf/kip, shell cordovan, patina, life-cycle assessment, LWG certification, and wildlife-derived materials in each edition."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations, calculations, or quantitative comparison claims remain; age cutoffs and unsupported strength multipliers were removed."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code or diagrams remain in the article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed the same nine destinations and meaningful labels in every edition; checked source scope against PubMed, RSC, Boston Leather Guild, Shinki Hikaku, npj Heritage Science, LWG, ACS, and CITES sources."
+        }
+      },
+      "summary": "Reworked the Japanese article and all 12 translations to explain tanning chemistry with appropriate limits, qualify trade categories and material properties, describe aging without a universal patina claim, and distinguish facility certification from product life-cycle performance.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "The isolated Hugo article build and static HTML checks passed; browser visual, full-height, and assistive-technology checks remain pending.",
+        "Changes are integrated in the shared workspace but unpublished; full-site build, publication, and deployed-page checks remain pending."
+      ]
+    },
+    "post/types-of-leather-products-guide/index.es.md": {
+      "source": "post/types-of-leather-products-guide/index.md",
+      "sourceHash": "6c595a8d9389cf19a161da4bb3d6e8768468c6a7b1b5a70d6b1e7fc1d25915fe",
+      "translationHash": "42f85e921f2fe265caa2e4edb33866e599542cd8098164822809da1546d8b967",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full translation against the Japanese source, including tanning chemistry, trade-name caveats, aging, care, wildlife trade, and environmental impact; corrected overgeneralized chemical and sustainability claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked equivalents for vegetable tanning, chromium(III) complexes, calf/kip, shell cordovan, patina, life-cycle assessment, LWG certification, and wildlife-derived materials in each edition."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations, calculations, or quantitative comparison claims remain; age cutoffs and unsupported strength multipliers were removed."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code or diagrams remain in the article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed the same nine destinations and meaningful labels in every edition; checked source scope against PubMed, RSC, Boston Leather Guild, Shinki Hikaku, npj Heritage Science, LWG, ACS, and CITES sources."
+        }
+      },
+      "summary": "Reworked the Japanese article and all 12 translations to explain tanning chemistry with appropriate limits, qualify trade categories and material properties, describe aging without a universal patina claim, and distinguish facility certification from product life-cycle performance.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "The isolated Hugo article build and static HTML checks passed; browser visual, full-height, and assistive-technology checks remain pending.",
+        "Changes are integrated in the shared workspace but unpublished; full-site build, publication, and deployed-page checks remain pending."
+      ]
+    },
+    "post/types-of-leather-products-guide/index.ko.md": {
+      "source": "post/types-of-leather-products-guide/index.md",
+      "sourceHash": "6c595a8d9389cf19a161da4bb3d6e8768468c6a7b1b5a70d6b1e7fc1d25915fe",
+      "translationHash": "1b8ceb56bdc684d25849f5508d037a89aadf5acdcd11765ed66a78d4bc8b3b79",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full translation against the Japanese source, including tanning chemistry, trade-name caveats, aging, care, wildlife trade, and environmental impact; corrected overgeneralized chemical and sustainability claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked equivalents for vegetable tanning, chromium(III) complexes, calf/kip, shell cordovan, patina, life-cycle assessment, LWG certification, and wildlife-derived materials in each edition."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations, calculations, or quantitative comparison claims remain; age cutoffs and unsupported strength multipliers were removed."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code or diagrams remain in the article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed the same nine destinations and meaningful labels in every edition; checked source scope against PubMed, RSC, Boston Leather Guild, Shinki Hikaku, npj Heritage Science, LWG, ACS, and CITES sources."
+        }
+      },
+      "summary": "Reworked the Japanese article and all 12 translations to explain tanning chemistry with appropriate limits, qualify trade categories and material properties, describe aging without a universal patina claim, and distinguish facility certification from product life-cycle performance.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "The isolated Hugo article build and static HTML checks passed; browser visual, full-height, and assistive-technology checks remain pending.",
+        "Changes are integrated in the shared workspace but unpublished; full-site build, publication, and deployed-page checks remain pending."
+      ]
+    },
+    "post/types-of-leather-products-guide/index.pt.md": {
+      "source": "post/types-of-leather-products-guide/index.md",
+      "sourceHash": "6c595a8d9389cf19a161da4bb3d6e8768468c6a7b1b5a70d6b1e7fc1d25915fe",
+      "translationHash": "4d9dd4f22c9938d0ae05a2c1f788e9b259989b77edb056a16a7ab5209e9a6046",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full translation against the Japanese source, including tanning chemistry, trade-name caveats, aging, care, wildlife trade, and environmental impact; corrected overgeneralized chemical and sustainability claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked equivalents for vegetable tanning, chromium(III) complexes, calf/kip, shell cordovan, patina, life-cycle assessment, LWG certification, and wildlife-derived materials in each edition."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations, calculations, or quantitative comparison claims remain; age cutoffs and unsupported strength multipliers were removed."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code or diagrams remain in the article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed the same nine destinations and meaningful labels in every edition; checked source scope against PubMed, RSC, Boston Leather Guild, Shinki Hikaku, npj Heritage Science, LWG, ACS, and CITES sources."
+        }
+      },
+      "summary": "Reworked the Japanese article and all 12 translations to explain tanning chemistry with appropriate limits, qualify trade categories and material properties, describe aging without a universal patina claim, and distinguish facility certification from product life-cycle performance.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "The isolated Hugo article build and static HTML checks passed; browser visual, full-height, and assistive-technology checks remain pending.",
+        "Changes are integrated in the shared workspace but unpublished; full-site build, publication, and deployed-page checks remain pending."
+      ]
+    },
+    "post/types-of-leather-products-guide/index.zh-tw.md": {
+      "source": "post/types-of-leather-products-guide/index.md",
+      "sourceHash": "6c595a8d9389cf19a161da4bb3d6e8768468c6a7b1b5a70d6b1e7fc1d25915fe",
+      "translationHash": "abd2aa9837591de3e5f61ad4cd5a99a6dbd5c27a89a8502a2c0d4f97358c9294",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full translation against the Japanese source, including tanning chemistry, trade-name caveats, aging, care, wildlife trade, and environmental impact; corrected overgeneralized chemical and sustainability claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked equivalents for vegetable tanning, chromium(III) complexes, calf/kip, shell cordovan, patina, life-cycle assessment, LWG certification, and wildlife-derived materials in each edition."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations, calculations, or quantitative comparison claims remain; age cutoffs and unsupported strength multipliers were removed."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code or diagrams remain in the article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed the same nine destinations and meaningful labels in every edition; checked source scope against PubMed, RSC, Boston Leather Guild, Shinki Hikaku, npj Heritage Science, LWG, ACS, and CITES sources."
+        }
+      },
+      "summary": "Reworked the Japanese article and all 12 translations to explain tanning chemistry with appropriate limits, qualify trade categories and material properties, describe aging without a universal patina claim, and distinguish facility certification from product life-cycle performance.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "The isolated Hugo article build and static HTML checks passed; browser visual, full-height, and assistive-technology checks remain pending.",
+        "Changes are integrated in the shared workspace but unpublished; full-site build, publication, and deployed-page checks remain pending."
+      ]
+    },
+    "post/types-of-leather-products-guide/index.hi.md": {
+      "source": "post/types-of-leather-products-guide/index.md",
+      "sourceHash": "6c595a8d9389cf19a161da4bb3d6e8768468c6a7b1b5a70d6b1e7fc1d25915fe",
+      "translationHash": "cc97e9535584f25d97ec73d4d9a599221c3e8d32e769aaa0e8ef9ec1fcc2bdd5",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full translation against the Japanese source, including tanning chemistry, trade-name caveats, aging, care, wildlife trade, and environmental impact; corrected overgeneralized chemical and sustainability claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked equivalents for vegetable tanning, chromium(III) complexes, calf/kip, shell cordovan, patina, life-cycle assessment, LWG certification, and wildlife-derived materials in each edition."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations, calculations, or quantitative comparison claims remain; age cutoffs and unsupported strength multipliers were removed."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code or diagrams remain in the article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed the same nine destinations and meaningful labels in every edition; checked source scope against PubMed, RSC, Boston Leather Guild, Shinki Hikaku, npj Heritage Science, LWG, ACS, and CITES sources."
+        }
+      },
+      "summary": "Reworked the Japanese article and all 12 translations to explain tanning chemistry with appropriate limits, qualify trade categories and material properties, describe aging without a universal patina claim, and distinguish facility certification from product life-cycle performance.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "The isolated Hugo article build and static HTML checks passed; browser visual, full-height, and assistive-technology checks remain pending.",
+        "Changes are integrated in the shared workspace but unpublished; full-site build, publication, and deployed-page checks remain pending."
+      ]
+    },
+    "post/types-of-leather-products-guide/index.fr.md": {
+      "source": "post/types-of-leather-products-guide/index.md",
+      "sourceHash": "6c595a8d9389cf19a161da4bb3d6e8768468c6a7b1b5a70d6b1e7fc1d25915fe",
+      "translationHash": "0293e6a31eb089ee43656187c950cc77f96ea049254dc08bca195560e5e56228",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full translation against the Japanese source, including tanning chemistry, trade-name caveats, aging, care, wildlife trade, and environmental impact; corrected overgeneralized chemical and sustainability claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked equivalents for vegetable tanning, chromium(III) complexes, calf/kip, shell cordovan, patina, life-cycle assessment, LWG certification, and wildlife-derived materials in each edition."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations, calculations, or quantitative comparison claims remain; age cutoffs and unsupported strength multipliers were removed."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code or diagrams remain in the article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed the same nine destinations and meaningful labels in every edition; checked source scope against PubMed, RSC, Boston Leather Guild, Shinki Hikaku, npj Heritage Science, LWG, ACS, and CITES sources."
+        }
+      },
+      "summary": "Reworked the Japanese article and all 12 translations to explain tanning chemistry with appropriate limits, qualify trade categories and material properties, describe aging without a universal patina claim, and distinguish facility certification from product life-cycle performance.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "The isolated Hugo article build and static HTML checks passed; browser visual, full-height, and assistive-technology checks remain pending.",
+        "Changes are integrated in the shared workspace but unpublished; full-site build, publication, and deployed-page checks remain pending."
+      ]
+    },
+    "post/types-of-leather-products-guide/index.de.md": {
+      "source": "post/types-of-leather-products-guide/index.md",
+      "sourceHash": "6c595a8d9389cf19a161da4bb3d6e8768468c6a7b1b5a70d6b1e7fc1d25915fe",
+      "translationHash": "94991aa73b2bacae3e23c1364bbe1ce28b2a02a3abad4f451495f17c06119f75",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full translation against the Japanese source, including tanning chemistry, trade-name caveats, aging, care, wildlife trade, and environmental impact; corrected overgeneralized chemical and sustainability claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked equivalents for vegetable tanning, chromium(III) complexes, calf/kip, shell cordovan, patina, life-cycle assessment, LWG certification, and wildlife-derived materials in each edition."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations, calculations, or quantitative comparison claims remain; age cutoffs and unsupported strength multipliers were removed."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code or diagrams remain in the article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed the same nine destinations and meaningful labels in every edition; checked source scope against PubMed, RSC, Boston Leather Guild, Shinki Hikaku, npj Heritage Science, LWG, ACS, and CITES sources."
+        }
+      },
+      "summary": "Reworked the Japanese article and all 12 translations to explain tanning chemistry with appropriate limits, qualify trade categories and material properties, describe aging without a universal patina claim, and distinguish facility certification from product life-cycle performance.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "The isolated Hugo article build and static HTML checks passed; browser visual, full-height, and assistive-technology checks remain pending.",
+        "Changes are integrated in the shared workspace but unpublished; full-site build, publication, and deployed-page checks remain pending."
+      ]
+    },
+    "post/types-of-leather-products-guide/index.ar.md": {
+      "source": "post/types-of-leather-products-guide/index.md",
+      "sourceHash": "6c595a8d9389cf19a161da4bb3d6e8768468c6a7b1b5a70d6b1e7fc1d25915fe",
+      "translationHash": "056f8b4e65396c62ceb61195a5e850520509bb44faa8c6b5fd91ec9bb43e2ded",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full translation against the Japanese source, including tanning chemistry, trade-name caveats, aging, care, wildlife trade, and environmental impact; corrected overgeneralized chemical and sustainability claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked equivalents for vegetable tanning, chromium(III) complexes, calf/kip, shell cordovan, patina, life-cycle assessment, LWG certification, and wildlife-derived materials in each edition."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations, calculations, or quantitative comparison claims remain; age cutoffs and unsupported strength multipliers were removed."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code or diagrams remain in the article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed the same nine destinations and meaningful labels in every edition; checked source scope against PubMed, RSC, Boston Leather Guild, Shinki Hikaku, npj Heritage Science, LWG, ACS, and CITES sources."
+        }
+      },
+      "summary": "Reworked the Japanese article and all 12 translations to explain tanning chemistry with appropriate limits, qualify trade categories and material properties, describe aging without a universal patina claim, and distinguish facility certification from product life-cycle performance.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "The isolated Hugo article build and static HTML checks passed; browser visual, full-height, and assistive-technology checks remain pending.",
+        "Changes are integrated in the shared workspace but unpublished; full-site build, publication, and deployed-page checks remain pending."
+      ]
+    },
+    "post/types-of-leather-products-guide/index.ru.md": {
+      "source": "post/types-of-leather-products-guide/index.md",
+      "sourceHash": "6c595a8d9389cf19a161da4bb3d6e8768468c6a7b1b5a70d6b1e7fc1d25915fe",
+      "translationHash": "2f7d0514907d787d56ccc97e585525014f05bddfda56ea536f7af0ad67f9d2cb",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full translation against the Japanese source, including tanning chemistry, trade-name caveats, aging, care, wildlife trade, and environmental impact; corrected overgeneralized chemical and sustainability claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked equivalents for vegetable tanning, chromium(III) complexes, calf/kip, shell cordovan, patina, life-cycle assessment, LWG certification, and wildlife-derived materials in each edition."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations, calculations, or quantitative comparison claims remain; age cutoffs and unsupported strength multipliers were removed."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code or diagrams remain in the article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed the same nine destinations and meaningful labels in every edition; checked source scope against PubMed, RSC, Boston Leather Guild, Shinki Hikaku, npj Heritage Science, LWG, ACS, and CITES sources."
+        }
+      },
+      "summary": "Reworked the Japanese article and all 12 translations to explain tanning chemistry with appropriate limits, qualify trade categories and material properties, describe aging without a universal patina claim, and distinguish facility certification from product life-cycle performance.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "The isolated Hugo article build and static HTML checks passed; browser visual, full-height, and assistive-technology checks remain pending.",
+        "Changes are integrated in the shared workspace but unpublished; full-site build, publication, and deployed-page checks remain pending."
+      ]
+    },
+    "post/types-of-leather-products-guide/index.id.md": {
+      "source": "post/types-of-leather-products-guide/index.md",
+      "sourceHash": "6c595a8d9389cf19a161da4bb3d6e8768468c6a7b1b5a70d6b1e7fc1d25915fe",
+      "translationHash": "cc8c7e80cf6a570b52db8a411c10bfd98bc642fe237ec0da036f8dbe5ac0c566",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full translation against the Japanese source, including tanning chemistry, trade-name caveats, aging, care, wildlife trade, and environmental impact; corrected overgeneralized chemical and sustainability claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked equivalents for vegetable tanning, chromium(III) complexes, calf/kip, shell cordovan, patina, life-cycle assessment, LWG certification, and wildlife-derived materials in each edition."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations, calculations, or quantitative comparison claims remain; age cutoffs and unsupported strength multipliers were removed."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code or diagrams remain in the article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed the same nine destinations and meaningful labels in every edition; checked source scope against PubMed, RSC, Boston Leather Guild, Shinki Hikaku, npj Heritage Science, LWG, ACS, and CITES sources."
+        }
+      },
+      "summary": "Reworked the Japanese article and all 12 translations to explain tanning chemistry with appropriate limits, qualify trade categories and material properties, describe aging without a universal patina claim, and distinguish facility certification from product life-cycle performance.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "The isolated Hugo article build and static HTML checks passed; browser visual, full-height, and assistive-technology checks remain pending.",
+        "Changes are integrated in the shared workspace but unpublished; full-site build, publication, and deployed-page checks remain pending."
+      ]
+    }
+  }
+}

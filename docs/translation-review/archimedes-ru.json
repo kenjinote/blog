@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/archimedes/index.ru.md": {
+      "source": "post/archimedes/index.md",
+      "sourceHash": "0449602debb7255e979416381d469f337357bb841f92befd6c0f5e4a4d7dbf9a",
+      "translationHash": "3e961790007fad2ec8c088657031a197ce5c14537e001d55861d52dd3a12c26d",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared all six Russian chapters against the Japanese source, including meaning, terminology, equations, diagrams, and links. Corrected the crown-purity phrase, restored the “do not disturb my circles” meaning, changed “guessed” to “estimated,” removed an untranslated English phrase, restored the localized first-mention link, and added missing Newton and Leibniz links.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all six chapters and 12 subsections; biography, mathematical results, physics, engineering, and conclusion are present."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Russian terms for exhaustion method, sphere/cylinder geometry, parabolic segment, Archimedean solids, buoyancy, lever, and center of gravity."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared pi bounds, sphere/cylinder formulas, geometric-series formula, and numeric claims; both Mermaid diagrams and equation counts match."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams with source concepts. Neither article contains executable code."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Removed untranslated label, added localized Archimedes, Newton, and Leibniz links, and verified all four distinct Russian article links resolve."
+        }
+      },
+      "limitations": [
+        "AI review by Codex, not human proofreading. A native Russian editor and mathematics historian may refine phrasing and terminology.",
+        "Claims were compared with the supplied Japanese source, not independently fact-checked against outside references.",
+        "This is locale 10 of 12 for this article; 2 locales remain. No publication or deployment verification was performed."
+      ]
+    }
+  }
+}

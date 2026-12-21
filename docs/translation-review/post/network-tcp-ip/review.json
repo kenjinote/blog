@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/network-tcp-ip/index.ar.md": {
+      "source": "post/network-tcp-ip/index.md",
+      "sourceHash": "a8f6054d70367eff1401148a8c653ac59eb03a9698a2714a8487449e514fc42c",
+      "translationHash": "675ba3e7d3403a180195ecd7ecfe64d8f7edfa8bb0081717e8f8638512217951",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でARPANETの目的と1983年の移行、IPの配送、TCPとUDPの役割、OSIの位置付けを照合。核攻撃を目的としたという説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "TCPのバイトストリーム、IPデータグラム、OSI参照モデルとプロトコル群、エンドツーエンド原則を区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。層数と年を照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のMermaid図でMarkdownの番号付きリストとして解釈されるラベルを修正。Edgeで描画確認し英語図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Internet Societyの歴史資料とRFC 1122、9293を追加。既存の関連記事リンクを保持。"
+        }
+      },
+      "summary": "ARPANETの成立、TCP/IPの配送保証、OSIモデル、エンドツーエンド原則の説明と図のラベルを修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を描画し英語図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/network-tcp-ip/index.de.md": {
+      "source": "post/network-tcp-ip/index.md",
+      "sourceHash": "a8f6054d70367eff1401148a8c653ac59eb03a9698a2714a8487449e514fc42c",
+      "translationHash": "4d63ae820acab6cbaa5892a77fc041af7a3cdf8789273b7488130f07b23355ae",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でARPANETの目的と1983年の移行、IPの配送、TCPとUDPの役割、OSIの位置付けを照合。核攻撃を目的としたという説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "TCPのバイトストリーム、IPデータグラム、OSI参照モデルとプロトコル群、エンドツーエンド原則を区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。層数と年を照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のMermaid図でMarkdownの番号付きリストとして解釈されるラベルを修正。Edgeで描画確認し英語図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Internet Societyの歴史資料とRFC 1122、9293を追加。既存の関連記事リンクを保持。"
+        }
+      },
+      "summary": "ARPANETの成立、TCP/IPの配送保証、OSIモデル、エンドツーエンド原則の説明と図のラベルを修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を描画し英語図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/network-tcp-ip/index.en.md": {
+      "source": "post/network-tcp-ip/index.md",
+      "sourceHash": "a8f6054d70367eff1401148a8c653ac59eb03a9698a2714a8487449e514fc42c",
+      "translationHash": "640e061c4019d7940383f30aec4bb9c62d23ed2cb33bdbbdb4230332b2fbfc3b",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でARPANETの目的と1983年の移行、IPの配送、TCPとUDPの役割、OSIの位置付けを照合。核攻撃を目的としたという説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "TCPのバイトストリーム、IPデータグラム、OSI参照モデルとプロトコル群、エンドツーエンド原則を区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。層数と年を照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のMermaid図でMarkdownの番号付きリストとして解釈されるラベルを修正。Edgeで描画確認し英語図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Internet Societyの歴史資料とRFC 1122、9293を追加。既存の関連記事リンクを保持。"
+        }
+      },
+      "summary": "ARPANETの成立、TCP/IPの配送保証、OSIモデル、エンドツーエンド原則の説明と図のラベルを修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を描画し英語図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/network-tcp-ip/index.es.md": {
+      "source": "post/network-tcp-ip/index.md",
+      "sourceHash": "a8f6054d70367eff1401148a8c653ac59eb03a9698a2714a8487449e514fc42c",
+      "translationHash": "ccee0a79ea2c7d997519eeed81ba1c404b06718f611db77fe08a2e11c7de456c",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でARPANETの目的と1983年の移行、IPの配送、TCPとUDPの役割、OSIの位置付けを照合。核攻撃を目的としたという説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "TCPのバイトストリーム、IPデータグラム、OSI参照モデルとプロトコル群、エンドツーエンド原則を区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。層数と年を照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のMermaid図でMarkdownの番号付きリストとして解釈されるラベルを修正。Edgeで描画確認し英語図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Internet Societyの歴史資料とRFC 1122、9293を追加。既存の関連記事リンクを保持。"
+        }
+      },
+      "summary": "ARPANETの成立、TCP/IPの配送保証、OSIモデル、エンドツーエンド原則の説明と図のラベルを修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を描画し英語図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/network-tcp-ip/index.fr.md": {
+      "source": "post/network-tcp-ip/index.md",
+      "sourceHash": "a8f6054d70367eff1401148a8c653ac59eb03a9698a2714a8487449e514fc42c",
+      "translationHash": "b309dc2fa1f052d8e34f07d5616c6a3c7905157c32218c6b0f20656d0e4b4d3e",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でARPANETの目的と1983年の移行、IPの配送、TCPとUDPの役割、OSIの位置付けを照合。核攻撃を目的としたという説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "TCPのバイトストリーム、IPデータグラム、OSI参照モデルとプロトコル群、エンドツーエンド原則を区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。層数と年を照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のMermaid図でMarkdownの番号付きリストとして解釈されるラベルを修正。Edgeで描画確認し英語図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Internet Societyの歴史資料とRFC 1122、9293を追加。既存の関連記事リンクを保持。"
+        }
+      },
+      "summary": "ARPANETの成立、TCP/IPの配送保証、OSIモデル、エンドツーエンド原則の説明と図のラベルを修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を描画し英語図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/network-tcp-ip/index.hi.md": {
+      "source": "post/network-tcp-ip/index.md",
+      "sourceHash": "a8f6054d70367eff1401148a8c653ac59eb03a9698a2714a8487449e514fc42c",
+      "translationHash": "7ab12ced1033021d3026003c6324d0cf02281d95cbb5d1197324f4460110a93f",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でARPANETの目的と1983年の移行、IPの配送、TCPとUDPの役割、OSIの位置付けを照合。核攻撃を目的としたという説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "TCPのバイトストリーム、IPデータグラム、OSI参照モデルとプロトコル群、エンドツーエンド原則を区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。層数と年を照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のMermaid図でMarkdownの番号付きリストとして解釈されるラベルを修正。Edgeで描画確認し英語図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Internet Societyの歴史資料とRFC 1122、9293を追加。既存の関連記事リンクを保持。"
+        }
+      },
+      "summary": "ARPANETの成立、TCP/IPの配送保証、OSIモデル、エンドツーエンド原則の説明と図のラベルを修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を描画し英語図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/network-tcp-ip/index.id.md": {
+      "source": "post/network-tcp-ip/index.md",
+      "sourceHash": "a8f6054d70367eff1401148a8c653ac59eb03a9698a2714a8487449e514fc42c",
+      "translationHash": "24aec78315c166622967a18f415484bdc7f9fa10e3c35b62ceb2cf3ca135ae77",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でARPANETの目的と1983年の移行、IPの配送、TCPとUDPの役割、OSIの位置付けを照合。核攻撃を目的としたという説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "TCPのバイトストリーム、IPデータグラム、OSI参照モデルとプロトコル群、エンドツーエンド原則を区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。層数と年を照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のMermaid図でMarkdownの番号付きリストとして解釈されるラベルを修正。Edgeで描画確認し英語図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Internet Societyの歴史資料とRFC 1122、9293を追加。既存の関連記事リンクを保持。"
+        }
+      },
+      "summary": "ARPANETの成立、TCP/IPの配送保証、OSIモデル、エンドツーエンド原則の説明と図のラベルを修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を描画し英語図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/network-tcp-ip/index.ko.md": {
+      "source": "post/network-tcp-ip/index.md",
+      "sourceHash": "a8f6054d70367eff1401148a8c653ac59eb03a9698a2714a8487449e514fc42c",
+      "translationHash": "0c4ccdb6ca0fd6bdc2760e05f1e80b6b3ec97d8a6e7161253738e500e0bb7473",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でARPANETの目的と1983年の移行、IPの配送、TCPとUDPの役割、OSIの位置付けを照合。核攻撃を目的としたという説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "TCPのバイトストリーム、IPデータグラム、OSI参照モデルとプロトコル群、エンドツーエンド原則を区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。層数と年を照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のMermaid図でMarkdownの番号付きリストとして解釈されるラベルを修正。Edgeで描画確認し英語図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Internet Societyの歴史資料とRFC 1122、9293を追加。既存の関連記事リンクを保持。"
+        }
+      },
+      "summary": "ARPANETの成立、TCP/IPの配送保証、OSIモデル、エンドツーエンド原則の説明と図のラベルを修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を描画し英語図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/network-tcp-ip/index.pt.md": {
+      "source": "post/network-tcp-ip/index.md",
+      "sourceHash": "a8f6054d70367eff1401148a8c653ac59eb03a9698a2714a8487449e514fc42c",
+      "translationHash": "ba9c4be4e7c053e1bfa2296efdc0b198aea91341de38096849bed96db7fa30cd",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でARPANETの目的と1983年の移行、IPの配送、TCPとUDPの役割、OSIの位置付けを照合。核攻撃を目的としたという説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "TCPのバイトストリーム、IPデータグラム、OSI参照モデルとプロトコル群、エンドツーエンド原則を区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。層数と年を照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のMermaid図でMarkdownの番号付きリストとして解釈されるラベルを修正。Edgeで描画確認し英語図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Internet Societyの歴史資料とRFC 1122、9293を追加。既存の関連記事リンクを保持。"
+        }
+      },
+      "summary": "ARPANETの成立、TCP/IPの配送保証、OSIモデル、エンドツーエンド原則の説明と図のラベルを修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を描画し英語図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/network-tcp-ip/index.ru.md": {
+      "source": "post/network-tcp-ip/index.md",
+      "sourceHash": "a8f6054d70367eff1401148a8c653ac59eb03a9698a2714a8487449e514fc42c",
+      "translationHash": "ae567110a46689749a06850627016222fd71f3a0e099d6eb440ebcf908f6431f",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でARPANETの目的と1983年の移行、IPの配送、TCPとUDPの役割、OSIの位置付けを照合。核攻撃を目的としたという説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "TCPのバイトストリーム、IPデータグラム、OSI参照モデルとプロトコル群、エンドツーエンド原則を区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。層数と年を照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のMermaid図でMarkdownの番号付きリストとして解釈されるラベルを修正。Edgeで描画確認し英語図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Internet Societyの歴史資料とRFC 1122、9293を追加。既存の関連記事リンクを保持。"
+        }
+      },
+      "summary": "ARPANETの成立、TCP/IPの配送保証、OSIモデル、エンドツーエンド原則の説明と図のラベルを修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を描画し英語図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/network-tcp-ip/index.zh-cn.md": {
+      "source": "post/network-tcp-ip/index.md",
+      "sourceHash": "a8f6054d70367eff1401148a8c653ac59eb03a9698a2714a8487449e514fc42c",
+      "translationHash": "4d828bcd38790584240232ee3184913a6e7c3109739146c93c5c3a3c2754d766",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でARPANETの目的と1983年の移行、IPの配送、TCPとUDPの役割、OSIの位置付けを照合。核攻撃を目的としたという説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "TCPのバイトストリーム、IPデータグラム、OSI参照モデルとプロトコル群、エンドツーエンド原則を区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。層数と年を照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のMermaid図でMarkdownの番号付きリストとして解釈されるラベルを修正。Edgeで描画確認し英語図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Internet Societyの歴史資料とRFC 1122、9293を追加。既存の関連記事リンクを保持。"
+        }
+      },
+      "summary": "ARPANETの成立、TCP/IPの配送保証、OSIモデル、エンドツーエンド原則の説明と図のラベルを修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を描画し英語図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/network-tcp-ip/index.zh-tw.md": {
+      "source": "post/network-tcp-ip/index.md",
+      "sourceHash": "a8f6054d70367eff1401148a8c653ac59eb03a9698a2714a8487449e514fc42c",
+      "translationHash": "9db1dfc5e29b86509b451adf1e8960e53378029c505771b103a6f27f3ccc2303",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でARPANETの目的と1983年の移行、IPの配送、TCPとUDPの役割、OSIの位置付けを照合。核攻撃を目的としたという説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "TCPのバイトストリーム、IPデータグラム、OSI参照モデルとプロトコル群、エンドツーエンド原則を区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。層数と年を照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のMermaid図でMarkdownの番号付きリストとして解釈されるラベルを修正。Edgeで描画確認し英語図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Internet Societyの歴史資料とRFC 1122、9293を追加。既存の関連記事リンクを保持。"
+        }
+      },
+      "summary": "ARPANETの成立、TCP/IPの配送保証、OSIモデル、エンドツーエンド原則の説明と図のラベルを修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を描画し英語図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    }
+  }
+}

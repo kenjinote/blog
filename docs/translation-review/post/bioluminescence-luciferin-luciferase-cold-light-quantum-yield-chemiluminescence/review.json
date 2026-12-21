@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/bioluminescence-luciferin-luciferase-cold-light-quantum-yield-chemiluminescence/index.ar.md": {
+      "source": "post/bioluminescence-luciferin-luciferase-cold-light-quantum-yield-chemiluminescence/index.ja.md",
+      "sourceHash": "d6d2e3e9d43caa898e471ee0bc97dfe371c1c2d0723160e19579343567641de6",
+      "translationHash": "b90470c9b98fae1ad49aa82b2105788175956f7ef6b56160c3831db7cc2e5e29",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で熱放射、化学発光、蛍光、生態上の役割、応用の限界を概念レベルで照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "量子収率、発光と蛍光、BRET、黒体の用語と資料を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "光子エネルギーとウィーンの変位則の値・単位を照合。13版で数式をEdge確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはなし。実験手順は扱っていない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "量子収率の論文と海洋生物発光の総説への参照を照合。"
+        }
+      },
+      "summary": "熱放射の尺度、量子収率、海洋での役割、応用の限界を補足。",
+      "limitations": [
+        "Codex (AI) による概念・数式・用語の校閲。実験手順や生物学的ワークフローは対象外。",
+        "ネイティブ言語編集者の確認と公開後確認は未実施。"
+      ]
+    },
+    "post/bioluminescence-luciferin-luciferase-cold-light-quantum-yield-chemiluminescence/index.de.md": {
+      "source": "post/bioluminescence-luciferin-luciferase-cold-light-quantum-yield-chemiluminescence/index.ja.md",
+      "sourceHash": "d6d2e3e9d43caa898e471ee0bc97dfe371c1c2d0723160e19579343567641de6",
+      "translationHash": "a118497b8bf3e4a934428719d7d48f2fae0e5b4c71de2497cb9180fc84dba57d",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で熱放射、化学発光、蛍光、生態上の役割、応用の限界を概念レベルで照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "量子収率、発光と蛍光、BRET、黒体の用語と資料を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "光子エネルギーとウィーンの変位則の値・単位を照合。13版で数式をEdge確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはなし。実験手順は扱っていない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "量子収率の論文と海洋生物発光の総説への参照を照合。"
+        }
+      },
+      "summary": "熱放射の尺度、量子収率、海洋での役割、応用の限界を補足。",
+      "limitations": [
+        "Codex (AI) による概念・数式・用語の校閲。実験手順や生物学的ワークフローは対象外。",
+        "ネイティブ言語編集者の確認と公開後確認は未実施。"
+      ]
+    },
+    "post/bioluminescence-luciferin-luciferase-cold-light-quantum-yield-chemiluminescence/index.en.md": {
+      "source": "post/bioluminescence-luciferin-luciferase-cold-light-quantum-yield-chemiluminescence/index.ja.md",
+      "sourceHash": "d6d2e3e9d43caa898e471ee0bc97dfe371c1c2d0723160e19579343567641de6",
+      "translationHash": "5b54d3b54d3bc38f09f5efa5921b7ba606c6da1554aedc12bcba28f56e588bd2",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で熱放射、化学発光、蛍光、生態上の役割、応用の限界を概念レベルで照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "量子収率、発光と蛍光、BRET、黒体の用語と資料を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "光子エネルギーとウィーンの変位則の値・単位を照合。13版で数式をEdge確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはなし。実験手順は扱っていない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "量子収率の論文と海洋生物発光の総説への参照を照合。"
+        }
+      },
+      "summary": "熱放射の尺度、量子収率、海洋での役割、応用の限界を補足。",
+      "limitations": [
+        "Codex (AI) による概念・数式・用語の校閲。実験手順や生物学的ワークフローは対象外。",
+        "ネイティブ言語編集者の確認と公開後確認は未実施。"
+      ]
+    },
+    "post/bioluminescence-luciferin-luciferase-cold-light-quantum-yield-chemiluminescence/index.es.md": {
+      "source": "post/bioluminescence-luciferin-luciferase-cold-light-quantum-yield-chemiluminescence/index.ja.md",
+      "sourceHash": "d6d2e3e9d43caa898e471ee0bc97dfe371c1c2d0723160e19579343567641de6",
+      "translationHash": "17736eeaa002122d1a471c126e62c87c640c0c2e1c53b56f30fc8b59445dc018",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で熱放射、化学発光、蛍光、生態上の役割、応用の限界を概念レベルで照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "量子収率、発光と蛍光、BRET、黒体の用語と資料を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "光子エネルギーとウィーンの変位則の値・単位を照合。13版で数式をEdge確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはなし。実験手順は扱っていない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "量子収率の論文と海洋生物発光の総説への参照を照合。"
+        }
+      },
+      "summary": "熱放射の尺度、量子収率、海洋での役割、応用の限界を補足。",
+      "limitations": [
+        "Codex (AI) による概念・数式・用語の校閲。実験手順や生物学的ワークフローは対象外。",
+        "ネイティブ言語編集者の確認と公開後確認は未実施。"
+      ]
+    },
+    "post/bioluminescence-luciferin-luciferase-cold-light-quantum-yield-chemiluminescence/index.fr.md": {
+      "source": "post/bioluminescence-luciferin-luciferase-cold-light-quantum-yield-chemiluminescence/index.ja.md",
+      "sourceHash": "d6d2e3e9d43caa898e471ee0bc97dfe371c1c2d0723160e19579343567641de6",
+      "translationHash": "ce758ec38ac66931459320d74ef1d4b388aade180e67bb2f14f3a1c93654b395",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で熱放射、化学発光、蛍光、生態上の役割、応用の限界を概念レベルで照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "量子収率、発光と蛍光、BRET、黒体の用語と資料を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "光子エネルギーとウィーンの変位則の値・単位を照合。13版で数式をEdge確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはなし。実験手順は扱っていない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "量子収率の論文と海洋生物発光の総説への参照を照合。"
+        }
+      },
+      "summary": "熱放射の尺度、量子収率、海洋での役割、応用の限界を補足。",
+      "limitations": [
+        "Codex (AI) による概念・数式・用語の校閲。実験手順や生物学的ワークフローは対象外。",
+        "ネイティブ言語編集者の確認と公開後確認は未実施。"
+      ]
+    },
+    "post/bioluminescence-luciferin-luciferase-cold-light-quantum-yield-chemiluminescence/index.hi.md": {
+      "source": "post/bioluminescence-luciferin-luciferase-cold-light-quantum-yield-chemiluminescence/index.ja.md",
+      "sourceHash": "d6d2e3e9d43caa898e471ee0bc97dfe371c1c2d0723160e19579343567641de6",
+      "translationHash": "2d8e5bd58c041e2f22d2d7c5f2264d1b3778def9e760dd8f65d4bf3496232ac0",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で熱放射、化学発光、蛍光、生態上の役割、応用の限界を概念レベルで照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "量子収率、発光と蛍光、BRET、黒体の用語と資料を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "光子エネルギーとウィーンの変位則の値・単位を照合。13版で数式をEdge確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはなし。実験手順は扱っていない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "量子収率の論文と海洋生物発光の総説への参照を照合。"
+        }
+      },
+      "summary": "熱放射の尺度、量子収率、海洋での役割、応用の限界を補足。",
+      "limitations": [
+        "Codex (AI) による概念・数式・用語の校閲。実験手順や生物学的ワークフローは対象外。",
+        "ネイティブ言語編集者の確認と公開後確認は未実施。"
+      ]
+    },
+    "post/bioluminescence-luciferin-luciferase-cold-light-quantum-yield-chemiluminescence/index.id.md": {
+      "source": "post/bioluminescence-luciferin-luciferase-cold-light-quantum-yield-chemiluminescence/index.ja.md",
+      "sourceHash": "d6d2e3e9d43caa898e471ee0bc97dfe371c1c2d0723160e19579343567641de6",
+      "translationHash": "c56af2621823a116be121afa7890547021d816807d639b19dd27c1c5e9cb580a",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で熱放射、化学発光、蛍光、生態上の役割、応用の限界を概念レベルで照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "量子収率、発光と蛍光、BRET、黒体の用語と資料を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "光子エネルギーとウィーンの変位則の値・単位を照合。13版で数式をEdge確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはなし。実験手順は扱っていない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "量子収率の論文と海洋生物発光の総説への参照を照合。"
+        }
+      },
+      "summary": "熱放射の尺度、量子収率、海洋での役割、応用の限界を補足。",
+      "limitations": [
+        "Codex (AI) による概念・数式・用語の校閲。実験手順や生物学的ワークフローは対象外。",
+        "ネイティブ言語編集者の確認と公開後確認は未実施。"
+      ]
+    },
+    "post/bioluminescence-luciferin-luciferase-cold-light-quantum-yield-chemiluminescence/index.ko.md": {
+      "source": "post/bioluminescence-luciferin-luciferase-cold-light-quantum-yield-chemiluminescence/index.ja.md",
+      "sourceHash": "d6d2e3e9d43caa898e471ee0bc97dfe371c1c2d0723160e19579343567641de6",
+      "translationHash": "5dbb5787d59deab321aaf905cc6a6136023b224916815a1ac957d0dc3dd99002",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で熱放射、化学発光、蛍光、生態上の役割、応用の限界を概念レベルで照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "量子収率、発光と蛍光、BRET、黒体の用語と資料を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "光子エネルギーとウィーンの変位則の値・単位を照合。13版で数式をEdge確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはなし。実験手順は扱っていない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "量子収率の論文と海洋生物発光の総説への参照を照合。"
+        }
+      },
+      "summary": "熱放射の尺度、量子収率、海洋での役割、応用の限界を補足。",
+      "limitations": [
+        "Codex (AI) による概念・数式・用語の校閲。実験手順や生物学的ワークフローは対象外。",
+        "ネイティブ言語編集者の確認と公開後確認は未実施。"
+      ]
+    },
+    "post/bioluminescence-luciferin-luciferase-cold-light-quantum-yield-chemiluminescence/index.pt.md": {
+      "source": "post/bioluminescence-luciferin-luciferase-cold-light-quantum-yield-chemiluminescence/index.ja.md",
+      "sourceHash": "d6d2e3e9d43caa898e471ee0bc97dfe371c1c2d0723160e19579343567641de6",
+      "translationHash": "5c7cf27c6ab008024a3358cf57fb99708d9eff0d53a6c65e2ac0a84a18f0840b",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で熱放射、化学発光、蛍光、生態上の役割、応用の限界を概念レベルで照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "量子収率、発光と蛍光、BRET、黒体の用語と資料を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "光子エネルギーとウィーンの変位則の値・単位を照合。13版で数式をEdge確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはなし。実験手順は扱っていない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "量子収率の論文と海洋生物発光の総説への参照を照合。"
+        }
+      },
+      "summary": "熱放射の尺度、量子収率、海洋での役割、応用の限界を補足。",
+      "limitations": [
+        "Codex (AI) による概念・数式・用語の校閲。実験手順や生物学的ワークフローは対象外。",
+        "ネイティブ言語編集者の確認と公開後確認は未実施。"
+      ]
+    },
+    "post/bioluminescence-luciferin-luciferase-cold-light-quantum-yield-chemiluminescence/index.ru.md": {
+      "source": "post/bioluminescence-luciferin-luciferase-cold-light-quantum-yield-chemiluminescence/index.ja.md",
+      "sourceHash": "d6d2e3e9d43caa898e471ee0bc97dfe371c1c2d0723160e19579343567641de6",
+      "translationHash": "4c5980aee5a4b3b1fff2a233613aa36a792e1d1bb2cf278da5f59d7aa1b1c017",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で熱放射、化学発光、蛍光、生態上の役割、応用の限界を概念レベルで照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "量子収率、発光と蛍光、BRET、黒体の用語と資料を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "光子エネルギーとウィーンの変位則の値・単位を照合。13版で数式をEdge確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはなし。実験手順は扱っていない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "量子収率の論文と海洋生物発光の総説への参照を照合。"
+        }
+      },
+      "summary": "熱放射の尺度、量子収率、海洋での役割、応用の限界を補足。",
+      "limitations": [
+        "Codex (AI) による概念・数式・用語の校閲。実験手順や生物学的ワークフローは対象外。",
+        "ネイティブ言語編集者の確認と公開後確認は未実施。"
+      ]
+    },
+    "post/bioluminescence-luciferin-luciferase-cold-light-quantum-yield-chemiluminescence/index.zh-cn.md": {
+      "source": "post/bioluminescence-luciferin-luciferase-cold-light-quantum-yield-chemiluminescence/index.ja.md",
+      "sourceHash": "d6d2e3e9d43caa898e471ee0bc97dfe371c1c2d0723160e19579343567641de6",
+      "translationHash": "a1449d1073ef7e57a2b44b262a95ab277054c3fa383e13843f19aaf50fbc5a62",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で熱放射、化学発光、蛍光、生態上の役割、応用の限界を概念レベルで照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "量子収率、発光と蛍光、BRET、黒体の用語と資料を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "光子エネルギーとウィーンの変位則の値・単位を照合。13版で数式をEdge確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはなし。実験手順は扱っていない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "量子収率の論文と海洋生物発光の総説への参照を照合。"
+        }
+      },
+      "summary": "熱放射の尺度、量子収率、海洋での役割、応用の限界を補足。",
+      "limitations": [
+        "Codex (AI) による概念・数式・用語の校閲。実験手順や生物学的ワークフローは対象外。",
+        "ネイティブ言語編集者の確認と公開後確認は未実施。"
+      ]
+    },
+    "post/bioluminescence-luciferin-luciferase-cold-light-quantum-yield-chemiluminescence/index.zh-tw.md": {
+      "source": "post/bioluminescence-luciferin-luciferase-cold-light-quantum-yield-chemiluminescence/index.ja.md",
+      "sourceHash": "d6d2e3e9d43caa898e471ee0bc97dfe371c1c2d0723160e19579343567641de6",
+      "translationHash": "c48861cae8d0a057c1d90b452ea7a7a88ac09ac796b062a3ee4b6821e1fd21d2",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で熱放射、化学発光、蛍光、生態上の役割、応用の限界を概念レベルで照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "量子収率、発光と蛍光、BRET、黒体の用語と資料を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "光子エネルギーとウィーンの変位則の値・単位を照合。13版で数式をEdge確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはなし。実験手順は扱っていない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "量子収率の論文と海洋生物発光の総説への参照を照合。"
+        }
+      },
+      "summary": "熱放射の尺度、量子収率、海洋での役割、応用の限界を補足。",
+      "limitations": [
+        "Codex (AI) による概念・数式・用語の校閲。実験手順や生物学的ワークフローは対象外。",
+        "ネイティブ言語編集者の確認と公開後確認は未実施。"
+      ]
+    }
+  }
+}

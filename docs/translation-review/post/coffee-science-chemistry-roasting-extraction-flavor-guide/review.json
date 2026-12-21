@@ -1,0 +1,449 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/coffee-science-chemistry-roasting-extraction-flavor-guide/index.ar.md": {
+      "source": "post/coffee-science-chemistry-roasting-extraction-flavor-guide/index.ja.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "491d992e36693e3cc312a1a22dfb7f588bb62642e655a927fe6c6210bb46dd1e",
+      "translationHash": "a4c3b7fb05f92ee69cad3f4a3d86e924afbab8ca2b4c81c4d8e91d7e10ef9d80",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all 10 chapters and 24 subsections. Restored the missing Arabica/Canephora composition coverage and roast-transition context. Qualified source claims whose sensory or roast ranges are not universal. Preserved the Arabic section that scopes SCA water guidance to historical published specifications."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Arabic coffee-processing, roasting, extraction, water-chemistry and sensory terminology, including Arabica/Canephora, TDS/EY, first crack, SCA and WCR."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 20 displayed equations in the source and Arabic article; counts and intended relationships match. Reviewed symbols and units in context."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared Mermaid diagrams statically: source has 9 and Arabic has 10 because one combined grind/flow concept is split into two. No executable code samples. Mermaid rendering was not performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The Japanese source has no external URLs. Checked 9 unique reference URLs in Arabic for relevance and available bibliographic metadata; scholarly references were added for green-coffee composition, roast porosity and aroma thresholds. Some publisher pages were not fully accessible in the browsing environment."
+        }
+      },
+      "summary": "Revised Arabic coverage to restore omitted composition data and roast-transition context; added evidence-backed reference tables and citations; qualified values that depend on sample or measurement conditions. The historical scope of SCA water guidance is made explicit instead of presenting the source table as a current universal specification.",
+      "limitations": [
+        "Reviewer was Codex (AI), not a native Arabic subject-matter editor.",
+        "No Hugo build, visual/browser rendering, deployment or post-publication check was performed.",
+        "Specialized Arabic wording and composition ranges should receive domain-editor confirmation before publication.",
+        "Some academic publisher pages could not be fully opened; citations were checked against indexed bibliographic information and accessible content."
+      ]
+    },
+    "post/coffee-science-chemistry-roasting-extraction-flavor-guide/index.de.md": {
+      "source": "post/coffee-science-chemistry-roasting-extraction-flavor-guide/index.ja.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "491d992e36693e3cc312a1a22dfb7f588bb62642e655a927fe6c6210bb46dd1e",
+      "translationHash": "74aad90881379e0a665261b54d59afdeb71bb1b914bc49deaf8a1b76c034b72a",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Reworked the incomplete German article to cover all 10 source chapters and 24 subsections. Compared the core concepts in each section, restored omitted process, extraction, measurement, water and sensory coverage, and qualified unsupported universal claims about roast stages, extraction phases and taste."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked German technical terms for coffee anatomy, fermentation, heat transfer, roast development, porous flow, diffusion, TDS/EY, water chemistry and sensory perception; retained established abbreviations where useful."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Matched all 20 displayed equations to the Japanese source and checked variable roles, operators and units in context."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared diagrams statically. The Japanese source has 9 Mermaid diagrams and German has 12; German adds three explanatory diagrams. There are no executable code samples. Browser rendering was not performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The Japanese source has no external URLs. Checked the 8 unique German references and their relevance using available publisher/index metadata, including the historical 2009 water specification and the coffee aroma-threshold review."
+        }
+      },
+      "summary": "Replaced the partial German text with a complete 10-chapter, 24-subsection translation. Restored all 20 equations, added explanatory diagrams and references, and scoped claims whose numeric values depend on sample, process or measurement conditions. The SCA water section is explicitly historical rather than described as a current universal standard.",
+      "limitations": [
+        "Reviewer was Codex (AI); German idiom and specialist terminology have not been signed off by a native-language coffee editor.",
+        "No site build, rendered browser review, deployment or post-publication check was performed.",
+        "Several detailed assertions in the Japanese source are intentionally summarized or qualified where they were not universal or were unsupported by the references available during review.",
+        "Some academic publisher pages were not fully accessible; citation identities and available bibliographic/index data were checked."
+      ]
+    },
+    "post/coffee-science-chemistry-roasting-extraction-flavor-guide/index.en.md": {
+      "source": "post/coffee-science-chemistry-roasting-extraction-flavor-guide/index.ja.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "491d992e36693e3cc312a1a22dfb7f588bb62642e655a927fe6c6210bb46dd1e",
+      "translationHash": "71d7343e70df6b732ed5e347a225ff2b774bc4cad1bf47c1d069460cc8c60688",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all 10 chapters and 24 subsections. Preserved the article scope and 20 mathematical relationships while correcting unsupported universal claims about roasting stages, first-crack pressure, fermentation outcomes, extraction timelines, sensory thresholds and water standards. Historical 2009 SCAA water values are labeled as historical guidance."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked English coffee-processing, heat-transfer, roast, extraction, water-chemistry and sensory terminology, including TDS/EY, RoR/DTR, first crack, SCA and WCR."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 20 displayed equations with the Japanese article and checked variable roles and units in context. Formula count remains 20."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically checked all 9 Mermaid diagrams; count matches the Japanese source. There are no executable code samples. Diagram rendering was not performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The Japanese source has no external URLs. Checked 9 unique English reference URLs for relevance and available bibliographic metadata, including the official historical water document and research reviews for aroma thresholds, green coffee composition, and roasting structure."
+        }
+      },
+      "summary": "Proofread and corrected the complete English article against the current Japanese source. Replaced misleading current-standard language for water specifications, corrected representative odor-threshold values, qualified process-dependent numeric and sensory claims, and added references. This record applies only to the exact source and translation hashes above.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native English coffee-science editor signed off.",
+        "No Hugo build, rendered browser review, deployment, or post-publication check was performed.",
+        "Several detailed source claims are intentionally qualified or summarized because process and measurement conditions vary; this was not a systematic review of all coffee-science literature.",
+        "Some academic pages were not fully accessible; link identities and available bibliographic/index metadata were checked."
+      ]
+    },
+    "post/coffee-science-chemistry-roasting-extraction-flavor-guide/index.es.md": {
+      "source": "post/coffee-science-chemistry-roasting-extraction-flavor-guide/index.ja.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "491d992e36693e3cc312a1a22dfb7f588bb62642e655a927fe6c6210bb46dd1e",
+      "translationHash": "ff5cb38f87752915a5ed04d34114561453aee6bf2c42ae1155729cdd871020d0",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Reworked the incomplete Spanish article to cover all 10 source chapters and 24 subsections. Restored missing technical scope, checked all 20 mathematical relationships, and qualified process-dependent claims about fermentation, roasting, extraction, sensory outcomes, and historical water recommendations."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Spanish terminology for fruit anatomy, washed/natural processing, anaerobic fermentation, heat transfer, roasting metrics, Darcy flow, Fick diffusion, TDS/EY, water chemistry and sensory perception."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 20 displayed equations with the Japanese source and reviewed variables and units in context; the equation count matches."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared Mermaid diagrams statically. Spanish has 11 diagrams versus 9 in the Japanese source because it adds explanatory diagrams. No executable code examples; visual Mermaid rendering was not performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The Japanese source has no external URLs. Checked 9 unique Spanish reference destinations for topical relevance and available bibliographic metadata, including reviews on green-coffee composition and odor thresholds, the 2009 water specification, and SCA guidance."
+        }
+      },
+      "summary": "Replaced the partial Spanish text with a complete article covering the full chapter structure, equations, processing, roasting, extraction, measurement, water chemistry and sensory topics. Added sourced tables and references, and qualified ranges that vary by material or method.",
+      "limitations": [
+        "Reviewer was Codex (AI); Spanish idiom and technical vocabulary have not been confirmed by a native-speaking coffee-science editor.",
+        "No Hugo build, rendered-page/browser review, deployment or post-publication check was performed.",
+        "Some source rhetoric and numeric claims are summarized or qualified where conditions vary; this was not a systematic literature review.",
+        "Some academic pages were not fully accessible; available bibliographic and indexed content was checked."
+      ]
+    },
+    "post/coffee-science-chemistry-roasting-extraction-flavor-guide/index.fr.md": {
+      "source": "post/coffee-science-chemistry-roasting-extraction-flavor-guide/index.ja.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "491d992e36693e3cc312a1a22dfb7f588bb62642e655a927fe6c6210bb46dd1e",
+      "translationHash": "a29d88f11e617a8ee652c3f83a1b3ea0bb2a83f0848762fa7c591731c55a7672",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Replaced the partial French article with full coverage of all 10 source chapters and 24 subsections. Restored the omitted technical topics and reviewed the intended relationships in all 20 displayed equations. Qualified ranges and sensory assertions that depend on processing or measurement."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked French terminology for cherry anatomy, post-harvest processing, fermentation, heat transfer, roast metrics, porous flow, diffusion, TDS/EY, water chemistry and sensory perception."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 20 displayed equations against the Japanese source and reviewed notation and units in context; equation count matches."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared Mermaid diagrams statically: French has 11 and the Japanese source has 9; French adds explanatory diagrams. No executable code samples. Mermaid rendering was not performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The Japanese source has no external URLs. Checked the 9 unique French reference destinations for subject relevance and available bibliographic metadata, including green-coffee composition, aroma thresholds, and the historical SCAA water document."
+        }
+      },
+      "summary": "Rebuilt the French article from its incomplete seven-chapter version into a complete 10-chapter, 24-subsection text. Restored the mathematical, process, extraction, water-chemistry and sensory coverage, added references, and qualified claims that are not universal.",
+      "limitations": [
+        "Reviewer was Codex (AI); French style and specialist terminology have not been confirmed by a native-speaking coffee-science editor.",
+        "No Hugo build, rendered browser review, deployment, or post-publication check was performed.",
+        "Some assertions in the Japanese source were summarized or qualified where values depend on material, process or measurement; this was not a systematic literature review.",
+        "Some publisher pages were not fully accessible; available bibliographic and indexed material was checked."
+      ]
+    },
+    "post/coffee-science-chemistry-roasting-extraction-flavor-guide/index.hi.md": {
+      "source": "post/coffee-science-chemistry-roasting-extraction-flavor-guide/index.ja.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "491d992e36693e3cc312a1a22dfb7f588bb62642e655a927fe6c6210bb46dd1e",
+      "translationHash": "3058ef27a0c08b5096fef96072f5860360e0710cf36644c389f13e1530cfb684",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Replaced the incomplete Hindi article with full coverage of all 10 source chapters and 24 subsections. Restored the processing, roasting, extraction, measurement, water, and sensory material and compared all 20 displayed equations."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Hindi technical terminology for coffee anatomy and processing, fermentation, heat transfer, roast metrics, porous flow, diffusion, TDS/EY, water chemistry and sensory perception; retained common scientific abbreviations."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the 20 displayed formulas to the Japanese source and reviewed their variables and units in context. Counts match."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared Mermaid diagrams statically: Hindi has 11 diagrams versus 9 in the source, adding explanatory flows. No executable code examples. Visual rendering was not performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The Japanese source has no external URLs. Checked 9 unique Hindi reference destinations for subject relevance and available bibliographic information, including composition, aroma-threshold and historical water-standard sources."
+        }
+      },
+      "summary": "Rebuilt the Hindi article from a substantially abbreviated draft into a complete translation covering the source structure and mathematical scope. Added qualified tables and references; marked process-dependent values as approximate rather than universal.",
+      "limitations": [
+        "Reviewer was Codex (AI); Hindi style and technical terms have not been reviewed by a native-speaking coffee-science editor.",
+        "No Hugo build, browser rendering, deployment, or post-publication check was performed.",
+        "Some source claims are summarized or qualified where results depend on the coffee, process or measurement; this was not a systematic literature review.",
+        "Some publisher pages were not fully accessible; available bibliographic and indexed data were checked."
+      ]
+    },
+    "post/coffee-science-chemistry-roasting-extraction-flavor-guide/index.id.md": {
+      "source": "post/coffee-science-chemistry-roasting-extraction-flavor-guide/index.ja.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "491d992e36693e3cc312a1a22dfb7f588bb62642e655a927fe6c6210bb46dd1e",
+      "translationHash": "97dec0fa129911d18d8366206b2a0b5c3c6ce83604c28415a7997a5251784556",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Replaced the incomplete Indonesian article with the full 10-chapter, 24-subsection scope. Restored processing, roasting, extraction, water and sensory topics and checked the intended relationships in all 20 displayed equations."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Indonesian terminology for coffee anatomy and processing, fermentation, heat transfer, roast metrics, porous flow, diffusion, TDS/EY, water chemistry and sensory perception."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 20 displayed equations against the Japanese source and reviewed variables and units in context; the equation count matches."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared Mermaid diagrams: Indonesian has 11 and the source has 9, adding explanatory flows. No executable code. Visual rendering was not performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The Japanese source contains no external URLs. Checked the 9 unique Indonesian reference destinations for relevance and available bibliographic information, including composition and aroma reviews and the historical water specification."
+        }
+      },
+      "summary": "Rebuilt the abbreviated Indonesian text into a full translation of all source chapters and equations. Added cited reference tables and clarified that process and measurement ranges are approximate rather than universal.",
+      "limitations": [
+        "Reviewer was Codex (AI); Indonesian language and specialist terminology have not been confirmed by a native-speaking coffee-science editor.",
+        "No Hugo build, rendered browser review, deployment or post-publication check was performed.",
+        "Some source descriptions are summarized or qualified because results depend on coffee, process and measurement; this was not a systematic literature review.",
+        "Some publisher pages were not fully accessible; bibliographic identity and available indexed information were checked."
+      ]
+    },
+    "post/coffee-science-chemistry-roasting-extraction-flavor-guide/index.ko.md": {
+      "source": "post/coffee-science-chemistry-roasting-extraction-flavor-guide/index.ja.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "491d992e36693e3cc312a1a22dfb7f588bb62642e655a927fe6c6210bb46dd1e",
+      "translationHash": "df8606f410ea5bd3b3bf21d485f2f48bfa80a6a880a849e53c15129ecdd81964",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Rebuilt the abbreviated Korean article to cover all 10 source chapters and 24 subsections, restoring processing, roasting, extraction, measurement, water and sensory topics. Compared all 20 displayed equations and qualified variable process claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Korean terms for coffee anatomy, processing, fermentation, heat transfer, roast metrics, porous flow, diffusion, TDS/EY, water chemistry and sensory perception."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the 20 displayed formulas against the Japanese source and checked notation and units in context; counts match."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared Mermaid diagrams statically: Korean has 11 diagrams and the source has 9; Korean includes additional explanatory flows. No executable code. Visual rendering was not performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The Japanese source has no external URLs. Checked 9 unique Korean reference URLs for topical relevance and available bibliographic information, including composition, aroma-threshold and historical water-standard sources."
+        }
+      },
+      "summary": "Replaced the incomplete Korean draft with a full article matching the source chapter and equation coverage. Added evidence-linked ranges, clarified historical water guidance, and qualified values dependent on the bean and measurement conditions.",
+      "limitations": [
+        "Reviewer was Codex (AI); Korean language and specialist terminology have not been reviewed by a native-speaking coffee-science editor.",
+        "No Hugo build, browser rendering, deployment or post-publication check was performed.",
+        "Some detailed source claims are summarized or qualified where results vary by process and measurement; this was not a systematic literature review.",
+        "Some publisher pages were not fully accessible; bibliographic identity and available indexed information were checked."
+      ]
+    },
+    "post/coffee-science-chemistry-roasting-extraction-flavor-guide/index.pt.md": {
+      "source": "post/coffee-science-chemistry-roasting-extraction-flavor-guide/index.ja.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "491d992e36693e3cc312a1a22dfb7f588bb62642e655a927fe6c6210bb46dd1e",
+      "translationHash": "7e1f26e79f8e759dff00d8f64984aae4e3033f466d4025600f150ace342b6b6e",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Replaced the abbreviated Portuguese text with all 10 source chapters and 24 subsections, restoring omitted process, roasting, extraction, measurement, water and sensory content. Compared all 20 displayed equations and qualified claims that depend on process or measurement."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Portuguese technical terminology for coffee anatomy, processing and fermentation, heat transfer, roast metrics, porous flow, diffusion, TDS/EY, water chemistry and sensory perception."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 20 displayed equations against the Japanese source and reviewed variables and units in context; counts match."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared Mermaid diagrams statically: Portuguese has 11 and the Japanese source has 9, adding explanatory flows. No executable code samples. Rendering was not performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The Japanese source has no external URLs. Checked 9 unique Portuguese reference destinations for relevance and available bibliographic metadata, including the historical water specification and coffee aroma review."
+        }
+      },
+      "summary": "Rebuilt the incomplete Portuguese article to cover the full source structure and equations. Added references for composition, roasting, extraction and sensory claims, and marked ranges as approximate where they vary by sample or method.",
+      "limitations": [
+        "Reviewer was Codex (AI); Portuguese idiom and specialist terms have not been checked by a native-speaking coffee-science editor.",
+        "No Hugo build, rendered browser review, deployment or post-publication verification was performed.",
+        "Some source claims are summarized or qualified where results vary by coffee, processing or measurement; this was not a systematic literature review.",
+        "Some publisher pages were not fully accessible; available bibliographic and indexed information was checked."
+      ]
+    },
+    "post/coffee-science-chemistry-roasting-extraction-flavor-guide/index.ru.md": {
+      "source": "post/coffee-science-chemistry-roasting-extraction-flavor-guide/index.ja.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "491d992e36693e3cc312a1a22dfb7f588bb62642e655a927fe6c6210bb46dd1e",
+      "translationHash": "efa422cabacd565451ecd01a2d3c2fb2fe3e5a2d8c065cedea21d93cd819f325",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Rebuilt the abbreviated Russian draft to cover all 10 source chapters and 24 subsections. Restored omitted processing, roasting, extraction, water and sensory coverage. Compared all 20 displayed equations and qualified non-universal process claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Russian terms for coffee anatomy, processing, fermentation, heat transfer, roast metrics, porous flow, diffusion, TDS/EY, water chemistry and sensory perception."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 20 displayed equations with the Japanese source and reviewed variable roles and units in context; counts match."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared Mermaid diagrams statically: Russian has 11 diagrams and the source has 9, with added explanatory flows. No executable code. Rendering was not performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The Japanese source has no external URLs. Checked 9 unique Russian reference destinations for relevance and available bibliographic metadata, including the composition, aroma-threshold and historical water sources."
+        }
+      },
+      "summary": "Replaced the incomplete Russian article with a full article aligned to the source structure and equations. Added sourced references and tables, and presented process-sensitive values as approximate rather than universal.",
+      "limitations": [
+        "Reviewer was Codex (AI); Russian style and specialized coffee-science terminology have not been reviewed by a native-speaking editor.",
+        "No Hugo build, browser rendering, deployment or post-publication check was performed.",
+        "Some source claims were summarized or qualified where results vary by coffee, process or measurement; this was not a systematic literature review.",
+        "Some publisher pages were not fully accessible; the bibliographic identity and available indexed information were checked."
+      ]
+    },
+    "post/coffee-science-chemistry-roasting-extraction-flavor-guide/index.zh-cn.md": {
+      "source": "post/coffee-science-chemistry-roasting-extraction-flavor-guide/index.ja.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "491d992e36693e3cc312a1a22dfb7f588bb62642e655a927fe6c6210bb46dd1e",
+      "translationHash": "119c3998f18218a4eb2832d19c660fb7389637e2896f38dba52ed33d9ac38b94",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Rebuilt the abbreviated Simplified Chinese draft to cover all 10 source chapters and 24 subsections. Restored omitted technical content and compared all 20 displayed equations; process-dependent roast, fermentation, extraction, water and sensory statements are qualified."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Simplified Chinese terms for coffee-fruit anatomy, processing, fermentation, heat transfer, roast metrics, Darcy flow, Fick diffusion, TDS/EY, water chemistry and sensory perception. Corrected trigonelline to the established Chinese term 葫芦巴碱."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 20 displayed equations with the Japanese source and reviewed variables and units in context; counts match."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared Mermaid diagrams statically: Simplified Chinese has 11 diagrams versus 9 in the source, with added explanatory flows. No executable code examples; rendering was not performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The Japanese source has no external URLs. Checked 9 unique Simplified Chinese reference destinations for topical relevance and available bibliographic metadata, including the historical SCAA water document and aroma-threshold review."
+        }
+      },
+      "summary": "Expanded the incomplete Simplified Chinese version to the full article structure and equation coverage, added cited tables and references, and described historical water specifications and measurement-dependent values with appropriate scope. The trigonelline name was corrected to standard Chinese terminology.",
+      "limitations": [
+        "Reviewer was Codex (AI); Simplified Chinese style and technical terms have not been confirmed by a native-speaking coffee-science editor.",
+        "No Hugo build, rendered browser review, deployment or post-publication check was performed.",
+        "Some source claims are summarized or qualified where results depend on the material, process or method; this was not a systematic literature review.",
+        "Some academic pages were not fully accessible; bibliographic identity and available indexed material were checked."
+      ]
+    },
+    "post/coffee-science-chemistry-roasting-extraction-flavor-guide/index.zh-tw.md": {
+      "source": "post/coffee-science-chemistry-roasting-extraction-flavor-guide/index.ja.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "491d992e36693e3cc312a1a22dfb7f588bb62642e655a927fe6c6210bb46dd1e",
+      "translationHash": "01eac6e6dc7326769153e632505919b300a94abb1ef361a8ba4a80fcda4c550c",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Localized the complete Simplified Chinese article, previously compared with the Japanese source, into Traditional Chinese for Taiwan. Confirmed all 10 chapters, 24 subsections and 20 equations remain present after conversion; reviewed the converted technical terms and key descriptions."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed OpenCC s2twp output for Traditional Chinese/Taiwan usage, including coffee processing, roasting, extraction, water chemistry, sensory terms and the corrected trigonelline term 葫蘆巴鹼."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Confirmed all 20 displayed equations were preserved from the reviewed Simplified Chinese version and match the Japanese source relationships and notation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Confirmed all 11 Mermaid diagrams remain intact after script conversion; the Japanese source has 9. There is no executable code. Rendering was not performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The Japanese source has no external URLs. Confirmed the 9 unique reference URLs were preserved unchanged from the reviewed Simplified Chinese version; their relevance and available bibliographic metadata were checked."
+        }
+      },
+      "summary": "Created and reviewed a Traditional Chinese (Taiwan) version from the corrected and fully reviewed Simplified Chinese article, preserving the complete article structure, equations, diagrams and references. Applied Taiwan-script conversion and checked key terminology.",
+      "limitations": [
+        "Reviewer was Codex (AI); Traditional Chinese style and specialist vocabulary have not been reviewed by a native-speaking coffee-science editor.",
+        "Conversion used OpenCC s2twp followed by targeted terminology and metadata review; no independent human translation pass was performed.",
+        "No Hugo build, rendered browser review, deployment or post-publication check was performed.",
+        "Some academic pages were not fully accessible; bibliographic identity and available indexed content were checked."
+      ]
+    }
+  }
+}

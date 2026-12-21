@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/rubiks-cube-solution-algorithms/index.ar.md": {
+      "source": "post/rubiks-cube-solution-algorithms/index.md",
+      "sourceHash": "08ccda96ec8a9430d623e821f8ca26a05105facbfb0bd9d4e52f8a8351f33d78",
+      "translationHash": "681fde2fcf27d9fa56f83d42084ea6667e26a9e44e12e403f501be40e4458f23",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の主要な状態数、解法、歴史、計算機証明を照合。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "置換の偶奇、群の単位元、CFOP、半回転尺度を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "角と辺の置換の偶奇一致、向きの制約、状態数を再計算。20手は半回転尺度であると明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "記事内に実行コードはありません。既存の回転シミュレーションと状態数の検査を実行。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Cube20とビンガムトン大学の資料はHTTP 200。CFOPの資料も参照。13版の数式をEdgeで描画。"
+        }
+      },
+      "summary": "状態数の偶奇条件と群の単位元を修正。CFOPの割合の断定を除き、20手の尺度と計算機証明を明記。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/rubiks-cube-solution-algorithms/index.de.md": {
+      "source": "post/rubiks-cube-solution-algorithms/index.md",
+      "sourceHash": "08ccda96ec8a9430d623e821f8ca26a05105facbfb0bd9d4e52f8a8351f33d78",
+      "translationHash": "94ec7082a23029ad14bd719296f577246eceab7e6200504ad99da45e2aa35960",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の主要な状態数、解法、歴史、計算機証明を照合。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "置換の偶奇、群の単位元、CFOP、半回転尺度を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "角と辺の置換の偶奇一致、向きの制約、状態数を再計算。20手は半回転尺度であると明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "記事内に実行コードはありません。既存の回転シミュレーションと状態数の検査を実行。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Cube20とビンガムトン大学の資料はHTTP 200。CFOPの資料も参照。13版の数式をEdgeで描画。"
+        }
+      },
+      "summary": "状態数の偶奇条件と群の単位元を修正。CFOPの割合の断定を除き、20手の尺度と計算機証明を明記。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/rubiks-cube-solution-algorithms/index.en.md": {
+      "source": "post/rubiks-cube-solution-algorithms/index.md",
+      "sourceHash": "08ccda96ec8a9430d623e821f8ca26a05105facbfb0bd9d4e52f8a8351f33d78",
+      "translationHash": "605f8e10c7fa2212689d74ee0c505861bd0dabebe248d7f787ce9d420dee9e70",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の主要な状態数、解法、歴史、計算機証明を照合。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "置換の偶奇、群の単位元、CFOP、半回転尺度を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "角と辺の置換の偶奇一致、向きの制約、状態数を再計算。20手は半回転尺度であると明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "記事内に実行コードはありません。既存の回転シミュレーションと状態数の検査を実行。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Cube20とビンガムトン大学の資料はHTTP 200。CFOPの資料も参照。13版の数式をEdgeで描画。"
+        }
+      },
+      "summary": "状態数の偶奇条件と群の単位元を修正。CFOPの割合の断定を除き、20手の尺度と計算機証明を明記。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/rubiks-cube-solution-algorithms/index.es.md": {
+      "source": "post/rubiks-cube-solution-algorithms/index.md",
+      "sourceHash": "08ccda96ec8a9430d623e821f8ca26a05105facbfb0bd9d4e52f8a8351f33d78",
+      "translationHash": "61ffe4782ef9935aa1dcfdc9eb86b7956ebe792efa02666e039974c07393d83f",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の主要な状態数、解法、歴史、計算機証明を照合。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "置換の偶奇、群の単位元、CFOP、半回転尺度を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "角と辺の置換の偶奇一致、向きの制約、状態数を再計算。20手は半回転尺度であると明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "記事内に実行コードはありません。既存の回転シミュレーションと状態数の検査を実行。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Cube20とビンガムトン大学の資料はHTTP 200。CFOPの資料も参照。13版の数式をEdgeで描画。"
+        }
+      },
+      "summary": "状態数の偶奇条件と群の単位元を修正。CFOPの割合の断定を除き、20手の尺度と計算機証明を明記。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/rubiks-cube-solution-algorithms/index.fr.md": {
+      "source": "post/rubiks-cube-solution-algorithms/index.md",
+      "sourceHash": "08ccda96ec8a9430d623e821f8ca26a05105facbfb0bd9d4e52f8a8351f33d78",
+      "translationHash": "827617dbc0b641b647d6317bb0e2aba1f757dfafa3c5ff6d4405de4ebd40b85a",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の主要な状態数、解法、歴史、計算機証明を照合。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "置換の偶奇、群の単位元、CFOP、半回転尺度を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "角と辺の置換の偶奇一致、向きの制約、状態数を再計算。20手は半回転尺度であると明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "記事内に実行コードはありません。既存の回転シミュレーションと状態数の検査を実行。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Cube20とビンガムトン大学の資料はHTTP 200。CFOPの資料も参照。13版の数式をEdgeで描画。"
+        }
+      },
+      "summary": "状態数の偶奇条件と群の単位元を修正。CFOPの割合の断定を除き、20手の尺度と計算機証明を明記。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/rubiks-cube-solution-algorithms/index.hi.md": {
+      "source": "post/rubiks-cube-solution-algorithms/index.md",
+      "sourceHash": "08ccda96ec8a9430d623e821f8ca26a05105facbfb0bd9d4e52f8a8351f33d78",
+      "translationHash": "dbbbf1fe551aa2572e2ab9d4c71bc3823dccaba06706fe87749dcb1481741bfe",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の主要な状態数、解法、歴史、計算機証明を照合。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "置換の偶奇、群の単位元、CFOP、半回転尺度を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "角と辺の置換の偶奇一致、向きの制約、状態数を再計算。20手は半回転尺度であると明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "記事内に実行コードはありません。既存の回転シミュレーションと状態数の検査を実行。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Cube20とビンガムトン大学の資料はHTTP 200。CFOPの資料も参照。13版の数式をEdgeで描画。"
+        }
+      },
+      "summary": "状態数の偶奇条件と群の単位元を修正。CFOPの割合の断定を除き、20手の尺度と計算機証明を明記。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/rubiks-cube-solution-algorithms/index.id.md": {
+      "source": "post/rubiks-cube-solution-algorithms/index.md",
+      "sourceHash": "08ccda96ec8a9430d623e821f8ca26a05105facbfb0bd9d4e52f8a8351f33d78",
+      "translationHash": "ed0051529d27fc55fb9d76a023e22138f7e8ed6033c9db7b78a2546802335136",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の主要な状態数、解法、歴史、計算機証明を照合。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "置換の偶奇、群の単位元、CFOP、半回転尺度を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "角と辺の置換の偶奇一致、向きの制約、状態数を再計算。20手は半回転尺度であると明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "記事内に実行コードはありません。既存の回転シミュレーションと状態数の検査を実行。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Cube20とビンガムトン大学の資料はHTTP 200。CFOPの資料も参照。13版の数式をEdgeで描画。"
+        }
+      },
+      "summary": "状態数の偶奇条件と群の単位元を修正。CFOPの割合の断定を除き、20手の尺度と計算機証明を明記。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/rubiks-cube-solution-algorithms/index.ko.md": {
+      "source": "post/rubiks-cube-solution-algorithms/index.md",
+      "sourceHash": "08ccda96ec8a9430d623e821f8ca26a05105facbfb0bd9d4e52f8a8351f33d78",
+      "translationHash": "6d0b3e2bf816a1e6aa448fbe5fcf348eefc0ea7040cce6c900b4fb005aebec10",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の主要な状態数、解法、歴史、計算機証明を照合。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "置換の偶奇、群の単位元、CFOP、半回転尺度を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "角と辺の置換の偶奇一致、向きの制約、状態数を再計算。20手は半回転尺度であると明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "記事内に実行コードはありません。既存の回転シミュレーションと状態数の検査を実行。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Cube20とビンガムトン大学の資料はHTTP 200。CFOPの資料も参照。13版の数式をEdgeで描画。"
+        }
+      },
+      "summary": "状態数の偶奇条件と群の単位元を修正。CFOPの割合の断定を除き、20手の尺度と計算機証明を明記。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/rubiks-cube-solution-algorithms/index.pt.md": {
+      "source": "post/rubiks-cube-solution-algorithms/index.md",
+      "sourceHash": "08ccda96ec8a9430d623e821f8ca26a05105facbfb0bd9d4e52f8a8351f33d78",
+      "translationHash": "36c00af0e9a1bd673bcf3f32f093e8a48d8549098d16a610c66c36a1bb3003dd",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の主要な状態数、解法、歴史、計算機証明を照合。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "置換の偶奇、群の単位元、CFOP、半回転尺度を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "角と辺の置換の偶奇一致、向きの制約、状態数を再計算。20手は半回転尺度であると明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "記事内に実行コードはありません。既存の回転シミュレーションと状態数の検査を実行。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Cube20とビンガムトン大学の資料はHTTP 200。CFOPの資料も参照。13版の数式をEdgeで描画。"
+        }
+      },
+      "summary": "状態数の偶奇条件と群の単位元を修正。CFOPの割合の断定を除き、20手の尺度と計算機証明を明記。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/rubiks-cube-solution-algorithms/index.ru.md": {
+      "source": "post/rubiks-cube-solution-algorithms/index.md",
+      "sourceHash": "08ccda96ec8a9430d623e821f8ca26a05105facbfb0bd9d4e52f8a8351f33d78",
+      "translationHash": "7024114505c01b07b1f295286a6fbc1410c5fe2fee912aafb3953d42296de603",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の主要な状態数、解法、歴史、計算機証明を照合。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "置換の偶奇、群の単位元、CFOP、半回転尺度を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "角と辺の置換の偶奇一致、向きの制約、状態数を再計算。20手は半回転尺度であると明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "記事内に実行コードはありません。既存の回転シミュレーションと状態数の検査を実行。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Cube20とビンガムトン大学の資料はHTTP 200。CFOPの資料も参照。13版の数式をEdgeで描画。"
+        }
+      },
+      "summary": "状態数の偶奇条件と群の単位元を修正。CFOPの割合の断定を除き、20手の尺度と計算機証明を明記。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/rubiks-cube-solution-algorithms/index.zh-cn.md": {
+      "source": "post/rubiks-cube-solution-algorithms/index.md",
+      "sourceHash": "08ccda96ec8a9430d623e821f8ca26a05105facbfb0bd9d4e52f8a8351f33d78",
+      "translationHash": "83ac4302b6498c2a4038584d2797c0705cb15ae48e72cab08469aef85e461393",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の主要な状態数、解法、歴史、計算機証明を照合。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "置換の偶奇、群の単位元、CFOP、半回転尺度を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "角と辺の置換の偶奇一致、向きの制約、状態数を再計算。20手は半回転尺度であると明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "記事内に実行コードはありません。既存の回転シミュレーションと状態数の検査を実行。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Cube20とビンガムトン大学の資料はHTTP 200。CFOPの資料も参照。13版の数式をEdgeで描画。"
+        }
+      },
+      "summary": "状態数の偶奇条件と群の単位元を修正。CFOPの割合の断定を除き、20手の尺度と計算機証明を明記。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/rubiks-cube-solution-algorithms/index.zh-tw.md": {
+      "source": "post/rubiks-cube-solution-algorithms/index.md",
+      "sourceHash": "08ccda96ec8a9430d623e821f8ca26a05105facbfb0bd9d4e52f8a8351f33d78",
+      "translationHash": "c6e8855e9d5a769782b28b77e3bec71700b7841a0126a8b05d044e048e3f9974",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の主要な状態数、解法、歴史、計算機証明を照合。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "置換の偶奇、群の単位元、CFOP、半回転尺度を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "角と辺の置換の偶奇一致、向きの制約、状態数を再計算。20手は半回転尺度であると明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "記事内に実行コードはありません。既存の回転シミュレーションと状態数の検査を実行。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Cube20とビンガムトン大学の資料はHTTP 200。CFOPの資料も参照。13版の数式をEdgeで描画。"
+        }
+      },
+      "summary": "状態数の偶奇条件と群の単位元を修正。CFOPの割合の断定を除き、20手の尺度と計算機証明を明記。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    }
+  }
+}

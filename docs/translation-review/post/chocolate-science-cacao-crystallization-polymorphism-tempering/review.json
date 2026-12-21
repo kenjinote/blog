@@ -1,0 +1,449 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/chocolate-science-cacao-crystallization-polymorphism-tempering/index.ar.md": {
+      "source": "post/chocolate-science-cacao-crystallization-polymorphism-tempering/index.ja.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "2b2398097c7b33d8203b3c868e2bb760d9d3614e8d9dbbd1027839ce0ed6a1ea",
+      "translationHash": "5fa649bf8c905365eaf65040bb34dfd97b01190182651171f9af0477312c57cb",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Arabic introduction and all nine main sections/subsections with the Japanese source. Expanded the prior five-section version to cover cacao fermentation and genetic variation, TAG composition, polymorphs, tempering, nucleation, rheology, conching, both bloom types, analysis and seeding. Qualified variable process values and corrected the claim that Form V is the sole stable form."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Arabic terminology for cocoa butter, triacylglycerols (POP/POS/SOS), polymorphism and Forms I–VI, tempering, nucleation, Casson rheology, conching, fat/sugar bloom, DSC/XRD and seeding."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all four display equations with the Japanese source: polymorphic transition sequence, classical nucleation rate, Avrami crystallization fraction and Casson relation. Variable definitions and assumptions are stated; nucleation and Avrami equations are identified as simplified models."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all seven Mermaid diagrams for structure and Arabic labels: process overview, fermentation, polymorphic transitions, tempering, conching, bloom mechanisms, and analysis/seeding. Static source review only; no browser rendering."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added and checked three food-science references for cocoa-butter polymorphism, cocoa fermentation microbiology and chocolate rheology; checked that the linked topics match the claims they support."
+        }
+      },
+      "summary": "AI cross-review of the complete Arabic article against the recorded Japanese source revision. Expanded the former abbreviated translation, restored chapter and diagram coverage, added references, and corrected overconfident claims about polymorph stability, fixed processing temperatures, lecithin effects and bloom mechanisms. The Japanese source was also revised to qualify claims about Form V exclusivity, bloom mechanisms, seeding guarantees, and the Casson model.",
+      "limitations": [
+        "Reviewer is an AI; an Arabic-native editor has not confirmed fluency, register, technical terms or right-to-left rendering.",
+        "Peer-reviewed reviews and studies were consulted for the cited claims, but this is not independent expert peer review of the entire food-science article.",
+        "The seven Mermaid blocks and equations were statically checked. The full Hugo build predates these Arabic edits; this exact revision has not been built or browser-rendered.",
+        "The page has not been deployed; no post-publication check has been performed. Any source or translation edit changes the reviewed hash and invalidates this record."
+      ]
+    },
+    "post/chocolate-science-cacao-crystallization-polymorphism-tempering/index.de.md": {
+      "source": "post/chocolate-science-cacao-crystallization-polymorphism-tempering/index.ja.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "2b2398097c7b33d8203b3c868e2bb760d9d3614e8d9dbbd1027839ce0ed6a1ea",
+      "translationHash": "c9e67b27345137625193ba0824f6450a2d51424406cadd9db1f42343f15cd7f8",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the German introduction and all nine main sections with the Japanese source. Expanded the earlier five-section version to cover fermentation, TAGs, all six polymorphs, tempering, nucleation, rheology, conching, fat/sugar bloom, analysis and seeding. Qualified variable process values and clarified that Form VI is more thermodynamically stable than the desired Form V."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked German terms for Kakaobutter, Triacylglyceride (POP/POS/SOS), Polymorphie/Formen I–VI, Temperierung, Keimbildung, Casson-Rheologie, Conchieren, Fett-/Zuckerblüte, DSC/XRD and Kristallkeime."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all four display equations: polymorphic transition sequence, classical nucleation rate, Avrami crystallized fraction and Casson relation. Symbols and descriptions are consistent; nucleation and Avrami expressions are qualified as simplified models."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all seven Mermaid diagrams structurally and checked German labels for process overview, fermentation, polymorph transitions, tempering, conching, bloom mechanisms, and analysis/seeding. Static review only; no browser rendering."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added and checked three food-science references for cocoa-butter polymorphism, cocoa fermentation microbiology and chocolate rheology; destinations support the topics they accompany."
+        }
+      },
+      "summary": "AI cross-review of the complete German article against the recorded Japanese source revision. Restored missing scientific sections and diagram coverage, added supporting references, and corrected overconfident claims about polymorph stability, fixed processing profiles, lecithin effects and bloom mechanisms. The Japanese source was also revised to qualify claims about Form V exclusivity, bloom mechanisms, seeding guarantees, and the Casson model.",
+      "limitations": [
+        "Reviewer is an AI; a German-native editor has not confirmed idiom, register or technical terminology nuance.",
+        "Peer-reviewed reviews and studies were consulted for the cited claims, but this is not independent expert peer review of the entire food-science article.",
+        "The seven Mermaid blocks and equations were statically reviewed. The full Hugo build predates these German edits; this exact revision has not been built or browser-rendered.",
+        "The page has not been deployed; no post-publication check has been performed. Any source or translation edit changes the reviewed hash and invalidates this record."
+      ]
+    },
+    "post/chocolate-science-cacao-crystallization-polymorphism-tempering/index.en.md": {
+      "source": "post/chocolate-science-cacao-crystallization-polymorphism-tempering/index.ja.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "2b2398097c7b33d8203b3c868e2bb760d9d3614e8d9dbbd1027839ce0ed6a1ea",
+      "translationHash": "aead3a47fdcc4ddb15228c938eec54407db7e39335e5728acc80c686b25cc122",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the English article across all nine main sections and 19 source-aligned subsections, plus one additional English subsection, against the Japanese source. Corrected absolute claims about exclusive Form V crystallization, universal transitions, complete crystallization times, fixed shrinkage, and a single bloom mechanism; aligned those changes with the revised Japanese source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked cacao/cocoa usage, triacylglyceride species POP/POS/SOS, Forms I–VI, tempering, nucleation, Avrami, Casson rheology, conching, fat/sugar bloom, DSC/XRD and seeding terminology."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the four display equations: polymorph transition sequence, classical nucleation rate, Avrami fraction and Casson relation. Variable meanings are retained; model assumptions are qualified and no universal exponent or completion time is inferred."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Reviewed all seven Mermaid diagrams for content and structure: fermentation, processing overview, polymorphs, tempering, rheology, conching and bloom. Static source review only; no browser rendering."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added and checked three food-science references on cocoa-butter polymorphism, cocoa fermentation microbiology and chocolate rheology; surrounding claims match the cited subject areas."
+        }
+      },
+      "summary": "AI cross-review of the complete English article against the revised Japanese source. Corrected unsupported certainty in polymorph, tempering, rheology, bloom and seeding claims; added references and the source-aligned analytical subsections.",
+      "limitations": [
+        "Reviewer is an AI; an English-native editor has not confirmed idiom, register or food-science terminology nuance.",
+        "Peer-reviewed reviews and studies were consulted for the cited claims, but this is not independent expert peer review of the entire food-science article.",
+        "The seven Mermaid blocks and equations were statically reviewed. The full Hugo build predates these edits; this exact revision has not been built or browser-rendered.",
+        "The page has not been deployed; no post-publication check has been performed. Any source or translation edit changes the reviewed hash and invalidates this record."
+      ]
+    },
+    "post/chocolate-science-cacao-crystallization-polymorphism-tempering/index.es.md": {
+      "source": "post/chocolate-science-cacao-crystallization-polymorphism-tempering/index.ja.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "2b2398097c7b33d8203b3c868e2bb760d9d3614e8d9dbbd1027839ce0ed6a1ea",
+      "translationHash": "5eaf73d92851cf6e6998176c57d2eea226f32d6efe9699fa4cc81f4eb96a1ac3",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Spanish article across all nine main sections and 19 subsections with the revised Japanese source. Expanded the earlier five-section version to include cacao fermentation, TAG composition, all six polymorphs, tempering and nucleation, rheology, conching, both bloom types, analysis and seeding. Qualified variable processes and disputed claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Spanish terms for manteca de cacao, TAG species POP/POS/SOS, Forms I–VI, templado, nucleación, Casson, conchado, bloom graso/de azúcar, DSC/XRD and siembra de cristales."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared four display equations: polymorph transition sequence, classical nucleation rate, Avrami fraction and Casson relation. Explanatory text states assumptions and does not infer universal process values."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all seven Mermaid diagrams structurally and checked Spanish labels for process overview, fermentation, polymorphs, tempering, conching, bloom and analytical/seeding workflow. Static review only; no browser rendering."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added and checked three references on cocoa-butter polymorphism, cocoa fermentation microbiology and chocolate rheology; associated claims match the cited subject areas."
+        }
+      },
+      "summary": "AI cross-review of the complete Spanish article against the revised Japanese source. Expanded the abbreviated version to source-aligned section coverage, added diagrams, equations and references, and corrected overstatements about crystallization, tempering and bloom.",
+      "limitations": [
+        "Reviewer is an AI; a Spanish-native editor has not confirmed idiom, register, or food-science terminology nuance.",
+        "Peer-reviewed reviews and studies were consulted for the cited claims, but this is not independent expert peer review of the entire food-science article.",
+        "The seven Mermaid blocks and equations were statically reviewed. The full Hugo build predates these Spanish edits; this exact revision has not been built or browser-rendered.",
+        "The page has not been deployed; no post-publication check has been performed. Any source or translation edit changes the reviewed hash and invalidates this record."
+      ]
+    },
+    "post/chocolate-science-cacao-crystallization-polymorphism-tempering/index.fr.md": {
+      "source": "post/chocolate-science-cacao-crystallization-polymorphism-tempering/index.ja.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "2b2398097c7b33d8203b3c868e2bb760d9d3614e8d9dbbd1027839ce0ed6a1ea",
+      "translationHash": "1fb101bd6439540a34f6ba5855c23d41927a65b4c2afc01850e26bc1715a176b",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all nine main sections and 19 subsections of the French article with the revised Japanese source. Expanded the earlier abbreviated version to include fermentation, TAG composition, polymorphs, tempering/nucleation, rheology, conching, both bloom types, analysis and seeding; qualified variable values and disputed claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked French terms for beurre de cacao, TAG species POP/POS/SOS, Forms I–VI, tempérage, nucléation, modèle de Casson, conchage, bloom gras/sucré, DSC/XRD and ensemencement."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the four display equations: polymorph transition sequence, classical nucleation rate, Avrami fraction and Casson relation. Assumptions and dependencies are described; no universal process values are inferred."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all seven Mermaid diagrams structurally and checked French labels for process overview, fermentation, polymorph transitions, tempering, conching, bloom and analysis/seeding. Static review only; no browser rendering."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added and checked three food-science references on cocoa-butter polymorphism, cocoa fermentation microbiology and chocolate rheology; linked claims align with the cited topics."
+        }
+      },
+      "summary": "AI cross-review of the complete French article against the revised Japanese source. Expanded the abbreviated translation to source-aligned chapter coverage, added diagrams, equations and references, and qualified claims about crystal stability, processing profiles and bloom.",
+      "limitations": [
+        "Reviewer is an AI; a French-native editor has not confirmed idiom, register or food-science terminology nuance.",
+        "Peer-reviewed reviews and studies were consulted for the cited claims, but this is not independent expert peer review of the entire food-science article.",
+        "The seven Mermaid blocks and equations were statically reviewed. The full Hugo build predates these French edits; this exact revision has not been built or browser-rendered.",
+        "The page has not been deployed; no post-publication check has been performed. Any source or translation edit changes the reviewed hash and invalidates this record."
+      ]
+    },
+    "post/chocolate-science-cacao-crystallization-polymorphism-tempering/index.hi.md": {
+      "source": "post/chocolate-science-cacao-crystallization-polymorphism-tempering/index.ja.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "2b2398097c7b33d8203b3c868e2bb760d9d3614e8d9dbbd1027839ce0ed6a1ea",
+      "translationHash": "679a887ae868ec32a2bb6c3917240f3b8ca239f0b6fbe768c70763df881de45b",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Hindi introduction and all nine sections/subsections with the current Japanese source. The article covers fermentation, TAG composition, Forms I–VI, tempering, nucleation, rheology, conching, both bloom types, analysis and seeding. Qualified variable temperatures and composition, and retained the source distinction between conventional Form V tempering and the greater thermodynamic stability of Form VI."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Hindi wording and retained standard technical forms where useful for cocoa butter, triacylglycerols and POP/POS/SOS, polymorphism and Forms I–VI, tempering, nucleation, Casson rheology, conching, fat/sugar bloom, DSC/XRD and seeding."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all four display expressions: polymorph transition sequence, classical nucleation rate, Avrami crystallized fraction and Casson relation. Variables and model qualifications are present; the nucleation and Avrami expressions are described as simplified models."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared all seven Mermaid diagrams and Hindi labels for process overview, fermentation, polymorph transitions, tempering, rheology, conching, bloom, and analysis/seeding. No rendered-page inspection was performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the three cited food-science references for cocoa-butter polymorphism, cocoa fermentation microbiology and chocolate rheology; the linked topics match the surrounding claims."
+        }
+      },
+      "summary": "AI cross-review of the complete Hindi article against the current Japanese source revision. The translation includes all nine main sections, diagrams, equations, tables and references and uses qualified language for composition-dependent values and scientific mechanisms.",
+      "limitations": [
+        "Reviewer is an AI; a Hindi-native editor has not confirmed idiom, register, technical terminology nuance or Devanagari rendering.",
+        "Peer-reviewed reviews and studies were consulted for cited claims, but this is not independent expert peer review of the complete food-science article.",
+        "The seven Mermaid diagrams and equations were statically checked. The full Hugo build predates this Hindi revision; this exact revision has not been built or browser-rendered.",
+        "The page has not been deployed; no post-publication check has been performed. Any source or translation edit changes the reviewed hash and invalidates this record."
+      ]
+    },
+    "post/chocolate-science-cacao-crystallization-polymorphism-tempering/index.id.md": {
+      "source": "post/chocolate-science-cacao-crystallization-polymorphism-tempering/index.ja.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "2b2398097c7b33d8203b3c868e2bb760d9d3614e8d9dbbd1027839ce0ed6a1ea",
+      "translationHash": "76bf832af0ae3eecdd9d236c40a37c84db677b5b420ece659860fda8fe36d36a",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Indonesian article with the Japanese source across all nine sections and 19 subsections. Expanded the prior five-section translation to cover fermentation, TAG composition, six polymorphs, tempering, nucleation, rheology, conching, both bloom types, analysis and seeding. Replaced unsupported absolutes and fixed values with composition- and process-qualified explanations."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Indonesian terminology for lemak kakao, triasilgliserol and POP/POS/SOS, polimorfisme/Form I–VI, tempering, nukleasi, reologi Casson, conching, fat/sugar bloom, DSC/XRD and kristal benih; retained standard international abbreviations where useful."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all four display expressions: polymorph transition sequence, classical nucleation rate, Avrami crystallized fraction and Casson relation. Symbols are preserved, and nucleation/Avrami are explicitly qualified as simplified models."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared all seven Mermaid diagrams and Indonesian labels for the process overview, fermentation, polymorphs, tempering, conching, bloom, and analysis/seeding. No browser rendering was performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the three cited food-science references on cocoa-butter polymorphism, cocoa fermentation microbiology and chocolate rheology; link destinations match the topics described."
+        }
+      },
+      "summary": "AI cross-review of the complete Indonesian article against the current Japanese source revision. Replaced the abbreviated and overconfident prior version with source-aligned coverage, qualified scientific claims, all seven diagrams, four equations, a polymorph table and three references.",
+      "limitations": [
+        "Reviewer is an AI; an Indonesian-native editor has not confirmed idiom, register or food-science terminology nuance.",
+        "Peer-reviewed reviews and studies were consulted for cited claims, but this is not independent expert peer review of the complete food-science article.",
+        "The seven Mermaid diagrams and equations were statically checked. The full Hugo build predates this Indonesian revision; this exact revision has not been built or browser-rendered.",
+        "The page has not been deployed; no post-publication check has been performed. Any source or translation edit changes the reviewed hash and invalidates this record."
+      ]
+    },
+    "post/chocolate-science-cacao-crystallization-polymorphism-tempering/index.ko.md": {
+      "source": "post/chocolate-science-cacao-crystallization-polymorphism-tempering/index.ja.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "2b2398097c7b33d8203b3c868e2bb760d9d3614e8d9dbbd1027839ce0ed6a1ea",
+      "translationHash": "86c2b36d5624cc113f8b7b7dae46fa5860ce29d5061eced409ed4398be8093f1",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Korean introduction and all nine sections/19 subsections with the Japanese source. Expanded the earlier six-section version to cover fermentation, TAGs, all six polymorphs, tempering, nucleation, rheology, conching, both bloom types, analysis and seeding. Removed unsupported claims of Form V exclusivity and fixed universal transition, shrinkage and ingredient effects; qualified process-dependent values."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Korean terminology for cocoa butter, triacylglycerols and POP/POS/SOS, polymorphs and Forms I–VI, tempering, nucleation, Casson rheology, conching, fat/sugar bloom, DSC/XRD and seeding. International abbreviations are retained where useful."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all four display expressions: polymorph transition sequence, classical nucleation rate, Avrami crystallized fraction and Casson relation. Symbols are preserved, and nucleation/Avrami expressions are identified as simplified models."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared all seven Mermaid diagrams and Korean labels for process overview, fermentation, polymorphs, tempering, conching, bloom, and analysis/seeding. No rendered browser inspection was performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the three cited food-science reviews/studies on cocoa-butter polymorphism, cocoa fermentation microbiology and chocolate rheology; their destinations match the linked topics."
+        }
+      },
+      "summary": "AI cross-review of the complete Korean article against the current Japanese source revision. Replaced an abbreviated, overconfident translation with source-aligned coverage, seven diagrams, four equations, a polymorph table and three references.",
+      "limitations": [
+        "Reviewer is an AI; a Korean-native editor has not confirmed idiom, register or food-science terminology nuance.",
+        "Peer-reviewed reviews and studies were consulted for cited claims, but this is not independent expert peer review of the complete food-science article.",
+        "The seven Mermaid diagrams and equations were statically checked. The full Hugo build predates this Korean revision; this exact revision has not been built or browser-rendered.",
+        "The page has not been deployed; no post-publication check has been performed. Any source or translation edit changes the reviewed hash and invalidates this record."
+      ]
+    },
+    "post/chocolate-science-cacao-crystallization-polymorphism-tempering/index.pt.md": {
+      "source": "post/chocolate-science-cacao-crystallization-polymorphism-tempering/index.ja.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "2b2398097c7b33d8203b3c868e2bb760d9d3614e8d9dbbd1027839ce0ed6a1ea",
+      "translationHash": "4d2f7978537674ba669ae27ddb500a457cede51ca9ebbe156974d6cc32138aff",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Portuguese article with the Japanese source across all nine sections and 19 subsections. Expanded the abbreviated five-section translation to cover fermentation, TAG composition, six polymorphs, tempering, nucleation, rheology, conching, both bloom types, analysis and seeding. Removed claims of Form V exclusivity and universal fixed process outcomes; qualified composition- and process-dependent values."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Portuguese terminology for manteiga de cacau, triacilgliceróis and POP/POS/SOS, polimorfismo/Form I–VI, temperagem, nucleação, reologia de Casson, conchagem, fat/sugar bloom, DSC/XRD and sementes cristalinas."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all four display expressions: polymorph transition sequence, classical nucleation rate, Avrami crystallized fraction and Casson relation. Symbols are preserved and the nucleation/Avrami expressions are identified as simplified models."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared all seven Mermaid diagrams and Portuguese labels for process overview, fermentation, polymorphs, tempering, conching, bloom and analysis/seeding. No browser rendering was performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the three cited food-science reviews/studies on cocoa-butter polymorphism, cocoa fermentation microbiology and chocolate rheology; destinations match the linked subject areas."
+        }
+      },
+      "summary": "AI cross-review of the complete Portuguese article against the current Japanese source revision. Replaced the abbreviated and overconfident prior version with source-aligned coverage, seven diagrams, four equations, a polymorph table and three references.",
+      "limitations": [
+        "Reviewer is an AI; a Portuguese-native editor has not confirmed idiom, regional variety, register or food-science terminology nuance.",
+        "Peer-reviewed reviews and studies were consulted for cited claims, but this is not independent expert peer review of the complete food-science article.",
+        "The seven Mermaid diagrams and equations were statically checked. The full Hugo build predates this Portuguese revision; this exact revision has not been built or browser-rendered.",
+        "The page has not been deployed; no post-publication check has been performed. Any source or translation edit changes the reviewed hash and invalidates this record."
+      ]
+    },
+    "post/chocolate-science-cacao-crystallization-polymorphism-tempering/index.ru.md": {
+      "source": "post/chocolate-science-cacao-crystallization-polymorphism-tempering/index.ja.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "2b2398097c7b33d8203b3c868e2bb760d9d3614e8d9dbbd1027839ce0ed6a1ea",
+      "translationHash": "a7e1f83a0683308c13d15be611369210c389239eba7e04b42f284f693e53e1e1",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Russian article with the Japanese source across all nine sections and 19 subsections. Expanded the abbreviated five-section translation to cover fermentation, TAG composition, six polymorphs, tempering, nucleation, rheology, conching, both bloom types, analysis and seeding. Removed the claims that Form V is the only stable form and that fixed process outcomes apply universally."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Russian terminology for какао-масло, триацилглицеролы (ТАГ) and POP/POS/SOS, полиморфизм/Form I–VI, темперирование, зародышеобразование, реология Кэссона, конширование, жировый/сахарный блум, DSC/XRD and кристаллические затравки."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all four display expressions: polymorph transition sequence, classical nucleation rate, Avrami crystallized fraction and Casson relation. Symbols are preserved and the nucleation/Avrami expressions are qualified as simplified models."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared all seven Mermaid diagrams and Russian labels for process overview, fermentation, polymorphs, tempering, conching, bloom and analysis/seeding. No browser rendering was performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the three cited food-science reviews/studies on cocoa-butter polymorphism, cocoa fermentation microbiology and chocolate rheology; destinations match the linked subject areas."
+        }
+      },
+      "summary": "AI cross-review of the complete Russian article against the current Japanese source revision. Replaced an abbreviated, overconfident translation with source-aligned coverage, seven diagrams, four equations, a polymorph table and three references.",
+      "limitations": [
+        "Reviewer is an AI; a Russian-native editor has not confirmed idiom, register or food-science terminology nuance.",
+        "Peer-reviewed reviews and studies were consulted for cited claims, but this is not independent expert peer review of the complete food-science article.",
+        "The seven Mermaid diagrams and equations were statically checked. The full Hugo build predates this Russian revision; this exact revision has not been built or browser-rendered.",
+        "The page has not been deployed; no post-publication check has been performed. Any source or translation edit changes the reviewed hash and invalidates this record."
+      ]
+    },
+    "post/chocolate-science-cacao-crystallization-polymorphism-tempering/index.zh-cn.md": {
+      "source": "post/chocolate-science-cacao-crystallization-polymorphism-tempering/index.ja.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "2b2398097c7b33d8203b3c868e2bb760d9d3614e8d9dbbd1027839ce0ed6a1ea",
+      "translationHash": "62fd1e75855f363abe5d157929360911527b0b3e9db65699061587b503174729",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Simplified Chinese article with the Japanese source across all nine sections and 19 subsections. Replaced the earlier incomplete article and corrected unsupported claims about Form V exclusivity, fixed processing outcomes, contraction and bloom mechanisms; process-dependent values are qualified."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Simplified Chinese terminology for cocoa butter, triacylglycerols and POP/POS/SOS, polymorphism/Form I–VI, tempering, nucleation, Casson rheology, conching, fat/sugar bloom, DSC/XRD and seeding. For Traditional Chinese, regionally suitable character and term conversion was reviewed after OpenCC s2twp."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all four display expressions: polymorph transition sequence, classical nucleation rate, Avrami crystallized fraction and Casson relation. Symbols are preserved and the nucleation/Avrami expressions are identified as simplified models."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared all seven Mermaid diagrams and Simplified Chinese labels for the process overview, fermentation, polymorphs, tempering, conching, bloom and analysis/seeding. No browser rendering was performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the three cited food-science reviews/studies on cocoa-butter polymorphism, cocoa fermentation microbiology and chocolate rheology; destinations match the linked subject areas."
+        }
+      },
+      "summary": "AI cross-review of the complete Simplified Chinese article against the current Japanese source revision. Replaced an incomplete and overconfident prior version with source-aligned coverage, seven diagrams, four equations, a polymorph table and three references.",
+      "limitations": [
+        "Reviewer is an AI; a Simplified Chinese-native editor has not confirmed idiom, regional usage, register or food-science terminology nuance.",
+        "Peer-reviewed reviews and studies were consulted for cited claims, but this is not independent expert peer review of the complete food-science article.",
+        "The seven Mermaid diagrams and equations were statically checked. The full Hugo build predates this revision; this exact revision has not been built or browser-rendered.",
+        "The page has not been deployed; no post-publication check has been performed. Any source or translation edit changes the reviewed hash and invalidates this record."
+      ]
+    },
+    "post/chocolate-science-cacao-crystallization-polymorphism-tempering/index.zh-tw.md": {
+      "source": "post/chocolate-science-cacao-crystallization-polymorphism-tempering/index.ja.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "2b2398097c7b33d8203b3c868e2bb760d9d3614e8d9dbbd1027839ce0ed6a1ea",
+      "translationHash": "4b246562ab98657bf5be17054d690e1399fe70d940766c5be42bc2133447be0a",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Traditional Chinese article with the Japanese source across all nine sections and 19 subsections. Replaced the earlier incomplete article and corrected unsupported claims about Form V exclusivity, fixed processing outcomes, contraction and bloom mechanisms; process-dependent values are qualified. Converted the revised Simplified Chinese text with OpenCC s2twp, then checked converted headings, technical terms, equations, Mermaid labels and link structure."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Traditional Chinese terminology for cocoa butter, triacylglycerols and POP/POS/SOS, polymorphism/Form I–VI, tempering, nucleation, Casson rheology, conching, fat/sugar bloom, DSC/XRD and seeding. For Traditional Chinese, regionally suitable character and term conversion was reviewed after OpenCC s2twp."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all four display expressions: polymorph transition sequence, classical nucleation rate, Avrami crystallized fraction and Casson relation. Symbols are preserved and the nucleation/Avrami expressions are identified as simplified models."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared all seven Mermaid diagrams and Traditional Chinese labels for the process overview, fermentation, polymorphs, tempering, conching, bloom and analysis/seeding. No browser rendering was performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the three cited food-science reviews/studies on cocoa-butter polymorphism, cocoa fermentation microbiology and chocolate rheology; destinations match the linked subject areas."
+        }
+      },
+      "summary": "AI cross-review of the complete Traditional Chinese article against the current Japanese source revision. Replaced an incomplete and overconfident prior version with source-aligned coverage, seven diagrams, four equations, a polymorph table and three references. Traditional Chinese was prepared from the revised Simplified Chinese version using OpenCC s2twp and then checked.",
+      "limitations": [
+        "Reviewer is an AI; a Traditional Chinese-native editor has not confirmed idiom, regional usage, register or food-science terminology nuance.",
+        "Peer-reviewed reviews and studies were consulted for cited claims, but this is not independent expert peer review of the complete food-science article.",
+        "The seven Mermaid diagrams and equations were statically checked. The full Hugo build predates this revision; this exact revision has not been built or browser-rendered.",
+        "The page has not been deployed; no post-publication check has been performed. Any source or translation edit changes the reviewed hash and invalidates this record."
+      ]
+    }
+  }
+}

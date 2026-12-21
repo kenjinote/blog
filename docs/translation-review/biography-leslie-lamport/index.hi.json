@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-leslie-lamport/index.hi.md": {
+      "source": "post/biography-leslie-lamport/index.md",
+      "sourceHash": "6ee4f6b4fcebf393c93a8549dce6d9effc88f58b41df6e582d28db142b314f64",
+      "translationHash": "22ebcdf3a32869678e290563afac2fc1ff7f77796c9c23747b690ec136d0af47",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full Hindi translation and three diagrams with Japanese; the biography, technical narrative, BFT explanation and concluding claims are preserved."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked logical clock, happens-before, Proposer/Acceptor/Learner, quorum, BFT, LaTeX and TLA+ terminology."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "N >= 3f + 1 is unchanged and variables N and f retain their meanings."
+        },
+        "code": {
+          "status": "checked",
+          "note": "All three Mermaid diagrams contain Hindi labels and preserve the source graph relationships and protocol identifiers."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The only Markdown target in both editions is the local portrait image Leslie_Lamport.jpg, which exists; no article hyperlinks appear."
+        }
+      },
+      "summary": "Reviewed the complete Hindi edition against Japanese; checked all Mermaid diagrams, the mathematical threshold and the image target. No verified defect requiring edits was found.",
+      "limitations": [
+        "AI-only review; no independent Hindi native-speaker or distributed-systems specialist review.",
+        "Public rendering and external verification remain pending."
+      ]
+    }
+  }
+}

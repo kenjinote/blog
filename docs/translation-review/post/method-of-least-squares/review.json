@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/method-of-least-squares/index.ar.md": {
+      "source": "post/method-of-least-squares/index.md",
+      "sourceHash": "d025a4b2a467d2546a57d1203beba42dd86c2755c0aea151b0e87ebcff30f5fe",
+      "translationHash": "c795f03e2153573ce83bde01f0fa87ac68665ba5e276b64ecb3212f0d04d22b3",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版の二乗和、列空間への射影、残差と正規方程式の関係を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "A の左零空間と A^T の零空間を区別し、原文と翻訳の誤った表現を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "A^T e=0 と正規方程式を照合。逆行列には列の一次独立性が必要なことと数値誤差を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のNumPyコードを実行し、lstsqとの一致と列ランクを確認。射影図の残差矢印を修正し、全版を描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "無用な自己リンクを整理し、NumPy lstsq公式資料を追加。MITの数値解析資料を参照。"
+        }
+      },
+      "summary": "左零空間の説明と残差図を修正し、正規方程式の数値的な注意とlstsqによる照合を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "13版のコードとローカル表示を確認。公開後確認は未実施。"
+      ]
+    },
+    "post/method-of-least-squares/index.de.md": {
+      "source": "post/method-of-least-squares/index.md",
+      "sourceHash": "d025a4b2a467d2546a57d1203beba42dd86c2755c0aea151b0e87ebcff30f5fe",
+      "translationHash": "1d986d54a266bb93ed8420d471423f8e6e2ce15ba8c7f01590647c29bb424aad",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版の二乗和、列空間への射影、残差と正規方程式の関係を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "A の左零空間と A^T の零空間を区別し、原文と翻訳の誤った表現を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "A^T e=0 と正規方程式を照合。逆行列には列の一次独立性が必要なことと数値誤差を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のNumPyコードを実行し、lstsqとの一致と列ランクを確認。射影図の残差矢印を修正し、全版を描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "無用な自己リンクを整理し、NumPy lstsq公式資料を追加。MITの数値解析資料を参照。"
+        }
+      },
+      "summary": "左零空間の説明と残差図を修正し、正規方程式の数値的な注意とlstsqによる照合を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "13版のコードとローカル表示を確認。公開後確認は未実施。"
+      ]
+    },
+    "post/method-of-least-squares/index.en.md": {
+      "source": "post/method-of-least-squares/index.md",
+      "sourceHash": "d025a4b2a467d2546a57d1203beba42dd86c2755c0aea151b0e87ebcff30f5fe",
+      "translationHash": "555e53bc4ec0493f2ddbfdfa172f97da9bc671fd11d0e457f3fddf9fa5d36b8e",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版の二乗和、列空間への射影、残差と正規方程式の関係を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "A の左零空間と A^T の零空間を区別し、原文と翻訳の誤った表現を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "A^T e=0 と正規方程式を照合。逆行列には列の一次独立性が必要なことと数値誤差を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のNumPyコードを実行し、lstsqとの一致と列ランクを確認。射影図の残差矢印を修正し、全版を描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "無用な自己リンクを整理し、NumPy lstsq公式資料を追加。MITの数値解析資料を参照。"
+        }
+      },
+      "summary": "左零空間の説明と残差図を修正し、正規方程式の数値的な注意とlstsqによる照合を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "13版のコードとローカル表示を確認。公開後確認は未実施。"
+      ]
+    },
+    "post/method-of-least-squares/index.es.md": {
+      "source": "post/method-of-least-squares/index.md",
+      "sourceHash": "d025a4b2a467d2546a57d1203beba42dd86c2755c0aea151b0e87ebcff30f5fe",
+      "translationHash": "91cef321a65d69380c9718a257387d6a07871de499626a38b6343579047dea7b",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版の二乗和、列空間への射影、残差と正規方程式の関係を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "A の左零空間と A^T の零空間を区別し、原文と翻訳の誤った表現を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "A^T e=0 と正規方程式を照合。逆行列には列の一次独立性が必要なことと数値誤差を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のNumPyコードを実行し、lstsqとの一致と列ランクを確認。射影図の残差矢印を修正し、全版を描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "無用な自己リンクを整理し、NumPy lstsq公式資料を追加。MITの数値解析資料を参照。"
+        }
+      },
+      "summary": "左零空間の説明と残差図を修正し、正規方程式の数値的な注意とlstsqによる照合を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "13版のコードとローカル表示を確認。公開後確認は未実施。"
+      ]
+    },
+    "post/method-of-least-squares/index.fr.md": {
+      "source": "post/method-of-least-squares/index.md",
+      "sourceHash": "d025a4b2a467d2546a57d1203beba42dd86c2755c0aea151b0e87ebcff30f5fe",
+      "translationHash": "86691f7973833296699048e0fd6bfc557bbbf0c87487ca1fba96028fdce04721",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版の二乗和、列空間への射影、残差と正規方程式の関係を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "A の左零空間と A^T の零空間を区別し、原文と翻訳の誤った表現を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "A^T e=0 と正規方程式を照合。逆行列には列の一次独立性が必要なことと数値誤差を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のNumPyコードを実行し、lstsqとの一致と列ランクを確認。射影図の残差矢印を修正し、全版を描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "無用な自己リンクを整理し、NumPy lstsq公式資料を追加。MITの数値解析資料を参照。"
+        }
+      },
+      "summary": "左零空間の説明と残差図を修正し、正規方程式の数値的な注意とlstsqによる照合を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "13版のコードとローカル表示を確認。公開後確認は未実施。"
+      ]
+    },
+    "post/method-of-least-squares/index.hi.md": {
+      "source": "post/method-of-least-squares/index.md",
+      "sourceHash": "d025a4b2a467d2546a57d1203beba42dd86c2755c0aea151b0e87ebcff30f5fe",
+      "translationHash": "82d6b6fa8e0486a0ca51f17b7cd6e7eadeb00d2a74f2cd0532f2ae3b356a1176",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版の二乗和、列空間への射影、残差と正規方程式の関係を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "A の左零空間と A^T の零空間を区別し、原文と翻訳の誤った表現を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "A^T e=0 と正規方程式を照合。逆行列には列の一次独立性が必要なことと数値誤差を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のNumPyコードを実行し、lstsqとの一致と列ランクを確認。射影図の残差矢印を修正し、全版を描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "無用な自己リンクを整理し、NumPy lstsq公式資料を追加。MITの数値解析資料を参照。"
+        }
+      },
+      "summary": "左零空間の説明と残差図を修正し、正規方程式の数値的な注意とlstsqによる照合を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "13版のコードとローカル表示を確認。公開後確認は未実施。"
+      ]
+    },
+    "post/method-of-least-squares/index.id.md": {
+      "source": "post/method-of-least-squares/index.md",
+      "sourceHash": "d025a4b2a467d2546a57d1203beba42dd86c2755c0aea151b0e87ebcff30f5fe",
+      "translationHash": "9d779e1356fa5e62179cafcf39d74add88127d28223fd305ea5471f5751e7131",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版の二乗和、列空間への射影、残差と正規方程式の関係を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "A の左零空間と A^T の零空間を区別し、原文と翻訳の誤った表現を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "A^T e=0 と正規方程式を照合。逆行列には列の一次独立性が必要なことと数値誤差を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のNumPyコードを実行し、lstsqとの一致と列ランクを確認。射影図の残差矢印を修正し、全版を描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "無用な自己リンクを整理し、NumPy lstsq公式資料を追加。MITの数値解析資料を参照。"
+        }
+      },
+      "summary": "左零空間の説明と残差図を修正し、正規方程式の数値的な注意とlstsqによる照合を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "13版のコードとローカル表示を確認。公開後確認は未実施。"
+      ]
+    },
+    "post/method-of-least-squares/index.ko.md": {
+      "source": "post/method-of-least-squares/index.md",
+      "sourceHash": "d025a4b2a467d2546a57d1203beba42dd86c2755c0aea151b0e87ebcff30f5fe",
+      "translationHash": "cf859edd0941bfef29dfbd0d14289a78c03be9812e7af8481517217b670f22b6",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版の二乗和、列空間への射影、残差と正規方程式の関係を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "A の左零空間と A^T の零空間を区別し、原文と翻訳の誤った表現を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "A^T e=0 と正規方程式を照合。逆行列には列の一次独立性が必要なことと数値誤差を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のNumPyコードを実行し、lstsqとの一致と列ランクを確認。射影図の残差矢印を修正し、全版を描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "無用な自己リンクを整理し、NumPy lstsq公式資料を追加。MITの数値解析資料を参照。"
+        }
+      },
+      "summary": "左零空間の説明と残差図を修正し、正規方程式の数値的な注意とlstsqによる照合を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "13版のコードとローカル表示を確認。公開後確認は未実施。"
+      ]
+    },
+    "post/method-of-least-squares/index.pt.md": {
+      "source": "post/method-of-least-squares/index.md",
+      "sourceHash": "d025a4b2a467d2546a57d1203beba42dd86c2755c0aea151b0e87ebcff30f5fe",
+      "translationHash": "798806a85822c0d6ed6eb47a0d1ed7d1412b1cabb3fce5a1c7a6aed02be001c4",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版の二乗和、列空間への射影、残差と正規方程式の関係を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "A の左零空間と A^T の零空間を区別し、原文と翻訳の誤った表現を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "A^T e=0 と正規方程式を照合。逆行列には列の一次独立性が必要なことと数値誤差を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のNumPyコードを実行し、lstsqとの一致と列ランクを確認。射影図の残差矢印を修正し、全版を描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "無用な自己リンクを整理し、NumPy lstsq公式資料を追加。MITの数値解析資料を参照。"
+        }
+      },
+      "summary": "左零空間の説明と残差図を修正し、正規方程式の数値的な注意とlstsqによる照合を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "13版のコードとローカル表示を確認。公開後確認は未実施。"
+      ]
+    },
+    "post/method-of-least-squares/index.ru.md": {
+      "source": "post/method-of-least-squares/index.md",
+      "sourceHash": "d025a4b2a467d2546a57d1203beba42dd86c2755c0aea151b0e87ebcff30f5fe",
+      "translationHash": "f18265a37d031cb81b3fba1d92c1712fad0bc1cbf1b5a7548e7796dce38b0d11",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版の二乗和、列空間への射影、残差と正規方程式の関係を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "A の左零空間と A^T の零空間を区別し、原文と翻訳の誤った表現を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "A^T e=0 と正規方程式を照合。逆行列には列の一次独立性が必要なことと数値誤差を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のNumPyコードを実行し、lstsqとの一致と列ランクを確認。射影図の残差矢印を修正し、全版を描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "無用な自己リンクを整理し、NumPy lstsq公式資料を追加。MITの数値解析資料を参照。"
+        }
+      },
+      "summary": "左零空間の説明と残差図を修正し、正規方程式の数値的な注意とlstsqによる照合を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "13版のコードとローカル表示を確認。公開後確認は未実施。"
+      ]
+    },
+    "post/method-of-least-squares/index.zh-cn.md": {
+      "source": "post/method-of-least-squares/index.md",
+      "sourceHash": "d025a4b2a467d2546a57d1203beba42dd86c2755c0aea151b0e87ebcff30f5fe",
+      "translationHash": "7ec9e2b9b1f97cde8753fcb0a5881a86b462132eee80eed16392a454387cd307",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版の二乗和、列空間への射影、残差と正規方程式の関係を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "A の左零空間と A^T の零空間を区別し、原文と翻訳の誤った表現を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "A^T e=0 と正規方程式を照合。逆行列には列の一次独立性が必要なことと数値誤差を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のNumPyコードを実行し、lstsqとの一致と列ランクを確認。射影図の残差矢印を修正し、全版を描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "無用な自己リンクを整理し、NumPy lstsq公式資料を追加。MITの数値解析資料を参照。"
+        }
+      },
+      "summary": "左零空間の説明と残差図を修正し、正規方程式の数値的な注意とlstsqによる照合を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "13版のコードとローカル表示を確認。公開後確認は未実施。"
+      ]
+    },
+    "post/method-of-least-squares/index.zh-tw.md": {
+      "source": "post/method-of-least-squares/index.md",
+      "sourceHash": "d025a4b2a467d2546a57d1203beba42dd86c2755c0aea151b0e87ebcff30f5fe",
+      "translationHash": "dafda91c6e92a1c5aa59df8a2e4d160ebb177e301dbbf89fe32da8947d1c144e",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版の二乗和、列空間への射影、残差と正規方程式の関係を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "A の左零空間と A^T の零空間を区別し、原文と翻訳の誤った表現を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "A^T e=0 と正規方程式を照合。逆行列には列の一次独立性が必要なことと数値誤差を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のNumPyコードを実行し、lstsqとの一致と列ランクを確認。射影図の残差矢印を修正し、全版を描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "無用な自己リンクを整理し、NumPy lstsq公式資料を追加。MITの数値解析資料を参照。"
+        }
+      },
+      "summary": "左零空間の説明と残差図を修正し、正規方程式の数値的な注意とlstsqによる照合を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "13版のコードとローカル表示を確認。公開後確認は未実施。"
+      ]
+    }
+  }
+}

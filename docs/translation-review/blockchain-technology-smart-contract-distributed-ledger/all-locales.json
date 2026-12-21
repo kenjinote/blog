@@ -1,0 +1,610 @@
+{
+  "version": 1,
+  "article": "post/blockchain-technology-smart-contract-distributed-ledger",
+  "checkedAt": "2026-11-27",
+  "reviewer": "Codex (AI)",
+  "reviewKind": "ai",
+  "sourceLocale": "ja",
+  "source": {
+    "path": "post/blockchain-technology-smart-contract-distributed-ledger/index.md",
+    "bytes": 18517,
+    "sha256": "600abfe35ee967b50c5ffded615a637f7d83a6cc0733b685761f8825168490f5",
+    "headings": 19,
+    "markdownLinks": 15,
+    "codeBlocks": 5,
+    "mathBlocks": 3,
+    "inlineMath": 9
+  },
+  "locales": {
+    "ar": {
+      "path": "post/blockchain-technology-smart-contract-distributed-ledger/index.ar.md",
+      "bytes": 20927,
+      "sha256": "98b588176fcbd80cc6eea2667a5aa4b42dfafec3fec49f6a5396c38c27c9efc4",
+      "headings": 19,
+      "markdownLinks": 8,
+      "codeBlocks": 5,
+      "mathBlocks": 3,
+      "inlineMath": 9
+    },
+    "de": {
+      "path": "post/blockchain-technology-smart-contract-distributed-ledger/index.de.md",
+      "bytes": 17091,
+      "sha256": "7174fab9452c9bfa7e78cf7a604185ac0635398ed6aa28cfd52039bb41fccc91",
+      "headings": 19,
+      "markdownLinks": 9,
+      "codeBlocks": 5,
+      "mathBlocks": 3,
+      "inlineMath": 9
+    },
+    "en": {
+      "path": "post/blockchain-technology-smart-contract-distributed-ledger/index.en.md",
+      "bytes": 15401,
+      "sha256": "822f1a3854cb893711d8b3e3c1820abce3097c7646051e1fe0e85323b67f0151",
+      "headings": 19,
+      "markdownLinks": 10,
+      "codeBlocks": 5,
+      "mathBlocks": 3,
+      "inlineMath": 9
+    },
+    "es": {
+      "path": "post/blockchain-technology-smart-contract-distributed-ledger/index.es.md",
+      "bytes": 16742,
+      "sha256": "e25a36c8d1cdd427ebc35dcdb653432d5c579df536e6745dab6de5145a3939ab",
+      "headings": 19,
+      "markdownLinks": 8,
+      "codeBlocks": 5,
+      "mathBlocks": 3,
+      "inlineMath": 10
+    },
+    "fr": {
+      "path": "post/blockchain-technology-smart-contract-distributed-ledger/index.fr.md",
+      "bytes": 17658,
+      "sha256": "5ed0d21f393582fc86acab518173da4b8a1e5f04e7710debe63104e263890d42",
+      "headings": 19,
+      "markdownLinks": 8,
+      "codeBlocks": 5,
+      "mathBlocks": 3,
+      "inlineMath": 9
+    },
+    "hi": {
+      "path": "post/blockchain-technology-smart-contract-distributed-ledger/index.hi.md",
+      "bytes": 31311,
+      "sha256": "a75e1a1eb2acb821d786dc9f9b0f69e38ca57af19fb56adae9ffc1ecc9934263",
+      "headings": 19,
+      "markdownLinks": 8,
+      "codeBlocks": 5,
+      "mathBlocks": 3,
+      "inlineMath": 9
+    },
+    "id": {
+      "path": "post/blockchain-technology-smart-contract-distributed-ledger/index.id.md",
+      "bytes": 15950,
+      "sha256": "8c4419d49a3451864b11802da6b285dbb12241dd68c5195273f6fc00c7c2bd62",
+      "headings": 19,
+      "markdownLinks": 8,
+      "codeBlocks": 5,
+      "mathBlocks": 3,
+      "inlineMath": 9
+    },
+    "ko": {
+      "path": "post/blockchain-technology-smart-contract-distributed-ledger/index.ko.md",
+      "bytes": 16701,
+      "sha256": "24a8ce5483d37ccc222756d2853aca0b856c5c17d123fbbb33f688997238c52a",
+      "headings": 19,
+      "markdownLinks": 8,
+      "codeBlocks": 5,
+      "mathBlocks": 3,
+      "inlineMath": 9
+    },
+    "pt": {
+      "path": "post/blockchain-technology-smart-contract-distributed-ledger/index.pt.md",
+      "bytes": 16471,
+      "sha256": "1fdaf18d45d453aaa0d9a53f0cc8b2dd20ddb846b84dff724b3f677c58cef6ba",
+      "headings": 19,
+      "markdownLinks": 8,
+      "codeBlocks": 5,
+      "mathBlocks": 3,
+      "inlineMath": 9
+    },
+    "ru": {
+      "path": "post/blockchain-technology-smart-contract-distributed-ledger/index.ru.md",
+      "bytes": 24839,
+      "sha256": "a0e0008755b8a663e149ec40ce67ecf4cdd1883ad6d1ea178b3ce0d7793002a3",
+      "headings": 19,
+      "markdownLinks": 8,
+      "codeBlocks": 5,
+      "mathBlocks": 3,
+      "inlineMath": 9
+    },
+    "zh-cn": {
+      "path": "post/blockchain-technology-smart-contract-distributed-ledger/index.zh-cn.md",
+      "bytes": 13687,
+      "sha256": "b27eadf650443bb9dbd7a194972b890ca4110f2d70ca13d6c947a827ff53a5c3",
+      "headings": 19,
+      "markdownLinks": 8,
+      "codeBlocks": 5,
+      "mathBlocks": 3,
+      "inlineMath": 9
+    },
+    "zh-tw": {
+      "path": "post/blockchain-technology-smart-contract-distributed-ledger/index.zh-tw.md",
+      "bytes": 13670,
+      "sha256": "2b1f4de9aee13455ae0ae665ef953f14c37eecc2747844f988d8f7f48f714636",
+      "headings": 19,
+      "markdownLinks": 8,
+      "codeBlocks": 5,
+      "mathBlocks": 3,
+      "inlineMath": 9
+    }
+  },
+  "reviews": {
+    "post/blockchain-technology-smart-contract-distributed-ledger/index.ar.md": {
+      "source": "post/blockchain-technology-smart-contract-distributed-ledger/index.md",
+      "sourceHash": "600abfe35ee967b50c5ffded615a637f7d83a6cc0733b685761f8825168490f5",
+      "translationHash": "98b588176fcbd80cc6eea2667a5aa4b42dfafec3fec49f6a5396c38c27c9efc4",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と翻訳全体を段落単位で照合。ハッシュ連鎖・合意方式・EVM・トークン規格・スマートコントラクトの性質と前提を照合し、無条件の改ざん耐性や安全性を示す表現を限定した。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "DLT、ハッシュ、PoWの累積作業量、PoSのバリデータとスラッシング、PBFTのクォーラムとファイナリティ、EVM、ERC-20、再入可能性の用語と方式固有の違いを照合した。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "3つの表示数式と本文の数式表現を照合。SHA-256の確率式の前提、EVM状態遷移、PBFTの n ≥ 3f+1 と故障・同期仮定が各言語で同じ意味になるよう確認した。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "5コードフェンス（Mermaid図2つ、Solidity例3つ）を全翻訳で対照。脆弱・状態先行の出金例、Solidity 0.8以降の算術、unchecked、説明用で未監査の範囲を確認した。コンパイルやセキュリティ監査は実施していない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "各言語の内部リンクを公開ルート一覧と照合し、記事全体の内部ルート不整合がないことを確認。Bitcoin白書、Ethereum公式資料、Solidity公式資料、EIP-20、PBFT論文、Hyperledger公式資料の7参照リンクを確認した。"
+        }
+      },
+      "summary": "日本語原文と翻訳を意味・用語・数式・図表/コード・リンクの範囲で照合し、確認できた事実関係の過度な一般化、実装上の誤解、リンク不備を全言語で修正した。",
+      "limitations": [
+        "校閲者はCodex (AI)。独立した専門家または母語話者による校閲を実施したとは主張しない。",
+        "証跡は2026-11-27時点の日本語原文と各翻訳のSHA-256ハッシュに対応する。以後の編集は再確認が必要。",
+        "Solidityコードは静的な内容照合のみ。コンパイル、実行テスト、独立セキュリティ監査をしていない。",
+        "タイ語版は存在しないため対象外で、校閲済みとは記録しない。",
+        "全体の本番相当ビルドは成功したが、公開・デプロイは行っていない。公開後の実サイト確認は未実施。",
+        "用語の自然さや文化的含意について、各言語の母語話者による最終確認が残る。"
+      ]
+    },
+    "post/blockchain-technology-smart-contract-distributed-ledger/index.de.md": {
+      "source": "post/blockchain-technology-smart-contract-distributed-ledger/index.md",
+      "sourceHash": "600abfe35ee967b50c5ffded615a637f7d83a6cc0733b685761f8825168490f5",
+      "translationHash": "7174fab9452c9bfa7e78cf7a604185ac0635398ed6aa28cfd52039bb41fccc91",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と翻訳全体を段落単位で照合。ハッシュ連鎖・合意方式・EVM・トークン規格・スマートコントラクトの性質と前提を照合し、無条件の改ざん耐性や安全性を示す表現を限定した。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "DLT、ハッシュ、PoWの累積作業量、PoSのバリデータとスラッシング、PBFTのクォーラムとファイナリティ、EVM、ERC-20、再入可能性の用語と方式固有の違いを照合した。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "3つの表示数式と本文の数式表現を照合。SHA-256の確率式の前提、EVM状態遷移、PBFTの n ≥ 3f+1 と故障・同期仮定が各言語で同じ意味になるよう確認した。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "5コードフェンス（Mermaid図2つ、Solidity例3つ）を全翻訳で対照。脆弱・状態先行の出金例、Solidity 0.8以降の算術、unchecked、説明用で未監査の範囲を確認した。コンパイルやセキュリティ監査は実施していない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "各言語の内部リンクを公開ルート一覧と照合し、記事全体の内部ルート不整合がないことを確認。Bitcoin白書、Ethereum公式資料、Solidity公式資料、EIP-20、PBFT論文、Hyperledger公式資料の7参照リンクを確認した。"
+        }
+      },
+      "summary": "日本語原文と翻訳を意味・用語・数式・図表/コード・リンクの範囲で照合し、確認できた事実関係の過度な一般化、実装上の誤解、リンク不備を全言語で修正した。",
+      "limitations": [
+        "校閲者はCodex (AI)。独立した専門家または母語話者による校閲を実施したとは主張しない。",
+        "証跡は2026-11-27時点の日本語原文と各翻訳のSHA-256ハッシュに対応する。以後の編集は再確認が必要。",
+        "Solidityコードは静的な内容照合のみ。コンパイル、実行テスト、独立セキュリティ監査をしていない。",
+        "タイ語版は存在しないため対象外で、校閲済みとは記録しない。",
+        "全体の本番相当ビルドは成功したが、公開・デプロイは行っていない。公開後の実サイト確認は未実施。",
+        "用語の自然さや文化的含意について、各言語の母語話者による最終確認が残る。"
+      ]
+    },
+    "post/blockchain-technology-smart-contract-distributed-ledger/index.en.md": {
+      "source": "post/blockchain-technology-smart-contract-distributed-ledger/index.md",
+      "sourceHash": "600abfe35ee967b50c5ffded615a637f7d83a6cc0733b685761f8825168490f5",
+      "translationHash": "822f1a3854cb893711d8b3e3c1820abce3097c7646051e1fe0e85323b67f0151",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と翻訳全体を段落単位で照合。ハッシュ連鎖・合意方式・EVM・トークン規格・スマートコントラクトの性質と前提を照合し、無条件の改ざん耐性や安全性を示す表現を限定した。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "DLT、ハッシュ、PoWの累積作業量、PoSのバリデータとスラッシング、PBFTのクォーラムとファイナリティ、EVM、ERC-20、再入可能性の用語と方式固有の違いを照合した。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "3つの表示数式と本文の数式表現を照合。SHA-256の確率式の前提、EVM状態遷移、PBFTの n ≥ 3f+1 と故障・同期仮定が各言語で同じ意味になるよう確認した。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "5コードフェンス（Mermaid図2つ、Solidity例3つ）を全翻訳で対照。脆弱・状態先行の出金例、Solidity 0.8以降の算術、unchecked、説明用で未監査の範囲を確認した。コンパイルやセキュリティ監査は実施していない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "各言語の内部リンクを公開ルート一覧と照合し、記事全体の内部ルート不整合がないことを確認。Bitcoin白書、Ethereum公式資料、Solidity公式資料、EIP-20、PBFT論文、Hyperledger公式資料の7参照リンクを確認した。"
+        }
+      },
+      "summary": "日本語原文と翻訳を意味・用語・数式・図表/コード・リンクの範囲で照合し、確認できた事実関係の過度な一般化、実装上の誤解、リンク不備を全言語で修正した。",
+      "limitations": [
+        "校閲者はCodex (AI)。独立した専門家または母語話者による校閲を実施したとは主張しない。",
+        "証跡は2026-11-27時点の日本語原文と各翻訳のSHA-256ハッシュに対応する。以後の編集は再確認が必要。",
+        "Solidityコードは静的な内容照合のみ。コンパイル、実行テスト、独立セキュリティ監査をしていない。",
+        "タイ語版は存在しないため対象外で、校閲済みとは記録しない。",
+        "全体の本番相当ビルドは成功したが、公開・デプロイは行っていない。公開後の実サイト確認は未実施。",
+        "用語の自然さや文化的含意について、各言語の母語話者による最終確認が残る。"
+      ]
+    },
+    "post/blockchain-technology-smart-contract-distributed-ledger/index.es.md": {
+      "source": "post/blockchain-technology-smart-contract-distributed-ledger/index.md",
+      "sourceHash": "600abfe35ee967b50c5ffded615a637f7d83a6cc0733b685761f8825168490f5",
+      "translationHash": "e25a36c8d1cdd427ebc35dcdb653432d5c579df536e6745dab6de5145a3939ab",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と翻訳全体を段落単位で照合。ハッシュ連鎖・合意方式・EVM・トークン規格・スマートコントラクトの性質と前提を照合し、無条件の改ざん耐性や安全性を示す表現を限定した。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "DLT、ハッシュ、PoWの累積作業量、PoSのバリデータとスラッシング、PBFTのクォーラムとファイナリティ、EVM、ERC-20、再入可能性の用語と方式固有の違いを照合した。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "3つの表示数式と本文の数式表現を照合。SHA-256の確率式の前提、EVM状態遷移、PBFTの n ≥ 3f+1 と故障・同期仮定が各言語で同じ意味になるよう確認した。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "5コードフェンス（Mermaid図2つ、Solidity例3つ）を全翻訳で対照。脆弱・状態先行の出金例、Solidity 0.8以降の算術、unchecked、説明用で未監査の範囲を確認した。コンパイルやセキュリティ監査は実施していない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "各言語の内部リンクを公開ルート一覧と照合し、記事全体の内部ルート不整合がないことを確認。Bitcoin白書、Ethereum公式資料、Solidity公式資料、EIP-20、PBFT論文、Hyperledger公式資料の7参照リンクを確認した。"
+        }
+      },
+      "summary": "日本語原文と翻訳を意味・用語・数式・図表/コード・リンクの範囲で照合し、確認できた事実関係の過度な一般化、実装上の誤解、リンク不備を全言語で修正した。",
+      "limitations": [
+        "校閲者はCodex (AI)。独立した専門家または母語話者による校閲を実施したとは主張しない。",
+        "証跡は2026-11-27時点の日本語原文と各翻訳のSHA-256ハッシュに対応する。以後の編集は再確認が必要。",
+        "Solidityコードは静的な内容照合のみ。コンパイル、実行テスト、独立セキュリティ監査をしていない。",
+        "タイ語版は存在しないため対象外で、校閲済みとは記録しない。",
+        "全体の本番相当ビルドは成功したが、公開・デプロイは行っていない。公開後の実サイト確認は未実施。",
+        "用語の自然さや文化的含意について、各言語の母語話者による最終確認が残る。"
+      ]
+    },
+    "post/blockchain-technology-smart-contract-distributed-ledger/index.fr.md": {
+      "source": "post/blockchain-technology-smart-contract-distributed-ledger/index.md",
+      "sourceHash": "600abfe35ee967b50c5ffded615a637f7d83a6cc0733b685761f8825168490f5",
+      "translationHash": "5ed0d21f393582fc86acab518173da4b8a1e5f04e7710debe63104e263890d42",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と翻訳全体を段落単位で照合。ハッシュ連鎖・合意方式・EVM・トークン規格・スマートコントラクトの性質と前提を照合し、無条件の改ざん耐性や安全性を示す表現を限定した。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "DLT、ハッシュ、PoWの累積作業量、PoSのバリデータとスラッシング、PBFTのクォーラムとファイナリティ、EVM、ERC-20、再入可能性の用語と方式固有の違いを照合した。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "3つの表示数式と本文の数式表現を照合。SHA-256の確率式の前提、EVM状態遷移、PBFTの n ≥ 3f+1 と故障・同期仮定が各言語で同じ意味になるよう確認した。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "5コードフェンス（Mermaid図2つ、Solidity例3つ）を全翻訳で対照。脆弱・状態先行の出金例、Solidity 0.8以降の算術、unchecked、説明用で未監査の範囲を確認した。コンパイルやセキュリティ監査は実施していない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "各言語の内部リンクを公開ルート一覧と照合し、記事全体の内部ルート不整合がないことを確認。Bitcoin白書、Ethereum公式資料、Solidity公式資料、EIP-20、PBFT論文、Hyperledger公式資料の7参照リンクを確認した。"
+        }
+      },
+      "summary": "日本語原文と翻訳を意味・用語・数式・図表/コード・リンクの範囲で照合し、確認できた事実関係の過度な一般化、実装上の誤解、リンク不備を全言語で修正した。",
+      "limitations": [
+        "校閲者はCodex (AI)。独立した専門家または母語話者による校閲を実施したとは主張しない。",
+        "証跡は2026-11-27時点の日本語原文と各翻訳のSHA-256ハッシュに対応する。以後の編集は再確認が必要。",
+        "Solidityコードは静的な内容照合のみ。コンパイル、実行テスト、独立セキュリティ監査をしていない。",
+        "タイ語版は存在しないため対象外で、校閲済みとは記録しない。",
+        "全体の本番相当ビルドは成功したが、公開・デプロイは行っていない。公開後の実サイト確認は未実施。",
+        "用語の自然さや文化的含意について、各言語の母語話者による最終確認が残る。"
+      ]
+    },
+    "post/blockchain-technology-smart-contract-distributed-ledger/index.hi.md": {
+      "source": "post/blockchain-technology-smart-contract-distributed-ledger/index.md",
+      "sourceHash": "600abfe35ee967b50c5ffded615a637f7d83a6cc0733b685761f8825168490f5",
+      "translationHash": "a75e1a1eb2acb821d786dc9f9b0f69e38ca57af19fb56adae9ffc1ecc9934263",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と翻訳全体を段落単位で照合。ハッシュ連鎖・合意方式・EVM・トークン規格・スマートコントラクトの性質と前提を照合し、無条件の改ざん耐性や安全性を示す表現を限定した。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "DLT、ハッシュ、PoWの累積作業量、PoSのバリデータとスラッシング、PBFTのクォーラムとファイナリティ、EVM、ERC-20、再入可能性の用語と方式固有の違いを照合した。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "3つの表示数式と本文の数式表現を照合。SHA-256の確率式の前提、EVM状態遷移、PBFTの n ≥ 3f+1 と故障・同期仮定が各言語で同じ意味になるよう確認した。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "5コードフェンス（Mermaid図2つ、Solidity例3つ）を全翻訳で対照。脆弱・状態先行の出金例、Solidity 0.8以降の算術、unchecked、説明用で未監査の範囲を確認した。コンパイルやセキュリティ監査は実施していない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "各言語の内部リンクを公開ルート一覧と照合し、記事全体の内部ルート不整合がないことを確認。Bitcoin白書、Ethereum公式資料、Solidity公式資料、EIP-20、PBFT論文、Hyperledger公式資料の7参照リンクを確認した。"
+        }
+      },
+      "summary": "日本語原文と翻訳を意味・用語・数式・図表/コード・リンクの範囲で照合し、確認できた事実関係の過度な一般化、実装上の誤解、リンク不備を全言語で修正した。",
+      "limitations": [
+        "校閲者はCodex (AI)。独立した専門家または母語話者による校閲を実施したとは主張しない。",
+        "証跡は2026-11-27時点の日本語原文と各翻訳のSHA-256ハッシュに対応する。以後の編集は再確認が必要。",
+        "Solidityコードは静的な内容照合のみ。コンパイル、実行テスト、独立セキュリティ監査をしていない。",
+        "タイ語版は存在しないため対象外で、校閲済みとは記録しない。",
+        "全体の本番相当ビルドは成功したが、公開・デプロイは行っていない。公開後の実サイト確認は未実施。",
+        "用語の自然さや文化的含意について、各言語の母語話者による最終確認が残る。"
+      ]
+    },
+    "post/blockchain-technology-smart-contract-distributed-ledger/index.id.md": {
+      "source": "post/blockchain-technology-smart-contract-distributed-ledger/index.md",
+      "sourceHash": "600abfe35ee967b50c5ffded615a637f7d83a6cc0733b685761f8825168490f5",
+      "translationHash": "8c4419d49a3451864b11802da6b285dbb12241dd68c5195273f6fc00c7c2bd62",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と翻訳全体を段落単位で照合。ハッシュ連鎖・合意方式・EVM・トークン規格・スマートコントラクトの性質と前提を照合し、無条件の改ざん耐性や安全性を示す表現を限定した。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "DLT、ハッシュ、PoWの累積作業量、PoSのバリデータとスラッシング、PBFTのクォーラムとファイナリティ、EVM、ERC-20、再入可能性の用語と方式固有の違いを照合した。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "3つの表示数式と本文の数式表現を照合。SHA-256の確率式の前提、EVM状態遷移、PBFTの n ≥ 3f+1 と故障・同期仮定が各言語で同じ意味になるよう確認した。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "5コードフェンス（Mermaid図2つ、Solidity例3つ）を全翻訳で対照。脆弱・状態先行の出金例、Solidity 0.8以降の算術、unchecked、説明用で未監査の範囲を確認した。コンパイルやセキュリティ監査は実施していない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "各言語の内部リンクを公開ルート一覧と照合し、記事全体の内部ルート不整合がないことを確認。Bitcoin白書、Ethereum公式資料、Solidity公式資料、EIP-20、PBFT論文、Hyperledger公式資料の7参照リンクを確認した。"
+        }
+      },
+      "summary": "日本語原文と翻訳を意味・用語・数式・図表/コード・リンクの範囲で照合し、確認できた事実関係の過度な一般化、実装上の誤解、リンク不備を全言語で修正した。",
+      "limitations": [
+        "校閲者はCodex (AI)。独立した専門家または母語話者による校閲を実施したとは主張しない。",
+        "証跡は2026-11-27時点の日本語原文と各翻訳のSHA-256ハッシュに対応する。以後の編集は再確認が必要。",
+        "Solidityコードは静的な内容照合のみ。コンパイル、実行テスト、独立セキュリティ監査をしていない。",
+        "タイ語版は存在しないため対象外で、校閲済みとは記録しない。",
+        "全体の本番相当ビルドは成功したが、公開・デプロイは行っていない。公開後の実サイト確認は未実施。",
+        "用語の自然さや文化的含意について、各言語の母語話者による最終確認が残る。"
+      ]
+    },
+    "post/blockchain-technology-smart-contract-distributed-ledger/index.ko.md": {
+      "source": "post/blockchain-technology-smart-contract-distributed-ledger/index.md",
+      "sourceHash": "600abfe35ee967b50c5ffded615a637f7d83a6cc0733b685761f8825168490f5",
+      "translationHash": "24a8ce5483d37ccc222756d2853aca0b856c5c17d123fbbb33f688997238c52a",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と翻訳全体を段落単位で照合。ハッシュ連鎖・合意方式・EVM・トークン規格・スマートコントラクトの性質と前提を照合し、無条件の改ざん耐性や安全性を示す表現を限定した。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "DLT、ハッシュ、PoWの累積作業量、PoSのバリデータとスラッシング、PBFTのクォーラムとファイナリティ、EVM、ERC-20、再入可能性の用語と方式固有の違いを照合した。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "3つの表示数式と本文の数式表現を照合。SHA-256の確率式の前提、EVM状態遷移、PBFTの n ≥ 3f+1 と故障・同期仮定が各言語で同じ意味になるよう確認した。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "5コードフェンス（Mermaid図2つ、Solidity例3つ）を全翻訳で対照。脆弱・状態先行の出金例、Solidity 0.8以降の算術、unchecked、説明用で未監査の範囲を確認した。コンパイルやセキュリティ監査は実施していない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "各言語の内部リンクを公開ルート一覧と照合し、記事全体の内部ルート不整合がないことを確認。Bitcoin白書、Ethereum公式資料、Solidity公式資料、EIP-20、PBFT論文、Hyperledger公式資料の7参照リンクを確認した。"
+        }
+      },
+      "summary": "日本語原文と翻訳を意味・用語・数式・図表/コード・リンクの範囲で照合し、確認できた事実関係の過度な一般化、実装上の誤解、リンク不備を全言語で修正した。",
+      "limitations": [
+        "校閲者はCodex (AI)。独立した専門家または母語話者による校閲を実施したとは主張しない。",
+        "証跡は2026-11-27時点の日本語原文と各翻訳のSHA-256ハッシュに対応する。以後の編集は再確認が必要。",
+        "Solidityコードは静的な内容照合のみ。コンパイル、実行テスト、独立セキュリティ監査をしていない。",
+        "タイ語版は存在しないため対象外で、校閲済みとは記録しない。",
+        "全体の本番相当ビルドは成功したが、公開・デプロイは行っていない。公開後の実サイト確認は未実施。",
+        "用語の自然さや文化的含意について、各言語の母語話者による最終確認が残る。"
+      ]
+    },
+    "post/blockchain-technology-smart-contract-distributed-ledger/index.pt.md": {
+      "source": "post/blockchain-technology-smart-contract-distributed-ledger/index.md",
+      "sourceHash": "600abfe35ee967b50c5ffded615a637f7d83a6cc0733b685761f8825168490f5",
+      "translationHash": "1fdaf18d45d453aaa0d9a53f0cc8b2dd20ddb846b84dff724b3f677c58cef6ba",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と翻訳全体を段落単位で照合。ハッシュ連鎖・合意方式・EVM・トークン規格・スマートコントラクトの性質と前提を照合し、無条件の改ざん耐性や安全性を示す表現を限定した。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "DLT、ハッシュ、PoWの累積作業量、PoSのバリデータとスラッシング、PBFTのクォーラムとファイナリティ、EVM、ERC-20、再入可能性の用語と方式固有の違いを照合した。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "3つの表示数式と本文の数式表現を照合。SHA-256の確率式の前提、EVM状態遷移、PBFTの n ≥ 3f+1 と故障・同期仮定が各言語で同じ意味になるよう確認した。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "5コードフェンス（Mermaid図2つ、Solidity例3つ）を全翻訳で対照。脆弱・状態先行の出金例、Solidity 0.8以降の算術、unchecked、説明用で未監査の範囲を確認した。コンパイルやセキュリティ監査は実施していない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "各言語の内部リンクを公開ルート一覧と照合し、記事全体の内部ルート不整合がないことを確認。Bitcoin白書、Ethereum公式資料、Solidity公式資料、EIP-20、PBFT論文、Hyperledger公式資料の7参照リンクを確認した。"
+        }
+      },
+      "summary": "日本語原文と翻訳を意味・用語・数式・図表/コード・リンクの範囲で照合し、確認できた事実関係の過度な一般化、実装上の誤解、リンク不備を全言語で修正した。",
+      "limitations": [
+        "校閲者はCodex (AI)。独立した専門家または母語話者による校閲を実施したとは主張しない。",
+        "証跡は2026-11-27時点の日本語原文と各翻訳のSHA-256ハッシュに対応する。以後の編集は再確認が必要。",
+        "Solidityコードは静的な内容照合のみ。コンパイル、実行テスト、独立セキュリティ監査をしていない。",
+        "タイ語版は存在しないため対象外で、校閲済みとは記録しない。",
+        "全体の本番相当ビルドは成功したが、公開・デプロイは行っていない。公開後の実サイト確認は未実施。",
+        "用語の自然さや文化的含意について、各言語の母語話者による最終確認が残る。"
+      ]
+    },
+    "post/blockchain-technology-smart-contract-distributed-ledger/index.ru.md": {
+      "source": "post/blockchain-technology-smart-contract-distributed-ledger/index.md",
+      "sourceHash": "600abfe35ee967b50c5ffded615a637f7d83a6cc0733b685761f8825168490f5",
+      "translationHash": "a0e0008755b8a663e149ec40ce67ecf4cdd1883ad6d1ea178b3ce0d7793002a3",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と翻訳全体を段落単位で照合。ハッシュ連鎖・合意方式・EVM・トークン規格・スマートコントラクトの性質と前提を照合し、無条件の改ざん耐性や安全性を示す表現を限定した。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "DLT、ハッシュ、PoWの累積作業量、PoSのバリデータとスラッシング、PBFTのクォーラムとファイナリティ、EVM、ERC-20、再入可能性の用語と方式固有の違いを照合した。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "3つの表示数式と本文の数式表現を照合。SHA-256の確率式の前提、EVM状態遷移、PBFTの n ≥ 3f+1 と故障・同期仮定が各言語で同じ意味になるよう確認した。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "5コードフェンス（Mermaid図2つ、Solidity例3つ）を全翻訳で対照。脆弱・状態先行の出金例、Solidity 0.8以降の算術、unchecked、説明用で未監査の範囲を確認した。コンパイルやセキュリティ監査は実施していない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "各言語の内部リンクを公開ルート一覧と照合し、記事全体の内部ルート不整合がないことを確認。Bitcoin白書、Ethereum公式資料、Solidity公式資料、EIP-20、PBFT論文、Hyperledger公式資料の7参照リンクを確認した。"
+        }
+      },
+      "summary": "日本語原文と翻訳を意味・用語・数式・図表/コード・リンクの範囲で照合し、確認できた事実関係の過度な一般化、実装上の誤解、リンク不備を全言語で修正した。",
+      "limitations": [
+        "校閲者はCodex (AI)。独立した専門家または母語話者による校閲を実施したとは主張しない。",
+        "証跡は2026-11-27時点の日本語原文と各翻訳のSHA-256ハッシュに対応する。以後の編集は再確認が必要。",
+        "Solidityコードは静的な内容照合のみ。コンパイル、実行テスト、独立セキュリティ監査をしていない。",
+        "タイ語版は存在しないため対象外で、校閲済みとは記録しない。",
+        "全体の本番相当ビルドは成功したが、公開・デプロイは行っていない。公開後の実サイト確認は未実施。",
+        "用語の自然さや文化的含意について、各言語の母語話者による最終確認が残る。"
+      ]
+    },
+    "post/blockchain-technology-smart-contract-distributed-ledger/index.zh-cn.md": {
+      "source": "post/blockchain-technology-smart-contract-distributed-ledger/index.md",
+      "sourceHash": "600abfe35ee967b50c5ffded615a637f7d83a6cc0733b685761f8825168490f5",
+      "translationHash": "b27eadf650443bb9dbd7a194972b890ca4110f2d70ca13d6c947a827ff53a5c3",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と翻訳全体を段落単位で照合。ハッシュ連鎖・合意方式・EVM・トークン規格・スマートコントラクトの性質と前提を照合し、無条件の改ざん耐性や安全性を示す表現を限定した。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "DLT、ハッシュ、PoWの累積作業量、PoSのバリデータとスラッシング、PBFTのクォーラムとファイナリティ、EVM、ERC-20、再入可能性の用語と方式固有の違いを照合した。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "3つの表示数式と本文の数式表現を照合。SHA-256の確率式の前提、EVM状態遷移、PBFTの n ≥ 3f+1 と故障・同期仮定が各言語で同じ意味になるよう確認した。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "5コードフェンス（Mermaid図2つ、Solidity例3つ）を全翻訳で対照。脆弱・状態先行の出金例、Solidity 0.8以降の算術、unchecked、説明用で未監査の範囲を確認した。コンパイルやセキュリティ監査は実施していない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "各言語の内部リンクを公開ルート一覧と照合し、記事全体の内部ルート不整合がないことを確認。Bitcoin白書、Ethereum公式資料、Solidity公式資料、EIP-20、PBFT論文、Hyperledger公式資料の7参照リンクを確認した。"
+        }
+      },
+      "summary": "日本語原文と翻訳を意味・用語・数式・図表/コード・リンクの範囲で照合し、確認できた事実関係の過度な一般化、実装上の誤解、リンク不備を全言語で修正した。",
+      "limitations": [
+        "校閲者はCodex (AI)。独立した専門家または母語話者による校閲を実施したとは主張しない。",
+        "証跡は2026-11-27時点の日本語原文と各翻訳のSHA-256ハッシュに対応する。以後の編集は再確認が必要。",
+        "Solidityコードは静的な内容照合のみ。コンパイル、実行テスト、独立セキュリティ監査をしていない。",
+        "タイ語版は存在しないため対象外で、校閲済みとは記録しない。",
+        "全体の本番相当ビルドは成功したが、公開・デプロイは行っていない。公開後の実サイト確認は未実施。",
+        "用語の自然さや文化的含意について、各言語の母語話者による最終確認が残る。"
+      ]
+    },
+    "post/blockchain-technology-smart-contract-distributed-ledger/index.zh-tw.md": {
+      "source": "post/blockchain-technology-smart-contract-distributed-ledger/index.md",
+      "sourceHash": "600abfe35ee967b50c5ffded615a637f7d83a6cc0733b685761f8825168490f5",
+      "translationHash": "2b1f4de9aee13455ae0ae665ef953f14c37eecc2747844f988d8f7f48f714636",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と翻訳全体を段落単位で照合。ハッシュ連鎖・合意方式・EVM・トークン規格・スマートコントラクトの性質と前提を照合し、無条件の改ざん耐性や安全性を示す表現を限定した。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "DLT、ハッシュ、PoWの累積作業量、PoSのバリデータとスラッシング、PBFTのクォーラムとファイナリティ、EVM、ERC-20、再入可能性の用語と方式固有の違いを照合した。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "3つの表示数式と本文の数式表現を照合。SHA-256の確率式の前提、EVM状態遷移、PBFTの n ≥ 3f+1 と故障・同期仮定が各言語で同じ意味になるよう確認した。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "5コードフェンス（Mermaid図2つ、Solidity例3つ）を全翻訳で対照。脆弱・状態先行の出金例、Solidity 0.8以降の算術、unchecked、説明用で未監査の範囲を確認した。コンパイルやセキュリティ監査は実施していない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "各言語の内部リンクを公開ルート一覧と照合し、記事全体の内部ルート不整合がないことを確認。Bitcoin白書、Ethereum公式資料、Solidity公式資料、EIP-20、PBFT論文、Hyperledger公式資料の7参照リンクを確認した。"
+        }
+      },
+      "summary": "日本語原文と翻訳を意味・用語・数式・図表/コード・リンクの範囲で照合し、確認できた事実関係の過度な一般化、実装上の誤解、リンク不備を全言語で修正した。",
+      "limitations": [
+        "校閲者はCodex (AI)。独立した専門家または母語話者による校閲を実施したとは主張しない。",
+        "証跡は2026-11-27時点の日本語原文と各翻訳のSHA-256ハッシュに対応する。以後の編集は再確認が必要。",
+        "Solidityコードは静的な内容照合のみ。コンパイル、実行テスト、独立セキュリティ監査をしていない。",
+        "タイ語版は存在しないため対象外で、校閲済みとは記録しない。",
+        "全体の本番相当ビルドは成功したが、公開・デプロイは行っていない。公開後の実サイト確認は未実施。",
+        "用語の自然さや文化的含意について、各言語の母語話者による最終確認が残る。"
+      ]
+    }
+  }
+}

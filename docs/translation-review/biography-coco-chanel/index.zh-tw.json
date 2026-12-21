@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-coco-chanel/index.zh-tw.md": {
+      "source": "post/biography-coco-chanel/index.md",
+      "sourceHash": "3e4d35f3257313ea3cacff2a2e45e23d673df6c734b5ebb55bea93a34f1fd5fc",
+      "translationHash": "b6cf4fa10b3c40d627b72154003acc0140a998831067ced183031e76ec5b8093",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Traditional Chinese edition with the revised Japanese source. Corrected mother’s death/age, Aubazine chronology, qualified nickname and aesthetic-origin accounts, distinguished the 1909/1910 shops, credited N°5 to Ernest Beaux, clarified the black dress/Vogue history, wartime record and comeback dates."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Traditional Chinese terms and names for 索米爾、奧巴辛、康朋街、針織布料、恩尼斯·博、N°5、高級訂製時裝 and 香奈兒套裝."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations or mathematical claims occur; dates and ages were checked."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code occurs. Mermaid timeline wording was checked against the revised chronology; rendered SVG was not separately inspected."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Reviewed the eight shared source links: Met Museum, CHANEL biography/chronology, V&A article/exhibition, Independent wartime-history report, and Cambridge University Press study. No internal article links."
+        }
+      },
+      "summary": "AI proofreading of the complete Traditional Chinese translation against the revised Japanese source. Corrected factual and chronological errors, toned down unsupported claims, clarified wartime ambiguity, revised Mermaid timeline and added references.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent Traditional Chinese native-speaker copyedit is claimed.",
+        "Evidence applies only to the exact Japanese source and Traditional Chinese translation hashes listed.",
+        "One translation remains unreviewed. Hugo rendering and live publication verification are pending."
+      ]
+    }
+  }
+}

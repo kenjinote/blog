@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/リーマン予想と素数の分布/index.ar.md": {
+      "source": "post/リーマン予想と素数の分布/index.md",
+      "sourceHash": "24017d3d99724f606c1faa344d73e8f5a24f635285682a60c5035e149c409f0f",
+      "translationHash": "26f671b5d1866c422f4d5eeaf4228f8cff1faaf458a5a09feeb7c333431e775d",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版で素数定理、ゼータ関数、リーマン予想と暗号の関係を照合。2026年12月のClayの評価状況を追記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "RHとディリクレL関数のGRH、Miller–RabinとAKS、形式証明と人間による評価を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "明示公式のψ₀、零点和の対称極限、対数積分の主値と条件付きSchoenfeld評価を明記。RSAの互いに異なる素数と互いに素な指数の条件を追加。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。RSAの図の識別子重複を修正し、13版の2図と数式をブラウザで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Clayの2026年12月4日声明、NIST DLMF、RFC 8017、NIST耐量子暗号資料を参照。"
+        }
+      },
+      "summary": "形式証明の発表と評価状況、明示公式の条件、RSAとRHの関係を修正し、図の重複IDを解消。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/リーマン予想と素数の分布/index.de.md": {
+      "source": "post/リーマン予想と素数の分布/index.md",
+      "sourceHash": "24017d3d99724f606c1faa344d73e8f5a24f635285682a60c5035e149c409f0f",
+      "translationHash": "b0c4df43aec1ab7957fd370a6fec10e63acfbea234e22d3b6314307eaf0dce31",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版で素数定理、ゼータ関数、リーマン予想と暗号の関係を照合。2026年12月のClayの評価状況を追記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "RHとディリクレL関数のGRH、Miller–RabinとAKS、形式証明と人間による評価を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "明示公式のψ₀、零点和の対称極限、対数積分の主値と条件付きSchoenfeld評価を明記。RSAの互いに異なる素数と互いに素な指数の条件を追加。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。RSAの図の識別子重複を修正し、13版の2図と数式をブラウザで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Clayの2026年12月4日声明、NIST DLMF、RFC 8017、NIST耐量子暗号資料を参照。"
+        }
+      },
+      "summary": "形式証明の発表と評価状況、明示公式の条件、RSAとRHの関係を修正し、図の重複IDを解消。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/リーマン予想と素数の分布/index.en.md": {
+      "source": "post/リーマン予想と素数の分布/index.md",
+      "sourceHash": "24017d3d99724f606c1faa344d73e8f5a24f635285682a60c5035e149c409f0f",
+      "translationHash": "7ff089bd822b60717e814db78ae009aab547094e07a3db41ee179b4be810dbd5",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版で素数定理、ゼータ関数、リーマン予想と暗号の関係を照合。2026年12月のClayの評価状況を追記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "RHとディリクレL関数のGRH、Miller–RabinとAKS、形式証明と人間による評価を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "明示公式のψ₀、零点和の対称極限、対数積分の主値と条件付きSchoenfeld評価を明記。RSAの互いに異なる素数と互いに素な指数の条件を追加。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。RSAの図の識別子重複を修正し、13版の2図と数式をブラウザで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Clayの2026年12月4日声明、NIST DLMF、RFC 8017、NIST耐量子暗号資料を参照。"
+        }
+      },
+      "summary": "形式証明の発表と評価状況、明示公式の条件、RSAとRHの関係を修正し、図の重複IDを解消。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/リーマン予想と素数の分布/index.es.md": {
+      "source": "post/リーマン予想と素数の分布/index.md",
+      "sourceHash": "24017d3d99724f606c1faa344d73e8f5a24f635285682a60c5035e149c409f0f",
+      "translationHash": "16b15b7f4f9f13f86f83b16f97e4421bb3480be2b83ff7d9c38f6ea4f4613cb0",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版で素数定理、ゼータ関数、リーマン予想と暗号の関係を照合。2026年12月のClayの評価状況を追記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "RHとディリクレL関数のGRH、Miller–RabinとAKS、形式証明と人間による評価を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "明示公式のψ₀、零点和の対称極限、対数積分の主値と条件付きSchoenfeld評価を明記。RSAの互いに異なる素数と互いに素な指数の条件を追加。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。RSAの図の識別子重複を修正し、13版の2図と数式をブラウザで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Clayの2026年12月4日声明、NIST DLMF、RFC 8017、NIST耐量子暗号資料を参照。"
+        }
+      },
+      "summary": "形式証明の発表と評価状況、明示公式の条件、RSAとRHの関係を修正し、図の重複IDを解消。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/リーマン予想と素数の分布/index.fr.md": {
+      "source": "post/リーマン予想と素数の分布/index.md",
+      "sourceHash": "24017d3d99724f606c1faa344d73e8f5a24f635285682a60c5035e149c409f0f",
+      "translationHash": "838ec39dbbd0b7bab4646955c2034c0a3e4ee90866c8961edd9989481d4054e5",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版で素数定理、ゼータ関数、リーマン予想と暗号の関係を照合。2026年12月のClayの評価状況を追記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "RHとディリクレL関数のGRH、Miller–RabinとAKS、形式証明と人間による評価を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "明示公式のψ₀、零点和の対称極限、対数積分の主値と条件付きSchoenfeld評価を明記。RSAの互いに異なる素数と互いに素な指数の条件を追加。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。RSAの図の識別子重複を修正し、13版の2図と数式をブラウザで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Clayの2026年12月4日声明、NIST DLMF、RFC 8017、NIST耐量子暗号資料を参照。"
+        }
+      },
+      "summary": "形式証明の発表と評価状況、明示公式の条件、RSAとRHの関係を修正し、図の重複IDを解消。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/リーマン予想と素数の分布/index.hi.md": {
+      "source": "post/リーマン予想と素数の分布/index.md",
+      "sourceHash": "24017d3d99724f606c1faa344d73e8f5a24f635285682a60c5035e149c409f0f",
+      "translationHash": "1ac94811e3bf82b4f85a6909d4aa8878bcf11177d12bb7da56fd708d143c45f1",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版で素数定理、ゼータ関数、リーマン予想と暗号の関係を照合。2026年12月のClayの評価状況を追記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "RHとディリクレL関数のGRH、Miller–RabinとAKS、形式証明と人間による評価を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "明示公式のψ₀、零点和の対称極限、対数積分の主値と条件付きSchoenfeld評価を明記。RSAの互いに異なる素数と互いに素な指数の条件を追加。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。RSAの図の識別子重複を修正し、13版の2図と数式をブラウザで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Clayの2026年12月4日声明、NIST DLMF、RFC 8017、NIST耐量子暗号資料を参照。"
+        }
+      },
+      "summary": "形式証明の発表と評価状況、明示公式の条件、RSAとRHの関係を修正し、図の重複IDを解消。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/リーマン予想と素数の分布/index.id.md": {
+      "source": "post/リーマン予想と素数の分布/index.md",
+      "sourceHash": "24017d3d99724f606c1faa344d73e8f5a24f635285682a60c5035e149c409f0f",
+      "translationHash": "8466cb5c9a177e7401669ecab591a3c1e435806cae8861c8dfd09461778a6238",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版で素数定理、ゼータ関数、リーマン予想と暗号の関係を照合。2026年12月のClayの評価状況を追記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "RHとディリクレL関数のGRH、Miller–RabinとAKS、形式証明と人間による評価を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "明示公式のψ₀、零点和の対称極限、対数積分の主値と条件付きSchoenfeld評価を明記。RSAの互いに異なる素数と互いに素な指数の条件を追加。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。RSAの図の識別子重複を修正し、13版の2図と数式をブラウザで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Clayの2026年12月4日声明、NIST DLMF、RFC 8017、NIST耐量子暗号資料を参照。"
+        }
+      },
+      "summary": "形式証明の発表と評価状況、明示公式の条件、RSAとRHの関係を修正し、図の重複IDを解消。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/リーマン予想と素数の分布/index.ko.md": {
+      "source": "post/リーマン予想と素数の分布/index.md",
+      "sourceHash": "24017d3d99724f606c1faa344d73e8f5a24f635285682a60c5035e149c409f0f",
+      "translationHash": "f7a7210eedacdb4ff43e5d2cca33ffdc5a643bd794a9041831aa64520d529474",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版で素数定理、ゼータ関数、リーマン予想と暗号の関係を照合。2026年12月のClayの評価状況を追記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "RHとディリクレL関数のGRH、Miller–RabinとAKS、形式証明と人間による評価を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "明示公式のψ₀、零点和の対称極限、対数積分の主値と条件付きSchoenfeld評価を明記。RSAの互いに異なる素数と互いに素な指数の条件を追加。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。RSAの図の識別子重複を修正し、13版の2図と数式をブラウザで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Clayの2026年12月4日声明、NIST DLMF、RFC 8017、NIST耐量子暗号資料を参照。"
+        }
+      },
+      "summary": "形式証明の発表と評価状況、明示公式の条件、RSAとRHの関係を修正し、図の重複IDを解消。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/リーマン予想と素数の分布/index.pt.md": {
+      "source": "post/リーマン予想と素数の分布/index.md",
+      "sourceHash": "24017d3d99724f606c1faa344d73e8f5a24f635285682a60c5035e149c409f0f",
+      "translationHash": "73585c644e2e72e4acebff4171e44256e7eb02be21713cf9e16e2f5a7e3f20bc",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版で素数定理、ゼータ関数、リーマン予想と暗号の関係を照合。2026年12月のClayの評価状況を追記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "RHとディリクレL関数のGRH、Miller–RabinとAKS、形式証明と人間による評価を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "明示公式のψ₀、零点和の対称極限、対数積分の主値と条件付きSchoenfeld評価を明記。RSAの互いに異なる素数と互いに素な指数の条件を追加。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。RSAの図の識別子重複を修正し、13版の2図と数式をブラウザで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Clayの2026年12月4日声明、NIST DLMF、RFC 8017、NIST耐量子暗号資料を参照。"
+        }
+      },
+      "summary": "形式証明の発表と評価状況、明示公式の条件、RSAとRHの関係を修正し、図の重複IDを解消。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/リーマン予想と素数の分布/index.ru.md": {
+      "source": "post/リーマン予想と素数の分布/index.md",
+      "sourceHash": "24017d3d99724f606c1faa344d73e8f5a24f635285682a60c5035e149c409f0f",
+      "translationHash": "2e48b68c6368d3ac1d464b5613978281fb78e1d87e5d6c219ee6d667543d1fd4",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版で素数定理、ゼータ関数、リーマン予想と暗号の関係を照合。2026年12月のClayの評価状況を追記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "RHとディリクレL関数のGRH、Miller–RabinとAKS、形式証明と人間による評価を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "明示公式のψ₀、零点和の対称極限、対数積分の主値と条件付きSchoenfeld評価を明記。RSAの互いに異なる素数と互いに素な指数の条件を追加。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。RSAの図の識別子重複を修正し、13版の2図と数式をブラウザで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Clayの2026年12月4日声明、NIST DLMF、RFC 8017、NIST耐量子暗号資料を参照。"
+        }
+      },
+      "summary": "形式証明の発表と評価状況、明示公式の条件、RSAとRHの関係を修正し、図の重複IDを解消。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/リーマン予想と素数の分布/index.zh-cn.md": {
+      "source": "post/リーマン予想と素数の分布/index.md",
+      "sourceHash": "24017d3d99724f606c1faa344d73e8f5a24f635285682a60c5035e149c409f0f",
+      "translationHash": "4e9c09bd6131a4470fdf150d85a1d77c3d8528c5055c5b79d8ef4f7f878c7e51",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版で素数定理、ゼータ関数、リーマン予想と暗号の関係を照合。2026年12月のClayの評価状況を追記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "RHとディリクレL関数のGRH、Miller–RabinとAKS、形式証明と人間による評価を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "明示公式のψ₀、零点和の対称極限、対数積分の主値と条件付きSchoenfeld評価を明記。RSAの互いに異なる素数と互いに素な指数の条件を追加。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。RSAの図の識別子重複を修正し、13版の2図と数式をブラウザで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Clayの2026年12月4日声明、NIST DLMF、RFC 8017、NIST耐量子暗号資料を参照。"
+        }
+      },
+      "summary": "形式証明の発表と評価状況、明示公式の条件、RSAとRHの関係を修正し、図の重複IDを解消。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/リーマン予想と素数の分布/index.zh-tw.md": {
+      "source": "post/リーマン予想と素数の分布/index.md",
+      "sourceHash": "24017d3d99724f606c1faa344d73e8f5a24f635285682a60c5035e149c409f0f",
+      "translationHash": "3ff8e613e198661b24c58a9c0554269dff039b9c4f99ad0a2629b504cff9c0bf",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版で素数定理、ゼータ関数、リーマン予想と暗号の関係を照合。2026年12月のClayの評価状況を追記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "RHとディリクレL関数のGRH、Miller–RabinとAKS、形式証明と人間による評価を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "明示公式のψ₀、零点和の対称極限、対数積分の主値と条件付きSchoenfeld評価を明記。RSAの互いに異なる素数と互いに素な指数の条件を追加。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。RSAの図の識別子重複を修正し、13版の2図と数式をブラウザで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Clayの2026年12月4日声明、NIST DLMF、RFC 8017、NIST耐量子暗号資料を参照。"
+        }
+      },
+      "summary": "形式証明の発表と評価状況、明示公式の条件、RSAとRHの関係を修正し、図の重複IDを解消。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    }
+  }
+}

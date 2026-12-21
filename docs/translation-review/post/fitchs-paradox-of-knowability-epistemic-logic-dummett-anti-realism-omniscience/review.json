@@ -1,0 +1,449 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/fitchs-paradox-of-knowability-epistemic-logic-dummett-anti-realism-omniscience/index.ar.md": {
+      "source": "post/fitchs-paradox-of-knowability-epistemic-logic-dummett-anti-realism-omniscience/index.ja.md",
+      "sourceHash": "d37bcb55624ee4b37cb865561906f48fe5645418b39048890bc9ebf1f45b9691",
+      "translationHash": "c6c58487034a3e545e6f565f983e7a5b908abf447c5b153c9d49dd8247e6a57c",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳について定理5の論理的含意、知識・可能性の読み、反論の位置付けを照合。1945年原稿の題名・審査月・撤回など未確認の断定を削除し、形式的帰結と哲学的解釈を分け、定理1という誤った帰属を中間補題に修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "可知性原理、全知性原理、知識の事実性と連言分配、直観主義的導出、基本命題への制限、Cartesian propositions、現実性演算子、動的認識論理の用語を13版で照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "未知の真理の補題、可知性原理から全知性原理への古典論理の導出、直観主義論理での二重否定までの帰結を確認。13版の数式をローカル描画しエラーなし。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。各言語2点のMermaid図をEdgeで描画し、図エラー・ID重複なし。図中の定理番号も原稿本文と整合させた。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "SEP、Cambridge掲載情報、Oxford University Press の Church 報告集と Tennant 著書への出典リンクを追加。13版のローカル記事URLはすべてHTTP 200。SEPとCambridgeはHTTP 200を確認。Oxfordの直アクセスは証明書またはCloudflare制限で検査できなかったが、検索結果上で出版社の書誌ページを確認。"
+        }
+      },
+      "summary": "Fitch の1945年匿名査読と1963年の定理5について、確認できない題名・月・撤回などの史実を除き、全13版を根拠資料に合わせて修正。中間補題を誤って定理1と呼ぶ表記、Tennant 著書名、結論の過剰な一般化を訂正し、導出の前提と未決着の論点を各言語で明記。",
+      "limitations": [
+        "Codex (AI) による校閲。各言語の母語話者および哲学・数理論理学の専門家による独立校閲は未実施。",
+        "多言語E5の類似度は翻訳の意味的同等性を証明しないため補助情報として使用。",
+        "出版社Oxford Academicへの直接HTTP検査は証明書エラーまたはCloudflare 403で完了できず。出版社書誌ページの存在は検索結果で確認。",
+        "13版はローカルHugo出力で描画検査。公開後の確認は未実施。"
+      ]
+    },
+    "post/fitchs-paradox-of-knowability-epistemic-logic-dummett-anti-realism-omniscience/index.de.md": {
+      "source": "post/fitchs-paradox-of-knowability-epistemic-logic-dummett-anti-realism-omniscience/index.ja.md",
+      "sourceHash": "d37bcb55624ee4b37cb865561906f48fe5645418b39048890bc9ebf1f45b9691",
+      "translationHash": "ead8a0fb2b7d5ee45ccbaff169dc24f46a8dad422e019e1ec2ad9cae434c1957",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳について定理5の論理的含意、知識・可能性の読み、反論の位置付けを照合。1945年原稿の題名・審査月・撤回など未確認の断定を削除し、形式的帰結と哲学的解釈を分け、定理1という誤った帰属を中間補題に修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "可知性原理、全知性原理、知識の事実性と連言分配、直観主義的導出、基本命題への制限、Cartesian propositions、現実性演算子、動的認識論理の用語を13版で照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "未知の真理の補題、可知性原理から全知性原理への古典論理の導出、直観主義論理での二重否定までの帰結を確認。13版の数式をローカル描画しエラーなし。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。各言語2点のMermaid図をEdgeで描画し、図エラー・ID重複なし。図中の定理番号も原稿本文と整合させた。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "SEP、Cambridge掲載情報、Oxford University Press の Church 報告集と Tennant 著書への出典リンクを追加。13版のローカル記事URLはすべてHTTP 200。SEPとCambridgeはHTTP 200を確認。Oxfordの直アクセスは証明書またはCloudflare制限で検査できなかったが、検索結果上で出版社の書誌ページを確認。"
+        }
+      },
+      "summary": "Fitch の1945年匿名査読と1963年の定理5について、確認できない題名・月・撤回などの史実を除き、全13版を根拠資料に合わせて修正。中間補題を誤って定理1と呼ぶ表記、Tennant 著書名、結論の過剰な一般化を訂正し、導出の前提と未決着の論点を各言語で明記。",
+      "limitations": [
+        "Codex (AI) による校閲。各言語の母語話者および哲学・数理論理学の専門家による独立校閲は未実施。",
+        "多言語E5の類似度は翻訳の意味的同等性を証明しないため補助情報として使用。",
+        "出版社Oxford Academicへの直接HTTP検査は証明書エラーまたはCloudflare 403で完了できず。出版社書誌ページの存在は検索結果で確認。",
+        "13版はローカルHugo出力で描画検査。公開後の確認は未実施。"
+      ]
+    },
+    "post/fitchs-paradox-of-knowability-epistemic-logic-dummett-anti-realism-omniscience/index.en.md": {
+      "source": "post/fitchs-paradox-of-knowability-epistemic-logic-dummett-anti-realism-omniscience/index.ja.md",
+      "sourceHash": "d37bcb55624ee4b37cb865561906f48fe5645418b39048890bc9ebf1f45b9691",
+      "translationHash": "beeeb9f2f6602b9616c169c65c341d30c0c979288b307bd29f70eb362ee55e17",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳について定理5の論理的含意、知識・可能性の読み、反論の位置付けを照合。1945年原稿の題名・審査月・撤回など未確認の断定を削除し、形式的帰結と哲学的解釈を分け、定理1という誤った帰属を中間補題に修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "可知性原理、全知性原理、知識の事実性と連言分配、直観主義的導出、基本命題への制限、Cartesian propositions、現実性演算子、動的認識論理の用語を13版で照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "未知の真理の補題、可知性原理から全知性原理への古典論理の導出、直観主義論理での二重否定までの帰結を確認。13版の数式をローカル描画しエラーなし。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。各言語2点のMermaid図をEdgeで描画し、図エラー・ID重複なし。図中の定理番号も原稿本文と整合させた。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "SEP、Cambridge掲載情報、Oxford University Press の Church 報告集と Tennant 著書への出典リンクを追加。13版のローカル記事URLはすべてHTTP 200。SEPとCambridgeはHTTP 200を確認。Oxfordの直アクセスは証明書またはCloudflare制限で検査できなかったが、検索結果上で出版社の書誌ページを確認。"
+        }
+      },
+      "summary": "Fitch の1945年匿名査読と1963年の定理5について、確認できない題名・月・撤回などの史実を除き、全13版を根拠資料に合わせて修正。中間補題を誤って定理1と呼ぶ表記、Tennant 著書名、結論の過剰な一般化を訂正し、導出の前提と未決着の論点を各言語で明記。",
+      "limitations": [
+        "Codex (AI) による校閲。各言語の母語話者および哲学・数理論理学の専門家による独立校閲は未実施。",
+        "多言語E5の類似度は翻訳の意味的同等性を証明しないため補助情報として使用。",
+        "出版社Oxford Academicへの直接HTTP検査は証明書エラーまたはCloudflare 403で完了できず。出版社書誌ページの存在は検索結果で確認。",
+        "13版はローカルHugo出力で描画検査。公開後の確認は未実施。"
+      ]
+    },
+    "post/fitchs-paradox-of-knowability-epistemic-logic-dummett-anti-realism-omniscience/index.es.md": {
+      "source": "post/fitchs-paradox-of-knowability-epistemic-logic-dummett-anti-realism-omniscience/index.ja.md",
+      "sourceHash": "d37bcb55624ee4b37cb865561906f48fe5645418b39048890bc9ebf1f45b9691",
+      "translationHash": "9017d91f1dba9c6207a66ff1d1ef8c76c4e907419d43f5e327edceefd2f59a35",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳について定理5の論理的含意、知識・可能性の読み、反論の位置付けを照合。1945年原稿の題名・審査月・撤回など未確認の断定を削除し、形式的帰結と哲学的解釈を分け、定理1という誤った帰属を中間補題に修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "可知性原理、全知性原理、知識の事実性と連言分配、直観主義的導出、基本命題への制限、Cartesian propositions、現実性演算子、動的認識論理の用語を13版で照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "未知の真理の補題、可知性原理から全知性原理への古典論理の導出、直観主義論理での二重否定までの帰結を確認。13版の数式をローカル描画しエラーなし。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。各言語2点のMermaid図をEdgeで描画し、図エラー・ID重複なし。図中の定理番号も原稿本文と整合させた。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "SEP、Cambridge掲載情報、Oxford University Press の Church 報告集と Tennant 著書への出典リンクを追加。13版のローカル記事URLはすべてHTTP 200。SEPとCambridgeはHTTP 200を確認。Oxfordの直アクセスは証明書またはCloudflare制限で検査できなかったが、検索結果上で出版社の書誌ページを確認。"
+        }
+      },
+      "summary": "Fitch の1945年匿名査読と1963年の定理5について、確認できない題名・月・撤回などの史実を除き、全13版を根拠資料に合わせて修正。中間補題を誤って定理1と呼ぶ表記、Tennant 著書名、結論の過剰な一般化を訂正し、導出の前提と未決着の論点を各言語で明記。",
+      "limitations": [
+        "Codex (AI) による校閲。各言語の母語話者および哲学・数理論理学の専門家による独立校閲は未実施。",
+        "多言語E5の類似度は翻訳の意味的同等性を証明しないため補助情報として使用。",
+        "出版社Oxford Academicへの直接HTTP検査は証明書エラーまたはCloudflare 403で完了できず。出版社書誌ページの存在は検索結果で確認。",
+        "13版はローカルHugo出力で描画検査。公開後の確認は未実施。"
+      ]
+    },
+    "post/fitchs-paradox-of-knowability-epistemic-logic-dummett-anti-realism-omniscience/index.fr.md": {
+      "source": "post/fitchs-paradox-of-knowability-epistemic-logic-dummett-anti-realism-omniscience/index.ja.md",
+      "sourceHash": "d37bcb55624ee4b37cb865561906f48fe5645418b39048890bc9ebf1f45b9691",
+      "translationHash": "dd2ad4c248f7c9284b512457cc718f7b65c734f882090b3ef549890e49b3ade6",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳について定理5の論理的含意、知識・可能性の読み、反論の位置付けを照合。1945年原稿の題名・審査月・撤回など未確認の断定を削除し、形式的帰結と哲学的解釈を分け、定理1という誤った帰属を中間補題に修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "可知性原理、全知性原理、知識の事実性と連言分配、直観主義的導出、基本命題への制限、Cartesian propositions、現実性演算子、動的認識論理の用語を13版で照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "未知の真理の補題、可知性原理から全知性原理への古典論理の導出、直観主義論理での二重否定までの帰結を確認。13版の数式をローカル描画しエラーなし。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。各言語2点のMermaid図をEdgeで描画し、図エラー・ID重複なし。図中の定理番号も原稿本文と整合させた。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "SEP、Cambridge掲載情報、Oxford University Press の Church 報告集と Tennant 著書への出典リンクを追加。13版のローカル記事URLはすべてHTTP 200。SEPとCambridgeはHTTP 200を確認。Oxfordの直アクセスは証明書またはCloudflare制限で検査できなかったが、検索結果上で出版社の書誌ページを確認。"
+        }
+      },
+      "summary": "Fitch の1945年匿名査読と1963年の定理5について、確認できない題名・月・撤回などの史実を除き、全13版を根拠資料に合わせて修正。中間補題を誤って定理1と呼ぶ表記、Tennant 著書名、結論の過剰な一般化を訂正し、導出の前提と未決着の論点を各言語で明記。",
+      "limitations": [
+        "Codex (AI) による校閲。各言語の母語話者および哲学・数理論理学の専門家による独立校閲は未実施。",
+        "多言語E5の類似度は翻訳の意味的同等性を証明しないため補助情報として使用。",
+        "出版社Oxford Academicへの直接HTTP検査は証明書エラーまたはCloudflare 403で完了できず。出版社書誌ページの存在は検索結果で確認。",
+        "13版はローカルHugo出力で描画検査。公開後の確認は未実施。"
+      ]
+    },
+    "post/fitchs-paradox-of-knowability-epistemic-logic-dummett-anti-realism-omniscience/index.hi.md": {
+      "source": "post/fitchs-paradox-of-knowability-epistemic-logic-dummett-anti-realism-omniscience/index.ja.md",
+      "sourceHash": "d37bcb55624ee4b37cb865561906f48fe5645418b39048890bc9ebf1f45b9691",
+      "translationHash": "6e412e4e8885b7831a3fd5dba984f69bcd479b155dfed018fb9b834bd807076b",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳について定理5の論理的含意、知識・可能性の読み、反論の位置付けを照合。1945年原稿の題名・審査月・撤回など未確認の断定を削除し、形式的帰結と哲学的解釈を分け、定理1という誤った帰属を中間補題に修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "可知性原理、全知性原理、知識の事実性と連言分配、直観主義的導出、基本命題への制限、Cartesian propositions、現実性演算子、動的認識論理の用語を13版で照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "未知の真理の補題、可知性原理から全知性原理への古典論理の導出、直観主義論理での二重否定までの帰結を確認。13版の数式をローカル描画しエラーなし。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。各言語2点のMermaid図をEdgeで描画し、図エラー・ID重複なし。図中の定理番号も原稿本文と整合させた。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "SEP、Cambridge掲載情報、Oxford University Press の Church 報告集と Tennant 著書への出典リンクを追加。13版のローカル記事URLはすべてHTTP 200。SEPとCambridgeはHTTP 200を確認。Oxfordの直アクセスは証明書またはCloudflare制限で検査できなかったが、検索結果上で出版社の書誌ページを確認。"
+        }
+      },
+      "summary": "Fitch の1945年匿名査読と1963年の定理5について、確認できない題名・月・撤回などの史実を除き、全13版を根拠資料に合わせて修正。中間補題を誤って定理1と呼ぶ表記、Tennant 著書名、結論の過剰な一般化を訂正し、導出の前提と未決着の論点を各言語で明記。",
+      "limitations": [
+        "Codex (AI) による校閲。各言語の母語話者および哲学・数理論理学の専門家による独立校閲は未実施。",
+        "多言語E5の類似度は翻訳の意味的同等性を証明しないため補助情報として使用。",
+        "出版社Oxford Academicへの直接HTTP検査は証明書エラーまたはCloudflare 403で完了できず。出版社書誌ページの存在は検索結果で確認。",
+        "13版はローカルHugo出力で描画検査。公開後の確認は未実施。"
+      ]
+    },
+    "post/fitchs-paradox-of-knowability-epistemic-logic-dummett-anti-realism-omniscience/index.id.md": {
+      "source": "post/fitchs-paradox-of-knowability-epistemic-logic-dummett-anti-realism-omniscience/index.ja.md",
+      "sourceHash": "d37bcb55624ee4b37cb865561906f48fe5645418b39048890bc9ebf1f45b9691",
+      "translationHash": "c924fd93b2c6ea1e81618bfee9170c07262e0a69599f7edd20250b83aa1bf6ba",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳について定理5の論理的含意、知識・可能性の読み、反論の位置付けを照合。1945年原稿の題名・審査月・撤回など未確認の断定を削除し、形式的帰結と哲学的解釈を分け、定理1という誤った帰属を中間補題に修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "可知性原理、全知性原理、知識の事実性と連言分配、直観主義的導出、基本命題への制限、Cartesian propositions、現実性演算子、動的認識論理の用語を13版で照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "未知の真理の補題、可知性原理から全知性原理への古典論理の導出、直観主義論理での二重否定までの帰結を確認。13版の数式をローカル描画しエラーなし。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。各言語2点のMermaid図をEdgeで描画し、図エラー・ID重複なし。図中の定理番号も原稿本文と整合させた。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "SEP、Cambridge掲載情報、Oxford University Press の Church 報告集と Tennant 著書への出典リンクを追加。13版のローカル記事URLはすべてHTTP 200。SEPとCambridgeはHTTP 200を確認。Oxfordの直アクセスは証明書またはCloudflare制限で検査できなかったが、検索結果上で出版社の書誌ページを確認。"
+        }
+      },
+      "summary": "Fitch の1945年匿名査読と1963年の定理5について、確認できない題名・月・撤回などの史実を除き、全13版を根拠資料に合わせて修正。中間補題を誤って定理1と呼ぶ表記、Tennant 著書名、結論の過剰な一般化を訂正し、導出の前提と未決着の論点を各言語で明記。",
+      "limitations": [
+        "Codex (AI) による校閲。各言語の母語話者および哲学・数理論理学の専門家による独立校閲は未実施。",
+        "多言語E5の類似度は翻訳の意味的同等性を証明しないため補助情報として使用。",
+        "出版社Oxford Academicへの直接HTTP検査は証明書エラーまたはCloudflare 403で完了できず。出版社書誌ページの存在は検索結果で確認。",
+        "13版はローカルHugo出力で描画検査。公開後の確認は未実施。"
+      ]
+    },
+    "post/fitchs-paradox-of-knowability-epistemic-logic-dummett-anti-realism-omniscience/index.ko.md": {
+      "source": "post/fitchs-paradox-of-knowability-epistemic-logic-dummett-anti-realism-omniscience/index.ja.md",
+      "sourceHash": "d37bcb55624ee4b37cb865561906f48fe5645418b39048890bc9ebf1f45b9691",
+      "translationHash": "9dcda23fa1774804fa7ee2d8839056d276fef86c30c319c8755c4c160f1591e9",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳について定理5の論理的含意、知識・可能性の読み、反論の位置付けを照合。1945年原稿の題名・審査月・撤回など未確認の断定を削除し、形式的帰結と哲学的解釈を分け、定理1という誤った帰属を中間補題に修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "可知性原理、全知性原理、知識の事実性と連言分配、直観主義的導出、基本命題への制限、Cartesian propositions、現実性演算子、動的認識論理の用語を13版で照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "未知の真理の補題、可知性原理から全知性原理への古典論理の導出、直観主義論理での二重否定までの帰結を確認。13版の数式をローカル描画しエラーなし。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。各言語2点のMermaid図をEdgeで描画し、図エラー・ID重複なし。図中の定理番号も原稿本文と整合させた。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "SEP、Cambridge掲載情報、Oxford University Press の Church 報告集と Tennant 著書への出典リンクを追加。13版のローカル記事URLはすべてHTTP 200。SEPとCambridgeはHTTP 200を確認。Oxfordの直アクセスは証明書またはCloudflare制限で検査できなかったが、検索結果上で出版社の書誌ページを確認。"
+        }
+      },
+      "summary": "Fitch の1945年匿名査読と1963年の定理5について、確認できない題名・月・撤回などの史実を除き、全13版を根拠資料に合わせて修正。中間補題を誤って定理1と呼ぶ表記、Tennant 著書名、結論の過剰な一般化を訂正し、導出の前提と未決着の論点を各言語で明記。",
+      "limitations": [
+        "Codex (AI) による校閲。各言語の母語話者および哲学・数理論理学の専門家による独立校閲は未実施。",
+        "多言語E5の類似度は翻訳の意味的同等性を証明しないため補助情報として使用。",
+        "出版社Oxford Academicへの直接HTTP検査は証明書エラーまたはCloudflare 403で完了できず。出版社書誌ページの存在は検索結果で確認。",
+        "13版はローカルHugo出力で描画検査。公開後の確認は未実施。"
+      ]
+    },
+    "post/fitchs-paradox-of-knowability-epistemic-logic-dummett-anti-realism-omniscience/index.pt.md": {
+      "source": "post/fitchs-paradox-of-knowability-epistemic-logic-dummett-anti-realism-omniscience/index.ja.md",
+      "sourceHash": "d37bcb55624ee4b37cb865561906f48fe5645418b39048890bc9ebf1f45b9691",
+      "translationHash": "1c34c116ac38284387279128c7d7839e066a1281c7c91f0b48eb27a2f2484ebd",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳について定理5の論理的含意、知識・可能性の読み、反論の位置付けを照合。1945年原稿の題名・審査月・撤回など未確認の断定を削除し、形式的帰結と哲学的解釈を分け、定理1という誤った帰属を中間補題に修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "可知性原理、全知性原理、知識の事実性と連言分配、直観主義的導出、基本命題への制限、Cartesian propositions、現実性演算子、動的認識論理の用語を13版で照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "未知の真理の補題、可知性原理から全知性原理への古典論理の導出、直観主義論理での二重否定までの帰結を確認。13版の数式をローカル描画しエラーなし。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。各言語2点のMermaid図をEdgeで描画し、図エラー・ID重複なし。図中の定理番号も原稿本文と整合させた。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "SEP、Cambridge掲載情報、Oxford University Press の Church 報告集と Tennant 著書への出典リンクを追加。13版のローカル記事URLはすべてHTTP 200。SEPとCambridgeはHTTP 200を確認。Oxfordの直アクセスは証明書またはCloudflare制限で検査できなかったが、検索結果上で出版社の書誌ページを確認。"
+        }
+      },
+      "summary": "Fitch の1945年匿名査読と1963年の定理5について、確認できない題名・月・撤回などの史実を除き、全13版を根拠資料に合わせて修正。中間補題を誤って定理1と呼ぶ表記、Tennant 著書名、結論の過剰な一般化を訂正し、導出の前提と未決着の論点を各言語で明記。",
+      "limitations": [
+        "Codex (AI) による校閲。各言語の母語話者および哲学・数理論理学の専門家による独立校閲は未実施。",
+        "多言語E5の類似度は翻訳の意味的同等性を証明しないため補助情報として使用。",
+        "出版社Oxford Academicへの直接HTTP検査は証明書エラーまたはCloudflare 403で完了できず。出版社書誌ページの存在は検索結果で確認。",
+        "13版はローカルHugo出力で描画検査。公開後の確認は未実施。"
+      ]
+    },
+    "post/fitchs-paradox-of-knowability-epistemic-logic-dummett-anti-realism-omniscience/index.ru.md": {
+      "source": "post/fitchs-paradox-of-knowability-epistemic-logic-dummett-anti-realism-omniscience/index.ja.md",
+      "sourceHash": "d37bcb55624ee4b37cb865561906f48fe5645418b39048890bc9ebf1f45b9691",
+      "translationHash": "2cf4237d10b96108ad72d36f4ea1605ea9aee8ebc6ae88be5e0a749b75b564e9",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳について定理5の論理的含意、知識・可能性の読み、反論の位置付けを照合。1945年原稿の題名・審査月・撤回など未確認の断定を削除し、形式的帰結と哲学的解釈を分け、定理1という誤った帰属を中間補題に修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "可知性原理、全知性原理、知識の事実性と連言分配、直観主義的導出、基本命題への制限、Cartesian propositions、現実性演算子、動的認識論理の用語を13版で照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "未知の真理の補題、可知性原理から全知性原理への古典論理の導出、直観主義論理での二重否定までの帰結を確認。13版の数式をローカル描画しエラーなし。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。各言語2点のMermaid図をEdgeで描画し、図エラー・ID重複なし。図中の定理番号も原稿本文と整合させた。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "SEP、Cambridge掲載情報、Oxford University Press の Church 報告集と Tennant 著書への出典リンクを追加。13版のローカル記事URLはすべてHTTP 200。SEPとCambridgeはHTTP 200を確認。Oxfordの直アクセスは証明書またはCloudflare制限で検査できなかったが、検索結果上で出版社の書誌ページを確認。"
+        }
+      },
+      "summary": "Fitch の1945年匿名査読と1963年の定理5について、確認できない題名・月・撤回などの史実を除き、全13版を根拠資料に合わせて修正。中間補題を誤って定理1と呼ぶ表記、Tennant 著書名、結論の過剰な一般化を訂正し、導出の前提と未決着の論点を各言語で明記。",
+      "limitations": [
+        "Codex (AI) による校閲。各言語の母語話者および哲学・数理論理学の専門家による独立校閲は未実施。",
+        "多言語E5の類似度は翻訳の意味的同等性を証明しないため補助情報として使用。",
+        "出版社Oxford Academicへの直接HTTP検査は証明書エラーまたはCloudflare 403で完了できず。出版社書誌ページの存在は検索結果で確認。",
+        "13版はローカルHugo出力で描画検査。公開後の確認は未実施。"
+      ]
+    },
+    "post/fitchs-paradox-of-knowability-epistemic-logic-dummett-anti-realism-omniscience/index.zh-cn.md": {
+      "source": "post/fitchs-paradox-of-knowability-epistemic-logic-dummett-anti-realism-omniscience/index.ja.md",
+      "sourceHash": "d37bcb55624ee4b37cb865561906f48fe5645418b39048890bc9ebf1f45b9691",
+      "translationHash": "0982141e952f17b20b887158fc0f2fddc8f80c35f2b0f123cc755b66df7837d1",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳について定理5の論理的含意、知識・可能性の読み、反論の位置付けを照合。1945年原稿の題名・審査月・撤回など未確認の断定を削除し、形式的帰結と哲学的解釈を分け、定理1という誤った帰属を中間補題に修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "可知性原理、全知性原理、知識の事実性と連言分配、直観主義的導出、基本命題への制限、Cartesian propositions、現実性演算子、動的認識論理の用語を13版で照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "未知の真理の補題、可知性原理から全知性原理への古典論理の導出、直観主義論理での二重否定までの帰結を確認。13版の数式をローカル描画しエラーなし。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。各言語2点のMermaid図をEdgeで描画し、図エラー・ID重複なし。図中の定理番号も原稿本文と整合させた。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "SEP、Cambridge掲載情報、Oxford University Press の Church 報告集と Tennant 著書への出典リンクを追加。13版のローカル記事URLはすべてHTTP 200。SEPとCambridgeはHTTP 200を確認。Oxfordの直アクセスは証明書またはCloudflare制限で検査できなかったが、検索結果上で出版社の書誌ページを確認。"
+        }
+      },
+      "summary": "Fitch の1945年匿名査読と1963年の定理5について、確認できない題名・月・撤回などの史実を除き、全13版を根拠資料に合わせて修正。中間補題を誤って定理1と呼ぶ表記、Tennant 著書名、結論の過剰な一般化を訂正し、導出の前提と未決着の論点を各言語で明記。",
+      "limitations": [
+        "Codex (AI) による校閲。各言語の母語話者および哲学・数理論理学の専門家による独立校閲は未実施。",
+        "多言語E5の類似度は翻訳の意味的同等性を証明しないため補助情報として使用。",
+        "出版社Oxford Academicへの直接HTTP検査は証明書エラーまたはCloudflare 403で完了できず。出版社書誌ページの存在は検索結果で確認。",
+        "13版はローカルHugo出力で描画検査。公開後の確認は未実施。"
+      ]
+    },
+    "post/fitchs-paradox-of-knowability-epistemic-logic-dummett-anti-realism-omniscience/index.zh-tw.md": {
+      "source": "post/fitchs-paradox-of-knowability-epistemic-logic-dummett-anti-realism-omniscience/index.ja.md",
+      "sourceHash": "d37bcb55624ee4b37cb865561906f48fe5645418b39048890bc9ebf1f45b9691",
+      "translationHash": "817c29319ae6a8464dbbdcc5c6fd3283e7edaaba1f8c37db144c2d85f4376d10",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳について定理5の論理的含意、知識・可能性の読み、反論の位置付けを照合。1945年原稿の題名・審査月・撤回など未確認の断定を削除し、形式的帰結と哲学的解釈を分け、定理1という誤った帰属を中間補題に修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "可知性原理、全知性原理、知識の事実性と連言分配、直観主義的導出、基本命題への制限、Cartesian propositions、現実性演算子、動的認識論理の用語を13版で照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "未知の真理の補題、可知性原理から全知性原理への古典論理の導出、直観主義論理での二重否定までの帰結を確認。13版の数式をローカル描画しエラーなし。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。各言語2点のMermaid図をEdgeで描画し、図エラー・ID重複なし。図中の定理番号も原稿本文と整合させた。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "SEP、Cambridge掲載情報、Oxford University Press の Church 報告集と Tennant 著書への出典リンクを追加。13版のローカル記事URLはすべてHTTP 200。SEPとCambridgeはHTTP 200を確認。Oxfordの直アクセスは証明書またはCloudflare制限で検査できなかったが、検索結果上で出版社の書誌ページを確認。"
+        }
+      },
+      "summary": "Fitch の1945年匿名査読と1963年の定理5について、確認できない題名・月・撤回などの史実を除き、全13版を根拠資料に合わせて修正。中間補題を誤って定理1と呼ぶ表記、Tennant 著書名、結論の過剰な一般化を訂正し、導出の前提と未決着の論点を各言語で明記。",
+      "limitations": [
+        "Codex (AI) による校閲。各言語の母語話者および哲学・数理論理学の専門家による独立校閲は未実施。",
+        "多言語E5の類似度は翻訳の意味的同等性を証明しないため補助情報として使用。",
+        "出版社Oxford Academicへの直接HTTP検査は証明書エラーまたはCloudflare 403で完了できず。出版社書誌ページの存在は検索結果で確認。",
+        "13版はローカルHugo出力で描画検査。公開後の確認は未実施。"
+      ]
+    }
+  }
+}

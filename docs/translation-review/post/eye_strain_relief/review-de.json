@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/eye_strain_relief/index.de.md": {
+      "reviewKind": "ai",
+      "source": "post/eye_strain_relief/index.md",
+      "sourceHash": "853c55acea4fffa4e974c1c228e0b47d241f329714cde38a0780db6ff5964c0c",
+      "translationHash": "c157b47e424ea132dcc504ebada17c34b6ed9bcd76a886b20fdada296d7cd014",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "ドイツ語版全文を改訂後の日本語原文と章・節ごとに照合。症状・要因、ブルーライト、色収差、近見、PWM、リフレッシュレート、コントラスト、色管理、夜間設定、照明、E-Ink、姿勢、休憩、結論の意味を合わせ、根拠のない健康効果や因果の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "digitale Augenbelastung/CVS、chromatische Aberration、Akkommodationsbedarf、PWM、zeitliche Lichtschwankungen、ICC-Profil、E-Ink、20-20-20などの用語を全文で照合。見出し・タイトルも過度な効果表現を避けて修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "光子エネルギー式、Cauchy分散近似、A≈1/dと距離の例、PWMデューティ比モデル、tanθ=h/dと60 cm/15°の計算を照合。不要で文脈に不適切なWeber–Fechner式は削除。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "Tkinterの任意休憩リマインダーを照合し、after/mainloopによる非ブロッキング実装とドイツ語メッセージを確認。要因図、色設定シーケンス、照明調整のMermaid図3点を原文と照合。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Cauchy内部リンク先のドイツ語記事の存在を確認。AAO、Cochrane、欧州委員会SCHEER、OSHA、AOAの5資料について参照先と本文で支える内容を照合。外部URLの全到達性と生成HTMLでのクリック動作は未確認。"
+        }
+      },
+      "summary": "改訂後の日本語原文と全文を照合し、青色光による網膜損傷・酸化ストレス、PWMによる瞳孔疲労や吐き気、高リフレッシュレートによる眼精疲労の軽減、ScreenBarやE-Inkの保証的効果などの誤った断定を修正。架空の原因割合とスペクトル図を削除し、色管理、夜間設定、姿勢、休憩とPython例を更新。根拠資料5件を追加。",
+      "limitations": [
+        "校閲担当はCodex (AI)。ドイツ語母語話者による編集校閲は未実施。",
+        "外部URL全件の到達性、生成HTMLでの図・リンク確認、ビルド、公開、公開後確認は未完了。"
+      ]
+    }
+  }
+}

@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/抜き打ちテストのパラドックス/index.ar.md": {
+      "source": "post/抜き打ちテストのパラドックス/index.md",
+      "sourceHash": "eef210cf9f0bbaca57bb306b14fd177e21a158ed37888cb59882e84cdd512047",
+      "translationHash": "6e78f72b079a480612ddf340d7d410b41ed0dd291e1a96c67fda0b7c9dee707d",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版で後ろ向き推論の仮定、金曜の推論、信頼と驚きの関係を照合。唯一の解決とする断定を避けた。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "認識論的な知識と予測、自己言及と嘘つき文の違いを明記。歴史的な起源の単独帰属を削除。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "金曜からの消去推論と条件の関係を確認。数値数式なし。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版の推論図をローカルで表示確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "論理の説明に関係のないリンクを除き、Stanford Encyclopedia of Philosophyの認識論的パラドックスへの参照を追加。"
+        }
+      },
+      "summary": "予測可能性と宣言への信頼の前提を整理し、自己言及と嘘つき文の関係を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/抜き打ちテストのパラドックス/index.de.md": {
+      "source": "post/抜き打ちテストのパラドックス/index.md",
+      "sourceHash": "eef210cf9f0bbaca57bb306b14fd177e21a158ed37888cb59882e84cdd512047",
+      "translationHash": "101e609572a4d23791aa21e593550895ace796c21910f659d46c5e7f39024aaa",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版で後ろ向き推論の仮定、金曜の推論、信頼と驚きの関係を照合。唯一の解決とする断定を避けた。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "認識論的な知識と予測、自己言及と嘘つき文の違いを明記。歴史的な起源の単独帰属を削除。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "金曜からの消去推論と条件の関係を確認。数値数式なし。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版の推論図をローカルで表示確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "論理の説明に関係のないリンクを除き、Stanford Encyclopedia of Philosophyの認識論的パラドックスへの参照を追加。"
+        }
+      },
+      "summary": "予測可能性と宣言への信頼の前提を整理し、自己言及と嘘つき文の関係を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/抜き打ちテストのパラドックス/index.en.md": {
+      "source": "post/抜き打ちテストのパラドックス/index.md",
+      "sourceHash": "eef210cf9f0bbaca57bb306b14fd177e21a158ed37888cb59882e84cdd512047",
+      "translationHash": "d3bdf0ed7cad6d6f56d87cff44d4340efc89cdd4a34b60e6caa025bfb70778a4",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版で後ろ向き推論の仮定、金曜の推論、信頼と驚きの関係を照合。唯一の解決とする断定を避けた。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "認識論的な知識と予測、自己言及と嘘つき文の違いを明記。歴史的な起源の単独帰属を削除。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "金曜からの消去推論と条件の関係を確認。数値数式なし。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版の推論図をローカルで表示確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "論理の説明に関係のないリンクを除き、Stanford Encyclopedia of Philosophyの認識論的パラドックスへの参照を追加。"
+        }
+      },
+      "summary": "予測可能性と宣言への信頼の前提を整理し、自己言及と嘘つき文の関係を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/抜き打ちテストのパラドックス/index.es.md": {
+      "source": "post/抜き打ちテストのパラドックス/index.md",
+      "sourceHash": "eef210cf9f0bbaca57bb306b14fd177e21a158ed37888cb59882e84cdd512047",
+      "translationHash": "a2f2a0f398395609e99db568bf6b9f788d0df7cec228b7b43d4872b7f41e093e",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版で後ろ向き推論の仮定、金曜の推論、信頼と驚きの関係を照合。唯一の解決とする断定を避けた。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "認識論的な知識と予測、自己言及と嘘つき文の違いを明記。歴史的な起源の単独帰属を削除。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "金曜からの消去推論と条件の関係を確認。数値数式なし。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版の推論図をローカルで表示確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "論理の説明に関係のないリンクを除き、Stanford Encyclopedia of Philosophyの認識論的パラドックスへの参照を追加。"
+        }
+      },
+      "summary": "予測可能性と宣言への信頼の前提を整理し、自己言及と嘘つき文の関係を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/抜き打ちテストのパラドックス/index.fr.md": {
+      "source": "post/抜き打ちテストのパラドックス/index.md",
+      "sourceHash": "eef210cf9f0bbaca57bb306b14fd177e21a158ed37888cb59882e84cdd512047",
+      "translationHash": "a345ff9c83436b89706df6fbd3adc32c6f253acf72e94073165604c0d25e269a",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版で後ろ向き推論の仮定、金曜の推論、信頼と驚きの関係を照合。唯一の解決とする断定を避けた。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "認識論的な知識と予測、自己言及と嘘つき文の違いを明記。歴史的な起源の単独帰属を削除。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "金曜からの消去推論と条件の関係を確認。数値数式なし。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版の推論図をローカルで表示確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "論理の説明に関係のないリンクを除き、Stanford Encyclopedia of Philosophyの認識論的パラドックスへの参照を追加。"
+        }
+      },
+      "summary": "予測可能性と宣言への信頼の前提を整理し、自己言及と嘘つき文の関係を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/抜き打ちテストのパラドックス/index.hi.md": {
+      "source": "post/抜き打ちテストのパラドックス/index.md",
+      "sourceHash": "eef210cf9f0bbaca57bb306b14fd177e21a158ed37888cb59882e84cdd512047",
+      "translationHash": "c524739cbee7faa3bfe67da5a73e61d095f5a1c64b117d71d846ff9c6b9f82da",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版で後ろ向き推論の仮定、金曜の推論、信頼と驚きの関係を照合。唯一の解決とする断定を避けた。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "認識論的な知識と予測、自己言及と嘘つき文の違いを明記。歴史的な起源の単独帰属を削除。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "金曜からの消去推論と条件の関係を確認。数値数式なし。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版の推論図をローカルで表示確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "論理の説明に関係のないリンクを除き、Stanford Encyclopedia of Philosophyの認識論的パラドックスへの参照を追加。"
+        }
+      },
+      "summary": "予測可能性と宣言への信頼の前提を整理し、自己言及と嘘つき文の関係を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/抜き打ちテストのパラドックス/index.id.md": {
+      "source": "post/抜き打ちテストのパラドックス/index.md",
+      "sourceHash": "eef210cf9f0bbaca57bb306b14fd177e21a158ed37888cb59882e84cdd512047",
+      "translationHash": "2b6e122f2d5742f6b4e3debd5f5c383f83b9f879470fb0796d7c1cf6445e3d5b",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版で後ろ向き推論の仮定、金曜の推論、信頼と驚きの関係を照合。唯一の解決とする断定を避けた。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "認識論的な知識と予測、自己言及と嘘つき文の違いを明記。歴史的な起源の単独帰属を削除。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "金曜からの消去推論と条件の関係を確認。数値数式なし。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版の推論図をローカルで表示確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "論理の説明に関係のないリンクを除き、Stanford Encyclopedia of Philosophyの認識論的パラドックスへの参照を追加。"
+        }
+      },
+      "summary": "予測可能性と宣言への信頼の前提を整理し、自己言及と嘘つき文の関係を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/抜き打ちテストのパラドックス/index.ko.md": {
+      "source": "post/抜き打ちテストのパラドックス/index.md",
+      "sourceHash": "eef210cf9f0bbaca57bb306b14fd177e21a158ed37888cb59882e84cdd512047",
+      "translationHash": "bf1cd3692bab5bfec9249cac57231b2dfe95967ec502ba5c5db5937f6ec0b397",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版で後ろ向き推論の仮定、金曜の推論、信頼と驚きの関係を照合。唯一の解決とする断定を避けた。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "認識論的な知識と予測、自己言及と嘘つき文の違いを明記。歴史的な起源の単独帰属を削除。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "金曜からの消去推論と条件の関係を確認。数値数式なし。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版の推論図をローカルで表示確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "論理の説明に関係のないリンクを除き、Stanford Encyclopedia of Philosophyの認識論的パラドックスへの参照を追加。"
+        }
+      },
+      "summary": "予測可能性と宣言への信頼の前提を整理し、自己言及と嘘つき文の関係を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/抜き打ちテストのパラドックス/index.pt.md": {
+      "source": "post/抜き打ちテストのパラドックス/index.md",
+      "sourceHash": "eef210cf9f0bbaca57bb306b14fd177e21a158ed37888cb59882e84cdd512047",
+      "translationHash": "eba309be892c71a3fe408ddb99d5b072040dc6bdef0cf5fbebfed8d073438531",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版で後ろ向き推論の仮定、金曜の推論、信頼と驚きの関係を照合。唯一の解決とする断定を避けた。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "認識論的な知識と予測、自己言及と嘘つき文の違いを明記。歴史的な起源の単独帰属を削除。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "金曜からの消去推論と条件の関係を確認。数値数式なし。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版の推論図をローカルで表示確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "論理の説明に関係のないリンクを除き、Stanford Encyclopedia of Philosophyの認識論的パラドックスへの参照を追加。"
+        }
+      },
+      "summary": "予測可能性と宣言への信頼の前提を整理し、自己言及と嘘つき文の関係を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/抜き打ちテストのパラドックス/index.ru.md": {
+      "source": "post/抜き打ちテストのパラドックス/index.md",
+      "sourceHash": "eef210cf9f0bbaca57bb306b14fd177e21a158ed37888cb59882e84cdd512047",
+      "translationHash": "f7e4014e645c9ba8d3474f7b853a91ae45b62f8cc420e31ef023a11bbe673fcf",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版で後ろ向き推論の仮定、金曜の推論、信頼と驚きの関係を照合。唯一の解決とする断定を避けた。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "認識論的な知識と予測、自己言及と嘘つき文の違いを明記。歴史的な起源の単独帰属を削除。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "金曜からの消去推論と条件の関係を確認。数値数式なし。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版の推論図をローカルで表示確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "論理の説明に関係のないリンクを除き、Stanford Encyclopedia of Philosophyの認識論的パラドックスへの参照を追加。"
+        }
+      },
+      "summary": "予測可能性と宣言への信頼の前提を整理し、自己言及と嘘つき文の関係を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/抜き打ちテストのパラドックス/index.zh-cn.md": {
+      "source": "post/抜き打ちテストのパラドックス/index.md",
+      "sourceHash": "eef210cf9f0bbaca57bb306b14fd177e21a158ed37888cb59882e84cdd512047",
+      "translationHash": "93f1cc62c226773dfbd3791185b028b98b4f25dca56df684d8a0d1b1f5c2137d",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版で後ろ向き推論の仮定、金曜の推論、信頼と驚きの関係を照合。唯一の解決とする断定を避けた。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "認識論的な知識と予測、自己言及と嘘つき文の違いを明記。歴史的な起源の単独帰属を削除。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "金曜からの消去推論と条件の関係を確認。数値数式なし。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版の推論図をローカルで表示確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "論理の説明に関係のないリンクを除き、Stanford Encyclopedia of Philosophyの認識論的パラドックスへの参照を追加。"
+        }
+      },
+      "summary": "予測可能性と宣言への信頼の前提を整理し、自己言及と嘘つき文の関係を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/抜き打ちテストのパラドックス/index.zh-tw.md": {
+      "source": "post/抜き打ちテストのパラドックス/index.md",
+      "sourceHash": "eef210cf9f0bbaca57bb306b14fd177e21a158ed37888cb59882e84cdd512047",
+      "translationHash": "55ed16a483cb7248c353673acd37ef20094117ad9feb3a31de11706efc12f9f4",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版で後ろ向き推論の仮定、金曜の推論、信頼と驚きの関係を照合。唯一の解決とする断定を避けた。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "認識論的な知識と予測、自己言及と嘘つき文の違いを明記。歴史的な起源の単独帰属を削除。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "金曜からの消去推論と条件の関係を確認。数値数式なし。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版の推論図をローカルで表示確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "論理の説明に関係のないリンクを除き、Stanford Encyclopedia of Philosophyの認識論的パラドックスへの参照を追加。"
+        }
+      },
+      "summary": "予測可能性と宣言への信頼の前提を整理し、自己言及と嘘つき文の関係を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    }
+  }
+}

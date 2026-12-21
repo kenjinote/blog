@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/ガブリエルのラッパ/index.ar.md": {
+      "source": "post/ガブリエルのラッパ/index.md",
+      "sourceHash": "eb1bc3180bc9e396893f12572b71b9d47fbcabacc58f42515a84c11821dc4356",
+      "translationHash": "155fb70d2981881009fe1e9ea04e18b091dd132f08f288e0e0661c048e4ee8cb",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete localized article with Japanese; corrected the unsupported discovery date, the paint analogy, units, and the conclusion while preserving the volume/surface-area distinction."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for Gabriel’s Horn/Torricelli’s trumpet, volume, curved surface area, cubic units, paint coating, and coating thickness."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all four shared core equations across editions, verified the volume is pi cubic units for unit scale, and replaced the improper infinite-bound comparison with the finite-cutoff S(b) lower bound."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code or diagrams remain in the article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified the same three references in all editions; checked Wolfram MathWorld’s horn and painter-paradox explanations and the LibreTexts calculus derivation."
+        }
+      },
+      "summary": "Revised the translation to match the corrected Japanese explanation of the finite-volume/infinite-area result and the thickness-dependent paint analogy.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaking editor has signed off.",
+        "A focused Hugo build and static HTML checks were performed; browser visual and assistive-technology review remain pending.",
+        "The changes are in the shared workspace but have not been published; deployed-page checks remain pending."
+      ]
+    },
+    "post/ガブリエルのラッパ/index.de.md": {
+      "source": "post/ガブリエルのラッパ/index.md",
+      "sourceHash": "eb1bc3180bc9e396893f12572b71b9d47fbcabacc58f42515a84c11821dc4356",
+      "translationHash": "cc3773c45a4259bd9712a645848188ae907315e576b1063566334204ef3b3444",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete localized article with Japanese; corrected the unsupported discovery date, the paint analogy, units, and the conclusion while preserving the volume/surface-area distinction."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for Gabriel’s Horn/Torricelli’s trumpet, volume, curved surface area, cubic units, paint coating, and coating thickness."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all four shared core equations across editions, verified the volume is pi cubic units for unit scale, and replaced the improper infinite-bound comparison with the finite-cutoff S(b) lower bound."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code or diagrams remain in the article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified the same three references in all editions; checked Wolfram MathWorld’s horn and painter-paradox explanations and the LibreTexts calculus derivation."
+        }
+      },
+      "summary": "Revised the translation to match the corrected Japanese explanation of the finite-volume/infinite-area result and the thickness-dependent paint analogy.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaking editor has signed off.",
+        "A focused Hugo build and static HTML checks were performed; browser visual and assistive-technology review remain pending.",
+        "The changes are in the shared workspace but have not been published; deployed-page checks remain pending."
+      ]
+    },
+    "post/ガブリエルのラッパ/index.en.md": {
+      "source": "post/ガブリエルのラッパ/index.md",
+      "sourceHash": "eb1bc3180bc9e396893f12572b71b9d47fbcabacc58f42515a84c11821dc4356",
+      "translationHash": "37db68c1d6cfaf6d44d9158c2909ca426e1a4acf67429f90f0adda3bd62fd7ba",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete localized article with Japanese; corrected the unsupported discovery date, the paint analogy, units, and the conclusion while preserving the volume/surface-area distinction."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for Gabriel’s Horn/Torricelli’s trumpet, volume, curved surface area, cubic units, paint coating, and coating thickness."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all four shared core equations across editions, verified the volume is pi cubic units for unit scale, and replaced the improper infinite-bound comparison with the finite-cutoff S(b) lower bound."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code or diagrams remain in the article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified the same three references in all editions; checked Wolfram MathWorld’s horn and painter-paradox explanations and the LibreTexts calculus derivation."
+        }
+      },
+      "summary": "Revised the translation to match the corrected Japanese explanation of the finite-volume/infinite-area result and the thickness-dependent paint analogy.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaking editor has signed off.",
+        "A focused Hugo build and static HTML checks were performed; browser visual and assistive-technology review remain pending.",
+        "The changes are in the shared workspace but have not been published; deployed-page checks remain pending."
+      ]
+    },
+    "post/ガブリエルのラッパ/index.es.md": {
+      "source": "post/ガブリエルのラッパ/index.md",
+      "sourceHash": "eb1bc3180bc9e396893f12572b71b9d47fbcabacc58f42515a84c11821dc4356",
+      "translationHash": "ba91af9fd043147ce124986a405f221f316c4aabeb7d64e239b50162965cc991",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete localized article with Japanese; corrected the unsupported discovery date, the paint analogy, units, and the conclusion while preserving the volume/surface-area distinction."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for Gabriel’s Horn/Torricelli’s trumpet, volume, curved surface area, cubic units, paint coating, and coating thickness."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all four shared core equations across editions, verified the volume is pi cubic units for unit scale, and replaced the improper infinite-bound comparison with the finite-cutoff S(b) lower bound."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code or diagrams remain in the article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified the same three references in all editions; checked Wolfram MathWorld’s horn and painter-paradox explanations and the LibreTexts calculus derivation."
+        }
+      },
+      "summary": "Revised the translation to match the corrected Japanese explanation of the finite-volume/infinite-area result and the thickness-dependent paint analogy.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaking editor has signed off.",
+        "A focused Hugo build and static HTML checks were performed; browser visual and assistive-technology review remain pending.",
+        "The changes are in the shared workspace but have not been published; deployed-page checks remain pending."
+      ]
+    },
+    "post/ガブリエルのラッパ/index.fr.md": {
+      "source": "post/ガブリエルのラッパ/index.md",
+      "sourceHash": "eb1bc3180bc9e396893f12572b71b9d47fbcabacc58f42515a84c11821dc4356",
+      "translationHash": "8fa67a123f0350659326aae70aa5f87e321e0ae7cbe3c732110bb1192ee78705",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete localized article with Japanese; corrected the unsupported discovery date, the paint analogy, units, and the conclusion while preserving the volume/surface-area distinction."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for Gabriel’s Horn/Torricelli’s trumpet, volume, curved surface area, cubic units, paint coating, and coating thickness."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all four shared core equations across editions, verified the volume is pi cubic units for unit scale, and replaced the improper infinite-bound comparison with the finite-cutoff S(b) lower bound."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code or diagrams remain in the article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified the same three references in all editions; checked Wolfram MathWorld’s horn and painter-paradox explanations and the LibreTexts calculus derivation."
+        }
+      },
+      "summary": "Revised the translation to match the corrected Japanese explanation of the finite-volume/infinite-area result and the thickness-dependent paint analogy.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaking editor has signed off.",
+        "A focused Hugo build and static HTML checks were performed; browser visual and assistive-technology review remain pending.",
+        "The changes are in the shared workspace but have not been published; deployed-page checks remain pending."
+      ]
+    },
+    "post/ガブリエルのラッパ/index.hi.md": {
+      "source": "post/ガブリエルのラッパ/index.md",
+      "sourceHash": "eb1bc3180bc9e396893f12572b71b9d47fbcabacc58f42515a84c11821dc4356",
+      "translationHash": "d7106eb4768e5089c63c7e0606b4efcd48fe5ae5068a5fafe58a6875923c51ba",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete localized article with Japanese; corrected the unsupported discovery date, the paint analogy, units, and the conclusion while preserving the volume/surface-area distinction."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for Gabriel’s Horn/Torricelli’s trumpet, volume, curved surface area, cubic units, paint coating, and coating thickness."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all four shared core equations across editions, verified the volume is pi cubic units for unit scale, and replaced the improper infinite-bound comparison with the finite-cutoff S(b) lower bound."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code or diagrams remain in the article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified the same three references in all editions; checked Wolfram MathWorld’s horn and painter-paradox explanations and the LibreTexts calculus derivation."
+        }
+      },
+      "summary": "Revised the translation to match the corrected Japanese explanation of the finite-volume/infinite-area result and the thickness-dependent paint analogy.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaking editor has signed off.",
+        "A focused Hugo build and static HTML checks were performed; browser visual and assistive-technology review remain pending.",
+        "The changes are in the shared workspace but have not been published; deployed-page checks remain pending."
+      ]
+    },
+    "post/ガブリエルのラッパ/index.id.md": {
+      "source": "post/ガブリエルのラッパ/index.md",
+      "sourceHash": "eb1bc3180bc9e396893f12572b71b9d47fbcabacc58f42515a84c11821dc4356",
+      "translationHash": "d6828654a0cd9318c4bded0a68d11af2289656563b656c64840346963227c681",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete localized article with Japanese; corrected the unsupported discovery date, the paint analogy, units, and the conclusion while preserving the volume/surface-area distinction."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for Gabriel’s Horn/Torricelli’s trumpet, volume, curved surface area, cubic units, paint coating, and coating thickness."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all four shared core equations across editions, verified the volume is pi cubic units for unit scale, and replaced the improper infinite-bound comparison with the finite-cutoff S(b) lower bound."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code or diagrams remain in the article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified the same three references in all editions; checked Wolfram MathWorld’s horn and painter-paradox explanations and the LibreTexts calculus derivation."
+        }
+      },
+      "summary": "Revised the translation to match the corrected Japanese explanation of the finite-volume/infinite-area result and the thickness-dependent paint analogy.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaking editor has signed off.",
+        "A focused Hugo build and static HTML checks were performed; browser visual and assistive-technology review remain pending.",
+        "The changes are in the shared workspace but have not been published; deployed-page checks remain pending."
+      ]
+    },
+    "post/ガブリエルのラッパ/index.ko.md": {
+      "source": "post/ガブリエルのラッパ/index.md",
+      "sourceHash": "eb1bc3180bc9e396893f12572b71b9d47fbcabacc58f42515a84c11821dc4356",
+      "translationHash": "12e8c75c3eddc30743d8f7c64b966ea16c97d7ed3793515102e47e3db4389cf5",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete localized article with Japanese; corrected the unsupported discovery date, the paint analogy, units, and the conclusion while preserving the volume/surface-area distinction."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for Gabriel’s Horn/Torricelli’s trumpet, volume, curved surface area, cubic units, paint coating, and coating thickness."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all four shared core equations across editions, verified the volume is pi cubic units for unit scale, and replaced the improper infinite-bound comparison with the finite-cutoff S(b) lower bound."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code or diagrams remain in the article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified the same three references in all editions; checked Wolfram MathWorld’s horn and painter-paradox explanations and the LibreTexts calculus derivation."
+        }
+      },
+      "summary": "Revised the translation to match the corrected Japanese explanation of the finite-volume/infinite-area result and the thickness-dependent paint analogy.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaking editor has signed off.",
+        "A focused Hugo build and static HTML checks were performed; browser visual and assistive-technology review remain pending.",
+        "The changes are in the shared workspace but have not been published; deployed-page checks remain pending."
+      ]
+    },
+    "post/ガブリエルのラッパ/index.pt.md": {
+      "source": "post/ガブリエルのラッパ/index.md",
+      "sourceHash": "eb1bc3180bc9e396893f12572b71b9d47fbcabacc58f42515a84c11821dc4356",
+      "translationHash": "b2d72b4163f4df21245ff56301a5f9ddeb51eeddba1343c2cacd796c39bd287c",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete localized article with Japanese; corrected the unsupported discovery date, the paint analogy, units, and the conclusion while preserving the volume/surface-area distinction."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for Gabriel’s Horn/Torricelli’s trumpet, volume, curved surface area, cubic units, paint coating, and coating thickness."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all four shared core equations across editions, verified the volume is pi cubic units for unit scale, and replaced the improper infinite-bound comparison with the finite-cutoff S(b) lower bound."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code or diagrams remain in the article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified the same three references in all editions; checked Wolfram MathWorld’s horn and painter-paradox explanations and the LibreTexts calculus derivation."
+        }
+      },
+      "summary": "Revised the translation to match the corrected Japanese explanation of the finite-volume/infinite-area result and the thickness-dependent paint analogy.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaking editor has signed off.",
+        "A focused Hugo build and static HTML checks were performed; browser visual and assistive-technology review remain pending.",
+        "The changes are in the shared workspace but have not been published; deployed-page checks remain pending."
+      ]
+    },
+    "post/ガブリエルのラッパ/index.ru.md": {
+      "source": "post/ガブリエルのラッパ/index.md",
+      "sourceHash": "eb1bc3180bc9e396893f12572b71b9d47fbcabacc58f42515a84c11821dc4356",
+      "translationHash": "b88ed0167e1199b80fe93e598822f00404c0c7caecd2693169a44ebf9d7f8c9c",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete localized article with Japanese; corrected the unsupported discovery date, the paint analogy, units, and the conclusion while preserving the volume/surface-area distinction."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for Gabriel’s Horn/Torricelli’s trumpet, volume, curved surface area, cubic units, paint coating, and coating thickness."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all four shared core equations across editions, verified the volume is pi cubic units for unit scale, and replaced the improper infinite-bound comparison with the finite-cutoff S(b) lower bound."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code or diagrams remain in the article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified the same three references in all editions; checked Wolfram MathWorld’s horn and painter-paradox explanations and the LibreTexts calculus derivation."
+        }
+      },
+      "summary": "Revised the translation to match the corrected Japanese explanation of the finite-volume/infinite-area result and the thickness-dependent paint analogy.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaking editor has signed off.",
+        "A focused Hugo build and static HTML checks were performed; browser visual and assistive-technology review remain pending.",
+        "The changes are in the shared workspace but have not been published; deployed-page checks remain pending."
+      ]
+    },
+    "post/ガブリエルのラッパ/index.zh-cn.md": {
+      "source": "post/ガブリエルのラッパ/index.md",
+      "sourceHash": "eb1bc3180bc9e396893f12572b71b9d47fbcabacc58f42515a84c11821dc4356",
+      "translationHash": "b4dcc5b228e3cf2a11302c29d70314f089f74bd4f12a059e91aeb33f7ff57bc1",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete localized article with Japanese; corrected the unsupported discovery date, the paint analogy, units, and the conclusion while preserving the volume/surface-area distinction."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for Gabriel’s Horn/Torricelli’s trumpet, volume, curved surface area, cubic units, paint coating, and coating thickness."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all four shared core equations across editions, verified the volume is pi cubic units for unit scale, and replaced the improper infinite-bound comparison with the finite-cutoff S(b) lower bound."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code or diagrams remain in the article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified the same three references in all editions; checked Wolfram MathWorld’s horn and painter-paradox explanations and the LibreTexts calculus derivation."
+        }
+      },
+      "summary": "Revised the translation to match the corrected Japanese explanation of the finite-volume/infinite-area result and the thickness-dependent paint analogy.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaking editor has signed off.",
+        "A focused Hugo build and static HTML checks were performed; browser visual and assistive-technology review remain pending.",
+        "The changes are in the shared workspace but have not been published; deployed-page checks remain pending."
+      ]
+    },
+    "post/ガブリエルのラッパ/index.zh-tw.md": {
+      "source": "post/ガブリエルのラッパ/index.md",
+      "sourceHash": "eb1bc3180bc9e396893f12572b71b9d47fbcabacc58f42515a84c11821dc4356",
+      "translationHash": "3c23706c0f3e0f528e19c1b30cefc8d90a8f2815529e76ea84e94a15c6d9efce",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete localized article with Japanese; corrected the unsupported discovery date, the paint analogy, units, and the conclusion while preserving the volume/surface-area distinction."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for Gabriel’s Horn/Torricelli’s trumpet, volume, curved surface area, cubic units, paint coating, and coating thickness."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all four shared core equations across editions, verified the volume is pi cubic units for unit scale, and replaced the improper infinite-bound comparison with the finite-cutoff S(b) lower bound."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code or diagrams remain in the article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified the same three references in all editions; checked Wolfram MathWorld’s horn and painter-paradox explanations and the LibreTexts calculus derivation."
+        }
+      },
+      "summary": "Revised the translation to match the corrected Japanese explanation of the finite-volume/infinite-area result and the thickness-dependent paint analogy.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaking editor has signed off.",
+        "A focused Hugo build and static HTML checks were performed; browser visual and assistive-technology review remain pending.",
+        "The changes are in the shared workspace but have not been published; deployed-page checks remain pending."
+      ]
+    }
+  }
+}

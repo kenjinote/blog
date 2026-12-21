@@ -1,0 +1,449 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/caterpillar-butterfly-metamorphosis-biology-imaginal-discs/index.en.md": {
+      "source": "post/caterpillar-butterfly-metamorphosis-biology-imaginal-discs/index.ja.md",
+      "sourceHash": "3b2f7faf35cbca18dd391bc52ec2d1e19502f3f57b47bba0429d8f4ff67f6f70",
+      "translationHash": "5c938b1ff1ea1c4502a989410fe04faceceb15ffa322f740140be5aebb4c0bc4",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete English article with all 11 Japanese source sections, including niche separation, JH/20E control, imaginal-disc development, morphogen patterning, histolysis, wing formation, memory, the pro-nymph hypothesis, applications, and conclusion. Corrected specific unsupported or divergent details: “over 60%” to the source’s “more than half,” removed an added imaging-method claim, aligned insecticide class and examples, and removed added claims about Zika and aquatic-vertebrate safety. Revisited the current IGR passage against the current Japanese source: removed an over-specific head-capsule/starvation outcome and aligned the claims to conditional, species- and exposure-dependent molting effects. Corrected the metamorphosis diagram so ametabolous hatchlings are described as resembling miniature adults and repeated molts increase body size; removed the unsupported claim of isometric growth. Corrected the metamorphosis diagram so ametabolous hatchlings are described as resembling miniature adults and repeated molts increase body size; removed the unsupported claim of isometric growth."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked holometaboly, Endopterygota, JH, 20E, Halloween genes, Kr-h1, BR-C, imaginal discs, morphogenetic furrow, ommatidia, histolysis, hemocytes, Bursicon, pro-nymph, and IGR terms against the Japanese source."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No mathematical formulas or quantitative derivations occur in the article. Compared numeric claims and units; adjusted the animal-species proportion to match “more than half” in the Japanese source. Other biological quantities remain source-aligned."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code blocks are present. Compared all 11 Mermaid diagrams by section and reviewed their labels and flow against the associated prose; diagrams were text-inspected, not rendered. Rechecked the ametaboly diagram labels against the Japanese source; removed “miniature replicas” and “isometric”. Rechecked the ametaboly diagram labels against the Japanese source; removed “miniature replicas” and “isometric”."
+        },
+        "links": {
+          "status": "checked",
+          "note": "No Markdown navigation links occur in this article. Checked that diagram and prose references are internally consistent; no live routes were tested. Added and opened the current IRAC mode-of-action classification and the cited tebufenozide study; bibliography URLs are identical across all 13 article files. Navigation routes were not part of this article."
+        }
+      },
+      "summary": "AI proofread the complete English article against the Japanese source across all 11 source sections and 11 Mermaid diagrams. Rechecked the current IGR passage, corrected categorical claims about lethal molting and starvation, and added authoritative mode-of-action and study references.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native-English editor; native-speaker review may improve idiom and publication polish.",
+        "This was translation alignment, not independent scientific fact-checking of the Japanese source or biological claims retained from it.",
+        "Mermaid diagrams were inspected as text but not rendered. No site build, deployment, or post-publication check was performed.",
+        "Other language versions have 9–10 article H3 headings compared with 11 in Japanese and English; several topics may be grouped together. Their full semantic coverage has not been checked and they remain unreviewed."
+      ]
+    },
+    "post/caterpillar-butterfly-metamorphosis-biology-imaginal-discs/index.de.md": {
+      "source": "post/caterpillar-butterfly-metamorphosis-biology-imaginal-discs/index.ja.md",
+      "sourceHash": "3b2f7faf35cbca18dd391bc52ec2d1e19502f3f57b47bba0429d8f4ff67f6f70",
+      "translationHash": "de63c73420b088b09a756ea96016314b03b2f689d5aa862e6f6e12269ba12e80",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete German article with the Japanese original across all 11 sections. Corrected the larvae weight increase from exactly one thousandfold to several thousandfold, restored the eye-development and histogenesis coverage, repaired the truncated pro-nymph paragraph, added the source-aligned regeneration passage, and removed an unsupported 140 nm value and long-term colour-stability claim. Rechecked the pupal hormone-switch diagram and changed “trace JH” to the source-aligned “low JH”. Corrected the ametaboly diagram so young resemble small adults and repeated molts enlarge the body, without claiming strictly isometric growth. Corrected the ametaboly diagram so young resemble small adults and repeated molts enlarge the body, without claiming strictly isometric growth."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked holometaboly, JH/20E, EcR/USP/RXR, Met/Gce/Tai, Kr-h1/BR-C/E93, imaginal discs, A/P and D/V morphogens, R8/Delta/Notch/EGFR, histolysis, SOP, Bursicon, ETH/EH/CCAP, and IGR terminology against the Japanese article."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the 80% estimate, the Drosophila wing-disc cell count (~50,000), the several-thousandfold larval weight increase, and the ~450 nm wavelength with the Japanese source. The German article has no derivations; the single inline wavelength expression matches the source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "There are no executable code blocks. Compared all 11 Mermaid diagrams with the corresponding Japanese diagrams by labels, nodes, and flow; restored the four-stage histogenesis/eclosion diagram. Text-inspected only; not rendered. Rechecked the same graph-label correction; the separate Delta/Notch node in the eye-development graph is an explicit expansion of the source prose. Rechecked the ametaboly diagram labels against the Japanese source; removed the unsupported isometric-growth wording. Rechecked the ametaboly diagram labels against the Japanese source; removed the unsupported isometric-growth wording."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared the 11 unique bibliography URLs with the Japanese source; the sets match. Opened the newly added IRAC classification and tebufenozide study links. Other bibliography links were not live-tested during this pass."
+        }
+      },
+      "summary": "AI proofread the complete German translation against the Japanese article. Fixed content and structure omissions, quantitative drift, a truncated hypothesis paragraph, over-specific nanostructure claims, and two diagram-label translation errors.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native German editor; idiom and publication polish may benefit from native-speaker review.",
+        "This was translation alignment, not independent scientific fact-checking of the Japanese source or claims retained from it.",
+        "Mermaid diagrams were compared and inspected as text but not rendered. No site build, deployment, or post-publication verification was performed.",
+        "All other translation languages in this article remain unreviewed; matching diagrams or reference lists do not establish complete semantic coverage."
+      ]
+    },
+    "post/caterpillar-butterfly-metamorphosis-biology-imaginal-discs/index.es.md": {
+      "source": "post/caterpillar-butterfly-metamorphosis-biology-imaginal-discs/index.ja.md",
+      "sourceHash": "3b2f7faf35cbca18dd391bc52ec2d1e19502f3f57b47bba0429d8f4ff67f6f70",
+      "translationHash": "ada984bcfbbfc3cf4f91e8dadd0047e36dba19cc065b1fb27d976f3cf2807e70",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all 11 Spanish article sections with the Japanese source. Corrected the unsupported claim that two morphogen gradients determine the wing apex; restored the cut-off pro-nymph explanation, histogenesis, scale formation, the eclosion-hormone stage, and the regenerative-research section; removed unsupported 140 nm and millennial colour-persistence claims. Corrected the ametaboly diagram’s “identical replicas” and “isometric growth” overstatements and changed the holometabolous pupa label to the general insect term. Corrected the ametaboly diagram’s “identical replicas” and “isometric growth” overstatements and changed the holometabolous pupa label to the general insect term."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked holometaboly, JH/20E and Met/Gce/Tai, Halloween genes, imaginal discs, A/P and D/V axes, Dpp/Wg, morphogenetic furrow, R8/Delta/Notch/EGFR, histolysis, SOP scale cells, Bursicon, ETH/EH/CCAP, and IGR terms against the Japanese source."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the 80% estimate, several-thousandfold larval growth, the approximately 50,000 Drosophila wing-disc cells, and the approximately 450 nm wavelength against the Japanese text. No derivations occur; the wavelength expression matches the source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "There are no executable code blocks. Compared all 11 Mermaid diagrams by their labels, flow, and node/edge structure. Restored the four-stage histogenesis/eclosion graph; the eye graph spells out a Delta/Notch step that is also described in prose. Text-inspected only, not rendered. Rechecked the ametaboly and holometaboly labels; aligned the juvenile comparison and pupa term with the Japanese source. Rechecked the ametaboly and holometaboly labels; aligned the juvenile comparison and pupa term with the Japanese source."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The 11 unique bibliography URLs match the Japanese original. The wing-imaginal-disc review was opened; the remaining reference URLs were not individually live-tested in this pass."
+        }
+      },
+      "summary": "AI proofread the complete Spanish translation against the Japanese source. Corrected a false morphogen claim, a truncated evolutionary-hypothesis paragraph, missing histogenesis and regeneration coverage, unsupported nanostructure claims, and translation drift in the diagrams.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native Spanish editor; idiom and publication polish may benefit from native-speaker review.",
+        "This was translation alignment, not independent scientific fact-checking of the Japanese source or every cited biological claim.",
+        "Mermaid diagrams were compared and inspected as text but not rendered. No site build, deployment, or post-publication check was performed.",
+        "Other language versions remain unreviewed; matching diagrams and bibliography URLs alone do not establish full semantic coverage."
+      ]
+    },
+    "post/caterpillar-butterfly-metamorphosis-biology-imaginal-discs/index.fr.md": {
+      "source": "post/caterpillar-butterfly-metamorphosis-biology-imaginal-discs/index.ja.md",
+      "sourceHash": "3b2f7faf35cbca18dd391bc52ec2d1e19502f3f57b47bba0429d8f4ff67f6f70",
+      "translationHash": "089596aa4d838d0f2c2c315219d102f33d0302f1f9a0d1485be9806f200d0377",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full French article with all 11 Japanese sections. Corrected the unsupported claim that two morphogen gradients alone mark the wing tip, restored the truncated pro-nymph explanation, histogenesis, scale-cell development, eclosion hormones and regeneration coverage, removed unsupported 140 nm and millennial colour-stability claims, and qualified mosquito IGR effects."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked holometaboly, larva/nymph/pupa/imago, JH/20E, EcR/USP, Met/Gce/Tai, Halloween genes, imaginal discs, A/P and D/V axes, Dpp/Wg, R8/Delta/Notch/EGFR, histolysis, SOP, Bursicon, ETH/EH/CCAP and IGR terms against the Japanese source."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the 80% estimate, several-thousandfold larval weight increase, wing-disc cell scale, and ~450 nm wavelength with the Japanese source. The French article has no derivations; its wavelength expression matches the source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "There are no executable code blocks. Reviewed all 11 Mermaid diagrams by their labels, flow and structure; corrected the JH level, pupal terminology, Delta/Notch support, and the four-stage histogenesis/eclosion graph. The eye graph includes one additional Delta/Notch step also stated in the prose. Text-inspected, not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The 11 unique bibliography URLs match the Japanese original. Opened the wing-imaginal-disc review; the other reference URLs were not individually live-tested in this pass."
+        }
+      },
+      "summary": "AI proofread the complete French translation against the Japanese source. Corrected a false morphogen claim, stage terminology, an incomplete evolutionary-hypothesis paragraph, missing histogenesis and regeneration details, over-specific nanostructure claims, and an overstatement in the memory diagram.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native French editor; idiom and publication polish may benefit from native-speaker review.",
+        "This was translation alignment, not independent scientific fact-checking of the Japanese source or every biological claim retained from it.",
+        "Mermaid diagrams were compared and inspected as text but not rendered. No site build, deployment, or post-publication verification was performed.",
+        "Other translation languages remain unreviewed; matching diagrams and reference URLs alone do not prove complete semantic coverage."
+      ]
+    },
+    "post/caterpillar-butterfly-metamorphosis-biology-imaginal-discs/index.hi.md": {
+      "source": "post/caterpillar-butterfly-metamorphosis-biology-imaginal-discs/index.ja.md",
+      "sourceHash": "3b2f7faf35cbca18dd391bc52ec2d1e19502f3f57b47bba0429d8f4ff67f6f70",
+      "translationHash": "5bf270d7a1f83a01d94d3c5a2279689c93d8b3a2220d21ae5bf6432bac9eca77",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full Hindi article with all 11 numbered Japanese sections and conclusion. Restored the missing eye-development context, imaginal-disc embryonic origin and growth, EcR/USP response, adult histogenesis and eclosion signals, scale-cell development, qualified wing-expansion mechanics, limits on memory-circuit inference, the pro-nymph proposal, and regeneration/IGR caveats. Corrected the ametaboly diagram’s identical-miniature claim, corrected the wing-pattern explanation so gradient intersections do not alone determine the wing tip, and removed the unsupported fixed 140 nm explanation for Morpho blue."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Compared Hindi terminology and diagram labels for ametaboly/hemimetaboly/holometaboly, JH/20E, Halloween genes, EcR/USP, Met/Tai/Kr-h1/BR-C/E93, imaginal discs, A/P and D/V patterning, morphogenetic furrow, R8/Delta/Notch/EGFR, histolysis, scale-cell precursors, ETH/EH/CCAP, Bursicon, pro-nymph, and IGR with the Japanese text."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the approximately 80% holometabolous-species estimate, approximately 50,000 Drosophila wing-disc cells, and approximately 450 nm blue wavelength against the source. Preserved approximation and context. No mathematical derivations occur; the 450 nm inline expression is the only formula-like expression."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code is present. Compared all 11 Mermaid diagrams as text with source concepts and flow; corrected the ametaboly, patterning, and four-stage eclosion diagram content. Mermaid blocks and Markdown fences are balanced. Graphs were not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all 11 bibliography URL strings with the Japanese source; the URL sets match exactly. No internal navigation links are present. URLs were not individually live-tested in this pass."
+        }
+      },
+      "summary": "AI proofread the complete Hindi article against the Japanese source, aligned the section structure, corrected unsupported diagram and nanostructure claims, and restored omitted developmental, histogenesis, memory-limit, and application context.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native Hindi editor; a native speaker should review idiom, technical vocabulary, and publication polish.",
+        "This was source-to-translation alignment, not an independent scientific fact-check of the Japanese source or every biological claim retained from it.",
+        "Mermaid diagrams were inspected as text, not rendered. No site build, deployment, or post-publication verification was performed.",
+        "Minor differences in explanatory depth and phrasing may remain; the section and reference structure aligns, but this record does not assert native-level literary equivalence."
+      ]
+    },
+    "post/caterpillar-butterfly-metamorphosis-biology-imaginal-discs/index.id.md": {
+      "source": "post/caterpillar-butterfly-metamorphosis-biology-imaginal-discs/index.ja.md",
+      "sourceHash": "3b2f7faf35cbca18dd391bc52ec2d1e19502f3f57b47bba0429d8f4ff67f6f70",
+      "translationHash": "3289393d06046a73f6b832e48cde9e02a7c76752887df7f6d48cd398fef23499",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full Indonesian article with the Japanese source across all 11 sections. Corrected the ametaboly miniature/isometric-growth overstatement, the claim that two morphogen-gradient intersections alone determine the wing tip, and the unsupported fixed 140 nm explanation for Morpho blue. Restored the embryonic origin and growth of imaginal discs, qualified adult wing expansion, eclosion and scale-cell context, memory-circuit limitations, the pro-nymph mechanism as a hypothesis, and regeneration/IGR limitations."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked ametaboly/hemimetaboly/holometaboly, JH/20E, Halloween genes, EcR/USP, Met/Tai/Kr-h1/BR-C/E93, imaginal discs, A/P and D/V patterning, morphogenetic furrow, R8/Delta/Notch/EGFR, histolysis, scale cells, ETH/EH/CCAP, Bursicon, pro-nymph, and IGR terminology against the Japanese source."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the approximately 80% holometaboly estimate, approximately 50,000 Drosophila wing-disc cells, and approximately 450 nm wavelength against the source. The 450 nm inline expression is preserved as an approximation; no mathematical derivation occurs."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code blocks are present. Compared all 11 Mermaid diagrams against the source topics and flow, including corrected metamorphosis, morphogen-patterning, and four-stage eclosion labels; restored the pro-nymph hypothesis graph. Fences are balanced. Mermaid was text-inspected, not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all 11 bibliography URL strings with the Japanese source; the sets match. No internal navigation links occur. Individual URLs were not live-tested in this pass."
+        }
+      },
+      "summary": "AI proofread the complete Indonesian article against the Japanese source, aligned all 11 numbered sections, corrected unsupported scientific and diagram claims, and restored omitted developmental and application context.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native Indonesian editor; native-speaker review may improve idiom and technical-language polish.",
+        "This was translation alignment, not independent scientific fact-checking of the Japanese source or every claim retained from it.",
+        "Mermaid diagrams were inspected as text, not rendered. No site build, deployment, or post-publication verification was performed.",
+        "Some source explanations are summarized rather than reproduced at the same level of detail; the reviewed version is checked for core meaning, but this record does not claim native-level literary equivalence."
+      ]
+    },
+    "post/caterpillar-butterfly-metamorphosis-biology-imaginal-discs/index.ko.md": {
+      "source": "post/caterpillar-butterfly-metamorphosis-biology-imaginal-discs/index.ja.md",
+      "sourceHash": "3b2f7faf35cbca18dd391bc52ec2d1e19502f3f57b47bba0429d8f4ff67f6f70",
+      "translationHash": "1e22ce57983135dd7b07286dd3ca32cff47ca2206c2ffc232fa7f707f4f18780",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full Korean article with the Japanese source across all 11 sections. Removed an unsupported micro-CT claim, categorical niche-competition framing, the identical-miniature/isometric-growth diagram claim, and mechanistic overstatements. Corrected the pupal JH label; qualified imaginal-disc ploidy; restored the source-aligned eclosion stages and regeneration scope; removed unsupported 140 nm and millennial colour-stability claims; qualified the memory diagram and retained behavior; and rewrote the pro-nymph account as an unresolved hypothesis rather than established history."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked ametaboly/hemimetaboly/holometaboly, JH/20E, Halloween genes, EcR/USP, Met/Gce/Tai/Kr-h1/BR-C/E93, imaginal discs, A/P and D/V patterning, morphogenetic furrow, R8/Delta/Notch/EGFR, histolysis, SOP scale cells, ETH/EH/CCAP, Bursicon, pro-nymph, and IGR terminology against the Japanese text."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the more-than-half animal-species context, approximately 80% estimate, several-thousandfold larval growth, approximately 50,000 Drosophila wing-disc cells, and approximately 450 nm blue wavelength. Removed unsupported 140 nm spacing and multi-million-year colour persistence. No derivations occur; the 450 nm inline expression matches the source approximation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code blocks are present. Compared all 11 Mermaid diagrams with the source topics and flow; corrected metamorphosis stage labels, pupal JH level, memory sequence, and the four-stage histogenesis/eclosion diagram. Graphs were inspected as text, not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all 11 bibliography URL strings with the Japanese source; the URL sets match exactly. No internal navigation links occur. Individual URLs were not live-tested in this pass."
+        }
+      },
+      "summary": "AI proofread the full Korean translation against the Japanese source, aligned the section structure, corrected quantitative and mechanistic overstatements, and restored the source-aligned eclosion, regeneration, and evolutionary-hypothesis context.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native Korean editor; a native speaker should review idiom, specialized vocabulary, and publication polish.",
+        "This was translation alignment, not independent scientific fact-checking of the Japanese source or every biological claim retained from it.",
+        "Mermaid diagrams were inspected as text but not rendered. No site build, deployment, or post-publication verification was performed.",
+        "Some source details are summarized rather than translated sentence-for-sentence; no native-level literary equivalence is claimed."
+      ]
+    },
+    "post/caterpillar-butterfly-metamorphosis-biology-imaginal-discs/index.pt.md": {
+      "source": "post/caterpillar-butterfly-metamorphosis-biology-imaginal-discs/index.ja.md",
+      "sourceHash": "3b2f7faf35cbca18dd391bc52ec2d1e19502f3f57b47bba0429d8f4ff67f6f70",
+      "translationHash": "f11a7c7762c4e78d094e254c3d0c7d21e59ebe372efe8f6e2f6a23d5163fefa1",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full Portuguese article against the Japanese source across all 11 sections. Replaced the identical-miniature/isometric-growth and two-gradient wing-tip claims; corrected the pupal hormone label; restored embryonic imaginal-disc timing and cell estimate, histogenesis/eclosion signals, scale-cell context, the pro-nymph hypothesis limits, and regeneration coverage; removed the fixed 140 nm account of Morpho blue."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked ametaboly/hemimetaboly/holometaboly, JH/20E, Halloween genes, EcR/USP, Met/Gce/Tai/Kr-h1/BR-C/E93, imaginal discs, A/P and D/V patterning, morphogenetic furrow, R8/Delta/Notch/EGFR, histolysis, SOP scale cells, ETH/EH/CCAP, Bursicon, pro-nymph and IGR terminology against the Japanese source."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the more-than-half animal-species context, approximately 80% estimate, several-thousandfold larval growth, approximately 50,000 Drosophila wing-disc cells, and approximately 450 nm blue wavelength. The wavelength expression matches the source; no derivations occur. Removed the unsupported fixed 140 nm spacing claim."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code blocks are present. Compared all 11 Mermaid diagrams against the source topics and flow, including the metamorphosis, patterning and four-stage histogenesis/eclosion diagrams. Mermaid was text-inspected, not rendered; Markdown fences are balanced."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all 11 bibliography URL strings with the Japanese source; the URL sets match exactly. No internal navigation links occur. Individual URLs were not live-tested in this pass."
+        }
+      },
+      "summary": "AI proofread the complete Portuguese translation against the Japanese source, aligned the 11-section structure, corrected unsupported diagram and nanostructure claims, and restored omitted developmental and application details.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native Portuguese editor; a native speaker should review idiom, terminology, and publication polish.",
+        "This was source-to-translation alignment, not independent scientific fact-checking of the Japanese source or all biological claims retained from it.",
+        "Mermaid diagrams were inspected as text, not rendered. No site build, deployment, or post-publication verification was performed.",
+        "Some source explanations are summarized; no claim of native-level literary equivalence is made."
+      ]
+    },
+    "post/caterpillar-butterfly-metamorphosis-biology-imaginal-discs/index.zh-cn.md": {
+      "source": "post/caterpillar-butterfly-metamorphosis-biology-imaginal-discs/index.ja.md",
+      "sourceHash": "3b2f7faf35cbca18dd391bc52ec2d1e19502f3f57b47bba0429d8f4ff67f6f70",
+      "translationHash": "5b794a00162140a13cfa09a0cd782466608d5b7bbb0bbbfd10abb160979726ab",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Simplified Chinese translation against all 11 Japanese sections. Removed an unsupported micro-CT assertion, categorical ecological-competition framing and overly specific enzyme claims; corrected the ametaboly mini-adult/isometric-growth and pupal-JH labels; qualified imaginal-disc ploidy; corrected the gradient-intersection account; restored eclosion, memory limits, pro-nymph hypothesis qualifications, and regeneration coverage; removed the fixed 140 nm account of Morpho blue."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked ametaboly/hemimetaboly/holometaboly, JH/20E, Halloween genes, EcR/USP, Met/Gce/Tai/Kr-h1/BR-C/E93, imaginal discs, A/P and D/V patterning, morphogenetic furrow, R8/Delta/Notch/EGFR, histolysis, SOP scale cells, ETH/EH/CCAP, Bursicon, pro-nymph, and IGR terms against the Japanese source."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the more-than-half animal-species context, approximately 80% estimate, several-thousandfold larval growth, approximately 50,000 Drosophila wing-disc cells, and approximately 450 nm blue wavelength. Removed the unsupported fixed 140 nm spacing statement; remaining mention only states that a single fixed spacing is not supported. No derivations occur."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code blocks occur. Compared all 11 Mermaid diagrams against the source section topics and flows; corrected metamorphosis labels and the histogenesis/eclosion stages. The eye diagram includes Delta/Notch also described in prose. Diagrams were text-inspected, not rendered; Markdown fences are balanced."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all 11 bibliography URL strings with the Japanese source; the URL sets match exactly. There are no internal navigation links. Individual URLs were not live-tested during this pass."
+        }
+      },
+      "summary": "AI proofread the complete Simplified Chinese translation against the Japanese source, corrected overstatements in development and diagram labels, removed an unsupported scale-spacing claim, and restored missing section context.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native Simplified Chinese editor; a native speaker should review terminology, idiom, and publication polish.",
+        "This was translation alignment, not independent scientific fact-checking of the Japanese source or every biological claim retained from it.",
+        "Mermaid diagrams were text-inspected, not rendered. No site build, deployment, or post-publication verification was performed.",
+        "Some source explanations are summarized; native-level literary equivalence is not claimed."
+      ]
+    },
+    "post/caterpillar-butterfly-metamorphosis-biology-imaginal-discs/index.zh-tw.md": {
+      "source": "post/caterpillar-butterfly-metamorphosis-biology-imaginal-discs/index.ja.md",
+      "sourceHash": "3b2f7faf35cbca18dd391bc52ec2d1e19502f3f57b47bba0429d8f4ff67f6f70",
+      "translationHash": "850179fc5781c45f7ed3959ae8a7661e638887fa2582f8e35b4a739876b4026f",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Traditional Chinese translation against the Japanese source across all 11 sections. Removed the unsupported micro-CT assertion, categorical competition framing and detailed enzyme-mechanism additions; corrected the ametaboly mini-adult/isometric-growth and pupal-JH labels; qualified imaginal-disc ploidy; restored the source-aligned eclosion sequence, pro-nymph hypothesis scope and regeneration coverage; and removed the fixed 140 nm explanation of Morpho blue."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked ametaboly/hemimetaboly/holometaboly, JH/20E, Halloween genes, EcR/USP, Met/Gce/Tai/Kr-h1/BR-C/E93, imaginal discs, A/P and D/V patterning, morphogenetic furrow, R8/Delta/Notch/EGFR, histolysis, SOP scale cells, ETH/EH/CCAP, Bursicon, pro-nymph, and IGR terms against the Japanese source."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the more-than-half animal-species context, approximately 80% estimate, several-thousandfold larval growth, approximately 50,000 Drosophila wing-disc cells, and approximately 450 nm blue wavelength. The source-aligned 450 nm approximation remains; a fixed 140 nm spacing claim was removed. No derivations occur."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code is present. Compared all 11 Mermaid diagrams with source topics and flows, including metamorphosis, wing patterning, and the four-stage histogenesis/eclosion diagram. Diagrams were inspected as text, not rendered; fences are balanced."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all 11 bibliography URL strings with the Japanese original; the sets match exactly. No internal navigation links occur. Individual URLs were not live-tested in this pass."
+        }
+      },
+      "summary": "AI proofread the complete Traditional Chinese version against the Japanese source, corrected quantitative and mechanistic overstatements, and restored missing eclosion, evolutionary-hypothesis, and regeneration context.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native Traditional Chinese editor; a native speaker should check regional terminology, idiom, and publication polish.",
+        "This was translation alignment, not independent scientific fact-checking of the Japanese source or every biological claim retained from it.",
+        "Mermaid diagrams were inspected as text but not rendered. No site build, deployment, or post-publication verification was performed.",
+        "Some source explanations are summarized; native-level literary equivalence is not claimed."
+      ]
+    },
+    "post/caterpillar-butterfly-metamorphosis-biology-imaginal-discs/index.ar.md": {
+      "source": "post/caterpillar-butterfly-metamorphosis-biology-imaginal-discs/index.ja.md",
+      "sourceHash": "3b2f7faf35cbca18dd391bc52ec2d1e19502f3f57b47bba0429d8f4ff67f6f70",
+      "translationHash": "497cb2ecd9b698d244c84b5e86c5bfbe60f400ebfd14edbfe9e9506202e6e533",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Arabic translation against the Japanese source across all 11 sections. Corrected the ametaboly replica claim, pupal JH level, and wing-gradient intersection claim; restored resource-competition qualifications, embryonic disc timing and cell-count context, eclosion signals, scale-cell and structural-colour context, the pro-nymph hypothesis qualifications, and regeneration coverage. Removed the fixed 140 nm explanation for Morpho blue and clarified the adult wing-expansion account."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked ametaboly/hemimetaboly/holometaboly, JH/20E, Halloween genes, EcR/USP, Met/Gce/Tai/Kr-h1/BR-C/E93, imaginal discs, A/P and D/V patterning, morphogenetic furrow, R8/Delta/Notch/EGFR, histolysis, SOP scale cells, ETH/EH/CCAP, Bursicon, pro-nymph, and IGR terminology against the Japanese source."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the more-than-half animal-species context, approximately 80% estimate, approximately 50,000 Drosophila wing-disc cells, and approximately 450 nm blue wavelength against the source. Removed the unsupported fixed 140 nm explanation. No mathematical derivations occur."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code is present. Compared all 11 Mermaid diagrams with the source topics and flow, including corrected metamorphosis labels and the four-stage histogenesis/eclosion diagram. Mermaid was text-inspected, not rendered; Markdown fences are balanced."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all 11 bibliography URL strings with the Japanese source; the sets match exactly. No internal navigation links occur. Individual URLs were not live-tested during this pass."
+        }
+      },
+      "summary": "AI proofread the complete Arabic translation against the Japanese source, aligned the 11-section structure, corrected unsupported diagram and nanostructure claims, and restored developmental, eclosion, and regeneration coverage.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native Arabic editor; a native speaker should review register, technical vocabulary, and publication polish.",
+        "This was translation alignment, not an independent scientific fact-check of the Japanese source or every biological claim retained from it.",
+        "Mermaid diagrams were inspected as text, not rendered. No site build, deployment, or post-publication verification was performed.",
+        "Some source explanations are summarized; native-level literary equivalence is not claimed."
+      ]
+    },
+    "post/caterpillar-butterfly-metamorphosis-biology-imaginal-discs/index.ru.md": {
+      "source": "post/caterpillar-butterfly-metamorphosis-biology-imaginal-discs/index.ja.md",
+      "sourceHash": "3b2f7faf35cbca18dd391bc52ec2d1e19502f3f57b47bba0429d8f4ff67f6f70",
+      "translationHash": "99cb9b1fda2b8f50a333727846ed9681738f3f0dd7bbb3fb285df82692847fef",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Russian translation against the Japanese source across all 11 sections. Corrected the ametaboly replica claim, pupal JH level, and oversimplified gradient-crossing account; restored embryonic disc timing and cell-count context; qualified wing expansion, memory-circuit inference, and the pro-nymph proposal; added scale-cell/eclosion detail and regeneration coverage; and removed the fixed 140 nm explanation for Morpho blue."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked ametaboly/hemimetaboly/holometaboly, JH/20E, Halloween genes, EcR/USP, Met/Gce/Tai/Kr-h1/BR-C/E93, imaginal discs, A/P and D/V axes, morphogenetic furrow, R8/Delta/Notch/EGFR, histolysis, SOP scale cells, ETH/EH/CCAP, Bursicon, pro-nymph, and IGR terms against the Japanese source."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the more-than-half animal-species context, approximately 80% estimate, several-thousandfold larval growth, approximately 50,000 Drosophila wing-disc cells, and approximately 450 nm wavelength. Removed the unsupported fixed 140 nm spacing account. The source-aligned 450 nm approximation remains; no derivations occur."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code occurs. Compared all 11 Mermaid diagrams against the Japanese source topics and flow; corrected metamorphosis and eclosion diagrams and reviewed the eye, memory, and hypothesis graphs. Text-inspected, not rendered; Markdown fences are balanced."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all 11 bibliography URL strings with the Japanese source; the URL sets match exactly. No internal navigation links occur. Individual URLs were not live-tested in this pass."
+        }
+      },
+      "summary": "AI proofread the full Russian translation against the Japanese source, aligned the 11-section structure, corrected unsupported biological claims, and restored omitted developmental, eclosion, hypothesis, and regeneration context.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native Russian editor; a native speaker should review idiom, technical terminology, and publication polish.",
+        "This was translation alignment, not independent scientific fact-checking of the Japanese source or every biological claim retained from it.",
+        "Mermaid diagrams were text-inspected, not rendered. No site build, deployment, or post-publication verification was performed.",
+        "Some source explanations are summarized; native-level literary equivalence is not claimed."
+      ]
+    }
+  }
+}

@@ -1,0 +1,497 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/history-of-android/index.ar.md": {
+      "source": "post/history-of-android/index.md",
+      "sourceHash": "83b24018f53c29d9f92a9ca4b0e994ec227c63fd9974608507518318e491b7fe",
+      "translationHash": "104d0e5f214a9caf5744e0e8394f19a5817115a7aa9f1c7e068329da64edc05a",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared title, description, all six sections and conclusion against the revised Japanese source. Corrected the market-share metric to a dated mobile page-view statistic and preserved the distinction from device sales/installed base. Replaced the device-market-share claim with the November 2026 mobile page-view statistic and linked the data and method; removed the duplicate mobile tag."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Android Inc., Andy Rubin, Sooner/Dream, Open Handset Alliance, FeliCa/open-source wording, HTC Dream, Galaxy, duopoly, and the mobile-OS/page-view metric."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared dates and quantities including 2003, 2005, USD 50 million, January/November 2007, October 2008, 2011, and StatCounter’s 72.06% November 2026 mobile page-view figure. No mathematical formula is present."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The article contains no executable code, equations, diagrams, or fenced blocks."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked two localized internal Steve Jobs article links and two external StatCounter links (the November 2026 mobile OS data and methodology). All internal targets exist in the source and locale; external links resolve to StatCounter primary pages."
+        }
+      },
+      "summary": "Completed full source-to-translation review of the ar version against the exact recorded hashes. Compared prose, frontmatter, chronology, quotes, terminology, numerical claims, and links; corrected verified discrepancies described above.",
+      "limitations": [
+        "Reviewer was Codex (AI); native-language editorial review has not been obtained.",
+        "The historical narrative was compared with the Japanese source; other historical claims were not independently researched. The market-share clarification alone was checked against StatCounter primary data and its methodology.",
+        "StatCounter describes its figures as page-view-based internet usage; November 2026 data may be revised during its stated quality-review period.",
+        "Later changes to either hashed file require renewed review; publication and post-publication verification remain pending."
+      ],
+      "references": [
+        "https://gs.statcounter.com/os-market-share/mobile",
+        "https://gs.statcounter.com/faq"
+      ]
+    },
+    "post/history-of-android/index.de.md": {
+      "source": "post/history-of-android/index.md",
+      "sourceHash": "83b24018f53c29d9f92a9ca4b0e994ec227c63fd9974608507518318e491b7fe",
+      "translationHash": "ef931bbb4b6d0a6c886e6ca31091ac0666f9578371bcfdfbf7980006220a99b0",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared title, description, all six sections and conclusion against the revised Japanese source. Corrected the market-share metric to a dated mobile page-view statistic and preserved the distinction from device sales/installed base. Replaced the device-market-share claim with the November 2026 mobile page-view statistic and linked the data and method; removed the duplicate mobile tag."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Android Inc., Andy Rubin, Sooner/Dream, Open Handset Alliance, FeliCa/open-source wording, HTC Dream, Galaxy, duopoly, and the mobile-OS/page-view metric."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared dates and quantities including 2003, 2005, USD 50 million, January/November 2007, October 2008, 2011, and StatCounter’s 72.06% November 2026 mobile page-view figure. No mathematical formula is present."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The article contains no executable code, equations, diagrams, or fenced blocks."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked two localized internal Steve Jobs article links and two external StatCounter links (the November 2026 mobile OS data and methodology). All internal targets exist in the source and locale; external links resolve to StatCounter primary pages."
+        }
+      },
+      "summary": "Completed full source-to-translation review of the de version against the exact recorded hashes. Compared prose, frontmatter, chronology, quotes, terminology, numerical claims, and links; corrected verified discrepancies described above.",
+      "limitations": [
+        "Reviewer was Codex (AI); native-language editorial review has not been obtained.",
+        "The historical narrative was compared with the Japanese source; other historical claims were not independently researched. The market-share clarification alone was checked against StatCounter primary data and its methodology.",
+        "StatCounter describes its figures as page-view-based internet usage; November 2026 data may be revised during its stated quality-review period.",
+        "Later changes to either hashed file require renewed review; publication and post-publication verification remain pending."
+      ],
+      "references": [
+        "https://gs.statcounter.com/os-market-share/mobile",
+        "https://gs.statcounter.com/faq"
+      ]
+    },
+    "post/history-of-android/index.en.md": {
+      "source": "post/history-of-android/index.md",
+      "sourceHash": "83b24018f53c29d9f92a9ca4b0e994ec227c63fd9974608507518318e491b7fe",
+      "translationHash": "f4c3a28ff14f8a5be8b820c4e9e31ce2323676959ab617df3fa22d579caf6169",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared title, description, all six sections and conclusion against the revised Japanese source. Corrected the market-share metric to a dated mobile page-view statistic and preserved the distinction from device sales/installed base. Replaced the device-market-share claim with the November 2026 mobile page-view statistic and linked the data and method; added the two missing localized Steve Jobs article links; removed the duplicate mobile tag."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Android Inc., Andy Rubin, Sooner/Dream, Open Handset Alliance, FeliCa/open-source wording, HTC Dream, Galaxy, duopoly, and the mobile-OS/page-view metric."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared dates and quantities including 2003, 2005, USD 50 million, January/November 2007, October 2008, 2011, and StatCounter’s 72.06% November 2026 mobile page-view figure. No mathematical formula is present."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The article contains no executable code, equations, diagrams, or fenced blocks."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked two localized internal Steve Jobs article links and two external StatCounter links (the November 2026 mobile OS data and methodology). All internal targets exist in the source and locale; external links resolve to StatCounter primary pages."
+        }
+      },
+      "summary": "Completed full source-to-translation review of the en version against the exact recorded hashes. Compared prose, frontmatter, chronology, quotes, terminology, numerical claims, and links; corrected verified discrepancies described above.",
+      "limitations": [
+        "Reviewer was Codex (AI); native-language editorial review has not been obtained.",
+        "The historical narrative was compared with the Japanese source; other historical claims were not independently researched. The market-share clarification alone was checked against StatCounter primary data and its methodology.",
+        "StatCounter describes its figures as page-view-based internet usage; November 2026 data may be revised during its stated quality-review period.",
+        "Later changes to either hashed file require renewed review; publication and post-publication verification remain pending."
+      ],
+      "references": [
+        "https://gs.statcounter.com/os-market-share/mobile",
+        "https://gs.statcounter.com/faq"
+      ]
+    },
+    "post/history-of-android/index.es.md": {
+      "source": "post/history-of-android/index.md",
+      "sourceHash": "83b24018f53c29d9f92a9ca4b0e994ec227c63fd9974608507518318e491b7fe",
+      "translationHash": "3b3172da66db280e5e9d9618d36975a11011678ec5703c24e7d95cc3c76fce48",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared title, description, all six sections and conclusion against the revised Japanese source. Corrected the market-share metric to a dated mobile page-view statistic and preserved the distinction from device sales/installed base. Replaced the device-market-share claim with the November 2026 mobile page-view statistic and linked the data and method; retained the separately localized móvil tag and removed no source-matching content."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Android Inc., Andy Rubin, Sooner/Dream, Open Handset Alliance, FeliCa/open-source wording, HTC Dream, Galaxy, duopoly, and the mobile-OS/page-view metric."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared dates and quantities including 2003, 2005, USD 50 million, January/November 2007, October 2008, 2011, and StatCounter’s 72.06% November 2026 mobile page-view figure. No mathematical formula is present."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The article contains no executable code, equations, diagrams, or fenced blocks."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked two localized internal Steve Jobs article links and two external StatCounter links (the November 2026 mobile OS data and methodology). All internal targets exist in the source and locale; external links resolve to StatCounter primary pages."
+        }
+      },
+      "summary": "Completed full source-to-translation review of the es version against the exact recorded hashes. Compared prose, frontmatter, chronology, quotes, terminology, numerical claims, and links; corrected verified discrepancies described above.",
+      "limitations": [
+        "Reviewer was Codex (AI); native-language editorial review has not been obtained.",
+        "The historical narrative was compared with the Japanese source; other historical claims were not independently researched. The market-share clarification alone was checked against StatCounter primary data and its methodology.",
+        "StatCounter describes its figures as page-view-based internet usage; November 2026 data may be revised during its stated quality-review period.",
+        "Later changes to either hashed file require renewed review; publication and post-publication verification remain pending."
+      ],
+      "references": [
+        "https://gs.statcounter.com/os-market-share/mobile",
+        "https://gs.statcounter.com/faq"
+      ]
+    },
+    "post/history-of-android/index.fr.md": {
+      "source": "post/history-of-android/index.md",
+      "sourceHash": "83b24018f53c29d9f92a9ca4b0e994ec227c63fd9974608507518318e491b7fe",
+      "translationHash": "6f28ca9f5aa2a3edd01707448d55d18ca9e3513614ea7a3242143c203c1dc59a",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared title, description, all six sections and conclusion against the revised Japanese source. Corrected the market-share metric to a dated mobile page-view statistic and preserved the distinction from device sales/installed base. Replaced the device-market-share claim with the November 2026 mobile page-view statistic and linked the data and method; removed the duplicate mobile tag."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Android Inc., Andy Rubin, Sooner/Dream, Open Handset Alliance, FeliCa/open-source wording, HTC Dream, Galaxy, duopoly, and the mobile-OS/page-view metric."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared dates and quantities including 2003, 2005, USD 50 million, January/November 2007, October 2008, 2011, and StatCounter’s 72.06% November 2026 mobile page-view figure. No mathematical formula is present."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The article contains no executable code, equations, diagrams, or fenced blocks."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked two localized internal Steve Jobs article links and two external StatCounter links (the November 2026 mobile OS data and methodology). All internal targets exist in the source and locale; external links resolve to StatCounter primary pages."
+        }
+      },
+      "summary": "Completed full source-to-translation review of the fr version against the exact recorded hashes. Compared prose, frontmatter, chronology, quotes, terminology, numerical claims, and links; corrected verified discrepancies described above.",
+      "limitations": [
+        "Reviewer was Codex (AI); native-language editorial review has not been obtained.",
+        "The historical narrative was compared with the Japanese source; other historical claims were not independently researched. The market-share clarification alone was checked against StatCounter primary data and its methodology.",
+        "StatCounter describes its figures as page-view-based internet usage; November 2026 data may be revised during its stated quality-review period.",
+        "Later changes to either hashed file require renewed review; publication and post-publication verification remain pending."
+      ],
+      "references": [
+        "https://gs.statcounter.com/os-market-share/mobile",
+        "https://gs.statcounter.com/faq"
+      ]
+    },
+    "post/history-of-android/index.hi.md": {
+      "source": "post/history-of-android/index.md",
+      "sourceHash": "83b24018f53c29d9f92a9ca4b0e994ec227c63fd9974608507518318e491b7fe",
+      "translationHash": "5a4ac42b5a1440d58bcde359df9ef98ce4aa845da6e0537af56cc911758802b4",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared title, description, all six sections and conclusion against the revised Japanese source. Corrected the market-share metric to a dated mobile page-view statistic and preserved the distinction from device sales/installed base. Replaced the device-market-share claim with the November 2026 mobile page-view statistic and linked the data and method; removed the duplicate mobile tag."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Android Inc., Andy Rubin, Sooner/Dream, Open Handset Alliance, FeliCa/open-source wording, HTC Dream, Galaxy, duopoly, and the mobile-OS/page-view metric."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared dates and quantities including 2003, 2005, USD 50 million, January/November 2007, October 2008, 2011, and StatCounter’s 72.06% November 2026 mobile page-view figure. No mathematical formula is present."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The article contains no executable code, equations, diagrams, or fenced blocks."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked two localized internal Steve Jobs article links and two external StatCounter links (the November 2026 mobile OS data and methodology). All internal targets exist in the source and locale; external links resolve to StatCounter primary pages."
+        }
+      },
+      "summary": "Completed full source-to-translation review of the hi version against the exact recorded hashes. Compared prose, frontmatter, chronology, quotes, terminology, numerical claims, and links; corrected verified discrepancies described above.",
+      "limitations": [
+        "Reviewer was Codex (AI); native-language editorial review has not been obtained.",
+        "The historical narrative was compared with the Japanese source; other historical claims were not independently researched. The market-share clarification alone was checked against StatCounter primary data and its methodology.",
+        "StatCounter describes its figures as page-view-based internet usage; November 2026 data may be revised during its stated quality-review period.",
+        "Later changes to either hashed file require renewed review; publication and post-publication verification remain pending."
+      ],
+      "references": [
+        "https://gs.statcounter.com/os-market-share/mobile",
+        "https://gs.statcounter.com/faq"
+      ]
+    },
+    "post/history-of-android/index.id.md": {
+      "source": "post/history-of-android/index.md",
+      "sourceHash": "83b24018f53c29d9f92a9ca4b0e994ec227c63fd9974608507518318e491b7fe",
+      "translationHash": "7b393f6a186cc23742309a09490bda30dff0683064c940e8996dcd419ff0ebae",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared title, description, all six sections and conclusion against the revised Japanese source. Corrected the market-share metric to a dated mobile page-view statistic and preserved the distinction from device sales/installed base. Replaced the device-market-share claim with the November 2026 mobile page-view statistic and linked the data and method; removed the duplicate mobile tag."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Android Inc., Andy Rubin, Sooner/Dream, Open Handset Alliance, FeliCa/open-source wording, HTC Dream, Galaxy, duopoly, and the mobile-OS/page-view metric."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared dates and quantities including 2003, 2005, USD 50 million, January/November 2007, October 2008, 2011, and StatCounter’s 72.06% November 2026 mobile page-view figure. No mathematical formula is present."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The article contains no executable code, equations, diagrams, or fenced blocks."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked two localized internal Steve Jobs article links and two external StatCounter links (the November 2026 mobile OS data and methodology). All internal targets exist in the source and locale; external links resolve to StatCounter primary pages."
+        }
+      },
+      "summary": "Completed full source-to-translation review of the id version against the exact recorded hashes. Compared prose, frontmatter, chronology, quotes, terminology, numerical claims, and links; corrected verified discrepancies described above.",
+      "limitations": [
+        "Reviewer was Codex (AI); native-language editorial review has not been obtained.",
+        "The historical narrative was compared with the Japanese source; other historical claims were not independently researched. The market-share clarification alone was checked against StatCounter primary data and its methodology.",
+        "StatCounter describes its figures as page-view-based internet usage; November 2026 data may be revised during its stated quality-review period.",
+        "Later changes to either hashed file require renewed review; publication and post-publication verification remain pending."
+      ],
+      "references": [
+        "https://gs.statcounter.com/os-market-share/mobile",
+        "https://gs.statcounter.com/faq"
+      ]
+    },
+    "post/history-of-android/index.ko.md": {
+      "source": "post/history-of-android/index.md",
+      "sourceHash": "83b24018f53c29d9f92a9ca4b0e994ec227c63fd9974608507518318e491b7fe",
+      "translationHash": "d77d631d7ee4e08478f9de2d02c8b3d9141125fcc48cc07953bf8e90738f2ff6",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared title, description, all six sections and conclusion against the revised Japanese source. Corrected the market-share metric to a dated mobile page-view statistic and preserved the distinction from device sales/installed base. Replaced the device-market-share claim with the November 2026 mobile page-view statistic and linked the data and method; removed the duplicate mobile tag."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Android Inc., Andy Rubin, Sooner/Dream, Open Handset Alliance, FeliCa/open-source wording, HTC Dream, Galaxy, duopoly, and the mobile-OS/page-view metric."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared dates and quantities including 2003, 2005, USD 50 million, January/November 2007, October 2008, 2011, and StatCounter’s 72.06% November 2026 mobile page-view figure. No mathematical formula is present."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The article contains no executable code, equations, diagrams, or fenced blocks."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked two localized internal Steve Jobs article links and two external StatCounter links (the November 2026 mobile OS data and methodology). All internal targets exist in the source and locale; external links resolve to StatCounter primary pages."
+        }
+      },
+      "summary": "Completed full source-to-translation review of the ko version against the exact recorded hashes. Compared prose, frontmatter, chronology, quotes, terminology, numerical claims, and links; corrected verified discrepancies described above.",
+      "limitations": [
+        "Reviewer was Codex (AI); native-language editorial review has not been obtained.",
+        "The historical narrative was compared with the Japanese source; other historical claims were not independently researched. The market-share clarification alone was checked against StatCounter primary data and its methodology.",
+        "StatCounter describes its figures as page-view-based internet usage; November 2026 data may be revised during its stated quality-review period.",
+        "Later changes to either hashed file require renewed review; publication and post-publication verification remain pending."
+      ],
+      "references": [
+        "https://gs.statcounter.com/os-market-share/mobile",
+        "https://gs.statcounter.com/faq"
+      ]
+    },
+    "post/history-of-android/index.pt.md": {
+      "source": "post/history-of-android/index.md",
+      "sourceHash": "83b24018f53c29d9f92a9ca4b0e994ec227c63fd9974608507518318e491b7fe",
+      "translationHash": "41ba442b2d8bbb5807e1e1141d2d4fbaa159bab838d1161cf10c8c654119a977",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared title, description, all six sections and conclusion against the revised Japanese source. Corrected the market-share metric to a dated mobile page-view statistic and preserved the distinction from device sales/installed base. Replaced the device-market-share claim with the November 2026 mobile page-view statistic and linked the data and method; removed the duplicate mobile tag."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Android Inc., Andy Rubin, Sooner/Dream, Open Handset Alliance, FeliCa/open-source wording, HTC Dream, Galaxy, duopoly, and the mobile-OS/page-view metric."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared dates and quantities including 2003, 2005, USD 50 million, January/November 2007, October 2008, 2011, and StatCounter’s 72.06% November 2026 mobile page-view figure. No mathematical formula is present."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The article contains no executable code, equations, diagrams, or fenced blocks."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked two localized internal Steve Jobs article links and two external StatCounter links (the November 2026 mobile OS data and methodology). All internal targets exist in the source and locale; external links resolve to StatCounter primary pages."
+        }
+      },
+      "summary": "Completed full source-to-translation review of the pt version against the exact recorded hashes. Compared prose, frontmatter, chronology, quotes, terminology, numerical claims, and links; corrected verified discrepancies described above.",
+      "limitations": [
+        "Reviewer was Codex (AI); native-language editorial review has not been obtained.",
+        "The historical narrative was compared with the Japanese source; other historical claims were not independently researched. The market-share clarification alone was checked against StatCounter primary data and its methodology.",
+        "StatCounter describes its figures as page-view-based internet usage; November 2026 data may be revised during its stated quality-review period.",
+        "Later changes to either hashed file require renewed review; publication and post-publication verification remain pending."
+      ],
+      "references": [
+        "https://gs.statcounter.com/os-market-share/mobile",
+        "https://gs.statcounter.com/faq"
+      ]
+    },
+    "post/history-of-android/index.ru.md": {
+      "source": "post/history-of-android/index.md",
+      "sourceHash": "83b24018f53c29d9f92a9ca4b0e994ec227c63fd9974608507518318e491b7fe",
+      "translationHash": "cf064258c765f31b0f33a3ab8f942d3f65982c4f9779e51c249f1366023d373d",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared title, description, all six sections and conclusion against the revised Japanese source. Corrected the market-share metric to a dated mobile page-view statistic and preserved the distinction from device sales/installed base. Replaced the device-market-share claim with the November 2026 mobile page-view statistic, restored “copy of iPhone” in Jobs’s quote, added the missing localized Jobs link, and removed the duplicate mobile tag."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Android Inc., Andy Rubin, Sooner/Dream, Open Handset Alliance, FeliCa/open-source wording, HTC Dream, Galaxy, duopoly, and the mobile-OS/page-view metric."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared dates and quantities including 2003, 2005, USD 50 million, January/November 2007, October 2008, 2011, and StatCounter’s 72.06% November 2026 mobile page-view figure. No mathematical formula is present."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The article contains no executable code, equations, diagrams, or fenced blocks."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked two localized internal Steve Jobs article links and two external StatCounter links (the November 2026 mobile OS data and methodology). All internal targets exist in the source and locale; external links resolve to StatCounter primary pages."
+        }
+      },
+      "summary": "Completed full source-to-translation review of the ru version against the exact recorded hashes. Compared prose, frontmatter, chronology, quotes, terminology, numerical claims, and links; corrected verified discrepancies described above.",
+      "limitations": [
+        "Reviewer was Codex (AI); native-language editorial review has not been obtained.",
+        "The historical narrative was compared with the Japanese source; other historical claims were not independently researched. The market-share clarification alone was checked against StatCounter primary data and its methodology.",
+        "StatCounter describes its figures as page-view-based internet usage; November 2026 data may be revised during its stated quality-review period.",
+        "Later changes to either hashed file require renewed review; publication and post-publication verification remain pending."
+      ],
+      "references": [
+        "https://gs.statcounter.com/os-market-share/mobile",
+        "https://gs.statcounter.com/faq"
+      ]
+    },
+    "post/history-of-android/index.zh-cn.md": {
+      "source": "post/history-of-android/index.md",
+      "sourceHash": "83b24018f53c29d9f92a9ca4b0e994ec227c63fd9974608507518318e491b7fe",
+      "translationHash": "b7cebcb837ab86803acdf2ddf503a59b0ead23704bd391e05a0e4a42bb27ed6b",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared title, description, all six sections and conclusion against the revised Japanese source. Corrected the market-share metric to a dated mobile page-view statistic and preserved the distinction from device sales/installed base. Replaced the device-market-share claim with the November 2026 mobile page-view statistic and linked the data and method; removed the duplicate mobile tag."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Android Inc., Andy Rubin, Sooner/Dream, Open Handset Alliance, FeliCa/open-source wording, HTC Dream, Galaxy, duopoly, and the mobile-OS/page-view metric."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared dates and quantities including 2003, 2005, USD 50 million, January/November 2007, October 2008, 2011, and StatCounter’s 72.06% November 2026 mobile page-view figure. No mathematical formula is present."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The article contains no executable code, equations, diagrams, or fenced blocks."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked two localized internal Steve Jobs article links and two external StatCounter links (the November 2026 mobile OS data and methodology). All internal targets exist in the source and locale; external links resolve to StatCounter primary pages."
+        }
+      },
+      "summary": "Completed full source-to-translation review of the zh-cn version against the exact recorded hashes. Compared prose, frontmatter, chronology, quotes, terminology, numerical claims, and links; corrected verified discrepancies described above.",
+      "limitations": [
+        "Reviewer was Codex (AI); native-language editorial review has not been obtained.",
+        "The historical narrative was compared with the Japanese source; other historical claims were not independently researched. The market-share clarification alone was checked against StatCounter primary data and its methodology.",
+        "StatCounter describes its figures as page-view-based internet usage; November 2026 data may be revised during its stated quality-review period.",
+        "Later changes to either hashed file require renewed review; publication and post-publication verification remain pending."
+      ],
+      "references": [
+        "https://gs.statcounter.com/os-market-share/mobile",
+        "https://gs.statcounter.com/faq"
+      ]
+    },
+    "post/history-of-android/index.zh-tw.md": {
+      "source": "post/history-of-android/index.md",
+      "sourceHash": "83b24018f53c29d9f92a9ca4b0e994ec227c63fd9974608507518318e491b7fe",
+      "translationHash": "9346bd40759eeb3f53a531eaccd7b9045e61f4f50afae9bc643ce7ad64dc4095",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared title, description, all six sections and conclusion against the revised Japanese source. Corrected the market-share metric to a dated mobile page-view statistic and preserved the distinction from device sales/installed base. Replaced the device-market-share claim with the November 2026 mobile page-view statistic and linked the data and method; clarified that the OHA gathered the named participants; removed no source-matching content."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Android Inc., Andy Rubin, Sooner/Dream, Open Handset Alliance, FeliCa/open-source wording, HTC Dream, Galaxy, duopoly, and the mobile-OS/page-view metric."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared dates and quantities including 2003, 2005, USD 50 million, January/November 2007, October 2008, 2011, and StatCounter’s 72.06% November 2026 mobile page-view figure. No mathematical formula is present."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The article contains no executable code, equations, diagrams, or fenced blocks."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked two localized internal Steve Jobs article links and two external StatCounter links (the November 2026 mobile OS data and methodology). All internal targets exist in the source and locale; external links resolve to StatCounter primary pages."
+        }
+      },
+      "summary": "Completed full source-to-translation review of the zh-tw version against the exact recorded hashes. Compared prose, frontmatter, chronology, quotes, terminology, numerical claims, and links; corrected verified discrepancies described above.",
+      "limitations": [
+        "Reviewer was Codex (AI); native-language editorial review has not been obtained.",
+        "The historical narrative was compared with the Japanese source; other historical claims were not independently researched. The market-share clarification alone was checked against StatCounter primary data and its methodology.",
+        "StatCounter describes its figures as page-view-based internet usage; November 2026 data may be revised during its stated quality-review period.",
+        "Later changes to either hashed file require renewed review; publication and post-publication verification remain pending."
+      ],
+      "references": [
+        "https://gs.statcounter.com/os-market-share/mobile",
+        "https://gs.statcounter.com/faq"
+      ]
+    }
+  }
+}

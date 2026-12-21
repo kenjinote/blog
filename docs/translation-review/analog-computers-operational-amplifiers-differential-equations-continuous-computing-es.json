@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/analog-computers-operational-amplifiers-differential-equations-continuous-computing/index.es.md": {
+      "source": "post/analog-computers-operational-amplifiers-differential-equations-continuous-computing/index.ja.md",
+      "sourceHash": "1efc7e026408df4db6d2b2d8825ae8807522f5504846e8c52bfd1534bc8f3451",
+      "translationHash": "5ff010e8f49583c8a185e5954386c3bd45394eab2634329b16499a7bf29c6d9c",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "La traducción española se cotejó con el original japonés. Se completaron las secciones sobre precisión y ruido, computadores híbridos, computación analógica moderna y conclusión, y se añadió el diagrama del crossbar.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Se contrastaron introducción, historia mecánica, circuitos con amplificadores operacionales, método Bootstrap de Kelvin y las ocho secciones. La versión española original terminaba después de la computación moderna en memoria/fotónica y comprimía el capítulo de Apollo en una frase; se añadieron las subsecciones de ruido y precisión, el capítulo híbrido Apollo, las tres líneas actuales de investigación y la conclusión. Las explicaciones y ejemplos se alinean ahora con el original."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Se revisaron integrador, tierra virtual, retroalimentación Bootstrap, escalado de amplitud y tiempo, ruido Johnson-Nyquist y de disparo, deriva de offset, ENOB, computador híbrido, cuello de botella de von Neumann, memristor, crossbar, fotónica, chip neuromórfico y máquina de Ising. Se conservan siglas y nombres técnicos reconocibles junto con la terminología española."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Se verificaron la integración mecánica, ganancia y tierra virtual del Op-Amp, sumador e integrador inversores, oscilador amortiguado y condiciones iniciales, derivada de mayor orden, multiplicador quarter-square, ruido térmico y de disparo, deriva, ENOB/SNR, crecimiento de coste, MVM, ley de Ohm y suma KCL del crossbar. El original tiene 13 bloques de matemática display y el español 8; las demás relaciones se presentan en línea. No se detectó pérdida de una relación o coeficiente."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Se compararon los tres diagramas Mermaid: sus formas son 18 líneas/8 nodos/6 aristas, 8/1/7 y 8/4/3. Se añadió el diagrama de crossbar que faltaba. No hay código ejecutable."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "Ni el original japonés ni la traducción española contienen hipervínculos Markdown o bibliografía."
+        }
+      },
+      "limitations": [
+        "Revisión realizada por Codex como IA; no es corrección de un traductor humano ni aprobación técnica de un especialista hispanohablante.",
+        "Las afirmaciones históricas y científicas sin referencias se compararon con el original, pero no se verificaron de forma independiente.",
+        "La compilación de producción Hugo y el validador multilingüe se ejecutaron correctamente: 289 páginas, hreflang únicos y recíprocos y URLs laterales coincidentes. No se publicó el sitio ni se comprobó en producción; faltan siete idiomas de este artículo y queda pendiente el resto del sitio."
+      ]
+    }
+  }
+}

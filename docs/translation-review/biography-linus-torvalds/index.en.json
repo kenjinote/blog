@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-linus-torvalds/index.en.md": {
+      "source": "post/biography-linus-torvalds/index.md",
+      "sourceHash": "df2bb3bb5a1bc2d93652d5bc675f953e5a70a7abe541568987ac541a8a33f0ea",
+      "translationHash": "06d6620a54802f67f581d13b3f00cb21ab804a3cf20a25f6e3c62763ff0fc73e",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all prose sections, chronology, named people and technologies, quotations, and the complete conceptual Mermaid diagram with Japanese."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Linux, MINIX, GPL, BitKeeper, distributed version control, pragmatism and the localized autobiography title."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations, formulas or derivations appear; mathematics is discussed as part of Torvalds’s background."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The single Mermaid diagram is conceptual; no executable code samples are included."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The English edition adds one terminal-efficiency cross-reference not present in Japanese; its English target page exists."
+        }
+      },
+      "summary": "Reviewed the complete article and conceptual diagram against Japanese; all major events, chronology, terminology and philosophical claims are retained. No verified translation defect requiring an edit was found. The duplicate date field was removed bundle-wide.",
+      "limitations": [
+        "AI-only translation review; no independent native-speaker or Linux/Git history specialist review.",
+        "Technical claims in the Japanese source were compared for translation fidelity, not independently fact-checked.",
+        "Public rendering and external-link verification remain pending."
+      ]
+    }
+  }
+}

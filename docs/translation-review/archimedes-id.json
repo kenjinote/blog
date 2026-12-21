@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/archimedes/index.id.md": {
+      "source": "post/archimedes/index.md",
+      "sourceHash": "0449602debb7255e979416381d469f337357bb841f92befd6c0f5e4a4d7dbf9a",
+      "translationHash": "88c726e57dac30dd68b3cdd685217b4a752fe71232ed0bc6c15b83e060fb92e4",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared all six Indonesian chapters with the Japanese source. Restored the missing section on the quadrature of the parabola and its infinite-series formula; corrected crown-purity wording, the crane term, sphere/cylinder formula wording, and the count of cylinder bases.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all six chapters and 12 subsections; restored the missing proof/example on parabolic segments and the geometric-series sum."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Indonesian terms for exhaustion method, largest geometric figures, parabolic segment, Archimedean solids, buoyancy, lever, and center of gravity."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared pi bounds, sphere/cylinder volume and total-surface formulas, the parabola-segment 4/3 result and geometric series, and numerical claims; both diagrams and equation count now match."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams with source concepts. Neither article contains executable code."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the four distinct localized links to Archimedes, Newton, Leibniz, and Descartes; all resolve to Indonesian article bundles."
+        }
+      },
+      "limitations": [
+        "AI review by Codex, not human proofreading. A native Indonesian editor and mathematics historian may refine prose and terminology.",
+        "Claims were compared with the supplied Japanese source, not independently fact-checked against outside references.",
+        "This is locale 7 of 12 for this article; 5 locales remain. No publication or deployment verification was performed."
+      ]
+    }
+  }
+}

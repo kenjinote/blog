@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/archimedes/index.es.md": {
+      "source": "post/archimedes/index.md",
+      "sourceHash": "0449602debb7255e979416381d469f337357bb841f92befd6c0f5e4a4d7dbf9a",
+      "translationHash": "2e31e5cb2d6ed79d56f0ebf26c5dc9970325bce52717a10b32fbddcf1bb18370",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared all six Spanish chapters against the Japanese source, including meaning, terminology, formulas, diagrams, and links. Corrected a false-friend rendering of crown verification, an inaccurate “squeeze” description of exhaustion, awkward formula introductions, base-area wording, and an untranslated parenthetical; changed “guessed” to “estimated” and added a localized first-mention link.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all six chapters and subsections; the biographical episodes, mathematical results, physics, engineering, and conclusion are present."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Spanish terms for the method of exhaustion, sphere/cylinder geometry, parabolic segment, Archimedean solids, buoyancy, lever, and center of gravity."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared pi bounds, sphere/cylinder volume and total surface formulas, geometric series, and numerical claims; both Mermaid diagrams and equation counts match the source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams with source concepts. Neither article contains executable code."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified the four distinct Spanish internal links to Archimedes, Newton, Leibniz, and Descartes resolve to existing Spanish article bundles."
+        }
+      },
+      "limitations": [
+        "AI review by Codex, not human proofreading. A native Spanish editor and mathematics historian may refine prose and terminology.",
+        "Claims were compared with the supplied Japanese source, not independently fact-checked against outside references.",
+        "This is locale 4 of 12 for this article; 8 locales remain. No publication or deployment verification was performed."
+      ]
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/augmented-reality-ar-virtual-reality-vr/index.hi.md": {
+      "source": "post/augmented-reality-ar-virtual-reality-vr/index.md",
+      "sourceHash": "3f631f2ad3e44059a72cf26855e767056368b4c8b79e8560cbe44aa4d3f93108",
+      "translationHash": "de8af649e865648f8aee015c8425421793f9278c0762c4d3187c3cf5b1a40443",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Reviewed the Hindi translation against Japanese and corrected overclaims about stereo-rendering cost, latency thresholds, timewarp, LiDAR/SLAM, foveal vision, GPU scaling, eye tracking, VRS, and guaranteed performance. Section structure and diagrams match.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the introduction, four technical sections, diagrams and conclusion. Preserved binocular disparity, stereo rendering, latency and sickness, ATW/ASW, SLAM sensor fusion, and foveated rendering while qualifying implementation- and context-dependent claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Hindi technical wording for binocular disparity, stereo rendering, Motion-to-Photon latency, vestibular system, ATW, ASW, SLAM, VI-SLAM, IMU, LiDAR, foveated rendering, eye tracking, and VRS."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "Neither source nor Hindi article contains displayed equations or mathematical derivations; numeric and performance claims were checked and qualified."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "Neither source nor Hindi article contains executable code. Both Mermaid diagrams were reviewed under links."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared stereo-rendering and SLAM Mermaid diagrams; both preserve the source flow. Neither article body contains Markdown hyperlinks."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native Hindi editor proofread the prose.",
+        "Hardware/vendor behavior was compared with the Japanese source but not independently checked against current primary documentation.",
+        "No deployment or post-publication verification was performed."
+      ]
+    }
+  }
+}

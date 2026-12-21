@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/antarctica-ice-sheet-ecosystem-polar-exploration-climate-science/index.de.md": {
+      "source": "post/antarctica-ice-sheet-ecosystem-polar-exploration-climate-science/index.ja.md",
+      "sourceHash": "ed08cf1a246b66542ca45190fd87a095ea7e2c74d13b90c85487c59a3300fd39",
+      "translationHash": "dd8c6a328c9993b30291f94388288be90242c9e994ee42ad896a985b88b06460",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Die deutsche Fassung wurde vollständig mit den neun Abschnitten des japanischen Originals abgeglichen. Fehlende Themen und Messwerte wurden ergänzt; Formeln, Diagramme und Fachbegriffe wurden geprüft.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Alle neun Abschnitte und 26 Überschriften verglichen: Eisschildstruktur, Fließmechanik, MISI, Wostoksee, AABW, Expeditionen, Eiskerne, CDW/MICI und Fazit. Die zuvor fehlenden Kapitel, Expeditionsdaten und Ozeanwerte wurden ergänzt; MICI-Projektionen werden als umstritten gekennzeichnet."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "EAIS/WAIS/APIS, Glensches Fließgesetz, SIA, Aufsetzlinie, MISI/MICI, Akkretionseis, HSSW, AABW, CDW, VSMOW, Milanković-Zyklen und Antarktisvertrag geprüft."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Acht angezeigte Gleichungen mit dem Original verglichen. Geprüft wurden außerdem 52 m und 5,3 m Meeresspiegeläquivalent, 40 MPa, 3.750 m Eis, HSSW bei −1,9 °C und >34,7 PSU, AABW-Dichte >27,88 kg/m³, regionale Rückgänge >30 %, EPICA/Dome Fuji sowie CO₂-Werte."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Sieben Mermaid-Diagramme zu Eisschilden, Glen-Fluss, MISI, Wostoksee, AABW, Expeditionen und Eiskernen auf Inhalte und Ablauf geprüft. Kein ausführbarer Code vorhanden."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "Weder das japanische Original noch die deutsche Übersetzung enthalten Markdown-Links."
+        }
+      },
+      "limitations": [
+        "KI-Prüfung durch Codex, keine menschliche Redaktion durch deutschsprachige Fachleute oder Glaziologen.",
+        "Wissenschaftliche und historische Angaben wurden mit dem japanischen Ausgangstext verglichen, nicht unabhängig anhand externer Quellen verifiziert.",
+        "Die Website wurde nicht veröffentlicht; drei Sprachen dieses Artikels und die globale Prüfschlange sind noch offen."
+      ]
+    }
+  }
+}

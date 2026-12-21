@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-coco-chanel/index.fr.md": {
+      "source": "post/biography-coco-chanel/index.md",
+      "sourceHash": "3e4d35f3257313ea3cacff2a2e45e23d673df6c734b5ebb55bea93a34f1fd5fc",
+      "translationHash": "ce9ae8ce3f9d27607577abea131c5e7a3114570d0890fa49984822bf99f82329",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete French edition with the revised Japanese source. Corrected age and Aubazine chronology, qualified nickname and aesthetic-origin accounts, distinguished the 1909/1910 shops, credited N°5 composition to Ernest Beaux, corrected the black-dress context, aligned the contested wartime record, and reconciled 1953/1954 comeback dating."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked names and French terminology including Saumur, Aubazine, café-concert, jersey, Ernest Beaux, N°5, petite robe noire, haute couture and tailleur Chanel."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No formulas or mathematical claims occur; dates and age references were checked."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code occurs. The Mermaid timeline was checked against the corrected chronology; its SVG output was not independently inspected."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the eight source URLs shared with the Japanese article: Met Museum, CHANEL biography and chronology, CHANEL timeline, V&A article and exhibition, Independent report on wartime records, and Cambridge University Press study. No internal links occur."
+        }
+      },
+      "summary": "AI proofreading of the complete French translation against the revised Japanese source. Corrected unsupported narrative, facts, uncertainty and chronology; updated timeline and references.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker copyedit is claimed.",
+        "Evidence applies only to the exact Japanese source and French translation hashes recorded here.",
+        "Seven translations remain unreviewed. Hugo rendering and public deployment/live verification remain pending."
+      ]
+    }
+  }
+}

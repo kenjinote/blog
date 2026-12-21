@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/graph-theory-bridges-of-konigsberg/index.ar.md": {
+      "source": "post/graph-theory-bridges-of-konigsberg/index.md",
+      "sourceHash": "551ee639619527ff9222a5baf15446f59bcaedc5db00a28f84179ed09a450cfe",
+      "translationHash": "ed9aabcec6829c3ac5304a7d51064addbfaf523e45454ddef255c62495472b00",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の橋の問題、グラフ化、経路探索の主要な説明を照合。逸話と歴史的因果の断定を修正。全翻訳の文章を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "無向グラフ、次数、オイラー閉路・開路、緩和、ヒューリスティックの用語と前提を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "4頂点の次数3,3,3,5を検査。連結無向グラフの条件と閉路の構成を明記。A*の推定を過大評価しないよう修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のNetworkX例を実行。全頂点対の推定が実距離を超えないことと、両手法の経路コスト6.0を検査。Mermaidの辺を無向に修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "44件のサイト内リンクが全体ビルドに存在することを確認。NetworkX公式文書を参照し、追加リンクのHTTP 200を確認。13版をEdgeで描画。"
+        }
+      },
+      "summary": "橋の図を無向に修正し、オイラー路の条件とA*の推定を明確化。全版のPython例で経路コストを検査。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査。公開後確認は未実施。"
+      ]
+    },
+    "post/graph-theory-bridges-of-konigsberg/index.de.md": {
+      "source": "post/graph-theory-bridges-of-konigsberg/index.md",
+      "sourceHash": "551ee639619527ff9222a5baf15446f59bcaedc5db00a28f84179ed09a450cfe",
+      "translationHash": "07f4294c0af3e31f44ca6774254051ae59947f4c426799ee8dcbce299defc4f8",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の橋の問題、グラフ化、経路探索の主要な説明を照合。逸話と歴史的因果の断定を修正。全翻訳の文章を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "無向グラフ、次数、オイラー閉路・開路、緩和、ヒューリスティックの用語と前提を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "4頂点の次数3,3,3,5を検査。連結無向グラフの条件と閉路の構成を明記。A*の推定を過大評価しないよう修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のNetworkX例を実行。全頂点対の推定が実距離を超えないことと、両手法の経路コスト6.0を検査。Mermaidの辺を無向に修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "44件のサイト内リンクが全体ビルドに存在することを確認。NetworkX公式文書を参照し、追加リンクのHTTP 200を確認。13版をEdgeで描画。"
+        }
+      },
+      "summary": "橋の図を無向に修正し、オイラー路の条件とA*の推定を明確化。全版のPython例で経路コストを検査。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査。公開後確認は未実施。"
+      ]
+    },
+    "post/graph-theory-bridges-of-konigsberg/index.en.md": {
+      "source": "post/graph-theory-bridges-of-konigsberg/index.md",
+      "sourceHash": "551ee639619527ff9222a5baf15446f59bcaedc5db00a28f84179ed09a450cfe",
+      "translationHash": "ad7f73f475ae072a37ff4347ec82c5c24f017000ad0f042dd101ea425b5fdca8",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の橋の問題、グラフ化、経路探索の主要な説明を照合。逸話と歴史的因果の断定を修正。全翻訳の文章を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "無向グラフ、次数、オイラー閉路・開路、緩和、ヒューリスティックの用語と前提を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "4頂点の次数3,3,3,5を検査。連結無向グラフの条件と閉路の構成を明記。A*の推定を過大評価しないよう修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のNetworkX例を実行。全頂点対の推定が実距離を超えないことと、両手法の経路コスト6.0を検査。Mermaidの辺を無向に修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "44件のサイト内リンクが全体ビルドに存在することを確認。NetworkX公式文書を参照し、追加リンクのHTTP 200を確認。13版をEdgeで描画。"
+        }
+      },
+      "summary": "橋の図を無向に修正し、オイラー路の条件とA*の推定を明確化。全版のPython例で経路コストを検査。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査。公開後確認は未実施。"
+      ]
+    },
+    "post/graph-theory-bridges-of-konigsberg/index.es.md": {
+      "source": "post/graph-theory-bridges-of-konigsberg/index.md",
+      "sourceHash": "551ee639619527ff9222a5baf15446f59bcaedc5db00a28f84179ed09a450cfe",
+      "translationHash": "155d791bb3e4908c1001cfc0fbbe1c2ccef753b747d0061e59a3ad71627aeafa",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の橋の問題、グラフ化、経路探索の主要な説明を照合。逸話と歴史的因果の断定を修正。全翻訳の文章を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "無向グラフ、次数、オイラー閉路・開路、緩和、ヒューリスティックの用語と前提を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "4頂点の次数3,3,3,5を検査。連結無向グラフの条件と閉路の構成を明記。A*の推定を過大評価しないよう修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のNetworkX例を実行。全頂点対の推定が実距離を超えないことと、両手法の経路コスト6.0を検査。Mermaidの辺を無向に修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "44件のサイト内リンクが全体ビルドに存在することを確認。NetworkX公式文書を参照し、追加リンクのHTTP 200を確認。13版をEdgeで描画。"
+        }
+      },
+      "summary": "橋の図を無向に修正し、オイラー路の条件とA*の推定を明確化。全版のPython例で経路コストを検査。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査。公開後確認は未実施。"
+      ]
+    },
+    "post/graph-theory-bridges-of-konigsberg/index.fr.md": {
+      "source": "post/graph-theory-bridges-of-konigsberg/index.md",
+      "sourceHash": "551ee639619527ff9222a5baf15446f59bcaedc5db00a28f84179ed09a450cfe",
+      "translationHash": "ed8a60451bf6244aa0d03e2232ba34f380b0b5336a2ba5f7bebfa910201585cf",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の橋の問題、グラフ化、経路探索の主要な説明を照合。逸話と歴史的因果の断定を修正。全翻訳の文章を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "無向グラフ、次数、オイラー閉路・開路、緩和、ヒューリスティックの用語と前提を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "4頂点の次数3,3,3,5を検査。連結無向グラフの条件と閉路の構成を明記。A*の推定を過大評価しないよう修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のNetworkX例を実行。全頂点対の推定が実距離を超えないことと、両手法の経路コスト6.0を検査。Mermaidの辺を無向に修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "44件のサイト内リンクが全体ビルドに存在することを確認。NetworkX公式文書を参照し、追加リンクのHTTP 200を確認。13版をEdgeで描画。"
+        }
+      },
+      "summary": "橋の図を無向に修正し、オイラー路の条件とA*の推定を明確化。全版のPython例で経路コストを検査。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査。公開後確認は未実施。"
+      ]
+    },
+    "post/graph-theory-bridges-of-konigsberg/index.hi.md": {
+      "source": "post/graph-theory-bridges-of-konigsberg/index.md",
+      "sourceHash": "551ee639619527ff9222a5baf15446f59bcaedc5db00a28f84179ed09a450cfe",
+      "translationHash": "5e87a339e8dfa65f93a41597720b52e1f47c7d95cbea0892d1b0a889ebfc3f0e",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の橋の問題、グラフ化、経路探索の主要な説明を照合。逸話と歴史的因果の断定を修正。全翻訳の文章を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "無向グラフ、次数、オイラー閉路・開路、緩和、ヒューリスティックの用語と前提を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "4頂点の次数3,3,3,5を検査。連結無向グラフの条件と閉路の構成を明記。A*の推定を過大評価しないよう修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のNetworkX例を実行。全頂点対の推定が実距離を超えないことと、両手法の経路コスト6.0を検査。Mermaidの辺を無向に修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "44件のサイト内リンクが全体ビルドに存在することを確認。NetworkX公式文書を参照し、追加リンクのHTTP 200を確認。13版をEdgeで描画。"
+        }
+      },
+      "summary": "橋の図を無向に修正し、オイラー路の条件とA*の推定を明確化。全版のPython例で経路コストを検査。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査。公開後確認は未実施。"
+      ]
+    },
+    "post/graph-theory-bridges-of-konigsberg/index.id.md": {
+      "source": "post/graph-theory-bridges-of-konigsberg/index.md",
+      "sourceHash": "551ee639619527ff9222a5baf15446f59bcaedc5db00a28f84179ed09a450cfe",
+      "translationHash": "553869a5eade05f8787881b71c9ceb02ac6170228a8a2e3e947ee8cc7b598b91",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の橋の問題、グラフ化、経路探索の主要な説明を照合。逸話と歴史的因果の断定を修正。全翻訳の文章を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "無向グラフ、次数、オイラー閉路・開路、緩和、ヒューリスティックの用語と前提を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "4頂点の次数3,3,3,5を検査。連結無向グラフの条件と閉路の構成を明記。A*の推定を過大評価しないよう修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のNetworkX例を実行。全頂点対の推定が実距離を超えないことと、両手法の経路コスト6.0を検査。Mermaidの辺を無向に修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "44件のサイト内リンクが全体ビルドに存在することを確認。NetworkX公式文書を参照し、追加リンクのHTTP 200を確認。13版をEdgeで描画。"
+        }
+      },
+      "summary": "橋の図を無向に修正し、オイラー路の条件とA*の推定を明確化。全版のPython例で経路コストを検査。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査。公開後確認は未実施。"
+      ]
+    },
+    "post/graph-theory-bridges-of-konigsberg/index.ko.md": {
+      "source": "post/graph-theory-bridges-of-konigsberg/index.md",
+      "sourceHash": "551ee639619527ff9222a5baf15446f59bcaedc5db00a28f84179ed09a450cfe",
+      "translationHash": "ea75b0959777ff637751d55abe16b1052e88b612b59f8c25bedfc537f90d2caa",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の橋の問題、グラフ化、経路探索の主要な説明を照合。逸話と歴史的因果の断定を修正。全翻訳の文章を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "無向グラフ、次数、オイラー閉路・開路、緩和、ヒューリスティックの用語と前提を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "4頂点の次数3,3,3,5を検査。連結無向グラフの条件と閉路の構成を明記。A*の推定を過大評価しないよう修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のNetworkX例を実行。全頂点対の推定が実距離を超えないことと、両手法の経路コスト6.0を検査。Mermaidの辺を無向に修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "44件のサイト内リンクが全体ビルドに存在することを確認。NetworkX公式文書を参照し、追加リンクのHTTP 200を確認。13版をEdgeで描画。"
+        }
+      },
+      "summary": "橋の図を無向に修正し、オイラー路の条件とA*の推定を明確化。全版のPython例で経路コストを検査。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査。公開後確認は未実施。"
+      ]
+    },
+    "post/graph-theory-bridges-of-konigsberg/index.pt.md": {
+      "source": "post/graph-theory-bridges-of-konigsberg/index.md",
+      "sourceHash": "551ee639619527ff9222a5baf15446f59bcaedc5db00a28f84179ed09a450cfe",
+      "translationHash": "93734ff31bd33eb0ff297cf33583bf0ade6922ec0c4361462922fd1c7e79679a",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の橋の問題、グラフ化、経路探索の主要な説明を照合。逸話と歴史的因果の断定を修正。全翻訳の文章を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "無向グラフ、次数、オイラー閉路・開路、緩和、ヒューリスティックの用語と前提を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "4頂点の次数3,3,3,5を検査。連結無向グラフの条件と閉路の構成を明記。A*の推定を過大評価しないよう修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のNetworkX例を実行。全頂点対の推定が実距離を超えないことと、両手法の経路コスト6.0を検査。Mermaidの辺を無向に修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "44件のサイト内リンクが全体ビルドに存在することを確認。NetworkX公式文書を参照し、追加リンクのHTTP 200を確認。13版をEdgeで描画。"
+        }
+      },
+      "summary": "橋の図を無向に修正し、オイラー路の条件とA*の推定を明確化。全版のPython例で経路コストを検査。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査。公開後確認は未実施。"
+      ]
+    },
+    "post/graph-theory-bridges-of-konigsberg/index.ru.md": {
+      "source": "post/graph-theory-bridges-of-konigsberg/index.md",
+      "sourceHash": "551ee639619527ff9222a5baf15446f59bcaedc5db00a28f84179ed09a450cfe",
+      "translationHash": "8c6ef927bdf14e96a16d67a1fc78892929b926dbecee1cadef95041ea515f6c3",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の橋の問題、グラフ化、経路探索の主要な説明を照合。逸話と歴史的因果の断定を修正。全翻訳の文章を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "無向グラフ、次数、オイラー閉路・開路、緩和、ヒューリスティックの用語と前提を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "4頂点の次数3,3,3,5を検査。連結無向グラフの条件と閉路の構成を明記。A*の推定を過大評価しないよう修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のNetworkX例を実行。全頂点対の推定が実距離を超えないことと、両手法の経路コスト6.0を検査。Mermaidの辺を無向に修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "44件のサイト内リンクが全体ビルドに存在することを確認。NetworkX公式文書を参照し、追加リンクのHTTP 200を確認。13版をEdgeで描画。"
+        }
+      },
+      "summary": "橋の図を無向に修正し、オイラー路の条件とA*の推定を明確化。全版のPython例で経路コストを検査。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査。公開後確認は未実施。"
+      ]
+    },
+    "post/graph-theory-bridges-of-konigsberg/index.zh-cn.md": {
+      "source": "post/graph-theory-bridges-of-konigsberg/index.md",
+      "sourceHash": "551ee639619527ff9222a5baf15446f59bcaedc5db00a28f84179ed09a450cfe",
+      "translationHash": "f9085b6c66fe0470088d4a61ce002c6a73808e36a896b9756f547e038ff5a357",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の橋の問題、グラフ化、経路探索の主要な説明を照合。逸話と歴史的因果の断定を修正。全翻訳の文章を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "無向グラフ、次数、オイラー閉路・開路、緩和、ヒューリスティックの用語と前提を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "4頂点の次数3,3,3,5を検査。連結無向グラフの条件と閉路の構成を明記。A*の推定を過大評価しないよう修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のNetworkX例を実行。全頂点対の推定が実距離を超えないことと、両手法の経路コスト6.0を検査。Mermaidの辺を無向に修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "44件のサイト内リンクが全体ビルドに存在することを確認。NetworkX公式文書を参照し、追加リンクのHTTP 200を確認。13版をEdgeで描画。"
+        }
+      },
+      "summary": "橋の図を無向に修正し、オイラー路の条件とA*の推定を明確化。全版のPython例で経路コストを検査。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査。公開後確認は未実施。"
+      ]
+    },
+    "post/graph-theory-bridges-of-konigsberg/index.zh-tw.md": {
+      "source": "post/graph-theory-bridges-of-konigsberg/index.md",
+      "sourceHash": "551ee639619527ff9222a5baf15446f59bcaedc5db00a28f84179ed09a450cfe",
+      "translationHash": "a9deddcb8d5a218694b0a9b041407649f264c74f5ca66eb97a7a171910f41131",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の橋の問題、グラフ化、経路探索の主要な説明を照合。逸話と歴史的因果の断定を修正。全翻訳の文章を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "無向グラフ、次数、オイラー閉路・開路、緩和、ヒューリスティックの用語と前提を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "4頂点の次数3,3,3,5を検査。連結無向グラフの条件と閉路の構成を明記。A*の推定を過大評価しないよう修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のNetworkX例を実行。全頂点対の推定が実距離を超えないことと、両手法の経路コスト6.0を検査。Mermaidの辺を無向に修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "44件のサイト内リンクが全体ビルドに存在することを確認。NetworkX公式文書を参照し、追加リンクのHTTP 200を確認。13版をEdgeで描画。"
+        }
+      },
+      "summary": "橋の図を無向に修正し、オイラー路の条件とA*の推定を明確化。全版のPython例で経路コストを検査。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査。公開後確認は未実施。"
+      ]
+    }
+  }
+}

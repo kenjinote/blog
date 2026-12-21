@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/singular-value-decomposition/index.ar.md": {
+      "source": "post/singular-value-decomposition/index.md",
+      "sourceHash": "6988e9b0566b3c729dbc044e01c8694caafd7c154b7edbb664d05952a5da4185",
+      "translationHash": "f1bce629820a39ea5c1bb2025cf30e7b78096e9a2abea23980f5149816611fd8",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳のSVD、低ランク近似、画像、潜在的意味解析、擬似逆行列の説明を照合。小さい特異値が常にノイズという断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "直交変換、反射、特異ベクトル、スペクトルノルム、フロベニウスノルム、最小二乗解の用語を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "行列の次元、ランク上限、フロベニウス誤差と残りの特異値の二乗和、擬似逆行列を確認。NumPyで再構成と誤差を数値検証。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全版で同一のPython例を使用。NumPyとMatplotlibで実行し、画像12288値に対して因子1800値、再構成と誤差の検査が成功。13版で図2件と数式4件をEdge描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "誤った固有値のリンクを除去し、NumPyのSVD・擬似逆行列文書とMITの低ランク近似資料を追加。"
+        }
+      },
+      "summary": "回転に反射を含めた直交変換、ランクと誤差の条件、圧縮時の保存数、擬似逆行列の説明を修正。Python例を再現可能な合成画像で検証。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで描画確認。英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/singular-value-decomposition/index.de.md": {
+      "source": "post/singular-value-decomposition/index.md",
+      "sourceHash": "6988e9b0566b3c729dbc044e01c8694caafd7c154b7edbb664d05952a5da4185",
+      "translationHash": "254247390146832852a4a6ca61d9068647efa008735cec0551ed54e31045b4e0",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳のSVD、低ランク近似、画像、潜在的意味解析、擬似逆行列の説明を照合。小さい特異値が常にノイズという断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "直交変換、反射、特異ベクトル、スペクトルノルム、フロベニウスノルム、最小二乗解の用語を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "行列の次元、ランク上限、フロベニウス誤差と残りの特異値の二乗和、擬似逆行列を確認。NumPyで再構成と誤差を数値検証。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全版で同一のPython例を使用。NumPyとMatplotlibで実行し、画像12288値に対して因子1800値、再構成と誤差の検査が成功。13版で図2件と数式4件をEdge描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "誤った固有値のリンクを除去し、NumPyのSVD・擬似逆行列文書とMITの低ランク近似資料を追加。"
+        }
+      },
+      "summary": "回転に反射を含めた直交変換、ランクと誤差の条件、圧縮時の保存数、擬似逆行列の説明を修正。Python例を再現可能な合成画像で検証。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで描画確認。英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/singular-value-decomposition/index.en.md": {
+      "source": "post/singular-value-decomposition/index.md",
+      "sourceHash": "6988e9b0566b3c729dbc044e01c8694caafd7c154b7edbb664d05952a5da4185",
+      "translationHash": "1ca3b0b5ff4336e8dbf97bd3bc2fcd4faa7da109466a817a7046c2d62ca71531",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳のSVD、低ランク近似、画像、潜在的意味解析、擬似逆行列の説明を照合。小さい特異値が常にノイズという断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "直交変換、反射、特異ベクトル、スペクトルノルム、フロベニウスノルム、最小二乗解の用語を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "行列の次元、ランク上限、フロベニウス誤差と残りの特異値の二乗和、擬似逆行列を確認。NumPyで再構成と誤差を数値検証。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全版で同一のPython例を使用。NumPyとMatplotlibで実行し、画像12288値に対して因子1800値、再構成と誤差の検査が成功。13版で図2件と数式4件をEdge描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "誤った固有値のリンクを除去し、NumPyのSVD・擬似逆行列文書とMITの低ランク近似資料を追加。"
+        }
+      },
+      "summary": "回転に反射を含めた直交変換、ランクと誤差の条件、圧縮時の保存数、擬似逆行列の説明を修正。Python例を再現可能な合成画像で検証。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで描画確認。英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/singular-value-decomposition/index.es.md": {
+      "source": "post/singular-value-decomposition/index.md",
+      "sourceHash": "6988e9b0566b3c729dbc044e01c8694caafd7c154b7edbb664d05952a5da4185",
+      "translationHash": "cac34b06909e6d9c33c8b29219f85c283ea38a71ebadc7edd7c13496883c3c0c",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳のSVD、低ランク近似、画像、潜在的意味解析、擬似逆行列の説明を照合。小さい特異値が常にノイズという断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "直交変換、反射、特異ベクトル、スペクトルノルム、フロベニウスノルム、最小二乗解の用語を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "行列の次元、ランク上限、フロベニウス誤差と残りの特異値の二乗和、擬似逆行列を確認。NumPyで再構成と誤差を数値検証。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全版で同一のPython例を使用。NumPyとMatplotlibで実行し、画像12288値に対して因子1800値、再構成と誤差の検査が成功。13版で図2件と数式4件をEdge描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "誤った固有値のリンクを除去し、NumPyのSVD・擬似逆行列文書とMITの低ランク近似資料を追加。"
+        }
+      },
+      "summary": "回転に反射を含めた直交変換、ランクと誤差の条件、圧縮時の保存数、擬似逆行列の説明を修正。Python例を再現可能な合成画像で検証。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで描画確認。英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/singular-value-decomposition/index.fr.md": {
+      "source": "post/singular-value-decomposition/index.md",
+      "sourceHash": "6988e9b0566b3c729dbc044e01c8694caafd7c154b7edbb664d05952a5da4185",
+      "translationHash": "f48308d0d8427ac29f68b0d61e87f213377febb44ed2470cd24fff4aa573771a",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳のSVD、低ランク近似、画像、潜在的意味解析、擬似逆行列の説明を照合。小さい特異値が常にノイズという断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "直交変換、反射、特異ベクトル、スペクトルノルム、フロベニウスノルム、最小二乗解の用語を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "行列の次元、ランク上限、フロベニウス誤差と残りの特異値の二乗和、擬似逆行列を確認。NumPyで再構成と誤差を数値検証。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全版で同一のPython例を使用。NumPyとMatplotlibで実行し、画像12288値に対して因子1800値、再構成と誤差の検査が成功。13版で図2件と数式4件をEdge描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "誤った固有値のリンクを除去し、NumPyのSVD・擬似逆行列文書とMITの低ランク近似資料を追加。"
+        }
+      },
+      "summary": "回転に反射を含めた直交変換、ランクと誤差の条件、圧縮時の保存数、擬似逆行列の説明を修正。Python例を再現可能な合成画像で検証。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで描画確認。英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/singular-value-decomposition/index.hi.md": {
+      "source": "post/singular-value-decomposition/index.md",
+      "sourceHash": "6988e9b0566b3c729dbc044e01c8694caafd7c154b7edbb664d05952a5da4185",
+      "translationHash": "50423801973612e6b4551841fbdd7465aa4dd4f23384e3a12caeca41e2a67acd",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳のSVD、低ランク近似、画像、潜在的意味解析、擬似逆行列の説明を照合。小さい特異値が常にノイズという断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "直交変換、反射、特異ベクトル、スペクトルノルム、フロベニウスノルム、最小二乗解の用語を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "行列の次元、ランク上限、フロベニウス誤差と残りの特異値の二乗和、擬似逆行列を確認。NumPyで再構成と誤差を数値検証。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全版で同一のPython例を使用。NumPyとMatplotlibで実行し、画像12288値に対して因子1800値、再構成と誤差の検査が成功。13版で図2件と数式4件をEdge描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "誤った固有値のリンクを除去し、NumPyのSVD・擬似逆行列文書とMITの低ランク近似資料を追加。"
+        }
+      },
+      "summary": "回転に反射を含めた直交変換、ランクと誤差の条件、圧縮時の保存数、擬似逆行列の説明を修正。Python例を再現可能な合成画像で検証。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで描画確認。英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/singular-value-decomposition/index.id.md": {
+      "source": "post/singular-value-decomposition/index.md",
+      "sourceHash": "6988e9b0566b3c729dbc044e01c8694caafd7c154b7edbb664d05952a5da4185",
+      "translationHash": "a7c49862b4b16beacf337ca4d3b58c4670282406f7eb2a816d28718fe14e650e",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳のSVD、低ランク近似、画像、潜在的意味解析、擬似逆行列の説明を照合。小さい特異値が常にノイズという断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "直交変換、反射、特異ベクトル、スペクトルノルム、フロベニウスノルム、最小二乗解の用語を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "行列の次元、ランク上限、フロベニウス誤差と残りの特異値の二乗和、擬似逆行列を確認。NumPyで再構成と誤差を数値検証。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全版で同一のPython例を使用。NumPyとMatplotlibで実行し、画像12288値に対して因子1800値、再構成と誤差の検査が成功。13版で図2件と数式4件をEdge描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "誤った固有値のリンクを除去し、NumPyのSVD・擬似逆行列文書とMITの低ランク近似資料を追加。"
+        }
+      },
+      "summary": "回転に反射を含めた直交変換、ランクと誤差の条件、圧縮時の保存数、擬似逆行列の説明を修正。Python例を再現可能な合成画像で検証。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで描画確認。英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/singular-value-decomposition/index.ko.md": {
+      "source": "post/singular-value-decomposition/index.md",
+      "sourceHash": "6988e9b0566b3c729dbc044e01c8694caafd7c154b7edbb664d05952a5da4185",
+      "translationHash": "22d42e008268542d446a25621c071b4f4d4e827a14b9f7fa216aad709139a273",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳のSVD、低ランク近似、画像、潜在的意味解析、擬似逆行列の説明を照合。小さい特異値が常にノイズという断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "直交変換、反射、特異ベクトル、スペクトルノルム、フロベニウスノルム、最小二乗解の用語を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "行列の次元、ランク上限、フロベニウス誤差と残りの特異値の二乗和、擬似逆行列を確認。NumPyで再構成と誤差を数値検証。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全版で同一のPython例を使用。NumPyとMatplotlibで実行し、画像12288値に対して因子1800値、再構成と誤差の検査が成功。13版で図2件と数式4件をEdge描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "誤った固有値のリンクを除去し、NumPyのSVD・擬似逆行列文書とMITの低ランク近似資料を追加。"
+        }
+      },
+      "summary": "回転に反射を含めた直交変換、ランクと誤差の条件、圧縮時の保存数、擬似逆行列の説明を修正。Python例を再現可能な合成画像で検証。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで描画確認。英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/singular-value-decomposition/index.pt.md": {
+      "source": "post/singular-value-decomposition/index.md",
+      "sourceHash": "6988e9b0566b3c729dbc044e01c8694caafd7c154b7edbb664d05952a5da4185",
+      "translationHash": "58f06e8687be22f4145a3a73eae9139f78fa38b5619e56c688fdb9ec6c2441d1",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳のSVD、低ランク近似、画像、潜在的意味解析、擬似逆行列の説明を照合。小さい特異値が常にノイズという断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "直交変換、反射、特異ベクトル、スペクトルノルム、フロベニウスノルム、最小二乗解の用語を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "行列の次元、ランク上限、フロベニウス誤差と残りの特異値の二乗和、擬似逆行列を確認。NumPyで再構成と誤差を数値検証。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全版で同一のPython例を使用。NumPyとMatplotlibで実行し、画像12288値に対して因子1800値、再構成と誤差の検査が成功。13版で図2件と数式4件をEdge描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "誤った固有値のリンクを除去し、NumPyのSVD・擬似逆行列文書とMITの低ランク近似資料を追加。"
+        }
+      },
+      "summary": "回転に反射を含めた直交変換、ランクと誤差の条件、圧縮時の保存数、擬似逆行列の説明を修正。Python例を再現可能な合成画像で検証。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで描画確認。英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/singular-value-decomposition/index.ru.md": {
+      "source": "post/singular-value-decomposition/index.md",
+      "sourceHash": "6988e9b0566b3c729dbc044e01c8694caafd7c154b7edbb664d05952a5da4185",
+      "translationHash": "faa313e36798a40211a9c063970312d6f33de68f76dedd350507daf18d349fad",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳のSVD、低ランク近似、画像、潜在的意味解析、擬似逆行列の説明を照合。小さい特異値が常にノイズという断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "直交変換、反射、特異ベクトル、スペクトルノルム、フロベニウスノルム、最小二乗解の用語を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "行列の次元、ランク上限、フロベニウス誤差と残りの特異値の二乗和、擬似逆行列を確認。NumPyで再構成と誤差を数値検証。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全版で同一のPython例を使用。NumPyとMatplotlibで実行し、画像12288値に対して因子1800値、再構成と誤差の検査が成功。13版で図2件と数式4件をEdge描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "誤った固有値のリンクを除去し、NumPyのSVD・擬似逆行列文書とMITの低ランク近似資料を追加。"
+        }
+      },
+      "summary": "回転に反射を含めた直交変換、ランクと誤差の条件、圧縮時の保存数、擬似逆行列の説明を修正。Python例を再現可能な合成画像で検証。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで描画確認。英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/singular-value-decomposition/index.zh-cn.md": {
+      "source": "post/singular-value-decomposition/index.md",
+      "sourceHash": "6988e9b0566b3c729dbc044e01c8694caafd7c154b7edbb664d05952a5da4185",
+      "translationHash": "453865d7085abe49cd72e5ca4d40539c613eb8c95df5e955534f182f6c934f26",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳のSVD、低ランク近似、画像、潜在的意味解析、擬似逆行列の説明を照合。小さい特異値が常にノイズという断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "直交変換、反射、特異ベクトル、スペクトルノルム、フロベニウスノルム、最小二乗解の用語を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "行列の次元、ランク上限、フロベニウス誤差と残りの特異値の二乗和、擬似逆行列を確認。NumPyで再構成と誤差を数値検証。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全版で同一のPython例を使用。NumPyとMatplotlibで実行し、画像12288値に対して因子1800値、再構成と誤差の検査が成功。13版で図2件と数式4件をEdge描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "誤った固有値のリンクを除去し、NumPyのSVD・擬似逆行列文書とMITの低ランク近似資料を追加。"
+        }
+      },
+      "summary": "回転に反射を含めた直交変換、ランクと誤差の条件、圧縮時の保存数、擬似逆行列の説明を修正。Python例を再現可能な合成画像で検証。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで描画確認。英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/singular-value-decomposition/index.zh-tw.md": {
+      "source": "post/singular-value-decomposition/index.md",
+      "sourceHash": "6988e9b0566b3c729dbc044e01c8694caafd7c154b7edbb664d05952a5da4185",
+      "translationHash": "0694a348542f7ddffa571d19dd85a2399fb10c6633b042ae7cd5bde08f2aa9f0",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳のSVD、低ランク近似、画像、潜在的意味解析、擬似逆行列の説明を照合。小さい特異値が常にノイズという断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "直交変換、反射、特異ベクトル、スペクトルノルム、フロベニウスノルム、最小二乗解の用語を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "行列の次元、ランク上限、フロベニウス誤差と残りの特異値の二乗和、擬似逆行列を確認。NumPyで再構成と誤差を数値検証。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全版で同一のPython例を使用。NumPyとMatplotlibで実行し、画像12288値に対して因子1800値、再構成と誤差の検査が成功。13版で図2件と数式4件をEdge描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "誤った固有値のリンクを除去し、NumPyのSVD・擬似逆行列文書とMITの低ランク近似資料を追加。"
+        }
+      },
+      "summary": "回転に反射を含めた直交変換、ランクと誤差の条件、圧縮時の保存数、擬似逆行列の説明を修正。Python例を再現可能な合成画像で検証。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで描画確認。英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-sun-tzu/index.th.md": {
+      "source": "post/biography-sun-tzu/index.md",
+      "sourceHash": "0a15de18863aab1e5e48d309f3312d79a8b14254573a28a415435db60fdb2218",
+      "translationHash": "b91b444194aa299b343e535cdff895d6dd63651d04b962782fcae969612e8077",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all three article sections with the Japanese source. Kept the traditional Sun Wu biography distinct from historical certainty; stated that the Qi-to-Wu and Helü account is a later tradition; retained the authorship and dating debate; described the 1972 Yinqueshan finds as evidence for Han-period circulation of multiple military texts, not proof of Sun Wu’s biography or sole authorship; and preserved the source’s qualified account of military and later business reception."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Thai terms and names for Sun Wu/Sunzi, Shiji/Sima Qian, Qi, Wu, Helü, Warring States, Yinqueshan, Sun Bin, received text, manuscript witness, and Cao Cao commentary. No native Thai editor has confirmed idiom or register."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No formulas, calculations, or quantitative derivations occur. The year 1972 and thirteen-chapter count are historical identifiers and match the source."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The source and Thai translation contain no executable code, configuration, or diagrams."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The source and Thai translation contain no inline Markdown links. Historical source notes are maintained separately in docs/translation-review/biography-sun-tzu/source-notes.md."
+        }
+      },
+      "summary": "Created and reviewed the complete Thai translation against the current Japanese source, preserving the distinctions between received biography, textual history, excavated Han manuscripts, and later interpretation.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native Thai editor, sinologist, or independent historian has reviewed this translation.",
+        "Historical interpretation is not an exhaustive textual-critical edition; the article follows the qualified scope of its Japanese reference text.",
+        "The translation has not been included in a new Hugo build or deployed site; public-page verification remains pending."
+      ]
+    }
+  }
+}

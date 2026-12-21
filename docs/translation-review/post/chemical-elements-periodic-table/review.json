@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/chemical-elements-periodic-table/index.ar.md": {
+      "source": "post/chemical-elements-periodic-table/index.md",
+      "sourceHash": "437aac1f69b04b1588dd3a7814472f0d807c840ecba749c13019576345f901c8",
+      "translationHash": "6240d2e456a955365692935e2fe503841c43fbf3f81a8a235c8012e85081413f",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation section by section with the Japanese source: all eight sections on Big Bang nucleosynthesis, stellar fusion and neutron-star mergers, element discovery, Mendeleev, electron shells, civilization-critical elements, superheavy elements, and the conclusion. Key causal explanations and examples align with the source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale-specific terms for nucleosynthesis, nucleons, stellar fusion, supernova, kilonova, atomic weight/number, periodicity, valence electrons, Pauli exclusion, rare-earth elements, transuranium elements, and the island of stability."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "The article contains no displayed mathematical formulas. Compared chemical symbols, element names, scientific units, and key numeric examples across all sections; no scientific notation or element-symbol omissions were found."
+        },
+        "code": {
+          "status": "checked",
+          "note": "There is no executable code. Compared both Mermaid diagrams with the source; node/edge structure and the element-history flow are preserved. Diagrams were inspected as text, not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "No Markdown navigational links occur in this article."
+        }
+      },
+      "summary": "AI proofread the complete ar translation of the periodic-table article against the Japanese source across all eight sections and two Mermaid diagrams.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native-language editor; native-speaker review may improve idiom and publication polish.",
+        "This was source-alignment proofreading, not an independent fact-check of all astrophysical, chemical, and nuclear-physics claims retained from the source.",
+        "Mermaid diagrams were inspected as text but not rendered. No site build, deployment, or post-publication check was performed."
+      ]
+    },
+    "post/chemical-elements-periodic-table/index.de.md": {
+      "source": "post/chemical-elements-periodic-table/index.md",
+      "sourceHash": "437aac1f69b04b1588dd3a7814472f0d807c840ecba749c13019576345f901c8",
+      "translationHash": "ca8a5505956118ca402dab60ed925674f317909484ede87ac402d276984b4b43",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation section by section with the Japanese source: all eight sections on Big Bang nucleosynthesis, stellar fusion and neutron-star mergers, element discovery, Mendeleev, electron shells, civilization-critical elements, superheavy elements, and the conclusion. Key causal explanations and examples align with the source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale-specific terms for nucleosynthesis, nucleons, stellar fusion, supernova, kilonova, atomic weight/number, periodicity, valence electrons, Pauli exclusion, rare-earth elements, transuranium elements, and the island of stability."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "The article contains no displayed mathematical formulas. Compared chemical symbols, element names, scientific units, and key numeric examples across all sections; no scientific notation or element-symbol omissions were found."
+        },
+        "code": {
+          "status": "checked",
+          "note": "There is no executable code. Compared both Mermaid diagrams with the source; node/edge structure and the element-history flow are preserved. Diagrams were inspected as text, not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "No Markdown navigational links occur in this article."
+        }
+      },
+      "summary": "AI proofread the complete de translation of the periodic-table article against the Japanese source across all eight sections and two Mermaid diagrams.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native-language editor; native-speaker review may improve idiom and publication polish.",
+        "This was source-alignment proofreading, not an independent fact-check of all astrophysical, chemical, and nuclear-physics claims retained from the source.",
+        "Mermaid diagrams were inspected as text but not rendered. No site build, deployment, or post-publication check was performed."
+      ]
+    },
+    "post/chemical-elements-periodic-table/index.en.md": {
+      "source": "post/chemical-elements-periodic-table/index.md",
+      "sourceHash": "437aac1f69b04b1588dd3a7814472f0d807c840ecba749c13019576345f901c8",
+      "translationHash": "7aecf4e956f982cdf45edba7f372bef67058982d27087012a1817c8292fe3a60",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation section by section with the Japanese source: all eight sections on Big Bang nucleosynthesis, stellar fusion and neutron-star mergers, element discovery, Mendeleev, electron shells, civilization-critical elements, superheavy elements, and the conclusion. Key causal explanations and examples align with the source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale-specific terms for nucleosynthesis, nucleons, stellar fusion, supernova, kilonova, atomic weight/number, periodicity, valence electrons, Pauli exclusion, rare-earth elements, transuranium elements, and the island of stability."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "The article contains no displayed mathematical formulas. Compared chemical symbols, element names, scientific units, and key numeric examples across all sections; no scientific notation or element-symbol omissions were found."
+        },
+        "code": {
+          "status": "checked",
+          "note": "There is no executable code. Compared both Mermaid diagrams with the source; node/edge structure and the element-history flow are preserved. Diagrams were inspected as text, not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "No Markdown navigational links occur in this article."
+        }
+      },
+      "summary": "AI proofread the complete en translation of the periodic-table article against the Japanese source across all eight sections and two Mermaid diagrams. Improved the English title and idiom.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native-language editor; native-speaker review may improve idiom and publication polish.",
+        "This was source-alignment proofreading, not an independent fact-check of all astrophysical, chemical, and nuclear-physics claims retained from the source.",
+        "Mermaid diagrams were inspected as text but not rendered. No site build, deployment, or post-publication check was performed."
+      ]
+    },
+    "post/chemical-elements-periodic-table/index.es.md": {
+      "source": "post/chemical-elements-periodic-table/index.md",
+      "sourceHash": "437aac1f69b04b1588dd3a7814472f0d807c840ecba749c13019576345f901c8",
+      "translationHash": "1e4e102efddca55570af9535e008cff15972b5c69aeb84680c43bf773272b183",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation section by section with the Japanese source: all eight sections on Big Bang nucleosynthesis, stellar fusion and neutron-star mergers, element discovery, Mendeleev, electron shells, civilization-critical elements, superheavy elements, and the conclusion. Key causal explanations and examples align with the source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale-specific terms for nucleosynthesis, nucleons, stellar fusion, supernova, kilonova, atomic weight/number, periodicity, valence electrons, Pauli exclusion, rare-earth elements, transuranium elements, and the island of stability."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "The article contains no displayed mathematical formulas. Compared chemical symbols, element names, scientific units, and key numeric examples across all sections; no scientific notation or element-symbol omissions were found."
+        },
+        "code": {
+          "status": "checked",
+          "note": "There is no executable code. Compared both Mermaid diagrams with the source; node/edge structure and the element-history flow are preserved. Diagrams were inspected as text, not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "No Markdown navigational links occur in this article."
+        }
+      },
+      "summary": "AI proofread the complete es translation of the periodic-table article against the Japanese source across all eight sections and two Mermaid diagrams.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native-language editor; native-speaker review may improve idiom and publication polish.",
+        "This was source-alignment proofreading, not an independent fact-check of all astrophysical, chemical, and nuclear-physics claims retained from the source.",
+        "Mermaid diagrams were inspected as text but not rendered. No site build, deployment, or post-publication check was performed."
+      ]
+    },
+    "post/chemical-elements-periodic-table/index.fr.md": {
+      "source": "post/chemical-elements-periodic-table/index.md",
+      "sourceHash": "437aac1f69b04b1588dd3a7814472f0d807c840ecba749c13019576345f901c8",
+      "translationHash": "2dbc13b64e9424d626d36b4ce238675351dd524039461e96bbac2e857ecdbe87",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation section by section with the Japanese source: all eight sections on Big Bang nucleosynthesis, stellar fusion and neutron-star mergers, element discovery, Mendeleev, electron shells, civilization-critical elements, superheavy elements, and the conclusion. Key causal explanations and examples align with the source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale-specific terms for nucleosynthesis, nucleons, stellar fusion, supernova, kilonova, atomic weight/number, periodicity, valence electrons, Pauli exclusion, rare-earth elements, transuranium elements, and the island of stability."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "The article contains no displayed mathematical formulas. Compared chemical symbols, element names, scientific units, and key numeric examples across all sections; no scientific notation or element-symbol omissions were found."
+        },
+        "code": {
+          "status": "checked",
+          "note": "There is no executable code. Compared both Mermaid diagrams with the source; node/edge structure and the element-history flow are preserved. Diagrams were inspected as text, not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "No Markdown navigational links occur in this article."
+        }
+      },
+      "summary": "AI proofread the complete fr translation of the periodic-table article against the Japanese source across all eight sections and two Mermaid diagrams.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native-language editor; native-speaker review may improve idiom and publication polish.",
+        "This was source-alignment proofreading, not an independent fact-check of all astrophysical, chemical, and nuclear-physics claims retained from the source.",
+        "Mermaid diagrams were inspected as text but not rendered. No site build, deployment, or post-publication check was performed."
+      ]
+    },
+    "post/chemical-elements-periodic-table/index.hi.md": {
+      "source": "post/chemical-elements-periodic-table/index.md",
+      "sourceHash": "437aac1f69b04b1588dd3a7814472f0d807c840ecba749c13019576345f901c8",
+      "translationHash": "67f692e5d9fe210541a51cd80ecc750e6dc5f9fee02a1f82037ed73913994122",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation section by section with the Japanese source: all eight sections on Big Bang nucleosynthesis, stellar fusion and neutron-star mergers, element discovery, Mendeleev, electron shells, civilization-critical elements, superheavy elements, and the conclusion. Key causal explanations and examples align with the source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale-specific terms for nucleosynthesis, nucleons, stellar fusion, supernova, kilonova, atomic weight/number, periodicity, valence electrons, Pauli exclusion, rare-earth elements, transuranium elements, and the island of stability."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "The article contains no displayed mathematical formulas. Compared chemical symbols, element names, scientific units, and key numeric examples across all sections; no scientific notation or element-symbol omissions were found."
+        },
+        "code": {
+          "status": "checked",
+          "note": "There is no executable code. Compared both Mermaid diagrams with the source; node/edge structure and the element-history flow are preserved. Diagrams were inspected as text, not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "No Markdown navigational links occur in this article."
+        }
+      },
+      "summary": "AI proofread the complete hi translation of the periodic-table article against the Japanese source across all eight sections and two Mermaid diagrams.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native-language editor; native-speaker review may improve idiom and publication polish.",
+        "This was source-alignment proofreading, not an independent fact-check of all astrophysical, chemical, and nuclear-physics claims retained from the source.",
+        "Mermaid diagrams were inspected as text but not rendered. No site build, deployment, or post-publication check was performed."
+      ]
+    },
+    "post/chemical-elements-periodic-table/index.id.md": {
+      "source": "post/chemical-elements-periodic-table/index.md",
+      "sourceHash": "437aac1f69b04b1588dd3a7814472f0d807c840ecba749c13019576345f901c8",
+      "translationHash": "cf34c3fb910d8299f22ade17683cff2ff68026112a454f7d94a1dc373bbf05eb",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation section by section with the Japanese source: all eight sections on Big Bang nucleosynthesis, stellar fusion and neutron-star mergers, element discovery, Mendeleev, electron shells, civilization-critical elements, superheavy elements, and the conclusion. Key causal explanations and examples align with the source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale-specific terms for nucleosynthesis, nucleons, stellar fusion, supernova, kilonova, atomic weight/number, periodicity, valence electrons, Pauli exclusion, rare-earth elements, transuranium elements, and the island of stability."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "The article contains no displayed mathematical formulas. Compared chemical symbols, element names, scientific units, and key numeric examples across all sections; no scientific notation or element-symbol omissions were found."
+        },
+        "code": {
+          "status": "checked",
+          "note": "There is no executable code. Compared both Mermaid diagrams with the source; node/edge structure and the element-history flow are preserved. Diagrams were inspected as text, not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "No Markdown navigational links occur in this article."
+        }
+      },
+      "summary": "AI proofread the complete id translation of the periodic-table article against the Japanese source across all eight sections and two Mermaid diagrams.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native-language editor; native-speaker review may improve idiom and publication polish.",
+        "This was source-alignment proofreading, not an independent fact-check of all astrophysical, chemical, and nuclear-physics claims retained from the source.",
+        "Mermaid diagrams were inspected as text but not rendered. No site build, deployment, or post-publication check was performed."
+      ]
+    },
+    "post/chemical-elements-periodic-table/index.ko.md": {
+      "source": "post/chemical-elements-periodic-table/index.md",
+      "sourceHash": "437aac1f69b04b1588dd3a7814472f0d807c840ecba749c13019576345f901c8",
+      "translationHash": "9360e9ec10e4bfcb115eb8f2202a60c3d5007fcdcf474309cd02dd2ee741cf52",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation section by section with the Japanese source: all eight sections on Big Bang nucleosynthesis, stellar fusion and neutron-star mergers, element discovery, Mendeleev, electron shells, civilization-critical elements, superheavy elements, and the conclusion. Key causal explanations and examples align with the source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale-specific terms for nucleosynthesis, nucleons, stellar fusion, supernova, kilonova, atomic weight/number, periodicity, valence electrons, Pauli exclusion, rare-earth elements, transuranium elements, and the island of stability."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "The article contains no displayed mathematical formulas. Compared chemical symbols, element names, scientific units, and key numeric examples across all sections; no scientific notation or element-symbol omissions were found."
+        },
+        "code": {
+          "status": "checked",
+          "note": "There is no executable code. Compared both Mermaid diagrams with the source; node/edge structure and the element-history flow are preserved. Diagrams were inspected as text, not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "No Markdown navigational links occur in this article."
+        }
+      },
+      "summary": "AI proofread the complete ko translation of the periodic-table article against the Japanese source across all eight sections and two Mermaid diagrams.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native-language editor; native-speaker review may improve idiom and publication polish.",
+        "This was source-alignment proofreading, not an independent fact-check of all astrophysical, chemical, and nuclear-physics claims retained from the source.",
+        "Mermaid diagrams were inspected as text but not rendered. No site build, deployment, or post-publication check was performed."
+      ]
+    },
+    "post/chemical-elements-periodic-table/index.pt.md": {
+      "source": "post/chemical-elements-periodic-table/index.md",
+      "sourceHash": "437aac1f69b04b1588dd3a7814472f0d807c840ecba749c13019576345f901c8",
+      "translationHash": "48ab52a1227fc0dd06613dfe97585a252c9faee8e0c471011a00f62c16f3c20a",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation section by section with the Japanese source: all eight sections on Big Bang nucleosynthesis, stellar fusion and neutron-star mergers, element discovery, Mendeleev, electron shells, civilization-critical elements, superheavy elements, and the conclusion. Key causal explanations and examples align with the source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale-specific terms for nucleosynthesis, nucleons, stellar fusion, supernova, kilonova, atomic weight/number, periodicity, valence electrons, Pauli exclusion, rare-earth elements, transuranium elements, and the island of stability."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "The article contains no displayed mathematical formulas. Compared chemical symbols, element names, scientific units, and key numeric examples across all sections; no scientific notation or element-symbol omissions were found."
+        },
+        "code": {
+          "status": "checked",
+          "note": "There is no executable code. Compared both Mermaid diagrams with the source; node/edge structure and the element-history flow are preserved. Diagrams were inspected as text, not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "No Markdown navigational links occur in this article."
+        }
+      },
+      "summary": "AI proofread the complete pt translation of the periodic-table article against the Japanese source across all eight sections and two Mermaid diagrams.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native-language editor; native-speaker review may improve idiom and publication polish.",
+        "This was source-alignment proofreading, not an independent fact-check of all astrophysical, chemical, and nuclear-physics claims retained from the source.",
+        "Mermaid diagrams were inspected as text but not rendered. No site build, deployment, or post-publication check was performed."
+      ]
+    },
+    "post/chemical-elements-periodic-table/index.ru.md": {
+      "source": "post/chemical-elements-periodic-table/index.md",
+      "sourceHash": "437aac1f69b04b1588dd3a7814472f0d807c840ecba749c13019576345f901c8",
+      "translationHash": "03fb9cb7adbfa51a42b269801dec47a5e484966c6d5adc7f80c973b861572284",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation section by section with the Japanese source: all eight sections on Big Bang nucleosynthesis, stellar fusion and neutron-star mergers, element discovery, Mendeleev, electron shells, civilization-critical elements, superheavy elements, and the conclusion. Key causal explanations and examples align with the source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale-specific terms for nucleosynthesis, nucleons, stellar fusion, supernova, kilonova, atomic weight/number, periodicity, valence electrons, Pauli exclusion, rare-earth elements, transuranium elements, and the island of stability."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "The article contains no displayed mathematical formulas. Compared chemical symbols, element names, scientific units, and key numeric examples across all sections; no scientific notation or element-symbol omissions were found."
+        },
+        "code": {
+          "status": "checked",
+          "note": "There is no executable code. Compared both Mermaid diagrams with the source; node/edge structure and the element-history flow are preserved. Diagrams were inspected as text, not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "No Markdown navigational links occur in this article."
+        }
+      },
+      "summary": "AI proofread the complete ru translation of the periodic-table article against the Japanese source across all eight sections and two Mermaid diagrams.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native-language editor; native-speaker review may improve idiom and publication polish.",
+        "This was source-alignment proofreading, not an independent fact-check of all astrophysical, chemical, and nuclear-physics claims retained from the source.",
+        "Mermaid diagrams were inspected as text but not rendered. No site build, deployment, or post-publication check was performed."
+      ]
+    },
+    "post/chemical-elements-periodic-table/index.zh-cn.md": {
+      "source": "post/chemical-elements-periodic-table/index.md",
+      "sourceHash": "437aac1f69b04b1588dd3a7814472f0d807c840ecba749c13019576345f901c8",
+      "translationHash": "d5519bb792cf57affac0f5da4f04d99647641426a7c74f6983d2a43419d1dcd3",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation section by section with the Japanese source: all eight sections on Big Bang nucleosynthesis, stellar fusion and neutron-star mergers, element discovery, Mendeleev, electron shells, civilization-critical elements, superheavy elements, and the conclusion. Key causal explanations and examples align with the source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale-specific terms for nucleosynthesis, nucleons, stellar fusion, supernova, kilonova, atomic weight/number, periodicity, valence electrons, Pauli exclusion, rare-earth elements, transuranium elements, and the island of stability."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "The article contains no displayed mathematical formulas. Compared chemical symbols, element names, scientific units, and key numeric examples across all sections; no scientific notation or element-symbol omissions were found."
+        },
+        "code": {
+          "status": "checked",
+          "note": "There is no executable code. Compared both Mermaid diagrams with the source; node/edge structure and the element-history flow are preserved. Diagrams were inspected as text, not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "No Markdown navigational links occur in this article."
+        }
+      },
+      "summary": "AI proofread the complete zh-cn translation of the periodic-table article against the Japanese source across all eight sections and two Mermaid diagrams.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native-language editor; native-speaker review may improve idiom and publication polish.",
+        "This was source-alignment proofreading, not an independent fact-check of all astrophysical, chemical, and nuclear-physics claims retained from the source.",
+        "Mermaid diagrams were inspected as text but not rendered. No site build, deployment, or post-publication check was performed."
+      ]
+    },
+    "post/chemical-elements-periodic-table/index.zh-tw.md": {
+      "source": "post/chemical-elements-periodic-table/index.md",
+      "sourceHash": "437aac1f69b04b1588dd3a7814472f0d807c840ecba749c13019576345f901c8",
+      "translationHash": "c36a758287c96479692460cf927f5a6385d6efda5d697af3c67802161b04340c",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation section by section with the Japanese source: all eight sections on Big Bang nucleosynthesis, stellar fusion and neutron-star mergers, element discovery, Mendeleev, electron shells, civilization-critical elements, superheavy elements, and the conclusion. Key causal explanations and examples align with the source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale-specific terms for nucleosynthesis, nucleons, stellar fusion, supernova, kilonova, atomic weight/number, periodicity, valence electrons, Pauli exclusion, rare-earth elements, transuranium elements, and the island of stability."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "The article contains no displayed mathematical formulas. Compared chemical symbols, element names, scientific units, and key numeric examples across all sections; no scientific notation or element-symbol omissions were found."
+        },
+        "code": {
+          "status": "checked",
+          "note": "There is no executable code. Compared both Mermaid diagrams with the source; node/edge structure and the element-history flow are preserved. Diagrams were inspected as text, not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "No Markdown navigational links occur in this article."
+        }
+      },
+      "summary": "AI proofread the complete zh-tw translation of the periodic-table article against the Japanese source across all eight sections and two Mermaid diagrams. Removed a duplicated word in the Traditional Chinese translation.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native-language editor; native-speaker review may improve idiom and publication polish.",
+        "This was source-alignment proofreading, not an independent fact-check of all astrophysical, chemical, and nuclear-physics claims retained from the source.",
+        "Mermaid diagrams were inspected as text but not rendered. No site build, deployment, or post-publication check was performed."
+      ]
+    }
+  }
+}

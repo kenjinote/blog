@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/history-of-ipv6/index.ar.md": {
+      "source": "post/history-of-ipv6/index.md",
+      "sourceHash": "608db8a6b8e26ef86b72439099743c154472029da24af3a1b17b8e336cbcff91",
+      "translationHash": "b55c78ed30db9d3d392abc1fb72c8e7312650d7ea140fa8ab4ebf7420a39ff8f",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でIPv4枯渇、NAT、移行、IPoEを照合。全端末に世界で一意の住所があるという説明を修正。 原文の正確な具体例を再照合して復元。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "RFC 791、8200、8504とNTT東日本資料でアドレス、IPsec、IPoEとPPPoEを照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "32ビットと128ビットの組合せ数を再計算し、IPv6の空間が有限であることを明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。NATの図に文書用アドレスを使い、13版の描画を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC、RIPE NCC、NTT東日本の資料を確認して参照を追加。"
+        }
+      },
+      "summary": "IPv6の有限なアドレス空間、NATとIPsecの役割、日本のIPoEの条件を全版で修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者とネットワーク専門家の確認は未実施。",
+        "13版の数式と図をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-ipv6/index.de.md": {
+      "source": "post/history-of-ipv6/index.md",
+      "sourceHash": "608db8a6b8e26ef86b72439099743c154472029da24af3a1b17b8e336cbcff91",
+      "translationHash": "5125e9949af76ac761c222c4662507302a964378944381971ed8cae7f586cffe",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でIPv4枯渇、NAT、移行、IPoEを照合。全端末に世界で一意の住所があるという説明を修正。 原文の正確な具体例を再照合して復元。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "RFC 791、8200、8504とNTT東日本資料でアドレス、IPsec、IPoEとPPPoEを照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "32ビットと128ビットの組合せ数を再計算し、IPv6の空間が有限であることを明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。NATの図に文書用アドレスを使い、13版の描画を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC、RIPE NCC、NTT東日本の資料を確認して参照を追加。"
+        }
+      },
+      "summary": "IPv6の有限なアドレス空間、NATとIPsecの役割、日本のIPoEの条件を全版で修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者とネットワーク専門家の確認は未実施。",
+        "13版の数式と図をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-ipv6/index.en.md": {
+      "source": "post/history-of-ipv6/index.md",
+      "sourceHash": "608db8a6b8e26ef86b72439099743c154472029da24af3a1b17b8e336cbcff91",
+      "translationHash": "784f4b7e55115d0cc7d538f4332e5455997395d80136a42c2051db51bdaeacf2",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でIPv4枯渇、NAT、移行、IPoEを照合。全端末に世界で一意の住所があるという説明を修正。 原文の正確な具体例を再照合して復元。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "RFC 791、8200、8504とNTT東日本資料でアドレス、IPsec、IPoEとPPPoEを照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "32ビットと128ビットの組合せ数を再計算し、IPv6の空間が有限であることを明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。NATの図に文書用アドレスを使い、13版の描画を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC、RIPE NCC、NTT東日本の資料を確認して参照を追加。"
+        }
+      },
+      "summary": "IPv6の有限なアドレス空間、NATとIPsecの役割、日本のIPoEの条件を全版で修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者とネットワーク専門家の確認は未実施。",
+        "13版の数式と図をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-ipv6/index.es.md": {
+      "source": "post/history-of-ipv6/index.md",
+      "sourceHash": "608db8a6b8e26ef86b72439099743c154472029da24af3a1b17b8e336cbcff91",
+      "translationHash": "4e6acfc0f248e1f909b9f05d803e9f3fc4552dafaf4e3c052840fb6dfae68815",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でIPv4枯渇、NAT、移行、IPoEを照合。全端末に世界で一意の住所があるという説明を修正。 原文の正確な具体例を再照合して復元。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "RFC 791、8200、8504とNTT東日本資料でアドレス、IPsec、IPoEとPPPoEを照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "32ビットと128ビットの組合せ数を再計算し、IPv6の空間が有限であることを明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。NATの図に文書用アドレスを使い、13版の描画を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC、RIPE NCC、NTT東日本の資料を確認して参照を追加。"
+        }
+      },
+      "summary": "IPv6の有限なアドレス空間、NATとIPsecの役割、日本のIPoEの条件を全版で修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者とネットワーク専門家の確認は未実施。",
+        "13版の数式と図をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-ipv6/index.fr.md": {
+      "source": "post/history-of-ipv6/index.md",
+      "sourceHash": "608db8a6b8e26ef86b72439099743c154472029da24af3a1b17b8e336cbcff91",
+      "translationHash": "08282ccfc457c2ac4ed9aa7409f1553f48362b0c3ae7d90e8360abffc264adf9",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でIPv4枯渇、NAT、移行、IPoEを照合。全端末に世界で一意の住所があるという説明を修正。 原文の正確な具体例を再照合して復元。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "RFC 791、8200、8504とNTT東日本資料でアドレス、IPsec、IPoEとPPPoEを照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "32ビットと128ビットの組合せ数を再計算し、IPv6の空間が有限であることを明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。NATの図に文書用アドレスを使い、13版の描画を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC、RIPE NCC、NTT東日本の資料を確認して参照を追加。"
+        }
+      },
+      "summary": "IPv6の有限なアドレス空間、NATとIPsecの役割、日本のIPoEの条件を全版で修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者とネットワーク専門家の確認は未実施。",
+        "13版の数式と図をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-ipv6/index.hi.md": {
+      "source": "post/history-of-ipv6/index.md",
+      "sourceHash": "608db8a6b8e26ef86b72439099743c154472029da24af3a1b17b8e336cbcff91",
+      "translationHash": "c3fb3a05eb520dba6b81b3ba30f697d601d267dbec4d276f0ff386c546be6d10",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でIPv4枯渇、NAT、移行、IPoEを照合。全端末に世界で一意の住所があるという説明を修正。 原文の正確な具体例を再照合して復元。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "RFC 791、8200、8504とNTT東日本資料でアドレス、IPsec、IPoEとPPPoEを照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "32ビットと128ビットの組合せ数を再計算し、IPv6の空間が有限であることを明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。NATの図に文書用アドレスを使い、13版の描画を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC、RIPE NCC、NTT東日本の資料を確認して参照を追加。"
+        }
+      },
+      "summary": "IPv6の有限なアドレス空間、NATとIPsecの役割、日本のIPoEの条件を全版で修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者とネットワーク専門家の確認は未実施。",
+        "13版の数式と図をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-ipv6/index.id.md": {
+      "source": "post/history-of-ipv6/index.md",
+      "sourceHash": "608db8a6b8e26ef86b72439099743c154472029da24af3a1b17b8e336cbcff91",
+      "translationHash": "39ad58289d2ea21015bd516c7fdc8a0e845fdef6b9f75ee81ae8f248b050a8b6",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でIPv4枯渇、NAT、移行、IPoEを照合。全端末に世界で一意の住所があるという説明を修正。 原文の正確な具体例を再照合して復元。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "RFC 791、8200、8504とNTT東日本資料でアドレス、IPsec、IPoEとPPPoEを照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "32ビットと128ビットの組合せ数を再計算し、IPv6の空間が有限であることを明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。NATの図に文書用アドレスを使い、13版の描画を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC、RIPE NCC、NTT東日本の資料を確認して参照を追加。"
+        }
+      },
+      "summary": "IPv6の有限なアドレス空間、NATとIPsecの役割、日本のIPoEの条件を全版で修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者とネットワーク専門家の確認は未実施。",
+        "13版の数式と図をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-ipv6/index.ko.md": {
+      "source": "post/history-of-ipv6/index.md",
+      "sourceHash": "608db8a6b8e26ef86b72439099743c154472029da24af3a1b17b8e336cbcff91",
+      "translationHash": "56929515e60c6e0ef7b503ac232312ef4a39c177e79aafcdc4e6e8f036bce2cc",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でIPv4枯渇、NAT、移行、IPoEを照合。全端末に世界で一意の住所があるという説明を修正。 原文の正確な具体例を再照合して復元。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "RFC 791、8200、8504とNTT東日本資料でアドレス、IPsec、IPoEとPPPoEを照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "32ビットと128ビットの組合せ数を再計算し、IPv6の空間が有限であることを明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。NATの図に文書用アドレスを使い、13版の描画を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC、RIPE NCC、NTT東日本の資料を確認して参照を追加。"
+        }
+      },
+      "summary": "IPv6の有限なアドレス空間、NATとIPsecの役割、日本のIPoEの条件を全版で修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者とネットワーク専門家の確認は未実施。",
+        "13版の数式と図をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-ipv6/index.pt.md": {
+      "source": "post/history-of-ipv6/index.md",
+      "sourceHash": "608db8a6b8e26ef86b72439099743c154472029da24af3a1b17b8e336cbcff91",
+      "translationHash": "bf8b355acc6ecedcdbf4ae4d900c2e5c2014b25df98c5b4526e55b9493c2ac41",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でIPv4枯渇、NAT、移行、IPoEを照合。全端末に世界で一意の住所があるという説明を修正。 原文の正確な具体例を再照合して復元。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "RFC 791、8200、8504とNTT東日本資料でアドレス、IPsec、IPoEとPPPoEを照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "32ビットと128ビットの組合せ数を再計算し、IPv6の空間が有限であることを明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。NATの図に文書用アドレスを使い、13版の描画を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC、RIPE NCC、NTT東日本の資料を確認して参照を追加。"
+        }
+      },
+      "summary": "IPv6の有限なアドレス空間、NATとIPsecの役割、日本のIPoEの条件を全版で修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者とネットワーク専門家の確認は未実施。",
+        "13版の数式と図をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-ipv6/index.ru.md": {
+      "source": "post/history-of-ipv6/index.md",
+      "sourceHash": "608db8a6b8e26ef86b72439099743c154472029da24af3a1b17b8e336cbcff91",
+      "translationHash": "67beaf5709d245752f15469c614295fdf4e022e7b638697162cc460614dde1dc",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でIPv4枯渇、NAT、移行、IPoEを照合。全端末に世界で一意の住所があるという説明を修正。 原文の正確な具体例を再照合して復元。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "RFC 791、8200、8504とNTT東日本資料でアドレス、IPsec、IPoEとPPPoEを照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "32ビットと128ビットの組合せ数を再計算し、IPv6の空間が有限であることを明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。NATの図に文書用アドレスを使い、13版の描画を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC、RIPE NCC、NTT東日本の資料を確認して参照を追加。"
+        }
+      },
+      "summary": "IPv6の有限なアドレス空間、NATとIPsecの役割、日本のIPoEの条件を全版で修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者とネットワーク専門家の確認は未実施。",
+        "13版の数式と図をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-ipv6/index.zh-cn.md": {
+      "source": "post/history-of-ipv6/index.md",
+      "sourceHash": "608db8a6b8e26ef86b72439099743c154472029da24af3a1b17b8e336cbcff91",
+      "translationHash": "7f920c858654792543932d092fdb6736817f7a98557e09fbb4229c4c1e5055b7",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でIPv4枯渇、NAT、移行、IPoEを照合。全端末に世界で一意の住所があるという説明を修正。 原文の正確な具体例を再照合して復元。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "RFC 791、8200、8504とNTT東日本資料でアドレス、IPsec、IPoEとPPPoEを照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "32ビットと128ビットの組合せ数を再計算し、IPv6の空間が有限であることを明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。NATの図に文書用アドレスを使い、13版の描画を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC、RIPE NCC、NTT東日本の資料を確認して参照を追加。"
+        }
+      },
+      "summary": "IPv6の有限なアドレス空間、NATとIPsecの役割、日本のIPoEの条件を全版で修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者とネットワーク専門家の確認は未実施。",
+        "13版の数式と図をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-ipv6/index.zh-tw.md": {
+      "source": "post/history-of-ipv6/index.md",
+      "sourceHash": "608db8a6b8e26ef86b72439099743c154472029da24af3a1b17b8e336cbcff91",
+      "translationHash": "b0e476211f30a0cbcceffc24ffc94e1ff72e2d24e0a94a67c4d24be59917ae5e",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でIPv4枯渇、NAT、移行、IPoEを照合。全端末に世界で一意の住所があるという説明を修正。 原文の正確な具体例を再照合して復元。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "RFC 791、8200、8504とNTT東日本資料でアドレス、IPsec、IPoEとPPPoEを照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "32ビットと128ビットの組合せ数を再計算し、IPv6の空間が有限であることを明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。NATの図に文書用アドレスを使い、13版の描画を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC、RIPE NCC、NTT東日本の資料を確認して参照を追加。"
+        }
+      },
+      "summary": "IPv6の有限なアドレス空間、NATとIPsecの役割、日本のIPoEの条件を全版で修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者とネットワーク専門家の確認は未実施。",
+        "13版の数式と図をローカルで確認。公開後確認は未実施。"
+      ]
+    }
+  }
+}

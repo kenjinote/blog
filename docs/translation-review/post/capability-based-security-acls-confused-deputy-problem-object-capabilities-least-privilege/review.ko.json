@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/capability-based-security-acls-confused-deputy-problem-object-capabilities-least-privilege/index.ko.md": {
+      "source": "post/capability-based-security-acls-confused-deputy-problem-object-capabilities-least-privilege/index.ja.md",
+      "sourceHash": "0133f8ffadabcea0fc4b4e72c5c2d372a5d6b7cb0fe338125817a71619874fe8",
+      "translationHash": "c3f3eda19d1066bc30cbdcfdc6b1f600f56b5109789c2ea1218d77b2c7cc0712",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Korean article with the Japanese source across all 32 headings and through the conclusion. Expanded the prior condensed translation with ACL workarounds and capability solution, OCap invariants and introduction laws, all delegation/attenuation/revocation patterns, and kernel, hardware, WASI, SES, and Macaroon sections."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Korean terms for ACL, ambient authority, designation/authority, capability/OCap, POLA, TOCTOU, CSRF, SSRF, facet, Caretaker, Membrane, Sealer/Unsealer, CSpace, seL4, Capsicum, CHERI, WASI, SES, Macaroons, and Biscuit. Aligned the illustrative rights set with the Japanese source."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared six displayed formulas: access-control matrix, ACL(o), CSpace(s), introduction rule, CHERI payload layout, and Macaroon HMAC chain. Corrected doubled LaTeX command escapes in the restored sections. The 128-bit payload is distinct from the out-of-band 1-bit validity tag."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared three JavaScript examples and both Mermaid diagrams. Restored quota-limited facet, Caretaker, and membrane material; clarified the membrane sketch omits argument/callback, write, reflection, and receiver mediation. Code was inspected, not run; diagrams were inspected as text, not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Neither source nor translation contains Markdown link destinations. Compared illustrative URL and endpoint examples; live availability was not checked."
+        }
+      },
+      "summary": "Proofread the complete Korean capability-security article against the Japanese source: 32 headings, six displayed formulas, three JavaScript code fences, two Mermaid diagrams, and content through the conclusion. Expanded the former condensed text and corrected the rights-set and formula-escape discrepancies.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native Korean editor; native-speaker review remains useful for idiom and publication polish.",
+        "This was a translation-fidelity review, not independent fact-checking of all historical, hardware, cryptographic, or security claims in the Japanese source.",
+        "Code was inspected but not run; Mermaid was inspected as text but not rendered. No site build, deployment, or public-page check was performed."
+      ]
+    }
+  }
+}

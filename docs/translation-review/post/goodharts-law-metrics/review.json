@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/goodharts-law-metrics/index.ar.md": {
+      "source": "post/goodharts-law-metrics/index.md",
+      "sourceHash": "81e40719aad42f8220dd206bcda98ab33fb008a1a3c2bb23de517ff30f636d03",
+      "translationHash": "789f1c0bdc1fcf3278f40f3953e0d1f65852029adfc5162d54bec87d1ce6ece5",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で金融政策、コード行数、SNS、強化学習の例を照合。因果関係の断定を修正。 原文の正確な具体例を再照合して復元。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "グッドハートの1975年の議論とストラザーンの短い表現の帰属を区別。報酬仕様のずれを明記。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式の掲載なし。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。2図のラベルと関係を修正し13版で描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "歴史的表現の資料、ManheimとGarrabrantの論文、OpenAIのCoastRunners報告を確認して追加。"
+        }
+      },
+      "summary": "法則の帰属を明確化し、政策・LOC・SNS・報酬の事例の過度な断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者と分野専門家の確認は未実施。",
+        "13版の図はローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/goodharts-law-metrics/index.de.md": {
+      "source": "post/goodharts-law-metrics/index.md",
+      "sourceHash": "81e40719aad42f8220dd206bcda98ab33fb008a1a3c2bb23de517ff30f636d03",
+      "translationHash": "6934821dbb5f99c3b7afaac2e6042c82f1e4a6e6e93b1aa48b41ac9a2b9ad113",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で金融政策、コード行数、SNS、強化学習の例を照合。因果関係の断定を修正。 原文の正確な具体例を再照合して復元。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "グッドハートの1975年の議論とストラザーンの短い表現の帰属を区別。報酬仕様のずれを明記。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式の掲載なし。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。2図のラベルと関係を修正し13版で描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "歴史的表現の資料、ManheimとGarrabrantの論文、OpenAIのCoastRunners報告を確認して追加。"
+        }
+      },
+      "summary": "法則の帰属を明確化し、政策・LOC・SNS・報酬の事例の過度な断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者と分野専門家の確認は未実施。",
+        "13版の図はローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/goodharts-law-metrics/index.en.md": {
+      "source": "post/goodharts-law-metrics/index.md",
+      "sourceHash": "81e40719aad42f8220dd206bcda98ab33fb008a1a3c2bb23de517ff30f636d03",
+      "translationHash": "8f9591000c07504d435b91331557298114858c9b2c2a5e80784ab35ea777f5eb",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で金融政策、コード行数、SNS、強化学習の例を照合。因果関係の断定を修正。 原文の正確な具体例を再照合して復元。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "グッドハートの1975年の議論とストラザーンの短い表現の帰属を区別。報酬仕様のずれを明記。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式の掲載なし。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。2図のラベルと関係を修正し13版で描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "歴史的表現の資料、ManheimとGarrabrantの論文、OpenAIのCoastRunners報告を確認して追加。"
+        }
+      },
+      "summary": "法則の帰属を明確化し、政策・LOC・SNS・報酬の事例の過度な断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者と分野専門家の確認は未実施。",
+        "13版の図はローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/goodharts-law-metrics/index.es.md": {
+      "source": "post/goodharts-law-metrics/index.md",
+      "sourceHash": "81e40719aad42f8220dd206bcda98ab33fb008a1a3c2bb23de517ff30f636d03",
+      "translationHash": "4059b773379ea1fbb89e41f481eecfc1791d4ea94f84debfce538a07fba3a29c",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で金融政策、コード行数、SNS、強化学習の例を照合。因果関係の断定を修正。 原文の正確な具体例を再照合して復元。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "グッドハートの1975年の議論とストラザーンの短い表現の帰属を区別。報酬仕様のずれを明記。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式の掲載なし。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。2図のラベルと関係を修正し13版で描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "歴史的表現の資料、ManheimとGarrabrantの論文、OpenAIのCoastRunners報告を確認して追加。"
+        }
+      },
+      "summary": "法則の帰属を明確化し、政策・LOC・SNS・報酬の事例の過度な断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者と分野専門家の確認は未実施。",
+        "13版の図はローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/goodharts-law-metrics/index.fr.md": {
+      "source": "post/goodharts-law-metrics/index.md",
+      "sourceHash": "81e40719aad42f8220dd206bcda98ab33fb008a1a3c2bb23de517ff30f636d03",
+      "translationHash": "7de6823af9afede41e1de7c7e2891861001f7d0d9477e4e16e9893be0ca425c9",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で金融政策、コード行数、SNS、強化学習の例を照合。因果関係の断定を修正。 原文の正確な具体例を再照合して復元。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "グッドハートの1975年の議論とストラザーンの短い表現の帰属を区別。報酬仕様のずれを明記。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式の掲載なし。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。2図のラベルと関係を修正し13版で描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "歴史的表現の資料、ManheimとGarrabrantの論文、OpenAIのCoastRunners報告を確認して追加。"
+        }
+      },
+      "summary": "法則の帰属を明確化し、政策・LOC・SNS・報酬の事例の過度な断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者と分野専門家の確認は未実施。",
+        "13版の図はローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/goodharts-law-metrics/index.hi.md": {
+      "source": "post/goodharts-law-metrics/index.md",
+      "sourceHash": "81e40719aad42f8220dd206bcda98ab33fb008a1a3c2bb23de517ff30f636d03",
+      "translationHash": "086a5ea01b1ebd8aae44ad59adee68b76559f7b8379b318b6d0ef60e303d4cf2",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で金融政策、コード行数、SNS、強化学習の例を照合。因果関係の断定を修正。 原文の正確な具体例を再照合して復元。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "グッドハートの1975年の議論とストラザーンの短い表現の帰属を区別。報酬仕様のずれを明記。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式の掲載なし。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。2図のラベルと関係を修正し13版で描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "歴史的表現の資料、ManheimとGarrabrantの論文、OpenAIのCoastRunners報告を確認して追加。"
+        }
+      },
+      "summary": "法則の帰属を明確化し、政策・LOC・SNS・報酬の事例の過度な断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者と分野専門家の確認は未実施。",
+        "13版の図はローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/goodharts-law-metrics/index.id.md": {
+      "source": "post/goodharts-law-metrics/index.md",
+      "sourceHash": "81e40719aad42f8220dd206bcda98ab33fb008a1a3c2bb23de517ff30f636d03",
+      "translationHash": "b0bb1128cc7a173fe31ae3890c64bb595fadbe7b88c98c837d17280439bbab99",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で金融政策、コード行数、SNS、強化学習の例を照合。因果関係の断定を修正。 原文の正確な具体例を再照合して復元。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "グッドハートの1975年の議論とストラザーンの短い表現の帰属を区別。報酬仕様のずれを明記。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式の掲載なし。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。2図のラベルと関係を修正し13版で描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "歴史的表現の資料、ManheimとGarrabrantの論文、OpenAIのCoastRunners報告を確認して追加。"
+        }
+      },
+      "summary": "法則の帰属を明確化し、政策・LOC・SNS・報酬の事例の過度な断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者と分野専門家の確認は未実施。",
+        "13版の図はローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/goodharts-law-metrics/index.ko.md": {
+      "source": "post/goodharts-law-metrics/index.md",
+      "sourceHash": "81e40719aad42f8220dd206bcda98ab33fb008a1a3c2bb23de517ff30f636d03",
+      "translationHash": "f538e1f7732a9c859fff5127d7413f3b1d54f6bb67e01350291b5602a17b466a",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で金融政策、コード行数、SNS、強化学習の例を照合。因果関係の断定を修正。 原文の正確な具体例を再照合して復元。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "グッドハートの1975年の議論とストラザーンの短い表現の帰属を区別。報酬仕様のずれを明記。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式の掲載なし。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。2図のラベルと関係を修正し13版で描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "歴史的表現の資料、ManheimとGarrabrantの論文、OpenAIのCoastRunners報告を確認して追加。"
+        }
+      },
+      "summary": "法則の帰属を明確化し、政策・LOC・SNS・報酬の事例の過度な断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者と分野専門家の確認は未実施。",
+        "13版の図はローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/goodharts-law-metrics/index.pt.md": {
+      "source": "post/goodharts-law-metrics/index.md",
+      "sourceHash": "81e40719aad42f8220dd206bcda98ab33fb008a1a3c2bb23de517ff30f636d03",
+      "translationHash": "f966ee7102997232a7bb930ddf1b696836e3d8289beca57be41e71a12fd4913f",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で金融政策、コード行数、SNS、強化学習の例を照合。因果関係の断定を修正。 原文の正確な具体例を再照合して復元。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "グッドハートの1975年の議論とストラザーンの短い表現の帰属を区別。報酬仕様のずれを明記。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式の掲載なし。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。2図のラベルと関係を修正し13版で描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "歴史的表現の資料、ManheimとGarrabrantの論文、OpenAIのCoastRunners報告を確認して追加。"
+        }
+      },
+      "summary": "法則の帰属を明確化し、政策・LOC・SNS・報酬の事例の過度な断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者と分野専門家の確認は未実施。",
+        "13版の図はローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/goodharts-law-metrics/index.ru.md": {
+      "source": "post/goodharts-law-metrics/index.md",
+      "sourceHash": "81e40719aad42f8220dd206bcda98ab33fb008a1a3c2bb23de517ff30f636d03",
+      "translationHash": "ffbe6b52589214c371e2d809b7f9fc7d45d4b9feef77b5cf1afcb130e630d630",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で金融政策、コード行数、SNS、強化学習の例を照合。因果関係の断定を修正。 原文の正確な具体例を再照合して復元。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "グッドハートの1975年の議論とストラザーンの短い表現の帰属を区別。報酬仕様のずれを明記。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式の掲載なし。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。2図のラベルと関係を修正し13版で描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "歴史的表現の資料、ManheimとGarrabrantの論文、OpenAIのCoastRunners報告を確認して追加。"
+        }
+      },
+      "summary": "法則の帰属を明確化し、政策・LOC・SNS・報酬の事例の過度な断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者と分野専門家の確認は未実施。",
+        "13版の図はローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/goodharts-law-metrics/index.zh-cn.md": {
+      "source": "post/goodharts-law-metrics/index.md",
+      "sourceHash": "81e40719aad42f8220dd206bcda98ab33fb008a1a3c2bb23de517ff30f636d03",
+      "translationHash": "4829dfaca403bffbb5457ae7a827647322df671272bcae405e8322d81ebbf092",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で金融政策、コード行数、SNS、強化学習の例を照合。因果関係の断定を修正。 原文の正確な具体例を再照合して復元。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "グッドハートの1975年の議論とストラザーンの短い表現の帰属を区別。報酬仕様のずれを明記。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式の掲載なし。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。2図のラベルと関係を修正し13版で描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "歴史的表現の資料、ManheimとGarrabrantの論文、OpenAIのCoastRunners報告を確認して追加。"
+        }
+      },
+      "summary": "法則の帰属を明確化し、政策・LOC・SNS・報酬の事例の過度な断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者と分野専門家の確認は未実施。",
+        "13版の図はローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/goodharts-law-metrics/index.zh-tw.md": {
+      "source": "post/goodharts-law-metrics/index.md",
+      "sourceHash": "81e40719aad42f8220dd206bcda98ab33fb008a1a3c2bb23de517ff30f636d03",
+      "translationHash": "2b07a74a31c7935874e71a0d1db90232d140a01397e454e3926f8ade76a4990c",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で金融政策、コード行数、SNS、強化学習の例を照合。因果関係の断定を修正。 原文の正確な具体例を再照合して復元。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "グッドハートの1975年の議論とストラザーンの短い表現の帰属を区別。報酬仕様のずれを明記。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式の掲載なし。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。2図のラベルと関係を修正し13版で描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "歴史的表現の資料、ManheimとGarrabrantの論文、OpenAIのCoastRunners報告を確認して追加。"
+        }
+      },
+      "summary": "法則の帰属を明確化し、政策・LOC・SNS・報酬の事例の過度な断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者と分野専門家の確認は未実施。",
+        "13版の図はローカルで確認。公開後確認は未実施。"
+      ]
+    }
+  }
+}

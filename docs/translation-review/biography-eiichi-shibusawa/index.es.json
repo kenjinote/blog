@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-eiichi-shibusawa/index.es.md": {
+      "source": "post/biography-eiichi-shibusawa/index.md",
+      "sourceHash": "3f237761b1db2c715ccb75993904da4c089deca522871ad0000f229b43c43f5b",
+      "translationHash": "862a189dd908e36b03f4d3dc9cc89fdb8acc38fb3deb48ada61a148dcfbb455c",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared every section and the diagram against the revised Japanese source; corrected chronology, roles, institutional lineage, book history, and removed unsupported legacy claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked names, dates, institutional predecessor/successor descriptions, pooled-capital concept, and recurring terms against the source and shared references."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations or calculations; the approximate counts, dates, and age were checked against the source wording."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code is present. Reviewed the Mermaid diagram syntax labels and relationships against the source diagram; rendering was not visually inspected."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed all eight reference URLs match the source article and are present exactly once; no live HTTP availability check was performed in this review."
+        }
+      },
+      "summary": "Reviewed the full translation against the revised Japanese source and harmonized its historical claims, terminology, diagram, and bibliography.",
+      "limitations": [
+        "Reviewer is AI; no independent native-speaker proofreading has been performed.",
+        "The review is tied to the exact source and translation SHA-256 hashes recorded here.",
+        "No public deployment verification has been performed yet.",
+        "Mermaid rendering and live link availability were not visually or remotely checked."
+      ]
+    }
+  }
+}

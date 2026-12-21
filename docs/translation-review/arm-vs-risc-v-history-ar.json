@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/arm-vs-risc-v-history/index.ar.md": {
+      "source": "post/arm-vs-risc-v-history/index.md",
+      "sourceHash": "8da192c755343d10ab5949795369a75b09554e4bd59a21ff8d4223a906d8ca7e",
+      "translationHash": "15e604b3b9188ef7c535be76bffd2aa221f59e491083de69245db2e0e40db081",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete Arabic article with the Japanese source, including all eight main sections, 16 subsections, paragraph coverage, ISA terminology, historical milestones, and both diagrams. No translation omissions were found in the section structure.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all section headings and 72 paragraph blocks; coverage of x86/CISC, RISC, ARM licensing, mobile, Apple Silicon, NVIDIA, RISC-V, geopolitics, and conclusion is present."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Arabic names and terms for instruction-set architecture, CISC/RISC, fabless/IP licensing, mobile processors, Apple Silicon, GPU/AI, RISC-V ecosystem, and semiconductor policy."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "Neither source nor translation contains mathematical formulas, derivations, or data tables; checked named chip generations and historical milestone years against the Japanese source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams, including ISA family relationships and ARM/RISC-V licensing-flow labels. No executable code blocks occur."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "Neither source nor translation contains Markdown links or HTML anchors."
+        }
+      },
+      "limitations": [
+        "AI review by Codex, not human proofreading. A native Arabic technical editor may refine terminology and prose.",
+        "Historical and technical claims were compared with the supplied Japanese source, not independently fact-checked against external references.",
+        "This is locale 1 of 12 for this article; 11 locales remain. Publication verification is pending; no deployment was performed."
+      ]
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/automata-formal-language-theory/index.id.md": {
+      "source": "post/automata-formal-language-theory/index.md",
+      "sourceHash": "ef7154e92e886c82e2a2da81888d1ffa660483d52b602dba8065c2dc969fe782",
+      "translationHash": "b456f7d68ff85879812cd0b241e9670168d229a7ccc92c77e2ad9e37bea6db20",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Corrected Type-0 recognizability and hierarchy claims, compiler semantic-analysis boundaries, natural-language grammar claims, Turing-machine scope, halting/static-analysis limits, regex implementation claims, left-recursive BNF guidance, syntax-highlighting claims, and compiler stages. Added relevant Indonesian cross-references.",
+      "checks": {
+        "meaning": {
+          "note": "Read the complete Indonesian prose against the Japanese source, including definitions, hierarchy, examples, parsing, computability, security, and conclusion. Corrected the same documented technical overclaims in the translation.",
+          "status": "checked"
+        },
+        "terminology": {
+          "note": "Checked Indonesian wording for regular and context-free languages, DFA/NFA, PDA, CSL/LBA, recursively enumerable languages, Turing machines, LL/LR parsing, backtracking, and ReDoS.",
+          "status": "checked"
+        },
+        "mathematics": {
+          "note": "Both displayed equations were compared with Japanese and retained exactly. Verified the a^n b^n and a^n b^n c^n examples and domains.",
+          "status": "checked"
+        },
+        "code": {
+          "note": "Compared 3 Mermaid diagrams, 2 Python blocks, and 1 BNF block with Japanese. Executed both Python examples: DFA accepted 001010, 11101, 101 and rejected 1001, 010; PDA returned True for aaabbb and ab and False for aabbb and a.",
+          "status": "checked"
+        },
+        "links": {
+          "note": "Checked all 15 internal links; every translated target exists. Added relevant links to programming languages, stack, Turing machine, C, ReDoS, and service topics.",
+          "status": "checked"
+        }
+      },
+      "limitations": [
+        "AI-only review; no native Indonesian editor proofread this translation.",
+        "The article is an explanatory overview and does not cite a source for every theory claim.",
+        "The current full-site Hugo build was stopped after memory use reached about 4.8 GB; no fresh published-site or post-publication verification was performed."
+      ]
+    }
+  }
+}

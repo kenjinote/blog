@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/avionics-fly-by-wire-aircraft-flight-control/index.ko.md": {
+      "source": "post/avionics-fly-by-wire-aircraft-flight-control/index.md",
+      "sourceHash": "497e57c9128fa70c40102f508d454a578e16684e157f487991423eb99694a0d5",
+      "translationHash": "f3958fe6caa92a72692be2012cebe5c10a914257d1f1ca30b3144c3fe702a3d4",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Reviewed and rewrote the complete Korean translation against Japanese. Corrected universal claims about redundancy, voting, dissimilarity, C*, flight-law modes, A320/Boeing design, autoland, navigation accuracy, IMA separation, fly-by-light, AI and single-pilot concepts; retained equations and the Mermaid diagram.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the full Korean article against Japanese and aligned technical claims, examples and limitations with the revised source. Aircraft-specific control behavior is identified as such."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed Korean/English terms for FBW, flight-control computers, redundancy, common-cause failures, AFDX, C*, Normal/Alternate/Direct Law, angle of attack, ADIRU/IRS, CAT III, IMA, EMA/EHA, eMCO and SiPO."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared C*, the simplified transfer function and PI controller with Japanese. The equations and symbols match and are stated to be illustrative and dependent on aircraft and flight condition."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the single Mermaid redundancy diagram with Japanese; three sensor/computer paths, cross-channel comparison, monitoring and actuators are present. No executable source-code samples are included."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the five external references for FAA flight-control guidance, SAE ARINC 664 Part 7, FAA-hosted NTSB A320 report, FAA CAT III RVR minima and EASA eMCO-SiPO research."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native Korean editor or aviation specialist has proofread this revision.",
+        "The article is an overview and does not replace approved flight manuals or a full safety analysis.",
+        "No deployment or public post-publication check has been performed."
+      ]
+    }
+  }
+}

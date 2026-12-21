@@ -1,0 +1,497 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/game-othello-rules/index.en.md": {
+      "source": "post/game-othello-rules/index.md",
+      "sourceHash": "d17c96bd1c154c0fe48f560a11b36a9b2d8bff8c32dd866ae5a7033def1bf2d5",
+      "translationHash": "a61a3965370f2f18af193a13e9e26c09b9328056045c3735305297879b568812",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full English article with the corrected Japanese source. Replaced the “almost impossible” overstatement, corrected universal disc-count/mobility claims, separated a forced pass from a forced move, qualified X/C guidance, and aligned the three beginner tips with the source. Added the same rule/history/strategy citations as the source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Othello/Reversi, stable discs, legal moves, mobility, X-squares, C-squares, inside moves, pass, and forced move terminology."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the 8×8 board/64-square count and the 1973 history date against the source and cited federation history. No mathematical formula is present."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the single Mermaid diagram with the source. The two edges and corner/edge stability concepts are preserved; no executable code is present."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the three external references added in both source and translation: World Othello Federation history, official rules, and British Othello Federation strategy guidance. No internal link targets are present."
+        }
+      },
+      "summary": "Completed full English source-to-translation review against the exact revised source and translation hashes. Corrected verified rule/strategy discrepancies, checked the diagram, board dimensions, and source links.",
+      "limitations": [
+        "Reviewer was Codex (AI); native-speaker editorial review has not been obtained.",
+        "Game rules and strategy wording were checked against the cited Othello federation sources; broader strategic advice remains position-dependent.",
+        "Publication and post-publication verification remain pending."
+      ],
+      "references": [
+        "https://www.worldothello.org/news/255/othello-game-of-the-century",
+        "https://worldothello.org/about/about-othello/othello-rules/official-rules/english",
+        "https://www.britishothello.org/strategy/2-corners-stable-discs"
+      ]
+    },
+    "post/game-othello-rules/index.de.md": {
+      "source": "post/game-othello-rules/index.md",
+      "sourceHash": "d17c96bd1c154c0fe48f560a11b36a9b2d8bff8c32dd866ae5a7033def1bf2d5",
+      "translationHash": "56f373c07a7b711c20a062d8db708688d68d88432c779d6a040f1b0a424e4995",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all German prose, metadata, diagram and recommendations with the revised Japanese source. Corrected the overstatement about beginners, the false universal link between disc count and legal moves, the conflation of passing and forced moves, and absolute X/C advice; added official rules/history and strategy sources."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Othello/Reversi, stabile Steine, Mobilität, legale Züge, X-/C-Felder, Innenzüge, Aussetzen/Pass and erzwungener Zug."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the 8×8 board/64-square count and 1973 history date. No mathematical formula is present."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the single Mermaid diagram against the Japanese source; the two-edge topology and stable-corner/edge concepts are preserved. No executable code is present."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the three external links (World Othello Federation game history and official rules; British Othello Federation strategy guide) against the corresponding source references. No internal links are present."
+        }
+      },
+      "summary": "Completed full German source-to-translation review against exact file hashes. Corrected rule/strategy errors, aligned the Mermaid diagram and citations, and checked board size, terminology and all links.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native German editor has signed off.",
+        "Official rules and strategy claims checked against the cited federation sources; positional advice remains contextual.",
+        "No publication or post-publication verification has been performed."
+      ],
+      "references": [
+        "https://www.worldothello.org/news/255/othello-game-of-the-century",
+        "https://worldothello.org/about/about-othello/othello-rules/official-rules/english",
+        "https://www.britishothello.org/strategy/2-corners-stable-discs"
+      ]
+    },
+    "post/game-othello-rules/index.es.md": {
+      "source": "post/game-othello-rules/index.md",
+      "sourceHash": "d17c96bd1c154c0fe48f560a11b36a9b2d8bff8c32dd866ae5a7033def1bf2d5",
+      "translationHash": "65bc2685ff9bb9e9e24c74f058d62b181a6d27d6ad8e1cfd0f20e36a8f79e9c0",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full Spanish article and diagram against the corrected Japanese source. Corrected the overstatement about beginner wins, the false disc-count/mobility law, pass versus forced move, absolute X/C guidance and opening heuristics; added cited rules/history/strategy references."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for stable discs, legal moves, mobility, X/C squares, corner access, pass and a forced move."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the 8×8/64-square board and 1973 history date. No mathematical formula is present."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the single Mermaid diagram; the two-edge topology and stable-corner/edge concepts match the corrected source. No executable code is present."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked four link placements across three external sources: World Othello Federation history, its official rules (linked in two sections), and British Othello Federation strategy guidance. No internal links are present."
+        }
+      },
+      "summary": "Completed full Spanish source-to-translation review against the exact revised file hashes. Corrected rules and strategy claims, checked the Mermaid graph, board size, terminology and citations.",
+      "limitations": [
+        "Reviewer was Codex (AI); native-language editorial review has not been obtained.",
+        "Official rules and strategy claims were checked against the cited federation sources; positional advice remains context-dependent.",
+        "No publication or post-publication verification has been performed."
+      ],
+      "references": [
+        "https://www.worldothello.org/news/255/othello-game-of-the-century",
+        "https://worldothello.org/about/about-othello/othello-rules/official-rules/english",
+        "https://www.britishothello.org/strategy/2-corners-stable-discs"
+      ]
+    },
+    "post/game-othello-rules/index.fr.md": {
+      "source": "post/game-othello-rules/index.md",
+      "sourceHash": "d17c96bd1c154c0fe48f560a11b36a9b2d8bff8c32dd866ae5a7033def1bf2d5",
+      "translationHash": "a287c25fddf12bbec423dc68dcc6f0aea770c08eb787299ed03cd513dd15195c",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full French article and diagram against the corrected Japanese source. Corrected the overstatement about beginner wins, the false disc-count/mobility law, pass versus forced move, absolute X/C guidance and opening heuristics; added cited rules/history/strategy references."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for stable discs, legal moves, mobility, X/C squares, corner access, pass and a forced move."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the 8×8/64-square board and 1973 history date. No mathematical formula is present."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the single Mermaid diagram; the two-edge topology and stable-corner/edge concepts match the corrected source. No executable code is present."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked four link placements across three external sources: World Othello Federation history, its official rules (linked in two sections), and British Othello Federation strategy guidance. No internal links are present."
+        }
+      },
+      "summary": "Completed full French source-to-translation review against the exact revised file hashes. Corrected rules and strategy claims, checked the Mermaid graph, board size, terminology and citations.",
+      "limitations": [
+        "Reviewer was Codex (AI); native-language editorial review has not been obtained.",
+        "Official rules and strategy claims were checked against the cited federation sources; positional advice remains context-dependent.",
+        "No publication or post-publication verification has been performed."
+      ],
+      "references": [
+        "https://www.worldothello.org/news/255/othello-game-of-the-century",
+        "https://worldothello.org/about/about-othello/othello-rules/official-rules/english",
+        "https://www.britishothello.org/strategy/2-corners-stable-discs"
+      ]
+    },
+    "post/game-othello-rules/index.zh-cn.md": {
+      "source": "post/game-othello-rules/index.md",
+      "sourceHash": "d17c96bd1c154c0fe48f560a11b36a9b2d8bff8c32dd866ae5a7033def1bf2d5",
+      "translationHash": "afce12ae792f21a658001c3f81eeb38bbf34d8120e64d50c14e145ca8b3bd7c7",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full Simplified Chinese article and diagram against the corrected Japanese source. Corrected the overstatement about beginner wins, the false disc-count/mobility law, pass versus forced move, absolute X/C guidance and opening heuristics; added cited rules/history/strategy references."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for stable discs, legal moves, mobility, X/C squares, corner access, pass and a forced move."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the 8×8/64-square board and 1973 history date. No mathematical formula is present."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the single Mermaid diagram; the two-edge topology and stable-corner/edge concepts match the corrected source. No executable code is present."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked four link placements across three external sources: World Othello Federation history, its official rules (linked in two sections), and British Othello Federation strategy guidance. No internal links are present."
+        }
+      },
+      "summary": "Completed full Simplified Chinese source-to-translation review against the exact revised file hashes. Corrected rules and strategy claims, checked the Mermaid graph, board size, terminology and citations.",
+      "limitations": [
+        "Reviewer was Codex (AI); native-language editorial review has not been obtained.",
+        "Official rules and strategy claims were checked against the cited federation sources; positional advice remains context-dependent.",
+        "No publication or post-publication verification has been performed."
+      ],
+      "references": [
+        "https://www.worldothello.org/news/255/othello-game-of-the-century",
+        "https://worldothello.org/about/about-othello/othello-rules/official-rules/english",
+        "https://www.britishothello.org/strategy/2-corners-stable-discs"
+      ]
+    },
+    "post/game-othello-rules/index.zh-tw.md": {
+      "source": "post/game-othello-rules/index.md",
+      "sourceHash": "d17c96bd1c154c0fe48f560a11b36a9b2d8bff8c32dd866ae5a7033def1bf2d5",
+      "translationHash": "5214ed5e45dc3e5683b87955ced8735f472c146f98624f2f25191f2fa6b8ed93",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full Traditional Chinese article and diagram against the corrected Japanese source. Corrected the overstatement about beginner wins, the false disc-count/mobility law, pass versus forced move, absolute X/C guidance and opening heuristics; added cited rules/history/strategy references."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for stable discs, legal moves, mobility, X/C squares, corner access, pass and a forced move."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the 8×8/64-square board and 1973 history date. No mathematical formula is present."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the single Mermaid diagram; the two-edge topology and stable-corner/edge concepts match the corrected source. No executable code is present."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked four link placements across three external sources: World Othello Federation history, its official rules (linked in two sections), and British Othello Federation strategy guidance. No internal links are present."
+        }
+      },
+      "summary": "Completed full Traditional Chinese source-to-translation review against the exact revised file hashes. Corrected rules and strategy claims, checked the Mermaid graph, board size, terminology and citations.",
+      "limitations": [
+        "Reviewer was Codex (AI); native-language editorial review has not been obtained.",
+        "Official rules and strategy claims were checked against the cited federation sources; positional advice remains context-dependent.",
+        "No publication or post-publication verification has been performed."
+      ],
+      "references": [
+        "https://www.worldothello.org/news/255/othello-game-of-the-century",
+        "https://worldothello.org/about/about-othello/othello-rules/official-rules/english",
+        "https://www.britishothello.org/strategy/2-corners-stable-discs"
+      ]
+    },
+    "post/game-othello-rules/index.pt.md": {
+      "source": "post/game-othello-rules/index.md",
+      "sourceHash": "d17c96bd1c154c0fe48f560a11b36a9b2d8bff8c32dd866ae5a7033def1bf2d5",
+      "translationHash": "524e588bc0db4607b5eea875789713494df67028a0afa5ea0b09228abb44f950",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full Portuguese prose, diagram and advice against the corrected Japanese source. Corrected the claim that disc count determines legal moves, the pass/forced-move conflation, the absolute X/C warning and “flip one/keep few” prescriptions; aligned rules and citations."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for stable discs, legal moves, mobility, X/C squares, corner access, pass and forced move."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the 8×8/64-square board and 1973 history date. No mathematical formula is present."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the single Mermaid diagram against the source; the two-edge topology and stable-corner/edge concepts match. No executable code is present."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked four link placements across three external sources: World Othello Federation history, its official rules (linked twice), and British Othello Federation strategy guidance. No internal links are present."
+        }
+      },
+      "summary": "Completed full Portuguese source-to-translation review against the exact revised file hashes. Corrected rule/strategy claims and checked the diagram, board dimensions, terms, and source links.",
+      "limitations": [
+        "Reviewer was Codex (AI); native-language editorial review has not been obtained.",
+        "Rules and strategy statements were checked against cited federation sources; positional advice is context-dependent.",
+        "No publication or post-publication verification has been performed."
+      ],
+      "references": [
+        "https://www.worldothello.org/news/255/othello-game-of-the-century",
+        "https://worldothello.org/about/about-othello/othello-rules/official-rules/english",
+        "https://www.britishothello.org/strategy/2-corners-stable-discs"
+      ]
+    },
+    "post/game-othello-rules/index.ru.md": {
+      "source": "post/game-othello-rules/index.md",
+      "sourceHash": "d17c96bd1c154c0fe48f560a11b36a9b2d8bff8c32dd866ae5a7033def1bf2d5",
+      "translationHash": "b584bcb0cce5717c7de8ac3c37dfd164d9b5906ea99cf9cd9b201ef03bb98ed1",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full Russian prose, diagram and advice against the corrected Japanese source. Corrected the claim that disc count determines legal moves, the pass/forced-move conflation, the absolute X/C warning and “flip one/keep few” prescriptions; aligned rules and citations."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for stable discs, legal moves, mobility, X/C squares, corner access, pass and forced move."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the 8×8/64-square board and 1973 history date. No mathematical formula is present."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the single Mermaid diagram against the source; the two-edge topology and stable-corner/edge concepts match. No executable code is present."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked four link placements across three external sources: World Othello Federation history, its official rules (linked twice), and British Othello Federation strategy guidance. No internal links are present."
+        }
+      },
+      "summary": "Completed full Russian source-to-translation review against the exact revised file hashes. Corrected rule/strategy claims and checked the diagram, board dimensions, terms, and source links.",
+      "limitations": [
+        "Reviewer was Codex (AI); native-language editorial review has not been obtained.",
+        "Rules and strategy statements were checked against cited federation sources; positional advice is context-dependent.",
+        "No publication or post-publication verification has been performed."
+      ],
+      "references": [
+        "https://www.worldothello.org/news/255/othello-game-of-the-century",
+        "https://worldothello.org/about/about-othello/othello-rules/official-rules/english",
+        "https://www.britishothello.org/strategy/2-corners-stable-discs"
+      ]
+    },
+    "post/game-othello-rules/index.ar.md": {
+      "source": "post/game-othello-rules/index.md",
+      "sourceHash": "d17c96bd1c154c0fe48f560a11b36a9b2d8bff8c32dd866ae5a7033def1bf2d5",
+      "translationHash": "0773e48a8d1424365aadeab4861eccdac12d2c391131cecc53bc272ce942259c",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "قورنت المقالة العربية كاملة بالمصدر الياباني المصحح. صُححت المبالغة بشأن فوز المبتدئ، والادعاء الخاطئ عن علاقة عدد الأقراص بالحركات القانونية، والخلط بين التمرير والحركة الإجبارية، والتعميم بشأن X وC. أضيفت مراجع التاريخ والقواعد والاستراتيجية؛ وراجعت المصطلحات والتواريخ والرسم والروابط."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "راجعت مصطلحات القرص الثابت والحركة القانونية والحركة المتاحة ومربعي X وC والتمرير والحركة الإجبارية. لا توجد صيغة رياضية."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "لا يتضمن المقال صيغة رياضية؛ راجعت 8×8/64 وتاريخ 1973 مقابل المصدر والمراجع."
+        },
+        "code": {
+          "status": "checked",
+          "note": "راجعت مخطط Mermaid الوحيد: عقد وزوايا وحواف ومفهوم استقرار الحافة متسقة مع المصدر؛ لا يوجد كود تنفيذي."
+        },
+        "links": {
+          "status": "checked",
+          "note": "راجعت أربع مواضع روابط خارجية لثلاثة مراجع لدى الاتحاد العالمي لأوثيلو والاتحاد البريطاني، ولا توجد روابط داخلية."
+        }
+      },
+      "summary": "Completed full ar source-to-translation review against exact revised file hashes. Corrected the identified rules and strategy errors and checked terminology, board facts, diagram, and citations.",
+      "limitations": [
+        "Reviewer was Codex (AI); native-speaker editorial review has not been obtained.",
+        "Game rules and strategy claims were checked against cited Othello federation sources; strategic advice remains position-dependent.",
+        "Publication and post-publication verification remain pending."
+      ],
+      "references": [
+        "https://www.worldothello.org/news/255/othello-game-of-the-century",
+        "https://worldothello.org/about/about-othello/othello-rules/official-rules/english",
+        "https://www.britishothello.org/strategy/2-corners-stable-discs"
+      ]
+    },
+    "post/game-othello-rules/index.hi.md": {
+      "source": "post/game-othello-rules/index.md",
+      "sourceHash": "d17c96bd1c154c0fe48f560a11b36a9b2d8bff8c32dd866ae5a7033def1bf2d5",
+      "translationHash": "f0e7e1c83ed84dab3e4e0f1dd1781546792ad5e4fe323e9e1bb4eed2e5967690",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "पूरे हिंदी लेख की संशोधित जापानी स्रोत से तुलना की। शुरुआती खिलाड़ी के बारे में अतिशयोक्ति, डिस्क संख्या और वैध चालों के बीच गलत सार्वभौमिक संबंध, पास और मजबूर चाल का भ्रम तथा X/C पर निरपेक्ष सलाह सुधारी। इतिहास, नियम और रणनीति के संदर्भ जोड़े; शब्दावली, तिथियाँ, आरेख और लिंक भी जाँचे।"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "स्थिर डिस्क, वैध चाल, मोबिलिटी, X/C खाने, पास और मजबूर चाल की शब्दावली जाँची। कोई गणितीय सूत्र नहीं है।"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "गणितीय सूत्र नहीं है; स्रोत और उद्धरणों के आधार पर 8×8/64 और 1973 की तारीख जाँची।"
+        },
+        "code": {
+          "status": "checked",
+          "note": "एक Mermaid आरेख स्रोत के अनुरूप है; किनारे/कोनों की स्थिरता की अवधारणा जाँची; निष्पादन योग्य कोड नहीं है।"
+        },
+        "links": {
+          "status": "checked",
+          "note": "विश्व ओथेलो फेडरेशन के इतिहास और आधिकारिक नियमों तथा ब्रिटिश ओथेलो फेडरेशन की रणनीति के चार लिंक-प्लेसमेंट और तीन अद्वितीय URLs जाँचे; आंतरिक लिंक नहीं हैं।"
+        }
+      },
+      "summary": "Completed full hi source-to-translation review against exact revised file hashes. Corrected the identified rules and strategy errors and checked terminology, board facts, diagram, and citations.",
+      "limitations": [
+        "Reviewer was Codex (AI); native-speaker editorial review has not been obtained.",
+        "Game rules and strategy claims were checked against cited Othello federation sources; strategic advice remains position-dependent.",
+        "Publication and post-publication verification remain pending."
+      ],
+      "references": [
+        "https://www.worldothello.org/news/255/othello-game-of-the-century",
+        "https://worldothello.org/about/about-othello/othello-rules/official-rules/english",
+        "https://www.britishothello.org/strategy/2-corners-stable-discs"
+      ]
+    },
+    "post/game-othello-rules/index.id.md": {
+      "source": "post/game-othello-rules/index.md",
+      "sourceHash": "d17c96bd1c154c0fe48f560a11b36a9b2d8bff8c32dd866ae5a7033def1bf2d5",
+      "translationHash": "6209b3a936bd56a6c05c59860f63b1c13ea27e19a05bdfed16eef3f030e2af31",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Seluruh artikel bahasa Indonesia dibandingkan dengan sumber Jepang yang telah diperbaiki. Klaim berlebihan tentang peluang pemula, hubungan universal yang keliru antara jumlah batu dan langkah legal, pencampuran pass dengan langkah terpaksa, serta saran mutlak tentang X/C diperbaiki. Referensi sejarah, aturan, dan strategi ditambahkan; istilah, tanggal, diagram, serta tautan diperiksa."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Istilah batu stabil, langkah legal, mobilitas, kotak X/C, pass, dan langkah terpaksa diperiksa. Tidak ada rumus matematika."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Tidak ada rumus matematika; ukuran papan 8×8/64 dan tanggal 1973 dicocokkan dengan sumber dan referensi."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Satu diagram Mermaid dibandingkan dengan sumber; topologi serta konsep stabilitas sudut/tepi diperiksa. Tidak ada kode yang dapat dijalankan."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Empat penempatan tautan ke tiga referensi sejarah/aturan World Othello Federation dan strategi British Othello Federation diperiksa; tidak ada tautan internal."
+        }
+      },
+      "summary": "Completed full id source-to-translation review against exact revised file hashes. Corrected the identified rules and strategy errors and checked terminology, board facts, diagram, and citations.",
+      "limitations": [
+        "Reviewer was Codex (AI); native-speaker editorial review has not been obtained.",
+        "Game rules and strategy claims were checked against cited Othello federation sources; strategic advice remains position-dependent.",
+        "Publication and post-publication verification remain pending."
+      ],
+      "references": [
+        "https://www.worldothello.org/news/255/othello-game-of-the-century",
+        "https://worldothello.org/about/about-othello/othello-rules/official-rules/english",
+        "https://www.britishothello.org/strategy/2-corners-stable-discs"
+      ]
+    },
+    "post/game-othello-rules/index.ko.md": {
+      "source": "post/game-othello-rules/index.md",
+      "sourceHash": "d17c96bd1c154c0fe48f560a11b36a9b2d8bff8c32dd866ae5a7033def1bf2d5",
+      "translationHash": "5df27fe607df892945f6ba36f83bc11a09f54a1a7d5e54d272763ee2e37343a6",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "전체 한국어 문서를 수정된 일본어 원문과 대조했습니다. 초보자의 승률에 대한 과장, 돌 수와 합법수의 잘못된 일반화, 패스와 강제수의 혼동, X/C에 대한 절대적 조언을 바로잡고 역사·규칙·전략 자료를 추가했습니다. 용어, 날짜, 다이어그램, 링크도 확인했습니다."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "확정석, 합법수, 가동성, X/C칸, 패스, 강제수 용어를 확인했습니다. 수학 공식은 없습니다."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "수학 공식은 없습니다. 원문 및 인용 자료와 8×8/64칸, 1973년을 대조했습니다."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Mermaid 다이어그램 1개를 원문과 대조해 모서리·변의 연결과 안정성 표현을 확인했습니다. 실행 코드는 없습니다."
+        },
+        "links": {
+          "status": "checked",
+          "note": "세계오셀로연맹의 역사·공식 규칙과 영국오셀로연맹 전략 안내의 3개 URL, 링크 4곳을 확인했습니다. 내부 링크는 없습니다."
+        }
+      },
+      "summary": "Completed full ko source-to-translation review against exact revised file hashes. Corrected the identified rules and strategy errors and checked terminology, board facts, diagram, and citations.",
+      "limitations": [
+        "Reviewer was Codex (AI); native-speaker editorial review has not been obtained.",
+        "Game rules and strategy claims were checked against cited Othello federation sources; strategic advice remains position-dependent.",
+        "Publication and post-publication verification remain pending."
+      ],
+      "references": [
+        "https://www.worldothello.org/news/255/othello-game-of-the-century",
+        "https://worldothello.org/about/about-othello/othello-rules/official-rules/english",
+        "https://www.britishothello.org/strategy/2-corners-stable-discs"
+      ]
+    }
+  }
+}

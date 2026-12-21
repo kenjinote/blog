@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/chaos-theory/index.ar.md": {
+      "source": "post/chaos-theory/index.md",
+      "sourceHash": "52111132e5e67f0be48afd67ca2adc65d92c373421827f17ca395c2958e9a3a4",
+      "translationHash": "01b4d9dbabaea5691085e962750fe3ba5b26c00068608d11c7c91138f9486a4b",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all 14 section headings and the complete article structure with the Japanese source, including the butterfly effect, Poincaré/Lorenz context, Lorenz equations, phase space/attractors, logistic map, Lyapunov exponent, fractals, four application areas, predictability, and conclusion. Removed the erroneous duplicate date added by the 2026-09-24 batch update; retained the prior, source-backed publication date. Article text was unchanged."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terminology for nonlinear dynamical systems, deterministic chaos, sensitive dependence on initial conditions, attractor, bifurcation, Lyapunov exponent, fractal, and predictability."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all five displayed equations, including the three Lorenz equations, logistic map, and Lyapunov separation expression; symbols, parameters, and indices match the source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams; node and edge structure matches the source, with translated labels. There is no executable code. Diagrams were inspected as text, not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Inspected Markdown links and resolved referenced post slugs against repository post bundles. Removed an unrelated Windows executable-path article link attached to the Arabic word for “trajectory/path.” Live URLs were not fetched."
+        }
+      },
+      "summary": "AI proofread the complete ar translation of the chaos-theory article against the Japanese source across all 14 sections, five displayed equations, two Mermaid diagrams, and the conclusion. Removed one unrelated Arabic path link. Duplicate publication-date metadata was removed in this reviewed revision; the article body is unchanged.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native-language editor; native-speaker review may improve idiom and publication polish.",
+        "This was source-alignment review, not independent fact-checking of all historical, mathematical-modeling, climate, medical, or economic claims in the Japanese source.",
+        "Mermaid diagrams were inspected as text but not rendered. No site build, deployment, or public-page check was performed."
+      ]
+    },
+    "post/chaos-theory/index.de.md": {
+      "source": "post/chaos-theory/index.md",
+      "sourceHash": "52111132e5e67f0be48afd67ca2adc65d92c373421827f17ca395c2958e9a3a4",
+      "translationHash": "7a2fb8a5b98c74f09ec1bda7b45f1d3461f3ef33201092a5b07cfc06e30843e5",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all 14 section headings and the complete article structure with the Japanese source, including the butterfly effect, Poincaré/Lorenz context, Lorenz equations, phase space/attractors, logistic map, Lyapunov exponent, fractals, four application areas, predictability, and conclusion. Removed the erroneous duplicate date added by the 2026-09-24 batch update; retained the prior, source-backed publication date. Article text was unchanged."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terminology for nonlinear dynamical systems, deterministic chaos, sensitive dependence on initial conditions, attractor, bifurcation, Lyapunov exponent, fractal, and predictability."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all five displayed equations, including the three Lorenz equations, logistic map, and Lyapunov separation expression; symbols, parameters, and indices match the source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams; node and edge structure matches the source, with translated labels. There is no executable code. Diagrams were inspected as text, not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Inspected Markdown links and resolved referenced post slugs against repository post bundles; no invalid bundle targets were found. Live URLs were not fetched."
+        }
+      },
+      "summary": "AI proofread the complete de translation of the chaos-theory article against the Japanese source across all 14 sections, five displayed equations, two Mermaid diagrams, and the conclusion. Duplicate publication-date metadata was removed in this reviewed revision; the article body is unchanged.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native-language editor; native-speaker review may improve idiom and publication polish.",
+        "This was source-alignment review, not independent fact-checking of all historical, mathematical-modeling, climate, medical, or economic claims in the Japanese source.",
+        "Mermaid diagrams were inspected as text but not rendered. No site build, deployment, or public-page check was performed."
+      ]
+    },
+    "post/chaos-theory/index.en.md": {
+      "source": "post/chaos-theory/index.md",
+      "sourceHash": "52111132e5e67f0be48afd67ca2adc65d92c373421827f17ca395c2958e9a3a4",
+      "translationHash": "b952ce89338ae204d98db5c6c1011b608ee6d92f3eda8b9ab8fefe073970a0fa",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all 14 section headings and the complete article structure with the Japanese source, including the butterfly effect, Poincaré/Lorenz context, Lorenz equations, phase space/attractors, logistic map, Lyapunov exponent, fractals, four application areas, predictability, and conclusion. Removed the erroneous duplicate date added by the 2026-09-24 batch update; retained the prior, source-backed publication date. Article text was unchanged."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terminology for nonlinear dynamical systems, deterministic chaos, sensitive dependence on initial conditions, attractor, bifurcation, Lyapunov exponent, fractal, and predictability."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all five displayed equations, including the three Lorenz equations, logistic map, and Lyapunov separation expression; symbols, parameters, and indices match the source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams; node and edge structure matches the source, with translated labels. There is no executable code. Diagrams were inspected as text, not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Inspected Markdown links and resolved referenced post slugs against repository post bundles; no invalid bundle targets were found. Live URLs were not fetched."
+        }
+      },
+      "summary": "AI proofread the complete en translation of the chaos-theory article against the Japanese source across all 14 sections, five displayed equations, two Mermaid diagrams, and the conclusion. Duplicate publication-date metadata was removed in this reviewed revision; the article body is unchanged.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native-language editor; native-speaker review may improve idiom and publication polish.",
+        "This was source-alignment review, not independent fact-checking of all historical, mathematical-modeling, climate, medical, or economic claims in the Japanese source.",
+        "Mermaid diagrams were inspected as text but not rendered. No site build, deployment, or public-page check was performed."
+      ]
+    },
+    "post/chaos-theory/index.es.md": {
+      "source": "post/chaos-theory/index.md",
+      "sourceHash": "52111132e5e67f0be48afd67ca2adc65d92c373421827f17ca395c2958e9a3a4",
+      "translationHash": "7683cfc4041e60cf22493d84435ef7442217967ec748e48d4c21337aafd4b5c4",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all 14 section headings and the complete article structure with the Japanese source, including the butterfly effect, Poincaré/Lorenz context, Lorenz equations, phase space/attractors, logistic map, Lyapunov exponent, fractals, four application areas, predictability, and conclusion. Removed the erroneous duplicate date added by the 2026-09-24 batch update; retained the prior, source-backed publication date. Article text was unchanged."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terminology for nonlinear dynamical systems, deterministic chaos, sensitive dependence on initial conditions, attractor, bifurcation, Lyapunov exponent, fractal, and predictability."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all five displayed equations, including the three Lorenz equations, logistic map, and Lyapunov separation expression; symbols, parameters, and indices match the source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams; node and edge structure matches the source, with translated labels. There is no executable code. Diagrams were inspected as text, not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Inspected Markdown links and resolved referenced post slugs against repository post bundles; no invalid bundle targets were found. Live URLs were not fetched."
+        }
+      },
+      "summary": "AI proofread the complete es translation of the chaos-theory article against the Japanese source across all 14 sections, five displayed equations, two Mermaid diagrams, and the conclusion. Duplicate publication-date metadata was removed in this reviewed revision; the article body is unchanged.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native-language editor; native-speaker review may improve idiom and publication polish.",
+        "This was source-alignment review, not independent fact-checking of all historical, mathematical-modeling, climate, medical, or economic claims in the Japanese source.",
+        "Mermaid diagrams were inspected as text but not rendered. No site build, deployment, or public-page check was performed."
+      ]
+    },
+    "post/chaos-theory/index.fr.md": {
+      "source": "post/chaos-theory/index.md",
+      "sourceHash": "52111132e5e67f0be48afd67ca2adc65d92c373421827f17ca395c2958e9a3a4",
+      "translationHash": "6ea09d9273dbd3535f5c35d84d3b81d602bddc962b4dc9fb56ec91a789b4c55f",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all 14 section headings and the complete article structure with the Japanese source, including the butterfly effect, Poincaré/Lorenz context, Lorenz equations, phase space/attractors, logistic map, Lyapunov exponent, fractals, four application areas, predictability, and conclusion. Removed the erroneous duplicate date added by the 2026-09-24 batch update; retained the prior, source-backed publication date. Article text was unchanged."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terminology for nonlinear dynamical systems, deterministic chaos, sensitive dependence on initial conditions, attractor, bifurcation, Lyapunov exponent, fractal, and predictability."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all five displayed equations, including the three Lorenz equations, logistic map, and Lyapunov separation expression; symbols, parameters, and indices match the source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams; node and edge structure matches the source, with translated labels. There is no executable code. Diagrams were inspected as text, not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Inspected Markdown links and resolved referenced post slugs against repository post bundles; no invalid bundle targets were found. Live URLs were not fetched."
+        }
+      },
+      "summary": "AI proofread the complete fr translation of the chaos-theory article against the Japanese source across all 14 sections, five displayed equations, two Mermaid diagrams, and the conclusion. Duplicate publication-date metadata was removed in this reviewed revision; the article body is unchanged.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native-language editor; native-speaker review may improve idiom and publication polish.",
+        "This was source-alignment review, not independent fact-checking of all historical, mathematical-modeling, climate, medical, or economic claims in the Japanese source.",
+        "Mermaid diagrams were inspected as text but not rendered. No site build, deployment, or public-page check was performed."
+      ]
+    },
+    "post/chaos-theory/index.hi.md": {
+      "source": "post/chaos-theory/index.md",
+      "sourceHash": "52111132e5e67f0be48afd67ca2adc65d92c373421827f17ca395c2958e9a3a4",
+      "translationHash": "068c75e1c58afa1c6d29d4a73b28bfa01782e3a6cfd7e9a9d409f2a96e8e4c38",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all 14 section headings and the complete article structure with the Japanese source, including the butterfly effect, Poincaré/Lorenz context, Lorenz equations, phase space/attractors, logistic map, Lyapunov exponent, fractals, four application areas, predictability, and conclusion. Removed the erroneous duplicate date added by the 2026-09-24 batch update; retained the prior, source-backed publication date. Article text was unchanged."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terminology for nonlinear dynamical systems, deterministic chaos, sensitive dependence on initial conditions, attractor, bifurcation, Lyapunov exponent, fractal, and predictability."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all five displayed equations, including the three Lorenz equations, logistic map, and Lyapunov separation expression; symbols, parameters, and indices match the source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams; node and edge structure matches the source, with translated labels. There is no executable code. Diagrams were inspected as text, not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Inspected Markdown links and resolved referenced post slugs against repository post bundles; no invalid bundle targets were found. Live URLs were not fetched."
+        }
+      },
+      "summary": "AI proofread the complete hi translation of the chaos-theory article against the Japanese source across all 14 sections, five displayed equations, two Mermaid diagrams, and the conclusion. Duplicate publication-date metadata was removed in this reviewed revision; the article body is unchanged.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native-language editor; native-speaker review may improve idiom and publication polish.",
+        "This was source-alignment review, not independent fact-checking of all historical, mathematical-modeling, climate, medical, or economic claims in the Japanese source.",
+        "Mermaid diagrams were inspected as text but not rendered. No site build, deployment, or public-page check was performed."
+      ]
+    },
+    "post/chaos-theory/index.id.md": {
+      "source": "post/chaos-theory/index.md",
+      "sourceHash": "52111132e5e67f0be48afd67ca2adc65d92c373421827f17ca395c2958e9a3a4",
+      "translationHash": "b3e3e36f19a6b83cb79e43634a83f518e0bc96e059ea52412ad593b1e7a2d9f4",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all 14 section headings and the complete article structure with the Japanese source, including the butterfly effect, Poincaré/Lorenz context, Lorenz equations, phase space/attractors, logistic map, Lyapunov exponent, fractals, four application areas, predictability, and conclusion. Removed the erroneous duplicate date added by the 2026-09-24 batch update; retained the prior, source-backed publication date. Article text was unchanged."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terminology for nonlinear dynamical systems, deterministic chaos, sensitive dependence on initial conditions, attractor, bifurcation, Lyapunov exponent, fractal, and predictability."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all five displayed equations, including the three Lorenz equations, logistic map, and Lyapunov separation expression; symbols, parameters, and indices match the source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams; node and edge structure matches the source, with translated labels. There is no executable code. Diagrams were inspected as text, not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Inspected Markdown links and resolved referenced post slugs against repository post bundles; no invalid bundle targets were found. Live URLs were not fetched."
+        }
+      },
+      "summary": "AI proofread the complete id translation of the chaos-theory article against the Japanese source across all 14 sections, five displayed equations, two Mermaid diagrams, and the conclusion. Duplicate publication-date metadata was removed in this reviewed revision; the article body is unchanged.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native-language editor; native-speaker review may improve idiom and publication polish.",
+        "This was source-alignment review, not independent fact-checking of all historical, mathematical-modeling, climate, medical, or economic claims in the Japanese source.",
+        "Mermaid diagrams were inspected as text but not rendered. No site build, deployment, or public-page check was performed."
+      ]
+    },
+    "post/chaos-theory/index.ko.md": {
+      "source": "post/chaos-theory/index.md",
+      "sourceHash": "52111132e5e67f0be48afd67ca2adc65d92c373421827f17ca395c2958e9a3a4",
+      "translationHash": "3e165762311a1bbd36821b7ff8726dd47c93c76e47be794954172ae3501adb83",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all 14 section headings and the complete article structure with the Japanese source, including the butterfly effect, Poincaré/Lorenz context, Lorenz equations, phase space/attractors, logistic map, Lyapunov exponent, fractals, four application areas, predictability, and conclusion. Removed the erroneous duplicate date added by the 2026-09-24 batch update; retained the prior, source-backed publication date. Article text was unchanged."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terminology for nonlinear dynamical systems, deterministic chaos, sensitive dependence on initial conditions, attractor, bifurcation, Lyapunov exponent, fractal, and predictability."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all five displayed equations, including the three Lorenz equations, logistic map, and Lyapunov separation expression; symbols, parameters, and indices match the source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams; node and edge structure matches the source, with translated labels. There is no executable code. Diagrams were inspected as text, not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Inspected Markdown links and resolved referenced post slugs against repository post bundles; no invalid bundle targets were found. Live URLs were not fetched."
+        }
+      },
+      "summary": "AI proofread the complete ko translation of the chaos-theory article against the Japanese source across all 14 sections, five displayed equations, two Mermaid diagrams, and the conclusion. Duplicate publication-date metadata was removed in this reviewed revision; the article body is unchanged.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native-language editor; native-speaker review may improve idiom and publication polish.",
+        "This was source-alignment review, not independent fact-checking of all historical, mathematical-modeling, climate, medical, or economic claims in the Japanese source.",
+        "Mermaid diagrams were inspected as text but not rendered. No site build, deployment, or public-page check was performed."
+      ]
+    },
+    "post/chaos-theory/index.pt.md": {
+      "source": "post/chaos-theory/index.md",
+      "sourceHash": "52111132e5e67f0be48afd67ca2adc65d92c373421827f17ca395c2958e9a3a4",
+      "translationHash": "8c4c4a7843dae3f9650fc7bba24fd2198cae31ea3559752b7cf12d491d34b3c5",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all 14 section headings and the complete article structure with the Japanese source, including the butterfly effect, Poincaré/Lorenz context, Lorenz equations, phase space/attractors, logistic map, Lyapunov exponent, fractals, four application areas, predictability, and conclusion. Removed the erroneous duplicate date added by the 2026-09-24 batch update; retained the prior, source-backed publication date. Article text was unchanged."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terminology for nonlinear dynamical systems, deterministic chaos, sensitive dependence on initial conditions, attractor, bifurcation, Lyapunov exponent, fractal, and predictability."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all five displayed equations, including the three Lorenz equations, logistic map, and Lyapunov separation expression; symbols, parameters, and indices match the source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams; node and edge structure matches the source, with translated labels. There is no executable code. Diagrams were inspected as text, not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Inspected Markdown links and resolved referenced post slugs against repository post bundles; no invalid bundle targets were found. Live URLs were not fetched."
+        }
+      },
+      "summary": "AI proofread the complete pt translation of the chaos-theory article against the Japanese source across all 14 sections, five displayed equations, two Mermaid diagrams, and the conclusion. Duplicate publication-date metadata was removed in this reviewed revision; the article body is unchanged.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native-language editor; native-speaker review may improve idiom and publication polish.",
+        "This was source-alignment review, not independent fact-checking of all historical, mathematical-modeling, climate, medical, or economic claims in the Japanese source.",
+        "Mermaid diagrams were inspected as text but not rendered. No site build, deployment, or public-page check was performed."
+      ]
+    },
+    "post/chaos-theory/index.ru.md": {
+      "source": "post/chaos-theory/index.md",
+      "sourceHash": "52111132e5e67f0be48afd67ca2adc65d92c373421827f17ca395c2958e9a3a4",
+      "translationHash": "4609195160121f1590e4dbfa33880e3c7de81a5077c55c0a45f818c53db661ee",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all 14 section headings and the complete article structure with the Japanese source, including the butterfly effect, Poincaré/Lorenz context, Lorenz equations, phase space/attractors, logistic map, Lyapunov exponent, fractals, four application areas, predictability, and conclusion. Removed the erroneous duplicate date added by the 2026-09-24 batch update; retained the prior, source-backed publication date. Article text was unchanged."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terminology for nonlinear dynamical systems, deterministic chaos, sensitive dependence on initial conditions, attractor, bifurcation, Lyapunov exponent, fractal, and predictability."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all five displayed equations, including the three Lorenz equations, logistic map, and Lyapunov separation expression; symbols, parameters, and indices match the source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams; node and edge structure matches the source, with translated labels. There is no executable code. Diagrams were inspected as text, not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Inspected Markdown links and resolved referenced post slugs against repository post bundles; no invalid bundle targets were found. Live URLs were not fetched."
+        }
+      },
+      "summary": "AI proofread the complete ru translation of the chaos-theory article against the Japanese source across all 14 sections, five displayed equations, two Mermaid diagrams, and the conclusion. Duplicate publication-date metadata was removed in this reviewed revision; the article body is unchanged.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native-language editor; native-speaker review may improve idiom and publication polish.",
+        "This was source-alignment review, not independent fact-checking of all historical, mathematical-modeling, climate, medical, or economic claims in the Japanese source.",
+        "Mermaid diagrams were inspected as text but not rendered. No site build, deployment, or public-page check was performed."
+      ]
+    },
+    "post/chaos-theory/index.zh-cn.md": {
+      "source": "post/chaos-theory/index.md",
+      "sourceHash": "52111132e5e67f0be48afd67ca2adc65d92c373421827f17ca395c2958e9a3a4",
+      "translationHash": "ca7af65950be13c95abae2bcccb4d486fb20f349978f8dd8f34131ce24bea5f0",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all 14 section headings and the complete article structure with the Japanese source, including the butterfly effect, Poincaré/Lorenz context, Lorenz equations, phase space/attractors, logistic map, Lyapunov exponent, fractals, four application areas, predictability, and conclusion. Removed the erroneous duplicate date added by the 2026-09-24 batch update; retained the prior, source-backed publication date. Article text was unchanged."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terminology for nonlinear dynamical systems, deterministic chaos, sensitive dependence on initial conditions, attractor, bifurcation, Lyapunov exponent, fractal, and predictability."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all five displayed equations, including the three Lorenz equations, logistic map, and Lyapunov separation expression; symbols, parameters, and indices match the source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams; node and edge structure matches the source, with translated labels. There is no executable code. Diagrams were inspected as text, not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Inspected Markdown links and resolved referenced post slugs against repository post bundles; no invalid bundle targets were found. Live URLs were not fetched."
+        }
+      },
+      "summary": "AI proofread the complete zh-cn translation of the chaos-theory article against the Japanese source across all 14 sections, five displayed equations, two Mermaid diagrams, and the conclusion. Duplicate publication-date metadata was removed in this reviewed revision; the article body is unchanged.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native-language editor; native-speaker review may improve idiom and publication polish.",
+        "This was source-alignment review, not independent fact-checking of all historical, mathematical-modeling, climate, medical, or economic claims in the Japanese source.",
+        "Mermaid diagrams were inspected as text but not rendered. No site build, deployment, or public-page check was performed."
+      ]
+    },
+    "post/chaos-theory/index.zh-tw.md": {
+      "source": "post/chaos-theory/index.md",
+      "sourceHash": "52111132e5e67f0be48afd67ca2adc65d92c373421827f17ca395c2958e9a3a4",
+      "translationHash": "eda483fa2082b95e01b47aca6ff34f690c5a440dc10f012f17326828ef17cc7a",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all 14 section headings and the complete article structure with the Japanese source, including the butterfly effect, Poincaré/Lorenz context, Lorenz equations, phase space/attractors, logistic map, Lyapunov exponent, fractals, four application areas, predictability, and conclusion. Removed the erroneous duplicate date added by the 2026-09-24 batch update; retained the prior, source-backed publication date. Article text was unchanged."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terminology for nonlinear dynamical systems, deterministic chaos, sensitive dependence on initial conditions, attractor, bifurcation, Lyapunov exponent, fractal, and predictability."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all five displayed equations, including the three Lorenz equations, logistic map, and Lyapunov separation expression; symbols, parameters, and indices match the source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams; node and edge structure matches the source, with translated labels. There is no executable code. Diagrams were inspected as text, not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Inspected Markdown links and resolved referenced post slugs against repository post bundles; no invalid bundle targets were found. Live URLs were not fetched."
+        }
+      },
+      "summary": "AI proofread the complete zh-tw translation of the chaos-theory article against the Japanese source across all 14 sections, five displayed equations, two Mermaid diagrams, and the conclusion. Duplicate publication-date metadata was removed in this reviewed revision; the article body is unchanged.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native-language editor; native-speaker review may improve idiom and publication polish.",
+        "This was source-alignment review, not independent fact-checking of all historical, mathematical-modeling, climate, medical, or economic claims in the Japanese source.",
+        "Mermaid diagrams were inspected as text but not rendered. No site build, deployment, or public-page check was performed."
+      ]
+    }
+  }
+}

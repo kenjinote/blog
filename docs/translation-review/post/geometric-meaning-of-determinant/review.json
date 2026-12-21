@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/geometric-meaning-of-determinant/index.ar.md": {
+      "source": "post/geometric-meaning-of-determinant/index.md",
+      "sourceHash": "773b12bd866d9c6a795b8cba99e195dbe808f26f1a489f7cf04f73b9ff74f700",
+      "translationHash": "fee78e839e3dc6761ae31881457bf581c3e63502d18d94c86cf2ee3ca3c83653",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版の面積・体積の倍率、向き、特異変換の説明を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "符号付き体積と通常の体積、行列式とヤコビアン行列式を区別。人物紹介への誤リンクを修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "2次元の拡大6倍、剪断1、鏡映−1を再計算。det=0では階数が落ち、2次元の像が点の場合もあると明記。積と逆行列の条件を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。13版の数式と図3件をローカルで表示確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MITの行列式とヤコビアンの講義資料を参照し、ヤコビアン節のリンクを修正。"
+        }
+      },
+      "summary": "体積の絶対値、特異行列の階数と逆変換の条件を明記し、ヤコビアンへのリンクを修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/geometric-meaning-of-determinant/index.de.md": {
+      "source": "post/geometric-meaning-of-determinant/index.md",
+      "sourceHash": "773b12bd866d9c6a795b8cba99e195dbe808f26f1a489f7cf04f73b9ff74f700",
+      "translationHash": "e0c34f4edfcfdebfcb95c254c3502acd077b0064fcbf39da5d8e7b640c79bd3d",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版の面積・体積の倍率、向き、特異変換の説明を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "符号付き体積と通常の体積、行列式とヤコビアン行列式を区別。人物紹介への誤リンクを修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "2次元の拡大6倍、剪断1、鏡映−1を再計算。det=0では階数が落ち、2次元の像が点の場合もあると明記。積と逆行列の条件を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。13版の数式と図3件をローカルで表示確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MITの行列式とヤコビアンの講義資料を参照し、ヤコビアン節のリンクを修正。"
+        }
+      },
+      "summary": "体積の絶対値、特異行列の階数と逆変換の条件を明記し、ヤコビアンへのリンクを修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/geometric-meaning-of-determinant/index.en.md": {
+      "source": "post/geometric-meaning-of-determinant/index.md",
+      "sourceHash": "773b12bd866d9c6a795b8cba99e195dbe808f26f1a489f7cf04f73b9ff74f700",
+      "translationHash": "04145c7679f1562f61aa048b6653f3a5c1be7d08793d20e165c2a707b9aaa184",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版の面積・体積の倍率、向き、特異変換の説明を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "符号付き体積と通常の体積、行列式とヤコビアン行列式を区別。人物紹介への誤リンクを修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "2次元の拡大6倍、剪断1、鏡映−1を再計算。det=0では階数が落ち、2次元の像が点の場合もあると明記。積と逆行列の条件を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。13版の数式と図3件をローカルで表示確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MITの行列式とヤコビアンの講義資料を参照し、ヤコビアン節のリンクを修正。"
+        }
+      },
+      "summary": "体積の絶対値、特異行列の階数と逆変換の条件を明記し、ヤコビアンへのリンクを修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/geometric-meaning-of-determinant/index.es.md": {
+      "source": "post/geometric-meaning-of-determinant/index.md",
+      "sourceHash": "773b12bd866d9c6a795b8cba99e195dbe808f26f1a489f7cf04f73b9ff74f700",
+      "translationHash": "89a0b18a41ecef44bfdacdeb4ae600284b0d1df30d1654ed595346e82a5cece5",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版の面積・体積の倍率、向き、特異変換の説明を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "符号付き体積と通常の体積、行列式とヤコビアン行列式を区別。人物紹介への誤リンクを修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "2次元の拡大6倍、剪断1、鏡映−1を再計算。det=0では階数が落ち、2次元の像が点の場合もあると明記。積と逆行列の条件を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。13版の数式と図3件をローカルで表示確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MITの行列式とヤコビアンの講義資料を参照し、ヤコビアン節のリンクを修正。"
+        }
+      },
+      "summary": "体積の絶対値、特異行列の階数と逆変換の条件を明記し、ヤコビアンへのリンクを修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/geometric-meaning-of-determinant/index.fr.md": {
+      "source": "post/geometric-meaning-of-determinant/index.md",
+      "sourceHash": "773b12bd866d9c6a795b8cba99e195dbe808f26f1a489f7cf04f73b9ff74f700",
+      "translationHash": "1dd883c38694a8c083dcad627b42d5becfc489e3e119383c410ce55bf36272ba",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版の面積・体積の倍率、向き、特異変換の説明を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "符号付き体積と通常の体積、行列式とヤコビアン行列式を区別。人物紹介への誤リンクを修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "2次元の拡大6倍、剪断1、鏡映−1を再計算。det=0では階数が落ち、2次元の像が点の場合もあると明記。積と逆行列の条件を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。13版の数式と図3件をローカルで表示確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MITの行列式とヤコビアンの講義資料を参照し、ヤコビアン節のリンクを修正。"
+        }
+      },
+      "summary": "体積の絶対値、特異行列の階数と逆変換の条件を明記し、ヤコビアンへのリンクを修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/geometric-meaning-of-determinant/index.hi.md": {
+      "source": "post/geometric-meaning-of-determinant/index.md",
+      "sourceHash": "773b12bd866d9c6a795b8cba99e195dbe808f26f1a489f7cf04f73b9ff74f700",
+      "translationHash": "238b002e0fea3aa93a2277cf9417fe62b80d02a7ea8752e74c75a19294ac7501",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版の面積・体積の倍率、向き、特異変換の説明を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "符号付き体積と通常の体積、行列式とヤコビアン行列式を区別。人物紹介への誤リンクを修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "2次元の拡大6倍、剪断1、鏡映−1を再計算。det=0では階数が落ち、2次元の像が点の場合もあると明記。積と逆行列の条件を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。13版の数式と図3件をローカルで表示確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MITの行列式とヤコビアンの講義資料を参照し、ヤコビアン節のリンクを修正。"
+        }
+      },
+      "summary": "体積の絶対値、特異行列の階数と逆変換の条件を明記し、ヤコビアンへのリンクを修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/geometric-meaning-of-determinant/index.id.md": {
+      "source": "post/geometric-meaning-of-determinant/index.md",
+      "sourceHash": "773b12bd866d9c6a795b8cba99e195dbe808f26f1a489f7cf04f73b9ff74f700",
+      "translationHash": "b8ce93e29f6afdebe44e8aac6dc827d98d46c29fe1aac4de71aff82401272a24",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版の面積・体積の倍率、向き、特異変換の説明を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "符号付き体積と通常の体積、行列式とヤコビアン行列式を区別。人物紹介への誤リンクを修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "2次元の拡大6倍、剪断1、鏡映−1を再計算。det=0では階数が落ち、2次元の像が点の場合もあると明記。積と逆行列の条件を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。13版の数式と図3件をローカルで表示確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MITの行列式とヤコビアンの講義資料を参照し、ヤコビアン節のリンクを修正。"
+        }
+      },
+      "summary": "体積の絶対値、特異行列の階数と逆変換の条件を明記し、ヤコビアンへのリンクを修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/geometric-meaning-of-determinant/index.ko.md": {
+      "source": "post/geometric-meaning-of-determinant/index.md",
+      "sourceHash": "773b12bd866d9c6a795b8cba99e195dbe808f26f1a489f7cf04f73b9ff74f700",
+      "translationHash": "393d3978754d1f71b09347a50c3fa23589132dd66a47c928a2d871df08d45b77",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版の面積・体積の倍率、向き、特異変換の説明を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "符号付き体積と通常の体積、行列式とヤコビアン行列式を区別。人物紹介への誤リンクを修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "2次元の拡大6倍、剪断1、鏡映−1を再計算。det=0では階数が落ち、2次元の像が点の場合もあると明記。積と逆行列の条件を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。13版の数式と図3件をローカルで表示確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MITの行列式とヤコビアンの講義資料を参照し、ヤコビアン節のリンクを修正。"
+        }
+      },
+      "summary": "体積の絶対値、特異行列の階数と逆変換の条件を明記し、ヤコビアンへのリンクを修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/geometric-meaning-of-determinant/index.pt.md": {
+      "source": "post/geometric-meaning-of-determinant/index.md",
+      "sourceHash": "773b12bd866d9c6a795b8cba99e195dbe808f26f1a489f7cf04f73b9ff74f700",
+      "translationHash": "5daf4af83fbcb9dd6a182b03e36084a1fa9aca7136e475a2caf2d9e4469e0fa7",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版の面積・体積の倍率、向き、特異変換の説明を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "符号付き体積と通常の体積、行列式とヤコビアン行列式を区別。人物紹介への誤リンクを修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "2次元の拡大6倍、剪断1、鏡映−1を再計算。det=0では階数が落ち、2次元の像が点の場合もあると明記。積と逆行列の条件を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。13版の数式と図3件をローカルで表示確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MITの行列式とヤコビアンの講義資料を参照し、ヤコビアン節のリンクを修正。"
+        }
+      },
+      "summary": "体積の絶対値、特異行列の階数と逆変換の条件を明記し、ヤコビアンへのリンクを修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/geometric-meaning-of-determinant/index.ru.md": {
+      "source": "post/geometric-meaning-of-determinant/index.md",
+      "sourceHash": "773b12bd866d9c6a795b8cba99e195dbe808f26f1a489f7cf04f73b9ff74f700",
+      "translationHash": "ca1ed20c618708824d57e0c4ae5055ec4f65f9ed28c28f5446c5abed7c0b0450",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版の面積・体積の倍率、向き、特異変換の説明を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "符号付き体積と通常の体積、行列式とヤコビアン行列式を区別。人物紹介への誤リンクを修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "2次元の拡大6倍、剪断1、鏡映−1を再計算。det=0では階数が落ち、2次元の像が点の場合もあると明記。積と逆行列の条件を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。13版の数式と図3件をローカルで表示確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MITの行列式とヤコビアンの講義資料を参照し、ヤコビアン節のリンクを修正。"
+        }
+      },
+      "summary": "体積の絶対値、特異行列の階数と逆変換の条件を明記し、ヤコビアンへのリンクを修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/geometric-meaning-of-determinant/index.zh-cn.md": {
+      "source": "post/geometric-meaning-of-determinant/index.md",
+      "sourceHash": "773b12bd866d9c6a795b8cba99e195dbe808f26f1a489f7cf04f73b9ff74f700",
+      "translationHash": "397c9893765e04a609ea72489b4a76fff50040b36be3d35114f53d0a7691e3f4",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版の面積・体積の倍率、向き、特異変換の説明を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "符号付き体積と通常の体積、行列式とヤコビアン行列式を区別。人物紹介への誤リンクを修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "2次元の拡大6倍、剪断1、鏡映−1を再計算。det=0では階数が落ち、2次元の像が点の場合もあると明記。積と逆行列の条件を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。13版の数式と図3件をローカルで表示確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MITの行列式とヤコビアンの講義資料を参照し、ヤコビアン節のリンクを修正。"
+        }
+      },
+      "summary": "体積の絶対値、特異行列の階数と逆変換の条件を明記し、ヤコビアンへのリンクを修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/geometric-meaning-of-determinant/index.zh-tw.md": {
+      "source": "post/geometric-meaning-of-determinant/index.md",
+      "sourceHash": "773b12bd866d9c6a795b8cba99e195dbe808f26f1a489f7cf04f73b9ff74f700",
+      "translationHash": "9ed2c8f7ae21a1fd77943c9be01f1b6e660f767b0db7b4eb7d8eabc32ec867d6",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版の面積・体積の倍率、向き、特異変換の説明を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "符号付き体積と通常の体積、行列式とヤコビアン行列式を区別。人物紹介への誤リンクを修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "2次元の拡大6倍、剪断1、鏡映−1を再計算。det=0では階数が落ち、2次元の像が点の場合もあると明記。積と逆行列の条件を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。13版の数式と図3件をローカルで表示確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MITの行列式とヤコビアンの講義資料を参照し、ヤコビアン節のリンクを修正。"
+        }
+      },
+      "summary": "体積の絶対値、特異行列の階数と逆変換の条件を明記し、ヤコビアンへのリンクを修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    }
+  }
+}

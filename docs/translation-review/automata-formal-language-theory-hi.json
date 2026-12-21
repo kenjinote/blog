@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/automata-formal-language-theory/index.hi.md": {
+      "source": "post/automata-formal-language-theory/index.md",
+      "sourceHash": "ef7154e92e886c82e2a2da81888d1ffa660483d52b602dba8065c2dc969fe782",
+      "translationHash": "cd15875b7e3f1cc512a339f44f24689dd70d9a933051fe97e82974879c01781d",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Corrected Type-0 decidability, hierarchy complexity, semantic-analysis scope, natural-language framing, Turing-machine model, regex execution, left-recursive grammar guidance, syntax highlighting, compiler phases and static-analysis limits; added relevant translated links.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the full Hindi article against Japanese, including definitions, all hierarchy levels, DFA/PDA examples, CFG/BNF, parsing, context-sensitive languages, computability, security and conclusion. Corrected Type-0, semantic-analysis, natural-language, Turing-machine, static-analysis, regex-engine and compiler claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Hindi terminology for formal languages, Kleene star, DFA/NFA, regular/context-free/context-sensitive languages, CFG/BNF, PDA, LBA, recursively enumerable, Turing machine, LL/LR parsing, backtracking and ReDoS."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Both displayed equations match Japanese exactly. Checked domains of a^n b^n and a^n b^n c^n examples; clarified Type-0 recognizability and left recursion."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared two Python programs, three Mermaid diagrams and one BNF block. Executed both Hindi Python examples; all five DFA and four PDA outputs matched expected acceptance results."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all 14 Hindi Markdown links and confirmed every translated target exists. Added contextual cross-references for programming languages, stack, Turing machine, C and OWASP/ReDoS."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native Hindi editor proofread the prose.",
+        "The article is an explanatory overview rather than a fully source-cited academic treatment; theory claims were checked against university course notes and a natural-language grammar survey.",
+        "Isolated Hugo output was checked; no deployment or post-publication verification was performed."
+      ]
+    }
+  }
+}

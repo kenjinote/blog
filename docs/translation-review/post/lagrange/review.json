@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/lagrange/index.ar.md": {
+      "source": "post/lagrange/index.md",
+      "sourceHash": "74b40fcc28bd79880e857f700bb73d62959cb8ee9295fbbcf2557f15e3c761e8",
+      "translationHash": "e9d2a990ea7005d44e508e40b3cb6c2fa61c18630d08b19ad0a10258df7b9961",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の生涯、オイラーとの書簡、ベルリン・パリでの活動、解析力学と数論の記述を照合。MacTutorに基づき系譜、年表、度量衡委員会、解析学教授の記述を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "変分法、一般化座標・速度、ラグランジュ乗数、四平方定理の表現を比較。韓国語の未定係数法という誤訳を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "全版のオイラー＝ラグランジュ方程式と制約付きラグランジアンを照合。作用の停留と極小を区別し、乗数条件の正則性と候補の追加判定を明記。四平方の例を再計算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。Mermaid図を13版で描画し、数式と図のエラー・重複IDがないことをEdgeで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MacTutorとイリノイ大学の乗数法講義を参照。33件の異なるサイト内パスが既存の全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "経歴の不確かな逸話を史料に基づく記述に整理。作用の停留と乗数法の必要条件を明示し、韓国語の用語と数論の箇条書きも修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認と全ページのアクセシビリティ確認は未実施。"
+      ]
+    },
+    "post/lagrange/index.de.md": {
+      "source": "post/lagrange/index.md",
+      "sourceHash": "74b40fcc28bd79880e857f700bb73d62959cb8ee9295fbbcf2557f15e3c761e8",
+      "translationHash": "eed890e157b2866a5c8cf1dc3c70c9da58a26087a495976831ab52ebd6dc5869",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の生涯、オイラーとの書簡、ベルリン・パリでの活動、解析力学と数論の記述を照合。MacTutorに基づき系譜、年表、度量衡委員会、解析学教授の記述を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "変分法、一般化座標・速度、ラグランジュ乗数、四平方定理の表現を比較。韓国語の未定係数法という誤訳を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "全版のオイラー＝ラグランジュ方程式と制約付きラグランジアンを照合。作用の停留と極小を区別し、乗数条件の正則性と候補の追加判定を明記。四平方の例を再計算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。Mermaid図を13版で描画し、数式と図のエラー・重複IDがないことをEdgeで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MacTutorとイリノイ大学の乗数法講義を参照。33件の異なるサイト内パスが既存の全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "経歴の不確かな逸話を史料に基づく記述に整理。作用の停留と乗数法の必要条件を明示し、韓国語の用語と数論の箇条書きも修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認と全ページのアクセシビリティ確認は未実施。"
+      ]
+    },
+    "post/lagrange/index.en.md": {
+      "source": "post/lagrange/index.md",
+      "sourceHash": "74b40fcc28bd79880e857f700bb73d62959cb8ee9295fbbcf2557f15e3c761e8",
+      "translationHash": "de116d0f62c5f035563cf631ff6a2a139211eee483c1e2fa849826fea27016e4",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の生涯、オイラーとの書簡、ベルリン・パリでの活動、解析力学と数論の記述を照合。MacTutorに基づき系譜、年表、度量衡委員会、解析学教授の記述を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "変分法、一般化座標・速度、ラグランジュ乗数、四平方定理の表現を比較。韓国語の未定係数法という誤訳を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "全版のオイラー＝ラグランジュ方程式と制約付きラグランジアンを照合。作用の停留と極小を区別し、乗数条件の正則性と候補の追加判定を明記。四平方の例を再計算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。Mermaid図を13版で描画し、数式と図のエラー・重複IDがないことをEdgeで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MacTutorとイリノイ大学の乗数法講義を参照。33件の異なるサイト内パスが既存の全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "経歴の不確かな逸話を史料に基づく記述に整理。作用の停留と乗数法の必要条件を明示し、韓国語の用語と数論の箇条書きも修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認と全ページのアクセシビリティ確認は未実施。"
+      ]
+    },
+    "post/lagrange/index.es.md": {
+      "source": "post/lagrange/index.md",
+      "sourceHash": "74b40fcc28bd79880e857f700bb73d62959cb8ee9295fbbcf2557f15e3c761e8",
+      "translationHash": "c554deec9cb4f5a5f97d2aa82c25eb6fdda248795b8c8e66b209174f9c3201d5",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の生涯、オイラーとの書簡、ベルリン・パリでの活動、解析力学と数論の記述を照合。MacTutorに基づき系譜、年表、度量衡委員会、解析学教授の記述を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "変分法、一般化座標・速度、ラグランジュ乗数、四平方定理の表現を比較。韓国語の未定係数法という誤訳を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "全版のオイラー＝ラグランジュ方程式と制約付きラグランジアンを照合。作用の停留と極小を区別し、乗数条件の正則性と候補の追加判定を明記。四平方の例を再計算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。Mermaid図を13版で描画し、数式と図のエラー・重複IDがないことをEdgeで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MacTutorとイリノイ大学の乗数法講義を参照。33件の異なるサイト内パスが既存の全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "経歴の不確かな逸話を史料に基づく記述に整理。作用の停留と乗数法の必要条件を明示し、韓国語の用語と数論の箇条書きも修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認と全ページのアクセシビリティ確認は未実施。"
+      ]
+    },
+    "post/lagrange/index.fr.md": {
+      "source": "post/lagrange/index.md",
+      "sourceHash": "74b40fcc28bd79880e857f700bb73d62959cb8ee9295fbbcf2557f15e3c761e8",
+      "translationHash": "28c9b83424f06065e03c6edd93dcf5785e40a85610532b42d4088228e9c9dd97",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の生涯、オイラーとの書簡、ベルリン・パリでの活動、解析力学と数論の記述を照合。MacTutorに基づき系譜、年表、度量衡委員会、解析学教授の記述を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "変分法、一般化座標・速度、ラグランジュ乗数、四平方定理の表現を比較。韓国語の未定係数法という誤訳を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "全版のオイラー＝ラグランジュ方程式と制約付きラグランジアンを照合。作用の停留と極小を区別し、乗数条件の正則性と候補の追加判定を明記。四平方の例を再計算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。Mermaid図を13版で描画し、数式と図のエラー・重複IDがないことをEdgeで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MacTutorとイリノイ大学の乗数法講義を参照。33件の異なるサイト内パスが既存の全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "経歴の不確かな逸話を史料に基づく記述に整理。作用の停留と乗数法の必要条件を明示し、韓国語の用語と数論の箇条書きも修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認と全ページのアクセシビリティ確認は未実施。"
+      ]
+    },
+    "post/lagrange/index.hi.md": {
+      "source": "post/lagrange/index.md",
+      "sourceHash": "74b40fcc28bd79880e857f700bb73d62959cb8ee9295fbbcf2557f15e3c761e8",
+      "translationHash": "aafef5994f60d955864955c8c87c99e77327a95873db4989e3b72f0b01b6305a",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の生涯、オイラーとの書簡、ベルリン・パリでの活動、解析力学と数論の記述を照合。MacTutorに基づき系譜、年表、度量衡委員会、解析学教授の記述を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "変分法、一般化座標・速度、ラグランジュ乗数、四平方定理の表現を比較。韓国語の未定係数法という誤訳を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "全版のオイラー＝ラグランジュ方程式と制約付きラグランジアンを照合。作用の停留と極小を区別し、乗数条件の正則性と候補の追加判定を明記。四平方の例を再計算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。Mermaid図を13版で描画し、数式と図のエラー・重複IDがないことをEdgeで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MacTutorとイリノイ大学の乗数法講義を参照。33件の異なるサイト内パスが既存の全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "経歴の不確かな逸話を史料に基づく記述に整理。作用の停留と乗数法の必要条件を明示し、韓国語の用語と数論の箇条書きも修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認と全ページのアクセシビリティ確認は未実施。"
+      ]
+    },
+    "post/lagrange/index.id.md": {
+      "source": "post/lagrange/index.md",
+      "sourceHash": "74b40fcc28bd79880e857f700bb73d62959cb8ee9295fbbcf2557f15e3c761e8",
+      "translationHash": "2154bf955bfa106266cbb6df246239c86d40fe5b12c59fa2c3fbd46ee5a621e4",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の生涯、オイラーとの書簡、ベルリン・パリでの活動、解析力学と数論の記述を照合。MacTutorに基づき系譜、年表、度量衡委員会、解析学教授の記述を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "変分法、一般化座標・速度、ラグランジュ乗数、四平方定理の表現を比較。韓国語の未定係数法という誤訳を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "全版のオイラー＝ラグランジュ方程式と制約付きラグランジアンを照合。作用の停留と極小を区別し、乗数条件の正則性と候補の追加判定を明記。四平方の例を再計算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。Mermaid図を13版で描画し、数式と図のエラー・重複IDがないことをEdgeで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MacTutorとイリノイ大学の乗数法講義を参照。33件の異なるサイト内パスが既存の全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "経歴の不確かな逸話を史料に基づく記述に整理。作用の停留と乗数法の必要条件を明示し、韓国語の用語と数論の箇条書きも修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認と全ページのアクセシビリティ確認は未実施。"
+      ]
+    },
+    "post/lagrange/index.ko.md": {
+      "source": "post/lagrange/index.md",
+      "sourceHash": "74b40fcc28bd79880e857f700bb73d62959cb8ee9295fbbcf2557f15e3c761e8",
+      "translationHash": "bea2666009bd1a50e2b4706c4dd38e7a1913ccf63cf6e84c5c119cda52b96da5",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の生涯、オイラーとの書簡、ベルリン・パリでの活動、解析力学と数論の記述を照合。MacTutorに基づき系譜、年表、度量衡委員会、解析学教授の記述を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "変分法、一般化座標・速度、ラグランジュ乗数、四平方定理の表現を比較。韓国語の未定係数法という誤訳を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "全版のオイラー＝ラグランジュ方程式と制約付きラグランジアンを照合。作用の停留と極小を区別し、乗数条件の正則性と候補の追加判定を明記。四平方の例を再計算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。Mermaid図を13版で描画し、数式と図のエラー・重複IDがないことをEdgeで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MacTutorとイリノイ大学の乗数法講義を参照。33件の異なるサイト内パスが既存の全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "経歴の不確かな逸話を史料に基づく記述に整理。作用の停留と乗数法の必要条件を明示し、韓国語の用語と数論の箇条書きも修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認と全ページのアクセシビリティ確認は未実施。"
+      ]
+    },
+    "post/lagrange/index.pt.md": {
+      "source": "post/lagrange/index.md",
+      "sourceHash": "74b40fcc28bd79880e857f700bb73d62959cb8ee9295fbbcf2557f15e3c761e8",
+      "translationHash": "f82f1a34c2833781f04db61bc83d2b01a57aca5a07239b490d46a6d3e1408e9f",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の生涯、オイラーとの書簡、ベルリン・パリでの活動、解析力学と数論の記述を照合。MacTutorに基づき系譜、年表、度量衡委員会、解析学教授の記述を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "変分法、一般化座標・速度、ラグランジュ乗数、四平方定理の表現を比較。韓国語の未定係数法という誤訳を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "全版のオイラー＝ラグランジュ方程式と制約付きラグランジアンを照合。作用の停留と極小を区別し、乗数条件の正則性と候補の追加判定を明記。四平方の例を再計算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。Mermaid図を13版で描画し、数式と図のエラー・重複IDがないことをEdgeで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MacTutorとイリノイ大学の乗数法講義を参照。33件の異なるサイト内パスが既存の全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "経歴の不確かな逸話を史料に基づく記述に整理。作用の停留と乗数法の必要条件を明示し、韓国語の用語と数論の箇条書きも修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認と全ページのアクセシビリティ確認は未実施。"
+      ]
+    },
+    "post/lagrange/index.ru.md": {
+      "source": "post/lagrange/index.md",
+      "sourceHash": "74b40fcc28bd79880e857f700bb73d62959cb8ee9295fbbcf2557f15e3c761e8",
+      "translationHash": "e73fada037294da82c9aa6165c4ceb7d25f542857ccdfd8399e9e3d56cf764af",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の生涯、オイラーとの書簡、ベルリン・パリでの活動、解析力学と数論の記述を照合。MacTutorに基づき系譜、年表、度量衡委員会、解析学教授の記述を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "変分法、一般化座標・速度、ラグランジュ乗数、四平方定理の表現を比較。韓国語の未定係数法という誤訳を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "全版のオイラー＝ラグランジュ方程式と制約付きラグランジアンを照合。作用の停留と極小を区別し、乗数条件の正則性と候補の追加判定を明記。四平方の例を再計算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。Mermaid図を13版で描画し、数式と図のエラー・重複IDがないことをEdgeで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MacTutorとイリノイ大学の乗数法講義を参照。33件の異なるサイト内パスが既存の全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "経歴の不確かな逸話を史料に基づく記述に整理。作用の停留と乗数法の必要条件を明示し、韓国語の用語と数論の箇条書きも修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認と全ページのアクセシビリティ確認は未実施。"
+      ]
+    },
+    "post/lagrange/index.zh-cn.md": {
+      "source": "post/lagrange/index.md",
+      "sourceHash": "74b40fcc28bd79880e857f700bb73d62959cb8ee9295fbbcf2557f15e3c761e8",
+      "translationHash": "af5e7392c6c2db6099b83a09dd61afee64791fda59228c3eefee0947752ccbfd",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の生涯、オイラーとの書簡、ベルリン・パリでの活動、解析力学と数論の記述を照合。MacTutorに基づき系譜、年表、度量衡委員会、解析学教授の記述を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "変分法、一般化座標・速度、ラグランジュ乗数、四平方定理の表現を比較。韓国語の未定係数法という誤訳を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "全版のオイラー＝ラグランジュ方程式と制約付きラグランジアンを照合。作用の停留と極小を区別し、乗数条件の正則性と候補の追加判定を明記。四平方の例を再計算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。Mermaid図を13版で描画し、数式と図のエラー・重複IDがないことをEdgeで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MacTutorとイリノイ大学の乗数法講義を参照。33件の異なるサイト内パスが既存の全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "経歴の不確かな逸話を史料に基づく記述に整理。作用の停留と乗数法の必要条件を明示し、韓国語の用語と数論の箇条書きも修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認と全ページのアクセシビリティ確認は未実施。"
+      ]
+    },
+    "post/lagrange/index.zh-tw.md": {
+      "source": "post/lagrange/index.md",
+      "sourceHash": "74b40fcc28bd79880e857f700bb73d62959cb8ee9295fbbcf2557f15e3c761e8",
+      "translationHash": "58e1e9c2bcfe43a44590cea45714811cd6eff742287a3b249cfaa8743f3ce925",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の生涯、オイラーとの書簡、ベルリン・パリでの活動、解析力学と数論の記述を照合。MacTutorに基づき系譜、年表、度量衡委員会、解析学教授の記述を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "変分法、一般化座標・速度、ラグランジュ乗数、四平方定理の表現を比較。韓国語の未定係数法という誤訳を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "全版のオイラー＝ラグランジュ方程式と制約付きラグランジアンを照合。作用の停留と極小を区別し、乗数条件の正則性と候補の追加判定を明記。四平方の例を再計算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。Mermaid図を13版で描画し、数式と図のエラー・重複IDがないことをEdgeで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MacTutorとイリノイ大学の乗数法講義を参照。33件の異なるサイト内パスが既存の全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "経歴の不確かな逸話を史料に基づく記述に整理。作用の停留と乗数法の必要条件を明示し、韓国語の用語と数論の箇条書きも修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認と全ページのアクセシビリティ確認は未実施。"
+      ]
+    }
+  }
+}

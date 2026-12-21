@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-friedrich-nietzsche/index.ko.md": {
+      "source": "post/biography-friedrich-nietzsche/index.md",
+      "sourceHash": "ce311d3dfac5fd711f4a33815e1db50d431d69f89fbe2de04d758ad59270e377",
+      "translationHash": "e17fb2e81f289c586724fd0e806b88d836ab004f48514f8137999d607f7f10e9",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation section by section with the Japanese source, including birth and education chronology, the March 1869 Leipzig doctorate before Basel service, publication chronology, distinctions among the central concepts, uncertainty about the Turin collapse, and posthumous editorial and political reception."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked names, institutions, book titles, academic rank, Apollonian and Dionysian terms, ressentiment, Übermensch, eternal recurrence, amor fati, will to power, and the nuanced account of antisemitism and nationalism."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations or calculations occur in this biography. Reviewed all numerical claims and dates against the source text and cited biographical references."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code occurs. Compared the Mermaid source block node labels and relationships with the article; its browser-rendered appearance was not visually inspected."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified the five bibliography URLs match the Japanese source and appear once in each of the thirteen editions: https://plato.stanford.edu/entries/nietzsche/, https://plato.stanford.edu/entries/nietzsche-life-works/, https://unigeschichte.unibas.ch/fakultaeten-und-faecher/philhist-fakultaet/philosophie/friedrich-nietzsche, https://www.deutsche-biographie.de/gnd118587943.html?language=en, https://doc.nietzschesource.org/en/ekgwb. Persistent live availability was not tested."
+        }
+      },
+      "summary": "Reviewed the complete translation against the exact Japanese revision and aligned chronology, conceptual nuance, posthumous publication history, Mermaid content, and bibliography. Earlier sensational and unsupported assertions were removed where present.",
+      "limitations": [
+        "Reviewer is AI; no independent native-speaker proofreading is claimed.",
+        "This review applies only to the exact Japanese source and translation SHA-256 hashes recorded here.",
+        "Mermaid source was compared, but rendered diagram layout was not separately visually inspected.",
+        "Staged Hugo output will be checked; publication and public-page verification remain pending.",
+        "Bibliography URL parity was verified; persistent live HTTP availability was not established."
+      ]
+    }
+  }
+}

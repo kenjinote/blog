@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/antarctica-ice-sheet-ecosystem-polar-exploration-climate-science/index.id.md": {
+      "source": "post/antarctica-ice-sheet-ecosystem-polar-exploration-climate-science/index.ja.md",
+      "sourceHash": "ed08cf1a246b66542ca45190fd87a095ea7e2c74d13b90c85487c59a3300fd39",
+      "translationHash": "f6517aa199a39a08820c28bc3c022020644d614c2c8b332593a795858cb727fe",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Versi bahasa Indonesia dituntaskan dan dibandingkan dengan sembilan bagian sumber Jepang. Semua 26 judul, delapan persamaan, dan tujuh diagram telah dicocokkan; angka dan topik yang sebelumnya hilang ditambahkan.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Sembilan bagian dan 26 judul diperiksa: struktur lembaran es, aliran, MISI, Vostok, AABW, ekspedisi, inti es, CDW/MICI, dan kesimpulan. Materi dan data yang hilang dipulihkan; skenario MICI dinyatakan sebagai hal yang masih diperdebatkan."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Diperiksa EAIS/WAIS/APIS, Hukum Aliran Glen, SIA, garis landasan, MISI/MICI, es akresi, HSSW, AABW, CDW, VSMOW, siklus Milankovitch, dan Traktat Antarktika."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Delapan persamaan dicocokkan dengan sumber, berikut nilai kunci: setara muka laut 52 m dan 5,3 m, tekanan 40 MPa, 3.750 m es, HSSW −1,9°C dan >34,7 PSU, densitas AABW >27,88 kg/m³ serta penurunan pembentukan regional >30%, durasi inti EPICA/Dome Fuji, dan CO₂."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Tujuh diagram Mermaid diperiksa: pembagian lembaran es, aliran Glen, umpan balik MISI, penampang Vostok, pembentukan AABW, ekspedisi, dan proses inti es. Tidak ada kode yang dapat dieksekusi."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "Sumber Jepang dan terjemahan bahasa Indonesia tidak memiliki tautan Markdown."
+        }
+      },
+      "limitations": [
+        "Peninjauan dilakukan Codex sebagai AI, bukan penyunting manusia berbahasa Indonesia atau ahli glasiologi.",
+        "Klaim ilmiah, iklim, dan sejarah dibandingkan dengan sumber Jepang, tetapi tidak diverifikasi secara independen menggunakan sumber eksternal.",
+        "Situs belum diterbitkan; antrean peninjauan seluruh situs masih berlanjut."
+      ]
+    }
+  }
+}

@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/line-messaging-app-history-features/index.ar.md": {
+      "source": "post/line-messaging-app-history-features/index.md",
+      "sourceHash": "a68565cfef235fd2e062dbad4521ff29216b8755c39eca2339d79db505f87e6a",
+      "translationHash": "b0f7b809e784daed92c05419567d35fbe1d20df077cd325166bff5b9fbfb0b0d",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の起源、スタンプ、サービス展開、技術事例を照合。LINE Payの日本国内での終了日を追記し、利用者数には基準日を付記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ゲートウェイ、非同期I/O、HBase、Redis、Kafka、gRPC、Protocol Buffersの役割を整理。公開事例と説明用の構成図を区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。日付、月間利用者数とその単位を公式資料と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。全13版のMermaid構成例を確認し、Hugo出力をEdgeで開いてSVG描画と重複IDを検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "LINEヤフーの沿革、Creators Market、LINE Pay終了、海外事業資料、LINE技術記事3件を参照。7件のURLがHTTP 200を返すことを確認。"
+        }
+      },
+      "summary": "13版でLINE Payの終了と利用者数の基準日を明記。未確認の接続数や現行構成の断定を除き、公開技術事例と説明用の構成図に整理。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者による校閲は未実施。",
+        "構成図は説明用。現在の本番構成や地域別の全機能は確認できない。",
+        "Mermaidはリポジトリ内のバンドルで描画。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。"
+      ]
+    },
+    "post/line-messaging-app-history-features/index.de.md": {
+      "source": "post/line-messaging-app-history-features/index.md",
+      "sourceHash": "a68565cfef235fd2e062dbad4521ff29216b8755c39eca2339d79db505f87e6a",
+      "translationHash": "29ba9ad77cc79b6cc6837ff72debe2c843e0cd31b1f4cc7bd7786746d5ef8e89",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の起源、スタンプ、サービス展開、技術事例を照合。LINE Payの日本国内での終了日を追記し、利用者数には基準日を付記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ゲートウェイ、非同期I/O、HBase、Redis、Kafka、gRPC、Protocol Buffersの役割を整理。公開事例と説明用の構成図を区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。日付、月間利用者数とその単位を公式資料と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。全13版のMermaid構成例を確認し、Hugo出力をEdgeで開いてSVG描画と重複IDを検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "LINEヤフーの沿革、Creators Market、LINE Pay終了、海外事業資料、LINE技術記事3件を参照。7件のURLがHTTP 200を返すことを確認。"
+        }
+      },
+      "summary": "13版でLINE Payの終了と利用者数の基準日を明記。未確認の接続数や現行構成の断定を除き、公開技術事例と説明用の構成図に整理。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者による校閲は未実施。",
+        "構成図は説明用。現在の本番構成や地域別の全機能は確認できない。",
+        "Mermaidはリポジトリ内のバンドルで描画。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。"
+      ]
+    },
+    "post/line-messaging-app-history-features/index.en.md": {
+      "source": "post/line-messaging-app-history-features/index.md",
+      "sourceHash": "a68565cfef235fd2e062dbad4521ff29216b8755c39eca2339d79db505f87e6a",
+      "translationHash": "8ba60ea780e8163ad3132803f9fcd50338020d526f7e3733748db61f35ab05b5",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の起源、スタンプ、サービス展開、技術事例を照合。LINE Payの日本国内での終了日を追記し、利用者数には基準日を付記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ゲートウェイ、非同期I/O、HBase、Redis、Kafka、gRPC、Protocol Buffersの役割を整理。公開事例と説明用の構成図を区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。日付、月間利用者数とその単位を公式資料と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。全13版のMermaid構成例を確認し、Hugo出力をEdgeで開いてSVG描画と重複IDを検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "LINEヤフーの沿革、Creators Market、LINE Pay終了、海外事業資料、LINE技術記事3件を参照。7件のURLがHTTP 200を返すことを確認。"
+        }
+      },
+      "summary": "13版でLINE Payの終了と利用者数の基準日を明記。未確認の接続数や現行構成の断定を除き、公開技術事例と説明用の構成図に整理。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者による校閲は未実施。",
+        "構成図は説明用。現在の本番構成や地域別の全機能は確認できない。",
+        "Mermaidはリポジトリ内のバンドルで描画。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。"
+      ]
+    },
+    "post/line-messaging-app-history-features/index.es.md": {
+      "source": "post/line-messaging-app-history-features/index.md",
+      "sourceHash": "a68565cfef235fd2e062dbad4521ff29216b8755c39eca2339d79db505f87e6a",
+      "translationHash": "4b3482b0223e605416bb4d573606af060423f31601ec5f29fcc72d87345903e7",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の起源、スタンプ、サービス展開、技術事例を照合。LINE Payの日本国内での終了日を追記し、利用者数には基準日を付記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ゲートウェイ、非同期I/O、HBase、Redis、Kafka、gRPC、Protocol Buffersの役割を整理。公開事例と説明用の構成図を区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。日付、月間利用者数とその単位を公式資料と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。全13版のMermaid構成例を確認し、Hugo出力をEdgeで開いてSVG描画と重複IDを検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "LINEヤフーの沿革、Creators Market、LINE Pay終了、海外事業資料、LINE技術記事3件を参照。7件のURLがHTTP 200を返すことを確認。"
+        }
+      },
+      "summary": "13版でLINE Payの終了と利用者数の基準日を明記。未確認の接続数や現行構成の断定を除き、公開技術事例と説明用の構成図に整理。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者による校閲は未実施。",
+        "構成図は説明用。現在の本番構成や地域別の全機能は確認できない。",
+        "Mermaidはリポジトリ内のバンドルで描画。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。"
+      ]
+    },
+    "post/line-messaging-app-history-features/index.fr.md": {
+      "source": "post/line-messaging-app-history-features/index.md",
+      "sourceHash": "a68565cfef235fd2e062dbad4521ff29216b8755c39eca2339d79db505f87e6a",
+      "translationHash": "cedb94ff78778a505bed72a28ac5c14da0935e56733b168d52368672a3c19233",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の起源、スタンプ、サービス展開、技術事例を照合。LINE Payの日本国内での終了日を追記し、利用者数には基準日を付記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ゲートウェイ、非同期I/O、HBase、Redis、Kafka、gRPC、Protocol Buffersの役割を整理。公開事例と説明用の構成図を区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。日付、月間利用者数とその単位を公式資料と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。全13版のMermaid構成例を確認し、Hugo出力をEdgeで開いてSVG描画と重複IDを検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "LINEヤフーの沿革、Creators Market、LINE Pay終了、海外事業資料、LINE技術記事3件を参照。7件のURLがHTTP 200を返すことを確認。"
+        }
+      },
+      "summary": "13版でLINE Payの終了と利用者数の基準日を明記。未確認の接続数や現行構成の断定を除き、公開技術事例と説明用の構成図に整理。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者による校閲は未実施。",
+        "構成図は説明用。現在の本番構成や地域別の全機能は確認できない。",
+        "Mermaidはリポジトリ内のバンドルで描画。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。"
+      ]
+    },
+    "post/line-messaging-app-history-features/index.hi.md": {
+      "source": "post/line-messaging-app-history-features/index.md",
+      "sourceHash": "a68565cfef235fd2e062dbad4521ff29216b8755c39eca2339d79db505f87e6a",
+      "translationHash": "4f5d3962a2592a42db725d0801fece795cee7e3f1c0c413179a7e1a04500ae6b",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の起源、スタンプ、サービス展開、技術事例を照合。LINE Payの日本国内での終了日を追記し、利用者数には基準日を付記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ゲートウェイ、非同期I/O、HBase、Redis、Kafka、gRPC、Protocol Buffersの役割を整理。公開事例と説明用の構成図を区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。日付、月間利用者数とその単位を公式資料と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。全13版のMermaid構成例を確認し、Hugo出力をEdgeで開いてSVG描画と重複IDを検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "LINEヤフーの沿革、Creators Market、LINE Pay終了、海外事業資料、LINE技術記事3件を参照。7件のURLがHTTP 200を返すことを確認。"
+        }
+      },
+      "summary": "13版でLINE Payの終了と利用者数の基準日を明記。未確認の接続数や現行構成の断定を除き、公開技術事例と説明用の構成図に整理。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者による校閲は未実施。",
+        "構成図は説明用。現在の本番構成や地域別の全機能は確認できない。",
+        "Mermaidはリポジトリ内のバンドルで描画。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。"
+      ]
+    },
+    "post/line-messaging-app-history-features/index.id.md": {
+      "source": "post/line-messaging-app-history-features/index.md",
+      "sourceHash": "a68565cfef235fd2e062dbad4521ff29216b8755c39eca2339d79db505f87e6a",
+      "translationHash": "93b473fdf4bfa3fa556d20c0799d331bed1386b5dda7cafa8debe66153e3818f",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の起源、スタンプ、サービス展開、技術事例を照合。LINE Payの日本国内での終了日を追記し、利用者数には基準日を付記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ゲートウェイ、非同期I/O、HBase、Redis、Kafka、gRPC、Protocol Buffersの役割を整理。公開事例と説明用の構成図を区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。日付、月間利用者数とその単位を公式資料と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。全13版のMermaid構成例を確認し、Hugo出力をEdgeで開いてSVG描画と重複IDを検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "LINEヤフーの沿革、Creators Market、LINE Pay終了、海外事業資料、LINE技術記事3件を参照。7件のURLがHTTP 200を返すことを確認。"
+        }
+      },
+      "summary": "13版でLINE Payの終了と利用者数の基準日を明記。未確認の接続数や現行構成の断定を除き、公開技術事例と説明用の構成図に整理。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者による校閲は未実施。",
+        "構成図は説明用。現在の本番構成や地域別の全機能は確認できない。",
+        "Mermaidはリポジトリ内のバンドルで描画。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。"
+      ]
+    },
+    "post/line-messaging-app-history-features/index.ko.md": {
+      "source": "post/line-messaging-app-history-features/index.md",
+      "sourceHash": "a68565cfef235fd2e062dbad4521ff29216b8755c39eca2339d79db505f87e6a",
+      "translationHash": "4579ba977baea7331ba9fad6dd72d2a90a871aa1329fc820b41aff7c81c1142f",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の起源、スタンプ、サービス展開、技術事例を照合。LINE Payの日本国内での終了日を追記し、利用者数には基準日を付記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ゲートウェイ、非同期I/O、HBase、Redis、Kafka、gRPC、Protocol Buffersの役割を整理。公開事例と説明用の構成図を区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。日付、月間利用者数とその単位を公式資料と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。全13版のMermaid構成例を確認し、Hugo出力をEdgeで開いてSVG描画と重複IDを検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "LINEヤフーの沿革、Creators Market、LINE Pay終了、海外事業資料、LINE技術記事3件を参照。7件のURLがHTTP 200を返すことを確認。"
+        }
+      },
+      "summary": "13版でLINE Payの終了と利用者数の基準日を明記。未確認の接続数や現行構成の断定を除き、公開技術事例と説明用の構成図に整理。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者による校閲は未実施。",
+        "構成図は説明用。現在の本番構成や地域別の全機能は確認できない。",
+        "Mermaidはリポジトリ内のバンドルで描画。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。"
+      ]
+    },
+    "post/line-messaging-app-history-features/index.pt.md": {
+      "source": "post/line-messaging-app-history-features/index.md",
+      "sourceHash": "a68565cfef235fd2e062dbad4521ff29216b8755c39eca2339d79db505f87e6a",
+      "translationHash": "e4e4ab136fc596fb99a036adda27c8fbb87620a5051d157ac2dfcff076c86c29",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の起源、スタンプ、サービス展開、技術事例を照合。LINE Payの日本国内での終了日を追記し、利用者数には基準日を付記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ゲートウェイ、非同期I/O、HBase、Redis、Kafka、gRPC、Protocol Buffersの役割を整理。公開事例と説明用の構成図を区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。日付、月間利用者数とその単位を公式資料と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。全13版のMermaid構成例を確認し、Hugo出力をEdgeで開いてSVG描画と重複IDを検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "LINEヤフーの沿革、Creators Market、LINE Pay終了、海外事業資料、LINE技術記事3件を参照。7件のURLがHTTP 200を返すことを確認。"
+        }
+      },
+      "summary": "13版でLINE Payの終了と利用者数の基準日を明記。未確認の接続数や現行構成の断定を除き、公開技術事例と説明用の構成図に整理。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者による校閲は未実施。",
+        "構成図は説明用。現在の本番構成や地域別の全機能は確認できない。",
+        "Mermaidはリポジトリ内のバンドルで描画。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。"
+      ]
+    },
+    "post/line-messaging-app-history-features/index.ru.md": {
+      "source": "post/line-messaging-app-history-features/index.md",
+      "sourceHash": "a68565cfef235fd2e062dbad4521ff29216b8755c39eca2339d79db505f87e6a",
+      "translationHash": "75ea8df268528624f4da138eab00bd0ed451de8f82311a61bc411d4cab068c0d",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の起源、スタンプ、サービス展開、技術事例を照合。LINE Payの日本国内での終了日を追記し、利用者数には基準日を付記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ゲートウェイ、非同期I/O、HBase、Redis、Kafka、gRPC、Protocol Buffersの役割を整理。公開事例と説明用の構成図を区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。日付、月間利用者数とその単位を公式資料と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。全13版のMermaid構成例を確認し、Hugo出力をEdgeで開いてSVG描画と重複IDを検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "LINEヤフーの沿革、Creators Market、LINE Pay終了、海外事業資料、LINE技術記事3件を参照。7件のURLがHTTP 200を返すことを確認。"
+        }
+      },
+      "summary": "13版でLINE Payの終了と利用者数の基準日を明記。未確認の接続数や現行構成の断定を除き、公開技術事例と説明用の構成図に整理。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者による校閲は未実施。",
+        "構成図は説明用。現在の本番構成や地域別の全機能は確認できない。",
+        "Mermaidはリポジトリ内のバンドルで描画。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。"
+      ]
+    },
+    "post/line-messaging-app-history-features/index.zh-cn.md": {
+      "source": "post/line-messaging-app-history-features/index.md",
+      "sourceHash": "a68565cfef235fd2e062dbad4521ff29216b8755c39eca2339d79db505f87e6a",
+      "translationHash": "75d7226c8b448bbb97131dce585d445e930a41ba0ff205601efa420943df93e4",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の起源、スタンプ、サービス展開、技術事例を照合。LINE Payの日本国内での終了日を追記し、利用者数には基準日を付記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ゲートウェイ、非同期I/O、HBase、Redis、Kafka、gRPC、Protocol Buffersの役割を整理。公開事例と説明用の構成図を区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。日付、月間利用者数とその単位を公式資料と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。全13版のMermaid構成例を確認し、Hugo出力をEdgeで開いてSVG描画と重複IDを検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "LINEヤフーの沿革、Creators Market、LINE Pay終了、海外事業資料、LINE技術記事3件を参照。7件のURLがHTTP 200を返すことを確認。"
+        }
+      },
+      "summary": "13版でLINE Payの終了と利用者数の基準日を明記。未確認の接続数や現行構成の断定を除き、公開技術事例と説明用の構成図に整理。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者による校閲は未実施。",
+        "構成図は説明用。現在の本番構成や地域別の全機能は確認できない。",
+        "Mermaidはリポジトリ内のバンドルで描画。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。"
+      ]
+    },
+    "post/line-messaging-app-history-features/index.zh-tw.md": {
+      "source": "post/line-messaging-app-history-features/index.md",
+      "sourceHash": "a68565cfef235fd2e062dbad4521ff29216b8755c39eca2339d79db505f87e6a",
+      "translationHash": "b78206e0677d74ff608f86712a8b1b0854ed8803338036b0aa3b6149e1af6f42",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の起源、スタンプ、サービス展開、技術事例を照合。LINE Payの日本国内での終了日を追記し、利用者数には基準日を付記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ゲートウェイ、非同期I/O、HBase、Redis、Kafka、gRPC、Protocol Buffersの役割を整理。公開事例と説明用の構成図を区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。日付、月間利用者数とその単位を公式資料と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。全13版のMermaid構成例を確認し、Hugo出力をEdgeで開いてSVG描画と重複IDを検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "LINEヤフーの沿革、Creators Market、LINE Pay終了、海外事業資料、LINE技術記事3件を参照。7件のURLがHTTP 200を返すことを確認。"
+        }
+      },
+      "summary": "13版でLINE Payの終了と利用者数の基準日を明記。未確認の接続数や現行構成の断定を除き、公開技術事例と説明用の構成図に整理。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者による校閲は未実施。",
+        "構成図は説明用。現在の本番構成や地域別の全機能は確認できない。",
+        "Mermaidはリポジトリ内のバンドルで描画。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。"
+      ]
+    }
+  }
+}

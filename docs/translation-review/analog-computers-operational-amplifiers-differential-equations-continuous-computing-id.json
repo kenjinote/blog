@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/analog-computers-operational-amplifiers-differential-equations-continuous-computing/index.id.md": {
+      "source": "post/analog-computers-operational-amplifiers-differential-equations-continuous-computing/index.ja.md",
+      "sourceHash": "1efc7e026408df4db6d2b2d8825ae8807522f5504846e8c52bfd1534bc8f3451",
+      "translationHash": "1b38e7da58f18d963cebe1e925e4c1c70c4520abd028c000978ebf8c74f16072",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Terjemahan bahasa Indonesia dibandingkan dengan sumber Jepang di seluruh bagian. Materi presisi/derau, komputer hibrida Apollo, komputasi analog modern, kesimpulan, dan diagram crossbar dilengkapi.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Delapan bab dan 20 judul dibandingkan: sejarah komputasi mekanis, Op-Amp, metode Bootstrap Kelvin, scaling, derau/presisi, komputer hibrida Apollo, AI/komputasi dalam memori/fotonika/neuromorfik, serta kesimpulan. Versi awal merangkum Apollo dalam satu kalimat dan menggabungkan bagian modern; struktur dan penjelasan penting yang hilang telah dipulihkan."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Istilah integrator, virtual ground, umpan balik Bootstrap, penskalaan amplitudo/waktu, derau Johnson-Nyquist dan shot, hanyutan offset, ENOB, komputer hibrida, bottleneck von Neumann, crossbar memristor, fotonika, chip neuromorfik, Neural ODE, dan mesin Ising diperiksa dalam konteks bahasa Indonesia; singkatan Inggris disertakan saat berguna."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Hubungan integral mekanis, gain/virtual ground Op-Amp, penjumlah dan integrator, osilator teredam dan kondisi awal, turunan orde tertinggi, identitas quarter-square, derau termal/shot, drift integrator, ENOB/SNR dan biaya presisi, MVM, hukum Ohm dan penjumlahan arus Kirchhoff diperiksa. Sumber memiliki 13 blok display math, terjemahan 8; rumus lain tampil inline. Tidak ditemukan relasi atau koefisien sumber yang hilang."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Tiga diagram Mermaid diperiksa: komputer mekanis, rangkaian Bootstrap, dan crossbar; bentuknya 18/8/6, 8/1/7, dan 8/4/3 (baris/node/sisi). Diagram crossbar yang hilang ditambahkan. Tidak ada kode yang dapat dieksekusi."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "Sumber Jepang dan terjemahan Indonesia tidak memuat hyperlink Markdown atau bibliografi."
+        }
+      },
+      "limitations": [
+        "Proofreading dilakukan oleh Codex sebagai AI; bukan pengganti penyunting manusia penutur asli atau persetujuan pakar komputasi analog.",
+        "Klaim sejarah dan sains tanpa rujukan dibandingkan dengan sumber, tetapi tidak diperiksa secara independen terhadap sumber eksternal.",
+        "Build produksi Hugo dan validasi multibahasa berhasil: 338 halaman, hreflang unik dan timbal balik, serta URL sidebar cocok. Situs belum dipublikasikan atau diperiksa secara langsung; satu bahasa artikel ini selesai setelah pencatatan dan antrean artikel lain masih terbuka."
+      ]
+    }
+  }
+}

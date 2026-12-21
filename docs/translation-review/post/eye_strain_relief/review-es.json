@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/eye_strain_relief/index.es.md": {
+      "reviewKind": "ai",
+      "source": "post/eye_strain_relief/index.md",
+      "sourceHash": "853c55acea4fffa4e974c1c228e0b47d241f329714cde38a0780db6ff5964c0c",
+      "translationHash": "c9d39c691ec6c3cd81c05b1870527bbd06351bc02390597686744dfa4e363431",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "スペイン語版全文を改訂後の日本語原文と節ごとに照合。症状と要因、ブルーライト、色収差、近見、PWM、リフレッシュレート、コントラスト、色管理、夜間設定、照明、E-Ink、姿勢、休憩、結論を比較し、根拠のない因果・健康効果の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "fatiga visual digital/CVS、aberración cromática、acomodación、PWM/modulación temporal、perfil ICC、E-Ink、regla 20-20-20の語を照合し、見出し・タイトルを含めて誇張表現を改めた。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Planck-Einstein光子エネルギー、Cauchy分散近似、A≈1/dの概算、PWMデューティ比モデル、tanθ=h/dおよび60 cm/15°の計算を確認。不要なWeber–Fechner式は削除。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "Tkinterの任意休憩リマインダーを確認し、after/mainloopを使う非ブロッキング例に修正。近見要因図、色設定図、照明調整図のMermaid 3点を原文と照合。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "スペイン語Cauchy内部記事の存在を確認。AAO、Cochrane、欧州委員会SCHEER、OSHA、AOAの5資料と本文の主張の対応を照合。外部URL全件の到達性と生成HTMLのクリック動作は未確認。"
+        }
+      },
+      "summary": "改訂後の日本語原文との全文比較で、ブルーライトによる酸化損傷、色収差による焦点ずれ、近見での筋肉のけいれん、低周波PWMによる吐き気、120Hz以上での疲労軽減などの断定を修正。架空の原因割合・発光スペクトル図を置き換え、色設定、夜間利用、ScreenBar、E-Ink、姿勢、休憩とPythonコードを更新し、根拠資料5件を追加。",
+      "limitations": [
+        "校閲担当はCodex (AI)。スペイン語母語話者による編集校閲は未実施。",
+        "全外部URLの到達性、生成HTML上の図・リンク動作、ビルド、公開、公開後確認は未完了。"
+      ]
+    }
+  }
+}

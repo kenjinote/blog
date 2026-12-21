@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-martin-luther-king-jr/index.ko.md": {
+      "source": "post/biography-martin-luther-king-jr/index.md",
+      "sourceHash": "8d97ddee866608ceb11de94b59b584cade76afd3d3affa9bb28d7074c6beb4c0",
+      "translationHash": "a5918b49c136a5c9542370fd0bafaf4d354e3af6d44046a1e2fec61ead078c43",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared complete prose and the full Mermaid chronology with Japanese, including dates, educational history, Montgomery boycott, Washington speech, legislative outcomes, Nobel Prize and later legacy."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Jim Crow laws, nonviolent direct action/resistance, civil disobedience, Beloved Community, Montgomery Bus Boycott, March on Washington, SCLC, Civil Rights Act, Voting Rights Act and Black Lives Matter."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations, formulas or mathematical derivations appear; dates, durations, crowd estimate and ages were checked as prose details against Japanese."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The article contains one conceptual Mermaid chronology and no executable code."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The Japanese source and all 12 translations contain no Markdown links. Two unrelated Arabic links to a Windows file-path tutorial were removed."
+        }
+      },
+      "summary": "Compared the entire translation, quotations, key civil-rights terminology, numerical details and conceptual timeline with Japanese. Removed the duplicate date from all editions, completed truncated descriptions in eight languages, corrected French “children” to “young children” rather than “grandchildren,” corrected the Russian name for the Montgomery bus boycott, and removed two unrelated Arabic links.",
+      "limitations": [
+        "AI-only translation review; no native-speaker, professional translator, or civil-rights historian independently reviewed the translations.",
+        "Historical claims in the Japanese source were compared for translation fidelity, not independently fact-checked.",
+        "Public rendering and post-publication verification remain pending; isolated Hugo staging build passed."
+      ]
+    }
+  }
+}

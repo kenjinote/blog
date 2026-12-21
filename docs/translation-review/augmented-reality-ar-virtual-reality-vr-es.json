@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/augmented-reality-ar-virtual-reality-vr/index.es.md": {
+      "source": "post/augmented-reality-ar-virtual-reality-vr/index.md",
+      "sourceHash": "3f631f2ad3e44059a72cf26855e767056368b4c8b79e8560cbe44aa4d3f93108",
+      "translationHash": "7be84df53b839b69855a8d0ec8bae6feebc9c4cac9016f7e93eb79def092dd67",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Reviewed the Spanish article against Japanese and corrected overstatements in stereo-rendering cost, latency thresholds, timewarp, LiDAR/SLAM, foveated rendering, VRS, eye-tracking timing, and guaranteed performance gains. Section structure and both diagrams match.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the introduction, four technical sections, both diagrams, and conclusion. Preserved binocular disparity, stereo rendering, motion-to-photon latency, ATW/ASW, SLAM sensor fusion, and foveated rendering; qualified effects that depend on hardware, scene, or user."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Spanish terms for disparidad binocular, renderizado estéreo, latencia Motion-to-Photon, sistema vestibular, ATW, ASW, SLAM visual-inercial, IMU, LiDAR, renderizado foveado, seguimiento ocular, and Variable Rate Shading."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "Neither source nor Spanish article contains displayed equations or mathematical derivations; numerical and performance claims were reviewed and qualified."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "Neither source nor Spanish article contains executable code. The two Mermaid diagrams were reviewed under links."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared the stereo-rendering and SLAM Mermaid diagrams; both preserve the source flow. Neither article body contains Markdown hyperlinks."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native Spanish editor proofread the prose.",
+        "Hardware behavior and vendor examples were compared with the Japanese source but not independently verified against current primary documentation.",
+        "No deployment or post-publication verification was performed."
+      ]
+    }
+  }
+}

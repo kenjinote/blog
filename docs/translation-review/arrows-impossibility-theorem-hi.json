@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/arrows-impossibility-theorem/index.hi.md": {
+      "source": "post/arrows-impossibility-theorem/index.md",
+      "sourceHash": "805d0da79e557003f3d113bb79a744aa62f82c293e938cf505f3d294f901882c",
+      "translationHash": "ba26c264c523c852c69869d023b5a267fa9267fcf1cac86c602e9bc787df4331",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Reviewed the Hindi translation against the Japanese source, including all four fairness conditions, Condorcet and Borda examples, formal definitions, equations, diagrams, and links. Removed an unrelated paint.net link accidentally embedded in a Hindi word, corrected the voter threshold, and standardized mathematical terminology. Duplicate publication-date metadata was removed in this reviewed revision; the article body is unchanged.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the introduction, six second-level sections, seven subsections, examples, and conclusion; the complete source structure is present. Removed the erroneous duplicate date added by the 2026-09-24 batch update; retained the prior, source-backed publication date. Article text was unchanged."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Hindi terms for social welfare function (सामाजिक कल्याण फलन), unrestricted domain, Pareto unanimity, independence from irrelevant alternatives, non-dictatorship, Condorcet paradox, and Borda count."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 94 math delimiters, the theorem threshold (at least two voters and three alternatives), preference-profile statements, logical conditions, and both Borda calculations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all three Mermaid diagrams for fairness conditions, the Condorcet cycle, and the theorem's logical consequence. No executable code occurs."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all seven Hindi-route Markdown links; removed an unrelated paint.net route that had split the word for 'fair' in the theorem summary."
+        }
+      },
+      "limitations": [
+        "AI review by Codex, not human proofreading; a native Hindi mathematics editor may refine terminology and prose.",
+        "The voter threshold was checked against the formal statement in the Japanese source and a formal proof for two individuals and three alternatives; other historical claims were compared with the supplied source, not independently fact-checked.",
+        "This is locale 6 of 12 for the article; 6 locales remain. Publication verification is pending; no deployment was performed."
+      ]
+    }
+  }
+}

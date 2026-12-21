@@ -1,0 +1,455 @@
+{
+  "version": 1,
+  "article": "post/wxWidgets を使ったサンプル/index.md",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "Codex (AI)",
+  "sourceHash": "253f394f6ce68b8b7c1f9008bcd897d74e2da9b0519769e5b864745cc233f98f",
+  "translations": [
+    "post/wxWidgets を使ったサンプル/index.ar.md",
+    "post/wxWidgets を使ったサンプル/index.de.md",
+    "post/wxWidgets を使ったサンプル/index.en.md",
+    "post/wxWidgets を使ったサンプル/index.es.md",
+    "post/wxWidgets を使ったサンプル/index.fr.md",
+    "post/wxWidgets を使ったサンプル/index.hi.md",
+    "post/wxWidgets を使ったサンプル/index.id.md",
+    "post/wxWidgets を使ったサンプル/index.ko.md",
+    "post/wxWidgets を使ったサンプル/index.pt.md",
+    "post/wxWidgets を使ったサンプル/index.ru.md",
+    "post/wxWidgets を使ったサンプル/index.zh-cn.md",
+    "post/wxWidgets を使ったサンプル/index.zh-tw.md"
+  ],
+  "reviews": {
+    "post/wxWidgets を使ったサンプル/index.ar.md": {
+      "source": "post/wxWidgets を使ったサンプル/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "253f394f6ce68b8b7c1f9008bcd897d74e2da9b0519769e5b864745cc233f98f",
+      "translationHash": "24bac710e675e94888267dca3d98fb59447e9057d2607393e0ec9e4747a0574f",
+      "reviewKind": "ai",
+      "summary": "原文と翻訳全体を照合。プラットフォーム範囲を公式仕様に合わせ、手順のwxWidgets版を明記し、wxButtonイベントをBindに更新。画像代替テキストと公式参照リンクを整えた。",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "導入、インストール、ビルド、サンプル動作説明を原文と照合。Android/iOSの対応範囲を公式一覧・ロードマップの説明に整合させた。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "wxWidgetsの名称、デスクトップポート、Visual Studio設定、リリース番号、パスを各言語で確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数値計算の説明は含まれない。バージョン番号と設定値は照合済み。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のC++例を照合し同一であること、3ボタンのwxEVT_BUTTON Bind、メニューBind、ハンドラー参照を確認。コンパイル・実行は未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "リンクのURLと本文上の参照関係を確認し、公式ダウンロード、対応プラットフォーム、ロードマップを追加。外部リンクの到達性はこの記録で保証しない。"
+        }
+      },
+      "limitations": [
+        "CodexによるAI校閲であり、各言語の母語話者による校閲ではない。",
+        "コンパイル、実行、画像のブラウザー表示、公開後の確認は未実施。",
+        "外部リンクはURLと文脈を確認したが、全リンクのHTTP到達性は記録していない。"
+      ]
+    },
+    "post/wxWidgets を使ったサンプル/index.de.md": {
+      "source": "post/wxWidgets を使ったサンプル/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "253f394f6ce68b8b7c1f9008bcd897d74e2da9b0519769e5b864745cc233f98f",
+      "translationHash": "3306aaa7f14f1037e6dedb889c31cf3b0a6481ce9a1e42d0aa7f87ebae51c612",
+      "reviewKind": "ai",
+      "summary": "原文と翻訳全体を照合。プラットフォーム範囲を公式仕様に合わせ、手順のwxWidgets版を明記し、wxButtonイベントをBindに更新。画像代替テキストと公式参照リンクを整えた。",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "導入、インストール、ビルド、サンプル動作説明を原文と照合。Android/iOSの対応範囲を公式一覧・ロードマップの説明に整合させた。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "wxWidgetsの名称、デスクトップポート、Visual Studio設定、リリース番号、パスを各言語で確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数値計算の説明は含まれない。バージョン番号と設定値は照合済み。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のC++例を照合し同一であること、3ボタンのwxEVT_BUTTON Bind、メニューBind、ハンドラー参照を確認。コンパイル・実行は未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "リンクのURLと本文上の参照関係を確認し、公式ダウンロード、対応プラットフォーム、ロードマップを追加。外部リンクの到達性はこの記録で保証しない。"
+        }
+      },
+      "limitations": [
+        "CodexによるAI校閲であり、各言語の母語話者による校閲ではない。",
+        "コンパイル、実行、画像のブラウザー表示、公開後の確認は未実施。",
+        "外部リンクはURLと文脈を確認したが、全リンクのHTTP到達性は記録していない。"
+      ]
+    },
+    "post/wxWidgets を使ったサンプル/index.en.md": {
+      "source": "post/wxWidgets を使ったサンプル/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "253f394f6ce68b8b7c1f9008bcd897d74e2da9b0519769e5b864745cc233f98f",
+      "translationHash": "c060b3488f1f7631baee145d3f7973c618b38081ed4f1274a21a8df00e8b6eaa",
+      "reviewKind": "ai",
+      "summary": "原文と翻訳全体を照合。プラットフォーム範囲を公式仕様に合わせ、手順のwxWidgets版を明記し、wxButtonイベントをBindに更新。画像代替テキストと公式参照リンクを整えた。",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "導入、インストール、ビルド、サンプル動作説明を原文と照合。Android/iOSの対応範囲を公式一覧・ロードマップの説明に整合させた。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "wxWidgetsの名称、デスクトップポート、Visual Studio設定、リリース番号、パスを各言語で確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数値計算の説明は含まれない。バージョン番号と設定値は照合済み。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のC++例を照合し同一であること、3ボタンのwxEVT_BUTTON Bind、メニューBind、ハンドラー参照を確認。コンパイル・実行は未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "リンクのURLと本文上の参照関係を確認し、公式ダウンロード、対応プラットフォーム、ロードマップを追加。外部リンクの到達性はこの記録で保証しない。"
+        }
+      },
+      "limitations": [
+        "CodexによるAI校閲であり、各言語の母語話者による校閲ではない。",
+        "コンパイル、実行、画像のブラウザー表示、公開後の確認は未実施。",
+        "外部リンクはURLと文脈を確認したが、全リンクのHTTP到達性は記録していない。"
+      ]
+    },
+    "post/wxWidgets を使ったサンプル/index.es.md": {
+      "source": "post/wxWidgets を使ったサンプル/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "253f394f6ce68b8b7c1f9008bcd897d74e2da9b0519769e5b864745cc233f98f",
+      "translationHash": "44c34df54e3c9b44dbb2c8034ab322e626f7a1565e9123d037679fc6d986924a",
+      "reviewKind": "ai",
+      "summary": "原文と翻訳全体を照合。プラットフォーム範囲を公式仕様に合わせ、手順のwxWidgets版を明記し、wxButtonイベントをBindに更新。画像代替テキストと公式参照リンクを整えた。",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "導入、インストール、ビルド、サンプル動作説明を原文と照合。Android/iOSの対応範囲を公式一覧・ロードマップの説明に整合させた。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "wxWidgetsの名称、デスクトップポート、Visual Studio設定、リリース番号、パスを各言語で確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数値計算の説明は含まれない。バージョン番号と設定値は照合済み。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のC++例を照合し同一であること、3ボタンのwxEVT_BUTTON Bind、メニューBind、ハンドラー参照を確認。コンパイル・実行は未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "リンクのURLと本文上の参照関係を確認し、公式ダウンロード、対応プラットフォーム、ロードマップを追加。外部リンクの到達性はこの記録で保証しない。"
+        }
+      },
+      "limitations": [
+        "CodexによるAI校閲であり、各言語の母語話者による校閲ではない。",
+        "コンパイル、実行、画像のブラウザー表示、公開後の確認は未実施。",
+        "外部リンクはURLと文脈を確認したが、全リンクのHTTP到達性は記録していない。"
+      ]
+    },
+    "post/wxWidgets を使ったサンプル/index.fr.md": {
+      "source": "post/wxWidgets を使ったサンプル/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "253f394f6ce68b8b7c1f9008bcd897d74e2da9b0519769e5b864745cc233f98f",
+      "translationHash": "52956656cf10be28518f3d2a0ff44a33233c781974a9f555f70d21fde838dba7",
+      "reviewKind": "ai",
+      "summary": "原文と翻訳全体を照合。プラットフォーム範囲を公式仕様に合わせ、手順のwxWidgets版を明記し、wxButtonイベントをBindに更新。画像代替テキストと公式参照リンクを整えた。",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "導入、インストール、ビルド、サンプル動作説明を原文と照合。Android/iOSの対応範囲を公式一覧・ロードマップの説明に整合させた。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "wxWidgetsの名称、デスクトップポート、Visual Studio設定、リリース番号、パスを各言語で確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数値計算の説明は含まれない。バージョン番号と設定値は照合済み。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のC++例を照合し同一であること、3ボタンのwxEVT_BUTTON Bind、メニューBind、ハンドラー参照を確認。コンパイル・実行は未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "リンクのURLと本文上の参照関係を確認し、公式ダウンロード、対応プラットフォーム、ロードマップを追加。外部リンクの到達性はこの記録で保証しない。"
+        }
+      },
+      "limitations": [
+        "CodexによるAI校閲であり、各言語の母語話者による校閲ではない。",
+        "コンパイル、実行、画像のブラウザー表示、公開後の確認は未実施。",
+        "外部リンクはURLと文脈を確認したが、全リンクのHTTP到達性は記録していない。"
+      ]
+    },
+    "post/wxWidgets を使ったサンプル/index.hi.md": {
+      "source": "post/wxWidgets を使ったサンプル/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "253f394f6ce68b8b7c1f9008bcd897d74e2da9b0519769e5b864745cc233f98f",
+      "translationHash": "faeed0bd1b2bf9c803f6de5682ded053359efff0cb66ad915779a37384725cac",
+      "reviewKind": "ai",
+      "summary": "原文と翻訳全体を照合。プラットフォーム範囲を公式仕様に合わせ、手順のwxWidgets版を明記し、wxButtonイベントをBindに更新。画像代替テキストと公式参照リンクを整えた。",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "導入、インストール、ビルド、サンプル動作説明を原文と照合。Android/iOSの対応範囲を公式一覧・ロードマップの説明に整合させた。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "wxWidgetsの名称、デスクトップポート、Visual Studio設定、リリース番号、パスを各言語で確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数値計算の説明は含まれない。バージョン番号と設定値は照合済み。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のC++例を照合し同一であること、3ボタンのwxEVT_BUTTON Bind、メニューBind、ハンドラー参照を確認。コンパイル・実行は未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "リンクのURLと本文上の参照関係を確認し、公式ダウンロード、対応プラットフォーム、ロードマップを追加。外部リンクの到達性はこの記録で保証しない。"
+        }
+      },
+      "limitations": [
+        "CodexによるAI校閲であり、各言語の母語話者による校閲ではない。",
+        "コンパイル、実行、画像のブラウザー表示、公開後の確認は未実施。",
+        "外部リンクはURLと文脈を確認したが、全リンクのHTTP到達性は記録していない。"
+      ]
+    },
+    "post/wxWidgets を使ったサンプル/index.id.md": {
+      "source": "post/wxWidgets を使ったサンプル/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "253f394f6ce68b8b7c1f9008bcd897d74e2da9b0519769e5b864745cc233f98f",
+      "translationHash": "33e8dd88415f667ba2f72bbf485de86cd4f0c5c20a35b0d114266a4589d393a3",
+      "reviewKind": "ai",
+      "summary": "原文と翻訳全体を照合。プラットフォーム範囲を公式仕様に合わせ、手順のwxWidgets版を明記し、wxButtonイベントをBindに更新。画像代替テキストと公式参照リンクを整えた。",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "導入、インストール、ビルド、サンプル動作説明を原文と照合。Android/iOSの対応範囲を公式一覧・ロードマップの説明に整合させた。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "wxWidgetsの名称、デスクトップポート、Visual Studio設定、リリース番号、パスを各言語で確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数値計算の説明は含まれない。バージョン番号と設定値は照合済み。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のC++例を照合し同一であること、3ボタンのwxEVT_BUTTON Bind、メニューBind、ハンドラー参照を確認。コンパイル・実行は未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "リンクのURLと本文上の参照関係を確認し、公式ダウンロード、対応プラットフォーム、ロードマップを追加。外部リンクの到達性はこの記録で保証しない。"
+        }
+      },
+      "limitations": [
+        "CodexによるAI校閲であり、各言語の母語話者による校閲ではない。",
+        "コンパイル、実行、画像のブラウザー表示、公開後の確認は未実施。",
+        "外部リンクはURLと文脈を確認したが、全リンクのHTTP到達性は記録していない。"
+      ]
+    },
+    "post/wxWidgets を使ったサンプル/index.ko.md": {
+      "source": "post/wxWidgets を使ったサンプル/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "253f394f6ce68b8b7c1f9008bcd897d74e2da9b0519769e5b864745cc233f98f",
+      "translationHash": "3af4bb1533f05a1e7db016e59d20b48005271c5b50fcbcca54f556488654b4fb",
+      "reviewKind": "ai",
+      "summary": "原文と翻訳全体を照合。プラットフォーム範囲を公式仕様に合わせ、手順のwxWidgets版を明記し、wxButtonイベントをBindに更新。画像代替テキストと公式参照リンクを整えた。",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "導入、インストール、ビルド、サンプル動作説明を原文と照合。Android/iOSの対応範囲を公式一覧・ロードマップの説明に整合させた。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "wxWidgetsの名称、デスクトップポート、Visual Studio設定、リリース番号、パスを各言語で確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数値計算の説明は含まれない。バージョン番号と設定値は照合済み。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のC++例を照合し同一であること、3ボタンのwxEVT_BUTTON Bind、メニューBind、ハンドラー参照を確認。コンパイル・実行は未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "リンクのURLと本文上の参照関係を確認し、公式ダウンロード、対応プラットフォーム、ロードマップを追加。外部リンクの到達性はこの記録で保証しない。"
+        }
+      },
+      "limitations": [
+        "CodexによるAI校閲であり、各言語の母語話者による校閲ではない。",
+        "コンパイル、実行、画像のブラウザー表示、公開後の確認は未実施。",
+        "外部リンクはURLと文脈を確認したが、全リンクのHTTP到達性は記録していない。"
+      ]
+    },
+    "post/wxWidgets を使ったサンプル/index.pt.md": {
+      "source": "post/wxWidgets を使ったサンプル/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "253f394f6ce68b8b7c1f9008bcd897d74e2da9b0519769e5b864745cc233f98f",
+      "translationHash": "09e5e7ce89ededaa20b4649f1a1826a3a18bbd21a9e8f5805f50f22cf5be631d",
+      "reviewKind": "ai",
+      "summary": "原文と翻訳全体を照合。プラットフォーム範囲を公式仕様に合わせ、手順のwxWidgets版を明記し、wxButtonイベントをBindに更新。画像代替テキストと公式参照リンクを整えた。",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "導入、インストール、ビルド、サンプル動作説明を原文と照合。Android/iOSの対応範囲を公式一覧・ロードマップの説明に整合させた。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "wxWidgetsの名称、デスクトップポート、Visual Studio設定、リリース番号、パスを各言語で確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数値計算の説明は含まれない。バージョン番号と設定値は照合済み。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のC++例を照合し同一であること、3ボタンのwxEVT_BUTTON Bind、メニューBind、ハンドラー参照を確認。コンパイル・実行は未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "リンクのURLと本文上の参照関係を確認し、公式ダウンロード、対応プラットフォーム、ロードマップを追加。外部リンクの到達性はこの記録で保証しない。"
+        }
+      },
+      "limitations": [
+        "CodexによるAI校閲であり、各言語の母語話者による校閲ではない。",
+        "コンパイル、実行、画像のブラウザー表示、公開後の確認は未実施。",
+        "外部リンクはURLと文脈を確認したが、全リンクのHTTP到達性は記録していない。"
+      ]
+    },
+    "post/wxWidgets を使ったサンプル/index.ru.md": {
+      "source": "post/wxWidgets を使ったサンプル/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "253f394f6ce68b8b7c1f9008bcd897d74e2da9b0519769e5b864745cc233f98f",
+      "translationHash": "ea81c9ce63e75c289c68191d1f55fda6eeac128bf4898dd67288edd63a687087",
+      "reviewKind": "ai",
+      "summary": "原文と翻訳全体を照合。プラットフォーム範囲を公式仕様に合わせ、手順のwxWidgets版を明記し、wxButtonイベントをBindに更新。画像代替テキストと公式参照リンクを整えた。",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "導入、インストール、ビルド、サンプル動作説明を原文と照合。Android/iOSの対応範囲を公式一覧・ロードマップの説明に整合させた。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "wxWidgetsの名称、デスクトップポート、Visual Studio設定、リリース番号、パスを各言語で確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数値計算の説明は含まれない。バージョン番号と設定値は照合済み。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のC++例を照合し同一であること、3ボタンのwxEVT_BUTTON Bind、メニューBind、ハンドラー参照を確認。コンパイル・実行は未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "リンクのURLと本文上の参照関係を確認し、公式ダウンロード、対応プラットフォーム、ロードマップを追加。外部リンクの到達性はこの記録で保証しない。"
+        }
+      },
+      "limitations": [
+        "CodexによるAI校閲であり、各言語の母語話者による校閲ではない。",
+        "コンパイル、実行、画像のブラウザー表示、公開後の確認は未実施。",
+        "外部リンクはURLと文脈を確認したが、全リンクのHTTP到達性は記録していない。"
+      ]
+    },
+    "post/wxWidgets を使ったサンプル/index.zh-cn.md": {
+      "source": "post/wxWidgets を使ったサンプル/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "253f394f6ce68b8b7c1f9008bcd897d74e2da9b0519769e5b864745cc233f98f",
+      "translationHash": "7e77daaee33ac4ebd592c07d676bb1962dbc8da9baaaf2373230d313bc661304",
+      "reviewKind": "ai",
+      "summary": "原文と翻訳全体を照合。プラットフォーム範囲を公式仕様に合わせ、手順のwxWidgets版を明記し、wxButtonイベントをBindに更新。画像代替テキストと公式参照リンクを整えた。",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "導入、インストール、ビルド、サンプル動作説明を原文と照合。Android/iOSの対応範囲を公式一覧・ロードマップの説明に整合させた。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "wxWidgetsの名称、デスクトップポート、Visual Studio設定、リリース番号、パスを各言語で確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数値計算の説明は含まれない。バージョン番号と設定値は照合済み。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のC++例を照合し同一であること、3ボタンのwxEVT_BUTTON Bind、メニューBind、ハンドラー参照を確認。コンパイル・実行は未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "リンクのURLと本文上の参照関係を確認し、公式ダウンロード、対応プラットフォーム、ロードマップを追加。外部リンクの到達性はこの記録で保証しない。"
+        }
+      },
+      "limitations": [
+        "CodexによるAI校閲であり、各言語の母語話者による校閲ではない。",
+        "コンパイル、実行、画像のブラウザー表示、公開後の確認は未実施。",
+        "外部リンクはURLと文脈を確認したが、全リンクのHTTP到達性は記録していない。"
+      ]
+    },
+    "post/wxWidgets を使ったサンプル/index.zh-tw.md": {
+      "source": "post/wxWidgets を使ったサンプル/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "253f394f6ce68b8b7c1f9008bcd897d74e2da9b0519769e5b864745cc233f98f",
+      "translationHash": "f5c7b437ac6775ad541ebec7626ffe138b601b7b65ee0da8eb11d923f7a18097",
+      "reviewKind": "ai",
+      "summary": "原文と翻訳全体を照合。プラットフォーム範囲を公式仕様に合わせ、手順のwxWidgets版を明記し、wxButtonイベントをBindに更新。画像代替テキストと公式参照リンクを整えた。",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "導入、インストール、ビルド、サンプル動作説明を原文と照合。Android/iOSの対応範囲を公式一覧・ロードマップの説明に整合させた。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "wxWidgetsの名称、デスクトップポート、Visual Studio設定、リリース番号、パスを各言語で確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数値計算の説明は含まれない。バージョン番号と設定値は照合済み。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のC++例を照合し同一であること、3ボタンのwxEVT_BUTTON Bind、メニューBind、ハンドラー参照を確認。コンパイル・実行は未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "リンクのURLと本文上の参照関係を確認し、公式ダウンロード、対応プラットフォーム、ロードマップを追加。外部リンクの到達性はこの記録で保証しない。"
+        }
+      },
+      "limitations": [
+        "CodexによるAI校閲であり、各言語の母語話者による校閲ではない。",
+        "コンパイル、実行、画像のブラウザー表示、公開後の確認は未実施。",
+        "外部リンクはURLと文脈を確認したが、全リンクのHTTP到達性は記録していない。"
+      ]
+    }
+  }
+}

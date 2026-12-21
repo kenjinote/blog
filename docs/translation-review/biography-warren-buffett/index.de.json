@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-warren-buffett/index.de.md": {
+      "source": "post/biography-warren-buffett/index.md",
+      "sourceHash": "e85a0101f83a42864af3cc94fc81c2341c9770389c4a6cb353a034308f9c8528",
+      "translationHash": "4da20ca0e4634a9e874a33079c318e91324f816f0563c228bf6beb5af51256a2",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete three-section translation to the Japanese source: Graham’s influence; Berkshire’s textile transition and insurance float as a liability with underwriting cost; charitable pledges, Munger’s death, and 2026 executive succession."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Warren Buffett, Benjamin Graham, Berkshire Hathaway, insurance float, underwriting, Charlie Munger, charitable foundations, Greg Abel, CEO/chair roles, and dates across the localized text."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No formulas, compounding calculations, or numerical performance claims remain."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code or diagrams remain. The original relationship diagram was removed because it asserted oversimplified influence and business-causation links."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed the frontmatter hero image eyecatch.jpg exists in the bundle. No inline Markdown links occur in the revised text; research links are in source-notes.md."
+        }
+      },
+      "summary": "バークシャーの繊維事業からの転換、保険フロートの負債性とコスト、慈善寄付、マンガーの逝去および2026年の役職変更を各言語で正確に反映。",
+      "limitations": [
+        "Reviewer is AI (Codex); no independent financial historian, accountant, or native-speaker review is claimed.",
+        "Applies only to the exact source and translation hashes recorded here.",
+        "This is a bounded biography, not a comprehensive investment history or financial advice.",
+        "Thai translation is absent and remains unreviewed. No deployment or post-publication inspection was performed."
+      ]
+    }
+  }
+}

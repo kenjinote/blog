@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-confucius/index.en.md": {
+      "source": "post/biography-confucius/index.md",
+      "sourceHash": "2af9bc153bcddf105bd25c600ad33bdd03f22234aadd9c373243b3a4504c04c1",
+      "translationHash": "94692a673fb668f8e20dfc8bd47b3881b96c2000a4324539756f27a9aec7e902",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full English translation with the revised Japanese source. Corrected traditional dates, biographical-source caveats, disputed Lu offices, travel duration and disciple figures; distinguished the Analects from later tradition; revised ren/li/governance exposition; and qualified the Han, exam and East Asian influence timeline."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked terms and names including Kong Qiu, Zhongni, Lu, Analects, ren, li, Sikou, Han, Sui, Tang and the historical/modern distinction."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No formulas or mathematical reasoning; checked traditional dates and qualified student counts."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code. Mermaid chart revised to reflect source uncertainties and later reception; SVG rendering was not separately inspected."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked five bibliography links against the Japanese edition: Stanford Encyclopedia of Philosophy, Columbia University primary sources, Oxford Research Encyclopedia and U.S. Government Publishing Office. Removed internal Steve Jobs link."
+        }
+      },
+      "summary": "AI proofreading of the complete English edition against the revised Japanese source. Corrected overconfident biography and political claims, historical context, source attribution and modern analogies; added scholarly references and revised the diagram.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker copyedit is claimed.",
+        "Evidence applies only to the exact Japanese source and English translation hashes listed.",
+        "Nine translations still need review against the revised source. Hugo rendering and public deployment/live verification remain pending."
+      ]
+    }
+  }
+}

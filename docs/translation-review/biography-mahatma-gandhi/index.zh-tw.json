@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-mahatma-gandhi/index.zh-tw.md": {
+      "source": "post/biography-mahatma-gandhi/index.md",
+      "sourceHash": "5b7c457354ab32c1711d021f82d4a2e8ac8dda177ff1f56992c8d507072a669c",
+      "translationHash": "c8d94f39935b01ffbe6b1f9ddfe672174eea14b7b74442443dc77a8e4bc5f8a4",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete prose, chronology, named people, events, nonviolence concepts, Salt March narrative, Partition passage, and conceptual Mermaid diagram with the Japanese source; both commonly misattributed quotations are qualified consistently."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Gandhi/Mohandas/Mahatma naming, Satyagraha, Ahimsa, Swadeshi, charkha/spinning wheel, Salt March, Dandi, Partition, and localized names and titles."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations, formulas, numerical derivations, or mathematical claims requiring translation appear."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The article contains one conceptual Mermaid diagram and no executable code."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all four Markdown links in each edition (King and Mandela cross-links repeated in introduction and influence section); every language-localized destination file exists."
+        }
+      },
+      "summary": "Compared the entire translation with the Japanese source, including meaning, terminology, the full diagram, and all internal links. Corrected verified issues, including inconsistent attribution wording for two popular quotations; no translation is marked reviewed before its final text version.",
+      "limitations": [
+        "AI-only comparison; no native-speaker, professional translator, or Gandhi historian independently reviewed the text.",
+        "Historical claims other than the two quotation-attribution cautions were checked for source-to-translation fidelity, not independently fact-checked.",
+        "The Gandhi Marg discussion and Quote Investigator pages were consulted for the two quotation-attribution cautions; source interpretation still merits scholarly review.",
+        "No public deployment was performed; public rendering and post-publication verification remain pending."
+      ]
+    }
+  }
+}

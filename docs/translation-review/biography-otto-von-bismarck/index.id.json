@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-otto-von-bismarck/index.id.md": {
+      "source": "post/biography-otto-von-bismarck/index.md",
+      "sourceHash": "56cf98c821b4634e0a0f7756a989b113c989d9455f6930c166e286971075a921",
+      "translationHash": "4f4268d1bcd8d5e92325cd54b34dff29a29708d16f14c9c689b8b8395bc62dbb",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete localized edition with the Japanese source, including biographical framing, the 1862 constitutional crisis and speech, the 1864/1866/1870–71 sequence, the post-1871 alliance system, domestic policies, and qualified legacy claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized offices, territorial names, wars, confederations, the Ems Dispatch, Kulturkampf, Anti-Socialist Laws, social-insurance categories, and the Reinsurance Treaty."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical content or calculations occur. Historical dates and numerical ranges were checked as factual claims."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code occurs. Checked the Mermaid chronology labels and event order; a reduced Hugo build rendered the timeline for all 13 article pages."
+        },
+        "links": {
+          "status": "checked",
+          "note": "No Markdown links occur in the Japanese source or translations. Historical research sources are listed in source-notes.md."
+        }
+      },
+      "summary": "日本語原文と全本文を照合し、1862年の憲法危機・演説、1864/1866/1870–71年の統一過程、同盟外交、社会保険、抑圧政策と歴史的因果関係の断定を確認・修正。",
+      "limitations": [
+        "Reviewer is AI; no independent native-speaker or professional historian review is claimed.",
+        "This record applies only to the exact source and translation hashes recorded here.",
+        "Historical claims were checked against the references listed in source-notes.md; this is not exhaustive archival research.",
+        "The Mermaid source and reduced-build rendering were checked; the deployed public page was not visually inspected.",
+        "Publication and public-page verification remain pending. The Thai edition is absent and remains unreviewed."
+      ]
+    }
+  }
+}

@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/weil/index.ar.md": {
+      "source": "post/weil/index.md",
+      "sourceHash": "18892d46f581e2e04c8be1c9ddcabdf6f24773053efbc2ef839348dfb213fd7a",
+      "translationHash": "c68970d99d8cd76565941a404534a623c14fbca8ceb6e30c74e4006acabab706",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でブルバキの成立、ヴェイユの戦時中の経歴、予想の証明の分担とその他の貢献を照合し、架空の人物設定や単独の獄中発見のような誤解を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "有限体上のゼータ関数、フロベニウス固有値、ベッチ数、アデール、イデール、ヴェイユ群、ヴェイユ・ペアリングを区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "点数から定義するゼータ関数、コホモロジー因子、各因子の次数と固有値の絶対値 q^(i/2) を照合。13版で3個のKaTeX式を描画しエラーなし。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。ブルバキ形成図と予想の点数・コホモロジー図を13版で描画検査し、ID重複なし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Bourbaki association、IAS追悼資料、Deligneの1974年論文と各サイト内記事を含む53 URLを確認。すべてHTTP 200。"
+        }
+      },
+      "summary": "ブルバキの創設史とヴェイユの戦時中の経歴を修正。予想の証明の分担、ゼータ関数の因子、固有値の絶対値を明示し、重複リンクを整理した。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と数論・代数幾何学の専門家による独立校閲は未実施。",
+        "13版をローカル描画検査。公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/weil/index.de.md": {
+      "source": "post/weil/index.md",
+      "sourceHash": "18892d46f581e2e04c8be1c9ddcabdf6f24773053efbc2ef839348dfb213fd7a",
+      "translationHash": "79ae2e516ae4991b899b0d33b47ed3c814822dccf7b09887836c0e6ac4448f92",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でブルバキの成立、ヴェイユの戦時中の経歴、予想の証明の分担とその他の貢献を照合し、架空の人物設定や単独の獄中発見のような誤解を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "有限体上のゼータ関数、フロベニウス固有値、ベッチ数、アデール、イデール、ヴェイユ群、ヴェイユ・ペアリングを区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "点数から定義するゼータ関数、コホモロジー因子、各因子の次数と固有値の絶対値 q^(i/2) を照合。13版で3個のKaTeX式を描画しエラーなし。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。ブルバキ形成図と予想の点数・コホモロジー図を13版で描画検査し、ID重複なし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Bourbaki association、IAS追悼資料、Deligneの1974年論文と各サイト内記事を含む53 URLを確認。すべてHTTP 200。"
+        }
+      },
+      "summary": "ブルバキの創設史とヴェイユの戦時中の経歴を修正。予想の証明の分担、ゼータ関数の因子、固有値の絶対値を明示し、重複リンクを整理した。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と数論・代数幾何学の専門家による独立校閲は未実施。",
+        "13版をローカル描画検査。公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/weil/index.en.md": {
+      "source": "post/weil/index.md",
+      "sourceHash": "18892d46f581e2e04c8be1c9ddcabdf6f24773053efbc2ef839348dfb213fd7a",
+      "translationHash": "c2ce7a3db757112a5fcb7778280e18086ba1c8bad0095699dc178df279cf7f19",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でブルバキの成立、ヴェイユの戦時中の経歴、予想の証明の分担とその他の貢献を照合し、架空の人物設定や単独の獄中発見のような誤解を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "有限体上のゼータ関数、フロベニウス固有値、ベッチ数、アデール、イデール、ヴェイユ群、ヴェイユ・ペアリングを区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "点数から定義するゼータ関数、コホモロジー因子、各因子の次数と固有値の絶対値 q^(i/2) を照合。13版で3個のKaTeX式を描画しエラーなし。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。ブルバキ形成図と予想の点数・コホモロジー図を13版で描画検査し、ID重複なし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Bourbaki association、IAS追悼資料、Deligneの1974年論文と各サイト内記事を含む53 URLを確認。すべてHTTP 200。"
+        }
+      },
+      "summary": "ブルバキの創設史とヴェイユの戦時中の経歴を修正。予想の証明の分担、ゼータ関数の因子、固有値の絶対値を明示し、重複リンクを整理した。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と数論・代数幾何学の専門家による独立校閲は未実施。",
+        "13版をローカル描画検査。公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/weil/index.es.md": {
+      "source": "post/weil/index.md",
+      "sourceHash": "18892d46f581e2e04c8be1c9ddcabdf6f24773053efbc2ef839348dfb213fd7a",
+      "translationHash": "74dab8d78818c88d30900624755afb1b3796b792130fa0db7be00876911fba63",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でブルバキの成立、ヴェイユの戦時中の経歴、予想の証明の分担とその他の貢献を照合し、架空の人物設定や単独の獄中発見のような誤解を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "有限体上のゼータ関数、フロベニウス固有値、ベッチ数、アデール、イデール、ヴェイユ群、ヴェイユ・ペアリングを区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "点数から定義するゼータ関数、コホモロジー因子、各因子の次数と固有値の絶対値 q^(i/2) を照合。13版で3個のKaTeX式を描画しエラーなし。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。ブルバキ形成図と予想の点数・コホモロジー図を13版で描画検査し、ID重複なし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Bourbaki association、IAS追悼資料、Deligneの1974年論文と各サイト内記事を含む53 URLを確認。すべてHTTP 200。"
+        }
+      },
+      "summary": "ブルバキの創設史とヴェイユの戦時中の経歴を修正。予想の証明の分担、ゼータ関数の因子、固有値の絶対値を明示し、重複リンクを整理した。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と数論・代数幾何学の専門家による独立校閲は未実施。",
+        "13版をローカル描画検査。公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/weil/index.fr.md": {
+      "source": "post/weil/index.md",
+      "sourceHash": "18892d46f581e2e04c8be1c9ddcabdf6f24773053efbc2ef839348dfb213fd7a",
+      "translationHash": "53e67f99bfa7805b2ae520e9059fabae2d9d8470764382d6ba3effd3dc8c7253",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でブルバキの成立、ヴェイユの戦時中の経歴、予想の証明の分担とその他の貢献を照合し、架空の人物設定や単独の獄中発見のような誤解を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "有限体上のゼータ関数、フロベニウス固有値、ベッチ数、アデール、イデール、ヴェイユ群、ヴェイユ・ペアリングを区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "点数から定義するゼータ関数、コホモロジー因子、各因子の次数と固有値の絶対値 q^(i/2) を照合。13版で3個のKaTeX式を描画しエラーなし。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。ブルバキ形成図と予想の点数・コホモロジー図を13版で描画検査し、ID重複なし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Bourbaki association、IAS追悼資料、Deligneの1974年論文と各サイト内記事を含む53 URLを確認。すべてHTTP 200。"
+        }
+      },
+      "summary": "ブルバキの創設史とヴェイユの戦時中の経歴を修正。予想の証明の分担、ゼータ関数の因子、固有値の絶対値を明示し、重複リンクを整理した。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と数論・代数幾何学の専門家による独立校閲は未実施。",
+        "13版をローカル描画検査。公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/weil/index.hi.md": {
+      "source": "post/weil/index.md",
+      "sourceHash": "18892d46f581e2e04c8be1c9ddcabdf6f24773053efbc2ef839348dfb213fd7a",
+      "translationHash": "f7f1ee2e99f812dcd951cf5650767c2b0b93bae4fede5bc0519da4a6ffa9d416",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でブルバキの成立、ヴェイユの戦時中の経歴、予想の証明の分担とその他の貢献を照合し、架空の人物設定や単独の獄中発見のような誤解を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "有限体上のゼータ関数、フロベニウス固有値、ベッチ数、アデール、イデール、ヴェイユ群、ヴェイユ・ペアリングを区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "点数から定義するゼータ関数、コホモロジー因子、各因子の次数と固有値の絶対値 q^(i/2) を照合。13版で3個のKaTeX式を描画しエラーなし。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。ブルバキ形成図と予想の点数・コホモロジー図を13版で描画検査し、ID重複なし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Bourbaki association、IAS追悼資料、Deligneの1974年論文と各サイト内記事を含む53 URLを確認。すべてHTTP 200。"
+        }
+      },
+      "summary": "ブルバキの創設史とヴェイユの戦時中の経歴を修正。予想の証明の分担、ゼータ関数の因子、固有値の絶対値を明示し、重複リンクを整理した。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と数論・代数幾何学の専門家による独立校閲は未実施。",
+        "13版をローカル描画検査。公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/weil/index.id.md": {
+      "source": "post/weil/index.md",
+      "sourceHash": "18892d46f581e2e04c8be1c9ddcabdf6f24773053efbc2ef839348dfb213fd7a",
+      "translationHash": "3e29e2dcc9fe7d2fda6f2c9c48487eaaed4b07f22acc48e24fb3870abc59bf98",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でブルバキの成立、ヴェイユの戦時中の経歴、予想の証明の分担とその他の貢献を照合し、架空の人物設定や単独の獄中発見のような誤解を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "有限体上のゼータ関数、フロベニウス固有値、ベッチ数、アデール、イデール、ヴェイユ群、ヴェイユ・ペアリングを区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "点数から定義するゼータ関数、コホモロジー因子、各因子の次数と固有値の絶対値 q^(i/2) を照合。13版で3個のKaTeX式を描画しエラーなし。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。ブルバキ形成図と予想の点数・コホモロジー図を13版で描画検査し、ID重複なし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Bourbaki association、IAS追悼資料、Deligneの1974年論文と各サイト内記事を含む53 URLを確認。すべてHTTP 200。"
+        }
+      },
+      "summary": "ブルバキの創設史とヴェイユの戦時中の経歴を修正。予想の証明の分担、ゼータ関数の因子、固有値の絶対値を明示し、重複リンクを整理した。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と数論・代数幾何学の専門家による独立校閲は未実施。",
+        "13版をローカル描画検査。公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/weil/index.ko.md": {
+      "source": "post/weil/index.md",
+      "sourceHash": "18892d46f581e2e04c8be1c9ddcabdf6f24773053efbc2ef839348dfb213fd7a",
+      "translationHash": "e9bc6a401d192b9fad19843673c9c4cba5a8d3b02ad0a2b3b92227e0b49f7002",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でブルバキの成立、ヴェイユの戦時中の経歴、予想の証明の分担とその他の貢献を照合し、架空の人物設定や単独の獄中発見のような誤解を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "有限体上のゼータ関数、フロベニウス固有値、ベッチ数、アデール、イデール、ヴェイユ群、ヴェイユ・ペアリングを区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "点数から定義するゼータ関数、コホモロジー因子、各因子の次数と固有値の絶対値 q^(i/2) を照合。13版で3個のKaTeX式を描画しエラーなし。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。ブルバキ形成図と予想の点数・コホモロジー図を13版で描画検査し、ID重複なし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Bourbaki association、IAS追悼資料、Deligneの1974年論文と各サイト内記事を含む53 URLを確認。すべてHTTP 200。"
+        }
+      },
+      "summary": "ブルバキの創設史とヴェイユの戦時中の経歴を修正。予想の証明の分担、ゼータ関数の因子、固有値の絶対値を明示し、重複リンクを整理した。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と数論・代数幾何学の専門家による独立校閲は未実施。",
+        "13版をローカル描画検査。公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/weil/index.pt.md": {
+      "source": "post/weil/index.md",
+      "sourceHash": "18892d46f581e2e04c8be1c9ddcabdf6f24773053efbc2ef839348dfb213fd7a",
+      "translationHash": "49309f34965918f22b94bca1d1740f3135f43266c26cb7279383b1fd7b57b260",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でブルバキの成立、ヴェイユの戦時中の経歴、予想の証明の分担とその他の貢献を照合し、架空の人物設定や単独の獄中発見のような誤解を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "有限体上のゼータ関数、フロベニウス固有値、ベッチ数、アデール、イデール、ヴェイユ群、ヴェイユ・ペアリングを区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "点数から定義するゼータ関数、コホモロジー因子、各因子の次数と固有値の絶対値 q^(i/2) を照合。13版で3個のKaTeX式を描画しエラーなし。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。ブルバキ形成図と予想の点数・コホモロジー図を13版で描画検査し、ID重複なし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Bourbaki association、IAS追悼資料、Deligneの1974年論文と各サイト内記事を含む53 URLを確認。すべてHTTP 200。"
+        }
+      },
+      "summary": "ブルバキの創設史とヴェイユの戦時中の経歴を修正。予想の証明の分担、ゼータ関数の因子、固有値の絶対値を明示し、重複リンクを整理した。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と数論・代数幾何学の専門家による独立校閲は未実施。",
+        "13版をローカル描画検査。公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/weil/index.ru.md": {
+      "source": "post/weil/index.md",
+      "sourceHash": "18892d46f581e2e04c8be1c9ddcabdf6f24773053efbc2ef839348dfb213fd7a",
+      "translationHash": "0e2ccb6d11a645e6557dd256828d16a0e31f332b295a4610f88c84f242285d6c",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でブルバキの成立、ヴェイユの戦時中の経歴、予想の証明の分担とその他の貢献を照合し、架空の人物設定や単独の獄中発見のような誤解を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "有限体上のゼータ関数、フロベニウス固有値、ベッチ数、アデール、イデール、ヴェイユ群、ヴェイユ・ペアリングを区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "点数から定義するゼータ関数、コホモロジー因子、各因子の次数と固有値の絶対値 q^(i/2) を照合。13版で3個のKaTeX式を描画しエラーなし。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。ブルバキ形成図と予想の点数・コホモロジー図を13版で描画検査し、ID重複なし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Bourbaki association、IAS追悼資料、Deligneの1974年論文と各サイト内記事を含む53 URLを確認。すべてHTTP 200。"
+        }
+      },
+      "summary": "ブルバキの創設史とヴェイユの戦時中の経歴を修正。予想の証明の分担、ゼータ関数の因子、固有値の絶対値を明示し、重複リンクを整理した。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と数論・代数幾何学の専門家による独立校閲は未実施。",
+        "13版をローカル描画検査。公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/weil/index.zh-cn.md": {
+      "source": "post/weil/index.md",
+      "sourceHash": "18892d46f581e2e04c8be1c9ddcabdf6f24773053efbc2ef839348dfb213fd7a",
+      "translationHash": "e50b33105f1f607f9a6425548c593f961f6bb490a48ac85fd17654c7e99b4023",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でブルバキの成立、ヴェイユの戦時中の経歴、予想の証明の分担とその他の貢献を照合し、架空の人物設定や単独の獄中発見のような誤解を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "有限体上のゼータ関数、フロベニウス固有値、ベッチ数、アデール、イデール、ヴェイユ群、ヴェイユ・ペアリングを区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "点数から定義するゼータ関数、コホモロジー因子、各因子の次数と固有値の絶対値 q^(i/2) を照合。13版で3個のKaTeX式を描画しエラーなし。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。ブルバキ形成図と予想の点数・コホモロジー図を13版で描画検査し、ID重複なし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Bourbaki association、IAS追悼資料、Deligneの1974年論文と各サイト内記事を含む53 URLを確認。すべてHTTP 200。"
+        }
+      },
+      "summary": "ブルバキの創設史とヴェイユの戦時中の経歴を修正。予想の証明の分担、ゼータ関数の因子、固有値の絶対値を明示し、重複リンクを整理した。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と数論・代数幾何学の専門家による独立校閲は未実施。",
+        "13版をローカル描画検査。公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/weil/index.zh-tw.md": {
+      "source": "post/weil/index.md",
+      "sourceHash": "18892d46f581e2e04c8be1c9ddcabdf6f24773053efbc2ef839348dfb213fd7a",
+      "translationHash": "3e4bcfe8cb3e769d2255740275b55742e6f570da15665935963c49c43c36e030",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でブルバキの成立、ヴェイユの戦時中の経歴、予想の証明の分担とその他の貢献を照合し、架空の人物設定や単独の獄中発見のような誤解を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "有限体上のゼータ関数、フロベニウス固有値、ベッチ数、アデール、イデール、ヴェイユ群、ヴェイユ・ペアリングを区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "点数から定義するゼータ関数、コホモロジー因子、各因子の次数と固有値の絶対値 q^(i/2) を照合。13版で3個のKaTeX式を描画しエラーなし。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。ブルバキ形成図と予想の点数・コホモロジー図を13版で描画検査し、ID重複なし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Bourbaki association、IAS追悼資料、Deligneの1974年論文と各サイト内記事を含む53 URLを確認。すべてHTTP 200。"
+        }
+      },
+      "summary": "ブルバキの創設史とヴェイユの戦時中の経歴を修正。予想の証明の分担、ゼータ関数の因子、固有値の絶対値を明示し、重複リンクを整理した。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と数論・代数幾何学の専門家による独立校閲は未実施。",
+        "13版をローカル描画検査。公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/antarctica-ice-sheet-ecosystem-polar-exploration-climate-science/index.ko.md": {
+      "source": "post/antarctica-ice-sheet-ecosystem-polar-exploration-climate-science/index.ja.md",
+      "sourceHash": "ed08cf1a246b66542ca45190fd87a095ea7e2c74d13b90c85487c59a3300fd39",
+      "translationHash": "48a6d6755ea513767ede94e904aacd05921c4afff2d0bbe85a7dacb377f1dfab",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "한국어 번역을 일본어 원문 9개 장과 대조해 전면 보완했습니다. 26개 제목, 8개 수식, 7개 도식을 맞추고 누락된 수치와 주제를 복원했습니다.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "9개 장과 26개 제목을 대조했습니다. 빙상 구조와 흐름, MISI, 보스토크호, AABW, 탐험사, 빙핵, CDW/MICI, 결론을 포함하도록 이전의 축약본을 보완했습니다. MICI의 전망은 논쟁 중인 시나리오로 표시했습니다."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "EAIS/WAIS/APIS, 글렌 유동 법칙, SIA, 접지선, MISI/MICI, 부착빙, HSSW, AABW, CDW, VSMOW, 밀란코비치 주기 및 남극조약 용어를 확인했습니다. 아문센해 표기를 바로잡았습니다."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "8개 수식을 원문과 대조하고 주요 수치 및 단위를 확인했습니다: 해수면 환산 52m/5.3m, 압력 40MPa, 빙하하호 상부 3,750m, HSSW −1.9°C 및 >34.7 PSU, AABW 밀도 >27.88kg/m³와 지역별 형성량 감소 >30%, EPICA/Dome Fuji 기간 및 CO₂ 범위."
+        },
+        "code": {
+          "status": "checked",
+          "note": "빙상 분류, 글렌 유동, MISI 피드백, 보스토크호 단면, AABW 생성, 탐험대 비교, 빙핵 복원 등 7개 Mermaid 도식의 주요 요소와 흐름을 확인했습니다. 실행 코드는 없습니다."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "일본어 원문과 한국어 번역 모두 Markdown 링크가 없습니다."
+        }
+      },
+      "limitations": [
+        "Codex의 AI 검토이며 한국어 편집자나 빙하학 전문가의 인간 교정은 아닙니다.",
+        "과학·기후·역사 주장은 일본어 원문과 대조했으며 외부 자료로 독립 검증하지 않았습니다.",
+        "사이트는 아직 배포하지 않았으며 이 글의 다른 네 언어와 전체 검토 대기열은 남아 있습니다."
+      ]
+    }
+  }
+}

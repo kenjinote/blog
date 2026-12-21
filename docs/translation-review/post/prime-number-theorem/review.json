@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/prime-number-theorem/index.ar.md": {
+      "source": "post/prime-number-theorem/index.md",
+      "sourceHash": "9c03409ac0e3556ccf68715d13891ed703e39bb47226c679b6995565adf0a2b5",
+      "translationHash": "5203b82794497f1933662bf98a0e22f9ebaf7b51d8b4ffb0a1bdffb63e901fcc",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版で素数計数の漸近、対数積分とリーマン予想の関係を照合。2026年12月の形式証明の発表と評価状況を追記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "素数計数関数、対数積分、オイラー積と条件付き誤差評価を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "対数積分の分母を ln(t) に統一し、オイラー積の収束条件を追加。1024ビット奇数の概算を再計算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版の篩コードを実行し、上限が素数の場合を修正。小さな境界値と 10^6 以下の素数個数を検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NIST DLMFとClay数学研究所の2026年12月4日声明を追加。"
+        }
+      },
+      "summary": "対数積分の誤記と篩の上限を修正し、リーマン予想の形式検証と評価状況を明記。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/prime-number-theorem/index.de.md": {
+      "source": "post/prime-number-theorem/index.md",
+      "sourceHash": "9c03409ac0e3556ccf68715d13891ed703e39bb47226c679b6995565adf0a2b5",
+      "translationHash": "4f262587339d8b4967cce8f13291ec6b5008fba45d3fde0c46d41a665a7b0b16",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版で素数計数の漸近、対数積分とリーマン予想の関係を照合。2026年12月の形式証明の発表と評価状況を追記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "素数計数関数、対数積分、オイラー積と条件付き誤差評価を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "対数積分の分母を ln(t) に統一し、オイラー積の収束条件を追加。1024ビット奇数の概算を再計算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版の篩コードを実行し、上限が素数の場合を修正。小さな境界値と 10^6 以下の素数個数を検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NIST DLMFとClay数学研究所の2026年12月4日声明を追加。"
+        }
+      },
+      "summary": "対数積分の誤記と篩の上限を修正し、リーマン予想の形式検証と評価状況を明記。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/prime-number-theorem/index.en.md": {
+      "source": "post/prime-number-theorem/index.md",
+      "sourceHash": "9c03409ac0e3556ccf68715d13891ed703e39bb47226c679b6995565adf0a2b5",
+      "translationHash": "396b23afc086618138b0acead50e34cb35cac95c53e9793d04e3d3235d34e877",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版で素数計数の漸近、対数積分とリーマン予想の関係を照合。2026年12月の形式証明の発表と評価状況を追記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "素数計数関数、対数積分、オイラー積と条件付き誤差評価を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "対数積分の分母を ln(t) に統一し、オイラー積の収束条件を追加。1024ビット奇数の概算を再計算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版の篩コードを実行し、上限が素数の場合を修正。小さな境界値と 10^6 以下の素数個数を検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NIST DLMFとClay数学研究所の2026年12月4日声明を追加。"
+        }
+      },
+      "summary": "対数積分の誤記と篩の上限を修正し、リーマン予想の形式検証と評価状況を明記。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/prime-number-theorem/index.es.md": {
+      "source": "post/prime-number-theorem/index.md",
+      "sourceHash": "9c03409ac0e3556ccf68715d13891ed703e39bb47226c679b6995565adf0a2b5",
+      "translationHash": "bfdac9daa67a0772c47b5f871ecb7b67a64324fcc7a11e6515969491e5baeecc",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版で素数計数の漸近、対数積分とリーマン予想の関係を照合。2026年12月の形式証明の発表と評価状況を追記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "素数計数関数、対数積分、オイラー積と条件付き誤差評価を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "対数積分の分母を ln(t) に統一し、オイラー積の収束条件を追加。1024ビット奇数の概算を再計算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版の篩コードを実行し、上限が素数の場合を修正。小さな境界値と 10^6 以下の素数個数を検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NIST DLMFとClay数学研究所の2026年12月4日声明を追加。"
+        }
+      },
+      "summary": "対数積分の誤記と篩の上限を修正し、リーマン予想の形式検証と評価状況を明記。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/prime-number-theorem/index.fr.md": {
+      "source": "post/prime-number-theorem/index.md",
+      "sourceHash": "9c03409ac0e3556ccf68715d13891ed703e39bb47226c679b6995565adf0a2b5",
+      "translationHash": "515dbab1809311a29fbd175bf42b6455d01f84ea2f234cdb92a9f8ea867ccc0a",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版で素数計数の漸近、対数積分とリーマン予想の関係を照合。2026年12月の形式証明の発表と評価状況を追記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "素数計数関数、対数積分、オイラー積と条件付き誤差評価を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "対数積分の分母を ln(t) に統一し、オイラー積の収束条件を追加。1024ビット奇数の概算を再計算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版の篩コードを実行し、上限が素数の場合を修正。小さな境界値と 10^6 以下の素数個数を検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NIST DLMFとClay数学研究所の2026年12月4日声明を追加。"
+        }
+      },
+      "summary": "対数積分の誤記と篩の上限を修正し、リーマン予想の形式検証と評価状況を明記。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/prime-number-theorem/index.hi.md": {
+      "source": "post/prime-number-theorem/index.md",
+      "sourceHash": "9c03409ac0e3556ccf68715d13891ed703e39bb47226c679b6995565adf0a2b5",
+      "translationHash": "7fcb50f97269fdfe67a50864bfa2bec68a3551c195a597afd4a66404ffacac59",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版で素数計数の漸近、対数積分とリーマン予想の関係を照合。2026年12月の形式証明の発表と評価状況を追記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "素数計数関数、対数積分、オイラー積と条件付き誤差評価を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "対数積分の分母を ln(t) に統一し、オイラー積の収束条件を追加。1024ビット奇数の概算を再計算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版の篩コードを実行し、上限が素数の場合を修正。小さな境界値と 10^6 以下の素数個数を検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NIST DLMFとClay数学研究所の2026年12月4日声明を追加。"
+        }
+      },
+      "summary": "対数積分の誤記と篩の上限を修正し、リーマン予想の形式検証と評価状況を明記。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/prime-number-theorem/index.id.md": {
+      "source": "post/prime-number-theorem/index.md",
+      "sourceHash": "9c03409ac0e3556ccf68715d13891ed703e39bb47226c679b6995565adf0a2b5",
+      "translationHash": "353b8e67040fe86bd80e3b378905b641118fa6b18ae365e83a66050285743f8c",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版で素数計数の漸近、対数積分とリーマン予想の関係を照合。2026年12月の形式証明の発表と評価状況を追記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "素数計数関数、対数積分、オイラー積と条件付き誤差評価を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "対数積分の分母を ln(t) に統一し、オイラー積の収束条件を追加。1024ビット奇数の概算を再計算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版の篩コードを実行し、上限が素数の場合を修正。小さな境界値と 10^6 以下の素数個数を検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NIST DLMFとClay数学研究所の2026年12月4日声明を追加。"
+        }
+      },
+      "summary": "対数積分の誤記と篩の上限を修正し、リーマン予想の形式検証と評価状況を明記。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/prime-number-theorem/index.ko.md": {
+      "source": "post/prime-number-theorem/index.md",
+      "sourceHash": "9c03409ac0e3556ccf68715d13891ed703e39bb47226c679b6995565adf0a2b5",
+      "translationHash": "96f0d18aa807551645f8dbbad43dee3b842be187816059fe414ac157b3dd9cc9",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版で素数計数の漸近、対数積分とリーマン予想の関係を照合。2026年12月の形式証明の発表と評価状況を追記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "素数計数関数、対数積分、オイラー積と条件付き誤差評価を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "対数積分の分母を ln(t) に統一し、オイラー積の収束条件を追加。1024ビット奇数の概算を再計算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版の篩コードを実行し、上限が素数の場合を修正。小さな境界値と 10^6 以下の素数個数を検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NIST DLMFとClay数学研究所の2026年12月4日声明を追加。"
+        }
+      },
+      "summary": "対数積分の誤記と篩の上限を修正し、リーマン予想の形式検証と評価状況を明記。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/prime-number-theorem/index.pt.md": {
+      "source": "post/prime-number-theorem/index.md",
+      "sourceHash": "9c03409ac0e3556ccf68715d13891ed703e39bb47226c679b6995565adf0a2b5",
+      "translationHash": "4ce7fa975156ddce60c7f6e2e16c86df0a78e2ad1dbf77b762431edb757cfa8d",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版で素数計数の漸近、対数積分とリーマン予想の関係を照合。2026年12月の形式証明の発表と評価状況を追記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "素数計数関数、対数積分、オイラー積と条件付き誤差評価を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "対数積分の分母を ln(t) に統一し、オイラー積の収束条件を追加。1024ビット奇数の概算を再計算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版の篩コードを実行し、上限が素数の場合を修正。小さな境界値と 10^6 以下の素数個数を検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NIST DLMFとClay数学研究所の2026年12月4日声明を追加。"
+        }
+      },
+      "summary": "対数積分の誤記と篩の上限を修正し、リーマン予想の形式検証と評価状況を明記。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/prime-number-theorem/index.ru.md": {
+      "source": "post/prime-number-theorem/index.md",
+      "sourceHash": "9c03409ac0e3556ccf68715d13891ed703e39bb47226c679b6995565adf0a2b5",
+      "translationHash": "ad8d5420e15591961885183521c3eca71edc3e602c5eb6ca2484cdea1f20aa17",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版で素数計数の漸近、対数積分とリーマン予想の関係を照合。2026年12月の形式証明の発表と評価状況を追記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "素数計数関数、対数積分、オイラー積と条件付き誤差評価を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "対数積分の分母を ln(t) に統一し、オイラー積の収束条件を追加。1024ビット奇数の概算を再計算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版の篩コードを実行し、上限が素数の場合を修正。小さな境界値と 10^6 以下の素数個数を検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NIST DLMFとClay数学研究所の2026年12月4日声明を追加。"
+        }
+      },
+      "summary": "対数積分の誤記と篩の上限を修正し、リーマン予想の形式検証と評価状況を明記。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/prime-number-theorem/index.zh-cn.md": {
+      "source": "post/prime-number-theorem/index.md",
+      "sourceHash": "9c03409ac0e3556ccf68715d13891ed703e39bb47226c679b6995565adf0a2b5",
+      "translationHash": "7f3ebd3d9cd35949631c858345ec434a1db686509d005ea1700bc4067df6bd3d",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版で素数計数の漸近、対数積分とリーマン予想の関係を照合。2026年12月の形式証明の発表と評価状況を追記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "素数計数関数、対数積分、オイラー積と条件付き誤差評価を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "対数積分の分母を ln(t) に統一し、オイラー積の収束条件を追加。1024ビット奇数の概算を再計算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版の篩コードを実行し、上限が素数の場合を修正。小さな境界値と 10^6 以下の素数個数を検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NIST DLMFとClay数学研究所の2026年12月4日声明を追加。"
+        }
+      },
+      "summary": "対数積分の誤記と篩の上限を修正し、リーマン予想の形式検証と評価状況を明記。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/prime-number-theorem/index.zh-tw.md": {
+      "source": "post/prime-number-theorem/index.md",
+      "sourceHash": "9c03409ac0e3556ccf68715d13891ed703e39bb47226c679b6995565adf0a2b5",
+      "translationHash": "d9a0c7f70374d1c983062e8f5d5289a102117347dfdf648d3fa634e822638648",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版で素数計数の漸近、対数積分とリーマン予想の関係を照合。2026年12月の形式証明の発表と評価状況を追記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "素数計数関数、対数積分、オイラー積と条件付き誤差評価を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "対数積分の分母を ln(t) に統一し、オイラー積の収束条件を追加。1024ビット奇数の概算を再計算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版の篩コードを実行し、上限が素数の場合を修正。小さな境界値と 10^6 以下の素数個数を検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NIST DLMFとClay数学研究所の2026年12月4日声明を追加。"
+        }
+      },
+      "summary": "対数積分の誤記と篩の上限を修正し、リーマン予想の形式検証と評価状況を明記。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    }
+  }
+}

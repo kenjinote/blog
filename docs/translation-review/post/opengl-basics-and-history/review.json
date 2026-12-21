@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/opengl-basics-and-history/index.ar.md": {
+      "source": "post/opengl-basics-and-history/index.md",
+      "sourceHash": "1198c19ef3a8a02593634d3874fbffbe93c8d0489d3bb102ffbfd7adfec122c8",
+      "translationHash": "fb239648d9b0e9823d51102c78a39d093a741c091eeba60b2552088739059c31",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で歴史、固定機能、パイプラインとAPIの選択を照合。OpenGL 3.0の非推奨化と3.2 Coreを区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Khronos資料でGLSL、VAO、VBOの役割を確認。無関係なレザー製品への翻訳リンクを除去。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "列ベクトルに対するPVMの順序と透視除算を明記。13版の数式をEdgeで描画確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "GLSLを共通の実行例と一致させ、GLFW/GLADのC++とCMakeを追加。Windows OpenGL 3.3でビルドし中心画素RGBA 255,127,51,255を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Khronosの仕様と頂点属性資料、公開用のC++・CMake・手順へのリンクを確認。"
+        }
+      },
+      "summary": "OpenGLの仕様管理と固定機能の履歴、VAOとVBO、座標変換を修正。実行可能な三角形の例を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Windows OpenGL 3.3で実行。macOSとLinuxでの実行、全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/opengl-basics-and-history/index.de.md": {
+      "source": "post/opengl-basics-and-history/index.md",
+      "sourceHash": "1198c19ef3a8a02593634d3874fbffbe93c8d0489d3bb102ffbfd7adfec122c8",
+      "translationHash": "e8e6a5465358012553cbf1b06be42533c12e3c1e638fc355d4795479bc07991f",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で歴史、固定機能、パイプラインとAPIの選択を照合。OpenGL 3.0の非推奨化と3.2 Coreを区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Khronos資料でGLSL、VAO、VBOの役割を確認。無関係なレザー製品への翻訳リンクを除去。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "列ベクトルに対するPVMの順序と透視除算を明記。13版の数式をEdgeで描画確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "GLSLを共通の実行例と一致させ、GLFW/GLADのC++とCMakeを追加。Windows OpenGL 3.3でビルドし中心画素RGBA 255,127,51,255を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Khronosの仕様と頂点属性資料、公開用のC++・CMake・手順へのリンクを確認。"
+        }
+      },
+      "summary": "OpenGLの仕様管理と固定機能の履歴、VAOとVBO、座標変換を修正。実行可能な三角形の例を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Windows OpenGL 3.3で実行。macOSとLinuxでの実行、全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/opengl-basics-and-history/index.en.md": {
+      "source": "post/opengl-basics-and-history/index.md",
+      "sourceHash": "1198c19ef3a8a02593634d3874fbffbe93c8d0489d3bb102ffbfd7adfec122c8",
+      "translationHash": "d8946664f25b5a6277dd32d3ba6b008f625fee4fdbf7a03ea0a39ec3c4200323",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で歴史、固定機能、パイプラインとAPIの選択を照合。OpenGL 3.0の非推奨化と3.2 Coreを区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Khronos資料でGLSL、VAO、VBOの役割を確認。無関係なレザー製品への翻訳リンクを除去。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "列ベクトルに対するPVMの順序と透視除算を明記。13版の数式をEdgeで描画確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "GLSLを共通の実行例と一致させ、GLFW/GLADのC++とCMakeを追加。Windows OpenGL 3.3でビルドし中心画素RGBA 255,127,51,255を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Khronosの仕様と頂点属性資料、公開用のC++・CMake・手順へのリンクを確認。"
+        }
+      },
+      "summary": "OpenGLの仕様管理と固定機能の履歴、VAOとVBO、座標変換を修正。実行可能な三角形の例を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Windows OpenGL 3.3で実行。macOSとLinuxでの実行、全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/opengl-basics-and-history/index.es.md": {
+      "source": "post/opengl-basics-and-history/index.md",
+      "sourceHash": "1198c19ef3a8a02593634d3874fbffbe93c8d0489d3bb102ffbfd7adfec122c8",
+      "translationHash": "c28c536f162cfdec6119cebf3b4731722444af165e0871324d6b64334bde3f2e",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で歴史、固定機能、パイプラインとAPIの選択を照合。OpenGL 3.0の非推奨化と3.2 Coreを区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Khronos資料でGLSL、VAO、VBOの役割を確認。無関係なレザー製品への翻訳リンクを除去。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "列ベクトルに対するPVMの順序と透視除算を明記。13版の数式をEdgeで描画確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "GLSLを共通の実行例と一致させ、GLFW/GLADのC++とCMakeを追加。Windows OpenGL 3.3でビルドし中心画素RGBA 255,127,51,255を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Khronosの仕様と頂点属性資料、公開用のC++・CMake・手順へのリンクを確認。"
+        }
+      },
+      "summary": "OpenGLの仕様管理と固定機能の履歴、VAOとVBO、座標変換を修正。実行可能な三角形の例を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Windows OpenGL 3.3で実行。macOSとLinuxでの実行、全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/opengl-basics-and-history/index.fr.md": {
+      "source": "post/opengl-basics-and-history/index.md",
+      "sourceHash": "1198c19ef3a8a02593634d3874fbffbe93c8d0489d3bb102ffbfd7adfec122c8",
+      "translationHash": "beb78c75ce3f64e16be25a9fa77cd213a292f5a10baeea6ad326cb1dfef3d15b",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で歴史、固定機能、パイプラインとAPIの選択を照合。OpenGL 3.0の非推奨化と3.2 Coreを区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Khronos資料でGLSL、VAO、VBOの役割を確認。無関係なレザー製品への翻訳リンクを除去。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "列ベクトルに対するPVMの順序と透視除算を明記。13版の数式をEdgeで描画確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "GLSLを共通の実行例と一致させ、GLFW/GLADのC++とCMakeを追加。Windows OpenGL 3.3でビルドし中心画素RGBA 255,127,51,255を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Khronosの仕様と頂点属性資料、公開用のC++・CMake・手順へのリンクを確認。"
+        }
+      },
+      "summary": "OpenGLの仕様管理と固定機能の履歴、VAOとVBO、座標変換を修正。実行可能な三角形の例を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Windows OpenGL 3.3で実行。macOSとLinuxでの実行、全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/opengl-basics-and-history/index.hi.md": {
+      "source": "post/opengl-basics-and-history/index.md",
+      "sourceHash": "1198c19ef3a8a02593634d3874fbffbe93c8d0489d3bb102ffbfd7adfec122c8",
+      "translationHash": "71c977361d8047bbbe430083f4aa8b8c810f5ea265bb68f1081c9cc87370f3a0",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で歴史、固定機能、パイプラインとAPIの選択を照合。OpenGL 3.0の非推奨化と3.2 Coreを区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Khronos資料でGLSL、VAO、VBOの役割を確認。無関係なレザー製品への翻訳リンクを除去。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "列ベクトルに対するPVMの順序と透視除算を明記。13版の数式をEdgeで描画確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "GLSLを共通の実行例と一致させ、GLFW/GLADのC++とCMakeを追加。Windows OpenGL 3.3でビルドし中心画素RGBA 255,127,51,255を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Khronosの仕様と頂点属性資料、公開用のC++・CMake・手順へのリンクを確認。"
+        }
+      },
+      "summary": "OpenGLの仕様管理と固定機能の履歴、VAOとVBO、座標変換を修正。実行可能な三角形の例を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Windows OpenGL 3.3で実行。macOSとLinuxでの実行、全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/opengl-basics-and-history/index.id.md": {
+      "source": "post/opengl-basics-and-history/index.md",
+      "sourceHash": "1198c19ef3a8a02593634d3874fbffbe93c8d0489d3bb102ffbfd7adfec122c8",
+      "translationHash": "6fa46d768baf15febeca96a8be1b7fa182634356d61ba9ed30863bea6bea047f",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で歴史、固定機能、パイプラインとAPIの選択を照合。OpenGL 3.0の非推奨化と3.2 Coreを区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Khronos資料でGLSL、VAO、VBOの役割を確認。無関係なレザー製品への翻訳リンクを除去。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "列ベクトルに対するPVMの順序と透視除算を明記。13版の数式をEdgeで描画確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "GLSLを共通の実行例と一致させ、GLFW/GLADのC++とCMakeを追加。Windows OpenGL 3.3でビルドし中心画素RGBA 255,127,51,255を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Khronosの仕様と頂点属性資料、公開用のC++・CMake・手順へのリンクを確認。"
+        }
+      },
+      "summary": "OpenGLの仕様管理と固定機能の履歴、VAOとVBO、座標変換を修正。実行可能な三角形の例を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Windows OpenGL 3.3で実行。macOSとLinuxでの実行、全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/opengl-basics-and-history/index.ko.md": {
+      "source": "post/opengl-basics-and-history/index.md",
+      "sourceHash": "1198c19ef3a8a02593634d3874fbffbe93c8d0489d3bb102ffbfd7adfec122c8",
+      "translationHash": "62450e0e199182b308fa37281ff73f4b648cc99da43b2013448467187540c9ed",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で歴史、固定機能、パイプラインとAPIの選択を照合。OpenGL 3.0の非推奨化と3.2 Coreを区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Khronos資料でGLSL、VAO、VBOの役割を確認。無関係なレザー製品への翻訳リンクを除去。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "列ベクトルに対するPVMの順序と透視除算を明記。13版の数式をEdgeで描画確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "GLSLを共通の実行例と一致させ、GLFW/GLADのC++とCMakeを追加。Windows OpenGL 3.3でビルドし中心画素RGBA 255,127,51,255を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Khronosの仕様と頂点属性資料、公開用のC++・CMake・手順へのリンクを確認。"
+        }
+      },
+      "summary": "OpenGLの仕様管理と固定機能の履歴、VAOとVBO、座標変換を修正。実行可能な三角形の例を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Windows OpenGL 3.3で実行。macOSとLinuxでの実行、全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/opengl-basics-and-history/index.pt.md": {
+      "source": "post/opengl-basics-and-history/index.md",
+      "sourceHash": "1198c19ef3a8a02593634d3874fbffbe93c8d0489d3bb102ffbfd7adfec122c8",
+      "translationHash": "b3b7abfc78e1c6a350826624dde645f5eda98629a78d25618e22d0a8a15234ce",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で歴史、固定機能、パイプラインとAPIの選択を照合。OpenGL 3.0の非推奨化と3.2 Coreを区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Khronos資料でGLSL、VAO、VBOの役割を確認。無関係なレザー製品への翻訳リンクを除去。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "列ベクトルに対するPVMの順序と透視除算を明記。13版の数式をEdgeで描画確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "GLSLを共通の実行例と一致させ、GLFW/GLADのC++とCMakeを追加。Windows OpenGL 3.3でビルドし中心画素RGBA 255,127,51,255を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Khronosの仕様と頂点属性資料、公開用のC++・CMake・手順へのリンクを確認。"
+        }
+      },
+      "summary": "OpenGLの仕様管理と固定機能の履歴、VAOとVBO、座標変換を修正。実行可能な三角形の例を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Windows OpenGL 3.3で実行。macOSとLinuxでの実行、全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/opengl-basics-and-history/index.ru.md": {
+      "source": "post/opengl-basics-and-history/index.md",
+      "sourceHash": "1198c19ef3a8a02593634d3874fbffbe93c8d0489d3bb102ffbfd7adfec122c8",
+      "translationHash": "ddb7c464dc6594d901a8af033af0232db3fc5f632b343d0c5c2807e75a1d7316",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で歴史、固定機能、パイプラインとAPIの選択を照合。OpenGL 3.0の非推奨化と3.2 Coreを区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Khronos資料でGLSL、VAO、VBOの役割を確認。無関係なレザー製品への翻訳リンクを除去。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "列ベクトルに対するPVMの順序と透視除算を明記。13版の数式をEdgeで描画確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "GLSLを共通の実行例と一致させ、GLFW/GLADのC++とCMakeを追加。Windows OpenGL 3.3でビルドし中心画素RGBA 255,127,51,255を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Khronosの仕様と頂点属性資料、公開用のC++・CMake・手順へのリンクを確認。"
+        }
+      },
+      "summary": "OpenGLの仕様管理と固定機能の履歴、VAOとVBO、座標変換を修正。実行可能な三角形の例を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Windows OpenGL 3.3で実行。macOSとLinuxでの実行、全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/opengl-basics-and-history/index.zh-cn.md": {
+      "source": "post/opengl-basics-and-history/index.md",
+      "sourceHash": "1198c19ef3a8a02593634d3874fbffbe93c8d0489d3bb102ffbfd7adfec122c8",
+      "translationHash": "d95dc2df05b7ea44f76cad6a82eee8954d139b74d2f76e0268238170b97234d4",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で歴史、固定機能、パイプラインとAPIの選択を照合。OpenGL 3.0の非推奨化と3.2 Coreを区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Khronos資料でGLSL、VAO、VBOの役割を確認。無関係なレザー製品への翻訳リンクを除去。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "列ベクトルに対するPVMの順序と透視除算を明記。13版の数式をEdgeで描画確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "GLSLを共通の実行例と一致させ、GLFW/GLADのC++とCMakeを追加。Windows OpenGL 3.3でビルドし中心画素RGBA 255,127,51,255を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Khronosの仕様と頂点属性資料、公開用のC++・CMake・手順へのリンクを確認。"
+        }
+      },
+      "summary": "OpenGLの仕様管理と固定機能の履歴、VAOとVBO、座標変換を修正。実行可能な三角形の例を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Windows OpenGL 3.3で実行。macOSとLinuxでの実行、全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/opengl-basics-and-history/index.zh-tw.md": {
+      "source": "post/opengl-basics-and-history/index.md",
+      "sourceHash": "1198c19ef3a8a02593634d3874fbffbe93c8d0489d3bb102ffbfd7adfec122c8",
+      "translationHash": "895dddb9eb421c299b799f62baae83af22e1cb1178434f0d12e4f8a465880d63",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で歴史、固定機能、パイプラインとAPIの選択を照合。OpenGL 3.0の非推奨化と3.2 Coreを区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Khronos資料でGLSL、VAO、VBOの役割を確認。無関係なレザー製品への翻訳リンクを除去。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "列ベクトルに対するPVMの順序と透視除算を明記。13版の数式をEdgeで描画確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "GLSLを共通の実行例と一致させ、GLFW/GLADのC++とCMakeを追加。Windows OpenGL 3.3でビルドし中心画素RGBA 255,127,51,255を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Khronosの仕様と頂点属性資料、公開用のC++・CMake・手順へのリンクを確認。"
+        }
+      },
+      "summary": "OpenGLの仕様管理と固定機能の履歴、VAOとVBO、座標変換を修正。実行可能な三角形の例を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Windows OpenGL 3.3で実行。macOSとLinuxでの実行、全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    }
+  }
+}

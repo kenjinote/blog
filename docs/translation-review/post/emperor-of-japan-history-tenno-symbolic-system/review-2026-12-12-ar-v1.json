@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/emperor-of-japan-history-tenno-symbolic-system/index.ar.md": {
+      "source": "post/emperor-of-japan-history-tenno-symbolic-system/index.md",
+      "sourceHash": "6323c795c463b4523917384e90bf687a8a384230a5e6f71207a8808efdfadbaf",
+      "translationHash": "2ce1453cc93c5e7e0b59420a3f99549a0505556e6c080a7c77fbb22bf0c5290f",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Arabic article section by section with the corrected Japanese source. Corrected the description of the Imperial Household Agency office, parent tombs in the Shihōhai diagram, the abalone offering, the Kofuku-ji pagoda anecdote, the one-million guerrilla estimate, and several claims that were stronger or more specific than the source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Arabic names and concepts for imperial court rituals, regalia, Ritsuryō offices, retired emperor institutions, female emperors and succession, State Shinto, constitutional doctrine, symbolic acts, and abdication; corrected the identified terms and title phrasing."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked all dates, reign numbers and quantities, including the approximately 1,500-year claim; ancient chronology (645, 663, 672, 701, 712, 720); Jōkyū and Nanbokuchō dates; 17 articles and 25 yen; the women-emperors count (8/10) and regnal table; 25 yen; 1935/1945/1946/1947 dates; the circa one-million estimate; 2016/2017/2019 dates; and the approximately 200-year interval. Confirmed no formula is present."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all 12 fenced blocks. The six Mermaid diagrams preserve their flow direction and edge structure; the six fixed-width outline/table blocks preserve line and row structure. No executable code is present."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "Neither the Japanese source nor Arabic translation contains external or internal Markdown link targets."
+        }
+      },
+      "summary": "Full Arabic source-to-translation review completed for the exact recorded hashes. Corrected identified omissions, mistranslations and unsupported intensifications. The Japanese source and all translations now use the same corrected section order and heading hierarchy.",
+      "limitations": [
+        "Reviewer was Codex (AI); an Arabic native-language editor has not verified idiom and register.",
+        "Historical claims were compared with the source text; cited primary and secondary materials were not independently revalidated in this translation pass.",
+        "Eleven other translations of this article remain unreviewed.",
+        "The site has not been published, so post-publication verification remains pending."
+      ]
+    }
+  }
+}

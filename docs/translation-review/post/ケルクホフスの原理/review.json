@@ -1,0 +1,460 @@
+{
+  "version": 1,
+  "article": "post/ケルクホフスの原理/index.md",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "Codex (AI)",
+  "sourceHash": "501be241bb66f970ed4ed4854d32a2898462486732740e8ea9a8d314b5a42e88",
+  "translations": [
+    "post/ケルクホフスの原理/index.ar.md",
+    "post/ケルクホフスの原理/index.de.md",
+    "post/ケルクホフスの原理/index.en.md",
+    "post/ケルクホフスの原理/index.es.md",
+    "post/ケルクホフスの原理/index.fr.md",
+    "post/ケルクホフスの原理/index.hi.md",
+    "post/ケルクホフスの原理/index.id.md",
+    "post/ケルクホフスの原理/index.ko.md",
+    "post/ケルクホフスの原理/index.pt.md",
+    "post/ケルクホフスの原理/index.ru.md",
+    "post/ケルクホフスの原理/index.zh-cn.md",
+    "post/ケルクホフスの原理/index.zh-tw.md"
+  ],
+  "reviews": {
+    "post/ケルクホフスの原理/index.ar.md": {
+      "source": "post/ケルクホフスの原理/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "501be241bb66f970ed4ed4854d32a2898462486732740e8ea9a8d314b5a42e88",
+      "translationHash": "76d389a902d95b85d79b8d98c3656238de560beafeb1809bff993e447d5ea943",
+      "reviewKind": "ai",
+      "summary": "日本語原文と当該翻訳の全節を照合。暗号方式が既知でも安全性を保つ設計原則と、公開だけでは安全性の証明にならない点を正確化し、歴史資料を追加。",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳を各節ごとに照合。暗号方式が既知でも安全性を保つ設計原則として説明し、方式の公開だけでは安全性を証明しないこと、Kerckhoffsの1883年の六原則の一つという歴史的背景を全版で明確化。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "暗号システム／暗号方式／アルゴリズム／鍵／鍵管理の区別と、多言語のKerckhoffs表記を確認。断定的な「公開されても壊れない強さ＝真の安全」という表現を、方式既知を前提とする設計要件に修正。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "原文・翻訳のいずれにも数式や数量計算なし。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "原文・翻訳のいずれにもコード例なし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "全12翻訳に1883年の原典と六原則を説明するPetitcolas資料を追加し、リンク先と主張の根拠を照合。英語版の見出し内で単語を分断していた内部リンクを除去し、ドイツ語版の暗号説明に紛れ込んだ無関係なZustandリンクを除去。"
+        }
+      },
+      "limitations": [
+        "CodexによるAI校閲。各言語の母語話者による文体・自然さの確認は未実施。",
+        "Markdownと内容の静的確認まで。サイトビルド、レンダリング、公開、および公開後確認は未実施。",
+        "対象はこの13版（日本語原文と12言語翻訳）の本文・用語・リンク。サイト全体の校閲完了を意味しない。"
+      ]
+    },
+    "post/ケルクホフスの原理/index.de.md": {
+      "source": "post/ケルクホフスの原理/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "501be241bb66f970ed4ed4854d32a2898462486732740e8ea9a8d314b5a42e88",
+      "translationHash": "c5d7b1e71f30be6c0c49c658313226ca0cfec2276e32e7fd50df10c8e871a304",
+      "reviewKind": "ai",
+      "summary": "日本語原文と当該翻訳の全節を照合。暗号方式が既知でも安全性を保つ設計原則と、公開だけでは安全性の証明にならない点を正確化し、歴史資料を追加。",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳を各節ごとに照合。暗号方式が既知でも安全性を保つ設計原則として説明し、方式の公開だけでは安全性を証明しないこと、Kerckhoffsの1883年の六原則の一つという歴史的背景を全版で明確化。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "暗号システム／暗号方式／アルゴリズム／鍵／鍵管理の区別と、多言語のKerckhoffs表記を確認。断定的な「公開されても壊れない強さ＝真の安全」という表現を、方式既知を前提とする設計要件に修正。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "原文・翻訳のいずれにも数式や数量計算なし。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "原文・翻訳のいずれにもコード例なし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "全12翻訳に1883年の原典と六原則を説明するPetitcolas資料を追加し、リンク先と主張の根拠を照合。英語版の見出し内で単語を分断していた内部リンクを除去し、ドイツ語版の暗号説明に紛れ込んだ無関係なZustandリンクを除去。"
+        }
+      },
+      "limitations": [
+        "CodexによるAI校閲。各言語の母語話者による文体・自然さの確認は未実施。",
+        "Markdownと内容の静的確認まで。サイトビルド、レンダリング、公開、および公開後確認は未実施。",
+        "対象はこの13版（日本語原文と12言語翻訳）の本文・用語・リンク。サイト全体の校閲完了を意味しない。"
+      ]
+    },
+    "post/ケルクホフスの原理/index.en.md": {
+      "source": "post/ケルクホフスの原理/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "501be241bb66f970ed4ed4854d32a2898462486732740e8ea9a8d314b5a42e88",
+      "translationHash": "9ecaa2363bd0d0dd6416a70d51aac95899bc1e7112d21fe506298235bb7c98f3",
+      "reviewKind": "ai",
+      "summary": "日本語原文と当該翻訳の全節を照合。暗号方式が既知でも安全性を保つ設計原則と、公開だけでは安全性の証明にならない点を正確化し、歴史資料を追加。",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳を各節ごとに照合。暗号方式が既知でも安全性を保つ設計原則として説明し、方式の公開だけでは安全性を証明しないこと、Kerckhoffsの1883年の六原則の一つという歴史的背景を全版で明確化。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "暗号システム／暗号方式／アルゴリズム／鍵／鍵管理の区別と、多言語のKerckhoffs表記を確認。断定的な「公開されても壊れない強さ＝真の安全」という表現を、方式既知を前提とする設計要件に修正。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "原文・翻訳のいずれにも数式や数量計算なし。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "原文・翻訳のいずれにもコード例なし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "全12翻訳に1883年の原典と六原則を説明するPetitcolas資料を追加し、リンク先と主張の根拠を照合。英語版の見出し内で単語を分断していた内部リンクを除去し、ドイツ語版の暗号説明に紛れ込んだ無関係なZustandリンクを除去。"
+        }
+      },
+      "limitations": [
+        "CodexによるAI校閲。各言語の母語話者による文体・自然さの確認は未実施。",
+        "Markdownと内容の静的確認まで。サイトビルド、レンダリング、公開、および公開後確認は未実施。",
+        "対象はこの13版（日本語原文と12言語翻訳）の本文・用語・リンク。サイト全体の校閲完了を意味しない。"
+      ]
+    },
+    "post/ケルクホフスの原理/index.es.md": {
+      "source": "post/ケルクホフスの原理/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "501be241bb66f970ed4ed4854d32a2898462486732740e8ea9a8d314b5a42e88",
+      "translationHash": "9cd50dc6df35dac99443f0a26d42c676d027f1ec1dfc1718d8e8386300fec8d5",
+      "reviewKind": "ai",
+      "summary": "日本語原文と当該翻訳の全節を照合。暗号方式が既知でも安全性を保つ設計原則と、公開だけでは安全性の証明にならない点を正確化し、歴史資料を追加。",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳を各節ごとに照合。暗号方式が既知でも安全性を保つ設計原則として説明し、方式の公開だけでは安全性を証明しないこと、Kerckhoffsの1883年の六原則の一つという歴史的背景を全版で明確化。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "暗号システム／暗号方式／アルゴリズム／鍵／鍵管理の区別と、多言語のKerckhoffs表記を確認。断定的な「公開されても壊れない強さ＝真の安全」という表現を、方式既知を前提とする設計要件に修正。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "原文・翻訳のいずれにも数式や数量計算なし。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "原文・翻訳のいずれにもコード例なし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "全12翻訳に1883年の原典と六原則を説明するPetitcolas資料を追加し、リンク先と主張の根拠を照合。英語版の見出し内で単語を分断していた内部リンクを除去し、ドイツ語版の暗号説明に紛れ込んだ無関係なZustandリンクを除去。"
+        }
+      },
+      "limitations": [
+        "CodexによるAI校閲。各言語の母語話者による文体・自然さの確認は未実施。",
+        "Markdownと内容の静的確認まで。サイトビルド、レンダリング、公開、および公開後確認は未実施。",
+        "対象はこの13版（日本語原文と12言語翻訳）の本文・用語・リンク。サイト全体の校閲完了を意味しない。"
+      ]
+    },
+    "post/ケルクホフスの原理/index.fr.md": {
+      "source": "post/ケルクホフスの原理/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "501be241bb66f970ed4ed4854d32a2898462486732740e8ea9a8d314b5a42e88",
+      "translationHash": "55de08ba80883fd7b4060fc8df89fa5ead815907f66ac249ae38a81c4ca55664",
+      "reviewKind": "ai",
+      "summary": "日本語原文と当該翻訳の全節を照合。暗号方式が既知でも安全性を保つ設計原則と、公開だけでは安全性の証明にならない点を正確化し、歴史資料を追加。",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳を各節ごとに照合。暗号方式が既知でも安全性を保つ設計原則として説明し、方式の公開だけでは安全性を証明しないこと、Kerckhoffsの1883年の六原則の一つという歴史的背景を全版で明確化。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "暗号システム／暗号方式／アルゴリズム／鍵／鍵管理の区別と、多言語のKerckhoffs表記を確認。断定的な「公開されても壊れない強さ＝真の安全」という表現を、方式既知を前提とする設計要件に修正。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "原文・翻訳のいずれにも数式や数量計算なし。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "原文・翻訳のいずれにもコード例なし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "全12翻訳に1883年の原典と六原則を説明するPetitcolas資料を追加し、リンク先と主張の根拠を照合。英語版の見出し内で単語を分断していた内部リンクを除去し、ドイツ語版の暗号説明に紛れ込んだ無関係なZustandリンクを除去。"
+        }
+      },
+      "limitations": [
+        "CodexによるAI校閲。各言語の母語話者による文体・自然さの確認は未実施。",
+        "Markdownと内容の静的確認まで。サイトビルド、レンダリング、公開、および公開後確認は未実施。",
+        "対象はこの13版（日本語原文と12言語翻訳）の本文・用語・リンク。サイト全体の校閲完了を意味しない。"
+      ]
+    },
+    "post/ケルクホフスの原理/index.hi.md": {
+      "source": "post/ケルクホフスの原理/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "501be241bb66f970ed4ed4854d32a2898462486732740e8ea9a8d314b5a42e88",
+      "translationHash": "9134a7a9c77936752929543ac058943b51f4aa8bbdd9ebf9c9a5b0065d99c247",
+      "reviewKind": "ai",
+      "summary": "日本語原文と当該翻訳の全節を照合。暗号方式が既知でも安全性を保つ設計原則と、公開だけでは安全性の証明にならない点を正確化し、歴史資料を追加。",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳を各節ごとに照合。暗号方式が既知でも安全性を保つ設計原則として説明し、方式の公開だけでは安全性を証明しないこと、Kerckhoffsの1883年の六原則の一つという歴史的背景を全版で明確化。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "暗号システム／暗号方式／アルゴリズム／鍵／鍵管理の区別と、多言語のKerckhoffs表記を確認。断定的な「公開されても壊れない強さ＝真の安全」という表現を、方式既知を前提とする設計要件に修正。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "原文・翻訳のいずれにも数式や数量計算なし。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "原文・翻訳のいずれにもコード例なし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "全12翻訳に1883年の原典と六原則を説明するPetitcolas資料を追加し、リンク先と主張の根拠を照合。英語版の見出し内で単語を分断していた内部リンクを除去し、ドイツ語版の暗号説明に紛れ込んだ無関係なZustandリンクを除去。"
+        }
+      },
+      "limitations": [
+        "CodexによるAI校閲。各言語の母語話者による文体・自然さの確認は未実施。",
+        "Markdownと内容の静的確認まで。サイトビルド、レンダリング、公開、および公開後確認は未実施。",
+        "対象はこの13版（日本語原文と12言語翻訳）の本文・用語・リンク。サイト全体の校閲完了を意味しない。"
+      ]
+    },
+    "post/ケルクホフスの原理/index.id.md": {
+      "source": "post/ケルクホフスの原理/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "501be241bb66f970ed4ed4854d32a2898462486732740e8ea9a8d314b5a42e88",
+      "translationHash": "e1344a9c1d9972d411e66b721e9189a73aee4787d2b910f340e9a01bada23a18",
+      "reviewKind": "ai",
+      "summary": "日本語原文と当該翻訳の全節を照合。暗号方式が既知でも安全性を保つ設計原則と、公開だけでは安全性の証明にならない点を正確化し、歴史資料を追加。",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳を各節ごとに照合。暗号方式が既知でも安全性を保つ設計原則として説明し、方式の公開だけでは安全性を証明しないこと、Kerckhoffsの1883年の六原則の一つという歴史的背景を全版で明確化。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "暗号システム／暗号方式／アルゴリズム／鍵／鍵管理の区別と、多言語のKerckhoffs表記を確認。断定的な「公開されても壊れない強さ＝真の安全」という表現を、方式既知を前提とする設計要件に修正。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "原文・翻訳のいずれにも数式や数量計算なし。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "原文・翻訳のいずれにもコード例なし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "全12翻訳に1883年の原典と六原則を説明するPetitcolas資料を追加し、リンク先と主張の根拠を照合。英語版の見出し内で単語を分断していた内部リンクを除去し、ドイツ語版の暗号説明に紛れ込んだ無関係なZustandリンクを除去。"
+        }
+      },
+      "limitations": [
+        "CodexによるAI校閲。各言語の母語話者による文体・自然さの確認は未実施。",
+        "Markdownと内容の静的確認まで。サイトビルド、レンダリング、公開、および公開後確認は未実施。",
+        "対象はこの13版（日本語原文と12言語翻訳）の本文・用語・リンク。サイト全体の校閲完了を意味しない。"
+      ]
+    },
+    "post/ケルクホフスの原理/index.ko.md": {
+      "source": "post/ケルクホフスの原理/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "501be241bb66f970ed4ed4854d32a2898462486732740e8ea9a8d314b5a42e88",
+      "translationHash": "3c8b968e236e7e0dbc359b02cb1d8695bf5efa1db48b8721e6ad1d94aa4ae407",
+      "reviewKind": "ai",
+      "summary": "日本語原文と当該翻訳の全節を照合。暗号方式が既知でも安全性を保つ設計原則と、公開だけでは安全性の証明にならない点を正確化し、歴史資料を追加。",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳を各節ごとに照合。暗号方式が既知でも安全性を保つ設計原則として説明し、方式の公開だけでは安全性を証明しないこと、Kerckhoffsの1883年の六原則の一つという歴史的背景を全版で明確化。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "暗号システム／暗号方式／アルゴリズム／鍵／鍵管理の区別と、多言語のKerckhoffs表記を確認。断定的な「公開されても壊れない強さ＝真の安全」という表現を、方式既知を前提とする設計要件に修正。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "原文・翻訳のいずれにも数式や数量計算なし。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "原文・翻訳のいずれにもコード例なし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "全12翻訳に1883年の原典と六原則を説明するPetitcolas資料を追加し、リンク先と主張の根拠を照合。英語版の見出し内で単語を分断していた内部リンクを除去し、ドイツ語版の暗号説明に紛れ込んだ無関係なZustandリンクを除去。"
+        }
+      },
+      "limitations": [
+        "CodexによるAI校閲。各言語の母語話者による文体・自然さの確認は未実施。",
+        "Markdownと内容の静的確認まで。サイトビルド、レンダリング、公開、および公開後確認は未実施。",
+        "対象はこの13版（日本語原文と12言語翻訳）の本文・用語・リンク。サイト全体の校閲完了を意味しない。"
+      ]
+    },
+    "post/ケルクホフスの原理/index.pt.md": {
+      "source": "post/ケルクホフスの原理/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "501be241bb66f970ed4ed4854d32a2898462486732740e8ea9a8d314b5a42e88",
+      "translationHash": "c85b02db0ead972dacca4d05cb9a3cd60a60ca131b14cd70c4ef12f1f09de4bf",
+      "reviewKind": "ai",
+      "summary": "日本語原文と当該翻訳の全節を照合。暗号方式が既知でも安全性を保つ設計原則と、公開だけでは安全性の証明にならない点を正確化し、歴史資料を追加。",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳を各節ごとに照合。暗号方式が既知でも安全性を保つ設計原則として説明し、方式の公開だけでは安全性を証明しないこと、Kerckhoffsの1883年の六原則の一つという歴史的背景を全版で明確化。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "暗号システム／暗号方式／アルゴリズム／鍵／鍵管理の区別と、多言語のKerckhoffs表記を確認。断定的な「公開されても壊れない強さ＝真の安全」という表現を、方式既知を前提とする設計要件に修正。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "原文・翻訳のいずれにも数式や数量計算なし。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "原文・翻訳のいずれにもコード例なし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "全12翻訳に1883年の原典と六原則を説明するPetitcolas資料を追加し、リンク先と主張の根拠を照合。英語版の見出し内で単語を分断していた内部リンクを除去し、ドイツ語版の暗号説明に紛れ込んだ無関係なZustandリンクを除去。"
+        }
+      },
+      "limitations": [
+        "CodexによるAI校閲。各言語の母語話者による文体・自然さの確認は未実施。",
+        "Markdownと内容の静的確認まで。サイトビルド、レンダリング、公開、および公開後確認は未実施。",
+        "対象はこの13版（日本語原文と12言語翻訳）の本文・用語・リンク。サイト全体の校閲完了を意味しない。"
+      ]
+    },
+    "post/ケルクホフスの原理/index.ru.md": {
+      "source": "post/ケルクホフスの原理/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "501be241bb66f970ed4ed4854d32a2898462486732740e8ea9a8d314b5a42e88",
+      "translationHash": "36658262b301f9332623ed5718f35fbe846f89147bc49ffb2262f16dd88c5548",
+      "reviewKind": "ai",
+      "summary": "日本語原文と当該翻訳の全節を照合。暗号方式が既知でも安全性を保つ設計原則と、公開だけでは安全性の証明にならない点を正確化し、歴史資料を追加。",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳を各節ごとに照合。暗号方式が既知でも安全性を保つ設計原則として説明し、方式の公開だけでは安全性を証明しないこと、Kerckhoffsの1883年の六原則の一つという歴史的背景を全版で明確化。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "暗号システム／暗号方式／アルゴリズム／鍵／鍵管理の区別と、多言語のKerckhoffs表記を確認。断定的な「公開されても壊れない強さ＝真の安全」という表現を、方式既知を前提とする設計要件に修正。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "原文・翻訳のいずれにも数式や数量計算なし。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "原文・翻訳のいずれにもコード例なし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "全12翻訳に1883年の原典と六原則を説明するPetitcolas資料を追加し、リンク先と主張の根拠を照合。英語版の見出し内で単語を分断していた内部リンクを除去し、ドイツ語版の暗号説明に紛れ込んだ無関係なZustandリンクを除去。"
+        }
+      },
+      "limitations": [
+        "CodexによるAI校閲。各言語の母語話者による文体・自然さの確認は未実施。",
+        "Markdownと内容の静的確認まで。サイトビルド、レンダリング、公開、および公開後確認は未実施。",
+        "対象はこの13版（日本語原文と12言語翻訳）の本文・用語・リンク。サイト全体の校閲完了を意味しない。"
+      ]
+    },
+    "post/ケルクホフスの原理/index.zh-cn.md": {
+      "source": "post/ケルクホフスの原理/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "501be241bb66f970ed4ed4854d32a2898462486732740e8ea9a8d314b5a42e88",
+      "translationHash": "b7a48497116ac7c6ca3bef7d5d1c952ad8fffaba9d56333b0d50a6d37e7212b5",
+      "reviewKind": "ai",
+      "summary": "日本語原文と当該翻訳の全節を照合。暗号方式が既知でも安全性を保つ設計原則と、公開だけでは安全性の証明にならない点を正確化し、歴史資料を追加。",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳を各節ごとに照合。暗号方式が既知でも安全性を保つ設計原則として説明し、方式の公開だけでは安全性を証明しないこと、Kerckhoffsの1883年の六原則の一つという歴史的背景を全版で明確化。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "暗号システム／暗号方式／アルゴリズム／鍵／鍵管理の区別と、多言語のKerckhoffs表記を確認。断定的な「公開されても壊れない強さ＝真の安全」という表現を、方式既知を前提とする設計要件に修正。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "原文・翻訳のいずれにも数式や数量計算なし。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "原文・翻訳のいずれにもコード例なし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "全12翻訳に1883年の原典と六原則を説明するPetitcolas資料を追加し、リンク先と主張の根拠を照合。英語版の見出し内で単語を分断していた内部リンクを除去し、ドイツ語版の暗号説明に紛れ込んだ無関係なZustandリンクを除去。"
+        }
+      },
+      "limitations": [
+        "CodexによるAI校閲。各言語の母語話者による文体・自然さの確認は未実施。",
+        "Markdownと内容の静的確認まで。サイトビルド、レンダリング、公開、および公開後確認は未実施。",
+        "対象はこの13版（日本語原文と12言語翻訳）の本文・用語・リンク。サイト全体の校閲完了を意味しない。"
+      ]
+    },
+    "post/ケルクホフスの原理/index.zh-tw.md": {
+      "source": "post/ケルクホフスの原理/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "501be241bb66f970ed4ed4854d32a2898462486732740e8ea9a8d314b5a42e88",
+      "translationHash": "dae13be14464b05d4fd809b391cc3b9e5690f4b31e3ca7d291b9350497f5984e",
+      "reviewKind": "ai",
+      "summary": "日本語原文と当該翻訳の全節を照合。暗号方式が既知でも安全性を保つ設計原則と、公開だけでは安全性の証明にならない点を正確化し、歴史資料を追加。",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳を各節ごとに照合。暗号方式が既知でも安全性を保つ設計原則として説明し、方式の公開だけでは安全性を証明しないこと、Kerckhoffsの1883年の六原則の一つという歴史的背景を全版で明確化。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "暗号システム／暗号方式／アルゴリズム／鍵／鍵管理の区別と、多言語のKerckhoffs表記を確認。断定的な「公開されても壊れない強さ＝真の安全」という表現を、方式既知を前提とする設計要件に修正。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "原文・翻訳のいずれにも数式や数量計算なし。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "原文・翻訳のいずれにもコード例なし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "全12翻訳に1883年の原典と六原則を説明するPetitcolas資料を追加し、リンク先と主張の根拠を照合。英語版の見出し内で単語を分断していた内部リンクを除去し、ドイツ語版の暗号説明に紛れ込んだ無関係なZustandリンクを除去。"
+        }
+      },
+      "limitations": [
+        "CodexによるAI校閲。各言語の母語話者による文体・自然さの確認は未実施。",
+        "Markdownと内容の静的確認まで。サイトビルド、レンダリング、公開、および公開後確認は未実施。",
+        "対象はこの13版（日本語原文と12言語翻訳）の本文・用語・リンク。サイト全体の校閲完了を意味しない。"
+      ]
+    }
+  },
+  "remaining": [
+    "CodexによるAI校閲。各言語の母語話者による文体・自然さの確認は未実施。",
+    "Markdownと内容の静的確認まで。サイトビルド、レンダリング、公開、および公開後確認は未実施。",
+    "対象はこの13版（日本語原文と12言語翻訳）の本文・用語・リンク。サイト全体の校閲完了を意味しない。"
+  ]
+}

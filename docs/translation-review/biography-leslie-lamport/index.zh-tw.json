@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-leslie-lamport/index.zh-tw.md": {
+      "source": "post/biography-leslie-lamport/index.md",
+      "sourceHash": "6ee4f6b4fcebf393c93a8549dce6d9effc88f58b41df6e582d28db142b314f64",
+      "translationHash": "090437be7f4aeff7d430fe6d00b068a94ff0ba66e0d8056057401b4780e465b0",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full Traditional Chinese edition and three diagrams with Japanese; repaired a fragmented opening and preserved technical chronology and relationships."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Lamport clock, happens-before, Proposer/Acceptor/Learner, quorum, BFT, LaTeX and TLA+ terms."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "N >= 3f + 1 is identical to the source and variables N and f are defined consistently."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Translated Japanese labels left in all three Mermaid diagrams into Traditional Chinese, preserving protocol names and graph relationships."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The sole Markdown target in both editions is the local portrait image Leslie_Lamport.jpg, which exists; no article hyperlinks appear."
+        }
+      },
+      "summary": "Reviewed the complete Traditional Chinese edition against Japanese; repaired a sentence fragment and translated Japanese text remaining in the three diagrams.",
+      "limitations": [
+        "AI-only review; no independent Traditional Chinese native-speaker or distributed-systems specialist review.",
+        "Public rendering and external verification remain pending."
+      ]
+    }
+  }
+}

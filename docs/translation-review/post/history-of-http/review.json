@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/history-of-http/index.ar.md": {
+      "source": "post/history-of-http/index.md",
+      "sourceHash": "2753f59cda7aa484de9cc63f4cfd85f2ee41c902536986f2cb4f4fa2ec2def86",
+      "translationHash": "9809fc0dc1192ea1df01ef3bcc9ff4eac3d2a9664d052b2d636cc6d1afdf5ae3",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳のHTTPの要求・応答、状態、Cookie、各版の説明を照合。HTTP/2のTCP待ちとHTTP/3の接続移行条件を補足。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ステートレス、持続的接続、フレーム、ストリーム、QUIC、Set-Cookieを仕様と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。レスポンス本文の13バイトをPythonで検証。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のHTTP/1.1要求・応答が一致し、PythonのHTTPパーサーで本文長を確認。CookieのMermaid図を13版でEdge描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "CERNのWeb史、RFC 9110～9114の該当仕様、RFC 6265、MDNのCookie資料を追加。"
+        }
+      },
+      "summary": "Content-Lengthを本文と一致させ、HTTPの状態とCookie、持続接続、多重化、QUICの説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画確認。英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-http/index.de.md": {
+      "source": "post/history-of-http/index.md",
+      "sourceHash": "2753f59cda7aa484de9cc63f4cfd85f2ee41c902536986f2cb4f4fa2ec2def86",
+      "translationHash": "4afdc2fa5d740ed25ec0995ce7cb851352bd5303b293204445c2407459587b4e",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳のHTTPの要求・応答、状態、Cookie、各版の説明を照合。HTTP/2のTCP待ちとHTTP/3の接続移行条件を補足。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ステートレス、持続的接続、フレーム、ストリーム、QUIC、Set-Cookieを仕様と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。レスポンス本文の13バイトをPythonで検証。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のHTTP/1.1要求・応答が一致し、PythonのHTTPパーサーで本文長を確認。CookieのMermaid図を13版でEdge描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "CERNのWeb史、RFC 9110～9114の該当仕様、RFC 6265、MDNのCookie資料を追加。"
+        }
+      },
+      "summary": "Content-Lengthを本文と一致させ、HTTPの状態とCookie、持続接続、多重化、QUICの説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画確認。英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-http/index.en.md": {
+      "source": "post/history-of-http/index.md",
+      "sourceHash": "2753f59cda7aa484de9cc63f4cfd85f2ee41c902536986f2cb4f4fa2ec2def86",
+      "translationHash": "ca5fa02118f28c422fd530043234cc9cb503acee081b09e6c3f8f423dc49d709",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳のHTTPの要求・応答、状態、Cookie、各版の説明を照合。HTTP/2のTCP待ちとHTTP/3の接続移行条件を補足。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ステートレス、持続的接続、フレーム、ストリーム、QUIC、Set-Cookieを仕様と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。レスポンス本文の13バイトをPythonで検証。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のHTTP/1.1要求・応答が一致し、PythonのHTTPパーサーで本文長を確認。CookieのMermaid図を13版でEdge描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "CERNのWeb史、RFC 9110～9114の該当仕様、RFC 6265、MDNのCookie資料を追加。"
+        }
+      },
+      "summary": "Content-Lengthを本文と一致させ、HTTPの状態とCookie、持続接続、多重化、QUICの説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画確認。英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-http/index.es.md": {
+      "source": "post/history-of-http/index.md",
+      "sourceHash": "2753f59cda7aa484de9cc63f4cfd85f2ee41c902536986f2cb4f4fa2ec2def86",
+      "translationHash": "ffe181e7ee5e7413dbc2e1f27240860507d1358ff7b412ade352a797efd3849a",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳のHTTPの要求・応答、状態、Cookie、各版の説明を照合。HTTP/2のTCP待ちとHTTP/3の接続移行条件を補足。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ステートレス、持続的接続、フレーム、ストリーム、QUIC、Set-Cookieを仕様と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。レスポンス本文の13バイトをPythonで検証。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のHTTP/1.1要求・応答が一致し、PythonのHTTPパーサーで本文長を確認。CookieのMermaid図を13版でEdge描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "CERNのWeb史、RFC 9110～9114の該当仕様、RFC 6265、MDNのCookie資料を追加。"
+        }
+      },
+      "summary": "Content-Lengthを本文と一致させ、HTTPの状態とCookie、持続接続、多重化、QUICの説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画確認。英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-http/index.fr.md": {
+      "source": "post/history-of-http/index.md",
+      "sourceHash": "2753f59cda7aa484de9cc63f4cfd85f2ee41c902536986f2cb4f4fa2ec2def86",
+      "translationHash": "d106157911279633a8c30405183617865f70cee8b414d757f5ed53db4165dae5",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳のHTTPの要求・応答、状態、Cookie、各版の説明を照合。HTTP/2のTCP待ちとHTTP/3の接続移行条件を補足。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ステートレス、持続的接続、フレーム、ストリーム、QUIC、Set-Cookieを仕様と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。レスポンス本文の13バイトをPythonで検証。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のHTTP/1.1要求・応答が一致し、PythonのHTTPパーサーで本文長を確認。CookieのMermaid図を13版でEdge描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "CERNのWeb史、RFC 9110～9114の該当仕様、RFC 6265、MDNのCookie資料を追加。"
+        }
+      },
+      "summary": "Content-Lengthを本文と一致させ、HTTPの状態とCookie、持続接続、多重化、QUICの説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画確認。英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-http/index.hi.md": {
+      "source": "post/history-of-http/index.md",
+      "sourceHash": "2753f59cda7aa484de9cc63f4cfd85f2ee41c902536986f2cb4f4fa2ec2def86",
+      "translationHash": "583310514bf83ff5847c86739614bfb5b511b93ad5511f557d3b5d4ac111dc84",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳のHTTPの要求・応答、状態、Cookie、各版の説明を照合。HTTP/2のTCP待ちとHTTP/3の接続移行条件を補足。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ステートレス、持続的接続、フレーム、ストリーム、QUIC、Set-Cookieを仕様と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。レスポンス本文の13バイトをPythonで検証。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のHTTP/1.1要求・応答が一致し、PythonのHTTPパーサーで本文長を確認。CookieのMermaid図を13版でEdge描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "CERNのWeb史、RFC 9110～9114の該当仕様、RFC 6265、MDNのCookie資料を追加。"
+        }
+      },
+      "summary": "Content-Lengthを本文と一致させ、HTTPの状態とCookie、持続接続、多重化、QUICの説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画確認。英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-http/index.id.md": {
+      "source": "post/history-of-http/index.md",
+      "sourceHash": "2753f59cda7aa484de9cc63f4cfd85f2ee41c902536986f2cb4f4fa2ec2def86",
+      "translationHash": "ab4beaa39c1db5b5f7ca69aa73e3f8c36d1999e040b86d022ebe8d4f7b4a3f7b",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳のHTTPの要求・応答、状態、Cookie、各版の説明を照合。HTTP/2のTCP待ちとHTTP/3の接続移行条件を補足。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ステートレス、持続的接続、フレーム、ストリーム、QUIC、Set-Cookieを仕様と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。レスポンス本文の13バイトをPythonで検証。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のHTTP/1.1要求・応答が一致し、PythonのHTTPパーサーで本文長を確認。CookieのMermaid図を13版でEdge描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "CERNのWeb史、RFC 9110～9114の該当仕様、RFC 6265、MDNのCookie資料を追加。"
+        }
+      },
+      "summary": "Content-Lengthを本文と一致させ、HTTPの状態とCookie、持続接続、多重化、QUICの説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画確認。英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-http/index.ko.md": {
+      "source": "post/history-of-http/index.md",
+      "sourceHash": "2753f59cda7aa484de9cc63f4cfd85f2ee41c902536986f2cb4f4fa2ec2def86",
+      "translationHash": "18db37a5266b745dd1a0397497d0357e844e92a7e58ea5e2d971ee86911fda50",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳のHTTPの要求・応答、状態、Cookie、各版の説明を照合。HTTP/2のTCP待ちとHTTP/3の接続移行条件を補足。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ステートレス、持続的接続、フレーム、ストリーム、QUIC、Set-Cookieを仕様と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。レスポンス本文の13バイトをPythonで検証。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のHTTP/1.1要求・応答が一致し、PythonのHTTPパーサーで本文長を確認。CookieのMermaid図を13版でEdge描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "CERNのWeb史、RFC 9110～9114の該当仕様、RFC 6265、MDNのCookie資料を追加。"
+        }
+      },
+      "summary": "Content-Lengthを本文と一致させ、HTTPの状態とCookie、持続接続、多重化、QUICの説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画確認。英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-http/index.pt.md": {
+      "source": "post/history-of-http/index.md",
+      "sourceHash": "2753f59cda7aa484de9cc63f4cfd85f2ee41c902536986f2cb4f4fa2ec2def86",
+      "translationHash": "b9c8eb76a56548f68a56a5b63260b9b1356afd6c4b02fdb00d0699b503a44fff",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳のHTTPの要求・応答、状態、Cookie、各版の説明を照合。HTTP/2のTCP待ちとHTTP/3の接続移行条件を補足。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ステートレス、持続的接続、フレーム、ストリーム、QUIC、Set-Cookieを仕様と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。レスポンス本文の13バイトをPythonで検証。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のHTTP/1.1要求・応答が一致し、PythonのHTTPパーサーで本文長を確認。CookieのMermaid図を13版でEdge描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "CERNのWeb史、RFC 9110～9114の該当仕様、RFC 6265、MDNのCookie資料を追加。"
+        }
+      },
+      "summary": "Content-Lengthを本文と一致させ、HTTPの状態とCookie、持続接続、多重化、QUICの説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画確認。英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-http/index.ru.md": {
+      "source": "post/history-of-http/index.md",
+      "sourceHash": "2753f59cda7aa484de9cc63f4cfd85f2ee41c902536986f2cb4f4fa2ec2def86",
+      "translationHash": "093905eb8d1b4a370294db018eead5c36ad5997ef617844bb48d8635c0c57bda",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳のHTTPの要求・応答、状態、Cookie、各版の説明を照合。HTTP/2のTCP待ちとHTTP/3の接続移行条件を補足。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ステートレス、持続的接続、フレーム、ストリーム、QUIC、Set-Cookieを仕様と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。レスポンス本文の13バイトをPythonで検証。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のHTTP/1.1要求・応答が一致し、PythonのHTTPパーサーで本文長を確認。CookieのMermaid図を13版でEdge描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "CERNのWeb史、RFC 9110～9114の該当仕様、RFC 6265、MDNのCookie資料を追加。"
+        }
+      },
+      "summary": "Content-Lengthを本文と一致させ、HTTPの状態とCookie、持続接続、多重化、QUICの説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画確認。英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-http/index.zh-cn.md": {
+      "source": "post/history-of-http/index.md",
+      "sourceHash": "2753f59cda7aa484de9cc63f4cfd85f2ee41c902536986f2cb4f4fa2ec2def86",
+      "translationHash": "0aee226f9b59ea5cb7f5c4d5bb954d9c316d51d2100e1cac430cc71f73dc530e",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳のHTTPの要求・応答、状態、Cookie、各版の説明を照合。HTTP/2のTCP待ちとHTTP/3の接続移行条件を補足。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ステートレス、持続的接続、フレーム、ストリーム、QUIC、Set-Cookieを仕様と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。レスポンス本文の13バイトをPythonで検証。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のHTTP/1.1要求・応答が一致し、PythonのHTTPパーサーで本文長を確認。CookieのMermaid図を13版でEdge描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "CERNのWeb史、RFC 9110～9114の該当仕様、RFC 6265、MDNのCookie資料を追加。"
+        }
+      },
+      "summary": "Content-Lengthを本文と一致させ、HTTPの状態とCookie、持続接続、多重化、QUICの説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画確認。英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-http/index.zh-tw.md": {
+      "source": "post/history-of-http/index.md",
+      "sourceHash": "2753f59cda7aa484de9cc63f4cfd85f2ee41c902536986f2cb4f4fa2ec2def86",
+      "translationHash": "fe8fa56227de2cab703289b5583f820b0ae1a3f4687dd3688c300efc66e45338",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳のHTTPの要求・応答、状態、Cookie、各版の説明を照合。HTTP/2のTCP待ちとHTTP/3の接続移行条件を補足。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ステートレス、持続的接続、フレーム、ストリーム、QUIC、Set-Cookieを仕様と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。レスポンス本文の13バイトをPythonで検証。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のHTTP/1.1要求・応答が一致し、PythonのHTTPパーサーで本文長を確認。CookieのMermaid図を13版でEdge描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "CERNのWeb史、RFC 9110～9114の該当仕様、RFC 6265、MDNのCookie資料を追加。"
+        }
+      },
+      "summary": "Content-Lengthを本文と一致させ、HTTPの状態とCookie、持続接続、多重化、QUICの説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画確認。英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    }
+  }
+}

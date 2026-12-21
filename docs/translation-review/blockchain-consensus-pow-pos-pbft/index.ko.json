@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/blockchain-consensus-pow-pos-pbft/index.ko.md": {
+      "source": "post/blockchain-consensus-pow-pos-pbft/index.md",
+      "sourceHash": "3c0bea6484f4823f383483724cc8c22278b6629e90f192150ce029c94b1d9832",
+      "translationHash": "45374da911d0256a50d82e9bb7a796c3699be01d9802bb4c733ba41a16799bd8",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete revised locale with the Japanese source: Byzantine-fault model and scope of N=3f+1; FLP safety/liveness limit; Bitcoin cumulative-work fork choice and probabilistic settlement; protocol-specific PoS selection and penalties; PBFT phases, quorum assumptions, liveness and message growth; and the heuristic status of the trilemma."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for consensus, Byzantine fault, state-machine replication, asynchrony, crash failure, proof of work, cumulative work, reorganization, proof of stake, validator, slashing, finality, quorum, and permissioned network."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the shared relations N=3f+1 and 2f+1 under their stated classical BFT/PBFT fault assumptions; confirmed that they are not presented as universal protocol laws. No numerical TPS or universal energy percentage remains."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The source contained no executable program. Mermaid flowcharts and the message-sequence diagram were removed because they encoded simplified or misleading claims; the revised article has no code blocks."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all six linked primary papers or official protocol documentation: Lamport–Shostak–Pease, Fischer–Lynch–Paterson, Nakamoto, Castro–Liskov, Ethereum PoS, and The Merge. Confirmed the local eyecatch asset exists; there are no internal Markdown links."
+        }
+      },
+      "summary": "全言語で分散合意の前提と限界を明示し、累積作業量によるPoWの選択、Ethereum固有のPoS例、PBFTのクォーラムと進行条件を区別して説明するよう改稿した。",
+      "limitations": [
+        "Reviewer is AI (Codex); no independent distributed-systems researcher or native-speaker proofreading is claimed.",
+        "Evidence applies only to the exact Japanese source and translation hashes recorded here.",
+        "This is an introductory comparison, not a formal proof or an exhaustive survey of consensus protocols and attacks. Protocol guarantees depend on their stated network, identity, and adversary models.",
+        "No Thai translation exists in this bundle. No deployment or public post-publication inspection was performed."
+      ]
+    }
+  }
+}

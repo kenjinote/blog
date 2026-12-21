@@ -338,13 +338,13 @@
     },
     "post/history-of-unicode-encoding/index.ar.md": {
       "source": "post/history-of-unicode-encoding/index.md",
-      "reviewedAt": "2026-12-19",
+      "reviewedAt": "2026-12-16",
       "reviewer": "Codex (AI)",
       "sourceHash": "189e520a5bc0d003cbb80cade44dc0625034260a85595fefdf370311a5196d4c",
       "translationHash": "e15bf08d569684cca786802c45822f32cba9c409297bb798f2303d93a365b4af",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/history-of-unicode-encoding/review.json",
-      "evidenceHash": "d4ec8f28fd42da49bd226d6b121f46ab5abfe0fb213e55696d1933c104393e54"
+      "evidenceHash": "c65a6e0d0660b0f1f2c00c397b978809d966bda4dd2f3d7cc7e4f90e403ceae9"
     },
     "post/history-of-unicode-encoding/index.ru.md": {
       "source": "post/history-of-unicode-encoding/index.md",
@@ -3608,123 +3608,123 @@
     },
     "post/囚人のジレンマ/index.en.md": {
       "source": "post/囚人のジレンマ/index.md",
-      "reviewedAt": "2026-11-28",
+      "reviewedAt": "2026-11-11",
       "reviewer": "Codex (AI)",
-      "sourceHash": "e3bc6361fc41cb3348292f23f3f4f6527aaf3f590f7ea7576b8a80a8caf2b247",
-      "translationHash": "b0c90d5be465ef79abae879b94e4eead5704a2e5b2dc5808823e277876e1760e",
+      "sourceHash": "48910271e0dbaa369da1ceda711a4e3fca6e28d530174a683bca45178d8b501f",
+      "translationHash": "c44967b1407890aedcef92989919c83464deeba7c1448132f03c5f0368a37a72",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/batch-030.json",
-      "evidenceHash": "128573e112036a2cbcaf5aa08b9f95f043642ea2d23ce55726b340822e49378c"
+      "evidenceHash": "ca578127ba609a175ba3bc80319ea8e1a8de8f6fb67e21b36a6cf55fa5776d28"
     },
     "post/囚人のジレンマ/index.zh-cn.md": {
       "source": "post/囚人のジレンマ/index.md",
-      "reviewedAt": "2026-11-28",
+      "reviewedAt": "2026-11-11",
       "reviewer": "Codex (AI)",
-      "sourceHash": "e3bc6361fc41cb3348292f23f3f4f6527aaf3f590f7ea7576b8a80a8caf2b247",
-      "translationHash": "4c49561cb6061fe47a4855397889151b1fbe4a0860244ca7395e8f35e8948dbf",
+      "sourceHash": "48910271e0dbaa369da1ceda711a4e3fca6e28d530174a683bca45178d8b501f",
+      "translationHash": "0ec4e3815dcf8477e69bf15434d8477888fa8d8b24f2f8a238b318d4b51046be",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/batch-030.json",
-      "evidenceHash": "4419d58e39af56062f9d846c1b0c0d30753a38865bca59651faec520fe60709c"
+      "evidenceHash": "5d2fc36b8b0d2ddf476824aec854c27f6cd6e48ed16d4d120c93d32b5e6dca8b"
     },
     "post/囚人のジレンマ/index.zh-tw.md": {
       "source": "post/囚人のジレンマ/index.md",
-      "reviewedAt": "2026-11-28",
+      "reviewedAt": "2026-11-11",
       "reviewer": "Codex (AI)",
-      "sourceHash": "e3bc6361fc41cb3348292f23f3f4f6527aaf3f590f7ea7576b8a80a8caf2b247",
-      "translationHash": "8dd396daa56b7d3ef752d21000a65eecd44d89631a0384f014bdfc3bf901eaee",
+      "sourceHash": "48910271e0dbaa369da1ceda711a4e3fca6e28d530174a683bca45178d8b501f",
+      "translationHash": "2d3f6dcd5e28de9210088bf281bff547c4bac266dec8edf9761217d484a8bffa",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/batch-030.json",
-      "evidenceHash": "7994d43882d2df3e34f607df384c0e661af169a1e22b8f6630e3dde7784a8e63"
+      "evidenceHash": "3381f3e4ee720d3af6d749140fc23a5e645c6435fe99df715697323e15c29d4b"
     },
     "post/囚人のジレンマ/index.es.md": {
       "source": "post/囚人のジレンマ/index.md",
-      "reviewedAt": "2026-11-28",
+      "reviewedAt": "2026-11-11",
       "reviewer": "Codex (AI)",
-      "sourceHash": "e3bc6361fc41cb3348292f23f3f4f6527aaf3f590f7ea7576b8a80a8caf2b247",
-      "translationHash": "7cf7261176cbb358285407c406d1a6464dda12de0b9be61bc1651d793f7d6ac1",
+      "sourceHash": "48910271e0dbaa369da1ceda711a4e3fca6e28d530174a683bca45178d8b501f",
+      "translationHash": "6ab4b9e22d4958ecdbecc7c27cef9f27aae4a9ad9c6e41c6927238075c61f258",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/batch-030.json",
-      "evidenceHash": "aa7d4b47c45c220c5fe36f505ca7f51a9ebaa1032a7a691f982c77c8f8d1a39c"
+      "evidenceHash": "37f92b13b74c7bcf2f32cf168b7f2eb620bc8fcafff5c3803488d9e9db4d7613"
     },
     "post/囚人のジレンマ/index.ko.md": {
       "source": "post/囚人のジレンマ/index.md",
-      "reviewedAt": "2026-11-28",
+      "reviewedAt": "2026-11-11",
       "reviewer": "Codex (AI)",
-      "sourceHash": "e3bc6361fc41cb3348292f23f3f4f6527aaf3f590f7ea7576b8a80a8caf2b247",
-      "translationHash": "bf9f9277b6d8825191a820a8771d1adbd2a5d57f2806e953c3d5e31a8d3c59c0",
+      "sourceHash": "48910271e0dbaa369da1ceda711a4e3fca6e28d530174a683bca45178d8b501f",
+      "translationHash": "26addfec01d767a2639a1adc6ae316e882d09db10a6bca39b563fe9a172922a3",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/batch-030.json",
-      "evidenceHash": "81bea5cffff0f113cec0e942078e9be91c016fa9475e441cc44d41a3bcaf5bf7"
+      "evidenceHash": "b7a981677979e6ed92e6df1a60dddd8b03b5398d42471eb3d7ddeadb1bccbd4b"
     },
     "post/囚人のジレンマ/index.pt.md": {
       "source": "post/囚人のジレンマ/index.md",
-      "reviewedAt": "2026-11-28",
+      "reviewedAt": "2026-11-11",
       "reviewer": "Codex (AI)",
-      "sourceHash": "e3bc6361fc41cb3348292f23f3f4f6527aaf3f590f7ea7576b8a80a8caf2b247",
-      "translationHash": "2ed70da0ec2ba9058ac2ea2a042315e0bf4b7d324cd82e86b4adfa46050f33d4",
+      "sourceHash": "48910271e0dbaa369da1ceda711a4e3fca6e28d530174a683bca45178d8b501f",
+      "translationHash": "63b8d469f52e161c4300b9ba0a28a75a76fb942827b19338c5cd8b6d559e894d",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/batch-030.json",
-      "evidenceHash": "7641d0f56f285e91850a5723215853c8f0080f876d4a6c58b434533b7722aab2"
+      "evidenceHash": "a6fd261b35ce6449a2a10aa07b179e1cbaf22c924d5cb86762752b908f37dbde"
     },
     "post/囚人のジレンマ/index.fr.md": {
       "source": "post/囚人のジレンマ/index.md",
-      "reviewedAt": "2026-11-28",
+      "reviewedAt": "2026-11-11",
       "reviewer": "Codex (AI)",
-      "sourceHash": "e3bc6361fc41cb3348292f23f3f4f6527aaf3f590f7ea7576b8a80a8caf2b247",
-      "translationHash": "93be08b05ca6a3381e65cfd8e06f6561e4b127899ee86e1d6a293582f746bb56",
+      "sourceHash": "48910271e0dbaa369da1ceda711a4e3fca6e28d530174a683bca45178d8b501f",
+      "translationHash": "a7afa36aa2ad1b5b62b7284cb06612325ee3d80edb3f00ee2fa6d2b3833548fd",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/batch-030.json",
-      "evidenceHash": "051d46060a746910cb24f9d37d8ba3ec3db806300cd842ee3491ff65334082f9"
+      "evidenceHash": "e2e5f60d679ef20afffd633c12640ab9cf64fed92b56b3be8927b99e719eb1b1"
     },
     "post/囚人のジレンマ/index.de.md": {
       "source": "post/囚人のジレンマ/index.md",
-      "reviewedAt": "2026-11-28",
+      "reviewedAt": "2026-11-11",
       "reviewer": "Codex (AI)",
-      "sourceHash": "e3bc6361fc41cb3348292f23f3f4f6527aaf3f590f7ea7576b8a80a8caf2b247",
-      "translationHash": "b4f67e298ca18d1452c613411fb3bd68ba1611ad05f06e30fe74fdb87fea2acf",
+      "sourceHash": "48910271e0dbaa369da1ceda711a4e3fca6e28d530174a683bca45178d8b501f",
+      "translationHash": "3b532807c58632ac4d4dcb6106fe971237f5637ecba29796c0488670f797bf48",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/batch-030.json",
-      "evidenceHash": "4417f9b7a7dd0fd3efb933c0e2063b6d35faae6d4f2cd3e4123378ba518c25d9"
+      "evidenceHash": "8c0bfd77a53f8cf30b808d28928429715a4a09b0670a256ef8e03920b5acd58f"
     },
     "post/囚人のジレンマ/index.hi.md": {
       "source": "post/囚人のジレンマ/index.md",
-      "reviewedAt": "2026-11-28",
+      "reviewedAt": "2026-11-11",
       "reviewer": "Codex (AI)",
-      "sourceHash": "e3bc6361fc41cb3348292f23f3f4f6527aaf3f590f7ea7576b8a80a8caf2b247",
-      "translationHash": "ed471e821071e91e9b8ce23f19c20f3365d6835e3b5aafe0b20dd74eac07d55c",
+      "sourceHash": "48910271e0dbaa369da1ceda711a4e3fca6e28d530174a683bca45178d8b501f",
+      "translationHash": "84a0f75a756d086b17b0141d1002057c6cef5e3318ba103f0dc35840c2133eab",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/batch-030.json",
-      "evidenceHash": "c17e3415f13a4958b2842469a90a1c171eb8ee18b86e958b97c13a0284d1d718"
+      "evidenceHash": "890f7881ed0e43e4a5992bc056e73d8659e93fc68c1413f1edb6e9343a4b1202"
     },
     "post/囚人のジレンマ/index.id.md": {
       "source": "post/囚人のジレンマ/index.md",
-      "reviewedAt": "2026-11-28",
+      "reviewedAt": "2026-11-11",
       "reviewer": "Codex (AI)",
-      "sourceHash": "e3bc6361fc41cb3348292f23f3f4f6527aaf3f590f7ea7576b8a80a8caf2b247",
-      "translationHash": "00546fab46b9398f002a15dd0c5f8d862e6cc262ee3b19d1b2273c156d079e4f",
+      "sourceHash": "48910271e0dbaa369da1ceda711a4e3fca6e28d530174a683bca45178d8b501f",
+      "translationHash": "62e16da34c4d26eb2066c58cfa88880f155196f559609d7ff86b0c129acc1af4",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/batch-030.json",
-      "evidenceHash": "02b047b2b3077cd338f8056365f6c22fb1f531a76dee58ea9e2b83e2635102f5"
+      "evidenceHash": "fb6a5c33dc602cbfe84412e2251d21710421f4d0861d92b1ecd90d2e506444f4"
     },
     "post/囚人のジレンマ/index.ru.md": {
       "source": "post/囚人のジレンマ/index.md",
-      "reviewedAt": "2026-11-28",
+      "reviewedAt": "2026-11-11",
       "reviewer": "Codex (AI)",
-      "sourceHash": "e3bc6361fc41cb3348292f23f3f4f6527aaf3f590f7ea7576b8a80a8caf2b247",
-      "translationHash": "43fea94abfbc2ae2809c413b1b70d2afbf08d5d49c7f927920f7807200cb3b0d",
+      "sourceHash": "48910271e0dbaa369da1ceda711a4e3fca6e28d530174a683bca45178d8b501f",
+      "translationHash": "b0371d12309df9a5e24f3a40c7f359229eb7bfed501425eb850b462561a7059a",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/batch-030.json",
-      "evidenceHash": "c60edf25567529af715831fa2d30680f2f85a09e92dc76b2cf845cd40348a26f"
+      "evidenceHash": "eb918e3ff715161df192b070348f5af57bec58ebef4c19accb3b6f4cefb9e420"
     },
     "post/囚人のジレンマ/index.ar.md": {
       "source": "post/囚人のジレンマ/index.md",
-      "reviewedAt": "2026-11-28",
+      "reviewedAt": "2026-11-11",
       "reviewer": "Codex (AI)",
-      "sourceHash": "e3bc6361fc41cb3348292f23f3f4f6527aaf3f590f7ea7576b8a80a8caf2b247",
-      "translationHash": "1276a3945e38adc25686bbe2480a8009d361b6032d2b88ddfb42b56ded8985ac",
+      "sourceHash": "48910271e0dbaa369da1ceda711a4e3fca6e28d530174a683bca45178d8b501f",
+      "translationHash": "8fff23e0e2d13e64e954a62c4f61d2883a4702c7d089b1b5168a68bea0c2af01",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/batch-030.json",
-      "evidenceHash": "02a48e76126aa12ee2e49625ba15218398f0db621015e99317e73e1c848119fe"
+      "evidenceHash": "3e0c851ed07147c8d2157d6363a7b3896b4b15ac194853763672405ee5130dc9"
     },
     "post/paradox-prisoners-dilemma/index.en.md": {
       "source": "post/paradox-prisoners-dilemma/index.md",
@@ -3848,123 +3848,123 @@
     },
     "post/information-theory-shannon-entropy/index.en.md": {
       "source": "post/information-theory-shannon-entropy/index.md",
-      "reviewedAt": "2026-11-28",
+      "reviewedAt": "2026-11-12",
       "reviewer": "Codex (AI)",
-      "sourceHash": "10b8476a8a21b5486557e9663363717e4f82f7c5468c009768faae8da45984d7",
-      "translationHash": "fa0bb48eb606ea7e66000706700add0489504013e7476467058f2f885b757202",
+      "sourceHash": "ac9eef4bcb6a6778342c4fd753bfa6b9adb8da6ff55ee99b9683c5728af52af0",
+      "translationHash": "964ae4f77e36b04c8fcde80fdf264a98677bb3c4916aa26277e037779a6f1ffe",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/batch-032-r2.json",
-      "evidenceHash": "61983b167bca404548809ff3179f60b8911240cfdb862dd8924d4d0e349f692a"
+      "evidenceHash": "afccb3ec1e072cabb1b0bc970a4de8da8446ccd92f61458764d50fa16639e0ed"
     },
     "post/information-theory-shannon-entropy/index.zh-cn.md": {
       "source": "post/information-theory-shannon-entropy/index.md",
-      "reviewedAt": "2026-11-28",
+      "reviewedAt": "2026-11-12",
       "reviewer": "Codex (AI)",
-      "sourceHash": "10b8476a8a21b5486557e9663363717e4f82f7c5468c009768faae8da45984d7",
-      "translationHash": "563502a3886f14851594d6c436dd0878c3d728042c68a74a9e0cc1bce0d77451",
+      "sourceHash": "ac9eef4bcb6a6778342c4fd753bfa6b9adb8da6ff55ee99b9683c5728af52af0",
+      "translationHash": "dddec08c7faef364595c1ac1e14155c62686624cafa06e0607bf89788ac1ea68",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/batch-032-r2.json",
-      "evidenceHash": "e4902ca2a60d10bafa9a51b92421eaec7a87564990ac50d5666d8a970291d16f"
+      "evidenceHash": "fd5730f0fb8cdb85a95ff6081ef20e77f14a0c97cb694af76e2636cd772e47f0"
     },
     "post/information-theory-shannon-entropy/index.zh-tw.md": {
       "source": "post/information-theory-shannon-entropy/index.md",
-      "reviewedAt": "2026-11-28",
+      "reviewedAt": "2026-11-12",
       "reviewer": "Codex (AI)",
-      "sourceHash": "10b8476a8a21b5486557e9663363717e4f82f7c5468c009768faae8da45984d7",
-      "translationHash": "449d24f14e8fc48da51e6f5c5a857fa49c72637115bdbfacbdb3c940fe20a12b",
+      "sourceHash": "ac9eef4bcb6a6778342c4fd753bfa6b9adb8da6ff55ee99b9683c5728af52af0",
+      "translationHash": "b608d1ff12362de19ed5917657d01726390f1fc6581997ecac0e5c70c905079e",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/batch-032-r2.json",
-      "evidenceHash": "923e9803ba91abe74ef69e6cf8e989eeea96cbfb391aaf4d4574b08531eb10f6"
+      "evidenceHash": "0b1c30097fc08414a9031fa8a4bac47680c429b29c9fb248fbc84927f6ae86a2"
     },
     "post/information-theory-shannon-entropy/index.es.md": {
       "source": "post/information-theory-shannon-entropy/index.md",
-      "reviewedAt": "2026-11-28",
+      "reviewedAt": "2026-11-12",
       "reviewer": "Codex (AI)",
-      "sourceHash": "10b8476a8a21b5486557e9663363717e4f82f7c5468c009768faae8da45984d7",
-      "translationHash": "9d7a0a0850b9b9898054807737893cb0637baa03830f8a99d0480468c82d00c2",
+      "sourceHash": "ac9eef4bcb6a6778342c4fd753bfa6b9adb8da6ff55ee99b9683c5728af52af0",
+      "translationHash": "c8db7989ac1a931169c9cb2b5bca6c4e1274169e3f69b2cdab869a72c13508d8",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/batch-032-r2.json",
-      "evidenceHash": "4b21af472fd7edb1c581b95c4b27c12c426f70878a1380739f182552d04002a5"
+      "evidenceHash": "c08f5af8744d5cf356cf9bafbb51b666145ce0e9e4d7428cd1cf96668a89db92"
     },
     "post/information-theory-shannon-entropy/index.ko.md": {
       "source": "post/information-theory-shannon-entropy/index.md",
-      "reviewedAt": "2026-11-28",
+      "reviewedAt": "2026-11-12",
       "reviewer": "Codex (AI)",
-      "sourceHash": "10b8476a8a21b5486557e9663363717e4f82f7c5468c009768faae8da45984d7",
-      "translationHash": "f004c5f0daf99878ca74a5922022c5932ffe2e20962c83816468fe268dc02105",
+      "sourceHash": "ac9eef4bcb6a6778342c4fd753bfa6b9adb8da6ff55ee99b9683c5728af52af0",
+      "translationHash": "234c0dea0e9346e8a29272a5e539601715791c014429fa0e845d67cebf6ace93",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/batch-032-r2.json",
-      "evidenceHash": "efffa351650268cae6be4f7c7503fb8e0fcda4be82bfb17595a34f66c18e7a26"
+      "evidenceHash": "e88d44d515bd338876bd26649c92ce60eeae852ffa06b80fc64499516981fc18"
     },
     "post/information-theory-shannon-entropy/index.pt.md": {
       "source": "post/information-theory-shannon-entropy/index.md",
-      "reviewedAt": "2026-11-28",
+      "reviewedAt": "2026-11-12",
       "reviewer": "Codex (AI)",
-      "sourceHash": "10b8476a8a21b5486557e9663363717e4f82f7c5468c009768faae8da45984d7",
-      "translationHash": "b6637388c3bf1a99edba6d45bda9ee4742ebd26f6795c8c5a315603a63a15eb2",
+      "sourceHash": "ac9eef4bcb6a6778342c4fd753bfa6b9adb8da6ff55ee99b9683c5728af52af0",
+      "translationHash": "7c8c0492e3dcbfe56669f936e2e8a8f599d0f715e85fa32fa336903caf57bdd1",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/batch-032-r2.json",
-      "evidenceHash": "60ca4c74ef404cbaa89f8c192e3af9704b60737770ae5aef3816502ff2868d7c"
+      "evidenceHash": "8e4233f64feaad70a921d50382d3a8ba29e29aa8c68b610ff3d6832e0215202b"
     },
     "post/information-theory-shannon-entropy/index.fr.md": {
       "source": "post/information-theory-shannon-entropy/index.md",
-      "reviewedAt": "2026-11-28",
+      "reviewedAt": "2026-11-12",
       "reviewer": "Codex (AI)",
-      "sourceHash": "10b8476a8a21b5486557e9663363717e4f82f7c5468c009768faae8da45984d7",
-      "translationHash": "abf7e2f00498c126f59ba47563404436dd9264b12cd836695f1e96cb3d599c6d",
+      "sourceHash": "ac9eef4bcb6a6778342c4fd753bfa6b9adb8da6ff55ee99b9683c5728af52af0",
+      "translationHash": "bd9fb4ce59c6aea905c8d49dfb500e6dd9870e6134075debcf81f166e2941f73",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/batch-032-r2.json",
-      "evidenceHash": "05e951e2eb638412ac2b2dad02e72f1c6189b934654b8824f216fc1607d45acf"
+      "evidenceHash": "c0c1af191fc020f0d3d314c05b61ea40da0fe838122e20402ab8ece4446991b1"
     },
     "post/information-theory-shannon-entropy/index.de.md": {
       "source": "post/information-theory-shannon-entropy/index.md",
-      "reviewedAt": "2026-11-28",
+      "reviewedAt": "2026-11-12",
       "reviewer": "Codex (AI)",
-      "sourceHash": "10b8476a8a21b5486557e9663363717e4f82f7c5468c009768faae8da45984d7",
-      "translationHash": "36da1605ad02e5f03bdecc770673943901a1b124ac3ca0bf241a157d22982f25",
+      "sourceHash": "ac9eef4bcb6a6778342c4fd753bfa6b9adb8da6ff55ee99b9683c5728af52af0",
+      "translationHash": "8a17d2ef5c5814de0d9c80d15e9ed77e88bccbe9df836c327972c5ca103493ea",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/batch-032-r2.json",
-      "evidenceHash": "2e03024a640063887becdbd2d6e216849bde11b5ff021e45b7b6e934cdcd99eb"
+      "evidenceHash": "6f41c2e007bcbbaafe25ad662e494310c2c4e2148f037904c257a6feffcf19f9"
     },
     "post/information-theory-shannon-entropy/index.hi.md": {
       "source": "post/information-theory-shannon-entropy/index.md",
-      "reviewedAt": "2026-11-28",
+      "reviewedAt": "2026-11-12",
       "reviewer": "Codex (AI)",
-      "sourceHash": "10b8476a8a21b5486557e9663363717e4f82f7c5468c009768faae8da45984d7",
-      "translationHash": "28372b27c261bf1da7e2537a3da88c4c3f10e8cb27b77e44fb4b60f2b1c6a6c9",
+      "sourceHash": "ac9eef4bcb6a6778342c4fd753bfa6b9adb8da6ff55ee99b9683c5728af52af0",
+      "translationHash": "aad2a0704735a8befbe981342bdbc388c0eecd864e8976d178cad23f5cef9e7a",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/batch-032-r2.json",
-      "evidenceHash": "67b502252603e38f234621d8abfb9fd3c0296f7736dad47876577125c8dcc9cb"
+      "evidenceHash": "d0443b67b5fffb96ce53f2313114cfbb981c72599f2b7f5ae228ca0536c4a140"
     },
     "post/information-theory-shannon-entropy/index.id.md": {
       "source": "post/information-theory-shannon-entropy/index.md",
-      "reviewedAt": "2026-11-28",
+      "reviewedAt": "2026-11-12",
       "reviewer": "Codex (AI)",
-      "sourceHash": "10b8476a8a21b5486557e9663363717e4f82f7c5468c009768faae8da45984d7",
-      "translationHash": "e9cded2373e1264cfc5cce49b023ffa04d2732495f8adc8fc34434949ef1f2f9",
+      "sourceHash": "ac9eef4bcb6a6778342c4fd753bfa6b9adb8da6ff55ee99b9683c5728af52af0",
+      "translationHash": "48830c650e01e02666dc2df84e2bc872d41bfea89bba7304f4b337cde27435ab",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/batch-032-r2.json",
-      "evidenceHash": "dc86a7f86ddb9606cfbef465a9f97880266899fced0d7d1a3c625d5f1384e714"
+      "evidenceHash": "08be333cd92cbf6d20a06a7040ad558a730e68f5ee245dc14d74a51b8003882b"
     },
     "post/information-theory-shannon-entropy/index.ru.md": {
       "source": "post/information-theory-shannon-entropy/index.md",
-      "reviewedAt": "2026-11-28",
+      "reviewedAt": "2026-11-12",
       "reviewer": "Codex (AI)",
-      "sourceHash": "10b8476a8a21b5486557e9663363717e4f82f7c5468c009768faae8da45984d7",
-      "translationHash": "9d45ec9e2150ec7a449e3acbecff4e298295b8774e03bf468fd523906d3d049c",
+      "sourceHash": "ac9eef4bcb6a6778342c4fd753bfa6b9adb8da6ff55ee99b9683c5728af52af0",
+      "translationHash": "0b20c91f09e155a8e826f24323521524c1b3626131369b87e6b66117eb42fca1",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/batch-032-r2.json",
-      "evidenceHash": "74704c527a83fd1154243b640a4152d3b725712fb1ee4dc4b45dd400888ed063"
+      "evidenceHash": "0b8cec0a79dddb39069a188b7407ef50097ac66a4fca611a5d467d9db76646c4"
     },
     "post/information-theory-shannon-entropy/index.ar.md": {
       "source": "post/information-theory-shannon-entropy/index.md",
-      "reviewedAt": "2026-11-28",
+      "reviewedAt": "2026-11-12",
       "reviewer": "Codex (AI)",
-      "sourceHash": "10b8476a8a21b5486557e9663363717e4f82f7c5468c009768faae8da45984d7",
-      "translationHash": "827b34db45c18e2c88e872f98ddfdd608dff1f6c76df5cddeec2456f396a31da",
+      "sourceHash": "ac9eef4bcb6a6778342c4fd753bfa6b9adb8da6ff55ee99b9683c5728af52af0",
+      "translationHash": "449388fa7d7c70a3ec9b7d74f743a704ba6daccf08bf8032c54bab5e9044af80",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/batch-032-r2.json",
-      "evidenceHash": "1873460a7c610be12af1346759d6f76f25774cd9e2d7b86f4187f804e92a7bfb"
+      "evidenceHash": "4f969b003b2da714e445d9f4c1a174c3b24b0602c9cbf2fbccd3a2452ff9b342"
     },
     "post/lossless-data-compression-shannon-entropy-huffman-lz77-arithmetic-coding-ans/index.en.md": {
       "source": "post/lossless-data-compression-shannon-entropy-huffman-lz77-arithmetic-coding-ans/index.ja.md",
@@ -8288,123 +8288,123 @@
     },
     "post/GNFSを超えるアルゴリズムは存在するのか/index.en.md": {
       "source": "post/GNFSを超えるアルゴリズムは存在するのか/index.md",
-      "reviewedAt": "2026-12-15",
+      "reviewedAt": "2026-11-23",
       "reviewer": "Codex (AI)",
-      "sourceHash": "86a37dec781d2efc9a88845c29722be2622b97d4ed72c1be7f3685e72ede109b",
-      "translationHash": "ff1a1f4641d96c8db16efcf7fc74e7cb673bf4d00d773b4542dc580d49de3cdc",
+      "sourceHash": "afdcbc665707a0e2069b248a77c6f9150011953973d85991bc4f46a45df8d80b",
+      "translationHash": "bf3f672304bd62adeed6201bddc35eb4d8553c279c0bbe8ee899542e84c86236",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/batch-072.json",
-      "evidenceHash": "42734252f3f756fafe37540accf22686c9b1d449f83101ee2ad277d3da0fd68c"
+      "evidenceHash": "fc764cdc24cd8fd60770c5555ae8c4caff3864a7af1bcf833e37bd04d53dbf22"
     },
     "post/GNFSを超えるアルゴリズムは存在するのか/index.zh-cn.md": {
       "source": "post/GNFSを超えるアルゴリズムは存在するのか/index.md",
-      "reviewedAt": "2026-12-15",
+      "reviewedAt": "2026-11-23",
       "reviewer": "Codex (AI)",
-      "sourceHash": "86a37dec781d2efc9a88845c29722be2622b97d4ed72c1be7f3685e72ede109b",
-      "translationHash": "01e355db184a59ad1892a9888148413928f7271cfe29f06f1b2d36cdd920b178",
+      "sourceHash": "afdcbc665707a0e2069b248a77c6f9150011953973d85991bc4f46a45df8d80b",
+      "translationHash": "eddc10c62e1a1d5933593604e85f819809e19580b8f2503d0138c47d89edf39d",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/batch-072.json",
-      "evidenceHash": "ee25609252bed76698887c6d30f9711053db61794bc7e8bdb879728cb609f50c"
+      "evidenceHash": "39bbea57f90a2285e174fd528fa7cfde8f8856f4a90d96759651cdbc5a6d062e"
     },
     "post/GNFSを超えるアルゴリズムは存在するのか/index.es.md": {
       "source": "post/GNFSを超えるアルゴリズムは存在するのか/index.md",
-      "reviewedAt": "2026-12-15",
+      "reviewedAt": "2026-11-23",
       "reviewer": "Codex (AI)",
-      "sourceHash": "86a37dec781d2efc9a88845c29722be2622b97d4ed72c1be7f3685e72ede109b",
-      "translationHash": "7ac6ed15fda29930e66af47eca36419f0482b359994d1aa3b384254a6875e459",
+      "sourceHash": "afdcbc665707a0e2069b248a77c6f9150011953973d85991bc4f46a45df8d80b",
+      "translationHash": "bfc257e43eab9d4a0065e4cdacc1b22f22cbf024af5c96b14a45b8531d8964bb",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/batch-072.json",
-      "evidenceHash": "f692868b1007d6190ec546c1ff2b72b2f1732b3337342b6801b259d82be11a22"
+      "evidenceHash": "8c11eebf844ecd0f1db7c4bf6e09ba236794ed05aec6b65ac2679c8c3e789ef3"
     },
     "post/GNFSを超えるアルゴリズムは存在するのか/index.ko.md": {
       "source": "post/GNFSを超えるアルゴリズムは存在するのか/index.md",
-      "reviewedAt": "2026-12-15",
+      "reviewedAt": "2026-11-23",
       "reviewer": "Codex (AI)",
-      "sourceHash": "86a37dec781d2efc9a88845c29722be2622b97d4ed72c1be7f3685e72ede109b",
-      "translationHash": "03a72d108d9d443c72bb1d611eda1dfa3ac8549c1e98c4b93c42afd7ca1f986b",
+      "sourceHash": "afdcbc665707a0e2069b248a77c6f9150011953973d85991bc4f46a45df8d80b",
+      "translationHash": "6e0eaafa033329480bb6d7be1bf49a21579f178e94f5bca4369305da4371f2bd",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/batch-072.json",
-      "evidenceHash": "1ce23b38696f1fca0242ba34df0db3993af3a31527bcb4aaea7068c096aafe00"
+      "evidenceHash": "6e5e796e811b7dd7fb08645acc0df38d6c70552293ae3e53be03663476de4c40"
     },
     "post/GNFSを超えるアルゴリズムは存在するのか/index.pt.md": {
       "source": "post/GNFSを超えるアルゴリズムは存在するのか/index.md",
-      "reviewedAt": "2026-12-15",
+      "reviewedAt": "2026-11-23",
       "reviewer": "Codex (AI)",
-      "sourceHash": "86a37dec781d2efc9a88845c29722be2622b97d4ed72c1be7f3685e72ede109b",
-      "translationHash": "93c1b1a93df32df7cf1797f1c5edd419910d0a1567bf0d36514b1af3fe279e79",
+      "sourceHash": "afdcbc665707a0e2069b248a77c6f9150011953973d85991bc4f46a45df8d80b",
+      "translationHash": "f7f0dae4953e8d6798a4a37a245d53f1abf23afc8a6be498a9722c7b90c222cc",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/batch-072.json",
-      "evidenceHash": "ec7274910b637cfebfbd726281ae8f2d30adada7964ab28a465243ee49595714"
+      "evidenceHash": "4357fe6d4035125c64cbc91993cd9f9b6318e753f7ec7991ed5f1b8685da0545"
     },
     "post/GNFSを超えるアルゴリズムは存在するのか/index.zh-tw.md": {
       "source": "post/GNFSを超えるアルゴリズムは存在するのか/index.md",
-      "reviewedAt": "2026-12-15",
+      "reviewedAt": "2026-11-23",
       "reviewer": "Codex (AI)",
-      "sourceHash": "86a37dec781d2efc9a88845c29722be2622b97d4ed72c1be7f3685e72ede109b",
-      "translationHash": "e6e5ee11ca50e3f107d714f612b958483f9c72e4df9941d86b091e6ed0c199e5",
+      "sourceHash": "afdcbc665707a0e2069b248a77c6f9150011953973d85991bc4f46a45df8d80b",
+      "translationHash": "4b840f2d37c6d0b04cf5f33f00522e17b5617c23ea0623e6d5c90ee6a0407bfa",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/batch-072.json",
-      "evidenceHash": "fbf84cccf0a57fe12db36df393adc2fa352757f785dab32a5f56dbc125070723"
+      "evidenceHash": "bc4ee697c70a57a9d3f37cc4f10b36ca2fd765b5542d16b65e210aad9aeca39b"
     },
     "post/GNFSを超えるアルゴリズムは存在するのか/index.hi.md": {
       "source": "post/GNFSを超えるアルゴリズムは存在するのか/index.md",
-      "reviewedAt": "2026-12-15",
+      "reviewedAt": "2026-11-23",
       "reviewer": "Codex (AI)",
-      "sourceHash": "86a37dec781d2efc9a88845c29722be2622b97d4ed72c1be7f3685e72ede109b",
-      "translationHash": "6dc0dd4b859cc1cb1271c3626aa42bff5e4043d77b5d5e5bbf3581d9d7fb635b",
+      "sourceHash": "afdcbc665707a0e2069b248a77c6f9150011953973d85991bc4f46a45df8d80b",
+      "translationHash": "3fd655f511093f6d56483587b8bfdc398f6918a3597ec8e3d526a02440ea2241",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/batch-072.json",
-      "evidenceHash": "a58a6770010886ac2ea8e7ad646515eae2e6d61ab719807259208c278b481992"
+      "evidenceHash": "0547575562808521293d0af02a73a454a6730d124ac31ceca90442dd791f4eb3"
     },
     "post/GNFSを超えるアルゴリズムは存在するのか/index.fr.md": {
       "source": "post/GNFSを超えるアルゴリズムは存在するのか/index.md",
-      "reviewedAt": "2026-12-15",
+      "reviewedAt": "2026-11-23",
       "reviewer": "Codex (AI)",
-      "sourceHash": "86a37dec781d2efc9a88845c29722be2622b97d4ed72c1be7f3685e72ede109b",
-      "translationHash": "7202101096c1ae289667aff4209731a81bbfbf9b08707fcff46803b3533963ae",
+      "sourceHash": "afdcbc665707a0e2069b248a77c6f9150011953973d85991bc4f46a45df8d80b",
+      "translationHash": "c64d78670704e470585a7c62a8314265ccbc712e93a8a22666950055d4853c1f",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/batch-072.json",
-      "evidenceHash": "fc7e8b629923abd63100990384c5afbf97bebd8194293ec49ba0c6685e40314d"
+      "evidenceHash": "474fb52fba2b4203cfa505ef4d68e8a79ed3133918d6b270186cdecf8bafa20d"
     },
     "post/GNFSを超えるアルゴリズムは存在するのか/index.de.md": {
       "source": "post/GNFSを超えるアルゴリズムは存在するのか/index.md",
-      "reviewedAt": "2026-12-15",
+      "reviewedAt": "2026-11-23",
       "reviewer": "Codex (AI)",
-      "sourceHash": "86a37dec781d2efc9a88845c29722be2622b97d4ed72c1be7f3685e72ede109b",
-      "translationHash": "862a03f77fbd7ab0b46c915c5b1c3675bb6682cedf52f95f7f1c8b9b0a1095f3",
+      "sourceHash": "afdcbc665707a0e2069b248a77c6f9150011953973d85991bc4f46a45df8d80b",
+      "translationHash": "353b5933780386b1929479bfe8f190dcdf5036bec3d3d01e7eb49528c4293422",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/batch-072.json",
-      "evidenceHash": "f83812c466af7e587f46fa088eee5c6c161ada82c5becac647fd0ec4a55fe143"
+      "evidenceHash": "4a5fcdf62e5a687d66ec6d4e8e230e0c35db9fe420e7371a270e73f48aa9b7cf"
     },
     "post/GNFSを超えるアルゴリズムは存在するのか/index.ar.md": {
       "source": "post/GNFSを超えるアルゴリズムは存在するのか/index.md",
-      "reviewedAt": "2026-12-15",
+      "reviewedAt": "2026-11-23",
       "reviewer": "Codex (AI)",
-      "sourceHash": "86a37dec781d2efc9a88845c29722be2622b97d4ed72c1be7f3685e72ede109b",
-      "translationHash": "c6e1ea3a1136ef8109fead7c822423712009703956aebe7ba7fe8f9cd29e896b",
+      "sourceHash": "afdcbc665707a0e2069b248a77c6f9150011953973d85991bc4f46a45df8d80b",
+      "translationHash": "afdc0d27a5a64c565b868b034f54cdc5f71d8df136ca668a4633c53ca7601b2f",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/batch-072.json",
-      "evidenceHash": "e0c47f847ce70e243c63d37e3885091d51f2a9b3dd8394d6736f34dbbc812343"
+      "evidenceHash": "4b602b137bffd20ab2f30f7b137e49513083d8bc38f16ffcc0b65050d8eb815d"
     },
     "post/GNFSを超えるアルゴリズムは存在するのか/index.ru.md": {
       "source": "post/GNFSを超えるアルゴリズムは存在するのか/index.md",
-      "reviewedAt": "2026-12-15",
+      "reviewedAt": "2026-11-23",
       "reviewer": "Codex (AI)",
-      "sourceHash": "86a37dec781d2efc9a88845c29722be2622b97d4ed72c1be7f3685e72ede109b",
-      "translationHash": "0dfe3c55006c1bcbfad5b93aa0ca0fc53c5a95dd498599b94fd5735da2acc286",
+      "sourceHash": "afdcbc665707a0e2069b248a77c6f9150011953973d85991bc4f46a45df8d80b",
+      "translationHash": "daf9a9320375dc9e2fa1e3984cad5193224a581436da908b9963805ac8cda414",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/batch-072.json",
-      "evidenceHash": "95e7f1767e73bf3df5c227a22dbc74d343fc88595ed986c5cb6afda24c7e143c"
+      "evidenceHash": "2e34396b14aad045e47756f566d13a66573aefb7a02b6fcc1754f1218ac861fc"
     },
     "post/GNFSを超えるアルゴリズムは存在するのか/index.id.md": {
       "source": "post/GNFSを超えるアルゴリズムは存在するのか/index.md",
-      "reviewedAt": "2026-12-15",
+      "reviewedAt": "2026-11-23",
       "reviewer": "Codex (AI)",
-      "sourceHash": "86a37dec781d2efc9a88845c29722be2622b97d4ed72c1be7f3685e72ede109b",
-      "translationHash": "0939ba711b89a4730a61f316dc12da2c9ce423e6dcef5e1fff07601d449d0d45",
+      "sourceHash": "afdcbc665707a0e2069b248a77c6f9150011953973d85991bc4f46a45df8d80b",
+      "translationHash": "cb856d5ad76980615770914872a99319c6ca2d12d5aa447439fb4d939af803ee",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/batch-072.json",
-      "evidenceHash": "130b56c82de33ca40eabed3eb228e0fd50677a2ffd58688ecda0d4fa43cd6869"
+      "evidenceHash": "5b89bfbb3875459f39add286614b4379298e1cc2a3f285ece42c427cab84f9ac"
     },
     "post/Gemini CLI を Windows 環境にインストールする方法/index.en.md": {
       "source": "post/Gemini CLI を Windows 環境にインストールする方法/index.md",
@@ -8768,123 +8768,123 @@
     },
     "post/Githubリポジトリにカスタムドメインを設定する方法/index.ar.md": {
       "source": "post/Githubリポジトリにカスタムドメインを設定する方法/index.md",
-      "reviewedAt": "2026-12-15",
+      "reviewedAt": "2026-11-23",
       "reviewer": "Codex (AI)",
-      "sourceHash": "76c6d59045a4af6bc70ac27f2ffd4152168cb49bead649b07ade09b7f80c6ebe",
-      "translationHash": "2020ce034c4e075a8afcef8eb0073bc5811758c443c2f22e414a523a912a2036",
+      "sourceHash": "9cd6dc798a00d9969fe75faf5b24f0f8bfa476086f265546182f1c130ed71a81",
+      "translationHash": "a313d1197038f0c3d0916e2e8d13cbb54a54414fb63c0370c577a06fce84ab3a",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/batch-076.json",
-      "evidenceHash": "a9714766651578ad84aa4c6afc2c3a67a5026d5bd6b3b25844b6cbd6dc759439"
+      "evidenceHash": "e89b67e1973b4fb09f9f281291e110bf5f68a0fde6efd895fde99f62bf9d205f"
     },
     "post/Githubリポジトリにカスタムドメインを設定する方法/index.de.md": {
       "source": "post/Githubリポジトリにカスタムドメインを設定する方法/index.md",
-      "reviewedAt": "2026-12-15",
+      "reviewedAt": "2026-11-23",
       "reviewer": "Codex (AI)",
-      "sourceHash": "76c6d59045a4af6bc70ac27f2ffd4152168cb49bead649b07ade09b7f80c6ebe",
-      "translationHash": "484c17376285eebecde9316811bc8dd3b87400292c8260faa2134de2b916cf9c",
+      "sourceHash": "9cd6dc798a00d9969fe75faf5b24f0f8bfa476086f265546182f1c130ed71a81",
+      "translationHash": "30ec81410d1342d95595d418e74b1e8b635ab093e27ca42e1c4957f75e917fb3",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/batch-076.json",
-      "evidenceHash": "85eeeb377d7782de13e69dc1bc4cd9c1bf732195608e85e1ee8fb9a55a023d3b"
+      "evidenceHash": "67a169096b9518330fd9df2ef1e1fc11c16fffd76db2d20af7429d91710457da"
     },
     "post/Githubリポジトリにカスタムドメインを設定する方法/index.en.md": {
       "source": "post/Githubリポジトリにカスタムドメインを設定する方法/index.md",
-      "reviewedAt": "2026-12-15",
+      "reviewedAt": "2026-11-23",
       "reviewer": "Codex (AI)",
-      "sourceHash": "76c6d59045a4af6bc70ac27f2ffd4152168cb49bead649b07ade09b7f80c6ebe",
+      "sourceHash": "9cd6dc798a00d9969fe75faf5b24f0f8bfa476086f265546182f1c130ed71a81",
       "translationHash": "9342d276d461f31cc88fb03f6041ace288c46bd080c2d28bbf97911e805b2a3d",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/batch-076.json",
-      "evidenceHash": "6032b89ba525c3aff71f6bd3c79d832626c05452805fd6ff6fb26831d3520453"
+      "evidenceHash": "b224146878c8ba8cb9536464c0d19ee3e841d476ebb0c776925ad786190e38b7"
     },
     "post/Githubリポジトリにカスタムドメインを設定する方法/index.es.md": {
       "source": "post/Githubリポジトリにカスタムドメインを設定する方法/index.md",
-      "reviewedAt": "2026-12-15",
+      "reviewedAt": "2026-11-23",
       "reviewer": "Codex (AI)",
-      "sourceHash": "76c6d59045a4af6bc70ac27f2ffd4152168cb49bead649b07ade09b7f80c6ebe",
-      "translationHash": "adf6788d14a7fd86b0f4d4b354eaf755bbc0efc381c509d25afbc3bd2246a817",
+      "sourceHash": "9cd6dc798a00d9969fe75faf5b24f0f8bfa476086f265546182f1c130ed71a81",
+      "translationHash": "1fa6a6193231e800c333adeceac35f297cf315aa78744473e6096c8feedf2568",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/batch-076.json",
-      "evidenceHash": "dbc89683cfb8f8206a20ca2d939d1ac09a93005dfb894ca4df34b8eb958f9719"
+      "evidenceHash": "df01debad4d1c47dd87ad405586d12fd0294325a8b00a13c8ceba63b9ddc661f"
     },
     "post/Githubリポジトリにカスタムドメインを設定する方法/index.fr.md": {
       "source": "post/Githubリポジトリにカスタムドメインを設定する方法/index.md",
-      "reviewedAt": "2026-12-15",
+      "reviewedAt": "2026-11-23",
       "reviewer": "Codex (AI)",
-      "sourceHash": "76c6d59045a4af6bc70ac27f2ffd4152168cb49bead649b07ade09b7f80c6ebe",
-      "translationHash": "f7f19962471039853f0d4fd8c7f75a11611ae1c27af721ac39aafdf557aa0fd8",
+      "sourceHash": "9cd6dc798a00d9969fe75faf5b24f0f8bfa476086f265546182f1c130ed71a81",
+      "translationHash": "3f00305e415778087105697fd43442ab29e0d795e404e88d36285909ce0cdbae",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/batch-076.json",
-      "evidenceHash": "9cdb13157c204e6bf6fd7f403079dc8d3a17ed10f9af7cd1183ae8a43b955999"
+      "evidenceHash": "6982b06680b41b6dde1aaf8b12412e993bd3f9ef2eed95e473127a07b6da6082"
     },
     "post/Githubリポジトリにカスタムドメインを設定する方法/index.hi.md": {
       "source": "post/Githubリポジトリにカスタムドメインを設定する方法/index.md",
-      "reviewedAt": "2026-12-15",
+      "reviewedAt": "2026-11-23",
       "reviewer": "Codex (AI)",
-      "sourceHash": "76c6d59045a4af6bc70ac27f2ffd4152168cb49bead649b07ade09b7f80c6ebe",
-      "translationHash": "c018ef3a2e80f33ef18b3d29f0ea98f2f114f14765a773547dc964e0205c5542",
+      "sourceHash": "9cd6dc798a00d9969fe75faf5b24f0f8bfa476086f265546182f1c130ed71a81",
+      "translationHash": "6ad09c0cf09d34fbe5139bf3afd8c7f2bb13c34f59ee702e271d6d1489deb72e",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/batch-076.json",
-      "evidenceHash": "13ae611cd83ca25bda39a3f531fe8f5580ddde5ab5b8d05291b3f9b9c487495e"
+      "evidenceHash": "79137639a014b714f69678b179c0bdd06f3395605131543841fff6cb615d4608"
     },
     "post/Githubリポジトリにカスタムドメインを設定する方法/index.id.md": {
       "source": "post/Githubリポジトリにカスタムドメインを設定する方法/index.md",
-      "reviewedAt": "2026-12-15",
+      "reviewedAt": "2026-11-23",
       "reviewer": "Codex (AI)",
-      "sourceHash": "76c6d59045a4af6bc70ac27f2ffd4152168cb49bead649b07ade09b7f80c6ebe",
-      "translationHash": "2cfe9d85428e3fbc8665ba146f0a62729e34d6128c0f12251f0c74769021f0ae",
+      "sourceHash": "9cd6dc798a00d9969fe75faf5b24f0f8bfa476086f265546182f1c130ed71a81",
+      "translationHash": "f64c4e440c9a94e034ed6c5f876bbd9d4465eaab3a6f3aed5c48baf4978b5ecc",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/batch-076.json",
-      "evidenceHash": "41b23169ba026d9eb13452e773ec6bcac26c2ce88b76c302a9e574f93297b664"
+      "evidenceHash": "27dc029e83cc98eba600301c8584ba3ea37f920394a3a78f022f86a3c29965a1"
     },
     "post/Githubリポジトリにカスタムドメインを設定する方法/index.ko.md": {
       "source": "post/Githubリポジトリにカスタムドメインを設定する方法/index.md",
-      "reviewedAt": "2026-12-15",
+      "reviewedAt": "2026-11-23",
       "reviewer": "Codex (AI)",
-      "sourceHash": "76c6d59045a4af6bc70ac27f2ffd4152168cb49bead649b07ade09b7f80c6ebe",
-      "translationHash": "032b345f625f1bba5ab31ba850fbac157704ba889acaaad661567694f31662f4",
+      "sourceHash": "9cd6dc798a00d9969fe75faf5b24f0f8bfa476086f265546182f1c130ed71a81",
+      "translationHash": "e2f743c3f0edc219f62fa793520c460f30269a12f3162462e5efd4f09fc7dad5",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/batch-076.json",
-      "evidenceHash": "5cad145ec3cffd92dff13ff11900d0fb5ca3e9cf56f772e36e524e6f4c6a1f15"
+      "evidenceHash": "430d1c8ce19e9e7cd1bf62075944c0c419af9d25a27fa06793c0171d38528f04"
     },
     "post/Githubリポジトリにカスタムドメインを設定する方法/index.pt.md": {
       "source": "post/Githubリポジトリにカスタムドメインを設定する方法/index.md",
-      "reviewedAt": "2026-12-15",
+      "reviewedAt": "2026-11-23",
       "reviewer": "Codex (AI)",
-      "sourceHash": "76c6d59045a4af6bc70ac27f2ffd4152168cb49bead649b07ade09b7f80c6ebe",
-      "translationHash": "e65e97b42a4c8241d54694a7940424554c9fdd15ba525ac21f79bdeb1a09c469",
+      "sourceHash": "9cd6dc798a00d9969fe75faf5b24f0f8bfa476086f265546182f1c130ed71a81",
+      "translationHash": "f00fed4fcca42c0b6943c10a0e17184012c459c2bf9aea9741e577e24c1b037d",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/batch-076.json",
-      "evidenceHash": "94955109a06614b9702b820ecc3f78fdf805a10ae2c494e05c6a7cfbfbaf56bd"
+      "evidenceHash": "05b3441290b068687e0ddc1f59a02b176176b67e507d2ffb719401d31b876321"
     },
     "post/Githubリポジトリにカスタムドメインを設定する方法/index.ru.md": {
       "source": "post/Githubリポジトリにカスタムドメインを設定する方法/index.md",
-      "reviewedAt": "2026-12-15",
+      "reviewedAt": "2026-11-23",
       "reviewer": "Codex (AI)",
-      "sourceHash": "76c6d59045a4af6bc70ac27f2ffd4152168cb49bead649b07ade09b7f80c6ebe",
-      "translationHash": "8fdca764983c04491b6d757d1a8da7c44c8073f818c84d04be8947303f87438c",
+      "sourceHash": "9cd6dc798a00d9969fe75faf5b24f0f8bfa476086f265546182f1c130ed71a81",
+      "translationHash": "e240224997fffa54fc112333204287c649780cc9bfb7e9b63fcc2a9054e85fb0",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/batch-076.json",
-      "evidenceHash": "52357a3a35ed8dc21f577f7918eda1051a0fcad50947beda5fa540031df847af"
+      "evidenceHash": "6dab35926722899a7e019fba4df1f0ea4e2aeee3eab97f24efd0590d657aad88"
     },
     "post/Githubリポジトリにカスタムドメインを設定する方法/index.zh-cn.md": {
       "source": "post/Githubリポジトリにカスタムドメインを設定する方法/index.md",
-      "reviewedAt": "2026-12-15",
+      "reviewedAt": "2026-11-23",
       "reviewer": "Codex (AI)",
-      "sourceHash": "76c6d59045a4af6bc70ac27f2ffd4152168cb49bead649b07ade09b7f80c6ebe",
-      "translationHash": "cbc8370f41d23a419724976a517a7a72f8a1521d5763e778a6648c006dd82cf2",
+      "sourceHash": "9cd6dc798a00d9969fe75faf5b24f0f8bfa476086f265546182f1c130ed71a81",
+      "translationHash": "8f01b0a463f71069cb98d19b1c58efa46a5a7e1c04ddf4aa2fcd66c65638738a",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/batch-076.json",
-      "evidenceHash": "b37db04f11b19788ba18f27aadf02af6bc5e9f06033bd2e2914c206e507540cf"
+      "evidenceHash": "fcf4e450ec13a327fd8748e6098950e92024694b83142266c1bb7d5c37d1ba77"
     },
     "post/Githubリポジトリにカスタムドメインを設定する方法/index.zh-tw.md": {
       "source": "post/Githubリポジトリにカスタムドメインを設定する方法/index.md",
-      "reviewedAt": "2026-12-15",
+      "reviewedAt": "2026-11-23",
       "reviewer": "Codex (AI)",
-      "sourceHash": "76c6d59045a4af6bc70ac27f2ffd4152168cb49bead649b07ade09b7f80c6ebe",
-      "translationHash": "4b33dcfc01f3bb404f09ad37c7c062215e08ac35acdf8d6dc88de507c131f2d2",
+      "sourceHash": "9cd6dc798a00d9969fe75faf5b24f0f8bfa476086f265546182f1c130ed71a81",
+      "translationHash": "85e62a8e39f62ecb7c48658853b1aef0b36b599d3fea60bc932c6e7f228ac7ae",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/batch-076.json",
-      "evidenceHash": "8c171acb2708dae11fad65f1cc5e2f20d363e1adbda07094850537e1b980095e"
+      "evidenceHash": "65460a462b6b7e93edd62ef798a3bf90d97b5dcb7d670b74adb49707254367ba"
     },
     "post/Gmailをcurlから送る/index.ar.md": {
       "source": "post/Gmailをcurlから送る/index.md",
@@ -13448,123 +13448,123 @@
     },
     "post/Qiskit入門/index.en.md": {
       "source": "post/Qiskit入門/index.md",
-      "reviewedAt": "2026-11-28",
+      "reviewedAt": "2026-11-24",
       "reviewer": "Codex (AI)",
       "sourceHash": "36f734e3eda5564e2364ad4bbacdb60933aa98d0dcc1aa69bbc836d20ddd08eb",
       "translationHash": "0b1f1a4eb734648b81967f8e9ffc2e03c7d69d9fc426f01f2dab980a025e6dbf",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/batch-117.json",
-      "evidenceHash": "9089a12b7f617e50b60a87074e0e1de8d6942de650ab5e19fad777b6d8801384"
+      "evidenceHash": "dffbca07aad87e17d15df7810e8da5a6489ce23b60212ecc0d1942cdc5d44fba"
     },
     "post/Qiskit入門/index.zh-cn.md": {
       "source": "post/Qiskit入門/index.md",
-      "reviewedAt": "2026-11-28",
+      "reviewedAt": "2026-11-24",
       "reviewer": "Codex (AI)",
       "sourceHash": "36f734e3eda5564e2364ad4bbacdb60933aa98d0dcc1aa69bbc836d20ddd08eb",
       "translationHash": "4538c9f0492245ec009f14322aea697eaafba3907a6f6043f7cf500eb4b4fcec",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/batch-117.json",
-      "evidenceHash": "dffd6a3fb7e1e87621b37c7487b6ea178447d8d3f48f35d715e6e68e0c424dc7"
+      "evidenceHash": "7ecd3aeea334867a5d2b307976d02ad3f298b89c0e5f7b1bca58910d244a1b29"
     },
     "post/Qiskit入門/index.es.md": {
       "source": "post/Qiskit入門/index.md",
-      "reviewedAt": "2026-11-28",
+      "reviewedAt": "2026-11-24",
       "reviewer": "Codex (AI)",
       "sourceHash": "36f734e3eda5564e2364ad4bbacdb60933aa98d0dcc1aa69bbc836d20ddd08eb",
       "translationHash": "e6fa3f5b58fc1752a09b5f271cce45c6dd545a0bbbf732c717c1a36a2f675233",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/batch-117.json",
-      "evidenceHash": "70e2f432930d31659509aa1dd515ae29c4d1f5ca3d8cf27e0e36c5c6ad3eaa85"
+      "evidenceHash": "6f93f983825254139a7959a8b2f63d68fa5df918cae4896070ebf61db2c2f8d6"
     },
     "post/Qiskit入門/index.ko.md": {
       "source": "post/Qiskit入門/index.md",
-      "reviewedAt": "2026-11-28",
+      "reviewedAt": "2026-11-24",
       "reviewer": "Codex (AI)",
       "sourceHash": "36f734e3eda5564e2364ad4bbacdb60933aa98d0dcc1aa69bbc836d20ddd08eb",
       "translationHash": "a2161b68a280ad4a1024871b6641d3ec99832f26044f8fbddfe0c249e0ae1321",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/batch-117.json",
-      "evidenceHash": "56c7a72f566d189179525e161b478cfb0f555bcef672ba7d13bd53e3d528b74e"
+      "evidenceHash": "8e17a5e2a01952a7d5f4884414f66ac91463f6fbd70de3d3ce87ec86b6fff25a"
     },
     "post/Qiskit入門/index.pt.md": {
       "source": "post/Qiskit入門/index.md",
-      "reviewedAt": "2026-11-28",
+      "reviewedAt": "2026-11-24",
       "reviewer": "Codex (AI)",
       "sourceHash": "36f734e3eda5564e2364ad4bbacdb60933aa98d0dcc1aa69bbc836d20ddd08eb",
       "translationHash": "4c1542bfae5ec28e878b475590d4785f6d1cf1d3b8fbc124c6de37ef0ebe9faa",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/batch-117.json",
-      "evidenceHash": "20ad6b27fb45f99878906ced617d0c176634860b2ba732d37da5e739c8162dac"
+      "evidenceHash": "1c4237016134309f0135bb2daa6c44d5bf7ed9aa78329989a5e56cf257e6514f"
     },
     "post/Qiskit入門/index.zh-tw.md": {
       "source": "post/Qiskit入門/index.md",
-      "reviewedAt": "2026-11-28",
+      "reviewedAt": "2026-11-24",
       "reviewer": "Codex (AI)",
       "sourceHash": "36f734e3eda5564e2364ad4bbacdb60933aa98d0dcc1aa69bbc836d20ddd08eb",
       "translationHash": "d9877dd1258baeb2f86f072ca4a40a7f3155ac632a3d1bbcb14e492794cdbbe0",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/batch-117.json",
-      "evidenceHash": "655c4eb4433512707cd04ce1a2f461a4df6fa6d47d7afdaba76fe8674d077805"
+      "evidenceHash": "094c17c639d775dd25709ee418a027e7648364f9299311817992e7918e3d9054"
     },
     "post/Qiskit入門/index.hi.md": {
       "source": "post/Qiskit入門/index.md",
-      "reviewedAt": "2026-11-28",
+      "reviewedAt": "2026-11-24",
       "reviewer": "Codex (AI)",
       "sourceHash": "36f734e3eda5564e2364ad4bbacdb60933aa98d0dcc1aa69bbc836d20ddd08eb",
       "translationHash": "e169f0403d7aa7e1e32bf204aa8ac09f4b4f352328d7e7b7fff678ac43215d23",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/batch-117.json",
-      "evidenceHash": "1815cb10178da21cafb8bd7da85bde3bb2fefe5c5cec87c1ea900ccd6ad3d3c8"
+      "evidenceHash": "e14492c04729cd72b0109850385faa0c000b9b2dc5bbd0a8e8632d300d5ae553"
     },
     "post/Qiskit入門/index.fr.md": {
       "source": "post/Qiskit入門/index.md",
-      "reviewedAt": "2026-11-28",
+      "reviewedAt": "2026-11-24",
       "reviewer": "Codex (AI)",
       "sourceHash": "36f734e3eda5564e2364ad4bbacdb60933aa98d0dcc1aa69bbc836d20ddd08eb",
       "translationHash": "c86e322c84b9e11a6ba682c02ca446f043311a446606d0a92cf8310fc4f7e9e3",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/batch-117.json",
-      "evidenceHash": "42e50d28b6f0177f4524b87652615e1a70611a4190b6801644fc81971bebf4b4"
+      "evidenceHash": "1a3f7647df399516d6d6c220ad2a56fce284bfad6ac8f6bb598e545d63a961af"
     },
     "post/Qiskit入門/index.de.md": {
       "source": "post/Qiskit入門/index.md",
-      "reviewedAt": "2026-11-28",
+      "reviewedAt": "2026-11-24",
       "reviewer": "Codex (AI)",
       "sourceHash": "36f734e3eda5564e2364ad4bbacdb60933aa98d0dcc1aa69bbc836d20ddd08eb",
       "translationHash": "98e1285522bfd10e1a484659f0788ecf8520795a9e88393c03894ad8bb0206c1",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/batch-117.json",
-      "evidenceHash": "fbb7c982e1d4f6d43d1d7541c68270afba70054467f64921afe16b7fc8dbb9c9"
+      "evidenceHash": "7153151f5a451341aa4648520fcedf270a38b9ba5c06da7c1735fed50b5d5822"
     },
     "post/Qiskit入門/index.ar.md": {
       "source": "post/Qiskit入門/index.md",
-      "reviewedAt": "2026-11-28",
+      "reviewedAt": "2026-11-24",
       "reviewer": "Codex (AI)",
       "sourceHash": "36f734e3eda5564e2364ad4bbacdb60933aa98d0dcc1aa69bbc836d20ddd08eb",
-      "translationHash": "31a31cfaa432968d8e987244bd656761ed5f36fcefeec410de988194cdc39ba2",
+      "translationHash": "84e218b70e60b5cc60cfbcddd062cbfe1c3dbe2ea73ae074735a4ee2d9d23fde",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/batch-117.json",
-      "evidenceHash": "42c7146fa953b0812de206512a7161220da885f6cdba23a709fbc206464cf383"
+      "evidenceHash": "8a364ef024be35b81ed17b7ca5e9a43723c6bde4ef5ca43b46a88f9a5eb2f754"
     },
     "post/Qiskit入門/index.ru.md": {
       "source": "post/Qiskit入門/index.md",
-      "reviewedAt": "2026-11-28",
+      "reviewedAt": "2026-11-24",
       "reviewer": "Codex (AI)",
       "sourceHash": "36f734e3eda5564e2364ad4bbacdb60933aa98d0dcc1aa69bbc836d20ddd08eb",
       "translationHash": "8dac731d4ec875bf390d651a0a0b38b00e9c62747f422113f6a65d4c9ba57e98",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/batch-117.json",
-      "evidenceHash": "73edd1c1556ac0f7d5108d54a99061cf5cada0c14764d14965e5a86bf0789e4b"
+      "evidenceHash": "bdb0c199e50375166f48635b79b44385a97413662cdb899a247a92366e7e2c16"
     },
     "post/Qiskit入門/index.id.md": {
       "source": "post/Qiskit入門/index.md",
-      "reviewedAt": "2026-11-28",
+      "reviewedAt": "2026-11-24",
       "reviewer": "Codex (AI)",
       "sourceHash": "36f734e3eda5564e2364ad4bbacdb60933aa98d0dcc1aa69bbc836d20ddd08eb",
       "translationHash": "2c58a30c1303f685adf450a315b1086d9505eb02ee04a343ee3671e09606299a",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/batch-117.json",
-      "evidenceHash": "6688bf687d8d6694c7266e1b1b297ad169569e54015b8ea34a427d69ce8805b3"
+      "evidenceHash": "5f5ff7679e7b87c3092d593d50edc2ced4abf7646b8aa470cd894922094ab75f"
     },
     "post/fontplus.jp/index.en.md": {
       "source": "post/fontplus.jp/index.md",
@@ -19448,123 +19448,123 @@
     },
     "post/RAG実装入門ローカルAIに自分のドキュメントを読み込ませる方法/index.en.md": {
       "source": "post/RAG実装入門ローカルAIに自分のドキュメントを読み込ませる方法/index.md",
-      "reviewedAt": "2026-11-28",
+      "reviewedAt": "2026-11-24",
       "reviewer": "Codex (AI)",
       "sourceHash": "0e1accec0f21759d6a4eec3b8207bc9ca15790954c36231dbf9bd7fcb1379387",
       "translationHash": "c3cdd871047fb572a8bb08a3ac3f89ca83438a65b83fc0543819a1b8087ab10c",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/batch-168.json",
-      "evidenceHash": "897cc2d7ebbc48a191387d2bca645925cf754eabec1538e4ffaeb23ec017ffe5"
+      "evidenceHash": "f68dd9c7ff64c86d1ffe07ac2a902236fd4dbb43669d8cc30b5b354942c16dc4"
     },
     "post/RAG実装入門ローカルAIに自分のドキュメントを読み込ませる方法/index.zh-cn.md": {
       "source": "post/RAG実装入門ローカルAIに自分のドキュメントを読み込ませる方法/index.md",
-      "reviewedAt": "2026-11-28",
+      "reviewedAt": "2026-11-24",
       "reviewer": "Codex (AI)",
       "sourceHash": "0e1accec0f21759d6a4eec3b8207bc9ca15790954c36231dbf9bd7fcb1379387",
       "translationHash": "52affd5458742cb25ae53e07364d1e3ff1b8815a9471d75dc7c537da52f316e2",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/batch-168.json",
-      "evidenceHash": "d1552ca2daa2920e5a0019665a89e1c4b61ac85342e475efc6baf37221bf7e09"
+      "evidenceHash": "be7fb7168098a6cc9d29085e6534092698ce2d7ca7b34f1d77e29913179f2806"
     },
     "post/RAG実装入門ローカルAIに自分のドキュメントを読み込ませる方法/index.es.md": {
       "source": "post/RAG実装入門ローカルAIに自分のドキュメントを読み込ませる方法/index.md",
-      "reviewedAt": "2026-11-28",
+      "reviewedAt": "2026-11-24",
       "reviewer": "Codex (AI)",
       "sourceHash": "0e1accec0f21759d6a4eec3b8207bc9ca15790954c36231dbf9bd7fcb1379387",
       "translationHash": "3ea0cee6ab66b56e1ef37e5b7d67a97fca6e095fc7cca3f086b2788da2822c1a",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/batch-168.json",
-      "evidenceHash": "3f998c4e39849bbef502b9265062183f66cf66845f1d3709789f6ed826530f4d"
+      "evidenceHash": "9d92c3c15e6b2a0e51d2d2550a66cb2ef5d18e4f42f033b736df6437772a6e71"
     },
     "post/RAG実装入門ローカルAIに自分のドキュメントを読み込ませる方法/index.ko.md": {
       "source": "post/RAG実装入門ローカルAIに自分のドキュメントを読み込ませる方法/index.md",
-      "reviewedAt": "2026-11-28",
+      "reviewedAt": "2026-11-24",
       "reviewer": "Codex (AI)",
       "sourceHash": "0e1accec0f21759d6a4eec3b8207bc9ca15790954c36231dbf9bd7fcb1379387",
       "translationHash": "dcfe6d9bd29b94867ff9bf448bad47bd11241793b40895a9ce972566409af47c",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/batch-168.json",
-      "evidenceHash": "adc88458969b14ab2459c29c7b652f0c601977c87a79ebeb19c2b2d066b030b2"
+      "evidenceHash": "0dc6b1c6818f3cc5fb9541f0dabf2c7218c0794b9c53d9b908842c533a863e3e"
     },
     "post/RAG実装入門ローカルAIに自分のドキュメントを読み込ませる方法/index.pt.md": {
       "source": "post/RAG実装入門ローカルAIに自分のドキュメントを読み込ませる方法/index.md",
-      "reviewedAt": "2026-11-28",
+      "reviewedAt": "2026-11-24",
       "reviewer": "Codex (AI)",
       "sourceHash": "0e1accec0f21759d6a4eec3b8207bc9ca15790954c36231dbf9bd7fcb1379387",
       "translationHash": "c1f934551e6387901cb7861d7bd13b209abe1b875fd3f3b904e6195720c999f2",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/batch-168.json",
-      "evidenceHash": "50ac82cd2db71106d8a103afd1f20b518150bd517df1581fb1567aa0973cfdd5"
+      "evidenceHash": "8eeaa67aae96a3be3ecb61639838cadd925c0e7d705f401a76ada3d2a6f39cc0"
     },
     "post/RAG実装入門ローカルAIに自分のドキュメントを読み込ませる方法/index.zh-tw.md": {
       "source": "post/RAG実装入門ローカルAIに自分のドキュメントを読み込ませる方法/index.md",
-      "reviewedAt": "2026-11-28",
+      "reviewedAt": "2026-11-24",
       "reviewer": "Codex (AI)",
       "sourceHash": "0e1accec0f21759d6a4eec3b8207bc9ca15790954c36231dbf9bd7fcb1379387",
       "translationHash": "de33fd9f703f4143c6a6a9462bfac3f646f471fa6d05c1b330dc26396ec36a37",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/batch-168.json",
-      "evidenceHash": "d4a06f046758ad17055d6c36e43f369be978999e4e18d68185bc59c9af54c100"
+      "evidenceHash": "69e9f19c4c14b4a284292df2695e996dd038e085f220b66541c1e70711f06b16"
     },
     "post/RAG実装入門ローカルAIに自分のドキュメントを読み込ませる方法/index.hi.md": {
       "source": "post/RAG実装入門ローカルAIに自分のドキュメントを読み込ませる方法/index.md",
-      "reviewedAt": "2026-11-28",
+      "reviewedAt": "2026-11-24",
       "reviewer": "Codex (AI)",
       "sourceHash": "0e1accec0f21759d6a4eec3b8207bc9ca15790954c36231dbf9bd7fcb1379387",
       "translationHash": "d424287d2355f84812dfcec64ba8bb00209d13e013324b44c872303e670bca10",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/batch-168.json",
-      "evidenceHash": "91c22aff7c4b1ef6147a4ebf1f99c2dc18363ccc77078802639632b3ab5f0bb3"
+      "evidenceHash": "3c997c7d3f5ce52fd052c77e31e5e3bb67737c7abaace0a02a159524a45b5f8a"
     },
     "post/RAG実装入門ローカルAIに自分のドキュメントを読み込ませる方法/index.fr.md": {
       "source": "post/RAG実装入門ローカルAIに自分のドキュメントを読み込ませる方法/index.md",
-      "reviewedAt": "2026-11-28",
+      "reviewedAt": "2026-11-24",
       "reviewer": "Codex (AI)",
       "sourceHash": "0e1accec0f21759d6a4eec3b8207bc9ca15790954c36231dbf9bd7fcb1379387",
       "translationHash": "de14e2a9ea7b03d596e6273540a4b40d71fa189f8461a85b6a92ae4049eebabf",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/batch-168.json",
-      "evidenceHash": "2f15fd8c6eb43fe4ebf9b9ad96991f23f1dbb452f663325fcecfe97e4b19bc1b"
+      "evidenceHash": "47a7b76c72b4fa4699beae1535bac73ef6ca71e4081590636233df6904f8a81b"
     },
     "post/RAG実装入門ローカルAIに自分のドキュメントを読み込ませる方法/index.de.md": {
       "source": "post/RAG実装入門ローカルAIに自分のドキュメントを読み込ませる方法/index.md",
-      "reviewedAt": "2026-11-28",
+      "reviewedAt": "2026-11-24",
       "reviewer": "Codex (AI)",
       "sourceHash": "0e1accec0f21759d6a4eec3b8207bc9ca15790954c36231dbf9bd7fcb1379387",
-      "translationHash": "528ddc893a48871340bb6df06b4b79794112b887327a39b07180be6e7901894a",
+      "translationHash": "b51ea4b2c88ff6fa4f16b5f72830b9b180581d93d6ac6c20b5558e70dbae420e",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/batch-168.json",
-      "evidenceHash": "2e25f3c4a477930bcc267ad5c85b9a84309eb3de702ddb05990b30d7b1f638c0"
+      "evidenceHash": "64262aef46ca78f7457a944539a98b8a9901b2a97e67fd6edb6def42d0fe737d"
     },
     "post/RAG実装入門ローカルAIに自分のドキュメントを読み込ませる方法/index.ar.md": {
       "source": "post/RAG実装入門ローカルAIに自分のドキュメントを読み込ませる方法/index.md",
-      "reviewedAt": "2026-11-28",
+      "reviewedAt": "2026-11-24",
       "reviewer": "Codex (AI)",
       "sourceHash": "0e1accec0f21759d6a4eec3b8207bc9ca15790954c36231dbf9bd7fcb1379387",
       "translationHash": "7ee871aa93effbd9f46ce8b32edda8aa6061f2c2c38c77509ac681e8fe82ba28",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/batch-168.json",
-      "evidenceHash": "a2e13d84625b9ce3ad31ec3e3bf4ddced9fcc2f1f4a60af72549e2f45dec256e"
+      "evidenceHash": "4864648db9cafa6d504876fbd5a570b32e2870dc29685b0441a849e4caeaa8d2"
     },
     "post/RAG実装入門ローカルAIに自分のドキュメントを読み込ませる方法/index.ru.md": {
       "source": "post/RAG実装入門ローカルAIに自分のドキュメントを読み込ませる方法/index.md",
-      "reviewedAt": "2026-11-28",
+      "reviewedAt": "2026-11-24",
       "reviewer": "Codex (AI)",
       "sourceHash": "0e1accec0f21759d6a4eec3b8207bc9ca15790954c36231dbf9bd7fcb1379387",
       "translationHash": "3e7167c3aeae3da3d12d35e6c4cac5ee709187939abfb9352f408509204cfaee",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/batch-168.json",
-      "evidenceHash": "5a1778450cea8cef8ca3efdbfda64e7f440fa4b461e67ba191b78a8832d2c49e"
+      "evidenceHash": "d7fad6fae4db187622fd98f0a4e8d7ec0f588a2380e966df537eeb9012ec072b"
     },
     "post/RAG実装入門ローカルAIに自分のドキュメントを読み込ませる方法/index.id.md": {
       "source": "post/RAG実装入門ローカルAIに自分のドキュメントを読み込ませる方法/index.md",
-      "reviewedAt": "2026-11-28",
+      "reviewedAt": "2026-11-24",
       "reviewer": "Codex (AI)",
       "sourceHash": "0e1accec0f21759d6a4eec3b8207bc9ca15790954c36231dbf9bd7fcb1379387",
       "translationHash": "c3bec214ef70a1e07665d2a7a85ceec7c66c649b45118f88f13bb80d4417370a",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/batch-168.json",
-      "evidenceHash": "4bc89efba7db685e5e62692183f6996b91d5622b5f5cd3eafbf3a0735cc975b6"
+      "evidenceHash": "02fca116543365fb78f8adb1c23d26e12fb3b4cb607b9b75652f9da100187191"
     },
     "post/RustでMessageBoxを表示する/index.en.md": {
       "source": "post/RustでMessageBoxを表示する/index.md",
@@ -22448,123 +22448,123 @@
     },
     "post/WinGet を使ってコマンドでアプリをインストールする/index.en.md": {
       "source": "post/WinGet を使ってコマンドでアプリをインストールする/index.md",
-      "reviewedAt": "2026-12-15",
+      "reviewedAt": "2026-11-25",
       "reviewer": "Codex (AI)",
-      "sourceHash": "7ba943e30bcebf813688a7696a25a90099a46e40cacb15f0cc8ab227b81cd5e2",
-      "translationHash": "87f31f35ea800f321286bcf6594a2df0e154b1fb3970c2be31ac40c67250061b",
+      "sourceHash": "4c798334954189b79361ad970c7ce23e20efef0a971cc8936bcc8e5e9e60b3d7",
+      "translationHash": "dde3c255614ca89dc0f861284eac41bbdba0eeeba4bd336d7e28b86a9a313849",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/batch-193.json",
-      "evidenceHash": "cb03360ddf53f6d26f1094fba8036d7197b941f2882f6b52d90cf196173336c4"
+      "evidenceHash": "f48d04d198f37d95dfeee9b471d31bcd6daab5a21c19307dcd80d4fefa8e5dd0"
     },
     "post/WinGet を使ってコマンドでアプリをインストールする/index.zh-cn.md": {
       "source": "post/WinGet を使ってコマンドでアプリをインストールする/index.md",
-      "reviewedAt": "2026-12-15",
+      "reviewedAt": "2026-11-25",
       "reviewer": "Codex (AI)",
-      "sourceHash": "7ba943e30bcebf813688a7696a25a90099a46e40cacb15f0cc8ab227b81cd5e2",
+      "sourceHash": "4c798334954189b79361ad970c7ce23e20efef0a971cc8936bcc8e5e9e60b3d7",
       "translationHash": "7159efb168eeb8c3ab9dd20c7fbbb2750abb1611952659486fc5bf1805820e71",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/batch-193.json",
-      "evidenceHash": "9b1e9f38ca36b9fee0028672bb34cbe40f774f5c9d6cb1441866aa363d782c33"
+      "evidenceHash": "59804cf7541f7b633fee1df4752c6e41d59b3b6ded25c0177cb5e0ae09d1f62b"
     },
     "post/WinGet を使ってコマンドでアプリをインストールする/index.es.md": {
       "source": "post/WinGet を使ってコマンドでアプリをインストールする/index.md",
-      "reviewedAt": "2026-12-15",
+      "reviewedAt": "2026-11-25",
       "reviewer": "Codex (AI)",
-      "sourceHash": "7ba943e30bcebf813688a7696a25a90099a46e40cacb15f0cc8ab227b81cd5e2",
-      "translationHash": "00eccf76cbe7806a30ed9cc9cc40ea2aa591d47d80c3496363fdc42e3790ad69",
+      "sourceHash": "4c798334954189b79361ad970c7ce23e20efef0a971cc8936bcc8e5e9e60b3d7",
+      "translationHash": "766576280e87f42d0f382fa4ae9db7c03f5565a348242e9507dd0a8920eea0a9",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/batch-193.json",
-      "evidenceHash": "018ea21781de8335d0b773d2b23cc382d669a3ce6a8ee55289886ea962d307bc"
+      "evidenceHash": "687e9df9b501d2831476e5456ba27f63ab7803dfad5a85a31cdd14917dab81e1"
     },
     "post/WinGet を使ってコマンドでアプリをインストールする/index.ko.md": {
       "source": "post/WinGet を使ってコマンドでアプリをインストールする/index.md",
-      "reviewedAt": "2026-12-15",
+      "reviewedAt": "2026-11-25",
       "reviewer": "Codex (AI)",
-      "sourceHash": "7ba943e30bcebf813688a7696a25a90099a46e40cacb15f0cc8ab227b81cd5e2",
+      "sourceHash": "4c798334954189b79361ad970c7ce23e20efef0a971cc8936bcc8e5e9e60b3d7",
       "translationHash": "950e84708d370388030988ba1bae0dcc3b1b2f73e7ddc2cc631d54265f8b07f9",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/batch-193.json",
-      "evidenceHash": "f64089886afb5cdb1a214ce5d9214e8218db4e46bcaef08e25b8146de65ca98c"
+      "evidenceHash": "e4b8e62a1b103c8656c96f9587ee4b2982f2b1988eb85a7029c1f08b6396e253"
     },
     "post/WinGet を使ってコマンドでアプリをインストールする/index.pt.md": {
       "source": "post/WinGet を使ってコマンドでアプリをインストールする/index.md",
-      "reviewedAt": "2026-12-15",
+      "reviewedAt": "2026-11-25",
       "reviewer": "Codex (AI)",
-      "sourceHash": "7ba943e30bcebf813688a7696a25a90099a46e40cacb15f0cc8ab227b81cd5e2",
-      "translationHash": "c6065533c199e0d6d500767b77cb326b7633e608651066e06869d2bac09b5f00",
+      "sourceHash": "4c798334954189b79361ad970c7ce23e20efef0a971cc8936bcc8e5e9e60b3d7",
+      "translationHash": "e8cbd8a4abe6734c20c10abcae1a8dbf7715b2aa2eb10cd3880dc32b2641e74c",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/batch-193.json",
-      "evidenceHash": "ded5c5978d19c3e7e8d63373b5127db2da70f800d3fc2ad8f73154dddb1161eb"
+      "evidenceHash": "6e417bb08ae9b94ecfb590eaefe8ea8f53ed04e08817a6e7cce2d79ad0d9c5b0"
     },
     "post/WinGet を使ってコマンドでアプリをインストールする/index.zh-tw.md": {
       "source": "post/WinGet を使ってコマンドでアプリをインストールする/index.md",
-      "reviewedAt": "2026-12-15",
+      "reviewedAt": "2026-11-25",
       "reviewer": "Codex (AI)",
-      "sourceHash": "7ba943e30bcebf813688a7696a25a90099a46e40cacb15f0cc8ab227b81cd5e2",
+      "sourceHash": "4c798334954189b79361ad970c7ce23e20efef0a971cc8936bcc8e5e9e60b3d7",
       "translationHash": "4748d567aefe27b1c0c0af6e3a569ecacc0221437ad622401376e366485907ec",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/batch-193.json",
-      "evidenceHash": "f265578099aaad6981a7186507c7b9898956fc7325e9387a6b371192a96e1a94"
+      "evidenceHash": "bbb2e854024709b5cfd003f7dfbf56af2cca0f8a446e8767a67d6d71917cc3fe"
     },
     "post/WinGet を使ってコマンドでアプリをインストールする/index.hi.md": {
       "source": "post/WinGet を使ってコマンドでアプリをインストールする/index.md",
-      "reviewedAt": "2026-12-15",
+      "reviewedAt": "2026-11-25",
       "reviewer": "Codex (AI)",
-      "sourceHash": "7ba943e30bcebf813688a7696a25a90099a46e40cacb15f0cc8ab227b81cd5e2",
+      "sourceHash": "4c798334954189b79361ad970c7ce23e20efef0a971cc8936bcc8e5e9e60b3d7",
       "translationHash": "ab924471c34b9a4cbc071cd8e143af18359f5b99eea28740da3491d68d26f60c",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/batch-193.json",
-      "evidenceHash": "04e06a21e8b68ac45d65b3e1e7a01d1252c4ef77906397766839cb2210e50ac7"
+      "evidenceHash": "93675734e97de02a33ed5b71ac04da58295ed8549ee91faeecf63a0455201eb1"
     },
     "post/WinGet を使ってコマンドでアプリをインストールする/index.fr.md": {
       "source": "post/WinGet を使ってコマンドでアプリをインストールする/index.md",
-      "reviewedAt": "2026-12-15",
+      "reviewedAt": "2026-11-25",
       "reviewer": "Codex (AI)",
-      "sourceHash": "7ba943e30bcebf813688a7696a25a90099a46e40cacb15f0cc8ab227b81cd5e2",
-      "translationHash": "44f197a353c31b4ba57e73bfb3c7d620b823a24df9cdf047fb380380de6fd504",
+      "sourceHash": "4c798334954189b79361ad970c7ce23e20efef0a971cc8936bcc8e5e9e60b3d7",
+      "translationHash": "eb9e06d7063ef04b2a8a6b9839f8d174403d9743673f8808daf85f0885fc0e41",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/batch-193.json",
-      "evidenceHash": "ebf7136977aaa29a0b7bed170ee53e98558f9965674cc4a429c181c82ebb12d9"
+      "evidenceHash": "56c63fad173ac2c2c64f655c13d4a3b4ef03762374a2858984b403e05a868d70"
     },
     "post/WinGet を使ってコマンドでアプリをインストールする/index.de.md": {
       "source": "post/WinGet を使ってコマンドでアプリをインストールする/index.md",
-      "reviewedAt": "2026-12-15",
+      "reviewedAt": "2026-11-25",
       "reviewer": "Codex (AI)",
-      "sourceHash": "7ba943e30bcebf813688a7696a25a90099a46e40cacb15f0cc8ab227b81cd5e2",
-      "translationHash": "ad3ed7824358b9ece4be12f0e3c58cf452bbade13b3de5c472d021e7e51aa387",
+      "sourceHash": "4c798334954189b79361ad970c7ce23e20efef0a971cc8936bcc8e5e9e60b3d7",
+      "translationHash": "83805362ba549c66fe0d2e8df60372f3c7b8bdcdf7cbdd660d4934e57619d095",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/batch-193.json",
-      "evidenceHash": "85246175e2e3f2c02044ea71acf5e7c2a4411005947a0035a8096397c4dc8561"
+      "evidenceHash": "b100749781842afda1275693857f013ffd20a5df22d62f737fff291ac2597ed8"
     },
     "post/WinGet を使ってコマンドでアプリをインストールする/index.ar.md": {
       "source": "post/WinGet を使ってコマンドでアプリをインストールする/index.md",
-      "reviewedAt": "2026-12-15",
+      "reviewedAt": "2026-11-25",
       "reviewer": "Codex (AI)",
-      "sourceHash": "7ba943e30bcebf813688a7696a25a90099a46e40cacb15f0cc8ab227b81cd5e2",
+      "sourceHash": "4c798334954189b79361ad970c7ce23e20efef0a971cc8936bcc8e5e9e60b3d7",
       "translationHash": "7a6acc0bc6330f5010f6ae4ec0a597fbdc0c52d645a6ee697e65597f5eb2c0ec",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/batch-193.json",
-      "evidenceHash": "f033378456d00a3fe4731bb5f0f588908d0932f9efeb3cdba5996146b30560ba"
+      "evidenceHash": "fae4b98db3524f188317cda411075733299472d5edf76140c418b914b2de7f65"
     },
     "post/WinGet を使ってコマンドでアプリをインストールする/index.ru.md": {
       "source": "post/WinGet を使ってコマンドでアプリをインストールする/index.md",
-      "reviewedAt": "2026-12-15",
+      "reviewedAt": "2026-11-25",
       "reviewer": "Codex (AI)",
-      "sourceHash": "7ba943e30bcebf813688a7696a25a90099a46e40cacb15f0cc8ab227b81cd5e2",
-      "translationHash": "be7b162e49f626f8eb63f500e24a70c7c9b8d2e33fde924b89d2c781816a8c25",
+      "sourceHash": "4c798334954189b79361ad970c7ce23e20efef0a971cc8936bcc8e5e9e60b3d7",
+      "translationHash": "6898f3a600d2dc55effbc320ba6395a93a6ad64eab666f7204461dc428ba6961",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/batch-193.json",
-      "evidenceHash": "781b2f614a8e261c9d14860afb05dd495007e6952e0f21dd7fe6c2b2f771d0af"
+      "evidenceHash": "91f8c7ff24cf813ca43ec44e2bd798b9eb18ebed7c14413bd781d27903ea36d6"
     },
     "post/WinGet を使ってコマンドでアプリをインストールする/index.id.md": {
       "source": "post/WinGet を使ってコマンドでアプリをインストールする/index.md",
-      "reviewedAt": "2026-12-15",
+      "reviewedAt": "2026-11-25",
       "reviewer": "Codex (AI)",
-      "sourceHash": "7ba943e30bcebf813688a7696a25a90099a46e40cacb15f0cc8ab227b81cd5e2",
+      "sourceHash": "4c798334954189b79361ad970c7ce23e20efef0a971cc8936bcc8e5e9e60b3d7",
       "translationHash": "73b7ac4be0317d21ca052f968c7fdab8f1266ee0c16890aafdf399ca4795dfad",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/batch-193.json",
-      "evidenceHash": "855d896a229e199ad2db62d50067fea551d9b38d09a10fc637b0f296d3abd3bb"
+      "evidenceHash": "7dd98204a911f6488717961726b96bed106b4390b4ff862e6d664f2f022c81aa"
     },
     "post/コンピューターをロックするショートカットを作成する方法/index.en.md": {
       "source": "post/コンピューターをロックするショートカットを作成する方法/index.md",
@@ -86374,134 +86374,134 @@
     },
     "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ar.md": {
       "source": "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ja.md",
-      "reviewedAt": "2026-12-20",
+      "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
-      "sourceHash": "331417345269d1c2b550bb971ecffe4566824232e993bcc10080a613fb2e6413",
-      "translationHash": "4c58d0dd2c7710851294bd39ec86aad5ce1e3b0d790c93624298b7381ba4cccb",
+      "sourceHash": "2362381b2eedead49409171bb07b83475777df2d560ac9f7a2d4846e60218e02",
+      "translationHash": "b6d2084ce9c89558a5e36fe6866d8e7f6f8a9ad60991dd6020ca61cb5bcdb63c",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/review.json",
       "scopeIncomplete": false,
-      "evidenceHash": "3e52cbe522a45969827481909fb9246da1943098c01dc89500fd46bec418345b"
+      "evidenceHash": "2601cc98d5613bb996f50135c5d42e17dc468d4505465388ec5029622f9c4fb2"
     },
     "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.de.md": {
       "source": "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ja.md",
-      "reviewedAt": "2026-12-20",
+      "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
-      "sourceHash": "331417345269d1c2b550bb971ecffe4566824232e993bcc10080a613fb2e6413",
-      "translationHash": "fc83f1fd9eebc2be7c9e004007e06526586db5decc1a957a4c32627a1e6634c9",
+      "sourceHash": "2362381b2eedead49409171bb07b83475777df2d560ac9f7a2d4846e60218e02",
+      "translationHash": "6dba1d98efc51190cb93536acad07bb4c004d25a0bc907c237b3eeeec6aef06e",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/review.json",
       "scopeIncomplete": false,
-      "evidenceHash": "dad36072cf4f4a3c722606165715fa68f712b9e237b0fae03ee3486e31283bba"
+      "evidenceHash": "875b82549732819170d0e2ac0387ba97a259e2eae493fc2dfba543afa966eca4"
     },
     "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.en.md": {
       "source": "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ja.md",
-      "reviewedAt": "2026-12-20",
+      "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
-      "sourceHash": "331417345269d1c2b550bb971ecffe4566824232e993bcc10080a613fb2e6413",
-      "translationHash": "381880e62f9cdd0ab02964e74009d6b6641ca8049be00e316e2e0498cd3218fd",
+      "sourceHash": "2362381b2eedead49409171bb07b83475777df2d560ac9f7a2d4846e60218e02",
+      "translationHash": "7a1b5f7d2f6b7bde4cf532e4a7c271cd096f627a94cd446b74933a13f8f7c971",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/review.json",
       "scopeIncomplete": false,
-      "evidenceHash": "5267b98da068ea7a83b0d45a163a58ba2009f6f0c642636031fe317f82eab203"
+      "evidenceHash": "5436b0bc810de10de8b571a64ab565a9add8a72e653897926fad061f17772551"
     },
     "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.es.md": {
       "source": "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ja.md",
-      "reviewedAt": "2026-12-20",
+      "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
-      "sourceHash": "331417345269d1c2b550bb971ecffe4566824232e993bcc10080a613fb2e6413",
-      "translationHash": "9e6f64eb14927add80680babd2f7dd70a73dea72680243a55df3c9fd56514a0e",
+      "sourceHash": "2362381b2eedead49409171bb07b83475777df2d560ac9f7a2d4846e60218e02",
+      "translationHash": "8d55a1409b1e71f77b20f2c46ee6ac0fed0b67e2ffd027df9ca49f3480c389a1",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/review.json",
       "scopeIncomplete": false,
-      "evidenceHash": "5cbe26f9a29a6bc6123002d92cb7fe4a1da89150a84c613356dc37f2c9dd3a3a"
+      "evidenceHash": "e9d9e217920cb9b49ca9c504aff4c002437e82d7d88e57c8765dbc5af6632190"
     },
     "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.fr.md": {
       "source": "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ja.md",
-      "reviewedAt": "2026-12-20",
+      "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
-      "sourceHash": "331417345269d1c2b550bb971ecffe4566824232e993bcc10080a613fb2e6413",
-      "translationHash": "5f05677c3a165f43881b6873163c8524d77ff9fcf7b53178c1426c6ec0b551ea",
+      "sourceHash": "2362381b2eedead49409171bb07b83475777df2d560ac9f7a2d4846e60218e02",
+      "translationHash": "15fe66ac2ae8270f865bb7fd38c6d21551f8420d6550c430f251bb9255922340",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/review.json",
       "scopeIncomplete": false,
-      "evidenceHash": "5bb7a21d889444810a13deef1f5127ce4c97c47b9ae2ba4cd9cdc5288b60a67f"
+      "evidenceHash": "b18d984b8763ec5d5503c81f32dcfd97b79bf77623bc63478c904819d4447aed"
     },
     "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.hi.md": {
       "source": "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ja.md",
-      "reviewedAt": "2026-12-20",
+      "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
-      "sourceHash": "331417345269d1c2b550bb971ecffe4566824232e993bcc10080a613fb2e6413",
-      "translationHash": "2dc8680ae060ecb5617ec1a605c4ecaaa69fc3d9cf286be5a437167f599a1e62",
+      "sourceHash": "2362381b2eedead49409171bb07b83475777df2d560ac9f7a2d4846e60218e02",
+      "translationHash": "b3c7fcd66d4a34292340b54960679c446b780a9aca74f85bdb05ee03ca642ceb",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/review.json",
       "scopeIncomplete": false,
-      "evidenceHash": "2c202c0bd839a6ba4066d266e1c2a56609287653c4ad575b90bdbaed2e7f569b"
+      "evidenceHash": "e7eb58d6bf8ba58b3ce15405cd9408441698c593372778a77fe65352d6fd1b0e"
     },
     "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.id.md": {
       "source": "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ja.md",
-      "reviewedAt": "2026-12-20",
+      "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
-      "sourceHash": "331417345269d1c2b550bb971ecffe4566824232e993bcc10080a613fb2e6413",
-      "translationHash": "1f5dfea2e1747bb82e541a8f260974101d2a1a89ff04e27c622e5eaa5d744bdf",
+      "sourceHash": "2362381b2eedead49409171bb07b83475777df2d560ac9f7a2d4846e60218e02",
+      "translationHash": "5dc6b4fe892161c2abbb4683a0e5d4f185c15f838378c26cec3ea10a3e9e3584",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/review.json",
       "scopeIncomplete": false,
-      "evidenceHash": "bde448bf43d9c3a3b4c95f8e94b307d8c8a3358eada55839e09b187d335a2517"
+      "evidenceHash": "ebf822cc7e7977c718b4357af6004a2a8e68b801a3623a186050ebc6510e638d"
     },
     "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ko.md": {
       "source": "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ja.md",
-      "reviewedAt": "2026-12-20",
+      "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
-      "sourceHash": "331417345269d1c2b550bb971ecffe4566824232e993bcc10080a613fb2e6413",
-      "translationHash": "6b157820ab956da2bac5f23a7bd39047a9e9e2e33ba35dade00b6f4a6557bac8",
+      "sourceHash": "2362381b2eedead49409171bb07b83475777df2d560ac9f7a2d4846e60218e02",
+      "translationHash": "fac1603fa3eefb70d13fc217fc61abad1fc5402cbce78d592cac78154380fdf2",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/review.json",
       "scopeIncomplete": false,
-      "evidenceHash": "9f948e202076de574c73ab744f6979fcb255b5e3f6e662a68e48bb630b3c4399"
+      "evidenceHash": "ceb6f7c935e8fa01ce496796b8882a70014ea810b800a9e5d365c803bddf6274"
     },
     "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.pt.md": {
       "source": "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ja.md",
-      "reviewedAt": "2026-12-20",
+      "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
-      "sourceHash": "331417345269d1c2b550bb971ecffe4566824232e993bcc10080a613fb2e6413",
-      "translationHash": "315a1c0dbef4ca356635f100e6e3e1285d49ef98248fc2bed10d2f020f65774a",
+      "sourceHash": "2362381b2eedead49409171bb07b83475777df2d560ac9f7a2d4846e60218e02",
+      "translationHash": "770ab44260b1f38273e487393a350a3743e1eccf71c1b5434b110e60f386f75d",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/review.json",
       "scopeIncomplete": false,
-      "evidenceHash": "8f9b01028b6011959be1863bee762d35c18801fb165a287a1b5ddbaf38ea1132"
+      "evidenceHash": "7cec4f5b874bda64752de1e8c847b035d7898063b3df37adaf97fb93c56e7646"
     },
     "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ru.md": {
       "source": "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ja.md",
-      "reviewedAt": "2026-12-20",
+      "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
-      "sourceHash": "331417345269d1c2b550bb971ecffe4566824232e993bcc10080a613fb2e6413",
-      "translationHash": "69a1241496725e3a137bb36dc9780ef59c39ba72febe616d1177f9a657f153dc",
+      "sourceHash": "2362381b2eedead49409171bb07b83475777df2d560ac9f7a2d4846e60218e02",
+      "translationHash": "cebe656de7fc2e2da02be9a0ad7a8aff6c1178182be09edfc8dd16866ac6d539",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/review.json",
       "scopeIncomplete": false,
-      "evidenceHash": "134fa9dc6bd5e54172d709fb2ddc49f44beaa7fe5c414de621ce34202a632ec8"
+      "evidenceHash": "d3fc7b4b3953318906a8024535c5ed29d02f9d907713d406c678438ab21f18ac"
     },
     "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.zh-cn.md": {
       "source": "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ja.md",
-      "reviewedAt": "2026-12-20",
+      "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
-      "sourceHash": "331417345269d1c2b550bb971ecffe4566824232e993bcc10080a613fb2e6413",
-      "translationHash": "acbbd812883b6fc502a17b3f24793857bc0e127923d80922bc11f3f959494203",
+      "sourceHash": "2362381b2eedead49409171bb07b83475777df2d560ac9f7a2d4846e60218e02",
+      "translationHash": "a9b1940da568008db1664c15dfc35977d7e74ddde80afd05413a9ca534154e89",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/review.json",
-      "evidenceHash": "1bac03bd2fe9811240cc323d3bf37a97476654e281ea32e96e42100968789212",
+      "evidenceHash": "8a0b4f1214edca9c7e734d421c976d42b2d84dd90ef5df16d865ee545bbe5f27",
       "scopeIncomplete": false
     },
     "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.zh-tw.md": {
       "source": "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ja.md",
-      "reviewedAt": "2026-12-20",
+      "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
-      "sourceHash": "331417345269d1c2b550bb971ecffe4566824232e993bcc10080a613fb2e6413",
-      "translationHash": "82068a3dd517ff97dd27caa59c5b876af7d3bae1cd4a40fd0fbef762472b9e14",
+      "sourceHash": "2362381b2eedead49409171bb07b83475777df2d560ac9f7a2d4846e60218e02",
+      "translationHash": "73fd40c829763af7a84a789d8dab69947d00af89637214fc1a2dda370539dfc6",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/review.json",
-      "evidenceHash": "e3376f992982e335ce150856ed7d58b3b6865a4a99fbc473b6eef9058f0b1c31",
+      "evidenceHash": "2552bc0829efbe1e2f4ae37a6a33051b0fde16d152b1f4d5b06fc6c13b043362",
       "scopeIncomplete": false
     },
     "post/fuzzing-coverage-guided-mutation-afl-sanitizers-vulnerability-discovery/index.ar.md": {

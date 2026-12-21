@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/gamma-function/index.ar.md": {
+      "source": "post/gamma-function/index.md",
+      "sourceHash": "068d8f09413caa30fca9ff2a3858c8ff52c072196a1b9dbd58bd299598651fbb",
+      "translationHash": "065fd1094d2b683ac5cac1c146b3083b1db27ebfc636f084197d1aaaec7f0f33",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で階乗との添字、解析接続、反射公式、ベータ関数、スターリング近似を照合。複素平面の極と条件を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "有理型関数、極、解析接続、漸近式をNIST DLMFと照合。Γ(z+1)の値と引数の実部を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "10個の表示式を13版で比較。漸化式、反射式、正の平方根、ベータ比、スターリング近似を数値検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "scripts/test_gamma_example.pyの3テスト成功。13版の図2件と数式をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NIST DLMFの定義、ベータ関数、漸近展開を参照。自己リンクを整理。"
+        }
+      },
+      "summary": "ガンマ関数の極、解析接続、ベータ積分の条件と複素スターリング近似の範囲を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/gamma-function/index.de.md": {
+      "source": "post/gamma-function/index.md",
+      "sourceHash": "068d8f09413caa30fca9ff2a3858c8ff52c072196a1b9dbd58bd299598651fbb",
+      "translationHash": "1b331816a2b8ebb553f678e7c51bb73354001df9d5289d0ac3c0a9529f24ef19",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で階乗との添字、解析接続、反射公式、ベータ関数、スターリング近似を照合。複素平面の極と条件を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "有理型関数、極、解析接続、漸近式をNIST DLMFと照合。Γ(z+1)の値と引数の実部を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "10個の表示式を13版で比較。漸化式、反射式、正の平方根、ベータ比、スターリング近似を数値検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "scripts/test_gamma_example.pyの3テスト成功。13版の図2件と数式をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NIST DLMFの定義、ベータ関数、漸近展開を参照。自己リンクを整理。"
+        }
+      },
+      "summary": "ガンマ関数の極、解析接続、ベータ積分の条件と複素スターリング近似の範囲を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/gamma-function/index.en.md": {
+      "source": "post/gamma-function/index.md",
+      "sourceHash": "068d8f09413caa30fca9ff2a3858c8ff52c072196a1b9dbd58bd299598651fbb",
+      "translationHash": "3bb97867962de90c67d37be66fac362322e54a69d71c9f4cab6a147005726fd5",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で階乗との添字、解析接続、反射公式、ベータ関数、スターリング近似を照合。複素平面の極と条件を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "有理型関数、極、解析接続、漸近式をNIST DLMFと照合。Γ(z+1)の値と引数の実部を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "10個の表示式を13版で比較。漸化式、反射式、正の平方根、ベータ比、スターリング近似を数値検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "scripts/test_gamma_example.pyの3テスト成功。13版の図2件と数式をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NIST DLMFの定義、ベータ関数、漸近展開を参照。自己リンクを整理。"
+        }
+      },
+      "summary": "ガンマ関数の極、解析接続、ベータ積分の条件と複素スターリング近似の範囲を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/gamma-function/index.es.md": {
+      "source": "post/gamma-function/index.md",
+      "sourceHash": "068d8f09413caa30fca9ff2a3858c8ff52c072196a1b9dbd58bd299598651fbb",
+      "translationHash": "e7ea7c670a5e323e093c83588ca61ca85968b1115dcb834b3f9f7249cbe1d130",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で階乗との添字、解析接続、反射公式、ベータ関数、スターリング近似を照合。複素平面の極と条件を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "有理型関数、極、解析接続、漸近式をNIST DLMFと照合。Γ(z+1)の値と引数の実部を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "10個の表示式を13版で比較。漸化式、反射式、正の平方根、ベータ比、スターリング近似を数値検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "scripts/test_gamma_example.pyの3テスト成功。13版の図2件と数式をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NIST DLMFの定義、ベータ関数、漸近展開を参照。自己リンクを整理。"
+        }
+      },
+      "summary": "ガンマ関数の極、解析接続、ベータ積分の条件と複素スターリング近似の範囲を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/gamma-function/index.fr.md": {
+      "source": "post/gamma-function/index.md",
+      "sourceHash": "068d8f09413caa30fca9ff2a3858c8ff52c072196a1b9dbd58bd299598651fbb",
+      "translationHash": "816687ccf0162f715eb3fa9b582081b484e3b1a686ad1f9751d05aed81c571ba",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で階乗との添字、解析接続、反射公式、ベータ関数、スターリング近似を照合。複素平面の極と条件を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "有理型関数、極、解析接続、漸近式をNIST DLMFと照合。Γ(z+1)の値と引数の実部を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "10個の表示式を13版で比較。漸化式、反射式、正の平方根、ベータ比、スターリング近似を数値検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "scripts/test_gamma_example.pyの3テスト成功。13版の図2件と数式をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NIST DLMFの定義、ベータ関数、漸近展開を参照。自己リンクを整理。"
+        }
+      },
+      "summary": "ガンマ関数の極、解析接続、ベータ積分の条件と複素スターリング近似の範囲を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/gamma-function/index.hi.md": {
+      "source": "post/gamma-function/index.md",
+      "sourceHash": "068d8f09413caa30fca9ff2a3858c8ff52c072196a1b9dbd58bd299598651fbb",
+      "translationHash": "36715e162b461e9614f43a6f31ba8ccf7d6c82459ff9b62617c6ee175e687e24",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で階乗との添字、解析接続、反射公式、ベータ関数、スターリング近似を照合。複素平面の極と条件を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "有理型関数、極、解析接続、漸近式をNIST DLMFと照合。Γ(z+1)の値と引数の実部を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "10個の表示式を13版で比較。漸化式、反射式、正の平方根、ベータ比、スターリング近似を数値検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "scripts/test_gamma_example.pyの3テスト成功。13版の図2件と数式をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NIST DLMFの定義、ベータ関数、漸近展開を参照。自己リンクを整理。"
+        }
+      },
+      "summary": "ガンマ関数の極、解析接続、ベータ積分の条件と複素スターリング近似の範囲を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/gamma-function/index.id.md": {
+      "source": "post/gamma-function/index.md",
+      "sourceHash": "068d8f09413caa30fca9ff2a3858c8ff52c072196a1b9dbd58bd299598651fbb",
+      "translationHash": "e03bf684e1dc4126b5655384bdd63d20620dbd81ee1e1809dd93efda38b48b11",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で階乗との添字、解析接続、反射公式、ベータ関数、スターリング近似を照合。複素平面の極と条件を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "有理型関数、極、解析接続、漸近式をNIST DLMFと照合。Γ(z+1)の値と引数の実部を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "10個の表示式を13版で比較。漸化式、反射式、正の平方根、ベータ比、スターリング近似を数値検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "scripts/test_gamma_example.pyの3テスト成功。13版の図2件と数式をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NIST DLMFの定義、ベータ関数、漸近展開を参照。自己リンクを整理。"
+        }
+      },
+      "summary": "ガンマ関数の極、解析接続、ベータ積分の条件と複素スターリング近似の範囲を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/gamma-function/index.ko.md": {
+      "source": "post/gamma-function/index.md",
+      "sourceHash": "068d8f09413caa30fca9ff2a3858c8ff52c072196a1b9dbd58bd299598651fbb",
+      "translationHash": "276485552519999c6e6b9e8c9d5f90659e66bc3fffbeb2ea875c055e98349158",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で階乗との添字、解析接続、反射公式、ベータ関数、スターリング近似を照合。複素平面の極と条件を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "有理型関数、極、解析接続、漸近式をNIST DLMFと照合。Γ(z+1)の値と引数の実部を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "10個の表示式を13版で比較。漸化式、反射式、正の平方根、ベータ比、スターリング近似を数値検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "scripts/test_gamma_example.pyの3テスト成功。13版の図2件と数式をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NIST DLMFの定義、ベータ関数、漸近展開を参照。自己リンクを整理。"
+        }
+      },
+      "summary": "ガンマ関数の極、解析接続、ベータ積分の条件と複素スターリング近似の範囲を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/gamma-function/index.pt.md": {
+      "source": "post/gamma-function/index.md",
+      "sourceHash": "068d8f09413caa30fca9ff2a3858c8ff52c072196a1b9dbd58bd299598651fbb",
+      "translationHash": "1a4658603437d7706508d28eab70e5d493c1f04374d3b161679ba168bbe346d9",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で階乗との添字、解析接続、反射公式、ベータ関数、スターリング近似を照合。複素平面の極と条件を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "有理型関数、極、解析接続、漸近式をNIST DLMFと照合。Γ(z+1)の値と引数の実部を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "10個の表示式を13版で比較。漸化式、反射式、正の平方根、ベータ比、スターリング近似を数値検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "scripts/test_gamma_example.pyの3テスト成功。13版の図2件と数式をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NIST DLMFの定義、ベータ関数、漸近展開を参照。自己リンクを整理。"
+        }
+      },
+      "summary": "ガンマ関数の極、解析接続、ベータ積分の条件と複素スターリング近似の範囲を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/gamma-function/index.ru.md": {
+      "source": "post/gamma-function/index.md",
+      "sourceHash": "068d8f09413caa30fca9ff2a3858c8ff52c072196a1b9dbd58bd299598651fbb",
+      "translationHash": "80e59ebc0b8bf63859026151e69dd826e0ed240f2cf657535323f1c7482da808",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で階乗との添字、解析接続、反射公式、ベータ関数、スターリング近似を照合。複素平面の極と条件を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "有理型関数、極、解析接続、漸近式をNIST DLMFと照合。Γ(z+1)の値と引数の実部を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "10個の表示式を13版で比較。漸化式、反射式、正の平方根、ベータ比、スターリング近似を数値検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "scripts/test_gamma_example.pyの3テスト成功。13版の図2件と数式をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NIST DLMFの定義、ベータ関数、漸近展開を参照。自己リンクを整理。"
+        }
+      },
+      "summary": "ガンマ関数の極、解析接続、ベータ積分の条件と複素スターリング近似の範囲を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/gamma-function/index.zh-cn.md": {
+      "source": "post/gamma-function/index.md",
+      "sourceHash": "068d8f09413caa30fca9ff2a3858c8ff52c072196a1b9dbd58bd299598651fbb",
+      "translationHash": "1206940b32a60ef94a2f93a01a010ea2b88d62459afce8ea9d96281ab5819830",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で階乗との添字、解析接続、反射公式、ベータ関数、スターリング近似を照合。複素平面の極と条件を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "有理型関数、極、解析接続、漸近式をNIST DLMFと照合。Γ(z+1)の値と引数の実部を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "10個の表示式を13版で比較。漸化式、反射式、正の平方根、ベータ比、スターリング近似を数値検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "scripts/test_gamma_example.pyの3テスト成功。13版の図2件と数式をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NIST DLMFの定義、ベータ関数、漸近展開を参照。自己リンクを整理。"
+        }
+      },
+      "summary": "ガンマ関数の極、解析接続、ベータ積分の条件と複素スターリング近似の範囲を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/gamma-function/index.zh-tw.md": {
+      "source": "post/gamma-function/index.md",
+      "sourceHash": "068d8f09413caa30fca9ff2a3858c8ff52c072196a1b9dbd58bd299598651fbb",
+      "translationHash": "64bb96ed73300f7717102c5aede24ad88d5629e16e089bc2836bb86beeb533f6",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で階乗との添字、解析接続、反射公式、ベータ関数、スターリング近似を照合。複素平面の極と条件を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "有理型関数、極、解析接続、漸近式をNIST DLMFと照合。Γ(z+1)の値と引数の実部を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "10個の表示式を13版で比較。漸化式、反射式、正の平方根、ベータ比、スターリング近似を数値検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "scripts/test_gamma_example.pyの3テスト成功。13版の図2件と数式をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NIST DLMFの定義、ベータ関数、漸近展開を参照。自己リンクを整理。"
+        }
+      },
+      "summary": "ガンマ関数の極、解析接続、ベータ積分の条件と複素スターリング近似の範囲を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    }
+  }
+}

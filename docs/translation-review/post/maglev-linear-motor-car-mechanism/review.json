@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/maglev-linear-motor-car-mechanism/index.ar.md": {
+      "source": "post/maglev-linear-motor-car-mechanism/index.md",
+      "sourceHash": "32326a59228eaeb2693c5237b782fd4f0ad437b0ed11329501884f64ba140ae1",
+      "translationHash": "c2f2182c8d96fbaf44be3f74bc70da5d272f6b5ea43c58e51b6238e993daa177",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で日本の超電導リニアの推進、浮上、案内、利点と課題を照合。マイスナー効果と誘導浮上の混同、摩擦ゼロや保守不要という断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "JR東海と応用物理学会の資料で超電導、リニア同期モーター、8の字型コイル、誘導電流、案内力を確認。左右のコイルの接続と復元力を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "約100〜150 km/h、約10 cm、計画上の500 km/h、約4 Kを資料と照合。空気抵抗の速度二乗則に条件を明記。独立した数式はない。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。推進と案内のMermaid図を全13版の説明と照合し、Hugo出力をEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "JR東海と応用物理学会の参考資料2件をHTTP 200で確認。"
+        }
+      },
+      "summary": "浮上の原理、低速時の支持輪、左右の案内、冷却と空気抵抗について全版を整理。摩擦と速度限界の過度な断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と鉄道工学の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/maglev-linear-motor-car-mechanism/index.de.md": {
+      "source": "post/maglev-linear-motor-car-mechanism/index.md",
+      "sourceHash": "32326a59228eaeb2693c5237b782fd4f0ad437b0ed11329501884f64ba140ae1",
+      "translationHash": "eefa587850c16e1385188f435f3bd78bce19e5be4bb4b9b8778c1c1963a8ec12",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で日本の超電導リニアの推進、浮上、案内、利点と課題を照合。マイスナー効果と誘導浮上の混同、摩擦ゼロや保守不要という断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "JR東海と応用物理学会の資料で超電導、リニア同期モーター、8の字型コイル、誘導電流、案内力を確認。左右のコイルの接続と復元力を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "約100〜150 km/h、約10 cm、計画上の500 km/h、約4 Kを資料と照合。空気抵抗の速度二乗則に条件を明記。独立した数式はない。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。推進と案内のMermaid図を全13版の説明と照合し、Hugo出力をEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "JR東海と応用物理学会の参考資料2件をHTTP 200で確認。"
+        }
+      },
+      "summary": "浮上の原理、低速時の支持輪、左右の案内、冷却と空気抵抗について全版を整理。摩擦と速度限界の過度な断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と鉄道工学の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/maglev-linear-motor-car-mechanism/index.en.md": {
+      "source": "post/maglev-linear-motor-car-mechanism/index.md",
+      "sourceHash": "32326a59228eaeb2693c5237b782fd4f0ad437b0ed11329501884f64ba140ae1",
+      "translationHash": "3f93c95f3a38ec07a184d91b576a93637fa4fb8fc1716960e965befbad67bf77",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で日本の超電導リニアの推進、浮上、案内、利点と課題を照合。マイスナー効果と誘導浮上の混同、摩擦ゼロや保守不要という断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "JR東海と応用物理学会の資料で超電導、リニア同期モーター、8の字型コイル、誘導電流、案内力を確認。左右のコイルの接続と復元力を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "約100〜150 km/h、約10 cm、計画上の500 km/h、約4 Kを資料と照合。空気抵抗の速度二乗則に条件を明記。独立した数式はない。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。推進と案内のMermaid図を全13版の説明と照合し、Hugo出力をEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "JR東海と応用物理学会の参考資料2件をHTTP 200で確認。"
+        }
+      },
+      "summary": "浮上の原理、低速時の支持輪、左右の案内、冷却と空気抵抗について全版を整理。摩擦と速度限界の過度な断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と鉄道工学の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/maglev-linear-motor-car-mechanism/index.es.md": {
+      "source": "post/maglev-linear-motor-car-mechanism/index.md",
+      "sourceHash": "32326a59228eaeb2693c5237b782fd4f0ad437b0ed11329501884f64ba140ae1",
+      "translationHash": "778c0295139d6f6ad74f58cf3f7568c2c91749d23c663dbf6231eacffd03c3b0",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で日本の超電導リニアの推進、浮上、案内、利点と課題を照合。マイスナー効果と誘導浮上の混同、摩擦ゼロや保守不要という断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "JR東海と応用物理学会の資料で超電導、リニア同期モーター、8の字型コイル、誘導電流、案内力を確認。左右のコイルの接続と復元力を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "約100〜150 km/h、約10 cm、計画上の500 km/h、約4 Kを資料と照合。空気抵抗の速度二乗則に条件を明記。独立した数式はない。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。推進と案内のMermaid図を全13版の説明と照合し、Hugo出力をEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "JR東海と応用物理学会の参考資料2件をHTTP 200で確認。"
+        }
+      },
+      "summary": "浮上の原理、低速時の支持輪、左右の案内、冷却と空気抵抗について全版を整理。摩擦と速度限界の過度な断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と鉄道工学の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/maglev-linear-motor-car-mechanism/index.fr.md": {
+      "source": "post/maglev-linear-motor-car-mechanism/index.md",
+      "sourceHash": "32326a59228eaeb2693c5237b782fd4f0ad437b0ed11329501884f64ba140ae1",
+      "translationHash": "6fb22e004829ad3a9f5f18d6823687cf868c83b7f199937e118792a1a0eb630d",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で日本の超電導リニアの推進、浮上、案内、利点と課題を照合。マイスナー効果と誘導浮上の混同、摩擦ゼロや保守不要という断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "JR東海と応用物理学会の資料で超電導、リニア同期モーター、8の字型コイル、誘導電流、案内力を確認。左右のコイルの接続と復元力を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "約100〜150 km/h、約10 cm、計画上の500 km/h、約4 Kを資料と照合。空気抵抗の速度二乗則に条件を明記。独立した数式はない。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。推進と案内のMermaid図を全13版の説明と照合し、Hugo出力をEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "JR東海と応用物理学会の参考資料2件をHTTP 200で確認。"
+        }
+      },
+      "summary": "浮上の原理、低速時の支持輪、左右の案内、冷却と空気抵抗について全版を整理。摩擦と速度限界の過度な断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と鉄道工学の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/maglev-linear-motor-car-mechanism/index.hi.md": {
+      "source": "post/maglev-linear-motor-car-mechanism/index.md",
+      "sourceHash": "32326a59228eaeb2693c5237b782fd4f0ad437b0ed11329501884f64ba140ae1",
+      "translationHash": "c29dc2c01fe25906563b474ee8dde9c4c59782083152c68345b15bbed0c740d7",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で日本の超電導リニアの推進、浮上、案内、利点と課題を照合。マイスナー効果と誘導浮上の混同、摩擦ゼロや保守不要という断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "JR東海と応用物理学会の資料で超電導、リニア同期モーター、8の字型コイル、誘導電流、案内力を確認。左右のコイルの接続と復元力を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "約100〜150 km/h、約10 cm、計画上の500 km/h、約4 Kを資料と照合。空気抵抗の速度二乗則に条件を明記。独立した数式はない。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。推進と案内のMermaid図を全13版の説明と照合し、Hugo出力をEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "JR東海と応用物理学会の参考資料2件をHTTP 200で確認。"
+        }
+      },
+      "summary": "浮上の原理、低速時の支持輪、左右の案内、冷却と空気抵抗について全版を整理。摩擦と速度限界の過度な断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と鉄道工学の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/maglev-linear-motor-car-mechanism/index.id.md": {
+      "source": "post/maglev-linear-motor-car-mechanism/index.md",
+      "sourceHash": "32326a59228eaeb2693c5237b782fd4f0ad437b0ed11329501884f64ba140ae1",
+      "translationHash": "392bd843349f51b02f97769320e0d856cca7481dad48418f7619618957113374",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で日本の超電導リニアの推進、浮上、案内、利点と課題を照合。マイスナー効果と誘導浮上の混同、摩擦ゼロや保守不要という断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "JR東海と応用物理学会の資料で超電導、リニア同期モーター、8の字型コイル、誘導電流、案内力を確認。左右のコイルの接続と復元力を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "約100〜150 km/h、約10 cm、計画上の500 km/h、約4 Kを資料と照合。空気抵抗の速度二乗則に条件を明記。独立した数式はない。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。推進と案内のMermaid図を全13版の説明と照合し、Hugo出力をEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "JR東海と応用物理学会の参考資料2件をHTTP 200で確認。"
+        }
+      },
+      "summary": "浮上の原理、低速時の支持輪、左右の案内、冷却と空気抵抗について全版を整理。摩擦と速度限界の過度な断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と鉄道工学の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/maglev-linear-motor-car-mechanism/index.ko.md": {
+      "source": "post/maglev-linear-motor-car-mechanism/index.md",
+      "sourceHash": "32326a59228eaeb2693c5237b782fd4f0ad437b0ed11329501884f64ba140ae1",
+      "translationHash": "79e1bf8a8477fa74eb3dfd331b049fee583e326921f6ed56cbb71ea301580617",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で日本の超電導リニアの推進、浮上、案内、利点と課題を照合。マイスナー効果と誘導浮上の混同、摩擦ゼロや保守不要という断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "JR東海と応用物理学会の資料で超電導、リニア同期モーター、8の字型コイル、誘導電流、案内力を確認。左右のコイルの接続と復元力を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "約100〜150 km/h、約10 cm、計画上の500 km/h、約4 Kを資料と照合。空気抵抗の速度二乗則に条件を明記。独立した数式はない。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。推進と案内のMermaid図を全13版の説明と照合し、Hugo出力をEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "JR東海と応用物理学会の参考資料2件をHTTP 200で確認。"
+        }
+      },
+      "summary": "浮上の原理、低速時の支持輪、左右の案内、冷却と空気抵抗について全版を整理。摩擦と速度限界の過度な断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と鉄道工学の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/maglev-linear-motor-car-mechanism/index.pt.md": {
+      "source": "post/maglev-linear-motor-car-mechanism/index.md",
+      "sourceHash": "32326a59228eaeb2693c5237b782fd4f0ad437b0ed11329501884f64ba140ae1",
+      "translationHash": "345adf7044ce3f484dd0b37f366a84de4cd5c958f91a301d8b1f86d0fd4d0213",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で日本の超電導リニアの推進、浮上、案内、利点と課題を照合。マイスナー効果と誘導浮上の混同、摩擦ゼロや保守不要という断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "JR東海と応用物理学会の資料で超電導、リニア同期モーター、8の字型コイル、誘導電流、案内力を確認。左右のコイルの接続と復元力を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "約100〜150 km/h、約10 cm、計画上の500 km/h、約4 Kを資料と照合。空気抵抗の速度二乗則に条件を明記。独立した数式はない。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。推進と案内のMermaid図を全13版の説明と照合し、Hugo出力をEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "JR東海と応用物理学会の参考資料2件をHTTP 200で確認。"
+        }
+      },
+      "summary": "浮上の原理、低速時の支持輪、左右の案内、冷却と空気抵抗について全版を整理。摩擦と速度限界の過度な断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と鉄道工学の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/maglev-linear-motor-car-mechanism/index.ru.md": {
+      "source": "post/maglev-linear-motor-car-mechanism/index.md",
+      "sourceHash": "32326a59228eaeb2693c5237b782fd4f0ad437b0ed11329501884f64ba140ae1",
+      "translationHash": "5346c5420494cadc67800ec592a0f18bf4c495250ba9f1866623984a7563ed8d",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で日本の超電導リニアの推進、浮上、案内、利点と課題を照合。マイスナー効果と誘導浮上の混同、摩擦ゼロや保守不要という断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "JR東海と応用物理学会の資料で超電導、リニア同期モーター、8の字型コイル、誘導電流、案内力を確認。左右のコイルの接続と復元力を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "約100〜150 km/h、約10 cm、計画上の500 km/h、約4 Kを資料と照合。空気抵抗の速度二乗則に条件を明記。独立した数式はない。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。推進と案内のMermaid図を全13版の説明と照合し、Hugo出力をEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "JR東海と応用物理学会の参考資料2件をHTTP 200で確認。"
+        }
+      },
+      "summary": "浮上の原理、低速時の支持輪、左右の案内、冷却と空気抵抗について全版を整理。摩擦と速度限界の過度な断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と鉄道工学の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/maglev-linear-motor-car-mechanism/index.zh-cn.md": {
+      "source": "post/maglev-linear-motor-car-mechanism/index.md",
+      "sourceHash": "32326a59228eaeb2693c5237b782fd4f0ad437b0ed11329501884f64ba140ae1",
+      "translationHash": "3e2e7368af8b88ffa5e9c978b959071505ea954d86f3076d78c9730c52e10dad",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で日本の超電導リニアの推進、浮上、案内、利点と課題を照合。マイスナー効果と誘導浮上の混同、摩擦ゼロや保守不要という断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "JR東海と応用物理学会の資料で超電導、リニア同期モーター、8の字型コイル、誘導電流、案内力を確認。左右のコイルの接続と復元力を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "約100〜150 km/h、約10 cm、計画上の500 km/h、約4 Kを資料と照合。空気抵抗の速度二乗則に条件を明記。独立した数式はない。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。推進と案内のMermaid図を全13版の説明と照合し、Hugo出力をEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "JR東海と応用物理学会の参考資料2件をHTTP 200で確認。"
+        }
+      },
+      "summary": "浮上の原理、低速時の支持輪、左右の案内、冷却と空気抵抗について全版を整理。摩擦と速度限界の過度な断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と鉄道工学の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/maglev-linear-motor-car-mechanism/index.zh-tw.md": {
+      "source": "post/maglev-linear-motor-car-mechanism/index.md",
+      "sourceHash": "32326a59228eaeb2693c5237b782fd4f0ad437b0ed11329501884f64ba140ae1",
+      "translationHash": "c6500f56a29b171840d0484efe4bcdfb0ac8bcd5b174f840cae46acd4a7df008",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で日本の超電導リニアの推進、浮上、案内、利点と課題を照合。マイスナー効果と誘導浮上の混同、摩擦ゼロや保守不要という断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "JR東海と応用物理学会の資料で超電導、リニア同期モーター、8の字型コイル、誘導電流、案内力を確認。左右のコイルの接続と復元力を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "約100〜150 km/h、約10 cm、計画上の500 km/h、約4 Kを資料と照合。空気抵抗の速度二乗則に条件を明記。独立した数式はない。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。推進と案内のMermaid図を全13版の説明と照合し、Hugo出力をEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "JR東海と応用物理学会の参考資料2件をHTTP 200で確認。"
+        }
+      },
+      "summary": "浮上の原理、低速時の支持輪、左右の案内、冷却と空気抵抗について全版を整理。摩擦と速度限界の過度な断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と鉄道工学の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    }
+  }
+}

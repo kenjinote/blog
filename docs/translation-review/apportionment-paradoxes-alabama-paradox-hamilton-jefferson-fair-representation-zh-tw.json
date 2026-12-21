@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/apportionment-paradoxes-alabama-paradox-hamilton-jefferson-fair-representation/index.zh-tw.md": {
+      "source": "post/apportionment-paradoxes-alabama-paradox-hamilton-jefferson-fair-representation/index.ja.md",
+      "sourceHash": "831ced1f165a1bfdea82825d4ac962f9358b4dd21ccd5a3a3a9e776b59506d94",
+      "translationHash": "8eef9f4508b2eefd2e6e664ec8945aec1af4b258752b05edaf1011aa8a6a19c6",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete Taiwan Traditional Chinese article with the Japanese source. Restored the full seven-chapter coverage by adapting the reviewed Simplified Chinese text, then checked Taiwan terminology, all numeric examples, five tables, two Mermaid diagrams, divisor formulas, theorem statements, and the Arrow comparison.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all seven chapters and restored the Hamilton algorithm, historical Alabama table, separate population/new-state examples, theorem reasoning, and final trade-off discussion."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Converted to Taiwan Traditional Chinese and reviewed allocation terms including quota, remainder, divisor, signpost, house/population monotonicity, consistency, and theorem names; corrected 余數/漢密爾頓 variants."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all five tables and numerical examples; corrected overbroad introduction, strict signpost boundaries and tie handling, separated divisor interval from priority value, and fixed doubled TeX command escapes."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams with Japanese chapter relationships; both are present with translated labels. No executable code blocks occur."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "Neither source nor translation contains Markdown links or HTML anchors."
+        }
+      },
+      "limitations": [
+        "AI review by Codex, not human proofreading; a Taiwan-native editor and mathematical specialist can refine terminology and prose.",
+        "Historical and institutional facts were checked against the Japanese article, not independently verified with external references.",
+        "This is locale 7 of 12 for this article; 5 locales remain. No public deployment was performed."
+      ]
+    }
+  }
+}

@@ -1,0 +1,449 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/circadian-rhythms-molecular-clock-ttfl-kaiabc-cyanobacteria-temperature-compensation/index.ar.md": {
+      "source": "post/circadian-rhythms-molecular-clock-ttfl-kaiabc-cyanobacteria-temperature-compensation/index.ja.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "5fad1ba759fd11e566cb45af02857c79f1e36be11dc95356f996cf98dd367dd4",
+      "translationHash": "074a7e5b61dfab9f76a9c35eaabcf887928d2987e489a7a4ad361faaa3a61e12",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all seven main sections and 17 subsections with the Japanese source. Restored omitted history, the three-loop TTFL, mathematical oscillator models, KaiABC, temperature compensation, light/SCN and chronomedicine coverage. Preserved all 18 display equations. Qualified model-specific results, species-dependent claims and the evidence level of the immunotherapy-timing study; its single-center observational association does not establish causation or doubled survival."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Arabic technical terms and abbreviations for free-running period and Zeitgeber, TTFL, CLOCK:BMAL1/PER:CRY, FASPS, Hill coefficient, Hopf bifurcation, KaiABC/PTO, Arrhenius/Q10, SCN, melanopsin, PRC and chronomedicine."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 18 display equations with the Japanese source, including the two-variable TTFL, Bendixson argument, Jacobian, Goodwin/Goldbeter model, Hopf threshold, molecular titration, Arrhenius/Q10 and Ruoff control-coefficient relations. Model assumptions and scope are stated in the Arabic prose."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically checked both Mermaid diagrams and their Arabic labels for the mammalian TTFL and KaiABC phosphorylation cycle. No browser rendering or RTL visual inspection was performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added four primary or authoritative references and checked destination/topic alignment: the 2005 KaiC reconstitution paper, KaiC ATPase study, CK1 period-determining study, and 2021 observational immunotherapy-timing study."
+        }
+      },
+      "summary": "AI cross-review and substantial revision of the complete Arabic circadian-rhythm article against the recorded Japanese revision. Restored section and equation coverage, qualified model- and species-specific explanations, and corrected the clinical interpretation of an observational study.",
+      "limitations": [
+        "Reviewer is an AI; an Arabic-native editor has not confirmed idiom, register, scientific terminology nuance or right-to-left page rendering.",
+        "Primary research sources were consulted for selected claims, but this is not independent expert review of the full chronobiology article.",
+        "The two Mermaid diagrams and equations were statically checked. The full Hugo build predates this Arabic revision; this exact revision has not been built or browser-rendered.",
+        "The page has not been deployed; no post-publication check has been performed. Any source or translation edit changes the reviewed hash and invalidates this record."
+      ]
+    },
+    "post/circadian-rhythms-molecular-clock-ttfl-kaiabc-cyanobacteria-temperature-compensation/index.de.md": {
+      "source": "post/circadian-rhythms-molecular-clock-ttfl-kaiabc-cyanobacteria-temperature-compensation/index.ja.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "5fad1ba759fd11e566cb45af02857c79f1e36be11dc95356f996cf98dd367dd4",
+      "translationHash": "14443c4a77b374297379348331904e0744e006392491789ad7d3b2c9b9dc1a5d",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete German article across all seven main sections and 17 subsections with the Japanese source. Expanded the prior six-section version to restore circadian history, mammalian TTFL, mathematical oscillators, KaiABC, temperature compensation, light/SCN and chronomedicine. Preserved all 18 display equations. Qualified model-specific Goodwin thresholds, species-dependent findings and the single-center observational immunotherapy study; association does not establish causation or doubled survival."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked German terminology for Freilaufperiode/Zeitgeber, TTFL, CLOCK:BMAL1/PER:CRY, FASPS, Hill-Koeffizient, Hopf-Bifurkation, KaiABC/PTO, Arrhenius/Q10, SCN, Melanopsin, PRC and Chronomedizin."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 18 display equations with the Japanese source: two-variable TTFL and Bendixson argument, Jacobian, Goodwin/Goldbeter model, Hopf threshold, molecular-titration relation, Arrhenius/Q10 and Ruoff control coefficients. The German text identifies model assumptions and limits."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically checked both Mermaid diagrams and German labels for the mammalian TTFL and KaiABC phosphorylation cycle. No browser rendering was performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added four primary or authoritative references and checked destination/topic alignment: the 2005 KaiC reconstitution paper, KaiC ATPase study, CK1 period-determining study, and 2021 observational immunotherapy-timing study."
+        }
+      },
+      "summary": "AI cross-review and substantial revision of the complete German circadian-rhythm article against the recorded Japanese revision. Restored section and equation coverage, qualified model-specific explanations and corrected the clinical interpretation of an observational study.",
+      "limitations": [
+        "Reviewer is an AI; a German-native editor has not confirmed idiom, register or specialist chronobiology terminology nuance.",
+        "Primary studies were consulted for selected claims, but this is not independent expert review of the complete chronobiology article.",
+        "The two Mermaid diagrams and equations were statically checked. The full Hugo build predates this German revision; this exact revision has not been built or browser-rendered.",
+        "The page has not been deployed; no post-publication check has been performed. Any source or translation edit changes the reviewed hash and invalidates this record."
+      ]
+    },
+    "post/circadian-rhythms-molecular-clock-ttfl-kaiabc-cyanobacteria-temperature-compensation/index.en.md": {
+      "source": "post/circadian-rhythms-molecular-clock-ttfl-kaiabc-cyanobacteria-temperature-compensation/index.ja.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "5fad1ba759fd11e566cb45af02857c79f1e36be11dc95356f996cf98dd367dd4",
+      "translationHash": "a2e1faace1f1f52effd3b68e3b63f7ea0faf2d97c80bdf1a5ed1974d6af26705",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete English article across all seven main sections and 17 subsections with the Japanese source. Reviewed the human-period estimate, FASPS/CRY1 examples, mammalian TTFL, Bendixson and Goodwin models, KaiABC reconstitution, temperature compensation, light/SCN and clinical chronomedicine. Corrected absolute and causal claims using primary literature. The 18 source mathematical relations were checked; two ODEs share one display and the divergence-theorem relation appears inline in English."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked technical terminology and identifiers for free-running period/Zeitgeber, TTFL, CLOCK:BMAL1/PER:CRY, FASPS, Hill coefficient, Hopf bifurcation, KaiABC/PTO, ATPase, Arrhenius/Q10, SCN, melanopsin, PRC and chronomedicine."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 18 source mathematical relations with the English presentation: two-variable TTFL and Bendixson argument, Jacobian, Goodwin/Goldbeter equations, model-specific Hopf threshold, stoichiometric-titration relation, Arrhenius/Q10 calculations and Ruoff control coefficients. Model assumptions and limits are stated."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically checked both Mermaid diagrams and labels for the TTFL and KaiABC phosphorylation oscillator. No browser rendering was performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked and linked primary sources for the human intrinsic period, KaiABC in-vitro reconstitution and ATPase, CK1-related period control, observational melanoma timing study, 2026 randomized NSCLC chemoimmunotherapy trial, chemotherapy timing reviews, and simvastatin prescribing information."
+        }
+      },
+      "summary": "AI cross-review and revision of the complete English circadian-rhythm article against the recorded Japanese revision. Preserved section and mathematical coverage while qualifying model-specific thresholds, physiological variation and clinical evidence. Added primary-source links and corrected the interpretation of observational and randomized treatment-timing studies.",
+      "limitations": [
+        "Reviewer is an AI; an English-native editor has not confirmed idiom, register or specialist chronobiology terminology nuance.",
+        "Primary papers, a prescribing-information source and a meta-analysis were consulted for selected claims, but this is not independent expert peer review of the complete article.",
+        "The two Mermaid diagrams and mathematical notation were statically checked. The full Hugo build predates this English revision; this exact revision has not been built or browser-rendered.",
+        "The page has not been deployed; no post-publication check has been performed. Any source or translation edit changes the reviewed hash and invalidates this record."
+      ]
+    },
+    "post/circadian-rhythms-molecular-clock-ttfl-kaiabc-cyanobacteria-temperature-compensation/index.es.md": {
+      "source": "post/circadian-rhythms-molecular-clock-ttfl-kaiabc-cyanobacteria-temperature-compensation/index.ja.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "5fad1ba759fd11e566cb45af02857c79f1e36be11dc95356f996cf98dd367dd4",
+      "translationHash": "fb4cc46a6e5cd0cdee569dd80303292c471b344a2a102d0155335c978029cf06",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Spanish article across seven main sections and 17 subsections with the Japanese source. Covered the history, mammalian TTFL, oscillator mathematics, KaiABC, temperature compensation, light/SCN and chronomedicine. Qualified species- and model-specific claims and corrected causal overstatement about treatment timing based on the cited study designs."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Spanish terminology for período de curso libre/Zeitgeber, TTFL, CLOCK:BMAL1/PER:CRY, FASPS, coeficiente de Hill, bifurcación de Hopf, KaiABC/PTO, Arrhenius/Q10, SCN, melanopsina, PRC and cronomedicina."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 18 mathematical relations in the Japanese source: two-variable TTFL, Bendixson/Green argument, Jacobian, Goodwin/Goldbeter system, model-specific Hopf threshold, stoichiometric-titration relation, Arrhenius/Q10 and Ruoff control coefficients. The two TTFL differential equations are combined in one Spanish display; symbols and model qualifications were checked. During final rendering-source inspection, doubled backslashes in Spanish LaTeX commands were normalized; the intentional two-backslash matrix row separator was preserved. The registered translation hash was refreshed for this corrected revision."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically checked both Mermaid diagrams and Spanish labels for the TTFL and KaiABC phosphorylation cycle. No browser rendering was performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked five primary/authoritative references for KaiABC reconstitution and ATPase, CK1-related period control, observational melanoma treatment timing and the 2026 randomized NSCLC chemoimmunotherapy trial."
+        }
+      },
+      "summary": "AI cross-review and substantial revision of the complete Spanish circadian-rhythm article against the recorded Japanese revision. Restored all section coverage and mathematical relations, corrected overbroad claims about universal clocks and temperature compensation, and placed clinical treatment-timing evidence in context.",
+      "limitations": [
+        "Reviewer is an AI; a Spanish-native editor has not confirmed idiom, regional usage, register or specialist chronobiology terminology nuance.",
+        "Primary papers were consulted for selected claims, but this is not independent expert review of the entire chronobiology article.",
+        "The two Mermaid diagrams and equations were statically checked. The full Hugo build predates this Spanish revision; this exact revision has not been built or browser-rendered.",
+        "The page has not been deployed; no post-publication check has been performed. Any source or translation edit changes the reviewed hash and invalidates this record."
+      ]
+    },
+    "post/circadian-rhythms-molecular-clock-ttfl-kaiabc-cyanobacteria-temperature-compensation/index.fr.md": {
+      "source": "post/circadian-rhythms-molecular-clock-ttfl-kaiabc-cyanobacteria-temperature-compensation/index.ja.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "5fad1ba759fd11e566cb45af02857c79f1e36be11dc95356f996cf98dd367dd4",
+      "translationHash": "a105045ded0a2b641652256aa4426573fbe55d8ac6207398d4c71568a30ad77f",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the French article across all seven main sections and 17 subsections with the Japanese source. Restored the historical, mammalian TTFL, oscillator-model, KaiABC, temperature-compensation, light/SCN and chronomedicine coverage. Qualified organism- and model-specific claims and described the melanoma timing report as a single-center observational association, not proof of causality or a universal treatment rule."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked French terminology and identifiers for période en libre cours/Zeitgeber, TTFL, CLOCK:BMAL1/PER:CRY, FASPS, coefficient de Hill, bifurcation de Hopf, KaiABC/PTO, ATPase, Arrhenius/Q10, SCN, mélanopsine, PRC and chronomédecine."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 18 mathematical relations in the source: TTFL equations and Bendixson/Green argument, Jacobian, Goodwin/Goldbeter system, model-specific Hopf threshold, molecular-titration relation, Arrhenius/Q10 and Ruoff control coefficients. The two TTFL ODEs share one French display; symbols and stated assumptions were checked."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically checked both Mermaid diagrams and French labels for the mammalian TTFL and KaiABC phosphorylation cycles. No browser or right-to-left visual rendering applies; Hugo rendering of this revision remains pending."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked five primary/authoritative references for KaiABC reconstitution and ATPase, CK1-related period control, the observational melanoma timing study, and the randomized advanced-NSCLC chemoimmunotherapy trial."
+        }
+      },
+      "summary": "AI cross-review and substantial revision of the complete French circadian-rhythm article against the recorded Japanese source revision. Restored section coverage and mathematical relations, qualified model-specific and clinical statements, and added primary/authoritative references.",
+      "limitations": [
+        "Reviewer is an AI; a French-native editor has not confirmed idiom, regional register or specialist chronobiology terminology nuance.",
+        "Primary sources were consulted for selected claims; this is not independent expert review of the complete chronobiology article.",
+        "The two Mermaid diagrams and equations were statically checked. The full Hugo build predates this French revision; this exact revision has not been built or browser-rendered.",
+        "The page has not been deployed; no post-publication check has been performed. Any source or translation edit changes the reviewed hash and invalidates this record."
+      ]
+    },
+    "post/circadian-rhythms-molecular-clock-ttfl-kaiabc-cyanobacteria-temperature-compensation/index.hi.md": {
+      "source": "post/circadian-rhythms-molecular-clock-ttfl-kaiabc-cyanobacteria-temperature-compensation/index.ja.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "5fad1ba759fd11e566cb45af02857c79f1e36be11dc95356f996cf98dd367dd4",
+      "translationHash": "95c400bf8155f612a9718e09a0827689323de6ad034dc50ac920180802015498",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Hindi article across all seven main sections and 17 subsections with the Japanese source. Covered the historical findings, mammalian TTFL, mathematical oscillator models, KaiABC, temperature compensation, light/SCN and chronomedicine. Qualified species- and model-specific statements and distinguished observational treatment-timing associations from causal clinical evidence."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Hindi technical terminology and identifiers for मुक्त-दोलन अवधि/Zeitgeber, TTFL, CLOCK:BMAL1/PER:CRY, FASPS, Hill coefficient, Hopf bifurcation, KaiABC/PTO, ATPase, Arrhenius/Q10, SCN, melanopsin, PRC and chronomedicine."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 18 mathematical relations in the source. The two-variable TTFL ODEs are combined in one display; the remaining relations cover divergence and Green arguments, Jacobian/stability, Goodwin/Goldbeter equations, model-specific Hopf threshold, molecular titration, Arrhenius/Q10 and Ruoff control coefficients. Checked symbols and scope qualifications."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically checked both Mermaid diagrams and Hindi labels for the mammalian TTFL and KaiABC phosphorylation cycle. No browser rendering was performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked six primary/authoritative references for the controlled human intrinsic-period study, KaiABC reconstitution and ATPase, CK1-related period control, observational melanoma timing study, and randomized advanced-NSCLC chemoimmunotherapy trial."
+        }
+      },
+      "summary": "AI cross-review and substantial rewrite of the complete Hindi circadian-rhythm article against the recorded Japanese source revision. Restored seven-section and mathematical coverage, qualified model and clinical claims, and added primary/authoritative references.",
+      "limitations": [
+        "Reviewer is an AI; a Hindi-native editor has not confirmed idiom, register or specialist chronobiology terminology nuance.",
+        "Primary sources were consulted for selected claims; this is not independent expert review of the complete chronobiology article.",
+        "The two Mermaid diagrams and equations were statically checked. The full Hugo build predates this Hindi revision; this exact revision has not been built or browser-rendered.",
+        "The page has not been deployed; no post-publication check has been performed. Any source or translation edit changes the reviewed hash and invalidates this record."
+      ]
+    },
+    "post/circadian-rhythms-molecular-clock-ttfl-kaiabc-cyanobacteria-temperature-compensation/index.id.md": {
+      "source": "post/circadian-rhythms-molecular-clock-ttfl-kaiabc-cyanobacteria-temperature-compensation/index.ja.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "5fad1ba759fd11e566cb45af02857c79f1e36be11dc95356f996cf98dd367dd4",
+      "translationHash": "6e7af667af6df44a0570c43e466c21d4e9c959984f4082efd1d95caa1a55bf28",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Indonesian article across all seven main sections and 17 subsections with the Japanese source. Restored historical findings, mammalian TTFL, mathematical oscillator models, KaiABC, temperature compensation, light/SCN and chronomedicine. Qualified model- and species-dependent claims and distinguished observational treatment-timing associations from causal evidence."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Indonesian terminology and identifiers for periode bebas berjalan/Zeitgeber, TTFL, CLOCK:BMAL1/PER:CRY, FASPS, koefisien Hill, bifurkasi Hopf, KaiABC/PTO, ATPase, Arrhenius/Q10, SCN, melanopsin, PRC and kronomedisin."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 18 mathematical relations in the source. The two-variable TTFL ODEs share one display; the other relations cover divergence/Green arguments, Jacobian/stability, Goodwin/Goldbeter model, model-specific Hopf threshold, molecular titration, Arrhenius/Q10 and Ruoff control coefficients. Symbols and assumptions were checked."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically checked both Mermaid diagrams and Indonesian labels for the mammalian TTFL and KaiABC phosphorylation cycle. No browser rendering was performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked six primary/authoritative references for the controlled human intrinsic-period study, KaiABC reconstitution and ATPase, CK1-related period control, observational melanoma timing study and randomized advanced-NSCLC chemoimmunotherapy trial."
+        }
+      },
+      "summary": "AI cross-review and substantial rewrite of the complete Indonesian circadian-rhythm article against the recorded Japanese source revision. Restored all section and mathematical coverage, qualified model/clinical claims, and added primary/authoritative references.",
+      "limitations": [
+        "Reviewer is an AI; an Indonesian-native editor has not confirmed idiom, regional register or specialist chronobiology terminology nuance.",
+        "Primary sources were consulted for selected claims; this is not independent expert review of the complete chronobiology article.",
+        "The two Mermaid diagrams and equations were statically checked. The full Hugo build predates this Indonesian revision; this exact revision has not been built or browser-rendered.",
+        "The page has not been deployed; no post-publication check has been performed. Any source or translation edit changes the reviewed hash and invalidates this record."
+      ]
+    },
+    "post/circadian-rhythms-molecular-clock-ttfl-kaiabc-cyanobacteria-temperature-compensation/index.ko.md": {
+      "source": "post/circadian-rhythms-molecular-clock-ttfl-kaiabc-cyanobacteria-temperature-compensation/index.ja.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "5fad1ba759fd11e566cb45af02857c79f1e36be11dc95356f996cf98dd367dd4",
+      "translationHash": "2faf8c7bf88e2d00b0653942043529477cef0f2fcac63d3be6b085686e82a0f6",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Korean translation across all seven main sections and 17 subsections with the Japanese source. Covered circadian history, mammalian TTFL, mathematical oscillator models, KaiABC, temperature compensation, light/SCN and chronomedicine. Qualified model/species-dependent claims and clinical evidence."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Korean terminology and identifiers for 자유진행 주기/Zeitgeber, TTFL, CLOCK:BMAL1/PER:CRY, FASPS, 힐 계수, 홉프 분기, KaiABC/PTO, ATPase, Arrhenius/Q10, SCN, 멜라놉신, PRC and 시간의학."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 18 source mathematical relations. The two-variable TTFL ODEs are combined in one display; the other relations cover divergence/Green argument, Jacobian and stability, Goodwin/Goldbeter system, model-specific Hopf threshold, molecular titration, Arrhenius/Q10 and Ruoff control coefficients. Symbols and assumptions were checked."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically checked both Mermaid diagrams and Korean labels for the mammalian TTFL and KaiABC phosphorylation cycle. No browser rendering was performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked six primary/authoritative references for the controlled human intrinsic-period study, KaiABC reconstitution and ATPase, CK1-related period control, observational melanoma timing study, and randomized advanced-NSCLC chemoimmunotherapy trial."
+        }
+      },
+      "summary": "AI cross-review and substantial rewrite of the complete Korean circadian-rhythm article against the recorded Japanese source revision. Restored all section and mathematical coverage, qualified model/clinical claims, and added primary/authoritative references.",
+      "limitations": [
+        "Reviewer is an AI; a Korean-native editor has not confirmed idiom, register or specialist chronobiology terminology nuance.",
+        "Primary sources were consulted for selected claims; this is not independent expert review of the complete chronobiology article.",
+        "The two Mermaid diagrams and equations were statically checked. The full Hugo build predates this Korean revision; this exact revision has not been built or browser-rendered.",
+        "The page has not been deployed; no post-publication check has been performed. Any source or translation edit changes the reviewed hash and invalidates this record."
+      ]
+    },
+    "post/circadian-rhythms-molecular-clock-ttfl-kaiabc-cyanobacteria-temperature-compensation/index.pt.md": {
+      "source": "post/circadian-rhythms-molecular-clock-ttfl-kaiabc-cyanobacteria-temperature-compensation/index.ja.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "5fad1ba759fd11e566cb45af02857c79f1e36be11dc95356f996cf98dd367dd4",
+      "translationHash": "98e3eb40e947be6fd89461b21ba786c9fba09fab6a14449f1f4140b5b5972711",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Portuguese translation across all seven main sections and 17 subsections with the Japanese source. Covered historical findings, mammalian TTFL, mathematical oscillator models, KaiABC, temperature compensation, light/SCN and chronomedicine. Qualified model/species-dependent claims and clinical evidence."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Portuguese terminology and identifiers for período em livre curso/Zeitgeber, TTFL, CLOCK:BMAL1/PER:CRY, FASPS, coeficiente de Hill, bifurcação de Hopf, KaiABC/PTO, ATPase, Arrhenius/Q10, SCN, melanopsina, PRC and cronomedicina. Regional Portuguese usage remains for a native editor."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 18 source mathematical relations. The two-variable TTFL ODEs are combined in one display; remaining relations cover divergence/Green argument, Jacobian and stability, Goodwin/Goldbeter system, model-specific Hopf threshold, molecular titration, Arrhenius/Q10 and Ruoff control coefficients. Symbols and assumptions were checked."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically checked both Mermaid diagrams and Portuguese labels for the mammalian TTFL and KaiABC phosphorylation cycle. No browser rendering was performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked six primary/authoritative references for the controlled human intrinsic-period study, KaiABC reconstitution and ATPase, CK1-related period control, observational melanoma timing study, and randomized advanced-NSCLC chemoimmunotherapy trial."
+        }
+      },
+      "summary": "AI cross-review and substantial rewrite of the complete Portuguese circadian-rhythm article against the recorded Japanese source revision. Restored all section and mathematical coverage, qualified model/clinical claims, and added primary/authoritative references.",
+      "limitations": [
+        "Reviewer is an AI; a Portuguese-native editor has not confirmed idiom, regional variant, register or specialist chronobiology terminology nuance.",
+        "Primary sources were consulted for selected claims; this is not independent expert review of the complete chronobiology article.",
+        "The two Mermaid diagrams and equations were statically checked. The full Hugo build predates this Portuguese revision; this exact revision has not been built or browser-rendered.",
+        "The page has not been deployed; no post-publication check has been performed. Any source or translation edit changes the reviewed hash and invalidates this record."
+      ]
+    },
+    "post/circadian-rhythms-molecular-clock-ttfl-kaiabc-cyanobacteria-temperature-compensation/index.ru.md": {
+      "source": "post/circadian-rhythms-molecular-clock-ttfl-kaiabc-cyanobacteria-temperature-compensation/index.ja.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "5fad1ba759fd11e566cb45af02857c79f1e36be11dc95356f996cf98dd367dd4",
+      "translationHash": "fc227289e23280fe88b62c729f60c49960c0ed91bd5e3e05192559d2c71909ff",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Russian translation across all seven main sections and 17 subsections with the Japanese source. Covered historical findings, mammalian TTFL, mathematical oscillator models, KaiABC, temperature compensation, light/SCN and chronomedicine. Qualified species- and model-specific claims and clinical evidence."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Russian terminology and identifiers for период свободного хода/Zeitgeber, TTFL, CLOCK:BMAL1/PER:CRY, FASPS, коэффициент Хилла, бифуркация Хопфа, KaiABC/PTO, ATPase, Arrhenius/Q10, SCN, меланопсин, PRC and хрономедицина."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 18 source mathematical relations. The two-variable TTFL ODEs are combined in one display; other relations cover divergence/Green argument, Jacobian and stability, Goodwin/Goldbeter system, model-specific Hopf threshold, molecular titration, Arrhenius/Q10 and Ruoff control coefficients. Symbols and assumptions were checked."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically checked both Mermaid diagrams and Russian labels for the mammalian TTFL and KaiABC phosphorylation cycle. No browser rendering was performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked six primary/authoritative references for the controlled human intrinsic-period study, KaiABC reconstitution and ATPase, CK1-related period control, observational melanoma timing study, and randomized advanced-NSCLC chemoimmunotherapy trial."
+        }
+      },
+      "summary": "AI cross-review and substantial rewrite of the complete Russian circadian-rhythm article against the recorded Japanese source revision. Restored section and mathematical coverage, qualified model/clinical claims, and added primary/authoritative references.",
+      "limitations": [
+        "Reviewer is an AI; a Russian-native editor has not confirmed idiom, register or specialist chronobiology terminology nuance.",
+        "Primary sources were consulted for selected claims; this is not independent expert review of the complete chronobiology article.",
+        "The two Mermaid diagrams and equations were statically checked. The full Hugo build predates this Russian revision; this exact revision has not been built or browser-rendered.",
+        "The page has not been deployed; no post-publication check has been performed. Any source or translation edit changes the reviewed hash and invalidates this record."
+      ]
+    },
+    "post/circadian-rhythms-molecular-clock-ttfl-kaiabc-cyanobacteria-temperature-compensation/index.zh-cn.md": {
+      "source": "post/circadian-rhythms-molecular-clock-ttfl-kaiabc-cyanobacteria-temperature-compensation/index.ja.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "5fad1ba759fd11e566cb45af02857c79f1e36be11dc95356f996cf98dd367dd4",
+      "translationHash": "4031be08e9e9e7f855bc01b60bebae29bcb34dbd23f0a673b71aa485eff2a37f",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Simplified Chinese translation across all seven main sections and 17 subsections with the Japanese source. Covered history, mammalian TTFL, mathematical oscillators, KaiABC, temperature compensation, light/SCN and chronomedicine. Qualified model/species-specific and clinical statements."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Simplified Chinese terminology and identifiers for 自由运行周期/Zeitgeber, TTFL, CLOCK:BMAL1/PER:CRY, FASPS, Hill系数, Hopf失稳, KaiABC/PTO, ATPase, Arrhenius/Q10, SCN, 黑视素, PRC and 时间医学."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 18 source mathematical relations. The two-variable TTFL ODEs share one display; remaining relations cover divergence/Green argument, Jacobian and stability, Goodwin/Goldbeter system, model-specific Hopf threshold, molecular titration, Arrhenius/Q10 and Ruoff control coefficients. Symbols and assumptions were checked."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically checked both Mermaid diagrams and Simplified Chinese labels for mammalian TTFL and KaiABC phosphorylation cycle. No browser rendering was performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked six primary/authoritative references for controlled human intrinsic-period study, KaiABC reconstitution and ATPase, CK1-related period control, observational melanoma timing study, and randomized advanced-NSCLC chemoimmunotherapy trial."
+        }
+      },
+      "summary": "AI cross-review and substantial rewrite of the complete Simplified Chinese circadian-rhythm article against the recorded Japanese source revision. Restored section and mathematical coverage, qualified scientific/clinical claims, and added primary/authoritative references.",
+      "limitations": [
+        "Reviewer is an AI; a Simplified Chinese-native editor has not confirmed idiom, register or specialist chronobiology terminology nuance.",
+        "Primary sources were consulted for selected claims; this is not independent expert review of the complete chronobiology article.",
+        "The two Mermaid diagrams and equations were statically checked. The full Hugo build predates this revision; this exact revision has not been built or browser-rendered.",
+        "The page has not been deployed; no post-publication check has been performed. Any source or translation edit changes the reviewed hash and invalidates this record."
+      ]
+    },
+    "post/circadian-rhythms-molecular-clock-ttfl-kaiabc-cyanobacteria-temperature-compensation/index.zh-tw.md": {
+      "source": "post/circadian-rhythms-molecular-clock-ttfl-kaiabc-cyanobacteria-temperature-compensation/index.ja.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "5fad1ba759fd11e566cb45af02857c79f1e36be11dc95356f996cf98dd367dd4",
+      "translationHash": "94d857f21058c5078ee73192ebc85175e9017740864241278ba8f36f6144c561",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Taiwan Traditional Chinese text with the Japanese source across seven main sections and 17 subsections, using the complete revised Simplified Chinese edition as the conversion base. Checked historical, TTFL, mathematical, KaiABC, temperature, light/SCN and clinical coverage and qualified model-specific claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Applied OpenCC s2twp regional conversion and inspected key Traditional Chinese terms/identifiers for 自由運行週期/Zeitgeber, TTFL, CLOCK:BMAL1/PER:CRY, FASPS, Hill係數, Hopf失穩, KaiABC/PTO, ATPase, Arrhenius/Q10, SCN, 黑視素, PRC and 時間醫學. Native Taiwan editorial review remains needed."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 18 source mathematical relations. The two-variable TTFL ODEs share one display; other relations cover divergence/Green argument, Jacobian/stability, Goodwin/Goldbeter model, model-specific Hopf threshold, molecular titration, Arrhenius/Q10 and Ruoff control coefficients. Formula symbols were preserved through conversion."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically checked both Mermaid diagrams and Traditional Chinese labels for the mammalian TTFL and KaiABC phosphorylation cycle. No browser rendering was performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked six primary/authoritative references for the controlled human intrinsic-period study, KaiABC reconstitution and ATPase, CK1-related period control, observational melanoma timing study, and randomized advanced-NSCLC chemoimmunotherapy trial."
+        }
+      },
+      "summary": "AI cross-review of a Taiwan Traditional Chinese edition converted from the revised Simplified Chinese text with OpenCC s2twp, against the recorded Japanese source revision. Checked complete section/math coverage, regional terminology and cited source alignment.",
+      "limitations": [
+        "Reviewer is an AI; a Taiwan-native editor has not confirmed idiom, register or specialist chronobiology terminology nuance.",
+        "The text was regionally converted from Simplified Chinese; this is not an independently translated Traditional Chinese edition or independent expert review of the complete article.",
+        "The two Mermaid diagrams and equations were statically checked. The full Hugo build predates this revision; this exact revision has not been built or browser-rendered.",
+        "The page has not been deployed; no post-publication check has been performed. Any source or translation edit changes the reviewed hash and invalidates this record."
+      ]
+    }
+  }
+}

@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/history-deep-blue-kasparov/index.ar.md": {
+      "source": "post/history-deep-blue-kasparov/index.md",
+      "sourceHash": "d4ebf64928ef71d1b3523b788ef8f92707f1225fa577d414e694deb2a1228341",
+      "translationHash": "091e2c31f4d7f73f91046408e7d6a2f97fd4a1fde7efd00954d5656920196bf7",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で1996年と1997年の対局、各局の結果、IBMの対応、AlphaGoとの違いを照合。人間の介入に関する疑惑を事実として扱う表現を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "IBM、開発者の探索論文、DeepMindの資料で並列計算、評価関数、枝刈り、木探索を確認。全局面を調べるという説明を修正。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。4対2、3.5対2.5、毎秒最大約2億局面、19手を資料と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。対戦結果のMermaid図を全13版の本文と照合し、Hugo出力をEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "IBM、AAAI、DeepMind、関連記事の計5 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "対戦結果と探索・評価の説明を資料に合わせて整理。第2局の疑惑と確認された事実を区別し、AlphaGoも木探索を使うことを明記。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者とチェス史の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/history-deep-blue-kasparov/index.de.md": {
+      "source": "post/history-deep-blue-kasparov/index.md",
+      "sourceHash": "d4ebf64928ef71d1b3523b788ef8f92707f1225fa577d414e694deb2a1228341",
+      "translationHash": "f802ecac8abbb9f75f052bfee6fafa8b8587545455813c4052e3187e2f9efd82",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で1996年と1997年の対局、各局の結果、IBMの対応、AlphaGoとの違いを照合。人間の介入に関する疑惑を事実として扱う表現を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "IBM、開発者の探索論文、DeepMindの資料で並列計算、評価関数、枝刈り、木探索を確認。全局面を調べるという説明を修正。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。4対2、3.5対2.5、毎秒最大約2億局面、19手を資料と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。対戦結果のMermaid図を全13版の本文と照合し、Hugo出力をEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "IBM、AAAI、DeepMind、関連記事の計5 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "対戦結果と探索・評価の説明を資料に合わせて整理。第2局の疑惑と確認された事実を区別し、AlphaGoも木探索を使うことを明記。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者とチェス史の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/history-deep-blue-kasparov/index.en.md": {
+      "source": "post/history-deep-blue-kasparov/index.md",
+      "sourceHash": "d4ebf64928ef71d1b3523b788ef8f92707f1225fa577d414e694deb2a1228341",
+      "translationHash": "c848bd112c343d4edd0e2f5cf9c0b522c20fe6812378f29bcbb32497ef3e5f9e",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で1996年と1997年の対局、各局の結果、IBMの対応、AlphaGoとの違いを照合。人間の介入に関する疑惑を事実として扱う表現を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "IBM、開発者の探索論文、DeepMindの資料で並列計算、評価関数、枝刈り、木探索を確認。全局面を調べるという説明を修正。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。4対2、3.5対2.5、毎秒最大約2億局面、19手を資料と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。対戦結果のMermaid図を全13版の本文と照合し、Hugo出力をEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "IBM、AAAI、DeepMind、関連記事の計5 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "対戦結果と探索・評価の説明を資料に合わせて整理。第2局の疑惑と確認された事実を区別し、AlphaGoも木探索を使うことを明記。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者とチェス史の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/history-deep-blue-kasparov/index.es.md": {
+      "source": "post/history-deep-blue-kasparov/index.md",
+      "sourceHash": "d4ebf64928ef71d1b3523b788ef8f92707f1225fa577d414e694deb2a1228341",
+      "translationHash": "4857253a1cd496a77be69d29d52ab01f769d98f04947d123f0ace1301c9bcb05",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で1996年と1997年の対局、各局の結果、IBMの対応、AlphaGoとの違いを照合。人間の介入に関する疑惑を事実として扱う表現を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "IBM、開発者の探索論文、DeepMindの資料で並列計算、評価関数、枝刈り、木探索を確認。全局面を調べるという説明を修正。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。4対2、3.5対2.5、毎秒最大約2億局面、19手を資料と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。対戦結果のMermaid図を全13版の本文と照合し、Hugo出力をEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "IBM、AAAI、DeepMind、関連記事の計5 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "対戦結果と探索・評価の説明を資料に合わせて整理。第2局の疑惑と確認された事実を区別し、AlphaGoも木探索を使うことを明記。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者とチェス史の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/history-deep-blue-kasparov/index.fr.md": {
+      "source": "post/history-deep-blue-kasparov/index.md",
+      "sourceHash": "d4ebf64928ef71d1b3523b788ef8f92707f1225fa577d414e694deb2a1228341",
+      "translationHash": "45c92c7000ab6651f0b951bf506ee386813e2cef7934d4eac9493c0cb98372a9",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で1996年と1997年の対局、各局の結果、IBMの対応、AlphaGoとの違いを照合。人間の介入に関する疑惑を事実として扱う表現を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "IBM、開発者の探索論文、DeepMindの資料で並列計算、評価関数、枝刈り、木探索を確認。全局面を調べるという説明を修正。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。4対2、3.5対2.5、毎秒最大約2億局面、19手を資料と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。対戦結果のMermaid図を全13版の本文と照合し、Hugo出力をEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "IBM、AAAI、DeepMind、関連記事の計5 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "対戦結果と探索・評価の説明を資料に合わせて整理。第2局の疑惑と確認された事実を区別し、AlphaGoも木探索を使うことを明記。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者とチェス史の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/history-deep-blue-kasparov/index.hi.md": {
+      "source": "post/history-deep-blue-kasparov/index.md",
+      "sourceHash": "d4ebf64928ef71d1b3523b788ef8f92707f1225fa577d414e694deb2a1228341",
+      "translationHash": "0c29d512841cf11d10590322fdda542859763944e1ed9686fd44bfc2f3583813",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で1996年と1997年の対局、各局の結果、IBMの対応、AlphaGoとの違いを照合。人間の介入に関する疑惑を事実として扱う表現を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "IBM、開発者の探索論文、DeepMindの資料で並列計算、評価関数、枝刈り、木探索を確認。全局面を調べるという説明を修正。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。4対2、3.5対2.5、毎秒最大約2億局面、19手を資料と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。対戦結果のMermaid図を全13版の本文と照合し、Hugo出力をEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "IBM、AAAI、DeepMind、関連記事の計5 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "対戦結果と探索・評価の説明を資料に合わせて整理。第2局の疑惑と確認された事実を区別し、AlphaGoも木探索を使うことを明記。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者とチェス史の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/history-deep-blue-kasparov/index.id.md": {
+      "source": "post/history-deep-blue-kasparov/index.md",
+      "sourceHash": "d4ebf64928ef71d1b3523b788ef8f92707f1225fa577d414e694deb2a1228341",
+      "translationHash": "359a55c1c0ff7e379682edfa77b129f45f4c0ad41caef5bc42470e8105d08c65",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で1996年と1997年の対局、各局の結果、IBMの対応、AlphaGoとの違いを照合。人間の介入に関する疑惑を事実として扱う表現を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "IBM、開発者の探索論文、DeepMindの資料で並列計算、評価関数、枝刈り、木探索を確認。全局面を調べるという説明を修正。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。4対2、3.5対2.5、毎秒最大約2億局面、19手を資料と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。対戦結果のMermaid図を全13版の本文と照合し、Hugo出力をEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "IBM、AAAI、DeepMind、関連記事の計5 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "対戦結果と探索・評価の説明を資料に合わせて整理。第2局の疑惑と確認された事実を区別し、AlphaGoも木探索を使うことを明記。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者とチェス史の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/history-deep-blue-kasparov/index.ko.md": {
+      "source": "post/history-deep-blue-kasparov/index.md",
+      "sourceHash": "d4ebf64928ef71d1b3523b788ef8f92707f1225fa577d414e694deb2a1228341",
+      "translationHash": "9db4f50068618372484a1a001b782735a04671fd2b480e3ac3867c0ec88648c1",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で1996年と1997年の対局、各局の結果、IBMの対応、AlphaGoとの違いを照合。人間の介入に関する疑惑を事実として扱う表現を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "IBM、開発者の探索論文、DeepMindの資料で並列計算、評価関数、枝刈り、木探索を確認。全局面を調べるという説明を修正。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。4対2、3.5対2.5、毎秒最大約2億局面、19手を資料と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。対戦結果のMermaid図を全13版の本文と照合し、Hugo出力をEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "IBM、AAAI、DeepMind、関連記事の計5 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "対戦結果と探索・評価の説明を資料に合わせて整理。第2局の疑惑と確認された事実を区別し、AlphaGoも木探索を使うことを明記。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者とチェス史の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/history-deep-blue-kasparov/index.pt.md": {
+      "source": "post/history-deep-blue-kasparov/index.md",
+      "sourceHash": "d4ebf64928ef71d1b3523b788ef8f92707f1225fa577d414e694deb2a1228341",
+      "translationHash": "769203ca75b24c9f8bed8b858ea4b640cb1617ae937fc99cad789ef1c038b74a",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で1996年と1997年の対局、各局の結果、IBMの対応、AlphaGoとの違いを照合。人間の介入に関する疑惑を事実として扱う表現を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "IBM、開発者の探索論文、DeepMindの資料で並列計算、評価関数、枝刈り、木探索を確認。全局面を調べるという説明を修正。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。4対2、3.5対2.5、毎秒最大約2億局面、19手を資料と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。対戦結果のMermaid図を全13版の本文と照合し、Hugo出力をEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "IBM、AAAI、DeepMind、関連記事の計5 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "対戦結果と探索・評価の説明を資料に合わせて整理。第2局の疑惑と確認された事実を区別し、AlphaGoも木探索を使うことを明記。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者とチェス史の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/history-deep-blue-kasparov/index.ru.md": {
+      "source": "post/history-deep-blue-kasparov/index.md",
+      "sourceHash": "d4ebf64928ef71d1b3523b788ef8f92707f1225fa577d414e694deb2a1228341",
+      "translationHash": "e08c0bc41a020d9eab2b98b8ed060ce85764193bbb78459d4b33ac663d655878",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で1996年と1997年の対局、各局の結果、IBMの対応、AlphaGoとの違いを照合。人間の介入に関する疑惑を事実として扱う表現を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "IBM、開発者の探索論文、DeepMindの資料で並列計算、評価関数、枝刈り、木探索を確認。全局面を調べるという説明を修正。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。4対2、3.5対2.5、毎秒最大約2億局面、19手を資料と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。対戦結果のMermaid図を全13版の本文と照合し、Hugo出力をEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "IBM、AAAI、DeepMind、関連記事の計5 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "対戦結果と探索・評価の説明を資料に合わせて整理。第2局の疑惑と確認された事実を区別し、AlphaGoも木探索を使うことを明記。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者とチェス史の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/history-deep-blue-kasparov/index.zh-cn.md": {
+      "source": "post/history-deep-blue-kasparov/index.md",
+      "sourceHash": "d4ebf64928ef71d1b3523b788ef8f92707f1225fa577d414e694deb2a1228341",
+      "translationHash": "cbb06fc8a040dae01a5cf312917f33b963d46cd4661d249cedc61d106725944b",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で1996年と1997年の対局、各局の結果、IBMの対応、AlphaGoとの違いを照合。人間の介入に関する疑惑を事実として扱う表現を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "IBM、開発者の探索論文、DeepMindの資料で並列計算、評価関数、枝刈り、木探索を確認。全局面を調べるという説明を修正。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。4対2、3.5対2.5、毎秒最大約2億局面、19手を資料と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。対戦結果のMermaid図を全13版の本文と照合し、Hugo出力をEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "IBM、AAAI、DeepMind、関連記事の計5 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "対戦結果と探索・評価の説明を資料に合わせて整理。第2局の疑惑と確認された事実を区別し、AlphaGoも木探索を使うことを明記。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者とチェス史の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/history-deep-blue-kasparov/index.zh-tw.md": {
+      "source": "post/history-deep-blue-kasparov/index.md",
+      "sourceHash": "d4ebf64928ef71d1b3523b788ef8f92707f1225fa577d414e694deb2a1228341",
+      "translationHash": "2c4247911befabad78305f0549111fc489a855073de1dd57f0b13122397147e5",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で1996年と1997年の対局、各局の結果、IBMの対応、AlphaGoとの違いを照合。人間の介入に関する疑惑を事実として扱う表現を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "IBM、開発者の探索論文、DeepMindの資料で並列計算、評価関数、枝刈り、木探索を確認。全局面を調べるという説明を修正。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。4対2、3.5対2.5、毎秒最大約2億局面、19手を資料と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。対戦結果のMermaid図を全13版の本文と照合し、Hugo出力をEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "IBM、AAAI、DeepMind、関連記事の計5 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "対戦結果と探索・評価の説明を資料に合わせて整理。第2局の疑惑と確認された事実を区別し、AlphaGoも木探索を使うことを明記。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者とチェス史の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    }
+  }
+}

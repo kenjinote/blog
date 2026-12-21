@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/generating-functions/index.ar.md": {
+      "source": "post/generating-functions/index.md",
+      "sourceHash": "d6389916f18c0e130648cca41e7a9f8c2f7758d2be63d956d403593fd3d75bd4",
+      "translationHash": "e35b0dc20452e26cd63007857d91d9667c1b08f6e95adc34379ee01a9801b861",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の通常・指数型母関数、硬貨の例、フィボナッチ数列、形式的べき級数の説明を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "形式的べき級数、畳み込み、ラベル付き対象、FFT・NTTの用語を確認。連続関数への変換という誤解を招く説明を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "等比級数の収束条件、フィボナッチの因数分解とビネの公式、指数型母関数の二項畳み込みを確認。硬貨係数とフィボナッチを単体テスト。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。FFTのゼロ埋めとNTTの法の条件を補足。13版の2図と数式をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MITの指数型母関数資料とCP-AlgorithmsのFFT資料を参照。46件のサイト内パスが既存の全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "形式的べき級数と数値的収束を区別し、フィボナッチの因数分解、指数型母関数の積、FFTの条件を明確化。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認と全ページのアクセシビリティ確認は未実施。"
+      ]
+    },
+    "post/generating-functions/index.de.md": {
+      "source": "post/generating-functions/index.md",
+      "sourceHash": "d6389916f18c0e130648cca41e7a9f8c2f7758d2be63d956d403593fd3d75bd4",
+      "translationHash": "f78c1aa7b329bf108bfa63931d2e995fa902f3fc256ee0d5fbdc124e9463a3c1",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の通常・指数型母関数、硬貨の例、フィボナッチ数列、形式的べき級数の説明を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "形式的べき級数、畳み込み、ラベル付き対象、FFT・NTTの用語を確認。連続関数への変換という誤解を招く説明を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "等比級数の収束条件、フィボナッチの因数分解とビネの公式、指数型母関数の二項畳み込みを確認。硬貨係数とフィボナッチを単体テスト。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。FFTのゼロ埋めとNTTの法の条件を補足。13版の2図と数式をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MITの指数型母関数資料とCP-AlgorithmsのFFT資料を参照。46件のサイト内パスが既存の全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "形式的べき級数と数値的収束を区別し、フィボナッチの因数分解、指数型母関数の積、FFTの条件を明確化。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認と全ページのアクセシビリティ確認は未実施。"
+      ]
+    },
+    "post/generating-functions/index.en.md": {
+      "source": "post/generating-functions/index.md",
+      "sourceHash": "d6389916f18c0e130648cca41e7a9f8c2f7758d2be63d956d403593fd3d75bd4",
+      "translationHash": "2db5088600c1434a5084a8d41f2f775123e7e2adbf47ede10dde2f965c945a0c",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の通常・指数型母関数、硬貨の例、フィボナッチ数列、形式的べき級数の説明を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "形式的べき級数、畳み込み、ラベル付き対象、FFT・NTTの用語を確認。連続関数への変換という誤解を招く説明を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "等比級数の収束条件、フィボナッチの因数分解とビネの公式、指数型母関数の二項畳み込みを確認。硬貨係数とフィボナッチを単体テスト。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。FFTのゼロ埋めとNTTの法の条件を補足。13版の2図と数式をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MITの指数型母関数資料とCP-AlgorithmsのFFT資料を参照。46件のサイト内パスが既存の全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "形式的べき級数と数値的収束を区別し、フィボナッチの因数分解、指数型母関数の積、FFTの条件を明確化。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認と全ページのアクセシビリティ確認は未実施。"
+      ]
+    },
+    "post/generating-functions/index.es.md": {
+      "source": "post/generating-functions/index.md",
+      "sourceHash": "d6389916f18c0e130648cca41e7a9f8c2f7758d2be63d956d403593fd3d75bd4",
+      "translationHash": "bc6365c2b87e759a09f16eeba0ce0e72c5900c291f469a568d986f2403985481",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の通常・指数型母関数、硬貨の例、フィボナッチ数列、形式的べき級数の説明を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "形式的べき級数、畳み込み、ラベル付き対象、FFT・NTTの用語を確認。連続関数への変換という誤解を招く説明を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "等比級数の収束条件、フィボナッチの因数分解とビネの公式、指数型母関数の二項畳み込みを確認。硬貨係数とフィボナッチを単体テスト。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。FFTのゼロ埋めとNTTの法の条件を補足。13版の2図と数式をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MITの指数型母関数資料とCP-AlgorithmsのFFT資料を参照。46件のサイト内パスが既存の全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "形式的べき級数と数値的収束を区別し、フィボナッチの因数分解、指数型母関数の積、FFTの条件を明確化。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認と全ページのアクセシビリティ確認は未実施。"
+      ]
+    },
+    "post/generating-functions/index.fr.md": {
+      "source": "post/generating-functions/index.md",
+      "sourceHash": "d6389916f18c0e130648cca41e7a9f8c2f7758d2be63d956d403593fd3d75bd4",
+      "translationHash": "1570c1a4d3dc55a4259e6c8a51b39cfb53a847ef450547ff890c1717b1581583",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の通常・指数型母関数、硬貨の例、フィボナッチ数列、形式的べき級数の説明を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "形式的べき級数、畳み込み、ラベル付き対象、FFT・NTTの用語を確認。連続関数への変換という誤解を招く説明を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "等比級数の収束条件、フィボナッチの因数分解とビネの公式、指数型母関数の二項畳み込みを確認。硬貨係数とフィボナッチを単体テスト。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。FFTのゼロ埋めとNTTの法の条件を補足。13版の2図と数式をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MITの指数型母関数資料とCP-AlgorithmsのFFT資料を参照。46件のサイト内パスが既存の全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "形式的べき級数と数値的収束を区別し、フィボナッチの因数分解、指数型母関数の積、FFTの条件を明確化。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認と全ページのアクセシビリティ確認は未実施。"
+      ]
+    },
+    "post/generating-functions/index.hi.md": {
+      "source": "post/generating-functions/index.md",
+      "sourceHash": "d6389916f18c0e130648cca41e7a9f8c2f7758d2be63d956d403593fd3d75bd4",
+      "translationHash": "0e42d8efde5de368fa89e290c57ebd9358482879abf7d5d2a4774bf5d63ebd24",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の通常・指数型母関数、硬貨の例、フィボナッチ数列、形式的べき級数の説明を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "形式的べき級数、畳み込み、ラベル付き対象、FFT・NTTの用語を確認。連続関数への変換という誤解を招く説明を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "等比級数の収束条件、フィボナッチの因数分解とビネの公式、指数型母関数の二項畳み込みを確認。硬貨係数とフィボナッチを単体テスト。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。FFTのゼロ埋めとNTTの法の条件を補足。13版の2図と数式をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MITの指数型母関数資料とCP-AlgorithmsのFFT資料を参照。46件のサイト内パスが既存の全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "形式的べき級数と数値的収束を区別し、フィボナッチの因数分解、指数型母関数の積、FFTの条件を明確化。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認と全ページのアクセシビリティ確認は未実施。"
+      ]
+    },
+    "post/generating-functions/index.id.md": {
+      "source": "post/generating-functions/index.md",
+      "sourceHash": "d6389916f18c0e130648cca41e7a9f8c2f7758d2be63d956d403593fd3d75bd4",
+      "translationHash": "6cf18f8e4f8cae6ca168fa8e96da04ba99d79982605bcfc088e7d10de6a4bc05",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の通常・指数型母関数、硬貨の例、フィボナッチ数列、形式的べき級数の説明を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "形式的べき級数、畳み込み、ラベル付き対象、FFT・NTTの用語を確認。連続関数への変換という誤解を招く説明を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "等比級数の収束条件、フィボナッチの因数分解とビネの公式、指数型母関数の二項畳み込みを確認。硬貨係数とフィボナッチを単体テスト。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。FFTのゼロ埋めとNTTの法の条件を補足。13版の2図と数式をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MITの指数型母関数資料とCP-AlgorithmsのFFT資料を参照。46件のサイト内パスが既存の全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "形式的べき級数と数値的収束を区別し、フィボナッチの因数分解、指数型母関数の積、FFTの条件を明確化。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認と全ページのアクセシビリティ確認は未実施。"
+      ]
+    },
+    "post/generating-functions/index.ko.md": {
+      "source": "post/generating-functions/index.md",
+      "sourceHash": "d6389916f18c0e130648cca41e7a9f8c2f7758d2be63d956d403593fd3d75bd4",
+      "translationHash": "9dae3cc8b310923de3034c8ab7060d4effc78ad2653d073678d2e2fd7a51d59d",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の通常・指数型母関数、硬貨の例、フィボナッチ数列、形式的べき級数の説明を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "形式的べき級数、畳み込み、ラベル付き対象、FFT・NTTの用語を確認。連続関数への変換という誤解を招く説明を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "等比級数の収束条件、フィボナッチの因数分解とビネの公式、指数型母関数の二項畳み込みを確認。硬貨係数とフィボナッチを単体テスト。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。FFTのゼロ埋めとNTTの法の条件を補足。13版の2図と数式をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MITの指数型母関数資料とCP-AlgorithmsのFFT資料を参照。46件のサイト内パスが既存の全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "形式的べき級数と数値的収束を区別し、フィボナッチの因数分解、指数型母関数の積、FFTの条件を明確化。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認と全ページのアクセシビリティ確認は未実施。"
+      ]
+    },
+    "post/generating-functions/index.pt.md": {
+      "source": "post/generating-functions/index.md",
+      "sourceHash": "d6389916f18c0e130648cca41e7a9f8c2f7758d2be63d956d403593fd3d75bd4",
+      "translationHash": "beaec67e9941e21d83ed9b1e78f0c736cae4d54aee4027f8b5f45353d7830b27",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の通常・指数型母関数、硬貨の例、フィボナッチ数列、形式的べき級数の説明を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "形式的べき級数、畳み込み、ラベル付き対象、FFT・NTTの用語を確認。連続関数への変換という誤解を招く説明を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "等比級数の収束条件、フィボナッチの因数分解とビネの公式、指数型母関数の二項畳み込みを確認。硬貨係数とフィボナッチを単体テスト。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。FFTのゼロ埋めとNTTの法の条件を補足。13版の2図と数式をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MITの指数型母関数資料とCP-AlgorithmsのFFT資料を参照。46件のサイト内パスが既存の全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "形式的べき級数と数値的収束を区別し、フィボナッチの因数分解、指数型母関数の積、FFTの条件を明確化。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認と全ページのアクセシビリティ確認は未実施。"
+      ]
+    },
+    "post/generating-functions/index.ru.md": {
+      "source": "post/generating-functions/index.md",
+      "sourceHash": "d6389916f18c0e130648cca41e7a9f8c2f7758d2be63d956d403593fd3d75bd4",
+      "translationHash": "0689480625ca47bb83e9f4907f34b9f124660734730389157f964579c7b0818c",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の通常・指数型母関数、硬貨の例、フィボナッチ数列、形式的べき級数の説明を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "形式的べき級数、畳み込み、ラベル付き対象、FFT・NTTの用語を確認。連続関数への変換という誤解を招く説明を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "等比級数の収束条件、フィボナッチの因数分解とビネの公式、指数型母関数の二項畳み込みを確認。硬貨係数とフィボナッチを単体テスト。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。FFTのゼロ埋めとNTTの法の条件を補足。13版の2図と数式をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MITの指数型母関数資料とCP-AlgorithmsのFFT資料を参照。46件のサイト内パスが既存の全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "形式的べき級数と数値的収束を区別し、フィボナッチの因数分解、指数型母関数の積、FFTの条件を明確化。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認と全ページのアクセシビリティ確認は未実施。"
+      ]
+    },
+    "post/generating-functions/index.zh-cn.md": {
+      "source": "post/generating-functions/index.md",
+      "sourceHash": "d6389916f18c0e130648cca41e7a9f8c2f7758d2be63d956d403593fd3d75bd4",
+      "translationHash": "84dc162e7f048e5b7fdbaba5e23f448d88569cb6fd67db466059b4ec57e7b212",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の通常・指数型母関数、硬貨の例、フィボナッチ数列、形式的べき級数の説明を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "形式的べき級数、畳み込み、ラベル付き対象、FFT・NTTの用語を確認。連続関数への変換という誤解を招く説明を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "等比級数の収束条件、フィボナッチの因数分解とビネの公式、指数型母関数の二項畳み込みを確認。硬貨係数とフィボナッチを単体テスト。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。FFTのゼロ埋めとNTTの法の条件を補足。13版の2図と数式をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MITの指数型母関数資料とCP-AlgorithmsのFFT資料を参照。46件のサイト内パスが既存の全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "形式的べき級数と数値的収束を区別し、フィボナッチの因数分解、指数型母関数の積、FFTの条件を明確化。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認と全ページのアクセシビリティ確認は未実施。"
+      ]
+    },
+    "post/generating-functions/index.zh-tw.md": {
+      "source": "post/generating-functions/index.md",
+      "sourceHash": "d6389916f18c0e130648cca41e7a9f8c2f7758d2be63d956d403593fd3d75bd4",
+      "translationHash": "49a44516e0035c807a14540b799dbace81e62181975fead95ea8511209062ca2",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の通常・指数型母関数、硬貨の例、フィボナッチ数列、形式的べき級数の説明を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "形式的べき級数、畳み込み、ラベル付き対象、FFT・NTTの用語を確認。連続関数への変換という誤解を招く説明を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "等比級数の収束条件、フィボナッチの因数分解とビネの公式、指数型母関数の二項畳み込みを確認。硬貨係数とフィボナッチを単体テスト。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。FFTのゼロ埋めとNTTの法の条件を補足。13版の2図と数式をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MITの指数型母関数資料とCP-AlgorithmsのFFT資料を参照。46件のサイト内パスが既存の全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "形式的べき級数と数値的収束を区別し、フィボナッチの因数分解、指数型母関数の積、FFTの条件を明確化。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認と全ページのアクセシビリティ確認は未実施。"
+      ]
+    }
+  }
+}

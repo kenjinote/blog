@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-jean-jacques-rousseau/index.hi.md": {
+      "source": "post/biography-jean-jacques-rousseau/index.md",
+      "sourceHash": "288303fcf86da3cf7e0136e16a0aaa03e4d918ef2fac4d1afe8f7be6557bb7b1",
+      "translationHash": "6002fa61af178242fe8be23d9090bd24db22c31bebc7a66d0f64c7a081c0c7d0",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation with the Japanese source, including biography, publication and censorship chronology, conceptual qualifications, and legacy."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked names, work titles, key terms for the general will and state of nature, and locale-specific terminology for consistent meaning."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The source and translation contain no mathematical formulas or quantitative derivations."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The source and translation contain no code samples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all three reference URLs against the Japanese source; the same source links are present."
+        }
+      },
+      "summary": "Revised and compared the full localized edition against the Japanese source; corrected unsupported or overconfident claims and aligned the historical and philosophical qualifications.",
+      "limitations": [
+        "AI-only review; no independent human or native-speaker proofreading.",
+        "External source availability and public rendered pages have not been rechecked after publication."
+      ]
+    }
+  }
+}

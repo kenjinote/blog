@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-laozi/index.hi.md": {
+      "source": "post/biography-laozi/index.md",
+      "sourceHash": "d21b6dc5ff2b9730d7c9aff8071a0fbc7c2ef76a0ee167db16193d797ec34528",
+      "translationHash": "2dfb2d593c5b486ec9072f103f1bf085326fc2e791b56c17c70871325124a0a2",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Hindi article and diagram with Japanese, including the legendary biography, historicity uncertainty and later influence claims; meaning is preserved."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Laozi, Daodejing, Dao, Wu Wei, Ziran, Daojia/Daojiao and the philosophical/religious distinction against Japanese."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations or mathematical derivations appear."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The Mermaid diagram is conceptual; no executable code appears."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The Hindi version links “Zen” to the local Hindi Zen article at /hi/p/philosophy-python-zen/; the target file exists. The Japanese source contains no inline links."
+        }
+      },
+      "summary": "Reviewed the full Hindi edition against Japanese; kept its relevant internal Zen link after confirming the local Hindi target exists. The conflicting duplicate date was removed bundle-wide.",
+      "limitations": [
+        "AI-only review; no independent Hindi native-speaker or Daoist-studies specialist review.",
+        "Public rendering and external verification remain pending."
+      ]
+    }
+  }
+}

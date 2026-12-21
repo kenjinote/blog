@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/emperor-of-japan-history-tenno-symbolic-system/index.fr.md": {
+      "source": "post/emperor-of-japan-history-tenno-symbolic-system/index.md",
+      "sourceHash": "6323c795c463b4523917384e90bf687a8a384230a5e6f71207a8808efdfadbaf",
+      "translationHash": "2816f581fb5e51b9365aa8547c926bbc88e0997957721f5e5398cc4606ad10ec",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all French sections with the Japanese source. Corrected “more than” to approximately 1,500 years; removed extra formal Guinness endorsement and a revocable mandate; corrected the one-million-scale guerrilla uprising, 126 reigns, and age wording; removed “sacred” and “irrevocable” additions from the quoted Seidan; and softened an absolute succession claim to the source’s “only realistic solution.”"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked historical names and titles, imperial offices and rituals, constitutional vocabulary, succession terms, and the translated table headings across the complete article and frontmatter."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared quantities and dates against the source: approximately 1,500 years, 8 women across 10 reigns, 25 yen, several million possible casualties, a one-million-scale guerrilla revolt, 126 reigns, and approximately 200 years. Corrected quantity and reign-count wording. No mathematical formulas are present."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all 12 fenced blocks. Seven Mermaid diagrams preserve the source flow and edge topology; the five plain-text tables/outlines were reviewed for their row and sequence structure. No executable code is present."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "Neither the Japanese source nor French translation contains external URLs or internal Markdown link targets."
+        }
+      },
+      "summary": "Full French source-to-translation proofreading completed for the exact source and translation revisions recorded here. Corrected claim strength, numbers, terms and quotation additions; checked the entire article, diagrams, tables and link targets.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native French editor has not verified idiom or register.",
+        "Historical claims and quotations were compared against the Japanese source but not independently verified against cited primary or secondary references.",
+        "Seven other translations of this article remain unreviewed.",
+        "The site has not been published; post-publication verification remains pending."
+      ]
+    }
+  }
+}

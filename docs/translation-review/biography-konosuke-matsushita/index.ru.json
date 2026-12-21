@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-konosuke-matsushita/index.ru.md": {
+      "source": "post/biography-konosuke-matsushita/index.md",
+      "sourceHash": "9ee17ed1491e131955ca542421c7e2612e95d1c432195e9266763b2eb4d6320c",
+      "translationHash": "4e5c10039741b6071a53efdc8a2070800fcc349688c010b054c642fd30cf13dd",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the entire Russian edition and conceptual diagram with Japanese; corrected the postwar episode to the company-level resignation order and its 1947 reversal."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reframed industrial patriotism as service to society through industry and described the Shōwa-era economic crisis; checked electrical product names and management concepts."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations or mathematical derivations appear."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The Mermaid diagram is conceptual; no executable code appears."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "Neither edition contains inline links; no link destinations require comparison."
+        }
+      },
+      "summary": "Reviewed the complete Russian translation against Japanese and Panasonic primary history; corrected misleading wording about a public-office purge and clarified the industrial mission and Shōwa-era crisis.",
+      "limitations": [
+        "AI-only review; no independent Russian native-speaker or Matsushita historian review.",
+        "Public rendering and external verification remain pending."
+      ]
+    }
+  }
+}

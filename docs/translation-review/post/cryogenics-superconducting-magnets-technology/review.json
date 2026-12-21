@@ -1,0 +1,582 @@
+{
+  "version": 1,
+  "slug": "cryogenics-superconducting-magnets-technology",
+  "reviewer": "Codex (AI)",
+  "reviewerKind": "ai",
+  "reviewedAt": "2026-12-01",
+  "source": "post/cryogenics-superconducting-magnets-technology/index.md",
+  "sourceHash": "fd8f62778653a00df76cfe71729440132f49712de74aef918b67505f6e9dae0a",
+  "comparisonBase": {
+    "japanese": "post/cryogenics-superconducting-magnets-technology/index.md",
+    "japaneseHash": "fd8f62778653a00df76cfe71729440132f49712de74aef918b67505f6e9dae0a",
+    "english": "post/cryogenics-superconducting-magnets-technology/index.en.md",
+    "englishHash": "f41cb45d5b85551d7ec7aa46d794b7f36b23008c8d58ad6af819f8b0740b7795"
+  },
+  "scope": [
+    "meaning",
+    "terminology",
+    "mathematics",
+    "code",
+    "links"
+  ],
+  "reviews": {
+    "post/cryogenics-superconducting-magnets-technology/index.ar.md": {
+      "translationHash": "055aa212b1f1152a7c00fa7fa12ea12bb3a1a79145221318ce6021d72fd5361d",
+      "reviewedAt": "2026-12-15",
+      "reviewKind": "ai",
+      "reviewer": "Codex (AI)",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と英語版を基準に第1〜6章・付録A〜Cを通読し、機構・条件・実証段階の意味を照合。確認した過度な一般化や説明不整合を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "極低温、冷凍サイクル、超伝導材料、磁束跳躍、クエンチ、保護回路の用語と記号を原文および各翻訳間で照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "熱力学過程の前提、NbTiフィラメント寸法の比例式、ダンプ回路の電流減衰式とI²t条件を照合し、体積比熱・抵抗率・許容I²tの記号と適用条件を統一。公開HTMLでの数式描画確認はサイトビルド後に行う。 2026-12-15 follow-up restored \\approx 39 and verified local rendering."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "本文に実行可能コードブロックはない。式とMarkdown記法は別項目で確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "13版の参考資料23件のURL集合と配置を照合し、新規CERNヘリウム液化資料を全版へ追加。根拠資料の内容を確認したが、全URLの到達性の網羅的確認はサイト公開前検査に残す。"
+        }
+      },
+      "summary": "日本語原文および英語版と全節を照合し、確認された翻訳・技術説明の不備を修正した。図・コードの実行/描画確認や公開後確認は未実施。",
+      "limitations": [
+        "AI校閲であり、各翻訳のネイティブ話者による独立校閲は未実施。",
+        "参照URL集合と本文のリンク先は照合したが、23 URLすべての到達性を個別に再検証したわけではない。",
+        "数式は原文・翻訳間で記号と前提を確認したが、公開HTML上でのレンダリング確認はサイト全体ビルド後に実施する。"
+      ],
+      "source": "post/cryogenics-superconducting-magnets-technology/index.md",
+      "sourceHash": "fd8f62778653a00df76cfe71729440132f49712de74aef918b67505f6e9dae0a",
+      "supplementalReview": {
+        "previousFullReview": {
+          "reviewedAt": "2026-12-01",
+          "translationHash": "42cdd340354151fa96a5985f9483fe1baad062cea3a1a0b3e3f477a0d8041441"
+        },
+        "reviewedAt": "2026-12-15",
+        "reviewer": "Codex (AI)",
+        "scope": "Restored the LaTeX command \\approx 39; checked the surrounding formula against the source and rendered all 13 editions locally.",
+        "browserReport": "docs/translation-review/post/cryogenics-superconducting-magnets-technology/browser-report-supplement-20261215.json",
+        "repairReport": "docs/translation-review/control-character-repairs-20261215.json"
+      }
+    },
+    "post/cryogenics-superconducting-magnets-technology/index.de.md": {
+      "translationHash": "11054f52fa54af927714adc7603cc6239ffb38cc1bbbb404d254d5bdcb08cdab",
+      "reviewedAt": "2026-12-15",
+      "reviewKind": "ai",
+      "reviewer": "Codex (AI)",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と英語版を基準に第1〜6章・付録A〜Cを通読し、機構・条件・実証段階の意味を照合。確認した過度な一般化や説明不整合を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "極低温、冷凍サイクル、超伝導材料、磁束跳躍、クエンチ、保護回路の用語と記号を原文および各翻訳間で照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "熱力学過程の前提、NbTiフィラメント寸法の比例式、ダンプ回路の電流減衰式とI²t条件を照合し、体積比熱・抵抗率・許容I²tの記号と適用条件を統一。公開HTMLでの数式描画確認はサイトビルド後に行う。 2026-12-15 follow-up restored \\approx 39 and verified local rendering."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "本文に実行可能コードブロックはない。式とMarkdown記法は別項目で確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "13版の参考資料23件のURL集合と配置を照合し、新規CERNヘリウム液化資料を全版へ追加。根拠資料の内容を確認したが、全URLの到達性の網羅的確認はサイト公開前検査に残す。"
+        }
+      },
+      "summary": "日本語原文および英語版と全節を照合し、確認された翻訳・技術説明の不備を修正した。図・コードの実行/描画確認や公開後確認は未実施。",
+      "limitations": [
+        "AI校閲であり、各翻訳のネイティブ話者による独立校閲は未実施。",
+        "参照URL集合と本文のリンク先は照合したが、23 URLすべての到達性を個別に再検証したわけではない。",
+        "数式は原文・翻訳間で記号と前提を確認したが、公開HTML上でのレンダリング確認はサイト全体ビルド後に実施する。"
+      ],
+      "source": "post/cryogenics-superconducting-magnets-technology/index.md",
+      "sourceHash": "fd8f62778653a00df76cfe71729440132f49712de74aef918b67505f6e9dae0a",
+      "supplementalReview": {
+        "previousFullReview": {
+          "reviewedAt": "2026-12-01",
+          "translationHash": "1bee682bb918cda5d63068b0826189f819330c21b64f9127145048fa039e633e"
+        },
+        "reviewedAt": "2026-12-15",
+        "reviewer": "Codex (AI)",
+        "scope": "Restored the LaTeX command \\approx 39; checked the surrounding formula against the source and rendered all 13 editions locally.",
+        "browserReport": "docs/translation-review/post/cryogenics-superconducting-magnets-technology/browser-report-supplement-20261215.json",
+        "repairReport": "docs/translation-review/control-character-repairs-20261215.json"
+      }
+    },
+    "post/cryogenics-superconducting-magnets-technology/index.en.md": {
+      "translationHash": "f41cb45d5b85551d7ec7aa46d794b7f36b23008c8d58ad6af819f8b0740b7795",
+      "reviewedAt": "2026-12-01",
+      "reviewKind": "ai",
+      "reviewer": "Codex (AI)",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と英語版を基準に第1〜6章・付録A〜Cを通読し、機構・条件・実証段階の意味を照合。確認した過度な一般化や説明不整合を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "極低温、冷凍サイクル、超伝導材料、磁束跳躍、クエンチ、保護回路の用語と記号を原文および各翻訳間で照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "熱力学過程の前提、NbTiフィラメント寸法の比例式、ダンプ回路の電流減衰式とI²t条件を照合し、体積比熱・抵抗率・許容I²tの記号と適用条件を統一。公開HTMLでの数式描画確認はサイトビルド後に行う。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "本文に実行可能コードブロックはない。式とMarkdown記法は別項目で確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "13版の参考資料23件のURL集合と配置を照合し、新規CERNヘリウム液化資料を全版へ追加。根拠資料の内容を確認したが、全URLの到達性の網羅的確認はサイト公開前検査に残す。"
+        }
+      },
+      "summary": "日本語原文および英語版と全節を照合し、確認された翻訳・技術説明の不備を修正した。図・コードの実行/描画確認や公開後確認は未実施。",
+      "limitations": [
+        "AI校閲であり、各翻訳のネイティブ話者による独立校閲は未実施。",
+        "参照URL集合と本文のリンク先は照合したが、23 URLすべての到達性を個別に再検証したわけではない。",
+        "数式は原文・翻訳間で記号と前提を確認したが、公開HTML上でのレンダリング確認はサイト全体ビルド後に実施する。"
+      ],
+      "source": "post/cryogenics-superconducting-magnets-technology/index.md",
+      "sourceHash": "fd8f62778653a00df76cfe71729440132f49712de74aef918b67505f6e9dae0a"
+    },
+    "post/cryogenics-superconducting-magnets-technology/index.es.md": {
+      "translationHash": "dd30ee3d77e8c7304aba4e7ba7cbae5d0df08e92e8e985a8919b2869ea020712",
+      "reviewedAt": "2026-12-15",
+      "reviewKind": "ai",
+      "reviewer": "Codex (AI)",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と英語版を基準に第1〜6章・付録A〜Cを通読し、機構・条件・実証段階の意味を照合。確認した過度な一般化や説明不整合を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "極低温、冷凍サイクル、超伝導材料、磁束跳躍、クエンチ、保護回路の用語と記号を原文および各翻訳間で照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "熱力学過程の前提、NbTiフィラメント寸法の比例式、ダンプ回路の電流減衰式とI²t条件を照合し、体積比熱・抵抗率・許容I²tの記号と適用条件を統一。公開HTMLでの数式描画確認はサイトビルド後に行う。 2026-12-15 follow-up restored \\approx 39 and verified local rendering."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "本文に実行可能コードブロックはない。式とMarkdown記法は別項目で確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "13版の参考資料23件のURL集合と配置を照合し、新規CERNヘリウム液化資料を全版へ追加。根拠資料の内容を確認したが、全URLの到達性の網羅的確認はサイト公開前検査に残す。"
+        }
+      },
+      "summary": "日本語原文および英語版と全節を照合し、確認された翻訳・技術説明の不備を修正した。図・コードの実行/描画確認や公開後確認は未実施。",
+      "limitations": [
+        "AI校閲であり、各翻訳のネイティブ話者による独立校閲は未実施。",
+        "参照URL集合と本文のリンク先は照合したが、23 URLすべての到達性を個別に再検証したわけではない。",
+        "数式は原文・翻訳間で記号と前提を確認したが、公開HTML上でのレンダリング確認はサイト全体ビルド後に実施する。"
+      ],
+      "source": "post/cryogenics-superconducting-magnets-technology/index.md",
+      "sourceHash": "fd8f62778653a00df76cfe71729440132f49712de74aef918b67505f6e9dae0a",
+      "supplementalReview": {
+        "previousFullReview": {
+          "reviewedAt": "2026-12-01",
+          "translationHash": "eb4ef2c4e1c0633f7ceb3e3ac516961ed410ce4c6d8d9fe6e6e9798b67f7a324"
+        },
+        "reviewedAt": "2026-12-15",
+        "reviewer": "Codex (AI)",
+        "scope": "Restored the LaTeX command \\approx 39; checked the surrounding formula against the source and rendered all 13 editions locally.",
+        "browserReport": "docs/translation-review/post/cryogenics-superconducting-magnets-technology/browser-report-supplement-20261215.json",
+        "repairReport": "docs/translation-review/control-character-repairs-20261215.json"
+      }
+    },
+    "post/cryogenics-superconducting-magnets-technology/index.fr.md": {
+      "translationHash": "16948ce3f7eb9c97edee1ead76ca93515b2e69b6477f127e61e8044821491253",
+      "reviewedAt": "2026-12-15",
+      "reviewKind": "ai",
+      "reviewer": "Codex (AI)",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と英語版を基準に第1〜6章・付録A〜Cを通読し、機構・条件・実証段階の意味を照合。確認した過度な一般化や説明不整合を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "極低温、冷凍サイクル、超伝導材料、磁束跳躍、クエンチ、保護回路の用語と記号を原文および各翻訳間で照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "熱力学過程の前提、NbTiフィラメント寸法の比例式、ダンプ回路の電流減衰式とI²t条件を照合し、体積比熱・抵抗率・許容I²tの記号と適用条件を統一。公開HTMLでの数式描画確認はサイトビルド後に行う。 2026-12-15 follow-up restored \\approx 39 and verified local rendering."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "本文に実行可能コードブロックはない。式とMarkdown記法は別項目で確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "13版の参考資料23件のURL集合と配置を照合し、新規CERNヘリウム液化資料を全版へ追加。根拠資料の内容を確認したが、全URLの到達性の網羅的確認はサイト公開前検査に残す。"
+        }
+      },
+      "summary": "日本語原文および英語版と全節を照合し、確認された翻訳・技術説明の不備を修正した。図・コードの実行/描画確認や公開後確認は未実施。",
+      "limitations": [
+        "AI校閲であり、各翻訳のネイティブ話者による独立校閲は未実施。",
+        "参照URL集合と本文のリンク先は照合したが、23 URLすべての到達性を個別に再検証したわけではない。",
+        "数式は原文・翻訳間で記号と前提を確認したが、公開HTML上でのレンダリング確認はサイト全体ビルド後に実施する。"
+      ],
+      "source": "post/cryogenics-superconducting-magnets-technology/index.md",
+      "sourceHash": "fd8f62778653a00df76cfe71729440132f49712de74aef918b67505f6e9dae0a",
+      "supplementalReview": {
+        "previousFullReview": {
+          "reviewedAt": "2026-12-01",
+          "translationHash": "a84b63c24e09f7dd11b38873fd9759ec3f0fbcf1c6167faaecb33c3cc98a4d92"
+        },
+        "reviewedAt": "2026-12-15",
+        "reviewer": "Codex (AI)",
+        "scope": "Restored the LaTeX command \\approx 39; checked the surrounding formula against the source and rendered all 13 editions locally.",
+        "browserReport": "docs/translation-review/post/cryogenics-superconducting-magnets-technology/browser-report-supplement-20261215.json",
+        "repairReport": "docs/translation-review/control-character-repairs-20261215.json"
+      }
+    },
+    "post/cryogenics-superconducting-magnets-technology/index.hi.md": {
+      "translationHash": "b80ce744711ee4d2132369fa0fe2558af6907a4af3caaaa362fb3dce93958ab2",
+      "reviewedAt": "2026-12-15",
+      "reviewKind": "ai",
+      "reviewer": "Codex (AI)",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と英語版を基準に第1〜6章・付録A〜Cを通読し、機構・条件・実証段階の意味を照合。確認した過度な一般化や説明不整合を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "極低温、冷凍サイクル、超伝導材料、磁束跳躍、クエンチ、保護回路の用語と記号を原文および各翻訳間で照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "熱力学過程の前提、NbTiフィラメント寸法の比例式、ダンプ回路の電流減衰式とI²t条件を照合し、体積比熱・抵抗率・許容I²tの記号と適用条件を統一。公開HTMLでの数式描画確認はサイトビルド後に行う。 2026-12-15 follow-up restored \\approx 39 and verified local rendering."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "本文に実行可能コードブロックはない。式とMarkdown記法は別項目で確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "13版の参考資料23件のURL集合と配置を照合し、新規CERNヘリウム液化資料を全版へ追加。根拠資料の内容を確認したが、全URLの到達性の網羅的確認はサイト公開前検査に残す。"
+        }
+      },
+      "summary": "日本語原文および英語版と全節を照合し、確認された翻訳・技術説明の不備を修正した。図・コードの実行/描画確認や公開後確認は未実施。",
+      "limitations": [
+        "AI校閲であり、各翻訳のネイティブ話者による独立校閲は未実施。",
+        "参照URL集合と本文のリンク先は照合したが、23 URLすべての到達性を個別に再検証したわけではない。",
+        "数式は原文・翻訳間で記号と前提を確認したが、公開HTML上でのレンダリング確認はサイト全体ビルド後に実施する。"
+      ],
+      "source": "post/cryogenics-superconducting-magnets-technology/index.md",
+      "sourceHash": "fd8f62778653a00df76cfe71729440132f49712de74aef918b67505f6e9dae0a",
+      "supplementalReview": {
+        "previousFullReview": {
+          "reviewedAt": "2026-12-01",
+          "translationHash": "d89b4fc80e2adbab61f6d720680d557ff757aa0b5374171f3482d30e03a4fe44"
+        },
+        "reviewedAt": "2026-12-15",
+        "reviewer": "Codex (AI)",
+        "scope": "Restored the LaTeX command \\approx 39; checked the surrounding formula against the source and rendered all 13 editions locally.",
+        "browserReport": "docs/translation-review/post/cryogenics-superconducting-magnets-technology/browser-report-supplement-20261215.json",
+        "repairReport": "docs/translation-review/control-character-repairs-20261215.json"
+      }
+    },
+    "post/cryogenics-superconducting-magnets-technology/index.id.md": {
+      "translationHash": "db28b580534a751cd4105a0f5a4ab6aa4187190986fe8cb37b2639c438acb20b",
+      "reviewedAt": "2026-12-15",
+      "reviewKind": "ai",
+      "reviewer": "Codex (AI)",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と英語版を基準に第1〜6章・付録A〜Cを通読し、機構・条件・実証段階の意味を照合。確認した過度な一般化や説明不整合を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "極低温、冷凍サイクル、超伝導材料、磁束跳躍、クエンチ、保護回路の用語と記号を原文および各翻訳間で照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "熱力学過程の前提、NbTiフィラメント寸法の比例式、ダンプ回路の電流減衰式とI²t条件を照合し、体積比熱・抵抗率・許容I²tの記号と適用条件を統一。公開HTMLでの数式描画確認はサイトビルド後に行う。 2026-12-15 follow-up restored \\approx 39 and verified local rendering."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "本文に実行可能コードブロックはない。式とMarkdown記法は別項目で確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "13版の参考資料23件のURL集合と配置を照合し、新規CERNヘリウム液化資料を全版へ追加。根拠資料の内容を確認したが、全URLの到達性の網羅的確認はサイト公開前検査に残す。"
+        }
+      },
+      "summary": "日本語原文および英語版と全節を照合し、確認された翻訳・技術説明の不備を修正した。図・コードの実行/描画確認や公開後確認は未実施。",
+      "limitations": [
+        "AI校閲であり、各翻訳のネイティブ話者による独立校閲は未実施。",
+        "参照URL集合と本文のリンク先は照合したが、23 URLすべての到達性を個別に再検証したわけではない。",
+        "数式は原文・翻訳間で記号と前提を確認したが、公開HTML上でのレンダリング確認はサイト全体ビルド後に実施する。"
+      ],
+      "source": "post/cryogenics-superconducting-magnets-technology/index.md",
+      "sourceHash": "fd8f62778653a00df76cfe71729440132f49712de74aef918b67505f6e9dae0a",
+      "supplementalReview": {
+        "previousFullReview": {
+          "reviewedAt": "2026-12-01",
+          "translationHash": "8c2a63d7e5dba90a95b10136865459a672fa32f54e3bc409696b49a0e8196a04"
+        },
+        "reviewedAt": "2026-12-15",
+        "reviewer": "Codex (AI)",
+        "scope": "Restored the LaTeX command \\approx 39; checked the surrounding formula against the source and rendered all 13 editions locally.",
+        "browserReport": "docs/translation-review/post/cryogenics-superconducting-magnets-technology/browser-report-supplement-20261215.json",
+        "repairReport": "docs/translation-review/control-character-repairs-20261215.json"
+      }
+    },
+    "post/cryogenics-superconducting-magnets-technology/index.ko.md": {
+      "translationHash": "f5175209c30d99e85f145af34d43eb70ebeb5095a8a81342ac9257a0b89cde84",
+      "reviewedAt": "2026-12-15",
+      "reviewKind": "ai",
+      "reviewer": "Codex (AI)",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と英語版を基準に第1〜6章・付録A〜Cを通読し、機構・条件・実証段階の意味を照合。確認した過度な一般化や説明不整合を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "極低温、冷凍サイクル、超伝導材料、磁束跳躍、クエンチ、保護回路の用語と記号を原文および各翻訳間で照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "熱力学過程の前提、NbTiフィラメント寸法の比例式、ダンプ回路の電流減衰式とI²t条件を照合し、体積比熱・抵抗率・許容I²tの記号と適用条件を統一。公開HTMLでの数式描画確認はサイトビルド後に行う。 2026-12-15 follow-up restored \\approx 39 and verified local rendering."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "本文に実行可能コードブロックはない。式とMarkdown記法は別項目で確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "13版の参考資料23件のURL集合と配置を照合し、新規CERNヘリウム液化資料を全版へ追加。根拠資料の内容を確認したが、全URLの到達性の網羅的確認はサイト公開前検査に残す。"
+        }
+      },
+      "summary": "日本語原文および英語版と全節を照合し、確認された翻訳・技術説明の不備を修正した。図・コードの実行/描画確認や公開後確認は未実施。",
+      "limitations": [
+        "AI校閲であり、各翻訳のネイティブ話者による独立校閲は未実施。",
+        "参照URL集合と本文のリンク先は照合したが、23 URLすべての到達性を個別に再検証したわけではない。",
+        "数式は原文・翻訳間で記号と前提を確認したが、公開HTML上でのレンダリング確認はサイト全体ビルド後に実施する。"
+      ],
+      "source": "post/cryogenics-superconducting-magnets-technology/index.md",
+      "sourceHash": "fd8f62778653a00df76cfe71729440132f49712de74aef918b67505f6e9dae0a",
+      "supplementalReview": {
+        "previousFullReview": {
+          "reviewedAt": "2026-12-01",
+          "translationHash": "ff2c46e6b3052cd69c1c1db21a95363947b0d09bf6d86325f048d1cf934af2b5"
+        },
+        "reviewedAt": "2026-12-15",
+        "reviewer": "Codex (AI)",
+        "scope": "Restored the LaTeX command \\approx 39; checked the surrounding formula against the source and rendered all 13 editions locally.",
+        "browserReport": "docs/translation-review/post/cryogenics-superconducting-magnets-technology/browser-report-supplement-20261215.json",
+        "repairReport": "docs/translation-review/control-character-repairs-20261215.json"
+      }
+    },
+    "post/cryogenics-superconducting-magnets-technology/index.pt.md": {
+      "translationHash": "55fd7e48c7c1141cda056a678f2e7262550b756eb5ed10bcc0b431275aa0b006",
+      "reviewedAt": "2026-12-15",
+      "reviewKind": "ai",
+      "reviewer": "Codex (AI)",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と英語版を基準に第1〜6章・付録A〜Cを通読し、機構・条件・実証段階の意味を照合。確認した過度な一般化や説明不整合を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "極低温、冷凍サイクル、超伝導材料、磁束跳躍、クエンチ、保護回路の用語と記号を原文および各翻訳間で照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "熱力学過程の前提、NbTiフィラメント寸法の比例式、ダンプ回路の電流減衰式とI²t条件を照合し、体積比熱・抵抗率・許容I²tの記号と適用条件を統一。公開HTMLでの数式描画確認はサイトビルド後に行う。 2026-12-15 follow-up restored \\approx 39 and verified local rendering."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "本文に実行可能コードブロックはない。式とMarkdown記法は別項目で確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "13版の参考資料23件のURL集合と配置を照合し、新規CERNヘリウム液化資料を全版へ追加。根拠資料の内容を確認したが、全URLの到達性の網羅的確認はサイト公開前検査に残す。"
+        }
+      },
+      "summary": "日本語原文および英語版と全節を照合し、確認された翻訳・技術説明の不備を修正した。図・コードの実行/描画確認や公開後確認は未実施。",
+      "limitations": [
+        "AI校閲であり、各翻訳のネイティブ話者による独立校閲は未実施。",
+        "参照URL集合と本文のリンク先は照合したが、23 URLすべての到達性を個別に再検証したわけではない。",
+        "数式は原文・翻訳間で記号と前提を確認したが、公開HTML上でのレンダリング確認はサイト全体ビルド後に実施する。"
+      ],
+      "source": "post/cryogenics-superconducting-magnets-technology/index.md",
+      "sourceHash": "fd8f62778653a00df76cfe71729440132f49712de74aef918b67505f6e9dae0a",
+      "supplementalReview": {
+        "previousFullReview": {
+          "reviewedAt": "2026-12-01",
+          "translationHash": "0bb3ec143f4d5fc6776c6d9ee2a5097e8efab33c3b38a491902f54b8dae4c280"
+        },
+        "reviewedAt": "2026-12-15",
+        "reviewer": "Codex (AI)",
+        "scope": "Restored the LaTeX command \\approx 39; checked the surrounding formula against the source and rendered all 13 editions locally.",
+        "browserReport": "docs/translation-review/post/cryogenics-superconducting-magnets-technology/browser-report-supplement-20261215.json",
+        "repairReport": "docs/translation-review/control-character-repairs-20261215.json"
+      }
+    },
+    "post/cryogenics-superconducting-magnets-technology/index.ru.md": {
+      "translationHash": "6dff5c146684651cbd94b54f4b3abce2e9fe34cb53ae80c62c82ec1d588ec820",
+      "reviewedAt": "2026-12-15",
+      "reviewKind": "ai",
+      "reviewer": "Codex (AI)",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と英語版を基準に第1〜6章・付録A〜Cを通読し、機構・条件・実証段階の意味を照合。確認した過度な一般化や説明不整合を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "極低温、冷凍サイクル、超伝導材料、磁束跳躍、クエンチ、保護回路の用語と記号を原文および各翻訳間で照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "熱力学過程の前提、NbTiフィラメント寸法の比例式、ダンプ回路の電流減衰式とI²t条件を照合し、体積比熱・抵抗率・許容I²tの記号と適用条件を統一。公開HTMLでの数式描画確認はサイトビルド後に行う。 2026-12-15 follow-up restored \\approx 39 and verified local rendering."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "本文に実行可能コードブロックはない。式とMarkdown記法は別項目で確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "13版の参考資料23件のURL集合と配置を照合し、新規CERNヘリウム液化資料を全版へ追加。根拠資料の内容を確認したが、全URLの到達性の網羅的確認はサイト公開前検査に残す。"
+        }
+      },
+      "summary": "日本語原文および英語版と全節を照合し、確認された翻訳・技術説明の不備を修正した。図・コードの実行/描画確認や公開後確認は未実施。",
+      "limitations": [
+        "AI校閲であり、各翻訳のネイティブ話者による独立校閲は未実施。",
+        "参照URL集合と本文のリンク先は照合したが、23 URLすべての到達性を個別に再検証したわけではない。",
+        "数式は原文・翻訳間で記号と前提を確認したが、公開HTML上でのレンダリング確認はサイト全体ビルド後に実施する。"
+      ],
+      "source": "post/cryogenics-superconducting-magnets-technology/index.md",
+      "sourceHash": "fd8f62778653a00df76cfe71729440132f49712de74aef918b67505f6e9dae0a",
+      "supplementalReview": {
+        "previousFullReview": {
+          "reviewedAt": "2026-12-01",
+          "translationHash": "945b252e5fcbf6a77de23b37d56a666fa24bfa280bd35ec9cd2e8c911038914d"
+        },
+        "reviewedAt": "2026-12-15",
+        "reviewer": "Codex (AI)",
+        "scope": "Restored the LaTeX command \\approx 39; checked the surrounding formula against the source and rendered all 13 editions locally.",
+        "browserReport": "docs/translation-review/post/cryogenics-superconducting-magnets-technology/browser-report-supplement-20261215.json",
+        "repairReport": "docs/translation-review/control-character-repairs-20261215.json"
+      }
+    },
+    "post/cryogenics-superconducting-magnets-technology/index.zh-cn.md": {
+      "translationHash": "16631e762a865f87a1c48549dfdd59d2b99d2f0812fc7edeed22c323434c2979",
+      "reviewedAt": "2026-12-15",
+      "reviewKind": "ai",
+      "reviewer": "Codex (AI)",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と英語版を基準に第1〜6章・付録A〜Cを通読し、機構・条件・実証段階の意味を照合。確認した過度な一般化や説明不整合を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "極低温、冷凍サイクル、超伝導材料、磁束跳躍、クエンチ、保護回路の用語と記号を原文および各翻訳間で照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "熱力学過程の前提、NbTiフィラメント寸法の比例式、ダンプ回路の電流減衰式とI²t条件を照合し、体積比熱・抵抗率・許容I²tの記号と適用条件を統一。公開HTMLでの数式描画確認はサイトビルド後に行う。 2026-12-15 follow-up restored \\approx 39 and verified local rendering."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "本文に実行可能コードブロックはない。式とMarkdown記法は別項目で確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "13版の参考資料23件のURL集合と配置を照合し、新規CERNヘリウム液化資料を全版へ追加。根拠資料の内容を確認したが、全URLの到達性の網羅的確認はサイト公開前検査に残す。"
+        }
+      },
+      "summary": "日本語原文および英語版と全節を照合し、確認された翻訳・技術説明の不備を修正した。図・コードの実行/描画確認や公開後確認は未実施。",
+      "limitations": [
+        "AI校閲であり、各翻訳のネイティブ話者による独立校閲は未実施。",
+        "参照URL集合と本文のリンク先は照合したが、23 URLすべての到達性を個別に再検証したわけではない。",
+        "数式は原文・翻訳間で記号と前提を確認したが、公開HTML上でのレンダリング確認はサイト全体ビルド後に実施する。"
+      ],
+      "source": "post/cryogenics-superconducting-magnets-technology/index.md",
+      "sourceHash": "fd8f62778653a00df76cfe71729440132f49712de74aef918b67505f6e9dae0a",
+      "supplementalReview": {
+        "previousFullReview": {
+          "reviewedAt": "2026-12-01",
+          "translationHash": "11caf079509591888407b9cf5368505e5bd5b99e927e25945b5a957fa0bfe506"
+        },
+        "reviewedAt": "2026-12-15",
+        "reviewer": "Codex (AI)",
+        "scope": "Restored the LaTeX command \\approx 39; checked the surrounding formula against the source and rendered all 13 editions locally.",
+        "browserReport": "docs/translation-review/post/cryogenics-superconducting-magnets-technology/browser-report-supplement-20261215.json",
+        "repairReport": "docs/translation-review/control-character-repairs-20261215.json"
+      }
+    },
+    "post/cryogenics-superconducting-magnets-technology/index.zh-tw.md": {
+      "translationHash": "8ff84de25f270648c7486bdb49fd1fb07ca554ccc424898bbeec7624ea6d7f05",
+      "reviewedAt": "2026-12-15",
+      "reviewKind": "ai",
+      "reviewer": "Codex (AI)",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と英語版を基準に第1〜6章・付録A〜Cを通読し、機構・条件・実証段階の意味を照合。確認した過度な一般化や説明不整合を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "極低温、冷凍サイクル、超伝導材料、磁束跳躍、クエンチ、保護回路の用語と記号を原文および各翻訳間で照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "熱力学過程の前提、NbTiフィラメント寸法の比例式、ダンプ回路の電流減衰式とI²t条件を照合し、体積比熱・抵抗率・許容I²tの記号と適用条件を統一。公開HTMLでの数式描画確認はサイトビルド後に行う。 2026-12-15 follow-up restored \\approx 39 and verified local rendering."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "本文に実行可能コードブロックはない。式とMarkdown記法は別項目で確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "13版の参考資料23件のURL集合と配置を照合し、新規CERNヘリウム液化資料を全版へ追加。根拠資料の内容を確認したが、全URLの到達性の網羅的確認はサイト公開前検査に残す。"
+        }
+      },
+      "summary": "日本語原文および英語版と全節を照合し、確認された翻訳・技術説明の不備を修正した。図・コードの実行/描画確認や公開後確認は未実施。",
+      "limitations": [
+        "AI校閲であり、各翻訳のネイティブ話者による独立校閲は未実施。",
+        "参照URL集合と本文のリンク先は照合したが、23 URLすべての到達性を個別に再検証したわけではない。",
+        "数式は原文・翻訳間で記号と前提を確認したが、公開HTML上でのレンダリング確認はサイト全体ビルド後に実施する。"
+      ],
+      "source": "post/cryogenics-superconducting-magnets-technology/index.md",
+      "sourceHash": "fd8f62778653a00df76cfe71729440132f49712de74aef918b67505f6e9dae0a",
+      "supplementalReview": {
+        "previousFullReview": {
+          "reviewedAt": "2026-12-01",
+          "translationHash": "dcf08bd9404dd90ff6a762b8a536bb3cbbd3f7fc0e8af0e741893b090501042b"
+        },
+        "reviewedAt": "2026-12-15",
+        "reviewer": "Codex (AI)",
+        "scope": "Restored the LaTeX command \\approx 39; checked the surrounding formula against the source and rendered all 13 editions locally.",
+        "browserReport": "docs/translation-review/post/cryogenics-superconducting-magnets-technology/browser-report-supplement-20261215.json",
+        "repairReport": "docs/translation-review/control-character-repairs-20261215.json"
+      }
+    }
+  },
+  "limitations": [
+    "AI校閲であり、各翻訳のネイティブ話者による独立校閲は未実施。",
+    "参照URL集合と本文のリンク先は照合したが、23 URLすべての到達性を個別に再検証したわけではない。",
+    "数式は原文・翻訳間で記号と前提を確認したが、公開HTML上でのレンダリング確認はサイト全体ビルド後に実施する。"
+  ]
+}

@@ -1,0 +1,467 @@
+{
+  "version": 1,
+  "article": "post/docker-container-namespace-cgroups-layers",
+  "source": "post/docker-container-namespace-cgroups-layers/index.md",
+  "sourceHash": "069e096884d171371045195d264038d011a7b1dc974490a1e712a7cd376c0ed7",
+  "reviewedAt": "2026-12-12",
+  "reviewer": "Codex (AI)",
+  "reviewKind": "ai",
+  "reviews": {
+    "post/docker-container-namespace-cgroups-layers/index.ar.md": {
+      "source": "post/docker-container-namespace-cgroups-layers/index.md",
+      "sourceHash": "069e096884d171371045195d264038d011a7b1dc974490a1e712a7cd376c0ed7",
+      "translationHash": "eb97a76af944462b95c774e7e2b6442d8353b25956ce6ed0b5c8b6ae874319a4",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation against the Japanese source through all 10 H2 sections and 17 H3 subsections. Corrected technical overclaims and omissions about VM/container security boundaries, namespace coverage and visibility, cgroup controller behavior, OverlayFS/storage backends and copy-up, Dockerfile layers, bridge networking, distroless security, and Kubernetes scheduling. Harmonized the Portuguese edition and corrected the French scheduler explanation."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized use of namespace types, PID/proc, mount and root filesystem, cgroups v1/v2 controller names (blkio/io), image and writable layers, storage drivers/snapshotters, bridge/veth/NAT, OCI/runtime, and Kubernetes. Diagram terminology and the Portuguese variant were reviewed; code identifiers were preserved."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the complete bin-packing model and all variables, summations, capacity constraints, assignment constraint, and binary domains x_ij,y_j ∈ {0,1} in every language. All 12 translation equations match the Japanese source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the unshare and Docker resource-limit commands, both Dockerfile examples, comments, and five Mermaid diagrams. Code-fence sequence and executable lines match across all 13 editions; diagram topology was checked, including copy-up direction lower→upper. Examples were not executed and Mermaid was not browser-rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all 15 Markdown links per edition with the Japanese source after locale normalization. Each edition now points to the same six internal post routes; every route has a matching localized Markdown target in the repository. Reviewed that technical-source references render in all locales. External URL status and fragments were not exhaustively crawled."
+        }
+      },
+      "summary": "Full AI comparison of this complete localized article against the Japanese source, including prose, headings, factual claims, terminology, the bin-packing equation, executable examples, five diagrams, and all links. Applied confirmed corrections before recording the file hashes.",
+      "limitations": [
+        "Reviewer is Codex (AI); native-speaker proofreading remains outstanding for all 12 translations.",
+        "Executable examples were reviewed but not run. Browser-side Mermaid execution was not checked.",
+        "External links were compared and authoritative references were reviewed, but HTTP status and heading-fragment checks were not exhaustive.",
+        "Only an isolated Hugo build of this article bundle was run. Full-site production build, deployment, and post-publication verification remain pending.",
+        "The build reported existing warnings for absent search/archive layouts, a JSON home layout, and missing Portuguese theme UI strings."
+      ]
+    },
+    "post/docker-container-namespace-cgroups-layers/index.de.md": {
+      "source": "post/docker-container-namespace-cgroups-layers/index.md",
+      "sourceHash": "069e096884d171371045195d264038d011a7b1dc974490a1e712a7cd376c0ed7",
+      "translationHash": "2f74e6b17ee0eb2cf4ff4f1292f82198f9e035e4465d1d11c806757f3cf34cf0",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation against the Japanese source through all 10 H2 sections and 17 H3 subsections. Corrected technical overclaims and omissions about VM/container security boundaries, namespace coverage and visibility, cgroup controller behavior, OverlayFS/storage backends and copy-up, Dockerfile layers, bridge networking, distroless security, and Kubernetes scheduling. Harmonized the Portuguese edition and corrected the French scheduler explanation."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized use of namespace types, PID/proc, mount and root filesystem, cgroups v1/v2 controller names (blkio/io), image and writable layers, storage drivers/snapshotters, bridge/veth/NAT, OCI/runtime, and Kubernetes. Diagram terminology and the Portuguese variant were reviewed; code identifiers were preserved."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the complete bin-packing model and all variables, summations, capacity constraints, assignment constraint, and binary domains x_ij,y_j ∈ {0,1} in every language. All 12 translation equations match the Japanese source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the unshare and Docker resource-limit commands, both Dockerfile examples, comments, and five Mermaid diagrams. Code-fence sequence and executable lines match across all 13 editions; diagram topology was checked, including copy-up direction lower→upper. Examples were not executed and Mermaid was not browser-rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all 15 Markdown links per edition with the Japanese source after locale normalization. Each edition now points to the same six internal post routes; every route has a matching localized Markdown target in the repository. Reviewed that technical-source references render in all locales. External URL status and fragments were not exhaustively crawled."
+        }
+      },
+      "summary": "Full AI comparison of this complete localized article against the Japanese source, including prose, headings, factual claims, terminology, the bin-packing equation, executable examples, five diagrams, and all links. Applied confirmed corrections before recording the file hashes.",
+      "limitations": [
+        "Reviewer is Codex (AI); native-speaker proofreading remains outstanding for all 12 translations.",
+        "Executable examples were reviewed but not run. Browser-side Mermaid execution was not checked.",
+        "External links were compared and authoritative references were reviewed, but HTTP status and heading-fragment checks were not exhaustive.",
+        "Only an isolated Hugo build of this article bundle was run. Full-site production build, deployment, and post-publication verification remain pending.",
+        "The build reported existing warnings for absent search/archive layouts, a JSON home layout, and missing Portuguese theme UI strings."
+      ]
+    },
+    "post/docker-container-namespace-cgroups-layers/index.en.md": {
+      "source": "post/docker-container-namespace-cgroups-layers/index.md",
+      "sourceHash": "069e096884d171371045195d264038d011a7b1dc974490a1e712a7cd376c0ed7",
+      "translationHash": "b585d4aa4c7d774646c940369f8762959c0da3097de6735c42b2b627163d5560",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation against the Japanese source through all 10 H2 sections and 17 H3 subsections. Corrected technical overclaims and omissions about VM/container security boundaries, namespace coverage and visibility, cgroup controller behavior, OverlayFS/storage backends and copy-up, Dockerfile layers, bridge networking, distroless security, and Kubernetes scheduling. Harmonized the Portuguese edition and corrected the French scheduler explanation."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized use of namespace types, PID/proc, mount and root filesystem, cgroups v1/v2 controller names (blkio/io), image and writable layers, storage drivers/snapshotters, bridge/veth/NAT, OCI/runtime, and Kubernetes. Diagram terminology and the Portuguese variant were reviewed; code identifiers were preserved."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the complete bin-packing model and all variables, summations, capacity constraints, assignment constraint, and binary domains x_ij,y_j ∈ {0,1} in every language. All 12 translation equations match the Japanese source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the unshare and Docker resource-limit commands, both Dockerfile examples, comments, and five Mermaid diagrams. Code-fence sequence and executable lines match across all 13 editions; diagram topology was checked, including copy-up direction lower→upper. Examples were not executed and Mermaid was not browser-rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all 15 Markdown links per edition with the Japanese source after locale normalization. Each edition now points to the same six internal post routes; every route has a matching localized Markdown target in the repository. Reviewed that technical-source references render in all locales. External URL status and fragments were not exhaustively crawled."
+        }
+      },
+      "summary": "Full AI comparison of this complete localized article against the Japanese source, including prose, headings, factual claims, terminology, the bin-packing equation, executable examples, five diagrams, and all links. Applied confirmed corrections before recording the file hashes.",
+      "limitations": [
+        "Reviewer is Codex (AI); native-speaker proofreading remains outstanding for all 12 translations.",
+        "Executable examples were reviewed but not run. Browser-side Mermaid execution was not checked.",
+        "External links were compared and authoritative references were reviewed, but HTTP status and heading-fragment checks were not exhaustive.",
+        "Only an isolated Hugo build of this article bundle was run. Full-site production build, deployment, and post-publication verification remain pending.",
+        "The build reported existing warnings for absent search/archive layouts, a JSON home layout, and missing Portuguese theme UI strings."
+      ]
+    },
+    "post/docker-container-namespace-cgroups-layers/index.es.md": {
+      "source": "post/docker-container-namespace-cgroups-layers/index.md",
+      "sourceHash": "069e096884d171371045195d264038d011a7b1dc974490a1e712a7cd376c0ed7",
+      "translationHash": "b41b9d33404945e50df847aa09e435fcef06717efe3996bbee22ac37a0685775",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation against the Japanese source through all 10 H2 sections and 17 H3 subsections. Corrected technical overclaims and omissions about VM/container security boundaries, namespace coverage and visibility, cgroup controller behavior, OverlayFS/storage backends and copy-up, Dockerfile layers, bridge networking, distroless security, and Kubernetes scheduling. Harmonized the Portuguese edition and corrected the French scheduler explanation."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized use of namespace types, PID/proc, mount and root filesystem, cgroups v1/v2 controller names (blkio/io), image and writable layers, storage drivers/snapshotters, bridge/veth/NAT, OCI/runtime, and Kubernetes. Diagram terminology and the Portuguese variant were reviewed; code identifiers were preserved."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the complete bin-packing model and all variables, summations, capacity constraints, assignment constraint, and binary domains x_ij,y_j ∈ {0,1} in every language. All 12 translation equations match the Japanese source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the unshare and Docker resource-limit commands, both Dockerfile examples, comments, and five Mermaid diagrams. Code-fence sequence and executable lines match across all 13 editions; diagram topology was checked, including copy-up direction lower→upper. Examples were not executed and Mermaid was not browser-rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all 15 Markdown links per edition with the Japanese source after locale normalization. Each edition now points to the same six internal post routes; every route has a matching localized Markdown target in the repository. Reviewed that technical-source references render in all locales. External URL status and fragments were not exhaustively crawled."
+        }
+      },
+      "summary": "Full AI comparison of this complete localized article against the Japanese source, including prose, headings, factual claims, terminology, the bin-packing equation, executable examples, five diagrams, and all links. Applied confirmed corrections before recording the file hashes.",
+      "limitations": [
+        "Reviewer is Codex (AI); native-speaker proofreading remains outstanding for all 12 translations.",
+        "Executable examples were reviewed but not run. Browser-side Mermaid execution was not checked.",
+        "External links were compared and authoritative references were reviewed, but HTTP status and heading-fragment checks were not exhaustive.",
+        "Only an isolated Hugo build of this article bundle was run. Full-site production build, deployment, and post-publication verification remain pending.",
+        "The build reported existing warnings for absent search/archive layouts, a JSON home layout, and missing Portuguese theme UI strings."
+      ]
+    },
+    "post/docker-container-namespace-cgroups-layers/index.fr.md": {
+      "source": "post/docker-container-namespace-cgroups-layers/index.md",
+      "sourceHash": "069e096884d171371045195d264038d011a7b1dc974490a1e712a7cd376c0ed7",
+      "translationHash": "7bfefd47fd4f1017e2628f91107f6ff1c290c0ab3c3c3572c8764f2c8d621897",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation against the Japanese source through all 10 H2 sections and 17 H3 subsections. Corrected technical overclaims and omissions about VM/container security boundaries, namespace coverage and visibility, cgroup controller behavior, OverlayFS/storage backends and copy-up, Dockerfile layers, bridge networking, distroless security, and Kubernetes scheduling. Harmonized the Portuguese edition and corrected the French scheduler explanation."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized use of namespace types, PID/proc, mount and root filesystem, cgroups v1/v2 controller names (blkio/io), image and writable layers, storage drivers/snapshotters, bridge/veth/NAT, OCI/runtime, and Kubernetes. Diagram terminology and the Portuguese variant were reviewed; code identifiers were preserved."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the complete bin-packing model and all variables, summations, capacity constraints, assignment constraint, and binary domains x_ij,y_j ∈ {0,1} in every language. All 12 translation equations match the Japanese source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the unshare and Docker resource-limit commands, both Dockerfile examples, comments, and five Mermaid diagrams. Code-fence sequence and executable lines match across all 13 editions; diagram topology was checked, including copy-up direction lower→upper. Examples were not executed and Mermaid was not browser-rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all 15 Markdown links per edition with the Japanese source after locale normalization. Each edition now points to the same six internal post routes; every route has a matching localized Markdown target in the repository. Reviewed that technical-source references render in all locales. External URL status and fragments were not exhaustively crawled."
+        }
+      },
+      "summary": "Full AI comparison of this complete localized article against the Japanese source, including prose, headings, factual claims, terminology, the bin-packing equation, executable examples, five diagrams, and all links. Applied confirmed corrections before recording the file hashes.",
+      "limitations": [
+        "Reviewer is Codex (AI); native-speaker proofreading remains outstanding for all 12 translations.",
+        "Executable examples were reviewed but not run. Browser-side Mermaid execution was not checked.",
+        "External links were compared and authoritative references were reviewed, but HTTP status and heading-fragment checks were not exhaustive.",
+        "Only an isolated Hugo build of this article bundle was run. Full-site production build, deployment, and post-publication verification remain pending.",
+        "The build reported existing warnings for absent search/archive layouts, a JSON home layout, and missing Portuguese theme UI strings."
+      ]
+    },
+    "post/docker-container-namespace-cgroups-layers/index.hi.md": {
+      "source": "post/docker-container-namespace-cgroups-layers/index.md",
+      "sourceHash": "069e096884d171371045195d264038d011a7b1dc974490a1e712a7cd376c0ed7",
+      "translationHash": "9cbb301dd05a64ec715f41e444aa8bc4cb470535493ce6064ddac0a61aca2995",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation against the Japanese source through all 10 H2 sections and 17 H3 subsections. Corrected technical overclaims and omissions about VM/container security boundaries, namespace coverage and visibility, cgroup controller behavior, OverlayFS/storage backends and copy-up, Dockerfile layers, bridge networking, distroless security, and Kubernetes scheduling. Harmonized the Portuguese edition and corrected the French scheduler explanation."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized use of namespace types, PID/proc, mount and root filesystem, cgroups v1/v2 controller names (blkio/io), image and writable layers, storage drivers/snapshotters, bridge/veth/NAT, OCI/runtime, and Kubernetes. Diagram terminology and the Portuguese variant were reviewed; code identifiers were preserved."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the complete bin-packing model and all variables, summations, capacity constraints, assignment constraint, and binary domains x_ij,y_j ∈ {0,1} in every language. All 12 translation equations match the Japanese source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the unshare and Docker resource-limit commands, both Dockerfile examples, comments, and five Mermaid diagrams. Code-fence sequence and executable lines match across all 13 editions; diagram topology was checked, including copy-up direction lower→upper. Examples were not executed and Mermaid was not browser-rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all 15 Markdown links per edition with the Japanese source after locale normalization. Each edition now points to the same six internal post routes; every route has a matching localized Markdown target in the repository. Reviewed that technical-source references render in all locales. External URL status and fragments were not exhaustively crawled."
+        }
+      },
+      "summary": "Full AI comparison of this complete localized article against the Japanese source, including prose, headings, factual claims, terminology, the bin-packing equation, executable examples, five diagrams, and all links. Applied confirmed corrections before recording the file hashes.",
+      "limitations": [
+        "Reviewer is Codex (AI); native-speaker proofreading remains outstanding for all 12 translations.",
+        "Executable examples were reviewed but not run. Browser-side Mermaid execution was not checked.",
+        "External links were compared and authoritative references were reviewed, but HTTP status and heading-fragment checks were not exhaustive.",
+        "Only an isolated Hugo build of this article bundle was run. Full-site production build, deployment, and post-publication verification remain pending.",
+        "The build reported existing warnings for absent search/archive layouts, a JSON home layout, and missing Portuguese theme UI strings."
+      ]
+    },
+    "post/docker-container-namespace-cgroups-layers/index.id.md": {
+      "source": "post/docker-container-namespace-cgroups-layers/index.md",
+      "sourceHash": "069e096884d171371045195d264038d011a7b1dc974490a1e712a7cd376c0ed7",
+      "translationHash": "14a7333b9f47657220e2f68849f403d5ee0095f6a1d773ba7c73343a6414b82f",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation against the Japanese source through all 10 H2 sections and 17 H3 subsections. Corrected technical overclaims and omissions about VM/container security boundaries, namespace coverage and visibility, cgroup controller behavior, OverlayFS/storage backends and copy-up, Dockerfile layers, bridge networking, distroless security, and Kubernetes scheduling. Harmonized the Portuguese edition and corrected the French scheduler explanation."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized use of namespace types, PID/proc, mount and root filesystem, cgroups v1/v2 controller names (blkio/io), image and writable layers, storage drivers/snapshotters, bridge/veth/NAT, OCI/runtime, and Kubernetes. Diagram terminology and the Portuguese variant were reviewed; code identifiers were preserved."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the complete bin-packing model and all variables, summations, capacity constraints, assignment constraint, and binary domains x_ij,y_j ∈ {0,1} in every language. All 12 translation equations match the Japanese source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the unshare and Docker resource-limit commands, both Dockerfile examples, comments, and five Mermaid diagrams. Code-fence sequence and executable lines match across all 13 editions; diagram topology was checked, including copy-up direction lower→upper. Examples were not executed and Mermaid was not browser-rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all 15 Markdown links per edition with the Japanese source after locale normalization. Each edition now points to the same six internal post routes; every route has a matching localized Markdown target in the repository. Reviewed that technical-source references render in all locales. External URL status and fragments were not exhaustively crawled."
+        }
+      },
+      "summary": "Full AI comparison of this complete localized article against the Japanese source, including prose, headings, factual claims, terminology, the bin-packing equation, executable examples, five diagrams, and all links. Applied confirmed corrections before recording the file hashes.",
+      "limitations": [
+        "Reviewer is Codex (AI); native-speaker proofreading remains outstanding for all 12 translations.",
+        "Executable examples were reviewed but not run. Browser-side Mermaid execution was not checked.",
+        "External links were compared and authoritative references were reviewed, but HTTP status and heading-fragment checks were not exhaustive.",
+        "Only an isolated Hugo build of this article bundle was run. Full-site production build, deployment, and post-publication verification remain pending.",
+        "The build reported existing warnings for absent search/archive layouts, a JSON home layout, and missing Portuguese theme UI strings."
+      ]
+    },
+    "post/docker-container-namespace-cgroups-layers/index.ko.md": {
+      "source": "post/docker-container-namespace-cgroups-layers/index.md",
+      "sourceHash": "069e096884d171371045195d264038d011a7b1dc974490a1e712a7cd376c0ed7",
+      "translationHash": "21549ddfda404473645dd9f388e441f24bbe106a39e87959756b5fea68eff016",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation against the Japanese source through all 10 H2 sections and 17 H3 subsections. Corrected technical overclaims and omissions about VM/container security boundaries, namespace coverage and visibility, cgroup controller behavior, OverlayFS/storage backends and copy-up, Dockerfile layers, bridge networking, distroless security, and Kubernetes scheduling. Harmonized the Portuguese edition and corrected the French scheduler explanation."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized use of namespace types, PID/proc, mount and root filesystem, cgroups v1/v2 controller names (blkio/io), image and writable layers, storage drivers/snapshotters, bridge/veth/NAT, OCI/runtime, and Kubernetes. Diagram terminology and the Portuguese variant were reviewed; code identifiers were preserved."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the complete bin-packing model and all variables, summations, capacity constraints, assignment constraint, and binary domains x_ij,y_j ∈ {0,1} in every language. All 12 translation equations match the Japanese source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the unshare and Docker resource-limit commands, both Dockerfile examples, comments, and five Mermaid diagrams. Code-fence sequence and executable lines match across all 13 editions; diagram topology was checked, including copy-up direction lower→upper. Examples were not executed and Mermaid was not browser-rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all 15 Markdown links per edition with the Japanese source after locale normalization. Each edition now points to the same six internal post routes; every route has a matching localized Markdown target in the repository. Reviewed that technical-source references render in all locales. External URL status and fragments were not exhaustively crawled."
+        }
+      },
+      "summary": "Full AI comparison of this complete localized article against the Japanese source, including prose, headings, factual claims, terminology, the bin-packing equation, executable examples, five diagrams, and all links. Applied confirmed corrections before recording the file hashes.",
+      "limitations": [
+        "Reviewer is Codex (AI); native-speaker proofreading remains outstanding for all 12 translations.",
+        "Executable examples were reviewed but not run. Browser-side Mermaid execution was not checked.",
+        "External links were compared and authoritative references were reviewed, but HTTP status and heading-fragment checks were not exhaustive.",
+        "Only an isolated Hugo build of this article bundle was run. Full-site production build, deployment, and post-publication verification remain pending.",
+        "The build reported existing warnings for absent search/archive layouts, a JSON home layout, and missing Portuguese theme UI strings."
+      ]
+    },
+    "post/docker-container-namespace-cgroups-layers/index.pt.md": {
+      "source": "post/docker-container-namespace-cgroups-layers/index.md",
+      "sourceHash": "069e096884d171371045195d264038d011a7b1dc974490a1e712a7cd376c0ed7",
+      "translationHash": "f5c772e7aa1ac6a3e829a0ff062e49686737ba0e03ca768bc4d79f6dabf096f7",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation against the Japanese source through all 10 H2 sections and 17 H3 subsections. Corrected technical overclaims and omissions about VM/container security boundaries, namespace coverage and visibility, cgroup controller behavior, OverlayFS/storage backends and copy-up, Dockerfile layers, bridge networking, distroless security, and Kubernetes scheduling. Harmonized the Portuguese edition and corrected the French scheduler explanation."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized use of namespace types, PID/proc, mount and root filesystem, cgroups v1/v2 controller names (blkio/io), image and writable layers, storage drivers/snapshotters, bridge/veth/NAT, OCI/runtime, and Kubernetes. Diagram terminology and the Portuguese variant were reviewed; code identifiers were preserved."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the complete bin-packing model and all variables, summations, capacity constraints, assignment constraint, and binary domains x_ij,y_j ∈ {0,1} in every language. All 12 translation equations match the Japanese source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the unshare and Docker resource-limit commands, both Dockerfile examples, comments, and five Mermaid diagrams. Code-fence sequence and executable lines match across all 13 editions; diagram topology was checked, including copy-up direction lower→upper. Examples were not executed and Mermaid was not browser-rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all 15 Markdown links per edition with the Japanese source after locale normalization. Each edition now points to the same six internal post routes; every route has a matching localized Markdown target in the repository. Reviewed that technical-source references render in all locales. External URL status and fragments were not exhaustively crawled."
+        }
+      },
+      "summary": "Full AI comparison of this complete localized article against the Japanese source, including prose, headings, factual claims, terminology, the bin-packing equation, executable examples, five diagrams, and all links. Applied confirmed corrections before recording the file hashes.",
+      "limitations": [
+        "Reviewer is Codex (AI); native-speaker proofreading remains outstanding for all 12 translations.",
+        "Executable examples were reviewed but not run. Browser-side Mermaid execution was not checked.",
+        "External links were compared and authoritative references were reviewed, but HTTP status and heading-fragment checks were not exhaustive.",
+        "Only an isolated Hugo build of this article bundle was run. Full-site production build, deployment, and post-publication verification remain pending.",
+        "The build reported existing warnings for absent search/archive layouts, a JSON home layout, and missing Portuguese theme UI strings."
+      ]
+    },
+    "post/docker-container-namespace-cgroups-layers/index.ru.md": {
+      "source": "post/docker-container-namespace-cgroups-layers/index.md",
+      "sourceHash": "069e096884d171371045195d264038d011a7b1dc974490a1e712a7cd376c0ed7",
+      "translationHash": "224cdddc7214edabf92ec7a5be9c18f4c119690cc68baf32da2f8c2571c696cb",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation against the Japanese source through all 10 H2 sections and 17 H3 subsections. Corrected technical overclaims and omissions about VM/container security boundaries, namespace coverage and visibility, cgroup controller behavior, OverlayFS/storage backends and copy-up, Dockerfile layers, bridge networking, distroless security, and Kubernetes scheduling. Harmonized the Portuguese edition and corrected the French scheduler explanation."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized use of namespace types, PID/proc, mount and root filesystem, cgroups v1/v2 controller names (blkio/io), image and writable layers, storage drivers/snapshotters, bridge/veth/NAT, OCI/runtime, and Kubernetes. Diagram terminology and the Portuguese variant were reviewed; code identifiers were preserved."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the complete bin-packing model and all variables, summations, capacity constraints, assignment constraint, and binary domains x_ij,y_j ∈ {0,1} in every language. All 12 translation equations match the Japanese source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the unshare and Docker resource-limit commands, both Dockerfile examples, comments, and five Mermaid diagrams. Code-fence sequence and executable lines match across all 13 editions; diagram topology was checked, including copy-up direction lower→upper. Examples were not executed and Mermaid was not browser-rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all 15 Markdown links per edition with the Japanese source after locale normalization. Each edition now points to the same six internal post routes; every route has a matching localized Markdown target in the repository. Reviewed that technical-source references render in all locales. External URL status and fragments were not exhaustively crawled."
+        }
+      },
+      "summary": "Full AI comparison of this complete localized article against the Japanese source, including prose, headings, factual claims, terminology, the bin-packing equation, executable examples, five diagrams, and all links. Applied confirmed corrections before recording the file hashes.",
+      "limitations": [
+        "Reviewer is Codex (AI); native-speaker proofreading remains outstanding for all 12 translations.",
+        "Executable examples were reviewed but not run. Browser-side Mermaid execution was not checked.",
+        "External links were compared and authoritative references were reviewed, but HTTP status and heading-fragment checks were not exhaustive.",
+        "Only an isolated Hugo build of this article bundle was run. Full-site production build, deployment, and post-publication verification remain pending.",
+        "The build reported existing warnings for absent search/archive layouts, a JSON home layout, and missing Portuguese theme UI strings."
+      ]
+    },
+    "post/docker-container-namespace-cgroups-layers/index.zh-cn.md": {
+      "source": "post/docker-container-namespace-cgroups-layers/index.md",
+      "sourceHash": "069e096884d171371045195d264038d011a7b1dc974490a1e712a7cd376c0ed7",
+      "translationHash": "1864853927a24ee792bbd39045f153e280c3c530fdb908708a16c3b87e7c0c34",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation against the Japanese source through all 10 H2 sections and 17 H3 subsections. Corrected technical overclaims and omissions about VM/container security boundaries, namespace coverage and visibility, cgroup controller behavior, OverlayFS/storage backends and copy-up, Dockerfile layers, bridge networking, distroless security, and Kubernetes scheduling. Harmonized the Portuguese edition and corrected the French scheduler explanation."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized use of namespace types, PID/proc, mount and root filesystem, cgroups v1/v2 controller names (blkio/io), image and writable layers, storage drivers/snapshotters, bridge/veth/NAT, OCI/runtime, and Kubernetes. Diagram terminology and the Portuguese variant were reviewed; code identifiers were preserved."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the complete bin-packing model and all variables, summations, capacity constraints, assignment constraint, and binary domains x_ij,y_j ∈ {0,1} in every language. All 12 translation equations match the Japanese source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the unshare and Docker resource-limit commands, both Dockerfile examples, comments, and five Mermaid diagrams. Code-fence sequence and executable lines match across all 13 editions; diagram topology was checked, including copy-up direction lower→upper. Examples were not executed and Mermaid was not browser-rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all 15 Markdown links per edition with the Japanese source after locale normalization. Each edition now points to the same six internal post routes; every route has a matching localized Markdown target in the repository. Reviewed that technical-source references render in all locales. External URL status and fragments were not exhaustively crawled."
+        }
+      },
+      "summary": "Full AI comparison of this complete localized article against the Japanese source, including prose, headings, factual claims, terminology, the bin-packing equation, executable examples, five diagrams, and all links. Applied confirmed corrections before recording the file hashes.",
+      "limitations": [
+        "Reviewer is Codex (AI); native-speaker proofreading remains outstanding for all 12 translations.",
+        "Executable examples were reviewed but not run. Browser-side Mermaid execution was not checked.",
+        "External links were compared and authoritative references were reviewed, but HTTP status and heading-fragment checks were not exhaustive.",
+        "Only an isolated Hugo build of this article bundle was run. Full-site production build, deployment, and post-publication verification remain pending.",
+        "The build reported existing warnings for absent search/archive layouts, a JSON home layout, and missing Portuguese theme UI strings."
+      ]
+    },
+    "post/docker-container-namespace-cgroups-layers/index.zh-tw.md": {
+      "source": "post/docker-container-namespace-cgroups-layers/index.md",
+      "sourceHash": "069e096884d171371045195d264038d011a7b1dc974490a1e712a7cd376c0ed7",
+      "translationHash": "cd6f32944f4cf0818508af963f4726d99c9d736ed996549a61cc9b57042d101f",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation against the Japanese source through all 10 H2 sections and 17 H3 subsections. Corrected technical overclaims and omissions about VM/container security boundaries, namespace coverage and visibility, cgroup controller behavior, OverlayFS/storage backends and copy-up, Dockerfile layers, bridge networking, distroless security, and Kubernetes scheduling. Harmonized the Portuguese edition and corrected the French scheduler explanation."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized use of namespace types, PID/proc, mount and root filesystem, cgroups v1/v2 controller names (blkio/io), image and writable layers, storage drivers/snapshotters, bridge/veth/NAT, OCI/runtime, and Kubernetes. Diagram terminology and the Portuguese variant were reviewed; code identifiers were preserved."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the complete bin-packing model and all variables, summations, capacity constraints, assignment constraint, and binary domains x_ij,y_j ∈ {0,1} in every language. All 12 translation equations match the Japanese source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the unshare and Docker resource-limit commands, both Dockerfile examples, comments, and five Mermaid diagrams. Code-fence sequence and executable lines match across all 13 editions; diagram topology was checked, including copy-up direction lower→upper. Examples were not executed and Mermaid was not browser-rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all 15 Markdown links per edition with the Japanese source after locale normalization. Each edition now points to the same six internal post routes; every route has a matching localized Markdown target in the repository. Reviewed that technical-source references render in all locales. External URL status and fragments were not exhaustively crawled."
+        }
+      },
+      "summary": "Full AI comparison of this complete localized article against the Japanese source, including prose, headings, factual claims, terminology, the bin-packing equation, executable examples, five diagrams, and all links. Applied confirmed corrections before recording the file hashes.",
+      "limitations": [
+        "Reviewer is Codex (AI); native-speaker proofreading remains outstanding for all 12 translations.",
+        "Executable examples were reviewed but not run. Browser-side Mermaid execution was not checked.",
+        "External links were compared and authoritative references were reviewed, but HTTP status and heading-fragment checks were not exhaustive.",
+        "Only an isolated Hugo build of this article bundle was run. Full-site production build, deployment, and post-publication verification remain pending.",
+        "The build reported existing warnings for absent search/archive layouts, a JSON home layout, and missing Portuguese theme UI strings."
+      ]
+    }
+  }
+}

@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/physics-relativity/index.ar.md": {
+      "source": "post/physics-relativity/index.md",
+      "sourceHash": "b9a67fd20d63bd9b320ca7886a42fd5ed83437419c3b58eec0243a77619ef428",
+      "translationHash": "2f896843e150f4bb0e0cec7332082f9747865d786c8e8dee1650c182019cd1c1",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の慣性系、同時性、固有時、重力の局所的な等価性、観測とGPSを照合。重力波の検出年と発表年を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "静止エネルギー、測地線、潮汐効果、宇宙定数と量子重力の各言語の説明を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "時間の遅れ、長さの収縮、静止エネルギー、アインシュタイン方程式の4式と記号を照合。GPSの −7、+45、+38 は概数。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。Mermaid図のラベルと構文、4式のKaTeX描画を13版で検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NASAとLIGOの資料4 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "E=mc²を静止エネルギーとして明示。等価原理の局所性、潮汐効果、GPS補正、重力波観測の日付を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と相対論の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/physics-relativity/index.de.md": {
+      "source": "post/physics-relativity/index.md",
+      "sourceHash": "b9a67fd20d63bd9b320ca7886a42fd5ed83437419c3b58eec0243a77619ef428",
+      "translationHash": "b51759ced6fc8f64c578f629a77869db518e2593dff9fff2cf9cd120958e1c83",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の慣性系、同時性、固有時、重力の局所的な等価性、観測とGPSを照合。重力波の検出年と発表年を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "静止エネルギー、測地線、潮汐効果、宇宙定数と量子重力の各言語の説明を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "時間の遅れ、長さの収縮、静止エネルギー、アインシュタイン方程式の4式と記号を照合。GPSの −7、+45、+38 は概数。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。Mermaid図のラベルと構文、4式のKaTeX描画を13版で検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NASAとLIGOの資料4 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "E=mc²を静止エネルギーとして明示。等価原理の局所性、潮汐効果、GPS補正、重力波観測の日付を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と相対論の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/physics-relativity/index.en.md": {
+      "source": "post/physics-relativity/index.md",
+      "sourceHash": "b9a67fd20d63bd9b320ca7886a42fd5ed83437419c3b58eec0243a77619ef428",
+      "translationHash": "b9212ef2fa99bddf285a025284e4159fa148ac0dbed4662fa95eaf3b831ca873",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の慣性系、同時性、固有時、重力の局所的な等価性、観測とGPSを照合。重力波の検出年と発表年を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "静止エネルギー、測地線、潮汐効果、宇宙定数と量子重力の各言語の説明を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "時間の遅れ、長さの収縮、静止エネルギー、アインシュタイン方程式の4式と記号を照合。GPSの −7、+45、+38 は概数。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。Mermaid図のラベルと構文、4式のKaTeX描画を13版で検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NASAとLIGOの資料4 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "E=mc²を静止エネルギーとして明示。等価原理の局所性、潮汐効果、GPS補正、重力波観測の日付を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と相対論の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/physics-relativity/index.es.md": {
+      "source": "post/physics-relativity/index.md",
+      "sourceHash": "b9a67fd20d63bd9b320ca7886a42fd5ed83437419c3b58eec0243a77619ef428",
+      "translationHash": "b6e6d4ecce3d12edac2c33282bf5f7996635e4a9f508fdd4c6ab17e4063166f5",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の慣性系、同時性、固有時、重力の局所的な等価性、観測とGPSを照合。重力波の検出年と発表年を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "静止エネルギー、測地線、潮汐効果、宇宙定数と量子重力の各言語の説明を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "時間の遅れ、長さの収縮、静止エネルギー、アインシュタイン方程式の4式と記号を照合。GPSの −7、+45、+38 は概数。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。Mermaid図のラベルと構文、4式のKaTeX描画を13版で検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NASAとLIGOの資料4 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "E=mc²を静止エネルギーとして明示。等価原理の局所性、潮汐効果、GPS補正、重力波観測の日付を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と相対論の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/physics-relativity/index.fr.md": {
+      "source": "post/physics-relativity/index.md",
+      "sourceHash": "b9a67fd20d63bd9b320ca7886a42fd5ed83437419c3b58eec0243a77619ef428",
+      "translationHash": "af54b372a7a5adee3747d5737a8521bd38c53bf26b2ea7a537b89ab84250a849",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の慣性系、同時性、固有時、重力の局所的な等価性、観測とGPSを照合。重力波の検出年と発表年を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "静止エネルギー、測地線、潮汐効果、宇宙定数と量子重力の各言語の説明を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "時間の遅れ、長さの収縮、静止エネルギー、アインシュタイン方程式の4式と記号を照合。GPSの −7、+45、+38 は概数。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。Mermaid図のラベルと構文、4式のKaTeX描画を13版で検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NASAとLIGOの資料4 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "E=mc²を静止エネルギーとして明示。等価原理の局所性、潮汐効果、GPS補正、重力波観測の日付を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と相対論の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/physics-relativity/index.hi.md": {
+      "source": "post/physics-relativity/index.md",
+      "sourceHash": "b9a67fd20d63bd9b320ca7886a42fd5ed83437419c3b58eec0243a77619ef428",
+      "translationHash": "5c63fd53b68d12cafba2ef52abc723f7d39761cd53353a04a614b356a502f298",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の慣性系、同時性、固有時、重力の局所的な等価性、観測とGPSを照合。重力波の検出年と発表年を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "静止エネルギー、測地線、潮汐効果、宇宙定数と量子重力の各言語の説明を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "時間の遅れ、長さの収縮、静止エネルギー、アインシュタイン方程式の4式と記号を照合。GPSの −7、+45、+38 は概数。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。Mermaid図のラベルと構文、4式のKaTeX描画を13版で検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NASAとLIGOの資料4 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "E=mc²を静止エネルギーとして明示。等価原理の局所性、潮汐効果、GPS補正、重力波観測の日付を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と相対論の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/physics-relativity/index.id.md": {
+      "source": "post/physics-relativity/index.md",
+      "sourceHash": "b9a67fd20d63bd9b320ca7886a42fd5ed83437419c3b58eec0243a77619ef428",
+      "translationHash": "8c9d38f39116dbd5f78f285a33d124ee845fa36d37638f238bea63daa41c3b4e",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の慣性系、同時性、固有時、重力の局所的な等価性、観測とGPSを照合。重力波の検出年と発表年を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "静止エネルギー、測地線、潮汐効果、宇宙定数と量子重力の各言語の説明を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "時間の遅れ、長さの収縮、静止エネルギー、アインシュタイン方程式の4式と記号を照合。GPSの −7、+45、+38 は概数。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。Mermaid図のラベルと構文、4式のKaTeX描画を13版で検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NASAとLIGOの資料4 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "E=mc²を静止エネルギーとして明示。等価原理の局所性、潮汐効果、GPS補正、重力波観測の日付を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と相対論の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/physics-relativity/index.ko.md": {
+      "source": "post/physics-relativity/index.md",
+      "sourceHash": "b9a67fd20d63bd9b320ca7886a42fd5ed83437419c3b58eec0243a77619ef428",
+      "translationHash": "3baa750e5abf30bc15f58c0b21a6ce017c75966fa8b1ddc633bc102c00404e48",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の慣性系、同時性、固有時、重力の局所的な等価性、観測とGPSを照合。重力波の検出年と発表年を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "静止エネルギー、測地線、潮汐効果、宇宙定数と量子重力の各言語の説明を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "時間の遅れ、長さの収縮、静止エネルギー、アインシュタイン方程式の4式と記号を照合。GPSの −7、+45、+38 は概数。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。Mermaid図のラベルと構文、4式のKaTeX描画を13版で検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NASAとLIGOの資料4 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "E=mc²を静止エネルギーとして明示。等価原理の局所性、潮汐効果、GPS補正、重力波観測の日付を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と相対論の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/physics-relativity/index.pt.md": {
+      "source": "post/physics-relativity/index.md",
+      "sourceHash": "b9a67fd20d63bd9b320ca7886a42fd5ed83437419c3b58eec0243a77619ef428",
+      "translationHash": "ff53cf64c5888166f5809a5c4ab3b4456afbd2d5fe69b5806b0f234c860d2af7",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の慣性系、同時性、固有時、重力の局所的な等価性、観測とGPSを照合。重力波の検出年と発表年を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "静止エネルギー、測地線、潮汐効果、宇宙定数と量子重力の各言語の説明を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "時間の遅れ、長さの収縮、静止エネルギー、アインシュタイン方程式の4式と記号を照合。GPSの −7、+45、+38 は概数。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。Mermaid図のラベルと構文、4式のKaTeX描画を13版で検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NASAとLIGOの資料4 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "E=mc²を静止エネルギーとして明示。等価原理の局所性、潮汐効果、GPS補正、重力波観測の日付を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と相対論の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/physics-relativity/index.ru.md": {
+      "source": "post/physics-relativity/index.md",
+      "sourceHash": "b9a67fd20d63bd9b320ca7886a42fd5ed83437419c3b58eec0243a77619ef428",
+      "translationHash": "eeb060fb8197cb6711ad5f47075473ce1269646784c93c28e489086a064fe12f",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の慣性系、同時性、固有時、重力の局所的な等価性、観測とGPSを照合。重力波の検出年と発表年を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "静止エネルギー、測地線、潮汐効果、宇宙定数と量子重力の各言語の説明を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "時間の遅れ、長さの収縮、静止エネルギー、アインシュタイン方程式の4式と記号を照合。GPSの −7、+45、+38 は概数。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。Mermaid図のラベルと構文、4式のKaTeX描画を13版で検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NASAとLIGOの資料4 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "E=mc²を静止エネルギーとして明示。等価原理の局所性、潮汐効果、GPS補正、重力波観測の日付を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と相対論の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/physics-relativity/index.zh-cn.md": {
+      "source": "post/physics-relativity/index.md",
+      "sourceHash": "b9a67fd20d63bd9b320ca7886a42fd5ed83437419c3b58eec0243a77619ef428",
+      "translationHash": "202238e481944efb807a343c5c1f3d45a192c78c6077c9adfe96b6c5e7b25093",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の慣性系、同時性、固有時、重力の局所的な等価性、観測とGPSを照合。重力波の検出年と発表年を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "静止エネルギー、測地線、潮汐効果、宇宙定数と量子重力の各言語の説明を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "時間の遅れ、長さの収縮、静止エネルギー、アインシュタイン方程式の4式と記号を照合。GPSの −7、+45、+38 は概数。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。Mermaid図のラベルと構文、4式のKaTeX描画を13版で検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NASAとLIGOの資料4 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "E=mc²を静止エネルギーとして明示。等価原理の局所性、潮汐効果、GPS補正、重力波観測の日付を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と相対論の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/physics-relativity/index.zh-tw.md": {
+      "source": "post/physics-relativity/index.md",
+      "sourceHash": "b9a67fd20d63bd9b320ca7886a42fd5ed83437419c3b58eec0243a77619ef428",
+      "translationHash": "3a55c3e068b23ae196d489750ea88cc400b524eed19fa15359d55229682d20aa",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の慣性系、同時性、固有時、重力の局所的な等価性、観測とGPSを照合。重力波の検出年と発表年を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "静止エネルギー、測地線、潮汐効果、宇宙定数と量子重力の各言語の説明を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "時間の遅れ、長さの収縮、静止エネルギー、アインシュタイン方程式の4式と記号を照合。GPSの −7、+45、+38 は概数。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。Mermaid図のラベルと構文、4式のKaTeX描画を13版で検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NASAとLIGOの資料4 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "E=mc²を静止エネルギーとして明示。等価原理の局所性、潮汐効果、GPS補正、重力波観測の日付を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と相対論の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    }
+  }
+}

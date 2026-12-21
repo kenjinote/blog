@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/audio-fingerprinting-shazam-constellation-map-blind-source-separation-ica-dsp/index.zh-tw.md": {
+      "source": "post/audio-fingerprinting-shazam-constellation-map-blind-source-separation-ica-dsp/index.ja.md",
+      "sourceHash": "b8d33d4f10136948b6a6e9619ae5fd85d0ebdb64e17c4da29dc40fe3669a6ed5",
+      "translationHash": "c287ed7f21a760471613e50cf8a0d7177fb69af4d6f2a4e54f8cc0d9b0df1243",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared and revised the Traditional Chinese article against Japanese across all chapters. Restored missing section structure, mathematical explanations, a second diagram, conclusion, and the full Python implementation. Corrected overstatements about phase removal, robustness, collision reduction, constant-time retrieval, and guaranteed separation.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Reviewed chapters 1–10 and conclusion, including fingerprint construction, offset voting, BSS/PCA/ICA, convolutional mixtures, permutation alignment, and modern fingerprints. Restored omitted material and qualified claims that implied unconditional robustness or perfect recovery."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Traditional Chinese terms for STFT, Hann window, constellation map, local maxima, anchor-target pairing, inverted index, whitening, kurtosis, negentropy, FastICA, FD-ICA, IVA, and contrastive learning."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all displayed equations and key inline expressions for normalized correlation, STFT, uncertainty versus DFT resolution, local maxima, target-zone constraints, hash packing and shift invariance, offset voting, PCA whitening and rotation degrees of freedom, ICA contrasts/FastICA, and frequency-domain mixtures. Source and translation each have 32 display-equation blocks; notation is simplified in places."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Replaced the incomplete code with the complete source implementation. Static executable Python ASTs match after removing docstrings. Code was not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams and the feature-comparison table. Neither article body contains Markdown hyperlinks."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native Traditional Chinese editor proofread the wording.",
+        "Historical and technical claims were compared to the Japanese source, not independently verified against external primary sources.",
+        "The Python listing was statically compared but not executed; sample output was not verified.",
+        "No deployment or post-publication verification was performed."
+      ]
+    }
+  }
+}

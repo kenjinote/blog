@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/emperor-of-japan-history-tenno-symbolic-system/index.hi.md": {
+      "source": "post/emperor-of-japan-history-tenno-symbolic-system/index.md",
+      "sourceHash": "6323c795c463b4523917384e90bf687a8a384230a5e6f71207a8808efdfadbaf",
+      "translationHash": "e7c09162df181a923ed1798ffd0a85be81abf30a88f6ee856752d9dddf11edab",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all sections with the Japanese source. Corrected the approximately 1,500-year claim, Guinness wording, one-million-scale guerrilla estimate, and age-only abdication concern; removed declining-health wording. Corrected the 6.1 evacuation-shelter translation, the 125th Empress Emerita Michiko label, and the Uchimura incident terminology."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked names, titles, ritual concepts, political and constitutional vocabulary, succession terms and headings throughout the complete Hindi article and frontmatter. Replaced the misleading “blasphemy” label for the lèse-majesté incident with wording about disrespect toward the Emperor."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared dates, regnal counts and quantities including approximately 1,500 years, the conventional eight-million deities, 8 female emperors over 10 reigns, the one-million-scale guerrilla uprising, 126 reigns and approximately 200 years. Corrected “eight lakh” to “eighty lakh” (eight million) and “126 generations” to 126 reigns. No formula is present."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all 12 fenced blocks. Seven Mermaid diagrams preserve the same flow and edge topology; five plain-text outlines/tables were checked. Both versions contain 15 Markdown table rows across the article. No executable code is present."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "Neither the Japanese source nor Hindi translation contains external URLs or internal Markdown link targets."
+        }
+      },
+      "summary": "Full Hindi source-to-translation review completed against the exact revisions recorded here. Corrected verified number, terminology and meaning discrepancies; reviewed the entire article, diagrams, tables and links.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native Hindi-language editor has not verified idiom and register.",
+        "Historical assertions and quotations were compared against the Japanese source but not independently verified against cited primary or secondary references.",
+        "Six other translations of this article remain unreviewed.",
+        "The site has not been published; post-publication verification remains pending."
+      ]
+    }
+  }
+}

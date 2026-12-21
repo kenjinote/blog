@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-confucius/index.id.md": {
+      "source": "post/biography-confucius/index.md",
+      "sourceHash": "2af9bc153bcddf105bd25c600ad33bdd03f22234aadd9c373243b3a4504c04c1",
+      "translationHash": "0f23371c2bcc170a18ddd0338afce6c8be5713ea1b32193047ab78a7f1c06a4a",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Indonesian edition with the revised Japanese source. Corrected uncertain biographical details, disputed Lu offices, travel duration and traditional pupil counts; distinguished the Analects from later tradition; revised ren/li, Han-era status, examinations and regional reception."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Indonesian explanations and names including Kong Qiu, Zhongni, Lu, Analek Konfusius, ren, li, sikou, Han, Sui and Tang; marked present-day management comparisons as modern analogies."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations or mathematical reasoning. Checked traditional dates and qualified reported counts."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code. Revised Mermaid diagram to reflect later tradition and modern comparisons; SVG rendering was not separately inspected."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all five bibliography links against the Japanese source: Stanford Encyclopedia of Philosophy, Columbia University primary sources, Oxford Research Encyclopedia and U.S. Government Publishing Office."
+        }
+      },
+      "summary": "AI proofreading of the complete Indonesian edition against the revised Japanese source. Revised biography, source attribution, philosophical terminology, historical timeline, regional influence and contemporary analogies; updated Mermaid diagram and bibliography.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent Indonesian native-speaker copyedit is claimed.",
+        "Evidence applies only to the exact Japanese source and Indonesian translation hashes listed.",
+        "Five translations remain to be checked against this source revision. Hugo validation of the rendered page and public deployment/live verification remain pending."
+      ]
+    }
+  }
+}

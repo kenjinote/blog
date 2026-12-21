@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/cayley-hamilton-theorem/index.ar.md": {
+      "source": "post/cayley-hamilton-theorem/index.md",
+      "sourceHash": "c75b0cdde180c7175892c5a729992b08150e4d0b7f72a90f6c6d7a6343d573d6",
+      "translationHash": "e344c1cd06f65199bea38affcd76ed66296a11ac8862ea24cb3bef22e9980ed5",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation section by section with the Japanese article: all 10 sections, eigenvalue and characteristic-polynomial setup, the theorem statement, the 2x2 example, the distinction between scalar substitution and matrix substitution, the adjugate-based proof, matrix-power reduction, inverse formula, and conclusion. Section sequence and explanatory claims align with the source. Removed the erroneous duplicate date added by the 2026-09-24 batch update; retained the prior, source-backed publication date. Article text was unchanged."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale-specific terms for square matrix, eigenvalue/eigenvector, characteristic equation/polynomial, trace, determinant, adjugate, zero matrix, diagonalization, matrix powers, and inverse matrix across the full article."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 24 displayed formula blocks; their symbolic expressions, coefficients, matrix dimensions, example values, and theorem indices match the source. Reviewed inline math and numeric claims; corrected the Korean translation’s missing math delimiters around scalar zero. No remaining mathematical drift was found."
+        },
+        "code": {
+          "status": "checked",
+          "note": "There is no executable code. Compared the single Mermaid diagram’s node/edge structure with the source; the flow is the same and labels are translated. Mermaid was inspected as text, not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Inspected Markdown links and resolved referenced article slugs against repository post bundles; no missing bundle targets were found. Live URLs were not fetched."
+        }
+      },
+      "summary": "AI proofread the complete ar translation of the Cayley–Hamilton article against the Japanese source across 10 sections and 24 displayed formulas. No source-alignment issue remains after correcting a missing scalar-zero math delimiter in Korean. Duplicate publication-date metadata was removed in this reviewed revision; the article body is unchanged.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native-language editor; a native speaker may improve idiom and publication polish.",
+        "The review checked source alignment and the elementary derivation but did not independently fact-check every application claim in the source article.",
+        "The Mermaid diagram was inspected as text but not rendered. No site build, deployment, or post-publication page check was performed."
+      ]
+    },
+    "post/cayley-hamilton-theorem/index.de.md": {
+      "source": "post/cayley-hamilton-theorem/index.md",
+      "sourceHash": "c75b0cdde180c7175892c5a729992b08150e4d0b7f72a90f6c6d7a6343d573d6",
+      "translationHash": "c5946748fa792f8d87dd6121c7e972d78c6cc343cf84c8d7e4e24ad96f555859",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation section by section with the Japanese article: all 10 sections, eigenvalue and characteristic-polynomial setup, the theorem statement, the 2x2 example, the distinction between scalar substitution and matrix substitution, the adjugate-based proof, matrix-power reduction, inverse formula, and conclusion. Section sequence and explanatory claims align with the source. Removed the erroneous duplicate date added by the 2026-09-24 batch update; retained the prior, source-backed publication date. Article text was unchanged."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale-specific terms for square matrix, eigenvalue/eigenvector, characteristic equation/polynomial, trace, determinant, adjugate, zero matrix, diagonalization, matrix powers, and inverse matrix across the full article."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 24 displayed formula blocks; their symbolic expressions, coefficients, matrix dimensions, example values, and theorem indices match the source. Reviewed inline math and numeric claims; corrected the Korean translation’s missing math delimiters around scalar zero. No remaining mathematical drift was found."
+        },
+        "code": {
+          "status": "checked",
+          "note": "There is no executable code. Compared the single Mermaid diagram’s node/edge structure with the source; the flow is the same and labels are translated. Mermaid was inspected as text, not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Inspected Markdown links and resolved referenced article slugs against repository post bundles; no missing bundle targets were found. Live URLs were not fetched."
+        }
+      },
+      "summary": "AI proofread the complete de translation of the Cayley–Hamilton article against the Japanese source across 10 sections and 24 displayed formulas. No source-alignment issue remains after correcting a missing scalar-zero math delimiter in Korean. Duplicate publication-date metadata was removed in this reviewed revision; the article body is unchanged.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native-language editor; a native speaker may improve idiom and publication polish.",
+        "The review checked source alignment and the elementary derivation but did not independently fact-check every application claim in the source article.",
+        "The Mermaid diagram was inspected as text but not rendered. No site build, deployment, or post-publication page check was performed."
+      ]
+    },
+    "post/cayley-hamilton-theorem/index.en.md": {
+      "source": "post/cayley-hamilton-theorem/index.md",
+      "sourceHash": "c75b0cdde180c7175892c5a729992b08150e4d0b7f72a90f6c6d7a6343d573d6",
+      "translationHash": "5a043e27cb63fc5857a7c88554675e4835455bd1bc368285b47c9db1f7875082",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation section by section with the Japanese article: all 10 sections, eigenvalue and characteristic-polynomial setup, the theorem statement, the 2x2 example, the distinction between scalar substitution and matrix substitution, the adjugate-based proof, matrix-power reduction, inverse formula, and conclusion. Section sequence and explanatory claims align with the source. Removed the erroneous duplicate date added by the 2026-09-24 batch update; retained the prior, source-backed publication date. Article text was unchanged."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale-specific terms for square matrix, eigenvalue/eigenvector, characteristic equation/polynomial, trace, determinant, adjugate, zero matrix, diagonalization, matrix powers, and inverse matrix across the full article."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 24 displayed formula blocks; their symbolic expressions, coefficients, matrix dimensions, example values, and theorem indices match the source. Reviewed inline math and numeric claims; corrected the Korean translation’s missing math delimiters around scalar zero. No remaining mathematical drift was found."
+        },
+        "code": {
+          "status": "checked",
+          "note": "There is no executable code. Compared the single Mermaid diagram’s node/edge structure with the source; the flow is the same and labels are translated. Mermaid was inspected as text, not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Inspected Markdown links and resolved referenced article slugs against repository post bundles; no missing bundle targets were found. Live URLs were not fetched."
+        }
+      },
+      "summary": "AI proofread the complete en translation of the Cayley–Hamilton article against the Japanese source across 10 sections and 24 displayed formulas. No source-alignment issue remains after correcting a missing scalar-zero math delimiter in Korean. Duplicate publication-date metadata was removed in this reviewed revision; the article body is unchanged.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native-language editor; a native speaker may improve idiom and publication polish.",
+        "The review checked source alignment and the elementary derivation but did not independently fact-check every application claim in the source article.",
+        "The Mermaid diagram was inspected as text but not rendered. No site build, deployment, or post-publication page check was performed."
+      ]
+    },
+    "post/cayley-hamilton-theorem/index.es.md": {
+      "source": "post/cayley-hamilton-theorem/index.md",
+      "sourceHash": "c75b0cdde180c7175892c5a729992b08150e4d0b7f72a90f6c6d7a6343d573d6",
+      "translationHash": "3c2ea54cf20ce823df050eba0cc240580449dd1236fade11b876e3aa615b99ee",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation section by section with the Japanese article: all 10 sections, eigenvalue and characteristic-polynomial setup, the theorem statement, the 2x2 example, the distinction between scalar substitution and matrix substitution, the adjugate-based proof, matrix-power reduction, inverse formula, and conclusion. Section sequence and explanatory claims align with the source. Removed the erroneous duplicate date added by the 2026-09-24 batch update; retained the prior, source-backed publication date. Article text was unchanged."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale-specific terms for square matrix, eigenvalue/eigenvector, characteristic equation/polynomial, trace, determinant, adjugate, zero matrix, diagonalization, matrix powers, and inverse matrix across the full article."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 24 displayed formula blocks; their symbolic expressions, coefficients, matrix dimensions, example values, and theorem indices match the source. Reviewed inline math and numeric claims; corrected the Korean translation’s missing math delimiters around scalar zero. No remaining mathematical drift was found."
+        },
+        "code": {
+          "status": "checked",
+          "note": "There is no executable code. Compared the single Mermaid diagram’s node/edge structure with the source; the flow is the same and labels are translated. Mermaid was inspected as text, not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Inspected Markdown links and resolved referenced article slugs against repository post bundles; no missing bundle targets were found. Live URLs were not fetched."
+        }
+      },
+      "summary": "AI proofread the complete es translation of the Cayley–Hamilton article against the Japanese source across 10 sections and 24 displayed formulas. No source-alignment issue remains after correcting a missing scalar-zero math delimiter in Korean. Duplicate publication-date metadata was removed in this reviewed revision; the article body is unchanged.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native-language editor; a native speaker may improve idiom and publication polish.",
+        "The review checked source alignment and the elementary derivation but did not independently fact-check every application claim in the source article.",
+        "The Mermaid diagram was inspected as text but not rendered. No site build, deployment, or post-publication page check was performed."
+      ]
+    },
+    "post/cayley-hamilton-theorem/index.fr.md": {
+      "source": "post/cayley-hamilton-theorem/index.md",
+      "sourceHash": "c75b0cdde180c7175892c5a729992b08150e4d0b7f72a90f6c6d7a6343d573d6",
+      "translationHash": "b57ef06159aa31a049b1842450ff1a8b8fa23a36cf928f49cf345e6002c05ead",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation section by section with the Japanese article: all 10 sections, eigenvalue and characteristic-polynomial setup, the theorem statement, the 2x2 example, the distinction between scalar substitution and matrix substitution, the adjugate-based proof, matrix-power reduction, inverse formula, and conclusion. Section sequence and explanatory claims align with the source. Removed the erroneous duplicate date added by the 2026-09-24 batch update; retained the prior, source-backed publication date. Article text was unchanged."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale-specific terms for square matrix, eigenvalue/eigenvector, characteristic equation/polynomial, trace, determinant, adjugate, zero matrix, diagonalization, matrix powers, and inverse matrix across the full article."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 24 displayed formula blocks; their symbolic expressions, coefficients, matrix dimensions, example values, and theorem indices match the source. Reviewed inline math and numeric claims; corrected the Korean translation’s missing math delimiters around scalar zero. No remaining mathematical drift was found."
+        },
+        "code": {
+          "status": "checked",
+          "note": "There is no executable code. Compared the single Mermaid diagram’s node/edge structure with the source; the flow is the same and labels are translated. Mermaid was inspected as text, not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Inspected Markdown links and resolved referenced article slugs against repository post bundles; no missing bundle targets were found. Live URLs were not fetched."
+        }
+      },
+      "summary": "AI proofread the complete fr translation of the Cayley–Hamilton article against the Japanese source across 10 sections and 24 displayed formulas. No source-alignment issue remains after correcting a missing scalar-zero math delimiter in Korean. Duplicate publication-date metadata was removed in this reviewed revision; the article body is unchanged.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native-language editor; a native speaker may improve idiom and publication polish.",
+        "The review checked source alignment and the elementary derivation but did not independently fact-check every application claim in the source article.",
+        "The Mermaid diagram was inspected as text but not rendered. No site build, deployment, or post-publication page check was performed."
+      ]
+    },
+    "post/cayley-hamilton-theorem/index.hi.md": {
+      "source": "post/cayley-hamilton-theorem/index.md",
+      "sourceHash": "c75b0cdde180c7175892c5a729992b08150e4d0b7f72a90f6c6d7a6343d573d6",
+      "translationHash": "decd18e4e455d195af4b57368169649ac5674b3ad441f52962ffec5b2ee5d83c",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation section by section with the Japanese article: all 10 sections, eigenvalue and characteristic-polynomial setup, the theorem statement, the 2x2 example, the distinction between scalar substitution and matrix substitution, the adjugate-based proof, matrix-power reduction, inverse formula, and conclusion. Section sequence and explanatory claims align with the source. Removed the erroneous duplicate date added by the 2026-09-24 batch update; retained the prior, source-backed publication date. Article text was unchanged."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale-specific terms for square matrix, eigenvalue/eigenvector, characteristic equation/polynomial, trace, determinant, adjugate, zero matrix, diagonalization, matrix powers, and inverse matrix across the full article."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 24 displayed formula blocks; their symbolic expressions, coefficients, matrix dimensions, example values, and theorem indices match the source. Reviewed inline math and numeric claims; corrected the Korean translation’s missing math delimiters around scalar zero. No remaining mathematical drift was found."
+        },
+        "code": {
+          "status": "checked",
+          "note": "There is no executable code. Compared the single Mermaid diagram’s node/edge structure with the source; the flow is the same and labels are translated. Mermaid was inspected as text, not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Inspected Markdown links and resolved referenced article slugs against repository post bundles; no missing bundle targets were found. Live URLs were not fetched."
+        }
+      },
+      "summary": "AI proofread the complete hi translation of the Cayley–Hamilton article against the Japanese source across 10 sections and 24 displayed formulas. No source-alignment issue remains after correcting a missing scalar-zero math delimiter in Korean. Duplicate publication-date metadata was removed in this reviewed revision; the article body is unchanged.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native-language editor; a native speaker may improve idiom and publication polish.",
+        "The review checked source alignment and the elementary derivation but did not independently fact-check every application claim in the source article.",
+        "The Mermaid diagram was inspected as text but not rendered. No site build, deployment, or post-publication page check was performed."
+      ]
+    },
+    "post/cayley-hamilton-theorem/index.id.md": {
+      "source": "post/cayley-hamilton-theorem/index.md",
+      "sourceHash": "c75b0cdde180c7175892c5a729992b08150e4d0b7f72a90f6c6d7a6343d573d6",
+      "translationHash": "a649a7e678b9f12183dbcdf592c5df19ade80fc2c5faf9315431efd8c1499051",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation section by section with the Japanese article: all 10 sections, eigenvalue and characteristic-polynomial setup, the theorem statement, the 2x2 example, the distinction between scalar substitution and matrix substitution, the adjugate-based proof, matrix-power reduction, inverse formula, and conclusion. Section sequence and explanatory claims align with the source. Removed the erroneous duplicate date added by the 2026-09-24 batch update; retained the prior, source-backed publication date. Article text was unchanged."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale-specific terms for square matrix, eigenvalue/eigenvector, characteristic equation/polynomial, trace, determinant, adjugate, zero matrix, diagonalization, matrix powers, and inverse matrix across the full article."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 24 displayed formula blocks; their symbolic expressions, coefficients, matrix dimensions, example values, and theorem indices match the source. Reviewed inline math and numeric claims; corrected the Korean translation’s missing math delimiters around scalar zero. No remaining mathematical drift was found."
+        },
+        "code": {
+          "status": "checked",
+          "note": "There is no executable code. Compared the single Mermaid diagram’s node/edge structure with the source; the flow is the same and labels are translated. Mermaid was inspected as text, not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Inspected Markdown links and resolved referenced article slugs against repository post bundles; no missing bundle targets were found. Live URLs were not fetched."
+        }
+      },
+      "summary": "AI proofread the complete id translation of the Cayley–Hamilton article against the Japanese source across 10 sections and 24 displayed formulas. No source-alignment issue remains after correcting a missing scalar-zero math delimiter in Korean. Duplicate publication-date metadata was removed in this reviewed revision; the article body is unchanged.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native-language editor; a native speaker may improve idiom and publication polish.",
+        "The review checked source alignment and the elementary derivation but did not independently fact-check every application claim in the source article.",
+        "The Mermaid diagram was inspected as text but not rendered. No site build, deployment, or post-publication page check was performed."
+      ]
+    },
+    "post/cayley-hamilton-theorem/index.ko.md": {
+      "source": "post/cayley-hamilton-theorem/index.md",
+      "sourceHash": "c75b0cdde180c7175892c5a729992b08150e4d0b7f72a90f6c6d7a6343d573d6",
+      "translationHash": "0ab2edcae1ddaed4c89c6765ccc000fc85178d1293aebfecc359350df495a9b2",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation section by section with the Japanese article: all 10 sections, eigenvalue and characteristic-polynomial setup, the theorem statement, the 2x2 example, the distinction between scalar substitution and matrix substitution, the adjugate-based proof, matrix-power reduction, inverse formula, and conclusion. Section sequence and explanatory claims align with the source. Removed the erroneous duplicate date added by the 2026-09-24 batch update; retained the prior, source-backed publication date. Article text was unchanged."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale-specific terms for square matrix, eigenvalue/eigenvector, characteristic equation/polynomial, trace, determinant, adjugate, zero matrix, diagonalization, matrix powers, and inverse matrix across the full article."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 24 displayed formula blocks; their symbolic expressions, coefficients, matrix dimensions, example values, and theorem indices match the source. Reviewed inline math and numeric claims; corrected the Korean translation’s missing math delimiters around scalar zero. No remaining mathematical drift was found."
+        },
+        "code": {
+          "status": "checked",
+          "note": "There is no executable code. Compared the single Mermaid diagram’s node/edge structure with the source; the flow is the same and labels are translated. Mermaid was inspected as text, not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Inspected Markdown links and resolved referenced article slugs against repository post bundles; no missing bundle targets were found. Live URLs were not fetched."
+        }
+      },
+      "summary": "AI proofread the complete ko translation of the Cayley–Hamilton article against the Japanese source across 10 sections and 24 displayed formulas. No source-alignment issue remains after correcting a missing scalar-zero math delimiter in Korean. Duplicate publication-date metadata was removed in this reviewed revision; the article body is unchanged.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native-language editor; a native speaker may improve idiom and publication polish.",
+        "The review checked source alignment and the elementary derivation but did not independently fact-check every application claim in the source article.",
+        "The Mermaid diagram was inspected as text but not rendered. No site build, deployment, or post-publication page check was performed."
+      ]
+    },
+    "post/cayley-hamilton-theorem/index.pt.md": {
+      "source": "post/cayley-hamilton-theorem/index.md",
+      "sourceHash": "c75b0cdde180c7175892c5a729992b08150e4d0b7f72a90f6c6d7a6343d573d6",
+      "translationHash": "ad132e6f81db0d21680498fc4ef8a27b7fca12fddbdb5485247852a8c8bc0039",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation section by section with the Japanese article: all 10 sections, eigenvalue and characteristic-polynomial setup, the theorem statement, the 2x2 example, the distinction between scalar substitution and matrix substitution, the adjugate-based proof, matrix-power reduction, inverse formula, and conclusion. Section sequence and explanatory claims align with the source. Removed the erroneous duplicate date added by the 2026-09-24 batch update; retained the prior, source-backed publication date. Article text was unchanged."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale-specific terms for square matrix, eigenvalue/eigenvector, characteristic equation/polynomial, trace, determinant, adjugate, zero matrix, diagonalization, matrix powers, and inverse matrix across the full article."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 24 displayed formula blocks; their symbolic expressions, coefficients, matrix dimensions, example values, and theorem indices match the source. Reviewed inline math and numeric claims; corrected the Korean translation’s missing math delimiters around scalar zero. No remaining mathematical drift was found."
+        },
+        "code": {
+          "status": "checked",
+          "note": "There is no executable code. Compared the single Mermaid diagram’s node/edge structure with the source; the flow is the same and labels are translated. Mermaid was inspected as text, not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Inspected Markdown links and resolved referenced article slugs against repository post bundles; no missing bundle targets were found. Live URLs were not fetched."
+        }
+      },
+      "summary": "AI proofread the complete pt translation of the Cayley–Hamilton article against the Japanese source across 10 sections and 24 displayed formulas. No source-alignment issue remains after correcting a missing scalar-zero math delimiter in Korean. Duplicate publication-date metadata was removed in this reviewed revision; the article body is unchanged.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native-language editor; a native speaker may improve idiom and publication polish.",
+        "The review checked source alignment and the elementary derivation but did not independently fact-check every application claim in the source article.",
+        "The Mermaid diagram was inspected as text but not rendered. No site build, deployment, or post-publication page check was performed."
+      ]
+    },
+    "post/cayley-hamilton-theorem/index.ru.md": {
+      "source": "post/cayley-hamilton-theorem/index.md",
+      "sourceHash": "c75b0cdde180c7175892c5a729992b08150e4d0b7f72a90f6c6d7a6343d573d6",
+      "translationHash": "6a043d435aa757e61ab55884643c782d42a0e01a3671f89a4e115813f864feaa",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation section by section with the Japanese article: all 10 sections, eigenvalue and characteristic-polynomial setup, the theorem statement, the 2x2 example, the distinction between scalar substitution and matrix substitution, the adjugate-based proof, matrix-power reduction, inverse formula, and conclusion. Section sequence and explanatory claims align with the source. Removed the erroneous duplicate date added by the 2026-09-24 batch update; retained the prior, source-backed publication date. Article text was unchanged."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale-specific terms for square matrix, eigenvalue/eigenvector, characteristic equation/polynomial, trace, determinant, adjugate, zero matrix, diagonalization, matrix powers, and inverse matrix across the full article."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 24 displayed formula blocks; their symbolic expressions, coefficients, matrix dimensions, example values, and theorem indices match the source. Reviewed inline math and numeric claims; corrected the Korean translation’s missing math delimiters around scalar zero. No remaining mathematical drift was found."
+        },
+        "code": {
+          "status": "checked",
+          "note": "There is no executable code. Compared the single Mermaid diagram’s node/edge structure with the source; the flow is the same and labels are translated. Mermaid was inspected as text, not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Inspected Markdown links and resolved referenced article slugs against repository post bundles; no missing bundle targets were found. Live URLs were not fetched."
+        }
+      },
+      "summary": "AI proofread the complete ru translation of the Cayley–Hamilton article against the Japanese source across 10 sections and 24 displayed formulas. No source-alignment issue remains after correcting a missing scalar-zero math delimiter in Korean. Duplicate publication-date metadata was removed in this reviewed revision; the article body is unchanged.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native-language editor; a native speaker may improve idiom and publication polish.",
+        "The review checked source alignment and the elementary derivation but did not independently fact-check every application claim in the source article.",
+        "The Mermaid diagram was inspected as text but not rendered. No site build, deployment, or post-publication page check was performed."
+      ]
+    },
+    "post/cayley-hamilton-theorem/index.zh-cn.md": {
+      "source": "post/cayley-hamilton-theorem/index.md",
+      "sourceHash": "c75b0cdde180c7175892c5a729992b08150e4d0b7f72a90f6c6d7a6343d573d6",
+      "translationHash": "8bf5f2a671709322990f26c2fdc215636a39261b5b17c798f13dcb7a8787d789",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation section by section with the Japanese article: all 10 sections, eigenvalue and characteristic-polynomial setup, the theorem statement, the 2x2 example, the distinction between scalar substitution and matrix substitution, the adjugate-based proof, matrix-power reduction, inverse formula, and conclusion. Section sequence and explanatory claims align with the source. Removed the erroneous duplicate date added by the 2026-09-24 batch update; retained the prior, source-backed publication date. Article text was unchanged."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale-specific terms for square matrix, eigenvalue/eigenvector, characteristic equation/polynomial, trace, determinant, adjugate, zero matrix, diagonalization, matrix powers, and inverse matrix across the full article."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 24 displayed formula blocks; their symbolic expressions, coefficients, matrix dimensions, example values, and theorem indices match the source. Reviewed inline math and numeric claims; corrected the Korean translation’s missing math delimiters around scalar zero. No remaining mathematical drift was found."
+        },
+        "code": {
+          "status": "checked",
+          "note": "There is no executable code. Compared the single Mermaid diagram’s node/edge structure with the source; the flow is the same and labels are translated. Mermaid was inspected as text, not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Inspected Markdown links and resolved referenced article slugs against repository post bundles; no missing bundle targets were found. Live URLs were not fetched."
+        }
+      },
+      "summary": "AI proofread the complete zh-cn translation of the Cayley–Hamilton article against the Japanese source across 10 sections and 24 displayed formulas. No source-alignment issue remains after correcting a missing scalar-zero math delimiter in Korean. Duplicate publication-date metadata was removed in this reviewed revision; the article body is unchanged.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native-language editor; a native speaker may improve idiom and publication polish.",
+        "The review checked source alignment and the elementary derivation but did not independently fact-check every application claim in the source article.",
+        "The Mermaid diagram was inspected as text but not rendered. No site build, deployment, or post-publication page check was performed."
+      ]
+    },
+    "post/cayley-hamilton-theorem/index.zh-tw.md": {
+      "source": "post/cayley-hamilton-theorem/index.md",
+      "sourceHash": "c75b0cdde180c7175892c5a729992b08150e4d0b7f72a90f6c6d7a6343d573d6",
+      "translationHash": "d65aed3aaba25b162daf29f1bdfcad6254e01c5217880d3ea96d759c9d4c62b9",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation section by section with the Japanese article: all 10 sections, eigenvalue and characteristic-polynomial setup, the theorem statement, the 2x2 example, the distinction between scalar substitution and matrix substitution, the adjugate-based proof, matrix-power reduction, inverse formula, and conclusion. Section sequence and explanatory claims align with the source. Removed the erroneous duplicate date added by the 2026-09-24 batch update; retained the prior, source-backed publication date. Article text was unchanged."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale-specific terms for square matrix, eigenvalue/eigenvector, characteristic equation/polynomial, trace, determinant, adjugate, zero matrix, diagonalization, matrix powers, and inverse matrix across the full article."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 24 displayed formula blocks; their symbolic expressions, coefficients, matrix dimensions, example values, and theorem indices match the source. Reviewed inline math and numeric claims; corrected the Korean translation’s missing math delimiters around scalar zero. No remaining mathematical drift was found."
+        },
+        "code": {
+          "status": "checked",
+          "note": "There is no executable code. Compared the single Mermaid diagram’s node/edge structure with the source; the flow is the same and labels are translated. Mermaid was inspected as text, not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Inspected Markdown links and resolved referenced article slugs against repository post bundles; no missing bundle targets were found. Live URLs were not fetched."
+        }
+      },
+      "summary": "AI proofread the complete zh-tw translation of the Cayley–Hamilton article against the Japanese source across 10 sections and 24 displayed formulas. No source-alignment issue remains after correcting a missing scalar-zero math delimiter in Korean. Duplicate publication-date metadata was removed in this reviewed revision; the article body is unchanged.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native-language editor; a native speaker may improve idiom and publication polish.",
+        "The review checked source alignment and the elementary derivation but did not independently fact-check every application claim in the source article.",
+        "The Mermaid diagram was inspected as text but not rendered. No site build, deployment, or post-publication page check was performed."
+      ]
+    }
+  }
+}

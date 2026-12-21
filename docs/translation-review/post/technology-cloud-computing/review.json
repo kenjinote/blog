@@ -1,0 +1,449 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/technology-cloud-computing/index.ar.md": {
+      "source": "post/technology-cloud-computing/index.md",
+      "sourceHash": "43f8d2d8e41dfc845aef05734be9d9fc8d96a337c9a68c736bf3e4c6d1d44076",
+      "translationHash": "e34abe1d597b97e87edbc60df22796fa2564b06663ced5849fa050ef6f4d7138",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の5節を照合。クラウドの特徴、IaaS/PaaS/SaaSの責任分担、仮想化、伸縮、費用と運用をNISTとAWS資料に照らして修正。PaaSのDB同梱、費用削減、自動拡張、VMの完全な独立を一律に保証する記述を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版でオンプレミス、IaaS/PaaS/SaaS、ゲストOS、ハイパーバイザ、VM、EBS、EC2、責任分担の用語を照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式や数学的導出はありません。費用と資源の例は数値的な保証を含まないことを確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはありません。Mermaid図の物理ホスト、ハイパーバイザ、仮想マシン2台の関係と全版の図ラベルを照合。Edgeで13版のSVG描画と重複IDの有無を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "GSAのNIST定義要約、AWS責任共有モデル、EC2停止時のEBS料金の公式資料を確認。3件はHTTPS HEADで200。NIST直リンクは実行環境で証明書検証が失敗したためGSAの解説を使用。"
+        }
+      },
+      "summary": "全版でサービスモデルの責任、仮想化の分離限界、費用と自動拡張の条件を明示。公開インターネット限定の説明と費用ゼロの断定を修正し、公式資料を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を確認。日本語の図とアラビア語の初期画面を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。公開CDNの動作、全サイトビルド、公開、公開後確認は未確認。",
+        "Hugoは既存のポルトガル語テーマ翻訳文字列7件について警告を出した。"
+      ]
+    },
+    "post/technology-cloud-computing/index.de.md": {
+      "source": "post/technology-cloud-computing/index.md",
+      "sourceHash": "43f8d2d8e41dfc845aef05734be9d9fc8d96a337c9a68c736bf3e4c6d1d44076",
+      "translationHash": "3abf4a9332a6d728da967aaec1fbcdf46b8589b2fe929f05c12ef44de019bfd0",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の5節を照合。クラウドの特徴、IaaS/PaaS/SaaSの責任分担、仮想化、伸縮、費用と運用をNISTとAWS資料に照らして修正。PaaSのDB同梱、費用削減、自動拡張、VMの完全な独立を一律に保証する記述を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版でオンプレミス、IaaS/PaaS/SaaS、ゲストOS、ハイパーバイザ、VM、EBS、EC2、責任分担の用語を照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式や数学的導出はありません。費用と資源の例は数値的な保証を含まないことを確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはありません。Mermaid図の物理ホスト、ハイパーバイザ、仮想マシン2台の関係と全版の図ラベルを照合。Edgeで13版のSVG描画と重複IDの有無を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "GSAのNIST定義要約、AWS責任共有モデル、EC2停止時のEBS料金の公式資料を確認。3件はHTTPS HEADで200。NIST直リンクは実行環境で証明書検証が失敗したためGSAの解説を使用。"
+        }
+      },
+      "summary": "全版でサービスモデルの責任、仮想化の分離限界、費用と自動拡張の条件を明示。公開インターネット限定の説明と費用ゼロの断定を修正し、公式資料を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を確認。日本語の図とアラビア語の初期画面を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。公開CDNの動作、全サイトビルド、公開、公開後確認は未確認。",
+        "Hugoは既存のポルトガル語テーマ翻訳文字列7件について警告を出した。"
+      ]
+    },
+    "post/technology-cloud-computing/index.en.md": {
+      "source": "post/technology-cloud-computing/index.md",
+      "sourceHash": "43f8d2d8e41dfc845aef05734be9d9fc8d96a337c9a68c736bf3e4c6d1d44076",
+      "translationHash": "d468a5f9e219cce4818315e4bf0b5648f22eabe24eb27ec039691d4db74fa4e1",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の5節を照合。クラウドの特徴、IaaS/PaaS/SaaSの責任分担、仮想化、伸縮、費用と運用をNISTとAWS資料に照らして修正。PaaSのDB同梱、費用削減、自動拡張、VMの完全な独立を一律に保証する記述を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版でオンプレミス、IaaS/PaaS/SaaS、ゲストOS、ハイパーバイザ、VM、EBS、EC2、責任分担の用語を照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式や数学的導出はありません。費用と資源の例は数値的な保証を含まないことを確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはありません。Mermaid図の物理ホスト、ハイパーバイザ、仮想マシン2台の関係と全版の図ラベルを照合。Edgeで13版のSVG描画と重複IDの有無を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "GSAのNIST定義要約、AWS責任共有モデル、EC2停止時のEBS料金の公式資料を確認。3件はHTTPS HEADで200。NIST直リンクは実行環境で証明書検証が失敗したためGSAの解説を使用。"
+        }
+      },
+      "summary": "全版でサービスモデルの責任、仮想化の分離限界、費用と自動拡張の条件を明示。公開インターネット限定の説明と費用ゼロの断定を修正し、公式資料を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を確認。日本語の図とアラビア語の初期画面を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。公開CDNの動作、全サイトビルド、公開、公開後確認は未確認。",
+        "Hugoは既存のポルトガル語テーマ翻訳文字列7件について警告を出した。"
+      ]
+    },
+    "post/technology-cloud-computing/index.es.md": {
+      "source": "post/technology-cloud-computing/index.md",
+      "sourceHash": "43f8d2d8e41dfc845aef05734be9d9fc8d96a337c9a68c736bf3e4c6d1d44076",
+      "translationHash": "0b85591547cd93059156967da2da7bb523c4fe623210535e3a97643e296d2558",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の5節を照合。クラウドの特徴、IaaS/PaaS/SaaSの責任分担、仮想化、伸縮、費用と運用をNISTとAWS資料に照らして修正。PaaSのDB同梱、費用削減、自動拡張、VMの完全な独立を一律に保証する記述を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版でオンプレミス、IaaS/PaaS/SaaS、ゲストOS、ハイパーバイザ、VM、EBS、EC2、責任分担の用語を照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式や数学的導出はありません。費用と資源の例は数値的な保証を含まないことを確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはありません。Mermaid図の物理ホスト、ハイパーバイザ、仮想マシン2台の関係と全版の図ラベルを照合。Edgeで13版のSVG描画と重複IDの有無を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "GSAのNIST定義要約、AWS責任共有モデル、EC2停止時のEBS料金の公式資料を確認。3件はHTTPS HEADで200。NIST直リンクは実行環境で証明書検証が失敗したためGSAの解説を使用。"
+        }
+      },
+      "summary": "全版でサービスモデルの責任、仮想化の分離限界、費用と自動拡張の条件を明示。公開インターネット限定の説明と費用ゼロの断定を修正し、公式資料を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を確認。日本語の図とアラビア語の初期画面を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。公開CDNの動作、全サイトビルド、公開、公開後確認は未確認。",
+        "Hugoは既存のポルトガル語テーマ翻訳文字列7件について警告を出した。"
+      ]
+    },
+    "post/technology-cloud-computing/index.fr.md": {
+      "source": "post/technology-cloud-computing/index.md",
+      "sourceHash": "43f8d2d8e41dfc845aef05734be9d9fc8d96a337c9a68c736bf3e4c6d1d44076",
+      "translationHash": "8563623cc91dacf9a62e5dab14a62405700fcc2ce77000ba12fe178ef574e944",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の5節を照合。クラウドの特徴、IaaS/PaaS/SaaSの責任分担、仮想化、伸縮、費用と運用をNISTとAWS資料に照らして修正。PaaSのDB同梱、費用削減、自動拡張、VMの完全な独立を一律に保証する記述を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版でオンプレミス、IaaS/PaaS/SaaS、ゲストOS、ハイパーバイザ、VM、EBS、EC2、責任分担の用語を照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式や数学的導出はありません。費用と資源の例は数値的な保証を含まないことを確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはありません。Mermaid図の物理ホスト、ハイパーバイザ、仮想マシン2台の関係と全版の図ラベルを照合。Edgeで13版のSVG描画と重複IDの有無を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "GSAのNIST定義要約、AWS責任共有モデル、EC2停止時のEBS料金の公式資料を確認。3件はHTTPS HEADで200。NIST直リンクは実行環境で証明書検証が失敗したためGSAの解説を使用。"
+        }
+      },
+      "summary": "全版でサービスモデルの責任、仮想化の分離限界、費用と自動拡張の条件を明示。公開インターネット限定の説明と費用ゼロの断定を修正し、公式資料を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を確認。日本語の図とアラビア語の初期画面を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。公開CDNの動作、全サイトビルド、公開、公開後確認は未確認。",
+        "Hugoは既存のポルトガル語テーマ翻訳文字列7件について警告を出した。"
+      ]
+    },
+    "post/technology-cloud-computing/index.hi.md": {
+      "source": "post/technology-cloud-computing/index.md",
+      "sourceHash": "43f8d2d8e41dfc845aef05734be9d9fc8d96a337c9a68c736bf3e4c6d1d44076",
+      "translationHash": "81555a383cd1b9760ed6c4f540879f0fa8151f25d9a6752a74b0e4f365119663",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の5節を照合。クラウドの特徴、IaaS/PaaS/SaaSの責任分担、仮想化、伸縮、費用と運用をNISTとAWS資料に照らして修正。PaaSのDB同梱、費用削減、自動拡張、VMの完全な独立を一律に保証する記述を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版でオンプレミス、IaaS/PaaS/SaaS、ゲストOS、ハイパーバイザ、VM、EBS、EC2、責任分担の用語を照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式や数学的導出はありません。費用と資源の例は数値的な保証を含まないことを確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはありません。Mermaid図の物理ホスト、ハイパーバイザ、仮想マシン2台の関係と全版の図ラベルを照合。Edgeで13版のSVG描画と重複IDの有無を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "GSAのNIST定義要約、AWS責任共有モデル、EC2停止時のEBS料金の公式資料を確認。3件はHTTPS HEADで200。NIST直リンクは実行環境で証明書検証が失敗したためGSAの解説を使用。"
+        }
+      },
+      "summary": "全版でサービスモデルの責任、仮想化の分離限界、費用と自動拡張の条件を明示。公開インターネット限定の説明と費用ゼロの断定を修正し、公式資料を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を確認。日本語の図とアラビア語の初期画面を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。公開CDNの動作、全サイトビルド、公開、公開後確認は未確認。",
+        "Hugoは既存のポルトガル語テーマ翻訳文字列7件について警告を出した。"
+      ]
+    },
+    "post/technology-cloud-computing/index.id.md": {
+      "source": "post/technology-cloud-computing/index.md",
+      "sourceHash": "43f8d2d8e41dfc845aef05734be9d9fc8d96a337c9a68c736bf3e4c6d1d44076",
+      "translationHash": "e6f04cf2911f66831ba296ddeb58b67c715a2b08b58a0744424d6128801fc49d",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の5節を照合。クラウドの特徴、IaaS/PaaS/SaaSの責任分担、仮想化、伸縮、費用と運用をNISTとAWS資料に照らして修正。PaaSのDB同梱、費用削減、自動拡張、VMの完全な独立を一律に保証する記述を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版でオンプレミス、IaaS/PaaS/SaaS、ゲストOS、ハイパーバイザ、VM、EBS、EC2、責任分担の用語を照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式や数学的導出はありません。費用と資源の例は数値的な保証を含まないことを確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはありません。Mermaid図の物理ホスト、ハイパーバイザ、仮想マシン2台の関係と全版の図ラベルを照合。Edgeで13版のSVG描画と重複IDの有無を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "GSAのNIST定義要約、AWS責任共有モデル、EC2停止時のEBS料金の公式資料を確認。3件はHTTPS HEADで200。NIST直リンクは実行環境で証明書検証が失敗したためGSAの解説を使用。"
+        }
+      },
+      "summary": "全版でサービスモデルの責任、仮想化の分離限界、費用と自動拡張の条件を明示。公開インターネット限定の説明と費用ゼロの断定を修正し、公式資料を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を確認。日本語の図とアラビア語の初期画面を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。公開CDNの動作、全サイトビルド、公開、公開後確認は未確認。",
+        "Hugoは既存のポルトガル語テーマ翻訳文字列7件について警告を出した。"
+      ]
+    },
+    "post/technology-cloud-computing/index.ko.md": {
+      "source": "post/technology-cloud-computing/index.md",
+      "sourceHash": "43f8d2d8e41dfc845aef05734be9d9fc8d96a337c9a68c736bf3e4c6d1d44076",
+      "translationHash": "82d7ffd4200640214d8acd63de344a54239c05129a9fca6c7fe49e382854c87c",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の5節を照合。クラウドの特徴、IaaS/PaaS/SaaSの責任分担、仮想化、伸縮、費用と運用をNISTとAWS資料に照らして修正。PaaSのDB同梱、費用削減、自動拡張、VMの完全な独立を一律に保証する記述を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版でオンプレミス、IaaS/PaaS/SaaS、ゲストOS、ハイパーバイザ、VM、EBS、EC2、責任分担の用語を照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式や数学的導出はありません。費用と資源の例は数値的な保証を含まないことを確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはありません。Mermaid図の物理ホスト、ハイパーバイザ、仮想マシン2台の関係と全版の図ラベルを照合。Edgeで13版のSVG描画と重複IDの有無を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "GSAのNIST定義要約、AWS責任共有モデル、EC2停止時のEBS料金の公式資料を確認。3件はHTTPS HEADで200。NIST直リンクは実行環境で証明書検証が失敗したためGSAの解説を使用。"
+        }
+      },
+      "summary": "全版でサービスモデルの責任、仮想化の分離限界、費用と自動拡張の条件を明示。公開インターネット限定の説明と費用ゼロの断定を修正し、公式資料を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を確認。日本語の図とアラビア語の初期画面を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。公開CDNの動作、全サイトビルド、公開、公開後確認は未確認。",
+        "Hugoは既存のポルトガル語テーマ翻訳文字列7件について警告を出した。"
+      ]
+    },
+    "post/technology-cloud-computing/index.pt.md": {
+      "source": "post/technology-cloud-computing/index.md",
+      "sourceHash": "43f8d2d8e41dfc845aef05734be9d9fc8d96a337c9a68c736bf3e4c6d1d44076",
+      "translationHash": "ff5468e5640d8f95de3d03187e56ae6c1e2fddf04d1fe2d5a131dcef2d479706",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の5節を照合。クラウドの特徴、IaaS/PaaS/SaaSの責任分担、仮想化、伸縮、費用と運用をNISTとAWS資料に照らして修正。PaaSのDB同梱、費用削減、自動拡張、VMの完全な独立を一律に保証する記述を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版でオンプレミス、IaaS/PaaS/SaaS、ゲストOS、ハイパーバイザ、VM、EBS、EC2、責任分担の用語を照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式や数学的導出はありません。費用と資源の例は数値的な保証を含まないことを確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはありません。Mermaid図の物理ホスト、ハイパーバイザ、仮想マシン2台の関係と全版の図ラベルを照合。Edgeで13版のSVG描画と重複IDの有無を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "GSAのNIST定義要約、AWS責任共有モデル、EC2停止時のEBS料金の公式資料を確認。3件はHTTPS HEADで200。NIST直リンクは実行環境で証明書検証が失敗したためGSAの解説を使用。"
+        }
+      },
+      "summary": "全版でサービスモデルの責任、仮想化の分離限界、費用と自動拡張の条件を明示。公開インターネット限定の説明と費用ゼロの断定を修正し、公式資料を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を確認。日本語の図とアラビア語の初期画面を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。公開CDNの動作、全サイトビルド、公開、公開後確認は未確認。",
+        "Hugoは既存のポルトガル語テーマ翻訳文字列7件について警告を出した。"
+      ]
+    },
+    "post/technology-cloud-computing/index.ru.md": {
+      "source": "post/technology-cloud-computing/index.md",
+      "sourceHash": "43f8d2d8e41dfc845aef05734be9d9fc8d96a337c9a68c736bf3e4c6d1d44076",
+      "translationHash": "89ff4b74eca3fdf8a609489b4ee07f152bc9ad512b69eaec588bf96bcd964cb7",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の5節を照合。クラウドの特徴、IaaS/PaaS/SaaSの責任分担、仮想化、伸縮、費用と運用をNISTとAWS資料に照らして修正。PaaSのDB同梱、費用削減、自動拡張、VMの完全な独立を一律に保証する記述を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版でオンプレミス、IaaS/PaaS/SaaS、ゲストOS、ハイパーバイザ、VM、EBS、EC2、責任分担の用語を照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式や数学的導出はありません。費用と資源の例は数値的な保証を含まないことを確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはありません。Mermaid図の物理ホスト、ハイパーバイザ、仮想マシン2台の関係と全版の図ラベルを照合。Edgeで13版のSVG描画と重複IDの有無を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "GSAのNIST定義要約、AWS責任共有モデル、EC2停止時のEBS料金の公式資料を確認。3件はHTTPS HEADで200。NIST直リンクは実行環境で証明書検証が失敗したためGSAの解説を使用。"
+        }
+      },
+      "summary": "全版でサービスモデルの責任、仮想化の分離限界、費用と自動拡張の条件を明示。公開インターネット限定の説明と費用ゼロの断定を修正し、公式資料を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を確認。日本語の図とアラビア語の初期画面を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。公開CDNの動作、全サイトビルド、公開、公開後確認は未確認。",
+        "Hugoは既存のポルトガル語テーマ翻訳文字列7件について警告を出した。"
+      ]
+    },
+    "post/technology-cloud-computing/index.zh-cn.md": {
+      "source": "post/technology-cloud-computing/index.md",
+      "sourceHash": "43f8d2d8e41dfc845aef05734be9d9fc8d96a337c9a68c736bf3e4c6d1d44076",
+      "translationHash": "d3ab3e22523e9ba75e783df184e90d172b1f4c28ccd6703553548690f58bf210",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の5節を照合。クラウドの特徴、IaaS/PaaS/SaaSの責任分担、仮想化、伸縮、費用と運用をNISTとAWS資料に照らして修正。PaaSのDB同梱、費用削減、自動拡張、VMの完全な独立を一律に保証する記述を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版でオンプレミス、IaaS/PaaS/SaaS、ゲストOS、ハイパーバイザ、VM、EBS、EC2、責任分担の用語を照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式や数学的導出はありません。費用と資源の例は数値的な保証を含まないことを確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはありません。Mermaid図の物理ホスト、ハイパーバイザ、仮想マシン2台の関係と全版の図ラベルを照合。Edgeで13版のSVG描画と重複IDの有無を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "GSAのNIST定義要約、AWS責任共有モデル、EC2停止時のEBS料金の公式資料を確認。3件はHTTPS HEADで200。NIST直リンクは実行環境で証明書検証が失敗したためGSAの解説を使用。"
+        }
+      },
+      "summary": "全版でサービスモデルの責任、仮想化の分離限界、費用と自動拡張の条件を明示。公開インターネット限定の説明と費用ゼロの断定を修正し、公式資料を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を確認。日本語の図とアラビア語の初期画面を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。公開CDNの動作、全サイトビルド、公開、公開後確認は未確認。",
+        "Hugoは既存のポルトガル語テーマ翻訳文字列7件について警告を出した。"
+      ]
+    },
+    "post/technology-cloud-computing/index.zh-tw.md": {
+      "source": "post/technology-cloud-computing/index.md",
+      "sourceHash": "43f8d2d8e41dfc845aef05734be9d9fc8d96a337c9a68c736bf3e4c6d1d44076",
+      "translationHash": "41b695fbb7964332841485813e557ed19ea726f48c98f8f6793105302ced62b6",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の5節を照合。クラウドの特徴、IaaS/PaaS/SaaSの責任分担、仮想化、伸縮、費用と運用をNISTとAWS資料に照らして修正。PaaSのDB同梱、費用削減、自動拡張、VMの完全な独立を一律に保証する記述を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版でオンプレミス、IaaS/PaaS/SaaS、ゲストOS、ハイパーバイザ、VM、EBS、EC2、責任分担の用語を照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式や数学的導出はありません。費用と資源の例は数値的な保証を含まないことを確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはありません。Mermaid図の物理ホスト、ハイパーバイザ、仮想マシン2台の関係と全版の図ラベルを照合。Edgeで13版のSVG描画と重複IDの有無を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "GSAのNIST定義要約、AWS責任共有モデル、EC2停止時のEBS料金の公式資料を確認。3件はHTTPS HEADで200。NIST直リンクは実行環境で証明書検証が失敗したためGSAの解説を使用。"
+        }
+      },
+      "summary": "全版でサービスモデルの責任、仮想化の分離限界、費用と自動拡張の条件を明示。公開インターネット限定の説明と費用ゼロの断定を修正し、公式資料を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を確認。日本語の図とアラビア語の初期画面を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。公開CDNの動作、全サイトビルド、公開、公開後確認は未確認。",
+        "Hugoは既存のポルトガル語テーマ翻訳文字列7件について警告を出した。"
+      ]
+    }
+  }
+}

@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/fundamental-theorem-of-algebra/index.ar.md": {
+      "source": "post/fundamental-theorem-of-algebra/index.md",
+      "sourceHash": "657182206be47891ad03a6345f98e69e5aa11fee7c75aa78e7a191e807f4efb7",
+      "translationHash": "7de563b107dafea528243e4877d73d9cac81089b11ac7895691a271cb1857fb1",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の定理の条件、歴史、回転数の直観、リウヴィルによる背理法、因数分解を照合。任意の方程式に適用できるという説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "正則性を開領域上の複素微分可能性として記述し、有界性と無限遠での極限、重複度を区別。ガウスの初期の位相的議論を補足。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "大円上の回転数と原点を避ける連続変形、P(0)=a0 の場合分け、1/P の整関数性と有界性、因数定理による根の個数を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。図の縮小先を原点とする誤りを修正。13版のMermaid 1図と数式をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ウィスコンシン大学の証明資料と定理の条件を参照。75件のサイト内パスが既存全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "定理の対象を一変数の非定数複素多項式に限定し、回転数の議論、正則性、有界性、重複度を明確化。図の縮小先を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    },
+    "post/fundamental-theorem-of-algebra/index.de.md": {
+      "source": "post/fundamental-theorem-of-algebra/index.md",
+      "sourceHash": "657182206be47891ad03a6345f98e69e5aa11fee7c75aa78e7a191e807f4efb7",
+      "translationHash": "a7f941dce6a4e48d325313a2f52162d0caa0950ee96fd9e09097aa4b55cf7d3f",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の定理の条件、歴史、回転数の直観、リウヴィルによる背理法、因数分解を照合。任意の方程式に適用できるという説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "正則性を開領域上の複素微分可能性として記述し、有界性と無限遠での極限、重複度を区別。ガウスの初期の位相的議論を補足。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "大円上の回転数と原点を避ける連続変形、P(0)=a0 の場合分け、1/P の整関数性と有界性、因数定理による根の個数を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。図の縮小先を原点とする誤りを修正。13版のMermaid 1図と数式をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ウィスコンシン大学の証明資料と定理の条件を参照。75件のサイト内パスが既存全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "定理の対象を一変数の非定数複素多項式に限定し、回転数の議論、正則性、有界性、重複度を明確化。図の縮小先を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    },
+    "post/fundamental-theorem-of-algebra/index.en.md": {
+      "source": "post/fundamental-theorem-of-algebra/index.md",
+      "sourceHash": "657182206be47891ad03a6345f98e69e5aa11fee7c75aa78e7a191e807f4efb7",
+      "translationHash": "52bd7ca8a948ad9199257504c16378e0b04aec2ca422f85a2eadbae57d0e001d",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の定理の条件、歴史、回転数の直観、リウヴィルによる背理法、因数分解を照合。任意の方程式に適用できるという説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "正則性を開領域上の複素微分可能性として記述し、有界性と無限遠での極限、重複度を区別。ガウスの初期の位相的議論を補足。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "大円上の回転数と原点を避ける連続変形、P(0)=a0 の場合分け、1/P の整関数性と有界性、因数定理による根の個数を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。図の縮小先を原点とする誤りを修正。13版のMermaid 1図と数式をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ウィスコンシン大学の証明資料と定理の条件を参照。75件のサイト内パスが既存全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "定理の対象を一変数の非定数複素多項式に限定し、回転数の議論、正則性、有界性、重複度を明確化。図の縮小先を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    },
+    "post/fundamental-theorem-of-algebra/index.es.md": {
+      "source": "post/fundamental-theorem-of-algebra/index.md",
+      "sourceHash": "657182206be47891ad03a6345f98e69e5aa11fee7c75aa78e7a191e807f4efb7",
+      "translationHash": "0ebe01bec06f222c194b156262dc6a1b9fbfd3a13268c6a23a11eeb42b9d23e6",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の定理の条件、歴史、回転数の直観、リウヴィルによる背理法、因数分解を照合。任意の方程式に適用できるという説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "正則性を開領域上の複素微分可能性として記述し、有界性と無限遠での極限、重複度を区別。ガウスの初期の位相的議論を補足。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "大円上の回転数と原点を避ける連続変形、P(0)=a0 の場合分け、1/P の整関数性と有界性、因数定理による根の個数を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。図の縮小先を原点とする誤りを修正。13版のMermaid 1図と数式をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ウィスコンシン大学の証明資料と定理の条件を参照。75件のサイト内パスが既存全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "定理の対象を一変数の非定数複素多項式に限定し、回転数の議論、正則性、有界性、重複度を明確化。図の縮小先を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    },
+    "post/fundamental-theorem-of-algebra/index.fr.md": {
+      "source": "post/fundamental-theorem-of-algebra/index.md",
+      "sourceHash": "657182206be47891ad03a6345f98e69e5aa11fee7c75aa78e7a191e807f4efb7",
+      "translationHash": "29cac0f1b063f1acf86f04df9eabca0b38416a0b31698b9be21102da4f71029f",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の定理の条件、歴史、回転数の直観、リウヴィルによる背理法、因数分解を照合。任意の方程式に適用できるという説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "正則性を開領域上の複素微分可能性として記述し、有界性と無限遠での極限、重複度を区別。ガウスの初期の位相的議論を補足。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "大円上の回転数と原点を避ける連続変形、P(0)=a0 の場合分け、1/P の整関数性と有界性、因数定理による根の個数を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。図の縮小先を原点とする誤りを修正。13版のMermaid 1図と数式をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ウィスコンシン大学の証明資料と定理の条件を参照。75件のサイト内パスが既存全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "定理の対象を一変数の非定数複素多項式に限定し、回転数の議論、正則性、有界性、重複度を明確化。図の縮小先を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    },
+    "post/fundamental-theorem-of-algebra/index.hi.md": {
+      "source": "post/fundamental-theorem-of-algebra/index.md",
+      "sourceHash": "657182206be47891ad03a6345f98e69e5aa11fee7c75aa78e7a191e807f4efb7",
+      "translationHash": "8386abe481f0679dc1181d6bf4f4a8438d50b97adf6b57f6fc090013c5f55052",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の定理の条件、歴史、回転数の直観、リウヴィルによる背理法、因数分解を照合。任意の方程式に適用できるという説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "正則性を開領域上の複素微分可能性として記述し、有界性と無限遠での極限、重複度を区別。ガウスの初期の位相的議論を補足。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "大円上の回転数と原点を避ける連続変形、P(0)=a0 の場合分け、1/P の整関数性と有界性、因数定理による根の個数を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。図の縮小先を原点とする誤りを修正。13版のMermaid 1図と数式をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ウィスコンシン大学の証明資料と定理の条件を参照。75件のサイト内パスが既存全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "定理の対象を一変数の非定数複素多項式に限定し、回転数の議論、正則性、有界性、重複度を明確化。図の縮小先を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    },
+    "post/fundamental-theorem-of-algebra/index.id.md": {
+      "source": "post/fundamental-theorem-of-algebra/index.md",
+      "sourceHash": "657182206be47891ad03a6345f98e69e5aa11fee7c75aa78e7a191e807f4efb7",
+      "translationHash": "06990d0b41dd367d37ec7b32559ddabdaeda08ed1807effaa128fff5a7683f57",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の定理の条件、歴史、回転数の直観、リウヴィルによる背理法、因数分解を照合。任意の方程式に適用できるという説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "正則性を開領域上の複素微分可能性として記述し、有界性と無限遠での極限、重複度を区別。ガウスの初期の位相的議論を補足。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "大円上の回転数と原点を避ける連続変形、P(0)=a0 の場合分け、1/P の整関数性と有界性、因数定理による根の個数を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。図の縮小先を原点とする誤りを修正。13版のMermaid 1図と数式をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ウィスコンシン大学の証明資料と定理の条件を参照。75件のサイト内パスが既存全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "定理の対象を一変数の非定数複素多項式に限定し、回転数の議論、正則性、有界性、重複度を明確化。図の縮小先を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    },
+    "post/fundamental-theorem-of-algebra/index.ko.md": {
+      "source": "post/fundamental-theorem-of-algebra/index.md",
+      "sourceHash": "657182206be47891ad03a6345f98e69e5aa11fee7c75aa78e7a191e807f4efb7",
+      "translationHash": "c0ee1fe6fcfcf4c86ddd13753ad9f22199688248ebb1b4d5815e0fa197017140",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の定理の条件、歴史、回転数の直観、リウヴィルによる背理法、因数分解を照合。任意の方程式に適用できるという説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "正則性を開領域上の複素微分可能性として記述し、有界性と無限遠での極限、重複度を区別。ガウスの初期の位相的議論を補足。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "大円上の回転数と原点を避ける連続変形、P(0)=a0 の場合分け、1/P の整関数性と有界性、因数定理による根の個数を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。図の縮小先を原点とする誤りを修正。13版のMermaid 1図と数式をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ウィスコンシン大学の証明資料と定理の条件を参照。75件のサイト内パスが既存全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "定理の対象を一変数の非定数複素多項式に限定し、回転数の議論、正則性、有界性、重複度を明確化。図の縮小先を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    },
+    "post/fundamental-theorem-of-algebra/index.pt.md": {
+      "source": "post/fundamental-theorem-of-algebra/index.md",
+      "sourceHash": "657182206be47891ad03a6345f98e69e5aa11fee7c75aa78e7a191e807f4efb7",
+      "translationHash": "d72122f756271b061a4447b44d40c7184b44162af4ccb03c1d134344c7e92513",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の定理の条件、歴史、回転数の直観、リウヴィルによる背理法、因数分解を照合。任意の方程式に適用できるという説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "正則性を開領域上の複素微分可能性として記述し、有界性と無限遠での極限、重複度を区別。ガウスの初期の位相的議論を補足。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "大円上の回転数と原点を避ける連続変形、P(0)=a0 の場合分け、1/P の整関数性と有界性、因数定理による根の個数を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。図の縮小先を原点とする誤りを修正。13版のMermaid 1図と数式をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ウィスコンシン大学の証明資料と定理の条件を参照。75件のサイト内パスが既存全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "定理の対象を一変数の非定数複素多項式に限定し、回転数の議論、正則性、有界性、重複度を明確化。図の縮小先を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    },
+    "post/fundamental-theorem-of-algebra/index.ru.md": {
+      "source": "post/fundamental-theorem-of-algebra/index.md",
+      "sourceHash": "657182206be47891ad03a6345f98e69e5aa11fee7c75aa78e7a191e807f4efb7",
+      "translationHash": "4d71351b710274b4741494b41fad453c371429e256050a87569a9cfdd2513619",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の定理の条件、歴史、回転数の直観、リウヴィルによる背理法、因数分解を照合。任意の方程式に適用できるという説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "正則性を開領域上の複素微分可能性として記述し、有界性と無限遠での極限、重複度を区別。ガウスの初期の位相的議論を補足。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "大円上の回転数と原点を避ける連続変形、P(0)=a0 の場合分け、1/P の整関数性と有界性、因数定理による根の個数を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。図の縮小先を原点とする誤りを修正。13版のMermaid 1図と数式をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ウィスコンシン大学の証明資料と定理の条件を参照。75件のサイト内パスが既存全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "定理の対象を一変数の非定数複素多項式に限定し、回転数の議論、正則性、有界性、重複度を明確化。図の縮小先を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    },
+    "post/fundamental-theorem-of-algebra/index.zh-cn.md": {
+      "source": "post/fundamental-theorem-of-algebra/index.md",
+      "sourceHash": "657182206be47891ad03a6345f98e69e5aa11fee7c75aa78e7a191e807f4efb7",
+      "translationHash": "3f4120a850e40723d30a49fe48fa320bf50cb0fba477e9559e7c78257454e6d1",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の定理の条件、歴史、回転数の直観、リウヴィルによる背理法、因数分解を照合。任意の方程式に適用できるという説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "正則性を開領域上の複素微分可能性として記述し、有界性と無限遠での極限、重複度を区別。ガウスの初期の位相的議論を補足。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "大円上の回転数と原点を避ける連続変形、P(0)=a0 の場合分け、1/P の整関数性と有界性、因数定理による根の個数を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。図の縮小先を原点とする誤りを修正。13版のMermaid 1図と数式をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ウィスコンシン大学の証明資料と定理の条件を参照。75件のサイト内パスが既存全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "定理の対象を一変数の非定数複素多項式に限定し、回転数の議論、正則性、有界性、重複度を明確化。図の縮小先を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    },
+    "post/fundamental-theorem-of-algebra/index.zh-tw.md": {
+      "source": "post/fundamental-theorem-of-algebra/index.md",
+      "sourceHash": "657182206be47891ad03a6345f98e69e5aa11fee7c75aa78e7a191e807f4efb7",
+      "translationHash": "e317d0e6aa74e78756f86451740261cbd8d906b6df4884935a06cc33bc6288f0",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の定理の条件、歴史、回転数の直観、リウヴィルによる背理法、因数分解を照合。任意の方程式に適用できるという説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "正則性を開領域上の複素微分可能性として記述し、有界性と無限遠での極限、重複度を区別。ガウスの初期の位相的議論を補足。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "大円上の回転数と原点を避ける連続変形、P(0)=a0 の場合分け、1/P の整関数性と有界性、因数定理による根の個数を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。図の縮小先を原点とする誤りを修正。13版のMermaid 1図と数式をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ウィスコンシン大学の証明資料と定理の条件を参照。75件のサイト内パスが既存全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "定理の対象を一変数の非定数複素多項式に限定し、回転数の議論、正則性、有界性、重複度を明確化。図の縮小先を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    }
+  }
+}

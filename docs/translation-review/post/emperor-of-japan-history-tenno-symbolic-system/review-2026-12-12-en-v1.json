@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/emperor-of-japan-history-tenno-symbolic-system/index.en.md": {
+      "source": "post/emperor-of-japan-history-tenno-symbolic-system/index.md",
+      "sourceHash": "6323c795c463b4523917384e90bf687a8a384230a5e6f71207a8808efdfadbaf",
+      "translationHash": "95fe8008c4ebe2d529a72b3823442752659b285a277f8e1aa5b40c80fd72c40d",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete English article section by section with the Japanese source. Corrected the Guinness sentence to remove unsupported “officially,” changed “over 1,500 years” to approximately 1,500, removed “men” from the one-million-scale guerrilla-uprising estimate, changed failing health to the source’s advanced-age concern, and changed 126 generations to 126 reigns."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked historical names, titles, imperial ritual terms, constitutional language, succession concepts and section/table labels throughout the article. Reviewed frontmatter title and description as well as body text."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared dates, quantities and regnal counts with the source, including approximately 1,500 years, 8 women across 10 reigns, 25 yen, the one-million-scale estimate, 126 reigns and approximately 200 years. Corrected the duration and count wording. No mathematical formulas are present."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all 12 fenced blocks. Seven Mermaid graphs preserve the same flow direction and edge structure. The other five fixed-width outline/table blocks were reviewed; the constitutional comparison table uses extra wrapped lines in English but preserves its header and five comparison rows. No executable code is present."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "Neither the Japanese source nor English translation contains external URLs or internal Markdown link targets."
+        }
+      },
+      "summary": "Full English source-to-translation proofreading completed against the exact recorded revisions. Corrected verified quantity, claim-strength and health-wording mismatches; checked terminology, frontmatter, dates, diagrams, tables and link targets.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native English editor has not verified idiom or register.",
+        "Historical assertions and quotations were compared against the Japanese source but not independently verified against cited primary or secondary references.",
+        "Ten other translations of this article remain unreviewed.",
+        "The site has not been published; post-publication verification remains pending."
+      ]
+    }
+  }
+}

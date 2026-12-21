@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/burnsides-lemma/index.ar.md": {
+      "source": "post/burnsides-lemma/index.md",
+      "sourceHash": "7b6e20d6fde9b57ba9a490e863d1903c517888cc5586402d2fb238477d256f2e",
+      "translationHash": "6ecf9f7f1bc159d2e3956a429bd86dba3dff2e60887aedc11f6da77ae0bd3130",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "قورنت الترجمة العربية كاملةً بالمصدر الياباني. صُحح تعريف X ليعني التوزيعات الستة عشر قبل أخذ الدورانات في الحسبان، وصُحح توصيف نتيجة كوشي لعام 1845 إلى فعل زمرة تبديلات انتقالي؛ وتطابق شرح المجموعات والأمثلة مع المصدر."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "رُوجعت مصطلحات فعل الزمرة والمدار والمثبت والنقطة الثابتة والزمرة الدورية والزمرة ثنائية السطوح ومبرهنة بوليا. وُحّد مصطلح الزمرة ثنائية السطوح ورُموز C4 وD4 وR وF."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "قورنت المعادلات الثماني. تحققت أعداد النقاط الثابتة للدورانات والانعكاسات ونتيجة Burnside؛ وأعاد العد المستقل إنتاج 6 للقلادات و6 للأساور و10 لتلوينات أوجه المكعب ذات لونين."
+        },
+        "code": {
+          "status": "checked",
+          "note": "المقاطع الأربعة مخططان Mermaid؛ فُحص التوازن والتركيب: دورة من أربع عقد وروابطها، ومخطط بستة أنماط. لم يتم عرض المخططات."
+        },
+        "links": {
+          "status": "checked",
+          "note": "وُحّدت مجموعة وجهات الروابط الداخلية مع المصدر بعد إزالة بادئة /ar/؛ أضيف رابطان محليان لكوشي ونظرية المخططات، وجميع ملفات الوجهات العربية موجودة."
+        }
+      },
+      "summary": "رُوجعت الترجمة العربية كاملةً. صُحح تعريف مجموعة التلوينات قبل قسمة الدورانات، وتحديد نتيجة كوشي التاريخية؛ ووُحّد مصطلح الزمرة ثنائية السطوح وأضيفت الروابط العربية لكوشي ونظرية المخططات. تحققت صيغ Burnside وحسابات القلادة والسوار والمكعب ومخططات Mermaid.",
+      "limitations": [
+        "هذه مراجعة بالذكاء الاصطناعي؛ لم يؤكد محرر عربي أو متخصص بشري في الجبر ونظرية الزمر سلامة اللغة والمصطلحات.",
+        "مراجعة ثابتة فقط: لم تُعرض مخططات Mermaid أو تُبنَ صفحات Hugo ولم تُفحص النسخة المنشورة."
+      ]
+    },
+    "post/burnsides-lemma/index.de.md": {
+      "source": "post/burnsides-lemma/index.md",
+      "sourceHash": "7b6e20d6fde9b57ba9a490e863d1903c517888cc5586402d2fb238477d256f2e",
+      "translationHash": "c83dc9784094e1a54bdbba846f9f47501cdc7b7cc432ec47f68518f3ac25b330",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Die vollständige deutsche Übersetzung wurde mit der japanischen Quelle verglichen. Korrigiert wurden die Definition der 16 Ausgangsfärbungen vor der Quotientenbildung, die historische Einordnung von Cauchys transitiver Gruppenwirkung und die Graph-Link-Zuordnung."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Geprüft wurden Gruppenwirkung, Bahn, Fixpunkt, Stabilisator, Orbit-Stabilisator-Satz, zyklische und Diedergruppe sowie Pólya-Zyklenindex. Gruppennamen und Notation sind konsistent."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Alle acht Formeln stimmen nach Lokalisierung der Textlabels überein. Fixpunktzahlen und Burnside-Mittelwerte wurden geprüft; unabhängige endliche Abzählung bestätigt 6 Halsketten, 6 Armbänder und 10 Würfelfärbungen."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Die vier Codefences enthalten zwei Mermaid-Diagramme. Knoten-/Kantenstruktur und sechs Musterlabels wurden statisch geprüft; Diagramme wurden nicht gerendert."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Alle unterschiedlichen internen Linkziele stimmen nach Entfernen des Sprachpräfixes mit der Quelle überein. Der Graph-Link wurde auf das deutsche Gegenstück des japanischen Zielartikels umgestellt; Cauchy- und Zielseiten existieren."
+        }
+      },
+      "summary": "Die vollständige deutsche Übersetzung wurde geprüft. Korrigiert wurden die Ausgangsmenge vor der Quotientenbildung, die historische Einordnung von Cauchys Resultat, der Pólya-Zyklenindex-Begriff und die Übersetzung des Graph-Links. Formeln, Zählbeispiele und Diagrammstruktur wurden geprüft.",
+      "limitations": [
+        "KI-Prüfung; keine deutschsprachige menschliche Redaktion oder Fachperson für Gruppentheorie hat die Übersetzung bestätigt.",
+        "Statische Prüfung: Mermaid nicht gerendert, Hugo nicht gebaut und veröffentlichte Seiten nicht geprüft."
+      ]
+    },
+    "post/burnsides-lemma/index.en.md": {
+      "source": "post/burnsides-lemma/index.md",
+      "sourceHash": "7b6e20d6fde9b57ba9a490e863d1903c517888cc5586402d2fb238477d256f2e",
+      "translationHash": "5a804822d38249f3b612eb8d416fdd02313219823f5618841b506f09fe237992",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete English translation with the Japanese source. Corrected the set of 16 colorings before quotienting by rotations, the scope of Cauchy’s historical result, the permutation/combination wording, and the graph-link target."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed group action, orbit, fixed point, stabilizer, orbit-stabilizer theorem, cyclic/dihedral groups, and Pólya cycle index terminology. Notation and group names are consistent."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "All eight display formulas match after normalizing localized text labels. Fixed-point counts and Burnside averages were checked; independent enumeration confirms 6 necklaces, 6 bracelets, and 10 cube face colorings."
+        },
+        "code": {
+          "status": "checked",
+          "note": "The four code fences contain two Mermaid diagrams. Their structure was checked statically: a four-node/four-edge rotation cycle and six pattern labels. Diagrams were not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Distinct internal destinations match the source after removing the language prefix. The graph theory link now points to the English counterpart of the Japanese target; Cauchy and graph target files exist."
+        }
+      },
+      "summary": "Reviewed the complete English translation. Corrected the definition of the initial colorings before quotienting, the historical scope of Cauchy’s result, permutation/combination wording, and the graph link destination. Checked formulas, counts, and Mermaid structure.",
+      "limitations": [
+        "AI review only; no human English editor or group-theory specialist confirmed the wording.",
+        "Static review only: Mermaid was not rendered, Hugo was not built, and the public pages were not checked."
+      ]
+    },
+    "post/burnsides-lemma/index.es.md": {
+      "source": "post/burnsides-lemma/index.md",
+      "sourceHash": "7b6e20d6fde9b57ba9a490e863d1903c517888cc5586402d2fb238477d256f2e",
+      "translationHash": "812aa1aa6803b50e0cfb753e33cc3738f6b9a46fa932d0ddba39d27120d90db4",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Se comparó la traducción española completa con la fuente japonesa. Se corrigieron la definición de las 16 coloraciones antes de considerar equivalentes las rotaciones, el alcance histórico del resultado de Cauchy y el destino del enlace a teoría de grafos."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Se revisaron acción de grupo, órbita, punto fijo, estabilizador, teorema órbita-estabilizador, grupo cíclico y grupo diédrico, e índice de ciclos de Pólya. La notación es consistente."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Las ocho fórmulas coinciden tras normalizar las etiquetas traducidas. Se comprobaron los puntos fijos y promedios de Burnside; un recuento independiente confirma 6 collares, 6 brazaletes y 10 coloraciones de las caras del cubo."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Los cuatro bloques de código contienen dos diagramas Mermaid. Se comprobó estáticamente su estructura: ciclo de cuatro nodos y cuatro aristas, y seis etiquetas de patrones. No se renderizaron."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Los destinos internos distintos coinciden con los de la fuente tras quitar el prefijo de idioma. El enlace a teoría de grafos ahora apunta a la versión española del destino de origen; los archivos de Cauchy y del grafo existen."
+        }
+      },
+      "summary": "Se revisó toda la traducción española. Se corrigieron la definición del conjunto de coloraciones iniciales, el alcance histórico de Cauchy y el enlace de teoría de grafos. Se comprobaron fórmulas, recuentos y estructura Mermaid.",
+      "limitations": [
+        "Revisión con IA; ningún editor humano hispanohablante ni especialista en teoría de grupos confirmó la redacción.",
+        "Revisión estática: Mermaid no se renderizó, Hugo no se construyó y no se revisó el sitio publicado."
+      ]
+    },
+    "post/burnsides-lemma/index.fr.md": {
+      "source": "post/burnsides-lemma/index.md",
+      "sourceHash": "7b6e20d6fde9b57ba9a490e863d1903c517888cc5586402d2fb238477d256f2e",
+      "translationHash": "14d260ee20dfcb3529cb7fe8a0754638edd10a8f9f26099b1191ece5752a1db5",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "La traduction française complète a été comparée à la source japonaise. La définition des 16 colorations initiales avant quotient par rotations, le champ historique du résultat de Cauchy et le lien vers la théorie des graphes ont été corrigés."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Terminologie vérifiée : action de groupe, orbite, point fixe, stabilisateur, théorème orbite-stabilisateur, groupe cyclique, groupe diédral, indicateur de cycles et théorème de dénombrement de Pólya."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Les huit formules concordent après normalisation des libellés traduits. Les nombres de points fixes et les moyennes de Burnside ont été vérifiés; un dénombrement indépendant confirme 6 colliers, 6 bracelets et 10 colorations des faces du cube."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Les quatre clôtures de code contiennent deux diagrammes Mermaid. Leur structure a été vérifiée statiquement : cycle de quatre sommets et arêtes, puis six motifs. Les diagrammes n’ont pas été rendus."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Les destinations internes distinctes correspondent à la source après retrait du préfixe de langue. Le lien vers la théorie des graphes pointe maintenant vers la traduction française de la cible japonaise; les fichiers Cauchy et graphe existent."
+        }
+      },
+      "summary": "La traduction française complète a été relue. Corrections apportées à la définition de l’ensemble initial de colorations, au résultat historique de Cauchy, à plusieurs formulations françaises et à la destination du lien vers la théorie des graphes. Formules, décomptes et diagrammes vérifiés.",
+      "limitations": [
+        "Révision par IA; aucun éditeur humain francophone ni spécialiste de théorie des groupes n’a confirmé le texte.",
+        "Contrôle statique : Mermaid non rendu, Hugo non construit et pages publiées non vérifiées."
+      ]
+    },
+    "post/burnsides-lemma/index.hi.md": {
+      "source": "post/burnsides-lemma/index.md",
+      "sourceHash": "7b6e20d6fde9b57ba9a490e863d1903c517888cc5586402d2fb238477d256f2e",
+      "translationHash": "546cd6ba2f4c475ec2feec45fbff97fcfb37acbbaa0fffed78b337b387cdfe42",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "जापानी स्रोत के मुकाबले पूरा हिंदी लेख जाँचा गया। इसमें मौजूद विस्तृत 16 रंग-विन्यासों की सूची, कक्षाओं की गणना, समूह-क्रिया, Burnside सूत्र, प्रमाण, इतिहास और घन-रंग उदाहरण भी स्रोत से मिलाए गए। 180° rotation के स्थिर-विन्यासों की सूची सुधारी और कौशी के परिणाम का दायरा संक्रमणशील permutation-group action के रूप में स्पष्ट किया।"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "समूह क्रिया, कक्षा/ऑर्बिट, स्थिर बिंदु, स्थिरक, कक्षा-स्थिरक प्रमेय, चक्रीय और द्वितल समूह, Pólya प्रमेय और cycle index की शब्दावली जाँची; द्वितल समूह मानक हिंदी पद है।"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "LaTeX में control-character क्षति सुधारी। 17 display-math blocks के delimiters संतुलित हैं; rotations के fixed-point counts 16, 2, 4, 2 तथा reflections 4, 4, 8, 8 और Burnside परिणाम 6 जाँचे। Cube rotation classes के counts व fixed colorings का योग 240/24=10 है।"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "लेख में executable code या Mermaid diagram नहीं है; इसलिए कोड जाँच लागू नहीं होती।"
+        },
+        "links": {
+          "status": "checked",
+          "note": "कौशी के लेख और ग्राफ सिद्धांत के समकक्ष लेख के हिंदी आंतरिक लिंक जोड़े; दोनों लक्ष्य फ़ाइलें मौजूद हैं। बार-बार self-link नहीं जोड़े गए।"
+        }
+      },
+      "summary": "पूरे हिंदी लेख की समीक्षा की। LaTeX control-character corruption सुधारी, 180° rotation के स्थिर विन्यासों की सूची ठीक की, आरंभिक color palette सुसंगत किया, dihedral group के लिए मानक द्वितल समूह शब्द रखा, और Cauchy की ऐतिहासिक विशेष स्थिति को ठीक कर स्थानीयकृत लिंक जोड़े।",
+      "limitations": [
+        "AI समीक्षा; हिंदी मानव संपादक या समूह-सिद्धांत विशेषज्ञ ने पुष्टि नहीं की।",
+        "स्थिर समीक्षा: साइट का Hugo build नहीं किया और प्रकाशित पृष्ठ नहीं जाँचा।"
+      ]
+    },
+    "post/burnsides-lemma/index.id.md": {
+      "source": "post/burnsides-lemma/index.md",
+      "sourceHash": "7b6e20d6fde9b57ba9a490e863d1903c517888cc5586402d2fb238477d256f2e",
+      "translationHash": "fabdc2ab374d2e0acacdf92daa90c1e3af85d7021f707468f6a8fd9f90c25935",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Seluruh terjemahan bahasa Indonesia dibandingkan dengan sumber bahasa Jepang. Definisi himpunan X diperjelas sebagai 16 pewarnaan sebelum rotasi diidentifikasi; uraian khusus tentang hasil Cauchy 1845 diperbaiki. Penjelasan orbit, perhitungan kalung dan gelang, pembuktian, serta contoh kubus dicocokkan."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Istilah aksi grup, orbit, titik tetap, stabilisator, teorema orbit-stabilisator, grup siklik, grup dihedral, indeks siklus, serta Teorema Pencacahan Pólya ditinjau dan notasinya dibandingkan dengan sumber."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Ke-14 blok matematika display pada sumber dan terjemahan diperiksa. Jumlah titik tetap rotasi 16, 2, 4, 2; refleksi 4, 4, 8, 8; hasil orbit kalung dan gelang 6; jumlah pewarnaan sisi kubus 10. Perkalian dalam klasifikasi rotasi kubus juga diperiksa."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Dua diagram Mermaid diperiksa secara statis: diagram siklus rotasi memiliki empat status dan empat panah, sedangkan diagram kedua memiliki enam pola. Diagram tidak dirender."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Tautan internal dibandingkan dengan sumber. Tautan Cauchy dan teori graf mengarah ke halaman bahasa Indonesia yang tersedia; tautan lain menuju artikel Burnside yang sama."
+        }
+      },
+      "summary": "Seluruh artikel bahasa Indonesia ditinjau. Koreksi dilakukan pada definisi X, cakupan historis hasil Cauchy, istilah titik tetap dalam sketsa bukti, karakter perkalian pada klasifikasi rotasi kubus, dan tautan menuju artikel teori graf bahasa Indonesia.",
+      "limitations": [
+        "Tinjauan dilakukan oleh AI; editor bahasa Indonesia dan ahli teori grup belum mengonfirmasi pilihan bahasa dan istilah.",
+        "Pemeriksaan statis saja: diagram Mermaid tidak dirender, Hugo tidak dibangun, dan versi yang telah dipublikasikan belum diperiksa."
+      ]
+    },
+    "post/burnsides-lemma/index.ko.md": {
+      "source": "post/burnsides-lemma/index.md",
+      "sourceHash": "7b6e20d6fde9b57ba9a490e863d1903c517888cc5586402d2fb238477d256f2e",
+      "translationHash": "37d6a5310bf624f108e7083b1711725a42a9f85b249b07d71d141ada309ee8d8",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "The full Korean translation was compared with the Japanese source. Corrected X to mean the 16 bead colorings before identifying rotations, corrected Cauchy’s 1845 special case, and redirected the graph link to the corresponding Korean article. Necklace, bracelet, proof, and cube examples were checked."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Group action, orbit, fixed point, stabilizer, orbit-stabilizer theorem, cyclic group, dihedral group, and Pólya cycle-index terminology and notation were checked."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 14 display-math blocks; checked rotation fixed counts 16, 2, 4, 2, reflection counts 4, 4, 8, 8, and totals 6, 6, and 10."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Two Mermaid diagrams were checked statically: a four-state rotation cycle with four edges and a six-pattern diagram. They were not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Internal links were checked against the source and mapped to the ko counterparts; Cauchy and graph-theory targets exist, as does the same-language Burnside page."
+        }
+      },
+      "summary": "Reviewed the complete translation and corrected the definition of X and the scope of Cauchy’s 1845 result; the graph-theory link now points to the matching localized article. Checked the complete prose, terminology, all display equations, examples, diagrams, and internal links.",
+      "limitations": [
+        "AI review; a native-language editor and a group-theory specialist have not confirmed the wording or terminology.",
+        "Static review only: Mermaid diagrams were not rendered, Hugo was not built, and the published page was not checked."
+      ]
+    },
+    "post/burnsides-lemma/index.pt.md": {
+      "source": "post/burnsides-lemma/index.md",
+      "sourceHash": "7b6e20d6fde9b57ba9a490e863d1903c517888cc5586402d2fb238477d256f2e",
+      "translationHash": "3cddfdd867e39c039ad6b9b0c27e3f48e5a9835183dc843c43e06f4d4fdb65dc",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "The full Portuguese translation was compared with the Japanese source. Corrected X to mean the 16 bead colorings before identifying rotations and corrected Cauchy’s 1845 special case. Added the localized graph-article link. Necklace, bracelet, proof, and cube examples were checked."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Ação de grupo, órbita, ponto fixo, estabilizador, teorema órbita-estabilizador, grupo cíclico, grupo diedral, índice de ciclos e teorema de enumeração de Pólya terminology and notation were checked."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 14 display-math blocks; checked rotation fixed counts 16, 2, 4, 2, reflection counts 4, 4, 8, 8, and totals 6, 6, and 10."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Two Mermaid diagrams were checked statically: a four-state rotation cycle with four edges and a six-pattern diagram. They were not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Internal links were checked against the source and mapped to the pt counterparts; Cauchy and graph-theory targets exist, as does the same-language Burnside page."
+        }
+      },
+      "summary": "Reviewed the complete translation and corrected the definition of X and the scope of Cauchy’s 1845 result; the graph-theory link now points to the matching localized article. Checked the complete prose, terminology, all display equations, examples, diagrams, and internal links.",
+      "limitations": [
+        "AI review; a native-language editor and a group-theory specialist have not confirmed the wording or terminology.",
+        "Static review only: Mermaid diagrams were not rendered, Hugo was not built, and the published page was not checked."
+      ]
+    },
+    "post/burnsides-lemma/index.ru.md": {
+      "source": "post/burnsides-lemma/index.md",
+      "sourceHash": "7b6e20d6fde9b57ba9a490e863d1903c517888cc5586402d2fb238477d256f2e",
+      "translationHash": "5ca91bc29f0f7f999c6572f8ff1526464b68e1b71b36e6adf1edc6d8e33600c6",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "The full Russian translation was compared with the Japanese source. Corrected X to mean the 16 bead colorings before identifying rotations and corrected Cauchy’s 1845 special case. Added the localized graph-article link. Necklace, bracelet, proof, and cube examples were checked."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Действие группы, орбита, неподвижная точка, стабилизатор, теорема об орбите и стабилизаторе, циклическая и диэдральная группы, цикловой индекс и теорема Пойа terminology and notation were checked."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 14 display-math blocks; checked rotation fixed counts 16, 2, 4, 2, reflection counts 4, 4, 8, 8, and totals 6, 6, and 10."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Two Mermaid diagrams were checked statically: a four-state rotation cycle with four edges and a six-pattern diagram. They were not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Internal links were checked against the source and mapped to the ru counterparts; Cauchy and graph-theory targets exist, as does the same-language Burnside page."
+        }
+      },
+      "summary": "Reviewed the complete translation and corrected the definition of X and the scope of Cauchy’s 1845 result; the graph-theory link now points to the matching localized article. Checked the complete prose, terminology, all display equations, examples, diagrams, and internal links.",
+      "limitations": [
+        "AI review; a native-language editor and a group-theory specialist have not confirmed the wording or terminology.",
+        "Static review only: Mermaid diagrams were not rendered, Hugo was not built, and the published page was not checked."
+      ]
+    },
+    "post/burnsides-lemma/index.zh-cn.md": {
+      "source": "post/burnsides-lemma/index.md",
+      "sourceHash": "7b6e20d6fde9b57ba9a490e863d1903c517888cc5586402d2fb238477d256f2e",
+      "translationHash": "6485ff807ca3e38ff6655c8566c0032bb6fe9e3d63d09ab692389571233c7c96",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "The full Simplified Chinese translation was compared with the Japanese source. Corrected X to mean the 16 bead colorings before identifying rotations and corrected Cauchy’s 1845 special case. Added the localized graph-article link. Necklace, bracelet, proof, and cube examples were checked."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "群作用、轨道、不动点、稳定子、轨道-稳定子定理、循环群、二面体群、波利亚计数定理及循环指标的术语和记号已核对。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 14 display-math blocks; checked rotation fixed counts 16, 2, 4, 2, reflection counts 4, 4, 8, 8, and totals 6, 6, and 10."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Two Mermaid diagrams were checked statically: a four-state rotation cycle with four edges and a six-pattern diagram. They were not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Internal links were checked against the source and mapped to the zh-cn counterparts; Cauchy and graph-theory targets exist, as does the same-language Burnside page."
+        }
+      },
+      "summary": "Reviewed the complete translation and corrected the definition of X and the scope of Cauchy’s 1845 result; the graph-theory link now points to the matching localized article. Checked the complete prose, terminology, all display equations, examples, diagrams, and internal links.",
+      "limitations": [
+        "AI review; a native-language editor and a group-theory specialist have not confirmed the wording or terminology.",
+        "Static review only: Mermaid diagrams were not rendered, Hugo was not built, and the published page was not checked."
+      ]
+    },
+    "post/burnsides-lemma/index.zh-tw.md": {
+      "source": "post/burnsides-lemma/index.md",
+      "sourceHash": "7b6e20d6fde9b57ba9a490e863d1903c517888cc5586402d2fb238477d256f2e",
+      "translationHash": "ef983a342379aa72211e152884ba7bb6a560600817ad547a02a0c9fe9ef353de",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "The full Traditional Chinese translation was compared with the Japanese source. Corrected X to mean the 16 bead colorings before identifying rotations and corrected Cauchy’s 1845 special case. Added the localized graph-article link. Necklace, bracelet, proof, and cube examples were checked."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "群作用、軌道、不動點、穩定子、軌道-穩定子定理、循環群、二面體群、波利亞計數定理及循環指標的術語和記號已核對。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 14 display-math blocks; checked rotation fixed counts 16, 2, 4, 4, 8, 8, and totals 6, 6, and 10."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Two Mermaid diagrams were checked statically: a four-state rotation cycle with four edges and a six-pattern diagram. They were not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Internal links were checked against the source and mapped to the zh-tw counterparts; Cauchy and graph-theory targets exist, as does the same-language Burnside page."
+        }
+      },
+      "summary": "Reviewed the complete translation and corrected the definition of X and the scope of Cauchy’s 1845 result; the graph-theory link now points to the matching localized article. Checked the complete prose, terminology, all display equations, examples, diagrams, and internal links.",
+      "limitations": [
+        "AI review; a native-language editor and a group-theory specialist have not confirmed the wording or terminology.",
+        "Static review only: Mermaid diagrams were not rendered, Hugo was not built, and the published page was not checked."
+      ]
+    }
+  }
+}

@@ -1,0 +1,453 @@
+{
+  "version": 1,
+  "article": "post/biography-alan-kay",
+  "sourceLocale": "default",
+  "reviewedAt": "2026-11-26",
+  "reviewer": "Codex (AI)",
+  "reviews": {
+    "post/biography-alan-kay/index.ar.md": {
+      "source": "post/biography-alan-kay/index.md",
+      "sourceHash": "659e43f61039151eb72bdaa195bdb4e438aed1a2354ba5495bbfc050ebc4a1cd",
+      "translationHash": "5745c070e7d345288806daf8c57a6a5278c295598111873a85d1a0f667b38c4b",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the ar edition against the Japanese source across all five H2 sections, front matter, the Dynabook feature list, Smalltalk/GUI history, three numbered impact topics, conclusion, and Mermaid relationships. Corrected material historical overstatements about the quote, object-orientation origins, the Dynabook as a finished device, Smalltalk authorship, PARC/Apple causality, GUI history, and direct educational/product lineage. See the article review notes for exact claims and sources."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the localized rendering and consistent use of Alan Kay, Learning Research Group (LRG), Dynabook, Smalltalk, Simula, Xerox Alto, GUI, object, message, and object-oriented programming in context. Reduced wording that described the cell analogy as the sole foundation."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations, quantitative derivations, or worked calculations to recalculate."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable source code is present. Compared the single Mermaid relationship diagram with the source; changed direct arrows from PARC/Alto to later commercial systems into dotted influence links. Hugo successfully rendered each locale."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all 11 Markdown links with the source after normalizing locale prefixes. All three internal article routes resolve to existing bundles and locale pages; all external links use HTTPS. Checked the quotation origin research, 1967 Congressional Record reference, Alan Kay profile, 1972 Dynabook paper, CHM Dynabook/Smalltalk histories, and Stanford PARC visit chronology."
+        }
+      },
+      "summary": "AI proofreading of the ar Alan Kay edition against the Japanese source. Historical framing, terminology, article claims, Mermaid relations, and link coverage were aligned; the localized page rendered in the staged multilingual build.",
+      "limitations": [
+        "Reviewer is an AI system; no independent native-speaker copyedit is claimed.",
+        "Evidence covers only the exact Japanese source and translation hashes recorded here; later edits invalidate this record.",
+        "Childhood anecdotes and all biographical details were not independently re-investigated against archival records; cited sources support the historically revised computing claims.",
+        "This article review does not complete the wider site queue, full-site build, or publication and post-deployment confirmation."
+      ]
+    },
+    "post/biography-alan-kay/index.de.md": {
+      "source": "post/biography-alan-kay/index.md",
+      "sourceHash": "659e43f61039151eb72bdaa195bdb4e438aed1a2354ba5495bbfc050ebc4a1cd",
+      "translationHash": "42ed07ca7833afd8423f906af1f1fe3d9e52d6dd09316390619b1ba54050137f",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the de edition against the Japanese source across all five H2 sections, front matter, the Dynabook feature list, Smalltalk/GUI history, three numbered impact topics, conclusion, and Mermaid relationships. Corrected material historical overstatements about the quote, object-orientation origins, the Dynabook as a finished device, Smalltalk authorship, PARC/Apple causality, GUI history, and direct educational/product lineage. See the article review notes for exact claims and sources."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the localized rendering and consistent use of Alan Kay, Learning Research Group (LRG), Dynabook, Smalltalk, Simula, Xerox Alto, GUI, object, message, and object-oriented programming in context. Reduced wording that described the cell analogy as the sole foundation."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations, quantitative derivations, or worked calculations to recalculate."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable source code is present. Compared the single Mermaid relationship diagram with the source; changed direct arrows from PARC/Alto to later commercial systems into dotted influence links. Hugo successfully rendered each locale."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all 11 Markdown links with the source after normalizing locale prefixes. All three internal article routes resolve to existing bundles and locale pages; all external links use HTTPS. Checked the quotation origin research, 1967 Congressional Record reference, Alan Kay profile, 1972 Dynabook paper, CHM Dynabook/Smalltalk histories, and Stanford PARC visit chronology."
+        }
+      },
+      "summary": "AI proofreading of the de Alan Kay edition against the Japanese source. Historical framing, terminology, article claims, Mermaid relations, and link coverage were aligned; the localized page rendered in the staged multilingual build.",
+      "limitations": [
+        "Reviewer is an AI system; no independent native-speaker copyedit is claimed.",
+        "Evidence covers only the exact Japanese source and translation hashes recorded here; later edits invalidate this record.",
+        "Childhood anecdotes and all biographical details were not independently re-investigated against archival records; cited sources support the historically revised computing claims.",
+        "This article review does not complete the wider site queue, full-site build, or publication and post-deployment confirmation."
+      ]
+    },
+    "post/biography-alan-kay/index.en.md": {
+      "source": "post/biography-alan-kay/index.md",
+      "sourceHash": "659e43f61039151eb72bdaa195bdb4e438aed1a2354ba5495bbfc050ebc4a1cd",
+      "translationHash": "4a101e62037d88c5f5b2ba17f67550a57e235d3e6a04ded6833e220f8075dfb1",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the en edition against the Japanese source across all five H2 sections, front matter, the Dynabook feature list, Smalltalk/GUI history, three numbered impact topics, conclusion, and Mermaid relationships. Corrected material historical overstatements about the quote, object-orientation origins, the Dynabook as a finished device, Smalltalk authorship, PARC/Apple causality, GUI history, and direct educational/product lineage. See the article review notes for exact claims and sources."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the localized rendering and consistent use of Alan Kay, Learning Research Group (LRG), Dynabook, Smalltalk, Simula, Xerox Alto, GUI, object, message, and object-oriented programming in context. Reduced wording that described the cell analogy as the sole foundation."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations, quantitative derivations, or worked calculations to recalculate."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable source code is present. Compared the single Mermaid relationship diagram with the source; changed direct arrows from PARC/Alto to later commercial systems into dotted influence links. Hugo successfully rendered each locale."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all 11 Markdown links with the source after normalizing locale prefixes. All three internal article routes resolve to existing bundles and locale pages; all external links use HTTPS. Checked the quotation origin research, 1967 Congressional Record reference, Alan Kay profile, 1972 Dynabook paper, CHM Dynabook/Smalltalk histories, and Stanford PARC visit chronology."
+        }
+      },
+      "summary": "AI proofreading of the en Alan Kay edition against the Japanese source. Historical framing, terminology, article claims, Mermaid relations, and link coverage were aligned; the localized page rendered in the staged multilingual build.",
+      "limitations": [
+        "Reviewer is an AI system; no independent native-speaker copyedit is claimed.",
+        "Evidence covers only the exact Japanese source and translation hashes recorded here; later edits invalidate this record.",
+        "Childhood anecdotes and all biographical details were not independently re-investigated against archival records; cited sources support the historically revised computing claims.",
+        "This article review does not complete the wider site queue, full-site build, or publication and post-deployment confirmation."
+      ]
+    },
+    "post/biography-alan-kay/index.es.md": {
+      "source": "post/biography-alan-kay/index.md",
+      "sourceHash": "659e43f61039151eb72bdaa195bdb4e438aed1a2354ba5495bbfc050ebc4a1cd",
+      "translationHash": "77a3703ed399403ad943d7265d351330198a3fbafc4a169a4053d0aa90279cc3",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the es edition against the Japanese source across all five H2 sections, front matter, the Dynabook feature list, Smalltalk/GUI history, three numbered impact topics, conclusion, and Mermaid relationships. Corrected material historical overstatements about the quote, object-orientation origins, the Dynabook as a finished device, Smalltalk authorship, PARC/Apple causality, GUI history, and direct educational/product lineage. See the article review notes for exact claims and sources."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the localized rendering and consistent use of Alan Kay, Learning Research Group (LRG), Dynabook, Smalltalk, Simula, Xerox Alto, GUI, object, message, and object-oriented programming in context. Reduced wording that described the cell analogy as the sole foundation."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations, quantitative derivations, or worked calculations to recalculate."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable source code is present. Compared the single Mermaid relationship diagram with the source; changed direct arrows from PARC/Alto to later commercial systems into dotted influence links. Hugo successfully rendered each locale."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all 11 Markdown links with the source after normalizing locale prefixes. All three internal article routes resolve to existing bundles and locale pages; all external links use HTTPS. Checked the quotation origin research, 1967 Congressional Record reference, Alan Kay profile, 1972 Dynabook paper, CHM Dynabook/Smalltalk histories, and Stanford PARC visit chronology."
+        }
+      },
+      "summary": "AI proofreading of the es Alan Kay edition against the Japanese source. Historical framing, terminology, article claims, Mermaid relations, and link coverage were aligned; the localized page rendered in the staged multilingual build.",
+      "limitations": [
+        "Reviewer is an AI system; no independent native-speaker copyedit is claimed.",
+        "Evidence covers only the exact Japanese source and translation hashes recorded here; later edits invalidate this record.",
+        "Childhood anecdotes and all biographical details were not independently re-investigated against archival records; cited sources support the historically revised computing claims.",
+        "This article review does not complete the wider site queue, full-site build, or publication and post-deployment confirmation."
+      ]
+    },
+    "post/biography-alan-kay/index.fr.md": {
+      "source": "post/biography-alan-kay/index.md",
+      "sourceHash": "659e43f61039151eb72bdaa195bdb4e438aed1a2354ba5495bbfc050ebc4a1cd",
+      "translationHash": "7c43431ce75a6b427fc9bf745c22450ce09110d6a0cda4957af90aaf0f98f72b",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the fr edition against the Japanese source across all five H2 sections, front matter, the Dynabook feature list, Smalltalk/GUI history, three numbered impact topics, conclusion, and Mermaid relationships. Corrected material historical overstatements about the quote, object-orientation origins, the Dynabook as a finished device, Smalltalk authorship, PARC/Apple causality, GUI history, and direct educational/product lineage. See the article review notes for exact claims and sources."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the localized rendering and consistent use of Alan Kay, Learning Research Group (LRG), Dynabook, Smalltalk, Simula, Xerox Alto, GUI, object, message, and object-oriented programming in context. Reduced wording that described the cell analogy as the sole foundation."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations, quantitative derivations, or worked calculations to recalculate."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable source code is present. Compared the single Mermaid relationship diagram with the source; changed direct arrows from PARC/Alto to later commercial systems into dotted influence links. Hugo successfully rendered each locale."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all 11 Markdown links with the source after normalizing locale prefixes. All three internal article routes resolve to existing bundles and locale pages; all external links use HTTPS. Checked the quotation origin research, 1967 Congressional Record reference, Alan Kay profile, 1972 Dynabook paper, CHM Dynabook/Smalltalk histories, and Stanford PARC visit chronology."
+        }
+      },
+      "summary": "AI proofreading of the fr Alan Kay edition against the Japanese source. Historical framing, terminology, article claims, Mermaid relations, and link coverage were aligned; the localized page rendered in the staged multilingual build.",
+      "limitations": [
+        "Reviewer is an AI system; no independent native-speaker copyedit is claimed.",
+        "Evidence covers only the exact Japanese source and translation hashes recorded here; later edits invalidate this record.",
+        "Childhood anecdotes and all biographical details were not independently re-investigated against archival records; cited sources support the historically revised computing claims.",
+        "This article review does not complete the wider site queue, full-site build, or publication and post-deployment confirmation."
+      ]
+    },
+    "post/biography-alan-kay/index.hi.md": {
+      "source": "post/biography-alan-kay/index.md",
+      "sourceHash": "659e43f61039151eb72bdaa195bdb4e438aed1a2354ba5495bbfc050ebc4a1cd",
+      "translationHash": "e53ad9fd78fe2f4fa241373683bdab2489374ddb001d74161e93eab25d6acc26",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the hi edition against the Japanese source across all five H2 sections, front matter, the Dynabook feature list, Smalltalk/GUI history, three numbered impact topics, conclusion, and Mermaid relationships. Corrected material historical overstatements about the quote, object-orientation origins, the Dynabook as a finished device, Smalltalk authorship, PARC/Apple causality, GUI history, and direct educational/product lineage. See the article review notes for exact claims and sources."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the localized rendering and consistent use of Alan Kay, Learning Research Group (LRG), Dynabook, Smalltalk, Simula, Xerox Alto, GUI, object, message, and object-oriented programming in context. Reduced wording that described the cell analogy as the sole foundation."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations, quantitative derivations, or worked calculations to recalculate."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable source code is present. Compared the single Mermaid relationship diagram with the source; changed direct arrows from PARC/Alto to later commercial systems into dotted influence links. Hugo successfully rendered each locale."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all 11 Markdown links with the source after normalizing locale prefixes. All three internal article routes resolve to existing bundles and locale pages; all external links use HTTPS. Checked the quotation origin research, 1967 Congressional Record reference, Alan Kay profile, 1972 Dynabook paper, CHM Dynabook/Smalltalk histories, and Stanford PARC visit chronology."
+        }
+      },
+      "summary": "AI proofreading of the hi Alan Kay edition against the Japanese source. Historical framing, terminology, article claims, Mermaid relations, and link coverage were aligned; the localized page rendered in the staged multilingual build.",
+      "limitations": [
+        "Reviewer is an AI system; no independent native-speaker copyedit is claimed.",
+        "Evidence covers only the exact Japanese source and translation hashes recorded here; later edits invalidate this record.",
+        "Childhood anecdotes and all biographical details were not independently re-investigated against archival records; cited sources support the historically revised computing claims.",
+        "This article review does not complete the wider site queue, full-site build, or publication and post-deployment confirmation."
+      ]
+    },
+    "post/biography-alan-kay/index.id.md": {
+      "source": "post/biography-alan-kay/index.md",
+      "sourceHash": "659e43f61039151eb72bdaa195bdb4e438aed1a2354ba5495bbfc050ebc4a1cd",
+      "translationHash": "7299a5705c733b094e19e0d819d6bd285dfe905982c8899d35acada5d2853907",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the id edition against the Japanese source across all five H2 sections, front matter, the Dynabook feature list, Smalltalk/GUI history, three numbered impact topics, conclusion, and Mermaid relationships. Corrected material historical overstatements about the quote, object-orientation origins, the Dynabook as a finished device, Smalltalk authorship, PARC/Apple causality, GUI history, and direct educational/product lineage. See the article review notes for exact claims and sources."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the localized rendering and consistent use of Alan Kay, Learning Research Group (LRG), Dynabook, Smalltalk, Simula, Xerox Alto, GUI, object, message, and object-oriented programming in context. Reduced wording that described the cell analogy as the sole foundation."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations, quantitative derivations, or worked calculations to recalculate."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable source code is present. Compared the single Mermaid relationship diagram with the source; changed direct arrows from PARC/Alto to later commercial systems into dotted influence links. Hugo successfully rendered each locale."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all 11 Markdown links with the source after normalizing locale prefixes. All three internal article routes resolve to existing bundles and locale pages; all external links use HTTPS. Checked the quotation origin research, 1967 Congressional Record reference, Alan Kay profile, 1972 Dynabook paper, CHM Dynabook/Smalltalk histories, and Stanford PARC visit chronology."
+        }
+      },
+      "summary": "AI proofreading of the id Alan Kay edition against the Japanese source. Historical framing, terminology, article claims, Mermaid relations, and link coverage were aligned; the localized page rendered in the staged multilingual build.",
+      "limitations": [
+        "Reviewer is an AI system; no independent native-speaker copyedit is claimed.",
+        "Evidence covers only the exact Japanese source and translation hashes recorded here; later edits invalidate this record.",
+        "Childhood anecdotes and all biographical details were not independently re-investigated against archival records; cited sources support the historically revised computing claims.",
+        "This article review does not complete the wider site queue, full-site build, or publication and post-deployment confirmation."
+      ]
+    },
+    "post/biography-alan-kay/index.ko.md": {
+      "source": "post/biography-alan-kay/index.md",
+      "sourceHash": "659e43f61039151eb72bdaa195bdb4e438aed1a2354ba5495bbfc050ebc4a1cd",
+      "translationHash": "7341a16264995c954e07f5bf0bc2e8409a2ec45d4fc30b3c4c84c312abcba390",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the ko edition against the Japanese source across all five H2 sections, front matter, the Dynabook feature list, Smalltalk/GUI history, three numbered impact topics, conclusion, and Mermaid relationships. Corrected material historical overstatements about the quote, object-orientation origins, the Dynabook as a finished device, Smalltalk authorship, PARC/Apple causality, GUI history, and direct educational/product lineage. See the article review notes for exact claims and sources."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the localized rendering and consistent use of Alan Kay, Learning Research Group (LRG), Dynabook, Smalltalk, Simula, Xerox Alto, GUI, object, message, and object-oriented programming in context. Reduced wording that described the cell analogy as the sole foundation."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations, quantitative derivations, or worked calculations to recalculate."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable source code is present. Compared the single Mermaid relationship diagram with the source; changed direct arrows from PARC/Alto to later commercial systems into dotted influence links. Hugo successfully rendered each locale."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all 11 Markdown links with the source after normalizing locale prefixes. All three internal article routes resolve to existing bundles and locale pages; all external links use HTTPS. Checked the quotation origin research, 1967 Congressional Record reference, Alan Kay profile, 1972 Dynabook paper, CHM Dynabook/Smalltalk histories, and Stanford PARC visit chronology."
+        }
+      },
+      "summary": "AI proofreading of the ko Alan Kay edition against the Japanese source. Historical framing, terminology, article claims, Mermaid relations, and link coverage were aligned; the localized page rendered in the staged multilingual build.",
+      "limitations": [
+        "Reviewer is an AI system; no independent native-speaker copyedit is claimed.",
+        "Evidence covers only the exact Japanese source and translation hashes recorded here; later edits invalidate this record.",
+        "Childhood anecdotes and all biographical details were not independently re-investigated against archival records; cited sources support the historically revised computing claims.",
+        "This article review does not complete the wider site queue, full-site build, or publication and post-deployment confirmation."
+      ]
+    },
+    "post/biography-alan-kay/index.pt.md": {
+      "source": "post/biography-alan-kay/index.md",
+      "sourceHash": "659e43f61039151eb72bdaa195bdb4e438aed1a2354ba5495bbfc050ebc4a1cd",
+      "translationHash": "9423b487b743cf4f7cdb2583f94276c2e22585b9b9709c0b84d57dc619159f59",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the pt edition against the Japanese source across all five H2 sections, front matter, the Dynabook feature list, Smalltalk/GUI history, three numbered impact topics, conclusion, and Mermaid relationships. Corrected material historical overstatements about the quote, object-orientation origins, the Dynabook as a finished device, Smalltalk authorship, PARC/Apple causality, GUI history, and direct educational/product lineage. See the article review notes for exact claims and sources."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the localized rendering and consistent use of Alan Kay, Learning Research Group (LRG), Dynabook, Smalltalk, Simula, Xerox Alto, GUI, object, message, and object-oriented programming in context. Reduced wording that described the cell analogy as the sole foundation."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations, quantitative derivations, or worked calculations to recalculate."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable source code is present. Compared the single Mermaid relationship diagram with the source; changed direct arrows from PARC/Alto to later commercial systems into dotted influence links. Hugo successfully rendered each locale."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all 11 Markdown links with the source after normalizing locale prefixes. All three internal article routes resolve to existing bundles and locale pages; all external links use HTTPS. Checked the quotation origin research, 1967 Congressional Record reference, Alan Kay profile, 1972 Dynabook paper, CHM Dynabook/Smalltalk histories, and Stanford PARC visit chronology."
+        }
+      },
+      "summary": "AI proofreading of the pt Alan Kay edition against the Japanese source. Historical framing, terminology, article claims, Mermaid relations, and link coverage were aligned; the localized page rendered in the staged multilingual build.",
+      "limitations": [
+        "Reviewer is an AI system; no independent native-speaker copyedit is claimed.",
+        "Evidence covers only the exact Japanese source and translation hashes recorded here; later edits invalidate this record.",
+        "Childhood anecdotes and all biographical details were not independently re-investigated against archival records; cited sources support the historically revised computing claims.",
+        "This article review does not complete the wider site queue, full-site build, or publication and post-deployment confirmation."
+      ]
+    },
+    "post/biography-alan-kay/index.ru.md": {
+      "source": "post/biography-alan-kay/index.md",
+      "sourceHash": "659e43f61039151eb72bdaa195bdb4e438aed1a2354ba5495bbfc050ebc4a1cd",
+      "translationHash": "7ca3084e1b28038e858a8efd6263783cbf29de6ee557f039d3aba5480c56304a",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the ru edition against the Japanese source across all five H2 sections, front matter, the Dynabook feature list, Smalltalk/GUI history, three numbered impact topics, conclusion, and Mermaid relationships. Corrected material historical overstatements about the quote, object-orientation origins, the Dynabook as a finished device, Smalltalk authorship, PARC/Apple causality, GUI history, and direct educational/product lineage. See the article review notes for exact claims and sources."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the localized rendering and consistent use of Alan Kay, Learning Research Group (LRG), Dynabook, Smalltalk, Simula, Xerox Alto, GUI, object, message, and object-oriented programming in context. Reduced wording that described the cell analogy as the sole foundation."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations, quantitative derivations, or worked calculations to recalculate."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable source code is present. Compared the single Mermaid relationship diagram with the source; changed direct arrows from PARC/Alto to later commercial systems into dotted influence links. Hugo successfully rendered each locale."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all 11 Markdown links with the source after normalizing locale prefixes. All three internal article routes resolve to existing bundles and locale pages; all external links use HTTPS. Checked the quotation origin research, 1967 Congressional Record reference, Alan Kay profile, 1972 Dynabook paper, CHM Dynabook/Smalltalk histories, and Stanford PARC visit chronology."
+        }
+      },
+      "summary": "AI proofreading of the ru Alan Kay edition against the Japanese source. Historical framing, terminology, article claims, Mermaid relations, and link coverage were aligned; the localized page rendered in the staged multilingual build.",
+      "limitations": [
+        "Reviewer is an AI system; no independent native-speaker copyedit is claimed.",
+        "Evidence covers only the exact Japanese source and translation hashes recorded here; later edits invalidate this record.",
+        "Childhood anecdotes and all biographical details were not independently re-investigated against archival records; cited sources support the historically revised computing claims.",
+        "This article review does not complete the wider site queue, full-site build, or publication and post-deployment confirmation."
+      ]
+    },
+    "post/biography-alan-kay/index.zh-cn.md": {
+      "source": "post/biography-alan-kay/index.md",
+      "sourceHash": "659e43f61039151eb72bdaa195bdb4e438aed1a2354ba5495bbfc050ebc4a1cd",
+      "translationHash": "e7d9b96bb0fb0de3fc0496af11f4f2bbc3f41c5a26a4ce961446dc189698de7a",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the zh-cn edition against the Japanese source across all five H2 sections, front matter, the Dynabook feature list, Smalltalk/GUI history, three numbered impact topics, conclusion, and Mermaid relationships. Corrected material historical overstatements about the quote, object-orientation origins, the Dynabook as a finished device, Smalltalk authorship, PARC/Apple causality, GUI history, and direct educational/product lineage. See the article review notes for exact claims and sources."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the localized rendering and consistent use of Alan Kay, Learning Research Group (LRG), Dynabook, Smalltalk, Simula, Xerox Alto, GUI, object, message, and object-oriented programming in context. Reduced wording that described the cell analogy as the sole foundation."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations, quantitative derivations, or worked calculations to recalculate."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable source code is present. Compared the single Mermaid relationship diagram with the source; changed direct arrows from PARC/Alto to later commercial systems into dotted influence links. Hugo successfully rendered each locale."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all 11 Markdown links with the source after normalizing locale prefixes. All three internal article routes resolve to existing bundles and locale pages; all external links use HTTPS. Checked the quotation origin research, 1967 Congressional Record reference, Alan Kay profile, 1972 Dynabook paper, CHM Dynabook/Smalltalk histories, and Stanford PARC visit chronology."
+        }
+      },
+      "summary": "AI proofreading of the zh-cn Alan Kay edition against the Japanese source. Historical framing, terminology, article claims, Mermaid relations, and link coverage were aligned; the localized page rendered in the staged multilingual build.",
+      "limitations": [
+        "Reviewer is an AI system; no independent native-speaker copyedit is claimed.",
+        "Evidence covers only the exact Japanese source and translation hashes recorded here; later edits invalidate this record.",
+        "Childhood anecdotes and all biographical details were not independently re-investigated against archival records; cited sources support the historically revised computing claims.",
+        "This article review does not complete the wider site queue, full-site build, or publication and post-deployment confirmation."
+      ]
+    },
+    "post/biography-alan-kay/index.zh-tw.md": {
+      "source": "post/biography-alan-kay/index.md",
+      "sourceHash": "659e43f61039151eb72bdaa195bdb4e438aed1a2354ba5495bbfc050ebc4a1cd",
+      "translationHash": "c142eb0cee98f9c0d3a33bd72243790dbd72b9a751b27f9cb048c74d3adf9637",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the zh-tw edition against the Japanese source across all five H2 sections, front matter, the Dynabook feature list, Smalltalk/GUI history, three numbered impact topics, conclusion, and Mermaid relationships. Corrected material historical overstatements about the quote, object-orientation origins, the Dynabook as a finished device, Smalltalk authorship, PARC/Apple causality, GUI history, and direct educational/product lineage. See the article review notes for exact claims and sources."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the localized rendering and consistent use of Alan Kay, Learning Research Group (LRG), Dynabook, Smalltalk, Simula, Xerox Alto, GUI, object, message, and object-oriented programming in context. Reduced wording that described the cell analogy as the sole foundation."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations, quantitative derivations, or worked calculations to recalculate."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable source code is present. Compared the single Mermaid relationship diagram with the source; changed direct arrows from PARC/Alto to later commercial systems into dotted influence links. Hugo successfully rendered each locale."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all 11 Markdown links with the source after normalizing locale prefixes. All three internal article routes resolve to existing bundles and locale pages; all external links use HTTPS. Checked the quotation origin research, 1967 Congressional Record reference, Alan Kay profile, 1972 Dynabook paper, CHM Dynabook/Smalltalk histories, and Stanford PARC visit chronology."
+        }
+      },
+      "summary": "AI proofreading of the zh-tw Alan Kay edition against the Japanese source. Historical framing, terminology, article claims, Mermaid relations, and link coverage were aligned; the localized page rendered in the staged multilingual build.",
+      "limitations": [
+        "Reviewer is an AI system; no independent native-speaker copyedit is claimed.",
+        "Evidence covers only the exact Japanese source and translation hashes recorded here; later edits invalidate this record.",
+        "Childhood anecdotes and all biographical details were not independently re-investigated against archival records; cited sources support the historically revised computing claims.",
+        "This article review does not complete the wider site queue, full-site build, or publication and post-deployment confirmation."
+      ]
+    }
+  }
+}

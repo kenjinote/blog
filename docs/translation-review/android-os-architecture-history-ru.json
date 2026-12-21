@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/android-os-architecture-history/index.ru.md": {
+      "source": "post/android-os-architecture-history/index.md",
+      "sourceHash": "ae186b600ff53f7662f6919829f2d65521f784310a81e1cc03b63c8ef4c8bdf4",
+      "translationHash": "42e0b1de2a889203d7fe26624c8c304c23053b0772550624d26c54cea38ad5aa",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Русский перевод сверен по всем разделам; из текста удалён лишний знак ударения в слове «большую».",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Сопоставлены уровни Android, управление процессами/памятью Linux и LMK, UID/песочница, HAL, Dalvik/JIT, ART/AOT/PGO, AOSP и заключение. Все разделы и ключевые примеры сохранены."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Проверены ядро Linux, LMK, UID, Application Sandbox, HAL/API, Dalvik, .dex, JIT, ART, AOT, PGO, AOSP, Apache License и GPL. Термины технически соответствуют контексту."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "Уравнений нет; проверены пять слоёв, Android 2.2/4.4/5.0/7.0, .dex и версия лицензии."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Единственная диаграмма Mermaid содержит те же компоненты и семь направленных связей; исполняемого кода нет."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Обе внутренние ссылки — история ядра Linux и сборка мусора — имеют локализованные пути /ru/ и присутствуют."
+        }
+      },
+      "limitations": [
+        "校閲はCodexによるAI作業であり、母語話者編集者またはAndroid専門家の人手承認ではありません。",
+        "技術・歴史情報は日本語原文と照合しましたが、独立した外部検証は行っていません。",
+        "Hugoビルドと多言語検査は156ページで成功し、hreflangとサイドバーURLを確認しました。公開と公開後確認は未実施で、他言語と記事が残っています。"
+      ]
+    }
+  }
+}

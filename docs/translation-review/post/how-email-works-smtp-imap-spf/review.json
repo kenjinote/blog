@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/how-email-works-smtp-imap-spf/index.ar.md": {
+      "source": "post/how-email-works-smtp-imap-spf/index.md",
+      "sourceHash": "6b45d882e9081d711eaab9b26141b4fad860df4d710cf7f72dd61d5aaa235c90",
+      "translationHash": "2bb3fb4d21db9de51b89560cc4c72108f1bfb77e9d5dfb9cdc558fe79da05268",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でSMTP投稿・配送、IMAPとPOP3の違い、SPF・DKIM・DMARCの役割を照合。認証が本人や本文の安全性を保証するという誤解を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "RFC 5321、6409、8314、9051、1939、7208、6376、9989、9990を参照。SPFの識別子と結果、DKIMの署名ドメイン、DMARCの整合と受信側の判断を明記。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。SPFの文書用IPアドレスを使う例とDMARCのポリシー値を照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。SPFレコード例と3種類のMermaid図を照合。図のID重複を修正し、13版のHugo出力をEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC Editorの9 URLがHTTP 200を返すことを確認。"
+        }
+      },
+      "summary": "SPFが表示上のFromを直接認証するという誤解、DKIM署名の復号という説明、DMARCの両方成功が必要という誤解を防ぐ説明に修正。2026年のDMARC仕様を参照。",
+      "limitations": [
+        "Codex (AI) による校閲。メール運用の専門家と母語話者の独立校閲は未実施。",
+        "13版の図をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/how-email-works-smtp-imap-spf/index.de.md": {
+      "source": "post/how-email-works-smtp-imap-spf/index.md",
+      "sourceHash": "6b45d882e9081d711eaab9b26141b4fad860df4d710cf7f72dd61d5aaa235c90",
+      "translationHash": "b83c4e6cd1746e6e1931b93fcf5d8df0ac4d2ad9434312c8a5ee1b9055cadac9",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でSMTP投稿・配送、IMAPとPOP3の違い、SPF・DKIM・DMARCの役割を照合。認証が本人や本文の安全性を保証するという誤解を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "RFC 5321、6409、8314、9051、1939、7208、6376、9989、9990を参照。SPFの識別子と結果、DKIMの署名ドメイン、DMARCの整合と受信側の判断を明記。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。SPFの文書用IPアドレスを使う例とDMARCのポリシー値を照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。SPFレコード例と3種類のMermaid図を照合。図のID重複を修正し、13版のHugo出力をEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC Editorの9 URLがHTTP 200を返すことを確認。"
+        }
+      },
+      "summary": "SPFが表示上のFromを直接認証するという誤解、DKIM署名の復号という説明、DMARCの両方成功が必要という誤解を防ぐ説明に修正。2026年のDMARC仕様を参照。",
+      "limitations": [
+        "Codex (AI) による校閲。メール運用の専門家と母語話者の独立校閲は未実施。",
+        "13版の図をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/how-email-works-smtp-imap-spf/index.en.md": {
+      "source": "post/how-email-works-smtp-imap-spf/index.md",
+      "sourceHash": "6b45d882e9081d711eaab9b26141b4fad860df4d710cf7f72dd61d5aaa235c90",
+      "translationHash": "9aa5dfd9eeb4957d29a1a567833b03acc9080baa821f7de7dfd865e7eae53da0",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でSMTP投稿・配送、IMAPとPOP3の違い、SPF・DKIM・DMARCの役割を照合。認証が本人や本文の安全性を保証するという誤解を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "RFC 5321、6409、8314、9051、1939、7208、6376、9989、9990を参照。SPFの識別子と結果、DKIMの署名ドメイン、DMARCの整合と受信側の判断を明記。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。SPFの文書用IPアドレスを使う例とDMARCのポリシー値を照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。SPFレコード例と3種類のMermaid図を照合。図のID重複を修正し、13版のHugo出力をEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC Editorの9 URLがHTTP 200を返すことを確認。"
+        }
+      },
+      "summary": "SPFが表示上のFromを直接認証するという誤解、DKIM署名の復号という説明、DMARCの両方成功が必要という誤解を防ぐ説明に修正。2026年のDMARC仕様を参照。",
+      "limitations": [
+        "Codex (AI) による校閲。メール運用の専門家と母語話者の独立校閲は未実施。",
+        "13版の図をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/how-email-works-smtp-imap-spf/index.es.md": {
+      "source": "post/how-email-works-smtp-imap-spf/index.md",
+      "sourceHash": "6b45d882e9081d711eaab9b26141b4fad860df4d710cf7f72dd61d5aaa235c90",
+      "translationHash": "a029cca55c1f4c69f589ccad7bbd43aa89d49a3a8c044b7af110220fcbb4b3c7",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でSMTP投稿・配送、IMAPとPOP3の違い、SPF・DKIM・DMARCの役割を照合。認証が本人や本文の安全性を保証するという誤解を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "RFC 5321、6409、8314、9051、1939、7208、6376、9989、9990を参照。SPFの識別子と結果、DKIMの署名ドメイン、DMARCの整合と受信側の判断を明記。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。SPFの文書用IPアドレスを使う例とDMARCのポリシー値を照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。SPFレコード例と3種類のMermaid図を照合。図のID重複を修正し、13版のHugo出力をEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC Editorの9 URLがHTTP 200を返すことを確認。"
+        }
+      },
+      "summary": "SPFが表示上のFromを直接認証するという誤解、DKIM署名の復号という説明、DMARCの両方成功が必要という誤解を防ぐ説明に修正。2026年のDMARC仕様を参照。",
+      "limitations": [
+        "Codex (AI) による校閲。メール運用の専門家と母語話者の独立校閲は未実施。",
+        "13版の図をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/how-email-works-smtp-imap-spf/index.fr.md": {
+      "source": "post/how-email-works-smtp-imap-spf/index.md",
+      "sourceHash": "6b45d882e9081d711eaab9b26141b4fad860df4d710cf7f72dd61d5aaa235c90",
+      "translationHash": "10628618817531d7b650c79507bea814e74ff0a913c5e4d4361d503424254915",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でSMTP投稿・配送、IMAPとPOP3の違い、SPF・DKIM・DMARCの役割を照合。認証が本人や本文の安全性を保証するという誤解を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "RFC 5321、6409、8314、9051、1939、7208、6376、9989、9990を参照。SPFの識別子と結果、DKIMの署名ドメイン、DMARCの整合と受信側の判断を明記。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。SPFの文書用IPアドレスを使う例とDMARCのポリシー値を照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。SPFレコード例と3種類のMermaid図を照合。図のID重複を修正し、13版のHugo出力をEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC Editorの9 URLがHTTP 200を返すことを確認。"
+        }
+      },
+      "summary": "SPFが表示上のFromを直接認証するという誤解、DKIM署名の復号という説明、DMARCの両方成功が必要という誤解を防ぐ説明に修正。2026年のDMARC仕様を参照。",
+      "limitations": [
+        "Codex (AI) による校閲。メール運用の専門家と母語話者の独立校閲は未実施。",
+        "13版の図をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/how-email-works-smtp-imap-spf/index.hi.md": {
+      "source": "post/how-email-works-smtp-imap-spf/index.md",
+      "sourceHash": "6b45d882e9081d711eaab9b26141b4fad860df4d710cf7f72dd61d5aaa235c90",
+      "translationHash": "24941160765325a047f61c548d4e3bca154e0f7c7ae39ff223e6267266571710",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でSMTP投稿・配送、IMAPとPOP3の違い、SPF・DKIM・DMARCの役割を照合。認証が本人や本文の安全性を保証するという誤解を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "RFC 5321、6409、8314、9051、1939、7208、6376、9989、9990を参照。SPFの識別子と結果、DKIMの署名ドメイン、DMARCの整合と受信側の判断を明記。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。SPFの文書用IPアドレスを使う例とDMARCのポリシー値を照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。SPFレコード例と3種類のMermaid図を照合。図のID重複を修正し、13版のHugo出力をEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC Editorの9 URLがHTTP 200を返すことを確認。"
+        }
+      },
+      "summary": "SPFが表示上のFromを直接認証するという誤解、DKIM署名の復号という説明、DMARCの両方成功が必要という誤解を防ぐ説明に修正。2026年のDMARC仕様を参照。",
+      "limitations": [
+        "Codex (AI) による校閲。メール運用の専門家と母語話者の独立校閲は未実施。",
+        "13版の図をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/how-email-works-smtp-imap-spf/index.id.md": {
+      "source": "post/how-email-works-smtp-imap-spf/index.md",
+      "sourceHash": "6b45d882e9081d711eaab9b26141b4fad860df4d710cf7f72dd61d5aaa235c90",
+      "translationHash": "a4fd01e8c2e5c5e4e719840c2c37e2b62c04d38b56d0a98c70167c71e0a0e665",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でSMTP投稿・配送、IMAPとPOP3の違い、SPF・DKIM・DMARCの役割を照合。認証が本人や本文の安全性を保証するという誤解を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "RFC 5321、6409、8314、9051、1939、7208、6376、9989、9990を参照。SPFの識別子と結果、DKIMの署名ドメイン、DMARCの整合と受信側の判断を明記。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。SPFの文書用IPアドレスを使う例とDMARCのポリシー値を照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。SPFレコード例と3種類のMermaid図を照合。図のID重複を修正し、13版のHugo出力をEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC Editorの9 URLがHTTP 200を返すことを確認。"
+        }
+      },
+      "summary": "SPFが表示上のFromを直接認証するという誤解、DKIM署名の復号という説明、DMARCの両方成功が必要という誤解を防ぐ説明に修正。2026年のDMARC仕様を参照。",
+      "limitations": [
+        "Codex (AI) による校閲。メール運用の専門家と母語話者の独立校閲は未実施。",
+        "13版の図をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/how-email-works-smtp-imap-spf/index.ko.md": {
+      "source": "post/how-email-works-smtp-imap-spf/index.md",
+      "sourceHash": "6b45d882e9081d711eaab9b26141b4fad860df4d710cf7f72dd61d5aaa235c90",
+      "translationHash": "4c40a34dc83d5af01366da3e76d3eac3b021db7e8055535df9d23155ba816ff4",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でSMTP投稿・配送、IMAPとPOP3の違い、SPF・DKIM・DMARCの役割を照合。認証が本人や本文の安全性を保証するという誤解を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "RFC 5321、6409、8314、9051、1939、7208、6376、9989、9990を参照。SPFの識別子と結果、DKIMの署名ドメイン、DMARCの整合と受信側の判断を明記。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。SPFの文書用IPアドレスを使う例とDMARCのポリシー値を照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。SPFレコード例と3種類のMermaid図を照合。図のID重複を修正し、13版のHugo出力をEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC Editorの9 URLがHTTP 200を返すことを確認。"
+        }
+      },
+      "summary": "SPFが表示上のFromを直接認証するという誤解、DKIM署名の復号という説明、DMARCの両方成功が必要という誤解を防ぐ説明に修正。2026年のDMARC仕様を参照。",
+      "limitations": [
+        "Codex (AI) による校閲。メール運用の専門家と母語話者の独立校閲は未実施。",
+        "13版の図をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/how-email-works-smtp-imap-spf/index.pt.md": {
+      "source": "post/how-email-works-smtp-imap-spf/index.md",
+      "sourceHash": "6b45d882e9081d711eaab9b26141b4fad860df4d710cf7f72dd61d5aaa235c90",
+      "translationHash": "ab6ab53aa6a842065399d99bf7470a921941be0b846f75bd908a2ea102cca50b",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でSMTP投稿・配送、IMAPとPOP3の違い、SPF・DKIM・DMARCの役割を照合。認証が本人や本文の安全性を保証するという誤解を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "RFC 5321、6409、8314、9051、1939、7208、6376、9989、9990を参照。SPFの識別子と結果、DKIMの署名ドメイン、DMARCの整合と受信側の判断を明記。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。SPFの文書用IPアドレスを使う例とDMARCのポリシー値を照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。SPFレコード例と3種類のMermaid図を照合。図のID重複を修正し、13版のHugo出力をEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC Editorの9 URLがHTTP 200を返すことを確認。"
+        }
+      },
+      "summary": "SPFが表示上のFromを直接認証するという誤解、DKIM署名の復号という説明、DMARCの両方成功が必要という誤解を防ぐ説明に修正。2026年のDMARC仕様を参照。",
+      "limitations": [
+        "Codex (AI) による校閲。メール運用の専門家と母語話者の独立校閲は未実施。",
+        "13版の図をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/how-email-works-smtp-imap-spf/index.ru.md": {
+      "source": "post/how-email-works-smtp-imap-spf/index.md",
+      "sourceHash": "6b45d882e9081d711eaab9b26141b4fad860df4d710cf7f72dd61d5aaa235c90",
+      "translationHash": "82656f2feb6a1e383cee5758e72d0731ea1e12076b6a2b4babf1fe3b896cbd6f",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でSMTP投稿・配送、IMAPとPOP3の違い、SPF・DKIM・DMARCの役割を照合。認証が本人や本文の安全性を保証するという誤解を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "RFC 5321、6409、8314、9051、1939、7208、6376、9989、9990を参照。SPFの識別子と結果、DKIMの署名ドメイン、DMARCの整合と受信側の判断を明記。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。SPFの文書用IPアドレスを使う例とDMARCのポリシー値を照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。SPFレコード例と3種類のMermaid図を照合。図のID重複を修正し、13版のHugo出力をEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC Editorの9 URLがHTTP 200を返すことを確認。"
+        }
+      },
+      "summary": "SPFが表示上のFromを直接認証するという誤解、DKIM署名の復号という説明、DMARCの両方成功が必要という誤解を防ぐ説明に修正。2026年のDMARC仕様を参照。",
+      "limitations": [
+        "Codex (AI) による校閲。メール運用の専門家と母語話者の独立校閲は未実施。",
+        "13版の図をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/how-email-works-smtp-imap-spf/index.zh-cn.md": {
+      "source": "post/how-email-works-smtp-imap-spf/index.md",
+      "sourceHash": "6b45d882e9081d711eaab9b26141b4fad860df4d710cf7f72dd61d5aaa235c90",
+      "translationHash": "28c38c0842dc4cec1f8c0c536ad1a5511e0753fafe9a8710548edf6024e7f8a4",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でSMTP投稿・配送、IMAPとPOP3の違い、SPF・DKIM・DMARCの役割を照合。認証が本人や本文の安全性を保証するという誤解を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "RFC 5321、6409、8314、9051、1939、7208、6376、9989、9990を参照。SPFの識別子と結果、DKIMの署名ドメイン、DMARCの整合と受信側の判断を明記。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。SPFの文書用IPアドレスを使う例とDMARCのポリシー値を照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。SPFレコード例と3種類のMermaid図を照合。図のID重複を修正し、13版のHugo出力をEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC Editorの9 URLがHTTP 200を返すことを確認。"
+        }
+      },
+      "summary": "SPFが表示上のFromを直接認証するという誤解、DKIM署名の復号という説明、DMARCの両方成功が必要という誤解を防ぐ説明に修正。2026年のDMARC仕様を参照。",
+      "limitations": [
+        "Codex (AI) による校閲。メール運用の専門家と母語話者の独立校閲は未実施。",
+        "13版の図をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/how-email-works-smtp-imap-spf/index.zh-tw.md": {
+      "source": "post/how-email-works-smtp-imap-spf/index.md",
+      "sourceHash": "6b45d882e9081d711eaab9b26141b4fad860df4d710cf7f72dd61d5aaa235c90",
+      "translationHash": "c11047aa1ce36591576d39dc8ba407de55402032bbbe17238fdcf5d7bf2893ab",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でSMTP投稿・配送、IMAPとPOP3の違い、SPF・DKIM・DMARCの役割を照合。認証が本人や本文の安全性を保証するという誤解を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "RFC 5321、6409、8314、9051、1939、7208、6376、9989、9990を参照。SPFの識別子と結果、DKIMの署名ドメイン、DMARCの整合と受信側の判断を明記。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。SPFの文書用IPアドレスを使う例とDMARCのポリシー値を照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。SPFレコード例と3種類のMermaid図を照合。図のID重複を修正し、13版のHugo出力をEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC Editorの9 URLがHTTP 200を返すことを確認。"
+        }
+      },
+      "summary": "SPFが表示上のFromを直接認証するという誤解、DKIM署名の復号という説明、DMARCの両方成功が必要という誤解を防ぐ説明に修正。2026年のDMARC仕様を参照。",
+      "limitations": [
+        "Codex (AI) による校閲。メール運用の専門家と母語話者の独立校閲は未実施。",
+        "13版の図をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    }
+  }
+}

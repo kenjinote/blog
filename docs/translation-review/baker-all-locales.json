@@ -1,0 +1,719 @@
+{
+  "version": 1,
+  "checkedAt": "2026-11-26",
+  "article": "post/baker/index.md",
+  "sourceHash": "f71792633ff3bdd0c5708c0c4c763e2661f4f1a877dcaf4756a12dd8576f3ef1",
+  "allLocales": [
+    "ja",
+    "en",
+    "ar",
+    "de",
+    "es",
+    "fr",
+    "hi",
+    "id",
+    "ko",
+    "pt",
+    "ru",
+    "zh-cn",
+    "zh-tw"
+  ],
+  "reviews": {
+    "post/baker/index.en.md": {
+      "source": "post/baker/index.md",
+      "sourceHash": "f71792633ff3bdd0c5708c0c4c763e2661f4f1a877dcaf4756a12dd8576f3ef1",
+      "translationHash": "d2d0d43da03656992ebd819c578fb4442aecc4244af121bb346f9229e3fddea4",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared every section with the Japanese source and English reference; corrected the Ph.D. year and career chronology, stated Baker’s theorem with its logarithm-branch and nonzero-coefficient conditions, replaced the misleading universal lower-bound constant, corrected the class-number discriminants and proof attribution, repaired self/Lambda links, and clarified the finite-search code example.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "All six article sections were compared with the Japanese source and English reference. Unsupported causal claims about modern computing, cryptography, and the abc conjecture were removed from the conclusion."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed localized forms for algebraic/transcendental number, logarithm branch, linear independence over Q and Qbar, effective lower bound, Thue equation, imaginary quadratic field, fundamental field discriminant, class number, and principal ideal domain."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked Baker’s linear-independence statement and its inhomogeneous form; made the lower estimate input-dependent; expressed the class-number-one list as fundamental field discriminants D_K; and checked the finite-search limits."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Replaced the nonfunctional conceptual SageMath fragment with a Python bounded enumeration. Executed the identical code in all 12 locale files; it returns (-1,-1) and (1,0) inside B=10. Prose explicitly says this illustrative range is not a proved global bound. Mermaid chronology and labels were checked against the article and sources."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All kenji.blog links in each locale resolve to an existing translated article file. Removed links back to the current Baker article and restored the Lambda symbol that had been auto-linked to an unrelated AWS article. Reviewed official university/IMU, scholarly society, and primary historical references."
+        }
+      },
+      "limitations": [
+        "This is an AI proofreading pass. It is not a review by native-language editors or a specialist in transcendence theory, algebraic number theory, or Baker’s original papers.",
+        "Translations were compared section by section with the Japanese and English versions. Idiom, local mathematical nomenclature, and translation nuance may still need native-speaker confirmation.",
+        "Only an isolated Hugo build with a minimal single-page layout was run. The production theme, deployment, and live post-publication output were not verified."
+      ],
+      "sources": [
+        {
+          "title": "MacTutor biography",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Baker_Alan/"
+        },
+        {
+          "title": "Trinity College Cambridge tribute",
+          "url": "https://www.trin.cam.ac.uk/news/tributes-paid-to-professor-alan-baker/"
+        },
+        {
+          "title": "London Mathematical Society, Alan Baker FRS 1939–2018",
+          "url": "https://londmathsoc.onlinelibrary.wiley.com/doi/10.1112/blms.12553"
+        },
+        {
+          "title": "International Mathematical Union, Fields Medals 1970",
+          "url": "https://www.mathunion.org/fileadmin/IMU/Prizes/Fields/1970/index.html"
+        },
+        {
+          "title": "Harold Stark, On the gap in a theorem of Heegner (1969), University of Michigan archive",
+          "url": "https://deepblue.lib.umich.edu/bitstream/handle/2027.42/33039/0000425.pdf"
+        }
+      ]
+    },
+    "post/baker/index.ar.md": {
+      "source": "post/baker/index.md",
+      "sourceHash": "f71792633ff3bdd0c5708c0c4c763e2661f4f1a877dcaf4756a12dd8576f3ef1",
+      "translationHash": "b69769938049e93814adbead2bbebac2775575c65bf3e8eae3bb34c3ac78dd5b",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared every section with the Japanese source and English reference; corrected the Ph.D. year and career chronology, stated Baker’s theorem with its logarithm-branch and nonzero-coefficient conditions, replaced the misleading universal lower-bound constant, corrected the class-number discriminants and proof attribution, repaired self/Lambda links, and clarified the finite-search code example.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "All six article sections were compared with the Japanese source and English reference. Unsupported causal claims about modern computing, cryptography, and the abc conjecture were removed from the conclusion."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed localized forms for algebraic/transcendental number, logarithm branch, linear independence over Q and Qbar, effective lower bound, Thue equation, imaginary quadratic field, fundamental field discriminant, class number, and principal ideal domain."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked Baker’s linear-independence statement and its inhomogeneous form; made the lower estimate input-dependent; expressed the class-number-one list as fundamental field discriminants D_K; and checked the finite-search limits."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Replaced the nonfunctional conceptual SageMath fragment with a Python bounded enumeration. Executed the identical code in all 12 locale files; it returns (-1,-1) and (1,0) inside B=10. Prose explicitly says this illustrative range is not a proved global bound. Mermaid chronology and labels were checked against the article and sources."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All kenji.blog links in each locale resolve to an existing translated article file. Removed links back to the current Baker article and restored the Lambda symbol that had been auto-linked to an unrelated AWS article. Reviewed official university/IMU, scholarly society, and primary historical references."
+        }
+      },
+      "limitations": [
+        "This is an AI proofreading pass. It is not a review by native-language editors or a specialist in transcendence theory, algebraic number theory, or Baker’s original papers.",
+        "Translations were compared section by section with the Japanese and English versions. Idiom, local mathematical nomenclature, and translation nuance may still need native-speaker confirmation.",
+        "Only an isolated Hugo build with a minimal single-page layout was run. The production theme, deployment, and live post-publication output were not verified."
+      ],
+      "sources": [
+        {
+          "title": "MacTutor biography",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Baker_Alan/"
+        },
+        {
+          "title": "Trinity College Cambridge tribute",
+          "url": "https://www.trin.cam.ac.uk/news/tributes-paid-to-professor-alan-baker/"
+        },
+        {
+          "title": "London Mathematical Society, Alan Baker FRS 1939–2018",
+          "url": "https://londmathsoc.onlinelibrary.wiley.com/doi/10.1112/blms.12553"
+        },
+        {
+          "title": "International Mathematical Union, Fields Medals 1970",
+          "url": "https://www.mathunion.org/fileadmin/IMU/Prizes/Fields/1970/index.html"
+        },
+        {
+          "title": "Harold Stark, On the gap in a theorem of Heegner (1969), University of Michigan archive",
+          "url": "https://deepblue.lib.umich.edu/bitstream/handle/2027.42/33039/0000425.pdf"
+        }
+      ]
+    },
+    "post/baker/index.de.md": {
+      "source": "post/baker/index.md",
+      "sourceHash": "f71792633ff3bdd0c5708c0c4c763e2661f4f1a877dcaf4756a12dd8576f3ef1",
+      "translationHash": "5d2059357bd8fd45ad84a144abb50277ea9d8daf6f6b3cd1e48f69d787c4cfb4",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared every section with the Japanese source and English reference; corrected the Ph.D. year and career chronology, stated Baker’s theorem with its logarithm-branch and nonzero-coefficient conditions, replaced the misleading universal lower-bound constant, corrected the class-number discriminants and proof attribution, repaired self/Lambda links, and clarified the finite-search code example.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "All six article sections were compared with the Japanese source and English reference. Unsupported causal claims about modern computing, cryptography, and the abc conjecture were removed from the conclusion."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed localized forms for algebraic/transcendental number, logarithm branch, linear independence over Q and Qbar, effective lower bound, Thue equation, imaginary quadratic field, fundamental field discriminant, class number, and principal ideal domain."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked Baker’s linear-independence statement and its inhomogeneous form; made the lower estimate input-dependent; expressed the class-number-one list as fundamental field discriminants D_K; and checked the finite-search limits."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Replaced the nonfunctional conceptual SageMath fragment with a Python bounded enumeration. Executed the identical code in all 12 locale files; it returns (-1,-1) and (1,0) inside B=10. Prose explicitly says this illustrative range is not a proved global bound. Mermaid chronology and labels were checked against the article and sources."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All kenji.blog links in each locale resolve to an existing translated article file. Removed links back to the current Baker article and restored the Lambda symbol that had been auto-linked to an unrelated AWS article. Reviewed official university/IMU, scholarly society, and primary historical references."
+        }
+      },
+      "limitations": [
+        "This is an AI proofreading pass. It is not a review by native-language editors or a specialist in transcendence theory, algebraic number theory, or Baker’s original papers.",
+        "Translations were compared section by section with the Japanese and English versions. Idiom, local mathematical nomenclature, and translation nuance may still need native-speaker confirmation.",
+        "Only an isolated Hugo build with a minimal single-page layout was run. The production theme, deployment, and live post-publication output were not verified."
+      ],
+      "sources": [
+        {
+          "title": "MacTutor biography",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Baker_Alan/"
+        },
+        {
+          "title": "Trinity College Cambridge tribute",
+          "url": "https://www.trin.cam.ac.uk/news/tributes-paid-to-professor-alan-baker/"
+        },
+        {
+          "title": "London Mathematical Society, Alan Baker FRS 1939–2018",
+          "url": "https://londmathsoc.onlinelibrary.wiley.com/doi/10.1112/blms.12553"
+        },
+        {
+          "title": "International Mathematical Union, Fields Medals 1970",
+          "url": "https://www.mathunion.org/fileadmin/IMU/Prizes/Fields/1970/index.html"
+        },
+        {
+          "title": "Harold Stark, On the gap in a theorem of Heegner (1969), University of Michigan archive",
+          "url": "https://deepblue.lib.umich.edu/bitstream/handle/2027.42/33039/0000425.pdf"
+        }
+      ]
+    },
+    "post/baker/index.es.md": {
+      "source": "post/baker/index.md",
+      "sourceHash": "f71792633ff3bdd0c5708c0c4c763e2661f4f1a877dcaf4756a12dd8576f3ef1",
+      "translationHash": "a720f7ee72427dd77e1cc992bd78e507e1182e97060185ee629dfee8e567f488",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared every section with the Japanese source and English reference; corrected the Ph.D. year and career chronology, stated Baker’s theorem with its logarithm-branch and nonzero-coefficient conditions, replaced the misleading universal lower-bound constant, corrected the class-number discriminants and proof attribution, repaired self/Lambda links, and clarified the finite-search code example.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "All six article sections were compared with the Japanese source and English reference. Unsupported causal claims about modern computing, cryptography, and the abc conjecture were removed from the conclusion."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed localized forms for algebraic/transcendental number, logarithm branch, linear independence over Q and Qbar, effective lower bound, Thue equation, imaginary quadratic field, fundamental field discriminant, class number, and principal ideal domain."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked Baker’s linear-independence statement and its inhomogeneous form; made the lower estimate input-dependent; expressed the class-number-one list as fundamental field discriminants D_K; and checked the finite-search limits."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Replaced the nonfunctional conceptual SageMath fragment with a Python bounded enumeration. Executed the identical code in all 12 locale files; it returns (-1,-1) and (1,0) inside B=10. Prose explicitly says this illustrative range is not a proved global bound. Mermaid chronology and labels were checked against the article and sources."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All kenji.blog links in each locale resolve to an existing translated article file. Removed links back to the current Baker article and restored the Lambda symbol that had been auto-linked to an unrelated AWS article. Reviewed official university/IMU, scholarly society, and primary historical references."
+        }
+      },
+      "limitations": [
+        "This is an AI proofreading pass. It is not a review by native-language editors or a specialist in transcendence theory, algebraic number theory, or Baker’s original papers.",
+        "Translations were compared section by section with the Japanese and English versions. Idiom, local mathematical nomenclature, and translation nuance may still need native-speaker confirmation.",
+        "Only an isolated Hugo build with a minimal single-page layout was run. The production theme, deployment, and live post-publication output were not verified."
+      ],
+      "sources": [
+        {
+          "title": "MacTutor biography",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Baker_Alan/"
+        },
+        {
+          "title": "Trinity College Cambridge tribute",
+          "url": "https://www.trin.cam.ac.uk/news/tributes-paid-to-professor-alan-baker/"
+        },
+        {
+          "title": "London Mathematical Society, Alan Baker FRS 1939–2018",
+          "url": "https://londmathsoc.onlinelibrary.wiley.com/doi/10.1112/blms.12553"
+        },
+        {
+          "title": "International Mathematical Union, Fields Medals 1970",
+          "url": "https://www.mathunion.org/fileadmin/IMU/Prizes/Fields/1970/index.html"
+        },
+        {
+          "title": "Harold Stark, On the gap in a theorem of Heegner (1969), University of Michigan archive",
+          "url": "https://deepblue.lib.umich.edu/bitstream/handle/2027.42/33039/0000425.pdf"
+        }
+      ]
+    },
+    "post/baker/index.fr.md": {
+      "source": "post/baker/index.md",
+      "sourceHash": "f71792633ff3bdd0c5708c0c4c763e2661f4f1a877dcaf4756a12dd8576f3ef1",
+      "translationHash": "adb500232d14c15b4ca7e9fae9fda36272e52bf872b23b22880018406bf1f6c0",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared every section with the Japanese source and English reference; corrected the Ph.D. year and career chronology, stated Baker’s theorem with its logarithm-branch and nonzero-coefficient conditions, replaced the misleading universal lower-bound constant, corrected the class-number discriminants and proof attribution, repaired self/Lambda links, and clarified the finite-search code example.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "All six article sections were compared with the Japanese source and English reference. Unsupported causal claims about modern computing, cryptography, and the abc conjecture were removed from the conclusion."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed localized forms for algebraic/transcendental number, logarithm branch, linear independence over Q and Qbar, effective lower bound, Thue equation, imaginary quadratic field, fundamental field discriminant, class number, and principal ideal domain."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked Baker’s linear-independence statement and its inhomogeneous form; made the lower estimate input-dependent; expressed the class-number-one list as fundamental field discriminants D_K; and checked the finite-search limits."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Replaced the nonfunctional conceptual SageMath fragment with a Python bounded enumeration. Executed the identical code in all 12 locale files; it returns (-1,-1) and (1,0) inside B=10. Prose explicitly says this illustrative range is not a proved global bound. Mermaid chronology and labels were checked against the article and sources."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All kenji.blog links in each locale resolve to an existing translated article file. Removed links back to the current Baker article and restored the Lambda symbol that had been auto-linked to an unrelated AWS article. Reviewed official university/IMU, scholarly society, and primary historical references."
+        }
+      },
+      "limitations": [
+        "This is an AI proofreading pass. It is not a review by native-language editors or a specialist in transcendence theory, algebraic number theory, or Baker’s original papers.",
+        "Translations were compared section by section with the Japanese and English versions. Idiom, local mathematical nomenclature, and translation nuance may still need native-speaker confirmation.",
+        "Only an isolated Hugo build with a minimal single-page layout was run. The production theme, deployment, and live post-publication output were not verified."
+      ],
+      "sources": [
+        {
+          "title": "MacTutor biography",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Baker_Alan/"
+        },
+        {
+          "title": "Trinity College Cambridge tribute",
+          "url": "https://www.trin.cam.ac.uk/news/tributes-paid-to-professor-alan-baker/"
+        },
+        {
+          "title": "London Mathematical Society, Alan Baker FRS 1939–2018",
+          "url": "https://londmathsoc.onlinelibrary.wiley.com/doi/10.1112/blms.12553"
+        },
+        {
+          "title": "International Mathematical Union, Fields Medals 1970",
+          "url": "https://www.mathunion.org/fileadmin/IMU/Prizes/Fields/1970/index.html"
+        },
+        {
+          "title": "Harold Stark, On the gap in a theorem of Heegner (1969), University of Michigan archive",
+          "url": "https://deepblue.lib.umich.edu/bitstream/handle/2027.42/33039/0000425.pdf"
+        }
+      ]
+    },
+    "post/baker/index.hi.md": {
+      "source": "post/baker/index.md",
+      "sourceHash": "f71792633ff3bdd0c5708c0c4c763e2661f4f1a877dcaf4756a12dd8576f3ef1",
+      "translationHash": "095c22ec871dc4e1c42d633dc82cc1a4233b2c96924bba64397c0e3a9c64c93e",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared every section with the Japanese source and English reference; corrected the Ph.D. year and career chronology, stated Baker’s theorem with its logarithm-branch and nonzero-coefficient conditions, replaced the misleading universal lower-bound constant, corrected the class-number discriminants and proof attribution, repaired self/Lambda links, and clarified the finite-search code example.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "All six article sections were compared with the Japanese source and English reference. Unsupported causal claims about modern computing, cryptography, and the abc conjecture were removed from the conclusion."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed localized forms for algebraic/transcendental number, logarithm branch, linear independence over Q and Qbar, effective lower bound, Thue equation, imaginary quadratic field, fundamental field discriminant, class number, and principal ideal domain."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked Baker’s linear-independence statement and its inhomogeneous form; made the lower estimate input-dependent; expressed the class-number-one list as fundamental field discriminants D_K; and checked the finite-search limits."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Replaced the nonfunctional conceptual SageMath fragment with a Python bounded enumeration. Executed the identical code in all 12 locale files; it returns (-1,-1) and (1,0) inside B=10. Prose explicitly says this illustrative range is not a proved global bound. Mermaid chronology and labels were checked against the article and sources."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All kenji.blog links in each locale resolve to an existing translated article file. Removed links back to the current Baker article and restored the Lambda symbol that had been auto-linked to an unrelated AWS article. Reviewed official university/IMU, scholarly society, and primary historical references."
+        }
+      },
+      "limitations": [
+        "This is an AI proofreading pass. It is not a review by native-language editors or a specialist in transcendence theory, algebraic number theory, or Baker’s original papers.",
+        "Translations were compared section by section with the Japanese and English versions. Idiom, local mathematical nomenclature, and translation nuance may still need native-speaker confirmation.",
+        "Only an isolated Hugo build with a minimal single-page layout was run. The production theme, deployment, and live post-publication output were not verified."
+      ],
+      "sources": [
+        {
+          "title": "MacTutor biography",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Baker_Alan/"
+        },
+        {
+          "title": "Trinity College Cambridge tribute",
+          "url": "https://www.trin.cam.ac.uk/news/tributes-paid-to-professor-alan-baker/"
+        },
+        {
+          "title": "London Mathematical Society, Alan Baker FRS 1939–2018",
+          "url": "https://londmathsoc.onlinelibrary.wiley.com/doi/10.1112/blms.12553"
+        },
+        {
+          "title": "International Mathematical Union, Fields Medals 1970",
+          "url": "https://www.mathunion.org/fileadmin/IMU/Prizes/Fields/1970/index.html"
+        },
+        {
+          "title": "Harold Stark, On the gap in a theorem of Heegner (1969), University of Michigan archive",
+          "url": "https://deepblue.lib.umich.edu/bitstream/handle/2027.42/33039/0000425.pdf"
+        }
+      ]
+    },
+    "post/baker/index.id.md": {
+      "source": "post/baker/index.md",
+      "sourceHash": "f71792633ff3bdd0c5708c0c4c763e2661f4f1a877dcaf4756a12dd8576f3ef1",
+      "translationHash": "f9a546b5956acf52d7fb52b22b1505268e4ea53c3a55554acd8294e688a197d1",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared every section with the Japanese source and English reference; corrected the Ph.D. year and career chronology, stated Baker’s theorem with its logarithm-branch and nonzero-coefficient conditions, replaced the misleading universal lower-bound constant, corrected the class-number discriminants and proof attribution, repaired self/Lambda links, and clarified the finite-search code example.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "All six article sections were compared with the Japanese source and English reference. Unsupported causal claims about modern computing, cryptography, and the abc conjecture were removed from the conclusion."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed localized forms for algebraic/transcendental number, logarithm branch, linear independence over Q and Qbar, effective lower bound, Thue equation, imaginary quadratic field, fundamental field discriminant, class number, and principal ideal domain."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked Baker’s linear-independence statement and its inhomogeneous form; made the lower estimate input-dependent; expressed the class-number-one list as fundamental field discriminants D_K; and checked the finite-search limits."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Replaced the nonfunctional conceptual SageMath fragment with a Python bounded enumeration. Executed the identical code in all 12 locale files; it returns (-1,-1) and (1,0) inside B=10. Prose explicitly says this illustrative range is not a proved global bound. Mermaid chronology and labels were checked against the article and sources."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All kenji.blog links in each locale resolve to an existing translated article file. Removed links back to the current Baker article and restored the Lambda symbol that had been auto-linked to an unrelated AWS article. Reviewed official university/IMU, scholarly society, and primary historical references."
+        }
+      },
+      "limitations": [
+        "This is an AI proofreading pass. It is not a review by native-language editors or a specialist in transcendence theory, algebraic number theory, or Baker’s original papers.",
+        "Translations were compared section by section with the Japanese and English versions. Idiom, local mathematical nomenclature, and translation nuance may still need native-speaker confirmation.",
+        "Only an isolated Hugo build with a minimal single-page layout was run. The production theme, deployment, and live post-publication output were not verified."
+      ],
+      "sources": [
+        {
+          "title": "MacTutor biography",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Baker_Alan/"
+        },
+        {
+          "title": "Trinity College Cambridge tribute",
+          "url": "https://www.trin.cam.ac.uk/news/tributes-paid-to-professor-alan-baker/"
+        },
+        {
+          "title": "London Mathematical Society, Alan Baker FRS 1939–2018",
+          "url": "https://londmathsoc.onlinelibrary.wiley.com/doi/10.1112/blms.12553"
+        },
+        {
+          "title": "International Mathematical Union, Fields Medals 1970",
+          "url": "https://www.mathunion.org/fileadmin/IMU/Prizes/Fields/1970/index.html"
+        },
+        {
+          "title": "Harold Stark, On the gap in a theorem of Heegner (1969), University of Michigan archive",
+          "url": "https://deepblue.lib.umich.edu/bitstream/handle/2027.42/33039/0000425.pdf"
+        }
+      ]
+    },
+    "post/baker/index.ko.md": {
+      "source": "post/baker/index.md",
+      "sourceHash": "f71792633ff3bdd0c5708c0c4c763e2661f4f1a877dcaf4756a12dd8576f3ef1",
+      "translationHash": "778e145e0a1fb7a61dc2ba78092c4af31ab9a1371e8a5d95a7e23758ccbd6a2a",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared every section with the Japanese source and English reference; corrected the Ph.D. year and career chronology, stated Baker’s theorem with its logarithm-branch and nonzero-coefficient conditions, replaced the misleading universal lower-bound constant, corrected the class-number discriminants and proof attribution, repaired self/Lambda links, and clarified the finite-search code example.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "All six article sections were compared with the Japanese source and English reference. Unsupported causal claims about modern computing, cryptography, and the abc conjecture were removed from the conclusion."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed localized forms for algebraic/transcendental number, logarithm branch, linear independence over Q and Qbar, effective lower bound, Thue equation, imaginary quadratic field, fundamental field discriminant, class number, and principal ideal domain."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked Baker’s linear-independence statement and its inhomogeneous form; made the lower estimate input-dependent; expressed the class-number-one list as fundamental field discriminants D_K; and checked the finite-search limits."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Replaced the nonfunctional conceptual SageMath fragment with a Python bounded enumeration. Executed the identical code in all 12 locale files; it returns (-1,-1) and (1,0) inside B=10. Prose explicitly says this illustrative range is not a proved global bound. Mermaid chronology and labels were checked against the article and sources."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All kenji.blog links in each locale resolve to an existing translated article file. Removed links back to the current Baker article and restored the Lambda symbol that had been auto-linked to an unrelated AWS article. Reviewed official university/IMU, scholarly society, and primary historical references."
+        }
+      },
+      "limitations": [
+        "This is an AI proofreading pass. It is not a review by native-language editors or a specialist in transcendence theory, algebraic number theory, or Baker’s original papers.",
+        "Translations were compared section by section with the Japanese and English versions. Idiom, local mathematical nomenclature, and translation nuance may still need native-speaker confirmation.",
+        "Only an isolated Hugo build with a minimal single-page layout was run. The production theme, deployment, and live post-publication output were not verified."
+      ],
+      "sources": [
+        {
+          "title": "MacTutor biography",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Baker_Alan/"
+        },
+        {
+          "title": "Trinity College Cambridge tribute",
+          "url": "https://www.trin.cam.ac.uk/news/tributes-paid-to-professor-alan-baker/"
+        },
+        {
+          "title": "London Mathematical Society, Alan Baker FRS 1939–2018",
+          "url": "https://londmathsoc.onlinelibrary.wiley.com/doi/10.1112/blms.12553"
+        },
+        {
+          "title": "International Mathematical Union, Fields Medals 1970",
+          "url": "https://www.mathunion.org/fileadmin/IMU/Prizes/Fields/1970/index.html"
+        },
+        {
+          "title": "Harold Stark, On the gap in a theorem of Heegner (1969), University of Michigan archive",
+          "url": "https://deepblue.lib.umich.edu/bitstream/handle/2027.42/33039/0000425.pdf"
+        }
+      ]
+    },
+    "post/baker/index.pt.md": {
+      "source": "post/baker/index.md",
+      "sourceHash": "f71792633ff3bdd0c5708c0c4c763e2661f4f1a877dcaf4756a12dd8576f3ef1",
+      "translationHash": "e070c95783722c6d03634581bbdaa85a9a9bdc24a82cef36b0b700fb7e881743",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared every section with the Japanese source and English reference; corrected the Ph.D. year and career chronology, stated Baker’s theorem with its logarithm-branch and nonzero-coefficient conditions, replaced the misleading universal lower-bound constant, corrected the class-number discriminants and proof attribution, repaired self/Lambda links, and clarified the finite-search code example.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "All six article sections were compared with the Japanese source and English reference. Unsupported causal claims about modern computing, cryptography, and the abc conjecture were removed from the conclusion."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed localized forms for algebraic/transcendental number, logarithm branch, linear independence over Q and Qbar, effective lower bound, Thue equation, imaginary quadratic field, fundamental field discriminant, class number, and principal ideal domain."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked Baker’s linear-independence statement and its inhomogeneous form; made the lower estimate input-dependent; expressed the class-number-one list as fundamental field discriminants D_K; and checked the finite-search limits."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Replaced the nonfunctional conceptual SageMath fragment with a Python bounded enumeration. Executed the identical code in all 12 locale files; it returns (-1,-1) and (1,0) inside B=10. Prose explicitly says this illustrative range is not a proved global bound. Mermaid chronology and labels were checked against the article and sources."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All kenji.blog links in each locale resolve to an existing translated article file. Removed links back to the current Baker article and restored the Lambda symbol that had been auto-linked to an unrelated AWS article. Reviewed official university/IMU, scholarly society, and primary historical references."
+        }
+      },
+      "limitations": [
+        "This is an AI proofreading pass. It is not a review by native-language editors or a specialist in transcendence theory, algebraic number theory, or Baker’s original papers.",
+        "Translations were compared section by section with the Japanese and English versions. Idiom, local mathematical nomenclature, and translation nuance may still need native-speaker confirmation.",
+        "Only an isolated Hugo build with a minimal single-page layout was run. The production theme, deployment, and live post-publication output were not verified."
+      ],
+      "sources": [
+        {
+          "title": "MacTutor biography",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Baker_Alan/"
+        },
+        {
+          "title": "Trinity College Cambridge tribute",
+          "url": "https://www.trin.cam.ac.uk/news/tributes-paid-to-professor-alan-baker/"
+        },
+        {
+          "title": "London Mathematical Society, Alan Baker FRS 1939–2018",
+          "url": "https://londmathsoc.onlinelibrary.wiley.com/doi/10.1112/blms.12553"
+        },
+        {
+          "title": "International Mathematical Union, Fields Medals 1970",
+          "url": "https://www.mathunion.org/fileadmin/IMU/Prizes/Fields/1970/index.html"
+        },
+        {
+          "title": "Harold Stark, On the gap in a theorem of Heegner (1969), University of Michigan archive",
+          "url": "https://deepblue.lib.umich.edu/bitstream/handle/2027.42/33039/0000425.pdf"
+        }
+      ]
+    },
+    "post/baker/index.ru.md": {
+      "source": "post/baker/index.md",
+      "sourceHash": "f71792633ff3bdd0c5708c0c4c763e2661f4f1a877dcaf4756a12dd8576f3ef1",
+      "translationHash": "85aa0ba15b78f1721b603a462a79ec65ef81a84919e06ecef5c723af6551896b",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared every section with the Japanese source and English reference; corrected the Ph.D. year and career chronology, stated Baker’s theorem with its logarithm-branch and nonzero-coefficient conditions, replaced the misleading universal lower-bound constant, corrected the class-number discriminants and proof attribution, repaired self/Lambda links, and clarified the finite-search code example.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "All six article sections were compared with the Japanese source and English reference. Unsupported causal claims about modern computing, cryptography, and the abc conjecture were removed from the conclusion."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed localized forms for algebraic/transcendental number, logarithm branch, linear independence over Q and Qbar, effective lower bound, Thue equation, imaginary quadratic field, fundamental field discriminant, class number, and principal ideal domain."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked Baker’s linear-independence statement and its inhomogeneous form; made the lower estimate input-dependent; expressed the class-number-one list as fundamental field discriminants D_K; and checked the finite-search limits."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Replaced the nonfunctional conceptual SageMath fragment with a Python bounded enumeration. Executed the identical code in all 12 locale files; it returns (-1,-1) and (1,0) inside B=10. Prose explicitly says this illustrative range is not a proved global bound. Mermaid chronology and labels were checked against the article and sources."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All kenji.blog links in each locale resolve to an existing translated article file. Removed links back to the current Baker article and restored the Lambda symbol that had been auto-linked to an unrelated AWS article. Reviewed official university/IMU, scholarly society, and primary historical references."
+        }
+      },
+      "limitations": [
+        "This is an AI proofreading pass. It is not a review by native-language editors or a specialist in transcendence theory, algebraic number theory, or Baker’s original papers.",
+        "Translations were compared section by section with the Japanese and English versions. Idiom, local mathematical nomenclature, and translation nuance may still need native-speaker confirmation.",
+        "Only an isolated Hugo build with a minimal single-page layout was run. The production theme, deployment, and live post-publication output were not verified."
+      ],
+      "sources": [
+        {
+          "title": "MacTutor biography",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Baker_Alan/"
+        },
+        {
+          "title": "Trinity College Cambridge tribute",
+          "url": "https://www.trin.cam.ac.uk/news/tributes-paid-to-professor-alan-baker/"
+        },
+        {
+          "title": "London Mathematical Society, Alan Baker FRS 1939–2018",
+          "url": "https://londmathsoc.onlinelibrary.wiley.com/doi/10.1112/blms.12553"
+        },
+        {
+          "title": "International Mathematical Union, Fields Medals 1970",
+          "url": "https://www.mathunion.org/fileadmin/IMU/Prizes/Fields/1970/index.html"
+        },
+        {
+          "title": "Harold Stark, On the gap in a theorem of Heegner (1969), University of Michigan archive",
+          "url": "https://deepblue.lib.umich.edu/bitstream/handle/2027.42/33039/0000425.pdf"
+        }
+      ]
+    },
+    "post/baker/index.zh-cn.md": {
+      "source": "post/baker/index.md",
+      "sourceHash": "f71792633ff3bdd0c5708c0c4c763e2661f4f1a877dcaf4756a12dd8576f3ef1",
+      "translationHash": "13c7242f81dfa34f053a0de23a374d553aa3a065192718e01a5c5939527c8cdf",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared every section with the Japanese source and English reference; corrected the Ph.D. year and career chronology, stated Baker’s theorem with its logarithm-branch and nonzero-coefficient conditions, replaced the misleading universal lower-bound constant, corrected the class-number discriminants and proof attribution, repaired self/Lambda links, and clarified the finite-search code example.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "All six article sections were compared with the Japanese source and English reference. Unsupported causal claims about modern computing, cryptography, and the abc conjecture were removed from the conclusion."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed localized forms for algebraic/transcendental number, logarithm branch, linear independence over Q and Qbar, effective lower bound, Thue equation, imaginary quadratic field, fundamental field discriminant, class number, and principal ideal domain."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked Baker’s linear-independence statement and its inhomogeneous form; made the lower estimate input-dependent; expressed the class-number-one list as fundamental field discriminants D_K; and checked the finite-search limits."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Replaced the nonfunctional conceptual SageMath fragment with a Python bounded enumeration. Executed the identical code in all 12 locale files; it returns (-1,-1) and (1,0) inside B=10. Prose explicitly says this illustrative range is not a proved global bound. Mermaid chronology and labels were checked against the article and sources."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All kenji.blog links in each locale resolve to an existing translated article file. Removed links back to the current Baker article and restored the Lambda symbol that had been auto-linked to an unrelated AWS article. Reviewed official university/IMU, scholarly society, and primary historical references."
+        }
+      },
+      "limitations": [
+        "This is an AI proofreading pass. It is not a review by native-language editors or a specialist in transcendence theory, algebraic number theory, or Baker’s original papers.",
+        "Translations were compared section by section with the Japanese and English versions. Idiom, local mathematical nomenclature, and translation nuance may still need native-speaker confirmation.",
+        "Only an isolated Hugo build with a minimal single-page layout was run. The production theme, deployment, and live post-publication output were not verified."
+      ],
+      "sources": [
+        {
+          "title": "MacTutor biography",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Baker_Alan/"
+        },
+        {
+          "title": "Trinity College Cambridge tribute",
+          "url": "https://www.trin.cam.ac.uk/news/tributes-paid-to-professor-alan-baker/"
+        },
+        {
+          "title": "London Mathematical Society, Alan Baker FRS 1939–2018",
+          "url": "https://londmathsoc.onlinelibrary.wiley.com/doi/10.1112/blms.12553"
+        },
+        {
+          "title": "International Mathematical Union, Fields Medals 1970",
+          "url": "https://www.mathunion.org/fileadmin/IMU/Prizes/Fields/1970/index.html"
+        },
+        {
+          "title": "Harold Stark, On the gap in a theorem of Heegner (1969), University of Michigan archive",
+          "url": "https://deepblue.lib.umich.edu/bitstream/handle/2027.42/33039/0000425.pdf"
+        }
+      ]
+    },
+    "post/baker/index.zh-tw.md": {
+      "source": "post/baker/index.md",
+      "sourceHash": "f71792633ff3bdd0c5708c0c4c763e2661f4f1a877dcaf4756a12dd8576f3ef1",
+      "translationHash": "e8fb52666c2ed4c6020b9700bace03e5528b03ed94836dcb2f2429dc435b2ebb",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared every section with the Japanese source and English reference; corrected the Ph.D. year and career chronology, stated Baker’s theorem with its logarithm-branch and nonzero-coefficient conditions, replaced the misleading universal lower-bound constant, corrected the class-number discriminants and proof attribution, repaired self/Lambda links, and clarified the finite-search code example.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "All six article sections were compared with the Japanese source and English reference. Unsupported causal claims about modern computing, cryptography, and the abc conjecture were removed from the conclusion."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed localized forms for algebraic/transcendental number, logarithm branch, linear independence over Q and Qbar, effective lower bound, Thue equation, imaginary quadratic field, fundamental field discriminant, class number, and principal ideal domain."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked Baker’s linear-independence statement and its inhomogeneous form; made the lower estimate input-dependent; expressed the class-number-one list as fundamental field discriminants D_K; and checked the finite-search limits."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Replaced the nonfunctional conceptual SageMath fragment with a Python bounded enumeration. Executed the identical code in all 12 locale files; it returns (-1,-1) and (1,0) inside B=10. Prose explicitly says this illustrative range is not a proved global bound. Mermaid chronology and labels were checked against the article and sources."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All kenji.blog links in each locale resolve to an existing translated article file. Removed links back to the current Baker article and restored the Lambda symbol that had been auto-linked to an unrelated AWS article. Reviewed official university/IMU, scholarly society, and primary historical references."
+        }
+      },
+      "limitations": [
+        "This is an AI proofreading pass. It is not a review by native-language editors or a specialist in transcendence theory, algebraic number theory, or Baker’s original papers.",
+        "Translations were compared section by section with the Japanese and English versions. Idiom, local mathematical nomenclature, and translation nuance may still need native-speaker confirmation.",
+        "Only an isolated Hugo build with a minimal single-page layout was run. The production theme, deployment, and live post-publication output were not verified."
+      ],
+      "sources": [
+        {
+          "title": "MacTutor biography",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Baker_Alan/"
+        },
+        {
+          "title": "Trinity College Cambridge tribute",
+          "url": "https://www.trin.cam.ac.uk/news/tributes-paid-to-professor-alan-baker/"
+        },
+        {
+          "title": "London Mathematical Society, Alan Baker FRS 1939–2018",
+          "url": "https://londmathsoc.onlinelibrary.wiley.com/doi/10.1112/blms.12553"
+        },
+        {
+          "title": "International Mathematical Union, Fields Medals 1970",
+          "url": "https://www.mathunion.org/fileadmin/IMU/Prizes/Fields/1970/index.html"
+        },
+        {
+          "title": "Harold Stark, On the gap in a theorem of Heegner (1969), University of Michigan archive",
+          "url": "https://deepblue.lib.umich.edu/bitstream/handle/2027.42/33039/0000425.pdf"
+        }
+      ]
+    }
+  }
+}

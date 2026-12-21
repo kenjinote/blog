@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/archimedes/index.zh-cn.md": {
+      "source": "post/archimedes/index.md",
+      "sourceHash": "0449602debb7255e979416381d469f337357bb841f92befd6c0f5e4a4d7dbf9a",
+      "translationHash": "3a2389ac48f1cecf6a23d80af2bfe1359da5b1e46dd45a23a9cd2ccc01e86b80",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared all six Simplified Chinese chapters with the Japanese source, including meaning, terminology, equations, diagrams, and links. Corrected the “do not disturb” quote, changed “guess” to “estimate,” removed an untranslated English parenthetical, and added a localized first-mention link.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all six chapters and 12 subsections; biography, mathematical results, physics, engineering, and conclusion are present."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Simplified Chinese terminology for exhaustion method, sphere/cylinder geometry, parabolic segment, Archimedean solids, buoyancy, lever, and center of gravity."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared pi bounds, sphere/cylinder volume and total surface formulas, geometric series, and numeric claims; both Mermaid diagrams and equation blocks match."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams with source concepts. Neither article contains executable code."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Removed untranslated English label, added localized first-mention link, and verified Archimedes, Newton, Leibniz, and Descartes links resolve to Simplified Chinese bundles."
+        }
+      },
+      "limitations": [
+        "AI review by Codex, not human proofreading. A native Simplified Chinese editor and mathematics historian may refine wording and terminology.",
+        "Claims were compared with the supplied Japanese source, not independently fact-checked against outside references.",
+        "This is locale 11 of 12 for this article; 1 locale remains. No publication or deployment verification was performed."
+      ]
+    }
+  }
+}

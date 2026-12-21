@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/business-innovators-dilemma/index.ar.md": {
+      "source": "post/business-innovators-dilemma/index.md",
+      "sourceHash": "c9ca72ba1171337f569179f2e61ed61a4bcd8dbb4fd6b7a234513cd97285d66d",
+      "translationHash": "bb4bc632a4db789a7521394e7014524ba6b884d551624c3bcee52e61dc614440",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "The complete ar translation was compared with the Japanese source across the introduction, six sections, disruptive-innovation patterns, HDD/Kodak/SaaS examples, four management strategies, current-AI discussion, conclusion, and numerical examples. Corrected the new-business amount from 1 billion yen to 100 million yen. Added the omitted localized link to the search-engine explainer."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked sustaining/disruptive innovation, low-end and new-market disruption, overshooting, overserved customers, non-consumers, value network, Jobs to be Done, RPV, spin-out, cash cow, and ambidextrous organization terminology."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The source and translation contain no mathematical formulas or derivations. Compared numerical claims, including HDD sizes (14, 8, 5.25, 3.5 inches), the 100-billion/100-million-yen scale example, and the 100% forecast statement."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared both Mermaid flow diagrams: each has 7 nodes and 6 directed edges, with matching flow. The diagrams were not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added a localized link to the search-engine explainer (/ar/p/how-search-engines-work/) corresponding to the Japanese source link. Confirmed the route exists in the checked-in public output for ar."
+        }
+      },
+      "summary": "Complete static review of ar translation. Compared the full article, core framework terminology, numerical examples, both diagrams, and the internal search-engine reference with the Japanese source; corrected confirmed discrepancies noted above.",
+      "limitations": [
+        "AI review; a native-language editor or innovation-management specialist has not confirmed the translation.",
+        "Static review only: Mermaid diagrams were not rendered, Hugo was not rebuilt, and the changed published page was not checked. The linked target route was checked in the existing public output."
+      ]
+    },
+    "post/business-innovators-dilemma/index.de.md": {
+      "source": "post/business-innovators-dilemma/index.md",
+      "sourceHash": "c9ca72ba1171337f569179f2e61ed61a4bcd8dbb4fd6b7a234513cd97285d66d",
+      "translationHash": "1bb5d012909f2d220f01f2e5ac1b20247fe958f78b7fe8781454d1d99e1ad13b",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "The complete de translation was compared with the Japanese source across the introduction, six sections, disruptive-innovation patterns, HDD/Kodak/SaaS examples, four management strategies, current-AI discussion, conclusion, and numerical examples. Corrected the new-business amount from 1 billion yen to 100 million yen. Added the omitted localized link to the search-engine explainer."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked sustaining/disruptive innovation, low-end and new-market disruption, overshooting, overserved customers, non-consumers, value network, Jobs to be Done, RPV, spin-out, cash cow, and ambidextrous organization terminology."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The source and translation contain no mathematical formulas or derivations. Compared numerical claims, including HDD sizes (14, 8, 5.25, 3.5 inches), the 100-billion/100-million-yen scale example, and the 100% forecast statement."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared both Mermaid flow diagrams: each has 7 nodes and 6 directed edges, with matching flow. The diagrams were not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added a localized link to the search-engine explainer (/de/p/how-search-engines-work/) corresponding to the Japanese source link. Confirmed the route exists in the checked-in public output for de."
+        }
+      },
+      "summary": "Complete static review of de translation. Compared the full article, core framework terminology, numerical examples, both diagrams, and the internal search-engine reference with the Japanese source; corrected confirmed discrepancies noted above.",
+      "limitations": [
+        "AI review; a native-language editor or innovation-management specialist has not confirmed the translation.",
+        "Static review only: Mermaid diagrams were not rendered, Hugo was not rebuilt, and the changed published page was not checked. The linked target route was checked in the existing public output."
+      ]
+    },
+    "post/business-innovators-dilemma/index.en.md": {
+      "source": "post/business-innovators-dilemma/index.md",
+      "sourceHash": "c9ca72ba1171337f569179f2e61ed61a4bcd8dbb4fd6b7a234513cd97285d66d",
+      "translationHash": "071e283014e3146272e8dd655b20c7095f720d4c6889d7cc38817dc722b4cba8",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "The complete en translation was compared with the Japanese source across the introduction, six sections, disruptive-innovation patterns, HDD/Kodak/SaaS examples, four management strategies, current-AI discussion, conclusion, and numerical examples. No material meaning-changing omissions or numeric discrepancies were found. Added the omitted localized link to the search-engine explainer."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked sustaining/disruptive innovation, low-end and new-market disruption, overshooting, overserved customers, non-consumers, value network, Jobs to be Done, RPV, spin-out, cash cow, and ambidextrous organization terminology."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The source and translation contain no mathematical formulas or derivations. Compared numerical claims, including HDD sizes (14, 8, 5.25, 3.5 inches), the 100-billion/100-million-yen scale example, and the 100% forecast statement."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared both Mermaid flow diagrams: each has 7 nodes and 6 directed edges, with matching flow. The diagrams were not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added a localized link to the search-engine explainer (/en/p/how-search-engines-work/) corresponding to the Japanese source link. Confirmed the route exists in the checked-in public output for en."
+        }
+      },
+      "summary": "Complete static review of en translation. Compared the full article, core framework terminology, numerical examples, both diagrams, and the internal search-engine reference with the Japanese source; corrected confirmed discrepancies noted above.",
+      "limitations": [
+        "AI review; a native-language editor or innovation-management specialist has not confirmed the translation.",
+        "Static review only: Mermaid diagrams were not rendered, Hugo was not rebuilt, and the changed published page was not checked. The linked target route was checked in the existing public output."
+      ]
+    },
+    "post/business-innovators-dilemma/index.es.md": {
+      "source": "post/business-innovators-dilemma/index.md",
+      "sourceHash": "c9ca72ba1171337f569179f2e61ed61a4bcd8dbb4fd6b7a234513cd97285d66d",
+      "translationHash": "3c8faaf7517a5bfb4512f0b8dc66c0c23afe450c794f760f74fdb8cdd029ddc5",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "The complete es translation was compared with the Japanese source across the introduction, six sections, disruptive-innovation patterns, HDD/Kodak/SaaS examples, four management strategies, current-AI discussion, conclusion, and numerical examples. No material meaning-changing omissions or numeric discrepancies were found. Added the omitted localized link to the search-engine explainer."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked sustaining/disruptive innovation, low-end and new-market disruption, overshooting, overserved customers, non-consumers, value network, Jobs to be Done, RPV, spin-out, cash cow, and ambidextrous organization terminology."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The source and translation contain no mathematical formulas or derivations. Compared numerical claims, including HDD sizes (14, 8, 5.25, 3.5 inches), the 100-billion/100-million-yen scale example, and the 100% forecast statement."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared both Mermaid flow diagrams: each has 7 nodes and 6 directed edges, with matching flow. The diagrams were not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added a localized link to the search-engine explainer (/es/p/how-search-engines-work/) corresponding to the Japanese source link. Confirmed the route exists in the checked-in public output for es."
+        }
+      },
+      "summary": "Complete static review of es translation. Compared the full article, core framework terminology, numerical examples, both diagrams, and the internal search-engine reference with the Japanese source; corrected confirmed discrepancies noted above.",
+      "limitations": [
+        "AI review; a native-language editor or innovation-management specialist has not confirmed the translation.",
+        "Static review only: Mermaid diagrams were not rendered, Hugo was not rebuilt, and the changed published page was not checked. The linked target route was checked in the existing public output."
+      ]
+    },
+    "post/business-innovators-dilemma/index.fr.md": {
+      "source": "post/business-innovators-dilemma/index.md",
+      "sourceHash": "c9ca72ba1171337f569179f2e61ed61a4bcd8dbb4fd6b7a234513cd97285d66d",
+      "translationHash": "38001b07052437eadde7e6560f3eeaf84b72207ba10e2600b6e10ef3126de4d9",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "The complete fr translation was compared with the Japanese source across the introduction, six sections, disruptive-innovation patterns, HDD/Kodak/SaaS examples, four management strategies, current-AI discussion, conclusion, and numerical examples. Corrected the new-business amount from 1 billion yen to 100 million yen. Added the omitted localized link to the search-engine explainer."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked sustaining/disruptive innovation, low-end and new-market disruption, overshooting, overserved customers, non-consumers, value network, Jobs to be Done, RPV, spin-out, cash cow, and ambidextrous organization terminology."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The source and translation contain no mathematical formulas or derivations. Compared numerical claims, including HDD sizes (14, 8, 5.25, 3.5 inches), the 100-billion/100-million-yen scale example, and the 100% forecast statement."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared both Mermaid flow diagrams: each has 7 nodes and 6 directed edges, with matching flow. The diagrams were not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added a localized link to the search-engine explainer (/fr/p/how-search-engines-work/) corresponding to the Japanese source link. Confirmed the route exists in the checked-in public output for fr."
+        }
+      },
+      "summary": "Complete static review of fr translation. Compared the full article, core framework terminology, numerical examples, both diagrams, and the internal search-engine reference with the Japanese source; corrected confirmed discrepancies noted above.",
+      "limitations": [
+        "AI review; a native-language editor or innovation-management specialist has not confirmed the translation.",
+        "Static review only: Mermaid diagrams were not rendered, Hugo was not rebuilt, and the changed published page was not checked. The linked target route was checked in the existing public output."
+      ]
+    },
+    "post/business-innovators-dilemma/index.hi.md": {
+      "source": "post/business-innovators-dilemma/index.md",
+      "sourceHash": "c9ca72ba1171337f569179f2e61ed61a4bcd8dbb4fd6b7a234513cd97285d66d",
+      "translationHash": "2bc01b31cdaa5ba7a0100ed308cad8820fc17a0b782871c9eb99c2527b185a2c",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "The complete hi translation was compared with the Japanese source across the introduction, six sections, disruptive-innovation patterns, HDD/Kodak/SaaS examples, four management strategies, current-AI discussion, conclusion, and numerical examples. No material meaning-changing omissions or numeric discrepancies were found. Added the omitted localized link to the search-engine explainer."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked sustaining/disruptive innovation, low-end and new-market disruption, overshooting, overserved customers, non-consumers, value network, Jobs to be Done, RPV, spin-out, cash cow, and ambidextrous organization terminology."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The source and translation contain no mathematical formulas or derivations. Compared numerical claims, including HDD sizes (14, 8, 5.25, 3.5 inches), the 100-billion/100-million-yen scale example, and the 100% forecast statement."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared both Mermaid flow diagrams: each has 7 nodes and 6 directed edges, with matching flow. The diagrams were not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added a localized link to the search-engine explainer (/hi/p/how-search-engines-work/) corresponding to the Japanese source link. Confirmed the route exists in the checked-in public output for hi."
+        }
+      },
+      "summary": "Complete static review of hi translation. Compared the full article, core framework terminology, numerical examples, both diagrams, and the internal search-engine reference with the Japanese source; corrected confirmed discrepancies noted above.",
+      "limitations": [
+        "AI review; a native-language editor or innovation-management specialist has not confirmed the translation.",
+        "Static review only: Mermaid diagrams were not rendered, Hugo was not rebuilt, and the changed published page was not checked. The linked target route was checked in the existing public output."
+      ]
+    },
+    "post/business-innovators-dilemma/index.id.md": {
+      "source": "post/business-innovators-dilemma/index.md",
+      "sourceHash": "c9ca72ba1171337f569179f2e61ed61a4bcd8dbb4fd6b7a234513cd97285d66d",
+      "translationHash": "3e421dd2c0fc4561a29d229a35499d93d14abf30d8d18347c7c83f1b9168a24d",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "The complete id translation was compared with the Japanese source across the introduction, six sections, disruptive-innovation patterns, HDD/Kodak/SaaS examples, four management strategies, current-AI discussion, conclusion, and numerical examples. No material meaning-changing omissions or numeric discrepancies were found. Added the omitted localized link to the search-engine explainer."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked sustaining/disruptive innovation, low-end and new-market disruption, overshooting, overserved customers, non-consumers, value network, Jobs to be Done, RPV, spin-out, cash cow, and ambidextrous organization terminology."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The source and translation contain no mathematical formulas or derivations. Compared numerical claims, including HDD sizes (14, 8, 5.25, 3.5 inches), the 100-billion/100-million-yen scale example, and the 100% forecast statement."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared both Mermaid flow diagrams: each has 7 nodes and 6 directed edges, with matching flow. The diagrams were not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added a localized link to the search-engine explainer (/id/p/how-search-engines-work/) corresponding to the Japanese source link. Confirmed the route exists in the checked-in public output for id."
+        }
+      },
+      "summary": "Complete static review of id translation. Compared the full article, core framework terminology, numerical examples, both diagrams, and the internal search-engine reference with the Japanese source; corrected confirmed discrepancies noted above.",
+      "limitations": [
+        "AI review; a native-language editor or innovation-management specialist has not confirmed the translation.",
+        "Static review only: Mermaid diagrams were not rendered, Hugo was not rebuilt, and the changed published page was not checked. The linked target route was checked in the existing public output."
+      ]
+    },
+    "post/business-innovators-dilemma/index.ko.md": {
+      "source": "post/business-innovators-dilemma/index.md",
+      "sourceHash": "c9ca72ba1171337f569179f2e61ed61a4bcd8dbb4fd6b7a234513cd97285d66d",
+      "translationHash": "97818d821ff0383286d849985aed05fce8d75d0096612dba92982d77f3af2d1c",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "The complete ko translation was compared with the Japanese source across the introduction, six sections, disruptive-innovation patterns, HDD/Kodak/SaaS examples, four management strategies, current-AI discussion, conclusion, and numerical examples. No material meaning-changing omissions or numeric discrepancies were found. Added the omitted localized link to the search-engine explainer."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked sustaining/disruptive innovation, low-end and new-market disruption, overshooting, overserved customers, non-consumers, value network, Jobs to be Done, RPV, spin-out, cash cow, and ambidextrous organization terminology."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The source and translation contain no mathematical formulas or derivations. Compared numerical claims, including HDD sizes (14, 8, 5.25, 3.5 inches), the 100-billion/100-million-yen scale example, and the 100% forecast statement."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared both Mermaid flow diagrams: each has 7 nodes and 6 directed edges, with matching flow. The diagrams were not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added a localized link to the search-engine explainer (/ko/p/how-search-engines-work/) corresponding to the Japanese source link. Confirmed the route exists in the checked-in public output for ko."
+        }
+      },
+      "summary": "Complete static review of ko translation. Compared the full article, core framework terminology, numerical examples, both diagrams, and the internal search-engine reference with the Japanese source; corrected confirmed discrepancies noted above.",
+      "limitations": [
+        "AI review; a native-language editor or innovation-management specialist has not confirmed the translation.",
+        "Static review only: Mermaid diagrams were not rendered, Hugo was not rebuilt, and the changed published page was not checked. The linked target route was checked in the existing public output."
+      ]
+    },
+    "post/business-innovators-dilemma/index.pt.md": {
+      "source": "post/business-innovators-dilemma/index.md",
+      "sourceHash": "c9ca72ba1171337f569179f2e61ed61a4bcd8dbb4fd6b7a234513cd97285d66d",
+      "translationHash": "03d2c3822e06da8d8a83a5b66a96555395212d9b7b65b0e3cfd8728f8c9a8030",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "The complete pt translation was compared with the Japanese source across the introduction, six sections, disruptive-innovation patterns, HDD/Kodak/SaaS examples, four management strategies, current-AI discussion, conclusion, and numerical examples. Restored the source currency and amounts (100 billion yen and 100 million yen) instead of approximate US-dollar conversions. Added the omitted localized link to the search-engine explainer."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked sustaining/disruptive innovation, low-end and new-market disruption, overshooting, overserved customers, non-consumers, value network, Jobs to be Done, RPV, spin-out, cash cow, and ambidextrous organization terminology."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The source and translation contain no mathematical formulas or derivations. Compared numerical claims, including HDD sizes (14, 8, 5.25, 3.5 inches), the 100-billion/100-million-yen scale example, and the 100% forecast statement."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared both Mermaid flow diagrams: each has 7 nodes and 6 directed edges, with matching flow. The diagrams were not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added a localized link to the search-engine explainer (/pt/p/how-search-engines-work/) corresponding to the Japanese source link. Confirmed the route exists in the checked-in public output for pt."
+        }
+      },
+      "summary": "Complete static review of pt translation. Compared the full article, core framework terminology, numerical examples, both diagrams, and the internal search-engine reference with the Japanese source; corrected confirmed discrepancies noted above.",
+      "limitations": [
+        "AI review; a native-language editor or innovation-management specialist has not confirmed the translation.",
+        "Static review only: Mermaid diagrams were not rendered, Hugo was not rebuilt, and the changed published page was not checked. The linked target route was checked in the existing public output."
+      ]
+    },
+    "post/business-innovators-dilemma/index.ru.md": {
+      "source": "post/business-innovators-dilemma/index.md",
+      "sourceHash": "c9ca72ba1171337f569179f2e61ed61a4bcd8dbb4fd6b7a234513cd97285d66d",
+      "translationHash": "25c2efd57a57ccef2c8a0fb95d22ffec7b9bd737e13dccaafc0f3c708b0d3673",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "The complete ru translation was compared with the Japanese source across the introduction, six sections, disruptive-innovation patterns, HDD/Kodak/SaaS examples, four management strategies, current-AI discussion, conclusion, and numerical examples. Restored the source currency and amounts (100 billion yen and 100 million yen) instead of approximate US-dollar conversions. Added the omitted localized link to the search-engine explainer."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked sustaining/disruptive innovation, low-end and new-market disruption, overshooting, overserved customers, non-consumers, value network, Jobs to be Done, RPV, spin-out, cash cow, and ambidextrous organization terminology."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The source and translation contain no mathematical formulas or derivations. Compared numerical claims, including HDD sizes (14, 8, 5.25, 3.5 inches), the 100-billion/100-million-yen scale example, and the 100% forecast statement."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared both Mermaid flow diagrams: each has 7 nodes and 6 directed edges, with matching flow. The diagrams were not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added a localized link to the search-engine explainer (/ru/p/how-search-engines-work/) corresponding to the Japanese source link. Confirmed the route exists in the checked-in public output for ru."
+        }
+      },
+      "summary": "Complete static review of ru translation. Compared the full article, core framework terminology, numerical examples, both diagrams, and the internal search-engine reference with the Japanese source; corrected confirmed discrepancies noted above.",
+      "limitations": [
+        "AI review; a native-language editor or innovation-management specialist has not confirmed the translation.",
+        "Static review only: Mermaid diagrams were not rendered, Hugo was not rebuilt, and the changed published page was not checked. The linked target route was checked in the existing public output."
+      ]
+    },
+    "post/business-innovators-dilemma/index.zh-cn.md": {
+      "source": "post/business-innovators-dilemma/index.md",
+      "sourceHash": "c9ca72ba1171337f569179f2e61ed61a4bcd8dbb4fd6b7a234513cd97285d66d",
+      "translationHash": "a2d4caafe016268ab71b37a808f449178c5567aafc2f0dccc9ff17addeb16924",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "The complete zh-cn translation was compared with the Japanese source across the introduction, six sections, disruptive-innovation patterns, HDD/Kodak/SaaS examples, four management strategies, current-AI discussion, conclusion, and numerical examples. No material meaning-changing omissions or numeric discrepancies were found. Added the omitted localized link to the search-engine explainer."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked sustaining/disruptive innovation, low-end and new-market disruption, overshooting, overserved customers, non-consumers, value network, Jobs to be Done, RPV, spin-out, cash cow, and ambidextrous organization terminology."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The source and translation contain no mathematical formulas or derivations. Compared numerical claims, including HDD sizes (14, 8, 5.25, 3.5 inches), the 100-billion/100-million-yen scale example, and the 100% forecast statement."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared both Mermaid flow diagrams: each has 7 nodes and 6 directed edges, with matching flow. The diagrams were not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added a localized link to the search-engine explainer (/zh-cn/p/how-search-engines-work/) corresponding to the Japanese source link. Confirmed the route exists in the checked-in public output for zh-cn."
+        }
+      },
+      "summary": "Complete static review of zh-cn translation. Compared the full article, core framework terminology, numerical examples, both diagrams, and the internal search-engine reference with the Japanese source; corrected confirmed discrepancies noted above.",
+      "limitations": [
+        "AI review; a native-language editor or innovation-management specialist has not confirmed the translation.",
+        "Static review only: Mermaid diagrams were not rendered, Hugo was not rebuilt, and the changed published page was not checked. The linked target route was checked in the existing public output."
+      ]
+    },
+    "post/business-innovators-dilemma/index.zh-tw.md": {
+      "source": "post/business-innovators-dilemma/index.md",
+      "sourceHash": "c9ca72ba1171337f569179f2e61ed61a4bcd8dbb4fd6b7a234513cd97285d66d",
+      "translationHash": "b128f0a4fd0c03aad3c030cd548cc6f148fbbd5631b3d5c77aeae0e9cd795833",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "The complete zh-tw translation was compared with the Japanese source across the introduction, six sections, disruptive-innovation patterns, HDD/Kodak/SaaS examples, four management strategies, current-AI discussion, conclusion, and numerical examples. Corrected “caramel pudding theory,” a mistranslation of Jobs to be Done, to “theory of jobs to be done.” Added the omitted localized link to the search-engine explainer."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked sustaining/disruptive innovation, low-end and new-market disruption, overshooting, overserved customers, non-consumers, value network, Jobs to be Done, RPV, spin-out, cash cow, and ambidextrous organization terminology."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The source and translation contain no mathematical formulas or derivations. Compared numerical claims, including HDD sizes (14, 8, 5.25, 3.5 inches), the 100-billion/100-million-yen scale example, and the 100% forecast statement."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared both Mermaid flow diagrams: each has 7 nodes and 6 directed edges, with matching flow. The diagrams were not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added a localized link to the search-engine explainer (/zh-tw/p/how-search-engines-work/) corresponding to the Japanese source link. Confirmed the route exists in the checked-in public output for zh-tw."
+        }
+      },
+      "summary": "Complete static review of zh-tw translation. Compared the full article, core framework terminology, numerical examples, both diagrams, and the internal search-engine reference with the Japanese source; corrected confirmed discrepancies noted above.",
+      "limitations": [
+        "AI review; a native-language editor or innovation-management specialist has not confirmed the translation.",
+        "Static review only: Mermaid diagrams were not rendered, Hugo was not rebuilt, and the changed published page was not checked. The linked target route was checked in the existing public output."
+      ]
+    }
+  }
+}

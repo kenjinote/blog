@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/akrasia-weakness-of-will-socrates-aristotle-davidson-practical-rationality/index.de.md": {
+      "source": "post/akrasia-weakness-of-will-socrates-aristotle-davidson-practical-rationality/index.ja.md",
+      "sourceHash": "2b8226675bf3882c8fb07bbc10bbb5d26ba38b3b45d0869106f85689fc64086b",
+      "translationHash": "231acd183e3d5b270b9c1029aedc45bb0568a215275e6b616be31799584663b8",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete German edition with the Japanese source across meaning, terminology, mathematics, diagrams/code, references and links. Normalized an unnatural etymology term, aligned the penalty diagram with the general source condition, and qualified the conclusion’s scientific claims.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete German edition by corresponding content. Checked the strict definition and examples, Socratic/Medea framing, Plato/Aristotle, Davidson’s triad and conditional judgments, Watson/Holton/Rorty/Mele, discounting, study limitations, precommitment/bundling, and conclusion. The complete introduction includes the procrastination example and article roadmap."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked consistent Akrasia/Willensschwäche/Inkontinenz terminology, improved the etymological rendering from uncommon Unenthaltsamkeit to Unbeherrschtheit, and checked practical syllogism, conditional/all-out judgments, valuation/motivation, Holton’s Vorsatz, discounting, Selbstbindung and Bündelung."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked exponential ratio/time cancellation, hyperbolic value and discount rate, beta-delta notation, t*=7, and the t=0/4/7/9/10 table. Independently recalculated all listed values and the N=4, tau=10 bundle at t=9 (LL≈52.68, SS≈50.73). The body’s C=15 example is source-supported; the diagram now states the general inequality V_SS(t)-C < V_LL(t)."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams with the source: practical-syllogism graph 7 actual nodes/6 edges; self-control graph 9 actual nodes/8 edges. Labels and edge relationships correspond. No executable fenced code occurs in either edition."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All 32 bibliography rows match the Japanese source exactly, including all seven Markdown DOI labels and targets. DOI landing-page content was not independently fetched because publisher redirects/403 responses blocked retrieval."
+        }
+      },
+      "limitations": [
+        "AI review by Codex; no human or native-speaker certification.",
+        "This evidence is tied to exact source and German translation hashes; subsequent edits make it stale.",
+        "Publisher DOI landing pages were not independently fetched; DOI labels, targets and bibliography parity were checked.",
+        "Public deployment/post-publication verification remain pending; other article translations and the site-wide review queue remain incomplete."
+      ]
+    }
+  }
+}

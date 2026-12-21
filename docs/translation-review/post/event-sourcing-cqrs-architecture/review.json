@@ -1,0 +1,455 @@
+{
+  "version": 1,
+  "article": "post/event-sourcing-cqrs-architecture/index.md",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "Codex (AI)",
+  "sourceHash": "112dae2cae8d21fdb6b9dfdf49888f817844a52b083688e0b207756c2b8568b9",
+  "translations": [
+    "post/event-sourcing-cqrs-architecture/index.ar.md",
+    "post/event-sourcing-cqrs-architecture/index.de.md",
+    "post/event-sourcing-cqrs-architecture/index.en.md",
+    "post/event-sourcing-cqrs-architecture/index.es.md",
+    "post/event-sourcing-cqrs-architecture/index.fr.md",
+    "post/event-sourcing-cqrs-architecture/index.hi.md",
+    "post/event-sourcing-cqrs-architecture/index.id.md",
+    "post/event-sourcing-cqrs-architecture/index.ko.md",
+    "post/event-sourcing-cqrs-architecture/index.pt.md",
+    "post/event-sourcing-cqrs-architecture/index.ru.md",
+    "post/event-sourcing-cqrs-architecture/index.zh-cn.md",
+    "post/event-sourcing-cqrs-architecture/index.zh-tw.md"
+  ],
+  "reviews": {
+    "post/event-sourcing-cqrs-architecture/index.ar.md": {
+      "source": "post/event-sourcing-cqrs-architecture/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "112dae2cae8d21fdb6b9dfdf49888f817844a52b083688e0b207756c2b8568b9",
+      "translationHash": "82ad9c4353794f891bcb182bf4aba2f3087b168c8d0cc4e77880d5c965f9b66e",
+      "reviewKind": "ai",
+      "summary": "日本語原文との全節照合に基づき、CQRSの任意性、イベント履歴・監査・性能・遅延に関する条件を明確化。確認済みの意味上の誤解と翻訳上の不自然さを修正した。",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の全節・説明文を比較。Event Sourcingの定義、銀行口座の例、イベント保存とスナップショット、CQRSは任意であること、読み取り投影、結果整合性、対処法、採用時のコストを照合し、断定が強すぎた箇所を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Event Sourcing、domain event、append-only、snapshot、projection、CQRS、command/read model、eventual consistency等の対応を各言語で確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数値計算はない。性能と遅延に関する定量的な断定は削除または条件付きの記述に修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コード例はない。各版2つのMermaid図についてフェンスと図の存在を静的確認し、本文構造を保つ修正であることを確認。図の実描画は未検証。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "各版のMicrosoft Azure Architecture CenterとMartin FowlerのEvent Sourcing参考リンクを確認。参照先本文は前回調査で開いて記事中のCQRS併用は任意、投影の遅延、スナップショット、履歴再現時の注意点を照合済み。各版2リンクを確認。"
+        }
+      },
+      "limitations": [
+        "CodexによるAI校閲。各言語の母語話者による文体・自然さの確認は未実施。",
+        "Mermaid図の確認はソース上の静的確認。Hugoビルドとブラウザーでの描画確認は未実施。",
+        "公開後の表示確認は未実施。対象は本記事の日本語原文と存在する12翻訳に限る。"
+      ]
+    },
+    "post/event-sourcing-cqrs-architecture/index.de.md": {
+      "source": "post/event-sourcing-cqrs-architecture/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "112dae2cae8d21fdb6b9dfdf49888f817844a52b083688e0b207756c2b8568b9",
+      "translationHash": "e3bd9be0b09b47006ac693ccea0e18677b6d3d88c09365c5ba701e36de093411",
+      "reviewKind": "ai",
+      "summary": "日本語原文との全節照合に基づき、CQRSの任意性、イベント履歴・監査・性能・遅延に関する条件を明確化。確認済みの意味上の誤解と翻訳上の不自然さを修正した。",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の全節・説明文を比較。Event Sourcingの定義、銀行口座の例、イベント保存とスナップショット、CQRSは任意であること、読み取り投影、結果整合性、対処法、採用時のコストを照合し、断定が強すぎた箇所を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Event Sourcing、domain event、append-only、snapshot、projection、CQRS、command/read model、eventual consistency等の対応を各言語で確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数値計算はない。性能と遅延に関する定量的な断定は削除または条件付きの記述に修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コード例はない。各版2つのMermaid図についてフェンスと図の存在を静的確認し、本文構造を保つ修正であることを確認。図の実描画は未検証。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "各版のMicrosoft Azure Architecture CenterとMartin FowlerのEvent Sourcing参考リンクを確認。参照先本文は前回調査で開いて記事中のCQRS併用は任意、投影の遅延、スナップショット、履歴再現時の注意点を照合済み。各版2リンクを確認。"
+        }
+      },
+      "limitations": [
+        "CodexによるAI校閲。各言語の母語話者による文体・自然さの確認は未実施。",
+        "Mermaid図の確認はソース上の静的確認。Hugoビルドとブラウザーでの描画確認は未実施。",
+        "公開後の表示確認は未実施。対象は本記事の日本語原文と存在する12翻訳に限る。"
+      ]
+    },
+    "post/event-sourcing-cqrs-architecture/index.en.md": {
+      "source": "post/event-sourcing-cqrs-architecture/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "112dae2cae8d21fdb6b9dfdf49888f817844a52b083688e0b207756c2b8568b9",
+      "translationHash": "af8b3494a7fdbb88c84bbe923c4db27a43a7bab0355f686d599edccfc846ea1c",
+      "reviewKind": "ai",
+      "summary": "日本語原文との全節照合に基づき、CQRSの任意性、イベント履歴・監査・性能・遅延に関する条件を明確化。確認済みの意味上の誤解と翻訳上の不自然さを修正した。",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の全節・説明文を比較。Event Sourcingの定義、銀行口座の例、イベント保存とスナップショット、CQRSは任意であること、読み取り投影、結果整合性、対処法、採用時のコストを照合し、断定が強すぎた箇所を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Event Sourcing、domain event、append-only、snapshot、projection、CQRS、command/read model、eventual consistency等の対応を各言語で確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数値計算はない。性能と遅延に関する定量的な断定は削除または条件付きの記述に修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コード例はない。各版2つのMermaid図についてフェンスと図の存在を静的確認し、本文構造を保つ修正であることを確認。図の実描画は未検証。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "各版のMicrosoft Azure Architecture CenterとMartin FowlerのEvent Sourcing参考リンクを確認。参照先本文は前回調査で開いて記事中のCQRS併用は任意、投影の遅延、スナップショット、履歴再現時の注意点を照合済み。各版2リンクを確認。"
+        }
+      },
+      "limitations": [
+        "CodexによるAI校閲。各言語の母語話者による文体・自然さの確認は未実施。",
+        "Mermaid図の確認はソース上の静的確認。Hugoビルドとブラウザーでの描画確認は未実施。",
+        "公開後の表示確認は未実施。対象は本記事の日本語原文と存在する12翻訳に限る。"
+      ]
+    },
+    "post/event-sourcing-cqrs-architecture/index.es.md": {
+      "source": "post/event-sourcing-cqrs-architecture/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "112dae2cae8d21fdb6b9dfdf49888f817844a52b083688e0b207756c2b8568b9",
+      "translationHash": "59c57f40ce79fbbd346e18a04ef71227716326c38cf6c9d8303573ac3bef7e68",
+      "reviewKind": "ai",
+      "summary": "日本語原文との全節照合に基づき、CQRSの任意性、イベント履歴・監査・性能・遅延に関する条件を明確化。確認済みの意味上の誤解と翻訳上の不自然さを修正した。",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の全節・説明文を比較。Event Sourcingの定義、銀行口座の例、イベント保存とスナップショット、CQRSは任意であること、読み取り投影、結果整合性、対処法、採用時のコストを照合し、断定が強すぎた箇所を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Event Sourcing、domain event、append-only、snapshot、projection、CQRS、command/read model、eventual consistency等の対応を各言語で確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数値計算はない。性能と遅延に関する定量的な断定は削除または条件付きの記述に修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コード例はない。各版2つのMermaid図についてフェンスと図の存在を静的確認し、本文構造を保つ修正であることを確認。図の実描画は未検証。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "各版のMicrosoft Azure Architecture CenterとMartin FowlerのEvent Sourcing参考リンクを確認。参照先本文は前回調査で開いて記事中のCQRS併用は任意、投影の遅延、スナップショット、履歴再現時の注意点を照合済み。各版2リンクを確認。"
+        }
+      },
+      "limitations": [
+        "CodexによるAI校閲。各言語の母語話者による文体・自然さの確認は未実施。",
+        "Mermaid図の確認はソース上の静的確認。Hugoビルドとブラウザーでの描画確認は未実施。",
+        "公開後の表示確認は未実施。対象は本記事の日本語原文と存在する12翻訳に限る。"
+      ]
+    },
+    "post/event-sourcing-cqrs-architecture/index.fr.md": {
+      "source": "post/event-sourcing-cqrs-architecture/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "112dae2cae8d21fdb6b9dfdf49888f817844a52b083688e0b207756c2b8568b9",
+      "translationHash": "d662838a5828ba24c06417b586e50be23479b698d2e2499d2f09061144d0db08",
+      "reviewKind": "ai",
+      "summary": "日本語原文との全節照合に基づき、CQRSの任意性、イベント履歴・監査・性能・遅延に関する条件を明確化。確認済みの意味上の誤解と翻訳上の不自然さを修正した。",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の全節・説明文を比較。Event Sourcingの定義、銀行口座の例、イベント保存とスナップショット、CQRSは任意であること、読み取り投影、結果整合性、対処法、採用時のコストを照合し、断定が強すぎた箇所を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Event Sourcing、domain event、append-only、snapshot、projection、CQRS、command/read model、eventual consistency等の対応を各言語で確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数値計算はない。性能と遅延に関する定量的な断定は削除または条件付きの記述に修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コード例はない。各版2つのMermaid図についてフェンスと図の存在を静的確認し、本文構造を保つ修正であることを確認。図の実描画は未検証。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "各版のMicrosoft Azure Architecture CenterとMartin FowlerのEvent Sourcing参考リンクを確認。参照先本文は前回調査で開いて記事中のCQRS併用は任意、投影の遅延、スナップショット、履歴再現時の注意点を照合済み。各版2リンクを確認。"
+        }
+      },
+      "limitations": [
+        "CodexによるAI校閲。各言語の母語話者による文体・自然さの確認は未実施。",
+        "Mermaid図の確認はソース上の静的確認。Hugoビルドとブラウザーでの描画確認は未実施。",
+        "公開後の表示確認は未実施。対象は本記事の日本語原文と存在する12翻訳に限る。"
+      ]
+    },
+    "post/event-sourcing-cqrs-architecture/index.hi.md": {
+      "source": "post/event-sourcing-cqrs-architecture/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "112dae2cae8d21fdb6b9dfdf49888f817844a52b083688e0b207756c2b8568b9",
+      "translationHash": "7641f9754f1303dc21e9f6a9566219a1cd642597579560b33e594b325437e18f",
+      "reviewKind": "ai",
+      "summary": "日本語原文との全節照合に基づき、CQRSの任意性、イベント履歴・監査・性能・遅延に関する条件を明確化。確認済みの意味上の誤解と翻訳上の不自然さを修正した。",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の全節・説明文を比較。Event Sourcingの定義、銀行口座の例、イベント保存とスナップショット、CQRSは任意であること、読み取り投影、結果整合性、対処法、採用時のコストを照合し、断定が強すぎた箇所を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Event Sourcing、domain event、append-only、snapshot、projection、CQRS、command/read model、eventual consistency等の対応を各言語で確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数値計算はない。性能と遅延に関する定量的な断定は削除または条件付きの記述に修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コード例はない。各版2つのMermaid図についてフェンスと図の存在を静的確認し、本文構造を保つ修正であることを確認。図の実描画は未検証。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "各版のMicrosoft Azure Architecture CenterとMartin FowlerのEvent Sourcing参考リンクを確認。参照先本文は前回調査で開いて記事中のCQRS併用は任意、投影の遅延、スナップショット、履歴再現時の注意点を照合済み。各版2リンクを確認。"
+        }
+      },
+      "limitations": [
+        "CodexによるAI校閲。各言語の母語話者による文体・自然さの確認は未実施。",
+        "Mermaid図の確認はソース上の静的確認。Hugoビルドとブラウザーでの描画確認は未実施。",
+        "公開後の表示確認は未実施。対象は本記事の日本語原文と存在する12翻訳に限る。"
+      ]
+    },
+    "post/event-sourcing-cqrs-architecture/index.id.md": {
+      "source": "post/event-sourcing-cqrs-architecture/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "112dae2cae8d21fdb6b9dfdf49888f817844a52b083688e0b207756c2b8568b9",
+      "translationHash": "d0f04049164827924614fac87d75d110d53288d5c5434f7d2d1c84d6a6a60927",
+      "reviewKind": "ai",
+      "summary": "日本語原文との全節照合に基づき、CQRSの任意性、イベント履歴・監査・性能・遅延に関する条件を明確化。確認済みの意味上の誤解と翻訳上の不自然さを修正した。",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の全節・説明文を比較。Event Sourcingの定義、銀行口座の例、イベント保存とスナップショット、CQRSは任意であること、読み取り投影、結果整合性、対処法、採用時のコストを照合し、断定が強すぎた箇所を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Event Sourcing、domain event、append-only、snapshot、projection、CQRS、command/read model、eventual consistency等の対応を各言語で確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数値計算はない。性能と遅延に関する定量的な断定は削除または条件付きの記述に修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コード例はない。各版2つのMermaid図についてフェンスと図の存在を静的確認し、本文構造を保つ修正であることを確認。図の実描画は未検証。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "各版のMicrosoft Azure Architecture CenterとMartin FowlerのEvent Sourcing参考リンクを確認。参照先本文は前回調査で開いて記事中のCQRS併用は任意、投影の遅延、スナップショット、履歴再現時の注意点を照合済み。各版2リンクを確認。"
+        }
+      },
+      "limitations": [
+        "CodexによるAI校閲。各言語の母語話者による文体・自然さの確認は未実施。",
+        "Mermaid図の確認はソース上の静的確認。Hugoビルドとブラウザーでの描画確認は未実施。",
+        "公開後の表示確認は未実施。対象は本記事の日本語原文と存在する12翻訳に限る。"
+      ]
+    },
+    "post/event-sourcing-cqrs-architecture/index.ko.md": {
+      "source": "post/event-sourcing-cqrs-architecture/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "112dae2cae8d21fdb6b9dfdf49888f817844a52b083688e0b207756c2b8568b9",
+      "translationHash": "dcd137f7f18c4da0eb6977c4fa4b69c3fd95c2a1f3f4a00388deaa00cd8ecc03",
+      "reviewKind": "ai",
+      "summary": "日本語原文との全節照合に基づき、CQRSの任意性、イベント履歴・監査・性能・遅延に関する条件を明確化。確認済みの意味上の誤解と翻訳上の不自然さを修正した。",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の全節・説明文を比較。Event Sourcingの定義、銀行口座の例、イベント保存とスナップショット、CQRSは任意であること、読み取り投影、結果整合性、対処法、採用時のコストを照合し、断定が強すぎた箇所を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Event Sourcing、domain event、append-only、snapshot、projection、CQRS、command/read model、eventual consistency等の対応を各言語で確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数値計算はない。性能と遅延に関する定量的な断定は削除または条件付きの記述に修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コード例はない。各版2つのMermaid図についてフェンスと図の存在を静的確認し、本文構造を保つ修正であることを確認。図の実描画は未検証。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "各版のMicrosoft Azure Architecture CenterとMartin FowlerのEvent Sourcing参考リンクを確認。参照先本文は前回調査で開いて記事中のCQRS併用は任意、投影の遅延、スナップショット、履歴再現時の注意点を照合済み。各版2リンクを確認。"
+        }
+      },
+      "limitations": [
+        "CodexによるAI校閲。各言語の母語話者による文体・自然さの確認は未実施。",
+        "Mermaid図の確認はソース上の静的確認。Hugoビルドとブラウザーでの描画確認は未実施。",
+        "公開後の表示確認は未実施。対象は本記事の日本語原文と存在する12翻訳に限る。"
+      ]
+    },
+    "post/event-sourcing-cqrs-architecture/index.pt.md": {
+      "source": "post/event-sourcing-cqrs-architecture/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "112dae2cae8d21fdb6b9dfdf49888f817844a52b083688e0b207756c2b8568b9",
+      "translationHash": "863af6930c5223945ac84e635a8ec60de1c4469d75917848b4a84ed6c7d72a0d",
+      "reviewKind": "ai",
+      "summary": "日本語原文との全節照合に基づき、CQRSの任意性、イベント履歴・監査・性能・遅延に関する条件を明確化。確認済みの意味上の誤解と翻訳上の不自然さを修正した。",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の全節・説明文を比較。Event Sourcingの定義、銀行口座の例、イベント保存とスナップショット、CQRSは任意であること、読み取り投影、結果整合性、対処法、採用時のコストを照合し、断定が強すぎた箇所を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Event Sourcing、domain event、append-only、snapshot、projection、CQRS、command/read model、eventual consistency等の対応を各言語で確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数値計算はない。性能と遅延に関する定量的な断定は削除または条件付きの記述に修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コード例はない。各版2つのMermaid図についてフェンスと図の存在を静的確認し、本文構造を保つ修正であることを確認。図の実描画は未検証。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "各版のMicrosoft Azure Architecture CenterとMartin FowlerのEvent Sourcing参考リンクを確認。参照先本文は前回調査で開いて記事中のCQRS併用は任意、投影の遅延、スナップショット、履歴再現時の注意点を照合済み。各版2リンクを確認。"
+        }
+      },
+      "limitations": [
+        "CodexによるAI校閲。各言語の母語話者による文体・自然さの確認は未実施。",
+        "Mermaid図の確認はソース上の静的確認。Hugoビルドとブラウザーでの描画確認は未実施。",
+        "公開後の表示確認は未実施。対象は本記事の日本語原文と存在する12翻訳に限る。"
+      ]
+    },
+    "post/event-sourcing-cqrs-architecture/index.ru.md": {
+      "source": "post/event-sourcing-cqrs-architecture/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "112dae2cae8d21fdb6b9dfdf49888f817844a52b083688e0b207756c2b8568b9",
+      "translationHash": "1f2b29721fbab0af0dcf5ec5f432a66df6da3053f031ace998936038edc0da70",
+      "reviewKind": "ai",
+      "summary": "日本語原文との全節照合に基づき、CQRSの任意性、イベント履歴・監査・性能・遅延に関する条件を明確化。確認済みの意味上の誤解と翻訳上の不自然さを修正した。",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の全節・説明文を比較。Event Sourcingの定義、銀行口座の例、イベント保存とスナップショット、CQRSは任意であること、読み取り投影、結果整合性、対処法、採用時のコストを照合し、断定が強すぎた箇所を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Event Sourcing、domain event、append-only、snapshot、projection、CQRS、command/read model、eventual consistency等の対応を各言語で確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数値計算はない。性能と遅延に関する定量的な断定は削除または条件付きの記述に修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コード例はない。各版2つのMermaid図についてフェンスと図の存在を静的確認し、本文構造を保つ修正であることを確認。図の実描画は未検証。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "各版のMicrosoft Azure Architecture CenterとMartin FowlerのEvent Sourcing参考リンクを確認。参照先本文は前回調査で開いて記事中のCQRS併用は任意、投影の遅延、スナップショット、履歴再現時の注意点を照合済み。各版2リンクを確認。"
+        }
+      },
+      "limitations": [
+        "CodexによるAI校閲。各言語の母語話者による文体・自然さの確認は未実施。",
+        "Mermaid図の確認はソース上の静的確認。Hugoビルドとブラウザーでの描画確認は未実施。",
+        "公開後の表示確認は未実施。対象は本記事の日本語原文と存在する12翻訳に限る。"
+      ]
+    },
+    "post/event-sourcing-cqrs-architecture/index.zh-cn.md": {
+      "source": "post/event-sourcing-cqrs-architecture/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "112dae2cae8d21fdb6b9dfdf49888f817844a52b083688e0b207756c2b8568b9",
+      "translationHash": "41f9171fefdb53b89769a36e2d8d84f53a3cd93ca181ef59d1410d4542a96fa4",
+      "reviewKind": "ai",
+      "summary": "日本語原文との全節照合に基づき、CQRSの任意性、イベント履歴・監査・性能・遅延に関する条件を明確化。確認済みの意味上の誤解と翻訳上の不自然さを修正した。",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の全節・説明文を比較。Event Sourcingの定義、銀行口座の例、イベント保存とスナップショット、CQRSは任意であること、読み取り投影、結果整合性、対処法、採用時のコストを照合し、断定が強すぎた箇所を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Event Sourcing、domain event、append-only、snapshot、projection、CQRS、command/read model、eventual consistency等の対応を各言語で確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数値計算はない。性能と遅延に関する定量的な断定は削除または条件付きの記述に修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コード例はない。各版2つのMermaid図についてフェンスと図の存在を静的確認し、本文構造を保つ修正であることを確認。図の実描画は未検証。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "各版のMicrosoft Azure Architecture CenterとMartin FowlerのEvent Sourcing参考リンクを確認。参照先本文は前回調査で開いて記事中のCQRS併用は任意、投影の遅延、スナップショット、履歴再現時の注意点を照合済み。各版2リンクを確認。"
+        }
+      },
+      "limitations": [
+        "CodexによるAI校閲。各言語の母語話者による文体・自然さの確認は未実施。",
+        "Mermaid図の確認はソース上の静的確認。Hugoビルドとブラウザーでの描画確認は未実施。",
+        "公開後の表示確認は未実施。対象は本記事の日本語原文と存在する12翻訳に限る。"
+      ]
+    },
+    "post/event-sourcing-cqrs-architecture/index.zh-tw.md": {
+      "source": "post/event-sourcing-cqrs-architecture/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "112dae2cae8d21fdb6b9dfdf49888f817844a52b083688e0b207756c2b8568b9",
+      "translationHash": "4137704006e2f4712a290d031b77e3acf0412042c19c5655ed28600044777b3f",
+      "reviewKind": "ai",
+      "summary": "日本語原文との全節照合に基づき、CQRSの任意性、イベント履歴・監査・性能・遅延に関する条件を明確化。確認済みの意味上の誤解と翻訳上の不自然さを修正した。",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の全節・説明文を比較。Event Sourcingの定義、銀行口座の例、イベント保存とスナップショット、CQRSは任意であること、読み取り投影、結果整合性、対処法、採用時のコストを照合し、断定が強すぎた箇所を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Event Sourcing、domain event、append-only、snapshot、projection、CQRS、command/read model、eventual consistency等の対応を各言語で確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数値計算はない。性能と遅延に関する定量的な断定は削除または条件付きの記述に修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コード例はない。各版2つのMermaid図についてフェンスと図の存在を静的確認し、本文構造を保つ修正であることを確認。図の実描画は未検証。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "各版のMicrosoft Azure Architecture CenterとMartin FowlerのEvent Sourcing参考リンクを確認。参照先本文は前回調査で開いて記事中のCQRS併用は任意、投影の遅延、スナップショット、履歴再現時の注意点を照合済み。各版2リンクを確認。"
+        }
+      },
+      "limitations": [
+        "CodexによるAI校閲。各言語の母語話者による文体・自然さの確認は未実施。",
+        "Mermaid図の確認はソース上の静的確認。Hugoビルドとブラウザーでの描画確認は未実施。",
+        "公開後の表示確認は未実施。対象は本記事の日本語原文と存在する12翻訳に限る。"
+      ]
+    }
+  }
+}

@@ -1,0 +1,455 @@
+{
+  "version": 1,
+  "article": "post/飛んでいる矢のパラドックス/index.md",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "Codex (AI)",
+  "sourceHash": "e36bc2b249fba5a188b57980717aa58ffe5a98fcfeabb3e6000dfc6e33cac7ca",
+  "translations": [
+    "post/飛んでいる矢のパラドックス/index.ar.md",
+    "post/飛んでいる矢のパラドックス/index.de.md",
+    "post/飛んでいる矢のパラドックス/index.en.md",
+    "post/飛んでいる矢のパラドックス/index.es.md",
+    "post/飛んでいる矢のパラドックス/index.fr.md",
+    "post/飛んでいる矢のパラドックス/index.hi.md",
+    "post/飛んでいる矢のパラドックス/index.id.md",
+    "post/飛んでいる矢のパラドックス/index.ko.md",
+    "post/飛んでいる矢のパラドックス/index.pt.md",
+    "post/飛んでいる矢のパラドックス/index.ru.md",
+    "post/飛んでいる矢のパラドックス/index.zh-cn.md",
+    "post/飛んでいる矢のパラドックス/index.zh-tw.md"
+  ],
+  "reviews": {
+    "post/飛んでいる矢のパラドックス/index.ar.md": {
+      "source": "post/飛んでいる矢のパラドックス/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "e36bc2b249fba5a188b57980717aa58ffe5a98fcfeabb3e6000dfc6e33cac7ca",
+      "translationHash": "3f4b2c62fe560188c859c90062e0938b6f1012cb079e64bdbb6e22ebe7720f37",
+      "reviewKind": "ai",
+      "summary": "原文と全12翻訳の各節を照合し、瞬間速度の微分説明を明確化。プランク尺度を確立済みの最小単位と誤解させない表現にし、ディオゲネスの話を史実未確定の逸話と明記。式の表示、参考資料も整えた。",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "矢のパラドックス、直観と論理、微積分による説明、残る哲学的論点を各言語版で照合。歴史的逸話と科学上の仮説を確定事実から区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Zeno/矢のパラドックス、瞬間速度、極限、量子重力、プランク時間・長さの用語を原文と翻訳で確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "v(t)=lim(Δt→0) Δx/Δt の式と、ゼロ時間内の距離ではなく位置の瞬間変化率を示す説明を全版で照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のMermaid図のノード関係と内容を照合し、数式・図のフェンスとfront matterのmath/mermaid指定を静的確認。ブラウザーでの描画は未確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Stanford Encyclopedia of PhilosophyとFermilab Holometer FAQを全言語版の参考資料に追加。リンク先を確認。日本語版のNewton/Leibniz記事への既存リンクも保持。"
+        }
+      },
+      "limitations": [
+        "CodexによるAI校閲であり、各言語の母語話者による確認は受けていない。",
+        "Mermaid・数式は静的確認のみ。サイトビルド、ブラウザー描画、公開後の確認は未実施。",
+        "量子重力・時空離散性は未解決の研究領域であり、本文は確立済み理論として扱っていない。"
+      ]
+    },
+    "post/飛んでいる矢のパラドックス/index.de.md": {
+      "source": "post/飛んでいる矢のパラドックス/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "e36bc2b249fba5a188b57980717aa58ffe5a98fcfeabb3e6000dfc6e33cac7ca",
+      "translationHash": "d55450c58330943c72e0f781a8943759663b7e69f250c49d30c932b401455758",
+      "reviewKind": "ai",
+      "summary": "原文と全12翻訳の各節を照合し、瞬間速度の微分説明を明確化。プランク尺度を確立済みの最小単位と誤解させない表現にし、ディオゲネスの話を史実未確定の逸話と明記。式の表示、参考資料も整えた。",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "矢のパラドックス、直観と論理、微積分による説明、残る哲学的論点を各言語版で照合。歴史的逸話と科学上の仮説を確定事実から区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Zeno/矢のパラドックス、瞬間速度、極限、量子重力、プランク時間・長さの用語を原文と翻訳で確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "v(t)=lim(Δt→0) Δx/Δt の式と、ゼロ時間内の距離ではなく位置の瞬間変化率を示す説明を全版で照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のMermaid図のノード関係と内容を照合し、数式・図のフェンスとfront matterのmath/mermaid指定を静的確認。ブラウザーでの描画は未確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Stanford Encyclopedia of PhilosophyとFermilab Holometer FAQを全言語版の参考資料に追加。リンク先を確認。日本語版のNewton/Leibniz記事への既存リンクも保持。"
+        }
+      },
+      "limitations": [
+        "CodexによるAI校閲であり、各言語の母語話者による確認は受けていない。",
+        "Mermaid・数式は静的確認のみ。サイトビルド、ブラウザー描画、公開後の確認は未実施。",
+        "量子重力・時空離散性は未解決の研究領域であり、本文は確立済み理論として扱っていない。"
+      ]
+    },
+    "post/飛んでいる矢のパラドックス/index.en.md": {
+      "source": "post/飛んでいる矢のパラドックス/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "e36bc2b249fba5a188b57980717aa58ffe5a98fcfeabb3e6000dfc6e33cac7ca",
+      "translationHash": "4690ce10b927001e630c81bb207d498456a16ff86d30a5284a0b32a51cc99159",
+      "reviewKind": "ai",
+      "summary": "原文と全12翻訳の各節を照合し、瞬間速度の微分説明を明確化。プランク尺度を確立済みの最小単位と誤解させない表現にし、ディオゲネスの話を史実未確定の逸話と明記。式の表示、参考資料も整えた。",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "矢のパラドックス、直観と論理、微積分による説明、残る哲学的論点を各言語版で照合。歴史的逸話と科学上の仮説を確定事実から区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Zeno/矢のパラドックス、瞬間速度、極限、量子重力、プランク時間・長さの用語を原文と翻訳で確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "v(t)=lim(Δt→0) Δx/Δt の式と、ゼロ時間内の距離ではなく位置の瞬間変化率を示す説明を全版で照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のMermaid図のノード関係と内容を照合し、数式・図のフェンスとfront matterのmath/mermaid指定を静的確認。ブラウザーでの描画は未確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Stanford Encyclopedia of PhilosophyとFermilab Holometer FAQを全言語版の参考資料に追加。リンク先を確認。日本語版のNewton/Leibniz記事への既存リンクも保持。"
+        }
+      },
+      "limitations": [
+        "CodexによるAI校閲であり、各言語の母語話者による確認は受けていない。",
+        "Mermaid・数式は静的確認のみ。サイトビルド、ブラウザー描画、公開後の確認は未実施。",
+        "量子重力・時空離散性は未解決の研究領域であり、本文は確立済み理論として扱っていない。"
+      ]
+    },
+    "post/飛んでいる矢のパラドックス/index.es.md": {
+      "source": "post/飛んでいる矢のパラドックス/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "e36bc2b249fba5a188b57980717aa58ffe5a98fcfeabb3e6000dfc6e33cac7ca",
+      "translationHash": "21b8245449073d41e3b0f7c29094ee93639e6e91a16606f25a54c01d08474527",
+      "reviewKind": "ai",
+      "summary": "原文と全12翻訳の各節を照合し、瞬間速度の微分説明を明確化。プランク尺度を確立済みの最小単位と誤解させない表現にし、ディオゲネスの話を史実未確定の逸話と明記。式の表示、参考資料も整えた。",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "矢のパラドックス、直観と論理、微積分による説明、残る哲学的論点を各言語版で照合。歴史的逸話と科学上の仮説を確定事実から区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Zeno/矢のパラドックス、瞬間速度、極限、量子重力、プランク時間・長さの用語を原文と翻訳で確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "v(t)=lim(Δt→0) Δx/Δt の式と、ゼロ時間内の距離ではなく位置の瞬間変化率を示す説明を全版で照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のMermaid図のノード関係と内容を照合し、数式・図のフェンスとfront matterのmath/mermaid指定を静的確認。ブラウザーでの描画は未確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Stanford Encyclopedia of PhilosophyとFermilab Holometer FAQを全言語版の参考資料に追加。リンク先を確認。日本語版のNewton/Leibniz記事への既存リンクも保持。"
+        }
+      },
+      "limitations": [
+        "CodexによるAI校閲であり、各言語の母語話者による確認は受けていない。",
+        "Mermaid・数式は静的確認のみ。サイトビルド、ブラウザー描画、公開後の確認は未実施。",
+        "量子重力・時空離散性は未解決の研究領域であり、本文は確立済み理論として扱っていない。"
+      ]
+    },
+    "post/飛んでいる矢のパラドックス/index.fr.md": {
+      "source": "post/飛んでいる矢のパラドックス/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "e36bc2b249fba5a188b57980717aa58ffe5a98fcfeabb3e6000dfc6e33cac7ca",
+      "translationHash": "6149b609a9153361f58abb0ed894b64babe8d7232eb927fa5acd1bea8eeb6e2e",
+      "reviewKind": "ai",
+      "summary": "原文と全12翻訳の各節を照合し、瞬間速度の微分説明を明確化。プランク尺度を確立済みの最小単位と誤解させない表現にし、ディオゲネスの話を史実未確定の逸話と明記。式の表示、参考資料も整えた。",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "矢のパラドックス、直観と論理、微積分による説明、残る哲学的論点を各言語版で照合。歴史的逸話と科学上の仮説を確定事実から区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Zeno/矢のパラドックス、瞬間速度、極限、量子重力、プランク時間・長さの用語を原文と翻訳で確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "v(t)=lim(Δt→0) Δx/Δt の式と、ゼロ時間内の距離ではなく位置の瞬間変化率を示す説明を全版で照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のMermaid図のノード関係と内容を照合し、数式・図のフェンスとfront matterのmath/mermaid指定を静的確認。ブラウザーでの描画は未確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Stanford Encyclopedia of PhilosophyとFermilab Holometer FAQを全言語版の参考資料に追加。リンク先を確認。日本語版のNewton/Leibniz記事への既存リンクも保持。"
+        }
+      },
+      "limitations": [
+        "CodexによるAI校閲であり、各言語の母語話者による確認は受けていない。",
+        "Mermaid・数式は静的確認のみ。サイトビルド、ブラウザー描画、公開後の確認は未実施。",
+        "量子重力・時空離散性は未解決の研究領域であり、本文は確立済み理論として扱っていない。"
+      ]
+    },
+    "post/飛んでいる矢のパラドックス/index.hi.md": {
+      "source": "post/飛んでいる矢のパラドックス/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "e36bc2b249fba5a188b57980717aa58ffe5a98fcfeabb3e6000dfc6e33cac7ca",
+      "translationHash": "3d418198da1a7c133c7cdffe28c1bcb61dc360593064086f0f537eed03ed1115",
+      "reviewKind": "ai",
+      "summary": "原文と全12翻訳の各節を照合し、瞬間速度の微分説明を明確化。プランク尺度を確立済みの最小単位と誤解させない表現にし、ディオゲネスの話を史実未確定の逸話と明記。式の表示、参考資料も整えた。",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "矢のパラドックス、直観と論理、微積分による説明、残る哲学的論点を各言語版で照合。歴史的逸話と科学上の仮説を確定事実から区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Zeno/矢のパラドックス、瞬間速度、極限、量子重力、プランク時間・長さの用語を原文と翻訳で確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "v(t)=lim(Δt→0) Δx/Δt の式と、ゼロ時間内の距離ではなく位置の瞬間変化率を示す説明を全版で照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のMermaid図のノード関係と内容を照合し、数式・図のフェンスとfront matterのmath/mermaid指定を静的確認。ブラウザーでの描画は未確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Stanford Encyclopedia of PhilosophyとFermilab Holometer FAQを全言語版の参考資料に追加。リンク先を確認。日本語版のNewton/Leibniz記事への既存リンクも保持。"
+        }
+      },
+      "limitations": [
+        "CodexによるAI校閲であり、各言語の母語話者による確認は受けていない。",
+        "Mermaid・数式は静的確認のみ。サイトビルド、ブラウザー描画、公開後の確認は未実施。",
+        "量子重力・時空離散性は未解決の研究領域であり、本文は確立済み理論として扱っていない。"
+      ]
+    },
+    "post/飛んでいる矢のパラドックス/index.id.md": {
+      "source": "post/飛んでいる矢のパラドックス/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "e36bc2b249fba5a188b57980717aa58ffe5a98fcfeabb3e6000dfc6e33cac7ca",
+      "translationHash": "54f16362beb1b8a5da0ed31e046a58ad1e81fe40e0b923107342c370223eaf88",
+      "reviewKind": "ai",
+      "summary": "原文と全12翻訳の各節を照合し、瞬間速度の微分説明を明確化。プランク尺度を確立済みの最小単位と誤解させない表現にし、ディオゲネスの話を史実未確定の逸話と明記。式の表示、参考資料も整えた。",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "矢のパラドックス、直観と論理、微積分による説明、残る哲学的論点を各言語版で照合。歴史的逸話と科学上の仮説を確定事実から区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Zeno/矢のパラドックス、瞬間速度、極限、量子重力、プランク時間・長さの用語を原文と翻訳で確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "v(t)=lim(Δt→0) Δx/Δt の式と、ゼロ時間内の距離ではなく位置の瞬間変化率を示す説明を全版で照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のMermaid図のノード関係と内容を照合し、数式・図のフェンスとfront matterのmath/mermaid指定を静的確認。ブラウザーでの描画は未確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Stanford Encyclopedia of PhilosophyとFermilab Holometer FAQを全言語版の参考資料に追加。リンク先を確認。日本語版のNewton/Leibniz記事への既存リンクも保持。"
+        }
+      },
+      "limitations": [
+        "CodexによるAI校閲であり、各言語の母語話者による確認は受けていない。",
+        "Mermaid・数式は静的確認のみ。サイトビルド、ブラウザー描画、公開後の確認は未実施。",
+        "量子重力・時空離散性は未解決の研究領域であり、本文は確立済み理論として扱っていない。"
+      ]
+    },
+    "post/飛んでいる矢のパラドックス/index.ko.md": {
+      "source": "post/飛んでいる矢のパラドックス/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "e36bc2b249fba5a188b57980717aa58ffe5a98fcfeabb3e6000dfc6e33cac7ca",
+      "translationHash": "259a1a69e4d40ab3e51045a26bb38dbd592dbd8a658c769cb78a30dc9825121a",
+      "reviewKind": "ai",
+      "summary": "原文と全12翻訳の各節を照合し、瞬間速度の微分説明を明確化。プランク尺度を確立済みの最小単位と誤解させない表現にし、ディオゲネスの話を史実未確定の逸話と明記。式の表示、参考資料も整えた。",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "矢のパラドックス、直観と論理、微積分による説明、残る哲学的論点を各言語版で照合。歴史的逸話と科学上の仮説を確定事実から区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Zeno/矢のパラドックス、瞬間速度、極限、量子重力、プランク時間・長さの用語を原文と翻訳で確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "v(t)=lim(Δt→0) Δx/Δt の式と、ゼロ時間内の距離ではなく位置の瞬間変化率を示す説明を全版で照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のMermaid図のノード関係と内容を照合し、数式・図のフェンスとfront matterのmath/mermaid指定を静的確認。ブラウザーでの描画は未確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Stanford Encyclopedia of PhilosophyとFermilab Holometer FAQを全言語版の参考資料に追加。リンク先を確認。日本語版のNewton/Leibniz記事への既存リンクも保持。"
+        }
+      },
+      "limitations": [
+        "CodexによるAI校閲であり、各言語の母語話者による確認は受けていない。",
+        "Mermaid・数式は静的確認のみ。サイトビルド、ブラウザー描画、公開後の確認は未実施。",
+        "量子重力・時空離散性は未解決の研究領域であり、本文は確立済み理論として扱っていない。"
+      ]
+    },
+    "post/飛んでいる矢のパラドックス/index.pt.md": {
+      "source": "post/飛んでいる矢のパラドックス/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "e36bc2b249fba5a188b57980717aa58ffe5a98fcfeabb3e6000dfc6e33cac7ca",
+      "translationHash": "85835d56eb94fca1e0da5b93746f7954b29f8d873526f7f6382a06e586923e26",
+      "reviewKind": "ai",
+      "summary": "原文と全12翻訳の各節を照合し、瞬間速度の微分説明を明確化。プランク尺度を確立済みの最小単位と誤解させない表現にし、ディオゲネスの話を史実未確定の逸話と明記。式の表示、参考資料も整えた。",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "矢のパラドックス、直観と論理、微積分による説明、残る哲学的論点を各言語版で照合。歴史的逸話と科学上の仮説を確定事実から区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Zeno/矢のパラドックス、瞬間速度、極限、量子重力、プランク時間・長さの用語を原文と翻訳で確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "v(t)=lim(Δt→0) Δx/Δt の式と、ゼロ時間内の距離ではなく位置の瞬間変化率を示す説明を全版で照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のMermaid図のノード関係と内容を照合し、数式・図のフェンスとfront matterのmath/mermaid指定を静的確認。ブラウザーでの描画は未確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Stanford Encyclopedia of PhilosophyとFermilab Holometer FAQを全言語版の参考資料に追加。リンク先を確認。日本語版のNewton/Leibniz記事への既存リンクも保持。"
+        }
+      },
+      "limitations": [
+        "CodexによるAI校閲であり、各言語の母語話者による確認は受けていない。",
+        "Mermaid・数式は静的確認のみ。サイトビルド、ブラウザー描画、公開後の確認は未実施。",
+        "量子重力・時空離散性は未解決の研究領域であり、本文は確立済み理論として扱っていない。"
+      ]
+    },
+    "post/飛んでいる矢のパラドックス/index.ru.md": {
+      "source": "post/飛んでいる矢のパラドックス/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "e36bc2b249fba5a188b57980717aa58ffe5a98fcfeabb3e6000dfc6e33cac7ca",
+      "translationHash": "abd8f6e7a510ef135b54fcf01d847f7558e41dd097e97ff9470ba9fbbc755ea0",
+      "reviewKind": "ai",
+      "summary": "原文と全12翻訳の各節を照合し、瞬間速度の微分説明を明確化。プランク尺度を確立済みの最小単位と誤解させない表現にし、ディオゲネスの話を史実未確定の逸話と明記。式の表示、参考資料も整えた。",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "矢のパラドックス、直観と論理、微積分による説明、残る哲学的論点を各言語版で照合。歴史的逸話と科学上の仮説を確定事実から区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Zeno/矢のパラドックス、瞬間速度、極限、量子重力、プランク時間・長さの用語を原文と翻訳で確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "v(t)=lim(Δt→0) Δx/Δt の式と、ゼロ時間内の距離ではなく位置の瞬間変化率を示す説明を全版で照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のMermaid図のノード関係と内容を照合し、数式・図のフェンスとfront matterのmath/mermaid指定を静的確認。ブラウザーでの描画は未確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Stanford Encyclopedia of PhilosophyとFermilab Holometer FAQを全言語版の参考資料に追加。リンク先を確認。日本語版のNewton/Leibniz記事への既存リンクも保持。"
+        }
+      },
+      "limitations": [
+        "CodexによるAI校閲であり、各言語の母語話者による確認は受けていない。",
+        "Mermaid・数式は静的確認のみ。サイトビルド、ブラウザー描画、公開後の確認は未実施。",
+        "量子重力・時空離散性は未解決の研究領域であり、本文は確立済み理論として扱っていない。"
+      ]
+    },
+    "post/飛んでいる矢のパラドックス/index.zh-cn.md": {
+      "source": "post/飛んでいる矢のパラドックス/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "e36bc2b249fba5a188b57980717aa58ffe5a98fcfeabb3e6000dfc6e33cac7ca",
+      "translationHash": "9deddc9e34ebc9d2aa42c452d9f4c0890e53e9268ebf475da566fbfcbd07a898",
+      "reviewKind": "ai",
+      "summary": "原文と全12翻訳の各節を照合し、瞬間速度の微分説明を明確化。プランク尺度を確立済みの最小単位と誤解させない表現にし、ディオゲネスの話を史実未確定の逸話と明記。式の表示、参考資料も整えた。",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "矢のパラドックス、直観と論理、微積分による説明、残る哲学的論点を各言語版で照合。歴史的逸話と科学上の仮説を確定事実から区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Zeno/矢のパラドックス、瞬間速度、極限、量子重力、プランク時間・長さの用語を原文と翻訳で確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "v(t)=lim(Δt→0) Δx/Δt の式と、ゼロ時間内の距離ではなく位置の瞬間変化率を示す説明を全版で照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のMermaid図のノード関係と内容を照合し、数式・図のフェンスとfront matterのmath/mermaid指定を静的確認。ブラウザーでの描画は未確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Stanford Encyclopedia of PhilosophyとFermilab Holometer FAQを全言語版の参考資料に追加。リンク先を確認。日本語版のNewton/Leibniz記事への既存リンクも保持。"
+        }
+      },
+      "limitations": [
+        "CodexによるAI校閲であり、各言語の母語話者による確認は受けていない。",
+        "Mermaid・数式は静的確認のみ。サイトビルド、ブラウザー描画、公開後の確認は未実施。",
+        "量子重力・時空離散性は未解決の研究領域であり、本文は確立済み理論として扱っていない。"
+      ]
+    },
+    "post/飛んでいる矢のパラドックス/index.zh-tw.md": {
+      "source": "post/飛んでいる矢のパラドックス/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "e36bc2b249fba5a188b57980717aa58ffe5a98fcfeabb3e6000dfc6e33cac7ca",
+      "translationHash": "98a6d67dcf12b9ef42b2e0234d09b2dd640a531c4852d0d42748bb9c4602236a",
+      "reviewKind": "ai",
+      "summary": "原文と全12翻訳の各節を照合し、瞬間速度の微分説明を明確化。プランク尺度を確立済みの最小単位と誤解させない表現にし、ディオゲネスの話を史実未確定の逸話と明記。式の表示、参考資料も整えた。",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "矢のパラドックス、直観と論理、微積分による説明、残る哲学的論点を各言語版で照合。歴史的逸話と科学上の仮説を確定事実から区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Zeno/矢のパラドックス、瞬間速度、極限、量子重力、プランク時間・長さの用語を原文と翻訳で確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "v(t)=lim(Δt→0) Δx/Δt の式と、ゼロ時間内の距離ではなく位置の瞬間変化率を示す説明を全版で照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のMermaid図のノード関係と内容を照合し、数式・図のフェンスとfront matterのmath/mermaid指定を静的確認。ブラウザーでの描画は未確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Stanford Encyclopedia of PhilosophyとFermilab Holometer FAQを全言語版の参考資料に追加。リンク先を確認。日本語版のNewton/Leibniz記事への既存リンクも保持。"
+        }
+      },
+      "limitations": [
+        "CodexによるAI校閲であり、各言語の母語話者による確認は受けていない。",
+        "Mermaid・数式は静的確認のみ。サイトビルド、ブラウザー描画、公開後の確認は未実施。",
+        "量子重力・時空離散性は未解決の研究領域であり、本文は確立済み理論として扱っていない。"
+      ]
+    }
+  }
+}

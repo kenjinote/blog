@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/groups-rings-and-fields/index.ar.md": {
+      "source": "post/groups-rings-and-fields/index.md",
+      "sourceHash": "0f997208ab748f8d43669bf98bdadb2ac6bb5aca5e38539fa15f803022fee055",
+      "translationHash": "fcb04ff60f7493ae95309dc62f06a8db80d77697259d95d1fbc23e60bc1336b2",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の集合・群・環・体、イデアルと剰余環、加群、準同型、ガロア理論と応用を照合。短縮版で欠けていた節を補い、結論の重複を除去。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "加法群と環、単位元を持つ可換環と整域、体、加群とベクトル空間を区別。13版の階層図を構造を忘れる向きに統一し、基礎体を固定する自己同型を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "群の公理、分配法則、両側イデアル、準同型、整域の条件、素数を法とする体を照合。小さい置換群、剰余類の積、行列の非可換性をテスト。一般五次の根号解法と可解ガロア群の関係を限定して記述。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行用コードはなく、各版のMermaid図3件の構文と意味を確認。Hugo出力をEdgeで開き、13版の図と数式の描画、エラーと重複IDの不在を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "全13版のMarkdown内のサイト内リンク67件を全サイトのローカルビルドに照合。有限体・RSA・誤り訂正・フェルマーの関連リンクを確認。"
+        }
+      },
+      "summary": "欠落した代数の説明と応用例を補い、重複結論と階層図を修正。一般五次方程式、行列環、暗号と物理の説明の条件を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者による校閲は未実施。",
+        "数式の例は有限範囲でテスト。多言語類似度は補助検査であり、意味の完全な一致を保証しない。",
+        "Mermaidはリポジトリ内のバンドルで描画。全ページの視覚・アクセシビリティ確認、公開および公開後確認は未実施。"
+      ]
+    },
+    "post/groups-rings-and-fields/index.de.md": {
+      "source": "post/groups-rings-and-fields/index.md",
+      "sourceHash": "0f997208ab748f8d43669bf98bdadb2ac6bb5aca5e38539fa15f803022fee055",
+      "translationHash": "609eb9792b20d0df906057ba5748c625e682fa94853a6ab57329a059b3b407c9",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の集合・群・環・体、イデアルと剰余環、加群、準同型、ガロア理論と応用を照合。短縮版で欠けていた節を補い、結論の重複を除去。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "加法群と環、単位元を持つ可換環と整域、体、加群とベクトル空間を区別。13版の階層図を構造を忘れる向きに統一し、基礎体を固定する自己同型を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "群の公理、分配法則、両側イデアル、準同型、整域の条件、素数を法とする体を照合。小さい置換群、剰余類の積、行列の非可換性をテスト。一般五次の根号解法と可解ガロア群の関係を限定して記述。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行用コードはなく、各版のMermaid図3件の構文と意味を確認。Hugo出力をEdgeで開き、13版の図と数式の描画、エラーと重複IDの不在を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "全13版のMarkdown内のサイト内リンク67件を全サイトのローカルビルドに照合。有限体・RSA・誤り訂正・フェルマーの関連リンクを確認。"
+        }
+      },
+      "summary": "欠落した代数の説明と応用例を補い、重複結論と階層図を修正。一般五次方程式、行列環、暗号と物理の説明の条件を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者による校閲は未実施。",
+        "数式の例は有限範囲でテスト。多言語類似度は補助検査であり、意味の完全な一致を保証しない。",
+        "Mermaidはリポジトリ内のバンドルで描画。全ページの視覚・アクセシビリティ確認、公開および公開後確認は未実施。"
+      ]
+    },
+    "post/groups-rings-and-fields/index.en.md": {
+      "source": "post/groups-rings-and-fields/index.md",
+      "sourceHash": "0f997208ab748f8d43669bf98bdadb2ac6bb5aca5e38539fa15f803022fee055",
+      "translationHash": "215e19ae2ce8a5d78a99849df579fa4e8a60a11f2ba747040d9e1087405fab37",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の集合・群・環・体、イデアルと剰余環、加群、準同型、ガロア理論と応用を照合。短縮版で欠けていた節を補い、結論の重複を除去。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "加法群と環、単位元を持つ可換環と整域、体、加群とベクトル空間を区別。13版の階層図を構造を忘れる向きに統一し、基礎体を固定する自己同型を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "群の公理、分配法則、両側イデアル、準同型、整域の条件、素数を法とする体を照合。小さい置換群、剰余類の積、行列の非可換性をテスト。一般五次の根号解法と可解ガロア群の関係を限定して記述。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行用コードはなく、各版のMermaid図3件の構文と意味を確認。Hugo出力をEdgeで開き、13版の図と数式の描画、エラーと重複IDの不在を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "全13版のMarkdown内のサイト内リンク67件を全サイトのローカルビルドに照合。有限体・RSA・誤り訂正・フェルマーの関連リンクを確認。"
+        }
+      },
+      "summary": "欠落した代数の説明と応用例を補い、重複結論と階層図を修正。一般五次方程式、行列環、暗号と物理の説明の条件を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者による校閲は未実施。",
+        "数式の例は有限範囲でテスト。多言語類似度は補助検査であり、意味の完全な一致を保証しない。",
+        "Mermaidはリポジトリ内のバンドルで描画。全ページの視覚・アクセシビリティ確認、公開および公開後確認は未実施。"
+      ]
+    },
+    "post/groups-rings-and-fields/index.es.md": {
+      "source": "post/groups-rings-and-fields/index.md",
+      "sourceHash": "0f997208ab748f8d43669bf98bdadb2ac6bb5aca5e38539fa15f803022fee055",
+      "translationHash": "fdbba2b11e79e678da7e971c1ce0b853f63eb7b6bfb310578e64f45898675104",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の集合・群・環・体、イデアルと剰余環、加群、準同型、ガロア理論と応用を照合。短縮版で欠けていた節を補い、結論の重複を除去。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "加法群と環、単位元を持つ可換環と整域、体、加群とベクトル空間を区別。13版の階層図を構造を忘れる向きに統一し、基礎体を固定する自己同型を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "群の公理、分配法則、両側イデアル、準同型、整域の条件、素数を法とする体を照合。小さい置換群、剰余類の積、行列の非可換性をテスト。一般五次の根号解法と可解ガロア群の関係を限定して記述。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行用コードはなく、各版のMermaid図3件の構文と意味を確認。Hugo出力をEdgeで開き、13版の図と数式の描画、エラーと重複IDの不在を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "全13版のMarkdown内のサイト内リンク67件を全サイトのローカルビルドに照合。有限体・RSA・誤り訂正・フェルマーの関連リンクを確認。"
+        }
+      },
+      "summary": "欠落した代数の説明と応用例を補い、重複結論と階層図を修正。一般五次方程式、行列環、暗号と物理の説明の条件を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者による校閲は未実施。",
+        "数式の例は有限範囲でテスト。多言語類似度は補助検査であり、意味の完全な一致を保証しない。",
+        "Mermaidはリポジトリ内のバンドルで描画。全ページの視覚・アクセシビリティ確認、公開および公開後確認は未実施。"
+      ]
+    },
+    "post/groups-rings-and-fields/index.fr.md": {
+      "source": "post/groups-rings-and-fields/index.md",
+      "sourceHash": "0f997208ab748f8d43669bf98bdadb2ac6bb5aca5e38539fa15f803022fee055",
+      "translationHash": "be927f996d618184eb2e6979b3a532f5340543b723e37397c5fcbe0970ae3d2d",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の集合・群・環・体、イデアルと剰余環、加群、準同型、ガロア理論と応用を照合。短縮版で欠けていた節を補い、結論の重複を除去。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "加法群と環、単位元を持つ可換環と整域、体、加群とベクトル空間を区別。13版の階層図を構造を忘れる向きに統一し、基礎体を固定する自己同型を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "群の公理、分配法則、両側イデアル、準同型、整域の条件、素数を法とする体を照合。小さい置換群、剰余類の積、行列の非可換性をテスト。一般五次の根号解法と可解ガロア群の関係を限定して記述。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行用コードはなく、各版のMermaid図3件の構文と意味を確認。Hugo出力をEdgeで開き、13版の図と数式の描画、エラーと重複IDの不在を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "全13版のMarkdown内のサイト内リンク67件を全サイトのローカルビルドに照合。有限体・RSA・誤り訂正・フェルマーの関連リンクを確認。"
+        }
+      },
+      "summary": "欠落した代数の説明と応用例を補い、重複結論と階層図を修正。一般五次方程式、行列環、暗号と物理の説明の条件を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者による校閲は未実施。",
+        "数式の例は有限範囲でテスト。多言語類似度は補助検査であり、意味の完全な一致を保証しない。",
+        "Mermaidはリポジトリ内のバンドルで描画。全ページの視覚・アクセシビリティ確認、公開および公開後確認は未実施。"
+      ]
+    },
+    "post/groups-rings-and-fields/index.hi.md": {
+      "source": "post/groups-rings-and-fields/index.md",
+      "sourceHash": "0f997208ab748f8d43669bf98bdadb2ac6bb5aca5e38539fa15f803022fee055",
+      "translationHash": "5c541d69d421972270d642b8012c345a544971de496caad7d7a2072a0f3b96fd",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の集合・群・環・体、イデアルと剰余環、加群、準同型、ガロア理論と応用を照合。短縮版で欠けていた節を補い、結論の重複を除去。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "加法群と環、単位元を持つ可換環と整域、体、加群とベクトル空間を区別。13版の階層図を構造を忘れる向きに統一し、基礎体を固定する自己同型を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "群の公理、分配法則、両側イデアル、準同型、整域の条件、素数を法とする体を照合。小さい置換群、剰余類の積、行列の非可換性をテスト。一般五次の根号解法と可解ガロア群の関係を限定して記述。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行用コードはなく、各版のMermaid図3件の構文と意味を確認。Hugo出力をEdgeで開き、13版の図と数式の描画、エラーと重複IDの不在を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "全13版のMarkdown内のサイト内リンク67件を全サイトのローカルビルドに照合。有限体・RSA・誤り訂正・フェルマーの関連リンクを確認。"
+        }
+      },
+      "summary": "欠落した代数の説明と応用例を補い、重複結論と階層図を修正。一般五次方程式、行列環、暗号と物理の説明の条件を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者による校閲は未実施。",
+        "数式の例は有限範囲でテスト。多言語類似度は補助検査であり、意味の完全な一致を保証しない。",
+        "Mermaidはリポジトリ内のバンドルで描画。全ページの視覚・アクセシビリティ確認、公開および公開後確認は未実施。"
+      ]
+    },
+    "post/groups-rings-and-fields/index.id.md": {
+      "source": "post/groups-rings-and-fields/index.md",
+      "sourceHash": "0f997208ab748f8d43669bf98bdadb2ac6bb5aca5e38539fa15f803022fee055",
+      "translationHash": "424e7054f73d8d72c7b67e9243e63ec220f637d9dfcf4bdb7ff6b1b2c8cb3e5c",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の集合・群・環・体、イデアルと剰余環、加群、準同型、ガロア理論と応用を照合。短縮版で欠けていた節を補い、結論の重複を除去。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "加法群と環、単位元を持つ可換環と整域、体、加群とベクトル空間を区別。13版の階層図を構造を忘れる向きに統一し、基礎体を固定する自己同型を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "群の公理、分配法則、両側イデアル、準同型、整域の条件、素数を法とする体を照合。小さい置換群、剰余類の積、行列の非可換性をテスト。一般五次の根号解法と可解ガロア群の関係を限定して記述。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行用コードはなく、各版のMermaid図3件の構文と意味を確認。Hugo出力をEdgeで開き、13版の図と数式の描画、エラーと重複IDの不在を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "全13版のMarkdown内のサイト内リンク67件を全サイトのローカルビルドに照合。有限体・RSA・誤り訂正・フェルマーの関連リンクを確認。"
+        }
+      },
+      "summary": "欠落した代数の説明と応用例を補い、重複結論と階層図を修正。一般五次方程式、行列環、暗号と物理の説明の条件を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者による校閲は未実施。",
+        "数式の例は有限範囲でテスト。多言語類似度は補助検査であり、意味の完全な一致を保証しない。",
+        "Mermaidはリポジトリ内のバンドルで描画。全ページの視覚・アクセシビリティ確認、公開および公開後確認は未実施。"
+      ]
+    },
+    "post/groups-rings-and-fields/index.ko.md": {
+      "source": "post/groups-rings-and-fields/index.md",
+      "sourceHash": "0f997208ab748f8d43669bf98bdadb2ac6bb5aca5e38539fa15f803022fee055",
+      "translationHash": "da0e197d76bcd08a57cbfcf53d04f83829538358e879e46da00472e82544867a",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の集合・群・環・体、イデアルと剰余環、加群、準同型、ガロア理論と応用を照合。短縮版で欠けていた節を補い、結論の重複を除去。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "加法群と環、単位元を持つ可換環と整域、体、加群とベクトル空間を区別。13版の階層図を構造を忘れる向きに統一し、基礎体を固定する自己同型を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "群の公理、分配法則、両側イデアル、準同型、整域の条件、素数を法とする体を照合。小さい置換群、剰余類の積、行列の非可換性をテスト。一般五次の根号解法と可解ガロア群の関係を限定して記述。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行用コードはなく、各版のMermaid図3件の構文と意味を確認。Hugo出力をEdgeで開き、13版の図と数式の描画、エラーと重複IDの不在を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "全13版のMarkdown内のサイト内リンク67件を全サイトのローカルビルドに照合。有限体・RSA・誤り訂正・フェルマーの関連リンクを確認。"
+        }
+      },
+      "summary": "欠落した代数の説明と応用例を補い、重複結論と階層図を修正。一般五次方程式、行列環、暗号と物理の説明の条件を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者による校閲は未実施。",
+        "数式の例は有限範囲でテスト。多言語類似度は補助検査であり、意味の完全な一致を保証しない。",
+        "Mermaidはリポジトリ内のバンドルで描画。全ページの視覚・アクセシビリティ確認、公開および公開後確認は未実施。"
+      ]
+    },
+    "post/groups-rings-and-fields/index.pt.md": {
+      "source": "post/groups-rings-and-fields/index.md",
+      "sourceHash": "0f997208ab748f8d43669bf98bdadb2ac6bb5aca5e38539fa15f803022fee055",
+      "translationHash": "d0b74319e06b24f81b09fe42653016850eb998c6c9754dbe012a00974f62437a",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の集合・群・環・体、イデアルと剰余環、加群、準同型、ガロア理論と応用を照合。短縮版で欠けていた節を補い、結論の重複を除去。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "加法群と環、単位元を持つ可換環と整域、体、加群とベクトル空間を区別。13版の階層図を構造を忘れる向きに統一し、基礎体を固定する自己同型を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "群の公理、分配法則、両側イデアル、準同型、整域の条件、素数を法とする体を照合。小さい置換群、剰余類の積、行列の非可換性をテスト。一般五次の根号解法と可解ガロア群の関係を限定して記述。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行用コードはなく、各版のMermaid図3件の構文と意味を確認。Hugo出力をEdgeで開き、13版の図と数式の描画、エラーと重複IDの不在を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "全13版のMarkdown内のサイト内リンク67件を全サイトのローカルビルドに照合。有限体・RSA・誤り訂正・フェルマーの関連リンクを確認。"
+        }
+      },
+      "summary": "欠落した代数の説明と応用例を補い、重複結論と階層図を修正。一般五次方程式、行列環、暗号と物理の説明の条件を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者による校閲は未実施。",
+        "数式の例は有限範囲でテスト。多言語類似度は補助検査であり、意味の完全な一致を保証しない。",
+        "Mermaidはリポジトリ内のバンドルで描画。全ページの視覚・アクセシビリティ確認、公開および公開後確認は未実施。"
+      ]
+    },
+    "post/groups-rings-and-fields/index.ru.md": {
+      "source": "post/groups-rings-and-fields/index.md",
+      "sourceHash": "0f997208ab748f8d43669bf98bdadb2ac6bb5aca5e38539fa15f803022fee055",
+      "translationHash": "03fac8b38e0550e2c5c3f84e4d8e99cf4889d7f557c9c1675075cab171250971",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の集合・群・環・体、イデアルと剰余環、加群、準同型、ガロア理論と応用を照合。短縮版で欠けていた節を補い、結論の重複を除去。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "加法群と環、単位元を持つ可換環と整域、体、加群とベクトル空間を区別。13版の階層図を構造を忘れる向きに統一し、基礎体を固定する自己同型を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "群の公理、分配法則、両側イデアル、準同型、整域の条件、素数を法とする体を照合。小さい置換群、剰余類の積、行列の非可換性をテスト。一般五次の根号解法と可解ガロア群の関係を限定して記述。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行用コードはなく、各版のMermaid図3件の構文と意味を確認。Hugo出力をEdgeで開き、13版の図と数式の描画、エラーと重複IDの不在を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "全13版のMarkdown内のサイト内リンク67件を全サイトのローカルビルドに照合。有限体・RSA・誤り訂正・フェルマーの関連リンクを確認。"
+        }
+      },
+      "summary": "欠落した代数の説明と応用例を補い、重複結論と階層図を修正。一般五次方程式、行列環、暗号と物理の説明の条件を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者による校閲は未実施。",
+        "数式の例は有限範囲でテスト。多言語類似度は補助検査であり、意味の完全な一致を保証しない。",
+        "Mermaidはリポジトリ内のバンドルで描画。全ページの視覚・アクセシビリティ確認、公開および公開後確認は未実施。"
+      ]
+    },
+    "post/groups-rings-and-fields/index.zh-cn.md": {
+      "source": "post/groups-rings-and-fields/index.md",
+      "sourceHash": "0f997208ab748f8d43669bf98bdadb2ac6bb5aca5e38539fa15f803022fee055",
+      "translationHash": "99e9a6d43accf337c9ba45d6543ec7d93360da3c8a5b6aa56d14cb6ce7bdd60d",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の集合・群・環・体、イデアルと剰余環、加群、準同型、ガロア理論と応用を照合。短縮版で欠けていた節を補い、結論の重複を除去。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "加法群と環、単位元を持つ可換環と整域、体、加群とベクトル空間を区別。13版の階層図を構造を忘れる向きに統一し、基礎体を固定する自己同型を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "群の公理、分配法則、両側イデアル、準同型、整域の条件、素数を法とする体を照合。小さい置換群、剰余類の積、行列の非可換性をテスト。一般五次の根号解法と可解ガロア群の関係を限定して記述。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行用コードはなく、各版のMermaid図3件の構文と意味を確認。Hugo出力をEdgeで開き、13版の図と数式の描画、エラーと重複IDの不在を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "全13版のMarkdown内のサイト内リンク67件を全サイトのローカルビルドに照合。有限体・RSA・誤り訂正・フェルマーの関連リンクを確認。"
+        }
+      },
+      "summary": "欠落した代数の説明と応用例を補い、重複結論と階層図を修正。一般五次方程式、行列環、暗号と物理の説明の条件を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者による校閲は未実施。",
+        "数式の例は有限範囲でテスト。多言語類似度は補助検査であり、意味の完全な一致を保証しない。",
+        "Mermaidはリポジトリ内のバンドルで描画。全ページの視覚・アクセシビリティ確認、公開および公開後確認は未実施。"
+      ]
+    },
+    "post/groups-rings-and-fields/index.zh-tw.md": {
+      "source": "post/groups-rings-and-fields/index.md",
+      "sourceHash": "0f997208ab748f8d43669bf98bdadb2ac6bb5aca5e38539fa15f803022fee055",
+      "translationHash": "29a0d911c15bb4ff0ce395bd5ce01b9ccc32ba573da11c5d03725dba716d1566",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の集合・群・環・体、イデアルと剰余環、加群、準同型、ガロア理論と応用を照合。短縮版で欠けていた節を補い、結論の重複を除去。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "加法群と環、単位元を持つ可換環と整域、体、加群とベクトル空間を区別。13版の階層図を構造を忘れる向きに統一し、基礎体を固定する自己同型を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "群の公理、分配法則、両側イデアル、準同型、整域の条件、素数を法とする体を照合。小さい置換群、剰余類の積、行列の非可換性をテスト。一般五次の根号解法と可解ガロア群の関係を限定して記述。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行用コードはなく、各版のMermaid図3件の構文と意味を確認。Hugo出力をEdgeで開き、13版の図と数式の描画、エラーと重複IDの不在を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "全13版のMarkdown内のサイト内リンク67件を全サイトのローカルビルドに照合。有限体・RSA・誤り訂正・フェルマーの関連リンクを確認。"
+        }
+      },
+      "summary": "欠落した代数の説明と応用例を補い、重複結論と階層図を修正。一般五次方程式、行列環、暗号と物理の説明の条件を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者による校閲は未実施。",
+        "数式の例は有限範囲でテスト。多言語類似度は補助検査であり、意味の完全な一致を保証しない。",
+        "Mermaidはリポジトリ内のバンドルで描画。全ページの視覚・アクセシビリティ確認、公開および公開後確認は未実施。"
+      ]
+    }
+  }
+}

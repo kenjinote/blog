@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/floating-point-arithmetic-ieee-754-precision-rounding-error-science/index.ar.md": {
+      "source": "post/floating-point-arithmetic-ieee-754-precision-rounding-error-science/index.ja.md",
+      "sourceHash": "c6620df253350009aca126ca4ff7c5da446badca4b944577e4b3696fce1bb271",
+      "translationHash": "799461392dbc3b294fbf2a8816938a3dc29a3a3b03992ef1e41329861f038ffc",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と既存12翻訳を照合。0.1+0.2の説明、Ariane 5の入力範囲・変換例外・SRI停止後の連鎖、Patriotとの違い、Vancouver indexとPentium FDIVの記述を確認し、翻訳漏れ・重複した旧説・過度な断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "binary64、仮数／有効精度、最近接偶数丸め、固定小数点と浮動小数点、型変換例外、丸め誤差・桁落ち・情報落ち、金額表現の各版の用語を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "0.1と0.2のbinary64有理数、加算結果・0.3との非同値、1e16付近のULP=2と中間値の偶数丸め、binary64の正規数範囲・53 bit精度、式変形とKahan補償和の限界を照合。実機Pythonでfloat.as_integer_ratio()、math.ulp()と例示結果を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のコード・Mermaid図を確認。Python fenced block計23個を静的AST解析し構文エラーなし。韓国語・中国語コードフェンスのインデント不備と日本語の丸め説明コメントを修正。全13ページでMermaid/Katex描画を確認。コード例全体の実行はしていない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "各版にあるGAO、ESAの公式報告リンクを確認。追記事件のある版にIntel 1994年公式年次報告とVancouver事件の原資料・学術文献抜粋PDFを追記。13のローカル言語ページはHTTP 200で、ページ内の数式・図も描画。"
+        }
+      },
+      "summary": "13版をAI校閲し、固定小数点のPatriot事故とIEEE 754の事故を区別、Ariane 5を単純な浮動小数点オーバーフローとする旧記述を削除・修正。0.1+0.2の丸め・binary64の表現範囲、1e16の中間丸め、丸め誤差と切り捨ての違いを修正。Kahan和・厳密比較・金融用数値表現の保証表現を緩和し、コードインデント、翻訳漏れ、重複した古い主張を訂正。",
+      "limitations": [
+        "Codex (AI) による校閲。各言語の母語話者・数値解析またはソフトウェア信頼性の専門家による独立確認は未実施。",
+        "Python例は構文解析と重点数値例を検査したが、記事中の全コードを実行してはいない。",
+        "全13ローカル版を隔離Hugoビルドで生成しEdgeでHTTP・数式・Mermaidエラーを確認。ページ全高・支援技術・本番公開ページの検査と公開後確認は未実施。サイト全体の校閲・公開ゴールは継続中。"
+      ]
+    },
+    "post/floating-point-arithmetic-ieee-754-precision-rounding-error-science/index.de.md": {
+      "source": "post/floating-point-arithmetic-ieee-754-precision-rounding-error-science/index.ja.md",
+      "sourceHash": "c6620df253350009aca126ca4ff7c5da446badca4b944577e4b3696fce1bb271",
+      "translationHash": "c055967bbe5aea88ee985cce8d6c04772bc70d9a2c571ad9e28a271cb2ca1432",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と既存12翻訳を照合。0.1+0.2の説明、Ariane 5の入力範囲・変換例外・SRI停止後の連鎖、Patriotとの違い、Vancouver indexとPentium FDIVの記述を確認し、翻訳漏れ・重複した旧説・過度な断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "binary64、仮数／有効精度、最近接偶数丸め、固定小数点と浮動小数点、型変換例外、丸め誤差・桁落ち・情報落ち、金額表現の各版の用語を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "0.1と0.2のbinary64有理数、加算結果・0.3との非同値、1e16付近のULP=2と中間値の偶数丸め、binary64の正規数範囲・53 bit精度、式変形とKahan補償和の限界を照合。実機Pythonでfloat.as_integer_ratio()、math.ulp()と例示結果を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のコード・Mermaid図を確認。Python fenced block計23個を静的AST解析し構文エラーなし。韓国語・中国語コードフェンスのインデント不備と日本語の丸め説明コメントを修正。全13ページでMermaid/Katex描画を確認。コード例全体の実行はしていない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "各版にあるGAO、ESAの公式報告リンクを確認。追記事件のある版にIntel 1994年公式年次報告とVancouver事件の原資料・学術文献抜粋PDFを追記。13のローカル言語ページはHTTP 200で、ページ内の数式・図も描画。"
+        }
+      },
+      "summary": "13版をAI校閲し、固定小数点のPatriot事故とIEEE 754の事故を区別、Ariane 5を単純な浮動小数点オーバーフローとする旧記述を削除・修正。0.1+0.2の丸め・binary64の表現範囲、1e16の中間丸め、丸め誤差と切り捨ての違いを修正。Kahan和・厳密比較・金融用数値表現の保証表現を緩和し、コードインデント、翻訳漏れ、重複した古い主張を訂正。",
+      "limitations": [
+        "Codex (AI) による校閲。各言語の母語話者・数値解析またはソフトウェア信頼性の専門家による独立確認は未実施。",
+        "Python例は構文解析と重点数値例を検査したが、記事中の全コードを実行してはいない。",
+        "全13ローカル版を隔離Hugoビルドで生成しEdgeでHTTP・数式・Mermaidエラーを確認。ページ全高・支援技術・本番公開ページの検査と公開後確認は未実施。サイト全体の校閲・公開ゴールは継続中。"
+      ]
+    },
+    "post/floating-point-arithmetic-ieee-754-precision-rounding-error-science/index.en.md": {
+      "source": "post/floating-point-arithmetic-ieee-754-precision-rounding-error-science/index.ja.md",
+      "sourceHash": "c6620df253350009aca126ca4ff7c5da446badca4b944577e4b3696fce1bb271",
+      "translationHash": "a32c4c2ab1aa2b1d9469c450e79209d34cc27e3b1b71bcf1c6ada1343497aeef",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と既存12翻訳を照合。0.1+0.2の説明、Ariane 5の入力範囲・変換例外・SRI停止後の連鎖、Patriotとの違い、Vancouver indexとPentium FDIVの記述を確認し、翻訳漏れ・重複した旧説・過度な断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "binary64、仮数／有効精度、最近接偶数丸め、固定小数点と浮動小数点、型変換例外、丸め誤差・桁落ち・情報落ち、金額表現の各版の用語を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "0.1と0.2のbinary64有理数、加算結果・0.3との非同値、1e16付近のULP=2と中間値の偶数丸め、binary64の正規数範囲・53 bit精度、式変形とKahan補償和の限界を照合。実機Pythonでfloat.as_integer_ratio()、math.ulp()と例示結果を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のコード・Mermaid図を確認。Python fenced block計23個を静的AST解析し構文エラーなし。韓国語・中国語コードフェンスのインデント不備と日本語の丸め説明コメントを修正。全13ページでMermaid/Katex描画を確認。コード例全体の実行はしていない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "各版にあるGAO、ESAの公式報告リンクを確認。追記事件のある版にIntel 1994年公式年次報告とVancouver事件の原資料・学術文献抜粋PDFを追記。13のローカル言語ページはHTTP 200で、ページ内の数式・図も描画。"
+        }
+      },
+      "summary": "13版をAI校閲し、固定小数点のPatriot事故とIEEE 754の事故を区別、Ariane 5を単純な浮動小数点オーバーフローとする旧記述を削除・修正。0.1+0.2の丸め・binary64の表現範囲、1e16の中間丸め、丸め誤差と切り捨ての違いを修正。Kahan和・厳密比較・金融用数値表現の保証表現を緩和し、コードインデント、翻訳漏れ、重複した古い主張を訂正。",
+      "limitations": [
+        "Codex (AI) による校閲。各言語の母語話者・数値解析またはソフトウェア信頼性の専門家による独立確認は未実施。",
+        "Python例は構文解析と重点数値例を検査したが、記事中の全コードを実行してはいない。",
+        "全13ローカル版を隔離Hugoビルドで生成しEdgeでHTTP・数式・Mermaidエラーを確認。ページ全高・支援技術・本番公開ページの検査と公開後確認は未実施。サイト全体の校閲・公開ゴールは継続中。"
+      ]
+    },
+    "post/floating-point-arithmetic-ieee-754-precision-rounding-error-science/index.es.md": {
+      "source": "post/floating-point-arithmetic-ieee-754-precision-rounding-error-science/index.ja.md",
+      "sourceHash": "c6620df253350009aca126ca4ff7c5da446badca4b944577e4b3696fce1bb271",
+      "translationHash": "d275bcb74889a4998c21c86701b4f112b6d958b26bf92d85bcb5dc74e69d67cf",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と既存12翻訳を照合。0.1+0.2の説明、Ariane 5の入力範囲・変換例外・SRI停止後の連鎖、Patriotとの違い、Vancouver indexとPentium FDIVの記述を確認し、翻訳漏れ・重複した旧説・過度な断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "binary64、仮数／有効精度、最近接偶数丸め、固定小数点と浮動小数点、型変換例外、丸め誤差・桁落ち・情報落ち、金額表現の各版の用語を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "0.1と0.2のbinary64有理数、加算結果・0.3との非同値、1e16付近のULP=2と中間値の偶数丸め、binary64の正規数範囲・53 bit精度、式変形とKahan補償和の限界を照合。実機Pythonでfloat.as_integer_ratio()、math.ulp()と例示結果を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のコード・Mermaid図を確認。Python fenced block計23個を静的AST解析し構文エラーなし。韓国語・中国語コードフェンスのインデント不備と日本語の丸め説明コメントを修正。全13ページでMermaid/Katex描画を確認。コード例全体の実行はしていない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "各版にあるGAO、ESAの公式報告リンクを確認。追記事件のある版にIntel 1994年公式年次報告とVancouver事件の原資料・学術文献抜粋PDFを追記。13のローカル言語ページはHTTP 200で、ページ内の数式・図も描画。"
+        }
+      },
+      "summary": "13版をAI校閲し、固定小数点のPatriot事故とIEEE 754の事故を区別、Ariane 5を単純な浮動小数点オーバーフローとする旧記述を削除・修正。0.1+0.2の丸め・binary64の表現範囲、1e16の中間丸め、丸め誤差と切り捨ての違いを修正。Kahan和・厳密比較・金融用数値表現の保証表現を緩和し、コードインデント、翻訳漏れ、重複した古い主張を訂正。",
+      "limitations": [
+        "Codex (AI) による校閲。各言語の母語話者・数値解析またはソフトウェア信頼性の専門家による独立確認は未実施。",
+        "Python例は構文解析と重点数値例を検査したが、記事中の全コードを実行してはいない。",
+        "全13ローカル版を隔離Hugoビルドで生成しEdgeでHTTP・数式・Mermaidエラーを確認。ページ全高・支援技術・本番公開ページの検査と公開後確認は未実施。サイト全体の校閲・公開ゴールは継続中。"
+      ]
+    },
+    "post/floating-point-arithmetic-ieee-754-precision-rounding-error-science/index.fr.md": {
+      "source": "post/floating-point-arithmetic-ieee-754-precision-rounding-error-science/index.ja.md",
+      "sourceHash": "c6620df253350009aca126ca4ff7c5da446badca4b944577e4b3696fce1bb271",
+      "translationHash": "6128b9c3bf62cdb28c10e66984d5164b37d266fdffbe18c542d74bd473af1205",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と既存12翻訳を照合。0.1+0.2の説明、Ariane 5の入力範囲・変換例外・SRI停止後の連鎖、Patriotとの違い、Vancouver indexとPentium FDIVの記述を確認し、翻訳漏れ・重複した旧説・過度な断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "binary64、仮数／有効精度、最近接偶数丸め、固定小数点と浮動小数点、型変換例外、丸め誤差・桁落ち・情報落ち、金額表現の各版の用語を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "0.1と0.2のbinary64有理数、加算結果・0.3との非同値、1e16付近のULP=2と中間値の偶数丸め、binary64の正規数範囲・53 bit精度、式変形とKahan補償和の限界を照合。実機Pythonでfloat.as_integer_ratio()、math.ulp()と例示結果を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のコード・Mermaid図を確認。Python fenced block計23個を静的AST解析し構文エラーなし。韓国語・中国語コードフェンスのインデント不備と日本語の丸め説明コメントを修正。全13ページでMermaid/Katex描画を確認。コード例全体の実行はしていない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "各版にあるGAO、ESAの公式報告リンクを確認。追記事件のある版にIntel 1994年公式年次報告とVancouver事件の原資料・学術文献抜粋PDFを追記。13のローカル言語ページはHTTP 200で、ページ内の数式・図も描画。"
+        }
+      },
+      "summary": "13版をAI校閲し、固定小数点のPatriot事故とIEEE 754の事故を区別、Ariane 5を単純な浮動小数点オーバーフローとする旧記述を削除・修正。0.1+0.2の丸め・binary64の表現範囲、1e16の中間丸め、丸め誤差と切り捨ての違いを修正。Kahan和・厳密比較・金融用数値表現の保証表現を緩和し、コードインデント、翻訳漏れ、重複した古い主張を訂正。",
+      "limitations": [
+        "Codex (AI) による校閲。各言語の母語話者・数値解析またはソフトウェア信頼性の専門家による独立確認は未実施。",
+        "Python例は構文解析と重点数値例を検査したが、記事中の全コードを実行してはいない。",
+        "全13ローカル版を隔離Hugoビルドで生成しEdgeでHTTP・数式・Mermaidエラーを確認。ページ全高・支援技術・本番公開ページの検査と公開後確認は未実施。サイト全体の校閲・公開ゴールは継続中。"
+      ]
+    },
+    "post/floating-point-arithmetic-ieee-754-precision-rounding-error-science/index.hi.md": {
+      "source": "post/floating-point-arithmetic-ieee-754-precision-rounding-error-science/index.ja.md",
+      "sourceHash": "c6620df253350009aca126ca4ff7c5da446badca4b944577e4b3696fce1bb271",
+      "translationHash": "34d0c6999cfe37d73f3d35562cf298f7cb3e5eb93fa05e0b369a87ff48da24ec",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と既存12翻訳を照合。0.1+0.2の説明、Ariane 5の入力範囲・変換例外・SRI停止後の連鎖、Patriotとの違い、Vancouver indexとPentium FDIVの記述を確認し、翻訳漏れ・重複した旧説・過度な断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "binary64、仮数／有効精度、最近接偶数丸め、固定小数点と浮動小数点、型変換例外、丸め誤差・桁落ち・情報落ち、金額表現の各版の用語を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "0.1と0.2のbinary64有理数、加算結果・0.3との非同値、1e16付近のULP=2と中間値の偶数丸め、binary64の正規数範囲・53 bit精度、式変形とKahan補償和の限界を照合。実機Pythonでfloat.as_integer_ratio()、math.ulp()と例示結果を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のコード・Mermaid図を確認。Python fenced block計23個を静的AST解析し構文エラーなし。韓国語・中国語コードフェンスのインデント不備と日本語の丸め説明コメントを修正。全13ページでMermaid/Katex描画を確認。コード例全体の実行はしていない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "各版にあるGAO、ESAの公式報告リンクを確認。追記事件のある版にIntel 1994年公式年次報告とVancouver事件の原資料・学術文献抜粋PDFを追記。13のローカル言語ページはHTTP 200で、ページ内の数式・図も描画。"
+        }
+      },
+      "summary": "13版をAI校閲し、固定小数点のPatriot事故とIEEE 754の事故を区別、Ariane 5を単純な浮動小数点オーバーフローとする旧記述を削除・修正。0.1+0.2の丸め・binary64の表現範囲、1e16の中間丸め、丸め誤差と切り捨ての違いを修正。Kahan和・厳密比較・金融用数値表現の保証表現を緩和し、コードインデント、翻訳漏れ、重複した古い主張を訂正。",
+      "limitations": [
+        "Codex (AI) による校閲。各言語の母語話者・数値解析またはソフトウェア信頼性の専門家による独立確認は未実施。",
+        "Python例は構文解析と重点数値例を検査したが、記事中の全コードを実行してはいない。",
+        "全13ローカル版を隔離Hugoビルドで生成しEdgeでHTTP・数式・Mermaidエラーを確認。ページ全高・支援技術・本番公開ページの検査と公開後確認は未実施。サイト全体の校閲・公開ゴールは継続中。"
+      ]
+    },
+    "post/floating-point-arithmetic-ieee-754-precision-rounding-error-science/index.id.md": {
+      "source": "post/floating-point-arithmetic-ieee-754-precision-rounding-error-science/index.ja.md",
+      "sourceHash": "c6620df253350009aca126ca4ff7c5da446badca4b944577e4b3696fce1bb271",
+      "translationHash": "95575b952b8324445e00b2ab77968498ed1f8d9985d6289db2c30eb86df46b8d",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と既存12翻訳を照合。0.1+0.2の説明、Ariane 5の入力範囲・変換例外・SRI停止後の連鎖、Patriotとの違い、Vancouver indexとPentium FDIVの記述を確認し、翻訳漏れ・重複した旧説・過度な断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "binary64、仮数／有効精度、最近接偶数丸め、固定小数点と浮動小数点、型変換例外、丸め誤差・桁落ち・情報落ち、金額表現の各版の用語を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "0.1と0.2のbinary64有理数、加算結果・0.3との非同値、1e16付近のULP=2と中間値の偶数丸め、binary64の正規数範囲・53 bit精度、式変形とKahan補償和の限界を照合。実機Pythonでfloat.as_integer_ratio()、math.ulp()と例示結果を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のコード・Mermaid図を確認。Python fenced block計23個を静的AST解析し構文エラーなし。韓国語・中国語コードフェンスのインデント不備と日本語の丸め説明コメントを修正。全13ページでMermaid/Katex描画を確認。コード例全体の実行はしていない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "各版にあるGAO、ESAの公式報告リンクを確認。追記事件のある版にIntel 1994年公式年次報告とVancouver事件の原資料・学術文献抜粋PDFを追記。13のローカル言語ページはHTTP 200で、ページ内の数式・図も描画。"
+        }
+      },
+      "summary": "13版をAI校閲し、固定小数点のPatriot事故とIEEE 754の事故を区別、Ariane 5を単純な浮動小数点オーバーフローとする旧記述を削除・修正。0.1+0.2の丸め・binary64の表現範囲、1e16の中間丸め、丸め誤差と切り捨ての違いを修正。Kahan和・厳密比較・金融用数値表現の保証表現を緩和し、コードインデント、翻訳漏れ、重複した古い主張を訂正。",
+      "limitations": [
+        "Codex (AI) による校閲。各言語の母語話者・数値解析またはソフトウェア信頼性の専門家による独立確認は未実施。",
+        "Python例は構文解析と重点数値例を検査したが、記事中の全コードを実行してはいない。",
+        "全13ローカル版を隔離Hugoビルドで生成しEdgeでHTTP・数式・Mermaidエラーを確認。ページ全高・支援技術・本番公開ページの検査と公開後確認は未実施。サイト全体の校閲・公開ゴールは継続中。"
+      ]
+    },
+    "post/floating-point-arithmetic-ieee-754-precision-rounding-error-science/index.ko.md": {
+      "source": "post/floating-point-arithmetic-ieee-754-precision-rounding-error-science/index.ja.md",
+      "sourceHash": "c6620df253350009aca126ca4ff7c5da446badca4b944577e4b3696fce1bb271",
+      "translationHash": "49f019b0024f9db0c39672580f3e53befb8e1ef34834c7ca5b129099b7509a74",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と既存12翻訳を照合。0.1+0.2の説明、Ariane 5の入力範囲・変換例外・SRI停止後の連鎖、Patriotとの違い、Vancouver indexとPentium FDIVの記述を確認し、翻訳漏れ・重複した旧説・過度な断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "binary64、仮数／有効精度、最近接偶数丸め、固定小数点と浮動小数点、型変換例外、丸め誤差・桁落ち・情報落ち、金額表現の各版の用語を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "0.1と0.2のbinary64有理数、加算結果・0.3との非同値、1e16付近のULP=2と中間値の偶数丸め、binary64の正規数範囲・53 bit精度、式変形とKahan補償和の限界を照合。実機Pythonでfloat.as_integer_ratio()、math.ulp()と例示結果を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のコード・Mermaid図を確認。Python fenced block計23個を静的AST解析し構文エラーなし。韓国語・中国語コードフェンスのインデント不備と日本語の丸め説明コメントを修正。全13ページでMermaid/Katex描画を確認。コード例全体の実行はしていない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "各版にあるGAO、ESAの公式報告リンクを確認。追記事件のある版にIntel 1994年公式年次報告とVancouver事件の原資料・学術文献抜粋PDFを追記。13のローカル言語ページはHTTP 200で、ページ内の数式・図も描画。"
+        }
+      },
+      "summary": "13版をAI校閲し、固定小数点のPatriot事故とIEEE 754の事故を区別、Ariane 5を単純な浮動小数点オーバーフローとする旧記述を削除・修正。0.1+0.2の丸め・binary64の表現範囲、1e16の中間丸め、丸め誤差と切り捨ての違いを修正。Kahan和・厳密比較・金融用数値表現の保証表現を緩和し、コードインデント、翻訳漏れ、重複した古い主張を訂正。",
+      "limitations": [
+        "Codex (AI) による校閲。各言語の母語話者・数値解析またはソフトウェア信頼性の専門家による独立確認は未実施。",
+        "Python例は構文解析と重点数値例を検査したが、記事中の全コードを実行してはいない。",
+        "全13ローカル版を隔離Hugoビルドで生成しEdgeでHTTP・数式・Mermaidエラーを確認。ページ全高・支援技術・本番公開ページの検査と公開後確認は未実施。サイト全体の校閲・公開ゴールは継続中。"
+      ]
+    },
+    "post/floating-point-arithmetic-ieee-754-precision-rounding-error-science/index.pt.md": {
+      "source": "post/floating-point-arithmetic-ieee-754-precision-rounding-error-science/index.ja.md",
+      "sourceHash": "c6620df253350009aca126ca4ff7c5da446badca4b944577e4b3696fce1bb271",
+      "translationHash": "4b25caf9b2f4cb8af42c161cb2954ae9939c50d2370c3a389a8bd38969240f47",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と既存12翻訳を照合。0.1+0.2の説明、Ariane 5の入力範囲・変換例外・SRI停止後の連鎖、Patriotとの違い、Vancouver indexとPentium FDIVの記述を確認し、翻訳漏れ・重複した旧説・過度な断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "binary64、仮数／有効精度、最近接偶数丸め、固定小数点と浮動小数点、型変換例外、丸め誤差・桁落ち・情報落ち、金額表現の各版の用語を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "0.1と0.2のbinary64有理数、加算結果・0.3との非同値、1e16付近のULP=2と中間値の偶数丸め、binary64の正規数範囲・53 bit精度、式変形とKahan補償和の限界を照合。実機Pythonでfloat.as_integer_ratio()、math.ulp()と例示結果を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のコード・Mermaid図を確認。Python fenced block計23個を静的AST解析し構文エラーなし。韓国語・中国語コードフェンスのインデント不備と日本語の丸め説明コメントを修正。全13ページでMermaid/Katex描画を確認。コード例全体の実行はしていない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "各版にあるGAO、ESAの公式報告リンクを確認。追記事件のある版にIntel 1994年公式年次報告とVancouver事件の原資料・学術文献抜粋PDFを追記。13のローカル言語ページはHTTP 200で、ページ内の数式・図も描画。"
+        }
+      },
+      "summary": "13版をAI校閲し、固定小数点のPatriot事故とIEEE 754の事故を区別、Ariane 5を単純な浮動小数点オーバーフローとする旧記述を削除・修正。0.1+0.2の丸め・binary64の表現範囲、1e16の中間丸め、丸め誤差と切り捨ての違いを修正。Kahan和・厳密比較・金融用数値表現の保証表現を緩和し、コードインデント、翻訳漏れ、重複した古い主張を訂正。",
+      "limitations": [
+        "Codex (AI) による校閲。各言語の母語話者・数値解析またはソフトウェア信頼性の専門家による独立確認は未実施。",
+        "Python例は構文解析と重点数値例を検査したが、記事中の全コードを実行してはいない。",
+        "全13ローカル版を隔離Hugoビルドで生成しEdgeでHTTP・数式・Mermaidエラーを確認。ページ全高・支援技術・本番公開ページの検査と公開後確認は未実施。サイト全体の校閲・公開ゴールは継続中。"
+      ]
+    },
+    "post/floating-point-arithmetic-ieee-754-precision-rounding-error-science/index.ru.md": {
+      "source": "post/floating-point-arithmetic-ieee-754-precision-rounding-error-science/index.ja.md",
+      "sourceHash": "c6620df253350009aca126ca4ff7c5da446badca4b944577e4b3696fce1bb271",
+      "translationHash": "d69d46144e8a232d0e8897885bbdf0c9beb12eb3a0efb34d599e41534e95f269",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と既存12翻訳を照合。0.1+0.2の説明、Ariane 5の入力範囲・変換例外・SRI停止後の連鎖、Patriotとの違い、Vancouver indexとPentium FDIVの記述を確認し、翻訳漏れ・重複した旧説・過度な断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "binary64、仮数／有効精度、最近接偶数丸め、固定小数点と浮動小数点、型変換例外、丸め誤差・桁落ち・情報落ち、金額表現の各版の用語を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "0.1と0.2のbinary64有理数、加算結果・0.3との非同値、1e16付近のULP=2と中間値の偶数丸め、binary64の正規数範囲・53 bit精度、式変形とKahan補償和の限界を照合。実機Pythonでfloat.as_integer_ratio()、math.ulp()と例示結果を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のコード・Mermaid図を確認。Python fenced block計23個を静的AST解析し構文エラーなし。韓国語・中国語コードフェンスのインデント不備と日本語の丸め説明コメントを修正。全13ページでMermaid/Katex描画を確認。コード例全体の実行はしていない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "各版にあるGAO、ESAの公式報告リンクを確認。追記事件のある版にIntel 1994年公式年次報告とVancouver事件の原資料・学術文献抜粋PDFを追記。13のローカル言語ページはHTTP 200で、ページ内の数式・図も描画。"
+        }
+      },
+      "summary": "13版をAI校閲し、固定小数点のPatriot事故とIEEE 754の事故を区別、Ariane 5を単純な浮動小数点オーバーフローとする旧記述を削除・修正。0.1+0.2の丸め・binary64の表現範囲、1e16の中間丸め、丸め誤差と切り捨ての違いを修正。Kahan和・厳密比較・金融用数値表現の保証表現を緩和し、コードインデント、翻訳漏れ、重複した古い主張を訂正。",
+      "limitations": [
+        "Codex (AI) による校閲。各言語の母語話者・数値解析またはソフトウェア信頼性の専門家による独立確認は未実施。",
+        "Python例は構文解析と重点数値例を検査したが、記事中の全コードを実行してはいない。",
+        "全13ローカル版を隔離Hugoビルドで生成しEdgeでHTTP・数式・Mermaidエラーを確認。ページ全高・支援技術・本番公開ページの検査と公開後確認は未実施。サイト全体の校閲・公開ゴールは継続中。"
+      ]
+    },
+    "post/floating-point-arithmetic-ieee-754-precision-rounding-error-science/index.zh-cn.md": {
+      "source": "post/floating-point-arithmetic-ieee-754-precision-rounding-error-science/index.ja.md",
+      "sourceHash": "c6620df253350009aca126ca4ff7c5da446badca4b944577e4b3696fce1bb271",
+      "translationHash": "8923a641d2e203c0ede925e6136a253c55b857e697f48b2035ceea0841e56a22",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と既存12翻訳を照合。0.1+0.2の説明、Ariane 5の入力範囲・変換例外・SRI停止後の連鎖、Patriotとの違い、Vancouver indexとPentium FDIVの記述を確認し、翻訳漏れ・重複した旧説・過度な断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "binary64、仮数／有効精度、最近接偶数丸め、固定小数点と浮動小数点、型変換例外、丸め誤差・桁落ち・情報落ち、金額表現の各版の用語を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "0.1と0.2のbinary64有理数、加算結果・0.3との非同値、1e16付近のULP=2と中間値の偶数丸め、binary64の正規数範囲・53 bit精度、式変形とKahan補償和の限界を照合。実機Pythonでfloat.as_integer_ratio()、math.ulp()と例示結果を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のコード・Mermaid図を確認。Python fenced block計23個を静的AST解析し構文エラーなし。韓国語・中国語コードフェンスのインデント不備と日本語の丸め説明コメントを修正。全13ページでMermaid/Katex描画を確認。コード例全体の実行はしていない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "各版にあるGAO、ESAの公式報告リンクを確認。追記事件のある版にIntel 1994年公式年次報告とVancouver事件の原資料・学術文献抜粋PDFを追記。13のローカル言語ページはHTTP 200で、ページ内の数式・図も描画。"
+        }
+      },
+      "summary": "13版をAI校閲し、固定小数点のPatriot事故とIEEE 754の事故を区別、Ariane 5を単純な浮動小数点オーバーフローとする旧記述を削除・修正。0.1+0.2の丸め・binary64の表現範囲、1e16の中間丸め、丸め誤差と切り捨ての違いを修正。Kahan和・厳密比較・金融用数値表現の保証表現を緩和し、コードインデント、翻訳漏れ、重複した古い主張を訂正。",
+      "limitations": [
+        "Codex (AI) による校閲。各言語の母語話者・数値解析またはソフトウェア信頼性の専門家による独立確認は未実施。",
+        "Python例は構文解析と重点数値例を検査したが、記事中の全コードを実行してはいない。",
+        "全13ローカル版を隔離Hugoビルドで生成しEdgeでHTTP・数式・Mermaidエラーを確認。ページ全高・支援技術・本番公開ページの検査と公開後確認は未実施。サイト全体の校閲・公開ゴールは継続中。"
+      ]
+    },
+    "post/floating-point-arithmetic-ieee-754-precision-rounding-error-science/index.zh-tw.md": {
+      "source": "post/floating-point-arithmetic-ieee-754-precision-rounding-error-science/index.ja.md",
+      "sourceHash": "c6620df253350009aca126ca4ff7c5da446badca4b944577e4b3696fce1bb271",
+      "translationHash": "8c3acd6b9a60e40b298fc9993bf8605a9245ef5eb3622d31462f9a3464644cc3",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と既存12翻訳を照合。0.1+0.2の説明、Ariane 5の入力範囲・変換例外・SRI停止後の連鎖、Patriotとの違い、Vancouver indexとPentium FDIVの記述を確認し、翻訳漏れ・重複した旧説・過度な断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "binary64、仮数／有効精度、最近接偶数丸め、固定小数点と浮動小数点、型変換例外、丸め誤差・桁落ち・情報落ち、金額表現の各版の用語を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "0.1と0.2のbinary64有理数、加算結果・0.3との非同値、1e16付近のULP=2と中間値の偶数丸め、binary64の正規数範囲・53 bit精度、式変形とKahan補償和の限界を照合。実機Pythonでfloat.as_integer_ratio()、math.ulp()と例示結果を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のコード・Mermaid図を確認。Python fenced block計23個を静的AST解析し構文エラーなし。韓国語・中国語コードフェンスのインデント不備と日本語の丸め説明コメントを修正。全13ページでMermaid/Katex描画を確認。コード例全体の実行はしていない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "各版にあるGAO、ESAの公式報告リンクを確認。追記事件のある版にIntel 1994年公式年次報告とVancouver事件の原資料・学術文献抜粋PDFを追記。13のローカル言語ページはHTTP 200で、ページ内の数式・図も描画。"
+        }
+      },
+      "summary": "13版をAI校閲し、固定小数点のPatriot事故とIEEE 754の事故を区別、Ariane 5を単純な浮動小数点オーバーフローとする旧記述を削除・修正。0.1+0.2の丸め・binary64の表現範囲、1e16の中間丸め、丸め誤差と切り捨ての違いを修正。Kahan和・厳密比較・金融用数値表現の保証表現を緩和し、コードインデント、翻訳漏れ、重複した古い主張を訂正。",
+      "limitations": [
+        "Codex (AI) による校閲。各言語の母語話者・数値解析またはソフトウェア信頼性の専門家による独立確認は未実施。",
+        "Python例は構文解析と重点数値例を検査したが、記事中の全コードを実行してはいない。",
+        "全13ローカル版を隔離Hugoビルドで生成しEdgeでHTTP・数式・Mermaidエラーを確認。ページ全高・支援技術・本番公開ページの検査と公開後確認は未実施。サイト全体の校閲・公開ゴールは継続中。"
+      ]
+    }
+  }
+}

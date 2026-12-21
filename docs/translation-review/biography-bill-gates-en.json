@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-bill-gates/index.en.md": {
+      "source": "post/biography-bill-gates/index.md",
+      "sourceHash": "309a7db2640d6b02eeee56153400d234339bb414878f948d2c6c042973145139",
+      "translationHash": "39635cff70e3241f1498a6cb933454d839d5858faca527057dc1a73e5447492e",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete locale edition with the Japanese source: metadata, opening, all narrative sections, chronology, antitrust findings, current foundation status, and ending. Removed individual-genius and heroic overclaims and corrected Microsoft's history and Gates's roles."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Microsoft, MITS Altair 8800 and Altair BASIC, 86-DOS, PC DOS/MS-DOS, Windows dates, U.S. antitrust terminology, CEO/board roles, Gates Foundation, and translated names."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the chronology and dates 1955, 1968, 1973, 1975, 1980–81, 1983, 1985, 1995, 1998, 2000, 2001, 2008, 2014, 2020, 2024, and 2045. No equations or calculations occur."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code occurs. Replaced the Mermaid graphic with a dated, locale-translated timeline and verified its rendered presence in all 13 staged article pages."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Reviewed links to Microsoft's 1975 history and product milestones, Gates's recollection, the Computer History Museum's MS-DOS history, the DOJ case record and appellate opinion, Microsoft's leadership announcement, and the Gates Foundation's current history and sunset plan. On 2026-11-26, seven of eight distinct URLs returned HTTP 200 to redirected HEAD requests; Gates Notes returned 403 to automation, while its indexed page content was confirmed. See the source notes."
+        }
+      },
+      "summary": "AI proofreading of the complete en Bill Gates edition against the complete Japanese source. Corrected PC-history attribution, DOS licensing, Windows chronology, antitrust outcome, leadership timeline, current foundation plans, and the Mermaid timeline; reduced Hugo and multilingual checks passed.",
+      "limitations": [
+        "The reviewer is an AI system; no independent native-speaker copyedit is claimed.",
+        "Evidence covers only the exact Japanese source and locale hashes recorded here. Later edits make the corresponding ledger record stale.",
+        "Validation used a reduced build containing this article bundle and repository tags. It is not a full-site build or post-deployment verification."
+      ]
+    }
+  }
+}

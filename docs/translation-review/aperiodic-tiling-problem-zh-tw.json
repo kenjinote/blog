@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/aperiodic-tiling-problem/index.zh-tw.md": {
+      "source": "post/aperiodic-tiling-problem/index.md",
+      "sourceHash": "c1c0d5df4b65aa5ee652bf3c69c492e6a62f2a498c12186d5cbe859646322c53",
+      "translationHash": "7f04151ddaa35ab779a58f3422b16af6ff999d0a1e302d7cd1a0329ddd95a75e",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the Traditional Chinese translation with all source sections and the Mermaid diagram. Full historical details are present. Removed an unsupported addition about unknown physical properties from the final materials claim.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Checked Wang’s 1961 tiles; Penrose’s two-tile kite-and-dart system and local/golden-ratio properties; Shechtman’s tenfold diffraction pattern in an Al-Mn alloy and 2011 Nobel; the 13-sided Hat and proof, Spectre without mirror images, and materials potential."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Traditional Chinese/Taiwan terms 鑲嵌, 王氏磁磚, 彭羅斯磁磚, 準晶體, 繞射圖樣, 十重對稱性 and 愛因斯坦問題."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "Neither source nor translation contains displayed mathematical equations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the sole Mermaid diagram: same six nodes, five directed edges and relationships; labels translated."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "Neither source nor translation contains Markdown links."
+        }
+      },
+      "limitations": [
+        "This is an AI review by Codex, not human mathematical or editorial review.",
+        "Historical and scientific claims were checked for fidelity to the Japanese source, not independently verified against external references.",
+        "All 12 translated locales for this article are now reviewed; no public deployment was performed."
+      ]
+    }
+  }
+}

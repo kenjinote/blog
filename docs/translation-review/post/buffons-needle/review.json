@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/buffons-needle/index.ar.md": {
+      "source": "post/buffons-needle/index.md",
+      "sourceHash": "0b701987cbb2aa940dd0c654b784c34d2d1998fb922dd3bf20d80e0c33e3d541",
+      "translationHash": "7690d968c67980f28b58bdf0b9aa2a96883dec2315d7d680fe0408249f59b460",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "قورنت الترجمة العربية كاملةً بالمصدر الياباني. صُححت المبالغة في دقة محاكاة مونت كارلو في المصدر والترجمة: يتغير التقدير بين التشغيلات ويقل تشتته عمومًا بزيادة التجارب. أزيل التاريخ المكرر."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "رُوجعت المصطلحات الرياضية: إبرة بوفون، الاحتمال الهندسي، التوزيع المنتظم، الكثافة المشتركة، قانون الأعداد الكبيرة وطريقة مونت كارلو؛ وتتطابق الرموز l وd وx وθ وP وN وC."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "قورنت كتل المعادلات الاثنتا عشرة؛ تطابقت بعد تجاهل نص \\text المحلي. تمت مراجعة مجال l≤d وشرط التقاطع والتكامل وP=2l/(πd وتقدير π=2lN/(Cd)، مع الصيغة المختصرة عند l=d."
+        },
+        "code": {
+          "status": "checked",
+          "note": "فُحص سياج Python وتوازن كتل الشيفرة؛ اجتاز المصدر والترجمة التحليل النحوي AST، وتطابق الهيكل التنفيذي بعد تجاهل التعليقات والسلاسل المترجمة. لم تُنفذ المحاكاة."
+        },
+        "links": {
+          "status": "checked",
+          "note": "تطابقت الروابط الداخلية الثمانية بعد تحويل بادئة /ar/ إلى المسار الأصلي؛ رابطا المقال وقانون الأعداد الكبيرة لهما نسختان عربيتان موجودتان."
+        }
+      },
+      "summary": "رُوجعت الترجمة العربية كاملةً مقابل المصدر الياباني. صُححت المبالغة في دقة محاكاة مونت كارلو في المصدر والترجمة، وحُذف التاريخ المكرر، وطوبقت المعادلات والشيفرة والروابط المحلية.",
+      "limitations": [
+        "هذه مراجعة بالذكاء الاصطناعي؛ لم يراجعها محرر عربي أو مختص بشري في الاحتمالات.",
+        "فحص ثابت فقط: لم تُنفذ الشيفرة، ولم تُبنَ صفحات Hugo أو تُنشر، ولم تُتحقق النسخة العامة بعد النشر."
+      ]
+    },
+    "post/buffons-needle/index.en.md": {
+      "source": "post/buffons-needle/index.md",
+      "sourceHash": "0b701987cbb2aa940dd0c654b784c34d2d1998fb922dd3bf20d80e0c33e3d541",
+      "translationHash": "f5c2d9914136c60124ab30b0844abdb65c03572cde131383387effbec0fca1f4",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete English translation against the Japanese source. Clarified the source and translation’s Monte Carlo accuracy claim: estimates vary by run and variability generally decreases with more trials. Removed the accidental duplicate date."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed Buffon’s needle, geometric probability, uniform distribution, joint density, law of large numbers, Monte Carlo method, and symbols l, d, x, theta, P, N, and C. Terminology and symbols are used consistently."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 12 display equations; they match after ignoring localized text labels. Checked l<=d, the crossing condition, integral bounds and evaluation, P=2l/(pi*d), inversion for pi, and the l=d simplification."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Both Python code blocks passed Python AST parsing and have identical executable structure after ignoring translated strings and comments. The simulation was not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all internal article and law-of-large-numbers references by destination: English links point to the translated Buffon article and translated law-of-large-numbers article. The Japanese source repeats self-links more often; those redundant repetitions are not all retained in English."
+        }
+      },
+      "summary": "Reviewed the full English translation against Japanese. Corrected the overstated Monte Carlo precision claim in both source and translation and removed the duplicate date. Formulas, code structure, and localized link destinations align.",
+      "limitations": [
+        "AI review only; no human English-language editor or probability specialist confirmed the prose or terminology.",
+        "Static checks only: code was not executed, Hugo pages were not built, and the public site was not checked after publication."
+      ]
+    },
+    "post/buffons-needle/index.de.md": {
+      "source": "post/buffons-needle/index.md",
+      "sourceHash": "0b701987cbb2aa940dd0c654b784c34d2d1998fb922dd3bf20d80e0c33e3d541",
+      "translationHash": "9bd6a34ddb47d663f735755bf827025c49d043f8bf3bd2423ca2cfc7dc6f762a",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Die vollständige deutsche Übersetzung wurde mit der japanischen Quelle verglichen. Die Annahmen, Herleitung und Schlussfolgerungen stimmen überein; die ungenaue Behauptung einer sehr hohen Genauigkeit bei einer Million Versuchen wurde in Quelle und Übersetzung korrigiert."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Geprüft wurden Buffons Nadel, geometrische Wahrscheinlichkeit, Gleichverteilung, gemeinsame Dichte, Gesetz der großen Zahlen und Monte-Carlo-Methode; die Variablen l, d, x, theta, P, N und C sind konsistent."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Alle zwölf Formeln stimmen nach Ausblendung der lokalisierten Bezeichnung des Schnittbereichs überein. Geprüft wurden l<=d, Schnittbedingung, Integrationsgrenzen und -auswertung, P=2l/(pi*d), Umstellung nach pi sowie der Spezialfall l=d."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Beide Python-Codeblöcke bestehen die AST-Syntaxanalyse. Die ausführbare Struktur stimmt nach Ausblendung übersetzter Zeichenketten und Kommentare überein; der Code wurde nicht ausgeführt."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Der sachfremde Link zu einem Zustand-Management-Artikel wurde entfernt. Der Verweis auf das Gesetz der großen Zahlen führt zur deutschen Übersetzung, die vorhanden ist; redundante Selbstverweise wurden nicht übernommen."
+        }
+      },
+      "summary": "Die vollständige deutsche Übersetzung wurde geprüft. Doppelte Veröffentlichungsdaten und ein sachfremder Zustand-Link wurden entfernt, ein lokaler Link zum Gesetz der großen Zahlen ergänzt und die unzutreffende Genauigkeitsbehauptung in Quelle und Übersetzung korrigiert.",
+      "limitations": [
+        "KI-Prüfung; keine deutschsprachige menschliche Redaktion oder Wahrscheinlichkeitstheorie-Fachperson hat die Übersetzung bestätigt.",
+        "Nur statisch geprüft: Python-Code nicht ausgeführt, Hugo-Seiten nicht gebaut und öffentliche Veröffentlichung nicht überprüft."
+      ]
+    },
+    "post/buffons-needle/index.es.md": {
+      "source": "post/buffons-needle/index.md",
+      "sourceHash": "0b701987cbb2aa940dd0c654b784c34d2d1998fb922dd3bf20d80e0c33e3d541",
+      "translationHash": "657487a8ff0c0d549be8d563c956184ea0e0684d1f53b857de2de3d14331fb12",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Se comparó toda la traducción española con la fuente japonesa. Se corrigió la afirmación imprecisa sobre la alta precisión tras un millón de pruebas y se explicó que la estimación varía y su dispersión suele disminuir al aumentar las pruebas."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Se revisaron aguja de Buffon, probabilidad geométrica, distribución uniforme, densidad conjunta, ley de los grandes números y método de Montecarlo; las variables l, d, x, theta, P, N y C son coherentes."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Se compararon las doce ecuaciones; coinciden tras omitir el texto localizado del área de intersección. Se comprobaron l<=d, la condición de cruce, los límites e integrales, P=2l/(pi*d), el despeje de pi y el caso l=d."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Los bloques Python de la fuente y la traducción pasan el análisis AST y su estructura ejecutable coincide al ignorar comentarios y cadenas traducidas. No se ejecutó la simulación."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Se comprobaron los enlaces internos: el enlace pertinente a la ley de los grandes números apunta a la traducción española existente; se conservan enlaces al artículo en español."
+        }
+      },
+      "summary": "Se revisó la traducción española completa. Se eliminó la fecha duplicada, se corrigió la afirmación exagerada sobre la precisión de Montecarlo en fuente y traducción y se añadió el enlace localizado a la ley de los grandes números.",
+      "limitations": [
+        "Revisión con IA; ningún editor humano hispanohablante ni especialista en probabilidad confirmó la traducción.",
+        "Comprobación estática: no se ejecutó Python, no se generó el sitio Hugo ni se comprobó la publicación pública."
+      ]
+    },
+    "post/buffons-needle/index.fr.md": {
+      "source": "post/buffons-needle/index.md",
+      "sourceHash": "0b701987cbb2aa940dd0c654b784c34d2d1998fb922dd3bf20d80e0c33e3d541",
+      "translationHash": "2cf9cabe746c059e701444f3e5d3dd96ba360292e39d8c4e59b2cc8ea59a85b0",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "La traduction française complète a été comparée à la source japonaise. L’affirmation trop catégorique sur la très haute précision après un million d’essais a été corrigée dans la source et la traduction; la variabilité entre exécutions et son évolution avec davantage d’essais sont désormais indiquées."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Terminologie vérifiée : aiguille de Buffon, probabilité géométrique, loi uniforme, densité conjointe, loi des grands nombres et méthode de Monte-Carlo; les variables l, d, x, theta, P, N et C restent cohérentes."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Les douze équations ont été comparées et correspondent après neutralisation du libellé traduit de la région d’intersection. Les bornes l<=d, la condition de croisement, les intégrales, P=2l/(pi*d), l’isolement de pi et le cas l=d ont été vérifiés."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Le code Python source et traduit passe l’analyse syntaxique AST; la structure exécutable correspond en ignorant commentaires et chaînes traduites. La simulation n’a pas été exécutée."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Le lien pertinent vers la loi des grands nombres pointe vers la traduction française présente; le lien vers l’article en français est conservé."
+        }
+      },
+      "summary": "La traduction française complète a été vérifiée. La date dupliquée a été supprimée, l’affirmation exagérée sur la précision de Monte-Carlo a été corrigée dans la source et la traduction, et le lien localisé vers la loi des grands nombres a été ajouté.",
+      "limitations": [
+        "Révision par IA; aucun rédacteur humain francophone ni spécialiste des probabilités n’a validé la traduction.",
+        "Vérification statique uniquement : code non exécuté, pages Hugo non générées et publication publique non vérifiée."
+      ]
+    },
+    "post/buffons-needle/index.hi.md": {
+      "source": "post/buffons-needle/index.md",
+      "sourceHash": "0b701987cbb2aa940dd0c654b784c34d2d1998fb922dd3bf20d80e0c33e3d541",
+      "translationHash": "dfa010bd4cbca9a7accf3aead91de5987203e896edb1ee4b677bfff63ddadf9c",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "जापानी स्रोत से पूरे हिंदी अनुवाद की तुलना की गई। दस लाख परीक्षणों से बहुत अधिक सटीकता मिलने के अतिरंजित दावे को स्रोत और अनुवाद दोनों में सुधारा गया; अब बताया गया है कि अनुमान रन के अनुसार बदलता है और अधिक परीक्षणों से उतार-चढ़ाव सामान्यतः घटता है।"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "बफॉन की सुई, ज्यामितीय प्रायिकता, समान वितरण, संयुक्त घनत्व, बड़ी संख्याओं का नियम और मोंटे कार्लो विधि की शब्दावली तथा l, d, x, theta, P, N, C चिह्न जाँचे गए।"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "सभी 12 समीकरणों की तुलना की गई; प्रतिच्छेदन क्षेत्र के अनूदित पाठ को हटाने पर वे समान हैं। l<=d, प्रतिच्छेदन शर्त, समाकलन सीमाएँ व गणना, P=2l/(pi*d), pi का व्युत्क्रम और l=d का विशेष मामला जाँचा गया।"
+        },
+        "code": {
+          "status": "checked",
+          "note": "दोनों Python कोड ब्लॉक AST syntax जाँच में सफल रहे और अनूदित strings तथा comments हटाने पर executable संरचना समान है। कोड चलाया नहीं गया।"
+        },
+        "links": {
+          "status": "checked",
+          "note": "बड़ी संख्याओं के नियम का आंतरिक लिंक उपलब्ध हिंदी अनुवाद पर जाता है; हिंदी लेख के लिंक भी सही स्थानीय पथ पर हैं।"
+        }
+      },
+      "summary": "पूरे हिंदी अनुवाद की जापानी स्रोत से समीक्षा की गई। डुप्लिकेट तारीख हटाई, Monte Carlo सटीकता के अतिरंजित दावे को स्रोत और अनुवाद में सुधारा तथा बड़ी संख्याओं के नियम का हिंदी लिंक जोड़ा।",
+      "limitations": [
+        "AI समीक्षा; हिंदी के मानव संपादक या प्रायिकता विशेषज्ञ ने पुष्टि नहीं की।",
+        "केवल स्थिर जाँच: Python नहीं चलाया, Hugo साइट नहीं बनाई और प्रकाशित वेबसाइट की जाँच नहीं की।"
+      ]
+    },
+    "post/buffons-needle/index.id.md": {
+      "source": "post/buffons-needle/index.md",
+      "sourceHash": "0b701987cbb2aa940dd0c654b784c34d2d1998fb922dd3bf20d80e0c33e3d541",
+      "translationHash": "7373c2bfa448f62cc999bfc8f44c5b692b0a32f9e555465c37626b1c6d9238ac",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Seluruh terjemahan bahasa Indonesia dibandingkan dengan sumber Jepang. Klaim berlebihan bahwa satu juta percobaan menghasilkan akurasi sangat tinggi telah dikoreksi pada sumber dan terjemahan; variasi estimasi antareksekusi dan kecenderungan penurunannya saat jumlah percobaan bertambah kini dijelaskan."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Istilah jarum Buffon, probabilitas geometris, distribusi seragam, kepadatan gabungan, hukum bilangan besar, metode Monte Carlo, dan simbol l, d, x, theta, P, N, C konsisten."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Kedua belas persamaan telah dibandingkan dan cocok setelah label wilayah perpotongan yang diterjemahkan diabaikan. Syarat l<=d, kondisi perpotongan, batas dan evaluasi integral, P=2l/(pi*d), penyelesaian untuk pi, dan kasus l=d diperiksa."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Blok Python sumber dan terjemahan lolos parsing AST serta memiliki struktur yang sama setelah komentar dan string terjemahan diabaikan. Simulasi tidak dijalankan."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Tautan hukum bilangan besar menuju terjemahan bahasa Indonesia yang tersedia; tautan ke artikel ini juga memakai rute lokal bahasa Indonesia."
+        }
+      },
+      "summary": "Seluruh terjemahan Indonesia telah ditinjau. Tanggal duplikat dihapus dan klaim akurasi Monte Carlo yang berlebihan dikoreksi pada sumber dan terjemahan; persamaan, struktur kode, dan tujuan tautan lokal diperiksa.",
+      "limitations": [
+        "Tinjauan oleh AI; tidak dikonfirmasi penyunting manusia berbahasa Indonesia atau pakar probabilitas.",
+        "Pemeriksaan statis saja: kode tidak dijalankan, situs Hugo tidak dibangun, dan situs publik tidak diperiksa."
+      ]
+    },
+    "post/buffons-needle/index.ko.md": {
+      "source": "post/buffons-needle/index.md",
+      "sourceHash": "0b701987cbb2aa940dd0c654b784c34d2d1998fb922dd3bf20d80e0c33e3d541",
+      "translationHash": "83956d86a3986112c7aa4c62546c1ef997ad000c1cb0af2d8bf6d3673b11cfbd",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "일본어 원문과 한국어 번역 전체를 대조했습니다. 100만 회 시행으로 매우 높은 정밀도를 얻는다는 과장된 설명을 원문과 번역에서 바로잡아, 추정값의 실행 간 변동과 시행 횟수 증가에 따른 변동 폭 감소를 반영했습니다."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "뷔퐁의 바늘, 기하학적 확률, 균등분포, 결합밀도, 대수의 법칙, 몬테카를로 방법과 l, d, x, theta, P, N, C 기호를 확인했습니다."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "12개 수식이 교차 영역의 번역 텍스트를 제외하면 일치합니다. l<=d, 교차 조건, 적분 범위와 계산, P=2l/(pi*d), pi에 대한 정리, l=d 특수 사례를 확인했습니다."
+        },
+        "code": {
+          "status": "checked",
+          "note": "원문과 번역의 Python 코드 블록은 AST 구문 검사를 통과했고 번역된 주석과 문자열을 제외하면 실행 구조가 일치합니다. 코드는 실행하지 않았습니다."
+        },
+        "links": {
+          "status": "checked",
+          "note": "대수의 법칙 링크가 존재하는 한국어 번역 문서로 연결되고, 현 문서 링크도 한국어 경로를 사용합니다."
+        }
+      },
+      "summary": "한국어 번역 전체를 일본어 원문과 검토했습니다. 중복 날짜를 제거하고 Monte Carlo 정밀도 과장을 원문 및 번역에서 수정했으며, 수식·코드 구조·현지화 링크를 확인했습니다.",
+      "limitations": [
+        "AI 검토이며 한국어 인간 편집자나 확률론 전문가가 확인하지 않았습니다.",
+        "정적 확인만 수행했습니다. Python은 실행하지 않았고, Hugo 빌드와 공개 후 확인은 하지 않았습니다."
+      ]
+    },
+    "post/buffons-needle/index.pt.md": {
+      "source": "post/buffons-needle/index.md",
+      "sourceHash": "0b701987cbb2aa940dd0c654b784c34d2d1998fb922dd3bf20d80e0c33e3d541",
+      "translationHash": "f7b8430bb6a09403e7569fbe113e07c62a4a7eb429cf1871f1f08e0cacf4c257",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "A tradução portuguesa completa foi comparada com a fonte japonesa. Corrigiu-se uma palavra em espanhol que permanecia na descrição da variável, a afirmação exagerada sobre a precisão com um milhão de tentativas e problemas de formulação no título."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Foram revistos agulha de Buffon, probabilidade geométrica, distribuição uniforme, densidade conjunta, lei dos grandes números e método de Monte Carlo; os símbolos l, d, x, theta, P, N e C são consistentes."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "As doze equações foram comparadas e coincidem após ignorar o rótulo traduzido da região de interseção. Verificaram-se l<=d, condição de cruzamento, limites e cálculo das integrais, P=2l/(pi*d), isolamento de pi e o caso l=d."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Os blocos Python da fonte e da tradução passam a análise AST e têm estrutura executável equivalente ao ignorar comentários e strings traduzidas. O código não foi executado."
+        },
+        "links": {
+          "status": "checked",
+          "note": "O link da lei dos grandes números aponta para a tradução portuguesa existente; foram mantidos os links pertinentes à versão portuguesa do artigo."
+        }
+      },
+      "summary": "A tradução portuguesa completa foi revista. Corrigiu-se um termo em espanhol, ajustaram-se o título e o rótulo do diagrama, removeu-se a data duplicada, corrigiu-se a alegação de precisão do método de Monte Carlo e adicionou-se o link localizado da lei dos grandes números.",
+      "limitations": [
+        "Revisão por IA; não houve confirmação por editor humano de português nem especialista em probabilidade.",
+        "Verificação estática apenas: Python não executado, site Hugo não gerado e publicação pública não verificada."
+      ]
+    },
+    "post/buffons-needle/index.ru.md": {
+      "source": "post/buffons-needle/index.md",
+      "sourceHash": "0b701987cbb2aa940dd0c654b784c34d2d1998fb922dd3bf20d80e0c33e3d541",
+      "translationHash": "90bff5c31543230b07d6c33a00f66ca905e4e44ed2a70d188427022046162f0b",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Полный русский перевод сопоставлен с японским оригиналом. Исправлены неестественный заголовок, формулировка итоговой формулы, ошибочное утверждение о высокой точности при миллионе испытаний, а также дублирующая дата."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Проверены игла Бюффона, геометрическая вероятность, равномерное распределение, совместная плотность, закон больших чисел и метод Монте-Карло; обозначения l, d, x, theta, P, N и C согласованы."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Сверены все 12 формул; они совпадают после исключения локализованного обозначения области пересечения. Проверены условие l<=d, критерий пересечения, пределы и вычисление интегралов, P=2l/(pi*d), выражение pi и случай l=d."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Исходный и переведённый блоки Python прошли AST-разбор и имеют одинаковую исполняемую структуру после игнорирования переведённых строк и комментариев. Код не запускался."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Ссылка на закон больших чисел ведёт к существующему русскому переводу; оставлена и ссылка на русскую версию статьи."
+        }
+      },
+      "summary": "Полный русский перевод проверен по японскому оригиналу. Удалена дублирующая дата, исправлены заголовок, формулировка вероятностной формулы и чрезмерное утверждение о точности Монте-Карло; добавлена локализованная ссылка на закон больших чисел.",
+      "limitations": [
+        "Проверка выполнена ИИ; русскоязычный редактор и специалист по вероятностям перевод не подтверждали.",
+        "Только статическая проверка: Python не запускался, сайт Hugo не собирался, опубликованная версия не проверялась."
+      ]
+    },
+    "post/buffons-needle/index.zh-cn.md": {
+      "source": "post/buffons-needle/index.md",
+      "sourceHash": "0b701987cbb2aa940dd0c654b784c34d2d1998fb922dd3bf20d80e0c33e3d541",
+      "translationHash": "5de125c8e31d600bac45abb96965a2e664736a6f6da2cb1b3e08daeeecd362dd",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "完整简体中文译文已与日文原文对照。修正了“100万次即可非常高精度得到圆周率”的过度断言，改为说明估计值会随运行变化，且试验次数增加通常会减小波动。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "检查了蒲丰投针、几何概率、均匀分布、联合概率密度、大数定律、蒙特卡洛方法，以及 l、d、x、theta、P、N、C 的符号使用。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "对照了全部12个公式；忽略交叉区域的本地化文本后均一致。核对了 l<=d、交叉条件、积分范围与计算、P=2l/(pi*d)、对 pi 求解及 l=d 情形。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "原文和译文中的Python代码通过AST语法解析；忽略翻译后的注释和字符串后，可执行结构一致。未运行代码。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "大数定律链接指向存在的简体中文译文；本文没有重复自链接。"
+        }
+      },
+      "summary": "完整校对了简体中文译文。删除重复日期，修正原文及译文中对蒙特卡洛精度的过度表述，并核对公式、代码结构和本地化的大数定律链接。",
+      "limitations": [
+        "AI校对；没有简体中文人工编辑或概率论专家确认。",
+        "仅做静态检查：未运行Python、未构建Hugo站点，也未检查发布后的线上版本。"
+      ]
+    },
+    "post/buffons-needle/index.zh-tw.md": {
+      "source": "post/buffons-needle/index.md",
+      "sourceHash": "0b701987cbb2aa940dd0c654b784c34d2d1998fb922dd3bf20d80e0c33e3d541",
+      "translationHash": "4967676fa4c065f4ad701e5044c30acf43db2166e47443efae4d94d34b2d4cfe",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "完整繁體中文譯文已與日文原文對照。修正了「100萬次即可非常高精度得到圓周率」的過度斷言，改為說明估計值會隨執行而變動，且增加試驗次數通常會減少波動。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "將均勻分配修正為繁體中文數學術語「均勻分布」；並核對蒲豐投針、幾何機率、聯合機率密度、大數法則、蒙地卡羅方法及 l、d、x、theta、P、N、C 符號。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "比對全部12個公式；忽略交叉區域的在地化文字後完全相符。檢查 l<=d、相交條件、積分範圍與計算、P=2l/(pi*d)、pi 的反解以及 l=d 的情形。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "原文與譯文的Python區塊均通過AST語法解析；忽略翻譯後的註解與字串後，可執行結構相同。程式未執行。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "大數法則連結指向存在的繁體中文譯文；未發現錯誤或無關的連結。"
+        }
+      },
+      "summary": "已完整校對繁體中文譯文。移除重複日期，將均勻分配改為慣用術語均勻分布，並修正原文及譯文對蒙地卡羅精度的過度表述；核對公式、程式結構與在地化連結。",
+      "limitations": [
+        "AI校對；未經繁體中文人工編輯或機率論專家確認。",
+        "僅進行靜態檢查：未執行Python、未建置Hugo網站，也未確認上線頁面。"
+      ]
+    }
+  }
+}

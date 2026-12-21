@@ -1,0 +1,449 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/おすすめの Chorme 拡張/index.ar.md": {
+      "source": "post/おすすめの Chorme 拡張/index.md",
+      "sourceHash": "a02eeed31a473084854e0d9a542bf0ae17c313f1f425b0b63456cba0741677b5",
+      "translationHash": "d1f08c929222840fd19a6b0e99c5181e83edda5c2d3ae6fb997c75a4236e513b",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared personal recommendations and compatibility notes with the Japanese source; updated product and browser-support descriptions in this edition."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Chrome/Edge, Manifest V3, content blocker, browser sidebar, extension permissions, and store terminology checked. No independent native-speaker review."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical content."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code examples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked current Chrome Web Store listings for simpleGestures, DeepL, uBlock Origin Lite, and ChatGPT; Microsoft Edge Add-ons listing; project repositories; and Microsoft Edge installation guidance. Shared URL sequence matches across all editions."
+        }
+      },
+      "summary": "Compared Japanese source and 12 available translations. Corrected the misspelled visible Chrome name while retaining all existing slugs. Replaced the legacy uBlock Origin recommendation with uBlock Origin Lite for current Chrome/Edge MV3 support, updated the DeepL store route, replaced the third-party ChatGPT sidebar with OpenAI’s official Chrome extension, and added current Edge installation and permission-review guidance.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker review.",
+        "Availability and permissions can change; readers are directed to check the listing before installation.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/おすすめの Chorme 拡張/index.de.md": {
+      "source": "post/おすすめの Chorme 拡張/index.md",
+      "sourceHash": "a02eeed31a473084854e0d9a542bf0ae17c313f1f425b0b63456cba0741677b5",
+      "translationHash": "3c53bd055462313405205d0ed7717b51571b8e046d325abe1020d27970ac4a85",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared personal recommendations and compatibility notes with the Japanese source; updated product and browser-support descriptions in this edition."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Chrome/Edge, Manifest V3, content blocker, browser sidebar, extension permissions, and store terminology checked. No independent native-speaker review."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical content."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code examples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked current Chrome Web Store listings for simpleGestures, DeepL, uBlock Origin Lite, and ChatGPT; Microsoft Edge Add-ons listing; project repositories; and Microsoft Edge installation guidance. Shared URL sequence matches across all editions."
+        }
+      },
+      "summary": "Compared Japanese source and 12 available translations. Corrected the misspelled visible Chrome name while retaining all existing slugs. Replaced the legacy uBlock Origin recommendation with uBlock Origin Lite for current Chrome/Edge MV3 support, updated the DeepL store route, replaced the third-party ChatGPT sidebar with OpenAI’s official Chrome extension, and added current Edge installation and permission-review guidance.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker review.",
+        "Availability and permissions can change; readers are directed to check the listing before installation.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/おすすめの Chorme 拡張/index.en.md": {
+      "source": "post/おすすめの Chorme 拡張/index.md",
+      "sourceHash": "a02eeed31a473084854e0d9a542bf0ae17c313f1f425b0b63456cba0741677b5",
+      "translationHash": "dbb554e1435dbb040857e0516a9a35f57c4133f34efa71f71333783a2cee7a54",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared personal recommendations and compatibility notes with the Japanese source; updated product and browser-support descriptions in this edition."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Chrome/Edge, Manifest V3, content blocker, browser sidebar, extension permissions, and store terminology checked. No independent native-speaker review."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical content."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code examples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked current Chrome Web Store listings for simpleGestures, DeepL, uBlock Origin Lite, and ChatGPT; Microsoft Edge Add-ons listing; project repositories; and Microsoft Edge installation guidance. Shared URL sequence matches across all editions."
+        }
+      },
+      "summary": "Compared Japanese source and 12 available translations. Corrected the misspelled visible Chrome name while retaining all existing slugs. Replaced the legacy uBlock Origin recommendation with uBlock Origin Lite for current Chrome/Edge MV3 support, updated the DeepL store route, replaced the third-party ChatGPT sidebar with OpenAI’s official Chrome extension, and added current Edge installation and permission-review guidance.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker review.",
+        "Availability and permissions can change; readers are directed to check the listing before installation.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/おすすめの Chorme 拡張/index.es.md": {
+      "source": "post/おすすめの Chorme 拡張/index.md",
+      "sourceHash": "a02eeed31a473084854e0d9a542bf0ae17c313f1f425b0b63456cba0741677b5",
+      "translationHash": "1dc5d70c32f8bfd1c53cbc89bcca085eb28d46f7cc4582d4496e7075474c2d29",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared personal recommendations and compatibility notes with the Japanese source; updated product and browser-support descriptions in this edition."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Chrome/Edge, Manifest V3, content blocker, browser sidebar, extension permissions, and store terminology checked. No independent native-speaker review."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical content."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code examples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked current Chrome Web Store listings for simpleGestures, DeepL, uBlock Origin Lite, and ChatGPT; Microsoft Edge Add-ons listing; project repositories; and Microsoft Edge installation guidance. Shared URL sequence matches across all editions."
+        }
+      },
+      "summary": "Compared Japanese source and 12 available translations. Corrected the misspelled visible Chrome name while retaining all existing slugs. Replaced the legacy uBlock Origin recommendation with uBlock Origin Lite for current Chrome/Edge MV3 support, updated the DeepL store route, replaced the third-party ChatGPT sidebar with OpenAI’s official Chrome extension, and added current Edge installation and permission-review guidance.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker review.",
+        "Availability and permissions can change; readers are directed to check the listing before installation.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/おすすめの Chorme 拡張/index.fr.md": {
+      "source": "post/おすすめの Chorme 拡張/index.md",
+      "sourceHash": "a02eeed31a473084854e0d9a542bf0ae17c313f1f425b0b63456cba0741677b5",
+      "translationHash": "70fda07de15f051ea2798493df320b32e990be1b3eb0463ede66f0522148342a",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared personal recommendations and compatibility notes with the Japanese source; updated product and browser-support descriptions in this edition."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Chrome/Edge, Manifest V3, content blocker, browser sidebar, extension permissions, and store terminology checked. No independent native-speaker review."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical content."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code examples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked current Chrome Web Store listings for simpleGestures, DeepL, uBlock Origin Lite, and ChatGPT; Microsoft Edge Add-ons listing; project repositories; and Microsoft Edge installation guidance. Shared URL sequence matches across all editions."
+        }
+      },
+      "summary": "Compared Japanese source and 12 available translations. Corrected the misspelled visible Chrome name while retaining all existing slugs. Replaced the legacy uBlock Origin recommendation with uBlock Origin Lite for current Chrome/Edge MV3 support, updated the DeepL store route, replaced the third-party ChatGPT sidebar with OpenAI’s official Chrome extension, and added current Edge installation and permission-review guidance.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker review.",
+        "Availability and permissions can change; readers are directed to check the listing before installation.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/おすすめの Chorme 拡張/index.hi.md": {
+      "source": "post/おすすめの Chorme 拡張/index.md",
+      "sourceHash": "a02eeed31a473084854e0d9a542bf0ae17c313f1f425b0b63456cba0741677b5",
+      "translationHash": "379810016f9d50c0893dd9bb51cec6bd0abb50adb15882699fd61cbad93b04cc",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared personal recommendations and compatibility notes with the Japanese source; updated product and browser-support descriptions in this edition."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Chrome/Edge, Manifest V3, content blocker, browser sidebar, extension permissions, and store terminology checked. No independent native-speaker review."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical content."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code examples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked current Chrome Web Store listings for simpleGestures, DeepL, uBlock Origin Lite, and ChatGPT; Microsoft Edge Add-ons listing; project repositories; and Microsoft Edge installation guidance. Shared URL sequence matches across all editions."
+        }
+      },
+      "summary": "Compared Japanese source and 12 available translations. Corrected the misspelled visible Chrome name while retaining all existing slugs. Replaced the legacy uBlock Origin recommendation with uBlock Origin Lite for current Chrome/Edge MV3 support, updated the DeepL store route, replaced the third-party ChatGPT sidebar with OpenAI’s official Chrome extension, and added current Edge installation and permission-review guidance.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker review.",
+        "Availability and permissions can change; readers are directed to check the listing before installation.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/おすすめの Chorme 拡張/index.id.md": {
+      "source": "post/おすすめの Chorme 拡張/index.md",
+      "sourceHash": "a02eeed31a473084854e0d9a542bf0ae17c313f1f425b0b63456cba0741677b5",
+      "translationHash": "02ff474ad4dace652a770578d6f2dc04d4419e9a58cb61def15cc42a1a15266e",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared personal recommendations and compatibility notes with the Japanese source; updated product and browser-support descriptions in this edition."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Chrome/Edge, Manifest V3, content blocker, browser sidebar, extension permissions, and store terminology checked. No independent native-speaker review."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical content."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code examples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked current Chrome Web Store listings for simpleGestures, DeepL, uBlock Origin Lite, and ChatGPT; Microsoft Edge Add-ons listing; project repositories; and Microsoft Edge installation guidance. Shared URL sequence matches across all editions."
+        }
+      },
+      "summary": "Compared Japanese source and 12 available translations. Corrected the misspelled visible Chrome name while retaining all existing slugs. Replaced the legacy uBlock Origin recommendation with uBlock Origin Lite for current Chrome/Edge MV3 support, updated the DeepL store route, replaced the third-party ChatGPT sidebar with OpenAI’s official Chrome extension, and added current Edge installation and permission-review guidance.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker review.",
+        "Availability and permissions can change; readers are directed to check the listing before installation.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/おすすめの Chorme 拡張/index.ko.md": {
+      "source": "post/おすすめの Chorme 拡張/index.md",
+      "sourceHash": "a02eeed31a473084854e0d9a542bf0ae17c313f1f425b0b63456cba0741677b5",
+      "translationHash": "1b2af82cf7821ed21eea6298c16b57229c3b095bce7cc56c241073a923c0e352",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared personal recommendations and compatibility notes with the Japanese source; updated product and browser-support descriptions in this edition."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Chrome/Edge, Manifest V3, content blocker, browser sidebar, extension permissions, and store terminology checked. No independent native-speaker review."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical content."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code examples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked current Chrome Web Store listings for simpleGestures, DeepL, uBlock Origin Lite, and ChatGPT; Microsoft Edge Add-ons listing; project repositories; and Microsoft Edge installation guidance. Shared URL sequence matches across all editions."
+        }
+      },
+      "summary": "Compared Japanese source and 12 available translations. Corrected the misspelled visible Chrome name while retaining all existing slugs. Replaced the legacy uBlock Origin recommendation with uBlock Origin Lite for current Chrome/Edge MV3 support, updated the DeepL store route, replaced the third-party ChatGPT sidebar with OpenAI’s official Chrome extension, and added current Edge installation and permission-review guidance.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker review.",
+        "Availability and permissions can change; readers are directed to check the listing before installation.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/おすすめの Chorme 拡張/index.pt.md": {
+      "source": "post/おすすめの Chorme 拡張/index.md",
+      "sourceHash": "a02eeed31a473084854e0d9a542bf0ae17c313f1f425b0b63456cba0741677b5",
+      "translationHash": "fc9cdbf1449dcf0108299dbc291dfe86c7beb35e2b9e9c925452dcb8324a36f2",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared personal recommendations and compatibility notes with the Japanese source; updated product and browser-support descriptions in this edition."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Chrome/Edge, Manifest V3, content blocker, browser sidebar, extension permissions, and store terminology checked. No independent native-speaker review."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical content."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code examples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked current Chrome Web Store listings for simpleGestures, DeepL, uBlock Origin Lite, and ChatGPT; Microsoft Edge Add-ons listing; project repositories; and Microsoft Edge installation guidance. Shared URL sequence matches across all editions."
+        }
+      },
+      "summary": "Compared Japanese source and 12 available translations. Corrected the misspelled visible Chrome name while retaining all existing slugs. Replaced the legacy uBlock Origin recommendation with uBlock Origin Lite for current Chrome/Edge MV3 support, updated the DeepL store route, replaced the third-party ChatGPT sidebar with OpenAI’s official Chrome extension, and added current Edge installation and permission-review guidance.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker review.",
+        "Availability and permissions can change; readers are directed to check the listing before installation.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/おすすめの Chorme 拡張/index.ru.md": {
+      "source": "post/おすすめの Chorme 拡張/index.md",
+      "sourceHash": "a02eeed31a473084854e0d9a542bf0ae17c313f1f425b0b63456cba0741677b5",
+      "translationHash": "1feb8a2dd9cdd7f92c1f07943cf80e75b93bfa2012792d17c63c373b4f5efbbc",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared personal recommendations and compatibility notes with the Japanese source; updated product and browser-support descriptions in this edition."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Chrome/Edge, Manifest V3, content blocker, browser sidebar, extension permissions, and store terminology checked. No independent native-speaker review."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical content."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code examples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked current Chrome Web Store listings for simpleGestures, DeepL, uBlock Origin Lite, and ChatGPT; Microsoft Edge Add-ons listing; project repositories; and Microsoft Edge installation guidance. Shared URL sequence matches across all editions."
+        }
+      },
+      "summary": "Compared Japanese source and 12 available translations. Corrected the misspelled visible Chrome name while retaining all existing slugs. Replaced the legacy uBlock Origin recommendation with uBlock Origin Lite for current Chrome/Edge MV3 support, updated the DeepL store route, replaced the third-party ChatGPT sidebar with OpenAI’s official Chrome extension, and added current Edge installation and permission-review guidance.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker review.",
+        "Availability and permissions can change; readers are directed to check the listing before installation.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/おすすめの Chorme 拡張/index.zh-cn.md": {
+      "source": "post/おすすめの Chorme 拡張/index.md",
+      "sourceHash": "a02eeed31a473084854e0d9a542bf0ae17c313f1f425b0b63456cba0741677b5",
+      "translationHash": "379c2a7e2a83fa0cd378271de5f9bb84c49ca1318edda51cf7fd35c7d56a8663",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared personal recommendations and compatibility notes with the Japanese source; updated product and browser-support descriptions in this edition."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Chrome/Edge, Manifest V3, content blocker, browser sidebar, extension permissions, and store terminology checked. No independent native-speaker review."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical content."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code examples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked current Chrome Web Store listings for simpleGestures, DeepL, uBlock Origin Lite, and ChatGPT; Microsoft Edge Add-ons listing; project repositories; and Microsoft Edge installation guidance. Shared URL sequence matches across all editions."
+        }
+      },
+      "summary": "Compared Japanese source and 12 available translations. Corrected the misspelled visible Chrome name while retaining all existing slugs. Replaced the legacy uBlock Origin recommendation with uBlock Origin Lite for current Chrome/Edge MV3 support, updated the DeepL store route, replaced the third-party ChatGPT sidebar with OpenAI’s official Chrome extension, and added current Edge installation and permission-review guidance.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker review.",
+        "Availability and permissions can change; readers are directed to check the listing before installation.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/おすすめの Chorme 拡張/index.zh-tw.md": {
+      "source": "post/おすすめの Chorme 拡張/index.md",
+      "sourceHash": "a02eeed31a473084854e0d9a542bf0ae17c313f1f425b0b63456cba0741677b5",
+      "translationHash": "7d6037cd0fbf76c54ed07a37e19ada37662c84ec84605bdcbfd2c5f685324535",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared personal recommendations and compatibility notes with the Japanese source; updated product and browser-support descriptions in this edition."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Chrome/Edge, Manifest V3, content blocker, browser sidebar, extension permissions, and store terminology checked. No independent native-speaker review."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical content."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code examples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked current Chrome Web Store listings for simpleGestures, DeepL, uBlock Origin Lite, and ChatGPT; Microsoft Edge Add-ons listing; project repositories; and Microsoft Edge installation guidance. Shared URL sequence matches across all editions."
+        }
+      },
+      "summary": "Compared Japanese source and 12 available translations. Corrected the misspelled visible Chrome name while retaining all existing slugs. Replaced the legacy uBlock Origin recommendation with uBlock Origin Lite for current Chrome/Edge MV3 support, updated the DeepL store route, replaced the third-party ChatGPT sidebar with OpenAI’s official Chrome extension, and added current Edge installation and permission-review guidance.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker review.",
+        "Availability and permissions can change; readers are directed to check the listing before installation.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    }
+  }
+}

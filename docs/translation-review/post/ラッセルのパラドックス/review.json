@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/ラッセルのパラドックス/index.ar.md": {
+      "source": "post/ラッセルのパラドックス/index.md",
+      "sourceHash": "1c6d617a8780925c534448aa77cdffbad548f1779fda8ff464577621337b9f7f",
+      "translationHash": "4c4d9ccaa4234d4c7c1502af112642cca64ffcb9d5ab89a44cb770e5eb111961",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の床屋の例、集合の自己所属、フレーゲへの通知、公理的集合論を照合。無制限な『本でないもの』の集合の存在を仮定する説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "要素と部分集合、無制限な内包、分出公理図式、クラス、フレーゲの基本法則Vを区別。床屋の逸話の帰属を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "$R=\\{x\\mid x\\notin x\\}$ を仮定したときの $R\\in R \\iff R\\notin R$ の両場合を確認。10以下の偶数の例に0と負の偶数を追加。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版のMermaid 2図と数式をEdgeで描画確認。フレーゲの追記は要約として明記。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Stanford Encyclopedia of Philosophy の Russell’s Paradox を参照し、全版にHTTPSリンクを追加。"
+        }
+      },
+      "summary": "集合の無制限な形成、自己所属、フレーゲの基本法則とZFCの分出の説明を修正。床屋の例の帰属と追記の引用形式を整理。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    },
+    "post/ラッセルのパラドックス/index.de.md": {
+      "source": "post/ラッセルのパラドックス/index.md",
+      "sourceHash": "1c6d617a8780925c534448aa77cdffbad548f1779fda8ff464577621337b9f7f",
+      "translationHash": "3fb9184ea9848252233b759e61e8468ae3d0491e315283d4636fca5935607d16",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の床屋の例、集合の自己所属、フレーゲへの通知、公理的集合論を照合。無制限な『本でないもの』の集合の存在を仮定する説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "要素と部分集合、無制限な内包、分出公理図式、クラス、フレーゲの基本法則Vを区別。床屋の逸話の帰属を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "$R=\\{x\\mid x\\notin x\\}$ を仮定したときの $R\\in R \\iff R\\notin R$ の両場合を確認。10以下の偶数の例に0と負の偶数を追加。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版のMermaid 2図と数式をEdgeで描画確認。フレーゲの追記は要約として明記。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Stanford Encyclopedia of Philosophy の Russell’s Paradox を参照し、全版にHTTPSリンクを追加。"
+        }
+      },
+      "summary": "集合の無制限な形成、自己所属、フレーゲの基本法則とZFCの分出の説明を修正。床屋の例の帰属と追記の引用形式を整理。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    },
+    "post/ラッセルのパラドックス/index.en.md": {
+      "source": "post/ラッセルのパラドックス/index.md",
+      "sourceHash": "1c6d617a8780925c534448aa77cdffbad548f1779fda8ff464577621337b9f7f",
+      "translationHash": "87c14d07cb64493bd02bf420db9ece508d1b6605b1a3bc0576102956ca13d257",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の床屋の例、集合の自己所属、フレーゲへの通知、公理的集合論を照合。無制限な『本でないもの』の集合の存在を仮定する説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "要素と部分集合、無制限な内包、分出公理図式、クラス、フレーゲの基本法則Vを区別。床屋の逸話の帰属を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "$R=\\{x\\mid x\\notin x\\}$ を仮定したときの $R\\in R \\iff R\\notin R$ の両場合を確認。10以下の偶数の例に0と負の偶数を追加。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版のMermaid 2図と数式をEdgeで描画確認。フレーゲの追記は要約として明記。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Stanford Encyclopedia of Philosophy の Russell’s Paradox を参照し、全版にHTTPSリンクを追加。"
+        }
+      },
+      "summary": "集合の無制限な形成、自己所属、フレーゲの基本法則とZFCの分出の説明を修正。床屋の例の帰属と追記の引用形式を整理。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    },
+    "post/ラッセルのパラドックス/index.es.md": {
+      "source": "post/ラッセルのパラドックス/index.md",
+      "sourceHash": "1c6d617a8780925c534448aa77cdffbad548f1779fda8ff464577621337b9f7f",
+      "translationHash": "782b2a5224b6ded2df45517c9a2c1c795f88b4c575d16e9b36660010e7e5c182",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の床屋の例、集合の自己所属、フレーゲへの通知、公理的集合論を照合。無制限な『本でないもの』の集合の存在を仮定する説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "要素と部分集合、無制限な内包、分出公理図式、クラス、フレーゲの基本法則Vを区別。床屋の逸話の帰属を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "$R=\\{x\\mid x\\notin x\\}$ を仮定したときの $R\\in R \\iff R\\notin R$ の両場合を確認。10以下の偶数の例に0と負の偶数を追加。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版のMermaid 2図と数式をEdgeで描画確認。フレーゲの追記は要約として明記。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Stanford Encyclopedia of Philosophy の Russell’s Paradox を参照し、全版にHTTPSリンクを追加。"
+        }
+      },
+      "summary": "集合の無制限な形成、自己所属、フレーゲの基本法則とZFCの分出の説明を修正。床屋の例の帰属と追記の引用形式を整理。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    },
+    "post/ラッセルのパラドックス/index.fr.md": {
+      "source": "post/ラッセルのパラドックス/index.md",
+      "sourceHash": "1c6d617a8780925c534448aa77cdffbad548f1779fda8ff464577621337b9f7f",
+      "translationHash": "d1e64cac09f4f709de2dc3a7216a0e555db282db78db315cf9b695e38c9a5677",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の床屋の例、集合の自己所属、フレーゲへの通知、公理的集合論を照合。無制限な『本でないもの』の集合の存在を仮定する説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "要素と部分集合、無制限な内包、分出公理図式、クラス、フレーゲの基本法則Vを区別。床屋の逸話の帰属を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "$R=\\{x\\mid x\\notin x\\}$ を仮定したときの $R\\in R \\iff R\\notin R$ の両場合を確認。10以下の偶数の例に0と負の偶数を追加。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版のMermaid 2図と数式をEdgeで描画確認。フレーゲの追記は要約として明記。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Stanford Encyclopedia of Philosophy の Russell’s Paradox を参照し、全版にHTTPSリンクを追加。"
+        }
+      },
+      "summary": "集合の無制限な形成、自己所属、フレーゲの基本法則とZFCの分出の説明を修正。床屋の例の帰属と追記の引用形式を整理。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    },
+    "post/ラッセルのパラドックス/index.hi.md": {
+      "source": "post/ラッセルのパラドックス/index.md",
+      "sourceHash": "1c6d617a8780925c534448aa77cdffbad548f1779fda8ff464577621337b9f7f",
+      "translationHash": "7bf9ed3a883a3c0d354ec3eb3bc73002ecab4c063862d70eff1f8aabcef9c539",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の床屋の例、集合の自己所属、フレーゲへの通知、公理的集合論を照合。無制限な『本でないもの』の集合の存在を仮定する説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "要素と部分集合、無制限な内包、分出公理図式、クラス、フレーゲの基本法則Vを区別。床屋の逸話の帰属を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "$R=\\{x\\mid x\\notin x\\}$ を仮定したときの $R\\in R \\iff R\\notin R$ の両場合を確認。10以下の偶数の例に0と負の偶数を追加。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版のMermaid 2図と数式をEdgeで描画確認。フレーゲの追記は要約として明記。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Stanford Encyclopedia of Philosophy の Russell’s Paradox を参照し、全版にHTTPSリンクを追加。"
+        }
+      },
+      "summary": "集合の無制限な形成、自己所属、フレーゲの基本法則とZFCの分出の説明を修正。床屋の例の帰属と追記の引用形式を整理。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    },
+    "post/ラッセルのパラドックス/index.id.md": {
+      "source": "post/ラッセルのパラドックス/index.md",
+      "sourceHash": "1c6d617a8780925c534448aa77cdffbad548f1779fda8ff464577621337b9f7f",
+      "translationHash": "05d5d18ad1d6fe9fa43b3c0ed9ab13d39fb7678c6e2e47d4cee253331c7cff0f",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の床屋の例、集合の自己所属、フレーゲへの通知、公理的集合論を照合。無制限な『本でないもの』の集合の存在を仮定する説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "要素と部分集合、無制限な内包、分出公理図式、クラス、フレーゲの基本法則Vを区別。床屋の逸話の帰属を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "$R=\\{x\\mid x\\notin x\\}$ を仮定したときの $R\\in R \\iff R\\notin R$ の両場合を確認。10以下の偶数の例に0と負の偶数を追加。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版のMermaid 2図と数式をEdgeで描画確認。フレーゲの追記は要約として明記。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Stanford Encyclopedia of Philosophy の Russell’s Paradox を参照し、全版にHTTPSリンクを追加。"
+        }
+      },
+      "summary": "集合の無制限な形成、自己所属、フレーゲの基本法則とZFCの分出の説明を修正。床屋の例の帰属と追記の引用形式を整理。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    },
+    "post/ラッセルのパラドックス/index.ko.md": {
+      "source": "post/ラッセルのパラドックス/index.md",
+      "sourceHash": "1c6d617a8780925c534448aa77cdffbad548f1779fda8ff464577621337b9f7f",
+      "translationHash": "ba0c3074f366328bc0b8087b5a41f6e097bee57122ca38965137f1be7def35dd",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の床屋の例、集合の自己所属、フレーゲへの通知、公理的集合論を照合。無制限な『本でないもの』の集合の存在を仮定する説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "要素と部分集合、無制限な内包、分出公理図式、クラス、フレーゲの基本法則Vを区別。床屋の逸話の帰属を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "$R=\\{x\\mid x\\notin x\\}$ を仮定したときの $R\\in R \\iff R\\notin R$ の両場合を確認。10以下の偶数の例に0と負の偶数を追加。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版のMermaid 2図と数式をEdgeで描画確認。フレーゲの追記は要約として明記。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Stanford Encyclopedia of Philosophy の Russell’s Paradox を参照し、全版にHTTPSリンクを追加。"
+        }
+      },
+      "summary": "集合の無制限な形成、自己所属、フレーゲの基本法則とZFCの分出の説明を修正。床屋の例の帰属と追記の引用形式を整理。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    },
+    "post/ラッセルのパラドックス/index.pt.md": {
+      "source": "post/ラッセルのパラドックス/index.md",
+      "sourceHash": "1c6d617a8780925c534448aa77cdffbad548f1779fda8ff464577621337b9f7f",
+      "translationHash": "ce6b3c6bfe3ff74c5dea5e20cdd6d5aa7408a9527b50ed9ddfcad12ccefddf09",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の床屋の例、集合の自己所属、フレーゲへの通知、公理的集合論を照合。無制限な『本でないもの』の集合の存在を仮定する説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "要素と部分集合、無制限な内包、分出公理図式、クラス、フレーゲの基本法則Vを区別。床屋の逸話の帰属を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "$R=\\{x\\mid x\\notin x\\}$ を仮定したときの $R\\in R \\iff R\\notin R$ の両場合を確認。10以下の偶数の例に0と負の偶数を追加。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版のMermaid 2図と数式をEdgeで描画確認。フレーゲの追記は要約として明記。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Stanford Encyclopedia of Philosophy の Russell’s Paradox を参照し、全版にHTTPSリンクを追加。"
+        }
+      },
+      "summary": "集合の無制限な形成、自己所属、フレーゲの基本法則とZFCの分出の説明を修正。床屋の例の帰属と追記の引用形式を整理。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    },
+    "post/ラッセルのパラドックス/index.ru.md": {
+      "source": "post/ラッセルのパラドックス/index.md",
+      "sourceHash": "1c6d617a8780925c534448aa77cdffbad548f1779fda8ff464577621337b9f7f",
+      "translationHash": "62ddd00823c9c4017c63cb4ee5bdf26017a0beadc4cc7b9c706f3e1ab901378b",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の床屋の例、集合の自己所属、フレーゲへの通知、公理的集合論を照合。無制限な『本でないもの』の集合の存在を仮定する説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "要素と部分集合、無制限な内包、分出公理図式、クラス、フレーゲの基本法則Vを区別。床屋の逸話の帰属を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "$R=\\{x\\mid x\\notin x\\}$ を仮定したときの $R\\in R \\iff R\\notin R$ の両場合を確認。10以下の偶数の例に0と負の偶数を追加。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版のMermaid 2図と数式をEdgeで描画確認。フレーゲの追記は要約として明記。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Stanford Encyclopedia of Philosophy の Russell’s Paradox を参照し、全版にHTTPSリンクを追加。"
+        }
+      },
+      "summary": "集合の無制限な形成、自己所属、フレーゲの基本法則とZFCの分出の説明を修正。床屋の例の帰属と追記の引用形式を整理。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    },
+    "post/ラッセルのパラドックス/index.zh-cn.md": {
+      "source": "post/ラッセルのパラドックス/index.md",
+      "sourceHash": "1c6d617a8780925c534448aa77cdffbad548f1779fda8ff464577621337b9f7f",
+      "translationHash": "633582c2a22c09e772cb2567bd50f5d14ff83b26e4b07c005de66724f107df53",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の床屋の例、集合の自己所属、フレーゲへの通知、公理的集合論を照合。無制限な『本でないもの』の集合の存在を仮定する説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "要素と部分集合、無制限な内包、分出公理図式、クラス、フレーゲの基本法則Vを区別。床屋の逸話の帰属を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "$R=\\{x\\mid x\\notin x\\}$ を仮定したときの $R\\in R \\iff R\\notin R$ の両場合を確認。10以下の偶数の例に0と負の偶数を追加。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版のMermaid 2図と数式をEdgeで描画確認。フレーゲの追記は要約として明記。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Stanford Encyclopedia of Philosophy の Russell’s Paradox を参照し、全版にHTTPSリンクを追加。"
+        }
+      },
+      "summary": "集合の無制限な形成、自己所属、フレーゲの基本法則とZFCの分出の説明を修正。床屋の例の帰属と追記の引用形式を整理。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    },
+    "post/ラッセルのパラドックス/index.zh-tw.md": {
+      "source": "post/ラッセルのパラドックス/index.md",
+      "sourceHash": "1c6d617a8780925c534448aa77cdffbad548f1779fda8ff464577621337b9f7f",
+      "translationHash": "ed098bd3d7cd7b1d20061e2a901d6aacc8d7987416de87c73c19804b320d516f",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の床屋の例、集合の自己所属、フレーゲへの通知、公理的集合論を照合。無制限な『本でないもの』の集合の存在を仮定する説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "要素と部分集合、無制限な内包、分出公理図式、クラス、フレーゲの基本法則Vを区別。床屋の逸話の帰属を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "$R=\\{x\\mid x\\notin x\\}$ を仮定したときの $R\\in R \\iff R\\notin R$ の両場合を確認。10以下の偶数の例に0と負の偶数を追加。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版のMermaid 2図と数式をEdgeで描画確認。フレーゲの追記は要約として明記。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Stanford Encyclopedia of Philosophy の Russell’s Paradox を参照し、全版にHTTPSリンクを追加。"
+        }
+      },
+      "summary": "集合の無制限な形成、自己所属、フレーゲの基本法則とZFCの分出の説明を修正。床屋の例の帰属と追記の引用形式を整理。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    }
+  }
+}

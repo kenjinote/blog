@@ -1,0 +1,449 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/目標/index.ar.md": {
+      "source": "post/目標/index.md",
+      "sourceHash": "3e3bacd7371a881fffa14d1fe2b6847098238cc9d533e7d9c66281cb995449a1",
+      "translationHash": "75d380992ff3cf61cb75209e0da2d4b837991b9938284dac988485c9590f6e75",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared business-start, free/paid software, publishing, funding, and task-list meaning against the source. Added an explicit December 2024 dating note so relative milestones are not presented as current progress; refined misleading metadata descriptions that implied public disclosure beyond the source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked business-plan, software-development, marketing, operations, and annual sales/revenue terms. Corrected Russian annual-income wording to revenue, Indonesian to annual turnover, and the Korean funding sentence."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the yen magnitudes and place-value conversions across editions: 10 million, 100 million, 1 billion, and 10 billion yen at the 2-, 3-, 5-, and 10-year milestones; around 5 million yen for initial funding. Hindi crore/arabs and Chinese units preserve the same values."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code examples; programming is mentioned only as a future software business."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added equivalent localized links to the OAuth/OIDC authentication and programming-language reference articles in editions that had omitted them. Confirmed both target articles have all 13 locale files and matching slugs. Source had the links already. An expanded three-bundle Hugo subset check was inconclusive because the linked OAuth article has 26 further references to posts omitted from that subset; the goal article’s isolated build itself succeeded."
+        }
+      },
+      "summary": "Compared the Japanese source with all 12 available translations. Added a clear December 2024 context note, aligned localized search descriptions with the actual memo, corrected Japanese wording and Russian/Indonesian/Korean terminology, checked all financial milestones and funding values, and added localized equivalents of the two explanatory internal links omitted by the translations. All 13 localized goal pages build with valid canonical and hreflang metadata.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker review.",
+        "This article records aspirational goals as of December 2024; current progress and achievement status are unknown.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/目標/index.de.md": {
+      "source": "post/目標/index.md",
+      "sourceHash": "3e3bacd7371a881fffa14d1fe2b6847098238cc9d533e7d9c66281cb995449a1",
+      "translationHash": "d915bfe185618c285d4e95d7e33ab8537f5670b24cd01011bac25435690c242c",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared business-start, free/paid software, publishing, funding, and task-list meaning against the source. Added an explicit December 2024 dating note so relative milestones are not presented as current progress; refined misleading metadata descriptions that implied public disclosure beyond the source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked business-plan, software-development, marketing, operations, and annual sales/revenue terms. Corrected Russian annual-income wording to revenue, Indonesian to annual turnover, and the Korean funding sentence."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the yen magnitudes and place-value conversions across editions: 10 million, 100 million, 1 billion, and 10 billion yen at the 2-, 3-, 5-, and 10-year milestones; around 5 million yen for initial funding. Hindi crore/arabs and Chinese units preserve the same values."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code examples; programming is mentioned only as a future software business."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added equivalent localized links to the OAuth/OIDC authentication and programming-language reference articles in editions that had omitted them. Confirmed both target articles have all 13 locale files and matching slugs. Source had the links already. An expanded three-bundle Hugo subset check was inconclusive because the linked OAuth article has 26 further references to posts omitted from that subset; the goal article’s isolated build itself succeeded."
+        }
+      },
+      "summary": "Compared the Japanese source with all 12 available translations. Added a clear December 2024 context note, aligned localized search descriptions with the actual memo, corrected Japanese wording and Russian/Indonesian/Korean terminology, checked all financial milestones and funding values, and added localized equivalents of the two explanatory internal links omitted by the translations. All 13 localized goal pages build with valid canonical and hreflang metadata.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker review.",
+        "This article records aspirational goals as of December 2024; current progress and achievement status are unknown.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/目標/index.en.md": {
+      "source": "post/目標/index.md",
+      "sourceHash": "3e3bacd7371a881fffa14d1fe2b6847098238cc9d533e7d9c66281cb995449a1",
+      "translationHash": "66c8f0a4cfb9cf6e23493268a4ca420eadaf43772162d7ec1c3cdbd09f50ab1b",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared business-start, free/paid software, publishing, funding, and task-list meaning against the source. Added an explicit December 2024 dating note so relative milestones are not presented as current progress; refined misleading metadata descriptions that implied public disclosure beyond the source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked business-plan, software-development, marketing, operations, and annual sales/revenue terms. Corrected Russian annual-income wording to revenue, Indonesian to annual turnover, and the Korean funding sentence."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the yen magnitudes and place-value conversions across editions: 10 million, 100 million, 1 billion, and 10 billion yen at the 2-, 3-, 5-, and 10-year milestones; around 5 million yen for initial funding. Hindi crore/arabs and Chinese units preserve the same values."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code examples; programming is mentioned only as a future software business."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added equivalent localized links to the OAuth/OIDC authentication and programming-language reference articles in editions that had omitted them. Confirmed both target articles have all 13 locale files and matching slugs. Source had the links already. An expanded three-bundle Hugo subset check was inconclusive because the linked OAuth article has 26 further references to posts omitted from that subset; the goal article’s isolated build itself succeeded."
+        }
+      },
+      "summary": "Compared the Japanese source with all 12 available translations. Added a clear December 2024 context note, aligned localized search descriptions with the actual memo, corrected Japanese wording and Russian/Indonesian/Korean terminology, checked all financial milestones and funding values, and added localized equivalents of the two explanatory internal links omitted by the translations. All 13 localized goal pages build with valid canonical and hreflang metadata.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker review.",
+        "This article records aspirational goals as of December 2024; current progress and achievement status are unknown.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/目標/index.es.md": {
+      "source": "post/目標/index.md",
+      "sourceHash": "3e3bacd7371a881fffa14d1fe2b6847098238cc9d533e7d9c66281cb995449a1",
+      "translationHash": "522f8878308e2296105b4ea1a9c00d9e0dc7cf99fbb7b84e2caa36ea268762b6",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared business-start, free/paid software, publishing, funding, and task-list meaning against the source. Added an explicit December 2024 dating note so relative milestones are not presented as current progress; refined misleading metadata descriptions that implied public disclosure beyond the source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked business-plan, software-development, marketing, operations, and annual sales/revenue terms. Corrected Russian annual-income wording to revenue, Indonesian to annual turnover, and the Korean funding sentence."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the yen magnitudes and place-value conversions across editions: 10 million, 100 million, 1 billion, and 10 billion yen at the 2-, 3-, 5-, and 10-year milestones; around 5 million yen for initial funding. Hindi crore/arabs and Chinese units preserve the same values."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code examples; programming is mentioned only as a future software business."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added equivalent localized links to the OAuth/OIDC authentication and programming-language reference articles in editions that had omitted them. Confirmed both target articles have all 13 locale files and matching slugs. Source had the links already. An expanded three-bundle Hugo subset check was inconclusive because the linked OAuth article has 26 further references to posts omitted from that subset; the goal article’s isolated build itself succeeded."
+        }
+      },
+      "summary": "Compared the Japanese source with all 12 available translations. Added a clear December 2024 context note, aligned localized search descriptions with the actual memo, corrected Japanese wording and Russian/Indonesian/Korean terminology, checked all financial milestones and funding values, and added localized equivalents of the two explanatory internal links omitted by the translations. All 13 localized goal pages build with valid canonical and hreflang metadata.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker review.",
+        "This article records aspirational goals as of December 2024; current progress and achievement status are unknown.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/目標/index.fr.md": {
+      "source": "post/目標/index.md",
+      "sourceHash": "3e3bacd7371a881fffa14d1fe2b6847098238cc9d533e7d9c66281cb995449a1",
+      "translationHash": "39b2d5f5a82511c7a139aec6e8f507378e9cca0770a1f94e65a1bfa09518e0f9",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared business-start, free/paid software, publishing, funding, and task-list meaning against the source. Added an explicit December 2024 dating note so relative milestones are not presented as current progress; refined misleading metadata descriptions that implied public disclosure beyond the source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked business-plan, software-development, marketing, operations, and annual sales/revenue terms. Corrected Russian annual-income wording to revenue, Indonesian to annual turnover, and the Korean funding sentence."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the yen magnitudes and place-value conversions across editions: 10 million, 100 million, 1 billion, and 10 billion yen at the 2-, 3-, 5-, and 10-year milestones; around 5 million yen for initial funding. Hindi crore/arabs and Chinese units preserve the same values."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code examples; programming is mentioned only as a future software business."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added equivalent localized links to the OAuth/OIDC authentication and programming-language reference articles in editions that had omitted them. Confirmed both target articles have all 13 locale files and matching slugs. Source had the links already. An expanded three-bundle Hugo subset check was inconclusive because the linked OAuth article has 26 further references to posts omitted from that subset; the goal article’s isolated build itself succeeded."
+        }
+      },
+      "summary": "Compared the Japanese source with all 12 available translations. Added a clear December 2024 context note, aligned localized search descriptions with the actual memo, corrected Japanese wording and Russian/Indonesian/Korean terminology, checked all financial milestones and funding values, and added localized equivalents of the two explanatory internal links omitted by the translations. All 13 localized goal pages build with valid canonical and hreflang metadata.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker review.",
+        "This article records aspirational goals as of December 2024; current progress and achievement status are unknown.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/目標/index.hi.md": {
+      "source": "post/目標/index.md",
+      "sourceHash": "3e3bacd7371a881fffa14d1fe2b6847098238cc9d533e7d9c66281cb995449a1",
+      "translationHash": "5385383602d5ff54e9bb917e1a2517ee4d53fbc7e670005c150fc6f6a064323f",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared business-start, free/paid software, publishing, funding, and task-list meaning against the source. Added an explicit December 2024 dating note so relative milestones are not presented as current progress; refined misleading metadata descriptions that implied public disclosure beyond the source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked business-plan, software-development, marketing, operations, and annual sales/revenue terms. Corrected Russian annual-income wording to revenue, Indonesian to annual turnover, and the Korean funding sentence."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the yen magnitudes and place-value conversions across editions: 10 million, 100 million, 1 billion, and 10 billion yen at the 2-, 3-, 5-, and 10-year milestones; around 5 million yen for initial funding. Hindi crore/arabs and Chinese units preserve the same values."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code examples; programming is mentioned only as a future software business."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added equivalent localized links to the OAuth/OIDC authentication and programming-language reference articles in editions that had omitted them. Confirmed both target articles have all 13 locale files and matching slugs. Source had the links already. An expanded three-bundle Hugo subset check was inconclusive because the linked OAuth article has 26 further references to posts omitted from that subset; the goal article’s isolated build itself succeeded."
+        }
+      },
+      "summary": "Compared the Japanese source with all 12 available translations. Added a clear December 2024 context note, aligned localized search descriptions with the actual memo, corrected Japanese wording and Russian/Indonesian/Korean terminology, checked all financial milestones and funding values, and added localized equivalents of the two explanatory internal links omitted by the translations. All 13 localized goal pages build with valid canonical and hreflang metadata.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker review.",
+        "This article records aspirational goals as of December 2024; current progress and achievement status are unknown.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/目標/index.id.md": {
+      "source": "post/目標/index.md",
+      "sourceHash": "3e3bacd7371a881fffa14d1fe2b6847098238cc9d533e7d9c66281cb995449a1",
+      "translationHash": "232e842bd73d7aa3a69cef2d74f41840faaa1bab2911907ab39996b0b4896d16",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared business-start, free/paid software, publishing, funding, and task-list meaning against the source. Added an explicit December 2024 dating note so relative milestones are not presented as current progress; refined misleading metadata descriptions that implied public disclosure beyond the source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked business-plan, software-development, marketing, operations, and annual sales/revenue terms. Corrected Russian annual-income wording to revenue, Indonesian to annual turnover, and the Korean funding sentence."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the yen magnitudes and place-value conversions across editions: 10 million, 100 million, 1 billion, and 10 billion yen at the 2-, 3-, 5-, and 10-year milestones; around 5 million yen for initial funding. Hindi crore/arabs and Chinese units preserve the same values."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code examples; programming is mentioned only as a future software business."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added equivalent localized links to the OAuth/OIDC authentication and programming-language reference articles in editions that had omitted them. Confirmed both target articles have all 13 locale files and matching slugs. Source had the links already. An expanded three-bundle Hugo subset check was inconclusive because the linked OAuth article has 26 further references to posts omitted from that subset; the goal article’s isolated build itself succeeded."
+        }
+      },
+      "summary": "Compared the Japanese source with all 12 available translations. Added a clear December 2024 context note, aligned localized search descriptions with the actual memo, corrected Japanese wording and Russian/Indonesian/Korean terminology, checked all financial milestones and funding values, and added localized equivalents of the two explanatory internal links omitted by the translations. All 13 localized goal pages build with valid canonical and hreflang metadata.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker review.",
+        "This article records aspirational goals as of December 2024; current progress and achievement status are unknown.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/目標/index.ko.md": {
+      "source": "post/目標/index.md",
+      "sourceHash": "3e3bacd7371a881fffa14d1fe2b6847098238cc9d533e7d9c66281cb995449a1",
+      "translationHash": "75e0c8eb5335cd27250a2c9a69271efa66873c0ad7ce17364984d3d0d263441e",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared business-start, free/paid software, publishing, funding, and task-list meaning against the source. Added an explicit December 2024 dating note so relative milestones are not presented as current progress; refined misleading metadata descriptions that implied public disclosure beyond the source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked business-plan, software-development, marketing, operations, and annual sales/revenue terms. Corrected Russian annual-income wording to revenue, Indonesian to annual turnover, and the Korean funding sentence."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the yen magnitudes and place-value conversions across editions: 10 million, 100 million, 1 billion, and 10 billion yen at the 2-, 3-, 5-, and 10-year milestones; around 5 million yen for initial funding. Hindi crore/arabs and Chinese units preserve the same values."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code examples; programming is mentioned only as a future software business."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added equivalent localized links to the OAuth/OIDC authentication and programming-language reference articles in editions that had omitted them. Confirmed both target articles have all 13 locale files and matching slugs. Source had the links already. An expanded three-bundle Hugo subset check was inconclusive because the linked OAuth article has 26 further references to posts omitted from that subset; the goal article’s isolated build itself succeeded."
+        }
+      },
+      "summary": "Compared the Japanese source with all 12 available translations. Added a clear December 2024 context note, aligned localized search descriptions with the actual memo, corrected Japanese wording and Russian/Indonesian/Korean terminology, checked all financial milestones and funding values, and added localized equivalents of the two explanatory internal links omitted by the translations. All 13 localized goal pages build with valid canonical and hreflang metadata.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker review.",
+        "This article records aspirational goals as of December 2024; current progress and achievement status are unknown.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/目標/index.pt.md": {
+      "source": "post/目標/index.md",
+      "sourceHash": "3e3bacd7371a881fffa14d1fe2b6847098238cc9d533e7d9c66281cb995449a1",
+      "translationHash": "ca1c9a595fb294446d93ee569bf9d7677f3817bdd746f042b902d7a179472580",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared business-start, free/paid software, publishing, funding, and task-list meaning against the source. Added an explicit December 2024 dating note so relative milestones are not presented as current progress; refined misleading metadata descriptions that implied public disclosure beyond the source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked business-plan, software-development, marketing, operations, and annual sales/revenue terms. Corrected Russian annual-income wording to revenue, Indonesian to annual turnover, and the Korean funding sentence."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the yen magnitudes and place-value conversions across editions: 10 million, 100 million, 1 billion, and 10 billion yen at the 2-, 3-, 5-, and 10-year milestones; around 5 million yen for initial funding. Hindi crore/arabs and Chinese units preserve the same values."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code examples; programming is mentioned only as a future software business."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added equivalent localized links to the OAuth/OIDC authentication and programming-language reference articles in editions that had omitted them. Confirmed both target articles have all 13 locale files and matching slugs. Source had the links already. An expanded three-bundle Hugo subset check was inconclusive because the linked OAuth article has 26 further references to posts omitted from that subset; the goal article’s isolated build itself succeeded."
+        }
+      },
+      "summary": "Compared the Japanese source with all 12 available translations. Added a clear December 2024 context note, aligned localized search descriptions with the actual memo, corrected Japanese wording and Russian/Indonesian/Korean terminology, checked all financial milestones and funding values, and added localized equivalents of the two explanatory internal links omitted by the translations. All 13 localized goal pages build with valid canonical and hreflang metadata.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker review.",
+        "This article records aspirational goals as of December 2024; current progress and achievement status are unknown.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/目標/index.ru.md": {
+      "source": "post/目標/index.md",
+      "sourceHash": "3e3bacd7371a881fffa14d1fe2b6847098238cc9d533e7d9c66281cb995449a1",
+      "translationHash": "a5557d483cccbf0319622c07b113d078dedcf1e861e89b5fcabc4344ddb287bf",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared business-start, free/paid software, publishing, funding, and task-list meaning against the source. Added an explicit December 2024 dating note so relative milestones are not presented as current progress; refined misleading metadata descriptions that implied public disclosure beyond the source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked business-plan, software-development, marketing, operations, and annual sales/revenue terms. Corrected Russian annual-income wording to revenue, Indonesian to annual turnover, and the Korean funding sentence."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the yen magnitudes and place-value conversions across editions: 10 million, 100 million, 1 billion, and 10 billion yen at the 2-, 3-, 5-, and 10-year milestones; around 5 million yen for initial funding. Hindi crore/arabs and Chinese units preserve the same values."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code examples; programming is mentioned only as a future software business."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added equivalent localized links to the OAuth/OIDC authentication and programming-language reference articles in editions that had omitted them. Confirmed both target articles have all 13 locale files and matching slugs. Source had the links already. An expanded three-bundle Hugo subset check was inconclusive because the linked OAuth article has 26 further references to posts omitted from that subset; the goal article’s isolated build itself succeeded."
+        }
+      },
+      "summary": "Compared the Japanese source with all 12 available translations. Added a clear December 2024 context note, aligned localized search descriptions with the actual memo, corrected Japanese wording and Russian/Indonesian/Korean terminology, checked all financial milestones and funding values, and added localized equivalents of the two explanatory internal links omitted by the translations. All 13 localized goal pages build with valid canonical and hreflang metadata.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker review.",
+        "This article records aspirational goals as of December 2024; current progress and achievement status are unknown.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/目標/index.zh-cn.md": {
+      "source": "post/目標/index.md",
+      "sourceHash": "3e3bacd7371a881fffa14d1fe2b6847098238cc9d533e7d9c66281cb995449a1",
+      "translationHash": "68e73f310099f1d85da27f0ef8314877e90369a29f9be8ca7e49240243e748b2",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared business-start, free/paid software, publishing, funding, and task-list meaning against the source. Added an explicit December 2024 dating note so relative milestones are not presented as current progress; refined misleading metadata descriptions that implied public disclosure beyond the source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked business-plan, software-development, marketing, operations, and annual sales/revenue terms. Corrected Russian annual-income wording to revenue, Indonesian to annual turnover, and the Korean funding sentence."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the yen magnitudes and place-value conversions across editions: 10 million, 100 million, 1 billion, and 10 billion yen at the 2-, 3-, 5-, and 10-year milestones; around 5 million yen for initial funding. Hindi crore/arabs and Chinese units preserve the same values."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code examples; programming is mentioned only as a future software business."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added equivalent localized links to the OAuth/OIDC authentication and programming-language reference articles in editions that had omitted them. Confirmed both target articles have all 13 locale files and matching slugs. Source had the links already. An expanded three-bundle Hugo subset check was inconclusive because the linked OAuth article has 26 further references to posts omitted from that subset; the goal article’s isolated build itself succeeded."
+        }
+      },
+      "summary": "Compared the Japanese source with all 12 available translations. Added a clear December 2024 context note, aligned localized search descriptions with the actual memo, corrected Japanese wording and Russian/Indonesian/Korean terminology, checked all financial milestones and funding values, and added localized equivalents of the two explanatory internal links omitted by the translations. All 13 localized goal pages build with valid canonical and hreflang metadata.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker review.",
+        "This article records aspirational goals as of December 2024; current progress and achievement status are unknown.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/目標/index.zh-tw.md": {
+      "source": "post/目標/index.md",
+      "sourceHash": "3e3bacd7371a881fffa14d1fe2b6847098238cc9d533e7d9c66281cb995449a1",
+      "translationHash": "f51f3f573f987bf4567ef5f3ce52c94e0a5084b140688537b66037b62c0f16ef",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared business-start, free/paid software, publishing, funding, and task-list meaning against the source. Added an explicit December 2024 dating note so relative milestones are not presented as current progress; refined misleading metadata descriptions that implied public disclosure beyond the source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked business-plan, software-development, marketing, operations, and annual sales/revenue terms. Corrected Russian annual-income wording to revenue, Indonesian to annual turnover, and the Korean funding sentence."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the yen magnitudes and place-value conversions across editions: 10 million, 100 million, 1 billion, and 10 billion yen at the 2-, 3-, 5-, and 10-year milestones; around 5 million yen for initial funding. Hindi crore/arabs and Chinese units preserve the same values."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code examples; programming is mentioned only as a future software business."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added equivalent localized links to the OAuth/OIDC authentication and programming-language reference articles in editions that had omitted them. Confirmed both target articles have all 13 locale files and matching slugs. Source had the links already. An expanded three-bundle Hugo subset check was inconclusive because the linked OAuth article has 26 further references to posts omitted from that subset; the goal article’s isolated build itself succeeded."
+        }
+      },
+      "summary": "Compared the Japanese source with all 12 available translations. Added a clear December 2024 context note, aligned localized search descriptions with the actual memo, corrected Japanese wording and Russian/Indonesian/Korean terminology, checked all financial milestones and funding values, and added localized equivalents of the two explanatory internal links omitted by the translations. All 13 localized goal pages build with valid canonical and hreflang metadata.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker review.",
+        "This article records aspirational goals as of December 2024; current progress and achievement status are unknown.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    }
+  }
+}

@@ -1,0 +1,475 @@
+{
+  "version": 1,
+  "slug": "crash-consistency-write-ahead-logging-journaling-copy-on-write-fsync",
+  "reviewer": "Codex (AI)",
+  "reviewerKind": "ai",
+  "reviewedAt": "2026-12-01",
+  "source": "post/crash-consistency-write-ahead-logging-journaling-copy-on-write-fsync/index.ja.md",
+  "sourceHash": "95977deaeef372c9d60145bdb1075ab947e3fd19f1ffcd46b44985098be2f8b9",
+  "comparisonBase": {
+    "japanese": "post/crash-consistency-write-ahead-logging-journaling-copy-on-write-fsync/index.ja.md",
+    "japaneseHash": "95977deaeef372c9d60145bdb1075ab947e3fd19f1ffcd46b44985098be2f8b9",
+    "english": "post/crash-consistency-write-ahead-logging-journaling-copy-on-write-fsync/index.en.md",
+    "englishHash": "e6d2dd5138b60fd04f0303ed0a2d879cbe6afed9bc480cd138478b930a99c846"
+  },
+  "scope": [
+    "meaning",
+    "terminology",
+    "mathematics",
+    "code and commands",
+    "links"
+  ],
+  "reviews": {
+    "post/crash-consistency-write-ahead-logging-journaling-copy-on-write-fsync/index.ar.md": {
+      "translationHash": "aae08867d24e81028b09959f159a7cc9323d9d2876c26a91ffdbebc64d5ce40c",
+      "reviewedAt": "2026-12-01",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "各翻訳版を冒頭から結論・参考資料まで通読し、日本語原文および英語版と、障害モデル、ファイルシステムの状態、復旧条件、保証の限定が一致するか確認。確認できた過剰断定、重複説明、訳抜けを修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "inode、bitmap、永続性、atomic write、WAL/journaling、ext4/JBD2、CoW、fsync/rename、ARIES等の用語と略語を各版で照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "B/I/D_newの記号、4 KB、六つの混合状態中の四例、および各式の表記を照合。導出を伴う数式はなく、数値性能保証は根拠がないため削除・限定。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "日本語・英語版のコード／コマンド例と12翻訳のコマンド表記を照合。C例は日本語・英語版にのみ存在し、翻訳版は実行可能コードを含まないことを確認。Mermaidは構文・ラベル・フェンスを静的確認したが、描画・コード実行はしていない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "13版すべてで8件の参考リンクとURLが一致することを確認。ext4/JBD2、fsync、NVMe、OpenZFS CoW/checksum、ARIES、CrashMonkeyの出典を照合。リンク先の現時点での到達性は確認していない。"
+        }
+      },
+      "summary": "全文を照合し、意味・用語・数式・コード/コマンド・リンクを確認。原子性と永続性の条件、ログのコミット記録、CoWの適用範囲、fsync例の保証を各版で明確化し、確認した不備を修正。",
+      "source": "post/crash-consistency-write-ahead-logging-journaling-copy-on-write-fsync/index.ja.md",
+      "sourceHash": "95977deaeef372c9d60145bdb1075ab947e3fd19f1ffcd46b44985098be2f8b9",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "limitations": [
+        "校閲者はCodex (AI)。12言語の母語話者・専門家による独立校閲は未実施。",
+        "Mermaid図はテキストとして静的確認しただけで、レンダリングしていない。",
+        "コマンドとCコードは文章・構文を確認したが、実行していない。",
+        "サイトビルド、公開、公開後確認、外部リンクの到達性確認は未実施。"
+      ]
+    },
+    "post/crash-consistency-write-ahead-logging-journaling-copy-on-write-fsync/index.de.md": {
+      "translationHash": "bba3bdf7f581d22f8c22af4b0afcbfdac927a8fc358e564435a9dfffc1a571b1",
+      "reviewedAt": "2026-12-01",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "各翻訳版を冒頭から結論・参考資料まで通読し、日本語原文および英語版と、障害モデル、ファイルシステムの状態、復旧条件、保証の限定が一致するか確認。確認できた過剰断定、重複説明、訳抜けを修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "inode、bitmap、永続性、atomic write、WAL/journaling、ext4/JBD2、CoW、fsync/rename、ARIES等の用語と略語を各版で照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "B/I/D_newの記号、4 KB、六つの混合状態中の四例、および各式の表記を照合。導出を伴う数式はなく、数値性能保証は根拠がないため削除・限定。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "日本語・英語版のコード／コマンド例と12翻訳のコマンド表記を照合。C例は日本語・英語版にのみ存在し、翻訳版は実行可能コードを含まないことを確認。Mermaidは構文・ラベル・フェンスを静的確認したが、描画・コード実行はしていない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "13版すべてで8件の参考リンクとURLが一致することを確認。ext4/JBD2、fsync、NVMe、OpenZFS CoW/checksum、ARIES、CrashMonkeyの出典を照合。リンク先の現時点での到達性は確認していない。"
+        }
+      },
+      "summary": "全文を照合し、意味・用語・数式・コード/コマンド・リンクを確認。原子性と永続性の条件、ログのコミット記録、CoWの適用範囲、fsync例の保証を各版で明確化し、確認した不備を修正。",
+      "source": "post/crash-consistency-write-ahead-logging-journaling-copy-on-write-fsync/index.ja.md",
+      "sourceHash": "95977deaeef372c9d60145bdb1075ab947e3fd19f1ffcd46b44985098be2f8b9",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "limitations": [
+        "校閲者はCodex (AI)。12言語の母語話者・専門家による独立校閲は未実施。",
+        "Mermaid図はテキストとして静的確認しただけで、レンダリングしていない。",
+        "コマンドとCコードは文章・構文を確認したが、実行していない。",
+        "サイトビルド、公開、公開後確認、外部リンクの到達性確認は未実施。"
+      ]
+    },
+    "post/crash-consistency-write-ahead-logging-journaling-copy-on-write-fsync/index.en.md": {
+      "translationHash": "e6d2dd5138b60fd04f0303ed0a2d879cbe6afed9bc480cd138478b930a99c846",
+      "reviewedAt": "2026-12-01",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "各翻訳版を冒頭から結論・参考資料まで通読し、日本語原文および英語版と、障害モデル、ファイルシステムの状態、復旧条件、保証の限定が一致するか確認。確認できた過剰断定、重複説明、訳抜けを修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "inode、bitmap、永続性、atomic write、WAL/journaling、ext4/JBD2、CoW、fsync/rename、ARIES等の用語と略語を各版で照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "B/I/D_newの記号、4 KB、六つの混合状態中の四例、および各式の表記を照合。導出を伴う数式はなく、数値性能保証は根拠がないため削除・限定。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "日本語・英語版のコード／コマンド例と12翻訳のコマンド表記を照合。C例は日本語・英語版にのみ存在し、翻訳版は実行可能コードを含まないことを確認。Mermaidは構文・ラベル・フェンスを静的確認したが、描画・コード実行はしていない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "13版すべてで8件の参考リンクとURLが一致することを確認。ext4/JBD2、fsync、NVMe、OpenZFS CoW/checksum、ARIES、CrashMonkeyの出典を照合。リンク先の現時点での到達性は確認していない。"
+        }
+      },
+      "summary": "全文を照合し、意味・用語・数式・コード/コマンド・リンクを確認。原子性と永続性の条件、ログのコミット記録、CoWの適用範囲、fsync例の保証を各版で明確化し、確認した不備を修正。",
+      "source": "post/crash-consistency-write-ahead-logging-journaling-copy-on-write-fsync/index.ja.md",
+      "sourceHash": "95977deaeef372c9d60145bdb1075ab947e3fd19f1ffcd46b44985098be2f8b9",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "limitations": [
+        "校閲者はCodex (AI)。12言語の母語話者・専門家による独立校閲は未実施。",
+        "Mermaid図はテキストとして静的確認しただけで、レンダリングしていない。",
+        "コマンドとCコードは文章・構文を確認したが、実行していない。",
+        "サイトビルド、公開、公開後確認、外部リンクの到達性確認は未実施。"
+      ]
+    },
+    "post/crash-consistency-write-ahead-logging-journaling-copy-on-write-fsync/index.es.md": {
+      "translationHash": "78713334c5e1405503ac2dba8961287bce6571043e198c54a8bf543da311cdcf",
+      "reviewedAt": "2026-12-01",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "各翻訳版を冒頭から結論・参考資料まで通読し、日本語原文および英語版と、障害モデル、ファイルシステムの状態、復旧条件、保証の限定が一致するか確認。確認できた過剰断定、重複説明、訳抜けを修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "inode、bitmap、永続性、atomic write、WAL/journaling、ext4/JBD2、CoW、fsync/rename、ARIES等の用語と略語を各版で照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "B/I/D_newの記号、4 KB、六つの混合状態中の四例、および各式の表記を照合。導出を伴う数式はなく、数値性能保証は根拠がないため削除・限定。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "日本語・英語版のコード／コマンド例と12翻訳のコマンド表記を照合。C例は日本語・英語版にのみ存在し、翻訳版は実行可能コードを含まないことを確認。Mermaidは構文・ラベル・フェンスを静的確認したが、描画・コード実行はしていない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "13版すべてで8件の参考リンクとURLが一致することを確認。ext4/JBD2、fsync、NVMe、OpenZFS CoW/checksum、ARIES、CrashMonkeyの出典を照合。リンク先の現時点での到達性は確認していない。"
+        }
+      },
+      "summary": "全文を照合し、意味・用語・数式・コード/コマンド・リンクを確認。原子性と永続性の条件、ログのコミット記録、CoWの適用範囲、fsync例の保証を各版で明確化し、確認した不備を修正。",
+      "source": "post/crash-consistency-write-ahead-logging-journaling-copy-on-write-fsync/index.ja.md",
+      "sourceHash": "95977deaeef372c9d60145bdb1075ab947e3fd19f1ffcd46b44985098be2f8b9",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "limitations": [
+        "校閲者はCodex (AI)。12言語の母語話者・専門家による独立校閲は未実施。",
+        "Mermaid図はテキストとして静的確認しただけで、レンダリングしていない。",
+        "コマンドとCコードは文章・構文を確認したが、実行していない。",
+        "サイトビルド、公開、公開後確認、外部リンクの到達性確認は未実施。"
+      ]
+    },
+    "post/crash-consistency-write-ahead-logging-journaling-copy-on-write-fsync/index.fr.md": {
+      "translationHash": "d74bc4b6555976e22e43a927edb5d9c39685695496e87a8f9596cc88ecb1deb1",
+      "reviewedAt": "2026-12-01",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "各翻訳版を冒頭から結論・参考資料まで通読し、日本語原文および英語版と、障害モデル、ファイルシステムの状態、復旧条件、保証の限定が一致するか確認。確認できた過剰断定、重複説明、訳抜けを修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "inode、bitmap、永続性、atomic write、WAL/journaling、ext4/JBD2、CoW、fsync/rename、ARIES等の用語と略語を各版で照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "B/I/D_newの記号、4 KB、六つの混合状態中の四例、および各式の表記を照合。導出を伴う数式はなく、数値性能保証は根拠がないため削除・限定。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "日本語・英語版のコード／コマンド例と12翻訳のコマンド表記を照合。C例は日本語・英語版にのみ存在し、翻訳版は実行可能コードを含まないことを確認。Mermaidは構文・ラベル・フェンスを静的確認したが、描画・コード実行はしていない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "13版すべてで8件の参考リンクとURLが一致することを確認。ext4/JBD2、fsync、NVMe、OpenZFS CoW/checksum、ARIES、CrashMonkeyの出典を照合。リンク先の現時点での到達性は確認していない。"
+        }
+      },
+      "summary": "全文を照合し、意味・用語・数式・コード/コマンド・リンクを確認。原子性と永続性の条件、ログのコミット記録、CoWの適用範囲、fsync例の保証を各版で明確化し、確認した不備を修正。",
+      "source": "post/crash-consistency-write-ahead-logging-journaling-copy-on-write-fsync/index.ja.md",
+      "sourceHash": "95977deaeef372c9d60145bdb1075ab947e3fd19f1ffcd46b44985098be2f8b9",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "limitations": [
+        "校閲者はCodex (AI)。12言語の母語話者・専門家による独立校閲は未実施。",
+        "Mermaid図はテキストとして静的確認しただけで、レンダリングしていない。",
+        "コマンドとCコードは文章・構文を確認したが、実行していない。",
+        "サイトビルド、公開、公開後確認、外部リンクの到達性確認は未実施。"
+      ]
+    },
+    "post/crash-consistency-write-ahead-logging-journaling-copy-on-write-fsync/index.hi.md": {
+      "translationHash": "daadea87318747a6b4202f0e2b62833cad0480bcf9d5a4737f4e33b9444a7520",
+      "reviewedAt": "2026-12-01",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "各翻訳版を冒頭から結論・参考資料まで通読し、日本語原文および英語版と、障害モデル、ファイルシステムの状態、復旧条件、保証の限定が一致するか確認。確認できた過剰断定、重複説明、訳抜けを修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "inode、bitmap、永続性、atomic write、WAL/journaling、ext4/JBD2、CoW、fsync/rename、ARIES等の用語と略語を各版で照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "B/I/D_newの記号、4 KB、六つの混合状態中の四例、および各式の表記を照合。導出を伴う数式はなく、数値性能保証は根拠がないため削除・限定。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "日本語・英語版のコード／コマンド例と12翻訳のコマンド表記を照合。C例は日本語・英語版にのみ存在し、翻訳版は実行可能コードを含まないことを確認。Mermaidは構文・ラベル・フェンスを静的確認したが、描画・コード実行はしていない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "13版すべてで8件の参考リンクとURLが一致することを確認。ext4/JBD2、fsync、NVMe、OpenZFS CoW/checksum、ARIES、CrashMonkeyの出典を照合。リンク先の現時点での到達性は確認していない。"
+        }
+      },
+      "summary": "全文を照合し、意味・用語・数式・コード/コマンド・リンクを確認。原子性と永続性の条件、ログのコミット記録、CoWの適用範囲、fsync例の保証を各版で明確化し、確認した不備を修正。",
+      "source": "post/crash-consistency-write-ahead-logging-journaling-copy-on-write-fsync/index.ja.md",
+      "sourceHash": "95977deaeef372c9d60145bdb1075ab947e3fd19f1ffcd46b44985098be2f8b9",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "limitations": [
+        "校閲者はCodex (AI)。12言語の母語話者・専門家による独立校閲は未実施。",
+        "Mermaid図はテキストとして静的確認しただけで、レンダリングしていない。",
+        "コマンドとCコードは文章・構文を確認したが、実行していない。",
+        "サイトビルド、公開、公開後確認、外部リンクの到達性確認は未実施。"
+      ]
+    },
+    "post/crash-consistency-write-ahead-logging-journaling-copy-on-write-fsync/index.id.md": {
+      "translationHash": "ef929e49795ccedbf58cc79f58fbe1f893b43c488a8215dc6a40ddc34c4814d3",
+      "reviewedAt": "2026-12-01",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "各翻訳版を冒頭から結論・参考資料まで通読し、日本語原文および英語版と、障害モデル、ファイルシステムの状態、復旧条件、保証の限定が一致するか確認。確認できた過剰断定、重複説明、訳抜けを修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "inode、bitmap、永続性、atomic write、WAL/journaling、ext4/JBD2、CoW、fsync/rename、ARIES等の用語と略語を各版で照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "B/I/D_newの記号、4 KB、六つの混合状態中の四例、および各式の表記を照合。導出を伴う数式はなく、数値性能保証は根拠がないため削除・限定。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "日本語・英語版のコード／コマンド例と12翻訳のコマンド表記を照合。C例は日本語・英語版にのみ存在し、翻訳版は実行可能コードを含まないことを確認。Mermaidは構文・ラベル・フェンスを静的確認したが、描画・コード実行はしていない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "13版すべてで8件の参考リンクとURLが一致することを確認。ext4/JBD2、fsync、NVMe、OpenZFS CoW/checksum、ARIES、CrashMonkeyの出典を照合。リンク先の現時点での到達性は確認していない。"
+        }
+      },
+      "summary": "全文を照合し、意味・用語・数式・コード/コマンド・リンクを確認。原子性と永続性の条件、ログのコミット記録、CoWの適用範囲、fsync例の保証を各版で明確化し、確認した不備を修正。",
+      "source": "post/crash-consistency-write-ahead-logging-journaling-copy-on-write-fsync/index.ja.md",
+      "sourceHash": "95977deaeef372c9d60145bdb1075ab947e3fd19f1ffcd46b44985098be2f8b9",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "limitations": [
+        "校閲者はCodex (AI)。12言語の母語話者・専門家による独立校閲は未実施。",
+        "Mermaid図はテキストとして静的確認しただけで、レンダリングしていない。",
+        "コマンドとCコードは文章・構文を確認したが、実行していない。",
+        "サイトビルド、公開、公開後確認、外部リンクの到達性確認は未実施。"
+      ]
+    },
+    "post/crash-consistency-write-ahead-logging-journaling-copy-on-write-fsync/index.ko.md": {
+      "translationHash": "ce62e6b17e8e51e9b826910276255dc3704c6c2fc178392ea66ad850566f1f43",
+      "reviewedAt": "2026-12-01",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "各翻訳版を冒頭から結論・参考資料まで通読し、日本語原文および英語版と、障害モデル、ファイルシステムの状態、復旧条件、保証の限定が一致するか確認。確認できた過剰断定、重複説明、訳抜けを修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "inode、bitmap、永続性、atomic write、WAL/journaling、ext4/JBD2、CoW、fsync/rename、ARIES等の用語と略語を各版で照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "B/I/D_newの記号、4 KB、六つの混合状態中の四例、および各式の表記を照合。導出を伴う数式はなく、数値性能保証は根拠がないため削除・限定。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "日本語・英語版のコード／コマンド例と12翻訳のコマンド表記を照合。C例は日本語・英語版にのみ存在し、翻訳版は実行可能コードを含まないことを確認。Mermaidは構文・ラベル・フェンスを静的確認したが、描画・コード実行はしていない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "13版すべてで8件の参考リンクとURLが一致することを確認。ext4/JBD2、fsync、NVMe、OpenZFS CoW/checksum、ARIES、CrashMonkeyの出典を照合。リンク先の現時点での到達性は確認していない。"
+        }
+      },
+      "summary": "全文を照合し、意味・用語・数式・コード/コマンド・リンクを確認。原子性と永続性の条件、ログのコミット記録、CoWの適用範囲、fsync例の保証を各版で明確化し、確認した不備を修正。",
+      "source": "post/crash-consistency-write-ahead-logging-journaling-copy-on-write-fsync/index.ja.md",
+      "sourceHash": "95977deaeef372c9d60145bdb1075ab947e3fd19f1ffcd46b44985098be2f8b9",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "limitations": [
+        "校閲者はCodex (AI)。12言語の母語話者・専門家による独立校閲は未実施。",
+        "Mermaid図はテキストとして静的確認しただけで、レンダリングしていない。",
+        "コマンドとCコードは文章・構文を確認したが、実行していない。",
+        "サイトビルド、公開、公開後確認、外部リンクの到達性確認は未実施。"
+      ]
+    },
+    "post/crash-consistency-write-ahead-logging-journaling-copy-on-write-fsync/index.pt.md": {
+      "translationHash": "d3b801332a94497c86954a976b5c522881d8e5b15e4ec6f435666613c80571db",
+      "reviewedAt": "2026-12-01",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "各翻訳版を冒頭から結論・参考資料まで通読し、日本語原文および英語版と、障害モデル、ファイルシステムの状態、復旧条件、保証の限定が一致するか確認。確認できた過剰断定、重複説明、訳抜けを修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "inode、bitmap、永続性、atomic write、WAL/journaling、ext4/JBD2、CoW、fsync/rename、ARIES等の用語と略語を各版で照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "B/I/D_newの記号、4 KB、六つの混合状態中の四例、および各式の表記を照合。導出を伴う数式はなく、数値性能保証は根拠がないため削除・限定。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "日本語・英語版のコード／コマンド例と12翻訳のコマンド表記を照合。C例は日本語・英語版にのみ存在し、翻訳版は実行可能コードを含まないことを確認。Mermaidは構文・ラベル・フェンスを静的確認したが、描画・コード実行はしていない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "13版すべてで8件の参考リンクとURLが一致することを確認。ext4/JBD2、fsync、NVMe、OpenZFS CoW/checksum、ARIES、CrashMonkeyの出典を照合。リンク先の現時点での到達性は確認していない。"
+        }
+      },
+      "summary": "全文を照合し、意味・用語・数式・コード/コマンド・リンクを確認。原子性と永続性の条件、ログのコミット記録、CoWの適用範囲、fsync例の保証を各版で明確化し、確認した不備を修正。",
+      "source": "post/crash-consistency-write-ahead-logging-journaling-copy-on-write-fsync/index.ja.md",
+      "sourceHash": "95977deaeef372c9d60145bdb1075ab947e3fd19f1ffcd46b44985098be2f8b9",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "limitations": [
+        "校閲者はCodex (AI)。12言語の母語話者・専門家による独立校閲は未実施。",
+        "Mermaid図はテキストとして静的確認しただけで、レンダリングしていない。",
+        "コマンドとCコードは文章・構文を確認したが、実行していない。",
+        "サイトビルド、公開、公開後確認、外部リンクの到達性確認は未実施。"
+      ]
+    },
+    "post/crash-consistency-write-ahead-logging-journaling-copy-on-write-fsync/index.ru.md": {
+      "translationHash": "8dc014f0564283d19deebf0ba3d2969066b3124784545b717b438b12dd2c6716",
+      "reviewedAt": "2026-12-01",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "各翻訳版を冒頭から結論・参考資料まで通読し、日本語原文および英語版と、障害モデル、ファイルシステムの状態、復旧条件、保証の限定が一致するか確認。確認できた過剰断定、重複説明、訳抜けを修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "inode、bitmap、永続性、atomic write、WAL/journaling、ext4/JBD2、CoW、fsync/rename、ARIES等の用語と略語を各版で照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "B/I/D_newの記号、4 KB、六つの混合状態中の四例、および各式の表記を照合。導出を伴う数式はなく、数値性能保証は根拠がないため削除・限定。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "日本語・英語版のコード／コマンド例と12翻訳のコマンド表記を照合。C例は日本語・英語版にのみ存在し、翻訳版は実行可能コードを含まないことを確認。Mermaidは構文・ラベル・フェンスを静的確認したが、描画・コード実行はしていない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "13版すべてで8件の参考リンクとURLが一致することを確認。ext4/JBD2、fsync、NVMe、OpenZFS CoW/checksum、ARIES、CrashMonkeyの出典を照合。リンク先の現時点での到達性は確認していない。"
+        }
+      },
+      "summary": "全文を照合し、意味・用語・数式・コード/コマンド・リンクを確認。原子性と永続性の条件、ログのコミット記録、CoWの適用範囲、fsync例の保証を各版で明確化し、確認した不備を修正。",
+      "source": "post/crash-consistency-write-ahead-logging-journaling-copy-on-write-fsync/index.ja.md",
+      "sourceHash": "95977deaeef372c9d60145bdb1075ab947e3fd19f1ffcd46b44985098be2f8b9",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "limitations": [
+        "校閲者はCodex (AI)。12言語の母語話者・専門家による独立校閲は未実施。",
+        "Mermaid図はテキストとして静的確認しただけで、レンダリングしていない。",
+        "コマンドとCコードは文章・構文を確認したが、実行していない。",
+        "サイトビルド、公開、公開後確認、外部リンクの到達性確認は未実施。"
+      ]
+    },
+    "post/crash-consistency-write-ahead-logging-journaling-copy-on-write-fsync/index.zh-cn.md": {
+      "translationHash": "3609b4841dd4ffab6cfb10a9dbe32ff5a4f938b9512058ad170c4e41682d8844",
+      "reviewedAt": "2026-12-01",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "各翻訳版を冒頭から結論・参考資料まで通読し、日本語原文および英語版と、障害モデル、ファイルシステムの状態、復旧条件、保証の限定が一致するか確認。確認できた過剰断定、重複説明、訳抜けを修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "inode、bitmap、永続性、atomic write、WAL/journaling、ext4/JBD2、CoW、fsync/rename、ARIES等の用語と略語を各版で照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "B/I/D_newの記号、4 KB、六つの混合状態中の四例、および各式の表記を照合。導出を伴う数式はなく、数値性能保証は根拠がないため削除・限定。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "日本語・英語版のコード／コマンド例と12翻訳のコマンド表記を照合。C例は日本語・英語版にのみ存在し、翻訳版は実行可能コードを含まないことを確認。Mermaidは構文・ラベル・フェンスを静的確認したが、描画・コード実行はしていない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "13版すべてで8件の参考リンクとURLが一致することを確認。ext4/JBD2、fsync、NVMe、OpenZFS CoW/checksum、ARIES、CrashMonkeyの出典を照合。リンク先の現時点での到達性は確認していない。"
+        }
+      },
+      "summary": "全文を照合し、意味・用語・数式・コード/コマンド・リンクを確認。原子性と永続性の条件、ログのコミット記録、CoWの適用範囲、fsync例の保証を各版で明確化し、確認した不備を修正。",
+      "source": "post/crash-consistency-write-ahead-logging-journaling-copy-on-write-fsync/index.ja.md",
+      "sourceHash": "95977deaeef372c9d60145bdb1075ab947e3fd19f1ffcd46b44985098be2f8b9",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "limitations": [
+        "校閲者はCodex (AI)。12言語の母語話者・専門家による独立校閲は未実施。",
+        "Mermaid図はテキストとして静的確認しただけで、レンダリングしていない。",
+        "コマンドとCコードは文章・構文を確認したが、実行していない。",
+        "サイトビルド、公開、公開後確認、外部リンクの到達性確認は未実施。"
+      ]
+    },
+    "post/crash-consistency-write-ahead-logging-journaling-copy-on-write-fsync/index.zh-tw.md": {
+      "translationHash": "039f5c97587f95885c23774b03a8d2ddf6cd73e6df6ac4763b1a7238a470717f",
+      "reviewedAt": "2026-12-01",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "各翻訳版を冒頭から結論・参考資料まで通読し、日本語原文および英語版と、障害モデル、ファイルシステムの状態、復旧条件、保証の限定が一致するか確認。確認できた過剰断定、重複説明、訳抜けを修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "inode、bitmap、永続性、atomic write、WAL/journaling、ext4/JBD2、CoW、fsync/rename、ARIES等の用語と略語を各版で照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "B/I/D_newの記号、4 KB、六つの混合状態中の四例、および各式の表記を照合。導出を伴う数式はなく、数値性能保証は根拠がないため削除・限定。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "日本語・英語版のコード／コマンド例と12翻訳のコマンド表記を照合。C例は日本語・英語版にのみ存在し、翻訳版は実行可能コードを含まないことを確認。Mermaidは構文・ラベル・フェンスを静的確認したが、描画・コード実行はしていない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "13版すべてで8件の参考リンクとURLが一致することを確認。ext4/JBD2、fsync、NVMe、OpenZFS CoW/checksum、ARIES、CrashMonkeyの出典を照合。リンク先の現時点での到達性は確認していない。"
+        }
+      },
+      "summary": "全文を照合し、意味・用語・数式・コード/コマンド・リンクを確認。原子性と永続性の条件、ログのコミット記録、CoWの適用範囲、fsync例の保証を各版で明確化し、確認した不備を修正。",
+      "source": "post/crash-consistency-write-ahead-logging-journaling-copy-on-write-fsync/index.ja.md",
+      "sourceHash": "95977deaeef372c9d60145bdb1075ab947e3fd19f1ffcd46b44985098be2f8b9",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "limitations": [
+        "校閲者はCodex (AI)。12言語の母語話者・専門家による独立校閲は未実施。",
+        "Mermaid図はテキストとして静的確認しただけで、レンダリングしていない。",
+        "コマンドとCコードは文章・構文を確認したが、実行していない。",
+        "サイトビルド、公開、公開後確認、外部リンクの到達性確認は未実施。"
+      ]
+    }
+  },
+  "summary": "日本語原文・英語版と12翻訳の全節を照合。クラッシュ混合状態モデル、I/O永続化契約、fsck/Soft Updates、WAL/JBD2/ext4、ARIES、CoW、fsync/errseq_tの説明を確認し、断定・誤解を招く表現、重複、図ラベルを修正。",
+  "limitations": [
+    "校閲者はCodex (AI)。12言語の母語話者・専門家による独立校閲は未実施。",
+    "Mermaid図はテキストとして静的確認しただけで、レンダリングしていない。",
+    "コマンドとCコードは文章・構文を確認したが、実行していない。",
+    "サイトビルド、公開、公開後確認、外部リンクの到達性確認は未実施。"
+  ]
+}

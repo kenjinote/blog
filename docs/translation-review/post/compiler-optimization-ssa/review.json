@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/compiler-optimization-ssa/index.ar.md": {
+      "source": "post/compiler-optimization-ssa/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "c1ad737bd80c7fc0ac808b82d24f3e74adf409cc16f43265f8ea27e2fa1aeaf4",
+      "translationHash": "213e2c0a28414155aa107db425791456a4e01d69162036b6e617865b89065a74",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Arabic article against all Japanese sections: compiler front/middle/back ends, IR, SSA single assignment, branch and loop phi nodes, constant propagation/folding, dead-code elimination, CSE/GVN, copy propagation, LLVM IR, de-SSA and register allocation. The explanations and examples preserve the source meaning; no material translation error was identified."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Arabic technical terminology and consistency for intermediate representation, static single assignment, control-flow merge, phi node, def-use chain, constant propagation/folding, dead-code elimination, common-subexpression elimination, global value numbering, LLVM IR, de-SSA, and register allocation."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared both inline complexity expressions and their stated M×N versus M+N compiler-counting example. Checked that the branch phi selects by predecessor, the loop phi distinguishes entry and backedge values, and the CSE examples reuse equivalent computations. No display equations are present."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all 15 fenced blocks in source and translation; code-fence labels and order match, including both Mermaid diagrams, C/text examples and LLVM IR. Checked the branch/loop phi examples and the LLVM return-block phi against the adjacent prose. No build or Mermaid rendering was performed."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "Neither the Japanese source nor Arabic translation contains external URLs."
+        }
+      },
+      "summary": "AI-proofread the Arabic SSA compiler article against its Japanese source. The examples and technical explanations were checked across all sections; this record applies only to the exact source and translation hashes stored here.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native Arabic-speaking compiler engineer has not independently reviewed the article.",
+        "No Hugo build, browser rendering, deployment, or post-publication inspection was performed."
+      ]
+    },
+    "post/compiler-optimization-ssa/index.de.md": {
+      "source": "post/compiler-optimization-ssa/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "c1ad737bd80c7fc0ac808b82d24f3e74adf409cc16f43265f8ea27e2fa1aeaf4",
+      "translationHash": "c15b0c2be3259b67cd5908800de7a68d9c5ea44ea81958157002d5471cee959e",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all Japanese sections with the German article: compiler front/middle/back ends, IR, SSA definitions, branch/loop phi nodes, constant propagation/folding, DCE, CSE/GVN, copy propagation, LLVM IR, de-SSA and register allocation. The explanations and examples preserve the source meaning; no material translation error was identified."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked German terminology and consistency for Zwischendarstellung, statische Einzelzuweisung, Kontrollfluss-Zusammenführung, Φ-Funktion, Def-Use-Kette, Konstantenpropagation/-faltung, Eliminierung toten Codes, gemeinsame Teilausdrücke, Global Value Numbering, LLVM IR, De-SSA and Registervergabe."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared both inline compiler-counting expressions and the stated M×N versus M+N example. Checked that branch phi selects by predecessor, loop phi distinguishes entry from backedge, and CSE examples reuse equivalent expressions. No display equations are present."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all 15 fenced source blocks and all 15 German blocks; labels/order match, including two Mermaid diagrams, C/text examples and LLVM IR. Checked the branch/loop phi examples and LLVM return-block phi against the prose. No build or Mermaid render was performed."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "Neither the Japanese source nor the German translation contains external URLs."
+        }
+      },
+      "summary": "AI-proofread the German SSA compiler article against its Japanese source. The technical explanations and examples were checked across all sections; this record applies only to the exact source and translation hashes stored here.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native German-speaking compiler engineer has not independently reviewed the article.",
+        "No Hugo build, browser rendering, deployment, or post-publication inspection was performed."
+      ]
+    },
+    "post/compiler-optimization-ssa/index.en.md": {
+      "source": "post/compiler-optimization-ssa/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "c1ad737bd80c7fc0ac808b82d24f3e74adf409cc16f43265f8ea27e2fa1aeaf4",
+      "translationHash": "0c71b172106470252ffc090761bc527c193de3e684f23592cd70e47f9fe1b2a6",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete English article against all Japanese sections: compiler front/middle/back ends, IR, SSA single assignment, branch and loop phi nodes, constant propagation/folding, DCE, CSE/GVN, copy propagation, LLVM IR, de-SSA and register allocation. The explanations and examples preserve the source meaning; no material translation error was identified."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked English terminology and consistent use of intermediate representation, static single assignment, control-flow merge, phi node, def-use chain, constant propagation/folding, dead-code elimination, common-subexpression elimination, global value numbering, LLVM IR, de-SSA, and register allocation."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the two inline compiler-counting expressions and the stated M×N versus M+N example. Checked the predecessor-based branch phi, loop entry/backedge phi, and equivalent-expression CSE example. No display equations are present."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all 15 fenced source blocks and all 15 English blocks; labels/order match, including two Mermaid diagrams, C/text examples and LLVM IR. Checked the branch/loop phi examples and LLVM return-block phi against the prose. No build or Mermaid rendering was performed."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "Neither the Japanese source nor the English translation contains external URLs."
+        }
+      },
+      "summary": "AI-proofread the English SSA compiler article against its Japanese source. The technical explanations and examples were checked across all sections; this record applies only to the exact source and translation hashes stored here.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native English-speaking compiler engineer has not independently reviewed the article.",
+        "No Hugo build, browser rendering, deployment, or post-publication inspection was performed."
+      ]
+    },
+    "post/compiler-optimization-ssa/index.es.md": {
+      "source": "post/compiler-optimization-ssa/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "c1ad737bd80c7fc0ac808b82d24f3e74adf409cc16f43265f8ea27e2fa1aeaf4",
+      "translationHash": "36ca570681b794080497f9cb0262f2f880e84c9b4ecd90b22a96d3f57b12dbab",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all Japanese sections with the Spanish article: compiler structure, IR, SSA definitions, branch/loop phi nodes, optimizations, LLVM IR, de-SSA and register allocation. Corrected the opening description of IR benefits from “standardization” to component reuse across languages/architectures plus ease of optimization. Remaining examples and explanations preserve the source meaning."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Spanish terminology for Representación Intermedia, Asignación Única Estática, merge point, función Φ, cadena Def-Use, propagación/plegado de constantes, eliminación de código muerto, subexpresiones comunes, GVN, LLVM IR, De-SSA and asignación de registros."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked both inline compiler-counting expressions and the M×N versus M+N example, branch phi semantics, loop entry/backedge phi, and identical-expression CSE example. No display equations are present."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all 15 source and Spanish fenced blocks; labels and order match, including the 2 Mermaid diagrams, C/text examples and LLVM IR. Checked branch and loop phi examples and the return-block phi against the prose. No build or Mermaid render was performed."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "Neither the Japanese source nor the Spanish translation contains external URLs."
+        }
+      },
+      "summary": "AI-proofread the Spanish SSA compiler article against its Japanese source and corrected a terminology choice in the IR introduction. This review applies only to the exact source and translation hashes stored here.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native Spanish-speaking compiler engineer has not independently reviewed the article.",
+        "No Hugo build, browser rendering, deployment, or post-publication inspection was performed."
+      ]
+    },
+    "post/compiler-optimization-ssa/index.fr.md": {
+      "source": "post/compiler-optimization-ssa/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "c1ad737bd80c7fc0ac808b82d24f3e74adf409cc16f43265f8ea27e2fa1aeaf4",
+      "translationHash": "327c53a0077fd320ea5606ee07118f7c1fb417cfa53795ef6510ec19c26b029d",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all source sections with the French article: compiler stages, IR, SSA definitions, branch/loop phi nodes, optimization examples, LLVM IR, de-SSA and register allocation. Corrected the IR-introduction rationale from “uniformization” to reuse across languages/architectures and easier optimization. The remaining explanations and examples preserve the source meaning."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked French terms for représentation intermédiaire, affectation unique statique/SSA, point de fusion, fonction Φ, chaîne Def-Use, propagation/pliage de constantes, élimination de code mort, sous-expressions communes, GVN, LLVM IR, De-SSA and allocation de registres."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked both inline compiler-counting expressions and M×N versus M+N; verified predecessor-based branch phi, loop entry/backedge phi, and the equivalent-expression CSE example. No display equations are present."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all 15 fenced source blocks with all 15 French blocks; labels/order match, including two Mermaid diagrams, C/text examples and LLVM IR. Checked branch and loop phi examples and return-block phi against the prose. No build or Mermaid rendering was performed."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "Neither the Japanese source nor the French translation contains external URLs."
+        }
+      },
+      "summary": "AI-proofread the French SSA compiler article against its Japanese source and corrected a terminology choice in the IR introduction. This review applies only to the exact source and translation hashes stored here.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native French-speaking compiler engineer has not independently reviewed the article.",
+        "No Hugo build, browser rendering, deployment, or post-publication inspection was performed."
+      ]
+    },
+    "post/compiler-optimization-ssa/index.hi.md": {
+      "source": "post/compiler-optimization-ssa/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "c1ad737bd80c7fc0ac808b82d24f3e74adf409cc16f43265f8ea27e2fa1aeaf4",
+      "translationHash": "7ede8382e6abf9230d7cc68f40f7c884f7e7d68647df945873bde1c286f74425",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared every Japanese section with the Hindi article: compiler stages/IR, SSA single assignment, branch and loop phi nodes, constant propagation/folding, DCE, CSE/GVN, copy propagation, LLVM IR, de-SSA and register allocation. The examples and explanations preserve the source meaning; no material translation error was identified."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Hindi terms for compiler stages, intermediate representation, SSA, control flow, merge point, Φ function, Def-Use chain, constant propagation/folding, dead-code elimination, common subexpressions, GVN, LLVM IR, De-SSA and register allocation."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked both inline compiler-counting expressions and the M×N versus M+N example; verified the predecessor-based branch phi, loop entry/backedge phi, and equivalent-expression CSE example. No display equations are present."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all 15 Japanese fenced blocks with all 15 Hindi blocks; labels/order match, including 2 Mermaid diagrams, C/text examples and LLVM IR. Checked branch/loop phi and LLVM return-block phi against the adjacent explanation. No build or Mermaid render was performed."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "Neither the Japanese source nor Hindi translation contains external URLs."
+        }
+      },
+      "summary": "AI-proofread the Hindi SSA compiler article against its Japanese source. The examples and technical explanations were checked across all sections; this record applies only to the exact source and translation hashes stored here.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native Hindi-speaking compiler engineer has not independently reviewed the article.",
+        "No Hugo build, browser rendering, deployment, or post-publication inspection was performed."
+      ]
+    },
+    "post/compiler-optimization-ssa/index.id.md": {
+      "source": "post/compiler-optimization-ssa/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "c1ad737bd80c7fc0ac808b82d24f3e74adf409cc16f43265f8ea27e2fa1aeaf4",
+      "translationHash": "5fc57d43031dad021fddb8a0a99670e5d62b1439fc8e300083e9512804af6d61",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared every source section with the Indonesian article: compiler stages/IR, SSA definitions, branch and loop phi nodes, optimization examples, LLVM IR, de-SSA and register allocation. Corrected the IR benefit from “standardization” to reuse across languages/architectures, and corrected the de-SSA timing to occur after all optimizations and before machine-code generation."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Indonesian technical terms for intermediate representation, static single assignment, control-flow merge, Φ function, Def-Use chain, constant propagation/folding, dead-code elimination, CSE/GVN, LLVM IR, De-SSA and register allocation."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked both inline compiler-counting expressions and M×N versus M+N; verified branch phi predecessor semantics, loop entry/backedge phi and the equivalent-expression CSE example. No display equations are present."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all 15 source and Indonesian fenced blocks; labels/order match, including 2 Mermaid diagrams, C/text examples and LLVM IR. Checked branch/loop phi and return-block phi against the prose. No build or Mermaid rendering was performed."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "Neither the Japanese source nor Indonesian translation contains external URLs."
+        }
+      },
+      "summary": "AI-proofread the Indonesian SSA compiler article against its Japanese source and corrected the IR rationale and de-SSA sequence. This review applies only to the exact source and translation hashes stored here.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native Indonesian-speaking compiler engineer has not independently reviewed the article.",
+        "No Hugo build, browser rendering, deployment, or post-publication inspection was performed."
+      ]
+    },
+    "post/compiler-optimization-ssa/index.ko.md": {
+      "source": "post/compiler-optimization-ssa/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "c1ad737bd80c7fc0ac808b82d24f3e74adf409cc16f43265f8ea27e2fa1aeaf4",
+      "translationHash": "210e5a830f88cf415a2f1502458b785fe4a68932b31389915ae29921fc372e7b",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all Japanese sections with the Korean article: compiler pipeline and IR, SSA definitions, branch/loop phi semantics, constant propagation/folding, DCE, CSE/GVN, copy propagation, LLVM IR, de-SSA and register allocation. The explanations and examples preserve the source meaning; no material translation error was identified."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Korean usage for intermediate representation, static single assignment, control-flow merge, Φ function, Def-Use chain, constant propagation/folding, dead-code elimination, common subexpressions, global value numbering, LLVM IR, De-SSA and register allocation."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked both inline compiler-count expressions and the M×N versus M+N example, branch phi predecessor semantics, loop entry/backedge phi, and the equivalent-expression CSE example. No display equations are present."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all 15 source and Korean fenced blocks; labels/order match, including two Mermaid diagrams, C/text examples and LLVM IR. Checked the branch/loop phi examples and return-block phi against the prose. No build or Mermaid rendering was performed."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "Neither the Japanese source nor the Korean translation contains external URLs."
+        }
+      },
+      "summary": "AI-proofread the Korean SSA compiler article against its Japanese source. The examples and technical explanations were checked across all sections; this record applies only to the exact source and translation hashes stored here.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native Korean-speaking compiler engineer has not independently reviewed the article.",
+        "No Hugo build, browser rendering, deployment, or post-publication inspection was performed."
+      ]
+    },
+    "post/compiler-optimization-ssa/index.pt.md": {
+      "source": "post/compiler-optimization-ssa/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "c1ad737bd80c7fc0ac808b82d24f3e74adf409cc16f43265f8ea27e2fa1aeaf4",
+      "translationHash": "ae6d54aa3a11739d147993b7c1d891d0092ff35e87e4126076a5e88f31b65104",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all Japanese sections with the Portuguese article: compiler pipeline and IR, SSA definitions, branch/loop phi nodes, optimization examples, LLVM IR, de-SSA and register allocation. Corrected the IR rationale from “standardization” to component reuse across languages/architectures plus easier optimization. Remaining explanations and examples preserve the source meaning."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Portuguese terms for representação intermediária, atribuição única estática, merge point, função Φ, cadeia Def-Use, propagação/dobragem de constantes, eliminação de código morto, subexpressões comuns, GVN, LLVM IR, De-SSA and alocação de registradores."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked both inline compiler-counting expressions and M×N versus M+N, predecessor-based branch phi, loop entry/backedge phi, and the equivalent-expression CSE example. No display equations are present."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all 15 Japanese and Portuguese fenced blocks; labels/order match, including two Mermaid diagrams, C/text examples and LLVM IR. Checked branch/loop phi examples and the return-block phi against the prose. No build or Mermaid rendering was performed."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "Neither the Japanese source nor Portuguese translation contains external URLs."
+        }
+      },
+      "summary": "AI-proofread the Portuguese SSA compiler article against its Japanese source and corrected the IR rationale. This review applies only to the exact source and translation hashes stored here.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native Portuguese-speaking compiler engineer has not independently reviewed the article.",
+        "No Hugo build, browser rendering, deployment, or post-publication inspection was performed."
+      ]
+    },
+    "post/compiler-optimization-ssa/index.ru.md": {
+      "source": "post/compiler-optimization-ssa/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "c1ad737bd80c7fc0ac808b82d24f3e74adf409cc16f43265f8ea27e2fa1aeaf4",
+      "translationHash": "e2dbdcd440243358a90476ae9aca7dce193f6e225e2d1f5356c9f5a89ab735aa",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Corrected the IR rationale from vague “unification” to reuse of compiler components. Compared all sections, including control-flow merge and loop-header phi semantics, the optimization examples, LLVM return phi, and the de-SSA timing before machine-code generation."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Russian terminology for compiler pipeline stages, intermediate representation, SSA, control-flow merge, Φ function, Def-Use, constant propagation/folding, DCE, CSE/GVN, LLVM IR, De-SSA and register allocation."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the two inline compiler-count expressions M×N and M+N; checked branch predecessor and loop entry/backedge Φ inputs, plus the equivalent-expression optimization example. No display equations are present."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the ordered fenced examples with Japanese: 15 blocks (30 fence markers), including 2 Mermaid diagrams, C/text/LLVM IR examples; checked that code labels and adjacent explanations agree. No build or diagram render was performed."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "Neither the Japanese source nor this translation contains external URLs."
+        }
+      },
+      "summary": "AI-proofread the Russian compiler SSA article against its Japanese source and corrected the IR rationale. The review applies only to the exact source and translation hashes stored here.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native Russian-speaking compiler engineer has not independently reviewed the article.",
+        "No Hugo build, browser rendering, deployment, or post-publication inspection was performed."
+      ]
+    },
+    "post/compiler-optimization-ssa/index.zh-cn.md": {
+      "source": "post/compiler-optimization-ssa/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "c1ad737bd80c7fc0ac808b82d24f3e74adf409cc16f43265f8ea27e2fa1aeaf4",
+      "translationHash": "9ce27c83958a82b2e6797073662ef1cf099c155e63726dedd86e336bc2e1ec52",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Corrected the IR rationale from vague “generalization” to reuse of front ends and back ends. Compared all sections, including branch and loop phi semantics, optimization examples, LLVM return phi, and the de-SSA timing before machine-code generation."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Simplified Chinese terminology for compiler pipeline stages, intermediate representation, SSA, control-flow merge, Φ function, Def-Use, constant propagation/folding, DCE, CSE/GVN, LLVM IR, De-SSA and register allocation."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the two inline compiler-count expressions M×N and M+N; checked branch predecessor and loop entry/backedge Φ inputs, plus the equivalent-expression optimization example. No display equations are present."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the ordered fenced examples with Japanese: 15 blocks (30 fence markers), including 2 Mermaid diagrams, C/text/LLVM IR examples; checked that code labels and adjacent explanations agree. No build or diagram render was performed."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "Neither the Japanese source nor this translation contains external URLs."
+        }
+      },
+      "summary": "AI-proofread the Simplified Chinese compiler SSA article against its Japanese source and corrected the IR rationale. The review applies only to the exact source and translation hashes stored here.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native Simplified Chinese-speaking compiler engineer has not independently reviewed the article.",
+        "No Hugo build, browser rendering, deployment, or post-publication inspection was performed."
+      ]
+    },
+    "post/compiler-optimization-ssa/index.zh-tw.md": {
+      "source": "post/compiler-optimization-ssa/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "c1ad737bd80c7fc0ac808b82d24f3e74adf409cc16f43265f8ea27e2fa1aeaf4",
+      "translationHash": "c90ebf6cc0e357a543b7ac450b3ab8b50c27e570815667aa830a119adcb73e97",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Corrected the IR rationale from vague “commonization” to reuse of front ends and back ends. Compared all sections, including branch and loop phi semantics, optimization examples, LLVM return phi, and the de-SSA timing before machine-code generation."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Traditional Chinese terminology for compiler pipeline stages, intermediate representation, SSA, control-flow merge, Φ function, Def-Use, constant propagation/folding, DCE, CSE/GVN, LLVM IR, De-SSA and register allocation."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the two inline compiler-count expressions M×N and M+N; checked branch predecessor and loop entry/backedge Φ inputs, plus the equivalent-expression optimization example. No display equations are present."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the ordered fenced examples with Japanese: 15 blocks (30 fence markers), including 2 Mermaid diagrams, C/text/LLVM IR examples; checked that code labels and adjacent explanations agree. No build or diagram render was performed."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "Neither the Japanese source nor this translation contains external URLs."
+        }
+      },
+      "summary": "AI-proofread the Traditional Chinese compiler SSA article against its Japanese source and corrected the IR rationale. The review applies only to the exact source and translation hashes stored here.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native Traditional Chinese-speaking compiler engineer has not independently reviewed the article.",
+        "No Hugo build, browser rendering, deployment, or post-publication inspection was performed."
+      ]
+    }
+  }
+}

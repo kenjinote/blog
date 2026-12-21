@@ -1,0 +1,463 @@
+{
+  "version": 1,
+  "slug": "deadlock-coffman-conditions-resource-allocation-graph-bankers-algorithm-livelock",
+  "source": "post/deadlock-coffman-conditions-resource-allocation-graph-bankers-algorithm-livelock/index.ja.md",
+  "sourceHash": "e46d5a5a75043b71baf4018c34b33364565466ca8084d84b156bb8044d10ce44",
+  "reviewer": "Codex (AI)",
+  "reviewedAt": "2026-12-01",
+  "status": "all_available_locales_reviewed_article_checks_pending",
+  "translationHashes": {
+    "post/deadlock-coffman-conditions-resource-allocation-graph-bankers-algorithm-livelock/index.en.md": "aad06d804f57e74436484c8996c7d58b3d5b7d836798239ceaf8147597f53322",
+    "post/deadlock-coffman-conditions-resource-allocation-graph-bankers-algorithm-livelock/index.zh-cn.md": "5028dfab0c8aa16de9c3bc814027a3d7988a7136b485eb69585e793e5400a6eb",
+    "post/deadlock-coffman-conditions-resource-allocation-graph-bankers-algorithm-livelock/index.zh-tw.md": "0af5705ac9678a6ae0d26f565e412746b0706af999061ca54f99a67ce2c2f39d",
+    "post/deadlock-coffman-conditions-resource-allocation-graph-bankers-algorithm-livelock/index.es.md": "76213fbef907b5aa102cda76eab26b92516e5c7e481369fcac08cccbcb0ea36e",
+    "post/deadlock-coffman-conditions-resource-allocation-graph-bankers-algorithm-livelock/index.fr.md": "88c9619fbd9c6c350465427df3264a4d5a1e0df1b75b1c965a6c3068a0478a55",
+    "post/deadlock-coffman-conditions-resource-allocation-graph-bankers-algorithm-livelock/index.de.md": "974b955d5f6366287823e26a73e0c09abd3af41b0262175a223056a62e8674fe",
+    "post/deadlock-coffman-conditions-resource-allocation-graph-bankers-algorithm-livelock/index.ko.md": "0b728254445581b57ddf33a60d232edac561abf375b64ebdfd13d27f88a77f1e",
+    "post/deadlock-coffman-conditions-resource-allocation-graph-bankers-algorithm-livelock/index.ar.md": "c588c99bd4a1c9d7382d26c43ff69de7d88df3cfa79c2f01284d0cc9eba70b6c",
+    "post/deadlock-coffman-conditions-resource-allocation-graph-bankers-algorithm-livelock/index.hi.md": "298e373b42d9719dc541b56e22ad743c172e05cd621856fdc4274dffdbb7657b",
+    "post/deadlock-coffman-conditions-resource-allocation-graph-bankers-algorithm-livelock/index.id.md": "f3f5465632d3ec4ad984023a0dcc6719d9baacca3f51fe64db1941cf843cf2dd",
+    "post/deadlock-coffman-conditions-resource-allocation-graph-bankers-algorithm-livelock/index.pt.md": "f387919077a34bae15dc6ea44b4f9a88e1ac2adceea3167b541cdb297eba0fbf",
+    "post/deadlock-coffman-conditions-resource-allocation-graph-bankers-algorithm-livelock/index.ru.md": "8917ffab0f274358f6b39e507a0a7e5e8206e4a28aa9c242b85d5cededf508e2"
+  },
+  "reviews": {
+    "post/deadlock-coffman-conditions-resource-allocation-graph-bankers-algorithm-livelock/index.en.md": {
+      "source": "post/deadlock-coffman-conditions-resource-allocation-graph-bankers-algorithm-livelock/index.ja.md",
+      "sourceHash": "e46d5a5a75043b71baf4018c34b33364565466ca8084d84b156bb8044d10ce44",
+      "translationHash": "aad06d804f57e74436484c8996c7d58b3d5b7d836798239ceaf8147597f53322",
+      "reviewedAt": "2026-12-01",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Japanese source and English translation. Corrected the unsupported railway anecdote, overbroad unsafe-state interpretation, deadlock graph claims, product-specific detection and victim-selection descriptions, starvation claims, and retry guarantees."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Coffman conditions, resource-allocation and wait-for graphs, safe/unsafe state, Bankers algorithm, Wait-Die/Wound-Wait, deadlock/livelock/starvation, RCU, and lock-order terminology."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the Banker matrix walkthrough and safe sequence, request comparisons, graph-cycle conditions, asymptotic expressions, timestamp ordering, and backoff-window expression."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Reviewed the C/C++ lock-order and trylock examples, SQLSTATE/error references, code annotations, Mermaid diagrams, and Markdown structure. No sample code was executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added and reviewed links to the cited foundational papers and official Linux, PostgreSQL, MySQL, and Spanner documentation. Live-site link resolution has not been checked."
+        }
+      },
+      "summary": "Completed full English translation comparison against the Japanese source. Corrected confirmed factual overclaims and unsupported anecdotal/numeric claims, clarified database-product differences and operational caveats, and added references.",
+      "limitations": [
+        "Review performed by AI (Codex); no independent native-language or concurrency-specialist review was performed.",
+        "This record covers only the full English translation. The other 11 available translations were only structurally surveyed and are not reviewed; each has five top-level sections and materially omits source detail.",
+        "Site build, browser rendering, deployment, and post-publication checks for this article remain pending."
+      ]
+    },
+    "post/deadlock-coffman-conditions-resource-allocation-graph-bankers-algorithm-livelock/index.zh-cn.md": {
+      "source": "post/deadlock-coffman-conditions-resource-allocation-graph-bankers-algorithm-livelock/index.ja.md",
+      "sourceHash": "e46d5a5a75043b71baf4018c34b33364565466ca8084d84b156bb8044d10ce44",
+      "translationHash": "5028dfab0c8aa16de9c3bc814027a3d7988a7136b485eb69585e793e5400a6eb",
+      "reviewedAt": "2026-12-01",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Simplified Chinese translation against the Japanese source and full English translation; corrected overstatements and covered all source topics through design guidance and references."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked deadlock conditions, resource-allocation and wait-for graphs, safe sequences, Banker requests, victim rollback, Wait-Die/Wound-Wait, livelock, starvation, and lock ordering."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified allocation/need matrix, Available vector, safe sequence, both request traces, graph-cycle qualifications, timestamp order, complexity, and randomized-backoff formula."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Reviewed both symmetric trylock examples and Mermaid diagrams. Isolated Hugo build succeeded; generated page contains code, diagrams, rendered math support, and the matrix example. No sample code was executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added the cited foundational papers and official Linux, PostgreSQL, MySQL, and Spanner references. Generated page contains these links; live URL resolution was not checked."
+        }
+      },
+      "summary": "Expanded the abridged Simplified Chinese article to cover the source topics through design guidance and references, corrected confirmed overclaims, and verified the isolated Hugo output.",
+      "limitations": [
+        "AI proofreading by Codex only; no independent native-language reviewer or concurrency specialist reviewed the prose.",
+        "Nine other available translations (Arabic, German, Spanish, French, Hindi, Indonesian, Korean, Portuguese, and Russian) remain abridged and unreviewed.",
+        "Browser visual review, full-site build, deployment, and post-publication checks remain outstanding. The isolated Hugo build emitted existing missing-layout and Portuguese UI-string warnings."
+      ]
+    },
+    "post/deadlock-coffman-conditions-resource-allocation-graph-bankers-algorithm-livelock/index.zh-tw.md": {
+      "source": "post/deadlock-coffman-conditions-resource-allocation-graph-bankers-algorithm-livelock/index.ja.md",
+      "sourceHash": "e46d5a5a75043b71baf4018c34b33364565466ca8084d84b156bb8044d10ce44",
+      "translationHash": "0af5705ac9678a6ae0d26f565e412746b0706af999061ca54f99a67ce2c2f39d",
+      "reviewedAt": "2026-12-01",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Traditional Chinese article with the Japanese source and reviewed English/Simplified Chinese versions; semantics and caveats match the reviewed source content."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Converted with OpenCC s2twp from the reviewed Simplified Chinese translation and adapted Taiwan terms including 死結, 行程, 執行緒, and 交易; checked concurrency, lock, database, and algorithm terms."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Rechecked the converted allocation/need matrix, Available vector, safe sequence, requests, graph conditions, timestamp ordering, and backoff formula."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Verified code, Mermaid, and math markup survived script conversion. Isolated Hugo build succeeded; generated page contains code, diagrams, rendered math support, and the matrix trace. No sample code was executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified citations and URL targets were preserved from the reviewed Simplified Chinese text and appear in generated HTML. Live URL resolution was not checked."
+        }
+      },
+      "summary": "Created a full Taiwan Traditional Chinese version from the reviewed Simplified Chinese article with OpenCC s2twp and localized terminology; compared content and checked generated Hugo output.",
+      "limitations": [
+        "AI proofreading by Codex only; no independent native-language reviewer or concurrency specialist reviewed the prose.",
+        "Nine other available translations (Arabic, German, Spanish, French, Hindi, Indonesian, Korean, Portuguese, and Russian) remain abridged and unreviewed.",
+        "Browser visual review, full-site build, deployment, and post-publication checks remain outstanding. The isolated Hugo build emitted existing missing-layout and Portuguese UI-string warnings."
+      ]
+    },
+    "post/deadlock-coffman-conditions-resource-allocation-graph-bankers-algorithm-livelock/index.es.md": {
+      "source": "post/deadlock-coffman-conditions-resource-allocation-graph-bankers-algorithm-livelock/index.ja.md",
+      "sourceHash": "e46d5a5a75043b71baf4018c34b33364565466ca8084d84b156bb8044d10ce44",
+      "translationHash": "76213fbef907b5aa102cda76eab26b92516e5c7e481369fcac08cccbcb0ea36e",
+      "reviewedAt": "2026-12-01",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full Spanish article with the Japanese source and reviewed English, Simplified Chinese, and Traditional Chinese versions. Corrected unsupported absolutes and expanded omitted source topics through design guidance and references."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Spanish use of interbloqueo, proceso/recurso, cerrojo, RAG/WFG, estado seguro/inseguro, Wait-Die/Wound-Wait, livelock and inanición, plus product-specific database terms."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified the A/B/C allocation and need vectors, available resources, safe sequence, two request decisions, graph-cycle conditions, timestamp direction, complexity, and exponential-backoff window."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Reviewed the C++ scoped_lock transfer example, symmetric C trylock loops, Mermaid diagrams, SQLSTATE and Markdown. Isolated Hugo build succeeded; generated Spanish HTML contains the code, math support, diagrams, and matrix trace. No code was executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added foundational papers and official Linux, PostgreSQL, MySQL, and Spanner documentation. The generated page contains these references; live URL resolution was not checked."
+        }
+      },
+      "summary": "Expanded the abridged Spanish translation to cover all major source sections and references; corrected confirmed factual overclaims and validated the isolated Hugo output.",
+      "limitations": [
+        "AI proofreading by Codex only; no independent native-language reviewer or concurrency specialist reviewed the Spanish prose.",
+        "Arabic, German, French, Hindi, Indonesian, Korean, Portuguese, and Russian translations remain abridged and unreviewed.",
+        "Hugo emitted existing warnings for absent Search/Archives/JSON layouts and missing Portuguese UI strings. Browser review, full-site build, deployment, and post-publication checks remain outstanding."
+      ]
+    },
+    "post/deadlock-coffman-conditions-resource-allocation-graph-bankers-algorithm-livelock/index.fr.md": {
+      "source": "post/deadlock-coffman-conditions-resource-allocation-graph-bankers-algorithm-livelock/index.ja.md",
+      "sourceHash": "e46d5a5a75043b71baf4018c34b33364565466ca8084d84b156bb8044d10ce44",
+      "translationHash": "88c9619fbd9c6c350465427df3264a4d5a1e0df1b75b1c965a6c3068a0478a55",
+      "reviewedAt": "2026-12-01",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete French article against the Japanese source and the full English and Chinese reviews. Corrected overclaims and covered the source sections through practical guidance and references."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked interblocage, ressources/processus, RAG/WFG, état sûr/non sûr, algorithme du banquier, Wait-Die/Wound-Wait, livelock, famine and product-specific database terms."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified the A/B/C allocation and need vectors, available-resource vector, safe sequence, both request decisions, cycle conditions, timestamp ordering, complexity, and randomized-backoff window."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Reviewed the C++ scoped_lock transfer example, paired C trylock loops, Mermaid diagrams, SQLSTATE and Markdown. Isolated Hugo build succeeded; generated French HTML contains the code, math support, diagrams and matrix trace. No code was executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added foundational papers and official Linux, PostgreSQL, MySQL and Spanner documentation. Generated page contains these citations; live URL resolution was not checked."
+        }
+      },
+      "summary": "Expanded the abridged French translation to cover the source topics through practical guidance and references, corrected confirmed overclaims, and verified the isolated Hugo output.",
+      "limitations": [
+        "AI proofreading by Codex only; no independent native-language reviewer or concurrency specialist reviewed the French prose.",
+        "Arabic, German, Hindi, Indonesian, Korean, Portuguese, and Russian translations remain abridged and unreviewed.",
+        "Hugo emitted existing warnings for absent Search/Archives/JSON layouts and missing Portuguese UI strings. Browser review, full-site build, deployment, and post-publication checks remain outstanding."
+      ]
+    },
+    "post/deadlock-coffman-conditions-resource-allocation-graph-bankers-algorithm-livelock/index.de.md": {
+      "source": "post/deadlock-coffman-conditions-resource-allocation-graph-bankers-algorithm-livelock/index.ja.md",
+      "sourceHash": "e46d5a5a75043b71baf4018c34b33364565466ca8084d84b156bb8044d10ce44",
+      "translationHash": "974b955d5f6366287823e26a73e0c09abd3af41b0262175a223056a62e8674fe",
+      "reviewedAt": "2026-12-01",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete German article with the Japanese source and the full English and Chinese reviews. Corrected unsupported absolutes and expanded omitted source topics through practical guidance and references."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Deadlock/Verklemmung, Prozesse/Ressourcen, RAG/WFG, sicherer/unsicherer Zustand, Bankieralgorithmus, Wait-Die/Wound-Wait, Livelock/Verhungern and product-specific database terms."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified the A/B/C allocation and need vectors, available-resource vector, safe sequence, both request decisions, graph conditions, timestamp ordering, complexity, and randomized-backoff window."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Reviewed the C++ scoped_lock transfer example, paired C trylock loops, Mermaid diagrams, SQLSTATE and Markdown. Isolated Hugo build succeeded; generated German HTML contains the code, math support, diagrams and matrix trace. No code was executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added foundational papers and official Linux, PostgreSQL, MySQL and Spanner documentation. Generated page contains these citations; live URL resolution was not checked."
+        }
+      },
+      "summary": "Expanded the abridged German translation to cover the source topics through practical guidance and references, corrected confirmed overclaims, and verified the isolated Hugo output.",
+      "limitations": [
+        "AI proofreading by Codex only; no independent native-language reviewer or concurrency specialist reviewed the German prose.",
+        "Arabic, Hindi, Indonesian, Korean, Portuguese, and Russian translations remain abridged and unreviewed.",
+        "Hugo emitted existing warnings for absent Search/Archives/JSON layouts and missing Portuguese UI strings. Browser review, full-site build, deployment, and post-publication checks remain outstanding."
+      ]
+    },
+    "post/deadlock-coffman-conditions-resource-allocation-graph-bankers-algorithm-livelock/index.ko.md": {
+      "source": "post/deadlock-coffman-conditions-resource-allocation-graph-bankers-algorithm-livelock/index.ja.md",
+      "sourceHash": "e46d5a5a75043b71baf4018c34b33364565466ca8084d84b156bb8044d10ce44",
+      "translationHash": "0b728254445581b57ddf33a60d232edac561abf375b64ebdfd13d27f88a77f1e",
+      "reviewedAt": "2026-12-01",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Korean translation with the Japanese source and reviewed English, Spanish, French, German, and Chinese versions. Corrected overclaims and filled source topics through practical guidance and references."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked 교착 상태/데드락, 프로세스 and resources, RAG/WFG, safe/unsafe state, Banker algorithm, Wait-Die/Wound-Wait, livelock and starvation, and database-specific terminology."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified the A/B/C allocation and need matrix, available vector, safe sequence, both request decisions, graph-cycle conditions, timestamp direction, complexity, and randomized-backoff window."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Reviewed C++ scoped_lock and paired C trylock examples, Mermaid diagrams, SQLSTATE, and Markdown. Isolated Hugo build succeeded; generated Korean HTML contains code, math support, diagrams, and matrix trace. No code was executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added foundational papers and official Linux, PostgreSQL, MySQL, and Spanner references. Generated page contains the citations; live URL resolution was not checked."
+        }
+      },
+      "summary": "Expanded the abridged Korean translation to cover the source topics through practical guidance and references, corrected confirmed factual overclaims, and verified the isolated Hugo output.",
+      "limitations": [
+        "AI proofreading by Codex only; no independent native-language reviewer or concurrency specialist reviewed the Korean prose.",
+        "Arabic, Hindi, Indonesian, Portuguese, and Russian translations remain abridged and unreviewed.",
+        "Hugo emitted existing warnings for absent Search/Archives/JSON layouts and missing Portuguese UI strings. Browser review, full-site build, deployment, and post-publication checks remain outstanding."
+      ]
+    },
+    "post/deadlock-coffman-conditions-resource-allocation-graph-bankers-algorithm-livelock/index.ar.md": {
+      "source": "post/deadlock-coffman-conditions-resource-allocation-graph-bankers-algorithm-livelock/index.ja.md",
+      "sourceHash": "e46d5a5a75043b71baf4018c34b33364565466ca8084d84b156bb8044d10ce44",
+      "translationHash": "c588c99bd4a1c9d7382d26c43ff69de7d88df3cfa79c2f01284d0cc9eba70b6c",
+      "reviewedAt": "2026-12-01",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Arabic article with the complete Japanese source and revised English reference. Corrected absolute claims about Coffman conditions, database detection/recovery, timestamp protocols, Ostrich policy and CPU use; added omitted source topics and clarified deferred Banker requests."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Arabic terms and consistent use for deadlock, resource-allocation/wait-for graphs, safe/unsafe states, Bankers algorithm, prevention/avoidance/detection, Wait-Die/Wound-Wait, livelock and starvation."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked RAG cycle qualifications, lock-order inequalities, Available/Need vectors, safe sequence, trial requests, safety procedure, O(m*n^2) complexity, and randomized exponential-backoff window."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Reviewed C++17 scoped_lock transfer and opposing-order C trylock examples, Mermaid diagrams, SQLSTATE, and Markdown. Isolated Hugo build succeeded; generated Arabic HTML contains code, math, diagrams, and citations. Samples were not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added and checked foundational papers and official Linux, PostgreSQL, MySQL, and Spanner references in the generated page. Live URL resolution was not checked."
+        }
+      },
+      "summary": "Expanded the abridged Arabic translation to cover source topics through practical guidance and references; corrected confirmed overclaims and verified isolated Hugo output.",
+      "limitations": [
+        "AI proofreading by Codex only; no independent native Arabic-language reviewer or concurrency specialist reviewed the Arabic prose.",
+        "Hindi, Indonesian, Portuguese, and Russian translations remain abridged and unreviewed.",
+        "Hugo emitted existing warnings for absent Search/Archives/JSON layouts and missing Portuguese UI strings. Browser review, full-site build, deployment, and post-publication checks remain outstanding."
+      ]
+    },
+    "post/deadlock-coffman-conditions-resource-allocation-graph-bankers-algorithm-livelock/index.hi.md": {
+      "source": "post/deadlock-coffman-conditions-resource-allocation-graph-bankers-algorithm-livelock/index.ja.md",
+      "sourceHash": "e46d5a5a75043b71baf4018c34b33364565466ca8084d84b156bb8044d10ce44",
+      "translationHash": "298e373b42d9719dc541b56e22ad743c172e05cd621856fdc4274dffdbb7657b",
+      "reviewedAt": "2026-12-01",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Hindi translation with the complete Japanese source and revised English reference. Corrected overclaims about Coffman conditions, database detection/recovery, timestamp protocols, Ostrich policy and CPU use; added omitted source topics and clarified deferred Banker requests."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Hindi terminology and consistent distinctions for deadlock, RAG/WFG, safe/unsafe state, Bankers algorithm, prevention/avoidance/detection, Wait-Die/Wound-Wait, livelock and starvation."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked RAG cycle qualifications, lock-order inequalities, Available/Need vectors, safe sequence, trial requests, safety procedure, O(m*n^2) complexity, and randomized exponential-backoff window."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Reviewed C++17 scoped_lock transfer and opposing-order C trylock examples, Mermaid diagrams, SQLSTATE, and Markdown. Isolated Hugo build succeeded; generated Hindi HTML contains code, math, diagrams, and citations. Samples were not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added and checked foundational papers and official Linux, PostgreSQL, MySQL, and Spanner references in the generated page. Live URL resolution was not checked."
+        }
+      },
+      "summary": "Expanded the abridged Hindi translation to cover source topics through practical guidance and references; corrected confirmed factual overclaims and verified isolated Hugo output.",
+      "limitations": [
+        "AI proofreading by Codex only; no independent native Hindi-language reviewer or concurrency specialist reviewed the Hindi prose.",
+        "Indonesian, Portuguese, and Russian translations remain abridged and unreviewed.",
+        "Hugo emitted existing warnings for absent Search/Archives/JSON layouts and missing Portuguese UI strings. Browser review, full-site build, deployment, and post-publication checks remain outstanding."
+      ]
+    },
+    "post/deadlock-coffman-conditions-resource-allocation-graph-bankers-algorithm-livelock/index.id.md": {
+      "source": "post/deadlock-coffman-conditions-resource-allocation-graph-bankers-algorithm-livelock/index.ja.md",
+      "sourceHash": "e46d5a5a75043b71baf4018c34b33364565466ca8084d84b156bb8044d10ce44",
+      "translationHash": "f3f5465632d3ec4ad984023a0dcc6719d9baacca3f51fe64db1941cf843cf2dd",
+      "reviewedAt": "2026-12-01",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Indonesian translation with the complete Japanese source and revised English reference. Corrected overclaims about Coffman conditions, database detection/recovery, timestamp protocols, Ostrich policy and CPU use; corrected stray non-Indonesian wording and clarified deferred Banker requests."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Indonesian terminology and consistent distinctions for deadlock, RAG/WFG, safe/unsafe state, Bankers algorithm, prevention/avoidance/detection, Wait-Die/Wound-Wait, livelock and starvation."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked RAG cycle qualifications, lock-order inequalities, Available/Need vectors, safe sequence, trial requests, safety procedure, O(m*n^2) complexity, and randomized exponential-backoff window."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Reviewed C++17 scoped_lock transfer and opposing-order C trylock examples, Mermaid diagrams, SQLSTATE, and Markdown. Isolated Hugo build succeeded; generated Indonesian HTML contains code, math, diagrams, and citations. Samples were not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added and checked foundational papers and official Linux, PostgreSQL, MySQL, and Spanner references in the generated page. Live URL resolution was not checked."
+        }
+      },
+      "summary": "Expanded the abridged Indonesian translation to cover source topics through practical guidance and references; corrected confirmed factual overclaims and verified isolated Hugo output.",
+      "limitations": [
+        "AI proofreading by Codex only; no independent native Indonesian-language reviewer or concurrency specialist reviewed the Indonesian prose.",
+        "Portuguese and Russian translations remain abridged and unreviewed.",
+        "Hugo emitted existing warnings for absent Search/Archives/JSON layouts and missing Portuguese UI strings. Browser review, full-site build, deployment, and post-publication checks remain outstanding."
+      ]
+    },
+    "post/deadlock-coffman-conditions-resource-allocation-graph-bankers-algorithm-livelock/index.pt.md": {
+      "source": "post/deadlock-coffman-conditions-resource-allocation-graph-bankers-algorithm-livelock/index.ja.md",
+      "sourceHash": "e46d5a5a75043b71baf4018c34b33364565466ca8084d84b156bb8044d10ce44",
+      "translationHash": "f387919077a34bae15dc6ea44b4f9a88e1ac2adceea3167b541cdb297eba0fbf",
+      "reviewedAt": "2026-12-01",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Portuguese translation with the complete Japanese source and revised English reference. Corrected overclaims about Coffman conditions, database detection/recovery, timestamp protocols, Ostrich policy, CPU use, and clarified deferred Banker requests."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Portuguese terminology and distinctions for deadlock, RAG/WFG, safe/unsafe state, Bankers algorithm, prevention/avoidance/detection, Wait-Die/Wound-Wait, livelock and starvation."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked RAG cycle qualifications, lock-order inequalities, Available/Need vectors, safe sequence, trial requests, safety procedure, O(m*n^2) complexity, and randomized exponential-backoff window."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Reviewed C++17 scoped_lock transfer and opposing-order C trylock examples, Mermaid diagrams, SQLSTATE, and Markdown. Isolated Hugo build succeeded; generated Portuguese HTML contains code, math, diagrams, and citations. Samples were not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added and checked foundational papers and official Linux, PostgreSQL, MySQL, and Spanner references in the generated page. Live URL resolution was not checked."
+        }
+      },
+      "summary": "Expanded the abridged Portuguese translation to cover source topics through practical guidance and references; corrected confirmed factual overclaims and verified isolated Hugo output.",
+      "limitations": [
+        "AI proofreading by Codex only; no independent native Portuguese-language reviewer or concurrency specialist reviewed the Portuguese prose.",
+        "Russian translation remains abridged and unreviewed.",
+        "Hugo emitted existing warnings for absent Search/Archives/JSON layouts and missing Portuguese UI strings. Browser review, full-site build, deployment, and post-publication checks remain outstanding."
+      ]
+    },
+    "post/deadlock-coffman-conditions-resource-allocation-graph-bankers-algorithm-livelock/index.ru.md": {
+      "source": "post/deadlock-coffman-conditions-resource-allocation-graph-bankers-algorithm-livelock/index.ja.md",
+      "sourceHash": "e46d5a5a75043b71baf4018c34b33364565466ca8084d84b156bb8044d10ce44",
+      "translationHash": "8917ffab0f274358f6b39e507a0a7e5e8206e4a28aa9c242b85d5cededf508e2",
+      "reviewedAt": "2026-12-01",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Russian translation with the complete Japanese source and revised English reference. Corrected overclaims about Coffman conditions, database detection/recovery, timestamp protocols, Ostrich policy, CPU use, and clarified deferred Banker requests."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Russian terminology and distinctions for deadlock, RAG/WFG, safe/unsafe state, Bankers algorithm, prevention/avoidance/detection, Wait-Die/Wound-Wait, livelock and starvation."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked RAG cycle qualifications, lock-order inequalities, Available/Need vectors, safe sequence, trial requests, safety procedure, O(m*n^2) complexity, and randomized exponential-backoff window."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Reviewed C++17 scoped_lock transfer and opposing-order C trylock examples, Mermaid diagrams, SQLSTATE, and Markdown. Isolated Hugo build succeeded; generated Russian HTML contains code, math, diagrams, and citations. Samples were not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added and checked foundational papers and official Linux, PostgreSQL, MySQL, and Spanner references in the generated page. Live URL resolution was not checked."
+        }
+      },
+      "summary": "Expanded the abridged Russian translation to cover source topics through practical guidance and references; corrected confirmed factual overclaims and verified isolated Hugo output.",
+      "limitations": [
+        "AI proofreading by Codex only; no independent native Russian-language reviewer or concurrency specialist reviewed the Russian prose.",
+        "This article has no Thai translation file, so there was no Thai text to review.",
+        "Hugo emitted existing warnings for absent Search/Archives/JSON layouts and missing Portuguese UI strings. Browser review, full-site build, deployment, and post-publication checks remain outstanding."
+      ]
+    }
+  },
+  "scope": "Compared the Japanese source with all 12 available translations (German, English, Spanish, French, Korean, Hindi, Indonesian, Portuguese, Russian, Arabic, Simplified Chinese, and Taiwan Traditional Chinese) across meaning, terminology, equations, code, diagrams, and references. Corrected confirmed issues. Isolated Hugo builds and generated-page checks passed for all 11 translations built during this review campaign (German, Spanish, French, Korean, Hindi, Indonesian, Portuguese, Russian, Arabic, zh-cn, zh-tw—11 locales). No Thai translation file exists. Browser review, full-site checks, and publication remain outstanding.",
+  "limitations": [
+    "AI proofreading by Codex only; no independent native Russian-language reviewer or concurrency specialist reviewed the Russian prose.",
+    "This article has no Thai translation file, so there was no Thai text to review.",
+    "Hugo emitted existing warnings for absent Search/Archives/JSON layouts and missing Portuguese UI strings. Browser review, full-site build, deployment, and post-publication checks remain outstanding."
+  ]
+}

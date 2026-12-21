@@ -1,0 +1,459 @@
+{
+  "version": 1,
+  "references": [
+    {
+      "claim": "Sparse and late biographical evidence",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Euclid/"
+    },
+    {
+      "claim": "Thirteen books of the Elements",
+      "url": "https://www.claymath.org/library/historical/euclid/"
+    },
+    {
+      "claim": "History of geometry and the parallel postulate",
+      "url": "https://stories.clare.cam.ac.uk/geometry-from-euclid-to-escher/index.html"
+    },
+    {
+      "claim": "Elements Book VII, Propositions 1–2",
+      "url": "https://www.euclids-elements.org/elements/books/bookVII/"
+    },
+    {
+      "claim": "Elements Book IX, Proposition 20 and commentary",
+      "url": "https://aleph0.clarku.edu/~djoyce/elements/bookIX/propIX20.html"
+    }
+  ],
+  "reviews": {
+    "post/euclid/index.ar.md": {
+      "source": "post/euclid/index.md",
+      "sourceHash": "64f75c1c200e34560909433b16002131a54fcc8237997badd159556e5cd3e882",
+      "translationHash": "dfec1e092423d56d6030025ca1b410497cd1d3b0fe316e6385928dc3661d0c24",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete Japanese source and each complete extant translation section by section. Corrected overconfident biographical claims, the status of the royal-road anecdote, the unsupported circulation ranking of the Elements, attribution of axiomatic method, the meaning of non-Euclidean geometry, Euclid-algorithm provenance, and the scope of Proposition IX.20."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized names and terms for Euclid/Elements, postulates and common notions, parallel postulate, Euclidean algorithm, quotient, remainder, greatest common divisor, primes, prime factor, and common measure across all sections."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified for positive integers a>b that a=bq+r with 0<=r<b and gcd(a,b)=gcd(b,r); the final nonzero remainder is the GCD. Checked P=product(p_i)+1: every listed prime leaves remainder 1, P>1 has a prime factor, and that factor lies outside the finite list; P itself need not be prime and the proof does not claim a larger prime."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the single Mermaid diagram in the Japanese source and all 12 translations: the division into plane geometry, number theory, incommensurables, and solid geometry, and the named examples are preserved. The article has no executable code blocks."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked Markdown syntax, removed all links from the article back to itself, and verified all internal article links resolve to an existing Japanese or localized source file. Historical claims link to MacTutor, Clay Mathematics Institute, Cambridge, Book VII, and the Book IX Proposition 20 commentary. Rendered HTML route verification remains pending."
+        }
+      },
+      "summary": "Completed a full section-by-section AI review of this exact translation revision against the Japanese source; corrected the identified factual, mathematical and link issues. No known unresolved source-to-translation mismatch remains in the checked scope.",
+      "limitations": [
+        "Reviewer was an AI; no native-language editor or mathematics historian has signed off.",
+        "Historical statements were checked against the references listed in this evidence; this is not a specialist archival review.",
+        "The article has not been published in this task; production and post-publication checks remain pending."
+      ]
+    },
+    "post/euclid/index.de.md": {
+      "source": "post/euclid/index.md",
+      "sourceHash": "64f75c1c200e34560909433b16002131a54fcc8237997badd159556e5cd3e882",
+      "translationHash": "831c0e014a2dc67778784f734d650a0d1ca0f05b7b5bf578fae839059da73705",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete Japanese source and each complete extant translation section by section. Corrected overconfident biographical claims, the status of the royal-road anecdote, the unsupported circulation ranking of the Elements, attribution of axiomatic method, the meaning of non-Euclidean geometry, Euclid-algorithm provenance, and the scope of Proposition IX.20."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized names and terms for Euclid/Elements, postulates and common notions, parallel postulate, Euclidean algorithm, quotient, remainder, greatest common divisor, primes, prime factor, and common measure across all sections."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified for positive integers a>b that a=bq+r with 0<=r<b and gcd(a,b)=gcd(b,r); the final nonzero remainder is the GCD. Checked P=product(p_i)+1: every listed prime leaves remainder 1, P>1 has a prime factor, and that factor lies outside the finite list; P itself need not be prime and the proof does not claim a larger prime."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the single Mermaid diagram in the Japanese source and all 12 translations: the division into plane geometry, number theory, incommensurables, and solid geometry, and the named examples are preserved. The article has no executable code blocks."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked Markdown syntax, removed all links from the article back to itself, and verified all internal article links resolve to an existing Japanese or localized source file. Historical claims link to MacTutor, Clay Mathematics Institute, Cambridge, Book VII, and the Book IX Proposition 20 commentary. Rendered HTML route verification remains pending."
+        }
+      },
+      "summary": "Completed a full section-by-section AI review of this exact translation revision against the Japanese source; corrected the identified factual, mathematical and link issues. No known unresolved source-to-translation mismatch remains in the checked scope.",
+      "limitations": [
+        "Reviewer was an AI; no native-language editor or mathematics historian has signed off.",
+        "Historical statements were checked against the references listed in this evidence; this is not a specialist archival review.",
+        "The article has not been published in this task; production and post-publication checks remain pending."
+      ]
+    },
+    "post/euclid/index.en.md": {
+      "source": "post/euclid/index.md",
+      "sourceHash": "64f75c1c200e34560909433b16002131a54fcc8237997badd159556e5cd3e882",
+      "translationHash": "97b357ad61b4c8b45a17458dd9b1261754f860b702b6498dcad146370b845e6c",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete Japanese source and each complete extant translation section by section. Corrected overconfident biographical claims, the status of the royal-road anecdote, the unsupported circulation ranking of the Elements, attribution of axiomatic method, the meaning of non-Euclidean geometry, Euclid-algorithm provenance, and the scope of Proposition IX.20."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized names and terms for Euclid/Elements, postulates and common notions, parallel postulate, Euclidean algorithm, quotient, remainder, greatest common divisor, primes, prime factor, and common measure across all sections."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified for positive integers a>b that a=bq+r with 0<=r<b and gcd(a,b)=gcd(b,r); the final nonzero remainder is the GCD. Checked P=product(p_i)+1: every listed prime leaves remainder 1, P>1 has a prime factor, and that factor lies outside the finite list; P itself need not be prime and the proof does not claim a larger prime."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the single Mermaid diagram in the Japanese source and all 12 translations: the division into plane geometry, number theory, incommensurables, and solid geometry, and the named examples are preserved. The article has no executable code blocks."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked Markdown syntax, removed all links from the article back to itself, and verified all internal article links resolve to an existing Japanese or localized source file. Historical claims link to MacTutor, Clay Mathematics Institute, Cambridge, Book VII, and the Book IX Proposition 20 commentary. Rendered HTML route verification remains pending."
+        }
+      },
+      "summary": "Completed a full section-by-section AI review of this exact translation revision against the Japanese source; corrected the identified factual, mathematical and link issues. No known unresolved source-to-translation mismatch remains in the checked scope.",
+      "limitations": [
+        "Reviewer was an AI; no native-language editor or mathematics historian has signed off.",
+        "Historical statements were checked against the references listed in this evidence; this is not a specialist archival review.",
+        "The article has not been published in this task; production and post-publication checks remain pending."
+      ]
+    },
+    "post/euclid/index.es.md": {
+      "source": "post/euclid/index.md",
+      "sourceHash": "64f75c1c200e34560909433b16002131a54fcc8237997badd159556e5cd3e882",
+      "translationHash": "f10c404f40cb5d720bc858782008012b16ca0ddbcfd95f3377875b77b303e988",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete Japanese source and each complete extant translation section by section. Corrected overconfident biographical claims, the status of the royal-road anecdote, the unsupported circulation ranking of the Elements, attribution of axiomatic method, the meaning of non-Euclidean geometry, Euclid-algorithm provenance, and the scope of Proposition IX.20."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized names and terms for Euclid/Elements, postulates and common notions, parallel postulate, Euclidean algorithm, quotient, remainder, greatest common divisor, primes, prime factor, and common measure across all sections."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified for positive integers a>b that a=bq+r with 0<=r<b and gcd(a,b)=gcd(b,r); the final nonzero remainder is the GCD. Checked P=product(p_i)+1: every listed prime leaves remainder 1, P>1 has a prime factor, and that factor lies outside the finite list; P itself need not be prime and the proof does not claim a larger prime."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the single Mermaid diagram in the Japanese source and all 12 translations: the division into plane geometry, number theory, incommensurables, and solid geometry, and the named examples are preserved. The article has no executable code blocks."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked Markdown syntax, removed all links from the article back to itself, and verified all internal article links resolve to an existing Japanese or localized source file. Historical claims link to MacTutor, Clay Mathematics Institute, Cambridge, Book VII, and the Book IX Proposition 20 commentary. Rendered HTML route verification remains pending."
+        }
+      },
+      "summary": "Completed a full section-by-section AI review of this exact translation revision against the Japanese source; corrected the identified factual, mathematical and link issues. No known unresolved source-to-translation mismatch remains in the checked scope.",
+      "limitations": [
+        "Reviewer was an AI; no native-language editor or mathematics historian has signed off.",
+        "Historical statements were checked against the references listed in this evidence; this is not a specialist archival review.",
+        "The article has not been published in this task; production and post-publication checks remain pending."
+      ]
+    },
+    "post/euclid/index.fr.md": {
+      "source": "post/euclid/index.md",
+      "sourceHash": "64f75c1c200e34560909433b16002131a54fcc8237997badd159556e5cd3e882",
+      "translationHash": "d40a5f9fe917a2dc3da589b6ded75211fcf4174e866a88a5f1962027e487e1ce",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete Japanese source and each complete extant translation section by section. Corrected overconfident biographical claims, the status of the royal-road anecdote, the unsupported circulation ranking of the Elements, attribution of axiomatic method, the meaning of non-Euclidean geometry, Euclid-algorithm provenance, and the scope of Proposition IX.20."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized names and terms for Euclid/Elements, postulates and common notions, parallel postulate, Euclidean algorithm, quotient, remainder, greatest common divisor, primes, prime factor, and common measure across all sections."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified for positive integers a>b that a=bq+r with 0<=r<b and gcd(a,b)=gcd(b,r); the final nonzero remainder is the GCD. Checked P=product(p_i)+1: every listed prime leaves remainder 1, P>1 has a prime factor, and that factor lies outside the finite list; P itself need not be prime and the proof does not claim a larger prime."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the single Mermaid diagram in the Japanese source and all 12 translations: the division into plane geometry, number theory, incommensurables, and solid geometry, and the named examples are preserved. The article has no executable code blocks."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked Markdown syntax, removed all links from the article back to itself, and verified all internal article links resolve to an existing Japanese or localized source file. Historical claims link to MacTutor, Clay Mathematics Institute, Cambridge, Book VII, and the Book IX Proposition 20 commentary. Rendered HTML route verification remains pending."
+        }
+      },
+      "summary": "Completed a full section-by-section AI review of this exact translation revision against the Japanese source; corrected the identified factual, mathematical and link issues. No known unresolved source-to-translation mismatch remains in the checked scope.",
+      "limitations": [
+        "Reviewer was an AI; no native-language editor or mathematics historian has signed off.",
+        "Historical statements were checked against the references listed in this evidence; this is not a specialist archival review.",
+        "The article has not been published in this task; production and post-publication checks remain pending."
+      ]
+    },
+    "post/euclid/index.hi.md": {
+      "source": "post/euclid/index.md",
+      "sourceHash": "64f75c1c200e34560909433b16002131a54fcc8237997badd159556e5cd3e882",
+      "translationHash": "0b845969170a3ca0f2f50eca3bed6b742ce798de953d94913bb359978497a873",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete Japanese source and each complete extant translation section by section. Corrected overconfident biographical claims, the status of the royal-road anecdote, the unsupported circulation ranking of the Elements, attribution of axiomatic method, the meaning of non-Euclidean geometry, Euclid-algorithm provenance, and the scope of Proposition IX.20."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized names and terms for Euclid/Elements, postulates and common notions, parallel postulate, Euclidean algorithm, quotient, remainder, greatest common divisor, primes, prime factor, and common measure across all sections."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified for positive integers a>b that a=bq+r with 0<=r<b and gcd(a,b)=gcd(b,r); the final nonzero remainder is the GCD. Checked P=product(p_i)+1: every listed prime leaves remainder 1, P>1 has a prime factor, and that factor lies outside the finite list; P itself need not be prime and the proof does not claim a larger prime."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the single Mermaid diagram in the Japanese source and all 12 translations: the division into plane geometry, number theory, incommensurables, and solid geometry, and the named examples are preserved. The article has no executable code blocks."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked Markdown syntax, removed all links from the article back to itself, and verified all internal article links resolve to an existing Japanese or localized source file. Historical claims link to MacTutor, Clay Mathematics Institute, Cambridge, Book VII, and the Book IX Proposition 20 commentary. Rendered HTML route verification remains pending."
+        }
+      },
+      "summary": "Completed a full section-by-section AI review of this exact translation revision against the Japanese source; corrected the identified factual, mathematical and link issues. No known unresolved source-to-translation mismatch remains in the checked scope.",
+      "limitations": [
+        "Reviewer was an AI; no native-language editor or mathematics historian has signed off.",
+        "Historical statements were checked against the references listed in this evidence; this is not a specialist archival review.",
+        "The article has not been published in this task; production and post-publication checks remain pending."
+      ]
+    },
+    "post/euclid/index.id.md": {
+      "source": "post/euclid/index.md",
+      "sourceHash": "64f75c1c200e34560909433b16002131a54fcc8237997badd159556e5cd3e882",
+      "translationHash": "6b778f2360864c60ee7a24b86a0e9f239cec5de9138266ee2a127d6964b23978",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete Japanese source and each complete extant translation section by section. Corrected overconfident biographical claims, the status of the royal-road anecdote, the unsupported circulation ranking of the Elements, attribution of axiomatic method, the meaning of non-Euclidean geometry, Euclid-algorithm provenance, and the scope of Proposition IX.20."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized names and terms for Euclid/Elements, postulates and common notions, parallel postulate, Euclidean algorithm, quotient, remainder, greatest common divisor, primes, prime factor, and common measure across all sections."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified for positive integers a>b that a=bq+r with 0<=r<b and gcd(a,b)=gcd(b,r); the final nonzero remainder is the GCD. Checked P=product(p_i)+1: every listed prime leaves remainder 1, P>1 has a prime factor, and that factor lies outside the finite list; P itself need not be prime and the proof does not claim a larger prime."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the single Mermaid diagram in the Japanese source and all 12 translations: the division into plane geometry, number theory, incommensurables, and solid geometry, and the named examples are preserved. The article has no executable code blocks."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked Markdown syntax, removed all links from the article back to itself, and verified all internal article links resolve to an existing Japanese or localized source file. Historical claims link to MacTutor, Clay Mathematics Institute, Cambridge, Book VII, and the Book IX Proposition 20 commentary. Rendered HTML route verification remains pending."
+        }
+      },
+      "summary": "Completed a full section-by-section AI review of this exact translation revision against the Japanese source; corrected the identified factual, mathematical and link issues. No known unresolved source-to-translation mismatch remains in the checked scope.",
+      "limitations": [
+        "Reviewer was an AI; no native-language editor or mathematics historian has signed off.",
+        "Historical statements were checked against the references listed in this evidence; this is not a specialist archival review.",
+        "The article has not been published in this task; production and post-publication checks remain pending."
+      ]
+    },
+    "post/euclid/index.ko.md": {
+      "source": "post/euclid/index.md",
+      "sourceHash": "64f75c1c200e34560909433b16002131a54fcc8237997badd159556e5cd3e882",
+      "translationHash": "127523bf5eaf4e086c2eddb4eb303fb1917695582d6bed29c077bfc0943e545c",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete Japanese source and each complete extant translation section by section. Corrected overconfident biographical claims, the status of the royal-road anecdote, the unsupported circulation ranking of the Elements, attribution of axiomatic method, the meaning of non-Euclidean geometry, Euclid-algorithm provenance, and the scope of Proposition IX.20."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized names and terms for Euclid/Elements, postulates and common notions, parallel postulate, Euclidean algorithm, quotient, remainder, greatest common divisor, primes, prime factor, and common measure across all sections."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified for positive integers a>b that a=bq+r with 0<=r<b and gcd(a,b)=gcd(b,r); the final nonzero remainder is the GCD. Checked P=product(p_i)+1: every listed prime leaves remainder 1, P>1 has a prime factor, and that factor lies outside the finite list; P itself need not be prime and the proof does not claim a larger prime."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the single Mermaid diagram in the Japanese source and all 12 translations: the division into plane geometry, number theory, incommensurables, and solid geometry, and the named examples are preserved. The article has no executable code blocks."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked Markdown syntax, removed all links from the article back to itself, and verified all internal article links resolve to an existing Japanese or localized source file. Historical claims link to MacTutor, Clay Mathematics Institute, Cambridge, Book VII, and the Book IX Proposition 20 commentary. Rendered HTML route verification remains pending."
+        }
+      },
+      "summary": "Completed a full section-by-section AI review of this exact translation revision against the Japanese source; corrected the identified factual, mathematical and link issues. No known unresolved source-to-translation mismatch remains in the checked scope.",
+      "limitations": [
+        "Reviewer was an AI; no native-language editor or mathematics historian has signed off.",
+        "Historical statements were checked against the references listed in this evidence; this is not a specialist archival review.",
+        "The article has not been published in this task; production and post-publication checks remain pending."
+      ]
+    },
+    "post/euclid/index.pt.md": {
+      "source": "post/euclid/index.md",
+      "sourceHash": "64f75c1c200e34560909433b16002131a54fcc8237997badd159556e5cd3e882",
+      "translationHash": "2b7d35302fb1d8fb788b4ea4d807ee0e1d14a810dadada5b9f2bd798c0504a71",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete Japanese source and each complete extant translation section by section. Corrected overconfident biographical claims, the status of the royal-road anecdote, the unsupported circulation ranking of the Elements, attribution of axiomatic method, the meaning of non-Euclidean geometry, Euclid-algorithm provenance, and the scope of Proposition IX.20."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized names and terms for Euclid/Elements, postulates and common notions, parallel postulate, Euclidean algorithm, quotient, remainder, greatest common divisor, primes, prime factor, and common measure across all sections."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified for positive integers a>b that a=bq+r with 0<=r<b and gcd(a,b)=gcd(b,r); the final nonzero remainder is the GCD. Checked P=product(p_i)+1: every listed prime leaves remainder 1, P>1 has a prime factor, and that factor lies outside the finite list; P itself need not be prime and the proof does not claim a larger prime."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the single Mermaid diagram in the Japanese source and all 12 translations: the division into plane geometry, number theory, incommensurables, and solid geometry, and the named examples are preserved. The article has no executable code blocks."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked Markdown syntax, removed all links from the article back to itself, and verified all internal article links resolve to an existing Japanese or localized source file. Historical claims link to MacTutor, Clay Mathematics Institute, Cambridge, Book VII, and the Book IX Proposition 20 commentary. Rendered HTML route verification remains pending."
+        }
+      },
+      "summary": "Completed a full section-by-section AI review of this exact translation revision against the Japanese source; corrected the identified factual, mathematical and link issues. No known unresolved source-to-translation mismatch remains in the checked scope.",
+      "limitations": [
+        "Reviewer was an AI; no native-language editor or mathematics historian has signed off.",
+        "Historical statements were checked against the references listed in this evidence; this is not a specialist archival review.",
+        "The article has not been published in this task; production and post-publication checks remain pending."
+      ]
+    },
+    "post/euclid/index.ru.md": {
+      "source": "post/euclid/index.md",
+      "sourceHash": "64f75c1c200e34560909433b16002131a54fcc8237997badd159556e5cd3e882",
+      "translationHash": "cd2bf6019c66101b10a082796e88fde8ad9db5833cae3af0a140a51ed8d50314",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete Japanese source and each complete extant translation section by section. Corrected overconfident biographical claims, the status of the royal-road anecdote, the unsupported circulation ranking of the Elements, attribution of axiomatic method, the meaning of non-Euclidean geometry, Euclid-algorithm provenance, and the scope of Proposition IX.20."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized names and terms for Euclid/Elements, postulates and common notions, parallel postulate, Euclidean algorithm, quotient, remainder, greatest common divisor, primes, prime factor, and common measure across all sections."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified for positive integers a>b that a=bq+r with 0<=r<b and gcd(a,b)=gcd(b,r); the final nonzero remainder is the GCD. Checked P=product(p_i)+1: every listed prime leaves remainder 1, P>1 has a prime factor, and that factor lies outside the finite list; P itself need not be prime and the proof does not claim a larger prime."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the single Mermaid diagram in the Japanese source and all 12 translations: the division into plane geometry, number theory, incommensurables, and solid geometry, and the named examples are preserved. The article has no executable code blocks."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked Markdown syntax, removed all links from the article back to itself, and verified all internal article links resolve to an existing Japanese or localized source file. Historical claims link to MacTutor, Clay Mathematics Institute, Cambridge, Book VII, and the Book IX Proposition 20 commentary. Rendered HTML route verification remains pending."
+        }
+      },
+      "summary": "Completed a full section-by-section AI review of this exact translation revision against the Japanese source; corrected the identified factual, mathematical and link issues. No known unresolved source-to-translation mismatch remains in the checked scope.",
+      "limitations": [
+        "Reviewer was an AI; no native-language editor or mathematics historian has signed off.",
+        "Historical statements were checked against the references listed in this evidence; this is not a specialist archival review.",
+        "The article has not been published in this task; production and post-publication checks remain pending."
+      ]
+    },
+    "post/euclid/index.zh-cn.md": {
+      "source": "post/euclid/index.md",
+      "sourceHash": "64f75c1c200e34560909433b16002131a54fcc8237997badd159556e5cd3e882",
+      "translationHash": "7d573f89653395cb8386b3f62357748adcabbf04e1c8cd1b3123d9a800b6c8d0",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete Japanese source and each complete extant translation section by section. Corrected overconfident biographical claims, the status of the royal-road anecdote, the unsupported circulation ranking of the Elements, attribution of axiomatic method, the meaning of non-Euclidean geometry, Euclid-algorithm provenance, and the scope of Proposition IX.20."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized names and terms for Euclid/Elements, postulates and common notions, parallel postulate, Euclidean algorithm, quotient, remainder, greatest common divisor, primes, prime factor, and common measure across all sections."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified for positive integers a>b that a=bq+r with 0<=r<b and gcd(a,b)=gcd(b,r); the final nonzero remainder is the GCD. Checked P=product(p_i)+1: every listed prime leaves remainder 1, P>1 has a prime factor, and that factor lies outside the finite list; P itself need not be prime and the proof does not claim a larger prime."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the single Mermaid diagram in the Japanese source and all 12 translations: the division into plane geometry, number theory, incommensurables, and solid geometry, and the named examples are preserved. The article has no executable code blocks."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked Markdown syntax, removed all links from the article back to itself, and verified all internal article links resolve to an existing Japanese or localized source file. Historical claims link to MacTutor, Clay Mathematics Institute, Cambridge, Book VII, and the Book IX Proposition 20 commentary. Rendered HTML route verification remains pending."
+        }
+      },
+      "summary": "Completed a full section-by-section AI review of this exact translation revision against the Japanese source; corrected the identified factual, mathematical and link issues. No known unresolved source-to-translation mismatch remains in the checked scope.",
+      "limitations": [
+        "Reviewer was an AI; no native-language editor or mathematics historian has signed off.",
+        "Historical statements were checked against the references listed in this evidence; this is not a specialist archival review.",
+        "The article has not been published in this task; production and post-publication checks remain pending."
+      ]
+    },
+    "post/euclid/index.zh-tw.md": {
+      "source": "post/euclid/index.md",
+      "sourceHash": "64f75c1c200e34560909433b16002131a54fcc8237997badd159556e5cd3e882",
+      "translationHash": "11fd45b8c23419ae583b72e95ef984b1e845cd78db524f939288bd9cb97b1621",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete Japanese source and each complete extant translation section by section. Corrected overconfident biographical claims, the status of the royal-road anecdote, the unsupported circulation ranking of the Elements, attribution of axiomatic method, the meaning of non-Euclidean geometry, Euclid-algorithm provenance, and the scope of Proposition IX.20."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized names and terms for Euclid/Elements, postulates and common notions, parallel postulate, Euclidean algorithm, quotient, remainder, greatest common divisor, primes, prime factor, and common measure across all sections."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified for positive integers a>b that a=bq+r with 0<=r<b and gcd(a,b)=gcd(b,r); the final nonzero remainder is the GCD. Checked P=product(p_i)+1: every listed prime leaves remainder 1, P>1 has a prime factor, and that factor lies outside the finite list; P itself need not be prime and the proof does not claim a larger prime."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the single Mermaid diagram in the Japanese source and all 12 translations: the division into plane geometry, number theory, incommensurables, and solid geometry, and the named examples are preserved. The article has no executable code blocks."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked Markdown syntax, removed all links from the article back to itself, and verified all internal article links resolve to an existing Japanese or localized source file. Historical claims link to MacTutor, Clay Mathematics Institute, Cambridge, Book VII, and the Book IX Proposition 20 commentary. Rendered HTML route verification remains pending."
+        }
+      },
+      "summary": "Completed a full section-by-section AI review of this exact translation revision against the Japanese source; corrected the identified factual, mathematical and link issues. No known unresolved source-to-translation mismatch remains in the checked scope.",
+      "limitations": [
+        "Reviewer was an AI; no native-language editor or mathematics historian has signed off.",
+        "Historical statements were checked against the references listed in this evidence; this is not a specialist archival review.",
+        "The article has not been published in this task; production and post-publication checks remain pending."
+      ]
+    }
+  }
+}

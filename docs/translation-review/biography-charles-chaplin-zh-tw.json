@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-charles-chaplin/index.zh-tw.md": {
+      "source": "post/biography-charles-chaplin/index.md",
+      "sourceHash": "1bfc19e0b820937ab6a94b0ab7391393a94ef6adcb72a85fdb3c0ce8bec27b8e",
+      "translationHash": "6635987e930617b127058b5ca033050969739e80cf11d419cdef4f3f01cb87c6",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete locale edition with the complete Japanese source: metadata, all four sections, life chronology, filmography, contextual qualifications, political history, and conclusion. Removed unsupported causal and biographical overstatements."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized names and film titles for Charles Chaplin, The Tramp, Keystone, United Artists, The Kid, City Lights, Modern Times, The Great Dictator, and Limelight."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked birth/death dates and chronology (1889, 1910, 1913, 1914, 1919, 1921, 1931, 1936, 1940, 1952, 1972, and 1977), and confirmed that the 12-minute ovation claim was removed. No equations or calculations occur."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code, code examples, or diagrams occur in the revised article. The portrait and all four sections were present in the staged rendered bundle."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Reviewed citations to the official Chaplin biography, filmography and quotation provenance, the BFI Modern Times record, U.S. Census history, and the Academy's 1972 ceremony. Redirected HTTP HEAD checks are recorded in the article progress file; automated-access errors are limitations, not proof of broken links."
+        }
+      },
+      "summary": "AI proofreading of the complete zh-tw edition against the complete Japanese source. Corrected chronology and context for Chaplin's stage and film work, the Tramp, sound cinema, quotation attribution, the 1952 permit revocation, and the 1972 Honorary Award. The reduced Hugo bundle and multilingual checks passed.",
+      "limitations": [
+        "The reviewer is Codex (AI); no independent native-speaker copyedit is claimed.",
+        "Evidence covers only the exact Japanese source and locale hashes recorded here. Later edits make this record stale.",
+        "Validation used a reduced build containing this article bundle and repository tags, not a full-site build or post-deployment verification."
+      ]
+    }
+  }
+}

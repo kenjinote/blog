@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/paradox-galileos-paradox/index.ar.md": {
+      "source": "post/paradox-galileos-paradox/index.md",
+      "sourceHash": "257765eda4b0d31ace8b695a6d4e7f4e860a453a9f0c366b0478aac0ebea50fc",
+      "translationHash": "ca26e4f69ea2aecdadcf30922bfcce49fd92ff48f0745b2c19e377a074b2bbf1",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳で平方数と自然数の対応、ガリレオの解釈、カントールの研究史を照合。対話の引用を要約に変更。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全単射、濃度、真部分集合、べき集合、可算と非可算の区別を確認。集合概念の先行例にも言及。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "n↦n²の全単射、有限と無限の濃度、カントールの定理、連続体仮説のZFCにおける相対的な独立性を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版の数式とMermaid 2図をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ガリレオの英訳とStanfordの無限の解説を参照。45件のサイト内パスが全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "ガリレオの発言を要約と明示。カントール以前の集合概念、濃度の階層、連続体仮説の独立性の条件を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    },
+    "post/paradox-galileos-paradox/index.de.md": {
+      "source": "post/paradox-galileos-paradox/index.md",
+      "sourceHash": "257765eda4b0d31ace8b695a6d4e7f4e860a453a9f0c366b0478aac0ebea50fc",
+      "translationHash": "4559d45a9645f1485faeec91a5e2e6c158c38ce07c3354a7c5aa94729adc372f",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳で平方数と自然数の対応、ガリレオの解釈、カントールの研究史を照合。対話の引用を要約に変更。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全単射、濃度、真部分集合、べき集合、可算と非可算の区別を確認。集合概念の先行例にも言及。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "n↦n²の全単射、有限と無限の濃度、カントールの定理、連続体仮説のZFCにおける相対的な独立性を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版の数式とMermaid 2図をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ガリレオの英訳とStanfordの無限の解説を参照。45件のサイト内パスが全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "ガリレオの発言を要約と明示。カントール以前の集合概念、濃度の階層、連続体仮説の独立性の条件を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    },
+    "post/paradox-galileos-paradox/index.en.md": {
+      "source": "post/paradox-galileos-paradox/index.md",
+      "sourceHash": "257765eda4b0d31ace8b695a6d4e7f4e860a453a9f0c366b0478aac0ebea50fc",
+      "translationHash": "4cc4deb45ad8aa0c45e18a68da4f3e4be1124979425202c91cbe1e44a7896ac6",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳で平方数と自然数の対応、ガリレオの解釈、カントールの研究史を照合。対話の引用を要約に変更。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全単射、濃度、真部分集合、べき集合、可算と非可算の区別を確認。集合概念の先行例にも言及。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "n↦n²の全単射、有限と無限の濃度、カントールの定理、連続体仮説のZFCにおける相対的な独立性を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版の数式とMermaid 2図をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ガリレオの英訳とStanfordの無限の解説を参照。45件のサイト内パスが全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "ガリレオの発言を要約と明示。カントール以前の集合概念、濃度の階層、連続体仮説の独立性の条件を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    },
+    "post/paradox-galileos-paradox/index.es.md": {
+      "source": "post/paradox-galileos-paradox/index.md",
+      "sourceHash": "257765eda4b0d31ace8b695a6d4e7f4e860a453a9f0c366b0478aac0ebea50fc",
+      "translationHash": "02b8ddbe004c654b868fb2caeb07ac2ae373b494a56c34d3981f854ee2b004ed",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳で平方数と自然数の対応、ガリレオの解釈、カントールの研究史を照合。対話の引用を要約に変更。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全単射、濃度、真部分集合、べき集合、可算と非可算の区別を確認。集合概念の先行例にも言及。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "n↦n²の全単射、有限と無限の濃度、カントールの定理、連続体仮説のZFCにおける相対的な独立性を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版の数式とMermaid 2図をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ガリレオの英訳とStanfordの無限の解説を参照。45件のサイト内パスが全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "ガリレオの発言を要約と明示。カントール以前の集合概念、濃度の階層、連続体仮説の独立性の条件を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    },
+    "post/paradox-galileos-paradox/index.fr.md": {
+      "source": "post/paradox-galileos-paradox/index.md",
+      "sourceHash": "257765eda4b0d31ace8b695a6d4e7f4e860a453a9f0c366b0478aac0ebea50fc",
+      "translationHash": "2d916c36fa4358d9040108d8749f4986fbfe9cd01974e14472582b20f5bf1515",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳で平方数と自然数の対応、ガリレオの解釈、カントールの研究史を照合。対話の引用を要約に変更。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全単射、濃度、真部分集合、べき集合、可算と非可算の区別を確認。集合概念の先行例にも言及。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "n↦n²の全単射、有限と無限の濃度、カントールの定理、連続体仮説のZFCにおける相対的な独立性を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版の数式とMermaid 2図をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ガリレオの英訳とStanfordの無限の解説を参照。45件のサイト内パスが全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "ガリレオの発言を要約と明示。カントール以前の集合概念、濃度の階層、連続体仮説の独立性の条件を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    },
+    "post/paradox-galileos-paradox/index.hi.md": {
+      "source": "post/paradox-galileos-paradox/index.md",
+      "sourceHash": "257765eda4b0d31ace8b695a6d4e7f4e860a453a9f0c366b0478aac0ebea50fc",
+      "translationHash": "384d067ad331c37c25c37a856ac48f006d1e385f3b03071045bfae194a6484f0",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳で平方数と自然数の対応、ガリレオの解釈、カントールの研究史を照合。対話の引用を要約に変更。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全単射、濃度、真部分集合、べき集合、可算と非可算の区別を確認。集合概念の先行例にも言及。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "n↦n²の全単射、有限と無限の濃度、カントールの定理、連続体仮説のZFCにおける相対的な独立性を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版の数式とMermaid 2図をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ガリレオの英訳とStanfordの無限の解説を参照。45件のサイト内パスが全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "ガリレオの発言を要約と明示。カントール以前の集合概念、濃度の階層、連続体仮説の独立性の条件を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    },
+    "post/paradox-galileos-paradox/index.id.md": {
+      "source": "post/paradox-galileos-paradox/index.md",
+      "sourceHash": "257765eda4b0d31ace8b695a6d4e7f4e860a453a9f0c366b0478aac0ebea50fc",
+      "translationHash": "5d02fd3475faaa8c0f7fd37fbadb20cf74f6f48c412bd1c737981c9fe652f3c0",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳で平方数と自然数の対応、ガリレオの解釈、カントールの研究史を照合。対話の引用を要約に変更。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全単射、濃度、真部分集合、べき集合、可算と非可算の区別を確認。集合概念の先行例にも言及。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "n↦n²の全単射、有限と無限の濃度、カントールの定理、連続体仮説のZFCにおける相対的な独立性を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版の数式とMermaid 2図をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ガリレオの英訳とStanfordの無限の解説を参照。45件のサイト内パスが全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "ガリレオの発言を要約と明示。カントール以前の集合概念、濃度の階層、連続体仮説の独立性の条件を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    },
+    "post/paradox-galileos-paradox/index.ko.md": {
+      "source": "post/paradox-galileos-paradox/index.md",
+      "sourceHash": "257765eda4b0d31ace8b695a6d4e7f4e860a453a9f0c366b0478aac0ebea50fc",
+      "translationHash": "d6afc74d182730856d8b3d040690d1439c9bab46a2a1d76e124797b2a88d3045",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳で平方数と自然数の対応、ガリレオの解釈、カントールの研究史を照合。対話の引用を要約に変更。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全単射、濃度、真部分集合、べき集合、可算と非可算の区別を確認。集合概念の先行例にも言及。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "n↦n²の全単射、有限と無限の濃度、カントールの定理、連続体仮説のZFCにおける相対的な独立性を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版の数式とMermaid 2図をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ガリレオの英訳とStanfordの無限の解説を参照。45件のサイト内パスが全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "ガリレオの発言を要約と明示。カントール以前の集合概念、濃度の階層、連続体仮説の独立性の条件を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    },
+    "post/paradox-galileos-paradox/index.pt.md": {
+      "source": "post/paradox-galileos-paradox/index.md",
+      "sourceHash": "257765eda4b0d31ace8b695a6d4e7f4e860a453a9f0c366b0478aac0ebea50fc",
+      "translationHash": "4de085c7283a61fa6f06cda3260d2cb14f85f6c320dbf223fa1652c23ff7bd60",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳で平方数と自然数の対応、ガリレオの解釈、カントールの研究史を照合。対話の引用を要約に変更。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全単射、濃度、真部分集合、べき集合、可算と非可算の区別を確認。集合概念の先行例にも言及。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "n↦n²の全単射、有限と無限の濃度、カントールの定理、連続体仮説のZFCにおける相対的な独立性を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版の数式とMermaid 2図をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ガリレオの英訳とStanfordの無限の解説を参照。45件のサイト内パスが全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "ガリレオの発言を要約と明示。カントール以前の集合概念、濃度の階層、連続体仮説の独立性の条件を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    },
+    "post/paradox-galileos-paradox/index.ru.md": {
+      "source": "post/paradox-galileos-paradox/index.md",
+      "sourceHash": "257765eda4b0d31ace8b695a6d4e7f4e860a453a9f0c366b0478aac0ebea50fc",
+      "translationHash": "05ac095fdd783a6c714e805dff4bacd2fc74b9ff9e7795a075dbf8a100adc192",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳で平方数と自然数の対応、ガリレオの解釈、カントールの研究史を照合。対話の引用を要約に変更。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全単射、濃度、真部分集合、べき集合、可算と非可算の区別を確認。集合概念の先行例にも言及。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "n↦n²の全単射、有限と無限の濃度、カントールの定理、連続体仮説のZFCにおける相対的な独立性を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版の数式とMermaid 2図をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ガリレオの英訳とStanfordの無限の解説を参照。45件のサイト内パスが全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "ガリレオの発言を要約と明示。カントール以前の集合概念、濃度の階層、連続体仮説の独立性の条件を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    },
+    "post/paradox-galileos-paradox/index.zh-cn.md": {
+      "source": "post/paradox-galileos-paradox/index.md",
+      "sourceHash": "257765eda4b0d31ace8b695a6d4e7f4e860a453a9f0c366b0478aac0ebea50fc",
+      "translationHash": "80d4410db9fbf27ab1c1c11844521feb9a827eb7b1a8aaef485d6e7385fe8241",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳で平方数と自然数の対応、ガリレオの解釈、カントールの研究史を照合。対話の引用を要約に変更。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全単射、濃度、真部分集合、べき集合、可算と非可算の区別を確認。集合概念の先行例にも言及。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "n↦n²の全単射、有限と無限の濃度、カントールの定理、連続体仮説のZFCにおける相対的な独立性を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版の数式とMermaid 2図をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ガリレオの英訳とStanfordの無限の解説を参照。45件のサイト内パスが全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "ガリレオの発言を要約と明示。カントール以前の集合概念、濃度の階層、連続体仮説の独立性の条件を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    },
+    "post/paradox-galileos-paradox/index.zh-tw.md": {
+      "source": "post/paradox-galileos-paradox/index.md",
+      "sourceHash": "257765eda4b0d31ace8b695a6d4e7f4e860a453a9f0c366b0478aac0ebea50fc",
+      "translationHash": "96aa22fbf7af905df3a1f1d29b861937793d6426ca297737ba26479fb1618be9",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳で平方数と自然数の対応、ガリレオの解釈、カントールの研究史を照合。対話の引用を要約に変更。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全単射、濃度、真部分集合、べき集合、可算と非可算の区別を確認。集合概念の先行例にも言及。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "n↦n²の全単射、有限と無限の濃度、カントールの定理、連続体仮説のZFCにおける相対的な独立性を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版の数式とMermaid 2図をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ガリレオの英訳とStanfordの無限の解説を参照。45件のサイト内パスが全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "ガリレオの発言を要約と明示。カントール以前の集合概念、濃度の階層、連続体仮説の独立性の条件を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    }
+  }
+}

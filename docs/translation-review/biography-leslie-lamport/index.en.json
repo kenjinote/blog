@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-leslie-lamport/index.en.md": {
+      "source": "post/biography-leslie-lamport/index.md",
+      "sourceHash": "6ee4f6b4fcebf393c93a8549dce6d9effc88f58b41df6e582d28db142b314f64",
+      "translationHash": "023a2ca7433ef8560f1bf1841d5bd5a64db75199455e7c6616743818de313437",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full English edition and three diagrams with Japanese, including chronology, roles, claims and named systems; meaning is preserved."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Verified distributed-systems terms: Lamport clock, happens-before, proposer/acceptor/learner, quorum, Byzantine fault tolerance and LaTeX/TLA+."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "The resilience bound N >= 3f + 1 is identical in both editions and variables N and f are defined consistently."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The three Mermaid diagrams are explanatory; no executable code listing appears."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The sole Markdown target in both editions is the local portrait image Leslie_Lamport.jpg, which exists; no article hyperlinks appear."
+        }
+      },
+      "summary": "Reviewed the full English translation against Japanese, checked formula and diagrams, and verified the portrait asset; no confirmed translation defect requiring an edit was found.",
+      "limitations": [
+        "AI-only review; no independent English native-speaker or distributed-systems specialist review.",
+        "Public rendering and external verification remain pending."
+      ]
+    }
+  }
+}

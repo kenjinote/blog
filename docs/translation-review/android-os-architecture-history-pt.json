@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/android-os-architecture-history/index.pt.md": {
+      "source": "post/android-os-architecture-history/index.md",
+      "sourceHash": "ae186b600ff53f7662f6919829f2d65521f784310a81e1cc03b63c8ef4c8bdf4",
+      "translationHash": "0c8dbd502adacd1c66e36d0571db50bc59e8444f77698add15002c4025e760d2",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "A tradução portuguesa foi cotejada com as onze seções do original japonês; conteúdo, versão e estrutura foram preservados.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Comparadas as camadas Android, gerenciamento Linux/LMK e UID, sandbox, HAL, Dalvik/JIT, ART/AOT/PGO, AOSP e conclusão. Todas as seções e os exemplos principais estão presentes."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Verificados kernel Linux, LMK, UID, Application Sandbox, HAL/API, Dalvik, .dex, JIT, ART/AOT, PGO, AOSP, Apache License e GPL."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "Original e tradução não contêm equações; números e versões comparados: cinco camadas, Android 2.2/4.4/5.0/7.0, .dex e licença 2.0."
+        },
+        "code": {
+          "status": "checked",
+          "note": "O único diagrama Mermaid preserva as camadas e sete relações direcionadas; não há código executável."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Os dois links internos estão presentes e localizados em /pt/: história do kernel Linux e garbage collection."
+        }
+      },
+      "limitations": [
+        "校閲はCodexによるAI支援で、母語話者の編集者やAndroid専門家による人手の承認ではありません。",
+        "歴史・技術上の主張は日本語原文との一致を確認しましたが、独立した外部検証はしていません。",
+        "Hugo本番ビルドと多言語検査が成功し、156ページのhreflang相互性とサイドバーURLを確認しました。公開・公開後確認は未実施で、他言語と全サイトの記事校閲が残っています。"
+      ]
+    }
+  }
+}

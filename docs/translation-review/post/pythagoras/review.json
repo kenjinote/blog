@@ -1,0 +1,438 @@
+{
+  "version": 1,
+  "article": "post/pythagoras/index.md",
+  "reviews": {
+    "post/pythagoras/index.en.md": {
+      "source": "post/pythagoras/index.md",
+      "sourceHash": "e30b386220d4f47d40e427bb67401ef727de63831d41b37a34f5f356c6d93859",
+      "translationHash": "ec186bc75ca28f758992fa92aea07f121d03f6a38e86c1bff829beb914c930a2",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Japanese source and English edition paragraph by paragraph. Replaced claims about Pythagoras personally founding the school, discovering/proving the theorem, originating irrational-number knowledge, and discovering string ratios with language that distinguishes later biographies and Pythagorean tradition from sparse contemporary evidence. Clarified “all is number” as attributed school thought rather than a verified personal quotation."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Aligned Pythagorean theorem, irrational number, hypotenuse, monochord, consonant interval, and Pythagorean tuning terminology. Removed self-links and linked the theorem to the localized proof collection."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the theorem equation and the isosceles right-triangle derivation of sqrt(2) across source and English. Both use a^2+b^2=c^2 and c=sqrt(1^2+1^2)=sqrt(2)≈1.41421356; word description matches the equation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the Python hypotenuse function in source and English; both return (a**2 + b**2) ** 0.5 and the fenced block is intact."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added three Stanford Encyclopedia of Philosophy references covering Pythagoras, Pythagoreanism, and the history of Western music philosophy. The theorem link targets the matching English proof page; verified localized proof pages exist for all 13 site languages."
+        }
+      },
+      "summary": "Reviewed the Japanese source and English edition; corrected unsupported historical attributions and aligned math, terminology, code, and links. Other language editions remain open.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker or subject-matter confirmation.",
+        "This record covers only the English translation. Arabic, German, Spanish, French, Hindi, Indonesian, Korean, Portuguese, Russian, Simplified Chinese, and Traditional Chinese are not yet reviewed against the current Japanese source.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/pythagoras/index.ar.md": {
+      "source": "post/pythagoras/index.md",
+      "sourceHash": "e30b386220d4f47d40e427bb67401ef727de63831d41b37a34f5f356c6d93859",
+      "translationHash": "bd31e93fab67cf7d622fa010a8c9e0b9921b7fa8d606abd331955bb15003a0aa",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared Arabic prose with the Japanese source. Recast claims about Pythagoras founding the school, personally discovering the theorem, irrational numbers, and string ratios as later reports or Pythagorean traditions where contemporary evidence is limited."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Aligned Arabic terminology for the theorem, irrational number, hypotenuse, consonant intervals, monochord, and Pythagorean tuning. Removed the self-link and used the Arabic theorem-proof page."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified both displayed relations against the Japanese source: a^2+b^2=c^2 and c=sqrt(1^2+1^2)=sqrt(2)≈1.41421356. Clarified in Arabic that the square of the hypotenuse equals the sum of the other two side squares."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Verified the Python function and return expression match the Japanese source: calculate_hypotenuse(a, b) returns (a**2 + b**2) ** 0.5."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added three scholarly references to the same Stanford Encyclopedia of Philosophy pages as the Japanese source and confirmed the Arabic theorem-proof target exists. Rendered Arabic page contains the proof link and all three references."
+        }
+      },
+      "summary": "Compared the Arabic edition with Japanese and corrected historical attributions while aligning the equations, Python example, terminology, and localized links.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker or subject-matter confirmation.",
+        "Ten other translations remain unreviewed against the current Japanese source.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/pythagoras/index.de.md": {
+      "source": "post/pythagoras/index.md",
+      "sourceHash": "e30b386220d4f47d40e427bb67401ef727de63831d41b37a34f5f356c6d93859",
+      "translationHash": "60c3e288fa9e7931529dbd0e9ffa1e139f0f4be1979022a0ca8e5f84adb4d6fd",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared German paragraphs with Japanese. Corrected firm claims about travels, founding a religious order, discovering the theorem and irrational numbers, and discovering string ratios; attributed these to later biographies or Pythagorean tradition where appropriate."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Aligned Satz des Pythagoras, irrationale Zahl, Hypotenuse, konsonante Intervalle, Monochord and pythagoreische Stimmung. Removed self-links and pointed to the German proof collection."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified a^2+b^2=c^2 and c=sqrt(1^2+1^2)=sqrt(2)≈1.41421356 against Japanese; the German verbal statement matches the equation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Verified calculate_hypotenuse(a, b) and its return value (a**2 + b**2) ** 0.5 match Japanese."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added the same three Stanford Encyclopedia of Philosophy sources as Japanese and verified/rendered the localized theorem-proof link. Isolated Hugo output has one canonical and 14 unique hreflang values."
+        }
+      },
+      "summary": "Compared German with Japanese and aligned historical claims, mathematical wording, Python example, terminology, and scholarly references.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker or subject-matter confirmation.",
+        "Nine translations remain unreviewed against the current Japanese source.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/pythagoras/index.es.md": {
+      "source": "post/pythagoras/index.md",
+      "sourceHash": "e30b386220d4f47d40e427bb67401ef727de63831d41b37a34f5f356c6d93859",
+      "translationHash": "e3e2ccf8649880c9908228b8b6133c0e139a535bc0829e7b3e949b427e1e0372",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Spanish edition with Japanese. Recast travel, school founding, theorem authorship, irrational-number secrecy, and music discoveries as later accounts or uncertain attributions rather than established personal achievements."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Aligned teorema de Pitágoras, número irracional, hipotenusa, intervalos consonantes, monocordio and afinación pitagórica. Replaced self-links with the Spanish proof collection route."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified a^2+b^2=c^2 and c=sqrt(1^2+1^2)=sqrt(2)≈1.41421356 against Japanese; the sentence correctly states the hypotenuse square equals the sum of the other side squares."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Verified the Python function signature and return expression match Japanese: calculate_hypotenuse(a, b) returns (a**2 + b**2) ** 0.5."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added the same three Stanford Encyclopedia of Philosophy references as Japanese and verified the Spanish theorem-proof link. Isolated Hugo rendering shows one canonical and 14 unique hreflang entries."
+        }
+      },
+      "summary": "Compared Spanish with the Japanese source; corrected historical overstatements and aligned math, code, terminology, and references.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker or subject-matter confirmation.",
+        "Eight translations remain unreviewed against the current Japanese source.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/pythagoras/index.fr.md": {
+      "source": "post/pythagoras/index.md",
+      "sourceHash": "e30b386220d4f47d40e427bb67401ef727de63831d41b37a34f5f356c6d93859",
+      "translationHash": "6abf1c0c2cb9ff098e94b6f8d2d92edfb747219af1da79e490ad2d49eda48e60",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared French with Japanese and qualified later biographies, attribution of the theorem, stories about irrational-number secrecy, and the personal discovery of musical ratios."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Aligned théorème de Pythagore, nombre irrationnel, hypoténuse, intervalles consonants, monocorde and accord pythagoricien. Removed self-references and used the French proof page."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified a^2+b^2=c^2 and c=sqrt(1^2+1^2)=sqrt(2)≈1.41421356; the French prose accurately states the hypotenuse square relation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Verified calculate_hypotenuse(a, b) and return (a**2 + b**2) ** 0.5 match the Japanese function."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added the three same Stanford Encyclopedia of Philosophy references as Japanese; confirmed the French proof route renders. Isolated Hugo output has one canonical and 14 unique hreflang entries."
+        }
+      },
+      "summary": "Compared French edition with Japanese, correcting historical claims and aligning math, terminology, code, and references.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker or subject-matter confirmation.",
+        "Seven translations remain unreviewed against the current Japanese source.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/pythagoras/index.hi.md": {
+      "source": "post/pythagoras/index.md",
+      "sourceHash": "e30b386220d4f47d40e427bb67401ef727de63831d41b37a34f5f356c6d93859",
+      "translationHash": "3a4ee5a683d6e305496db3d27e7b83deaa370be8e2906d36c7f72de622813f24",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared Hindi with Japanese. Replaced personal-achievement and secrecy claims with qualified language distinguishing later biographies and Pythagorean traditions from what contemporary evidence supports."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Aligned terms for पाइथागोरस प्रमेय, अपरिमेय संख्या, कर्ण, मधुर अंतराल and पाइथागोरसी स्वर-व्यवस्था; linked to the Hindi proof article."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified a^2+b^2=c^2 and c=sqrt(1^2+1^2)=sqrt(2)≈1.41421356. The Hindi verbal description matches the equation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Verified calculate_hypotenuse(a, b) and (a**2 + b**2) ** 0.5 match the source example."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added three scholarly Stanford Encyclopedia references and confirmed the Hindi proof link. Isolated Hugo rendering shows one canonical and 14 unique hreflang entries."
+        }
+      },
+      "summary": "Compared Hindi with Japanese; corrected historical claims and checked math, code, vocabulary and links.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker or subject-matter confirmation.",
+        "Six translations remain unreviewed against the current Japanese source.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/pythagoras/index.id.md": {
+      "source": "post/pythagoras/index.md",
+      "sourceHash": "e30b386220d4f47d40e427bb67401ef727de63831d41b37a34f5f356c6d93859",
+      "translationHash": "e6adcfffe4b0c9b15ba7c175222345e475e77a0c572fb7609ca0874bf093cec9",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared Indonesian with Japanese. Changed personal attributions for founding, theorem discovery, irrational-number secrecy and string-ratio discovery to qualified descriptions of later accounts and Pythagorean thought."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Aligned teorema Pythagoras, bilangan irasional, hipotenusa, interval konsonan, monokord and penyeteman Pythagorean. Replaced article self-links with the Indonesian proof page."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified a^2+b^2=c^2 and c=sqrt(1^2+1^2)=sqrt(2)≈1.41421356; Indonesian prose states the matching square relation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Verified the Indonesian Python comment and calculate_hypotenuse(a, b) function return match the source."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added three scholarly Stanford Encyclopedia references and checked the Indonesian theorem proof target. Hugo route rendered with one canonical and 14 unique hreflang entries."
+        }
+      },
+      "summary": "Compared Indonesian to Japanese and corrected historical overstatements while checking math, code, terms and scholarly/internal links.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker or subject-matter confirmation.",
+        "Five translations remain unreviewed against the current Japanese source.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/pythagoras/index.ko.md": {
+      "source": "post/pythagoras/index.md",
+      "sourceHash": "e30b386220d4f47d40e427bb67401ef727de63831d41b37a34f5f356c6d93859",
+      "translationHash": "374f69860e5eeb05be8e3e51ecdb212b772ce41fd82eea70713d41ef1056abe5",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared Korean text to Japanese, qualifying accounts of travel, school founding, theorem authorship, discovery/secrecy of irrational numbers, and string ratios as later reports or uncertain attributions."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Aligned 피타고라스 정리, 무리수, 빗변, 협화음, 단현악기 and 피타고라스 음률. Removed self-links and linked the Korean proof article."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified a^2+b^2=c^2 and c=sqrt(1^2+1^2)=sqrt(2)≈1.41421356; Korean prose expresses the correct square relation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Verified calculate_hypotenuse(a, b) returns (a**2 + b**2) ** 0.5, matching the source."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added the same three Stanford Encyclopedia references as Japanese and verified Korean proof route. Isolated Hugo page renders with one canonical and 14 unique hreflang entries."
+        }
+      },
+      "summary": "Compared Korean with Japanese; corrected historical claims and checked math, code, terminology and links.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker or subject-matter confirmation.",
+        "Four translations remain unreviewed against the current Japanese source.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/pythagoras/index.pt.md": {
+      "source": "post/pythagoras/index.md",
+      "sourceHash": "e30b386220d4f47d40e427bb67401ef727de63831d41b37a34f5f356c6d93859",
+      "translationHash": "eff605f917ab63fc02158d114fa2a73e36fde7fb99013cfe58078e99c3c1a3b0",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared Portuguese with Japanese. Revised accounts of travel, Pythagoras founding the order, authorship of the theorem, irrational-number secrecy, and music ratios to distinguish later traditions from established facts."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Aligned teorema de Pitágoras, número irracional, hipotenusa, intervalos consonantes, monocórdio and afinação pitagórica. Used localized proof article link."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified the theorem and sqrt(2) derivation against Japanese; Portuguese prose correctly states the hypotenuse-square relation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Verified calculate_hypotenuse(a, b) and return (a**2 + b**2) ** 0.5 match the Japanese snippet."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added three scholarly Stanford Encyclopedia references and confirmed the localized theorem proof target. Hugo output has one canonical, 14 unique hreflang values and the proof link."
+        }
+      },
+      "summary": "Compared Portuguese edition with Japanese and corrected historical overstatements while aligning math, code, terminology and links.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker or subject-matter confirmation.",
+        "Three translations remain unreviewed against the current Japanese source.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/pythagoras/index.ru.md": {
+      "source": "post/pythagoras/index.md",
+      "sourceHash": "e30b386220d4f47d40e427bb67401ef727de63831d41b37a34f5f356c6d93859",
+      "translationHash": "fdf9c2ea1e91060b7af936559a39c831a7a3dde93decd95afb8ac1d135ac6f0a",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared Russian with Japanese and qualified biographies about travel/community, theorem authorship, irrational-number secrecy, and music-ratio discovery as later or uncertain traditions."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Aligned теорема Пифагора, иррациональное число, гипотенуза, консонантные интервалы, монохорд and пифагорейский строй. Linked to localized proof article."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified a^2+b^2=c^2 and c=sqrt(1^2+1^2)=sqrt(2)≈1.41421356; Russian verbal statement matches."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Verified the Python function calculates the same hypotenuse expression as the Japanese source."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added three same Stanford Encyclopedia sources and verified the Russian proof route. Isolated Hugo page has one canonical and 14 unique hreflang entries."
+        }
+      },
+      "summary": "Compared Russian to Japanese, corrected historical attributions and checked mathematical content, code, terminology and links.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker or subject-matter confirmation.",
+        "Two Chinese translations remain unreviewed against the current Japanese source.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/pythagoras/index.zh-cn.md": {
+      "source": "post/pythagoras/index.md",
+      "sourceHash": "e30b386220d4f47d40e427bb67401ef727de63831d41b37a34f5f356c6d93859",
+      "translationHash": "959b78396984c84a986ac1c8e76f7d0002b1d08dfd8dc5533a419da16e2e2a67",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared Simplified Chinese with Japanese. Replaced claims about personal discovery, a uniform religious order, and secrecy with later traditions and explicit limits of contemporary evidence."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Aligned 毕达哥拉斯定理, 无理数, 斜边, 协和音程, 单弦琴 and 毕达哥拉斯音律. Removed self-referential links and used Simplified Chinese proof page."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified a^2+b^2=c^2 and c=sqrt(1^2+1^2)=sqrt(2)≈1.41421356; the Chinese sentence accurately states the hypotenuse square relation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Verified Python function name and return expression match Japanese."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added the three Stanford Encyclopedia references and verified the Simplified Chinese theorem-proof route. Hugo output has one canonical and 14 unique hreflang values."
+        }
+      },
+      "summary": "Compared Simplified Chinese to Japanese, correcting historical attributions and aligning math, code, vocabulary, and links.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker or subject-matter confirmation.",
+        "Traditional Chinese remains unreviewed against the current Japanese source.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/pythagoras/index.zh-tw.md": {
+      "source": "post/pythagoras/index.md",
+      "sourceHash": "e30b386220d4f47d40e427bb67401ef727de63831d41b37a34f5f356c6d93859",
+      "translationHash": "cc4906092588e4fad6bef2b798532e11216735c92f7932de1e50b906e5907ed1",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared Traditional Chinese with Japanese. Qualified biographies of travel/community, authorship of the theorem, irrational-number secrecy, and personal discovery of string ratios as later traditions or claims not established by contemporary evidence."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Aligned 畢達哥拉斯定理, 無理數, 斜邊, 協和音程, 單弦琴 and 畢達哥拉斯音律. Removed self-links and used the Traditional Chinese proof article."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified a^2+b^2=c^2 and c=sqrt(1^2+1^2)=sqrt(2)≈1.41421356. Traditional Chinese prose correctly states the hypotenuse-square relation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Verified calculate_hypotenuse(a, b) returns (a**2 + b**2) ** 0.5, matching the Japanese code."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added the same three Stanford Encyclopedia references and verified the Traditional Chinese theorem-proof route. Isolated Hugo output has one canonical and 14 unique hreflang entries."
+        }
+      },
+      "summary": "Compared Traditional Chinese with Japanese and checked historical claims, terminology, equations, code, and corresponding localized links.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker or subject-matter confirmation.",
+        "All available translations for this bundle have now been checked against the current source.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    }
+  }
+}

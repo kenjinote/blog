@@ -1,0 +1,458 @@
+{
+  "version": 1,
+  "slug": "cryptocurrency-and-bitcoin",
+  "reviewer": "Codex (AI)",
+  "reviewerKind": "ai",
+  "reviewedAt": "2026-12-01",
+  "source": "post/cryptocurrency-and-bitcoin/index.md",
+  "sourceHash": "33d1209630c5dece04803ecf5c020c5e1f85e54a3bf02b2f5b5b5eb3deb34a65",
+  "comparisonBase": {
+    "japanese": "post/cryptocurrency-and-bitcoin/index.md",
+    "japaneseHash": "33d1209630c5dece04803ecf5c020c5e1f85e54a3bf02b2f5b5b5eb3deb34a65",
+    "english": "post/cryptocurrency-and-bitcoin/index.en.md",
+    "englishHash": "a13c82f3141beb747fa729df0a30e45d78c8f4f78ba91f07a320d1d7a9d34d18"
+  },
+  "scope": [
+    "meaning",
+    "terminology",
+    "mathematics",
+    "code and diagrams",
+    "links"
+  ],
+  "reviews": {
+    "post/cryptocurrency-and-bitcoin/index.ar.md": {
+      "translationHash": "051d686b2273eedb325d1920563be83f6bbab9292beb514a327284a38027ee73",
+      "reviewedAt": "2026-12-01",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "العربية راجعت من المقدمة إلى الخلاصة والملحق مقابل المصدر الياباني والمرجع الإنجليزي. عُدّلت ادعاءات اللامركزية والثقة، وصف ورقة بيتكوين وكتلة التكوين، ميركل وUTXO والخصوصية وLightning وPoS والكمّ والعقد وانتشار المعاملات والحوافز. 原文と英語版の更新後に再照合し、Nonceの幅、ECDLPの説明、PoW比較、取引伝播、Ethereum Yellow Paperの説明も一致させた。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "طوبقت مصطلحات Hash256 وHash160 وأنواع المخرجات وECDLP وECDSA وnonce وSchnorr/Taproot وUTXO وSPV وpruning والعمل التراكمي ومعدل الرسوم."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "رُوجعت معادلات secp256k1 وK=kG وECDSA واحتمال إثبات العمل ومقارنة الهدف وضبط الفترة، ومعادلة المدخلات/المخرجات/الرسوم. يتضمن الملف 6 كتل عرض رياضيًا."
+        },
+        "code": {
+          "status": "checked",
+          "note": "لا توجد أمثلة شيفرة قابلة للتنفيذ. روجعت الرسوم الثلاثة بصيغة Mermaid من حيث التسميات والعلاقات وبنية الكتل؛ لم يُشغّل عارض Mermaid."
+        },
+        "links": {
+          "status": "checked",
+          "note": "فُحصت روابط Kenji الداخلية مقابل المقالات المنشورة ونسخ العربية المتاحة. فُتحت مراجع Bitcoin Developer Guide وBitcoin Core وBIP 32/141/340/341 وتأكدت صفحاتها الرسمية؛ لا يشمل ذلك اختبار كل رابط داخلي على الموقع المنشور."
+        }
+      },
+      "source": "post/cryptocurrency-and-bitcoin/index.md",
+      "sourceHash": "33d1209630c5dece04803ecf5c020c5e1f85e54a3bf02b2f5b5b5eb3deb34a65",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "راجعت النسخة العربية كاملة مقابل المصدر الياباني والمرجع الإنجليزي المحدث، وصححت الأخطاء الفنية والعبارات المبالغ فيها وراجعت المصطلحات والمعادلات والرسوم والروابط.",
+      "limitations": [
+        "المراجعة بالذكاء الاصطناعي؛ لم يراجعها متحدث أصلي بالعربية.",
+        "لم يجر اختبار الرسم الفعلي أو البناء أو العرض بعد النشر."
+      ]
+    },
+    "post/cryptocurrency-and-bitcoin/index.en.md": {
+      "translationHash": "a13c82f3141beb747fa729df0a30e45d78c8f4f78ba91f07a320d1d7a9d34d18",
+      "reviewedAt": "2026-12-01",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "英語版を冒頭から結論・付録まで日本語原文とアラビア語版を参照して全文確認。中央集権性、Genesis Blockの意図、PoW/累積作業量、UTXO/プライバシー、Lightning、ノード、Coinbase報酬、インセンティブ、結論の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Hash256/Hash160、P2PKH/SegWit/Taproot、ECDLP/ECDSA/Schnorr、UTXO/SPV、累積作業量、fee rate、pruningを確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "secp256k1のpと秘密鍵範囲、K=kG、ECDSA式、PoWターゲット比較・成功確率、retarget clamp式、通常取引の入力/出力/手数料式を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。3つのMermaid図のフェンス、ラベル、関係を静的に確認。実描画は未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "内部リンクが存在する記事と言語版に対応することを静的検査。Bitcoin Developer Guide、Bitcoin Core、BIP 32/141/340/341の公式ページを開いて参照とリンクを確認。全URLの公開環境HTTP到達性確認ではない。"
+        }
+      },
+      "source": "post/cryptocurrency-and-bitcoin/index.md",
+      "sourceHash": "33d1209630c5dece04803ecf5c020c5e1f85e54a3bf02b2f5b5b5eb3deb34a65",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Reviewed the full English translation against the Japanese source and updated reference version, correcting factual errors and overclaims and checking terminology, equations, diagrams, and links.",
+      "limitations": [
+        "AI review; no native English proofreader has confirmed the text.",
+        "Rendered diagrams, site build, and post-publication display have not been checked."
+      ]
+    },
+    "post/cryptocurrency-and-bitcoin/index.de.md": {
+      "source": "post/cryptocurrency-and-bitcoin/index.md",
+      "sourceHash": "33d1209630c5dece04803ecf5c020c5e1f85e54a3bf02b2f5b5b5eb3deb34a65",
+      "translationHash": "7675d894276bb930998bc66968544ad46d1135b4c50ad6fbeecd06ac124a267e",
+      "reviewedAt": "2026-12-01",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "ドイツ語版を日本語原文と更新済み英語参照版に全文照合。意味・用語・数式・図・リンクを確認し、確認できた技術的誤りと過剰な断定を修正した。",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "導入から結論・付録まで全文を比較。PoWの説明、Genesis Blockの意図、累積作業量、UTXO、Lightning、ノード、Coinbase報酬、51%攻撃、量子リスク、Ethereum Yellow Paperの説明を確認・修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Hash256/Hash160、P2PKH/SegWit/Taproot、secp256k1/ECDLP/ECDSA/Schnorr、Nonce、UTXO/SPV、累積作業量、手数料率を確認。ドイツ語の暗号用語・綴りも修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "secp256k1の曲線・素数・部分群位数、K=kG、ECDSA、PoWターゲットと成功確率、難易度調整範囲、通常取引の入出力・手数料式を確認。数式6ブロック。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行可能コード例はない。3つのMermaid図の構造・ラベルと数式フェンスを静的確認。Mermaidの描画・ビルドは未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ドイツ語記事内のkenji.blog内部リンクの公開先記事またはドイツ語版ファイルを検査し、欠落0件。Bitcoin Developer Guide、Bitcoin Core、BIP 32/141/340/341の公式参照先を照合。公開環境での全URL到達性は未確認。"
+        }
+      },
+      "limitations": [
+        "校閲者はAI。ドイツ語ネイティブ話者による確認は未実施。",
+        "Mermaidの実描画、サイトビルド、公開後表示は未実施。",
+        "Bitcoin記事の残る9翻訳は未確認。"
+      ]
+    },
+    "post/cryptocurrency-and-bitcoin/index.es.md": {
+      "source": "post/cryptocurrency-and-bitcoin/index.md",
+      "sourceHash": "33d1209630c5dece04803ecf5c020c5e1f85e54a3bf02b2f5b5b5eb3deb34a65",
+      "translationHash": "e322d6801f3b33bd669f8d815f559d54480220f7ca41ff59128443efa3f551bb",
+      "reviewedAt": "2026-12-01",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Se revisó de principio a fin la traducción española frente al original japonés y la versión inglesa actualizada. Se corrigieron errores técnicos y afirmaciones excesivas; se comprobaron términos, ecuaciones, diagramas y enlaces.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Se compararon introducción, historia, fundamentos, consenso, transacciones, escalabilidad, seguridad cuántica, red, incentivos, conclusión y apéndice. Se corrigieron afirmaciones sobre centralización, génesis, PoW, UTXO, Lightning, SPV, propagación, recompensas, ataque del 51% y alcance de Ethereum."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Se revisaron Hash256/Hash160, P2PKH/SegWit/Taproot, secp256k1/ECDLP/ECDSA/Schnorr, nonce, UTXO/SPV, trabajo acumulado, tasas de comisión y poda."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Se comprobaron la curva secp256k1 y su subgrupo, K=kG, ECDSA, comparación y probabilidad del objetivo PoW, límites del ajuste de dificultad y ecuación de entradas/salidas/comisión para transacciones ordinarias. Hay 6 bloques de fórmulas."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No hay ejemplos de código ejecutable. Se revisaron estáticamente la estructura y las etiquetas de los 3 diagramas Mermaid; no se ejecutó el renderizador."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Se verificó que los enlaces internos a kenji.blog apunten a artículos publicados o a una traducción española disponible; no hubo destinos locales ausentes. Se contrastaron las referencias oficiales Bitcoin Developer Guide, Bitcoin Core y BIP 32/141/340/341. No se comprobó por HTTP la disponibilidad pública de todas las URL."
+        }
+      },
+      "limitations": [
+        "Revisión realizada por IA; no la ha confirmado un corrector nativo de español.",
+        "No se han renderizado los diagramas Mermaid ni se han comprobado la compilación del sitio o su visualización tras la publicación.",
+        "Las otras ocho traducciones del artículo siguen sin revisar."
+      ]
+    },
+    "post/cryptocurrency-and-bitcoin/index.fr.md": {
+      "source": "post/cryptocurrency-and-bitcoin/index.md",
+      "sourceHash": "33d1209630c5dece04803ecf5c020c5e1f85e54a3bf02b2f5b5b5eb3deb34a65",
+      "translationHash": "d057042b5cff8e2492cb4f8c760959e3ab6c105f8ca4ac8c2cf4bd28dec55e07",
+      "reviewedAt": "2026-12-01",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "La traduction française a été relue intégralement à partir de la source japonaise et de la référence anglaise mise à jour. Les erreurs factuelles et affirmations excessives ont été corrigées ; terminologie, équations, schémas et liens ont été vérifiés.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Comparaison complète de l’introduction à l’annexe. Corrections relatives à la centralisation, au bloc Genesis, au PoW et au travail cumulé, aux UTXO, à Lightning, au SPV, à la propagation, aux récompenses, aux attaques à 51 % et à la portée du Yellow Paper d’Ethereum."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Vérification de Hash256/Hash160, P2PKH/SegWit/Taproot, secp256k1/ECDLP/ECDSA/Schnorr, nonce, UTXO/SPV, travail cumulé, taux de frais et élagage."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Vérification de secp256k1 et de son sous-groupe, K=kG, ECDSA, comparaison et probabilité de la cible PoW, limites d’ajustement de difficulté et équation entrées/sorties/frais pour une transaction ordinaire. Six blocs de formules."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Aucun exemple de code exécutable. Vérification statique de la structure et des libellés des trois diagrammes Mermaid ; le rendu n’a pas été exécuté."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Vérification des liens internes kenji.blog vers des articles publiés ou une version française existante ; aucune destination locale manquante. Références officielles Bitcoin Developer Guide, Bitcoin Core et BIP 32/141/340/341 contrôlées. Disponibilité HTTP de toutes les URL sur le site publié non vérifiée."
+        }
+      },
+      "limitations": [
+        "Relecture effectuée par IA ; aucun relecteur natif francophone ne l’a confirmée.",
+        "Rendu Mermaid, compilation du site et affichage après publication non vérifiés.",
+        "Les sept autres traductions de cet article restent à relire."
+      ]
+    },
+    "post/cryptocurrency-and-bitcoin/index.hi.md": {
+      "source": "post/cryptocurrency-and-bitcoin/index.md",
+      "sourceHash": "33d1209630c5dece04803ecf5c020c5e1f85e54a3bf02b2f5b5b5eb3deb34a65",
+      "translationHash": "527eb47298c554a07f648ca65d8e492a28df798bb96cfc61e514047c1a7f88bc",
+      "reviewedAt": "2026-12-01",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "हिंदी अनुवाद को जापानी मूल और अद्यतन अंग्रेज़ी संदर्भ से शुरू से अंत तक मिलाया। तकनीकी त्रुटियाँ और अतिरंजित दावे सुधारे तथा शब्दावली, समीकरण, आरेख और लिंक जाँचे।",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "भूमिका से परिशिष्ट तक तुलना की। केंद्रीकरण, जेनेसिस ब्लॉक, PoW, UTXO, Lightning, SPV, क्वांटम जोखिम, नोड, प्रसार, पुरस्कार और Ethereum Yellow Paper के दायरे से जुड़े कथन सुधारे।"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Hash256/Hash160, P2PKH/SegWit/Taproot, secp256k1/ECDLP/ECDSA/Schnorr, nonce, UTXO/SPV, संचयी कार्य, शुल्क-दर और pruning की शब्दावली जाँची।"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "secp256k1 उपसमूह, K=kG, ECDSA, PoW लक्ष्य तुलना और सफलता-सम्भावना, कठिनाई समायोजन सीमा तथा सामान्य लेन-देन के इनपुट/आउटपुट/शुल्क समीकरण जाँचे। 6 प्रदर्शित समीकरण-ब्लॉक हैं।"
+        },
+        "code": {
+          "status": "checked",
+          "note": "चलने योग्य कोड उदाहरण नहीं हैं। तीनों Mermaid आरेखों की संरचना और लेबल तथा गणितीय फेंस स्थिर रूप से जाँचे; Mermaid रेंडर नहीं चलाया।"
+        },
+        "links": {
+          "status": "checked",
+          "note": "हिंदी kenji.blog आंतरिक लिंक के प्रकाशित लेख या हिंदी संस्करण की उपलब्धता जाँची; अनुपलब्ध स्थानीय लक्ष्य शून्य। आधिकारिक Bitcoin Developer Guide, Bitcoin Core तथा BIP 32/141/340/341 संदर्भ मिलाए। प्रकाशित साइट पर सभी URL की HTTP पहुँच नहीं जाँची।"
+        }
+      },
+      "limitations": [
+        "यह AI समीक्षा है; हिंदी के मूल वक्ता ने पुष्टि नहीं की।",
+        "Mermaid रेंडर, साइट बिल्ड और प्रकाशित पृष्ठ का परीक्षण नहीं हुआ।",
+        "इस लेख के अन्य छह अनुवाद अभी समीक्षा के बिना हैं।"
+      ]
+    },
+    "post/cryptocurrency-and-bitcoin/index.id.md": {
+      "source": "post/cryptocurrency-and-bitcoin/index.md",
+      "sourceHash": "33d1209630c5dece04803ecf5c020c5e1f85e54a3bf02b2f5b5b5eb3deb34a65",
+      "translationHash": "de543f8a316df969461bcfc0c2f77cea51d9aa8ab9169e47c2a6691180cf97a1",
+      "reviewedAt": "2026-12-01",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Terjemahan bahasa Indonesia diperiksa penuh terhadap sumber bahasa Jepang dan referensi bahasa Inggris yang telah diperbarui. Kesalahan teknis dan klaim berlebihan diperbaiki; istilah, persamaan, diagram, dan tautan diperiksa.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Dibandingkan dari pendahuluan sampai lampiran. Diperbaiki uraian tentang sentralisasi, blok genesis, PoW, UTXO, Lightning, SPV, risiko kuantum, node, propagasi transaksi, insentif, dan cakupan Yellow Paper Ethereum."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Diperiksa Hash256/Hash160, P2PKH/SegWit/Taproot, secp256k1/ECDLP/ECDSA/Schnorr, nonce, UTXO/SPV, kerja kumulatif, fee rate, dan pruning."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Diperiksa subgrup secp256k1, K=kG, ECDSA, perbandingan dan peluang target PoW, batas penyesuaian kesulitan, serta persamaan input/output/biaya untuk transaksi biasa. Ada 6 blok rumus."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Tidak ada contoh kode yang dapat dijalankan. Struktur dan label tiga diagram Mermaid serta pagar matematika diperiksa secara statis; renderer tidak dijalankan."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Diperiksa apakah tautan internal kenji.blog menuju artikel terbit atau berkas bahasa Indonesia yang tersedia; tidak ditemukan target lokal yang hilang. Referensi resmi Bitcoin Developer Guide, Bitcoin Core, dan BIP 32/141/340/341 dicocokkan. Ketersediaan HTTP seluruh URL pada situs terbit tidak diuji."
+        }
+      },
+      "limitations": [
+        "Ini adalah tinjauan AI; penutur asli bahasa Indonesia belum memeriksa hasilnya.",
+        "Render Mermaid, build situs, dan tampilan setelah publikasi belum diperiksa.",
+        "Lima terjemahan lain dalam artikel ini belum ditinjau."
+      ]
+    },
+    "post/cryptocurrency-and-bitcoin/index.ko.md": {
+      "source": "post/cryptocurrency-and-bitcoin/index.md",
+      "sourceHash": "33d1209630c5dece04803ecf5c020c5e1f85e54a3bf02b2f5b5b5eb3deb34a65",
+      "translationHash": "627e7f4d3926a2dbe357b4c50d2f8cca792c00a642805a742a7928d520022464",
+      "reviewedAt": "2026-12-01",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "한국어 번역 전체를 일본어 원문과 갱신된 영어 참고본에 대조했습니다. 기술적 오류와 과장 표현을 고치고 용어, 수식, 도표, 링크를 확인했습니다.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "서론부터 부록까지 비교했습니다. 중앙화, 제네시스 블록, 작업증명, UTXO, Lightning, SPV, 양자 위험, 노드, 트랜잭션 전파, 보상, 인센티브, Ethereum Yellow Paper 설명을 수정했습니다."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Hash256/Hash160, P2PKH/SegWit/Taproot, secp256k1/ECDLP/ECDSA/Schnorr, nonce, UTXO/SPV, 누적 작업량, 수수료율, pruning 용어를 확인했습니다."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "secp256k1 부분군, K=kG, ECDSA, 작업증명 타겟 비교와 성공 확률, 난이도 조정 한도, 일반 트랜잭션의 입력/출력/수수료 등식을 확인했습니다. 표시 수식 6블록입니다."
+        },
+        "code": {
+          "status": "checked",
+          "note": "실행 가능한 코드 예제는 없습니다. Mermaid 다이어그램 3개의 구조와 라벨 및 수식 펜스를 정적으로 확인했으며 실제 렌더링은 하지 않았습니다."
+        },
+        "links": {
+          "status": "checked",
+          "note": "한국어 kenji.blog 내부 링크의 게시 기사 또는 한국어 번역 파일 존재를 확인해 누락된 로컬 대상이 없었습니다. Bitcoin Developer Guide, Bitcoin Core, BIP 32/141/340/341 공식 참조를 확인했습니다. 공개 사이트의 전체 URL HTTP 도달 검사는 하지 않았습니다."
+        }
+      },
+      "limitations": [
+        "AI가 교정했으며 한국어 원어민 검토자는 확인하지 않았습니다.",
+        "Mermaid 렌더링, 사이트 빌드, 게시 후 표시 확인은 하지 않았습니다.",
+        "이 글의 나머지 4개 번역은 아직 검토 전입니다."
+      ]
+    },
+    "post/cryptocurrency-and-bitcoin/index.pt.md": {
+      "source": "post/cryptocurrency-and-bitcoin/index.md",
+      "sourceHash": "33d1209630c5dece04803ecf5c020c5e1f85e54a3bf02b2f5b5b5eb3deb34a65",
+      "translationHash": "8b8464f0b12d76081c7206021dc845de09f51ab7e68af80e23f8d4e5d55a5b28",
+      "reviewedAt": "2026-12-01",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "A tradução em português foi comparada integralmente com o original japonês e a referência inglesa atualizada. Corrigi erros técnicos e afirmações excessivas e conferi terminologia, equações, diagramas e links.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Comparação completa da introdução ao apêndice. Foram corrigidas afirmações sobre centralização, bloco Genesis, PoW e trabalho acumulado, UTXO, Lightning, SPV, risco quântico, propagação, recompensas, incentivos e o escopo do Yellow Paper do Ethereum."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Verificados Hash256/Hash160, P2PKH/SegWit/Taproot, secp256k1/ECDLP/ECDSA/Schnorr, nonce, UTXO/SPV, trabalho acumulado, taxa de comissão e pruning."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Conferidos o subgrupo secp256k1, K=kG, ECDSA, comparação e probabilidade do alvo PoW, limites de ajuste da dificuldade e equação de entradas/saídas/taxa para uma transação comum. Há 6 blocos de fórmulas."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Não há exemplos de código executável. A estrutura e os rótulos dos 3 diagramas Mermaid e as cercas matemáticas foram verificados estaticamente; não executei o renderizador."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verificada a existência dos artigos publicados ou traduções portuguesas apontados pelos links internos kenji.blog; não há destinos locais ausentes. Conferidas as referências oficiais Bitcoin Developer Guide, Bitcoin Core e BIP 32/141/340/341. Não foi testado por HTTP o acesso a todas as URLs no site publicado."
+        }
+      },
+      "limitations": [
+        "Revisão feita por IA; ainda não foi confirmada por um revisor nativo de português.",
+        "Renderização Mermaid, build do site e visualização pós-publicação não foram verificados.",
+        "As três outras traduções deste artigo ainda não foram revisadas."
+      ]
+    },
+    "post/cryptocurrency-and-bitcoin/index.ru.md": {
+      "source": "post/cryptocurrency-and-bitcoin/index.md",
+      "sourceHash": "33d1209630c5dece04803ecf5c020c5e1f85e54a3bf02b2f5b5b5eb3deb34a65",
+      "translationHash": "97d784089704b4113e3f6fb0c59e4624e0b36e76d0b7ce425bd1fcdd1418a0b5",
+      "reviewedAt": "2026-12-01",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Русский перевод полностью сопоставлен с японским оригиналом и обновленной английской справочной версией. Исправлены технические ошибки и чрезмерные утверждения; проверены термины, уравнения, диаграммы и ссылки.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Сопоставлен весь текст от введения до приложения. Исправлены утверждения о централизации, Genesis-блоке, PoW и накопленной работе, UTXO, Lightning, SPV, квантовом риске, узлах, распространении транзакций, вознаграждениях, стимулах и назначении Yellow Paper Ethereum."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Проверены Hash256/Hash160, P2PKH/SegWit/Taproot, secp256k1/ECDLP/ECDSA/Schnorr, nonce, UTXO/SPV, накопленная работа, ставка комиссии и pruning."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Проверены подгруппа secp256k1, K=kG, ECDSA, сравнение и вероятность цели PoW, пределы корректировки сложности и равенство входов/выходов/комиссии для обычной транзакции. Шесть блоков формул."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Исполняемых примеров кода нет. Статически проверены структура и подписи трех диаграмм Mermaid и математические блоки; рендерер Mermaid не запускался."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Проверено наличие опубликованных статей или русских переводов для внутренних ссылок kenji.blog; отсутствующих локальных целей нет. Сверены официальные ссылки Bitcoin Developer Guide, Bitcoin Core и BIP 32/141/340/341. HTTP-доступность всех URL на опубликованном сайте не тестировалась."
+        }
+      },
+      "limitations": [
+        "Проверка выполнена ИИ; носитель русского языка не подтверждал текст.",
+        "Рендеринг Mermaid, сборка сайта и отображение после публикации не проверялись.",
+        "Два других перевода этой статьи еще не проверены."
+      ]
+    },
+    "post/cryptocurrency-and-bitcoin/index.zh-cn.md": {
+      "source": "post/cryptocurrency-and-bitcoin/index.md",
+      "sourceHash": "33d1209630c5dece04803ecf5c020c5e1f85e54a3bf02b2f5b5b5eb3deb34a65",
+      "translationHash": "83313b35685773ea1a78862d1c6c0f5c7f35d7297744a2a9ded9aae2ddcd823e",
+      "reviewedAt": "2026-12-01",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "简体中文译文从引言至附录与日文原文及更新后的英文参考版逐段核对。修正历史、密码学、共识、交易、网络与奖励等处的技术错误和过度断言。",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "核对 crypto-assets、Hash256/Hash160、P2PKH/SegWit/Taproot、secp256k1/ECDLP/ECDSA/Schnorr、nonce、UTXO/SPV、累计工作量、修剪和手续费率。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "核对 secp256k1、私钥范围、K=kG、ECDSA、PoW目标比较与近似成功概率、难度调整范围和普通交易输入/输出/手续费等式；6个展示公式块。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "无可执行代码。静态检查3个Mermaid图的围栏、标签、关系和数学围栏；未运行Mermaid渲染器。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "静态检查简体中文内部文章链接，共8种路由，均有对应文章或语言回退；核对Bitcoin Developer Guide、Bitcoin Core与BIP 32/141/340/341官方引用。未HTTP检查所有公开URL。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "静态检查简体中文内部文章链接，共8种路由，均有对应文章或语言回退；核对Bitcoin Developer Guide、Bitcoin Core与BIP 32/141/340/341官方引用。未HTTP检查所有公开URL。"
+        }
+      },
+      "limitations": [
+        "简体中文版由AI校阅，未经母语校对者确认。未执行Mermaid渲染、网站构建或发布后检查。"
+      ]
+    },
+    "post/cryptocurrency-and-bitcoin/index.zh-tw.md": {
+      "source": "post/cryptocurrency-and-bitcoin/index.md",
+      "sourceHash": "33d1209630c5dece04803ecf5c020c5e1f85e54a3bf02b2f5b5b5eb3deb34a65",
+      "translationHash": "fcb7474bac886b72c774763c18945348a9b9b7aeb7c84a422f9edc14ae64cadf",
+      "reviewedAt": "2026-12-01",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "繁體中文譯文從引言至附錄與日文原文及更新後的英文參考版逐段核對。修正歷史、密碼學、共識、交易、網路與獎勵等處的技術錯誤和過度斷言。",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "核對 crypto-assets、Hash256/Hash160、P2PKH/SegWit/Taproot、secp256k1/ECDLP/ECDSA/Schnorr、nonce、UTXO/SPV、累積工作量、修剪與手續費率。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "核對 secp256k1、私有金鑰範圍、K=kG、ECDSA、PoW 目標比較與近似成功機率、難度調整範圍及一般交易輸入/輸出/手續費等式；6個展示公式區塊。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "沒有可執行程式碼。靜態檢查3個Mermaid圖的圍欄、標籤、關係與數學圍欄；未執行Mermaid渲染器。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "靜態檢查繁體中文內部文章連結，共8種路徑，均有對應文章或語言回退；核對Bitcoin Developer Guide、Bitcoin Core及BIP 32/141/340/341官方引用。未HTTP檢查所有公開URL。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "靜態檢查繁體中文內部文章連結，共8種路徑，均有對應文章或語言回退；核對Bitcoin Developer Guide、Bitcoin Core及BIP 32/141/340/341官方引用。未HTTP檢查所有公開URL。"
+        }
+      },
+      "limitations": [
+        "繁體中文版由AI校閱，未經母語校對者確認。未執行Mermaid渲染、網站建置或發布後檢查。"
+      ]
+    }
+  },
+  "remaining": [
+    "Mermaidの実描画、最終サイトビルド、公開後表示は未実施。",
+    "サイト全記事の翻訳校閲と総合検査・公開後確認は本記事の範囲外で、引き続き進める。"
+  ],
+  "limitations": [
+    "校閲者はAI。各言語のネイティブ話者確認、Mermaid実描画、公開環境での全URL到達性確認、最終ビルドと公開後表示は未実施。",
+    "本記事の12翻訳は日本語原文と更新済み英語参照版に全文照合済み。"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "article": "post/extended-mind-thesis-clark-chalmers-active-externalism-cognitive-science/index.ja.md",
+  "reviews": {
+    "post/extended-mind-thesis-clark-chalmers-active-externalism-cognitive-science/index.zh-cn.md": {
+      "reviewKind": "ai",
+      "source": "post/extended-mind-thesis-clark-chalmers-active-externalism-cognitive-science/index.ja.md",
+      "sourceHash": "a4aa9cbb6283086abe054e590cf91bfd1b5832bc4d3a4123aa0e3e97d40cc01c",
+      "translationHash": "a17e69e8ce68dbd881c3bc56a426e7ea7165e992bbe6179d619748bd61bd78bb",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "简体中文短篇全文与日文原文对应论点逐项核对。修正了过强的本体论断言、英格记忆的神经定位、奥托病情程度、对等原则的作者归属、“完全同构/证明”等过度表述、法律含义和波次分类的确定性。短篇未涵盖的原文内容不视为已校阅。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "核对并修正 Parity Principle 的归属、Clark & Chalmers 四项特征的描述、Adams/Aizawa 的认知标志、Rupert 的 HEMC 与 Sterelny 的认知脚手架之区别；删除误称的“胶水与信任标准”，并将心理学规律示例对齐原文。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "核对变分自由能恒等式、符号和上界说明；公式标注为自由能框架中的恒等式，而非 Clark & Chalmers 1998 年论文中的公式。未发现需要改动的数学内容。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "没有可执行代码。检查了两幅 Mermaid 图的标签、人物关系与论点流程，并移除了把英格记忆定位于海马/新皮层的错误。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "已核对七项参考资料的作者、标题、年份和链接目标；将旧 Wiley 商品页替换为官方 Wiley Online Books 页面。Riley、Clark & Chalmers、Wiley、Kirsh & Maglio、Sterelny 和 Gallagher 页面均可打开；Rupert DOI 无法直接加载，但已通过学术书目资料核对论文与 DOI。生成网页后的链接点击仍待检查。"
+        }
+      },
+      "summary": "AI 校阅后修正了过度断言、误归属、神经记忆定位、病情无据限定、认知规律示例和理论分类，并补上 Adams 与 Aizawa 的著作。检查了短篇全文、两个 Mermaid 图、自由能公式和七项参考资料。",
+      "limitations": [
+        "简体中文版本是日文原文的浓缩摘要；未收录章节和观点不属于本次校阅范围，不能据此视为全文翻译已完成。",
+        "校阅者为 AI；没有简体中文母语编辑的复核。",
+        "尚未检查生成后网页中的图表渲染、链接点击、站点构建及发布后的页面。",
+        "Rupert DOI did not load directly; academic catalog records confirmed its bibliographic data and DOI. Native-speaker review and rendered-page/link checks remain pending."
+      ]
+    }
+  }
+}

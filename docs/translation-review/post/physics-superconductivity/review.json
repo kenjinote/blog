@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/physics-superconductivity/index.ar.md": {
+      "source": "post/physics-superconductivity/index.md",
+      "sourceHash": "699458407dc294d3a60a8647ec9da656556283348678033bfe006cda5afc9ca1",
+      "translationHash": "403f3c3a21a74f7ae04056089e745f4548c5d87438ef1efc5c939855d1965d02",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の発見史、BCS理論、高温超伝導、鉄道、MRI、加速器、量子計算の説明を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "マイスナー効果、第二種超伝導体、ロンドン侵入長、クーパー対、ジョセフソン接合を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "ロンドン方程式、平面境界での磁場減衰、典型的な対の状態を3式で照合。93 Kと77 Kの比較を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。Mermaid図と3式を13版でHugoとEdgeにより検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ノーベル賞、JR東海、CERNの資料5 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "磁束排除の条件、第二種の渦、冷却と交流損失、量子計算の優位性の条件、常圧室温超伝導の未確立を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と物性物理の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/physics-superconductivity/index.de.md": {
+      "source": "post/physics-superconductivity/index.md",
+      "sourceHash": "699458407dc294d3a60a8647ec9da656556283348678033bfe006cda5afc9ca1",
+      "translationHash": "fce1bae06a30041cc89b21ba264e40dec593fd84ed9c700c846840e534e188bc",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の発見史、BCS理論、高温超伝導、鉄道、MRI、加速器、量子計算の説明を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "マイスナー効果、第二種超伝導体、ロンドン侵入長、クーパー対、ジョセフソン接合を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "ロンドン方程式、平面境界での磁場減衰、典型的な対の状態を3式で照合。93 Kと77 Kの比較を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。Mermaid図と3式を13版でHugoとEdgeにより検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ノーベル賞、JR東海、CERNの資料5 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "磁束排除の条件、第二種の渦、冷却と交流損失、量子計算の優位性の条件、常圧室温超伝導の未確立を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と物性物理の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/physics-superconductivity/index.en.md": {
+      "source": "post/physics-superconductivity/index.md",
+      "sourceHash": "699458407dc294d3a60a8647ec9da656556283348678033bfe006cda5afc9ca1",
+      "translationHash": "4fe19a47fc0764ed64d8679ace84a0cb3c3fd07b147ab6294175f2508fb4d818",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の発見史、BCS理論、高温超伝導、鉄道、MRI、加速器、量子計算の説明を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "マイスナー効果、第二種超伝導体、ロンドン侵入長、クーパー対、ジョセフソン接合を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "ロンドン方程式、平面境界での磁場減衰、典型的な対の状態を3式で照合。93 Kと77 Kの比較を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。Mermaid図と3式を13版でHugoとEdgeにより検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ノーベル賞、JR東海、CERNの資料5 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "磁束排除の条件、第二種の渦、冷却と交流損失、量子計算の優位性の条件、常圧室温超伝導の未確立を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と物性物理の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/physics-superconductivity/index.es.md": {
+      "source": "post/physics-superconductivity/index.md",
+      "sourceHash": "699458407dc294d3a60a8647ec9da656556283348678033bfe006cda5afc9ca1",
+      "translationHash": "47bbaf020a30262329d15fbf4d4949771a0a21cb1de9a4ef60f5f4cd4fc7066d",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の発見史、BCS理論、高温超伝導、鉄道、MRI、加速器、量子計算の説明を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "マイスナー効果、第二種超伝導体、ロンドン侵入長、クーパー対、ジョセフソン接合を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "ロンドン方程式、平面境界での磁場減衰、典型的な対の状態を3式で照合。93 Kと77 Kの比較を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。Mermaid図と3式を13版でHugoとEdgeにより検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ノーベル賞、JR東海、CERNの資料5 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "磁束排除の条件、第二種の渦、冷却と交流損失、量子計算の優位性の条件、常圧室温超伝導の未確立を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と物性物理の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/physics-superconductivity/index.fr.md": {
+      "source": "post/physics-superconductivity/index.md",
+      "sourceHash": "699458407dc294d3a60a8647ec9da656556283348678033bfe006cda5afc9ca1",
+      "translationHash": "7b2b08c0edf3678f2b6cf6d211d104f2eb5d9e7d16d2420efddc50b8387fd788",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の発見史、BCS理論、高温超伝導、鉄道、MRI、加速器、量子計算の説明を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "マイスナー効果、第二種超伝導体、ロンドン侵入長、クーパー対、ジョセフソン接合を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "ロンドン方程式、平面境界での磁場減衰、典型的な対の状態を3式で照合。93 Kと77 Kの比較を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。Mermaid図と3式を13版でHugoとEdgeにより検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ノーベル賞、JR東海、CERNの資料5 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "磁束排除の条件、第二種の渦、冷却と交流損失、量子計算の優位性の条件、常圧室温超伝導の未確立を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と物性物理の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/physics-superconductivity/index.hi.md": {
+      "source": "post/physics-superconductivity/index.md",
+      "sourceHash": "699458407dc294d3a60a8647ec9da656556283348678033bfe006cda5afc9ca1",
+      "translationHash": "0725a23bca07af7c305f9fe016ef8955fae4ac40c9e244b51ab331fecd9895c2",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の発見史、BCS理論、高温超伝導、鉄道、MRI、加速器、量子計算の説明を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "マイスナー効果、第二種超伝導体、ロンドン侵入長、クーパー対、ジョセフソン接合を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "ロンドン方程式、平面境界での磁場減衰、典型的な対の状態を3式で照合。93 Kと77 Kの比較を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。Mermaid図と3式を13版でHugoとEdgeにより検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ノーベル賞、JR東海、CERNの資料5 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "磁束排除の条件、第二種の渦、冷却と交流損失、量子計算の優位性の条件、常圧室温超伝導の未確立を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と物性物理の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/physics-superconductivity/index.id.md": {
+      "source": "post/physics-superconductivity/index.md",
+      "sourceHash": "699458407dc294d3a60a8647ec9da656556283348678033bfe006cda5afc9ca1",
+      "translationHash": "5d2598e883669db2bfcc876351fd6ca78cfcd64d90ed7e83287199edca5f33bc",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の発見史、BCS理論、高温超伝導、鉄道、MRI、加速器、量子計算の説明を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "マイスナー効果、第二種超伝導体、ロンドン侵入長、クーパー対、ジョセフソン接合を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "ロンドン方程式、平面境界での磁場減衰、典型的な対の状態を3式で照合。93 Kと77 Kの比較を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。Mermaid図と3式を13版でHugoとEdgeにより検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ノーベル賞、JR東海、CERNの資料5 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "磁束排除の条件、第二種の渦、冷却と交流損失、量子計算の優位性の条件、常圧室温超伝導の未確立を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と物性物理の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/physics-superconductivity/index.ko.md": {
+      "source": "post/physics-superconductivity/index.md",
+      "sourceHash": "699458407dc294d3a60a8647ec9da656556283348678033bfe006cda5afc9ca1",
+      "translationHash": "fccbc22ada23bd674ef2aff17e05470add812f93973b60767e62f3d189abb49e",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の発見史、BCS理論、高温超伝導、鉄道、MRI、加速器、量子計算の説明を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "マイスナー効果、第二種超伝導体、ロンドン侵入長、クーパー対、ジョセフソン接合を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "ロンドン方程式、平面境界での磁場減衰、典型的な対の状態を3式で照合。93 Kと77 Kの比較を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。Mermaid図と3式を13版でHugoとEdgeにより検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ノーベル賞、JR東海、CERNの資料5 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "磁束排除の条件、第二種の渦、冷却と交流損失、量子計算の優位性の条件、常圧室温超伝導の未確立を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と物性物理の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/physics-superconductivity/index.pt.md": {
+      "source": "post/physics-superconductivity/index.md",
+      "sourceHash": "699458407dc294d3a60a8647ec9da656556283348678033bfe006cda5afc9ca1",
+      "translationHash": "13deca5e3ae4dd161e37e838d956fc48ac6e2e5c728797933869150ac8b46ff2",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の発見史、BCS理論、高温超伝導、鉄道、MRI、加速器、量子計算の説明を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "マイスナー効果、第二種超伝導体、ロンドン侵入長、クーパー対、ジョセフソン接合を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "ロンドン方程式、平面境界での磁場減衰、典型的な対の状態を3式で照合。93 Kと77 Kの比較を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。Mermaid図と3式を13版でHugoとEdgeにより検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ノーベル賞、JR東海、CERNの資料5 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "磁束排除の条件、第二種の渦、冷却と交流損失、量子計算の優位性の条件、常圧室温超伝導の未確立を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と物性物理の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/physics-superconductivity/index.ru.md": {
+      "source": "post/physics-superconductivity/index.md",
+      "sourceHash": "699458407dc294d3a60a8647ec9da656556283348678033bfe006cda5afc9ca1",
+      "translationHash": "08125a93e95c9fd0f8ccdd8e287c078c53e0a94adaac5fbaac59f0bfbd72b0e7",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の発見史、BCS理論、高温超伝導、鉄道、MRI、加速器、量子計算の説明を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "マイスナー効果、第二種超伝導体、ロンドン侵入長、クーパー対、ジョセフソン接合を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "ロンドン方程式、平面境界での磁場減衰、典型的な対の状態を3式で照合。93 Kと77 Kの比較を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。Mermaid図と3式を13版でHugoとEdgeにより検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ノーベル賞、JR東海、CERNの資料5 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "磁束排除の条件、第二種の渦、冷却と交流損失、量子計算の優位性の条件、常圧室温超伝導の未確立を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と物性物理の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/physics-superconductivity/index.zh-cn.md": {
+      "source": "post/physics-superconductivity/index.md",
+      "sourceHash": "699458407dc294d3a60a8647ec9da656556283348678033bfe006cda5afc9ca1",
+      "translationHash": "dfa7f7bbcb44b8c61123d282ce0ac08662d5230d8f92a750ccfa4801d938abed",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の発見史、BCS理論、高温超伝導、鉄道、MRI、加速器、量子計算の説明を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "マイスナー効果、第二種超伝導体、ロンドン侵入長、クーパー対、ジョセフソン接合を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "ロンドン方程式、平面境界での磁場減衰、典型的な対の状態を3式で照合。93 Kと77 Kの比較を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。Mermaid図と3式を13版でHugoとEdgeにより検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ノーベル賞、JR東海、CERNの資料5 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "磁束排除の条件、第二種の渦、冷却と交流損失、量子計算の優位性の条件、常圧室温超伝導の未確立を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と物性物理の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/physics-superconductivity/index.zh-tw.md": {
+      "source": "post/physics-superconductivity/index.md",
+      "sourceHash": "699458407dc294d3a60a8647ec9da656556283348678033bfe006cda5afc9ca1",
+      "translationHash": "c94d7bcbef70626d024dfd2b3ec61189a9d03b9ffc221b98ee98513a6aa6b12c",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の発見史、BCS理論、高温超伝導、鉄道、MRI、加速器、量子計算の説明を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "マイスナー効果、第二種超伝導体、ロンドン侵入長、クーパー対、ジョセフソン接合を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "ロンドン方程式、平面境界での磁場減衰、典型的な対の状態を3式で照合。93 Kと77 Kの比較を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。Mermaid図と3式を13版でHugoとEdgeにより検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ノーベル賞、JR東海、CERNの資料5 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "磁束排除の条件、第二種の渦、冷却と交流損失、量子計算の優位性の条件、常圧室温超伝導の未確立を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と物性物理の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    }
+  }
+}

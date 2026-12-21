@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/compressed-sensing-overview/index.ar.md": {
+      "source": "post/compressed-sensing-overview/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "f9347769486605a64f9e04ccacae1352e3ae68c88e89f20bf51c9947b4bcf351",
+      "translationHash": "63eb216704c696113bb76431619e30905e60217a5bbaefd25399634f0d803663",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all seven article sections, corrected the EHT/CHIRP account to distinguish the CHIRP method from the multi-team methods used for the published 2019 image, and checked the explanation of compressed-sensing applications and limitations."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Arabic terminology for Nyquist–Shannon sampling, sparsity, sensing/measurement matrices, underdetermined systems, L0/L1 optimization, RIP, MRI, VLBI, CHIRP and reconstruction."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 9 display equations and the inline mathematical notation, including the sampling formula, sparse representation, P0/P1 constraints, RIP inequality and M ≥ C K log(N/K). The translated P0/P1 “subject to” labels were checked; mathematical symbols agree with the Japanese source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the 3 fenced blocks (bash install, Python implementation and Mermaid flowchart). The Python executable structure matches; differences are localized human-facing plot/output labels. No code execution or Mermaid render was performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added and checked the same two primary-source links in every translation: the EHT 2019 imaging paper (arXiv:1906.11241) and CHIRP VLBI reconstruction paper (arXiv:1512.01413). Both targets match the Japanese source."
+        }
+      },
+      "summary": "AI-proofread the Arabic translation against the Japanese source, including the correction to the EHT/CHIRP description and matching primary-source links. This review applies only to the exact source and translation hashes recorded here.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native Arabic-speaking subject-matter reviewer has not independently reviewed the article.",
+        "No Hugo build, browser rendering, deployment, or post-publication inspection was performed."
+      ]
+    },
+    "post/compressed-sensing-overview/index.de.md": {
+      "source": "post/compressed-sensing-overview/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "f9347769486605a64f9e04ccacae1352e3ae68c88e89f20bf51c9947b4bcf351",
+      "translationHash": "9135529af0c0abacb747bf001332e01dd6673cd7fef18920e6d27445d9365bf4",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all seven article sections, corrected the EHT/CHIRP account to distinguish the CHIRP method from the multi-team methods used for the published 2019 image, and checked the explanation of compressed-sensing applications and limitations."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked German terminology for Nyquist–Shannon sampling, sparsity, sensing/measurement matrices, underdetermined systems, L0/L1 optimization, RIP, MRI, VLBI, CHIRP and reconstruction."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 9 display equations and the inline mathematical notation, including the sampling formula, sparse representation, P0/P1 constraints, RIP inequality and M ≥ C K log(N/K). The translated P0/P1 “subject to” labels were checked; mathematical symbols agree with the Japanese source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the 3 fenced blocks (bash install, Python implementation and Mermaid flowchart). The Python executable structure matches; differences are localized human-facing plot/output labels. No code execution or Mermaid render was performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added and checked the same two primary-source links in every translation: the EHT 2019 imaging paper (arXiv:1906.11241) and CHIRP VLBI reconstruction paper (arXiv:1512.01413). Both targets match the Japanese source."
+        }
+      },
+      "summary": "AI-proofread the German translation against the Japanese source, including the correction to the EHT/CHIRP description and matching primary-source links. This review applies only to the exact source and translation hashes recorded here.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native German-speaking subject-matter reviewer has not independently reviewed the article.",
+        "No Hugo build, browser rendering, deployment, or post-publication inspection was performed."
+      ]
+    },
+    "post/compressed-sensing-overview/index.en.md": {
+      "source": "post/compressed-sensing-overview/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "f9347769486605a64f9e04ccacae1352e3ae68c88e89f20bf51c9947b4bcf351",
+      "translationHash": "9296bd02f466c0395b7963408dc30ec92079f11825e557fca59ea7c7a70cc278",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all seven article sections, corrected the EHT/CHIRP account to distinguish the CHIRP method from the multi-team methods used for the published 2019 image, and checked the explanation of compressed-sensing applications and limitations."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked English terminology for Nyquist–Shannon sampling, sparsity, sensing/measurement matrices, underdetermined systems, L0/L1 optimization, RIP, MRI, VLBI, CHIRP and reconstruction."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 9 display equations and the inline mathematical notation, including the sampling formula, sparse representation, P0/P1 constraints, RIP inequality and M ≥ C K log(N/K). The translated P0/P1 “subject to” labels were checked; mathematical symbols agree with the Japanese source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the 3 fenced blocks (bash install, Python implementation and Mermaid flowchart). The Python executable structure matches; differences are localized human-facing plot/output labels. No code execution or Mermaid render was performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added and checked the same two primary-source links in every translation: the EHT 2019 imaging paper (arXiv:1906.11241) and CHIRP VLBI reconstruction paper (arXiv:1512.01413). Both targets match the Japanese source."
+        }
+      },
+      "summary": "AI-proofread the English translation against the Japanese source, including the correction to the EHT/CHIRP description and matching primary-source links. This review applies only to the exact source and translation hashes recorded here.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native English-speaking subject-matter reviewer has not independently reviewed the article.",
+        "No Hugo build, browser rendering, deployment, or post-publication inspection was performed."
+      ]
+    },
+    "post/compressed-sensing-overview/index.es.md": {
+      "source": "post/compressed-sensing-overview/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "f9347769486605a64f9e04ccacae1352e3ae68c88e89f20bf51c9947b4bcf351",
+      "translationHash": "40f129299ac4b50cf32f9f7292d4961e4f9bda86806b9c0eb307f8a3964d88a4",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all seven article sections, corrected the EHT/CHIRP account to distinguish the CHIRP method from the multi-team methods used for the published 2019 image, and checked the explanation of compressed-sensing applications and limitations."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Spanish terminology for Nyquist–Shannon sampling, sparsity, sensing/measurement matrices, underdetermined systems, L0/L1 optimization, RIP, MRI, VLBI, CHIRP and reconstruction."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 9 display equations and the inline mathematical notation, including the sampling formula, sparse representation, P0/P1 constraints, RIP inequality and M ≥ C K log(N/K). The translated P0/P1 “subject to” labels were checked; mathematical symbols agree with the Japanese source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the 3 fenced blocks (bash install, Python implementation and Mermaid flowchart). The Python executable structure matches; differences are localized human-facing plot/output labels. No code execution or Mermaid render was performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added and checked the same two primary-source links in every translation: the EHT 2019 imaging paper (arXiv:1906.11241) and CHIRP VLBI reconstruction paper (arXiv:1512.01413). Both targets match the Japanese source."
+        }
+      },
+      "summary": "AI-proofread the Spanish translation against the Japanese source, including the correction to the EHT/CHIRP description and matching primary-source links. This review applies only to the exact source and translation hashes recorded here.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native Spanish-speaking subject-matter reviewer has not independently reviewed the article.",
+        "No Hugo build, browser rendering, deployment, or post-publication inspection was performed."
+      ]
+    },
+    "post/compressed-sensing-overview/index.fr.md": {
+      "source": "post/compressed-sensing-overview/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "f9347769486605a64f9e04ccacae1352e3ae68c88e89f20bf51c9947b4bcf351",
+      "translationHash": "5cb031b7883be59591e345c6a6d93de828bb35fcf9e9994d1330ae1ffeb74aa0",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all seven article sections, corrected the EHT/CHIRP account to distinguish the CHIRP method from the multi-team methods used for the published 2019 image, and checked the explanation of compressed-sensing applications and limitations."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked French terminology for Nyquist–Shannon sampling, sparsity, sensing/measurement matrices, underdetermined systems, L0/L1 optimization, RIP, MRI, VLBI, CHIRP and reconstruction."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 9 display equations and the inline mathematical notation, including the sampling formula, sparse representation, P0/P1 constraints, RIP inequality and M ≥ C K log(N/K). The translated P0/P1 “subject to” labels were checked; mathematical symbols agree with the Japanese source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the 3 fenced blocks (bash install, Python implementation and Mermaid flowchart). The Python executable structure matches; differences are localized human-facing plot/output labels. No code execution or Mermaid render was performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added and checked the same two primary-source links in every translation: the EHT 2019 imaging paper (arXiv:1906.11241) and CHIRP VLBI reconstruction paper (arXiv:1512.01413). Both targets match the Japanese source."
+        }
+      },
+      "summary": "AI-proofread the French translation against the Japanese source, including the correction to the EHT/CHIRP description and matching primary-source links. This review applies only to the exact source and translation hashes recorded here.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native French-speaking subject-matter reviewer has not independently reviewed the article.",
+        "No Hugo build, browser rendering, deployment, or post-publication inspection was performed."
+      ]
+    },
+    "post/compressed-sensing-overview/index.hi.md": {
+      "source": "post/compressed-sensing-overview/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "f9347769486605a64f9e04ccacae1352e3ae68c88e89f20bf51c9947b4bcf351",
+      "translationHash": "0178bfcb8fd209eba52843abf47f00b588d5165ff9c38f49bdb6c786365b853c",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all seven article sections, corrected the EHT/CHIRP account to distinguish the CHIRP method from the multi-team methods used for the published 2019 image, and checked the explanation of compressed-sensing applications and limitations."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Hindi terminology for Nyquist–Shannon sampling, sparsity, sensing/measurement matrices, underdetermined systems, L0/L1 optimization, RIP, MRI, VLBI, CHIRP and reconstruction."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 9 display equations and the inline mathematical notation, including the sampling formula, sparse representation, P0/P1 constraints, RIP inequality and M ≥ C K log(N/K). The translated P0/P1 “subject to” labels were checked; mathematical symbols agree with the Japanese source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the 3 fenced blocks (bash install, Python implementation and Mermaid flowchart). The Python executable structure matches; differences are localized human-facing plot/output labels. No code execution or Mermaid render was performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added and checked the same two primary-source links in every translation: the EHT 2019 imaging paper (arXiv:1906.11241) and CHIRP VLBI reconstruction paper (arXiv:1512.01413). Both targets match the Japanese source."
+        }
+      },
+      "summary": "AI-proofread the Hindi translation against the Japanese source, including the correction to the EHT/CHIRP description and matching primary-source links. This review applies only to the exact source and translation hashes recorded here.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native Hindi-speaking subject-matter reviewer has not independently reviewed the article.",
+        "No Hugo build, browser rendering, deployment, or post-publication inspection was performed."
+      ]
+    },
+    "post/compressed-sensing-overview/index.id.md": {
+      "source": "post/compressed-sensing-overview/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "f9347769486605a64f9e04ccacae1352e3ae68c88e89f20bf51c9947b4bcf351",
+      "translationHash": "a026d377a2e176500bb3bd0a80b04056a40ec963cd4c3b2b631afff56a5f13a0",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all seven article sections, corrected the EHT/CHIRP account to distinguish the CHIRP method from the multi-team methods used for the published 2019 image, and checked the explanation of compressed-sensing applications and limitations."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Indonesian terminology for Nyquist–Shannon sampling, sparsity, sensing/measurement matrices, underdetermined systems, L0/L1 optimization, RIP, MRI, VLBI, CHIRP and reconstruction."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 9 display equations and the inline mathematical notation, including the sampling formula, sparse representation, P0/P1 constraints, RIP inequality and M ≥ C K log(N/K). The translated P0/P1 “subject to” labels were checked; mathematical symbols agree with the Japanese source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the 3 fenced blocks (bash install, Python implementation and Mermaid flowchart). The Python executable structure matches; differences are localized human-facing plot/output labels. No code execution or Mermaid render was performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added and checked the same two primary-source links in every translation: the EHT 2019 imaging paper (arXiv:1906.11241) and CHIRP VLBI reconstruction paper (arXiv:1512.01413). Both targets match the Japanese source."
+        }
+      },
+      "summary": "AI-proofread the Indonesian translation against the Japanese source, including the correction to the EHT/CHIRP description and matching primary-source links. This review applies only to the exact source and translation hashes recorded here.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native Indonesian-speaking subject-matter reviewer has not independently reviewed the article.",
+        "No Hugo build, browser rendering, deployment, or post-publication inspection was performed."
+      ]
+    },
+    "post/compressed-sensing-overview/index.ko.md": {
+      "source": "post/compressed-sensing-overview/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "f9347769486605a64f9e04ccacae1352e3ae68c88e89f20bf51c9947b4bcf351",
+      "translationHash": "1fc42df6e3c5bea02caf66780008920a3317a325349bf3f1fdb7ce761cd5aaec",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all seven article sections, corrected the EHT/CHIRP account to distinguish the CHIRP method from the multi-team methods used for the published 2019 image, and checked the explanation of compressed-sensing applications and limitations."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Korean terminology for Nyquist–Shannon sampling, sparsity, sensing/measurement matrices, underdetermined systems, L0/L1 optimization, RIP, MRI, VLBI, CHIRP and reconstruction."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 9 display equations and the inline mathematical notation, including the sampling formula, sparse representation, P0/P1 constraints, RIP inequality and M ≥ C K log(N/K). The translated P0/P1 “subject to” labels were checked; mathematical symbols agree with the Japanese source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the 3 fenced blocks (bash install, Python implementation and Mermaid flowchart). The Python executable structure matches; differences are localized human-facing plot/output labels. No code execution or Mermaid render was performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added and checked the same two primary-source links in every translation: the EHT 2019 imaging paper (arXiv:1906.11241) and CHIRP VLBI reconstruction paper (arXiv:1512.01413). Both targets match the Japanese source."
+        }
+      },
+      "summary": "AI-proofread the Korean translation against the Japanese source, including the correction to the EHT/CHIRP description and matching primary-source links. This review applies only to the exact source and translation hashes recorded here.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native Korean-speaking subject-matter reviewer has not independently reviewed the article.",
+        "No Hugo build, browser rendering, deployment, or post-publication inspection was performed."
+      ]
+    },
+    "post/compressed-sensing-overview/index.pt.md": {
+      "source": "post/compressed-sensing-overview/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "f9347769486605a64f9e04ccacae1352e3ae68c88e89f20bf51c9947b4bcf351",
+      "translationHash": "818681d0785ff674a0bd13164e5a58df7d001609f3c73e577d8225e0f0b5398e",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all seven article sections, corrected the EHT/CHIRP account to distinguish the CHIRP method from the multi-team methods used for the published 2019 image, and checked the explanation of compressed-sensing applications and limitations."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Portuguese terminology for Nyquist–Shannon sampling, sparsity, sensing/measurement matrices, underdetermined systems, L0/L1 optimization, RIP, MRI, VLBI, CHIRP and reconstruction."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 9 display equations and the inline mathematical notation, including the sampling formula, sparse representation, P0/P1 constraints, RIP inequality and M ≥ C K log(N/K). The translated P0/P1 “subject to” labels were checked; mathematical symbols agree with the Japanese source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the 3 fenced blocks (bash install, Python implementation and Mermaid flowchart). The Python executable structure matches; differences are localized human-facing plot/output labels. No code execution or Mermaid render was performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added and checked the same two primary-source links in every translation: the EHT 2019 imaging paper (arXiv:1906.11241) and CHIRP VLBI reconstruction paper (arXiv:1512.01413). Both targets match the Japanese source."
+        }
+      },
+      "summary": "AI-proofread the Portuguese translation against the Japanese source, including the correction to the EHT/CHIRP description and matching primary-source links. This review applies only to the exact source and translation hashes recorded here.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native Portuguese-speaking subject-matter reviewer has not independently reviewed the article.",
+        "No Hugo build, browser rendering, deployment, or post-publication inspection was performed."
+      ]
+    },
+    "post/compressed-sensing-overview/index.ru.md": {
+      "source": "post/compressed-sensing-overview/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "f9347769486605a64f9e04ccacae1352e3ae68c88e89f20bf51c9947b4bcf351",
+      "translationHash": "776a44d3ad4dfbb7666253673d404ea4aa00cbf40b26638b95313ea046645026",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all seven article sections, corrected the EHT/CHIRP account to distinguish the CHIRP method from the multi-team methods used for the published 2019 image, and checked the explanation of compressed-sensing applications and limitations."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Russian terminology for Nyquist–Shannon sampling, sparsity, sensing/measurement matrices, underdetermined systems, L0/L1 optimization, RIP, MRI, VLBI, CHIRP and reconstruction."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 9 display equations and the inline mathematical notation, including the sampling formula, sparse representation, P0/P1 constraints, RIP inequality and M ≥ C K log(N/K). The translated P0/P1 “subject to” labels were checked; mathematical symbols agree with the Japanese source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the 3 fenced blocks (bash install, Python implementation and Mermaid flowchart). The Python executable structure matches; differences are localized human-facing plot/output labels. No code execution or Mermaid render was performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added and checked the same two primary-source links in every translation: the EHT 2019 imaging paper (arXiv:1906.11241) and CHIRP VLBI reconstruction paper (arXiv:1512.01413). Both targets match the Japanese source."
+        }
+      },
+      "summary": "AI-proofread the Russian translation against the Japanese source, including the correction to the EHT/CHIRP description and matching primary-source links. This review applies only to the exact source and translation hashes recorded here.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native Russian-speaking subject-matter reviewer has not independently reviewed the article.",
+        "No Hugo build, browser rendering, deployment, or post-publication inspection was performed."
+      ]
+    },
+    "post/compressed-sensing-overview/index.zh-cn.md": {
+      "source": "post/compressed-sensing-overview/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "f9347769486605a64f9e04ccacae1352e3ae68c88e89f20bf51c9947b4bcf351",
+      "translationHash": "a04a8515d813ab438428f98112afe27f078ce7dd189251df4f2d71077c180df5",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all seven article sections, corrected the EHT/CHIRP account to distinguish the CHIRP method from the multi-team methods used for the published 2019 image, and checked the explanation of compressed-sensing applications and limitations."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Simplified Chinese terminology for Nyquist–Shannon sampling, sparsity, sensing/measurement matrices, underdetermined systems, L0/L1 optimization, RIP, MRI, VLBI, CHIRP and reconstruction."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 9 display equations and the inline mathematical notation, including the sampling formula, sparse representation, P0/P1 constraints, RIP inequality and M ≥ C K log(N/K). The translated P0/P1 “subject to” labels were checked; mathematical symbols agree with the Japanese source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the 3 fenced blocks (bash install, Python implementation and Mermaid flowchart). The Python executable structure matches; differences are localized human-facing plot/output labels. No code execution or Mermaid render was performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added and checked the same two primary-source links in every translation: the EHT 2019 imaging paper (arXiv:1906.11241) and CHIRP VLBI reconstruction paper (arXiv:1512.01413). Both targets match the Japanese source."
+        }
+      },
+      "summary": "AI-proofread the Simplified Chinese translation against the Japanese source, including the correction to the EHT/CHIRP description and matching primary-source links. This review applies only to the exact source and translation hashes recorded here.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native Simplified Chinese-speaking subject-matter reviewer has not independently reviewed the article.",
+        "No Hugo build, browser rendering, deployment, or post-publication inspection was performed."
+      ]
+    },
+    "post/compressed-sensing-overview/index.zh-tw.md": {
+      "source": "post/compressed-sensing-overview/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "f9347769486605a64f9e04ccacae1352e3ae68c88e89f20bf51c9947b4bcf351",
+      "translationHash": "4a0a97020c29d4b5166ef0c00de4f59d4fa604e98f98f0c131edbe1e2577e09e",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all seven article sections, corrected the EHT/CHIRP account to distinguish the CHIRP method from the multi-team methods used for the published 2019 image, and checked the explanation of compressed-sensing applications and limitations."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Traditional Chinese terminology for Nyquist–Shannon sampling, sparsity, sensing/measurement matrices, underdetermined systems, L0/L1 optimization, RIP, MRI, VLBI, CHIRP and reconstruction."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 9 display equations and the inline mathematical notation, including the sampling formula, sparse representation, P0/P1 constraints, RIP inequality and M ≥ C K log(N/K). The translated P0/P1 “subject to” labels were checked; mathematical symbols agree with the Japanese source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the 3 fenced blocks (bash install, Python implementation and Mermaid flowchart). The Python executable structure matches; differences are localized human-facing plot/output labels. No code execution or Mermaid render was performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added and checked the same two primary-source links in every translation: the EHT 2019 imaging paper (arXiv:1906.11241) and CHIRP VLBI reconstruction paper (arXiv:1512.01413). Both targets match the Japanese source."
+        }
+      },
+      "summary": "AI-proofread the Traditional Chinese translation against the Japanese source, including the correction to the EHT/CHIRP description and matching primary-source links. This review applies only to the exact source and translation hashes recorded here.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native Traditional Chinese-speaking subject-matter reviewer has not independently reviewed the article.",
+        "No Hugo build, browser rendering, deployment, or post-publication inspection was performed."
+      ]
+    }
+  }
+}

@@ -1,0 +1,456 @@
+{
+  "version": 1,
+  "article": "post/mermaid.jsを試してみる",
+  "reviewer": "Codex (AI)",
+  "reviewedAt": "2026-12-13",
+  "source": "post/mermaid.jsを試してみる/index.md",
+  "sourceHash": "ce41298020d31759ac80ad804f773097c353b074d956400bfaeb67911a720fa4",
+  "translations": [
+    "ar",
+    "de",
+    "en",
+    "es",
+    "fr",
+    "hi",
+    "id",
+    "ko",
+    "pt",
+    "ru",
+    "zh-cn",
+    "zh-tw"
+  ],
+  "reviews": {
+    "post/mermaid.jsを試してみる/index.ar.md": {
+      "source": "post/mermaid.jsを試してみる/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "ce41298020d31759ac80ad804f773097c353b074d956400bfaeb67911a720fa4",
+      "translationHash": "6b82905b5eb6362a3ab0bf649bd9ee828f343a056a6d56a573ab7aed89a9579d",
+      "reviewKind": "ai",
+      "summary": "Read the complete localized article against the Japanese source. Replaced the outdated Mermaid 10.3.0/Hugo integration and deprecated mermaid.init example with the site’s current pinned Mermaid 11.12.2 setup; corrected mermaid: true, removed an unrelated/malformed Markdown link, and made each rendered sequence diagram match its source example.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete translation against the Japanese source. Corrected its Mermaid/Hugo setup description and checked that the localized diagrams preserve the examples and their intended meaning."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terminology for Mermaid.js, Hugo, Mermaid syntax, shortcode, front matter, flowchart, Gantt chart, and sequence diagram."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no mathematical claims, equations, or calculations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the displayed integration and shortcode snippets with the current repository templates; checked Mermaid diagram blocks, front-matter key, version pin, and escaping. Code and diagrams were not executed or rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Removed the unrelated article link embedded in Japanese prose and the Markdown link embedded in Mermaid sequence syntax. Replaced generic references with Mermaid usage and syntax documentation plus the live editor; links were checked for destination and purpose, not exhaustively crawled."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native-language reviewer independently checked the translations.",
+        "Mermaid code and diagrams were inspected statically but were not executed or rendered in a browser.",
+        "No Hugo production build, publication, or post-publication check was performed in this review batch."
+      ]
+    },
+    "post/mermaid.jsを試してみる/index.de.md": {
+      "source": "post/mermaid.jsを試してみる/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "ce41298020d31759ac80ad804f773097c353b074d956400bfaeb67911a720fa4",
+      "translationHash": "62c50049ab800e4b69571f1f02d783c9beb37dcfd8ea6276d09952e978236f4f",
+      "reviewKind": "ai",
+      "summary": "Read the complete localized article against the Japanese source. Replaced the outdated Mermaid 10.3.0/Hugo integration and deprecated mermaid.init example with the site’s current pinned Mermaid 11.12.2 setup; corrected mermaid: true, removed an unrelated/malformed Markdown link, and made each rendered sequence diagram match its source example.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete translation against the Japanese source. Corrected its Mermaid/Hugo setup description and checked that the localized diagrams preserve the examples and their intended meaning."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terminology for Mermaid.js, Hugo, Mermaid syntax, shortcode, front matter, flowchart, Gantt chart, and sequence diagram."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no mathematical claims, equations, or calculations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the displayed integration and shortcode snippets with the current repository templates; checked Mermaid diagram blocks, front-matter key, version pin, and escaping. Code and diagrams were not executed or rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Removed the unrelated article link embedded in Japanese prose and the Markdown link embedded in Mermaid sequence syntax. Replaced generic references with Mermaid usage and syntax documentation plus the live editor; links were checked for destination and purpose, not exhaustively crawled."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native-language reviewer independently checked the translations.",
+        "Mermaid code and diagrams were inspected statically but were not executed or rendered in a browser.",
+        "No Hugo production build, publication, or post-publication check was performed in this review batch."
+      ]
+    },
+    "post/mermaid.jsを試してみる/index.en.md": {
+      "source": "post/mermaid.jsを試してみる/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "ce41298020d31759ac80ad804f773097c353b074d956400bfaeb67911a720fa4",
+      "translationHash": "5d0445e19d9484e4b3c3c74bb74b10595cf2eb79cbdb864e2babccf0533633fe",
+      "reviewKind": "ai",
+      "summary": "Read the complete localized article against the Japanese source. Replaced the outdated Mermaid 10.3.0/Hugo integration and deprecated mermaid.init example with the site’s current pinned Mermaid 11.12.2 setup; corrected mermaid: true, removed an unrelated/malformed Markdown link, and made each rendered sequence diagram match its source example.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete translation against the Japanese source. Corrected its Mermaid/Hugo setup description and checked that the localized diagrams preserve the examples and their intended meaning."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terminology for Mermaid.js, Hugo, Mermaid syntax, shortcode, front matter, flowchart, Gantt chart, and sequence diagram."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no mathematical claims, equations, or calculations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the displayed integration and shortcode snippets with the current repository templates; checked Mermaid diagram blocks, front-matter key, version pin, and escaping. Code and diagrams were not executed or rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Removed the unrelated article link embedded in Japanese prose and the Markdown link embedded in Mermaid sequence syntax. Replaced generic references with Mermaid usage and syntax documentation plus the live editor; links were checked for destination and purpose, not exhaustively crawled."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native-language reviewer independently checked the translations.",
+        "Mermaid code and diagrams were inspected statically but were not executed or rendered in a browser.",
+        "No Hugo production build, publication, or post-publication check was performed in this review batch."
+      ]
+    },
+    "post/mermaid.jsを試してみる/index.es.md": {
+      "source": "post/mermaid.jsを試してみる/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "ce41298020d31759ac80ad804f773097c353b074d956400bfaeb67911a720fa4",
+      "translationHash": "9bf3f0c7cb23375610fad6035c742052febdd19ee63bf4e46155e92d718ee1b6",
+      "reviewKind": "ai",
+      "summary": "Read the complete localized article against the Japanese source. Replaced the outdated Mermaid 10.3.0/Hugo integration and deprecated mermaid.init example with the site’s current pinned Mermaid 11.12.2 setup; corrected mermaid: true, removed an unrelated/malformed Markdown link, and made each rendered sequence diagram match its source example.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete translation against the Japanese source. Corrected its Mermaid/Hugo setup description and checked that the localized diagrams preserve the examples and their intended meaning."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terminology for Mermaid.js, Hugo, Mermaid syntax, shortcode, front matter, flowchart, Gantt chart, and sequence diagram."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no mathematical claims, equations, or calculations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the displayed integration and shortcode snippets with the current repository templates; checked Mermaid diagram blocks, front-matter key, version pin, and escaping. Code and diagrams were not executed or rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Removed the unrelated article link embedded in Japanese prose and the Markdown link embedded in Mermaid sequence syntax. Replaced generic references with Mermaid usage and syntax documentation plus the live editor; links were checked for destination and purpose, not exhaustively crawled."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native-language reviewer independently checked the translations.",
+        "Mermaid code and diagrams were inspected statically but were not executed or rendered in a browser.",
+        "No Hugo production build, publication, or post-publication check was performed in this review batch."
+      ]
+    },
+    "post/mermaid.jsを試してみる/index.fr.md": {
+      "source": "post/mermaid.jsを試してみる/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "ce41298020d31759ac80ad804f773097c353b074d956400bfaeb67911a720fa4",
+      "translationHash": "4acfd4edc6668580bb4adbd6ab968f3b25fa9ff7af460ed0de87ee638d7d19e7",
+      "reviewKind": "ai",
+      "summary": "Read the complete localized article against the Japanese source. Replaced the outdated Mermaid 10.3.0/Hugo integration and deprecated mermaid.init example with the site’s current pinned Mermaid 11.12.2 setup; corrected mermaid: true, removed an unrelated/malformed Markdown link, and made each rendered sequence diagram match its source example.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete translation against the Japanese source. Corrected its Mermaid/Hugo setup description and checked that the localized diagrams preserve the examples and their intended meaning."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terminology for Mermaid.js, Hugo, Mermaid syntax, shortcode, front matter, flowchart, Gantt chart, and sequence diagram."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no mathematical claims, equations, or calculations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the displayed integration and shortcode snippets with the current repository templates; checked Mermaid diagram blocks, front-matter key, version pin, and escaping. Code and diagrams were not executed or rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Removed the unrelated article link embedded in Japanese prose and the Markdown link embedded in Mermaid sequence syntax. Replaced generic references with Mermaid usage and syntax documentation plus the live editor; links were checked for destination and purpose, not exhaustively crawled."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native-language reviewer independently checked the translations.",
+        "Mermaid code and diagrams were inspected statically but were not executed or rendered in a browser.",
+        "No Hugo production build, publication, or post-publication check was performed in this review batch."
+      ]
+    },
+    "post/mermaid.jsを試してみる/index.hi.md": {
+      "source": "post/mermaid.jsを試してみる/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "ce41298020d31759ac80ad804f773097c353b074d956400bfaeb67911a720fa4",
+      "translationHash": "ce3d79f318ff6b90ee9c1bade725b361ad3adf211101e35a0aef92d430175ba2",
+      "reviewKind": "ai",
+      "summary": "Read the complete localized article against the Japanese source. Replaced the outdated Mermaid 10.3.0/Hugo integration and deprecated mermaid.init example with the site’s current pinned Mermaid 11.12.2 setup; corrected mermaid: true, removed an unrelated/malformed Markdown link, and made each rendered sequence diagram match its source example.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete translation against the Japanese source. Corrected its Mermaid/Hugo setup description and checked that the localized diagrams preserve the examples and their intended meaning."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terminology for Mermaid.js, Hugo, Mermaid syntax, shortcode, front matter, flowchart, Gantt chart, and sequence diagram."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no mathematical claims, equations, or calculations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the displayed integration and shortcode snippets with the current repository templates; checked Mermaid diagram blocks, front-matter key, version pin, and escaping. Code and diagrams were not executed or rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Removed the unrelated article link embedded in Japanese prose and the Markdown link embedded in Mermaid sequence syntax. Replaced generic references with Mermaid usage and syntax documentation plus the live editor; links were checked for destination and purpose, not exhaustively crawled."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native-language reviewer independently checked the translations.",
+        "Mermaid code and diagrams were inspected statically but were not executed or rendered in a browser.",
+        "No Hugo production build, publication, or post-publication check was performed in this review batch."
+      ]
+    },
+    "post/mermaid.jsを試してみる/index.id.md": {
+      "source": "post/mermaid.jsを試してみる/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "ce41298020d31759ac80ad804f773097c353b074d956400bfaeb67911a720fa4",
+      "translationHash": "75f2b99e841800c3a1281ac6dd384f27f43299fbf5e752cff7e6d6c84e76a63a",
+      "reviewKind": "ai",
+      "summary": "Read the complete localized article against the Japanese source. Replaced the outdated Mermaid 10.3.0/Hugo integration and deprecated mermaid.init example with the site’s current pinned Mermaid 11.12.2 setup; corrected mermaid: true, removed an unrelated/malformed Markdown link, and made each rendered sequence diagram match its source example.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete translation against the Japanese source. Corrected its Mermaid/Hugo setup description and checked that the localized diagrams preserve the examples and their intended meaning."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terminology for Mermaid.js, Hugo, Mermaid syntax, shortcode, front matter, flowchart, Gantt chart, and sequence diagram."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no mathematical claims, equations, or calculations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the displayed integration and shortcode snippets with the current repository templates; checked Mermaid diagram blocks, front-matter key, version pin, and escaping. Code and diagrams were not executed or rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Removed the unrelated article link embedded in Japanese prose and the Markdown link embedded in Mermaid sequence syntax. Replaced generic references with Mermaid usage and syntax documentation plus the live editor; links were checked for destination and purpose, not exhaustively crawled."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native-language reviewer independently checked the translations.",
+        "Mermaid code and diagrams were inspected statically but were not executed or rendered in a browser.",
+        "No Hugo production build, publication, or post-publication check was performed in this review batch."
+      ]
+    },
+    "post/mermaid.jsを試してみる/index.ko.md": {
+      "source": "post/mermaid.jsを試してみる/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "ce41298020d31759ac80ad804f773097c353b074d956400bfaeb67911a720fa4",
+      "translationHash": "d8e8cad77481117105b6586098b3d68bf0d5cf81772baf90d13fa331b10878be",
+      "reviewKind": "ai",
+      "summary": "Read the complete localized article against the Japanese source. Replaced the outdated Mermaid 10.3.0/Hugo integration and deprecated mermaid.init example with the site’s current pinned Mermaid 11.12.2 setup; corrected mermaid: true, removed an unrelated/malformed Markdown link, and made each rendered sequence diagram match its source example.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete translation against the Japanese source. Corrected its Mermaid/Hugo setup description and checked that the localized diagrams preserve the examples and their intended meaning."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terminology for Mermaid.js, Hugo, Mermaid syntax, shortcode, front matter, flowchart, Gantt chart, and sequence diagram."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no mathematical claims, equations, or calculations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the displayed integration and shortcode snippets with the current repository templates; checked Mermaid diagram blocks, front-matter key, version pin, and escaping. Code and diagrams were not executed or rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Removed the unrelated article link embedded in Japanese prose and the Markdown link embedded in Mermaid sequence syntax. Replaced generic references with Mermaid usage and syntax documentation plus the live editor; links were checked for destination and purpose, not exhaustively crawled."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native-language reviewer independently checked the translations.",
+        "Mermaid code and diagrams were inspected statically but were not executed or rendered in a browser.",
+        "No Hugo production build, publication, or post-publication check was performed in this review batch."
+      ]
+    },
+    "post/mermaid.jsを試してみる/index.pt.md": {
+      "source": "post/mermaid.jsを試してみる/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "ce41298020d31759ac80ad804f773097c353b074d956400bfaeb67911a720fa4",
+      "translationHash": "028eeeeb81896dfd443f16a7ae7b47da256dea5b116145237ebd9edca96f9a69",
+      "reviewKind": "ai",
+      "summary": "Read the complete localized article against the Japanese source. Replaced the outdated Mermaid 10.3.0/Hugo integration and deprecated mermaid.init example with the site’s current pinned Mermaid 11.12.2 setup; corrected mermaid: true, removed an unrelated/malformed Markdown link, and made each rendered sequence diagram match its source example.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete translation against the Japanese source. Corrected its Mermaid/Hugo setup description and checked that the localized diagrams preserve the examples and their intended meaning."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terminology for Mermaid.js, Hugo, Mermaid syntax, shortcode, front matter, flowchart, Gantt chart, and sequence diagram."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no mathematical claims, equations, or calculations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the displayed integration and shortcode snippets with the current repository templates; checked Mermaid diagram blocks, front-matter key, version pin, and escaping. Code and diagrams were not executed or rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Removed the unrelated article link embedded in Japanese prose and the Markdown link embedded in Mermaid sequence syntax. Replaced generic references with Mermaid usage and syntax documentation plus the live editor; links were checked for destination and purpose, not exhaustively crawled."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native-language reviewer independently checked the translations.",
+        "Mermaid code and diagrams were inspected statically but were not executed or rendered in a browser.",
+        "No Hugo production build, publication, or post-publication check was performed in this review batch."
+      ]
+    },
+    "post/mermaid.jsを試してみる/index.ru.md": {
+      "source": "post/mermaid.jsを試してみる/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "ce41298020d31759ac80ad804f773097c353b074d956400bfaeb67911a720fa4",
+      "translationHash": "6d7dae7a143ea6dc2e3721c7d5835db92a51563b8bd35cb73981549b168dc1cd",
+      "reviewKind": "ai",
+      "summary": "Read the complete localized article against the Japanese source. Replaced the outdated Mermaid 10.3.0/Hugo integration and deprecated mermaid.init example with the site’s current pinned Mermaid 11.12.2 setup; corrected mermaid: true, removed an unrelated/malformed Markdown link, and made each rendered sequence diagram match its source example.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete translation against the Japanese source. Corrected its Mermaid/Hugo setup description and checked that the localized diagrams preserve the examples and their intended meaning."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terminology for Mermaid.js, Hugo, Mermaid syntax, shortcode, front matter, flowchart, Gantt chart, and sequence diagram."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no mathematical claims, equations, or calculations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the displayed integration and shortcode snippets with the current repository templates; checked Mermaid diagram blocks, front-matter key, version pin, and escaping. Code and diagrams were not executed or rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Removed the unrelated article link embedded in Japanese prose and the Markdown link embedded in Mermaid sequence syntax. Replaced generic references with Mermaid usage and syntax documentation plus the live editor; links were checked for destination and purpose, not exhaustively crawled."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native-language reviewer independently checked the translations.",
+        "Mermaid code and diagrams were inspected statically but were not executed or rendered in a browser.",
+        "No Hugo production build, publication, or post-publication check was performed in this review batch."
+      ]
+    },
+    "post/mermaid.jsを試してみる/index.zh-cn.md": {
+      "source": "post/mermaid.jsを試してみる/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "ce41298020d31759ac80ad804f773097c353b074d956400bfaeb67911a720fa4",
+      "translationHash": "5a684ee4bb872ac8016384543c043763b469aa725f9a969e1ab04e5bc933073a",
+      "reviewKind": "ai",
+      "summary": "Read the complete localized article against the Japanese source. Replaced the outdated Mermaid 10.3.0/Hugo integration and deprecated mermaid.init example with the site’s current pinned Mermaid 11.12.2 setup; corrected mermaid: true, removed an unrelated/malformed Markdown link, and made each rendered sequence diagram match its source example.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete translation against the Japanese source. Corrected its Mermaid/Hugo setup description and checked that the localized diagrams preserve the examples and their intended meaning."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terminology for Mermaid.js, Hugo, Mermaid syntax, shortcode, front matter, flowchart, Gantt chart, and sequence diagram."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no mathematical claims, equations, or calculations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the displayed integration and shortcode snippets with the current repository templates; checked Mermaid diagram blocks, front-matter key, version pin, and escaping. Code and diagrams were not executed or rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Removed the unrelated article link embedded in Japanese prose and the Markdown link embedded in Mermaid sequence syntax. Replaced generic references with Mermaid usage and syntax documentation plus the live editor; links were checked for destination and purpose, not exhaustively crawled."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native-language reviewer independently checked the translations.",
+        "Mermaid code and diagrams were inspected statically but were not executed or rendered in a browser.",
+        "No Hugo production build, publication, or post-publication check was performed in this review batch."
+      ]
+    },
+    "post/mermaid.jsを試してみる/index.zh-tw.md": {
+      "source": "post/mermaid.jsを試してみる/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "ce41298020d31759ac80ad804f773097c353b074d956400bfaeb67911a720fa4",
+      "translationHash": "d49d863feaac39926c222ad0ab845b9c7d54e0a36ae3f75357be5dff229b4b8d",
+      "reviewKind": "ai",
+      "summary": "Read the complete localized article against the Japanese source. Replaced the outdated Mermaid 10.3.0/Hugo integration and deprecated mermaid.init example with the site’s current pinned Mermaid 11.12.2 setup; corrected mermaid: true, removed an unrelated/malformed Markdown link, and made each rendered sequence diagram match its source example.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete translation against the Japanese source. Corrected its Mermaid/Hugo setup description and checked that the localized diagrams preserve the examples and their intended meaning."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terminology for Mermaid.js, Hugo, Mermaid syntax, shortcode, front matter, flowchart, Gantt chart, and sequence diagram."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no mathematical claims, equations, or calculations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the displayed integration and shortcode snippets with the current repository templates; checked Mermaid diagram blocks, front-matter key, version pin, and escaping. Code and diagrams were not executed or rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Removed the unrelated article link embedded in Japanese prose and the Markdown link embedded in Mermaid sequence syntax. Replaced generic references with Mermaid usage and syntax documentation plus the live editor; links were checked for destination and purpose, not exhaustively crawled."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native-language reviewer independently checked the translations.",
+        "Mermaid code and diagrams were inspected statically but were not executed or rendered in a browser.",
+        "No Hugo production build, publication, or post-publication check was performed in this review batch."
+      ]
+    }
+  }
+}

@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/cicd-pipeline-github-actions-best-practices/index.ar.md": {
+      "source": "post/cicd-pipeline-github-actions-best-practices/index.md",
+      "sourceHash": "bf99a6afbe44ec7683c2ce5a4af337b2ff459262537470c260d0d66d9a15c2ad",
+      "translationHash": "626c4c5167ce1ab6ea52f44cfa7edbee7ba6e00f7dfce82ade7a98f5e2df51c8",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation structure and key explanations with the Japanese source. Corrected the OIDC flow: the job requests an ID token from GitHub, presents it to the cloud provider, and receives temporary credentials only when the trust policy accepts its claims. Updated the matrix explanation to match the two Node.js versions and three OS targets."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked CI/CD, Continuous Integration/Delivery/Deployment, workflow/event/job/step/action/runner, cache, lint/format, SAST/CodeQL, branch/PR, reusable workflows, OIDC ID token, trust policy, claims, role assumption, and temporary credentials."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the deployment-time savings equation and all variables (lambda, manual/automated deployment time, daily savings) against the source. Confirmed the matrix count is 2 Node.js versions x 3 operating systems = 6 jobs."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Inspected all 12 fenced examples and preserved YAML structure, triggers, permissions, code-language values, workflow inputs, and AWS region/role fields. Refreshed action major versions to checkout/setup-node v7, CodeQL v4, and configure-aws-credentials v6; updated the example runtime matrix to Node.js 22 and 24. Code was inspected, not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked every internal article URL against the corresponding language file. Removed four irrelevant auto-links in the German and French translations that sent generic words for “state/workflow” to an unrelated state-management article."
+        }
+      },
+      "summary": "AI proofreading of the complete ar translation against the Japanese source across the full article, 12 code examples, equation, and internal links; corrected current technical details and identified translation/link issues.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native-language editor; native review can improve idiom and publication polish.",
+        "Action release lines and Node.js lifecycle were checked against official project sources on 2026-11-28; workflow examples were not executed and compatibility was not tested on self-hosted runners.",
+        "The Markdown/YAML examples and links were inspected statically. No site build, deployment, or post-publication verification was performed."
+      ]
+    },
+    "post/cicd-pipeline-github-actions-best-practices/index.de.md": {
+      "source": "post/cicd-pipeline-github-actions-best-practices/index.md",
+      "sourceHash": "bf99a6afbe44ec7683c2ce5a4af337b2ff459262537470c260d0d66d9a15c2ad",
+      "translationHash": "60729a36b2822d917c5f078ee7388049b6f1f3ef0dce1137ec89eea048b09534",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation structure and key explanations with the Japanese source. Corrected the OIDC flow: the job requests an ID token from GitHub, presents it to the cloud provider, and receives temporary credentials only when the trust policy accepts its claims. Updated the matrix explanation to match the two Node.js versions and three OS targets."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked CI/CD, Continuous Integration/Delivery/Deployment, workflow/event/job/step/action/runner, cache, lint/format, SAST/CodeQL, branch/PR, reusable workflows, OIDC ID token, trust policy, claims, role assumption, and temporary credentials."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the deployment-time savings equation and all variables (lambda, manual/automated deployment time, daily savings) against the source. Confirmed the matrix count is 2 Node.js versions x 3 operating systems = 6 jobs."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Inspected all 12 fenced examples and preserved YAML structure, triggers, permissions, code-language values, workflow inputs, and AWS region/role fields. Refreshed action major versions to checkout/setup-node v7, CodeQL v4, and configure-aws-credentials v6; updated the example runtime matrix to Node.js 22 and 24. Code was inspected, not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked every internal article URL against the corresponding language file. Removed four irrelevant auto-links in the German and French translations that sent generic words for “state/workflow” to an unrelated state-management article."
+        }
+      },
+      "summary": "AI proofreading of the complete de translation against the Japanese source across the full article, 12 code examples, equation, and internal links; corrected current technical details and identified translation/link issues.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native-language editor; native review can improve idiom and publication polish.",
+        "Action release lines and Node.js lifecycle were checked against official project sources on 2026-11-28; workflow examples were not executed and compatibility was not tested on self-hosted runners.",
+        "The Markdown/YAML examples and links were inspected statically. No site build, deployment, or post-publication verification was performed."
+      ]
+    },
+    "post/cicd-pipeline-github-actions-best-practices/index.en.md": {
+      "source": "post/cicd-pipeline-github-actions-best-practices/index.md",
+      "sourceHash": "bf99a6afbe44ec7683c2ce5a4af337b2ff459262537470c260d0d66d9a15c2ad",
+      "translationHash": "a1e0debe99e8b7c6526db9ac9ba3476f020c593ba3658809eb75d3d0eebe520e",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation structure and key explanations with the Japanese source. Corrected the OIDC flow: the job requests an ID token from GitHub, presents it to the cloud provider, and receives temporary credentials only when the trust policy accepts its claims. Updated the matrix explanation to match the two Node.js versions and three OS targets."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked CI/CD, Continuous Integration/Delivery/Deployment, workflow/event/job/step/action/runner, cache, lint/format, SAST/CodeQL, branch/PR, reusable workflows, OIDC ID token, trust policy, claims, role assumption, and temporary credentials."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the deployment-time savings equation and all variables (lambda, manual/automated deployment time, daily savings) against the source. Confirmed the matrix count is 2 Node.js versions x 3 operating systems = 6 jobs."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Inspected all 12 fenced examples and preserved YAML structure, triggers, permissions, code-language values, workflow inputs, and AWS region/role fields. Refreshed action major versions to checkout/setup-node v7, CodeQL v4, and configure-aws-credentials v6; updated the example runtime matrix to Node.js 22 and 24. Code was inspected, not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked every internal article URL against the corresponding language file. Removed four irrelevant auto-links in the German and French translations that sent generic words for “state/workflow” to an unrelated state-management article."
+        }
+      },
+      "summary": "AI proofreading of the complete en translation against the Japanese source across the full article, 12 code examples, equation, and internal links; corrected current technical details and identified translation/link issues.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native-language editor; native review can improve idiom and publication polish.",
+        "Action release lines and Node.js lifecycle were checked against official project sources on 2026-11-28; workflow examples were not executed and compatibility was not tested on self-hosted runners.",
+        "The Markdown/YAML examples and links were inspected statically. No site build, deployment, or post-publication verification was performed."
+      ]
+    },
+    "post/cicd-pipeline-github-actions-best-practices/index.es.md": {
+      "source": "post/cicd-pipeline-github-actions-best-practices/index.md",
+      "sourceHash": "bf99a6afbe44ec7683c2ce5a4af337b2ff459262537470c260d0d66d9a15c2ad",
+      "translationHash": "0e214e8b8e2949ef8cc16634dc31bfe2e1ed1ded138632bbff6b0019b5252b4a",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation structure and key explanations with the Japanese source. Corrected the OIDC flow: the job requests an ID token from GitHub, presents it to the cloud provider, and receives temporary credentials only when the trust policy accepts its claims. Updated the matrix explanation to match the two Node.js versions and three OS targets."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked CI/CD, Continuous Integration/Delivery/Deployment, workflow/event/job/step/action/runner, cache, lint/format, SAST/CodeQL, branch/PR, reusable workflows, OIDC ID token, trust policy, claims, role assumption, and temporary credentials."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the deployment-time savings equation and all variables (lambda, manual/automated deployment time, daily savings) against the source. Confirmed the matrix count is 2 Node.js versions x 3 operating systems = 6 jobs."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Inspected all 12 fenced examples and preserved YAML structure, triggers, permissions, code-language values, workflow inputs, and AWS region/role fields. Refreshed action major versions to checkout/setup-node v7, CodeQL v4, and configure-aws-credentials v6; updated the example runtime matrix to Node.js 22 and 24. Code was inspected, not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked every internal article URL against the corresponding language file. Removed four irrelevant auto-links in the German and French translations that sent generic words for “state/workflow” to an unrelated state-management article."
+        }
+      },
+      "summary": "AI proofreading of the complete es translation against the Japanese source across the full article, 12 code examples, equation, and internal links; corrected current technical details and identified translation/link issues.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native-language editor; native review can improve idiom and publication polish.",
+        "Action release lines and Node.js lifecycle were checked against official project sources on 2026-11-28; workflow examples were not executed and compatibility was not tested on self-hosted runners.",
+        "The Markdown/YAML examples and links were inspected statically. No site build, deployment, or post-publication verification was performed."
+      ]
+    },
+    "post/cicd-pipeline-github-actions-best-practices/index.fr.md": {
+      "source": "post/cicd-pipeline-github-actions-best-practices/index.md",
+      "sourceHash": "bf99a6afbe44ec7683c2ce5a4af337b2ff459262537470c260d0d66d9a15c2ad",
+      "translationHash": "fad0c08d38c929c584c4980b3b5ef7ab6f3a93ddb0a1a3039d9a60e376e82dea",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation structure and key explanations with the Japanese source. Corrected the OIDC flow: the job requests an ID token from GitHub, presents it to the cloud provider, and receives temporary credentials only when the trust policy accepts its claims. Updated the matrix explanation to match the two Node.js versions and three OS targets."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked CI/CD, Continuous Integration/Delivery/Deployment, workflow/event/job/step/action/runner, cache, lint/format, SAST/CodeQL, branch/PR, reusable workflows, OIDC ID token, trust policy, claims, role assumption, and temporary credentials."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the deployment-time savings equation and all variables (lambda, manual/automated deployment time, daily savings) against the source. Confirmed the matrix count is 2 Node.js versions x 3 operating systems = 6 jobs."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Inspected all 12 fenced examples and preserved YAML structure, triggers, permissions, code-language values, workflow inputs, and AWS region/role fields. Refreshed action major versions to checkout/setup-node v7, CodeQL v4, and configure-aws-credentials v6; updated the example runtime matrix to Node.js 22 and 24. Code was inspected, not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked every internal article URL against the corresponding language file. Removed four irrelevant auto-links in the German and French translations that sent generic words for “state/workflow” to an unrelated state-management article."
+        }
+      },
+      "summary": "AI proofreading of the complete fr translation against the Japanese source across the full article, 12 code examples, equation, and internal links; corrected current technical details and identified translation/link issues.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native-language editor; native review can improve idiom and publication polish.",
+        "Action release lines and Node.js lifecycle were checked against official project sources on 2026-11-28; workflow examples were not executed and compatibility was not tested on self-hosted runners.",
+        "The Markdown/YAML examples and links were inspected statically. No site build, deployment, or post-publication verification was performed."
+      ]
+    },
+    "post/cicd-pipeline-github-actions-best-practices/index.hi.md": {
+      "source": "post/cicd-pipeline-github-actions-best-practices/index.md",
+      "sourceHash": "bf99a6afbe44ec7683c2ce5a4af337b2ff459262537470c260d0d66d9a15c2ad",
+      "translationHash": "d2fd6e281fdaafc7080940a0648b827b8d4a1f67c37832208684034a5e74fbd3",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation structure and key explanations with the Japanese source. Corrected the OIDC flow: the job requests an ID token from GitHub, presents it to the cloud provider, and receives temporary credentials only when the trust policy accepts its claims. Updated the matrix explanation to match the two Node.js versions and three OS targets."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked CI/CD, Continuous Integration/Delivery/Deployment, workflow/event/job/step/action/runner, cache, lint/format, SAST/CodeQL, branch/PR, reusable workflows, OIDC ID token, trust policy, claims, role assumption, and temporary credentials."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the deployment-time savings equation and all variables (lambda, manual/automated deployment time, daily savings) against the source. Confirmed the matrix count is 2 Node.js versions x 3 operating systems = 6 jobs."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Inspected all 12 fenced examples and preserved YAML structure, triggers, permissions, code-language values, workflow inputs, and AWS region/role fields. Refreshed action major versions to checkout/setup-node v7, CodeQL v4, and configure-aws-credentials v6; updated the example runtime matrix to Node.js 22 and 24. Code was inspected, not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked every internal article URL against the corresponding language file. Removed four irrelevant auto-links in the German and French translations that sent generic words for “state/workflow” to an unrelated state-management article."
+        }
+      },
+      "summary": "AI proofreading of the complete hi translation against the Japanese source across the full article, 12 code examples, equation, and internal links; corrected current technical details and identified translation/link issues.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native-language editor; native review can improve idiom and publication polish.",
+        "Action release lines and Node.js lifecycle were checked against official project sources on 2026-11-28; workflow examples were not executed and compatibility was not tested on self-hosted runners.",
+        "The Markdown/YAML examples and links were inspected statically. No site build, deployment, or post-publication verification was performed."
+      ]
+    },
+    "post/cicd-pipeline-github-actions-best-practices/index.id.md": {
+      "source": "post/cicd-pipeline-github-actions-best-practices/index.md",
+      "sourceHash": "bf99a6afbe44ec7683c2ce5a4af337b2ff459262537470c260d0d66d9a15c2ad",
+      "translationHash": "bfd3faf90aee739ded9a040ac9e3d3ce98d0e25cafdfa65b4f88101fc9935cc2",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation structure and key explanations with the Japanese source. Corrected the OIDC flow: the job requests an ID token from GitHub, presents it to the cloud provider, and receives temporary credentials only when the trust policy accepts its claims. Updated the matrix explanation to match the two Node.js versions and three OS targets."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked CI/CD, Continuous Integration/Delivery/Deployment, workflow/event/job/step/action/runner, cache, lint/format, SAST/CodeQL, branch/PR, reusable workflows, OIDC ID token, trust policy, claims, role assumption, and temporary credentials."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the deployment-time savings equation and all variables (lambda, manual/automated deployment time, daily savings) against the source. Confirmed the matrix count is 2 Node.js versions x 3 operating systems = 6 jobs."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Inspected all 12 fenced examples and preserved YAML structure, triggers, permissions, code-language values, workflow inputs, and AWS region/role fields. Refreshed action major versions to checkout/setup-node v7, CodeQL v4, and configure-aws-credentials v6; updated the example runtime matrix to Node.js 22 and 24. Code was inspected, not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked every internal article URL against the corresponding language file. Removed four irrelevant auto-links in the German and French translations that sent generic words for “state/workflow” to an unrelated state-management article."
+        }
+      },
+      "summary": "AI proofreading of the complete id translation against the Japanese source across the full article, 12 code examples, equation, and internal links; corrected current technical details and identified translation/link issues.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native-language editor; native review can improve idiom and publication polish.",
+        "Action release lines and Node.js lifecycle were checked against official project sources on 2026-11-28; workflow examples were not executed and compatibility was not tested on self-hosted runners.",
+        "The Markdown/YAML examples and links were inspected statically. No site build, deployment, or post-publication verification was performed."
+      ]
+    },
+    "post/cicd-pipeline-github-actions-best-practices/index.ko.md": {
+      "source": "post/cicd-pipeline-github-actions-best-practices/index.md",
+      "sourceHash": "bf99a6afbe44ec7683c2ce5a4af337b2ff459262537470c260d0d66d9a15c2ad",
+      "translationHash": "071184285488798ff5b403d1524f662b7a15003b422780e715ca3e7f860cf2c7",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation structure and key explanations with the Japanese source. Corrected the OIDC flow: the job requests an ID token from GitHub, presents it to the cloud provider, and receives temporary credentials only when the trust policy accepts its claims. Updated the matrix explanation to match the two Node.js versions and three OS targets."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked CI/CD, Continuous Integration/Delivery/Deployment, workflow/event/job/step/action/runner, cache, lint/format, SAST/CodeQL, branch/PR, reusable workflows, OIDC ID token, trust policy, claims, role assumption, and temporary credentials."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the deployment-time savings equation and all variables (lambda, manual/automated deployment time, daily savings) against the source. Confirmed the matrix count is 2 Node.js versions x 3 operating systems = 6 jobs."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Inspected all 12 fenced examples and preserved YAML structure, triggers, permissions, code-language values, workflow inputs, and AWS region/role fields. Refreshed action major versions to checkout/setup-node v7, CodeQL v4, and configure-aws-credentials v6; updated the example runtime matrix to Node.js 22 and 24. Code was inspected, not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked every internal article URL against the corresponding language file. Removed four irrelevant auto-links in the German and French translations that sent generic words for “state/workflow” to an unrelated state-management article."
+        }
+      },
+      "summary": "AI proofreading of the complete ko translation against the Japanese source across the full article, 12 code examples, equation, and internal links; corrected current technical details and identified translation/link issues.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native-language editor; native review can improve idiom and publication polish.",
+        "Action release lines and Node.js lifecycle were checked against official project sources on 2026-11-28; workflow examples were not executed and compatibility was not tested on self-hosted runners.",
+        "The Markdown/YAML examples and links were inspected statically. No site build, deployment, or post-publication verification was performed."
+      ]
+    },
+    "post/cicd-pipeline-github-actions-best-practices/index.pt.md": {
+      "source": "post/cicd-pipeline-github-actions-best-practices/index.md",
+      "sourceHash": "bf99a6afbe44ec7683c2ce5a4af337b2ff459262537470c260d0d66d9a15c2ad",
+      "translationHash": "dd58d8ccf9c4a2a4212d459ec729e631ef2cff8fac5bcff7eeff018fc1d23865",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation structure and key explanations with the Japanese source. Corrected the OIDC flow: the job requests an ID token from GitHub, presents it to the cloud provider, and receives temporary credentials only when the trust policy accepts its claims. Updated the matrix explanation to match the two Node.js versions and three OS targets."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked CI/CD, Continuous Integration/Delivery/Deployment, workflow/event/job/step/action/runner, cache, lint/format, SAST/CodeQL, branch/PR, reusable workflows, OIDC ID token, trust policy, claims, role assumption, and temporary credentials."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the deployment-time savings equation and all variables (lambda, manual/automated deployment time, daily savings) against the source. Confirmed the matrix count is 2 Node.js versions x 3 operating systems = 6 jobs."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Inspected all 12 fenced examples and preserved YAML structure, triggers, permissions, code-language values, workflow inputs, and AWS region/role fields. Refreshed action major versions to checkout/setup-node v7, CodeQL v4, and configure-aws-credentials v6; updated the example runtime matrix to Node.js 22 and 24. Code was inspected, not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked every internal article URL against the corresponding language file. Removed four irrelevant auto-links in the German and French translations that sent generic words for “state/workflow” to an unrelated state-management article."
+        }
+      },
+      "summary": "AI proofreading of the complete pt translation against the Japanese source across the full article, 12 code examples, equation, and internal links; corrected current technical details and identified translation/link issues.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native-language editor; native review can improve idiom and publication polish.",
+        "Action release lines and Node.js lifecycle were checked against official project sources on 2026-11-28; workflow examples were not executed and compatibility was not tested on self-hosted runners.",
+        "The Markdown/YAML examples and links were inspected statically. No site build, deployment, or post-publication verification was performed."
+      ]
+    },
+    "post/cicd-pipeline-github-actions-best-practices/index.ru.md": {
+      "source": "post/cicd-pipeline-github-actions-best-practices/index.md",
+      "sourceHash": "bf99a6afbe44ec7683c2ce5a4af337b2ff459262537470c260d0d66d9a15c2ad",
+      "translationHash": "59ec26e995477944bb7ed1a583d7fb419856120dbddf0154eeeeb0f24ac61f38",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation structure and key explanations with the Japanese source. Corrected the OIDC flow: the job requests an ID token from GitHub, presents it to the cloud provider, and receives temporary credentials only when the trust policy accepts its claims. Updated the matrix explanation to match the two Node.js versions and three OS targets."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked CI/CD, Continuous Integration/Delivery/Deployment, workflow/event/job/step/action/runner, cache, lint/format, SAST/CodeQL, branch/PR, reusable workflows, OIDC ID token, trust policy, claims, role assumption, and temporary credentials."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the deployment-time savings equation and all variables (lambda, manual/automated deployment time, daily savings) against the source. Confirmed the matrix count is 2 Node.js versions x 3 operating systems = 6 jobs."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Inspected all 12 fenced examples and preserved YAML structure, triggers, permissions, code-language values, workflow inputs, and AWS region/role fields. Refreshed action major versions to checkout/setup-node v7, CodeQL v4, and configure-aws-credentials v6; updated the example runtime matrix to Node.js 22 and 24. Code was inspected, not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked every internal article URL against the corresponding language file. Removed four irrelevant auto-links in the German and French translations that sent generic words for “state/workflow” to an unrelated state-management article."
+        }
+      },
+      "summary": "AI proofreading of the complete ru translation against the Japanese source across the full article, 12 code examples, equation, and internal links; corrected current technical details and identified translation/link issues.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native-language editor; native review can improve idiom and publication polish.",
+        "Action release lines and Node.js lifecycle were checked against official project sources on 2026-11-28; workflow examples were not executed and compatibility was not tested on self-hosted runners.",
+        "The Markdown/YAML examples and links were inspected statically. No site build, deployment, or post-publication verification was performed."
+      ]
+    },
+    "post/cicd-pipeline-github-actions-best-practices/index.zh-cn.md": {
+      "source": "post/cicd-pipeline-github-actions-best-practices/index.md",
+      "sourceHash": "bf99a6afbe44ec7683c2ce5a4af337b2ff459262537470c260d0d66d9a15c2ad",
+      "translationHash": "a5724dd57ef654f4e55757b8689ca729b7336173f64371061acf1a9bd3edf4fe",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation structure and key explanations with the Japanese source. Corrected the OIDC flow: the job requests an ID token from GitHub, presents it to the cloud provider, and receives temporary credentials only when the trust policy accepts its claims. Updated the matrix explanation to match the two Node.js versions and three OS targets."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked CI/CD, Continuous Integration/Delivery/Deployment, workflow/event/job/step/action/runner, cache, lint/format, SAST/CodeQL, branch/PR, reusable workflows, OIDC ID token, trust policy, claims, role assumption, and temporary credentials."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the deployment-time savings equation and all variables (lambda, manual/automated deployment time, daily savings) against the source. Confirmed the matrix count is 2 Node.js versions x 3 operating systems = 6 jobs."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Inspected all 12 fenced examples and preserved YAML structure, triggers, permissions, code-language values, workflow inputs, and AWS region/role fields. Refreshed action major versions to checkout/setup-node v7, CodeQL v4, and configure-aws-credentials v6; updated the example runtime matrix to Node.js 22 and 24. Code was inspected, not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked every internal article URL against the corresponding language file. Removed four irrelevant auto-links in the German and French translations that sent generic words for “state/workflow” to an unrelated state-management article."
+        }
+      },
+      "summary": "AI proofreading of the complete zh-cn translation against the Japanese source across the full article, 12 code examples, equation, and internal links; corrected current technical details and identified translation/link issues.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native-language editor; native review can improve idiom and publication polish.",
+        "Action release lines and Node.js lifecycle were checked against official project sources on 2026-11-28; workflow examples were not executed and compatibility was not tested on self-hosted runners.",
+        "The Markdown/YAML examples and links were inspected statically. No site build, deployment, or post-publication verification was performed."
+      ]
+    },
+    "post/cicd-pipeline-github-actions-best-practices/index.zh-tw.md": {
+      "source": "post/cicd-pipeline-github-actions-best-practices/index.md",
+      "sourceHash": "bf99a6afbe44ec7683c2ce5a4af337b2ff459262537470c260d0d66d9a15c2ad",
+      "translationHash": "de712f35c47814320a545f921a9c2695d234a83ff16660fb51dd26e44c37711e",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation structure and key explanations with the Japanese source. Corrected the OIDC flow: the job requests an ID token from GitHub, presents it to the cloud provider, and receives temporary credentials only when the trust policy accepts its claims. Updated the matrix explanation to match the two Node.js versions and three OS targets."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked CI/CD, Continuous Integration/Delivery/Deployment, workflow/event/job/step/action/runner, cache, lint/format, SAST/CodeQL, branch/PR, reusable workflows, OIDC ID token, trust policy, claims, role assumption, and temporary credentials."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the deployment-time savings equation and all variables (lambda, manual/automated deployment time, daily savings) against the source. Confirmed the matrix count is 2 Node.js versions x 3 operating systems = 6 jobs."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Inspected all 12 fenced examples and preserved YAML structure, triggers, permissions, code-language values, workflow inputs, and AWS region/role fields. Refreshed action major versions to checkout/setup-node v7, CodeQL v4, and configure-aws-credentials v6; updated the example runtime matrix to Node.js 22 and 24. Code was inspected, not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked every internal article URL against the corresponding language file. Removed four irrelevant auto-links in the German and French translations that sent generic words for “state/workflow” to an unrelated state-management article."
+        }
+      },
+      "summary": "AI proofreading of the complete zh-tw translation against the Japanese source across the full article, 12 code examples, equation, and internal links; corrected current technical details and identified translation/link issues.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native-language editor; native review can improve idiom and publication polish.",
+        "Action release lines and Node.js lifecycle were checked against official project sources on 2026-11-28; workflow examples were not executed and compatibility was not tested on self-hosted runners.",
+        "The Markdown/YAML examples and links were inspected statically. No site build, deployment, or post-publication verification was performed."
+      ]
+    }
+  }
+}

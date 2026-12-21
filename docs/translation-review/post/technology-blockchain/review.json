@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/technology-blockchain/index.ar.md": {
+      "source": "post/technology-blockchain/index.md",
+      "sourceHash": "1fe22d7e46179fc09bc4399b73d0410f4602a58ff2fdeebe7a3e6daf66f3f18e",
+      "translationHash": "313332d827244bf79d2ff7b270ef3a9c7ec2c1bc9fabbf4921b25782f9931bb1",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳で二重支払い、UTXO、合意、再編成を照合し、絶対に改ざんできないという記述を修正。 原文の正確な具体例を再照合して復元。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Bitcoin開発者資料と白書でヘッダー、PoW、ノンス、報酬の意味を確認。NFTの著作権の説明も修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "一様な256ビットハッシュの目標以下となる確率を (T+1)/2^256 と明示。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行プログラムの掲載なし。連鎖図を修正し、13版のMermaidと数式をEdgeで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Bitcoin白書、ブロックチェーンと採掘の公式開発者資料を確認し参照を追加。"
+        }
+      },
+      "summary": "二重支払い、ハッシュ、採掘、再編成の説明を全版で修正し、確率と限界を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者と暗号技術の専門家の確認は未実施。",
+        "13版の描画はローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/technology-blockchain/index.de.md": {
+      "source": "post/technology-blockchain/index.md",
+      "sourceHash": "1fe22d7e46179fc09bc4399b73d0410f4602a58ff2fdeebe7a3e6daf66f3f18e",
+      "translationHash": "53015ec906253b879db57b7b0c24c9a5eaf4d8980323fd206e42f575e8093c04",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳で二重支払い、UTXO、合意、再編成を照合し、絶対に改ざんできないという記述を修正。 原文の正確な具体例を再照合して復元。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Bitcoin開発者資料と白書でヘッダー、PoW、ノンス、報酬の意味を確認。NFTの著作権の説明も修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "一様な256ビットハッシュの目標以下となる確率を (T+1)/2^256 と明示。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行プログラムの掲載なし。連鎖図を修正し、13版のMermaidと数式をEdgeで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Bitcoin白書、ブロックチェーンと採掘の公式開発者資料を確認し参照を追加。"
+        }
+      },
+      "summary": "二重支払い、ハッシュ、採掘、再編成の説明を全版で修正し、確率と限界を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者と暗号技術の専門家の確認は未実施。",
+        "13版の描画はローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/technology-blockchain/index.en.md": {
+      "source": "post/technology-blockchain/index.md",
+      "sourceHash": "1fe22d7e46179fc09bc4399b73d0410f4602a58ff2fdeebe7a3e6daf66f3f18e",
+      "translationHash": "f68f9627aa4272fed78f5bf4d76d93286dfba97acc744fbe9d32b7d3120d7b53",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳で二重支払い、UTXO、合意、再編成を照合し、絶対に改ざんできないという記述を修正。 原文の正確な具体例を再照合して復元。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Bitcoin開発者資料と白書でヘッダー、PoW、ノンス、報酬の意味を確認。NFTの著作権の説明も修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "一様な256ビットハッシュの目標以下となる確率を (T+1)/2^256 と明示。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行プログラムの掲載なし。連鎖図を修正し、13版のMermaidと数式をEdgeで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Bitcoin白書、ブロックチェーンと採掘の公式開発者資料を確認し参照を追加。"
+        }
+      },
+      "summary": "二重支払い、ハッシュ、採掘、再編成の説明を全版で修正し、確率と限界を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者と暗号技術の専門家の確認は未実施。",
+        "13版の描画はローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/technology-blockchain/index.es.md": {
+      "source": "post/technology-blockchain/index.md",
+      "sourceHash": "1fe22d7e46179fc09bc4399b73d0410f4602a58ff2fdeebe7a3e6daf66f3f18e",
+      "translationHash": "a2676df708f5d677a9df4c0543694647e5e2cbd6e15b13644bc2a43e06bd9616",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳で二重支払い、UTXO、合意、再編成を照合し、絶対に改ざんできないという記述を修正。 原文の正確な具体例を再照合して復元。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Bitcoin開発者資料と白書でヘッダー、PoW、ノンス、報酬の意味を確認。NFTの著作権の説明も修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "一様な256ビットハッシュの目標以下となる確率を (T+1)/2^256 と明示。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行プログラムの掲載なし。連鎖図を修正し、13版のMermaidと数式をEdgeで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Bitcoin白書、ブロックチェーンと採掘の公式開発者資料を確認し参照を追加。"
+        }
+      },
+      "summary": "二重支払い、ハッシュ、採掘、再編成の説明を全版で修正し、確率と限界を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者と暗号技術の専門家の確認は未実施。",
+        "13版の描画はローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/technology-blockchain/index.fr.md": {
+      "source": "post/technology-blockchain/index.md",
+      "sourceHash": "1fe22d7e46179fc09bc4399b73d0410f4602a58ff2fdeebe7a3e6daf66f3f18e",
+      "translationHash": "f6908966bb3cf552591b126dccce51e267dce1c54e661b7cd3570df471a33f87",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳で二重支払い、UTXO、合意、再編成を照合し、絶対に改ざんできないという記述を修正。 原文の正確な具体例を再照合して復元。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Bitcoin開発者資料と白書でヘッダー、PoW、ノンス、報酬の意味を確認。NFTの著作権の説明も修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "一様な256ビットハッシュの目標以下となる確率を (T+1)/2^256 と明示。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行プログラムの掲載なし。連鎖図を修正し、13版のMermaidと数式をEdgeで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Bitcoin白書、ブロックチェーンと採掘の公式開発者資料を確認し参照を追加。"
+        }
+      },
+      "summary": "二重支払い、ハッシュ、採掘、再編成の説明を全版で修正し、確率と限界を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者と暗号技術の専門家の確認は未実施。",
+        "13版の描画はローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/technology-blockchain/index.hi.md": {
+      "source": "post/technology-blockchain/index.md",
+      "sourceHash": "1fe22d7e46179fc09bc4399b73d0410f4602a58ff2fdeebe7a3e6daf66f3f18e",
+      "translationHash": "15c480c967d75111a1a8bb775df05292b45f491b5d116b5d9d2765af207cd2aa",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳で二重支払い、UTXO、合意、再編成を照合し、絶対に改ざんできないという記述を修正。 原文の正確な具体例を再照合して復元。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Bitcoin開発者資料と白書でヘッダー、PoW、ノンス、報酬の意味を確認。NFTの著作権の説明も修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "一様な256ビットハッシュの目標以下となる確率を (T+1)/2^256 と明示。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行プログラムの掲載なし。連鎖図を修正し、13版のMermaidと数式をEdgeで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Bitcoin白書、ブロックチェーンと採掘の公式開発者資料を確認し参照を追加。"
+        }
+      },
+      "summary": "二重支払い、ハッシュ、採掘、再編成の説明を全版で修正し、確率と限界を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者と暗号技術の専門家の確認は未実施。",
+        "13版の描画はローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/technology-blockchain/index.id.md": {
+      "source": "post/technology-blockchain/index.md",
+      "sourceHash": "1fe22d7e46179fc09bc4399b73d0410f4602a58ff2fdeebe7a3e6daf66f3f18e",
+      "translationHash": "3c607e9a9217c1a3dc39758de38f76f5231edcd998f8b868028f253f4509701c",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳で二重支払い、UTXO、合意、再編成を照合し、絶対に改ざんできないという記述を修正。 原文の正確な具体例を再照合して復元。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Bitcoin開発者資料と白書でヘッダー、PoW、ノンス、報酬の意味を確認。NFTの著作権の説明も修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "一様な256ビットハッシュの目標以下となる確率を (T+1)/2^256 と明示。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行プログラムの掲載なし。連鎖図を修正し、13版のMermaidと数式をEdgeで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Bitcoin白書、ブロックチェーンと採掘の公式開発者資料を確認し参照を追加。"
+        }
+      },
+      "summary": "二重支払い、ハッシュ、採掘、再編成の説明を全版で修正し、確率と限界を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者と暗号技術の専門家の確認は未実施。",
+        "13版の描画はローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/technology-blockchain/index.ko.md": {
+      "source": "post/technology-blockchain/index.md",
+      "sourceHash": "1fe22d7e46179fc09bc4399b73d0410f4602a58ff2fdeebe7a3e6daf66f3f18e",
+      "translationHash": "4c8267c164b58b11d5b131af07e610acd7aeefe80f084973be49686e7e37d4ab",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳で二重支払い、UTXO、合意、再編成を照合し、絶対に改ざんできないという記述を修正。 原文の正確な具体例を再照合して復元。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Bitcoin開発者資料と白書でヘッダー、PoW、ノンス、報酬の意味を確認。NFTの著作権の説明も修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "一様な256ビットハッシュの目標以下となる確率を (T+1)/2^256 と明示。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行プログラムの掲載なし。連鎖図を修正し、13版のMermaidと数式をEdgeで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Bitcoin白書、ブロックチェーンと採掘の公式開発者資料を確認し参照を追加。"
+        }
+      },
+      "summary": "二重支払い、ハッシュ、採掘、再編成の説明を全版で修正し、確率と限界を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者と暗号技術の専門家の確認は未実施。",
+        "13版の描画はローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/technology-blockchain/index.pt.md": {
+      "source": "post/technology-blockchain/index.md",
+      "sourceHash": "1fe22d7e46179fc09bc4399b73d0410f4602a58ff2fdeebe7a3e6daf66f3f18e",
+      "translationHash": "c481e9cdcd78507488ae02d84a6ac5df207df457112bc88e1a948aa22d6d6ed2",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳で二重支払い、UTXO、合意、再編成を照合し、絶対に改ざんできないという記述を修正。 原文の正確な具体例を再照合して復元。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Bitcoin開発者資料と白書でヘッダー、PoW、ノンス、報酬の意味を確認。NFTの著作権の説明も修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "一様な256ビットハッシュの目標以下となる確率を (T+1)/2^256 と明示。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行プログラムの掲載なし。連鎖図を修正し、13版のMermaidと数式をEdgeで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Bitcoin白書、ブロックチェーンと採掘の公式開発者資料を確認し参照を追加。"
+        }
+      },
+      "summary": "二重支払い、ハッシュ、採掘、再編成の説明を全版で修正し、確率と限界を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者と暗号技術の専門家の確認は未実施。",
+        "13版の描画はローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/technology-blockchain/index.ru.md": {
+      "source": "post/technology-blockchain/index.md",
+      "sourceHash": "1fe22d7e46179fc09bc4399b73d0410f4602a58ff2fdeebe7a3e6daf66f3f18e",
+      "translationHash": "a192f5f1472c8f55d114ca916c67ed37f02ac8803c80070ff2e6a6f3d13d8171",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳で二重支払い、UTXO、合意、再編成を照合し、絶対に改ざんできないという記述を修正。 原文の正確な具体例を再照合して復元。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Bitcoin開発者資料と白書でヘッダー、PoW、ノンス、報酬の意味を確認。NFTの著作権の説明も修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "一様な256ビットハッシュの目標以下となる確率を (T+1)/2^256 と明示。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行プログラムの掲載なし。連鎖図を修正し、13版のMermaidと数式をEdgeで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Bitcoin白書、ブロックチェーンと採掘の公式開発者資料を確認し参照を追加。"
+        }
+      },
+      "summary": "二重支払い、ハッシュ、採掘、再編成の説明を全版で修正し、確率と限界を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者と暗号技術の専門家の確認は未実施。",
+        "13版の描画はローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/technology-blockchain/index.zh-cn.md": {
+      "source": "post/technology-blockchain/index.md",
+      "sourceHash": "1fe22d7e46179fc09bc4399b73d0410f4602a58ff2fdeebe7a3e6daf66f3f18e",
+      "translationHash": "92162056762e9a32e93987a53fcccb2866aec2c8ca1fe8e30e97e4b2c9f66faf",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳で二重支払い、UTXO、合意、再編成を照合し、絶対に改ざんできないという記述を修正。 原文の正確な具体例を再照合して復元。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Bitcoin開発者資料と白書でヘッダー、PoW、ノンス、報酬の意味を確認。NFTの著作権の説明も修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "一様な256ビットハッシュの目標以下となる確率を (T+1)/2^256 と明示。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行プログラムの掲載なし。連鎖図を修正し、13版のMermaidと数式をEdgeで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Bitcoin白書、ブロックチェーンと採掘の公式開発者資料を確認し参照を追加。"
+        }
+      },
+      "summary": "二重支払い、ハッシュ、採掘、再編成の説明を全版で修正し、確率と限界を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者と暗号技術の専門家の確認は未実施。",
+        "13版の描画はローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/technology-blockchain/index.zh-tw.md": {
+      "source": "post/technology-blockchain/index.md",
+      "sourceHash": "1fe22d7e46179fc09bc4399b73d0410f4602a58ff2fdeebe7a3e6daf66f3f18e",
+      "translationHash": "8ef76e21356e9be5e3e7efe17e2adc3813134a6ccb229d2e32b26acdd5daa3bc",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳で二重支払い、UTXO、合意、再編成を照合し、絶対に改ざんできないという記述を修正。 原文の正確な具体例を再照合して復元。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Bitcoin開発者資料と白書でヘッダー、PoW、ノンス、報酬の意味を確認。NFTの著作権の説明も修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "一様な256ビットハッシュの目標以下となる確率を (T+1)/2^256 と明示。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行プログラムの掲載なし。連鎖図を修正し、13版のMermaidと数式をEdgeで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Bitcoin白書、ブロックチェーンと採掘の公式開発者資料を確認し参照を追加。"
+        }
+      },
+      "summary": "二重支払い、ハッシュ、採掘、再編成の説明を全版で修正し、確率と限界を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者と暗号技術の専門家の確認は未実施。",
+        "13版の描画はローカルで確認。公開後確認は未実施。"
+      ]
+    }
+  }
+}

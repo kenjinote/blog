@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-konosuke-matsushita/index.es.md": {
+      "source": "post/biography-konosuke-matsushita/index.md",
+      "sourceHash": "9ee17ed1491e131955ca542421c7e2612e95d1c432195e9266763b2eb4d6320c",
+      "translationHash": "9613629bd0c71a0bb2cde532de47cc77d0b9babd6da255f880f7e61a78795a08",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Spanish edition and Mermaid diagram with Japanese; clarified the GHQ order to resign from company leadership, the 1947 reversal, and the resulting continuity in office."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Changed the overly narrow “industrial patriotism” heading to service to society through industry; clarified the Shōwa-era economic crisis and corrected the duplicated translation of GHQ’s name."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations or mathematical derivations appear."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The Mermaid diagram is conceptual; no executable code appears."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "Neither edition contains inline links; no link destinations require comparison."
+        }
+      },
+      "summary": "Reviewed the complete Spanish translation against Japanese and Panasonic primary history; corrected misleading postwar wording, a duplicated institutional name, and historical terminology.",
+      "limitations": [
+        "AI-only review; no independent Spanish native-speaker or Matsushita historian review.",
+        "Public rendering and external verification remain pending."
+      ]
+    }
+  }
+}

@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/how-ssd-nand-flash-work/index.ar.md": {
+      "source": "post/how-ssd-nand-flash-work/index.md",
+      "sourceHash": "92f1d1b737c75f9d534e34e410dd991d912025e0d49d13be173e175bbcc01ce7",
+      "translationHash": "88ec7294c22c9f04158bb73a849da94a895486d2a9df3a1aee7d2da028ce6bd6",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でNANDセル、SLCからQLC、P/E耐久性、ページとブロック、FTL、GC、TRIMを照合。製品依存の条件を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "しきい値電圧、浮遊ゲート、チャージトラップ、TBW、ウェアレベリング、書き込み増幅を資料と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "1〜4ビットと2〜16状態の対応、書き込み増幅のNAND書き込み量とホスト書き込み量の比を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。コントローラ構成とTRIMの図を確認。13版で式と図をローカル描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Kingstonのフラッシュ資料とMicrosoftのTRIM文書2件をHTTP 200で確認。"
+        }
+      },
+      "summary": "HDDからの完全移行という断定、セル寿命の固定値、TRIMの即時消去という誤解を避ける説明に修正。TBWとP/E回数、書き込み増幅を区別。",
+      "limitations": [
+        "Codex (AI) による校閲。記憶媒体の専門家と母語話者による独立校閲は未実施。",
+        "実機の耐久試験や性能測定は未実施。製品別の保証条件は個別確認が必要。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/how-ssd-nand-flash-work/index.de.md": {
+      "source": "post/how-ssd-nand-flash-work/index.md",
+      "sourceHash": "92f1d1b737c75f9d534e34e410dd991d912025e0d49d13be173e175bbcc01ce7",
+      "translationHash": "0d50988d47f3dec654e0dc78ed1cbca0d50dcc257897fad087fd3fe21a9a8f1d",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でNANDセル、SLCからQLC、P/E耐久性、ページとブロック、FTL、GC、TRIMを照合。製品依存の条件を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "しきい値電圧、浮遊ゲート、チャージトラップ、TBW、ウェアレベリング、書き込み増幅を資料と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "1〜4ビットと2〜16状態の対応、書き込み増幅のNAND書き込み量とホスト書き込み量の比を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。コントローラ構成とTRIMの図を確認。13版で式と図をローカル描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Kingstonのフラッシュ資料とMicrosoftのTRIM文書2件をHTTP 200で確認。"
+        }
+      },
+      "summary": "HDDからの完全移行という断定、セル寿命の固定値、TRIMの即時消去という誤解を避ける説明に修正。TBWとP/E回数、書き込み増幅を区別。",
+      "limitations": [
+        "Codex (AI) による校閲。記憶媒体の専門家と母語話者による独立校閲は未実施。",
+        "実機の耐久試験や性能測定は未実施。製品別の保証条件は個別確認が必要。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/how-ssd-nand-flash-work/index.en.md": {
+      "source": "post/how-ssd-nand-flash-work/index.md",
+      "sourceHash": "92f1d1b737c75f9d534e34e410dd991d912025e0d49d13be173e175bbcc01ce7",
+      "translationHash": "b7a5dd0ca6547259596a83dd828a8dc064369a88543ba05548340eb7d630b15f",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でNANDセル、SLCからQLC、P/E耐久性、ページとブロック、FTL、GC、TRIMを照合。製品依存の条件を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "しきい値電圧、浮遊ゲート、チャージトラップ、TBW、ウェアレベリング、書き込み増幅を資料と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "1〜4ビットと2〜16状態の対応、書き込み増幅のNAND書き込み量とホスト書き込み量の比を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。コントローラ構成とTRIMの図を確認。13版で式と図をローカル描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Kingstonのフラッシュ資料とMicrosoftのTRIM文書2件をHTTP 200で確認。"
+        }
+      },
+      "summary": "HDDからの完全移行という断定、セル寿命の固定値、TRIMの即時消去という誤解を避ける説明に修正。TBWとP/E回数、書き込み増幅を区別。",
+      "limitations": [
+        "Codex (AI) による校閲。記憶媒体の専門家と母語話者による独立校閲は未実施。",
+        "実機の耐久試験や性能測定は未実施。製品別の保証条件は個別確認が必要。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/how-ssd-nand-flash-work/index.es.md": {
+      "source": "post/how-ssd-nand-flash-work/index.md",
+      "sourceHash": "92f1d1b737c75f9d534e34e410dd991d912025e0d49d13be173e175bbcc01ce7",
+      "translationHash": "1c2bfd69f63a1a3c58cad4df5f881a69c116ca4e434baf90ea4e734cf7329ed2",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でNANDセル、SLCからQLC、P/E耐久性、ページとブロック、FTL、GC、TRIMを照合。製品依存の条件を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "しきい値電圧、浮遊ゲート、チャージトラップ、TBW、ウェアレベリング、書き込み増幅を資料と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "1〜4ビットと2〜16状態の対応、書き込み増幅のNAND書き込み量とホスト書き込み量の比を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。コントローラ構成とTRIMの図を確認。13版で式と図をローカル描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Kingstonのフラッシュ資料とMicrosoftのTRIM文書2件をHTTP 200で確認。"
+        }
+      },
+      "summary": "HDDからの完全移行という断定、セル寿命の固定値、TRIMの即時消去という誤解を避ける説明に修正。TBWとP/E回数、書き込み増幅を区別。",
+      "limitations": [
+        "Codex (AI) による校閲。記憶媒体の専門家と母語話者による独立校閲は未実施。",
+        "実機の耐久試験や性能測定は未実施。製品別の保証条件は個別確認が必要。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/how-ssd-nand-flash-work/index.fr.md": {
+      "source": "post/how-ssd-nand-flash-work/index.md",
+      "sourceHash": "92f1d1b737c75f9d534e34e410dd991d912025e0d49d13be173e175bbcc01ce7",
+      "translationHash": "0b62b6a8d676af2411496b0803e4408c91629f7ff26d573d21628f68f6afa633",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でNANDセル、SLCからQLC、P/E耐久性、ページとブロック、FTL、GC、TRIMを照合。製品依存の条件を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "しきい値電圧、浮遊ゲート、チャージトラップ、TBW、ウェアレベリング、書き込み増幅を資料と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "1〜4ビットと2〜16状態の対応、書き込み増幅のNAND書き込み量とホスト書き込み量の比を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。コントローラ構成とTRIMの図を確認。13版で式と図をローカル描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Kingstonのフラッシュ資料とMicrosoftのTRIM文書2件をHTTP 200で確認。"
+        }
+      },
+      "summary": "HDDからの完全移行という断定、セル寿命の固定値、TRIMの即時消去という誤解を避ける説明に修正。TBWとP/E回数、書き込み増幅を区別。",
+      "limitations": [
+        "Codex (AI) による校閲。記憶媒体の専門家と母語話者による独立校閲は未実施。",
+        "実機の耐久試験や性能測定は未実施。製品別の保証条件は個別確認が必要。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/how-ssd-nand-flash-work/index.hi.md": {
+      "source": "post/how-ssd-nand-flash-work/index.md",
+      "sourceHash": "92f1d1b737c75f9d534e34e410dd991d912025e0d49d13be173e175bbcc01ce7",
+      "translationHash": "46fae776d3a24f2b6f4a527ceee3eac709757ff7c16f12dd43b1c45d3b1c49b1",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でNANDセル、SLCからQLC、P/E耐久性、ページとブロック、FTL、GC、TRIMを照合。製品依存の条件を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "しきい値電圧、浮遊ゲート、チャージトラップ、TBW、ウェアレベリング、書き込み増幅を資料と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "1〜4ビットと2〜16状態の対応、書き込み増幅のNAND書き込み量とホスト書き込み量の比を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。コントローラ構成とTRIMの図を確認。13版で式と図をローカル描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Kingstonのフラッシュ資料とMicrosoftのTRIM文書2件をHTTP 200で確認。"
+        }
+      },
+      "summary": "HDDからの完全移行という断定、セル寿命の固定値、TRIMの即時消去という誤解を避ける説明に修正。TBWとP/E回数、書き込み増幅を区別。",
+      "limitations": [
+        "Codex (AI) による校閲。記憶媒体の専門家と母語話者による独立校閲は未実施。",
+        "実機の耐久試験や性能測定は未実施。製品別の保証条件は個別確認が必要。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/how-ssd-nand-flash-work/index.id.md": {
+      "source": "post/how-ssd-nand-flash-work/index.md",
+      "sourceHash": "92f1d1b737c75f9d534e34e410dd991d912025e0d49d13be173e175bbcc01ce7",
+      "translationHash": "671aa9af1e2b404297bf70fd2c44a47570a149fa43f1bea0109654d4a2655ef9",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でNANDセル、SLCからQLC、P/E耐久性、ページとブロック、FTL、GC、TRIMを照合。製品依存の条件を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "しきい値電圧、浮遊ゲート、チャージトラップ、TBW、ウェアレベリング、書き込み増幅を資料と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "1〜4ビットと2〜16状態の対応、書き込み増幅のNAND書き込み量とホスト書き込み量の比を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。コントローラ構成とTRIMの図を確認。13版で式と図をローカル描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Kingstonのフラッシュ資料とMicrosoftのTRIM文書2件をHTTP 200で確認。"
+        }
+      },
+      "summary": "HDDからの完全移行という断定、セル寿命の固定値、TRIMの即時消去という誤解を避ける説明に修正。TBWとP/E回数、書き込み増幅を区別。",
+      "limitations": [
+        "Codex (AI) による校閲。記憶媒体の専門家と母語話者による独立校閲は未実施。",
+        "実機の耐久試験や性能測定は未実施。製品別の保証条件は個別確認が必要。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/how-ssd-nand-flash-work/index.ko.md": {
+      "source": "post/how-ssd-nand-flash-work/index.md",
+      "sourceHash": "92f1d1b737c75f9d534e34e410dd991d912025e0d49d13be173e175bbcc01ce7",
+      "translationHash": "b99c79d8eb2275084d5ede0c29d2fba6e8e9f9473a64dd6c75cb4530bb313262",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でNANDセル、SLCからQLC、P/E耐久性、ページとブロック、FTL、GC、TRIMを照合。製品依存の条件を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "しきい値電圧、浮遊ゲート、チャージトラップ、TBW、ウェアレベリング、書き込み増幅を資料と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "1〜4ビットと2〜16状態の対応、書き込み増幅のNAND書き込み量とホスト書き込み量の比を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。コントローラ構成とTRIMの図を確認。13版で式と図をローカル描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Kingstonのフラッシュ資料とMicrosoftのTRIM文書2件をHTTP 200で確認。"
+        }
+      },
+      "summary": "HDDからの完全移行という断定、セル寿命の固定値、TRIMの即時消去という誤解を避ける説明に修正。TBWとP/E回数、書き込み増幅を区別。",
+      "limitations": [
+        "Codex (AI) による校閲。記憶媒体の専門家と母語話者による独立校閲は未実施。",
+        "実機の耐久試験や性能測定は未実施。製品別の保証条件は個別確認が必要。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/how-ssd-nand-flash-work/index.pt.md": {
+      "source": "post/how-ssd-nand-flash-work/index.md",
+      "sourceHash": "92f1d1b737c75f9d534e34e410dd991d912025e0d49d13be173e175bbcc01ce7",
+      "translationHash": "aa08ccc12f86026cca73deee1e8a64ed130affbcae1a0d61801bfd479407ae1f",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でNANDセル、SLCからQLC、P/E耐久性、ページとブロック、FTL、GC、TRIMを照合。製品依存の条件を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "しきい値電圧、浮遊ゲート、チャージトラップ、TBW、ウェアレベリング、書き込み増幅を資料と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "1〜4ビットと2〜16状態の対応、書き込み増幅のNAND書き込み量とホスト書き込み量の比を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。コントローラ構成とTRIMの図を確認。13版で式と図をローカル描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Kingstonのフラッシュ資料とMicrosoftのTRIM文書2件をHTTP 200で確認。"
+        }
+      },
+      "summary": "HDDからの完全移行という断定、セル寿命の固定値、TRIMの即時消去という誤解を避ける説明に修正。TBWとP/E回数、書き込み増幅を区別。",
+      "limitations": [
+        "Codex (AI) による校閲。記憶媒体の専門家と母語話者による独立校閲は未実施。",
+        "実機の耐久試験や性能測定は未実施。製品別の保証条件は個別確認が必要。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/how-ssd-nand-flash-work/index.ru.md": {
+      "source": "post/how-ssd-nand-flash-work/index.md",
+      "sourceHash": "92f1d1b737c75f9d534e34e410dd991d912025e0d49d13be173e175bbcc01ce7",
+      "translationHash": "62d226b842c9104af78393fc29b8816dd1770312ff58d5aa9525a6c5c1b2d95d",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でNANDセル、SLCからQLC、P/E耐久性、ページとブロック、FTL、GC、TRIMを照合。製品依存の条件を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "しきい値電圧、浮遊ゲート、チャージトラップ、TBW、ウェアレベリング、書き込み増幅を資料と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "1〜4ビットと2〜16状態の対応、書き込み増幅のNAND書き込み量とホスト書き込み量の比を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。コントローラ構成とTRIMの図を確認。13版で式と図をローカル描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Kingstonのフラッシュ資料とMicrosoftのTRIM文書2件をHTTP 200で確認。"
+        }
+      },
+      "summary": "HDDからの完全移行という断定、セル寿命の固定値、TRIMの即時消去という誤解を避ける説明に修正。TBWとP/E回数、書き込み増幅を区別。",
+      "limitations": [
+        "Codex (AI) による校閲。記憶媒体の専門家と母語話者による独立校閲は未実施。",
+        "実機の耐久試験や性能測定は未実施。製品別の保証条件は個別確認が必要。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/how-ssd-nand-flash-work/index.zh-cn.md": {
+      "source": "post/how-ssd-nand-flash-work/index.md",
+      "sourceHash": "92f1d1b737c75f9d534e34e410dd991d912025e0d49d13be173e175bbcc01ce7",
+      "translationHash": "c3595ffbb7d10e732e16655c03037b3c5dacb32c0cecfa42784f9d64a9e6bd81",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でNANDセル、SLCからQLC、P/E耐久性、ページとブロック、FTL、GC、TRIMを照合。製品依存の条件を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "しきい値電圧、浮遊ゲート、チャージトラップ、TBW、ウェアレベリング、書き込み増幅を資料と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "1〜4ビットと2〜16状態の対応、書き込み増幅のNAND書き込み量とホスト書き込み量の比を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。コントローラ構成とTRIMの図を確認。13版で式と図をローカル描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Kingstonのフラッシュ資料とMicrosoftのTRIM文書2件をHTTP 200で確認。"
+        }
+      },
+      "summary": "HDDからの完全移行という断定、セル寿命の固定値、TRIMの即時消去という誤解を避ける説明に修正。TBWとP/E回数、書き込み増幅を区別。",
+      "limitations": [
+        "Codex (AI) による校閲。記憶媒体の専門家と母語話者による独立校閲は未実施。",
+        "実機の耐久試験や性能測定は未実施。製品別の保証条件は個別確認が必要。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/how-ssd-nand-flash-work/index.zh-tw.md": {
+      "source": "post/how-ssd-nand-flash-work/index.md",
+      "sourceHash": "92f1d1b737c75f9d534e34e410dd991d912025e0d49d13be173e175bbcc01ce7",
+      "translationHash": "c4bd6e030a80aa008b8a8ee5d4ac4bb0b87cf7271294cd505a10774bfd6dcc05",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でNANDセル、SLCからQLC、P/E耐久性、ページとブロック、FTL、GC、TRIMを照合。製品依存の条件を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "しきい値電圧、浮遊ゲート、チャージトラップ、TBW、ウェアレベリング、書き込み増幅を資料と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "1〜4ビットと2〜16状態の対応、書き込み増幅のNAND書き込み量とホスト書き込み量の比を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。コントローラ構成とTRIMの図を確認。13版で式と図をローカル描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Kingstonのフラッシュ資料とMicrosoftのTRIM文書2件をHTTP 200で確認。"
+        }
+      },
+      "summary": "HDDからの完全移行という断定、セル寿命の固定値、TRIMの即時消去という誤解を避ける説明に修正。TBWとP/E回数、書き込み増幅を区別。",
+      "limitations": [
+        "Codex (AI) による校閲。記憶媒体の専門家と母語話者による独立校閲は未実施。",
+        "実機の耐久試験や性能測定は未実施。製品別の保証条件は個別確認が必要。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    }
+  }
+}

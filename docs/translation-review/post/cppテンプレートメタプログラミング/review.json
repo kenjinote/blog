@@ -1,0 +1,449 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/cppテンプレートメタプログラミング/index.ar.md": {
+      "source": "post/cppテンプレートメタプログラミング/index.md",
+      "sourceHash": "7ab2b105ccba4e4bcb5b1a5451751cb5ce08494f41699357e57baab3d74b1b6b",
+      "translationHash": "a32ad9903d0c286ed48b9dc1c270d93660fdd4cef8c08c19411efe4bcdf367b2",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "導入から結論まで全編を日本語原文と照合。C++テンプレートの理論上の計算能力と実装上限、SFINAEの適用文脈、if constexprの破棄分岐、constexpr/consteval/Concepts、コンパイル時処理の制約を確認・修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "C++98/11/14/17/20/26、template instantiation、SFINAE、type traits、constexpr、if constexpr、consteval、Conceptsの用語と標準版の対応を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "階乗、Fibonacci漸化式、素数判定の3数式を照合。素朴な再帰版とコンパイラ処理の計算量を区別し、移植可能なコンパイル時間O(N)保証を除去。試し割りの最悪O(√N)を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全9個のC++コード本文が原文・翻訳間で一致することをコメント除外で静的比較。階乗例の閉じフェンス欠落を修復。整数平方根のres*resオーバーフローを避ける比較式に修正。3個のMermaid図の境界と辺数も照合。コードのコンパイル・実行は未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "C++ working draftの公式参照5件のURLが全版で一致することを確認。記事内リンクのslugをcontent/postと照合し未解決0件。外部URLのライブ到達確認は未実施。"
+        }
+      },
+      "summary": "日本語原文と当該翻訳の導入から結論までを全編照合し、数式・用語・コード・図・リンクを確認。確認できた過度な計算量・性能・標準状況の断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。各言語の母語話者・専門翻訳者による独立校閲は未実施。",
+        "C++コードは静的確認のみでコンパイル・実行していない。",
+        "外部URLは記載先とURLを照合したが、ライブ到達性は確認していない。",
+        "この記録は記載した原文・翻訳ハッシュのみが対象。タイ語版は存在せず未確認。サイト全体の校閲後に公開ビルドと公開後確認が必要。"
+      ]
+    },
+    "post/cppテンプレートメタプログラミング/index.de.md": {
+      "source": "post/cppテンプレートメタプログラミング/index.md",
+      "sourceHash": "7ab2b105ccba4e4bcb5b1a5451751cb5ce08494f41699357e57baab3d74b1b6b",
+      "translationHash": "e965e862e94325e171b63b331e47571b762cfebca6bcd360d844cfe7ffc0e24e",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "導入から結論まで全編を日本語原文と照合。C++テンプレートの理論上の計算能力と実装上限、SFINAEの適用文脈、if constexprの破棄分岐、constexpr/consteval/Concepts、コンパイル時処理の制約を確認・修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "C++98/11/14/17/20/26、template instantiation、SFINAE、type traits、constexpr、if constexpr、consteval、Conceptsの用語と標準版の対応を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "階乗、Fibonacci漸化式、素数判定の3数式を照合。素朴な再帰版とコンパイラ処理の計算量を区別し、移植可能なコンパイル時間O(N)保証を除去。試し割りの最悪O(√N)を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全9個のC++コード本文が原文・翻訳間で一致することをコメント除外で静的比較。階乗例の閉じフェンス欠落を修復。整数平方根のres*resオーバーフローを避ける比較式に修正。3個のMermaid図の境界と辺数も照合。コードのコンパイル・実行は未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "C++ working draftの公式参照5件のURLが全版で一致することを確認。記事内リンクのslugをcontent/postと照合し未解決0件。外部URLのライブ到達確認は未実施。"
+        }
+      },
+      "summary": "日本語原文と当該翻訳の導入から結論までを全編照合し、数式・用語・コード・図・リンクを確認。確認できた過度な計算量・性能・標準状況の断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。各言語の母語話者・専門翻訳者による独立校閲は未実施。",
+        "C++コードは静的確認のみでコンパイル・実行していない。",
+        "外部URLは記載先とURLを照合したが、ライブ到達性は確認していない。",
+        "この記録は記載した原文・翻訳ハッシュのみが対象。タイ語版は存在せず未確認。サイト全体の校閲後に公開ビルドと公開後確認が必要。"
+      ]
+    },
+    "post/cppテンプレートメタプログラミング/index.en.md": {
+      "source": "post/cppテンプレートメタプログラミング/index.md",
+      "sourceHash": "7ab2b105ccba4e4bcb5b1a5451751cb5ce08494f41699357e57baab3d74b1b6b",
+      "translationHash": "af5f36976290346be3a13356e6eff0ece9f4d874173e1091fe6a338a5d850903",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "導入から結論まで全編を日本語原文と照合。C++テンプレートの理論上の計算能力と実装上限、SFINAEの適用文脈、if constexprの破棄分岐、constexpr/consteval/Concepts、コンパイル時処理の制約を確認・修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "C++98/11/14/17/20/26、template instantiation、SFINAE、type traits、constexpr、if constexpr、consteval、Conceptsの用語と標準版の対応を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "階乗、Fibonacci漸化式、素数判定の3数式を照合。素朴な再帰版とコンパイラ処理の計算量を区別し、移植可能なコンパイル時間O(N)保証を除去。試し割りの最悪O(√N)を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全9個のC++コード本文が原文・翻訳間で一致することをコメント除外で静的比較。階乗例の閉じフェンス欠落を修復。整数平方根のres*resオーバーフローを避ける比較式に修正。3個のMermaid図の境界と辺数も照合。コードのコンパイル・実行は未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "C++ working draftの公式参照5件のURLが全版で一致することを確認。記事内リンクのslugをcontent/postと照合し未解決0件。外部URLのライブ到達確認は未実施。"
+        }
+      },
+      "summary": "日本語原文と当該翻訳の導入から結論までを全編照合し、数式・用語・コード・図・リンクを確認。確認できた過度な計算量・性能・標準状況の断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。各言語の母語話者・専門翻訳者による独立校閲は未実施。",
+        "C++コードは静的確認のみでコンパイル・実行していない。",
+        "外部URLは記載先とURLを照合したが、ライブ到達性は確認していない。",
+        "この記録は記載した原文・翻訳ハッシュのみが対象。タイ語版は存在せず未確認。サイト全体の校閲後に公開ビルドと公開後確認が必要。"
+      ]
+    },
+    "post/cppテンプレートメタプログラミング/index.es.md": {
+      "source": "post/cppテンプレートメタプログラミング/index.md",
+      "sourceHash": "7ab2b105ccba4e4bcb5b1a5451751cb5ce08494f41699357e57baab3d74b1b6b",
+      "translationHash": "79d52dc1d556213b29c540db02827be87c774b65695189249fb86566386748eb",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "導入から結論まで全編を日本語原文と照合。C++テンプレートの理論上の計算能力と実装上限、SFINAEの適用文脈、if constexprの破棄分岐、constexpr/consteval/Concepts、コンパイル時処理の制約を確認・修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "C++98/11/14/17/20/26、template instantiation、SFINAE、type traits、constexpr、if constexpr、consteval、Conceptsの用語と標準版の対応を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "階乗、Fibonacci漸化式、素数判定の3数式を照合。素朴な再帰版とコンパイラ処理の計算量を区別し、移植可能なコンパイル時間O(N)保証を除去。試し割りの最悪O(√N)を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全9個のC++コード本文が原文・翻訳間で一致することをコメント除外で静的比較。階乗例の閉じフェンス欠落を修復。整数平方根のres*resオーバーフローを避ける比較式に修正。3個のMermaid図の境界と辺数も照合。コードのコンパイル・実行は未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "C++ working draftの公式参照5件のURLが全版で一致することを確認。記事内リンクのslugをcontent/postと照合し未解決0件。外部URLのライブ到達確認は未実施。"
+        }
+      },
+      "summary": "日本語原文と当該翻訳の導入から結論までを全編照合し、数式・用語・コード・図・リンクを確認。確認できた過度な計算量・性能・標準状況の断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。各言語の母語話者・専門翻訳者による独立校閲は未実施。",
+        "C++コードは静的確認のみでコンパイル・実行していない。",
+        "外部URLは記載先とURLを照合したが、ライブ到達性は確認していない。",
+        "この記録は記載した原文・翻訳ハッシュのみが対象。タイ語版は存在せず未確認。サイト全体の校閲後に公開ビルドと公開後確認が必要。"
+      ]
+    },
+    "post/cppテンプレートメタプログラミング/index.fr.md": {
+      "source": "post/cppテンプレートメタプログラミング/index.md",
+      "sourceHash": "7ab2b105ccba4e4bcb5b1a5451751cb5ce08494f41699357e57baab3d74b1b6b",
+      "translationHash": "b4739729f577045679a61c0055d5475f0a857cb73718b2d6ccb44429fd6d80fd",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "導入から結論まで全編を日本語原文と照合。C++テンプレートの理論上の計算能力と実装上限、SFINAEの適用文脈、if constexprの破棄分岐、constexpr/consteval/Concepts、コンパイル時処理の制約を確認・修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "C++98/11/14/17/20/26、template instantiation、SFINAE、type traits、constexpr、if constexpr、consteval、Conceptsの用語と標準版の対応を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "階乗、Fibonacci漸化式、素数判定の3数式を照合。素朴な再帰版とコンパイラ処理の計算量を区別し、移植可能なコンパイル時間O(N)保証を除去。試し割りの最悪O(√N)を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全9個のC++コード本文が原文・翻訳間で一致することをコメント除外で静的比較。階乗例の閉じフェンス欠落を修復。整数平方根のres*resオーバーフローを避ける比較式に修正。3個のMermaid図の境界と辺数も照合。コードのコンパイル・実行は未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "C++ working draftの公式参照5件のURLが全版で一致することを確認。記事内リンクのslugをcontent/postと照合し未解決0件。外部URLのライブ到達確認は未実施。"
+        }
+      },
+      "summary": "日本語原文と当該翻訳の導入から結論までを全編照合し、数式・用語・コード・図・リンクを確認。確認できた過度な計算量・性能・標準状況の断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。各言語の母語話者・専門翻訳者による独立校閲は未実施。",
+        "C++コードは静的確認のみでコンパイル・実行していない。",
+        "外部URLは記載先とURLを照合したが、ライブ到達性は確認していない。",
+        "この記録は記載した原文・翻訳ハッシュのみが対象。タイ語版は存在せず未確認。サイト全体の校閲後に公開ビルドと公開後確認が必要。"
+      ]
+    },
+    "post/cppテンプレートメタプログラミング/index.hi.md": {
+      "source": "post/cppテンプレートメタプログラミング/index.md",
+      "sourceHash": "7ab2b105ccba4e4bcb5b1a5451751cb5ce08494f41699357e57baab3d74b1b6b",
+      "translationHash": "9ac9032fe5c98db1708b59f80f315227181881606b2497baf663902d605f7224",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "導入から結論まで全編を日本語原文と照合。C++テンプレートの理論上の計算能力と実装上限、SFINAEの適用文脈、if constexprの破棄分岐、constexpr/consteval/Concepts、コンパイル時処理の制約を確認・修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "C++98/11/14/17/20/26、template instantiation、SFINAE、type traits、constexpr、if constexpr、consteval、Conceptsの用語と標準版の対応を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "階乗、Fibonacci漸化式、素数判定の3数式を照合。素朴な再帰版とコンパイラ処理の計算量を区別し、移植可能なコンパイル時間O(N)保証を除去。試し割りの最悪O(√N)を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全9個のC++コード本文が原文・翻訳間で一致することをコメント除外で静的比較。階乗例の閉じフェンス欠落を修復。整数平方根のres*resオーバーフローを避ける比較式に修正。3個のMermaid図の境界と辺数も照合。コードのコンパイル・実行は未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "C++ working draftの公式参照5件のURLが全版で一致することを確認。記事内リンクのslugをcontent/postと照合し未解決0件。外部URLのライブ到達確認は未実施。"
+        }
+      },
+      "summary": "日本語原文と当該翻訳の導入から結論までを全編照合し、数式・用語・コード・図・リンクを確認。確認できた過度な計算量・性能・標準状況の断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。各言語の母語話者・専門翻訳者による独立校閲は未実施。",
+        "C++コードは静的確認のみでコンパイル・実行していない。",
+        "外部URLは記載先とURLを照合したが、ライブ到達性は確認していない。",
+        "この記録は記載した原文・翻訳ハッシュのみが対象。タイ語版は存在せず未確認。サイト全体の校閲後に公開ビルドと公開後確認が必要。"
+      ]
+    },
+    "post/cppテンプレートメタプログラミング/index.id.md": {
+      "source": "post/cppテンプレートメタプログラミング/index.md",
+      "sourceHash": "7ab2b105ccba4e4bcb5b1a5451751cb5ce08494f41699357e57baab3d74b1b6b",
+      "translationHash": "0e31b20acfcd51a0f677089e19f2a8f78f7336a0854aa58de96586fdde7aed55",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "導入から結論まで全編を日本語原文と照合。C++テンプレートの理論上の計算能力と実装上限、SFINAEの適用文脈、if constexprの破棄分岐、constexpr/consteval/Concepts、コンパイル時処理の制約を確認・修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "C++98/11/14/17/20/26、template instantiation、SFINAE、type traits、constexpr、if constexpr、consteval、Conceptsの用語と標準版の対応を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "階乗、Fibonacci漸化式、素数判定の3数式を照合。素朴な再帰版とコンパイラ処理の計算量を区別し、移植可能なコンパイル時間O(N)保証を除去。試し割りの最悪O(√N)を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全9個のC++コード本文が原文・翻訳間で一致することをコメント除外で静的比較。階乗例の閉じフェンス欠落を修復。整数平方根のres*resオーバーフローを避ける比較式に修正。3個のMermaid図の境界と辺数も照合。コードのコンパイル・実行は未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "C++ working draftの公式参照5件のURLが全版で一致することを確認。記事内リンクのslugをcontent/postと照合し未解決0件。外部URLのライブ到達確認は未実施。"
+        }
+      },
+      "summary": "日本語原文と当該翻訳の導入から結論までを全編照合し、数式・用語・コード・図・リンクを確認。確認できた過度な計算量・性能・標準状況の断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。各言語の母語話者・専門翻訳者による独立校閲は未実施。",
+        "C++コードは静的確認のみでコンパイル・実行していない。",
+        "外部URLは記載先とURLを照合したが、ライブ到達性は確認していない。",
+        "この記録は記載した原文・翻訳ハッシュのみが対象。タイ語版は存在せず未確認。サイト全体の校閲後に公開ビルドと公開後確認が必要。"
+      ]
+    },
+    "post/cppテンプレートメタプログラミング/index.ko.md": {
+      "source": "post/cppテンプレートメタプログラミング/index.md",
+      "sourceHash": "7ab2b105ccba4e4bcb5b1a5451751cb5ce08494f41699357e57baab3d74b1b6b",
+      "translationHash": "f55497f6f14cea0bac0eefc94cd4a51573059db18ddaa51d80fa8f4496af49da",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "導入から結論まで全編を日本語原文と照合。C++テンプレートの理論上の計算能力と実装上限、SFINAEの適用文脈、if constexprの破棄分岐、constexpr/consteval/Concepts、コンパイル時処理の制約を確認・修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "C++98/11/14/17/20/26、template instantiation、SFINAE、type traits、constexpr、if constexpr、consteval、Conceptsの用語と標準版の対応を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "階乗、Fibonacci漸化式、素数判定の3数式を照合。素朴な再帰版とコンパイラ処理の計算量を区別し、移植可能なコンパイル時間O(N)保証を除去。試し割りの最悪O(√N)を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全9個のC++コード本文が原文・翻訳間で一致することをコメント除外で静的比較。階乗例の閉じフェンス欠落を修復。整数平方根のres*resオーバーフローを避ける比較式に修正。3個のMermaid図の境界と辺数も照合。コードのコンパイル・実行は未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "C++ working draftの公式参照5件のURLが全版で一致することを確認。記事内リンクのslugをcontent/postと照合し未解決0件。外部URLのライブ到達確認は未実施。"
+        }
+      },
+      "summary": "日本語原文と当該翻訳の導入から結論までを全編照合し、数式・用語・コード・図・リンクを確認。確認できた過度な計算量・性能・標準状況の断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。各言語の母語話者・専門翻訳者による独立校閲は未実施。",
+        "C++コードは静的確認のみでコンパイル・実行していない。",
+        "外部URLは記載先とURLを照合したが、ライブ到達性は確認していない。",
+        "この記録は記載した原文・翻訳ハッシュのみが対象。タイ語版は存在せず未確認。サイト全体の校閲後に公開ビルドと公開後確認が必要。"
+      ]
+    },
+    "post/cppテンプレートメタプログラミング/index.pt.md": {
+      "source": "post/cppテンプレートメタプログラミング/index.md",
+      "sourceHash": "7ab2b105ccba4e4bcb5b1a5451751cb5ce08494f41699357e57baab3d74b1b6b",
+      "translationHash": "1590789b66fbf4e2e9b207424272fae58a4bbb19f4a1941f98d9a0e8e29a5aa4",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "導入から結論まで全編を日本語原文と照合。C++テンプレートの理論上の計算能力と実装上限、SFINAEの適用文脈、if constexprの破棄分岐、constexpr/consteval/Concepts、コンパイル時処理の制約を確認・修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "C++98/11/14/17/20/26、template instantiation、SFINAE、type traits、constexpr、if constexpr、consteval、Conceptsの用語と標準版の対応を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "階乗、Fibonacci漸化式、素数判定の3数式を照合。素朴な再帰版とコンパイラ処理の計算量を区別し、移植可能なコンパイル時間O(N)保証を除去。試し割りの最悪O(√N)を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全9個のC++コード本文が原文・翻訳間で一致することをコメント除外で静的比較。階乗例の閉じフェンス欠落を修復。整数平方根のres*resオーバーフローを避ける比較式に修正。3個のMermaid図の境界と辺数も照合。コードのコンパイル・実行は未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "C++ working draftの公式参照5件のURLが全版で一致することを確認。記事内リンクのslugをcontent/postと照合し未解決0件。外部URLのライブ到達確認は未実施。"
+        }
+      },
+      "summary": "日本語原文と当該翻訳の導入から結論までを全編照合し、数式・用語・コード・図・リンクを確認。確認できた過度な計算量・性能・標準状況の断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。各言語の母語話者・専門翻訳者による独立校閲は未実施。",
+        "C++コードは静的確認のみでコンパイル・実行していない。",
+        "外部URLは記載先とURLを照合したが、ライブ到達性は確認していない。",
+        "この記録は記載した原文・翻訳ハッシュのみが対象。タイ語版は存在せず未確認。サイト全体の校閲後に公開ビルドと公開後確認が必要。"
+      ]
+    },
+    "post/cppテンプレートメタプログラミング/index.ru.md": {
+      "source": "post/cppテンプレートメタプログラミング/index.md",
+      "sourceHash": "7ab2b105ccba4e4bcb5b1a5451751cb5ce08494f41699357e57baab3d74b1b6b",
+      "translationHash": "c170558bf72902b65fa686e457c8ba9dc5a50a2b5bd473986037225e676f7392",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "導入から結論まで全編を日本語原文と照合。C++テンプレートの理論上の計算能力と実装上限、SFINAEの適用文脈、if constexprの破棄分岐、constexpr/consteval/Concepts、コンパイル時処理の制約を確認・修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "C++98/11/14/17/20/26、template instantiation、SFINAE、type traits、constexpr、if constexpr、consteval、Conceptsの用語と標準版の対応を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "階乗、Fibonacci漸化式、素数判定の3数式を照合。素朴な再帰版とコンパイラ処理の計算量を区別し、移植可能なコンパイル時間O(N)保証を除去。試し割りの最悪O(√N)を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全9個のC++コード本文が原文・翻訳間で一致することをコメント除外で静的比較。階乗例の閉じフェンス欠落を修復。整数平方根のres*resオーバーフローを避ける比較式に修正。3個のMermaid図の境界と辺数も照合。コードのコンパイル・実行は未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "C++ working draftの公式参照5件のURLが全版で一致することを確認。記事内リンクのslugをcontent/postと照合し未解決0件。外部URLのライブ到達確認は未実施。"
+        }
+      },
+      "summary": "日本語原文と当該翻訳の導入から結論までを全編照合し、数式・用語・コード・図・リンクを確認。確認できた過度な計算量・性能・標準状況の断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。各言語の母語話者・専門翻訳者による独立校閲は未実施。",
+        "C++コードは静的確認のみでコンパイル・実行していない。",
+        "外部URLは記載先とURLを照合したが、ライブ到達性は確認していない。",
+        "この記録は記載した原文・翻訳ハッシュのみが対象。タイ語版は存在せず未確認。サイト全体の校閲後に公開ビルドと公開後確認が必要。"
+      ]
+    },
+    "post/cppテンプレートメタプログラミング/index.zh-cn.md": {
+      "source": "post/cppテンプレートメタプログラミング/index.md",
+      "sourceHash": "7ab2b105ccba4e4bcb5b1a5451751cb5ce08494f41699357e57baab3d74b1b6b",
+      "translationHash": "ec71f6bcccc7f6be2102e064ab2751600f8c75976b8f2a21d13de9b44435d006",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "導入から結論まで全編を日本語原文と照合。C++テンプレートの理論上の計算能力と実装上限、SFINAEの適用文脈、if constexprの破棄分岐、constexpr/consteval/Concepts、コンパイル時処理の制約を確認・修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "C++98/11/14/17/20/26、template instantiation、SFINAE、type traits、constexpr、if constexpr、consteval、Conceptsの用語と標準版の対応を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "階乗、Fibonacci漸化式、素数判定の3数式を照合。素朴な再帰版とコンパイラ処理の計算量を区別し、移植可能なコンパイル時間O(N)保証を除去。試し割りの最悪O(√N)を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全9個のC++コード本文が原文・翻訳間で一致することをコメント除外で静的比較。階乗例の閉じフェンス欠落を修復。整数平方根のres*resオーバーフローを避ける比較式に修正。3個のMermaid図の境界と辺数も照合。コードのコンパイル・実行は未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "C++ working draftの公式参照5件のURLが全版で一致することを確認。記事内リンクのslugをcontent/postと照合し未解決0件。外部URLのライブ到達確認は未実施。"
+        }
+      },
+      "summary": "日本語原文と当該翻訳の導入から結論までを全編照合し、数式・用語・コード・図・リンクを確認。確認できた過度な計算量・性能・標準状況の断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。各言語の母語話者・専門翻訳者による独立校閲は未実施。",
+        "C++コードは静的確認のみでコンパイル・実行していない。",
+        "外部URLは記載先とURLを照合したが、ライブ到達性は確認していない。",
+        "この記録は記載した原文・翻訳ハッシュのみが対象。タイ語版は存在せず未確認。サイト全体の校閲後に公開ビルドと公開後確認が必要。"
+      ]
+    },
+    "post/cppテンプレートメタプログラミング/index.zh-tw.md": {
+      "source": "post/cppテンプレートメタプログラミング/index.md",
+      "sourceHash": "7ab2b105ccba4e4bcb5b1a5451751cb5ce08494f41699357e57baab3d74b1b6b",
+      "translationHash": "0329b074d03b468e70364aa08c4be03855eb2168832eef8975644a2f79a4ad1f",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "導入から結論まで全編を日本語原文と照合。C++テンプレートの理論上の計算能力と実装上限、SFINAEの適用文脈、if constexprの破棄分岐、constexpr/consteval/Concepts、コンパイル時処理の制約を確認・修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "C++98/11/14/17/20/26、template instantiation、SFINAE、type traits、constexpr、if constexpr、consteval、Conceptsの用語と標準版の対応を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "階乗、Fibonacci漸化式、素数判定の3数式を照合。素朴な再帰版とコンパイラ処理の計算量を区別し、移植可能なコンパイル時間O(N)保証を除去。試し割りの最悪O(√N)を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全9個のC++コード本文が原文・翻訳間で一致することをコメント除外で静的比較。階乗例の閉じフェンス欠落を修復。整数平方根のres*resオーバーフローを避ける比較式に修正。3個のMermaid図の境界と辺数も照合。コードのコンパイル・実行は未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "C++ working draftの公式参照5件のURLが全版で一致することを確認。記事内リンクのslugをcontent/postと照合し未解決0件。外部URLのライブ到達確認は未実施。"
+        }
+      },
+      "summary": "日本語原文と当該翻訳の導入から結論までを全編照合し、数式・用語・コード・図・リンクを確認。確認できた過度な計算量・性能・標準状況の断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。各言語の母語話者・専門翻訳者による独立校閲は未実施。",
+        "C++コードは静的確認のみでコンパイル・実行していない。",
+        "外部URLは記載先とURLを照合したが、ライブ到達性は確認していない。",
+        "この記録は記載した原文・翻訳ハッシュのみが対象。タイ語版は存在せず未確認。サイト全体の校閲後に公開ビルドと公開後確認が必要。"
+      ]
+    }
+  }
+}

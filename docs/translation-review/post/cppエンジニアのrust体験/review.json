@@ -1,0 +1,449 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/cppエンジニアのrust体験/index.ar.md": {
+      "source": "post/cppエンジニアのrust体験/index.md",
+      "sourceHash": "0f8d58277144654718f4f3e7d38dea74cbcc0b9b71d94def675b9918053774e9",
+      "translationHash": "55a8584259c39e2fa1d1940db283f024851213e465a37b2bf16ba00ca67b6555",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文の導入から結論まで全編を照合。所有権、並行処理、エラー処理、ツール、利点と制約の説明を確認し、裏付けのない経験・採用動向・安全性の断定を除去または限定。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "C++/Rustの所有権・借用・ムーブ、Rc/Arc/shared_ptr、Send/Sync、Mutex、Result/panic、trait/Concepts、Cargo/FFIの用語と文脈を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Amdahlの式を照合。Pを並列化可能割合、Nを並列度として定義し、理想化した速度向上率の上限と説明。式は原文・翻訳で一致。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全6個のC++/Rustコード例と3個のMermaid図を原文・翻訳間で静的照合。ムーブ後unique_ptr、Arc<Mutex<Vec<_>>>、Result/panic、trait dispatchの記述を確認。コードのコンパイル・実行は未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Rust公式資料4件とC++ working draft 1件のURLが原文・各翻訳で一致。記事内リンクはローカルslugを照合し、未解決0件。外部URLのライブ到達確認は未実施。"
+        }
+      },
+      "summary": "日本語原文と当該翻訳の全編を意味・用語・数式・コード・リンクの観点で照合し、確認できた誤訳、陳腐化した主張、過度な断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。対象言語の母語話者・専門翻訳者による独立校閲は未実施。",
+        "コードは静的確認のみで、コンパイル・実行は未実施。",
+        "外部資料はURLと記載内容の対応を確認したが、全URLのライブ到達性確認は未実施。",
+        "この記録は記載した原文・翻訳ハッシュのみが対象。タイ語版は存在せず未確認。サイト全体の校閲後に公開ビルドと公開後確認が必要。"
+      ]
+    },
+    "post/cppエンジニアのrust体験/index.de.md": {
+      "source": "post/cppエンジニアのrust体験/index.md",
+      "sourceHash": "0f8d58277144654718f4f3e7d38dea74cbcc0b9b71d94def675b9918053774e9",
+      "translationHash": "54dad79e9ed809139df5c02a102f33801d58f4901a75a59d9b957a507168f453",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文の導入から結論まで全編を照合。所有権、並行処理、エラー処理、ツール、利点と制約の説明を確認し、裏付けのない経験・採用動向・安全性の断定を除去または限定。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "C++/Rustの所有権・借用・ムーブ、Rc/Arc/shared_ptr、Send/Sync、Mutex、Result/panic、trait/Concepts、Cargo/FFIの用語と文脈を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Amdahlの式を照合。Pを並列化可能割合、Nを並列度として定義し、理想化した速度向上率の上限と説明。式は原文・翻訳で一致。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全6個のC++/Rustコード例と3個のMermaid図を原文・翻訳間で静的照合。ムーブ後unique_ptr、Arc<Mutex<Vec<_>>>、Result/panic、trait dispatchの記述を確認。コードのコンパイル・実行は未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Rust公式資料4件とC++ working draft 1件のURLが原文・各翻訳で一致。記事内リンクはローカルslugを照合し、未解決0件。外部URLのライブ到達確認は未実施。"
+        }
+      },
+      "summary": "日本語原文と当該翻訳の全編を意味・用語・数式・コード・リンクの観点で照合し、確認できた誤訳、陳腐化した主張、過度な断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。対象言語の母語話者・専門翻訳者による独立校閲は未実施。",
+        "コードは静的確認のみで、コンパイル・実行は未実施。",
+        "外部資料はURLと記載内容の対応を確認したが、全URLのライブ到達性確認は未実施。",
+        "この記録は記載した原文・翻訳ハッシュのみが対象。タイ語版は存在せず未確認。サイト全体の校閲後に公開ビルドと公開後確認が必要。"
+      ]
+    },
+    "post/cppエンジニアのrust体験/index.en.md": {
+      "source": "post/cppエンジニアのrust体験/index.md",
+      "sourceHash": "0f8d58277144654718f4f3e7d38dea74cbcc0b9b71d94def675b9918053774e9",
+      "translationHash": "6f506153097a20b11d4a39db8a77c6e686cfcae191eeaa0e10d0745a717d6629",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文の導入から結論まで全編を照合。所有権、並行処理、エラー処理、ツール、利点と制約の説明を確認し、裏付けのない経験・採用動向・安全性の断定を除去または限定。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "C++/Rustの所有権・借用・ムーブ、Rc/Arc/shared_ptr、Send/Sync、Mutex、Result/panic、trait/Concepts、Cargo/FFIの用語と文脈を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Amdahlの式を照合。Pを並列化可能割合、Nを並列度として定義し、理想化した速度向上率の上限と説明。式は原文・翻訳で一致。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全6個のC++/Rustコード例と3個のMermaid図を原文・翻訳間で静的照合。ムーブ後unique_ptr、Arc<Mutex<Vec<_>>>、Result/panic、trait dispatchの記述を確認。コードのコンパイル・実行は未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Rust公式資料4件とC++ working draft 1件のURLが原文・各翻訳で一致。記事内リンクはローカルslugを照合し、未解決0件。外部URLのライブ到達確認は未実施。"
+        }
+      },
+      "summary": "日本語原文と当該翻訳の全編を意味・用語・数式・コード・リンクの観点で照合し、確認できた誤訳、陳腐化した主張、過度な断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。対象言語の母語話者・専門翻訳者による独立校閲は未実施。",
+        "コードは静的確認のみで、コンパイル・実行は未実施。",
+        "外部資料はURLと記載内容の対応を確認したが、全URLのライブ到達性確認は未実施。",
+        "この記録は記載した原文・翻訳ハッシュのみが対象。タイ語版は存在せず未確認。サイト全体の校閲後に公開ビルドと公開後確認が必要。"
+      ]
+    },
+    "post/cppエンジニアのrust体験/index.es.md": {
+      "source": "post/cppエンジニアのrust体験/index.md",
+      "sourceHash": "0f8d58277144654718f4f3e7d38dea74cbcc0b9b71d94def675b9918053774e9",
+      "translationHash": "a54f0422d510f1b8ba7f9e9f559fc03900a908a197b7b443ef08312b4a7d2de7",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文の導入から結論まで全編を照合。所有権、並行処理、エラー処理、ツール、利点と制約の説明を確認し、裏付けのない経験・採用動向・安全性の断定を除去または限定。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "C++/Rustの所有権・借用・ムーブ、Rc/Arc/shared_ptr、Send/Sync、Mutex、Result/panic、trait/Concepts、Cargo/FFIの用語と文脈を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Amdahlの式を照合。Pを並列化可能割合、Nを並列度として定義し、理想化した速度向上率の上限と説明。式は原文・翻訳で一致。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全6個のC++/Rustコード例と3個のMermaid図を原文・翻訳間で静的照合。ムーブ後unique_ptr、Arc<Mutex<Vec<_>>>、Result/panic、trait dispatchの記述を確認。コードのコンパイル・実行は未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Rust公式資料4件とC++ working draft 1件のURLが原文・各翻訳で一致。記事内リンクはローカルslugを照合し、未解決0件。外部URLのライブ到達確認は未実施。"
+        }
+      },
+      "summary": "日本語原文と当該翻訳の全編を意味・用語・数式・コード・リンクの観点で照合し、確認できた誤訳、陳腐化した主張、過度な断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。対象言語の母語話者・専門翻訳者による独立校閲は未実施。",
+        "コードは静的確認のみで、コンパイル・実行は未実施。",
+        "外部資料はURLと記載内容の対応を確認したが、全URLのライブ到達性確認は未実施。",
+        "この記録は記載した原文・翻訳ハッシュのみが対象。タイ語版は存在せず未確認。サイト全体の校閲後に公開ビルドと公開後確認が必要。"
+      ]
+    },
+    "post/cppエンジニアのrust体験/index.fr.md": {
+      "source": "post/cppエンジニアのrust体験/index.md",
+      "sourceHash": "0f8d58277144654718f4f3e7d38dea74cbcc0b9b71d94def675b9918053774e9",
+      "translationHash": "1b32ee69167b22706ce7182e0f04d1f4f6b6338f9c848a0606dd4d82cdb69bfa",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文の導入から結論まで全編を照合。所有権、並行処理、エラー処理、ツール、利点と制約の説明を確認し、裏付けのない経験・採用動向・安全性の断定を除去または限定。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "C++/Rustの所有権・借用・ムーブ、Rc/Arc/shared_ptr、Send/Sync、Mutex、Result/panic、trait/Concepts、Cargo/FFIの用語と文脈を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Amdahlの式を照合。Pを並列化可能割合、Nを並列度として定義し、理想化した速度向上率の上限と説明。式は原文・翻訳で一致。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全6個のC++/Rustコード例と3個のMermaid図を原文・翻訳間で静的照合。ムーブ後unique_ptr、Arc<Mutex<Vec<_>>>、Result/panic、trait dispatchの記述を確認。コードのコンパイル・実行は未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Rust公式資料4件とC++ working draft 1件のURLが原文・各翻訳で一致。記事内リンクはローカルslugを照合し、未解決0件。外部URLのライブ到達確認は未実施。"
+        }
+      },
+      "summary": "日本語原文と当該翻訳の全編を意味・用語・数式・コード・リンクの観点で照合し、確認できた誤訳、陳腐化した主張、過度な断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。対象言語の母語話者・専門翻訳者による独立校閲は未実施。",
+        "コードは静的確認のみで、コンパイル・実行は未実施。",
+        "外部資料はURLと記載内容の対応を確認したが、全URLのライブ到達性確認は未実施。",
+        "この記録は記載した原文・翻訳ハッシュのみが対象。タイ語版は存在せず未確認。サイト全体の校閲後に公開ビルドと公開後確認が必要。"
+      ]
+    },
+    "post/cppエンジニアのrust体験/index.hi.md": {
+      "source": "post/cppエンジニアのrust体験/index.md",
+      "sourceHash": "0f8d58277144654718f4f3e7d38dea74cbcc0b9b71d94def675b9918053774e9",
+      "translationHash": "e9a432c8ea62a951b13af9d5372a43c1a2d982b7e38c32b6e9fa69b3302b81c5",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文の導入から結論まで全編を照合。所有権、並行処理、エラー処理、ツール、利点と制約の説明を確認し、裏付けのない経験・採用動向・安全性の断定を除去または限定。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "C++/Rustの所有権・借用・ムーブ、Rc/Arc/shared_ptr、Send/Sync、Mutex、Result/panic、trait/Concepts、Cargo/FFIの用語と文脈を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Amdahlの式を照合。Pを並列化可能割合、Nを並列度として定義し、理想化した速度向上率の上限と説明。式は原文・翻訳で一致。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全6個のC++/Rustコード例と3個のMermaid図を原文・翻訳間で静的照合。ムーブ後unique_ptr、Arc<Mutex<Vec<_>>>、Result/panic、trait dispatchの記述を確認。コードのコンパイル・実行は未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Rust公式資料4件とC++ working draft 1件のURLが原文・各翻訳で一致。記事内リンクはローカルslugを照合し、未解決0件。外部URLのライブ到達確認は未実施。"
+        }
+      },
+      "summary": "日本語原文と当該翻訳の全編を意味・用語・数式・コード・リンクの観点で照合し、確認できた誤訳、陳腐化した主張、過度な断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。対象言語の母語話者・専門翻訳者による独立校閲は未実施。",
+        "コードは静的確認のみで、コンパイル・実行は未実施。",
+        "外部資料はURLと記載内容の対応を確認したが、全URLのライブ到達性確認は未実施。",
+        "この記録は記載した原文・翻訳ハッシュのみが対象。タイ語版は存在せず未確認。サイト全体の校閲後に公開ビルドと公開後確認が必要。"
+      ]
+    },
+    "post/cppエンジニアのrust体験/index.id.md": {
+      "source": "post/cppエンジニアのrust体験/index.md",
+      "sourceHash": "0f8d58277144654718f4f3e7d38dea74cbcc0b9b71d94def675b9918053774e9",
+      "translationHash": "dcf636345533e98cd518bb17018d9af0f54d38d8d377072eb6f70d70a86c8aa1",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文の導入から結論まで全編を照合。所有権、並行処理、エラー処理、ツール、利点と制約の説明を確認し、裏付けのない経験・採用動向・安全性の断定を除去または限定。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "C++/Rustの所有権・借用・ムーブ、Rc/Arc/shared_ptr、Send/Sync、Mutex、Result/panic、trait/Concepts、Cargo/FFIの用語と文脈を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Amdahlの式を照合。Pを並列化可能割合、Nを並列度として定義し、理想化した速度向上率の上限と説明。式は原文・翻訳で一致。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全6個のC++/Rustコード例と3個のMermaid図を原文・翻訳間で静的照合。ムーブ後unique_ptr、Arc<Mutex<Vec<_>>>、Result/panic、trait dispatchの記述を確認。コードのコンパイル・実行は未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Rust公式資料4件とC++ working draft 1件のURLが原文・各翻訳で一致。記事内リンクはローカルslugを照合し、未解決0件。外部URLのライブ到達確認は未実施。"
+        }
+      },
+      "summary": "日本語原文と当該翻訳の全編を意味・用語・数式・コード・リンクの観点で照合し、確認できた誤訳、陳腐化した主張、過度な断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。対象言語の母語話者・専門翻訳者による独立校閲は未実施。",
+        "コードは静的確認のみで、コンパイル・実行は未実施。",
+        "外部資料はURLと記載内容の対応を確認したが、全URLのライブ到達性確認は未実施。",
+        "この記録は記載した原文・翻訳ハッシュのみが対象。タイ語版は存在せず未確認。サイト全体の校閲後に公開ビルドと公開後確認が必要。"
+      ]
+    },
+    "post/cppエンジニアのrust体験/index.ko.md": {
+      "source": "post/cppエンジニアのrust体験/index.md",
+      "sourceHash": "0f8d58277144654718f4f3e7d38dea74cbcc0b9b71d94def675b9918053774e9",
+      "translationHash": "df0d4a66d99dd7322e971432b8569f14b4d3b68020af39a26436e5dade19f85e",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文の導入から結論まで全編を照合。所有権、並行処理、エラー処理、ツール、利点と制約の説明を確認し、裏付けのない経験・採用動向・安全性の断定を除去または限定。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "C++/Rustの所有権・借用・ムーブ、Rc/Arc/shared_ptr、Send/Sync、Mutex、Result/panic、trait/Concepts、Cargo/FFIの用語と文脈を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Amdahlの式を照合。Pを並列化可能割合、Nを並列度として定義し、理想化した速度向上率の上限と説明。式は原文・翻訳で一致。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全6個のC++/Rustコード例と3個のMermaid図を原文・翻訳間で静的照合。ムーブ後unique_ptr、Arc<Mutex<Vec<_>>>、Result/panic、trait dispatchの記述を確認。コードのコンパイル・実行は未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Rust公式資料4件とC++ working draft 1件のURLが原文・各翻訳で一致。記事内リンクはローカルslugを照合し、未解決0件。外部URLのライブ到達確認は未実施。"
+        }
+      },
+      "summary": "日本語原文と当該翻訳の全編を意味・用語・数式・コード・リンクの観点で照合し、確認できた誤訳、陳腐化した主張、過度な断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。対象言語の母語話者・専門翻訳者による独立校閲は未実施。",
+        "コードは静的確認のみで、コンパイル・実行は未実施。",
+        "外部資料はURLと記載内容の対応を確認したが、全URLのライブ到達性確認は未実施。",
+        "この記録は記載した原文・翻訳ハッシュのみが対象。タイ語版は存在せず未確認。サイト全体の校閲後に公開ビルドと公開後確認が必要。"
+      ]
+    },
+    "post/cppエンジニアのrust体験/index.pt.md": {
+      "source": "post/cppエンジニアのrust体験/index.md",
+      "sourceHash": "0f8d58277144654718f4f3e7d38dea74cbcc0b9b71d94def675b9918053774e9",
+      "translationHash": "2332a6e99f250850057b9e1803f040ff67e5ed285c659e68f06a911e185b97ee",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文の導入から結論まで全編を照合。所有権、並行処理、エラー処理、ツール、利点と制約の説明を確認し、裏付けのない経験・採用動向・安全性の断定を除去または限定。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "C++/Rustの所有権・借用・ムーブ、Rc/Arc/shared_ptr、Send/Sync、Mutex、Result/panic、trait/Concepts、Cargo/FFIの用語と文脈を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Amdahlの式を照合。Pを並列化可能割合、Nを並列度として定義し、理想化した速度向上率の上限と説明。式は原文・翻訳で一致。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全6個のC++/Rustコード例と3個のMermaid図を原文・翻訳間で静的照合。ムーブ後unique_ptr、Arc<Mutex<Vec<_>>>、Result/panic、trait dispatchの記述を確認。コードのコンパイル・実行は未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Rust公式資料4件とC++ working draft 1件のURLが原文・各翻訳で一致。記事内リンクはローカルslugを照合し、未解決0件。外部URLのライブ到達確認は未実施。"
+        }
+      },
+      "summary": "日本語原文と当該翻訳の全編を意味・用語・数式・コード・リンクの観点で照合し、確認できた誤訳、陳腐化した主張、過度な断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。対象言語の母語話者・専門翻訳者による独立校閲は未実施。",
+        "コードは静的確認のみで、コンパイル・実行は未実施。",
+        "外部資料はURLと記載内容の対応を確認したが、全URLのライブ到達性確認は未実施。",
+        "この記録は記載した原文・翻訳ハッシュのみが対象。タイ語版は存在せず未確認。サイト全体の校閲後に公開ビルドと公開後確認が必要。"
+      ]
+    },
+    "post/cppエンジニアのrust体験/index.ru.md": {
+      "source": "post/cppエンジニアのrust体験/index.md",
+      "sourceHash": "0f8d58277144654718f4f3e7d38dea74cbcc0b9b71d94def675b9918053774e9",
+      "translationHash": "ea7804884faa9b3594c640eb051c51dee721e40a5815d9ff4535e17558f7ff0a",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文の導入から結論まで全編を照合。所有権、並行処理、エラー処理、ツール、利点と制約の説明を確認し、裏付けのない経験・採用動向・安全性の断定を除去または限定。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "C++/Rustの所有権・借用・ムーブ、Rc/Arc/shared_ptr、Send/Sync、Mutex、Result/panic、trait/Concepts、Cargo/FFIの用語と文脈を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Amdahlの式を照合。Pを並列化可能割合、Nを並列度として定義し、理想化した速度向上率の上限と説明。式は原文・翻訳で一致。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全6個のC++/Rustコード例と3個のMermaid図を原文・翻訳間で静的照合。ムーブ後unique_ptr、Arc<Mutex<Vec<_>>>、Result/panic、trait dispatchの記述を確認。コードのコンパイル・実行は未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Rust公式資料4件とC++ working draft 1件のURLが原文・各翻訳で一致。記事内リンクはローカルslugを照合し、未解決0件。外部URLのライブ到達確認は未実施。"
+        }
+      },
+      "summary": "日本語原文と当該翻訳の全編を意味・用語・数式・コード・リンクの観点で照合し、確認できた誤訳、陳腐化した主張、過度な断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。対象言語の母語話者・専門翻訳者による独立校閲は未実施。",
+        "コードは静的確認のみで、コンパイル・実行は未実施。",
+        "外部資料はURLと記載内容の対応を確認したが、全URLのライブ到達性確認は未実施。",
+        "この記録は記載した原文・翻訳ハッシュのみが対象。タイ語版は存在せず未確認。サイト全体の校閲後に公開ビルドと公開後確認が必要。"
+      ]
+    },
+    "post/cppエンジニアのrust体験/index.zh-cn.md": {
+      "source": "post/cppエンジニアのrust体験/index.md",
+      "sourceHash": "0f8d58277144654718f4f3e7d38dea74cbcc0b9b71d94def675b9918053774e9",
+      "translationHash": "1b9db4ed315cd6df1af9ae479f7e8903f753812049b2c83619aa3d8217c0cd0a",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文の導入から結論まで全編を照合。所有権、並行処理、エラー処理、ツール、利点と制約の説明を確認し、裏付けのない経験・採用動向・安全性の断定を除去または限定。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "C++/Rustの所有権・借用・ムーブ、Rc/Arc/shared_ptr、Send/Sync、Mutex、Result/panic、trait/Concepts、Cargo/FFIの用語と文脈を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Amdahlの式を照合。Pを並列化可能割合、Nを並列度として定義し、理想化した速度向上率の上限と説明。式は原文・翻訳で一致。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全6個のC++/Rustコード例と3個のMermaid図を原文・翻訳間で静的照合。ムーブ後unique_ptr、Arc<Mutex<Vec<_>>>、Result/panic、trait dispatchの記述を確認。コードのコンパイル・実行は未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Rust公式資料4件とC++ working draft 1件のURLが原文・各翻訳で一致。記事内リンクはローカルslugを照合し、未解決0件。外部URLのライブ到達確認は未実施。"
+        }
+      },
+      "summary": "日本語原文と当該翻訳の全編を意味・用語・数式・コード・リンクの観点で照合し、確認できた誤訳、陳腐化した主張、過度な断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。対象言語の母語話者・専門翻訳者による独立校閲は未実施。",
+        "コードは静的確認のみで、コンパイル・実行は未実施。",
+        "外部資料はURLと記載内容の対応を確認したが、全URLのライブ到達性確認は未実施。",
+        "この記録は記載した原文・翻訳ハッシュのみが対象。タイ語版は存在せず未確認。サイト全体の校閲後に公開ビルドと公開後確認が必要。"
+      ]
+    },
+    "post/cppエンジニアのrust体験/index.zh-tw.md": {
+      "source": "post/cppエンジニアのrust体験/index.md",
+      "sourceHash": "0f8d58277144654718f4f3e7d38dea74cbcc0b9b71d94def675b9918053774e9",
+      "translationHash": "af3805384c0548ca03dfe173dce9c742ab73c8adce27c60f18802093a0445fad",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文の導入から結論まで全編を照合。所有権、並行処理、エラー処理、ツール、利点と制約の説明を確認し、裏付けのない経験・採用動向・安全性の断定を除去または限定。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "C++/Rustの所有権・借用・ムーブ、Rc/Arc/shared_ptr、Send/Sync、Mutex、Result/panic、trait/Concepts、Cargo/FFIの用語と文脈を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Amdahlの式を照合。Pを並列化可能割合、Nを並列度として定義し、理想化した速度向上率の上限と説明。式は原文・翻訳で一致。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全6個のC++/Rustコード例と3個のMermaid図を原文・翻訳間で静的照合。ムーブ後unique_ptr、Arc<Mutex<Vec<_>>>、Result/panic、trait dispatchの記述を確認。コードのコンパイル・実行は未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Rust公式資料4件とC++ working draft 1件のURLが原文・各翻訳で一致。記事内リンクはローカルslugを照合し、未解決0件。外部URLのライブ到達確認は未実施。"
+        }
+      },
+      "summary": "日本語原文と当該翻訳の全編を意味・用語・数式・コード・リンクの観点で照合し、確認できた誤訳、陳腐化した主張、過度な断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。対象言語の母語話者・専門翻訳者による独立校閲は未実施。",
+        "コードは静的確認のみで、コンパイル・実行は未実施。",
+        "外部資料はURLと記載内容の対応を確認したが、全URLのライブ到達性確認は未実施。",
+        "この記録は記載した原文・翻訳ハッシュのみが対象。タイ語版は存在せず未確認。サイト全体の校閲後に公開ビルドと公開後確認が必要。"
+      ]
+    }
+  }
+}

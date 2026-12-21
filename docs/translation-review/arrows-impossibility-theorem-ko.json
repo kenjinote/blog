@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/arrows-impossibility-theorem/index.ko.md": {
+      "source": "post/arrows-impossibility-theorem/index.md",
+      "sourceHash": "805d0da79e557003f3d113bb79a744aa62f82c293e938cf505f3d294f901882c",
+      "translationHash": "36ddde969a6d269bfa164c0938d2ac68619470a4bccf844dd2e3bcc3933916d9",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Reviewed the Korean translation against the Japanese source, including the full article, four conditions, Condorcet and Borda examples, formal equations, diagrams, and localized links. Corrected the voter threshold, round-robin and strategic-voting wording, preference-acceptability terminology, and malformed Markdown emphasis. Duplicate publication-date metadata was removed in this reviewed revision; the article body is unchanged.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the introduction, all six second-level sections, seven subsections, worked examples, formal theorem, and conclusion; the full source structure is present. Removed the erroneous duplicate date added by the 2026-09-24 batch update; retained the prior, source-backed publication date. Article text was unchanged."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Korean terms for social welfare function, unrestricted domain, unanimity, independence of irrelevant alternatives, non-dictatorship, Condorcet paradox, Borda count, and preference acceptability."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 94 math delimiters, the two-or-more-voter and three-or-more-alternative conditions, formal social-choice conditions, and Borda calculations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all three Mermaid diagrams and localized labels; no executable code occurs in the article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all seven Markdown links and confirmed theorem self-links use the Korean route."
+        }
+      },
+      "limitations": [
+        "AI review by Codex, not human proofreading; a native Korean editor may refine style and specialist terminology.",
+        "Mathematical claims were compared with the supplied Japanese source; the two-voter threshold is supported by the formal theorem and a formal proof for two individuals and three alternatives. Other historical claims were not independently fact-checked.",
+        "This is locale 8 of 12 for the article; 4 locales remain. Publication verification is pending; no deployment was performed."
+      ]
+    }
+  }
+}

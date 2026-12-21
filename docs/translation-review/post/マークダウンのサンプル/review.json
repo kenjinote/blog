@@ -1,0 +1,456 @@
+{
+  "version": 1,
+  "article": "post/マークダウンのサンプル",
+  "reviewer": "Codex (AI)",
+  "reviewedAt": "2026-12-13",
+  "source": "post/マークダウンのサンプル/index.md",
+  "sourceHash": "01d8579b9f90b8942f1b62e0401bbc2f07c489471291f755526f9fe9b676ae1d",
+  "translations": [
+    "ar",
+    "de",
+    "en",
+    "es",
+    "fr",
+    "hi",
+    "id",
+    "ko",
+    "pt",
+    "ru",
+    "zh-cn",
+    "zh-tw"
+  ],
+  "reviews": {
+    "post/マークダウンのサンプル/index.ar.md": {
+      "source": "post/マークダウンのサンプル/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "01d8579b9f90b8942f1b62e0401bbc2f07c489471291f755526f9fe9b676ae1d",
+      "translationHash": "826158aafca75f5f1d21d49290e60bca2b65172755da48b9a41935ae74b10e8a",
+      "reviewKind": "ai",
+      "summary": "Read the complete translation against the English source. Corrected the blockquote definition and attribution markup, replaced the misleading generalized equation used only as a superscript example, fixed identified translation terms, normalized the mixed-language slug, and preserved the old alias while adding its correctly spelled form.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read each complete localized edition against the English source and compared the explanation and examples for headings, paragraphs, blockquotes, tables, code blocks, lists, HTML elements, and footnote attribution."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized technical terms for Markdown, blockquote, inline code, code fence, shortcode, subscript, superscript, keyboard input, and source attribution. Corrected German memory terminology and the Indonesian dairy-list label."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked H₂O as the subscript-formatting example and changed the generalized Xⁿ+Yⁿ=Zⁿ expression, which could be read as a false equation, to the neutral superscript-formatting sample x²."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared the HTML and Markdown examples, heading levels, tables, code fences, highlight shortcode, nested lists, inline markup, and quote markup across all 13 editions. No Hugo build or rendered-page check was run."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the Rob Pike Gopherfest video citation and the HTML Standard blockquote reference for relevance and destination. The visible attribution was moved outside blockquote and the person’s name removed from cite markup, consistent with the HTML Standard. Links were not exhaustively crawled."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native-language reviewer independently checked the wording.",
+        "The page is marked draft. Markdown/Hugo rendering and its alias redirects were not verified in a production build.",
+        "External destinations were spot-checked, not exhaustively crawled."
+      ]
+    },
+    "post/マークダウンのサンプル/index.de.md": {
+      "source": "post/マークダウンのサンプル/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "01d8579b9f90b8942f1b62e0401bbc2f07c489471291f755526f9fe9b676ae1d",
+      "translationHash": "8e7eb7b49dd4f4d9be71c904aea919836f7e0d76bdebc9a53354c830171d0af4",
+      "reviewKind": "ai",
+      "summary": "Read the complete translation against the English source. Corrected the blockquote definition and attribution markup, replaced the misleading generalized equation used only as a superscript example, fixed identified translation terms, normalized the mixed-language slug, and preserved the old alias while adding its correctly spelled form.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read each complete localized edition against the English source and compared the explanation and examples for headings, paragraphs, blockquotes, tables, code blocks, lists, HTML elements, and footnote attribution."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized technical terms for Markdown, blockquote, inline code, code fence, shortcode, subscript, superscript, keyboard input, and source attribution. Corrected German memory terminology and the Indonesian dairy-list label."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked H₂O as the subscript-formatting example and changed the generalized Xⁿ+Yⁿ=Zⁿ expression, which could be read as a false equation, to the neutral superscript-formatting sample x²."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared the HTML and Markdown examples, heading levels, tables, code fences, highlight shortcode, nested lists, inline markup, and quote markup across all 13 editions. No Hugo build or rendered-page check was run."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the Rob Pike Gopherfest video citation and the HTML Standard blockquote reference for relevance and destination. The visible attribution was moved outside blockquote and the person’s name removed from cite markup, consistent with the HTML Standard. Links were not exhaustively crawled."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native-language reviewer independently checked the wording.",
+        "The page is marked draft. Markdown/Hugo rendering and its alias redirects were not verified in a production build.",
+        "External destinations were spot-checked, not exhaustively crawled."
+      ]
+    },
+    "post/マークダウンのサンプル/index.en.md": {
+      "source": "post/マークダウンのサンプル/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "01d8579b9f90b8942f1b62e0401bbc2f07c489471291f755526f9fe9b676ae1d",
+      "translationHash": "551efbfca0bbbdc9eb955281ddb8aeff31b97743f156c04331aadc85b10f9348",
+      "reviewKind": "ai",
+      "summary": "Read the complete translation against the English source. Corrected the blockquote definition and attribution markup, replaced the misleading generalized equation used only as a superscript example, fixed identified translation terms, normalized the mixed-language slug, and preserved the old alias while adding its correctly spelled form.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read each complete localized edition against the English source and compared the explanation and examples for headings, paragraphs, blockquotes, tables, code blocks, lists, HTML elements, and footnote attribution."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized technical terms for Markdown, blockquote, inline code, code fence, shortcode, subscript, superscript, keyboard input, and source attribution. Corrected German memory terminology and the Indonesian dairy-list label."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked H₂O as the subscript-formatting example and changed the generalized Xⁿ+Yⁿ=Zⁿ expression, which could be read as a false equation, to the neutral superscript-formatting sample x²."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared the HTML and Markdown examples, heading levels, tables, code fences, highlight shortcode, nested lists, inline markup, and quote markup across all 13 editions. No Hugo build or rendered-page check was run."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the Rob Pike Gopherfest video citation and the HTML Standard blockquote reference for relevance and destination. The visible attribution was moved outside blockquote and the person’s name removed from cite markup, consistent with the HTML Standard. Links were not exhaustively crawled."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native-language reviewer independently checked the wording.",
+        "The page is marked draft. Markdown/Hugo rendering and its alias redirects were not verified in a production build.",
+        "External destinations were spot-checked, not exhaustively crawled."
+      ]
+    },
+    "post/マークダウンのサンプル/index.es.md": {
+      "source": "post/マークダウンのサンプル/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "01d8579b9f90b8942f1b62e0401bbc2f07c489471291f755526f9fe9b676ae1d",
+      "translationHash": "0ba3e9f38d26545fb9304d9de8a70bcbfa8ef7deb4d127ff197970280cdc8ca0",
+      "reviewKind": "ai",
+      "summary": "Read the complete translation against the English source. Corrected the blockquote definition and attribution markup, replaced the misleading generalized equation used only as a superscript example, fixed identified translation terms, normalized the mixed-language slug, and preserved the old alias while adding its correctly spelled form.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read each complete localized edition against the English source and compared the explanation and examples for headings, paragraphs, blockquotes, tables, code blocks, lists, HTML elements, and footnote attribution."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized technical terms for Markdown, blockquote, inline code, code fence, shortcode, subscript, superscript, keyboard input, and source attribution. Corrected German memory terminology and the Indonesian dairy-list label."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked H₂O as the subscript-formatting example and changed the generalized Xⁿ+Yⁿ=Zⁿ expression, which could be read as a false equation, to the neutral superscript-formatting sample x²."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared the HTML and Markdown examples, heading levels, tables, code fences, highlight shortcode, nested lists, inline markup, and quote markup across all 13 editions. No Hugo build or rendered-page check was run."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the Rob Pike Gopherfest video citation and the HTML Standard blockquote reference for relevance and destination. The visible attribution was moved outside blockquote and the person’s name removed from cite markup, consistent with the HTML Standard. Links were not exhaustively crawled."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native-language reviewer independently checked the wording.",
+        "The page is marked draft. Markdown/Hugo rendering and its alias redirects were not verified in a production build.",
+        "External destinations were spot-checked, not exhaustively crawled."
+      ]
+    },
+    "post/マークダウンのサンプル/index.fr.md": {
+      "source": "post/マークダウンのサンプル/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "01d8579b9f90b8942f1b62e0401bbc2f07c489471291f755526f9fe9b676ae1d",
+      "translationHash": "847a43a67cec9e698236423dbbb50887b06f05b0ee57d7cb4eda5c9b1675092b",
+      "reviewKind": "ai",
+      "summary": "Read the complete translation against the English source. Corrected the blockquote definition and attribution markup, replaced the misleading generalized equation used only as a superscript example, fixed identified translation terms, normalized the mixed-language slug, and preserved the old alias while adding its correctly spelled form.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read each complete localized edition against the English source and compared the explanation and examples for headings, paragraphs, blockquotes, tables, code blocks, lists, HTML elements, and footnote attribution."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized technical terms for Markdown, blockquote, inline code, code fence, shortcode, subscript, superscript, keyboard input, and source attribution. Corrected German memory terminology and the Indonesian dairy-list label."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked H₂O as the subscript-formatting example and changed the generalized Xⁿ+Yⁿ=Zⁿ expression, which could be read as a false equation, to the neutral superscript-formatting sample x²."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared the HTML and Markdown examples, heading levels, tables, code fences, highlight shortcode, nested lists, inline markup, and quote markup across all 13 editions. No Hugo build or rendered-page check was run."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the Rob Pike Gopherfest video citation and the HTML Standard blockquote reference for relevance and destination. The visible attribution was moved outside blockquote and the person’s name removed from cite markup, consistent with the HTML Standard. Links were not exhaustively crawled."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native-language reviewer independently checked the wording.",
+        "The page is marked draft. Markdown/Hugo rendering and its alias redirects were not verified in a production build.",
+        "External destinations were spot-checked, not exhaustively crawled."
+      ]
+    },
+    "post/マークダウンのサンプル/index.hi.md": {
+      "source": "post/マークダウンのサンプル/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "01d8579b9f90b8942f1b62e0401bbc2f07c489471291f755526f9fe9b676ae1d",
+      "translationHash": "fbcda9df7e5b908833a80cbc1534f24c00bbaac6883361023bc5692c9d773523",
+      "reviewKind": "ai",
+      "summary": "Read the complete translation against the English source. Corrected the blockquote definition and attribution markup, replaced the misleading generalized equation used only as a superscript example, fixed identified translation terms, normalized the mixed-language slug, and preserved the old alias while adding its correctly spelled form.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read each complete localized edition against the English source and compared the explanation and examples for headings, paragraphs, blockquotes, tables, code blocks, lists, HTML elements, and footnote attribution."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized technical terms for Markdown, blockquote, inline code, code fence, shortcode, subscript, superscript, keyboard input, and source attribution. Corrected German memory terminology and the Indonesian dairy-list label."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked H₂O as the subscript-formatting example and changed the generalized Xⁿ+Yⁿ=Zⁿ expression, which could be read as a false equation, to the neutral superscript-formatting sample x²."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared the HTML and Markdown examples, heading levels, tables, code fences, highlight shortcode, nested lists, inline markup, and quote markup across all 13 editions. No Hugo build or rendered-page check was run."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the Rob Pike Gopherfest video citation and the HTML Standard blockquote reference for relevance and destination. The visible attribution was moved outside blockquote and the person’s name removed from cite markup, consistent with the HTML Standard. Links were not exhaustively crawled."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native-language reviewer independently checked the wording.",
+        "The page is marked draft. Markdown/Hugo rendering and its alias redirects were not verified in a production build.",
+        "External destinations were spot-checked, not exhaustively crawled."
+      ]
+    },
+    "post/マークダウンのサンプル/index.id.md": {
+      "source": "post/マークダウンのサンプル/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "01d8579b9f90b8942f1b62e0401bbc2f07c489471291f755526f9fe9b676ae1d",
+      "translationHash": "074cbd4fbf28fbf6041f016274fbf08c12d61e44f94f14403f8c4a3ad08ada6e",
+      "reviewKind": "ai",
+      "summary": "Read the complete translation against the English source. Corrected the blockquote definition and attribution markup, replaced the misleading generalized equation used only as a superscript example, fixed identified translation terms, normalized the mixed-language slug, and preserved the old alias while adding its correctly spelled form.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read each complete localized edition against the English source and compared the explanation and examples for headings, paragraphs, blockquotes, tables, code blocks, lists, HTML elements, and footnote attribution."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized technical terms for Markdown, blockquote, inline code, code fence, shortcode, subscript, superscript, keyboard input, and source attribution. Corrected German memory terminology and the Indonesian dairy-list label."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked H₂O as the subscript-formatting example and changed the generalized Xⁿ+Yⁿ=Zⁿ expression, which could be read as a false equation, to the neutral superscript-formatting sample x²."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared the HTML and Markdown examples, heading levels, tables, code fences, highlight shortcode, nested lists, inline markup, and quote markup across all 13 editions. No Hugo build or rendered-page check was run."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the Rob Pike Gopherfest video citation and the HTML Standard blockquote reference for relevance and destination. The visible attribution was moved outside blockquote and the person’s name removed from cite markup, consistent with the HTML Standard. Links were not exhaustively crawled."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native-language reviewer independently checked the wording.",
+        "The page is marked draft. Markdown/Hugo rendering and its alias redirects were not verified in a production build.",
+        "External destinations were spot-checked, not exhaustively crawled."
+      ]
+    },
+    "post/マークダウンのサンプル/index.ko.md": {
+      "source": "post/マークダウンのサンプル/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "01d8579b9f90b8942f1b62e0401bbc2f07c489471291f755526f9fe9b676ae1d",
+      "translationHash": "745a11b47f8854f7b19c352f3003878286287158c4b594a4dae7402a82258ee3",
+      "reviewKind": "ai",
+      "summary": "Read the complete translation against the English source. Corrected the blockquote definition and attribution markup, replaced the misleading generalized equation used only as a superscript example, fixed identified translation terms, normalized the mixed-language slug, and preserved the old alias while adding its correctly spelled form.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read each complete localized edition against the English source and compared the explanation and examples for headings, paragraphs, blockquotes, tables, code blocks, lists, HTML elements, and footnote attribution."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized technical terms for Markdown, blockquote, inline code, code fence, shortcode, subscript, superscript, keyboard input, and source attribution. Corrected German memory terminology and the Indonesian dairy-list label."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked H₂O as the subscript-formatting example and changed the generalized Xⁿ+Yⁿ=Zⁿ expression, which could be read as a false equation, to the neutral superscript-formatting sample x²."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared the HTML and Markdown examples, heading levels, tables, code fences, highlight shortcode, nested lists, inline markup, and quote markup across all 13 editions. No Hugo build or rendered-page check was run."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the Rob Pike Gopherfest video citation and the HTML Standard blockquote reference for relevance and destination. The visible attribution was moved outside blockquote and the person’s name removed from cite markup, consistent with the HTML Standard. Links were not exhaustively crawled."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native-language reviewer independently checked the wording.",
+        "The page is marked draft. Markdown/Hugo rendering and its alias redirects were not verified in a production build.",
+        "External destinations were spot-checked, not exhaustively crawled."
+      ]
+    },
+    "post/マークダウンのサンプル/index.pt.md": {
+      "source": "post/マークダウンのサンプル/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "01d8579b9f90b8942f1b62e0401bbc2f07c489471291f755526f9fe9b676ae1d",
+      "translationHash": "0020b019bf3747fb39e7b85d0015590e0fb07e626cd94335d268c437b0e96a67",
+      "reviewKind": "ai",
+      "summary": "Read the complete translation against the English source. Corrected the blockquote definition and attribution markup, replaced the misleading generalized equation used only as a superscript example, fixed identified translation terms, normalized the mixed-language slug, and preserved the old alias while adding its correctly spelled form.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read each complete localized edition against the English source and compared the explanation and examples for headings, paragraphs, blockquotes, tables, code blocks, lists, HTML elements, and footnote attribution."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized technical terms for Markdown, blockquote, inline code, code fence, shortcode, subscript, superscript, keyboard input, and source attribution. Corrected German memory terminology and the Indonesian dairy-list label."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked H₂O as the subscript-formatting example and changed the generalized Xⁿ+Yⁿ=Zⁿ expression, which could be read as a false equation, to the neutral superscript-formatting sample x²."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared the HTML and Markdown examples, heading levels, tables, code fences, highlight shortcode, nested lists, inline markup, and quote markup across all 13 editions. No Hugo build or rendered-page check was run."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the Rob Pike Gopherfest video citation and the HTML Standard blockquote reference for relevance and destination. The visible attribution was moved outside blockquote and the person’s name removed from cite markup, consistent with the HTML Standard. Links were not exhaustively crawled."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native-language reviewer independently checked the wording.",
+        "The page is marked draft. Markdown/Hugo rendering and its alias redirects were not verified in a production build.",
+        "External destinations were spot-checked, not exhaustively crawled."
+      ]
+    },
+    "post/マークダウンのサンプル/index.ru.md": {
+      "source": "post/マークダウンのサンプル/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "01d8579b9f90b8942f1b62e0401bbc2f07c489471291f755526f9fe9b676ae1d",
+      "translationHash": "556c6142a75a2747b2a2a482e2e3fdf17b275f42e16b1b0bae7da8ad9f9a33ae",
+      "reviewKind": "ai",
+      "summary": "Read the complete translation against the English source. Corrected the blockquote definition and attribution markup, replaced the misleading generalized equation used only as a superscript example, fixed identified translation terms, normalized the mixed-language slug, and preserved the old alias while adding its correctly spelled form.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read each complete localized edition against the English source and compared the explanation and examples for headings, paragraphs, blockquotes, tables, code blocks, lists, HTML elements, and footnote attribution."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized technical terms for Markdown, blockquote, inline code, code fence, shortcode, subscript, superscript, keyboard input, and source attribution. Corrected German memory terminology and the Indonesian dairy-list label."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked H₂O as the subscript-formatting example and changed the generalized Xⁿ+Yⁿ=Zⁿ expression, which could be read as a false equation, to the neutral superscript-formatting sample x²."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared the HTML and Markdown examples, heading levels, tables, code fences, highlight shortcode, nested lists, inline markup, and quote markup across all 13 editions. No Hugo build or rendered-page check was run."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the Rob Pike Gopherfest video citation and the HTML Standard blockquote reference for relevance and destination. The visible attribution was moved outside blockquote and the person’s name removed from cite markup, consistent with the HTML Standard. Links were not exhaustively crawled."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native-language reviewer independently checked the wording.",
+        "The page is marked draft. Markdown/Hugo rendering and its alias redirects were not verified in a production build.",
+        "External destinations were spot-checked, not exhaustively crawled."
+      ]
+    },
+    "post/マークダウンのサンプル/index.zh-cn.md": {
+      "source": "post/マークダウンのサンプル/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "01d8579b9f90b8942f1b62e0401bbc2f07c489471291f755526f9fe9b676ae1d",
+      "translationHash": "577cf7ef9e691336a01e5c23732bd7a7ceb155c903931607c3d16fcc0db1b976",
+      "reviewKind": "ai",
+      "summary": "Read the complete translation against the English source. Corrected the blockquote definition and attribution markup, replaced the misleading generalized equation used only as a superscript example, fixed identified translation terms, normalized the mixed-language slug, and preserved the old alias while adding its correctly spelled form.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read each complete localized edition against the English source and compared the explanation and examples for headings, paragraphs, blockquotes, tables, code blocks, lists, HTML elements, and footnote attribution."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized technical terms for Markdown, blockquote, inline code, code fence, shortcode, subscript, superscript, keyboard input, and source attribution. Corrected German memory terminology and the Indonesian dairy-list label."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked H₂O as the subscript-formatting example and changed the generalized Xⁿ+Yⁿ=Zⁿ expression, which could be read as a false equation, to the neutral superscript-formatting sample x²."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared the HTML and Markdown examples, heading levels, tables, code fences, highlight shortcode, nested lists, inline markup, and quote markup across all 13 editions. No Hugo build or rendered-page check was run."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the Rob Pike Gopherfest video citation and the HTML Standard blockquote reference for relevance and destination. The visible attribution was moved outside blockquote and the person’s name removed from cite markup, consistent with the HTML Standard. Links were not exhaustively crawled."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native-language reviewer independently checked the wording.",
+        "The page is marked draft. Markdown/Hugo rendering and its alias redirects were not verified in a production build.",
+        "External destinations were spot-checked, not exhaustively crawled."
+      ]
+    },
+    "post/マークダウンのサンプル/index.zh-tw.md": {
+      "source": "post/マークダウンのサンプル/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "01d8579b9f90b8942f1b62e0401bbc2f07c489471291f755526f9fe9b676ae1d",
+      "translationHash": "9d218ab5cfbe530719be3d2738641ecfb084b14ed16ea9012e7aca23a24f1d70",
+      "reviewKind": "ai",
+      "summary": "Read the complete translation against the English source. Corrected the blockquote definition and attribution markup, replaced the misleading generalized equation used only as a superscript example, fixed identified translation terms, normalized the mixed-language slug, and preserved the old alias while adding its correctly spelled form.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read each complete localized edition against the English source and compared the explanation and examples for headings, paragraphs, blockquotes, tables, code blocks, lists, HTML elements, and footnote attribution."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized technical terms for Markdown, blockquote, inline code, code fence, shortcode, subscript, superscript, keyboard input, and source attribution. Corrected German memory terminology and the Indonesian dairy-list label."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked H₂O as the subscript-formatting example and changed the generalized Xⁿ+Yⁿ=Zⁿ expression, which could be read as a false equation, to the neutral superscript-formatting sample x²."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared the HTML and Markdown examples, heading levels, tables, code fences, highlight shortcode, nested lists, inline markup, and quote markup across all 13 editions. No Hugo build or rendered-page check was run."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the Rob Pike Gopherfest video citation and the HTML Standard blockquote reference for relevance and destination. The visible attribution was moved outside blockquote and the person’s name removed from cite markup, consistent with the HTML Standard. Links were not exhaustively crawled."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native-language reviewer independently checked the wording.",
+        "The page is marked draft. Markdown/Hugo rendering and its alias redirects were not verified in a production build.",
+        "External destinations were spot-checked, not exhaustively crawled."
+      ]
+    }
+  }
+}

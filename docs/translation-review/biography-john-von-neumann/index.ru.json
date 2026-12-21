@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-john-von-neumann/index.ru.md": {
+      "source": "post/biography-john-von-neumann/index.md",
+      "sourceHash": "5e4bca3f476e7708738d1b8cf36dfacdd7bce228aebcb8ac920e0cb429b65653",
+      "translationHash": "e5964ec0e46b3afb9790a0594780b8f8c920880e367ec4a257fd928bc3254f4b",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete edition with the Japanese source for chronology, contribution scope, attribution, and qualifications."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked quantum theory, minimax and zero-sum game terms, stored-program concepts, Manhattan Project terminology, and cellular automata."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified the minimax description is limited to finite two-player zero-sum games; quantum formalization and self-reproduction are described conceptually without equations."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code samples are present in either edition."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All six institutional and scholarly reference URLs match the Japanese edition."
+        }
+      },
+      "summary": "Revised and compared the full translation; corrected sole-genius claims about game theory, quantum foundations, stored-program computers, nuclear strategy, target selection, and self-reproduction.",
+      "limitations": [
+        "AI-only review; no independent human or native-speaker proofreading.",
+        "Rendered public pages and external URL availability have not been verified after publication."
+      ]
+    }
+  }
+}

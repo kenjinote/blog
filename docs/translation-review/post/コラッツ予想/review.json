@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/コラッツ予想/index.ar.md": {
+      "source": "post/コラッツ予想/index.md",
+      "sourceHash": "ce8d950a5d4a017abe01ebc6d9341ee73b22822e195c884c39ac6fd91b7661ab",
+      "translationHash": "eb7586aaf4ed5e0a584d172aecb86e38178cfaf8a1e2a6003b6b80929030a35a",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の予想、一般化問題、計算検証、Taoの結果を照合。有限検証と全体の証明を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "決定不能性と一般化問題の関係、対数密度、ヒューリスティックを明確化。日本語のLotharの表記を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "奇数間の倍率モデルの幾何平均3/4を確認。Taoの結論を任意の発散関数と対数密度で記述。Bařinaの査読論文とGöranssonの一回目の報告を区別。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "入力とステップ上限の検査を追加。13版をテストし、27から111ステップ、最大9232と不正入力・上限時の例外を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Bařina、Göransson、Conway、Taoの資料を参照。8件のサイト内パスが既存の全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "計算検証の範囲と報告状況を更新し、ConwayとTaoの結果の適用範囲を修正。Python例に入力・ステップ上限の検査を追加。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "Göranssonの2026年12月8日の報告は独立再計算の完了を未確認。13版の公開後確認は未実施。"
+      ]
+    },
+    "post/コラッツ予想/index.de.md": {
+      "source": "post/コラッツ予想/index.md",
+      "sourceHash": "ce8d950a5d4a017abe01ebc6d9341ee73b22822e195c884c39ac6fd91b7661ab",
+      "translationHash": "da6800abaae93edf3cdd024b0d04d5a7bf2904e0e9226ef153d8a87f847dc634",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の予想、一般化問題、計算検証、Taoの結果を照合。有限検証と全体の証明を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "決定不能性と一般化問題の関係、対数密度、ヒューリスティックを明確化。日本語のLotharの表記を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "奇数間の倍率モデルの幾何平均3/4を確認。Taoの結論を任意の発散関数と対数密度で記述。Bařinaの査読論文とGöranssonの一回目の報告を区別。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "入力とステップ上限の検査を追加。13版をテストし、27から111ステップ、最大9232と不正入力・上限時の例外を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Bařina、Göransson、Conway、Taoの資料を参照。8件のサイト内パスが既存の全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "計算検証の範囲と報告状況を更新し、ConwayとTaoの結果の適用範囲を修正。Python例に入力・ステップ上限の検査を追加。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "Göranssonの2026年12月8日の報告は独立再計算の完了を未確認。13版の公開後確認は未実施。"
+      ]
+    },
+    "post/コラッツ予想/index.en.md": {
+      "source": "post/コラッツ予想/index.md",
+      "sourceHash": "ce8d950a5d4a017abe01ebc6d9341ee73b22822e195c884c39ac6fd91b7661ab",
+      "translationHash": "5384d2a1a02e47f8667e6dab4cdec936ce6a99b94d04231b99cbd48f30169db4",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の予想、一般化問題、計算検証、Taoの結果を照合。有限検証と全体の証明を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "決定不能性と一般化問題の関係、対数密度、ヒューリスティックを明確化。日本語のLotharの表記を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "奇数間の倍率モデルの幾何平均3/4を確認。Taoの結論を任意の発散関数と対数密度で記述。Bařinaの査読論文とGöranssonの一回目の報告を区別。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "入力とステップ上限の検査を追加。13版をテストし、27から111ステップ、最大9232と不正入力・上限時の例外を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Bařina、Göransson、Conway、Taoの資料を参照。8件のサイト内パスが既存の全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "計算検証の範囲と報告状況を更新し、ConwayとTaoの結果の適用範囲を修正。Python例に入力・ステップ上限の検査を追加。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "Göranssonの2026年12月8日の報告は独立再計算の完了を未確認。13版の公開後確認は未実施。"
+      ]
+    },
+    "post/コラッツ予想/index.es.md": {
+      "source": "post/コラッツ予想/index.md",
+      "sourceHash": "ce8d950a5d4a017abe01ebc6d9341ee73b22822e195c884c39ac6fd91b7661ab",
+      "translationHash": "ea769562fea7b8fe3416ba9401b9ba1873b1e43a1b4cfa0dc62646a6188ccb6f",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の予想、一般化問題、計算検証、Taoの結果を照合。有限検証と全体の証明を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "決定不能性と一般化問題の関係、対数密度、ヒューリスティックを明確化。日本語のLotharの表記を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "奇数間の倍率モデルの幾何平均3/4を確認。Taoの結論を任意の発散関数と対数密度で記述。Bařinaの査読論文とGöranssonの一回目の報告を区別。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "入力とステップ上限の検査を追加。13版をテストし、27から111ステップ、最大9232と不正入力・上限時の例外を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Bařina、Göransson、Conway、Taoの資料を参照。8件のサイト内パスが既存の全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "計算検証の範囲と報告状況を更新し、ConwayとTaoの結果の適用範囲を修正。Python例に入力・ステップ上限の検査を追加。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "Göranssonの2026年12月8日の報告は独立再計算の完了を未確認。13版の公開後確認は未実施。"
+      ]
+    },
+    "post/コラッツ予想/index.fr.md": {
+      "source": "post/コラッツ予想/index.md",
+      "sourceHash": "ce8d950a5d4a017abe01ebc6d9341ee73b22822e195c884c39ac6fd91b7661ab",
+      "translationHash": "2ada4dcddd9e5a6e4fa9e5471e0a9d2b3b1a24a57ae13a219046104e899c8b4a",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の予想、一般化問題、計算検証、Taoの結果を照合。有限検証と全体の証明を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "決定不能性と一般化問題の関係、対数密度、ヒューリスティックを明確化。日本語のLotharの表記を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "奇数間の倍率モデルの幾何平均3/4を確認。Taoの結論を任意の発散関数と対数密度で記述。Bařinaの査読論文とGöranssonの一回目の報告を区別。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "入力とステップ上限の検査を追加。13版をテストし、27から111ステップ、最大9232と不正入力・上限時の例外を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Bařina、Göransson、Conway、Taoの資料を参照。8件のサイト内パスが既存の全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "計算検証の範囲と報告状況を更新し、ConwayとTaoの結果の適用範囲を修正。Python例に入力・ステップ上限の検査を追加。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "Göranssonの2026年12月8日の報告は独立再計算の完了を未確認。13版の公開後確認は未実施。"
+      ]
+    },
+    "post/コラッツ予想/index.hi.md": {
+      "source": "post/コラッツ予想/index.md",
+      "sourceHash": "ce8d950a5d4a017abe01ebc6d9341ee73b22822e195c884c39ac6fd91b7661ab",
+      "translationHash": "d48c78e778adcc17476206de9f565f8e56cb3fbece20f1787b012856f2fc0fd2",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の予想、一般化問題、計算検証、Taoの結果を照合。有限検証と全体の証明を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "決定不能性と一般化問題の関係、対数密度、ヒューリスティックを明確化。日本語のLotharの表記を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "奇数間の倍率モデルの幾何平均3/4を確認。Taoの結論を任意の発散関数と対数密度で記述。Bařinaの査読論文とGöranssonの一回目の報告を区別。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "入力とステップ上限の検査を追加。13版をテストし、27から111ステップ、最大9232と不正入力・上限時の例外を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Bařina、Göransson、Conway、Taoの資料を参照。8件のサイト内パスが既存の全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "計算検証の範囲と報告状況を更新し、ConwayとTaoの結果の適用範囲を修正。Python例に入力・ステップ上限の検査を追加。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "Göranssonの2026年12月8日の報告は独立再計算の完了を未確認。13版の公開後確認は未実施。"
+      ]
+    },
+    "post/コラッツ予想/index.id.md": {
+      "source": "post/コラッツ予想/index.md",
+      "sourceHash": "ce8d950a5d4a017abe01ebc6d9341ee73b22822e195c884c39ac6fd91b7661ab",
+      "translationHash": "322fcbe7f61a0836699ffe59e1e73595985ae2fe0cb47ce9b7721b6020ad02e8",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の予想、一般化問題、計算検証、Taoの結果を照合。有限検証と全体の証明を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "決定不能性と一般化問題の関係、対数密度、ヒューリスティックを明確化。日本語のLotharの表記を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "奇数間の倍率モデルの幾何平均3/4を確認。Taoの結論を任意の発散関数と対数密度で記述。Bařinaの査読論文とGöranssonの一回目の報告を区別。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "入力とステップ上限の検査を追加。13版をテストし、27から111ステップ、最大9232と不正入力・上限時の例外を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Bařina、Göransson、Conway、Taoの資料を参照。8件のサイト内パスが既存の全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "計算検証の範囲と報告状況を更新し、ConwayとTaoの結果の適用範囲を修正。Python例に入力・ステップ上限の検査を追加。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "Göranssonの2026年12月8日の報告は独立再計算の完了を未確認。13版の公開後確認は未実施。"
+      ]
+    },
+    "post/コラッツ予想/index.ko.md": {
+      "source": "post/コラッツ予想/index.md",
+      "sourceHash": "ce8d950a5d4a017abe01ebc6d9341ee73b22822e195c884c39ac6fd91b7661ab",
+      "translationHash": "5645c4cf8567f3be8c84e932ee801654419a92b436d3276df838ff801f57eb05",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の予想、一般化問題、計算検証、Taoの結果を照合。有限検証と全体の証明を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "決定不能性と一般化問題の関係、対数密度、ヒューリスティックを明確化。日本語のLotharの表記を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "奇数間の倍率モデルの幾何平均3/4を確認。Taoの結論を任意の発散関数と対数密度で記述。Bařinaの査読論文とGöranssonの一回目の報告を区別。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "入力とステップ上限の検査を追加。13版をテストし、27から111ステップ、最大9232と不正入力・上限時の例外を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Bařina、Göransson、Conway、Taoの資料を参照。8件のサイト内パスが既存の全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "計算検証の範囲と報告状況を更新し、ConwayとTaoの結果の適用範囲を修正。Python例に入力・ステップ上限の検査を追加。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "Göranssonの2026年12月8日の報告は独立再計算の完了を未確認。13版の公開後確認は未実施。"
+      ]
+    },
+    "post/コラッツ予想/index.pt.md": {
+      "source": "post/コラッツ予想/index.md",
+      "sourceHash": "ce8d950a5d4a017abe01ebc6d9341ee73b22822e195c884c39ac6fd91b7661ab",
+      "translationHash": "36045312f78ce2cd411ea425a19bbb0ac6b1ebbb78e513f96296907f25ce4df1",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の予想、一般化問題、計算検証、Taoの結果を照合。有限検証と全体の証明を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "決定不能性と一般化問題の関係、対数密度、ヒューリスティックを明確化。日本語のLotharの表記を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "奇数間の倍率モデルの幾何平均3/4を確認。Taoの結論を任意の発散関数と対数密度で記述。Bařinaの査読論文とGöranssonの一回目の報告を区別。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "入力とステップ上限の検査を追加。13版をテストし、27から111ステップ、最大9232と不正入力・上限時の例外を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Bařina、Göransson、Conway、Taoの資料を参照。8件のサイト内パスが既存の全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "計算検証の範囲と報告状況を更新し、ConwayとTaoの結果の適用範囲を修正。Python例に入力・ステップ上限の検査を追加。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "Göranssonの2026年12月8日の報告は独立再計算の完了を未確認。13版の公開後確認は未実施。"
+      ]
+    },
+    "post/コラッツ予想/index.ru.md": {
+      "source": "post/コラッツ予想/index.md",
+      "sourceHash": "ce8d950a5d4a017abe01ebc6d9341ee73b22822e195c884c39ac6fd91b7661ab",
+      "translationHash": "be25d0dd74f76e4f4344d563dfec4612d06544d9ae203a26b73710378727106f",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の予想、一般化問題、計算検証、Taoの結果を照合。有限検証と全体の証明を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "決定不能性と一般化問題の関係、対数密度、ヒューリスティックを明確化。日本語のLotharの表記を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "奇数間の倍率モデルの幾何平均3/4を確認。Taoの結論を任意の発散関数と対数密度で記述。Bařinaの査読論文とGöranssonの一回目の報告を区別。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "入力とステップ上限の検査を追加。13版をテストし、27から111ステップ、最大9232と不正入力・上限時の例外を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Bařina、Göransson、Conway、Taoの資料を参照。8件のサイト内パスが既存の全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "計算検証の範囲と報告状況を更新し、ConwayとTaoの結果の適用範囲を修正。Python例に入力・ステップ上限の検査を追加。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "Göranssonの2026年12月8日の報告は独立再計算の完了を未確認。13版の公開後確認は未実施。"
+      ]
+    },
+    "post/コラッツ予想/index.zh-cn.md": {
+      "source": "post/コラッツ予想/index.md",
+      "sourceHash": "ce8d950a5d4a017abe01ebc6d9341ee73b22822e195c884c39ac6fd91b7661ab",
+      "translationHash": "07b899b83db7313ae69168ea57aaa4091a7e66347cd4b9139976a08ee1ce5a0c",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の予想、一般化問題、計算検証、Taoの結果を照合。有限検証と全体の証明を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "決定不能性と一般化問題の関係、対数密度、ヒューリスティックを明確化。日本語のLotharの表記を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "奇数間の倍率モデルの幾何平均3/4を確認。Taoの結論を任意の発散関数と対数密度で記述。Bařinaの査読論文とGöranssonの一回目の報告を区別。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "入力とステップ上限の検査を追加。13版をテストし、27から111ステップ、最大9232と不正入力・上限時の例外を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Bařina、Göransson、Conway、Taoの資料を参照。8件のサイト内パスが既存の全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "計算検証の範囲と報告状況を更新し、ConwayとTaoの結果の適用範囲を修正。Python例に入力・ステップ上限の検査を追加。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "Göranssonの2026年12月8日の報告は独立再計算の完了を未確認。13版の公開後確認は未実施。"
+      ]
+    },
+    "post/コラッツ予想/index.zh-tw.md": {
+      "source": "post/コラッツ予想/index.md",
+      "sourceHash": "ce8d950a5d4a017abe01ebc6d9341ee73b22822e195c884c39ac6fd91b7661ab",
+      "translationHash": "883fa424f0f85477f2a15da80c8823d5e388eda17395379390a1a0e3ef81ed08",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の予想、一般化問題、計算検証、Taoの結果を照合。有限検証と全体の証明を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "決定不能性と一般化問題の関係、対数密度、ヒューリスティックを明確化。日本語のLotharの表記を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "奇数間の倍率モデルの幾何平均3/4を確認。Taoの結論を任意の発散関数と対数密度で記述。Bařinaの査読論文とGöranssonの一回目の報告を区別。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "入力とステップ上限の検査を追加。13版をテストし、27から111ステップ、最大9232と不正入力・上限時の例外を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Bařina、Göransson、Conway、Taoの資料を参照。8件のサイト内パスが既存の全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "計算検証の範囲と報告状況を更新し、ConwayとTaoの結果の適用範囲を修正。Python例に入力・ステップ上限の検査を追加。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "Göranssonの2026年12月8日の報告は独立再計算の完了を未確認。13版の公開後確認は未実施。"
+      ]
+    }
+  }
+}

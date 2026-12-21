@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/optimal-transport-problem/index.en.md": {
+      "source": "post/optimal-transport-problem/index.md",
+      "sourceHash": "2a728fe6950010c23c7e1d330c717ce5706f45fe7bf2271a271892a1587bfe0f",
+      "translationHash": "f935b9df1a9fa9c26b62a6bd025d90b4f9697dc3d02cb7a990443d5e5fbde6d5",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all sections with Japanese; corrected overstatements about WGAN image quality and clarified what a transport map and transport plan permit. Checked both supply/demand diagrams against the text."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Monge map, push-forward, Kantorovich coupling/plan and marginals, Wasserstein distance, Earth Mover distance, KL divergence, and WGAN critic terminology in each language."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Aligned the three displayed formulas in all editions; specified the common metric space, p>=1, and finite p-th moments required for W_p. Qualified the directional KL statement for disjoint supports."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code is present. The two Mermaid diagrams were compared against the supply/demand and split-transport explanations."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed the same three external references in all editions; checked the Computational Optimal Transport survey and both original/improved WGAN papers and their stated scope."
+        }
+      },
+      "summary": "Added the assumptions for the p-Wasserstein metric, made the KL comparison directional and conditional on disjoint supports, and revised WGAN claims to describe the paper’s reported stability results without promising better image quality.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "The article-only Hugo build and static HTML checks passed; browser visual, full-height, and assistive-technology inspection remain pending.",
+        "Changes are integrated in the shared workspace but unpublished; full-site build, publication, and deployed-page checks remain pending."
+      ]
+    },
+    "post/optimal-transport-problem/index.zh-cn.md": {
+      "source": "post/optimal-transport-problem/index.md",
+      "sourceHash": "2a728fe6950010c23c7e1d330c717ce5706f45fe7bf2271a271892a1587bfe0f",
+      "translationHash": "af030b80769e955e8bf5564ec187a71dd11ca17871ff292221489f81b94a7dc0",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all sections with Japanese; corrected overstatements about WGAN image quality and clarified what a transport map and transport plan permit. Checked both supply/demand diagrams against the text."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Monge map, push-forward, Kantorovich coupling/plan and marginals, Wasserstein distance, Earth Mover distance, KL divergence, and WGAN critic terminology in each language."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Aligned the three displayed formulas in all editions; specified the common metric space, p>=1, and finite p-th moments required for W_p. Qualified the directional KL statement for disjoint supports."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code is present. The two Mermaid diagrams were compared against the supply/demand and split-transport explanations."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed the same three external references in all editions; checked the Computational Optimal Transport survey and both original/improved WGAN papers and their stated scope."
+        }
+      },
+      "summary": "Added the assumptions for the p-Wasserstein metric, made the KL comparison directional and conditional on disjoint supports, and revised WGAN claims to describe the paper’s reported stability results without promising better image quality.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "The article-only Hugo build and static HTML checks passed; browser visual, full-height, and assistive-technology inspection remain pending.",
+        "Changes are integrated in the shared workspace but unpublished; full-site build, publication, and deployed-page checks remain pending."
+      ]
+    },
+    "post/optimal-transport-problem/index.es.md": {
+      "source": "post/optimal-transport-problem/index.md",
+      "sourceHash": "2a728fe6950010c23c7e1d330c717ce5706f45fe7bf2271a271892a1587bfe0f",
+      "translationHash": "c4599c7d04071ca4f70ec386b9c2bd54ded6a548b3e60e0034793110121a676c",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all sections with Japanese; corrected overstatements about WGAN image quality and clarified what a transport map and transport plan permit. Checked both supply/demand diagrams against the text."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Monge map, push-forward, Kantorovich coupling/plan and marginals, Wasserstein distance, Earth Mover distance, KL divergence, and WGAN critic terminology in each language."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Aligned the three displayed formulas in all editions; specified the common metric space, p>=1, and finite p-th moments required for W_p. Qualified the directional KL statement for disjoint supports."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code is present. The two Mermaid diagrams were compared against the supply/demand and split-transport explanations."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed the same three external references in all editions; checked the Computational Optimal Transport survey and both original/improved WGAN papers and their stated scope."
+        }
+      },
+      "summary": "Added the assumptions for the p-Wasserstein metric, made the KL comparison directional and conditional on disjoint supports, and revised WGAN claims to describe the paper’s reported stability results without promising better image quality.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "The article-only Hugo build and static HTML checks passed; browser visual, full-height, and assistive-technology inspection remain pending.",
+        "Changes are integrated in the shared workspace but unpublished; full-site build, publication, and deployed-page checks remain pending."
+      ]
+    },
+    "post/optimal-transport-problem/index.ko.md": {
+      "source": "post/optimal-transport-problem/index.md",
+      "sourceHash": "2a728fe6950010c23c7e1d330c717ce5706f45fe7bf2271a271892a1587bfe0f",
+      "translationHash": "d24027634663361e074d016569b96d1083530b09f283d47124edc72025513173",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all sections with Japanese; corrected overstatements about WGAN image quality and clarified what a transport map and transport plan permit. Checked both supply/demand diagrams against the text."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Monge map, push-forward, Kantorovich coupling/plan and marginals, Wasserstein distance, Earth Mover distance, KL divergence, and WGAN critic terminology in each language."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Aligned the three displayed formulas in all editions; specified the common metric space, p>=1, and finite p-th moments required for W_p. Qualified the directional KL statement for disjoint supports."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code is present. The two Mermaid diagrams were compared against the supply/demand and split-transport explanations."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed the same three external references in all editions; checked the Computational Optimal Transport survey and both original/improved WGAN papers and their stated scope."
+        }
+      },
+      "summary": "Added the assumptions for the p-Wasserstein metric, made the KL comparison directional and conditional on disjoint supports, and revised WGAN claims to describe the paper’s reported stability results without promising better image quality.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "The article-only Hugo build and static HTML checks passed; browser visual, full-height, and assistive-technology inspection remain pending.",
+        "Changes are integrated in the shared workspace but unpublished; full-site build, publication, and deployed-page checks remain pending."
+      ]
+    },
+    "post/optimal-transport-problem/index.pt.md": {
+      "source": "post/optimal-transport-problem/index.md",
+      "sourceHash": "2a728fe6950010c23c7e1d330c717ce5706f45fe7bf2271a271892a1587bfe0f",
+      "translationHash": "617a34869551777276f3b6f682ed0345ecfc9f88cc44174b1825206fde03562d",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all sections with Japanese; corrected overstatements about WGAN image quality and clarified what a transport map and transport plan permit. Checked both supply/demand diagrams against the text."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Monge map, push-forward, Kantorovich coupling/plan and marginals, Wasserstein distance, Earth Mover distance, KL divergence, and WGAN critic terminology in each language."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Aligned the three displayed formulas in all editions; specified the common metric space, p>=1, and finite p-th moments required for W_p. Qualified the directional KL statement for disjoint supports."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code is present. The two Mermaid diagrams were compared against the supply/demand and split-transport explanations."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed the same three external references in all editions; checked the Computational Optimal Transport survey and both original/improved WGAN papers and their stated scope."
+        }
+      },
+      "summary": "Added the assumptions for the p-Wasserstein metric, made the KL comparison directional and conditional on disjoint supports, and revised WGAN claims to describe the paper’s reported stability results without promising better image quality.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "The article-only Hugo build and static HTML checks passed; browser visual, full-height, and assistive-technology inspection remain pending.",
+        "Changes are integrated in the shared workspace but unpublished; full-site build, publication, and deployed-page checks remain pending."
+      ]
+    },
+    "post/optimal-transport-problem/index.zh-tw.md": {
+      "source": "post/optimal-transport-problem/index.md",
+      "sourceHash": "2a728fe6950010c23c7e1d330c717ce5706f45fe7bf2271a271892a1587bfe0f",
+      "translationHash": "2567bbf089b94bc020ce1bd3f6dfc90e9f8d1bdb2e2c5ea1b1c57b19c67869ef",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all sections with Japanese; corrected overstatements about WGAN image quality and clarified what a transport map and transport plan permit. Checked both supply/demand diagrams against the text."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Monge map, push-forward, Kantorovich coupling/plan and marginals, Wasserstein distance, Earth Mover distance, KL divergence, and WGAN critic terminology in each language."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Aligned the three displayed formulas in all editions; specified the common metric space, p>=1, and finite p-th moments required for W_p. Qualified the directional KL statement for disjoint supports."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code is present. The two Mermaid diagrams were compared against the supply/demand and split-transport explanations."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed the same three external references in all editions; checked the Computational Optimal Transport survey and both original/improved WGAN papers and their stated scope."
+        }
+      },
+      "summary": "Added the assumptions for the p-Wasserstein metric, made the KL comparison directional and conditional on disjoint supports, and revised WGAN claims to describe the paper’s reported stability results without promising better image quality.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "The article-only Hugo build and static HTML checks passed; browser visual, full-height, and assistive-technology inspection remain pending.",
+        "Changes are integrated in the shared workspace but unpublished; full-site build, publication, and deployed-page checks remain pending."
+      ]
+    },
+    "post/optimal-transport-problem/index.hi.md": {
+      "source": "post/optimal-transport-problem/index.md",
+      "sourceHash": "2a728fe6950010c23c7e1d330c717ce5706f45fe7bf2271a271892a1587bfe0f",
+      "translationHash": "ac732e147a63a048504b98e71eeead8c20e8130d476dbb3def764364c883a7f0",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all sections with Japanese; corrected overstatements about WGAN image quality and clarified what a transport map and transport plan permit. Checked both supply/demand diagrams against the text."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Monge map, push-forward, Kantorovich coupling/plan and marginals, Wasserstein distance, Earth Mover distance, KL divergence, and WGAN critic terminology in each language."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Aligned the three displayed formulas in all editions; specified the common metric space, p>=1, and finite p-th moments required for W_p. Qualified the directional KL statement for disjoint supports."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code is present. The two Mermaid diagrams were compared against the supply/demand and split-transport explanations."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed the same three external references in all editions; checked the Computational Optimal Transport survey and both original/improved WGAN papers and their stated scope."
+        }
+      },
+      "summary": "Added the assumptions for the p-Wasserstein metric, made the KL comparison directional and conditional on disjoint supports, and revised WGAN claims to describe the paper’s reported stability results without promising better image quality.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "The article-only Hugo build and static HTML checks passed; browser visual, full-height, and assistive-technology inspection remain pending.",
+        "Changes are integrated in the shared workspace but unpublished; full-site build, publication, and deployed-page checks remain pending."
+      ]
+    },
+    "post/optimal-transport-problem/index.fr.md": {
+      "source": "post/optimal-transport-problem/index.md",
+      "sourceHash": "2a728fe6950010c23c7e1d330c717ce5706f45fe7bf2271a271892a1587bfe0f",
+      "translationHash": "f1c9db404e4a3bbd4f297cf6b8d2fa776e6326b7b1f30f306bf9b1ce5837696b",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all sections with Japanese; corrected overstatements about WGAN image quality and clarified what a transport map and transport plan permit. Checked both supply/demand diagrams against the text."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Monge map, push-forward, Kantorovich coupling/plan and marginals, Wasserstein distance, Earth Mover distance, KL divergence, and WGAN critic terminology in each language."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Aligned the three displayed formulas in all editions; specified the common metric space, p>=1, and finite p-th moments required for W_p. Qualified the directional KL statement for disjoint supports."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code is present. The two Mermaid diagrams were compared against the supply/demand and split-transport explanations."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed the same three external references in all editions; checked the Computational Optimal Transport survey and both original/improved WGAN papers and their stated scope."
+        }
+      },
+      "summary": "Added the assumptions for the p-Wasserstein metric, made the KL comparison directional and conditional on disjoint supports, and revised WGAN claims to describe the paper’s reported stability results without promising better image quality.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "The article-only Hugo build and static HTML checks passed; browser visual, full-height, and assistive-technology inspection remain pending.",
+        "Changes are integrated in the shared workspace but unpublished; full-site build, publication, and deployed-page checks remain pending."
+      ]
+    },
+    "post/optimal-transport-problem/index.de.md": {
+      "source": "post/optimal-transport-problem/index.md",
+      "sourceHash": "2a728fe6950010c23c7e1d330c717ce5706f45fe7bf2271a271892a1587bfe0f",
+      "translationHash": "9f0acf522078ad0d0121b732fd4ee6bf90816a408b4d5ea821a7d6b90c97032f",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all sections with Japanese; corrected overstatements about WGAN image quality and clarified what a transport map and transport plan permit. Checked both supply/demand diagrams against the text."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Monge map, push-forward, Kantorovich coupling/plan and marginals, Wasserstein distance, Earth Mover distance, KL divergence, and WGAN critic terminology in each language."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Aligned the three displayed formulas in all editions; specified the common metric space, p>=1, and finite p-th moments required for W_p. Qualified the directional KL statement for disjoint supports."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code is present. The two Mermaid diagrams were compared against the supply/demand and split-transport explanations."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed the same three external references in all editions; checked the Computational Optimal Transport survey and both original/improved WGAN papers and their stated scope."
+        }
+      },
+      "summary": "Added the assumptions for the p-Wasserstein metric, made the KL comparison directional and conditional on disjoint supports, and revised WGAN claims to describe the paper’s reported stability results without promising better image quality.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "The article-only Hugo build and static HTML checks passed; browser visual, full-height, and assistive-technology inspection remain pending.",
+        "Changes are integrated in the shared workspace but unpublished; full-site build, publication, and deployed-page checks remain pending."
+      ]
+    },
+    "post/optimal-transport-problem/index.ar.md": {
+      "source": "post/optimal-transport-problem/index.md",
+      "sourceHash": "2a728fe6950010c23c7e1d330c717ce5706f45fe7bf2271a271892a1587bfe0f",
+      "translationHash": "9501ba5a1d048af5aee5b400a3c2d6e634db71dd09ec9ab4653f8ffa16a1c0b2",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all sections with Japanese; corrected overstatements about WGAN image quality and clarified what a transport map and transport plan permit. Checked both supply/demand diagrams against the text."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Monge map, push-forward, Kantorovich coupling/plan and marginals, Wasserstein distance, Earth Mover distance, KL divergence, and WGAN critic terminology in each language."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Aligned the three displayed formulas in all editions; specified the common metric space, p>=1, and finite p-th moments required for W_p. Qualified the directional KL statement for disjoint supports."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code is present. The two Mermaid diagrams were compared against the supply/demand and split-transport explanations."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed the same three external references in all editions; checked the Computational Optimal Transport survey and both original/improved WGAN papers and their stated scope."
+        }
+      },
+      "summary": "Added the assumptions for the p-Wasserstein metric, made the KL comparison directional and conditional on disjoint supports, and revised WGAN claims to describe the paper’s reported stability results without promising better image quality.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "The article-only Hugo build and static HTML checks passed; browser visual, full-height, and assistive-technology inspection remain pending.",
+        "Changes are integrated in the shared workspace but unpublished; full-site build, publication, and deployed-page checks remain pending."
+      ]
+    },
+    "post/optimal-transport-problem/index.ru.md": {
+      "source": "post/optimal-transport-problem/index.md",
+      "sourceHash": "2a728fe6950010c23c7e1d330c717ce5706f45fe7bf2271a271892a1587bfe0f",
+      "translationHash": "9346cbc5ccd4bb1953dab730e35e6258fddb527dff18b2415d565ce9e50b34d7",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all sections with Japanese; corrected overstatements about WGAN image quality and clarified what a transport map and transport plan permit. Checked both supply/demand diagrams against the text."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Monge map, push-forward, Kantorovich coupling/plan and marginals, Wasserstein distance, Earth Mover distance, KL divergence, and WGAN critic terminology in each language."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Aligned the three displayed formulas in all editions; specified the common metric space, p>=1, and finite p-th moments required for W_p. Qualified the directional KL statement for disjoint supports."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code is present. The two Mermaid diagrams were compared against the supply/demand and split-transport explanations."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed the same three external references in all editions; checked the Computational Optimal Transport survey and both original/improved WGAN papers and their stated scope."
+        }
+      },
+      "summary": "Added the assumptions for the p-Wasserstein metric, made the KL comparison directional and conditional on disjoint supports, and revised WGAN claims to describe the paper’s reported stability results without promising better image quality.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "The article-only Hugo build and static HTML checks passed; browser visual, full-height, and assistive-technology inspection remain pending.",
+        "Changes are integrated in the shared workspace but unpublished; full-site build, publication, and deployed-page checks remain pending."
+      ]
+    },
+    "post/optimal-transport-problem/index.id.md": {
+      "source": "post/optimal-transport-problem/index.md",
+      "sourceHash": "2a728fe6950010c23c7e1d330c717ce5706f45fe7bf2271a271892a1587bfe0f",
+      "translationHash": "1b0b2509cee1f6baecb79ba67bdff8a60ece19e9c43f4d08f43b123e96b3145f",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all sections with Japanese; corrected overstatements about WGAN image quality and clarified what a transport map and transport plan permit. Checked both supply/demand diagrams against the text."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Monge map, push-forward, Kantorovich coupling/plan and marginals, Wasserstein distance, Earth Mover distance, KL divergence, and WGAN critic terminology in each language."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Aligned the three displayed formulas in all editions; specified the common metric space, p>=1, and finite p-th moments required for W_p. Qualified the directional KL statement for disjoint supports."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code is present. The two Mermaid diagrams were compared against the supply/demand and split-transport explanations."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed the same three external references in all editions; checked the Computational Optimal Transport survey and both original/improved WGAN papers and their stated scope."
+        }
+      },
+      "summary": "Added the assumptions for the p-Wasserstein metric, made the KL comparison directional and conditional on disjoint supports, and revised WGAN claims to describe the paper’s reported stability results without promising better image quality.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "The article-only Hugo build and static HTML checks passed; browser visual, full-height, and assistive-technology inspection remain pending.",
+        "Changes are integrated in the shared workspace but unpublished; full-site build, publication, and deployed-page checks remain pending."
+      ]
+    }
+  }
+}

@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/history-of-ibm/index.ar.md": {
+      "source": "post/history-of-ibm/index.md",
+      "sourceHash": "0c6c99e2fdfb92ba25e284fb76501ece811f26778a52acdee4d76a04411dc2cb",
+      "translationHash": "41e16fbe1d76520fd62427454dc49f80810659186ef1e8ac0c40e05b8f630120",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で創業、計算機、System/360、PC、経営再建、AI、事業再編、量子クラウドの年代と意味を照合。IBMという社名の採用年とC-T-R設立年を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "IBMの歴史資料、米司法省資料、企業発表を参照。System/360の互換性に構成上の制限があること、PC DOS、BIOS、量子ビット数と性能の関係を明確化。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式は掲載されていない。年代、金額、型番は歴史資料と照合。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コード、数式、図は掲載されていない。13版のローカルHTMLを検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "IBM、米司法省、Lenovoの資料13 URLをHTTP 200で確認。SECの参照先は403となったため、200を確認したLenovoの発表に変更。"
+        }
+      },
+      "summary": "C-T-RとIBMの年代、System/360の互換性、PC DOSとBIOS、1993年の損失、事業売却と量子計算の説明を整理。",
+      "limitations": [
+        "Codex (AI) による校閲。技術史の専門家と母語話者による独立校閲は未実施。",
+        "IBM自身の資料を多く使用。技術史の概説であり、企業活動の網羅的な評価は行っていない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-ibm/index.de.md": {
+      "source": "post/history-of-ibm/index.md",
+      "sourceHash": "0c6c99e2fdfb92ba25e284fb76501ece811f26778a52acdee4d76a04411dc2cb",
+      "translationHash": "88e7a8dd711be75f7699c1609ac334d3e7846859ddac207adfd7264e8c84b1c9",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で創業、計算機、System/360、PC、経営再建、AI、事業再編、量子クラウドの年代と意味を照合。IBMという社名の採用年とC-T-R設立年を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "IBMの歴史資料、米司法省資料、企業発表を参照。System/360の互換性に構成上の制限があること、PC DOS、BIOS、量子ビット数と性能の関係を明確化。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式は掲載されていない。年代、金額、型番は歴史資料と照合。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コード、数式、図は掲載されていない。13版のローカルHTMLを検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "IBM、米司法省、Lenovoの資料13 URLをHTTP 200で確認。SECの参照先は403となったため、200を確認したLenovoの発表に変更。"
+        }
+      },
+      "summary": "C-T-RとIBMの年代、System/360の互換性、PC DOSとBIOS、1993年の損失、事業売却と量子計算の説明を整理。",
+      "limitations": [
+        "Codex (AI) による校閲。技術史の専門家と母語話者による独立校閲は未実施。",
+        "IBM自身の資料を多く使用。技術史の概説であり、企業活動の網羅的な評価は行っていない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-ibm/index.en.md": {
+      "source": "post/history-of-ibm/index.md",
+      "sourceHash": "0c6c99e2fdfb92ba25e284fb76501ece811f26778a52acdee4d76a04411dc2cb",
+      "translationHash": "291b2729adf9cf54741e266cb23324259973551d02a0027b4c71109e514b771d",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で創業、計算機、System/360、PC、経営再建、AI、事業再編、量子クラウドの年代と意味を照合。IBMという社名の採用年とC-T-R設立年を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "IBMの歴史資料、米司法省資料、企業発表を参照。System/360の互換性に構成上の制限があること、PC DOS、BIOS、量子ビット数と性能の関係を明確化。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式は掲載されていない。年代、金額、型番は歴史資料と照合。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コード、数式、図は掲載されていない。13版のローカルHTMLを検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "IBM、米司法省、Lenovoの資料13 URLをHTTP 200で確認。SECの参照先は403となったため、200を確認したLenovoの発表に変更。"
+        }
+      },
+      "summary": "C-T-RとIBMの年代、System/360の互換性、PC DOSとBIOS、1993年の損失、事業売却と量子計算の説明を整理。",
+      "limitations": [
+        "Codex (AI) による校閲。技術史の専門家と母語話者による独立校閲は未実施。",
+        "IBM自身の資料を多く使用。技術史の概説であり、企業活動の網羅的な評価は行っていない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-ibm/index.es.md": {
+      "source": "post/history-of-ibm/index.md",
+      "sourceHash": "0c6c99e2fdfb92ba25e284fb76501ece811f26778a52acdee4d76a04411dc2cb",
+      "translationHash": "55bff2d3d3f73092df15b49e4931d8e1fff5d2561b91adf0eafd03d503b6c9e5",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で創業、計算機、System/360、PC、経営再建、AI、事業再編、量子クラウドの年代と意味を照合。IBMという社名の採用年とC-T-R設立年を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "IBMの歴史資料、米司法省資料、企業発表を参照。System/360の互換性に構成上の制限があること、PC DOS、BIOS、量子ビット数と性能の関係を明確化。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式は掲載されていない。年代、金額、型番は歴史資料と照合。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コード、数式、図は掲載されていない。13版のローカルHTMLを検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "IBM、米司法省、Lenovoの資料13 URLをHTTP 200で確認。SECの参照先は403となったため、200を確認したLenovoの発表に変更。"
+        }
+      },
+      "summary": "C-T-RとIBMの年代、System/360の互換性、PC DOSとBIOS、1993年の損失、事業売却と量子計算の説明を整理。",
+      "limitations": [
+        "Codex (AI) による校閲。技術史の専門家と母語話者による独立校閲は未実施。",
+        "IBM自身の資料を多く使用。技術史の概説であり、企業活動の網羅的な評価は行っていない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-ibm/index.fr.md": {
+      "source": "post/history-of-ibm/index.md",
+      "sourceHash": "0c6c99e2fdfb92ba25e284fb76501ece811f26778a52acdee4d76a04411dc2cb",
+      "translationHash": "0350a774a132f25f7fb9ce964d5ddce4661ed17c5ea621995691d8d767cbc853",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で創業、計算機、System/360、PC、経営再建、AI、事業再編、量子クラウドの年代と意味を照合。IBMという社名の採用年とC-T-R設立年を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "IBMの歴史資料、米司法省資料、企業発表を参照。System/360の互換性に構成上の制限があること、PC DOS、BIOS、量子ビット数と性能の関係を明確化。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式は掲載されていない。年代、金額、型番は歴史資料と照合。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コード、数式、図は掲載されていない。13版のローカルHTMLを検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "IBM、米司法省、Lenovoの資料13 URLをHTTP 200で確認。SECの参照先は403となったため、200を確認したLenovoの発表に変更。"
+        }
+      },
+      "summary": "C-T-RとIBMの年代、System/360の互換性、PC DOSとBIOS、1993年の損失、事業売却と量子計算の説明を整理。",
+      "limitations": [
+        "Codex (AI) による校閲。技術史の専門家と母語話者による独立校閲は未実施。",
+        "IBM自身の資料を多く使用。技術史の概説であり、企業活動の網羅的な評価は行っていない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-ibm/index.hi.md": {
+      "source": "post/history-of-ibm/index.md",
+      "sourceHash": "0c6c99e2fdfb92ba25e284fb76501ece811f26778a52acdee4d76a04411dc2cb",
+      "translationHash": "07c3629dbfdc4a091863b6babd3adc763b36312044581305fde6ef439fdc873b",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で創業、計算機、System/360、PC、経営再建、AI、事業再編、量子クラウドの年代と意味を照合。IBMという社名の採用年とC-T-R設立年を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "IBMの歴史資料、米司法省資料、企業発表を参照。System/360の互換性に構成上の制限があること、PC DOS、BIOS、量子ビット数と性能の関係を明確化。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式は掲載されていない。年代、金額、型番は歴史資料と照合。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コード、数式、図は掲載されていない。13版のローカルHTMLを検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "IBM、米司法省、Lenovoの資料13 URLをHTTP 200で確認。SECの参照先は403となったため、200を確認したLenovoの発表に変更。"
+        }
+      },
+      "summary": "C-T-RとIBMの年代、System/360の互換性、PC DOSとBIOS、1993年の損失、事業売却と量子計算の説明を整理。",
+      "limitations": [
+        "Codex (AI) による校閲。技術史の専門家と母語話者による独立校閲は未実施。",
+        "IBM自身の資料を多く使用。技術史の概説であり、企業活動の網羅的な評価は行っていない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-ibm/index.id.md": {
+      "source": "post/history-of-ibm/index.md",
+      "sourceHash": "0c6c99e2fdfb92ba25e284fb76501ece811f26778a52acdee4d76a04411dc2cb",
+      "translationHash": "f4d25e166dcec92ac085989d5edf37b4541ab7bbeec794c67712e9ea40306bdb",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で創業、計算機、System/360、PC、経営再建、AI、事業再編、量子クラウドの年代と意味を照合。IBMという社名の採用年とC-T-R設立年を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "IBMの歴史資料、米司法省資料、企業発表を参照。System/360の互換性に構成上の制限があること、PC DOS、BIOS、量子ビット数と性能の関係を明確化。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式は掲載されていない。年代、金額、型番は歴史資料と照合。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コード、数式、図は掲載されていない。13版のローカルHTMLを検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "IBM、米司法省、Lenovoの資料13 URLをHTTP 200で確認。SECの参照先は403となったため、200を確認したLenovoの発表に変更。"
+        }
+      },
+      "summary": "C-T-RとIBMの年代、System/360の互換性、PC DOSとBIOS、1993年の損失、事業売却と量子計算の説明を整理。",
+      "limitations": [
+        "Codex (AI) による校閲。技術史の専門家と母語話者による独立校閲は未実施。",
+        "IBM自身の資料を多く使用。技術史の概説であり、企業活動の網羅的な評価は行っていない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-ibm/index.ko.md": {
+      "source": "post/history-of-ibm/index.md",
+      "sourceHash": "0c6c99e2fdfb92ba25e284fb76501ece811f26778a52acdee4d76a04411dc2cb",
+      "translationHash": "a5ce1302950ee42dc539f46601d806cf2b14fd45a6c779c593f8ab2bd9b81392",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で創業、計算機、System/360、PC、経営再建、AI、事業再編、量子クラウドの年代と意味を照合。IBMという社名の採用年とC-T-R設立年を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "IBMの歴史資料、米司法省資料、企業発表を参照。System/360の互換性に構成上の制限があること、PC DOS、BIOS、量子ビット数と性能の関係を明確化。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式は掲載されていない。年代、金額、型番は歴史資料と照合。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コード、数式、図は掲載されていない。13版のローカルHTMLを検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "IBM、米司法省、Lenovoの資料13 URLをHTTP 200で確認。SECの参照先は403となったため、200を確認したLenovoの発表に変更。"
+        }
+      },
+      "summary": "C-T-RとIBMの年代、System/360の互換性、PC DOSとBIOS、1993年の損失、事業売却と量子計算の説明を整理。",
+      "limitations": [
+        "Codex (AI) による校閲。技術史の専門家と母語話者による独立校閲は未実施。",
+        "IBM自身の資料を多く使用。技術史の概説であり、企業活動の網羅的な評価は行っていない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-ibm/index.pt.md": {
+      "source": "post/history-of-ibm/index.md",
+      "sourceHash": "0c6c99e2fdfb92ba25e284fb76501ece811f26778a52acdee4d76a04411dc2cb",
+      "translationHash": "452ef2cf1093f8372f1f24b7e5af410791014217397708cb970358a5532ecb13",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で創業、計算機、System/360、PC、経営再建、AI、事業再編、量子クラウドの年代と意味を照合。IBMという社名の採用年とC-T-R設立年を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "IBMの歴史資料、米司法省資料、企業発表を参照。System/360の互換性に構成上の制限があること、PC DOS、BIOS、量子ビット数と性能の関係を明確化。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式は掲載されていない。年代、金額、型番は歴史資料と照合。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コード、数式、図は掲載されていない。13版のローカルHTMLを検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "IBM、米司法省、Lenovoの資料13 URLをHTTP 200で確認。SECの参照先は403となったため、200を確認したLenovoの発表に変更。"
+        }
+      },
+      "summary": "C-T-RとIBMの年代、System/360の互換性、PC DOSとBIOS、1993年の損失、事業売却と量子計算の説明を整理。",
+      "limitations": [
+        "Codex (AI) による校閲。技術史の専門家と母語話者による独立校閲は未実施。",
+        "IBM自身の資料を多く使用。技術史の概説であり、企業活動の網羅的な評価は行っていない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-ibm/index.ru.md": {
+      "source": "post/history-of-ibm/index.md",
+      "sourceHash": "0c6c99e2fdfb92ba25e284fb76501ece811f26778a52acdee4d76a04411dc2cb",
+      "translationHash": "3529f60683c7e04122f1b831b870ed674a295f283c243074dddd2a570b21f0b7",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で創業、計算機、System/360、PC、経営再建、AI、事業再編、量子クラウドの年代と意味を照合。IBMという社名の採用年とC-T-R設立年を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "IBMの歴史資料、米司法省資料、企業発表を参照。System/360の互換性に構成上の制限があること、PC DOS、BIOS、量子ビット数と性能の関係を明確化。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式は掲載されていない。年代、金額、型番は歴史資料と照合。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コード、数式、図は掲載されていない。13版のローカルHTMLを検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "IBM、米司法省、Lenovoの資料13 URLをHTTP 200で確認。SECの参照先は403となったため、200を確認したLenovoの発表に変更。"
+        }
+      },
+      "summary": "C-T-RとIBMの年代、System/360の互換性、PC DOSとBIOS、1993年の損失、事業売却と量子計算の説明を整理。",
+      "limitations": [
+        "Codex (AI) による校閲。技術史の専門家と母語話者による独立校閲は未実施。",
+        "IBM自身の資料を多く使用。技術史の概説であり、企業活動の網羅的な評価は行っていない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-ibm/index.zh-cn.md": {
+      "source": "post/history-of-ibm/index.md",
+      "sourceHash": "0c6c99e2fdfb92ba25e284fb76501ece811f26778a52acdee4d76a04411dc2cb",
+      "translationHash": "a2b29cfdf18f84bee99bce40901acc2ad6087c15a8e4165662f86735d6d13503",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で創業、計算機、System/360、PC、経営再建、AI、事業再編、量子クラウドの年代と意味を照合。IBMという社名の採用年とC-T-R設立年を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "IBMの歴史資料、米司法省資料、企業発表を参照。System/360の互換性に構成上の制限があること、PC DOS、BIOS、量子ビット数と性能の関係を明確化。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式は掲載されていない。年代、金額、型番は歴史資料と照合。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コード、数式、図は掲載されていない。13版のローカルHTMLを検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "IBM、米司法省、Lenovoの資料13 URLをHTTP 200で確認。SECの参照先は403となったため、200を確認したLenovoの発表に変更。"
+        }
+      },
+      "summary": "C-T-RとIBMの年代、System/360の互換性、PC DOSとBIOS、1993年の損失、事業売却と量子計算の説明を整理。",
+      "limitations": [
+        "Codex (AI) による校閲。技術史の専門家と母語話者による独立校閲は未実施。",
+        "IBM自身の資料を多く使用。技術史の概説であり、企業活動の網羅的な評価は行っていない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-ibm/index.zh-tw.md": {
+      "source": "post/history-of-ibm/index.md",
+      "sourceHash": "0c6c99e2fdfb92ba25e284fb76501ece811f26778a52acdee4d76a04411dc2cb",
+      "translationHash": "eeeb6c7c5d8dd3212621a2ee9612b4ba76db7681dc1f5931bdd1aa9f76f72d66",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で創業、計算機、System/360、PC、経営再建、AI、事業再編、量子クラウドの年代と意味を照合。IBMという社名の採用年とC-T-R設立年を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "IBMの歴史資料、米司法省資料、企業発表を参照。System/360の互換性に構成上の制限があること、PC DOS、BIOS、量子ビット数と性能の関係を明確化。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式は掲載されていない。年代、金額、型番は歴史資料と照合。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コード、数式、図は掲載されていない。13版のローカルHTMLを検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "IBM、米司法省、Lenovoの資料13 URLをHTTP 200で確認。SECの参照先は403となったため、200を確認したLenovoの発表に変更。"
+        }
+      },
+      "summary": "C-T-RとIBMの年代、System/360の互換性、PC DOSとBIOS、1993年の損失、事業売却と量子計算の説明を整理。",
+      "limitations": [
+        "Codex (AI) による校閲。技術史の専門家と母語話者による独立校閲は未実施。",
+        "IBM自身の資料を多く使用。技術史の概説であり、企業活動の網羅的な評価は行っていない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    }
+  }
+}

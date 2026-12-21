@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/history-of-linux/index.ar.md": {
+      "source": "post/history-of-linux/index.md",
+      "sourceHash": "0ed11f0ac0ca0e27acebb5d0344225b9afed132c84b6db3c0cbfd68c5304e66d",
+      "translationHash": "68ebd8edbc4d6741fefe4a8815a623bfb1250ba1d863aa8ea1a8a80ad04b3235",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳のUNIX、GNU、Linux、LAMP、Android、クラウドの説明を照合。欠落した歴史と空の見出しを修正し、公開と共同開発の経緯を整理。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "カーネル、ユーザー空間、ディストリビューション、GPL、名前空間、cgroupsの区別を全版で照合。GNUの発表と開発開始、Linux 0.01と0.12のライセンスを資料で確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。年、版番号、LAMPの構成を全版で照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。13版のMermaid図でLinuxとGNU/Linux、Androidの関係を照合し、Hugo出力をEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Computer History Museum、GNU、Torvaldsの記録、kernel.org、Linux Journal、Android、名前空間、cgroups、Kubernetesの参照先11件をHTTP 200で確認。"
+        }
+      },
+      "summary": "翻訳の欠落と空の見出しを修正。Linuxをカーネルとして説明し、GNUの時系列、初期ライセンス、Androidの構成、共同開発の説明を資料に合わせて修正。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者とOS史の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/history-of-linux/index.de.md": {
+      "source": "post/history-of-linux/index.md",
+      "sourceHash": "0ed11f0ac0ca0e27acebb5d0344225b9afed132c84b6db3c0cbfd68c5304e66d",
+      "translationHash": "62fcbfbb85453040d6e63cb012f15f1d3f2344867cc5addbbd576a92b077da22",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳のUNIX、GNU、Linux、LAMP、Android、クラウドの説明を照合。欠落した歴史と空の見出しを修正し、公開と共同開発の経緯を整理。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "カーネル、ユーザー空間、ディストリビューション、GPL、名前空間、cgroupsの区別を全版で照合。GNUの発表と開発開始、Linux 0.01と0.12のライセンスを資料で確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。年、版番号、LAMPの構成を全版で照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。13版のMermaid図でLinuxとGNU/Linux、Androidの関係を照合し、Hugo出力をEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Computer History Museum、GNU、Torvaldsの記録、kernel.org、Linux Journal、Android、名前空間、cgroups、Kubernetesの参照先11件をHTTP 200で確認。"
+        }
+      },
+      "summary": "翻訳の欠落と空の見出しを修正。Linuxをカーネルとして説明し、GNUの時系列、初期ライセンス、Androidの構成、共同開発の説明を資料に合わせて修正。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者とOS史の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/history-of-linux/index.en.md": {
+      "source": "post/history-of-linux/index.md",
+      "sourceHash": "0ed11f0ac0ca0e27acebb5d0344225b9afed132c84b6db3c0cbfd68c5304e66d",
+      "translationHash": "16c9fb9f789879d589b9067fd418cb6c45e31d5e3c959f32e528df5121f0960f",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳のUNIX、GNU、Linux、LAMP、Android、クラウドの説明を照合。欠落した歴史と空の見出しを修正し、公開と共同開発の経緯を整理。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "カーネル、ユーザー空間、ディストリビューション、GPL、名前空間、cgroupsの区別を全版で照合。GNUの発表と開発開始、Linux 0.01と0.12のライセンスを資料で確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。年、版番号、LAMPの構成を全版で照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。13版のMermaid図でLinuxとGNU/Linux、Androidの関係を照合し、Hugo出力をEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Computer History Museum、GNU、Torvaldsの記録、kernel.org、Linux Journal、Android、名前空間、cgroups、Kubernetesの参照先11件をHTTP 200で確認。"
+        }
+      },
+      "summary": "翻訳の欠落と空の見出しを修正。Linuxをカーネルとして説明し、GNUの時系列、初期ライセンス、Androidの構成、共同開発の説明を資料に合わせて修正。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者とOS史の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/history-of-linux/index.es.md": {
+      "source": "post/history-of-linux/index.md",
+      "sourceHash": "0ed11f0ac0ca0e27acebb5d0344225b9afed132c84b6db3c0cbfd68c5304e66d",
+      "translationHash": "409bf3e3b8b50055e3c8d5f7477975871e3035c97136adffc51244fe8f2c08fa",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳のUNIX、GNU、Linux、LAMP、Android、クラウドの説明を照合。欠落した歴史と空の見出しを修正し、公開と共同開発の経緯を整理。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "カーネル、ユーザー空間、ディストリビューション、GPL、名前空間、cgroupsの区別を全版で照合。GNUの発表と開発開始、Linux 0.01と0.12のライセンスを資料で確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。年、版番号、LAMPの構成を全版で照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。13版のMermaid図でLinuxとGNU/Linux、Androidの関係を照合し、Hugo出力をEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Computer History Museum、GNU、Torvaldsの記録、kernel.org、Linux Journal、Android、名前空間、cgroups、Kubernetesの参照先11件をHTTP 200で確認。"
+        }
+      },
+      "summary": "翻訳の欠落と空の見出しを修正。Linuxをカーネルとして説明し、GNUの時系列、初期ライセンス、Androidの構成、共同開発の説明を資料に合わせて修正。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者とOS史の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/history-of-linux/index.fr.md": {
+      "source": "post/history-of-linux/index.md",
+      "sourceHash": "0ed11f0ac0ca0e27acebb5d0344225b9afed132c84b6db3c0cbfd68c5304e66d",
+      "translationHash": "8cff0e75ca5807f7d23d7c1f0003ac3df2e41654aba3a1e6ff3459020b909faf",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳のUNIX、GNU、Linux、LAMP、Android、クラウドの説明を照合。欠落した歴史と空の見出しを修正し、公開と共同開発の経緯を整理。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "カーネル、ユーザー空間、ディストリビューション、GPL、名前空間、cgroupsの区別を全版で照合。GNUの発表と開発開始、Linux 0.01と0.12のライセンスを資料で確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。年、版番号、LAMPの構成を全版で照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。13版のMermaid図でLinuxとGNU/Linux、Androidの関係を照合し、Hugo出力をEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Computer History Museum、GNU、Torvaldsの記録、kernel.org、Linux Journal、Android、名前空間、cgroups、Kubernetesの参照先11件をHTTP 200で確認。"
+        }
+      },
+      "summary": "翻訳の欠落と空の見出しを修正。Linuxをカーネルとして説明し、GNUの時系列、初期ライセンス、Androidの構成、共同開発の説明を資料に合わせて修正。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者とOS史の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/history-of-linux/index.hi.md": {
+      "source": "post/history-of-linux/index.md",
+      "sourceHash": "0ed11f0ac0ca0e27acebb5d0344225b9afed132c84b6db3c0cbfd68c5304e66d",
+      "translationHash": "eeb92dd99c7884c0a6576e5b10d8bd0e8c97ccbd96c11c6c3c20d82f7c0a85c2",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳のUNIX、GNU、Linux、LAMP、Android、クラウドの説明を照合。欠落した歴史と空の見出しを修正し、公開と共同開発の経緯を整理。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "カーネル、ユーザー空間、ディストリビューション、GPL、名前空間、cgroupsの区別を全版で照合。GNUの発表と開発開始、Linux 0.01と0.12のライセンスを資料で確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。年、版番号、LAMPの構成を全版で照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。13版のMermaid図でLinuxとGNU/Linux、Androidの関係を照合し、Hugo出力をEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Computer History Museum、GNU、Torvaldsの記録、kernel.org、Linux Journal、Android、名前空間、cgroups、Kubernetesの参照先11件をHTTP 200で確認。"
+        }
+      },
+      "summary": "翻訳の欠落と空の見出しを修正。Linuxをカーネルとして説明し、GNUの時系列、初期ライセンス、Androidの構成、共同開発の説明を資料に合わせて修正。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者とOS史の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/history-of-linux/index.id.md": {
+      "source": "post/history-of-linux/index.md",
+      "sourceHash": "0ed11f0ac0ca0e27acebb5d0344225b9afed132c84b6db3c0cbfd68c5304e66d",
+      "translationHash": "7fbb70929cf9613ad22be03ec96dc9c2e84188bb819e3931407f9778506ca257",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳のUNIX、GNU、Linux、LAMP、Android、クラウドの説明を照合。欠落した歴史と空の見出しを修正し、公開と共同開発の経緯を整理。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "カーネル、ユーザー空間、ディストリビューション、GPL、名前空間、cgroupsの区別を全版で照合。GNUの発表と開発開始、Linux 0.01と0.12のライセンスを資料で確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。年、版番号、LAMPの構成を全版で照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。13版のMermaid図でLinuxとGNU/Linux、Androidの関係を照合し、Hugo出力をEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Computer History Museum、GNU、Torvaldsの記録、kernel.org、Linux Journal、Android、名前空間、cgroups、Kubernetesの参照先11件をHTTP 200で確認。"
+        }
+      },
+      "summary": "翻訳の欠落と空の見出しを修正。Linuxをカーネルとして説明し、GNUの時系列、初期ライセンス、Androidの構成、共同開発の説明を資料に合わせて修正。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者とOS史の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/history-of-linux/index.ko.md": {
+      "source": "post/history-of-linux/index.md",
+      "sourceHash": "0ed11f0ac0ca0e27acebb5d0344225b9afed132c84b6db3c0cbfd68c5304e66d",
+      "translationHash": "bf38c0d399894f6aea48046b551cbeb368b585ee0134a217ea0c4a5c855cbcd5",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳のUNIX、GNU、Linux、LAMP、Android、クラウドの説明を照合。欠落した歴史と空の見出しを修正し、公開と共同開発の経緯を整理。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "カーネル、ユーザー空間、ディストリビューション、GPL、名前空間、cgroupsの区別を全版で照合。GNUの発表と開発開始、Linux 0.01と0.12のライセンスを資料で確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。年、版番号、LAMPの構成を全版で照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。13版のMermaid図でLinuxとGNU/Linux、Androidの関係を照合し、Hugo出力をEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Computer History Museum、GNU、Torvaldsの記録、kernel.org、Linux Journal、Android、名前空間、cgroups、Kubernetesの参照先11件をHTTP 200で確認。"
+        }
+      },
+      "summary": "翻訳の欠落と空の見出しを修正。Linuxをカーネルとして説明し、GNUの時系列、初期ライセンス、Androidの構成、共同開発の説明を資料に合わせて修正。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者とOS史の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/history-of-linux/index.pt.md": {
+      "source": "post/history-of-linux/index.md",
+      "sourceHash": "0ed11f0ac0ca0e27acebb5d0344225b9afed132c84b6db3c0cbfd68c5304e66d",
+      "translationHash": "964e94a8b31b87a2967ce8747ef963a0e01b48bd1998cccd5f350d09bc26601c",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳のUNIX、GNU、Linux、LAMP、Android、クラウドの説明を照合。欠落した歴史と空の見出しを修正し、公開と共同開発の経緯を整理。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "カーネル、ユーザー空間、ディストリビューション、GPL、名前空間、cgroupsの区別を全版で照合。GNUの発表と開発開始、Linux 0.01と0.12のライセンスを資料で確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。年、版番号、LAMPの構成を全版で照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。13版のMermaid図でLinuxとGNU/Linux、Androidの関係を照合し、Hugo出力をEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Computer History Museum、GNU、Torvaldsの記録、kernel.org、Linux Journal、Android、名前空間、cgroups、Kubernetesの参照先11件をHTTP 200で確認。"
+        }
+      },
+      "summary": "翻訳の欠落と空の見出しを修正。Linuxをカーネルとして説明し、GNUの時系列、初期ライセンス、Androidの構成、共同開発の説明を資料に合わせて修正。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者とOS史の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/history-of-linux/index.ru.md": {
+      "source": "post/history-of-linux/index.md",
+      "sourceHash": "0ed11f0ac0ca0e27acebb5d0344225b9afed132c84b6db3c0cbfd68c5304e66d",
+      "translationHash": "47bd5b0dd8fdfdfea37241f84a228cbad920579c39d7af82d0be1e3d7d4bb65f",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳のUNIX、GNU、Linux、LAMP、Android、クラウドの説明を照合。欠落した歴史と空の見出しを修正し、公開と共同開発の経緯を整理。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "カーネル、ユーザー空間、ディストリビューション、GPL、名前空間、cgroupsの区別を全版で照合。GNUの発表と開発開始、Linux 0.01と0.12のライセンスを資料で確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。年、版番号、LAMPの構成を全版で照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。13版のMermaid図でLinuxとGNU/Linux、Androidの関係を照合し、Hugo出力をEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Computer History Museum、GNU、Torvaldsの記録、kernel.org、Linux Journal、Android、名前空間、cgroups、Kubernetesの参照先11件をHTTP 200で確認。"
+        }
+      },
+      "summary": "翻訳の欠落と空の見出しを修正。Linuxをカーネルとして説明し、GNUの時系列、初期ライセンス、Androidの構成、共同開発の説明を資料に合わせて修正。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者とOS史の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/history-of-linux/index.zh-cn.md": {
+      "source": "post/history-of-linux/index.md",
+      "sourceHash": "0ed11f0ac0ca0e27acebb5d0344225b9afed132c84b6db3c0cbfd68c5304e66d",
+      "translationHash": "0fe343992f2f7c6cb2178d6bc6d7843a6cfefb4f2193783fc482c7d7c207c4de",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳のUNIX、GNU、Linux、LAMP、Android、クラウドの説明を照合。欠落した歴史と空の見出しを修正し、公開と共同開発の経緯を整理。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "カーネル、ユーザー空間、ディストリビューション、GPL、名前空間、cgroupsの区別を全版で照合。GNUの発表と開発開始、Linux 0.01と0.12のライセンスを資料で確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。年、版番号、LAMPの構成を全版で照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。13版のMermaid図でLinuxとGNU/Linux、Androidの関係を照合し、Hugo出力をEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Computer History Museum、GNU、Torvaldsの記録、kernel.org、Linux Journal、Android、名前空間、cgroups、Kubernetesの参照先11件をHTTP 200で確認。"
+        }
+      },
+      "summary": "翻訳の欠落と空の見出しを修正。Linuxをカーネルとして説明し、GNUの時系列、初期ライセンス、Androidの構成、共同開発の説明を資料に合わせて修正。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者とOS史の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/history-of-linux/index.zh-tw.md": {
+      "source": "post/history-of-linux/index.md",
+      "sourceHash": "0ed11f0ac0ca0e27acebb5d0344225b9afed132c84b6db3c0cbfd68c5304e66d",
+      "translationHash": "3c3abd4a6b558cd8cd2f7b722f4e9c38a5a3be44ba2a2de812f3f795bfad4bf2",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳のUNIX、GNU、Linux、LAMP、Android、クラウドの説明を照合。欠落した歴史と空の見出しを修正し、公開と共同開発の経緯を整理。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "カーネル、ユーザー空間、ディストリビューション、GPL、名前空間、cgroupsの区別を全版で照合。GNUの発表と開発開始、Linux 0.01と0.12のライセンスを資料で確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。年、版番号、LAMPの構成を全版で照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。13版のMermaid図でLinuxとGNU/Linux、Androidの関係を照合し、Hugo出力をEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Computer History Museum、GNU、Torvaldsの記録、kernel.org、Linux Journal、Android、名前空間、cgroups、Kubernetesの参照先11件をHTTP 200で確認。"
+        }
+      },
+      "summary": "翻訳の欠落と空の見出しを修正。Linuxをカーネルとして説明し、GNUの時系列、初期ライセンス、Androidの構成、共同開発の説明を資料に合わせて修正。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者とOS史の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    }
+  }
+}

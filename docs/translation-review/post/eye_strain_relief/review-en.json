@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "article": "post/eye_strain_relief/index.md",
+  "reviews": {
+    "post/eye_strain_relief/index.en.md": {
+      "reviewKind": "ai",
+      "source": "post/eye_strain_relief/index.md",
+      "sourceHash": "853c55acea4fffa4e974c1c228e0b47d241f329714cde38a0780db6ff5964c0c",
+      "translationHash": "c2104a9a9e00f80a723ab8cbf669a303573354ce3ab79c852c6b4b7e913da645",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "英語全文を改訂後の日本語原文と節ごとに照合。ブルーライト、色収差、PWM、リフレッシュレート、照明、E-Ink、作業姿勢、休憩の主張を比較し、裏づけのない因果・効果の断定を削除。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Computer vision syndrome/digital eye strain、chromatic aberration、accommodation、PWM、temporal light modulation、ICC profile、E-Inkなどの用語を照合し、治療や健康効果を意味する過度な表現を改めた。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "光子エネルギー式、コーシー分散近似、調節需要A≈1/d、PWMデューティ比の単純モデル、視線角度のtan関係と例、20 feet/20 minutes/20 secondsの単位を確認。モデルの適用範囲を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "Pythonの任意休憩リマインダーを確認し、Tkinterのafter/mainloopを使う非ブロッキング例に修正。Mermaid図3点の流れとラベルも日本語原文と照合。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "AAO、Cochrane、欧州委員会SCHEER、OSHA、AOAの公的・学術的資料を根拠に各主張を照合。内部Cauchy記事および本文リンクを照合。外部URL全件の到達性、生成HTML上のクリック動作は未確認。"
+        }
+      },
+      "summary": "日本語原文と英語全文を比較し、画面ブルーライトが網膜損傷や眼精疲労を引き起こす、PWMが吐き気を起こす、120Hz以上で眼精疲労を減らす、ScreenBar/E-Inkが眼に優しい、といった根拠のない断定を修正。姿勢・休憩・コード例も見直し、根拠資料を追加。",
+      "limitations": [
+        "校閲担当はCodex (AI)。英語母語話者の編集確認は未実施。",
+        "外部URL全件の到達性、生成HTMLの図・リンク確認、ビルド、公開、公開後確認は未完了。"
+      ]
+    }
+  }
+}

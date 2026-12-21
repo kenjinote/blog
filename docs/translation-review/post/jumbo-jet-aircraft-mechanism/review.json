@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/jumbo-jet-aircraft-mechanism/index.ar.md": {
+      "source": "post/jumbo-jet-aircraft-mechanism/index.md",
+      "sourceHash": "ca543ceef89ba33419a81c50a207fe43e99c271087517434d24463459fb3c80d",
+      "translationHash": "276eb14837948e358a3cc870cefa14ddd0b47c574342def3c067fe610d78ccf8",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で揚力、スラット、推力、与圧、飛行制御の説明を照合。ベルヌーイと運動量の説明を二重計上しない形に修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "NASAとFAA資料でバイパス比、失速、酸素分圧と客室高度を照合。機種と制御モードによる保護の違いを明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "揚力式と変数・単位を追加。速度2倍で他条件一定なら揚力4倍となる例を数値検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。2件のMermaid図を13版でEdge描画確認し、重複IDを修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NASAの揚力とターボファン、FAAの酸素分圧資料を追加。"
+        }
+      },
+      "summary": "揚力の説明、バイパス比、酸素濃度と分圧、飛行制御保護の条件を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。航空工学の専門家とネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/jumbo-jet-aircraft-mechanism/index.de.md": {
+      "source": "post/jumbo-jet-aircraft-mechanism/index.md",
+      "sourceHash": "ca543ceef89ba33419a81c50a207fe43e99c271087517434d24463459fb3c80d",
+      "translationHash": "b80103ca0f2db4482abbb94b6bbe19d8d294a0b1324cfa1fda2830fe0520579d",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で揚力、スラット、推力、与圧、飛行制御の説明を照合。ベルヌーイと運動量の説明を二重計上しない形に修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "NASAとFAA資料でバイパス比、失速、酸素分圧と客室高度を照合。機種と制御モードによる保護の違いを明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "揚力式と変数・単位を追加。速度2倍で他条件一定なら揚力4倍となる例を数値検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。2件のMermaid図を13版でEdge描画確認し、重複IDを修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NASAの揚力とターボファン、FAAの酸素分圧資料を追加。"
+        }
+      },
+      "summary": "揚力の説明、バイパス比、酸素濃度と分圧、飛行制御保護の条件を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。航空工学の専門家とネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/jumbo-jet-aircraft-mechanism/index.en.md": {
+      "source": "post/jumbo-jet-aircraft-mechanism/index.md",
+      "sourceHash": "ca543ceef89ba33419a81c50a207fe43e99c271087517434d24463459fb3c80d",
+      "translationHash": "4f80028f031350521463882203bbeda64785c090261a61157d9a70d8795d5407",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で揚力、スラット、推力、与圧、飛行制御の説明を照合。ベルヌーイと運動量の説明を二重計上しない形に修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "NASAとFAA資料でバイパス比、失速、酸素分圧と客室高度を照合。機種と制御モードによる保護の違いを明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "揚力式と変数・単位を追加。速度2倍で他条件一定なら揚力4倍となる例を数値検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。2件のMermaid図を13版でEdge描画確認し、重複IDを修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NASAの揚力とターボファン、FAAの酸素分圧資料を追加。"
+        }
+      },
+      "summary": "揚力の説明、バイパス比、酸素濃度と分圧、飛行制御保護の条件を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。航空工学の専門家とネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/jumbo-jet-aircraft-mechanism/index.es.md": {
+      "source": "post/jumbo-jet-aircraft-mechanism/index.md",
+      "sourceHash": "ca543ceef89ba33419a81c50a207fe43e99c271087517434d24463459fb3c80d",
+      "translationHash": "b81ad4c7e8831ca816c8f334af75018171d8982d48b676491934d438fc1f22d7",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で揚力、スラット、推力、与圧、飛行制御の説明を照合。ベルヌーイと運動量の説明を二重計上しない形に修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "NASAとFAA資料でバイパス比、失速、酸素分圧と客室高度を照合。機種と制御モードによる保護の違いを明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "揚力式と変数・単位を追加。速度2倍で他条件一定なら揚力4倍となる例を数値検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。2件のMermaid図を13版でEdge描画確認し、重複IDを修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NASAの揚力とターボファン、FAAの酸素分圧資料を追加。"
+        }
+      },
+      "summary": "揚力の説明、バイパス比、酸素濃度と分圧、飛行制御保護の条件を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。航空工学の専門家とネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/jumbo-jet-aircraft-mechanism/index.fr.md": {
+      "source": "post/jumbo-jet-aircraft-mechanism/index.md",
+      "sourceHash": "ca543ceef89ba33419a81c50a207fe43e99c271087517434d24463459fb3c80d",
+      "translationHash": "e13daefbe31d6654c454640f881fd577dc41d460f1e41cd22a12e380aa0498d4",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で揚力、スラット、推力、与圧、飛行制御の説明を照合。ベルヌーイと運動量の説明を二重計上しない形に修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "NASAとFAA資料でバイパス比、失速、酸素分圧と客室高度を照合。機種と制御モードによる保護の違いを明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "揚力式と変数・単位を追加。速度2倍で他条件一定なら揚力4倍となる例を数値検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。2件のMermaid図を13版でEdge描画確認し、重複IDを修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NASAの揚力とターボファン、FAAの酸素分圧資料を追加。"
+        }
+      },
+      "summary": "揚力の説明、バイパス比、酸素濃度と分圧、飛行制御保護の条件を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。航空工学の専門家とネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/jumbo-jet-aircraft-mechanism/index.hi.md": {
+      "source": "post/jumbo-jet-aircraft-mechanism/index.md",
+      "sourceHash": "ca543ceef89ba33419a81c50a207fe43e99c271087517434d24463459fb3c80d",
+      "translationHash": "f036ca5fc08ad7b88af648e2a71318df669431aa725a2587d28d1f2e53144dac",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で揚力、スラット、推力、与圧、飛行制御の説明を照合。ベルヌーイと運動量の説明を二重計上しない形に修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "NASAとFAA資料でバイパス比、失速、酸素分圧と客室高度を照合。機種と制御モードによる保護の違いを明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "揚力式と変数・単位を追加。速度2倍で他条件一定なら揚力4倍となる例を数値検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。2件のMermaid図を13版でEdge描画確認し、重複IDを修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NASAの揚力とターボファン、FAAの酸素分圧資料を追加。"
+        }
+      },
+      "summary": "揚力の説明、バイパス比、酸素濃度と分圧、飛行制御保護の条件を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。航空工学の専門家とネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/jumbo-jet-aircraft-mechanism/index.id.md": {
+      "source": "post/jumbo-jet-aircraft-mechanism/index.md",
+      "sourceHash": "ca543ceef89ba33419a81c50a207fe43e99c271087517434d24463459fb3c80d",
+      "translationHash": "20410d802b3f4e284ede1dad47218dc937fa803896d03f845022ebc9dd8b45bc",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で揚力、スラット、推力、与圧、飛行制御の説明を照合。ベルヌーイと運動量の説明を二重計上しない形に修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "NASAとFAA資料でバイパス比、失速、酸素分圧と客室高度を照合。機種と制御モードによる保護の違いを明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "揚力式と変数・単位を追加。速度2倍で他条件一定なら揚力4倍となる例を数値検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。2件のMermaid図を13版でEdge描画確認し、重複IDを修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NASAの揚力とターボファン、FAAの酸素分圧資料を追加。"
+        }
+      },
+      "summary": "揚力の説明、バイパス比、酸素濃度と分圧、飛行制御保護の条件を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。航空工学の専門家とネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/jumbo-jet-aircraft-mechanism/index.ko.md": {
+      "source": "post/jumbo-jet-aircraft-mechanism/index.md",
+      "sourceHash": "ca543ceef89ba33419a81c50a207fe43e99c271087517434d24463459fb3c80d",
+      "translationHash": "e381112321c36a114cf016fce32461178d79285ce98efd2f16bde966a68dc364",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で揚力、スラット、推力、与圧、飛行制御の説明を照合。ベルヌーイと運動量の説明を二重計上しない形に修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "NASAとFAA資料でバイパス比、失速、酸素分圧と客室高度を照合。機種と制御モードによる保護の違いを明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "揚力式と変数・単位を追加。速度2倍で他条件一定なら揚力4倍となる例を数値検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。2件のMermaid図を13版でEdge描画確認し、重複IDを修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NASAの揚力とターボファン、FAAの酸素分圧資料を追加。"
+        }
+      },
+      "summary": "揚力の説明、バイパス比、酸素濃度と分圧、飛行制御保護の条件を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。航空工学の専門家とネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/jumbo-jet-aircraft-mechanism/index.pt.md": {
+      "source": "post/jumbo-jet-aircraft-mechanism/index.md",
+      "sourceHash": "ca543ceef89ba33419a81c50a207fe43e99c271087517434d24463459fb3c80d",
+      "translationHash": "c3ea9bbc3a402ed267f4128a962e7e05f0f96ef1cd7585bd5dce5f3bf6fd5f77",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で揚力、スラット、推力、与圧、飛行制御の説明を照合。ベルヌーイと運動量の説明を二重計上しない形に修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "NASAとFAA資料でバイパス比、失速、酸素分圧と客室高度を照合。機種と制御モードによる保護の違いを明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "揚力式と変数・単位を追加。速度2倍で他条件一定なら揚力4倍となる例を数値検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。2件のMermaid図を13版でEdge描画確認し、重複IDを修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NASAの揚力とターボファン、FAAの酸素分圧資料を追加。"
+        }
+      },
+      "summary": "揚力の説明、バイパス比、酸素濃度と分圧、飛行制御保護の条件を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。航空工学の専門家とネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/jumbo-jet-aircraft-mechanism/index.ru.md": {
+      "source": "post/jumbo-jet-aircraft-mechanism/index.md",
+      "sourceHash": "ca543ceef89ba33419a81c50a207fe43e99c271087517434d24463459fb3c80d",
+      "translationHash": "db545fa67cd5ede33d45fe83d5142ccbd2a1ae2d14201560d4c7196abd84f38b",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で揚力、スラット、推力、与圧、飛行制御の説明を照合。ベルヌーイと運動量の説明を二重計上しない形に修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "NASAとFAA資料でバイパス比、失速、酸素分圧と客室高度を照合。機種と制御モードによる保護の違いを明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "揚力式と変数・単位を追加。速度2倍で他条件一定なら揚力4倍となる例を数値検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。2件のMermaid図を13版でEdge描画確認し、重複IDを修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NASAの揚力とターボファン、FAAの酸素分圧資料を追加。"
+        }
+      },
+      "summary": "揚力の説明、バイパス比、酸素濃度と分圧、飛行制御保護の条件を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。航空工学の専門家とネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/jumbo-jet-aircraft-mechanism/index.zh-cn.md": {
+      "source": "post/jumbo-jet-aircraft-mechanism/index.md",
+      "sourceHash": "ca543ceef89ba33419a81c50a207fe43e99c271087517434d24463459fb3c80d",
+      "translationHash": "45f751d0db6ea6292bede4813633fe6f9102be5f11ae6eed0d487c73506624d0",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で揚力、スラット、推力、与圧、飛行制御の説明を照合。ベルヌーイと運動量の説明を二重計上しない形に修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "NASAとFAA資料でバイパス比、失速、酸素分圧と客室高度を照合。機種と制御モードによる保護の違いを明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "揚力式と変数・単位を追加。速度2倍で他条件一定なら揚力4倍となる例を数値検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。2件のMermaid図を13版でEdge描画確認し、重複IDを修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NASAの揚力とターボファン、FAAの酸素分圧資料を追加。"
+        }
+      },
+      "summary": "揚力の説明、バイパス比、酸素濃度と分圧、飛行制御保護の条件を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。航空工学の専門家とネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/jumbo-jet-aircraft-mechanism/index.zh-tw.md": {
+      "source": "post/jumbo-jet-aircraft-mechanism/index.md",
+      "sourceHash": "ca543ceef89ba33419a81c50a207fe43e99c271087517434d24463459fb3c80d",
+      "translationHash": "120db7499f34eb5c9b7051dd8078db96ae9cb688e5c5ba737085b7b0f4b18ae1",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で揚力、スラット、推力、与圧、飛行制御の説明を照合。ベルヌーイと運動量の説明を二重計上しない形に修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "NASAとFAA資料でバイパス比、失速、酸素分圧と客室高度を照合。機種と制御モードによる保護の違いを明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "揚力式と変数・単位を追加。速度2倍で他条件一定なら揚力4倍となる例を数値検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。2件のMermaid図を13版でEdge描画確認し、重複IDを修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NASAの揚力とターボファン、FAAの酸素分圧資料を追加。"
+        }
+      },
+      "summary": "揚力の説明、バイパス比、酸素濃度と分圧、飛行制御保護の条件を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。航空工学の専門家とネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    }
+  }
+}

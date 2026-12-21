@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-napoleon-bonaparte/index.ru.md": {
+      "source": "post/biography-napoleon-bonaparte/index.md",
+      "sourceHash": "01a6e3d47b0c67e0736c9dd46a8990a7f61643b7ca70292ee584e02b7faaeaff",
+      "translationHash": "b967a5fa1db42fe8669d2b1cdec9d4810cc033a23b319f0468f97c732619666c",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Russian edition with the Japanese source: chronology and offices; the disputed “impossible” attribution against the documented wording of an 1813 letter; the 1804 Civil Code and the legal subordination of married women; the attribution of the St Helena recollection to Montholon; Napoleon’s military methods; the Continental System, Russian campaign, exile, Hundred Days, Waterloo, and legacy."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked personal and place names, Corsica, Ancien Régime, artillery, First Consul, Concordat, Civil Code/Napoleonic Code, Continental System, Austerlitz, Leipzig, Elba, Hundred Days, Waterloo, and Saint Helena against the source and the target-language usage."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations or calculations occur. Checked the historical years, stated age, sequence, and numeric claims (including the attributed forty-victory recollection) for consistency."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code occurs. Compared both Mermaid diagrams’ event/relationship nodes and connections with the article text and checked that each edition retains both source blocks. Client-side rendered appearance was not visually inspected."
+        },
+        "links": {
+          "status": "checked",
+          "note": "There are no Markdown hyperlinks in the Japanese source or the twelve translations, so there were no link targets or translated link labels to compare. Bibliographic source URLs used for this review are listed in source-notes.md; persistent availability was not tested."
+        }
+      },
+      "summary": "Proofread the complete Russian translation against the revised Japanese source. Corrected the unsupported popular quotation attribution, qualified the 1813 wording and Montholon recollection, balanced the Civil Code account with its restrictions on married women, replaced reductive claims about military tactics, moderated the Continental System and casualty claims, and aligned metadata and descriptions.",
+      "limitations": [
+        "Reviewer is AI; independent native-speaker or historian review is not claimed.",
+        "This review applies only to the exact Japanese source and translation SHA-256 values recorded here.",
+        "Historical claims were cross-checked against the sources listed in the article review notes; this is not a full academic fact-check or a claim that every source-dependent detail is settled.",
+        "The two Mermaid source diagrams were checked and the staged Hugo build passed, but client-side rendered diagrams were not visually inspected.",
+        "Only the isolated staged build was checked; the article has not been published and the public URL was not verified."
+      ]
+    }
+  }
+}

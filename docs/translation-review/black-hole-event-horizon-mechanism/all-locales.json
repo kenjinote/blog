@@ -1,0 +1,449 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/black-hole-event-horizon-mechanism/index.ar.md": {
+      "source": "post/black-hole-event-horizon-mechanism/index.md",
+      "sourceHash": "aac827abbaa8bf917dce4dd2efe176763de8ea71cca3782d7957aca2c4eed98e",
+      "translationHash": "b989e87a418e2cc71aff2ba225859756f9af972444fe9f99fa50d8c90b75768b",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared this complete revised locale with the Japanese source: event horizon as a causal boundary; scope of the Schwarzschild solution; distinction between classical singularity predictions and observed facts; accretion/jets; theoretical versus detected Hawking radiation; and what EHT images and gravitational-wave observations represent."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for event horizon, Schwarzschild radius, causal structure, singularity, accretion, relativistic jet, Hawking radiation, information problem, black-hole shadow, and gravitational waves."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the shared relation r_s = 2GM/c^2, its assumptions (spherical, non-rotating, uncharged Schwarzschild solution), variable definitions, and Earth/Sun radius examples (about 8.9 mm and 3 km per solar mass)."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The original Mermaid flowchart and code fence were removed because they presented an oversimplified collapse chain as universal; the revised article contains no executable code or diagrams."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the five linked primary research sources for Oppenheimer–Snyder collapse, Hawking radiation, EHT results for M87* and Sagittarius A*, and the first LIGO binary black-hole merger detection. Confirmed eyecatch.jpg exists; no internal Markdown links remain."
+        }
+      },
+      "summary": "事象の地平面を因果境界として説明し、特異点・ホーキング放射・画像観測の理論と観測上の位置づけを全言語でそろえた。",
+      "limitations": [
+        "Reviewer is AI (Codex); no independent relativist or native-speaker proofreading is claimed.",
+        "Evidence applies only to the exact Japanese source and translation hashes recorded here.",
+        "The revised article is an introductory overview of idealized and observational aspects, not an exhaustive account of rotating black holes, quantum gravity, or information-paradox proposals.",
+        "Thai translation is absent and remains unreviewed. No deployment or public post-publication inspection was performed."
+      ]
+    },
+    "post/black-hole-event-horizon-mechanism/index.de.md": {
+      "source": "post/black-hole-event-horizon-mechanism/index.md",
+      "sourceHash": "aac827abbaa8bf917dce4dd2efe176763de8ea71cca3782d7957aca2c4eed98e",
+      "translationHash": "725158367cb87cb1d6a75c1570d09b1577d64fc0b5a0ce0263c82fb3bff05572",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared this complete revised locale with the Japanese source: event horizon as a causal boundary; scope of the Schwarzschild solution; distinction between classical singularity predictions and observed facts; accretion/jets; theoretical versus detected Hawking radiation; and what EHT images and gravitational-wave observations represent."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for event horizon, Schwarzschild radius, causal structure, singularity, accretion, relativistic jet, Hawking radiation, information problem, black-hole shadow, and gravitational waves."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the shared relation r_s = 2GM/c^2, its assumptions (spherical, non-rotating, uncharged Schwarzschild solution), variable definitions, and Earth/Sun radius examples (about 8.9 mm and 3 km per solar mass)."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The original Mermaid flowchart and code fence were removed because they presented an oversimplified collapse chain as universal; the revised article contains no executable code or diagrams."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the five linked primary research sources for Oppenheimer–Snyder collapse, Hawking radiation, EHT results for M87* and Sagittarius A*, and the first LIGO binary black-hole merger detection. Confirmed eyecatch.jpg exists; no internal Markdown links remain."
+        }
+      },
+      "summary": "事象の地平面を因果境界として説明し、特異点・ホーキング放射・画像観測の理論と観測上の位置づけを全言語でそろえた。",
+      "limitations": [
+        "Reviewer is AI (Codex); no independent relativist or native-speaker proofreading is claimed.",
+        "Evidence applies only to the exact Japanese source and translation hashes recorded here.",
+        "The revised article is an introductory overview of idealized and observational aspects, not an exhaustive account of rotating black holes, quantum gravity, or information-paradox proposals.",
+        "Thai translation is absent and remains unreviewed. No deployment or public post-publication inspection was performed."
+      ]
+    },
+    "post/black-hole-event-horizon-mechanism/index.en.md": {
+      "source": "post/black-hole-event-horizon-mechanism/index.md",
+      "sourceHash": "aac827abbaa8bf917dce4dd2efe176763de8ea71cca3782d7957aca2c4eed98e",
+      "translationHash": "e8b75c632a7b326e7a1aa0f0ee9fe7d6c21822b12725cb48051d6f73588eb733",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared this complete revised locale with the Japanese source: event horizon as a causal boundary; scope of the Schwarzschild solution; distinction between classical singularity predictions and observed facts; accretion/jets; theoretical versus detected Hawking radiation; and what EHT images and gravitational-wave observations represent."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for event horizon, Schwarzschild radius, causal structure, singularity, accretion, relativistic jet, Hawking radiation, information problem, black-hole shadow, and gravitational waves."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the shared relation r_s = 2GM/c^2, its assumptions (spherical, non-rotating, uncharged Schwarzschild solution), variable definitions, and Earth/Sun radius examples (about 8.9 mm and 3 km per solar mass)."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The original Mermaid flowchart and code fence were removed because they presented an oversimplified collapse chain as universal; the revised article contains no executable code or diagrams."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the five linked primary research sources for Oppenheimer–Snyder collapse, Hawking radiation, EHT results for M87* and Sagittarius A*, and the first LIGO binary black-hole merger detection. Confirmed eyecatch.jpg exists; no internal Markdown links remain."
+        }
+      },
+      "summary": "事象の地平面を因果境界として説明し、特異点・ホーキング放射・画像観測の理論と観測上の位置づけを全言語でそろえた。",
+      "limitations": [
+        "Reviewer is AI (Codex); no independent relativist or native-speaker proofreading is claimed.",
+        "Evidence applies only to the exact Japanese source and translation hashes recorded here.",
+        "The revised article is an introductory overview of idealized and observational aspects, not an exhaustive account of rotating black holes, quantum gravity, or information-paradox proposals.",
+        "Thai translation is absent and remains unreviewed. No deployment or public post-publication inspection was performed."
+      ]
+    },
+    "post/black-hole-event-horizon-mechanism/index.es.md": {
+      "source": "post/black-hole-event-horizon-mechanism/index.md",
+      "sourceHash": "aac827abbaa8bf917dce4dd2efe176763de8ea71cca3782d7957aca2c4eed98e",
+      "translationHash": "fa346171535f109e7b971d617031ba6d07d5b8afaa165276f15bd6d6801a96d8",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared this complete revised locale with the Japanese source: event horizon as a causal boundary; scope of the Schwarzschild solution; distinction between classical singularity predictions and observed facts; accretion/jets; theoretical versus detected Hawking radiation; and what EHT images and gravitational-wave observations represent."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for event horizon, Schwarzschild radius, causal structure, singularity, accretion, relativistic jet, Hawking radiation, information problem, black-hole shadow, and gravitational waves."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the shared relation r_s = 2GM/c^2, its assumptions (spherical, non-rotating, uncharged Schwarzschild solution), variable definitions, and Earth/Sun radius examples (about 8.9 mm and 3 km per solar mass)."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The original Mermaid flowchart and code fence were removed because they presented an oversimplified collapse chain as universal; the revised article contains no executable code or diagrams."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the five linked primary research sources for Oppenheimer–Snyder collapse, Hawking radiation, EHT results for M87* and Sagittarius A*, and the first LIGO binary black-hole merger detection. Confirmed eyecatch.jpg exists; no internal Markdown links remain."
+        }
+      },
+      "summary": "事象の地平面を因果境界として説明し、特異点・ホーキング放射・画像観測の理論と観測上の位置づけを全言語でそろえた。",
+      "limitations": [
+        "Reviewer is AI (Codex); no independent relativist or native-speaker proofreading is claimed.",
+        "Evidence applies only to the exact Japanese source and translation hashes recorded here.",
+        "The revised article is an introductory overview of idealized and observational aspects, not an exhaustive account of rotating black holes, quantum gravity, or information-paradox proposals.",
+        "Thai translation is absent and remains unreviewed. No deployment or public post-publication inspection was performed."
+      ]
+    },
+    "post/black-hole-event-horizon-mechanism/index.fr.md": {
+      "source": "post/black-hole-event-horizon-mechanism/index.md",
+      "sourceHash": "aac827abbaa8bf917dce4dd2efe176763de8ea71cca3782d7957aca2c4eed98e",
+      "translationHash": "f76d1516a7b678f2b5b83a3e23c7b472edd3de066ae0a182cc8e010ac515bc77",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared this complete revised locale with the Japanese source: event horizon as a causal boundary; scope of the Schwarzschild solution; distinction between classical singularity predictions and observed facts; accretion/jets; theoretical versus detected Hawking radiation; and what EHT images and gravitational-wave observations represent."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for event horizon, Schwarzschild radius, causal structure, singularity, accretion, relativistic jet, Hawking radiation, information problem, black-hole shadow, and gravitational waves."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the shared relation r_s = 2GM/c^2, its assumptions (spherical, non-rotating, uncharged Schwarzschild solution), variable definitions, and Earth/Sun radius examples (about 8.9 mm and 3 km per solar mass)."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The original Mermaid flowchart and code fence were removed because they presented an oversimplified collapse chain as universal; the revised article contains no executable code or diagrams."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the five linked primary research sources for Oppenheimer–Snyder collapse, Hawking radiation, EHT results for M87* and Sagittarius A*, and the first LIGO binary black-hole merger detection. Confirmed eyecatch.jpg exists; no internal Markdown links remain."
+        }
+      },
+      "summary": "事象の地平面を因果境界として説明し、特異点・ホーキング放射・画像観測の理論と観測上の位置づけを全言語でそろえた。",
+      "limitations": [
+        "Reviewer is AI (Codex); no independent relativist or native-speaker proofreading is claimed.",
+        "Evidence applies only to the exact Japanese source and translation hashes recorded here.",
+        "The revised article is an introductory overview of idealized and observational aspects, not an exhaustive account of rotating black holes, quantum gravity, or information-paradox proposals.",
+        "Thai translation is absent and remains unreviewed. No deployment or public post-publication inspection was performed."
+      ]
+    },
+    "post/black-hole-event-horizon-mechanism/index.hi.md": {
+      "source": "post/black-hole-event-horizon-mechanism/index.md",
+      "sourceHash": "aac827abbaa8bf917dce4dd2efe176763de8ea71cca3782d7957aca2c4eed98e",
+      "translationHash": "684eb95f8aa782d269881750e56c4e3fe07b0ba93fe0005dfa66e25825c7aacb",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared this complete revised locale with the Japanese source: event horizon as a causal boundary; scope of the Schwarzschild solution; distinction between classical singularity predictions and observed facts; accretion/jets; theoretical versus detected Hawking radiation; and what EHT images and gravitational-wave observations represent."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for event horizon, Schwarzschild radius, causal structure, singularity, accretion, relativistic jet, Hawking radiation, information problem, black-hole shadow, and gravitational waves."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the shared relation r_s = 2GM/c^2, its assumptions (spherical, non-rotating, uncharged Schwarzschild solution), variable definitions, and Earth/Sun radius examples (about 8.9 mm and 3 km per solar mass)."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The original Mermaid flowchart and code fence were removed because they presented an oversimplified collapse chain as universal; the revised article contains no executable code or diagrams."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the five linked primary research sources for Oppenheimer–Snyder collapse, Hawking radiation, EHT results for M87* and Sagittarius A*, and the first LIGO binary black-hole merger detection. Confirmed eyecatch.jpg exists; no internal Markdown links remain."
+        }
+      },
+      "summary": "事象の地平面を因果境界として説明し、特異点・ホーキング放射・画像観測の理論と観測上の位置づけを全言語でそろえた。",
+      "limitations": [
+        "Reviewer is AI (Codex); no independent relativist or native-speaker proofreading is claimed.",
+        "Evidence applies only to the exact Japanese source and translation hashes recorded here.",
+        "The revised article is an introductory overview of idealized and observational aspects, not an exhaustive account of rotating black holes, quantum gravity, or information-paradox proposals.",
+        "Thai translation is absent and remains unreviewed. No deployment or public post-publication inspection was performed."
+      ]
+    },
+    "post/black-hole-event-horizon-mechanism/index.id.md": {
+      "source": "post/black-hole-event-horizon-mechanism/index.md",
+      "sourceHash": "aac827abbaa8bf917dce4dd2efe176763de8ea71cca3782d7957aca2c4eed98e",
+      "translationHash": "af8ed9ea97b9551f763f8ffebc1412fa9455a56c95af1f89fb47a6ab7cc76eeb",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared this complete revised locale with the Japanese source: event horizon as a causal boundary; scope of the Schwarzschild solution; distinction between classical singularity predictions and observed facts; accretion/jets; theoretical versus detected Hawking radiation; and what EHT images and gravitational-wave observations represent."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for event horizon, Schwarzschild radius, causal structure, singularity, accretion, relativistic jet, Hawking radiation, information problem, black-hole shadow, and gravitational waves."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the shared relation r_s = 2GM/c^2, its assumptions (spherical, non-rotating, uncharged Schwarzschild solution), variable definitions, and Earth/Sun radius examples (about 8.9 mm and 3 km per solar mass)."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The original Mermaid flowchart and code fence were removed because they presented an oversimplified collapse chain as universal; the revised article contains no executable code or diagrams."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the five linked primary research sources for Oppenheimer–Snyder collapse, Hawking radiation, EHT results for M87* and Sagittarius A*, and the first LIGO binary black-hole merger detection. Confirmed eyecatch.jpg exists; no internal Markdown links remain."
+        }
+      },
+      "summary": "事象の地平面を因果境界として説明し、特異点・ホーキング放射・画像観測の理論と観測上の位置づけを全言語でそろえた。",
+      "limitations": [
+        "Reviewer is AI (Codex); no independent relativist or native-speaker proofreading is claimed.",
+        "Evidence applies only to the exact Japanese source and translation hashes recorded here.",
+        "The revised article is an introductory overview of idealized and observational aspects, not an exhaustive account of rotating black holes, quantum gravity, or information-paradox proposals.",
+        "Thai translation is absent and remains unreviewed. No deployment or public post-publication inspection was performed."
+      ]
+    },
+    "post/black-hole-event-horizon-mechanism/index.ko.md": {
+      "source": "post/black-hole-event-horizon-mechanism/index.md",
+      "sourceHash": "aac827abbaa8bf917dce4dd2efe176763de8ea71cca3782d7957aca2c4eed98e",
+      "translationHash": "09453caefaa1c2f7d1cdbc5c45c89a5764d6f950f17722eab11cb9e2ed4c2366",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared this complete revised locale with the Japanese source: event horizon as a causal boundary; scope of the Schwarzschild solution; distinction between classical singularity predictions and observed facts; accretion/jets; theoretical versus detected Hawking radiation; and what EHT images and gravitational-wave observations represent."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for event horizon, Schwarzschild radius, causal structure, singularity, accretion, relativistic jet, Hawking radiation, information problem, black-hole shadow, and gravitational waves."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the shared relation r_s = 2GM/c^2, its assumptions (spherical, non-rotating, uncharged Schwarzschild solution), variable definitions, and Earth/Sun radius examples (about 8.9 mm and 3 km per solar mass)."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The original Mermaid flowchart and code fence were removed because they presented an oversimplified collapse chain as universal; the revised article contains no executable code or diagrams."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the five linked primary research sources for Oppenheimer–Snyder collapse, Hawking radiation, EHT results for M87* and Sagittarius A*, and the first LIGO binary black-hole merger detection. Confirmed eyecatch.jpg exists; no internal Markdown links remain."
+        }
+      },
+      "summary": "事象の地平面を因果境界として説明し、特異点・ホーキング放射・画像観測の理論と観測上の位置づけを全言語でそろえた。",
+      "limitations": [
+        "Reviewer is AI (Codex); no independent relativist or native-speaker proofreading is claimed.",
+        "Evidence applies only to the exact Japanese source and translation hashes recorded here.",
+        "The revised article is an introductory overview of idealized and observational aspects, not an exhaustive account of rotating black holes, quantum gravity, or information-paradox proposals.",
+        "Thai translation is absent and remains unreviewed. No deployment or public post-publication inspection was performed."
+      ]
+    },
+    "post/black-hole-event-horizon-mechanism/index.pt.md": {
+      "source": "post/black-hole-event-horizon-mechanism/index.md",
+      "sourceHash": "aac827abbaa8bf917dce4dd2efe176763de8ea71cca3782d7957aca2c4eed98e",
+      "translationHash": "d524df0bb5703ce05793d10852738e10cdf3453bf8c4eeb89b7f3792a5ae1be5",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared this complete revised locale with the Japanese source: event horizon as a causal boundary; scope of the Schwarzschild solution; distinction between classical singularity predictions and observed facts; accretion/jets; theoretical versus detected Hawking radiation; and what EHT images and gravitational-wave observations represent."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for event horizon, Schwarzschild radius, causal structure, singularity, accretion, relativistic jet, Hawking radiation, information problem, black-hole shadow, and gravitational waves."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the shared relation r_s = 2GM/c^2, its assumptions (spherical, non-rotating, uncharged Schwarzschild solution), variable definitions, and Earth/Sun radius examples (about 8.9 mm and 3 km per solar mass)."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The original Mermaid flowchart and code fence were removed because they presented an oversimplified collapse chain as universal; the revised article contains no executable code or diagrams."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the five linked primary research sources for Oppenheimer–Snyder collapse, Hawking radiation, EHT results for M87* and Sagittarius A*, and the first LIGO binary black-hole merger detection. Confirmed eyecatch.jpg exists; no internal Markdown links remain."
+        }
+      },
+      "summary": "事象の地平面を因果境界として説明し、特異点・ホーキング放射・画像観測の理論と観測上の位置づけを全言語でそろえた。",
+      "limitations": [
+        "Reviewer is AI (Codex); no independent relativist or native-speaker proofreading is claimed.",
+        "Evidence applies only to the exact Japanese source and translation hashes recorded here.",
+        "The revised article is an introductory overview of idealized and observational aspects, not an exhaustive account of rotating black holes, quantum gravity, or information-paradox proposals.",
+        "Thai translation is absent and remains unreviewed. No deployment or public post-publication inspection was performed."
+      ]
+    },
+    "post/black-hole-event-horizon-mechanism/index.ru.md": {
+      "source": "post/black-hole-event-horizon-mechanism/index.md",
+      "sourceHash": "aac827abbaa8bf917dce4dd2efe176763de8ea71cca3782d7957aca2c4eed98e",
+      "translationHash": "25b72f5266a62c856d8715db6a1b7e999ca49a6c937ce71b9648f82cfb544e5f",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared this complete revised locale with the Japanese source: event horizon as a causal boundary; scope of the Schwarzschild solution; distinction between classical singularity predictions and observed facts; accretion/jets; theoretical versus detected Hawking radiation; and what EHT images and gravitational-wave observations represent."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for event horizon, Schwarzschild radius, causal structure, singularity, accretion, relativistic jet, Hawking radiation, information problem, black-hole shadow, and gravitational waves."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the shared relation r_s = 2GM/c^2, its assumptions (spherical, non-rotating, uncharged Schwarzschild solution), variable definitions, and Earth/Sun radius examples (about 8.9 mm and 3 km per solar mass)."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The original Mermaid flowchart and code fence were removed because they presented an oversimplified collapse chain as universal; the revised article contains no executable code or diagrams."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the five linked primary research sources for Oppenheimer–Snyder collapse, Hawking radiation, EHT results for M87* and Sagittarius A*, and the first LIGO binary black-hole merger detection. Confirmed eyecatch.jpg exists; no internal Markdown links remain."
+        }
+      },
+      "summary": "事象の地平面を因果境界として説明し、特異点・ホーキング放射・画像観測の理論と観測上の位置づけを全言語でそろえた。",
+      "limitations": [
+        "Reviewer is AI (Codex); no independent relativist or native-speaker proofreading is claimed.",
+        "Evidence applies only to the exact Japanese source and translation hashes recorded here.",
+        "The revised article is an introductory overview of idealized and observational aspects, not an exhaustive account of rotating black holes, quantum gravity, or information-paradox proposals.",
+        "Thai translation is absent and remains unreviewed. No deployment or public post-publication inspection was performed."
+      ]
+    },
+    "post/black-hole-event-horizon-mechanism/index.zh-cn.md": {
+      "source": "post/black-hole-event-horizon-mechanism/index.md",
+      "sourceHash": "aac827abbaa8bf917dce4dd2efe176763de8ea71cca3782d7957aca2c4eed98e",
+      "translationHash": "233bc15b2ca2aa54691ae10a4a68aae015ca9a4925b0449ca5104079306c7b5b",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared this complete revised locale with the Japanese source: event horizon as a causal boundary; scope of the Schwarzschild solution; distinction between classical singularity predictions and observed facts; accretion/jets; theoretical versus detected Hawking radiation; and what EHT images and gravitational-wave observations represent."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for event horizon, Schwarzschild radius, causal structure, singularity, accretion, relativistic jet, Hawking radiation, information problem, black-hole shadow, and gravitational waves."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the shared relation r_s = 2GM/c^2, its assumptions (spherical, non-rotating, uncharged Schwarzschild solution), variable definitions, and Earth/Sun radius examples (about 8.9 mm and 3 km per solar mass)."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The original Mermaid flowchart and code fence were removed because they presented an oversimplified collapse chain as universal; the revised article contains no executable code or diagrams."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the five linked primary research sources for Oppenheimer–Snyder collapse, Hawking radiation, EHT results for M87* and Sagittarius A*, and the first LIGO binary black-hole merger detection. Confirmed eyecatch.jpg exists; no internal Markdown links remain."
+        }
+      },
+      "summary": "事象の地平面を因果境界として説明し、特異点・ホーキング放射・画像観測の理論と観測上の位置づけを全言語でそろえた。",
+      "limitations": [
+        "Reviewer is AI (Codex); no independent relativist or native-speaker proofreading is claimed.",
+        "Evidence applies only to the exact Japanese source and translation hashes recorded here.",
+        "The revised article is an introductory overview of idealized and observational aspects, not an exhaustive account of rotating black holes, quantum gravity, or information-paradox proposals.",
+        "Thai translation is absent and remains unreviewed. No deployment or public post-publication inspection was performed."
+      ]
+    },
+    "post/black-hole-event-horizon-mechanism/index.zh-tw.md": {
+      "source": "post/black-hole-event-horizon-mechanism/index.md",
+      "sourceHash": "aac827abbaa8bf917dce4dd2efe176763de8ea71cca3782d7957aca2c4eed98e",
+      "translationHash": "fbb7772d1d35ea7a47a4ca6032513e70a46719f334beaa7988105ef3f05d39e4",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared this complete revised locale with the Japanese source: event horizon as a causal boundary; scope of the Schwarzschild solution; distinction between classical singularity predictions and observed facts; accretion/jets; theoretical versus detected Hawking radiation; and what EHT images and gravitational-wave observations represent."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for event horizon, Schwarzschild radius, causal structure, singularity, accretion, relativistic jet, Hawking radiation, information problem, black-hole shadow, and gravitational waves."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the shared relation r_s = 2GM/c^2, its assumptions (spherical, non-rotating, uncharged Schwarzschild solution), variable definitions, and Earth/Sun radius examples (about 8.9 mm and 3 km per solar mass)."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The original Mermaid flowchart and code fence were removed because they presented an oversimplified collapse chain as universal; the revised article contains no executable code or diagrams."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the five linked primary research sources for Oppenheimer–Snyder collapse, Hawking radiation, EHT results for M87* and Sagittarius A*, and the first LIGO binary black-hole merger detection. Confirmed eyecatch.jpg exists; no internal Markdown links remain."
+        }
+      },
+      "summary": "事象の地平面を因果境界として説明し、特異点・ホーキング放射・画像観測の理論と観測上の位置づけを全言語でそろえた。",
+      "limitations": [
+        "Reviewer is AI (Codex); no independent relativist or native-speaker proofreading is claimed.",
+        "Evidence applies only to the exact Japanese source and translation hashes recorded here.",
+        "The revised article is an introductory overview of idealized and observational aspects, not an exhaustive account of rotating black holes, quantum gravity, or information-paradox proposals.",
+        "Thai translation is absent and remains unreviewed. No deployment or public post-publication inspection was performed."
+      ]
+    }
+  }
+}

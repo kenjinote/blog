@@ -1,0 +1,449 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/cpp26新機能/index.ar.md": {
+      "source": "post/cpp26新機能/index.md",
+      "sourceHash": "74e092e631ff36b6feda9632b38108fccdd2df91c766d667752d3934421d4f0e",
+      "translationHash": "0473543f5e635c268cf31042540848d0a6c2510bc17eadee284d6b4af6319491",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文全7章と翻訳を照合。C++26作業草案・将来提案を区別し、Reflection、Contracts、Pattern Matching、Pack Indexing、Senders/Receivers、Hazard Pointers、RCUの説明で確認できた過度な断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "C++26/29、WG21提案番号、std::meta、contract_assert、Sender/Receiver/Scheduler、Hazard Pointers、RCUの表記を全編で照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数式と計算量表記を点検。裏付けのないO(N^2)、O(N)、O(1)、RCUのO(T)および性能保証を削除し、普遍的な計算量として記載しないよう修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "5個のC++コードブロックを全言語で照合。Reflection演算子^^とアクセス文脈、Pack Indexingと<utility>、Contractsのcontract_assert、Senders例を確認。コード実行はしていない（C++26対応実装による実行確認なし）。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "WG21一次資料7件の外部URLが原文・各翻訳で一致することを確認。記事内リンクは各言語の対応するcontent/postファイルの存在を確認。"
+        }
+      },
+      "summary": "C++26記事の原文と当該言語版を全編照合し、規格状況・説明・コード例の誤りや誇張を修正。構造、用語、数式、コード、参照リンクを確認した。",
+      "limitations": [
+        "AIによる校閲であり、対象言語の母語話者・C++標準化専門家による独立校閲は未実施。",
+        "コード例は静的に確認し、C++26対応コンパイラでの実行確認は未実施。",
+        "標準化状況の説明は記事初回公開日（2026-09-12）時点の記述。規格草案・提案・実装状況は変化し得る。",
+        "この記録は記載した原文版と当該言語版のみが対象。タイ語版は存在せず、未確認。公開ビルドと公開後確認は全記事校閲の後に実施予定。"
+      ]
+    },
+    "post/cpp26新機能/index.de.md": {
+      "source": "post/cpp26新機能/index.md",
+      "sourceHash": "74e092e631ff36b6feda9632b38108fccdd2df91c766d667752d3934421d4f0e",
+      "translationHash": "9948dff74950dd86972a98f695437348db4cb96f02853a9a77d16fe70f359ff2",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文全7章と翻訳を照合。C++26作業草案・将来提案を区別し、Reflection、Contracts、Pattern Matching、Pack Indexing、Senders/Receivers、Hazard Pointers、RCUの説明で確認できた過度な断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "C++26/29、WG21提案番号、std::meta、contract_assert、Sender/Receiver/Scheduler、Hazard Pointers、RCUの表記を全編で照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数式と計算量表記を点検。裏付けのないO(N^2)、O(N)、O(1)、RCUのO(T)および性能保証を削除し、普遍的な計算量として記載しないよう修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "5個のC++コードブロックを全言語で照合。Reflection演算子^^とアクセス文脈、Pack Indexingと<utility>、Contractsのcontract_assert、Senders例を確認。コード実行はしていない（C++26対応実装による実行確認なし）。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "WG21一次資料7件の外部URLが原文・各翻訳で一致することを確認。記事内リンクは各言語の対応するcontent/postファイルの存在を確認。"
+        }
+      },
+      "summary": "C++26記事の原文と当該言語版を全編照合し、規格状況・説明・コード例の誤りや誇張を修正。構造、用語、数式、コード、参照リンクを確認した。",
+      "limitations": [
+        "AIによる校閲であり、対象言語の母語話者・C++標準化専門家による独立校閲は未実施。",
+        "コード例は静的に確認し、C++26対応コンパイラでの実行確認は未実施。",
+        "標準化状況の説明は記事初回公開日（2026-09-12）時点の記述。規格草案・提案・実装状況は変化し得る。",
+        "この記録は記載した原文版と当該言語版のみが対象。タイ語版は存在せず、未確認。公開ビルドと公開後確認は全記事校閲の後に実施予定。"
+      ]
+    },
+    "post/cpp26新機能/index.en.md": {
+      "source": "post/cpp26新機能/index.md",
+      "sourceHash": "74e092e631ff36b6feda9632b38108fccdd2df91c766d667752d3934421d4f0e",
+      "translationHash": "2012e942ee132c547ed8f6e6676ca2091eb09818b435e693fe9ce465972697c8",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文全7章と翻訳を照合。C++26作業草案・将来提案を区別し、Reflection、Contracts、Pattern Matching、Pack Indexing、Senders/Receivers、Hazard Pointers、RCUの説明で確認できた過度な断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "C++26/29、WG21提案番号、std::meta、contract_assert、Sender/Receiver/Scheduler、Hazard Pointers、RCUの表記を全編で照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数式と計算量表記を点検。裏付けのないO(N^2)、O(N)、O(1)、RCUのO(T)および性能保証を削除し、普遍的な計算量として記載しないよう修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "5個のC++コードブロックを全言語で照合。Reflection演算子^^とアクセス文脈、Pack Indexingと<utility>、Contractsのcontract_assert、Senders例を確認。コード実行はしていない（C++26対応実装による実行確認なし）。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "WG21一次資料7件の外部URLが原文・各翻訳で一致することを確認。記事内リンクは各言語の対応するcontent/postファイルの存在を確認。"
+        }
+      },
+      "summary": "C++26記事の原文と当該言語版を全編照合し、規格状況・説明・コード例の誤りや誇張を修正。構造、用語、数式、コード、参照リンクを確認した。",
+      "limitations": [
+        "AIによる校閲であり、対象言語の母語話者・C++標準化専門家による独立校閲は未実施。",
+        "コード例は静的に確認し、C++26対応コンパイラでの実行確認は未実施。",
+        "標準化状況の説明は記事初回公開日（2026-09-12）時点の記述。規格草案・提案・実装状況は変化し得る。",
+        "この記録は記載した原文版と当該言語版のみが対象。タイ語版は存在せず、未確認。公開ビルドと公開後確認は全記事校閲の後に実施予定。"
+      ]
+    },
+    "post/cpp26新機能/index.es.md": {
+      "source": "post/cpp26新機能/index.md",
+      "sourceHash": "74e092e631ff36b6feda9632b38108fccdd2df91c766d667752d3934421d4f0e",
+      "translationHash": "be249f0960b3e58174bd6b1c2ac9a1909ea301d50bf51edeaeda18d3e5d7371d",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文全7章と翻訳を照合。C++26作業草案・将来提案を区別し、Reflection、Contracts、Pattern Matching、Pack Indexing、Senders/Receivers、Hazard Pointers、RCUの説明で確認できた過度な断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "C++26/29、WG21提案番号、std::meta、contract_assert、Sender/Receiver/Scheduler、Hazard Pointers、RCUの表記を全編で照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数式と計算量表記を点検。裏付けのないO(N^2)、O(N)、O(1)、RCUのO(T)および性能保証を削除し、普遍的な計算量として記載しないよう修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "5個のC++コードブロックを全言語で照合。Reflection演算子^^とアクセス文脈、Pack Indexingと<utility>、Contractsのcontract_assert、Senders例を確認。コード実行はしていない（C++26対応実装による実行確認なし）。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "WG21一次資料7件の外部URLが原文・各翻訳で一致することを確認。記事内リンクは各言語の対応するcontent/postファイルの存在を確認。"
+        }
+      },
+      "summary": "C++26記事の原文と当該言語版を全編照合し、規格状況・説明・コード例の誤りや誇張を修正。構造、用語、数式、コード、参照リンクを確認した。",
+      "limitations": [
+        "AIによる校閲であり、対象言語の母語話者・C++標準化専門家による独立校閲は未実施。",
+        "コード例は静的に確認し、C++26対応コンパイラでの実行確認は未実施。",
+        "標準化状況の説明は記事初回公開日（2026-09-12）時点の記述。規格草案・提案・実装状況は変化し得る。",
+        "この記録は記載した原文版と当該言語版のみが対象。タイ語版は存在せず、未確認。公開ビルドと公開後確認は全記事校閲の後に実施予定。"
+      ]
+    },
+    "post/cpp26新機能/index.fr.md": {
+      "source": "post/cpp26新機能/index.md",
+      "sourceHash": "74e092e631ff36b6feda9632b38108fccdd2df91c766d667752d3934421d4f0e",
+      "translationHash": "2f1e9304c4d96a7e35ef85dd28b0ec44aea5107d68c528a40849f0fd3f6cf863",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文全7章と翻訳を照合。C++26作業草案・将来提案を区別し、Reflection、Contracts、Pattern Matching、Pack Indexing、Senders/Receivers、Hazard Pointers、RCUの説明で確認できた過度な断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "C++26/29、WG21提案番号、std::meta、contract_assert、Sender/Receiver/Scheduler、Hazard Pointers、RCUの表記を全編で照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数式と計算量表記を点検。裏付けのないO(N^2)、O(N)、O(1)、RCUのO(T)および性能保証を削除し、普遍的な計算量として記載しないよう修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "5個のC++コードブロックを全言語で照合。Reflection演算子^^とアクセス文脈、Pack Indexingと<utility>、Contractsのcontract_assert、Senders例を確認。コード実行はしていない（C++26対応実装による実行確認なし）。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "WG21一次資料7件の外部URLが原文・各翻訳で一致することを確認。記事内リンクは各言語の対応するcontent/postファイルの存在を確認。"
+        }
+      },
+      "summary": "C++26記事の原文と当該言語版を全編照合し、規格状況・説明・コード例の誤りや誇張を修正。構造、用語、数式、コード、参照リンクを確認した。",
+      "limitations": [
+        "AIによる校閲であり、対象言語の母語話者・C++標準化専門家による独立校閲は未実施。",
+        "コード例は静的に確認し、C++26対応コンパイラでの実行確認は未実施。",
+        "標準化状況の説明は記事初回公開日（2026-09-12）時点の記述。規格草案・提案・実装状況は変化し得る。",
+        "この記録は記載した原文版と当該言語版のみが対象。タイ語版は存在せず、未確認。公開ビルドと公開後確認は全記事校閲の後に実施予定。"
+      ]
+    },
+    "post/cpp26新機能/index.hi.md": {
+      "source": "post/cpp26新機能/index.md",
+      "sourceHash": "74e092e631ff36b6feda9632b38108fccdd2df91c766d667752d3934421d4f0e",
+      "translationHash": "cf63cb781504d845b54c3a4763ba134229c28214f8b79c5dd7149474e3ca8489",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文全7章と翻訳を照合。C++26作業草案・将来提案を区別し、Reflection、Contracts、Pattern Matching、Pack Indexing、Senders/Receivers、Hazard Pointers、RCUの説明で確認できた過度な断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "C++26/29、WG21提案番号、std::meta、contract_assert、Sender/Receiver/Scheduler、Hazard Pointers、RCUの表記を全編で照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数式と計算量表記を点検。裏付けのないO(N^2)、O(N)、O(1)、RCUのO(T)および性能保証を削除し、普遍的な計算量として記載しないよう修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "5個のC++コードブロックを全言語で照合。Reflection演算子^^とアクセス文脈、Pack Indexingと<utility>、Contractsのcontract_assert、Senders例を確認。コード実行はしていない（C++26対応実装による実行確認なし）。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "WG21一次資料7件の外部URLが原文・各翻訳で一致することを確認。記事内リンクは各言語の対応するcontent/postファイルの存在を確認。"
+        }
+      },
+      "summary": "C++26記事の原文と当該言語版を全編照合し、規格状況・説明・コード例の誤りや誇張を修正。構造、用語、数式、コード、参照リンクを確認した。",
+      "limitations": [
+        "AIによる校閲であり、対象言語の母語話者・C++標準化専門家による独立校閲は未実施。",
+        "コード例は静的に確認し、C++26対応コンパイラでの実行確認は未実施。",
+        "標準化状況の説明は記事初回公開日（2026-09-12）時点の記述。規格草案・提案・実装状況は変化し得る。",
+        "この記録は記載した原文版と当該言語版のみが対象。タイ語版は存在せず、未確認。公開ビルドと公開後確認は全記事校閲の後に実施予定。"
+      ]
+    },
+    "post/cpp26新機能/index.id.md": {
+      "source": "post/cpp26新機能/index.md",
+      "sourceHash": "74e092e631ff36b6feda9632b38108fccdd2df91c766d667752d3934421d4f0e",
+      "translationHash": "db5aa536a955ab2b9b2b1fa469113b8031978801d823a9c8fa59e6f0edb930b1",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文全7章と翻訳を照合。C++26作業草案・将来提案を区別し、Reflection、Contracts、Pattern Matching、Pack Indexing、Senders/Receivers、Hazard Pointers、RCUの説明で確認できた過度な断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "C++26/29、WG21提案番号、std::meta、contract_assert、Sender/Receiver/Scheduler、Hazard Pointers、RCUの表記を全編で照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数式と計算量表記を点検。裏付けのないO(N^2)、O(N)、O(1)、RCUのO(T)および性能保証を削除し、普遍的な計算量として記載しないよう修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "5個のC++コードブロックを全言語で照合。Reflection演算子^^とアクセス文脈、Pack Indexingと<utility>、Contractsのcontract_assert、Senders例を確認。コード実行はしていない（C++26対応実装による実行確認なし）。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "WG21一次資料7件の外部URLが原文・各翻訳で一致することを確認。記事内リンクは各言語の対応するcontent/postファイルの存在を確認。"
+        }
+      },
+      "summary": "C++26記事の原文と当該言語版を全編照合し、規格状況・説明・コード例の誤りや誇張を修正。構造、用語、数式、コード、参照リンクを確認した。",
+      "limitations": [
+        "AIによる校閲であり、対象言語の母語話者・C++標準化専門家による独立校閲は未実施。",
+        "コード例は静的に確認し、C++26対応コンパイラでの実行確認は未実施。",
+        "標準化状況の説明は記事初回公開日（2026-09-12）時点の記述。規格草案・提案・実装状況は変化し得る。",
+        "この記録は記載した原文版と当該言語版のみが対象。タイ語版は存在せず、未確認。公開ビルドと公開後確認は全記事校閲の後に実施予定。"
+      ]
+    },
+    "post/cpp26新機能/index.ko.md": {
+      "source": "post/cpp26新機能/index.md",
+      "sourceHash": "74e092e631ff36b6feda9632b38108fccdd2df91c766d667752d3934421d4f0e",
+      "translationHash": "36bfadbbe25dd3e90683ad888f76c4b31b00e8b35b9799a770d72204730ca26f",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文全7章と翻訳を照合。C++26作業草案・将来提案を区別し、Reflection、Contracts、Pattern Matching、Pack Indexing、Senders/Receivers、Hazard Pointers、RCUの説明で確認できた過度な断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "C++26/29、WG21提案番号、std::meta、contract_assert、Sender/Receiver/Scheduler、Hazard Pointers、RCUの表記を全編で照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数式と計算量表記を点検。裏付けのないO(N^2)、O(N)、O(1)、RCUのO(T)および性能保証を削除し、普遍的な計算量として記載しないよう修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "5個のC++コードブロックを全言語で照合。Reflection演算子^^とアクセス文脈、Pack Indexingと<utility>、Contractsのcontract_assert、Senders例を確認。コード実行はしていない（C++26対応実装による実行確認なし）。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "WG21一次資料7件の外部URLが原文・各翻訳で一致することを確認。記事内リンクは各言語の対応するcontent/postファイルの存在を確認。"
+        }
+      },
+      "summary": "C++26記事の原文と当該言語版を全編照合し、規格状況・説明・コード例の誤りや誇張を修正。構造、用語、数式、コード、参照リンクを確認した。",
+      "limitations": [
+        "AIによる校閲であり、対象言語の母語話者・C++標準化専門家による独立校閲は未実施。",
+        "コード例は静的に確認し、C++26対応コンパイラでの実行確認は未実施。",
+        "標準化状況の説明は記事初回公開日（2026-09-12）時点の記述。規格草案・提案・実装状況は変化し得る。",
+        "この記録は記載した原文版と当該言語版のみが対象。タイ語版は存在せず、未確認。公開ビルドと公開後確認は全記事校閲の後に実施予定。"
+      ]
+    },
+    "post/cpp26新機能/index.pt.md": {
+      "source": "post/cpp26新機能/index.md",
+      "sourceHash": "74e092e631ff36b6feda9632b38108fccdd2df91c766d667752d3934421d4f0e",
+      "translationHash": "e5928539d27168573b2eac43f1de89a508e17731b34bfd2d0d86847515fb7dc7",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文全7章と翻訳を照合。C++26作業草案・将来提案を区別し、Reflection、Contracts、Pattern Matching、Pack Indexing、Senders/Receivers、Hazard Pointers、RCUの説明で確認できた過度な断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "C++26/29、WG21提案番号、std::meta、contract_assert、Sender/Receiver/Scheduler、Hazard Pointers、RCUの表記を全編で照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数式と計算量表記を点検。裏付けのないO(N^2)、O(N)、O(1)、RCUのO(T)および性能保証を削除し、普遍的な計算量として記載しないよう修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "5個のC++コードブロックを全言語で照合。Reflection演算子^^とアクセス文脈、Pack Indexingと<utility>、Contractsのcontract_assert、Senders例を確認。コード実行はしていない（C++26対応実装による実行確認なし）。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "WG21一次資料7件の外部URLが原文・各翻訳で一致することを確認。記事内リンクは各言語の対応するcontent/postファイルの存在を確認。"
+        }
+      },
+      "summary": "C++26記事の原文と当該言語版を全編照合し、規格状況・説明・コード例の誤りや誇張を修正。構造、用語、数式、コード、参照リンクを確認した。",
+      "limitations": [
+        "AIによる校閲であり、対象言語の母語話者・C++標準化専門家による独立校閲は未実施。",
+        "コード例は静的に確認し、C++26対応コンパイラでの実行確認は未実施。",
+        "標準化状況の説明は記事初回公開日（2026-09-12）時点の記述。規格草案・提案・実装状況は変化し得る。",
+        "この記録は記載した原文版と当該言語版のみが対象。タイ語版は存在せず、未確認。公開ビルドと公開後確認は全記事校閲の後に実施予定。"
+      ]
+    },
+    "post/cpp26新機能/index.ru.md": {
+      "source": "post/cpp26新機能/index.md",
+      "sourceHash": "74e092e631ff36b6feda9632b38108fccdd2df91c766d667752d3934421d4f0e",
+      "translationHash": "08193de366c5cd4429d266041927ce58854ba31393535af3f6e36450d2598af0",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文全7章と翻訳を照合。C++26作業草案・将来提案を区別し、Reflection、Contracts、Pattern Matching、Pack Indexing、Senders/Receivers、Hazard Pointers、RCUの説明で確認できた過度な断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "C++26/29、WG21提案番号、std::meta、contract_assert、Sender/Receiver/Scheduler、Hazard Pointers、RCUの表記を全編で照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数式と計算量表記を点検。裏付けのないO(N^2)、O(N)、O(1)、RCUのO(T)および性能保証を削除し、普遍的な計算量として記載しないよう修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "5個のC++コードブロックを全言語で照合。Reflection演算子^^とアクセス文脈、Pack Indexingと<utility>、Contractsのcontract_assert、Senders例を確認。コード実行はしていない（C++26対応実装による実行確認なし）。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "WG21一次資料7件の外部URLが原文・各翻訳で一致することを確認。記事内リンクは各言語の対応するcontent/postファイルの存在を確認。"
+        }
+      },
+      "summary": "C++26記事の原文と当該言語版を全編照合し、規格状況・説明・コード例の誤りや誇張を修正。構造、用語、数式、コード、参照リンクを確認した。",
+      "limitations": [
+        "AIによる校閲であり、対象言語の母語話者・C++標準化専門家による独立校閲は未実施。",
+        "コード例は静的に確認し、C++26対応コンパイラでの実行確認は未実施。",
+        "標準化状況の説明は記事初回公開日（2026-09-12）時点の記述。規格草案・提案・実装状況は変化し得る。",
+        "この記録は記載した原文版と当該言語版のみが対象。タイ語版は存在せず、未確認。公開ビルドと公開後確認は全記事校閲の後に実施予定。"
+      ]
+    },
+    "post/cpp26新機能/index.zh-cn.md": {
+      "source": "post/cpp26新機能/index.md",
+      "sourceHash": "74e092e631ff36b6feda9632b38108fccdd2df91c766d667752d3934421d4f0e",
+      "translationHash": "c8e1054acbe976c39feb1658d24a181912c4b46f04a477fb74db820d0aa03b09",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文全7章と翻訳を照合。C++26作業草案・将来提案を区別し、Reflection、Contracts、Pattern Matching、Pack Indexing、Senders/Receivers、Hazard Pointers、RCUの説明で確認できた過度な断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "C++26/29、WG21提案番号、std::meta、contract_assert、Sender/Receiver/Scheduler、Hazard Pointers、RCUの表記を全編で照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数式と計算量表記を点検。裏付けのないO(N^2)、O(N)、O(1)、RCUのO(T)および性能保証を削除し、普遍的な計算量として記載しないよう修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "5個のC++コードブロックを全言語で照合。Reflection演算子^^とアクセス文脈、Pack Indexingと<utility>、Contractsのcontract_assert、Senders例を確認。コード実行はしていない（C++26対応実装による実行確認なし）。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "WG21一次資料7件の外部URLが原文・各翻訳で一致することを確認。記事内リンクは各言語の対応するcontent/postファイルの存在を確認。"
+        }
+      },
+      "summary": "C++26記事の原文と当該言語版を全編照合し、規格状況・説明・コード例の誤りや誇張を修正。構造、用語、数式、コード、参照リンクを確認した。",
+      "limitations": [
+        "AIによる校閲であり、対象言語の母語話者・C++標準化専門家による独立校閲は未実施。",
+        "コード例は静的に確認し、C++26対応コンパイラでの実行確認は未実施。",
+        "標準化状況の説明は記事初回公開日（2026-09-12）時点の記述。規格草案・提案・実装状況は変化し得る。",
+        "この記録は記載した原文版と当該言語版のみが対象。タイ語版は存在せず、未確認。公開ビルドと公開後確認は全記事校閲の後に実施予定。"
+      ]
+    },
+    "post/cpp26新機能/index.zh-tw.md": {
+      "source": "post/cpp26新機能/index.md",
+      "sourceHash": "74e092e631ff36b6feda9632b38108fccdd2df91c766d667752d3934421d4f0e",
+      "translationHash": "a856e8cb7ea1218edd349a7001b668a126fd1e50dc3547f1e522a9323f63c454",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文全7章と翻訳を照合。C++26作業草案・将来提案を区別し、Reflection、Contracts、Pattern Matching、Pack Indexing、Senders/Receivers、Hazard Pointers、RCUの説明で確認できた過度な断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "C++26/29、WG21提案番号、std::meta、contract_assert、Sender/Receiver/Scheduler、Hazard Pointers、RCUの表記を全編で照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数式と計算量表記を点検。裏付けのないO(N^2)、O(N)、O(1)、RCUのO(T)および性能保証を削除し、普遍的な計算量として記載しないよう修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "5個のC++コードブロックを全言語で照合。Reflection演算子^^とアクセス文脈、Pack Indexingと<utility>、Contractsのcontract_assert、Senders例を確認。コード実行はしていない（C++26対応実装による実行確認なし）。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "WG21一次資料7件の外部URLが原文・各翻訳で一致することを確認。記事内リンクは各言語の対応するcontent/postファイルの存在を確認。"
+        }
+      },
+      "summary": "C++26記事の原文と当該言語版を全編照合し、規格状況・説明・コード例の誤りや誇張を修正。構造、用語、数式、コード、参照リンクを確認した。",
+      "limitations": [
+        "AIによる校閲であり、対象言語の母語話者・C++標準化専門家による独立校閲は未実施。",
+        "コード例は静的に確認し、C++26対応コンパイラでの実行確認は未実施。",
+        "標準化状況の説明は記事初回公開日（2026-09-12）時点の記述。規格草案・提案・実装状況は変化し得る。",
+        "この記録は記載した原文版と当該言語版のみが対象。タイ語版は存在せず、未確認。公開ビルドと公開後確認は全記事校閲の後に実施予定。"
+      ]
+    }
+  }
+}

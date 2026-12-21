@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/ballpoint-pen-history-engineering-ink-technology-brands/index.ar.md": {
+      "source": "post/ballpoint-pen-history-engineering-ink-technology-brands/index.md",
+      "sourceHash": "10fd465beeafb01cffc2fad88568c72282e17aa1806acf3565dee75f594df375",
+      "translationHash": "31d43603216db49be3024ffb0459fc5b64f532c864388d8430e360d10ba5f653",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で歴史、ペン先、インク、加圧式と製品例を照合。上向き筆記で必ず永久故障するという説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "動的粘度、接触角、表面張力、供墨の用語を研究資料と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "理想細管のWashburn式と変数を照合。紙に適用する際の仮定を明記し13版で数式をEdge確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはなし。製品例のコードフェンスを通常の文章に変更。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "PILOTの構造説明と筆記性能の研究資料を追加。"
+        }
+      },
+      "summary": "加圧式ペンと通常の供墨についての断定を修正し、Washburn式と変数の表示を改善。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "製品の仕様は型番に依存する。公開後確認は未実施。"
+      ]
+    },
+    "post/ballpoint-pen-history-engineering-ink-technology-brands/index.de.md": {
+      "source": "post/ballpoint-pen-history-engineering-ink-technology-brands/index.md",
+      "sourceHash": "10fd465beeafb01cffc2fad88568c72282e17aa1806acf3565dee75f594df375",
+      "translationHash": "652037acf0040f2844f88756033010e8b76687343e6511c7a1f18e85a2dc053a",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で歴史、ペン先、インク、加圧式と製品例を照合。上向き筆記で必ず永久故障するという説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "動的粘度、接触角、表面張力、供墨の用語を研究資料と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "理想細管のWashburn式と変数を照合。紙に適用する際の仮定を明記し13版で数式をEdge確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはなし。製品例のコードフェンスを通常の文章に変更。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "PILOTの構造説明と筆記性能の研究資料を追加。"
+        }
+      },
+      "summary": "加圧式ペンと通常の供墨についての断定を修正し、Washburn式と変数の表示を改善。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "製品の仕様は型番に依存する。公開後確認は未実施。"
+      ]
+    },
+    "post/ballpoint-pen-history-engineering-ink-technology-brands/index.en.md": {
+      "source": "post/ballpoint-pen-history-engineering-ink-technology-brands/index.md",
+      "sourceHash": "10fd465beeafb01cffc2fad88568c72282e17aa1806acf3565dee75f594df375",
+      "translationHash": "b93690521fdf27aefd996666785e34d207a72e7f5094181e93e39c1ebebf184b",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で歴史、ペン先、インク、加圧式と製品例を照合。上向き筆記で必ず永久故障するという説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "動的粘度、接触角、表面張力、供墨の用語を研究資料と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "理想細管のWashburn式と変数を照合。紙に適用する際の仮定を明記し13版で数式をEdge確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはなし。製品例のコードフェンスを通常の文章に変更。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "PILOTの構造説明と筆記性能の研究資料を追加。"
+        }
+      },
+      "summary": "加圧式ペンと通常の供墨についての断定を修正し、Washburn式と変数の表示を改善。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "製品の仕様は型番に依存する。公開後確認は未実施。"
+      ]
+    },
+    "post/ballpoint-pen-history-engineering-ink-technology-brands/index.es.md": {
+      "source": "post/ballpoint-pen-history-engineering-ink-technology-brands/index.md",
+      "sourceHash": "10fd465beeafb01cffc2fad88568c72282e17aa1806acf3565dee75f594df375",
+      "translationHash": "524ba0109983e680f1fe2c7114bcd11245f63faf5304a3b77bc9e3813d182992",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で歴史、ペン先、インク、加圧式と製品例を照合。上向き筆記で必ず永久故障するという説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "動的粘度、接触角、表面張力、供墨の用語を研究資料と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "理想細管のWashburn式と変数を照合。紙に適用する際の仮定を明記し13版で数式をEdge確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはなし。製品例のコードフェンスを通常の文章に変更。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "PILOTの構造説明と筆記性能の研究資料を追加。"
+        }
+      },
+      "summary": "加圧式ペンと通常の供墨についての断定を修正し、Washburn式と変数の表示を改善。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "製品の仕様は型番に依存する。公開後確認は未実施。"
+      ]
+    },
+    "post/ballpoint-pen-history-engineering-ink-technology-brands/index.fr.md": {
+      "source": "post/ballpoint-pen-history-engineering-ink-technology-brands/index.md",
+      "sourceHash": "10fd465beeafb01cffc2fad88568c72282e17aa1806acf3565dee75f594df375",
+      "translationHash": "3c390b5361b3cb8e8e99d7d94e6245bedaa3ca4107ec36e799eeef794a2bece5",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で歴史、ペン先、インク、加圧式と製品例を照合。上向き筆記で必ず永久故障するという説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "動的粘度、接触角、表面張力、供墨の用語を研究資料と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "理想細管のWashburn式と変数を照合。紙に適用する際の仮定を明記し13版で数式をEdge確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはなし。製品例のコードフェンスを通常の文章に変更。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "PILOTの構造説明と筆記性能の研究資料を追加。"
+        }
+      },
+      "summary": "加圧式ペンと通常の供墨についての断定を修正し、Washburn式と変数の表示を改善。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "製品の仕様は型番に依存する。公開後確認は未実施。"
+      ]
+    },
+    "post/ballpoint-pen-history-engineering-ink-technology-brands/index.hi.md": {
+      "source": "post/ballpoint-pen-history-engineering-ink-technology-brands/index.md",
+      "sourceHash": "10fd465beeafb01cffc2fad88568c72282e17aa1806acf3565dee75f594df375",
+      "translationHash": "76422665a46539241a0cd96dce47d12b586b365008e68f5c7103bf837172d287",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で歴史、ペン先、インク、加圧式と製品例を照合。上向き筆記で必ず永久故障するという説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "動的粘度、接触角、表面張力、供墨の用語を研究資料と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "理想細管のWashburn式と変数を照合。紙に適用する際の仮定を明記し13版で数式をEdge確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはなし。製品例のコードフェンスを通常の文章に変更。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "PILOTの構造説明と筆記性能の研究資料を追加。"
+        }
+      },
+      "summary": "加圧式ペンと通常の供墨についての断定を修正し、Washburn式と変数の表示を改善。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "製品の仕様は型番に依存する。公開後確認は未実施。"
+      ]
+    },
+    "post/ballpoint-pen-history-engineering-ink-technology-brands/index.id.md": {
+      "source": "post/ballpoint-pen-history-engineering-ink-technology-brands/index.md",
+      "sourceHash": "10fd465beeafb01cffc2fad88568c72282e17aa1806acf3565dee75f594df375",
+      "translationHash": "743409480c91907f87b35126f5c07dcc814832d709abda0945560f530dfb4324",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で歴史、ペン先、インク、加圧式と製品例を照合。上向き筆記で必ず永久故障するという説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "動的粘度、接触角、表面張力、供墨の用語を研究資料と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "理想細管のWashburn式と変数を照合。紙に適用する際の仮定を明記し13版で数式をEdge確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはなし。製品例のコードフェンスを通常の文章に変更。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "PILOTの構造説明と筆記性能の研究資料を追加。"
+        }
+      },
+      "summary": "加圧式ペンと通常の供墨についての断定を修正し、Washburn式と変数の表示を改善。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "製品の仕様は型番に依存する。公開後確認は未実施。"
+      ]
+    },
+    "post/ballpoint-pen-history-engineering-ink-technology-brands/index.ko.md": {
+      "source": "post/ballpoint-pen-history-engineering-ink-technology-brands/index.md",
+      "sourceHash": "10fd465beeafb01cffc2fad88568c72282e17aa1806acf3565dee75f594df375",
+      "translationHash": "51cf23b66ea59cbb0ec16b1386773bab3ec8d7440471ffb0256216426a3cccd6",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で歴史、ペン先、インク、加圧式と製品例を照合。上向き筆記で必ず永久故障するという説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "動的粘度、接触角、表面張力、供墨の用語を研究資料と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "理想細管のWashburn式と変数を照合。紙に適用する際の仮定を明記し13版で数式をEdge確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはなし。製品例のコードフェンスを通常の文章に変更。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "PILOTの構造説明と筆記性能の研究資料を追加。"
+        }
+      },
+      "summary": "加圧式ペンと通常の供墨についての断定を修正し、Washburn式と変数の表示を改善。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "製品の仕様は型番に依存する。公開後確認は未実施。"
+      ]
+    },
+    "post/ballpoint-pen-history-engineering-ink-technology-brands/index.pt.md": {
+      "source": "post/ballpoint-pen-history-engineering-ink-technology-brands/index.md",
+      "sourceHash": "10fd465beeafb01cffc2fad88568c72282e17aa1806acf3565dee75f594df375",
+      "translationHash": "6f8528249f2bf2955acd31fca7b45a7bb0424c84065a5110ec617221cbcfacd1",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で歴史、ペン先、インク、加圧式と製品例を照合。上向き筆記で必ず永久故障するという説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "動的粘度、接触角、表面張力、供墨の用語を研究資料と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "理想細管のWashburn式と変数を照合。紙に適用する際の仮定を明記し13版で数式をEdge確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはなし。製品例のコードフェンスを通常の文章に変更。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "PILOTの構造説明と筆記性能の研究資料を追加。"
+        }
+      },
+      "summary": "加圧式ペンと通常の供墨についての断定を修正し、Washburn式と変数の表示を改善。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "製品の仕様は型番に依存する。公開後確認は未実施。"
+      ]
+    },
+    "post/ballpoint-pen-history-engineering-ink-technology-brands/index.ru.md": {
+      "source": "post/ballpoint-pen-history-engineering-ink-technology-brands/index.md",
+      "sourceHash": "10fd465beeafb01cffc2fad88568c72282e17aa1806acf3565dee75f594df375",
+      "translationHash": "5ef4bb86ce55d84f4cf91f5a89c90f59092585382c7b1f87a07b2c3d073588d3",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で歴史、ペン先、インク、加圧式と製品例を照合。上向き筆記で必ず永久故障するという説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "動的粘度、接触角、表面張力、供墨の用語を研究資料と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "理想細管のWashburn式と変数を照合。紙に適用する際の仮定を明記し13版で数式をEdge確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはなし。製品例のコードフェンスを通常の文章に変更。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "PILOTの構造説明と筆記性能の研究資料を追加。"
+        }
+      },
+      "summary": "加圧式ペンと通常の供墨についての断定を修正し、Washburn式と変数の表示を改善。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "製品の仕様は型番に依存する。公開後確認は未実施。"
+      ]
+    },
+    "post/ballpoint-pen-history-engineering-ink-technology-brands/index.zh-cn.md": {
+      "source": "post/ballpoint-pen-history-engineering-ink-technology-brands/index.md",
+      "sourceHash": "10fd465beeafb01cffc2fad88568c72282e17aa1806acf3565dee75f594df375",
+      "translationHash": "16cfc7567d2e9e2135444ac30ee04f63ae17ecf5b8b56bca9f0aa3043fa46014",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で歴史、ペン先、インク、加圧式と製品例を照合。上向き筆記で必ず永久故障するという説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "動的粘度、接触角、表面張力、供墨の用語を研究資料と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "理想細管のWashburn式と変数を照合。紙に適用する際の仮定を明記し13版で数式をEdge確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはなし。製品例のコードフェンスを通常の文章に変更。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "PILOTの構造説明と筆記性能の研究資料を追加。"
+        }
+      },
+      "summary": "加圧式ペンと通常の供墨についての断定を修正し、Washburn式と変数の表示を改善。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "製品の仕様は型番に依存する。公開後確認は未実施。"
+      ]
+    },
+    "post/ballpoint-pen-history-engineering-ink-technology-brands/index.zh-tw.md": {
+      "source": "post/ballpoint-pen-history-engineering-ink-technology-brands/index.md",
+      "sourceHash": "10fd465beeafb01cffc2fad88568c72282e17aa1806acf3565dee75f594df375",
+      "translationHash": "db104688279c52c0aee84ef227b9236c6735d5823abbb518a46cab6071a8f3e1",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で歴史、ペン先、インク、加圧式と製品例を照合。上向き筆記で必ず永久故障するという説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "動的粘度、接触角、表面張力、供墨の用語を研究資料と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "理想細管のWashburn式と変数を照合。紙に適用する際の仮定を明記し13版で数式をEdge確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはなし。製品例のコードフェンスを通常の文章に変更。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "PILOTの構造説明と筆記性能の研究資料を追加。"
+        }
+      },
+      "summary": "加圧式ペンと通常の供墨についての断定を修正し、Washburn式と変数の表示を改善。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "製品の仕様は型番に依存する。公開後確認は未実施。"
+      ]
+    }
+  }
+}

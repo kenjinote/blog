@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/physics-noise-cancelling/index.ar.md": {
+      "source": "post/physics-noise-cancelling/index.md",
+      "sourceHash": "5f99743edf068b659974df951a3b72f45b84b8618b0bfb579ce300915e79c66a",
+      "translationHash": "936ac892fab568ae0070caf8f5df1de26ef9f8a973a8dc4e68e28c902ad32087",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版の音の重ね合わせとANCの動作を照合。完全な無音や外側マイクの高周波優位という断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "フィードフォワード、フィードバック、ハイブリッド、受動遮音と適応制御の説明を統一。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "等振幅・逆位相・同一位置の理想条件で正弦波の和が0になることを確認。実際の遅延と位相誤差を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。13版のDSPとスピーカーの図と数式をローカルで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Acoustical Society of Americaの歴史資料とANCフィードバック研究を参照。Boseを最初の製品とする断定を修正。"
+        }
+      },
+      "summary": "ANCの位相・遅延の条件、方式ごとの限界、歴史と受動遮音の説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/physics-noise-cancelling/index.de.md": {
+      "source": "post/physics-noise-cancelling/index.md",
+      "sourceHash": "5f99743edf068b659974df951a3b72f45b84b8618b0bfb579ce300915e79c66a",
+      "translationHash": "5548b07378afb8a08cae9d40db839d2b708a2e37ec10560683342fcde6589c2a",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版の音の重ね合わせとANCの動作を照合。完全な無音や外側マイクの高周波優位という断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "フィードフォワード、フィードバック、ハイブリッド、受動遮音と適応制御の説明を統一。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "等振幅・逆位相・同一位置の理想条件で正弦波の和が0になることを確認。実際の遅延と位相誤差を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。13版のDSPとスピーカーの図と数式をローカルで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Acoustical Society of Americaの歴史資料とANCフィードバック研究を参照。Boseを最初の製品とする断定を修正。"
+        }
+      },
+      "summary": "ANCの位相・遅延の条件、方式ごとの限界、歴史と受動遮音の説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/physics-noise-cancelling/index.en.md": {
+      "source": "post/physics-noise-cancelling/index.md",
+      "sourceHash": "5f99743edf068b659974df951a3b72f45b84b8618b0bfb579ce300915e79c66a",
+      "translationHash": "13679475dbc19565452cce56ac9d4415fe0694de9709675c864ccf1667a81fb5",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版の音の重ね合わせとANCの動作を照合。完全な無音や外側マイクの高周波優位という断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "フィードフォワード、フィードバック、ハイブリッド、受動遮音と適応制御の説明を統一。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "等振幅・逆位相・同一位置の理想条件で正弦波の和が0になることを確認。実際の遅延と位相誤差を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。13版のDSPとスピーカーの図と数式をローカルで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Acoustical Society of Americaの歴史資料とANCフィードバック研究を参照。Boseを最初の製品とする断定を修正。"
+        }
+      },
+      "summary": "ANCの位相・遅延の条件、方式ごとの限界、歴史と受動遮音の説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/physics-noise-cancelling/index.es.md": {
+      "source": "post/physics-noise-cancelling/index.md",
+      "sourceHash": "5f99743edf068b659974df951a3b72f45b84b8618b0bfb579ce300915e79c66a",
+      "translationHash": "7b41ad598b9443627efab0457bb74f463de728d72ffd1dd7c15f0dc6ece606e2",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版の音の重ね合わせとANCの動作を照合。完全な無音や外側マイクの高周波優位という断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "フィードフォワード、フィードバック、ハイブリッド、受動遮音と適応制御の説明を統一。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "等振幅・逆位相・同一位置の理想条件で正弦波の和が0になることを確認。実際の遅延と位相誤差を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。13版のDSPとスピーカーの図と数式をローカルで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Acoustical Society of Americaの歴史資料とANCフィードバック研究を参照。Boseを最初の製品とする断定を修正。"
+        }
+      },
+      "summary": "ANCの位相・遅延の条件、方式ごとの限界、歴史と受動遮音の説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/physics-noise-cancelling/index.fr.md": {
+      "source": "post/physics-noise-cancelling/index.md",
+      "sourceHash": "5f99743edf068b659974df951a3b72f45b84b8618b0bfb579ce300915e79c66a",
+      "translationHash": "3f52ee4040655825dbde32f04bbd0cc384c18095ffdfa11ce55a579c9208da44",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版の音の重ね合わせとANCの動作を照合。完全な無音や外側マイクの高周波優位という断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "フィードフォワード、フィードバック、ハイブリッド、受動遮音と適応制御の説明を統一。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "等振幅・逆位相・同一位置の理想条件で正弦波の和が0になることを確認。実際の遅延と位相誤差を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。13版のDSPとスピーカーの図と数式をローカルで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Acoustical Society of Americaの歴史資料とANCフィードバック研究を参照。Boseを最初の製品とする断定を修正。"
+        }
+      },
+      "summary": "ANCの位相・遅延の条件、方式ごとの限界、歴史と受動遮音の説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/physics-noise-cancelling/index.hi.md": {
+      "source": "post/physics-noise-cancelling/index.md",
+      "sourceHash": "5f99743edf068b659974df951a3b72f45b84b8618b0bfb579ce300915e79c66a",
+      "translationHash": "c94c428169225a8b626da51b46c1f7299f448c490ee1643a25d6f8bae5ce2522",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版の音の重ね合わせとANCの動作を照合。完全な無音や外側マイクの高周波優位という断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "フィードフォワード、フィードバック、ハイブリッド、受動遮音と適応制御の説明を統一。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "等振幅・逆位相・同一位置の理想条件で正弦波の和が0になることを確認。実際の遅延と位相誤差を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。13版のDSPとスピーカーの図と数式をローカルで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Acoustical Society of Americaの歴史資料とANCフィードバック研究を参照。Boseを最初の製品とする断定を修正。"
+        }
+      },
+      "summary": "ANCの位相・遅延の条件、方式ごとの限界、歴史と受動遮音の説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/physics-noise-cancelling/index.id.md": {
+      "source": "post/physics-noise-cancelling/index.md",
+      "sourceHash": "5f99743edf068b659974df951a3b72f45b84b8618b0bfb579ce300915e79c66a",
+      "translationHash": "54ebb2624a85f75f3b8b73b23eec685041536f868caf7278212dd9c7b58bc9cd",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版の音の重ね合わせとANCの動作を照合。完全な無音や外側マイクの高周波優位という断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "フィードフォワード、フィードバック、ハイブリッド、受動遮音と適応制御の説明を統一。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "等振幅・逆位相・同一位置の理想条件で正弦波の和が0になることを確認。実際の遅延と位相誤差を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。13版のDSPとスピーカーの図と数式をローカルで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Acoustical Society of Americaの歴史資料とANCフィードバック研究を参照。Boseを最初の製品とする断定を修正。"
+        }
+      },
+      "summary": "ANCの位相・遅延の条件、方式ごとの限界、歴史と受動遮音の説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/physics-noise-cancelling/index.ko.md": {
+      "source": "post/physics-noise-cancelling/index.md",
+      "sourceHash": "5f99743edf068b659974df951a3b72f45b84b8618b0bfb579ce300915e79c66a",
+      "translationHash": "e15d8fb9dcda9029106673e83d82aa08b7a362f03f76565e3c0dc5cb030d23f4",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版の音の重ね合わせとANCの動作を照合。完全な無音や外側マイクの高周波優位という断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "フィードフォワード、フィードバック、ハイブリッド、受動遮音と適応制御の説明を統一。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "等振幅・逆位相・同一位置の理想条件で正弦波の和が0になることを確認。実際の遅延と位相誤差を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。13版のDSPとスピーカーの図と数式をローカルで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Acoustical Society of Americaの歴史資料とANCフィードバック研究を参照。Boseを最初の製品とする断定を修正。"
+        }
+      },
+      "summary": "ANCの位相・遅延の条件、方式ごとの限界、歴史と受動遮音の説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/physics-noise-cancelling/index.pt.md": {
+      "source": "post/physics-noise-cancelling/index.md",
+      "sourceHash": "5f99743edf068b659974df951a3b72f45b84b8618b0bfb579ce300915e79c66a",
+      "translationHash": "2c98fb908d276705364700bcd85bae0896b7c2abbe2b377504d02affc4eeb029",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版の音の重ね合わせとANCの動作を照合。完全な無音や外側マイクの高周波優位という断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "フィードフォワード、フィードバック、ハイブリッド、受動遮音と適応制御の説明を統一。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "等振幅・逆位相・同一位置の理想条件で正弦波の和が0になることを確認。実際の遅延と位相誤差を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。13版のDSPとスピーカーの図と数式をローカルで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Acoustical Society of Americaの歴史資料とANCフィードバック研究を参照。Boseを最初の製品とする断定を修正。"
+        }
+      },
+      "summary": "ANCの位相・遅延の条件、方式ごとの限界、歴史と受動遮音の説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/physics-noise-cancelling/index.ru.md": {
+      "source": "post/physics-noise-cancelling/index.md",
+      "sourceHash": "5f99743edf068b659974df951a3b72f45b84b8618b0bfb579ce300915e79c66a",
+      "translationHash": "cb25ef1399a334c14e9e3f4c683c64719cfefc5493248f109da72d19724c503a",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版の音の重ね合わせとANCの動作を照合。完全な無音や外側マイクの高周波優位という断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "フィードフォワード、フィードバック、ハイブリッド、受動遮音と適応制御の説明を統一。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "等振幅・逆位相・同一位置の理想条件で正弦波の和が0になることを確認。実際の遅延と位相誤差を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。13版のDSPとスピーカーの図と数式をローカルで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Acoustical Society of Americaの歴史資料とANCフィードバック研究を参照。Boseを最初の製品とする断定を修正。"
+        }
+      },
+      "summary": "ANCの位相・遅延の条件、方式ごとの限界、歴史と受動遮音の説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/physics-noise-cancelling/index.zh-cn.md": {
+      "source": "post/physics-noise-cancelling/index.md",
+      "sourceHash": "5f99743edf068b659974df951a3b72f45b84b8618b0bfb579ce300915e79c66a",
+      "translationHash": "705f9c26b199dfaa45c85e4ac23ccbfc6776a51c7c4bd3e21e6bf5d4f9113f96",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版の音の重ね合わせとANCの動作を照合。完全な無音や外側マイクの高周波優位という断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "フィードフォワード、フィードバック、ハイブリッド、受動遮音と適応制御の説明を統一。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "等振幅・逆位相・同一位置の理想条件で正弦波の和が0になることを確認。実際の遅延と位相誤差を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。13版のDSPとスピーカーの図と数式をローカルで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Acoustical Society of Americaの歴史資料とANCフィードバック研究を参照。Boseを最初の製品とする断定を修正。"
+        }
+      },
+      "summary": "ANCの位相・遅延の条件、方式ごとの限界、歴史と受動遮音の説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/physics-noise-cancelling/index.zh-tw.md": {
+      "source": "post/physics-noise-cancelling/index.md",
+      "sourceHash": "5f99743edf068b659974df951a3b72f45b84b8618b0bfb579ce300915e79c66a",
+      "translationHash": "dd46853557921797f00c998cb1248b8cdcca2c2df14a3ae4f0cdcaea23c4619a",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版の音の重ね合わせとANCの動作を照合。完全な無音や外側マイクの高周波優位という断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "フィードフォワード、フィードバック、ハイブリッド、受動遮音と適応制御の説明を統一。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "等振幅・逆位相・同一位置の理想条件で正弦波の和が0になることを確認。実際の遅延と位相誤差を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。13版のDSPとスピーカーの図と数式をローカルで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Acoustical Society of Americaの歴史資料とANCフィードバック研究を参照。Boseを最初の製品とする断定を修正。"
+        }
+      },
+      "summary": "ANCの位相・遅延の条件、方式ごとの限界、歴史と受動遮音の説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    }
+  }
+}

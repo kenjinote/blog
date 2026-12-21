@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/history-of-apple/index.ar.md": {
+      "source": "post/history-of-apple/index.md",
+      "sourceHash": "bb610d29a55189d0146aa39f9cc09cb6a591ed66a5b1c148da5c56758f33754f",
+      "translationHash": "7f0f2169fdc410e0cfdce4ff71922d0220bd92333874c79b50f2a2d20e3d25af",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の創業、LisaとMacintosh、NeXT、iPod、iPhone、クック時代を照合。Apple Iを組み立て済み基板とし、GUIの先行研究を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "GUI、株式公開、無議決権株、Apple silicon、Private Cloud Computeを全版で確認。AI処理が端末内だけで完結するという説明を修正。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。1997年の1億5000万ドルの投資、99セント、時価総額の1・2・3兆ドルと時点を確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはない。既存の重複した年表図を整理し、13版のHugo出力をEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Computer History Museum、Microsoft、Apple、Guardianと関連記事の計9 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "創業時のApple I、GUIの歴史、Microsoftの投資、時価総額の到達時点、Apple Intelligenceのクラウド処理を資料に沿って修正。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と企業史の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/history-of-apple/index.de.md": {
+      "source": "post/history-of-apple/index.md",
+      "sourceHash": "bb610d29a55189d0146aa39f9cc09cb6a591ed66a5b1c148da5c56758f33754f",
+      "translationHash": "2b51d465b2a71fac7c662a3fc3e24658b6c07123172a98bead2ead79b31db0de",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の創業、LisaとMacintosh、NeXT、iPod、iPhone、クック時代を照合。Apple Iを組み立て済み基板とし、GUIの先行研究を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "GUI、株式公開、無議決権株、Apple silicon、Private Cloud Computeを全版で確認。AI処理が端末内だけで完結するという説明を修正。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。1997年の1億5000万ドルの投資、99セント、時価総額の1・2・3兆ドルと時点を確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはない。既存の重複した年表図を整理し、13版のHugo出力をEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Computer History Museum、Microsoft、Apple、Guardianと関連記事の計9 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "創業時のApple I、GUIの歴史、Microsoftの投資、時価総額の到達時点、Apple Intelligenceのクラウド処理を資料に沿って修正。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と企業史の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/history-of-apple/index.en.md": {
+      "source": "post/history-of-apple/index.md",
+      "sourceHash": "bb610d29a55189d0146aa39f9cc09cb6a591ed66a5b1c148da5c56758f33754f",
+      "translationHash": "ed9e587cc654106b1499912ee69406b3ad1d019f97ec680ea8abe15d5ce1d922",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の創業、LisaとMacintosh、NeXT、iPod、iPhone、クック時代を照合。Apple Iを組み立て済み基板とし、GUIの先行研究を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "GUI、株式公開、無議決権株、Apple silicon、Private Cloud Computeを全版で確認。AI処理が端末内だけで完結するという説明を修正。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。1997年の1億5000万ドルの投資、99セント、時価総額の1・2・3兆ドルと時点を確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはない。既存の重複した年表図を整理し、13版のHugo出力をEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Computer History Museum、Microsoft、Apple、Guardianと関連記事の計9 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "創業時のApple I、GUIの歴史、Microsoftの投資、時価総額の到達時点、Apple Intelligenceのクラウド処理を資料に沿って修正。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と企業史の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/history-of-apple/index.es.md": {
+      "source": "post/history-of-apple/index.md",
+      "sourceHash": "bb610d29a55189d0146aa39f9cc09cb6a591ed66a5b1c148da5c56758f33754f",
+      "translationHash": "23653ce1c6d2c9f67c31f2291288f91037994ced763e48ea92480cb83a50f9ee",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の創業、LisaとMacintosh、NeXT、iPod、iPhone、クック時代を照合。Apple Iを組み立て済み基板とし、GUIの先行研究を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "GUI、株式公開、無議決権株、Apple silicon、Private Cloud Computeを全版で確認。AI処理が端末内だけで完結するという説明を修正。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。1997年の1億5000万ドルの投資、99セント、時価総額の1・2・3兆ドルと時点を確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはない。既存の重複した年表図を整理し、13版のHugo出力をEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Computer History Museum、Microsoft、Apple、Guardianと関連記事の計9 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "創業時のApple I、GUIの歴史、Microsoftの投資、時価総額の到達時点、Apple Intelligenceのクラウド処理を資料に沿って修正。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と企業史の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/history-of-apple/index.fr.md": {
+      "source": "post/history-of-apple/index.md",
+      "sourceHash": "bb610d29a55189d0146aa39f9cc09cb6a591ed66a5b1c148da5c56758f33754f",
+      "translationHash": "bcf782bd2ee359369803ba28257d7af098549fa15354bdc109f0697e7bd97cc9",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の創業、LisaとMacintosh、NeXT、iPod、iPhone、クック時代を照合。Apple Iを組み立て済み基板とし、GUIの先行研究を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "GUI、株式公開、無議決権株、Apple silicon、Private Cloud Computeを全版で確認。AI処理が端末内だけで完結するという説明を修正。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。1997年の1億5000万ドルの投資、99セント、時価総額の1・2・3兆ドルと時点を確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはない。既存の重複した年表図を整理し、13版のHugo出力をEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Computer History Museum、Microsoft、Apple、Guardianと関連記事の計9 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "創業時のApple I、GUIの歴史、Microsoftの投資、時価総額の到達時点、Apple Intelligenceのクラウド処理を資料に沿って修正。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と企業史の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/history-of-apple/index.hi.md": {
+      "source": "post/history-of-apple/index.md",
+      "sourceHash": "bb610d29a55189d0146aa39f9cc09cb6a591ed66a5b1c148da5c56758f33754f",
+      "translationHash": "2c0e6520ac2b461b0bb8b380bb9089511e421658835109d2563413c372393e8b",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の創業、LisaとMacintosh、NeXT、iPod、iPhone、クック時代を照合。Apple Iを組み立て済み基板とし、GUIの先行研究を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "GUI、株式公開、無議決権株、Apple silicon、Private Cloud Computeを全版で確認。AI処理が端末内だけで完結するという説明を修正。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。1997年の1億5000万ドルの投資、99セント、時価総額の1・2・3兆ドルと時点を確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはない。既存の重複した年表図を整理し、13版のHugo出力をEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Computer History Museum、Microsoft、Apple、Guardianと関連記事の計9 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "創業時のApple I、GUIの歴史、Microsoftの投資、時価総額の到達時点、Apple Intelligenceのクラウド処理を資料に沿って修正。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と企業史の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/history-of-apple/index.id.md": {
+      "source": "post/history-of-apple/index.md",
+      "sourceHash": "bb610d29a55189d0146aa39f9cc09cb6a591ed66a5b1c148da5c56758f33754f",
+      "translationHash": "0bc58f862eed3805818c2a49356f0aa9da8d5fa44ac55df100775e50b6c8e52f",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の創業、LisaとMacintosh、NeXT、iPod、iPhone、クック時代を照合。Apple Iを組み立て済み基板とし、GUIの先行研究を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "GUI、株式公開、無議決権株、Apple silicon、Private Cloud Computeを全版で確認。AI処理が端末内だけで完結するという説明を修正。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。1997年の1億5000万ドルの投資、99セント、時価総額の1・2・3兆ドルと時点を確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはない。既存の重複した年表図を整理し、13版のHugo出力をEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Computer History Museum、Microsoft、Apple、Guardianと関連記事の計9 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "創業時のApple I、GUIの歴史、Microsoftの投資、時価総額の到達時点、Apple Intelligenceのクラウド処理を資料に沿って修正。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と企業史の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/history-of-apple/index.ko.md": {
+      "source": "post/history-of-apple/index.md",
+      "sourceHash": "bb610d29a55189d0146aa39f9cc09cb6a591ed66a5b1c148da5c56758f33754f",
+      "translationHash": "44f04968aacd75f4209e04bb632f67054316a789241ce050c83fd52f78341093",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の創業、LisaとMacintosh、NeXT、iPod、iPhone、クック時代を照合。Apple Iを組み立て済み基板とし、GUIの先行研究を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "GUI、株式公開、無議決権株、Apple silicon、Private Cloud Computeを全版で確認。AI処理が端末内だけで完結するという説明を修正。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。1997年の1億5000万ドルの投資、99セント、時価総額の1・2・3兆ドルと時点を確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはない。既存の重複した年表図を整理し、13版のHugo出力をEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Computer History Museum、Microsoft、Apple、Guardianと関連記事の計9 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "創業時のApple I、GUIの歴史、Microsoftの投資、時価総額の到達時点、Apple Intelligenceのクラウド処理を資料に沿って修正。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と企業史の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/history-of-apple/index.pt.md": {
+      "source": "post/history-of-apple/index.md",
+      "sourceHash": "bb610d29a55189d0146aa39f9cc09cb6a591ed66a5b1c148da5c56758f33754f",
+      "translationHash": "5b311d5e5593d5e177836911d0e75a463fa774ca2fb845b9d1f94b8d35daa0a3",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の創業、LisaとMacintosh、NeXT、iPod、iPhone、クック時代を照合。Apple Iを組み立て済み基板とし、GUIの先行研究を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "GUI、株式公開、無議決権株、Apple silicon、Private Cloud Computeを全版で確認。AI処理が端末内だけで完結するという説明を修正。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。1997年の1億5000万ドルの投資、99セント、時価総額の1・2・3兆ドルと時点を確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはない。既存の重複した年表図を整理し、13版のHugo出力をEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Computer History Museum、Microsoft、Apple、Guardianと関連記事の計9 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "創業時のApple I、GUIの歴史、Microsoftの投資、時価総額の到達時点、Apple Intelligenceのクラウド処理を資料に沿って修正。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と企業史の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/history-of-apple/index.ru.md": {
+      "source": "post/history-of-apple/index.md",
+      "sourceHash": "bb610d29a55189d0146aa39f9cc09cb6a591ed66a5b1c148da5c56758f33754f",
+      "translationHash": "030e34c5e4df51c97dd0932a244bb4c99d2187f51a62ac2e7b8e790be6bc23d5",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の創業、LisaとMacintosh、NeXT、iPod、iPhone、クック時代を照合。Apple Iを組み立て済み基板とし、GUIの先行研究を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "GUI、株式公開、無議決権株、Apple silicon、Private Cloud Computeを全版で確認。AI処理が端末内だけで完結するという説明を修正。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。1997年の1億5000万ドルの投資、99セント、時価総額の1・2・3兆ドルと時点を確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはない。既存の重複した年表図を整理し、13版のHugo出力をEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Computer History Museum、Microsoft、Apple、Guardianと関連記事の計9 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "創業時のApple I、GUIの歴史、Microsoftの投資、時価総額の到達時点、Apple Intelligenceのクラウド処理を資料に沿って修正。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と企業史の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/history-of-apple/index.zh-cn.md": {
+      "source": "post/history-of-apple/index.md",
+      "sourceHash": "bb610d29a55189d0146aa39f9cc09cb6a591ed66a5b1c148da5c56758f33754f",
+      "translationHash": "74667aff35e065e2a466335db1c269c4ca4d51b5f7b155996a380d2f980cb291",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の創業、LisaとMacintosh、NeXT、iPod、iPhone、クック時代を照合。Apple Iを組み立て済み基板とし、GUIの先行研究を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "GUI、株式公開、無議決権株、Apple silicon、Private Cloud Computeを全版で確認。AI処理が端末内だけで完結するという説明を修正。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。1997年の1億5000万ドルの投資、99セント、時価総額の1・2・3兆ドルと時点を確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはない。既存の重複した年表図を整理し、13版のHugo出力をEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Computer History Museum、Microsoft、Apple、Guardianと関連記事の計9 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "創業時のApple I、GUIの歴史、Microsoftの投資、時価総額の到達時点、Apple Intelligenceのクラウド処理を資料に沿って修正。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と企業史の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/history-of-apple/index.zh-tw.md": {
+      "source": "post/history-of-apple/index.md",
+      "sourceHash": "bb610d29a55189d0146aa39f9cc09cb6a591ed66a5b1c148da5c56758f33754f",
+      "translationHash": "d22d6a381662e64ed08dc5cb6b0b4af7f86c8d7551d58b3d15b1888bc161dd22",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の創業、LisaとMacintosh、NeXT、iPod、iPhone、クック時代を照合。Apple Iを組み立て済み基板とし、GUIの先行研究を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "GUI、株式公開、無議決権株、Apple silicon、Private Cloud Computeを全版で確認。AI処理が端末内だけで完結するという説明を修正。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。1997年の1億5000万ドルの投資、99セント、時価総額の1・2・3兆ドルと時点を確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはない。既存の重複した年表図を整理し、13版のHugo出力をEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Computer History Museum、Microsoft、Apple、Guardianと関連記事の計9 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "創業時のApple I、GUIの歴史、Microsoftの投資、時価総額の到達時点、Apple Intelligenceのクラウド処理を資料に沿って修正。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と企業史の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    }
+  }
+}

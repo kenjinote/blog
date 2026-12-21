@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/monte-carlo-and-las-vegas-algorithms/index.ar.md": {
+      "source": "post/monte-carlo-and-las-vegas-algorithms/index.md",
+      "sourceHash": "edb5c35c21d4f4bcb285bf36a64678aa98b0e4ac06a97960daf6fdd0e4ff9f5b",
+      "translationHash": "5af8c26b4006aee645b20b7a915847ad7810a1004311b4a14e2eb0007eca7a63",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の主要な説明と例を照合。ドイツ語版の異なる例を原文の構成に合わせて修正。全翻訳の文章を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "モンテカルロ、ラスベガス、期待時間、独立試行、誤判定と近似誤差を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "固定した奇合成数に対するMiller–Rabinの4^(−k)上界を明記。通過後の合成数の確率との混同を修正。乱択ソートの重複値と期待計算量の前提を追加。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のπ推定と3分割の反復型クイックソートを実行。空入力、重複、整列済み入力を検査。Miller–Rabinの別テスト3件も成功。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "46件のサイト内リンクを全体ビルドで確認し、ソート記事のリンクを修正。追加した大学資料はHTTP 200。13版をEdgeで描画。"
+        }
+      },
+      "summary": "確率上界と期待時間の前提を修正。重複値に対応する乱択ソートに変更し、ドイツ語版の内容を原文に揃えた。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/monte-carlo-and-las-vegas-algorithms/index.de.md": {
+      "source": "post/monte-carlo-and-las-vegas-algorithms/index.md",
+      "sourceHash": "edb5c35c21d4f4bcb285bf36a64678aa98b0e4ac06a97960daf6fdd0e4ff9f5b",
+      "translationHash": "41a30a981980afc409fc31f3369ac48c5c308c5c5802577628be64b53e26e184",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の主要な説明と例を照合。ドイツ語版の異なる例を原文の構成に合わせて修正。全翻訳の文章を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "モンテカルロ、ラスベガス、期待時間、独立試行、誤判定と近似誤差を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "固定した奇合成数に対するMiller–Rabinの4^(−k)上界を明記。通過後の合成数の確率との混同を修正。乱択ソートの重複値と期待計算量の前提を追加。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のπ推定と3分割の反復型クイックソートを実行。空入力、重複、整列済み入力を検査。Miller–Rabinの別テスト3件も成功。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "46件のサイト内リンクを全体ビルドで確認し、ソート記事のリンクを修正。追加した大学資料はHTTP 200。13版をEdgeで描画。"
+        }
+      },
+      "summary": "確率上界と期待時間の前提を修正。重複値に対応する乱択ソートに変更し、ドイツ語版の内容を原文に揃えた。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/monte-carlo-and-las-vegas-algorithms/index.en.md": {
+      "source": "post/monte-carlo-and-las-vegas-algorithms/index.md",
+      "sourceHash": "edb5c35c21d4f4bcb285bf36a64678aa98b0e4ac06a97960daf6fdd0e4ff9f5b",
+      "translationHash": "f55a2a379e3c14316dafaf1cf1a2c974c4deba931d79868063f496d26a0ecfd9",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の主要な説明と例を照合。ドイツ語版の異なる例を原文の構成に合わせて修正。全翻訳の文章を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "モンテカルロ、ラスベガス、期待時間、独立試行、誤判定と近似誤差を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "固定した奇合成数に対するMiller–Rabinの4^(−k)上界を明記。通過後の合成数の確率との混同を修正。乱択ソートの重複値と期待計算量の前提を追加。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のπ推定と3分割の反復型クイックソートを実行。空入力、重複、整列済み入力を検査。Miller–Rabinの別テスト3件も成功。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "46件のサイト内リンクを全体ビルドで確認し、ソート記事のリンクを修正。追加した大学資料はHTTP 200。13版をEdgeで描画。"
+        }
+      },
+      "summary": "確率上界と期待時間の前提を修正。重複値に対応する乱択ソートに変更し、ドイツ語版の内容を原文に揃えた。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/monte-carlo-and-las-vegas-algorithms/index.es.md": {
+      "source": "post/monte-carlo-and-las-vegas-algorithms/index.md",
+      "sourceHash": "edb5c35c21d4f4bcb285bf36a64678aa98b0e4ac06a97960daf6fdd0e4ff9f5b",
+      "translationHash": "20c1c83fa981203701aa494e8057e5d1784a9df06b98d17568c7b9d35596e860",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の主要な説明と例を照合。ドイツ語版の異なる例を原文の構成に合わせて修正。全翻訳の文章を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "モンテカルロ、ラスベガス、期待時間、独立試行、誤判定と近似誤差を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "固定した奇合成数に対するMiller–Rabinの4^(−k)上界を明記。通過後の合成数の確率との混同を修正。乱択ソートの重複値と期待計算量の前提を追加。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のπ推定と3分割の反復型クイックソートを実行。空入力、重複、整列済み入力を検査。Miller–Rabinの別テスト3件も成功。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "46件のサイト内リンクを全体ビルドで確認し、ソート記事のリンクを修正。追加した大学資料はHTTP 200。13版をEdgeで描画。"
+        }
+      },
+      "summary": "確率上界と期待時間の前提を修正。重複値に対応する乱択ソートに変更し、ドイツ語版の内容を原文に揃えた。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/monte-carlo-and-las-vegas-algorithms/index.fr.md": {
+      "source": "post/monte-carlo-and-las-vegas-algorithms/index.md",
+      "sourceHash": "edb5c35c21d4f4bcb285bf36a64678aa98b0e4ac06a97960daf6fdd0e4ff9f5b",
+      "translationHash": "588e826151f3f0e9a229571f8d0e53f5cef4bcb7bc4df86dbf561061bddba52c",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の主要な説明と例を照合。ドイツ語版の異なる例を原文の構成に合わせて修正。全翻訳の文章を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "モンテカルロ、ラスベガス、期待時間、独立試行、誤判定と近似誤差を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "固定した奇合成数に対するMiller–Rabinの4^(−k)上界を明記。通過後の合成数の確率との混同を修正。乱択ソートの重複値と期待計算量の前提を追加。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のπ推定と3分割の反復型クイックソートを実行。空入力、重複、整列済み入力を検査。Miller–Rabinの別テスト3件も成功。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "46件のサイト内リンクを全体ビルドで確認し、ソート記事のリンクを修正。追加した大学資料はHTTP 200。13版をEdgeで描画。"
+        }
+      },
+      "summary": "確率上界と期待時間の前提を修正。重複値に対応する乱択ソートに変更し、ドイツ語版の内容を原文に揃えた。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/monte-carlo-and-las-vegas-algorithms/index.hi.md": {
+      "source": "post/monte-carlo-and-las-vegas-algorithms/index.md",
+      "sourceHash": "edb5c35c21d4f4bcb285bf36a64678aa98b0e4ac06a97960daf6fdd0e4ff9f5b",
+      "translationHash": "24fed6efeebd4eba923662961a90b93c2cb449cf25ca2f45daef4867235e48ab",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の主要な説明と例を照合。ドイツ語版の異なる例を原文の構成に合わせて修正。全翻訳の文章を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "モンテカルロ、ラスベガス、期待時間、独立試行、誤判定と近似誤差を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "固定した奇合成数に対するMiller–Rabinの4^(−k)上界を明記。通過後の合成数の確率との混同を修正。乱択ソートの重複値と期待計算量の前提を追加。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のπ推定と3分割の反復型クイックソートを実行。空入力、重複、整列済み入力を検査。Miller–Rabinの別テスト3件も成功。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "46件のサイト内リンクを全体ビルドで確認し、ソート記事のリンクを修正。追加した大学資料はHTTP 200。13版をEdgeで描画。"
+        }
+      },
+      "summary": "確率上界と期待時間の前提を修正。重複値に対応する乱択ソートに変更し、ドイツ語版の内容を原文に揃えた。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/monte-carlo-and-las-vegas-algorithms/index.id.md": {
+      "source": "post/monte-carlo-and-las-vegas-algorithms/index.md",
+      "sourceHash": "edb5c35c21d4f4bcb285bf36a64678aa98b0e4ac06a97960daf6fdd0e4ff9f5b",
+      "translationHash": "818fd37039af39ca0c21b7a3ce705f0ef93988e4d981379e62a274896226858b",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の主要な説明と例を照合。ドイツ語版の異なる例を原文の構成に合わせて修正。全翻訳の文章を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "モンテカルロ、ラスベガス、期待時間、独立試行、誤判定と近似誤差を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "固定した奇合成数に対するMiller–Rabinの4^(−k)上界を明記。通過後の合成数の確率との混同を修正。乱択ソートの重複値と期待計算量の前提を追加。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のπ推定と3分割の反復型クイックソートを実行。空入力、重複、整列済み入力を検査。Miller–Rabinの別テスト3件も成功。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "46件のサイト内リンクを全体ビルドで確認し、ソート記事のリンクを修正。追加した大学資料はHTTP 200。13版をEdgeで描画。"
+        }
+      },
+      "summary": "確率上界と期待時間の前提を修正。重複値に対応する乱択ソートに変更し、ドイツ語版の内容を原文に揃えた。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/monte-carlo-and-las-vegas-algorithms/index.ko.md": {
+      "source": "post/monte-carlo-and-las-vegas-algorithms/index.md",
+      "sourceHash": "edb5c35c21d4f4bcb285bf36a64678aa98b0e4ac06a97960daf6fdd0e4ff9f5b",
+      "translationHash": "1e1630915af31ef4dfaa30fe370e6d84365ac2c1b2fbffd731248cf47d1fdbcc",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の主要な説明と例を照合。ドイツ語版の異なる例を原文の構成に合わせて修正。全翻訳の文章を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "モンテカルロ、ラスベガス、期待時間、独立試行、誤判定と近似誤差を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "固定した奇合成数に対するMiller–Rabinの4^(−k)上界を明記。通過後の合成数の確率との混同を修正。乱択ソートの重複値と期待計算量の前提を追加。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のπ推定と3分割の反復型クイックソートを実行。空入力、重複、整列済み入力を検査。Miller–Rabinの別テスト3件も成功。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "46件のサイト内リンクを全体ビルドで確認し、ソート記事のリンクを修正。追加した大学資料はHTTP 200。13版をEdgeで描画。"
+        }
+      },
+      "summary": "確率上界と期待時間の前提を修正。重複値に対応する乱択ソートに変更し、ドイツ語版の内容を原文に揃えた。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/monte-carlo-and-las-vegas-algorithms/index.pt.md": {
+      "source": "post/monte-carlo-and-las-vegas-algorithms/index.md",
+      "sourceHash": "edb5c35c21d4f4bcb285bf36a64678aa98b0e4ac06a97960daf6fdd0e4ff9f5b",
+      "translationHash": "8d6d5399667708275c913106829260e250c7715f7cd43d3656d9f5395ad55b6e",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の主要な説明と例を照合。ドイツ語版の異なる例を原文の構成に合わせて修正。全翻訳の文章を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "モンテカルロ、ラスベガス、期待時間、独立試行、誤判定と近似誤差を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "固定した奇合成数に対するMiller–Rabinの4^(−k)上界を明記。通過後の合成数の確率との混同を修正。乱択ソートの重複値と期待計算量の前提を追加。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のπ推定と3分割の反復型クイックソートを実行。空入力、重複、整列済み入力を検査。Miller–Rabinの別テスト3件も成功。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "46件のサイト内リンクを全体ビルドで確認し、ソート記事のリンクを修正。追加した大学資料はHTTP 200。13版をEdgeで描画。"
+        }
+      },
+      "summary": "確率上界と期待時間の前提を修正。重複値に対応する乱択ソートに変更し、ドイツ語版の内容を原文に揃えた。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/monte-carlo-and-las-vegas-algorithms/index.ru.md": {
+      "source": "post/monte-carlo-and-las-vegas-algorithms/index.md",
+      "sourceHash": "edb5c35c21d4f4bcb285bf36a64678aa98b0e4ac06a97960daf6fdd0e4ff9f5b",
+      "translationHash": "2822861f4b48565565d05fdbfb769643e724fee0ed745dc7c3dbe54fa2917fe0",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の主要な説明と例を照合。ドイツ語版の異なる例を原文の構成に合わせて修正。全翻訳の文章を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "モンテカルロ、ラスベガス、期待時間、独立試行、誤判定と近似誤差を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "固定した奇合成数に対するMiller–Rabinの4^(−k)上界を明記。通過後の合成数の確率との混同を修正。乱択ソートの重複値と期待計算量の前提を追加。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のπ推定と3分割の反復型クイックソートを実行。空入力、重複、整列済み入力を検査。Miller–Rabinの別テスト3件も成功。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "46件のサイト内リンクを全体ビルドで確認し、ソート記事のリンクを修正。追加した大学資料はHTTP 200。13版をEdgeで描画。"
+        }
+      },
+      "summary": "確率上界と期待時間の前提を修正。重複値に対応する乱択ソートに変更し、ドイツ語版の内容を原文に揃えた。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/monte-carlo-and-las-vegas-algorithms/index.zh-cn.md": {
+      "source": "post/monte-carlo-and-las-vegas-algorithms/index.md",
+      "sourceHash": "edb5c35c21d4f4bcb285bf36a64678aa98b0e4ac06a97960daf6fdd0e4ff9f5b",
+      "translationHash": "71aaf86a9702f34d672d648278bdec31b858bfe5b4aced3efc96df0bd6de3010",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の主要な説明と例を照合。ドイツ語版の異なる例を原文の構成に合わせて修正。全翻訳の文章を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "モンテカルロ、ラスベガス、期待時間、独立試行、誤判定と近似誤差を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "固定した奇合成数に対するMiller–Rabinの4^(−k)上界を明記。通過後の合成数の確率との混同を修正。乱択ソートの重複値と期待計算量の前提を追加。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のπ推定と3分割の反復型クイックソートを実行。空入力、重複、整列済み入力を検査。Miller–Rabinの別テスト3件も成功。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "46件のサイト内リンクを全体ビルドで確認し、ソート記事のリンクを修正。追加した大学資料はHTTP 200。13版をEdgeで描画。"
+        }
+      },
+      "summary": "確率上界と期待時間の前提を修正。重複値に対応する乱択ソートに変更し、ドイツ語版の内容を原文に揃えた。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/monte-carlo-and-las-vegas-algorithms/index.zh-tw.md": {
+      "source": "post/monte-carlo-and-las-vegas-algorithms/index.md",
+      "sourceHash": "edb5c35c21d4f4bcb285bf36a64678aa98b0e4ac06a97960daf6fdd0e4ff9f5b",
+      "translationHash": "bfdef31a844c91c2e741d7c964aaadd54c3d118d3aa25a8f28344ea7a55f8008",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の主要な説明と例を照合。ドイツ語版の異なる例を原文の構成に合わせて修正。全翻訳の文章を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "モンテカルロ、ラスベガス、期待時間、独立試行、誤判定と近似誤差を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "固定した奇合成数に対するMiller–Rabinの4^(−k)上界を明記。通過後の合成数の確率との混同を修正。乱択ソートの重複値と期待計算量の前提を追加。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のπ推定と3分割の反復型クイックソートを実行。空入力、重複、整列済み入力を検査。Miller–Rabinの別テスト3件も成功。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "46件のサイト内リンクを全体ビルドで確認し、ソート記事のリンクを修正。追加した大学資料はHTTP 200。13版をEdgeで描画。"
+        }
+      },
+      "summary": "確率上界と期待時間の前提を修正。重複値に対応する乱択ソートに変更し、ドイツ語版の内容を原文に揃えた。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    }
+  }
+}

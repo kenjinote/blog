@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-georg-wilhelm-friedrich-hegel/index.es.md": {
+      "source": "post/biography-georg-wilhelm-friedrich-hegel/index.md",
+      "sourceHash": "78fa992a54ad8ff40415afd30c066424cfce85ba19e87759293cb0918fafaecf",
+      "translationHash": "1197709d15847b29ac3dac1d0360d8c4616289253f46ecb66786b20716c9820f",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full translation against the Japanese source: life chronology and works; dialectic as immanent development rather than a fixed thesis-antithesis-synthesis recipe; the dual sense of aufheben; the scope and interpretive plurality of Geist and Absolute Spirit; and qualified accounts of followers and Marx."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked proper names, German Idealism, Phenomenology of Spirit, Science of Logic, Philosophy of Right, dialectic, aufheben, Geist, Absolute Spirit, right/left Hegelians, and historical materialism."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations or calculations. Checked biographical dates and publication years as numerical claims."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code occurs. Compared both Mermaid diagrams, all labels and edges with the article argument; visual rendering was not separately inspected."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified the three bibliography URLs match the Japanese source and appear once in each of all thirteen editions: https://plato.stanford.edu/entries/hegel/, https://plato.stanford.edu/entries/hegel-dialectics/, https://plato.stanford.edu/entries/marx/. Persistent live availability was not tested."
+        }
+      },
+      "summary": "Reviewed the full translation against the revised Japanese source, corrected the textbook dialectic formula, and aligned biography, technical terms, interpretive nuance, diagrams, and references.",
+      "limitations": [
+        "Reviewer is AI; independent native-speaker proofreading is not claimed.",
+        "This review applies only to the exact source and translation SHA-256 hashes recorded here.",
+        "The two Mermaid source diagrams were checked, but rendered appearance was not inspected visually.",
+        "Hugo staged render and public-page verification remain pending.",
+        "Bibliography URL parity was checked; persistent live HTTP availability was not established."
+      ]
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/alfred-adler-individual-psychology-teleology/index.zh-tw.md": {
+      "source": "post/alfred-adler-individual-psychology-teleology/index.md",
+      "sourceHash": "cc9ef755ac449833603ef374d85e49f69d520d5a91a8b2b7bd89f1c027aed092",
+      "translationHash": "e2a0ab5d9886dcbb6943984a813e9628015817d7ff33ac55a9076588ee239642",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "逐節對照繁體中文版與日文原文，並檢查術語、數字、圖表及結論；未發現可確認的翻譯錯誤。",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "核對序論、10個主章節及全部小節、歷史敘述、案例、概念與結論。確認因果論/目的論、自卑感/自卑情結、生活型態、共同體感覺、人生課題、課題分離、鼓勵、家庭星座、諮商流程及CBT等內容。重新整理為條列的段落依上下文核對；100分、30多所兒童諮商所、80%完成度等例子保留原意。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "檢查個體心理學、目的論/原因論、器官劣等性、自卑感/自卑情結、追求優越、生活型態、共同體感覺、人生課題、課題分離、鼓勵、早期回憶、家庭星座及重新定向等詞彙的一致性。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "原文與譯文都沒有方程式或數學模型。核對日期、年齡和數量例子：1870年出生、1907年器官劣等性研究、1902/1910/1911/1912年時間線、100分、30多所機構及80%例子，未發現數值改變。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "4個Mermaid圖的節點和連線結構與原文相符（7/4、6/4、6/6、4/2）。核對8個文字圖表的內容和順序；第4與第9圖的額外行是繁體中文表述換行，並非多出或缺少資料。沒有可執行程式碼。"
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "日文原文與繁體中文版都沒有可比較的超連結目標或參考文獻章節。"
+        }
+      },
+      "limitations": [
+        "由Codex進行AI校閱，未經人工或繁體中文母語者認證。",
+        "原文包含未附引文的歷史、心理學及科學主張；本次只核對譯文忠實度，未獨立查證主張本身。",
+        "尚未公開部署或進行發布後檢查；本文另有7種未校閱譯文，網站其餘待校閱清單亦未完成。"
+      ]
+    }
+  }
+}

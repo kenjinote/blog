@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/paradox-ship-of-theseus/index.ar.md": {
+      "source": "post/paradox-ship-of-theseus/index.md",
+      "sourceHash": "991eb95600ba04bcfa4bac10490568c0bbf4adff29a154526db4dba70742c78c",
+      "translationHash": "7f2b71513a164b57b083e8031c9cd2a981824dcf4c01ea15bc04524f3b5ce049",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳でプルタルコスの記述、ホッブズの再構築、ロック、伊勢神宮の例と結論を照合。引用を要約として明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "同一性、時空間的連続性、心理的連続性、意識の各概念を照合。複数の哲学的立場を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "同一性の推移律を用いる条件を確認。両方を選べないことから一方を必ず選ぶという推論を修正。数式なし。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版のMermaid 2図をEdgeで確認し、図間のノードID衝突を修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "プルタルコスの英訳、Stanfordの人格と同一性の解説、伊勢神宮の儀礼資料を確認。関連する出典を13版に追加。"
+        }
+      },
+      "summary": "細胞の一律な7〜10年更新説を修正。ロックと同一性の議論を限定し、式年遷宮の中断と複数の回答を明記。出典と図のIDを整備。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    },
+    "post/paradox-ship-of-theseus/index.de.md": {
+      "source": "post/paradox-ship-of-theseus/index.md",
+      "sourceHash": "991eb95600ba04bcfa4bac10490568c0bbf4adff29a154526db4dba70742c78c",
+      "translationHash": "3f3db8eede1cf4505d3239c1f5977df9e69ebeee4276b3e214f089be40565183",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳でプルタルコスの記述、ホッブズの再構築、ロック、伊勢神宮の例と結論を照合。引用を要約として明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "同一性、時空間的連続性、心理的連続性、意識の各概念を照合。複数の哲学的立場を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "同一性の推移律を用いる条件を確認。両方を選べないことから一方を必ず選ぶという推論を修正。数式なし。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版のMermaid 2図をEdgeで確認し、図間のノードID衝突を修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "プルタルコスの英訳、Stanfordの人格と同一性の解説、伊勢神宮の儀礼資料を確認。関連する出典を13版に追加。"
+        }
+      },
+      "summary": "細胞の一律な7〜10年更新説を修正。ロックと同一性の議論を限定し、式年遷宮の中断と複数の回答を明記。出典と図のIDを整備。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    },
+    "post/paradox-ship-of-theseus/index.en.md": {
+      "source": "post/paradox-ship-of-theseus/index.md",
+      "sourceHash": "991eb95600ba04bcfa4bac10490568c0bbf4adff29a154526db4dba70742c78c",
+      "translationHash": "62227cca1743c644e10693315f871d232c4bcbdac9025693641f42a04eae124a",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳でプルタルコスの記述、ホッブズの再構築、ロック、伊勢神宮の例と結論を照合。引用を要約として明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "同一性、時空間的連続性、心理的連続性、意識の各概念を照合。複数の哲学的立場を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "同一性の推移律を用いる条件を確認。両方を選べないことから一方を必ず選ぶという推論を修正。数式なし。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版のMermaid 2図をEdgeで確認し、図間のノードID衝突を修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "プルタルコスの英訳、Stanfordの人格と同一性の解説、伊勢神宮の儀礼資料を確認。関連する出典を13版に追加。"
+        }
+      },
+      "summary": "細胞の一律な7〜10年更新説を修正。ロックと同一性の議論を限定し、式年遷宮の中断と複数の回答を明記。出典と図のIDを整備。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    },
+    "post/paradox-ship-of-theseus/index.es.md": {
+      "source": "post/paradox-ship-of-theseus/index.md",
+      "sourceHash": "991eb95600ba04bcfa4bac10490568c0bbf4adff29a154526db4dba70742c78c",
+      "translationHash": "3a05fef3e5164fb5014cbf0de5fda6a0ea5c6bb9caf5115c1d51decb235e7c06",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳でプルタルコスの記述、ホッブズの再構築、ロック、伊勢神宮の例と結論を照合。引用を要約として明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "同一性、時空間的連続性、心理的連続性、意識の各概念を照合。複数の哲学的立場を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "同一性の推移律を用いる条件を確認。両方を選べないことから一方を必ず選ぶという推論を修正。数式なし。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版のMermaid 2図をEdgeで確認し、図間のノードID衝突を修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "プルタルコスの英訳、Stanfordの人格と同一性の解説、伊勢神宮の儀礼資料を確認。関連する出典を13版に追加。"
+        }
+      },
+      "summary": "細胞の一律な7〜10年更新説を修正。ロックと同一性の議論を限定し、式年遷宮の中断と複数の回答を明記。出典と図のIDを整備。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    },
+    "post/paradox-ship-of-theseus/index.fr.md": {
+      "source": "post/paradox-ship-of-theseus/index.md",
+      "sourceHash": "991eb95600ba04bcfa4bac10490568c0bbf4adff29a154526db4dba70742c78c",
+      "translationHash": "26a478227e9055119d0616c3011a026068236ed331f20788c37d611fd14083da",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳でプルタルコスの記述、ホッブズの再構築、ロック、伊勢神宮の例と結論を照合。引用を要約として明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "同一性、時空間的連続性、心理的連続性、意識の各概念を照合。複数の哲学的立場を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "同一性の推移律を用いる条件を確認。両方を選べないことから一方を必ず選ぶという推論を修正。数式なし。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版のMermaid 2図をEdgeで確認し、図間のノードID衝突を修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "プルタルコスの英訳、Stanfordの人格と同一性の解説、伊勢神宮の儀礼資料を確認。関連する出典を13版に追加。"
+        }
+      },
+      "summary": "細胞の一律な7〜10年更新説を修正。ロックと同一性の議論を限定し、式年遷宮の中断と複数の回答を明記。出典と図のIDを整備。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    },
+    "post/paradox-ship-of-theseus/index.hi.md": {
+      "source": "post/paradox-ship-of-theseus/index.md",
+      "sourceHash": "991eb95600ba04bcfa4bac10490568c0bbf4adff29a154526db4dba70742c78c",
+      "translationHash": "735d4a44f7d3227fbe1fcf252053908ae4198bdf5d4687b42a36a5152b8b939b",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳でプルタルコスの記述、ホッブズの再構築、ロック、伊勢神宮の例と結論を照合。引用を要約として明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "同一性、時空間的連続性、心理的連続性、意識の各概念を照合。複数の哲学的立場を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "同一性の推移律を用いる条件を確認。両方を選べないことから一方を必ず選ぶという推論を修正。数式なし。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版のMermaid 2図をEdgeで確認し、図間のノードID衝突を修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "プルタルコスの英訳、Stanfordの人格と同一性の解説、伊勢神宮の儀礼資料を確認。関連する出典を13版に追加。"
+        }
+      },
+      "summary": "細胞の一律な7〜10年更新説を修正。ロックと同一性の議論を限定し、式年遷宮の中断と複数の回答を明記。出典と図のIDを整備。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    },
+    "post/paradox-ship-of-theseus/index.id.md": {
+      "source": "post/paradox-ship-of-theseus/index.md",
+      "sourceHash": "991eb95600ba04bcfa4bac10490568c0bbf4adff29a154526db4dba70742c78c",
+      "translationHash": "392e21a9025fcd6b54b44617a0098b706e981aa9c4ae2acb7439c1fa3d8c63e6",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳でプルタルコスの記述、ホッブズの再構築、ロック、伊勢神宮の例と結論を照合。引用を要約として明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "同一性、時空間的連続性、心理的連続性、意識の各概念を照合。複数の哲学的立場を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "同一性の推移律を用いる条件を確認。両方を選べないことから一方を必ず選ぶという推論を修正。数式なし。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版のMermaid 2図をEdgeで確認し、図間のノードID衝突を修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "プルタルコスの英訳、Stanfordの人格と同一性の解説、伊勢神宮の儀礼資料を確認。関連する出典を13版に追加。"
+        }
+      },
+      "summary": "細胞の一律な7〜10年更新説を修正。ロックと同一性の議論を限定し、式年遷宮の中断と複数の回答を明記。出典と図のIDを整備。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    },
+    "post/paradox-ship-of-theseus/index.ko.md": {
+      "source": "post/paradox-ship-of-theseus/index.md",
+      "sourceHash": "991eb95600ba04bcfa4bac10490568c0bbf4adff29a154526db4dba70742c78c",
+      "translationHash": "753301ffb95febc44f9441296bb83e05c7c24b5238e7e9fdf8440d10564e52f3",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳でプルタルコスの記述、ホッブズの再構築、ロック、伊勢神宮の例と結論を照合。引用を要約として明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "同一性、時空間的連続性、心理的連続性、意識の各概念を照合。複数の哲学的立場を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "同一性の推移律を用いる条件を確認。両方を選べないことから一方を必ず選ぶという推論を修正。数式なし。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版のMermaid 2図をEdgeで確認し、図間のノードID衝突を修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "プルタルコスの英訳、Stanfordの人格と同一性の解説、伊勢神宮の儀礼資料を確認。関連する出典を13版に追加。"
+        }
+      },
+      "summary": "細胞の一律な7〜10年更新説を修正。ロックと同一性の議論を限定し、式年遷宮の中断と複数の回答を明記。出典と図のIDを整備。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    },
+    "post/paradox-ship-of-theseus/index.pt.md": {
+      "source": "post/paradox-ship-of-theseus/index.md",
+      "sourceHash": "991eb95600ba04bcfa4bac10490568c0bbf4adff29a154526db4dba70742c78c",
+      "translationHash": "56b8d38e651a22d481c8e125bfc43adcd31c907d8c4767cdd145019988a72bb5",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳でプルタルコスの記述、ホッブズの再構築、ロック、伊勢神宮の例と結論を照合。引用を要約として明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "同一性、時空間的連続性、心理的連続性、意識の各概念を照合。複数の哲学的立場を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "同一性の推移律を用いる条件を確認。両方を選べないことから一方を必ず選ぶという推論を修正。数式なし。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版のMermaid 2図をEdgeで確認し、図間のノードID衝突を修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "プルタルコスの英訳、Stanfordの人格と同一性の解説、伊勢神宮の儀礼資料を確認。関連する出典を13版に追加。"
+        }
+      },
+      "summary": "細胞の一律な7〜10年更新説を修正。ロックと同一性の議論を限定し、式年遷宮の中断と複数の回答を明記。出典と図のIDを整備。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    },
+    "post/paradox-ship-of-theseus/index.ru.md": {
+      "source": "post/paradox-ship-of-theseus/index.md",
+      "sourceHash": "991eb95600ba04bcfa4bac10490568c0bbf4adff29a154526db4dba70742c78c",
+      "translationHash": "55ec5a33d87ffb722db4594ba0324fae5e6bb51716e977532c72c19ddd8eeb24",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳でプルタルコスの記述、ホッブズの再構築、ロック、伊勢神宮の例と結論を照合。引用を要約として明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "同一性、時空間的連続性、心理的連続性、意識の各概念を照合。複数の哲学的立場を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "同一性の推移律を用いる条件を確認。両方を選べないことから一方を必ず選ぶという推論を修正。数式なし。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版のMermaid 2図をEdgeで確認し、図間のノードID衝突を修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "プルタルコスの英訳、Stanfordの人格と同一性の解説、伊勢神宮の儀礼資料を確認。関連する出典を13版に追加。"
+        }
+      },
+      "summary": "細胞の一律な7〜10年更新説を修正。ロックと同一性の議論を限定し、式年遷宮の中断と複数の回答を明記。出典と図のIDを整備。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    },
+    "post/paradox-ship-of-theseus/index.zh-cn.md": {
+      "source": "post/paradox-ship-of-theseus/index.md",
+      "sourceHash": "991eb95600ba04bcfa4bac10490568c0bbf4adff29a154526db4dba70742c78c",
+      "translationHash": "8f51133a7a65afc0517051452c250accda5d6fd538bb7bb415ff29f97c99e057",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳でプルタルコスの記述、ホッブズの再構築、ロック、伊勢神宮の例と結論を照合。引用を要約として明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "同一性、時空間的連続性、心理的連続性、意識の各概念を照合。複数の哲学的立場を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "同一性の推移律を用いる条件を確認。両方を選べないことから一方を必ず選ぶという推論を修正。数式なし。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版のMermaid 2図をEdgeで確認し、図間のノードID衝突を修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "プルタルコスの英訳、Stanfordの人格と同一性の解説、伊勢神宮の儀礼資料を確認。関連する出典を13版に追加。"
+        }
+      },
+      "summary": "細胞の一律な7〜10年更新説を修正。ロックと同一性の議論を限定し、式年遷宮の中断と複数の回答を明記。出典と図のIDを整備。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    },
+    "post/paradox-ship-of-theseus/index.zh-tw.md": {
+      "source": "post/paradox-ship-of-theseus/index.md",
+      "sourceHash": "991eb95600ba04bcfa4bac10490568c0bbf4adff29a154526db4dba70742c78c",
+      "translationHash": "285a8543c0a5d4f279dcade135e84fa58e4c1362359cd8c604485883d41a47d6",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳でプルタルコスの記述、ホッブズの再構築、ロック、伊勢神宮の例と結論を照合。引用を要約として明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "同一性、時空間的連続性、心理的連続性、意識の各概念を照合。複数の哲学的立場を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "同一性の推移律を用いる条件を確認。両方を選べないことから一方を必ず選ぶという推論を修正。数式なし。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版のMermaid 2図をEdgeで確認し、図間のノードID衝突を修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "プルタルコスの英訳、Stanfordの人格と同一性の解説、伊勢神宮の儀礼資料を確認。関連する出典を13版に追加。"
+        }
+      },
+      "summary": "細胞の一律な7〜10年更新説を修正。ロックと同一性の議論を限定し、式年遷宮の中断と複数の回答を明記。出典と図のIDを整備。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    }
+  }
+}

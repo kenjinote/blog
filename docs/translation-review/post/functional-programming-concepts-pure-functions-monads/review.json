@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/functional-programming-concepts-pure-functions-monads/index.ar.md": {
+      "source": "post/functional-programming-concepts-pure-functions-monads/index.md",
+      "sourceHash": "d2f4bf5907e4604ca81df469fd92118541d72209bd4e7e8cc062927cdf2cd5c7",
+      "translationHash": "7100bd9bbb37be840a9fb32d8ace0bed70f2e8013ea235b184cd0732cf635e82",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で純粋関数、不変性、Maybeの説明を照合。共有状態の競合に関する断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Haskellの型クラス、bind、pure、MaybeをHaskell 2010とGHC資料で照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "bindの型の括弧を修正し、モナド則の式を照合。日本語原文の壊れた数式も修復。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "コード囲みを修復。13版のJavaScriptとPython例を実行。Haskell例は型と結果を手動照合。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "関連2記事の翻訳ファイルの存在を確認し、Haskell公式資料へのリンクを追加。"
+        }
+      },
+      "summary": "日本語のコードと数式の破損を修復し、全版のモナドの型と並行処理の説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "GHCは環境にないためHaskell例は実行未確認。13版の図と数式はEdgeで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/functional-programming-concepts-pure-functions-monads/index.de.md": {
+      "source": "post/functional-programming-concepts-pure-functions-monads/index.md",
+      "sourceHash": "d2f4bf5907e4604ca81df469fd92118541d72209bd4e7e8cc062927cdf2cd5c7",
+      "translationHash": "7f4c7fad02e5a74f6d2a3bfe2214cc4194fdca0f96b51432e896ed3adacb6922",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で純粋関数、不変性、Maybeの説明を照合。共有状態の競合に関する断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Haskellの型クラス、bind、pure、MaybeをHaskell 2010とGHC資料で照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "bindの型の括弧を修正し、モナド則の式を照合。日本語原文の壊れた数式も修復。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "コード囲みを修復。13版のJavaScriptとPython例を実行。Haskell例は型と結果を手動照合。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "関連2記事の翻訳ファイルの存在を確認し、Haskell公式資料へのリンクを追加。"
+        }
+      },
+      "summary": "日本語のコードと数式の破損を修復し、全版のモナドの型と並行処理の説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "GHCは環境にないためHaskell例は実行未確認。13版の図と数式はEdgeで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/functional-programming-concepts-pure-functions-monads/index.en.md": {
+      "source": "post/functional-programming-concepts-pure-functions-monads/index.md",
+      "sourceHash": "d2f4bf5907e4604ca81df469fd92118541d72209bd4e7e8cc062927cdf2cd5c7",
+      "translationHash": "a089b7af0ea53e728d2dcba855cf26be096107e9c814738508dd76348da77be5",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で純粋関数、不変性、Maybeの説明を照合。共有状態の競合に関する断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Haskellの型クラス、bind、pure、MaybeをHaskell 2010とGHC資料で照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "bindの型の括弧を修正し、モナド則の式を照合。日本語原文の壊れた数式も修復。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "コード囲みを修復。13版のJavaScriptとPython例を実行。Haskell例は型と結果を手動照合。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "関連2記事の翻訳ファイルの存在を確認し、Haskell公式資料へのリンクを追加。"
+        }
+      },
+      "summary": "日本語のコードと数式の破損を修復し、全版のモナドの型と並行処理の説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "GHCは環境にないためHaskell例は実行未確認。13版の図と数式はEdgeで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/functional-programming-concepts-pure-functions-monads/index.es.md": {
+      "source": "post/functional-programming-concepts-pure-functions-monads/index.md",
+      "sourceHash": "d2f4bf5907e4604ca81df469fd92118541d72209bd4e7e8cc062927cdf2cd5c7",
+      "translationHash": "7b3f217eb5f413837460defb738a553f120c9619fe4e7d604aa952026b3a39d2",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で純粋関数、不変性、Maybeの説明を照合。共有状態の競合に関する断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Haskellの型クラス、bind、pure、MaybeをHaskell 2010とGHC資料で照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "bindの型の括弧を修正し、モナド則の式を照合。日本語原文の壊れた数式も修復。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "コード囲みを修復。13版のJavaScriptとPython例を実行。Haskell例は型と結果を手動照合。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "関連2記事の翻訳ファイルの存在を確認し、Haskell公式資料へのリンクを追加。"
+        }
+      },
+      "summary": "日本語のコードと数式の破損を修復し、全版のモナドの型と並行処理の説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "GHCは環境にないためHaskell例は実行未確認。13版の図と数式はEdgeで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/functional-programming-concepts-pure-functions-monads/index.fr.md": {
+      "source": "post/functional-programming-concepts-pure-functions-monads/index.md",
+      "sourceHash": "d2f4bf5907e4604ca81df469fd92118541d72209bd4e7e8cc062927cdf2cd5c7",
+      "translationHash": "b5c26195eb31558ba5c76e7b654aaec8560c16c65ee64ceb17084da458c5a1d8",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で純粋関数、不変性、Maybeの説明を照合。共有状態の競合に関する断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Haskellの型クラス、bind、pure、MaybeをHaskell 2010とGHC資料で照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "bindの型の括弧を修正し、モナド則の式を照合。日本語原文の壊れた数式も修復。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "コード囲みを修復。13版のJavaScriptとPython例を実行。Haskell例は型と結果を手動照合。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "関連2記事の翻訳ファイルの存在を確認し、Haskell公式資料へのリンクを追加。"
+        }
+      },
+      "summary": "日本語のコードと数式の破損を修復し、全版のモナドの型と並行処理の説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "GHCは環境にないためHaskell例は実行未確認。13版の図と数式はEdgeで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/functional-programming-concepts-pure-functions-monads/index.hi.md": {
+      "source": "post/functional-programming-concepts-pure-functions-monads/index.md",
+      "sourceHash": "d2f4bf5907e4604ca81df469fd92118541d72209bd4e7e8cc062927cdf2cd5c7",
+      "translationHash": "96d6acbdce28fb1c10bb1ad45bd10e7cb4015a4469d78a76d3c495a789278ffc",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で純粋関数、不変性、Maybeの説明を照合。共有状態の競合に関する断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Haskellの型クラス、bind、pure、MaybeをHaskell 2010とGHC資料で照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "bindの型の括弧を修正し、モナド則の式を照合。日本語原文の壊れた数式も修復。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "コード囲みを修復。13版のJavaScriptとPython例を実行。Haskell例は型と結果を手動照合。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "関連2記事の翻訳ファイルの存在を確認し、Haskell公式資料へのリンクを追加。"
+        }
+      },
+      "summary": "日本語のコードと数式の破損を修復し、全版のモナドの型と並行処理の説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "GHCは環境にないためHaskell例は実行未確認。13版の図と数式はEdgeで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/functional-programming-concepts-pure-functions-monads/index.id.md": {
+      "source": "post/functional-programming-concepts-pure-functions-monads/index.md",
+      "sourceHash": "d2f4bf5907e4604ca81df469fd92118541d72209bd4e7e8cc062927cdf2cd5c7",
+      "translationHash": "75b5c84f9ffdd65af04113b73524a682d1fe1bcfce4120857fec258054a4b577",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で純粋関数、不変性、Maybeの説明を照合。共有状態の競合に関する断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Haskellの型クラス、bind、pure、MaybeをHaskell 2010とGHC資料で照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "bindの型の括弧を修正し、モナド則の式を照合。日本語原文の壊れた数式も修復。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "コード囲みを修復。13版のJavaScriptとPython例を実行。Haskell例は型と結果を手動照合。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "関連2記事の翻訳ファイルの存在を確認し、Haskell公式資料へのリンクを追加。"
+        }
+      },
+      "summary": "日本語のコードと数式の破損を修復し、全版のモナドの型と並行処理の説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "GHCは環境にないためHaskell例は実行未確認。13版の図と数式はEdgeで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/functional-programming-concepts-pure-functions-monads/index.ko.md": {
+      "source": "post/functional-programming-concepts-pure-functions-monads/index.md",
+      "sourceHash": "d2f4bf5907e4604ca81df469fd92118541d72209bd4e7e8cc062927cdf2cd5c7",
+      "translationHash": "78b101d3a5714775f3bb932cb980019959aa6dc8f900a5e47b4eb23ee70fa6b5",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で純粋関数、不変性、Maybeの説明を照合。共有状態の競合に関する断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Haskellの型クラス、bind、pure、MaybeをHaskell 2010とGHC資料で照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "bindの型の括弧を修正し、モナド則の式を照合。日本語原文の壊れた数式も修復。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "コード囲みを修復。13版のJavaScriptとPython例を実行。Haskell例は型と結果を手動照合。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "関連2記事の翻訳ファイルの存在を確認し、Haskell公式資料へのリンクを追加。"
+        }
+      },
+      "summary": "日本語のコードと数式の破損を修復し、全版のモナドの型と並行処理の説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "GHCは環境にないためHaskell例は実行未確認。13版の図と数式はEdgeで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/functional-programming-concepts-pure-functions-monads/index.pt.md": {
+      "source": "post/functional-programming-concepts-pure-functions-monads/index.md",
+      "sourceHash": "d2f4bf5907e4604ca81df469fd92118541d72209bd4e7e8cc062927cdf2cd5c7",
+      "translationHash": "d55dd8671d05fc119cc45b8149473ecdb465ba5fab920ef93b84253ade5795e9",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で純粋関数、不変性、Maybeの説明を照合。共有状態の競合に関する断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Haskellの型クラス、bind、pure、MaybeをHaskell 2010とGHC資料で照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "bindの型の括弧を修正し、モナド則の式を照合。日本語原文の壊れた数式も修復。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "コード囲みを修復。13版のJavaScriptとPython例を実行。Haskell例は型と結果を手動照合。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "関連2記事の翻訳ファイルの存在を確認し、Haskell公式資料へのリンクを追加。"
+        }
+      },
+      "summary": "日本語のコードと数式の破損を修復し、全版のモナドの型と並行処理の説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "GHCは環境にないためHaskell例は実行未確認。13版の図と数式はEdgeで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/functional-programming-concepts-pure-functions-monads/index.ru.md": {
+      "source": "post/functional-programming-concepts-pure-functions-monads/index.md",
+      "sourceHash": "d2f4bf5907e4604ca81df469fd92118541d72209bd4e7e8cc062927cdf2cd5c7",
+      "translationHash": "3ce83053e4e3f329bd01b2ee0d96f25fd0264df1640b65d62c9cd2db67d8fea3",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で純粋関数、不変性、Maybeの説明を照合。共有状態の競合に関する断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Haskellの型クラス、bind、pure、MaybeをHaskell 2010とGHC資料で照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "bindの型の括弧を修正し、モナド則の式を照合。日本語原文の壊れた数式も修復。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "コード囲みを修復。13版のJavaScriptとPython例を実行。Haskell例は型と結果を手動照合。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "関連2記事の翻訳ファイルの存在を確認し、Haskell公式資料へのリンクを追加。"
+        }
+      },
+      "summary": "日本語のコードと数式の破損を修復し、全版のモナドの型と並行処理の説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "GHCは環境にないためHaskell例は実行未確認。13版の図と数式はEdgeで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/functional-programming-concepts-pure-functions-monads/index.zh-cn.md": {
+      "source": "post/functional-programming-concepts-pure-functions-monads/index.md",
+      "sourceHash": "d2f4bf5907e4604ca81df469fd92118541d72209bd4e7e8cc062927cdf2cd5c7",
+      "translationHash": "23d535402566528d9aa21b3248d349c4105351a63dee7c7a783dc6739026c867",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で純粋関数、不変性、Maybeの説明を照合。共有状態の競合に関する断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Haskellの型クラス、bind、pure、MaybeをHaskell 2010とGHC資料で照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "bindの型の括弧を修正し、モナド則の式を照合。日本語原文の壊れた数式も修復。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "コード囲みを修復。13版のJavaScriptとPython例を実行。Haskell例は型と結果を手動照合。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "関連2記事の翻訳ファイルの存在を確認し、Haskell公式資料へのリンクを追加。"
+        }
+      },
+      "summary": "日本語のコードと数式の破損を修復し、全版のモナドの型と並行処理の説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "GHCは環境にないためHaskell例は実行未確認。13版の図と数式はEdgeで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/functional-programming-concepts-pure-functions-monads/index.zh-tw.md": {
+      "source": "post/functional-programming-concepts-pure-functions-monads/index.md",
+      "sourceHash": "d2f4bf5907e4604ca81df469fd92118541d72209bd4e7e8cc062927cdf2cd5c7",
+      "translationHash": "33a64582c0c5114b793d54b9c157c35a5435f2c9d65accde02a1d0f9b57f3c47",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で純粋関数、不変性、Maybeの説明を照合。共有状態の競合に関する断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Haskellの型クラス、bind、pure、MaybeをHaskell 2010とGHC資料で照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "bindの型の括弧を修正し、モナド則の式を照合。日本語原文の壊れた数式も修復。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "コード囲みを修復。13版のJavaScriptとPython例を実行。Haskell例は型と結果を手動照合。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "関連2記事の翻訳ファイルの存在を確認し、Haskell公式資料へのリンクを追加。"
+        }
+      },
+      "summary": "日本語のコードと数式の破損を修復し、全版のモナドの型と並行処理の説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "GHCは環境にないためHaskell例は実行未確認。13版の図と数式はEdgeで確認。公開後確認は未実施。"
+      ]
+    }
+  }
+}

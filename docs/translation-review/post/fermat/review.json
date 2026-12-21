@@ -1,0 +1,450 @@
+{
+  "version": 1,
+  "article": "post/fermat/index.md",
+  "scope": "Full-section AI audit of the current Japanese source and English translation, including title/introduction, all numbered sections and conclusion; exact source and translation hashes recorded. Other locales remain unreviewed.",
+  "reviews": {
+    "post/fermat/index.en.md": {
+      "reviewKind": "ai",
+      "source": "post/fermat/index.md",
+      "sourceHash": "a2ea3d05c609802db7ec7e0e5adeed76da2e9f27f4b1b277dc17ddd486c19e99",
+      "translationHash": "315ee8d81ec073d793f3637b859cb2f4ebbe933b5c5767dda1b6cbc2f5d773b9",
+      "reviewedAt": "2026-12-14",
+      "reviewer": "Codex (AI)",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete current Japanese source and English edition section by section. The overall meaning and scope align. Corrected source and translation to state Fermat’s birth-year uncertainty more carefully and to distinguish Wiles’s 1993 announcement, 1994 corrected proof, and 1995 publication. The source and English edition also now present the Pascal–Fermat correspondence as an important early contribution; Huygens’s 1657 systematic treatment is acknowledged."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked mathematical and historical terms including Fermat’s Little Theorem, probable-prime/compositeness test, Carmichael numbers, sum-of-two-squares representation, infinite descent, least-time principle, and Taniyama–Shimura terminology."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the displayed congruence and Last Theorem statement, examples for p=5, 13 and 29, Fermat-number values and Euler’s factorization 2^32+1=641×6700417. Clarified uniqueness up to order and positive-square convention, the Fermat test false-positive limitation, and the integer-sided right-triangle scope for the descent example."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code blocks; one Mermaid diagram is present. Its labels and mathematical attributions were text-checked. Diagram visual rendering/accessibility have not been reviewed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared source and English internal article destinations after locale-prefix normalization. Added the missing Pythagoras link in English; the additional Legendre link is appropriate to a named mathematician in the translation. Checked the /p/ links in both editions against repository content; all checked targets resolve. No external reference links occur. Generated-page click-through for every link remains unverified."
+        }
+      },
+      "summary": "The current Japanese source and this English translation were fully compared for meaning, terminology, math, diagram text, and internal links. Corrections to confirmed factual overstatements are present in both exact revisions. The revised probability-history passage was reconciled to the updated source.",
+      "limitations": [
+        "Proofreading was performed by Codex (AI); no native-language editor or subject-matter editor has approved the English text.",
+        "Visual inspection of the rendered English page and Mermaid accessibility review remain pending.",
+        "This record covers this locale only; the other localized editions have separate, current review records in this file.",
+        "Full-site build, publication and post-publication checks remain pending."
+      ]
+    },
+    "post/fermat/index.fr.md": {
+      "reviewKind": "ai",
+      "source": "post/fermat/index.md",
+      "sourceHash": "a2ea3d05c609802db7ec7e0e5adeed76da2e9f27f4b1b277dc17ddd486c19e99",
+      "translationHash": "4946d1c77c367a3221389743409400cf4bc635e69104b54e1462230f3410eba9",
+      "reviewedAt": "2026-12-14",
+      "reviewer": "Codex (AI)",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read and compared the complete current French translation against the Japanese source, section by section. Corrected a misplaced duplicated sum-of-squares paragraph that had replaced the optics section, aligned the probability-history claims, corrected the scope of the infinite-descent example, and repaired direct links to the two Fermat theorems."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked number theory, Fermat test, sums of two squares, infinite descent, problem of points (problème des partis), adequation, Fermat’s least-time principle, and the historical name of the Taniyama–Shimura conjecture. Changed “romances in the margins,” which misleadingly suggested fictional stories, to “dreams in the margins.”"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the displayed congruence and Last Theorem equation, examples, Fermat-number sequence and Euler factorization. Clarified the two-square uniqueness convention, Fermat-test limitation, and integer-sided right-triangle condition. No executable code appears."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code examples. The single Mermaid diagram’s French labels and named topics were compared with the source; visual rendering and accessibility remain unchecked."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared normalized internal destinations. Added direct French links for Fermat’s Little Theorem and Last Theorem; the additional Legendre link is appropriate to a named mathematician. Checked repository availability for linked article slugs. No external references occur; page click-through is not verified."
+        }
+      },
+      "summary": "Full French-edition comparison completed against the exact current Japanese source. The duplicated paragraph that displaced the optics content was corrected, along with confirmed meaning, terminology, scope and link defects.",
+      "limitations": [
+        "Review performed by Codex (AI); no native-language editor or mathematics historian has approved the French text.",
+        "Visual inspection of the rendered French page and Mermaid accessibility review remain pending.",
+        "This record covers this locale only; the other localized editions have separate, current review records in this file.",
+        "Full-site build, publication and post-publication checks remain pending."
+      ]
+    },
+    "post/fermat/index.de.md": {
+      "reviewKind": "ai",
+      "source": "post/fermat/index.md",
+      "sourceHash": "a2ea3d05c609802db7ec7e0e5adeed76da2e9f27f4b1b277dc17ddd486c19e99",
+      "translationHash": "d83cc0464e6729f3327e489b2f1a868e5962992b6c0450f90a67fe3a524299f2",
+      "reviewedAt": "2026-12-14",
+      "reviewer": "Codex (AI)",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the entire German edition with the current Japanese source section by section. Corrected the mistranslated title metaphor, a malformed sentence in section 1, overstatement of the Pascal–Fermat role, and an overclaim about Fermat’s optics principle leading to least action. Corrected a German statement whose area claim omitted the integer-side condition."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Zahlentheorie, Kleiner Satz von Fermat, Fermat-Test, Zwei-Quadrate-Satz, unendlicher Abstieg, Teilungsproblem, Adäqualität, Fermat-Prinzip and Taniyama–Shimura-Vermutung for alignment with the source. Replaced the duplicated biography links at the Little and Last Theorem headings with direct links to those articles."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the displayed congruence and Last Theorem equation, worked examples, Fermat-number values and Euler factorization. Clarified unique representation as positive-square pairs up to order; preserved the Fermat test caveat; and specified integer-sided right triangles for the descent example."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code blocks. The single Mermaid diagram’s German labels and topics were compared with the Japanese source; visual render/accessibility remains pending."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared normalized Markdown destination sets against the Japanese source. Added direct targets for Diophantus, Fermat’s Little Theorem, Fermat’s Last Theorem and Gauss. The remaining additional Legendre link corresponds to a mathematician named in the translation. All matched /p/ targets exist in the content repository. No external references; rendered-page click-through remains unchecked."
+        }
+      },
+      "summary": "Full German-edition comparison completed against the exact current Japanese source. Confirmed errors in title wording, one malformed sentence, theorem scope, probability history, and optics history were corrected; internal links to the key theorem articles were restored.",
+      "limitations": [
+        "Review performed by Codex (AI); no native-language editor or mathematics historian has approved the German text.",
+        "Visual inspection of the rendered German page and Mermaid accessibility review remain pending.",
+        "This record covers this locale only; the other localized editions have separate, current review records in this file.",
+        "Full-site build, publication and post-publication checks remain pending."
+      ]
+    },
+    "post/fermat/index.es.md": {
+      "reviewKind": "ai",
+      "source": "post/fermat/index.md",
+      "sourceHash": "a2ea3d05c609802db7ec7e0e5adeed76da2e9f27f4b1b277dc17ddd486c19e99",
+      "translationHash": "c516de2ba9c26936684bdd79c483595abc13d1d1154ae4bd24b87a131aa424ff",
+      "reviewedAt": "2026-12-14",
+      "reviewer": "Codex (AI)",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full Spanish translation with the current Japanese source section by section. Corrected the misleading title phrase “escribió romance” to a natural rendering about writing dreams in the margins, aligned the probability-history claims with the updated source, and clarified the historical relationship between Fermat’s optical principle and least action."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Spanish terminology for the Little Theorem, primality test, sum-of-two-squares theorem, infinite descent, problem of points, probability theory, adigualdad, principle of least time, and Last Theorem. Restored direct Spanish links to the two Fermat theorem pages."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the displayed congruence and Last Theorem equation, examples, Fermat-number sequence and Euler factorization. Clarified uniqueness of positive-square representations up to order, the Fermat test’s false-positive limitation, and the integer-sided condition for the right-triangle descent example."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code examples. Text of the only Mermaid diagram was compared against the source; visual rendering and accessibility review remain pending."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared normalized destination sets with the Japanese source. Added direct links for Fermat’s Little Theorem and Last Theorem; an extra Legendre link matches a mathematician named in the Spanish text. Checked repository availability for linked /p/ article slugs. No external reference links occur; rendered page click-through is not verified."
+        }
+      },
+      "summary": "Full Spanish-edition comparison completed against the exact current Japanese source. Confirmed title/terminology, mathematical scope, probability-history and optics-history issues were corrected; direct theorem links were added.",
+      "limitations": [
+        "Review performed by Codex (AI); no native-language editor or mathematics historian has approved the Spanish text.",
+        "Visual inspection of the rendered Spanish page and Mermaid accessibility review remain pending.",
+        "This record covers this locale only; the other localized editions have separate, current review records in this file.",
+        "Full-site build, publication and post-publication checks remain pending."
+      ]
+    },
+    "post/fermat/index.ar.md": {
+      "reviewKind": "ai",
+      "source": "post/fermat/index.md",
+      "sourceHash": "a2ea3d05c609802db7ec7e0e5adeed76da2e9f27f4b1b277dc17ddd486c19e99",
+      "translationHash": "2adcf8ae95cd9fa8459612c72235448697a38aabe048b0a92215c9d575f0c62e",
+      "reviewedAt": "2026-12-14",
+      "reviewer": "Codex (AI)",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the entire Arabic translation with the current Japanese source section by section. Corrected the title’s misleading literal use of “romance,” the scope of the infinite-descent example, the probability-history framing, and the claimed direct connection between Fermat’s optical principle and least action."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Arabic terms for the Little Theorem, primality testing, sum of two squares, infinite descent, problem of points, probability theory, Adequality, principle of least time and Last Theorem. Corrected the Mermaid label for primality testing and clarified “Prince of amateur mathematicians” in the title and conclusion."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the displayed congruence and Last Theorem equation, examples, Fermat-number sequence and Euler factorization. Clarified uniqueness for positive-square representations up to order, preserved the Fermat-test false-positive caveat, and specified integer-sided right triangles for the descent example."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code blocks. Text of the only Mermaid diagram was compared against the source; visual rendering and accessibility review remain pending."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared normalized internal destination sets with the Japanese source. Added missing direct links to Euler and Gauss; the Arabic edition now has the same 17 unique destinations as the source. No external reference links occur; rendered-page click-through remains unverified."
+        }
+      },
+      "summary": "Full Arabic-edition comparison completed against the exact current Japanese source. Corrected title/diagram terminology, mathematical scope, probability-history and optics-history overstatements, and added the two missing internal links.",
+      "limitations": [
+        "Review performed by Codex (AI); no native-language editor or mathematics historian has approved the Arabic text.",
+        "Visual inspection of the rendered Arabic page (including right-to-left behavior) and Mermaid accessibility review remain pending.",
+        "This record covers this locale only; the other localized editions have separate, current review records in this file.",
+        "Full-site build, publication and post-publication checks remain pending."
+      ]
+    },
+    "post/fermat/index.hi.md": {
+      "reviewKind": "ai",
+      "source": "post/fermat/index.md",
+      "sourceHash": "a2ea3d05c609802db7ec7e0e5adeed76da2e9f27f4b1b277dc17ddd486c19e99",
+      "translationHash": "72c15fc2d286287daf90afbe4b25723fd995b99f05d6f654aa3ac24f75031d43",
+      "reviewedAt": "2026-12-14",
+      "reviewer": "Codex (AI)",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full Hindi edition with the current Japanese source section by section. Corrected the title’s misleading literal rendering of “romance,” the example’s missing integer-side condition, the claim that the Pascal–Fermat correspondence alone gave birth to probability theory, and the direct causal claim from Fermat’s optics principle to least action."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Hindi terminology for the Little Theorem, primality test, sum-of-two-squares theorem, regular polygons, infinite descent, problem of points, probability theory, Adequality, Fermat’s principle, and Last Theorem. Clarified the regular-polygon label, linked Mersenne and Leibniz, and replaced the unrelated Pythagorean-proof link with the Pythagoras article."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the displayed congruence and Last Theorem equation, examples, Fermat-number sequence and Euler factorization. Clarified uniqueness for positive-square representations up to order, retained the Fermat-test false-positive caveat, and specified integer-sided right triangles in the descent example."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code examples. The single Mermaid diagram’s Hindi labels and topics were compared with the source; visual rendering and accessibility review remain pending."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared normalized internal destinations against the Japanese source. Added direct Hindi links for Fermat’s Little Theorem and Last Theorem, Mersenne and Leibniz; corrected the Pythagorean article target. The Hindi edition now matches the source’s 17 unique destinations, with no additional targets. No external references; rendered-page click-through remains unchecked."
+        }
+      },
+      "summary": "Full Hindi-edition comparison completed against the exact current Japanese source. Corrected title, mathematical scope, probability-history and optics-history claims, diagram terminology and link targets.",
+      "limitations": [
+        "Review performed by Codex (AI); no native-language editor or mathematics historian has approved the Hindi text.",
+        "Visual inspection of the rendered Hindi page and Mermaid accessibility review remain pending.",
+        "This record covers this locale only; the other localized editions have separate, current review records in this file.",
+        "Full-site build, publication and post-publication checks remain pending."
+      ]
+    },
+    "post/fermat/index.id.md": {
+      "reviewKind": "ai",
+      "source": "post/fermat/index.md",
+      "sourceHash": "a2ea3d05c609802db7ec7e0e5adeed76da2e9f27f4b1b277dc17ddd486c19e99",
+      "translationHash": "36370488d069dd0099897cd2af392f79399c2cb58919aefc0eb05802b9ed1269",
+      "reviewedAt": "2026-12-14",
+      "reviewer": "Codex (AI)",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full Indonesian edition with the current Japanese source section by section. Corrected the misleading literal “romance” metaphor in the title/conclusion, specified the integer-side condition for the descent example, revised the probability-history framing, and removed the direct-causation claim from optics to least action."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked terminology for Teorema Kecil Fermat, uji keprimaan, jumlah dua kuadrat, penurunan tak terhingga, masalah titik-titik, teori peluang, Adequality, prinsip Fermat and Teorema Terakhir Fermat. Replaced the title’s ambiguous “Pangeran Amatir” wording with “Pangeran Para Matematikawan Amatir.”"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the displayed congruence and Last Theorem equation, examples, Fermat-number values and Euler factorization. Clarified uniqueness of positive-square representations up to order, retained the Fermat-test false-positive caveat, and specified integer-sided right triangles for the descent example."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code examples. The single Mermaid diagram’s Indonesian labels and topics were compared with the source; visual rendering and accessibility review remain pending."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared normalized internal destination sets against the Japanese source. Indonesian includes the same 17 unique destinations; the additional Legendre link is appropriate to a named mathematician in the translation. No external references; rendered-page click-through remains unchecked."
+        }
+      },
+      "summary": "Full Indonesian-edition comparison completed against the exact current Japanese source. Corrected the title metaphor, mathematical example scope, probability-history and optics-history claims.",
+      "limitations": [
+        "Review performed by Codex (AI); no native-language editor or mathematics historian has approved the Indonesian text.",
+        "Visual inspection of the rendered Indonesian page and Mermaid accessibility review remain pending.",
+        "This record covers this locale only; the other localized editions have separate, current review records in this file.",
+        "Full-site build, publication and post-publication checks remain pending."
+      ]
+    },
+    "post/fermat/index.ko.md": {
+      "reviewKind": "ai",
+      "source": "post/fermat/index.md",
+      "sourceHash": "a2ea3d05c609802db7ec7e0e5adeed76da2e9f27f4b1b277dc17ddd486c19e99",
+      "translationHash": "bf5ea0d32b2578fbf98d88b4a18f9d514b0363f04bd4dbd7b96773a3e2c8338c",
+      "reviewedAt": "2026-12-14",
+      "reviewer": "Codex (AI)",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the entire ko edition against the complete current Japanese source, from title and introduction through all numbered sections, the Last Theorem narrative and conclusion. Corrected confirmed meaning and historical overstatements; title review included: Changed “romang” wording that could imply fictional romance to a clear reference to mathematical ideas in the margins."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the language-specific terms for Fermat’s Little Theorem and primality testing, sums of two squares, infinite descent, the problem of points, adequality, Fermat’s optical principle, and Taniyama–Shimura."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all three displayed equations, the congruence examples, Fermat-number values and Euler factorization, and the Last Theorem domain. Clarified two-square uniqueness up to order with positive integers, limited the descent example to integer-sided right triangles, and kept Fermat test false positives explicit."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code blocks. One Mermaid diagram is present; its labels were text-checked. Client-side diagram rendering and accessibility are not included in this review."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The normalized link destination sets match; no source destination is missing and no extra destination was found. Checked normalized internal article destinations against the Japanese edition and repository slugs. No external reference links appear; generated-page click-through remains unchecked."
+        }
+      },
+      "summary": "Full-scope AI comparison of the exact current Japanese source and ko translation completed. Confirmed translation issues were corrected before recording this exact revision.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native-language editor and subject-matter expert have not approved this text.",
+        "Rendered-page visual inspection, client-side MathJax/Mermaid behavior and accessibility remain pending.",
+        "This record covers this locale only; the other localized editions have separate, current review records in this file.",
+        "Full-site build, publication and post-publication checks remain pending."
+      ]
+    },
+    "post/fermat/index.pt.md": {
+      "reviewKind": "ai",
+      "source": "post/fermat/index.md",
+      "sourceHash": "a2ea3d05c609802db7ec7e0e5adeed76da2e9f27f4b1b277dc17ddd486c19e99",
+      "translationHash": "574489ef7eeca0e60060aa63715384f3656675f6a54b2cb45a513d2b84a9b742",
+      "reviewedAt": "2026-12-14",
+      "reviewer": "Codex (AI)",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the entire pt edition against the complete current Japanese source, from title and introduction through all numbered sections, the Last Theorem narrative and conclusion. Corrected confirmed meaning and historical overstatements; title review included: Replaced the title wording that implied Fermat wrote fiction with a description of an amateur mathematician and marginal notes."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the language-specific terms for Fermat’s Little Theorem and primality testing, sums of two squares, infinite descent, the problem of points, adequality, Fermat’s optical principle, and Taniyama–Shimura."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all three displayed equations, the congruence examples, Fermat-number values and Euler factorization, and the Last Theorem domain. Clarified two-square uniqueness up to order with positive integers, limited the descent example to integer-sided right triangles, and kept Fermat test false positives explicit."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code blocks. One Mermaid diagram is present; its labels were text-checked. Client-side diagram rendering and accessibility are not included in this review."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added the previously missing direct Fermat’s Little Theorem link. The extra Legendre destination is relevant to a mathematician named in the translation. Checked normalized internal article destinations against the Japanese edition and repository slugs. No external reference links appear; generated-page click-through remains unchecked."
+        }
+      },
+      "summary": "Full-scope AI comparison of the exact current Japanese source and pt translation completed. Confirmed translation issues were corrected before recording this exact revision.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native-language editor and subject-matter expert have not approved this text.",
+        "Rendered-page visual inspection, client-side MathJax/Mermaid behavior and accessibility remain pending.",
+        "This record covers this locale only; the other localized editions have separate, current review records in this file.",
+        "Full-site build, publication and post-publication checks remain pending."
+      ]
+    },
+    "post/fermat/index.zh-cn.md": {
+      "reviewKind": "ai",
+      "source": "post/fermat/index.md",
+      "sourceHash": "a2ea3d05c609802db7ec7e0e5adeed76da2e9f27f4b1b277dc17ddd486c19e99",
+      "translationHash": "11eb2a2d38714d46c28af1d874d808b3e9c9f478cd5ede13e9c262168012b09f",
+      "reviewedAt": "2026-12-14",
+      "reviewer": "Codex (AI)",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read and compared the complete zh-cn translation with the current Japanese source, including every section, examples and conclusion. Corrected confirmed claim-scope and historical overstatements. Changed wording that could imply Fermat wrote romantic fiction in the margins to a clear description of mathematical ideas left there."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked number-theory terms, Fermat test, sums of two squares, infinite descent, probability, adequality/calculus, optics and the Taniyama–Shimura conjecture in the target script."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked all displayed equations, Fermat’s Little Theorem conditions and examples, Fermat-number values/factorization, and the Last Theorem domain. Clarified positive-integer two-square uniqueness up to order and the integer-sided right-triangle condition."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code blocks. One Mermaid diagram is present and its text labels were checked; client-side rendering and accessibility were not reviewed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all normalized internal article destinations with the Japanese source. No source destination is missing. No extra destinations were found. Repository slugs were checked. No external reference links occur; generated-page click-through remains unchecked."
+        }
+      },
+      "summary": "Full-scope AI comparison of the exact Japanese source and zh-cn edition completed. Confirmed translation issues were corrected before this revision was registered.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native-language editor and subject-matter expert have not approved the translation.",
+        "Rendered-page visual inspection, MathJax/Mermaid behavior and accessibility remain pending.",
+        "This record covers this locale only; the other localized editions have separate, current review records in this file.",
+        "Full-site build, publication and post-publication checks remain pending."
+      ]
+    },
+    "post/fermat/index.zh-tw.md": {
+      "reviewKind": "ai",
+      "source": "post/fermat/index.md",
+      "sourceHash": "a2ea3d05c609802db7ec7e0e5adeed76da2e9f27f4b1b277dc17ddd486c19e99",
+      "translationHash": "3b60fa9d588f53ad7b51350edde4c75f0f8fc9be20f4acf19735beb5fdd61688",
+      "reviewedAt": "2026-12-14",
+      "reviewer": "Codex (AI)",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read and compared the complete zh-tw translation with the current Japanese source, including every section, examples and conclusion. Corrected confirmed claim-scope and historical overstatements. Changed wording that could imply Fermat wrote romantic fiction in the margins to a clear description of mathematical ideas left there."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked number-theory terms, Fermat test, sums of two squares, infinite descent, probability, adequality/calculus, optics and the Taniyama–Shimura conjecture in the target script."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked all displayed equations, Fermat’s Little Theorem conditions and examples, Fermat-number values/factorization, and the Last Theorem domain. Clarified positive-integer two-square uniqueness up to order and the integer-sided right-triangle condition."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code blocks. One Mermaid diagram is present and its text labels were checked; client-side rendering and accessibility were not reviewed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all normalized internal article destinations with the Japanese source. No source destination is missing. No extra destinations were found. Repository slugs were checked. No external reference links occur; generated-page click-through remains unchecked."
+        }
+      },
+      "summary": "Full-scope AI comparison of the exact Japanese source and zh-tw edition completed. Confirmed translation issues were corrected before this revision was registered.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native-language editor and subject-matter expert have not approved the translation.",
+        "Rendered-page visual inspection, MathJax/Mermaid behavior and accessibility remain pending.",
+        "This record covers this locale only; the other localized editions have separate, current review records in this file.",
+        "Full-site build, publication and post-publication checks remain pending."
+      ]
+    },
+    "post/fermat/index.ru.md": {
+      "reviewKind": "ai",
+      "source": "post/fermat/index.md",
+      "sourceHash": "a2ea3d05c609802db7ec7e0e5adeed76da2e9f27f4b1b277dc17ddd486c19e99",
+      "translationHash": "a3f8e08b46e0b55183563c3b75f44f0d264494f7e3e45d1170dcbb920ca86d45",
+      "reviewedAt": "2026-12-14",
+      "reviewer": "Codex (AI)",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the entire Russian edition against the current Japanese source section by section. Corrected the title’s mistranslation suggesting Fermat wrote fiction, historical overstatements in probability/calculus/optics, and the scope of the descent example."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Russian mathematical terms for Fermat’s theorems, sum of two squares, infinite descent, probability, adequality, differential calculus, stationary optical time and modular elliptic curves. Corrected an accidental Latin character in the Russian spelling of адекватность."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked all displayed equations and examples, Fermat-number values/factorization, and the Last Theorem domain. Clarified positive-integer sum-of-two-squares uniqueness up to order and that the descent example concerns integer-sided right triangles."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code blocks. One Mermaid diagram is present and its labels were text-checked. Rendered diagram/accessibility review remains pending."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Restored direct links missing from the source-parallel version for Mersenne, Pascal, Pythagoras, Taniyama and Shimura. Compared normalized destinations: no source destination remains missing. No extra destination remains. Repository slugs exist; generated-page click-through remains unchecked."
+        }
+      },
+      "summary": "Full-scope AI comparison of the exact current Japanese source and Russian edition completed. Confirmed content and internal-link defects were corrected before recording this revision.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native-language editor and subject-matter expert have not approved the translation.",
+        "Rendered-page visual inspection, MathJax/Mermaid rendering and accessibility remain pending.",
+        "Full-site build, publication and post-publication checks remain pending."
+      ]
+    }
+  }
+}

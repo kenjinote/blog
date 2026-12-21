@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/antarctica-ice-sheet-ecosystem-polar-exploration-climate-science/index.zh-tw.md": {
+      "source": "post/antarctica-ice-sheet-ecosystem-polar-exploration-climate-science/index.ja.md",
+      "sourceHash": "ed08cf1a246b66542ca45190fd87a095ea7e2c74d13b90c85487c59a3300fd39",
+      "translationHash": "ccb307d48bfed3cc80795ff248f52a1248a9229ec20e0cb46c39c866f4840102",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "已將完整簡體中文版轉為繁體中文，並依臺灣慣用字詞與術語校訂；全文與日文原文的九章、26個標題、8條展示公式及7幅圖一致。",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "逐章核對繁體稿的九章、26個標題、表格、數值和氣候情境。本文由完整簡體稿轉換後再依臺灣用語校訂，並確認內容與日文原文一致。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "檢查並統一冰蓋、冰棚、海洋冰蓋、接地線、南極底層水、冰間湖、下降風、阿蒙森與史考特等繁體中文及臺灣地區用語；標題、描述、分類和標籤亦已在地化。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "核對8條展示公式及源文數值：52米、5.3米、40 MPa、3,750米、HSSW溫度與鹽度、AABW位勢密度和部分海域生成量下降幅度、兩組冰芯年限及CO₂範圍。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "核對7幅Mermaid圖中的節點、流程方向及主要因果關係；內容對應冰蓋分類、冰流、MISI、沃斯托克湖、AABW、探險比較與冰芯。無可執行程式碼。"
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "日文原文與繁體中文譯文皆沒有Markdown連結。"
+        }
+      },
+      "limitations": [
+        "本次由Codex作為AI執行，未經繁體中文母語編輯或冰川學專家人工校閱。",
+        "科學、歷史與氣候數據依日文原文核對，未另行進行外部事實查證。",
+        "網站尚未發布；本篇其餘八種語言和全站翻譯校閱仍未完成。"
+      ]
+    }
+  }
+}

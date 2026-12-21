@@ -1,0 +1,449 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/history-of-iphone/index.en.md": {
+      "source": "post/history-of-iphone/index.md",
+      "sourceHash": "2c8f672fc3962f54be75033857d0ca55ae7bd11d067c7d21561ba4dce17d3499",
+      "translationHash": "58fefd16ce1e4cd27fbfcf5a732a18ec4925cfd4a87ef25195661afa3276ce7b",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と導入、7節、結論を照合。初代iPhoneのEDGE利用とApp Store未搭載（SafariのWebアプリは利用可能）、2008年7月のApp Store開始、Retinaの326ppiと標準的な視距離という条件、各世代の画面・認証・カメラ・Apple Intelligenceの機能範囲を修正・確認。各版の節構成と事実関係を照合し、重複していた旧説明と結論小見出しを除去。 講演の要旨を逐語引用として誤認させないよう、全言語版を間接話法に統一。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "iPhone/3G/EDGE/App Store/native third-party apps/web apps/iPhone OS/Retina display/Siri/LTE/Lightning/Touch ID/Face ID/Night mode/Cinematic mode/Computational photography/Apple Intelligenceの製品名・機能名を原文と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式、導出、計算問題はありません。日付、ppi、画面寸法などの数値は意味・事実確認の範囲で公式資料と照合しました。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コード・擬似コード・コード例はありません。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Apple Newsroom/Supportの公式資料12件を全13版に共通追加し、参照URLの一致を確認。各言語のSteve Jobs人物記事への内部リンクもロケール別パスを確認。"
+        }
+      },
+      "summary": "全7節を日本語原文と照合し、iPhone史の事実・時系列・機能名を公式資料で確認。講演要旨を間接話法に統一し、13言語版から重複した旧説明と結論を除いて整理。",
+      "limitations": [
+        "AI校閲のみ。各言語のネイティブ校閲者による署名・確認はありません。",
+        "記事単体のHugoビルドと静的HTML検査を実施。ブラウザーでの全画面・モバイル表示、スクリーンリーダー等の確認は未実施。",
+        "共有ワークスペースへ統合済み、未公開。全サイトの本番ビルド、公開、公開後のページ・リンク確認は未完了。",
+        "Hugoから既存のポルトガル語(pt)テーマ翻訳文字列7件の警告が出ました。今回の本文とは別のテーマ翻訳の不足です。"
+      ]
+    },
+    "post/history-of-iphone/index.de.md": {
+      "source": "post/history-of-iphone/index.md",
+      "sourceHash": "2c8f672fc3962f54be75033857d0ca55ae7bd11d067c7d21561ba4dce17d3499",
+      "translationHash": "48b9ecc633567e5284ab0b1b5a5b89c3df156c0cc311699b73a654844f45fce4",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と導入、7節、結論を照合。初代iPhoneのEDGE利用とApp Store未搭載（SafariのWebアプリは利用可能）、2008年7月のApp Store開始、Retinaの326ppiと標準的な視距離という条件、各世代の画面・認証・カメラ・Apple Intelligenceの機能範囲を修正・確認。各版の節構成と事実関係を照合し、重複していた旧説明と結論小見出しを除去。 講演の要旨を逐語引用として誤認させないよう、全言語版を間接話法に統一。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "iPhone/3G/EDGE/App Store/native third-party apps/web apps/iPhone OS/Retina display/Siri/LTE/Lightning/Touch ID/Face ID/Night mode/Cinematic mode/Computational photography/Apple Intelligenceの製品名・機能名を原文と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式、導出、計算問題はありません。日付、ppi、画面寸法などの数値は意味・事実確認の範囲で公式資料と照合しました。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コード・擬似コード・コード例はありません。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Apple Newsroom/Supportの公式資料12件を全13版に共通追加し、参照URLの一致を確認。各言語のSteve Jobs人物記事への内部リンクもロケール別パスを確認。"
+        }
+      },
+      "summary": "全7節を日本語原文と照合し、iPhone史の事実・時系列・機能名を公式資料で確認。講演要旨を間接話法に統一し、13言語版から重複した旧説明と結論を除いて整理。",
+      "limitations": [
+        "AI校閲のみ。各言語のネイティブ校閲者による署名・確認はありません。",
+        "記事単体のHugoビルドと静的HTML検査を実施。ブラウザーでの全画面・モバイル表示、スクリーンリーダー等の確認は未実施。",
+        "共有ワークスペースへ統合済み、未公開。全サイトの本番ビルド、公開、公開後のページ・リンク確認は未完了。",
+        "Hugoから既存のポルトガル語(pt)テーマ翻訳文字列7件の警告が出ました。今回の本文とは別のテーマ翻訳の不足です。"
+      ]
+    },
+    "post/history-of-iphone/index.es.md": {
+      "source": "post/history-of-iphone/index.md",
+      "sourceHash": "2c8f672fc3962f54be75033857d0ca55ae7bd11d067c7d21561ba4dce17d3499",
+      "translationHash": "c3e65c8fa080ae29caa30bac08f95ff3f66098329876daf6a8bbfa0ffa842ca9",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と導入、7節、結論を照合。初代iPhoneのEDGE利用とApp Store未搭載（SafariのWebアプリは利用可能）、2008年7月のApp Store開始、Retinaの326ppiと標準的な視距離という条件、各世代の画面・認証・カメラ・Apple Intelligenceの機能範囲を修正・確認。各版の節構成と事実関係を照合し、重複していた旧説明と結論小見出しを除去。 講演の要旨を逐語引用として誤認させないよう、全言語版を間接話法に統一。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "iPhone/3G/EDGE/App Store/native third-party apps/web apps/iPhone OS/Retina display/Siri/LTE/Lightning/Touch ID/Face ID/Night mode/Cinematic mode/Computational photography/Apple Intelligenceの製品名・機能名を原文と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式、導出、計算問題はありません。日付、ppi、画面寸法などの数値は意味・事実確認の範囲で公式資料と照合しました。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コード・擬似コード・コード例はありません。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Apple Newsroom/Supportの公式資料12件を全13版に共通追加し、参照URLの一致を確認。各言語のSteve Jobs人物記事への内部リンクもロケール別パスを確認。"
+        }
+      },
+      "summary": "全7節を日本語原文と照合し、iPhone史の事実・時系列・機能名を公式資料で確認。講演要旨を間接話法に統一し、13言語版から重複した旧説明と結論を除いて整理。",
+      "limitations": [
+        "AI校閲のみ。各言語のネイティブ校閲者による署名・確認はありません。",
+        "記事単体のHugoビルドと静的HTML検査を実施。ブラウザーでの全画面・モバイル表示、スクリーンリーダー等の確認は未実施。",
+        "共有ワークスペースへ統合済み、未公開。全サイトの本番ビルド、公開、公開後のページ・リンク確認は未完了。",
+        "Hugoから既存のポルトガル語(pt)テーマ翻訳文字列7件の警告が出ました。今回の本文とは別のテーマ翻訳の不足です。"
+      ]
+    },
+    "post/history-of-iphone/index.fr.md": {
+      "source": "post/history-of-iphone/index.md",
+      "sourceHash": "2c8f672fc3962f54be75033857d0ca55ae7bd11d067c7d21561ba4dce17d3499",
+      "translationHash": "0413948bd6084a75179c0bf5f934ccce57636c9b02612457f6625601e6c7657c",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と導入、7節、結論を照合。初代iPhoneのEDGE利用とApp Store未搭載（SafariのWebアプリは利用可能）、2008年7月のApp Store開始、Retinaの326ppiと標準的な視距離という条件、各世代の画面・認証・カメラ・Apple Intelligenceの機能範囲を修正・確認。各版の節構成と事実関係を照合し、重複していた旧説明と結論小見出しを除去。 講演の要旨を逐語引用として誤認させないよう、全言語版を間接話法に統一。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "iPhone/3G/EDGE/App Store/native third-party apps/web apps/iPhone OS/Retina display/Siri/LTE/Lightning/Touch ID/Face ID/Night mode/Cinematic mode/Computational photography/Apple Intelligenceの製品名・機能名を原文と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式、導出、計算問題はありません。日付、ppi、画面寸法などの数値は意味・事実確認の範囲で公式資料と照合しました。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コード・擬似コード・コード例はありません。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Apple Newsroom/Supportの公式資料12件を全13版に共通追加し、参照URLの一致を確認。各言語のSteve Jobs人物記事への内部リンクもロケール別パスを確認。"
+        }
+      },
+      "summary": "全7節を日本語原文と照合し、iPhone史の事実・時系列・機能名を公式資料で確認。講演要旨を間接話法に統一し、13言語版から重複した旧説明と結論を除いて整理。",
+      "limitations": [
+        "AI校閲のみ。各言語のネイティブ校閲者による署名・確認はありません。",
+        "記事単体のHugoビルドと静的HTML検査を実施。ブラウザーでの全画面・モバイル表示、スクリーンリーダー等の確認は未実施。",
+        "共有ワークスペースへ統合済み、未公開。全サイトの本番ビルド、公開、公開後のページ・リンク確認は未完了。",
+        "Hugoから既存のポルトガル語(pt)テーマ翻訳文字列7件の警告が出ました。今回の本文とは別のテーマ翻訳の不足です。"
+      ]
+    },
+    "post/history-of-iphone/index.hi.md": {
+      "source": "post/history-of-iphone/index.md",
+      "sourceHash": "2c8f672fc3962f54be75033857d0ca55ae7bd11d067c7d21561ba4dce17d3499",
+      "translationHash": "9e54fc31a30aaa6917b43709ec128591d8ca900596ea301bc772887de34590aa",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と導入、7節、結論を照合。初代iPhoneのEDGE利用とApp Store未搭載（SafariのWebアプリは利用可能）、2008年7月のApp Store開始、Retinaの326ppiと標準的な視距離という条件、各世代の画面・認証・カメラ・Apple Intelligenceの機能範囲を修正・確認。各版の節構成と事実関係を照合し、重複していた旧説明と結論小見出しを除去。 講演の要旨を逐語引用として誤認させないよう、全言語版を間接話法に統一。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "iPhone/3G/EDGE/App Store/native third-party apps/web apps/iPhone OS/Retina display/Siri/LTE/Lightning/Touch ID/Face ID/Night mode/Cinematic mode/Computational photography/Apple Intelligenceの製品名・機能名を原文と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式、導出、計算問題はありません。日付、ppi、画面寸法などの数値は意味・事実確認の範囲で公式資料と照合しました。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コード・擬似コード・コード例はありません。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Apple Newsroom/Supportの公式資料12件を全13版に共通追加し、参照URLの一致を確認。各言語のSteve Jobs人物記事への内部リンクもロケール別パスを確認。"
+        }
+      },
+      "summary": "全7節を日本語原文と照合し、iPhone史の事実・時系列・機能名を公式資料で確認。講演要旨を間接話法に統一し、13言語版から重複した旧説明と結論を除いて整理。",
+      "limitations": [
+        "AI校閲のみ。各言語のネイティブ校閲者による署名・確認はありません。",
+        "記事単体のHugoビルドと静的HTML検査を実施。ブラウザーでの全画面・モバイル表示、スクリーンリーダー等の確認は未実施。",
+        "共有ワークスペースへ統合済み、未公開。全サイトの本番ビルド、公開、公開後のページ・リンク確認は未完了。",
+        "Hugoから既存のポルトガル語(pt)テーマ翻訳文字列7件の警告が出ました。今回の本文とは別のテーマ翻訳の不足です。"
+      ]
+    },
+    "post/history-of-iphone/index.id.md": {
+      "source": "post/history-of-iphone/index.md",
+      "sourceHash": "2c8f672fc3962f54be75033857d0ca55ae7bd11d067c7d21561ba4dce17d3499",
+      "translationHash": "5b71d6d7e742172d07e3464657bc42f79ff5ca14b5f9a4c485cf4eb79bb85bc0",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と導入、7節、結論を照合。初代iPhoneのEDGE利用とApp Store未搭載（SafariのWebアプリは利用可能）、2008年7月のApp Store開始、Retinaの326ppiと標準的な視距離という条件、各世代の画面・認証・カメラ・Apple Intelligenceの機能範囲を修正・確認。各版の節構成と事実関係を照合し、重複していた旧説明と結論小見出しを除去。 講演の要旨を逐語引用として誤認させないよう、全言語版を間接話法に統一。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "iPhone/3G/EDGE/App Store/native third-party apps/web apps/iPhone OS/Retina display/Siri/LTE/Lightning/Touch ID/Face ID/Night mode/Cinematic mode/Computational photography/Apple Intelligenceの製品名・機能名を原文と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式、導出、計算問題はありません。日付、ppi、画面寸法などの数値は意味・事実確認の範囲で公式資料と照合しました。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コード・擬似コード・コード例はありません。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Apple Newsroom/Supportの公式資料12件を全13版に共通追加し、参照URLの一致を確認。各言語のSteve Jobs人物記事への内部リンクもロケール別パスを確認。"
+        }
+      },
+      "summary": "全7節を日本語原文と照合し、iPhone史の事実・時系列・機能名を公式資料で確認。講演要旨を間接話法に統一し、13言語版から重複した旧説明と結論を除いて整理。",
+      "limitations": [
+        "AI校閲のみ。各言語のネイティブ校閲者による署名・確認はありません。",
+        "記事単体のHugoビルドと静的HTML検査を実施。ブラウザーでの全画面・モバイル表示、スクリーンリーダー等の確認は未実施。",
+        "共有ワークスペースへ統合済み、未公開。全サイトの本番ビルド、公開、公開後のページ・リンク確認は未完了。",
+        "Hugoから既存のポルトガル語(pt)テーマ翻訳文字列7件の警告が出ました。今回の本文とは別のテーマ翻訳の不足です。"
+      ]
+    },
+    "post/history-of-iphone/index.ko.md": {
+      "source": "post/history-of-iphone/index.md",
+      "sourceHash": "2c8f672fc3962f54be75033857d0ca55ae7bd11d067c7d21561ba4dce17d3499",
+      "translationHash": "183f3d0e42d5360554a90a4609a3abecb35f8259118ed3e01108213ab2ccf8a6",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と導入、7節、結論を照合。初代iPhoneのEDGE利用とApp Store未搭載（SafariのWebアプリは利用可能）、2008年7月のApp Store開始、Retinaの326ppiと標準的な視距離という条件、各世代の画面・認証・カメラ・Apple Intelligenceの機能範囲を修正・確認。各版の節構成と事実関係を照合し、重複していた旧説明と結論小見出しを除去。 講演の要旨を逐語引用として誤認させないよう、全言語版を間接話法に統一。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "iPhone/3G/EDGE/App Store/native third-party apps/web apps/iPhone OS/Retina display/Siri/LTE/Lightning/Touch ID/Face ID/Night mode/Cinematic mode/Computational photography/Apple Intelligenceの製品名・機能名を原文と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式、導出、計算問題はありません。日付、ppi、画面寸法などの数値は意味・事実確認の範囲で公式資料と照合しました。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コード・擬似コード・コード例はありません。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Apple Newsroom/Supportの公式資料12件を全13版に共通追加し、参照URLの一致を確認。各言語のSteve Jobs人物記事への内部リンクもロケール別パスを確認。"
+        }
+      },
+      "summary": "全7節を日本語原文と照合し、iPhone史の事実・時系列・機能名を公式資料で確認。講演要旨を間接話法に統一し、13言語版から重複した旧説明と結論を除いて整理。",
+      "limitations": [
+        "AI校閲のみ。各言語のネイティブ校閲者による署名・確認はありません。",
+        "記事単体のHugoビルドと静的HTML検査を実施。ブラウザーでの全画面・モバイル表示、スクリーンリーダー等の確認は未実施。",
+        "共有ワークスペースへ統合済み、未公開。全サイトの本番ビルド、公開、公開後のページ・リンク確認は未完了。",
+        "Hugoから既存のポルトガル語(pt)テーマ翻訳文字列7件の警告が出ました。今回の本文とは別のテーマ翻訳の不足です。"
+      ]
+    },
+    "post/history-of-iphone/index.pt.md": {
+      "source": "post/history-of-iphone/index.md",
+      "sourceHash": "2c8f672fc3962f54be75033857d0ca55ae7bd11d067c7d21561ba4dce17d3499",
+      "translationHash": "faf2e74b284a3418be90887ea9b5d799d9d8f710c052954497f30d06d847b089",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と導入、7節、結論を照合。初代iPhoneのEDGE利用とApp Store未搭載（SafariのWebアプリは利用可能）、2008年7月のApp Store開始、Retinaの326ppiと標準的な視距離という条件、各世代の画面・認証・カメラ・Apple Intelligenceの機能範囲を修正・確認。各版の節構成と事実関係を照合し、重複していた旧説明と結論小見出しを除去。 講演の要旨を逐語引用として誤認させないよう、全言語版を間接話法に統一。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "iPhone/3G/EDGE/App Store/native third-party apps/web apps/iPhone OS/Retina display/Siri/LTE/Lightning/Touch ID/Face ID/Night mode/Cinematic mode/Computational photography/Apple Intelligenceの製品名・機能名を原文と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式、導出、計算問題はありません。日付、ppi、画面寸法などの数値は意味・事実確認の範囲で公式資料と照合しました。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コード・擬似コード・コード例はありません。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Apple Newsroom/Supportの公式資料12件を全13版に共通追加し、参照URLの一致を確認。各言語のSteve Jobs人物記事への内部リンクもロケール別パスを確認。"
+        }
+      },
+      "summary": "全7節を日本語原文と照合し、iPhone史の事実・時系列・機能名を公式資料で確認。講演要旨を間接話法に統一し、13言語版から重複した旧説明と結論を除いて整理。",
+      "limitations": [
+        "AI校閲のみ。各言語のネイティブ校閲者による署名・確認はありません。",
+        "記事単体のHugoビルドと静的HTML検査を実施。ブラウザーでの全画面・モバイル表示、スクリーンリーダー等の確認は未実施。",
+        "共有ワークスペースへ統合済み、未公開。全サイトの本番ビルド、公開、公開後のページ・リンク確認は未完了。",
+        "Hugoから既存のポルトガル語(pt)テーマ翻訳文字列7件の警告が出ました。今回の本文とは別のテーマ翻訳の不足です。"
+      ]
+    },
+    "post/history-of-iphone/index.ru.md": {
+      "source": "post/history-of-iphone/index.md",
+      "sourceHash": "2c8f672fc3962f54be75033857d0ca55ae7bd11d067c7d21561ba4dce17d3499",
+      "translationHash": "3b65e19bb9b7482a3bbf0f92da6a9c08c9ee6103217cd7b0c461e5eff17a793c",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と導入、7節、結論を照合。初代iPhoneのEDGE利用とApp Store未搭載（SafariのWebアプリは利用可能）、2008年7月のApp Store開始、Retinaの326ppiと標準的な視距離という条件、各世代の画面・認証・カメラ・Apple Intelligenceの機能範囲を修正・確認。各版の節構成と事実関係を照合し、重複していた旧説明と結論小見出しを除去。 講演の要旨を逐語引用として誤認させないよう、全言語版を間接話法に統一。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "iPhone/3G/EDGE/App Store/native third-party apps/web apps/iPhone OS/Retina display/Siri/LTE/Lightning/Touch ID/Face ID/Night mode/Cinematic mode/Computational photography/Apple Intelligenceの製品名・機能名を原文と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式、導出、計算問題はありません。日付、ppi、画面寸法などの数値は意味・事実確認の範囲で公式資料と照合しました。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コード・擬似コード・コード例はありません。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Apple Newsroom/Supportの公式資料12件を全13版に共通追加し、参照URLの一致を確認。各言語のSteve Jobs人物記事への内部リンクもロケール別パスを確認。"
+        }
+      },
+      "summary": "全7節を日本語原文と照合し、iPhone史の事実・時系列・機能名を公式資料で確認。講演要旨を間接話法に統一し、13言語版から重複した旧説明と結論を除いて整理。",
+      "limitations": [
+        "AI校閲のみ。各言語のネイティブ校閲者による署名・確認はありません。",
+        "記事単体のHugoビルドと静的HTML検査を実施。ブラウザーでの全画面・モバイル表示、スクリーンリーダー等の確認は未実施。",
+        "共有ワークスペースへ統合済み、未公開。全サイトの本番ビルド、公開、公開後のページ・リンク確認は未完了。",
+        "Hugoから既存のポルトガル語(pt)テーマ翻訳文字列7件の警告が出ました。今回の本文とは別のテーマ翻訳の不足です。"
+      ]
+    },
+    "post/history-of-iphone/index.zh-cn.md": {
+      "source": "post/history-of-iphone/index.md",
+      "sourceHash": "2c8f672fc3962f54be75033857d0ca55ae7bd11d067c7d21561ba4dce17d3499",
+      "translationHash": "d7a4a4e26f2f44ffeee0fa40c01f0de33068b8b80940fba38771009e1440628e",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と導入、7節、結論を照合。初代iPhoneのEDGE利用とApp Store未搭載（SafariのWebアプリは利用可能）、2008年7月のApp Store開始、Retinaの326ppiと標準的な視距離という条件、各世代の画面・認証・カメラ・Apple Intelligenceの機能範囲を修正・確認。各版の節構成と事実関係を照合し、重複していた旧説明と結論小見出しを除去。 講演の要旨を逐語引用として誤認させないよう、全言語版を間接話法に統一。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "iPhone/3G/EDGE/App Store/native third-party apps/web apps/iPhone OS/Retina display/Siri/LTE/Lightning/Touch ID/Face ID/Night mode/Cinematic mode/Computational photography/Apple Intelligenceの製品名・機能名を原文と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式、導出、計算問題はありません。日付、ppi、画面寸法などの数値は意味・事実確認の範囲で公式資料と照合しました。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コード・擬似コード・コード例はありません。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Apple Newsroom/Supportの公式資料12件を全13版に共通追加し、参照URLの一致を確認。各言語のSteve Jobs人物記事への内部リンクもロケール別パスを確認。"
+        }
+      },
+      "summary": "全7節を日本語原文と照合し、iPhone史の事実・時系列・機能名を公式資料で確認。講演要旨を間接話法に統一し、13言語版から重複した旧説明と結論を除いて整理。",
+      "limitations": [
+        "AI校閲のみ。各言語のネイティブ校閲者による署名・確認はありません。",
+        "記事単体のHugoビルドと静的HTML検査を実施。ブラウザーでの全画面・モバイル表示、スクリーンリーダー等の確認は未実施。",
+        "共有ワークスペースへ統合済み、未公開。全サイトの本番ビルド、公開、公開後のページ・リンク確認は未完了。",
+        "Hugoから既存のポルトガル語(pt)テーマ翻訳文字列7件の警告が出ました。今回の本文とは別のテーマ翻訳の不足です。"
+      ]
+    },
+    "post/history-of-iphone/index.zh-tw.md": {
+      "source": "post/history-of-iphone/index.md",
+      "sourceHash": "2c8f672fc3962f54be75033857d0ca55ae7bd11d067c7d21561ba4dce17d3499",
+      "translationHash": "6f0da523cdcd01e409f16e25f67db7fd99bf0736360fb11cc39ea5cf376db993",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と導入、7節、結論を照合。初代iPhoneのEDGE利用とApp Store未搭載（SafariのWebアプリは利用可能）、2008年7月のApp Store開始、Retinaの326ppiと標準的な視距離という条件、各世代の画面・認証・カメラ・Apple Intelligenceの機能範囲を修正・確認。各版の節構成と事実関係を照合し、重複していた旧説明と結論小見出しを除去。 講演の要旨を逐語引用として誤認させないよう、全言語版を間接話法に統一。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "iPhone/3G/EDGE/App Store/native third-party apps/web apps/iPhone OS/Retina display/Siri/LTE/Lightning/Touch ID/Face ID/Night mode/Cinematic mode/Computational photography/Apple Intelligenceの製品名・機能名を原文と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式、導出、計算問題はありません。日付、ppi、画面寸法などの数値は意味・事実確認の範囲で公式資料と照合しました。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コード・擬似コード・コード例はありません。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Apple Newsroom/Supportの公式資料12件を全13版に共通追加し、参照URLの一致を確認。各言語のSteve Jobs人物記事への内部リンクもロケール別パスを確認。"
+        }
+      },
+      "summary": "全7節を日本語原文と照合し、iPhone史の事実・時系列・機能名を公式資料で確認。講演要旨を間接話法に統一し、13言語版から重複した旧説明と結論を除いて整理。",
+      "limitations": [
+        "AI校閲のみ。各言語のネイティブ校閲者による署名・確認はありません。",
+        "記事単体のHugoビルドと静的HTML検査を実施。ブラウザーでの全画面・モバイル表示、スクリーンリーダー等の確認は未実施。",
+        "共有ワークスペースへ統合済み、未公開。全サイトの本番ビルド、公開、公開後のページ・リンク確認は未完了。",
+        "Hugoから既存のポルトガル語(pt)テーマ翻訳文字列7件の警告が出ました。今回の本文とは別のテーマ翻訳の不足です。"
+      ]
+    },
+    "post/history-of-iphone/index.ar.md": {
+      "source": "post/history-of-iphone/index.md",
+      "sourceHash": "2c8f672fc3962f54be75033857d0ca55ae7bd11d067c7d21561ba4dce17d3499",
+      "translationHash": "8d17a5a62adab7b9687666d2e9939572bd20756ab143624a6476a4e22adc639f",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と導入、7節、結論を照合。初代iPhoneのEDGE利用とApp Store未搭載（SafariのWebアプリは利用可能）、2008年7月のApp Store開始、Retinaの326ppiと標準的な視距離という条件、各世代の画面・認証・カメラ・Apple Intelligenceの機能範囲を修正・確認。各版の節構成と事実関係を照合し、重複していた旧説明と結論小見出しを除去。 講演の要旨を逐語引用として誤認させないよう、全言語版を間接話法に統一。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "iPhone/3G/EDGE/App Store/native third-party apps/web apps/iPhone OS/Retina display/Siri/LTE/Lightning/Touch ID/Face ID/Night mode/Cinematic mode/Computational photography/Apple Intelligenceの製品名・機能名を原文と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式、導出、計算問題はありません。日付、ppi、画面寸法などの数値は意味・事実確認の範囲で公式資料と照合しました。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コード・擬似コード・コード例はありません。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Apple Newsroom/Supportの公式資料12件を全13版に共通追加し、参照URLの一致を確認。各言語のSteve Jobs人物記事への内部リンクもロケール別パスを確認。"
+        }
+      },
+      "summary": "全7節を日本語原文と照合し、iPhone史の事実・時系列・機能名を公式資料で確認。講演要旨を間接話法に統一し、13言語版から重複した旧説明と結論を除いて整理。",
+      "limitations": [
+        "AI校閲のみ。各言語のネイティブ校閲者による署名・確認はありません。",
+        "記事単体のHugoビルドと静的HTML検査を実施。ブラウザーでの全画面・モバイル表示、スクリーンリーダー等の確認は未実施。",
+        "共有ワークスペースへ統合済み、未公開。全サイトの本番ビルド、公開、公開後のページ・リンク確認は未完了。",
+        "Hugoから既存のポルトガル語(pt)テーマ翻訳文字列7件の警告が出ました。今回の本文とは別のテーマ翻訳の不足です。"
+      ]
+    }
+  }
+}

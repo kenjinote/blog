@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/tech-3d-engine/index.ar.md": {
+      "source": "post/tech-3d-engine/index.md",
+      "sourceHash": "9aed92c22e501c95442c818f42f471808962a710c73beb33f8c48d8b033b54f7",
+      "translationHash": "6dd7e2a5efd71feef226411ea6a313bcc223a614c98793833ab3bc4b86256c39",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で描画工程、PBR、Nanite、Lumen、Unity、超解像、仮想制作の説明を照合。性能と対応機器の条件を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ラスタライズ、BRDF、URP、HDRP、DOTS、ECS、レイトレーシングとパストレーシングの用語を資料と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "反射に限定したレンダリング方程式の半球積分、余弦項、放射項を照合。Lambert反射の係数を数値確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。描画工程のMermaid図を確認し、テッセレーションとジオメトリ処理が任意であることを明示。13版をローカル描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "8件の外部参照と13件の既存内部URLをHTTP 200で確認。Unityの旧URLを修正し、仮想制作の例の参照先を更新。"
+        }
+      },
+      "summary": "描画の任意工程と反射方程式の適用範囲を明確化。製品機能と機器依存の制限、仮想制作の例を13版で整合。",
+      "limitations": [
+        "Codex (AI) による校閲。描画技術の専門家と母語話者による独立校閲は未実施。",
+        "数式は反射のみの説明。実機の性能測定は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/tech-3d-engine/index.de.md": {
+      "source": "post/tech-3d-engine/index.md",
+      "sourceHash": "9aed92c22e501c95442c818f42f471808962a710c73beb33f8c48d8b033b54f7",
+      "translationHash": "eca2edaaae6089c9f26651f88109e1c3ed752d0b9597fd3e40ca49e3829e26ba",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で描画工程、PBR、Nanite、Lumen、Unity、超解像、仮想制作の説明を照合。性能と対応機器の条件を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ラスタライズ、BRDF、URP、HDRP、DOTS、ECS、レイトレーシングとパストレーシングの用語を資料と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "反射に限定したレンダリング方程式の半球積分、余弦項、放射項を照合。Lambert反射の係数を数値確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。描画工程のMermaid図を確認し、テッセレーションとジオメトリ処理が任意であることを明示。13版をローカル描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "8件の外部参照と13件の既存内部URLをHTTP 200で確認。Unityの旧URLを修正し、仮想制作の例の参照先を更新。"
+        }
+      },
+      "summary": "描画の任意工程と反射方程式の適用範囲を明確化。製品機能と機器依存の制限、仮想制作の例を13版で整合。",
+      "limitations": [
+        "Codex (AI) による校閲。描画技術の専門家と母語話者による独立校閲は未実施。",
+        "数式は反射のみの説明。実機の性能測定は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/tech-3d-engine/index.en.md": {
+      "source": "post/tech-3d-engine/index.md",
+      "sourceHash": "9aed92c22e501c95442c818f42f471808962a710c73beb33f8c48d8b033b54f7",
+      "translationHash": "bec568bbc95c99cd12bf432a7ea301323e75b062f9e99dd9ad87bd41a2f47c26",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で描画工程、PBR、Nanite、Lumen、Unity、超解像、仮想制作の説明を照合。性能と対応機器の条件を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ラスタライズ、BRDF、URP、HDRP、DOTS、ECS、レイトレーシングとパストレーシングの用語を資料と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "反射に限定したレンダリング方程式の半球積分、余弦項、放射項を照合。Lambert反射の係数を数値確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。描画工程のMermaid図を確認し、テッセレーションとジオメトリ処理が任意であることを明示。13版をローカル描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "8件の外部参照と13件の既存内部URLをHTTP 200で確認。Unityの旧URLを修正し、仮想制作の例の参照先を更新。"
+        }
+      },
+      "summary": "描画の任意工程と反射方程式の適用範囲を明確化。製品機能と機器依存の制限、仮想制作の例を13版で整合。",
+      "limitations": [
+        "Codex (AI) による校閲。描画技術の専門家と母語話者による独立校閲は未実施。",
+        "数式は反射のみの説明。実機の性能測定は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/tech-3d-engine/index.es.md": {
+      "source": "post/tech-3d-engine/index.md",
+      "sourceHash": "9aed92c22e501c95442c818f42f471808962a710c73beb33f8c48d8b033b54f7",
+      "translationHash": "e48bdd898ca0c52a7decbdf89e36cfbd29441b7ee2ddb31f96f32ba40063e03f",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で描画工程、PBR、Nanite、Lumen、Unity、超解像、仮想制作の説明を照合。性能と対応機器の条件を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ラスタライズ、BRDF、URP、HDRP、DOTS、ECS、レイトレーシングとパストレーシングの用語を資料と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "反射に限定したレンダリング方程式の半球積分、余弦項、放射項を照合。Lambert反射の係数を数値確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。描画工程のMermaid図を確認し、テッセレーションとジオメトリ処理が任意であることを明示。13版をローカル描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "8件の外部参照と13件の既存内部URLをHTTP 200で確認。Unityの旧URLを修正し、仮想制作の例の参照先を更新。"
+        }
+      },
+      "summary": "描画の任意工程と反射方程式の適用範囲を明確化。製品機能と機器依存の制限、仮想制作の例を13版で整合。",
+      "limitations": [
+        "Codex (AI) による校閲。描画技術の専門家と母語話者による独立校閲は未実施。",
+        "数式は反射のみの説明。実機の性能測定は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/tech-3d-engine/index.fr.md": {
+      "source": "post/tech-3d-engine/index.md",
+      "sourceHash": "9aed92c22e501c95442c818f42f471808962a710c73beb33f8c48d8b033b54f7",
+      "translationHash": "de24d4387f91bd63ff73547e070447e1f25af005888cb580eade3b231b557374",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で描画工程、PBR、Nanite、Lumen、Unity、超解像、仮想制作の説明を照合。性能と対応機器の条件を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ラスタライズ、BRDF、URP、HDRP、DOTS、ECS、レイトレーシングとパストレーシングの用語を資料と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "反射に限定したレンダリング方程式の半球積分、余弦項、放射項を照合。Lambert反射の係数を数値確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。描画工程のMermaid図を確認し、テッセレーションとジオメトリ処理が任意であることを明示。13版をローカル描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "8件の外部参照と13件の既存内部URLをHTTP 200で確認。Unityの旧URLを修正し、仮想制作の例の参照先を更新。"
+        }
+      },
+      "summary": "描画の任意工程と反射方程式の適用範囲を明確化。製品機能と機器依存の制限、仮想制作の例を13版で整合。",
+      "limitations": [
+        "Codex (AI) による校閲。描画技術の専門家と母語話者による独立校閲は未実施。",
+        "数式は反射のみの説明。実機の性能測定は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/tech-3d-engine/index.hi.md": {
+      "source": "post/tech-3d-engine/index.md",
+      "sourceHash": "9aed92c22e501c95442c818f42f471808962a710c73beb33f8c48d8b033b54f7",
+      "translationHash": "2dfed8dbec7be7b67ae181f9d70858d5360674de490d52f530d895300021df65",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で描画工程、PBR、Nanite、Lumen、Unity、超解像、仮想制作の説明を照合。性能と対応機器の条件を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ラスタライズ、BRDF、URP、HDRP、DOTS、ECS、レイトレーシングとパストレーシングの用語を資料と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "反射に限定したレンダリング方程式の半球積分、余弦項、放射項を照合。Lambert反射の係数を数値確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。描画工程のMermaid図を確認し、テッセレーションとジオメトリ処理が任意であることを明示。13版をローカル描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "8件の外部参照と13件の既存内部URLをHTTP 200で確認。Unityの旧URLを修正し、仮想制作の例の参照先を更新。"
+        }
+      },
+      "summary": "描画の任意工程と反射方程式の適用範囲を明確化。製品機能と機器依存の制限、仮想制作の例を13版で整合。",
+      "limitations": [
+        "Codex (AI) による校閲。描画技術の専門家と母語話者による独立校閲は未実施。",
+        "数式は反射のみの説明。実機の性能測定は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/tech-3d-engine/index.id.md": {
+      "source": "post/tech-3d-engine/index.md",
+      "sourceHash": "9aed92c22e501c95442c818f42f471808962a710c73beb33f8c48d8b033b54f7",
+      "translationHash": "9c081677aa83f7632031718a344a82b4d693b8ba3f12fdfc7e11122c8f5b9fe2",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で描画工程、PBR、Nanite、Lumen、Unity、超解像、仮想制作の説明を照合。性能と対応機器の条件を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ラスタライズ、BRDF、URP、HDRP、DOTS、ECS、レイトレーシングとパストレーシングの用語を資料と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "反射に限定したレンダリング方程式の半球積分、余弦項、放射項を照合。Lambert反射の係数を数値確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。描画工程のMermaid図を確認し、テッセレーションとジオメトリ処理が任意であることを明示。13版をローカル描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "8件の外部参照と13件の既存内部URLをHTTP 200で確認。Unityの旧URLを修正し、仮想制作の例の参照先を更新。"
+        }
+      },
+      "summary": "描画の任意工程と反射方程式の適用範囲を明確化。製品機能と機器依存の制限、仮想制作の例を13版で整合。",
+      "limitations": [
+        "Codex (AI) による校閲。描画技術の専門家と母語話者による独立校閲は未実施。",
+        "数式は反射のみの説明。実機の性能測定は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/tech-3d-engine/index.ko.md": {
+      "source": "post/tech-3d-engine/index.md",
+      "sourceHash": "9aed92c22e501c95442c818f42f471808962a710c73beb33f8c48d8b033b54f7",
+      "translationHash": "df1d961fa9a7756152f47fbfa294b621911cae15bf91b3e45045498fb2cfb5ba",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で描画工程、PBR、Nanite、Lumen、Unity、超解像、仮想制作の説明を照合。性能と対応機器の条件を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ラスタライズ、BRDF、URP、HDRP、DOTS、ECS、レイトレーシングとパストレーシングの用語を資料と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "反射に限定したレンダリング方程式の半球積分、余弦項、放射項を照合。Lambert反射の係数を数値確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。描画工程のMermaid図を確認し、テッセレーションとジオメトリ処理が任意であることを明示。13版をローカル描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "8件の外部参照と13件の既存内部URLをHTTP 200で確認。Unityの旧URLを修正し、仮想制作の例の参照先を更新。"
+        }
+      },
+      "summary": "描画の任意工程と反射方程式の適用範囲を明確化。製品機能と機器依存の制限、仮想制作の例を13版で整合。",
+      "limitations": [
+        "Codex (AI) による校閲。描画技術の専門家と母語話者による独立校閲は未実施。",
+        "数式は反射のみの説明。実機の性能測定は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/tech-3d-engine/index.pt.md": {
+      "source": "post/tech-3d-engine/index.md",
+      "sourceHash": "9aed92c22e501c95442c818f42f471808962a710c73beb33f8c48d8b033b54f7",
+      "translationHash": "fce50cec472e950d8e66a6f4ba46cde3ced3f92bc995930969379a8ed77e1834",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で描画工程、PBR、Nanite、Lumen、Unity、超解像、仮想制作の説明を照合。性能と対応機器の条件を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ラスタライズ、BRDF、URP、HDRP、DOTS、ECS、レイトレーシングとパストレーシングの用語を資料と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "反射に限定したレンダリング方程式の半球積分、余弦項、放射項を照合。Lambert反射の係数を数値確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。描画工程のMermaid図を確認し、テッセレーションとジオメトリ処理が任意であることを明示。13版をローカル描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "8件の外部参照と13件の既存内部URLをHTTP 200で確認。Unityの旧URLを修正し、仮想制作の例の参照先を更新。"
+        }
+      },
+      "summary": "描画の任意工程と反射方程式の適用範囲を明確化。製品機能と機器依存の制限、仮想制作の例を13版で整合。",
+      "limitations": [
+        "Codex (AI) による校閲。描画技術の専門家と母語話者による独立校閲は未実施。",
+        "数式は反射のみの説明。実機の性能測定は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/tech-3d-engine/index.ru.md": {
+      "source": "post/tech-3d-engine/index.md",
+      "sourceHash": "9aed92c22e501c95442c818f42f471808962a710c73beb33f8c48d8b033b54f7",
+      "translationHash": "5f5e20d5fbfbb7184ebec20db8e13a5d44bb3cf414c4cb15f0498975cac4cc2a",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で描画工程、PBR、Nanite、Lumen、Unity、超解像、仮想制作の説明を照合。性能と対応機器の条件を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ラスタライズ、BRDF、URP、HDRP、DOTS、ECS、レイトレーシングとパストレーシングの用語を資料と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "反射に限定したレンダリング方程式の半球積分、余弦項、放射項を照合。Lambert反射の係数を数値確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。描画工程のMermaid図を確認し、テッセレーションとジオメトリ処理が任意であることを明示。13版をローカル描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "8件の外部参照と13件の既存内部URLをHTTP 200で確認。Unityの旧URLを修正し、仮想制作の例の参照先を更新。"
+        }
+      },
+      "summary": "描画の任意工程と反射方程式の適用範囲を明確化。製品機能と機器依存の制限、仮想制作の例を13版で整合。",
+      "limitations": [
+        "Codex (AI) による校閲。描画技術の専門家と母語話者による独立校閲は未実施。",
+        "数式は反射のみの説明。実機の性能測定は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/tech-3d-engine/index.zh-cn.md": {
+      "source": "post/tech-3d-engine/index.md",
+      "sourceHash": "9aed92c22e501c95442c818f42f471808962a710c73beb33f8c48d8b033b54f7",
+      "translationHash": "8374cd05a97f6f8f32b644b3d98d7aa1fc468aabb968e6babb5034e676622e79",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で描画工程、PBR、Nanite、Lumen、Unity、超解像、仮想制作の説明を照合。性能と対応機器の条件を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ラスタライズ、BRDF、URP、HDRP、DOTS、ECS、レイトレーシングとパストレーシングの用語を資料と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "反射に限定したレンダリング方程式の半球積分、余弦項、放射項を照合。Lambert反射の係数を数値確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。描画工程のMermaid図を確認し、テッセレーションとジオメトリ処理が任意であることを明示。13版をローカル描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "8件の外部参照と13件の既存内部URLをHTTP 200で確認。Unityの旧URLを修正し、仮想制作の例の参照先を更新。"
+        }
+      },
+      "summary": "描画の任意工程と反射方程式の適用範囲を明確化。製品機能と機器依存の制限、仮想制作の例を13版で整合。",
+      "limitations": [
+        "Codex (AI) による校閲。描画技術の専門家と母語話者による独立校閲は未実施。",
+        "数式は反射のみの説明。実機の性能測定は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/tech-3d-engine/index.zh-tw.md": {
+      "source": "post/tech-3d-engine/index.md",
+      "sourceHash": "9aed92c22e501c95442c818f42f471808962a710c73beb33f8c48d8b033b54f7",
+      "translationHash": "07aa1a1b2c5e0b0ddf2c2cbf0d40014972ccc9c9913c031dd83914040151de6f",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で描画工程、PBR、Nanite、Lumen、Unity、超解像、仮想制作の説明を照合。性能と対応機器の条件を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ラスタライズ、BRDF、URP、HDRP、DOTS、ECS、レイトレーシングとパストレーシングの用語を資料と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "反射に限定したレンダリング方程式の半球積分、余弦項、放射項を照合。Lambert反射の係数を数値確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。描画工程のMermaid図を確認し、テッセレーションとジオメトリ処理が任意であることを明示。13版をローカル描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "8件の外部参照と13件の既存内部URLをHTTP 200で確認。Unityの旧URLを修正し、仮想制作の例の参照先を更新。"
+        }
+      },
+      "summary": "描画の任意工程と反射方程式の適用範囲を明確化。製品機能と機器依存の制限、仮想制作の例を13版で整合。",
+      "limitations": [
+        "Codex (AI) による校閲。描画技術の専門家と母語話者による独立校閲は未実施。",
+        "数式は反射のみの説明。実機の性能測定は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    }
+  }
+}

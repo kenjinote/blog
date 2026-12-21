@@ -1,0 +1,497 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/epsilon-delta-definition/index.ar.md": {
+      "source": "post/epsilon-delta-definition/index.md",
+      "sourceHash": "44211b743c7b2e78a6e10f2f8615860fa65de720ad792a34f9b99dd7d554d94f",
+      "translationHash": "dd4072bd5cb58667b71ee89607fa5add1507ed923111c20bb6828e4743853ddd",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all seven sections of the complete ar article with the revised Japanese source. Corrected the epsilon-delta quantifier and domain, historical chronology, Dirichlet graph explanation, and infinity definition; checked section coverage and localized wording."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for limit, domain, accumulation point, epsilon error tolerance, delta neighborhood, rational/irrational numbers, and infinity."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the limit definition and its negation, linear and quadratic epsilon-delta proofs, Dirichlet function counterexample, and the epsilon-M statement. The algebra and strict inequalities are valid."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid flowcharts with the source (epsilon-delta challenge and limit extensions). No executable code is present."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked two localized internal biography links (Newton and Leibniz) against existing translated article routes and the Australian Mathematical Sciences Institute history citation. Removed unrelated/misdirected links."
+        }
+      },
+      "summary": "Completed full ar translation review against the exact revised source and translation hashes. Recorded verified corrections to the mathematical definition, historical account, graph description, links, and metadata.",
+      "limitations": [
+        "Reviewer was Codex (AI); native-speaker editorial review has not been obtained.",
+        "The Hindi version uses different, valid linear/quadratic examples and adds sin(1/x); these were checked independently and retained as a localized adaptation.",
+        "Publication and post-publication verification remain pending."
+      ],
+      "references": [
+        "https://amsi.org.au/backup_ESA_2018.01.12/ESA_Senior_Years/SeniorTopic3/3a/3a_4history_4.html",
+        "https://kenji.blog/ar/p/newton/",
+        "https://kenji.blog/ar/p/leibniz/"
+      ]
+    },
+    "post/epsilon-delta-definition/index.de.md": {
+      "source": "post/epsilon-delta-definition/index.md",
+      "sourceHash": "44211b743c7b2e78a6e10f2f8615860fa65de720ad792a34f9b99dd7d554d94f",
+      "translationHash": "3a516a6f751b332c0ffc7c39c15b3c7eb736bd3a5443620483a5a704a315f30a",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all seven sections of the complete de article with the revised Japanese source. Corrected the epsilon-delta quantifier and domain, historical chronology, Dirichlet graph explanation, and infinity definition; checked section coverage and localized wording."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for limit, domain, accumulation point, epsilon error tolerance, delta neighborhood, rational/irrational numbers, and infinity."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the limit definition and its negation, linear and quadratic epsilon-delta proofs, Dirichlet function counterexample, and the epsilon-M statement. The algebra and strict inequalities are valid."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid flowcharts with the source (epsilon-delta challenge and limit extensions). No executable code is present."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked two localized internal biography links (Newton and Leibniz) against existing translated article routes and the Australian Mathematical Sciences Institute history citation. Removed unrelated/misdirected links."
+        }
+      },
+      "summary": "Completed full de translation review against the exact revised source and translation hashes. Recorded verified corrections to the mathematical definition, historical account, graph description, links, and metadata.",
+      "limitations": [
+        "Reviewer was Codex (AI); native-speaker editorial review has not been obtained.",
+        "The Hindi version uses different, valid linear/quadratic examples and adds sin(1/x); these were checked independently and retained as a localized adaptation.",
+        "Publication and post-publication verification remain pending."
+      ],
+      "references": [
+        "https://amsi.org.au/backup_ESA_2018.01.12/ESA_Senior_Years/SeniorTopic3/3a/3a_4history_4.html",
+        "https://kenji.blog/de/p/newton/",
+        "https://kenji.blog/de/p/leibniz/"
+      ]
+    },
+    "post/epsilon-delta-definition/index.en.md": {
+      "source": "post/epsilon-delta-definition/index.md",
+      "sourceHash": "44211b743c7b2e78a6e10f2f8615860fa65de720ad792a34f9b99dd7d554d94f",
+      "translationHash": "74bc06b65e660eb8195a656d006e9e0b87c7ead54173be7eaad58ebbaddc0399",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all seven sections of the complete en article with the revised Japanese source. Corrected the epsilon-delta quantifier and domain, historical chronology, Dirichlet graph explanation, and infinity definition; checked section coverage and localized wording."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for limit, domain, accumulation point, epsilon error tolerance, delta neighborhood, rational/irrational numbers, and infinity."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the limit definition and its negation, linear and quadratic epsilon-delta proofs, Dirichlet function counterexample, and the epsilon-M statement. The algebra and strict inequalities are valid."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid flowcharts with the source (epsilon-delta challenge and limit extensions). No executable code is present."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked two localized internal biography links (Newton and Leibniz) against existing translated article routes and the Australian Mathematical Sciences Institute history citation. Removed unrelated/misdirected links."
+        }
+      },
+      "summary": "Completed full en translation review against the exact revised source and translation hashes. Recorded verified corrections to the mathematical definition, historical account, graph description, links, and metadata.",
+      "limitations": [
+        "Reviewer was Codex (AI); native-speaker editorial review has not been obtained.",
+        "The Hindi version uses different, valid linear/quadratic examples and adds sin(1/x); these were checked independently and retained as a localized adaptation.",
+        "Publication and post-publication verification remain pending."
+      ],
+      "references": [
+        "https://amsi.org.au/backup_ESA_2018.01.12/ESA_Senior_Years/SeniorTopic3/3a/3a_4history_4.html",
+        "https://kenji.blog/en/p/newton/",
+        "https://kenji.blog/en/p/leibniz/"
+      ]
+    },
+    "post/epsilon-delta-definition/index.es.md": {
+      "source": "post/epsilon-delta-definition/index.md",
+      "sourceHash": "44211b743c7b2e78a6e10f2f8615860fa65de720ad792a34f9b99dd7d554d94f",
+      "translationHash": "9b6e8afaee9c9c2799a1567be6cf2b07508892d6031d0cd43a4ecceaa60d0717",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all seven sections of the complete es article with the revised Japanese source. Corrected the epsilon-delta quantifier and domain, historical chronology, Dirichlet graph explanation, and infinity definition; checked section coverage and localized wording."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for limit, domain, accumulation point, epsilon error tolerance, delta neighborhood, rational/irrational numbers, and infinity."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the limit definition and its negation, linear and quadratic epsilon-delta proofs, Dirichlet function counterexample, and the epsilon-M statement. The algebra and strict inequalities are valid."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid flowcharts with the source (epsilon-delta challenge and limit extensions). No executable code is present."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked two localized internal biography links (Newton and Leibniz) against existing translated article routes and the Australian Mathematical Sciences Institute history citation. Removed unrelated/misdirected links."
+        }
+      },
+      "summary": "Completed full es translation review against the exact revised source and translation hashes. Recorded verified corrections to the mathematical definition, historical account, graph description, links, and metadata.",
+      "limitations": [
+        "Reviewer was Codex (AI); native-speaker editorial review has not been obtained.",
+        "The Hindi version uses different, valid linear/quadratic examples and adds sin(1/x); these were checked independently and retained as a localized adaptation.",
+        "Publication and post-publication verification remain pending."
+      ],
+      "references": [
+        "https://amsi.org.au/backup_ESA_2018.01.12/ESA_Senior_Years/SeniorTopic3/3a/3a_4history_4.html",
+        "https://kenji.blog/es/p/newton/",
+        "https://kenji.blog/es/p/leibniz/"
+      ]
+    },
+    "post/epsilon-delta-definition/index.fr.md": {
+      "source": "post/epsilon-delta-definition/index.md",
+      "sourceHash": "44211b743c7b2e78a6e10f2f8615860fa65de720ad792a34f9b99dd7d554d94f",
+      "translationHash": "cb781b442f21ddd7938c0552684cdf51dacce194569fe77375b83605d0b344f6",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all seven sections of the complete fr article with the revised Japanese source. Corrected the epsilon-delta quantifier and domain, historical chronology, Dirichlet graph explanation, and infinity definition; checked section coverage and localized wording."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for limit, domain, accumulation point, epsilon error tolerance, delta neighborhood, rational/irrational numbers, and infinity."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the limit definition and its negation, linear and quadratic epsilon-delta proofs, Dirichlet function counterexample, and the epsilon-M statement. The algebra and strict inequalities are valid."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid flowcharts with the source (epsilon-delta challenge and limit extensions). No executable code is present."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked two localized internal biography links (Newton and Leibniz) against existing translated article routes and the Australian Mathematical Sciences Institute history citation. Removed unrelated/misdirected links."
+        }
+      },
+      "summary": "Completed full fr translation review against the exact revised source and translation hashes. Recorded verified corrections to the mathematical definition, historical account, graph description, links, and metadata.",
+      "limitations": [
+        "Reviewer was Codex (AI); native-speaker editorial review has not been obtained.",
+        "The Hindi version uses different, valid linear/quadratic examples and adds sin(1/x); these were checked independently and retained as a localized adaptation.",
+        "Publication and post-publication verification remain pending."
+      ],
+      "references": [
+        "https://amsi.org.au/backup_ESA_2018.01.12/ESA_Senior_Years/SeniorTopic3/3a/3a_4history_4.html",
+        "https://kenji.blog/fr/p/newton/",
+        "https://kenji.blog/fr/p/leibniz/"
+      ]
+    },
+    "post/epsilon-delta-definition/index.hi.md": {
+      "source": "post/epsilon-delta-definition/index.md",
+      "sourceHash": "44211b743c7b2e78a6e10f2f8615860fa65de720ad792a34f9b99dd7d554d94f",
+      "translationHash": "881e4febfce26f4b7dd1f1a8070accc013ba91b008f47d994e3717fb2fb58112",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Hindi article with the corrected Japanese source, including its localized explanation and the additional sin(1/x) example. Preserved its valid alternate linear/quadratic examples, corrected the general quantifier/domain statements, and restored both source diagrams."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for limit, domain, accumulation point, epsilon error tolerance, delta neighborhood, rational/irrational numbers, and infinity."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified the Hindi proofs separately: lim(2x+1) at 3 uses delta=epsilon/2; lim x^2 at 2 uses delta=min(1,epsilon/5); checked the Dirichlet and sin(1/x) non-limit examples and the infinity definitions."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid flowcharts with the source (epsilon-delta challenge and limit extensions). No executable code is present."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked two localized internal biography links (Newton and Leibniz) against existing translated article routes and the Australian Mathematical Sciences Institute history citation. Removed unrelated/misdirected links."
+        }
+      },
+      "summary": "Completed full hi translation review against the exact revised source and translation hashes. Recorded verified corrections to the mathematical definition, historical account, graph description, links, and metadata.",
+      "limitations": [
+        "Reviewer was Codex (AI); native-speaker editorial review has not been obtained.",
+        "The Hindi version uses different, valid linear/quadratic examples and adds sin(1/x); these were checked independently and retained as a localized adaptation.",
+        "Publication and post-publication verification remain pending."
+      ],
+      "references": [
+        "https://amsi.org.au/backup_ESA_2018.01.12/ESA_Senior_Years/SeniorTopic3/3a/3a_4history_4.html",
+        "https://kenji.blog/hi/p/newton/",
+        "https://kenji.blog/hi/p/leibniz/"
+      ]
+    },
+    "post/epsilon-delta-definition/index.id.md": {
+      "source": "post/epsilon-delta-definition/index.md",
+      "sourceHash": "44211b743c7b2e78a6e10f2f8615860fa65de720ad792a34f9b99dd7d554d94f",
+      "translationHash": "e234b53d535899fc3e6461bdf74641e3568ee4a83ff70bbebb1ca8712a9cf2fc",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all seven sections of the complete id article with the revised Japanese source. Corrected the epsilon-delta quantifier and domain, historical chronology, Dirichlet graph explanation, and infinity definition; checked section coverage and localized wording."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for limit, domain, accumulation point, epsilon error tolerance, delta neighborhood, rational/irrational numbers, and infinity."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the limit definition and its negation, linear and quadratic epsilon-delta proofs, Dirichlet function counterexample, and the epsilon-M statement. The algebra and strict inequalities are valid."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid flowcharts with the source (epsilon-delta challenge and limit extensions). No executable code is present."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked two localized internal biography links (Newton and Leibniz) against existing translated article routes and the Australian Mathematical Sciences Institute history citation. Removed unrelated/misdirected links."
+        }
+      },
+      "summary": "Completed full id translation review against the exact revised source and translation hashes. Recorded verified corrections to the mathematical definition, historical account, graph description, links, and metadata.",
+      "limitations": [
+        "Reviewer was Codex (AI); native-speaker editorial review has not been obtained.",
+        "The Hindi version uses different, valid linear/quadratic examples and adds sin(1/x); these were checked independently and retained as a localized adaptation.",
+        "Publication and post-publication verification remain pending."
+      ],
+      "references": [
+        "https://amsi.org.au/backup_ESA_2018.01.12/ESA_Senior_Years/SeniorTopic3/3a/3a_4history_4.html",
+        "https://kenji.blog/id/p/newton/",
+        "https://kenji.blog/id/p/leibniz/"
+      ]
+    },
+    "post/epsilon-delta-definition/index.ko.md": {
+      "source": "post/epsilon-delta-definition/index.md",
+      "sourceHash": "44211b743c7b2e78a6e10f2f8615860fa65de720ad792a34f9b99dd7d554d94f",
+      "translationHash": "c7a319853bf73b342848889506fd9967d1257e5d6913979ab3e57818a6df2809",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all seven sections of the complete ko article with the revised Japanese source. Corrected the epsilon-delta quantifier and domain, historical chronology, Dirichlet graph explanation, and infinity definition; checked section coverage and localized wording."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for limit, domain, accumulation point, epsilon error tolerance, delta neighborhood, rational/irrational numbers, and infinity."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the limit definition and its negation, linear and quadratic epsilon-delta proofs, Dirichlet function counterexample, and the epsilon-M statement. The algebra and strict inequalities are valid."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid flowcharts with the source (epsilon-delta challenge and limit extensions). No executable code is present."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked two localized internal biography links (Newton and Leibniz) against existing translated article routes and the Australian Mathematical Sciences Institute history citation. Removed unrelated/misdirected links."
+        }
+      },
+      "summary": "Completed full ko translation review against the exact revised source and translation hashes. Recorded verified corrections to the mathematical definition, historical account, graph description, links, and metadata.",
+      "limitations": [
+        "Reviewer was Codex (AI); native-speaker editorial review has not been obtained.",
+        "The Hindi version uses different, valid linear/quadratic examples and adds sin(1/x); these were checked independently and retained as a localized adaptation.",
+        "Publication and post-publication verification remain pending."
+      ],
+      "references": [
+        "https://amsi.org.au/backup_ESA_2018.01.12/ESA_Senior_Years/SeniorTopic3/3a/3a_4history_4.html",
+        "https://kenji.blog/ko/p/newton/",
+        "https://kenji.blog/ko/p/leibniz/"
+      ]
+    },
+    "post/epsilon-delta-definition/index.pt.md": {
+      "source": "post/epsilon-delta-definition/index.md",
+      "sourceHash": "44211b743c7b2e78a6e10f2f8615860fa65de720ad792a34f9b99dd7d554d94f",
+      "translationHash": "77043b6e59b0513819cfd7dff3054959d9b60d107722d53cf6ec2e743aa2d000",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all seven sections of the complete pt article with the revised Japanese source. Corrected the epsilon-delta quantifier and domain, historical chronology, Dirichlet graph explanation, and infinity definition; checked section coverage and localized wording."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for limit, domain, accumulation point, epsilon error tolerance, delta neighborhood, rational/irrational numbers, and infinity."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the limit definition and its negation, linear and quadratic epsilon-delta proofs, Dirichlet function counterexample, and the epsilon-M statement. The algebra and strict inequalities are valid."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid flowcharts with the source (epsilon-delta challenge and limit extensions). No executable code is present."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked two localized internal biography links (Newton and Leibniz) against existing translated article routes and the Australian Mathematical Sciences Institute history citation. Removed unrelated/misdirected links."
+        }
+      },
+      "summary": "Completed full pt translation review against the exact revised source and translation hashes. Recorded verified corrections to the mathematical definition, historical account, graph description, links, and metadata.",
+      "limitations": [
+        "Reviewer was Codex (AI); native-speaker editorial review has not been obtained.",
+        "The Hindi version uses different, valid linear/quadratic examples and adds sin(1/x); these were checked independently and retained as a localized adaptation.",
+        "Publication and post-publication verification remain pending."
+      ],
+      "references": [
+        "https://amsi.org.au/backup_ESA_2018.01.12/ESA_Senior_Years/SeniorTopic3/3a/3a_4history_4.html",
+        "https://kenji.blog/pt/p/newton/",
+        "https://kenji.blog/pt/p/leibniz/"
+      ]
+    },
+    "post/epsilon-delta-definition/index.ru.md": {
+      "source": "post/epsilon-delta-definition/index.md",
+      "sourceHash": "44211b743c7b2e78a6e10f2f8615860fa65de720ad792a34f9b99dd7d554d94f",
+      "translationHash": "3aa6f69cda2b3b4f719cefb5860085d46c034b47ced0789300b32d9ce87dc6a1",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all seven sections of the complete ru article with the revised Japanese source. Corrected the epsilon-delta quantifier and domain, historical chronology, Dirichlet graph explanation, and infinity definition; checked section coverage and localized wording."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for limit, domain, accumulation point, epsilon error tolerance, delta neighborhood, rational/irrational numbers, and infinity."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the limit definition and its negation, linear and quadratic epsilon-delta proofs, Dirichlet function counterexample, and the epsilon-M statement. The algebra and strict inequalities are valid."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid flowcharts with the source (epsilon-delta challenge and limit extensions). No executable code is present."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked two localized internal biography links (Newton and Leibniz) against existing translated article routes and the Australian Mathematical Sciences Institute history citation. Removed unrelated/misdirected links."
+        }
+      },
+      "summary": "Completed full ru translation review against the exact revised source and translation hashes. Recorded verified corrections to the mathematical definition, historical account, graph description, links, and metadata.",
+      "limitations": [
+        "Reviewer was Codex (AI); native-speaker editorial review has not been obtained.",
+        "The Hindi version uses different, valid linear/quadratic examples and adds sin(1/x); these were checked independently and retained as a localized adaptation.",
+        "Publication and post-publication verification remain pending."
+      ],
+      "references": [
+        "https://amsi.org.au/backup_ESA_2018.01.12/ESA_Senior_Years/SeniorTopic3/3a/3a_4history_4.html",
+        "https://kenji.blog/ru/p/newton/",
+        "https://kenji.blog/ru/p/leibniz/"
+      ]
+    },
+    "post/epsilon-delta-definition/index.zh-cn.md": {
+      "source": "post/epsilon-delta-definition/index.md",
+      "sourceHash": "44211b743c7b2e78a6e10f2f8615860fa65de720ad792a34f9b99dd7d554d94f",
+      "translationHash": "c2a92a4802ffc728d0fd50144cf31c214df8b514a213b91f0c3d12bb23957332",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all seven sections of the complete zh-cn article with the revised Japanese source. Corrected the epsilon-delta quantifier and domain, historical chronology, Dirichlet graph explanation, and infinity definition; checked section coverage and localized wording."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for limit, domain, accumulation point, epsilon error tolerance, delta neighborhood, rational/irrational numbers, and infinity."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the limit definition and its negation, linear and quadratic epsilon-delta proofs, Dirichlet function counterexample, and the epsilon-M statement. The algebra and strict inequalities are valid."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid flowcharts with the source (epsilon-delta challenge and limit extensions). No executable code is present."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked two localized internal biography links (Newton and Leibniz) against existing translated article routes and the Australian Mathematical Sciences Institute history citation. Removed unrelated/misdirected links."
+        }
+      },
+      "summary": "Completed full zh-cn translation review against the exact revised source and translation hashes. Recorded verified corrections to the mathematical definition, historical account, graph description, links, and metadata.",
+      "limitations": [
+        "Reviewer was Codex (AI); native-speaker editorial review has not been obtained.",
+        "The Hindi version uses different, valid linear/quadratic examples and adds sin(1/x); these were checked independently and retained as a localized adaptation.",
+        "Publication and post-publication verification remain pending."
+      ],
+      "references": [
+        "https://amsi.org.au/backup_ESA_2018.01.12/ESA_Senior_Years/SeniorTopic3/3a/3a_4history_4.html",
+        "https://kenji.blog/zh-cn/p/newton/",
+        "https://kenji.blog/zh-cn/p/leibniz/"
+      ]
+    },
+    "post/epsilon-delta-definition/index.zh-tw.md": {
+      "source": "post/epsilon-delta-definition/index.md",
+      "sourceHash": "44211b743c7b2e78a6e10f2f8615860fa65de720ad792a34f9b99dd7d554d94f",
+      "translationHash": "c66d15f2cbc596dbde484a86b6aaaf1062979492c113fb35cb84eb54246072a7",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all seven sections of the complete zh-tw article with the revised Japanese source. Corrected the epsilon-delta quantifier and domain, historical chronology, Dirichlet graph explanation, and infinity definition; checked section coverage and localized wording."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for limit, domain, accumulation point, epsilon error tolerance, delta neighborhood, rational/irrational numbers, and infinity."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the limit definition and its negation, linear and quadratic epsilon-delta proofs, Dirichlet function counterexample, and the epsilon-M statement. The algebra and strict inequalities are valid."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid flowcharts with the source (epsilon-delta challenge and limit extensions). No executable code is present."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked two localized internal biography links (Newton and Leibniz) against existing translated article routes and the Australian Mathematical Sciences Institute history citation. Removed unrelated/misdirected links."
+        }
+      },
+      "summary": "Completed full zh-tw translation review against the exact revised source and translation hashes. Recorded verified corrections to the mathematical definition, historical account, graph description, links, and metadata.",
+      "limitations": [
+        "Reviewer was Codex (AI); native-speaker editorial review has not been obtained.",
+        "The Hindi version uses different, valid linear/quadratic examples and adds sin(1/x); these were checked independently and retained as a localized adaptation.",
+        "Publication and post-publication verification remain pending."
+      ],
+      "references": [
+        "https://amsi.org.au/backup_ESA_2018.01.12/ESA_Senior_Years/SeniorTopic3/3a/3a_4history_4.html",
+        "https://kenji.blog/zh-tw/p/newton/",
+        "https://kenji.blog/zh-tw/p/leibniz/"
+      ]
+    }
+  }
+}

@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/リシャールのパラドックス/index.ar.md": {
+      "source": "post/リシャールのパラドックス/index.md",
+      "sourceHash": "63d98f3edc96af2e5da094914acb232cb9844969ac6a4dae5aa16c84484f1c30",
+      "translationHash": "9190b6cd85b1e52f1eac5fc791bc4c8a922103eaaae3d007a8fa4303871415f9",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で定義可能な実数の仮想一覧と対角構成を照合。定義可能性と計算可能性の混同を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "対象言語とメタ言語、ゲーデル数、形式体系の条件をStanford Encyclopedia of Philosophyと照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "各行の対角桁を1または2に置換して二重小数表現を回避。有限例と図を数値テスト。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。13版のMermaid図と数式をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Stanford Encyclopediaの意味論的パラドックスと不完全性定理の解説を追加。"
+        }
+      },
+      "summary": "対角線の桁の選び方と一覧の仮定を修正。ゲーデルの定理に必要な形式的条件を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/リシャールのパラドックス/index.de.md": {
+      "source": "post/リシャールのパラドックス/index.md",
+      "sourceHash": "63d98f3edc96af2e5da094914acb232cb9844969ac6a4dae5aa16c84484f1c30",
+      "translationHash": "8629c5f5844e04eca955a3a08eb85d570cf9ef083809aded131cb6c6e52ed0f0",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で定義可能な実数の仮想一覧と対角構成を照合。定義可能性と計算可能性の混同を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "対象言語とメタ言語、ゲーデル数、形式体系の条件をStanford Encyclopedia of Philosophyと照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "各行の対角桁を1または2に置換して二重小数表現を回避。有限例と図を数値テスト。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。13版のMermaid図と数式をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Stanford Encyclopediaの意味論的パラドックスと不完全性定理の解説を追加。"
+        }
+      },
+      "summary": "対角線の桁の選び方と一覧の仮定を修正。ゲーデルの定理に必要な形式的条件を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/リシャールのパラドックス/index.en.md": {
+      "source": "post/リシャールのパラドックス/index.md",
+      "sourceHash": "63d98f3edc96af2e5da094914acb232cb9844969ac6a4dae5aa16c84484f1c30",
+      "translationHash": "99ae0144a0097f1594e32400e82128f61b2da1f4d634bbdbc72f65ba6c81bed2",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で定義可能な実数の仮想一覧と対角構成を照合。定義可能性と計算可能性の混同を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "対象言語とメタ言語、ゲーデル数、形式体系の条件をStanford Encyclopedia of Philosophyと照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "各行の対角桁を1または2に置換して二重小数表現を回避。有限例と図を数値テスト。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。13版のMermaid図と数式をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Stanford Encyclopediaの意味論的パラドックスと不完全性定理の解説を追加。"
+        }
+      },
+      "summary": "対角線の桁の選び方と一覧の仮定を修正。ゲーデルの定理に必要な形式的条件を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/リシャールのパラドックス/index.es.md": {
+      "source": "post/リシャールのパラドックス/index.md",
+      "sourceHash": "63d98f3edc96af2e5da094914acb232cb9844969ac6a4dae5aa16c84484f1c30",
+      "translationHash": "374bcca84bf91c987b636bc9d1b08187a3702ce629d8f016dd770662ee0098f5",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で定義可能な実数の仮想一覧と対角構成を照合。定義可能性と計算可能性の混同を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "対象言語とメタ言語、ゲーデル数、形式体系の条件をStanford Encyclopedia of Philosophyと照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "各行の対角桁を1または2に置換して二重小数表現を回避。有限例と図を数値テスト。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。13版のMermaid図と数式をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Stanford Encyclopediaの意味論的パラドックスと不完全性定理の解説を追加。"
+        }
+      },
+      "summary": "対角線の桁の選び方と一覧の仮定を修正。ゲーデルの定理に必要な形式的条件を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/リシャールのパラドックス/index.fr.md": {
+      "source": "post/リシャールのパラドックス/index.md",
+      "sourceHash": "63d98f3edc96af2e5da094914acb232cb9844969ac6a4dae5aa16c84484f1c30",
+      "translationHash": "e5f60fdfe77b207345484d149cd8475717e98381fdb90bd293a18de2111f98cf",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で定義可能な実数の仮想一覧と対角構成を照合。定義可能性と計算可能性の混同を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "対象言語とメタ言語、ゲーデル数、形式体系の条件をStanford Encyclopedia of Philosophyと照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "各行の対角桁を1または2に置換して二重小数表現を回避。有限例と図を数値テスト。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。13版のMermaid図と数式をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Stanford Encyclopediaの意味論的パラドックスと不完全性定理の解説を追加。"
+        }
+      },
+      "summary": "対角線の桁の選び方と一覧の仮定を修正。ゲーデルの定理に必要な形式的条件を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/リシャールのパラドックス/index.hi.md": {
+      "source": "post/リシャールのパラドックス/index.md",
+      "sourceHash": "63d98f3edc96af2e5da094914acb232cb9844969ac6a4dae5aa16c84484f1c30",
+      "translationHash": "53a713f4350801e538a9dbb1b54f0fb8d1dd5e99136df18cb79f6375f8c4ab05",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で定義可能な実数の仮想一覧と対角構成を照合。定義可能性と計算可能性の混同を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "対象言語とメタ言語、ゲーデル数、形式体系の条件をStanford Encyclopedia of Philosophyと照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "各行の対角桁を1または2に置換して二重小数表現を回避。有限例と図を数値テスト。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。13版のMermaid図と数式をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Stanford Encyclopediaの意味論的パラドックスと不完全性定理の解説を追加。"
+        }
+      },
+      "summary": "対角線の桁の選び方と一覧の仮定を修正。ゲーデルの定理に必要な形式的条件を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/リシャールのパラドックス/index.id.md": {
+      "source": "post/リシャールのパラドックス/index.md",
+      "sourceHash": "63d98f3edc96af2e5da094914acb232cb9844969ac6a4dae5aa16c84484f1c30",
+      "translationHash": "4b5c62ad5460002c7a918c546adbcf23a68b95eaf4e0788141e0d08fa27381fb",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で定義可能な実数の仮想一覧と対角構成を照合。定義可能性と計算可能性の混同を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "対象言語とメタ言語、ゲーデル数、形式体系の条件をStanford Encyclopedia of Philosophyと照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "各行の対角桁を1または2に置換して二重小数表現を回避。有限例と図を数値テスト。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。13版のMermaid図と数式をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Stanford Encyclopediaの意味論的パラドックスと不完全性定理の解説を追加。"
+        }
+      },
+      "summary": "対角線の桁の選び方と一覧の仮定を修正。ゲーデルの定理に必要な形式的条件を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/リシャールのパラドックス/index.ko.md": {
+      "source": "post/リシャールのパラドックス/index.md",
+      "sourceHash": "63d98f3edc96af2e5da094914acb232cb9844969ac6a4dae5aa16c84484f1c30",
+      "translationHash": "e0bb739b2db0db1a8cd92ad14ac824a5e6ebf978983bc641a35872349ba0fbb8",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で定義可能な実数の仮想一覧と対角構成を照合。定義可能性と計算可能性の混同を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "対象言語とメタ言語、ゲーデル数、形式体系の条件をStanford Encyclopedia of Philosophyと照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "各行の対角桁を1または2に置換して二重小数表現を回避。有限例と図を数値テスト。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。13版のMermaid図と数式をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Stanford Encyclopediaの意味論的パラドックスと不完全性定理の解説を追加。"
+        }
+      },
+      "summary": "対角線の桁の選び方と一覧の仮定を修正。ゲーデルの定理に必要な形式的条件を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/リシャールのパラドックス/index.pt.md": {
+      "source": "post/リシャールのパラドックス/index.md",
+      "sourceHash": "63d98f3edc96af2e5da094914acb232cb9844969ac6a4dae5aa16c84484f1c30",
+      "translationHash": "fe90282b4130757ad2fbb56230aebe8a98359e68420a10e5d3de98e44ae3a33c",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で定義可能な実数の仮想一覧と対角構成を照合。定義可能性と計算可能性の混同を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "対象言語とメタ言語、ゲーデル数、形式体系の条件をStanford Encyclopedia of Philosophyと照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "各行の対角桁を1または2に置換して二重小数表現を回避。有限例と図を数値テスト。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。13版のMermaid図と数式をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Stanford Encyclopediaの意味論的パラドックスと不完全性定理の解説を追加。"
+        }
+      },
+      "summary": "対角線の桁の選び方と一覧の仮定を修正。ゲーデルの定理に必要な形式的条件を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/リシャールのパラドックス/index.ru.md": {
+      "source": "post/リシャールのパラドックス/index.md",
+      "sourceHash": "63d98f3edc96af2e5da094914acb232cb9844969ac6a4dae5aa16c84484f1c30",
+      "translationHash": "9d36facf0f9006ea664cd28d50fdb3fe52b4aff3ca941026906f84e613ae91d2",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で定義可能な実数の仮想一覧と対角構成を照合。定義可能性と計算可能性の混同を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "対象言語とメタ言語、ゲーデル数、形式体系の条件をStanford Encyclopedia of Philosophyと照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "各行の対角桁を1または2に置換して二重小数表現を回避。有限例と図を数値テスト。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。13版のMermaid図と数式をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Stanford Encyclopediaの意味論的パラドックスと不完全性定理の解説を追加。"
+        }
+      },
+      "summary": "対角線の桁の選び方と一覧の仮定を修正。ゲーデルの定理に必要な形式的条件を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/リシャールのパラドックス/index.zh-cn.md": {
+      "source": "post/リシャールのパラドックス/index.md",
+      "sourceHash": "63d98f3edc96af2e5da094914acb232cb9844969ac6a4dae5aa16c84484f1c30",
+      "translationHash": "f149b63932a09b05615e6497f8e7a75853d0260801cb41374fd0881bb802ef71",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で定義可能な実数の仮想一覧と対角構成を照合。定義可能性と計算可能性の混同を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "対象言語とメタ言語、ゲーデル数、形式体系の条件をStanford Encyclopedia of Philosophyと照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "各行の対角桁を1または2に置換して二重小数表現を回避。有限例と図を数値テスト。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。13版のMermaid図と数式をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Stanford Encyclopediaの意味論的パラドックスと不完全性定理の解説を追加。"
+        }
+      },
+      "summary": "対角線の桁の選び方と一覧の仮定を修正。ゲーデルの定理に必要な形式的条件を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/リシャールのパラドックス/index.zh-tw.md": {
+      "source": "post/リシャールのパラドックス/index.md",
+      "sourceHash": "63d98f3edc96af2e5da094914acb232cb9844969ac6a4dae5aa16c84484f1c30",
+      "translationHash": "acbac3ab5fbfbc962e166c266f72ba57a67603ef41549015097c0aac7344c009",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で定義可能な実数の仮想一覧と対角構成を照合。定義可能性と計算可能性の混同を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "対象言語とメタ言語、ゲーデル数、形式体系の条件をStanford Encyclopedia of Philosophyと照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "各行の対角桁を1または2に置換して二重小数表現を回避。有限例と図を数値テスト。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。13版のMermaid図と数式をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Stanford Encyclopediaの意味論的パラドックスと不完全性定理の解説を追加。"
+        }
+      },
+      "summary": "対角線の桁の選び方と一覧の仮定を修正。ゲーデルの定理に必要な形式的条件を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    }
+  }
+}

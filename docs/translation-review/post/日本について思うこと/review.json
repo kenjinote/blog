@@ -1,0 +1,450 @@
+{
+  "version": 1,
+  "article": "post/日本について思うこと/index.md",
+  "reviews": {
+    "post/日本について思うこと/index.ar.md": {
+      "source": "post/日本について思うこと/index.md",
+      "sourceHash": "30799e7785e0e1bb317777d28c4605f74a3980c1b1049f6cbc036386f3cb8c33",
+      "translationHash": "c2bfedbd522e3e2d3a017bb7ba9c82bf8f968a6ebdfa97f200728b00b9aca1f4",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full article with Japanese. Corrected the blanket claim that most scholarships are interest-bearing; distinguished grants and repayable loans; scoped 51.1% to FY2024 daytime undergraduate students receiving any aid; scoped ¥3.23m and 15 years to undergraduate borrowers whose JASSO loans ended March 2025; retained the 2022 essay date and dated the 2026 data update; presented fertility effects as concern, not established causation; and labeled cultural traits as AI-generated generalizations."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terminology for non-repayable grant aid, repayable loans, JASSO Type 1 (interest-free), Type 2 (interest-bearing), recipient population, average total loan and repayment period. Distinguished historic charts from current survey figures."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations or mathematical derivations occur in this article. Numeric claims were separately checked for value, date, unit and population."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code examples occur in this article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified all three official JASSO destinations are present in the rendered page, both local chart assets appear, the output has one canonical URL and 14 unique hreflang values, and the previous unrelated Kubernetes link is absent."
+        }
+      },
+      "summary": "Full Arabic article compared with the current Japanese source; corrected aid-program facts, survey and borrower scope, dates, unsupported causal wording, AI cultural generalizations, and references. The rendered page and localization metadata were checked.",
+      "limitations": [
+        "AI reviewer; no independent native-speaker, translator, or policy expert confirmation.",
+        "The tuition and student-aid charts are historical; the receipt-rate chart ends in 2016 and is not a current figure.",
+        "Remote destinations were checked as published official JASSO URLs in rendered output; no live HTTP availability check was recorded.",
+        "No deployment was performed; post-publication verification remains pending."
+      ]
+    },
+    "post/日本について思うこと/index.de.md": {
+      "source": "post/日本について思うこと/index.md",
+      "sourceHash": "30799e7785e0e1bb317777d28c4605f74a3980c1b1049f6cbc036386f3cb8c33",
+      "translationHash": "7a66737eec5ccc05b3a7d6ec59b815187a5204ff03bf4d577f6bc23fd4cbe4cb",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full article with Japanese. Corrected the blanket claim that most scholarships are interest-bearing; distinguished grants and repayable loans; scoped 51.1% to FY2024 daytime undergraduate students receiving any aid; scoped ¥3.23m and 15 years to undergraduate borrowers whose JASSO loans ended March 2025; retained the 2022 essay date and dated the 2026 data update; presented fertility effects as concern, not established causation; and labeled cultural traits as AI-generated generalizations."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terminology for non-repayable grant aid, repayable loans, JASSO Type 1 (interest-free), Type 2 (interest-bearing), recipient population, average total loan and repayment period. Distinguished historic charts from current survey figures."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations or mathematical derivations occur in this article. Numeric claims were separately checked for value, date, unit and population."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code examples occur in this article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified all three official JASSO destinations are present in the rendered page, both local chart assets appear, the output has one canonical URL and 14 unique hreflang values, and the previous unrelated Kubernetes link is absent."
+        }
+      },
+      "summary": "Full German article compared with the current Japanese source; corrected aid-program facts, survey and borrower scope, dates, unsupported causal wording, AI cultural generalizations, and references. The rendered page and localization metadata were checked.",
+      "limitations": [
+        "AI reviewer; no independent native-speaker, translator, or policy expert confirmation.",
+        "The tuition and student-aid charts are historical; the receipt-rate chart ends in 2016 and is not a current figure.",
+        "Remote destinations were checked as published official JASSO URLs in rendered output; no live HTTP availability check was recorded.",
+        "No deployment was performed; post-publication verification remains pending."
+      ]
+    },
+    "post/日本について思うこと/index.en.md": {
+      "source": "post/日本について思うこと/index.md",
+      "sourceHash": "30799e7785e0e1bb317777d28c4605f74a3980c1b1049f6cbc036386f3cb8c33",
+      "translationHash": "b18819624a5a072efe13a20b512b63805a83414fcd2d72fd2e44fadddec5ed84",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full article with Japanese. Corrected the blanket claim that most scholarships are interest-bearing; distinguished grants and repayable loans; scoped 51.1% to FY2024 daytime undergraduate students receiving any aid; scoped ¥3.23m and 15 years to undergraduate borrowers whose JASSO loans ended March 2025; retained the 2022 essay date and dated the 2026 data update; presented fertility effects as concern, not established causation; and labeled cultural traits as AI-generated generalizations."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terminology for non-repayable grant aid, repayable loans, JASSO Type 1 (interest-free), Type 2 (interest-bearing), recipient population, average total loan and repayment period. Distinguished historic charts from current survey figures."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations or mathematical derivations occur in this article. Numeric claims were separately checked for value, date, unit and population."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code examples occur in this article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified all three official JASSO destinations are present in the rendered page, both local chart assets appear, the output has one canonical URL and 14 unique hreflang values, and the previous unrelated Kubernetes link is absent."
+        }
+      },
+      "summary": "Full English article compared with the current Japanese source; corrected aid-program facts, survey and borrower scope, dates, unsupported causal wording, AI cultural generalizations, and references. The rendered page and localization metadata were checked.",
+      "limitations": [
+        "AI reviewer; no independent native-speaker, translator, or policy expert confirmation.",
+        "The tuition and student-aid charts are historical; the receipt-rate chart ends in 2016 and is not a current figure.",
+        "Remote destinations were checked as published official JASSO URLs in rendered output; no live HTTP availability check was recorded.",
+        "No deployment was performed; post-publication verification remains pending."
+      ]
+    },
+    "post/日本について思うこと/index.es.md": {
+      "source": "post/日本について思うこと/index.md",
+      "sourceHash": "30799e7785e0e1bb317777d28c4605f74a3980c1b1049f6cbc036386f3cb8c33",
+      "translationHash": "175f1b839b90aa45f33bdd177c33b6cc2e72fdb055a1d968c2552b9d95ec9ada",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full article with Japanese. Corrected the blanket claim that most scholarships are interest-bearing; distinguished grants and repayable loans; scoped 51.1% to FY2024 daytime undergraduate students receiving any aid; scoped ¥3.23m and 15 years to undergraduate borrowers whose JASSO loans ended March 2025; retained the 2022 essay date and dated the 2026 data update; presented fertility effects as concern, not established causation; and labeled cultural traits as AI-generated generalizations."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terminology for non-repayable grant aid, repayable loans, JASSO Type 1 (interest-free), Type 2 (interest-bearing), recipient population, average total loan and repayment period. Distinguished historic charts from current survey figures."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations or mathematical derivations occur in this article. Numeric claims were separately checked for value, date, unit and population."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code examples occur in this article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified all three official JASSO destinations are present in the rendered page, both local chart assets appear, the output has one canonical URL and 14 unique hreflang values, and the previous unrelated Kubernetes link is absent."
+        }
+      },
+      "summary": "Full Spanish article compared with the current Japanese source; corrected aid-program facts, survey and borrower scope, dates, unsupported causal wording, AI cultural generalizations, and references. The rendered page and localization metadata were checked.",
+      "limitations": [
+        "AI reviewer; no independent native-speaker, translator, or policy expert confirmation.",
+        "The tuition and student-aid charts are historical; the receipt-rate chart ends in 2016 and is not a current figure.",
+        "Remote destinations were checked as published official JASSO URLs in rendered output; no live HTTP availability check was recorded.",
+        "No deployment was performed; post-publication verification remains pending."
+      ]
+    },
+    "post/日本について思うこと/index.fr.md": {
+      "source": "post/日本について思うこと/index.md",
+      "sourceHash": "30799e7785e0e1bb317777d28c4605f74a3980c1b1049f6cbc036386f3cb8c33",
+      "translationHash": "b83a864bb8f240cdb728cc08d0272654a6b70a76deff8fd3a149c2bbf4cdfbd7",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full article with Japanese. Corrected the blanket claim that most scholarships are interest-bearing; distinguished grants and repayable loans; scoped 51.1% to FY2024 daytime undergraduate students receiving any aid; scoped ¥3.23m and 15 years to undergraduate borrowers whose JASSO loans ended March 2025; retained the 2022 essay date and dated the 2026 data update; presented fertility effects as concern, not established causation; and labeled cultural traits as AI-generated generalizations."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terminology for non-repayable grant aid, repayable loans, JASSO Type 1 (interest-free), Type 2 (interest-bearing), recipient population, average total loan and repayment period. Distinguished historic charts from current survey figures."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations or mathematical derivations occur in this article. Numeric claims were separately checked for value, date, unit and population."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code examples occur in this article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified all three official JASSO destinations are present in the rendered page, both local chart assets appear, the output has one canonical URL and 14 unique hreflang values, and the previous unrelated Kubernetes link is absent."
+        }
+      },
+      "summary": "Full French article compared with the current Japanese source; corrected aid-program facts, survey and borrower scope, dates, unsupported causal wording, AI cultural generalizations, and references. The rendered page and localization metadata were checked.",
+      "limitations": [
+        "AI reviewer; no independent native-speaker, translator, or policy expert confirmation.",
+        "The tuition and student-aid charts are historical; the receipt-rate chart ends in 2016 and is not a current figure.",
+        "Remote destinations were checked as published official JASSO URLs in rendered output; no live HTTP availability check was recorded.",
+        "No deployment was performed; post-publication verification remains pending."
+      ]
+    },
+    "post/日本について思うこと/index.hi.md": {
+      "source": "post/日本について思うこと/index.md",
+      "sourceHash": "30799e7785e0e1bb317777d28c4605f74a3980c1b1049f6cbc036386f3cb8c33",
+      "translationHash": "4aaefe3601a361574480c7a2a060dde3fa027e77dbda2fc2480a2635f6d310b7",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full article with Japanese. Corrected the blanket claim that most scholarships are interest-bearing; distinguished grants and repayable loans; scoped 51.1% to FY2024 daytime undergraduate students receiving any aid; scoped ¥3.23m and 15 years to undergraduate borrowers whose JASSO loans ended March 2025; retained the 2022 essay date and dated the 2026 data update; presented fertility effects as concern, not established causation; and labeled cultural traits as AI-generated generalizations."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terminology for non-repayable grant aid, repayable loans, JASSO Type 1 (interest-free), Type 2 (interest-bearing), recipient population, average total loan and repayment period. Distinguished historic charts from current survey figures."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations or mathematical derivations occur in this article. Numeric claims were separately checked for value, date, unit and population."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code examples occur in this article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified all three official JASSO destinations are present in the rendered page, both local chart assets appear, the output has one canonical URL and 14 unique hreflang values, and the previous unrelated Kubernetes link is absent."
+        }
+      },
+      "summary": "Full Hindi article compared with the current Japanese source; corrected aid-program facts, survey and borrower scope, dates, unsupported causal wording, AI cultural generalizations, and references. The rendered page and localization metadata were checked.",
+      "limitations": [
+        "AI reviewer; no independent native-speaker, translator, or policy expert confirmation.",
+        "The tuition and student-aid charts are historical; the receipt-rate chart ends in 2016 and is not a current figure.",
+        "Remote destinations were checked as published official JASSO URLs in rendered output; no live HTTP availability check was recorded.",
+        "No deployment was performed; post-publication verification remains pending."
+      ]
+    },
+    "post/日本について思うこと/index.id.md": {
+      "source": "post/日本について思うこと/index.md",
+      "sourceHash": "30799e7785e0e1bb317777d28c4605f74a3980c1b1049f6cbc036386f3cb8c33",
+      "translationHash": "ab667176f3b00ce10e8b86721b1d41d3d5c66d2b82eeeb27c37f473de5b02798",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full article with Japanese. Corrected the blanket claim that most scholarships are interest-bearing; distinguished grants and repayable loans; scoped 51.1% to FY2024 daytime undergraduate students receiving any aid; scoped ¥3.23m and 15 years to undergraduate borrowers whose JASSO loans ended March 2025; retained the 2022 essay date and dated the 2026 data update; presented fertility effects as concern, not established causation; and labeled cultural traits as AI-generated generalizations."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terminology for non-repayable grant aid, repayable loans, JASSO Type 1 (interest-free), Type 2 (interest-bearing), recipient population, average total loan and repayment period. Distinguished historic charts from current survey figures."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations or mathematical derivations occur in this article. Numeric claims were separately checked for value, date, unit and population."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code examples occur in this article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified all three official JASSO destinations are present in the rendered page, both local chart assets appear, the output has one canonical URL and 14 unique hreflang values, and the previous unrelated Kubernetes link is absent."
+        }
+      },
+      "summary": "Full Indonesian article compared with the current Japanese source; corrected aid-program facts, survey and borrower scope, dates, unsupported causal wording, AI cultural generalizations, and references. The rendered page and localization metadata were checked.",
+      "limitations": [
+        "AI reviewer; no independent native-speaker, translator, or policy expert confirmation.",
+        "The tuition and student-aid charts are historical; the receipt-rate chart ends in 2016 and is not a current figure.",
+        "Remote destinations were checked as published official JASSO URLs in rendered output; no live HTTP availability check was recorded.",
+        "No deployment was performed; post-publication verification remains pending."
+      ]
+    },
+    "post/日本について思うこと/index.ko.md": {
+      "source": "post/日本について思うこと/index.md",
+      "sourceHash": "30799e7785e0e1bb317777d28c4605f74a3980c1b1049f6cbc036386f3cb8c33",
+      "translationHash": "a756051513b909a39a5a1f6bd653857d11b0bc86d76170760b189632f67dca64",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full article with Japanese. Corrected the blanket claim that most scholarships are interest-bearing; distinguished grants and repayable loans; scoped 51.1% to FY2024 daytime undergraduate students receiving any aid; scoped ¥3.23m and 15 years to undergraduate borrowers whose JASSO loans ended March 2025; retained the 2022 essay date and dated the 2026 data update; presented fertility effects as concern, not established causation; and labeled cultural traits as AI-generated generalizations."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terminology for non-repayable grant aid, repayable loans, JASSO Type 1 (interest-free), Type 2 (interest-bearing), recipient population, average total loan and repayment period. Distinguished historic charts from current survey figures."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations or mathematical derivations occur in this article. Numeric claims were separately checked for value, date, unit and population."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code examples occur in this article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified all three official JASSO destinations are present in the rendered page, both local chart assets appear, the output has one canonical URL and 14 unique hreflang values, and the previous unrelated Kubernetes link is absent."
+        }
+      },
+      "summary": "Full Korean article compared with the current Japanese source; corrected aid-program facts, survey and borrower scope, dates, unsupported causal wording, AI cultural generalizations, and references. The rendered page and localization metadata were checked.",
+      "limitations": [
+        "AI reviewer; no independent native-speaker, translator, or policy expert confirmation.",
+        "The tuition and student-aid charts are historical; the receipt-rate chart ends in 2016 and is not a current figure.",
+        "Remote destinations were checked as published official JASSO URLs in rendered output; no live HTTP availability check was recorded.",
+        "No deployment was performed; post-publication verification remains pending."
+      ]
+    },
+    "post/日本について思うこと/index.pt.md": {
+      "source": "post/日本について思うこと/index.md",
+      "sourceHash": "30799e7785e0e1bb317777d28c4605f74a3980c1b1049f6cbc036386f3cb8c33",
+      "translationHash": "5c48f993289460e0bd718a0f0bc31e095b9b15f4e94912cde9a11b93fcbf8380",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full article with Japanese. Corrected the blanket claim that most scholarships are interest-bearing; distinguished grants and repayable loans; scoped 51.1% to FY2024 daytime undergraduate students receiving any aid; scoped ¥3.23m and 15 years to undergraduate borrowers whose JASSO loans ended March 2025; retained the 2022 essay date and dated the 2026 data update; presented fertility effects as concern, not established causation; and labeled cultural traits as AI-generated generalizations."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terminology for non-repayable grant aid, repayable loans, JASSO Type 1 (interest-free), Type 2 (interest-bearing), recipient population, average total loan and repayment period. Distinguished historic charts from current survey figures."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations or mathematical derivations occur in this article. Numeric claims were separately checked for value, date, unit and population."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code examples occur in this article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified all three official JASSO destinations are present in the rendered page, both local chart assets appear, the output has one canonical URL and 14 unique hreflang values, and the previous unrelated Kubernetes link is absent."
+        }
+      },
+      "summary": "Full Portuguese article compared with the current Japanese source; corrected aid-program facts, survey and borrower scope, dates, unsupported causal wording, AI cultural generalizations, and references. The rendered page and localization metadata were checked.",
+      "limitations": [
+        "AI reviewer; no independent native-speaker, translator, or policy expert confirmation.",
+        "The tuition and student-aid charts are historical; the receipt-rate chart ends in 2016 and is not a current figure.",
+        "Remote destinations were checked as published official JASSO URLs in rendered output; no live HTTP availability check was recorded.",
+        "No deployment was performed; post-publication verification remains pending."
+      ]
+    },
+    "post/日本について思うこと/index.ru.md": {
+      "source": "post/日本について思うこと/index.md",
+      "sourceHash": "30799e7785e0e1bb317777d28c4605f74a3980c1b1049f6cbc036386f3cb8c33",
+      "translationHash": "24b29a3a1e6253711e2e4046612f493d1989a1331de92862d7edcc6d134fd3b0",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full article with Japanese. Corrected the blanket claim that most scholarships are interest-bearing; distinguished grants and repayable loans; scoped 51.1% to FY2024 daytime undergraduate students receiving any aid; scoped ¥3.23m and 15 years to undergraduate borrowers whose JASSO loans ended March 2025; retained the 2022 essay date and dated the 2026 data update; presented fertility effects as concern, not established causation; and labeled cultural traits as AI-generated generalizations."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terminology for non-repayable grant aid, repayable loans, JASSO Type 1 (interest-free), Type 2 (interest-bearing), recipient population, average total loan and repayment period. Distinguished historic charts from current survey figures."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations or mathematical derivations occur in this article. Numeric claims were separately checked for value, date, unit and population."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code examples occur in this article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified all three official JASSO destinations are present in the rendered page, both local chart assets appear, the output has one canonical URL and 14 unique hreflang values, and the previous unrelated Kubernetes link is absent."
+        }
+      },
+      "summary": "Full Russian article compared with the current Japanese source; corrected aid-program facts, survey and borrower scope, dates, unsupported causal wording, AI cultural generalizations, and references. The rendered page and localization metadata were checked.",
+      "limitations": [
+        "AI reviewer; no independent native-speaker, translator, or policy expert confirmation.",
+        "The tuition and student-aid charts are historical; the receipt-rate chart ends in 2016 and is not a current figure.",
+        "Remote destinations were checked as published official JASSO URLs in rendered output; no live HTTP availability check was recorded.",
+        "No deployment was performed; post-publication verification remains pending."
+      ]
+    },
+    "post/日本について思うこと/index.zh-cn.md": {
+      "source": "post/日本について思うこと/index.md",
+      "sourceHash": "30799e7785e0e1bb317777d28c4605f74a3980c1b1049f6cbc036386f3cb8c33",
+      "translationHash": "1644f2e2a11a4db4f276c22310bd585e5d4feec0d2a6e94dcbeff424c4a3639f",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full article with Japanese. Corrected the blanket claim that most scholarships are interest-bearing; distinguished grants and repayable loans; scoped 51.1% to FY2024 daytime undergraduate students receiving any aid; scoped ¥3.23m and 15 years to undergraduate borrowers whose JASSO loans ended March 2025; retained the 2022 essay date and dated the 2026 data update; presented fertility effects as concern, not established causation; and labeled cultural traits as AI-generated generalizations."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terminology for non-repayable grant aid, repayable loans, JASSO Type 1 (interest-free), Type 2 (interest-bearing), recipient population, average total loan and repayment period. Distinguished historic charts from current survey figures."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations or mathematical derivations occur in this article. Numeric claims were separately checked for value, date, unit and population."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code examples occur in this article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified all three official JASSO destinations are present in the rendered page, both local chart assets appear, the output has one canonical URL and 14 unique hreflang values, and the previous unrelated Kubernetes link is absent."
+        }
+      },
+      "summary": "Full Simplified Chinese article compared with the current Japanese source; corrected aid-program facts, survey and borrower scope, dates, unsupported causal wording, AI cultural generalizations, and references. The rendered page and localization metadata were checked.",
+      "limitations": [
+        "AI reviewer; no independent native-speaker, translator, or policy expert confirmation.",
+        "The tuition and student-aid charts are historical; the receipt-rate chart ends in 2016 and is not a current figure.",
+        "Remote destinations were checked as published official JASSO URLs in rendered output; no live HTTP availability check was recorded.",
+        "No deployment was performed; post-publication verification remains pending."
+      ]
+    },
+    "post/日本について思うこと/index.zh-tw.md": {
+      "source": "post/日本について思うこと/index.md",
+      "sourceHash": "30799e7785e0e1bb317777d28c4605f74a3980c1b1049f6cbc036386f3cb8c33",
+      "translationHash": "fd410aa981dd4a7baaf9efa0fb50d097e6080e952a2c1be5b7d1516bc1713943",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full article with Japanese. Corrected the blanket claim that most scholarships are interest-bearing; distinguished grants and repayable loans; scoped 51.1% to FY2024 daytime undergraduate students receiving any aid; scoped ¥3.23m and 15 years to undergraduate borrowers whose JASSO loans ended March 2025; retained the 2022 essay date and dated the 2026 data update; presented fertility effects as concern, not established causation; and labeled cultural traits as AI-generated generalizations."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terminology for non-repayable grant aid, repayable loans, JASSO Type 1 (interest-free), Type 2 (interest-bearing), recipient population, average total loan and repayment period. Distinguished historic charts from current survey figures."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations or mathematical derivations occur in this article. Numeric claims were separately checked for value, date, unit and population."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code examples occur in this article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified all three official JASSO destinations are present in the rendered page, both local chart assets appear, the output has one canonical URL and 14 unique hreflang values, and the previous unrelated Kubernetes link is absent."
+        }
+      },
+      "summary": "Full Traditional Chinese article compared with the current Japanese source; corrected aid-program facts, survey and borrower scope, dates, unsupported causal wording, AI cultural generalizations, and references. The rendered page and localization metadata were checked.",
+      "limitations": [
+        "AI reviewer; no independent native-speaker, translator, or policy expert confirmation.",
+        "The tuition and student-aid charts are historical; the receipt-rate chart ends in 2016 and is not a current figure.",
+        "Remote destinations were checked as published official JASSO URLs in rendered output; no live HTTP availability check was recorded.",
+        "No deployment was performed; post-publication verification remains pending."
+      ]
+    }
+  }
+}

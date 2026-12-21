@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/inclusion-exclusion-principle/index.ar.md": {
+      "source": "post/inclusion-exclusion-principle/index.md",
+      "sourceHash": "33f3255e7f1dad3328ccc4087efec84ac57c96734188c60905a4366775bb854d",
+      "translationHash": "bf0f9e3cba01f17918a73b7ebcb8d96bed0c400a4f040080c849d2ace7eec72a",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の2・3・n集合の包除、オイラー関数、完全順列の説明と例を照合。有限集合と相異なる素因数の条件を補足。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "和集合、共通部分、濃度、素因数、完全順列、最小公倍数の用語と記号を比較。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "二項係数による証明、φ(N)、完全順列の式を確認。1〜100の例を再計算して74を確認。表示数式を全版で比較。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "最小公倍数にmath.lcmを使用し、入力範囲を検査。13版の関数を総当たりの結果と比較し、重複・合成数・空リスト・不正入力をテスト。13版をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MITの包除原理資料とPythonのmath.lcm資料を参照。13件のサイト内パスが既存の全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "有限集合と素因数の条件を明記し、コードを重複・合成数にも対応する最小公倍数計算に修正。計算量の説明を補足。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認と全ページのアクセシビリティ確認は未実施。"
+      ]
+    },
+    "post/inclusion-exclusion-principle/index.de.md": {
+      "source": "post/inclusion-exclusion-principle/index.md",
+      "sourceHash": "33f3255e7f1dad3328ccc4087efec84ac57c96734188c60905a4366775bb854d",
+      "translationHash": "f29ceeab11a767dfc58252a5c14e01040fd797c048b58a67f60572227f16b610",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の2・3・n集合の包除、オイラー関数、完全順列の説明と例を照合。有限集合と相異なる素因数の条件を補足。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "和集合、共通部分、濃度、素因数、完全順列、最小公倍数の用語と記号を比較。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "二項係数による証明、φ(N)、完全順列の式を確認。1〜100の例を再計算して74を確認。表示数式を全版で比較。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "最小公倍数にmath.lcmを使用し、入力範囲を検査。13版の関数を総当たりの結果と比較し、重複・合成数・空リスト・不正入力をテスト。13版をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MITの包除原理資料とPythonのmath.lcm資料を参照。13件のサイト内パスが既存の全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "有限集合と素因数の条件を明記し、コードを重複・合成数にも対応する最小公倍数計算に修正。計算量の説明を補足。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認と全ページのアクセシビリティ確認は未実施。"
+      ]
+    },
+    "post/inclusion-exclusion-principle/index.en.md": {
+      "source": "post/inclusion-exclusion-principle/index.md",
+      "sourceHash": "33f3255e7f1dad3328ccc4087efec84ac57c96734188c60905a4366775bb854d",
+      "translationHash": "91726755c01e8ad1efc36b2a2cadc7dbd08ebc5edeefa86a32e9598c7afdca85",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の2・3・n集合の包除、オイラー関数、完全順列の説明と例を照合。有限集合と相異なる素因数の条件を補足。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "和集合、共通部分、濃度、素因数、完全順列、最小公倍数の用語と記号を比較。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "二項係数による証明、φ(N)、完全順列の式を確認。1〜100の例を再計算して74を確認。表示数式を全版で比較。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "最小公倍数にmath.lcmを使用し、入力範囲を検査。13版の関数を総当たりの結果と比較し、重複・合成数・空リスト・不正入力をテスト。13版をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MITの包除原理資料とPythonのmath.lcm資料を参照。13件のサイト内パスが既存の全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "有限集合と素因数の条件を明記し、コードを重複・合成数にも対応する最小公倍数計算に修正。計算量の説明を補足。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認と全ページのアクセシビリティ確認は未実施。"
+      ]
+    },
+    "post/inclusion-exclusion-principle/index.es.md": {
+      "source": "post/inclusion-exclusion-principle/index.md",
+      "sourceHash": "33f3255e7f1dad3328ccc4087efec84ac57c96734188c60905a4366775bb854d",
+      "translationHash": "b6f6a49d6f6955c6ed72f4ae3961c75262f39c04d3e868666c72c61b81a4f482",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の2・3・n集合の包除、オイラー関数、完全順列の説明と例を照合。有限集合と相異なる素因数の条件を補足。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "和集合、共通部分、濃度、素因数、完全順列、最小公倍数の用語と記号を比較。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "二項係数による証明、φ(N)、完全順列の式を確認。1〜100の例を再計算して74を確認。表示数式を全版で比較。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "最小公倍数にmath.lcmを使用し、入力範囲を検査。13版の関数を総当たりの結果と比較し、重複・合成数・空リスト・不正入力をテスト。13版をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MITの包除原理資料とPythonのmath.lcm資料を参照。13件のサイト内パスが既存の全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "有限集合と素因数の条件を明記し、コードを重複・合成数にも対応する最小公倍数計算に修正。計算量の説明を補足。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認と全ページのアクセシビリティ確認は未実施。"
+      ]
+    },
+    "post/inclusion-exclusion-principle/index.fr.md": {
+      "source": "post/inclusion-exclusion-principle/index.md",
+      "sourceHash": "33f3255e7f1dad3328ccc4087efec84ac57c96734188c60905a4366775bb854d",
+      "translationHash": "7c758b76b54b5e4242a9077b5ffea587fad0c9b0e25badc44f897b497980386c",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の2・3・n集合の包除、オイラー関数、完全順列の説明と例を照合。有限集合と相異なる素因数の条件を補足。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "和集合、共通部分、濃度、素因数、完全順列、最小公倍数の用語と記号を比較。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "二項係数による証明、φ(N)、完全順列の式を確認。1〜100の例を再計算して74を確認。表示数式を全版で比較。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "最小公倍数にmath.lcmを使用し、入力範囲を検査。13版の関数を総当たりの結果と比較し、重複・合成数・空リスト・不正入力をテスト。13版をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MITの包除原理資料とPythonのmath.lcm資料を参照。13件のサイト内パスが既存の全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "有限集合と素因数の条件を明記し、コードを重複・合成数にも対応する最小公倍数計算に修正。計算量の説明を補足。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認と全ページのアクセシビリティ確認は未実施。"
+      ]
+    },
+    "post/inclusion-exclusion-principle/index.hi.md": {
+      "source": "post/inclusion-exclusion-principle/index.md",
+      "sourceHash": "33f3255e7f1dad3328ccc4087efec84ac57c96734188c60905a4366775bb854d",
+      "translationHash": "30efd7fd9f716b891969026aa3048b6bd3d2aa7bdd9e0cd5f5ed7aa69c3cd811",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の2・3・n集合の包除、オイラー関数、完全順列の説明と例を照合。有限集合と相異なる素因数の条件を補足。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "和集合、共通部分、濃度、素因数、完全順列、最小公倍数の用語と記号を比較。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "二項係数による証明、φ(N)、完全順列の式を確認。1〜100の例を再計算して74を確認。表示数式を全版で比較。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "最小公倍数にmath.lcmを使用し、入力範囲を検査。13版の関数を総当たりの結果と比較し、重複・合成数・空リスト・不正入力をテスト。13版をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MITの包除原理資料とPythonのmath.lcm資料を参照。13件のサイト内パスが既存の全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "有限集合と素因数の条件を明記し、コードを重複・合成数にも対応する最小公倍数計算に修正。計算量の説明を補足。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認と全ページのアクセシビリティ確認は未実施。"
+      ]
+    },
+    "post/inclusion-exclusion-principle/index.id.md": {
+      "source": "post/inclusion-exclusion-principle/index.md",
+      "sourceHash": "33f3255e7f1dad3328ccc4087efec84ac57c96734188c60905a4366775bb854d",
+      "translationHash": "04b7a389f38f2847a266bf1895a9d5b17dd9a274cc08ef27b070d5beaf4dcc6d",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の2・3・n集合の包除、オイラー関数、完全順列の説明と例を照合。有限集合と相異なる素因数の条件を補足。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "和集合、共通部分、濃度、素因数、完全順列、最小公倍数の用語と記号を比較。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "二項係数による証明、φ(N)、完全順列の式を確認。1〜100の例を再計算して74を確認。表示数式を全版で比較。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "最小公倍数にmath.lcmを使用し、入力範囲を検査。13版の関数を総当たりの結果と比較し、重複・合成数・空リスト・不正入力をテスト。13版をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MITの包除原理資料とPythonのmath.lcm資料を参照。13件のサイト内パスが既存の全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "有限集合と素因数の条件を明記し、コードを重複・合成数にも対応する最小公倍数計算に修正。計算量の説明を補足。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認と全ページのアクセシビリティ確認は未実施。"
+      ]
+    },
+    "post/inclusion-exclusion-principle/index.ko.md": {
+      "source": "post/inclusion-exclusion-principle/index.md",
+      "sourceHash": "33f3255e7f1dad3328ccc4087efec84ac57c96734188c60905a4366775bb854d",
+      "translationHash": "2bd59061ebae41ad74d47645998645a1bb65a300a4952ce8b49802fea68e8adb",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の2・3・n集合の包除、オイラー関数、完全順列の説明と例を照合。有限集合と相異なる素因数の条件を補足。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "和集合、共通部分、濃度、素因数、完全順列、最小公倍数の用語と記号を比較。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "二項係数による証明、φ(N)、完全順列の式を確認。1〜100の例を再計算して74を確認。表示数式を全版で比較。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "最小公倍数にmath.lcmを使用し、入力範囲を検査。13版の関数を総当たりの結果と比較し、重複・合成数・空リスト・不正入力をテスト。13版をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MITの包除原理資料とPythonのmath.lcm資料を参照。13件のサイト内パスが既存の全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "有限集合と素因数の条件を明記し、コードを重複・合成数にも対応する最小公倍数計算に修正。計算量の説明を補足。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認と全ページのアクセシビリティ確認は未実施。"
+      ]
+    },
+    "post/inclusion-exclusion-principle/index.pt.md": {
+      "source": "post/inclusion-exclusion-principle/index.md",
+      "sourceHash": "33f3255e7f1dad3328ccc4087efec84ac57c96734188c60905a4366775bb854d",
+      "translationHash": "574538364bee9df77d3f0ec6b7a62360869560dbfe0334ff824d0bfc0e2cf5d7",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の2・3・n集合の包除、オイラー関数、完全順列の説明と例を照合。有限集合と相異なる素因数の条件を補足。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "和集合、共通部分、濃度、素因数、完全順列、最小公倍数の用語と記号を比較。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "二項係数による証明、φ(N)、完全順列の式を確認。1〜100の例を再計算して74を確認。表示数式を全版で比較。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "最小公倍数にmath.lcmを使用し、入力範囲を検査。13版の関数を総当たりの結果と比較し、重複・合成数・空リスト・不正入力をテスト。13版をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MITの包除原理資料とPythonのmath.lcm資料を参照。13件のサイト内パスが既存の全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "有限集合と素因数の条件を明記し、コードを重複・合成数にも対応する最小公倍数計算に修正。計算量の説明を補足。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認と全ページのアクセシビリティ確認は未実施。"
+      ]
+    },
+    "post/inclusion-exclusion-principle/index.ru.md": {
+      "source": "post/inclusion-exclusion-principle/index.md",
+      "sourceHash": "33f3255e7f1dad3328ccc4087efec84ac57c96734188c60905a4366775bb854d",
+      "translationHash": "914769d713aec9bbfc9cdb27dbc17e19c04c4e68886fd545ccdc2fd8c6c0e8b1",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の2・3・n集合の包除、オイラー関数、完全順列の説明と例を照合。有限集合と相異なる素因数の条件を補足。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "和集合、共通部分、濃度、素因数、完全順列、最小公倍数の用語と記号を比較。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "二項係数による証明、φ(N)、完全順列の式を確認。1〜100の例を再計算して74を確認。表示数式を全版で比較。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "最小公倍数にmath.lcmを使用し、入力範囲を検査。13版の関数を総当たりの結果と比較し、重複・合成数・空リスト・不正入力をテスト。13版をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MITの包除原理資料とPythonのmath.lcm資料を参照。13件のサイト内パスが既存の全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "有限集合と素因数の条件を明記し、コードを重複・合成数にも対応する最小公倍数計算に修正。計算量の説明を補足。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認と全ページのアクセシビリティ確認は未実施。"
+      ]
+    },
+    "post/inclusion-exclusion-principle/index.zh-cn.md": {
+      "source": "post/inclusion-exclusion-principle/index.md",
+      "sourceHash": "33f3255e7f1dad3328ccc4087efec84ac57c96734188c60905a4366775bb854d",
+      "translationHash": "3e1d74bcc89f901f27cea7f96209ec34b702f61b531801bdd5a12716738c64ac",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の2・3・n集合の包除、オイラー関数、完全順列の説明と例を照合。有限集合と相異なる素因数の条件を補足。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "和集合、共通部分、濃度、素因数、完全順列、最小公倍数の用語と記号を比較。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "二項係数による証明、φ(N)、完全順列の式を確認。1〜100の例を再計算して74を確認。表示数式を全版で比較。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "最小公倍数にmath.lcmを使用し、入力範囲を検査。13版の関数を総当たりの結果と比較し、重複・合成数・空リスト・不正入力をテスト。13版をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MITの包除原理資料とPythonのmath.lcm資料を参照。13件のサイト内パスが既存の全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "有限集合と素因数の条件を明記し、コードを重複・合成数にも対応する最小公倍数計算に修正。計算量の説明を補足。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認と全ページのアクセシビリティ確認は未実施。"
+      ]
+    },
+    "post/inclusion-exclusion-principle/index.zh-tw.md": {
+      "source": "post/inclusion-exclusion-principle/index.md",
+      "sourceHash": "33f3255e7f1dad3328ccc4087efec84ac57c96734188c60905a4366775bb854d",
+      "translationHash": "36ae9505d42f175919f2516149cf0be226bfc7ff4a2426780cc242ab1b1ec756",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の2・3・n集合の包除、オイラー関数、完全順列の説明と例を照合。有限集合と相異なる素因数の条件を補足。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "和集合、共通部分、濃度、素因数、完全順列、最小公倍数の用語と記号を比較。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "二項係数による証明、φ(N)、完全順列の式を確認。1〜100の例を再計算して74を確認。表示数式を全版で比較。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "最小公倍数にmath.lcmを使用し、入力範囲を検査。13版の関数を総当たりの結果と比較し、重複・合成数・空リスト・不正入力をテスト。13版をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MITの包除原理資料とPythonのmath.lcm資料を参照。13件のサイト内パスが既存の全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "有限集合と素因数の条件を明記し、コードを重複・合成数にも対応する最小公倍数計算に修正。計算量の説明を補足。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認と全ページのアクセシビリティ確認は未実施。"
+      ]
+    }
+  }
+}

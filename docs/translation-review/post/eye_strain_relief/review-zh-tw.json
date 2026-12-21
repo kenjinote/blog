@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/eye_strain_relief/index.zh-tw.md": {
+      "reviewKind": "ai",
+      "source": "post/eye_strain_relief/index.md",
+      "sourceHash": "853c55acea4fffa4e974c1c228e0b47d241f329714cde38a0780db6ff5964c0c",
+      "translationHash": "8e12525551eabe44c80f7aac13f6ec84726b1846b5a61f3c170dcef79769c55b",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "已按段落將繁體中文全文與修訂後的日文原文對照，並與簡體中文修訂版交叉核對。已採用臺灣繁體字及常見詞彙，檢查症狀、因素、證據界線和建議，移除缺乏根據的醫療斷言、虛構原因比例圖和產品效果承諾。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "已檢查數位視覺疲勞、色差、調節需求、PWM與時間光調變、ICC設定檔、電子墨水螢幕、更新率及20-20-20規則等用語；並調整臺灣用語和章節結構。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "已核對普朗克–愛因斯坦關係、柯西近似、A≈1/d估算、PWM工作週期模型、tanθ=h/d及60公分與15度的計算。已刪除不適合描述眼睛的薄透鏡公式與多餘的韋伯–費希納公式。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "已檢查Python tkinter範例使用after和mainloop提供非阻塞的選擇性提醒，並核對因素、色彩設定和照明三個Mermaid圖與原文的一致性。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "確認站內柯西文章的繁體中文版本存在，並核對AAO、Cochrane、歐盟執委會SCHEER、OSHA和AOA五項參考資料的目標與主題。尚未測試所有外部URL的完整連線狀態或產生HTML中的點擊行為。"
+        }
+      },
+      "summary": "繁體中文全文依據修訂後的日文原文完成校閱，並以簡體中文版為內容對照後轉為臺灣繁體字及用語。修正藍光造成視網膜傷害、焦點落在視網膜前、睫狀肌痙攣、PWM引發噁心與高更新率減輕視疲勞等缺乏根據的說法；刪除虛構的原因及光譜圖。更新色彩、夜間設定、照明、電子墨水、姿勢和休息段落，補充五項參考資料並核對數學、程式碼和圖表。",
+      "limitations": [
+        "校閱者為Codex (AI)；尚無繁體中文母語編輯的語言校閱記錄。",
+        "尚未完整檢查外部URL連線、產生HTML、建置、發布及發布後確認。"
+      ]
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-oscar-wilde/index.de.md": {
+      "source": "post/biography-oscar-wilde/index.md",
+      "sourceHash": "823f9927f02e7fceb272e904b3c39adef9b52bc0a8124d4cf562b8a6274b0e31",
+      "translationHash": "14b524c60ebd0668fce79fb0245ee79d454142904f8d6839ed27cd54a2f0306d",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete localized edition with the Japanese source, including page metadata, five sections, Wilde’s education and works, the Queensberry libel action, the separate criminal prosecution, sentence, prison sequence, exile, death, and later reception."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized author and title names, Aestheticism, criminal libel, gross indecency, hard labour, prison names, De Profundis, and Ballad of Reading Gaol against the Japanese source and historical references."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical content or numerical calculations occur. Dates and age claims were checked as historical facts."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code occurs. Checked the Mermaid timeline labels and chronology; the reduced Hugo build rendered one SVG diagram on all 13 article pages."
+        },
+        "links": {
+          "status": "checked",
+          "note": "No article Markdown links occur in the source or translations. Research references are documented in source-notes.md."
+        }
+      },
+      "summary": "日本語原文と全本文を照合し、大学歴、作品の初出・書籍刊行年、刑事名誉毀損から別刑事裁判に至る経緯、1885年法、刑期・服役先、亡命と晩年の留保、後世の受容、Mermaid年表を確認・修正。",
+      "limitations": [
+        "Reviewer is AI; no independent native-speaker or literary-history/legal-history expert review is claimed.",
+        "This evidence applies only to the exact Japanese source and translation hashes recorded here.",
+        "Historical claims were checked against the sources listed in source-notes.md; this is not exhaustive archival research.",
+        "The Mermaid source and staged rendered SVG were checked, but the deployed public page was not visually inspected.",
+        "Publication and public-page verification remain pending. The Thai edition is absent and remains unreviewed."
+      ]
+    }
+  }
+}

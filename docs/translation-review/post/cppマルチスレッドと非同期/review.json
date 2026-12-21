@@ -1,0 +1,581 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/cppマルチスレッドと非同期/index.en.md": {
+      "source": "post/cppマルチスレッドと非同期/index.md",
+      "sourceHash": "e15f203f37b40c839316d7f90fd545a591741cc42da0df3e232fbdee47cd1e16",
+      "translationHash": "0f083d818c41a936e5f5fd0bbbf25f4cbc446582ef40534e2df4def762bd2178",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文の導入、全8節、結論と各翻訳を照合。Amdahl則、スレッド寿命、データ競合、同期、future、スレッドプール、性能上の注意を確認し、協調停止・detachの寿命管理・起動ポリシー等の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "std::thread/jthread、joinable、stop_token、data race、happens-before、mutex/RAII、condition_variable、future/async/deferred、execution scheduler等の用語と文脈を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Amdahlの式 S(N)=1/((1-P)+P/N)、PとNの説明、P=0.9時の理論上限10倍を照合。数式は原文・全翻訳で一致。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "5個のC++コード例を全言語で静的照合。condition_variable例の<chrono>、async例の<thread>/<stdexcept>を補完。ローカライズしたコメントを除きコード本体は一致。2個のMermaid図の構造も照合し、future.getの待機段階と不正な引用符を修正。コンパイル・実行は未実施。 2026-12-15 follow-up checked Markdown fences and diagram rendering."
+        },
+        "links": {
+          "status": "checked",
+          "note": "7件のC++公式ドラフト参照を各版に追加。翻訳記事を含む内部リンク38件をHugo公開ページ一覧に照合し未解決0件。主張を公式ドラフトと照合。"
+        }
+      },
+      "summary": "日本語原文と当該翻訳の全8節を意味・用語・数式・コード・図・リンクの観点で照合し、確認した誤り・曖昧さ・過度な断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。対象言語の母語話者・専門家による独立校閲は未実施。",
+        "C++コードとMermaidは静的照合のみで、コンパイル・実行およびレンダリング確認は未実施。",
+        "外部参照は公式C++作業草案を根拠として照合した。草案は更新され得るため、公開時点で再確認が必要。",
+        "タイ語版は存在しないため対象外。全記事の校閲後にサイト全体ビルドと公開後確認が必要。"
+      ],
+      "supplementalReview": {
+        "previousFullReview": {
+          "reviewedAt": "2026-11-30",
+          "sourceHash": "27866511b2551feca0af0c9acb227b1b512e85ce79dc34c1099fd57f5edc48ca",
+          "translationHash": "0279f4fbdfdc2a85d74480bd7fa9663b123e2cff5ca4986cce878dfdcc43a1ba"
+        },
+        "reviewedAt": "2026-12-15",
+        "reviewer": "Codex (AI)",
+        "scope": "Corrected Markdown fence placement and checked the unchanged code or diagram content. Local browser recheck of all editions.",
+        "browserReport": "docs/translation-review/fence-browser-rechecks/cpp-multithreading-and-async-guide.json"
+      }
+    },
+    "post/cppマルチスレッドと非同期/index.zh-cn.md": {
+      "source": "post/cppマルチスレッドと非同期/index.md",
+      "sourceHash": "e15f203f37b40c839316d7f90fd545a591741cc42da0df3e232fbdee47cd1e16",
+      "translationHash": "05d880b079a0ea51bbf92cda89e6bc546d52574f7ddb7e9ce926b29f920e632c",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文の導入、全8節、結論と各翻訳を照合。Amdahl則、スレッド寿命、データ競合、同期、future、スレッドプール、性能上の注意を確認し、協調停止・detachの寿命管理・起動ポリシー等の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "std::thread/jthread、joinable、stop_token、data race、happens-before、mutex/RAII、condition_variable、future/async/deferred、execution scheduler等の用語と文脈を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Amdahlの式 S(N)=1/((1-P)+P/N)、PとNの説明、P=0.9時の理論上限10倍を照合。数式は原文・全翻訳で一致。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "5個のC++コード例を全言語で静的照合。condition_variable例の<chrono>、async例の<thread>/<stdexcept>を補完。ローカライズしたコメントを除きコード本体は一致。2個のMermaid図の構造も照合し、future.getの待機段階と不正な引用符を修正。コンパイル・実行は未実施。 2026-12-15 follow-up checked Markdown fences and diagram rendering."
+        },
+        "links": {
+          "status": "checked",
+          "note": "7件のC++公式ドラフト参照を各版に追加。翻訳記事を含む内部リンク38件をHugo公開ページ一覧に照合し未解決0件。主張を公式ドラフトと照合。"
+        }
+      },
+      "summary": "日本語原文と当該翻訳の全8節を意味・用語・数式・コード・図・リンクの観点で照合し、確認した誤り・曖昧さ・過度な断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。対象言語の母語話者・専門家による独立校閲は未実施。",
+        "C++コードとMermaidは静的照合のみで、コンパイル・実行およびレンダリング確認は未実施。",
+        "外部参照は公式C++作業草案を根拠として照合した。草案は更新され得るため、公開時点で再確認が必要。",
+        "タイ語版は存在しないため対象外。全記事の校閲後にサイト全体ビルドと公開後確認が必要。"
+      ],
+      "supplementalReview": {
+        "previousFullReview": {
+          "reviewedAt": "2026-11-30",
+          "sourceHash": "27866511b2551feca0af0c9acb227b1b512e85ce79dc34c1099fd57f5edc48ca",
+          "translationHash": "25c946599b93e359bd26225b0854eacf20519f8fe2b7ce3215b530ecdbb4b908"
+        },
+        "reviewedAt": "2026-12-15",
+        "reviewer": "Codex (AI)",
+        "scope": "Corrected Markdown fence placement and checked the unchanged code or diagram content. Local browser recheck of all editions.",
+        "browserReport": "docs/translation-review/fence-browser-rechecks/cpp-multithreading-and-async-guide.json"
+      }
+    },
+    "post/cppマルチスレッドと非同期/index.es.md": {
+      "source": "post/cppマルチスレッドと非同期/index.md",
+      "sourceHash": "e15f203f37b40c839316d7f90fd545a591741cc42da0df3e232fbdee47cd1e16",
+      "translationHash": "4edc9b6ef8495c70700eb14e8d849b5e49d63b42176fb324e8691ba3a41ef970",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文の導入、全8節、結論と各翻訳を照合。Amdahl則、スレッド寿命、データ競合、同期、future、スレッドプール、性能上の注意を確認し、協調停止・detachの寿命管理・起動ポリシー等の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "std::thread/jthread、joinable、stop_token、data race、happens-before、mutex/RAII、condition_variable、future/async/deferred、execution scheduler等の用語と文脈を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Amdahlの式 S(N)=1/((1-P)+P/N)、PとNの説明、P=0.9時の理論上限10倍を照合。数式は原文・全翻訳で一致。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "5個のC++コード例を全言語で静的照合。condition_variable例の<chrono>、async例の<thread>/<stdexcept>を補完。ローカライズしたコメントを除きコード本体は一致。2個のMermaid図の構造も照合し、future.getの待機段階と不正な引用符を修正。コンパイル・実行は未実施。 2026-12-15 follow-up checked Markdown fences and diagram rendering."
+        },
+        "links": {
+          "status": "checked",
+          "note": "7件のC++公式ドラフト参照を各版に追加。翻訳記事を含む内部リンク38件をHugo公開ページ一覧に照合し未解決0件。主張を公式ドラフトと照合。"
+        }
+      },
+      "summary": "日本語原文と当該翻訳の全8節を意味・用語・数式・コード・図・リンクの観点で照合し、確認した誤り・曖昧さ・過度な断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。対象言語の母語話者・専門家による独立校閲は未実施。",
+        "C++コードとMermaidは静的照合のみで、コンパイル・実行およびレンダリング確認は未実施。",
+        "外部参照は公式C++作業草案を根拠として照合した。草案は更新され得るため、公開時点で再確認が必要。",
+        "タイ語版は存在しないため対象外。全記事の校閲後にサイト全体ビルドと公開後確認が必要。"
+      ],
+      "supplementalReview": {
+        "previousFullReview": {
+          "reviewedAt": "2026-11-30",
+          "sourceHash": "27866511b2551feca0af0c9acb227b1b512e85ce79dc34c1099fd57f5edc48ca",
+          "translationHash": "efd92ed1cd8c21e0462d8cc02629bae019191e232e6929029e6d7ce27d58f21b"
+        },
+        "reviewedAt": "2026-12-15",
+        "reviewer": "Codex (AI)",
+        "scope": "Corrected Markdown fence placement and checked the unchanged code or diagram content. Local browser recheck of all editions.",
+        "browserReport": "docs/translation-review/fence-browser-rechecks/cpp-multithreading-and-async-guide.json"
+      }
+    },
+    "post/cppマルチスレッドと非同期/index.ko.md": {
+      "source": "post/cppマルチスレッドと非同期/index.md",
+      "sourceHash": "e15f203f37b40c839316d7f90fd545a591741cc42da0df3e232fbdee47cd1e16",
+      "translationHash": "91465d0946b0d2658ae70b80a87d66bf71a446372d38116ff0d1f59fc41d3d16",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文の導入、全8節、結論と各翻訳を照合。Amdahl則、スレッド寿命、データ競合、同期、future、スレッドプール、性能上の注意を確認し、協調停止・detachの寿命管理・起動ポリシー等の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "std::thread/jthread、joinable、stop_token、data race、happens-before、mutex/RAII、condition_variable、future/async/deferred、execution scheduler等の用語と文脈を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Amdahlの式 S(N)=1/((1-P)+P/N)、PとNの説明、P=0.9時の理論上限10倍を照合。数式は原文・全翻訳で一致。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "5個のC++コード例を全言語で静的照合。condition_variable例の<chrono>、async例の<thread>/<stdexcept>を補完。ローカライズしたコメントを除きコード本体は一致。2個のMermaid図の構造も照合し、future.getの待機段階と不正な引用符を修正。コンパイル・実行は未実施。 2026-12-15 follow-up checked Markdown fences and diagram rendering."
+        },
+        "links": {
+          "status": "checked",
+          "note": "7件のC++公式ドラフト参照を各版に追加。翻訳記事を含む内部リンク38件をHugo公開ページ一覧に照合し未解決0件。主張を公式ドラフトと照合。"
+        }
+      },
+      "summary": "日本語原文と当該翻訳の全8節を意味・用語・数式・コード・図・リンクの観点で照合し、確認した誤り・曖昧さ・過度な断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。対象言語の母語話者・専門家による独立校閲は未実施。",
+        "C++コードとMermaidは静的照合のみで、コンパイル・実行およびレンダリング確認は未実施。",
+        "外部参照は公式C++作業草案を根拠として照合した。草案は更新され得るため、公開時点で再確認が必要。",
+        "タイ語版は存在しないため対象外。全記事の校閲後にサイト全体ビルドと公開後確認が必要。"
+      ],
+      "supplementalReview": {
+        "previousFullReview": {
+          "reviewedAt": "2026-11-30",
+          "sourceHash": "27866511b2551feca0af0c9acb227b1b512e85ce79dc34c1099fd57f5edc48ca",
+          "translationHash": "dfef3513b789811ea15f24abe61f203d9af2724b7be847977c864507b1de95d0"
+        },
+        "reviewedAt": "2026-12-15",
+        "reviewer": "Codex (AI)",
+        "scope": "Corrected Markdown fence placement and checked the unchanged code or diagram content. Local browser recheck of all editions.",
+        "browserReport": "docs/translation-review/fence-browser-rechecks/cpp-multithreading-and-async-guide.json"
+      }
+    },
+    "post/cppマルチスレッドと非同期/index.pt.md": {
+      "source": "post/cppマルチスレッドと非同期/index.md",
+      "sourceHash": "e15f203f37b40c839316d7f90fd545a591741cc42da0df3e232fbdee47cd1e16",
+      "translationHash": "a12dafbd5ff4df732960d9eb0e90529741ec44eb67b56ba1cace3a8e6e55188d",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文の導入、全8節、結論と各翻訳を照合。Amdahl則、スレッド寿命、データ競合、同期、future、スレッドプール、性能上の注意を確認し、協調停止・detachの寿命管理・起動ポリシー等の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "std::thread/jthread、joinable、stop_token、data race、happens-before、mutex/RAII、condition_variable、future/async/deferred、execution scheduler等の用語と文脈を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Amdahlの式 S(N)=1/((1-P)+P/N)、PとNの説明、P=0.9時の理論上限10倍を照合。数式は原文・全翻訳で一致。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "5個のC++コード例を全言語で静的照合。condition_variable例の<chrono>、async例の<thread>/<stdexcept>を補完。ローカライズしたコメントを除きコード本体は一致。2個のMermaid図の構造も照合し、future.getの待機段階と不正な引用符を修正。コンパイル・実行は未実施。 2026-12-15 follow-up checked Markdown fences and diagram rendering."
+        },
+        "links": {
+          "status": "checked",
+          "note": "7件のC++公式ドラフト参照を各版に追加。翻訳記事を含む内部リンク38件をHugo公開ページ一覧に照合し未解決0件。主張を公式ドラフトと照合。"
+        }
+      },
+      "summary": "日本語原文と当該翻訳の全8節を意味・用語・数式・コード・図・リンクの観点で照合し、確認した誤り・曖昧さ・過度な断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。対象言語の母語話者・専門家による独立校閲は未実施。",
+        "C++コードとMermaidは静的照合のみで、コンパイル・実行およびレンダリング確認は未実施。",
+        "外部参照は公式C++作業草案を根拠として照合した。草案は更新され得るため、公開時点で再確認が必要。",
+        "タイ語版は存在しないため対象外。全記事の校閲後にサイト全体ビルドと公開後確認が必要。"
+      ],
+      "supplementalReview": {
+        "previousFullReview": {
+          "reviewedAt": "2026-11-30",
+          "sourceHash": "27866511b2551feca0af0c9acb227b1b512e85ce79dc34c1099fd57f5edc48ca",
+          "translationHash": "214422d199f621664599fa81b6391bc7412a46d7ee6efe5ca872a41dcd6d1531"
+        },
+        "reviewedAt": "2026-12-15",
+        "reviewer": "Codex (AI)",
+        "scope": "Corrected Markdown fence placement and checked the unchanged code or diagram content. Local browser recheck of all editions.",
+        "browserReport": "docs/translation-review/fence-browser-rechecks/cpp-multithreading-and-async-guide.json"
+      }
+    },
+    "post/cppマルチスレッドと非同期/index.zh-tw.md": {
+      "source": "post/cppマルチスレッドと非同期/index.md",
+      "sourceHash": "e15f203f37b40c839316d7f90fd545a591741cc42da0df3e232fbdee47cd1e16",
+      "translationHash": "d6aa8424e63a40ce4a8d045a4be55a25ed3fcea2ea888b351c1c4711fd702721",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文の導入、全8節、結論と各翻訳を照合。Amdahl則、スレッド寿命、データ競合、同期、future、スレッドプール、性能上の注意を確認し、協調停止・detachの寿命管理・起動ポリシー等の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "std::thread/jthread、joinable、stop_token、data race、happens-before、mutex/RAII、condition_variable、future/async/deferred、execution scheduler等の用語と文脈を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Amdahlの式 S(N)=1/((1-P)+P/N)、PとNの説明、P=0.9時の理論上限10倍を照合。数式は原文・全翻訳で一致。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "5個のC++コード例を全言語で静的照合。condition_variable例の<chrono>、async例の<thread>/<stdexcept>を補完。ローカライズしたコメントを除きコード本体は一致。2個のMermaid図の構造も照合し、future.getの待機段階と不正な引用符を修正。コンパイル・実行は未実施。 2026-12-15 follow-up checked Markdown fences and diagram rendering."
+        },
+        "links": {
+          "status": "checked",
+          "note": "7件のC++公式ドラフト参照を各版に追加。翻訳記事を含む内部リンク38件をHugo公開ページ一覧に照合し未解決0件。主張を公式ドラフトと照合。"
+        }
+      },
+      "summary": "日本語原文と当該翻訳の全8節を意味・用語・数式・コード・図・リンクの観点で照合し、確認した誤り・曖昧さ・過度な断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。対象言語の母語話者・専門家による独立校閲は未実施。",
+        "C++コードとMermaidは静的照合のみで、コンパイル・実行およびレンダリング確認は未実施。",
+        "外部参照は公式C++作業草案を根拠として照合した。草案は更新され得るため、公開時点で再確認が必要。",
+        "タイ語版は存在しないため対象外。全記事の校閲後にサイト全体ビルドと公開後確認が必要。"
+      ],
+      "supplementalReview": {
+        "previousFullReview": {
+          "reviewedAt": "2026-11-30",
+          "sourceHash": "27866511b2551feca0af0c9acb227b1b512e85ce79dc34c1099fd57f5edc48ca",
+          "translationHash": "a0dfc1cf7e8a4d28839ebe515ddea7e4ecc45c9d8fa87187d06bbca1bc524c5d"
+        },
+        "reviewedAt": "2026-12-15",
+        "reviewer": "Codex (AI)",
+        "scope": "Corrected Markdown fence placement and checked the unchanged code or diagram content. Local browser recheck of all editions.",
+        "browserReport": "docs/translation-review/fence-browser-rechecks/cpp-multithreading-and-async-guide.json"
+      }
+    },
+    "post/cppマルチスレッドと非同期/index.hi.md": {
+      "source": "post/cppマルチスレッドと非同期/index.md",
+      "sourceHash": "e15f203f37b40c839316d7f90fd545a591741cc42da0df3e232fbdee47cd1e16",
+      "translationHash": "452a7e6b6d7913243f969dd5b1937284812e084787574f069c6303af7cfe7668",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文の導入、全8節、結論と各翻訳を照合。Amdahl則、スレッド寿命、データ競合、同期、future、スレッドプール、性能上の注意を確認し、協調停止・detachの寿命管理・起動ポリシー等の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "std::thread/jthread、joinable、stop_token、data race、happens-before、mutex/RAII、condition_variable、future/async/deferred、execution scheduler等の用語と文脈を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Amdahlの式 S(N)=1/((1-P)+P/N)、PとNの説明、P=0.9時の理論上限10倍を照合。数式は原文・全翻訳で一致。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "5個のC++コード例を全言語で静的照合。condition_variable例の<chrono>、async例の<thread>/<stdexcept>を補完。ローカライズしたコメントを除きコード本体は一致。2個のMermaid図の構造も照合し、future.getの待機段階と不正な引用符を修正。コンパイル・実行は未実施。 2026-12-15 follow-up checked Markdown fences and diagram rendering."
+        },
+        "links": {
+          "status": "checked",
+          "note": "7件のC++公式ドラフト参照を各版に追加。翻訳記事を含む内部リンク38件をHugo公開ページ一覧に照合し未解決0件。主張を公式ドラフトと照合。"
+        }
+      },
+      "summary": "日本語原文と当該翻訳の全8節を意味・用語・数式・コード・図・リンクの観点で照合し、確認した誤り・曖昧さ・過度な断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。対象言語の母語話者・専門家による独立校閲は未実施。",
+        "C++コードとMermaidは静的照合のみで、コンパイル・実行およびレンダリング確認は未実施。",
+        "外部参照は公式C++作業草案を根拠として照合した。草案は更新され得るため、公開時点で再確認が必要。",
+        "タイ語版は存在しないため対象外。全記事の校閲後にサイト全体ビルドと公開後確認が必要。"
+      ],
+      "supplementalReview": {
+        "previousFullReview": {
+          "reviewedAt": "2026-11-30",
+          "sourceHash": "27866511b2551feca0af0c9acb227b1b512e85ce79dc34c1099fd57f5edc48ca",
+          "translationHash": "36c7733f954cf04bbda0c1a1366deed183407ce1e6c4eb72d3e611392feb4576"
+        },
+        "reviewedAt": "2026-12-15",
+        "reviewer": "Codex (AI)",
+        "scope": "Corrected Markdown fence placement and checked the unchanged code or diagram content. Local browser recheck of all editions.",
+        "browserReport": "docs/translation-review/fence-browser-rechecks/cpp-multithreading-and-async-guide.json"
+      }
+    },
+    "post/cppマルチスレッドと非同期/index.fr.md": {
+      "source": "post/cppマルチスレッドと非同期/index.md",
+      "sourceHash": "e15f203f37b40c839316d7f90fd545a591741cc42da0df3e232fbdee47cd1e16",
+      "translationHash": "098bd57c4379b84ec948dc93f754023d91d876041383d8c288a4f3922bc2aa0b",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文の導入、全8節、結論と各翻訳を照合。Amdahl則、スレッド寿命、データ競合、同期、future、スレッドプール、性能上の注意を確認し、協調停止・detachの寿命管理・起動ポリシー等の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "std::thread/jthread、joinable、stop_token、data race、happens-before、mutex/RAII、condition_variable、future/async/deferred、execution scheduler等の用語と文脈を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Amdahlの式 S(N)=1/((1-P)+P/N)、PとNの説明、P=0.9時の理論上限10倍を照合。数式は原文・全翻訳で一致。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "5個のC++コード例を全言語で静的照合。condition_variable例の<chrono>、async例の<thread>/<stdexcept>を補完。ローカライズしたコメントを除きコード本体は一致。2個のMermaid図の構造も照合し、future.getの待機段階と不正な引用符を修正。コンパイル・実行は未実施。 2026-12-15 follow-up checked Markdown fences and diagram rendering."
+        },
+        "links": {
+          "status": "checked",
+          "note": "7件のC++公式ドラフト参照を各版に追加。翻訳記事を含む内部リンク38件をHugo公開ページ一覧に照合し未解決0件。主張を公式ドラフトと照合。"
+        }
+      },
+      "summary": "日本語原文と当該翻訳の全8節を意味・用語・数式・コード・図・リンクの観点で照合し、確認した誤り・曖昧さ・過度な断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。対象言語の母語話者・専門家による独立校閲は未実施。",
+        "C++コードとMermaidは静的照合のみで、コンパイル・実行およびレンダリング確認は未実施。",
+        "外部参照は公式C++作業草案を根拠として照合した。草案は更新され得るため、公開時点で再確認が必要。",
+        "タイ語版は存在しないため対象外。全記事の校閲後にサイト全体ビルドと公開後確認が必要。"
+      ],
+      "supplementalReview": {
+        "previousFullReview": {
+          "reviewedAt": "2026-11-30",
+          "sourceHash": "27866511b2551feca0af0c9acb227b1b512e85ce79dc34c1099fd57f5edc48ca",
+          "translationHash": "d2ed46c208efebc73422b5468b87d4faac39898d5271c37434a3479b3aa92b80"
+        },
+        "reviewedAt": "2026-12-15",
+        "reviewer": "Codex (AI)",
+        "scope": "Corrected Markdown fence placement and checked the unchanged code or diagram content. Local browser recheck of all editions.",
+        "browserReport": "docs/translation-review/fence-browser-rechecks/cpp-multithreading-and-async-guide.json"
+      }
+    },
+    "post/cppマルチスレッドと非同期/index.de.md": {
+      "source": "post/cppマルチスレッドと非同期/index.md",
+      "sourceHash": "e15f203f37b40c839316d7f90fd545a591741cc42da0df3e232fbdee47cd1e16",
+      "translationHash": "10471ca88ce62f02d69ba51339ec96d3b651e2a936c49b59eb174c098e66ed92",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文の導入、全8節、結論と各翻訳を照合。Amdahl則、スレッド寿命、データ競合、同期、future、スレッドプール、性能上の注意を確認し、協調停止・detachの寿命管理・起動ポリシー等の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "std::thread/jthread、joinable、stop_token、data race、happens-before、mutex/RAII、condition_variable、future/async/deferred、execution scheduler等の用語と文脈を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Amdahlの式 S(N)=1/((1-P)+P/N)、PとNの説明、P=0.9時の理論上限10倍を照合。数式は原文・全翻訳で一致。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "5個のC++コード例を全言語で静的照合。condition_variable例の<chrono>、async例の<thread>/<stdexcept>を補完。ローカライズしたコメントを除きコード本体は一致。2個のMermaid図の構造も照合し、future.getの待機段階と不正な引用符を修正。コンパイル・実行は未実施。 2026-12-15 follow-up checked Markdown fences and diagram rendering."
+        },
+        "links": {
+          "status": "checked",
+          "note": "7件のC++公式ドラフト参照を各版に追加。翻訳記事を含む内部リンク38件をHugo公開ページ一覧に照合し未解決0件。主張を公式ドラフトと照合。"
+        }
+      },
+      "summary": "日本語原文と当該翻訳の全8節を意味・用語・数式・コード・図・リンクの観点で照合し、確認した誤り・曖昧さ・過度な断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。対象言語の母語話者・専門家による独立校閲は未実施。",
+        "C++コードとMermaidは静的照合のみで、コンパイル・実行およびレンダリング確認は未実施。",
+        "外部参照は公式C++作業草案を根拠として照合した。草案は更新され得るため、公開時点で再確認が必要。",
+        "タイ語版は存在しないため対象外。全記事の校閲後にサイト全体ビルドと公開後確認が必要。"
+      ],
+      "supplementalReview": {
+        "previousFullReview": {
+          "reviewedAt": "2026-11-30",
+          "sourceHash": "27866511b2551feca0af0c9acb227b1b512e85ce79dc34c1099fd57f5edc48ca",
+          "translationHash": "5e06442c40f0209c32f8db6f1e8c32cb18d030aa9193d90621c9c775e9457e8a"
+        },
+        "reviewedAt": "2026-12-15",
+        "reviewer": "Codex (AI)",
+        "scope": "Corrected Markdown fence placement and checked the unchanged code or diagram content. Local browser recheck of all editions.",
+        "browserReport": "docs/translation-review/fence-browser-rechecks/cpp-multithreading-and-async-guide.json"
+      }
+    },
+    "post/cppマルチスレッドと非同期/index.ar.md": {
+      "source": "post/cppマルチスレッドと非同期/index.md",
+      "sourceHash": "e15f203f37b40c839316d7f90fd545a591741cc42da0df3e232fbdee47cd1e16",
+      "translationHash": "6d208bb08ad1e133ff25e04568b4b0bdbe8c535879ecad50839b11b13976d07f",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文の導入、全8節、結論と各翻訳を照合。Amdahl則、スレッド寿命、データ競合、同期、future、スレッドプール、性能上の注意を確認し、協調停止・detachの寿命管理・起動ポリシー等の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "std::thread/jthread、joinable、stop_token、data race、happens-before、mutex/RAII、condition_variable、future/async/deferred、execution scheduler等の用語と文脈を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Amdahlの式 S(N)=1/((1-P)+P/N)、PとNの説明、P=0.9時の理論上限10倍を照合。数式は原文・全翻訳で一致。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "5個のC++コード例を全言語で静的照合。condition_variable例の<chrono>、async例の<thread>/<stdexcept>を補完。ローカライズしたコメントを除きコード本体は一致。2個のMermaid図の構造も照合し、future.getの待機段階と不正な引用符を修正。コンパイル・実行は未実施。 2026-12-15 follow-up checked Markdown fences and diagram rendering."
+        },
+        "links": {
+          "status": "checked",
+          "note": "7件のC++公式ドラフト参照を各版に追加。翻訳記事を含む内部リンク38件をHugo公開ページ一覧に照合し未解決0件。主張を公式ドラフトと照合。"
+        }
+      },
+      "summary": "日本語原文と当該翻訳の全8節を意味・用語・数式・コード・図・リンクの観点で照合し、確認した誤り・曖昧さ・過度な断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。対象言語の母語話者・専門家による独立校閲は未実施。",
+        "C++コードとMermaidは静的照合のみで、コンパイル・実行およびレンダリング確認は未実施。",
+        "外部参照は公式C++作業草案を根拠として照合した。草案は更新され得るため、公開時点で再確認が必要。",
+        "タイ語版は存在しないため対象外。全記事の校閲後にサイト全体ビルドと公開後確認が必要。"
+      ],
+      "supplementalReview": {
+        "previousFullReview": {
+          "reviewedAt": "2026-11-30",
+          "sourceHash": "27866511b2551feca0af0c9acb227b1b512e85ce79dc34c1099fd57f5edc48ca",
+          "translationHash": "52b846f6b78ed52bdc84f256396e1ebf4db31332934bc4fb338f709f799d2f90"
+        },
+        "reviewedAt": "2026-12-15",
+        "reviewer": "Codex (AI)",
+        "scope": "Corrected Markdown fence placement and checked the unchanged code or diagram content. Local browser recheck of all editions.",
+        "browserReport": "docs/translation-review/fence-browser-rechecks/cpp-multithreading-and-async-guide.json"
+      }
+    },
+    "post/cppマルチスレッドと非同期/index.ru.md": {
+      "source": "post/cppマルチスレッドと非同期/index.md",
+      "sourceHash": "e15f203f37b40c839316d7f90fd545a591741cc42da0df3e232fbdee47cd1e16",
+      "translationHash": "f2a2de65596c09a086e3f4f8b947d36984487521b8a8c1236a95ce2bb9dd838e",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文の導入、全8節、結論と各翻訳を照合。Amdahl則、スレッド寿命、データ競合、同期、future、スレッドプール、性能上の注意を確認し、協調停止・detachの寿命管理・起動ポリシー等の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "std::thread/jthread、joinable、stop_token、data race、happens-before、mutex/RAII、condition_variable、future/async/deferred、execution scheduler等の用語と文脈を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Amdahlの式 S(N)=1/((1-P)+P/N)、PとNの説明、P=0.9時の理論上限10倍を照合。数式は原文・全翻訳で一致。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "5個のC++コード例を全言語で静的照合。condition_variable例の<chrono>、async例の<thread>/<stdexcept>を補完。ローカライズしたコメントを除きコード本体は一致。2個のMermaid図の構造も照合し、future.getの待機段階と不正な引用符を修正。コンパイル・実行は未実施。 2026-12-15 follow-up checked Markdown fences and diagram rendering."
+        },
+        "links": {
+          "status": "checked",
+          "note": "7件のC++公式ドラフト参照を各版に追加。翻訳記事を含む内部リンク38件をHugo公開ページ一覧に照合し未解決0件。主張を公式ドラフトと照合。"
+        }
+      },
+      "summary": "日本語原文と当該翻訳の全8節を意味・用語・数式・コード・図・リンクの観点で照合し、確認した誤り・曖昧さ・過度な断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。対象言語の母語話者・専門家による独立校閲は未実施。",
+        "C++コードとMermaidは静的照合のみで、コンパイル・実行およびレンダリング確認は未実施。",
+        "外部参照は公式C++作業草案を根拠として照合した。草案は更新され得るため、公開時点で再確認が必要。",
+        "タイ語版は存在しないため対象外。全記事の校閲後にサイト全体ビルドと公開後確認が必要。"
+      ],
+      "supplementalReview": {
+        "previousFullReview": {
+          "reviewedAt": "2026-11-30",
+          "sourceHash": "27866511b2551feca0af0c9acb227b1b512e85ce79dc34c1099fd57f5edc48ca",
+          "translationHash": "2e482d2f936e3caba56b2021c5712e8133c359e26e8ccf2636bbbdd228bf6cd2"
+        },
+        "reviewedAt": "2026-12-15",
+        "reviewer": "Codex (AI)",
+        "scope": "Corrected Markdown fence placement and checked the unchanged code or diagram content. Local browser recheck of all editions.",
+        "browserReport": "docs/translation-review/fence-browser-rechecks/cpp-multithreading-and-async-guide.json"
+      }
+    },
+    "post/cppマルチスレッドと非同期/index.id.md": {
+      "source": "post/cppマルチスレッドと非同期/index.md",
+      "sourceHash": "e15f203f37b40c839316d7f90fd545a591741cc42da0df3e232fbdee47cd1e16",
+      "translationHash": "2ce7c3d1fba4e64faf5b28693353af87f8e777cbe6057e3da908ea5e2e380df1",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文の導入、全8節、結論と各翻訳を照合。Amdahl則、スレッド寿命、データ競合、同期、future、スレッドプール、性能上の注意を確認し、協調停止・detachの寿命管理・起動ポリシー等の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "std::thread/jthread、joinable、stop_token、data race、happens-before、mutex/RAII、condition_variable、future/async/deferred、execution scheduler等の用語と文脈を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Amdahlの式 S(N)=1/((1-P)+P/N)、PとNの説明、P=0.9時の理論上限10倍を照合。数式は原文・全翻訳で一致。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "5個のC++コード例を全言語で静的照合。condition_variable例の<chrono>、async例の<thread>/<stdexcept>を補完。ローカライズしたコメントを除きコード本体は一致。2個のMermaid図の構造も照合し、future.getの待機段階と不正な引用符を修正。コンパイル・実行は未実施。 2026-12-15 follow-up checked Markdown fences and diagram rendering."
+        },
+        "links": {
+          "status": "checked",
+          "note": "7件のC++公式ドラフト参照を各版に追加。翻訳記事を含む内部リンク38件をHugo公開ページ一覧に照合し未解決0件。主張を公式ドラフトと照合。"
+        }
+      },
+      "summary": "日本語原文と当該翻訳の全8節を意味・用語・数式・コード・図・リンクの観点で照合し、確認した誤り・曖昧さ・過度な断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。対象言語の母語話者・専門家による独立校閲は未実施。",
+        "C++コードとMermaidは静的照合のみで、コンパイル・実行およびレンダリング確認は未実施。",
+        "外部参照は公式C++作業草案を根拠として照合した。草案は更新され得るため、公開時点で再確認が必要。",
+        "タイ語版は存在しないため対象外。全記事の校閲後にサイト全体ビルドと公開後確認が必要。"
+      ],
+      "supplementalReview": {
+        "previousFullReview": {
+          "reviewedAt": "2026-11-30",
+          "sourceHash": "27866511b2551feca0af0c9acb227b1b512e85ce79dc34c1099fd57f5edc48ca",
+          "translationHash": "6277e908caf6f030b315cad1681777af1818dce6cac7b3c5741d41634471c567"
+        },
+        "reviewedAt": "2026-12-15",
+        "reviewer": "Codex (AI)",
+        "scope": "Corrected Markdown fence placement and checked the unchanged code or diagram content. Local browser recheck of all editions.",
+        "browserReport": "docs/translation-review/fence-browser-rechecks/cpp-multithreading-and-async-guide.json"
+      }
+    }
+  }
+}

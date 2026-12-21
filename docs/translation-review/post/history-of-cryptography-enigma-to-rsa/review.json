@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/history-of-cryptography-enigma-to-rsa/index.ar.md": {
+      "source": "post/history-of-cryptography-enigma-to-rsa/index.md",
+      "sourceHash": "0fafb60dc267b6d3f2f91448845a333ce5aaed74f69f700262a88f78f366412b",
+      "translationHash": "6ea6e51628d6acbc9df936615205039202f114a09d83d1d1c158f8632a303482",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の暗号史、公開鍵、RSA、耐量子暗号の説明を照合。ポーランドの先行研究と国際協力を明記し、戦争短縮年数の断定を除去。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ヴィジュネル暗号の帰属、鍵共有と公開鍵暗号、公開鍵の真正性、RSAとML-KEMの区別を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "異なる素数、トーティエント、互いに素な公開指数、逆元、平文の範囲と暗号化・復号式を13版で確認。例の全3233剰余類で往復を検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のPython例を一致させ、固定サンプルの出力を実行確認。歴史年表のMermaid図と数式をEdgeで描画確認。実用には安全なライブラリとパディングが必要と明記。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "大学、GCHQ、NISTの資料5件をHTTP 200で確認。サイト内の関連リンク26件を全サイトのローカルビルドと照合。"
+        }
+      },
+      "summary": "暗号史の帰属と年表を修正。RSAの式、例、実用上の注意を統一し、量子計算の影響とNISTの規格を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者による校閲は未実施。",
+        "歴史的な機械の説明は概要と年表に整理。RSAの例は教育用で実用暗号としては安全でない。",
+        "全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-cryptography-enigma-to-rsa/index.de.md": {
+      "source": "post/history-of-cryptography-enigma-to-rsa/index.md",
+      "sourceHash": "0fafb60dc267b6d3f2f91448845a333ce5aaed74f69f700262a88f78f366412b",
+      "translationHash": "8194d1244babdcc13b86f437a9894596ee53b7622ca160ab7396fee0dc1651b9",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の暗号史、公開鍵、RSA、耐量子暗号の説明を照合。ポーランドの先行研究と国際協力を明記し、戦争短縮年数の断定を除去。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ヴィジュネル暗号の帰属、鍵共有と公開鍵暗号、公開鍵の真正性、RSAとML-KEMの区別を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "異なる素数、トーティエント、互いに素な公開指数、逆元、平文の範囲と暗号化・復号式を13版で確認。例の全3233剰余類で往復を検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のPython例を一致させ、固定サンプルの出力を実行確認。歴史年表のMermaid図と数式をEdgeで描画確認。実用には安全なライブラリとパディングが必要と明記。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "大学、GCHQ、NISTの資料5件をHTTP 200で確認。サイト内の関連リンク26件を全サイトのローカルビルドと照合。"
+        }
+      },
+      "summary": "暗号史の帰属と年表を修正。RSAの式、例、実用上の注意を統一し、量子計算の影響とNISTの規格を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者による校閲は未実施。",
+        "歴史的な機械の説明は概要と年表に整理。RSAの例は教育用で実用暗号としては安全でない。",
+        "全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-cryptography-enigma-to-rsa/index.en.md": {
+      "source": "post/history-of-cryptography-enigma-to-rsa/index.md",
+      "sourceHash": "0fafb60dc267b6d3f2f91448845a333ce5aaed74f69f700262a88f78f366412b",
+      "translationHash": "fe993651d887d5f98887edb828fd448c6529b48c22cbeed74b5c94f126462e53",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の暗号史、公開鍵、RSA、耐量子暗号の説明を照合。ポーランドの先行研究と国際協力を明記し、戦争短縮年数の断定を除去。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ヴィジュネル暗号の帰属、鍵共有と公開鍵暗号、公開鍵の真正性、RSAとML-KEMの区別を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "異なる素数、トーティエント、互いに素な公開指数、逆元、平文の範囲と暗号化・復号式を13版で確認。例の全3233剰余類で往復を検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のPython例を一致させ、固定サンプルの出力を実行確認。歴史年表のMermaid図と数式をEdgeで描画確認。実用には安全なライブラリとパディングが必要と明記。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "大学、GCHQ、NISTの資料5件をHTTP 200で確認。サイト内の関連リンク26件を全サイトのローカルビルドと照合。"
+        }
+      },
+      "summary": "暗号史の帰属と年表を修正。RSAの式、例、実用上の注意を統一し、量子計算の影響とNISTの規格を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者による校閲は未実施。",
+        "歴史的な機械の説明は概要と年表に整理。RSAの例は教育用で実用暗号としては安全でない。",
+        "全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-cryptography-enigma-to-rsa/index.es.md": {
+      "source": "post/history-of-cryptography-enigma-to-rsa/index.md",
+      "sourceHash": "0fafb60dc267b6d3f2f91448845a333ce5aaed74f69f700262a88f78f366412b",
+      "translationHash": "b60904744714c5f9b1abf279879e34891bcdfa463b5629a56adeadbcda9f68a6",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の暗号史、公開鍵、RSA、耐量子暗号の説明を照合。ポーランドの先行研究と国際協力を明記し、戦争短縮年数の断定を除去。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ヴィジュネル暗号の帰属、鍵共有と公開鍵暗号、公開鍵の真正性、RSAとML-KEMの区別を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "異なる素数、トーティエント、互いに素な公開指数、逆元、平文の範囲と暗号化・復号式を13版で確認。例の全3233剰余類で往復を検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のPython例を一致させ、固定サンプルの出力を実行確認。歴史年表のMermaid図と数式をEdgeで描画確認。実用には安全なライブラリとパディングが必要と明記。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "大学、GCHQ、NISTの資料5件をHTTP 200で確認。サイト内の関連リンク26件を全サイトのローカルビルドと照合。"
+        }
+      },
+      "summary": "暗号史の帰属と年表を修正。RSAの式、例、実用上の注意を統一し、量子計算の影響とNISTの規格を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者による校閲は未実施。",
+        "歴史的な機械の説明は概要と年表に整理。RSAの例は教育用で実用暗号としては安全でない。",
+        "全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-cryptography-enigma-to-rsa/index.fr.md": {
+      "source": "post/history-of-cryptography-enigma-to-rsa/index.md",
+      "sourceHash": "0fafb60dc267b6d3f2f91448845a333ce5aaed74f69f700262a88f78f366412b",
+      "translationHash": "319e6d71fc50b399cd17b233b77060acd30601ac949444ff41549b16e9247c63",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の暗号史、公開鍵、RSA、耐量子暗号の説明を照合。ポーランドの先行研究と国際協力を明記し、戦争短縮年数の断定を除去。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ヴィジュネル暗号の帰属、鍵共有と公開鍵暗号、公開鍵の真正性、RSAとML-KEMの区別を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "異なる素数、トーティエント、互いに素な公開指数、逆元、平文の範囲と暗号化・復号式を13版で確認。例の全3233剰余類で往復を検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のPython例を一致させ、固定サンプルの出力を実行確認。歴史年表のMermaid図と数式をEdgeで描画確認。実用には安全なライブラリとパディングが必要と明記。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "大学、GCHQ、NISTの資料5件をHTTP 200で確認。サイト内の関連リンク26件を全サイトのローカルビルドと照合。"
+        }
+      },
+      "summary": "暗号史の帰属と年表を修正。RSAの式、例、実用上の注意を統一し、量子計算の影響とNISTの規格を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者による校閲は未実施。",
+        "歴史的な機械の説明は概要と年表に整理。RSAの例は教育用で実用暗号としては安全でない。",
+        "全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-cryptography-enigma-to-rsa/index.hi.md": {
+      "source": "post/history-of-cryptography-enigma-to-rsa/index.md",
+      "sourceHash": "0fafb60dc267b6d3f2f91448845a333ce5aaed74f69f700262a88f78f366412b",
+      "translationHash": "0e22f6fea02c62cfb3b4a717bd76e62b70a5a14f074b1f82f5d74d891e5d4a0f",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の暗号史、公開鍵、RSA、耐量子暗号の説明を照合。ポーランドの先行研究と国際協力を明記し、戦争短縮年数の断定を除去。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ヴィジュネル暗号の帰属、鍵共有と公開鍵暗号、公開鍵の真正性、RSAとML-KEMの区別を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "異なる素数、トーティエント、互いに素な公開指数、逆元、平文の範囲と暗号化・復号式を13版で確認。例の全3233剰余類で往復を検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のPython例を一致させ、固定サンプルの出力を実行確認。歴史年表のMermaid図と数式をEdgeで描画確認。実用には安全なライブラリとパディングが必要と明記。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "大学、GCHQ、NISTの資料5件をHTTP 200で確認。サイト内の関連リンク26件を全サイトのローカルビルドと照合。"
+        }
+      },
+      "summary": "暗号史の帰属と年表を修正。RSAの式、例、実用上の注意を統一し、量子計算の影響とNISTの規格を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者による校閲は未実施。",
+        "歴史的な機械の説明は概要と年表に整理。RSAの例は教育用で実用暗号としては安全でない。",
+        "全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-cryptography-enigma-to-rsa/index.id.md": {
+      "source": "post/history-of-cryptography-enigma-to-rsa/index.md",
+      "sourceHash": "0fafb60dc267b6d3f2f91448845a333ce5aaed74f69f700262a88f78f366412b",
+      "translationHash": "d78aece24e82e90d5593ac87067bdc8b7eb1a5afff581ba027a1b11db855575d",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の暗号史、公開鍵、RSA、耐量子暗号の説明を照合。ポーランドの先行研究と国際協力を明記し、戦争短縮年数の断定を除去。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ヴィジュネル暗号の帰属、鍵共有と公開鍵暗号、公開鍵の真正性、RSAとML-KEMの区別を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "異なる素数、トーティエント、互いに素な公開指数、逆元、平文の範囲と暗号化・復号式を13版で確認。例の全3233剰余類で往復を検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のPython例を一致させ、固定サンプルの出力を実行確認。歴史年表のMermaid図と数式をEdgeで描画確認。実用には安全なライブラリとパディングが必要と明記。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "大学、GCHQ、NISTの資料5件をHTTP 200で確認。サイト内の関連リンク26件を全サイトのローカルビルドと照合。"
+        }
+      },
+      "summary": "暗号史の帰属と年表を修正。RSAの式、例、実用上の注意を統一し、量子計算の影響とNISTの規格を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者による校閲は未実施。",
+        "歴史的な機械の説明は概要と年表に整理。RSAの例は教育用で実用暗号としては安全でない。",
+        "全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-cryptography-enigma-to-rsa/index.ko.md": {
+      "source": "post/history-of-cryptography-enigma-to-rsa/index.md",
+      "sourceHash": "0fafb60dc267b6d3f2f91448845a333ce5aaed74f69f700262a88f78f366412b",
+      "translationHash": "55bf57915ee8cb1459b39c8d7ca527864d57a923e82b07cd0f449ea7738b3c6b",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の暗号史、公開鍵、RSA、耐量子暗号の説明を照合。ポーランドの先行研究と国際協力を明記し、戦争短縮年数の断定を除去。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ヴィジュネル暗号の帰属、鍵共有と公開鍵暗号、公開鍵の真正性、RSAとML-KEMの区別を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "異なる素数、トーティエント、互いに素な公開指数、逆元、平文の範囲と暗号化・復号式を13版で確認。例の全3233剰余類で往復を検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のPython例を一致させ、固定サンプルの出力を実行確認。歴史年表のMermaid図と数式をEdgeで描画確認。実用には安全なライブラリとパディングが必要と明記。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "大学、GCHQ、NISTの資料5件をHTTP 200で確認。サイト内の関連リンク26件を全サイトのローカルビルドと照合。"
+        }
+      },
+      "summary": "暗号史の帰属と年表を修正。RSAの式、例、実用上の注意を統一し、量子計算の影響とNISTの規格を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者による校閲は未実施。",
+        "歴史的な機械の説明は概要と年表に整理。RSAの例は教育用で実用暗号としては安全でない。",
+        "全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-cryptography-enigma-to-rsa/index.pt.md": {
+      "source": "post/history-of-cryptography-enigma-to-rsa/index.md",
+      "sourceHash": "0fafb60dc267b6d3f2f91448845a333ce5aaed74f69f700262a88f78f366412b",
+      "translationHash": "0dc940cb369275cde20639a98596732ab7be0f6a4a21408ce9e0c0f069dd9e96",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の暗号史、公開鍵、RSA、耐量子暗号の説明を照合。ポーランドの先行研究と国際協力を明記し、戦争短縮年数の断定を除去。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ヴィジュネル暗号の帰属、鍵共有と公開鍵暗号、公開鍵の真正性、RSAとML-KEMの区別を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "異なる素数、トーティエント、互いに素な公開指数、逆元、平文の範囲と暗号化・復号式を13版で確認。例の全3233剰余類で往復を検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のPython例を一致させ、固定サンプルの出力を実行確認。歴史年表のMermaid図と数式をEdgeで描画確認。実用には安全なライブラリとパディングが必要と明記。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "大学、GCHQ、NISTの資料5件をHTTP 200で確認。サイト内の関連リンク26件を全サイトのローカルビルドと照合。"
+        }
+      },
+      "summary": "暗号史の帰属と年表を修正。RSAの式、例、実用上の注意を統一し、量子計算の影響とNISTの規格を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者による校閲は未実施。",
+        "歴史的な機械の説明は概要と年表に整理。RSAの例は教育用で実用暗号としては安全でない。",
+        "全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-cryptography-enigma-to-rsa/index.ru.md": {
+      "source": "post/history-of-cryptography-enigma-to-rsa/index.md",
+      "sourceHash": "0fafb60dc267b6d3f2f91448845a333ce5aaed74f69f700262a88f78f366412b",
+      "translationHash": "76cf2d5a16745c4e7b6dc1b68f7f45bb1e5186dd18acc8a0177c3595caffe9f2",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の暗号史、公開鍵、RSA、耐量子暗号の説明を照合。ポーランドの先行研究と国際協力を明記し、戦争短縮年数の断定を除去。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ヴィジュネル暗号の帰属、鍵共有と公開鍵暗号、公開鍵の真正性、RSAとML-KEMの区別を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "異なる素数、トーティエント、互いに素な公開指数、逆元、平文の範囲と暗号化・復号式を13版で確認。例の全3233剰余類で往復を検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のPython例を一致させ、固定サンプルの出力を実行確認。歴史年表のMermaid図と数式をEdgeで描画確認。実用には安全なライブラリとパディングが必要と明記。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "大学、GCHQ、NISTの資料5件をHTTP 200で確認。サイト内の関連リンク26件を全サイトのローカルビルドと照合。"
+        }
+      },
+      "summary": "暗号史の帰属と年表を修正。RSAの式、例、実用上の注意を統一し、量子計算の影響とNISTの規格を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者による校閲は未実施。",
+        "歴史的な機械の説明は概要と年表に整理。RSAの例は教育用で実用暗号としては安全でない。",
+        "全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-cryptography-enigma-to-rsa/index.zh-cn.md": {
+      "source": "post/history-of-cryptography-enigma-to-rsa/index.md",
+      "sourceHash": "0fafb60dc267b6d3f2f91448845a333ce5aaed74f69f700262a88f78f366412b",
+      "translationHash": "381f3be718a5d3289e4421e241984ad75f39670f30f18fc79739b98bcac08b6f",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の暗号史、公開鍵、RSA、耐量子暗号の説明を照合。ポーランドの先行研究と国際協力を明記し、戦争短縮年数の断定を除去。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ヴィジュネル暗号の帰属、鍵共有と公開鍵暗号、公開鍵の真正性、RSAとML-KEMの区別を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "異なる素数、トーティエント、互いに素な公開指数、逆元、平文の範囲と暗号化・復号式を13版で確認。例の全3233剰余類で往復を検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のPython例を一致させ、固定サンプルの出力を実行確認。歴史年表のMermaid図と数式をEdgeで描画確認。実用には安全なライブラリとパディングが必要と明記。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "大学、GCHQ、NISTの資料5件をHTTP 200で確認。サイト内の関連リンク26件を全サイトのローカルビルドと照合。"
+        }
+      },
+      "summary": "暗号史の帰属と年表を修正。RSAの式、例、実用上の注意を統一し、量子計算の影響とNISTの規格を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者による校閲は未実施。",
+        "歴史的な機械の説明は概要と年表に整理。RSAの例は教育用で実用暗号としては安全でない。",
+        "全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-cryptography-enigma-to-rsa/index.zh-tw.md": {
+      "source": "post/history-of-cryptography-enigma-to-rsa/index.md",
+      "sourceHash": "0fafb60dc267b6d3f2f91448845a333ce5aaed74f69f700262a88f78f366412b",
+      "translationHash": "2cf21d85d385c03026321ca0f9449b75fda9b918203838476f4d65d8f1aa1aa0",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の暗号史、公開鍵、RSA、耐量子暗号の説明を照合。ポーランドの先行研究と国際協力を明記し、戦争短縮年数の断定を除去。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ヴィジュネル暗号の帰属、鍵共有と公開鍵暗号、公開鍵の真正性、RSAとML-KEMの区別を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "異なる素数、トーティエント、互いに素な公開指数、逆元、平文の範囲と暗号化・復号式を13版で確認。例の全3233剰余類で往復を検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のPython例を一致させ、固定サンプルの出力を実行確認。歴史年表のMermaid図と数式をEdgeで描画確認。実用には安全なライブラリとパディングが必要と明記。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "大学、GCHQ、NISTの資料5件をHTTP 200で確認。サイト内の関連リンク26件を全サイトのローカルビルドと照合。"
+        }
+      },
+      "summary": "暗号史の帰属と年表を修正。RSAの式、例、実用上の注意を統一し、量子計算の影響とNISTの規格を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者による校閲は未実施。",
+        "歴史的な機械の説明は概要と年表に整理。RSAの例は教育用で実用暗号としては安全でない。",
+        "全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。"
+      ]
+    }
+  }
+}

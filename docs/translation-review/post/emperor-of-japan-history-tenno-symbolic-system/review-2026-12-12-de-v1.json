@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/emperor-of-japan-history-tenno-symbolic-system/index.de.md": {
+      "source": "post/emperor-of-japan-history-tenno-symbolic-system/index.md",
+      "sourceHash": "6323c795c463b4523917384e90bf687a8a384230a5e6f71207a8808efdfadbaf",
+      "translationHash": "29862661148f49b4796cbdbd86567680eab08c2a801de27a4812f478a0d1c917",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all article sections (1.1–7) with the Japanese source. Corrected the Guinness wording and duration in 1.1, the malformed “HimmelsenProperty” term in 2.3/2.6, “millions of armed people” to a one-million-scale guerrilla uprising in 5.2, and overstatements in the account of Uchimura Kanzō (4.4). Final check also corrected “126 generations” to the source’s 126 reigns."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked historical and constitutional terms, names, titles, ritual vocabulary, succession concepts and table headings across the complete translation. Changed the 3.5 table header from “Generation” to “Tennō-Nummer”; normalized the malformed heavenly-grandson term."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared dates, regnal numbers, counts and quantities with the source, including approximately 1,500 years, 8 female emperors across 10 reigns, the 25-yen pagoda account, the one-million-scale estimate, 126 reigns and the approximately 200-year interval. Checked that the German does not amplify these figures; no mathematical formula is present."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all 12 fenced blocks: seven Mermaid diagrams preserve node/edge counts and graph direction; five fixed-width outline/table blocks preserve line and row structure. No executable code is present."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "Neither the Japanese source nor German translation contains external URLs or internal Markdown link targets."
+        }
+      },
+      "summary": "Full German source-to-translation proofreading completed for the exact recorded source and translation revisions. Fixed verified changes to claim strength, a corrupted term, a quantity, a factual description of hesitation, and a table label. A final count check also corrected 126 generations to 126 reigns.",
+      "limitations": [
+        "Reviewer was Codex (AI); a German native-language editor has not verified idiom or register.",
+        "Historical assertions and quotations were compared against the Japanese source but not independently verified against cited primary or secondary references.",
+        "Eleven other translations of this article remain unreviewed.",
+        "The site has not been published; post-publication verification remains pending."
+      ]
+    }
+  }
+}

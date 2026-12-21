@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-winston-churchill/index.de.md": {
+      "source": "post/biography-winston-churchill/index.md",
+      "sourceHash": "7102e1093eabb30fc011d8eabf2393dcd51f3effeb5e82165d8fa1632fe07be7",
+      "translationHash": "7d200d0dcd7dd7be68bc2daed99a348ce55a5b14eff2ba49c9bdf4671fe08dc4",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full localized text with the Japanese source: career chronology; Gallipoli and resignation without sole-person attribution; Churchill’s rhetoric as one part of collective Allied victory; his opposition to Indian self-government; and postwar chronology."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Winston Churchill, Blenheim Palace, Sandhurst, First Lord of the Admiralty, Dardanelles, Prime Minister, Allies, Indian self-government, Iron Curtain, Nobel Prize in Literature, and dates/roles across locales."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations, calculations, or quantitative claims occur in the revised text."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code or Mermaid diagram remains; the linearized biography flowchart was removed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed the frontmatter hero image path eyecatch.jpg exists in the bundle. No inline Markdown links remain; the original Newton cross-link was removed as an unnecessary comparison. Research references are in source-notes.md."
+        }
+      },
+      "summary": "連合国の集団的な戦争遂行とチャーチルの役割を区別し、ガリポリ作戦の責任を単純化せず、インド自治への反対という帝国政策も評価に含めた。",
+      "limitations": [
+        "Reviewer is AI (Codex); no independent historian or native-speaker review is claimed.",
+        "Applies only to the exact source and translation hashes recorded here.",
+        "This short biography is not a full military, imperial, or famine history.",
+        "Thai translation is absent and remains unreviewed. No deployment or post-publication inspection was performed."
+      ]
+    }
+  }
+}

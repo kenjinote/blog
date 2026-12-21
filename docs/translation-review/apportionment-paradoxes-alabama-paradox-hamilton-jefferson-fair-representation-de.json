@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/apportionment-paradoxes-alabama-paradox-hamilton-jefferson-fair-representation/index.de.md": {
+      "source": "post/apportionment-paradoxes-alabama-paradox-hamilton-jefferson-fair-representation/index.ja.md",
+      "sourceHash": "831ced1f165a1bfdea82825d4ac962f9358b4dd21ccd5a3a3a9e776b59506d94",
+      "translationHash": "944bf1e53615956188370c5a9e096fb7fe86d1ef67b436587ad50ec70220a543",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete German article with the Japanese source. Restored the Hamilton algorithm and Vinton history, Seaton’s historical table, separate population/new-state examples and tables, the theorem proof diagram, and Arrow comparison. Corrected the broad monotonicity claim, divisor boundaries/ties, priority presentation, and theorem assumptions.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all seven chapters; restored missing method steps, historical/numerical examples, theorem reasoning, trade-offs, and concluding section."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked German terms for Quotenbedingung, exakte/untere/obere Quote, Divisor-/Wegweiser-/Höchstzahlverfahren, Haus- und Bevölkerungsmonotonie, Konsistenz, and theorem names."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all five tables and numeric examples; corrected strict signpost boundaries and tie handling, separated priority values from the divisor interval, and checked Webster counterexamples and theorem conditions."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams with source argument structure. No executable code blocks occur in either article."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "Neither source nor translation contains Markdown links or HTML anchors."
+        }
+      },
+      "limitations": [
+        "AI review by Codex, not human proofreading; a native German editor and apportionment specialist can refine wording and terminology.",
+        "Historical claims were compared with the Japanese source, not independently checked against external references.",
+        "This is locale 10 of 12 for this article; 2 locales remain. Publication verification is pending; no deployment was performed."
+      ]
+    }
+  }
+}

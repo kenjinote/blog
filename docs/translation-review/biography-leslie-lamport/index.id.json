@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-leslie-lamport/index.id.md": {
+      "source": "post/biography-leslie-lamport/index.md",
+      "sourceHash": "6ee4f6b4fcebf393c93a8549dce6d9effc88f58b41df6e582d28db142b314f64",
+      "translationHash": "1ec028b1bdf1c81c97dcb5a49d153bb8367ba30f0cc663bc367020f9f390f07e",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the entire Indonesian edition and three diagrams with Japanese; repaired the opening fragment and preserved the technical narrative and relationships."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Jam Lamport, happens-before, Proposer/Acceptor/Learner, Quorum, toleransi kesalahan Bizantium, LaTeX and TLA+ terminology."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "N >= 3f + 1 is unchanged and N and f retain their meanings."
+        },
+        "code": {
+          "status": "checked",
+          "note": "All three Mermaid diagrams are translated into Indonesian and preserve the source relationships and technical identifiers."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The only Markdown target in both editions is the local portrait image Leslie_Lamport.jpg, which exists; no article hyperlinks appear."
+        }
+      },
+      "summary": "Reviewed the complete Indonesian edition against Japanese; repaired an opening fragment and checked the formula, diagrams and portrait target.",
+      "limitations": [
+        "AI-only review; no independent Indonesian native-speaker or distributed-systems specialist review.",
+        "Public rendering and external verification remain pending."
+      ]
+    }
+  }
+}

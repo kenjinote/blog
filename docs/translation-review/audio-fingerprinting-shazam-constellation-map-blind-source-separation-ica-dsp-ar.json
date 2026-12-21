@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/audio-fingerprinting-shazam-constellation-map-blind-source-separation-ica-dsp/index.ar.md": {
+      "source": "post/audio-fingerprinting-shazam-constellation-map-blind-source-separation-ica-dsp/index.ja.md",
+      "sourceHash": "b8d33d4f10136948b6a6e9619ae5fd85d0ebdb64e17c4da29dc40fe3669a6ed5",
+      "translationHash": "741e4f1702555e417b8cca478ac986fdd4ca9e8fc953e8d128d52fe4b9d28c86",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Completed an AI proofreading pass of the Arabic Shazam and blind-source-separation article against the Japanese source. Restored omitted explanations across chapters 1–9, matched all section/subsection structure, diagrams, and the implementation, and corrected the missing normalization denominator in the source cross-correlation formula and its translations.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all 11 main sections and restored omitted context and explanations in chapters 1–9, including hash failure modes, STFT settings, constellation-peak thresholds/robustness, inverted-index voting, BSS assumptions, PCA rotational ambiguity, ICA assumptions, FD-ICA permutation remedies, and modern fingerprints."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked consistent Arabic terminology for STFT, constellation map, anchor/target, combinatorial hashing, inverted index, temporal coherence, BSS, PCA, whitening, ICA, kurtosis, negentropy, FastICA, FD-ICA, IVA, and permutation ambiguity. Localized code comments and docstrings."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared display equations by chapter: Japanese 34, Arabic 35; all source equations have corresponding formulas, with one additional explicit FastICA Jacobian display equation in Arabic. Checked the 30-bit hash fields, offset invariance, uncertainty relations, covariance whitening, ICA objectives and FastICA updates. Added the missing energy denominator to the equation called normalized cross-correlation in the source prose and both reviewed translations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the single Python code block using Python AST after removing docstrings; executable statements match exactly. Arabic comments/docstrings are localized. The implementation was not run."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Neither source nor Arabic translation contains Markdown hyperlinks in the article body; both have zero body links."
+        }
+      },
+      "limitations": [
+        "AI review by Codex, not human proofreading; a native Arabic editor should review style and specialist terminology.",
+        "Technical, historical, and performance claims were checked against the Japanese source, not independently fact-checked.",
+        "The Python implementation was statically compared but not executed. Publication verification is pending; no deployment was performed."
+      ]
+    }
+  }
+}

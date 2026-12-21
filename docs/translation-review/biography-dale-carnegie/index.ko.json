@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-dale-carnegie/index.ko.md": {
+      "source": "post/biography-dale-carnegie/index.md",
+      "sourceHash": "8973f989735a06e7fd9778c6304a1a55ef4fd9582c73f3a0795ec7b501159058",
+      "translationHash": "7e5bb20ff1910d2769375a7c52faa930acaaff85ad6cafa7ee348b5e2fd4d362",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Korean edition with the revised Japanese source. Corrected debate/college and career chronology, YMCA course arrangement, unsupported assertions about course outcomes and current leadership trends, book-sales wording, and the distinction between practical advice and clinical treatment."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Korean names and localized book titles, YMCA and public-speaking terms, and distinguished Carnegie's course history from modern management concepts."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No formulas or mathematical reasoning. Checked dates, age, and the publisher-reported sales figure as a sourced claim."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code. Checked Mermaid chronology and revised its final influence label; no rendered diagram inspection claimed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked four bibliography links against the Japanese source: State Historical Society of Missouri, Missouri House of Representatives, Dale Carnegie organization, and Biography.com."
+        }
+      },
+      "summary": "AI proofreading of the complete Korean edition against the revised Japanese source. Corrected biographical chronology and unsupported claims, aligned book and course descriptions, removed duplicate date metadata, and added matching references.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent Korean native-speaker copyedit is claimed.",
+        "Evidence applies only to the exact Japanese source and Korean translation hashes listed.",
+        "Five translations remain to be compared with this revised source. Article rendering and public deployment/live verification remain pending."
+      ]
+    }
+  }
+}

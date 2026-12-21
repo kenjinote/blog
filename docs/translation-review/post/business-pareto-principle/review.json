@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/business-pareto-principle/index.ar.md": {
+      "source": "post/business-pareto-principle/index.md",
+      "sourceHash": "99b5677fa94d8dffce28ff21c6d4882f3ae9f861697d611f015e2d8e6e7913fa",
+      "translationHash": "1f563a8fd24d857a9d98fff66abf3952d679dd0215b0918a393327dc249eca20",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "The complete ar translation was compared with the Japanese source across the history, mechanism diagram, business and personal applications, practice cycle, caveats, nested 80/20 example, and conclusion. The distinction between an empirical heuristic and a strict rule is preserved."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Pareto Principle/80:20, vital few/trivial many, ABC inventory analysis, high performers, essentialism, long tail, and the resource-prioritization caveat."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No formal equations occur in the source or translation. Compared 80:20, 10 tasks→2 priority tasks, 20%×20%=4%, 80%×80%=64%, and the 64:4 example; the text consistently cautions that 80:20 is not an absolute ratio."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared both Mermaid diagrams with the source: the cause/result diagram has 5 nodes and 4 directed edges; the practice-cycle diagram has 4 nodes and 4 directed edges. Structure and flow align. Diagrams were not rendered."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The source and translation contain no hyperlinks, so there are no link targets to validate."
+        }
+      },
+      "summary": "Complete static review of the ar translation. Compared the full article, terminology, numeric examples, the portrait figure, and both Mermaid diagrams with the Japanese source; no material translation discrepancy was found.",
+      "limitations": [
+        "AI review; a native-language editor or quality-management/productivity specialist has not confirmed the translation.",
+        "Static review only: Mermaid diagrams were not rendered, Hugo was not rebuilt, and the published page was not checked."
+      ]
+    },
+    "post/business-pareto-principle/index.de.md": {
+      "source": "post/business-pareto-principle/index.md",
+      "sourceHash": "99b5677fa94d8dffce28ff21c6d4882f3ae9f861697d611f015e2d8e6e7913fa",
+      "translationHash": "195624ddee74ca8c84c8ce44f5a1b8f1d5719154946467313b161e981f07255f",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "The complete de translation was compared with the Japanese source across the history, mechanism diagram, business and personal applications, practice cycle, caveats, nested 80/20 example, and conclusion. The distinction between an empirical heuristic and a strict rule is preserved."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Pareto Principle/80:20, vital few/trivial many, ABC inventory analysis, high performers, essentialism, long tail, and the resource-prioritization caveat."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No formal equations occur in the source or translation. Compared 80:20, 10 tasks→2 priority tasks, 20%×20%=4%, 80%×80%=64%, and the 64:4 example; the text consistently cautions that 80:20 is not an absolute ratio."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared both Mermaid diagrams with the source: the cause/result diagram has 5 nodes and 4 directed edges; the practice-cycle diagram has 4 nodes and 4 directed edges. Structure and flow align. Diagrams were not rendered."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The source and translation contain no hyperlinks, so there are no link targets to validate."
+        }
+      },
+      "summary": "Complete static review of the de translation. Compared the full article, terminology, numeric examples, the portrait figure, and both Mermaid diagrams with the Japanese source; no material translation discrepancy was found.",
+      "limitations": [
+        "AI review; a native-language editor or quality-management/productivity specialist has not confirmed the translation.",
+        "Static review only: Mermaid diagrams were not rendered, Hugo was not rebuilt, and the published page was not checked."
+      ]
+    },
+    "post/business-pareto-principle/index.en.md": {
+      "source": "post/business-pareto-principle/index.md",
+      "sourceHash": "99b5677fa94d8dffce28ff21c6d4882f3ae9f861697d611f015e2d8e6e7913fa",
+      "translationHash": "3390bf593e76111481e74fdd8c0f410134b739f4592489209bd86521e16e7c10",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "The complete en translation was compared with the Japanese source across the history, mechanism diagram, business and personal applications, practice cycle, caveats, nested 80/20 example, and conclusion. The distinction between an empirical heuristic and a strict rule is preserved."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Pareto Principle/80:20, vital few/trivial many, ABC inventory analysis, high performers, essentialism, long tail, and the resource-prioritization caveat."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No formal equations occur in the source or translation. Compared 80:20, 10 tasks→2 priority tasks, 20%×20%=4%, 80%×80%=64%, and the 64:4 example; the text consistently cautions that 80:20 is not an absolute ratio."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared both Mermaid diagrams with the source: the cause/result diagram has 5 nodes and 4 directed edges; the practice-cycle diagram has 4 nodes and 4 directed edges. Structure and flow align. Diagrams were not rendered."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The source and translation contain no hyperlinks, so there are no link targets to validate."
+        }
+      },
+      "summary": "Complete static review of the en translation. Compared the full article, terminology, numeric examples, the portrait figure, and both Mermaid diagrams with the Japanese source; no material translation discrepancy was found.",
+      "limitations": [
+        "AI review; a native-language editor or quality-management/productivity specialist has not confirmed the translation.",
+        "Static review only: Mermaid diagrams were not rendered, Hugo was not rebuilt, and the published page was not checked."
+      ]
+    },
+    "post/business-pareto-principle/index.es.md": {
+      "source": "post/business-pareto-principle/index.md",
+      "sourceHash": "99b5677fa94d8dffce28ff21c6d4882f3ae9f861697d611f015e2d8e6e7913fa",
+      "translationHash": "53369c30b4957a5ae6fae12553c119ab7d1d8823ddd0a7ddb150a374da3d5e78",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "The complete es translation was compared with the Japanese source across the history, mechanism diagram, business and personal applications, practice cycle, caveats, nested 80/20 example, and conclusion. The distinction between an empirical heuristic and a strict rule is preserved."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Pareto Principle/80:20, vital few/trivial many, ABC inventory analysis, high performers, essentialism, long tail, and the resource-prioritization caveat."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No formal equations occur in the source or translation. Compared 80:20, 10 tasks→2 priority tasks, 20%×20%=4%, 80%×80%=64%, and the 64:4 example; the text consistently cautions that 80:20 is not an absolute ratio."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared both Mermaid diagrams with the source: the cause/result diagram has 5 nodes and 4 directed edges; the practice-cycle diagram has 4 nodes and 4 directed edges. Structure and flow align. Diagrams were not rendered."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The source and translation contain no hyperlinks, so there are no link targets to validate."
+        }
+      },
+      "summary": "Complete static review of the es translation. Compared the full article, terminology, numeric examples, the portrait figure, and both Mermaid diagrams with the Japanese source; no material translation discrepancy was found.",
+      "limitations": [
+        "AI review; a native-language editor or quality-management/productivity specialist has not confirmed the translation.",
+        "Static review only: Mermaid diagrams were not rendered, Hugo was not rebuilt, and the published page was not checked."
+      ]
+    },
+    "post/business-pareto-principle/index.fr.md": {
+      "source": "post/business-pareto-principle/index.md",
+      "sourceHash": "99b5677fa94d8dffce28ff21c6d4882f3ae9f861697d611f015e2d8e6e7913fa",
+      "translationHash": "db2f40f49c667f220ad2e9b93b1eea25ed27b5fbfbe37462d98092cda62332dc",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "The complete fr translation was compared with the Japanese source across the history, mechanism diagram, business and personal applications, practice cycle, caveats, nested 80/20 example, and conclusion. The distinction between an empirical heuristic and a strict rule is preserved."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Pareto Principle/80:20, vital few/trivial many, ABC inventory analysis, high performers, essentialism, long tail, and the resource-prioritization caveat."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No formal equations occur in the source or translation. Compared 80:20, 10 tasks→2 priority tasks, 20%×20%=4%, 80%×80%=64%, and the 64:4 example; the text consistently cautions that 80:20 is not an absolute ratio."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared both Mermaid diagrams with the source: the cause/result diagram has 5 nodes and 4 directed edges; the practice-cycle diagram has 4 nodes and 4 directed edges. Structure and flow align. Diagrams were not rendered."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The source and translation contain no hyperlinks, so there are no link targets to validate."
+        }
+      },
+      "summary": "Complete static review of the fr translation. Compared the full article, terminology, numeric examples, the portrait figure, and both Mermaid diagrams with the Japanese source; no material translation discrepancy was found.",
+      "limitations": [
+        "AI review; a native-language editor or quality-management/productivity specialist has not confirmed the translation.",
+        "Static review only: Mermaid diagrams were not rendered, Hugo was not rebuilt, and the published page was not checked."
+      ]
+    },
+    "post/business-pareto-principle/index.hi.md": {
+      "source": "post/business-pareto-principle/index.md",
+      "sourceHash": "99b5677fa94d8dffce28ff21c6d4882f3ae9f861697d611f015e2d8e6e7913fa",
+      "translationHash": "f3499a074247e367fd5912b6007ccff2cecc5691c0a1476621f2b2cdc46442d5",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "The complete hi translation was compared with the Japanese source across the history, mechanism diagram, business and personal applications, practice cycle, caveats, nested 80/20 example, and conclusion. The distinction between an empirical heuristic and a strict rule is preserved."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Pareto Principle/80:20, vital few/trivial many, ABC inventory analysis, high performers, essentialism, long tail, and the resource-prioritization caveat."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No formal equations occur in the source or translation. Compared 80:20, 10 tasks→2 priority tasks, 20%×20%=4%, 80%×80%=64%, and the 64:4 example; the text consistently cautions that 80:20 is not an absolute ratio."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared both Mermaid diagrams with the source: the cause/result diagram has 5 nodes and 4 directed edges; the practice-cycle diagram has 4 nodes and 4 directed edges. Structure and flow align. Diagrams were not rendered."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The source and translation contain no hyperlinks, so there are no link targets to validate."
+        }
+      },
+      "summary": "Complete static review of the hi translation. Compared the full article, terminology, numeric examples, the portrait figure, and both Mermaid diagrams with the Japanese source; no material translation discrepancy was found.",
+      "limitations": [
+        "AI review; a native-language editor or quality-management/productivity specialist has not confirmed the translation.",
+        "Static review only: Mermaid diagrams were not rendered, Hugo was not rebuilt, and the published page was not checked."
+      ]
+    },
+    "post/business-pareto-principle/index.id.md": {
+      "source": "post/business-pareto-principle/index.md",
+      "sourceHash": "99b5677fa94d8dffce28ff21c6d4882f3ae9f861697d611f015e2d8e6e7913fa",
+      "translationHash": "1f296303c52b55d0c749e78938f7f08c9113cc1a95e24b9f6afef82ba254b046",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "The complete id translation was compared with the Japanese source across the history, mechanism diagram, business and personal applications, practice cycle, caveats, nested 80/20 example, and conclusion. The distinction between an empirical heuristic and a strict rule is preserved."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Pareto Principle/80:20, vital few/trivial many, ABC inventory analysis, high performers, essentialism, long tail, and the resource-prioritization caveat."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No formal equations occur in the source or translation. Compared 80:20, 10 tasks→2 priority tasks, 20%×20%=4%, 80%×80%=64%, and the 64:4 example; the text consistently cautions that 80:20 is not an absolute ratio."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared both Mermaid diagrams with the source: the cause/result diagram has 5 nodes and 4 directed edges; the practice-cycle diagram has 4 nodes and 4 directed edges. Structure and flow align. Diagrams were not rendered."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The source and translation contain no hyperlinks, so there are no link targets to validate."
+        }
+      },
+      "summary": "Complete static review of the id translation. Compared the full article, terminology, numeric examples, the portrait figure, and both Mermaid diagrams with the Japanese source; no material translation discrepancy was found.",
+      "limitations": [
+        "AI review; a native-language editor or quality-management/productivity specialist has not confirmed the translation.",
+        "Static review only: Mermaid diagrams were not rendered, Hugo was not rebuilt, and the published page was not checked."
+      ]
+    },
+    "post/business-pareto-principle/index.ko.md": {
+      "source": "post/business-pareto-principle/index.md",
+      "sourceHash": "99b5677fa94d8dffce28ff21c6d4882f3ae9f861697d611f015e2d8e6e7913fa",
+      "translationHash": "241a2c1d456b335a7c9f1c269454a2d9fd0656e0d7dc21d1dbe160afa29774e5",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "The complete ko translation was compared with the Japanese source across the history, mechanism diagram, business and personal applications, practice cycle, caveats, nested 80/20 example, and conclusion. The distinction between an empirical heuristic and a strict rule is preserved."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Pareto Principle/80:20, vital few/trivial many, ABC inventory analysis, high performers, essentialism, long tail, and the resource-prioritization caveat."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No formal equations occur in the source or translation. Compared 80:20, 10 tasks→2 priority tasks, 20%×20%=4%, 80%×80%=64%, and the 64:4 example; the text consistently cautions that 80:20 is not an absolute ratio."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared both Mermaid diagrams with the source: the cause/result diagram has 5 nodes and 4 directed edges; the practice-cycle diagram has 4 nodes and 4 directed edges. Structure and flow align. Diagrams were not rendered."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The source and translation contain no hyperlinks, so there are no link targets to validate."
+        }
+      },
+      "summary": "Complete static review of the ko translation. Compared the full article, terminology, numeric examples, the portrait figure, and both Mermaid diagrams with the Japanese source; no material translation discrepancy was found.",
+      "limitations": [
+        "AI review; a native-language editor or quality-management/productivity specialist has not confirmed the translation.",
+        "Static review only: Mermaid diagrams were not rendered, Hugo was not rebuilt, and the published page was not checked."
+      ]
+    },
+    "post/business-pareto-principle/index.pt.md": {
+      "source": "post/business-pareto-principle/index.md",
+      "sourceHash": "99b5677fa94d8dffce28ff21c6d4882f3ae9f861697d611f015e2d8e6e7913fa",
+      "translationHash": "2f6eb0176945b39012aee595d99aac7f1b6aa063ae7113714ec6ed926ec2424a",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "The complete pt translation was compared with the Japanese source across the history, mechanism diagram, business and personal applications, practice cycle, caveats, nested 80/20 example, and conclusion. The distinction between an empirical heuristic and a strict rule is preserved."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Pareto Principle/80:20, vital few/trivial many, ABC inventory analysis, high performers, essentialism, long tail, and the resource-prioritization caveat."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No formal equations occur in the source or translation. Compared 80:20, 10 tasks→2 priority tasks, 20%×20%=4%, 80%×80%=64%, and the 64:4 example; the text consistently cautions that 80:20 is not an absolute ratio."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared both Mermaid diagrams with the source: the cause/result diagram has 5 nodes and 4 directed edges; the practice-cycle diagram has 4 nodes and 4 directed edges. Structure and flow align. Diagrams were not rendered."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The source and translation contain no hyperlinks, so there are no link targets to validate."
+        }
+      },
+      "summary": "Complete static review of the pt translation. Compared the full article, terminology, numeric examples, the portrait figure, and both Mermaid diagrams with the Japanese source; no material translation discrepancy was found.",
+      "limitations": [
+        "AI review; a native-language editor or quality-management/productivity specialist has not confirmed the translation.",
+        "Static review only: Mermaid diagrams were not rendered, Hugo was not rebuilt, and the published page was not checked."
+      ]
+    },
+    "post/business-pareto-principle/index.ru.md": {
+      "source": "post/business-pareto-principle/index.md",
+      "sourceHash": "99b5677fa94d8dffce28ff21c6d4882f3ae9f861697d611f015e2d8e6e7913fa",
+      "translationHash": "da1368f3366f1e7a6a9bf51a49d1819a1690d669ff98e0c7cdd8f456b58c94b8",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "The complete ru translation was compared with the Japanese source across the history, mechanism diagram, business and personal applications, practice cycle, caveats, nested 80/20 example, and conclusion. The distinction between an empirical heuristic and a strict rule is preserved."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Pareto Principle/80:20, vital few/trivial many, ABC inventory analysis, high performers, essentialism, long tail, and the resource-prioritization caveat."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No formal equations occur in the source or translation. Compared 80:20, 10 tasks→2 priority tasks, 20%×20%=4%, 80%×80%=64%, and the 64:4 example; the text consistently cautions that 80:20 is not an absolute ratio."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared both Mermaid diagrams with the source: the cause/result diagram has 5 nodes and 4 directed edges; the practice-cycle diagram has 4 nodes and 4 directed edges. Structure and flow align. Diagrams were not rendered."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The source and translation contain no hyperlinks, so there are no link targets to validate."
+        }
+      },
+      "summary": "Complete static review of the ru translation. Compared the full article, terminology, numeric examples, the portrait figure, and both Mermaid diagrams with the Japanese source; no material translation discrepancy was found.",
+      "limitations": [
+        "AI review; a native-language editor or quality-management/productivity specialist has not confirmed the translation.",
+        "Static review only: Mermaid diagrams were not rendered, Hugo was not rebuilt, and the published page was not checked."
+      ]
+    },
+    "post/business-pareto-principle/index.zh-cn.md": {
+      "source": "post/business-pareto-principle/index.md",
+      "sourceHash": "99b5677fa94d8dffce28ff21c6d4882f3ae9f861697d611f015e2d8e6e7913fa",
+      "translationHash": "193c84d5d9a52f09fc9435e97c2f50c063c689a866fb2ef690d7c60da494a587",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "The complete zh-cn translation was compared with the Japanese source across the history, mechanism diagram, business and personal applications, practice cycle, caveats, nested 80/20 example, and conclusion. The distinction between an empirical heuristic and a strict rule is preserved."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Pareto Principle/80:20, vital few/trivial many, ABC inventory analysis, high performers, essentialism, long tail, and the resource-prioritization caveat."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No formal equations occur in the source or translation. Compared 80:20, 10 tasks→2 priority tasks, 20%×20%=4%, 80%×80%=64%, and the 64:4 example; the text consistently cautions that 80:20 is not an absolute ratio."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared both Mermaid diagrams with the source: the cause/result diagram has 5 nodes and 4 directed edges; the practice-cycle diagram has 4 nodes and 4 directed edges. Structure and flow align. Diagrams were not rendered."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The source and translation contain no hyperlinks, so there are no link targets to validate."
+        }
+      },
+      "summary": "Complete static review of the zh-cn translation. Compared the full article, terminology, numeric examples, the portrait figure, and both Mermaid diagrams with the Japanese source; no material translation discrepancy was found.",
+      "limitations": [
+        "AI review; a native-language editor or quality-management/productivity specialist has not confirmed the translation.",
+        "Static review only: Mermaid diagrams were not rendered, Hugo was not rebuilt, and the published page was not checked."
+      ]
+    },
+    "post/business-pareto-principle/index.zh-tw.md": {
+      "source": "post/business-pareto-principle/index.md",
+      "sourceHash": "99b5677fa94d8dffce28ff21c6d4882f3ae9f861697d611f015e2d8e6e7913fa",
+      "translationHash": "0b48a5b0a7d305459f14ed91d2478a8de079813624122b2876a2a10d560f7bc0",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "The complete zh-tw translation was compared with the Japanese source across the history, mechanism diagram, business and personal applications, practice cycle, caveats, nested 80/20 example, and conclusion. The distinction between an empirical heuristic and a strict rule is preserved."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Pareto Principle/80:20, vital few/trivial many, ABC inventory analysis, high performers, essentialism, long tail, and the resource-prioritization caveat."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No formal equations occur in the source or translation. Compared 80:20, 10 tasks→2 priority tasks, 20%×20%=4%, 80%×80%=64%, and the 64:4 example; the text consistently cautions that 80:20 is not an absolute ratio."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared both Mermaid diagrams with the source: the cause/result diagram has 5 nodes and 4 directed edges; the practice-cycle diagram has 4 nodes and 4 directed edges. Structure and flow align. Diagrams were not rendered."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The source and translation contain no hyperlinks, so there are no link targets to validate."
+        }
+      },
+      "summary": "Complete static review of the zh-tw translation. Compared the full article, terminology, numeric examples, the portrait figure, and both Mermaid diagrams with the Japanese source; no material translation discrepancy was found.",
+      "limitations": [
+        "AI review; a native-language editor or quality-management/productivity specialist has not confirmed the translation.",
+        "Static review only: Mermaid diagrams were not rendered, Hugo was not rebuilt, and the published page was not checked."
+      ]
+    }
+  }
+}

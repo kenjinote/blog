@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/permutations-combinations-and-binomial-theorem/index.ar.md": {
+      "source": "post/permutations-combinations-and-binomial-theorem/index.md",
+      "sourceHash": "14964588fbfb1c750aaae64524d09213a1dd4821568c618d4ef733699041065f",
+      "translationHash": "08db062fd14514f428e7b7af300b7275161c5f765750d98874b12c47c1187c6e",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の主要な説明と例を照合。自然の螺旋とフィボナッチ数の関係を限定。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "順列、組合せ、重複、円順列、二項分布を区別。多項係数のグループの区別を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "13版の表示数式を正規化して照合。整数の範囲、二項分布の独立・一定確率、有限段のフラクタルを明確化。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはありません。組合せ、フィボナッチ、確率和の恒等式をPythonで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "24件の固有サイト内パスを全体ビルドで確認し、スペイン語とポルトガル語のリンクを修正。ドイツ語の図の表示も修正し13版をEdgeで描画。"
+        }
+      },
+      "summary": "二項分布の前提と多項係数の条件を明確化。図の表示と翻訳リンクを修正し、組合せの恒等式を検査。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/permutations-combinations-and-binomial-theorem/index.de.md": {
+      "source": "post/permutations-combinations-and-binomial-theorem/index.md",
+      "sourceHash": "14964588fbfb1c750aaae64524d09213a1dd4821568c618d4ef733699041065f",
+      "translationHash": "497ea824d3ff8959ce9f2e2376b594525b4b2a86b7b254cbdf3b9b840d25bdc5",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の主要な説明と例を照合。自然の螺旋とフィボナッチ数の関係を限定。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "順列、組合せ、重複、円順列、二項分布を区別。多項係数のグループの区別を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "13版の表示数式を正規化して照合。整数の範囲、二項分布の独立・一定確率、有限段のフラクタルを明確化。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはありません。組合せ、フィボナッチ、確率和の恒等式をPythonで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "24件の固有サイト内パスを全体ビルドで確認し、スペイン語とポルトガル語のリンクを修正。ドイツ語の図の表示も修正し13版をEdgeで描画。"
+        }
+      },
+      "summary": "二項分布の前提と多項係数の条件を明確化。図の表示と翻訳リンクを修正し、組合せの恒等式を検査。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/permutations-combinations-and-binomial-theorem/index.en.md": {
+      "source": "post/permutations-combinations-and-binomial-theorem/index.md",
+      "sourceHash": "14964588fbfb1c750aaae64524d09213a1dd4821568c618d4ef733699041065f",
+      "translationHash": "ef5ec5ad1f50b408eed8c513304b54fcb5113de7185af3d1eea34d9f855347cd",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の主要な説明と例を照合。自然の螺旋とフィボナッチ数の関係を限定。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "順列、組合せ、重複、円順列、二項分布を区別。多項係数のグループの区別を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "13版の表示数式を正規化して照合。整数の範囲、二項分布の独立・一定確率、有限段のフラクタルを明確化。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはありません。組合せ、フィボナッチ、確率和の恒等式をPythonで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "24件の固有サイト内パスを全体ビルドで確認し、スペイン語とポルトガル語のリンクを修正。ドイツ語の図の表示も修正し13版をEdgeで描画。"
+        }
+      },
+      "summary": "二項分布の前提と多項係数の条件を明確化。図の表示と翻訳リンクを修正し、組合せの恒等式を検査。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/permutations-combinations-and-binomial-theorem/index.es.md": {
+      "source": "post/permutations-combinations-and-binomial-theorem/index.md",
+      "sourceHash": "14964588fbfb1c750aaae64524d09213a1dd4821568c618d4ef733699041065f",
+      "translationHash": "c62b9e027a4d6c00f1d93e6b92b6e2af63c682c98b596b47d2341b5810c1d2e8",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の主要な説明と例を照合。自然の螺旋とフィボナッチ数の関係を限定。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "順列、組合せ、重複、円順列、二項分布を区別。多項係数のグループの区別を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "13版の表示数式を正規化して照合。整数の範囲、二項分布の独立・一定確率、有限段のフラクタルを明確化。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはありません。組合せ、フィボナッチ、確率和の恒等式をPythonで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "24件の固有サイト内パスを全体ビルドで確認し、スペイン語とポルトガル語のリンクを修正。ドイツ語の図の表示も修正し13版をEdgeで描画。"
+        }
+      },
+      "summary": "二項分布の前提と多項係数の条件を明確化。図の表示と翻訳リンクを修正し、組合せの恒等式を検査。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/permutations-combinations-and-binomial-theorem/index.fr.md": {
+      "source": "post/permutations-combinations-and-binomial-theorem/index.md",
+      "sourceHash": "14964588fbfb1c750aaae64524d09213a1dd4821568c618d4ef733699041065f",
+      "translationHash": "ccf2d231e3bd3ad7409ca9bcc05ea32478596bfe78109738e835338eb0fffa7c",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の主要な説明と例を照合。自然の螺旋とフィボナッチ数の関係を限定。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "順列、組合せ、重複、円順列、二項分布を区別。多項係数のグループの区別を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "13版の表示数式を正規化して照合。整数の範囲、二項分布の独立・一定確率、有限段のフラクタルを明確化。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはありません。組合せ、フィボナッチ、確率和の恒等式をPythonで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "24件の固有サイト内パスを全体ビルドで確認し、スペイン語とポルトガル語のリンクを修正。ドイツ語の図の表示も修正し13版をEdgeで描画。"
+        }
+      },
+      "summary": "二項分布の前提と多項係数の条件を明確化。図の表示と翻訳リンクを修正し、組合せの恒等式を検査。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/permutations-combinations-and-binomial-theorem/index.hi.md": {
+      "source": "post/permutations-combinations-and-binomial-theorem/index.md",
+      "sourceHash": "14964588fbfb1c750aaae64524d09213a1dd4821568c618d4ef733699041065f",
+      "translationHash": "1f75e0fdb04196932434441975ff29e559b161f686514cf5d20498a01e7a5487",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の主要な説明と例を照合。自然の螺旋とフィボナッチ数の関係を限定。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "順列、組合せ、重複、円順列、二項分布を区別。多項係数のグループの区別を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "13版の表示数式を正規化して照合。整数の範囲、二項分布の独立・一定確率、有限段のフラクタルを明確化。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはありません。組合せ、フィボナッチ、確率和の恒等式をPythonで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "24件の固有サイト内パスを全体ビルドで確認し、スペイン語とポルトガル語のリンクを修正。ドイツ語の図の表示も修正し13版をEdgeで描画。"
+        }
+      },
+      "summary": "二項分布の前提と多項係数の条件を明確化。図の表示と翻訳リンクを修正し、組合せの恒等式を検査。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/permutations-combinations-and-binomial-theorem/index.id.md": {
+      "source": "post/permutations-combinations-and-binomial-theorem/index.md",
+      "sourceHash": "14964588fbfb1c750aaae64524d09213a1dd4821568c618d4ef733699041065f",
+      "translationHash": "bb3a743901e0fa6b8cb626cf912de15a3c4ec37e32a6032355f3eefdffa53bf7",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の主要な説明と例を照合。自然の螺旋とフィボナッチ数の関係を限定。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "順列、組合せ、重複、円順列、二項分布を区別。多項係数のグループの区別を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "13版の表示数式を正規化して照合。整数の範囲、二項分布の独立・一定確率、有限段のフラクタルを明確化。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはありません。組合せ、フィボナッチ、確率和の恒等式をPythonで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "24件の固有サイト内パスを全体ビルドで確認し、スペイン語とポルトガル語のリンクを修正。ドイツ語の図の表示も修正し13版をEdgeで描画。"
+        }
+      },
+      "summary": "二項分布の前提と多項係数の条件を明確化。図の表示と翻訳リンクを修正し、組合せの恒等式を検査。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/permutations-combinations-and-binomial-theorem/index.ko.md": {
+      "source": "post/permutations-combinations-and-binomial-theorem/index.md",
+      "sourceHash": "14964588fbfb1c750aaae64524d09213a1dd4821568c618d4ef733699041065f",
+      "translationHash": "3a04cb7d1eea4329b398638e6f284048b4e7625dec04f0e1e4e3696a9bb64259",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の主要な説明と例を照合。自然の螺旋とフィボナッチ数の関係を限定。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "順列、組合せ、重複、円順列、二項分布を区別。多項係数のグループの区別を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "13版の表示数式を正規化して照合。整数の範囲、二項分布の独立・一定確率、有限段のフラクタルを明確化。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはありません。組合せ、フィボナッチ、確率和の恒等式をPythonで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "24件の固有サイト内パスを全体ビルドで確認し、スペイン語とポルトガル語のリンクを修正。ドイツ語の図の表示も修正し13版をEdgeで描画。"
+        }
+      },
+      "summary": "二項分布の前提と多項係数の条件を明確化。図の表示と翻訳リンクを修正し、組合せの恒等式を検査。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/permutations-combinations-and-binomial-theorem/index.pt.md": {
+      "source": "post/permutations-combinations-and-binomial-theorem/index.md",
+      "sourceHash": "14964588fbfb1c750aaae64524d09213a1dd4821568c618d4ef733699041065f",
+      "translationHash": "2617126bb77a3330beb0500d375eb0d9e35400c8e8b31a479dc8a974b85c863f",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の主要な説明と例を照合。自然の螺旋とフィボナッチ数の関係を限定。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "順列、組合せ、重複、円順列、二項分布を区別。多項係数のグループの区別を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "13版の表示数式を正規化して照合。整数の範囲、二項分布の独立・一定確率、有限段のフラクタルを明確化。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはありません。組合せ、フィボナッチ、確率和の恒等式をPythonで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "24件の固有サイト内パスを全体ビルドで確認し、スペイン語とポルトガル語のリンクを修正。ドイツ語の図の表示も修正し13版をEdgeで描画。"
+        }
+      },
+      "summary": "二項分布の前提と多項係数の条件を明確化。図の表示と翻訳リンクを修正し、組合せの恒等式を検査。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/permutations-combinations-and-binomial-theorem/index.ru.md": {
+      "source": "post/permutations-combinations-and-binomial-theorem/index.md",
+      "sourceHash": "14964588fbfb1c750aaae64524d09213a1dd4821568c618d4ef733699041065f",
+      "translationHash": "83ae1c943f1fb8e94732c7d4214e9754aa240ee09da3dfbaecdfc7a9a795f28f",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の主要な説明と例を照合。自然の螺旋とフィボナッチ数の関係を限定。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "順列、組合せ、重複、円順列、二項分布を区別。多項係数のグループの区別を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "13版の表示数式を正規化して照合。整数の範囲、二項分布の独立・一定確率、有限段のフラクタルを明確化。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはありません。組合せ、フィボナッチ、確率和の恒等式をPythonで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "24件の固有サイト内パスを全体ビルドで確認し、スペイン語とポルトガル語のリンクを修正。ドイツ語の図の表示も修正し13版をEdgeで描画。"
+        }
+      },
+      "summary": "二項分布の前提と多項係数の条件を明確化。図の表示と翻訳リンクを修正し、組合せの恒等式を検査。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/permutations-combinations-and-binomial-theorem/index.zh-cn.md": {
+      "source": "post/permutations-combinations-and-binomial-theorem/index.md",
+      "sourceHash": "14964588fbfb1c750aaae64524d09213a1dd4821568c618d4ef733699041065f",
+      "translationHash": "cc4a7ee011119cbe51fbc02f8f82cb0a2412dad84c4c5d212f9ebe1b67a3e769",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の主要な説明と例を照合。自然の螺旋とフィボナッチ数の関係を限定。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "順列、組合せ、重複、円順列、二項分布を区別。多項係数のグループの区別を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "13版の表示数式を正規化して照合。整数の範囲、二項分布の独立・一定確率、有限段のフラクタルを明確化。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはありません。組合せ、フィボナッチ、確率和の恒等式をPythonで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "24件の固有サイト内パスを全体ビルドで確認し、スペイン語とポルトガル語のリンクを修正。ドイツ語の図の表示も修正し13版をEdgeで描画。"
+        }
+      },
+      "summary": "二項分布の前提と多項係数の条件を明確化。図の表示と翻訳リンクを修正し、組合せの恒等式を検査。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/permutations-combinations-and-binomial-theorem/index.zh-tw.md": {
+      "source": "post/permutations-combinations-and-binomial-theorem/index.md",
+      "sourceHash": "14964588fbfb1c750aaae64524d09213a1dd4821568c618d4ef733699041065f",
+      "translationHash": "0312cada1ceb4089725464872c62baec2abb2d8837fced2eb5fda5e277554795",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の主要な説明と例を照合。自然の螺旋とフィボナッチ数の関係を限定。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "順列、組合せ、重複、円順列、二項分布を区別。多項係数のグループの区別を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "13版の表示数式を正規化して照合。整数の範囲、二項分布の独立・一定確率、有限段のフラクタルを明確化。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはありません。組合せ、フィボナッチ、確率和の恒等式をPythonで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "24件の固有サイト内パスを全体ビルドで確認し、スペイン語とポルトガル語のリンクを修正。ドイツ語の図の表示も修正し13版をEdgeで描画。"
+        }
+      },
+      "summary": "二項分布の前提と多項係数の条件を明確化。図の表示と翻訳リンクを修正し、組合せの恒等式を検査。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    }
+  }
+}

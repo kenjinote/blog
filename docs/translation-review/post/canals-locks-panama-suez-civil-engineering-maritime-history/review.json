@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/canals-locks-panama-suez-civil-engineering-maritime-history/index.ar.md": {
+      "source": "post/canals-locks-panama-suez-civil-engineering-maritime-history/index.ja.md",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all eight main sections, subsections, summary claims, table, and references with the Japanese source. Restored omitted lock-hydraulics and squat-effect material and corrected the French Panama death toll in the diagram to match the source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked canal, lock, vessel-class, hydrodynamics, historical-person, geographic, and environmental terminology throughout the Arabic text and diagrams."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the four lock-filling equations and Barrass squat estimate against the Japanese source; removed a malformed duplicate fragment. Confirmed the formulas, variables, and units are present."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Inspected all seven Mermaid fenced diagrams and their labels. No executable code samples occur; Mermaid rendering in a browser has not been visually verified."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared the seven bibliography entries with the source. Neither source nor translation contains Markdown hyperlinks."
+        }
+      },
+      "summary": "Compared the Arabic article with the Japanese source across all eight main sections, 27 headings, seven Mermaid diagrams, five displayed equations, one vessel-class table, and seven references. Added the missing hydraulic overview diagram, section 4.1 heading, and squat estimate with variable definitions; removed the corrupted duplicate equation line and aligned the diagram death toll with the source.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native Arabic-language editor; native-speaker editorial review remains advisable.",
+        "This review checks translation fidelity and internal consistency against the Japanese source; it is not an independent technical, historical, safety, or scientific fact-check of claims in that source.",
+        "Mermaid diagrams were statically inspected but not rendered in a browser. The site has not been rebuilt or published in this task; live URL and rendered-page verification remain pending."
+      ],
+      "sourceHash": "68562285926bf05acb33ffa0e5b38498f0a534d2222192d73d9aa8034e7a104a",
+      "translationHash": "c8c3eb4f4ec6bf4556b0d10f4a4a1d73c3d8a6472037f74aedd7d3ab2798dd55"
+    },
+    "post/canals-locks-panama-suez-civil-engineering-maritime-history/index.de.md": {
+      "source": "post/canals-locks-panama-suez-civil-engineering-maritime-history/index.ja.md",
+      "sourceHash": "68562285926bf05acb33ffa0e5b38498f0a534d2222192d73d9aa8034e7a104a",
+      "translationHash": "df90393bfbb4485155a16f3e7898e3db7a1d7afe6a6363dc76f28b23542df350",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all eight sections and their subsections, table, summaries, and references against the Japanese source. Expanded the former five-section abridgement to cover the full source structure; softened unsupported causal wording and aligned the French Panama death toll."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked German terminology for canals, locks, ship classes, hydraulics, hydrodynamic effects, historical figures, and geographic names throughout the text and Mermaid diagrams."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the four lock-filling equations and Barrass squat estimate, their variables and units against the Japanese source. Replaced the former corrupted fill-time equation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically inspected all seven Mermaid diagrams; no executable code samples occur. Browser rendering was not performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all seven bibliography entries against the Japanese source. Neither source nor translation has Markdown hyperlinks."
+        }
+      },
+      "summary": "Proofread the complete German article against the Japanese source across 27 headings, seven Mermaid diagrams, five displayed equations, one ship-class table and seven references. Replaced the abridged body with source-aligned coverage of all eight sections; corrected the two earlier overstatements and malformed equation.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native German-language editor; native-speaker editorial review remains advisable.",
+        "This checks translation fidelity and internal consistency; it is not an independent historical, technical, safety, or scientific fact-check of the Japanese source.",
+        "Mermaid diagrams were inspected as text but not rendered in a browser. The site has not been rebuilt or published in this task; live URL and rendered-page verification remain pending."
+      ]
+    },
+    "post/canals-locks-panama-suez-civil-engineering-maritime-history/index.en.md": {
+      "source": "post/canals-locks-panama-suez-civil-engineering-maritime-history/index.ja.md",
+      "sourceHash": "68562285926bf05acb33ffa0e5b38498f0a534d2222192d73d9aa8034e7a104a",
+      "translationHash": "149af9514527859982bb1358e444d3ad4e5fe743ff36a3a90805e51472eca703",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all eight sections, subsections, summary claims, table, and references with the Japanese source. Removed unsupported extra sections on Corinth and supply-chain shocks; corrected the French Panama death count, route distance, and 2023–24 transit limits, and aligned the conclusion and references."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked terminology for canal engineering, vessel classes, hydrodynamics, historical figures, geographic names, and environmental effects throughout the article and diagrams."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the four lock-filling equations and Barrass squat estimate against the source. Corrected the velocity equation by removing an incorrectly applied discharge coefficient and restored the explicit volumetric-flow equation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Inspected all seven Mermaid diagrams and their labels; no executable code samples occur. Browser rendering was not performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared the bibliography with the source, retaining one additional Barrass reference for the named squat estimate. Neither source nor translation contains Markdown hyperlinks."
+        }
+      },
+      "summary": "Proofread the full English article against the Japanese source across eight sections, 27 headings, seven Mermaid diagrams, five displayed equations, one ship-class table and eight references. Removed unsupported subsections and claims, corrected mismatched numbers and formulas, and aligned the bibliography with the Japanese source while retaining a source for the Barrass equation.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native English-language editor; native-speaker editorial review remains advisable.",
+        "This is a translation-fidelity and internal-consistency review, not an independent historical, scientific, or engineering fact-check of every claim in the Japanese source.",
+        "Mermaid diagrams were inspected as text but not rendered in a browser. The site has not been rebuilt or published in this task; live URL and rendered-page verification remain pending."
+      ]
+    },
+    "post/canals-locks-panama-suez-civil-engineering-maritime-history/index.es.md": {
+      "source": "post/canals-locks-panama-suez-civil-engineering-maritime-history/index.ja.md",
+      "sourceHash": "68562285926bf05acb33ffa0e5b38498f0a534d2222192d73d9aa8034e7a104a",
+      "translationHash": "43eb41a38248dfbc82e6e8b37030ac36539755c582a6001ecf3ea8bc32317df0",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all eight sections and subsections, summary claims, table, and references with the Japanese source. Expanded the previous short summary so it covers all source sections and restored omitted canal history, Suez and Panama details, the world-canal survey, chokepoint classes, climate impacts, and conclusion."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Spanish names and terminology for canal engineering, locks, vessels, hydrodynamics, historical figures, places, and ecological effects."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the four lock-filling equations and the Barrass squat estimate, including the stated variables and units, against the Japanese source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Inspected all seven Mermaid diagrams and labels. No executable code examples occur; browser rendering was not performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all seven bibliography entries against the Japanese source. Neither file contains Markdown hyperlinks."
+        }
+      },
+      "summary": "Proofread the full Spanish article against the Japanese source across eight sections, 27 headings, seven Mermaid diagrams, five displayed equations, one ship-class table, and seven references. Expanded the earlier abridgement to restore omitted source sections and aligned chronology, names, numerical values, and technical terminology.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native Spanish-language editor; native-speaker editorial review remains advisable.",
+        "This review checks translation fidelity and internal consistency, not independent historical, technical, safety, or scientific facts in the Japanese source.",
+        "Mermaid diagrams were inspected as text but not rendered in a browser. The site has not been rebuilt or published in this task; live URL and rendered-page verification remain pending."
+      ]
+    },
+    "post/canals-locks-panama-suez-civil-engineering-maritime-history/index.fr.md": {
+      "source": "post/canals-locks-panama-suez-civil-engineering-maritime-history/index.ja.md",
+      "sourceHash": "68562285926bf05acb33ffa0e5b38498f0a534d2222192d73d9aa8034e7a104a",
+      "translationHash": "2cd577c52db2f2e9bcecacb92f1c573f1d4de9d1c746be9bbc41522ad2a7f90e",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all eight sections, their subsections, summary claims, the vessel-class table, and references with the Japanese source. Expanded the abbreviated French article and corrected the French-project toll in the timeline and the description of squat."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked French maritime and engineering terminology, vessel classes, names of waterways and historical people, and the terms for squat and bank effect."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the four lock-filling equations and Barrass squat estimate, including definitions and units, against the Japanese source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically inspected all seven Mermaid diagrams and their labels. There are no executable code samples; browser rendering has not been checked."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared the seven bibliography entries against the Japanese source. Neither source nor translation contains Markdown hyperlinks."
+        }
+      },
+      "summary": "Proofread the complete French article against the Japanese source across eight sections, 27 headings, seven Mermaid diagrams, five displayed equations, one ship-class table, and seven references. Expanded the previous five-section summary, restored the missing sections and technical content, and aligned numerical values and terminology.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native French-language editor; native-speaker editorial review remains advisable.",
+        "This is a translation-fidelity and internal-consistency review, not an independent historical, technical, safety, or scientific fact-check of the Japanese source.",
+        "Mermaid diagrams were inspected as text but not rendered in a browser. The site has not been rebuilt or published in this task; live URL and rendered-page verification remain pending."
+      ]
+    },
+    "post/canals-locks-panama-suez-civil-engineering-maritime-history/index.hi.md": {
+      "source": "post/canals-locks-panama-suez-civil-engineering-maritime-history/index.ja.md",
+      "sourceHash": "68562285926bf05acb33ffa0e5b38498f0a534d2222192d73d9aa8034e7a104a",
+      "translationHash": "adb00761ebca094bb59fb1b8d4999386fa7c2625e036c866c02b6d2ea851d259",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all eight sections, their subsections, the vessel-class table, summary statements, and bibliography with the Japanese source. Expanded the earlier summary and aligned the French-project death toll with the source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Hindi canal and lock terminology, vessel classes, hydraulic terms, names of historical figures and waterways, and environmental vocabulary."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the four lock-filling equations and Barrass squat estimate, variables, and units against the Japanese source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Inspected all seven Mermaid diagrams and labels. No executable code examples occur; browser rendering was not performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared the seven bibliography entries against the Japanese source. Neither source nor translation contains Markdown hyperlinks."
+        }
+      },
+      "summary": "Proofread the full Hindi article against the Japanese source across eight sections, 27 headings, seven Mermaid diagrams, five displayed equations, one ship-class table, and seven references. Expanded the earlier short article to restore omitted history, engineering detail, formulas, global canal systems, vessel standards, and climate impacts.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native Hindi-language editor; native-speaker editorial review remains advisable.",
+        "This review checks translation fidelity and internal consistency, not independent historical, technical, safety, or scientific facts in the Japanese source.",
+        "Mermaid diagrams were inspected as text but not rendered in a browser. The site has not been rebuilt or published in this task; live URL and rendered-page verification remain pending."
+      ]
+    },
+    "post/canals-locks-panama-suez-civil-engineering-maritime-history/index.id.md": {
+      "source": "post/canals-locks-panama-suez-civil-engineering-maritime-history/index.ja.md",
+      "sourceHash": "68562285926bf05acb33ffa0e5b38498f0a534d2222192d73d9aa8034e7a104a",
+      "translationHash": "f8c519c1720a3b7067a1fb92a3f364bc36dad7b7078434097a5deb223d3b6329",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all eight sections and subsections, summary statements, ship-class table, and references with the Japanese source. Expanded the earlier abridgement and aligned the French-project death toll and the wording about the Ever Given grounding."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Indonesian maritime and engineering terms for waterways, locks, vessel classes, hydraulic processes, historical people, geography, and ecological effects."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the four lock-filling equations and Barrass squat estimate, including variables and units, against the Japanese source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Inspected all seven Mermaid diagrams and labels. No executable code examples occur; browser rendering was not performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared the seven bibliography entries against the Japanese source. Neither source nor translation contains Markdown hyperlinks."
+        }
+      },
+      "summary": "Proofread the complete Indonesian article against the Japanese source across eight sections, 27 headings, seven Mermaid diagrams, five displayed equations, one vessel-class table, and seven references. Expanded the earlier short version to restore the omitted canal history, Suez and Panama engineering, hydraulic models, global waterways, ship standards, and climate impacts.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native Indonesian-language editor; native-speaker editorial review remains advisable.",
+        "This review checks translation fidelity and internal consistency, not independent historical, technical, safety, or scientific claims in the Japanese source.",
+        "Mermaid diagrams were inspected as text but not rendered in a browser. The site has not been rebuilt or published in this task; live URL and rendered-page verification remain pending."
+      ]
+    },
+    "post/canals-locks-panama-suez-civil-engineering-maritime-history/index.ko.md": {
+      "source": "post/canals-locks-panama-suez-civil-engineering-maritime-history/index.ja.md",
+      "sourceHash": "68562285926bf05acb33ffa0e5b38498f0a534d2222192d73d9aa8034e7a104a",
+      "translationHash": "27cbece7bb986f12c7d76714e1737104021704399d24f4d1170c820da24876c1",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all eight sections and subsections, summaries, vessel-class table, and bibliography with the Japanese source. Expanded the earlier abridgement and aligned dates, quantities, and the description of the Ever Given grounding."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Korean terminology for pound locks, miter gates, canal works, vessel dimensions, hydraulic equations, hydrodynamic effects, names, and ecological impacts."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the four lock-filling equations and Barrass squat estimate, with variables and units, against the Japanese source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Inspected all seven Mermaid diagrams and labels. No executable code samples occur; browser rendering was not performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all seven bibliography entries against the source. Neither source nor translation contains Markdown hyperlinks."
+        }
+      },
+      "summary": "Proofread the complete Korean article against the Japanese source across eight sections, 27 headings, seven Mermaid diagrams, five displayed equations, one ship-class table, and seven references. Replaced the abbreviated body with full source-aligned content and restored hydraulic details and global canal coverage.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native Korean-language editor; native-speaker editorial review remains advisable.",
+        "This checks translation fidelity and internal consistency, not independent historical, technical, safety, or scientific claims in the Japanese source.",
+        "Mermaid diagrams were inspected as text but not rendered in a browser. The site has not been rebuilt or published in this task; live URL and rendered-page verification remain pending."
+      ]
+    },
+    "post/canals-locks-panama-suez-civil-engineering-maritime-history/index.pt.md": {
+      "source": "post/canals-locks-panama-suez-civil-engineering-maritime-history/index.ja.md",
+      "sourceHash": "68562285926bf05acb33ffa0e5b38498f0a534d2222192d73d9aa8034e7a104a",
+      "translationHash": "a36e01d68d5d3fbd835fd35b613298899f60a595c84cbda158dd24af8898f137",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all eight sections and subsections, summary claims, class table, and references with the Japanese source. Expanded the former summary; aligned the French-project death toll and described the bank effect as one factor rather than the sole cause of the Ever Given grounding."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Portuguese terminology for canal and lock structures, vessel dimensions, hydrodynamics, historical figures, geography, and ecological effects."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Replaced the malformed filling-time equation with the four source equations and checked them plus the Barrass squat estimate, variables, and units."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Inspected all seven Mermaid diagrams and labels. No executable code examples occur; browser rendering was not performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared seven bibliography entries against the Japanese source. Neither source nor translation has Markdown hyperlinks."
+        }
+      },
+      "summary": "Proofread the complete Portuguese article against the Japanese source across eight sections, 27 headings, seven Mermaid diagrams, five displayed equations, one vessel-class table, and seven references. Expanded the short version to restore missing sections, hydraulic equations, canal systems, and vessel classes; corrected the malformed formula and unsupported claims.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native Portuguese-language editor; native-speaker editorial review remains advisable.",
+        "This review checks translation fidelity and internal consistency; it is not an independent historical, engineering, safety, or scientific fact-check of the Japanese source.",
+        "Mermaid diagrams were inspected as text but not rendered in a browser. The site has not been rebuilt or published in this task; live URL and rendered-page verification remain pending."
+      ]
+    },
+    "post/canals-locks-panama-suez-civil-engineering-maritime-history/index.ru.md": {
+      "source": "post/canals-locks-panama-suez-civil-engineering-maritime-history/index.ja.md",
+      "sourceHash": "68562285926bf05acb33ffa0e5b38498f0a534d2222192d73d9aa8034e7a104a",
+      "translationHash": "965635eaa9b892abedf849a943c0276967d7c29d770515a2be872cb8c9d2efc8",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all eight sections and subsections, summary claims, vessel-class table, and references with the Japanese source. Expanded the abridged article; corrected the French-project death toll and Ever Given causal wording, and restored the missing opening Mermaid fence."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Russian maritime and engineering terminology, waterways, locks, ship classes, hydrodynamics, historical figures, and place names."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the four lock-filling equations and Barrass squat estimate, variables, and units against the Japanese source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Inspected all seven Mermaid diagrams and labels and repaired the missing closing fence on the opening diagram. No executable code samples occur; browser rendering was not performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all seven bibliography entries against the source. Neither source nor translation contains Markdown hyperlinks."
+        }
+      },
+      "summary": "Proofread the full Russian article against the Japanese source across eight sections, 27 headings, seven Mermaid diagrams, five displayed equations, one ship-class table, and seven references. Expanded the earlier summary and corrected an unclosed Mermaid fence, a mismatched death toll, and an unsupported claim that the bank effect was the sole cause of the Ever Given grounding.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native Russian-language editor; native-speaker editorial review remains advisable.",
+        "This checks translation fidelity and internal consistency, not independent historical, technical, safety, or scientific claims in the Japanese source.",
+        "Mermaid diagrams were inspected as text but not rendered in a browser. The site has not been rebuilt or published in this task; live URL and rendered-page verification remain pending."
+      ]
+    },
+    "post/canals-locks-panama-suez-civil-engineering-maritime-history/index.zh-cn.md": {
+      "source": "post/canals-locks-panama-suez-civil-engineering-maritime-history/index.ja.md",
+      "sourceHash": "68562285926bf05acb33ffa0e5b38498f0a534d2222192d73d9aa8034e7a104a",
+      "translationHash": "e5f22b0dfe64f5db5a95b2c807c1d997874d2f03e2bc45a938b4b32319634ed1",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all eight sections and subsections, summaries, table, and references against the Japanese source. Expanded the abbreviated article, restored the hydraulic equations and vessel table, corrected the French-project toll to more than 20,000, qualified the Ever Given causal claim, and removed an unsupported per-hour loss figure."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Chinese canal and lock terms, vessel-class terminology, hydrodynamic concepts, historical people, geographic names, and ecology terms; the Traditional version uses Taiwan-standard conversion."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the four lock-filling equations and Barrass squat estimate, with their variables and units, against the Japanese source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Inspected all seven Mermaid diagrams and labels. No executable code samples occur; browser rendering was not performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all seven bibliography entries against the Japanese source. Neither source nor translation contains Markdown hyperlinks."
+        }
+      },
+      "summary": "Proofread the full Simplified Chinese article against the Japanese source across eight sections, 27 headings, seven Mermaid diagrams, five displayed equations, one vessel-class table, and seven references. Restored the missing sections and formulas and corrected mismatched statistics and causal wording.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native Simplified Chinese language editor; native-speaker editorial review remains advisable.",
+        "This review checks translation fidelity and internal consistency, not independent historical, technical, safety, or scientific claims in the Japanese source.",
+        "Mermaid diagrams were inspected as text but not rendered in a browser. The site has not been rebuilt or published in this task; live URL and rendered-page verification remain pending."
+      ]
+    },
+    "post/canals-locks-panama-suez-civil-engineering-maritime-history/index.zh-tw.md": {
+      "source": "post/canals-locks-panama-suez-civil-engineering-maritime-history/index.ja.md",
+      "sourceHash": "68562285926bf05acb33ffa0e5b38498f0a534d2222192d73d9aa8034e7a104a",
+      "translationHash": "b78e6b94a00f8ab8759030ac9b30f065f059ecd60a55f5bf603411e1c72a8339",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Traditional Chinese version against the Japanese source and the reviewed Simplified Chinese version. Checked the Taiwan-script conversion, all sections and subsections, table, and references; verified that the five equations and seven Mermaid diagrams remained structurally intact and aligned the death toll and Ever Given wording with the source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Chinese canal and lock terms, vessel-class terminology, hydrodynamic concepts, historical people, geographic names, and ecology terms; the Traditional version uses Taiwan-standard conversion."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the four lock-filling equations and Barrass squat estimate, with their variables and units, against the Japanese source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Inspected all seven Mermaid diagrams and labels. No executable code samples occur; browser rendering was not performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all seven bibliography entries against the Japanese source. Neither source nor translation contains Markdown hyperlinks."
+        }
+      },
+      "summary": "Proofread the full Traditional Chinese article against the Japanese source across eight sections, 27 headings, seven Mermaid diagrams, five displayed equations, one vessel-class table, and seven references. Restored the missing sections and formulas and corrected mismatched statistics and causal wording.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native Traditional Chinese language editor; native-speaker editorial review remains advisable.",
+        "This review checks translation fidelity and internal consistency, not independent historical, technical, safety, or scientific claims in the Japanese source.",
+        "Mermaid diagrams were inspected as text but not rendered in a browser. The site has not been rebuilt or published in this task; live URL and rendered-page verification remain pending."
+      ]
+    }
+  }
+}

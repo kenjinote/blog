@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/system-architecture-security/index.ar.md": {
+      "source": "post/system-architecture-security/index.md",
+      "sourceHash": "da35bbb459cb999aeaac05aeb9059a90e8a30bd804ce5e4f6596b12bbd71d268",
+      "translationHash": "415f3a71037368d3040d88987c0c344d78b9db06c2bbd3fc810bd813325b7f1a",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳のゼロトラスト、ネットワーク分離、暗号化を照合。公開NATの外向き通信とALBの役割を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "AWS WAFの関連付け、IAMの一時認証情報、KMSキーとデータキーの区別をAWS資料と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式の掲載なし。TLSの版番号と権限例を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "API名と防御的プログラミングの説明を照合。SQLのパラメーター化と文脈別の出力エスケープを追記。実行コードの掲載なし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "AWS WAF、IAM、KMSの一次資料へのリンクを追加。構成図を13版でEdge描画確認。"
+        }
+      },
+      "summary": "WAFとALBの関連、NATの用途、IAMとKMSの役割、TLSの条件を修正し、構成図を更新。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/system-architecture-security/index.de.md": {
+      "source": "post/system-architecture-security/index.md",
+      "sourceHash": "da35bbb459cb999aeaac05aeb9059a90e8a30bd804ce5e4f6596b12bbd71d268",
+      "translationHash": "285b2a16524e6108c7ab731507e13c1cf7b5342004f45817c33b3b576681fc0b",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳のゼロトラスト、ネットワーク分離、暗号化を照合。公開NATの外向き通信とALBの役割を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "AWS WAFの関連付け、IAMの一時認証情報、KMSキーとデータキーの区別をAWS資料と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式の掲載なし。TLSの版番号と権限例を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "API名と防御的プログラミングの説明を照合。SQLのパラメーター化と文脈別の出力エスケープを追記。実行コードの掲載なし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "AWS WAF、IAM、KMSの一次資料へのリンクを追加。構成図を13版でEdge描画確認。"
+        }
+      },
+      "summary": "WAFとALBの関連、NATの用途、IAMとKMSの役割、TLSの条件を修正し、構成図を更新。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/system-architecture-security/index.en.md": {
+      "source": "post/system-architecture-security/index.md",
+      "sourceHash": "da35bbb459cb999aeaac05aeb9059a90e8a30bd804ce5e4f6596b12bbd71d268",
+      "translationHash": "cebeda1faf0f1923b574bbc08648455a3ad3a0b4c6b3093329b8b458ba16bb47",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳のゼロトラスト、ネットワーク分離、暗号化を照合。公開NATの外向き通信とALBの役割を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "AWS WAFの関連付け、IAMの一時認証情報、KMSキーとデータキーの区別をAWS資料と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式の掲載なし。TLSの版番号と権限例を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "API名と防御的プログラミングの説明を照合。SQLのパラメーター化と文脈別の出力エスケープを追記。実行コードの掲載なし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "AWS WAF、IAM、KMSの一次資料へのリンクを追加。構成図を13版でEdge描画確認。"
+        }
+      },
+      "summary": "WAFとALBの関連、NATの用途、IAMとKMSの役割、TLSの条件を修正し、構成図を更新。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/system-architecture-security/index.es.md": {
+      "source": "post/system-architecture-security/index.md",
+      "sourceHash": "da35bbb459cb999aeaac05aeb9059a90e8a30bd804ce5e4f6596b12bbd71d268",
+      "translationHash": "7fff83c1e718f676f2dca13b0718c0a3bdef582cf069173940fa9428a4c451ea",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳のゼロトラスト、ネットワーク分離、暗号化を照合。公開NATの外向き通信とALBの役割を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "AWS WAFの関連付け、IAMの一時認証情報、KMSキーとデータキーの区別をAWS資料と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式の掲載なし。TLSの版番号と権限例を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "API名と防御的プログラミングの説明を照合。SQLのパラメーター化と文脈別の出力エスケープを追記。実行コードの掲載なし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "AWS WAF、IAM、KMSの一次資料へのリンクを追加。構成図を13版でEdge描画確認。"
+        }
+      },
+      "summary": "WAFとALBの関連、NATの用途、IAMとKMSの役割、TLSの条件を修正し、構成図を更新。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/system-architecture-security/index.fr.md": {
+      "source": "post/system-architecture-security/index.md",
+      "sourceHash": "da35bbb459cb999aeaac05aeb9059a90e8a30bd804ce5e4f6596b12bbd71d268",
+      "translationHash": "ebd0861031feec96899b8167deb62c56343997c904cd76263ad8a99886af8a9b",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳のゼロトラスト、ネットワーク分離、暗号化を照合。公開NATの外向き通信とALBの役割を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "AWS WAFの関連付け、IAMの一時認証情報、KMSキーとデータキーの区別をAWS資料と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式の掲載なし。TLSの版番号と権限例を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "API名と防御的プログラミングの説明を照合。SQLのパラメーター化と文脈別の出力エスケープを追記。実行コードの掲載なし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "AWS WAF、IAM、KMSの一次資料へのリンクを追加。構成図を13版でEdge描画確認。"
+        }
+      },
+      "summary": "WAFとALBの関連、NATの用途、IAMとKMSの役割、TLSの条件を修正し、構成図を更新。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/system-architecture-security/index.hi.md": {
+      "source": "post/system-architecture-security/index.md",
+      "sourceHash": "da35bbb459cb999aeaac05aeb9059a90e8a30bd804ce5e4f6596b12bbd71d268",
+      "translationHash": "0805b65822744bd6a8b69963f7b3f1e2a6cd966ac035359a626c69656f7e2d72",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳のゼロトラスト、ネットワーク分離、暗号化を照合。公開NATの外向き通信とALBの役割を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "AWS WAFの関連付け、IAMの一時認証情報、KMSキーとデータキーの区別をAWS資料と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式の掲載なし。TLSの版番号と権限例を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "API名と防御的プログラミングの説明を照合。SQLのパラメーター化と文脈別の出力エスケープを追記。実行コードの掲載なし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "AWS WAF、IAM、KMSの一次資料へのリンクを追加。構成図を13版でEdge描画確認。"
+        }
+      },
+      "summary": "WAFとALBの関連、NATの用途、IAMとKMSの役割、TLSの条件を修正し、構成図を更新。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/system-architecture-security/index.id.md": {
+      "source": "post/system-architecture-security/index.md",
+      "sourceHash": "da35bbb459cb999aeaac05aeb9059a90e8a30bd804ce5e4f6596b12bbd71d268",
+      "translationHash": "c791ef625a8620c719bab24be79b3eaada9ac163bd3f882d7213314e84207fdb",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳のゼロトラスト、ネットワーク分離、暗号化を照合。公開NATの外向き通信とALBの役割を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "AWS WAFの関連付け、IAMの一時認証情報、KMSキーとデータキーの区別をAWS資料と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式の掲載なし。TLSの版番号と権限例を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "API名と防御的プログラミングの説明を照合。SQLのパラメーター化と文脈別の出力エスケープを追記。実行コードの掲載なし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "AWS WAF、IAM、KMSの一次資料へのリンクを追加。構成図を13版でEdge描画確認。"
+        }
+      },
+      "summary": "WAFとALBの関連、NATの用途、IAMとKMSの役割、TLSの条件を修正し、構成図を更新。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/system-architecture-security/index.ko.md": {
+      "source": "post/system-architecture-security/index.md",
+      "sourceHash": "da35bbb459cb999aeaac05aeb9059a90e8a30bd804ce5e4f6596b12bbd71d268",
+      "translationHash": "1f19702a413c91aacdebfc39fe063fdf36ed13e6c5539c203884a78a5719b2db",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳のゼロトラスト、ネットワーク分離、暗号化を照合。公開NATの外向き通信とALBの役割を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "AWS WAFの関連付け、IAMの一時認証情報、KMSキーとデータキーの区別をAWS資料と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式の掲載なし。TLSの版番号と権限例を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "API名と防御的プログラミングの説明を照合。SQLのパラメーター化と文脈別の出力エスケープを追記。実行コードの掲載なし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "AWS WAF、IAM、KMSの一次資料へのリンクを追加。構成図を13版でEdge描画確認。"
+        }
+      },
+      "summary": "WAFとALBの関連、NATの用途、IAMとKMSの役割、TLSの条件を修正し、構成図を更新。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/system-architecture-security/index.pt.md": {
+      "source": "post/system-architecture-security/index.md",
+      "sourceHash": "da35bbb459cb999aeaac05aeb9059a90e8a30bd804ce5e4f6596b12bbd71d268",
+      "translationHash": "dc7c93c064d2609b3a888d6cda3600d9fe9b9050a3d042ac0445754fda1e5b8e",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳のゼロトラスト、ネットワーク分離、暗号化を照合。公開NATの外向き通信とALBの役割を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "AWS WAFの関連付け、IAMの一時認証情報、KMSキーとデータキーの区別をAWS資料と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式の掲載なし。TLSの版番号と権限例を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "API名と防御的プログラミングの説明を照合。SQLのパラメーター化と文脈別の出力エスケープを追記。実行コードの掲載なし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "AWS WAF、IAM、KMSの一次資料へのリンクを追加。構成図を13版でEdge描画確認。"
+        }
+      },
+      "summary": "WAFとALBの関連、NATの用途、IAMとKMSの役割、TLSの条件を修正し、構成図を更新。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/system-architecture-security/index.ru.md": {
+      "source": "post/system-architecture-security/index.md",
+      "sourceHash": "da35bbb459cb999aeaac05aeb9059a90e8a30bd804ce5e4f6596b12bbd71d268",
+      "translationHash": "485c7d50af5d2941a6117f28091673c1449b2fd6e159dcff4f198d7063f3e2e2",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳のゼロトラスト、ネットワーク分離、暗号化を照合。公開NATの外向き通信とALBの役割を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "AWS WAFの関連付け、IAMの一時認証情報、KMSキーとデータキーの区別をAWS資料と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式の掲載なし。TLSの版番号と権限例を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "API名と防御的プログラミングの説明を照合。SQLのパラメーター化と文脈別の出力エスケープを追記。実行コードの掲載なし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "AWS WAF、IAM、KMSの一次資料へのリンクを追加。構成図を13版でEdge描画確認。"
+        }
+      },
+      "summary": "WAFとALBの関連、NATの用途、IAMとKMSの役割、TLSの条件を修正し、構成図を更新。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/system-architecture-security/index.zh-cn.md": {
+      "source": "post/system-architecture-security/index.md",
+      "sourceHash": "da35bbb459cb999aeaac05aeb9059a90e8a30bd804ce5e4f6596b12bbd71d268",
+      "translationHash": "bbabbab4822503b7ec799104a04759febffecd443b51b923ce84a64adde4701e",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳のゼロトラスト、ネットワーク分離、暗号化を照合。公開NATの外向き通信とALBの役割を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "AWS WAFの関連付け、IAMの一時認証情報、KMSキーとデータキーの区別をAWS資料と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式の掲載なし。TLSの版番号と権限例を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "API名と防御的プログラミングの説明を照合。SQLのパラメーター化と文脈別の出力エスケープを追記。実行コードの掲載なし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "AWS WAF、IAM、KMSの一次資料へのリンクを追加。構成図を13版でEdge描画確認。"
+        }
+      },
+      "summary": "WAFとALBの関連、NATの用途、IAMとKMSの役割、TLSの条件を修正し、構成図を更新。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/system-architecture-security/index.zh-tw.md": {
+      "source": "post/system-architecture-security/index.md",
+      "sourceHash": "da35bbb459cb999aeaac05aeb9059a90e8a30bd804ce5e4f6596b12bbd71d268",
+      "translationHash": "de8e23daa54801c75e2e3e2142eca19728aad37039658ef674ab99b469d85c46",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳のゼロトラスト、ネットワーク分離、暗号化を照合。公開NATの外向き通信とALBの役割を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "AWS WAFの関連付け、IAMの一時認証情報、KMSキーとデータキーの区別をAWS資料と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式の掲載なし。TLSの版番号と権限例を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "API名と防御的プログラミングの説明を照合。SQLのパラメーター化と文脈別の出力エスケープを追記。実行コードの掲載なし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "AWS WAF、IAM、KMSの一次資料へのリンクを追加。構成図を13版でEdge描画確認。"
+        }
+      },
+      "summary": "WAFとALBの関連、NATの用途、IAMとKMSの役割、TLSの条件を修正し、構成図を更新。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    }
+  }
+}

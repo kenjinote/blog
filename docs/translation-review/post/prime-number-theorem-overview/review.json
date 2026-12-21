@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/prime-number-theorem-overview/index.ar.md": {
+      "source": "post/prime-number-theorem-overview/index.md",
+      "sourceHash": "1d1b854cde729dfafbd5aea9dc87f76d00b98978f411d35aff824fb03f827392",
+      "translationHash": "16b08069064895a3818c3870dbd0a959957e6efa02af68a1c142a7de3ed8fb4b",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳で素数の定義、ガウスの回想、平均密度、鍵候補の説明を照合。試行回数の保証という記述を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "素数定理、対数積分、オイラー積、解析接続、非自明な零点の用語と条件を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "素数定理、オイラー積の収束域、リーマン予想の誤差評価、ミラー・ラビンの独立一様な底での誤判定上界を確認。2026年の形式証明の報告を追記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全13版のPython例を共通の実装に更新。小整数の試し割りとの比較、引数検査、合成数の検出の3テストが通過。図と数式をEdgeで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NIST DLMF、LeanとMathlibの共同声明を参照。35件のサイト内パスが全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "素数密度と誤判定確率の条件、ゼータ関数の収束域、リーマン予想の形式検証報告を明記。Python例を検査付きの実装に更新。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。",
+        "Python例は教育用。実運用の暗号鍵生成は検証済みライブラリが必要。"
+      ]
+    },
+    "post/prime-number-theorem-overview/index.de.md": {
+      "source": "post/prime-number-theorem-overview/index.md",
+      "sourceHash": "1d1b854cde729dfafbd5aea9dc87f76d00b98978f411d35aff824fb03f827392",
+      "translationHash": "3b6188ba46ee56d9bc91ce3809dfcbc11f3bb1ca87f9e95a853fa41b6afd8862",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳で素数の定義、ガウスの回想、平均密度、鍵候補の説明を照合。試行回数の保証という記述を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "素数定理、対数積分、オイラー積、解析接続、非自明な零点の用語と条件を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "素数定理、オイラー積の収束域、リーマン予想の誤差評価、ミラー・ラビンの独立一様な底での誤判定上界を確認。2026年の形式証明の報告を追記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全13版のPython例を共通の実装に更新。小整数の試し割りとの比較、引数検査、合成数の検出の3テストが通過。図と数式をEdgeで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NIST DLMF、LeanとMathlibの共同声明を参照。35件のサイト内パスが全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "素数密度と誤判定確率の条件、ゼータ関数の収束域、リーマン予想の形式検証報告を明記。Python例を検査付きの実装に更新。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。",
+        "Python例は教育用。実運用の暗号鍵生成は検証済みライブラリが必要。"
+      ]
+    },
+    "post/prime-number-theorem-overview/index.en.md": {
+      "source": "post/prime-number-theorem-overview/index.md",
+      "sourceHash": "1d1b854cde729dfafbd5aea9dc87f76d00b98978f411d35aff824fb03f827392",
+      "translationHash": "dd73c0069cb813e2754493f5ed7c8ed69eb5caff259228e9758134472f075dae",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳で素数の定義、ガウスの回想、平均密度、鍵候補の説明を照合。試行回数の保証という記述を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "素数定理、対数積分、オイラー積、解析接続、非自明な零点の用語と条件を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "素数定理、オイラー積の収束域、リーマン予想の誤差評価、ミラー・ラビンの独立一様な底での誤判定上界を確認。2026年の形式証明の報告を追記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全13版のPython例を共通の実装に更新。小整数の試し割りとの比較、引数検査、合成数の検出の3テストが通過。図と数式をEdgeで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NIST DLMF、LeanとMathlibの共同声明を参照。35件のサイト内パスが全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "素数密度と誤判定確率の条件、ゼータ関数の収束域、リーマン予想の形式検証報告を明記。Python例を検査付きの実装に更新。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。",
+        "Python例は教育用。実運用の暗号鍵生成は検証済みライブラリが必要。"
+      ]
+    },
+    "post/prime-number-theorem-overview/index.es.md": {
+      "source": "post/prime-number-theorem-overview/index.md",
+      "sourceHash": "1d1b854cde729dfafbd5aea9dc87f76d00b98978f411d35aff824fb03f827392",
+      "translationHash": "235f11981946bf30c3e1610759baeeba0cb610ae4ec853924e99631c3d9f6200",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳で素数の定義、ガウスの回想、平均密度、鍵候補の説明を照合。試行回数の保証という記述を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "素数定理、対数積分、オイラー積、解析接続、非自明な零点の用語と条件を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "素数定理、オイラー積の収束域、リーマン予想の誤差評価、ミラー・ラビンの独立一様な底での誤判定上界を確認。2026年の形式証明の報告を追記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全13版のPython例を共通の実装に更新。小整数の試し割りとの比較、引数検査、合成数の検出の3テストが通過。図と数式をEdgeで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NIST DLMF、LeanとMathlibの共同声明を参照。35件のサイト内パスが全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "素数密度と誤判定確率の条件、ゼータ関数の収束域、リーマン予想の形式検証報告を明記。Python例を検査付きの実装に更新。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。",
+        "Python例は教育用。実運用の暗号鍵生成は検証済みライブラリが必要。"
+      ]
+    },
+    "post/prime-number-theorem-overview/index.fr.md": {
+      "source": "post/prime-number-theorem-overview/index.md",
+      "sourceHash": "1d1b854cde729dfafbd5aea9dc87f76d00b98978f411d35aff824fb03f827392",
+      "translationHash": "e05ede46e144a9b85ab457f633f1364469e54b24679d3f0fde5098d5ec352b6a",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳で素数の定義、ガウスの回想、平均密度、鍵候補の説明を照合。試行回数の保証という記述を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "素数定理、対数積分、オイラー積、解析接続、非自明な零点の用語と条件を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "素数定理、オイラー積の収束域、リーマン予想の誤差評価、ミラー・ラビンの独立一様な底での誤判定上界を確認。2026年の形式証明の報告を追記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全13版のPython例を共通の実装に更新。小整数の試し割りとの比較、引数検査、合成数の検出の3テストが通過。図と数式をEdgeで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NIST DLMF、LeanとMathlibの共同声明を参照。35件のサイト内パスが全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "素数密度と誤判定確率の条件、ゼータ関数の収束域、リーマン予想の形式検証報告を明記。Python例を検査付きの実装に更新。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。",
+        "Python例は教育用。実運用の暗号鍵生成は検証済みライブラリが必要。"
+      ]
+    },
+    "post/prime-number-theorem-overview/index.hi.md": {
+      "source": "post/prime-number-theorem-overview/index.md",
+      "sourceHash": "1d1b854cde729dfafbd5aea9dc87f76d00b98978f411d35aff824fb03f827392",
+      "translationHash": "1ef2b977a9a0258b63973f2374b0a907f9d22b4b1895a529f8b720d8b1d0745f",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳で素数の定義、ガウスの回想、平均密度、鍵候補の説明を照合。試行回数の保証という記述を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "素数定理、対数積分、オイラー積、解析接続、非自明な零点の用語と条件を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "素数定理、オイラー積の収束域、リーマン予想の誤差評価、ミラー・ラビンの独立一様な底での誤判定上界を確認。2026年の形式証明の報告を追記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全13版のPython例を共通の実装に更新。小整数の試し割りとの比較、引数検査、合成数の検出の3テストが通過。図と数式をEdgeで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NIST DLMF、LeanとMathlibの共同声明を参照。35件のサイト内パスが全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "素数密度と誤判定確率の条件、ゼータ関数の収束域、リーマン予想の形式検証報告を明記。Python例を検査付きの実装に更新。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。",
+        "Python例は教育用。実運用の暗号鍵生成は検証済みライブラリが必要。"
+      ]
+    },
+    "post/prime-number-theorem-overview/index.id.md": {
+      "source": "post/prime-number-theorem-overview/index.md",
+      "sourceHash": "1d1b854cde729dfafbd5aea9dc87f76d00b98978f411d35aff824fb03f827392",
+      "translationHash": "fc32403eac825ae650e707aa4775d7d0e19b9091d40e1ca48fb1c3e59f6f7249",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳で素数の定義、ガウスの回想、平均密度、鍵候補の説明を照合。試行回数の保証という記述を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "素数定理、対数積分、オイラー積、解析接続、非自明な零点の用語と条件を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "素数定理、オイラー積の収束域、リーマン予想の誤差評価、ミラー・ラビンの独立一様な底での誤判定上界を確認。2026年の形式証明の報告を追記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全13版のPython例を共通の実装に更新。小整数の試し割りとの比較、引数検査、合成数の検出の3テストが通過。図と数式をEdgeで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NIST DLMF、LeanとMathlibの共同声明を参照。35件のサイト内パスが全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "素数密度と誤判定確率の条件、ゼータ関数の収束域、リーマン予想の形式検証報告を明記。Python例を検査付きの実装に更新。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。",
+        "Python例は教育用。実運用の暗号鍵生成は検証済みライブラリが必要。"
+      ]
+    },
+    "post/prime-number-theorem-overview/index.ko.md": {
+      "source": "post/prime-number-theorem-overview/index.md",
+      "sourceHash": "1d1b854cde729dfafbd5aea9dc87f76d00b98978f411d35aff824fb03f827392",
+      "translationHash": "a03dd89fb8a10c7d9b560e1006819283967d6da350679f5bb10655ed6f76ed2f",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳で素数の定義、ガウスの回想、平均密度、鍵候補の説明を照合。試行回数の保証という記述を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "素数定理、対数積分、オイラー積、解析接続、非自明な零点の用語と条件を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "素数定理、オイラー積の収束域、リーマン予想の誤差評価、ミラー・ラビンの独立一様な底での誤判定上界を確認。2026年の形式証明の報告を追記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全13版のPython例を共通の実装に更新。小整数の試し割りとの比較、引数検査、合成数の検出の3テストが通過。図と数式をEdgeで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NIST DLMF、LeanとMathlibの共同声明を参照。35件のサイト内パスが全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "素数密度と誤判定確率の条件、ゼータ関数の収束域、リーマン予想の形式検証報告を明記。Python例を検査付きの実装に更新。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。",
+        "Python例は教育用。実運用の暗号鍵生成は検証済みライブラリが必要。"
+      ]
+    },
+    "post/prime-number-theorem-overview/index.pt.md": {
+      "source": "post/prime-number-theorem-overview/index.md",
+      "sourceHash": "1d1b854cde729dfafbd5aea9dc87f76d00b98978f411d35aff824fb03f827392",
+      "translationHash": "d0870f940809f244160fd8386194a368ebf94ec8b071794732f095e34f179637",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳で素数の定義、ガウスの回想、平均密度、鍵候補の説明を照合。試行回数の保証という記述を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "素数定理、対数積分、オイラー積、解析接続、非自明な零点の用語と条件を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "素数定理、オイラー積の収束域、リーマン予想の誤差評価、ミラー・ラビンの独立一様な底での誤判定上界を確認。2026年の形式証明の報告を追記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全13版のPython例を共通の実装に更新。小整数の試し割りとの比較、引数検査、合成数の検出の3テストが通過。図と数式をEdgeで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NIST DLMF、LeanとMathlibの共同声明を参照。35件のサイト内パスが全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "素数密度と誤判定確率の条件、ゼータ関数の収束域、リーマン予想の形式検証報告を明記。Python例を検査付きの実装に更新。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。",
+        "Python例は教育用。実運用の暗号鍵生成は検証済みライブラリが必要。"
+      ]
+    },
+    "post/prime-number-theorem-overview/index.ru.md": {
+      "source": "post/prime-number-theorem-overview/index.md",
+      "sourceHash": "1d1b854cde729dfafbd5aea9dc87f76d00b98978f411d35aff824fb03f827392",
+      "translationHash": "bd5aa92050c866c90f1c01b5c9b5a9c6ba0c49d747bf7419ed1c4d5690b7ba68",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳で素数の定義、ガウスの回想、平均密度、鍵候補の説明を照合。試行回数の保証という記述を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "素数定理、対数積分、オイラー積、解析接続、非自明な零点の用語と条件を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "素数定理、オイラー積の収束域、リーマン予想の誤差評価、ミラー・ラビンの独立一様な底での誤判定上界を確認。2026年の形式証明の報告を追記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全13版のPython例を共通の実装に更新。小整数の試し割りとの比較、引数検査、合成数の検出の3テストが通過。図と数式をEdgeで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NIST DLMF、LeanとMathlibの共同声明を参照。35件のサイト内パスが全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "素数密度と誤判定確率の条件、ゼータ関数の収束域、リーマン予想の形式検証報告を明記。Python例を検査付きの実装に更新。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。",
+        "Python例は教育用。実運用の暗号鍵生成は検証済みライブラリが必要。"
+      ]
+    },
+    "post/prime-number-theorem-overview/index.zh-cn.md": {
+      "source": "post/prime-number-theorem-overview/index.md",
+      "sourceHash": "1d1b854cde729dfafbd5aea9dc87f76d00b98978f411d35aff824fb03f827392",
+      "translationHash": "26703f342a48d424ce9408c420381984af58c007d2f90156e7b46340fa4121b0",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳で素数の定義、ガウスの回想、平均密度、鍵候補の説明を照合。試行回数の保証という記述を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "素数定理、対数積分、オイラー積、解析接続、非自明な零点の用語と条件を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "素数定理、オイラー積の収束域、リーマン予想の誤差評価、ミラー・ラビンの独立一様な底での誤判定上界を確認。2026年の形式証明の報告を追記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全13版のPython例を共通の実装に更新。小整数の試し割りとの比較、引数検査、合成数の検出の3テストが通過。図と数式をEdgeで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NIST DLMF、LeanとMathlibの共同声明を参照。35件のサイト内パスが全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "素数密度と誤判定確率の条件、ゼータ関数の収束域、リーマン予想の形式検証報告を明記。Python例を検査付きの実装に更新。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。",
+        "Python例は教育用。実運用の暗号鍵生成は検証済みライブラリが必要。"
+      ]
+    },
+    "post/prime-number-theorem-overview/index.zh-tw.md": {
+      "source": "post/prime-number-theorem-overview/index.md",
+      "sourceHash": "1d1b854cde729dfafbd5aea9dc87f76d00b98978f411d35aff824fb03f827392",
+      "translationHash": "3ec9c98d2c2c689014e60cc1677062d23653974747a9dd0e9978a5a3f6150480",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳で素数の定義、ガウスの回想、平均密度、鍵候補の説明を照合。試行回数の保証という記述を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "素数定理、対数積分、オイラー積、解析接続、非自明な零点の用語と条件を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "素数定理、オイラー積の収束域、リーマン予想の誤差評価、ミラー・ラビンの独立一様な底での誤判定上界を確認。2026年の形式証明の報告を追記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全13版のPython例を共通の実装に更新。小整数の試し割りとの比較、引数検査、合成数の検出の3テストが通過。図と数式をEdgeで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NIST DLMF、LeanとMathlibの共同声明を参照。35件のサイト内パスが全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "素数密度と誤判定確率の条件、ゼータ関数の収束域、リーマン予想の形式検証報告を明記。Python例を検査付きの実装に更新。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。",
+        "Python例は教育用。実運用の暗号鍵生成は検証済みライブラリが必要。"
+      ]
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/automata-formal-language-theory/index.es.md": {
+      "source": "post/automata-formal-language-theory/index.md",
+      "sourceHash": "ef7154e92e886c82e2a2da81888d1ffa660483d52b602dba8065c2dc969fe782",
+      "translationHash": "122107d3d4fcee26460a5483220efac2c598a033754be53c35e3d8fa53db9d12",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Corrected claims about Type-0 languages, parsing complexity, semantic analysis, natural-language grammar, Turing-machine scope, regex execution, LL parsing of left-recursive grammar, syntax highlighting, compiler stages, and static-analysis limits. Checked and repaired key translated internal references.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete translation against Japanese, including formal definitions, all hierarchy classes, automata, grammar, compiler examples, computability, regex security and conclusion. Corrected claims about Type-0 decidability, semantic analysis, natural-language classification, regex engines, Turing machines, compiler stages and static analysis."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terminology for formal languages, Kleene closure, DFA/NFA, regular and context-free languages, CFG/BNF, PDA, CSL/LBA, recursively enumerable languages, Turing machine, LL/LR parsing, backtracking and ReDoS."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Both displayed equations match Japanese. Checked the a^n b^n and a^n b^n c^n examples and their domains; clarified Type-0 recognizability and LL handling of left recursion."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared two Python examples, three Mermaid diagrams and one BNF block. Executed both Python examples for this locale; all five DFA and four PDA demonstrations produced expected outcomes."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all 12 localized internal links; each target article exists in this language. Added relevant links for programming languages, stacks, Turing machines and ReDoS; checked diagram flows."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native Arabic/Spanish editor proofread the prose.",
+        "The article is an explanatory overview rather than a fully source-cited academic treatment; theory claims were checked against university course notes and a natural-language grammar survey.",
+        "Isolated Hugo output was checked; no deployment or post-publication verification was performed."
+      ]
+    }
+  }
+}

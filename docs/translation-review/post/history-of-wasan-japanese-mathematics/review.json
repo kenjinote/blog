@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/history-of-wasan-japanese-mathematics/index.ar.md": {
+      "source": "post/history-of-wasan-japanese-mathematics/index.md",
+      "sourceHash": "6b17fe36d4fa3f82c731b6c9383bf6a274bab6e37ad2debbb66ae7613dd71aed",
+      "translationHash": "9e3899adef70a22b8f0c8035194ab3d452e02178428d44936295940fa094700a",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の主要な歴史記述を史料と照合。中国算書の影響、明治期の継続、社会的区別を明確化。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "和算、点竄術、円理、算額の説明を整理。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "関孝和の消去法と行列式関連計算、ベルヌーイ数の刊行年、建部の円周率の計算桁と一致桁を区別。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはありません。2つのMermaid図を描画検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "3件の固有サイト内パスを全体ビルドで確認。国会図書館、MacTutor、Sangaku Archive、京都大学の資料はHTTP 200。13版をEdgeで描画。"
+        }
+      },
+      "summary": "和算と中国算書の関係、建部の円周率の精度、明治期の和算の継続を史料に沿って修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-wasan-japanese-mathematics/index.de.md": {
+      "source": "post/history-of-wasan-japanese-mathematics/index.md",
+      "sourceHash": "6b17fe36d4fa3f82c731b6c9383bf6a274bab6e37ad2debbb66ae7613dd71aed",
+      "translationHash": "16a23e0486ca56d6feeedaa43405f6d825f8481219f5e060e55f109b3628263c",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の主要な歴史記述を史料と照合。中国算書の影響、明治期の継続、社会的区別を明確化。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "和算、点竄術、円理、算額の説明を整理。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "関孝和の消去法と行列式関連計算、ベルヌーイ数の刊行年、建部の円周率の計算桁と一致桁を区別。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはありません。2つのMermaid図を描画検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "3件の固有サイト内パスを全体ビルドで確認。国会図書館、MacTutor、Sangaku Archive、京都大学の資料はHTTP 200。13版をEdgeで描画。"
+        }
+      },
+      "summary": "和算と中国算書の関係、建部の円周率の精度、明治期の和算の継続を史料に沿って修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-wasan-japanese-mathematics/index.en.md": {
+      "source": "post/history-of-wasan-japanese-mathematics/index.md",
+      "sourceHash": "6b17fe36d4fa3f82c731b6c9383bf6a274bab6e37ad2debbb66ae7613dd71aed",
+      "translationHash": "d1fc76f0d32189fd1387033909d02ae12ae4ccbf34352ba34c276f1dddb0d7ad",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の主要な歴史記述を史料と照合。中国算書の影響、明治期の継続、社会的区別を明確化。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "和算、点竄術、円理、算額の説明を整理。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "関孝和の消去法と行列式関連計算、ベルヌーイ数の刊行年、建部の円周率の計算桁と一致桁を区別。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはありません。2つのMermaid図を描画検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "3件の固有サイト内パスを全体ビルドで確認。国会図書館、MacTutor、Sangaku Archive、京都大学の資料はHTTP 200。13版をEdgeで描画。"
+        }
+      },
+      "summary": "和算と中国算書の関係、建部の円周率の精度、明治期の和算の継続を史料に沿って修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-wasan-japanese-mathematics/index.es.md": {
+      "source": "post/history-of-wasan-japanese-mathematics/index.md",
+      "sourceHash": "6b17fe36d4fa3f82c731b6c9383bf6a274bab6e37ad2debbb66ae7613dd71aed",
+      "translationHash": "5bba46b5aa13185d33d3f6cdaee4082eb628a60528b25cdc8a90154a94ca34ca",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の主要な歴史記述を史料と照合。中国算書の影響、明治期の継続、社会的区別を明確化。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "和算、点竄術、円理、算額の説明を整理。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "関孝和の消去法と行列式関連計算、ベルヌーイ数の刊行年、建部の円周率の計算桁と一致桁を区別。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはありません。2つのMermaid図を描画検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "3件の固有サイト内パスを全体ビルドで確認。国会図書館、MacTutor、Sangaku Archive、京都大学の資料はHTTP 200。13版をEdgeで描画。"
+        }
+      },
+      "summary": "和算と中国算書の関係、建部の円周率の精度、明治期の和算の継続を史料に沿って修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-wasan-japanese-mathematics/index.fr.md": {
+      "source": "post/history-of-wasan-japanese-mathematics/index.md",
+      "sourceHash": "6b17fe36d4fa3f82c731b6c9383bf6a274bab6e37ad2debbb66ae7613dd71aed",
+      "translationHash": "011e2615fb9dc5849993430be46fa986b2b5b80b38d8883d5ac3ccb80c0d84a9",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の主要な歴史記述を史料と照合。中国算書の影響、明治期の継続、社会的区別を明確化。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "和算、点竄術、円理、算額の説明を整理。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "関孝和の消去法と行列式関連計算、ベルヌーイ数の刊行年、建部の円周率の計算桁と一致桁を区別。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはありません。2つのMermaid図を描画検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "3件の固有サイト内パスを全体ビルドで確認。国会図書館、MacTutor、Sangaku Archive、京都大学の資料はHTTP 200。13版をEdgeで描画。"
+        }
+      },
+      "summary": "和算と中国算書の関係、建部の円周率の精度、明治期の和算の継続を史料に沿って修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-wasan-japanese-mathematics/index.hi.md": {
+      "source": "post/history-of-wasan-japanese-mathematics/index.md",
+      "sourceHash": "6b17fe36d4fa3f82c731b6c9383bf6a274bab6e37ad2debbb66ae7613dd71aed",
+      "translationHash": "1b9b7e8b7786b0c1c367e39ad5a6343e55bc7d1f8fcb556e29cc10956bb14560",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の主要な歴史記述を史料と照合。中国算書の影響、明治期の継続、社会的区別を明確化。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "和算、点竄術、円理、算額の説明を整理。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "関孝和の消去法と行列式関連計算、ベルヌーイ数の刊行年、建部の円周率の計算桁と一致桁を区別。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはありません。2つのMermaid図を描画検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "3件の固有サイト内パスを全体ビルドで確認。国会図書館、MacTutor、Sangaku Archive、京都大学の資料はHTTP 200。13版をEdgeで描画。"
+        }
+      },
+      "summary": "和算と中国算書の関係、建部の円周率の精度、明治期の和算の継続を史料に沿って修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-wasan-japanese-mathematics/index.id.md": {
+      "source": "post/history-of-wasan-japanese-mathematics/index.md",
+      "sourceHash": "6b17fe36d4fa3f82c731b6c9383bf6a274bab6e37ad2debbb66ae7613dd71aed",
+      "translationHash": "4a9a475c7a1153dbf85b0889fe2a23a3a969f985520e3ab6de866762abb480ba",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の主要な歴史記述を史料と照合。中国算書の影響、明治期の継続、社会的区別を明確化。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "和算、点竄術、円理、算額の説明を整理。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "関孝和の消去法と行列式関連計算、ベルヌーイ数の刊行年、建部の円周率の計算桁と一致桁を区別。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはありません。2つのMermaid図を描画検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "3件の固有サイト内パスを全体ビルドで確認。国会図書館、MacTutor、Sangaku Archive、京都大学の資料はHTTP 200。13版をEdgeで描画。"
+        }
+      },
+      "summary": "和算と中国算書の関係、建部の円周率の精度、明治期の和算の継続を史料に沿って修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-wasan-japanese-mathematics/index.ko.md": {
+      "source": "post/history-of-wasan-japanese-mathematics/index.md",
+      "sourceHash": "6b17fe36d4fa3f82c731b6c9383bf6a274bab6e37ad2debbb66ae7613dd71aed",
+      "translationHash": "5c6a744c4afcd1a4dcdb4a2598bba6c6107d2e20780a65babc328cca468ad951",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の主要な歴史記述を史料と照合。中国算書の影響、明治期の継続、社会的区別を明確化。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "和算、点竄術、円理、算額の説明を整理。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "関孝和の消去法と行列式関連計算、ベルヌーイ数の刊行年、建部の円周率の計算桁と一致桁を区別。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはありません。2つのMermaid図を描画検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "3件の固有サイト内パスを全体ビルドで確認。国会図書館、MacTutor、Sangaku Archive、京都大学の資料はHTTP 200。13版をEdgeで描画。"
+        }
+      },
+      "summary": "和算と中国算書の関係、建部の円周率の精度、明治期の和算の継続を史料に沿って修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-wasan-japanese-mathematics/index.pt.md": {
+      "source": "post/history-of-wasan-japanese-mathematics/index.md",
+      "sourceHash": "6b17fe36d4fa3f82c731b6c9383bf6a274bab6e37ad2debbb66ae7613dd71aed",
+      "translationHash": "13e6f4bf96a0ae791289b1f47237b294f42cb891ca0726f60ee88b928f7d9253",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の主要な歴史記述を史料と照合。中国算書の影響、明治期の継続、社会的区別を明確化。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "和算、点竄術、円理、算額の説明を整理。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "関孝和の消去法と行列式関連計算、ベルヌーイ数の刊行年、建部の円周率の計算桁と一致桁を区別。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはありません。2つのMermaid図を描画検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "3件の固有サイト内パスを全体ビルドで確認。国会図書館、MacTutor、Sangaku Archive、京都大学の資料はHTTP 200。13版をEdgeで描画。"
+        }
+      },
+      "summary": "和算と中国算書の関係、建部の円周率の精度、明治期の和算の継続を史料に沿って修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-wasan-japanese-mathematics/index.ru.md": {
+      "source": "post/history-of-wasan-japanese-mathematics/index.md",
+      "sourceHash": "6b17fe36d4fa3f82c731b6c9383bf6a274bab6e37ad2debbb66ae7613dd71aed",
+      "translationHash": "f448bda0f9b1bc59b497be5b00a94d608c98e922663b398f6be69f7c82a7d06c",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の主要な歴史記述を史料と照合。中国算書の影響、明治期の継続、社会的区別を明確化。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "和算、点竄術、円理、算額の説明を整理。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "関孝和の消去法と行列式関連計算、ベルヌーイ数の刊行年、建部の円周率の計算桁と一致桁を区別。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはありません。2つのMermaid図を描画検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "3件の固有サイト内パスを全体ビルドで確認。国会図書館、MacTutor、Sangaku Archive、京都大学の資料はHTTP 200。13版をEdgeで描画。"
+        }
+      },
+      "summary": "和算と中国算書の関係、建部の円周率の精度、明治期の和算の継続を史料に沿って修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-wasan-japanese-mathematics/index.zh-cn.md": {
+      "source": "post/history-of-wasan-japanese-mathematics/index.md",
+      "sourceHash": "6b17fe36d4fa3f82c731b6c9383bf6a274bab6e37ad2debbb66ae7613dd71aed",
+      "translationHash": "af3b8fbb032086878827eec5e6825f8f38221134f1700847471bde7d0063be78",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の主要な歴史記述を史料と照合。中国算書の影響、明治期の継続、社会的区別を明確化。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "和算、点竄術、円理、算額の説明を整理。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "関孝和の消去法と行列式関連計算、ベルヌーイ数の刊行年、建部の円周率の計算桁と一致桁を区別。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはありません。2つのMermaid図を描画検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "3件の固有サイト内パスを全体ビルドで確認。国会図書館、MacTutor、Sangaku Archive、京都大学の資料はHTTP 200。13版をEdgeで描画。"
+        }
+      },
+      "summary": "和算と中国算書の関係、建部の円周率の精度、明治期の和算の継続を史料に沿って修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-wasan-japanese-mathematics/index.zh-tw.md": {
+      "source": "post/history-of-wasan-japanese-mathematics/index.md",
+      "sourceHash": "6b17fe36d4fa3f82c731b6c9383bf6a274bab6e37ad2debbb66ae7613dd71aed",
+      "translationHash": "2daa5a70317ec9ecc00de70ff13269c04707f757869d932066991218586f4a1f",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の主要な歴史記述を史料と照合。中国算書の影響、明治期の継続、社会的区別を明確化。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "和算、点竄術、円理、算額の説明を整理。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "関孝和の消去法と行列式関連計算、ベルヌーイ数の刊行年、建部の円周率の計算桁と一致桁を区別。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはありません。2つのMermaid図を描画検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "3件の固有サイト内パスを全体ビルドで確認。国会図書館、MacTutor、Sangaku Archive、京都大学の資料はHTTP 200。13版をEdgeで描画。"
+        }
+      },
+      "summary": "和算と中国算書の関係、建部の円周率の精度、明治期の和算の継続を史料に沿って修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    }
+  }
+}

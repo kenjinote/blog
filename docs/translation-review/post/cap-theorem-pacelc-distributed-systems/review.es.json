@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/cap-theorem-pacelc-distributed-systems/index.es.md": {
+      "source": "post/cap-theorem-pacelc-distributed-systems/index.md",
+      "sourceHash": "112d19dc9cff3121c7e78bed8ae2dd10263c069ab146ebaad4d4c44f90efe53c",
+      "translationHash": "3419c907830deff1f44e473b75f34619b4b0937809ca1e5596efd3ff6ecc997e",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Spanish translation with the Japanese source across all 14 headings/sections: CAP definitions, partition scenarios, CP/AP behavior, PACELC normal-operation tradeoff, classifications, and conclusion. No material omission or reversed claim was found."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Consistencia, Disponibilidad, Tolerancia a particiones, Latencia, Quorum, Consistencia eventual, and PC/EC, PC/EL, PA/EC, PA/EL labels. Corrected the opening from a singular “group” of servers to “innumerables servidores (nodos)” to preserve the source meaning."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared CAP C/A/P labels, PACELC P/A/C/E/L/C structure and category labels, and all/majority qualifiers. No displayed equations or arithmetic examples occur in this article."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams with the Japanese source; structure and arrows match. There are no executable code samples. Mermaid was inspected as text and not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The source and Spanish translation contain no Markdown links, so there are no internal-link targets to resolve."
+        }
+      },
+      "summary": "Proofread the full Spanish PACELC article against the Japanese source, covering 14 headings and two Mermaid diagrams. Corrected the opening description of the distributed servers.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native Spanish-language editor; native-speaker editorial review remains advisable.",
+        "This was a translation-fidelity review, not an independent fact-check of distributed-systems claims, database classifications, or vendor behavior in the Japanese source.",
+        "Mermaid diagrams were inspected as text but not rendered. The site has not been rebuilt or published, so rendered-page and live URL verification remain pending."
+      ]
+    }
+  }
+}

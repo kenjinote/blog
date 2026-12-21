@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-peter-drucker/index.zh-cn.md": {
+      "source": "post/biography-peter-drucker/index.md",
+      "sourceHash": "e774e3c4f72b28d0017363596c81fc4463932423347d4631769b69a355320570",
+      "translationHash": "17eb76d2b73f6c7287dd64bcc35deb23add6366519f845a20050022c1b5ac1e0",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full localized edition with the Japanese source, including biographical chronology, emigration, the GM study, publication dates, management concepts, and qualified legacy claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized names, organizational and management terms, migration descriptions, and English book titles and years."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical content or calculations occur. Historical dates were checked as factual claims."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code occurs. Checked Mermaid chronology labels and ordering; a reduced Hugo build rendered the diagram on all 13 article pages."
+        },
+        "links": {
+          "status": "checked",
+          "note": "No Markdown links occur in the Japanese source or translations. Biographical and bibliographic references are documented in source-notes.md."
+        }
+      },
+      "summary": "日本語原文と全本文を照合し、学歴・移住の経緯、ナチ政権期の移動年の留保、GM調査と刊行年、マネジメント史における位置づけ、顧客・知識労働者等の概念を確認・修正。",
+      "limitations": [
+        "Reviewer is AI; no independent native-speaker or management-history expert review is claimed.",
+        "This record applies only to the exact source and translation hashes recorded here.",
+        "Biographical claims were checked against the references listed in source-notes.md; this is not exhaustive archival or bibliographical research.",
+        "The Mermaid source and reduced-build rendering were checked; the deployed public page was not visually inspected.",
+        "Publication and public-page verification remain pending. The Thai edition is absent and remains unreviewed."
+      ]
+    }
+  }
+}

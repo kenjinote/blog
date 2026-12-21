@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/pi-calculation-history/index.ar.md": {
+      "source": "post/pi-calculation-history/index.md",
+      "sourceHash": "66c8bf46d06cf2b4f49516d38ef6f0b0b64667c57a2e2250f7eee53c0bf5e47f",
+      "translationHash": "8867a7920ff3c664f3b7c2254eee4f39d40c97e058f15e1c699f0ef991a067ed",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の主要な歴史的説明と計算手法を照合。時点依存の記録説明を整理。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "多角形法、逆正接、級数、算術幾何平均、収束を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "逆正接の主値条件と倍角、級数の誤差上界、多角形法の収束速度を修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版の4手法を実行。20、100、300桁で独立手法を比較し、チュドノフスキー漸化式の係数を修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "42件の固有サイト内パスを全体ビルドで確認。追加したMacTutorとFLINTはHTTP 200。13版をEdgeで描画。"
+        }
+      },
+      "summary": "逆正接の倍角と条件、多角形法の収束説明を修正。4つのPython実装を精度比較で検証し、時点依存の記録説明を整理。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/pi-calculation-history/index.de.md": {
+      "source": "post/pi-calculation-history/index.md",
+      "sourceHash": "66c8bf46d06cf2b4f49516d38ef6f0b0b64667c57a2e2250f7eee53c0bf5e47f",
+      "translationHash": "6f90e22b82bd0789e65aba2816ed236f46cffdef6517f0b4f2d922133922af50",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の主要な歴史的説明と計算手法を照合。時点依存の記録説明を整理。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "多角形法、逆正接、級数、算術幾何平均、収束を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "逆正接の主値条件と倍角、級数の誤差上界、多角形法の収束速度を修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版の4手法を実行。20、100、300桁で独立手法を比較し、チュドノフスキー漸化式の係数を修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "42件の固有サイト内パスを全体ビルドで確認。追加したMacTutorとFLINTはHTTP 200。13版をEdgeで描画。"
+        }
+      },
+      "summary": "逆正接の倍角と条件、多角形法の収束説明を修正。4つのPython実装を精度比較で検証し、時点依存の記録説明を整理。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/pi-calculation-history/index.en.md": {
+      "source": "post/pi-calculation-history/index.md",
+      "sourceHash": "66c8bf46d06cf2b4f49516d38ef6f0b0b64667c57a2e2250f7eee53c0bf5e47f",
+      "translationHash": "6288eace330577e749ab228febedcbcb6f1eea2d8f3994dd213f236d7c0a41da",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の主要な歴史的説明と計算手法を照合。時点依存の記録説明を整理。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "多角形法、逆正接、級数、算術幾何平均、収束を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "逆正接の主値条件と倍角、級数の誤差上界、多角形法の収束速度を修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版の4手法を実行。20、100、300桁で独立手法を比較し、チュドノフスキー漸化式の係数を修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "42件の固有サイト内パスを全体ビルドで確認。追加したMacTutorとFLINTはHTTP 200。13版をEdgeで描画。"
+        }
+      },
+      "summary": "逆正接の倍角と条件、多角形法の収束説明を修正。4つのPython実装を精度比較で検証し、時点依存の記録説明を整理。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/pi-calculation-history/index.es.md": {
+      "source": "post/pi-calculation-history/index.md",
+      "sourceHash": "66c8bf46d06cf2b4f49516d38ef6f0b0b64667c57a2e2250f7eee53c0bf5e47f",
+      "translationHash": "b178fbf4ac6e03025f4a4ea89fdc8c59ee5ca3a7865b520c8fd12e1ac6acaf7c",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の主要な歴史的説明と計算手法を照合。時点依存の記録説明を整理。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "多角形法、逆正接、級数、算術幾何平均、収束を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "逆正接の主値条件と倍角、級数の誤差上界、多角形法の収束速度を修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版の4手法を実行。20、100、300桁で独立手法を比較し、チュドノフスキー漸化式の係数を修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "42件の固有サイト内パスを全体ビルドで確認。追加したMacTutorとFLINTはHTTP 200。13版をEdgeで描画。"
+        }
+      },
+      "summary": "逆正接の倍角と条件、多角形法の収束説明を修正。4つのPython実装を精度比較で検証し、時点依存の記録説明を整理。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/pi-calculation-history/index.fr.md": {
+      "source": "post/pi-calculation-history/index.md",
+      "sourceHash": "66c8bf46d06cf2b4f49516d38ef6f0b0b64667c57a2e2250f7eee53c0bf5e47f",
+      "translationHash": "3c58a7353845383b29ddce71ddda6a488d53a00db34baf2fd0817a7d0d44530a",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の主要な歴史的説明と計算手法を照合。時点依存の記録説明を整理。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "多角形法、逆正接、級数、算術幾何平均、収束を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "逆正接の主値条件と倍角、級数の誤差上界、多角形法の収束速度を修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版の4手法を実行。20、100、300桁で独立手法を比較し、チュドノフスキー漸化式の係数を修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "42件の固有サイト内パスを全体ビルドで確認。追加したMacTutorとFLINTはHTTP 200。13版をEdgeで描画。"
+        }
+      },
+      "summary": "逆正接の倍角と条件、多角形法の収束説明を修正。4つのPython実装を精度比較で検証し、時点依存の記録説明を整理。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/pi-calculation-history/index.hi.md": {
+      "source": "post/pi-calculation-history/index.md",
+      "sourceHash": "66c8bf46d06cf2b4f49516d38ef6f0b0b64667c57a2e2250f7eee53c0bf5e47f",
+      "translationHash": "2b272d954aa5fcfcc2728412425fd2079816790b8ed60f64f0fa400855457c73",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の主要な歴史的説明と計算手法を照合。時点依存の記録説明を整理。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "多角形法、逆正接、級数、算術幾何平均、収束を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "逆正接の主値条件と倍角、級数の誤差上界、多角形法の収束速度を修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版の4手法を実行。20、100、300桁で独立手法を比較し、チュドノフスキー漸化式の係数を修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "42件の固有サイト内パスを全体ビルドで確認。追加したMacTutorとFLINTはHTTP 200。13版をEdgeで描画。"
+        }
+      },
+      "summary": "逆正接の倍角と条件、多角形法の収束説明を修正。4つのPython実装を精度比較で検証し、時点依存の記録説明を整理。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/pi-calculation-history/index.id.md": {
+      "source": "post/pi-calculation-history/index.md",
+      "sourceHash": "66c8bf46d06cf2b4f49516d38ef6f0b0b64667c57a2e2250f7eee53c0bf5e47f",
+      "translationHash": "c2423d4a1a2993f2a59c6d247e8fb23226279e584f8444b7968a0b66add13460",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の主要な歴史的説明と計算手法を照合。時点依存の記録説明を整理。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "多角形法、逆正接、級数、算術幾何平均、収束を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "逆正接の主値条件と倍角、級数の誤差上界、多角形法の収束速度を修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版の4手法を実行。20、100、300桁で独立手法を比較し、チュドノフスキー漸化式の係数を修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "42件の固有サイト内パスを全体ビルドで確認。追加したMacTutorとFLINTはHTTP 200。13版をEdgeで描画。"
+        }
+      },
+      "summary": "逆正接の倍角と条件、多角形法の収束説明を修正。4つのPython実装を精度比較で検証し、時点依存の記録説明を整理。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/pi-calculation-history/index.ko.md": {
+      "source": "post/pi-calculation-history/index.md",
+      "sourceHash": "66c8bf46d06cf2b4f49516d38ef6f0b0b64667c57a2e2250f7eee53c0bf5e47f",
+      "translationHash": "aa45718892458fcd04046f28cbdb8487374bb39e6fdf09a4004df1697a65b7a9",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の主要な歴史的説明と計算手法を照合。時点依存の記録説明を整理。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "多角形法、逆正接、級数、算術幾何平均、収束を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "逆正接の主値条件と倍角、級数の誤差上界、多角形法の収束速度を修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版の4手法を実行。20、100、300桁で独立手法を比較し、チュドノフスキー漸化式の係数を修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "42件の固有サイト内パスを全体ビルドで確認。追加したMacTutorとFLINTはHTTP 200。13版をEdgeで描画。"
+        }
+      },
+      "summary": "逆正接の倍角と条件、多角形法の収束説明を修正。4つのPython実装を精度比較で検証し、時点依存の記録説明を整理。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/pi-calculation-history/index.pt.md": {
+      "source": "post/pi-calculation-history/index.md",
+      "sourceHash": "66c8bf46d06cf2b4f49516d38ef6f0b0b64667c57a2e2250f7eee53c0bf5e47f",
+      "translationHash": "fd761dc8be278ae4f8b6cb957d23f72342564d1c2e5c5ac7f200458a97453a6b",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の主要な歴史的説明と計算手法を照合。時点依存の記録説明を整理。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "多角形法、逆正接、級数、算術幾何平均、収束を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "逆正接の主値条件と倍角、級数の誤差上界、多角形法の収束速度を修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版の4手法を実行。20、100、300桁で独立手法を比較し、チュドノフスキー漸化式の係数を修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "42件の固有サイト内パスを全体ビルドで確認。追加したMacTutorとFLINTはHTTP 200。13版をEdgeで描画。"
+        }
+      },
+      "summary": "逆正接の倍角と条件、多角形法の収束説明を修正。4つのPython実装を精度比較で検証し、時点依存の記録説明を整理。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/pi-calculation-history/index.ru.md": {
+      "source": "post/pi-calculation-history/index.md",
+      "sourceHash": "66c8bf46d06cf2b4f49516d38ef6f0b0b64667c57a2e2250f7eee53c0bf5e47f",
+      "translationHash": "e22913bca18ae1480ff459ac7f2a42632e82bc7c49f0dff21eec517069c7100b",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の主要な歴史的説明と計算手法を照合。時点依存の記録説明を整理。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "多角形法、逆正接、級数、算術幾何平均、収束を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "逆正接の主値条件と倍角、級数の誤差上界、多角形法の収束速度を修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版の4手法を実行。20、100、300桁で独立手法を比較し、チュドノフスキー漸化式の係数を修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "42件の固有サイト内パスを全体ビルドで確認。追加したMacTutorとFLINTはHTTP 200。13版をEdgeで描画。"
+        }
+      },
+      "summary": "逆正接の倍角と条件、多角形法の収束説明を修正。4つのPython実装を精度比較で検証し、時点依存の記録説明を整理。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/pi-calculation-history/index.zh-cn.md": {
+      "source": "post/pi-calculation-history/index.md",
+      "sourceHash": "66c8bf46d06cf2b4f49516d38ef6f0b0b64667c57a2e2250f7eee53c0bf5e47f",
+      "translationHash": "75d85c1250d94c5535fbe22ff37935c48aa44a97ef351923880f202e54345ccb",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の主要な歴史的説明と計算手法を照合。時点依存の記録説明を整理。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "多角形法、逆正接、級数、算術幾何平均、収束を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "逆正接の主値条件と倍角、級数の誤差上界、多角形法の収束速度を修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版の4手法を実行。20、100、300桁で独立手法を比較し、チュドノフスキー漸化式の係数を修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "42件の固有サイト内パスを全体ビルドで確認。追加したMacTutorとFLINTはHTTP 200。13版をEdgeで描画。"
+        }
+      },
+      "summary": "逆正接の倍角と条件、多角形法の収束説明を修正。4つのPython実装を精度比較で検証し、時点依存の記録説明を整理。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/pi-calculation-history/index.zh-tw.md": {
+      "source": "post/pi-calculation-history/index.md",
+      "sourceHash": "66c8bf46d06cf2b4f49516d38ef6f0b0b64667c57a2e2250f7eee53c0bf5e47f",
+      "translationHash": "a020a3655d6f95bf2d95f6025c189df8992b80ef8a0ff0428858cc5ed10481e5",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の主要な歴史的説明と計算手法を照合。時点依存の記録説明を整理。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "多角形法、逆正接、級数、算術幾何平均、収束を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "逆正接の主値条件と倍角、級数の誤差上界、多角形法の収束速度を修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版の4手法を実行。20、100、300桁で独立手法を比較し、チュドノフスキー漸化式の係数を修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "42件の固有サイト内パスを全体ビルドで確認。追加したMacTutorとFLINTはHTTP 200。13版をEdgeで描画。"
+        }
+      },
+      "summary": "逆正接の倍角と条件、多角形法の収束説明を修正。4つのPython実装を精度比較で検証し、時点依存の記録説明を整理。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    }
+  }
+}

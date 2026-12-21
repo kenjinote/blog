@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/takagi-teiji/index.ar.md": {
+      "source": "post/takagi-teiji/index.md",
+      "sourceHash": "0ca5c15128851ed0ee5e58f609f69eb45f7d13b2f20bef1b7c8847fdc17b0920",
+      "translationHash": "7d3dc9eef7757c812071921ecc9ae2725b383fa2fd3099c31320d8ef4990e388",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で高木の生涯、留学・学位・帰国、1920年の論文と会議出席、アルティンとハッセの役割を照合。単独で理論を築いたとの断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "数体、法、射類群、導手、アーベル拡大、相互法則、円分体、完全分解を類体論の講義資料と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "法を固定した射類群と有限アーベル拡大の対応、Gal(L/K)の商、法と互いに素な素イデアルの完全分解、Kronecker–Weberを確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。研究の系譜図と2式を13版でローカル描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "国立国会図書館、日本学士院、MacTutor、類体論講義資料、数学者伝記の5 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "1901年帰国と1903年東京での学位、1920年の論文と会議出席を区別。射類群・導手・完全分解の条件を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。数学史・代数的整数論の専門家と母語話者の独立校閲は未実施。",
+        "定理は大域類体論の概説。証明の全過程は掲載していない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/takagi-teiji/index.de.md": {
+      "source": "post/takagi-teiji/index.md",
+      "sourceHash": "0ca5c15128851ed0ee5e58f609f69eb45f7d13b2f20bef1b7c8847fdc17b0920",
+      "translationHash": "aa91f2b2131d289b7ad9cc234a2d277a6219a7e1fdce75143f2bc2490f5716a7",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で高木の生涯、留学・学位・帰国、1920年の論文と会議出席、アルティンとハッセの役割を照合。単独で理論を築いたとの断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "数体、法、射類群、導手、アーベル拡大、相互法則、円分体、完全分解を類体論の講義資料と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "法を固定した射類群と有限アーベル拡大の対応、Gal(L/K)の商、法と互いに素な素イデアルの完全分解、Kronecker–Weberを確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。研究の系譜図と2式を13版でローカル描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "国立国会図書館、日本学士院、MacTutor、類体論講義資料、数学者伝記の5 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "1901年帰国と1903年東京での学位、1920年の論文と会議出席を区別。射類群・導手・完全分解の条件を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。数学史・代数的整数論の専門家と母語話者の独立校閲は未実施。",
+        "定理は大域類体論の概説。証明の全過程は掲載していない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/takagi-teiji/index.en.md": {
+      "source": "post/takagi-teiji/index.md",
+      "sourceHash": "0ca5c15128851ed0ee5e58f609f69eb45f7d13b2f20bef1b7c8847fdc17b0920",
+      "translationHash": "5b60244ba706565e405759da65bf581587a8905a8426c63a5e62cdfaf31c3f2d",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で高木の生涯、留学・学位・帰国、1920年の論文と会議出席、アルティンとハッセの役割を照合。単独で理論を築いたとの断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "数体、法、射類群、導手、アーベル拡大、相互法則、円分体、完全分解を類体論の講義資料と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "法を固定した射類群と有限アーベル拡大の対応、Gal(L/K)の商、法と互いに素な素イデアルの完全分解、Kronecker–Weberを確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。研究の系譜図と2式を13版でローカル描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "国立国会図書館、日本学士院、MacTutor、類体論講義資料、数学者伝記の5 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "1901年帰国と1903年東京での学位、1920年の論文と会議出席を区別。射類群・導手・完全分解の条件を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。数学史・代数的整数論の専門家と母語話者の独立校閲は未実施。",
+        "定理は大域類体論の概説。証明の全過程は掲載していない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/takagi-teiji/index.es.md": {
+      "source": "post/takagi-teiji/index.md",
+      "sourceHash": "0ca5c15128851ed0ee5e58f609f69eb45f7d13b2f20bef1b7c8847fdc17b0920",
+      "translationHash": "3576058908bcf60c032d5044c94ec62031e9ee156bbf38a84cc62d19ad569046",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で高木の生涯、留学・学位・帰国、1920年の論文と会議出席、アルティンとハッセの役割を照合。単独で理論を築いたとの断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "数体、法、射類群、導手、アーベル拡大、相互法則、円分体、完全分解を類体論の講義資料と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "法を固定した射類群と有限アーベル拡大の対応、Gal(L/K)の商、法と互いに素な素イデアルの完全分解、Kronecker–Weberを確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。研究の系譜図と2式を13版でローカル描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "国立国会図書館、日本学士院、MacTutor、類体論講義資料、数学者伝記の5 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "1901年帰国と1903年東京での学位、1920年の論文と会議出席を区別。射類群・導手・完全分解の条件を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。数学史・代数的整数論の専門家と母語話者の独立校閲は未実施。",
+        "定理は大域類体論の概説。証明の全過程は掲載していない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/takagi-teiji/index.fr.md": {
+      "source": "post/takagi-teiji/index.md",
+      "sourceHash": "0ca5c15128851ed0ee5e58f609f69eb45f7d13b2f20bef1b7c8847fdc17b0920",
+      "translationHash": "f46e68a5807846fa300c5b9a3075dd89acc069e1a4c3dff16f934ce9e93799f1",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で高木の生涯、留学・学位・帰国、1920年の論文と会議出席、アルティンとハッセの役割を照合。単独で理論を築いたとの断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "数体、法、射類群、導手、アーベル拡大、相互法則、円分体、完全分解を類体論の講義資料と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "法を固定した射類群と有限アーベル拡大の対応、Gal(L/K)の商、法と互いに素な素イデアルの完全分解、Kronecker–Weberを確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。研究の系譜図と2式を13版でローカル描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "国立国会図書館、日本学士院、MacTutor、類体論講義資料、数学者伝記の5 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "1901年帰国と1903年東京での学位、1920年の論文と会議出席を区別。射類群・導手・完全分解の条件を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。数学史・代数的整数論の専門家と母語話者の独立校閲は未実施。",
+        "定理は大域類体論の概説。証明の全過程は掲載していない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/takagi-teiji/index.hi.md": {
+      "source": "post/takagi-teiji/index.md",
+      "sourceHash": "0ca5c15128851ed0ee5e58f609f69eb45f7d13b2f20bef1b7c8847fdc17b0920",
+      "translationHash": "7197c21f8fafbae5772812e43924a9ac700476a7fc24b5034a3308d0ca698479",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で高木の生涯、留学・学位・帰国、1920年の論文と会議出席、アルティンとハッセの役割を照合。単独で理論を築いたとの断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "数体、法、射類群、導手、アーベル拡大、相互法則、円分体、完全分解を類体論の講義資料と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "法を固定した射類群と有限アーベル拡大の対応、Gal(L/K)の商、法と互いに素な素イデアルの完全分解、Kronecker–Weberを確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。研究の系譜図と2式を13版でローカル描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "国立国会図書館、日本学士院、MacTutor、類体論講義資料、数学者伝記の5 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "1901年帰国と1903年東京での学位、1920年の論文と会議出席を区別。射類群・導手・完全分解の条件を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。数学史・代数的整数論の専門家と母語話者の独立校閲は未実施。",
+        "定理は大域類体論の概説。証明の全過程は掲載していない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/takagi-teiji/index.id.md": {
+      "source": "post/takagi-teiji/index.md",
+      "sourceHash": "0ca5c15128851ed0ee5e58f609f69eb45f7d13b2f20bef1b7c8847fdc17b0920",
+      "translationHash": "8c4ac448fb770a354e5994628d1a51d8d1e545f387d62cf6fd94cf76e8dfe60e",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で高木の生涯、留学・学位・帰国、1920年の論文と会議出席、アルティンとハッセの役割を照合。単独で理論を築いたとの断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "数体、法、射類群、導手、アーベル拡大、相互法則、円分体、完全分解を類体論の講義資料と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "法を固定した射類群と有限アーベル拡大の対応、Gal(L/K)の商、法と互いに素な素イデアルの完全分解、Kronecker–Weberを確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。研究の系譜図と2式を13版でローカル描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "国立国会図書館、日本学士院、MacTutor、類体論講義資料、数学者伝記の5 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "1901年帰国と1903年東京での学位、1920年の論文と会議出席を区別。射類群・導手・完全分解の条件を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。数学史・代数的整数論の専門家と母語話者の独立校閲は未実施。",
+        "定理は大域類体論の概説。証明の全過程は掲載していない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/takagi-teiji/index.ko.md": {
+      "source": "post/takagi-teiji/index.md",
+      "sourceHash": "0ca5c15128851ed0ee5e58f609f69eb45f7d13b2f20bef1b7c8847fdc17b0920",
+      "translationHash": "f2b785a92c196ea45ca8e07e6a63ed8fd358e5f489f28cc8c54305eb6cc8272b",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で高木の生涯、留学・学位・帰国、1920年の論文と会議出席、アルティンとハッセの役割を照合。単独で理論を築いたとの断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "数体、法、射類群、導手、アーベル拡大、相互法則、円分体、完全分解を類体論の講義資料と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "法を固定した射類群と有限アーベル拡大の対応、Gal(L/K)の商、法と互いに素な素イデアルの完全分解、Kronecker–Weberを確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。研究の系譜図と2式を13版でローカル描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "国立国会図書館、日本学士院、MacTutor、類体論講義資料、数学者伝記の5 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "1901年帰国と1903年東京での学位、1920年の論文と会議出席を区別。射類群・導手・完全分解の条件を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。数学史・代数的整数論の専門家と母語話者の独立校閲は未実施。",
+        "定理は大域類体論の概説。証明の全過程は掲載していない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/takagi-teiji/index.pt.md": {
+      "source": "post/takagi-teiji/index.md",
+      "sourceHash": "0ca5c15128851ed0ee5e58f609f69eb45f7d13b2f20bef1b7c8847fdc17b0920",
+      "translationHash": "8e588183eb5ba321038ccfaea40a82b38c1eaf84a4ef0e27767c2ea3969c4b2b",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で高木の生涯、留学・学位・帰国、1920年の論文と会議出席、アルティンとハッセの役割を照合。単独で理論を築いたとの断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "数体、法、射類群、導手、アーベル拡大、相互法則、円分体、完全分解を類体論の講義資料と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "法を固定した射類群と有限アーベル拡大の対応、Gal(L/K)の商、法と互いに素な素イデアルの完全分解、Kronecker–Weberを確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。研究の系譜図と2式を13版でローカル描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "国立国会図書館、日本学士院、MacTutor、類体論講義資料、数学者伝記の5 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "1901年帰国と1903年東京での学位、1920年の論文と会議出席を区別。射類群・導手・完全分解の条件を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。数学史・代数的整数論の専門家と母語話者の独立校閲は未実施。",
+        "定理は大域類体論の概説。証明の全過程は掲載していない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/takagi-teiji/index.ru.md": {
+      "source": "post/takagi-teiji/index.md",
+      "sourceHash": "0ca5c15128851ed0ee5e58f609f69eb45f7d13b2f20bef1b7c8847fdc17b0920",
+      "translationHash": "ce669f6187324251f4605150bf4035ea8c7d9dd91c5407e5c82d2fa14e6c7695",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で高木の生涯、留学・学位・帰国、1920年の論文と会議出席、アルティンとハッセの役割を照合。単独で理論を築いたとの断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "数体、法、射類群、導手、アーベル拡大、相互法則、円分体、完全分解を類体論の講義資料と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "法を固定した射類群と有限アーベル拡大の対応、Gal(L/K)の商、法と互いに素な素イデアルの完全分解、Kronecker–Weberを確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。研究の系譜図と2式を13版でローカル描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "国立国会図書館、日本学士院、MacTutor、類体論講義資料、数学者伝記の5 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "1901年帰国と1903年東京での学位、1920年の論文と会議出席を区別。射類群・導手・完全分解の条件を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。数学史・代数的整数論の専門家と母語話者の独立校閲は未実施。",
+        "定理は大域類体論の概説。証明の全過程は掲載していない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/takagi-teiji/index.zh-cn.md": {
+      "source": "post/takagi-teiji/index.md",
+      "sourceHash": "0ca5c15128851ed0ee5e58f609f69eb45f7d13b2f20bef1b7c8847fdc17b0920",
+      "translationHash": "e395b110c4b8f32c72ec78287d5d42889ee226e2823b006233fd1e10e6c1d123",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で高木の生涯、留学・学位・帰国、1920年の論文と会議出席、アルティンとハッセの役割を照合。単独で理論を築いたとの断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "数体、法、射類群、導手、アーベル拡大、相互法則、円分体、完全分解を類体論の講義資料と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "法を固定した射類群と有限アーベル拡大の対応、Gal(L/K)の商、法と互いに素な素イデアルの完全分解、Kronecker–Weberを確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。研究の系譜図と2式を13版でローカル描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "国立国会図書館、日本学士院、MacTutor、類体論講義資料、数学者伝記の5 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "1901年帰国と1903年東京での学位、1920年の論文と会議出席を区別。射類群・導手・完全分解の条件を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。数学史・代数的整数論の専門家と母語話者の独立校閲は未実施。",
+        "定理は大域類体論の概説。証明の全過程は掲載していない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/takagi-teiji/index.zh-tw.md": {
+      "source": "post/takagi-teiji/index.md",
+      "sourceHash": "0ca5c15128851ed0ee5e58f609f69eb45f7d13b2f20bef1b7c8847fdc17b0920",
+      "translationHash": "6a963ac5f3703335c050a4fae75af1069a89c3b3e1e1104a784f20e84d1ef13c",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で高木の生涯、留学・学位・帰国、1920年の論文と会議出席、アルティンとハッセの役割を照合。単独で理論を築いたとの断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "数体、法、射類群、導手、アーベル拡大、相互法則、円分体、完全分解を類体論の講義資料と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "法を固定した射類群と有限アーベル拡大の対応、Gal(L/K)の商、法と互いに素な素イデアルの完全分解、Kronecker–Weberを確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。研究の系譜図と2式を13版でローカル描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "国立国会図書館、日本学士院、MacTutor、類体論講義資料、数学者伝記の5 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "1901年帰国と1903年東京での学位、1920年の論文と会議出席を区別。射類群・導手・完全分解の条件を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。数学史・代数的整数論の専門家と母語話者の独立校閲は未実施。",
+        "定理は大域類体論の概説。証明の全過程は掲載していない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-confucius/index.de.md": {
+      "source": "post/biography-confucius/index.md",
+      "sourceHash": "2af9bc153bcddf105bd25c600ad33bdd03f22234aadd9c373243b3a4504c04c1",
+      "translationHash": "55721763dfd20c1c02f98af2f53777b0e2ce652e311b274c182717cd70523f8c",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete German translation with the revised Japanese source. Corrected traditional dates, source uncertainty, the inconsistent Lu offices, travel duration and student counts; distinguished the Analects from later tradition; revised ren/li/virtue governance; and qualified the Han, exam and East Asian influence claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked German rendering of Kong Qiu, Zhongni, Lu, Analekten, Ren, Li, Sikou, Han, Sui and Tang; removed OS/innovator analogies."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations or mathematical reasoning; checked traditional dates and student-count qualifications."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code. The Mermaid map was checked against the revised text; its generated SVG was not separately inspected."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Reviewed five references shared with Japanese: Stanford Encyclopedia of Philosophy, Columbia University primary-source pages, Oxford Research Encyclopedia chapter, and U.S. Government Publishing Office report. Removed an internal Steve Jobs link."
+        }
+      },
+      "summary": "AI proofreading of the complete German edition against the revised Japanese source. Corrected unsupported biography, office history, source interpretation, education and examination chronology; marked modern analogies; updated the diagram and references.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent German native-speaker copyedit is claimed.",
+        "Evidence applies only to the exact Japanese source and German translation hashes listed.",
+        "Ten translations still need review against the revised source. Hugo rendering and public deployment/live verification remain pending."
+      ]
+    }
+  }
+}

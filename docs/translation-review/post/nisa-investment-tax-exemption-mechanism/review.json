@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/nisa-investment-tax-exemption-mechanism/index.ar.md": {
+      "source": "post/nisa-investment-tax-exemption-mechanism/index.md",
+      "sourceHash": "b89ad7cd35446b9e06b07564883763ce4f838086f1029a6395f579f39789a278",
+      "translationHash": "abfdc27dc6889f73e5ff7a1efb6a7498a0946a1ce32505e5f34ffc5961235837",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で日本の居住・年齢条件、非課税対象、配当の受取方式、損失と外国税、投資枠を照合。2027年開始の未成年者向け改正を現行制度と分離。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "つみたて・成長投資枠、取得額、年間枠、売却後の再利用、定額積立の対応を確認。日本以外の税務への適用は断定しない。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "100万円、年5%、30年、税率20.315%を固定した仮定で再計算。非課税4,321,942円、毎年課税3,228,694円、売却時課税3,647,090円。税額203,150円と差引796,850円もテスト。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。全版の課税・条件付き非課税の概念図と数式を照合。13版で数式4件とMermaid図1件をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "金融庁の制度・FAQ・税制改正・資産形成資料と国税庁の譲渡益・配当・NISA・損失資料の8件をHTTP 200で確認。"
+        }
+      },
+      "summary": "非課税の条件と対象地域を明記。未実現益にも毎年課税されるかのような説明を修正し、税引後利回りと複利計算を再計算。2027年の制度改正を追記。",
+      "limitations": [
+        "Codex (AI) による校閲。税理士および母語話者による独立校閲は未実施。",
+        "2026年12月時点の日本の制度の一般的説明。個別の税務・投資判断は対象外。長期の税率と利回りは計算上固定した仮定。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    },
+    "post/nisa-investment-tax-exemption-mechanism/index.de.md": {
+      "source": "post/nisa-investment-tax-exemption-mechanism/index.md",
+      "sourceHash": "b89ad7cd35446b9e06b07564883763ce4f838086f1029a6395f579f39789a278",
+      "translationHash": "e47853e5007b6942a67f1a22b6176b809e1eb5c787850f5f9ce495209d3083c1",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で日本の居住・年齢条件、非課税対象、配当の受取方式、損失と外国税、投資枠を照合。2027年開始の未成年者向け改正を現行制度と分離。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "つみたて・成長投資枠、取得額、年間枠、売却後の再利用、定額積立の対応を確認。日本以外の税務への適用は断定しない。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "100万円、年5%、30年、税率20.315%を固定した仮定で再計算。非課税4,321,942円、毎年課税3,228,694円、売却時課税3,647,090円。税額203,150円と差引796,850円もテスト。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。全版の課税・条件付き非課税の概念図と数式を照合。13版で数式4件とMermaid図1件をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "金融庁の制度・FAQ・税制改正・資産形成資料と国税庁の譲渡益・配当・NISA・損失資料の8件をHTTP 200で確認。"
+        }
+      },
+      "summary": "非課税の条件と対象地域を明記。未実現益にも毎年課税されるかのような説明を修正し、税引後利回りと複利計算を再計算。2027年の制度改正を追記。",
+      "limitations": [
+        "Codex (AI) による校閲。税理士および母語話者による独立校閲は未実施。",
+        "2026年12月時点の日本の制度の一般的説明。個別の税務・投資判断は対象外。長期の税率と利回りは計算上固定した仮定。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    },
+    "post/nisa-investment-tax-exemption-mechanism/index.en.md": {
+      "source": "post/nisa-investment-tax-exemption-mechanism/index.md",
+      "sourceHash": "b89ad7cd35446b9e06b07564883763ce4f838086f1029a6395f579f39789a278",
+      "translationHash": "09f7fdbabad2408807c44a8a9d8d4af436ab358d210c3ebd319248ff78f614bb",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で日本の居住・年齢条件、非課税対象、配当の受取方式、損失と外国税、投資枠を照合。2027年開始の未成年者向け改正を現行制度と分離。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "つみたて・成長投資枠、取得額、年間枠、売却後の再利用、定額積立の対応を確認。日本以外の税務への適用は断定しない。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "100万円、年5%、30年、税率20.315%を固定した仮定で再計算。非課税4,321,942円、毎年課税3,228,694円、売却時課税3,647,090円。税額203,150円と差引796,850円もテスト。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。全版の課税・条件付き非課税の概念図と数式を照合。13版で数式4件とMermaid図1件をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "金融庁の制度・FAQ・税制改正・資産形成資料と国税庁の譲渡益・配当・NISA・損失資料の8件をHTTP 200で確認。"
+        }
+      },
+      "summary": "非課税の条件と対象地域を明記。未実現益にも毎年課税されるかのような説明を修正し、税引後利回りと複利計算を再計算。2027年の制度改正を追記。",
+      "limitations": [
+        "Codex (AI) による校閲。税理士および母語話者による独立校閲は未実施。",
+        "2026年12月時点の日本の制度の一般的説明。個別の税務・投資判断は対象外。長期の税率と利回りは計算上固定した仮定。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    },
+    "post/nisa-investment-tax-exemption-mechanism/index.es.md": {
+      "source": "post/nisa-investment-tax-exemption-mechanism/index.md",
+      "sourceHash": "b89ad7cd35446b9e06b07564883763ce4f838086f1029a6395f579f39789a278",
+      "translationHash": "0d323880a39964413c6cdd676266b3fd3cbd850dcbe8ba946db47a91894f13ed",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で日本の居住・年齢条件、非課税対象、配当の受取方式、損失と外国税、投資枠を照合。2027年開始の未成年者向け改正を現行制度と分離。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "つみたて・成長投資枠、取得額、年間枠、売却後の再利用、定額積立の対応を確認。日本以外の税務への適用は断定しない。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "100万円、年5%、30年、税率20.315%を固定した仮定で再計算。非課税4,321,942円、毎年課税3,228,694円、売却時課税3,647,090円。税額203,150円と差引796,850円もテスト。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。全版の課税・条件付き非課税の概念図と数式を照合。13版で数式4件とMermaid図1件をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "金融庁の制度・FAQ・税制改正・資産形成資料と国税庁の譲渡益・配当・NISA・損失資料の8件をHTTP 200で確認。"
+        }
+      },
+      "summary": "非課税の条件と対象地域を明記。未実現益にも毎年課税されるかのような説明を修正し、税引後利回りと複利計算を再計算。2027年の制度改正を追記。",
+      "limitations": [
+        "Codex (AI) による校閲。税理士および母語話者による独立校閲は未実施。",
+        "2026年12月時点の日本の制度の一般的説明。個別の税務・投資判断は対象外。長期の税率と利回りは計算上固定した仮定。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    },
+    "post/nisa-investment-tax-exemption-mechanism/index.fr.md": {
+      "source": "post/nisa-investment-tax-exemption-mechanism/index.md",
+      "sourceHash": "b89ad7cd35446b9e06b07564883763ce4f838086f1029a6395f579f39789a278",
+      "translationHash": "1db879a81790f517d4d367d24dcfad4ab07f5b425def49888e9bb69869df14f5",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で日本の居住・年齢条件、非課税対象、配当の受取方式、損失と外国税、投資枠を照合。2027年開始の未成年者向け改正を現行制度と分離。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "つみたて・成長投資枠、取得額、年間枠、売却後の再利用、定額積立の対応を確認。日本以外の税務への適用は断定しない。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "100万円、年5%、30年、税率20.315%を固定した仮定で再計算。非課税4,321,942円、毎年課税3,228,694円、売却時課税3,647,090円。税額203,150円と差引796,850円もテスト。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。全版の課税・条件付き非課税の概念図と数式を照合。13版で数式4件とMermaid図1件をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "金融庁の制度・FAQ・税制改正・資産形成資料と国税庁の譲渡益・配当・NISA・損失資料の8件をHTTP 200で確認。"
+        }
+      },
+      "summary": "非課税の条件と対象地域を明記。未実現益にも毎年課税されるかのような説明を修正し、税引後利回りと複利計算を再計算。2027年の制度改正を追記。",
+      "limitations": [
+        "Codex (AI) による校閲。税理士および母語話者による独立校閲は未実施。",
+        "2026年12月時点の日本の制度の一般的説明。個別の税務・投資判断は対象外。長期の税率と利回りは計算上固定した仮定。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    },
+    "post/nisa-investment-tax-exemption-mechanism/index.hi.md": {
+      "source": "post/nisa-investment-tax-exemption-mechanism/index.md",
+      "sourceHash": "b89ad7cd35446b9e06b07564883763ce4f838086f1029a6395f579f39789a278",
+      "translationHash": "1cebbff7ab99e4c4cb6686ea8cb6ca009ea64d7b484334b90b37ecdefa54133d",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で日本の居住・年齢条件、非課税対象、配当の受取方式、損失と外国税、投資枠を照合。2027年開始の未成年者向け改正を現行制度と分離。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "つみたて・成長投資枠、取得額、年間枠、売却後の再利用、定額積立の対応を確認。日本以外の税務への適用は断定しない。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "100万円、年5%、30年、税率20.315%を固定した仮定で再計算。非課税4,321,942円、毎年課税3,228,694円、売却時課税3,647,090円。税額203,150円と差引796,850円もテスト。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。全版の課税・条件付き非課税の概念図と数式を照合。13版で数式4件とMermaid図1件をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "金融庁の制度・FAQ・税制改正・資産形成資料と国税庁の譲渡益・配当・NISA・損失資料の8件をHTTP 200で確認。"
+        }
+      },
+      "summary": "非課税の条件と対象地域を明記。未実現益にも毎年課税されるかのような説明を修正し、税引後利回りと複利計算を再計算。2027年の制度改正を追記。",
+      "limitations": [
+        "Codex (AI) による校閲。税理士および母語話者による独立校閲は未実施。",
+        "2026年12月時点の日本の制度の一般的説明。個別の税務・投資判断は対象外。長期の税率と利回りは計算上固定した仮定。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    },
+    "post/nisa-investment-tax-exemption-mechanism/index.id.md": {
+      "source": "post/nisa-investment-tax-exemption-mechanism/index.md",
+      "sourceHash": "b89ad7cd35446b9e06b07564883763ce4f838086f1029a6395f579f39789a278",
+      "translationHash": "a0c3a0ab1102ad569fd37a133a94ec6bbf625220830f00509d6490bc1295ab3a",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で日本の居住・年齢条件、非課税対象、配当の受取方式、損失と外国税、投資枠を照合。2027年開始の未成年者向け改正を現行制度と分離。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "つみたて・成長投資枠、取得額、年間枠、売却後の再利用、定額積立の対応を確認。日本以外の税務への適用は断定しない。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "100万円、年5%、30年、税率20.315%を固定した仮定で再計算。非課税4,321,942円、毎年課税3,228,694円、売却時課税3,647,090円。税額203,150円と差引796,850円もテスト。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。全版の課税・条件付き非課税の概念図と数式を照合。13版で数式4件とMermaid図1件をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "金融庁の制度・FAQ・税制改正・資産形成資料と国税庁の譲渡益・配当・NISA・損失資料の8件をHTTP 200で確認。"
+        }
+      },
+      "summary": "非課税の条件と対象地域を明記。未実現益にも毎年課税されるかのような説明を修正し、税引後利回りと複利計算を再計算。2027年の制度改正を追記。",
+      "limitations": [
+        "Codex (AI) による校閲。税理士および母語話者による独立校閲は未実施。",
+        "2026年12月時点の日本の制度の一般的説明。個別の税務・投資判断は対象外。長期の税率と利回りは計算上固定した仮定。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    },
+    "post/nisa-investment-tax-exemption-mechanism/index.ko.md": {
+      "source": "post/nisa-investment-tax-exemption-mechanism/index.md",
+      "sourceHash": "b89ad7cd35446b9e06b07564883763ce4f838086f1029a6395f579f39789a278",
+      "translationHash": "bec6bc60945a0b4ae874af08c2533a66f9164ed6f36771bac1d9852dbd8cc74e",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で日本の居住・年齢条件、非課税対象、配当の受取方式、損失と外国税、投資枠を照合。2027年開始の未成年者向け改正を現行制度と分離。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "つみたて・成長投資枠、取得額、年間枠、売却後の再利用、定額積立の対応を確認。日本以外の税務への適用は断定しない。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "100万円、年5%、30年、税率20.315%を固定した仮定で再計算。非課税4,321,942円、毎年課税3,228,694円、売却時課税3,647,090円。税額203,150円と差引796,850円もテスト。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。全版の課税・条件付き非課税の概念図と数式を照合。13版で数式4件とMermaid図1件をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "金融庁の制度・FAQ・税制改正・資産形成資料と国税庁の譲渡益・配当・NISA・損失資料の8件をHTTP 200で確認。"
+        }
+      },
+      "summary": "非課税の条件と対象地域を明記。未実現益にも毎年課税されるかのような説明を修正し、税引後利回りと複利計算を再計算。2027年の制度改正を追記。",
+      "limitations": [
+        "Codex (AI) による校閲。税理士および母語話者による独立校閲は未実施。",
+        "2026年12月時点の日本の制度の一般的説明。個別の税務・投資判断は対象外。長期の税率と利回りは計算上固定した仮定。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    },
+    "post/nisa-investment-tax-exemption-mechanism/index.pt.md": {
+      "source": "post/nisa-investment-tax-exemption-mechanism/index.md",
+      "sourceHash": "b89ad7cd35446b9e06b07564883763ce4f838086f1029a6395f579f39789a278",
+      "translationHash": "09c6916b3d8637f33540bec86df2fecd28d4dfc8cad066c1471caa8898e9ff2d",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で日本の居住・年齢条件、非課税対象、配当の受取方式、損失と外国税、投資枠を照合。2027年開始の未成年者向け改正を現行制度と分離。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "つみたて・成長投資枠、取得額、年間枠、売却後の再利用、定額積立の対応を確認。日本以外の税務への適用は断定しない。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "100万円、年5%、30年、税率20.315%を固定した仮定で再計算。非課税4,321,942円、毎年課税3,228,694円、売却時課税3,647,090円。税額203,150円と差引796,850円もテスト。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。全版の課税・条件付き非課税の概念図と数式を照合。13版で数式4件とMermaid図1件をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "金融庁の制度・FAQ・税制改正・資産形成資料と国税庁の譲渡益・配当・NISA・損失資料の8件をHTTP 200で確認。"
+        }
+      },
+      "summary": "非課税の条件と対象地域を明記。未実現益にも毎年課税されるかのような説明を修正し、税引後利回りと複利計算を再計算。2027年の制度改正を追記。",
+      "limitations": [
+        "Codex (AI) による校閲。税理士および母語話者による独立校閲は未実施。",
+        "2026年12月時点の日本の制度の一般的説明。個別の税務・投資判断は対象外。長期の税率と利回りは計算上固定した仮定。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    },
+    "post/nisa-investment-tax-exemption-mechanism/index.ru.md": {
+      "source": "post/nisa-investment-tax-exemption-mechanism/index.md",
+      "sourceHash": "b89ad7cd35446b9e06b07564883763ce4f838086f1029a6395f579f39789a278",
+      "translationHash": "c6f3b0b51bede9b58696ef619d8a33ebb6ee2bd8dde2aa939c6ceb4b8852af2d",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で日本の居住・年齢条件、非課税対象、配当の受取方式、損失と外国税、投資枠を照合。2027年開始の未成年者向け改正を現行制度と分離。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "つみたて・成長投資枠、取得額、年間枠、売却後の再利用、定額積立の対応を確認。日本以外の税務への適用は断定しない。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "100万円、年5%、30年、税率20.315%を固定した仮定で再計算。非課税4,321,942円、毎年課税3,228,694円、売却時課税3,647,090円。税額203,150円と差引796,850円もテスト。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。全版の課税・条件付き非課税の概念図と数式を照合。13版で数式4件とMermaid図1件をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "金融庁の制度・FAQ・税制改正・資産形成資料と国税庁の譲渡益・配当・NISA・損失資料の8件をHTTP 200で確認。"
+        }
+      },
+      "summary": "非課税の条件と対象地域を明記。未実現益にも毎年課税されるかのような説明を修正し、税引後利回りと複利計算を再計算。2027年の制度改正を追記。",
+      "limitations": [
+        "Codex (AI) による校閲。税理士および母語話者による独立校閲は未実施。",
+        "2026年12月時点の日本の制度の一般的説明。個別の税務・投資判断は対象外。長期の税率と利回りは計算上固定した仮定。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    },
+    "post/nisa-investment-tax-exemption-mechanism/index.zh-cn.md": {
+      "source": "post/nisa-investment-tax-exemption-mechanism/index.md",
+      "sourceHash": "b89ad7cd35446b9e06b07564883763ce4f838086f1029a6395f579f39789a278",
+      "translationHash": "2adaef6f1e50f57b17d370dcfb3b650b5e9dda60a73aecda6f3913382386f7da",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で日本の居住・年齢条件、非課税対象、配当の受取方式、損失と外国税、投資枠を照合。2027年開始の未成年者向け改正を現行制度と分離。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "つみたて・成長投資枠、取得額、年間枠、売却後の再利用、定額積立の対応を確認。日本以外の税務への適用は断定しない。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "100万円、年5%、30年、税率20.315%を固定した仮定で再計算。非課税4,321,942円、毎年課税3,228,694円、売却時課税3,647,090円。税額203,150円と差引796,850円もテスト。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。全版の課税・条件付き非課税の概念図と数式を照合。13版で数式4件とMermaid図1件をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "金融庁の制度・FAQ・税制改正・資産形成資料と国税庁の譲渡益・配当・NISA・損失資料の8件をHTTP 200で確認。"
+        }
+      },
+      "summary": "非課税の条件と対象地域を明記。未実現益にも毎年課税されるかのような説明を修正し、税引後利回りと複利計算を再計算。2027年の制度改正を追記。",
+      "limitations": [
+        "Codex (AI) による校閲。税理士および母語話者による独立校閲は未実施。",
+        "2026年12月時点の日本の制度の一般的説明。個別の税務・投資判断は対象外。長期の税率と利回りは計算上固定した仮定。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    },
+    "post/nisa-investment-tax-exemption-mechanism/index.zh-tw.md": {
+      "source": "post/nisa-investment-tax-exemption-mechanism/index.md",
+      "sourceHash": "b89ad7cd35446b9e06b07564883763ce4f838086f1029a6395f579f39789a278",
+      "translationHash": "27cd30db0bc3d5882443671c839133efe34e3a142eaa505372b3573bf3b7aafc",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で日本の居住・年齢条件、非課税対象、配当の受取方式、損失と外国税、投資枠を照合。2027年開始の未成年者向け改正を現行制度と分離。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "つみたて・成長投資枠、取得額、年間枠、売却後の再利用、定額積立の対応を確認。日本以外の税務への適用は断定しない。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "100万円、年5%、30年、税率20.315%を固定した仮定で再計算。非課税4,321,942円、毎年課税3,228,694円、売却時課税3,647,090円。税額203,150円と差引796,850円もテスト。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。全版の課税・条件付き非課税の概念図と数式を照合。13版で数式4件とMermaid図1件をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "金融庁の制度・FAQ・税制改正・資産形成資料と国税庁の譲渡益・配当・NISA・損失資料の8件をHTTP 200で確認。"
+        }
+      },
+      "summary": "非課税の条件と対象地域を明記。未実現益にも毎年課税されるかのような説明を修正し、税引後利回りと複利計算を再計算。2027年の制度改正を追記。",
+      "limitations": [
+        "Codex (AI) による校閲。税理士および母語話者による独立校閲は未実施。",
+        "2026年12月時点の日本の制度の一般的説明。個別の税務・投資判断は対象外。長期の税率と利回りは計算上固定した仮定。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    }
+  }
+}

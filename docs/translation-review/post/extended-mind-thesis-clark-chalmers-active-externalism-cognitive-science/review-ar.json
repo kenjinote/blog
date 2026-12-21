@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "article": "post/extended-mind-thesis-clark-chalmers-active-externalism-cognitive-science/index.ja.md",
+  "reviews": {
+    "post/extended-mind-thesis-clark-chalmers-active-externalism-cognitive-science/index.ar.md": {
+      "reviewKind": "ai",
+      "source": "post/extended-mind-thesis-clark-chalmers-active-externalism-cognitive-science/index.ja.md",
+      "sourceHash": "a4aa9cbb6283086abe054e590cf91bfd1b5832bc4d3a4123aa0e3e97d40cc01c",
+      "translationHash": "71168195ba5b4d2d73293a953239213b0934751ca5ae6af5e4e0cfa0d09aced8",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "全アラビア語本文を日本語原文と照合。短縮要約であることを確認し、外部資源と信念の同一視、AIによる思考の外部化など原文を越える断定を修正。未収録の原文節は翻訳済み扱いしない。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Parity Principle、HEMC、拡張認知、環境的足場かけ、過去の意識的承認を確認。「Glue and Trust」の非公式名称を削除し、RupertとSterelnyの議論を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "変分自由エネルギー式とy・q・驚き度の説明を確認。Parity式削除後に残っていた空の案内文を削除。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。2つのMermaid図のラベルと意味を確認し、海馬・皮質への記憶局在誤記と破損した比較表を修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "تمت مراجعة بيانات سبعة مراجع. فُتحت ست صفحات مرجعية، بما فيها صفحة Wiley الرسمية المحدّثة لكتاب The Bounds of Cognition. تعذّر تحميل DOI الخاص بـ Rupert مباشرة، وطوبقت بيانات المقالة وDOI مع سجلات أكاديمية. لم تُفحص الروابط بعد إنشاء صفحة الموقع."
+        }
+      },
+      "summary": "AI校閲で確認した誤局在、原文より強い断定、Glue-and-Trustの誤称、Rupert/Sterelnyの論点混同、破損表、孤立した数式案内文、欠落参考資料を修正。2 Mermaid図・数式・7参考資料を確認。",
+      "limitations": [
+        "アラビア語版は日本語原文の全章を含まない短縮要約で、未収録内容は校閲済みとみなさない。",
+        "校閲者はAI。アラビア語母語話者による最終確認はない。",
+        "Rupert DOIはこの環境で直接ロードできず、書誌情報との一致を確認。サイト生成後のリンク動作・図のレンダリング・公開後表示は未確認。"
+      ]
+    }
+  }
+}

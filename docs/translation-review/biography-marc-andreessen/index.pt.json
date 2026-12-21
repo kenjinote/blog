@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-marc-andreessen/index.pt.md": {
+      "source": "post/biography-marc-andreessen/index.md",
+      "sourceHash": "c8764cec2b56792c41239432b4bf0b23e67c619a6e9d238ef1b338ffe922316b",
+      "translationHash": "f8f0f4416764783f3c4c79dc950b0de11e31ca55fa361c07a703976ccd54206e",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all prose, chronology, named people and organizations, browser history, business amounts, thematic descriptions and the complete conceptual Mermaid timeline with the Japanese source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked NCSA Mosaic, UIUC, Netscape Navigator, browser wars, open source, Loudcloud/Opsware, Andreessen Horowitz/a16z, founder-friendly, SaaS and techno-optimism in each language."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations, formulas or mathematical derivations occur; dates and monetary figures were checked as prose details against the Japanese source."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The article contains one conceptual Mermaid timeline and no executable code."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The Japanese source has no Markdown links. Checked every link in each translation: the Alan Kay cross-links resolve to the matching localized page; removed three Arabic links that confused the Mosaic browser with image pixelation. All remaining target locales and slugs match existing content."
+        }
+      },
+      "summary": "Compared the complete translation with Japanese. Removed duplicate date metadata across the bundle, completed truncated metadata descriptions in English, German, Spanish and French, removed misleading Arabic links from “Mosaic” to an image-mosaic tutorial, corrected a Traditional Chinese typo and improved an Indonesian venture-capital term. Remaining text and timeline preserve the source meaning.",
+      "limitations": [
+        "AI-only translation review; no native-speaker or professional translator independently reviewed any language.",
+        "Historical, business and investment claims in the Japanese source were compared for translation fidelity, not independently fact-checked.",
+        "Public rendering and post-publication URL verification remain pending; isolated staging build passed."
+      ]
+    }
+  }
+}

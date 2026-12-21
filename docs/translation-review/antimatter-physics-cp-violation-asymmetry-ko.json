@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/antimatter-physics-cp-violation-asymmetry/index.ko.md": {
+      "source": "post/antimatter-physics-cp-violation-asymmetry/index.md",
+      "sourceHash": "77e7df8eee8e37de10b33bba45b15fa66f30b630fd7678280f1720283a4d6672",
+      "translationHash": "cd3ccce7bcefedff594ab9d10ed366d59ea4084628660d942ff69d4782163b14",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the Korean article across all six chapters and conclusion. All 24 headings and 15 displayed equations are present; equations match exactly. Checked the key concepts, dates, experiment descriptions, terminology, and quantitative claims. Corrected the gravitational-fall heading, a mistranslation of “respond to gravity,” and the rendering of “positron excess.”",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all chapters, including Klein–Gordon/Dirac theory, particle discoveries, PET, discrete symmetries, Sakharov/CKM, ALPHA-g and AMS-02. Corrected “how antimatter oscillates in gravity” to “how it responds to gravity,” and clarified the free-fall heading."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Korean particle-physics terms for positron, antiproton, antihydrogen, cloud chamber, pair production/annihilation, chirality, baryon asymmetry, CKM and Jarlskog invariant. Replaced the misleading transliteration 포지트론 엑세스 with 양전자 초과(positron excess)."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "All 15 displayed equations were compared textually with the Japanese source and match exactly, including Dirac/gamma-matrix relations, pair-annihilation reaction, CKM matrix and Jarlskog invariant."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "Neither source nor translation contains Mermaid diagrams or executable code."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "Neither the Japanese source nor Korean translation contains Markdown links."
+        }
+      },
+      "limitations": [
+        "This is an AI review by Codex, not human editorial or particle-physics review.",
+        "Scientific and historical claims were compared with the Japanese source, not independently checked against external references.",
+        "The article has not been publicly deployed; five other locales for this article and the wider review queue remain open."
+      ]
+    }
+  }
+}

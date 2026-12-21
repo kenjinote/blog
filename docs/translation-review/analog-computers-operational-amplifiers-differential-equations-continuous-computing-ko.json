@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/analog-computers-operational-amplifiers-differential-equations-continuous-computing/index.ko.md": {
+      "source": "post/analog-computers-operational-amplifiers-differential-equations-continuous-computing/index.ja.md",
+      "sourceHash": "1efc7e026408df4db6d2b2d8825ae8807522f5504846e8c52bfd1534bc8f3451",
+      "translationHash": "1432323c989fb70d35ce81d169252dd80ec655a624ee5268bace89204f7f070d",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "한국어 번역을 일본어 원문과 전체 대조하고 정밀도·잡음, 아폴로 하이브리드 컴퓨터, 현대 아날로그 계산과 결론을 보완했습니다.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "서론부터 결론까지 8개 장과 20개 제목을 대조했습니다. 원 번역에는 아폴로 장과 결론이 독립적으로 없고 현대 부분이 6장에 합쳐져 있어, 4.1/4.2와 5.1/5.2 구조를 정리하고 아폴로, 현대 세 분야와 결론을 추가했습니다. 진동자 회로, 6자유도 시뮬레이션, 디지털 항법, AI 행렬연산 및 광자·뉴로모픽 계산의 설명을 확인했습니다."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "연산 증폭기, 가상 접지, 적분기, 켈빈 피드백 부트스트랩, 진폭/시간 스케일링, 존슨-나이퀴스트/샷/플리커 잡음, 오프셋 드리프트, ENOB, 하이브리드 컴퓨터, 폰 노이만 병목, 멤리스터 크로스바, 포토닉스, 뉴로모픽, Neural ODE와 이징 기계 용어를 문맥에 맞게 확인했습니다."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "기계 적분, Op-Amp 이득·가상 접지, 가산기·적분기, 감쇠 진동자와 초기조건, 최고차 미분항, quarter-square 항등식, Johnson-Nyquist 및 shot noise, 적분기 오프셋 드리프트, ENOB/SNR과 정밀도 비용, MVM 및 크로스바의 옴/키르히호프 관계를 대조했습니다. 원문 13개 display 수식 중 번역은 8개를 display로 표현하고 나머지는 inline으로 표현했습니다. 계수와 관계의 누락은 발견되지 않았습니다."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Mermaid 3개를 대조했습니다. 기계식 계산도, 부트스트랩 회로도, 크로스바 배열도가 모두 있으며 구조는 각각 20/8/7, 8/1/7, 8/4/3(행/노드/간선)입니다. 원문의 첫 도식은 18/8/6이므로 번역 도식의 추가 세부 노드도 원 논리를 보존하는지 확인했습니다. 실행 코드는 없습니다."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "일본어 원문과 한국어 번역 모두 Markdown 링크와 참고문헌을 포함하지 않습니다."
+        }
+      },
+      "limitations": [
+        "Codex AI가 수행한 교정으로, 한국어 모어 화자나 아날로그 컴퓨팅 전문가의 검토·승인을 대체하지 않습니다.",
+        "인용이 없는 역사·과학 주장은 원문과 대조했으나 외부 자료로 독립 검증하지 않았습니다.",
+        "Hugo 프로덕션 빌드와 다국어 검사를 통과했습니다. 296페이지에서 hreflang 상호성/중복과 사이드바 URL을 확인했습니다. 공개 배포 및 실사이트 검증은 하지 않았으며, 이 글의 여섯 언어와 사이트 나머지 검토가 남아 있습니다."
+      ]
+    }
+  }
+}

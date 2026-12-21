@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/海岸線のパラドックス/index.ru.md": {
+      "reviewKind": "ai",
+      "source": "post/海岸線のパラドックス/index.md",
+      "sourceHash": "1f95ce598a1a72a09a7a37971f598119c2b59d9b03713bdd24b6583684c391db",
+      "translationHash": "29d1bda1bcdbea1c1dcbea8dd9737d968432838fa2635dc625731843daa0b5a9",
+      "reviewedAt": "2026-12-14",
+      "reviewer": "Codex (AI)",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full translation section by section with the corrected Japanese source; corrected unsupported coastline figures, Richardson attribution/date, the scope of D≈1.25, and the zero-scale overclaim. 2026-12-14 delta check: the Japanese source change since the previous semantic comparison is only the optimized cover-image path; translation diagram labels were shortened/reflowed in this edition and rechecked against the Japanese diagram."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed coastline measurement scale, statistical self-similarity, fractal dimension, Hausdorff dimension, and rectifiability; clarified that Mandelbrot did not introduce Hausdorff dimension."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked L(s) ∝ s^(1−D), D≈1.25 and its exponent, and the finite empirical scale range; separated mathematical extrapolation to zero from real-coast measurements."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code is present. Mermaid text was checked against the Japanese illustration; the rendered SVG for this locale was visually inspected after the current label edits and contains no mid-word line breaks."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified the Science DOI and MathWorld reference. The retained zh-tw internal link resolves to an existing localized article. Generated-HTML click behavior remains unchecked."
+        }
+      },
+      "summary": "Corrected against the revised Japanese source: removed unsupported 2,800/3,400 km figures and unconditional infinity claims; corrected Richardson attribution and cited year; scoped D≈1.25 to Mandelbrot's estimate for Britain's west coast; clarified finite-scale applicability; added source links.",
+      "limitations": [
+        "Review performed by Codex (AI); no native-language editor has reviewed the prose.",
+        "The earlier full-section semantic comparison is recorded above; this date records the current image-path/source-hash and diagram-label delta check.",
+        "Production publication and post-publication verification remain pending."
+      ],
+      "currentEditionDelta": {
+        "checkedAt": "2026-12-14",
+        "sourceChange": "Optimized cover image path only since the prior full semantic comparison; article prose and mathematical claims are unchanged.",
+        "translationChange": "Mermaid diagram labels adjusted for readable line wrapping in affected locales; rechecked against the source illustration.",
+        "renderCheck": "Localized Hugo page built and served locally; one Mermaid SVG rendered and visually inspected."
+      }
+    }
+  }
+}

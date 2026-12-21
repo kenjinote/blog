@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/analog-computers-operational-amplifiers-differential-equations-continuous-computing/index.zh-tw.md": {
+      "source": "post/analog-computers-operational-amplifiers-differential-equations-continuous-computing/index.ja.md",
+      "sourceHash": "1efc7e026408df4db6d2b2d8825ae8807522f5504846e8c52bfd1534bc8f3451",
+      "translationHash": "3cdf3d3e5dfa062b7d4364bef2bc310cf39735f822f0db3d2d93d286128761d2",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "繁體中文譯文已與日文原文逐章核對；補上阿波羅混合電腦、現代計算分節、結論及交叉陣列圖。",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "對照八章與20個標題：機械計算史、運算放大器、開爾文自舉法、縮放、精度與雜訊、阿波羅混合電腦、現代AI/存內運算/光子與神經形態計算，以及結論。原譯文缺少阿波羅獨立章與結論，現代內容亦合併成單一章；已重整章節並補齊原文核心說明與例子。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "檢查類比/數位計算、虛接地、運算放大器、積分器、克耳文回授自舉、振幅/時間縮放、強森-奈奎斯特與散粒雜訊、偏移漂移、ENOB、混合式電腦、馮·諾伊曼瓶頸、憶阻器交叉陣列、光子、神經形態、Neural ODE 與伊辛機等術語，保留中英縮寫以便辨識。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "核對機械積分、運放增益與虛接地、加法/積分電路、阻尼振子和初始條件、最高階導數、四分平方乘法、熱/散粒雜訊、積分器漂移、ENOB/SNR與精度成本、矩陣向量乘法、歐姆定律與基爾霍夫電流加總。原文13個display公式，繁中11個，其餘關係以行內式呈現；沒有發現原文公式或係數缺漏。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "比對三個Mermaid圖；機械計算、Bootstrap電路及交叉陣列圖均有對應，結構分別為18/8/6、8/1/7、8/4/3（行/節點/邊）。新增原譯文缺少的交叉陣列圖。沒有可執行程式碼。"
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "日文原文與繁體中文譯文均沒有Markdown超連結或書目。"
+        }
+      },
+      "limitations": [
+        "本次由Codex AI進行校閱，未經繁體中文母語編輯或類比計算專家人工審定。",
+        "原文中的無引文歷史與科學主張僅做翻譯對照，未逐項查證外部資料。",
+        "Hugo正式建置成功，多語檢查通過310頁，hreflang唯一且互惠、側欄URL一致。尚未公開部署或線上確認；本文章其餘四種語言與全站其他文章仍待校閱。"
+      ]
+    }
+  }
+}

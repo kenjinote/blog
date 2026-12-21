@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/alfred-adler-individual-psychology-teleology/index.de.md": {
+      "source": "post/alfred-adler-individual-psychology-teleology/index.md",
+      "sourceHash": "cc9ef755ac449833603ef374d85e49f69d520d5a91a8b2b7bd89f1c027aed092",
+      "translationHash": "9006b277b98a7aeff4037da3a1994f4039a5b9807b92f38f01ee735aeac5ba1a",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Die vollständige deutsche Fassung wurde mit dem japanischen Ausgangstext abgeglichen. In dieser Prüfung wurden keine belegbaren Übersetzungsfehler gefunden.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Einleitung, alle zehn Hauptabschnitte und Unterabschnitte, historische Darstellung, Beispiele, Begriffe und Schluss wurden verglichen. Geprüft wurden Kausalität/Teleologie, Minderwertigkeitsgefühl/-komplex, Lebensstil, Gemeinschaftsgefühl, Lebensaufgaben, Aufgabentrennung, Ermutigung, Familienkonstellation, Beratung und CBT. Die Listen und erklärenden Beispiele wurden im Kontext geprüft; 100 Punkte, mehr als 30 Beratungsstellen und das 80%-Beispiel bleiben inhaltlich erhalten."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Geprüft wurden Individualpsychologie, Teleologie/Kausalität, Organminderwertigkeit, Minderwertigkeitsgefühl/-komplex, Streben nach Überlegenheit, Lebensstil, Gemeinschaftsgefühl, Lebensaufgaben, Aufgabentrennung, Ermutigung, frühe Kindheitserinnerungen, Familienkonstellation und Reorientierung."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Beide Fassungen enthalten keine Gleichungen oder mathematischen Modelle. Daten, Altersangaben und Zahlenbeispiele wurden verglichen: Geburt 1870, Forschung zur Organminderwertigkeit 1907, Chronologie 1902/1910/1911/1912, 100 Punkte, über 30 Beratungsstellen und das 80%-Beispiel; keine belegbare Zahlenabweichung."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Die vier Mermaid-Diagramme behalten Knoten und Beziehungen der Quelle bei (7/4, 6/4, 6/6 und 4/2). Inhalt und Reihenfolge der acht Textgrafiken wurden verglichen; zusätzliche Zeilen in deutschen Figuren entstehen durch längere zusammengesetzte Wörter und Umbrüche. Kein ausführbarer Code vorhanden."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "Weder der japanische Ausgangstext noch die deutsche Fassung enthält zu vergleichende Hyperlinkziele oder ein Literaturverzeichnis."
+        }
+      },
+      "limitations": [
+        "KI-Korrektur durch Codex; keine menschliche oder muttersprachliche Zertifizierung.",
+        "Der Ausgangstext enthält historische, psychologische und wissenschaftliche Aussagen ohne Quellenangaben. Geprüft wurde die Übersetzung, nicht die unabhängige Richtigkeit dieser Aussagen.",
+        "Öffentliche Bereitstellung und Prüfung nach Veröffentlichung stehen aus; drei weitere Übersetzungen dieses Artikels und die übrige globale Warteschlange sind noch nicht geprüft."
+      ]
+    }
+  }
+}

@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/intermediate-and-mean-value-theorem/index.ar.md": {
+      "source": "post/intermediate-and-mean-value-theorem/index.md",
+      "sourceHash": "8b257e323bf761a9244c62a3ea702f14e1fc7fc3d5aab3c3818699352590b5aa",
+      "translationHash": "cea6adccc2130ed8b814de2b34e2f911d4b7febc7340516175e7d8e8ae7f7626",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の中間値・ロル・平均値・コーシーの定理、証明と単調性の応用を照合。端点と内部点の条件、速度の例を明確化。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "連続性、微分可能性、割線と接線、平均速度と瞬間速度の表現を確認。系に必要な連続・微分可能の仮定を追加。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "全13版の8個の別行数式を照合。f(1)=-1、f(2)=5を再計算し、ロルの定理を使う証明とコーシーの条件を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。Mermaidの2図の依存条件を補い、重複ノードIDを解消。13版でKaTeXとSVGの描画にエラーがないことをEdgeで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MITとLibreTextsの資料を参照。23件の異なるサイト内パスが既存の全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "中間値の定理の厳密な内部点条件と平均値の定理の仮定を補足。速度の例を位置関数で記述し、図の重複IDを解消。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認と全ページのアクセシビリティ確認は未実施。"
+      ]
+    },
+    "post/intermediate-and-mean-value-theorem/index.de.md": {
+      "source": "post/intermediate-and-mean-value-theorem/index.md",
+      "sourceHash": "8b257e323bf761a9244c62a3ea702f14e1fc7fc3d5aab3c3818699352590b5aa",
+      "translationHash": "10467aeda116711b365bc03df28bb801f78c7724cfefb462a3a3fa7797c25e59",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の中間値・ロル・平均値・コーシーの定理、証明と単調性の応用を照合。端点と内部点の条件、速度の例を明確化。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "連続性、微分可能性、割線と接線、平均速度と瞬間速度の表現を確認。系に必要な連続・微分可能の仮定を追加。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "全13版の8個の別行数式を照合。f(1)=-1、f(2)=5を再計算し、ロルの定理を使う証明とコーシーの条件を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。Mermaidの2図の依存条件を補い、重複ノードIDを解消。13版でKaTeXとSVGの描画にエラーがないことをEdgeで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MITとLibreTextsの資料を参照。23件の異なるサイト内パスが既存の全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "中間値の定理の厳密な内部点条件と平均値の定理の仮定を補足。速度の例を位置関数で記述し、図の重複IDを解消。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認と全ページのアクセシビリティ確認は未実施。"
+      ]
+    },
+    "post/intermediate-and-mean-value-theorem/index.en.md": {
+      "source": "post/intermediate-and-mean-value-theorem/index.md",
+      "sourceHash": "8b257e323bf761a9244c62a3ea702f14e1fc7fc3d5aab3c3818699352590b5aa",
+      "translationHash": "2b10d415b80d381066e59ce0d7c5e31c518cf40ddf8397af1d660abf3f4af727",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の中間値・ロル・平均値・コーシーの定理、証明と単調性の応用を照合。端点と内部点の条件、速度の例を明確化。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "連続性、微分可能性、割線と接線、平均速度と瞬間速度の表現を確認。系に必要な連続・微分可能の仮定を追加。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "全13版の8個の別行数式を照合。f(1)=-1、f(2)=5を再計算し、ロルの定理を使う証明とコーシーの条件を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。Mermaidの2図の依存条件を補い、重複ノードIDを解消。13版でKaTeXとSVGの描画にエラーがないことをEdgeで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MITとLibreTextsの資料を参照。23件の異なるサイト内パスが既存の全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "中間値の定理の厳密な内部点条件と平均値の定理の仮定を補足。速度の例を位置関数で記述し、図の重複IDを解消。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認と全ページのアクセシビリティ確認は未実施。"
+      ]
+    },
+    "post/intermediate-and-mean-value-theorem/index.es.md": {
+      "source": "post/intermediate-and-mean-value-theorem/index.md",
+      "sourceHash": "8b257e323bf761a9244c62a3ea702f14e1fc7fc3d5aab3c3818699352590b5aa",
+      "translationHash": "f7d8bb4e2ffb796c28da5e9d7558200b1fc10e993e0889404ce834e5a092000c",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の中間値・ロル・平均値・コーシーの定理、証明と単調性の応用を照合。端点と内部点の条件、速度の例を明確化。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "連続性、微分可能性、割線と接線、平均速度と瞬間速度の表現を確認。系に必要な連続・微分可能の仮定を追加。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "全13版の8個の別行数式を照合。f(1)=-1、f(2)=5を再計算し、ロルの定理を使う証明とコーシーの条件を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。Mermaidの2図の依存条件を補い、重複ノードIDを解消。13版でKaTeXとSVGの描画にエラーがないことをEdgeで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MITとLibreTextsの資料を参照。23件の異なるサイト内パスが既存の全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "中間値の定理の厳密な内部点条件と平均値の定理の仮定を補足。速度の例を位置関数で記述し、図の重複IDを解消。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認と全ページのアクセシビリティ確認は未実施。"
+      ]
+    },
+    "post/intermediate-and-mean-value-theorem/index.fr.md": {
+      "source": "post/intermediate-and-mean-value-theorem/index.md",
+      "sourceHash": "8b257e323bf761a9244c62a3ea702f14e1fc7fc3d5aab3c3818699352590b5aa",
+      "translationHash": "709cb92fb8425ecd12b55bb588fd6e6a2fc0d032cf63d65d624c95939033351d",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の中間値・ロル・平均値・コーシーの定理、証明と単調性の応用を照合。端点と内部点の条件、速度の例を明確化。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "連続性、微分可能性、割線と接線、平均速度と瞬間速度の表現を確認。系に必要な連続・微分可能の仮定を追加。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "全13版の8個の別行数式を照合。f(1)=-1、f(2)=5を再計算し、ロルの定理を使う証明とコーシーの条件を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。Mermaidの2図の依存条件を補い、重複ノードIDを解消。13版でKaTeXとSVGの描画にエラーがないことをEdgeで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MITとLibreTextsの資料を参照。23件の異なるサイト内パスが既存の全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "中間値の定理の厳密な内部点条件と平均値の定理の仮定を補足。速度の例を位置関数で記述し、図の重複IDを解消。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認と全ページのアクセシビリティ確認は未実施。"
+      ]
+    },
+    "post/intermediate-and-mean-value-theorem/index.hi.md": {
+      "source": "post/intermediate-and-mean-value-theorem/index.md",
+      "sourceHash": "8b257e323bf761a9244c62a3ea702f14e1fc7fc3d5aab3c3818699352590b5aa",
+      "translationHash": "291ff2d6410d564945120f1c71af3871486fb87be327f9b1f380e923ae55104e",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の中間値・ロル・平均値・コーシーの定理、証明と単調性の応用を照合。端点と内部点の条件、速度の例を明確化。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "連続性、微分可能性、割線と接線、平均速度と瞬間速度の表現を確認。系に必要な連続・微分可能の仮定を追加。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "全13版の8個の別行数式を照合。f(1)=-1、f(2)=5を再計算し、ロルの定理を使う証明とコーシーの条件を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。Mermaidの2図の依存条件を補い、重複ノードIDを解消。13版でKaTeXとSVGの描画にエラーがないことをEdgeで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MITとLibreTextsの資料を参照。23件の異なるサイト内パスが既存の全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "中間値の定理の厳密な内部点条件と平均値の定理の仮定を補足。速度の例を位置関数で記述し、図の重複IDを解消。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認と全ページのアクセシビリティ確認は未実施。"
+      ]
+    },
+    "post/intermediate-and-mean-value-theorem/index.id.md": {
+      "source": "post/intermediate-and-mean-value-theorem/index.md",
+      "sourceHash": "8b257e323bf761a9244c62a3ea702f14e1fc7fc3d5aab3c3818699352590b5aa",
+      "translationHash": "732b6bfc383074069bf4347e9dfaf1249c2e36873a3280d22900fbf6fdb4c98d",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の中間値・ロル・平均値・コーシーの定理、証明と単調性の応用を照合。端点と内部点の条件、速度の例を明確化。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "連続性、微分可能性、割線と接線、平均速度と瞬間速度の表現を確認。系に必要な連続・微分可能の仮定を追加。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "全13版の8個の別行数式を照合。f(1)=-1、f(2)=5を再計算し、ロルの定理を使う証明とコーシーの条件を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。Mermaidの2図の依存条件を補い、重複ノードIDを解消。13版でKaTeXとSVGの描画にエラーがないことをEdgeで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MITとLibreTextsの資料を参照。23件の異なるサイト内パスが既存の全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "中間値の定理の厳密な内部点条件と平均値の定理の仮定を補足。速度の例を位置関数で記述し、図の重複IDを解消。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認と全ページのアクセシビリティ確認は未実施。"
+      ]
+    },
+    "post/intermediate-and-mean-value-theorem/index.ko.md": {
+      "source": "post/intermediate-and-mean-value-theorem/index.md",
+      "sourceHash": "8b257e323bf761a9244c62a3ea702f14e1fc7fc3d5aab3c3818699352590b5aa",
+      "translationHash": "5b6e97c367250b1b05a774bae2118cfa2b306f20eb8aefd68dc48f2e1065be77",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の中間値・ロル・平均値・コーシーの定理、証明と単調性の応用を照合。端点と内部点の条件、速度の例を明確化。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "連続性、微分可能性、割線と接線、平均速度と瞬間速度の表現を確認。系に必要な連続・微分可能の仮定を追加。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "全13版の8個の別行数式を照合。f(1)=-1、f(2)=5を再計算し、ロルの定理を使う証明とコーシーの条件を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。Mermaidの2図の依存条件を補い、重複ノードIDを解消。13版でKaTeXとSVGの描画にエラーがないことをEdgeで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MITとLibreTextsの資料を参照。23件の異なるサイト内パスが既存の全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "中間値の定理の厳密な内部点条件と平均値の定理の仮定を補足。速度の例を位置関数で記述し、図の重複IDを解消。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認と全ページのアクセシビリティ確認は未実施。"
+      ]
+    },
+    "post/intermediate-and-mean-value-theorem/index.pt.md": {
+      "source": "post/intermediate-and-mean-value-theorem/index.md",
+      "sourceHash": "8b257e323bf761a9244c62a3ea702f14e1fc7fc3d5aab3c3818699352590b5aa",
+      "translationHash": "0ffcd26da37b8c750912ca0a82b03c9c0665538c016073c15e8eb3b9bfd6e586",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の中間値・ロル・平均値・コーシーの定理、証明と単調性の応用を照合。端点と内部点の条件、速度の例を明確化。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "連続性、微分可能性、割線と接線、平均速度と瞬間速度の表現を確認。系に必要な連続・微分可能の仮定を追加。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "全13版の8個の別行数式を照合。f(1)=-1、f(2)=5を再計算し、ロルの定理を使う証明とコーシーの条件を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。Mermaidの2図の依存条件を補い、重複ノードIDを解消。13版でKaTeXとSVGの描画にエラーがないことをEdgeで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MITとLibreTextsの資料を参照。23件の異なるサイト内パスが既存の全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "中間値の定理の厳密な内部点条件と平均値の定理の仮定を補足。速度の例を位置関数で記述し、図の重複IDを解消。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認と全ページのアクセシビリティ確認は未実施。"
+      ]
+    },
+    "post/intermediate-and-mean-value-theorem/index.ru.md": {
+      "source": "post/intermediate-and-mean-value-theorem/index.md",
+      "sourceHash": "8b257e323bf761a9244c62a3ea702f14e1fc7fc3d5aab3c3818699352590b5aa",
+      "translationHash": "9be8990c11fcc1ab460680b483c25b2d179e5d69d2c7e12841ab3d1558c693db",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の中間値・ロル・平均値・コーシーの定理、証明と単調性の応用を照合。端点と内部点の条件、速度の例を明確化。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "連続性、微分可能性、割線と接線、平均速度と瞬間速度の表現を確認。系に必要な連続・微分可能の仮定を追加。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "全13版の8個の別行数式を照合。f(1)=-1、f(2)=5を再計算し、ロルの定理を使う証明とコーシーの条件を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。Mermaidの2図の依存条件を補い、重複ノードIDを解消。13版でKaTeXとSVGの描画にエラーがないことをEdgeで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MITとLibreTextsの資料を参照。23件の異なるサイト内パスが既存の全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "中間値の定理の厳密な内部点条件と平均値の定理の仮定を補足。速度の例を位置関数で記述し、図の重複IDを解消。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認と全ページのアクセシビリティ確認は未実施。"
+      ]
+    },
+    "post/intermediate-and-mean-value-theorem/index.zh-cn.md": {
+      "source": "post/intermediate-and-mean-value-theorem/index.md",
+      "sourceHash": "8b257e323bf761a9244c62a3ea702f14e1fc7fc3d5aab3c3818699352590b5aa",
+      "translationHash": "21a8138dd3c2fc296d3870de7bd67a9f0ffb8e0d05cc15fc7b7f6700973adc7a",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の中間値・ロル・平均値・コーシーの定理、証明と単調性の応用を照合。端点と内部点の条件、速度の例を明確化。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "連続性、微分可能性、割線と接線、平均速度と瞬間速度の表現を確認。系に必要な連続・微分可能の仮定を追加。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "全13版の8個の別行数式を照合。f(1)=-1、f(2)=5を再計算し、ロルの定理を使う証明とコーシーの条件を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。Mermaidの2図の依存条件を補い、重複ノードIDを解消。13版でKaTeXとSVGの描画にエラーがないことをEdgeで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MITとLibreTextsの資料を参照。23件の異なるサイト内パスが既存の全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "中間値の定理の厳密な内部点条件と平均値の定理の仮定を補足。速度の例を位置関数で記述し、図の重複IDを解消。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認と全ページのアクセシビリティ確認は未実施。"
+      ]
+    },
+    "post/intermediate-and-mean-value-theorem/index.zh-tw.md": {
+      "source": "post/intermediate-and-mean-value-theorem/index.md",
+      "sourceHash": "8b257e323bf761a9244c62a3ea702f14e1fc7fc3d5aab3c3818699352590b5aa",
+      "translationHash": "ec83269e8b84665103e24bf6f3993b12d93c15472c958993bc595cbbb33dbc1b",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の中間値・ロル・平均値・コーシーの定理、証明と単調性の応用を照合。端点と内部点の条件、速度の例を明確化。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "連続性、微分可能性、割線と接線、平均速度と瞬間速度の表現を確認。系に必要な連続・微分可能の仮定を追加。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "全13版の8個の別行数式を照合。f(1)=-1、f(2)=5を再計算し、ロルの定理を使う証明とコーシーの条件を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。Mermaidの2図の依存条件を補い、重複ノードIDを解消。13版でKaTeXとSVGの描画にエラーがないことをEdgeで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MITとLibreTextsの資料を参照。23件の異なるサイト内パスが既存の全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "中間値の定理の厳密な内部点条件と平均値の定理の仮定を補足。速度の例を位置関数で記述し、図の重複IDを解消。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認と全ページのアクセシビリティ確認は未実施。"
+      ]
+    }
+  }
+}

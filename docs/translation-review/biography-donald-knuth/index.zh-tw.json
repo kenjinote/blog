@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-donald-knuth/index.zh-tw.md": {
+      "source": "post/biography-donald-knuth/index.md",
+      "sourceHash": "d0203aca00525481bc32e1e2462155cbba02c73db1108ff8d359aa69ec1b714a",
+      "translationHash": "d19c7d7ef8f3a2a2366ed8c9586f397b161ba4e27b6002301108d3ab9bdd2e6d",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete zh-tw edition with the revised Japanese source. Corrected degrees and academic chronology, the scope of Knuth’s work in algorithm analysis, the TAOCP publication record and ongoing status, literate programming and WEB, TeX/METAFONT chronology and role, and removed claims that TeX is a universal publishing standard or an open-source pioneer."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the names and distinctions for Knuth, Case Institute/Case Western Reserve, Caltech, Stanford, TAOCP, algorithm analysis, asymptotic notation, literate programming, WEB, TeX, METAFONT and Computer Modern."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations or worked quantitative claims. Checked degree years, chronology and bibliographic dates."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code. Mermaid labels and contribution relationships were reviewed in source; a separately rendered diagram was not inspected."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the seven reference URLs for consistency with the Japanese source: Computer History Museum, Stanford profile, Knuth CV, TAOCP, literate programming, digital typography, and reward-check/errata pages."
+        }
+      },
+      "summary": "AI proofreading of the complete zh-tw edition against the revised Japanese source. Corrected biographical and academic chronology, calibrated claims about contributions, clarified the documented status and scope of TAOCP, WEB and TeX/METAFONT, and synchronized references and metadata.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent zh-tw native-speaker copyedit is claimed.",
+        "Evidence applies only to the exact Japanese source and translation hashes listed.",
+        "Rendered-page inspection and public deployment/live verification remain pending; Mermaid source was reviewed but not separately rendered for visual inspection."
+      ]
+    }
+  }
+}

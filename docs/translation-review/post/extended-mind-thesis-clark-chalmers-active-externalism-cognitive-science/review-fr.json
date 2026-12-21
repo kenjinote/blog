@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "article": "post/extended-mind-thesis-clark-chalmers-active-externalism-cognitive-science/index.ja.md",
+  "reviews": {
+    "post/extended-mind-thesis-clark-chalmers-active-externalism-cognitive-science/index.fr.md": {
+      "reviewKind": "ai",
+      "source": "post/extended-mind-thesis-clark-chalmers-active-externalism-cognitive-science/index.ja.md",
+      "sourceHash": "a4aa9cbb6283086abe054e590cf91bfd1b5832bc4d3a4123aa0e3e97d40cc01c",
+      "translationHash": "506338e73db8fc69165f46f03b3e9d4ba06a205db635e2cba3b50ab634a266ac",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Le résumé français entier a été comparé aux passages correspondants de la source japonaise. Les affirmations trop fortes sur la constitution mentale, la mémoire d'Inga, Otto, la parité et la portée juridique ont été corrigées. Les parties de la source absentes de ce résumé ne sont pas considérées comme révisées."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Externalisme actif, principe de parité, croyance dispositionnelle, quatre caractéristiques d'Otto, HEMC de Rupert et étayage de Sterelny ont été vérifiés. L'étiquette non fondée « Glue & Trust » a été retirée, les positions de Rupert et Sterelny séparées et les effets psychologiques alignés sur la source."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "L'identité de l'énergie libre variationnelle, ses symboles et son rapport avec la surprise ont été vérifiés. Elle est présentée comme une identité du cadre de l'énergie libre, et non comme une formule de l'article de 1998."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Aucun code exécutable. Les libellés et le flux des deux diagrammes Mermaid ont été vérifiés ; la localisation de la mémoire d'Inga dans l'hippocampe et le néocortex a été supprimée."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Sept références ont été vérifiées. L'ancien lien Wiley pour The Bounds of Cognition a été remplacé par la page officielle Wiley Online Books. Les pages Riley, Clark et Chalmers, Wiley, Kirsh et Maglio, Sterelny et Gallagher se sont ouvertes. Le DOI de Rupert n'a pas chargé directement ; sa référence et son DOI ont été corroborés par PhilPapers et l'Université d'Édimbourg. Les clics depuis la page générée restent à vérifier."
+        }
+      },
+      "summary": "La révision par IA a corrigé les affirmations excessives, la localisation cérébrale, l'équivalence fonctionnelle absolue, l'attribution du principe de parité, l'étiquette « Glue & Trust », la description des quatre caractéristiques et la confusion entre Rupert et Sterelny. Le tableau comparatif a été réparé, la note isolée renvoyant à une formule absente supprimée et la source Adams et Aizawa (2008) ajoutée avec un lien officiel à jour.",
+      "limitations": [
+        "Ce texte est un résumé condensé de la source japonaise ; les sections omises ne sont ni traduites ni considérées comme révisées.",
+        "La réviseuse est une IA ; aucune révision finale par un éditeur francophone natif n'est consignée.",
+        "Le DOI de Rupert n'a pas pu être chargé directement, bien que les données bibliographiques et le DOI aient été corroborés dans des catalogues académiques. Le rendu du site, les liens depuis les pages générées, la compilation et la publication restent à vérifier."
+      ]
+    }
+  }
+}

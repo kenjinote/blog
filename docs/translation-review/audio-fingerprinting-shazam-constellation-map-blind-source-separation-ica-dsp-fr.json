@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/audio-fingerprinting-shazam-constellation-map-blind-source-separation-ica-dsp/index.fr.md": {
+      "source": "post/audio-fingerprinting-shazam-constellation-map-blind-source-separation-ica-dsp/index.ja.md",
+      "sourceHash": "b8d33d4f10136948b6a6e9619ae5fd85d0ebdb64e17c4da29dc40fe3669a6ed5",
+      "translationHash": "dcf310475127cd15bdfe619bea1824f0ba6dd0571e57b10580ed1c638f20feb5",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Reviewed and rebuilt the French article against Japanese across all chapters. Restored the full outline, equations, comparison table, diagrams, and Python implementation. Corrected overstatements about correlation cost, uncertainty, robustness, collision rates, lookup complexity, and perfect separation.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all sections on acoustic fingerprints, temporal voting, BSS/PCA/ICA, convolutional mixtures, permutation handling, and modern fingerprints. Restored omitted concepts and qualified algorithmic guarantees."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked French terminology for STFT, fenêtre de Hann, carte de constellations, ancre-cible, index inversé, blanchiment, kurtosis, negentropie, FastICA, FD-ICA, IVA, and apprentissage contrastif."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Audited all 32 displayed equation blocks and inline variables for normalized cross-correlation, STFT and uncertainty/resolution, local maxima, target-zone constraints, 30-bit packing/time invariance, offset voting, PCA whitening/rotation freedom, ICA contrasts/FastICA, and frequency-domain mixtures."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Replaced the incomplete French code sample with the complete source implementation. Static executable ASTs match after excluding docstrings. Code was not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams and the feature comparison table. Neither body contains Markdown hyperlinks."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native French editor proofread the prose.",
+        "Technical and historical claims were compared with Japanese but not independently fact-checked against external primary sources.",
+        "The Python implementation was statically compared but not executed; sample output was not verified.",
+        "No deployment or post-publication verification was performed."
+      ]
+    }
+  }
+}

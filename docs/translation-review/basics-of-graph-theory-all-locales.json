@@ -1,0 +1,469 @@
+{
+  "version": 1,
+  "checkedAt": "2026-11-26",
+  "article": "post/basics-of-graph-theory/index.md",
+  "sourceHash": "ae614b4be3a00527f9bcbaa5b91a16ecb1fefdde4c8d175661b3d595a48b6b1c",
+  "allLocales": [
+    "ja",
+    "en",
+    "ar",
+    "de",
+    "es",
+    "fr",
+    "hi",
+    "id",
+    "ko",
+    "pt",
+    "ru",
+    "zh-cn",
+    "zh-tw"
+  ],
+  "reviews": {
+    "post/basics-of-graph-theory/index.en.md": {
+      "source": "post/basics-of-graph-theory/index.md",
+      "sourceHash": "ae614b4be3a00527f9bcbaa5b91a16ecb1fefdde4c8d175661b3d595a48b6b1c",
+      "translationHash": "7557e2dc1049264883ad02f661263a178d0fc9808d96059c52ee62557c527e6e",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Reviewed the full graph-theory article and its localized versions for terminology, definitions, algorithm assumptions, examples, code, and internal references. Corrected cycle/path wording, directed connectivity, simple-graph conventions, zero-weight adjacency-matrix representation, BFS traversal scope, Kruskal connectedness, Ford–Fulkerson termination conditions, maximum versus stable matching, PageRank formulation and scope, interpretation limits for centrality, and claims about GNN deployment. Repaired dead internal links in Arabic, German, French, Japanese, Spanish, Portuguese, and Russian pages where detected.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the article sections and examples across Japanese and all 12 translated pages; clarified conditions and scope for graph traversal, connectivity, spanning trees, flow, matching, PageRank, centrality, and GNN claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Aligned localized graph, walk/path/cycle, weak/strong connectivity, matching, spanning forest, residual network, PageRank, centrality, and GNN terminology; noted that cycle conventions vary by source."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked G=(V,E), adjacency-matrix interpretation and zero-weight distinction, BFS unweighted shortest paths, Dijkstra non-negative-weight condition, Kruskal connectedness, maximum-flow algorithm caveat, and the PageRank stationary-distribution description."
+        },
+        "code": {
+          "status": "checked",
+          "note": "All 13 pages contain the same four fenced blocks (two Mermaid diagrams and two Python examples). Both Python snippets in each locale parse successfully with Python AST; BFS reachability scope and Dijkstra weight precondition are stated."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked internal article links against existing content bundle slugs and locale/default pages. Repaired the malformed Arabic path links and dead sorting/prompt-engineering links detected in Japanese, German, French, Spanish, Portuguese, and Russian. Added a direct link to the original PageRank paper."
+        }
+      },
+      "limitations": [
+        "This was an AI review, not native-speaker proofreading or specialist peer review. Idiom, terminology preferences, and educational level should still be checked by native-language editors.",
+        "The full production-theme Hugo build was stopped after it reached approximately 5.4 GB of memory without completing. Structural checks, internal-link checks, and Python syntax parsing passed; production rendering remains unverified.",
+        "No deployment or live-site/post-publication verification was performed."
+      ]
+    },
+    "post/basics-of-graph-theory/index.ar.md": {
+      "source": "post/basics-of-graph-theory/index.md",
+      "sourceHash": "ae614b4be3a00527f9bcbaa5b91a16ecb1fefdde4c8d175661b3d595a48b6b1c",
+      "translationHash": "44eddeaa5ccac7b2790aff3fd583259af05d0e4bb53a8c4aeae4993906bae54d",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Reviewed the full graph-theory article and its localized versions for terminology, definitions, algorithm assumptions, examples, code, and internal references. Corrected cycle/path wording, directed connectivity, simple-graph conventions, zero-weight adjacency-matrix representation, BFS traversal scope, Kruskal connectedness, Ford–Fulkerson termination conditions, maximum versus stable matching, PageRank formulation and scope, interpretation limits for centrality, and claims about GNN deployment. Repaired dead internal links in Arabic, German, French, Japanese, Spanish, Portuguese, and Russian pages where detected.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the article sections and examples across Japanese and all 12 translated pages; clarified conditions and scope for graph traversal, connectivity, spanning trees, flow, matching, PageRank, centrality, and GNN claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Aligned localized graph, walk/path/cycle, weak/strong connectivity, matching, spanning forest, residual network, PageRank, centrality, and GNN terminology; noted that cycle conventions vary by source."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked G=(V,E), adjacency-matrix interpretation and zero-weight distinction, BFS unweighted shortest paths, Dijkstra non-negative-weight condition, Kruskal connectedness, maximum-flow algorithm caveat, and the PageRank stationary-distribution description."
+        },
+        "code": {
+          "status": "checked",
+          "note": "All 13 pages contain the same four fenced blocks (two Mermaid diagrams and two Python examples). Both Python snippets in each locale parse successfully with Python AST; BFS reachability scope and Dijkstra weight precondition are stated."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked internal article links against existing content bundle slugs and locale/default pages. Repaired the malformed Arabic path links and dead sorting/prompt-engineering links detected in Japanese, German, French, Spanish, Portuguese, and Russian. Added a direct link to the original PageRank paper."
+        }
+      },
+      "limitations": [
+        "This was an AI review, not native-speaker proofreading or specialist peer review. Idiom, terminology preferences, and educational level should still be checked by native-language editors.",
+        "The full production-theme Hugo build was stopped after it reached approximately 5.4 GB of memory without completing. Structural checks, internal-link checks, and Python syntax parsing passed; production rendering remains unverified.",
+        "No deployment or live-site/post-publication verification was performed."
+      ]
+    },
+    "post/basics-of-graph-theory/index.de.md": {
+      "source": "post/basics-of-graph-theory/index.md",
+      "sourceHash": "ae614b4be3a00527f9bcbaa5b91a16ecb1fefdde4c8d175661b3d595a48b6b1c",
+      "translationHash": "f1fe3fee29081da684530982114ed0972ea0e40f08bba69fdd99cc38a1471a8b",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Reviewed the full graph-theory article and its localized versions for terminology, definitions, algorithm assumptions, examples, code, and internal references. Corrected cycle/path wording, directed connectivity, simple-graph conventions, zero-weight adjacency-matrix representation, BFS traversal scope, Kruskal connectedness, Ford–Fulkerson termination conditions, maximum versus stable matching, PageRank formulation and scope, interpretation limits for centrality, and claims about GNN deployment. Repaired dead internal links in Arabic, German, French, Japanese, Spanish, Portuguese, and Russian pages where detected.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the article sections and examples across Japanese and all 12 translated pages; clarified conditions and scope for graph traversal, connectivity, spanning trees, flow, matching, PageRank, centrality, and GNN claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Aligned localized graph, walk/path/cycle, weak/strong connectivity, matching, spanning forest, residual network, PageRank, centrality, and GNN terminology; noted that cycle conventions vary by source."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked G=(V,E), adjacency-matrix interpretation and zero-weight distinction, BFS unweighted shortest paths, Dijkstra non-negative-weight condition, Kruskal connectedness, maximum-flow algorithm caveat, and the PageRank stationary-distribution description."
+        },
+        "code": {
+          "status": "checked",
+          "note": "All 13 pages contain the same four fenced blocks (two Mermaid diagrams and two Python examples). Both Python snippets in each locale parse successfully with Python AST; BFS reachability scope and Dijkstra weight precondition are stated."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked internal article links against existing content bundle slugs and locale/default pages. Repaired the malformed Arabic path links and dead sorting/prompt-engineering links detected in Japanese, German, French, Spanish, Portuguese, and Russian. Added a direct link to the original PageRank paper."
+        }
+      },
+      "limitations": [
+        "This was an AI review, not native-speaker proofreading or specialist peer review. Idiom, terminology preferences, and educational level should still be checked by native-language editors.",
+        "The full production-theme Hugo build was stopped after it reached approximately 5.4 GB of memory without completing. Structural checks, internal-link checks, and Python syntax parsing passed; production rendering remains unverified.",
+        "No deployment or live-site/post-publication verification was performed."
+      ]
+    },
+    "post/basics-of-graph-theory/index.es.md": {
+      "source": "post/basics-of-graph-theory/index.md",
+      "sourceHash": "ae614b4be3a00527f9bcbaa5b91a16ecb1fefdde4c8d175661b3d595a48b6b1c",
+      "translationHash": "2bc8cc69f9cb35b4e0d932018500d0eef1765f9104423c2d6cb3ce1c238fbbe4",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Reviewed the full graph-theory article and its localized versions for terminology, definitions, algorithm assumptions, examples, code, and internal references. Corrected cycle/path wording, directed connectivity, simple-graph conventions, zero-weight adjacency-matrix representation, BFS traversal scope, Kruskal connectedness, Ford–Fulkerson termination conditions, maximum versus stable matching, PageRank formulation and scope, interpretation limits for centrality, and claims about GNN deployment. Repaired dead internal links in Arabic, German, French, Japanese, Spanish, Portuguese, and Russian pages where detected.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the article sections and examples across Japanese and all 12 translated pages; clarified conditions and scope for graph traversal, connectivity, spanning trees, flow, matching, PageRank, centrality, and GNN claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Aligned localized graph, walk/path/cycle, weak/strong connectivity, matching, spanning forest, residual network, PageRank, centrality, and GNN terminology; noted that cycle conventions vary by source."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked G=(V,E), adjacency-matrix interpretation and zero-weight distinction, BFS unweighted shortest paths, Dijkstra non-negative-weight condition, Kruskal connectedness, maximum-flow algorithm caveat, and the PageRank stationary-distribution description."
+        },
+        "code": {
+          "status": "checked",
+          "note": "All 13 pages contain the same four fenced blocks (two Mermaid diagrams and two Python examples). Both Python snippets in each locale parse successfully with Python AST; BFS reachability scope and Dijkstra weight precondition are stated."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked internal article links against existing content bundle slugs and locale/default pages. Repaired the malformed Arabic path links and dead sorting/prompt-engineering links detected in Japanese, German, French, Spanish, Portuguese, and Russian. Added a direct link to the original PageRank paper."
+        }
+      },
+      "limitations": [
+        "This was an AI review, not native-speaker proofreading or specialist peer review. Idiom, terminology preferences, and educational level should still be checked by native-language editors.",
+        "The full production-theme Hugo build was stopped after it reached approximately 5.4 GB of memory without completing. Structural checks, internal-link checks, and Python syntax parsing passed; production rendering remains unverified.",
+        "No deployment or live-site/post-publication verification was performed."
+      ]
+    },
+    "post/basics-of-graph-theory/index.fr.md": {
+      "source": "post/basics-of-graph-theory/index.md",
+      "sourceHash": "ae614b4be3a00527f9bcbaa5b91a16ecb1fefdde4c8d175661b3d595a48b6b1c",
+      "translationHash": "e667232a8ea52e7c874b829e57add6160f843bb931cccfe2ca4c09068c30864e",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Reviewed the full graph-theory article and its localized versions for terminology, definitions, algorithm assumptions, examples, code, and internal references. Corrected cycle/path wording, directed connectivity, simple-graph conventions, zero-weight adjacency-matrix representation, BFS traversal scope, Kruskal connectedness, Ford–Fulkerson termination conditions, maximum versus stable matching, PageRank formulation and scope, interpretation limits for centrality, and claims about GNN deployment. Repaired dead internal links in Arabic, German, French, Japanese, Spanish, Portuguese, and Russian pages where detected.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the article sections and examples across Japanese and all 12 translated pages; clarified conditions and scope for graph traversal, connectivity, spanning trees, flow, matching, PageRank, centrality, and GNN claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Aligned localized graph, walk/path/cycle, weak/strong connectivity, matching, spanning forest, residual network, PageRank, centrality, and GNN terminology; noted that cycle conventions vary by source."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked G=(V,E), adjacency-matrix interpretation and zero-weight distinction, BFS unweighted shortest paths, Dijkstra non-negative-weight condition, Kruskal connectedness, maximum-flow algorithm caveat, and the PageRank stationary-distribution description."
+        },
+        "code": {
+          "status": "checked",
+          "note": "All 13 pages contain the same four fenced blocks (two Mermaid diagrams and two Python examples). Both Python snippets in each locale parse successfully with Python AST; BFS reachability scope and Dijkstra weight precondition are stated."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked internal article links against existing content bundle slugs and locale/default pages. Repaired the malformed Arabic path links and dead sorting/prompt-engineering links detected in Japanese, German, French, Spanish, Portuguese, and Russian. Added a direct link to the original PageRank paper."
+        }
+      },
+      "limitations": [
+        "This was an AI review, not native-speaker proofreading or specialist peer review. Idiom, terminology preferences, and educational level should still be checked by native-language editors.",
+        "The full production-theme Hugo build was stopped after it reached approximately 5.4 GB of memory without completing. Structural checks, internal-link checks, and Python syntax parsing passed; production rendering remains unverified.",
+        "No deployment or live-site/post-publication verification was performed."
+      ]
+    },
+    "post/basics-of-graph-theory/index.hi.md": {
+      "source": "post/basics-of-graph-theory/index.md",
+      "sourceHash": "ae614b4be3a00527f9bcbaa5b91a16ecb1fefdde4c8d175661b3d595a48b6b1c",
+      "translationHash": "dca98b3ffda3de37964955d9cb4f140245dbdd1ae8af878ca4717728daf682bb",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Reviewed the full graph-theory article and its localized versions for terminology, definitions, algorithm assumptions, examples, code, and internal references. Corrected cycle/path wording, directed connectivity, simple-graph conventions, zero-weight adjacency-matrix representation, BFS traversal scope, Kruskal connectedness, Ford–Fulkerson termination conditions, maximum versus stable matching, PageRank formulation and scope, interpretation limits for centrality, and claims about GNN deployment. Repaired dead internal links in Arabic, German, French, Japanese, Spanish, Portuguese, and Russian pages where detected.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the article sections and examples across Japanese and all 12 translated pages; clarified conditions and scope for graph traversal, connectivity, spanning trees, flow, matching, PageRank, centrality, and GNN claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Aligned localized graph, walk/path/cycle, weak/strong connectivity, matching, spanning forest, residual network, PageRank, centrality, and GNN terminology; noted that cycle conventions vary by source."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked G=(V,E), adjacency-matrix interpretation and zero-weight distinction, BFS unweighted shortest paths, Dijkstra non-negative-weight condition, Kruskal connectedness, maximum-flow algorithm caveat, and the PageRank stationary-distribution description."
+        },
+        "code": {
+          "status": "checked",
+          "note": "All 13 pages contain the same four fenced blocks (two Mermaid diagrams and two Python examples). Both Python snippets in each locale parse successfully with Python AST; BFS reachability scope and Dijkstra weight precondition are stated."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked internal article links against existing content bundle slugs and locale/default pages. Repaired the malformed Arabic path links and dead sorting/prompt-engineering links detected in Japanese, German, French, Spanish, Portuguese, and Russian. Added a direct link to the original PageRank paper."
+        }
+      },
+      "limitations": [
+        "This was an AI review, not native-speaker proofreading or specialist peer review. Idiom, terminology preferences, and educational level should still be checked by native-language editors.",
+        "The full production-theme Hugo build was stopped after it reached approximately 5.4 GB of memory without completing. Structural checks, internal-link checks, and Python syntax parsing passed; production rendering remains unverified.",
+        "No deployment or live-site/post-publication verification was performed."
+      ]
+    },
+    "post/basics-of-graph-theory/index.id.md": {
+      "source": "post/basics-of-graph-theory/index.md",
+      "sourceHash": "ae614b4be3a00527f9bcbaa5b91a16ecb1fefdde4c8d175661b3d595a48b6b1c",
+      "translationHash": "9e77615040a76aebc0603d3a9c3d036489ba9f624d629bbf20145bd97f096af7",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Reviewed the full graph-theory article and its localized versions for terminology, definitions, algorithm assumptions, examples, code, and internal references. Corrected cycle/path wording, directed connectivity, simple-graph conventions, zero-weight adjacency-matrix representation, BFS traversal scope, Kruskal connectedness, Ford–Fulkerson termination conditions, maximum versus stable matching, PageRank formulation and scope, interpretation limits for centrality, and claims about GNN deployment. Repaired dead internal links in Arabic, German, French, Japanese, Spanish, Portuguese, and Russian pages where detected.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the article sections and examples across Japanese and all 12 translated pages; clarified conditions and scope for graph traversal, connectivity, spanning trees, flow, matching, PageRank, centrality, and GNN claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Aligned localized graph, walk/path/cycle, weak/strong connectivity, matching, spanning forest, residual network, PageRank, centrality, and GNN terminology; noted that cycle conventions vary by source."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked G=(V,E), adjacency-matrix interpretation and zero-weight distinction, BFS unweighted shortest paths, Dijkstra non-negative-weight condition, Kruskal connectedness, maximum-flow algorithm caveat, and the PageRank stationary-distribution description."
+        },
+        "code": {
+          "status": "checked",
+          "note": "All 13 pages contain the same four fenced blocks (two Mermaid diagrams and two Python examples). Both Python snippets in each locale parse successfully with Python AST; BFS reachability scope and Dijkstra weight precondition are stated."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked internal article links against existing content bundle slugs and locale/default pages. Repaired the malformed Arabic path links and dead sorting/prompt-engineering links detected in Japanese, German, French, Spanish, Portuguese, and Russian. Added a direct link to the original PageRank paper."
+        }
+      },
+      "limitations": [
+        "This was an AI review, not native-speaker proofreading or specialist peer review. Idiom, terminology preferences, and educational level should still be checked by native-language editors.",
+        "The full production-theme Hugo build was stopped after it reached approximately 5.4 GB of memory without completing. Structural checks, internal-link checks, and Python syntax parsing passed; production rendering remains unverified.",
+        "No deployment or live-site/post-publication verification was performed."
+      ]
+    },
+    "post/basics-of-graph-theory/index.ko.md": {
+      "source": "post/basics-of-graph-theory/index.md",
+      "sourceHash": "ae614b4be3a00527f9bcbaa5b91a16ecb1fefdde4c8d175661b3d595a48b6b1c",
+      "translationHash": "810a83d9198abe12357192b97c3f0adbff6bf7ce20444ff55f4e25ed174c5aae",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Reviewed the full graph-theory article and its localized versions for terminology, definitions, algorithm assumptions, examples, code, and internal references. Corrected cycle/path wording, directed connectivity, simple-graph conventions, zero-weight adjacency-matrix representation, BFS traversal scope, Kruskal connectedness, Ford–Fulkerson termination conditions, maximum versus stable matching, PageRank formulation and scope, interpretation limits for centrality, and claims about GNN deployment. Repaired dead internal links in Arabic, German, French, Japanese, Spanish, Portuguese, and Russian pages where detected.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the article sections and examples across Japanese and all 12 translated pages; clarified conditions and scope for graph traversal, connectivity, spanning trees, flow, matching, PageRank, centrality, and GNN claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Aligned localized graph, walk/path/cycle, weak/strong connectivity, matching, spanning forest, residual network, PageRank, centrality, and GNN terminology; noted that cycle conventions vary by source."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked G=(V,E), adjacency-matrix interpretation and zero-weight distinction, BFS unweighted shortest paths, Dijkstra non-negative-weight condition, Kruskal connectedness, maximum-flow algorithm caveat, and the PageRank stationary-distribution description."
+        },
+        "code": {
+          "status": "checked",
+          "note": "All 13 pages contain the same four fenced blocks (two Mermaid diagrams and two Python examples). Both Python snippets in each locale parse successfully with Python AST; BFS reachability scope and Dijkstra weight precondition are stated."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked internal article links against existing content bundle slugs and locale/default pages. Repaired the malformed Arabic path links and dead sorting/prompt-engineering links detected in Japanese, German, French, Spanish, Portuguese, and Russian. Added a direct link to the original PageRank paper."
+        }
+      },
+      "limitations": [
+        "This was an AI review, not native-speaker proofreading or specialist peer review. Idiom, terminology preferences, and educational level should still be checked by native-language editors.",
+        "The full production-theme Hugo build was stopped after it reached approximately 5.4 GB of memory without completing. Structural checks, internal-link checks, and Python syntax parsing passed; production rendering remains unverified.",
+        "No deployment or live-site/post-publication verification was performed."
+      ]
+    },
+    "post/basics-of-graph-theory/index.pt.md": {
+      "source": "post/basics-of-graph-theory/index.md",
+      "sourceHash": "ae614b4be3a00527f9bcbaa5b91a16ecb1fefdde4c8d175661b3d595a48b6b1c",
+      "translationHash": "1feba0f60e866fd0bf8b4fbb209cc054e8a510cdf1cd6393404ee00547974235",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Reviewed the full graph-theory article and its localized versions for terminology, definitions, algorithm assumptions, examples, code, and internal references. Corrected cycle/path wording, directed connectivity, simple-graph conventions, zero-weight adjacency-matrix representation, BFS traversal scope, Kruskal connectedness, Ford–Fulkerson termination conditions, maximum versus stable matching, PageRank formulation and scope, interpretation limits for centrality, and claims about GNN deployment. Repaired dead internal links in Arabic, German, French, Japanese, Spanish, Portuguese, and Russian pages where detected.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the article sections and examples across Japanese and all 12 translated pages; clarified conditions and scope for graph traversal, connectivity, spanning trees, flow, matching, PageRank, centrality, and GNN claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Aligned localized graph, walk/path/cycle, weak/strong connectivity, matching, spanning forest, residual network, PageRank, centrality, and GNN terminology; noted that cycle conventions vary by source."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked G=(V,E), adjacency-matrix interpretation and zero-weight distinction, BFS unweighted shortest paths, Dijkstra non-negative-weight condition, Kruskal connectedness, maximum-flow algorithm caveat, and the PageRank stationary-distribution description."
+        },
+        "code": {
+          "status": "checked",
+          "note": "All 13 pages contain the same four fenced blocks (two Mermaid diagrams and two Python examples). Both Python snippets in each locale parse successfully with Python AST; BFS reachability scope and Dijkstra weight precondition are stated."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked internal article links against existing content bundle slugs and locale/default pages. Repaired the malformed Arabic path links and dead sorting/prompt-engineering links detected in Japanese, German, French, Spanish, Portuguese, and Russian. Added a direct link to the original PageRank paper."
+        }
+      },
+      "limitations": [
+        "This was an AI review, not native-speaker proofreading or specialist peer review. Idiom, terminology preferences, and educational level should still be checked by native-language editors.",
+        "The full production-theme Hugo build was stopped after it reached approximately 5.4 GB of memory without completing. Structural checks, internal-link checks, and Python syntax parsing passed; production rendering remains unverified.",
+        "No deployment or live-site/post-publication verification was performed."
+      ]
+    },
+    "post/basics-of-graph-theory/index.ru.md": {
+      "source": "post/basics-of-graph-theory/index.md",
+      "sourceHash": "ae614b4be3a00527f9bcbaa5b91a16ecb1fefdde4c8d175661b3d595a48b6b1c",
+      "translationHash": "813521b7dab6a2eebec71d874c00a9e6a938500200ae12e761a1364b32b52e4a",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Reviewed the full graph-theory article and its localized versions for terminology, definitions, algorithm assumptions, examples, code, and internal references. Corrected cycle/path wording, directed connectivity, simple-graph conventions, zero-weight adjacency-matrix representation, BFS traversal scope, Kruskal connectedness, Ford–Fulkerson termination conditions, maximum versus stable matching, PageRank formulation and scope, interpretation limits for centrality, and claims about GNN deployment. Repaired dead internal links in Arabic, German, French, Japanese, Spanish, Portuguese, and Russian pages where detected.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the article sections and examples across Japanese and all 12 translated pages; clarified conditions and scope for graph traversal, connectivity, spanning trees, flow, matching, PageRank, centrality, and GNN claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Aligned localized graph, walk/path/cycle, weak/strong connectivity, matching, spanning forest, residual network, PageRank, centrality, and GNN terminology; noted that cycle conventions vary by source."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked G=(V,E), adjacency-matrix interpretation and zero-weight distinction, BFS unweighted shortest paths, Dijkstra non-negative-weight condition, Kruskal connectedness, maximum-flow algorithm caveat, and the PageRank stationary-distribution description."
+        },
+        "code": {
+          "status": "checked",
+          "note": "All 13 pages contain the same four fenced blocks (two Mermaid diagrams and two Python examples). Both Python snippets in each locale parse successfully with Python AST; BFS reachability scope and Dijkstra weight precondition are stated."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked internal article links against existing content bundle slugs and locale/default pages. Repaired the malformed Arabic path links and dead sorting/prompt-engineering links detected in Japanese, German, French, Spanish, Portuguese, and Russian. Added a direct link to the original PageRank paper."
+        }
+      },
+      "limitations": [
+        "This was an AI review, not native-speaker proofreading or specialist peer review. Idiom, terminology preferences, and educational level should still be checked by native-language editors.",
+        "The full production-theme Hugo build was stopped after it reached approximately 5.4 GB of memory without completing. Structural checks, internal-link checks, and Python syntax parsing passed; production rendering remains unverified.",
+        "No deployment or live-site/post-publication verification was performed."
+      ]
+    },
+    "post/basics-of-graph-theory/index.zh-cn.md": {
+      "source": "post/basics-of-graph-theory/index.md",
+      "sourceHash": "ae614b4be3a00527f9bcbaa5b91a16ecb1fefdde4c8d175661b3d595a48b6b1c",
+      "translationHash": "479ec984479bd16d176a17e921e319272cb87ec181bb64e81589c02478527c34",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Reviewed the full graph-theory article and its localized versions for terminology, definitions, algorithm assumptions, examples, code, and internal references. Corrected cycle/path wording, directed connectivity, simple-graph conventions, zero-weight adjacency-matrix representation, BFS traversal scope, Kruskal connectedness, Ford–Fulkerson termination conditions, maximum versus stable matching, PageRank formulation and scope, interpretation limits for centrality, and claims about GNN deployment. Repaired dead internal links in Arabic, German, French, Japanese, Spanish, Portuguese, and Russian pages where detected.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the article sections and examples across Japanese and all 12 translated pages; clarified conditions and scope for graph traversal, connectivity, spanning trees, flow, matching, PageRank, centrality, and GNN claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Aligned localized graph, walk/path/cycle, weak/strong connectivity, matching, spanning forest, residual network, PageRank, centrality, and GNN terminology; noted that cycle conventions vary by source."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked G=(V,E), adjacency-matrix interpretation and zero-weight distinction, BFS unweighted shortest paths, Dijkstra non-negative-weight condition, Kruskal connectedness, maximum-flow algorithm caveat, and the PageRank stationary-distribution description."
+        },
+        "code": {
+          "status": "checked",
+          "note": "All 13 pages contain the same four fenced blocks (two Mermaid diagrams and two Python examples). Both Python snippets in each locale parse successfully with Python AST; BFS reachability scope and Dijkstra weight precondition are stated."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked internal article links against existing content bundle slugs and locale/default pages. Repaired the malformed Arabic path links and dead sorting/prompt-engineering links detected in Japanese, German, French, Spanish, Portuguese, and Russian. Added a direct link to the original PageRank paper."
+        }
+      },
+      "limitations": [
+        "This was an AI review, not native-speaker proofreading or specialist peer review. Idiom, terminology preferences, and educational level should still be checked by native-language editors.",
+        "The full production-theme Hugo build was stopped after it reached approximately 5.4 GB of memory without completing. Structural checks, internal-link checks, and Python syntax parsing passed; production rendering remains unverified.",
+        "No deployment or live-site/post-publication verification was performed."
+      ]
+    },
+    "post/basics-of-graph-theory/index.zh-tw.md": {
+      "source": "post/basics-of-graph-theory/index.md",
+      "sourceHash": "ae614b4be3a00527f9bcbaa5b91a16ecb1fefdde4c8d175661b3d595a48b6b1c",
+      "translationHash": "0ac459d88e49960cac996abbebc3178a8d742c7e9d5a76cb0534ff0d9c9a8783",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Reviewed the full graph-theory article and its localized versions for terminology, definitions, algorithm assumptions, examples, code, and internal references. Corrected cycle/path wording, directed connectivity, simple-graph conventions, zero-weight adjacency-matrix representation, BFS traversal scope, Kruskal connectedness, Ford–Fulkerson termination conditions, maximum versus stable matching, PageRank formulation and scope, interpretation limits for centrality, and claims about GNN deployment. Repaired dead internal links in Arabic, German, French, Japanese, Spanish, Portuguese, and Russian pages where detected.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the article sections and examples across Japanese and all 12 translated pages; clarified conditions and scope for graph traversal, connectivity, spanning trees, flow, matching, PageRank, centrality, and GNN claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Aligned localized graph, walk/path/cycle, weak/strong connectivity, matching, spanning forest, residual network, PageRank, centrality, and GNN terminology; noted that cycle conventions vary by source."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked G=(V,E), adjacency-matrix interpretation and zero-weight distinction, BFS unweighted shortest paths, Dijkstra non-negative-weight condition, Kruskal connectedness, maximum-flow algorithm caveat, and the PageRank stationary-distribution description."
+        },
+        "code": {
+          "status": "checked",
+          "note": "All 13 pages contain the same four fenced blocks (two Mermaid diagrams and two Python examples). Both Python snippets in each locale parse successfully with Python AST; BFS reachability scope and Dijkstra weight precondition are stated."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked internal article links against existing content bundle slugs and locale/default pages. Repaired the malformed Arabic path links and dead sorting/prompt-engineering links detected in Japanese, German, French, Spanish, Portuguese, and Russian. Added a direct link to the original PageRank paper."
+        }
+      },
+      "limitations": [
+        "This was an AI review, not native-speaker proofreading or specialist peer review. Idiom, terminology preferences, and educational level should still be checked by native-language editors.",
+        "The full production-theme Hugo build was stopped after it reached approximately 5.4 GB of memory without completing. Structural checks, internal-link checks, and Python syntax parsing passed; production rendering remains unverified.",
+        "No deployment or live-site/post-publication verification was performed."
+      ]
+    }
+  },
+  "sources": [
+    {
+      "title": "Brin and Page, The Anatomy of a Large-Scale Hypertextual Web Search Engine (1998)",
+      "url": "https://courses.cs.duke.edu/common/compsci092/papers/google/pagerank.pdf"
+    },
+    {
+      "title": "MIT, Some Graph Theory lecture notes",
+      "url": "https://math.mit.edu/~djk/18.310/Lecture-Notes/some_graph_theory_2007.html"
+    },
+    {
+      "title": "University of Washington, Gale–Shapley Proof",
+      "url": "https://courses.cs.washington.edu/courses/cse417/25au/readings/gs_proof.html"
+    }
+  ]
+}

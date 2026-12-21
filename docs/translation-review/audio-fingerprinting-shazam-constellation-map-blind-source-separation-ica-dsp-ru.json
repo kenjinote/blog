@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/audio-fingerprinting-shazam-constellation-map-blind-source-separation-ica-dsp/index.ru.md": {
+      "source": "post/audio-fingerprinting-shazam-constellation-map-blind-source-separation-ica-dsp/index.ja.md",
+      "sourceHash": "b8d33d4f10136948b6a6e9619ae5fd85d0ebdb64e17c4da29dc40fe3669a6ed5",
+      "translationHash": "7b1937282b927c849712ca33f757f1647deee0151f2e34424198e50617126b8a",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Reviewed and restored the Russian article against Japanese across all chapters. Removed a duplicate Shazam flow diagram, aligned the diagram count, restored the full outline and implementation, and qualified claims about correlation cost, STFT resolution, robustness, matching guarantees, ICA and perfect separation.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete article section by section: acoustic matching, STFT, constellation peaks, pair hashing, inverted-index offset voting, BSS, PCA, ICA/FastICA, convolutional mixtures and current fingerprint approaches. Restored omitted material and bounded unsupported guarantees."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Russian usage for STFT, time-frequency resolution, constellation map, anchor-target pairs, fan-out, inverted index, temporal offset, whitening, kurtosis, negentropy, FastICA, FD-ICA, permutation ambiguity and modern neural audio fingerprints."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 32 displayed equations and inline variables with the Japanese article, including normalized correlation cost, STFT/uncertainty, peak selection, target zones and packed hashes, time-offset invariance/voting, PCA covariance and whitening, ICA contrasts, FastICA updates and frequency-domain mixtures. Formula notation and explanatory qualifications were checked."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Restored the complete Python implementation. Static executable Python AST matches the Japanese implementation after excluding docstrings. Code was not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams, the matching-flow depiction and comparison table; removed the duplicate flow diagram. No body Markdown hyperlinks are present in either version."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native Russian editor proofread the prose.",
+        "Technical and historical claims were checked against the Japanese source but not independently fact-checked against external primary sources.",
+        "Python was compared statically but not executed; demonstration output was not verified.",
+        "No deployment or post-publication verification was performed."
+      ]
+    }
+  }
+}

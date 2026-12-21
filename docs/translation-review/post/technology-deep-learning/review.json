@@ -1,0 +1,449 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/technology-deep-learning/index.ar.md": {
+      "source": "post/technology-deep-learning/index.md",
+      "sourceHash": "f472421026939a39fe15a7c77eaa80cd7fcb4e4d1727cb3fb9f73cb7dad86557",
+      "translationHash": "7119020b1d947ae9a8c6a0ab7a516b314ed695869ae44d0e8d199d4a47bc98c7",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。従来手法でも特徴を学習できること、逆伝播と最適化の違い、検証とテスト、過学習を明示。GPUとモデルの歴史を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版で入力層、隠れ層、重み、活性化、損失、勾配、逆伝播、CNN、再帰型ネットワーク、Transformerを照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "ŷ=wx、L=(ŷ−y)²/2、dL/dw=(ŷ−y)xを確認。x=2,y=1,w=0,η=0.1で勾配−2、更新後w=0.2、L=0.18をPythonで再計算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaidの順伝播、損失、逆伝播、更新の循環を本文と照合し、Edgeで13版の図を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "1986年の逆伝播論文、AlexNet、Transformer、最適化の資料と13言語のNVIDIA・LLM関連記事を確認。30 URLがHTTPS HEADで200。"
+        }
+      },
+      "summary": "特徴学習の説明を修正し、逆伝播と重み更新を区別。過学習と評価を補足し、勾配降下の数値例と研究資料を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を確認し、英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。公開CDNの動作、全サイトビルド、公開、公開後確認は未確認。",
+        "学習例は単一変数の計算。実際の画像モデルの学習と性能評価は未実施。"
+      ]
+    },
+    "post/technology-deep-learning/index.de.md": {
+      "source": "post/technology-deep-learning/index.md",
+      "sourceHash": "f472421026939a39fe15a7c77eaa80cd7fcb4e4d1727cb3fb9f73cb7dad86557",
+      "translationHash": "99ec080647e5cea3b4b3abbd7ff012d9a237caa964b256640cf8ee0dfd754237",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。従来手法でも特徴を学習できること、逆伝播と最適化の違い、検証とテスト、過学習を明示。GPUとモデルの歴史を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版で入力層、隠れ層、重み、活性化、損失、勾配、逆伝播、CNN、再帰型ネットワーク、Transformerを照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "ŷ=wx、L=(ŷ−y)²/2、dL/dw=(ŷ−y)xを確認。x=2,y=1,w=0,η=0.1で勾配−2、更新後w=0.2、L=0.18をPythonで再計算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaidの順伝播、損失、逆伝播、更新の循環を本文と照合し、Edgeで13版の図を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "1986年の逆伝播論文、AlexNet、Transformer、最適化の資料と13言語のNVIDIA・LLM関連記事を確認。30 URLがHTTPS HEADで200。"
+        }
+      },
+      "summary": "特徴学習の説明を修正し、逆伝播と重み更新を区別。過学習と評価を補足し、勾配降下の数値例と研究資料を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を確認し、英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。公開CDNの動作、全サイトビルド、公開、公開後確認は未確認。",
+        "学習例は単一変数の計算。実際の画像モデルの学習と性能評価は未実施。"
+      ]
+    },
+    "post/technology-deep-learning/index.en.md": {
+      "source": "post/technology-deep-learning/index.md",
+      "sourceHash": "f472421026939a39fe15a7c77eaa80cd7fcb4e4d1727cb3fb9f73cb7dad86557",
+      "translationHash": "69f7883af21d13c11f3a82d8aa772749115d37285df3bbec394cb0c00d2e28c2",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。従来手法でも特徴を学習できること、逆伝播と最適化の違い、検証とテスト、過学習を明示。GPUとモデルの歴史を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版で入力層、隠れ層、重み、活性化、損失、勾配、逆伝播、CNN、再帰型ネットワーク、Transformerを照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "ŷ=wx、L=(ŷ−y)²/2、dL/dw=(ŷ−y)xを確認。x=2,y=1,w=0,η=0.1で勾配−2、更新後w=0.2、L=0.18をPythonで再計算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaidの順伝播、損失、逆伝播、更新の循環を本文と照合し、Edgeで13版の図を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "1986年の逆伝播論文、AlexNet、Transformer、最適化の資料と13言語のNVIDIA・LLM関連記事を確認。30 URLがHTTPS HEADで200。"
+        }
+      },
+      "summary": "特徴学習の説明を修正し、逆伝播と重み更新を区別。過学習と評価を補足し、勾配降下の数値例と研究資料を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を確認し、英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。公開CDNの動作、全サイトビルド、公開、公開後確認は未確認。",
+        "学習例は単一変数の計算。実際の画像モデルの学習と性能評価は未実施。"
+      ]
+    },
+    "post/technology-deep-learning/index.es.md": {
+      "source": "post/technology-deep-learning/index.md",
+      "sourceHash": "f472421026939a39fe15a7c77eaa80cd7fcb4e4d1727cb3fb9f73cb7dad86557",
+      "translationHash": "db17ecbcd814ea8ed42b780609ec32eb9703b312ccfc02a0e8973a33016bf71d",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。従来手法でも特徴を学習できること、逆伝播と最適化の違い、検証とテスト、過学習を明示。GPUとモデルの歴史を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版で入力層、隠れ層、重み、活性化、損失、勾配、逆伝播、CNN、再帰型ネットワーク、Transformerを照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "ŷ=wx、L=(ŷ−y)²/2、dL/dw=(ŷ−y)xを確認。x=2,y=1,w=0,η=0.1で勾配−2、更新後w=0.2、L=0.18をPythonで再計算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaidの順伝播、損失、逆伝播、更新の循環を本文と照合し、Edgeで13版の図を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "1986年の逆伝播論文、AlexNet、Transformer、最適化の資料と13言語のNVIDIA・LLM関連記事を確認。30 URLがHTTPS HEADで200。"
+        }
+      },
+      "summary": "特徴学習の説明を修正し、逆伝播と重み更新を区別。過学習と評価を補足し、勾配降下の数値例と研究資料を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を確認し、英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。公開CDNの動作、全サイトビルド、公開、公開後確認は未確認。",
+        "学習例は単一変数の計算。実際の画像モデルの学習と性能評価は未実施。"
+      ]
+    },
+    "post/technology-deep-learning/index.fr.md": {
+      "source": "post/technology-deep-learning/index.md",
+      "sourceHash": "f472421026939a39fe15a7c77eaa80cd7fcb4e4d1727cb3fb9f73cb7dad86557",
+      "translationHash": "4b33ea6566060837a7d18c0ae7975972381832c506076fc7aebd0e505a1979d6",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。従来手法でも特徴を学習できること、逆伝播と最適化の違い、検証とテスト、過学習を明示。GPUとモデルの歴史を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版で入力層、隠れ層、重み、活性化、損失、勾配、逆伝播、CNN、再帰型ネットワーク、Transformerを照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "ŷ=wx、L=(ŷ−y)²/2、dL/dw=(ŷ−y)xを確認。x=2,y=1,w=0,η=0.1で勾配−2、更新後w=0.2、L=0.18をPythonで再計算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaidの順伝播、損失、逆伝播、更新の循環を本文と照合し、Edgeで13版の図を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "1986年の逆伝播論文、AlexNet、Transformer、最適化の資料と13言語のNVIDIA・LLM関連記事を確認。30 URLがHTTPS HEADで200。"
+        }
+      },
+      "summary": "特徴学習の説明を修正し、逆伝播と重み更新を区別。過学習と評価を補足し、勾配降下の数値例と研究資料を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を確認し、英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。公開CDNの動作、全サイトビルド、公開、公開後確認は未確認。",
+        "学習例は単一変数の計算。実際の画像モデルの学習と性能評価は未実施。"
+      ]
+    },
+    "post/technology-deep-learning/index.hi.md": {
+      "source": "post/technology-deep-learning/index.md",
+      "sourceHash": "f472421026939a39fe15a7c77eaa80cd7fcb4e4d1727cb3fb9f73cb7dad86557",
+      "translationHash": "9b088dba0f99f4b34f5e82316a3888a3b4b0026b8eddbf9c1fa708f635b200e8",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。従来手法でも特徴を学習できること、逆伝播と最適化の違い、検証とテスト、過学習を明示。GPUとモデルの歴史を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版で入力層、隠れ層、重み、活性化、損失、勾配、逆伝播、CNN、再帰型ネットワーク、Transformerを照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "ŷ=wx、L=(ŷ−y)²/2、dL/dw=(ŷ−y)xを確認。x=2,y=1,w=0,η=0.1で勾配−2、更新後w=0.2、L=0.18をPythonで再計算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaidの順伝播、損失、逆伝播、更新の循環を本文と照合し、Edgeで13版の図を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "1986年の逆伝播論文、AlexNet、Transformer、最適化の資料と13言語のNVIDIA・LLM関連記事を確認。30 URLがHTTPS HEADで200。"
+        }
+      },
+      "summary": "特徴学習の説明を修正し、逆伝播と重み更新を区別。過学習と評価を補足し、勾配降下の数値例と研究資料を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を確認し、英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。公開CDNの動作、全サイトビルド、公開、公開後確認は未確認。",
+        "学習例は単一変数の計算。実際の画像モデルの学習と性能評価は未実施。"
+      ]
+    },
+    "post/technology-deep-learning/index.id.md": {
+      "source": "post/technology-deep-learning/index.md",
+      "sourceHash": "f472421026939a39fe15a7c77eaa80cd7fcb4e4d1727cb3fb9f73cb7dad86557",
+      "translationHash": "ec5da4f47b19b97190cda7ab035a19ba794adbbd20f6a3b1162dbd1d28fd2385",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。従来手法でも特徴を学習できること、逆伝播と最適化の違い、検証とテスト、過学習を明示。GPUとモデルの歴史を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版で入力層、隠れ層、重み、活性化、損失、勾配、逆伝播、CNN、再帰型ネットワーク、Transformerを照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "ŷ=wx、L=(ŷ−y)²/2、dL/dw=(ŷ−y)xを確認。x=2,y=1,w=0,η=0.1で勾配−2、更新後w=0.2、L=0.18をPythonで再計算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaidの順伝播、損失、逆伝播、更新の循環を本文と照合し、Edgeで13版の図を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "1986年の逆伝播論文、AlexNet、Transformer、最適化の資料と13言語のNVIDIA・LLM関連記事を確認。30 URLがHTTPS HEADで200。"
+        }
+      },
+      "summary": "特徴学習の説明を修正し、逆伝播と重み更新を区別。過学習と評価を補足し、勾配降下の数値例と研究資料を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を確認し、英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。公開CDNの動作、全サイトビルド、公開、公開後確認は未確認。",
+        "学習例は単一変数の計算。実際の画像モデルの学習と性能評価は未実施。"
+      ]
+    },
+    "post/technology-deep-learning/index.ko.md": {
+      "source": "post/technology-deep-learning/index.md",
+      "sourceHash": "f472421026939a39fe15a7c77eaa80cd7fcb4e4d1727cb3fb9f73cb7dad86557",
+      "translationHash": "0b6a8af67520a3f43a006773d972d11c5b5c4ad4adb10d820f87f41f1a816709",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。従来手法でも特徴を学習できること、逆伝播と最適化の違い、検証とテスト、過学習を明示。GPUとモデルの歴史を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版で入力層、隠れ層、重み、活性化、損失、勾配、逆伝播、CNN、再帰型ネットワーク、Transformerを照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "ŷ=wx、L=(ŷ−y)²/2、dL/dw=(ŷ−y)xを確認。x=2,y=1,w=0,η=0.1で勾配−2、更新後w=0.2、L=0.18をPythonで再計算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaidの順伝播、損失、逆伝播、更新の循環を本文と照合し、Edgeで13版の図を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "1986年の逆伝播論文、AlexNet、Transformer、最適化の資料と13言語のNVIDIA・LLM関連記事を確認。30 URLがHTTPS HEADで200。"
+        }
+      },
+      "summary": "特徴学習の説明を修正し、逆伝播と重み更新を区別。過学習と評価を補足し、勾配降下の数値例と研究資料を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を確認し、英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。公開CDNの動作、全サイトビルド、公開、公開後確認は未確認。",
+        "学習例は単一変数の計算。実際の画像モデルの学習と性能評価は未実施。"
+      ]
+    },
+    "post/technology-deep-learning/index.pt.md": {
+      "source": "post/technology-deep-learning/index.md",
+      "sourceHash": "f472421026939a39fe15a7c77eaa80cd7fcb4e4d1727cb3fb9f73cb7dad86557",
+      "translationHash": "9e6ae0fdac2dae4766f9a9b5202ef9f57da710f52241c75b6463c944179dcc6a",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。従来手法でも特徴を学習できること、逆伝播と最適化の違い、検証とテスト、過学習を明示。GPUとモデルの歴史を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版で入力層、隠れ層、重み、活性化、損失、勾配、逆伝播、CNN、再帰型ネットワーク、Transformerを照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "ŷ=wx、L=(ŷ−y)²/2、dL/dw=(ŷ−y)xを確認。x=2,y=1,w=0,η=0.1で勾配−2、更新後w=0.2、L=0.18をPythonで再計算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaidの順伝播、損失、逆伝播、更新の循環を本文と照合し、Edgeで13版の図を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "1986年の逆伝播論文、AlexNet、Transformer、最適化の資料と13言語のNVIDIA・LLM関連記事を確認。30 URLがHTTPS HEADで200。"
+        }
+      },
+      "summary": "特徴学習の説明を修正し、逆伝播と重み更新を区別。過学習と評価を補足し、勾配降下の数値例と研究資料を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を確認し、英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。公開CDNの動作、全サイトビルド、公開、公開後確認は未確認。",
+        "学習例は単一変数の計算。実際の画像モデルの学習と性能評価は未実施。"
+      ]
+    },
+    "post/technology-deep-learning/index.ru.md": {
+      "source": "post/technology-deep-learning/index.md",
+      "sourceHash": "f472421026939a39fe15a7c77eaa80cd7fcb4e4d1727cb3fb9f73cb7dad86557",
+      "translationHash": "2fdaed223091a4924af64376282c4ff4fd72e4bd15cb21433f2b84ebd317e02c",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。従来手法でも特徴を学習できること、逆伝播と最適化の違い、検証とテスト、過学習を明示。GPUとモデルの歴史を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版で入力層、隠れ層、重み、活性化、損失、勾配、逆伝播、CNN、再帰型ネットワーク、Transformerを照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "ŷ=wx、L=(ŷ−y)²/2、dL/dw=(ŷ−y)xを確認。x=2,y=1,w=0,η=0.1で勾配−2、更新後w=0.2、L=0.18をPythonで再計算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaidの順伝播、損失、逆伝播、更新の循環を本文と照合し、Edgeで13版の図を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "1986年の逆伝播論文、AlexNet、Transformer、最適化の資料と13言語のNVIDIA・LLM関連記事を確認。30 URLがHTTPS HEADで200。"
+        }
+      },
+      "summary": "特徴学習の説明を修正し、逆伝播と重み更新を区別。過学習と評価を補足し、勾配降下の数値例と研究資料を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を確認し、英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。公開CDNの動作、全サイトビルド、公開、公開後確認は未確認。",
+        "学習例は単一変数の計算。実際の画像モデルの学習と性能評価は未実施。"
+      ]
+    },
+    "post/technology-deep-learning/index.zh-cn.md": {
+      "source": "post/technology-deep-learning/index.md",
+      "sourceHash": "f472421026939a39fe15a7c77eaa80cd7fcb4e4d1727cb3fb9f73cb7dad86557",
+      "translationHash": "381326c57db0d397342f981424b60075d731237ff6434e591e501bd4b53aa2ed",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。従来手法でも特徴を学習できること、逆伝播と最適化の違い、検証とテスト、過学習を明示。GPUとモデルの歴史を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版で入力層、隠れ層、重み、活性化、損失、勾配、逆伝播、CNN、再帰型ネットワーク、Transformerを照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "ŷ=wx、L=(ŷ−y)²/2、dL/dw=(ŷ−y)xを確認。x=2,y=1,w=0,η=0.1で勾配−2、更新後w=0.2、L=0.18をPythonで再計算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaidの順伝播、損失、逆伝播、更新の循環を本文と照合し、Edgeで13版の図を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "1986年の逆伝播論文、AlexNet、Transformer、最適化の資料と13言語のNVIDIA・LLM関連記事を確認。30 URLがHTTPS HEADで200。"
+        }
+      },
+      "summary": "特徴学習の説明を修正し、逆伝播と重み更新を区別。過学習と評価を補足し、勾配降下の数値例と研究資料を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を確認し、英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。公開CDNの動作、全サイトビルド、公開、公開後確認は未確認。",
+        "学習例は単一変数の計算。実際の画像モデルの学習と性能評価は未実施。"
+      ]
+    },
+    "post/technology-deep-learning/index.zh-tw.md": {
+      "source": "post/technology-deep-learning/index.md",
+      "sourceHash": "f472421026939a39fe15a7c77eaa80cd7fcb4e4d1727cb3fb9f73cb7dad86557",
+      "translationHash": "59eeac04c020c0a74d73ed37183b0ad15cf2164baa2644c71b1b2b1da1c00328",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。従来手法でも特徴を学習できること、逆伝播と最適化の違い、検証とテスト、過学習を明示。GPUとモデルの歴史を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版で入力層、隠れ層、重み、活性化、損失、勾配、逆伝播、CNN、再帰型ネットワーク、Transformerを照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "ŷ=wx、L=(ŷ−y)²/2、dL/dw=(ŷ−y)xを確認。x=2,y=1,w=0,η=0.1で勾配−2、更新後w=0.2、L=0.18をPythonで再計算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaidの順伝播、損失、逆伝播、更新の循環を本文と照合し、Edgeで13版の図を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "1986年の逆伝播論文、AlexNet、Transformer、最適化の資料と13言語のNVIDIA・LLM関連記事を確認。30 URLがHTTPS HEADで200。"
+        }
+      },
+      "summary": "特徴学習の説明を修正し、逆伝播と重み更新を区別。過学習と評価を補足し、勾配降下の数値例と研究資料を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を確認し、英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。公開CDNの動作、全サイトビルド、公開、公開後確認は未確認。",
+        "学習例は単一変数の計算。実際の画像モデルの学習と性能評価は未実施。"
+      ]
+    }
+  }
+}

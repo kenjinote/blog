@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-leslie-lamport/index.ko.md": {
+      "source": "post/biography-leslie-lamport/index.md",
+      "sourceHash": "6ee4f6b4fcebf393c93a8549dce6d9effc88f58b41df6e582d28db142b314f64",
+      "translationHash": "b05b44d5d6cdcd692a11dfcc8f7dfb1bd6d2b06ea89407fa89f1119cebb3a99c",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Korean edition and three diagrams with Japanese, including the chronology, protocol flow and BFT description; meaning is preserved."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked 논리적 시계, Happens-Before, 제안자/수락자/학습자, Quorum, Byzantine fault tolerance, LaTeX and TLA+ terms."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "N >= 3f + 1 is unchanged, and N and f retain the source’s meanings."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all three Mermaid diagrams; Korean labels and graph relationships correspond to the Japanese source."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The only Markdown target in both editions is the local portrait image Leslie_Lamport.jpg, which exists; no article hyperlinks appear."
+        }
+      },
+      "summary": "Reviewed the full Korean edition against Japanese; checked the bound, diagrams and image asset. No confirmed translation defect requiring an edit was found.",
+      "limitations": [
+        "AI-only review; no independent Korean native-speaker or distributed-systems specialist review.",
+        "Public rendering and external verification remain pending."
+      ]
+    }
+  }
+}

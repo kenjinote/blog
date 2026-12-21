@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/augmented-reality-ar-virtual-reality-vr/index.en.md": {
+      "source": "post/augmented-reality-ar-virtual-reality-vr/index.md",
+      "sourceHash": "3f631f2ad3e44059a72cf26855e767056368b4c8b79e8560cbe44aa4d3f93108",
+      "translationHash": "f537f596e807e42952be0bd21e2f42cdc229c3887f823d338f1301b5488b6473",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Reviewed the English translation against Japanese and corrected claims about stereo-rendering savings, motion-to-photon thresholds, ATW/ASW, LiDAR-assisted SLAM, foveal vision, GPU scaling, eye-tracking latency, VRS, and guaranteed visual-quality gains. Section structure and diagrams match.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the introduction, four technical sections, diagrams, and conclusion. Preserved binocular disparity, stereo rendering, latency and sickness, reprojection/frame synthesis, SLAM sensor fusion, and foveated rendering while qualifying implementation- and user-dependent effects."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked English terminology for binocular disparity, stereo rendering, Motion-to-Photon latency, vestibular system, ATW, ASW, SLAM, VI-SLAM, IMU, LiDAR, foveated rendering, eye tracking, and Variable Rate Shading."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "Neither source nor English article contains displayed equations or mathematical derivations; the numeric latency and performance statements were reviewed and qualified."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "Neither source nor English article contains executable code. Both Mermaid diagrams were checked under links."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared stereo-rendering and SLAM Mermaid diagrams; both preserve the source flow. Neither article body contains Markdown hyperlinks."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native English-language editor proofread the prose.",
+        "Hardware and vendor behavior were compared with the Japanese source but not independently verified against current primary documentation.",
+        "No deployment or post-publication verification was performed."
+      ]
+    }
+  }
+}

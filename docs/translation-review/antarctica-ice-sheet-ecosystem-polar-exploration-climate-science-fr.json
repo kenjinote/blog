@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/antarctica-ice-sheet-ecosystem-polar-exploration-climate-science/index.fr.md": {
+      "source": "post/antarctica-ice-sheet-ecosystem-polar-exploration-climate-science/index.ja.md",
+      "sourceHash": "ed08cf1a246b66542ca45190fd87a095ea7e2c74d13b90c85487c59a3300fd39",
+      "translationHash": "8396ada0b458f435ce456b814f4bd99ff2c8c88fc57c9d0366eb3b8eca5006f6",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "La version française a été entièrement révisée par rapport aux neuf sections japonaises. Les sections et données manquantes ont été complétées, les formules et schémas alignés et les scénarios incertains formulés avec prudence.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Comparaison des neuf sections et des 26 titres : structure des calottes, écoulement, MISI, Vostok, AABW, expéditions, carottes de glace, CDW/MICI et conclusion. Ajout des sections et détails absents de l’ancienne version ; les hypothèses MICI sont présentées comme débattues."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Vérification des termes EAIS/WAIS/APIS, loi de Glen, SIA, ligne d’échouage, MISI/MICI, glace d’accrétion, HSSW, AABW, CDW, VSMOW, cycles de Milankovitch et Traité sur l’Antarctique."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Comparaison des huit formules affichées avec le texte japonais et vérification des symboles, unités et valeurs : 52 m, 5,3 m, 40 MPa, 3 750 m, HSSW à −1,9 °C et plus de 34,7 PSU, densité AABW supérieure à 27,88 kg/m³, baisse régionale supérieure à 30 %, plages de CO₂ et durées EPICA/Dôme Fuji."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Vérification des sept diagrammes Mermaid : répartition des calottes, loi de Glen, rétroaction MISI, coupe de Vostok, formation AABW, comparaison des expéditions et processus des carottes de glace. Aucun code exécutable."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "La source japonaise et la version française ne comportent aucun lien Markdown."
+        }
+      },
+      "limitations": [
+        "Révision effectuée par Codex comme IA, sans relecture humaine par un éditeur francophone ou un glaciologue.",
+        "Les affirmations scientifiques et historiques ont été confrontées au texte japonais, sans vérification indépendante par des sources externes.",
+        "Le site n’a pas été publié ; sept autres langues de cet article et la file globale de révision restent à traiter."
+      ]
+    }
+  }
+}

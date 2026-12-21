@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/chatgpt-dots-openai-always-on-agents/index.en.md": {
+      "source": "post/chatgpt-dots-openai-always-on-agents/index.md",
+      "sourceHash": "8039414eccc11c35de7d2f1b6b6d89bcca5ff2ea1a63d2c0b68278bcfe2a3fec",
+      "translationHash": "f607ba30feff7894941ead05372951f1c69806f1ab7b2d6eec97a0eb91664aab",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the introduction and all eight chapters against Japanese. Corrected the absent heading for the four-platform comparison and moved the differentiators to 7.2; checked that the complete chapter and subsection structure matches the source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked product, architecture, plan, governance, use-case and competitor terms against the source, including GPT-6 Astra/Sol, Proactive Research, Decisions API, Human-in-the-Loop, ZDR and Agents API."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No mathematical derivations occur. Checked the source's prices, counts, dates, time windows, issue IDs, 4,000+ integrations, 30-day period and other quantitative examples for translation alignment; not source fact validation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all four translated Mermaid diagrams to the source by actors, nodes and flow; code examples, identifiers and fenced blocks were checked. Text inspected, not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Neither source nor translation contains Markdown links; no live URLs/routes were tested."
+        }
+      },
+      "summary": "AI-proofread the full English translation against the Japanese source and corrected the missing 7.1 comparison heading, aligning all eight chapters, 26 subsections and four diagrams.",
+      "limitations": [
+        "Reviewed by AI (Codex), not a native English editor; idiom and publication polish still need native-speaker review.",
+        "This checks translation alignment, not whether the Japanese article's product, pricing, availability, regulatory or forward-looking claims are true. Current official OpenAI information conflicts with some source claims: staged Plus access and activity-based Enterprise billing are described in https://help.openai.com/en/articles/20001530-getting-started-with-your-dot and https://openai.com/index/devday-2026-recap/. The source needs a separate fact-check.",
+        "Mermaid diagrams were text-inspected, not rendered. No site build, deployment or post-publication verification was performed."
+      ]
+    },
+    "post/chatgpt-dots-openai-always-on-agents/index.ar.md": {
+      "source": "post/chatgpt-dots-openai-always-on-agents/index.md",
+      "sourceHash": "8039414eccc11c35de7d2f1b6b6d89bcca5ff2ea1a63d2c0b68278bcfe2a3fec",
+      "translationHash": "d5bda7a707116c83c87691afe67f9593fb22bb66440a9637cc22d80c1b7a4f65",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Arabic article with the Japanese original across the introduction and all eight chapters and 26 subsections. Expanded previously abridged text to restore concepts/comparison, four architecture subsections, plan table and constraints, five business scenarios, governance, competitor table and conclusion; removed English-only details and restored source examples."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked ChatGPT dots, always-on agent, goal delegation, GPT-6 Astra/Sol, ChatGPT Space, Agents and Decisions APIs, cloud computer/browser, Proactive Research, Human-in-the-Loop, Custom Rules, ZDR, Codex Security Cloud and competitor names against Japanese."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No mathematical formula or derivation occurs; dollar signs denote prices. Compared prices, quantities, dates, times, issue IDs and analogies against Japanese; this is translation alignment, not validation of source facts."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code is present. Compared four Mermaid diagrams by concepts, labels, participants and flow. Text inspected, not rendered; Markdown fences are balanced."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Neither Japanese source nor Arabic translation contains Markdown hyperlinks. No live routes were tested."
+        }
+      },
+      "summary": "AI-proofread and expanded the full Arabic translation against the Japanese source, restoring all eight chapters, 26 subsections, four diagrams, detailed use cases and aligned numerical examples.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native Arabic editor; a native speaker should review register, dialect-neutral terminology and publication polish.",
+        "This was translation alignment, not independent fact-checking of the Japanese source. Current official OpenAI information conflicts with some source availability and pricing claims: staged Plus access and activity-based billing for eligible Enterprise workspaces are described in https://help.openai.com/en/articles/20001530-getting-started-with-your-dot and https://openai.com/index/devday-2026-recap/. The source's plan matrix and stated regulatory rationale remain fact-check items.",
+        "Mermaid diagrams were text-inspected, not rendered. No site build, deployment or post-publication verification was performed."
+      ]
+    },
+    "post/chatgpt-dots-openai-always-on-agents/index.de.md": {
+      "source": "post/chatgpt-dots-openai-always-on-agents/index.md",
+      "sourceHash": "8039414eccc11c35de7d2f1b6b6d89bcca5ff2ea1a63d2c0b68278bcfe2a3fec",
+      "translationHash": "a2fd93b53ed9d4e7f3061baee472e0150489031d13854aaca6dff834d6771de0",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the German article with the Japanese source throughout the introduction and all eight chapters and 26 subsections. Reorganized the initially abbreviated and misnumbered material, removing a duplicate governance section and aligning chapter order. Checked the three limits of chat, delegation, dots concept and Plus comparison, ecosystem, four technical areas, pricing/regulatory sections, all five use cases, governance, competitor comparison and conclusion."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked ChatGPT dots, Goal Delegation, Personal Coworker, GPT-6 Astra/Sol, Cloud Computer, Headless Browser, Proactive Research, Decisions API, ChatGPT Space, Agents API, Human-in-the-Loop, Custom Rules, ZDR, Private Intelligence and competitor names against Japanese. Preserved code identifiers jest.config.js, fix/ci-memory-leak, backend-core, 10-K/10-Q, issue IDs #342/#104, and product/API names."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No equations or mathematical derivations occur. Checked numeric translation alignment for Sept. 29, 2026, more than 100 competitors, 4,000+ integrations, $20 Plus, $100–$500 Pro, 30-day grace period, five competitors, 48-hour sprint window, 09:00 report, PR #342, task #104, 18-hour delay and the five-to-ten-person task force. This does not validate source facts."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the four Mermaid diagrams to the Japanese diagrams by purpose, actors, labels and flow; checked named repositories, filenames and branches. Markdown fences and bold delimiters are balanced. Diagrams were text-inspected, not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Neither source nor German translation contains Markdown hyperlinks. No live URLs or routes were tested."
+        }
+      },
+      "summary": "AI-proofread and expanded the German version against the complete Japanese source. Aligned all eight chapters, 26 subsections, four diagrams, five use cases, quantitative examples and technical terminology; corrected the earlier chapter misalignment and duplicate governance material.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native German editor; native-speaker review of idiom, register and publication polish remains advisable.",
+        "This was translation alignment, not independent fact-checking of the Japanese article. Some OpenAI product availability and pricing claims in the source conflict with current official information; the source requires a separate factual and legal review. See https://help.openai.com/en/articles/20001530-getting-started-with-your-dot and https://openai.com/index/devday-2026-recap/.",
+        "Mermaid diagrams were text-inspected, not rendered. No site build, deployment or post-publication verification was performed."
+      ]
+    },
+    "post/chatgpt-dots-openai-always-on-agents/index.es.md": {
+      "source": "post/chatgpt-dots-openai-always-on-agents/index.md",
+      "sourceHash": "8039414eccc11c35de7d2f1b6b6d89bcca5ff2ea1a63d2c0b68278bcfe2a3fec",
+      "translationHash": "b3c5faccfe822cf5d11ab8b2c3629f47b82b9e94361bde8b0c608e6572f4285b",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Spanish translation with the Japanese original across the introduction and all eight chapters and 26 subsections. Expanded and reordered the previously abridged text to restore the dots concept and comparisons, architecture, plans, five use cases, governance, competitor matrix and conclusion. Checked the source examples for the 100+ competitor research, the sprint report and blocker, source use cases, and the distinctions between claims and future projections."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked ChatGPT dots, Goal Delegation, Personal Coworker, GPT-6 Astra/Sol, ChatGPT Space, Agents API, Decisions API, Cloud Computer, Headless Browser, Proactive Research, Human-in-the-Loop, Custom Rules, ZDR, Private Inference, TEE and competitor/product names. Preserved `backend-core`, `jest.config.js`, `fix/ci-memory-leak`, 10-K/10-Q, PR #342 and task #104."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No equations or mathematical derivations occur. Compared date, 100+ competitors, thousands of Decisions API operations per second, 4,000+ integrations, $20 Plus, $100–$500 Pro, 30-day grace period, 24/365 operation, five competitors, 48-hour sprint window, 09:00 report, PR #342, task #104, 18-hour delay, and five-to-ten-person task force. This is translation alignment, not validation of source facts."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all four Mermaid diagrams with source by purpose, participants, labels and flow. Checked named code identifiers, repository and branch. Fenced blocks and bold delimiters are balanced. Diagrams were text-inspected, not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Neither source nor Spanish translation contains Markdown hyperlinks. No live URLs or routes were tested."
+        }
+      },
+      "summary": "AI-proofread and expanded the Spanish translation against the complete Japanese article, aligning all eight chapters, 26 subsections, four diagrams, five use cases, terminology, quantitative examples and code identifiers.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native Spanish editor; native-speaker review of idiom, register and publication polish remains advisable.",
+        "This was translation alignment, not fact-checking of the Japanese source. Some OpenAI product, pricing, availability and regulatory claims in the source conflict with current official information and need a separate factual/legal review. See https://help.openai.com/en/articles/20001530-getting-started-with-your-dot and https://openai.com/index/devday-2026-recap/.",
+        "Mermaid diagrams were text-inspected, not rendered. No site build, deployment or post-publication verification was performed."
+      ]
+    },
+    "post/chatgpt-dots-openai-always-on-agents/index.fr.md": {
+      "source": "post/chatgpt-dots-openai-always-on-agents/index.md",
+      "sourceHash": "8039414eccc11c35de7d2f1b6b6d89bcca5ff2ea1a63d2c0b68278bcfe2a3fec",
+      "translationHash": "716a815ff541f2a80479a86e656546656ca22c8a75b52830d75b93db7d5cd252",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full French text with the Japanese article across the introduction and all eight chapters and 26 subsections. Expanded the earlier abridged text and aligned the concepts, Plus comparison, technical architecture, pricing and constraints, five use cases, governance, competitor matrix and conclusion. Compared the sprint blocker and issue examples, travel and support scenarios, and source projections."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked ChatGPT dots, Goal Delegation, Personal Coworker, GPT-6 Astra/Sol, ChatGPT Space, Agents API, Decisions API, Cloud Computer, Headless Browser, Proactive Research, Human-in-the-Loop, Custom Rules, ZDR, Private Inference, TEE and competitor/product names. Preserved `backend-core`, `jest.config.js`, `fix/ci-memory-leak`, 10-K/10-Q, PR #342 and task #104."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No equations or derivations occur. Compared Sept. 29, 2026, 100+ competitors, thousands of Decisions API events per second, 4,000+ integrations, $20 Plus, $100–$500 Pro, 30-day grace period, 24/365 operation, five competitors, 48-hour sprint window, 09:00 reporting, PR #342, task #104, 18-hour delay and the five-to-ten-person analogy. This is translation alignment, not fact validation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared four Mermaid diagrams with the Japanese diagrams by intent, participants, labels and flow. Checked code identifiers, repository and branch. Markdown fences and bold delimiters are balanced. Diagrams were text-inspected, not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Neither source nor French translation contains Markdown hyperlinks. No live URLs or routes were tested."
+        }
+      },
+      "summary": "AI-proofread and expanded the French translation against the complete Japanese source, aligning all eight chapters, 26 subsections, four diagrams, five use cases, terminology, quantitative details and code identifiers.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native French editor; native-speaker review of idiom, register and publication polish remains advisable.",
+        "This was translation alignment, not fact-checking of the Japanese source. Some OpenAI product, pricing, availability and regulatory claims conflict with current official information and require a separate factual/legal review. See https://help.openai.com/en/articles/20001530-getting-started-with-your-dot and https://openai.com/index/devday-2026-recap/.",
+        "Mermaid diagrams were text-inspected, not rendered. No site build, deployment or post-publication verification was performed."
+      ]
+    },
+    "post/chatgpt-dots-openai-always-on-agents/index.zh-cn.md": {
+      "source": "post/chatgpt-dots-openai-always-on-agents/index.md",
+      "sourceHash": "8039414eccc11c35de7d2f1b6b6d89bcca5ff2ea1a63d2c0b68278bcfe2a3fec",
+      "translationHash": "ac5c0198324e89e797e6e07a936ac4ef1722556722bb55581e4d970d51152e2a",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Simplified Chinese article with the Japanese source across the introduction and all eight chapters and 26 subsections. Replaced an abbreviated and structurally incomplete draft; restored all major concepts, technical sections, pricing and regulatory discussion, five business scenarios, governance, comparison matrix and conclusion. Removed unsupported extra details from the prior draft (including a four-hour CI threshold and absolute immunity claim) and restored source details such as the 30-day grace period, 48-hour sprint window, Las Vegas trip and prompt-engineering discussion."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked ChatGPT dots, Goal Delegation, Personal Coworker, GPT-6 Astra/Sol, ChatGPT Space, Agents API, Decisions API, Cloud Computer, Headless Browser, Proactive Research, Human-in-the-Loop, Custom Rules, ZDR, Private Inference, TEE and competitor/product names. Preserved `backend-core`, `jest.config.js`, `fix/ci-memory-leak`, 10-K/10-Q, PR #342 and task #104."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No equations or derivations occur. Compared Sept. 29, 2026, 100+ competitors, thousands of Decisions API events per second, 4,000+ integrations, $20 Plus, $100–$500 Pro, 30-day grace period, 24/365 operation, five competitors, 48-hour sprint window, 09:00 reporting, PR #342, task #104, 18-hour delay, tens to hundreds of thousands/millions of tokens as stated, and the five-to-ten-person analogy. This is translation alignment, not source fact validation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all four Mermaid diagrams to the Japanese source by purpose, participants, labels and flow. Checked code identifiers, repository and branch. Fenced blocks and bold delimiters are balanced. Diagrams were text-inspected, not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Neither source nor Simplified Chinese translation contains Markdown hyperlinks. No live URLs or routes were tested."
+        }
+      },
+      "summary": "AI-proofread and expanded the Simplified Chinese translation against the complete Japanese article, aligning all eight chapters, 26 subsections, four diagrams, five use cases, terminology and source examples.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native Simplified Chinese editor; native-speaker review of idiom, register and publication polish remains advisable.",
+        "This was translation alignment, not fact-checking of the Japanese source. Some OpenAI product, pricing, availability and regulatory claims in the source conflict with current official information and need a separate factual/legal review. See https://help.openai.com/en/articles/20001530-getting-started-with-your-dot and https://openai.com/index/devday-2026-recap/.",
+        "Mermaid diagrams were text-inspected, not rendered. No site build, deployment or post-publication verification was performed."
+      ]
+    },
+    "post/chatgpt-dots-openai-always-on-agents/index.zh-tw.md": {
+      "source": "post/chatgpt-dots-openai-always-on-agents/index.md",
+      "sourceHash": "8039414eccc11c35de7d2f1b6b6d89bcca5ff2ea1a63d2c0b68278bcfe2a3fec",
+      "translationHash": "f0b24c8120d5cec66e05fdf8c9ffaba10d78c0d52245e342af5386a94a9ba327",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Produced the Taiwan Traditional Chinese version from the fully reviewed Simplified Chinese translation using OpenCC s2twp, then compared the complete article against Japanese by all eight chapters and 26 subsections, checking examples and removed prior-draft inventions. Confirmed the translated narrative, five scenarios and four diagrams preserve the revised Simplified Chinese meaning and Japanese source coverage."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Taiwan Traditional wording and key product terms including ChatGPT dots, Goal Delegation, GPT-6 Astra/Sol, Cloud Computer, Headless Browser, Proactive Research, Decisions API, Human-in-the-Loop, Custom Rules, ZDR, Private Inference and TEE. Preserved `backend-core`, `jest.config.js`, `fix/ci-memory-leak`, 10-K/10-Q, PR #342 and task #104."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No equations or derivations occur. Compared 2026-09-29, 100+ competitors, thousands of Decisions API events per second, 4,000+ integrations, $20 Plus, $100–$500 Pro, 30-day grace period, 24/365 operation, five competitors, 48-hour sprint window, 09:00 report, PR #342, task #104, 18-hour delay and five-to-ten-person analogy. This aligns the translation and does not validate source facts."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all four Mermaid diagrams by role, labels and flow; checked the six named identifiers and Markdown fences. Fences and bold delimiters are balanced. Diagrams were text-inspected, not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Neither Japanese source nor Taiwan Traditional Chinese translation contains Markdown hyperlinks. No live URLs/routes were tested."
+        }
+      },
+      "summary": "AI-reviewed the full Taiwan Traditional Chinese translation, based on the checked Simplified Chinese text, against the Japanese source; aligned all chapters, subsections, diagrams, examples, terminology and identifiers.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native Taiwan Traditional Chinese editor; a native editor should check wording, register and publication polish after the character/term conversion.",
+        "This is translation alignment, not fact-checking of the Japanese source. OpenAI product, pricing, availability and regulatory claims in the source conflict with current official information and require separate verification. See https://help.openai.com/en/articles/20001530-getting-started-with-your-dot and https://openai.com/index/devday-2026-recap/.",
+        "Mermaid diagrams were text-inspected, not rendered. No site build, deployment or post-publication verification was performed."
+      ]
+    },
+    "post/chatgpt-dots-openai-always-on-agents/index.pt.md": {
+      "source": "post/chatgpt-dots-openai-always-on-agents/index.md",
+      "sourceHash": "8039414eccc11c35de7d2f1b6b6d89bcca5ff2ea1a63d2c0b68278bcfe2a3fec",
+      "translationHash": "5dcb3e3f041ad966a30abf46a2c66facd6c789077dea732f6c28b0a9a3b6c6d8",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Portuguese translation against the Japanese original across the introduction and all eight chapters and 26 subsections. Replaced the short summary draft with full chapter coverage; restored the dots concept, comparisons, technical architecture, pricing and regional limitations, five detailed scenarios, governance, competitor matrix and conclusion. Checked the scenario-specific sprint, market, engineering, travel and customer-support examples."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked ChatGPT dots, Goal Delegation, Personal Coworker, GPT-6 Astra/Sol, ChatGPT Space, Agents API, Decisions API, Cloud Computer, Headless Browser, Proactive Research, Human-in-the-Loop, Custom Rules, ZDR, Private Inference, TEE and named competitors. Preserved `backend-core`, `jest.config.js`, `fix/ci-memory-leak`, 10-K/10-Q, PR #342 and task #104."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No equations or derivations occur. Compared 2026-09-29, 100+ competitors, thousands of Decisions API events per second, 4,000+ integrations, US$20 Plus, US$100–500 Pro, 30-day grace period, 24/365 operation, five competitors, 48-hour sprint window, 09:00 report, PR #342, task #104, 18-hour delay, hundreds of thousands to millions of tokens, 100% ZDR claim and five-to-ten-person analogy. This checks translation alignment, not factual accuracy."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared four Mermaid diagrams by purpose, actors, labels and flow, and checked code identifiers, repository and branch. Markdown fences and bold delimiters are balanced. Diagrams were text-inspected, not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Neither the Japanese source nor Portuguese translation contains Markdown hyperlinks. No live URLs or routes were tested."
+        }
+      },
+      "summary": "AI-proofread and expanded the Portuguese translation against the complete Japanese article, aligning all eight chapters, 26 subsections, four diagrams, five use cases, terminology and quantitative examples.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native Brazilian Portuguese editor; native-speaker review of idiom, regional usage and publication polish remains advisable.",
+        "This was translation alignment, not fact-checking of the Japanese source. Some OpenAI product, pricing, availability and regulatory claims conflict with current official information and require separate factual/legal review. See https://help.openai.com/en/articles/20001530-getting-started-with-your-dot and https://openai.com/index/devday-2026-recap/.",
+        "Mermaid diagrams were text-inspected, not rendered. No site build, deployment or post-publication verification was performed."
+      ]
+    },
+    "post/chatgpt-dots-openai-always-on-agents/index.hi.md": {
+      "source": "post/chatgpt-dots-openai-always-on-agents/index.md",
+      "sourceHash": "8039414eccc11c35de7d2f1b6b6d89bcca5ff2ea1a63d2c0b68278bcfe2a3fec",
+      "translationHash": "7836d126a2ae3a9089d35c318f1a266e831f812dc4a121b82d87c1bcf8bf9f85",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full Hindi text with the Japanese original across the introduction and all eight chapters and 26 subsections. Replaced the abbreviated draft and aligned concepts, comparison, technical architecture, plans/regional limitations, all five use cases, governance, competitors and conclusion. Checked the source-specific sprint, market, software, travel and customer-support examples."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked ChatGPT dots, Goal Delegation, Personal Coworker, GPT-6 Astra/Sol, ChatGPT Space, Agents API, Decisions API, Cloud Computer, Headless Browser, Proactive Research, Human-in-the-Loop, Custom Rules, ZDR, Private Inference, TEE and competitor names. Preserved `backend-core`, `jest.config.js`, `fix/ci-memory-leak`, 10-K/10-Q, PR #342 and task #104."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No formulas or derivations occur. Compared date, 100+ competitors, thousands of Decisions API events/sec, 4,000+ integrations, $20 Plus, $100–$500 Pro, 30-day grace period, 24/365 operation, five competitors, 48-hour sprint window, 09:00 report, PR #342, task #104, 18-hour delay, hundreds of thousands to millions of tokens, 100% ZDR claim and five-to-ten-person analogy. This is translation alignment, not factual validation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all four Mermaid diagrams with the source by purpose, roles, labels and flow; checked named code identifiers, repository and branch. Markdown fences and bold delimiters are balanced. Diagrams were text-inspected, not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Neither source nor Hindi translation contains Markdown hyperlinks. No live routes were tested."
+        }
+      },
+      "summary": "AI-proofread and expanded the Hindi translation against the complete Japanese article, aligning all eight chapters, 26 subsections, four diagrams, five use cases, terminology and quantitative examples.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native Hindi editor; a native Hindi editor should review idiom, register, technical terms and publication polish.",
+        "This was translation alignment, not fact-checking of the Japanese source. Some OpenAI product, pricing, availability and regulatory claims in the source conflict with current official information and require separate factual/legal review. See https://help.openai.com/en/articles/20001530-getting-started-with-your-dot and https://openai.com/index/devday-2026-recap/.",
+        "Mermaid diagrams were text-inspected, not rendered. No site build, deployment or post-publication verification was performed."
+      ]
+    },
+    "post/chatgpt-dots-openai-always-on-agents/index.id.md": {
+      "source": "post/chatgpt-dots-openai-always-on-agents/index.md",
+      "sourceHash": "8039414eccc11c35de7d2f1b6b6d89bcca5ff2ea1a63d2c0b68278bcfe2a3fec",
+      "translationHash": "c0df375cc7330ecef619a6e9b92cceea8602b1a387e803d0b33b15695d9bc149",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Indonesian translation with the Japanese original across the introduction and all eight chapters and 26 subsections. Replaced the abbreviated draft; restored the concepts, Plus comparison, architecture, pricing and regional limitations, five business scenarios, governance, competitor matrix and conclusion. Checked the source examples for sprint management, market monitoring, software issues, travel, and customer feedback."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked ChatGPT dots, Goal Delegation, Personal Coworker, GPT-6 Astra/Sol, ChatGPT Space, Agents API, Decisions API, Cloud Computer, Headless Browser, Proactive Research, Human-in-the-Loop, Custom Rules, ZDR, Private Inference, TEE and competitor names. Preserved `backend-core`, `jest.config.js`, `fix/ci-memory-leak`, 10-K/10-Q, PR #342 and task #104."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No equations or derivations occur. Compared 2026-09-29, 100+ competitors, thousands of Decisions API events/second, 4,000+ integrations, US$20 Plus, US$100–500 Pro, 30-day grace period, 24/365 operation, five competitors, 48-hour sprint window, 09:00 reporting, PR #342, task #104, 18-hour delay, hundreds of thousands to millions of tokens, 100% ZDR claim and five-to-ten-person analogy. This is translation alignment, not source fact validation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared four Mermaid diagrams with the source by purpose, actors, labels and flow; checked code identifiers, repository and branch. Markdown fences and bold delimiters are balanced. Diagrams were text-inspected, not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Neither source nor Indonesian translation contains Markdown hyperlinks. No live URLs or routes were tested."
+        }
+      },
+      "summary": "AI-proofread and expanded the Indonesian translation against the full Japanese source, aligning all chapters, subsections, four diagrams, five use cases, terminology and quantitative examples.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native Indonesian editor; native-speaker review of register, terminology and publication polish remains advisable.",
+        "This was translation alignment, not fact-checking of the Japanese source. Some OpenAI product, pricing, availability and regulatory claims conflict with current official information and require separate factual/legal review. See https://help.openai.com/en/articles/20001530-getting-started-with-your-dot and https://openai.com/index/devday-2026-recap/.",
+        "Mermaid diagrams were text-inspected, not rendered. No site build, deployment or post-publication verification was performed."
+      ]
+    },
+    "post/chatgpt-dots-openai-always-on-agents/index.ko.md": {
+      "source": "post/chatgpt-dots-openai-always-on-agents/index.md",
+      "sourceHash": "8039414eccc11c35de7d2f1b6b6d89bcca5ff2ea1a63d2c0b68278bcfe2a3fec",
+      "translationHash": "2caff1917452adee79a4eca84efef1f898712e772121974c13a4821e404e27e2",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full Korean translation with the Japanese article across the introduction and all eight chapters and 26 subsections. Replaced the previously abridged structure and restored the core concepts, architectural discussion, prices and regional limits, five use cases, governance, comparison and conclusion. Checked the issue-specific examples and removed the prior misaligned organization."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked ChatGPT dots, Goal Delegation, Personal Coworker, GPT-6 Astra/Sol, ChatGPT Space, Agents API, Decisions API, Cloud Computer, Headless Browser, Proactive Research, Human-in-the-Loop, Custom Rules, ZDR, Private Inference, TEE and competitor names. Preserved `backend-core`, `jest.config.js`, `fix/ci-memory-leak`, 10-K/10-Q, PR #342 and task #104."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No equations or derivations occur. Compared 2026-09-29, 100+ competitors, thousands of Decisions API events per second, 4,000+ integrations, $20 Plus, $100–$500 Pro, 30-day grace period, 24/365 operation, five competitors, 48-hour sprint window, 09:00 reporting, PR #342, task #104, 18-hour delay, hundreds of thousands to millions of tokens, 100% ZDR claim and five-to-ten-person analogy. This is translation alignment, not source fact validation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all four Mermaid diagrams by purpose, actors, labels and flow; checked identifiers, repository and branch. Markdown fences and bold delimiters are balanced. Diagrams were text-inspected, not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Neither the Japanese source nor Korean translation contains Markdown hyperlinks. No live URLs or routes were tested."
+        }
+      },
+      "summary": "AI-proofread and expanded the Korean translation against the complete Japanese article, aligning all chapters, subsections, four diagrams, five use cases, terminology and quantitative examples.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native Korean editor; native review of idiom, spacing, loanword conventions and publication polish remains advisable.",
+        "This was translation alignment, not fact-checking of the Japanese source. Some OpenAI product, pricing, availability and regulatory claims conflict with current official information and need a separate factual/legal review. See https://help.openai.com/en/articles/20001530-getting-started-with-your-dot and https://openai.com/index/devday-2026-recap/.",
+        "Mermaid diagrams were text-inspected, not rendered. No site build, deployment or post-publication verification was performed."
+      ]
+    },
+    "post/chatgpt-dots-openai-always-on-agents/index.ru.md": {
+      "source": "post/chatgpt-dots-openai-always-on-agents/index.md",
+      "sourceHash": "8039414eccc11c35de7d2f1b6b6d89bcca5ff2ea1a63d2c0b68278bcfe2a3fec",
+      "translationHash": "5e0cd39f67b8358724fc2e8c01b3d7dc290167795b1ec500d99519fe879a268e",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Russian translation to Japanese across the introduction and all eight chapters and 26 subsections. Replaced the abridged draft and restored the full structure, concepts, technical details, pricing and regional restrictions, five use cases, governance, competitor comparison and conclusion. Checked the sprint, market, engineering, travel and support examples."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked ChatGPT dots, Goal Delegation, Personal Coworker, GPT-6 Astra/Sol, ChatGPT Space, Agents API, Decisions API, Cloud Computer, Headless Browser, Proactive Research, Human-in-the-Loop, Custom Rules, ZDR, Private Inference, TEE and competitor names. Preserved `backend-core`, `jest.config.js`, `fix/ci-memory-leak`, 10-K/10-Q, PR #342 and task #104."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No equations or derivations occur. Compared 2026-09-29, 100+ competitors, thousands of Decisions API events/second, 4,000+ integrations, $20 Plus, $100–$500 Pro, 30-day grace period, 24/365 operation, five competitors, 48-hour sprint window, 09:00 reporting, PR #342, task #104, 18-hour delay, hundreds of thousands to millions of tokens, 100% ZDR claim and the five-to-ten-person analogy. This is translation alignment, not factual validation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all four Mermaid diagrams by purpose, actors, labels and flow; checked code identifiers, repository and branch. Markdown fences and bold delimiters are balanced. Diagrams were text-inspected, not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Neither the Japanese source nor the Russian translation contains Markdown hyperlinks. No live URLs or routes were tested."
+        }
+      },
+      "summary": "AI-proofread and expanded the Russian translation against the complete Japanese source, aligning all eight chapters, 26 subsections, four diagrams, five use cases, terminology and quantitative examples.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native Russian editor; native review of idiom, register, technical terminology and publication polish remains advisable.",
+        "This was translation alignment, not fact-checking of the Japanese source. Some OpenAI product, pricing, availability and regulatory claims conflict with current official information and require separate factual/legal review. See https://help.openai.com/en/articles/20001530-getting-started-with-your-dot and https://openai.com/index/devday-2026-recap/.",
+        "Mermaid diagrams were text-inspected, not rendered. No site build, deployment or post-publication verification was performed."
+      ]
+    }
+  }
+}

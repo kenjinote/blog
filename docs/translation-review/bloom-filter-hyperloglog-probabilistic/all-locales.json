@@ -1,0 +1,610 @@
+{
+  "version": 1,
+  "article": "post/bloom-filter-hyperloglog-probabilistic",
+  "checkedAt": "2026-11-27",
+  "reviewer": "Codex (AI)",
+  "reviewKind": "ai",
+  "sourceLocale": "ja",
+  "source": {
+    "path": "post/bloom-filter-hyperloglog-probabilistic/index.md",
+    "bytes": 16293,
+    "sha256": "0a8465e58cc912ee584aa1f6fdf5e46ae3d0fb7c3a9c459c6f8bc2402e412520",
+    "headings": 16,
+    "markdownLinks": 3,
+    "codeBlocks": 2,
+    "mathBlocks": 4,
+    "inlineMath": 43
+  },
+  "locales": {
+    "ar": {
+      "path": "post/bloom-filter-hyperloglog-probabilistic/index.ar.md",
+      "bytes": 19926,
+      "sha256": "c387c9a1f4740415a8610b3d20e261b26e30571b9810e03f525316068a581f6c",
+      "headings": 16,
+      "markdownLinks": 3,
+      "codeBlocks": 2,
+      "mathBlocks": 4,
+      "inlineMath": 44
+    },
+    "de": {
+      "path": "post/bloom-filter-hyperloglog-probabilistic/index.de.md",
+      "bytes": 15250,
+      "sha256": "6071980a94f6b343be9f3577eb1361a2f0c44c4e096ed2fc3d590274f25d36df",
+      "headings": 16,
+      "markdownLinks": 3,
+      "codeBlocks": 2,
+      "mathBlocks": 4,
+      "inlineMath": 44
+    },
+    "en": {
+      "path": "post/bloom-filter-hyperloglog-probabilistic/index.en.md",
+      "bytes": 13474,
+      "sha256": "33a111cb10fcaf1c33e3e2cad2abe39b6857312280cbcccd44e9a3fed5239420",
+      "headings": 16,
+      "markdownLinks": 3,
+      "codeBlocks": 2,
+      "mathBlocks": 4,
+      "inlineMath": 44
+    },
+    "es": {
+      "path": "post/bloom-filter-hyperloglog-probabilistic/index.es.md",
+      "bytes": 15207,
+      "sha256": "9eb408e8fb27be9463a9111d908c996555abd336e2082313cd8b01b83e7661c8",
+      "headings": 16,
+      "markdownLinks": 3,
+      "codeBlocks": 2,
+      "mathBlocks": 4,
+      "inlineMath": 44
+    },
+    "fr": {
+      "path": "post/bloom-filter-hyperloglog-probabilistic/index.fr.md",
+      "bytes": 16480,
+      "sha256": "e49e5d8feed02caf25ba9be3b6fd99e898e5848d0e2072ea240ee2f0a5e5960b",
+      "headings": 16,
+      "markdownLinks": 3,
+      "codeBlocks": 2,
+      "mathBlocks": 4,
+      "inlineMath": 44
+    },
+    "hi": {
+      "path": "post/bloom-filter-hyperloglog-probabilistic/index.hi.md",
+      "bytes": 29765,
+      "sha256": "a48152deca3681a238aa7adb9905da367df002bddf91240f56d83e275ad35cfc",
+      "headings": 16,
+      "markdownLinks": 3,
+      "codeBlocks": 2,
+      "mathBlocks": 4,
+      "inlineMath": 43
+    },
+    "id": {
+      "path": "post/bloom-filter-hyperloglog-probabilistic/index.id.md",
+      "bytes": 14264,
+      "sha256": "e91474c78fd9553511faf0125ad952178bbfbf74dd4865ba54f6cf7692324ac8",
+      "headings": 16,
+      "markdownLinks": 3,
+      "codeBlocks": 2,
+      "mathBlocks": 4,
+      "inlineMath": 44
+    },
+    "ko": {
+      "path": "post/bloom-filter-hyperloglog-probabilistic/index.ko.md",
+      "bytes": 15507,
+      "sha256": "ed0ba497b6ca635a4bc745b458dd7660c4f99170027d0a9ed71221860694b336",
+      "headings": 16,
+      "markdownLinks": 3,
+      "codeBlocks": 2,
+      "mathBlocks": 4,
+      "inlineMath": 44
+    },
+    "pt": {
+      "path": "post/bloom-filter-hyperloglog-probabilistic/index.pt.md",
+      "bytes": 15215,
+      "sha256": "f81ba4d236afd690900c513d634fa624b760e12a801a17105e07171337554fd9",
+      "headings": 16,
+      "markdownLinks": 3,
+      "codeBlocks": 2,
+      "mathBlocks": 4,
+      "inlineMath": 44
+    },
+    "ru": {
+      "path": "post/bloom-filter-hyperloglog-probabilistic/index.ru.md",
+      "bytes": 24464,
+      "sha256": "dac74a562f2b5c3cdbaca9e13e8d9f432d78c021fe0f12ec0ad1fa3899549fe9",
+      "headings": 16,
+      "markdownLinks": 3,
+      "codeBlocks": 2,
+      "mathBlocks": 4,
+      "inlineMath": 44
+    },
+    "zh-cn": {
+      "path": "post/bloom-filter-hyperloglog-probabilistic/index.zh-cn.md",
+      "bytes": 12455,
+      "sha256": "0a7739862b62f626e446cb6617f853cce9efabe93bb8f9b4e954adb7cf19639e",
+      "headings": 16,
+      "markdownLinks": 3,
+      "codeBlocks": 2,
+      "mathBlocks": 4,
+      "inlineMath": 44
+    },
+    "zh-tw": {
+      "path": "post/bloom-filter-hyperloglog-probabilistic/index.zh-tw.md",
+      "bytes": 12665,
+      "sha256": "44bec199a9b94bafe232339fdb14bb9b4c4ff41bf24370ae2cde742425743dad",
+      "headings": 16,
+      "markdownLinks": 3,
+      "codeBlocks": 2,
+      "mathBlocks": 4,
+      "inlineMath": 44
+    }
+  },
+  "reviews": {
+    "post/bloom-filter-hyperloglog-probabilistic/index.ar.md": {
+      "source": "post/bloom-filter-hyperloglog-probabilistic/index.md",
+      "sourceHash": "0a8465e58cc912ee584aa1f6fdf5e46ae3d0fb7c3a9c459c6f8bc2402e412520",
+      "translationHash": "c387c9a1f4740415a8610b3d20e261b26e30571b9810e03f525316068a581f6c",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と各翻訳全体を段落単位で照合し、Bloom FilterとHyperLogLogが許容する誤りの違い、適用範囲、キャッシュ・ストリーム処理の条件を修正・明確化した。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "membership/false positive/false negative、Bloom Filterの容量とハッシュ数、HyperLogLogのcardinality、bucket/register/rank、harmonic mean、standard error の訳語と定義を照合した。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "4つの表示数式と本文の式を照合。Bloom Filterの一様ハッシュ仮定と最適k、n=1億・p=0.01の値（958,505,837 bit、119.8 MB、k≈6.64）、HLLの調和平均推定式、1.04/√m、p=14時のrank上限51と6-bit格納を確認した。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードは含まれない。2つのMermaid図について、Bloom Filterの追加・照会とHLLのbucket/register更新フローが本文・用語と一致すること、コードフェンスとビルド出力を確認した。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "参考資料3件（Bloomの1970年原論文、FlajoletらのHLL論文、Redis公式HLL文書）を確認し、ステージング生成HTML各言語版にリンクが出力されることを確認した。記事内リンクはこの版に存在しない。"
+        }
+      },
+      "summary": "全体の意味と用語を照合し、確率モデル・ハッシュ列の順位・推定式・標準誤差・メモリ見積もりの誤解を生む記述を修正した。翻訳間の数式と図の内容をそろえた。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語の母語話者または確率データ構造の専門家による独立校閲は実施していない。",
+        "証跡は記載された原文・翻訳の2026-11-27時点のSHA-256に限定され、以後の編集には再確認が必要。",
+        "図はMermaid構文と意味を静的に確認した。統計実装の実行比較やRedis/Kafka/Flink等でのベンチマークは実施していない。",
+        "th（タイ語）版は存在しないため校閲対象外で、校閲済みとは記録しない。",
+        "記事だけを用いた本番設定のHugoビルドと多言語検査は成功した。サイト全体の最新ビルド、デプロイ、および公開後の実ページ確認は未実施。",
+        "数式はソースとHTMLの出力を確認したが、各言語の母語話者による最終的な読みやすさ確認が残る。"
+      ]
+    },
+    "post/bloom-filter-hyperloglog-probabilistic/index.de.md": {
+      "source": "post/bloom-filter-hyperloglog-probabilistic/index.md",
+      "sourceHash": "0a8465e58cc912ee584aa1f6fdf5e46ae3d0fb7c3a9c459c6f8bc2402e412520",
+      "translationHash": "6071980a94f6b343be9f3577eb1361a2f0c44c4e096ed2fc3d590274f25d36df",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と各翻訳全体を段落単位で照合し、Bloom FilterとHyperLogLogが許容する誤りの違い、適用範囲、キャッシュ・ストリーム処理の条件を修正・明確化した。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "membership/false positive/false negative、Bloom Filterの容量とハッシュ数、HyperLogLogのcardinality、bucket/register/rank、harmonic mean、standard error の訳語と定義を照合した。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "4つの表示数式と本文の式を照合。Bloom Filterの一様ハッシュ仮定と最適k、n=1億・p=0.01の値（958,505,837 bit、119.8 MB、k≈6.64）、HLLの調和平均推定式、1.04/√m、p=14時のrank上限51と6-bit格納を確認した。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードは含まれない。2つのMermaid図について、Bloom Filterの追加・照会とHLLのbucket/register更新フローが本文・用語と一致すること、コードフェンスとビルド出力を確認した。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "参考資料3件（Bloomの1970年原論文、FlajoletらのHLL論文、Redis公式HLL文書）を確認し、ステージング生成HTML各言語版にリンクが出力されることを確認した。記事内リンクはこの版に存在しない。"
+        }
+      },
+      "summary": "全体の意味と用語を照合し、確率モデル・ハッシュ列の順位・推定式・標準誤差・メモリ見積もりの誤解を生む記述を修正した。翻訳間の数式と図の内容をそろえた。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語の母語話者または確率データ構造の専門家による独立校閲は実施していない。",
+        "証跡は記載された原文・翻訳の2026-11-27時点のSHA-256に限定され、以後の編集には再確認が必要。",
+        "図はMermaid構文と意味を静的に確認した。統計実装の実行比較やRedis/Kafka/Flink等でのベンチマークは実施していない。",
+        "th（タイ語）版は存在しないため校閲対象外で、校閲済みとは記録しない。",
+        "記事だけを用いた本番設定のHugoビルドと多言語検査は成功した。サイト全体の最新ビルド、デプロイ、および公開後の実ページ確認は未実施。",
+        "数式はソースとHTMLの出力を確認したが、各言語の母語話者による最終的な読みやすさ確認が残る。"
+      ]
+    },
+    "post/bloom-filter-hyperloglog-probabilistic/index.en.md": {
+      "source": "post/bloom-filter-hyperloglog-probabilistic/index.md",
+      "sourceHash": "0a8465e58cc912ee584aa1f6fdf5e46ae3d0fb7c3a9c459c6f8bc2402e412520",
+      "translationHash": "33a111cb10fcaf1c33e3e2cad2abe39b6857312280cbcccd44e9a3fed5239420",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と各翻訳全体を段落単位で照合し、Bloom FilterとHyperLogLogが許容する誤りの違い、適用範囲、キャッシュ・ストリーム処理の条件を修正・明確化した。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "membership/false positive/false negative、Bloom Filterの容量とハッシュ数、HyperLogLogのcardinality、bucket/register/rank、harmonic mean、standard error の訳語と定義を照合した。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "4つの表示数式と本文の式を照合。Bloom Filterの一様ハッシュ仮定と最適k、n=1億・p=0.01の値（958,505,837 bit、119.8 MB、k≈6.64）、HLLの調和平均推定式、1.04/√m、p=14時のrank上限51と6-bit格納を確認した。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードは含まれない。2つのMermaid図について、Bloom Filterの追加・照会とHLLのbucket/register更新フローが本文・用語と一致すること、コードフェンスとビルド出力を確認した。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "参考資料3件（Bloomの1970年原論文、FlajoletらのHLL論文、Redis公式HLL文書）を確認し、ステージング生成HTML各言語版にリンクが出力されることを確認した。記事内リンクはこの版に存在しない。"
+        }
+      },
+      "summary": "全体の意味と用語を照合し、確率モデル・ハッシュ列の順位・推定式・標準誤差・メモリ見積もりの誤解を生む記述を修正した。翻訳間の数式と図の内容をそろえた。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語の母語話者または確率データ構造の専門家による独立校閲は実施していない。",
+        "証跡は記載された原文・翻訳の2026-11-27時点のSHA-256に限定され、以後の編集には再確認が必要。",
+        "図はMermaid構文と意味を静的に確認した。統計実装の実行比較やRedis/Kafka/Flink等でのベンチマークは実施していない。",
+        "th（タイ語）版は存在しないため校閲対象外で、校閲済みとは記録しない。",
+        "記事だけを用いた本番設定のHugoビルドと多言語検査は成功した。サイト全体の最新ビルド、デプロイ、および公開後の実ページ確認は未実施。",
+        "数式はソースとHTMLの出力を確認したが、各言語の母語話者による最終的な読みやすさ確認が残る。"
+      ]
+    },
+    "post/bloom-filter-hyperloglog-probabilistic/index.es.md": {
+      "source": "post/bloom-filter-hyperloglog-probabilistic/index.md",
+      "sourceHash": "0a8465e58cc912ee584aa1f6fdf5e46ae3d0fb7c3a9c459c6f8bc2402e412520",
+      "translationHash": "9eb408e8fb27be9463a9111d908c996555abd336e2082313cd8b01b83e7661c8",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と各翻訳全体を段落単位で照合し、Bloom FilterとHyperLogLogが許容する誤りの違い、適用範囲、キャッシュ・ストリーム処理の条件を修正・明確化した。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "membership/false positive/false negative、Bloom Filterの容量とハッシュ数、HyperLogLogのcardinality、bucket/register/rank、harmonic mean、standard error の訳語と定義を照合した。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "4つの表示数式と本文の式を照合。Bloom Filterの一様ハッシュ仮定と最適k、n=1億・p=0.01の値（958,505,837 bit、119.8 MB、k≈6.64）、HLLの調和平均推定式、1.04/√m、p=14時のrank上限51と6-bit格納を確認した。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードは含まれない。2つのMermaid図について、Bloom Filterの追加・照会とHLLのbucket/register更新フローが本文・用語と一致すること、コードフェンスとビルド出力を確認した。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "参考資料3件（Bloomの1970年原論文、FlajoletらのHLL論文、Redis公式HLL文書）を確認し、ステージング生成HTML各言語版にリンクが出力されることを確認した。記事内リンクはこの版に存在しない。"
+        }
+      },
+      "summary": "全体の意味と用語を照合し、確率モデル・ハッシュ列の順位・推定式・標準誤差・メモリ見積もりの誤解を生む記述を修正した。翻訳間の数式と図の内容をそろえた。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語の母語話者または確率データ構造の専門家による独立校閲は実施していない。",
+        "証跡は記載された原文・翻訳の2026-11-27時点のSHA-256に限定され、以後の編集には再確認が必要。",
+        "図はMermaid構文と意味を静的に確認した。統計実装の実行比較やRedis/Kafka/Flink等でのベンチマークは実施していない。",
+        "th（タイ語）版は存在しないため校閲対象外で、校閲済みとは記録しない。",
+        "記事だけを用いた本番設定のHugoビルドと多言語検査は成功した。サイト全体の最新ビルド、デプロイ、および公開後の実ページ確認は未実施。",
+        "数式はソースとHTMLの出力を確認したが、各言語の母語話者による最終的な読みやすさ確認が残る。"
+      ]
+    },
+    "post/bloom-filter-hyperloglog-probabilistic/index.fr.md": {
+      "source": "post/bloom-filter-hyperloglog-probabilistic/index.md",
+      "sourceHash": "0a8465e58cc912ee584aa1f6fdf5e46ae3d0fb7c3a9c459c6f8bc2402e412520",
+      "translationHash": "e49e5d8feed02caf25ba9be3b6fd99e898e5848d0e2072ea240ee2f0a5e5960b",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と各翻訳全体を段落単位で照合し、Bloom FilterとHyperLogLogが許容する誤りの違い、適用範囲、キャッシュ・ストリーム処理の条件を修正・明確化した。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "membership/false positive/false negative、Bloom Filterの容量とハッシュ数、HyperLogLogのcardinality、bucket/register/rank、harmonic mean、standard error の訳語と定義を照合した。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "4つの表示数式と本文の式を照合。Bloom Filterの一様ハッシュ仮定と最適k、n=1億・p=0.01の値（958,505,837 bit、119.8 MB、k≈6.64）、HLLの調和平均推定式、1.04/√m、p=14時のrank上限51と6-bit格納を確認した。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードは含まれない。2つのMermaid図について、Bloom Filterの追加・照会とHLLのbucket/register更新フローが本文・用語と一致すること、コードフェンスとビルド出力を確認した。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "参考資料3件（Bloomの1970年原論文、FlajoletらのHLL論文、Redis公式HLL文書）を確認し、ステージング生成HTML各言語版にリンクが出力されることを確認した。記事内リンクはこの版に存在しない。"
+        }
+      },
+      "summary": "全体の意味と用語を照合し、確率モデル・ハッシュ列の順位・推定式・標準誤差・メモリ見積もりの誤解を生む記述を修正した。翻訳間の数式と図の内容をそろえた。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語の母語話者または確率データ構造の専門家による独立校閲は実施していない。",
+        "証跡は記載された原文・翻訳の2026-11-27時点のSHA-256に限定され、以後の編集には再確認が必要。",
+        "図はMermaid構文と意味を静的に確認した。統計実装の実行比較やRedis/Kafka/Flink等でのベンチマークは実施していない。",
+        "th（タイ語）版は存在しないため校閲対象外で、校閲済みとは記録しない。",
+        "記事だけを用いた本番設定のHugoビルドと多言語検査は成功した。サイト全体の最新ビルド、デプロイ、および公開後の実ページ確認は未実施。",
+        "数式はソースとHTMLの出力を確認したが、各言語の母語話者による最終的な読みやすさ確認が残る。"
+      ]
+    },
+    "post/bloom-filter-hyperloglog-probabilistic/index.hi.md": {
+      "source": "post/bloom-filter-hyperloglog-probabilistic/index.md",
+      "sourceHash": "0a8465e58cc912ee584aa1f6fdf5e46ae3d0fb7c3a9c459c6f8bc2402e412520",
+      "translationHash": "a48152deca3681a238aa7adb9905da367df002bddf91240f56d83e275ad35cfc",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と各翻訳全体を段落単位で照合し、Bloom FilterとHyperLogLogが許容する誤りの違い、適用範囲、キャッシュ・ストリーム処理の条件を修正・明確化した。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "membership/false positive/false negative、Bloom Filterの容量とハッシュ数、HyperLogLogのcardinality、bucket/register/rank、harmonic mean、standard error の訳語と定義を照合した。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "4つの表示数式と本文の式を照合。Bloom Filterの一様ハッシュ仮定と最適k、n=1億・p=0.01の値（958,505,837 bit、119.8 MB、k≈6.64）、HLLの調和平均推定式、1.04/√m、p=14時のrank上限51と6-bit格納を確認した。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードは含まれない。2つのMermaid図について、Bloom Filterの追加・照会とHLLのbucket/register更新フローが本文・用語と一致すること、コードフェンスとビルド出力を確認した。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "参考資料3件（Bloomの1970年原論文、FlajoletらのHLL論文、Redis公式HLL文書）を確認し、ステージング生成HTML各言語版にリンクが出力されることを確認した。記事内リンクはこの版に存在しない。"
+        }
+      },
+      "summary": "全体の意味と用語を照合し、確率モデル・ハッシュ列の順位・推定式・標準誤差・メモリ見積もりの誤解を生む記述を修正した。翻訳間の数式と図の内容をそろえた。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語の母語話者または確率データ構造の専門家による独立校閲は実施していない。",
+        "証跡は記載された原文・翻訳の2026-11-27時点のSHA-256に限定され、以後の編集には再確認が必要。",
+        "図はMermaid構文と意味を静的に確認した。統計実装の実行比較やRedis/Kafka/Flink等でのベンチマークは実施していない。",
+        "th（タイ語）版は存在しないため校閲対象外で、校閲済みとは記録しない。",
+        "記事だけを用いた本番設定のHugoビルドと多言語検査は成功した。サイト全体の最新ビルド、デプロイ、および公開後の実ページ確認は未実施。",
+        "数式はソースとHTMLの出力を確認したが、各言語の母語話者による最終的な読みやすさ確認が残る。"
+      ]
+    },
+    "post/bloom-filter-hyperloglog-probabilistic/index.id.md": {
+      "source": "post/bloom-filter-hyperloglog-probabilistic/index.md",
+      "sourceHash": "0a8465e58cc912ee584aa1f6fdf5e46ae3d0fb7c3a9c459c6f8bc2402e412520",
+      "translationHash": "e91474c78fd9553511faf0125ad952178bbfbf74dd4865ba54f6cf7692324ac8",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と各翻訳全体を段落単位で照合し、Bloom FilterとHyperLogLogが許容する誤りの違い、適用範囲、キャッシュ・ストリーム処理の条件を修正・明確化した。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "membership/false positive/false negative、Bloom Filterの容量とハッシュ数、HyperLogLogのcardinality、bucket/register/rank、harmonic mean、standard error の訳語と定義を照合した。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "4つの表示数式と本文の式を照合。Bloom Filterの一様ハッシュ仮定と最適k、n=1億・p=0.01の値（958,505,837 bit、119.8 MB、k≈6.64）、HLLの調和平均推定式、1.04/√m、p=14時のrank上限51と6-bit格納を確認した。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードは含まれない。2つのMermaid図について、Bloom Filterの追加・照会とHLLのbucket/register更新フローが本文・用語と一致すること、コードフェンスとビルド出力を確認した。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "参考資料3件（Bloomの1970年原論文、FlajoletらのHLL論文、Redis公式HLL文書）を確認し、ステージング生成HTML各言語版にリンクが出力されることを確認した。記事内リンクはこの版に存在しない。"
+        }
+      },
+      "summary": "全体の意味と用語を照合し、確率モデル・ハッシュ列の順位・推定式・標準誤差・メモリ見積もりの誤解を生む記述を修正した。翻訳間の数式と図の内容をそろえた。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語の母語話者または確率データ構造の専門家による独立校閲は実施していない。",
+        "証跡は記載された原文・翻訳の2026-11-27時点のSHA-256に限定され、以後の編集には再確認が必要。",
+        "図はMermaid構文と意味を静的に確認した。統計実装の実行比較やRedis/Kafka/Flink等でのベンチマークは実施していない。",
+        "th（タイ語）版は存在しないため校閲対象外で、校閲済みとは記録しない。",
+        "記事だけを用いた本番設定のHugoビルドと多言語検査は成功した。サイト全体の最新ビルド、デプロイ、および公開後の実ページ確認は未実施。",
+        "数式はソースとHTMLの出力を確認したが、各言語の母語話者による最終的な読みやすさ確認が残る。"
+      ]
+    },
+    "post/bloom-filter-hyperloglog-probabilistic/index.ko.md": {
+      "source": "post/bloom-filter-hyperloglog-probabilistic/index.md",
+      "sourceHash": "0a8465e58cc912ee584aa1f6fdf5e46ae3d0fb7c3a9c459c6f8bc2402e412520",
+      "translationHash": "ed0ba497b6ca635a4bc745b458dd7660c4f99170027d0a9ed71221860694b336",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と各翻訳全体を段落単位で照合し、Bloom FilterとHyperLogLogが許容する誤りの違い、適用範囲、キャッシュ・ストリーム処理の条件を修正・明確化した。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "membership/false positive/false negative、Bloom Filterの容量とハッシュ数、HyperLogLogのcardinality、bucket/register/rank、harmonic mean、standard error の訳語と定義を照合した。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "4つの表示数式と本文の式を照合。Bloom Filterの一様ハッシュ仮定と最適k、n=1億・p=0.01の値（958,505,837 bit、119.8 MB、k≈6.64）、HLLの調和平均推定式、1.04/√m、p=14時のrank上限51と6-bit格納を確認した。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードは含まれない。2つのMermaid図について、Bloom Filterの追加・照会とHLLのbucket/register更新フローが本文・用語と一致すること、コードフェンスとビルド出力を確認した。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "参考資料3件（Bloomの1970年原論文、FlajoletらのHLL論文、Redis公式HLL文書）を確認し、ステージング生成HTML各言語版にリンクが出力されることを確認した。記事内リンクはこの版に存在しない。"
+        }
+      },
+      "summary": "全体の意味と用語を照合し、確率モデル・ハッシュ列の順位・推定式・標準誤差・メモリ見積もりの誤解を生む記述を修正した。翻訳間の数式と図の内容をそろえた。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語の母語話者または確率データ構造の専門家による独立校閲は実施していない。",
+        "証跡は記載された原文・翻訳の2026-11-27時点のSHA-256に限定され、以後の編集には再確認が必要。",
+        "図はMermaid構文と意味を静的に確認した。統計実装の実行比較やRedis/Kafka/Flink等でのベンチマークは実施していない。",
+        "th（タイ語）版は存在しないため校閲対象外で、校閲済みとは記録しない。",
+        "記事だけを用いた本番設定のHugoビルドと多言語検査は成功した。サイト全体の最新ビルド、デプロイ、および公開後の実ページ確認は未実施。",
+        "数式はソースとHTMLの出力を確認したが、各言語の母語話者による最終的な読みやすさ確認が残る。"
+      ]
+    },
+    "post/bloom-filter-hyperloglog-probabilistic/index.pt.md": {
+      "source": "post/bloom-filter-hyperloglog-probabilistic/index.md",
+      "sourceHash": "0a8465e58cc912ee584aa1f6fdf5e46ae3d0fb7c3a9c459c6f8bc2402e412520",
+      "translationHash": "f81ba4d236afd690900c513d634fa624b760e12a801a17105e07171337554fd9",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と各翻訳全体を段落単位で照合し、Bloom FilterとHyperLogLogが許容する誤りの違い、適用範囲、キャッシュ・ストリーム処理の条件を修正・明確化した。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "membership/false positive/false negative、Bloom Filterの容量とハッシュ数、HyperLogLogのcardinality、bucket/register/rank、harmonic mean、standard error の訳語と定義を照合した。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "4つの表示数式と本文の式を照合。Bloom Filterの一様ハッシュ仮定と最適k、n=1億・p=0.01の値（958,505,837 bit、119.8 MB、k≈6.64）、HLLの調和平均推定式、1.04/√m、p=14時のrank上限51と6-bit格納を確認した。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードは含まれない。2つのMermaid図について、Bloom Filterの追加・照会とHLLのbucket/register更新フローが本文・用語と一致すること、コードフェンスとビルド出力を確認した。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "参考資料3件（Bloomの1970年原論文、FlajoletらのHLL論文、Redis公式HLL文書）を確認し、ステージング生成HTML各言語版にリンクが出力されることを確認した。記事内リンクはこの版に存在しない。"
+        }
+      },
+      "summary": "全体の意味と用語を照合し、確率モデル・ハッシュ列の順位・推定式・標準誤差・メモリ見積もりの誤解を生む記述を修正した。翻訳間の数式と図の内容をそろえた。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語の母語話者または確率データ構造の専門家による独立校閲は実施していない。",
+        "証跡は記載された原文・翻訳の2026-11-27時点のSHA-256に限定され、以後の編集には再確認が必要。",
+        "図はMermaid構文と意味を静的に確認した。統計実装の実行比較やRedis/Kafka/Flink等でのベンチマークは実施していない。",
+        "th（タイ語）版は存在しないため校閲対象外で、校閲済みとは記録しない。",
+        "記事だけを用いた本番設定のHugoビルドと多言語検査は成功した。サイト全体の最新ビルド、デプロイ、および公開後の実ページ確認は未実施。",
+        "数式はソースとHTMLの出力を確認したが、各言語の母語話者による最終的な読みやすさ確認が残る。"
+      ]
+    },
+    "post/bloom-filter-hyperloglog-probabilistic/index.ru.md": {
+      "source": "post/bloom-filter-hyperloglog-probabilistic/index.md",
+      "sourceHash": "0a8465e58cc912ee584aa1f6fdf5e46ae3d0fb7c3a9c459c6f8bc2402e412520",
+      "translationHash": "dac74a562f2b5c3cdbaca9e13e8d9f432d78c021fe0f12ec0ad1fa3899549fe9",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と各翻訳全体を段落単位で照合し、Bloom FilterとHyperLogLogが許容する誤りの違い、適用範囲、キャッシュ・ストリーム処理の条件を修正・明確化した。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "membership/false positive/false negative、Bloom Filterの容量とハッシュ数、HyperLogLogのcardinality、bucket/register/rank、harmonic mean、standard error の訳語と定義を照合した。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "4つの表示数式と本文の式を照合。Bloom Filterの一様ハッシュ仮定と最適k、n=1億・p=0.01の値（958,505,837 bit、119.8 MB、k≈6.64）、HLLの調和平均推定式、1.04/√m、p=14時のrank上限51と6-bit格納を確認した。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードは含まれない。2つのMermaid図について、Bloom Filterの追加・照会とHLLのbucket/register更新フローが本文・用語と一致すること、コードフェンスとビルド出力を確認した。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "参考資料3件（Bloomの1970年原論文、FlajoletらのHLL論文、Redis公式HLL文書）を確認し、ステージング生成HTML各言語版にリンクが出力されることを確認した。記事内リンクはこの版に存在しない。"
+        }
+      },
+      "summary": "全体の意味と用語を照合し、確率モデル・ハッシュ列の順位・推定式・標準誤差・メモリ見積もりの誤解を生む記述を修正した。翻訳間の数式と図の内容をそろえた。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語の母語話者または確率データ構造の専門家による独立校閲は実施していない。",
+        "証跡は記載された原文・翻訳の2026-11-27時点のSHA-256に限定され、以後の編集には再確認が必要。",
+        "図はMermaid構文と意味を静的に確認した。統計実装の実行比較やRedis/Kafka/Flink等でのベンチマークは実施していない。",
+        "th（タイ語）版は存在しないため校閲対象外で、校閲済みとは記録しない。",
+        "記事だけを用いた本番設定のHugoビルドと多言語検査は成功した。サイト全体の最新ビルド、デプロイ、および公開後の実ページ確認は未実施。",
+        "数式はソースとHTMLの出力を確認したが、各言語の母語話者による最終的な読みやすさ確認が残る。"
+      ]
+    },
+    "post/bloom-filter-hyperloglog-probabilistic/index.zh-cn.md": {
+      "source": "post/bloom-filter-hyperloglog-probabilistic/index.md",
+      "sourceHash": "0a8465e58cc912ee584aa1f6fdf5e46ae3d0fb7c3a9c459c6f8bc2402e412520",
+      "translationHash": "0a7739862b62f626e446cb6617f853cce9efabe93bb8f9b4e954adb7cf19639e",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と各翻訳全体を段落単位で照合し、Bloom FilterとHyperLogLogが許容する誤りの違い、適用範囲、キャッシュ・ストリーム処理の条件を修正・明確化した。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "membership/false positive/false negative、Bloom Filterの容量とハッシュ数、HyperLogLogのcardinality、bucket/register/rank、harmonic mean、standard error の訳語と定義を照合した。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "4つの表示数式と本文の式を照合。Bloom Filterの一様ハッシュ仮定と最適k、n=1億・p=0.01の値（958,505,837 bit、119.8 MB、k≈6.64）、HLLの調和平均推定式、1.04/√m、p=14時のrank上限51と6-bit格納を確認した。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードは含まれない。2つのMermaid図について、Bloom Filterの追加・照会とHLLのbucket/register更新フローが本文・用語と一致すること、コードフェンスとビルド出力を確認した。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "参考資料3件（Bloomの1970年原論文、FlajoletらのHLL論文、Redis公式HLL文書）を確認し、ステージング生成HTML各言語版にリンクが出力されることを確認した。記事内リンクはこの版に存在しない。"
+        }
+      },
+      "summary": "全体の意味と用語を照合し、確率モデル・ハッシュ列の順位・推定式・標準誤差・メモリ見積もりの誤解を生む記述を修正した。翻訳間の数式と図の内容をそろえた。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語の母語話者または確率データ構造の専門家による独立校閲は実施していない。",
+        "証跡は記載された原文・翻訳の2026-11-27時点のSHA-256に限定され、以後の編集には再確認が必要。",
+        "図はMermaid構文と意味を静的に確認した。統計実装の実行比較やRedis/Kafka/Flink等でのベンチマークは実施していない。",
+        "th（タイ語）版は存在しないため校閲対象外で、校閲済みとは記録しない。",
+        "記事だけを用いた本番設定のHugoビルドと多言語検査は成功した。サイト全体の最新ビルド、デプロイ、および公開後の実ページ確認は未実施。",
+        "数式はソースとHTMLの出力を確認したが、各言語の母語話者による最終的な読みやすさ確認が残る。"
+      ]
+    },
+    "post/bloom-filter-hyperloglog-probabilistic/index.zh-tw.md": {
+      "source": "post/bloom-filter-hyperloglog-probabilistic/index.md",
+      "sourceHash": "0a8465e58cc912ee584aa1f6fdf5e46ae3d0fb7c3a9c459c6f8bc2402e412520",
+      "translationHash": "44bec199a9b94bafe232339fdb14bb9b4c4ff41bf24370ae2cde742425743dad",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と各翻訳全体を段落単位で照合し、Bloom FilterとHyperLogLogが許容する誤りの違い、適用範囲、キャッシュ・ストリーム処理の条件を修正・明確化した。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "membership/false positive/false negative、Bloom Filterの容量とハッシュ数、HyperLogLogのcardinality、bucket/register/rank、harmonic mean、standard error の訳語と定義を照合した。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "4つの表示数式と本文の式を照合。Bloom Filterの一様ハッシュ仮定と最適k、n=1億・p=0.01の値（958,505,837 bit、119.8 MB、k≈6.64）、HLLの調和平均推定式、1.04/√m、p=14時のrank上限51と6-bit格納を確認した。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードは含まれない。2つのMermaid図について、Bloom Filterの追加・照会とHLLのbucket/register更新フローが本文・用語と一致すること、コードフェンスとビルド出力を確認した。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "参考資料3件（Bloomの1970年原論文、FlajoletらのHLL論文、Redis公式HLL文書）を確認し、ステージング生成HTML各言語版にリンクが出力されることを確認した。記事内リンクはこの版に存在しない。"
+        }
+      },
+      "summary": "全体の意味と用語を照合し、確率モデル・ハッシュ列の順位・推定式・標準誤差・メモリ見積もりの誤解を生む記述を修正した。翻訳間の数式と図の内容をそろえた。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語の母語話者または確率データ構造の専門家による独立校閲は実施していない。",
+        "証跡は記載された原文・翻訳の2026-11-27時点のSHA-256に限定され、以後の編集には再確認が必要。",
+        "図はMermaid構文と意味を静的に確認した。統計実装の実行比較やRedis/Kafka/Flink等でのベンチマークは実施していない。",
+        "th（タイ語）版は存在しないため校閲対象外で、校閲済みとは記録しない。",
+        "記事だけを用いた本番設定のHugoビルドと多言語検査は成功した。サイト全体の最新ビルド、デプロイ、および公開後の実ページ確認は未実施。",
+        "数式はソースとHTMLの出力を確認したが、各言語の母語話者による最終的な読みやすさ確認が残る。"
+      ]
+    }
+  }
+}

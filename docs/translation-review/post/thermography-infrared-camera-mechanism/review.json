@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/thermography-infrared-camera-mechanism/index.ar.md": {
+      "source": "post/thermography-infrared-camera-mechanism/index.md",
+      "sourceHash": "fa480926d60decddcc4addb663ac116a20c773c4afce4df3e5bf8dd7a704f2c4",
+      "translationHash": "c96c5422863c57ccba2c04f76d01a6319f7072a5a9b54cd3f722ff3bf1bc2fba",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で黒体、センサー、測定条件、医療・建物・設備・車載の用途と限界を照合。診断や故障予測の断定を修正した。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "放射率、放射発散度、非冷却マイクロボロメータ、ROIC、ADCを照合。FLIR資料を参照した。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "E=σT⁴と灰色体近似E=εσT⁴の条件、定数と単位を確認。13版のKaTeX描画を検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。2つのMermaid図のノードIDを分離し、13版で描画を検査した。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "FLIR資料はHTTP 200。FDA資料はcurlと検索閲覧で200、Python urllibでは404だった。"
+        }
+      },
+      "summary": "全放射とカメラの測定帯域を区別し、放射率、医療スクリーニング、環境条件と予測の限界を明確化した。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と医療・計測の専門家による独立校閲は未実施。",
+        "13版のローカル描画を検査。公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/thermography-infrared-camera-mechanism/index.de.md": {
+      "source": "post/thermography-infrared-camera-mechanism/index.md",
+      "sourceHash": "fa480926d60decddcc4addb663ac116a20c773c4afce4df3e5bf8dd7a704f2c4",
+      "translationHash": "d22a7f229ce5a1c37ba7d36d1c8e8c1aff061fe72a8c73861302ca231cbcd0dc",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で黒体、センサー、測定条件、医療・建物・設備・車載の用途と限界を照合。診断や故障予測の断定を修正した。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "放射率、放射発散度、非冷却マイクロボロメータ、ROIC、ADCを照合。FLIR資料を参照した。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "E=σT⁴と灰色体近似E=εσT⁴の条件、定数と単位を確認。13版のKaTeX描画を検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。2つのMermaid図のノードIDを分離し、13版で描画を検査した。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "FLIR資料はHTTP 200。FDA資料はcurlと検索閲覧で200、Python urllibでは404だった。"
+        }
+      },
+      "summary": "全放射とカメラの測定帯域を区別し、放射率、医療スクリーニング、環境条件と予測の限界を明確化した。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と医療・計測の専門家による独立校閲は未実施。",
+        "13版のローカル描画を検査。公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/thermography-infrared-camera-mechanism/index.en.md": {
+      "source": "post/thermography-infrared-camera-mechanism/index.md",
+      "sourceHash": "fa480926d60decddcc4addb663ac116a20c773c4afce4df3e5bf8dd7a704f2c4",
+      "translationHash": "510ab5d0e53aea81169747da499c4f5fcbab3ffcaff2d56d33a4c7ac5355a668",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で黒体、センサー、測定条件、医療・建物・設備・車載の用途と限界を照合。診断や故障予測の断定を修正した。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "放射率、放射発散度、非冷却マイクロボロメータ、ROIC、ADCを照合。FLIR資料を参照した。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "E=σT⁴と灰色体近似E=εσT⁴の条件、定数と単位を確認。13版のKaTeX描画を検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。2つのMermaid図のノードIDを分離し、13版で描画を検査した。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "FLIR資料はHTTP 200。FDA資料はcurlと検索閲覧で200、Python urllibでは404だった。"
+        }
+      },
+      "summary": "全放射とカメラの測定帯域を区別し、放射率、医療スクリーニング、環境条件と予測の限界を明確化した。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と医療・計測の専門家による独立校閲は未実施。",
+        "13版のローカル描画を検査。公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/thermography-infrared-camera-mechanism/index.es.md": {
+      "source": "post/thermography-infrared-camera-mechanism/index.md",
+      "sourceHash": "fa480926d60decddcc4addb663ac116a20c773c4afce4df3e5bf8dd7a704f2c4",
+      "translationHash": "edb3fb171d82d912f58270d2e6f7be96711582a96a39ddda7e2966940bc6f86e",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で黒体、センサー、測定条件、医療・建物・設備・車載の用途と限界を照合。診断や故障予測の断定を修正した。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "放射率、放射発散度、非冷却マイクロボロメータ、ROIC、ADCを照合。FLIR資料を参照した。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "E=σT⁴と灰色体近似E=εσT⁴の条件、定数と単位を確認。13版のKaTeX描画を検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。2つのMermaid図のノードIDを分離し、13版で描画を検査した。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "FLIR資料はHTTP 200。FDA資料はcurlと検索閲覧で200、Python urllibでは404だった。"
+        }
+      },
+      "summary": "全放射とカメラの測定帯域を区別し、放射率、医療スクリーニング、環境条件と予測の限界を明確化した。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と医療・計測の専門家による独立校閲は未実施。",
+        "13版のローカル描画を検査。公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/thermography-infrared-camera-mechanism/index.fr.md": {
+      "source": "post/thermography-infrared-camera-mechanism/index.md",
+      "sourceHash": "fa480926d60decddcc4addb663ac116a20c773c4afce4df3e5bf8dd7a704f2c4",
+      "translationHash": "5deacab89fb27e290990cab0fed59888290b7e1cd8414182884a847244ba05ea",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で黒体、センサー、測定条件、医療・建物・設備・車載の用途と限界を照合。診断や故障予測の断定を修正した。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "放射率、放射発散度、非冷却マイクロボロメータ、ROIC、ADCを照合。FLIR資料を参照した。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "E=σT⁴と灰色体近似E=εσT⁴の条件、定数と単位を確認。13版のKaTeX描画を検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。2つのMermaid図のノードIDを分離し、13版で描画を検査した。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "FLIR資料はHTTP 200。FDA資料はcurlと検索閲覧で200、Python urllibでは404だった。"
+        }
+      },
+      "summary": "全放射とカメラの測定帯域を区別し、放射率、医療スクリーニング、環境条件と予測の限界を明確化した。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と医療・計測の専門家による独立校閲は未実施。",
+        "13版のローカル描画を検査。公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/thermography-infrared-camera-mechanism/index.hi.md": {
+      "source": "post/thermography-infrared-camera-mechanism/index.md",
+      "sourceHash": "fa480926d60decddcc4addb663ac116a20c773c4afce4df3e5bf8dd7a704f2c4",
+      "translationHash": "a7c65436bef85f596a8571ec7e2897b814828286882d7e0ff3742b50e985c28e",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で黒体、センサー、測定条件、医療・建物・設備・車載の用途と限界を照合。診断や故障予測の断定を修正した。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "放射率、放射発散度、非冷却マイクロボロメータ、ROIC、ADCを照合。FLIR資料を参照した。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "E=σT⁴と灰色体近似E=εσT⁴の条件、定数と単位を確認。13版のKaTeX描画を検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。2つのMermaid図のノードIDを分離し、13版で描画を検査した。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "FLIR資料はHTTP 200。FDA資料はcurlと検索閲覧で200、Python urllibでは404だった。"
+        }
+      },
+      "summary": "全放射とカメラの測定帯域を区別し、放射率、医療スクリーニング、環境条件と予測の限界を明確化した。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と医療・計測の専門家による独立校閲は未実施。",
+        "13版のローカル描画を検査。公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/thermography-infrared-camera-mechanism/index.id.md": {
+      "source": "post/thermography-infrared-camera-mechanism/index.md",
+      "sourceHash": "fa480926d60decddcc4addb663ac116a20c773c4afce4df3e5bf8dd7a704f2c4",
+      "translationHash": "a5796407ab34e6b94ad4afb996c319e6be78bc8f9cc2c0f4bd26835441490085",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で黒体、センサー、測定条件、医療・建物・設備・車載の用途と限界を照合。診断や故障予測の断定を修正した。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "放射率、放射発散度、非冷却マイクロボロメータ、ROIC、ADCを照合。FLIR資料を参照した。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "E=σT⁴と灰色体近似E=εσT⁴の条件、定数と単位を確認。13版のKaTeX描画を検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。2つのMermaid図のノードIDを分離し、13版で描画を検査した。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "FLIR資料はHTTP 200。FDA資料はcurlと検索閲覧で200、Python urllibでは404だった。"
+        }
+      },
+      "summary": "全放射とカメラの測定帯域を区別し、放射率、医療スクリーニング、環境条件と予測の限界を明確化した。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と医療・計測の専門家による独立校閲は未実施。",
+        "13版のローカル描画を検査。公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/thermography-infrared-camera-mechanism/index.ko.md": {
+      "source": "post/thermography-infrared-camera-mechanism/index.md",
+      "sourceHash": "fa480926d60decddcc4addb663ac116a20c773c4afce4df3e5bf8dd7a704f2c4",
+      "translationHash": "81b6f9849b89443d5b127289f8bb5bf2a75e21daba71b1d20079fa32c3b19c4a",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で黒体、センサー、測定条件、医療・建物・設備・車載の用途と限界を照合。診断や故障予測の断定を修正した。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "放射率、放射発散度、非冷却マイクロボロメータ、ROIC、ADCを照合。FLIR資料を参照した。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "E=σT⁴と灰色体近似E=εσT⁴の条件、定数と単位を確認。13版のKaTeX描画を検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。2つのMermaid図のノードIDを分離し、13版で描画を検査した。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "FLIR資料はHTTP 200。FDA資料はcurlと検索閲覧で200、Python urllibでは404だった。"
+        }
+      },
+      "summary": "全放射とカメラの測定帯域を区別し、放射率、医療スクリーニング、環境条件と予測の限界を明確化した。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と医療・計測の専門家による独立校閲は未実施。",
+        "13版のローカル描画を検査。公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/thermography-infrared-camera-mechanism/index.pt.md": {
+      "source": "post/thermography-infrared-camera-mechanism/index.md",
+      "sourceHash": "fa480926d60decddcc4addb663ac116a20c773c4afce4df3e5bf8dd7a704f2c4",
+      "translationHash": "c5b69f4cf1950bad6c9f164cf1a16de1c5a7cbd209f769d33fe503077fb42fe6",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で黒体、センサー、測定条件、医療・建物・設備・車載の用途と限界を照合。診断や故障予測の断定を修正した。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "放射率、放射発散度、非冷却マイクロボロメータ、ROIC、ADCを照合。FLIR資料を参照した。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "E=σT⁴と灰色体近似E=εσT⁴の条件、定数と単位を確認。13版のKaTeX描画を検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。2つのMermaid図のノードIDを分離し、13版で描画を検査した。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "FLIR資料はHTTP 200。FDA資料はcurlと検索閲覧で200、Python urllibでは404だった。"
+        }
+      },
+      "summary": "全放射とカメラの測定帯域を区別し、放射率、医療スクリーニング、環境条件と予測の限界を明確化した。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と医療・計測の専門家による独立校閲は未実施。",
+        "13版のローカル描画を検査。公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/thermography-infrared-camera-mechanism/index.ru.md": {
+      "source": "post/thermography-infrared-camera-mechanism/index.md",
+      "sourceHash": "fa480926d60decddcc4addb663ac116a20c773c4afce4df3e5bf8dd7a704f2c4",
+      "translationHash": "ff05c81622855e04250ef1ebb4242fc4b627a6df26765b7e26467136429f6863",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で黒体、センサー、測定条件、医療・建物・設備・車載の用途と限界を照合。診断や故障予測の断定を修正した。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "放射率、放射発散度、非冷却マイクロボロメータ、ROIC、ADCを照合。FLIR資料を参照した。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "E=σT⁴と灰色体近似E=εσT⁴の条件、定数と単位を確認。13版のKaTeX描画を検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。2つのMermaid図のノードIDを分離し、13版で描画を検査した。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "FLIR資料はHTTP 200。FDA資料はcurlと検索閲覧で200、Python urllibでは404だった。"
+        }
+      },
+      "summary": "全放射とカメラの測定帯域を区別し、放射率、医療スクリーニング、環境条件と予測の限界を明確化した。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と医療・計測の専門家による独立校閲は未実施。",
+        "13版のローカル描画を検査。公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/thermography-infrared-camera-mechanism/index.zh-cn.md": {
+      "source": "post/thermography-infrared-camera-mechanism/index.md",
+      "sourceHash": "fa480926d60decddcc4addb663ac116a20c773c4afce4df3e5bf8dd7a704f2c4",
+      "translationHash": "72d00bf3bdeb99385c3081ef507a71b6b817e192abafab01c13b8b76cd03e835",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で黒体、センサー、測定条件、医療・建物・設備・車載の用途と限界を照合。診断や故障予測の断定を修正した。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "放射率、放射発散度、非冷却マイクロボロメータ、ROIC、ADCを照合。FLIR資料を参照した。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "E=σT⁴と灰色体近似E=εσT⁴の条件、定数と単位を確認。13版のKaTeX描画を検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。2つのMermaid図のノードIDを分離し、13版で描画を検査した。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "FLIR資料はHTTP 200。FDA資料はcurlと検索閲覧で200、Python urllibでは404だった。"
+        }
+      },
+      "summary": "全放射とカメラの測定帯域を区別し、放射率、医療スクリーニング、環境条件と予測の限界を明確化した。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と医療・計測の専門家による独立校閲は未実施。",
+        "13版のローカル描画を検査。公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/thermography-infrared-camera-mechanism/index.zh-tw.md": {
+      "source": "post/thermography-infrared-camera-mechanism/index.md",
+      "sourceHash": "fa480926d60decddcc4addb663ac116a20c773c4afce4df3e5bf8dd7a704f2c4",
+      "translationHash": "5103d6d27ed17c104856357cec7d4ec844d6b99773db907f116142ad41eaaa55",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で黒体、センサー、測定条件、医療・建物・設備・車載の用途と限界を照合。診断や故障予測の断定を修正した。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "放射率、放射発散度、非冷却マイクロボロメータ、ROIC、ADCを照合。FLIR資料を参照した。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "E=σT⁴と灰色体近似E=εσT⁴の条件、定数と単位を確認。13版のKaTeX描画を検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。2つのMermaid図のノードIDを分離し、13版で描画を検査した。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "FLIR資料はHTTP 200。FDA資料はcurlと検索閲覧で200、Python urllibでは404だった。"
+        }
+      },
+      "summary": "全放射とカメラの測定帯域を区別し、放射率、医療スクリーニング、環境条件と予測の限界を明確化した。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と医療・計測の専門家による独立校閲は未実施。",
+        "13版のローカル描画を検査。公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    }
+  }
+}
