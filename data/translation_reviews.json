@@ -89661,12 +89661,12 @@
     "post/github-actions-cpp/index.en.md": {
       "source": "post/github-actions-cpp/index.md",
       "sourceHash": "d03eac1b1268a2d6954c440c0e0304e9733ea02f55ea6b423747195cf9d39292",
-      "translationHash": "e3c97220bceed825f5e698359b9a9480249bc38e205be68af1f7291b884fab83",
+      "translationHash": "e0167edb4413e25daaebcf7ae6f021892d95249dbc20c8709fa3eeec3977b3f0",
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/github-actions-cpp/review.json",
-      "evidenceHash": "d99e3c68f4acaa9cfd52b45ed6e78c2e8e127d15b49f751321b3f3a6571b1a7e",
+      "evidenceHash": "4e39e15a2d85316407727d902927de61137e2c57de15535e999708ecdfc58912",
       "scopeIncomplete": true
     },
     "post/github-actions-cpp/index.es.md": {

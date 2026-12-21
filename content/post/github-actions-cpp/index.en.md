@@ -300,7 +300,7 @@ Define an independent job for coverage measurement in [GitHub Actions](https://k
 
 The `lcov --remove` command is used to exclude system headers, third-party libraries, and the test code itself from the coverage measurement. This allows us to obtain the pure coverage of the project-specific source code.
 
-## 8. [Automate](https://kenji.blog/en/p/automata-formal-language-theory/)d Binary Delivery (CD) via GitHub Releases
+## 8. Automated Binary Delivery (CD) via GitHub Releases
 
 We will now build the "CD" part of [CI/CD](https://kenji.blog/en/p/cicd-pipeline-github-actions-best-practices/). When a developer adds and pushes a version tag in Git (e.g., `v1.2.0`), it will automatically compile the executable binaries for each OS, package them into ZIPs or Tarballs, and upload them to GitHub Releases.
 

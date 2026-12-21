@@ -16,7 +16,7 @@
     "translationFiles": 12,
     "finding": "All 12 existing translations have matching counts of 19 headings, 12 fenced blocks, and 3 display-math blocks; display equations match the Japanese source."
   },
-  "reviewedScope": "Corrected and compared the runner-CPU and Amdahl passages, action versions, release workflow and permissions, relevant metadata, and selected links in the Japanese source and all 12 translations. Rechecked the complete workflow YAML in Section 9 and compared the prose in Sections 10 and Conclusion across all 12 translations; the release job no longer requests actions:read for same-run artifact download. Corrected the malformed closing Markdown fence after the Section 9 YAML block in all editions, restoring Sections 10 and Conclusion to normal prose rendering; parsed the corrected workflow YAML.",
+  "reviewedScope": "Corrected and compared the runner-CPU and Amdahl passages, action versions, release workflow and permissions, relevant metadata, and selected links in the Japanese source and all 12 translations. Rechecked the complete workflow YAML in Section 9 and compared the prose in Sections 10 and Conclusion across all 12 translations; the release job no longer requests actions:read for same-run artifact download. Corrected the malformed closing Markdown fence after the Section 9 YAML block in all editions, restoring Sections 10 and Conclusion to normal prose rendering; parsed the corrected workflow YAML. Reviewed Section 8 release prose and heading links across all 12 locales; removed the unrelated automata link from the English heading.",
   "translations": {
     "ar": {
       "file": "post/github-actions-cpp/index.ar.md",
@@ -30,7 +30,7 @@
     },
     "en": {
       "file": "post/github-actions-cpp/index.en.md",
-      "hash": "e3c97220bceed825f5e698359b9a9480249bc38e205be68af1f7291b884fab83",
+      "hash": "e0167edb4413e25daaebcf7ae6f021892d95249dbc20c8709fa3eeec3977b3f0",
       "status": "partial_scope_reviewed"
     },
     "es": {
@@ -88,7 +88,8 @@
     "Removed two Arabic links that led generic CI/CMake terms to an unrelated Windows-path article.",
     "Added the promised Clang-Tidy job to the integrated workflow and made release publishing depend on both matrix build/test and static-analysis success.",
     "Removed redundant actions:read from the release job in the Japanese source and all 12 translations. The official download-artifact README states a token is needed for a different repository or workflow run; this example downloads artifacts from its current run. contents:write remains scoped to the release job.",
-    "Fixed the Section 9 closing fence in all 13 editions. Before this fix, the closing backticks were attached to the final YAML line, so Markdown did not close the fenced block and following sections could render as code."
+    "Fixed the Section 9 closing fence in all 13 editions. Before this fix, the closing backticks were attached to the final YAML line, so Markdown did not close the fenced block and following sections could render as code.",
+    "Removed a malformed English heading link in Section 8: “Automated Binary Delivery” had “Automate” linked to an unrelated automata/formal-language article."
   ],
   "remainingWork": [
     "Full semantic and terminology comparison of all remaining article sections (Sections 1–8) in every locale.",

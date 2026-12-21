@@ -78,7 +78,7 @@
     "post/github-actions-cpp/index.en.md": {
       "source": "post/github-actions-cpp/index.md",
       "sourceHash": "d03eac1b1268a2d6954c440c0e0304e9733ea02f55ea6b423747195cf9d39292",
-      "translationHash": "e3c97220bceed825f5e698359b9a9480249bc38e205be68af1f7291b884fab83",
+      "translationHash": "e0167edb4413e25daaebcf7ae6f021892d95249dbc20c8709fa3eeec3977b3f0",
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -101,10 +101,10 @@
         },
         "links": {
           "status": "checked",
-          "note": "Checked the added official runner-specification link and the official release information for checkout, upload/download-artifact, Codecov, and GitHub Release actions. Removed two Arabic internal links that pointed from generic CI/CMake terms to an unrelated Windows-path article. Remaining article links and deployed destinations were not audited. Verified the download-artifact same-run token requirement against its official README."
+          "note": "Checked the added official runner-specification link and the official release information for checkout, upload/download-artifact, Codecov, and GitHub Release actions. Removed two Arabic internal links that pointed from generic CI/CMake terms to an unrelated Windows-path article. Remaining article links and deployed destinations were not audited. Verified the download-artifact same-run token requirement against its official README. Section 8 heading links were checked; removed the English heading link that incorrectly sent readers to an automata/formal-language article instead of naming automated binary delivery."
         }
       },
-      "summary": "Partial AI review of selected CI runner, Amdahl-model, static-analysis, release workflow, action-version, permission, and link claims against the Japanese source. The front-matter duplicate date was removed and aligned to the Japanese edition. Full-article proofreading is not complete. Removed the unnecessary actions:read permission from the release job; its download-artifact step reads artifacts from the same workflow run, while contents:write stays limited to publishing. Fixed the Section 9 closing Markdown fence in the Japanese source and all translations so Sections 10 and Conclusion render as prose outside the YAML block.",
+      "summary": "Partial AI review of selected CI runner, Amdahl-model, static-analysis, release workflow, action-version, permission, and link claims against the Japanese source. The front-matter duplicate date was removed and aligned to the Japanese edition. Full-article proofreading is not complete. Removed the unnecessary actions:read permission from the release job; its download-artifact step reads artifacts from the same workflow run, while contents:write stays limited to publishing. Fixed the Section 9 closing Markdown fence in the Japanese source and all translations so Sections 10 and Conclusion render as prose outside the YAML block. Fixed an unrelated English heading link in Section 8 that pointed to an automata article.",
       "limitations": [
         "Reviewer was Codex (AI); no native-language editor has signed off.",
         "Only the identified technical passages, metadata correction, and noted Arabic links were reviewed; the remainder of the article is not certified.",
