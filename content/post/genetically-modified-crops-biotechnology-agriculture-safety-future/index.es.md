@@ -150,10 +150,24 @@ Fuentes: [percepción del riesgo](https://doi.org/10.1126/science.3563507), [rie
 
 ---
 
-## Capítulo 9: Cambio climático y seguridad alimentaria en 2050
-- **Desafío 2050**: Alimentar a 9.700 millones de personas aumentando la producción un 50–70 % sin deforestación (intensificación sostenible).
-- **Arroz C4**: Proyecto internacional para incorporar la fotosíntesis C4 del maíz en el arroz, elevando los rendements un 50 % con la mitad de agua.
-- **Fijación biológica de nitrógeno**: Microbios editados (Pivot Bio) y cereales simbióticos para suprimir fertilizantes sintéticos contaminantes.
+## Capítulo 9: Clima, seguridad alimentaria e investigación agrícola
+
+### 9.1 Población y demanda de alimentos
+La ONU proyecta unos 9.700 millones de personas en 2050. Una previsión de la FAO de 2017 estimó que para atender la demanda habría que producir alrededor de un 50 % más de alimentos, piensos y biocombustibles en 2050 que en 2012. Las cifras varían según el año de referencia y la medida; no constituyen un objetivo mínimo universal de producción.
+
+### 9.2 Efectos del clima en los cultivos
+El IPCC evalúa que el cambio climático ya afecta a la producción y que extremos como el calor y la sequía aumentan los riesgos para el rendimiento. Los efectos dependen del cultivo, la región, la etapa de crecimiento, el agua, el suelo y la adaptación. Un único umbral térmico no describe el daño por calor en todos los cultivos, ni debe generalizarse un porcentaje fijo de tierras de regadío inutilizadas por salinidad.
+
+### 9.3 Arroz C4: objetivos y estado de la investigación
+Se investiga la incorporación al arroz y otros cultivos C3 de rutas bioquímicas y rasgos anatómicos asociados a la fotosíntesis C4. Las mejoras de rendimiento y uso del agua descritas por el proyecto C4 Rice son objetivos o predicciones, no resultados generales ya logrados en un arroz C4 completo. Hay prototipos metabólicos y anatómicos parciales; combinar los rasgos y demostrar sus ventajas en campo sigue siendo un reto.
+
+### 9.4 Fertilizantes nitrogenados y fijación biológica
+La producción de amoníaco representa cerca del 2 % del consumo final mundial de energía y sustenta los fertilizantes minerales de nitrógeno. La gestión inadecuada del nitrógeno también puede afectar al clima y al agua. Se estudia trasladar a los cereales mecanismos de simbiosis entre leguminosas y rizobios, además de usar microbios fijadores. Estas vías aún no hacen que los cereales prescindan del fertilizante; los resultados de productos microbianos dependen del cultivo, el suelo, el clima, el manejo y el diseño del ensayo.
+
+### 9.5 Adaptación a sequía y salinidad
+Se investigan rasgos de estomas, raíces y transporte de iones mediante mejora vegetal e ingeniería genética. La tolerancia depende del entorno y de la etapa de crecimiento, y puede implicar compromisos con el rendimiento. Un gen concreto no vuelve un cultivo automáticamente resistente a la sequía ni apto para riego con agua de mar; hay que evaluar el desempeño en campo y sus efectos ambientales.
+
+Fuentes: [proyecciones de la ONU](https://www.un.org/en/desa/world-population-reach-8-billion-15-november-2022), [FAO](https://www.fao.org/3/i6583e/i6583e.pdf), [IPCC](https://www.ipcc.ch/report/ar6/wg2/chapter/chapter-5/), [objetivos del arroz C4](https://c4rice.com/project-goal/), [actualizaciones del proyecto](https://c4rice.com/our-news/) e [IEA sobre amoníaco](https://www.iea.org/reports/ammonia-technology-roadmap/executive-summary).
 
 ---
 

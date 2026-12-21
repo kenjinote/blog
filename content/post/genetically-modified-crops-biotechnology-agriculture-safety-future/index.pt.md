@@ -148,10 +148,24 @@ Fontes: [percepção de risco](https://doi.org/10.1126/science.3563507), [risco 
 
 ---
 
-## Capítulo 9: Mudanças climáticas e segurança alimentar em 2050
-- **Desafio de 2050**: Aumentar a oferta alimentar em 50–70% sem expandir desmatamentos (intensificação sustentável).
-- **Arroz C4**: Consórcio internacional para transferir a fotossíntese C4 do milho para o arroz, elevando a produtividade em 50% e duplicando o aproveitamento de água.
-- **Fixação biológica de nitrogênio**: Modificação de microrganismos de solo (Pivot Bio) para fornecer nitrogênio diretamente às raízes de cereais, eliminando fertilizantes poluentes.
+## Capítulo 9: Clima, segurança alimentar e pesquisa agrícola
+
+### 9.1 População e projeções de demanda por alimentos
+A ONU projeta cerca de 9,7 bilhões de habitantes em 2050. Uma projeção da FAO de 2017 estimou que, para atender à demanda, a produção de alimentos, rações e biocombustíveis em 2050 precisaria ser cerca de 50% maior que em 2012. Os valores variam conforme o ano-base e a medida; não são uma meta mínima universal de produção.
+
+### 9.2 Efeitos do clima nas culturas
+O IPCC avalia que a mudança climática já afeta a produção agrícola e que extremos como calor e seca aumentam os riscos de rendimento. Os efeitos variam conforme cultura, região, estágio de crescimento, água, solo e adaptação. Um único limite de temperatura não descreve danos pelo calor na floração de todas as culturas; também não se deve generalizar uma proporção fixa de terras irrigadas inviabilizadas pela salinidade.
+
+### 9.3 Arroz C4: objetivos e estágio da pesquisa
+Pesquisadores tentam introduzir vias bioquímicas e características anatômicas da fotossíntese C4 em culturas C3, como o arroz. Os ganhos de rendimento e uso da água descritos pelo Projeto C4 Rice são objetivos ou previsões, não resultados gerais já alcançados por um arroz C4 completo. Há protótipos metabólicos e anatômicos parciais; combinar os traços de forma estável e demonstrar benefícios agronômicos em campo ainda é um desafio.
+
+### 9.4 Fertilizantes nitrogenados e fixação biológica
+A produção de amônia consome cerca de 2% da energia final global e é a base dos fertilizantes minerais de nitrogênio. O manejo inadequado do nitrogênio também pode afetar o clima e a água. Pesquisas estudam transferir aos cereais mecanismos de simbiose entre leguminosas e rizóbios e usar microrganismos fixadores de nitrogênio. Isso ainda não tornou os cereais independentes de fertilizantes; os resultados de produtos microbianos variam conforme cultura, solo, clima, manejo e desenho dos ensaios.
+
+### 9.5 Adaptação à seca e à salinidade
+Características de estômatos, raízes e transporte de íons são estudadas no melhoramento e na engenharia genética. A tolerância depende do ambiente e do estágio de crescimento e pode envolver perdas de rendimento. Um gene específico não torna automaticamente uma cultura resistente à seca ou apta à irrigação com água do mar; é necessário avaliar o desempenho no campo e os efeitos ambientais.
+
+Fontes: [projeções da ONU](https://www.un.org/en/desa/world-population-reach-8-billion-15-november-2022), [FAO](https://www.fao.org/3/i6583e/i6583e.pdf), [IPCC](https://www.ipcc.ch/report/ar6/wg2/chapter/chapter-5/), [objetivos do Projeto C4 Rice](https://c4rice.com/project-goal/), [atualizações do projeto](https://c4rice.com/our-news/) e [IEA sobre amônia](https://www.iea.org/reports/ammonia-technology-roadmap/executive-summary)。
 
 ---
 

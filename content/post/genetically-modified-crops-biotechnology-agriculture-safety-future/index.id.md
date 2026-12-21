@@ -148,10 +148,24 @@ Sumber: [persepsi risiko](https://doi.org/10.1126/science.3563507), [risiko dan 
 
 ---
 
-## Bab 9: Perubahan Iklim dan Ketahanan Pangan 2050
-- **Tantangan 2050**: Memenuhi kebutuhan pangan 9,7 miliar jiwa dengan peningkatan produksi 50–70% tanpa deforestasi (intensifikasi berkelanjutan).
-- **Konsorsium Padi C4**: Memindahkan jalur fotosintesis C4 jagung ke dalam padi untuk menaikkan hasil panen 50% dan menghemat air hingga separuh.
-- **Fiksasi Nitrogen Mandiri**: Rekayasa bakteri tanah (Pivot Bio) untuk menyalurkan nitrogen langsung ke akar serealia.
+## Bab 9: Iklim, Ketahanan Pangan, dan Riset Pertanian
+
+### 9.1 Populasi dan permintaan pangan
+PBB memproyeksikan sekitar 9,7 miliar penduduk pada 2050. Proyeksi FAO tahun 2017 memperkirakan bahwa untuk memenuhi permintaan, produksi pangan, pakan, dan biofuel pada 2050 perlu sekitar 50% lebih tinggi dibanding 2012. Angka berubah menurut tahun dasar dan ukuran yang digunakan; ini bukan target minimum produksi yang berlaku universal.
+
+### 9.2 Dampak iklim pada tanaman
+IPCC menilai perubahan iklim telah memengaruhi produksi tanaman, sementara panas ekstrem dan kekeringan meningkatkan risiko hasil panen. Dampak berbeda menurut tanaman, wilayah, tahap pertumbuhan, air, tanah, dan adaptasi. Satu ambang suhu tidak menggambarkan kerusakan panas saat berbunga pada semua tanaman; jangan pula menggeneralisasi persentase tetap lahan irigasi yang menjadi tidak dapat ditanami akibat salinitas.
+
+### 9.3 Padi C4: sasaran dan status riset
+Peneliti berupaya memasukkan jalur biokimia dan anatomi daun yang terkait fotosintesis C4 ke tanaman C3 seperti padi. Kenaikan hasil dan efisiensi air yang dipaparkan Proyek Padi C4 adalah sasaran atau prediksi, bukan hasil umum yang telah dicapai oleh padi C4 lengkap. Prototipe metabolik dan anatomi parsial telah dilaporkan; menggabungkan sifat tersebut secara stabil dan membuktikan manfaat agronomis di lapangan masih menjadi tantangan.
+
+### 9.4 Pupuk nitrogen dan fiksasi biologis
+Produksi amonia memakai sekitar 2% konsumsi energi final dunia dan menjadi dasar pupuk nitrogen mineral. Pengelolaan nitrogen yang buruk juga berdampak pada iklim dan mutu air. Peneliti menguji pemindahan mekanisme simbiosis legum-rhizobium ke serealia dan penggunaan mikroba pemfiksasi nitrogen. Serealia belum menjadi bebas pupuk; hasil produk mikroba berbeda menurut tanaman, tanah, iklim, pengelolaan, dan rancangan uji.
+
+### 9.5 Adaptasi terhadap kekeringan dan salinitas
+Sifat stomata, akar, serta transport ion diteliti melalui pemuliaan dan rekayasa genetika. Toleransi bergantung pada lingkungan dan tahap pertumbuhan serta dapat mengurangi hasil atau pertumbuhan. Satu gen tidak otomatis membuat tanaman tahan kekeringan atau siap diairi air laut; kinerja lapangan dan dampak lingkungan perlu diuji.
+
+Sumber: [proyeksi populasi PBB](https://www.un.org/en/desa/world-population-reach-8-billion-15-november-2022), [FAO](https://www.fao.org/3/i6583e/i6583e.pdf), [IPCC](https://www.ipcc.ch/report/ar6/wg2/chapter/chapter-5/), [sasaran Proyek Padi C4](https://c4rice.com/project-goal/), [pembaruan proyek](https://c4rice.com/our-news/), dan [IEA tentang amonia](https://www.iea.org/reports/ammonia-technology-roadmap/executive-summary).
 
 ---
 

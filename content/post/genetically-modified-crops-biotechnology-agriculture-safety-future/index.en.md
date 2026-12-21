@@ -338,24 +338,26 @@ Sources: [risk perception (Slovic, 1987)](https://doi.org/10.1126/science.356350
 
 ---
 
-## Chapter 9: Climate Change and Food Security for 9.7 Billion People
+## Chapter 9: Climate Change and Food Security Research
 
-### 9.1 The 2050 Agricultural Crisis
-Global population will expand to **9.7 billion by 2050**, necessitating a **50–70% increase in food production**. Because arable land and freshwater reserves are already stretched to their environmental limits, humanity cannot expand clearing without triggering catastrophic Amazonian deforestation and runaway climate change. The only viable path forward is **Sustainable Intensification**—producing significantly more biomass per hectare while reducing synthetic inputs.
+### 9.1 Population and Food-Demand Projections
+The United Nations projects a world population of about 9.7 billion in 2050. A 2017 FAO outlook estimated that meeting demand would require producing about 50% more food, feed, and biofuel in 2050 than in 2012. Estimates vary with the baseline and with what is measured, so this is not a universal minimum production target of 50–70%.
 
-### 9.2 The C4 Rice Breakthrough
-Most staple crops (rice, wheat, soybean) utilize **C3 photosynthesis**. C3 plants rely on the inefficient enzyme Rubisco, which erroneously binds atmospheric oxygen instead of carbon dioxide, initiating **photorespiration** that wastes up to 40% of photosynthetic energy under warm conditions.
+Food security depends on more than total production. Income, access, distribution, conflict, food loss and waste, dietary change, and resource management also matter. Higher yields and more efficient resource use are among several possible responses; stopping all farmland expansion is not the sole solution.
 
-In contrast, C4 crops (maize, sorghum, sugarcane) utilize Kranz leaf anatomy and phosphoenolpyruvate carboxylase (PEPC) to concentrate CO2 around Rubisco, virtually eliminating photorespiration. The International C4 Rice Consortium is engineering C4 metabolic enzymes and bundle-sheath anatomy directly into C3 rice. When completed, C4 rice will yield **50% more grain, double water-use efficiency, and improve nitrogen efficiency by 30%**.
+### 9.2 Climate Impacts on Crops
+The IPCC assesses that climate change is already affecting crop production and that extremes such as heat and drought increase yield risks. The direction and size of effects vary by crop, region, growth stage, water and soil conditions, and adaptation. A single temperature threshold cannot describe flowering heat damage across all crops, and a fixed share of irrigated land should not be presented as uniformly becoming uncultivable from salinity.
 
-### 9.3 Biological Nitrogen Fixation in Cereals
-Chemical nitrogen fertilizer production via the Haber-Bosch process consumes 1–2% of global industrial energy and generates vast greenhouse gas emissions, alongside nitrous oxide (N2O) off-gassing and marine dead zones. Researchers are pursuing two transformative avenues:
-1. **Engineering Rhizobial Symbiosis**: Rewiring cereal genomes with legume nodulation receptor kinases (NFR1/NFR5) to enable cereal-rhizobia symbiosis.
-2. **Engineered Diazotrophic Endophytes**: Synthetic biology companies (such as Pivot Bio) have re-engineered the regulatory circuits of corn root-colonizing bacteria, derepressing nitrogenase enzymes to deliver nitrogen directly to crop roots, cutting chemical fertilizer needs by 20–40%.
+### 9.3 C4 Rice: Goals and Research Status
+Researchers are working to introduce biochemical pathways and leaf anatomy associated with C4 photosynthesis into C3 crops such as rice. Yield and water-use gains described by the C4 Rice Project are targets or predictions, not generally achieved results from completed C4 rice. The project reports partial metabolic and anatomical prototypes; combining the required traits reliably and demonstrating agronomic benefits in field conditions remain challenges.
 
-### 9.4 Extreme Climate Adaptation
-- **Stomatal Engineering**: Optimizing abscisic acid (ABA) receptors and tuning stomatal density via CRISPR produces drought-proof crops that conserve cellular water while maintaining biomass growth.
-- **Halophytes and Saline Agriculture**: Inserting vacuolar Na+/H+ antiporters (*NHX1*) and high-affinity potassium transporters (*HKT1*) enables crops to thrive under seawater irrigation, transforming barren desert coastlines into productive farmland.
+### 9.4 Nitrogen Fertilizer and Biological Nitrogen Fixation
+Ammonia production accounts for about 2% of global final energy use and supplies the basis for mineral nitrogen fertilizers. Poor nitrogen management can also affect greenhouse-gas emissions and water quality. Researchers are studying whether cereal crops can use mechanisms from legume–rhizobium symbiosis and whether nitrogen-fixing microbes can support crops. These approaches have not made cereals independent of fertilizer. Effects and fertilizer-replacement claims for microbial products vary by crop, soil, climate, management, and trial design; company claims should not be treated as a universal reduction rate.
+
+### 9.5 Adapting to Drought and Salinity
+Traits involving stomata, roots, osmotic adjustment, and ion transport are being studied in breeding and genetic engineering. Tolerance depends on the environment and growth stage, and can trade off with yield or growth. Introducing a particular gene does not by itself make a crop “drought-proof” or ready for seawater irrigation; field performance and environmental effects need assessment.
+
+Sources: [UN population projections](https://www.un.org/en/desa/world-population-reach-8-billion-15-november-2022), [FAO food and agriculture outlook](https://www.fao.org/3/i6583e/i6583e.pdf), [IPCC AR6: food and water](https://www.ipcc.ch/report/ar6/wg2/chapter/chapter-5/), [C4 Rice Project goals](https://c4rice.com/project-goal/), [C4 Rice project updates](https://c4rice.com/our-news/), and [IEA Ammonia Technology Roadmap](https://www.iea.org/reports/ammonia-technology-roadmap/executive-summary).
 
 ---
 

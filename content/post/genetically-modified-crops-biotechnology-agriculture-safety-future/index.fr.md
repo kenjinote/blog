@@ -149,10 +149,24 @@ Sources : [perception du risque](https://doi.org/10.1126/science.3563507), [risq
 
 ---
 
-## Chapitre 9 : Climat, 9,7 milliards d'humains et sécurité alimentaire 2050
-- **L'impératif de 2050** : Accroître la production vivrière de 50 à 70 % sans déforestation (intensification durable).
-- **Projet Riz C4** : Intégration de la photosynthèse C4 du maïs dans le riz pour doper les rendements de 50 % et réduire de moitié la consommation d'eau.
-- **Fixation biologique de l'azote** : Ingénierie de symbioses racinaires chez les céréales et bactéries éditées (Pivot Bio) pour éliminer les engrais azotés de synthèse.
+## Chapitre 9 : Climat, sécurité alimentaire et recherche agricole
+
+### 9.1 Population et demande alimentaire
+L’ONU projette environ 9,7 milliards d’habitants en 2050. Une projection de la FAO publiée en 2017 estimait qu’il faudrait produire environ 50 % de nourriture, d’aliments pour animaux et de biocarburants de plus en 2050 qu’en 2012 pour répondre à la demande. Les chiffres varient selon l’année de référence et l’indicateur ; ce n’est pas un objectif minimum universel.
+
+### 9.2 Effets du climat sur les cultures
+Le GIEC évalue que le changement climatique affecte déjà la production et que des extrêmes tels que chaleur et sécheresse accroissent les risques de rendement. Les effets varient selon la culture, la région, le stade de croissance, l’eau, le sol et l’adaptation. Un seuil de température unique ne décrit pas les dommages dus à la chaleur pour toutes les cultures ; il ne faut pas non plus généraliser une proportion fixe de terres irriguées rendues incultivables par le sel.
+
+### 9.3 Riz C4 : objectifs et état de la recherche
+Des équipes cherchent à introduire dans le riz et d’autres cultures C3 des voies biochimiques et des traits foliaires associés à la photosynthèse C4. Les gains de rendement et d’efficacité de l’eau annoncés par le projet C4 Rice sont des objectifs ou prévisions, pas des résultats généraux déjà obtenus avec un riz C4 achevé. Des prototypes métaboliques et anatomiques partiels existent ; combiner les traits et démontrer les bénéfices au champ reste difficile.
+
+### 9.4 Engrais azotés et fixation biologique
+La production d’ammoniac représente environ 2 % de la consommation finale mondiale d’énergie et constitue la base des engrais minéraux azotés. Une mauvaise gestion de l’azote peut aussi affecter le climat et l’eau. Les chercheurs étudient le transfert aux céréales de mécanismes de symbiose entre légumineuses et rhizobiums ainsi que l’emploi de microbes fixateurs d’azote. Les céréales ne sont pas pour autant devenues indépendantes des engrais ; les effets des produits microbiens varient selon la culture, le sol, le climat, la gestion et le protocole d’essai.
+
+### 9.5 Adaptation à la sécheresse et à la salinité
+Les stomates, les racines et le transport ionique sont étudiés en sélection et en génie génétique. La tolérance dépend du milieu et du stade de croissance et peut s’accompagner de compromis sur le rendement. Un gène particulier ne rend pas automatiquement une culture « résistante à la sécheresse » ou adaptée à l’irrigation par l’eau de mer ; les résultats au champ et les effets environnementaux doivent être évalués.
+
+Sources : [projections de l’ONU](https://www.un.org/en/desa/world-population-reach-8-billion-15-november-2022), [FAO](https://www.fao.org/3/i6583e/i6583e.pdf), [GIEC](https://www.ipcc.ch/report/ar6/wg2/chapter/chapter-5/), [objectifs du riz C4](https://c4rice.com/project-goal/), [actualités du projet](https://c4rice.com/our-news/) et [AIE sur l’ammoniac](https://www.iea.org/reports/ammonia-technology-roadmap/executive-summary).
 
 ---
 

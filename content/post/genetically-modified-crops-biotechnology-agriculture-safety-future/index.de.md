@@ -149,10 +149,24 @@ Quellen: [Risikowahrnehmung](https://doi.org/10.1126/science.3563507), [Risiko u
 
 ---
 
-## Kapitel 9: Klimawandel, 9,7 Milliarden Menschen und Ernährungssicherheit
-- **Herausforderung 2050**: Notwendigkeit einer 50–70 % höheren Nahrungsmittelproduktion bei begrenzten Land- und Wasserressourcen (Nachhaltige Intensivierung).
-- **C4-Reis**: Übertragung des hocheffizienten C4-Photosynthesewegs aus Mais in Reis zur Steigerung der Erträge um 50 % und Senkung des Wasserbedarfs.
-- **Biologische Stickstofffixierung**: Getreidepflanzen mit diazotrophen Wurzelbakterien reduzieren den Bedarf an energieintensiven Kunstdüngern.
+## Kapitel 9: Klima, Ernährungssicherheit und Pflanzenforschung
+
+### 9.1 Bevölkerung und Nahrungsmittelnachfrage
+Die UN erwarten für 2050 etwa 9,7 Milliarden Menschen. Eine FAO-Prognose von 2017 schätzte, dass zur Deckung der Nachfrage 2050 rund 50 % mehr Nahrung, Futtermittel und Biokraftstoffe als 2012 erzeugt werden müssten. Werte unterscheiden sich je nach Basisjahr und Messgröße; dies ist kein einheitliches Mindestziel für die Produktion.
+
+### 9.2 Klimaauswirkungen auf Kulturpflanzen
+Der IPCC bewertet, dass der Klimawandel die Pflanzenproduktion bereits beeinflusst und Extremereignisse wie Hitze und Dürre die Ertragsrisiken erhöhen. Richtung und Ausmaß hängen von Kultur, Region, Entwicklungsphase, Wasser- und Bodenbedingungen sowie Anpassung ab. Eine einzelne Temperaturschwelle beschreibt nicht die Hitzeschäden aller Kulturen; ein fester Anteil versalzener Flächen sollte ebenfalls nicht verallgemeinert werden.
+
+### 9.3 C4-Reis: Ziele und Forschungsstand
+Forschende versuchen, biochemische Wege und Blattmerkmale der C4-Photosynthese in C3-Kulturen wie Reis einzubringen. Die vom C4-Reis-Projekt genannten Ertrags- und Wasservorteile sind Ziele oder Prognosen, keine allgemein erreichten Ergebnisse eines fertigen C4-Reises. Es gibt teilweise metabolische und anatomische Prototypen; die stabile Kombination der Merkmale und der Nachweis agronomischer Vorteile im Feld bleiben Herausforderungen.
+
+### 9.4 Stickstoffdünger und biologische Fixierung
+Die Ammoniakproduktion verursacht etwa 2 % des weltweiten Endenergieverbrauchs und bildet die Grundlage mineralischer Stickstoffdünger. Ungeeignetes Stickstoffmanagement kann zudem Klima und Wasserqualität belasten. Untersucht werden Symbiosen aus Leguminosen und Rhizobien in Getreide sowie stickstofffixierende Mikroben. Getreide ist dadurch noch nicht düngerunabhängig; Wirkungen mikrobieller Produkte hängen von Kultur, Boden, Klima, Bewirtschaftung und Versuchsanordnung ab.
+
+### 9.5 Anpassung an Dürre und Salz
+Merkmale von Spaltöffnungen, Wurzeln und Ionentransport werden züchterisch und gentechnisch untersucht. Toleranz hängt von Umwelt und Entwicklungsphase ab und kann mit Ertrag oder Wachstum in Konflikt stehen. Ein einzelnes Gen macht eine Pflanze nicht automatisch „dürrefest“ oder für Meerwasserbewässerung geeignet; Feldleistung und Umweltwirkungen müssen geprüft werden.
+
+Quellen: [UN-Bevölkerungsprognose](https://www.un.org/en/desa/world-population-reach-8-billion-15-november-2022), [FAO](https://www.fao.org/3/i6583e/i6583e.pdf), [IPCC](https://www.ipcc.ch/report/ar6/wg2/chapter/chapter-5/), [Ziele des C4-Reis-Projekts](https://c4rice.com/project-goal/), [Projektmeldungen](https://c4rice.com/our-news/) und [IEA-Ammoniakbericht](https://www.iea.org/reports/ammonia-technology-roadmap/executive-summary).
 
 ---
 
