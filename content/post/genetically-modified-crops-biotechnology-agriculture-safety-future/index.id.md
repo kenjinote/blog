@@ -134,6 +134,12 @@ Laporan dan ringkasan ISAAA menyatakan bahwa lebih dari 20 tanaman biotek/GM dib
 
 Ringkasan ISAAA tahun 2024 mencantumkan Brasil, Argentina, India, dan Kanada setelah Amerika Serikat sebagai produsen utama. Luas lahan, komposisi tanaman, dan pangsa adopsi harus dikaitkan dengan tahun serta seri data tertentu. Peringkat pada satu tahun tidak membuktikan bahwa suatu sifat mutlak diperlukan dalam sistem pertanian negara tersebut atau menjelaskan motif kebijakannya. Mengelompokkan Eropa sebagai satu pola juga mengabaikan perbedaan negara, tanaman, dan penggunaan yang disetujui. ([Ringkasan ISAAA 2024](https://www.isaaa.org/kc/cropbiotechupdate/article/default.asp?ID=21764))
 
+### 4.3 Penilaian produktivitas, ekonomi, dan olah tanah konservasi
+
+Laporan PG Economics memperkirakan kenaikan kumulatif pendapatan petani sebesar US$261,3 miliar selama 1996–2020: 72% dikaitkan dengan kenaikan hasil/produksi, termasuk kedelai tanam kedua di Amerika Selatan, dan 28% dengan penghematan biaya. Dibandingkan skenario model tanaman konvensional, laporan itu juga memperkirakan penggunaan bahan aktif pestisida 748,6 juta kg (7,2%) lebih rendah serta EIQ turun 17,3%. Angka ini adalah estimasi berdasarkan metode dan asumsi laporan, bukan dampak terukur universal atau angka konsensus independen. ([Laporan PG Economics](https://pgeconomics.co.uk/pdf/Globalimpactbiotechcropsfinalreportoctober2022.pdf), [analisis penggunaan pestisida yang ditelaah sejawat](https://pmc.ncbi.nlm.nih.gov/articles/PMC9578716/))
+
+Tanaman toleran herbisida dapat memengaruhi pengendalian gulma dan pilihan olah tanah. Namun, penerapan olah tanah konservasi atau tanpa bajak juga bergantung pada tanaman, wilayah, pengelolaan, dan tekanan gulma. Tanpa olah tanah bukan praktik khusus sistem GM; dampak karbon tanah dan gas rumah kaca pun bergantung pada kondisi setempat.
+
 ### 7.1 Amerika Serikat: kewenangan tiap lembaga
 Kerangka Koordinasi federal tahun 1986 membagi pengawasan menurut tujuan penggunaan dan undang-undang yang berlaku. USDA-APHIS menangani organisme hasil rekayasa tertentu yang dapat berisiko bagi kesehatan tanaman. FDA terutama bertanggung jawab atas keamanan pangan dan pakan; konsultasi varietas tanaman baru bersifat sukarela dan tidak ada persetujuan awal FDA yang berlaku umum untuk semua varietas baru. EPA mengatur pelindung yang diproduksi tanaman (PIP), seperti protein Bt tertentu, berdasarkan hukum pestisida. Karena itu, menyebut seluruh sistem AS sekadar “berbasis produk” kurang tepat.
 

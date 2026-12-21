@@ -135,6 +135,12 @@ Laut ISAAA-Bericht und Zusammenfassung wurden 2024 in 31 Ländern mehr als 20 Bi
 
 Die ISAAA-Zusammenfassung für 2024 nennt nach den USA Brasilien, Argentinien, Indien und Kanada als führende Anbauländer. Anbaufläche, Kulturmix und Anteile müssen einem Jahr und einer Datenreihe zugeordnet werden. Eine Rangfolge belegt weder, dass ein Merkmal für ein Agrarsystem unverzichtbar ist, noch erklärt sie politische Motive. Europa als einheitliches Muster darzustellen, verdeckt Unterschiede zwischen Ländern, Kulturen und zugelassenen Anwendungen. ([ISAAA-Zusammenfassung 2024](https://www.isaaa.org/kc/cropbiotechupdate/article/default.asp?ID=21764))
 
+### 4.3 Produktivität, Wirtschaftlichkeit und konservierende Bodenbearbeitung
+
+Der Bericht von PG Economics schätzt für 1996–2020 einen kumulierten Einkommenszuwachs von 261,3 Mrd. US-Dollar. Davon ordnet er 72 % höheren Erträgen und der Produktion zu, darunter Zweitfrucht-Soja in Südamerika, und 28 % geringeren Kosten. Gegenüber einem modellierten Anbau konventioneller Kulturen schätzt er außerdem 748,6 Mio. kg (7,2 %) weniger Wirkstoffverbrauch und einen um 17,3 % niedrigeren EIQ. Das sind Schätzungen nach Methodik und Annahmen des Berichts, keine universellen Messwerte oder unabhängigen Konsenszahlen. ([PG-Economics-Bericht](https://pgeconomics.co.uk/pdf/Globalimpactbiotechcropsfinalreportoctober2022.pdf), [begutachtete Analyse zum Pestizideinsatz](https://pmc.ncbi.nlm.nih.gov/articles/PMC9578716/))
+
+Herbizidtolerante Kulturen können Unkrautbekämpfung und Bodenbearbeitung beeinflussen. Ob konservierende oder pfluglose Verfahren eingesetzt werden, hängt aber auch von Kultur, Region, Betrieb und Unkrautdruck ab. Pflugloser Anbau ist nicht auf GM-Systeme beschränkt; Kohlenstoff- und Treibhausgasbilanzen hängen von Boden, Klima und Bewirtschaftung ab.
+
 ### 7.1 USA: Zuständigkeiten der Behörden
 Der 1986 geschaffene Coordinated Framework verteilt die Aufsicht nach Verwendungszweck und gesetzlicher Zuständigkeit. USDA-APHIS erfasst bestimmte veränderte Organismen mit möglichen Risiken für die Pflanzengesundheit. Die FDA ist hauptsächlich für die Sicherheit von Lebens- und Futtermitteln zuständig; ihre Beratung zu neuen Pflanzensorten ist freiwillig, und es gibt keine allgemeine FDA-Vorabzulassung für jede neue Sorte. Die EPA reguliert pflanzeneigene Schutzstoffe (PIPs), etwa bestimmte Bt-Proteine, nach dem Pestizidrecht. Das US-System pauschal als rein „produktbasiert“ zu bezeichnen, greift daher zu kurz.
 

@@ -134,6 +134,12 @@ O relatório e o resumo da ISAAA informam que, em 2024, mais de 20 culturas biot
 
 O resumo da ISAAA de 2024 lista Brasil, Argentina, Índia e Canadá depois dos Estados Unidos entre os principais produtores. Área, composição de culturas e proporções de adoção devem ser associadas a um ano e a uma série de dados específicos. A posição em um ano não prova que uma característica seja indispensável à agricultura de um país nem explica suas motivações políticas. Tratar a Europa como um padrão único oculta diferenças entre países, culturas e usos aprovados. ([Resumo da ISAAA de 2024](https://www.isaaa.org/kc/cropbiotechupdate/article/default.asp?ID=21764))
 
+### 4.3 Avaliação da produtividade, economia e plantio direto
+
+O relatório da PG Economics estima que, entre 1996 e 2020, a renda agrícola acumulada aumentou US$ 261,3 bilhões: atribui 72% a ganhos de produtividade/produção, incluindo a soja de segunda safra na América do Sul, e 28% à redução de custos. Em comparação com um cenário modelado de culturas convencionais, estima também 748,6 milhões de kg a menos de ingrediente ativo (7,2%) e redução de 17,3% no EIQ. São estimativas conforme os métodos e pressupostos do relatório, não efeitos universais medidos nem números de consenso independente. ([Relatório da PG Economics](https://pgeconomics.co.uk/pdf/Globalimpactbiotechcropsfinalreportoctober2022.pdf), [análise revisada por pares sobre pesticidas](https://pmc.ncbi.nlm.nih.gov/articles/PMC9578716/))
+
+Culturas tolerantes a herbicidas podem influenciar o controle de plantas daninhas e o preparo do solo, mas a adoção de plantio direto ou conservação também depende da cultura, região, manejo e pressão de plantas daninhas. O plantio direto não é exclusivo de sistemas GM; carbono do solo e gases de efeito estufa variam conforme solo, clima e manejo.
+
 ### 7.1 Estados Unidos: competências das agências
 A estrutura federal coordenada de 1986 distribui a supervisão conforme o uso e as leis aplicáveis. O USDA-APHIS trata de certos organismos modificados que podem representar riscos à saúde vegetal. A FDA tem responsabilidade principal pela segurança de alimentos e rações; sua consulta sobre novas variedades é voluntária, e não há aprovação prévia geral da FDA para toda nova variedade. A EPA regula protetores incorporados às plantas (PIP), como certas proteínas Bt, sob leis de pesticidas. Portanto, descrever todo o sistema dos EUA simplesmente como “baseado no produto” é impreciso.
 
