@@ -17,7 +17,7 @@ tags:
   - "Fisika Non-linear"
 ---
 
-Ambil segenggam pasir pantai kering, butiran-butiran kecil akan mengalir lembut di sela-sela jari laksana air. Namun, tumpuk pasir tersebut menjadi gundukan dan berdirilah di atasnya: pasir itu akan menopang bobot tubuh Anda sekokoh pelat beton. Tuang pasir ke dalam jam pasir: ia mengalir seperti fluida, namun laju alirannya konstan sejak awal hingga butir terakhir. Kocok toples kacang campuran: kacang Brasil yang paling besar dan berat justru terdorong ke permukaan.
+Ambil segenggam pasir pantai kering, butiran-butiran kecil akan mengalir lembut di sela-sela jari laksana air. Namun, tumpuk pasir tersebut menjadi gundukan dan berdirilah di atasnya: pasir itu akan menopang bobot tubuh Anda sekokoh pelat beton. Tuang pasir ke dalam corong atau jam pasir: pasir mengalir seperti fluida. Jika bukaannya cukup besar, laju aliran tunak bahan granular dapat hanya sedikit bergantung pada tinggi isi. Kocok toples kacang campuran: kacang Brasil yang paling besar dan berat justru terdorong ke permukaan.
 
 Pasir, biji-bijian, bubuk farmasi, dan regolit pada asteroid: semua kumpulan makroskopis partikel diskrit ini disebut dalam fisika sebagai <strong>materi butiran (Granular Matter)</strong>.
 

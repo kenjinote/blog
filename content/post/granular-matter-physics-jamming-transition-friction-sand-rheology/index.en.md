@@ -17,7 +17,7 @@ tags:
   - "Nonlinear Physics"
 ---
 
-Scoop up a handful of dry beach sand, and the tiny grains slip smoothly through your fingers like water. Yet, heap that very same sand into a mound and stand upon it, and it supports your full body weight as rigidly as a slab of reinforced concrete. Pour sand into a funnel or an hourglass, and it flows like a viscous fluid—yet, unlike water escaping a reservoir, its drainage rate remains perfectly constant from the moment the top bulb is full until the very last grain drops, completely oblivious to the height of the column above it. Vibrate a container of mixed grains, and instead of sinking according to density, the largest and heaviest Brazil nuts spontaneously rise to the surface.
+Scoop up a handful of dry beach sand, and the tiny grains slip smoothly through your fingers like water. Yet, heap that very same sand into a mound and stand upon it, and it supports your full body weight as rigidly as a slab of reinforced concrete. Pour sand into a funnel or an hourglass, and it flows like a fluid. For a sufficiently large outlet, the steady discharge rate of granular material may depend only weakly on the fill height. Vibrate a container of mixed grains, and instead of sinking according to density, the largest and heaviest Brazil nuts spontaneously rise to the surface.
 
 Sand, grain, sugar, pharmaceutical powders, coal heaps, and cosmic regolith blanketing distant asteroids—all of these macroscopic collections of discrete particles are known in physics as <strong>granular matter</strong>.
 

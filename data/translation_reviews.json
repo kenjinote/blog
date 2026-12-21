@@ -90168,133 +90168,133 @@
       "source": "post/granular-matter-physics-jamming-transition-friction-sand-rheology/index.ja.md",
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "658ec6db39ea8eb9d6496e9f0f4ce56672dcb3602ab0e9cf0320f0b8fe02d5c1",
-      "translationHash": "c923968fa9e3b2193ca55f88b770dd1425d11fbcd51ee5494ec7d370d2ddc0ca",
+      "sourceHash": "a005531057d67e347a9d0d0d8b7adcf7c5cf4ba7ee71e828be32484d27f1a258",
+      "translationHash": "12908c0393badc3264ed6df9f762f1ecd493db2899e1ae5d78b7903f7ff23f89",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/granular-matter-physics-jamming-transition-friction-sand-rheology/review.json",
-      "evidenceHash": "89fdaab72acd65c5f47e76dbd4217bad605ec89fff36558af84f4ac92d1beb4b",
+      "evidenceHash": "3b27d52291d599b7d5b89b431cd19bbc45b1114ffaa5660a93a285c1a09f3b62",
       "scopeIncomplete": false
     },
     "post/granular-matter-physics-jamming-transition-friction-sand-rheology/index.zh-cn.md": {
       "source": "post/granular-matter-physics-jamming-transition-friction-sand-rheology/index.ja.md",
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "658ec6db39ea8eb9d6496e9f0f4ce56672dcb3602ab0e9cf0320f0b8fe02d5c1",
-      "translationHash": "915334c127315c2bae4ee61243c9a9bff12e4e82bfc81244e751793f4c2f7c40",
+      "sourceHash": "a005531057d67e347a9d0d0d8b7adcf7c5cf4ba7ee71e828be32484d27f1a258",
+      "translationHash": "4fbb88e593b848c2c76aa5d270d1d65b42741923124eb17e40a0e85d4e22a0bd",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/granular-matter-physics-jamming-transition-friction-sand-rheology/review.json",
-      "evidenceHash": "fb32bfb5a3994082f440e115c6b545f7081c30280de1dfd129aaa9bb17578204",
-      "scopeIncomplete": true
+      "evidenceHash": "90cad7797c2f45261ac99296d69f0091b82b1f1802db517f7d134eba7b5301db",
+      "scopeIncomplete": false
     },
     "post/granular-matter-physics-jamming-transition-friction-sand-rheology/index.es.md": {
       "source": "post/granular-matter-physics-jamming-transition-friction-sand-rheology/index.ja.md",
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "658ec6db39ea8eb9d6496e9f0f4ce56672dcb3602ab0e9cf0320f0b8fe02d5c1",
-      "translationHash": "28d020683aedb291ed549a6c2c3ca7da0b43db9f62ca8dc5e62d1e6b9e019230",
+      "sourceHash": "a005531057d67e347a9d0d0d8b7adcf7c5cf4ba7ee71e828be32484d27f1a258",
+      "translationHash": "272bfbb3b3a7d108698fb2e5bd3cfe06812dbb685f816737f1c2084f0790df30",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/granular-matter-physics-jamming-transition-friction-sand-rheology/review.json",
-      "evidenceHash": "657c2e878bf1d19e27019bcc99891b11818461e0b30c483884aa6a68f66f5b58",
-      "scopeIncomplete": true
+      "evidenceHash": "4482b5e4d40fdb4a3c7e72194022ca9c93b6c692a1d4d672445abcb80053198a",
+      "scopeIncomplete": false
     },
     "post/granular-matter-physics-jamming-transition-friction-sand-rheology/index.ko.md": {
       "source": "post/granular-matter-physics-jamming-transition-friction-sand-rheology/index.ja.md",
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "658ec6db39ea8eb9d6496e9f0f4ce56672dcb3602ab0e9cf0320f0b8fe02d5c1",
-      "translationHash": "a50f68efa7a4a1694fe6f3b179138dec628a39211c918efe72e9e1f43d3c6fb7",
+      "sourceHash": "a005531057d67e347a9d0d0d8b7adcf7c5cf4ba7ee71e828be32484d27f1a258",
+      "translationHash": "d82519b138df07a4969873b846a66772d485aaa4ca05e4d38ede05717aaccfaf",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/granular-matter-physics-jamming-transition-friction-sand-rheology/review.json",
-      "evidenceHash": "976341d8a8a5395dea5769e3cb376f74eb0285e51d92830f2a494146a97826e8",
-      "scopeIncomplete": true
+      "evidenceHash": "a24140e8fd65ddfd0acbad0adfbaabf079eda2ffd986e96a425ae76a4f969eb5",
+      "scopeIncomplete": false
     },
     "post/granular-matter-physics-jamming-transition-friction-sand-rheology/index.pt.md": {
       "source": "post/granular-matter-physics-jamming-transition-friction-sand-rheology/index.ja.md",
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "658ec6db39ea8eb9d6496e9f0f4ce56672dcb3602ab0e9cf0320f0b8fe02d5c1",
-      "translationHash": "c03dc85aa8f7aaee06750e982019988b10d71452e521b9cef980f1909b414876",
+      "sourceHash": "a005531057d67e347a9d0d0d8b7adcf7c5cf4ba7ee71e828be32484d27f1a258",
+      "translationHash": "cb499dc37b613a59dfe62bbbf0aa548561d4b0474f0c2c2ad466189cf9784186",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/granular-matter-physics-jamming-transition-friction-sand-rheology/review.json",
-      "evidenceHash": "96e340190841732e41b8dcc3fa0f2d16069e2a963a722b0ab6a48e6e91b36812",
-      "scopeIncomplete": true
+      "evidenceHash": "8825a54c0354515520cd51b36778c90d8500f0032b3a49f89b94b1b50c10e651",
+      "scopeIncomplete": false
     },
     "post/granular-matter-physics-jamming-transition-friction-sand-rheology/index.zh-tw.md": {
       "source": "post/granular-matter-physics-jamming-transition-friction-sand-rheology/index.ja.md",
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "658ec6db39ea8eb9d6496e9f0f4ce56672dcb3602ab0e9cf0320f0b8fe02d5c1",
-      "translationHash": "6326611540a3417cc59ead9acb2ec95371c6c3c927b09da8faec531efc7af339",
+      "sourceHash": "a005531057d67e347a9d0d0d8b7adcf7c5cf4ba7ee71e828be32484d27f1a258",
+      "translationHash": "df9993eb523d027e309ee67809201cd280affe3e68479a72f429783d9f34d4dc",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/granular-matter-physics-jamming-transition-friction-sand-rheology/review.json",
-      "evidenceHash": "5297d3a1a32ee26a8bf8c45162837563e083a15d9bcd89ecd7e8ef1f21b21dc1",
-      "scopeIncomplete": true
+      "evidenceHash": "eef2622facfac186915daa55e30a17776852e23adea6123352779a107144edd4",
+      "scopeIncomplete": false
     },
     "post/granular-matter-physics-jamming-transition-friction-sand-rheology/index.hi.md": {
       "source": "post/granular-matter-physics-jamming-transition-friction-sand-rheology/index.ja.md",
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "658ec6db39ea8eb9d6496e9f0f4ce56672dcb3602ab0e9cf0320f0b8fe02d5c1",
-      "translationHash": "05bdd18ebd063cf3f4bdb70b6fc5a22d2e9eaf127a28dfc0a4714652e5452b2b",
+      "sourceHash": "a005531057d67e347a9d0d0d8b7adcf7c5cf4ba7ee71e828be32484d27f1a258",
+      "translationHash": "12af2716fb8ea77c75e8200586e962bbca5fdcdc6557b6c8897759baee495068",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/granular-matter-physics-jamming-transition-friction-sand-rheology/review.json",
-      "evidenceHash": "17fdc43a3b62b27a3870b1c51f9327db25e3477b1d9aec7bc0e49ed74d78b9c7",
-      "scopeIncomplete": true
+      "evidenceHash": "c6a5a0a0695b0c507f0fcdba04626a4cfc334c2fff554521bdf930ec9a0be537",
+      "scopeIncomplete": false
     },
     "post/granular-matter-physics-jamming-transition-friction-sand-rheology/index.fr.md": {
       "source": "post/granular-matter-physics-jamming-transition-friction-sand-rheology/index.ja.md",
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "658ec6db39ea8eb9d6496e9f0f4ce56672dcb3602ab0e9cf0320f0b8fe02d5c1",
-      "translationHash": "f3acc22da3f62d4d9c38536f7b69c4b2c1e4248febf036a4743c95c84a5e60f8",
+      "sourceHash": "a005531057d67e347a9d0d0d8b7adcf7c5cf4ba7ee71e828be32484d27f1a258",
+      "translationHash": "72fd840ba687562f2cfb402680d96b28bdca1bba9c8b38b53d46be0380e7ec7d",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/granular-matter-physics-jamming-transition-friction-sand-rheology/review.json",
-      "evidenceHash": "c2ac51fa6801f50f403c5ee9fc3e135f4b09e4a16dfa026ec3c36beee096d00d",
-      "scopeIncomplete": true
+      "evidenceHash": "050d182a2c332f3e14c02ccfdacc7a444dab5b389f1ec9244bb1fbccab3efff2",
+      "scopeIncomplete": false
     },
     "post/granular-matter-physics-jamming-transition-friction-sand-rheology/index.de.md": {
       "source": "post/granular-matter-physics-jamming-transition-friction-sand-rheology/index.ja.md",
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "658ec6db39ea8eb9d6496e9f0f4ce56672dcb3602ab0e9cf0320f0b8fe02d5c1",
-      "translationHash": "85bbbe8a78a1539091d87ec1f8785bd9cdd5dbdaf65b49bb1a061fd3eaf6cd75",
+      "sourceHash": "a005531057d67e347a9d0d0d8b7adcf7c5cf4ba7ee71e828be32484d27f1a258",
+      "translationHash": "7bab24af25c9c946a8c41e692554752cd1ec210c7eb822f9d5f308bad30082ad",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/granular-matter-physics-jamming-transition-friction-sand-rheology/review.json",
-      "evidenceHash": "5baf582e04de62a3adda439b68bbf9caf0331256e6383a67053c3826fed21adc",
-      "scopeIncomplete": true
+      "evidenceHash": "36b7514d69fc4390956a3618c0c5f98c303a273d14d23503bb2377365d985efd",
+      "scopeIncomplete": false
     },
     "post/granular-matter-physics-jamming-transition-friction-sand-rheology/index.ar.md": {
       "source": "post/granular-matter-physics-jamming-transition-friction-sand-rheology/index.ja.md",
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "658ec6db39ea8eb9d6496e9f0f4ce56672dcb3602ab0e9cf0320f0b8fe02d5c1",
-      "translationHash": "e077d6779245d0cde1026381b148f9af93050e1e0d9474d3b0b1183546147996",
+      "sourceHash": "a005531057d67e347a9d0d0d8b7adcf7c5cf4ba7ee71e828be32484d27f1a258",
+      "translationHash": "6ada1b14c0b8641cc795060c665a3b6556b3486cf024c2578017eabd9040a87c",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/granular-matter-physics-jamming-transition-friction-sand-rheology/review.json",
-      "evidenceHash": "ebb292b1f91d1bb37e18706e8bf399cefc5a2833b14e7ea211547ba5223e72e2",
-      "scopeIncomplete": true
+      "evidenceHash": "c2689c1566522ac97836e74c204064510144a75237c2df3e9745a13211b26a80",
+      "scopeIncomplete": false
     },
     "post/granular-matter-physics-jamming-transition-friction-sand-rheology/index.ru.md": {
       "source": "post/granular-matter-physics-jamming-transition-friction-sand-rheology/index.ja.md",
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "658ec6db39ea8eb9d6496e9f0f4ce56672dcb3602ab0e9cf0320f0b8fe02d5c1",
-      "translationHash": "ded07d0a63f841e118847b52b45d1111889e745d776d81cfaa578dfee45be7c3",
+      "sourceHash": "a005531057d67e347a9d0d0d8b7adcf7c5cf4ba7ee71e828be32484d27f1a258",
+      "translationHash": "4e67bd532458ba0f0035930917383b045280e7131e5f45aeefc274fe86cdac94",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/granular-matter-physics-jamming-transition-friction-sand-rheology/review.json",
-      "evidenceHash": "3431e0314cc7701f0902a7a077c7c46c1082eedaf8691f6201f05322d1655eb3",
-      "scopeIncomplete": true
+      "evidenceHash": "6f9ba3b5fd35c6fff5c60db9075c61f92265ea3cc756d926840b316742e38e41",
+      "scopeIncomplete": false
     },
     "post/granular-matter-physics-jamming-transition-friction-sand-rheology/index.id.md": {
       "source": "post/granular-matter-physics-jamming-transition-friction-sand-rheology/index.ja.md",
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "658ec6db39ea8eb9d6496e9f0f4ce56672dcb3602ab0e9cf0320f0b8fe02d5c1",
-      "translationHash": "40db58790acace0dec25ccd80cce24caf7743b0bde0c9f3a9ea8d2ae7b7feb58",
+      "sourceHash": "a005531057d67e347a9d0d0d8b7adcf7c5cf4ba7ee71e828be32484d27f1a258",
+      "translationHash": "4433b30b294c2ee0abe8a80cbdadf33eba171620b6fd4b74995827b059c8b25e",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/granular-matter-physics-jamming-transition-friction-sand-rheology/review.json",
-      "evidenceHash": "79f68e0f1b96168cb0cdedcd39c7d10ee525f44f8b17c42d913a56637957dc21",
-      "scopeIncomplete": true
+      "evidenceHash": "401ce16a48a6d534a3cce4a20af7b82dad37c8cd6707f6276d94fba0f9440be0",
+      "scopeIncomplete": false
     }
   },
   "updatedAt": "2026-12-21"

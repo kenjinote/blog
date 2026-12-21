@@ -17,7 +17,7 @@ tags:
   - "Physique non linéaire"
 ---
 
-Prenez une poignée de sable sec sur la plage : les grains s'écoulent entre vos doigts avec la fluidité de l'eau. Pourtant, empilez ce même sable en tas et montez dessus : il soutient le poids d'un adulte avec la rigidité d'une dalle de béton. Versez du sable dans un sablier : il s'écoule comme un fluide, mais son débit reste rigoureusement constant du début à la fin, insensible à la hauteur de la colonne de sable restante. Secouez une boîte de noix mélangées : les grosses noix du Brésil ne coulent pas, mais remontent spontanément à la surface.
+Prenez une poignée de sable sec sur la plage : les grains s'écoulent entre vos doigts avec la fluidité de l'eau. Pourtant, empilez ce même sable en tas et montez dessus : il soutient le poids d'un adulte avec la rigidité d'une dalle de béton. Versez du sable dans un entonnoir ou un sablier : il s'écoule comme un fluide. Pour une ouverture suffisamment grande, le débit granulaire en régime stationnaire peut dépendre assez peu de la hauteur de remplissage. Secouez une boîte de noix mélangées : les grosses noix du Brésil ne coulent pas, mais remontent spontanément à la surface.
 
 Sable, céréales, poudres pharmaceutiques, minerais broyés ou régolithe recouvrant les astéroïdes : tous ces ensembles macroscopiques de particules discrètes constituent ce que la physique nomme la <strong>matière granulaire (Granular Matter)</strong>.
 

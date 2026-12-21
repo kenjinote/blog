@@ -17,7 +17,7 @@ tags:
   - "Física não linear"
 ---
 
-Apanhe um punhado de areia seca na praia e os pequenos grãos escorrerão pelos seus dedos com a fluidez da água. No entanto, amontoe essa mesma areia e suba nela: ela sustentará todo o seu peso com a firmeza de uma laje de concreto. Despeje areia em uma ampulheta e ela fluirá como um fluido; mas, ao contrário da água, a vazão de uma ampulheta permanece estritamente constante do início ao fim. Agite uma lata de castanhas mistas e as maiores castanhas-do-pará subirão misteriosamente até o topo.
+Apanhe um punhado de areia seca na praia e os pequenos grãos escorrerão pelos seus dedos com a fluidez da água. No entanto, amontoe essa mesma areia e suba nela: ela sustentará todo o seu peso com a firmeza de uma laje de concreto. Despeje areia em um funil ou numa ampulheta e ela fluirá como um fluido. Com uma abertura suficientemente grande, a vazão granular em regime estacionário pode depender pouco da altura de enchimento. Agite uma lata de castanhas mistas e as maiores castanhas-do-pará subirão misteriosamente até o topo.
 
 Areia, grãos agrícolas, pós farmacêuticos e o regolito em asteroides distantes: todos esses aglomerados macroscópicos de partículas discretas são denominados na física como <strong>matéria granular (Granular Matter)</strong>.
 

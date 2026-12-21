@@ -17,7 +17,7 @@ tags:
   - "Nichtlineare Physik"
 ---
 
-Nimmt man eine Handvoll trockenen Sand am Strand auf, rinnen die feinen Körner wie Wasser geschmeidig durch die Finger. Häuft man denselben Sand jedoch zu einem Hügel auf und tritt darauf, trägt er das volle Körpergewicht eines Erwachsenen so starr wie eine massive Betonplatte. Schüttet man Sand in einen Trichter oder eine Sanduhr, fließt er wie eine Flüssigkeit – doch im Gegensatz zu Wasser, dessen Ausflussgeschwindigkeit mit sinkendem Füllstand abnimmt, rieselt die Sanduhr vom ersten bis zum letzten Korn mit absolut konstanter Rate. Schüttelt man einen Behälter mit gemischten Nüssen, sinken die schweren Paranüsse nicht etwa nach unten, sondern steigen wie von Geisterhand an die Oberfläche.
+Nimmt man eine Handvoll trockenen Sand am Strand auf, rinnen die feinen Körner wie Wasser geschmeidig durch die Finger. Häuft man denselben Sand jedoch zu einem Hügel auf und tritt darauf, trägt er das volle Körpergewicht eines Erwachsenen so starr wie eine massive Betonplatte. Schüttet man Sand in einen Trichter oder eine Sanduhr, fließt er wie eine Flüssigkeit. Bei einer ausreichend großen Öffnung kann der stationäre Massenstrom granularer Materialien nur schwach von der Füllhöhe abhängen. Schüttelt man einen Behälter mit gemischten Nüssen, sinken die schweren Paranüsse nicht etwa nach unten, sondern steigen wie von Geisterhand an die Oberfläche.
 
 Sand, Getreide, Kaffeepulver, Schotter, pharmazeutische Pellets und der Regolith auf fernen Asteroiden – all diese gigantischen Ansammlungen makroskopischer, diskreter Partikel bezeichnet die Physik als <strong>granulare Materie (Granular Matter)</strong>.
 

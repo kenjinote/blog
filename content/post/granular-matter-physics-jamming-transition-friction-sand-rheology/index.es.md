@@ -17,7 +17,7 @@ tags:
   - "Física no lineal"
 ---
 
-Tome un puñado de arena seca en la playa y los granos resbalarán entre sus dedos con la fluidez del agua. Sin embargo, apile esa misma arena y camine sobre ella: sostendrá su peso corporal con la firmeza del hormigón armado. Vierta arena en un embudo y fluirá como un fluido; pero a diferencia del agua, la velocidad de salida de un reloj de arena permanece estrictamente constante desde el principio hasta el final. Sacuda un recipiente de frutos secos y las nueces de Brasil más grandes ascenderán misteriosamente a la superficie.
+Tome un puñado de arena seca en la playa y los granos resbalarán entre sus dedos con la fluidez del agua. Sin embargo, apile esa misma arena y camine sobre ella: sostendrá su peso corporal con la firmeza del hormigón armado. Vierta arena en un embudo o un reloj de arena y fluirá como un fluido. Con una abertura suficientemente grande, el caudal granular en régimen estacionario puede depender poco de la altura de llenado. Sacuda un recipiente de frutos secos y las nueces de Brasil más grandes ascenderán misteriosamente a la superficie.
 
 Arena, granos agrícolas, polvos farmacéuticos y el regolito que recubre los asteroides: estos conjuntos macroscópicos de partículas discretas se denominan en física <strong>materia granular (Granular Matter)</strong>.
 
