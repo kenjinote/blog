@@ -51,6 +51,8 @@ flowchart LR
 ### 1.3 拜罗伊特、卢·冯·萨洛梅与漂泊岁月
 尼采与瓦格纳的关系逐渐变化。1876年首届拜罗伊特音乐节上演了《尼伯龙根的指环》；音乐节令尼采失望。此后，他的批评也转向瓦格纳的德国民族主义及其对基督教的靠近。《帕西法尔》从1877年起构思，1882年首演；因此，它不是1876年拜罗伊特上演的作品，也不是当时决裂的直接事件。1882年，尼采经共同朋友保罗·雷结识卢·冯·萨洛梅。三人进行了深入的思想交流。尼采似乎对萨洛梅怀有爱慕，但两人没有发展为恋人；萨洛梅和雷迁往柏林后，友谊恶化。尼采在1882年夏天前后已经开始构思《查拉图斯特拉如是说》，不宜把萨洛梅视为该书的决定性成因。由于长期患病，尼采于1879年辞去巴塞尔教职，之后作为独立作者辗转于热那亚、尼斯、都灵和席尔斯-玛利亚等地，写下《人性的，太人性的》《朝霞》《快乐的科学》《查拉图斯特拉如是说》《善恶的彼岸》和《道德的谱系》等作品。
 
+补充资料：[Lou von Salomé — Cambridge University Press](https://www.cambridge.org/core/books/abs/nietzsche/lou-salome/AB90BD96F7D044190C97B1D467CD6703).
+
 ### 1.4 都灵危机、逝世与遗稿
 1889年1月3日，尼采在都灵精神崩溃，此后未能恢复。一个流传甚广但细节未获充分证实的故事称，他抱住了一匹遭鞭打的马；这一故事不能证明崩溃的原因。尼采于1900年8月25日在魏玛去世。其妹伊丽莎白·福斯特-尼采与合作者在他去世后从遗稿中选取笔记，编成《权力意志》出版。尼采本人并未完成或出版这部书，其编辑史仍有争议。后来的政治及纳粹挪用包含选择性解读，不能简单归因于其妹一人。乔治·科利与马齐诺·蒙蒂纳里的批判版按有文献依据的时间顺序整理笔记。来源：[SEP: Nietzsche’s Life and Works](https://plato.stanford.edu/entries/nietzsche-life-works/)、[莱比锡大学档案馆](https://universitaetsarchivleipzig.de/friedrich-nietzsche-wurde-1869-zum-doktor-der-philosophie-in-absentia-ernannt/)、[Cambridge: The Revaluation](https://www.cambridge.org/core/books/abs/nietzsche/revaluation/C78C0DB269C524A9D9BAACF5A50C91CF)、[Cambridge Companion to Wagner 年表](https://assets.cambridge.org/97805216/42996/frontmatter/9780521642996_frontmatter.pdf)。
 

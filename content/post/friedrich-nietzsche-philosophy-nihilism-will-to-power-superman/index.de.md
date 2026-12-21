@@ -57,6 +57,8 @@ Die Beziehung zu Wagner veränderte sich allmählich. Beim ersten Bayreuther Fes
 
 Wegen seiner chronischen gesundheitlichen Beschwerden trat Nietzsche 1879 von seiner Professur zurück. Danach lebte er als unabhängiger Autor an wechselnden Orten, darunter Genua, Nizza, Turin und Sils-Maria im Engadin. In diesen Jahren entstanden unter anderem *Menschliches, Allzumenschliches*, *Morgenröthe*, *Die fröhliche Wissenschaft*, *Also sprach Zarathustra*, *Jenseits von Gut und Böse*, *Zur Genealogie der Moral* und *Götzen-Dämmerung*.
 
+Weiterführende Quelle：[Lou von Salomé — Cambridge University Press](https://www.cambridge.org/core/books/abs/nietzsche/lou-salome/AB90BD96F7D044190C97B1D467CD6703).
+
 ### 1.4 Zusammenbruch in Turin und die Geschichte des Nachlasses
 Am 3. Januar 1889 erlitt Nietzsche in Turin einen Zusammenbruch, von dem er sich nicht mehr erholte. Eine verbreitete, aber nicht hinreichend gesicherte Erzählung berichtet, er habe sich beim Anblick eines geschlagenen Pferdes um dessen Hals geworfen. Sie belegt weder den genauen Ablauf noch die Ursache des Zusammenbruchs. Nietzsche starb am 25. August 1900 in Weimar.
 

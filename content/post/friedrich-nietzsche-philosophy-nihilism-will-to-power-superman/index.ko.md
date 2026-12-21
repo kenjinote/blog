@@ -49,6 +49,8 @@ flowchart LR
 ### 1.3 바이로이트, 루 안드레아스-잘로메, 방랑의 시기
 니체와 바그너의 관계는 시간이 흐르며 달라졌습니다. 1876년 첫 바이로이트 음악제에서는 《니벨룽의 반지》 연작이 공연되었고, 음악제는 니체를 실망시켰습니다. 이후 니체의 비판은 바그너의 독일 민족주의와 기독교 쪽으로의 전향에도 향했습니다. 《파르지팔》은 1877년부터 구상이 진행되어 1882년에 초연되었으므로, 1876년 바이로이트에서 공연된 작품이나 그때 결별을 직접 일으킨 사건으로 볼 수 없습니다. 1882년 니체는 공통 친구 파울 레를 통해 루 폰 잘로메를 만났습니다. 세 사람은 깊이 있는 지적 교류를 나누었습니다. 니체가 잘로메에게 연애 감정을 품었던 것으로 보이지만 두 사람은 연인이 되지 않았고, 잘로메와 레가 베를린으로 옮긴 뒤 우정은 악화되었습니다. 니체는 1882년 여름 무렵 《차라투스트라는 이렇게 말했다》의 구상에 착수했으므로 잘로메를 작품의 결정적 원인으로 설명해서는 안 됩니다. 만성 질환으로 니체는 1879년 바젤의 교수직을 그만두었습니다. 이후 제노바, 니스, 토리노, 질스마리아 등을 옮겨 다니며 독립 저술가로 살았고, 《인간적인, 너무나 인간적인》, 《아침놀》, 《즐거운 학문》, 《차라투스트라는 이렇게 말했다》, 《선악의 저편》, 《도덕의 계보》 등을 썼습니다.
 
+추가 자료：[Lou von Salomé — Cambridge University Press](https://www.cambridge.org/core/books/abs/nietzsche/lou-salome/AB90BD96F7D044190C97B1D467CD6703).
+
 ### 1.4 토리노의 위기와 사후 노트 편집
 1889년 1월 3일 니체는 토리노에서 정신적 붕괴를 겪었고 이후 회복하지 못했습니다. 채찍에 맞는 말을 끌어안았다는 널리 알려진 일화가 있지만 세부 내용은 확실하지 않으며 붕괴의 원인을 입증하지 못합니다. 니체는 1900년 8월 25일 바이마르에서 사망했습니다. 사후 여동생 엘리자베트 푀르스터-니체와 협력자들은 유고 노트 일부를 골라 《권력에의 의지》라는 책으로 출간했습니다. 니체는 이 책을 완성하거나 출판하지 않았으며 편집 경위는 논쟁적입니다. 훗날 나치와 여러 정치 세력의 수용은 텍스트를 선택적으로 이용했으며, 이를 여동생 한 사람의 책임으로만 돌릴 수 없습니다. 조르조 콜리와 마치노 몬티나리의 비판판은 노트를 확인 가능한 연대순으로 제시했습니다. 출처: [SEP: Nietzsche’s Life and Works](https://plato.stanford.edu/entries/nietzsche-life-works/), [라이프치히 대학 문서보관소](https://universitaetsarchivleipzig.de/friedrich-nietzsche-wurde-1869-zum-doktor-der-philosophie-in-absentia-ernannt/), [Cambridge: The Revaluation](https://www.cambridge.org/core/books/abs/nietzsche/revaluation/C78C0DB269C524A9D9BAACF5A50C91CF), [Cambridge Companion to Wagner 연표](https://assets.cambridge.org/97805216/42996/frontmatter/9780521642996_frontmatter.pdf).
 
