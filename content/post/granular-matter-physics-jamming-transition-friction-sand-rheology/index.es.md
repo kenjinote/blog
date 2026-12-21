@@ -27,16 +27,32 @@ En este artículo exploraremos su singular mecánica: el efecto Janssen y la sat
 
 ---
 
-## 1. Naturaleza atérmica y disipación irreversible
+## 1. El cuarto estado de la materia: naturaleza atérmica y disipación irreversible
 
-Para un grano de arena de cuarzo de $1\,\text{mm}$ de diámetro ($m \approx 1.3\,\text{mg}$), elevarlo una altura igual a su tamaño requiere:
-$$\Delta E_g = m g h \approx 1.28 \times 10^{-8}\,\text{J}$$
-La relación con la fluctuación térmica ambiental ($k_B T \approx 4.14 \times 10^{-21}\,\text{J}$) es superior a <strong>$3 \times 10^{12}$</strong>.
+### 1.1 Fluctuaciones térmicas despreciables a escala del grano
 
-Esta comparación muestra que, a escala del tamaño del grano, las fluctuaciones térmicas suelen ser despreciables para reordenar granos de aproximadamente 1 mm. Sin embargo, no significa que la temperatura termodinámica ni toda magnitud llamada «temperatura efectiva» sea el cero absoluto. En sistemas granulares impulsados, la temperatura granular puede describir, por ejemplo, las fluctuaciones de velocidad; su significado y valor dependen del estado y de la definición utilizada.（[Baldassarri et al. (2005)](https://arxiv.org/abs/cond-mat/0501488); [Bi et al. (2015)](https://arxiv.org/abs/1404.1854)）
+En la termodinámica que describe fluidos moleculares y medios continuos como el agua y el aire, la energía térmica $k_B T$ es proporcional a la temperatura absoluta $T$. A temperatura ambiente ($300\,\text{K}$), $k_B T$ vale aproximadamente $4.14 \times 10^{-21}\,\text{J}$; $k_B$ es la constante de Boltzmann. Esta energía impulsa el movimiento browniano de las moléculas y da lugar, entre otros fenómenos, a la difusión.
 
----
+Consideremos un grano de cuarzo habitual de diámetro $d = 1\,\text{mm}$ y densidad $\rho = 2.5 \times 10^3\,\text{kg/m}^3$. Su masa $m$ es:
+$$m = \frac{\pi}{6} \rho d^3 \approx \frac{3.1416}{6} \times (2500) \times (10^{-3})^3 \approx 1.31 \times 10^{-6}\,\text{kg} = 1.31\,\text{mg}$$
 
+La energía potencial gravitatoria $\Delta E_g$ necesaria para elevar este grano una altura igual a su diámetro ($h = 1\,\text{mm}$) es:
+$$\Delta E_g = m g h = (1.31 \times 10^{-6}\,\text{kg}) \times (9.8\,\text{m/s}^2) \times (10^{-3}\,\text{m}) \approx 1.28 \times 10^{-8}\,\text{J}$$
+
+La relación entre esta energía y la térmica es:
+$$\frac{\Delta E_g}{k_B T} \approx \frac{1.28 \times 10^{-8}}{4.14 \times 10^{-21}} \approx 3.1 \times 10^{12}$$
+
+Esta comparación indica que, para granos de alrededor de 1 mm, las fluctuaciones térmicas suelen ser despreciables a la escala del grano para provocar reordenamientos. No significa que la temperatura termodinámica, ni toda magnitud denominada «temperatura efectiva», sea el cero absoluto. En sistemas granulares impulsados, la temperatura granular puede describir las fluctuaciones de velocidad; su significado y valor dependen del estado y de la definición utilizada ([Baldassarri et al. (2005)](https://arxiv.org/abs/cond-mat/0501488); [Bi et al. (2015)](https://arxiv.org/abs/1404.1854)).
+
+```mermaid
+flowchart TD
+    subgraph ComparacionTermodinamica["Sistemas moleculares frente a materia granular"]
+        Molecular["Sistemas moleculares (agua y gases)<br>Energía térmica k_B T ≫ gravedad<br>Movimiento browniano espontáneo y entropía"]
+        Granular["Materia granular (arena y granos)<br>Gravedad mgh ≫ k_B T (relación de 10^12)<br>Reordenamiento térmico despreciable a escala del grano"]
+    end
+    Molecular --> Equilibrio["Rige la termodinámica de equilibrio"]
+    Granular --> NoEquilibrio["No equilibrio, disipación por fricción y bloqueo metaestable"]
+```
 
 ### 1.2 Disipación de energía en colisiones inelásticas
 
@@ -106,7 +122,7 @@ La escala $D^{5/2}$ concuerda con un área efectiva del orden de $D^2$ multiplic
 Cuando la abertura es pequeña respecto a las partículas, pueden formarse arcos temporales o persistentes que obstruyen el paso y detienen el flujo. La probabilidad de atasco depende de más factores que la relación de tamaños: también cuentan la forma y fricción de las partículas, la geometría del orificio, la deformabilidad y las vibraciones. Por ello, no existe un único valor crítico universal de $D/d$ ([Wang et al. (2021)](https://arxiv.org/abs/2102.00958)).
 
 ---
-## 6. Atascamiento: modelos y alcance
+## 6. Transición de atascamiento: modelos y alcance
 
 El atascamiento describe cómo un conjunto desordenado de partículas puede sostener esfuerzos y resistir el flujo sin cristalizar. Liu y Nagel propusieron un diagrama de fases conceptual con densidad, esfuerzo y temperatura como ejes para comparar el atascamiento en materiales granulares, coloides, espumas y emulsiones. El diagrama sirve para comparar sistemas; no demuestra que compartan un único mecanismo ni que todos experimenten la misma transición termodinámica. Tratar la arena a temperatura ambiente como $T=0$ es un límite de modelado atérmico en el que se ignoran las fluctuaciones térmicas ([Liu y Nagel (1998)](https://www.nature.com/articles/23819)).
 
