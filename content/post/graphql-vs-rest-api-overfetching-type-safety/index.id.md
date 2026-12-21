@@ -331,7 +331,7 @@ Sejauh ini saya telah memaparkan manfaat kuat dari GraphQL, tetapi ia sama sekal
 **Kekurangan GraphQL / Hambatan Adopsi**
 
 * **Biaya Pembelajaran**: Baik backend maupun frontend memerlukan pergeseran paradigma, sehingga ada kurva pembelajaran yang harus dihadapi.
-* **Implementasi Backend yang Kompleks**: Implementasi defensif di sisi server adalah suatu keharusan, seperti desain DataLoader untuk menghindari masalah N+1, penyesuaian performa (performance tuning) untuk kueri yang kompleks (permintaan rekursif dan berhierarki dalam), serta pembatasan rasio (rate limiting) berdasarkan Kompleksitas (Complexity) dari kueri.
+* **Implementasi Backend yang Kompleks**: Bergantung pada paparan API dan bentuk kueri yang diizinkan, perlindungan di sisi server mungkin diperlukan, seperti batching (misalnya dengan DataLoader) untuk mengurangi N+1, kontrol performa untuk kueri yang dalam atau rekursif, dan rate limit berdasarkan kompleksitas kueri.
 * **Berlebihan untuk API Sederhana**: Jika aplikasi berukuran kecil dengan persyaratan pembaruan dan pengambilan data yang sederhana, serta kompleksitas UI yang rendah, maka kesederhanaan REST akan lebih unggul.
 
 ### Ringkasan

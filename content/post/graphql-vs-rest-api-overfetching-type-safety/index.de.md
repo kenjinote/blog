@@ -326,7 +326,7 @@ Wir haben bisher die starken Vorteile von GraphQL dargelegt, aber es ist keine �
 
 **Nachteile von GraphQL / Hürden bei der Einführung**
 * **Lernkosten (Learning Curve)**: Es erfordert einen Paradigmenwechsel sowohl im Backend als auch im Frontend, was mit einer gewissen Einarbeitungszeit verbunden ist.
-* **Komplexe Backend-Implementierung**: Defensive serverseitige Implementierungen sind unerlässlich, wie z. B. die DataLoader-Architektur zur Vermeidung des N+1-Problems, Leistungsoptimierung für komplexe Abfragen (rekursive, tief verschachtelte Anfragen) und Ratenbegrenzung (Rate Limiting) basierend auf der Komplexität (Complexity) von Abfragen.
+* **Komplexe Backend-Implementierung**: Je nach öffentlicher Zugänglichkeit der API und zulässigen Abfrageformen können serverseitige Schutzmaßnahmen nötig sein, etwa Batching (z. B. mit DataLoader) gegen N+1, Leistungsmaßnahmen für tiefe oder rekursive Abfragen und Ratenbegrenzungen nach Abfragekomplexität.
 * **Übertrieben für einfache APIs**: Bei kleinen Anwendungen mit einfachen Anforderungen an die Datenaktualisierung und -abfrage und geringer UI-Komplexität überwiegt die Einfachheit von REST.
 
 ### Fazit
