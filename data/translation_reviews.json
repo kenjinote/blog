@@ -95727,11 +95727,10 @@
       "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
       "sourceHash": "edfae44cc9e6142ebf6e994ec655c26657c0ac85c81c8e820b56eac922f29561",
-      "translationHash": "dc88d59fc1ce454f0c31ff90e8a34ec9a300e666b772e77a1a4ed9baa0cd03ef",
+      "translationHash": "c7591f74f4a86cc1e52f9766cbd9e5a7873b37ab331b4429f225a5eb36d03bdd",
       "reviewKind": "ai",
-      "evidence": "docs/translation-review/post/graphrag-knowledge-graph-integration/progress.json",
-      "evidenceHash": "c0ccc063e9e58e0a5a07ef9ddaf7274dad9b1bb851f63f25f97c3c2fed083f5f",
-      "scopeIncomplete": true
+      "evidence": "docs/translation-review/post/graphrag-knowledge-graph-integration/review.ar.full.json",
+      "evidenceHash": "2a554c7754ba3e0bc0abeed9bf99a9fe49b739746320a4378930e1ed8b069a72"
     },
     "post/graphrag-knowledge-graph-integration/index.en.md": {
       "source": "post/graphrag-knowledge-graph-integration/index.md",
