@@ -77,7 +77,7 @@ Lorsque plusieurs threads accèdent à des adresses différentes d’une même b
 Introduits pour la première fois avec l'architecture Volta, les **Tensor Cores** sont le matériel révolutionnaire qui a considérablement boosté les performances des GPU par la suite. Le développement explosif de l'IA et du deep learning ne peut être raconté sans mentionner les Tensor Cores.
 
 ### 4.1 Implémentation matérielle de la multiplication matricielle (MMA)
-La majorité des calculs en apprentissage profond (deep learning) consiste en des multiplications matricielles (GEMM : General Matrix Multiply) entre les matrices de poids des réseaux de neurones et les données d'entrée. La formule de calcul est $D = A \times B + C$ (où $A, B$ sont les matrices d'entrée et $C$ est la matrice d'accumulation).
+La multiplication de matrices (GEMM) est une opération courante dans les réseaux neuronaux, notamment avec des matrices de poids et d’activations. Un produit matrice avec accumulation peut s’écrire $D = A \times B + C$, où A et B ont des dimensions compatibles, C est la matrice d’accumulation et D le résultat.
 
 Les Tensor Cores sont des unités spécialisées dans l’accélération des opérations de multiplication-accumulation matricielle (MMA) avec les types et fragments pris en charge. Les formes et types admis dépendent de l’architecture et de l’API. Les dimensions d’un tile ne signifient pas qu’une opération 4×4 ou 16×16 s’achève en un cycle. Voir le [NVIDIA CUDA Programming Guide](https://docs.nvidia.com/cuda/cuda-c-programming-guide/).
 
@@ -239,7 +239,7 @@ Lorsque plusieurs threads accèdent à des adresses différentes d’une même b
 Introduits pour la première fois avec l'architecture Volta, les **Tensor Cores** sont le matériel révolutionnaire qui a considérablement boosté les performances des processeurs de calcul graphiques par la suite. Le développement explosif de l'IA et du deep learning ne peut être raconté sans mentionner les Tensor Cores.
 
 ### 4.1 Implémentation matérielle de la multiplication matricielle (MMA)
-La majorité des calculs en apprentissage profond consiste en des multiplications matricielles (GEMM : General Matrix Multiply) entre les matrices de poids des réseaux de neurones et les données d'entrée. La formule de calcul est $D = A \times B + C$ (où $A, B$ sont les matrices d'entrée et $C$ est la matrice d'accumulation).
+La multiplication de matrices (GEMM) est une opération courante dans les réseaux neuronaux, notamment avec des matrices de poids et d’activations. Un produit matrice avec accumulation peut s’écrire $D = A \times B + C$, où A et B ont des dimensions compatibles, C est la matrice d’accumulation et D le résultat.
 
 Les Tensor Cores sont des unités spécialisées dans l’accélération des opérations de multiplication-accumulation matricielle (MMA) avec les types et fragments pris en charge. Les formes et types admis dépendent de l’architecture et de l’API. Les dimensions d’un tile ne signifient pas qu’une opération 4×4 ou 16×16 s’achève en un cycle. Voir le [NVIDIA CUDA Programming Guide](https://docs.nvidia.com/cuda/cuda-c-programming-guide/).
 

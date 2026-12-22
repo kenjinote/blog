@@ -77,7 +77,7 @@ warp的執行環境（包括程式計數器與暫存器）在其生命週期內�
 在Volta架構中首次導入，並讓後續GPU效能發生飛躍性提升的革命性硬體，這就是**Tensor Core（張量核心）**。AI與深度學習爆發性的發展，若沒有Tensor Core是無法談起的。
 
 ### 4.1 矩陣乘加運算（MMA）的硬體實作
-深度學習運算的大部分是神經網路權重矩陣與輸入資料的矩陣相乘（GEMM: General Matrix Multiply）。作為計算式可表示為 $D = A \times B + C$ （$A, B$ 為輸入矩陣，$C$ 為累加器矩陣）。
+矩陣乘法（GEMM）是神經網路工作負載中的常見計算構件，包括對權重矩陣與活化矩陣進行的運算。矩陣乘加運算可寫為 $D = A \times B + C$，其中 A 與 B 的維度相容，C 是累加矩陣，D 是結果矩陣。
 
 Tensor Core是用於加速矩陣乘加（MMA）的專用硬體，處理受支援的資料型別與矩陣片段。支援的形狀與資料型別取決於架構和API。Tile尺寸並不代表4×4或16×16運算能在一個週期內完成。參見[NVIDIA CUDA Programming Guide](https://docs.nvidia.com/cuda/cuda-c-programming-guide/)。
 
@@ -239,7 +239,7 @@ warp的執行環境（包括程式計數器與暫存器）在其生命週期內�
 在Volta架構中首次導入，並讓後續圖形運算處理器效能發生飛躍性提升的革命性硬體，這就是**Tensor Core（張量核心）**。AI與深度學習爆發性的發展，若沒有Tensor Core是無法談起的。
 
 ### 4.1 矩陣乘加運算（MMA）的硬體實作
-深度學習運算的大部分是神經網路權重矩陣與輸入資料的矩陣相乘（GEMM: General Matrix Multiply）。作為計算式可表示為 $D = A \times B + C$ （$A, B$ 為輸入矩陣，$C$ 為累加器矩陣）。
+矩陣乘法（GEMM）是神經網路工作負載中的常見計算構件，包括對權重矩陣與活化矩陣進行的運算。矩陣乘加運算可寫為 $D = A \times B + C$，其中 A 與 B 的維度相容，C 是累加矩陣，D 是結果矩陣。
 
 Tensor Core是用於加速矩陣乘加（MMA）的專用硬體，處理受支援的資料型別與矩陣片段。支援的形狀與資料型別取決於架構和API。Tile尺寸並不代表4×4或16×16運算能在一個週期內完成。參見[NVIDIA CUDA Programming Guide](https://docs.nvidia.com/cuda/cuda-c-programming-guide/)。
 

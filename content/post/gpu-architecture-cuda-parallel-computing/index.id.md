@@ -77,7 +77,7 @@ Jika beberapa utas mengakses alamat berbeda pada bank yang sama, akses akan dise
 Perangkat keras revolusioner yang pertama kali diperkenalkan pada arsitektur Volta dan kemudian secara dramatis meningkatkan performa GPU adalah **Tensor Core**. Perkembangan eksplosif dalam AI dan deep learning tidak akan mungkin terjadi tanpa Tensor Core.
 
 ### 4.1 Implementasi Perangkat Keras dari Matrix Multiply-Accumulate (MMA)
-Sebagian besar perhitungan dalam deep learning adalah perkalian matriks (GEMM: General Matrix Multiply) antara matriks bobot jaringan saraf dan data masukan. Rumus perhitungannya dinyatakan sebagai $D = A \times B + C$ (di mana $A, B$ adalah matriks masukan, dan $C$ adalah matriks akumulator).
+Perkalian matriks (GEMM) merupakan komponen umum dalam beban kerja jaringan saraf, termasuk operasi pada matriks bobot dan aktivasi. Operasi matrix multiply-accumulate dapat ditulis sebagai $D = A \times B + C$, dengan dimensi A dan B yang kompatibel, C sebagai matriks akumulator, dan D sebagai hasilnya.
 
 Tensor Core adalah perangkat keras khusus untuk mempercepat operasi matrix multiply-accumulate (MMA) dengan tipe data dan fragmen matriks yang didukung. Bentuk serta tipe data yang didukung bergantung pada arsitektur dan API. Dimensi tile tidak berarti operasi 4×4 atau 16×16 selesai dalam satu siklus. Lihat [NVIDIA CUDA Programming Guide](https://docs.nvidia.com/cuda/cuda-c-programming-guide/).
 
@@ -239,7 +239,7 @@ Jika beberapa utas mengakses alamat berbeda pada bank yang sama, akses akan dise
 Perangkat keras revolusioner yang pertama kali diperkenalkan pada arsitektur Volta dan kemudian secara dramatis meningkatkan performa prosesor komputasi grafis adalah **Tensor Core**. Perkembangan eksplosif dalam AI dan deep learning tidak akan mungkin terjadi tanpa Tensor Core.
 
 ### 4.1 Implementasi Perangkat Keras dari Matrix Multiply-Accumulate (MMA)
-Sebagian besar perhitungan dalam deep learning adalah perkalian matriks (GEMM: General Matrix Multiply) antara matriks bobot jaringan saraf dan data masukan. Rumus perhitungannya dinyatakan sebagai $D = A \times B + C$ (di mana $A, B$ adalah matriks masukan, dan $C$ adalah matriks akumulator).
+Perkalian matriks (GEMM) merupakan komponen umum dalam beban kerja jaringan saraf, termasuk operasi pada matriks bobot dan aktivasi. Operasi matrix multiply-accumulate dapat ditulis sebagai $D = A \times B + C$, dengan dimensi A dan B yang kompatibel, C sebagai matriks akumulator, dan D sebagai hasilnya.
 
 Tensor Core adalah perangkat keras khusus untuk mempercepat operasi matrix multiply-accumulate (MMA) dengan tipe data dan fragmen matriks yang didukung. Bentuk serta tipe data yang didukung bergantung pada arsitektur dan API. Dimensi tile tidak berarti operasi 4×4 atau 16×16 selesai dalam satu siklus. Lihat [NVIDIA CUDA Programming Guide](https://docs.nvidia.com/cuda/cuda-c-programming-guide/).
 

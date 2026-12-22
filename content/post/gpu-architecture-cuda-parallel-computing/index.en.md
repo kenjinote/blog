@@ -77,7 +77,7 @@ When multiple threads access different addresses in the same bank, the accesses 
 First introduced in the Volta architecture, the revolutionary hardware that dramatically boosted GPU performance thereafter is the **Tensor Core**. The explosive development of AI and deep learning cannot be discussed without tensor cores.
 
 ### 4.1 Hardware Implementation of Matrix Multiply-Accumulate (MMA)
-The majority of deep learning computations are matrix multiplications (GEMM: General Matrix Multiply) between a neural network's weight matrix and the input data matrix. The formula is expressed as $D = A \times B + C$ ($A$ and $B$ are input matrices, $C$ is the accumulator matrix).
+Matrix multiplication (GEMM) is a common building block in neural-network workloads, including operations on weight and activation matrices. A matrix multiply-accumulate can be written as $D = A \times B + C$, where A and B have compatible dimensions, C is the accumulator matrix, and D is the result.
 
 Tensor Cores are specialized hardware for accelerating matrix multiply-accumulate (MMA) operations on supported data types and matrix fragments. Supported shapes and data types depend on the architecture and API. Tile dimensions do not mean that a 4×4 or 16×16 operation completes in one cycle. See the [NVIDIA CUDA Programming Guide](https://docs.nvidia.com/cuda/cuda-c-programming-guide/).
 
@@ -238,7 +238,7 @@ When multiple threads access different addresses in the same bank, the accesses 
 First introduced in the Volta architecture, the revolutionary hardware that dramatically boosted graphics processing unit performance thereafter is the **Tensor Core**. The explosive development of AI and deep learning cannot be discussed without tensor cores.
 
 ### 4.1 Hardware Implementation of Matrix Multiply-Accumulate (MMA)
-The majority of deep learning computations are matrix multiplications (GEMM: General Matrix Multiply) between a neural network's weight matrix and the input data matrix. The formula is expressed as $D = A \times B + C$ ($A$ and $B$ are input matrices, $C$ is the accumulator matrix).
+Matrix multiplication (GEMM) is a common building block in neural-network workloads, including operations on weight and activation matrices. A matrix multiply-accumulate can be written as $D = A \times B + C$, where A and B have compatible dimensions, C is the accumulator matrix, and D is the result.
 
 Tensor Cores are specialized hardware for accelerating matrix multiply-accumulate (MMA) operations on supported data types and matrix fragments. Supported shapes and data types depend on the architecture and API. Tile dimensions do not mean that a 4×4 or 16×16 operation completes in one cycle. See the [NVIDIA CUDA Programming Guide](https://docs.nvidia.com/cuda/cuda-c-programming-guide/).
 

@@ -77,7 +77,7 @@ Shared memory, thread block (और समर्थित कॉन्फ़ि�
 Volta आर्किटेक्चर में पहली बार पेश किया गया, **टेंसर कोर (Tensor Core)** क्रांतिकारी हार्डवेयर है जिसने बाद के GPU के प्रदर्शन को काफी बढ़ा दिया। AI और डीप लर्निंग के विस्फोटक विकास की टेंसर कोर के बिना कल्पना नहीं की जा सकती।
 
 ### 4.1 मैट्रिक्स गुणा-संचय (MMA) का हार्डवेयर कार्यान्वयन
-डीप लर्निंग गणनाओं का एक बड़ा हिस्सा न्यूरल नेटवर्क वेट मैट्रिक्स और इनपुट डेटा का मैट्रिक्स गुणन (GEMM: General Matrix Multiply) है। सूत्र को $D = A \times B + C$ के रूप में व्यक्त किया जाता है (जहाँ $A, B$ इनपुट मैट्रिक्स हैं और $C$ संचायक (accumulator) मैट्रिक्स है)।
+Matrix multiplication (GEMM), neural-network workloads का एक सामान्य building block है; इसमें weight और activation matrices पर होने वाली operations शामिल हैं। Matrix multiply-accumulate को $D = A \times B + C$ लिखा जा सकता है, जहाँ A और B के dimensions compatible हैं, C accumulator matrix है और D परिणाम है।
 
 Tensor Core समर्थित data types और matrix fragments पर matrix multiply-accumulate (MMA) को तेज करने वाला विशेष hardware है। समर्थित आकार और data types architecture तथा API पर निर्भर करते हैं। Tile dimensions का अर्थ यह नहीं कि 4×4 या 16×16 operation एक cycle में पूरा हो जाता है। [NVIDIA CUDA Programming Guide](https://docs.nvidia.com/cuda/cuda-c-programming-guide/) देखें।
 
@@ -239,7 +239,7 @@ Shared memory, thread block (और समर्थित कॉन्फ़ि�
 Volta आर्किटेक्चर में पहली बार पेश किया गया, **टेंसर कोर (Tensor Core)** क्रांतिकारी हार्डवेयर है जिसने बाद के ग्राफिक्स कंप्यूटिंग प्रोसेसर के प्रदर्शन को काफी बढ़ा दिया। AI और डीप लर्निंग के विस्फोटक विकास की टेंसर कोर के बिना कल्पना नहीं की जा सकती।
 
 ### 4.1 मैट्रिक्स गुणा-संचय (MMA) का हार्डवेयर कार्यान्वयन
-डीप लर्निंग गणनाओं का एक बड़ा हिस्सा न्यूरल नेटवर्क वेट मैट्रिक्स और इनपुट डेटा का मैट्रिक्स गुणन (GEMM: General Matrix Multiply) है। सूत्र को $D = A \times B + C$ के रूप में व्यक्त किया जाता है (जहाँ $A, B$ इनपुट मैट्रिक्स हैं और $C$ संचायक मैट्रिक्स है)।
+Matrix multiplication (GEMM), neural-network workloads का एक सामान्य building block है; इसमें weight और activation matrices पर होने वाली operations शामिल हैं। Matrix multiply-accumulate को $D = A \times B + C$ लिखा जा सकता है, जहाँ A और B के dimensions compatible हैं, C accumulator matrix है और D परिणाम है।
 
 Tensor Core समर्थित data types और matrix fragments पर matrix multiply-accumulate (MMA) को तेज करने वाला विशेष hardware है। समर्थित आकार और data types architecture तथा API पर निर्भर करते हैं। Tile dimensions का अर्थ यह नहीं कि 4×4 या 16×16 operation एक cycle में पूरा हो जाता है। [NVIDIA CUDA Programming Guide](https://docs.nvidia.com/cuda/cuda-c-programming-guide/) देखें।
 
