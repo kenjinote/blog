@@ -51,7 +51,7 @@ GPU是由大量**流式多处理器（SM: Streaming Multiprocessor）**集合而
 ### 3.1 SM内部的流水线构成
 SM内部进一步被划分为多个子分区（通常是4个），每个分区拥有独立的Warp调度器和调度单元。
 
-- **Warp调度器（Warp Scheduler）**：选择可执行的Warp并向其发出指令。向其他可执行Warp发出指令有助于隐藏等待时间，但不能保证切换始终没有开销，也不能保证完全隐藏延迟。
+- **Warp 调度器（Warp Scheduler）**：选择下一条指令已就绪的 Warp，并向其发出该指令。Warp 的执行上下文在其生命周期内保留在 SM 上，因此切换 Warp 不需要将上下文保存到内存。选择另一个可执行的 Warp 有助于隐藏等待时间，但效果取决于可执行 Warp 数量和指令依赖关系，并非总能隐藏延迟（参见 [NVIDIA CUDA Programming Guide](https://docs.nvidia.com/cuda/cuda-programming-guide/03-advanced/advanced-kernel-programming.html#hardware-multithreading)）。
 - **调度单元（Dispatch Unit）**: 向被调度的Warp发射指令。
 - **CUDA核心（INT32 / FP32 / FP64 ALU）**: 负责实际整数运算和浮点运算的单元。
 - **加载/存储单元（LD/ST Unit）**: 负责对内存的读写。
@@ -213,7 +213,7 @@ GPU以32个线程组成的warp组织执行。warp调度器会选择就绪的warp
 ### 3.1 SM内部的流水线构成
 SM内部进一步被划分为多个子分区（通常是4个），每个分区拥有独立的Warp调度器和调度单元。
 
-- **Warp调度器（Warp Scheduler）**：选择可执行的Warp并向其发出指令。向其他可执行Warp发出指令有助于隐藏等待时间，但不能保证切换始终没有开销，也不能保证完全隐藏延迟。
+- **Warp 调度器（Warp Scheduler）**：选择下一条指令已就绪的 Warp，并向其发出该指令。Warp 的执行上下文在其生命周期内保留在 SM 上，因此切换 Warp 不需要将上下文保存到内存。选择另一个可执行的 Warp 有助于隐藏等待时间，但效果取决于可执行 Warp 数量和指令依赖关系，并非总能隐藏延迟（参见 [NVIDIA CUDA Programming Guide](https://docs.nvidia.com/cuda/cuda-programming-guide/03-advanced/advanced-kernel-programming.html#hardware-multithreading)）。
 - **调度单元（Dispatch Unit）**: 向被调度的Warp发射指令。
 - **CUDA核心（INT32 / FP32 / FP64 ALU）**: 负责实际整数运算和浮点运算的单元。
 - **加载/存储单元（LD/ST Unit）**: 负责对内存的读写。

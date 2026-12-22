@@ -51,7 +51,7 @@ Uma GPU é composta por um vasto agrupamento de **multiprocessadores de streamin
 ### 3.1 A Estrutura do Pipeline Interno do SM
 O SM é ainda dividido em várias sub-partições internas (geralmente quatro), cada uma possuindo seu próprio agendador de warps e unidade de despacho.
 
-- **Agendador de Warp (Warp Scheduler)**: Seleciona um warp apto a executar e emite uma instrução para ele. Emitir instruções de outros warps aptos pode ajudar a ocultar o tempo de espera, mas não garante que a troca seja sempre gratuita nem que toda a latência seja ocultada.
+- **Agendador de warp (Warp Scheduler)**: Seleciona um warp cuja próxima instrução está pronta e a emite. O contexto de execução do warp permanece no SM durante toda a sua vida, portanto a troca de warp não exige salvar o contexto na memória. Escolher outro warp elegível pode ajudar a ocultar a espera, mas isso depende dos warps elegíveis e das dependências entre instruções e não é garantido ([NVIDIA CUDA Programming Guide](https://docs.nvidia.com/cuda/cuda-programming-guide/03-advanced/advanced-kernel-programming.html#hardware-multithreading)).
 - **Unidade de Despacho (Dispatch Unit)**: Emite instruções para os warps agendados.
 - **Núcleos CUDA (ALU INT32 / FP32 / FP64)**: Unidades que realizam os cálculos reais de números inteiros ou ponto flutuante.
 - **Unidade de Carga/Armazenamento (LD/ST Unit)**: Lida com leitura e escrita da memória.
@@ -211,7 +211,7 @@ Um processador de computação gráfica é composto por um vasto agrupamento de 
 ### 3.1 A Estrutura do Pipeline Interno do SM
 O SM é ainda dividido em várias sub-partições internas (geralmente quatro), cada uma possuindo seu próprio agendador de warps e unidade de despacho.
 
-- **Agendador de Warp (Warp Scheduler)**: Seleciona um warp apto a executar e emite uma instrução para ele. Emitir instruções de outros warps aptos pode ajudar a ocultar o tempo de espera, mas não garante que a troca seja sempre gratuita nem que toda a latência seja ocultada.
+- **Agendador de warp (Warp Scheduler)**: Seleciona um warp cuja próxima instrução está pronta e a emite. O contexto de execução do warp permanece no SM durante toda a sua vida, portanto a troca de warp não exige salvar o contexto na memória. Escolher outro warp elegível pode ajudar a ocultar a espera, mas isso depende dos warps elegíveis e das dependências entre instruções e não é garantido ([NVIDIA CUDA Programming Guide](https://docs.nvidia.com/cuda/cuda-programming-guide/03-advanced/advanced-kernel-programming.html#hardware-multithreading)).
 - **Unidade de Despacho (Dispatch Unit)**: Emite instruções para os warps agendados.
 - **Núcleos CUDA (ALU INT32 / FP32 / FP64)**: Unidades que realizam os cálculos reais de números inteiros ou ponto flutuante.
 - **Unidade de Carga/Armazenamento (LD/ST Unit)**: Lida com leitura e escrita da memória.

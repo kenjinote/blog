@@ -51,7 +51,7 @@ Le GPU est structuré comme un ensemble de nombreux **Streaming Multiprocessors 
 ### 3.1 La structure du pipeline à l'intérieur du SM
 Un SM est subdivisé en plusieurs sous-partitions (généralement 4), chacune possédant un ordonnanceur de warp (warp scheduler) et une unité de dispatch indépendants.
 
-- **Warp Scheduler (Ordonnanceur de warp)** : Il sélectionne un warp prêt à s’exécuter et lui émet une instruction. L’émission d’instructions pour d’autres warps prêts peut contribuer à masquer les temps d’attente, sans garantir un changement toujours gratuit ni le masquage complet de la latence.
+- **Warp Scheduler (ordonnanceur de warp)** : Il sélectionne un warp dont la prochaine instruction est prête et émet cette instruction. Le contexte d’exécution d’un warp reste sur le SM pendant toute sa durée de vie ; le changement de warp ne nécessite donc pas de sauvegarde du contexte en mémoire. Un autre warp éligible peut aider à masquer l’attente, mais cela dépend des warps éligibles et des dépendances entre instructions et n’est pas garanti ([NVIDIA CUDA Programming Guide](https://docs.nvidia.com/cuda/cuda-programming-guide/03-advanced/advanced-kernel-programming.html#hardware-multithreading)).
 - **Dispatch Unit (Unité de Dispatch)** : Elle émet les instructions aux warps planifiés.
 - **CUDA Cores (INT32 / FP32 / FP64 ALU)** : Les unités qui effectuent les opérations réelles sur les nombres entiers et à virgule flottante.
 - **Load/Store Unit (Unité LD/ST)** : En charge de la lecture et de l'écriture en mémoire.
@@ -213,7 +213,7 @@ Le processeur de calcul graphique est structuré comme un ensemble de nombreux *
 ### 3.1 La structure du pipeline à l'intérieur du SM
 Un SM est subdivisé en plusieurs sous-partitions (généralement 4), chacune possédant un ordonnanceur de warp (warp scheduler) et une unité de dispatch indépendants.
 
-- **Warp Scheduler (Ordonnanceur de warp)** : Il sélectionne un warp prêt à s’exécuter et lui émet une instruction. L’émission d’instructions pour d’autres warps prêts peut contribuer à masquer les temps d’attente, sans garantir un changement toujours gratuit ni le masquage complet de la latence.
+- **Warp Scheduler (ordonnanceur de warp)** : Il sélectionne un warp dont la prochaine instruction est prête et émet cette instruction. Le contexte d’exécution d’un warp reste sur le SM pendant toute sa durée de vie ; le changement de warp ne nécessite donc pas de sauvegarde du contexte en mémoire. Un autre warp éligible peut aider à masquer l’attente, mais cela dépend des warps éligibles et des dépendances entre instructions et n’est pas garanti ([NVIDIA CUDA Programming Guide](https://docs.nvidia.com/cuda/cuda-programming-guide/03-advanced/advanced-kernel-programming.html#hardware-multithreading)).
 - **Dispatch Unit (Unité de Dispatch)** : Elle émet les instructions aux warps planifiés.
 - **CUDA Cores (INT32 / FP32 / FP64 ALU)** : Les unités qui effectuent les opérations réelles sur les nombres entiers et à virgule flottante.
 - **Load/Store Unit (Unité LD/ST)** : En charge de la lecture et de l'écriture en mémoire.

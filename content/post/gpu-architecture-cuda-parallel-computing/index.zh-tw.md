@@ -51,7 +51,7 @@ GPU是由多個**串流多處理器（SM: Streaming Multiprocessor）**的集合
 ### 3.1 SM內部的管線結構
 SM內部進一步被分割為多個子分割區（通常是4個），每個分割區都有獨立的Warp排程器與派發單元。
 
-- **Warp排程器（Warp Scheduler）**：選擇可執行的Warp並向其發出指令。向其他可執行Warp發出指令有助於隱藏等待時間，但不能保證切換始終沒有額外成本，也不能保證完全隱藏延遲。
+- **Warp 排程器（Warp Scheduler）**：選擇下一個指令已就緒的 Warp，並向其發出該指令。Warp 的執行內容在其生命週期內保留於 SM，因此切換 Warp 不必將內容存回記憶體。選擇另一個可執行的 Warp 有助於隱藏等待時間，但效果取決於可執行 Warp 數量和指令相依性，無法保證一定能隱藏延遲（參閱 [NVIDIA CUDA Programming Guide](https://docs.nvidia.com/cuda/cuda-programming-guide/03-advanced/advanced-kernel-programming.html#hardware-multithreading)）。
 - **派發單元（Dispatch Unit）**：向已排程的Warp發出指令。
 - **CUDA核心（INT32 / FP32 / FP64 ALU）**：進行實際整數運算與浮點數運算的單元。
 - **載入/儲存單元（LD/ST Unit）**：負責記憶體的讀寫。
@@ -213,7 +213,7 @@ GPU以32個執行緒組成的warp來組織執行。warp排程器會選擇就緒�
 ### 3.1 SM內部的管線結構
 SM內部進一步被分割為多個子分割區（通常是4個），每個分割區都有獨立的Warp排程器與派發單元。
 
-- **Warp排程器（Warp Scheduler）**：選擇處於可執行狀態（暫存器與記憶體已準備就緒的狀態）的Warp。圖形運算處理器的排程器能以零負荷切換Warp，這是隱藏記憶體存取延遲的關鍵。
+- **Warp 排程器（Warp Scheduler）**：選擇下一個指令已就緒的 Warp，並向其發出該指令。Warp 的執行內容在其生命週期內保留於 SM，因此切換 Warp 不必將內容存回記憶體。選擇另一個可執行的 Warp 有助於隱藏等待時間，但效果取決於可執行 Warp 數量和指令相依性，無法保證一定能隱藏延遲（參閱 [NVIDIA CUDA Programming Guide](https://docs.nvidia.com/cuda/cuda-programming-guide/03-advanced/advanced-kernel-programming.html#hardware-multithreading)）。
 - **派發單元（Dispatch Unit）**：向已排程的Warp發出指令。
 - **CUDA核心（INT32 / FP32 / FP64 ALU）**：進行實際整數運算與浮點數運算的單元。
 - **載入/儲存單元（LD/ST Unit）**：負責記憶體的讀寫。

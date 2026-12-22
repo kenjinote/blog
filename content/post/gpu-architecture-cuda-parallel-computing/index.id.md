@@ -51,7 +51,7 @@ GPU dikonfigurasi sebagai kumpulan dari banyak **Streaming Multiprocessor (SM)**
 ### 3.1 Konfigurasi Pipeline Internal SM
 SM selanjutnya dibagi secara internal ke dalam beberapa sub-partisi (biasanya empat), yang masing-masing memiliki penjadwal warp dan unit dispatch independen.
 
-- **Penjadwal Warp (Warp Scheduler)**: Memilih warp yang siap dieksekusi lalu menerbitkan instruksi untuknya. Penerbitan instruksi dari warp lain yang siap dapat membantu menyamarkan waktu tunggu, tetapi tidak menjamin bahwa pergantian warp selalu tanpa biaya atau seluruh latensi dapat disamarkan.
+- **Penjadwal Warp (Warp Scheduler)**: Memilih warp yang instruksi berikutnya siap dijalankan, lalu menerbitkan instruksi tersebut. Konteks eksekusi warp tetap berada di SM selama warp hidup, sehingga pergantian warp tidak memerlukan penyimpanan konteks ke memori. Memilih warp lain yang siap dapat membantu menyamarkan waktu tunggu, tetapi hasilnya bergantung pada warp yang siap dan dependensi instruksi, sehingga tidak dijamin ([NVIDIA CUDA Programming Guide](https://docs.nvidia.com/cuda/cuda-programming-guide/03-advanced/advanced-kernel-programming.html#hardware-multithreading)).
 - **Unit Dispatch (Dispatch Unit)**: Menerbitkan instruksi ke warp yang telah dijadwalkan.
 - **CUDA Core (INT32 / FP32 / FP64 ALU)**: Unit yang melakukan operasi bilangan bulat aktual dan operasi floating-point.
 - **Unit Load/Store (LD/ST Unit)**: Bertanggung jawab untuk membaca dari dan menulis ke memori.
@@ -213,7 +213,7 @@ Prosesor komputasi grafis dikonfigurasi sebagai kumpulan dari banyak **Streaming
 ### 3.1 Konfigurasi Pipeline Internal SM
 SM selanjutnya dibagi secara internal ke dalam beberapa sub-partisi (biasanya empat), yang masing-masing memiliki penjadwal warp dan unit dispatch independen.
 
-- **Penjadwal Warp (Warp Scheduler)**: Memilih warp yang siap dieksekusi lalu menerbitkan instruksi untuknya. Penerbitan instruksi dari warp lain yang siap dapat membantu menyamarkan waktu tunggu, tetapi tidak menjamin bahwa pergantian warp selalu tanpa biaya atau seluruh latensi dapat disamarkan.
+- **Penjadwal Warp (Warp Scheduler)**: Memilih warp yang instruksi berikutnya siap dijalankan, lalu menerbitkan instruksi tersebut. Konteks eksekusi warp tetap berada di SM selama warp hidup, sehingga pergantian warp tidak memerlukan penyimpanan konteks ke memori. Memilih warp lain yang siap dapat membantu menyamarkan waktu tunggu, tetapi hasilnya bergantung pada warp yang siap dan dependensi instruksi, sehingga tidak dijamin ([NVIDIA CUDA Programming Guide](https://docs.nvidia.com/cuda/cuda-programming-guide/03-advanced/advanced-kernel-programming.html#hardware-multithreading)).
 - **Unit Dispatch (Dispatch Unit)**: Menerbitkan instruksi ke warp yang telah dijadwalkan.
 - **CUDA Core (INT32 / FP32 / FP64 ALU)**: Unit yang melakukan operasi bilangan bulat aktual dan operasi floating-point.
 - **Unit Load/Store (LD/ST Unit)**: Bertanggung jawab untuk membaca dari dan menulis ke memori.

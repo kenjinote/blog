@@ -51,7 +51,7 @@ Die GPU ist als Ansammlung zahlreicher **Streaming Multiprocessors (SM)** aufgeb
 ### 3.1 Die Pipeline-Struktur im Inneren des SM
 Ein SM ist intern weiter in mehrere Unterpartitionen (normalerweise 4) unterteilt, von denen jede einen unabhängigen Warp-Scheduler und eine Dispatch-Einheit hat.
 
-- **Warp-Scheduler (Warp Scheduler)**: Wählt einen ausführbaren Warp aus und gibt ihm eine Instruktion aus. Das Ausgeben von Instruktionen für andere ausführbare Warps kann helfen, Wartezeiten zu verbergen; es garantiert jedoch weder einen stets kostenfreien Wechsel noch das vollständige Verbergen der Latenz.
+- **Warp-Scheduler (Warp Scheduler)**: Wählt einen Warp aus, dessen nächste Instruktion ausführbar ist, und gibt diese Instruktion aus. Der Ausführungskontext eines Warps bleibt während seiner Lebensdauer auf dem SM; beim Wechsel zwischen Warps ist daher kein Sichern des Kontexts im Speicher nötig. Ein anderer ausführbarer Warp kann helfen, Wartezeiten zu verbergen; ob das gelingt, hängt jedoch von ausführbaren Warps und Instruktionsabhängigkeiten ab ([NVIDIA CUDA Programming Guide](https://docs.nvidia.com/cuda/cuda-programming-guide/03-advanced/advanced-kernel-programming.html#hardware-multithreading)).
 - **Dispatch-Einheit (Dispatch Unit)**: Gibt Befehle an den geplanten Warp aus.
 - **CUDA-Core (INT32 / FP32 / FP64 ALU)**: Die Einheit, die tatsächliche Ganzzahl- oder Fließkommaberechnungen durchführt.
 - **Load/Store-Einheit (LD/ST Unit)**: Zuständig für das Lesen und Schreiben in den Speicher.
@@ -213,7 +213,7 @@ Ein Grafikprozessor ist als Ansammlung zahlreicher **Streaming Multiprocessors (
 ### 3.1 Die Pipeline-Struktur im Inneren des SM
 Ein SM ist intern weiter in mehrere Unterpartitionen (normalerweise 4) unterteilt, von denen jede einen unabhängigen Warp-Scheduler und eine Dispatch-Einheit hat.
 
-- **Warp-Scheduler (Warp Scheduler)**: Wählt einen ausführbaren Warp aus und gibt ihm eine Instruktion aus. Das Ausgeben von Instruktionen für andere ausführbare Warps kann helfen, Wartezeiten zu verbergen; es garantiert jedoch weder einen stets kostenfreien Wechsel noch das vollständige Verbergen der Latenz.
+- **Warp-Scheduler (Warp Scheduler)**: Wählt einen Warp aus, dessen nächste Instruktion ausführbar ist, und gibt diese Instruktion aus. Der Ausführungskontext eines Warps bleibt während seiner Lebensdauer auf dem SM; beim Wechsel zwischen Warps ist daher kein Sichern des Kontexts im Speicher nötig. Ein anderer ausführbarer Warp kann helfen, Wartezeiten zu verbergen; ob das gelingt, hängt jedoch von ausführbaren Warps und Instruktionsabhängigkeiten ab ([NVIDIA CUDA Programming Guide](https://docs.nvidia.com/cuda/cuda-programming-guide/03-advanced/advanced-kernel-programming.html#hardware-multithreading)).
 - **Dispatch-Einheit (Dispatch Unit)**: Gibt Befehle an den geplanten Warp aus.
 - **CUDA-Core (INT32 / FP32 / FP64 ALU)**: Die Einheit, die tatsächliche Ganzzahl- oder Fließkommaberechnungen durchführt.
 - **Load/Store-Einheit (LD/ST Unit)**: Zuständig für das Lesen und Schreiben in den Speicher.

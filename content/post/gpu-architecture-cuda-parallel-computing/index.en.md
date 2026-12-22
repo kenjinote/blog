@@ -51,7 +51,7 @@ A GPU is constructed as a collection of numerous **Streaming Multiprocessors (SM
 ### 3.1 Pipeline Structure Inside the SM
 An SM is internally further divided into multiple sub-partitions (usually four), each with an independent warp scheduler and dispatch unit.
 
-- **Warp Scheduler**: Selects an eligible warp and issues an instruction to it. Issuing instructions from other eligible warps can help hide wait time, but it does not guarantee that switching is always cost-free or that latency is fully hidden.
+- **Warp Scheduler**: Selects a warp whose next instruction is ready and issues that instruction. A warp’s execution context stays on the SM for its lifetime, so switching warps does not incur a context-save cost. Selecting another eligible warp can help hide wait time, but latency hiding depends on eligible warps and instruction dependencies and is not guaranteed ([NVIDIA CUDA Programming Guide](https://docs.nvidia.com/cuda/cuda-programming-guide/03-advanced/advanced-kernel-programming.html#hardware-multithreading)).
 - **Dispatch Unit**: Issues instructions to scheduled warps.
 - **CUDA Cores (INT32 / FP32 / FP64 ALU)**: Units that perform actual integer and floating-point arithmetic.
 - **Load/Store Unit (LD/ST Unit)**: Handles reading from and writing to memory.
@@ -212,7 +212,7 @@ A graphics processing unit is constructed as a collection of numerous **Streamin
 ### 3.1 Pipeline Structure Inside the SM
 An SM is internally further divided into multiple sub-partitions (usually four), each with an independent warp scheduler and dispatch unit.
 
-- **Warp Scheduler**: Selects an eligible warp and issues an instruction to it. Issuing instructions from other eligible warps can help hide wait time, but it does not guarantee that switching is always cost-free or that latency is fully hidden.
+- **Warp Scheduler**: Selects a warp whose next instruction is ready and issues that instruction. A warp’s execution context stays on the SM for its lifetime, so switching warps does not incur a context-save cost. Selecting another eligible warp can help hide wait time, but latency hiding depends on eligible warps and instruction dependencies and is not guaranteed ([NVIDIA CUDA Programming Guide](https://docs.nvidia.com/cuda/cuda-programming-guide/03-advanced/advanced-kernel-programming.html#hardware-multithreading)).
 - **Dispatch Unit**: Issues instructions to scheduled warps.
 - **CUDA Cores (INT32 / FP32 / FP64 ALU)**: Units that perform actual integer and floating-point arithmetic.
 - **Load/Store Unit (LD/ST Unit)**: Handles reading from and writing to memory.
