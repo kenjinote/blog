@@ -1,6 +1,7 @@
 ---
 title: "Board Games and AI: Shogi Rules, Strategic Patterns, and the Evolution of Artificial Intelligence"
 date: "2026-09-24T19:44:38+09:00"
+lastmod: 2026-12-22T00:00:00+09:00
 image: "eyecatch.jpg"
 categories: ["ai", "gaming"]
 tags: ["Shogi", "Board Games", "Artificial Intelligence"]
@@ -9,19 +10,17 @@ slug: "ai-shogi"
 
 # Board Games and AI: Shogi Rules, Strategic Patterns, and the Evolution of Artificial Intelligence
 
-**Shogi** (Japanese chess), a traditional turn-based strategy game refined over centuries in Japan, possesses an intellectual depth and tactical dynamism that has long captivated players and scholars alike. Within computer science and artificial intelligence (AI), shogi stood for decades as a daunting grand challenge. After IBM's Deep Blue conquered Western chess in 1997, the algorithmic frontier shifted naturally to shogi — a game protected by an astronomically larger branching factor and an intricate drop rule.
+Shogi is a traditional Japanese board game whose depth and complexity have fascinated many people for centuries. It has also been an important benchmark in computer science, especially in artificial intelligence (AI), for many years. After chess was conquered by AI, shogi became the next major challenge.
 
-In this article, we explore the foundational rules and structural uniqueness of shogi, detail the strategic paradigms across its three distinct phases of play, trace the technological revolution of shogi AI from hand-crafted heuristics to deep reinforcement learning, and analyze how machine intelligence has fundamentally reshaped the professional shogi ecosystem.
+This article explains the basic rules and strategic patterns of shogi, how shogi AI has evolved, and how it now influences the play of professional and amateur players.
 
 ## 1. Core Rules and Inherent Complexity: Why Shogi Defies Brute Force
 
-Shogi is a two-player, zero-sum, finite, deterministic game of perfect information played on a 9x9 grid. Each player begins with 20 pieces across eight ranks and files. The objective is identical to chess: checkmate the opponent's King (Osho or Gyokuso).
+Shogi is a finite, deterministic, zero-sum game of perfect information played by two players on a 9-by-9 board. The goal is to checkmate the opponent’s king (ōshō or gyokushō).
 
-The decisive mechanism separating shogi from Western chess and Xiangqi is the **drop rule** (*Mochigoma*). Whenever a player captures an opponent's piece, that piece does not leave the match; instead, it enters the capturing player's reserve hand and can be re-entered onto virtually any unoccupied square on subsequent turns as one's own piece.
+One feature that distinguishes shogi from chess-like games such as chess and xiangqi is the rule for captured pieces. A player can drop a captured piece back onto the board as one of their own. This rule causes the number of available choices to grow rapidly as the game progresses.
 
-This single mechanism radically alters the mathematical landscape of the game. In chess, piece trades simplify the board and reduce combinatorial options toward an endgame. In shogi, piece trades maintain the total piece count across the board and reserves, causing the branching factor to remain extraordinarily high or even expand as the match progresses.
-
-In combinatorial game theory, complexity is measured through two primary metrics: **State-space complexity** and **Game-tree complexity**:
+Two measures used to describe game complexity are state-space complexity and game-tree complexity. Estimates for shogi are:
 
 $$
 \text{State-Space Complexity} \approx 10^{71}
@@ -30,7 +29,7 @@ $$
 \text{Game-Tree Complexity} \approx 10^{226}
 $$
 
-Comparing these values to Western chess (state-space complexity of $\approx 10^{47}$ and game-tree complexity of $\approx 10^{123}$) reveals why shogi presented such an immense computational hurdle. With an average branching factor of approximately 80 legal moves per ply (compared to roughly 35 in chess), traversing the game tree requires astronomical computational power and exceptionally discerning heuristics.
+For comparison, chess is estimated at about $10^{47}$ for state-space complexity and $10^{123}$ for game-tree complexity. The drop rule keeps the set of available choices large even late in a game, so positions do not narrow down as readily as they do in games where captured pieces leave play.
 
 ```mermaid
 flowchart TD
@@ -46,77 +45,66 @@ flowchart TD
 A competitive shogi game unfolds across three well-defined phases: the Opening (*Joban*), the Middle Game (*Chuban*), and the Endgame (*Shuban*). Each phase demands a distinct cognitive toolkit and strategic mindset.
 
 ### 1. Opening: Formations, Castling, and Static vs. Ranging Rook
-The opening phase focuses on deploying pieces from their initial positions to construct an offensive formation while fortifying defenses around the King through "castling" (*Kakoi*). The overarching strategic dichotomy in shogi openings is defined by Rook placement:
+In the opening, players move pieces from their starting positions, build a defensive castle around their king, and form an attacking position. Opening styles are broadly divided into Static Rook and Ranging Rook:
 
-- **Static Rook (Ibisha)**: The player maintains the Rook on its original right flank file (file 2 for Black). This style favors linear, dynamic clashes and includes classical strategies such as *Yagura* (Fortress), *Kakugawari* (Bishop Exchange), and *Aigakari* (Double Wing Attack).
-- **Ranging Rook (Furibisha)**: The player actively swings the Rook across to the center or the left flank (files 3 through 5). Common variations include *Shikenbisha* (Fourth-file Rook), *Sankenbisha* (Third-file Rook), and *Nakabisha* (Central Rook), which emphasize fluid piece activity and counter-attacking.
+- **Static Rook**: The rook stays on the right side of the board, near its starting position. Examples include Yagura, Bishop Exchange, and Double Wing Attack.
+- **Ranging Rook**: The rook moves to the left side or center of the board. Examples include Fourth-file Rook, Third-file Rook, and Central Rook.
 
-Simultaneously, constructing a protective castle is vital. Defensive bastions such as the resilient *Mino Castle* or the ultra-dense *Anaguma* (Badger Hole) fortress provide a secure haven for the King against sudden tactical onslaughts.
+Castles such as Mino and Anaguma are also important. Building a defense suited to the opponent’s opening style is a key part of the opening.
 
 ### 2. Middle Game: Tactical Maneuvers and Whole-Board Vision
-The middle game begins when opposing pieces make contact and tactical skirmishes ignite across the files. In this phase, players rely on *Taikyokukan* (whole-board strategic intuition) and deep concrete reading:
+In the middle game, the pieces clash based on the formations both players have built. Players need whole-board judgment and the ability to read variations:
 
-- **Tesuji (Tactical Knacks)**: Standardized tactical motifs that optimize localized piece interactions. Common examples include dropping sacrificial pawns (*Tatakino-fu*) to disrupt enemy formations or unleashing cross-board Rook forks (*Juji-bisha*).
-- **Material Balance vs. Piece Activity (Sabaki)**: In shogi, static material counts (*Komadoku*) are frequently subordinate to the dynamic utility and fluidity of the pieces (*Sabaki*). Inactive or trapped pieces are liabilities regardless of their nominal strength.
+- **Tesuji**: A tactical move that works well in a particular position. Examples include striking with a pawn and the cross-rook tactic; many patterns are possible.
+- **Material and piece activity**: The position depends not only on which player has more valuable pieces, but also on how effectively the pieces on the board are working and whether any are inactive.
 
-Initiating combat (*Shikake*) requires precise timing; striking prematurely can leave vulnerabilities, while delaying action can allow an opponent to fortify their position beyond breach.
+Players must judge when to start a fight and how to respond to the opponent’s attack.
 
 ### 3. Endgame: Speed Calculation, Tsumi, and Brinkmate
-Unlike chess, where endgames are often technical, low-material grinds, shogi endgames are lethal, high-tension drag races. Because pieces can be dropped from reserves directly adjacent to the enemy King, defense becomes exceptionally difficult.
+The endgame is a contest to capture the opponent’s king while keeping one’s own king safe. The idea of relative speed is central.
 
-- **Speed Calculation (Sokudo)**: Endgame strategy is dictated entirely by "relative speed." A player does not necessarily look for the absolute safest defense; rather, they calculate whether their King can survive one move longer than the opponent's King under an all-out assault.
-- **Tsumi (Checkmate) and Hisshi (Brinkmate)**: *Tsumi* denotes an unavoidable checkmate sequence where every defensive response is exhausted. *Hisshi* represents a threat state where, regardless of the opponent's defensive reply on the following turn, an unstoppable checkmate will follow on the subsequent move. Mastering complex checkmate problems (*Tsume Shogi*) is central to shogi mastery.
+- **Speed calculation**: Compare how many moves it will take for one’s own king to be checkmated or escape with how many moves it will take to checkmate the opponent, then find a line that wins by even one move.
+- **Tsumi and hisshi**: *Tsumi* is a position in which the king is checkmated. *Hisshi* is a position in which no defense can avert eventual checkmate. Accurate reading is needed to identify these positions.
 
 ## 3. The Technological Evolution of Shogi AI
 
-The computational conquest of shogi represents one of the most celebrated milestones in artificial intelligence history, progressing from brittle rule-based heuristics to self-learning neural networks.
+The history of shogi AI reflects progress in computer science. After the chess program Deep Blue defeated the human world champion in 1997, many researchers focused on shogi AI.
 
 ### The Early Era: Hand-Crafted Heuristics and Alpha-Beta Search
-Early shogi software throughout the 1980s and 1990s combined adversarial tree exploration (the minimax algorithm enhanced by alpha-beta pruning) with hand-coded evaluation functions. Human developers and consulting professional players manually assigned numerical weights to piece values, King safety, and square control.
+Early shogi programs used an evaluation function to assign a value to a position and a [search algorithm](/p/search-algorithms-linear-binary-hash-table-principles/) to examine future positions. Common methods included minimax and alpha-beta pruning.
 
-However, due to the astronomical branching factor and the non-convergent nature of shogi endgames, hand-tuned functions suffered from profound blind spots, consistently faltering against amateur club players.
+Developers and professional players adjusted the evaluation-function parameters by hand, but this made it difficult to evaluate the game’s complex positions accurately.
 
 ### The Bonanza Breakthrough: Automated Machine Learning (2005)
-In 2005, computer scientist Kunihito Hoki introduced **Bonanza**, fundamentally disrupting game AI. Bonanza discarded manual parameter tuning in favor of automated optimization. Using thousands of recorded professional game scores (*Kifu*), Bonanza utilized maximum margin estimation (the "Bonanza Method") to automatically calibrate tens of thousands of positional feature weights, especially piece-pair and piece-three relationships (KPP and KKP tables).
+The game-changing development was **Bonanza**, released in 2005. It used many professional game records and machine learning to automatically optimize evaluation-function weights, an approach known as the Bonanza Method.
 
-By allowing the computer to discern positional nuance directly from master-level play, Bonanza caused an immediate leap in tactical cohesion, establishing the universal architectural foundation for subsequent competitive engines.
+This greatly improved the program’s whole-board judgment. It could find natural moves like a human, and eventually moves stronger than those of humans. This approach became standard in later shogi software and greatly increased its playing strength.
 
-### The Denou-sen Matches and AI Supremacy (2012–2017)
-By the 2010s, algorithmic engines surpassed elite human grandmasters. Organized by Dwango and the Japan Shogi Association, the **Denou-sen** series pitted top professional players against state-of-the-art software.
-
-Engine after engine, including *GPS Shogi*, *YaneuraOu*, and *Ponanza* (developed by Kazusuke Yamamoto), defeated active professionals. The turning point arrived in spring 2017, when reigning Meijin titleholder **Amahiko Sato** was decisively defeated by Ponanza in a two-game match, formally marking the arrival of superhuman artificial intelligence in shogi.
+### Denou-sen and AI Victories
+By the 2010s, AI was approaching the strength of top professional players. In the official Denou-sen matches between professionals and computer programs, AI programs defeated professionals in a series of games. In 2017, then-Meijin Amahiko Sato lost to the shogi program Ponanza, confirming that AI had surpassed human players in playing strength.
 
 ### AlphaZero and Deep Neural Networks
-In late 2017, Google DeepMind unveiled **AlphaZero**, demonstrating that superhuman proficiency could be acquired entirely tabula rasa through deep reinforcement learning and Monte Carlo Tree Search (MCTS), without relying on human game transcripts. Starting solely with the basic rules, AlphaZero achieved a superhuman level within hours of self-play, dismantling the reigning World Computer Shogi Champion engine, *elmo*.
+Another innovation was [**AlphaZero**](https://doi.org/10.1126/science.aar6404), developed by Google DeepMind. Unlike earlier shogi AI that learned from human game records, AlphaZero was given the rules and repeatedly played against itself using reinforcement learning. In a few hours, it grew strong enough to defeat *elmo*, a leading shogi program.
 
-This prompted the shogi programming community to adopt deep neural network evaluation frameworks, leading to modern open-source engines like **dlshogi** (utilizing deep convolutional networks on GPUs) and **Suisho** (incorporating NNUE architecture on CPUs), bringing grandmaster-shattering analysis to commodity personal computers.
+Today, programs such as **Suisho** and **dlshogi** use deep-learning evaluation functions and are developed as open-source software. They can provide analysis far stronger than past Meijin titleholders on ordinary home computers.
 
 ## 4. The Paradigm Shift in the Human Shogi World
 
-The triumph of AI did not render human shogi obsolete; instead, it sparked a profound intellectual renaissance across professional play.
+Now that AI is stronger than people, professional players’ role has shifted from trying to beat AI to evolving alongside it. Shogi AI has brought a major change to the shogi world.
 
 ### 1. Radical Revision of Opening Theory
-For centuries, professional opening theory developed incrementally through empirical consensus. AI evaluation engines overturned decades of dogma within months.
-
-Engines demonstrated that heavily fortified traditional castles (such as deep Anaguma setups) often ceded excessive tempo, favoring instead flexible, lightly defended King placements with dynamic counter-punching potential. Ancient, discarded variations were rehabilitated, and novel "AI-origin openings" became mainstream standards across professional tournaments.
+AI evaluations have revealed that moves once considered disadvantageous or outside established theory can be effective. AI often favors keeping the king less fortified, maintaining balance, and looking for counterattacks rather than simply completing a castle. Older styles have been reassessed, and new AI-originated openings have become popular in human games.
 
 ### 2. Pervasive Research Ecosystems
-Today, from junior apprentices in the *Shoreikai* academy to multi-crown titleholders like Sota Fujii, rigorous daily training with AI engines is mandatory. Post-match analysis revolves around comparing human decisions against engine evaluation graphs, identifying tactical inaccuracies and uncovering previously unimaginable move options. The metric of "AI move concordance rate" has emerged as a respected indicator of technical precision.
+From young players in the Shoreikai, the professional training institution, to top titleholders, shogi players now routinely use AI in their daily study. After a game, they analyze mistakes and overlooked good moves with AI and prepare for the next opponent. Whether a player can find moves that agree with AI evaluations has also become one measure of strength.
 
 ### 3. Re-discovering the Beauty of Human Play
-Paradoxically, the perfection of AI has elevated public appreciation for human psychology and dramatic narrative. In high-stakes matches, the ticking clock, physical exhaustion, emotional tension, and daring intuitive leaps create a compelling spectacle that deterministic computation cannot replicate. Because AI illuminates the objective ground truth of any position, spectators can more vividly appreciate the agony, courage, and resolve demanded of human masters confronting the limits of calculation.
+Paradoxically, the arrival of AI that seeks perfect moves has renewed appreciation for the appeal of human play. Time pressure, psychological contests in difficult moments, and intuitive moves that AI might not find create drama in games between people. With AI offering a proposed best move, viewers can pay more attention to how a person thinks and decides.
 
 ## 5. Conclusion: AI and the Future of Combinatorial Intelligence
 
-The history of shogi AI is a testament to the power of machine learning and a compelling blueprint for human-machine synergy. Far from destroying the game, AI has emerged as the ultimate sparring partner, accelerating human tactical discovery at an unprecedented pace.
+The relationship between shogi and AI is both a history of technical challenges and a model of people and machines coexisting. AI is a powerful tool for exploring the game, but it has not taken away shogi’s appeal. With AI as a new teacher and partner, the shogi world is evolving faster than ever.
 
-Beyond the 81 squares of the shogi board, the algorithms developed to solve shogi's massive search trees — automated parameter tuning, deep reinforcement learning, and high-performance neural evaluation — are actively driving breakthroughs in logistics optimization, structural biology, automated theorem proving, and real-time decision-making systems.
+The progress of shogi AI may also inform work on complex real-world problems in medicine, finance, and autonomous driving. Intelligence developed in the limited world of a board may one day help improve society as a whole.
 
-The fusion of timeless Japanese tradition and cutting-edge artificial intelligence demonstrates that computational mastery does not diminish art; it illuminates it.
-
----
-
-*References*
-- Hoki, K. (2006). "Bonanza: The Shogi Program Using Automatic Parameter Tuning". *IPSJ SIG Notes*.
-- Silver, D., et al. (2018). "A general reinforcement learning algorithm that masters chess, shogi, and Go through self-play". *Science*, 362(6419), 1140-1144.
-- Official Match Archives of the Denou-sen Series (Japan Shogi Association & Dwango).
+Computational progress in shogi brings together a traditional Japanese game and modern AI.
