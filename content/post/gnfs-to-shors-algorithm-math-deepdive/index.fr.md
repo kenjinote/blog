@@ -1,6 +1,5 @@
 ---
 title: 'Casser le chiffrement RSA ? Explication approfondie des algorithmes GNFS et de Shor avec des formules mathématiques'
-date: "2026-09-24T19:44:38+09:00"
 slug: "gnfs-to-shors-algorithm-math-deepdive"
 date: 2026-09-06T12:00:00+09:00
 tags: ["Ordinateur quantique", "GNFS", "Algorithme de Shor", "Décryptage", "Mathématiques"]
@@ -11,7 +10,7 @@ categories: ["math-cryptography-quantum"]
 description: 'Le problème de la factorisation qui sous-tend la sécurité du chiffrement RSA. Depuis le mécanisme mathématique de « l''algorithme du Crible du Corps de Nombres Généralisé (GNFS) », le plus puissant des algorithmes classiques, jusqu''aux raisons pour lesquelles « l''algorithme de Shor » des ordinateurs quantiques le surpasse, nous l''expliquerons en profondeur à l''aide de formules et de schémas conceptuels.'
 ---
 
-Dans la société Internet moderne, la sécurité des informations est protégée par des systèmes de cryptographie à clé publique tels que le chiffrement [RSA](https://kenji.blog/fr/p/modern-cryptography-public-key-hash-signature/). Le fondement de la sécurité du chiffrement RSA repose sur le fait suivant : **« la factorisation de nombres composés géants est extrêmement difficile sur le plan de la complexité des calculs »**.
+Dans la société Internet moderne, la sécurité des informations est protégée par le chiffrement [RSA](https://kenji.blog/fr/p/modern-cryptography-public-key-hash-signature/) et d’autres systèmes de [cryptographie à clé publique](https://kenji.blog/fr/p/modern-cryptography-public-key-hash-signature/). Le fondement de la sécurité du chiffrement RSA repose sur le fait suivant : **« la factorisation de nombres composés géants est extrêmement difficile sur le plan de la complexité des calculs »**.
 
 Cet article décortique le mécanisme mathématique du **« crible algébrique » ** (General Number Field Sieve, GNFS), l'algorithme de factorisation en nombres premiers le plus puissant sur les ordinateurs classiques, et explore en profondeur, à l'aide de formules et de schémas conceptuels, ce changement de paradigme et pourquoi il est complètement vaincu par ** « l'algorithme de Shor »** découvert par Peter Shor.
 
@@ -36,7 +35,7 @@ Ici, si $x \not\equiv \pm y \pmod N$, en calculant $\gcd(x-y, N)$ ou $\gcd(x+y, 
 
 ## 2. Le plus puissant algorithme classique : Les profondeurs du « crible algébrique » (GNFS)
 
-Le **« GNFS »** est l'algorithme de factorisation en nombres premiers pour ordinateurs classiques le plus rapide connu à ce jour. Sa complexité temporelle nécessite un temps sous-exponentiel (Sub-exponential).
+Le **« GNFS »** est l'algorithme de factorisation en nombres premiers pour ordinateurs classiques le plus rapide connu à ce jour. Sa [complexité temporelle](https://kenji.blog/fr/p/time-space-complexity-big-o-notation-examples/) nécessite un temps sous-exponentiel (Sub-exponential).
 
 ### La complexité du GNFS
 
@@ -81,7 +80,7 @@ On trouve un vecteur $v$ comme solution de sorte que les relations $ \prod (a_i 
 
 $$ M \mathbf{x} \equiv \mathbf{0} \pmod 2 $$
 
-Ici, des algorithmes de calcul numérique avancés comme l'algorithme de Lanczos par blocs (Block Lanczos Algorithm) ou l'algorithme de Wiedemann par blocs (Block Wiedemann Algorithm) sont mis à profit.
+Ici, des algorithmes de calcul numérique avancés comme l'algorithme de [Lanczos par blocs](https://kenji.blog/fr/p/rdbms-transaction-acid-isolation-level-lock/) (Block Lanczos Algorithm) ou l'algorithme de Wiedemann par blocs (Block Wiedemann Algorithm) sont mis à profit.
 
 #### 2.4. Calcul de la racine carrée
 
@@ -91,11 +90,11 @@ Enfin, on extrait la racine carrée à la fois dans le corps de nombres et dans 
 
 ## 3. La percée grâce au calcul quantique : « L'algorithme de Shor »
 
-Alors que le GNFS nécessite un temps sous-exponentiel, **« l'algorithme de Shor » **, publié en 1994 par Peter Shor, peut résoudre ce problème en un ** « temps polynomial »** en utilisant un ordinateur quantique.
+Alors que le GNFS nécessite un temps sous-exponentiel, **« l'algorithme de Shor » **, publié en 1994 par Peter Shor, peut résoudre ce problème en un ** « temps polynomial »** en utilisant un [ordinateur quantique](https://kenji.blog/fr/p/quantum-computing-shors-algorithm/).
 
 ### La complexité de l'algorithme de Shor
 
-Si l'on suppose le nombre de qubits comme étant de $O(\log N)$, la complexité temporelle est la suivante :
+Si l'on suppose le nombre de qubits comme étant de $O(\log N)$, la [complexité temporelle](https://kenji.blog/fr/p/time-space-complexity-big-o-notation-examples/) est la suivante :
 
 $$ O((\log N)^3) $$
 
@@ -197,7 +196,7 @@ Cet article a profondément comparé les structures algorithmiques et le context
 
 Alors que le GNFS, grâce à des astuces mathématiques telles que le choix des polynômes et le calcul de matrices géantes, est parvenu à abaisser sa complexité à un temps sous-exponentiel, l'algorithme de Shor fusionne les principes fondamentaux de la mécanique quantique (superposition et interférence) avec un outil mathématique (la QFT) pour accomplir une percée immédiate vers le temps polynomial.
 
-Actuellement, il n'existe pas d'ordinateur quantique tolérant aux pannes (FTQC) capable d'exécuter l'algorithme de Shor à une échelle pratique (plusieurs milliers de qubits). Cependant, l'existence même de ce changement de paradigme mathématique et théorique est la principale raison pour laquelle la transition vers la cryptographie post-quantique (PQC : Post-Quantum [Crypto](https://kenji.blog/fr/p/cryptocurrency-and-bitcoin/)graphy) est si urgente partout dans le monde aujourd'hui.
+Actuellement, il n'existe pas d'[ordinateur quantique](https://kenji.blog/fr/p/quantum-computing-shors-algorithm/) tolérant aux pannes (FTQC) capable d'exécuter l'algorithme de Shor à une échelle pratique (plusieurs milliers de qubits). Cependant, l'existence même de ce changement de paradigme mathématique et théorique est la principale raison pour laquelle la transition vers la [cryptographie post-quantique](https://kenji.blog/fr/p/cryptocurrency-and-bitcoin/) (PQC) est si urgente partout dans le monde aujourd'hui.
 
 
 

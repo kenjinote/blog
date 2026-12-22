@@ -96047,6 +96047,126 @@
       "reviewKind": "ai",
       "evidence": "docs/translation-review/gnfs-cpp-implementation/review.json",
       "evidenceHash": "cc1e72a70313911f5b71ee5e5633dd479affd13b3cf2902113af924432f1bde4"
+    },
+    "post/gnfs-to-shors-algorithm-math-deepdive/index.ar.md": {
+      "source": "post/gnfs-to-shors-algorithm-math-deepdive/index.md",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "867574b233a72da86f3a9bae0f2f7a72a1ed540333fb837a80c15b48144d1e0d",
+      "translationHash": "f496f8de0577cdf140a2dcbf16be328752550e7ee9f8abc61463da08c0b8aee8",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/gnfs-to-shors-algorithm-math-deepdive/review.json",
+      "evidenceHash": "586e63b4231bce9b39d7a9e70709cd31afcb6ae7a9eb0df0a71df4d993944207"
+    },
+    "post/gnfs-to-shors-algorithm-math-deepdive/index.de.md": {
+      "source": "post/gnfs-to-shors-algorithm-math-deepdive/index.md",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "867574b233a72da86f3a9bae0f2f7a72a1ed540333fb837a80c15b48144d1e0d",
+      "translationHash": "f37bb8b3d7f60e05d3bc42b3caf2aed34a58b2380f841af4c5b8d64a5b75be3a",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/gnfs-to-shors-algorithm-math-deepdive/review.json",
+      "evidenceHash": "6a5602b3b1f757c1c6de1e2e89999f7535dee6c6197fa81785e6341a9906b744"
+    },
+    "post/gnfs-to-shors-algorithm-math-deepdive/index.en.md": {
+      "source": "post/gnfs-to-shors-algorithm-math-deepdive/index.md",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "867574b233a72da86f3a9bae0f2f7a72a1ed540333fb837a80c15b48144d1e0d",
+      "translationHash": "000d4530e806b11a608ac34c23f80b69ae4da065f307e40528fba5437fe7ab2f",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/gnfs-to-shors-algorithm-math-deepdive/review.json",
+      "evidenceHash": "f0e8e2b1f816e10081fc20f1ad473bab1fd4aac53ec2f2f6c2d5938f5dbc7dee"
+    },
+    "post/gnfs-to-shors-algorithm-math-deepdive/index.es.md": {
+      "source": "post/gnfs-to-shors-algorithm-math-deepdive/index.md",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "867574b233a72da86f3a9bae0f2f7a72a1ed540333fb837a80c15b48144d1e0d",
+      "translationHash": "e0655b5d0ae3010f03d50ff9461a483a739ee7c41a081a3753eb11e91984ca59",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/gnfs-to-shors-algorithm-math-deepdive/review.json",
+      "evidenceHash": "811d95ba310671d97a1ad68e0494d44b7cf3419a6eb9c4e057f43bcc50f3e539"
+    },
+    "post/gnfs-to-shors-algorithm-math-deepdive/index.fr.md": {
+      "source": "post/gnfs-to-shors-algorithm-math-deepdive/index.md",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "867574b233a72da86f3a9bae0f2f7a72a1ed540333fb837a80c15b48144d1e0d",
+      "translationHash": "5c64b1fc788606643d3f54c0afebeb798f2a2e9e50e4a4ad8a95e010ef8a59b6",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/gnfs-to-shors-algorithm-math-deepdive/review.json",
+      "evidenceHash": "3cbbd572d5f807d2b2a1228c379b1b69b51ac1d630ea0707aaef1db70d601bbd"
+    },
+    "post/gnfs-to-shors-algorithm-math-deepdive/index.hi.md": {
+      "source": "post/gnfs-to-shors-algorithm-math-deepdive/index.md",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "867574b233a72da86f3a9bae0f2f7a72a1ed540333fb837a80c15b48144d1e0d",
+      "translationHash": "c21734ea31c887e8a5538b7f2036d63031e781cfb8bb96c299acd4bb2b957597",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/gnfs-to-shors-algorithm-math-deepdive/review.json",
+      "evidenceHash": "5e3a9135e16edd62d96b80ea7420f521a9daad77c99e09ab9a29e50e5c6213f3"
+    },
+    "post/gnfs-to-shors-algorithm-math-deepdive/index.id.md": {
+      "source": "post/gnfs-to-shors-algorithm-math-deepdive/index.md",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "867574b233a72da86f3a9bae0f2f7a72a1ed540333fb837a80c15b48144d1e0d",
+      "translationHash": "21d122934663cebdd46166364b682928b25ffb54e2da8509f6339c60af83828c",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/gnfs-to-shors-algorithm-math-deepdive/review.json",
+      "evidenceHash": "77972a0136f8fa4bc6322b8c74f8d480a93e64154cb725fa5ec1f30c00b5b81f"
+    },
+    "post/gnfs-to-shors-algorithm-math-deepdive/index.ko.md": {
+      "source": "post/gnfs-to-shors-algorithm-math-deepdive/index.md",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "867574b233a72da86f3a9bae0f2f7a72a1ed540333fb837a80c15b48144d1e0d",
+      "translationHash": "66bb358b062a5cb42c2a5eb9d46c22afb21845f6c3d5be2d3ff0181a66a49db1",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/gnfs-to-shors-algorithm-math-deepdive/review.json",
+      "evidenceHash": "7978cc7d0cee7cd0da824fba8c3c37e206d3d051f68402be693102cda0804c1d"
+    },
+    "post/gnfs-to-shors-algorithm-math-deepdive/index.pt.md": {
+      "source": "post/gnfs-to-shors-algorithm-math-deepdive/index.md",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "867574b233a72da86f3a9bae0f2f7a72a1ed540333fb837a80c15b48144d1e0d",
+      "translationHash": "9a68e7d149a39b50197266cf963ac539ff1feb3288a388e21e01fe14328a98ff",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/gnfs-to-shors-algorithm-math-deepdive/review.json",
+      "evidenceHash": "aa3fca5b87fbd09cd89a7bbf16a978f36fb99220c341816eeb6dd3c4afa3ce5c"
+    },
+    "post/gnfs-to-shors-algorithm-math-deepdive/index.ru.md": {
+      "source": "post/gnfs-to-shors-algorithm-math-deepdive/index.md",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "867574b233a72da86f3a9bae0f2f7a72a1ed540333fb837a80c15b48144d1e0d",
+      "translationHash": "0749c29def4fb0d4b880d892068492e5b792a8c3631b350cec4fabf0f1b3736c",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/gnfs-to-shors-algorithm-math-deepdive/review.json",
+      "evidenceHash": "87900b5b3a22881d06c8a97aa6c594c1aa7c77053dbe3f370a76752fc1682a73"
+    },
+    "post/gnfs-to-shors-algorithm-math-deepdive/index.zh-cn.md": {
+      "source": "post/gnfs-to-shors-algorithm-math-deepdive/index.md",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "867574b233a72da86f3a9bae0f2f7a72a1ed540333fb837a80c15b48144d1e0d",
+      "translationHash": "2563a649017f7ce5a43b9950d8e0238a3d8b8a9c465b3f3b412d16e44407324f",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/gnfs-to-shors-algorithm-math-deepdive/review.json",
+      "evidenceHash": "1bf213db00a653ac53f007ff667c8c7f184ae48d15e0ebe210728964c7f847b7"
+    },
+    "post/gnfs-to-shors-algorithm-math-deepdive/index.zh-tw.md": {
+      "source": "post/gnfs-to-shors-algorithm-math-deepdive/index.md",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "867574b233a72da86f3a9bae0f2f7a72a1ed540333fb837a80c15b48144d1e0d",
+      "translationHash": "76ca4650db55f6f32646e8fb7057db7534dd74f5f835721d6423baf6d6e9de5d",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/gnfs-to-shors-algorithm-math-deepdive/review.json",
+      "evidenceHash": "02f5976a8d92b9f6e26754664708c9934859b61080b7415e8cf457cde5d341f4"
     }
   },
   "updatedAt": "2026-12-22"

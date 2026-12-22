@@ -1,6 +1,5 @@
 ---
 title: 'RSA-Verschlüsselung knacken? Detaillierte Erklärung der Algorithmen von GNFS und Shor mit mathematischen Formeln'
-date: "2026-09-24T19:44:38+09:00"
 slug: "gnfs-to-shors-algorithm-math-deepdive"
 date: 2026-09-06T12:00:00+09:00
 tags: ["Quantencomputer", "GNFS", "Shor-Algorithmus", "Kryptanalyse", "Mathematik"]
@@ -8,12 +7,12 @@ image: "eyecatch.jpg"
 mermaid: true
 math: true
 categories: ["math-cryptography-quantum"]
-description: 'Das Faktorisierungsproblem, das die Sicherheit der RSA-Verschlüsselung untermauert. Wir erklären detailliert mit mathematischen Formeln und Konzeptdiagrammen, vom mathematischen Mechanismus des stärksten klassischen Algorithmus, dem „Allgemeinen Zahlkörpersieb (GNFS)“, bis hin dazu, warum „Shors Algorithmus“ durch Quantencomputer dieses Problem lösen kann.'
+description: 'Das Faktorisierungsproblem, das die Sicherheit der RSA-Verschlüsselung untermauert. Wir erklären detailliert mit mathematischen Formeln und Konzeptdiagrammen, vom mathematischen Mechanismus des stärksten klassischen Algorithmus, dem „Allgemeinen Allgemeines Zahlkörpersieb (GNFS)“, bis hin dazu, warum „Shors Algorithmus“ durch Quantencomputer dieses Problem lösen kann.'
 ---
 
-In der heutigen Internetgesellschaft wird die Informationssicherheit durch Public-Key-Kryptographie wie das [RSA](https://kenji.blog/de/p/modern-cryptography-public-key-hash-signature/)-Kryptosystem geschützt. Die Grundlage der Sicherheit des RSA-Kryptosystems beruht auf der Tatsache, dass **„die Primfaktorzerlegung riesiger zusammengesetzter Zahlen rechnerisch extrem schwierig ist“** .
+In der heutigen Internetgesellschaft wird die Informationssicherheit durch [Public-Key-Kryptographie](https://kenji.blog/de/p/modern-cryptography-public-key-hash-signature/) wie das [RSA](https://kenji.blog/de/p/modern-cryptography-public-key-hash-signature/)-Kryptosystem geschützt. Die Grundlage der Sicherheit des RSA-Kryptosystems beruht auf der Tatsache, dass **„die Primfaktorzerlegung riesiger zusammengesetzter Zahlen rechnerisch extrem schwierig ist“** .
 
-In diesem Artikel entschlüsseln wir den mathematischen Mechanismus des **„Zahlkörpersiebs“ ** (General Number Field Sieve, GNFS), dem stärksten Algorithmus zur Primfaktorzerlegung für klassische Computer. Zugleich werden wir durch Formeln und Konzeptdiagramme detailliert ergründen, warum er durch den von Peter Shor entdeckten ** „[Shor-Algorithmus](https://kenji.blog/de/p/quantum-computing-shors-algorithm/)“** vollständig besiegt wird und welchen Paradigmenwechsel dies darstellt.
+In diesem Artikel entschlüsseln wir den mathematischen Mechanismus des **„Allgemeines Zahlkörpersiebs“ ** (General Number Field Sieve, GNFS), dem stärksten Algorithmus zur Primfaktorzerlegung für klassische Computer. Zugleich werden wir durch Formeln und Konzeptdiagramme detailliert ergründen, warum er durch den von Peter Shor entdeckten ** „Shor-Algorithmus“** vollständig besiegt wird und welchen Paradigmenwechsel dies darstellt.
 
 ---
 
@@ -34,9 +33,9 @@ Wenn hier $x \not\equiv \pm y \pmod N$ gilt, können wir durch die Berechnung vo
 
 ---
 
-## 2. Der stärkste klassische Algorithmus: Die Tiefen des „Zahlkörpersiebs“ (GNFS)
+## 2. Der stärkste klassische Algorithmus: Die Tiefen des „Allgemeines Zahlkörpersiebs“ (GNFS)
 
-Das **„GNFS“** ist der derzeit schnellste bekannte Algorithmus zur Primfaktorzerlegung für klassische Computer. Seine Zeitkomplexität erfordert eine subexponentielle (Sub-exponential) Zeit.
+Das **„GNFS“** ist der derzeit schnellste bekannte Algorithmus zur Primfaktorzerlegung für klassische Computer. Seine [Zeitkomplexität](https://kenji.blog/de/p/time-space-complexity-big-o-notation-examples/) ist subexponentiell (Sub-exponential).
 
 ### Die Zeitkomplexität von GNFS
 
@@ -81,7 +80,7 @@ Man sucht als Lösung einen Vektor $v$, sodass die Relationen $ \prod (a_i - b_i
 
 $$ M \mathbf{x} \equiv \mathbf{0} \pmod 2 $$
 
-Hierbei werden fortgeschrittene numerische Algorithmen wie das Block-Lanczos-Verfahren (Block Lanczos Algorithm) oder das Block-Wiedemann-Verfahren (Block Wiedemann Algorithm) eingesetzt.
+Hierbei werden fortgeschrittene numerische Algorithmen wie das [Block-Lanczos-Verfahren](https://kenji.blog/de/p/rdbms-transaction-acid-isolation-level-lock/) (Block Lanczos Algorithm) oder das Block-Wiedemann-Verfahren (Block Wiedemann Algorithm) eingesetzt.
 
 #### 2.4. Quadratwurzelberechnung
 
@@ -89,13 +88,13 @@ Schließlich wird sowohl im algebraischen Zahlkörper als auch im Ring der ganze
 
 ---
 
-## 3. Der Durchbruch durch Quantencomputing: Der „[Shor-Algorithmus](https://kenji.blog/de/p/quantum-computing-shors-algorithm/)“
+## 3. Der Durchbruch durch Quantencomputing: Der „Shor-Algorithmus“
 
-Während GNFS subexponentielle Zeit benötigt, kann der 1994 von Peter Shor veröffentlichte **„Shor-Algorithmus“ ** dieses Problem mithilfe eines Quantencomputers in ** „polynomieller Zeit“** lösen.
+Während GNFS subexponentielle Zeit benötigt, kann der 1994 von Peter Shor veröffentlichte **„Shor-Algorithmus“ ** dieses Problem mithilfe eines [Quantencomputers](https://kenji.blog/de/p/quantum-computing-shors-algorithm/) in ** „polynomieller Zeit“** lösen.
 
 ### Die Zeitkomplexität des Shor-Algorithmus
 
-Wenn die Anzahl der Qubits $O(\log N)$ ist, ergibt sich die Zeitkomplexität wie folgt:
+Wenn die Anzahl der Qubits $O(\log N)$ ist, ergibt sich die [Zeitkomplexität](https://kenji.blog/de/p/time-space-complexity-big-o-notation-examples/) wie folgt:
 
 $$ O((\log N)^3) $$
 
@@ -129,7 +128,7 @@ Als Nächstes wird mithilfe eines Quantenorakels $U_f$ der Wert $f(x) = a^x \bmo
 
 $$ |\psi_2\rangle = U_f |\psi_1\rangle = \frac{1}{\sqrt{Q}} \sum_{x=0}^{Q-1} |x\rangle |a^x \bmod N\rangle $$
 
-Nehmen wir an, wir würden hier Register 2 messen (die mathematische Struktur bleibt gleich, auch wenn wir nicht tatsächlich messen). Wenn ein bestimmter Wert $y = a^{x_0} \bmod N$ beobachtet wird, kollabiert der [Zustand](https://kenji.blog/de/p/state-management-history-redux-context-recoil-zustand/) von Register 1 in eine Überlagerung aller $x$, für die $f(x) = y$ gilt. Wenn die Periode $r$ ist, sind solche Werte für $x$ gegeben durch $x_0, x_0 + r, x_0 + 2r, \dots$.
+Nehmen wir an, wir würden hier Register 2 messen (die mathematische Struktur bleibt gleich, auch wenn wir nicht tatsächlich messen). Wenn ein bestimmter Wert $y = a^{x_0} \bmod N$ beobachtet wird, kollabiert der Zustand von Register 1 in eine Überlagerung aller $x$, für die $f(x) = y$ gilt. Wenn die Periode $r$ ist, sind solche Werte für $x$ gegeben durch $x_0, x_0 + r, x_0 + 2r, \dots$.
 
 $$ |\psi_3\rangle = \frac{1}{\sqrt{M}} \sum_{k=0}^{M-1} |x_0 + kr\rangle $$
 (Hierbei ist $M \approx Q/r$ die Anzahl der Terme)
@@ -190,7 +189,7 @@ graph TD
 
 GNFS verfolgt den Ansatz, **„in einem mathematischen Raum (algebraischen Zahlkörper) nach Relationen zu suchen“** . Da dieser Suchraum jedoch exponentiell mit der Anzahl der Ziffern wächst, wird die Entschlüsselung mit der Rechenleistung klassischer Computer (selbst bei Parallelisierung) faktisch unmöglich, wenn die Schlüssellänge 2048 Bit überschreitet.
 
-Auf der anderen Seite nutzt der [Shor-Algorithmus](https://kenji.blog/de/p/quantum-computing-shors-algorithm/) die **„Welleneigenschaften durch Quanteninterferenz“ ** . Alle Berechnungswege in der Superposition werden gleichzeitig ausgewertet. Durch die QFT werden unnötige Antworten aufgehoben (destruktive Interferenz), und nur die Wahrscheinlichkeitsamplitude der korrekten Periode wird verstärkt (konstruktive Interferenz). Anstatt den Raum zu durchsuchen, wird so der völlig andere Ansatz realisiert, ** „die richtige Antwort selbst hervortreten zu lassen“** .
+Auf der anderen Seite nutzt der Shor-Algorithmus die **„Welleneigenschaften durch Quanteninterferenz“ ** . Alle Berechnungswege in der Superposition werden gleichzeitig ausgewertet. Durch die QFT werden unnötige Antworten aufgehoben (destruktive Interferenz), und nur die Wahrscheinlichkeitsamplitude der korrekten Periode wird verstärkt (konstruktive Interferenz). Anstatt den Raum zu durchsuchen, wird so der völlig andere Ansatz realisiert, ** „die richtige Antwort selbst hervortreten zu lassen“** .
 
 ## 6. Zusammenfassung
 
@@ -198,7 +197,7 @@ In diesem Artikel haben wir das **„GNFS“ ** , den Höhepunkt der klassischen
 
 Während GNFS durch mathematische Tricks wie die Polynomauswahl und riesige Matrixberechnungen die Zeitkomplexität auf subexponentielle Zeit reduzierte, gelang dem Shor-Algorithmus ein sofortiger Durchbruch in die polynomielle Zeit. Er verschmolz die Grundprinzipien der Quantenmechanik – Superposition und Interferenz – mit mathematischen Werkzeugen (QFT).
 
-Derzeit gibt es keine fehlertoleranten Quantencomputer (FTQC), die den Shor-Algorithmus in einem praktischen Maßstab (Tausende von Qubits) ausführen können. Das bloße Vorhandensein dieses mathematischen und theoretischen Paradigmenwechsels ist jedoch der Hauptgrund, warum der Übergang zur Post-Quanten-Kryptographie (PQC: Post-Quantum [Crypto](https://kenji.blog/de/p/cryptocurrency-and-bitcoin/)graphy) derzeit weltweit dringend vorangetrieben wird.
+Derzeit gibt es keine [fehlertoleranten Quantencomputer](https://kenji.blog/de/p/quantum-computing-shors-algorithm/) (FTQC), die den Shor-Algorithmus in einem praktischen Maßstab (Tausende von Qubits) ausführen können. Das bloße Vorhandensein dieses mathematischen und theoretischen Paradigmenwechsels ist jedoch der Hauptgrund, warum der Übergang zur [Post-Quanten-Kryptographie](https://kenji.blog/de/p/cryptocurrency-and-bitcoin/) (PQC: Post-Quantum Cryptography) derzeit weltweit dringend vorangetrieben wird.
 
 
 

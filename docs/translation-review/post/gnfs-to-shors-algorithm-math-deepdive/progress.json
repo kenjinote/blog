@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "article": "post/gnfs-to-shors-algorithm-math-deepdive",
+  "status": "full_scope_ai_review_complete_pending_publication_and_postpublication_check",
+  "updatedAt": "2026-12-22",
+  "source": "index.md",
+  "sourceHash": "867574b233a72da86f3a9bae0f2f7a72a1ed540333fb837a80c15b48144d1e0d",
+  "reviewer": "Codex (AI)",
+  "reviewedLocales": [
+    "ar",
+    "de",
+    "en",
+    "es",
+    "fr",
+    "hi",
+    "id",
+    "ko",
+    "pt",
+    "ru",
+    "zh-cn",
+    "zh-tw"
+  ],
+  "pendingLocales": [],
+  "completedScope": "Compared the Japanese source with all twelve existing translated editions across the complete article. Reviewed meaning, terminology, mathematical notation, the Mermaid diagram, and all nine internal article links, including locale-specific routes. Matched the Shor and GNFS descriptions and the article’s stated limitations.",
+  "remainingScope": [
+    "Native-speaking and mathematics/cryptography editorial sign-off is not recorded.",
+    "This was translation-fidelity review, not an independent mathematical or cryptographic fact audit.",
+    "Mermaid browser rendering, accessibility, publication, and post-publication checks remain pending."
+  ]
+}

@@ -1,0 +1,449 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/gnfs-to-shors-algorithm-math-deepdive/index.en.md": {
+      "source": "post/gnfs-to-shors-algorithm-math-deepdive/index.md",
+      "sourceHash": "867574b233a72da86f3a9bae0f2f7a72a1ed540333fb837a80c15b48144d1e0d",
+      "translationHash": "000d4530e806b11a608ac34c23f80b69ae4da065f307e40528fba5437fe7ab2f",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete English article with the Japanese source from the introduction through all six sections and conclusion. The section sequence and main explanations are present."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked GNFS, number fields, B-smooth values, norms, sieving, linear algebra over GF(2), period finding, quantum registers, QFT, and continued fractions."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the displayed congruences, GNFS and Shor complexity expressions, sieve/norm expressions, GF(2) system, QFT states, and period approximation against the Japanese source; mathematical notation and values are retained."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code is present. Compared the Mermaid Shor-algorithm flow diagram labels and sequence against the Japanese source by static inspection; no browser render or execution was performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Matched all nine source link occurrences to English locale destinations. Restored the two complexity references and block-Lanczos link, kept the RSA/public-key and Fermat references, and aligned the quantum-computing and post-quantum cryptography links to the corresponding source paragraphs. Link HTTP status was not crawled."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the English GNFS and Shor article with the recorded Japanese source revision. Fixed the unmatched opening references and removed an English-only GNFS link; checked formulas and the Mermaid diagram.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native English-speaking mathematics/cryptography editor has not signed off.",
+        "This checks translation fidelity and consistency with the Japanese source, not independent mathematical or cryptographic fact accuracy.",
+        "Mermaid was inspected in source but not browser-rendered; no accessibility or screen-reader review was done.",
+        "Internal links were compared but not crawled for HTTP status. Publication and post-publication verification have not been established."
+      ]
+    },
+    "post/gnfs-to-shors-algorithm-math-deepdive/index.fr.md": {
+      "source": "post/gnfs-to-shors-algorithm-math-deepdive/index.md",
+      "sourceHash": "867574b233a72da86f3a9bae0f2f7a72a1ed540333fb837a80c15b48144d1e0d",
+      "translationHash": "5c64b1fc788606643d3f54c0afebeb798f2a2e9e50e4a4ad8a95e010ef8a59b6",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete French article against the Japanese source from the introduction through all six sections and conclusion. The main explanations and section order are present."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked GNFS, corps de nombres, valeurs B-friables, normes, criblage, algèbre linéaire sur GF(2), recherche de période, registres quantiques, QFT et fractions continues."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the congruences, GNFS and Shor complexity expressions, norm/sieving equations, GF(2) system, quantum states, QFT and period approximation with the Japanese source; mathematical notation and values are retained."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code is present. Compared the Mermaid Shor-algorithm flow diagram labels and sequence with the Japanese source by static inspection; no browser render or code execution was performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all nine source link occurrences with French locale destinations. Restored both complexity references as well as the public-key, block-Lanczos, both quantum-computing references, Fermat, and post-quantum cryptography links. Link HTTP status was not crawled."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the French GNFS and Shor article with the recorded Japanese source revision. Restored source-aligned internal links and checked formulas and the Mermaid diagram.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native French-speaking mathematics/cryptography editor has not signed off.",
+        "This checks translation fidelity and consistency with the Japanese source, not independent mathematical or cryptographic fact accuracy.",
+        "Mermaid was inspected in source but not browser-rendered; accessibility and screen-reader behavior were not reviewed.",
+        "Internal links were compared but not crawled for HTTP status. Publication and post-publication verification have not been established."
+      ]
+    },
+    "post/gnfs-to-shors-algorithm-math-deepdive/index.zh-cn.md": {
+      "source": "post/gnfs-to-shors-algorithm-math-deepdive/index.md",
+      "sourceHash": "867574b233a72da86f3a9bae0f2f7a72a1ed540333fb837a80c15b48144d1e0d",
+      "translationHash": "2563a649017f7ce5a43b9950d8e0238a3d8b8a9c465b3f3b412d16e44407324f",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Simplified Chinese article with the Japanese source. Restored the omitted period-finding steps and full QFT section; all six numbered sections, introduction, and conclusion are now represented."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked 一般数域筛法 (GNFS), 代数数域, B-smooth, 范数, 筛选, GF(2), 周期, 量子叠加, QFT, 连分数展开, and the factorization terms."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 15 display-math blocks in order against the source; congruences, complexity expressions, matrices, QFT states, and period approximation match exactly. Definitions and explanatory text were checked alongside them."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code is present. Compared the Mermaid Shor-algorithm flow diagram and labels with the Japanese source by static inspection; no browser rendering or execution was performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Matched all nine source link occurrences to Simplified Chinese locale destinations, including both public-key links, Fermat, two complexity references, block-Lanczos, two quantum-computing references, and post-quantum cryptography. Verified each destination bundle has a Simplified Chinese edition; HTTP status was not crawled."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the Simplified Chinese GNFS and Shor article with the recorded Japanese source revision. Restored the omitted period-finding and QFT sections, aligned terminology and links, and verified all display formulas and the diagram.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native Simplified Chinese mathematics/cryptography editor has not signed off.",
+        "This checks translation fidelity and consistency with the Japanese source, not independent mathematical or cryptographic fact accuracy.",
+        "Mermaid was inspected in source but not browser-rendered; accessibility and screen-reader behavior were not reviewed.",
+        "Internal link destinations were checked in the repository but not crawled for HTTP status. Publication and post-publication verification have not been established."
+      ]
+    },
+    "post/gnfs-to-shors-algorithm-math-deepdive/index.es.md": {
+      "source": "post/gnfs-to-shors-algorithm-math-deepdive/index.md",
+      "sourceHash": "867574b233a72da86f3a9bae0f2f7a72a1ed540333fb837a80c15b48144d1e0d",
+      "translationHash": "e0655b5d0ae3010f03d50ff9461a483a739ee7c41a081a3753eb11e91984ca59",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Spanish article against the Japanese source from the introduction through all six sections and conclusion; the full period-finding and QFT explanations are present."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked GNFS, cuerpo de números, valores B-smooth, norma, criba, álgebra lineal sobre GF(2), búsqueda de períodos, superposición cuántica, QFT and fracciones continuas."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 15 display-math blocks in order with the source. Congruences, complexity expressions, matrix equation, quantum states, QFT and period approximation match; checked their explanatory context."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code is present. Compared the Mermaid Shor-algorithm flow diagram and labels with the Japanese source by static inspection; no browser render or code execution was performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Matched all nine source link occurrences to Spanish locale destinations: RSA/public-key, Fermat, two complexity links, block-Lanczos, quantum computing in the algorithm and final status paragraphs, and post-quantum cryptography. The destination bundles have Spanish editions; HTTP status was not crawled."
+        }
+      },
+      "summary": "Completed full-scope AI comparison of the Spanish GNFS and Shor article with the recorded Japanese source revision. Removed an unrelated GNFS link, restored missing source references, and aligned link locations; checked all display formulas and the diagram.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native Spanish-speaking mathematics/cryptography editor has not signed off.",
+        "This checks translation fidelity and consistency with the Japanese source, not independent mathematical or cryptographic fact accuracy.",
+        "Mermaid was inspected in source but not browser-rendered; accessibility and screen-reader behavior were not reviewed.",
+        "Internal link destinations were checked in the repository but not crawled for HTTP status. Publication and post-publication verification have not been established."
+      ]
+    },
+    "post/gnfs-to-shors-algorithm-math-deepdive/index.ko.md": {
+      "source": "post/gnfs-to-shors-algorithm-math-deepdive/index.md",
+      "sourceHash": "867574b233a72da86f3a9bae0f2f7a72a1ed540333fb837a80c15b48144d1e0d",
+      "translationHash": "66bb358b062a5cb42c2a5eb9d46c22afb21845f6c3d5be2d3ff0181a66a49db1",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full Korean translation with the Japanese source from the introduction through all six sections and conclusion. The period-finding procedure and QFT explanations are present."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked 일반 수체 체 (GNFS), 대수체, B-smooth, 노름, 체질, GF(2), 주기, 양자 중첩, QFT, 연분수, and factorization terminology."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all display-math blocks in source order. Congruences, complexity, matrix equation, quantum states, QFT, and period approximation match the Japanese source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code is present. Compared the Mermaid Shor-algorithm flow diagram labels and sequence against the source by static inspection; no browser render or code execution was performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Matched all nine source link occurrences with Korean locale destinations: RSA and public-key cryptography, Fermat, both complexity references, block-Lanczos, both quantum-computing references, and post-quantum cryptography. Target bundles have Korean editions; HTTP status was not crawled."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the Korean GNFS and Shor article with the recorded Japanese source revision. Aligned the source links and checked formulas and the Mermaid diagram.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native Korean-speaking mathematics/cryptography editor has not signed off.",
+        "This checks translation fidelity and consistency with the Japanese source, not independent mathematical or cryptographic fact accuracy.",
+        "Mermaid was inspected in source but not browser-rendered; accessibility and screen-reader behavior were not reviewed.",
+        "Internal link destinations were checked in the repository but not crawled for HTTP status. Publication and post-publication verification have not been established."
+      ]
+    },
+    "post/gnfs-to-shors-algorithm-math-deepdive/index.pt.md": {
+      "source": "post/gnfs-to-shors-algorithm-math-deepdive/index.md",
+      "sourceHash": "867574b233a72da86f3a9bae0f2f7a72a1ed540333fb837a80c15b48144d1e0d",
+      "translationHash": "9a68e7d149a39b50197266cf963ac539ff1feb3288a388e21e01fe14328a98ff",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full Portuguese article with the Japanese source from the introduction through all six sections and conclusion. The period-finding procedure and QFT explanation are present."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Crivo do Corpo de Números Generalizado (GNFS), corpo algébrico, B-smooth, norma, crivagem, GF(2), período, sobreposição quântica, QFT, frações contínuas, and factorization terms."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 15 display-math blocks in sequence against the Japanese source. Congruences, complexity expressions, matrix equation, quantum states, QFT and period approximation match."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code is present. Compared the Mermaid Shor-algorithm flow diagram labels and sequence with the Japanese source by static inspection; no browser rendering or code execution was performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Matched all nine source link occurrences with Portuguese locale destinations: RSA and public-key cryptography, Fermat, both complexity references, block-Lanczos, both quantum-computing references, and post-quantum cryptography. Target bundles have Portuguese editions; HTTP status was not crawled."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the Portuguese GNFS and Shor article with the recorded Japanese source revision. Aligned the source links and checked formulas and the Mermaid diagram.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native Portuguese-speaking mathematics/cryptography editor has not signed off.",
+        "This checks translation fidelity and consistency with the Japanese source, not independent mathematical or cryptographic fact accuracy.",
+        "Mermaid was inspected in source but not browser-rendered; accessibility and screen-reader behavior were not reviewed.",
+        "Internal link destinations were checked in the repository but not crawled for HTTP status. Publication and post-publication verification have not been established."
+      ]
+    },
+    "post/gnfs-to-shors-algorithm-math-deepdive/index.de.md": {
+      "source": "post/gnfs-to-shors-algorithm-math-deepdive/index.md",
+      "sourceHash": "867574b233a72da86f3a9bae0f2f7a72a1ed540333fb837a80c15b48144d1e0d",
+      "translationHash": "f37bb8b3d7f60e05d3bc42b3caf2aed34a58b2380f841af4c5b8d64a5b75be3a",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full German article with the Japanese source from the introduction through all six sections and conclusion. The period-finding procedure and QFT explanation are present."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Allgemeines Zahlkörpersieb (GNFS), algebraischer Zahlkörper, B-smooth, Norm, Sieben, GF(2), Periodenfindung, Quantensuperposition, QFT, Kettenbruchentwicklung, and factorization terms."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 15 display-math blocks in order with the Japanese source. Congruences, complexity expressions, matrix equation, quantum states, QFT and period approximation match."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code is present. Compared the Mermaid Shor-algorithm flow diagram labels and sequence with the Japanese source by static inspection; no browser rendering or code execution was performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Matched all nine source link occurrences with German locale destinations: RSA and public-key cryptography, Fermat, both complexity references, block-Lanczos, both quantum-computing references, and post-quantum cryptography. Removed an unrelated state-management link; target bundles have German editions and HTTP status was not crawled."
+        }
+      },
+      "summary": "Completed full-scope AI comparison of the German GNFS and Shor article with the recorded Japanese source revision. Removed an unrelated link, aligned source links and terminology, and checked formulas and the Mermaid diagram.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native German-speaking mathematics/cryptography editor has not signed off.",
+        "This checks translation fidelity and consistency with the Japanese source, not independent mathematical or cryptographic fact accuracy.",
+        "Mermaid was inspected in source but not browser-rendered; accessibility and screen-reader behavior were not reviewed.",
+        "Internal link destinations were checked in the repository but not crawled for HTTP status. Publication and post-publication verification have not been established."
+      ]
+    },
+    "post/gnfs-to-shors-algorithm-math-deepdive/index.zh-tw.md": {
+      "source": "post/gnfs-to-shors-algorithm-math-deepdive/index.md",
+      "sourceHash": "867574b233a72da86f3a9bae0f2f7a72a1ed540333fb837a80c15b48144d1e0d",
+      "translationHash": "76ca4650db55f6f32646e8fb7057db7534dd74f5f835721d6423baf6d6e9de5d",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Traditional Chinese article against the Japanese source across the introduction, six numbered sections and conclusion. The period-finding procedure and QFT explanations are present."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked 一般數域篩法 (GNFS), 代數體, B-smooth, 範數, 篩法, GF(2), 週期, 量子疊加態, QFT, 連分數, and factorization terms."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 15 display-math blocks in order with the Japanese source. Congruences, complexity expressions, matrix equation, quantum states, QFT and period approximation match."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code is present. Compared the Mermaid Shor-algorithm flow diagram labels and sequence with the Japanese source by static inspection; no browser rendering or code execution was performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Matched all nine source link occurrences with Traditional Chinese locale destinations: RSA and public-key cryptography, Fermat, both complexity references, block-Lanczos, both quantum-computing references, and post-quantum cryptography. The destination bundles have Traditional Chinese editions; HTTP status was not crawled."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the Traditional Chinese GNFS and Shor article with the recorded Japanese source revision. Aligned terminology and source links, and checked all display formulas and the Mermaid diagram.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native Traditional Chinese mathematics/cryptography editor has not signed off.",
+        "This checks translation fidelity and consistency with the Japanese source, not independent mathematical or cryptographic fact accuracy.",
+        "Mermaid was inspected in source but not browser-rendered; accessibility and screen-reader behavior were not reviewed.",
+        "Internal link destinations were checked in the repository but not crawled for HTTP status. Publication and post-publication verification have not been established."
+      ]
+    },
+    "post/gnfs-to-shors-algorithm-math-deepdive/index.hi.md": {
+      "source": "post/gnfs-to-shors-algorithm-math-deepdive/index.md",
+      "sourceHash": "867574b233a72da86f3a9bae0f2f7a72a1ed540333fb837a80c15b48144d1e0d",
+      "translationHash": "c21734ea31c887e8a5538b7f2036d63031e781cfb8bb96c299acd4bb2b957597",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Hindi article with the Japanese source through all six sections and conclusion. The period-finding procedure and QFT explanations are present."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked सामान्य संख्या क्षेत्र चलनी (GNFS), बीजीय संख्या क्षेत्र, B-smooth, norm, sieving, GF(2), period finding, quantum superposition, QFT, continued fractions, and factorization terms."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 15 display-math blocks in order against the Japanese source. Congruences, complexity expressions, matrix equation, quantum states, QFT and period approximation match."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code is present. Compared the Mermaid Shor-algorithm flow diagram labels and sequence with the Japanese source by static inspection; no browser rendering or code execution was performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Matched all nine source link occurrences with Hindi locale destinations: RSA/public-key cryptography, Fermat, both complexity references, block-Lanczos, both quantum-computing references, and post-quantum cryptography. Removed an unrelated GNFS destination; target bundles have Hindi editions and HTTP status was not crawled."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the Hindi GNFS and Shor article with the recorded Japanese source revision. Removed an unrelated GNFS link, aligned source links and checked formulas and the Mermaid diagram.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native Hindi-speaking mathematics/cryptography editor has not signed off.",
+        "This checks translation fidelity and consistency with the Japanese source, not independent mathematical or cryptographic fact accuracy.",
+        "Mermaid was inspected in source but not browser-rendered; accessibility and screen-reader behavior were not reviewed.",
+        "Internal link destinations were checked in the repository but not crawled for HTTP status. Publication and post-publication verification have not been established."
+      ]
+    },
+    "post/gnfs-to-shors-algorithm-math-deepdive/index.ar.md": {
+      "source": "post/gnfs-to-shors-algorithm-math-deepdive/index.md",
+      "sourceHash": "867574b233a72da86f3a9bae0f2f7a72a1ed540333fb837a80c15b48144d1e0d",
+      "translationHash": "f496f8de0577cdf140a2dcbf16be328752550e7ee9f8abc61463da08c0b8aee8",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Arabic article with the Japanese source across the introduction, all six numbered sections and conclusion. Period finding and QFT are covered."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked منخل حقل الأعداد العام (GNFS), الحقل الجبري, B-smooth, norm, sieving, GF(2), period finding, quantum superposition, QFT, continued fractions, and factorization terms."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 15 display-math blocks in sequence with the Japanese source. Congruences, complexity expressions, matrix equation, quantum states, QFT and period approximation match."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code is present. Compared the Mermaid Shor-algorithm flow diagram labels and sequence with the Japanese source by static inspection; no browser rendering or code execution was performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Matched all nine source link occurrences with Arabic locale destinations: RSA/public-key cryptography, Fermat, both complexity references, block-Lanczos, both quantum-computing references, and post-quantum cryptography. The destination bundles have Arabic editions; HTTP status was not crawled."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the Arabic GNFS and Shor article with the recorded Japanese source revision. Aligned source links and checked formulas and the Mermaid diagram.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native Arabic-speaking mathematics/cryptography editor has not signed off.",
+        "This checks translation fidelity and consistency with the Japanese source, not independent mathematical or cryptographic fact accuracy.",
+        "Mermaid was inspected in source but not browser-rendered; accessibility and screen-reader behavior were not reviewed.",
+        "Internal link destinations were checked in the repository but not crawled for HTTP status. Publication and post-publication verification have not been established."
+      ]
+    },
+    "post/gnfs-to-shors-algorithm-math-deepdive/index.ru.md": {
+      "source": "post/gnfs-to-shors-algorithm-math-deepdive/index.md",
+      "sourceHash": "867574b233a72da86f3a9bae0f2f7a72a1ed540333fb837a80c15b48144d1e0d",
+      "translationHash": "0749c29def4fb0d4b880d892068492e5b792a8c3631b350cec4fabf0f1b3736c",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full Russian article with the Japanese source across the introduction, all six sections, and conclusion. Period finding and QFT are covered."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked общий метод решета числового поля (GNFS), алгебраическое числовое поле, B-smooth, норма, просеивание, GF(2), поиск периода, квантовая суперпозиция, QFT, цепные дроби, and factorization terms."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 15 display-math blocks in sequence with the Japanese source. Congruences, complexity expressions, matrix equation, quantum states, QFT and period approximation match."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code is present. Compared the Mermaid Shor-algorithm flow diagram labels and sequence with the Japanese source by static inspection; no browser render or code execution was performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Matched all nine source link occurrences with Russian locale destinations: RSA/public-key cryptography, Fermat, both complexity references, block-Lanczos, both quantum-computing references, and post-quantum cryptography. Target bundles have Russian editions; HTTP status was not crawled."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the Russian GNFS and Shor article with the recorded Japanese source revision. Aligned source links and checked formulas and the Mermaid diagram.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native Russian-speaking mathematics/cryptography editor has not signed off.",
+        "This checks translation fidelity and consistency with the Japanese source, not independent mathematical or cryptographic fact accuracy.",
+        "Mermaid was inspected in source but not browser-rendered; accessibility and screen-reader behavior were not reviewed.",
+        "Internal link destinations were checked in the repository but not crawled for HTTP status. Publication and post-publication verification have not been established."
+      ]
+    },
+    "post/gnfs-to-shors-algorithm-math-deepdive/index.id.md": {
+      "source": "post/gnfs-to-shors-algorithm-math-deepdive/index.md",
+      "sourceHash": "867574b233a72da86f3a9bae0f2f7a72a1ed540333fb837a80c15b48144d1e0d",
+      "translationHash": "21d122934663cebdd46166364b682928b25ffb54e2da8509f6339c60af83828c",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Indonesian article with the Japanese source through all six sections and conclusion. Period finding and QFT are covered."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked General Number Field Sieve (GNFS), medan aljabar, B-smooth, norma, penyaringan, GF(2), pencarian periode, superposisi kuantum, QFT, continued fractions, and factorization terms."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 15 display-math blocks in sequence with the Japanese source. Congruences, complexity expressions, matrix equation, quantum states, QFT and period approximation match."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code is present. Compared the Mermaid Shor-algorithm flow diagram labels and sequence with the Japanese source by static inspection; no browser rendering or code execution was performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Matched all nine source link occurrences with Indonesian locale destinations: RSA/public-key cryptography, Fermat, both complexity references, block-Lanczos, both quantum-computing references, and post-quantum cryptography. Removed an unrelated GNFS destination; target bundles have Indonesian editions and HTTP status was not crawled."
+        }
+      },
+      "summary": "Completed full-scope AI comparison of the Indonesian GNFS and Shor article with the recorded Japanese source revision. Removed an unrelated GNFS link, aligned source references and checked formulas and the Mermaid diagram.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native Indonesian-speaking mathematics/cryptography editor has not signed off.",
+        "This checks translation fidelity and consistency with the Japanese source, not independent mathematical or cryptographic fact accuracy.",
+        "Mermaid was inspected in source but not browser-rendered; accessibility and screen-reader behavior were not reviewed.",
+        "Internal link destinations were checked in the repository but not crawled for HTTP status. Publication and post-publication verification have not been established."
+      ]
+    }
+  }
+}

@@ -1,6 +1,5 @@
 ---
 title: 'Quebrando a Criptografia RSA? GNFS e o Algoritmo de Shor Explicados por Fórmulas Matemáticas'
-date: "2026-09-24T19:44:38+09:00"
 slug: "gnfs-to-shors-algorithm-math-deepdive"
 date: 2026-09-06T12:00:00+09:00
 tags: ["Computador Quântico", "GNFS", "Algoritmo de Shor", "Criptoanálise", "Matemática"]
@@ -11,9 +10,9 @@ categories: ["math-cryptography-quantum"]
 description: 'O problema da fatoração de inteiros, que garante a segurança da criptografia RSA. Explicamos detalhadamente, usando equações e diagramas conceituais, desde o mecanismo matemático do mais forte algoritmo clássico, o ''General Number Field Sieve (GNFS)'', até o motivo pelo qual o ''Algoritmo de Shor'' num computador quântico consegue derrotá-lo.'
 ---
 
-A segurança da informação na sociedade da internet moderna é protegida por sistemas de criptografia de chave pública, como a criptografia [RSA](https://kenji.blog/pt/p/modern-cryptography-public-key-hash-signature/). A base para a segurança da criptografia RSA depende do fato de que **"a fatoração de números compostos gigantescos é computacionalmente extremamente difícil"** .
+A segurança da informação na sociedade da internet moderna é protegida por sistemas de [criptografia de chave pública](https://kenji.blog/pt/p/modern-cryptography-public-key-hash-signature/), como a criptografia [RSA](https://kenji.blog/pt/p/modern-cryptography-public-key-hash-signature/). A base para a segurança da criptografia RSA depende do fato de que **"a fatoração de números compostos gigantescos é computacionalmente extremamente difícil"** .
 
-Neste artigo, desvendaremos o mecanismo matemático do **"Crivo do Corpo de Números Generalizado"** (General Number Field Sieve, GNFS), que é o algoritmo de fatoração mais poderoso em computadores clássicos, e aprofundaremos minuciosamente, usando fórmulas matemáticas e diagramas conceituais, a mudança de paradigma de por que ele é completamente superado pelo **"[Algoritmo de Shor](https://kenji.blog/pt/p/quantum-computing-shors-algorithm/)"** , descoberto por Peter Shor.
+Neste artigo, desvendaremos o mecanismo matemático do **"Crivo do Corpo de Números Generalizado"** (General Number Field Sieve, GNFS), que é o algoritmo de fatoração mais poderoso em computadores clássicos, e aprofundaremos minuciosamente, usando fórmulas matemáticas e diagramas conceituais, a mudança de paradigma de por que ele é completamente superado pelo **"Algoritmo de Shor"** , descoberto por Peter Shor.
 
 ---
 
@@ -36,7 +35,7 @@ Aqui, se $x \not\equiv \pm y \pmod N$ , podemos calcular o $\gcd(x-y, N)$ ou $\g
 
 ## 2. O algoritmo clássico mais forte: O abismo do "Crivo do Corpo de Números Generalizado" (GNFS)
 
-O **GNFS** é o algoritmo de fatoração mais rápido conhecido hoje para computadores clássicos. Sua complexidade de tempo requer um tempo subexponencial (Sub-exponential).
+O **GNFS** é o algoritmo de fatoração mais rápido conhecido hoje para computadores clássicos. Sua [complexidade de tempo](https://kenji.blog/pt/p/time-space-complexity-big-o-notation-examples/) é subexponencial (Sub-exponential).
 
 ### Complexidade de tempo do GNFS
 
@@ -81,7 +80,7 @@ Encontramos o vetor $v$ como uma solução tal que as relações $ \prod (a_i - 
 
 $$ M \mathbf{x} \equiv \mathbf{0} \pmod 2 $$
 
-Aqui, algoritmos avançados de cálculo numérico, como o Algoritmo de Block Lanczos ou o Algoritmo de Block Wiedemann, são utilizados.
+Aqui, algoritmos avançados de cálculo numérico, como o [Algoritmo de Block Lanczos](https://kenji.blog/pt/p/rdbms-transaction-acid-isolation-level-lock/) ou o Algoritmo de Block Wiedemann, são utilizados.
 
 #### 2.4. Cálculo da Raiz Quadrada
 
@@ -89,13 +88,13 @@ Por fim, extraímos a raiz quadrada tanto no corpo algébrico quanto no anel de 
 
 ---
 
-## 3. Um avanço revolucionário pela computação quântica: "[Algoritmo de Shor](https://kenji.blog/pt/p/quantum-computing-shors-algorithm/)"
+## 3. Um avanço revolucionário pela computação quântica: "Algoritmo de Shor"
 
-Enquanto o GNFS requer tempo subexponencial, o **"Algoritmo de Shor"** , publicado por Peter Shor em 1994, pode resolver esse problema em **"tempo polinomial"** usando um computador quântico.
+Enquanto o GNFS requer tempo subexponencial, o **"Algoritmo de Shor"** , publicado por Peter Shor em 1994, pode resolver esse problema em **"tempo polinomial"** usando um [computador quântico](https://kenji.blog/pt/p/quantum-computing-shors-algorithm/).
 
 ### Complexidade do Algoritmo de Shor
 
-Assumindo que o número de qubits seja $O(\log N)$ , a complexidade de tempo é a seguinte:
+Assumindo que o número de qubits seja $O(\log N)$ , a [complexidade de tempo](https://kenji.blog/pt/p/time-space-complexity-big-o-notation-examples/) é a seguinte:
 
 $$ O((\log N)^3) $$
 
@@ -189,7 +188,7 @@ graph TD
 
 O GNFS adota uma abordagem que consiste em **"buscar relações dentro de um espaço matemático (corpo algébrico)"** . No entanto, como o espaço de busca se expande exponencialmente em relação ao número de dígitos, com as capacidades computacionais clássicas (incluindo paralelização), a decodificação se torna quase impossível quando o tamanho da chave excede os 2048 bits.
 
-Por outro lado, o [Algoritmo de Shor](https://kenji.blog/pt/p/quantum-computing-shors-algorithm/) utiliza a **"natureza de onda devido à interferência quântica"** . Ele avalia simultaneamente todos os caminhos computacionais na sobreposição de estados e usa a QFT para cancelar respostas desnecessárias (interferência destrutiva) enquanto amplifica apenas a amplitude de probabilidade do período correto (interferência construtiva). Com isso, ao invés de buscar no espaço, atinge uma abordagem de dimensão completamente diferente onde **"surge a própria resposta correta"** .
+Por outro lado, o Algoritmo de Shor utiliza a **"natureza de onda devido à interferência quântica"** . Ele avalia simultaneamente todos os caminhos computacionais na sobreposição de estados e usa a QFT para cancelar respostas desnecessárias (interferência destrutiva) enquanto amplifica apenas a amplitude de probabilidade do período correto (interferência construtiva). Com isso, ao invés de buscar no espaço, atinge uma abordagem de dimensão completamente diferente onde **"surge a própria resposta correta"** .
 
 ## 6. Conclusão
 
@@ -197,6 +196,6 @@ Neste artigo, aprofundamo-nos nos contextos matemáticos e nas estruturas de alg
 
 Enquanto o GNFS usa técnicas matemáticas sofisticadas, como a escolha de polinômios e cálculos matemáticos com grandes matrizes, para reduzir o tempo computacional a um tempo subexponencial, o Algoritmo de Shor combina os princípios fundamentais da mecânica quântica, sobreposição e interferência, com ferramentas matemáticas (QFT) para produzir um avanço instantâneo ao tempo polinomial.
 
-No momento, não existe nenhum computador quântico tolerante a falhas (FTQC) capaz de executar o Algoritmo de Shor em escala prática (milhares de qubits). No entanto, a própria existência dessa mudança de paradigma matemático e teórico é a principal razão pela qual há atualmente uma rápida e urgente transição para a Criptografia Pós-Quântica (PQC: Post-Quantum [Crypto](https://kenji.blog/pt/p/cryptocurrency-and-bitcoin/)graphy) no mundo todo.
+No momento, não existe nenhum [computador quântico](https://kenji.blog/pt/p/quantum-computing-shors-algorithm/) tolerante a falhas (FTQC) capaz de executar o Algoritmo de Shor em escala prática (milhares de qubits). No entanto, a própria existência dessa mudança de paradigma matemático e teórico é a principal razão pela qual há atualmente uma rápida e urgente transição para a [criptografia pós-quântica](https://kenji.blog/pt/p/cryptocurrency-and-bitcoin/) (PQC: Post-Quantum Cryptography) no mundo todo.
 
 

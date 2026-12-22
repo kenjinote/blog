@@ -2,7 +2,6 @@
 
 
 title: '¿Romper el cifrado RSA? Explicación matemática detallada del GNFS y el algoritmo de Shor'
-date: "2026-09-24T19:44:38+09:00"
 slug: "gnfs-to-shors-algorithm-math-deepdive"
 date: 2026-09-06T12:00:00+09:00
 tags: ["Computación cuántica", "GNFS", "Algoritmo de Shor", "Criptoanálisis", "Matemáticas"]
@@ -15,9 +14,9 @@ description: 'El problema de la factorización de enteros que respalda la seguri
 
 
 
-La seguridad de la información en la sociedad de Internet moderna está protegida por sistemas de criptografía de clave pública como la criptografía [RSA](https://kenji.blog/es/p/modern-cryptography-public-key-hash-signature/). La base de la seguridad del cifrado RSA depende del hecho de que **"la factorización de números compuestos enormes es computacionalmente muy difícil"**.
+La seguridad de la información en la sociedad de Internet moderna está protegida por sistemas de [criptografía de clave pública](https://kenji.blog/es/p/modern-cryptography-public-key-hash-signature/) como la criptografía [RSA](https://kenji.blog/es/p/modern-cryptography-public-key-hash-signature/). La base de la seguridad del cifrado RSA depende del hecho de que **"la factorización de números compuestos enormes es computacionalmente muy difícil"**.
 
-En este artículo, desentrañaremos el mecanismo matemático de la **"[Criba General del Cuerpo de Números](/es/p/beyond-gnfs-integer-factorization-algorithms/)"** (General Number Field Sieve, GNFS), que es el algoritmo de factorización más fuerte en computadoras clásicas, y profundizaremos a través de fórmulas y diagramas conceptuales por qué es completamente derrotado por el **"[Algoritmo de Shor](https://kenji.blog/es/p/quantum-computing-shors-algorithm/)"** descubierto por Peter Shor, y el cambio de paradigma que esto representa.
+En este artículo, desentrañaremos el mecanismo matemático de la **"Criba General del Cuerpo de Números"** (General Number Field Sieve, GNFS), que es el algoritmo de factorización más fuerte en computadoras clásicas, y profundizaremos a través de fórmulas y diagramas conceptuales por qué es completamente derrotado por el **"Algoritmo de Shor"** descubierto por Peter Shor, y el cambio de paradigma que esto representa.
 
 ---
 
@@ -40,7 +39,7 @@ Aquí, si $x \not\equiv \pm y \pmod N$, al calcular $\gcd(x-y, N)$ o $\gcd(x+y, 
 
 ## 2. El algoritmo clásico más fuerte: Las profundidades de la "Criba General del Cuerpo de Números" (GNFS)
 
-**"GNFS"** es el algoritmo de factorización más rápido conocido en la actualidad para computadoras clásicas. Su complejidad temporal requiere un tiempo subexponencial.
+**"GNFS"** es el algoritmo de factorización más rápido conocido en la actualidad para computadoras clásicas. Su [complejidad temporal](https://kenji.blog/es/p/time-space-complexity-big-o-notation-examples/) es subexponencial.
 
 ### Complejidad del GNFS
 
@@ -85,7 +84,7 @@ Encontramos el vector $v$ como solución para que las relaciones $ \prod (a_i - 
 
 $$ M \mathbf{x} \equiv \mathbf{0} \pmod 2 $$
 
-Aquí se aprovechan algoritmos numéricos avanzados como el algoritmo de Block Lanczos o el algoritmo de Block Wiedemann.
+Aquí se aprovechan algoritmos numéricos avanzados como el algoritmo de [Block Lanczos](https://kenji.blog/es/p/rdbms-transaction-acid-isolation-level-lock/) o el algoritmo de Block Wiedemann.
 
 #### 2.4. Cálculo de raíz cuadrada
 
@@ -93,13 +92,13 @@ Finalmente, extraemos raíces cuadradas tanto en el cuerpo de números como en e
 
 ---
 
-## 3. El avance mediante computación cuántica: "[Algoritmo de Shor](https://kenji.blog/es/p/quantum-computing-shors-algorithm/)"
+## 3. El avance mediante computación cuántica: "Algoritmo de Shor"
 
-Mientras que el GNFS requiere tiempo subexponencial, el **"Algoritmo de Shor"** introducido por Peter Shor en 1994 puede resolver este problema en **"tiempo polinomial"** utilizando una computadora cuántica.
+Mientras que el GNFS requiere tiempo subexponencial, el **"Algoritmo de Shor"** introducido por Peter Shor en 1994 puede resolver este problema en **"tiempo polinomial"** utilizando una [computadora cuántica](https://kenji.blog/es/p/quantum-computing-shors-algorithm/).
 
 ### Complejidad del Algoritmo de Shor
 
-Cuando el número de qubits es $O(\log N)$, la complejidad temporal es:
+Cuando el número de qubits es $O(\log N)$, la [complejidad temporal](https://kenji.blog/es/p/time-space-complexity-big-o-notation-examples/) es:
 
 $$ O((\log N)^3) $$
 
@@ -197,10 +196,10 @@ Por otro lado, el algoritmo de Shor utiliza **"las propiedades ondulatorias debi
 
 ## 6. Conclusión
 
-En este artículo, comparamos profundamente los antecedentes matemáticos y las estructuras de los algoritmos de **"GNFS"**, que es el pináculo del límite clásico, y el **"[Algoritmo de Shor](https://kenji.blog/es/p/quantum-computing-shors-algorithm/)"**, que muestra el poder de la computación cuántica.
+En este artículo, comparamos profundamente los antecedentes matemáticos y las estructuras de los algoritmos de **"GNFS"**, que es el pináculo del límite clásico, y el **"Algoritmo de Shor"**, que muestra el poder de la computación cuántica.
 
 Mientras que el GNFS redujo la complejidad temporal al tiempo subexponencial mediante elaboradas técnicas matemáticas como la selección de polinomios y el cálculo de enormes matrices, el algoritmo de Shor fusionó la superposición y la interferencia, que son los principios básicos de la mecánica cuántica, con herramientas matemáticas (QFT) para lograr un avance hacia el tiempo polinomial de un solo golpe.
 
-Actualmente, no existe una computadora cuántica tolerante a fallas (FTQC) que pueda ejecutar el algoritmo de Shor a una escala práctica (miles de qubits). Sin embargo, la existencia misma de este cambio de paradigma matemático y teórico es la mayor razón por la que en todo el mundo se está acelerando la transición a la criptografía poscuántica (PQC: Post-Quantum [Crypto](https://kenji.blog/es/p/cryptocurrency-and-bitcoin/)graphy).
+Actualmente, no existe una [computadora cuántica](https://kenji.blog/es/p/quantum-computing-shors-algorithm/) tolerante a fallas (FTQC) que pueda ejecutar el algoritmo de Shor a una escala práctica (miles de qubits). Sin embargo, la existencia misma de este cambio de paradigma matemático y teórico es la mayor razón por la que en todo el mundo se está acelerando la transición a la [criptografía poscuántica](https://kenji.blog/es/p/cryptocurrency-and-bitcoin/) (PQC: Post-Quantum Cryptography).
 
 

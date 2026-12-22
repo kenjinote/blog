@@ -3,7 +3,6 @@
 
 
 title: 'RSA 암호를 깨다? GNFS와 Shor의 알고리즘을 수식으로 철저 해설'
-date: "2026-09-24T19:44:38+09:00"
 slug: "gnfs-to-shors-algorithm-math-deepdive"
 date: 2026-09-06T12:00:00+09:00
 tags: ["양자 컴퓨터", "GNFS", "쇼어 알고리즘", "암호 해독", "수학"]
@@ -17,13 +16,13 @@ description: 'RSA 암호의 안전성을 뒷받침하는 소인수분해 문제.
 
 
 
-현대 인터넷 사회의 정보 보안은 [RSA](https://kenji.blog/ko/p/modern-cryptography-public-key-hash-signature/) 암호를 비롯한 공개키 암호 방식에 의해 보호받고 있습니다. RSA 암호의 안전성 근거는, **'거대한 합성수의 소인수분해는 계산량적으로 극히 어렵다'** 는 사실에 의존하고 있습니다.
+현대 인터넷 사회의 정보 보안은 [RSA](https://kenji.blog/ko/p/modern-cryptography-public-key-hash-signature/) 암호를 비롯한 [공개키 암호 방식](https://kenji.blog/ko/p/modern-cryptography-public-key-hash-signature/)에 의해 보호받고 있습니다. RSA 암호의 안전성 근거는, **'거대한 합성수의 소인수분해는 계산량적으로 극히 어렵다'** 는 사실에 의존하고 있습니다.
 
-이 글에서는 고전 컴퓨터에서 최강의 소인수분해 알고리즘인 **'일반 수체 체(General Number Field Sieve, GNFS)'** 의 수학적 메커니즘을 파헤치고, 그것이 왜 피터 쇼어(Peter Shor)가 발견한 **'쇼어 알고리즘([Shor's Algorithm](https://kenji.blog/ko/p/quantum-computing-shors-algorithm/))'** 에 의해 완전히 무너지는지, 그 패러다임 시프트를 수식과 개념도를 이용해 철저히 깊이 있게 다룹니다.
+이 글에서는 고전 컴퓨터에서 최강의 소인수분해 알고리즘인 **'일반 수체 체(General Number Field Sieve, GNFS)'** 의 수학적 메커니즘을 파헤치고, 그것이 왜 피터 쇼어(Peter Shor)가 발견한 **'쇼어 알고리즘(Shor's Algorithm)'** 에 의해 완전히 무너지는지, 그 패러다임 시프트를 수식과 개념도를 이용해 철저히 깊이 있게 다룹니다.
 
 ---
 
-## 1. 고전 계산에서의 소인수분해 접근법: 페르마의 소인수분해법으로부터의 발전
+## 1. 고전 계산에서의 소인수분해 접근법: [페르마의 소인수분해법](https://kenji.blog/ko/p/fermat/)으로부터의 발전
 
 소인수분해 문제란, 주어진 합성수 $N$에 대하여 $N = p \times q$가 되는 소수 $p, q$를 찾는 문제입니다.
 
@@ -42,7 +41,7 @@ $$ (x - y)(x + y) \equiv 0 \pmod N $$
 
 ## 2. 고전 최강의 알고리즘: '일반 수체 체(GNFS)'의 심연
 
-**'GNFS'** 는 오늘날 알려진 고전 컴퓨터용 소인수분해 알고리즘 중에서 가장 빠른 것입니다. 그 시간 [복잡도](/ko/p/time-space-complexity-big-o-notation-examples/)는 준지수 함수적(Sub-exponential)인 시간을 필요로 합니다.
+**'GNFS'** 는 오늘날 알려진 고전 컴퓨터용 소인수분해 알고리즘 중에서 가장 빠른 것입니다. 그 [시간 복잡도](/ko/p/time-space-complexity-big-o-notation-examples/)는 준지수적(Sub-exponential)입니다.
 
 ### GNFS의 계산량
 
@@ -87,7 +86,7 @@ $$ g(m) \equiv 0 \pmod N $$
 
 $$ M \mathbf{x} \equiv \mathbf{0} \pmod 2 $$
 
-라는 선형 방정식계를 푸는 것과 다름없습니다. 여기서 블록 란초스 알고리즘(Block Lanczos Algorithm)이나 블록 위데만 알고리즘(Block Wiedemann Algorithm) 등의 고도화된 수치 계산 알고리즘이 활용됩니다.
+라는 선형 방정식계를 푸는 것과 다름없습니다. 여기서 [블록 란초스 알고리즘](https://kenji.blog/ko/p/rdbms-transaction-acid-isolation-level-lock/) (Block Lanczos Algorithm)이나 블록 위데만 알고리즘(Block Wiedemann Algorithm) 등의 고도화된 수치 계산 알고리즘이 활용됩니다.
 
 #### 2.4. 제곱근 계산
 
@@ -97,11 +96,11 @@ $$ M \mathbf{x} \equiv \mathbf{0} \pmod 2 $$
 
 ## 3. 양자 계산에 의한 혁신: '쇼어 알고리즘'
 
-GNFS가 준지수 함수적인 시간을 필요로 하는 반면, 1994년 피터 쇼어가 발표한 **'쇼어 알고리즘'** 은 양자 컴퓨터를 사용하여 이 문제를 **'다항식 시간'** 에 풀 수 있습니다.
+GNFS가 준지수 함수적인 시간을 필요로 하는 반면, 1994년 피터 쇼어가 발표한 **'쇼어 알고리즘'** 은 양자 컴퓨터를 사용하여 이 문제를 **'다항식 시간'** 에 [양자 컴퓨터](https://kenji.blog/ko/p/quantum-computing-shors-algorithm/)로 풀 수 있습니다.
 
 ### 쇼어 알고리즘의 계산량
 
-양자 비트 수를 $O(\log N)$이라고 할 때, 시간 [복잡도](/ko/p/time-space-complexity-big-o-notation-examples/)는 다음과 같습니다.
+양자 비트 수를 $O(\log N)$이라고 할 때, [시간 복잡도](/ko/p/time-space-complexity-big-o-notation-examples/)는 다음과 같습니다.
 
 $$ O((\log N)^3) $$
 
@@ -204,6 +203,6 @@ GNFS는 **'수학적인 공간(대수체) 안에서 관계식을 탐색한다'**
 
 GNFS가 다항식의 선택이나 거대한 행렬의 계산 등 수학적 기교를 부려 준지수 시간으로 계산량을 끌어내린 반면, 쇼어 알고리즘은 양자 역학의 기본 원리인 중첩과 간섭을 수학적 도구(QFT)와 융합시켜 단숨에 다항식 시간으로의 혁신을 이루어냈습니다.
 
-현재 시점에서는 실용적인 규모(수천 양자 비트)로 쇼어 알고리즘을 실행할 수 있는 결함 허용 양자 컴퓨터(FTQC)는 존재하지 않습니다. 하지만 이 수학적·이론적인 패러다임 시프트의 존재야말로, 현재 전 세계적으로 양자 내성 암호(PQC: Post-Quantum [Crypto](https://kenji.blog/ko/p/cryptocurrency-and-bitcoin/)graphy)로의 이행이 시급해진 가장 큰 이유입니다.
+현재 시점에서는 실용적인 규모(수천 양자 비트)로 쇼어 알고리즘을 실행할 수 있는 결함 허용 [양자 컴퓨터](/ko/p/quantum-computing-shors-algorithm/) (FTQC)는 존재하지 않습니다. 하지만 이 수학적·이론적인 패러다임 시프트의 존재야말로, 현재 전 세계적으로 [양자 내성 암호](https://kenji.blog/ko/p/cryptocurrency-and-bitcoin/) (PQC: Post-Quantum Cryptography)로의 이행이 시급해진 가장 큰 이유입니다.
 
 

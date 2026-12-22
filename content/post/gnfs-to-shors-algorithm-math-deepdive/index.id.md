@@ -1,6 +1,5 @@
 ---
 title: 'Memecahkan Sandi RSA? Penjelasan Menyeluruh Algoritme GNFS dan Shor dengan Rumus Matematika'
-date: "2026-09-24T19:44:38+09:00"
 slug: "gnfs-to-shors-algorithm-math-deepdive"
 date: 2026-09-06T12:00:00+09:00
 tags: ["Komputer Kuantum", "GNFS", "Algoritma Shor", "Kriptanalisis", "Matematika"]
@@ -11,9 +10,9 @@ categories: ["math-cryptography-quantum"]
 description: 'Masalah faktorisasi prima yang menopang keamanan sandi RSA. Kami menjelaskan secara menyeluruh dengan rumus matematika dan diagram konsep mulai dari mekanisme matematis algoritme klasik terkuat ''General Number Field Sieve (GNFS)'', hingga mengapa ''Algoritme Shor'' oleh komputer kuantum dapat mengalahkannya.'
 ---
 
-Keamanan informasi dalam masyarakat internet modern dilindungi oleh kriptografi kunci publik seperti kriptografi [RSA](https://kenji.blog/id/p/modern-cryptography-public-key-hash-signature/). Dasar keamanan kriptografi RSA bergantung pada fakta bahwa **"faktorisasi prima dari bilangan komposit yang sangat besar sangatlah sulit secara komputasi"** .
+Keamanan informasi dalam masyarakat internet modern dilindungi oleh [kriptografi kunci publik](https://kenji.blog/id/p/modern-cryptography-public-key-hash-signature/) seperti kriptografi [RSA](https://kenji.blog/id/p/modern-cryptography-public-key-hash-signature/). Dasar keamanan kriptografi RSA bergantung pada fakta bahwa **"faktorisasi prima dari bilangan komposit yang sangat besar sangatlah sulit secara komputasi"** .
 
-Dalam artikel ini, kita akan mengungkap mekanisme matematis dari **"[General Number Field Sieve](/id/p/beyond-gnfs-integer-factorization-algorithms/)"** (GNFS), algoritma faktorisasi prima terkuat untuk komputer klasik, dan mendalami mengapa algoritma ini sepenuhnya dikalahkan oleh **"Algoritma Shor"** yang ditemukan oleh Peter Shor. Kita akan mengeksplorasi pergeseran paradigma ini secara mendalam menggunakan rumus dan diagram konseptual.
+Dalam artikel ini, kita akan mengungkap mekanisme matematis dari **"General Number Field Sieve"** (GNFS), algoritma faktorisasi prima terkuat untuk komputer klasik, dan mendalami mengapa algoritma ini sepenuhnya dikalahkan oleh **"Algoritma Shor"** yang ditemukan oleh Peter Shor. Kita akan mengeksplorasi pergeseran paradigma ini secara mendalam menggunakan rumus dan diagram konseptual.
 
 ---
 
@@ -36,7 +35,7 @@ Di sini, jika $x \not\equiv \pm y \pmod N$, kita dapat memperoleh faktor non-tri
 
 ## 2. Algoritma Klasik Terkuat: Kedalaman dari "General Number Field Sieve" (GNFS)
 
-**"GNFS"** adalah algoritma faktorisasi prima tercepat yang diketahui untuk komputer klasik saat ini. Kompleksitas waktunya membutuhkan waktu sub-eksponensial (Sub-exponential).
+**"GNFS"** adalah algoritma faktorisasi prima tercepat yang diketahui untuk komputer klasik saat ini. Kompleksitas [waktunya](https://kenji.blog/id/p/time-space-complexity-big-o-notation-examples/) bersifat sub-eksponensial (Sub-exponential).
 
 ### Kompleksitas GNFS
 
@@ -81,7 +80,7 @@ Kita mencari solusi vektor $v$ sehingga relasi $ \prod (a_i - b_i m) $ dan $ \pr
 
 $$ M \mathbf{x} \equiv \mathbf{0} \pmod 2 $$
 
-Di sini, algoritma komputasi numerik tingkat lanjut seperti Block Lanczos Algorithm atau Block Wiedemann Algorithm dimanfaatkan.
+Di sini, algoritma komputasi numerik tingkat lanjut seperti [Block Lanczos Algorithm](https://kenji.blog/id/p/rdbms-transaction-acid-isolation-level-lock/) atau Block Wiedemann Algorithm dimanfaatkan.
 
 #### 2.4. Perhitungan Akar Kuadrat
 
@@ -91,11 +90,11 @@ Terakhir, kita mengambil akar kuadrat dari medan aljabar dan gelanggang bilangan
 
 ## 3. Terobosan Komputasi Kuantum: "Algoritma Shor"
 
-Berbeda dengan GNFS yang membutuhkan waktu sub-eksponensial, **"Algoritma Shor"** yang diterbitkan oleh Peter Shor pada tahun 1994, dapat memecahkan masalah ini dalam **"waktu polinomial"** dengan menggunakan komputer kuantum.
+Berbeda dengan GNFS yang membutuhkan waktu sub-eksponensial, **"Algoritma Shor"** yang diterbitkan oleh Peter Shor pada tahun 1994, dapat memecahkan masalah ini dalam **"waktu polinomial"** dengan menggunakan [komputer kuantum](https://kenji.blog/id/p/quantum-computing-shors-algorithm/).
 
 ### Kompleksitas Algoritma Shor
 
-Jika kita mengasumsikan jumlah qubit sebagai $O(\log N)$, maka kompleksitas waktunya adalah:
+Jika kita mengasumsikan jumlah qubit sebagai $O(\log N)$, maka [kompleksitas waktunya](https://kenji.blog/id/p/time-space-complexity-big-o-notation-examples/) adalah:
 
 $$ O((\log N)^3) $$
 
@@ -198,6 +197,6 @@ Dalam artikel ini, kami telah membandingkan secara mendalam latar belakang matem
 
 Sementara GNFS menggunakan keahlian matematis seperti pemilihan polinomial dan komputasi matriks besar untuk menekan kompleksitas ke waktu sub-eksponensial, Algoritma Shor berhasil mencapai terobosan langsung ke waktu polinomial dengan menggabungkan prinsip dasar mekanika kuantum, yakni superposisi dan interferensi, dengan alat matematis (QFT).
 
-Saat ini, belum ada Komputer Kuantum Toleran Kesalahan (FTQC) berskala praktis (ribuan qubit) yang mampu menjalankan Algoritma Shor. Namun, keberadaan pergeseran paradigma teoritis dan matematis inilah yang menjadi alasan utama mengapa transisi ke Kriptografi Pasca-Kuantum (PQC: Post-Quantum [Crypto](https://kenji.blog/id/p/cryptocurrency-and-bitcoin/)graphy) dipercepat secara global di seluruh dunia saat ini.
+Saat ini, belum ada [Komputer Kuantum Toleran Kesalahan](https://kenji.blog/id/p/quantum-computing-shors-algorithm/) (FTQC) berskala praktis (ribuan qubit) yang mampu menjalankan Algoritma Shor. Namun, keberadaan pergeseran paradigma teoritis dan matematis inilah yang menjadi alasan utama mengapa transisi ke [Kriptografi Pasca-Kuantum](https://kenji.blog/id/p/cryptocurrency-and-bitcoin/) (PQC: Post-Quantum Cryptography) dipercepat secara global di seluruh dunia saat ini.
 
 

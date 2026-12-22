@@ -1,6 +1,5 @@
 ---
 title: 'Breaking RSA Encryption? Thorough Mathematical Explanation of GNFS and Shor''s Algorithm'
-date: "2026-09-24T19:44:38+09:00"
 slug: "gnfs-to-shors-algorithm-math-deepdive"
 date: 2026-09-06T12:00:00+09:00
 tags: ["Quantum Computer", "GNFS", "Shor's Algorithm", "Cryptography", "Mathematics"]
@@ -11,9 +10,9 @@ categories: ["math-cryptography-quantum"]
 description: 'The prime factorization problem that underpins the security of RSA encryption. We thoroughly explain with formulas and conceptual diagrams everything from the mathematical mechanism of the strongest classical algorithm ''General Number Field Sieve (GNFS)'' to why ''Shor''s Algorithm'' by quantum computers can break it.'
 ---
 
-Information security in the modern internet society is protected by public-key cryptography, such as [RSA](https://kenji.blog/en/p/modern-cryptography-public-key-hash-signature/) cryptography. The basis for the security of RSA relies on the fact that **"the prime factorization of huge composite numbers is computationally extremely difficult."**
+Information security in the modern internet society is protected by [RSA](https://kenji.blog/en/p/modern-cryptography-public-key-hash-signature/) and other [public-key cryptography](https://kenji.blog/en/p/modern-cryptography-public-key-hash-signature/). The basis for the security of RSA relies on the fact that **"the prime factorization of huge composite numbers is computationally extremely difficult."**
 
-In this article, we will unravel the mathematical mechanism of the **"[General Number Field Sieve](/en/p/beyond-gnfs-integer-factorization-algorithms/)"** (GNFS), which is the most powerful prime factorization algorithm for classical computers. We will also dive deeply into why it is completely defeated by **"[Shor's Algorithm](https://kenji.blog/en/p/quantum-computing-shors-algorithm/),"** discovered by Peter Shor, exploring this paradigm shift thoroughly with mathematical formulas and conceptual diagrams.
+In this article, we will unravel the mathematical mechanism of the **"General Number Field Sieve"** (GNFS), which is the most powerful prime factorization algorithm for classical computers. We will also dive deeply into why it is completely defeated by **"Shor's Algorithm,"** discovered by Peter Shor, exploring this paradigm shift thoroughly with mathematical formulas and conceptual diagrams.
 
 ---
 
@@ -36,7 +35,7 @@ Here, if $x \not\equiv \pm y \pmod N$, we can obtain a non-trivial factor of $N$
 
 ## 2. The Ultimate Classical Algorithm: The Depths of the "General Number Field Sieve" (GNFS)
 
-**"GNFS"** is the fastest known prime factorization algorithm for classical computers today. Its time complexity requires sub-exponential time.
+**"GNFS"** is the fastest known prime factorization algorithm for classical computers today. Its [time complexity](https://kenji.blog/en/p/time-space-complexity-big-o-notation-examples/) is sub-exponential.
 
 ### Complexity of GNFS
 
@@ -81,7 +80,7 @@ We find a vector $v$ as a solution so that the relations $ \prod (a_i - b_i m) $
 
 $$ M \mathbf{x} \equiv \mathbf{0} \pmod 2 $$
 
-Advanced numerical algorithms such as the Block Lanczos Algorithm and the Block Wiedemann Algorithm are utilized here.
+Advanced numerical algorithms such as the [Block Lanczos Algorithm](https://kenji.blog/en/p/rdbms-transaction-acid-isolation-level-lock/) and the Block Wiedemann Algorithm are utilized here.
 
 #### 2.4. Square Root
 
@@ -89,13 +88,13 @@ Finally, we take square roots in both the number field and the integer ring to d
 
 ---
 
-## 3. The Breakthrough by [Quantum Computing](https://kenji.blog/en/p/quantum-computing-shors-algorithm/): "[Shor's Algorithm](https://kenji.blog/en/p/quantum-computing-shors-algorithm/)"
+## 3. The Breakthrough by Quantum Computing: "Shor's Algorithm"
 
-While GNFS requires sub-exponential time, **"Shor's Algorithm,"** published by Peter Shor in 1994, can solve this problem in **"polynomial time"** by using a quantum computer.
+While GNFS requires sub-exponential time, **"Shor's Algorithm,"** published by Peter Shor in 1994, can solve this problem in **"polynomial time"** by using a [quantum computer](https://kenji.blog/en/p/quantum-computing-shors-algorithm/).
 
 ### Complexity of Shor's Algorithm
 
-When the number of qubits is $O(\log N)$, the time complexity is as follows:
+When the number of qubits is $O(\log N)$, the [time complexity](https://kenji.blog/en/p/time-space-complexity-big-o-notation-examples/) is as follows:
 
 $$ O((\log N)^3) $$
 
@@ -194,10 +193,10 @@ On the other hand, Shor's algorithm utilizes the **"wave nature of quantum inter
 
 ## 6. Summary
 
-In this article, we deeply compared the mathematical backgrounds and algorithmic structures of **"GNFS,"** the pinnacle of classical limits, and **"[Shor's Algorithm](https://kenji.blog/en/p/quantum-computing-shors-algorithm/),"** which demonstrates the power of quantum computing.
+In this article, we deeply compared the mathematical backgrounds and algorithmic structures of **"GNFS,"** the pinnacle of classical limits, and **"Shor's Algorithm,"** which demonstrates the power of quantum computing.
 
 While GNFS drove computational complexity down to sub-exponential time by employing mathematical tricks such as polynomial selection and massive matrix calculations, Shor's algorithm fused the fundamental principles of quantum mechanics—superposition and interference—with a mathematical tool (QFT), achieving a breakthrough to polynomial time in one stroke.
 
-Currently, Fault-Tolerant Quantum Computers (FTQC) capable of executing Shor's algorithm at a practical scale (thousands of qubits) do not exist. However, the very existence of this mathematical and theoretical paradigm shift is the primary reason why the transition to Post-Quantum [Crypto](https://kenji.blog/en/p/cryptocurrency-and-bitcoin/)graphy (PQC) is urgently being accelerated worldwide today.
+Currently, [fault-tolerant quantum computers](https://kenji.blog/en/p/quantum-computing-shors-algorithm/) (FTQC) capable of executing Shor's algorithm at a practical scale (thousands of qubits) do not exist. However, the very existence of this mathematical and theoretical paradigm shift is the primary reason why the transition to [post-quantum cryptography](https://kenji.blog/en/p/cryptocurrency-and-bitcoin/) (PQC) is urgently being accelerated worldwide today.
 
 
