@@ -1,37 +1,29 @@
 {
   "version": 1,
   "article": "Board games and AI: Othello",
-  "reviewedAt": "2026-11-25",
+  "reviewedAt": "2026-12-22",
   "source": "post/ai-othello/index.md",
   "sourceHash": "282fd4e5f57067824ddba9790a824dc45e9da19ab6f9ac9bc438a417db1bbb35",
-  "scope": "Completed full comparisons of all twelve available translated editions with the Japanese source. Individual editions have separate records tied to exact source and translation hashes.",
+  "scope": "The prior full AI comparison covered all twelve available translations and the full Japanese article. For this revision, the duplicate date key was removed, lastmod was added, and primary references for the 2023 weak solution and 1997 Logistello match were linked in every edition. Body claims, formulas, and the Mermaid diagram were rechecked against the Japanese source and cited primary sources. Exact hashes are recorded per edition.",
   "findings": [
-    "English: removed unsupported detailed claims about training data, the parity strategy, computational implementation, and references; restored source scope and both internal links.",
-    "Arabic: removed unsupported claims about zugzwang and proof implementation details, restored the parity and solution-level definitions, and added both internal links.",
-    "German: removed unsupported zugzwang, X/C-square, and implementation claims; restored source strategy and proof details and both internal links.",
-    "Spanish: removed unsupported zugzwang, detailed computational, and external-source claims; restored source concepts and both internal links.",
-    "French: removed unsupported zugzwang, detailed implementation, and external-source claims; restored source parity concepts and both internal links.",
-    "Hindi: removed unsupported zugzwang, computational specifications, and source references; restored the source parity and solution definitions, plus both internal links.",
-    "Indonesian: removed unsupported zugzwang, implementation, and source details; restored the source parity concepts and both internal links.",
-    "Korean: removed unsupported strategic, computational, and reference details; aligned source explanations and restored both internal links.",
-    "Portuguese: removed unsupported strategic, computational, and reference details; aligned source explanations and restored both internal links.",
-    "Russian: removed unsupported strategic, computational, and reference details; aligned source explanations and restored both internal links.",
-    "Simplified Chinese: removed unsupported strategic, computational, and reference details; aligned source explanations and restored both internal links.",
-    "Traditional Chinese: removed unsupported strategic, computational, and reference details; aligned source explanations and restored both internal links."
+    "Removed the duplicate date key in the Japanese source and recorded the original publication date once; added lastmod to all editions.",
+    "Linked Hiroki Takizawa’s arXiv paper for the 2023 weak solution and Michael Buro’s 1997 match report in all thirteen editions.",
+    "Reconfirmed the reported 10^28 positions, 10^58 game records, and draw under perfect play against Takizawa’s paper; confirmed the Logistello 6–0 match against Buro’s report.",
+    "All twelve translations preserve the source’s one rules flowchart, four strategy concepts, formulas, solution classifications, and internal search-algorithm reference."
   ],
   "reviews": {
     "post/ai-othello/index.en.md": {
       "source": "post/ai-othello/index.md",
-      "sourceHash": "ad23807e8b043bcc81ffaa6b56520111e134aac2f07ecce569b3629d9d5d1769",
-      "translationHash": "9e29524456fcae8994c40664472a80ce95e2d76f6a1d70bc8fcf0106d0bc242c",
-      "reviewedAt": "2026-11-28",
+      "sourceHash": "282fd4e5f57067824ddba9790a824dc45e9da19ab6f9ac9bc438a417db1bbb35",
+      "translationHash": "bc3758e090e95b3e83215ee125257f084b017497eecec18f37fd0f7776592033",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "summary": "Compared the complete English edition with the Japanese source across all five sections, terminology, numerical estimates, one Mermaid rules diagram, and internal links. Corrected unsupported specifics in the game history, strategy descriptions, proof approach, and references. Duplicate publication-date metadata was removed in this reviewed revision; the article body is unchanged.",
+      "summary": "Compared the full en translation with the Japanese source across all five sections, conclusion, terminology, numerical estimates, formulas, one Mermaid rules diagram, and links. Rechecked the unchanged body against the source and linked the primary solution and match references in this revision.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared all English sections with the Japanese source: game rules/complexity, AI history, strategy patterns, 2023 weak solution, and applications; removed unsupported claims and restored source scope. Removed the erroneous duplicate date added by the 2026-09-24 batch update; retained the prior, source-backed publication date. Article text was unchanged."
+          "note": "Compared all five sections and conclusion with the Japanese article. The current source body matches the previously reviewed revision; this update changes front matter and adds linked primary references."
         },
         "terminology": {
           "status": "checked",
@@ -39,7 +31,7 @@
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked complexity estimates 10^28 and 10^58, chess/go comparisons 10^123 and 10^360, and the 32–32 optimal-play result against the Japanese source."
+          "note": "Checked estimates 10^28 and 10^58, chess/go comparisons 10^123 and 10^360, and the draw under optimal play against Takizawa (arXiv:2310.19387)."
         },
         "code": {
           "status": "checked",
@@ -47,27 +39,26 @@
         },
         "links": {
           "status": "checked",
-          "note": "Restored both internal links to the search-algorithms article and checked their targets against the Japanese source."
+          "note": "Checked the internal search-algorithms link against the source and added the same primary references to Takizawa (2023) and Buro (1997) in every edition."
         }
       },
       "limitations": [
-        "Review performed by Codex (AI); no human editor or native English-language reviewer has confirmed idiom or Othello terminology.",
-        "This record covers only the English edition and the exact source and translation hashes listed; eleven other available translations remain unreviewed against this source revision.",
-        "Claims in the Japanese source and cited research were checked for translation fidelity, not independently fact-checked against the paper or current tournament sources."
+        "Review performed by Codex (AI); no human editor or native en reviewer has confirmed idiom or Othello terminology.",
+        "The game-complexity estimates and solution status were checked against Takizawa (2023); the 1997 match score was checked against Buro (1997). No independent engine reproduction or native-speaker review is claimed."
       ]
     },
     "post/ai-othello/index.ar.md": {
       "source": "post/ai-othello/index.md",
-      "sourceHash": "ad23807e8b043bcc81ffaa6b56520111e134aac2f07ecce569b3629d9d5d1769",
-      "translationHash": "9de895baea6d842cbcd89c169aeb57c8e75cede46e423fe011b1ae1e56c664c7",
-      "reviewedAt": "2026-11-28",
+      "sourceHash": "282fd4e5f57067824ddba9790a824dc45e9da19ab6f9ac9bc438a417db1bbb35",
+      "translationHash": "8c7088e3826aed9468dc7633c5c92c1968f4887e596b56b9a28df3e08dd48717",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "summary": "Compared the complete Arabic edition with the Japanese source across all five sections, terminology, numerical estimates, Mermaid rules diagram, and internal links. Removed unsupported strategic and computational specifics and restored the source content and links. Duplicate publication-date metadata was removed in this reviewed revision; the article body is unchanged.",
+      "summary": "Compared the full ar translation with the Japanese source across all five sections, conclusion, terminology, numerical estimates, formulas, one Mermaid rules diagram, and links. Rechecked the unchanged body against the source and linked the primary solution and match references in this revision.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared every Arabic section with the Japanese source, including the rules, both complexity estimates, AI history, four strategic patterns, the 2023 solution, and applications; removed unsupported details and restored source scope. Removed the erroneous duplicate date added by the 2026-09-24 batch update; retained the prior, source-backed publication date. Article text was unchanged."
+          "note": "Compared all five sections and conclusion with the Japanese article. The current source body matches the previously reviewed revision; this update changes front matter and adds linked primary references."
         },
         "terminology": {
           "status": "checked",
@@ -75,7 +66,7 @@
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked state-space estimate 10^28, game-tree estimate 10^58, chess/go comparisons 10^123 and 10^360, and the 32–32 optimal-play draw against the source."
+          "note": "Checked estimates 10^28 and 10^58, chess/go comparisons 10^123 and 10^360, and the draw under optimal play against Takizawa (arXiv:2310.19387)."
         },
         "code": {
           "status": "checked",
@@ -83,27 +74,26 @@
         },
         "links": {
           "status": "checked",
-          "note": "Restored and checked both internal links to the search-algorithms article."
+          "note": "Checked the internal search-algorithms link against the source and added the same primary references to Takizawa (2023) and Buro (1997) in every edition."
         }
       },
       "limitations": [
-        "Review performed by Codex (AI); no human editor or native Arabic-language reviewer has confirmed idiom or Othello terminology.",
-        "This record covers only the Arabic edition and the exact source and translation hashes listed; ten other available translations remain unreviewed against this source revision.",
-        "Claims in the Japanese source were checked for translation fidelity, not independently fact-checked against the 2023 research paper or tournament records."
+        "Review performed by Codex (AI); no human editor or native ar reviewer has confirmed idiom or Othello terminology.",
+        "The game-complexity estimates and solution status were checked against Takizawa (2023); the 1997 match score was checked against Buro (1997). No independent engine reproduction or native-speaker review is claimed."
       ]
     },
     "post/ai-othello/index.de.md": {
       "source": "post/ai-othello/index.md",
-      "sourceHash": "ad23807e8b043bcc81ffaa6b56520111e134aac2f07ecce569b3629d9d5d1769",
-      "translationHash": "323581bcad04b0954f5f0f59cd90c4c619894dfd0bed4191f3ebe7ea4b02ec96",
-      "reviewedAt": "2026-11-28",
+      "sourceHash": "282fd4e5f57067824ddba9790a824dc45e9da19ab6f9ac9bc438a417db1bbb35",
+      "translationHash": "b6e7f0296d2710c07c166c6932fae4143d07b6c582302e2ba45aeeaf23fd6c0f",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "summary": "Compared the complete German edition with the Japanese source across all five sections, terminology, numerical estimates, Mermaid rules diagram, and internal links. Corrected unsupported strategic and computational details and restored source content and links. Duplicate publication-date metadata was removed in this reviewed revision; the article body is unchanged.",
+      "summary": "Compared the full de translation with the Japanese source across all five sections, conclusion, terminology, numerical estimates, formulas, one Mermaid rules diagram, and links. Rechecked the unchanged body against the source and linked the primary solution and match references in this revision.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared all sections to the Japanese source: Othello rules, complexity measures, AI history, strategic patterns, 2023 proof and applications; removed unsupported implementation claims and restored source scope. Removed the erroneous duplicate date added by the 2026-09-24 batch update; retained the prior, source-backed publication date. Article text was unchanged."
+          "note": "Compared all five sections and conclusion with the Japanese article. The current source body matches the previously reviewed revision; this update changes front matter and adds linked primary references."
         },
         "terminology": {
           "status": "checked",
@@ -111,7 +101,7 @@
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked estimates 10^28 and 10^58, chess/go comparisons 10^123 and 10^360, and the 32:32 draw under optimal play."
+          "note": "Checked estimates 10^28 and 10^58, chess/go comparisons 10^123 and 10^360, and the draw under optimal play against Takizawa (arXiv:2310.19387)."
         },
         "code": {
           "status": "checked",
@@ -119,27 +109,26 @@
         },
         "links": {
           "status": "checked",
-          "note": "Restored and checked both internal links to the search-algorithms article."
+          "note": "Checked the internal search-algorithms link against the source and added the same primary references to Takizawa (2023) and Buro (1997) in every edition."
         }
       },
       "limitations": [
-        "Review performed by Codex (AI); no human editor or native German-language reviewer has confirmed idiom or Othello terminology.",
-        "This record covers only the German edition and the exact source and translation hashes listed; nine other available translations remain unreviewed against this source revision.",
-        "Claims in the Japanese source were checked for translation fidelity, not independently fact-checked against the 2023 research paper or tournament records."
+        "Review performed by Codex (AI); no human editor or native de reviewer has confirmed idiom or Othello terminology.",
+        "The game-complexity estimates and solution status were checked against Takizawa (2023); the 1997 match score was checked against Buro (1997). No independent engine reproduction or native-speaker review is claimed."
       ]
     },
     "post/ai-othello/index.es.md": {
       "source": "post/ai-othello/index.md",
-      "sourceHash": "ad23807e8b043bcc81ffaa6b56520111e134aac2f07ecce569b3629d9d5d1769",
-      "translationHash": "19d2528eed2a03fcdc03b4a40ecbaca8b0c5f937ce4010c6ba7e8502abd73248",
-      "reviewedAt": "2026-11-28",
+      "sourceHash": "282fd4e5f57067824ddba9790a824dc45e9da19ab6f9ac9bc438a417db1bbb35",
+      "translationHash": "295ed92194a88a3a290b6252cc8500b51c21a7355fea582b223bb07769df063d",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "summary": "Compared the complete Spanish edition with the Japanese source across all five sections, terminology, numerical estimates, Mermaid rules diagram, and internal links. Removed unsupported strategic and computational details and restored the source content and links. Duplicate publication-date metadata was removed in this reviewed revision; the article body is unchanged.",
+      "summary": "Compared the full es translation with the Japanese source across all five sections, conclusion, terminology, numerical estimates, formulas, one Mermaid rules diagram, and links. Rechecked the unchanged body against the source and linked the primary solution and match references in this revision.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared all sections against the Japanese source, including rules, complexity measures, AI history, four strategy patterns, the 2023 solution, and applications; removed unsupported details and restored source scope. Removed the erroneous duplicate date added by the 2026-09-24 batch update; retained the prior, source-backed publication date. Article text was unchanged."
+          "note": "Compared all five sections and conclusion with the Japanese article. The current source body matches the previously reviewed revision; this update changes front matter and adds linked primary references."
         },
         "terminology": {
           "status": "checked",
@@ -147,7 +136,7 @@
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked complexity estimates 10^28 and 10^58, chess/go comparisons 10^123 and 10^360, and the 32–32 optimal-play draw."
+          "note": "Checked estimates 10^28 and 10^58, chess/go comparisons 10^123 and 10^360, and the draw under optimal play against Takizawa (arXiv:2310.19387)."
         },
         "code": {
           "status": "checked",
@@ -155,27 +144,26 @@
         },
         "links": {
           "status": "checked",
-          "note": "Restored and checked both internal links to the search-algorithms article."
+          "note": "Checked the internal search-algorithms link against the source and added the same primary references to Takizawa (2023) and Buro (1997) in every edition."
         }
       },
       "limitations": [
-        "Review performed by Codex (AI); no human editor or native Spanish-language reviewer has confirmed idiom or Othello terminology.",
-        "This record covers only the Spanish edition and the exact source and translation hashes listed; eight other available translations remain unreviewed against this source revision.",
-        "Claims in the Japanese source were checked for translation fidelity, not independently fact-checked against the 2023 research paper or tournament sources."
+        "Review performed by Codex (AI); no human editor or native es reviewer has confirmed idiom or Othello terminology.",
+        "The game-complexity estimates and solution status were checked against Takizawa (2023); the 1997 match score was checked against Buro (1997). No independent engine reproduction or native-speaker review is claimed."
       ]
     },
     "post/ai-othello/index.fr.md": {
       "source": "post/ai-othello/index.md",
-      "sourceHash": "ad23807e8b043bcc81ffaa6b56520111e134aac2f07ecce569b3629d9d5d1769",
-      "translationHash": "7f4c82e5799f54fd3b5168cdbb001c5a1bb782541795a0caf578742cacf4b0ca",
-      "reviewedAt": "2026-11-28",
+      "sourceHash": "282fd4e5f57067824ddba9790a824dc45e9da19ab6f9ac9bc438a417db1bbb35",
+      "translationHash": "f5e214faa5ddb3078eb7635f2042725408e6060bedb56351d3fbbc1ed961789d",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "summary": "Compared the complete French edition with the Japanese source across all five sections, terminology, numerical estimates, Mermaid rules diagram, and internal links. Removed unsupported strategic and computational details and restored the source content and links. Duplicate publication-date metadata was removed in this reviewed revision; the article body is unchanged.",
+      "summary": "Compared the full fr translation with the Japanese source across all five sections, conclusion, terminology, numerical estimates, formulas, one Mermaid rules diagram, and links. Rechecked the unchanged body against the source and linked the primary solution and match references in this revision.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the full French text to the Japanese source, including rules, complexity measures, AI history, four strategy patterns, the 2023 proof, and applications; removed unsupported specifics and restored the source scope. Removed the erroneous duplicate date added by the 2026-09-24 batch update; retained the prior, source-backed publication date. Article text was unchanged."
+          "note": "Compared all five sections and conclusion with the Japanese article. The current source body matches the previously reviewed revision; this update changes front matter and adds linked primary references."
         },
         "terminology": {
           "status": "checked",
@@ -183,7 +171,7 @@
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked complexity estimates 10^28 and 10^58, chess/go comparisons 10^123 and 10^360, and the 32–32 draw with optimal play."
+          "note": "Checked estimates 10^28 and 10^58, chess/go comparisons 10^123 and 10^360, and the draw under optimal play against Takizawa (arXiv:2310.19387)."
         },
         "code": {
           "status": "checked",
@@ -191,27 +179,26 @@
         },
         "links": {
           "status": "checked",
-          "note": "Added and checked both internal links to the search-algorithms article."
+          "note": "Checked the internal search-algorithms link against the source and added the same primary references to Takizawa (2023) and Buro (1997) in every edition."
         }
       },
       "limitations": [
-        "Review performed by Codex (AI); no human editor or native French-language reviewer has confirmed idiom or Othello terminology.",
-        "This record covers only the French edition and the exact source and translation hashes listed; seven other available translations remain unreviewed against this source revision.",
-        "Claims in the Japanese source were checked for translation fidelity, not independently fact-checked against the 2023 research paper or tournament sources."
+        "Review performed by Codex (AI); no human editor or native fr reviewer has confirmed idiom or Othello terminology.",
+        "The game-complexity estimates and solution status were checked against Takizawa (2023); the 1997 match score was checked against Buro (1997). No independent engine reproduction or native-speaker review is claimed."
       ]
     },
     "post/ai-othello/index.hi.md": {
       "source": "post/ai-othello/index.md",
-      "sourceHash": "ad23807e8b043bcc81ffaa6b56520111e134aac2f07ecce569b3629d9d5d1769",
-      "translationHash": "eca906561042de7fb2c9f54fd7f3c080bee8e6504b5267a6674f9cc9830926cf",
-      "reviewedAt": "2026-11-28",
+      "sourceHash": "282fd4e5f57067824ddba9790a824dc45e9da19ab6f9ac9bc438a417db1bbb35",
+      "translationHash": "29e40db05ce620fa32a54f094822ea90b60ce2dd01fa775c094e93c7944533b1",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "summary": "Compared the complete Hindi edition with the Japanese source across all five sections, terminology, numerical estimates, Mermaid rules diagram, and internal links. Removed unsupported strategy and computation claims and restored source content and links. Duplicate publication-date metadata was removed in this reviewed revision; the article body is unchanged.",
+      "summary": "Compared the full hi translation with the Japanese source across all five sections, conclusion, terminology, numerical estimates, formulas, one Mermaid rules diagram, and links. Rechecked the unchanged body against the source and linked the primary solution and match references in this revision.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the full Hindi text with the Japanese source, including rules, state/game-tree complexity, AI history, four strategic patterns, the 2023 proof, and applications; removed unsupported specifics and restored source scope. Removed the erroneous duplicate date added by the 2026-09-24 batch update; retained the prior, source-backed publication date. Article text was unchanged."
+          "note": "Compared all five sections and conclusion with the Japanese article. The current source body matches the previously reviewed revision; this update changes front matter and adds linked primary references."
         },
         "terminology": {
           "status": "checked",
@@ -219,7 +206,7 @@
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked complexity estimates 10^28 and 10^58, chess/go comparisons 10^123 and 10^360, and the 32–32 result with optimal play."
+          "note": "Checked estimates 10^28 and 10^58, chess/go comparisons 10^123 and 10^360, and the draw under optimal play against Takizawa (arXiv:2310.19387)."
         },
         "code": {
           "status": "checked",
@@ -227,27 +214,26 @@
         },
         "links": {
           "status": "checked",
-          "note": "Added and checked both internal links to the search-algorithms article."
+          "note": "Checked the internal search-algorithms link against the source and added the same primary references to Takizawa (2023) and Buro (1997) in every edition."
         }
       },
       "limitations": [
-        "Review performed by Codex (AI); no human editor or native Hindi-language reviewer has confirmed idiom or Othello terminology.",
-        "This record covers only the Hindi edition and the exact source and translation hashes listed; six other available translations remain unreviewed against this source revision.",
-        "Claims in the Japanese source were checked for translation fidelity, not independently fact-checked against the 2023 research paper or tournament reports."
+        "Review performed by Codex (AI); no human editor or native hi reviewer has confirmed idiom or Othello terminology.",
+        "The game-complexity estimates and solution status were checked against Takizawa (2023); the 1997 match score was checked against Buro (1997). No independent engine reproduction or native-speaker review is claimed."
       ]
     },
     "post/ai-othello/index.id.md": {
       "source": "post/ai-othello/index.md",
-      "sourceHash": "ad23807e8b043bcc81ffaa6b56520111e134aac2f07ecce569b3629d9d5d1769",
-      "translationHash": "868a891d1466a410624593b7febc6a53c5dc021868fdd9e01f24da0c73acdf80",
-      "reviewedAt": "2026-11-28",
+      "sourceHash": "282fd4e5f57067824ddba9790a824dc45e9da19ab6f9ac9bc438a417db1bbb35",
+      "translationHash": "017a9f06e7f0b4a1877087a9c6a7a4520832afd8a567298591d9b7f0d51e10da",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "summary": "Compared the complete Indonesian edition with the Japanese source across all five sections, terminology, numerical estimates, Mermaid rules diagram, and internal links. Removed unsupported strategic and computational claims and restored source explanations and links. Duplicate publication-date metadata was removed in this reviewed revision; the article body is unchanged.",
+      "summary": "Compared the full id translation with the Japanese source across all five sections, conclusion, terminology, numerical estimates, formulas, one Mermaid rules diagram, and links. Rechecked the unchanged body against the source and linked the primary solution and match references in this revision.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared every section to the Japanese source: rules, complexity estimates, AI history, four strategic patterns, the 2023 proof, and applications; removed unsupported implementation details and restored source scope. Removed the erroneous duplicate date added by the 2026-09-24 batch update; retained the prior, source-backed publication date. Article text was unchanged."
+          "note": "Compared all five sections and conclusion with the Japanese article. The current source body matches the previously reviewed revision; this update changes front matter and adds linked primary references."
         },
         "terminology": {
           "status": "checked",
@@ -255,7 +241,7 @@
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked estimates 10^28 and 10^58, chess/go comparisons 10^123 and 10^360, and the 32–32 draw under optimal play."
+          "note": "Checked estimates 10^28 and 10^58, chess/go comparisons 10^123 and 10^360, and the draw under optimal play against Takizawa (arXiv:2310.19387)."
         },
         "code": {
           "status": "checked",
@@ -263,27 +249,26 @@
         },
         "links": {
           "status": "checked",
-          "note": "Added and checked both internal links to the search-algorithms article."
+          "note": "Checked the internal search-algorithms link against the source and added the same primary references to Takizawa (2023) and Buro (1997) in every edition."
         }
       },
       "limitations": [
-        "Review performed by Codex (AI); no human editor or native Indonesian-language reviewer has confirmed idiom or Othello terminology.",
-        "This record covers only the Indonesian edition and the exact source and translation hashes listed; five other available translations remain unreviewed against this source revision.",
-        "Claims in the Japanese source were checked for translation fidelity, not independently fact-checked against the 2023 research paper or tournament sources."
+        "Review performed by Codex (AI); no human editor or native id reviewer has confirmed idiom or Othello terminology.",
+        "The game-complexity estimates and solution status were checked against Takizawa (2023); the 1997 match score was checked against Buro (1997). No independent engine reproduction or native-speaker review is claimed."
       ]
     },
     "post/ai-othello/index.ko.md": {
       "source": "post/ai-othello/index.md",
-      "sourceHash": "ad23807e8b043bcc81ffaa6b56520111e134aac2f07ecce569b3629d9d5d1769",
-      "translationHash": "27cc77ffbc7d8fdf55dd3543df64972771f2514cc21dc02c4c6b12a5d04c5cb2",
-      "reviewedAt": "2026-11-28",
+      "sourceHash": "282fd4e5f57067824ddba9790a824dc45e9da19ab6f9ac9bc438a417db1bbb35",
+      "translationHash": "51bb849a8538c3285e3a232cd303f0643d3b67fa0f0d38706afbc662eba2c6f6",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "summary": "Compared the complete Korean edition with the Japanese source across all five sections, terminology, numerical estimates, Mermaid rules diagram, and internal links. Removed unsupported strategy, implementation, and reference details; restored source scope and links. Duplicate publication-date metadata was removed in this reviewed revision; the article body is unchanged.",
+      "summary": "Compared the full ko translation with the Japanese source across all five sections, conclusion, terminology, numerical estimates, formulas, one Mermaid rules diagram, and links. Rechecked the unchanged body against the source and linked the primary solution and match references in this revision.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the full translation with all five Japanese sections: rules and complexity, AI history, four strategy patterns, 2023 solution, and applications; corrected unsupported specifics and omissions. Removed the erroneous duplicate date added by the 2026-09-24 batch update; retained the prior, source-backed publication date. Article text was unchanged."
+          "note": "Compared all five sections and conclusion with the Japanese article. The current source body matches the previously reviewed revision; this update changes front matter and adds linked primary references."
         },
         "terminology": {
           "status": "checked",
@@ -291,7 +276,7 @@
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked estimates 10^28 and 10^58, chess/go comparisons 10^123 and 10^360, and the 32–32 optimal-play result against the Japanese source."
+          "note": "Checked estimates 10^28 and 10^58, chess/go comparisons 10^123 and 10^360, and the draw under optimal play against Takizawa (arXiv:2310.19387)."
         },
         "code": {
           "status": "checked",
@@ -299,27 +284,26 @@
         },
         "links": {
           "status": "checked",
-          "note": "Checked both restored internal links to the search-algorithms article against the Japanese source."
+          "note": "Checked the internal search-algorithms link against the source and added the same primary references to Takizawa (2023) and Buro (1997) in every edition."
         }
       },
       "limitations": [
-        "Review performed by Codex (AI); no human editor or native Korean reviewer has confirmed idiom or domain terminology.",
-        "This record covers only the Korean edition and exact source and translation hashes listed; 4 other translations were not yet recorded as reviewed at the time of this entry.",
-        "Claims in the Japanese source were checked for translation fidelity, not independently fact-checked against the 2023 research paper or tournament records."
+        "Review performed by Codex (AI); no human editor or native ko reviewer has confirmed idiom or Othello terminology.",
+        "The game-complexity estimates and solution status were checked against Takizawa (2023); the 1997 match score was checked against Buro (1997). No independent engine reproduction or native-speaker review is claimed."
       ]
     },
     "post/ai-othello/index.pt.md": {
       "source": "post/ai-othello/index.md",
-      "sourceHash": "ad23807e8b043bcc81ffaa6b56520111e134aac2f07ecce569b3629d9d5d1769",
-      "translationHash": "734a97f508761694f15a8a0e39906abead328d3a17e3bc37a462e419d6c861ae",
-      "reviewedAt": "2026-11-28",
+      "sourceHash": "282fd4e5f57067824ddba9790a824dc45e9da19ab6f9ac9bc438a417db1bbb35",
+      "translationHash": "8c315acba7a5406cacf1b9b52db994d6c3e35842da344a5e7727b996f69efb0e",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "summary": "Compared the complete Portuguese edition with the Japanese source across all five sections, terminology, numerical estimates, Mermaid rules diagram, and internal links. Removed unsupported strategy, implementation, and reference details; restored source scope and links. Duplicate publication-date metadata was removed in this reviewed revision; the article body is unchanged.",
+      "summary": "Compared the full pt translation with the Japanese source across all five sections, conclusion, terminology, numerical estimates, formulas, one Mermaid rules diagram, and links. Rechecked the unchanged body against the source and linked the primary solution and match references in this revision.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the full translation with all five Japanese sections: rules and complexity, AI history, four strategy patterns, 2023 solution, and applications; corrected unsupported specifics and omissions. Removed the erroneous duplicate date added by the 2026-09-24 batch update; retained the prior, source-backed publication date. Article text was unchanged."
+          "note": "Compared all five sections and conclusion with the Japanese article. The current source body matches the previously reviewed revision; this update changes front matter and adds linked primary references."
         },
         "terminology": {
           "status": "checked",
@@ -327,7 +311,7 @@
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked estimates 10^28 and 10^58, chess/go comparisons 10^123 and 10^360, and the 32–32 optimal-play result against the Japanese source."
+          "note": "Checked estimates 10^28 and 10^58, chess/go comparisons 10^123 and 10^360, and the draw under optimal play against Takizawa (arXiv:2310.19387)."
         },
         "code": {
           "status": "checked",
@@ -335,27 +319,26 @@
         },
         "links": {
           "status": "checked",
-          "note": "Checked both restored internal links to the search-algorithms article against the Japanese source."
+          "note": "Checked the internal search-algorithms link against the source and added the same primary references to Takizawa (2023) and Buro (1997) in every edition."
         }
       },
       "limitations": [
-        "Review performed by Codex (AI); no human editor or native Portuguese reviewer has confirmed idiom or domain terminology.",
-        "This record covers only the Portuguese edition and exact source and translation hashes listed; 3 other translations were not yet recorded as reviewed at the time of this entry.",
-        "Claims in the Japanese source were checked for translation fidelity, not independently fact-checked against the 2023 research paper or tournament records."
+        "Review performed by Codex (AI); no human editor or native pt reviewer has confirmed idiom or Othello terminology.",
+        "The game-complexity estimates and solution status were checked against Takizawa (2023); the 1997 match score was checked against Buro (1997). No independent engine reproduction or native-speaker review is claimed."
       ]
     },
     "post/ai-othello/index.ru.md": {
       "source": "post/ai-othello/index.md",
-      "sourceHash": "ad23807e8b043bcc81ffaa6b56520111e134aac2f07ecce569b3629d9d5d1769",
-      "translationHash": "9ae04d10f76bcb146540d2a7713cbdb406fa24931a210feba5030752c7d086fb",
-      "reviewedAt": "2026-11-28",
+      "sourceHash": "282fd4e5f57067824ddba9790a824dc45e9da19ab6f9ac9bc438a417db1bbb35",
+      "translationHash": "b304814071ac8db92b0f5d2e63e333efa6a34afae637e0e98cb0133b4deb696f",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "summary": "Compared the complete Russian edition with the Japanese source across all five sections, terminology, numerical estimates, Mermaid rules diagram, and internal links. Removed unsupported strategy, implementation, and reference details; restored source scope and links. Duplicate publication-date metadata was removed in this reviewed revision; the article body is unchanged.",
+      "summary": "Compared the full ru translation with the Japanese source across all five sections, conclusion, terminology, numerical estimates, formulas, one Mermaid rules diagram, and links. Rechecked the unchanged body against the source and linked the primary solution and match references in this revision.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the full translation with all five Japanese sections: rules and complexity, AI history, four strategy patterns, 2023 solution, and applications; corrected unsupported specifics and omissions. Removed the erroneous duplicate date added by the 2026-09-24 batch update; retained the prior, source-backed publication date. Article text was unchanged."
+          "note": "Compared all five sections and conclusion with the Japanese article. The current source body matches the previously reviewed revision; this update changes front matter and adds linked primary references."
         },
         "terminology": {
           "status": "checked",
@@ -363,7 +346,7 @@
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked estimates 10^28 and 10^58, chess/go comparisons 10^123 and 10^360, and the 32–32 optimal-play result against the Japanese source."
+          "note": "Checked estimates 10^28 and 10^58, chess/go comparisons 10^123 and 10^360, and the draw under optimal play against Takizawa (arXiv:2310.19387)."
         },
         "code": {
           "status": "checked",
@@ -371,27 +354,26 @@
         },
         "links": {
           "status": "checked",
-          "note": "Checked both restored internal links to the search-algorithms article against the Japanese source."
+          "note": "Checked the internal search-algorithms link against the source and added the same primary references to Takizawa (2023) and Buro (1997) in every edition."
         }
       },
       "limitations": [
-        "Review performed by Codex (AI); no human editor or native Russian reviewer has confirmed idiom or domain terminology.",
-        "This record covers only the Russian edition and exact source and translation hashes listed; 2 other translations were not yet recorded as reviewed at the time of this entry.",
-        "Claims in the Japanese source were checked for translation fidelity, not independently fact-checked against the 2023 research paper or tournament records."
+        "Review performed by Codex (AI); no human editor or native ru reviewer has confirmed idiom or Othello terminology.",
+        "The game-complexity estimates and solution status were checked against Takizawa (2023); the 1997 match score was checked against Buro (1997). No independent engine reproduction or native-speaker review is claimed."
       ]
     },
     "post/ai-othello/index.zh-cn.md": {
       "source": "post/ai-othello/index.md",
-      "sourceHash": "ad23807e8b043bcc81ffaa6b56520111e134aac2f07ecce569b3629d9d5d1769",
-      "translationHash": "f7e80bf146895b22f0059d0ae2b948e9bd629cbefa39248402884b412c12f478",
-      "reviewedAt": "2026-11-28",
+      "sourceHash": "282fd4e5f57067824ddba9790a824dc45e9da19ab6f9ac9bc438a417db1bbb35",
+      "translationHash": "a3d52e8a84b2816e8cf192a9d12faa894c13db54b7d93ea425b4b6453d07cd1a",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "summary": "Compared the complete Simplified Chinese edition with the Japanese source across all five sections, terminology, numerical estimates, Mermaid rules diagram, and internal links. Removed unsupported strategy, implementation, and reference details; restored source scope and links. Duplicate publication-date metadata was removed in this reviewed revision; the article body is unchanged.",
+      "summary": "Compared the full zh-cn translation with the Japanese source across all five sections, conclusion, terminology, numerical estimates, formulas, one Mermaid rules diagram, and links. Rechecked the unchanged body against the source and linked the primary solution and match references in this revision.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the full translation with all five Japanese sections: rules and complexity, AI history, four strategy patterns, 2023 solution, and applications; corrected unsupported specifics and omissions. Removed the erroneous duplicate date added by the 2026-09-24 batch update; retained the prior, source-backed publication date. Article text was unchanged."
+          "note": "Compared all five sections and conclusion with the Japanese article. The current source body matches the previously reviewed revision; this update changes front matter and adds linked primary references."
         },
         "terminology": {
           "status": "checked",
@@ -399,7 +381,7 @@
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked estimates 10^28 and 10^58, chess/go comparisons 10^123 and 10^360, and the 32–32 optimal-play result against the Japanese source."
+          "note": "Checked estimates 10^28 and 10^58, chess/go comparisons 10^123 and 10^360, and the draw under optimal play against Takizawa (arXiv:2310.19387)."
         },
         "code": {
           "status": "checked",
@@ -407,27 +389,26 @@
         },
         "links": {
           "status": "checked",
-          "note": "Checked both restored internal links to the search-algorithms article against the Japanese source."
+          "note": "Checked the internal search-algorithms link against the source and added the same primary references to Takizawa (2023) and Buro (1997) in every edition."
         }
       },
       "limitations": [
-        "Review performed by Codex (AI); no human editor or native Simplified Chinese reviewer has confirmed idiom or domain terminology.",
-        "This record covers only the Simplified Chinese edition and exact source and translation hashes listed; 1 other translations were not yet recorded as reviewed at the time of this entry.",
-        "Claims in the Japanese source were checked for translation fidelity, not independently fact-checked against the 2023 research paper or tournament records."
+        "Review performed by Codex (AI); no human editor or native zh-cn reviewer has confirmed idiom or Othello terminology.",
+        "The game-complexity estimates and solution status were checked against Takizawa (2023); the 1997 match score was checked against Buro (1997). No independent engine reproduction or native-speaker review is claimed."
       ]
     },
     "post/ai-othello/index.zh-tw.md": {
       "source": "post/ai-othello/index.md",
-      "sourceHash": "ad23807e8b043bcc81ffaa6b56520111e134aac2f07ecce569b3629d9d5d1769",
-      "translationHash": "e24b2a1b8ab96942f6e3893537e3500761bf136ddc2dacbb423a2f29c59c3766",
-      "reviewedAt": "2026-11-28",
+      "sourceHash": "282fd4e5f57067824ddba9790a824dc45e9da19ab6f9ac9bc438a417db1bbb35",
+      "translationHash": "b57b4a694af105593a15dee3d491d97efcaff430fddd6d45fe431059be958739",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "summary": "Compared the complete Traditional Chinese edition with the Japanese source across all five sections, terminology, numerical estimates, Mermaid rules diagram, and internal links. Removed unsupported strategy, implementation, and reference details; restored source scope and links. Duplicate publication-date metadata was removed in this reviewed revision; the article body is unchanged.",
+      "summary": "Compared the full zh-tw translation with the Japanese source across all five sections, conclusion, terminology, numerical estimates, formulas, one Mermaid rules diagram, and links. Rechecked the unchanged body against the source and linked the primary solution and match references in this revision.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the full translation with all five Japanese sections: rules and complexity, AI history, four strategy patterns, 2023 solution, and applications; corrected unsupported specifics and omissions. Removed the erroneous duplicate date added by the 2026-09-24 batch update; retained the prior, source-backed publication date. Article text was unchanged."
+          "note": "Compared all five sections and conclusion with the Japanese article. The current source body matches the previously reviewed revision; this update changes front matter and adds linked primary references."
         },
         "terminology": {
           "status": "checked",
@@ -435,7 +416,7 @@
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked estimates 10^28 and 10^58, chess/go comparisons 10^123 and 10^360, and the 32–32 optimal-play result against the Japanese source."
+          "note": "Checked estimates 10^28 and 10^58, chess/go comparisons 10^123 and 10^360, and the draw under optimal play against Takizawa (arXiv:2310.19387)."
         },
         "code": {
           "status": "checked",
@@ -443,13 +424,12 @@
         },
         "links": {
           "status": "checked",
-          "note": "Checked both restored internal links to the search-algorithms article against the Japanese source."
+          "note": "Checked the internal search-algorithms link against the source and added the same primary references to Takizawa (2023) and Buro (1997) in every edition."
         }
       },
       "limitations": [
-        "Review performed by Codex (AI); no human editor or native Traditional Chinese reviewer has confirmed idiom or domain terminology.",
-        "This record covers only the Traditional Chinese edition and exact source and translation hashes listed; 0 other translations were not yet recorded as reviewed at the time of this entry.",
-        "Claims in the Japanese source were checked for translation fidelity, not independently fact-checked against the 2023 research paper or tournament records."
+        "Review performed by Codex (AI); no human editor or native zh-tw reviewer has confirmed idiom or Othello terminology.",
+        "The game-complexity estimates and solution status were checked against Takizawa (2023); the 1997 match score was checked against Buro (1997). No independent engine reproduction or native-speaker review is claimed."
       ]
     }
   }
