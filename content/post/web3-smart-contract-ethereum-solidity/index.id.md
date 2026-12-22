@@ -18,9 +18,8 @@ Artikel ini akan membahas secara mendalam dari sudut pandang teknis bagaimana sm
 
 Konsep smart contract itu sendiri telah diusulkan oleh kriptografer Nick Szabo pada tahun 1990-an, tetapi teknologi blockchain-lah yang mengimplementasikannya secara praktis. Bitcoin juga dilengkapi dengan bahasa skrip (Bitcoin Script) untuk memverifikasi keabsahan transaksi. Namun, skrip Bitcoin secara sengaja dirancang agar "Turing Incomplete" (Turing tidak lengkap).
 
-Turing Incomplete, secara sederhana, berarti ia tidak memiliki "loop" (proses perulangan) atau "percabangan kondisi yang kompleks". Ada alasan yang jelas untuk hal ini. Karena semua node di blockchain memverifikasi transaksi, jika ada pengguna jahat yang mengirimkan skrip yang menyebabkan "infinite loop" (perulangan tak terbatas), hal itu akan membekukan seluruh node jaringan, menciptakan kerentanan "DoS (Denial of Service)".
 
-Namun, karena ketidaklengkapan Turing ini, sangat sulit untuk membangun kontrak keuangan yang kompleks atau aplikasi terdesentralisasi (DApps) menggunakan skrip Bitcoin. Vitalik Buterin menyadari perlunya sebuah platform blockchain yang "Turing Complete", yang menghilangkan batasan ini dan memungkinkan siapa pun untuk menjalankan logika apa pun. Itulah kekuatan pendorong di balik lahirnya Ethereum.
+Ketidaklengkapan Turing berarti Bitcoin Script tidak mendukung loop umum atau lompatan seperti `goto`, sehingga eksekusinya lebih mudah diperkirakan. Namun, Bitcoin Script memiliki opcode kondisional seperti `OP_IF`. Hal ini membantu membatasi eksekusi saat node memvalidasi transaksi dan mengurangi risiko DoS akibat loop tak terbatas. Batasan tersebut juga menyulitkan pembuatan kontrak keuangan kompleks dan aplikasi terdesentralisasi, sehingga mendorong kebutuhan platform yang lebih terprogram seperti Ethereum ([Bitcoin Developer Guide](https://developer.bitcoin.org/devguide/transactions.html)).
 
 ## 2. Apa Itu EVM (Ethereum Virtual Machine)?
 
@@ -40,18 +39,18 @@ Misalnya, ketika menghitung "2 + 3", kode assembly EVM (opcode) akan terlihat se
 
 Keuntungan dari mesin stack adalah opcodenya sederhana, sehingga memudahkan untuk menjaga implementasi mesin virtual tetap ringan dan aman. Karena node Ethereum diharuskan dapat beroperasi bahkan pada perangkat keras dengan spesifikasi rendah, keringanan ini sangat penting. Kedalaman stack dibatasi maksimal 1024, dan ukuran data yang ditangani utamanya adalah word length 256-bit (32 byte). Ini dirancang untuk melakukan perhitungan hash kriptografi (Keccak-256) dan tanda tangan (secp256k1) secara efisien.
 
-## 3. Desain Jenius yang Menyelesaikan "Masalah Infinite Loop": Gas (Biaya Gas)
+## 3. Gas: Membatasi Eksekusi Transaksi dengan Anggaran Terbatas
 
-Dengan Ethereum yang memperkenalkan bahasa skrip Turing Complete, risiko fatal seperti "pemberhentian jaringan karena infinite loop" seperti yang disebutkan sebelumnya pun muncul. Desain insentif yang secara elegan memecahkan masalah ini adalah "Gas" (biaya gas).
+Gas membatasi komputasi setiap transaksi dengan anggaran terbatas. Eksekusi, termasuk loop tak terbatas, berhenti saat anggaran habis; ini tidak menyelesaikan Halting Problem secara teoretis.
 
 Gas adalah "bahan bakar" yang dikonsumsi saat melakukan komputasi atau menyimpan data pada EVM. Saat pengguna menjalankan smart contract (menerbitkan transaksi), mereka harus membayar ETH (Ether) sebagai biaya untuk mengeksekusi transaksi tersebut.
 
-- Setiap opcode (instruksi) memiliki biaya Gas yang ditetapkan berdasarkan jumlah komputasi. Misalnya, operasi perhitungan sederhana (`ADD`) sangat murah (3 Gas), sedangkan operasi untuk menyimpan data secara permanen di blockchain (`SSTORE`) ditetapkan sangat mahal (20.000 Gas).
-- Pengirim transaksi mengatur terlebih dahulu "Gas Limit" (batas maksimum yang tidak akan dilampaui) dan "Gas Price" (harga ETH per 1 Gas).
-- Setiap kali EVM mengeksekusi satu baris kode, Gas akan dikurangi dari Gas Limit yang telah ditetapkan.
-- Jika terjadi infinite loop dan Gas habis (Out of Gas), eksekusi transaksi akan dihentikan secara paksa (Revert) pada saat itu, dan state akan kembali ke keadaan sebelum dieksekusi. Namun, **Gas (biaya) yang telah dikonsumsi akan tetap dibayarkan kepada miner (atau validator) dan tidak akan dikembalikan**.
+- Biaya Gas sebuah opcode bergantung pada operasi dan perubahan state. `ADD` berbiaya 3 Gas; biaya `SSTORE` berubah sesuai nilai slot penyimpanan dan aturan protokol, sehingga tidak selalu 20.000 Gas ([EIP-2200](https://eips.ethereum.org/EIPS/eip-2200)).
+- Dalam transaksi EIP-1559, pengirim menetapkan `Gas Limit`, `maxFeePerGas`, dan `maxPriorityFeePerGas`. Transaksi lama menggunakan `gasPrice` ([EIP-1559](https://eips.ethereum.org/EIPS/eip-1559)).
+- EVM menghabiskan Gas saat menjalankan instruksi; biaya dihitung dari Gas yang benar-benar digunakan. Batas yang tidak terpakai tidak dikenai biaya.
+- Saat Gas habis, eksekusi berhenti dan perubahan state transaksi dibatalkan, tetapi biaya Gas yang telah digunakan tetap dibayar. Pada EIP-1559, biaya dasar dibakar dan biaya prioritas dibayarkan kepada validator. Gas Limit membatasi sumber daya tiap transaksi, bukan menyelesaikan Halting Problem secara teoretis.
 
-Melalui mekanisme ini, bahkan jika seorang penyerang mengirimkan transaksi dengan infinite loop, hanya dana mereka (ETH) yang akan terkuras, tanpa mempengaruhi seluruh jaringan. Dengan memperkenalkan "biaya ekonomi", menyelesaikan masalah penghentian komputasi (Halting Problem) di lingkungan Turing Complete dalam dunia nyata merupakan salah satu pencapaian terbesar Ethereum.
+Dengan demikian, transaksi yang berisi loop tak terbatas berhenti saat anggaran Gas terbatasnya habis. Gas membatasi sumber daya tiap transaksi, bukan menyelesaikan Halting Problem.
 
 ## 4. Model World State: Manajemen State Menggunakan Patricia Trie
 
@@ -83,16 +82,16 @@ Terakhir, mari kita lihat siklus hidup bagaimana kode yang ditulis dalam Solidit
 Kode sumber Solidity yang ditulis oleh pengembang diubah oleh kompiler (`solc`) menjadi "bytecode" yang dapat dipahami oleh EVM dan "ABI (Application Binary Interface)" yang mendefinisikan antarmuka kontrak.
 
 ### 2. Deployment (Creation Transaction)
-Bytecode yang telah dikompilasi dikirim ke jaringan sebagai transaksi khusus yang tujuannya (`to`) dibiarkan kosong (null). Ketika transaksi ini dimasukkan ke dalam blok, EVM mengeksekusi kode inisialisasi dan menyimpan bytecode kontrak akhir ke alamat baru di World State. Pada saat itu, kontrak diabadikan di blockchain dan tidak dapat dihapus atau diubah lagi (kecuali jika `selfdestruct` dipanggil).
+Bytecode dikirim dalam transaksi pembuatan tanpa tujuan (`to`). Kode pada alamat yang telah di-deploy biasanya tidak dapat diubah, tetapi proxy dapat mengarahkan panggilan ke implementasi yang dapat diperbarui. Sejak Dencun, `SELFDESTRUCT` mentransfer ETH tetapi biasanya tidak menghapus kode atau storage, kecuali kontrak dibuat dalam transaksi yang sama ([EIP-6780](https://eips.ethereum.org/EIPS/eip-6780)).
 
 ### 3. Eksekusi (Message Call)
 Pengguna (EOA) atau smart contract lainnya menjalankan kontrak dengan mengirimkan transaksi yang berisi data pemanggilan fungsi (pemilih fungsi dan argumen). EVM memuat bytecode kontrak dari World State, menggunakan data yang ditentukan sebagai input untuk mengoperasikan mesin stack, dan memperbarui state.
 
 ### Makna Sesungguhnya dari "Kode Adalah Hukum (Code is Law)"
 
-Smart contract yang telah dideploy tidak dapat diubah oleh siapa pun, dan hanya beroperasi sebagaimana yang diprogramkan. Tidak ada penyensoran, tidak ada waktu henti (downtime), dan tidak ada campur tangan pihak ketiga. Protokol keuangan (DeFi) dan organisasi otonom terdesentralisasi (DAO) dibangun di atas properti "kode yang tidak bisa dihentikan" ini.
+Kontrak berjalan menurut aturan EVM, tetapi proxy atau hak admin dapat mengizinkan upgrade atau penghentian sementara. Karena itu, sensor, downtime, atau campur tangan pihak ketiga tidak selalu mustahil. DeFi dan DAO perlu memeriksa hak tersebut serta risiko operasional.
 
-Namun, ini juga berarti kenyataan pahit bahwa "bug juga akan menjadi hukum". Jika terdapat kerentanan dalam kode, dana akan terkuras tanpa ampun (Insiden The DAO adalah contoh tipikalnya). Oleh karena itu, dalam pengembangan smart contract, tingkat audit keamanan dan desain fail-safe (sistem aman saat gagal) yang diperlukan sangat jauh berbeda dimensinya dibandingkan dengan pengembangan Web tradisional.
+Namun, ini juga berarti kenyataan pahit bahwa "bug juga akan menjadi hukum". Jika terdapat kerentanan dalam kode, dana dapat terkuras (Insiden The DAO adalah contoh tipikalnya). Oleh karena itu, dalam pengembangan smart contract, tingkat audit keamanan dan desain fail-safe (sistem aman saat gagal) yang diperlukan sangat jauh berbeda dimensinya dibandingkan dengan pengembangan Web tradisional.
 
 ## Kesimpulan
 

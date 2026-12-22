@@ -18,9 +18,8 @@ Dans cet article, nous explorerons en profondeur, d'un point de vue technique, l
 
 Bien que le concept de smart contract ait été proposé dans les années 1990 par le cryptographe Nick Szabo, c'est la technologie blockchain qui l'a rendu pratique. Bitcoin intègre également un langage de script (Bitcoin Script) pour vérifier la validité des transactions. Cependant, le script de Bitcoin a été intentionnellement conçu pour être "Turing incomplet" (Turing Incomplete).
 
-Être Turing incomplet signifie, en termes simples, qu'il ne possède pas de "boucles" (processus itératifs) ni de "branchements conditionnels complexes". Il y avait une raison claire à cela : puisque tous les nœuds de la blockchain vérifient les transactions, si un utilisateur malveillant envoyait un script provoquant une "boucle infinie", cela paralyserait les nœuds de l'ensemble du réseau, créant ainsi une vulnérabilité aux attaques par déni de service (DoS).
 
-Cependant, en raison de cette incomplétude de Turing, il était très difficile de construire des contrats financiers complexes et des applications décentralisées (DApps) avec les scripts Bitcoin. Vitalik Buterin a ressenti le besoin urgent d'une plateforme blockchain "Turing complète" (Turing Complete), où ces restrictions seraient levées et où quiconque pourrait exécuter une logique arbitraire. Cela a été la force motrice derrière la création d'Ethereum.
+L’incomplétude de Turing signifie que Bitcoin Script ne prend pas en charge les boucles générales ni les sauts de type `goto`, ce qui rend son exécution plus prévisible. Il comporte toutefois des opcodes conditionnels comme `OP_IF`. Cela aide à borner l’exécution lorsque les nœuds valident des transactions et réduit le risque de déni de service dû aux boucles infinies. Ces limites compliquent aussi la création de contrats financiers complexes et d’applications décentralisées, ce qui a motivé des plateformes plus programmables comme Ethereum ([Bitcoin Developer Guide](https://developer.bitcoin.org/devguide/transactions.html)).
 
 ## 2. Qu'est-ce que l'EVM (Ethereum Virtual Machine) ?
 
@@ -40,18 +39,18 @@ Par exemple, pour calculer "2 + 3", le code assembleur de l'EVM (opcodes) ressem
 
 L'avantage d'une Stack Machine est que ses opcodes sont simples, ce qui permet de maintenir l'implémentation de la machine virtuelle légère et sécurisée. La légèreté est cruciale car les nœuds Ethereum doivent pouvoir fonctionner sur du matériel aux spécifications modestes. La profondeur de la pile est limitée à 1024, et la taille des données traitées est basée sur des mots de 256 bits (32 octets). Cette conception est optimisée pour effectuer efficacement des calculs cryptographiques comme les hachages (Keccak-256) ou les signatures (secp256k1).
 
-## 3. Une conception ingénieuse pour résoudre le problème de la "boucle infinie" : Le Gas (frais de gaz)
+## 3. Gas : borner l’exécution des transactions par un budget fini
 
-En introduisant un langage de script Turing complet, Ethereum a été confronté au risque fatal mentionné précédemment : l'arrêt du réseau à cause de boucles infinies. Ce problème a été élégamment résolu grâce à la conception d'une incitation appelée "Gas" (frais de gaz).
+Gas borne le calcul de chaque transaction par un budget fini. L’exécution, même avec une boucle infinie, s’arrête lorsque ce budget est épuisé ; cela ne résout pas le problème théorique de l’arrêt.
 
 Le Gas est le "carburant" consommé lors de l'exécution de calculs ou du stockage de données sur l'EVM. Lorsqu'un utilisateur exécute un smart contract (émet une transaction), il doit payer des ETH (Ether) en tant que frais d'exécution de cette transaction.
 
-- Tous les opcodes (instructions) ont un coût en Gas défini en fonction de la complexité de leur calcul. Par exemple, une opération simple (`ADD`) est très bon marché (3 Gas), tandis qu'une opération de stockage de données persistantes sur la blockchain (`SSTORE`) est très chère (20 000 Gas).
-- L'expéditeur de la transaction définit au préalable une "Gas Limit" (la limite supérieure de consommation) et un "Gas Price" (le prix en ETH par unité de Gas).
-- Chaque fois que l'EVM exécute une ligne de code, le Gas consommé est déduit de la Gas Limit fixée.
-- Si le processus tombe dans une boucle infinie et que le Gas s'épuise (Out of Gas), l'exécution de la transaction est immédiatement interrompue (Revert) et l'état revient à ce qu'il était avant l'exécution. Cependant, **le Gas consommé (les frais) est payé au mineur (ou validateur) et n'est pas remboursé**.
+- Le coût en Gas d’un opcode dépend de l’opération et du changement d’état. `ADD` coûte 3 Gas ; le coût de `SSTORE` varie selon les valeurs de l’emplacement et les règles du protocole, et n’est pas toujours de 20 000 Gas ([EIP-2200](https://eips.ethereum.org/EIPS/eip-2200)).
+- Dans les transactions EIP-1559, l’expéditeur définit `Gas Limit`, `maxFeePerGas` et `maxPriorityFeePerGas`. Les anciennes transactions utilisent `gasPrice` ([EIP-1559](https://eips.ethereum.org/EIPS/eip-1559)).
+- L’EVM consomme du Gas lors de l’exécution et les frais sont calculés sur la quantité réellement utilisée. Le Gas non utilisé n’est pas facturé.
+- En cas de manque de Gas, l’exécution s’arrête et les changements d’état de la transaction sont annulés, mais les frais du Gas consommé restent dus. Avec EIP-1559, les frais de base sont brûlés et les frais prioritaires reviennent au validateur. Le Gas Limit borne chaque transaction, sans résoudre théoriquement le problème de l’arrêt.
 
-Grâce à ce mécanisme, si un attaquant envoie une transaction avec une boucle infinie, il épuisera simplement ses propres fonds (ETH) sans affecter le réseau dans son ensemble. L'introduction d'un "coût économique" pour résoudre le problème de l'arrêt (Halting Problem) dans un environnement Turing complet dans le monde réel est l'une des plus grandes réalisations d'Ethereum.
+Ainsi, une transaction contenant une boucle infinie s’arrête lorsque son budget fini de Gas est épuisé. Le Gas limite les ressources par transaction ; il ne résout pas le problème de l’arrêt.
 
 ## 4. Modèle d'État Global : Gestion de l'état par Patricia Trie
 
@@ -83,16 +82,16 @@ Enfin, examinons le cycle de vie du code écrit par les développeurs en Solidit
 Le code source Solidity écrit par le développeur est converti par le compilateur (`solc`) en un "bytecode" compréhensible par l'EVM, et en une "ABI" (Application Binary Interface) qui définit l'interface du contrat.
 
 ### 2. Déploiement (Creation Transaction)
-Le bytecode compilé est envoyé au réseau en tant que transaction spéciale avec une destination (`to`) vide (null). Lorsque cette transaction est incluse dans un bloc, l'EVM exécute le code d'initialisation et enregistre le bytecode final du contrat à une nouvelle adresse dans l'État Global. À cet instant, le contrat devient persistant sur la blockchain, et ne peut plus jamais être supprimé ni modifié (à moins que `selfdestruct` ne soit appelé).
+Le bytecode est envoyé dans une transaction de création sans destination (`to`). Le code déployé est généralement immuable, mais un proxy peut diriger les appels vers une implémentation modifiable. Depuis Dencun, `SELFDESTRUCT` transfère des ETH, mais ne supprime généralement ni le code ni le stockage, sauf si le contrat a été créé dans la même transaction ([EIP-6780](https://eips.ethereum.org/EIPS/eip-6780)).
 
 ### 3. Exécution (Message Call)
 Lorsqu'un utilisateur (EOA) ou un autre smart contract envoie une transaction contenant les données d'un appel de fonction (sélecteur de fonction et arguments), le contrat est exécuté. L'EVM charge le bytecode du contrat depuis l'État Global, exécute la Stack Machine avec les données spécifiées comme entrées, et met à jour l'état.
 
 ### La véritable signification de "Le code fait loi" (Code is Law)
 
-Une fois qu'un smart contract est déployé, personne ne peut le modifier, et il s'exécutera exactement comme il a été programmé. Il n'y a ni censure, ni temps d'arrêt, ni intervention de tiers. Les protocoles financiers (DeFi) et les organisations autonomes décentralisées (DAO) reposent sur cette nature de "code imparable".
+Le contrat s’exécute selon les règles de l’EVM, mais des proxies ou des droits d’administration peuvent autoriser des mises à niveau ou une pause. On ne peut donc pas garantir l’impossibilité de la censure, d’une interruption ou d’une intervention tierce. Dans la DeFi et les DAO, il faut examiner ces droits et les risques opérationnels.
 
-Cependant, cela signifie aussi la dure réalité que "les bugs deviennent également loi". Si le code contient des vulnérabilités, les fonds seront siphonnés sans pitié (l'incident de The DAO en est l'exemple typique). Par conséquent, le développement de smart contracts nécessite un niveau d'audit de sécurité et une conception de sécurité intégrée (fail-safe) qui sont d'une tout autre dimension par rapport au développement Web traditionnel.
+Cependant, cela signifie aussi la dure réalité que "les bugs deviennent également loi". Si le code contient une vulnérabilité, des fonds peuvent être siphonnés (l'incident de The DAO en est l'exemple typique). Par conséquent, le développement de smart contracts nécessite un niveau d'audit de sécurité et une conception de sécurité intégrée (fail-safe) qui sont d'une tout autre dimension par rapport au développement Web traditionnel.
 
 ## Conclusion
 

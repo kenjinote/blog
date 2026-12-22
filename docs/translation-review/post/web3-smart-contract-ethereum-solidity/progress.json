@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "article": "post/web3-smart-contract-ethereum-solidity",
+  "updatedAt": "2026-12-22",
+  "reviewer": "Codex (AI)",
+  "status": "all_existing_translations_reviewed_pending_site_checks",
+  "source": {
+    "file": "post/web3-smart-contract-ethereum-solidity/index.md",
+    "hash": "28e88e0754c8903d61f6a207edf3b7c43e47b8a6f49fe216206e7f5f5ae64e7f"
+  },
+  "translationInventory": {
+    "existingLocales": [
+      "ar",
+      "de",
+      "en",
+      "es",
+      "fr",
+      "hi",
+      "id",
+      "ko",
+      "pt",
+      "ru",
+      "zh-cn",
+      "zh-tw"
+    ],
+    "missingLocales": [
+      "th"
+    ],
+    "checkedAgainstBundle": "content/post/web3-smart-contract-ethereum-solidity"
+  },
+  "completedScope": "Compared all twelve available translations against the Japanese source across the complete article. Checked EVM and Solidity terminology, Gas and EIP descriptions, numeric examples, Mermaid structure, and all four reference destinations.",
+  "remaining": [
+    "No independent native-language or smart-contract security review has signed off.",
+    "The Mermaid diagram was not browser-rendered and accessibility behavior was not reviewed.",
+    "Full-site integration, publication, and post-publication checks remain pending."
+  ]
+}

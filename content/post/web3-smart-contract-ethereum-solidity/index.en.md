@@ -18,9 +18,8 @@ In this article, we will delve deeply into how smart contracts operate, the arch
 
 The concept of smart contracts was proposed by cryptographer Nick Szabo in the 1990s, but it was blockchain technology that put it into practical use. Bitcoin also features a scripting language (Bitcoin Script) to verify the validity of transactions. However, Bitcoin's script is intentionally designed to be "Turing Incomplete."
 
-Simply put, being Turing incomplete means it lacks "loops (iterative processing)" and "complex conditional branching." There was a clear reason for this. Since every node on the blockchain verifies transactions, if a malicious user were to send a script that triggered an "infinite loop," it would create a vulnerability to a "DoS (Denial of Service) attack," freezing the entire network of nodes.
 
-However, precisely because of this Turing incompleteness, it was extremely difficult to build complex financial contracts or decentralized applications (DApps) using Bitcoin's script. Vitalik Buterin acutely felt the need for a "Turing Complete" blockchain platform that removed these restrictions and allowed anyone to execute arbitrary logic. That was the driving force behind the birth of Ethereum.
+Turing incompleteness means Bitcoin Script has no general loops or `goto`-style jumps, which makes execution more predictable. It does have conditional opcodes such as `OP_IF`. This helps keep script execution bounded when nodes validate transactions and reduces the risk of denial of service from infinite loops. These constraints also make complex financial contracts and decentralized applications harder to build, motivating more programmable platforms such as Ethereum ([Bitcoin Developer Guide](https://developer.bitcoin.org/devguide/transactions.html)).
 
 ## 2. What is the EVM (Ethereum Virtual Machine)?
 
@@ -40,18 +39,18 @@ For example, when performing the calculation "2 + 3", the EVM's assembly code (o
 
 The advantage of a stack machine is that the opcodes are simple, making it easy to keep the virtual machine implementation lightweight and secure. Ethereum nodes are expected to run even on low-spec hardware, so this lightweight nature is very important. The stack depth is limited to a maximum of 1024, and the data size handled is fundamentally based on a 256-bit (32-byte) word length. This design is intended to efficiently perform calculations for cryptographic hashes (Keccak-256) and signatures (secp256k1).
 
-## 3. The Genius Design That Solves the "Infinite Loop Problem": Gas
+## 3. Gas: Bounding Transaction Execution with a Finite Budget
 
-With Ethereum introducing a Turing-complete scripting language, the aforementioned fatal risk of "network halting due to infinite loops" surfaced. This problem was elegantly solved by an incentive design known as "Gas."
+Gas caps the computation performed by each transaction at a finite budget. Execution, including an infinite loop, stops when that budget runs out; this does not solve the theoretical halting problem.
 
 Gas is the "fuel" consumed when executing computations or storing data on the EVM. When a user executes a smart contract (issues a transaction), they must pay ETH (Ether) as a fee to execute that transaction.
 
-- Every opcode (instruction) has a set Gas cost corresponding to its computational complexity. For example, a simple arithmetic operation (`ADD`) is very cheap (3 Gas), while an operation that stores persistent data on the blockchain (`SSTORE`) is set very high (20,000 Gas).
-- The transaction sender sets a "Gas Limit (the maximum amount they are willing to consume)" and a "Gas Price (the ETH price per 1 Gas)" in advance.
-- Every time the EVM executes a line of code, Gas is deducted from the set Gas Limit.
-- If it falls into an infinite loop and runs out of Gas (Out of Gas), the execution of the transaction is forcibly terminated (Reverted) at that point, and the state returns to what it was before execution. However, **the consumed Gas (fee) is paid to the miner (or validator) and is not refunded**.
+- Opcode gas costs depend on the operation and state change. `ADD` costs 3 Gas, while the cost of `SSTORE` depends on the storage slot's prior and new values and protocol rules; it is not always 20,000 Gas ([EIP-2200](https://eips.ethereum.org/EIPS/eip-2200)).
+- For an EIP-1559 transaction, the sender specifies a "Gas Limit" (maximum gas units), `maxFeePerGas` (maximum payment per gas unit), and `maxPriorityFeePerGas` (the validator tip). Legacy transactions use `gasPrice` ([EIP-1559](https://eips.ethereum.org/EIPS/eip-1559)).
+- The EVM consumes Gas as it executes instructions. Fees are calculated from the amount actually used; unused gas is not charged.
+- If execution runs out of Gas (Out of Gas), it stops and reverts state changes made by that transaction. Fees for gas actually consumed are still charged. Under EIP-1559, the base fee is burned and the priority fee is paid to the validator. The Gas Limit therefore bounds computation in each transaction; it does not solve the theoretical Halting Problem.
 
-Thanks to this mechanism, even if an attacker sends a transaction with an infinite loop, only their own funds (ETH) will be depleted, with no impact on the entire network. By introducing an "economic cost," resolving the Halting Problem in a Turing-complete environment in the real world is one of Ethereum's greatest achievements.
+With this mechanism, a transaction containing an infinite loop still stops when its finite Gas budget runs out, and the sender pays for the Gas it used. This does not solve the Halting Problem for Turing-complete computation; it bounds the resources available to each transaction.
 
 ## 4. The World State Model: State Management with Patricia Trie
 
@@ -83,16 +82,16 @@ Finally, let's look at the lifecycle of how the code written by a developer in S
 The Solidity source code written by the developer is translated by the compiler (`solc`) into "bytecode" that the EVM can understand, and an "ABI (Application Binary Interface)" that defines the interface of the contract.
 
 ### 2. Deployment (Creation Transaction)
-The compiled bytecode is sent to the network as a special transaction where the destination (`to`) is empty (null). When this transaction is included in a block, the EVM executes the initialization code and saves the final contract bytecode to a new address on the World State. At this moment, the contract is persisted on the blockchain and can never be deleted or altered again (unless `selfdestruct` is called).
+The compiled bytecode is sent to the network in a special transaction with no destination (`to`). When included in a block, the EVM executes the initialization code and saves the final contract bytecode at a new address in the World State. Code at a deployed address is generally immutable, although proxy patterns can route calls to an implementation that can be upgraded. After the Dencun upgrade, `SELFDESTRUCT` transfers Ether but does not delete existing code or storage, except when the contract was created in the same transaction ([EIP-6780](https://eips.ethereum.org/EIPS/eip-6780)).
 
 ### 3. Execution (Message Call)
 The contract is executed when a user (EOA) or another smart contract sends a transaction containing function call data (a function selector and arguments). The EVM reads the contract's bytecode from the World State, uses the specified data as input to operate the stack machine, and updates the state.
 
 ### The True Meaning of "Code is Law"
 
-Once deployed, a smart contract cannot be altered by anyone and operates strictly as programmed. There is no censorship, no downtime, and no third-party intervention. Financial protocols (DeFi) and Decentralized Autonomous Organizations (DAOs) are built on this property of "unstoppable code."
+Smart contracts execute under EVM rules for a given state and input. Many contracts have immutable deployed code, but proxy patterns and administrator permissions can allow upgrades or pauses. Censorship, downtime, and third-party intervention are therefore not impossible in every design. DeFi protocols and DAOs also need to account for these governance and operational risks.
 
-However, this simultaneously means the harsh reality that "bugs also become law." If there is a vulnerability in the code, funds will be drained without mercy (the typical example being The DAO incident). Therefore, smart contract development requires a level of security auditing and fail-safe design on a completely different dimension from traditional Web development.
+However, this simultaneously means the harsh reality that "bugs also become law." If the code has a vulnerability, funds may be drained (the typical example being The DAO incident). Therefore, smart contract development requires a level of security auditing and fail-safe design on a completely different dimension from traditional Web development.
 
 ## Conclusion
 

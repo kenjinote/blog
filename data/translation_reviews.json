@@ -97061,6 +97061,138 @@
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/ramanujan-summation/review.zh-tw.json",
       "evidenceHash": "3fef7173c218edac8ca04623c357ec43758d94be0bbcc74327c861d64dd5a1dd"
+    },
+    "post/web3-smart-contract-ethereum-solidity/index.ar.md": {
+      "source": "post/web3-smart-contract-ethereum-solidity/index.md",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "28e88e0754c8903d61f6a207edf3b7c43e47b8a6f49fe216206e7f5f5ae64e7f",
+      "translationHash": "7c5272c4c9701c37e476f559c50212c96f6c1ca747875d62cff64ff1b471ca5c",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/web3-smart-contract-ethereum-solidity/review.json",
+      "evidenceHash": "7b56fa5dbef14a6d5d780f2b280bf750812a77807769d5e1fdf84ddc68f67cf4",
+      "scopeIncomplete": false
+    },
+    "post/web3-smart-contract-ethereum-solidity/index.de.md": {
+      "source": "post/web3-smart-contract-ethereum-solidity/index.md",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "28e88e0754c8903d61f6a207edf3b7c43e47b8a6f49fe216206e7f5f5ae64e7f",
+      "translationHash": "7d80072d773fd39501e62602d4a3d2d331e03a8d41f48461793802d5f9e5ffe2",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/web3-smart-contract-ethereum-solidity/review.json",
+      "evidenceHash": "e102891fea4b37ea2195fc074fb6dfbb4ece5e98ca302378d8a80839ad16bd93",
+      "scopeIncomplete": false
+    },
+    "post/web3-smart-contract-ethereum-solidity/index.en.md": {
+      "source": "post/web3-smart-contract-ethereum-solidity/index.md",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "28e88e0754c8903d61f6a207edf3b7c43e47b8a6f49fe216206e7f5f5ae64e7f",
+      "translationHash": "72ea375340062da53b7603ed10a58b2c74baca5b601b66a2cee1c080808270d9",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/web3-smart-contract-ethereum-solidity/review.json",
+      "evidenceHash": "7845b21ccc412be3cc2187d5fc140064d957bf9581decf854e01eb4cb633db83",
+      "scopeIncomplete": false
+    },
+    "post/web3-smart-contract-ethereum-solidity/index.es.md": {
+      "source": "post/web3-smart-contract-ethereum-solidity/index.md",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "28e88e0754c8903d61f6a207edf3b7c43e47b8a6f49fe216206e7f5f5ae64e7f",
+      "translationHash": "924b68e201ba2d6c9df3eb58465e1c35e0d10dee3bb6abf4f9276e287339076f",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/web3-smart-contract-ethereum-solidity/review.json",
+      "evidenceHash": "f986021a3ee96f135e1171df51819ab856dd61a750f807d0a5caa9ba67cc811f",
+      "scopeIncomplete": false
+    },
+    "post/web3-smart-contract-ethereum-solidity/index.fr.md": {
+      "source": "post/web3-smart-contract-ethereum-solidity/index.md",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "28e88e0754c8903d61f6a207edf3b7c43e47b8a6f49fe216206e7f5f5ae64e7f",
+      "translationHash": "01d527859b453358d8044a29a8e0c6f31bbd995a461dc0244fe9902d2c78f972",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/web3-smart-contract-ethereum-solidity/review.json",
+      "evidenceHash": "09d959df20a1a5e566e8b930cefeab764e10610620cf3b2881df09c7915d717f",
+      "scopeIncomplete": false
+    },
+    "post/web3-smart-contract-ethereum-solidity/index.hi.md": {
+      "source": "post/web3-smart-contract-ethereum-solidity/index.md",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "28e88e0754c8903d61f6a207edf3b7c43e47b8a6f49fe216206e7f5f5ae64e7f",
+      "translationHash": "8ee5468f0d03a879f6027c21b09c219514906fcd2b0baac3dbead4f5a8a1629a",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/web3-smart-contract-ethereum-solidity/review.json",
+      "evidenceHash": "25f05afad771a64afb3a4c96ce0165058eebf86ed16f0fd8904f16cff1f99145",
+      "scopeIncomplete": false
+    },
+    "post/web3-smart-contract-ethereum-solidity/index.id.md": {
+      "source": "post/web3-smart-contract-ethereum-solidity/index.md",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "28e88e0754c8903d61f6a207edf3b7c43e47b8a6f49fe216206e7f5f5ae64e7f",
+      "translationHash": "40a388d542eec5566a05176f5eed70ea1937005817b3387d549e5d5e4b721cf7",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/web3-smart-contract-ethereum-solidity/review.json",
+      "evidenceHash": "0430d175ad5460971c6b19a11a43aeb037499901ef4373c977111e32127ffb7d",
+      "scopeIncomplete": false
+    },
+    "post/web3-smart-contract-ethereum-solidity/index.ko.md": {
+      "source": "post/web3-smart-contract-ethereum-solidity/index.md",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "28e88e0754c8903d61f6a207edf3b7c43e47b8a6f49fe216206e7f5f5ae64e7f",
+      "translationHash": "0b8c967ae802e486378371fb001814d74f49df7d2e762e530612a2ee1724415b",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/web3-smart-contract-ethereum-solidity/review.json",
+      "evidenceHash": "311b5d1d95c18fa3f03fa5534f5188c7e14d20b98745996d931bf353d24f87ad",
+      "scopeIncomplete": false
+    },
+    "post/web3-smart-contract-ethereum-solidity/index.pt.md": {
+      "source": "post/web3-smart-contract-ethereum-solidity/index.md",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "28e88e0754c8903d61f6a207edf3b7c43e47b8a6f49fe216206e7f5f5ae64e7f",
+      "translationHash": "e45ac1e34aa437c8dbc8b85b503eccf51b135bf20ed01ad8b419d7ca40efdf4c",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/web3-smart-contract-ethereum-solidity/review.json",
+      "evidenceHash": "1adc9edb8a730890625e525cc440e3db7ceb90ceb878e8861939363850e04489",
+      "scopeIncomplete": false
+    },
+    "post/web3-smart-contract-ethereum-solidity/index.ru.md": {
+      "source": "post/web3-smart-contract-ethereum-solidity/index.md",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "28e88e0754c8903d61f6a207edf3b7c43e47b8a6f49fe216206e7f5f5ae64e7f",
+      "translationHash": "c9ffaa87e38ed502c1b6a7ea670f8f549a5e6f6d74876287b5b3d2bf55d4647d",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/web3-smart-contract-ethereum-solidity/review.json",
+      "evidenceHash": "034d3b2126cfb6bfaa0182041301985e6e5244c0b86b61f54d212e9168955715",
+      "scopeIncomplete": false
+    },
+    "post/web3-smart-contract-ethereum-solidity/index.zh-cn.md": {
+      "source": "post/web3-smart-contract-ethereum-solidity/index.md",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "28e88e0754c8903d61f6a207edf3b7c43e47b8a6f49fe216206e7f5f5ae64e7f",
+      "translationHash": "3995710c7e3e53f57cdabf9f83e9184ef57c99dc1b1698392867498e2b3f7ca9",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/web3-smart-contract-ethereum-solidity/review.json",
+      "evidenceHash": "d7c970c8c7f3815c8abc9cda46ba06646ff21265812ad8d8738702e1f456241d",
+      "scopeIncomplete": false
+    },
+    "post/web3-smart-contract-ethereum-solidity/index.zh-tw.md": {
+      "source": "post/web3-smart-contract-ethereum-solidity/index.md",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "28e88e0754c8903d61f6a207edf3b7c43e47b8a6f49fe216206e7f5f5ae64e7f",
+      "translationHash": "c7fd2a76750ec98dba78367a23cfa26d1c7b8c83e328e2af0af04ea105e92d8e",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/web3-smart-contract-ethereum-solidity/review.json",
+      "evidenceHash": "9bf6abf760314c70dff8fac56a823a37cf19e97ec204d8d4dea3213beacdb241",
+      "scopeIncomplete": false
     }
   },
   "updatedAt": "2026-12-22"

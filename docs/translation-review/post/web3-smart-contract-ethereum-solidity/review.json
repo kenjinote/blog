@@ -1,0 +1,478 @@
+{
+  "version": 1,
+  "article": "post/web3-smart-contract-ethereum-solidity",
+  "reviewedAt": "2026-12-21",
+  "reviewer": "Codex (AI)",
+  "sourceHash": "28e88e0754c8903d61f6a207edf3b7c43e47b8a6f49fe216206e7f5f5ae64e7f",
+  "scope": "Full article comparison in all 12 existing translation languages, including meaning, terminology, numerical claims, code/diagram, and links.",
+  "translations": [
+    "post/web3-smart-contract-ethereum-solidity/index.ar.md",
+    "post/web3-smart-contract-ethereum-solidity/index.de.md",
+    "post/web3-smart-contract-ethereum-solidity/index.en.md",
+    "post/web3-smart-contract-ethereum-solidity/index.es.md",
+    "post/web3-smart-contract-ethereum-solidity/index.fr.md",
+    "post/web3-smart-contract-ethereum-solidity/index.hi.md",
+    "post/web3-smart-contract-ethereum-solidity/index.id.md",
+    "post/web3-smart-contract-ethereum-solidity/index.ko.md",
+    "post/web3-smart-contract-ethereum-solidity/index.pt.md",
+    "post/web3-smart-contract-ethereum-solidity/index.ru.md",
+    "post/web3-smart-contract-ethereum-solidity/index.zh-cn.md",
+    "post/web3-smart-contract-ethereum-solidity/index.zh-tw.md"
+  ],
+  "sources": [
+    {
+      "title": "Transactions — Bitcoin Developer Guide",
+      "url": "https://developer.bitcoin.org/devguide/transactions.html",
+      "note": "Describes Bitcoin Script as not Turing complete specifically due to lack of loops or gotos; OP_IF-style conditionals do exist."
+    },
+    {
+      "title": "EIP-2200: Structured Definitions for Net Gas Metering",
+      "url": "https://eips.ethereum.org/EIPS/eip-2200",
+      "note": "Storage gas metering depends on storage state transitions and protocol rules."
+    },
+    {
+      "title": "EIP-1559: Fee market change for ETH 1.0 chain",
+      "url": "https://eips.ethereum.org/EIPS/eip-1559",
+      "note": "Type-2 transaction fee fields, base fee burn, and priority fee behavior."
+    },
+    {
+      "title": "EIP-6780: SELFDESTRUCT only in same transaction",
+      "url": "https://eips.ethereum.org/EIPS/eip-6780",
+      "note": "Post-Dencun SELFDESTRUCT deletion semantics."
+    }
+  ],
+  "reviews": {
+    "post/web3-smart-contract-ethereum-solidity/index.ar.md": {
+      "source": "post/web3-smart-contract-ethereum-solidity/index.md",
+      "sourceHash": "28e88e0754c8903d61f6a207edf3b7c43e47b8a6f49fe216206e7f5f5ae64e7f",
+      "translationHash": "7c5272c4c9701c37e476f559c50212c96f6c1ca747875d62cff64ff1b471ca5c",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": false,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete article against Japanese: Bitcoin Script limits and Ethereum motivation; EVM and stack execution; Gas accounting and transaction bounds; account/world-state model; Solidity compile/deploy/call lifecycle; Code is Law caveats; and conclusion. Corrected the Bitcoin Script explanation to state that OP_IF-style conditionals exist, and clarified practical Gas bounds versus the theoretical halting problem."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Bitcoin Script, Turing completeness, EVM, stack/opcodes, EOA and contract account, world state/Patricia Trie, Solidity/ABI, Gas, EIP-1559 fee fields, proxy/admin permissions, and SELFDESTRUCT terminology throughout."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the 2 + 3 opcode example, 1024 stack-depth bound, 256-bit word size, ADD cost of 3 Gas, variable SSTORE cost, Gas Limit and fee fields, and out-of-gas fee/state behavior. The article has no equations or derivations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Checked all PUSH1/ADD steps and the Mermaid world-state diagram. The localized diagram retains the same seven nodes and six edges: world state/root hash/state root, EOA and contract accounts, and storage-trie variables."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all four inline references with Japanese: Bitcoin Developer Guide and EIP-2200, EIP-1559, and EIP-6780. Destinations match."
+        }
+      },
+      "summary": "Full AI translation review against the exact Japanese source revision. Corrected the overly broad Bitcoin Script description, clarified Gas and current EIP-1559 fee behavior, and updated deployment/SELFDESTRUCT and proxy/admin caveats. No native-language sign-off is recorded.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "No deployed-page, accessibility, or rendered-diagram verification was performed."
+      ]
+    },
+    "post/web3-smart-contract-ethereum-solidity/index.de.md": {
+      "source": "post/web3-smart-contract-ethereum-solidity/index.md",
+      "sourceHash": "28e88e0754c8903d61f6a207edf3b7c43e47b8a6f49fe216206e7f5f5ae64e7f",
+      "translationHash": "7d80072d773fd39501e62602d4a3d2d331e03a8d41f48461793802d5f9e5ffe2",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": false,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete article against Japanese: Bitcoin Script limits and Ethereum motivation; EVM and stack execution; Gas accounting and transaction bounds; account/world-state model; Solidity compile/deploy/call lifecycle; Code is Law caveats; and conclusion. Corrected the Bitcoin Script explanation to state that OP_IF-style conditionals exist, and clarified practical Gas bounds versus the theoretical halting problem."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Bitcoin Script, Turing completeness, EVM, stack/opcodes, EOA and contract account, world state/Patricia Trie, Solidity/ABI, Gas, EIP-1559 fee fields, proxy/admin permissions, and SELFDESTRUCT terminology throughout."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the 2 + 3 opcode example, 1024 stack-depth bound, 256-bit word size, ADD cost of 3 Gas, variable SSTORE cost, Gas Limit and fee fields, and out-of-gas fee/state behavior. The article has no equations or derivations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Checked all PUSH1/ADD steps and the Mermaid world-state diagram. The localized diagram retains the same seven nodes and six edges: world state/root hash/state root, EOA and contract accounts, and storage-trie variables."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all four inline references with Japanese: Bitcoin Developer Guide and EIP-2200, EIP-1559, and EIP-6780. Destinations match."
+        }
+      },
+      "summary": "Full AI translation review against the exact Japanese source revision. Corrected the overly broad Bitcoin Script description, clarified Gas and current EIP-1559 fee behavior, and updated deployment/SELFDESTRUCT and proxy/admin caveats. No native-language sign-off is recorded.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "No deployed-page, accessibility, or rendered-diagram verification was performed."
+      ]
+    },
+    "post/web3-smart-contract-ethereum-solidity/index.en.md": {
+      "source": "post/web3-smart-contract-ethereum-solidity/index.md",
+      "sourceHash": "28e88e0754c8903d61f6a207edf3b7c43e47b8a6f49fe216206e7f5f5ae64e7f",
+      "translationHash": "72ea375340062da53b7603ed10a58b2c74baca5b601b66a2cee1c080808270d9",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": false,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete article against Japanese: Bitcoin Script limits and Ethereum motivation; EVM and stack execution; Gas accounting and transaction bounds; account/world-state model; Solidity compile/deploy/call lifecycle; Code is Law caveats; and conclusion. Corrected the Bitcoin Script explanation to state that OP_IF-style conditionals exist, and clarified practical Gas bounds versus the theoretical halting problem."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Bitcoin Script, Turing completeness, EVM, stack/opcodes, EOA and contract account, world state/Patricia Trie, Solidity/ABI, Gas, EIP-1559 fee fields, proxy/admin permissions, and SELFDESTRUCT terminology throughout."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the 2 + 3 opcode example, 1024 stack-depth bound, 256-bit word size, ADD cost of 3 Gas, variable SSTORE cost, Gas Limit and fee fields, and out-of-gas fee/state behavior. The article has no equations or derivations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Checked all PUSH1/ADD steps and the Mermaid world-state diagram. The localized diagram retains the same seven nodes and six edges: world state/root hash/state root, EOA and contract accounts, and storage-trie variables."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all four inline references with Japanese: Bitcoin Developer Guide and EIP-2200, EIP-1559, and EIP-6780. Destinations match."
+        }
+      },
+      "summary": "Full AI translation review against the exact Japanese source revision. Corrected the overly broad Bitcoin Script description, clarified Gas and current EIP-1559 fee behavior, and updated deployment/SELFDESTRUCT and proxy/admin caveats. No native-language sign-off is recorded.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "No deployed-page, accessibility, or rendered-diagram verification was performed."
+      ]
+    },
+    "post/web3-smart-contract-ethereum-solidity/index.es.md": {
+      "source": "post/web3-smart-contract-ethereum-solidity/index.md",
+      "sourceHash": "28e88e0754c8903d61f6a207edf3b7c43e47b8a6f49fe216206e7f5f5ae64e7f",
+      "translationHash": "924b68e201ba2d6c9df3eb58465e1c35e0d10dee3bb6abf4f9276e287339076f",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": false,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete article against Japanese: Bitcoin Script limits and Ethereum motivation; EVM and stack execution; Gas accounting and transaction bounds; account/world-state model; Solidity compile/deploy/call lifecycle; Code is Law caveats; and conclusion. Corrected the Bitcoin Script explanation to state that OP_IF-style conditionals exist, and clarified practical Gas bounds versus the theoretical halting problem."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Bitcoin Script, Turing completeness, EVM, stack/opcodes, EOA and contract account, world state/Patricia Trie, Solidity/ABI, Gas, EIP-1559 fee fields, proxy/admin permissions, and SELFDESTRUCT terminology throughout."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the 2 + 3 opcode example, 1024 stack-depth bound, 256-bit word size, ADD cost of 3 Gas, variable SSTORE cost, Gas Limit and fee fields, and out-of-gas fee/state behavior. The article has no equations or derivations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Checked all PUSH1/ADD steps and the Mermaid world-state diagram. The localized diagram retains the same seven nodes and six edges: world state/root hash/state root, EOA and contract accounts, and storage-trie variables."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all four inline references with Japanese: Bitcoin Developer Guide and EIP-2200, EIP-1559, and EIP-6780. Destinations match."
+        }
+      },
+      "summary": "Full AI translation review against the exact Japanese source revision. Corrected the overly broad Bitcoin Script description, clarified Gas and current EIP-1559 fee behavior, and updated deployment/SELFDESTRUCT and proxy/admin caveats. No native-language sign-off is recorded.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "No deployed-page, accessibility, or rendered-diagram verification was performed."
+      ]
+    },
+    "post/web3-smart-contract-ethereum-solidity/index.fr.md": {
+      "source": "post/web3-smart-contract-ethereum-solidity/index.md",
+      "sourceHash": "28e88e0754c8903d61f6a207edf3b7c43e47b8a6f49fe216206e7f5f5ae64e7f",
+      "translationHash": "01d527859b453358d8044a29a8e0c6f31bbd995a461dc0244fe9902d2c78f972",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": false,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete article against Japanese: Bitcoin Script limits and Ethereum motivation; EVM and stack execution; Gas accounting and transaction bounds; account/world-state model; Solidity compile/deploy/call lifecycle; Code is Law caveats; and conclusion. Corrected the Bitcoin Script explanation to state that OP_IF-style conditionals exist, and clarified practical Gas bounds versus the theoretical halting problem."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Bitcoin Script, Turing completeness, EVM, stack/opcodes, EOA and contract account, world state/Patricia Trie, Solidity/ABI, Gas, EIP-1559 fee fields, proxy/admin permissions, and SELFDESTRUCT terminology throughout."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the 2 + 3 opcode example, 1024 stack-depth bound, 256-bit word size, ADD cost of 3 Gas, variable SSTORE cost, Gas Limit and fee fields, and out-of-gas fee/state behavior. The article has no equations or derivations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Checked all PUSH1/ADD steps and the Mermaid world-state diagram. The localized diagram retains the same seven nodes and six edges: world state/root hash/state root, EOA and contract accounts, and storage-trie variables."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all four inline references with Japanese: Bitcoin Developer Guide and EIP-2200, EIP-1559, and EIP-6780. Destinations match."
+        }
+      },
+      "summary": "Full AI translation review against the exact Japanese source revision. Corrected the overly broad Bitcoin Script description, clarified Gas and current EIP-1559 fee behavior, and updated deployment/SELFDESTRUCT and proxy/admin caveats. No native-language sign-off is recorded.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "No deployed-page, accessibility, or rendered-diagram verification was performed."
+      ]
+    },
+    "post/web3-smart-contract-ethereum-solidity/index.hi.md": {
+      "source": "post/web3-smart-contract-ethereum-solidity/index.md",
+      "sourceHash": "28e88e0754c8903d61f6a207edf3b7c43e47b8a6f49fe216206e7f5f5ae64e7f",
+      "translationHash": "8ee5468f0d03a879f6027c21b09c219514906fcd2b0baac3dbead4f5a8a1629a",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": false,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete article against Japanese: Bitcoin Script limits and Ethereum motivation; EVM and stack execution; Gas accounting and transaction bounds; account/world-state model; Solidity compile/deploy/call lifecycle; Code is Law caveats; and conclusion. Corrected the Bitcoin Script explanation to state that OP_IF-style conditionals exist, and clarified practical Gas bounds versus the theoretical halting problem."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Bitcoin Script, Turing completeness, EVM, stack/opcodes, EOA and contract account, world state/Patricia Trie, Solidity/ABI, Gas, EIP-1559 fee fields, proxy/admin permissions, and SELFDESTRUCT terminology throughout."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the 2 + 3 opcode example, 1024 stack-depth bound, 256-bit word size, ADD cost of 3 Gas, variable SSTORE cost, Gas Limit and fee fields, and out-of-gas fee/state behavior. The article has no equations or derivations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Checked all PUSH1/ADD steps and the Mermaid world-state diagram. The localized diagram retains the same seven nodes and six edges: world state/root hash/state root, EOA and contract accounts, and storage-trie variables."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all four inline references with Japanese: Bitcoin Developer Guide and EIP-2200, EIP-1559, and EIP-6780. Destinations match."
+        }
+      },
+      "summary": "Full AI translation review against the exact Japanese source revision. Corrected the overly broad Bitcoin Script description, clarified Gas and current EIP-1559 fee behavior, and updated deployment/SELFDESTRUCT and proxy/admin caveats. No native-language sign-off is recorded.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "No deployed-page, accessibility, or rendered-diagram verification was performed."
+      ]
+    },
+    "post/web3-smart-contract-ethereum-solidity/index.id.md": {
+      "source": "post/web3-smart-contract-ethereum-solidity/index.md",
+      "sourceHash": "28e88e0754c8903d61f6a207edf3b7c43e47b8a6f49fe216206e7f5f5ae64e7f",
+      "translationHash": "40a388d542eec5566a05176f5eed70ea1937005817b3387d549e5d5e4b721cf7",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": false,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete article against Japanese: Bitcoin Script limits and Ethereum motivation; EVM and stack execution; Gas accounting and transaction bounds; account/world-state model; Solidity compile/deploy/call lifecycle; Code is Law caveats; and conclusion. Corrected the Bitcoin Script explanation to state that OP_IF-style conditionals exist, and clarified practical Gas bounds versus the theoretical halting problem."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Bitcoin Script, Turing completeness, EVM, stack/opcodes, EOA and contract account, world state/Patricia Trie, Solidity/ABI, Gas, EIP-1559 fee fields, proxy/admin permissions, and SELFDESTRUCT terminology throughout."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the 2 + 3 opcode example, 1024 stack-depth bound, 256-bit word size, ADD cost of 3 Gas, variable SSTORE cost, Gas Limit and fee fields, and out-of-gas fee/state behavior. The article has no equations or derivations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Checked all PUSH1/ADD steps and the Mermaid world-state diagram. The localized diagram retains the same seven nodes and six edges: world state/root hash/state root, EOA and contract accounts, and storage-trie variables."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all four inline references with Japanese: Bitcoin Developer Guide and EIP-2200, EIP-1559, and EIP-6780. Destinations match."
+        }
+      },
+      "summary": "Full AI translation review against the exact Japanese source revision. Corrected the overly broad Bitcoin Script description, clarified Gas and current EIP-1559 fee behavior, and updated deployment/SELFDESTRUCT and proxy/admin caveats. No native-language sign-off is recorded.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "No deployed-page, accessibility, or rendered-diagram verification was performed."
+      ]
+    },
+    "post/web3-smart-contract-ethereum-solidity/index.ko.md": {
+      "source": "post/web3-smart-contract-ethereum-solidity/index.md",
+      "sourceHash": "28e88e0754c8903d61f6a207edf3b7c43e47b8a6f49fe216206e7f5f5ae64e7f",
+      "translationHash": "0b8c967ae802e486378371fb001814d74f49df7d2e762e530612a2ee1724415b",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": false,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete article against Japanese: Bitcoin Script limits and Ethereum motivation; EVM and stack execution; Gas accounting and transaction bounds; account/world-state model; Solidity compile/deploy/call lifecycle; Code is Law caveats; and conclusion. Corrected the Bitcoin Script explanation to state that OP_IF-style conditionals exist, and clarified practical Gas bounds versus the theoretical halting problem."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Bitcoin Script, Turing completeness, EVM, stack/opcodes, EOA and contract account, world state/Patricia Trie, Solidity/ABI, Gas, EIP-1559 fee fields, proxy/admin permissions, and SELFDESTRUCT terminology throughout."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the 2 + 3 opcode example, 1024 stack-depth bound, 256-bit word size, ADD cost of 3 Gas, variable SSTORE cost, Gas Limit and fee fields, and out-of-gas fee/state behavior. The article has no equations or derivations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Checked all PUSH1/ADD steps and the Mermaid world-state diagram. The localized diagram retains the same seven nodes and six edges: world state/root hash/state root, EOA and contract accounts, and storage-trie variables."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all four inline references with Japanese: Bitcoin Developer Guide and EIP-2200, EIP-1559, and EIP-6780. Destinations match."
+        }
+      },
+      "summary": "Full AI translation review against the exact Japanese source revision. Corrected the overly broad Bitcoin Script description, clarified Gas and current EIP-1559 fee behavior, and updated deployment/SELFDESTRUCT and proxy/admin caveats. No native-language sign-off is recorded.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "No deployed-page, accessibility, or rendered-diagram verification was performed."
+      ]
+    },
+    "post/web3-smart-contract-ethereum-solidity/index.pt.md": {
+      "source": "post/web3-smart-contract-ethereum-solidity/index.md",
+      "sourceHash": "28e88e0754c8903d61f6a207edf3b7c43e47b8a6f49fe216206e7f5f5ae64e7f",
+      "translationHash": "e45ac1e34aa437c8dbc8b85b503eccf51b135bf20ed01ad8b419d7ca40efdf4c",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": false,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete article against Japanese: Bitcoin Script limits and Ethereum motivation; EVM and stack execution; Gas accounting and transaction bounds; account/world-state model; Solidity compile/deploy/call lifecycle; Code is Law caveats; and conclusion. Corrected the Bitcoin Script explanation to state that OP_IF-style conditionals exist, and clarified practical Gas bounds versus the theoretical halting problem."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Bitcoin Script, Turing completeness, EVM, stack/opcodes, EOA and contract account, world state/Patricia Trie, Solidity/ABI, Gas, EIP-1559 fee fields, proxy/admin permissions, and SELFDESTRUCT terminology throughout."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the 2 + 3 opcode example, 1024 stack-depth bound, 256-bit word size, ADD cost of 3 Gas, variable SSTORE cost, Gas Limit and fee fields, and out-of-gas fee/state behavior. The article has no equations or derivations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Checked all PUSH1/ADD steps and the Mermaid world-state diagram. The localized diagram retains the same seven nodes and six edges: world state/root hash/state root, EOA and contract accounts, and storage-trie variables."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all four inline references with Japanese: Bitcoin Developer Guide and EIP-2200, EIP-1559, and EIP-6780. Destinations match."
+        }
+      },
+      "summary": "Full AI translation review against the exact Japanese source revision. Corrected the overly broad Bitcoin Script description, clarified Gas and current EIP-1559 fee behavior, and updated deployment/SELFDESTRUCT and proxy/admin caveats. No native-language sign-off is recorded.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "No deployed-page, accessibility, or rendered-diagram verification was performed."
+      ]
+    },
+    "post/web3-smart-contract-ethereum-solidity/index.ru.md": {
+      "source": "post/web3-smart-contract-ethereum-solidity/index.md",
+      "sourceHash": "28e88e0754c8903d61f6a207edf3b7c43e47b8a6f49fe216206e7f5f5ae64e7f",
+      "translationHash": "c9ffaa87e38ed502c1b6a7ea670f8f549a5e6f6d74876287b5b3d2bf55d4647d",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": false,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete article against Japanese: Bitcoin Script limits and Ethereum motivation; EVM and stack execution; Gas accounting and transaction bounds; account/world-state model; Solidity compile/deploy/call lifecycle; Code is Law caveats; and conclusion. Corrected the Bitcoin Script explanation to state that OP_IF-style conditionals exist, and clarified practical Gas bounds versus the theoretical halting problem."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Bitcoin Script, Turing completeness, EVM, stack/opcodes, EOA and contract account, world state/Patricia Trie, Solidity/ABI, Gas, EIP-1559 fee fields, proxy/admin permissions, and SELFDESTRUCT terminology throughout."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the 2 + 3 opcode example, 1024 stack-depth bound, 256-bit word size, ADD cost of 3 Gas, variable SSTORE cost, Gas Limit and fee fields, and out-of-gas fee/state behavior. The article has no equations or derivations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Checked all PUSH1/ADD steps and the Mermaid world-state diagram. The localized diagram retains the same seven nodes and six edges: world state/root hash/state root, EOA and contract accounts, and storage-trie variables."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all four inline references with Japanese: Bitcoin Developer Guide and EIP-2200, EIP-1559, and EIP-6780. Destinations match."
+        }
+      },
+      "summary": "Full AI translation review against the exact Japanese source revision. Corrected the overly broad Bitcoin Script description, clarified Gas and current EIP-1559 fee behavior, and updated deployment/SELFDESTRUCT and proxy/admin caveats. No native-language sign-off is recorded.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "No deployed-page, accessibility, or rendered-diagram verification was performed."
+      ]
+    },
+    "post/web3-smart-contract-ethereum-solidity/index.zh-cn.md": {
+      "source": "post/web3-smart-contract-ethereum-solidity/index.md",
+      "sourceHash": "28e88e0754c8903d61f6a207edf3b7c43e47b8a6f49fe216206e7f5f5ae64e7f",
+      "translationHash": "3995710c7e3e53f57cdabf9f83e9184ef57c99dc1b1698392867498e2b3f7ca9",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": false,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete article against Japanese: Bitcoin Script limits and Ethereum motivation; EVM and stack execution; Gas accounting and transaction bounds; account/world-state model; Solidity compile/deploy/call lifecycle; Code is Law caveats; and conclusion. Corrected the Bitcoin Script explanation to state that OP_IF-style conditionals exist, and clarified practical Gas bounds versus the theoretical halting problem."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Bitcoin Script, Turing completeness, EVM, stack/opcodes, EOA and contract account, world state/Patricia Trie, Solidity/ABI, Gas, EIP-1559 fee fields, proxy/admin permissions, and SELFDESTRUCT terminology throughout."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the 2 + 3 opcode example, 1024 stack-depth bound, 256-bit word size, ADD cost of 3 Gas, variable SSTORE cost, Gas Limit and fee fields, and out-of-gas fee/state behavior. The article has no equations or derivations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Checked all PUSH1/ADD steps and the Mermaid world-state diagram. The localized diagram retains the same seven nodes and six edges: world state/root hash/state root, EOA and contract accounts, and storage-trie variables."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all four inline references with Japanese: Bitcoin Developer Guide and EIP-2200, EIP-1559, and EIP-6780. Destinations match."
+        }
+      },
+      "summary": "Full AI translation review against the exact Japanese source revision. Corrected the overly broad Bitcoin Script description, clarified Gas and current EIP-1559 fee behavior, and updated deployment/SELFDESTRUCT and proxy/admin caveats. No native-language sign-off is recorded.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "No deployed-page, accessibility, or rendered-diagram verification was performed."
+      ]
+    },
+    "post/web3-smart-contract-ethereum-solidity/index.zh-tw.md": {
+      "source": "post/web3-smart-contract-ethereum-solidity/index.md",
+      "sourceHash": "28e88e0754c8903d61f6a207edf3b7c43e47b8a6f49fe216206e7f5f5ae64e7f",
+      "translationHash": "c7fd2a76750ec98dba78367a23cfa26d1c7b8c83e328e2af0af04ea105e92d8e",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": false,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete article against Japanese: Bitcoin Script limits and Ethereum motivation; EVM and stack execution; Gas accounting and transaction bounds; account/world-state model; Solidity compile/deploy/call lifecycle; Code is Law caveats; and conclusion. Corrected the Bitcoin Script explanation to state that OP_IF-style conditionals exist, and clarified practical Gas bounds versus the theoretical halting problem."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Bitcoin Script, Turing completeness, EVM, stack/opcodes, EOA and contract account, world state/Patricia Trie, Solidity/ABI, Gas, EIP-1559 fee fields, proxy/admin permissions, and SELFDESTRUCT terminology throughout."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the 2 + 3 opcode example, 1024 stack-depth bound, 256-bit word size, ADD cost of 3 Gas, variable SSTORE cost, Gas Limit and fee fields, and out-of-gas fee/state behavior. The article has no equations or derivations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Checked all PUSH1/ADD steps and the Mermaid world-state diagram. The localized diagram retains the same seven nodes and six edges: world state/root hash/state root, EOA and contract accounts, and storage-trie variables."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all four inline references with Japanese: Bitcoin Developer Guide and EIP-2200, EIP-1559, and EIP-6780. Destinations match."
+        }
+      },
+      "summary": "Full AI translation review against the exact Japanese source revision. Corrected the overly broad Bitcoin Script description, clarified Gas and current EIP-1559 fee behavior, and updated deployment/SELFDESTRUCT and proxy/admin caveats. No native-language sign-off is recorded.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "No deployed-page, accessibility, or rendered-diagram verification was performed."
+      ]
+    }
+  }
+}
