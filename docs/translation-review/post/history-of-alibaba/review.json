@@ -1,0 +1,449 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/history-of-alibaba/index.en.md": {
+      "source": "post/history-of-alibaba/index.md",
+      "sourceHash": "5a41dda985ad0667ead5e894890a9af709d363630b633a4e38339aadcfb18c29",
+      "translationHash": "970e3dfa2a8891c689bf8c04ef5c3bce55fc340166713b199018412d7a8cf971",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full English edition with the Japanese source across the introduction and all nine sections. Removed claims and details absent from the source and restored its stated account of Taobao, Alipay, Tmall, Alibaba Cloud, Singles’ Day, New Retail, Cainiao, and the 2020–2023 challenges."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked B2B/C2C/B2C, escrow, listing and transaction fees, New Retail, logistics/data platform, and consistent names for Alibaba.com, Taobao, Alipay, Tmall, Alibaba Cloud, Freshippo, Cainiao, Lazada, Trendyol, and AliExpress."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The source and English edition contain no mathematical formulas or quantitative derivations requiring a mathematics check. Dates and amounts stated in prose were compared as translation content."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code is present. Compared the Mermaid escrow flow labels and direction with the Japanese source by static inspection; no execution or browser rendering was performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the internal transaction reference link /p/rdbms-transaction-acid-isolation-level-lock/ against the Japanese source and retained it. Live-site availability was not verified."
+        }
+      },
+      "summary": "Completed full-scope AI translation comparison of the English edition against the recorded Japanese source revision. Corrected added or altered claims, checked the Mermaid diagram and internal link, and rendered the bundle with Hugo.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native English-speaking editor has not signed off.",
+        "This is a translation-fidelity review, not an independent fact check of historical, financial, or regulatory claims.",
+        "The Mermaid diagram was checked in source but not visually rendered; no accessibility or screen-reader review was performed.",
+        "Publication and post-publication verification have not been established."
+      ]
+    },
+    "post/history-of-alibaba/index.fr.md": {
+      "source": "post/history-of-alibaba/index.md",
+      "sourceHash": "5a41dda985ad0667ead5e894890a9af709d363630b633a4e38339aadcfb18c29",
+      "translationHash": "a5d4dc25008514fff2f8286054fce3a8ec1ed737c75a376de185f106038c74ad",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete French edition with the Japanese source across the introduction and all nine sections. Removed unsupported or altered claims and aligned the B2B/C2C history, Alipay, Tmall, cloud, Double 11, New Retail, international expansion, and restructuring account with the source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked B2B/C2C/B2C, paiement sous séquestre, frais de mise en vente et de transaction, New Retail, plateforme logistique, and consistent product/company names."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "Neither the Japanese source nor French edition contains a mathematical formula or derivation. Dates and amounts in prose were compared as part of meaning."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code is present. Compared the Mermaid escrow-flow labels and directions with the source using static inspection; no execution or browser rendering was performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked and retained the internal transaction reference /p/rdbms-transaction-acid-isolation-level-lock/ from the Japanese source. Live-site availability was not verified."
+        }
+      },
+      "summary": "Completed full-scope AI translation comparison of the French edition against the recorded Japanese source revision. Corrected added/altered claims, checked the escrow diagram and internal link, and confirmed a targeted Hugo render.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native French-speaking editor has not signed off.",
+        "This checks translation fidelity, not independent factual accuracy of historical, commercial, or regulatory claims.",
+        "The Mermaid diagram was checked in source but not visually rendered; accessibility and screen-reader behavior were not reviewed.",
+        "Publication and post-publication verification have not been established."
+      ]
+    },
+    "post/history-of-alibaba/index.de.md": {
+      "source": "post/history-of-alibaba/index.md",
+      "sourceHash": "5a41dda985ad0667ead5e894890a9af709d363630b633a4e38339aadcfb18c29",
+      "translationHash": "750b7460a1a72a23883a28ed568b90d637b7681b15a6d9f082d6dcc7561d7a32",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all nine German sections and the introduction with the Japanese source. Removed unsupported additions and aligned the account of the founding, Taobao, Alipay, Tmall, cloud, Double 11, New Retail, globalization, and restructuring with the source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked B2B/C2C/B2C, Treuhandverfahren, Angebots- und Transaktionsgebühren, New Retail, logistics and product/company naming."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "There are no equations or mathematical derivations in either the Japanese source or the German translation. Dates and amounts were checked as prose meaning."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code is present. Compared the Mermaid escrow diagram labels and directions with the source by static inspection; it was not browser-rendered and no code was executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked and retained the internal reference /p/rdbms-transaction-acid-isolation-level-lock/ from the Japanese source. Live-site availability was not verified."
+        }
+      },
+      "summary": "Completed full-scope AI comparison of the German edition against the recorded Japanese source revision. Checked the nine sections, escrow diagram, and internal link, and confirmed targeted Hugo rendering.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native German-speaking editor has not signed off.",
+        "This review compares translation with the Japanese source; it does not independently verify historical, commercial, or regulatory facts.",
+        "The Mermaid diagram was checked in source but not visually rendered; accessibility and screen-reader behavior were not reviewed.",
+        "Public publication and post-publication verification have not been established."
+      ]
+    },
+    "post/history-of-alibaba/index.es.md": {
+      "source": "post/history-of-alibaba/index.md",
+      "sourceHash": "5a41dda985ad0667ead5e894890a9af709d363630b633a4e38339aadcfb18c29",
+      "translationHash": "f974e1fd679dea9c705604dadfe48cd6a9067d5d17b66c335d5237b4437c657e",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Spanish edition with the Japanese source across the introduction and all nine sections. Removed unsupported claims and aligned the timeline and descriptions of Taobao, Alipay, Tmall, Alibaba Cloud, Double 11, New Retail, Cainiao, international expansion, and restructuring."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked B2B/C2C/B2C, depósito en garantía, tarifas de publicación y transacción, New Retail, plataforma logística, and consistent product and company names."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "Neither source nor translation includes formulas or mathematical derivations. Dates and amounts in prose were checked during meaning comparison."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code is present. Compared the Mermaid escrow diagram labels and flow with the Japanese source by static inspection; it was not browser-rendered and no code was executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked and retained the source internal transaction link /p/rdbms-transaction-acid-isolation-level-lock/. Live-site availability was not verified."
+        }
+      },
+      "summary": "Completed full-scope AI translation comparison of the Spanish edition with the recorded Japanese source revision. Checked nine sections, escrow diagram, and internal link; targeted Hugo rendering succeeded.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native Spanish-speaking editor has not signed off.",
+        "This review checks translation fidelity rather than independent factual accuracy of historical, commercial, or regulatory claims.",
+        "The Mermaid diagram was checked in source but not visually rendered; accessibility and screen-reader behavior were not reviewed.",
+        "Publication and post-publication verification have not been established."
+      ]
+    },
+    "post/history-of-alibaba/index.pt.md": {
+      "source": "post/history-of-alibaba/index.md",
+      "sourceHash": "5a41dda985ad0667ead5e894890a9af709d363630b633a4e38339aadcfb18c29",
+      "translationHash": "2ddbadf0497ecab4d83903966640f5cc97f5403cde0ba605a3f5a3a24f441629",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Portuguese edition with the Japanese source across the introduction and all nine sections. Aligned the account of Alibaba.com, Taobao, Alipay, Tmall, Alibaba Cloud, Double 11, New Retail, Cainiao, global expansion, and restructuring with source meaning and scope."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked B2B/C2C/B2C, custódia, taxas de anúncio/transação, New Retail, logística, and consistent company and product names."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "Neither source nor translation contains mathematical formulas or derivations. Prose dates and figures were compared as part of the meaning check."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code is present. Compared the Mermaid escrow-flow labels and directions with the Japanese source by static inspection; it was not browser-rendered and no code was executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Retained and checked the source internal transaction reference /p/rdbms-transaction-acid-isolation-level-lock/. Live destination availability was not verified."
+        }
+      },
+      "summary": "Completed full-scope AI comparison of the Portuguese translation with the recorded Japanese source revision. Checked nine sections, the escrow diagram, and internal link; targeted Hugo rendering succeeded.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native Portuguese-speaking editor has not signed off.",
+        "This is a translation-fidelity check, not an independent verification of historical, commercial, or regulatory claims.",
+        "The Mermaid diagram was checked in source but not visually rendered; accessibility and screen-reader behavior were not reviewed.",
+        "Publication and post-publication verification have not been established."
+      ]
+    },
+    "post/history-of-alibaba/index.hi.md": {
+      "source": "post/history-of-alibaba/index.md",
+      "sourceHash": "5a41dda985ad0667ead5e894890a9af709d363630b633a4e38339aadcfb18c29",
+      "translationHash": "4411f96cd4a5419bfd174e1fcdd673eddc4998155e15c15cd0fbf58368e8ab24",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Hindi edition against the Japanese source across the introduction and all nine sections. Aligned the founding, Taobao, Alipay, Tmall, cloud, Double 11, New Retail, Cainiao, globalization, and restructuring details with source meaning and scope."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked B2B/C2C/B2C, एस्क्रो, listing/transaction fees, New Retail, logistics, and consistent company and product names."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "Neither source nor translation contains mathematical formulas or derivations. Dates and amounts in prose were compared as part of the meaning review."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code is present. Compared the Mermaid escrow diagram labels and direction with the Japanese source using static inspection; no execution or browser rendering was performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Retained and checked the source internal transaction link /p/rdbms-transaction-acid-isolation-level-lock/. Live-site availability was not verified."
+        }
+      },
+      "summary": "Completed full-scope AI comparison of the Hindi translation against the recorded Japanese source revision. Checked all nine sections, the escrow diagram, and the internal link; targeted Hugo rendering succeeded.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native Hindi-speaking editor has not signed off.",
+        "This is a translation-fidelity review, not an independent fact check of historical, commercial, or regulatory claims.",
+        "The Mermaid diagram was inspected in source but not browser-rendered; accessibility and screen-reader behavior were not reviewed.",
+        "Publication and post-publication verification have not been established."
+      ]
+    },
+    "post/history-of-alibaba/index.id.md": {
+      "source": "post/history-of-alibaba/index.md",
+      "sourceHash": "5a41dda985ad0667ead5e894890a9af709d363630b633a4e38339aadcfb18c29",
+      "translationHash": "b29f07baea5b00be663eeccd0b5bbf5171c232044765feb017324e27850a0cad",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Indonesian edition with the Japanese source across the introduction and all nine sections. Aligned the history and details of Alibaba.com, Taobao, Alipay, Tmall, Alibaba Cloud, Double 11, New Retail, Cainiao, globalization, and the 2023 restructuring."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked B2B/C2C/B2C, escrow, listing and transaction fees, New Retail, logistics, and consistent company/product names."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "Neither the Japanese source nor Indonesian edition contains mathematical formulas or derivations. Dates and amounts in prose were checked as part of meaning."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code is present. Compared the Mermaid escrow-flow labels and directions with the Japanese source by static inspection; no code execution or browser rendering was performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Retained and checked the source internal transaction link /p/rdbms-transaction-acid-isolation-level-lock/. Live-site availability was not verified."
+        }
+      },
+      "summary": "Completed full-scope AI translation comparison of the Indonesian edition against the recorded Japanese source revision. Checked all nine sections, escrow diagram, and internal link; targeted Hugo rendering succeeded.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native Indonesian-speaking editor has not signed off.",
+        "This review assesses translation fidelity, not independent factual accuracy of historical, commercial, or regulatory claims.",
+        "The Mermaid diagram was checked in source but not browser-rendered; accessibility and screen-reader behavior were not reviewed.",
+        "Publication and post-publication verification have not been established."
+      ]
+    },
+    "post/history-of-alibaba/index.ko.md": {
+      "source": "post/history-of-alibaba/index.md",
+      "sourceHash": "5a41dda985ad0667ead5e894890a9af709d363630b633a4e38339aadcfb18c29",
+      "translationHash": "59a7b9c91ae032332683c8b7f193c69e93aa3d8ba9d180f86d3c65b44651ea57",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all nine Korean sections and the introduction with the Japanese source. Aligned the account of the founding, Taobao, Alipay, Tmall, cloud, Double 11, New Retail, Cainiao, globalization, and restructuring with source scope and meaning."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked B2B/C2C/B2C, escrow, listing and transaction fees, New Retail, logistics, and consistent product/company names."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "Neither the Japanese source nor Korean edition contains mathematical formulas or derivations. Prose figures and dates were checked as part of the meaning review."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code is present. Compared the Mermaid escrow flow labels and directions with the source by static inspection; no execution or browser rendering was performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Retained and checked the source internal transaction link /p/rdbms-transaction-acid-isolation-level-lock/. Live destination availability was not verified."
+        }
+      },
+      "summary": "Completed full-scope AI comparison of the Korean edition with the recorded Japanese source revision. Checked nine sections, the escrow diagram, and the internal link; targeted Hugo rendering succeeded.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native Korean-speaking editor has not signed off.",
+        "This is translation-fidelity review, not independent verification of historical, commercial, or regulatory claims.",
+        "The Mermaid diagram was checked in source but not browser-rendered; accessibility and screen-reader behavior were not reviewed.",
+        "Publication and post-publication verification have not been established."
+      ]
+    },
+    "post/history-of-alibaba/index.ru.md": {
+      "source": "post/history-of-alibaba/index.md",
+      "sourceHash": "5a41dda985ad0667ead5e894890a9af709d363630b633a4e38339aadcfb18c29",
+      "translationHash": "46ed81364b543b0cbc82d0aa44a03ca3c4ded4a5fa89ae2b06be6aa6c955527c",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Russian edition with the Japanese source across the introduction and all nine sections. Aligned the founding and account of Taobao, Alipay, Tmall, cloud, Double 11, New Retail, globalization, and restructuring with the source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked B2B/C2C/B2C, эскроу, listing and transaction fees, New Retail, logistics, and consistent company/product names."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The source and Russian edition contain no mathematical formulas or derivations. Dates and figures in prose were checked as part of the meaning review."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code is present. Compared the Mermaid escrow flow labels and directions with the Japanese source through static inspection; no code execution or browser rendering was performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Retained and checked the source internal transaction link /p/rdbms-transaction-acid-isolation-level-lock/. Live destination availability was not verified."
+        }
+      },
+      "summary": "Completed full-scope AI comparison of the Russian edition with the recorded Japanese source revision. Checked all sections, escrow diagram, and internal link; targeted Hugo rendering succeeded.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native Russian-speaking editor has not signed off.",
+        "This is translation-fidelity review, not independent verification of historical, commercial, or regulatory claims.",
+        "The Mermaid diagram was checked in source but not browser-rendered; accessibility and screen-reader behavior were not reviewed.",
+        "Publication and post-publication verification have not been established."
+      ]
+    },
+    "post/history-of-alibaba/index.ar.md": {
+      "source": "post/history-of-alibaba/index.md",
+      "sourceHash": "5a41dda985ad0667ead5e894890a9af709d363630b633a4e38339aadcfb18c29",
+      "translationHash": "cee7e5c1d9814208942bad80fe1f3992abc5d3865fc6f3881d5ffcd32d1beeda",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Arabic edition with the Japanese source across the introduction and all nine sections. Aligned the company history, Taobao, Alipay, Tmall, cloud, Double 11, New Retail, Cainiao, globalization, and restructuring descriptions with source meaning and scope."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked B2B/C2C/B2C, escrow/third-party holding, listing and transaction fees, New Retail, logistics, and consistent product and company names."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "Neither source nor Arabic edition contains mathematical formulas or derivations. Dates and amounts in prose were checked during meaning comparison."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code is present. Compared the Mermaid escrow-flow labels and directions with the Japanese source through static inspection; no execution or browser rendering was performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Retained and checked the source internal transaction reference /p/rdbms-transaction-acid-isolation-level-lock/. Live-site availability was not verified."
+        }
+      },
+      "summary": "Completed full-scope AI translation comparison of the Arabic edition with the recorded Japanese source revision. Checked all nine sections, the escrow diagram, and internal link; targeted Hugo rendering succeeded.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native Arabic-speaking editor has not signed off.",
+        "This is a translation-fidelity check, not an independent factual review of historical, commercial, or regulatory claims.",
+        "The Mermaid diagram was checked in source but not browser-rendered; no accessibility or screen-reader review was performed.",
+        "Publication and post-publication verification have not been established."
+      ]
+    },
+    "post/history-of-alibaba/index.zh-cn.md": {
+      "source": "post/history-of-alibaba/index.md",
+      "sourceHash": "5a41dda985ad0667ead5e894890a9af709d363630b633a4e38339aadcfb18c29",
+      "translationHash": "68a919e7907f639a2c86ded1b9505313df3bbaaf8c9d7e0d0462c8d3b562ef04",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Simplified Chinese edition with the Japanese source across the introduction and all nine sections. Aligned the founding, Taobao, Alipay, Tmall, Alibaba Cloud, Double 11, New Retail, Cainiao, international expansion, and restructuring account with the source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked B2B/C2C/B2C, escrow, listing and transaction fees, New Retail, logistics, and product/company names in Simplified Chinese."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "Neither source nor translation includes mathematical formulas or derivations. Prose dates and amounts were compared as part of meaning."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code is present. Compared the Mermaid escrow-flow labels and directions against the Japanese source through static inspection; no browser rendering or code execution was performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Retained and checked the Japanese source internal transaction reference /p/rdbms-transaction-acid-isolation-level-lock/. Live-site availability was not verified."
+        }
+      },
+      "summary": "Completed full-scope AI comparison of the Simplified Chinese edition against the recorded Japanese source revision. Checked nine sections, the escrow diagram, and internal link; targeted Hugo rendering succeeded.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native Simplified Chinese editor has not signed off.",
+        "This assesses translation fidelity, not independent accuracy of historical, commercial, or regulatory facts.",
+        "The Mermaid diagram was checked in source, not browser-rendered; accessibility and screen-reader behavior were not reviewed.",
+        "Publication and post-publication verification have not been established."
+      ]
+    },
+    "post/history-of-alibaba/index.zh-tw.md": {
+      "source": "post/history-of-alibaba/index.md",
+      "sourceHash": "5a41dda985ad0667ead5e894890a9af709d363630b633a4e38339aadcfb18c29",
+      "translationHash": "ff8118eb4111e112bd47147ed70ffcb7ee3b32b86b9da9dae9dd1fc315d5de0d",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Traditional Chinese edition against the Japanese source across the introduction and all nine sections. Aligned the founding, Taobao, Alipay, Tmall, cloud, Double 11, New Retail, Cainiao, globalization, and restructuring account with the source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked B2B/C2C/B2C, escrow, listing and transaction fees, New Retail, logistics, and consistent Traditional Chinese product/company names."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "Neither source nor translation contains mathematical formulas or derivations. Dates and amounts were compared as prose meaning."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code is present. Compared the Mermaid escrow flow labels and directions with the Japanese source by static inspection; no execution or browser rendering was performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Retained and checked the source internal transaction reference /p/rdbms-transaction-acid-isolation-level-lock/. Live-site availability was not verified."
+        }
+      },
+      "summary": "Completed full-scope AI comparison of the Traditional Chinese edition with the recorded Japanese source revision. Checked nine sections, the escrow diagram, and internal link; targeted Hugo rendering succeeded.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native Traditional Chinese editor has not signed off.",
+        "This is a translation-fidelity review and does not independently verify historical, commercial, or regulatory claims.",
+        "The Mermaid diagram was inspected in source but not visually rendered; accessibility and screen-reader behavior were not reviewed.",
+        "Publication and post-publication verification have not been established."
+      ]
+    }
+  }
+}

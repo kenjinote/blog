@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "article": "post/history-of-alibaba",
+  "updatedAt": "2026-12-22",
+  "reviewer": "Codex (AI)",
+  "status": "all_existing_translations_reviewed_pending_site_checks",
+  "source": {
+    "file": "post/history-of-alibaba/index.md",
+    "hash": "5a41dda985ad0667ead5e894890a9af709d363630b633a4e38339aadcfb18c29"
+  },
+  "translationInventory": {
+    "existingLocales": [
+      "ar",
+      "de",
+      "en",
+      "es",
+      "fr",
+      "hi",
+      "id",
+      "ko",
+      "pt",
+      "ru",
+      "zh-cn",
+      "zh-tw"
+    ],
+    "missingLocales": [
+      "th"
+    ],
+    "checkedAgainstBundle": "content/post/history-of-alibaba"
+  },
+  "completedScope": "Compared all twelve available translations with the current Japanese source across the full article, including all sections, the Mermaid timeline, terminology, and the cited link. Verified translation hashes and evidence for every locale.",
+  "remaining": [
+    "No independent native-language editor or specialist has signed off.",
+    "The translation review did not independently fact-check all historical, financial, or regulatory claims.",
+    "Rendered-page, accessibility, full-site integration, publication, and post-publication checks remain pending."
+  ]
+}

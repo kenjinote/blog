@@ -1,6 +1,6 @@
 ---
-title: "Historia de Alibaba: La revolución del comercio electrónico en China y su ecosistema digital"
-description: "Cómo Jack Ma revolucionó el comercio minorista, los pagos digitales y la computación en la nube en China, forjando uno de los mayores imperios tecnológicos del mundo."
+title: "Historia de Alibaba: la revolución del comercio electrónico chino y su ecosistema digital"
+description: "Cómo Jack Ma transformó el comercio y los pagos en China y construyó un vasto ecosistema digital."
 slug: "history-of-alibaba"
 date: "2026-09-23T01:00:00+09:00"
 image: "eyecatch.jpg"
@@ -15,86 +15,88 @@ tags:
     - "alipay"
 ---
 
-Al analizar la economía digital moderna, resulta imposible pasar por alto la colosal influencia del gigante tecnológico chino Alibaba Group. Hoy en día, cientos de millones de usuarios compran con un simple toque en la pantalla de su teléfono inteligente y realizan transacciones en cuestión de segundos. Sin embargo, en China, la infraestructura esencial que transformó esta comodidad en una realidad cotidiana fue construida desde cero por Alibaba. ¿Cómo logró Jack Ma (Ma Yun), un antiguo profesor de inglés, transformar el comercio minorista y las finanzas del país para forjar uno de los mayores ecosistemas digitales del planeta? Este artículo profundiza en la fascinante historia de Alibaba y en las decisiones estratégicas que marcaron cada uno de sus puntos de inflexión.
+Es imposible hablar de la economía digital moderna sin considerar a Alibaba Group (阿里巴巴集団), el gran grupo tecnológico chino. Hoy podemos pedir todo tipo de productos con un teléfono inteligente y pagar al instante. En China, Alibaba construyó desde cero la infraestructura que hizo cotidiana esa posibilidad. Este artículo repasa cómo Jack Ma (Ma Yun), antiguo profesor de inglés, transformó el comercio y los pagos en China y creó un vasto ecosistema digital, además de las decisiones estratégicas que marcaron los principales puntos de inflexión de la empresa.
 
-## 1. El origen: Fundación en un apartamento de Hangzhou (1999)
+## 1. Los orígenes: fundación en un apartamento de Hangzhou (1999)
 
-La trayectoria de Alibaba comenzó en 1999 en el modesto apartamento de Jack Ma en Hangzhou, provincia de Zhejiang. Ma ya había fundado con anterioridad "China Pages", uno de los primeros directorios en línea del país, pero la penetración de internet en la China de aquella época era prácticamente insignificante y muchas iniciativas pioneras terminaron en fracaso.
+La historia de Alibaba comenzó en 1999 en un apartamento de Jack Ma, en Hangzhou, provincia de Zhejiang, China. Ma ya tenía experiencia emprendedora, como el lanzamiento de un directorio de Internet llamado China Pages. En aquel momento, Internet aún estaba poco extendido en China y muchos de sus intentos habían fracasado.
 
-No obstante, Ma creía con firmeza en el poder disruptivo de internet para interconectar los mercados mundiales. En 1999, reunió a 18 amigos y colegas (el legendario equipo de los 18 fundadores) en su apartamento y les expuso una visión ambiciosa: crear una plataforma digital que conectara a los pequeños y medianos fabricantes chinos con compradores internacionales. Aunque China emergía a pasos agigantados como la "fábrica del mundo", millones de pequeñas fábricas carecían de canales directos para acceder a compradores extranjeros.
+Aun así, creía firmemente en la capacidad de Internet para conectar el mundo. En 1999 reunió en su apartamento a 18 colegas, entre ellos sus cofundadores, y les presentó una nueva visión: crear una plataforma que conectara a las pequeñas y medianas empresas chinas con los mercados mundiales. China crecía rápidamente como «la fábrica del mundo», pero muchos fabricantes pequeños y medianos no tenían una vía directa para llegar a compradores extranjeros.
 
-Así nació "Alibaba.com", una plataforma B2B (empresa a empresa) orientada al comercio exterior. Al facilitar a empresas internacionales el aprovisionamiento de productos al por mayor directamente desde proveedores chinos, Alibaba experimentó un crecimiento vertiginoso. El crucial respaldo financiero temprano de Goldman Sachs y SoftBank (encabezado por Masayoshi Son) proporcionó el combustible necesario para su expansión. En particular, la inversión de 20 millones de dólares de SoftBank en el año 2000 se convertiría con el tiempo en una de las operaciones de capital de riesgo más exitosas y rentables de la historia.
+Así nació Alibaba.com, un sitio de intermediación B2B (entre empresas). Como plataforma que permitía a empresas extranjeras comprar productos al por mayor a proveedores chinos, Alibaba creció rápidamente. Las primeras inversiones de Goldman Sachs y SoftBank, dirigido por Masayoshi Son, impulsaron su crecimiento. En particular, la inversión de 20 millones de dólares de SoftBank acabaría considerándose una de las operaciones más exitosas de la historia de la inversión tecnológica.
 
-## 2. El nacimiento de Taobao y la épica batalla contra eBay (2003)
+## 2. El nacimiento de Taobao y su batalla con eBay (2003)
 
-Mientras consolidaba su liderazgo en el segmento B2B, Alibaba se topó con un reto existencial en 2003. eBay, el coloso indiscutible de las subastas en línea a escala global, adquirió la compañía china EachNet e ingresó agresivamente con enormes recursos de capital en el mercado C2C (consumidor a consumidor) del país.
+Mientras Alibaba consolidaba su posición en el mercado B2B, en 2003 se produjo un importante punto de inflexión. eBay, entonces el mayor sitio de subastas del mundo, compró EachNet (易趣), en China, y entró de lleno en el mercado chino C2C (entre consumidores).
 
-Jack Ma advirtió que si eBay lograba monopolizar el comercio minorista de consumidores, tarde o temprano amenazaría el núcleo del negocio B2B de Alibaba. Por ello, la compañía organizó en secreto un equipo especial en el apartamento original de Ma para diseñar su propia plataforma C2C: "Taobao" (que en chino significa "buscar tesoros").
+Jack Ma pensó que, si eBay dominaba el mercado C2C, tarde o temprano también amenazaría el negocio B2B de Alibaba. Por eso, la empresa formó en secreto un equipo de proyecto y desarrolló su propia plataforma C2C, Taobao (淘宝網). En chino, «Taobao» significa «buscar tesoros».
 
-Frente a eBay, Taobao desplegó una estrategia radical y demoledora: la gratuidad absoluta en las comisiones de publicación y transacción durante un mínimo de tres años. Mientras que eBay cobraba tarifas por cada operación realizada, Taobao permitió que los pequeños comerciantes vendieran sin coste alguno. Además, Taobao diseñó su plataforma adaptándose a la psicología del consumidor local, con una interfaz visualmente rica y la incorporación de "Aliwangwang", una herramienta de mensajería instantánea que permitía a compradores y vendedores chatear, regatear y construir relaciones de confianza en tiempo real.
+La estrategia de Taobao frente a eBay fue sencilla y radical: eliminar por completo las tarifas de publicación y de transacción. eBay cobraba comisiones por las operaciones realizadas en su plataforma, mientras que Taobao prometió ofrecer el servicio gratis durante al menos tres años. Además, adaptó el diseño del sitio a los gustos de los consumidores chinos, con una presentación animada y abundante información, e incorporó Aliwangwang (阿里旺旺), una función de mensajería instantánea para que compradores y vendedores negociaran directamente por chat.
 
-eBay, en cambio, intentó estandarizar a los usuarios chinos en su plataforma global unificada, sufriendo graves problemas de adaptación y una lentitud exasperante en el servicio. La gratuidad y la profunda localización hicieron que Taobao conquistara rápidamente la cuota de mercado. Hacia 2006, eBay se vio obligada a retirarse de facto del mercado C2C chino, consagrando a Alibaba como el soberano indiscutible del comercio electrónico en el país.
+En cambio, eBay intentó integrar a los usuarios chinos en una plataforma global unificada, lo que dificultó la adaptación local y ralentizó el sistema. Al final, la gratuidad y una localización profunda ayudaron a Taobao a arrebatarle cuota de mercado a eBay. En 2006, eBay se vio prácticamente obligado a retirarse del mercado C2C chino.
 
-## 3. La innovación de Alipay: El fideicomiso que creó la confianza (2004)
+## 3. Alipay: crear confianza mediante pagos en depósito (2004)
 
-Con la expansión astronómica de Taobao, Alibaba chocó contra una barrera estructural propia del mercado chino de la época: la desconfianza generalizada.
+Con el rápido crecimiento de Taobao, Alibaba se topó con un gran obstáculo propio del mercado chino: la falta de confianza.
 
-A principios de la década de 2000, la penetración de las tarjetas de crédito en China era prácticamente nula. Los consumidores desconfiaban de pagar por adelantado por temor a no recibir nunca los productos, mientras que los vendedores temían enviar mercancías sin haber cobrado previamente. Las transferencias bancarias y los envíos contra reembolso eran procesos lentos e incapaces de soportar un comercio digital masivo.
+En aquel momento, las tarjetas de crédito estaban poco extendidas en China. Los compradores temían pagar y no recibir el producto, mientras que los vendedores desconfiaban de enviar la mercancía y no cobrar. Las transferencias bancarias y el pago contra reembolso eran habituales, pero no podían sostener el crecimiento explosivo del comercio electrónico.
 
-Para superar este obstáculo, Alibaba creó en 2004 "Alipay" (Zhifubao). Alipay implementó un ingenioso sistema de depósito en garantía (escrow):
+Alipay (支付宝), creado en 2004 para resolver esa falta de confianza, adoptó un sistema de depósito en garantía en el que un tercero retiene temporalmente el pago:
 
 ```mermaid
 flowchart LR
-    Buyer["Comprador (Buyer)"] -->|Paga el pedido| Alipay["Alipay (Fideicomiso / Escrow)"]
-    Alipay -->|Notifica pago asegurado| Seller["Vendedor (Seller)"]
-    Seller -->|Envía la mercancía| Goods["Mercancía (Goods)"]
-    Goods -->|Recibe y revisa el producto| Buyer
-    Buyer -->|Confirma conformidad| Release["Autorización de pago (Release)"]
-    Release -->|Transfiere los fondos| Seller
+    Buyer["Comprador"] -->|Paga el importe| Alipay["Alipay (depósito)"]
+    Alipay -->|Notifica el pago| Seller["Vendedor"]
+    Seller -->|Envía el producto| Goods["Producto"]
+    Goods -->|Recepción y comprobación| Buyer
+    Buyer -->|Confirma la recepción y autoriza el pago| Release["Autorización de pago"]
+    Release -->|Transfiere el importe| Seller
 ```
 
-Mediante este esquema, el dinero abonado por el comprador quedaba retenido de forma segura en Alipay. Los fondos solo se transferían a la cuenta del vendedor una vez que el comprador confirmaba la recepción satisfactoria de la mercancía. Este mecanismo eliminó por completo el riesgo de fraude, permitiendo que perfectos desconocidos hicieran negocios con total tranquilidad en internet.
+Como muestra el diagrama, Alipay retiene temporalmente el dinero que paga el comprador. Solo después de que este recibe y comprueba el producto, Alipay transfiere el importe al vendedor. Este mecanismo innovador permitió que personas desconocidas comerciaran con confianza.
 
-Posteriormente, Alipay trascendió el comercio electrónico para incorporar el pago de suministros públicos, pagos móviles mediante códigos QR, fondos monetarios de inversión (Yu'e Bao) y sistemas de puntuación crediticia (Zhima Credit). Esta plataforma, segregada más tarde bajo el nombre de "Ant Group", fue el principal motor que impulsó a China a convertirse en la sociedad sin efectivo más avanzada del mundo.
+Alipay amplió sus funciones más allá de los pagos de Taobao: incorporó el pago de servicios públicos, pagos con códigos QR en tiendas físicas, gestión patrimonial (Yu'e Bao) y puntuaciones de crédito (Zhima Credit). Esta plataforma de pagos, que más tarde se independizó como Ant Group, se convirtió en una fuerza importante para impulsar rápidamente a China hacia una sociedad sin efectivo.
 
-## 4. Creación de Tmall y salto cualitativo al B2C (2008)
+## 4. La creación de Tmall y la expansión al B2C (2008)
 
-Aunque Taobao cosechó un éxito rotundo, su naturaleza abierta de C2C acarreaba inevitablemente la proliferación de imitaciones y artículos de calidad dispar. A medida que el poder adquisitivo de los consumidores chinos aumentaba, creció la demanda de productos auténticos y de primeras marcas. En respuesta, Alibaba presentó en 2008 "Taobao Mall", bautizado poco después como "Tmall" (Tianmao).
+El éxito de Taobao convirtió a Alibaba en la mayor plataforma de comercio electrónico de China, pero su modelo C2C también facilitaba la circulación de falsificaciones y productos de baja calidad. A medida que aumentaron los ingresos de los consumidores chinos y la demanda de productos auténticos y marcas de calidad, Alibaba lanzó Taobao Mall en 2008, posteriormente llamado Tmall (天猫).
 
-Tmall se diseñó como un mercado B2C (empresa a consumidor) con estrictos requisitos de admisión, abierto únicamente a marcas consagradas y distribuidores oficiales certificados. Esto brindó a los compradores la garantía de adquirir productos 100% genuinos. Hoy en día, gigantes multinacionales como Apple, Nike o Uniqlo disponen de sus principales tiendas insignia en Tmall, convirtiéndolo en un canal de distribución insustituible para el mercado chino.
+Tmall es una plataforma B2C (de empresa a consumidor) donde solo pueden abrir tiendas las marcas y los distribuidores autorizados que superan una revisión estricta. Así, los consumidores pueden comprar con confianza marcas conocidas, nacionales e internacionales, sin preocuparse por falsificaciones. Hoy, muchas marcas globales, como Uniqlo, Apple y Nike, tienen tiendas insignia en Tmall, que se ha convertido en un canal de venta imprescindible en China.
 
-## 5. El despegue de Alibaba Cloud y la inversión en infraestructura (2009)
+## 5. El nacimiento de Alibaba Cloud y la inversión en infraestructura (2009)
 
-Ante el crecimiento exponencial de las transacciones, Alibaba se enfrentó a un cuello de botella informático decisivo: la capacidad de cálculo y escalabilidad de las bases de datos. Consciente de los costes astronómicos y las restricciones técnicas de depender del hardware tradicional de empresas occidentales (IBM, Oracle, EMC), Alibaba fundó en 2009 su propia división de computación en la nube: "Alibaba Cloud" (Aliyun).
+A medida que el tráfico de las plataformas de comercio electrónico de Alibaba aumentaba de forma explosiva, la empresa necesitó una enorme capacidad de cómputo. Al reconocer los límites y el coste de depender de los servidores y las bases de datos de otras empresas, Alibaba puso en marcha en 2009 su propio negocio de computación en la nube, Alibaba Cloud (阿里雲).
 
-En aquel entonces reinaba un gran escepticismo sobre la viabilidad del cloud computing en China, pero Jack Ma y el arquitecto jefe de tecnología, Wang Jian, estaban convencidos de que los datos y la computación serían el auténtico petróleo del siglo XXI. Forjada en el fuego de soportar el colosal tráfico de la propia Alibaba, la plataforma Apsara de Alibaba Cloud se abrió más tarde a empresas privadas y organismos públicos, convirtiéndose en el primer proveedor de la nube de China y uno de los mayores del mundo.
+En aquel momento, muchas personas en China dudaban del futuro de la computación en la nube, pero Jack Ma y la dirección de Alibaba estaban convencidos de que los datos eran el petróleo de los negocios del futuro. Alibaba Cloud se fortaleció para procesar el enorme tráfico de la propia empresa. Más tarde se ofreció a otras compañías y organismos públicos, y llegó a ser el mayor proveedor de servicios en la nube de China y uno de los principales del mundo.
 
-## 6. El "Día de los Solteros (Doble 11)": El mayor festival de compras del mundo (2009 - presente)
+## 6. El Día de los Solteros (Double 11): creación del mayor festival de compras del mundo (desde 2009)
 
-El ejemplo más elocuente del poder tecnológico y comercial de Alibaba es la celebración anual del "Día de los Solteros" (Doble 11 / 11.11) cada 11 de noviembre.
+La promoción del Día de los Solteros (Double 11 / 双11), que se celebra cada 11 de noviembre, simboliza la capacidad de marketing y la destreza tecnológica de Alibaba.
 
-Originalmente, el 11 de noviembre era una fecha informal festejada con tono festivo por jóvenes universitarios chinos como el "Día de los Solteros" (Guanggun Jie). Daniel Zhang, entonces responsable de Tmall y más tarde presidente ejecutivo de Alibaba, reinventó la fecha bajo la premisa de "recompensarse a uno mismo mediante las compras".
+Originalmente, el 11 de noviembre era una celebración informal que los jóvenes chinos festejaban medio en broma como «Guanggun Jie» (Día de los Solteros). Daniel Zhang (Zhang Yong), entonces responsable de Tmall y más tarde director ejecutivo de Alibaba y sucesor de Jack Ma, convirtió la fecha en un gran evento de descuentos: un día para que las personas solteras se regalaran algo.
 
-La primera edición de 2009 contó con apenas 27 marcas participantes; sin embargo, con los años la cita creció hasta cifras astronómicas de miles de millones de dólares en volumen de ventas, eclipsando sobradamente las cifras combinadas del Black Friday y el Cyber Monday de Estados Unidos. La solvencia de Alibaba Cloud para gestionar sin caídas cientos de miles de pedidos concurrentes por segundo constituye una demostración incontestable de la robustez tecnológica de su ecosistema.
+En la primera edición de 2009 participaron pocas marcas y las ventas apenas alcanzaron unos cientos de millones de yenes. Sin embargo, el evento creció enormemente año tras año. Hoy registra ventas de billones de yenes pocos minutos después de comenzar y se ha convertido en el mayor festival de compras del mundo, mucho más grande que la suma del Black Friday y el Cyber Monday de Estados Unidos. La capacidad de Alibaba Cloud para procesar sin caídas cientos de miles de [transacciones](/p/rdbms-transaction-acid-isolation-level-lock/) por segundo demuestra la solidez del ecosistema de Alibaba.
 
-## 7. El "Nuevo Comercio Minorista (New Retail)" y la integración total (2016 - presente)
+## 7. La propuesta de «New Retail» y la construcción de un ecosistema completo (desde 2016)
 
-En 2016, Jack Ma sentenció: "La era del comercio electrónico puro pronto tocará a su fin; el futuro pertenece al 'Nuevo Comercio Minorista' (New Retail), la fusión total entre plataformas online, tiendas físicas, logística avanzada y analítica de datos en tiempo real".
+En 2016, Jack Ma afirmó que «la era del comercio electrónico puro ha terminado» y que llegaba la era del «New Retail», en la que se integrarían plenamente las operaciones en línea y fuera de línea, la logística y los datos.
 
-El modelo insigne de esta filosofía es "Freshippo" (Hema Xiansheng), la cadena de supermercados inteligentes de Alibaba. En Freshippo, cada establecimiento opera simultáneamente como tienda de alimentación gourmet, restaurante de marisco fresco y centro logístico automatizado de preparación de pedidos en línea. Los clientes pueden comprar presencialmente escaneando productos con la aplicación o solicitar envíos a domicilio que se entregan en tan solo 30 minutos en un radio de tres kilómetros.
+Los supermercados Freshippo (盒馬鮮生 / Hema) de Alibaba ponen en práctica este concepto. Las tiendas no son solo puntos de venta, sino también centros de preparación de pedidos en línea. Los clientes pueden ver los productos en el local, pagar con la aplicación del teléfono y llevárselos o pedir que se los entreguen en casa. El sistema logístico puede entregar los productos en tan solo 30 minutos en direcciones situadas a menos de tres kilómetros de una tienda.
 
-Esta extraordinaria capacidad logística se apoya en "Cainiao Network", la división de inteligencia logística de Alibaba. En lugar de adquirir enormes flotas de camiones o naves industriales, Cainiao despliega una plataforma digital impulsada por inteligencia artificial que coordina, optimiza e interconecta las redes de mensajería y almacenes de terceros en toda China.
+Cainiao (菜鳥網絡), la división logística de Alibaba, respalda este servicio. En lugar de poseer grandes flotas de camiones y almacenes, Cainiao conecta mediante datos y tecnología a empresas logísticas de toda China y optimiza las entregas.
 
-## 8. Globalización y nuevos retos estratégicos
+## 8. Globalización y nuevos desafíos
 
-Las ambiciones de Alibaba trascienden con creces las fronteras chinas. A través de la adquisición de plataformas punteras como Lazada en el sudeste asiático, Trendyol en Turquía y su propio canal internacional de venta minorista AliExpress, Alibaba ha buscado expandir globalmente su lema fundacional: "Hacer fácil los negocios en cualquier parte del mundo" (Make it easy to do business anywhere).
+Las ambiciones de Alibaba van más allá de China. La empresa se ha expandido activamente a los mercados mundiales mediante Lazada, en el Sudeste Asiático; Trendyol, en Turquía; y AliExpress, su mercado C2C internacional. Su misión fundacional, «Make it easy to do business anywhere» (facilitar los negocios en cualquier lugar), sigue guiando su expansión internacional.
 
-Con todo, la trayectoria reciente de Alibaba no ha estado exenta de turbulencias. Tras la salida de Jack Ma de la primera línea de gestión, el grupo afrontó un marco regulatorio más severo. A finales de 2020, las autoridades suspendieron la histórica salida a bolsa de Ant Group, a lo que siguieron importantes sanciones antimonopolio para el consorcio.
+La trayectoria de Alibaba también ha tenido dificultades. Después de que Jack Ma dejara la presidencia en 2019, la empresa entró en una nueva etapa. A finales de 2020, las autoridades chinas aplazaron a última hora la salida a bolsa de Ant Group, que iba a ser la mayor de la historia. Más tarde, Alibaba recibió una cuantiosa multa por infringir la legislación antimonopolio.
 
-Al mismo tiempo, la competencia doméstica se ha recrudecido con la fulgurante ascensión de Pinduoduo en el comercio social y de ByteDance a través del comercio electrónico en transmisiones en vivo (Douyin/TikTok). Como respuesta, Alibaba emprendió en 2023 la mayor reestructuración organizativa de su historia, dividiéndose en seis grupos de negocios independientes para ganar agilidad y reactivar su espíritu innovador.
+En los últimos años, Alibaba también ha afrontado una competencia cada vez mayor en el comercio electrónico chino por parte de empresas emergentes como Pinduoduo (拼多多) y ByteDance (字節跳動, matriz de TikTok). En respuesta, anunció una amplia reorganización en 2023 y dividió el grupo en seis unidades empresariales independientes, con el objetivo de acelerar las decisiones y permitir que cada una aspirara a cotizar por separado.
 
-## 9. Conclusión: El legado de Alibaba y el horizonte futuro
+## 9. Conclusión: el legado de Alibaba y su futuro
 
-Desde una austera vivienda de Hangzhou en 1999 hasta convertirse en un titán que abarca comercio electrónico, finanzas digitales, logística automatizada y computación en la nube, Alibaba ha liderado la metamorfosis de la economía digital en China.
+Desde una habitación de un apartamento en 1999, Alibaba pasó de ser una empresa de Internet a convertirse en un vasto ecosistema digital que sostiene el comercio, las finanzas, la logística y la infraestructura en la nube de China.
 
-Vencer a eBay, instaurar la confianza comercial a través de Alipay, liderar la revolución de la nube y difuminar las fronteras entre el mundo físico y el digital definen una epopeya corporativa sin precedentes. A pesar de los nuevos desafíos regulatorios y competitivos, la huella y el espíritu innovador de Alibaba seguirán desempeñando un papel clave en el porvenir del comercio tecnológico internacional.
+La historia de Alibaba —su competencia con eBay, la confianza que generó Alipay, la inversión en computación en la nube y la unión de las compras físicas y digitales mediante New Retail— refleja también la evolución de la economía digital china.
+
+Hoy Alibaba afronta retos sin precedentes derivados de los cambios tecnológicos, la evolución de la regulación y la aparición de rivales poderosos. Aun así, el ecosistema y la cultura de innovación que ha construido durante el último cuarto de siglo probablemente seguirán desempeñando un papel importante en la economía digital mundial. Merece la pena seguir de cerca cómo su próxima transformación cambiará nuestras vidas y negocios.

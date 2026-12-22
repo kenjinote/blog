@@ -96461,6 +96461,126 @@
       "reviewKind": "ai",
       "evidence": "docs/translation-review/group-testing-combinatorial-search-dorfman-pooling-disjunct-matrices-information-theory-zh-tw.json",
       "evidenceHash": "f13a9b72990df1ad93cf30ae892e0edf16884af49e68f38d705b388ee000eb78"
+    },
+    "post/history-of-alibaba/index.ar.md": {
+      "source": "post/history-of-alibaba/index.md",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "5a41dda985ad0667ead5e894890a9af709d363630b633a4e38339aadcfb18c29",
+      "translationHash": "cee7e5c1d9814208942bad80fe1f3992abc5d3865fc6f3881d5ffcd32d1beeda",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/history-of-alibaba/review.json",
+      "evidenceHash": "788105f5b82605e330aac154e5b4d36906b1e0f46506e836dbee49f1ba09df25"
+    },
+    "post/history-of-alibaba/index.de.md": {
+      "source": "post/history-of-alibaba/index.md",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "5a41dda985ad0667ead5e894890a9af709d363630b633a4e38339aadcfb18c29",
+      "translationHash": "750b7460a1a72a23883a28ed568b90d637b7681b15a6d9f082d6dcc7561d7a32",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/history-of-alibaba/review.json",
+      "evidenceHash": "7198962c85a024e8d46fe94fd70b302a23562a83d29c876b980ee07cd101bdc0"
+    },
+    "post/history-of-alibaba/index.en.md": {
+      "source": "post/history-of-alibaba/index.md",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "5a41dda985ad0667ead5e894890a9af709d363630b633a4e38339aadcfb18c29",
+      "translationHash": "970e3dfa2a8891c689bf8c04ef5c3bce55fc340166713b199018412d7a8cf971",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/history-of-alibaba/review.json",
+      "evidenceHash": "c4d13641abf6febbbee36d8d3e4b1a391582a292e0ad7a4c25d960e01baec9ef"
+    },
+    "post/history-of-alibaba/index.es.md": {
+      "source": "post/history-of-alibaba/index.md",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "5a41dda985ad0667ead5e894890a9af709d363630b633a4e38339aadcfb18c29",
+      "translationHash": "f974e1fd679dea9c705604dadfe48cd6a9067d5d17b66c335d5237b4437c657e",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/history-of-alibaba/review.json",
+      "evidenceHash": "42ae4c9c3ee29aac93705f182a811be871bcd67a113ed70ca6e7d0213f56df3d"
+    },
+    "post/history-of-alibaba/index.fr.md": {
+      "source": "post/history-of-alibaba/index.md",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "5a41dda985ad0667ead5e894890a9af709d363630b633a4e38339aadcfb18c29",
+      "translationHash": "a5d4dc25008514fff2f8286054fce3a8ec1ed737c75a376de185f106038c74ad",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/history-of-alibaba/review.json",
+      "evidenceHash": "66694e5a39722e2c553f572f841a880b7d6d0ffe15d6a181a86142888b852cc4"
+    },
+    "post/history-of-alibaba/index.hi.md": {
+      "source": "post/history-of-alibaba/index.md",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "5a41dda985ad0667ead5e894890a9af709d363630b633a4e38339aadcfb18c29",
+      "translationHash": "4411f96cd4a5419bfd174e1fcdd673eddc4998155e15c15cd0fbf58368e8ab24",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/history-of-alibaba/review.json",
+      "evidenceHash": "2ff3d634400d4e9cab553562abf1d238990f09a04bd020f4ec5f72c3b43fc4d9"
+    },
+    "post/history-of-alibaba/index.id.md": {
+      "source": "post/history-of-alibaba/index.md",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "5a41dda985ad0667ead5e894890a9af709d363630b633a4e38339aadcfb18c29",
+      "translationHash": "b29f07baea5b00be663eeccd0b5bbf5171c232044765feb017324e27850a0cad",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/history-of-alibaba/review.json",
+      "evidenceHash": "f63bdc19fbf084afd5ee7960e13d9862602218738e95d5419a83fa164286c983"
+    },
+    "post/history-of-alibaba/index.ko.md": {
+      "source": "post/history-of-alibaba/index.md",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "5a41dda985ad0667ead5e894890a9af709d363630b633a4e38339aadcfb18c29",
+      "translationHash": "59a7b9c91ae032332683c8b7f193c69e93aa3d8ba9d180f86d3c65b44651ea57",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/history-of-alibaba/review.json",
+      "evidenceHash": "a703730f170d3dd1e094b54024e4e8d31e29279ea4f6baedce26510bc346ee08"
+    },
+    "post/history-of-alibaba/index.pt.md": {
+      "source": "post/history-of-alibaba/index.md",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "5a41dda985ad0667ead5e894890a9af709d363630b633a4e38339aadcfb18c29",
+      "translationHash": "2ddbadf0497ecab4d83903966640f5cc97f5403cde0ba605a3f5a3a24f441629",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/history-of-alibaba/review.json",
+      "evidenceHash": "f16517dc6d5956696323806945175b0719c56c2970a712cf7f2fea4b001c8f5a"
+    },
+    "post/history-of-alibaba/index.ru.md": {
+      "source": "post/history-of-alibaba/index.md",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "5a41dda985ad0667ead5e894890a9af709d363630b633a4e38339aadcfb18c29",
+      "translationHash": "46ed81364b543b0cbc82d0aa44a03ca3c4ded4a5fa89ae2b06be6aa6c955527c",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/history-of-alibaba/review.json",
+      "evidenceHash": "a37ad192da03cbeb103abec15a6961564ec3eb9db21e0a227d137506fc8c501f"
+    },
+    "post/history-of-alibaba/index.zh-cn.md": {
+      "source": "post/history-of-alibaba/index.md",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "5a41dda985ad0667ead5e894890a9af709d363630b633a4e38339aadcfb18c29",
+      "translationHash": "68a919e7907f639a2c86ded1b9505313df3bbaaf8c9d7e0d0462c8d3b562ef04",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/history-of-alibaba/review.json",
+      "evidenceHash": "e969f451905b3f01c2f3fdc0f85e58bbab60b15b0b0742aac0e7ddd9e64015c2"
+    },
+    "post/history-of-alibaba/index.zh-tw.md": {
+      "source": "post/history-of-alibaba/index.md",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "5a41dda985ad0667ead5e894890a9af709d363630b633a4e38339aadcfb18c29",
+      "translationHash": "ff8118eb4111e112bd47147ed70ffcb7ee3b32b86b9da9dae9dd1fc315d5de0d",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/history-of-alibaba/review.json",
+      "evidenceHash": "0d92aed9c4b97098e832627b47d466bb780687510508f66e49edcc959d98825d"
     }
   },
   "updatedAt": "2026-12-22"
