@@ -3,39 +3,39 @@
   "reviews": {
     "post/akrasia-weakness-of-will-socrates-aristotle-davidson-practical-rationality/index.fr.md": {
       "source": "post/akrasia-weakness-of-will-socrates-aristotle-davidson-practical-rationality/index.ja.md",
-      "sourceHash": "2b8226675bf3882c8fb07bbc10bbb5d26ba38b3b45d0869106f85689fc64086b",
-      "translationHash": "78fe1a3bea20a180c73e6055f4b301c18cbc8073e8e0bd8d394a8699b4ce9f39",
-      "reviewedAt": "2026-11-25",
+      "sourceHash": "3cc6aee21d672cd63ca83085f9a08799af9d2906378767d5a2f08be61b451e1c",
+      "translationHash": "488d7daf7b919a00d328ae760ed1de10f380053718636ba5d28ed09cb99782d6",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "summary": "Compared the complete French edition with the Japanese source across meaning, terminology, mathematics, diagrams/code, references and links. Restored the procrastination example, Medea’s context and lament, and the central philosophical question; aligned the diagram with the general penalty condition.",
+      "summary": "Rechecked the French edition against the current Japanese source. Restored the Holton comparison table, exponential value-ratio explanation, t=4 row, general bundling formula, conclusion and source-aligned 14-item bibliography. Recalculated the hyperbolic table and bundled-choice values and compared both Mermaid diagrams.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the complete edition by corresponding content (French groups multiple source sections). Checked the strict three-part definition, Socratic/Medea/Ovid framing, Plato/Aristotle, Davidson, Watson/Holton/Rorty/Mele, discounting, neuroeconomic findings/limits, self-control strategies and conclusion. Restored the missing procrastination example, the context and translated lament from Medea, and the section roadmap."
+          "note": "Compared the French article by corresponding sections and restored the Holton three-case comparison, Rorty/Mele discussion, conclusion and bibliography absent from the current file. AI language review; no native-speaker certification."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked akrasia/faiblesse de la volonté/incontinence and continence, practical syllogism and Aristotelian states, Davidsonian conditional vs. all-out judgments, Watson’s valuation/motivation distinction, Holton’s resolution/reconsideration, exponential/hyperbolic discounting, pre-engagement and bundling."
+          "note": "Checked akrasia/incontinence and continence, practical syllogism, conditional and all-out judgments, valuation/motivation, Holton resolutions, exponential/hyperbolic discounting, pre-engagement and bundling against the Japanese source."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the exponential value ratio and time cancellation, hyperbolic value/rate functions, beta-delta notation, crossing at t*=7 and the t=0/4/7/9/10 values. Independently recalculated all table values and the N=4, tau=10 bundle at t=9 (LL≈52.68, SS≈50.73). The prose C=15 example is source-supported; the diagram now uses V_SS(t)-C < V_LL(t)."
+          "note": "Checked exponential value-ratio cancellation, hyperbolic value/rate equations, reversal at t*=7, t=0/4/7/9/10 table values, and the five-choice bundle (N=4, tau=10) at t=9 (LL≈52.68, SS≈50.73)."
         },
         "code": {
           "status": "checked",
-          "note": "Compared Mermaid diagrams with the source: practical-syllogism graph 7 actual nodes/6 edges; self-control graph 9 actual nodes/8 edges. Labels and relationships correspond. No executable fenced code block occurs in either edition."
+          "note": "Compared both Mermaid diagrams with the Japanese source and checked labels and edge relationships. No executable fenced code blocks occur."
         },
         "links": {
           "status": "checked",
-          "note": "Compared all 32 bibliography rows exactly against the Japanese source, including all seven Markdown DOI labels and destination URLs. Publisher DOI landing-page content could not be independently retrieved because review-browser requests encountered redirects/403 responses."
+          "note": "Neither the Japanese source nor the French edition contains Markdown links. Checked the 14 bibliography entries against the source; external publication details were not independently verified."
         }
       },
       "limitations": [
-        "AI review by Codex; no human/native-speaker certification.",
-        "Evidence applies to these exact source and translation hashes; subsequent edits make it stale.",
-        "Publisher DOI landing-page content was not independently fetched; bibliography parity and link targets were compared.",
-        "Public deployment/post-publication verification remain pending; other translations of this article and the site-wide queue remain incomplete."
+        "Review performed by Codex (AI); no human or native-speaker certification.",
+        "Evidence is tied to the exact source and translation hashes recorded here; later edits make it stale.",
+        "External publication details were checked for source-list parity only, not independently verified against publishers.",
+        "Public deployment and post-publication verification are pending; other translations of this article and the site-wide review queue remain unfinished."
       ]
     }
   }
