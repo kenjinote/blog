@@ -39,7 +39,7 @@ $$ \bar{h}_{\mu\nu}(t, \vec{x}) = \frac{4G}{c^4} \int \frac{T_{\mu\nu}(t - |\vec
 We perform a multipole expansion assuming the distance to the observation point $r = |\vec{x}|$ is sufficiently larger than the size of the wave source ($r \gg |\vec{x}'|$). By repeatedly using the law of conservation of energy and momentum $\partial^\nu T_{\mu\nu} = 0$, the spatial integral of the spatial components $T_{ij}$ can be converted into the second time derivative of the moments of the energy density $T_{00}$ (i.e., mass density $\rho c^2$).
 
 Specifically, the following identity is used:
-$$ \int T_{ij} d^3x = \frac{1}{2} \frac{d^2}{dt^2} \int T_{00} x_i x_j d^3x $$
+$$ \int T_{ij} d^3x = \frac{1}{2c^2} \frac{d^2}{dt^2} \int T_{00} x_i x_j d^3x $$
 If we define the quadrupole moment tensor of the mass distribution $I_{ij}$ as $I_{ij} = \int \rho(\vec{x}) x_i x_j d^3x$, the gravitational wave amplitude $h_{ij}^{TT}$ in the TT gauge is finally given by the following "Quadrupole formula":
 $$ h_{ij}^{TT}(t, r) = \frac{2G}{c^4 r} \left[ \ddot{I}_{ij}(t - r/c) \right]^{TT} $$
 The generation of gravitational waves necessitates a time variation in the deviation from spherical symmetry of a mass distribution (the quadrupole moment). Radiation from a monopole (due to mass conservation) or a dipole (due to momentum conservation, or because the time derivative of the dipole moment is the total momentum, which is conserved) is forbidden. The coefficient $\frac{2G}{c^4}$ is an extremely minuscule value of about $1.65 \times 10^{-44} \text{ s}^2/\text{kg m}$, which is the fundamental reason why the detection of gravitational waves became humanity's ultimate challenge, taking over 100 years.
@@ -60,8 +60,8 @@ Even after the existence of gravitational waves became theoretically certain, th
 
 In 1974, Russell Hulse and Joseph Taylor discovered the neutron star binary system "PSR B1913+16" using the Arecibo radio telescope. This binary system orbits its common center of mass with a period of about 7.75 hours. As a result of precisely observing the arrival timing of radio pulses from the pulsar over many years, they found that the orbital period was shortening (the orbit was decaying) by about 76 microseconds per year.
 
-The energy loss rate (luminosity) $P$ due to gravitational wave radiation from a binary system is calculated using the quadrupole formula as follows:
-$$ P = \frac{G}{45c^5} \langle \dddot{I}_{ij} \dddot{I}^{ij} \rangle $$
+The energy loss rate (luminosity) $P$ due to gravitational wave radiation from a binary system is written using the trace-free mass quadrupole $Q_{ij} = I_{ij} - \frac{1}{3}\delta_{ij}I_{kk}$ as follows:
+$$ P = \frac{G}{5c^5} \left\langle \dddot{Q}_{ij} \dddot{Q}^{ij} \right\rangle $$
 Assuming a Keplerian orbit with orbital eccentricity $e$, the rate of change of the period $T$, denoted as $\dot{T}$, can be theoretically derived. The observed amount of orbital decay perfectly matched (within a 0.2% error margin) the "energy loss due to gravitational wave radiation" predicted by general relativity. This became the first indirect evidence for the existence of gravitational waves, and Hulse and Taylor were awarded the Nobel Prize in Physics in 1993 for this achievement.
 
 ### The Illusion of Joseph Weber's Resonant Bar Detectors
@@ -87,13 +87,13 @@ What limits the sensitivity of the interferometer in the high-frequency band (> 
 
 However, increasing the laser power in turn makes "Radiation pressure noise" prominent in the low-frequency band (< 50 Hz). The fluctuation in the reaction force when a massive amount of photons collides with the mirror causes the mirror to shake randomly. This increases proportionally to the square root of the laser power ($\Delta x \propto \sqrt{P}$).
 
-These two noises are direct consequences of Heisenberg's uncertainty principle regarding the mirror's position and momentum, $\Delta x \Delta p \ge \hbar/2$, and the theoretical lower limit of sensitivity determined by their intersection is called the "Standard Quantum Limit (SQL)". In the noise budget curve of a gravitational wave detector, the SQL forms an insurmountable V-shaped valley.
+Shot noise and radiation-pressure noise are related to the measurement-back-action trade-off in continuous position measurement of a free mass. The reference set by this trade-off is called the Standard Quantum Limit (SQL). It is not an absolute limit that no interferometer can beat; some measurement schemes and quantum correlations can reduce noise below it in selected frequency bands.
 
 ### Surpassing the Standard Quantum Limit with Squeezed Light
 
 Introduced to shatter this SQL is the pinnacle of quantum optics, "Squeezed vacuum states" (squeezed light). This is a technology that compresses (squeezes) the fluctuation that affects observation—either the "phase fluctuation" or the "amplitude (radiation pressure) fluctuation" of light—while sacrificing the other to satisfy the uncertainty principle.
 
-A squeezed vacuum state generated by an optical parametric oscillator using a nonlinear optical crystal (OPO) is injected from the output port (dark port) of the interferometer. Furthermore, "Frequency-dependent squeezing" is implemented in Advanced LIGO's latest upgrade (A+) and KAGRA. This technology uses a long filter cavity to rotate the angle of the squeezed light's ellipse for each frequency, optimally compressing phase fluctuation at high frequencies and amplitude fluctuation at low frequencies. This has successfully reduced quantum noise below the SQL limit simultaneously across the entire frequency band.
+A squeezed vacuum state generated by an optical parametric oscillator (OPO) using a nonlinear crystal is injected through the interferometer's dark port. Frequency-dependent squeezing uses a filter cavity to rotate the squeezing angle with frequency, improving the trade-off between shot noise and radiation-pressure noise over a broad band. The LIGO A+ upgrade plan includes a 300 m filter cavity, and a measurement at LIGO Livingston reported quantum noise up to 3 dB below the SQL from 35 to 75 Hz. This result depends on the measurement scheme and frequency band; it does not mean the SQL has been surpassed across all bands or at every detector ([A+ instrument plan](https://dcc.ligo.org/public/0197/T2400407/001/Instrument_Science_White_Paper_2025_v1.pdf), [LIGO measurement below the SQL](https://pubmed.ncbi.nlm.nih.gov/39298573/)).
 
 ---
 
@@ -113,9 +113,9 @@ Moreover, by combining multi-degree-of-freedom active damping systems using hydr
 
 Even if vibration isolation is perfect, as long as matter is not at absolute zero, the atoms making up the mirrors themselves randomly vibrate due to thermal energy $k_B T$. This is called "Thermal noise."
 
-The spectrum of thermal noise is described by the fundamental theorem of statistical mechanics, the "Fluctuation-Dissipation Theorem (FDT)." According to the FDT, wherever there is mechanical dissipation (mechanical loss) in a system, thermal fluctuations strictly proportional to it will occur. The power spectral density $S_x(f)$ of the system's displacement is given by the following equation:
-$$ S_x(f) = \frac{k_B T}{\pi^2 f^2} \text{Re} [Z(f)] \approx \frac{k_B T}{\pi f} \frac{V_0}{E} \phi(f) $$
-Here, $Z(f)$ is the mechanical impedance of the system, $V_0$ is the effective volume, $E$ is Young's modulus, and $\phi(f)$ is the mechanical loss angle of the material.
+The spectrum of thermal noise is described by the Fluctuation-Dissipation Theorem (FDT): mechanical dissipation in a system is accompanied by thermal fluctuations. For example, the one-sided displacement power spectral density of a linear mechanical system can be written using its mechanical admittance $Y(f)=v(f)/F(f)$:
+$$ S_x(f) = \frac{k_B T}{\pi^2 f^2} \operatorname{Re}[Y(f)] $$
+Here, $Y(f)$ is the mechanical admittance. The detailed thermal noise of a mirror, coating, or suspension depends on its geometry, materials, beam profile, and boundary conditions, so a single $V_0/E$ approximation does not apply generally ([LIGO FDT and noise report](https://dcc.ligo.org/public/0127/T1600290/010/NikhilMathur_LIGOSURF_PR2.pdf)).
 
 Particularly severe around 100Hz are "coating thermal noise" from the dielectric multilayer coating deposited on the mirror's reflective surface, and "suspension thermal noise" from the fibers suspending the mirrors. LIGO dramatically reduces suspension thermal noise by monolithically welding and suspending high-purity fused silica mirrors with extremely low mechanical loss using silica fibers of the same material.
 
@@ -153,8 +153,8 @@ This waveform is broadly modeled in three phases:
 2. **Merger Phase**: The moment when event horizons touch and violently merge. Because the gravitational field becomes extremely strong and nonlinearities dominate, the waveform can only be predicted by Numerical Relativity using supercomputers.
 3. **Ringdown Phase**: The stage where the highly distorted Kerr black hole after the merger settles into a spherical (more accurately, oblate) shape while radiating excess energy as gravitational waves. It is described as Quasinormal modes based on black hole perturbation theory, resulting in an exponentially decaying sine wave.
 
-To find the tiny signal buried in the data, the "Matched Filtering" method is used. By weighting and integrating the cross-correlation of the observed data $s(t)$ and a theoretical template $h(t)$ with the noise power spectral density $S_n(f)$, the signal-to-noise ratio (SNR) $\rho$ is maximized:
-$$ \rho^2 = 4 \int_0^\infty \frac{|\tilde{s}(f) \tilde{h}^*(f)|}{S_n(f)} df $$
+Matched filtering finds a weak signal in data by weighting the correlation between observed data $s(t)$ and a theoretical template $h(t)$ by the detector noise spectrum $S_n(f)$, then normalizing by the template norm under that spectrum. The squared signal-to-noise ratio at time offset $t$ is:
+$$ \rho^2(t) = \frac{\left|4 \int_0^\infty \frac{\tilde{s}(f)\tilde{h}^*(f)}{S_n(f)}e^{2\pi i f t}\,df\right|^2}{4 \int_0^\infty \frac{|\tilde{h}(f)|^2}{S_n(f)}\,df} $$
 Through massive parallel computing using millions of templates, GW150914 was detected with a decisive significance of an SNR of 24.
 
 ### Testing General Relativity in Strong Gravitational Fields

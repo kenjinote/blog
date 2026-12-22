@@ -19,8 +19,15 @@
       "Replaced the quadrupole luminosity expression with the trace-free quadrupole and G/(5c^5).",
       "Qualified the SQL definition and frequency-dependent squeezing results.",
       "Corrected the FDT displacement PSD to use mechanical admittance and removed an over-generalized approximation.",
-      "Corrected the matched-filter SNR to the normalized noise-weighted inner product."
-    ]
+      "Corrected the matched-filter SNR to the normalized noise-weighted inner product.",
+      "Applied the same verified corrections to the selected English passages."
+    ],
+    "english": {
+      "translation": "post/gravitational-wave-astronomy-laser-interferometry/index.en.md",
+      "translationHash": "ee57a219551200627e2311023bbe02d932c652e94265a450ed25e7666c87277e",
+      "evidence": "docs/translation-review/post/gravitational-wave-astronomy-laser-interferometry/review.en.partial.json",
+      "scope": "Selected physics passages: quadrupole derivation and power, SQL and squeezing, FDT/thermal noise, and matched-filter SNR."
+    }
   },
   "remaining": [
     "Compare all remaining Arabic prose, claims, equations, examples, terminology, and links against the Japanese source.",

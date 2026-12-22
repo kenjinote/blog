@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/gravitational-wave-astronomy-laser-interferometry/index.en.md": {
+      "source": "post/gravitational-wave-astronomy-laser-interferometry/index.md",
+      "sourceHash": "f27a4a5d629f1d8abe8edf0c9d5264dd84dd1a85a556c09051241879be3e7f9b",
+      "translationHash": "ee57a219551200627e2311023bbe02d932c652e94265a450ed25e7666c87277e",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Partial comparison only: checked quadrupole derivation and luminosity; SQL and squeezing; FDT/thermal-noise explanation; matched-filter SNR against Japanese. Corrected missing 1/c^2, trace-free quadrupole and coefficient, SQL/squeezing overclaims, thermal-noise response notation, and normalized SNR. All remaining prose is not yet reviewed."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked terminology in audited passages for quadrupole moment, SQL, shot noise, radiation-pressure noise, squeezing, mechanical admittance, and matched filtering only."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the displayed stress-energy identity, quadrupole luminosity, thermal displacement PSD, and matched-filter SNR in audited passages. Other equations and numerical examples remain unchecked."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code occurs in the audited passages. Diagrams and other sections have not been reviewed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the newly added A+ instrument plan, LIGO measurement below SQL, and LIGO FDT/noise report links against the adjacent claims. Other links remain unchecked."
+        }
+      },
+      "summary": "Partial AI review of selected English physics passages against the Japanese source. Fixed scientific and mathematical errors in the checked passages. Full-article review, other editions, native-speaker review, and publication checks remain outstanding.",
+      "limitations": [
+        "This is a partial review and must remain scope_incomplete.",
+        "No native English editor has signed off.",
+        "No article build, visual browser review, or deployed-page check was performed."
+      ],
+      "sources": [
+        {
+          "title": "LIGO, gravitational-wave quadrupole radiation formula",
+          "url": "https://dcc.ligo.org/public/0036/G060036/000/G060036-00.pdf#page=2",
+          "note": "Supports the trace-free quadrupole luminosity coefficient G/(5c^5)."
+        },
+        {
+          "title": "SLAC lecture notes, quadrupole identity",
+          "url": "https://www.slac.stanford.edu/econf/C0507252/lec_notes/Buonanno2/buonanno2.pdf#page=8",
+          "note": "Supports factor 1/(2c^2) in the stress-energy identity."
+        },
+        {
+          "title": "LIGO, matched filtering and SNR",
+          "url": "https://dcc.ligo.org/public/0151/G1800650/002/LOSC_ODW_20180326.pdf",
+          "note": "Supports normalized matched-filter SNR from the noise-weighted inner product."
+        },
+        {
+          "title": "LIGO Instrument Science White Paper 2025, A+",
+          "url": "https://dcc.ligo.org/public/0197/T2400407/001/Instrument_Science_White_Paper_2025_v1.pdf",
+          "note": "Supports the A+ filter-cavity plan."
+        },
+        {
+          "title": "LIGO quantum-noise measurement below SQL",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39298573/",
+          "note": "Supports Livingston result up to 3 dB below SQL from 35 to 75 Hz."
+        },
+        {
+          "title": "LIGO thermal-noise/FDT report",
+          "url": "https://dcc.ligo.org/public/0127/T1600290/010/NikhilMathur_LIGOSURF_PR2.pdf",
+          "note": "Supports FDT formulation; geometry-specific noise needs system details."
+        }
+      ]
+    }
+  }
+}
