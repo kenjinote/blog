@@ -2,6 +2,7 @@
 title: "敏捷開發：擁抱變化的現代軟體工程"
 description: "Scrum、看板以及敏捷軟體開發宣言的精髓。"
 date: 2026-10-02T11:17:38+09:00
+lastmod: 2026-12-22T00:00:00+09:00
 slug: agile-software-development-methodology
 categories:
   - software-development
@@ -28,7 +29,7 @@ image: eyecatch.jpg
 
 ## 2. 敏捷軟體開發宣言的誕生
 
-2001 年，在猶他州雪鳥（Snowbird）的滑雪勝地，17 位軟體開發流程與方法論專家齊聚一堂。出於對笨重流程的反彈，他們討論了更輕量、適應性更高的軟體開發方法，並共同起草了一份宣言。這就是「敏捷軟體開發宣言（Agile Manifesto）」。
+2001 年，在猶他州雪鳥（Snowbird）的滑雪勝地，17 位軟體開發流程與方法論專家齊聚一堂。出於對笨重流程的反彈，他們討論了更輕量、適應性更高的軟體開發方法，並共同起草了一份宣言。這就是「敏捷軟體開發宣言（Agile Manifesto）」。 ([Agile Manifesto history](https://agilemanifesto.org/history.html))
 
 宣言強調了以下四個核心價值：
 
@@ -51,15 +52,16 @@ graph TD
     A --> C["Complicated (繁雜)"]
     A --> D["Complex (複雜)"]
     A --> E["Chaotic (混沌)"]
-    A --> F["Confusion (無序)"]
+    A --> F["Confused（困惑）"]
 ```
 
 *   **Clear（明確）**：因果關係對每個人都很明顯的狀態。適用最佳實踐（Best Practice）。
 *   **Complicated（繁雜）**：可以透過分析因果關係來理解的狀態。需要專家提供良好實踐（Good Practice）。
 *   **Complex（複雜）**：因果關係只能在事後理解的狀態。需要試錯與湧現性實踐（Emergent Practice）。
 *   **Chaotic（混沌）**：不存在因果關係的狀態。需要透過迅速行動來應對的新穎實踐（Novel Practice）。
+* **Confused（困惑）**：無法確定適用哪個領域的狀態。應先釐清情境，再選擇處理方式。
 
-大多數的軟體開發屬於「Complex（複雜）」領域。市場需求、技術進步、團隊溝通等眾多變數相互影響，因此事前縝密的計畫（瀑布模型）是行不通的。敏捷正是透過反覆進行短週期的「探測（Probe）→ 感知（Sense）→ 回應（Respond）」，來適應這個複雜領域的框架。
+許多軟體開發工作包含複雜因素，其結果難以可靠地事先預測。在這類工作中，較短的回饋週期有助於試驗、學習並調整計畫。這並不表示瀑布模型不適用於所有專案。 ([Cynefin Domains](https://cynefin.io/wiki/Cynefin_Domains))
 
 ## 4. Scrum：基於經驗主義的框架
 
@@ -69,13 +71,13 @@ Scrum 建立在三大經驗主義支柱之上：「透明度（Transparency）�
 
 ### Scrum 的角色（Accountabilities）
 
-1.  **產品負責人（PO）**：負責最大化產品的價值。決定要做「什麼（What）」。
+1. **產品負責人（PO）**：負責最大化產品價值，並管理與排序產品待辦清單（Product Backlog）。
 2.  **Scrum Master（SM）**：作為僕人式領導者，協助團隊正確理解並實踐 Scrum。
 3.  **開發人員（Developers）**：實際創建增量（有價值的產品部分）的專家團隊。決定「如何（How）」做。
 
 ### Scrum 的事件
 
-Scrum 以稱為「衝刺（Sprint）」的時間盒（通常為 1 到 4 週）為基本單位，並執行以下事件：
+Sprint的固定期間為一個月或更短，並包含以下事件。Daily Scrum是面向開發人員的15分鐘事件。 ([Scrum Guide](https://scrumguides.org/scrum-guide.html))
 
 *   **衝刺規劃（Sprint Planning）**：計畫在衝刺中要達成什麼以及如何達成。
 *   **每日 Scrum（Daily Scrum）**：每天 15 分鐘，開發人員同步進度並調整計畫。
@@ -97,7 +99,7 @@ graph LR
     C -- "Pull" --> D["Done"]
 ```
 
-Scrum 強調基於時間盒（衝刺）的「迭代」，而看板則強調工作的「流程（Flow）」。透過限制 WIP，可以防止投入超出團隊負荷的工作，並讓瓶頸顯現出來。基於利特爾法則（Little's Law：Lead Time = WIP / Throughput），這能縮短前置時間（Lead Time）並提升品質。
+限制WIP有助於顯現排隊與瓶頸。在穩定系統中，利特爾法則表示：平均前置時間 = 平均WIP / 平均吞吐量。這個關係本身並不能保證品質提升。 ([Kanban University](https://kanban.university/are-you-ready-to-play-the-littles-law-game/))
 
 ## 6. 技術卓越與 XP（極限程式設計）
 

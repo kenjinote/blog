@@ -2,6 +2,7 @@
 title: "Agile Development: Modern Software Engineering Embracing Change"
 description: "The essence of Scrum, Kanban, and the Agile Manifesto."
 date: 2026-10-02T11:17:38+09:00
+lastmod: 2026-12-22T00:00:00+09:00
 slug: agile-software-development-methodology
 categories:
   - software-development
@@ -28,7 +29,7 @@ However, software is a "product of thought" that has no physical substance. It i
 
 ## 2. The Birth of the Agile Manifesto
 
-In 2001, 17 experts in software development processes and methodologies gathered at a ski resort in Snowbird, Utah. Out of rebellion against heavy-duty processes, they discussed lighter and more adaptable software development methods and put together a single declaration. This is the "Agile Manifesto".
+In 2001, 17 experts in software development processes and methodologies gathered at a ski resort in Snowbird, Utah. Out of rebellion against heavy-duty processes, they discussed lighter and more adaptable software development methods and put together a single declaration. This is the "Agile Manifesto". ([Agile Manifesto history](https://agilemanifesto.org/history.html))
 
 The manifesto emphasizes the following four values:
 
@@ -51,15 +52,16 @@ graph TD
     A --> C["Complicated"]
     A --> D["Complex"]
     A --> E["Chaotic"]
-    A --> F["Confusion"]
+    A --> F["Confused"]
 ```
 
 *   **Clear**: A state where the relationship between cause and effect is obvious to everyone. Best practices apply.
 *   **Complicated**: A state that can be understood by analyzing the relationship between cause and effect. Good practices by experts are necessary.
 *   **Complex**: A state where cause and effect are only known in retrospect. Trial and error and emergent practices are necessary.
 *   **Chaotic**: A state where there is no cause-and-effect relationship. Rapid action (novel practice) is necessary.
+* **Confused**: It is unclear which domain applies. Clarify the context before choosing an approach.
 
-Much of software development falls into the "Complex" domain. Because numerous variables interact with each other—market needs, technological progress, communication within the team, etc.—careful upfront planning (Waterfall) does not work. Agile is a framework for adapting to this complex domain by repeating short cycles of "Probe -> Sense -> Respond".
+Many software-development efforts involve complex aspects whose outcomes cannot be predicted with confidence. Short feedback cycles can help teams experiment, learn, and adjust plans in such work. This does not mean waterfall is unsuitable for every project. ([Cynefin Domains](https://cynefin.io/wiki/Cynefin_Domains))
 
 ## 4. Scrum: An Empiricism-Based Framework
 
@@ -69,13 +71,13 @@ Scrum is supported by three pillars of empiricism: "Transparency", "Inspection",
 
 ### Scrum Accountabilities
 
-1.  **Product Owner (PO)**: Responsible for maximizing the value of the product. Decides what to build.
+1. **Product Owner (PO)**: Accountable for maximizing product value and for managing and ordering the Product Backlog.
 2.  **Scrum Master (SM)**: A servant leader who helps the team understand and practice Scrum correctly.
 3.  **Developers**: A group of experts who actually create the increment (a valuable piece of the product). Decides how to build it.
 
 ### Scrum Events
 
-Scrum uses timeboxes called "Sprints" (usually 1-4 weeks) as the basic unit to conduct the following events:
+Sprints are fixed-length periods of one month or less and contain the following events. The Daily Scrum is a 15-minute event for the Developers. ([Scrum Guide](https://scrumguides.org/scrum-guide.html))
 
 *   **Sprint Planning**: Plans what to achieve and how to achieve it in the Sprint.
 *   **Daily Scrum**: A 15-minute daily event where developers sync progress and adjust plans.
@@ -97,7 +99,7 @@ graph LR
     C -- "Pull" --> D["Done"]
 ```
 
-While Scrum emphasizes "iteration" through timeboxing (Sprints), Kanban emphasizes the "flow" of work. By limiting WIP, it prevents pushing work beyond the team's capacity and makes bottlenecks visible. This shortens lead time and improves quality based on Little's Law (Lead Time = WIP / Throughput).
+WIP limits make queues and bottlenecks easier to see. In a stable system, Little’s Law gives average lead time = average WIP / average throughput. This relationship alone does not guarantee higher quality. ([Kanban University](https://kanban.university/are-you-ready-to-play-the-littles-law-game/))
 
 ## 6. Technical Excellence and XP (Extreme Programming)
 

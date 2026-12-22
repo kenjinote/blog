@@ -2,6 +2,7 @@
 title: "Agile Softwareentwicklung: Die moderne Softwareentwicklung, die Veränderungen annimmt"
 description: "Die Essenz von Scrum, Kanban und dem agilen Manifest für die Softwareentwicklung."
 date: 2026-10-02T11:17:38+09:00
+lastmod: 2026-12-22T00:00:00+09:00
 slug: agile-software-development-methodology
 categories:
   - software-development
@@ -28,7 +29,7 @@ Software ist jedoch ein "Produkt des Denkens" ohne physische Substanz. Es ist ni
 
 ## 2. Die Geburt des agilen Manifests für Softwareentwicklung
 
-Im Jahr 2001 trafen sich 17 Experten für Prozesse und Methoden der Softwareentwicklung in einem Skigebiet in Snowbird, Utah. Aus einer Abneigung gegen schwerfällige Prozesse diskutierten sie über eine leichtgewichtigere und anpassungsfähigere Methode der Softwareentwicklung und fassten ein Manifest zusammen. Dies ist das "Manifest für Agile Softwareentwicklung (Agile Manifesto)".
+Im Jahr 2001 trafen sich 17 Experten für Prozesse und Methoden der Softwareentwicklung in einem Skigebiet in Snowbird, Utah. Aus einer Abneigung gegen schwerfällige Prozesse diskutierten sie über eine leichtgewichtigere und anpassungsfähigere Methode der Softwareentwicklung und fassten ein Manifest zusammen. Dies ist das "Manifest für Agile Softwareentwicklung (Agile Manifesto)". ([Agile Manifesto history](https://agilemanifesto.org/history.html))
 
 Das Manifest betont die folgenden vier Werte:
 
@@ -51,15 +52,16 @@ graph TD
     A --> C["Complicated (Kompliziert)"]
     A --> D["Complex (Komplex)"]
     A --> E["Chaotic (Chaotisch)"]
-    A --> F["Confusion (Verwirrung)"]
+    A --> F["Confused (Verwirrung)"]
 ```
 
 *   **Clear (Klar)**: Ein Zustand, in dem die Beziehung zwischen Ursache und Wirkung für jeden offensichtlich ist. Best Practices sind anwendbar.
 *   **Complicated (Kompliziert)**: Ein Zustand, in dem die Beziehung zwischen Ursache und Wirkung durch Analyse verstanden werden kann. Good Practices von Experten sind erforderlich.
 *   **Complex (Komplex)**: Ein Zustand, in dem Ursache und Wirkung erst im Nachhinein verstanden werden können. Versuch und Irrtum sowie aufkommende Praktiken (Emergent Practice) sind erforderlich.
 *   **Chaotic (Chaotisch)**: Ein Zustand, in dem es keinen Kausalzusammenhang zwischen Ursache und Wirkung gibt. Schnelles Handeln zur Reaktion (Novel Practice) ist erforderlich.
+* **Confused (Verwirrung)**: Es ist unklar, welcher Domäne die Situation zuzuordnen ist. Erst den Kontext klären, dann den Ansatz wählen.
 
-Ein Großteil der Softwareentwicklung fällt in die Domäne "Complex (Komplex)". Da viele Variablen wie Marktbedürfnisse, technologischer Fortschritt und die Kommunikation innerhalb des Teams interagieren, funktionieren detaillierte Vorausplanungen (Wasserfall) nicht. Agile ist ein Framework zur Anpassung an diese komplexe Domäne, indem der Zyklus von "Probe (Versuchen) -> Sense (Wahrnehmen) -> Respond (Reagieren)" in kurzen Zyklen wiederholt wird.
+Viele Softwareentwicklungsaufgaben enthalten komplexe Aspekte, deren Ergebnisse sich nicht sicher vorhersagen lassen. In solchen Fällen helfen kurze Feedbackzyklen beim Erproben, Lernen und Anpassen des Plans. Das bedeutet nicht, dass das Wasserfallmodell für jedes Vorhaben ungeeignet ist. ([Cynefin Domains](https://cynefin.io/wiki/Cynefin_Domains))
 
 ## 4. Scrum: Ein auf Empirie basierendes Framework
 
@@ -69,13 +71,13 @@ Scrum stützt sich auf die drei Säulen der Empirie: "Transparenz (Transparency)
 
 ### Rollen in Scrum (Accountabilities)
 
-1.  **Product Owner (PO)**: Verantwortlich für die Maximierung des Wertes des Produkts. Entscheidet, was (What) erstellt wird.
+1. **Product Owner (PO)**: Verantwortet die Maximierung des Produktwerts sowie die Verwaltung und Reihenfolge des Product Backlogs.
 2.  **Scrum Master (SM)**: Ein Servant-Leader, der das Team dabei unterstützt, sicherzustellen, dass Scrum richtig verstanden und angewendet wird.
 3.  **Entwickler (Developers)**: Eine Expertengruppe, die tatsächlich das Inkrement (einen wertvollen Teil des Produkts) erstellt. Entscheidet, wie (How) es erstellt wird.
 
 ### Scrum-Events
 
-Scrum führt die folgenden Events durch, wobei eine Timebox namens "Sprint" (in der Regel 1 bis 4 Wochen) als Grundeinheit dient.
+Sprints haben eine feste Dauer von höchstens einem Monat und enthalten die folgenden Events. Das Daily Scrum ist ein 15-minütiges Event für die Developers. ([Scrum Guide](https://scrumguides.org/scrum-guide.html))
 
 *   **Sprint Planning**: Plant, was im Sprint erreicht werden soll und wie.
 *   **Daily Scrum**: Die Entwickler synchronisieren täglich in 15 Minuten ihren Fortschritt und passen den Plan an.
@@ -97,7 +99,7 @@ graph LR
     C -- "Pull" --> D["Done"]
 ```
 
-Während Scrum "Iterationen" mit Timeboxen (Sprints) betont, konzentriert sich Kanban auf den "Fluss (Flow)" der Arbeit. Durch die Begrenzung des WIP wird verhindert, dass mehr Arbeit begonnen wird, als das Team bewältigen kann, wodurch Engpässe aufgedeckt werden. Basierend auf dem Gesetz von Little (Lead Time = WIP / Throughput) führt dies zu kürzeren Vorlaufzeiten und einer höheren Qualität.
+WIP-Limits machen Arbeitsstaus und Engpässe sichtbarer. In einem stabilen System gilt nach Little: durchschnittliche Durchlaufzeit = durchschnittlicher WIP / durchschnittlicher Durchsatz. Diese Beziehung allein garantiert keine höhere Qualität. ([Kanban University](https://kanban.university/are-you-ready-to-play-the-littles-law-game/))
 
 ## 6. Technische Exzellenz und XP (Extreme Programming)
 

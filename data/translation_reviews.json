@@ -24368,126 +24368,123 @@
     },
     "post/agile-software-development-methodology/index.en.md": {
       "source": "post/agile-software-development-methodology/index.md",
-      "reviewedAt": "2026-11-25",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
-      "sourceHash": "4993a46e8e14b1bab08637445465cc9fc03fddd16b37f0b7125874c2e55a25f2",
-      "translationHash": "3f70264fda1e99e576749f088089fea37d267ec87f8ae0f5238e0f2d9cf77dad",
+      "sourceHash": "7ea273c20cdcb36fe0de6c7588a845211b550b4d0ef5402b4c69a3a0096d7528",
+      "translationHash": "d6e7764509b873eb79f05a8cb01e7b385fa7fd8a7fde05a2e66ee3e89a1b2b82",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/agile-software-development-methodology.json",
-      "evidenceHash": "c05f6cffb4e261b054dd00f90caae98642575ea6b6ee1fa705113e54faacaff6"
+      "evidenceHash": "1ec7999dda0ecd46839a051ca045f956e78634e5592fdd8cea6b68fd9f50670e"
     },
     "post/agile-software-development-methodology/index.de.md": {
       "source": "post/agile-software-development-methodology/index.md",
-      "reviewedAt": "2026-11-25",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
-      "sourceHash": "4993a46e8e14b1bab08637445465cc9fc03fddd16b37f0b7125874c2e55a25f2",
-      "translationHash": "d710d14f98fa631d4f50afee04c641d458bfc6c68cf705df451e13e5bc67e042",
+      "sourceHash": "7ea273c20cdcb36fe0de6c7588a845211b550b4d0ef5402b4c69a3a0096d7528",
+      "translationHash": "fe0f62d332f84f8e1e95f1e84e7515be60c4a599c7fa307e173a15a8351bc848",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/agile-software-development-methodology.json",
-      "evidenceHash": "20df1f7f1c1720b497e03f0aa2c9c2f2c67bee2e2d50b2c979afe02589d769c4"
+      "evidenceHash": "8e794bb8760c15a331347b1a6a167542ab3de7abff86f35931fbfc214b2a0153"
     },
     "post/agile-software-development-methodology/index.es.md": {
       "source": "post/agile-software-development-methodology/index.md",
-      "reviewedAt": "2026-11-25",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
-      "sourceHash": "4993a46e8e14b1bab08637445465cc9fc03fddd16b37f0b7125874c2e55a25f2",
-      "translationHash": "575640b55766768e009276a036b11e86a3d8fa58bf3e5ee5746a9fc46b535ced",
+      "sourceHash": "7ea273c20cdcb36fe0de6c7588a845211b550b4d0ef5402b4c69a3a0096d7528",
+      "translationHash": "abfd230805c1bdc4aff6613ec7642ee6e929f50bdeba7ce0ead71eb5cf60e2a6",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/agile-software-development-methodology.json",
-      "evidenceHash": "3bd284170a9bec9bf05696d886d428844c8a933897bd9ce27231b4657dcc73e6"
+      "evidenceHash": "8b9eb1b81432e09c8cb80da646434bbd18d9e0d80025db040dac33b16b265552"
     },
     "post/agile-software-development-methodology/index.fr.md": {
       "source": "post/agile-software-development-methodology/index.md",
-      "reviewedAt": "2026-11-25",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
-      "sourceHash": "4993a46e8e14b1bab08637445465cc9fc03fddd16b37f0b7125874c2e55a25f2",
-      "translationHash": "4fd0a83f199060efe5bb99557b6a006389834c388b0c4a600c7cf6696cf71ce7",
+      "sourceHash": "7ea273c20cdcb36fe0de6c7588a845211b550b4d0ef5402b4c69a3a0096d7528",
+      "translationHash": "556cce9167b29d404ff0f9ef1b0eb79c199a2c653815eae9aae974c69394408a",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/agile-software-development-methodology.json",
-      "evidenceHash": "693982928edccdc3d90f94351ce1b8d0360c8e3731d720e7badb56ea7573ab21"
+      "evidenceHash": "680d90775f16a4a4cbb56070c391703b9280d40454336eb5a60c1276d019ee9a"
     },
     "post/agile-software-development-methodology/index.pt.md": {
       "source": "post/agile-software-development-methodology/index.md",
-      "reviewedAt": "2026-11-25",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
-      "sourceHash": "4993a46e8e14b1bab08637445465cc9fc03fddd16b37f0b7125874c2e55a25f2",
-      "translationHash": "5dcff19c7c51bcd360397bd20f27a0ab593b6844303426f0e325d0052685084f",
+      "sourceHash": "7ea273c20cdcb36fe0de6c7588a845211b550b4d0ef5402b4c69a3a0096d7528",
+      "translationHash": "a4fdb70507d558f21fc3e9755414536be775a842da67561eb8b742e5d9b5f093",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/agile-software-development-methodology.json",
-      "evidenceHash": "4af7b4bbaa65acd23c89adf81be77ebf048f51fe53c61462d72d36ced80add11"
+      "evidenceHash": "be3c1d8acd0b3637502b88dba9f4a000a4d5c2693810e17d2cd8d373cc0e82fa"
     },
     "post/agile-software-development-methodology/index.id.md": {
       "source": "post/agile-software-development-methodology/index.md",
-      "reviewedAt": "2026-11-25",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
-      "sourceHash": "4993a46e8e14b1bab08637445465cc9fc03fddd16b37f0b7125874c2e55a25f2",
-      "translationHash": "d491dd086a667f58713478b1594af9bad728ee8eb21195142404c1555b1e357a",
+      "sourceHash": "7ea273c20cdcb36fe0de6c7588a845211b550b4d0ef5402b4c69a3a0096d7528",
+      "translationHash": "c3d6ddad9d31be14d8c6ad6c1f60ce2ca133eb29c8611a27f3c6ae7ccb70f1c4",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/agile-software-development-methodology.json",
-      "evidenceHash": "4a0087e79a5ea0a17a9b286dde81a8c1933fe4baf97721ba7e1ae34ac2a0d568",
-      "scopeIncomplete": true
+      "evidenceHash": "2067a6272d76f7bab42a23f43c4c05a1de78fc9aefebf5742bb8a4a89a15550f"
     },
     "post/agile-software-development-methodology/index.ko.md": {
       "source": "post/agile-software-development-methodology/index.md",
-      "reviewedAt": "2026-11-25",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
-      "sourceHash": "4993a46e8e14b1bab08637445465cc9fc03fddd16b37f0b7125874c2e55a25f2",
-      "translationHash": "1f092f26d3fa59979f31273f729026a96dbfcefc35ef34c3a4b52bbc24e8b3ab",
+      "sourceHash": "7ea273c20cdcb36fe0de6c7588a845211b550b4d0ef5402b4c69a3a0096d7528",
+      "translationHash": "0d12754819b59d1e6be87441479f09780bb6d7db5374c9d2037b4f554fe48d1a",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/agile-software-development-methodology.json",
-      "evidenceHash": "b5a9a4d86c2441f5c092705051ce78860ae6c72edd9858d5c4bcc769d0a9d30c"
+      "evidenceHash": "d2b6a05c1c0c28b3c7af9bdf126347f0e6f554a82831e737c041489d5132323c"
     },
     "post/agile-software-development-methodology/index.ar.md": {
       "source": "post/agile-software-development-methodology/index.md",
-      "reviewedAt": "2026-11-25",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
-      "sourceHash": "4993a46e8e14b1bab08637445465cc9fc03fddd16b37f0b7125874c2e55a25f2",
-      "translationHash": "062149b815fe8b093e3c8c3ecd6236980c62a537f97c7bf61ad13cfc8774a695",
+      "sourceHash": "7ea273c20cdcb36fe0de6c7588a845211b550b4d0ef5402b4c69a3a0096d7528",
+      "translationHash": "bb76ea2c5ed016878497201e0a75e9ad78fd0e4dc453e2bb30177dbeab117cd5",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/agile-software-development-methodology.json",
-      "evidenceHash": "a5f6eba844dc53a6457e2dc7ff322909b52f2aed52ba5b8a9a8574bf74f178ce"
+      "evidenceHash": "383000a65b1f7f9a5719cb56c438a08c0b74ca1a861029f0c2bef329404d3227"
     },
     "post/agile-software-development-methodology/index.hi.md": {
       "source": "post/agile-software-development-methodology/index.md",
-      "reviewedAt": "2026-11-25",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
-      "sourceHash": "4993a46e8e14b1bab08637445465cc9fc03fddd16b37f0b7125874c2e55a25f2",
-      "translationHash": "0499583e7d03862d07cc9d827156fb4f1aac47bcf780fb54634ec08953797d34",
+      "sourceHash": "7ea273c20cdcb36fe0de6c7588a845211b550b4d0ef5402b4c69a3a0096d7528",
+      "translationHash": "888ae96053aa731f72a7cfbec8b78eae272482a5a43bb4262ffde98d9d60f67e",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/agile-software-development-methodology.json",
-      "evidenceHash": "f879dba9f4759250574051c9830bd4a8049ffaf90d27711c53d3a2ed44740f58"
+      "evidenceHash": "5dcf4dac39fe894714cd6d8399fa913d6420bcf0a86071a72a743eb54c2c2954"
     },
     "post/agile-software-development-methodology/index.ru.md": {
       "source": "post/agile-software-development-methodology/index.md",
-      "reviewedAt": "2026-11-25",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
-      "sourceHash": "4993a46e8e14b1bab08637445465cc9fc03fddd16b37f0b7125874c2e55a25f2",
-      "translationHash": "6845b59b71f96c2d661df740e0185251d4cafe2a0dfe25435af86f286a9fb46e",
+      "sourceHash": "7ea273c20cdcb36fe0de6c7588a845211b550b4d0ef5402b4c69a3a0096d7528",
+      "translationHash": "eee961b1e01f5218f38ebbfd3064df055f78216dbd2e78db74eadc4e772212b2",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/agile-software-development-methodology.json",
-      "evidenceHash": "842f6e55a595322cb7282c3c7475a6690d8befce9c0b94d5cd8367aae633b0c0"
+      "evidenceHash": "5d000524cf833c0f2a0532c777dcf569bb03f010db76dec141b7b7489dced29c"
     },
     "post/agile-software-development-methodology/index.zh-cn.md": {
       "source": "post/agile-software-development-methodology/index.md",
-      "reviewedAt": "2026-11-25",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
-      "sourceHash": "4993a46e8e14b1bab08637445465cc9fc03fddd16b37f0b7125874c2e55a25f2",
-      "translationHash": "d532dacd4eea1b05182f9d8290c58cfa76c0aa1693991847987283e7f568fabf",
+      "sourceHash": "7ea273c20cdcb36fe0de6c7588a845211b550b4d0ef5402b4c69a3a0096d7528",
+      "translationHash": "a8e90fc3438b84b3edbb1839fe18c8abfc7727fad86d1e8a11fca99ec8c1105d",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/agile-software-development-methodology.json",
-      "evidenceHash": "22bf63111ef7dac008de25c91166176c91b44f48ec6d6800d57eab8087efe7fd",
-      "scopeIncomplete": true
+      "evidenceHash": "76259574ddc475ee9402410943e00ea72431e0bd9e79bce0e80dab5c7b94585d"
     },
     "post/agile-software-development-methodology/index.zh-tw.md": {
       "source": "post/agile-software-development-methodology/index.md",
-      "reviewedAt": "2026-11-25",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
-      "sourceHash": "4993a46e8e14b1bab08637445465cc9fc03fddd16b37f0b7125874c2e55a25f2",
-      "translationHash": "a2d189a468db112aed342afcdb922789259d7be9bdb34a7d71a6dd20f473e73a",
+      "sourceHash": "7ea273c20cdcb36fe0de6c7588a845211b550b4d0ef5402b4c69a3a0096d7528",
+      "translationHash": "6ee369fee0f66571c96f24ec2df264356759edb83bc8d1f65b1194011f32a657",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/agile-software-development-methodology.json",
-      "evidenceHash": "d26e6e2c1c74a7ec1d4c9308893f79452addc5a4868062816d3379f590539dc6",
-      "scopeIncomplete": true
+      "evidenceHash": "92e4a6e2676ec35c2257b6c887d25720249a51ce61bf2b1feda2d27212146615"
     },
     "post/ai-agent-architecture-design/index.ar.md": {
       "source": "post/ai-agent-architecture-design/index.md",

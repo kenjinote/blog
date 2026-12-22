@@ -2,6 +2,7 @@
 title: "敏捷开发：拥抱变化的现代软件工程"
 description: "Scrum、看板以及敏捷软件开发宣言的精髓。"
 date: 2026-10-02T11:17:38+09:00
+lastmod: 2026-12-22T00:00:00+09:00
 slug: agile-software-development-methodology
 categories:
   - software-development
@@ -28,7 +29,7 @@ image: eyecatch.jpg
 
 ## 2. 敏捷软件开发宣言的诞生
 
-2001年，17位软件开发过程和方法论专家聚集在犹他州雪鸟（Snowbird）的滑雪胜地。由于对繁重过程的反感，他们讨论了更轻量、适应性更强的软件开发方法，并汇集成了一份宣言。这就是“敏捷软件开发宣言（Agile Manifesto）”。
+2001年，17位软件开发过程和方法论专家聚集在犹他州雪鸟（Snowbird）的滑雪胜地。由于对繁重过程的反感，他们讨论了更轻量、适应性更强的软件开发方法，并汇集成了一份宣言。这就是“敏捷软件开发宣言（Agile Manifesto）”。 ([Agile Manifesto history](https://agilemanifesto.org/history.html))
 
 该宣言强调了以下四个价值观：
 
@@ -51,15 +52,16 @@ graph TD
     A --> C["Complicated (繁杂)"]
     A --> D["Complex (复杂)"]
     A --> E["Chaotic (混乱)"]
-    A --> F["Confusion (无序)"]
+    A --> F["Confused（困惑）"]
 ```
 
 *   **Clear（清晰）**: 因果关系对任何人来说都清晰可见的状态。适用最佳实践（Best Practice）。
 *   **Complicated（繁杂）**: 通过分析因果关系才能理解的状态。需要专家的良好实践（Good Practice）。
 *   **Complex（复杂）**: 因果关系只能在事后才可知的状态。需要试错和涌现实践（Emergent Practice）。
 *   **Chaotic（混乱）**: 不存在因果关系的状态。需要通过迅速行动来应对（Novel Practice）。
+* **Confused（困惑）**：无法确定适用哪个领域的状态。应先澄清情境，再选择处理方式。
 
-许多软件开发都属于“Complex（复杂）”领域。市场需求、技术进步、团队内部沟通等众多变量相互影响，因此事先的周密计划（瀑布模型）是无效的。敏捷是通过反复进行“探测（Probe）→ 感知（Sense）→ 响应（Respond）”的短周期循环，来适应这个复杂领域的框架。
+许多软件开发工作包含复杂因素，其结果难以可靠地预先预测。在这类工作中，较短的反馈周期有助于试验、学习并调整计划。这并不意味着瀑布模型不适用于所有项目。 ([Cynefin Domains](https://cynefin.io/wiki/Cynefin_Domains))
 
 ## 4. Scrum：基于经验主义的框架
 
@@ -69,13 +71,13 @@ Scrum 由三个经验主义支柱支撑：“透明度（Transparency）”、�
 
 ### Scrum 的角色（Accountabilities）
 
-1.  **产品负责人（PO）**: 负责将产品的价值最大化。决定要做什么（What）。
+1. **产品负责人（PO）**：对最大化产品价值负责，并管理和排序产品待办列表（Product Backlog）。
 2.  **Scrum Master（SM）**: 是一位服务型领导者，帮助团队正确理解和实践 Scrum。
 3.  **开发者（Developers）**: 实际创建增量（有价值的产品部分）的专家群体。决定如何做（How）。
 
 ### Scrum 的事件
 
-Scrum 以被称为“Sprint”的时间盒（通常为1到4周）为基本单位，执行以下事件：
+Sprint的固定时长为一个月或更短，并包含以下事件。Daily Scrum是面向开发者的15分钟事件。 ([Scrum Guide](https://scrumguides.org/scrum-guide.html))
 
 *   **Sprint 计划会议**: 计划在 Sprint 中要达成什么以及如何达成。
 *   **每日 Scrum**: 每天15分钟，开发者同步进度并调整计划。
@@ -97,7 +99,7 @@ graph LR
     C -- "Pull" --> D["Done"]
 ```
 
-与 Scrum 强调基于时间盒（Sprint）的“迭代”不同，看板强调工作的“流动（Flow）”。通过限制 WIP，可以防止投入超出团队能力的工作，从而使瓶颈显现出来。基于利特尔法则（Lead Time = WIP / Throughput），这实现了交付周期的缩短和质量的提高。
+限制WIP有助于显现排队和瓶颈。在稳定系统中，利特尔法则表示：平均前置时间 = 平均WIP / 平均吞吐量。这个关系本身并不能保证质量提高。 ([Kanban University](https://kanban.university/are-you-ready-to-play-the-littles-law-game/))
 
 ## 6. 技术卓越与 XP（极限编程）
 

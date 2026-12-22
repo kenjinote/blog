@@ -2,6 +2,7 @@
 title: "Pengembangan Agile: Rekayasa Perangkat Lunak Modern yang Merangkul Perubahan"
 description: "Esensi dari Scrum, Kanban, dan Manifesto Pengembangan Perangkat Lunak Agile."
 date: 2026-10-02T11:17:38+09:00
+lastmod: 2026-12-22T00:00:00+09:00
 slug: agile-software-development-methodology
 categories:
   - software-development
@@ -28,7 +29,7 @@ Namun, perangkat lunak adalah 'produk pemikiran' yang tidak memiliki entitas fis
 
 ## 2. Kelahiran Manifesto Pengembangan Perangkat Lunak Agile
 
-Pada tahun 2001, 17 pakar metodologi dan proses pengembangan perangkat lunak berkumpul di resor ski Snowbird di Utah. Karena penolakan terhadap proses yang berat dan ekstensif, mereka mendiskusikan metode pengembangan perangkat lunak yang lebih ringan dan adaptif, serta menyusun sebuah manifesto. Inilah 'Manifesto Pengembangan Perangkat Lunak Agile (Agile Manifesto)'.
+Pada tahun 2001, 17 pakar metodologi dan proses pengembangan perangkat lunak berkumpul di resor ski Snowbird di Utah. Karena penolakan terhadap proses yang berat dan ekstensif, mereka mendiskusikan metode pengembangan perangkat lunak yang lebih ringan dan adaptif, serta menyusun sebuah manifesto. Inilah 'Manifesto Pengembangan Perangkat Lunak Agile (Agile Manifesto)'. ([Agile Manifesto history](https://agilemanifesto.org/history.html))
 
 Manifesto tersebut menekankan pada 4 nilai berikut:
 
@@ -51,15 +52,16 @@ graph TD
     A --> C["Complicated (Rumit)"]
     A --> D["Complex (Kompleks)"]
     A --> E["Chaotic (Kacau)"]
-    A --> F["Confusion (Kekacauan)"]
+    A --> F["Confused (Bingung)"]
 ```
 
 *   **Clear (Jelas)**: Keadaan di mana hubungan sebab dan akibat diketahui oleh semua orang. Praktik terbaik (best practice) berlaku.
 *   **Complicated (Rumit)**: Keadaan di mana hubungan sebab dan akibat dapat dipahami melalui analisis. Memerlukan praktik yang baik (good practice) dari para ahli.
 *   **Complex (Kompleks)**: Keadaan di mana sebab dan akibat hanya dapat diketahui setelah kejadian. Memerlukan uji coba (trial and error) dan praktik yang muncul (Emergent Practice).
 *   **Chaotic (Kacau)**: Keadaan di mana tidak ada hubungan sebab akibat. Membutuhkan tindakan cepat (Novel Practice).
+* **Confused (Bingung)**: Domain yang tepat belum jelas. Perjelas konteks sebelum memilih pendekatan.
 
-Sebagian besar pengembangan perangkat lunak termasuk dalam domain 'Complex (Kompleks)'. Karena banyak variabel, seperti kebutuhan pasar, kemajuan teknologi, dan komunikasi dalam tim yang saling memengaruhi, perencanaan terperinci sebelumnya (Waterfall) tidak akan berhasil. Agile adalah sebuah framework untuk beradaptasi dengan domain kompleks ini dengan mengulangi 'Probe (Uji) -> Sense (Rasakan) -> Respond (Tanggapi)' dalam siklus yang pendek.
+Banyak pekerjaan pengembangan perangkat lunak memiliki aspek kompleks yang hasilnya tidak dapat diprediksi dengan yakin. Dalam pekerjaan seperti ini, siklus umpan balik yang pendek membantu tim bereksperimen, belajar, dan menyesuaikan rencana. Ini tidak berarti model waterfall tidak cocok untuk setiap proyek. ([Cynefin Domains](https://cynefin.io/wiki/Cynefin_Domains))
 
 ## 4. Scrum: Framework Berbasis Empirisme
 
@@ -69,13 +71,13 @@ Scrum didukung oleh 3 pilar empirisme: 'Transparansi (Transparency)', 'Inspeksi 
 
 ### Peran dalam Scrum (Accountabilities)
 
-1.  **Product Owner (PO)**: Bertanggung jawab untuk memaksimalkan nilai produk. Menentukan apa (What) yang akan dibuat.
+1. **Product Owner (PO)**: Bertanggung jawab memaksimalkan nilai produk serta mengelola dan mengurutkan Product Backlog.
 2.  **Scrum Master (SM)**: Seorang pemimpin yang melayani (servant leader) yang membantu tim agar Scrum dipahami dan dipraktikkan dengan benar.
 3.  **Developers (Pengembang)**: Sekelompok ahli yang benar-benar membuat Increment (bagian dari produk yang bernilai). Menentukan bagaimana (How) membuatnya.
 
 ### Acara Scrum
 
-Scrum menggunakan batasan waktu (timebox) yang disebut 'Sprint' (biasanya 1 hingga 4 minggu) sebagai unit dasar, dan menjalankan acara-acara berikut:
+Sprint memiliki durasi tetap paling lama satu bulan dan mencakup acara-acara berikut. Daily Scrum adalah acara 15 menit bagi Developers. ([Scrum Guide](https://scrumguides.org/scrum-guide.html))
 
 *   **Sprint Planning**: Merencanakan apa dan bagaimana hal itu akan dicapai dalam sprint.
 *   **Daily Scrum**: 15 menit setiap hari, pengembang menyinkronkan kemajuan dan menyesuaikan rencana.
@@ -97,7 +99,7 @@ graph LR
     C -- "Pull" --> D["Done"]
 ```
 
-Sementara Scrum menekankan 'iterasi' melalui timebox (Sprint), Kanban menekankan 'alur (flow)' pekerjaan. Dengan membatasi WIP, Kanban mencegah masuknya pekerjaan yang melebihi kapasitas tim dan menyoroti bottleneck (hambatan). Berdasarkan Hukum Little (Lead Time = WIP / Throughput), ini mewujudkan pengurangan lead time dan peningkatan kualitas.
+Batas WIP membantu memperlihatkan antrean dan hambatan. Dalam sistem yang stabil, Hukum Little menyatakan waktu tunggu rata-rata = WIP rata-rata / throughput rata-rata. Hubungan ini saja tidak menjamin peningkatan kualitas. ([Kanban University](https://kanban.university/are-you-ready-to-play-the-littles-law-game/))
 
 ## 6. Keunggulan Teknis dan XP (Extreme Programming)
 

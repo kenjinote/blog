@@ -1,446 +1,447 @@
 {
   "version": 1,
   "article": "Agile software development methodology",
-  "reviewedAt": "2026-11-25",
+  "reviewedAt": "2026-12-22",
   "source": "post/agile-software-development-methodology/index.md",
-  "sourceHash": "4993a46e8e14b1bab08637445465cc9fc03fddd16b37f0b7125874c2e55a25f2",
-  "scope": "Compared the complete Japanese source and all twelve available translations, including the title, six numbered sections, conclusion, terminology, the Agile Manifesto values, Cynefin diagram, Scrum accountabilities/events, Kanban flow diagram, Little’s Law formula, and link scope. Verified matching heading counts and both Mermaid graph structures. Corrected verified wording issues in the Traditional Chinese, Simplified Chinese, and Indonesian editions.",
+  "sourceHash": "7ea273c20cdcb36fe0de6c7588a845211b550b4d0ef5402b4c69a3a0096d7528",
+  "scope": "Rechecked the complete Japanese source and all twelve available translations after correcting factual and terminology issues. Compared the title, six sections, conclusion, the four Agile values, Cynefin domains, Scrum accountabilities/events, Kanban/WIP, Little’s Law, both Mermaid diagrams and all link targets. Corrected Scrum Sprint duration and Product Owner wording, qualified claims about complex software work, added the Confused Cynefin domain, limited Little’s Law to stable systems, removed the unsupported quality guarantee, and added primary-source links.",
   "findings": [
-    "Traditional Chinese: changed “usable software” to “operational software” for the Agile Manifesto value “working software”; corrected WIP from “half-finished goods” to 在製品.",
-    "Simplified Chinese: clarified “working software” as 可正常运行的软件 in the manifesto and XP section.",
-    "Indonesian: repaired an ungrammatical introduction to Kanban."
+    "Updated the Cynefin diagram and domain list to use Confused for uncertainty about which domain applies; added an explanation of that state and qualified the claim that all software development is complex.",
+    "Aligned Scrum wording with the Scrum Guide: Sprints have a fixed duration of one month or less, the Daily Scrum is a 15-minute Developers event, and the Product Owner manages and orders the Product Backlog while the Developers plan their work.",
+    "Corrected Little’s Law wording to state the average lead-time/WIP/throughput relation only for a stable system and removed the unsupported claim that applying it itself improves quality.",
+    "Added direct references to Agile Manifesto history, Cynefin domains, the Scrum Guide, and Kanban University; updated all twelve translation editions and exact-hash review records."
   ],
   "reviews": {
     "post/agile-software-development-methodology/index.en.md": {
       "source": "post/agile-software-development-methodology/index.md",
-      "sourceHash": "4993a46e8e14b1bab08637445465cc9fc03fddd16b37f0b7125874c2e55a25f2",
-      "translationHash": "3f70264fda1e99e576749f088089fea37d267ec87f8ae0f5238e0f2d9cf77dad",
-      "reviewedAt": "2026-11-25",
+      "sourceHash": "7ea273c20cdcb36fe0de6c7588a845211b550b4d0ef5402b4c69a3a0096d7528",
+      "translationHash": "d6e7764509b873eb79f05a8cb01e7b385fa7fd8a7fde05a2e66ee3e89a1b2b82",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "summary": "Compared the complete en edition with the Japanese source across all sections, terminology, two diagrams, Little’s Law, and link scope. Checked Agile Manifesto values and their left/right note, Cynefin terms, Scrum accountabilities and events, Kanban/WIP terminology, XP, and conclusion against the Japanese source.",
+      "summary": "Rechecked the complete md edition against the revised Japanese source across all six numbered sections, the conclusion, terminology, both diagrams, Little’s Law, and links. Verified the updated Cynefin, Scrum, and Kanban explanations and the four primary-source references.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the title, six numbered sections and conclusion, Agile Manifesto values, Cynefin explanation, Scrum, Kanban, XP, and conclusion with the complete Japanese source."
+          "note": "Compared the title, all six numbered sections and conclusion with the Japanese source; checked corrected Cynefin, Scrum, complex-work and Kanban claims."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked Agile Manifesto values and their left/right note, Cynefin terms, Scrum accountabilities and events, Kanban/WIP terminology, XP, and conclusion against the Japanese source."
+          "note": "Checked all four Agile values, the five Cynefin domains including Confused, Scrum accountabilities/events, Kanban/WIP, XP and localized specialist terms."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the localized Little’s Law relation: lead time = average WIP / throughput under a stable flow. No other mathematical formulas occur."
+          "note": "Checked Little’s Law as average lead time = average WIP / average throughput, explicitly limited to a stable system; no other mathematical formulas occur."
         },
         "code": {
           "status": "checked",
-          "note": "Compared both Mermaid diagrams’ nodes and directed edges with the Japanese source. No executable code samples occur."
+          "note": "Compared both Mermaid diagrams with the source: Cynefin root and five domain edges, and Kanban’s four states, three pull transitions and WIP limits. No executable code samples occur."
         },
         "links": {
-          "status": "not_applicable",
-          "note": "The Japanese source and all twelve translations contain no hyperlinks or external references."
+          "status": "checked",
+          "note": "Checked the Agile Manifesto history, Cynefin Domains, Scrum Guide and Kanban University links present in this edition."
         }
       },
       "limitations": [
-        "Review performed by Codex (AI); no human editor or native-language reviewer has confirmed idiom or terminology.",
-        "This record covers only this language edition and the exact source and translation hashes listed.",
-        "Claims in the Japanese source were checked for translation fidelity; this pass was not an independent fact-check of Agile, Cynefin, Scrum, or XP literature."
+        "Review performed by Codex (AI); no human editor or native-language reviewer has confirmed idiom, specialist terminology, or publication readiness.",
+        "This record applies to this language edition and the exact source and translation hashes listed.",
+        "The factual checks are based on the cited official sources and do not replace independent subject-matter review or final rendered-page and post-publication checks."
       ]
     },
     "post/agile-software-development-methodology/index.de.md": {
       "source": "post/agile-software-development-methodology/index.md",
-      "sourceHash": "4993a46e8e14b1bab08637445465cc9fc03fddd16b37f0b7125874c2e55a25f2",
-      "translationHash": "d710d14f98fa631d4f50afee04c641d458bfc6c68cf705df451e13e5bc67e042",
-      "reviewedAt": "2026-11-25",
+      "sourceHash": "7ea273c20cdcb36fe0de6c7588a845211b550b4d0ef5402b4c69a3a0096d7528",
+      "translationHash": "fe0f62d332f84f8e1e95f1e84e7515be60c4a599c7fa307e173a15a8351bc848",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "summary": "Compared the complete de edition with the Japanese source across all sections, terminology, two diagrams, Little’s Law, and link scope. Checked Agile Manifest values and note, Cynefin terminology, Scrum responsibilities and events, Kanban/WIP, Little’s Law, and XP terminology against the Japanese source.",
+      "summary": "Rechecked the complete md edition against the revised Japanese source across all six numbered sections, the conclusion, terminology, both diagrams, Little’s Law, and links. Verified the updated Cynefin, Scrum, and Kanban explanations and the four primary-source references.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the title, six numbered sections and conclusion, Agile Manifesto values, Cynefin explanation, Scrum, Kanban, XP, and conclusion with the complete Japanese source."
+          "note": "Compared the title, all six numbered sections and conclusion with the Japanese source; checked corrected Cynefin, Scrum, complex-work and Kanban claims."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked Agile Manifest values and note, Cynefin terminology, Scrum responsibilities and events, Kanban/WIP, Little’s Law, and XP terminology against the Japanese source."
+          "note": "Checked all four Agile values, the five Cynefin domains including Confused, Scrum accountabilities/events, Kanban/WIP, XP and localized specialist terms."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the localized Little’s Law relation: lead time = average WIP / throughput under a stable flow. No other mathematical formulas occur."
+          "note": "Checked Little’s Law as average lead time = average WIP / average throughput, explicitly limited to a stable system; no other mathematical formulas occur."
         },
         "code": {
           "status": "checked",
-          "note": "Compared both Mermaid diagrams’ nodes and directed edges with the Japanese source. No executable code samples occur."
+          "note": "Compared both Mermaid diagrams with the source: Cynefin root and five domain edges, and Kanban’s four states, three pull transitions and WIP limits. No executable code samples occur."
         },
         "links": {
-          "status": "not_applicable",
-          "note": "The Japanese source and all twelve translations contain no hyperlinks or external references."
+          "status": "checked",
+          "note": "Checked the Agile Manifesto history, Cynefin Domains, Scrum Guide and Kanban University links present in this edition."
         }
       },
       "limitations": [
-        "Review performed by Codex (AI); no human editor or native-language reviewer has confirmed idiom or terminology.",
-        "This record covers only this language edition and the exact source and translation hashes listed.",
-        "Claims in the Japanese source were checked for translation fidelity; this pass was not an independent fact-check of Agile, Cynefin, Scrum, or XP literature."
+        "Review performed by Codex (AI); no human editor or native-language reviewer has confirmed idiom, specialist terminology, or publication readiness.",
+        "This record applies to this language edition and the exact source and translation hashes listed.",
+        "The factual checks are based on the cited official sources and do not replace independent subject-matter review or final rendered-page and post-publication checks."
       ]
     },
     "post/agile-software-development-methodology/index.es.md": {
       "source": "post/agile-software-development-methodology/index.md",
-      "sourceHash": "4993a46e8e14b1bab08637445465cc9fc03fddd16b37f0b7125874c2e55a25f2",
-      "translationHash": "575640b55766768e009276a036b11e86a3d8fa58bf3e5ee5746a9fc46b535ced",
-      "reviewedAt": "2026-11-25",
+      "sourceHash": "7ea273c20cdcb36fe0de6c7588a845211b550b4d0ef5402b4c69a3a0096d7528",
+      "translationHash": "abfd230805c1bdc4aff6613ec7642ee6e929f50bdeba7ce0ead71eb5cf60e2a6",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "summary": "Compared the complete es edition with the Japanese source across all sections, terminology, two diagrams, Little’s Law, and link scope. Checked the four Agile values, Cynefin domain labels and descriptions, Scrum roles/events, Kanban/WIP, Little’s Law, and XP terms against the Japanese source.",
+      "summary": "Rechecked the complete md edition against the revised Japanese source across all six numbered sections, the conclusion, terminology, both diagrams, Little’s Law, and links. Verified the updated Cynefin, Scrum, and Kanban explanations and the four primary-source references.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the title, six numbered sections and conclusion, Agile Manifesto values, Cynefin explanation, Scrum, Kanban, XP, and conclusion with the complete Japanese source."
+          "note": "Compared the title, all six numbered sections and conclusion with the Japanese source; checked corrected Cynefin, Scrum, complex-work and Kanban claims."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked the four Agile values, Cynefin domain labels and descriptions, Scrum roles/events, Kanban/WIP, Little’s Law, and XP terms against the Japanese source."
+          "note": "Checked all four Agile values, the five Cynefin domains including Confused, Scrum accountabilities/events, Kanban/WIP, XP and localized specialist terms."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the localized Little’s Law relation: lead time = average WIP / throughput under a stable flow. No other mathematical formulas occur."
+          "note": "Checked Little’s Law as average lead time = average WIP / average throughput, explicitly limited to a stable system; no other mathematical formulas occur."
         },
         "code": {
           "status": "checked",
-          "note": "Compared both Mermaid diagrams’ nodes and directed edges with the Japanese source. No executable code samples occur."
+          "note": "Compared both Mermaid diagrams with the source: Cynefin root and five domain edges, and Kanban’s four states, three pull transitions and WIP limits. No executable code samples occur."
         },
         "links": {
-          "status": "not_applicable",
-          "note": "The Japanese source and all twelve translations contain no hyperlinks or external references."
+          "status": "checked",
+          "note": "Checked the Agile Manifesto history, Cynefin Domains, Scrum Guide and Kanban University links present in this edition."
         }
       },
       "limitations": [
-        "Review performed by Codex (AI); no human editor or native-language reviewer has confirmed idiom or terminology.",
-        "This record covers only this language edition and the exact source and translation hashes listed.",
-        "Claims in the Japanese source were checked for translation fidelity; this pass was not an independent fact-check of Agile, Cynefin, Scrum, or XP literature."
+        "Review performed by Codex (AI); no human editor or native-language reviewer has confirmed idiom, specialist terminology, or publication readiness.",
+        "This record applies to this language edition and the exact source and translation hashes listed.",
+        "The factual checks are based on the cited official sources and do not replace independent subject-matter review or final rendered-page and post-publication checks."
       ]
     },
     "post/agile-software-development-methodology/index.fr.md": {
       "source": "post/agile-software-development-methodology/index.md",
-      "sourceHash": "4993a46e8e14b1bab08637445465cc9fc03fddd16b37f0b7125874c2e55a25f2",
-      "translationHash": "4fd0a83f199060efe5bb99557b6a006389834c388b0c4a600c7cf6696cf71ce7",
-      "reviewedAt": "2026-11-25",
+      "sourceHash": "7ea273c20cdcb36fe0de6c7588a845211b550b4d0ef5402b4c69a3a0096d7528",
+      "translationHash": "556cce9167b29d404ff0f9ef1b0eb79c199a2c653815eae9aae974c69394408a",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "summary": "Compared the complete fr edition with the Japanese source across all sections, terminology, two diagrams, Little’s Law, and link scope. Checked the four Agile values, Cynefin domain labels and descriptions, Scrum roles/events, Kanban/WIP, Little’s Law, and XP terms against the Japanese source.",
+      "summary": "Rechecked the complete md edition against the revised Japanese source across all six numbered sections, the conclusion, terminology, both diagrams, Little’s Law, and links. Verified the updated Cynefin, Scrum, and Kanban explanations and the four primary-source references.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the title, six numbered sections and conclusion, Agile Manifesto values, Cynefin explanation, Scrum, Kanban, XP, and conclusion with the complete Japanese source."
+          "note": "Compared the title, all six numbered sections and conclusion with the Japanese source; checked corrected Cynefin, Scrum, complex-work and Kanban claims."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked the four Agile values, Cynefin domain labels and descriptions, Scrum roles/events, Kanban/WIP, Little’s Law, and XP terms against the Japanese source."
+          "note": "Checked all four Agile values, the five Cynefin domains including Confused, Scrum accountabilities/events, Kanban/WIP, XP and localized specialist terms."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the localized Little’s Law relation: lead time = average WIP / throughput under a stable flow. No other mathematical formulas occur."
+          "note": "Checked Little’s Law as average lead time = average WIP / average throughput, explicitly limited to a stable system; no other mathematical formulas occur."
         },
         "code": {
           "status": "checked",
-          "note": "Compared both Mermaid diagrams’ nodes and directed edges with the Japanese source. No executable code samples occur."
+          "note": "Compared both Mermaid diagrams with the source: Cynefin root and five domain edges, and Kanban’s four states, three pull transitions and WIP limits. No executable code samples occur."
         },
         "links": {
-          "status": "not_applicable",
-          "note": "The Japanese source and all twelve translations contain no hyperlinks or external references."
+          "status": "checked",
+          "note": "Checked the Agile Manifesto history, Cynefin Domains, Scrum Guide and Kanban University links present in this edition."
         }
       },
       "limitations": [
-        "Review performed by Codex (AI); no human editor or native-language reviewer has confirmed idiom or terminology.",
-        "This record covers only this language edition and the exact source and translation hashes listed.",
-        "Claims in the Japanese source were checked for translation fidelity; this pass was not an independent fact-check of Agile, Cynefin, Scrum, or XP literature."
+        "Review performed by Codex (AI); no human editor or native-language reviewer has confirmed idiom, specialist terminology, or publication readiness.",
+        "This record applies to this language edition and the exact source and translation hashes listed.",
+        "The factual checks are based on the cited official sources and do not replace independent subject-matter review or final rendered-page and post-publication checks."
       ]
     },
     "post/agile-software-development-methodology/index.pt.md": {
       "source": "post/agile-software-development-methodology/index.md",
-      "sourceHash": "4993a46e8e14b1bab08637445465cc9fc03fddd16b37f0b7125874c2e55a25f2",
-      "translationHash": "5dcff19c7c51bcd360397bd20f27a0ab593b6844303426f0e325d0052685084f",
-      "reviewedAt": "2026-11-25",
+      "sourceHash": "7ea273c20cdcb36fe0de6c7588a845211b550b4d0ef5402b4c69a3a0096d7528",
+      "translationHash": "a4fdb70507d558f21fc3e9755414536be775a842da67561eb8b742e5d9b5f093",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "summary": "Compared the complete pt edition with the Japanese source across all sections, terminology, two diagrams, Little’s Law, and link scope. Checked the four Agile values, Cynefin domains, Scrum accountabilities/events, Kanban/WIP, Little’s Law formula, and XP terminology against the Japanese source.",
+      "summary": "Rechecked the complete md edition against the revised Japanese source across all six numbered sections, the conclusion, terminology, both diagrams, Little’s Law, and links. Verified the updated Cynefin, Scrum, and Kanban explanations and the four primary-source references.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the title, six numbered sections and conclusion, Agile Manifesto values, Cynefin explanation, Scrum, Kanban, XP, and conclusion with the complete Japanese source."
+          "note": "Compared the title, all six numbered sections and conclusion with the Japanese source; checked corrected Cynefin, Scrum, complex-work and Kanban claims."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked the four Agile values, Cynefin domains, Scrum accountabilities/events, Kanban/WIP, Little’s Law formula, and XP terminology against the Japanese source."
+          "note": "Checked all four Agile values, the five Cynefin domains including Confused, Scrum accountabilities/events, Kanban/WIP, XP and localized specialist terms."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the localized Little’s Law relation: lead time = average WIP / throughput under a stable flow. No other mathematical formulas occur."
+          "note": "Checked Little’s Law as average lead time = average WIP / average throughput, explicitly limited to a stable system; no other mathematical formulas occur."
         },
         "code": {
           "status": "checked",
-          "note": "Compared both Mermaid diagrams’ nodes and directed edges with the Japanese source. No executable code samples occur."
+          "note": "Compared both Mermaid diagrams with the source: Cynefin root and five domain edges, and Kanban’s four states, three pull transitions and WIP limits. No executable code samples occur."
         },
         "links": {
-          "status": "not_applicable",
-          "note": "The Japanese source and all twelve translations contain no hyperlinks or external references."
+          "status": "checked",
+          "note": "Checked the Agile Manifesto history, Cynefin Domains, Scrum Guide and Kanban University links present in this edition."
         }
       },
       "limitations": [
-        "Review performed by Codex (AI); no human editor or native-language reviewer has confirmed idiom or terminology.",
-        "This record covers only this language edition and the exact source and translation hashes listed.",
-        "Claims in the Japanese source were checked for translation fidelity; this pass was not an independent fact-check of Agile, Cynefin, Scrum, or XP literature."
+        "Review performed by Codex (AI); no human editor or native-language reviewer has confirmed idiom, specialist terminology, or publication readiness.",
+        "This record applies to this language edition and the exact source and translation hashes listed.",
+        "The factual checks are based on the cited official sources and do not replace independent subject-matter review or final rendered-page and post-publication checks."
       ]
     },
     "post/agile-software-development-methodology/index.id.md": {
       "source": "post/agile-software-development-methodology/index.md",
-      "sourceHash": "4993a46e8e14b1bab08637445465cc9fc03fddd16b37f0b7125874c2e55a25f2",
-      "translationHash": "d491dd086a667f58713478b1594af9bad728ee8eb21195142404c1555b1e357a",
-      "reviewedAt": "2026-11-25",
+      "sourceHash": "7ea273c20cdcb36fe0de6c7588a845211b550b4d0ef5402b4c69a3a0096d7528",
+      "translationHash": "c3d6ddad9d31be14d8c6ad6c1f60ce2ca133eb29c8611a27f3c6ae7ccb70f1c4",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "summary": "Compared the complete id edition with the Japanese source across all sections, terminology, two diagrams, Little’s Law, and link scope. Checked the four Agile values, Cynefin domains, Scrum accountabilities/events, Kanban/WIP, Little’s Law formula, and XP terminology; repaired the Kanban introduction.",
+      "summary": "Rechecked the complete md edition against the revised Japanese source across all six numbered sections, the conclusion, terminology, both diagrams, Little’s Law, and links. Verified the updated Cynefin, Scrum, and Kanban explanations and the four primary-source references.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the title, six numbered sections and conclusion, Agile Manifesto values, Cynefin explanation, Scrum, Kanban, XP, and conclusion with the complete Japanese source."
+          "note": "Compared the title, all six numbered sections and conclusion with the Japanese source; checked corrected Cynefin, Scrum, complex-work and Kanban claims."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked the four Agile values, Cynefin domains, Scrum accountabilities/events, Kanban/WIP, Little’s Law formula, and XP terminology; repaired the Kanban introduction."
+          "note": "Checked all four Agile values, the five Cynefin domains including Confused, Scrum accountabilities/events, Kanban/WIP, XP and localized specialist terms."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the localized Little’s Law relation: lead time = average WIP / throughput under a stable flow. No other mathematical formulas occur."
+          "note": "Checked Little’s Law as average lead time = average WIP / average throughput, explicitly limited to a stable system; no other mathematical formulas occur."
         },
         "code": {
           "status": "checked",
-          "note": "Compared both Mermaid diagrams’ nodes and directed edges with the Japanese source. No executable code samples occur."
+          "note": "Compared both Mermaid diagrams with the source: Cynefin root and five domain edges, and Kanban’s four states, three pull transitions and WIP limits. No executable code samples occur."
         },
         "links": {
-          "status": "not_applicable",
-          "note": "The Japanese source and all twelve translations contain no hyperlinks or external references."
+          "status": "checked",
+          "note": "Checked the Agile Manifesto history, Cynefin Domains, Scrum Guide and Kanban University links present in this edition."
         }
       },
       "limitations": [
-        "Review performed by Codex (AI); no human editor or native-language reviewer has confirmed idiom or terminology.",
-        "This record covers only this language edition and the exact source and translation hashes listed.",
-        "Claims in the Japanese source were checked for translation fidelity; this pass was not an independent fact-check of Agile, Cynefin, Scrum, or XP literature."
+        "Review performed by Codex (AI); no human editor or native-language reviewer has confirmed idiom, specialist terminology, or publication readiness.",
+        "This record applies to this language edition and the exact source and translation hashes listed.",
+        "The factual checks are based on the cited official sources and do not replace independent subject-matter review or final rendered-page and post-publication checks."
       ]
     },
     "post/agile-software-development-methodology/index.ko.md": {
       "source": "post/agile-software-development-methodology/index.md",
-      "sourceHash": "4993a46e8e14b1bab08637445465cc9fc03fddd16b37f0b7125874c2e55a25f2",
-      "translationHash": "1f092f26d3fa59979f31273f729026a96dbfcefc35ef34c3a4b52bbc24e8b3ab",
-      "reviewedAt": "2026-11-25",
+      "sourceHash": "7ea273c20cdcb36fe0de6c7588a845211b550b4d0ef5402b4c69a3a0096d7528",
+      "translationHash": "0d12754819b59d1e6be87441479f09780bb6d7db5374c9d2037b4f554fe48d1a",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "summary": "Compared the complete ko edition with the Japanese source across all sections, terminology, two diagrams, Little’s Law, and link scope. Checked the four Agile values and explanatory note, Cynefin domains, Scrum accountabilities/events, Kanban/WIP, Little’s Law, and XP terminology against the Japanese source.",
+      "summary": "Rechecked the complete md edition against the revised Japanese source across all six numbered sections, the conclusion, terminology, both diagrams, Little’s Law, and links. Verified the updated Cynefin, Scrum, and Kanban explanations and the four primary-source references.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the title, six numbered sections and conclusion, Agile Manifesto values, Cynefin explanation, Scrum, Kanban, XP, and conclusion with the complete Japanese source."
+          "note": "Compared the title, all six numbered sections and conclusion with the Japanese source; checked corrected Cynefin, Scrum, complex-work and Kanban claims."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked the four Agile values and explanatory note, Cynefin domains, Scrum accountabilities/events, Kanban/WIP, Little’s Law, and XP terminology against the Japanese source."
+          "note": "Checked all four Agile values, the five Cynefin domains including Confused, Scrum accountabilities/events, Kanban/WIP, XP and localized specialist terms."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the localized Little’s Law relation: lead time = average WIP / throughput under a stable flow. No other mathematical formulas occur."
+          "note": "Checked Little’s Law as average lead time = average WIP / average throughput, explicitly limited to a stable system; no other mathematical formulas occur."
         },
         "code": {
           "status": "checked",
-          "note": "Compared both Mermaid diagrams’ nodes and directed edges with the Japanese source. No executable code samples occur."
+          "note": "Compared both Mermaid diagrams with the source: Cynefin root and five domain edges, and Kanban’s four states, three pull transitions and WIP limits. No executable code samples occur."
         },
         "links": {
-          "status": "not_applicable",
-          "note": "The Japanese source and all twelve translations contain no hyperlinks or external references."
+          "status": "checked",
+          "note": "Checked the Agile Manifesto history, Cynefin Domains, Scrum Guide and Kanban University links present in this edition."
         }
       },
       "limitations": [
-        "Review performed by Codex (AI); no human editor or native-language reviewer has confirmed idiom or terminology.",
-        "This record covers only this language edition and the exact source and translation hashes listed.",
-        "Claims in the Japanese source were checked for translation fidelity; this pass was not an independent fact-check of Agile, Cynefin, Scrum, or XP literature."
+        "Review performed by Codex (AI); no human editor or native-language reviewer has confirmed idiom, specialist terminology, or publication readiness.",
+        "This record applies to this language edition and the exact source and translation hashes listed.",
+        "The factual checks are based on the cited official sources and do not replace independent subject-matter review or final rendered-page and post-publication checks."
       ]
     },
     "post/agile-software-development-methodology/index.ar.md": {
       "source": "post/agile-software-development-methodology/index.md",
-      "sourceHash": "4993a46e8e14b1bab08637445465cc9fc03fddd16b37f0b7125874c2e55a25f2",
-      "translationHash": "062149b815fe8b093e3c8c3ecd6236980c62a537f97c7bf61ad13cfc8774a695",
-      "reviewedAt": "2026-11-25",
+      "sourceHash": "7ea273c20cdcb36fe0de6c7588a845211b550b4d0ef5402b4c69a3a0096d7528",
+      "translationHash": "bb76ea2c5ed016878497201e0a75e9ad78fd0e4dc453e2bb30177dbeab117cd5",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "summary": "Compared the complete ar edition with the Japanese source across all sections, terminology, two diagrams, Little’s Law, and link scope. Checked the four Agile values, Cynefin domains, Scrum accountabilities/events, Kanban/WIP, localized Little’s Law formula, and XP terminology against the Japanese source.",
+      "summary": "Rechecked the complete md edition against the revised Japanese source across all six numbered sections, the conclusion, terminology, both diagrams, Little’s Law, and links. Verified the updated Cynefin, Scrum, and Kanban explanations and the four primary-source references.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the title, six numbered sections and conclusion, Agile Manifesto values, Cynefin explanation, Scrum, Kanban, XP, and conclusion with the complete Japanese source."
+          "note": "Compared the title, all six numbered sections and conclusion with the Japanese source; checked corrected Cynefin, Scrum, complex-work and Kanban claims."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked the four Agile values, Cynefin domains, Scrum accountabilities/events, Kanban/WIP, localized Little’s Law formula, and XP terminology against the Japanese source."
+          "note": "Checked all four Agile values, the five Cynefin domains including Confused, Scrum accountabilities/events, Kanban/WIP, XP and localized specialist terms."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the localized Little’s Law relation: lead time = average WIP / throughput under a stable flow. No other mathematical formulas occur."
+          "note": "Checked Little’s Law as average lead time = average WIP / average throughput, explicitly limited to a stable system; no other mathematical formulas occur."
         },
         "code": {
           "status": "checked",
-          "note": "Compared both Mermaid diagrams’ nodes and directed edges with the Japanese source. No executable code samples occur."
+          "note": "Compared both Mermaid diagrams with the source: Cynefin root and five domain edges, and Kanban’s four states, three pull transitions and WIP limits. No executable code samples occur."
         },
         "links": {
-          "status": "not_applicable",
-          "note": "The Japanese source and all twelve translations contain no hyperlinks or external references."
+          "status": "checked",
+          "note": "Checked the Agile Manifesto history, Cynefin Domains, Scrum Guide and Kanban University links present in this edition."
         }
       },
       "limitations": [
-        "Review performed by Codex (AI); no human editor or native-language reviewer has confirmed idiom or terminology.",
-        "This record covers only this language edition and the exact source and translation hashes listed.",
-        "Claims in the Japanese source were checked for translation fidelity; this pass was not an independent fact-check of Agile, Cynefin, Scrum, or XP literature."
+        "Review performed by Codex (AI); no human editor or native-language reviewer has confirmed idiom, specialist terminology, or publication readiness.",
+        "This record applies to this language edition and the exact source and translation hashes listed.",
+        "The factual checks are based on the cited official sources and do not replace independent subject-matter review or final rendered-page and post-publication checks."
       ]
     },
     "post/agile-software-development-methodology/index.hi.md": {
       "source": "post/agile-software-development-methodology/index.md",
-      "sourceHash": "4993a46e8e14b1bab08637445465cc9fc03fddd16b37f0b7125874c2e55a25f2",
-      "translationHash": "0499583e7d03862d07cc9d827156fb4f1aac47bcf780fb54634ec08953797d34",
-      "reviewedAt": "2026-11-25",
+      "sourceHash": "7ea273c20cdcb36fe0de6c7588a845211b550b4d0ef5402b4c69a3a0096d7528",
+      "translationHash": "888ae96053aa731f72a7cfbec8b78eae272482a5a43bb4262ffde98d9d60f67e",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "summary": "Compared the complete hi edition with the Japanese source across all sections, terminology, two diagrams, Little’s Law, and link scope. Checked the four Agile values, Cynefin domains, Scrum accountabilities/events, Kanban/WIP, Little’s Law, and XP terminology against the Japanese source.",
+      "summary": "Rechecked the complete md edition against the revised Japanese source across all six numbered sections, the conclusion, terminology, both diagrams, Little’s Law, and links. Verified the updated Cynefin, Scrum, and Kanban explanations and the four primary-source references.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the title, six numbered sections and conclusion, Agile Manifesto values, Cynefin explanation, Scrum, Kanban, XP, and conclusion with the complete Japanese source."
+          "note": "Compared the title, all six numbered sections and conclusion with the Japanese source; checked corrected Cynefin, Scrum, complex-work and Kanban claims."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked the four Agile values, Cynefin domains, Scrum accountabilities/events, Kanban/WIP, Little’s Law, and XP terminology against the Japanese source."
+          "note": "Checked all four Agile values, the five Cynefin domains including Confused, Scrum accountabilities/events, Kanban/WIP, XP and localized specialist terms."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the localized Little’s Law relation: lead time = average WIP / throughput under a stable flow. No other mathematical formulas occur."
+          "note": "Checked Little’s Law as average lead time = average WIP / average throughput, explicitly limited to a stable system; no other mathematical formulas occur."
         },
         "code": {
           "status": "checked",
-          "note": "Compared both Mermaid diagrams’ nodes and directed edges with the Japanese source. No executable code samples occur."
+          "note": "Compared both Mermaid diagrams with the source: Cynefin root and five domain edges, and Kanban’s four states, three pull transitions and WIP limits. No executable code samples occur."
         },
         "links": {
-          "status": "not_applicable",
-          "note": "The Japanese source and all twelve translations contain no hyperlinks or external references."
+          "status": "checked",
+          "note": "Checked the Agile Manifesto history, Cynefin Domains, Scrum Guide and Kanban University links present in this edition."
         }
       },
       "limitations": [
-        "Review performed by Codex (AI); no human editor or native-language reviewer has confirmed idiom or terminology.",
-        "This record covers only this language edition and the exact source and translation hashes listed.",
-        "Claims in the Japanese source were checked for translation fidelity; this pass was not an independent fact-check of Agile, Cynefin, Scrum, or XP literature."
+        "Review performed by Codex (AI); no human editor or native-language reviewer has confirmed idiom, specialist terminology, or publication readiness.",
+        "This record applies to this language edition and the exact source and translation hashes listed.",
+        "The factual checks are based on the cited official sources and do not replace independent subject-matter review or final rendered-page and post-publication checks."
       ]
     },
     "post/agile-software-development-methodology/index.ru.md": {
       "source": "post/agile-software-development-methodology/index.md",
-      "sourceHash": "4993a46e8e14b1bab08637445465cc9fc03fddd16b37f0b7125874c2e55a25f2",
-      "translationHash": "6845b59b71f96c2d661df740e0185251d4cafe2a0dfe25435af86f286a9fb46e",
-      "reviewedAt": "2026-11-25",
+      "sourceHash": "7ea273c20cdcb36fe0de6c7588a845211b550b4d0ef5402b4c69a3a0096d7528",
+      "translationHash": "eee961b1e01f5218f38ebbfd3064df055f78216dbd2e78db74eadc4e772212b2",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "summary": "Compared the complete ru edition with the Japanese source across all sections, terminology, two diagrams, Little’s Law, and link scope. Checked the four Agile values, Cynefin domains, Scrum accountabilities/events, Kanban/WIP, localized Little’s Law formula, and XP terminology against the Japanese source.",
+      "summary": "Rechecked the complete md edition against the revised Japanese source across all six numbered sections, the conclusion, terminology, both diagrams, Little’s Law, and links. Verified the updated Cynefin, Scrum, and Kanban explanations and the four primary-source references.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the title, six numbered sections and conclusion, Agile Manifesto values, Cynefin explanation, Scrum, Kanban, XP, and conclusion with the complete Japanese source."
+          "note": "Compared the title, all six numbered sections and conclusion with the Japanese source; checked corrected Cynefin, Scrum, complex-work and Kanban claims."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked the four Agile values, Cynefin domains, Scrum accountabilities/events, Kanban/WIP, localized Little’s Law formula, and XP terminology against the Japanese source."
+          "note": "Checked all four Agile values, the five Cynefin domains including Confused, Scrum accountabilities/events, Kanban/WIP, XP and localized specialist terms."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the localized Little’s Law relation: lead time = average WIP / throughput under a stable flow. No other mathematical formulas occur."
+          "note": "Checked Little’s Law as average lead time = average WIP / average throughput, explicitly limited to a stable system; no other mathematical formulas occur."
         },
         "code": {
           "status": "checked",
-          "note": "Compared both Mermaid diagrams’ nodes and directed edges with the Japanese source. No executable code samples occur."
+          "note": "Compared both Mermaid diagrams with the source: Cynefin root and five domain edges, and Kanban’s four states, three pull transitions and WIP limits. No executable code samples occur."
         },
         "links": {
-          "status": "not_applicable",
-          "note": "The Japanese source and all twelve translations contain no hyperlinks or external references."
+          "status": "checked",
+          "note": "Checked the Agile Manifesto history, Cynefin Domains, Scrum Guide and Kanban University links present in this edition."
         }
       },
       "limitations": [
-        "Review performed by Codex (AI); no human editor or native-language reviewer has confirmed idiom or terminology.",
-        "This record covers only this language edition and the exact source and translation hashes listed.",
-        "Claims in the Japanese source were checked for translation fidelity; this pass was not an independent fact-check of Agile, Cynefin, Scrum, or XP literature."
+        "Review performed by Codex (AI); no human editor or native-language reviewer has confirmed idiom, specialist terminology, or publication readiness.",
+        "This record applies to this language edition and the exact source and translation hashes listed.",
+        "The factual checks are based on the cited official sources and do not replace independent subject-matter review or final rendered-page and post-publication checks."
       ]
     },
     "post/agile-software-development-methodology/index.zh-cn.md": {
       "source": "post/agile-software-development-methodology/index.md",
-      "sourceHash": "4993a46e8e14b1bab08637445465cc9fc03fddd16b37f0b7125874c2e55a25f2",
-      "translationHash": "d532dacd4eea1b05182f9d8290c58cfa76c0aa1693991847987283e7f568fabf",
-      "reviewedAt": "2026-11-25",
+      "sourceHash": "7ea273c20cdcb36fe0de6c7588a845211b550b4d0ef5402b4c69a3a0096d7528",
+      "translationHash": "a8e90fc3438b84b3edbb1839fe18c8abfc7727fad86d1e8a11fca99ec8c1105d",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "summary": "Compared the complete zh-cn edition with the Japanese source across all sections, terminology, two diagrams, Little’s Law, and link scope. Checked the four Agile values and terminology for working software, Cynefin domains, Scrum accountabilities/events, Kanban/WIP, Little’s Law, and XP; clarified “working software” in both places.",
+      "summary": "Rechecked the complete md edition against the revised Japanese source across all six numbered sections, the conclusion, terminology, both diagrams, Little’s Law, and links. Verified the updated Cynefin, Scrum, and Kanban explanations and the four primary-source references.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the title, six numbered sections and conclusion, Agile Manifesto values, Cynefin explanation, Scrum, Kanban, XP, and conclusion with the complete Japanese source."
+          "note": "Compared the title, all six numbered sections and conclusion with the Japanese source; checked corrected Cynefin, Scrum, complex-work and Kanban claims."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked the four Agile values and terminology for working software, Cynefin domains, Scrum accountabilities/events, Kanban/WIP, Little’s Law, and XP; clarified “working software” in both places."
+          "note": "Checked all four Agile values, the five Cynefin domains including Confused, Scrum accountabilities/events, Kanban/WIP, XP and localized specialist terms."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the localized Little’s Law relation: lead time = average WIP / throughput under a stable flow. No other mathematical formulas occur."
+          "note": "Checked Little’s Law as average lead time = average WIP / average throughput, explicitly limited to a stable system; no other mathematical formulas occur."
         },
         "code": {
           "status": "checked",
-          "note": "Compared both Mermaid diagrams’ nodes and directed edges with the Japanese source. No executable code samples occur."
+          "note": "Compared both Mermaid diagrams with the source: Cynefin root and five domain edges, and Kanban’s four states, three pull transitions and WIP limits. No executable code samples occur."
         },
         "links": {
-          "status": "not_applicable",
-          "note": "The Japanese source and all twelve translations contain no hyperlinks or external references."
+          "status": "checked",
+          "note": "Checked the Agile Manifesto history, Cynefin Domains, Scrum Guide and Kanban University links present in this edition."
         }
       },
       "limitations": [
-        "Review performed by Codex (AI); no human editor or native-language reviewer has confirmed idiom or terminology.",
-        "This record covers only this language edition and the exact source and translation hashes listed.",
-        "Claims in the Japanese source were checked for translation fidelity; this pass was not an independent fact-check of Agile, Cynefin, Scrum, or XP literature."
+        "Review performed by Codex (AI); no human editor or native-language reviewer has confirmed idiom, specialist terminology, or publication readiness.",
+        "This record applies to this language edition and the exact source and translation hashes listed.",
+        "The factual checks are based on the cited official sources and do not replace independent subject-matter review or final rendered-page and post-publication checks."
       ]
     },
     "post/agile-software-development-methodology/index.zh-tw.md": {
       "source": "post/agile-software-development-methodology/index.md",
-      "sourceHash": "4993a46e8e14b1bab08637445465cc9fc03fddd16b37f0b7125874c2e55a25f2",
-      "translationHash": "a2d189a468db112aed342afcdb922789259d7be9bdb34a7d71a6dd20f473e73a",
-      "reviewedAt": "2026-11-25",
+      "sourceHash": "7ea273c20cdcb36fe0de6c7588a845211b550b4d0ef5402b4c69a3a0096d7528",
+      "translationHash": "6ee369fee0f66571c96f24ec2df264356759edb83bc8d1f65b1194011f32a657",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "summary": "Compared the complete zh-tw edition with the Japanese source across all sections, terminology, two diagrams, Little’s Law, and link scope. Checked the four Agile values and terminology for working software, Cynefin domains, Scrum accountabilities/events, Kanban/WIP, Little’s Law, and XP; corrected two terminology mismatches.",
+      "summary": "Rechecked the complete md edition against the revised Japanese source across all six numbered sections, the conclusion, terminology, both diagrams, Little’s Law, and links. Verified the updated Cynefin, Scrum, and Kanban explanations and the four primary-source references.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the title, six numbered sections and conclusion, Agile Manifesto values, Cynefin explanation, Scrum, Kanban, XP, and conclusion with the complete Japanese source."
+          "note": "Compared the title, all six numbered sections and conclusion with the Japanese source; checked corrected Cynefin, Scrum, complex-work and Kanban claims."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked the four Agile values and terminology for working software, Cynefin domains, Scrum accountabilities/events, Kanban/WIP, Little’s Law, and XP; corrected two terminology mismatches."
+          "note": "Checked all four Agile values, the five Cynefin domains including Confused, Scrum accountabilities/events, Kanban/WIP, XP and localized specialist terms."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the localized Little’s Law relation: lead time = average WIP / throughput under a stable flow. No other mathematical formulas occur."
+          "note": "Checked Little’s Law as average lead time = average WIP / average throughput, explicitly limited to a stable system; no other mathematical formulas occur."
         },
         "code": {
           "status": "checked",
-          "note": "Compared both Mermaid diagrams’ nodes and directed edges with the Japanese source. No executable code samples occur."
+          "note": "Compared both Mermaid diagrams with the source: Cynefin root and five domain edges, and Kanban’s four states, three pull transitions and WIP limits. No executable code samples occur."
         },
         "links": {
-          "status": "not_applicable",
-          "note": "The Japanese source and all twelve translations contain no hyperlinks or external references."
+          "status": "checked",
+          "note": "Checked the Agile Manifesto history, Cynefin Domains, Scrum Guide and Kanban University links present in this edition."
         }
       },
       "limitations": [
-        "Review performed by Codex (AI); no human editor or native-language reviewer has confirmed idiom or terminology.",
-        "This record covers only this language edition and the exact source and translation hashes listed.",
-        "Claims in the Japanese source were checked for translation fidelity; this pass was not an independent fact-check of Agile, Cynefin, Scrum, or XP literature."
+        "Review performed by Codex (AI); no human editor or native-language reviewer has confirmed idiom, specialist terminology, or publication readiness.",
+        "This record applies to this language edition and the exact source and translation hashes listed.",
+        "The factual checks are based on the cited official sources and do not replace independent subject-matter review or final rendered-page and post-publication checks."
       ]
     }
   }

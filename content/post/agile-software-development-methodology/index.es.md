@@ -2,6 +2,7 @@
 title: "Desarrollo Ágil: Abrazando el Cambio en la Ingeniería de Software Moderna"
 description: "La esencia de Scrum, Kanban y el Manifiesto Ágil para el Desarrollo de Software."
 date: 2026-10-02T11:17:38+09:00
+lastmod: 2026-12-22T00:00:00+09:00
 slug: agile-software-development-methodology
 categories:
   - software-development
@@ -28,7 +29,7 @@ Sin embargo, el software es un "producto del pensamiento" que no tiene una entid
 
 ## 2. El Nacimiento del Manifiesto Ágil para el Desarrollo de Software
 
-En 2001, 17 expertos en procesos y metodologías de desarrollo de software se reunieron en la estación de esquí de Snowbird en Utah. Como reacción a los procesos pesados, discutieron métodos de desarrollo de software más ligeros y adaptables, y redactaron una declaración. Este es el "Manifiesto Ágil para el Desarrollo de Software" (Agile Manifesto).
+En 2001, 17 expertos en procesos y metodologías de desarrollo de software se reunieron en la estación de esquí de Snowbird en Utah. Como reacción a los procesos pesados, discutieron métodos de desarrollo de software más ligeros y adaptables, y redactaron una declaración. Este es el "Manifiesto Ágil para el Desarrollo de Software" (Agile Manifesto). ([Agile Manifesto history](https://agilemanifesto.org/history.html))
 
 El manifiesto enfatiza los siguientes 4 valores:
 
@@ -51,15 +52,16 @@ graph TD
     A --> C["Complicated (Complicado)"]
     A --> D["Complex (Complejo)"]
     A --> E["Chaotic (Caótico)"]
-    A --> F["Confusion (Confusión)"]
+    A --> F["Confused (Confusión)"]
 ```
 
 *   **Clear (Claro)**: Un estado donde la relación causa-efecto es obvia para todos. Se aplican las mejores prácticas (Best Practices).
 *   **Complicated (Complicado)**: Un estado que se puede entender analizando la relación causa-efecto. Requiere buenas prácticas (Good Practices) por parte de expertos.
 *   **Complex (Complejo)**: Un estado donde la causa y el efecto solo se conocen a posteriori. Requiere prueba y error, y prácticas emergentes (Emergent Practice).
 *   **Chaotic (Caótico)**: Un estado donde no existe causalidad entre causa y efecto. Requiere una respuesta mediante una acción rápida (Novel Practice).
+* **Confused (Confusión)**: No está claro qué dominio corresponde. Primero hay que aclarar el contexto para elegir un enfoque.
 
-Gran parte del desarrollo de software pertenece al dominio "Complex (Complejo)". Debido a que numerosas variables, como las necesidades del mercado, los avances tecnológicos y la comunicación dentro del equipo, interactúan entre sí, la planificación meticulosa por adelantado (cascada) no funciona. Ágil es un marco para adaptarse a este dominio complejo mediante la repetición de ciclos cortos de "sondear (probe) -> percibir (sense) -> responder (respond)".
+Muchos trabajos de desarrollo de software incluyen aspectos complejos cuyos resultados no pueden predecirse con certeza. En esos casos, los ciclos breves de retroalimentación ayudan a experimentar, aprender y ajustar el plan. Esto no significa que el modelo en cascada sea inadecuado para todos los proyectos. ([Cynefin Domains](https://cynefin.io/wiki/Cynefin_Domains))
 
 ## 4. Scrum: Un Marco Basado en el Empirismo
 
@@ -69,13 +71,13 @@ Scrum se apoya en 3 pilares del empirismo: "Transparencia" (Transparency), "Insp
 
 ### Roles en Scrum (Accountabilities)
 
-1.  **Product Owner (PO)**: Responsable de maximizar el valor del producto. Decide qué (What) construir.
+1. **Product Owner (PO)**: Es responsable de maximizar el valor del producto y de gestionar y ordenar el Product Backlog.
 2.  **Scrum Master (SM)**: Un líder servicial (servant-leader) que apoya al equipo para que Scrum se entienda e implemente correctamente.
 3.  **Desarrolladores (Developers)**: Un grupo de expertos que crean el incremento real (una parte valiosa del producto). Deciden cómo (How) construirlo.
 
 ### Eventos de Scrum
 
-Scrum utiliza bloques de tiempo (timeboxes) llamados "Sprints" (generalmente de 1 a 4 semanas) como unidad básica y lleva a cabo los siguientes eventos:
+Los Sprints tienen una duración fija de un mes o menos e incluyen los siguientes eventos. El Daily Scrum es un evento de 15 minutos para los Developers. ([Scrum Guide](https://scrumguides.org/scrum-guide.html))
 
 *   **Sprint Planning (Planificación del Sprint)**: Planifica qué se logrará en el sprint y cómo.
 *   **Daily Scrum (Scrum Diario)**: En 15 minutos diarios, los desarrolladores sincronizan su progreso y ajustan el plan.
@@ -97,7 +99,7 @@ graph LR
     C -- "Pull" --> D["Done"]
 ```
 
-Mientras que Scrum enfatiza la "iteración" mediante bloques de tiempo (sprints), Kanban enfatiza el "flujo" (flow) del trabajo. Al limitar el WIP, se evita introducir trabajo que exceda la capacidad del equipo y se visibilizan los cuellos de botella. Esto permite reducir el tiempo de ciclo (lead time) y mejorar la calidad basándose en la Ley de Little (Lead Time = WIP / Throughput).
+Limitar el WIP ayuda a hacer visibles las colas y los cuellos de botella. En un sistema estable, la Ley de Little expresa que el tiempo medio de entrega = WIP medio / rendimiento medio. Esta relación por sí sola no garantiza una mayor calidad. ([Kanban University](https://kanban.university/are-you-ready-to-play-the-littles-law-game/))
 
 ## 6. Excelencia Técnica y XP (Programación Extrema)
 
