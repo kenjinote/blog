@@ -97322,7 +97322,7 @@
       "translationHash": "9f2126781f11dd3dbb38dfb46609c0085e692abdb38f061523b4a28110fcfb8b",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/gpu-architecture-cuda-parallel-computing/review.json",
-      "evidenceHash": "1c051628a5b0cee131ce44ca18837d239040fd781b2f860602fb4c12cf4ddc89",
+      "evidenceHash": "a07cc7452292626757322666bb569c18456b73237e84e7a92dd013243198737a",
       "scopeIncomplete": true
     },
     "post/gpu-architecture-cuda-parallel-computing/index.zh-cn.md": {
@@ -97333,7 +97333,7 @@
       "translationHash": "3ea835d0c025a3ec4892bea695dcbe11af612478ff1cfa1aca3452ad6fb105eb",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/gpu-architecture-cuda-parallel-computing/review.json",
-      "evidenceHash": "1c051628a5b0cee131ce44ca18837d239040fd781b2f860602fb4c12cf4ddc89",
+      "evidenceHash": "3fed6ee3ebe71822d980b72cdd7e3b0d635933fa6e78907b639ff6c264ea244e",
       "scopeIncomplete": true
     },
     "post/gpu-architecture-cuda-parallel-computing/index.es.md": {
@@ -97344,7 +97344,7 @@
       "translationHash": "fadf7da4a4fe120b3846cdc1c240572d7844f59e376487e287637b4a93a95812",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/gpu-architecture-cuda-parallel-computing/review.json",
-      "evidenceHash": "1c051628a5b0cee131ce44ca18837d239040fd781b2f860602fb4c12cf4ddc89",
+      "evidenceHash": "3f80a7785fad32b6ecca59c0e7843adc09ad4111f013fca003dfade0e0f628d5",
       "scopeIncomplete": true
     },
     "post/gpu-architecture-cuda-parallel-computing/index.ko.md": {
@@ -97355,7 +97355,7 @@
       "translationHash": "3afeca646396edf9a139cbaa43c0fab815e1a0a0f446cd56befd825d914c052c",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/gpu-architecture-cuda-parallel-computing/review.json",
-      "evidenceHash": "1c051628a5b0cee131ce44ca18837d239040fd781b2f860602fb4c12cf4ddc89",
+      "evidenceHash": "1cb69c6a24944cae834471c63b5b6d0f5c851d58fb8d052de67a9961fa8a7bb7",
       "scopeIncomplete": true
     },
     "post/gpu-architecture-cuda-parallel-computing/index.pt.md": {
@@ -97366,7 +97366,7 @@
       "translationHash": "2617e06a133c319d1d99603cb180ed444483e5163b1d5f648ffcc5601cc15af5",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/gpu-architecture-cuda-parallel-computing/review.json",
-      "evidenceHash": "1c051628a5b0cee131ce44ca18837d239040fd781b2f860602fb4c12cf4ddc89",
+      "evidenceHash": "e25a18312495d81e8f3c9c988727f76e99df34eefa2a8a82776838d1ba8397c5",
       "scopeIncomplete": true
     },
     "post/gpu-architecture-cuda-parallel-computing/index.zh-tw.md": {
@@ -97377,7 +97377,7 @@
       "translationHash": "6038f925cb038cb1314a12f9f3fa914241d8f9b3936a1b4a5db85bd6e576fc92",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/gpu-architecture-cuda-parallel-computing/review.json",
-      "evidenceHash": "1c051628a5b0cee131ce44ca18837d239040fd781b2f860602fb4c12cf4ddc89",
+      "evidenceHash": "db2213f43fe16b9a5df2ebd4438e4dc0ec18c40c55c53674abf252bf73962e3d",
       "scopeIncomplete": true
     },
     "post/gpu-architecture-cuda-parallel-computing/index.hi.md": {
@@ -97388,7 +97388,7 @@
       "translationHash": "54273faac6243cc3609601a1d0c5d731c525b0fbb2ab057114d7e6904ddaab9e",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/gpu-architecture-cuda-parallel-computing/review.json",
-      "evidenceHash": "1c051628a5b0cee131ce44ca18837d239040fd781b2f860602fb4c12cf4ddc89",
+      "evidenceHash": "14e508eca3b2dd1eae98a25303a8bbeb06c74404174defd0f090d895f59e6db6",
       "scopeIncomplete": true
     },
     "post/gpu-architecture-cuda-parallel-computing/index.fr.md": {
@@ -97399,7 +97399,7 @@
       "translationHash": "94e120e6bb22addf528b3950a17f1334d8445ec5269e2a7b66b3c4893a9e22e3",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/gpu-architecture-cuda-parallel-computing/review.json",
-      "evidenceHash": "1c051628a5b0cee131ce44ca18837d239040fd781b2f860602fb4c12cf4ddc89",
+      "evidenceHash": "3164fc204eb0807f10cd15f2fddecbba3847ba86a9992376558480a4f2f3b70a",
       "scopeIncomplete": true
     },
     "post/gpu-architecture-cuda-parallel-computing/index.de.md": {
@@ -97410,7 +97410,7 @@
       "translationHash": "57830c322e1dfdd696435a5524d94f459fe34de8ed983c169cc414cf148775e8",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/gpu-architecture-cuda-parallel-computing/review.json",
-      "evidenceHash": "1c051628a5b0cee131ce44ca18837d239040fd781b2f860602fb4c12cf4ddc89",
+      "evidenceHash": "8fc20bbf9f4d3c1eec3dc084c2effa02722c8604ba702aaf9de261ddd2e63160",
       "scopeIncomplete": true
     },
     "post/gpu-architecture-cuda-parallel-computing/index.ar.md": {
@@ -97421,7 +97421,7 @@
       "translationHash": "a3f583f21ae98a241f003e748168500353516d11798da3ed2daaffc681722ab7",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/gpu-architecture-cuda-parallel-computing/review.json",
-      "evidenceHash": "1c051628a5b0cee131ce44ca18837d239040fd781b2f860602fb4c12cf4ddc89",
+      "evidenceHash": "ec1cd78443c13f5ad0f7348b03fc222f1f9433998dbb5843e0011412a4653457",
       "scopeIncomplete": true
     },
     "post/gpu-architecture-cuda-parallel-computing/index.ru.md": {
@@ -97432,7 +97432,7 @@
       "translationHash": "d1ae8f8f75fada869cc7d6713b4863d5a46b6d9173aa8efc83551243ef79b7ff",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/gpu-architecture-cuda-parallel-computing/review.json",
-      "evidenceHash": "1c051628a5b0cee131ce44ca18837d239040fd781b2f860602fb4c12cf4ddc89",
+      "evidenceHash": "ea865ad0125f967ce6be3fc16191346843bb7c2fd1036745a11faf330ced3876",
       "scopeIncomplete": true
     },
     "post/gpu-architecture-cuda-parallel-computing/index.id.md": {
@@ -97443,7 +97443,7 @@
       "translationHash": "1b303448ec70d2213beb087294a6c65e03005920ffd7e92c5c271656e27534c0",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/gpu-architecture-cuda-parallel-computing/review.json",
-      "evidenceHash": "1c051628a5b0cee131ce44ca18837d239040fd781b2f860602fb4c12cf4ddc89",
+      "evidenceHash": "1ba3828296e732df69873b0c3a9196d776c1a3a0cedc9013531aef14a3b30158",
       "scopeIncomplete": true
     }
   },
