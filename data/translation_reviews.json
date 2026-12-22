@@ -95557,6 +95557,16 @@
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/ramanujan-summation/review.ru.json",
       "evidenceHash": "330fc096434f69ba35c88f116771186441cc07aa68ac897f75d6ddad78d3f394"
+    },
+    "post/ramanujan-summation/index.zh-cn.md": {
+      "source": "post/ramanujan-summation/index.md",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "6ba46e3a3158e8b89170afb8eedea9870155762a250b1aa31e6ce7b005fa46ac",
+      "translationHash": "2b3fca0a834ef0998dc002be7f51548f2af576c8a399d34acbda7abfea5988eb",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/ramanujan-summation/review.zh-cn.json",
+      "evidenceHash": "f93b9083e15bb71487a58bf0e9e4f8ab8371ba6dfd3b45939838972d205f80bd"
     }
   },
   "updatedAt": "2026-12-22"

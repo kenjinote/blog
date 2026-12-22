@@ -68,8 +68,14 @@
     "evidence": "docs/translation-review/post/ramanujan-summation/review.ru.json",
     "scope": "Complete Russian article: metadata, all prose and headings, displayed and inline mathematics, one Mermaid diagram, and all eight links."
   },
+  "fullReview_zh-cn": {
+    "translation": "post/ramanujan-summation/index.zh-cn.md",
+    "translationHash": "2b3fca0a834ef0998dc002be7f51548f2af576c8a399d34acbda7abfea5988eb",
+    "evidence": "docs/translation-review/post/ramanujan-summation/review.zh-cn.json",
+    "scope": "Complete Simplified Chinese article: metadata, all prose and headings, displayed and inline mathematics, one Mermaid diagram, and all eight links."
+  },
   "remaining": [
-    "Review the Simplified Chinese and Traditional Chinese editions against the current Japanese source.",
+    "Review the Traditional Chinese edition against the current Japanese source."
     "No Thai translation is present as of this review; check again before closing the article review.",
     "Run full-site integration, rendered-page, accessibility, and deployed-page checks after all existing translations are reviewed.",
     "Obtain native-language review where available."
