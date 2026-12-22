@@ -1,9 +1,9 @@
 {
   "version": 1,
   "article": "post/garbage-collection-history-zgc",
-  "updatedAt": "2026-12-21",
-  "status": "in_progress",
-  "editions": 14,
+  "updatedAt": "2026-12-22",
+  "status": "ai_body_review_complete_pending_accessibility_native_review_and_publication",
+  "editions": 13,
   "source": {
     "path": "index.md",
     "sha256": "9fed31f00a1bfb6d8df8b75c2988d98fbd6872449d0c013a4fc7b8f1c26d231e"
@@ -69,7 +69,8 @@
     "Cross-checked section 2 against official Python, PHP, Swift, and C++ documentation; clarified cycle collector behavior and weak-reference design by implementation.",
     "Rebuilt the isolated article slice on 2026-12-21; Hugo succeeded and rendered all 13 localized article routes, each containing the revised section 2 cycle-collection explanation.",
     "Localized the reachability Mermaid diagram in all 13 editions to use compact numeric node labels; preserved meaning in the surrounding text and captions.",
-    "Rebuilt current content and used Edge/CDP to verify all 3 Mermaid diagrams render in all 13 editions (39 diagrams), no desktop overflow, and no overflow at 390px in English and Arabic with Arabic RTL."
+    "Rebuilt current content and used Edge/CDP to verify all 3 Mermaid diagrams render in all 13 editions (39 diagrams), no desktop overflow, and no overflow at 390px in English and Arabic with Arabic RTL.",
+    "Corrected the stale edition count: this bundle has 13 editions (one Japanese source plus 12 translations), not 14; current AI review records exist for all 12 translations. Accessibility, native-speaker review, deployment, and post-publication checks remain pending."
   ],
   "pending": [
     "Complete assistive-technology/accessibility review; Edge screenshot review covered English desktop and English/Arabic mobile, and CDP checked all 39 diagrams and mobile overflow.",
