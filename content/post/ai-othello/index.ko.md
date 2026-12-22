@@ -1,6 +1,7 @@
 ---
 title: "보드게임과 인공지능: 오셀로의 규칙과 전략 패턴, 완전 해결로 가는 길"
 date: "2026-09-24T19:44:38+09:00"
+lastmod: 2026-12-22T00:00:00+09:00
 image: "eyecatch.jpg"
 categories: ["ai", "gaming"]
 tags: ["Othello", "Reversi", "Artificial Intelligence"]
@@ -96,6 +97,6 @@ $10^{58}$ 에 달하는 탐색 공간을 해결한 것은 단순한 컴퓨터 �
 ---
 
 *참고 문헌*
-- Takizawa, H. (2023). "Othello is Solved". arXiv preprint arXiv:2310.19387.
-- Buro, M. (1997). "The Othello Match of the Year: Takeshi Murakami vs. Logistello".
+- Takizawa, H. (2023). ["Othello is Solved"](https://arxiv.org/abs/2310.19387). arXiv:2310.19387.
+- Buro, M. (1997). ["The Othello Match of the Year: Takeshi Murakami vs. Logistello"](https://doi.org/10.3233/ICG-1997-20311).
 - 세계 오셀로 연맹(WOF) 공식 기보 및 기술 보고서

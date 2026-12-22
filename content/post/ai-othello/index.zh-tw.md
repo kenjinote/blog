@@ -1,6 +1,7 @@
 ---
 title: "棋盤遊戲與人工智慧：黑白棋的規則、戰略模式與完全破解之路"
 date: "2026-09-24T19:44:38+09:00"
+lastmod: 2026-12-22T00:00:00+09:00
 image: "eyecatch.jpg"
 categories: ["ai", "gaming"]
 tags: ["Othello", "Reversi", "Artificial Intelligence"]
@@ -96,6 +97,6 @@ $$
 ---
 
 *參考文獻*
-- Takizawa, H. (2023). "Othello is Solved". arXiv preprint arXiv:2310.19387.
-- Buro, M. (1997). "The Othello Match of the Year: Takeshi Murakami vs. Logistello".
+- Takizawa, H. (2023). ["Othello is Solved"](https://arxiv.org/abs/2310.19387). arXiv:2310.19387.
+- Buro, M. (1997). ["The Othello Match of the Year: Takeshi Murakami vs. Logistello"](https://doi.org/10.3233/ICG-1997-20311).
 - 世界黑白棋聯合會 (WOF) 官方技術報告與經典棋譜文獻

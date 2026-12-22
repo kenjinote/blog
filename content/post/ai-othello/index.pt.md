@@ -1,6 +1,7 @@
 ---
 title: "Jogos de tabuleiro e IA: Regras de Otelo, padrões estratégicos e o caminho para a resolução completa"
 date: "2026-09-24T19:44:38+09:00"
+lastmod: 2026-12-22T00:00:00+09:00
 image: "eyecatch.jpg"
 categories: ["ai", "gaming"]
 tags: ["Othello", "Reversi", "Artificial Intelligence"]
@@ -96,6 +97,6 @@ O tabuleiro de 64 casas de Otelo permanece como um testemunho duradouro do encon
 ---
 
 *Referências bibliográficas*
-- Takizawa, H. (2023). "Othello is Solved". arXiv preprint arXiv:2310.19387.
-- Buro, M. (1997). "The Othello Match of the Year: Takeshi Murakami vs. Logistello".
+- Takizawa, H. (2023). ["Othello is Solved"](https://arxiv.org/abs/2310.19387). arXiv:2310.19387.
+- Buro, M. (1997). ["The Othello Match of the Year: Takeshi Murakami vs. Logistello"](https://doi.org/10.3233/ICG-1997-20311).
 - Documentos técnicos e relatórios de campeonatos da Federação Mundial de Otelo (WOF).

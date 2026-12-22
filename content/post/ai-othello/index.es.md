@@ -1,6 +1,7 @@
 ---
 title: "Juegos de tablero e IA: Reglas de Otelo, patrones estratégicos y el camino hacia la resolución completa"
 date: "2026-09-24T19:44:38+09:00"
+lastmod: 2026-12-22T00:00:00+09:00
 image: "eyecatch.jpg"
 categories: ["ai", "gaming"]
 tags: ["Othello", "Reversi", "Artificial Intelligence"]
@@ -96,6 +97,6 @@ El tapete de 64 casillas de Otelo se consagra así como un punto de encuentro pa
 ---
 
 *Referencias bibliográficas*
-- Takizawa, H. (2023). "Othello is Solved". arXiv preprint arXiv:2310.19387.
-- Buro, M. (1997). "The Othello Match of the Year: Takeshi Murakami vs. Logistello".
+- Takizawa, H. (2023). ["Othello is Solved"](https://arxiv.org/abs/2310.19387). arXiv:2310.19387.
+- Buro, M. (1997). ["The Othello Match of the Year: Takeshi Murakami vs. Logistello"](https://doi.org/10.3233/ICG-1997-20311).
 - Informes técnicos y publicaciones de la Federación Mundial de Otelo (World Othello Federation, WOF).

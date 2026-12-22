@@ -1,6 +1,7 @@
 ---
 title: "Board Games and AI: Othello Rules, Strategic Patterns, and the Road to Complete Analysis"
 date: "2026-09-24T19:44:38+09:00"
+lastmod: 2026-12-22T00:00:00+09:00
 image: "eyecatch.jpg"
 categories: ["ai", "gaming"]
 tags: ["Othello", "Reversi", "Artificial Intelligence"]
@@ -100,6 +101,6 @@ The 64 squares of Othello reflect a harmonious intersection of human intuition a
 ---
 
 *References*
-- Takizawa, H. (2023). "Othello is Solved". arXiv preprint arXiv:2310.19387.
-- Buro, M. (1997). "The Othello Match of the Year: Takeshi Murakami vs. Logistello".
+- Takizawa, H. (2023). ["Othello is Solved"](https://arxiv.org/abs/2310.19387). arXiv:2310.19387.
+- Buro, M. (1997). ["The Othello Match of the Year: Takeshi Murakami vs. Logistello"](https://doi.org/10.3233/ICG-1997-20311).
 - Literature and Tournament Technical Reports from the World Othello Federation (WOF).

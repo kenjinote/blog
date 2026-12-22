@@ -1,7 +1,7 @@
 ---
 title: "ボードゲームとAI: オセロのルールと戦略パターン、完全解析への道"
-date: "2026-09-24T19:44:38+09:00"
 date: 2026-09-23T04:00:00+09:00
+lastmod: 2026-12-22T00:00:00+09:00
 image: "eyecatch.jpg"
 categories: ["ai", "gaming"]
 tags: ["Othello", "Reversi", "Artificial Intelligence"]
@@ -102,6 +102,6 @@ $$
 ---
 
 *参考文献*
-- Takizawa, H. (2023). "Othello is Solved". arXiv preprint.
-- Buro, M. (1997). "The Othello Match of the Year: Takeshi Murakami vs. Logistello".
+- Takizawa, H. (2023). ["Othello is Solved"](https://arxiv.org/abs/2310.19387). arXiv preprint.
+- Buro, M. (1997). ["The Othello Match of the Year: Takeshi Murakami vs. Logistello"](https://doi.org/10.3233/ICG-1997-20311).
 - 現代オセロの最新理論に関する各種文献および研究報告
