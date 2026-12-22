@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "article": "post/physics-led-mechanism",
+  "updatedAt": "2026-12-22",
+  "reviewer": "Codex (AI)",
+  "status": "all_existing_translations_reviewed_pending_site_checks",
+  "source": {
+    "file": "post/physics-led-mechanism/index.md",
+    "hash": "89cee6e6e68fefbd18402fa176ea3bb40908fbbb0f625728fe3a73464ae65f3c"
+  },
+  "translationInventory": {
+    "existingLocales": [
+      "ar",
+      "de",
+      "en",
+      "es",
+      "fr",
+      "hi",
+      "id",
+      "ko",
+      "pt",
+      "ru",
+      "zh-cn",
+      "zh-tw"
+    ],
+    "missingLocales": [
+      "th"
+    ],
+    "checkedAgainstBundle": "content/post/physics-led-mechanism"
+  },
+  "completedScope": "Compared all twelve existing translations with the current Japanese source across the complete article, including LED terminology, equations, technical diagrams and code. The article has no links; all locale records mark links not applicable.",
+  "remaining": [
+    "Native-language and electronics-domain review has not been recorded.",
+    "Code examples were statically reviewed but not independently executed.",
+    "Full-site integration, rendered-page/accessibility, publication and post-publication checks remain pending."
+  ]
+}

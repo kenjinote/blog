@@ -1,0 +1,449 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/physics-led-mechanism/index.en.md": {
+      "source": "post/physics-led-mechanism/index.md",
+      "sourceHash": "89cee6e6e68fefbd18402fa176ea3bb40908fbbb0f625728fe3a73464ae65f3c",
+      "translationHash": "98e7bb076535314d833de0576ce93f3fe375f3944fc24ec37c4bb44d0245d464",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full English edition with the Japanese source across the introduction, all six numbered sections, and the conclusion. Restored the source material omitted from the earlier abbreviated translation, including fluorescent and incandescent lamps, semiconductor and doping basics, the blue-LED candidates and development history, and future applications."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked LED/electroluminescence, thermal and blackbody radiation, valence and conduction bands, band gap, doping, N-type/P-type, carrier, PN junction, recombination, buffer layer, GaN, MOCVD, and InGaN terminology."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared E = hν = hc/λ, rearranged λ = hc/E, variable meanings, constants and units, and the qualitative band-gap/wavelength relationship with the Japanese source. Formula and stated values are preserved."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code is present. Compared both Mermaid diagrams (PN-junction recombination flow and light emission) with the source labels and direction using static inspection; no browser rendering or code execution was performed."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The Japanese source and English edition contain no hyperlinks requiring translation or destination comparison."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the English LED article with the recorded Japanese source revision. Expanded the abbreviated edition to cover the complete source, checked the equation and both diagrams, and confirmed targeted Hugo rendering.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native English-speaking science editor has not signed off.",
+        "This checks translation fidelity and internal consistency against the source, not independent scientific fact verification.",
+        "Mermaid diagrams were checked in source but not browser-rendered; no accessibility or screen-reader review was done.",
+        "Publication and post-publication verification have not been established."
+      ]
+    },
+    "post/physics-led-mechanism/index.fr.md": {
+      "source": "post/physics-led-mechanism/index.md",
+      "sourceHash": "89cee6e6e68fefbd18402fa176ea3bb40908fbbb0f625728fe3a73464ae65f3c",
+      "translationHash": "e2e3f32f748a8fe5a6539c0d9d7d182b1a69d7c5470ab6d3b448a7c93db2dfa7",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete French translation against the Japanese source across the introduction, all six numbered sections and the conclusion. Restored omitted material on lamp types, semiconductor basics, the blue-LED research, Nobel recognition, and LED applications."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked electroluminescence, thermal/blackbody radiation, valence and conduction bands, band gap, doping, charge carriers, PN junction, recombination, buffer layer, GaN, two-flow MOCVD, and InGaN."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared E=hν=hc/λ, λ=hc/E, all symbol definitions, constants, units, and the qualitative relation between band-gap energy and wavelength against the source. The equation and values are preserved."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code is present. Compared both Mermaid diagrams—the PN-junction recombination flow and photon emission—with the source labels and direction through static inspection; neither was browser-rendered."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The Japanese source and French edition contain no hyperlinks requiring translation or destination comparison."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the French LED article with the recorded Japanese source revision. Restored the complete scope, checked the formula and both diagrams, and confirmed a targeted Hugo render.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native French-speaking science editor has not signed off.",
+        "This review checks translation fidelity and internal consistency, not independent scientific fact accuracy.",
+        "Mermaid diagrams were inspected in source but not visually rendered; no accessibility or screen-reader review was done.",
+        "Publication and post-publication verification have not been established."
+      ]
+    },
+    "post/physics-led-mechanism/index.de.md": {
+      "source": "post/physics-led-mechanism/index.md",
+      "sourceHash": "89cee6e6e68fefbd18402fa176ea3bb40908fbbb0f625728fe3a73464ae65f3c",
+      "translationHash": "df6748f5a20c1e42ba5e74612fd0975ad0c996bd46c4172f3dc3dbbcfbf72c1b",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete German edition with the Japanese source across the introduction, six numbered sections, and conclusion. Removed unsupported extra “verification” sections and restored the complete source coverage, including lighting principles, semiconductor basics, blue-LED development, and applications."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Elektrolumineszenz, Wärmestrahlung, Valenz- und Leitungsband, Bandlücke, Dotierung, Ladungsträger, PN-Übergang, Rekombination, Pufferschicht, GaN, MOCVD, and InGaN."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared E=hν=hc/λ, λ=hc/E, symbol definitions, constants and units, and the band-gap/wavelength relationship with the source. The formula and stated values are retained."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code is present. Compared both Mermaid diagrams (PN-junction recombination and photon emission) with source labels and directions by static inspection; no browser render or execution was done."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "Neither the Japanese source nor German translation contains hyperlinks requiring comparison."
+        }
+      },
+      "summary": "Completed full-scope AI comparison of the German LED translation with the recorded Japanese source revision. Removed unsupported sections, restored the full article, checked formula and both diagrams, and confirmed targeted Hugo rendering.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native German-speaking science editor has not signed off.",
+        "This checks translation fidelity and internal consistency, not independent scientific fact accuracy.",
+        "Mermaid diagrams were inspected in source but not browser-rendered; no accessibility or screen-reader review was performed.",
+        "Publication and post-publication verification have not been established."
+      ]
+    },
+    "post/physics-led-mechanism/index.es.md": {
+      "source": "post/physics-led-mechanism/index.md",
+      "sourceHash": "89cee6e6e68fefbd18402fa176ea3bb40908fbbb0f625728fe3a73464ae65f3c",
+      "translationHash": "ca869cb9396834945127ac7bee219f8983593fbffe94a51e400996d141eae1c8",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full Spanish edition with the Japanese source across the introduction, six sections, and conclusion. Restored omitted explanations of incandescent and fluorescent lighting, semiconductor basics, the blue-LED candidates and development history, and applications."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked electroluminiscencia, radiación térmica/de cuerpo negro, bandas de valencia y conducción, brecha de banda, dopaje, portador, unión PN, recombinación, capa amortiguadora, GaN, MOCVD e InGaN."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared E=hν=hc/λ, λ=hc/E, symbol definitions, constants, units, and the band-gap-to-wavelength relationship with the source. Formula and values are retained."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code is present. Compared both Mermaid diagrams (junction recombination and photon emission) to source labels and flow by static inspection; they were not browser-rendered."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The Japanese source and Spanish edition have no hyperlinks requiring comparison."
+        }
+      },
+      "summary": "Completed full-scope AI comparison of the Spanish LED translation against the recorded Japanese source revision. Restored source coverage, checked the equation and both diagrams, and confirmed targeted Hugo rendering.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native Spanish-speaking science editor has not signed off.",
+        "This review checks translation fidelity, not independent scientific fact verification.",
+        "Mermaid diagrams were checked in source but not visually rendered; no accessibility or screen-reader review was done.",
+        "Publication and post-publication verification have not been established."
+      ]
+    },
+    "post/physics-led-mechanism/index.pt.md": {
+      "source": "post/physics-led-mechanism/index.md",
+      "sourceHash": "89cee6e6e68fefbd18402fa176ea3bb40908fbbb0f625728fe3a73464ae65f3c",
+      "translationHash": "d2b286136613da00f4e9818af54c65109525d7aaeb22215518b4da289ca13113",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full Portuguese edition with the Japanese source through the introduction, six numbered sections, and conclusion. Restored the entire explanation of lamp types, semiconductor physics, blue-LED materials and history, and future applications."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked eletroluminescência, radiação térmica/corpo negro, bandas de valência e condução, lacuna de banda, dopagem, portador, junção PN, recombinação, camada tampão, GaN, MOCVD e InGaN."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared E=hν=hc/λ, λ=hc/E, all symbols, constants and units, and the band-gap/wavelength relation with the source. Formula and figures are retained."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code is present. Compared both Mermaid diagrams (junction recombination and photon emission) with source labels and direction by static inspection; no browser rendering or execution was performed."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The Japanese source and Portuguese edition contain no hyperlinks requiring translation or destination comparison."
+        }
+      },
+      "summary": "Completed full-scope AI comparison of the Portuguese LED article with the recorded Japanese source revision. Restored source coverage, checked the equation and both diagrams, and confirmed a targeted Hugo render.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native Portuguese-speaking science editor has not signed off.",
+        "This checks translation fidelity and consistency with the source, not independent scientific fact accuracy.",
+        "Mermaid diagrams were checked in source but not browser-rendered; accessibility and screen-reader behavior were not reviewed.",
+        "Publication and post-publication verification have not been established."
+      ]
+    },
+    "post/physics-led-mechanism/index.hi.md": {
+      "source": "post/physics-led-mechanism/index.md",
+      "sourceHash": "89cee6e6e68fefbd18402fa176ea3bb40908fbbb0f625728fe3a73464ae65f3c",
+      "translationHash": "17cf1d07f9bb2b027f00f6675a04db8f513b6899260fbb05c09fdbb822f00395",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full Hindi edition against the Japanese source through the introduction, all six numbered sections, and the conclusion. Restored complete coverage of lamp types, semiconductor physics, blue-LED candidates and research history, and future applications."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked electroluminescence, thermal/blackbody radiation, valence and conduction bands, band gap, doping, carriers, PN junction, recombination, buffer layer, GaN, MOCVD, and InGaN terminology."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared E=hν=hc/λ, λ=hc/E, all symbol definitions, constants and units, and the relation between band-gap size and wavelength against the source. Formula and values are retained."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code is present. Compared both Mermaid diagrams (junction recombination and photon emission) with source labels and flow through static inspection; no browser rendering or execution was done."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "Neither the source nor Hindi edition contains hyperlinks requiring comparison."
+        }
+      },
+      "summary": "Completed full-scope AI comparison of the Hindi LED translation with the recorded Japanese source revision. Checked all sections, the equation, and both diagrams; targeted Hugo rendering succeeded.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native Hindi-speaking science editor has not signed off.",
+        "This checks translation fidelity and source consistency, not independent scientific fact accuracy.",
+        "Mermaid diagrams were checked in source but not visually rendered; accessibility and screen-reader behavior were not reviewed.",
+        "Publication and post-publication verification have not been established."
+      ]
+    },
+    "post/physics-led-mechanism/index.id.md": {
+      "source": "post/physics-led-mechanism/index.md",
+      "sourceHash": "89cee6e6e68fefbd18402fa176ea3bb40908fbbb0f625728fe3a73464ae65f3c",
+      "translationHash": "715b36647d71ce30727f4c3be1d7377943f42cb5d84ba3df4d51dda3483a6174",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full Indonesian edition with the Japanese source through the introduction, six numbered sections, and conclusion. Restored the full explanations of lamp types, semiconductor physics, candidate materials, research history, Nobel recognition, and applications."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked elektroluminesensi, radiasi termal/benda hitam, pita valensi/konduksi, celah pita, doping, pembawa muatan, sambungan PN, rekombinasi, lapisan penyangga, GaN, MOCVD, and InGaN."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared E=hν=hc/λ, λ=hc/E, variable definitions, constants, units, and the band-gap/wavelength relation to the source. Formula and given values are retained."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code is present. Compared both Mermaid diagrams (PN recombination and photon emission) with the source labels and flow by static inspection; no browser render or code execution was done."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "There are no hyperlinks in the Japanese source or Indonesian edition requiring comparison."
+        }
+      },
+      "summary": "Completed full-scope AI comparison of the Indonesian LED translation with the recorded Japanese source revision. Checked all sections, equation, and both diagrams; targeted Hugo rendering succeeded.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native Indonesian-speaking science editor has not signed off.",
+        "This checks translation fidelity and consistency, not independent scientific fact accuracy.",
+        "Mermaid diagrams were checked in source but not browser-rendered; accessibility and screen-reader behavior were not reviewed.",
+        "Publication and post-publication verification have not been established."
+      ]
+    },
+    "post/physics-led-mechanism/index.ko.md": {
+      "source": "post/physics-led-mechanism/index.md",
+      "sourceHash": "89cee6e6e68fefbd18402fa176ea3bb40908fbbb0f625728fe3a73464ae65f3c",
+      "translationHash": "846844f692a4a1899d8bc3c803f146693f4d58561beeab393926885302374bd3",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full Korean edition with the Japanese source through the introduction, six numbered sections, and conclusion. Restored complete discussion of lamp types, semiconductors, blue-LED candidates, research milestones, Nobel recognition, and applications."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked electroluminescence, thermal/blackbody radiation, valence and conduction bands, band gap, doping, carrier, PN junction, recombination, buffer layer, GaN, MOCVD, and InGaN terms."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared E=hν=hc/λ, λ=hc/E, variable definitions, constants, units, and the band-gap/wavelength relationship with the Japanese source. The displayed formula and figures are retained."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code is present. Compared both Mermaid diagrams (PN-junction recombination and photon emission) with the source labels and flow through static inspection; neither was browser-rendered."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The source and Korean edition contain no hyperlinks requiring translation or destination review."
+        }
+      },
+      "summary": "Completed full-scope AI comparison of the Korean LED article with the recorded Japanese source revision. Checked all sections, the equation, and both diagrams, and confirmed a targeted Hugo render.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native Korean-speaking science editor has not signed off.",
+        "This review checks translation fidelity and consistency with the source, not independent scientific fact accuracy.",
+        "Mermaid diagrams were checked in source but not visually rendered; no accessibility or screen-reader review was performed.",
+        "Publication and post-publication verification have not been established."
+      ]
+    },
+    "post/physics-led-mechanism/index.ru.md": {
+      "source": "post/physics-led-mechanism/index.md",
+      "sourceHash": "89cee6e6e68fefbd18402fa176ea3bb40908fbbb0f625728fe3a73464ae65f3c",
+      "translationHash": "96e4b5b2cc9d54503056d5f9e52e2124342febd121265a1d6d1124bc85afe051",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Russian edition with the Japanese source across the introduction, six numbered sections, and conclusion. Removed 14 unsupported extra technical-verification sections and restored the full source coverage."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked электролюминесценция, тепловое/чёрнотельное излучение, валентная зона, зона проводимости, запрещённая зона, легирование, носитель заряда, PN-переход, рекомбинация, буферный слой, GaN, MOCVD, and InGaN."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared E=hν=hc/λ, λ=hc/E, symbol definitions, constants and units, and the band-gap/wavelength relationship with the source. Formula and values are retained."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code is present. Compared both Mermaid diagrams (PN recombination and photon emission) to source labels and direction through static inspection; no browser render or execution was performed."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The Japanese source and Russian edition contain no hyperlinks requiring comparison."
+        }
+      },
+      "summary": "Completed full-scope AI comparison of the Russian LED edition with the recorded Japanese source revision. Removed unsupported sections, restored complete scope, checked the equation and both diagrams, and confirmed targeted Hugo rendering.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native Russian-speaking science editor has not signed off.",
+        "This checks translation fidelity and consistency against the source, not independent scientific fact accuracy.",
+        "Mermaid diagrams were inspected in source but not browser-rendered; no accessibility or screen-reader review was done.",
+        "Publication and post-publication verification have not been established."
+      ]
+    },
+    "post/physics-led-mechanism/index.ar.md": {
+      "source": "post/physics-led-mechanism/index.md",
+      "sourceHash": "89cee6e6e68fefbd18402fa176ea3bb40908fbbb0f625728fe3a73464ae65f3c",
+      "translationHash": "2eace3476aa6d5447585af07105ba6708b7506dfa72566dffbf7d04ed82681c4",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Arabic edition with the Japanese source across the introduction, six numbered sections, and conclusion. Removed unsupported extra sections and restored the source explanations of lighting, semiconductor basics, blue-LED development, and applications."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked التألق الكهربائي, الإشعاع الحراري, نطاق التكافؤ والتوصيل, فجوة النطاق, التطعيم, حامل الشحنة, وصلة PN, إعادة الاتحاد, الطبقة العازلة, GaN, MOCVD, and InGaN."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared E=hν=hc/λ, λ=hc/E, variable definitions, constants and units, and the relation between band-gap energy and wavelength with the source. Formula and values are retained."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code is present. Compared both Mermaid diagrams (PN recombination and photon emission) with source labels and direction by static inspection; no browser rendering or code execution was done."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The Japanese source and Arabic edition contain no hyperlinks requiring comparison."
+        }
+      },
+      "summary": "Completed full-scope AI comparison of the Arabic LED edition with the recorded Japanese source revision. Restored all sections, checked formula and both diagrams, and confirmed targeted Hugo rendering.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native Arabic-speaking science editor has not signed off.",
+        "This checks translation fidelity and source consistency, not independent scientific fact accuracy.",
+        "Mermaid diagrams were inspected in source but not browser-rendered; no accessibility or screen-reader review was performed.",
+        "Publication and post-publication verification have not been established."
+      ]
+    },
+    "post/physics-led-mechanism/index.zh-cn.md": {
+      "source": "post/physics-led-mechanism/index.md",
+      "sourceHash": "89cee6e6e68fefbd18402fa176ea3bb40908fbbb0f625728fe3a73464ae65f3c",
+      "translationHash": "ed9ad59389ce9da28a4ae48142c325ec105dcbc8631024fdf104c51852922d22",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Simplified Chinese edition with the Japanese source across the introduction, all six numbered sections, and conclusion. Replaced the prior abbreviated coverage with source-aligned explanations throughout."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked incandescent and fluorescent lamps, electroluminescence, semiconductor bands and doping, PN junction and recombination, blue-LED materials and development history, and applications."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared E=hν=hc/λ, λ=hc/E, variable definitions, constants, units, and band-gap/wavelength relationship against the source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code is present. Compared both Mermaid diagrams and their labels/flow with the source by static inspection; no browser render was performed."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The source and Simplified Chinese edition contain no hyperlinks requiring destination comparison."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the Simplified Chinese LED article with the recorded Japanese source revision. Checked terminology, equation, and both Mermaid diagrams; confirmed targeted Hugo rendering.",
+      "limitations": [
+        "Reviewer was Codex (AI); native-speaking science-editor review has not been completed.",
+        "This checks translation fidelity and consistency with the Japanese source, not independent scientific fact accuracy.",
+        "Mermaid diagrams were inspected in source but not browser-rendered; accessibility and screen-reader behavior were not reviewed.",
+        "Publication and post-publication verification have not been established."
+      ]
+    },
+    "post/physics-led-mechanism/index.zh-tw.md": {
+      "source": "post/physics-led-mechanism/index.md",
+      "sourceHash": "89cee6e6e68fefbd18402fa176ea3bb40908fbbb0f625728fe3a73464ae65f3c",
+      "translationHash": "a660e601a64608dd0bc2d4fc2068b8cac884574ad27cac0281bdefe59845eb25",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full Traditional Chinese edition with the Japanese source across the introduction, six numbered sections, and conclusion. Removed unsupported placeholder sections and restored complete source coverage."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked incandescent and fluorescent lamps, electroluminescence, semiconductor bands and doping, PN junction and recombination, blue-LED materials and development history, and applications."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared E=hν=hc/λ, λ=hc/E, variable definitions, constants, units, and band-gap/wavelength relationship against the source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code is present. Compared both Mermaid diagrams and their labels/flow with the source by static inspection; no browser render was performed."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The source and Simplified Chinese edition contain no hyperlinks requiring destination comparison."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the Traditional Chinese LED article with the recorded Japanese source revision. Replaced abbreviated content and unsupported placeholder sections; checked the equation and both Mermaid diagrams and confirmed targeted Hugo rendering.",
+      "limitations": [
+        "Reviewer was Codex (AI); native-speaking science-editor review has not been completed.",
+        "This checks translation fidelity and consistency with the Japanese source, not independent scientific fact accuracy.",
+        "Mermaid diagrams were inspected in source but not browser-rendered; accessibility and screen-reader behavior were not reviewed.",
+        "Publication and post-publication verification have not been established."
+      ]
+    }
+  }
+}

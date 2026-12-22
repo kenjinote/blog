@@ -96821,6 +96821,126 @@
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/physics-laser/review.json",
       "evidenceHash": "92a08674a94691182fb703349d27dc62db5755efc6f0fb20c020d3d2a9acdc51"
+    },
+    "post/physics-led-mechanism/index.ar.md": {
+      "source": "post/physics-led-mechanism/index.md",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "89cee6e6e68fefbd18402fa176ea3bb40908fbbb0f625728fe3a73464ae65f3c",
+      "translationHash": "2eace3476aa6d5447585af07105ba6708b7506dfa72566dffbf7d04ed82681c4",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/physics-led-mechanism/review.json",
+      "evidenceHash": "3d83946abe8128d8660b0acaf00624c10966055e1b8254ceccfb929dbe5b8d60"
+    },
+    "post/physics-led-mechanism/index.de.md": {
+      "source": "post/physics-led-mechanism/index.md",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "89cee6e6e68fefbd18402fa176ea3bb40908fbbb0f625728fe3a73464ae65f3c",
+      "translationHash": "df6748f5a20c1e42ba5e74612fd0975ad0c996bd46c4172f3dc3dbbcfbf72c1b",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/physics-led-mechanism/review.json",
+      "evidenceHash": "6c4643ded91356b58c98985bdc2473c7b7e6c170615c26255249c7dac7645cb8"
+    },
+    "post/physics-led-mechanism/index.en.md": {
+      "source": "post/physics-led-mechanism/index.md",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "89cee6e6e68fefbd18402fa176ea3bb40908fbbb0f625728fe3a73464ae65f3c",
+      "translationHash": "98e7bb076535314d833de0576ce93f3fe375f3944fc24ec37c4bb44d0245d464",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/physics-led-mechanism/review.json",
+      "evidenceHash": "849ee15cfef1a5ebcd58a67018239e84ab99667f99935799d7e00a2fae506ea8"
+    },
+    "post/physics-led-mechanism/index.es.md": {
+      "source": "post/physics-led-mechanism/index.md",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "89cee6e6e68fefbd18402fa176ea3bb40908fbbb0f625728fe3a73464ae65f3c",
+      "translationHash": "ca869cb9396834945127ac7bee219f8983593fbffe94a51e400996d141eae1c8",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/physics-led-mechanism/review.json",
+      "evidenceHash": "669a99ebdefc2c39c43158395c891fc91f2402505ede5159405609d91c78941f"
+    },
+    "post/physics-led-mechanism/index.fr.md": {
+      "source": "post/physics-led-mechanism/index.md",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "89cee6e6e68fefbd18402fa176ea3bb40908fbbb0f625728fe3a73464ae65f3c",
+      "translationHash": "e2e3f32f748a8fe5a6539c0d9d7d182b1a69d7c5470ab6d3b448a7c93db2dfa7",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/physics-led-mechanism/review.json",
+      "evidenceHash": "fad73903ba6042ecd777e5dd3dbdf054029477d496a6d672097eb7edacf62d98"
+    },
+    "post/physics-led-mechanism/index.hi.md": {
+      "source": "post/physics-led-mechanism/index.md",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "89cee6e6e68fefbd18402fa176ea3bb40908fbbb0f625728fe3a73464ae65f3c",
+      "translationHash": "17cf1d07f9bb2b027f00f6675a04db8f513b6899260fbb05c09fdbb822f00395",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/physics-led-mechanism/review.json",
+      "evidenceHash": "0274d21ca3bc7be4f7ee26db911eed805eb159ce2661d49107f477b4cb405d9f"
+    },
+    "post/physics-led-mechanism/index.id.md": {
+      "source": "post/physics-led-mechanism/index.md",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "89cee6e6e68fefbd18402fa176ea3bb40908fbbb0f625728fe3a73464ae65f3c",
+      "translationHash": "715b36647d71ce30727f4c3be1d7377943f42cb5d84ba3df4d51dda3483a6174",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/physics-led-mechanism/review.json",
+      "evidenceHash": "7c38f686f6c566ae97a0cb26cb241ca3049150778a0440eb909290b06f53e14a"
+    },
+    "post/physics-led-mechanism/index.ko.md": {
+      "source": "post/physics-led-mechanism/index.md",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "89cee6e6e68fefbd18402fa176ea3bb40908fbbb0f625728fe3a73464ae65f3c",
+      "translationHash": "846844f692a4a1899d8bc3c803f146693f4d58561beeab393926885302374bd3",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/physics-led-mechanism/review.json",
+      "evidenceHash": "ae7e7864926287853ca33e164f0e3184a97348c0115f5d5770b3f234055d60f6"
+    },
+    "post/physics-led-mechanism/index.pt.md": {
+      "source": "post/physics-led-mechanism/index.md",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "89cee6e6e68fefbd18402fa176ea3bb40908fbbb0f625728fe3a73464ae65f3c",
+      "translationHash": "d2b286136613da00f4e9818af54c65109525d7aaeb22215518b4da289ca13113",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/physics-led-mechanism/review.json",
+      "evidenceHash": "38634dfa55cc2670ced62b4d14c89d98a70c2172630a183a42a053cfe77de856"
+    },
+    "post/physics-led-mechanism/index.ru.md": {
+      "source": "post/physics-led-mechanism/index.md",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "89cee6e6e68fefbd18402fa176ea3bb40908fbbb0f625728fe3a73464ae65f3c",
+      "translationHash": "96e4b5b2cc9d54503056d5f9e52e2124342febd121265a1d6d1124bc85afe051",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/physics-led-mechanism/review.json",
+      "evidenceHash": "1956f4f8caff114d7254ae9987f76c54591295e74c6f0162058caaaafbf0cbd2"
+    },
+    "post/physics-led-mechanism/index.zh-cn.md": {
+      "source": "post/physics-led-mechanism/index.md",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "89cee6e6e68fefbd18402fa176ea3bb40908fbbb0f625728fe3a73464ae65f3c",
+      "translationHash": "ed9ad59389ce9da28a4ae48142c325ec105dcbc8631024fdf104c51852922d22",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/physics-led-mechanism/review.json",
+      "evidenceHash": "7e36b36c0473957f74f9750774f2ab882159bd7aec9a1a52ffe5455390753fdf"
+    },
+    "post/physics-led-mechanism/index.zh-tw.md": {
+      "source": "post/physics-led-mechanism/index.md",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "89cee6e6e68fefbd18402fa176ea3bb40908fbbb0f625728fe3a73464ae65f3c",
+      "translationHash": "a660e601a64608dd0bc2d4fc2068b8cac884574ad27cac0281bdefe59845eb25",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/physics-led-mechanism/review.json",
+      "evidenceHash": "70c362366ceef8035e5315aa4d33248afa80702888537181300b4fed871fa979"
     }
   },
   "updatedAt": "2026-12-22"
