@@ -58,5 +58,11 @@
     "translationHash": "0b7fdb88f224c749863f012c4e0299e62ec0daa465fa9cc6edcf39f395220da9",
     "evidence": "docs/translation-review/post/gravitational-wave-astronomy-laser-interferometry/review.hi.json",
     "scope": "Complete Hindi article: front matter, all prose, headings, 12 display equations, and links."
+  },
+  "fullReview_pt": {
+    "translation": "post/gravitational-wave-astronomy-laser-interferometry/index.pt.md",
+    "translationHash": "bd14174013b7a321785b83986578c7b89e6559726c45467c3d7661b11528e1cc",
+    "evidence": "docs/translation-review/post/gravitational-wave-astronomy-laser-interferometry/review.pt.json",
+    "scope": "Complete Portuguese article: front matter, all prose, headings, 12 display equations, and links."
   }
 }

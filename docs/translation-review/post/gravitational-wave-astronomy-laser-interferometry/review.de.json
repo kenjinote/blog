@@ -27,7 +27,7 @@
         },
         "links": {
           "status": "checked",
-          "note": "Checked all eight article links in the reviewed sections: A+ plan, LIGO SQL measurement, FDT report, LIGO GW150914, GW170817/GRB evidence, modified-gravity constraints, ESA LISA mission, and Cosmic Explorer sensitivity."
+          "note": "Checked all eight article links in the reviewed sections: A+ plan, LIGO SQL measurement, FDT report, GW150914, GW170817/GRB evidence, modified-gravity constraints, ESA LISA mission, and Cosmic Explorer sensitivity."
         }
       },
       "summary": "Completed a full-scope AI comparison of the German edition with the Japanese source. Corrected scientific and mathematical errors, qualified future-detector claims, repaired an obvious translation corruption, and checked all 12 display equations.",
@@ -60,7 +60,7 @@
         {
           "title": "LIGO quantum-noise measurement below SQL",
           "url": "https://pubmed.ncbi.nlm.nih.gov/39298573/",
-          "note": "Supports the Livingston measurement, up to 3 dB below SQL from 35 to 75 Hz."
+          "note": "Supports the LIGO Livingston result up to 3 dB below SQL from 35 to 75 Hz."
         },
         {
           "title": "LIGO thermal-noise/FDT report",
@@ -85,12 +85,12 @@
         {
           "title": "LIGO Scientific Collaboration, GW150914",
           "url": "https://ligo.org/detections/gw150914/",
-          "note": "Confirms the 7 ms arrival-time difference and the detector-orientation correction used to compare the observed signals."
+          "note": "Confirms the 7 ms arrival-time difference and the detector-orientation correction used to compare the signals."
         },
         {
           "title": "LIGO-Virgo, GW170817 and GRB 170817A study",
           "url": "https://arxiv.org/abs/1710.05834",
-          "note": "Supports the speed-of-gravity constraint and its implications for modified-gravity theories."
+          "note": "Supports the speed-of-gravity constraint and constraints on modified-gravity theories."
         }
       ]
     }
