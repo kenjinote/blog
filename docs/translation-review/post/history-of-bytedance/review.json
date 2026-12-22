@@ -1,0 +1,449 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/history-of-bytedance/index.en.md": {
+      "source": "post/history-of-bytedance/index.md",
+      "sourceHash": "390dbb9f0bf01ffdc4ef9d4cafb8f4fff80124d1077ce298ea00590f5e39556e",
+      "translationHash": "5b5856892b7d032c1f0cdb19c7b110e6e2e1c974768b785d997f60ac87f82cd6",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete English edition section by section with the Japanese source. Removed unsupported additions about a four-bedroom apartment, a decacorn, and other details; restored source claims and omissions across the founding story, Toutiao, Douyin, Musical.ly, recommendation design, diversification, and geopolitical sections. The article now follows the Japanese source scope and meaning."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked consistent use of recommendation, social graph, content/interest graph, For You feed, App Factory, 中台, live/social commerce, and product names including Toutiao, Douyin, TikTok, Musical.ly, Lark/Feishu, Nuverse, and Pico."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the sole displayed model P(E) = σ(W^T X + b), its variables, and the described engagement probability with the source. Formula and explanation are preserved; no numerical derivation is claimed."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code blocks are present. Compared the single Mermaid timeline and its labels/edges with the source. Static source inspection only; no code execution or browser-level diagram rendering."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Restored the source internal link to /p/how-search-engines-work/ in the English discussion of search engines. Confirmed the destination path matches the Japanese source; this review did not establish live-site availability."
+        }
+      },
+      "summary": "Full-scope AI translation comparison completed for the English edition against the recorded Japanese source revision. Corrections were made for added or altered claims and for a missing internal link. The translation and source revisions are identified by hashes above.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native English editor has not signed off.",
+        "This checks translation fidelity against the Japanese source, not whether time-sensitive historical, corporate, or legal claims remain factually current.",
+        "The Mermaid diagram was checked in source but not visually rendered; no accessibility or screen-reader review was performed.",
+        "Hugo rendered the article successfully, but public publication and post-publication verification have not been established."
+      ]
+    },
+    "post/history-of-bytedance/index.fr.md": {
+      "source": "post/history-of-bytedance/index.md",
+      "sourceHash": "390dbb9f0bf01ffdc4ef9d4cafb8f4fff80124d1077ce298ea00590f5e39556e",
+      "translationHash": "bf9faf143e3c82ea5e528c757ee68d7688b5b65df48152fe7e5345aff87fa094",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete French edition section by section with the Japanese source. Removed unsupported details about an apartment, decacorn status, an early product called A.me, Musical.ly user count, and other altered claims; restored the source scope and content across all eight sections."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked consistent French usage for recommandation, graphe social, graphe de contenu/graphe d’intérêts, fil For You, App Factory, 中台, commerce social, and product names Toutiao, Douyin, TikTok, Musical.ly, Lark/Feishu, Nuverse, Pico, Project Texas, and Project Clover."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the sole displayed model P(E) = σ(W^T X + b) and its description of user features, video features, context, weights, and activation function with the source. Formula and variable roles are retained; no additional derivation is claimed."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code blocks are present. Compared the Mermaid timeline and its labels and edges against the source. Source inspection only; the diagram was not browser-rendered and no code was executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Restored the internal link /p/how-search-engines-work/ in the discussion of search engines. Its destination matches the Japanese source; live-site availability was not established."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the French translation with the Japanese source revision identified above. Corrected added/altered claims and restored the missing internal link. The article passed a targeted Hugo render.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native French-speaking editor has not signed off.",
+        "This is a translation-fidelity review against the Japanese source, not a check that time-sensitive historical, corporate, or legal claims remain current.",
+        "The Mermaid diagram was checked in source but not visually rendered; no accessibility or screen-reader review was performed.",
+        "Targeted Hugo rendering succeeded, but public publication and post-publication verification have not been established."
+      ]
+    },
+    "post/history-of-bytedance/index.de.md": {
+      "source": "post/history-of-bytedance/index.md",
+      "sourceHash": "390dbb9f0bf01ffdc4ef9d4cafb8f4fff80124d1077ce298ea00590f5e39556e",
+      "translationHash": "f2177117cc787c5be2c979504b0aaf1e6dd3b5df2d1afee31458d4bb6ca286a2",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full German edition section by section with the Japanese source. Removed unsupported additions and changed claims, restored source details and section coverage, and aligned product, timeline, user-count, algorithm, diversification, and geopolitical descriptions with the source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked consistent use of Empfehlung, sozialer Graph, Inhaltsgraph/Interessengraph, For-You-Feed, App Factory, 中台, Live-/Social-Commerce, and the names Toutiao, Douyin, TikTok, Musical.ly, Lark/Feishu, Nuverse, Pico, Project Texas, and Project Clover."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the displayed model P(E) = σ(W^T X + b) and the roles of X, W, and σ with the Japanese source. The formula and explanation are preserved; no extra mathematical claim was added."
+        },
+        "code": {
+          "status": "checked",
+          "note": "There is no executable code. Compared the Mermaid timeline labels and edges with the source by static inspection; it was not browser-rendered and no code was executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Restored the source internal search-engine link at /p/how-search-engines-work/. Its path matches the Japanese source; live-site availability was not checked."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the German edition against the recorded Japanese source revision. Corrected altered or added claims and restored the internal link. The German article passed targeted Hugo rendering.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native German-speaking editor has not signed off.",
+        "This review checks translation fidelity against the Japanese source, not the current factual status of historical, corporate, or legal claims.",
+        "The Mermaid diagram was checked in source but not visually rendered; no accessibility or screen-reader review was performed.",
+        "Targeted Hugo rendering succeeded, but publication and post-publication verification have not been established."
+      ]
+    },
+    "post/history-of-bytedance/index.es.md": {
+      "source": "post/history-of-bytedance/index.md",
+      "sourceHash": "390dbb9f0bf01ffdc4ef9d4cafb8f4fff80124d1077ce298ea00590f5e39556e",
+      "translationHash": "7b5d3972926968b9b4b1f1d825e190b9256cb9be1f0d43f7aa94e83d3952ddcd",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full Spanish edition section by section with the Japanese source. Corrected unsupported additions and changed figures/details, and aligned the story, timeline, product descriptions, recommendation explanation, diversification, and geopolitical sections with the source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Spanish usage for recomendación, grafo social, grafo de contenido/intereses, feed For You, App Factory, 中台, comercio en directo/social, and names Toutiao, Douyin, TikTok, Musical.ly, Lark/Feishu, Nuverse, Pico, Project Texas, and Project Clover."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared P(E) = σ(W^T X + b) and the meanings of X, W, and σ with the source. The formula and variable descriptions are retained without adding a derivation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code is present. Checked the Mermaid timeline labels and edges against the source through static inspection; no execution or browser rendering was performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Restored the internal link /p/how-search-engines-work/ in the search-engine discussion. The destination matches the Japanese source; live availability was not verified."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the Spanish edition with the recorded Japanese source revision. Corrected altered or added claims and restored the internal link. Targeted Hugo rendering succeeded.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native Spanish-speaking editor has not signed off.",
+        "The review assesses translation fidelity, not whether time-sensitive historical, corporate, or legal statements remain current.",
+        "The Mermaid diagram was checked in source but not rendered in a browser; accessibility and screen-reader behavior were not reviewed.",
+        "Public publication and post-publication verification have not been established."
+      ]
+    },
+    "post/history-of-bytedance/index.ko.md": {
+      "source": "post/history-of-bytedance/index.md",
+      "sourceHash": "390dbb9f0bf01ffdc4ef9d4cafb8f4fff80124d1077ce298ea00590f5e39556e",
+      "translationHash": "17be5da5266be87fb86baf18db82aaa6d2e6674e3efb052a2d6d32c298a6fe1f",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Korean edition section by section with the Japanese source. Aligned the founding, Toutiao, Douyin, TikTok/Musical.ly, recommendation, diversification, geopolitical, and conclusion sections with source meaning and scope."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Korean terminology for recommendation, social graph, content/interest graph, For You feed, App Factory, 中台, live/social commerce, product names, and Project Texas/Project Clover."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared P(E) = σ(W^T X + b) and the descriptions of X, W, and σ with the Japanese source. Formula and roles are preserved; no additional derivation is claimed."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code is present. Compared the Mermaid timeline labels and edges with the source by static inspection; no execution or browser rendering was performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added the source-matching internal link /p/how-search-engines-work/ in the search-engine passage. Live availability was not verified."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the Korean edition against the recorded Japanese source revision. Checked all eight sections, the equation, diagram, and internal link; targeted Hugo rendering succeeded.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native Korean-speaking editor has not signed off.",
+        "This checks translation fidelity rather than current factual accuracy of time-sensitive corporate or legal claims.",
+        "The Mermaid diagram was checked in source but not browser-rendered; no accessibility or screen-reader review was done.",
+        "Publication and post-publication verification have not been established."
+      ]
+    },
+    "post/history-of-bytedance/index.pt.md": {
+      "source": "post/history-of-bytedance/index.md",
+      "sourceHash": "390dbb9f0bf01ffdc4ef9d4cafb8f4fff80124d1077ce298ea00590f5e39556e",
+      "translationHash": "9dbd42850dc4f74f585bd121d9c71357db99df6579ac1c695220e8fbf8a4f2a3",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Portuguese edition section by section with the Japanese source. Aligned all eight sections, including the product timeline, user figures, recommendation explanation, diversification details, and geopolitical passages, with the source scope and meaning."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Portuguese terminology for recomendação, grafo social, grafo de conteúdo/interesses, feed For You, App Factory, 中台, comércio ao vivo/social, and names Toutiao, Douyin, TikTok, Musical.ly, Lark/Feishu, Nuverse, Pico, Project Texas, and Project Clover."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared P(E) = σ(W^T X + b) and the descriptions of X, W, and σ with the source. The formula and variable roles are retained; no additional derivation is claimed."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code is present. Compared Mermaid timeline labels and edges with the Japanese source using static inspection; the diagram was not browser-rendered and no code was executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Restored the source internal link /p/how-search-engines-work/ in the search-engine passage. The path matches the source; live-site availability was not verified."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the Portuguese edition against the recorded Japanese source revision. Checked all sections, the equation, diagram, and internal link; targeted Hugo rendering succeeded.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native Portuguese-speaking editor has not signed off.",
+        "This is a translation-fidelity review and does not verify whether time-sensitive historical, corporate, or legal claims remain current.",
+        "The Mermaid diagram was checked in source, not visually rendered; accessibility and screen-reader behavior were not reviewed.",
+        "Publication and post-publication verification have not been established."
+      ]
+    },
+    "post/history-of-bytedance/index.ar.md": {
+      "source": "post/history-of-bytedance/index.md",
+      "sourceHash": "390dbb9f0bf01ffdc4ef9d4cafb8f4fff80124d1077ce298ea00590f5e39556e",
+      "translationHash": "4dc60542ec9dce2f3aa29e9bd05b9f26a9fde8351b326d9dabf197df9150f535",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Arabic edition section by section with the Japanese source. Aligned the eight sections and corrected scope and details for the company history, products, algorithm, diversification, and geopolitical discussion."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Arabic terminology for recommendation, social graph, content/interest graph, For You feed, App Factory, 中台, live/social commerce, and the names Toutiao, Douyin, TikTok, Musical.ly, Lark/Feishu, Nuverse, Pico, Project Texas, and Project Clover."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared P(E) = σ(W^T X + b) and the meanings of X, W, and σ with the source. Formula and variable roles are retained without introducing a new derivation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code is present. Checked the Mermaid timeline labels and edges against the source using static inspection; no execution or browser rendering was done."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added the source-matching internal search-engine link /p/how-search-engines-work/. Live destination availability was not verified."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the Arabic edition with the recorded Japanese source revision. Checked meaning, terminology, equation, diagram, and link; targeted Hugo rendering succeeded.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native Arabic-speaking editor has not signed off.",
+        "This is a translation-fidelity review, not a current-facts check for time-sensitive corporate or legal claims.",
+        "The Mermaid diagram was inspected in source but not browser-rendered; no accessibility or screen-reader review was completed.",
+        "Public publication and post-publication verification have not been established."
+      ]
+    },
+    "post/history-of-bytedance/index.id.md": {
+      "source": "post/history-of-bytedance/index.md",
+      "sourceHash": "390dbb9f0bf01ffdc4ef9d4cafb8f4fff80124d1077ce298ea00590f5e39556e",
+      "translationHash": "2eb70a01d29c10cafe343e46c6e1f8e5c69d886f93aab4ce0c402be12c0e6e42",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Indonesian edition section by section with the Japanese source. Aligned all eight sections and the product chronology, usage figures, algorithm, diversification, and geopolitical descriptions with source scope and meaning."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Indonesian terminology for rekomendasi, graf sosial, graf konten/minat, umpan For You, App Factory, 中台, perdagangan langsung/sosial, and names Toutiao, Douyin, TikTok, Musical.ly, Lark/Feishu, Nuverse, Pico, Project Texas, and Project Clover."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared P(E) = σ(W^T X + b) and the meanings of X, W, and σ against the source. Formula and variable roles are retained; no extra derivation is claimed."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code is present. Checked the Mermaid timeline labels and edges by static comparison with the Japanese source; no code execution or browser rendering was performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Restored the source internal link /p/how-search-engines-work/ in the search-engine passage. Its path matches the source; live availability was not checked."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the Indonesian edition against the recorded Japanese source revision. Checked meaning, terminology, equation, diagram, and internal link; targeted Hugo rendering succeeded.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native Indonesian-speaking editor has not signed off.",
+        "This review assesses translation fidelity only; time-sensitive factual accuracy of corporate and legal claims was not independently verified.",
+        "The Mermaid diagram was checked in source, not visually rendered; accessibility and screen-reader review were not performed.",
+        "Publication and post-publication verification have not been established."
+      ]
+    },
+    "post/history-of-bytedance/index.hi.md": {
+      "source": "post/history-of-bytedance/index.md",
+      "sourceHash": "390dbb9f0bf01ffdc4ef9d4cafb8f4fff80124d1077ce298ea00590f5e39556e",
+      "translationHash": "ffbb4a469ec1a39c5a10b00dda18b6f0225bb05bb9c52df1e4916134a704e326",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Hindi edition section by section with the Japanese source. Aligned the full eight-section scope, dates, product sequence, user counts, algorithm explanation, diversification, and geopolitical account with the source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Hindi terminology for recommendation, social graph, content/interest graph, For You feed, App Factory, 中台, live/social commerce, and the product and project names used in the article."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared P(E) = σ(W^T X + b) and the roles of X, W, and σ with the Japanese source. The equation and explanation are retained; no new derivation is asserted."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code is present. Compared the Mermaid timeline labels and connections with the source through static inspection; no execution or browser rendering was done."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Restored the internal link /p/how-search-engines-work/ in the search-engine passage. The destination matches the Japanese source; live availability was not verified."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the Hindi translation against the recorded Japanese source revision. Checked all sections, terminology, equation, diagram, and link; targeted Hugo rendering succeeded.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native Hindi-speaking editor has not signed off.",
+        "This checks translation fidelity against the Japanese source, not current factual accuracy of time-sensitive corporate or legal claims.",
+        "The Mermaid diagram was checked in source but not browser-rendered; no accessibility or screen-reader review was completed.",
+        "Public publication and post-publication verification have not been established."
+      ]
+    },
+    "post/history-of-bytedance/index.zh-cn.md": {
+      "source": "post/history-of-bytedance/index.md",
+      "sourceHash": "390dbb9f0bf01ffdc4ef9d4cafb8f4fff80124d1077ce298ea00590f5e39556e",
+      "translationHash": "cb040ce9d0aaa871d4f2a4952b5cb87dc76a35ddea253df67dd42c99d040fb8e",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Simplified Chinese edition section by section with the Japanese source. Aligned all eight sections, chronology, product details, user counts, algorithm explanation, diversification, and geopolitical passages with source scope and meaning."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Simplified Chinese terminology for recommendation, social graph, content/interest graph, For You feed, App Factory, 中台, live/social commerce, and product/project names."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared P(E) = σ(W^T X + b) and the meanings of X, W, and σ with the Japanese source. Formula and variable roles match; no additional derivation is claimed."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code is present. Compared the Mermaid timeline labels and edges with the source through static inspection; no browser rendering or code execution was performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Restored the source internal search-engine link /p/how-search-engines-work/. Live-site availability was not verified."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the Simplified Chinese translation against the recorded Japanese source revision. Checked all sections, terminology, equation, diagram, and link; targeted Hugo rendering succeeded.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native Simplified Chinese editor has not signed off.",
+        "This review checks translation fidelity, not the current factual status of time-sensitive corporate and legal claims.",
+        "The Mermaid diagram was checked in source, not browser-rendered; accessibility and screen-reader behavior were not reviewed.",
+        "Publication and post-publication verification have not been established."
+      ]
+    },
+    "post/history-of-bytedance/index.zh-tw.md": {
+      "source": "post/history-of-bytedance/index.md",
+      "sourceHash": "390dbb9f0bf01ffdc4ef9d4cafb8f4fff80124d1077ce298ea00590f5e39556e",
+      "translationHash": "a7ad923ecd55001039ce7c4720b7330c562cece02bc158545e2dfd6f84b90183",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Traditional Chinese edition section by section with the Japanese source. Aligned all eight sections, the product chronology and figures, algorithm, diversification, and geopolitical discussion with the source meaning and scope."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Traditional Chinese terminology for recommendation, social graph, content/interest graph, For You feed, App Factory, 中台, live/social commerce, and product/project names."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared P(E) = σ(W^T X + b) and the descriptions of X, W, and σ with the source. Formula and variable roles match; no additional derivation is asserted."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code is present. Compared the Mermaid timeline labels and edges to the Japanese source by static inspection; no execution or browser rendering was done."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Restored the source internal search-engine link /p/how-search-engines-work/. Live-site availability was not verified."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the Traditional Chinese edition against the recorded Japanese source revision. Checked all sections, terminology, equation, diagram, and internal link; targeted Hugo rendering succeeded.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native Traditional Chinese editor has not signed off.",
+        "This assesses translation fidelity, not current factual accuracy of time-sensitive corporate or legal statements.",
+        "The Mermaid diagram was checked in source but not browser-rendered; accessibility and screen-reader behavior were not reviewed.",
+        "Publication and post-publication verification have not been established."
+      ]
+    },
+    "post/history-of-bytedance/index.ru.md": {
+      "source": "post/history-of-bytedance/index.md",
+      "sourceHash": "390dbb9f0bf01ffdc4ef9d4cafb8f4fff80124d1077ce298ea00590f5e39556e",
+      "translationHash": "dabcdd1c6fcd6b762f70d7366b0011716710f28ae77588548ef8dc99a6b19752",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Russian edition section by section with the Japanese source. Aligned the eight-section scope, product history, figures, algorithm, diversification, and geopolitical descriptions with the source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Russian usage for recommendation, social graph, content/interest graph, For You feed, App Factory, 中台, live/social commerce, and all product/project names."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared P(E) = σ(W^T X + b) and the roles of X, W, and σ with the Japanese source. The equation and explanation are retained without an added derivation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code is present. Compared the Mermaid timeline labels and edges with the source by static inspection; no code was executed and the diagram was not browser-rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Restored the source internal link /p/how-search-engines-work/ in the search-engine passage. Live-site availability was not verified."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the Russian edition against the recorded Japanese source revision. Checked all sections, terminology, equation, diagram, and internal link; targeted Hugo rendering succeeded.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native Russian-speaking editor has not signed off.",
+        "This checks translation fidelity, not current factual accuracy of time-sensitive corporate or legal statements.",
+        "The Mermaid diagram was checked in source but not browser-rendered; no accessibility or screen-reader review was performed.",
+        "Publication and post-publication verification have not been established."
+      ]
+    }
+  }
+}

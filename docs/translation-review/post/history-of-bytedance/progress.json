@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "article": "post/history-of-bytedance",
+  "updatedAt": "2026-12-22",
+  "reviewer": "Codex (AI)",
+  "status": "all_existing_translations_reviewed_pending_site_checks",
+  "source": {
+    "file": "post/history-of-bytedance/index.md",
+    "hash": "390dbb9f0bf01ffdc4ef9d4cafb8f4fff80124d1077ce298ea00590f5e39556e"
+  },
+  "translationInventory": {
+    "existingLocales": [
+      "ar",
+      "de",
+      "en",
+      "es",
+      "fr",
+      "hi",
+      "id",
+      "ko",
+      "pt",
+      "ru",
+      "zh-cn",
+      "zh-tw"
+    ],
+    "missingLocales": [
+      "th"
+    ],
+    "checkedAgainstBundle": "content/post/history-of-bytedance"
+  },
+  "completedScope": "Compared all twelve existing translations with the current Japanese source across the complete article, including the timeline diagram, terminology, internal links, and reviewed claims. Verified the current revision hashes for every edition and its evidence.",
+  "remaining": [
+    "No independent native-language editor has signed off.",
+    "Time-sensitive corporate and legal claims were not independently revalidated for current status.",
+    "Rendered-page, accessibility, full-site integration, publication, and post-publication checks remain pending."
+  ]
+}

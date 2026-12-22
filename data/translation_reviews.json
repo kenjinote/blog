@@ -96581,6 +96581,126 @@
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/history-of-alibaba/review.json",
       "evidenceHash": "0d92aed9c4b97098e832627b47d466bb780687510508f66e49edcc959d98825d"
+    },
+    "post/history-of-bytedance/index.ar.md": {
+      "source": "post/history-of-bytedance/index.md",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "390dbb9f0bf01ffdc4ef9d4cafb8f4fff80124d1077ce298ea00590f5e39556e",
+      "translationHash": "4dc60542ec9dce2f3aa29e9bd05b9f26a9fde8351b326d9dabf197df9150f535",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/history-of-bytedance/review.json",
+      "evidenceHash": "7a00c9acf5ac83aa57529e1f5ced1c230f828b11643c6af9fda8c6230661f60c"
+    },
+    "post/history-of-bytedance/index.de.md": {
+      "source": "post/history-of-bytedance/index.md",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "390dbb9f0bf01ffdc4ef9d4cafb8f4fff80124d1077ce298ea00590f5e39556e",
+      "translationHash": "f2177117cc787c5be2c979504b0aaf1e6dd3b5df2d1afee31458d4bb6ca286a2",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/history-of-bytedance/review.json",
+      "evidenceHash": "106c041ff19f9275ebe80b66891aaf1dbd4f98881470be181ada18c33829b26f"
+    },
+    "post/history-of-bytedance/index.en.md": {
+      "source": "post/history-of-bytedance/index.md",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "390dbb9f0bf01ffdc4ef9d4cafb8f4fff80124d1077ce298ea00590f5e39556e",
+      "translationHash": "5b5856892b7d032c1f0cdb19c7b110e6e2e1c974768b785d997f60ac87f82cd6",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/history-of-bytedance/review.json",
+      "evidenceHash": "bc00892317347f1dff97238a0f727e6bfe33780feaa6749208bddfea1c18acaa"
+    },
+    "post/history-of-bytedance/index.es.md": {
+      "source": "post/history-of-bytedance/index.md",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "390dbb9f0bf01ffdc4ef9d4cafb8f4fff80124d1077ce298ea00590f5e39556e",
+      "translationHash": "7b5d3972926968b9b4b1f1d825e190b9256cb9be1f0d43f7aa94e83d3952ddcd",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/history-of-bytedance/review.json",
+      "evidenceHash": "b0d611afc2a4220eeba6c1ece35cb76758c7a5c2709224f65472fd81d9e4e284"
+    },
+    "post/history-of-bytedance/index.fr.md": {
+      "source": "post/history-of-bytedance/index.md",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "390dbb9f0bf01ffdc4ef9d4cafb8f4fff80124d1077ce298ea00590f5e39556e",
+      "translationHash": "bf9faf143e3c82ea5e528c757ee68d7688b5b65df48152fe7e5345aff87fa094",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/history-of-bytedance/review.json",
+      "evidenceHash": "ef79245579cceff039fdb217476d27494e3d7582def942c06a6a09fb6ef645a0"
+    },
+    "post/history-of-bytedance/index.hi.md": {
+      "source": "post/history-of-bytedance/index.md",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "390dbb9f0bf01ffdc4ef9d4cafb8f4fff80124d1077ce298ea00590f5e39556e",
+      "translationHash": "ffbb4a469ec1a39c5a10b00dda18b6f0225bb05bb9c52df1e4916134a704e326",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/history-of-bytedance/review.json",
+      "evidenceHash": "33e2b5f091912938676e622ba78e2c13776395003079ed2d52b6fef5199567fe"
+    },
+    "post/history-of-bytedance/index.id.md": {
+      "source": "post/history-of-bytedance/index.md",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "390dbb9f0bf01ffdc4ef9d4cafb8f4fff80124d1077ce298ea00590f5e39556e",
+      "translationHash": "2eb70a01d29c10cafe343e46c6e1f8e5c69d886f93aab4ce0c402be12c0e6e42",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/history-of-bytedance/review.json",
+      "evidenceHash": "6894677495cae1daf9841a6b4eff9285d89f67bc4b4cfbc08abfcaa7f31e2188"
+    },
+    "post/history-of-bytedance/index.ko.md": {
+      "source": "post/history-of-bytedance/index.md",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "390dbb9f0bf01ffdc4ef9d4cafb8f4fff80124d1077ce298ea00590f5e39556e",
+      "translationHash": "17be5da5266be87fb86baf18db82aaa6d2e6674e3efb052a2d6d32c298a6fe1f",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/history-of-bytedance/review.json",
+      "evidenceHash": "8a20d56b26e99871b3e307390fb0a94ed27dd1929edf4cba62404b96fab49fc8"
+    },
+    "post/history-of-bytedance/index.pt.md": {
+      "source": "post/history-of-bytedance/index.md",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "390dbb9f0bf01ffdc4ef9d4cafb8f4fff80124d1077ce298ea00590f5e39556e",
+      "translationHash": "9dbd42850dc4f74f585bd121d9c71357db99df6579ac1c695220e8fbf8a4f2a3",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/history-of-bytedance/review.json",
+      "evidenceHash": "8aa87125d86362e51c3ab5ad0e8362062dee176ed3631b2576fc38b74b029b98"
+    },
+    "post/history-of-bytedance/index.ru.md": {
+      "source": "post/history-of-bytedance/index.md",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "390dbb9f0bf01ffdc4ef9d4cafb8f4fff80124d1077ce298ea00590f5e39556e",
+      "translationHash": "dabcdd1c6fcd6b762f70d7366b0011716710f28ae77588548ef8dc99a6b19752",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/history-of-bytedance/review.json",
+      "evidenceHash": "f4c5c1e7d79df23d082d921993794951c0e279cc497655396a50e5884f8ca2ad"
+    },
+    "post/history-of-bytedance/index.zh-cn.md": {
+      "source": "post/history-of-bytedance/index.md",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "390dbb9f0bf01ffdc4ef9d4cafb8f4fff80124d1077ce298ea00590f5e39556e",
+      "translationHash": "cb040ce9d0aaa871d4f2a4952b5cb87dc76a35ddea253df67dd42c99d040fb8e",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/history-of-bytedance/review.json",
+      "evidenceHash": "94275f4476eab1e24b5faa4f6746417e9b41c786e2d69c55a9503a35ac23a983"
+    },
+    "post/history-of-bytedance/index.zh-tw.md": {
+      "source": "post/history-of-bytedance/index.md",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "390dbb9f0bf01ffdc4ef9d4cafb8f4fff80124d1077ce298ea00590f5e39556e",
+      "translationHash": "a7ad923ecd55001039ce7c4720b7330c562cece02bc158545e2dfd6f84b90183",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/history-of-bytedance/review.json",
+      "evidenceHash": "cd62cfdc4d33ed8a536cb9bb34d0a4f7f73187ea8355c395b5e6bfa64b1c6ad1"
     }
   },
   "updatedAt": "2026-12-22"
