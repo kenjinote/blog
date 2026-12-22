@@ -96127,6 +96127,16 @@
       "reviewKind": "ai",
       "evidence": "docs/translation-review/affiliate-marketing-mechanism-th.json",
       "evidenceHash": "627928dce1f3020d1d8d695e603837ccf5d7e043e04408d099a09c4ff791b5ac"
+    },
+    "post/affine-and-projective-transformations/index.th.md": {
+      "source": "post/affine-and-projective-transformations/index.md",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "9f8aa963df6a4f5ff1aefd04f2a7658d33de67ee2cc54eab5bc9a0e0e867643f",
+      "translationHash": "aa11c10b47683a3008ad2c4d6119604173ae3bf230fc84ba95eea1bb5bf08d58",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/affine-and-projective-transformations-th.json",
+      "evidenceHash": "f9d3765e20951eafb44ac678b09b9076aaa0f454b04c9ad6ade0134874bd03ec"
     }
   },
   "updatedAt": "2026-12-22"

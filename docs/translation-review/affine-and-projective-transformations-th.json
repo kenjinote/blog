@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/affine-and-projective-transformations/index.th.md": {
+      "reviewKind": "ai",
+      "reviewer": "Codex (AI)",
+      "reviewedAt": "2026-12-22",
+      "source": "post/affine-and-projective-transformations/index.md",
+      "sourceHash": "9f8aa963df6a4f5ff1aefd04f2a7658d33de67ee2cc54eab5bc9a0e0e867643f",
+      "translationHash": "aa11c10b47683a3008ad2c4d6119604173ae3bf230fc84ba95eea1bb5bf08d58",
+      "summary": "Created the previously missing Thai edition and compared all 14 headings and sections with the Japanese source. Preserved all six display-math blocks exactly, all inline mathematical symbols and conditions, both Mermaid diagrams, and the internal pipeline link. Checked the distinctions among linear, affine, and projective transforms, homogeneous normalization, CG pipeline stages, image rectification, and panorama assumptions.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all 14 headings and prose sections. Preserved matrix-only linear operations and the translation limitation, homogeneous coordinate equivalence for w≠0, affine matrix composition and parallelism/segment-ratio properties, projective homography normalization and W=0 limit, transform hierarchy, 3D model/view/projection pipeline, lens-distortion distinction, and the camera-center assumption for panorama homographies."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Thai terms for linear/affine/projective transformation, homogeneous coordinates, translation, reflection, shear, homography, vanishing point, perspective divide, object/world/view/screen space, rectification, and image stitching. Kept standard CG and API abbreviations."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all six display equations in order; each is character-identical to the source. Checked inline matrices, coordinates, dimension sizes, transformation parameters, normalization by W, w≠0, W=0, and the 4×4 perspective stage. No formula or condition was dropped."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Translated labels in the transformation hierarchy flowchart and the CG sequence diagram while preserving both Mermaid structures, identifiers, and relationships. There are no executable code samples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Preserved the one internal pipeline article link exactly."
+        }
+      },
+      "limitations": [
+        "This was an AI review; no native Thai editor or computer-graphics specialist has signed off.",
+        "The mathematical expressions and explanatory claims were compared for translation fidelity; no independent proof review or numerical implementation check was performed.",
+        "No Hugo-rendered page, accessibility review, or deployed-page check was performed."
+      ]
+    }
+  }
+}
