@@ -95801,6 +95801,16 @@
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/graphrag-knowledge-graph-integration/review.ko.json",
       "evidenceHash": "8e3630ed9470f234dd7ba0487c9b18c36ce19080d3930045f4c23d8865e4da31"
+    },
+    "post/graphrag-knowledge-graph-integration/index.pt.md": {
+      "source": "post/graphrag-knowledge-graph-integration/index.md",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "edfae44cc9e6142ebf6e994ec655c26657c0ac85c81c8e820b56eac922f29561",
+      "translationHash": "be1e5526e8160b23f94292adb0886000be72c5f60d0e0a0211aa5e731c842ce1",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/graphrag-knowledge-graph-integration/review.pt.json",
+      "evidenceHash": "4177388a315eaa7829899936fdea0ee9bd105cc3c203f02392ab80d7d1329aaf"
     }
   },
   "updatedAt": "2026-12-22"
