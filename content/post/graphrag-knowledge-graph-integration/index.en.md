@@ -47,11 +47,11 @@ While vector search can find text fragments that are semantically close to the s
 
 #### 2. The Lack of Global Understanding
 
-For broad questions (global queries) such as "What are the main themes in this dataset?" or "Please summarize the overall picture" from an entire set of documents, vector search does not work. Since vector search merely extracts "locally similar parts" (k-NN search), it cannot generate an answer that provides a bird's-eye view of the whole.
+Simple vector top-k retrieval can miss information needed for global queries that aggregate across a document collection, such as "What are the main themes in this dataset?" Returning locally similar chunks alone may not be enough to form an overall picture. This does not mean vector search is generally incapable of such queries; GraphRAG global search uses another approach that aggregates community summaries ([Microsoft GraphRAG Global Search](https://microsoft.github.io/graphrag/query/global_search/)).
 
 #### 3. The Chunk Size Dilemma and Context Fragmentation
 
-When splitting text into chunks, "what size to split them into" is always a major issue. If the chunks are too small, context is lost and information is fragmented. Conversely, if they are too large, the proportion of irrelevant noise increases, degrading search accuracy. Although methods for splitting chunks at semantic boundaries (semantic chunking) exist, the loss of context by essentially "chopping up the document" is unavoidable.
+Choosing chunk sizes and boundaries is a trade-off. Chunks that are too small can separate necessary context, while chunks that are too large can add irrelevant information and make retrieval less focused. Overlap, hierarchical structures, and semantic boundaries can mitigate these effects; the suitable approach depends on the documents and queries.
 
 ---
 
@@ -79,19 +79,19 @@ graph LR
 
 While vector search measures "distance in semantic space," knowledge graphs model "clear relationships between facts and facts." Integrating knowledge graphs into RAG provides the following benefits:
 
-1. **Accurate Grasping of Relationships**: By tracking clear logical relationships such as "A is a part of B" and "C owns D," hallucinations can be dramatically reduced.
-2. **Complex Reasoning (Multi-hop Search)**: By traversing the nodes of the graph, reasoning via multiple entities becomes possible.
-3. **Summarization of Global Information**: By analyzing the entire graph structure or specific communities (densely connected groups of nodes), it becomes possible to generate trends and summaries for the entire document set.
+1. **Use of Explicit Relationships**: Extracted graph relationships can be supplied as retrieval context to make evidence easier to trace. However, extraction or the graph may be wrong, and this does not guarantee answer accuracy or reduce hallucinations.
+2. **Multi-step Retrieval**: If the graph contains the necessary entities and relationships, traversing its nodes can retrieve information across multiple steps. The correctness of the final reasoning and answer still needs validation.
+3. **Global Summarization**: GraphRAG global search can aggregate hierarchical community summaries generated from a graph to answer questions about a document collection as a whole ([Microsoft’s GraphRAG research](https://www.microsoft.com/en-us/research/publication/from-local-to-global-a-graph-rag-approach-to-query-focused-summarization/)).
 
 ---
 
 ## 3. GraphRAG Architecture and Processing Flow
 
-GraphRAG (Graph Retrieval-Augmented Generation) is a method that builds a knowledge graph from unstructured text and integrates it into the LLM's search and generation process. Based on the representative approach proposed by Microsoft's research team, we will explain the detailed steps.
+GraphRAG is a family of approaches that build a graph index from unstructured text and use it for retrieval and generation. This article uses Microsoft's implementation as an example; extraction targets and query methods vary between implementations ([GraphRAG overview](https://microsoft.github.io/graphrag/index/overview/)).
 
 ### Phase 1: Indexing Phase
 
-The most important and computationally expensive phase of GraphRAG is building the knowledge graph from unstructured text.
+Building a graph from unstructured text can be computationally expensive, depending on the input size and configuration.
 
 #### 1.1 Text Chunking
 Similar to traditional RAG, the input documents are first split into text chunks of an appropriate size.
@@ -148,30 +148,30 @@ To make GraphRAG successful in actual operational environments, several technica
 
 ### Improving Extraction Accuracy and Cost Optimization
 
-During the indexing phase, since all text chunks are passed through the LLM for entity extraction, token consumption (API cost) becomes massive.
-- **Utilizing Lightweight Models**: For extraction tasks, instead of huge models in the GPT-4 class, fine-tuned small to medium-scale models (Llama 3 8B, Mistral, etc.) or models specialized for information extraction (GLiNER, etc.) can optimize costs and speed.
-- **Defining an Ontology**: By pre-defining a schema (ontology) of what entity types (Person, Organization, TechSkill, etc.) and relationships you want to extract and instructing the LLM, the accuracy and consistency of extraction will improve.
+LLM-based extraction during indexing can use substantial tokens and API budget, depending on input size and configuration.
+- **Model selection**: Smaller or task-specific models may reduce extraction cost or latency, but evaluate quality, language coverage, and operating requirements. No one model is always best.
+- **Schema definition**: Specifying entity and relationship types in advance can help make outputs more consistent, but does not guarantee correct extraction.
 
 ### Hybrid Approach (Vector + Graph)
 
-In fact, vector search and GraphRAG are not mutually exclusive. The most powerful architecture is a **hybrid search** that combines both.
+Vector and graph retrieval can be combined. Whether **hybrid search** is useful depends on the query types, data, cost, and latency requirements.
 
 1. For the user's question, retrieve related chunks using traditional vector search.
 2. At the same time, retrieve related graph sub-structures using GraphRAG's local search.
 3. Integrate both contexts and present them to the LLM.
 
-Vector search is good at capturing "implicit semantic similarities" and "nuances," while knowledge graphs are good at capturing "explicit factual relationships." By complementing each other, an extremely robust RAG system is realized.
+Vector search can find semantically related text, while graph search can traverse represented entities and relationships. Combining them may complement retrieval, but quality depends on the index and each search method's configuration.
 
 ### Selecting a Property Graph Database
 
-Selecting a database (graph database) to store and query the knowledge graph is also important. Neo4j is the most famous and has a mature ecosystem, but recently, databases that integrate vector search capabilities and graph queries (Cypher, Gremlin, etc.) (such as NebulaGraph, ArangoDB, or configurations combining Apache AGE or pgvector with PostgreSQL) are also gaining popularity.
+Choose graph storage and query infrastructure based on the data model, queries, scale, vector-search integration, and operational needs. Options include Neo4j, NebulaGraph, ArangoDB, and PostgreSQL configurations with Apache AGE or pgvector. Verify product capabilities and support before adoption.
 
 ---
 
 ## 5. Conclusion and Future Prospects
 
-While traditional vector-based RAG significantly advanced the practical application of generative AI, it had limitations in multi-hop reasoning and understanding overall structures. "GraphRAG," which integrates knowledge graphs and RAG, imparts a "semantic and logical structure" to data, realizing a next-generation AI system that can answer more complex questions more accurately with reduced hallucinations.
+Vector retrieval can struggle with questions that combine information across documents or summarize an entire dataset. GraphRAG uses graph indexes and community summaries to support some of these queries, but it does not guarantee answer accuracy or prevent hallucinations.
 
-Although there are still challenges to solve, such as high construction costs and the difficulty of entity extraction, with the evolution of LLMs themselves and the refinement of extraction algorithms, there is no doubt that GraphRAG will become a standard architecture for enterprise AI.
+Challenges remain, including index construction cost, entity-extraction quality, and maintenance. GraphRAG's suitability and adoption depend on the use case and operating requirements; it will not necessarily become the standard for every RAG system.
 
 From simple "text search" to "knowledge network exploration." Great expectations are continuously held for the new possibilities of RAG that GraphRAG is opening up.

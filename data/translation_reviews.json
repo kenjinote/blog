@@ -95732,6 +95732,17 @@
       "evidence": "docs/translation-review/post/graphrag-knowledge-graph-integration/progress.json",
       "evidenceHash": "c0ccc063e9e58e0a5a07ef9ddaf7274dad9b1bb851f63f25f97c3c2fed083f5f",
       "scopeIncomplete": true
+    },
+    "post/graphrag-knowledge-graph-integration/index.en.md": {
+      "source": "post/graphrag-knowledge-graph-integration/index.md",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "edfae44cc9e6142ebf6e994ec655c26657c0ac85c81c8e820b56eac922f29561",
+      "translationHash": "af61802135b21c07d9683f58f75838c3c0ac0d8bdbabccf559274a807cfda09a",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/graphrag-knowledge-graph-integration/progress.json",
+      "evidenceHash": "2d04e3ecea8ec10535860bacc1e84b66342907afd20a6d4403c3b8ba16c48129",
+      "scopeIncomplete": true
     }
   },
   "updatedAt": "2026-12-22"

@@ -15,19 +15,26 @@
       "status": "partial_scope",
       "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)"
+    },
+    "post/graphrag-knowledge-graph-integration/index.en.md": {
+      "sha256": "af61802135b21c07d9683f58f75838c3c0ac0d8bdbabccf559274a807cfda09a",
+      "status": "partial_scope",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)"
     }
   },
   "scope": {
-    "editions": 2,
-    "translations": 1,
+    "editions": 3,
+    "translations": 2,
     "reviewedSections": [
       "Section 1: vector top-k global-query limitations and chunking trade-offs",
       "Section 2: graph relations, multi-step retrieval, global summaries, and hallucination limitations",
       "Section 3: GraphRAG scope and Microsoft implementation reference",
       "Section 4: indexing cost, model/schema selection, hybrid search, and database selection",
-      "Section 5: conclusion claims and adoption caveat"
+      "Section 5: conclusion claims and adoption caveat",
+      "English translation: same selected GraphRAG passages in Sections 1–5 checked against Japanese source"
     ],
-    "note": "AI compared only the listed Japanese and Arabic passages. Other paragraphs, diagrams, and language editions remain unreviewed."
+    "note": "AI compared only the listed Japanese, Arabic, and English passages. Other paragraphs, diagrams, and language editions remain unreviewed."
   },
   "reviews": {
     "post/graphrag-knowledge-graph-integration/index.ar.md": {
@@ -64,12 +71,48 @@
         "Only selected paragraphs in Sections 1–5 were compared; the rest of the article and other language editions remain unreviewed.",
         "Arabic native-speaker review, Mermaid diagram review, and deployed-page verification have not been performed."
       ]
+    },
+    "post/graphrag-knowledge-graph-integration/index.en.md": {
+      "source": "post/graphrag-knowledge-graph-integration/index.md",
+      "sourceHash": "edfae44cc9e6142ebf6e994ec655c26657c0ac85c81c8e820b56eac922f29561",
+      "translationHash": "af61802135b21c07d9683f58f75838c3c0ac0d8bdbabccf559274a807cfda09a",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared selected English passages with the Japanese source: global vector retrieval, chunking, graph benefits, GraphRAG scope, implementation cost/model/schema choices, hybrid retrieval, database selection, and conclusion."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked RAG, vector top-k, knowledge graph, entities/relationships, GraphRAG, global search, community summaries, schema, hybrid retrieval, and graph database terminology in selected passages."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The selected passages contain no mathematical formula."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The selected prose passages contain no executable code; Mermaid diagrams and the rest of the article were not reviewed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked Microsoft GraphRAG Global Search, project overview, and the original From Local to Global paper as primary references."
+        }
+      },
+      "summary": "Reviewed selected GraphRAG claims and their English translation against the Japanese source and Microsoft primary documentation. Corrected absolute claims about vector search, context loss, hallucination reduction, model choice, hybrid retrieval, and future adoption. Partial-scope review only.",
+      "limitations": [
+        "Only selected paragraphs in Sections 1–5 were compared; remaining paragraphs, diagrams, and language editions are unreviewed.",
+        "Native-speaker review and deployed-page verification have not been performed."
+      ]
     }
   },
   "findings": [
     "Qualified the claim that vector search cannot answer global questions; simple top-k retrieval may struggle, while GraphRAG global search aggregates community summaries.",
     "Clarified that graph relationships can improve traceability but do not guarantee accurate answers or eliminate hallucinations.",
-    "Qualified claims about context loss, indexing cost, model/schema choices, hybrid retrieval, and GraphRAG adoption."
+    "Qualified claims about context loss, indexing cost, model/schema choices, hybrid retrieval, and GraphRAG adoption.",
+    "Applied the same qualified GraphRAG claims to the English edition and checked them against the Japanese source and Microsoft primary documentation."
   ],
   "referencesChecked": [
     "Microsoft GraphRAG Global Search: https://microsoft.github.io/graphrag/query/global_search/",
@@ -78,7 +121,8 @@
   ],
   "notChecked": [
     "Other article paragraphs and all languages except the listed Arabic passages.",
-    "Mermaid diagrams, remaining internal/external links, native-speaker review, browser rendering, and publication verification."
+    "Mermaid diagrams, remaining internal/external links, native-speaker review, browser rendering, and publication verification.",
+    "All GraphRAG editions other than Japanese, Arabic, and English; remaining paragraphs and Mermaid diagrams in the article."
   ],
   "remaining": [
     "Continue Arabic review through remaining content, then check other translations and all other articles in priority order.",
