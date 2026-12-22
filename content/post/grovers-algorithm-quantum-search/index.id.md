@@ -18,51 +18,39 @@ Batas $O(N)$ dan $O(\sqrt{N})$ menghitung kueri oracle. Batas ini tidak mencakup
 
 Dalam pencarian kunci seperti AES-128 terdapat $2^{128}$ kemungkinan kunci, dan pencarian Grover ideal memerlukan sekitar $(\pi/4)2^{64}$ kueri oracle. Angka itu saja tidak menentukan kelayakan serangan kriptografi nyata; biaya praktis dibahas pada Bagian 6.
 
-## 2. Dasar-dasar Mekanika Kuantum: Superposisi dan Amplitudo Probabilitas
+## 2. Dasar mekanika kuantum: superposisi dan amplitudo probabilitas
 
-Untuk memahami algoritma Grover, pertama-tama kita perlu memahami metode representasi dasar dari informasi kuantum. Pada komputer klasik, unit terkecil informasi adalah "Bit" yang mengambil kondisi "0" atau "1". Pada komputer kuantum, unit terkecilnya disebut "Qubit (Quantum Bit)".
-
-Ciri utama dari qubit adalah sifat "Superposisi (Superposition)", di mana qubit bisa berada pada keadaan "0" dan "1" secara bersamaan. Secara matematis, status suatu qubit $|\psi\rangle$ dinyatakan sebagai kombinasi linear dari status basis $|0\rangle$ dan $|1\rangle$:
+Bit klasik bernilai 0 atau 1. Qubit dijelaskan sebagai superposisi keadaan basis dan, secara umum, berbentuk
 
 $$ |\psi\rangle = \alpha|0\rangle + \beta|1\rangle $$
 
-Di sini, $\alpha$ dan $\beta$ adalah bilangan kompleks, dan disebut "Amplitudo Probabilitas (Probability Amplitude)". Ketika sebuah qubit diamati, probabilitas untuk mendapatkan status $|0\rangle$ adalah $|\alpha|^2$, dan untuk status $|1\rangle$ adalah $|\beta|^2$. Karena total probabilitas harus bernilai 1, maka kondisi normalisasi berikut harus terpenuhi:
+Di sini, $\alpha$ dan $\beta$ adalah amplitudo probabilitas kompleks. Pengukuran menghasilkan satu hasil saja, yaitu 0 atau 1, dengan probabilitas masing-masing $|\alpha|^2$ dan $|\beta|^2$. Superposisi tidak berarti kedua nilai klasik dapat dibaca sekaligus. Keadaan harus memenuhi kondisi normalisasi
 
 $$ |\alpha|^2 + |\beta|^2 = 1 $$
 
-Jika kita menyusun n buah qubit, dimensi ruang statusnya menjadi $2^n$. Misalnya, status 3 qubit bisa direpresentasikan sebagai superposisi dari $2^3 = 8$ basis status.
+Ruang keadaan untuk $n$ qubit berdimensi $2^n$. Keadaan murni umum dijelaskan oleh amplitudo pada basis komputasi, dengan jumlah kuadrat magnitudonya sama dengan 1. Sebagai contoh, keadaan tiga qubit merupakan superposisi dari delapan keadaan basis:
 
 $$ |\psi\rangle = \alpha_0|000\rangle + \alpha_1|001\rangle + \dots + \alpha_7|111\rangle $$
 
-Algoritma Grover menggunakan mekanisme di mana ke-$2^n$ probabilitas ini (semua kemungkinan target pencarian) diinisialisasi dengan amplitudo probabilitas yang sama, kemudian menggunakan interferensi kuantum (Quantum Interference) untuk memperkuat amplitudo probabilitas dari kondisi jawaban yang benar saja, sehingga jawaban yang benar akan diperoleh dengan probabilitas tinggi saat diamati. Proses ini disebut "Amplifikasi Amplitudo (Amplitude Amplification)".
+Dalam pencarian Grover, gerbang Hadamard atau operasi setara terlebih dahulu menyiapkan superposisi seragam atas kandidat. Iterasi oracle dan difusi kemudian menimbulkan interferensi dan meningkatkan peluang pengukuran keadaan solusi. Proses ini tidak membaca semua kandidat sekaligus, dan satu iterasi tidak hanya mengubah amplitudo target. Setelah jumlah iterasi yang sesuai, pengukuran menghasilkan solusi dengan probabilitas tinggi. Prinsip ini disebut amplifikasi amplitudo.
 
-## 3. Formulasi Masalah: Apa itu Oracle?
+## 3. Perumusan masalah: apa itu oracle?
 
-Pada algoritma Grover, masalah pencarian diformulasikan secara matematis sebagai berikut:
+Untuk penjelasan ini, kita mempertimbangkan satu indeks solusi di antara kandidat $x \in \{0,1\}^n$. Jumlah kandidatnya $N=2^n$. Definisikan pengujian Boolean $f(x)$ sehingga $f(w)=1$ untuk indeks solusi $w$ dan $f(x)=0$ untuk kandidat lainnya. Jika terdapat beberapa solusi, $f$ dapat menandai semuanya.
 
-Misalkan indeks yang menjadi target pencarian adalah $x \in \{0, 1\}^n$. Jumlah total elemennya adalah $N = 2^n$. Misalkan ada fungsi $f(x)$ yang mengembalikan nilai $1$ hanya jika input $x$ adalah indeks yang benar (target), dan $0$ pada kasus lainnya.
+Pencarian klasik mengueri $f(x)$ pada kandidat yang berbeda sampai menemukan solusi. Dalam komputasi kuantum, oracle adalah transformasi uniter reversibel abstrak yang menjalankan pengujian ini:
 
-- Untuk target: $f(x) = 1$
-- Bukan target: $f(x) = 0$
+$$ U_f |x\rangle|y\rangle = |x\rangle|y \oplus f(x)\rangle $$
 
-Tujuan kita adalah mengevaluasi fungsi $f(x)$ guna menemukan $x$ (mari kita sebut $w$) yang menghasilkan $f(x) = 1$. Dalam algoritma klasik, tidak ada cara lain selain mencoba berbagai kemungkinan $x$ satu per satu (kueri) sampai hasil $1$ didapat.
+Di sini, $|y\rangle$ adalah qubit bantu dan $\oplus$ adalah penjumlahan modulo 2 (XOR). Siapkan qubit bantu dalam keadaan $| - \rangle = (|0\rangle-|1\rangle)/\sqrt{2}$. Phase kickback menghasilkan
 
-Pada komputasi kuantum, operator mirip *black box* yang mengevaluasi fungsi $f(x)$ ini disebut "Oracle Kuantum (Quantum Oracle)". Oracle $U_f$ melakukan transformasi uniter terhadap status kuantum sebagai berikut:
+$$ U_f(|x\rangle| - \rangle) = (-1)^{f(x)}|x\rangle| - \rangle $$
 
-$$ U_f |x\rangle |y\rangle = |x\rangle |y \oplus f(x)\rangle $$
+Oracle fase ekuivalen pada register masukan saja, dengan register bantu tidak dituliskan, adalah
 
-Di sini, $|y\rangle$ adalah qubit bantu (ancilla bit), dan $\oplus$ merupakan penjumlahan modulo 2 (XOR).
+$$ O_f|x\rangle = (-1)^{f(x)}|x\rangle $$
 
-Dalam algoritma Grover, ada teknik yang digunakan di mana qubit bantu $|y\rangle$ diinisialisasi ke status $|-\rangle = \frac{1}{\sqrt{2}}(|0\rangle - |1\rangle)$ lalu diaplikasikan ke Oracle (teknik *Phase Kickback*). Hasilnya, kerja dari Oracle disederhanakan menjadi:
-
-$$ U_f |x\rangle = (-1)^{f(x)} |x\rangle $$
-
-Dengan kata lain, Oracle $U_f$ membalikkan fasa (tanda) pada status jawaban yang benar $|w\rangle$, sementara status lainnya dibiarkan apa adanya.
-
-- Jika jawaban benar: $U_f |w\rangle = -|w\rangle$
-- Jika jawaban salah: $U_f |x\rangle = |x\rangle \quad (x \neq w)$
-
-Jika direpresentasikan dalam matriks, $U_f$ menjadi matriks diagonal di mana hanya komponen diagonal dari indeks jawaban benar yang bernilai $-1$, dan yang lainnya $1$.
+Jadi, jika hanya solusi $w$ yang ditandai, $O_f membalik fase |w\rangle$ dan mempertahankan fase keadaan basis lainnya.
 
 ## 4. Mekanisme Iterasi Grover (Grover Iteration)
 
@@ -100,7 +88,7 @@ Pada status ini, probabilitas untuk mengamati semua status adalah sama, yaitu $1
 
 Terapkan Oracle $U_f$ ke status superposisi $|s\rangle$. Seperti yang dijelaskan sebelumnya, hanya tanda (fasa) amplitudo probabilitas jawaban benar $|w\rangle$ yang akan dibalik.
 
-$$ U_f |s\rangle = \frac{1}{\sqrt{N}} \sum_{x \neq w} |x\rangle - \frac{1}{\sqrt{N}} |w\rangle $$
+$$ O_f |s\rangle = \frac{1}{\sqrt{N}} \sum_{x \neq w} |x\rangle - \frac{1}{\sqrt{N}} |w\rangle $$
 
 Operasi ini hanya membuat amplitudo dari jawaban benar menjadi negatif, namun nilai probabilitasnya (kuadrat absolut amplitudo) tidak berubah. Jadi pada titik ini probabilitas mendapatkan jawaban benar tetap $1/N$. Karenanya kita perlu langkah selanjutnya.
 
@@ -119,9 +107,9 @@ Di sini $I$ adalah matriks identitas. Mari kita coba memahaminya secara intuitif
 3. Karena amplitudo jawaban yang salah (positif) lebih besar dari rata-rata baru ini, ketika dibalikkan thd rata-rata nilainya akan menjadi **lebih kecil**.
 4. Sebaliknya, amplitudo jawaban yang benar (minus) berada jauh di bawah nilai rata-rata (positif). Maka ketika dibalik, nilainya melesat tajam dan menjadi **jauh lebih besar** (positif).
 
-Hasilnya, probabilitas jawaban salah akan turun dan jawaban benar akan dikuatkan. Pasangan (Oracle dan Difusi) ini $U_s U_f$ adalah satu "Iterasi Grover" (Grover Operator, $G$).
+Hasilnya, probabilitas jawaban salah akan turun dan jawaban benar akan dikuatkan. Pasangan (Oracle dan Difusi) ini $U_s O_f$ adalah satu "Iterasi Grover" (Grover Operator, $G$).
 
-$$ G = U_s U_f $$
+$$ G = U_s O_f $$
 
 ### 4.4 Interpretasi Geometris dan Perhitungan Jumlah Iterasi
 

@@ -18,51 +18,39 @@ Os limites $O(N)$ e $O(\sqrt{N})$ contam consultas ao oráculo. Eles não inclue
 
 Em uma busca de chaves como AES-128, há $2^{128}$ chaves possíveis, e uma busca ideal de Grover exige cerca de $(\pi/4)2^{64}$ consultas ao oráculo. Esse número, sozinho, não determina se um ataque criptográfico real é viável; os custos práticos são discutidos na Seção 6.
 
-## 2. Fundamentos da mecânica quântica: Sobreposição e amplitude de probabilidade
+## 2. Fundamentos da mecânica quântica: superposição e amplitudes de probabilidade
 
-Para entender o algoritmo de Grover, primeiro é necessário entender a forma básica de representação da informação quântica. Enquanto a menor unidade de informação em um computador clássico é o "bit" (Bit), que assume o estado "0" ou "1", a menor unidade em um computador quântico é chamada de "qubit" (Quantum bit).
-
-A característica mais importante do qubit é a propriedade da "sobreposição" (Superposition), que permite assumir os estados "0" e "1" simultaneamente. Matematicamente, o estado $|\psi\rangle$ de um único qubit é expresso como uma combinação linear dos estados de base $|0\rangle$ e $|1\rangle$, da seguinte forma:
+Um bit clássico assume o valor 0 ou 1. Um qubit é descrito por uma superposição de estados de base e, em geral, tem a forma
 
 $$ |\psi\rangle = \alpha|0\rangle + \beta|1\rangle $$
 
-Aqui, $\alpha$ e $\beta$ são números complexos e são chamados de "amplitudes de probabilidade" (Probability Amplitude). Quando medimos o qubit, a probabilidade de obter o estado $|0\rangle$ é $|\alpha|^2$ e a de obter o estado $|1\rangle$ é $|\beta|^2$. Como a soma das probabilidades deve ser igual a 1, a seguinte condição de normalização deve ser satisfeita:
+Aqui, $\alpha$ e $\beta$ são amplitudes de probabilidade complexas. Uma medição retorna apenas um resultado, 0 ou 1, com probabilidades $|\alpha|^2$ e $|\beta|^2$, respectivamente. Superposição não significa que seja possível ler os dois valores clássicos ao mesmo tempo. O estado deve satisfazer a condição de normalização
 
 $$ |\alpha|^2 + |\beta|^2 = 1 $$
 
-Ao alinhar n qubits, a dimensão do espaço de estados passa a ser $2^n$. Por exemplo, o estado de 3 qubits pode ser expresso como uma sobreposição de $2^3 = 8$ estados de base:
+O espaço de estados de $n$ qubits tem dimensão $2^n$. Um estado puro geral é descrito por amplitudes na base computacional, cujos módulos ao quadrado somam 1. Por exemplo, um estado de três qubits é uma superposição de oito estados de base:
 
 $$ |\psi\rangle = \alpha_0|000\rangle + \alpha_1|001\rangle + \dots + \alpha_7|111\rangle $$
 
-O algoritmo de Grover possui um mecanismo onde todos os $2^n$ estados possíveis (todos os candidatos a serem buscados) são inicializados com amplitudes de probabilidade iguais e, utilizando a interferência quântica (Quantum Interference), apenas a amplitude de probabilidade do estado que representa a resposta correta é amplificada. Dessa forma, é possível obter a resposta correta com alta probabilidade durante a medição. Esse processo é chamado de "amplificação de amplitude" (Amplitude Amplification).
+Na busca de Grover, portas Hadamard ou operações equivalentes primeiro preparam uma superposição uniforme dos candidatos. Iterações do oráculo e do difusor geram interferência e aumentam a probabilidade de medir estados solução. Isso não permite ler todos os candidatos de uma vez, e cada iteração não altera apenas a amplitude-alvo. Após um número adequado de iterações, a medição retorna uma solução com alta probabilidade. Essa ideia é chamada amplificação de amplitude.
 
-## 3. Formulação do problema: O que é o Oráculo (Oracle)
+## 3. Formulação do problema: o que é um oráculo?
 
-No algoritmo de Grover, o problema de busca é formulado matematicamente da seguinte maneira.
+Para explicar, consideramos um único índice solução entre os candidatos $x \in \{0,1\}^n$. Há $N=2^n$ candidatos. Definimos um teste booleano $f(x)$ de modo que $f(w)=1$ para o índice solução $w$ e $f(x)=0$ para os demais. Se houver várias soluções, $f$ pode marcar todas elas.
 
-Seja o índice alvo da busca $x \in \{0, 1\}^n$. O número total de elementos é $N = 2^n$. Considere uma função $f(x)$ que retorna $1$ somente quando a entrada $x$ é o índice correto (alvo) e retorna $0$ em todos os outros casos.
+A busca clássica consulta $f(x)$ para candidatos diferentes até encontrar uma solução. Na computação quântica, um oráculo é uma transformação unitária reversível abstrata que implementa esse teste:
 
-- Caso seja o alvo: $f(x) = 1$
-- Outros casos: $f(x) = 0$
+$$ U_f |x\rangle|y\rangle = |x\rangle|y \oplus f(x)\rangle $$
 
-Nosso objetivo é avaliar a função $f(x)$ para encontrar um $x$ (vamos chamá-lo de $w$) tal que $f(x) = 1$. Em um algoritmo clássico, não há outra escolha senão avaliar (consultar) $f(x)$ para vários $x$ e repetir a tentativa até que o resultado seja $1$.
+Aqui, $|y\rangle$ é um qubit auxiliar e $\oplus$ é a soma módulo 2 (XOR). Preparamos o qubit auxiliar no estado $| - \rangle = (|0\rangle-|1\rangle)/\sqrt{2}$. O retorno de fase resulta em
 
-Na computação quântica, o operador do tipo caixa-preta que avalia essa função $f(x)$ é chamado de "Oráculo Quântico" (Quantum Oracle). O oráculo $U_f$ aplica a seguinte transformação unitária a um estado quântico:
+$$ U_f(|x\rangle| - \rangle) = (-1)^{f(x)}|x\rangle| - \rangle $$
 
-$$ U_f |x\rangle |y\rangle = |x\rangle |y \oplus f(x)\rangle $$
+O oráculo de fase equivalente no registro de entrada, omitindo o registro auxiliar, é
 
-Aqui, $|y\rangle$ é um qubit auxiliar (ancilla bit), e $\oplus$ representa a adição módulo 2 (XOR).
+$$ O_f|x\rangle = (-1)^{f(x)}|x\rangle $$
 
-No algoritmo de Grover, usa-se a técnica de inicializar o qubit auxiliar $|y\rangle$ no estado $|-\rangle = \frac{1}{\sqrt{2}}(|0\rangle - |1\rangle)$ para ser aplicado no oráculo (esta técnica é conhecida como recuo de fase ou Phase Kickback). Isso simplifica a ação do oráculo da seguinte forma:
-
-$$ U_f |x\rangle = (-1)^{f(x)} |x\rangle $$
-
-Em outras palavras, o oráculo $U_f$ apenas inverte a fase (sinal) do estado da resposta correta $|w\rangle$ e mantém as fases dos outros estados inalteradas.
-
-- Para a resposta correta: $U_f |w\rangle = -|w\rangle$
-- Para respostas incorretas: $U_f |x\rangle = |x\rangle \quad (x \neq w)$
-
-Expresso em forma de matriz, $U_f$ se torna uma matriz diagonal, onde apenas o componente diagonal correspondente ao índice da resposta correta é $-1$, e todos os outros são $1$.
+Assim, quando apenas a solução $w$ está marcada, $O_f$ inverte a fase de $|w\rangle$ e mantém as fases dos demais estados da base.
 
 ## 4. O mecanismo da iteração de Grover (Grover Iteration)
 
@@ -100,7 +88,7 @@ Neste estado, a probabilidade de observar qualquer estado é igual a $1/N$. Toda
 
 Aplicamos o oráculo $U_f$ no estado de sobreposição uniforme $|s\rangle$. Como mencionado anteriormente, apenas o sinal (fase) da amplitude de probabilidade do estado da resposta correta $|w\rangle$ é invertido.
 
-$$ U_f |s\rangle = \frac{1}{\sqrt{N}} \sum_{x \neq w} |x\rangle - \frac{1}{\sqrt{N}} |w\rangle $$
+$$ O_f |s\rangle = \frac{1}{\sqrt{N}} \sum_{x \neq w} |x\rangle - \frac{1}{\sqrt{N}} |w\rangle $$
 
 Através dessa operação, apenas a amplitude da resposta correta se torna negativa, mas a probabilidade (o quadrado do valor absoluto da amplitude) não muda. Portanto, uma medição neste momento ainda teria apenas $1/N$ de probabilidade de encontrar a resposta correta. É por isso que o próximo passo é necessário.
 
@@ -119,9 +107,9 @@ Aqui, $I$ é a matriz identidade. Vamos tentar entender de forma intuitiva o que
 3. As amplitudes das respostas incorretas (positivas) são maiores que essa nova média, então ao inverter em torno da média, elas tornam-se **menores** que seu valor original.
 4. Por outro lado, a amplitude da resposta correta (negativa) está muito abaixo da média (positiva), então, ao ser invertida em torno da média, ela **ultrapassa** a média na direção positiva e torna-se muito maior.
 
-Como resultado, a amplitude de probabilidade da resposta incorreta diminui e a da resposta correta é amplificada. Esse par formado pelo oráculo e pelo operador de difusão ($U_s U_f$) é definido como uma iteração de Grover (Grover Operator, $G$).
+Como resultado, a amplitude de probabilidade da resposta incorreta diminui e a da resposta correta é amplificada. Esse par formado pelo oráculo e pelo operador de difusão ($U_s O_f$) é definido como uma iteração de Grover (Grover Operator, $G$).
 
-$$ G = U_s U_f $$
+$$ G = U_s O_f $$
 
 ### 4.4 Interpretação geométrica e derivação do número de iterações
 

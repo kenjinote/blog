@@ -18,51 +18,39 @@ The bounds $O(N)$ and $O(\sqrt{N})$ count oracle queries. They do not include th
 
 For a key search such as AES-128, there are $2^{128}$ possible keys, and an ideal Grover search uses about $(\pi/4)2^{64}$ oracle queries. That number alone does not determine whether a real cryptographic attack is feasible; practical costs are discussed in Section 6.
 
-## 2. Fundamentals of Quantum Mechanics: Superposition and Probability Amplitude
+## 2. Fundamentals of quantum mechanics: superposition and probability amplitudes
 
-To understand Grover's algorithm, we must first understand the basic representation of quantum information. While the smallest unit of information in classical computers is the "Bit," which takes a state of either "0" or "1", the smallest unit of information in quantum computers is called a "Qubit" (Quantum bit).
-
-The greatest feature of a qubit is that it has the property of "Superposition," allowing it to take the states of "0" and "1" simultaneously. Mathematically, the state of one qubit $|\psi\rangle$ is represented as a linear combination of the basis states $|0\rangle$ and $|1\rangle$ as follows:
+A classical bit takes the value 0 or 1. A qubit is described by a superposition of basis states and, in general, has the form
 
 $$ |\psi\rangle = \alpha|0\rangle + \beta|1\rangle $$
 
-Here, $\alpha$ and $\beta$ are complex numbers, and are called "Probability Amplitudes." When the qubit is observed, the probability of obtaining state $|0\rangle$ is $|\alpha|^2$, and the probability of obtaining state $|1\rangle$ is $|\beta|^2$. Since the probabilities must sum to 1, the following normalization condition must be satisfied:
+Here, $\alpha$ and $\beta$ are complex probability amplitudes. A measurement returns one outcome, either 0 or 1, with probabilities $|\alpha|^2$ and $|\beta|^2$, respectively. Superposition does not mean that both classical values can be read out at once. The state must satisfy the normalization condition
 
 $$ |\alpha|^2 + |\beta|^2 = 1 $$
 
-When n qubits are lined up, the dimension of the state space becomes $2^n$. For example, a 3-qubit state can be represented as a superposition of $2^3 = 8$ basis states:
+The state space of $n$ qubits has dimension $2^n$. A general pure state is described by amplitudes over the computational basis, whose squared magnitudes sum to 1. For example, a three-qubit state is a superposition of eight basis states:
 
 $$ |\psi\rangle = \alpha_0|000\rangle + \alpha_1|001\rangle + \dots + \alpha_7|111\rangle $$
 
-Grover's algorithm initializes all these $2^n$ possible states (all candidates to be searched) with equal probability amplitudes, and uses Quantum Interference to amplify only the probability amplitude of the correct state, possessing a mechanism to obtain the correct answer with a high probability upon observation. This process is called "Amplitude Amplification".
+In Grover search, Hadamard gates or equivalent operations first prepare a uniform superposition over the candidates. Repeated oracle and diffusion operations create interference and raise the measurement probability of solution states. This does not read all candidates out at once, and a Grover iteration does not change only the target amplitude. After a suitable number of iterations, measurement returns a solution with high probability. This idea is called amplitude amplification.
 
-## 3. Problem Formulation: What is an Oracle?
+## 3. Problem formulation: what is an oracle?
 
-In Grover's algorithm, the search problem is mathematically formulated as follows.
+For this explanation, consider the case with one solution among candidate indices $x \in \{0,1\}^n$. There are $N=2^n$ candidates. Define a Boolean test $f(x)$ so that $f(w)=1$ for the solution index $w$, and $f(x)=0$ otherwise. If there are multiple solutions, $f$ can mark each of them.
 
-Let the index of the search target be $x \in \{0, 1\}^n$. The total number of elements is $N = 2^n$. Consider a function $f(x)$, and assume this function returns $1$ only when the input $x$ is the correct index (target), and returns $0$ otherwise.
+Classical search queries $f(x)$ on candidates until it finds a solution. In quantum computing, an oracle is an abstract reversible unitary that implements this test:
 
-- If target: $f(x) = 1$
-- If not target: $f(x) = 0$
+$$ U_f |x\rangle|y\rangle = |x\rangle|y \oplus f(x)\rangle $$
 
-Our goal is to find an $x$ (let this be $w$) such that $f(x) = 1$ by evaluating the function $f(x)$. In classical algorithms, there is no choice but to evaluate (query) $f(x)$ for various $x$ and repeat attempts until the result is $1$.
+Here $|y\rangle$ is an auxiliary qubit and $\oplus$ is addition modulo 2 (XOR). Prepare the auxiliary qubit in $| - \rangle = (|0\rangle-|1\rangle)/\sqrt{2}$. Phase kickback gives
 
-In quantum computation, a black-box-like operator that evaluates this function $f(x)$ is called a "Quantum Oracle." The oracle $U_f$ applies the following unitary transformation to a quantum state:
+$$ U_f(|x\rangle| - \rangle) = (-1)^{f(x)}|x\rangle| - \rangle $$
 
-$$ U_f |x\rangle |y\rangle = |x\rangle |y \oplus f(x)\rangle $$
+The equivalent phase oracle on the input register alone, with the auxiliary register omitted, is
 
-Here, $|y\rangle$ is an auxiliary qubit (ancilla bit), and $\oplus$ represents modulo 2 addition (XOR).
+$$ O_f|x\rangle = (-1)^{f(x)}|x\rangle $$
 
-Grover's algorithm uses a technique (Phase Kickback) where the auxiliary qubit $|y\rangle$ is initialized to the state $|-\rangle = \frac{1}{\sqrt{2}}(|0\rangle - |1\rangle)$ and applied to the oracle. This simplifies the action of the oracle as follows:
-
-$$ U_f |x\rangle = (-1)^{f(x)} |x\rangle $$
-
-In other words, the oracle $U_f$ performs an operation that inverts only the phase (sign) of the correct state $|w\rangle$, while leaving the phases of all other states as they are.
-
-- If correct: $U_f |w\rangle = -|w\rangle$
-- If incorrect: $U_f |x\rangle = |x\rangle \quad (x \neq w)$
-
-Expressed as a matrix, $U_f$ becomes a diagonal matrix where only the diagonal element corresponding to the correct index is $-1$, and all others are $1$.
+Thus, when only one solution $w$ is marked, $O_f$ flips the phase of $|w\rangle$ and leaves the other basis-state phases unchanged.
 
 ## 4. The Mechanism of Grover Iteration
 
@@ -100,7 +88,7 @@ In this state, the probability of observing any state is equal at $1/N$. The pro
 
 Apply the oracle $U_f$ to the uniform superposition state $|s\rangle$. As mentioned earlier, only the sign (phase) of the probability amplitude of the correct state $|w\rangle$ is inverted.
 
-$$ U_f |s\rangle = \frac{1}{\sqrt{N}} \sum_{x \neq w} |x\rangle - \frac{1}{\sqrt{N}} |w\rangle $$
+$$ O_f |s\rangle = \frac{1}{\sqrt{N}} \sum_{x \neq w} |x\rangle - \frac{1}{\sqrt{N}} |w\rangle $$
 
 By this operation, only the amplitude of the correct answer becomes negative, but the probability (the square of the absolute value of the amplitude) has not changed. Therefore, a measurement at this point still yields a $1/N$ probability of finding the correct answer. Here is where the next step is required.
 
@@ -119,9 +107,9 @@ Here, $I$ is the identity matrix. Let's intuitively understand what happens when
 3. The amplitudes of incorrect answers (positive) are larger than this new mean value, so when inverted across the mean, they become **smaller** than their original values.
 4. On the other hand, the amplitude of the correct answer (negative) is far below the mean value (positive), so when inverted across the mean, it swings much higher and **breaks through in the positive direction**.
 
-As a result, the probability amplitudes of the incorrect answers decrease, and the probability amplitude of the correct answer is amplified. This pair of the oracle and diffusion operator ($U_s U_f$) is defined as 1 Grover Iteration (Grover Operator, $G$).
+As a result, the probability amplitudes of the incorrect answers decrease, and the probability amplitude of the correct answer is amplified. This pair of the oracle and diffusion operator ($U_s O_f$) is defined as 1 Grover Iteration (Grover Operator, $G$).
 
-$$ G = U_s U_f $$
+$$ G = U_s O_f $$
 
 ### 4.4 Geometric Interpretation and Derivation of Iteration Count
 

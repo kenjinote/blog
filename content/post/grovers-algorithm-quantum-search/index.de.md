@@ -18,51 +18,41 @@ Die Schranken $O(N)$ und $O(\sqrt{N})$ zählen Orakelabfragen. Sie enthalten wed
 
 Bei einer Schlüsselsuche wie AES-128 gibt es $2^{128}$ mögliche Schlüssel; eine ideale Grover-Suche benötigt etwa $(\pi/4)2^{64}$ Orakelabfragen. Diese Zahl allein entscheidet nicht, ob ein realer kryptografischer Angriff praktikabel ist. Die praktischen Kosten werden in Abschnitt 6 behandelt.
 
-## 2. Grundlagen der Quantenmechanik: Superposition und Wahrscheinlichkeitsamplitude
+## 2. Grundlagen der Quantenmechanik: Superposition und Wahrscheinlichkeitsamplituden
 
-Um Grovers Algorithmus zu verstehen, muss man zunächst die grundlegenden Methoden der Darstellung von Quanteninformation verstehen. Während die kleinste Informationseinheit in einem klassischen Computer ein "Bit" ist, das entweder den Zustand "0" oder "1" annehmen kann, wird die kleinste Informationseinheit in einem Quantencomputer als "Qubit" (Quantenbit) bezeichnet.
-
-Das wichtigste Merkmal eines Qubits ist die Eigenschaft der "Superposition", bei der es die Zustände "0" und "1" gleichzeitig annehmen kann. Mathematisch wird der Zustand $|\psi\rangle$ eines Qubits als Linearkombination der Basiszustände $|0\rangle$ und $|1\rangle$ wie folgt ausgedrückt:
+Ein klassisches Bit nimmt den Wert 0 oder 1 an. Ein Qubit wird durch eine Superposition von Basiszuständen beschrieben und hat allgemein die Form
 
 $$ |\psi\rangle = \alpha|0\rangle + \beta|1\rangle $$
 
-Hier sind $\alpha$ und $\beta$ komplexe Zahlen und werden "Wahrscheinlichkeitsamplituden" (Probability Amplitudes) genannt. Wenn ein Qubit gemessen wird, ist die Wahrscheinlichkeit, den Zustand $|0\rangle$ zu erhalten, $|\alpha|^2$, und die Wahrscheinlichkeit, den Zustand $|1\rangle$ zu erhalten, ist $|\beta|^2$. Da sich die Wahrscheinlichkeiten zu 1 addieren müssen, muss die folgende Normierungsbedingung erfüllt sein:
+Dabei sind $\alpha$ und $\beta$ komplexe Wahrscheinlichkeitsamplituden. Eine Messung liefert genau ein Ergebnis, entweder 0 oder 1, mit den Wahrscheinlichkeiten $|\alpha|^2$ beziehungsweise $|\beta|^2$. Superposition bedeutet nicht, dass beide klassischen Werte zugleich ausgelesen werden können. Der Zustand muss die Normierungsbedingung
 
 $$ |\alpha|^2 + |\beta|^2 = 1 $$
 
-Wenn n Qubits nebeneinander liegen, beträgt die Dimension des Zustandsraums $2^n$. Zum Beispiel kann ein 3-Qubit-Zustand als Superposition von $2^3 = 8$ Basiszuständen dargestellt werden.
+erfüllen.
+
+Der Zustandsraum von $n$ Qubits hat die Dimension $2^n$. Ein allgemeiner reiner Zustand wird durch Amplituden in der Rechenbasis beschrieben; die Summe ihrer Betragsquadrate ist 1. Ein Zustand aus drei Qubits ist beispielsweise eine Superposition von acht Basiszuständen:
 
 $$ |\psi\rangle = \alpha_0|000\rangle + \alpha_1|001\rangle + \dots + \alpha_7|111\rangle $$
 
-Grovers Algorithmus hat den Mechanismus, alle $2^n$ möglichen Zustände (alle Kandidaten der Suche) mit gleicher Wahrscheinlichkeitsamplitude zu initialisieren und Quanteninterferenz (Quantum Interference) zu nutzen, um nur die Wahrscheinlichkeitsamplitude des korrekten Zustands zu verstärken, so dass man bei der Messung mit hoher Wahrscheinlichkeit die richtige Antwort erhält. Dieser Prozess wird als "Amplitudenverstärkung" (Amplitude Amplification) bezeichnet.
+Bei der Grover-Suche bereiten Hadamard-Gatter oder gleichwertige Operationen zunächst eine gleichverteilte Superposition der Kandidaten vor. Wiederholte Orakel- und Diffusionsoperationen erzeugen Interferenz und erhöhen die Messwahrscheinlichkeit der Lösungszustände. Dabei werden nicht alle Kandidaten gleichzeitig ausgelesen, und eine Grover-Iteration verändert nicht nur die Zielamplitude. Nach einer geeigneten Zahl von Iterationen liefert die Messung mit hoher Wahrscheinlichkeit eine Lösung. Dieses Prinzip heißt Amplitudenverstärkung.
 
-## 3. Formulierung des Problems: Was ist ein Orakel (Oracle)?
+## 3. Problemformulierung: Was ist ein Orakel?
 
-In Grovers Algorithmus wird das Suchproblem mathematisch wie folgt formuliert.
+Zur Erklärung betrachten wir einen einzigen Lösungsindex unter den Kandidaten $x \in \{0,1\}^n$. Es gibt $N=2^n$ Kandidaten. Definiere den booleschen Test $f(x)$ so, dass für den Lösungsindex $w$ gilt: $f(w)=1$; für alle anderen Kandidaten gilt $f(x)=0$. Bei mehreren Lösungen kann $f$ alle Lösungen markieren.
 
-Sei der Index des Suchziels $x \in \{0, 1\}^n$. Die Gesamtzahl der Elemente ist $N = 2^n$. Betrachten wir eine Funktion $f(x)$, die nur dann $1$ zurückgibt, wenn die Eingabe $x$ der Index der richtigen Antwort (das Ziel) ist, andernfalls gibt sie $0$ zurück.
+Die klassische Suche fragt $f(x)$ für Kandidaten ab, bis sie eine Lösung findet. In der Quanteninformatik ist ein Orakel eine abstrakte reversible unitäre Transformation, die diesen Test implementiert:
 
-- Bei einem Ziel: $f(x) = 1$
-- Wenn nicht das Ziel: $f(x) = 0$
+$$ U_f |x\rangle|y\rangle = |x\rangle|y \oplus f(x)\rangle $$
 
-Unser Ziel ist es, durch Auswertung der Funktion $f(x)$ ein $x$ (nennen wir es $w$) zu finden, für das $f(x) = 1$ gilt. Bei klassischen Algorithmen bleibt nichts anderes übrig, als $f(x)$ für verschiedene $x$ auszuwerten (Abfragen) und dies zu wiederholen, bis das Ergebnis $1$ ist.
+Dabei ist $|y\rangle$ ein Hilfs-Qubit und $\oplus$ die Addition modulo 2 (XOR). Das Hilfs-Qubit wird in $| - \rangle = (|0\rangle-|1\rangle)/\sqrt{2}$ vorbereitet. Durch Phasenrückstoß gilt
 
-Im Quantencomputing wird ein Black-Box-Operator, der diese Funktion $f(x)$ auswertet, als "Quanten-Orakel" (Quantum Oracle) bezeichnet. Das Orakel $U_f$ führt die folgende unitäre Transformation auf dem Quantenzustand aus:
+$$ U_f(|x\rangle| - \rangle) = (-1)^{f(x)}|x\rangle| - \rangle $$
 
-$$ U_f |x\rangle |y\rangle = |x\rangle |y \oplus f(x)\rangle $$
+Das äquivalente Phasenorakel auf dem Eingaberegister allein, bei dem das Hilfsregister weggelassen wird, lautet
 
-Hier ist $|y\rangle$ das Hilfs-Qubit (Ancilla-Bit), und $\oplus$ steht für die Modulo-2-Addition (XOR).
+$$ O_f|x\rangle = (-1)^{f(x)}|x\rangle $$
 
-Grovers Algorithmus verwendet eine Technik namens "Phase Kickback" (Phasenrückstoß), bei der das Hilfs-Qubit $|y\rangle$ auf den Zustand $|-\rangle = \frac{1}{\sqrt{2}}(|0\rangle - |1\rangle)$ initialisiert und auf das Orakel angewendet wird. Dies vereinfacht die Wirkung des Orakels wie folgt:
-
-$$ U_f |x\rangle = (-1)^{f(x)} |x\rangle $$
-
-Mit anderen Worten führt das Orakel $U_f$ die Operation durch, nur die Phase (das Vorzeichen) des korrekten Zustands $|w\rangle$ umzukehren und die Phasen der anderen Zustände unverändert zu lassen.
-
-- Bei der richtigen Antwort: $U_f |w\rangle = -|w\rangle$
-- Bei der falschen Antwort: $U_f |x\rangle = |x\rangle \quad (x \neq w)$
-
-Als Matrix ausgedrückt, wird $U_f$ zu einer Diagonalmatrix, bei der nur die Diagonalkomponenten, die dem Index der richtigen Antwort entsprechen, $-1$ sind, und alle anderen $1$ sind.
+Wenn also nur die Lösung $w$ markiert ist, kehrt $O_f$ die Phase von $|w\rangle$ um und lässt die Phasen der übrigen Basiszustände unverändert.
 
 ## 4. Mechanismus der Grover-Iteration (Grover Iteration)
 
@@ -100,7 +90,7 @@ In diesem Zustand ist die Wahrscheinlichkeit, einen beliebigen Zustand zu beobac
 
 Das Orakel $U_f$ wird auf den gleichmäßigen Superpositionszustand $|s\rangle$ angewendet. Wie bereits erwähnt, wird nur das Vorzeichen (die Phase) der Wahrscheinlichkeitsamplitude des korrekten Zustands $|w\rangle$ umgekehrt.
 
-$$ U_f |s\rangle = \frac{1}{\sqrt{N}} \sum_{x \neq w} |x\rangle - \frac{1}{\sqrt{N}} |w\rangle $$
+$$ O_f |s\rangle = \frac{1}{\sqrt{N}} \sum_{x \neq w} |x\rangle - \frac{1}{\sqrt{N}} |w\rangle $$
 
 Durch diese Operation wird nur die Amplitude der richtigen Antwort negativ, aber die Wahrscheinlichkeit (das Quadrat des Betrags der Amplitude) ändert sich nicht. Daher ist die Wahrscheinlichkeit, die richtige Antwort zu diesem Zeitpunkt durch eine Messung zu finden, immer noch $1/N$. Hier ist der nächste Schritt erforderlich.
 
@@ -119,9 +109,9 @@ Hier ist $I$ die Einheitsmatrix. Versuchen wir intuitiv zu verstehen, was passie
 3. Die Amplituden der falschen Antworten (positiv) sind größer als dieser neue Mittelwert, also werden sie, wenn sie um den Mittelwert invertiert werden, **kleiner** als ihr ursprünglicher Wert.
 4. Andererseits liegt die Amplitude der richtigen Antwort (negativ) weit unter dem Mittelwert (positiv), so dass sie, wenn sie um den Mittelwert invertiert wird, **deutlich ins Positive durchschlägt**, größer als ihr ursprünglicher Wert.
 
-Infolgedessen verringert sich die Wahrscheinlichkeitsamplitude für die falschen Antworten, und die Wahrscheinlichkeitsamplitude für die richtige Antwort wird verstärkt. Dieses Paar aus Orakel und Diffusionsoperator ($U_s U_f$) wird als eine Grover-Iteration (Grover Operator, $G$) definiert.
+Infolgedessen verringert sich die Wahrscheinlichkeitsamplitude für die falschen Antworten, und die Wahrscheinlichkeitsamplitude für die richtige Antwort wird verstärkt. Dieses Paar aus Orakel und Diffusionsoperator ($U_s O_f$) wird als eine Grover-Iteration (Grover Operator, $G$) definiert.
 
-$$ G = U_s U_f $$
+$$ G = U_s O_f $$
 
 ### 4.4 Geometrische Interpretation und Ableitung der Anzahl der Iterationen
 

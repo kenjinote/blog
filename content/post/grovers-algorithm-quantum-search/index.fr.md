@@ -18,51 +18,39 @@ Les bornes $O(N)$ et $O(\sqrt{N})$ comptent les requêtes à l’oracle. Elles n
 
 Pour une recherche de clé comme AES-128, il existe $2^{128}$ clés possibles et une recherche idéale de Grover nécessite environ $(\pi/4)2^{64}$ requêtes à l’oracle. Ce nombre ne suffit pas à déterminer si une attaque cryptographique réelle est faisable ; les coûts pratiques sont abordés à la section 6.
 
-## 2. Fondamentaux de la mécanique quantique : Superposition et Amplitude de probabilité
+## 2. Fondements de la mécanique quantique : superposition et amplitudes de probabilité
 
-Pour comprendre l'algorithme de Grover, il faut d'abord comprendre comment l'information quantique est fondamentalement représentée. Alors que la plus petite unité d'information d'un ordinateur classique est le « bit », qui prend l'état « 0 » ou « 1 », l'unité minimale d'information d'un ordinateur quantique est appelée « bit quantique » (Qubit).
-
-La caractéristique principale d'un qubit est sa propriété de « superposition » (Superposition), qui lui permet de prendre les états « 0 » et « 1 » simultanément. Mathématiquement, l'état $|\psi\rangle$ d'un qubit est représenté comme une combinaison linéaire des états de base $|0\rangle$ et $|1\rangle$ :
+Un bit classique prend la valeur 0 ou 1. Un qubit est décrit par une superposition d’états de base et s’écrit en général
 
 $$ |\psi\rangle = \alpha|0\rangle + \beta|1\rangle $$
 
-Ici, $\alpha$ et $\beta$ sont des nombres complexes appelés « amplitudes de probabilité » (Probability Amplitude). Lorsqu'on observe le qubit, la probabilité d'obtenir l'état $|0\rangle$ est de $|\alpha|^2$, et la probabilité d'obtenir l'état $|1\rangle$ est de $|\beta|^2$. La somme des probabilités devant être égale à 1, la condition de normalisation suivante doit être satisfaite :
+Ici, $\alpha$ et $\beta$ sont des amplitudes de probabilité complexes. Une mesure renvoie un seul résultat, 0 ou 1, avec les probabilités respectives $|\alpha|^2$ et $|\beta|^2$. La superposition ne signifie pas que l’on peut lire simultanément les deux valeurs classiques. L’état doit satisfaire la condition de normalisation
 
 $$ |\alpha|^2 + |\beta|^2 = 1 $$
 
-Lorsqu'on aligne n qubits, la dimension de l'espace des états devient $2^n$. Par exemple, l'état de 3 qubits peut être représenté comme une superposition de $2^3 = 8$ états de base :
+L’espace d’états de $n$ qubits a pour dimension $2^n$. Un état pur général est décrit par des amplitudes sur la base de calcul, dont la somme des carrés des modules vaut 1. Par exemple, un état de trois qubits est une superposition de huit états de base :
 
 $$ |\psi\rangle = \alpha_0|000\rangle + \alpha_1|001\rangle + \dots + \alpha_7|111\rangle $$
 
-L'algorithme de Grover initialise ces $2^n$ états possibles (tous les candidats de la recherche) avec des amplitudes de probabilité égales, et utilise l'interférence quantique (Quantum Interference) pour amplifier uniquement l'amplitude de probabilité de l'état correspondant à la bonne réponse, offrant ainsi un mécanisme pour obtenir la bonne réponse avec une probabilité élevée lors de l'observation. Ce processus est appelé « Amplification d'Amplitude » (Amplitude Amplification).
+Dans la recherche de Grover, des portes de Hadamard ou des opérations équivalentes préparent d’abord une superposition uniforme des candidats. Les itérations de l’oracle et de diffusion créent ensuite une interférence qui augmente la probabilité de mesurer les états solutions. Cela ne permet pas de lire tous les candidats à la fois et une itération ne modifie pas uniquement l’amplitude cible. Après un nombre adapté d’itérations, la mesure donne une solution avec une forte probabilité. Ce principe s’appelle l’amplification d’amplitude.
 
-## 3. Formulation du problème : Qu'est-ce qu'un Oracle ?
+## 3. Formulation du problème : qu’est-ce qu’un oracle ?
 
-Dans l'algorithme de Grover, le problème de recherche est formulé mathématiquement de la manière suivante.
+Pour l’explication, considérons un seul indice solution parmi les candidats $x \in \{0,1\}^n$. Il y a $N=2^n$ candidats. Définissons un test booléen $f(x)$ tel que $f(w)=1$ pour l’indice solution $w$ et $f(x)=0$ pour les autres. S’il existe plusieurs solutions, $f$ peut toutes les marquer.
 
-Soit l'index de la cible de recherche $x \in \{0, 1\}^n$. Le nombre total d'éléments est $N = 2^n$. Considérons une fonction $f(x)$ qui renvoie $1$ uniquement lorsque l'entrée $x$ est l'index de la bonne réponse (la cible), et $0$ sinon.
+La recherche classique interroge $f(x)$ pour différents candidats jusqu’à trouver une solution. En calcul quantique, un oracle est une transformation unitaire réversible abstraite qui implémente ce test :
 
-- Si c'est la cible : $f(x) = 1$
-- Si ce n'est pas la cible : $f(x) = 0$
+$$ U_f |x\rangle|y\rangle = |x\rangle|y \oplus f(x)\rangle $$
 
-Notre objectif est de trouver le $x$ (que nous appellerons $w$) tel que $f(x) = 1$ en évaluant la fonction $f(x)$. Dans un algorithme classique, il n'y a pas d'autre choix que d'évaluer (interroger) $f(x)$ pour différents $x$ et de répéter l'opération jusqu'à ce que le résultat soit $1$.
+Ici, $|y\rangle$ est un qubit auxiliaire et $\oplus$ l’addition modulo 2 (XOR). On prépare le qubit auxiliaire dans l’état $| - \rangle = (|0\rangle-|1\rangle)/\sqrt{2}$. Le recul de phase donne
 
-En informatique quantique, l'opérateur de type boîte noire qui évalue cette fonction $f(x)$ est appelé un « Oracle Quantique » (Quantum Oracle). L'oracle $U_f$ applique la transformation unitaire suivante à un état quantique :
+$$ U_f(|x\rangle| - \rangle) = (-1)^{f(x)}|x\rangle| - \rangle $$
 
-$$ U_f |x\rangle |y\rangle = |x\rangle |y \oplus f(x)\rangle $$
+L’oracle de phase équivalent agissant sur le seul registre d’entrée, en omettant le registre auxiliaire, s’écrit
 
-Ici, $|y\rangle$ est un qubit auxiliaire (ancilla bit), et $\oplus$ représente l'addition modulo 2 (XOR).
+$$ O_f|x\rangle = (-1)^{f(x)}|x\rangle $$
 
-Dans l'algorithme de Grover, nous utilisons une technique (kickback de phase : Phase Kickback) consistant à initialiser le qubit auxiliaire $|y\rangle$ à l'état $|-\rangle = \frac{1}{\sqrt{2}}(|0\rangle - |1\rangle)$ avant de l'appliquer à l'oracle. Ainsi, l'action de l'oracle se simplifie de la manière suivante :
-
-$$ U_f |x\rangle = (-1)^{f(x)} |x\rangle $$
-
-En d'autres termes, l'oracle $U_f$ effectue une opération qui inverse uniquement la phase (le signe) de l'état correct $|w\rangle$, et laisse la phase des autres états inchangée.
-
-- Si correct : $U_f |w\rangle = -|w\rangle$
-- Si incorrect : $U_f |x\rangle = |x\rangle \quad (x \neq w)$
-
-Représenté sous forme de matrice, $U_f$ est une matrice diagonale dont seul l'élément diagonal correspondant à l'index correct est $-1$, et tous les autres sont $1$.
+Ainsi, si seule la solution $w$ est marquée, $O_f inverse la phase de $|w\rangle$ et conserve celles des autres états de base.
 
 ## 4. Le mécanisme de l'itération de Grover (Grover Iteration)
 
@@ -100,7 +88,7 @@ Dans cet état, la probabilité d'observer n'importe quel état est égale à $1
 
 L'oracle $U_f$ est appliqué à l'état de superposition uniforme $|s\rangle$. Comme mentionné précédemment, seul le signe (la phase) de l'amplitude de probabilité de l'état correct $|w\rangle$ est inversé.
 
-$$ U_f |s\rangle = \frac{1}{\sqrt{N}} \sum_{x \neq w} |x\rangle - \frac{1}{\sqrt{N}} |w\rangle $$
+$$ O_f |s\rangle = \frac{1}{\sqrt{N}} \sum_{x \neq w} |x\rangle - \frac{1}{\sqrt{N}} |w\rangle $$
 
 Par cette opération, seule l'amplitude de la bonne réponse devient négative, mais la probabilité (le carré de la valeur absolue de l'amplitude) n'a pas changé. Par conséquent, lors d'une mesure à ce stade, la probabilité de trouver la bonne réponse reste de $1/N$. C'est pourquoi l'étape suivante est nécessaire.
 
@@ -119,9 +107,9 @@ Ici, $I$ est la matrice identité. Comprenons intuitivement ce qui se passe lors
 3. Les amplitudes des mauvaises réponses (positives) étant plus grandes que cette nouvelle moyenne, si on les inverse par rapport à la moyenne, elles deviennent **plus petites** que leur valeur initiale.
 4. En revanche, l'amplitude de la bonne réponse (négative) se situant bien en dessous de la moyenne (positive), son inversion par rapport à la moyenne la fait remonter et **dépasser largement dans la direction positive**.
 
-En conséquence, l'amplitude de probabilité des mauvaises réponses diminue et celle de la bonne réponse est amplifiée. Cette paire constituée de l'oracle et de l'opérateur de diffusion ($U_s U_f$) définit une itération de Grover (Grover Operator, $G$).
+En conséquence, l'amplitude de probabilité des mauvaises réponses diminue et celle de la bonne réponse est amplifiée. Cette paire constituée de l'oracle et de l'opérateur de diffusion ($U_s O_f$) définit une itération de Grover (Grover Operator, $G$).
 
-$$ G = U_s U_f $$
+$$ G = U_s O_f $$
 
 ### 4.4 Interprétation géométrique et déduction du nombre d'itérations
 

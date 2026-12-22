@@ -3,77 +3,77 @@
   "article": "post/grovers-algorithm-quantum-search",
   "updatedAt": "2026-12-22",
   "reviewer": "Codex (AI)",
-  "status": "partial_sections_1_6_7_8_reviewed_article_scope_incomplete",
-  "scope": "Compared and revised current Sections 1, 6, 7, and 8 across the Japanese source and all 12 translations. Section 1 now defines the unstructured oracle-query model and distinguishes query counts from runtime; Sections 7–8 qualify SAT, quantum-walk, and practical-speedup claims. Section 6 distinguishes ideal Grover query counts from full AES attack costs, follows current NIST symmetric-key guidance, and separates hash preimage from collision search. The Qiskit example was statically inspected and unused plotting/NumPy imports were removed; it was not executed.",
+  "status": "partial_sections_1_2_3_6_7_8_reviewed_article_scope_incomplete",
+  "scope": "Compared and revised current Sections 1, 2, 3, 6, 7, and 8 across the Japanese source and all 12 translations. Sections 1–3 define the oracle-query model, clarify superposition and measurement, and distinguish the reversible bit oracle from the phase oracle with its auxiliary register. Section 6 distinguishes ideal Grover query counts from full AES attack costs, follows current NIST symmetric-key guidance, and separates hash preimage from collision search. Sections 7–8 qualify SAT, quantum-walk, and practical-speedup claims. The Qiskit example was statically inspected and unused plotting/NumPy imports were removed; it was not executed.",
   "source": {
     "file": "post/grovers-algorithm-quantum-search/index.md",
-    "hash": "3ba182398948ccfed5e7acd8784cac71b70f90b683e0e893c52fa6813be9536e"
+    "hash": "c54fdb7ee2e10a6fffdc5016210512d0620d83f2835405e0f002ae08757b2913"
   },
   "translations": {
     "ar": {
       "file": "post/grovers-algorithm-quantum-search/index.ar.md",
-      "hash": "077fac3bd5fe37cdee83140cfbb9c9787df72fe561ce75106eda237a7011cdcf",
+      "hash": "1aaa0284f1a8f930ff7db938e21c9dbf67f8f0ff69b917d8ac412cb6f3f9730d",
       "status": "unreviewed"
     },
     "de": {
       "file": "post/grovers-algorithm-quantum-search/index.de.md",
-      "hash": "beb9480a03b945c6c701ec6f89245a9d1fae716c55e645985e95862a9372448f",
+      "hash": "ec419024988526e1b3077744115ffdd93b37c7c6e3ee92167dfc2f0775e2ee20",
       "status": "unreviewed"
     },
     "en": {
       "file": "post/grovers-algorithm-quantum-search/index.en.md",
-      "hash": "7485a5436ef1e3f3d3e1e1828cda0646803262f4ad84818e60c8ffb38a405883",
+      "hash": "89f15cbeb399c0d160ff2a50366a2ea7224c3a84cd811461bf18eb8294a34977",
       "status": "unreviewed"
     },
     "es": {
       "file": "post/grovers-algorithm-quantum-search/index.es.md",
-      "hash": "3db0eb0e4ff177729d3b85fc3bb427711e117027460cf8ed1d475ac349f47bfa",
+      "hash": "cd475d9e6af784dae6c712080681538e8c6022813ffebad88a4ca1db59bb7384",
       "status": "unreviewed"
     },
     "fr": {
       "file": "post/grovers-algorithm-quantum-search/index.fr.md",
-      "hash": "d2f4c337ee50d1b700daa25edb575a9b1e1a1c0d7f812917e5f8b4d88c8579a8",
+      "hash": "1c3389f5d5134e5a71f97b2b52f824575aff6c7ea253f507bf0c541026572987",
       "status": "unreviewed"
     },
     "hi": {
       "file": "post/grovers-algorithm-quantum-search/index.hi.md",
-      "hash": "e9926f7da1655f68486988d88381e437b70c6e8f8d7307a811cd2bdba55edc3c",
+      "hash": "df31a1548604d2bf7fd88c57929ff4a434fc3592d74d70046fb8d9346b3ceabf",
       "status": "unreviewed"
     },
     "id": {
       "file": "post/grovers-algorithm-quantum-search/index.id.md",
-      "hash": "fd10e7d756731ddc52266d0d7dbe75cff263c51a536d611b79de658c093242df",
+      "hash": "abba1d079af70c67d4ce44b17a6fd996f74ef318a411d74323077b7e1ad89196",
       "status": "unreviewed"
     },
     "ko": {
       "file": "post/grovers-algorithm-quantum-search/index.ko.md",
-      "hash": "f522c6c64f90249145d516640c297746738db91f3b87c6208b0319992769ebf5",
+      "hash": "fe2588eddb1f739d8faa9390eae8adcc7368c7c2a48082463f1ddbec615f32a7",
       "status": "unreviewed"
     },
     "pt": {
       "file": "post/grovers-algorithm-quantum-search/index.pt.md",
-      "hash": "569a55f28e0f8cc738ae2fba0386b6d0d27c13e97259b9b488fa7123a068854e",
+      "hash": "8d4719c21456ad51a48050711a011af7282bf280a86a7d81c058c2c120b94e69",
       "status": "unreviewed"
     },
     "ru": {
       "file": "post/grovers-algorithm-quantum-search/index.ru.md",
-      "hash": "806a02934e81c6d2ba013073074cf6e60019caa9ec6658a4754930fc11213127",
+      "hash": "151db884284f7a96377fd8ceb2bda48d84a2201cc0ae583598e573f501f85110",
       "status": "unreviewed"
     },
     "zh-cn": {
       "file": "post/grovers-algorithm-quantum-search/index.zh-cn.md",
-      "hash": "62e2b3662c8e181bce610894e7294c9725ff0f8a1efbaf0b590965b7fa8a3bd7",
+      "hash": "ca1a85794c8a08b31559da04c472c363b27517d63b9196a11ff76c2edcef075a",
       "status": "unreviewed"
     },
     "zh-tw": {
       "file": "post/grovers-algorithm-quantum-search/index.zh-tw.md",
-      "hash": "cd95528d7659986d86ddcec5e4dfe6e9fdfeec667bf80e989b8f3ef1a12d06c3",
+      "hash": "95937ba37f4f759231bbf350dbb737a465188ba37dc57b394c98c31f439c3180",
       "status": "unreviewed"
     }
   },
   "remaining": [
-    "Review Sections 2–5 in all 13 editions for meaning, terminology, mathematics, code, and links.",
-    "Compare all equations, the diagram, and the Qiskit code block against the Japanese source; do not mark the article reviewed until this pass is complete.",
+    "Review Sections 4–5 in all 13 editions for meaning, terminology, mathematics, code, and links.",
+    "Compare the diffusion equations, Grover iteration, diagram, and Qiskit code block against the Japanese source; do not mark the article reviewed until this pass is complete.",
     "Record the AI review in the ledger only after the full article pass and current hashes are verified.",
     "Independent native-language review and final rendered/accessibility/deployment checks remain pending."
   ]
