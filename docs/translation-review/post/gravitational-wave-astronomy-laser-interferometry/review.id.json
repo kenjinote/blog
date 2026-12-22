@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/gravitational-wave-astronomy-laser-interferometry/index.id.md": {
+      "source": "post/gravitational-wave-astronomy-laser-interferometry/index.md",
+      "sourceHash": "081e7de57acbce826411349305a8cfa9486e63e2f44d05333a209ba773a0709f",
+      "translationHash": "127aac39c1d5e4a770422488c54636a6322085eade9f67f3d7df7635d057000b",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Membandingkan seluruh edisi bahasa Indonesia dengan sumber bahasa Jepang: front matter, pendahuluan, enam bab, dan penutup. Mengoreksi identitas kuadrupol, daya radiasi, batas SQL, squeezing, formulasi FDT, SNR matched filter, uraian sinyal GW150914, interpretasi GRB 170817A, batas teori gravitasi termodifikasi, inflasi awal, jadwal LISA, dan jangkauan detektor generasi ketiga."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Memeriksa istilah relativitas umum, pendekatan medan lemah, trace reversal, gauge TT, momen kuadrupol, pulsar biner, interferometer, shot noise, tekanan radiasi, SQL, squeezed light, FDT, KAGRA, chirp mass, inspiral/merger/ringdown, matched filtering, astronomi multimessenger, dan gelombang gravitasi primordial."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Mencocokkan 12 persamaan display dengan sumber Jepang. Memperbaiki faktor 1/(2c^2), luminositas kuadrupol dengan Q_ij tanpa jejak dan koefisien G/(5c^5), PSD perpindahan termal dengan admitansi mekanis, serta SNR matched filter ternormalisasi. Memeriksa persamaan lainnya dan batas kecepatan dari GW170817."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "Artikel lengkap tidak memuat blok kode yang dapat dieksekusi atau diagram tertanam."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Memeriksa seluruh delapan tautan artikel: rencana A+, pengukuran SQL LIGO, laporan FDT, GW150914, bukti GW170817/GRB, kendala gravitasi termodifikasi, misi LISA ESA, dan sensitivitas Cosmic Explorer."
+        }
+      },
+      "summary": "Perbandingan AI seluruh artikel bahasa Indonesia dengan sumber bahasa Jepang selesai. Koreksi ilmiah dan matematis diterapkan, klaim yang terlalu luas dipersempit, seluruh 26 judul dan 12 persamaan display dicocokkan, serta delapan tautan diperiksa.",
+      "limitations": [
+        "Reviewer adalah Codex (AI); belum ada persetujuan editor penutur asli bahasa Indonesia.",
+        "Pemeriksaan ini mencakup kesetiaan terjemahan dan klaim yang disebutkan; ini bukan pemeriksaan fakta independen menyeluruh atas setiap klaim sejarah atau astrofisika pada kedua versi.",
+        "Belum dilakukan pemeriksaan hasil render browser, aksesibilitas, build seluruh situs, atau halaman yang telah dipublikasikan."
+      ],
+      "sources": [
+        {
+          "title": "LIGO, gravitational-wave quadrupole radiation formula",
+          "url": "https://dcc.ligo.org/public/0036/G060036/000/G060036-00.pdf#page=2",
+          "note": "Mendukung rumus luminositas kuadrupol tanpa jejak dan koefisiennya."
+        },
+        {
+          "title": "SLAC lecture notes, quadrupole identity",
+          "url": "https://www.slac.stanford.edu/econf/C0507252/lec_notes/Buonanno2/buonanno2.pdf#page=8",
+          "note": "Mendukung faktor 1/(2c^2) pada identitas tensor energi-momentum."
+        },
+        {
+          "title": "LIGO, matched filtering and SNR",
+          "url": "https://dcc.ligo.org/public/0151/G1800650/002/LOSC_ODW_20180326.pdf",
+          "note": "Mendukung SNR matched filter yang dinormalisasi."
+        },
+        {
+          "title": "LIGO Instrument Science White Paper 2025, A+",
+          "url": "https://dcc.ligo.org/public/0197/T2400407/001/Instrument_Science_White_Paper_2025_v1.pdf",
+          "note": "Mendukung rencana rongga filter A+."
+        },
+        {
+          "title": "LIGO quantum-noise measurement below SQL",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39298573/",
+          "note": "Mendukung pengukuran Livingston hingga 3 dB di bawah SQL pada 35–75 Hz."
+        },
+        {
+          "title": "LIGO thermal-noise/FDT report",
+          "url": "https://dcc.ligo.org/public/0127/T1600290/010/NikhilMathur_LIGOSURF_PR2.pdf",
+          "note": "Mendukung formulasi respons FDT."
+        },
+        {
+          "title": "LIGO, GW150914",
+          "url": "https://ligo.org/detections/gw150914/",
+          "note": "Mengonfirmasi sinyal Livingston tiba sekitar 7 ms lebih awal dan koreksi waktu serta orientasi detektor."
+        },
+        {
+          "title": "LIGO, GW170817 and GRB 170817A",
+          "url": "https://ligo.org/science-summaries/gw170817grb/",
+          "note": "Mendukung bukti langsung bahwa penggabungan bintang neutron dapat menghasilkan semburan gamma pendek."
+        },
+        {
+          "title": "LIGO-Virgo, GW170817 and GRB 170817A study",
+          "url": "https://arxiv.org/abs/1710.05834",
+          "note": "Mendukung batasan kuat pada model gravitasi termodifikasi."
+        },
+        {
+          "title": "ESA, LISA mission page",
+          "url": "https://www.esa.int/missions/about-us/directorates/science/lisa/lisa",
+          "note": "Mengonfirmasi tiga wahana antariksa, lengan 2,5 juta km, dan peluncuran direncanakan 2035."
+        },
+        {
+          "title": "Cosmic Explorer, Astrophysical Sensitivity",
+          "url": "https://cosmicexplorer.org/sensitivity.html",
+          "note": "Mendukung klaim bahwa sebagian sistem biner bermassa bintang pada pergeseran merah tinggi berpotensi terdeteksi."
+        }
+      ]
+    }
+  }
+}

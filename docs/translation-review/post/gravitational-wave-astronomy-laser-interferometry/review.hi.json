@@ -60,7 +60,7 @@
         {
           "title": "LIGO quantum-noise measurement below SQL",
           "url": "https://pubmed.ncbi.nlm.nih.gov/39298573/",
-          "note": "Supports the LIGO Livingston result up to 3 dB below SQL from 35 to 75 Hz."
+          "note": "Supports the LIGO Livingston measurement up to 3 dB below SQL from 35 to 75 Hz."
         },
         {
           "title": "LIGO thermal-noise/FDT report",
@@ -85,12 +85,12 @@
         {
           "title": "LIGO Scientific Collaboration, GW150914",
           "url": "https://ligo.org/detections/gw150914/",
-          "note": "Confirms the 7 ms arrival-time difference and the detector-orientation correction used to compare the signals."
+          "note": "Confirms the 7 ms arrival-time difference and detector-orientation correction for comparing the signals."
         },
         {
           "title": "LIGO-Virgo, GW170817 and GRB 170817A study",
           "url": "https://arxiv.org/abs/1710.05834",
-          "note": "Supports the speed-of-gravity constraint and constraints on modified-gravity theories."
+          "note": "Supports the speed-of-gravity constraint and restrictions on modified-gravity theories."
         }
       ]
     }

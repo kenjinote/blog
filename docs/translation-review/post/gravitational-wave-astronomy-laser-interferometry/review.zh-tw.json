@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/gravitational-wave-astronomy-laser-interferometry/index.zh-tw.md": {
+      "source": "post/gravitational-wave-astronomy-laser-interferometry/index.md",
+      "sourceHash": "081e7de57acbce826411349305a8cfa9486e63e2f44d05333a209ba773a0709f",
+      "translationHash": "5d8eaf97833acd273396cdc606e70776756525146535c84dc3f1c47cac7d5eba",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "已將完整繁體中文版本與日文原文逐段比對，涵蓋前置資料、導言、六章與結語。修正四極矩推導與輻射功率、SQL與頻率相關壓縮的範圍、FDT表達式、匹配濾波SNR、GW150914探測器訊號描述、GW170817/短伽瑪射線暴結論、修正重力理論限制、暴脹時間表、LISA發射時間與第三代探測器探測範圍；補上並核對參考連結。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "檢查繁體中文版的廣義相對論、弱場近似、跡反轉、TT規範、四極矩、雙星脈衝星、干涉儀、散粒雜訊、輻射壓、SQL、壓縮光、FDT、KAGRA、啁啾質量、inspiral/merger/ringdown、匹配濾波、多信使天文學與原初重力波術語。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "逐一比對12個顯示公式。修正1/(2c^2)因子、無跡Q_ij及G/(5c^5)四極輻射功率、以機械導納表示的熱位移PSD，以及正規化匹配濾波SNR；另檢查其餘公式與GW170817速度限制。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "完整文章沒有可執行程式碼區塊或內嵌圖表。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "檢查文章全部8個連結：A+計畫、LIGO SQL測量、FDT/熱雜訊報告、GW150914、GW170817/GRB證據、修正重力限制、ESA LISA任務，以及Cosmic Explorer靈敏度。"
+        }
+      },
+      "summary": "完成繁體中文版相對日文原文的全篇AI校閱。修正科學與數學錯誤、收斂過度概括的說法，並核對26個標題、12個顯示公式及8個連結。",
+      "limitations": [
+        "審閱者為Codex（AI）；尚無母語編輯簽核。",
+        "本次確認翻譯忠實度及所列科學主張，並非對兩個版本每一項歷史或天文物理主張進行完整獨立查證。",
+        "尚未檢查瀏覽器渲染、無障礙、全站建置或已部署頁面。"
+      ],
+      "sources": [
+        {
+          "title": "LIGO, gravitational-wave quadrupole radiation formula",
+          "url": "https://dcc.ligo.org/public/0036/G060036/000/G060036-00.pdf#page=2",
+          "note": "支持无迹四极矩辐射功率公式及其系数。"
+        },
+        {
+          "title": "SLAC lecture notes, quadrupole identity",
+          "url": "https://www.slac.stanford.edu/econf/C0507252/lec_notes/Buonanno2/buonanno2.pdf#page=8",
+          "note": "支持能量动量张量恒等式中的1/(2c^2)因子。"
+        },
+        {
+          "title": "LIGO, matched filtering and SNR",
+          "url": "https://dcc.ligo.org/public/0151/G1800650/002/LOSC_ODW_20180326.pdf",
+          "note": "支持归一化的匹配滤波SNR。"
+        },
+        {
+          "title": "LIGO Instrument Science White Paper 2025, A+",
+          "url": "https://dcc.ligo.org/public/0197/T2400407/001/Instrument_Science_White_Paper_2025_v1.pdf",
+          "note": "支持A+滤波共振腔计划。"
+        },
+        {
+          "title": "LIGO quantum-noise measurement below SQL",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39298573/",
+          "note": "支持LIGO Livingston在35–75 Hz范围内最多低于SQL 3 dB的测量。"
+        },
+        {
+          "title": "LIGO thermal-noise/FDT report",
+          "url": "https://dcc.ligo.org/public/0127/T1600290/010/NikhilMathur_LIGOSURF_PR2.pdf",
+          "note": "支持通过机械响应表述FDT。"
+        },
+        {
+          "title": "LIGO, GW150914",
+          "url": "https://ligo.org/detections/gw150914/",
+          "note": "确认信号在Livingston约早7毫秒到达，以及比较时需要校正时延和探测器朝向。"
+        },
+        {
+          "title": "LIGO, GW170817 and GRB 170817A",
+          "url": "https://ligo.org/science-summaries/gw170817grb/",
+          "note": "支持中子星合并能够产生短伽马射线暴的首个直接证据。"
+        },
+        {
+          "title": "LIGO-Virgo, GW170817 and GRB 170817A study",
+          "url": "https://arxiv.org/abs/1710.05834",
+          "note": "支持对部分修正引力模型施加严格限制。"
+        },
+        {
+          "title": "ESA, LISA mission page",
+          "url": "https://www.esa.int/missions/about-us/directorates/science/lisa/lisa",
+          "note": "确认三颗航天器、250万公里臂长，以及计划于2035年发射。"
+        },
+        {
+          "title": "Cosmic Explorer, Astrophysical Sensitivity",
+          "url": "https://cosmicexplorer.org/sensitivity.html",
+          "note": "支持在高红移探测部分双黑洞系统的可能性。"
+        }
+      ]
+    }
+  }
+}

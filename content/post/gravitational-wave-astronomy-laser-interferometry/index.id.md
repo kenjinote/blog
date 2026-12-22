@@ -39,10 +39,10 @@ $$ \bar{h}_{\mu\nu}(t, \vec{x}) = \frac{4G}{c^4} \int \frac{T_{\mu\nu}(t - |\vec
 Kita melakukan ekspansi multipol dengan asumsi bahwa jarak ke titik observasi $r = |\vec{x}|$ cukup jauh dibandingkan dengan ukuran sumber gelombang ($r \gg |\vec{x}'|$). Dengan berulang kali menggunakan hukum kekekalan energi-momentum $\partial^\nu T_{\mu\nu} = 0$, integral spasial dari komponen spasial $T_{ij}$ dapat diubah menjadi turunan waktu dari momen kepadatan energi $T_{00}$ (yakni kepadatan massa $\rho c^2$).
 
 Secara spesifik, kita menggunakan identitas berikut:
-$$ \int T_{ij} d^3x = \frac{1}{2} \frac{d^2}{dt^2} \int T_{00} x_i x_j d^3x $$
+$$ \int T_{ij} d^3x = \frac{1}{2c^2} \frac{d^2}{dt^2} \int T_{00} x_i x_j d^3x $$
 Jika kita mendefinisikan tensor momen kuadrupol dari distribusi massa $I_{ij}$ sebagai $I_{ij} = \int \rho(\vec{x}) x_i x_j d^3x$, amplitudo gelombang gravitasi pada gauge TT, $h_{ij}^{TT}$, pada akhirnya diberikan oleh "Rumus Kuadrupol (Quadrupole formula)" berikut:
 $$ h_{ij}^{TT}(t, r) = \frac{2G}{c^4 r} \left[ \ddot{I}_{ij}(t - r/c) \right]^{TT} $$
-Terjadinya gelombang gravitasi mensyaratkan adanya perubahan terhadap waktu pada penyimpangan distribusi massa dari simetri bola (momen kuadrupol). Radiasi dari monopol (hukum kekekalan massa) atau dipol (hukum kekekalan momentum, atau karena turunan waktu dari momen dipol menjadi momentum total yang bernilai tetap sehingga kekal) dilarang. Koefisien $\frac{2G}{c^4}$ bernilai sangat kecil yaitu sekitar $1.65 \times 10^{-44} \text{ s}^2/\text{kg m}$, yang menjadi akar penyebab mengapa deteksi gelombang gravitasi menjadi tantangan pamungkas selama 100 tahun bagi umat manusia.
+Terjadinya gelombang gravitasi mensyaratkan adanya perubahan terhadap waktu pada penyimpangan distribusi massa dari simetri bola (momen kuadrupol). Radiasi monopole (dilarang oleh kekekalan massa) atau dipole (dilarang oleh kekekalan momentum) tidak muncul. Untuk momen inersia $I_{ij}$, besaran dalam rumus daya adalah momen kuadrupol tanpa jejak $Q_{ij}=I_{ij}-\frac{1}{3}\delta_{ij}I_{kk}$. Luminositas gelombang gravitasi pada pendekatan kuadrupol diberikan oleh $P=\frac{G}{5c^5}\langle\dddot{Q}_{ij}\dddot{Q}^{ij}\rangle$. Koefisien amplitudo $\frac{2G}{c^4}$ sangat kecil, sekitar $1.65 \times 10^{-44} \text{ s}^2/(\text{kg m})$, yang membantu menjelaskan mengapa deteksi gelombang gravitasi menjadi tantangan selama satu abad.
 
 ### Apakah Gelombang Gravitasi Suatu Realitas Fisik, atau Artefak Koordinat? Kontroversi Historis dan Argumen Manik-Manik Lengket Feynman
 
@@ -61,7 +61,7 @@ Bahkan ketika keberadaan gelombang gravitasi telah dipastikan secara teoritis, p
 Pada tahun 1974, Russell Hulse dan Joseph Taylor menggunakan teleskop radio Arecibo untuk menemukan sistem biner bintang neutron "PSR B1913+16". Sistem biner ini mengorbit pusat gravitasi satu sama lain dengan periode sekitar 7,75 jam. Setelah pengamatan waktu kedatangan pulsa radio dari pulsar dengan cermat selama bertahun-tahun, mereka menemukan bahwa periode orbit memendek (orbit meluruh) sekitar 76 mikrodetik per tahun.
 
 Tingkat hilangnya energi (luminositas) $P$ akibat radiasi gelombang gravitasi dari sistem biner dihitung menggunakan rumus kuadrupol sebagai berikut:
-$$ P = \frac{G}{45c^5} \langle \dddot{I}_{ij} \dddot{I}^{ij} \rangle $$
+$$ P = \frac{G}{5c^5} \left\langle \dddot{Q}_{ij} \dddot{Q}_{ij} \right\rangle $$
 Dengan mengasumsikan gerak Kepler yang memiliki eksentrisitas orbit $e$, laju perubahan $\dot{T}$ dari periode $T$ dapat diturunkan secara teoritis. Peluruhan orbit yang diamati ternyata sangat cocok dengan "hilangnya energi akibat radiasi gelombang gravitasi" yang diprediksi oleh teori relativitas umum ini (dengan kesalahan kurang dari 0,2%). Ini menjadi bukti tak langsung pertama atas keberadaan gelombang gravitasi, dan karena pencapaian ini, Hulse dan Taylor dianugerahi Penghargaan Nobel Fisika pada tahun 1993.
 
 ### Ilusi Detektor Tipe Bar Resonansi Joseph Weber
@@ -87,13 +87,13 @@ Hal yang membatasi sensitivitas interferometer pada pita frekuensi tinggi (> 200
 
 Namun, jika daya laser ditingkatkan, kali ini "Kebisingan tekanan radiasi (Radiation pressure noise)" bermanifestasi pada pita frekuensi rendah (< 50 Hz). Fluktuasi gaya reaksi ketika sejumlah besar foton bertabrakan dengan cermin mengguncang cermin secara acak. Ini meningkat sebanding dengan akar kuadrat dari daya laser ($\Delta x \propto \sqrt{P}$).
 
-Kedua kebisingan ini merupakan konsekuensi langsung dari prinsip ketidakpastian Heisenberg terkait dengan posisi cermin dan momentum, $\Delta x \Delta p \ge \hbar/2$, dan batas teoritis terendah dari sensitivitas yang ditentukan oleh titik temu keduanya disebut "Batas Kuantum Standar (Standard Quantum Limit, SQL)". Pada kurva anggaran kebisingan detektor gelombang gravitasi, SQL membentuk lembah berbentuk V yang tak dapat dilampaui.
+Kedua kebisingan ini terkait dengan pengukuran posisi dan momentum cermin. Batas Kuantum Standar (Standard Quantum Limit, SQL) menggambarkan kompromi antara ketidakpastian pengukuran posisi dan back-action tekanan radiasi pada pengukuran massa bebas. SQL bukan batas universal yang tidak dapat dilampaui; rancangan pengukuran kuantum tertentu dapat menguranginya.
 
 ### Melampaui Batas Kuantum Standar dengan Cahaya Squeezed
 
 Teknologi yang diperkenalkan untuk mendobrak SQL ini adalah puncak optik kuantum yang disebut "Cahaya terperas (Squeezed vacuum states)". Ini adalah teknologi yang menekan (squeeze) satu dari "fluktuasi fase" dan "fluktuasi amplitudo (tekanan radiasi)" cahaya yang mempengaruhi pengamatan, seraya mengorbankan yang lainnya untuk memenuhi prinsip ketidakpastian.
 
-Keadaan vakum terperas yang dihasilkan oleh osilator parametrik optik menggunakan kristal optik non-linier (OPO) disuntikkan dari port keluaran (dark port) interferometer. Selain itu, pada peningkatan terbaru Advanced LIGO (A+) dan KAGRA, "Frequency-dependent squeezing" diterapkan. Ini adalah teknologi yang menggunakan rongga filter panjang untuk merotasikan sudut elips dari squeezed light di setiap frekuensi, sedemikian rupa sehingga ia secara optimal menekan fluktuasi fase pada frekuensi tinggi dan menekan fluktuasi amplitudo pada frekuensi rendah. Hasilnya, mereka berhasil mengurangi kebisingan kuantum melewati batas SQL secara bersamaan di seluruh pita frekuensi.
+Keadaan vakum terperas yang dihasilkan oleh osilator parametrik optik menggunakan kristal optik non-linier (OPO) disuntikkan dari port keluaran (dark port) interferometer. Squeezing yang bergantung pada frekuensi memakai rongga filter untuk memutar sudut squeezing terhadap frekuensi dan mengatur kompromi antara shot noise dan tekanan radiasi. Dalam rencana A+, rongga filter sepanjang 300 m disiapkan; pengukuran LIGO Livingston juga melaporkan pengurangan kebisingan kuantum hingga 3 dB di bawah SQL pada rentang 35–75 Hz. SQL tetap bergantung pada sistem dan jenis pengukuran, sehingga hasil ini tidak berarti batas tersebut dilampaui di semua frekuensi atau oleh seluruh detektor ([rencana A+](https://dcc.ligo.org/public/0197/T2400407/001/Instrument_Science_White_Paper_2025_v1.pdf), [pengukuran SQL LIGO](https://pubmed.ncbi.nlm.nih.gov/39298573/)).
 
 ---
 
@@ -114,8 +114,8 @@ Selanjutnya, dengan menggabungkan sistem peredam getaran aktif multi-derajat keb
 Meskipun isolasi getarannya sempurna, selama materi tidak berada pada suhu nol mutlak, atom-atom yang menyusun cermin itu sendiri akan bergetar secara acak karena energi termal $k_B T$. Ini disebut "Kebisingan termal (Thermal noise)".
 
 Spektrum kebisingan termal dideskripsikan oleh teorema dasar mekanika statistik "Teorema Fluktuasi-Disipasi (Fluctuation-Dissipation Theorem, FDT)". Menurut FDT, di mana pun terdapat disipasi mekanis (kehilangan mekanis) dalam sistem, fluktuasi termal akan selalu muncul sebanding dengan itu. Kepadatan spektral daya dari perpindahan (displacement) sistem $S_x(f)$ diberikan oleh persamaan berikut:
-$$ S_x(f) = \frac{k_B T}{\pi^2 f^2} \text{Re} [Z(f)] \approx \frac{k_B T}{\pi f} \frac{V_0}{E} \phi(f) $$
-Di mana $Z(f)$ adalah impedansi mekanis dari sistem, $V_0$ adalah volume efektif, $E$ adalah Modulus Young, dan $\phi(f)$ adalah sudut kerugian (loss angle) mekanis dari material.
+$$ S_x(f) = \frac{k_B T}{\pi^2 f^2} \operatorname{Re}[Y(f)] $$
+Di sini $Y(f)=v(f)/F(f)$ adalah admitansi mekanis. Bentuk spesifik kebisingan termal coating dan suspensi bergantung pada geometri, bahan, serta kondisi batas; pendekatan umum berupa satu faktor volume efektif dan modulus Young tidak berlaku untuk semua sistem ([laporan kebisingan termal LIGO](https://dcc.ligo.org/public/0127/T1600290/010/NikhilMathur_LIGOSURF_PR2.pdf)).
 
 Yang paling parah, khususnya di sekitar frekuensi 100Hz, adalah "Kebisingan termal pelapisan (Coating thermal noise)" dari lapisan dielektrik berlapis-lapis yang diendapkan pada permukaan pantulan cermin, dan "Kebisingan termal suspensi (Suspension thermal noise)" dari serat yang menggantung cermin. Di LIGO, kebisingan termal suspensi dikurangi secara drastis dengan mengelas dan menggantungkan cermin silika lebur (kuarsa) kemurnian tinggi secara monolitik (menyatu), yang memiliki kehilangan mekanis yang sangat rendah, menggunakan serat silika yang serupa.
 
@@ -132,7 +132,7 @@ Pendinginan kriogenik adalah teknologi esensial untuk teleskop gelombang gravita
 
 ## Bab 5: 14 September 2015 - Seluruh Gambaran Deteksi Historis GW150914 dan Matematika Analisis Bentuk Gelombang
 
-Momen ketika ratusan tahun eksplorasi teoretis dan berdekade-dekade tantangan rekayasa ekstrem membuahkan hasil tiba-tiba saja datang. Pada 14 September 2015 pukul 09:50:45 (Waktu Universal Terkoordinasi/UTC), detektor Advanced LIGO Hanford dan Livingston mencatat bentuk gelombang yang persis sama, menunjukkan kesesuaian yang menakjubkan. Inilah gelombang gravitasi "GW150914", yang pertama dideteksi secara langsung dalam sejarah umat manusia.
+Pada 14 September 2015 pukul 09:50:45 UTC, Advanced LIGO Hanford dan Livingston merekam sinyal GW150914. Sinyal tiba di Livingston sekitar 7 milidetik lebih awal daripada di Hanford. Setelah perbedaan waktu tiba dan orientasi kedua detektor diperhitungkan, bentuk gelombangnya cocok; ini merupakan deteksi langsung gelombang gravitasi pertama ([LIGO](https://ligo.org/detections/gw150914/)).
 
 ### Penggabungan Sistem Biner Lubang Hitam dan Cacat Massa
 
@@ -154,7 +154,7 @@ Bentuk gelombang ini dimodelkan secara besar menjadi 3 fase:
 3. **Fase Ringdown (Penstabilan)**: Tahap di mana lubang hitam Kerr terdistorsi pasca penyatuan kembali ke bentuk bulatnya (secara presisi pipih) sambil memancarkan energi tak perlu ke dalam wujud gelombang gravitasi. Digambarkan sebagai mode Kuasi-normal (Quasinormal modes) berdasarkan teori gangguan lubang hitam, dan menjadi gelombang sinus yang meluruh secara eksponensial.
 
 Untuk mendeteksi sinyal mikroskopis yang tersembunyi di dalam data, metode "Filter Cocok (Matched Filtering)" digunakan. Dengan mengintegralkan korelasi silang dari data yang diamati $s(t)$ dan templat teoritis $h(t)$ dibobot oleh kepadatan spektrum daya kebisingan $S_n(f)$, rasio sinyal terhadap kebisingan (Signal-to-Noise Ratio/SNR) $\rho$ dimaksimalkan.
-$$ \rho^2 = 4 \int_0^\infty \frac{|\tilde{s}(f) \tilde{h}^*(f)|}{S_n(f)} df $$
+$$ \rho^2(t) = \frac{\left|4 \int_0^\infty \frac{\tilde{s}(f)\tilde{h}^*(f)}{S_n(f)}e^{2\pi i f t}\,df\right|^2}{4 \int_0^\infty \frac{|\tilde{h}(f)|^2}{S_n(f)}\,df} $$
 Melalui komputasi paralel berskala besar menggunakan jutaan templat, SNR dari GW150914 terdeteksi pada nilai 24, suatu probabilitas signifikansi yang sangat menentukan.
 
 ### Uji Medan Gravitasi Kuat Relativitas Umum
@@ -171,9 +171,9 @@ Pendeteksian gelombang gravitasi sendiri merupakan monumen fisik yang luar biasa
 
 Sorotan terbesarnya adalah "GW170817" yang diamati pada 17 Agustus 2017. Ini bukanlah lubang hitam, melainkan gelombang gravitasi dari penggabungan dua bintang neutron. Berbeda dengan penggabungan lubang hitam, ketika bintang neutron bertabrakan, sejumlah besar materi (materi kaya neutron) tersebar ke luar angkasa, disertai radiasi gelombang elektromagnetik yang hebat.
 
-Hanya 1,7 detik setelah gelombang gravitasi tiba, satelit observasi semburan sinar gamma milik NASA, Fermi, menangkap semburan sinar gamma pendek (short gamma-ray burst / GRB 170817A). Dengan ini, hipotesis yang telah lama dipercaya bahwa "Asal usul dari semburan sinar gamma pendek adalah dari penggabungan bintang neutron" terbukti secara menentukan. Lebih lanjut lagi, fakta bahwa gelombang gravitasi dan sinar gamma menempuh jarak sejauh 130 juta tahun cahaya dan tiba dengan selisih hanya 1,7 detik menunjukkan bahwa kecepatan perambatan gelombang gravitasi $v_{GW}$ dan kecepatan cahaya $c$ adalah sama dengan tingkat presisi yang sangat tinggi.
+Sekitar 1,7 detik setelah sinyal gelombang gravitasi, satelit Fermi milik NASA mendeteksi semburan sinar gamma pendek GRB 170817A. Pengamatan gabungan ini memberi bukti langsung bahwa penggabungan bintang neutron dapat menghasilkan semburan sinar gamma pendek. Kedatangan kedua sinyal dari jarak sekitar 130 juta tahun cahaya dengan selisih waktu tersebut juga membatasi perbedaan kecepatan rambat gelombang gravitasi $v_{GW}$ dan cahaya $c$ ([ringkasan LIGO](https://ligo.org/science-summaries/gw170817grb/)).
 $$ -3 \times 10^{-15} < \frac{v_{GW}-c}{c} < +7 \times 10^{-16} $$
-Hasil ini dalam sekejap meruntuhkan banyak teori modifikasi gravitasi (seperti beberapa teori tensor-skalar dll.) yang diusulkan untuk menjelaskan energi gelap, yang memprediksi kecepatan perambatan gelombang gravitasi berbeda dengan kecepatan cahaya.
+Hasil ini memberikan batasan kuat pada sebagian teori gravitasi termodifikasi, termasuk sejumlah model tensor-skalar yang memprediksi kecepatan rambat gelombang gravitasi berbeda dari kecepatan cahaya ([studi LIGO-Virgo](https://arxiv.org/abs/1710.05834)).
 
 ### Kilonova dan Penjelasan Asal Usul Elemen Berat (Emas, Platina)
 
@@ -183,7 +183,7 @@ Sebelumnya, asal-usul utama unsur berat yang ada di alam semesta (seperti emas, 
 
 ### Inflasi Awal Semesta dan Gelombang Gravitasi Primordial
 
-Salah satu target pamungkas yang menjadi sasaran dari astronomi gelombang gravitasi adalah "Gelombang gravitasi primordial (Primordial Gravitational Waves)". Tepat setelah kelahiran alam semesta, sebelum Big Bang, terdapat "Teori inflasi" yang menyatakan bahwa alam semesta mengembang secara eksponensial. Selama ekspansi dramatis ini, fluktuasi kuantum spasial direntangkan ke skala makroskopis, dan dianggap telah ditetapkan sebagai fluktuasi tipe tensor yang mengguncang seluruh alam semesta, yakni gelombang gravitasi primordial.
+Salah satu target utama astronomi gelombang gravitasi adalah gelombang gravitasi primordial (Primordial Gravitational Waves). Pada alam semesta sangat awal, teori inflasi mengusulkan bahwa alam semesta mengembang secara eksponensial.
 
 Gelombang gravitasi primordial ini seharusnya meninggalkan jejak pada pola polarisasi latar gelombang mikro kosmik (Cosmic Microwave Background/CMB) (polarisasi mode-B), serta melayang di ruang angkasa secara langsung sebagai Latar Belakang Gelombang Gravitasi Stokastik (Stochastic Gravitational-Wave Background). Jika hal ini dapat dideteksi, itu akan menjadi bukti langsung dari teori inflasi, dan menjadi kunci terbesar untuk mengungkap hukum gravitasi kuantum di daerah energi ekstrem fisika partikel (Teori Penyatuan Besar, skala Planck).
 
@@ -191,9 +191,9 @@ Gelombang gravitasi primordial ini seharusnya meninggalkan jejak pada pola polar
 
 Detektor di bumi saat ini (LIGO, Virgo, KAGRA) menargetkan pita frekuensi dari 10Hz hingga beberapa kHz (penggabungan lubang hitam massa bintang atau bintang neutron). Namun, alam semesta dipenuhi oleh gelombang gravitasi dengan frekuensi yang lebih rendah (dengan periode yang lambat). Contohnya, penggabungan lubang hitam supermasif dari jutaan hingga miliaran massa matahari di pusat galaksi, dan inspirasi rasio massa ekstrem (EMRI) dari bintang kompak.
 
-Untuk menangkap ini, meninggalkan batasan kebisingan seismik di bumi, rencana sedang berlangsung untuk membangun interferometer raksasa di luar angkasa. Ini adalah proyek "LISA (Laser Interferometer Space Antenna)" yang dipromosikan berpusat pada Badan Antariksa Eropa (ESA). LISA adalah interferometer ruang angkasa dengan skala luar biasa yang menempatkan 3 wahana antariksa pada formasi segitiga sama sisi yang berjarak 2,5 juta kilometer di orbit mengelilingi matahari, dan menghubungkannya dengan tautan laser (direncanakan meluncur pada pertengahan tahun 2030-an). Pita frekuensi yang dicakup adalah $10^{-4}$ Hz hingga $10^{-1}$ Hz, mendata sejarah penggabungan lubang hitam supermasif di seluruh alam semesta, dan dapat mendekati misteri pembentukan serta evolusi galaksi.
+Untuk menangkap sumber-sumber ini tanpa dibatasi kebisingan seismik di Bumi, proyek interferometer ruang angkasa LISA (Laser Interferometer Space Antenna) dikembangkan dengan Badan Antariksa Eropa (ESA) sebagai pemimpin. LISA akan menempatkan tiga wahana antariksa dalam formasi segitiga dengan jarak 2,5 juta kilometer di orbit mengelilingi Matahari dan menghubungkannya dengan tautan laser. Peluncurannya direncanakan pada 2035 ([ESA](https://www.esa.int/missions/about-us/directorates/science/lisa/lisa)). Pita frekuensinya adalah $10^{-4}$ hingga $10^{-1}$ Hz, untuk mengamati penggabungan lubang hitam supermasif dan mempelajari pembentukan serta evolusi galaksi.
 
-Pada saat yang sama di bumi, konsep detektor generasi ketiga yang panjang lengannya mencapai 10km hingga 40km (Einstein Telescope di Eropa, Cosmic Explorer di Amerika Serikat) sedang berlangsung. Jika ini terealisasi, maka akan menjadi mungkin untuk menangkap semua penggabungan lubang hitam yang terjadi di tepi alam semesta yang dapat diobservasi (pergeseran merah $z>10$).
+Pada saat yang sama, konsep detektor generasi ketiga dengan lengan sepanjang 10–40 km (Einstein Telescope di Eropa dan Cosmic Explorer di Amerika Serikat) sedang dikembangkan. Jika terwujud, detektor tersebut berpotensi mendeteksi sebagian penggabungan lubang hitam biner pada pergeseran merah $z>10$ ([jangkauan Cosmic Explorer](https://cosmicexplorer.org/sensitivity.html)).
 
 ---
 
@@ -203,4 +203,4 @@ Deteksi langsung gelombang gravitasi adalah sebuah pencapaian yang tepat terjadi
 
 Interferometer laser yang bertarung melawan fluktuasi kebisingan kuantum dan termal mikroskopis, menenangkan guncangan bumi, dan menangkap lengkungan ruang-waktu yang ekstrem. Di balik semua itu ada tekad dan kebijaksanaan ribuan ilmuwan dan insinyur dari beberapa generasi. Emosi saat momen di mana rumus kuadrupol dan ekspansi pasca-Newton, yang dulunya hanyalah deretan persamaan matematis, sangat cocok dengan denyut nadi alam semesta nyata, membuktikan kedalaman ilmu fisika dan kemenangan dari kecerdasan manusia.
 
-Kita saat ini baru saja berdiri di pintu gerbang astronomi gelombang gravitasi. Peningkatan jaringan observasi internasional oleh LIGO, Virgo, dan KAGRA, pembangunan detektor bumi generasi berikutnya, serta peluncuran interferometer ruang angkasa seperti LISA. Simfoni multi-pembawa pesan yang dimainkan oleh gelombang gravitasi, gelombang elektromagnetik, dan neutrino akan terus memberi tahu kita rahasia alam semesta yang terdalam, paling brutal, dan paling indah di masa mendatang. Umat manusia yang telah menyelesaikan tugas terakhir yang ditinggalkan Einstein kini melangkah kuat menuju wilayah tak bertuan dari batas kosmologi yang bahkan tak pernah dibayangkan oleh Einstein.
+Kita baru berdiri di ambang astronomi gelombang gravitasi. Jaringan observasi internasional LIGO, Virgo, dan KAGRA terus ditingkatkan, detektor terestrial generasi berikutnya dirancang, dan interferometer ruang angkasa seperti LISA sedang dipersiapkan. Simfoni multi-pembawa pesan dari gelombang gravitasi, gelombang elektromagnetik, dan neutrino akan terus membantu kita mengungkap alam semesta. Dengan menuntaskan salah satu tantangan yang diwariskan Einstein, umat manusia kini melangkah menuju batas kosmologi yang belum terjelajahi.
