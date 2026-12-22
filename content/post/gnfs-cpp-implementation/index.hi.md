@@ -1,30 +1,29 @@
 ---
-title: 'C++ में सामान्य संख्या क्षेत्र छलनी (GNFS) का कार्यान्वयन｜RSA क्रिप्टोग्राफी डिक्रिप्शन एल्गोरिदम का तंत्र'
-date: "2026-09-24T19:44:38+09:00"
+title: 'सामान्य संख्या क्षेत्र छलनी (GNFS) का परिचय｜C++ शिक्षण ढाँचा'
 slug: "gnfs-cpp-implementation"
 date: 2026-09-05T13:04:59+09:00
 tags: ["GNFS", "C++", "RSA", "गणित", "क्रिप्टोग्राफी"]
 draft: false
 image: "eyecatch.jpg"
 categories: ["math-cryptography-quantum"]
-description: 'RSA क्रिप्टोग्राफी को डिक्रिप्ट करने के लिए उपयोग किए जाने वाले प्राइम फ़ैक्टराइज़ेशन एल्गोरिदम "जनरल नंबर फ़ील्ड सीव (GNFS)" के तंत्र की C++ कार्यान्वयन कोड के साथ गहन व्याख्या। यह प्रोग्रामिंग के प्रति उत्साही लोगों के लिए अवश्य देखने योग्य सामग्री है जो Boost लाइब्रेरी और बीजगणितीय संख्या सिद्धांत की गहराई का उपयोग करके गणना तर्क तक पहुँचती है。'
+description: 'C++ के शिक्षण ढाँचे के माध्यम से GNFS के प्रमुख चरणों का परिचय। कई मुख्य चरण केवल स्थानापन्न हैं; यह कोड उदाहरण का गुणनखंडन नहीं करता और RSA नहीं तोड़ता।'
 ---
 
-# 【संपूर्ण विश्लेषण】C++ में लागू करके सबसे शक्तिशाली क्रिप्टोग्राफी क्रैकिंग एल्गोरिदम "GNFS" को समझना
+# GNFS का परिचय: C++ शिक्षण ढाँचा
 
 आधुनिक इंटरनेट का आधार "[RSA](https://kenji.blog/hi/p/modern-cryptography-public-key-hash-signature/) क्रिप्टोग्राफी" है। इसकी मजबूती इस गणितीय विश्वास पर निर्भर करती है कि "वर्तमान कंप्यूटरों के लिए एक विशाल भाज्य संख्या (composite number) का अभाज्य गुणनखंडन (prime factorization) करना लगभग असंभव है"।
 
-हालाँकि, मानवता ने कभी हार नहीं मानी है। वर्तमान में, क्लासिकल कंप्यूटरों (सामान्य कंप्यूटर, न कि क्वांटम कंप्यूटर) पर विशाल अभाज्य गुणनखंडन करने के लिए ** मानवता का सबसे शक्तिशाली और उन्नत एल्गोरिदम ** मौजूद है। वह है ** "सामान्य संख्या क्षेत्र चलनी (GNFS: General Number Field Sieve)" ** ।
+शास्त्रीय कंप्यूटरों पर GNFS बड़े सामान्य पूर्णांकों के गुणनखंडन के प्रमुख एल्गोरिदमों में से एक है। यह पूर्णांक गुणनखंडन की समस्या हल करता है, सामान्य क्रिप्टविश्लेषण एल्गोरिदम नहीं है।
 
-इस लेख में, हम इस GNFS के अत्याधुनिक संगणना लॉजिक को C++ (Boost लाइब्रेरी के मल्टीपल-प्रिसीजन इंटीजर `boost::multiprecision` का उपयोग करके) में सख्ती से मॉडल किए गए कार्यान्वयन कोड को पूरी तरह से प्रकाशित करेंगे, और इसके पीछे "बीजीय संख्या सिद्धांत (Algebraic Number Theory)" की गहराइयों को विस्तार से समझाएंगे।
+यह लेख GNFS के प्रमुख चरणों को बताता है और `boost::multiprecision` वाला C++ शिक्षण ढाँचा दिखाता है। यह कार्यशील GNFS कार्यान्वयन नहीं है: factor-base निर्माण छोड़ा गया है, sieve एक नकली relation लौटाता है, filtering कुछ नहीं करती, linear algebra dummy data लौटाता है और square-root चरण placeholder मान रखता है। यह उदाहरण का गुणनखंडन नहीं करता और RSA नहीं तोड़ता।
 
-कृपया स्रोत कोड के साथ गणित के रहस्य और कंप्यूटर विज्ञान की उस शक्ति का आनंद लें जो इसे मात देती है।
+कोड को GNFS चरणों की रूपरेखा समझें, गुणनखंडन प्रोग्राम नहीं।
 
 ---
 
-## 1. GNFS अत्याधुनिक लॉजिक फ्रेमवर्क (संपूर्ण स्रोत कोड)
+## 1. GNFS पाइपलाइन का अवलोकन (शिक्षण कोड ढाँचा)
 
-सबसे पहले, हम इस बार समझाए जाने वाले GNFS के C++ कार्यान्वयन का पूरा दृश्य प्रस्तुत करेंगे। वास्तविक संख्या क्षेत्र चलनी (जैसे CADO-NFS) लाखों पंक्तियों वाला एक विशाल वितरित सिस्टम है, लेकिन यह कोड GNFS को बनाने वाले ** "5 आवश्यक पाइपलाइनों (चरणों)" ** को निकालता है, उन्हें क्लास के रूप में डिज़ाइन करता है, और गणितीय अर्थ खोए बिना न्यूनतम कॉन्फ़िगरेशन के साथ मॉडल करता है।
+नीचे का कोड GNFS के पाँच बड़े चरणों को C++ classes के रूप में दिखाता है। वास्तविक गणना करने वाले एल्गोरिदम छोड़े गए हैं; टिप्पणियाँ और आगे के खंड बताते हैं कि असली कार्यान्वयन क्या करेगा।
 
 ```cpp
 #include <iostream>
@@ -35,14 +34,13 @@ description: 'RSA क्रिप्टोग्राफी को डिक्
 #include <chrono>
 #include <boost/multiprecision/cpp_int.hpp>
 
-// Boost.Multiprecision के मल्टीपल-प्रिसीजन इंटीजर का उपयोग
+// Using Boost.Multiprecision for multiple-precision integers
 using namespace boost::multiprecision;
 
 // ============================================================================
-// [SOTA GNFS] General Number Field Sieve (सामान्य संख्या क्षेत्र चलनी) अत्याधुनिक लॉजिक फ्रेमवर्क
+// [GNFS teaching skeleton] High-level pipeline layout; not a factoring implementation
 // 
-// यह कोड CADO-NFS आदि में उपयोग किए जाने वाले अत्याधुनिक GNFS के 5 पाइपलाइनों को
-// C++ (Boost) क्लास डिज़ाइन के रूप में सख्ती से मॉडल करता है।
+// Core GNFS algorithms are omitted or replaced with placeholders in this example.
 // ============================================================================
 
 struct Relation {
@@ -53,25 +51,25 @@ struct Relation {
 };
 
 // ============================================================================
-// Phase 1: Polynomial Selection (KleinJung का एल्गोरिदम)
+// Phase 1: Illustrative base-m polynomial construction (not production selection)
 // ============================================================================
 class PolynomialSelector {
 public:
     int degree;
-    std::vector<cpp_int> f; // बीजीय पक्ष बहुपद f(x)
-    std::vector<cpp_int> g; // परिमेय पक्ष बहुपद g(x) = x - m
+    std::vector<cpp_int> f; // Algebraic side polynomial f(x)
+    std::vector<cpp_int> g; // Rational side polynomial g(x) = x - m
     cpp_int m;
 
     PolynomialSelector(int d) : degree(d) {}
 
-    // base-m विस्तार के आधार पर प्रारंभिक बहुपद का निर्माण (वास्तव में अधिक उन्नत जालक आधार न्यूनीकरण LLL का उपयोग किया जाता है)
+    // A simple base-m expansion; production polynomial selection uses much more.
     void select(const cpp_int& N) {
         std::cout << "[Phase 1] Polynomial Selection (Degree " << degree << ") starting..." << std::endl;
-        // सरल base-m विस्तार (d घात)
+        // Simple base-m expansion (degree d)
         // m = N^(1/d)
         cpp_int N_copy = N;
         m = 1;
-        // सरल m का अनुमान (Boost फ़ंक्शन के बिना अनुमान)
+        // Simple approximation of m (approximation without using Boost functions)
         cpp_int low = 1, high = N;
         while (low <= high) {
             cpp_int mid = low + (high - low) / 2;
@@ -100,10 +98,9 @@ public:
 };
 
 // ============================================================================
-// Phase 2: Lattice Sieving (जालक चलनी)
+// Phase 2: Lattice Sieving
 // ============================================================================
-// हाल के वर्षों में GNFS में Line Sieve (सरल रेखा चलनी) के बजाय Franke-Kleinjung आदि द्वारा
-// Special-q Lattice Sieving (विशेष-q जालक चलनी) का उपयोग करना डिफ़ॉल्ट मानक है।
+// Special-q lattice sieving is one widely used way to collect GNFS relations.
 class LatticeSieve {
     uint32_t rational_bound;
     uint32_t algebraic_bound;
@@ -114,85 +111,77 @@ public:
     LatticeSieve(uint32_t rb, uint32_t ab) : rational_bound(rb), algebraic_bound(ab) {}
 
     void generate_factor_bases() {
-        std::cout << "[Phase 2] Generating Factor Bases (Rational Bound: " << rational_bound << ", Algebraic Bound: " << algebraic_bound << ")" << std::endl;
-        // (छोड़ा गया) वास्तव में अभाज्य संख्या निर्माण और लेजेंड्रे प्रतीक आदि से फ़िल्टरिंग की जाती है
+        std::cout << "[Phase 2] Factor-base generation omitted (bounds: " << rational_bound << ", " << algebraic_bound << ")" << std::endl;
+        // (Omitted) In reality, it generates primes and filters them using Legendre symbols, etc.
     }
 
     std::vector<Relation> sieve(const PolynomialSelector& poly) {
-        std::cout << "[Phase 2] Special-q Lattice Sieving active..." << std::endl;
+        std::cout << "[Phase 2] Special-q lattice sieving omitted; returning a mock relation..." << std::endl;
         std::vector<Relation> relations;
-        // मॉक कार्यान्वयन: वास्तविक जालक चलनी सैकड़ों GB मेमोरी स्पेस को ब्लॉक द्वारा स्कैन करती है
-        // (a, b) युग्मों को विशेष अभाज्य q के जालक (a = i*q + j*...) में मैप करती है,
-        // और कैश दक्षता को अधिकतम करने वाली चलनी (sieve) चलाती है।
+        // Placeholder only: this does not perform lattice sieving or test relations.
         
-        // डेमो के लिए एक डमी रिलेशन जोड़ा गया
+        // Add one dummy relation for demo
         Relation r; r.a = 17; r.b = 3; 
         r.rational_primes = {2, 5}; 
         r.algebraic_primes = {3, 7};
         relations.push_back(r);
         
-        std::cout << "[Phase 2] Found " << relations.size() << " relations." << std::endl;
+        std::cout << "[Phase 2] Returned " << relations.size() << " mock relation." << std::endl;
         return relations;
     }
 };
 
 // ============================================================================
-// Phase 3: Filtering (सिंगलटन रिमूवल और क्लीक मर्जिंग)
+// Phase 3: Filtering (singleton purge and structured merge)
 // ============================================================================
 class Filter {
 public:
     void reduce_matrix(std::vector<Relation>& relations) {
         std::cout << "[Phase 3] Filtering Relations..." << std::endl;
-        // 1. Singleton removal (केवल 1 बार आने वाले अभाज्य संख्या वाले रिलेशन को हटाना)
-        // 2. Clique merging (विरल मैट्रिक्स को सघन बनाने के लिए रिलेशन को मिलाना)
-        // वास्तव में यूनियन-फाइंड एल्गोरिदम आदि द्वारा करोड़ों पंक्तियों वाले मैट्रिक्स को लाखों पंक्तियों में संकुचित किया जाता है।
-        std::cout << "[Phase 3] Matrix size reduced optimally." << std::endl;
+        // Placeholder only: no singleton purge or relation merge is performed.
+        std::cout << "[Phase 3] Filtering placeholder; matrix unchanged." << std::endl;
     }
 };
 
 // ============================================================================
-// Phase 4: Linear Algebra over GF(2) (Block Wiedemann विधि)
+// Phase 4: Linear Algebra over GF(2) (Block Wiedemann method)
 // ============================================================================
 class LinearAlgebraGF2 {
 public:
-    // हाल के सुपरकंप्यूटर वातावरण में Block Lanczos विधि की तुलना में, वितरित कंप्यूटिंग के लिए
-    // अधिक उपयुक्त Block Wiedemann विधि (Coppersmith कार्यान्वयन) को अत्याधुनिक माना जाता है।
+    // Block Wiedemann is one sparse solver used by modern GNFS implementations.
     std::vector<std::vector<int>> solve_nullspace(const std::vector<Relation>& relations) {
         std::cout << "[Phase 4] Block Wiedemann algorithm over GF(2) starting..." << std::endl;
-        // विरल मैट्रिक्स (sparse matrix) और वेक्टर के गुणन की पुनरावृत्ति करके,
-        // M * x = 0 mod 2 को संतुष्ट करने वाले कई हल वेक्टर (कर्नेल) खोजना।
+        // Placeholder only: no matrix is built and no kernel is computed.
         
-        std::vector<std::vector<int>> dependencies; // निर्भरता की सूची
-        // डमी डेटा
+        std::vector<std::vector<int>> dependencies; // List of dependencies
+        // Dummy data
         dependencies.push_back({0}); 
         
-        std::cout << "[Phase 4] Found " << dependencies.size() << " linear dependencies (perfect squares)." << std::endl;
+        std::cout << "[Phase 4] Returned " << dependencies.size() << " placeholder dependency entries." << std::endl;
         return dependencies;
     }
 };
 
 // ============================================================================
-// Phase 5: Algebraic Square Root (बीजीय वर्गमूल)
+// Phase 5: Algebraic Square Root
 // ============================================================================
 class AlgebraicSquareRoot {
 public:
     void compute_and_factor(const std::vector<Relation>& relations, const std::vector<int>& dep, const cpp_int& N) {
         std::cout << "[Phase 5] Algebraic Square Root computation..." << std::endl;
         
-        // 1. परिमेय पक्ष का वर्गमूल V की गणना (सरल पूर्णांक गणना)
+        // Placeholder values only; neither square root is computed.
+        // 1. Rational-side square root V
         cpp_int V = 1; 
         // V = sqrt( prod(a - bm) ) mod N
         
-        // 2. बीजीय पक्ष का वर्गमूल gamma की गणना (Montgomery's method आदि)
-        // विशाल बीजीय क्षेत्र O_K का तत्व gamma ज्ञात करना, और समरूपता (homomorphism) phi द्वारा वास्तविक दुनिया में मैप करना
+        // 2. Algebraic-side square root gamma
+        // Placeholder only: no algebraic square root or homomorphism is computed.
         // Y = phi(gamma) mod N
         cpp_int Y = 1;
 
-        // आदर्श वर्ग समूह (Ideal Class Group) और इकाई समूह (Unit Group) की बाधाओं (Obstruction) से बचने के लिए,
-        // यह मानकर चलते हैं कि Phase 2 और 4 में द्विघाती वर्णों (Quadratic Characters) की पंक्तियाँ जोड़ी गई हैं।
-
-        std::cout << "          -> Homomorphism map phi applied." << std::endl;
-        std::cout << "[Phase 5] Calculating GCD(V - Y, N)..." << std::endl;
+        std::cout << "          -> Placeholder values; homomorphism was not applied." << std::endl;
+        std::cout << "[Phase 5] Placeholder gcd step (using placeholder roots)..." << std::endl;
         
         cpp_int factor = gcd(V - Y, N); // GCD(X-Y, N)
         
@@ -212,45 +201,45 @@ public:
 // ============================================================================
 int main() {
     std::cout << "================================================================" << std::endl;
-    std::cout << "  [SOTA GNFS] General Number Field Sieve Engine (Boost C++)     " << std::endl;
+    std::cout << "  [GNFS teaching skeleton] (Boost C++)                         " << std::endl;
     std::cout << "================================================================" << std::endl;
     
-    // RSA-270 आदि, विशाल भाज्य संख्या N जिसका गुणनखंडन करना है
+    // Example composite N; this skeleton does not attempt to factor it.
     cpp_int N("233108530344407544527637656910680524145619812480305449042948611968495918245135782867888369318577116418213919268572658314913060672626911354027609793166341626693946596196427744273886601876896313468704059066746903123910748277606548649151920812699309766587514735456594993207");
     
-    // बहुपद की घात (130 अंकों से अधिक होने पर आमतौर पर 5 या 6 चुनी जाती है)
+    // Degree of the polynomial (normally select degree 5-6 for numbers over 130 digits)
     int degree = 6; 
     
-    // पाइपलाइन इनिशियलाइज़ेशन
+    // Initialize pipeline
     PolynomialSelector poly_select(degree);
-    LatticeSieve sieve(10000000, 20000000); // वास्तविक सीमाएँ करोड़ों में होती हैं
+    LatticeSieve sieve(10000000, 20000000); // Placeholder values; not tuned GNFS parameters
     Filter filter;
     LinearAlgebraGF2 linalg;
     AlgebraicSquareRoot sqrt_step;
 
     auto start_time = std::chrono::high_resolution_clock::now();
 
-    // 1. बहुपद चयन
+    // 1. Polynomial selection
     poly_select.select(N);
     
-    // 2. चलनी (sieve) प्रसंस्करण
+    // 2. Sieving process
     sieve.generate_factor_bases();
     std::vector<Relation> relations = sieve.sieve(poly_select);
     
-    // 3. फ़िल्टरिंग (मैट्रिक्स संपीड़न)
+    // 3. Filtering (matrix compression)
     filter.reduce_matrix(relations);
     
-    // 4. रेखीय बीजगणित (GF(2) पर शून्यस्थान खोज)
+    // 4. Linear algebra (nullspace search over GF(2))
     std::vector<std::vector<int>> dependencies = linalg.solve_nullspace(relations);
     
-    // 5. बीजीय वर्गमूल की गणना और GCD
+    // 5. Algebraic square root computation and GCD
     for (const auto& dep : dependencies) {
         sqrt_step.compute_and_factor(relations, dep, N);
     }
     
     auto end_time = std::chrono::high_resolution_clock::now();
     std::chrono::duration<double> elapsed = end_time - start_time;
-    std::cout << "\n[System] SOTA GNFS Pipeline completed in " << elapsed.count() << " seconds." << std::endl;
+    std::cout << "\n[System] Teaching skeleton finished in " << elapsed.count() << " seconds; no factorization was performed." << std::endl;
     
     return 0;
 }
@@ -283,7 +272,7 @@ $X^2 - Y^2 \equiv 0 \pmod N$
 class PolynomialSelector {
     // ...
     void select(const cpp_int& N) {
-        // m = N^(1/d) की गणना और base-m विस्तार
+        // Calculation of m = N^(1/d) and base-m expansion
         // ...
         for (int i = 0; i <= degree; ++i) {
             f[i] = temp % m;
@@ -294,7 +283,7 @@ class PolynomialSelector {
 };
 ```
 
-GNFS का पहला कदम दोनों दुनियाओं को जोड़ने के लिए एक "जादुई बहुपद" बनाना है।
+Polynomial selection ऐसे बहुपद खोजता है जिनका modulo $N$ साझा root हो और जिनके गुण smooth relations खोजना आसान बनाएँ।
 एक विशाल संख्या $N$ के लिए, हम एक पूर्णांक $m$ चुनते हैं। आमतौर पर, हम इसे इस तरह चुनते हैं कि $m \approx N^{1/d}$ हो (कोड में $d=6$ घात के बहुपद की कल्पना की गई है)।
 
 फिर, हम $N$ का $m$-आधार विस्तार करते हैं, और इसके गुणांकों का उपयोग करके बहुपद $f(x)$ का निर्माण करते हैं।
@@ -304,9 +293,9 @@ $$f(x) = c_d x^d + c_{d-1} x^{d-1} + \dots + c_1 x + c_0$$
 इस बहुपद $f(x)$ में एक अत्यंत महत्वपूर्ण गुण है कि ** "चर $x$ में $m$ रखने पर, यह ठीक $N$ बन जाता है ($f(m) = N$)" ** । दूसरे शब्दों में, $f(m) \equiv 0 \pmod N$।
 परिमेय पक्ष के बहुपद को $g(x) = x - m$ के रूप में परिभाषित किया जाता है।
 
-इसके कारण, $f(x)=0$ के मूल $\alpha$ द्वारा शासित ** "बीजीय क्षेत्र की दुनिया $\mathbb{Z}[\alpha]$" ** और सामान्य ** "परिमेय (पूर्णांक) संख्याओं की दुनिया $\mathbb{Z}$" ** को $x \to m$ नामक "रिंग होमोमोर्फिज्म (Ring Homomorphism)" द्वारा दृढ़ता से जोड़ा जाता है।
+जब $f$ irreducible हो, उसका root $\alpha$ एक number field निर्धारित करता है। Ring $\mathbb{Z}[\alpha]$ उस field का एक order है, जरूरी नहीं कि पूरा ring of integers हो। $\alpha$ को modulo $N$ के $m$ पर भेजना algebraic और rational पक्षों को जोड़ता है।
 
-अत्याधुनिक CADO-NFS आदि में, KleinJung एल्गोरिदम या LLL जालक आधार न्यूनीकरण एल्गोरिदम का उपयोग महीनों तक ऐसे "सबसे सुविधाजनक बहुपद $f(x)$" की खोज के लिए किया जाता है जिसके गुणांक बहुत बड़े नहीं होते हैं और बाद के चरणों में अभाज्य संख्याएँ उत्पन्न होने की अधिक संभावना होती है (अर्थात स्मूथ होने की संभावना अधिक होती है)।
+CADO-NFS जैसे production systems विशेष polynomial-selection algorithms इस्तेमाल करते हैं। Lattice reduction खोज का हिस्सा हो सकता है, लेकिन यहाँ का base-$m$ expansion production-quality polynomial चयन नहीं है।
 
 ---
 
@@ -317,8 +306,7 @@ class LatticeSieve {
     // ...
     std::vector<Relation> sieve(const PolynomialSelector& poly) {
         // ...
-        // (a, b) युग्मों को विशेष अभाज्य q के जालक में मैप करता है,
-        // और कैश दक्षता को अधिकतम करने वाली चलनी (sieve) चलाता है।
+        // A real special-q sieve searches a sublattice of (a, b) pairs.
         // ...
     }
 };
@@ -332,11 +320,10 @@ class LatticeSieve {
 
 GNFS का लक्ष्य ऐसे ** "युग्मों (Relation: संबंध) को करोड़ों की संख्या में इकट्ठा करना है जहाँ परिमेय और बीजीय दोनों मानों को पूरी तरह से केवल छोटे अभाज्य कारकों में विभाजित किया जा सकता है" ** ।
 
-शुरुआती GNFS में, एक "सरल रेखा चलनी (Line Sieve)" का उपयोग किया जाता था जो $(a, b)$ को $xy$-तल पर रखता था और उन्हें एक सिरे से अभाज्य संख्याओं द्वारा क्रमिक रूप से विभाजित करता था। हालाँकि, इसमें मेमोरी के कई स्थानों तक पहुँचने के कारण लगातार कैश मिस होने और बहुत धीमा होने की कमजोरी थी।
+Line sieving और lattice sieving relation collection को व्यवस्थित करने के दो तरीके हैं। उनका प्रदर्शन parameters और implementation पर निर्भर करता है; अंतर को cache-fit की गारंटी की तरह बताना सही नहीं है।
 
-इसलिए, वर्तमान अत्याधुनिक कोड में ** "विशेष $q$ जालक चलनी (Special-q Lattice Sieve)" ** नामक तकनीक का उपयोग किया जाता है।
-एक उपयुक्त रूप से बड़ी अभाज्य संख्या $q$ तय की जाती है, और केवल उन $(a, b)$ युग्मों की गणना की जाती है जहाँ "बीजीय पक्ष का मान निश्चित रूप से $q$ द्वारा विभाज्य है"। इस शर्त को पूरा करने वाले $(a, b)$ तल पर एक "जालक (Lattice)" बनाते हैं, इसलिए गणना करने के लिए पतों की जंप की चौड़ाई स्थिर हो जाती है, जो CPU के L1/L2 कैश में पूरी तरह से फिट बैठती है।
-इस जालक चलनी की शुरुआत के साथ, GNFS की गणना गति में नाटकीय रूप से सुधार हुआ।
+Special-$q$ lattice sieving संबंधों के संग्रह को व्यवस्थित करने का एक व्यापक रूप से इस्तेमाल होने वाला तरीका है; प्रदर्शन implementation और parameters पर निर्भर करता है।
+एक उपयुक्त रूप से बड़ी अभाज्य संख्या $q$ तय की जाती है, और केवल उन $(a, b)$ युग्मों की गणना की जाती है जहाँ "बीजीय पक्ष का मान निश्चित रूप से $q$ द्वारा विभाज्य है"। Special-$q$ lattice sieving खोज को उन $(a,b)$ जोड़ों की lattice तक सीमित करता है जिनके चुने हुए पक्ष का मान $q$ से विभाज्य है। यह खोज को व्यवस्थित करता है, लेकिन यह गारंटी नहीं देता कि memory accesses किसी खास CPU cache में फिट हों।
 
 ---
 
@@ -346,13 +333,13 @@ GNFS का लक्ष्य ऐसे ** "युग्मों (Relation: �
 class Filter {
 public:
     void reduce_matrix(std::vector<Relation>& relations) {
-        // 1. Singleton removal (केवल 1 बार आने वाले अभाज्य संख्या वाले रिलेशन को हटाना)
-        // 2. Clique merging (विरल मैट्रिक्स को सघन बनाने के लिए रिलेशन को मिलाना)
+        // 1. Purge singleton columns and the relations that depend on them.
+        // 2. Merge relations with structured elimination while controlling fill-in.
     }
 };
 ```
 
-Phase 2 में दुनिया भर के कंप्यूटरों द्वारा महीनों तक एकत्र किए गए करोड़ों रिलेशन। हालाँकि, अगर हम इसे ऐसे ही अगले "युगपत समीकरणों को हल करने वाले चरण (मैट्रिक्स गणना)" में डाल देते हैं, तो सुपरकंप्यूटर की मेमोरी भर जाएगी।
+Relation collection से बड़ा और redundant set बन सकता है। Filtering duplicates तथा singleton columns और उनसे जुड़ी relations हटाती है, फिर linear algebra के लिए matrix घटाने हेतु relations merge करती है।
 
 इसलिए, ** फ़िल्टरिंग (Filtering) ** नामक एक अति-संपीड़न प्रक्रिया की जाती है।
 
@@ -360,8 +347,8 @@ Phase 2 में दुनिया भर के कंप्यूटरो�
    मान लें कि करोड़ों रिलेशन में कोई विशाल अभाज्य संख्या $p$ "केवल 1 बार" आती है। हमारा लक्ष्य "सभी अभाज्य संख्याओं के घातांकों को सम (2 का गुणज) बनाना" है, इसलिए जो अभाज्य संख्या केवल 1 बार आती है उसे कभी सम नहीं किया जा सकता।
    इसलिए, उस अभाज्य संख्या वाले रिलेशन को तुरंत "कचरा" मानकर हटा (पर्ज) दिया जाता है। चूँकि यह एक श्रृंखला प्रतिक्रिया में होता है, करोड़ों पंक्तियों वाला डेटा तेज़ी से कम हो जाता है।
 
-2. ** Clique merging (क्लीक मर्जिंग) ** 
-   इसके अलावा, एक विशिष्ट अभाज्य संख्या साझा करने वाले रिलेशन को एक साथ गुणा करके (जोड़कर), पंक्तियों की संख्या कम हो जाती है, जबकि एक विरल (sparse) मैट्रिक्स को सघन स्थिति में संकुचित किया जाता है (ग्राफ सिद्धांत में क्लीक सर्च के समान एक विधि का उपयोग किया जाता है)।
+2. **Relations merge करना**
+   Structured elimination relations को मिलाकर matrix dimension घटाती है और fill-in नियंत्रित करती है। अनियंत्रित merging sparse matrix को dense और solve करना महँगा बना सकती है।
 
 इस अनुकूलन के साथ, विशाल विरल मैट्रिक्स को गणना योग्य आकार में नाटकीय रूप से संकुचित किया जाता है।
 
@@ -373,8 +360,8 @@ Phase 2 में दुनिया भर के कंप्यूटरो�
 class LinearAlgebraGF2 {
 public:
     std::vector<std::vector<int>> solve_nullspace(const std::vector<Relation>& relations) {
-        // विरल मैट्रिक्स (sparse matrix) और वेक्टर के गुणन की पुनरावृत्ति करके,
-        // M * x = 0 mod 2 को संतुष्ट करने वाले कई हल वेक्टर (कर्नेल) खोजना।
+        // Iterates matrix-vector multiplication of a sparse matrix,
+        // and finds multiple solution vectors (kernels) where M * x = 0 mod 2.
     }
 };
 ```
@@ -386,24 +373,22 @@ public:
 ** $M \cdot x \equiv 0 \pmod 2$ ** 
 संतुष्ट करने वाले हल वेक्टर $x$ (शून्यस्थान / कर्नेल) को खोजने के अलावा और कुछ नहीं है।
 
-हमें लाखों पंक्तियों × लाखों स्तंभों वाले मैट्रिक्स के युगपत समीकरणों को हल करना होगा। सामान्य गाऊसी उन्मूलन (Gaussian elimination) से गणना की जटिलता $O(N^3)$ हो जाएगी, और गणना ब्रह्मांड के अंत तक भी समाप्त नहीं होगी।
+Matrix में लाखों rows और columns हो सकते हैं। इस आकार पर dense Gaussian elimination व्यावहारिक नहीं है, इसलिए matrix structure का लाभ लेने वाली sparse methods इस्तेमाल होती हैं।
 
-इसलिए, अत्याधुनिक कार्यान्वयन ** "Block Wiedemann (ब्लॉक विडमैन) विधि" ** को अपनाता है।
-यह क्रिलोव सबस्पेस विधि का एक प्रकार है जो इस तथ्य का लाभ उठाता है कि मैट्रिक्स $M$ "अत्यंत विरल (लगभग सभी 0)" है, और मैट्रिक्स और वेक्टर के गुणन को बार-बार करके हल निकालता है।
-पुरानी Block Lanczos विधि के विपरीत, Block Wiedemann विधि गणना प्रक्रिया को पूरी तरह से कई क्लस्टरों में विभाजित कर सकती है, इसलिए यह आधुनिक वितरित क्लाउड कंप्यूटिंग और सुपरकंप्यूटर पर समानांतर गणना में अत्यधिक शक्तिशाली है।
+Block Wiedemann एक Krylov-subspace method है जिसका उपयोग CADO-NFS समेत कुछ implementations करती हैं। यह sparse matrix-vector products दोहराती है और parallel या distributed computation का समर्थन करती है। दूसरी implementations Block Lanczos जैसे अलग तरीके चुन सकती हैं।
 
 ---
 
-## 7. Phase 5: बीजीय वर्गमूल (Algebraic Square Root) और क्रिप्टोग्राफी का पतन
+## 7. Phase 5: बीजीय वर्गमूल और factor निकालना
 
 ```cpp
 class AlgebraicSquareRoot {
 public:
     void compute_and_factor(...) {
-        // 1. परिमेय पक्ष का वर्गमूल V की गणना
+        // 1. Compute the rational side square root V
         cpp_int V = 1; 
         
-        // 2. बीजीय पक्ष का वर्गमूल gamma की गणना
+        // 2. Compute the algebraic side square root gamma
         cpp_int Y = 1;
 
         // ...
@@ -423,25 +408,21 @@ $$V^2 = \prod_{S} (a - bm)$$
 
 यहाँ बीजीय संख्या सिद्धांत में एक दुर्जेय दीवार है, जिसे "आदर्श वर्ग समूह (Ideal Class Group) की बाधा" और "इकाई समूह (Unit Group) की बाधा" कहा जाता है।
 GNFS में, इस दीवार को तोड़ने के लिए ** "द्विघाती वर्णों (Quadratic Characters)" ** नामक जादू का उपयोग किया जाता है।
-Phase 4 के मैट्रिक्स में, दर्जनों विशेष अभाज्य आदर्शों के लिए द्विघाती अवशेषों (लेजेंड्रे प्रतीक) की पंक्तियों को चुपके से पहले से जोड़ दिया जाता है। इस वजह से, पाया गया सेट $S$ भारी संभावना के साथ बाधाओं को बायपास करेगा, और सुरक्षित रूप से "सच्चे तत्व का वर्ग $\gamma^2$" बनाएगा।
+Phase 4 के मैट्रिक्स में, दर्जनों विशेष अभाज्य आदर्शों के लिए द्विघाती अवशेषों (लेजेंड्रे प्रतीक) की पंक्तियों को चुपके से पहले से जोड़ दिया जाता है। Character information उपयुक्त dependencies चुनने में मदद करती है, लेकिन सफलता की गारंटी नहीं देती; कई dependencies आजमानी पड़ सकती हैं।
 
-$\gamma$ (बीजीय वर्गमूल) ज्ञात करने का कार्य Montgomery विधि जैसे अत्यंत जटिल एल्गोरिदम का उपयोग करके किया जाता है।
+बीजीय वर्गमूल निकालना एक अलग और गैर-तुच्छ चरण है, जिसके लिए विशेष एल्गोरिदम इस्तेमाल होते हैं।
 
-और अंततः, बीजीय पक्ष के वर्गमूल $\gamma$ को रिंग होमोमोर्फिज्म $\phi$ द्वारा वास्तविक दुनिया में ले जाया जाता है ($x$ के लिए $m$ प्रतिस्थापित करके), जिससे हमें $Y$ मिलता है।
-यदि हम परिमेय पक्ष के $V$ को वैसे ही $X$ के रूप में रखते हैं, तो वह पूर्ण समीकरण जो हम खोज रहे थे, अंततः पूरा हो जाता है।
+फिर $\alpha$ को $m$ पर भेजने वाला homomorphism modulo $N$ एक मान देता है। rational-side square root के साथ यह square congruence का candidate देता है।
 
 ** $$X^2 \equiv Y^2 \pmod N$$ ** 
  
-अब बस $\gcd(X-Y, N)$ की गणना करनी है। 0.001 सेकंड का प्रसंस्करण चलता है, और जैसे ही गैर-तुच्छ कारक स्क्रीन पर प्रिंट होते हैं, अभेद्य मानी जाने वाली [RSA](https://kenji.blog/hi/p/modern-cryptography-public-key-hash-signature/) क्रिप्टोग्राफी पूरी तरह से ढह जाती है।
+इसके बाद implementation $\gcd(X-Y,N)$ निकालता है। परिणाम trivial हो सकता है, तब दूसरी dependency आजमाई जाती है। किसी RSA modulus का factor मिलना उस key को compromise कर सकता है; इसका अर्थ यह नहीं कि RSA पूरी तरह टूट गया है। यहाँ का code ये steps नहीं करता।
 
 ---
 
 ## निष्कर्ष
 
-GNFS सिर्फ एक प्रोग्रामिंग तकनीक नहीं है।
-यह मानव बुद्धि का क्रिस्टलीकरण है जिसने "शुद्ध गणित की गहराइयों" जैसे अमूर्त बीजगणित (abstract algebra), रिंग थ्योरी (ring theory), और आदर्श वर्ग समूहों (ideal class groups) को "चरम इंजीनियरिंग" जैसे सुपरकंप्यूटर वितरित आर्किटेक्चर और कैश अनुकूलन के साथ जीत लिया है।
+GNFS बीजीय संख्या सिद्धांत को बड़े पैमाने की संगणनात्मक इंजीनियरिंग के साथ जोड़ता है। Production implementation में polynomial selection, large-scale sieving, filtering, sparse linear algebra और algebraic square-root algorithms चाहिए।
 
-हम जिन चैट और क्रेडिट कार्ड की जानकारी को लापरवाही से भेजते हैं, वे ऐसे खगोलीय गणितीय बचावों द्वारा संरक्षित हैं।
-
-हमें उम्मीद है कि इस C++ फ्रेमवर्क के माध्यम से, आप अत्याधुनिक क्रिप्टोग्राफी क्रैकिंग एल्गोरिदम के पीछे "गणित और कंप्यूटर के रोमांस" को महसूस करेंगे।
+यह शिक्षण ढाँचा GNFS के चरण और data flow दिखाता है; यह production implementation नहीं है और उदाहरण संख्या का factorization नहीं करता।
 

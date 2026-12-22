@@ -1,30 +1,29 @@
 ---
-title: '用C++实现一般数域筛法（GNFS）｜RSA解密算法机制'
-date: "2026-09-24T19:44:38+09:00"
+title: '认识一般数域筛法（GNFS）｜C++教学用框架'
 slug: "gnfs-cpp-implementation"
 date: 2026-09-05T13:04:59+09:00
 tags: ["GNFS", "C++", "RSA", "数学", "密码学"]
 draft: false
 image: "eyecatch.jpg"
 categories: ["math-cryptography-quantum"]
-description: '附带C++实现代码，彻底分析用于解密RSA密码的因数分解算法“一般数域筛法（GNFS）”的机制。深入探讨利用Boost库的计算逻辑和代数数论的深渊，编程爱好者必看。'
+description: '通过C++教学用框架介绍GNFS的主要阶段。多个核心步骤是占位代码；此代码不会分解示例整数，也不会破解RSA。'
 ---
 
-# 【完全解剖】使用C++实现并理解最强密码破解算法「GNFS」
+# 认识GNFS：C++教学用框架
 
 支撑现代互联网根基的「[RSA](https://kenji.blog/zh-cn/p/modern-cryptography-public-key-hash-signature/)加密」。其坚固性依赖于一种数学信念：“以目前的计算机，想要对巨大的合数进行素数分解实际上是不可能的”。
 
-然而，人类从未放弃。如今，在经典计算机（非量子计算机）上，存在着一种用于进行巨大素数分解的 **人类最强、最尖端的算法 ** 。那就是 **「一般数域筛选法（GNFS：General Number Field Sieve）」** 。
+对于经典计算机，GNFS是分解大型一般整数的主要算法之一。GNFS解决的是整数分解问题，并非通用密码分析算法。
 
-本文将完全公开使用C++（使用了Boost库的多精度整数 `boost::multiprecision`）严格建模这一GNFS最尖端计算逻辑的实现代码，并彻底解说其背后的「代数数论」深渊。
+本文介绍GNFS的主要阶段，并展示一个使用 `boost::multiprecision` 的C++教学用框架。这不是可用的GNFS实现：因子基底生成被省略，筛法返回伪造关系，过滤不执行操作，线性代数返回虚构数据，平方根步骤也使用占位值。代码不会分解示例输入，也不会破解RSA。
 
-请务必结合源代码，尽情领略数学的神秘以及将其征服的计算机科学的暴力美学。
+请把代码当作GNFS阶段结构的示意，而不是因数分解程序。
 
 ---
 
-## 1. GNFS 最尖端逻辑框架（完整源代码）
+## 1. GNFS流程概览（教学用代码框架）
 
-首先，展示本次要解说的GNFS C++实现的整体面貌。实际的数域筛选法（如CADO-NFS等）是长达数十万行的超大型分布式系统，而本代码提取了构成GNFS的 **「5个必备流水线（阶段）」** 进行类设计，并在不丢失数学意义的前提下以最小结构进行了建模。
+下面的代码用C++类展示GNFS的五个主要阶段。实际完成计算的算法均被省略；注释和后文说明真实实现需要执行的工作。
 
 ```cpp
 #include <iostream>
@@ -35,14 +34,13 @@ description: '附带C++实现代码，彻底分析用于解密RSA密码的因数
 #include <chrono>
 #include <boost/multiprecision/cpp_int.hpp>
 
-// 使用Boost.Multiprecision的多精度整数
+// Using Boost.Multiprecision for multiple-precision integers
 using namespace boost::multiprecision;
 
 // ============================================================================
-// [SOTA GNFS] General Number Field Sieve (一般数域筛选法) 最尖端逻辑框架
+// [GNFS teaching skeleton] High-level pipeline layout; not a factoring implementation
 // 
-// 本代码将CADO-NFS等使用的最尖端GNFS的5个流水线
-// 严格建模为C++ (Boost) 的类设计。
+// Core GNFS algorithms are omitted or replaced with placeholders in this example.
 // ============================================================================
 
 struct Relation {
@@ -53,25 +51,25 @@ struct Relation {
 };
 
 // ============================================================================
-// Phase 1: Polynomial Selection (KleinJung算法)
+// Phase 1: Illustrative base-m polynomial construction (not production selection)
 // ============================================================================
 class PolynomialSelector {
 public:
     int degree;
-    std::vector<cpp_int> f; // 代数侧多项式 f(x)
-    std::vector<cpp_int> g; // 有理侧多项式 g(x) = x - m
+    std::vector<cpp_int> f; // Algebraic side polynomial f(x)
+    std::vector<cpp_int> g; // Rational side polynomial g(x) = x - m
     cpp_int m;
 
     PolynomialSelector(int d) : degree(d) {}
 
-    // 基于 base-m 展开生成初始多项式 (实际使用更高级的格基规约 LLL)
+    // A simple base-m expansion; production polynomial selection uses much more.
     void select(const cpp_int& N) {
         std::cout << "[Phase 1] Polynomial Selection (Degree " << degree << ") starting..." << std::endl;
-        // 简单的 base-m 展开 (d次)
+        // Simple base-m expansion (degree d)
         // m = N^(1/d)
         cpp_int N_copy = N;
         m = 1;
-        // 简单的m估算 (不使用Boost函数的近似)
+        // Simple approximation of m (approximation without using Boost functions)
         cpp_int low = 1, high = N;
         while (low <= high) {
             cpp_int mid = low + (high - low) / 2;
@@ -100,10 +98,9 @@ public:
 };
 
 // ============================================================================
-// Phase 2: Lattice Sieving (格筛选法)
+// Phase 2: Lattice Sieving
 // ============================================================================
-// 近年的GNFS中，相较于线筛选 (Line Sieve)，Franke-Kleinjung等人的
-// 特殊q格筛选 (Special-q Lattice Sieving) 是事实上的标准。
+// Special-q lattice sieving is one widely used way to collect GNFS relations.
 class LatticeSieve {
     uint32_t rational_bound;
     uint32_t algebraic_bound;
@@ -114,85 +111,77 @@ public:
     LatticeSieve(uint32_t rb, uint32_t ab) : rational_bound(rb), algebraic_bound(ab) {}
 
     void generate_factor_bases() {
-        std::cout << "[Phase 2] Generating Factor Bases (Rational Bound: " << rational_bound << ", Algebraic Bound: " << algebraic_bound << ")" << std::endl;
-        // (省略) 实际上会进行素数生成以及利用勒让德符号等进行过滤
+        std::cout << "[Phase 2] Factor-base generation omitted (bounds: " << rational_bound << ", " << algebraic_bound << ")" << std::endl;
+        // (Omitted) In reality, it generates primes and filters them using Legendre symbols, etc.
     }
 
     std::vector<Relation> sieve(const PolynomialSelector& poly) {
-        std::cout << "[Phase 2] Special-q Lattice Sieving active..." << std::endl;
+        std::cout << "[Phase 2] Special-q lattice sieving omitted; returning a mock relation..." << std::endl;
         std::vector<Relation> relations;
-        // 模拟实现: 实际的格筛选会以块为单位扫描数百GB的内存空间
-        // 将 (a, b) 的对映射到每个特殊素数 q 的格子 (a = i*q + j*...) 上，
-        // 执行将缓存效率提升到极限的筛选。
+        // Placeholder only: this does not perform lattice sieving or test relations.
         
-        // 为演示添加一个虚拟关系
+        // Add one dummy relation for demo
         Relation r; r.a = 17; r.b = 3; 
         r.rational_primes = {2, 5}; 
         r.algebraic_primes = {3, 7};
         relations.push_back(r);
         
-        std::cout << "[Phase 2] Found " << relations.size() << " relations." << std::endl;
+        std::cout << "[Phase 2] Returned " << relations.size() << " mock relation." << std::endl;
         return relations;
     }
 };
 
 // ============================================================================
-// Phase 3: Filtering (奇异点清除与团合并)
+// Phase 3: Filtering (singleton purge and structured merge)
 // ============================================================================
 class Filter {
 public:
     void reduce_matrix(std::vector<Relation>& relations) {
         std::cout << "[Phase 3] Filtering Relations..." << std::endl;
-        // 1. Singleton removal (删除仅出现1次的素数所对应的关系)
-        // 2. Clique merging (合并关系以使稀疏矩阵变稠密)
-        // 实际上会使用并查集等算法将数亿行的矩阵压缩到数百万行。
-        std::cout << "[Phase 3] Matrix size reduced optimally." << std::endl;
+        // Placeholder only: no singleton purge or relation merge is performed.
+        std::cout << "[Phase 3] Filtering placeholder; matrix unchanged." << std::endl;
     }
 };
 
 // ============================================================================
-// Phase 4: Linear Algebra over GF(2) (Block Wiedemann 法)
+// Phase 4: Linear Algebra over GF(2) (Block Wiedemann method)
 // ============================================================================
 class LinearAlgebraGF2 {
 public:
-    // 在近年的超算环境中，比起 Block Lanczos 法，更适合分布式计算的
-    // Block Wiedemann 法 (Coppersmith实现) 被作为最尖端技术使用。
+    // Block Wiedemann is one sparse solver used by modern GNFS implementations.
     std::vector<std::vector<int>> solve_nullspace(const std::vector<Relation>& relations) {
         std::cout << "[Phase 4] Block Wiedemann algorithm over GF(2) starting..." << std::endl;
-        // 迭代进行稀疏矩阵与向量的乘积运算，
-        // 找到多个满足 M * x = 0 mod 2 的解向量(零空间)。
+        // Placeholder only: no matrix is built and no kernel is computed.
         
-        std::vector<std::vector<int>> dependencies; // 依赖关系列表
-        // 虚拟数据
+        std::vector<std::vector<int>> dependencies; // List of dependencies
+        // Dummy data
         dependencies.push_back({0}); 
         
-        std::cout << "[Phase 4] Found " << dependencies.size() << " linear dependencies (perfect squares)." << std::endl;
+        std::cout << "[Phase 4] Returned " << dependencies.size() << " placeholder dependency entries." << std::endl;
         return dependencies;
     }
 };
 
 // ============================================================================
-// Phase 5: Algebraic Square Root (代数平方根)
+// Phase 5: Algebraic Square Root
 // ============================================================================
 class AlgebraicSquareRoot {
 public:
     void compute_and_factor(const std::vector<Relation>& relations, const std::vector<int>& dep, const cpp_int& N) {
         std::cout << "[Phase 5] Algebraic Square Root computation..." << std::endl;
         
-        // 1. 有理侧平方根 V 的计算 (简单的整数运算)
+        // Placeholder values only; neither square root is computed.
+        // 1. Rational-side square root V
         cpp_int V = 1; 
         // V = sqrt( prod(a - bm) ) mod N
         
-        // 2. 代数侧平方根 gamma 的计算 (Montgomery法等)
-        // 求出巨大代数域 O_K 的元素 gamma，并通过同态映射 phi 映射到现实世界
+        // 2. Algebraic-side square root gamma
+        // Placeholder only: no algebraic square root or homomorphism is computed.
         // Y = phi(gamma) mod N
         cpp_int Y = 1;
 
-        // 为了回避理想类群与单位群的障碍(Obstruction)，
-        // 前提是在Phase 2和4中添加了二次剩余特征(Quadratic Characters)的列。
-
-        std::cout << "          -> Homomorphism map phi applied." << std::endl;
-        std::cout << "[Phase 5] Calculating GCD(V - Y, N)..." << std::endl;
+        std::cout << "          -> Placeholder values; homomorphism was not applied." << std::endl;
+        std::cout << "[Phase 5] Placeholder gcd step (using placeholder roots)..." << std::endl;
         
         cpp_int factor = gcd(V - Y, N); // GCD(X-Y, N)
         
@@ -212,57 +201,57 @@ public:
 // ============================================================================
 int main() {
     std::cout << "================================================================" << std::endl;
-    std::cout << "  [SOTA GNFS] General Number Field Sieve Engine (Boost C++)     " << std::endl;
+    std::cout << "  [GNFS teaching skeleton] (Boost C++)                         " << std::endl;
     std::cout << "================================================================" << std::endl;
     
-    // 想要进行素数分解的巨大合数 N (如 RSA-270 等)
+    // Example composite N; this skeleton does not attempt to factor it.
     cpp_int N("233108530344407544527637656910680524145619812480305449042948611968495918245135782867888369318577116418213919268572658314913060672626911354027609793166341626693946596196427744273886601876896313468704059066746903123910748277606548649151920812699309766587514735456594993207");
     
-    // 多项式的次数 (超过130位时通常选择 5次～6次)
+    // Degree of the polynomial (normally select degree 5-6 for numbers over 130 digits)
     int degree = 6; 
     
-    // 初始化流水线
+    // Initialize pipeline
     PolynomialSelector poly_select(degree);
-    LatticeSieve sieve(10000000, 20000000); // 实际的界限在数千万到数亿
+    LatticeSieve sieve(10000000, 20000000); // Placeholder values; not tuned GNFS parameters
     Filter filter;
     LinearAlgebraGF2 linalg;
     AlgebraicSquareRoot sqrt_step;
 
     auto start_time = std::chrono::high_resolution_clock::now();
 
-    // 1. 多项式选择
+    // 1. Polynomial selection
     poly_select.select(N);
     
-    // 2. 筛选 (Sieve) 处理
+    // 2. Sieving process
     sieve.generate_factor_bases();
     std::vector<Relation> relations = sieve.sieve(poly_select);
     
-    // 3. 过滤 (矩阵压缩)
+    // 3. Filtering (matrix compression)
     filter.reduce_matrix(relations);
     
-    // 4. 线性代数 (GF(2)上的零空间搜索)
+    // 4. Linear algebra (nullspace search over GF(2))
     std::vector<std::vector<int>> dependencies = linalg.solve_nullspace(relations);
     
-    // 5. 代数平方根的计算与GCD
+    // 5. Algebraic square root computation and GCD
     for (const auto& dep : dependencies) {
         sqrt_step.compute_and_factor(relations, dep, N);
     }
     
     auto end_time = std::chrono::high_resolution_clock::now();
     std::chrono::duration<double> elapsed = end_time - start_time;
-    std::cout << "\n[System] SOTA GNFS Pipeline completed in " << elapsed.count() << " seconds." << std::endl;
+    std::cout << "\n[System] Teaching skeleton finished in " << elapsed.count() << " seconds; no factorization was performed." << std::endl;
     
     return 0;
 }
 ```
 
-那么，这段代码究竟是如何突破加密壁垒的呢？接下来，我们将按5个阶段，将其严密的算法与高深的数学揉碎了进行解说。
+这段代码是教学用框架。下面介绍GNFS的实际阶段及相关数学。
 
 ---
 
 ## 2. GNFS的最终目的： $X^2 \equiv Y^2 \pmod N$
 
-不仅是GNFS，现代巨大的素因数分解算法几乎都在追求一个共同的目标：找到满足以下同余式的非平凡对 $(X, Y)$。
+GNFS最终试图为合数 $N$ 找到平方同余关系：
 
 $$X^2 \equiv Y^2 \pmod N$$
 
@@ -270,10 +259,9 @@ $$X^2 \equiv Y^2 \pmod N$$
 $X^2 - Y^2 \equiv 0 \pmod N$
 也就是说，$(X-Y)(X+Y)$ 是 $N$ 的倍数。
 
-如果 $X \not\equiv \pm Y \pmod N$（非平凡解），那么在 $(X-Y)$ 和 $N$ 之间就存在一个“大于1且小于 $N$ 的公约数”。
-此时，使用辗转相除法计算 **$\gcd(X-Y, N)$** ，就可以轻而易举地求出 $N$ 的素因子。
+若 $X^2\equiv Y^2\pmod N$ 且 $X\not\equiv\pm Y\pmod N$，则 $\gcd(X-Y,N)$ 是 $N$ 的真非平凡因子。某个依赖关系仍可能产生平凡的最大公约数，实现会尝试其他依赖关系。
 
-然而，要找到这样的 $X$ 和 $Y$ 无异于大海捞针。因此GNFS采取了一种天才般的方法，即创造出“现实的整数世界”和“多项式的代数域世界” **这两个世界** ，并将计算分散开来。
+GNFS在有理侧和代数数域侧收集关系，再将它们组合，使素理想的指数具有偶数奇偶性。其他因数分解算法使用的方法可能不同。
 
 ---
 
@@ -283,7 +271,7 @@ $X^2 - Y^2 \equiv 0 \pmod N$
 class PolynomialSelector {
     // ...
     void select(const cpp_int& N) {
-        // m = N^(1/d) 的计算与 base-m 展开
+        // Calculation of m = N^(1/d) and base-m expansion
         // ...
         for (int i = 0; i <= degree; ++i) {
             f[i] = temp % m;
@@ -294,7 +282,7 @@ class PolynomialSelector {
 };
 ```
 
-GNFS的第一步，是构建连接两个世界的“魔法多项式”。
+多项式选择会寻找模 $N$ 下具有共同根、且有利于寻找光滑关系的多项式。
 对于巨大的数 $N$，我们选取一个整数 $m$。通常选取 $m \approx N^{1/d}$（代码中假设为 $d=6$ 次多项式）。
 
 然后，将 $N$ 展开为 $m$ 进制，利用其系数构建多项式 $f(x)$。
@@ -304,9 +292,9 @@ $$f(x) = c_d x^d + c_{d-1} x^{d-1} + \dots + c_1 x + c_0$$
 这个多项式 $f(x)$ 具有一个极其重要的性质： **“当变量 $x$ 代入 $m$ 时，结果正好是 $N$（$f(m) = N$）”** 。换句话说，$f(m) \equiv 0 \pmod N$。
 有理侧的多项式定义为 $g(x) = x - m$。
 
-这样，由 $f(x)=0$ 的根 $\alpha$ 所支配的 **“代数域世界 $\mathbb{Z}[\alpha]$” ** ，与普通的 **“有理数（整数）世界 $\mathbb{Z}$”** ，通过 $x \to m$ 的“环同态映射（Homomorphism）”被紧密地连接在了一起。
+当 $f$ 不可约时，其根 $\alpha$ 定义一个数域。环 $\mathbb{Z}[\alpha]$ 是该数域的一个阶，不一定等于完整整数环。将 $\alpha$ 映到模 $N$ 的 $m$，连接了代数侧与有理侧。
 
-在最尖端的CADO-NFS等实现中，会花费数月时间，利用KleinJung算法或LLL格基规约算法，去搜索一个多项式系数不会极大，并且在后续步骤中更容易出现素数（更容易平滑）的“最合适的多项式 $f(x)$”。
+CADO-NFS等生产系统使用专门的多项式选择算法。格约化可以参与搜索，但此处展示的以 $m$ 为底展开不是生产级多项式选择方法。
 
 ---
 
@@ -317,8 +305,7 @@ class LatticeSieve {
     // ...
     std::vector<Relation> sieve(const PolynomialSelector& poly) {
         // ...
-        // 将 (a, b) 的对映射到每个特殊素数 q 的格子中，
-        // 执行将缓存效率提升到极限的筛选。
+        // A real special-q sieve searches a sublattice of (a, b) pairs.
         // ...
     }
 };
@@ -332,11 +319,10 @@ class LatticeSieve {
 
 GNFS的目的是收集几千万到几亿个 **“有理侧和代数侧的值都能被小素因子完全分解的整数对（Relation：关系）”** 。
 
-在早期的GNFS中，使用“线筛选（Line Sieve）”，即把 $(a, b)$ 排列在 $xy$ 平面上，从头开始依次用素数去除。然而，这种做法会导致在内存各处跳跃访问，引发频繁的缓存未命中，速度非常慢。
+线筛和格筛是组织关系收集的两种方式。其性能取决于参数和实现；不能简单说其中一种必然更符合缓存。
 
 因此，在当前的尖端代码中使用了 **“特殊 $q$ 格筛选（Special-q Lattice Sieve）”** 技术。
-固定一个适度大的素数 $q$，只把那些“代数侧的值必然能被 $q$ 整除的 $(a, b)$ 对”作为计算对象。满足这个条件的 $(a, b)$ 在平面上形成了一个“格子（Lattice）”，使得计算内存地址的跳跃幅度固定，完美契合CPU的L1/L2缓存。
-通过引入格筛选，GNFS的计算速度得到了戏剧性的提升。
+特殊 $q$ 格筛将搜索限制在一个格点集合中，其中所选一侧的值可被素数 $q$ 整除。这种结构化搜索空间的方法并不能保证内存访问适合特定CPU缓存。
 
 ---
 
@@ -346,8 +332,8 @@ GNFS的目的是收集几千万到几亿个 **“有理侧和代数侧的值都�
 class Filter {
 public:
     void reduce_matrix(std::vector<Relation>& relations) {
-        // 1. Singleton removal (删除仅出现1次的素数所对应的关系)
-        // 2. Clique merging (合并关系以使稀疏矩阵变稠密)
+        // 1. Purge singleton columns and the relations that depend on them.
+        // 2. Merge relations with structured elimination while controlling fill-in.
     }
 };
 ```
@@ -356,12 +342,11 @@ Phase 2中全球计算机花费数月收集到的数亿个关系。但是，如�
 
 因此，需要进行称为 **Filtering（过滤）** 的矩阵超压缩过程。
 
-1. **Singleton removal（奇异点清除）** 
-   假设一个巨大的素数 $p$ 在数亿个关系中“仅仅出现了一次”。因为我们的目标是“让所有素数的指数都变为偶数（2的倍数）”，所以只出现一次的素数是绝对无法变成偶数的。
-   因此，包含该素数的关系会被视为“无用的垃圾”立即删除（清除）。由于这会引起连锁反应，原本数亿行的数据会迅速减少。
+1. **清除单例列**
+   如果因子基底的一列在剩余关系中只有一项奇数值，那么该关系无法参与使这一列具有偶数奇偶性的依赖关系。清除它可能会暴露新的单例列，因此需要重复处理。
 
-2. **Clique merging（团合并）** 
-   进一步地，将共享特定素数的关系互相相乘（相加），从而在减少行数的同时，把稀疏（空洞多）的矩阵压缩成更稠密的状态（使用类似图论中的团搜索技术）。
+2. **关系合并**
+   结构化消元会组合关系以减少矩阵维数，并控制填充；不加控制的合并会使稀疏矩阵变密，增加求解成本。
 
 通过这种优化，巨大的稀疏矩阵被戏剧性地压缩到了可以计算的规模。
 
@@ -373,8 +358,8 @@ Phase 2中全球计算机花费数月收集到的数亿个关系。但是，如�
 class LinearAlgebraGF2 {
 public:
     std::vector<std::vector<int>> solve_nullspace(const std::vector<Relation>& relations) {
-        // 迭代进行稀疏矩阵与向量的乘积运算，
-        // 找到多个满足 M * x = 0 mod 2 的解向量(零空间)。
+        // Iterates matrix-vector multiplication of a sparse matrix,
+        // and finds multiple solution vectors (kernels) where M * x = 0 mod 2.
     }
 };
 ```
@@ -385,24 +370,22 @@ public:
 这在数学上等同于，用一个元素为各素数指数的“偶数/奇数（即0或1）”的巨大矩阵 $M$，和一个表示使用哪些关系的向量 $x$，
 求解满足 **$M \cdot x \equiv 0 \pmod 2$** 的解向量 $x$（零空间、核）。
 
-我们需要解开数百万行 × 数百万列这种惊人规模矩阵的联立方程式。如果使用普通的高斯消元法，计算复杂度将达到 $O(N^3)$，即使到宇宙终结也算不完。
+矩阵可能有数百万行和列。在这种规模下，稠密高斯消元并不实用，因此会使用稀疏方法来利用矩阵结构。
 
-因此，最尖端的实现采用了 **“Block Wiedemann（分块维德曼）法”** 。
-这是一种Krylov子空间法，利用矩阵 $M$ “非常稀疏（几乎全是0）”的特点，通过迭代进行矩阵与向量的乘法运算来推导出解。
-与传统的Block Lanczos法不同，Block Wiedemann法可以将计算过程完全分割给多个集群，因此在现代的分布式云计算或超级计算机的并行计算中能发挥压倒性的威力。
+Block Wiedemann是部分实现（包括CADO-NFS）使用的一种Krylov子空间方法。它反复进行稀疏矩阵向量乘法，并支持并行或分布式计算。其他实现也可能使用Block Lanczos等不同方法。
 
 ---
 
-## 7. Phase 5: 代数平方根（Algebraic Square Root）与密码的崩溃
+## 7. Phase 5: 代数平方根与因子提取
 
 ```cpp
 class AlgebraicSquareRoot {
 public:
     void compute_and_factor(...) {
-        // 1. 有理侧平方根 V 的计算
+        // 1. Compute the rational side square root V
         cpp_int V = 1; 
         
-        // 2. 代数侧平方根 gamma 的计算
+        // 2. Compute the algebraic side square root gamma
         cpp_int Y = 1;
 
         // ...
@@ -422,26 +405,22 @@ $$V^2 = \prod_{S} (a - bm)$$
 
 在此，代数数论中两堵坚固的高墙——“理想类群的障碍”与“单位群的障碍”——拦住了去路。
 在GNFS中，为了打破这堵墙，使用了 **“二次剩余特征（Quadratic Characters）”** 这种魔法。
-即在Phase 4的矩阵中，事先悄悄加入了针对数十个特定素理想的二次剩余（勒让德符号）列。这样一来，找到的集合 $S$ 就能以压倒性的概率绕过障碍，顺利形成“真正的元素平方 $\gamma^2$”。
+即在Phase 4的矩阵中，事先悄悄加入了针对数十个特定素理想的二次剩余（勒让德符号）列。字符信息有助于选择适合平方根步骤的依赖关系，但不能保证成功；可能需要尝试多个依赖关系。
 
-求 $\gamma$ 的过程（代数平方根）使用了如Montgomery法等极其复杂的算法。
+代数平方根是独立且非平凡的步骤，需要使用专门算法计算。
 
-最后，通过环同态映射 $\phi$（将 $x$ 替换为 $m$），把代数侧的平方根 $\gamma$ 传送回现实世界，得到 $Y$。
-只要将有理侧的 $V$ 直接作为 $X$，我们一直追求的绝对等式便终于完成了。
+随后，将 $\alpha$ 映到 $m$ 的同态会给出模 $N$ 的值。它与有理侧的平方根共同构成候选平方同余关系：
 
 **$$X^2 \equiv Y^2 \pmod N$$** 
 
-剩下的就只是计算 $\gcd(X-Y, N)$ 了。经过0.001秒的短暂运算，当非平凡因子打印在屏幕上的那一刻，曾被认为坚不可摧的[RSA](https://kenji.blog/zh-cn/p/modern-cryptography-public-key-hash-signature/)加密便彻底崩溃了。
+接下来实现计算 $\gcd(X-Y,N)$。最大公约数可能是平凡值，此时会尝试其他依赖关系。分解某个RSA模数可能危及对应密钥，但不意味着RSA整体被破解。这里的代码并未执行这些步骤。
 
 ---
 
 ## 结语
 
-GNFS绝非仅仅是编程技巧。
-它是将抽象代数、环论、理想类群等“纯数学的深渊”，用超级计算机的分布式架构和缓存优化等“极限工程学”加以征服后的人类智慧结晶。
+GNFS结合了代数数论与大量计算工程。生产级实现需要多项式选择、大规模筛法、过滤、稀疏线性代数以及代数平方根算法。
 
-我们平日里漫不经心发送的聊天信息或信用卡数据，正是被建立在这种天文级别的数学攻防之上的系统所保护着。
-
-希望通过这个C++框架，能让您感受到最尖端密码破解算法背后蕴藏的“数学与计算机的浪漫”。
+此教学框架展示了GNFS的阶段和数据流，但不是生产级实现，也无法分解示例输入。
 
 

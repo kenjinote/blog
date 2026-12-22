@@ -1,30 +1,29 @@
 ---
-title: 'تنفيذ منخل حقل الأعداد العام (GNFS) في C++ | آليات خوارزمية فك تشفير RSA'
-date: "2026-09-24T19:44:38+09:00"
+title: 'التعرّف إلى غربال حقل الأعداد العام (GNFS) | هيكل تعليمي بلغة C++'
 slug: "gnfs-cpp-implementation"
 date: 2026-09-05T13:04:59+09:00
 tags: ["GNFS", "C++", "RSA", "رياضيات", "تشفير"]
 draft: false
 image: "eyecatch.jpg"
 categories: ["math-cryptography-quantum"]
-description: 'شرح شامل مع كود تنفيذ C++ لآلية ''منخل حقل الأعداد العام (GNFS)''، وهي خوارزمية تحليل العوامل الأولية المستخدمة في فك تشفير RSA. محتوى يجب رؤيته لمحبي البرمجة، حيث يقترب من أعماق نظرية الأعداد الجبرية والمنطق الحسابي باستخدام مكتبة Boost.'
+description: 'مقدمة إلى مراحل GNFS من خلال هيكل تعليمي بلغة C++. بعض المراحل الأساسية مجرد عناصر نائبة؛ لا يحلل هذا الكود العدد التجريبي ولا يكسر RSA.'
 ---
 
-# "تشريح كامل" فهم أقوى خوارزمية لتحليل التشفير "GNFS" عن طريق تنفيذها بلغة C++
+# التعرّف إلى GNFS: هيكل تعليمي بلغة C++
 
-يدعم "تشفير [RSA](https://kenji.blog/ar/p/modern-cryptography-public-key-hash-signature/)" أسس الإنترنت الحديث. يعتمد أمانه على الاعتقاد الرياضي بأنه "من المستحيل عمليا على أجهزة الكمبيوتر الحالية تحليل عدد مركب عملاق إلى عوامله الأولية".
+يعتمد أمان [RSA](https://kenji.blog/ar/p/modern-cryptography-public-key-hash-signature/) جزئيا على صعوبة تحليل العدد المركب الكبير الذي يمثّل معامل المفتاح العام إلى عوامله الأولية.
 
-ومع ذلك، لم تستسلم البشرية أبدا. حاليا، يوجد ** أقوى وأحدث خوارزمية ** للبشرية لتحليل الأعداد الأولية الضخمة على أجهزة الكمبيوتر الكلاسيكية (أجهزة الكمبيوتر العادية، وليست الكمومية). تسمى هذه الخوارزمية ** "غربال حقل الأعداد العام (GNFS: General Number Field Sieve)" **.
+للحواسيب الكلاسيكية، يُعد غربال حقل الأعداد العام (GNFS) من الخوارزميات الرائدة لتحليل الأعداد الصحيحة الكبيرة العامة إلى عواملها. يعالج GNFS مسألة التحليل إلى عوامل، وليس خوارزمية عامة لتحليل الشفرات.
 
-في هذه المقالة، سننشر الكود المصدري بالكامل بلغة C++ (باستخدام أعداد صحيحة متعددة الدقة `boost::multiprecision` من مكتبة Boost) والذي يجسد بشكل دقيق منطق الحوسبة المتقدم لهذه الخوارزمية، وسنشرح بعمق "نظرية الأعداد الجبرية" التي تقف وراءها.
+تشرح هذه المقالة المراحل الرئيسية لـ GNFS وتعرض هيكلا تعليميا بلغة C++ يستخدم `boost::multiprecision`. هذا ليس تنفيذا فعليا: إنشاء قواعد العوامل محذوف، والمنخل يعيد علاقة وهمية، والتصفية لا تنفذ شيئا، والجبر الخطي يعيد بيانات وهمية، وخطوة الجذر التربيعي تستخدم قيما نائبة. لا يحلل الكود العدد التجريبي ولا يكسر RSA.
 
-يرجى الاستمتاع بأسرار الرياضيات وقوة علوم الكمبيوتر التي تقهرها مع الكود المصدري.
+اقرأ الكود بوصفه مخططا لمراحل GNFS، لا برنامجا للتحليل إلى عوامل.
 
 ---
 
-## 1. إطار عمل GNFS المتقدم (الكود المصدري الكامل)
+## 1. نظرة عامة على مراحل GNFS (هيكل تعليمي)
 
-أولا، سنقدم الصورة الكاملة لتنفيذ GNFS بلغة C++ الذي سنشرحه هنا. نظام غربال حقل الأعداد الفعلي (مثل CADO-NFS) هو نظام موزع ضخم يحتوي على مئات الآلاف من أسطر التعليمات البرمجية. ومع ذلك، يقوم هذا الكود باستخراج ** "5 مسارات (مراحل) أساسية" ** تشكل GNFS، وتصميمها كفئات، ونمذجتها في تكوين أدنى دون فقدان معناها الرياضي.
+يعرض الكود التالي خمس مراحل رئيسية من GNFS على هيئة أصناف C++. الخوارزميات التي تنفذ العمل الفعلي محذوفة؛ وتشرح التعليقات والأقسام التالية ما يجب أن يفعله التنفيذ الحقيقي.
 
 ```cpp
 #include <iostream>
@@ -35,14 +34,13 @@ description: 'شرح شامل مع كود تنفيذ C++ لآلية ''منخل �
 #include <chrono>
 #include <boost/multiprecision/cpp_int.hpp>
 
-// استخدام الأعداد الصحيحة متعددة الدقة Boost.Multiprecision
+// Using Boost.Multiprecision for multiple-precision integers
 using namespace boost::multiprecision;
 
 // ============================================================================
-// [SOTA GNFS] General Number Field Sieve إطار عمل منطقي متقدم
+// [GNFS teaching skeleton] High-level pipeline layout; not a factoring implementation
 // 
-// يصمم هذا الكود بشكل دقيق المراحل الخمسة لـ GNFS الحديث 
-// المستخدم في CADO-NFS وغيرها، كفئات C++ (Boost).
+// Core GNFS algorithms are omitted or replaced with placeholders in this example.
 // ============================================================================
 
 struct Relation {
@@ -53,25 +51,25 @@ struct Relation {
 };
 
 // ============================================================================
-// المرحلة 1: اختيار كثير الحدود (خوارزمية KleinJung)
+// Phase 1: Illustrative base-m polynomial construction (not production selection)
 // ============================================================================
 class PolynomialSelector {
 public:
     int degree;
-    std::vector<cpp_int> f; // كثير الحدود الجبري f(x)
-    std::vector<cpp_int> g; // كثير الحدود النسبي g(x) = x - m
+    std::vector<cpp_int> f; // Algebraic side polynomial f(x)
+    std::vector<cpp_int> g; // Rational side polynomial g(x) = x - m
     cpp_int m;
 
     PolynomialSelector(int d) : degree(d) {}
 
-    // توليد كثير الحدود الأولي بناء على توسيع الأساس m (في الواقع يتم استخدام تقليص قاعدة الشبكة LLL الأكثر تقدما)
+    // A simple base-m expansion; production polynomial selection uses much more.
     void select(const cpp_int& N) {
-        std::cout << "[المرحلة 1] اختيار كثير الحدود (الدرجة " << degree << ") يبدأ..." << std::endl;
-        // توسيع أساس m بسيط (الدرجة d)
+        std::cout << "[Phase 1] Polynomial Selection (Degree " << degree << ") starting..." << std::endl;
+        // Simple base-m expansion (degree d)
         // m = N^(1/d)
         cpp_int N_copy = N;
         m = 1;
-        // تقريب بسيط لـ m (بدون استخدام دوال Boost)
+        // Simple approximation of m (approximation without using Boost functions)
         cpp_int low = 1, high = N;
         while (low <= high) {
             cpp_int mid = low + (high - low) / 2;
@@ -95,15 +93,14 @@ public:
         for(int i = degree; i >= 0; --i) {
             std::cout << f[i] << "x^" << i << (i > 0 ? " + " : "");
         }
-        std::cout << "\n[المرحلة 1] اكتملت." << std::endl;
+        std::cout << "\n[Phase 1] Complete." << std::endl;
     }
 };
 
 // ============================================================================
-// المرحلة 2: غربال الشبكة (Lattice Sieving)
+// Phase 2: Lattice Sieving
 // ============================================================================
-// لا يستخدم GNFS الحديث Line Sieve، بل يستخدم
-// Special-q Lattice Sieving الذي طوره Franke-Kleinjung كمعيار.
+// Special-q lattice sieving is one widely used way to collect GNFS relations.
 class LatticeSieve {
     uint32_t rational_bound;
     uint32_t algebraic_bound;
@@ -114,143 +111,135 @@ public:
     LatticeSieve(uint32_t rb, uint32_t ab) : rational_bound(rb), algebraic_bound(ab) {}
 
     void generate_factor_bases() {
-        std::cout << "[المرحلة 2] توليد قواعد العوامل (الحد النسبي: " << rational_bound << "، الحد الجبري: " << algebraic_bound << ")" << std::endl;
-        // (محذوف) في الواقع يتم توليد الأعداد الأولية والتصفية باستخدام رموز Legendre
+        std::cout << "[Phase 2] Factor-base generation omitted (bounds: " << rational_bound << ", " << algebraic_bound << ")" << std::endl;
+        // (Omitted) In reality, it generates primes and filters them using Legendre symbols, etc.
     }
 
     std::vector<Relation> sieve(const PolynomialSelector& poly) {
-        std::cout << "[المرحلة 2] Special-q Lattice Sieving نشط..." << std::endl;
+        std::cout << "[Phase 2] Special-q lattice sieving omitted; returning a mock relation..." << std::endl;
         std::vector<Relation> relations;
-        // تنفيذ وهمي: يقوم غربال الشبكة الفعلي بمسح مئات الجيجابايت من الذاكرة في كتل
-        // يتم تعيين الأزواج (a, b) لشبكة (a = i*q + j*...) لكل عدد أولي خاص q،
-        // ويتم تشغيل غربلة ترفع كفاءة ذاكرة التخزين المؤقت إلى أقصى حد.
+        // Placeholder only: this does not perform lattice sieving or test relations.
         
-        // إضافة علاقة وهمية واحدة للتوضيح
+        // Add one dummy relation for demo
         Relation r; r.a = 17; r.b = 3; 
         r.rational_primes = {2, 5}; 
         r.algebraic_primes = {3, 7};
         relations.push_back(r);
         
-        std::cout << "[المرحلة 2] تم العثور على " << relations.size() << " علاقة." << std::endl;
+        std::cout << "[Phase 2] Returned " << relations.size() << " mock relation." << std::endl;
         return relations;
     }
 };
 
 // ============================================================================
-// المرحلة 3: التصفية (إزالة الفردية ودمج الزمرة)
+// Phase 3: Filtering (singleton purge and structured merge)
 // ============================================================================
 class Filter {
 public:
     void reduce_matrix(std::vector<Relation>& relations) {
-        std::cout << "[المرحلة 3] تصفية العلاقات..." << std::endl;
-        // 1. إزالة الفردية (إزالة العلاقات التي تحتوي على أعداد أولية تظهر مرة واحدة فقط)
-        // 2. دمج الزمرة (دمج العلاقات لتحويل مصفوفة متفرقة إلى كثيفة)
-        // في الواقع يتم ضغط مصفوفات بمئات الملايين من الصفوف إلى بضعة ملايين باستخدام خوارزميات مثل Union-Find.
-        std::cout << "[المرحلة 3] تم تقليل حجم المصفوفة بشكل مثالي." << std::endl;
+        std::cout << "[Phase 3] Filtering Relations..." << std::endl;
+        // Placeholder only: no singleton purge or relation merge is performed.
+        std::cout << "[Phase 3] Filtering placeholder; matrix unchanged." << std::endl;
     }
 };
 
 // ============================================================================
-// المرحلة 4: الجبر الخطي فوق GF(2) (طريقة Block Wiedemann)
+// Phase 4: Linear Algebra over GF(2) (Block Wiedemann method)
 // ============================================================================
 class LinearAlgebraGF2 {
 public:
-    // في بيئات الحواسيب العملاقة الحديثة، وبدلا من طريقة Block Lanczos،
-    // تُستخدم طريقة Block Wiedemann (تنفيذ Coppersmith) الملائمة للحوسبة الموزعة كأحدث تقنية.
+    // Block Wiedemann is one sparse solver used by modern GNFS implementations.
     std::vector<std::vector<int>> solve_nullspace(const std::vector<Relation>& relations) {
-        std::cout << "[المرحلة 4] خوارزمية Block Wiedemann فوق GF(2) تبدأ..." << std::endl;
-        // التكرار على حسابات ضرب المصفوفة المتفرقة في المتجه،
-        // والعثور على متجهات الحلول (نواة) بحيث M * x = 0 mod 2.
+        std::cout << "[Phase 4] Block Wiedemann algorithm over GF(2) starting..." << std::endl;
+        // Placeholder only: no matrix is built and no kernel is computed.
         
-        std::vector<std::vector<int>> dependencies; // قائمة التبعيات
-        // بيانات وهمية
+        std::vector<std::vector<int>> dependencies; // List of dependencies
+        // Dummy data
         dependencies.push_back({0}); 
         
-        std::cout << "[المرحلة 4] تم العثور على " << dependencies.size() << " تبعيات خطية (مربعات كاملة)." << std::endl;
+        std::cout << "[Phase 4] Returned " << dependencies.size() << " placeholder dependency entries." << std::endl;
         return dependencies;
     }
 };
 
 // ============================================================================
-// المرحلة 5: الجذر التربيعي الجبري (Algebraic Square Root)
+// Phase 5: Algebraic Square Root
 // ============================================================================
 class AlgebraicSquareRoot {
 public:
     void compute_and_factor(const std::vector<Relation>& relations, const std::vector<int>& dep, const cpp_int& N) {
-        std::cout << "[المرحلة 5] حساب الجذر التربيعي الجبري..." << std::endl;
+        std::cout << "[Phase 5] Algebraic Square Root computation..." << std::endl;
         
-        // 1. حساب الجذر التربيعي النسبي V
+        // Placeholder values only; neither square root is computed.
+        // 1. Rational-side square root V
         cpp_int V = 1; 
         // V = sqrt( prod(a - bm) ) mod N
         
-        // 2. حساب الجذر التربيعي الجبري gamma (باستخدام طريقة Montgomery، إلخ)
-        // العثور على العنصر gamma في الحقل الجبري الضخم O_K وتحويله إلى العالم الحقيقي باستخدام التماثل phi
+        // 2. Algebraic-side square root gamma
+        // Placeholder only: no algebraic square root or homomorphism is computed.
         // Y = phi(gamma) mod N
         cpp_int Y = 1;
 
-        // نفترض أنه تمت إضافة سلسلة من الرموز التربيعية (Quadratic Characters) في المرحلتين 2 و 4 
-        // لتجنب عقبات (Obstruction) مجموعة أصناف المثاليات ومجموعة الوحدات.
-
-        std::cout << "          -> تم تطبيق التماثل phi." << std::endl;
-        std::cout << "[المرحلة 5] جار حساب القاسم المشترك الأكبر (V - Y, N)..." << std::endl;
+        std::cout << "          -> Placeholder values; homomorphism was not applied." << std::endl;
+        std::cout << "[Phase 5] Placeholder gcd step (using placeholder roots)..." << std::endl;
         
         cpp_int factor = gcd(V - Y, N); // GCD(X-Y, N)
         
         if (factor > 1 && factor < N) {
             std::cout << "\n================================================================" << std::endl;
-            std::cout << "[نجاح] تم العثور على عامل غير بديهي: " << factor << std::endl;
-            std::cout << "          العامل الآخر: " << N / factor << std::endl;
+            std::cout << "[SUCCESS] Non-trivial factor found: " << factor << std::endl;
+            std::cout << "          Other factor: " << N / factor << std::endl;
             std::cout << "================================================================" << std::endl;
         } else {
-            std::cout << "[فشل] حل بديهي. جاري تجربة التبعية التالية..." << std::endl;
+            std::cout << "[FAILURE] Trivial solution. Trying next dependency..." << std::endl;
         }
     }
 };
 
 // ============================================================================
-// مسار التنفيذ الرئيسي
+// Main Execution Pipeline
 // ============================================================================
 int main() {
     std::cout << "================================================================" << std::endl;
-    std::cout << "  [SOTA GNFS] محرك General Number Field Sieve (Boost C++)     " << std::endl;
+    std::cout << "  [GNFS teaching skeleton] (Boost C++)                         " << std::endl;
     std::cout << "================================================================" << std::endl;
     
-    // عدد مركب ضخم N نريد تحليله، مثل RSA-270
+    // Example composite N; this skeleton does not attempt to factor it.
     cpp_int N("233108530344407544527637656910680524145619812480305449042948611968495918245135782867888369318577116418213919268572658314913060672626911354027609793166341626693946596196427744273886601876896313468704059066746903123910748277606548649151920812699309766587514735456594993207");
     
-    // درجة كثير الحدود (عادة يتم اختيار درجة 5 إلى 6 للأرقام الأكبر من 130 رقما)
+    // Degree of the polynomial (normally select degree 5-6 for numbers over 130 digits)
     int degree = 6; 
     
-    // تهيئة المسار
+    // Initialize pipeline
     PolynomialSelector poly_select(degree);
-    LatticeSieve sieve(10000000, 20000000); // الحدود الفعلية بعشرات الملايين
+    LatticeSieve sieve(10000000, 20000000); // Placeholder values; not tuned GNFS parameters
     Filter filter;
     LinearAlgebraGF2 linalg;
     AlgebraicSquareRoot sqrt_step;
 
     auto start_time = std::chrono::high_resolution_clock::now();
 
-    // 1. اختيار كثير الحدود
+    // 1. Polynomial selection
     poly_select.select(N);
     
-    // 2. معالجة الغربلة (sieve)
+    // 2. Sieving process
     sieve.generate_factor_bases();
     std::vector<Relation> relations = sieve.sieve(poly_select);
     
-    // 3. التصفية (ضغط المصفوفة)
+    // 3. Filtering (matrix compression)
     filter.reduce_matrix(relations);
     
-    // 4. الجبر الخطي (البحث في الفضاء الفارغ فوق GF(2))
+    // 4. Linear algebra (nullspace search over GF(2))
     std::vector<std::vector<int>> dependencies = linalg.solve_nullspace(relations);
     
-    // 5. حساب الجذر التربيعي الجبري و GCD
+    // 5. Algebraic square root computation and GCD
     for (const auto& dep : dependencies) {
         sqrt_step.compute_and_factor(relations, dep, N);
     }
     
     auto end_time = std::chrono::high_resolution_clock::now();
     std::chrono::duration<double> elapsed = end_time - start_time;
-    std::cout << "\n[النظام] اكتمل مسار SOTA GNFS في " << elapsed.count() << " ثانية." << std::endl;
+    std::cout << "\n[System] Teaching skeleton finished in " << elapsed.count() << " seconds; no factorization was performed." << std::endl;
     
     return 0;
 }
@@ -266,14 +255,11 @@ int main() {
 
 $$X^2 \equiv Y^2 \pmod N$$
 
-تعني هذه المعادلة أن "باقي قسمة $X^2$ و $Y^2$ على $N$ متساويان". بإعادة صياغتها:
-$X^2 - Y^2 \equiv 0 \pmod N$
-بمعنى آخر، $(X-Y)(X+Y)$ هو مضاعف لـ $N$.
+تعني هذه المعادلة تساوي باقي قسمة $X^2$ و$Y^2$ على $N$، أي إن $X^2-Y^2 \equiv 0 \pmod N$ ومن ثم $(X-Y)(X+Y)$ من مضاعفات $N$.
 
-إذا كان $X \not\equiv \pm Y \pmod N$ (حل غير بديهي)، فهذا يعني أن هناك "قاسما مشتركا أكبر من 1 وأصغر من $N$" بين $(X-Y)$ و $N$.
-هنا، إذا استخدمنا [خوارزمية إقليدس](https://kenji.blog/p/euclidean-algorithm/) لحساب ** $\gcd(X-Y, N)$ ** ، فيمكننا بسهولة إيجاد العامل الأولي لـ $N$.
+إذا كان $X^2\equiv Y^2\pmod N$ و$X\not\equiv\pm Y\pmod N$، فإن $\gcd(X-Y,N)$ قاسم حقيقي غير تافه للعدد $N$. قد تعطي بعض الاعتماديات قاسما تافها، لذا قد تجرب التطبيقات اعتماديات أخرى.
 
-ومع ذلك، فإن العثور على $X$ و $Y$ يشبه البحث عن إبرة في الصحراء. لذلك، يتخذ GNFS نهجا عبقريا من خلال توزيع الحسابات عن طريق إنشاء ** عالمين **: "عالم الأعداد الصحيحة الحقيقية" و "عالم الحقول الجبرية لكثيرات الحدود".
+يجمع GNFS علاقات من الجانب النسبي ومن جانب حقل الأعداد الجبري، ثم يدمجها لتصبح أسس المثاليات الأولية زوجية. وقد تختلف طرق خوارزميات التحليل الأخرى.
 
 ---
 
@@ -283,7 +269,7 @@ $X^2 - Y^2 \equiv 0 \pmod N$
 class PolynomialSelector {
     // ...
     void select(const cpp_int& N) {
-        // حساب m = N^(1/d) والتوسيع بأساس m
+        // Calculation of m = N^(1/d) and base-m expansion
         // ...
         for (int i = 0; i <= degree; ++i) {
             f[i] = temp % m;
@@ -294,7 +280,7 @@ class PolynomialSelector {
 };
 ```
 
-الخطوة الأولى في GNFS هي إنشاء "كثير حدود سحري" لربط العالمين.
+يبحث اختيار كثيرات الحدود عن كثيرات حدود لها جذر مشترك بترديد $N$ وخصائص تساعد في العثور على علاقات ملساء.
 بالنسبة للعدد الضخم $N$، نختار عددا صحيحا $m$. عادة نختار $m \approx N^{1/d}$ (في الكود يُفترض كثير حدود من الدرجة $d=6$).
 
 ثم نقوم بتوسيع $N$ للأساس $m$، ونستخدم معاملاته لبناء كثير الحدود $f(x)$:
@@ -304,9 +290,9 @@ $$f(x) = c_d x^d + c_{d-1} x^{d-1} + \dots + c_1 x + c_0$$
 يتمتع كثير الحدود $f(x)$ بخصائص مهمة للغاية وهي ** "إذا عوضنا $m$ في المتغير $x$، فإن القيمة ستكون بالضبط $N$ ($f(m) = N$)" **. وبعبارة أخرى، $f(m) \equiv 0 \pmod N$.
 يتم تعريف كثير الحدود النسبي على أنه $g(x) = x - m$.
 
-نتيجة لذلك، يتم ربط ** "عالم الحقل الجبري $\mathbb{Z}[\alpha]$" ** المحكوم بجذور $\alpha$ لـ $f(x)=0$ مع ** "عالم الأعداد النسبية (الصحيحة) $\mathbb{Z}$" ** المعتاد من خلال تماثل الحلقات $x \to m$.
+إذا كان $f$ غير قابل للاختزال، فإن جذره $\alpha$ يعرّف حقل أعداد. الحلقة $\mathbb{Z}[\alpha]$ ترتيب في ذلك الحقل، وقد لا تساوي حلقة أعداده الصحيحة الكاملة. يربط إرسال $\alpha$ إلى $m$ بترديد $N$ بين الجانبين الجبري والنسبي.
 
-في أنظمة مثل CADO-NFS، يتم استخدام خوارزمية KleinJung وخوارزمية تقليص قاعدة الشبكة LLL للبحث عن "أفضل كثير حدود $f(x)$" لا تكون معاملاته كبيرة جدا وتظهر فيه الأعداد الأولية بسهولة في الخطوات اللاحقة. يستغرق هذا البحث أشهرا.
+تستخدم أنظمة الإنتاج مثل CADO-NFS خوارزميات متخصصة لاختيار كثيرات الحدود. وقد يكون اختزال الشبكة جزءا من البحث، لكن التوسيع بقاعدة $m$ هنا ليس طريقة لاختيار كثير حدود بجودة إنتاجية.
 
 ---
 
@@ -317,8 +303,7 @@ class LatticeSieve {
     // ...
     std::vector<Relation> sieve(const PolynomialSelector& poly) {
         // ...
-        // يتم تعيين أزواج (a, b) في شبكة لكل عدد أولي خاص q،
-        // وتشغيل غربال يحقق أقصى كفاءة لذاكرة التخزين المؤقت.
+        // A real special-q sieve searches a sublattice of (a, b) pairs.
         // ...
     }
 };
@@ -330,13 +315,12 @@ class LatticeSieve {
 1. **القيمة الجانبية النسبية** : $a - bm$
 2. **المعيار الجانبي الجبري** : $b^d f(a/b)$
 
-يهدف GNFS إلى جمع عشرات إلى مئات الملايين من ** "الأزواج (العلاقات) التي يمكن تحليل قيمها الجانبية النسبية والجبرية بالكامل باستخدام عوامل أولية صغيرة فقط" **.
+يجمع المنخل علاقات تكون قيمها في الجانبين قابلة للتحليل بعوامل من قواعد مختارة، وقد تسمح بعض الإعدادات بعدد محدود من العوامل الأكبر.
 
-في السابق، تم استخدام "غربال الخط (Line Sieve)"، حيث يتم ترتيب أزواج $(a, b)$ على مستوى $xy$ وقسمتها على الأعداد الأولية. ومع ذلك، كان هذا بطيئا جدا لأنه يسبب فشلا كبيرا في ذاكرة التخزين المؤقت بسبب الوصول العشوائي للذاكرة.
+غربال الخط وغربال الشبكة طريقتان لتنظيم جمع العلاقات. ويعتمد أداؤهما على المعلمات والتنفيذ؛ ولا يصح تلخيص الفرق بضمان أن إحداهما تلائم ذاكرة التخزين المؤقت على نحو أفضل.
 
 لذلك، تستخدم الأكواد الحديثة طريقة تسمى ** "Special-q Lattice Sieve" **.
-يتم تثبيت عدد أولي كبير بما فيه الكفاية $q$، وتُحسب فقط أزواج $(a, b)$ حيث "القيمة الجبرية يجب أن تقبل القسمة على $q$". تشكل الأزواج $(a, b)$ التي تلبي هذا الشرط "شبكة (Lattice)"، مما يجعل قفزة العنوان المحسوبة ثابتة وتتناسب تماما مع ذاكرة التخزين المؤقت L1/L2 لوحدة المعالجة المركزية.
-أدى هذا التحسين إلى زيادة سرعة حسابات GNFS بشكل هائل.
+يتم تثبيت عدد أولي كبير بما فيه الكفاية $q$، وتُحسب فقط أزواج $(a, b)$ حيث "القيمة الجبرية يجب أن تقبل القسمة على $q$". تقيد طريقة special-$q$ البحث بشبكة من الأزواج التي تكون قيمة الجانب المختار فيها قابلة للقسمة على $q$. ينظم ذلك فضاء البحث، لكنه لا يضمن ملاءمة الوصول إلى الذاكرة لذاكرة تخزين مؤقت بعينها.
 
 ---
 
@@ -346,22 +330,21 @@ class LatticeSieve {
 class Filter {
 public:
     void reduce_matrix(std::vector<Relation>& relations) {
-        // 1. إزالة الفردية (إزالة العلاقات التي تحتوي على أعداد أولية تظهر مرة واحدة فقط)
-        // 2. دمج الزمرة (دمج العلاقات لجعل المصفوفة المتفرقة كثيفة)
+        // 1. Purge singleton columns and the relations that depend on them.
+        // 2. Merge relations with structured elimination while controlling fill-in.
     }
 };
 ```
 
-مئات الملايين من العلاقات التي جمعتها أجهزة الكمبيوتر حول العالم على مدار عدة أشهر في المرحلة الثانية. ومع ذلك، إذا قمنا بإدخالها مباشرة إلى "خطوة حل نظام المعادلات (حساب المصفوفة)" التالية، فإن ذاكرة الحاسوب العملاق ستمتلئ.
+قد تنتج مرحلة جمع العلاقات مجموعة كبيرة ومتكررة. تزيل التصفية التكرارات وأعمدة المفردات مع العلاقات التابعة لها، ثم تدمج العلاقات لتقليل المصفوفة المستخدمة في الجبر الخطي.
 
-لذلك، يتم إجراء عملية ضغط قصوى للمصفوفة تسمى ** التصفية (Filtering) **.
+لذلك، تُستخدم مرحلة التصفية لإعداد مصفوفة أصغر للخطوة التالية.
 
-1. **إزالة الفردية (Singleton removal)** 
-   لنفترض أن عددا أوليا ضخما $p$ ظهر "مرة واحدة فقط" من بين مئات الملايين من العلاقات. هدفنا هو "جعل جميع أسس الأعداد الأولية زوجية (مضاعفات 2)"، لذلك فإن العدد الأولي الذي يظهر مرة واحدة لا يمكن أبدا أن يصبح زوجيا.
-   وبالتالي، يتم حذف العلاقة التي تحتوي على هذا العدد الأولي على الفور كـ "قمامة غير مجدية". وبسبب سلسلة الأحداث هذه، يتم تقليص مئات الملايين من صفوف البيانات.
+1. **حذف أعمدة المفردات**
+   إذا احتوى عمود في قاعدة العوامل على مدخل فردي في علاقة واحدة فقط من العلاقات المتبقية، فلا يمكن أن تشارك تلك العلاقة في اعتماد تكون فيه قيمة ذلك العمود زوجية. وقد يكشف حذفها عن مفردات أخرى، لذا تتكرر العملية.
 
-2. **دمج الزمرة (Clique merging)** 
-   بعد ذلك، من خلال ضرب (جمع) العلاقات التي تشترك في أعداد أولية معينة، يتم ضغط (تكثيف) المصفوفة المتفرقة وتقليل عدد الصفوف (باستخدام تقنية مشابهة للبحث عن الزمرة في نظرية المخططات).
+2. **دمج العلاقات**
+   يجمع الحذف المنظم العلاقات لتقليل أبعاد المصفوفة مع ضبط الامتلاء. فالدمج غير المنضبط يجعل المصفوفة المتفرقة أكثف ويزيد تكلفة حلها.
 
 من خلال هذا التحسين، يتم ضغط المصفوفة المتفرقة الضخمة بشكل كبير إلى حجم يمكن حسابه.
 
@@ -373,8 +356,8 @@ public:
 class LinearAlgebraGF2 {
 public:
     std::vector<std::vector<int>> solve_nullspace(const std::vector<Relation>& relations) {
-        // حسابات ضرب المصفوفة المتفرقة في المتجه،
-        // وإيجاد متجهات حلول بحيث M * x = 0 mod 2.
+        // Iterates matrix-vector multiplication of a sparse matrix,
+        // and finds multiple solution vectors (kernels) where M * x = 0 mod 2.
     }
 };
 ```
@@ -385,24 +368,22 @@ public:
 من الناحية الرياضية، باستخدام مصفوفة ضخمة $M$ تمثل عناصرها "الزوجي والفردي (أي 0 أو 1)" لقوى كل عدد أولي، والمتجه $x$ الذي يمثل العلاقة المستخدمة، فإننا نحل (البحث في الفضاء الفارغ):
 **$M \cdot x \equiv 0 \pmod 2$** 
 
-علينا حل نظام معادلات مصفوفة بملايين الصفوف وملايين الأعمدة. في الحذف الغاوسي العادي، سيكون التعقيد $O(N^3)$، مما يعني أن الحساب لن يكتمل حتى نهاية الكون.
+قد تضم المصفوفة ملايين الصفوف والأعمدة. والحذف الغاوسي الكثيف غير عملي بهذا الحجم، لذا تستخدم طرق متفرقة تستفيد من بنية المصفوفة.
 
-لذلك، تعتمد التطبيقات الحديثة ** "طريقة Block Wiedemann" **.
-هذه طريقة فضاء جزئي لـ Krylov تعثر على الحل عبر تكرار عمليات ضرب المصفوفات والمتجهات، مستغلة حقيقة أن المصفوفة $M$ "متفرقة جدا (معظمها 0)".
-على عكس طريقة Block Lanczos القديمة، تقوم Block Wiedemann بتقسيم عملية الحساب تماما على مجموعات منفصلة، وتظهر قوة هائلة في الحوسبة السحابية الموزعة الحديثة والحواسيب العملاقة.
+Block Wiedemann إحدى طرق فضاء كريلوف التي تستخدمها بعض التطبيقات، ومنها CADO-NFS. وهي تكرر ضرب المصفوفة المتفرقة في المتجهات وتدعم الحساب المتوازي والموزع. وقد تستخدم تطبيقات أخرى طرقا مختلفة، مثل Block Lanczos.
 
 ---
 
-## 7. المرحلة 5: الجذر التربيعي الجبري (Algebraic Square Root) وانهيار التشفير
+## 7. المرحلة 5: الجذر التربيعي الجبري واستخراج عامل
 
 ```cpp
 class AlgebraicSquareRoot {
 public:
     void compute_and_factor(...) {
-        // 1. حساب الجذر التربيعي النسبي V
+        // 1. Compute the rational side square root V
         cpp_int V = 1; 
         
-        // 2. حساب الجذر التربيعي الجبري gamma
+        // 2. Compute the algebraic side square root gamma
         cpp_int Y = 1;
 
         // ...
@@ -422,26 +403,22 @@ $$V^2 = \prod_{S} (a - bm)$$
 
 هنا يظهر عائق هائل في نظرية الأعداد الجبرية، والذي يسمى "عائق مجموعة أصناف المثاليات" و "عائق مجموعة الوحدات".
 يخترق GNFS هذا الجدار باستخدام سحر يسمى ** "الرموز التربيعية (Quadratic Characters)" **.
-في مصفوفة المرحلة 4، تتم إضافة عدد قليل من أعمدة البقايا التربيعية (رمز [Legendre](https://kenji.blog/ar/p/legendre/)) سراً لمثاليات أولية خاصة. بفضل ذلك، تتجاوز المجموعة المكتشفة $S$ العوائق باحتمال كبير جدا، وتشكل بنجاح "مربع عنصر حقيقي $\gamma^2$".
+في مصفوفة المرحلة 4، تتم إضافة عدد قليل من أعمدة البقايا التربيعية (رمز [Legendre](https://kenji.blog/ar/p/legendre/)) سراً لمثاليات أولية خاصة. تساعد معلومات المحارف في اختيار اعتماديات ملائمة لمرحلة الجذر التربيعي، لكنها لا تضمن النجاح؛ وقد يلزم تجربة اعتماديات متعددة.
 
-تتم عملية العثور على $\gamma$ (الجذر التربيعي الجبري) باستخدام خوارزميات معقدة للغاية مثل طريقة Montgomery.
+استخراج الجذر التربيعي الجبري مرحلة مستقلة وغير بسيطة، وتستخدم لها خوارزميات متخصصة.
 
-وأخيرا، يتم إرسال الجذر التربيعي الجبري $\gamma$ إلى العالم الحقيقي عن طريق تماثل الحلقة $\phi$ (تعويض $x$ بـ $m$) للحصول على $Y$.
-من خلال تعيين $V$ في الجانب النسبي كـ $X$, يتم إنشاء المعادلة المطلقة التي نسعى إليها:
+بعد ذلك، يعطي التماثل الذي يرسل $\alpha$ إلى $m$ قيمة بترديد $N$. ومع الجذر من الجانب النسبي، ينتج مرشحا لمعادلة المربعات:
 
 **$$X^2 \equiv Y^2 \pmod N$$** 
 
-كل ما تبقى هو حساب $\gcd(X-Y, N)$. في 0.001 ثانية فقط، عندما تتم طباعة العامل غير البديهي على الشاشة، ينهار تشفير [RSA](https://kenji.blog/ar/p/modern-cryptography-public-key-hash-signature/) الذي لا يُقهر تماما.
+تحسب عملية التنفيذ $\gcd(X-Y,N)$. وقد تكون النتيجة تافهة، وعندئذ تجرب اعتمادا آخر. قد يؤدي تحليل معامل RSA معيّن إلى اختراق المفتاح المقابل، لكنه لا يعني انهيار RSA عموما. ولا ينفذ الكود المعروض هذه الخطوات.
 
 ---
 
 ## خاتمة
 
-خوارزمية GNFS ليست مجرد تقنية برمجة.
-إنها تحفة من ذكاء البشرية تغلبت على "أعماق الرياضيات البحتة" مثل الجبر المجرد، ونظرية الحلقات، ومجموعة أصناف المثاليات، وذلك باستخدام "هندسة متطرفة" مثل البنية الموزعة للحواسيب العملاقة وتحسين ذاكرة التخزين المؤقت.
+يجمع GNFS بين نظرية الأعداد الجبرية وهندسة حاسوبية كبيرة. ويتطلب التنفيذ الإنتاجي اختيار كثيرات الحدود، والغربلة على نطاق واسع، والتصفية، والجبر الخطي المتفرق، وخوارزميات الجذر التربيعي الجبري.
 
-يتم حماية معلومات الدردشات والبطاقات الائتمانية التي نرسلها كل يوم بواسطة هذه المعارك الرياضية الهائلة.
-
-نأمل من خلال إطار عمل C++ هذا، أن تتمكن من الشعور بـ "رومانسية الرياضيات والكمبيوتر" الكامنة وراء خوارزميات كسر التشفير المتطورة.
+يوضح هذا الهيكل التعليمي مراحل GNFS وتدفق البيانات، لكنه ليس تنفيذا إنتاجيا ولا يحلل العدد التجريبي إلى عوامله.
 
 

@@ -1,30 +1,29 @@
 ---
-title: 'Implementação do General Number Field Sieve (GNFS) em C++ | Como Funciona o Algoritmo de Quebra do RSA'
-date: "2026-09-24T19:44:38+09:00"
+title: 'Conheça o General Number Field Sieve (GNFS) | Estrutura didática em C++'
 slug: "gnfs-cpp-implementation"
 date: 2026-09-05T13:04:59+09:00
 tags: ["GNFS", "C++", "RSA", "Matemática", "Criptografia"]
 draft: false
 image: "eyecatch.jpg"
 categories: ["math-cryptography-quantum"]
-description: 'Uma análise profunda com código em C++ do algoritmo de fatoração ''General Number Field Sieve (GNFS)'', utilizado na quebra do algoritmo de criptografia RSA. Uma leitura indispensável para entusiastas da programação, mergulhando na lógica de cálculos usando a biblioteca Boost e nos abismos da teoria dos números algébricos.'
+description: 'Introdução às etapas do GNFS por meio de uma estrutura didática em C++. Várias etapas centrais são placeholders; este código não fatora a entrada de exemplo nem quebra o RSA.'
 ---
 
-# 【Análise Completa】Entendendo e Implementando o Mais Forte Algoritmo de Quebra de Criptografia "GNFS" em C++
+# Conheça o GNFS: uma estrutura didática em C++
 
-A criptografia [RSA](https://kenji.blog/pt/p/modern-cryptography-public-key-hash-signature/), que sustenta a internet moderna, baseia-se na crença matemática de que "é virtualmente impossível para os computadores atuais fatorar números compostos gigantescos".
+A segurança do [RSA](https://kenji.blog/pt/p/modern-cryptography-public-key-hash-signature/) depende em parte da dificuldade de fatorar o grande número composto usado como módulo público.
 
-No entanto, a humanidade nunca desistiu. Atualmente, existe o **mais forte e avançado algoritmo** da humanidade para a fatoração de grandes números primos em computadores clássicos (não quânticos). É o **"General Number Field Sieve (GNFS - Crivo Geral do Corpo de Números)"**.
+Em computadores clássicos, o GNFS é um dos principais algoritmos para fatorar inteiros grandes de uso geral. Ele trata da fatoração de inteiros e não é um algoritmo genérico de criptoanálise.
 
-Neste artigo, publicaremos o código de implementação completo que modela estritamente a lógica de computação mais avançada do GNFS em C++ (usando os inteiros de multiprecisão `boost::multiprecision` da biblioteca Boost), e explicaremos minuciosamente as profundezas da "teoria algébrica dos números" por trás dele.
+Este artigo apresenta as principais etapas do GNFS e um esqueleto didático em C++ com `boost::multiprecision`. Não é uma implementação funcional: a geração das bases de fatores foi omitida, o crivo retorna uma relação fictícia, a filtragem não faz nada, a álgebra linear retorna dados fictícios e a etapa de raiz quadrada usa valores provisórios. O código não fatora a entrada de exemplo nem quebra o RSA.
 
-Por favor, aproveite os mistérios da matemática e a força bruta da ciência da computação que os domina, juntamente com o código-fonte.
+Leia o código como um esquema das etapas do GNFS, não como um programa de fatoração.
 
 ---
 
-## 1. Framework de Lógica GNFS Avançado (Código Fonte Completo)
+## 1. Visão geral do pipeline GNFS (estrutura didática)
 
-Primeiro, apresentaremos o quadro geral da implementação C++ do GNFS que explicaremos desta vez. Embora o GNFS real (como o CADO-NFS) seja um enorme sistema distribuído que abrange centenas de milhares de linhas, este código extrai e modela as **"5 pipelines (fases) essenciais"** que compõem o GNFS no design de classes, na configuração mínima, sem perder seu significado matemático.
+O código abaixo esboça cinco etapas gerais do GNFS como classes C++. Os algoritmos que fazem o trabalho real foram omitidos; os comentários e as seções seguintes descrevem o que uma implementação de verdade precisa executar.
 
 ```cpp
 #include <iostream>
@@ -35,14 +34,13 @@ Primeiro, apresentaremos o quadro geral da implementação C++ do GNFS que expli
 #include <chrono>
 #include <boost/multiprecision/cpp_int.hpp>
 
-// Usando inteiros de multiprecisão do Boost.Multiprecision
+// Using Boost.Multiprecision for multiple-precision integers
 using namespace boost::multiprecision;
 
 // ============================================================================
-// [SOTA GNFS] Framework Lógico Avançado do General Number Field Sieve (Crivo Geral do Corpo de Números)
+// [GNFS teaching skeleton] High-level pipeline layout; not a factoring implementation
 // 
-// Este código modela estritamente os 5 pipelines avançados do GNFS usados
-// no CADO-NFS etc., como o design de classes C++ (Boost).
+// Core GNFS algorithms are omitted or replaced with placeholders in this example.
 // ============================================================================
 
 struct Relation {
@@ -53,25 +51,25 @@ struct Relation {
 };
 
 // ============================================================================
-// Fase 1: Polynomial Selection (Seleção Polinomial - Algoritmo de KleinJung)
+// Phase 1: Illustrative base-m polynomial construction (not production selection)
 // ============================================================================
 class PolynomialSelector {
 public:
     int degree;
-    std::vector<cpp_int> f; // Polinômio do lado algébrico f(x)
-    std::vector<cpp_int> g; // Polinômio do lado racional g(x) = x - m
+    std::vector<cpp_int> f; // Algebraic side polynomial f(x)
+    std::vector<cpp_int> g; // Rational side polynomial g(x) = x - m
     cpp_int m;
 
     PolynomialSelector(int d) : degree(d) {}
 
-    // Geração do polinômio inicial baseado na expansão base-m (Na realidade, usa a redução de base reticulada LLL, que é mais avançada)
+    // A simple base-m expansion; production polynomial selection uses much more.
     void select(const cpp_int& N) {
-        std::cout << "[Fase 1] Seleção Polinomial (Grau " << degree << ") iniciando..." << std::endl;
-        // Expansão base-m simples (grau d)
+        std::cout << "[Phase 1] Polynomial Selection (Degree " << degree << ") starting..." << std::endl;
+        // Simple base-m expansion (degree d)
         // m = N^(1/d)
         cpp_int N_copy = N;
         m = 1;
-        // Aproximação simples de m (Aproximação sem usar as funções do Boost)
+        // Simple approximation of m (approximation without using Boost functions)
         cpp_int low = 1, high = N;
         while (low <= high) {
             cpp_int mid = low + (high - low) / 2;
@@ -95,15 +93,14 @@ public:
         for(int i = degree; i >= 0; --i) {
             std::cout << f[i] << "x^" << i << (i > 0 ? " + " : "");
         }
-        std::cout << "\n[Fase 1] Concluída." << std::endl;
+        std::cout << "\n[Phase 1] Complete." << std::endl;
     }
 };
 
 // ============================================================================
-// Fase 2: Lattice Sieving (Crivo de Reticulado)
+// Phase 2: Lattice Sieving
 // ============================================================================
-// Nos últimos anos, em vez de Line Sieve (Crivo de Linha), o Special-q Lattice Sieving (Crivo de Reticulado q Especial)
-// de Franke-Kleinjung e outros é o padrão de fato.
+// Special-q lattice sieving is one widely used way to collect GNFS relations.
 class LatticeSieve {
     uint32_t rational_bound;
     uint32_t algebraic_bound;
@@ -114,150 +111,141 @@ public:
     LatticeSieve(uint32_t rb, uint32_t ab) : rational_bound(rb), algebraic_bound(ab) {}
 
     void generate_factor_bases() {
-        std::cout << "[Fase 2] Gerando Bases de Fator (Limite Racional: " << rational_bound << ", Limite Algébrico: " << algebraic_bound << ")" << std::endl;
-        // (Omitido) Na realidade, ele gera números primos e restringe usando o símbolo de Legendre etc.
+        std::cout << "[Phase 2] Factor-base generation omitted (bounds: " << rational_bound << ", " << algebraic_bound << ")" << std::endl;
+        // (Omitted) In reality, it generates primes and filters them using Legendre symbols, etc.
     }
 
     std::vector<Relation> sieve(const PolynomialSelector& poly) {
-        std::cout << "[Fase 2] Special-q Lattice Sieving ativo..." << std::endl;
+        std::cout << "[Phase 2] Special-q lattice sieving omitted; returning a mock relation..." << std::endl;
         std::vector<Relation> relations;
-        // Implementação simulada: O crivo de reticulado real varre centenas de GB de espaço de memória em unidades de bloco.
-        // Mapeia o par (a, b) para a grade para cada primo especial q (a = i*q + j*...) e
-        // executa um sieve (crivo) que maximiza a eficiência do cache ao limite.
+        // Placeholder only: this does not perform lattice sieving or test relations.
         
-        // Adicionando uma relação simulada para fins de demonstração
+        // Add one dummy relation for demo
         Relation r; r.a = 17; r.b = 3; 
         r.rational_primes = {2, 5}; 
         r.algebraic_primes = {3, 7};
         relations.push_back(r);
         
-        std::cout << "[Fase 2] Encontradas " << relations.size() << " relações." << std::endl;
+        std::cout << "[Phase 2] Returned " << relations.size() << " mock relation." << std::endl;
         return relations;
     }
 };
 
 // ============================================================================
-// Fase 3: Filtering (Expurgo de Singularidades e Fusão de Cliques)
+// Phase 3: Filtering (singleton purge and structured merge)
 // ============================================================================
 class Filter {
 public:
     void reduce_matrix(std::vector<Relation>& relations) {
-        std::cout << "[Fase 3] Filtrando Relações..." << std::endl;
-        // 1. Singleton removal (Remoção de relações com números primos que aparecem apenas uma vez)
-        // 2. Clique merging (Fusão de relações para tornar uma matriz esparsa em uma matriz densa)
-        // Na verdade, comprime matrizes de centenas de milhões de linhas em alguns milhões usando algoritmos como Union-Find.
-        std::cout << "[Fase 3] Tamanho da matriz reduzido idealmente." << std::endl;
+        std::cout << "[Phase 3] Filtering Relations..." << std::endl;
+        // Placeholder only: no singleton purge or relation merge is performed.
+        std::cout << "[Phase 3] Filtering placeholder; matrix unchanged." << std::endl;
     }
 };
 
 // ============================================================================
-// Fase 4: Linear Algebra over GF(2) (Método Block Wiedemann)
+// Phase 4: Linear Algebra over GF(2) (Block Wiedemann method)
 // ============================================================================
 class LinearAlgebraGF2 {
 public:
-    // Em ambientes de supercomputadores recentes, o Método Block Wiedemann (Implementação de Coppersmith)
-    // é usado como a tecnologia mais avançada porque é mais adequado para computação distribuída
-    // do que o Método Block Lanczos.
+    // Block Wiedemann is one sparse solver used by modern GNFS implementations.
     std::vector<std::vector<int>> solve_nullspace(const std::vector<Relation>& relations) {
-        std::cout << "[Fase 4] Algoritmo de Block Wiedemann sobre GF(2) iniciando..." << std::endl;
-        // Repete a operação de produto da matriz esparsa e vetor,
-        // e encontra vários vetores de solução (kernel) em que M * x = 0 mod 2.
+        std::cout << "[Phase 4] Block Wiedemann algorithm over GF(2) starting..." << std::endl;
+        // Placeholder only: no matrix is built and no kernel is computed.
         
-        std::vector<std::vector<int>> dependencies; // Lista de dependências
-        // Dados simulados
+        std::vector<std::vector<int>> dependencies; // List of dependencies
+        // Dummy data
         dependencies.push_back({0}); 
         
-        std::cout << "[Fase 4] Encontradas " << dependencies.size() << " dependências lineares (quadrados perfeitos)." << std::endl;
+        std::cout << "[Phase 4] Returned " << dependencies.size() << " placeholder dependency entries." << std::endl;
         return dependencies;
     }
 };
 
 // ============================================================================
-// Fase 5: Algebraic Square Root (Raiz Quadrada Algébrica)
+// Phase 5: Algebraic Square Root
 // ============================================================================
 class AlgebraicSquareRoot {
 public:
     void compute_and_factor(const std::vector<Relation>& relations, const std::vector<int>& dep, const cpp_int& N) {
-        std::cout << "[Fase 5] Computação da Raiz Quadrada Algébrica..." << std::endl;
+        std::cout << "[Phase 5] Algebraic Square Root computation..." << std::endl;
         
-        // 1. Cálculo da raiz quadrada V no lado racional (Operação de inteiro simples)
+        // Placeholder values only; neither square root is computed.
+        // 1. Rational-side square root V
         cpp_int V = 1; 
         // V = sqrt( prod(a - bm) ) mod N
         
-        // 2. Cálculo da raiz quadrada gamma no lado algébrico (Método de Montgomery, etc.)
-        // Obtém o elemento gamma do enorme corpo algébrico O_K e o mapeia para o mundo real com o homomorfismo phi
+        // 2. Algebraic-side square root gamma
+        // Placeholder only: no algebraic square root or homomorphism is computed.
         // Y = phi(gamma) mod N
         cpp_int Y = 1;
 
-        // Pressupõe que sequências de Caracteres Quadráticos (Quadratic Characters)
-        // foram adicionadas nas Fases 2 e 4 para evitar a obstrução (Obstruction) do grupo de classes de ideais e o grupo de unidades.
-
-        std::cout << "          -> Mapa de homomorfismo phi aplicado." << std::endl;
-        std::cout << "[Fase 5] Calculando GCD(V - Y, N)..." << std::endl;
+        std::cout << "          -> Placeholder values; homomorphism was not applied." << std::endl;
+        std::cout << "[Phase 5] Placeholder gcd step (using placeholder roots)..." << std::endl;
         
         cpp_int factor = gcd(V - Y, N); // GCD(X-Y, N)
         
         if (factor > 1 && factor < N) {
             std::cout << "\n================================================================" << std::endl;
-            std::cout << "[SUCESSO] Fator não trivial encontrado: " << factor << std::endl;
-            std::cout << "          Outro fator: " << N / factor << std::endl;
+            std::cout << "[SUCCESS] Non-trivial factor found: " << factor << std::endl;
+            std::cout << "          Other factor: " << N / factor << std::endl;
             std::cout << "================================================================" << std::endl;
         } else {
-            std::cout << "[FALHA] Solução trivial. Tentando próxima dependência..." << std::endl;
+            std::cout << "[FAILURE] Trivial solution. Trying next dependency..." << std::endl;
         }
     }
 };
 
 // ============================================================================
-// Main Execution Pipeline (Pipeline de Execução Principal)
+// Main Execution Pipeline
 // ============================================================================
 int main() {
     std::cout << "================================================================" << std::endl;
-    std::cout << "  [SOTA GNFS] Motor do General Number Field Sieve (Boost C++)   " << std::endl;
+    std::cout << "  [GNFS teaching skeleton] (Boost C++)                         " << std::endl;
     std::cout << "================================================================" << std::endl;
     
-    // O grande número composto N que queremos fatorar, como RSA-270
+    // Example composite N; this skeleton does not attempt to factor it.
     cpp_int N("233108530344407544527637656910680524145619812480305449042948611968495918245135782867888369318577116418213919268572658314913060672626911354027609793166341626693946596196427744273886601876896313468704059066746903123910748277606548649151920812699309766587514735456594993207");
     
-    // Grau do polinômio (Normalmente, de 5º a 6º grau é selecionado para números com mais de 130 dígitos)
+    // Degree of the polynomial (normally select degree 5-6 for numbers over 130 digits)
     int degree = 6; 
     
-    // Inicializando pipelines
+    // Initialize pipeline
     PolynomialSelector poly_select(degree);
-    LatticeSieve sieve(10000000, 20000000); // Na realidade, os limites são dezenas de milhões a centenas de milhões
+    LatticeSieve sieve(10000000, 20000000); // Placeholder values; not tuned GNFS parameters
     Filter filter;
     LinearAlgebraGF2 linalg;
     AlgebraicSquareRoot sqrt_step;
 
     auto start_time = std::chrono::high_resolution_clock::now();
 
-    // 1. Seleção Polinomial
+    // 1. Polynomial selection
     poly_select.select(N);
     
-    // 2. Processamento do Sieve (Crivo)
+    // 2. Sieving process
     sieve.generate_factor_bases();
     std::vector<Relation> relations = sieve.sieve(poly_select);
     
-    // 3. Filtragem (Compressão de Matriz)
+    // 3. Filtering (matrix compression)
     filter.reduce_matrix(relations);
     
-    // 4. Álgebra Linear (Busca de espaço nulo (Nullspace) em GF(2))
+    // 4. Linear algebra (nullspace search over GF(2))
     std::vector<std::vector<int>> dependencies = linalg.solve_nullspace(relations);
     
-    // 5. Cálculo da Raiz Quadrada Algébrica e GCD
+    // 5. Algebraic square root computation and GCD
     for (const auto& dep : dependencies) {
         sqrt_step.compute_and_factor(relations, dep, N);
     }
     
     auto end_time = std::chrono::high_resolution_clock::now();
     std::chrono::duration<double> elapsed = end_time - start_time;
-    std::cout << "\n[Sistema] Pipeline GNFS Avançado concluído em " << elapsed.count() << " segundos." << std::endl;
+    std::cout << "\n[System] Teaching skeleton finished in " << elapsed.count() << " seconds; no factorization was performed." << std::endl;
     
     return 0;
 }
 ```
 
-Então, como este código quebra os muros da criptografia? Explicaremos detalhadamente a matemática avançada e os algoritmos precisos para cada uma das 5 fases.
+O código é apenas uma estrutura didática. A seguir, explicamos as etapas reais do GNFS e a matemática envolvida.
 
 ---
 
@@ -284,7 +272,7 @@ No entanto, encontrar esses $X$ e $Y$ é como procurar uma agulha em um palheiro
 class PolynomialSelector {
     // ...
     void select(const cpp_int& N) {
-        // Cálculo de m = N^(1/d) e expansão base-m
+        // Calculation of m = N^(1/d) and base-m expansion
         // ...
         for (int i = 0; i <= degree; ++i) {
             f[i] = temp % m;
@@ -295,7 +283,7 @@ class PolynomialSelector {
 };
 ```
 
-O primeiro passo do GNFS é criar os "polinômios mágicos" para fazer a ponte entre os dois mundos.
+A seleção de polinômios procura polinômios com uma raiz comum módulo $N$ e propriedades que facilitem encontrar relações suaves.
 Para um número muito grande $N$, escolhemos um número inteiro $m$. Normalmente o escolhemos de modo que $m \approx N^{1/d}$ (no código, assumimos um polinômio de grau $d=6$).
 
 Em seguida, o $N$ é expandido na base $m$, e esses coeficientes são usados para construir um polinômio $f(x)$.
@@ -305,9 +293,9 @@ $$f(x) = c_d x^d + c_{d-1} x^{d-1} + \dots + c_1 x + c_0$$
 Este polinômio $f(x)$ tem uma propriedade muito importante: **"Se substituirmos $x$ por $m$, o resultado será exatamente $N$ ($f(m) = N$)"** . Em outras palavras, $f(m) \equiv 0 \pmod N$.
 O polinômio do lado racional é definido como $g(x) = x - m$.
 
-Com isso, "o mundo do corpo algébrico $\mathbb{Z}[\alpha]$" governado pela raiz $\alpha$ de $f(x)=0$, e "o mundo dos números racionais (inteiros) $\mathbb{Z}$" estão fortemente ligados pelo "mapa de homomorfismo de anel" $x \to m$.
+Se $f$ for irredutível, uma raiz $\alpha$ define um corpo de números. O anel $\mathbb{Z}[\alpha]$ é uma ordem nesse corpo e pode não ser o anel completo dos inteiros. Enviar $\alpha$ para $m$ módulo $N$ conecta os lados algébrico e racional.
 
-No CADO-NFS mais avançado, usa-se o algoritmo de KleinJung ou o algoritmo de redução de base de reticulado LLL para passar meses procurando o "polinômio mais conveniente $f(x)$" cujos coeficientes não são extremamente grandes e em que os números primos são mais propensos a aparecer (lisos) nas etapas subsequentes.
+Sistemas de produção como o CADO-NFS usam algoritmos especializados de seleção de polinômios. A redução de reticulados pode fazer parte da busca, mas a expansão na base $m$ mostrada aqui não é um método de seleção de polinômios para produção.
 
 ---
 
@@ -318,8 +306,7 @@ class LatticeSieve {
     // ...
     std::vector<Relation> sieve(const PolynomialSelector& poly) {
         // ...
-        // Mapeia os pares (a, b) para reticulados baseados em cada número primo especial q
-        // e executa o sieve (crivo) de forma muito eficiente usando a memória cache.
+        // A real special-q sieve searches a sublattice of (a, b) pairs.
         // ...
     }
 };
@@ -331,13 +318,12 @@ Geramos inúmeros pares de inteiros $(a, b)$ e calculamos os dois valores a segu
 1. **Valor racional:** $a - bm$
 2. **Norma algébrica:** $b^d f(a/b)$
 
-O objetivo do GNFS é coletar de dezenas a centenas de milhões desses **"pares (Relação) em que os valores dos lados racional e algébrico podem ser completamente decompostos em fatores primos pequenos"** .
+O crivo coleta relações cujos valores são suaves em relação às bases de fatores escolhidas; algumas configurações permitem um pequeno número de fatores maiores.
 
-No GNFS inicial, era usado o "Line Sieve" (Crivo de Linha), no qual $(a, b)$ são alinhados em um plano $xy$ e sequencialmente divididos por números primos da borda. Mas esse método apresentava a fraqueza de ser muito lento por acessar memórias espalhadas causando muitos erros de cache.
+Crivo linear e crivo de reticulados são duas formas de organizar a coleta de relações. O desempenho depende dos parâmetros e da implementação; a diferença não pode ser resumida como uma garantia de melhor ajuste ao cache.
 
 Por isso, na vanguarda, utiliza-se a técnica **"Crivo de Reticulado $q$ Especial (Special-q Lattice Sieve)"**.
-Isso fixa um número primo consideravelmente grande $q$ e visa calcular apenas "os pares $(a, b)$ nos quais o valor algébrico é sempre divisível por $q$". Os $(a, b)$ que satisfazem essa condição formam uma "Lattice" (Reticulado) no plano. Então, a largura do salto dos endereços de memória a calcular torna-se constante, o que se adapta perfeitamente aos caches L1/L2 da CPU.
-Graças a essa introdução do Crivo de Reticulado, a velocidade de computação do GNFS aumentou drasticamente.
+No crivo de reticulados special-$q$, a busca fica restrita a uma rede de pares $(a,b)$ cujo valor do lado escolhido é divisível por $q$. Isso estrutura o espaço de busca, mas não garante que os acessos à memória caibam em um cache específico.
 
 ---
 
@@ -347,22 +333,21 @@ Graças a essa introdução do Crivo de Reticulado, a velocidade de computação
 class Filter {
 public:
     void reduce_matrix(std::vector<Relation>& relations) {
-        // 1. Singleton removal (Remoção de relações com números primos que aparecem apenas uma vez)
-        // 2. Clique merging (Fusão de relações para tornar uma matriz esparsa em uma matriz densa)
+        // 1. Purge singleton columns and the relations that depend on them.
+        // 2. Merge relations with structured elimination while controlling fill-in.
     }
 };
 ```
 
-Na Fase 2, as relações coletadas ao longo de meses por computadores em todo o mundo somam centenas de milhões. No entanto, se inserirmos isso como está no próximo passo de "resolução do sistema de equações" (cálculo de matriz), a memória dos supercomputadores falhará.
+A coleta de relações pode produzir um conjunto grande e redundante. A filtragem remove duplicatas e colunas singleton com as relações associadas, e combina relações para reduzir a matriz usada na álgebra linear.
 
 Portanto, ocorre um processo de supercompressão de matriz chamado **Filtering (Filtragem)** .
 
-1. **Singleton removal (Expurgo de singularidades):**
-   Suponha que um número primo enorme $p$ apareça "apenas uma vez" entre as centenas de milhões de relações. Nosso objetivo é "tornar o expoente de todos os números primos um número par (múltiplo de 2)"; os números primos que aparecem apenas uma vez nunca podem ser tornados pares.
-   Portanto, a relação que inclui aquele número primo é imediatamente removida (expurgada) como "lixo sem utilidade". Quando isso acontece em cadeia, os dados que antes eram de centenas de milhões de linhas são sistematicamente reduzidos.
+1. **Expurgo de colunas singleton**
+   Se uma coluna da base de fatores tiver uma entrada ímpar em apenas uma relação restante, essa relação não pode participar de uma dependência que torne par a paridade dessa coluna. Removê-la pode revelar outras colunas singleton, então o processo se repete.
 
-2. **Clique merging (Fusão de cliques):**
-   Ao cruzar e somar relações que compartilham um número primo em comum, diminuímos o número de linhas e, simultaneamente, transformamos a matriz esparsa (cheia de zeros) numa matriz mais densa (método semelhante à busca de cliques na teoria dos grafos).
+2. **Combinação de relações**
+   A eliminação estruturada combina relações para reduzir a dimensão da matriz e controlar o preenchimento. Combinações sem controle deixariam a matriz esparsa mais densa e mais cara de resolver.
 
 Com essas otimizações, a gigantesca matriz esparsa é comprimida a um tamanho possível de calcular.
 
@@ -374,8 +359,8 @@ Com essas otimizações, a gigantesca matriz esparsa é comprimida a um tamanho 
 class LinearAlgebraGF2 {
 public:
     std::vector<std::vector<int>> solve_nullspace(const std::vector<Relation>& relations) {
-        // Repete a operação de produto da matriz esparsa e vetor,
-        // e encontra vários vetores de solução (kernel) em que M * x = 0 mod 2.
+        // Iterates matrix-vector multiplication of a sparse matrix,
+        // and finds multiple solution vectors (kernels) where M * x = 0 mod 2.
     }
 };
 ```
@@ -386,24 +371,22 @@ Multiplicamos as relações recolhidas buscando as **"combinações que tornam o
 Em termos matemáticos, isso equivale a encontrar um vetor de solução $x$ (espaço nulo / kernel) onde, utilizando uma matriz gigante $M$ com elementos sendo o expoente de cada número primo no "par ou ímpar (ou seja, 0 ou 1)" e um vetor $x$ que diz quais relações usar, temos:
 **$M \cdot x \equiv 0 \pmod 2$**
 
-É necessário resolver equações simultâneas de uma matriz de milhões de linhas por milhões de colunas. O uso tradicional do método de eliminação de Gauss levaria $O(N^3)$ em tempo de cálculo e não acabaria antes do fim do universo.
+A matriz pode ter milhões de linhas e colunas. A eliminação de Gauss densa é impraticável nessa escala, por isso são usados métodos esparsos que aproveitam a estrutura da matriz.
 
-Por esse motivo, as implementações de ponta utilizam o **"Método de Block Wiedemann"**.
-Esse método aproveita que a matriz $M$ é "extremamente esparsa (quase totalmente zeros)" para obter a solução multiplicando iterativamente matrizes por vetores. É um tipo de método do subespaço de Krylov.
-Diferente do antigo Block Lanczos, o método Block Wiedemann pode particionar totalmente o processo computacional entre vários clusters, tornando seu uso extremamente valioso em clusters modernos e em sistemas paralelos de computação distribuída (cloud e supercomputadores).
+Block Wiedemann é um método de subespaço de Krylov usado por algumas implementações, incluindo o CADO-NFS. Ele repete produtos de matriz esparsa por vetor e permite computação paralela ou distribuída. Outras implementações podem escolher métodos diferentes, como Block Lanczos.
 
 ---
 
-## 7. Fase 5: Raiz Quadrada Algébrica (Algebraic Square Root) e o Colapso Criptográfico
+## 7. Fase 5: raiz quadrada algébrica e extração de fatores
 
 ```cpp
 class AlgebraicSquareRoot {
 public:
     void compute_and_factor(...) {
-        // 1. Cálculo da raiz quadrada V no lado racional
+        // 1. Compute the rational side square root V
         cpp_int V = 1; 
         
-        // 2. Cálculo da raiz quadrada gamma no lado algébrico
+        // 2. Compute the algebraic side square root gamma
         cpp_int Y = 1;
 
         // ...
@@ -423,25 +406,21 @@ No mundo do corpo algébrico $\mathbb{Z}[\alpha]$, dado que a unicidade da fator
 
 Deste modo, surge uma imensa barreira provinda da teoria algébrica dos números, as chamadas "Obstrução do grupo de classes de ideais" e a "Obstrução do grupo das unidades".
 No GNFS, usamos a mágica do **"Caracter Quadrático (Quadratic Characters)"** para quebrar essa parede.
-Inserimos sorrateiramente várias colunas de símbolos residuais quadráticos (símbolos de [Legendre](https://kenji.blog/pt/p/legendre/)) na matriz da Fase 4 para uma dezena de números ideais primos, de forma que a chance de as obstruções sumirem aumente brutalmente, e que assim, garantam finalmente "o autêntico quadrado de um elemento $\gamma^2$".
+Informações de caracteres ajudam a escolher dependências adequadas para a etapa de raiz quadrada, mas não garantem sucesso; pode ser necessário tentar várias dependências.
 
-Em seguida, calcula-se o $\gamma$ (raiz quadrada algébrica) usando algoritmos complexos, como o método de Montgomery.
+A raiz quadrada algébrica é uma etapa separada e não trivial, calculada com algoritmos especializados.
 
-Por último, fazemos a raiz algébrica $\gamma$ sofrer um "warp" para o mundo verdadeiro usando o mapa de homomorfismo de anéis $\phi$ (substituindo $x$ por $m$) para encontrar $Y$.
-Quando colocamos o $V$ do lado racional para ser o $X$, a equação absoluta cobiçada está finalmente perfeita.
+Em seguida, o homomorfismo que envia $\alpha$ para $m$ produz um valor módulo $N$. Junto com a raiz do lado racional, ele fornece uma candidata à congruência de quadrados.
 
 **$$X^2 \equiv Y^2 \pmod N$$** 
 
-O restante é somente resolver o $\gcd(X-Y, N)$. Em milissegundos o processo acaba e exibe o fator não trivial impresso na tela. Nesse instante, a criptografia impenetrável [RSA](https://kenji.blog/pt/p/modern-cryptography-public-key-hash-signature/) é inteiramente derrubada.
+A implementação calcula então $\gcd(X-Y,N)$. O resultado pode ser trivial, e nesse caso outra dependência é tentada. Fatorar um módulo RSA específico pode comprometer a chave correspondente, mas não significa que o RSA em geral foi quebrado. O código aqui não executa essas etapas.
 
 ---
 
 ## Conclusão
 
-O GNFS não é só uma técnica de programação.
-Trata-se de forçar as "profundezas da matemática pura" como álgebra abstrata, teoria dos anéis e os grupos de classe ideal através do poder colossal da "engenharia extrema", como arquitetura de computadores distribuída em supercomputadores, além de otimizações de cache; um pilar glorioso da mente humana.
+O GNFS combina teoria algébrica dos números com engenharia computacional de grande escala. Uma implementação de produção exige seleção de polinômios, crivagem em larga escala, filtragem, álgebra linear esparsa e algoritmos de raiz quadrada algébrica.
 
-Por trás de transações por cartão de crédito ou simples chats do dia-a-dia, encontra-se esta astronômica barreira defensiva construída através do poderio e batalha da matemática.
-
-Espero que compreendam que, na retaguarda dos fortes algoritmos criptográficos, existe um "romance dos computadores com a matemática" oculto neste simples framework em C++.
+Esta estrutura didática ilustra as etapas e o fluxo de dados do GNFS, mas não é uma implementação de produção e não fatora a entrada de exemplo.
 

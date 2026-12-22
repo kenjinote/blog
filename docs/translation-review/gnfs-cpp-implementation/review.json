@@ -1,0 +1,459 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/gnfs-cpp-implementation/index.en.md": {
+      "source": "post/gnfs-cpp-implementation/index.md",
+      "sourceHash": "2c278244949434098c3b2bde7edd7952a0a7d6453754584c462103bfbaacd62b",
+      "translationHash": "8489202e0aa8aaf9f70666712c14ad94fb65954f330afc63ea2a863a9c5ed32e",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete English article against the Japanese source across all 7 numbered stages and the conclusion. Corrected the framing of GNFS as integer factorization (not general cryptanalysis), the claim of a complete implementation, and explanations of polynomial selection, special-q sieving, filtering, sparse linear algebra, algebraic square roots, and RSA compromise. The code is explicitly identified as a teaching skeleton that does not factor its sample input."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked GNFS, rational/algebraic sides, polynomial root modulo N, smooth relations, factor bases, singleton purging, structured merging/fill-in, GF(2) dependencies, ideal squares, character information, and algebraic square roots. Removed unrelated links embedded in headings and corrected the broken Euclidean-word link."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared and checked the congruence-of-squares and gcd implication, the f(m)=N and g(m)=0 construction, the rational and algebraic norm descriptions, parity-matrix purpose, dependency conditions, and the distinction between an ideal square and a square of a field element. Checked that retries may be required when a gcd is trivial."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically inspected the listing and its five mocked GNFS stages. The six fenced C++ blocks match the Japanese non-comment code and expressions; comments and display strings are localized. Confirmed the relation is fabricated, filtering is a no-op, the nullspace is dummy data, and both roots are placeholders. No code was executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Opened the English internal RSA/modern-cryptography and Legendre targets. Removed the unrelated IaC and cryptocurrency links from headings and the misplaced Euclidean algorithm link. Consulted the CADO-NFS repository and a published GNFS overview to check stage terminology."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the English GNFS article with the Japanese source. Corrected its misleading implementation claims and technical overstatements in both source and English. Exact source and translation revisions are identified by hashes above.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native English-speaking number-theory editor has not signed off.",
+        "The C++ listing was checked statically, not compiled or run; it remains a teaching skeleton and not a GNFS implementation.",
+        "No browser visual, screen-reader, or accessibility review was performed.",
+        "All 12 language versions were included in this article-level comparison; production publication and post-publication verification remain pending."
+      ]
+    },
+    "post/gnfs-cpp-implementation/index.de.md": {
+      "source": "post/gnfs-cpp-implementation/index.md",
+      "sourceHash": "2c278244949434098c3b2bde7edd7952a0a7d6453754584c462103bfbaacd62b",
+      "translationHash": "a250383ccd9f3729cd6f9dba747a68cc08fb4dd5bcc7741dfea1afcaf73461be",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete German article against the Japanese source across all 7 numbered stages and conclusion. Corrected claims that GNFS is the strongest general cryptanalysis algorithm or that the listing is a complete implementation. Clarified the teaching-skeleton limits and corrected polynomial selection, special-q sieving, filtering, sparse linear algebra, algebraic square-root, and RSA-impact explanations."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked GNFS, rationale/algebraic sides, root modulo N, smooth relations, factor bases, singleton purge, structured merging and fill-in, GF(2) dependencies, ideal squares, character information, and algebraic square roots. Removed unrelated pipeline links and repaired the split Euclidean-algorithm link."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the congruence-of-squares/gcd argument, f(m)=N and g(m)=0, shared root modulo N, relation norms, parity dependencies, distinction between an ideal square and element square, and need to try additional dependencies when the gcd is trivial."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically reviewed all 6 fenced C++ blocks. Non-comment executable statements and mathematical expressions match the Japanese source; comments and displayed strings identify omitted/mock stages. Confirmed factor-base generation is omitted, sieving returns a mock relation, filtering is a no-op, linear algebra returns dummy data, and roots are placeholders. Code was not compiled or executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the German article for inline link targets after removing the irrelevant IaC pipeline and split Euclidean links; no inline links remain. Reviewed the CADO-NFS repository and published GNFS overview for terminology and stage descriptions."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the German GNFS article with the Japanese source. Corrected misleading implementation claims and technical overstatements. Exact revisions are identified by the source and translation hashes above.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native German-speaking number-theory editor has not signed off.",
+        "The C++ listing was checked statically and not compiled or run; it remains an illustrative skeleton, not a GNFS implementation.",
+        "No browser visual, screen-reader, or accessibility review was performed.",
+        "All 12 language versions were included in this article-level comparison; production publication and post-publication verification remain pending."
+      ]
+    },
+    "post/gnfs-cpp-implementation/index.es.md": {
+      "source": "post/gnfs-cpp-implementation/index.md",
+      "sourceHash": "2c278244949434098c3b2bde7edd7952a0a7d6453754584c462103bfbaacd62b",
+      "translationHash": "84c65f073f82c2bb113151eb19a2446a5bf3e47bc8a5715275a343db814bf806",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete Spanish article against the Japanese source across all 7 numbered stages and conclusion. Corrected claims that GNFS is the strongest general cryptanalysis algorithm or that the listing is a working implementation. Clarified that the code does not factor its example and corrected explanations of polynomial selection, special-q sieving, filtering, sparse linear algebra, square roots, and RSA impact."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked GNFS, lado racional/algebraico, raíz módulo N, relaciones lisas, bases de factores, purga de singletons, combinación estructurada/fill-in, dependencias sobre GF(2), cuadrados de ideales, información de caracteres, and raíces algebraicas."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared and checked the square-congruence/gcd implication, f(m)=N and g(m)=0, shared root modulo N, norm expressions, parity dependencies, distinction between an ideal square and an element square, and need to try other dependencies when the gcd is trivial."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically reviewed all 6 C++ blocks. Non-comment executable statements and mathematical expressions match the Japanese source. Confirmed factor-base generation is omitted, sieving returns a fabricated relation, filtering is a no-op, linear algebra returns dummy data, and roots are placeholders. Code was not compiled or run."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the Spanish article for inline links after removing the split Euclidean link and references embedded in misleading RSA/Legendre claims; no inline links remain. Consulted the CADO-NFS repository and a published GNFS overview for technical terminology and stage descriptions."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the Spanish GNFS article against the Japanese source. Corrected misleading claims and clarified the code skeleton limitations. Exact revisions are identified by the hashes above.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native Spanish-speaking number-theory editor has not signed off.",
+        "The C++ listing was checked statically and not compiled or executed; it remains a teaching skeleton, not a GNFS implementation.",
+        "No browser visual, screen-reader, or accessibility review was performed.",
+        "All 12 language versions were included in this article-level comparison; production publication and post-publication verification remain pending."
+      ]
+    },
+    "post/gnfs-cpp-implementation/index.fr.md": {
+      "source": "post/gnfs-cpp-implementation/index.md",
+      "sourceHash": "2c278244949434098c3b2bde7edd7952a0a7d6453754584c462103bfbaacd62b",
+      "translationHash": "9697095deae05387f35a906cd78682f57bec5a7f343f3fa16599ea71df938aec",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the full French article against the corrected Japanese source, including introduction, all five stages and conclusion. Removed claims that the sample is a working GNFS/RSA-breaking implementation and corrected descriptions of relation collection, filtering, linear algebra, square-root processing and RSA impact."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked GNFS, rational and algebraic sides, polynomial roots modulo N, smooth relations, factor bases, singleton purge, structured merge, GF(2), ideal squares, character conditions and algebraic square roots. Corrected headings and descriptions that called the example a complete implementation or decryption algorithm."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the congruence-of-squares and gcd implication, f(m)=N and g(m)=0, the norm expression, parity dependencies, and distinction between a square ideal and square element. Clarified that a candidate gcd may be trivial and another dependency may be needed."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically reviewed all six C++ blocks. They now match the reviewed English listing and the Japanese source in executable statements and expressions. The factor-base generation is omitted, sieve returns a fabricated relation, filtering is a no-op, linear algebra returns dummy data, and roots are placeholders. Code was not compiled or run; comments and output strings remain in English."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the two remaining French internal links (RSA overview and Legendre article) and removed the misplaced Euclidean link. Checked the corrected local destinations via existing site structure."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the French GNFS article with the Japanese source. Corrected misleading implementation claims and technical overstatements. Exact revisions are identified by source and translation hashes.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native French-speaking number-theory editor has not signed off.",
+        "The C++ listing was checked statically, not compiled or run; it remains a teaching skeleton and cannot factor its sample input.",
+        "Code comments and display strings remain in English, which is a localization limitation.",
+        "No browser visual, screen-reader or accessibility review was performed.",
+        "All 12 language versions were included in this article-level comparison; production publication and post-publication verification remain pending."
+      ]
+    },
+    "post/gnfs-cpp-implementation/index.ru.md": {
+      "source": "post/gnfs-cpp-implementation/index.md",
+      "sourceHash": "2c278244949434098c3b2bde7edd7952a0a7d6453754584c462103bfbaacd62b",
+      "translationHash": "fdcfbb3f40c303ae0485a6d5dab641219f4199d3b677e8d41ecca07d80563956",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the full Russian article against the corrected Japanese source, including the introduction, all five stages and conclusion. Reframed GNFS as integer factorization and stated that the sample is a teaching skeleton with mocked stages, not an RSA-breaking implementation."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked GNFS, polynomial selection, rational and algebraic sides, smooth relations, factor bases, singleton purge, structured merge, GF(2), ideal squares, character information and algebraic square roots. Corrected misleading headings, algorithm names and claim of a complete implementation."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared congruence-of-squares and gcd reasoning, f(m)=N and g(m)=0, factor-base relations, parity dependencies, and distinction between an ideal square and an element square. Clarified that the gcd may be trivial and another dependency may be needed."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically reviewed all six C++ blocks. They now match the reviewed English listing and Japanese source in executable statements and expressions. Confirmed factor-base generation is omitted, sieving returns a fabricated relation, filtering is a no-op, linear algebra returns dummy data and roots are placeholders. Code was not compiled or run; comments and output strings remain in English."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the remaining Russian RSA overview link and removed the brokenly joined Euclidean link. The article no longer claims that this sample breaks RSA."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the Russian GNFS article with the Japanese source. Corrected misleading implementation claims and technical overstatements; exact revisions are identified by hashes.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native Russian-speaking number-theory editor has not signed off.",
+        "The C++ listing was checked statically, not compiled or run; it remains a teaching skeleton and cannot factor its sample input.",
+        "Code comments and display strings remain in English, which is a localization limitation.",
+        "No browser visual, screen-reader or accessibility review was performed.",
+        "All 12 language versions were included in this article-level comparison; production publication and post-publication verification remain pending."
+      ]
+    },
+    "post/gnfs-cpp-implementation/index.zh-cn.md": {
+      "source": "post/gnfs-cpp-implementation/index.md",
+      "sourceHash": "2c278244949434098c3b2bde7edd7952a0a7d6453754584c462103bfbaacd62b",
+      "translationHash": "e6612cf34dae3d7c1828cd96699714e985c7503b1d7ac344b56d686c94fb477b",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the full Simplified Chinese article against the corrected Japanese source, including introduction, five stages and conclusion. Corrected the portrayal of GNFS and the teaching code, and stated clearly that the example does not factor its input or break RSA."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked GNFS, polynomial selection, number fields, smooth relations, special-q lattice sieving, singleton columns, structured merge, GF(2), ideal squares, character information and algebraic square roots; corrected overclaims and inaccurate stage labels."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the square-congruence/gcd implication, shared-root polynomial construction, norms, parity dependencies and ideal-square versus element-square distinction. Clarified that trivial gcds can require trying another dependency."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically reviewed all six C++ blocks. Executable statements and expressions now match the reviewed English listing and Japanese source. The factor-base generation is omitted, sieve returns a dummy relation, filtering is a no-op, linear algebra returns dummy data and roots are placeholders. Not compiled or run; code comments and output strings remain in English."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the remaining Simplified Chinese internal RSA article link and removed the misplaced Euclidean link. No other translated link claims remain in the corrected explanation."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the Simplified Chinese GNFS article with the Japanese source. Corrected misleading implementation claims and technical overstatements; source and translation revisions are identified by hashes.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native Simplified Chinese number-theory editor has not signed off.",
+        "C++ was checked statically, not compiled or run; it remains a teaching skeleton and cannot factor its example input.",
+        "Code comments and output strings remain in English, a localization limitation.",
+        "No browser visual, screen-reader or accessibility review was performed.",
+        "All 12 language versions were included in this article-level comparison; production publication and post-publication verification remain pending."
+      ]
+    },
+    "post/gnfs-cpp-implementation/index.zh-tw.md": {
+      "source": "post/gnfs-cpp-implementation/index.md",
+      "sourceHash": "2c278244949434098c3b2bde7edd7952a0a7d6453754584c462103bfbaacd62b",
+      "translationHash": "0df190e87bb3d3ae5edeb6708e6c80ee8bfb26e074516b4d2a90c62c99d6ef6c",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the full Traditional Chinese article against the corrected Japanese source, including introduction, all five GNFS stages and conclusion. The article was localized from the corrected Simplified Chinese version with Traditional Chinese conventions, then checked for meaning and locale links."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked GNFS, polynomial selection, number fields, smooth relations, special-q lattice sieving, singleton columns, structured merge, GF(2), ideal squares, character information and algebraic square roots. Corrected misleading algorithm labels and claims that code breaks RSA."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared square-congruence/gcd reasoning, shared-root polynomial construction, norms, parity dependencies and the distinction between an ideal square and element square. Clarified that a candidate gcd can be trivial."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically reviewed all six C++ blocks. Executable statements and expressions match the reviewed English listing and Japanese source. Sieve, filtering, linear algebra and square-root stages are explicitly placeholders; the code was not compiled or run. Comments and output strings remain in English."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Adjusted the internal RSA article link to the Traditional Chinese locale and checked that no Simplified Chinese locale path remains in this article."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the Traditional Chinese GNFS article with the Japanese source. The corrected Simplified Chinese text was converted with Taiwan Traditional Chinese conventions and then reviewed for content and internal locale links.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native Traditional Chinese number-theory editor has not signed off.",
+        "The C++ listing was checked statically, not compiled or run; it remains a teaching skeleton and cannot factor its example input.",
+        "Code comments and output strings remain in English, a localization limitation.",
+        "No browser visual, screen-reader or accessibility review was performed.",
+        "All 12 language versions were included in this article-level comparison; production publication and post-publication verification remain pending."
+      ]
+    },
+    "post/gnfs-cpp-implementation/index.ar.md": {
+      "source": "post/gnfs-cpp-implementation/index.md",
+      "sourceHash": "2c278244949434098c3b2bde7edd7952a0a7d6453754584c462103bfbaacd62b",
+      "translationHash": "0dceb1c2f00f9db570d836b45c95d3690ee2ee3744175b73804f07d6284210fd",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete Arabic article against the corrected Japanese source, including the introduction, five GNFS stages and conclusion. Corrected the framing of GNFS and made clear that this listing is a teaching skeleton with mock stages, not a working RSA-breaking implementation."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked GNFS, polynomial selection, number fields, smooth relations, factor bases, special-q sieving, singleton columns, structured merging, GF(2), ideal squares, character information and algebraic square roots. Corrected stage labels and removed incorrect cache and algorithm claims."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared square-congruence and gcd reasoning, polynomial root construction, relation norms, parity dependencies, and ideal-square versus element-square distinction. Clarified that a candidate gcd can be trivial and another dependency may be tried."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically reviewed all six C++ blocks. Executable statements and expressions match the reviewed English listing and Japanese source. Factor-base generation is omitted, sieving returns a fabricated relation, filtering is a no-op, linear algebra returns dummy data and roots are placeholders. Not compiled or run; comments and output strings remain English."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the remaining Arabic RSA and Legendre internal article links and removed the misplaced Euclidean link. The RSA explanation now distinguishes compromise of one modulus from a universal break."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the Arabic GNFS article with the Japanese source. Corrected misleading implementation claims and technical overstatements; exact file revisions are identified by hashes.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native Arabic-speaking number-theory editor has not signed off.",
+        "The C++ code was checked statically, not compiled or run; it remains a teaching skeleton and cannot factor the example input.",
+        "C++ comments and output strings remain in English, a localization limitation.",
+        "No browser visual, screen-reader or accessibility review was performed.",
+        "All 12 language versions were included in this article-level comparison; production publication and post-publication verification remain pending."
+      ]
+    },
+    "post/gnfs-cpp-implementation/index.hi.md": {
+      "source": "post/gnfs-cpp-implementation/index.md",
+      "sourceHash": "2c278244949434098c3b2bde7edd7952a0a7d6453754584c462103bfbaacd62b",
+      "translationHash": "435e82894d7b92fff457d3c4bb1f9f6dc2e92d5535b81386cfbc67a8c6c599aa",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete Hindi article against the corrected Japanese source, including introduction, five stages and conclusion. Corrected the claim of a working GNFS/RSA-breaking implementation and described the mocked stages explicitly."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked GNFS, polynomial selection, number fields, smooth relations, factor bases, special-q lattice sieving, singleton columns, structured merging, GF(2), ideal squares, character information and algebraic square roots. Removed unsupported superlatives and cache assertions."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared square-congruence and gcd reasoning, shared-root polynomial construction, norm expressions, parity dependencies and the distinction between an ideal square and an element square. Clarified that gcd may be trivial."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically reviewed all six C++ blocks. Executable statements and expressions match the reviewed English listing and Japanese source. The factor-base generation is omitted, sieve returns a mock relation, filtering does nothing, linear algebra returns dummy data and roots are placeholders. Not compiled or run; comments and output strings remain English."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the Hindi internal RSA overview link and removed the unrelated Euclidean link. The corrected article no longer claims that GNFS universally breaks RSA."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the Hindi GNFS article with the Japanese source. Corrected misleading implementation claims and technical overstatements; exact revisions are identified by hashes.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native Hindi-speaking number-theory editor has not signed off.",
+        "The C++ listing was checked statically, not compiled or run; it remains a teaching skeleton and cannot factor the sample input.",
+        "Code comments and output strings remain in English, a localization limitation.",
+        "No browser visual, screen-reader or accessibility review was performed.",
+        "All 12 language versions were included in this article-level comparison; production publication and post-publication verification remain pending."
+      ]
+    },
+    "post/gnfs-cpp-implementation/index.id.md": {
+      "source": "post/gnfs-cpp-implementation/index.md",
+      "sourceHash": "2c278244949434098c3b2bde7edd7952a0a7d6453754584c462103bfbaacd62b",
+      "translationHash": "b96f93b9776388afa8696d6bbc3260738260224069b8cd7a36a07bb72a1d34c0",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the full Indonesian article against the corrected Japanese source, including introduction, all five stages and conclusion. Corrected the portrayal of GNFS and the code, explicitly identifying mocked stages and clarifying that the sample does not factor its input or break RSA."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked GNFS, polynomial selection, number fields, smooth relations, factor bases, special-q sieving, singleton columns, structured merging, GF(2), ideal squares, character information and algebraic square roots. Removed unsupported cache and performance claims."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared square-congruence and gcd reasoning, polynomial construction, relation values, parity dependencies and the distinction between an ideal square and element square. Clarified that a candidate gcd can be trivial."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically reviewed all six C++ blocks. Executable statements and expressions match the reviewed English listing and Japanese source. Factor-base generation is omitted, sieve returns a fabricated relation, filtering is a no-op, linear algebra returns dummy data and roots are placeholders. Not compiled or run; comments and output strings remain English."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the remaining Indonesian RSA and Legendre internal links; removed the misplaced Euclidean link. The article now distinguishes compromise of a particular RSA key from a universal RSA break."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the Indonesian GNFS article with the Japanese source. Corrected misleading claims and technical overstatements; exact revisions are identified by hashes.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native Indonesian-speaking number-theory editor has not signed off.",
+        "The C++ listing was checked statically, not compiled or run; it remains a teaching skeleton and cannot factor the example input.",
+        "Code comments and output strings remain in English, a localization limitation.",
+        "No browser visual, screen-reader or accessibility review was performed.",
+        "All 12 language versions were included in this article-level comparison; production publication and post-publication verification remain pending."
+      ]
+    },
+    "post/gnfs-cpp-implementation/index.ko.md": {
+      "source": "post/gnfs-cpp-implementation/index.md",
+      "sourceHash": "2c278244949434098c3b2bde7edd7952a0a7d6453754584c462103bfbaacd62b",
+      "translationHash": "79c843795ff32736862fad75b07dbc27451312641a47d2135cb2f3f014fbf56c",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the full Korean article against the corrected Japanese source, including introduction, all five stages and conclusion. Corrected the working-implementation framing and explained that the sample code uses placeholders and cannot factor its input or break RSA."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked GNFS, polynomial selection, number fields, smooth relations, factor bases, special-q lattice sieving, singleton columns, structured merging, GF(2), ideal squares, character information and algebraic square roots. Corrected algorithm and stage claims."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared square-congruence and gcd reasoning, polynomial construction and shared root, relation values, parity dependencies and ideal-square versus element-square distinction. Clarified that gcd may be trivial."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically reviewed all six C++ blocks. Executable statements and expressions match the reviewed English listing and Japanese source. Factor-base generation is omitted, sieve returns a mock relation, filtering is a no-op, linear algebra returns dummy data and roots are placeholders. Not compiled or run; comments/output strings remain English."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the Korean RSA overview link and removed the misplaced Euclidean link. Corrected the description of the code so it no longer claims to break RSA."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the Korean GNFS article with the Japanese source. Corrected misleading implementation claims and technical overstatements; exact revisions are identified by hashes.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native Korean-speaking number-theory editor has not signed off.",
+        "The C++ listing was checked statically, not compiled or run; it remains a teaching skeleton and cannot factor the example input.",
+        "Code comments and output strings remain in English, a localization limitation.",
+        "No browser visual, screen-reader or accessibility review was performed.",
+        "All 12 language versions were included in this article-level comparison; production publication and post-publication verification remain pending."
+      ]
+    },
+    "post/gnfs-cpp-implementation/index.pt.md": {
+      "source": "post/gnfs-cpp-implementation/index.md",
+      "sourceHash": "2c278244949434098c3b2bde7edd7952a0a7d6453754584c462103bfbaacd62b",
+      "translationHash": "fda485ab847b2603faba964fcfcc8f6854801c2860d815f69a9dbd075457a297",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete Portuguese article against the corrected Japanese source, including introduction, five stages and conclusion. Reframed the code as a teaching skeleton with mock stages, not a working GNFS/RSA-breaking implementation."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked GNFS, polynomial selection, number fields, smooth relations, factor bases, special-q lattice sieving, singleton columns, structured merging, GF(2), ideal squares, character information and algebraic square roots. Corrected overclaims about polynomial selection, cache fit and solver methods."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared square-congruence and gcd reasoning, shared-root polynomial construction, relation values, parity dependencies and ideal-square versus element-square distinction. Clarified that a gcd may be trivial and another dependency may be tried."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically reviewed all six C++ blocks. Executable statements and expressions match the reviewed English listing and Japanese source. Factor-base generation is omitted, sieve returns a fabricated relation, filtering is a no-op, linear algebra returns dummy data and roots are placeholders. Not compiled or run; comments and output strings remain English."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the Portuguese RSA overview and Legendre internal links and removed the misplaced Euclidean link. Corrected text to distinguish compromise of one RSA modulus from a universal break."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the Portuguese GNFS article with the Japanese source. Corrected misleading implementation claims and technical overstatements; exact revisions are identified by hashes.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native Portuguese-speaking number-theory editor has not signed off.",
+        "The C++ listing was checked statically, not compiled or run; it remains a teaching skeleton and cannot factor the sample input.",
+        "Code comments and output strings remain in English, a localization limitation.",
+        "No browser visual, screen-reader or accessibility review was performed.",
+        "Production publication and post-publication verification remain pending.",
+        "All 12 language versions were included in this article-level comparison; production publication and post-publication verification remain pending."
+      ]
+    }
+  }
+}

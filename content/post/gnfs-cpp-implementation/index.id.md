@@ -1,30 +1,29 @@
 ---
-title: 'Implementasi General Number Field Sieve (GNFS) di C++ | Mekanisme Algoritme Pemecahan Sandi RSA'
-date: "2026-09-24T19:44:38+09:00"
+title: 'Mengenal General Number Field Sieve (GNFS) | Kerangka Pembelajaran C++'
 slug: "gnfs-cpp-implementation"
 date: 2026-09-05T13:04:59+09:00
 tags: ["GNFS", "C++", "RSA", "Matematika", "Kriptografi"]
 draft: false
 image: "eyecatch.jpg"
 categories: ["math-cryptography-quantum"]
-description: 'Penjelasan menyeluruh mengenai mekanisme ''General Number Field Sieve (GNFS)'', algoritme faktorisasi prima yang digunakan untuk memecahkan sandi RSA, beserta kode implementasi C++. Konten wajib bagi pecinta pemrograman yang mendalami logika komputasi menggunakan library Boost dan teori bilangan aljabar.'
+description: 'Pengantar tahap-tahap GNFS melalui kerangka pembelajaran C++. Sejumlah tahap inti masih berupa placeholder; kode ini tidak memfaktorkan masukan contoh atau membobol RSA.'
 ---
 
-# [Bedah Lengkap] Memahami Algoritma Kriptanalisis Terkuat "GNFS" dengan Mengimplementasikannya di C++
+# Mengenal GNFS: kerangka pembelajaran C++
 
-"Kriptografi [RSA](https://kenji.blog/id/p/modern-cryptography-public-key-hash-signature/)" mendukung dasar dari internet modern. Kekuatannya bergantung pada keyakinan matematis bahwa "memfaktorkan bilangan komposit yang sangat besar menjadi faktor prima secara praktis tidak mungkin dilakukan oleh komputer saat ini".
+Keamanan [RSA](https://kenji.blog/id/p/modern-cryptography-public-key-hash-signature/) sebagian bergantung pada sulitnya memfaktorkan bilangan komposit besar yang menjadi modulus publiknya.
 
-Namun, umat manusia tidak pernah menyerah. Saat ini, terdapat ** algoritma terkuat dan paling canggih buatan manusia ** untuk faktorisasi prima besar pada komputer klasik (komputer biasa, bukan komputer kuantum). Ini disebut ** "General Number Field Sieve (GNFS)" **.
+Pada komputer klasik, GNFS merupakan salah satu algoritme terdepan untuk memfaktorkan bilangan bulat besar yang umum. GNFS menangani faktorisasi bilangan bulat, bukan kriptanalisis serbaguna.
 
-Dalam artikel ini, kami akan merilis secara lengkap kode implementasi C++ (menggunakan integer presisi ganda `boost::multiprecision` dari pustaka Boost) yang memodelkan secara ketat logika komputasi canggih dari GNFS ini. Kami juga akan menjelaskan secara mendalam tentang "teori bilangan aljabar" di baliknya.
+Artikel ini menjelaskan tahap-tahap utama GNFS dan menyertakan kerangka pembelajaran C++ dengan `boost::multiprecision`. Ini bukan implementasi GNFS yang berfungsi: pembuatan factor base dihilangkan, sieve mengembalikan relasi palsu, filtering tidak melakukan apa pun, linear algebra mengembalikan data dummy, dan tahap akar kuadrat memakai placeholder. Kode ini tidak memfaktorkan masukan contoh atau membobol RSA.
 
-Silakan nikmati misteri matematika dan kekuatan ilmu komputer yang menaklukkannya bersama dengan kode sumbernya.
+Gunakan kode ini untuk memahami susunan tahap GNFS, bukan sebagai program faktorisasi.
 
 ---
 
-## 1. Kerangka Logika Canggih GNFS (Kode Sumber Lengkap)
+## 1. Gambaran pipeline GNFS (kerangka kode pembelajaran)
 
-Pertama, mari kita lihat gambaran keseluruhan implementasi GNFS C++ yang akan kita bahas kali ini. Sistem Number Field Sieve yang sebenarnya (seperti CADO-NFS) adalah sistem terdistribusi raksasa dengan ratusan ribu baris kode. Namun, kode ini dirancang dengan mengekstrak ** "5 alur (fase) esensial" ** yang membentuk GNFS menjadi kelas-kelas, memodelkannya dalam konfigurasi minimal tanpa kehilangan makna matematisnya.
+Kode berikut menunjukkan lima tahap besar GNFS sebagai kelas C++. Algoritme yang melakukan perhitungan sebenarnya dihilangkan; komentar dan bagian setelahnya menjelaskan pekerjaan yang dilakukan implementasi sungguhan.
 
 ```cpp
 #include <iostream>
@@ -35,14 +34,13 @@ Pertama, mari kita lihat gambaran keseluruhan implementasi GNFS C++ yang akan ki
 #include <chrono>
 #include <boost/multiprecision/cpp_int.hpp>
 
-// Menggunakan integer presisi ganda Boost.Multiprecision
+// Using Boost.Multiprecision for multiple-precision integers
 using namespace boost::multiprecision;
 
 // ============================================================================
-// [SOTA GNFS] General Number Field Sieve Kerangka Logika Tercanggih
+// [GNFS teaching skeleton] High-level pipeline layout; not a factoring implementation
 // 
-// Kode ini secara ketat memodelkan 5 alur dari GNFS canggih
-// yang digunakan dalam CADO-NFS dll., sebagai desain kelas C++ (Boost).
+// Core GNFS algorithms are omitted or replaced with placeholders in this example.
 // ============================================================================
 
 struct Relation {
@@ -53,25 +51,25 @@ struct Relation {
 };
 
 // ============================================================================
-// Fase 1: Pemilihan Polinomial (Algoritma KleinJung)
+// Phase 1: Illustrative base-m polynomial construction (not production selection)
 // ============================================================================
 class PolynomialSelector {
 public:
     int degree;
-    std::vector<cpp_int> f; // Polinomial sisi aljabar f(x)
-    std::vector<cpp_int> g; // Polinomial sisi rasional g(x) = x - m
+    std::vector<cpp_int> f; // Algebraic side polynomial f(x)
+    std::vector<cpp_int> g; // Rational side polynomial g(x) = x - m
     cpp_int m;
 
     PolynomialSelector(int d) : degree(d) {}
 
-    // Pembuatan polinomial awal berdasarkan ekspansi basis-m (pada kenyataannya menggunakan reduksi basis kisi LLL yang lebih canggih)
+    // A simple base-m expansion; production polynomial selection uses much more.
     void select(const cpp_int& N) {
-        std::cout << "[Fase 1] Pemilihan Polinomial (Derajat " << degree << ") dimulai..." << std::endl;
-        // Ekspansi basis-m sederhana (derajat d)
+        std::cout << "[Phase 1] Polynomial Selection (Degree " << degree << ") starting..." << std::endl;
+        // Simple base-m expansion (degree d)
         // m = N^(1/d)
         cpp_int N_copy = N;
         m = 1;
-        // Perkiraan m yang sederhana (perkiraan tanpa menggunakan fungsi Boost)
+        // Simple approximation of m (approximation without using Boost functions)
         cpp_int low = 1, high = N;
         while (low <= high) {
             cpp_int mid = low + (high - low) / 2;
@@ -95,15 +93,14 @@ public:
         for(int i = degree; i >= 0; --i) {
             std::cout << f[i] << "x^" << i << (i > 0 ? " + " : "");
         }
-        std::cout << "\n[Fase 1] Selesai." << std::endl;
+        std::cout << "\n[Phase 1] Complete." << std::endl;
     }
 };
 
 // ============================================================================
-// Fase 2: Lattice Sieving (Penyaringan Kisi)
+// Phase 2: Lattice Sieving
 // ============================================================================
-// GNFS modern tidak menggunakan Line Sieve (Penyaringan Garis), tetapi
-// menggunakan Special-q Lattice Sieving oleh Franke-Kleinjung sebagai standar de facto.
+// Special-q lattice sieving is one widely used way to collect GNFS relations.
 class LatticeSieve {
     uint32_t rational_bound;
     uint32_t algebraic_bound;
@@ -114,143 +111,135 @@ public:
     LatticeSieve(uint32_t rb, uint32_t ab) : rational_bound(rb), algebraic_bound(ab) {}
 
     void generate_factor_bases() {
-        std::cout << "[Fase 2] Membuat Basis Faktor (Batas Rasional: " << rational_bound << ", Batas Aljabar: " << algebraic_bound << ")" << std::endl;
-        // (Dihilangkan) Pada kenyataannya, pembuatan bilangan prima dan pemfilteran dengan simbol Legendre dilakukan
+        std::cout << "[Phase 2] Factor-base generation omitted (bounds: " << rational_bound << ", " << algebraic_bound << ")" << std::endl;
+        // (Omitted) In reality, it generates primes and filters them using Legendre symbols, etc.
     }
 
     std::vector<Relation> sieve(const PolynomialSelector& poly) {
-        std::cout << "[Fase 2] Special-q Lattice Sieving aktif..." << std::endl;
+        std::cout << "[Phase 2] Special-q lattice sieving omitted; returning a mock relation..." << std::endl;
         std::vector<Relation> relations;
-        // Implementasi tiruan: Saringan kisi sebenarnya memindai ruang memori ratusan GB dalam blok
-        // (a, b) pasangan dipetakan ke kisi (a = i*q + j*...) untuk setiap prima khusus q,
-        // dan saringan yang memaksimalkan efisiensi cache dijalankan.
+        // Placeholder only: this does not perform lattice sieving or test relations.
         
-        // Menambahkan satu relasi tiruan untuk demo
+        // Add one dummy relation for demo
         Relation r; r.a = 17; r.b = 3; 
         r.rational_primes = {2, 5}; 
         r.algebraic_primes = {3, 7};
         relations.push_back(r);
         
-        std::cout << "[Fase 2] Ditemukan " << relations.size() << " relasi." << std::endl;
+        std::cout << "[Phase 2] Returned " << relations.size() << " mock relation." << std::endl;
         return relations;
     }
 };
 
 // ============================================================================
-// Fase 3: Filtering (Pembersihan Singleton dan Penggabungan Clique)
+// Phase 3: Filtering (singleton purge and structured merge)
 // ============================================================================
 class Filter {
 public:
     void reduce_matrix(std::vector<Relation>& relations) {
-        std::cout << "[Fase 3] Menyaring Relasi..." << std::endl;
-        // 1. Penghapusan singleton (menghapus relasi dengan prima yang muncul hanya sekali)
-        // 2. Penggabungan clique (menggabungkan relasi untuk mengubah matriks jarang menjadi padat)
-        // Pada kenyataannya, algoritma seperti Union-Find digunakan untuk mengompres matriks ratusan juta baris menjadi beberapa juta baris.
-        std::cout << "[Fase 3] Ukuran matriks dikurangi secara optimal." << std::endl;
+        std::cout << "[Phase 3] Filtering Relations..." << std::endl;
+        // Placeholder only: no singleton purge or relation merge is performed.
+        std::cout << "[Phase 3] Filtering placeholder; matrix unchanged." << std::endl;
     }
 };
 
 // ============================================================================
-// Fase 4: Aljabar Linier di atas GF(2) (Metode Block Wiedemann)
+// Phase 4: Linear Algebra over GF(2) (Block Wiedemann method)
 // ============================================================================
 class LinearAlgebraGF2 {
 public:
-    // Dalam lingkungan superkomputer modern, daripada metode Block Lanczos,
-    // metode Block Wiedemann (Implementasi Coppersmith) yang cocok untuk komputasi terdistribusi digunakan sebagai teknologi mutakhir.
+    // Block Wiedemann is one sparse solver used by modern GNFS implementations.
     std::vector<std::vector<int>> solve_nullspace(const std::vector<Relation>& relations) {
-        std::cout << "[Fase 4] Algoritma Block Wiedemann di atas GF(2) dimulai..." << std::endl;
-        // Mengulangi operasi produk antara matriks jarang (sparse) dan vektor,
-        // menemukan beberapa vektor solusi (kernel) yang memenuhi M * x = 0 mod 2.
+        std::cout << "[Phase 4] Block Wiedemann algorithm over GF(2) starting..." << std::endl;
+        // Placeholder only: no matrix is built and no kernel is computed.
         
-        std::vector<std::vector<int>> dependencies; // Daftar dependensi
-        // Data tiruan
+        std::vector<std::vector<int>> dependencies; // List of dependencies
+        // Dummy data
         dependencies.push_back({0}); 
         
-        std::cout << "[Fase 4] Ditemukan " << dependencies.size() << " dependensi linier (kuadrat sempurna)." << std::endl;
+        std::cout << "[Phase 4] Returned " << dependencies.size() << " placeholder dependency entries." << std::endl;
         return dependencies;
     }
 };
 
 // ============================================================================
-// Fase 5: Akar Kuadrat Aljabar (Algebraic Square Root)
+// Phase 5: Algebraic Square Root
 // ============================================================================
 class AlgebraicSquareRoot {
 public:
     void compute_and_factor(const std::vector<Relation>& relations, const std::vector<int>& dep, const cpp_int& N) {
-        std::cout << "[Fase 5] Komputasi Akar Kuadrat Aljabar..." << std::endl;
+        std::cout << "[Phase 5] Algebraic Square Root computation..." << std::endl;
         
-        // 1. Komputasi akar kuadrat V dari sisi rasional (operasi bilangan bulat sederhana)
+        // Placeholder values only; neither square root is computed.
+        // 1. Rational-side square root V
         cpp_int V = 1; 
         // V = sqrt( prod(a - bm) ) mod N
         
-        // 2. Komputasi akar kuadrat gamma dari sisi aljabar (Metode Montgomery, dll.)
-        // Menemukan elemen gamma dari field aljabar besar O_K dan memetakannya ke dunia nyata dengan homomorfisme phi
+        // 2. Algebraic-side square root gamma
+        // Placeholder only: no algebraic square root or homomorphism is computed.
         // Y = phi(gamma) mod N
         cpp_int Y = 1;
 
-        // Diasumsikan bahwa barisan Karakter Kuadrat (Quadratic Characters) telah ditambahkan di Fase 2 dan 4 
-        // untuk menghindari hambatan (Obstruction) dari grup kelas ideal dan grup unit.
-
-        std::cout << "          -> Peta homomorfisme phi diterapkan." << std::endl;
-        std::cout << "[Fase 5] Menghitung FPB(V - Y, N)..." << std::endl;
+        std::cout << "          -> Placeholder values; homomorphism was not applied." << std::endl;
+        std::cout << "[Phase 5] Placeholder gcd step (using placeholder roots)..." << std::endl;
         
-        cpp_int factor = gcd(V - Y, N); // FPB(X-Y, N)
+        cpp_int factor = gcd(V - Y, N); // GCD(X-Y, N)
         
         if (factor > 1 && factor < N) {
             std::cout << "\n================================================================" << std::endl;
-            std::cout << "[SUKSES] Faktor non-trivial ditemukan: " << factor << std::endl;
-            std::cout << "          Faktor lain: " << N / factor << std::endl;
+            std::cout << "[SUCCESS] Non-trivial factor found: " << factor << std::endl;
+            std::cout << "          Other factor: " << N / factor << std::endl;
             std::cout << "================================================================" << std::endl;
         } else {
-            std::cout << "[GAGAL] Solusi trivial. Mencoba dependensi berikutnya..." << std::endl;
+            std::cout << "[FAILURE] Trivial solution. Trying next dependency..." << std::endl;
         }
     }
 };
 
 // ============================================================================
-// Alur Eksekusi Utama
+// Main Execution Pipeline
 // ============================================================================
 int main() {
     std::cout << "================================================================" << std::endl;
-    std::cout << "  [SOTA GNFS] Mesin General Number Field Sieve (Boost C++)     " << std::endl;
+    std::cout << "  [GNFS teaching skeleton] (Boost C++)                         " << std::endl;
     std::cout << "================================================================" << std::endl;
     
-    // Bilangan komposit raksasa N yang ingin difaktorkan, seperti RSA-270
+    // Example composite N; this skeleton does not attempt to factor it.
     cpp_int N("233108530344407544527637656910680524145619812480305449042948611968495918245135782867888369318577116418213919268572658314913060672626911354027609793166341626693946596196427744273886601876896313468704059066746903123910748277606548649151920812699309766587514735456594993207");
     
-    // Derajat polinomial (untuk lebih dari 130 digit, biasanya dipilih derajat 5 hingga 6)
+    // Degree of the polynomial (normally select degree 5-6 for numbers over 130 digits)
     int degree = 6; 
     
-    // Inisialisasi alur
+    // Initialize pipeline
     PolynomialSelector poly_select(degree);
-    LatticeSieve sieve(10000000, 20000000); // Batas sebenarnya adalah puluhan hingga ratusan juta
+    LatticeSieve sieve(10000000, 20000000); // Placeholder values; not tuned GNFS parameters
     Filter filter;
     LinearAlgebraGF2 linalg;
     AlgebraicSquareRoot sqrt_step;
 
     auto start_time = std::chrono::high_resolution_clock::now();
 
-    // 1. Pemilihan polinomial
+    // 1. Polynomial selection
     poly_select.select(N);
     
-    // 2. Proses penyaringan (sieve)
+    // 2. Sieving process
     sieve.generate_factor_bases();
     std::vector<Relation> relations = sieve.sieve(poly_select);
     
-    // 3. Penyaringan (kompresi matriks)
+    // 3. Filtering (matrix compression)
     filter.reduce_matrix(relations);
     
-    // 4. Aljabar linier (Pencarian ruang nol di atas GF(2))
+    // 4. Linear algebra (nullspace search over GF(2))
     std::vector<std::vector<int>> dependencies = linalg.solve_nullspace(relations);
     
-    // 5. Perhitungan akar kuadrat aljabar dan FPB
+    // 5. Algebraic square root computation and GCD
     for (const auto& dep : dependencies) {
         sqrt_step.compute_and_factor(relations, dep, N);
     }
     
     auto end_time = std::chrono::high_resolution_clock::now();
     std::chrono::duration<double> elapsed = end_time - start_time;
-    std::cout << "\n[Sistem] Alur SOTA GNFS selesai dalam " << elapsed.count() << " detik." << std::endl;
+    std::cout << "\n[System] Teaching skeleton finished in " << elapsed.count() << " seconds; no factorization was performed." << std::endl;
     
     return 0;
 }
@@ -283,7 +272,7 @@ Namun, menemukan $X$ dan $Y$ ini seperti mencari jarum di padang pasir. Oleh kar
 class PolynomialSelector {
     // ...
     void select(const cpp_int& N) {
-        // perhitungan m = N^(1/d) dan ekspansi basis-m
+        // Calculation of m = N^(1/d) and base-m expansion
         // ...
         for (int i = 0; i <= degree; ++i) {
             f[i] = temp % m;
@@ -294,7 +283,7 @@ class PolynomialSelector {
 };
 ```
 
-Langkah pertama GNFS adalah membuat "polinomial ajaib" untuk menjembatani dua dunia tersebut.
+Pemilihan polinomial mencari polinomial yang memiliki akar bersama modulo $N$ dan sifat yang memudahkan pencarian relasi smooth.
 Untuk bilangan $N$ yang sangat besar, kita memilih bilangan bulat $m$. Biasanya kita memilih agar $m \approx N^{1/d}$ (dalam kode, kita mengasumsikan polinomial derajat $d=6$).
 
 Kemudian, $N$ diekspansi ke basis $m$, dan polinomial $f(x)$ dibangun menggunakan koefisien tersebut:
@@ -304,9 +293,9 @@ $$f(x) = c_d x^d + c_{d-1} x^{d-1} + \dots + c_1 x + c_0$$
 Polinomial $f(x)$ ini memiliki sifat yang sangat penting yaitu ** "jika kita menyubstitusikan $m$ ke variabel $x$, nilainya tepat $N$ ($f(m) = N$)" **. Dengan kata lain, $f(m) \equiv 0 \pmod N$.
 Polinomial sisi rasional didefinisikan sebagai $g(x) = x - m$.
 
-Sebagai hasilnya, ** "dunia field aljabar $\mathbb{Z}[\alpha]$" ** yang diatur oleh akar $\alpha$ dari $f(x)=0$ dan ** "dunia rasional (bilangan bulat) $\mathbb{Z}$" ** biasa akan terikat kuat oleh "Homomorfisme Ring" $x \to m$.
+Jika $f$ irreducible, akarnya $\alpha$ mendefinisikan number field. Ring $\mathbb{Z}[\alpha]$ adalah sebuah order di field itu dan belum tentu ring bilangan bulat penuhnya. Pemetaan $\alpha$ ke $m$ modulo $N$ menghubungkan sisi aljabar dan rasional.
 
-Dalam CADO-NFS termutakhir dan lainnya, algoritma KleinJung dan algoritma reduksi basis kisi LLL digunakan untuk mencari "polinomial terbaik $f(x)$" di mana koefisien polinomial tidak menjadi terlalu besar, dan bilangan prima cenderung muncul (mudah menjadi mulus) pada langkah selanjutnya, yang memakan waktu pencarian berbulan-bulan.
+Sistem produksi seperti CADO-NFS menggunakan algoritme khusus untuk pemilihan polinomial. Reduksi kisi dapat menjadi bagian pencarian, tetapi ekspansi basis-$m$ di sini bukan cara memilih polinomial berkualitas produksi.
 
 ---
 
@@ -317,8 +306,7 @@ class LatticeSieve {
     // ...
     std::vector<Relation> sieve(const PolynomialSelector& poly) {
         // ...
-        // Pasangan (a, b) dipetakan ke kisi untuk setiap bilangan prima khusus q,
-        // dan saringan (sieve) yang memaksimalkan efisiensi cache dijalankan.
+        // A real special-q sieve searches a sublattice of (a, b) pairs.
         // ...
     }
 };
@@ -330,13 +318,12 @@ Jumlah pasangan integer $(a, b)$ yang tak terhingga dihasilkan, dan dua nilai be
 1. **Nilai sisi rasional** : $a - bm$
 2. **Norma sisi aljabar** : $b^d f(a/b)$
 
-Tujuan GNFS adalah mengumpulkan puluhan hingga ratusan juta dari ** "pasangan di mana baik nilai sisi rasional maupun aljabar dapat diuraikan sepenuhnya hanya menggunakan faktor prima kecil (Relasi)" **.
+Sieving mengumpulkan relasi yang nilainya smooth terhadap factor base yang dipilih; beberapa parameter dapat mengizinkan sejumlah kecil faktor yang lebih besar.
 
-Pada GNFS awal, digunakan "Line Sieve", di mana pasangan $(a, b)$ disusun pada bidang $xy$ dan dibagi dengan bilangan prima secara berurutan. Namun, metode ini sangat lambat karena menyebabkan banyak cache miss saat mengakses memori.
+Line sieving dan lattice sieving adalah dua cara mengatur pengumpulan relasi. Kinerjanya bergantung pada parameter dan implementasi; perbedaannya tidak dapat diringkas sebagai jaminan penggunaan cache yang lebih baik.
 
 Oleh karena itu, kode modern tercanggih menggunakan metode yang disebut ** "Special-q Lattice Sieve" **.
-Sebuah bilangan prima sedang yang cukup besar $q$ ditetapkan, dan hanya pasangan $(a, b)$ di mana "nilai sisi aljabar pasti habis dibagi $q$" yang dihitung. Pasangan $(a, b)$ yang memenuhi kondisi ini membentuk "Lattice (Kisi)" di bidang, membuat lompatan alamat yang dihitung konstan, dan sangat pas di cache L1/L2 CPU.
-Pengenalan penyaringan kisi ini sangat meningkatkan kecepatan perhitungan GNFS.
+Dalam special-$q$ lattice sieving, pencarian dibatasi ke kisi pasangan $(a,b)$ yang nilai pada sisi terpilihnya habis dibagi $q$. Ini menata ruang pencarian, tetapi tidak menjamin akses memori muat dalam cache CPU tertentu.
 
 ---
 
@@ -346,22 +333,21 @@ Pengenalan penyaringan kisi ini sangat meningkatkan kecepatan perhitungan GNFS.
 class Filter {
 public:
     void reduce_matrix(std::vector<Relation>& relations) {
-        // 1. Penghapusan Singleton (menghapus relasi dengan prima yang muncul hanya 1 kali)
-        // 2. Penggabungan Clique (menggabungkan relasi untuk memadatkan matriks yang jarang)
+        // 1. Purge singleton columns and the relations that depend on them.
+        // 2. Merge relations with structured elimination while controlling fill-in.
     }
 };
 ```
 
-Ratusan juta relasi yang dikumpulkan oleh komputer di seluruh dunia selama beberapa bulan pada Fase 2. Namun, jika kita memasukkannya langsung ke "langkah memecahkan sistem persamaan (perhitungan matriks)" berikutnya, memori superkomputer akan penuh sesak.
+Pengumpulan relasi dapat menghasilkan himpunan besar dan berulang. Filtering menghapus duplikat dan kolom singleton beserta relasi terkait, lalu menggabungkan relasi untuk mengurangi matriks bagi tahap linear algebra.
 
 Oleh karena itu, proses kompresi ekstrem dari matriks yang disebut ** Filtering ** dilakukan.
 
-1. **Penghapusan Singleton (Pembersihan Singularitas)** 
-   Misalkan sebuah bilangan prima besar $p$ muncul "hanya 1 kali" dari ratusan juta relasi. Tujuan kita adalah "membuat pangkat semua bilangan prima genap (kelipatan 2)", jadi bilangan prima yang hanya muncul 1 kali tidak akan pernah genap.
-   Oleh karena itu, relasi yang mengandung prima tersebut langsung dihapus (dibersihkan) sebagai "sampah yang tidak berguna". Karena hal ini terjadi berantai, ratusan juta baris data akan dipangkas.
+1. **Menghapus kolom singleton**
+   Jika satu kolom factor base memiliki entri ganjil hanya pada satu relasi tersisa, relasi itu tidak dapat ikut dalam dependency yang membuat paritas kolom tersebut genap. Penghapusannya bisa membuka singleton lain, sehingga proses diulang.
 
-2. **Penggabungan Clique (Clique Merging)** 
-   Selanjutnya, dengan mengalikan (menambahkan) relasi yang berbagi bilangan prima tertentu, matriks yang jarang (sparse) dipadatkan (dikompres) sementara jumlah baris dikurangi (mirip dengan pencarian clique di teori graf).
+2. **Penggabungan relasi**
+   Eliminasi terstruktur menggabungkan relasi untuk mengurangi dimensi matriks sambil mengendalikan fill-in. Penggabungan tanpa kendali membuat matriks sparse lebih padat dan lebih mahal untuk diselesaikan.
 
 Melalui pengoptimalan ini, matriks sparse raksasa dikompresi secara dramatis menjadi ukuran yang dapat dihitung.
 
@@ -373,8 +359,8 @@ Melalui pengoptimalan ini, matriks sparse raksasa dikompresi secara dramatis men
 class LinearAlgebraGF2 {
 public:
     std::vector<std::vector<int>> solve_nullspace(const std::vector<Relation>& relations) {
-        // Mengulangi perhitungan produk matriks jarang dan vektor,
-        // dan menemukan beberapa vektor solusi (kernel) untuk M * x = 0 mod 2.
+        // Iterates matrix-vector multiplication of a sparse matrix,
+        // and finds multiple solution vectors (kernels) where M * x = 0 mod 2.
     }
 };
 ```
@@ -385,24 +371,22 @@ Kita mengalikan relasi yang terkumpul untuk mencari ** "kombinasi di mana pangka
 Secara matematis, menggunakan matriks raksasa $M$ yang elemen-elemennya mewakili "genap atau ganjil (yaitu 0 atau 1)" dari pangkat setiap prima, dan vektor $x$ yang merepresentasikan relasi mana yang digunakan, kita perlu menyelesaikan vektor $x$ (Null space / Kernel) sehingga:
 **$M \cdot x \equiv 0 \pmod 2$** 
 
-Kita harus memecahkan sistem persamaan sebuah matriks sebesar jutaan baris × jutaan kolom. Eliminasi Gauss konvensional membutuhkan kompleksitas $O(N^3)$, yang berarti perhitungannya takkan selesai hingga alam semesta berakhir.
+Matriks dapat memiliki jutaan baris dan kolom. Eliminasi Gauss padat tidak praktis pada skala ini, sehingga digunakan metode sparse yang memanfaatkan struktur matriks.
 
-Oleh karena itu, implementasi termutakhir menggunakan ** "Metode Block Wiedemann" **.
-Ini adalah jenis metode subruang Krylov yang menemukan solusi melalui iterasi perkalian matriks-vektor, memanfaatkan fakta bahwa matriks $M$ sangat "sparse (sebagian besar 0)".
-Tidak seperti metode Block Lanczos yang lama, Block Wiedemann secara penuh membagi proses komputasi ke dalam berbagai cluster, menunjukkan kekuatan besar dalam komputasi awan terdistribusi modern maupun superkomputer.
+Block Wiedemann adalah salah satu metode subruang Krylov yang digunakan beberapa implementasi, termasuk CADO-NFS. Metode ini mengulang perkalian matriks-vektor sparse dan mendukung komputasi paralel atau terdistribusi. Implementasi lain dapat memilih metode berbeda, termasuk Block Lanczos.
 
 ---
 
-## 7. Fase 5: Algebraic Square Root (Akar Kuadrat Aljabar) dan Kehancuran Kriptografi
+## 7. Fase 5: akar kuadrat aljabar dan ekstraksi faktor
 
 ```cpp
 class AlgebraicSquareRoot {
 public:
     void compute_and_factor(...) {
-        // 1. Perhitungan akar kuadrat V dari sisi rasional
+        // 1. Compute the rational side square root V
         cpp_int V = 1; 
         
-        // 2. Perhitungan akar kuadrat gamma dari sisi aljabar
+        // 2. Compute the algebraic side square root gamma
         cpp_int Y = 1;
 
         // ...
@@ -422,25 +406,21 @@ Di dunia field aljabar $\mathbb{Z}[\alpha]$, keunikan faktorisasi prima tidak be
 
 Di sinilah hambatan (Obstruction) kuat teori bilangan aljabar menghalangi, yang disebut "Hambatan Grup Kelas Ideal" dan "Hambatan Grup Unit".
 GNFS menembus dinding ini dengan menggunakan keajaiban yang disebut ** "Karakter Kuadrat (Quadratic Characters)" **.
-Ke dalam matriks Fase 4, kita diam-diam menambahkan beberapa kolom residu kuadrat (Simbol [Legendre](https://kenji.blog/id/p/legendre/)) untuk beberapa puluh ideal prima khusus sebelumnya. Berkat hal ini, himpunan $S$ yang ditemukan akan lolos dari hambatan dengan probabilitas sangat tinggi, dan berhasil membentuk "kuadrat elemen sejati $\gamma^2$".
+Ke dalam matriks Fase 4, kita diam-diam menambahkan beberapa kolom residu kuadrat (Simbol [Legendre](https://kenji.blog/id/p/legendre/)) untuk beberapa puluh ideal prima khusus sebelumnya. Informasi karakter membantu memilih dependency yang sesuai untuk tahap akar kuadrat, tetapi tidak menjamin keberhasilan; beberapa dependency mungkin perlu dicoba.
 
-Tugas menemukan $\gamma$ (Akar Kuadrat Aljabar) dihitung dengan menggunakan algoritma yang sangat kompleks seperti Metode Montgomery.
+Akar kuadrat aljabar adalah tahap terpisah dan tidak sepele yang dihitung dengan algoritme khusus.
 
-Dan pada akhirnya, akar kuadrat aljabar $\gamma$ di-warp ke dunia nyata oleh homomorfisme ring $\phi$ (mensubstitusikan $m$ ke $x$), untuk memperoleh $Y$.
-Dengan menetapkan $V$ di sisi rasional sebagai $X$, maka persamaan mutlak yang kita cari pun sempurna terbentuk.
+Kemudian homomorfisme yang memetakan $\alpha$ ke $m$ menghasilkan nilai modulo $N$. Bersama akar sisi rasional, nilai ini memberikan kandidat kongruensi kuadrat.
 
 **$$X^2 \equiv Y^2 \pmod N$$** 
 
-Yang tersisa hanyalah menghitung $\gcd(X-Y, N)$. Hanya dalam 0,001 detik, ketika faktor non-trivial tercetak di layar, Kriptografi [RSA](https://kenji.blog/id/p/modern-cryptography-public-key-hash-signature/) yang dianggap tak tergoyahkan hancur sepenuhnya.
+Implementasi kemudian menghitung $\gcd(X-Y,N)$. Hasilnya dapat trivial, sehingga dependency lain dicoba. Memfaktorkan modulus RSA tertentu dapat membahayakan kunci terkait, tetapi bukan berarti RSA secara keseluruhan telah dipatahkan. Kode ini tidak menjalankan langkah-langkah tersebut.
 
 ---
 
 ## Kesimpulan
 
-GNFS bukan sekadar teknik pemrograman.
-Ini adalah mahakarya intelijen umat manusia yang menaklukkan "kedalaman matematika murni" seperti aljabar abstrak, teori ring, dan grup kelas ideal menggunakan "teknik tingkat tinggi" seperti arsitektur terdistribusi superkomputer dan optimasi cache.
+GNFS memadukan teori bilangan aljabar dengan rekayasa komputasi berskala besar. Implementasi produksi membutuhkan pemilihan polinomial, sieving skala besar, filtering, aljabar linear sparse, dan algoritme akar kuadrat aljabar.
 
-Informasi chat atau kartu kredit kita yang biasa kita kirim setiap hari, ternyata dilindungi oleh pertempuran matematis yang sangat besar seperti ini.
-
-Kami berharap melalui kerangka C++ ini, Anda bisa merasakan "romantisme matematika dan komputer" di balik algoritma pemecahan kode yang mutakhir.
+Kerangka pembelajaran ini menggambarkan tahap dan aliran data GNFS; ini bukan implementasi produksi dan tidak memfaktorkan masukan contoh.
 

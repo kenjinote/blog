@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "article": "post/gnfs-cpp-implementation",
+  "status": "full_scope_ai_review_complete_pending_publication_and_postpublication_check",
+  "updatedAt": "2026-12-22",
+  "source": "index.md",
+  "sourceHash": "2c278244949434098c3b2bde7edd7952a0a7d6453754584c462103bfbaacd62b",
+  "reviewer": "Codex (AI)",
+  "reviewedLocales": [
+    "ar",
+    "de",
+    "en",
+    "es",
+    "fr",
+    "hi",
+    "id",
+    "ko",
+    "pt",
+    "ru",
+    "zh-cn",
+    "zh-tw"
+  ],
+  "pendingLocales": [],
+  "completedScope": "Revised the Japanese source and compared all twelve existing translated editions against it across the complete article. Reviewed meaning, terminology, displayed mathematics, all six C++ blocks, and links. Corrected overclaims about GNFS scope and implementation completeness; documented that the code is a teaching skeleton with mocked stages and no executed result.",
+  "remainingScope": [
+    "Native-speaking and number-theory editorial sign-off is not recorded.",
+    "The C++ example was reviewed statically and not compiled or run.",
+    "Rendered browser, screen-reader/accessibility, publication, and post-publication checks remain pending."
+  ]
+}
