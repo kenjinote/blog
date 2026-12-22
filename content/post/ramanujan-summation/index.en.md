@@ -1,6 +1,6 @@
 ---
-title: "Ramanujan Summation - A Counterintuitive Mathematical Interpretation Where 1+2+3+... = -1/12"
-description: "What happens if you infinitely add 1+2+3+4+...? Normally, it diverges to infinity, but in a specific field of mathematics, it is known to yield a surprising result of -1/12. In this article, we explain in detail the Ramanujan summation, which derives this counterintuitive result, along with its mathematical background and applications in physics."
+title: "Ramanujan Summation and the Regularized Meaning of 1+2+3+…=-1/12"
+description: "The ordinary sum of the positive integers diverges, while analytic continuation gives ζ(-1)=-1/12. This article distinguishes Ramanujan summation from zeta regularization and explains Abel sums, the Casimir effect, and the bosonic string."
 slug: "ramanujan-summation"
 date: "2026-09-14T13:20:38+09:00"
 image: "eyecatch.jpg"
@@ -13,211 +13,150 @@ tags:
   - "Quantum mechanics"
 ---
 
-## 1. Introduction: The Wonder of Adding Infinity
+## 1. Introduction: The Strange Idea of Summing Infinitely Many Terms
 
-In our everyday sense, if we keep adding positive numbers, the sum will grow indefinitely. In other words, if we continue the calculation of $1 + 2 + 3 + 4 + \dots$ infinitely, it is natural to think that the result will be **infinity ($\infty$)**. This is mathematically said to "diverge".
+In everyday arithmetic, repeatedly adding positive numbers makes the partial sums grow without bound. The series $1+2+3+4+\dots$ therefore diverges to $+\infty$ in the ordinary sense.
 
-However, in the highly advanced mathematical worlds of theoretical physics and complex analysis, a very strange value is sometimes assigned to this infinite addition. That is the following formula:
+However, a summation method or regularization can assign a finite value to some divergent series. One famous shorthand is
 
 $$
-1 + 2 + 3 + 4 + \dots = -\frac{1}{12}
+1+2+3+4+\dots=-\frac{1}{12}.
 $$
 
-Even though we are adding positive integers infinitely, for some reason it becomes a **negative fraction**. This counterintuitive result became famous when the genius Indian mathematician [Srinivasa Ramanujan](https://kenji.blog/en/p/ramanujan/) mentioned it in a letter to the British mathematician G.H. Hardy.
+This does not mean that the ordinary sum of positive integers is negative. It is shorthand for a regularized value, such as the value obtained by analytically continuing the zeta function. The Indian mathematician [Srinivasa Ramanujan](https://kenji.blog/en/p/ramanujan/) also studied a summation method for divergent series, but Ramanujan summation and zeta regularization have distinct definitions and should not be conflated.
 
-In this article, we will explain this technique called "[Ramanujan Summation](https://kenji.blog/en/p/ramanujan-summation/)", how this strange value is derived, and how it is connected to physical phenomena in the real world.
+This article distinguishes ordinary sums from regularized values, introduces Abel summation and analytic continuation of the zeta function, and explains how related regularization methods appear in discussions of the Casimir effect and bosonic string theory.
 
 ---
 
-## 2. Divergent Series and Redefining the "Sum"
+## 2. Divergent Series and Different Summation Methods
 
 ### Grandi's series
 
-As a first step to understanding Ramanujan summation, let's look at another, simpler infinite series. That is the series $1 - 1 + 1 - 1 + \dots$. This is called **Grandi's series**, named after its discoverer.
+To begin, consider Grandi's series:
 
 $$
-S_1 = 1 - 1 + 1 - 1 + 1 - 1 + \dots
+1-1+1-1+\dots
 $$
 
-What happens to the sum of this series? If we change the order of addition and put parentheses, we get different results.
+Its ordinary partial sums alternate between $1$ and $0$, so they have no limit. The series diverges in the ordinary sense, and regrouping its terms to obtain $0$ or $1$ is not justified.
 
-1. If we do **(1 - 1) + (1 - 1) + ...**, then $0 + 0 + \dots = 0$
-2. If we do **1 - (1 - 1) - (1 - 1) - ...**, then $1 - 0 - 0 - \dots = 1$
-
-In this way, the result can be $0$ or $1$ depending on how it is calculated. In normal mathematical definitions, such a series is said to "diverge" and does not settle on a single value. However, by using an algebraic trick, an interesting value can be derived.
-
-Let's subtract $S_1$ from 1.
+Abel summation is a different method. For $0<x<1$, the power series converges, and we take its limit as $x\to1^-$:
 
 $$
-1 - S_1 = 1 - (1 - 1 + 1 - 1 + \dots)
-$$
-$$
-1 - S_1 = 1 - 1 + 1 - 1 + \dots = S_1
+\lim_{x\to1^-}(1-x+x^2-x^3+\dots)
+=\lim_{x\to1^-}\frac{1}{1+x}=\frac{1}{2}.
 $$
 
-Therefore, $1 - S_1 = S_1$, and solving this gives **$S_1 = \frac{1}{2}$**.
-Since the state fluctuates between $0$ and $1$, it might be somewhat intuitively understandable that the average of $\frac{1}{2}$ is assigned.
+Thus $1/2$ is the Abel sum of Grandi's series, not its ordinary sum.
 
-### Another Series: Alternating Series
+### Another series: the alternating series
 
-Next, we consider the following series $S_2$.
-
-$$
-S_2 = 1 - 2 + 3 - 4 + 5 - \dots
-$$
-
-Consider the operation of adding two of these together. The key is to shift it slightly when adding.
+Now consider
 
 $$
-\begin{array}{rcrrrrrl}
-S_2 & = & 1 & -2 & +3 & -4 & +5 & -\dots \\
-{}+S_2 & = & & +1 & -2 & +3 & -4 & +\dots \\
-\hline
-2S_2 & = & 1 & -1 & +1 & -1 & +1 & -\dots
-\end{array}
+1-2+3-4+5-\dots.
 $$
 
-As you might have noticed, the right side has become Grandi's series $S_1$ from earlier. Therefore,
+This series also fails to converge in the ordinary sense. For $0<x<1$, its Abel-regularized power series is
 
 $$
-2S_2 = S_1 = \frac{1}{2}
+1-2x+3x^2-4x^3+\dots=\frac{1}{(1+x)^2}.
 $$
 
-Solving this gives **$S_2 = \frac{1}{4}$**.
+Taking the limit as $x\to1^-$ gives $1/4$. This is the Abel sum of the alternating series, not its ordinary sum.
 
-### Finally to [Ramanujan Summation](https://kenji.blog/en/p/ramanujan-summation/)
+### Toward Ramanujan summation
 
-The preparations are complete. Let's consider our main topic, the sum of all natural numbers, $S$.
-
-$$
-S = 1 + 2 + 3 + 4 + 5 + 6 + \dots
-$$
-
-Let's subtract the previous $S_2$ from this.
+The ordinary partial sums of the positive integers grow without bound:
 
 $$
-S - S_2 = (1 + 2 + 3 + 4 + 5 + 6 + \dots) - (1 - 2 + 3 - 4 + 5 - 6 + \dots)
+1+2+3+4+\dots=+\infty\quad (\text{ordinary sum}).
 $$
 
-If we subtract term by term, the odd-numbered terms cancel out, and the even-numbered terms are doubled.
+The Abel-sum arguments above and the usual algebraic rules for finite sums cannot be applied without justification to divergent series. For example, subtracting $1-2+3-4+\dots$ term by term from $1+2+3+\dots$ does not establish a finite ordinary sum.
 
-$$
-S - S_2 = 0 + 4 + 0 + 8 + 0 + 12 + \dots = 4 + 8 + 12 + \dots
-$$
-
-We can factor out a $4$ from the right side.
-
-$$
-S - S_2 = 4(1 + 2 + 3 + \dots) = 4S
-$$
-
-Therefore, we obtain the equation $S - S_2 = 4S$. Rearranging this gives,
-
-$$
--3S = S_2
-$$
-
-Since $S_2 = \frac{1}{4}$ as we calculated earlier, we substitute this in.
-
-$$
--3S = \frac{1}{4}
-$$
-$$
-S = -\frac{1}{12}
-$$
-
-Thus, the surprising equation **$1 + 2 + 3 + 4 + \dots = -\frac{1}{12}$** has been derived.
+There are summation and regularization methods that associate finite values with divergent series. The familiar value $-1/12$ is the value $\zeta(-1)$ obtained from analytic continuation of the zeta function, among other regularization contexts; it is not the ordinary sum. The method and its definition must be stated ([Bietenholz, “From Ramanujan to renormalization”](https://arxiv.org/abs/2102.09371)).
 
 ---
 
 ## 3. Analytic Continuation and the [Riemann](https://kenji.blog/en/p/riemann/) Zeta Function
 
-The algebraic operations like the above may at first glance seem like mere tricks or sophistry. Applying normal arithmetic operations unconditionally to a divergent series is not allowed in rigorous mathematics.
+The algebraic manipulations sometimes shown for divergent series may look like tricks. Ordinary arithmetic rules cannot be applied to divergent series without checking that the operations are valid.
 
-However, this result is by no means meaningless. In modern mathematics, this can be supported using a rigorous concept called **Analytic Continuation**.
+Analytic continuation gives a precise way to extend a function beyond the region where its original series converges.
 
-### The [Riemann](https://kenji.blog/en/p/riemann/) Zeta Function
+### The [Riemann](https://kenji.blog/en/p/riemann/) zeta function
 
-To explain analytic continuation, we introduce the **[Riemann](https://kenji.blog/en/p/riemann/) zeta function** $\zeta(s)$. The zeta function is defined as follows:
-
-$$
-\zeta(s) = 1^{-s} + 2^{-s} + 3^{-s} + 4^{-s} + \dots = \sum_{n=1}^{\infty} \frac{1}{n^s}
-$$
-
-Here, $s$ is a complex number. This series converges and has a finite value only when the real part of $s$ is greater than $1$ ($\text{Re}(s) > 1$).
-
-For example, when $s = 2$, this becomes the famous Basel problem, and it is known to converge to $\zeta(2) = \frac{\pi^2}{6}$.
-
-### Extension via Analytic Continuation
-
-So, what happens if we substitute $s = -1$?
+For complex $s$ with $\operatorname{Re}(s)>1$, the Riemann zeta function is defined by the convergent series
 
 $$
-\zeta(-1) = 1^1 + 2^1 + 3^1 + 4^1 + \dots = 1 + 2 + 3 + 4 + \dots
+\zeta(s)=\sum_{n=1}^{\infty}\frac{1}{n^s}
+=1^{-s}+2^{-s}+3^{-s}+4^{-s}+\dots.
 $$
 
-This is exactly the sum of all natural numbers we are looking for. However, under the original definition of the zeta function, $s = -1$ is outside the domain of convergence, so it cannot be calculated directly.
+At $s=2$, this is the Basel problem, with $\zeta(2)=\pi^2/6$.
 
-Therefore, mathematicians use a technique called **Analytic Continuation**. This is a method of extending a smooth function defined in a certain region to a wider region where it was not originally defined, while preserving its properties (such as differentiability).
+### Extension by analytic continuation
 
-```mermaid
-graph TD
-    A["Zeta function Re(s) > 1"] -->|"Analytic continuation"| B["Extension to the entire complex plane"]
-    B --> C["Substitute s = -1"]
-    C --> D["ζ(-1) = -1/12"]
-```
+At $s=-1$, the original series $\sum_{n=1}^{\infty}n^{-s}$ does not converge, but the analytically continued zeta function has a value there:
 
-[Riemann](https://kenji.blog/en/p/riemann/) proved that the zeta function can be uniquely extended to the entire complex plane (except for the pole at $s=1$). If we calculate the value at $s = -1$ in the extended zeta function, we beautifully find that it is **$-\frac{1}{12}$**.
+$$
+\zeta(-1)=-\frac{B_2}{2}=-\frac{1}{12},
+$$
 
-In other words, the equation "$1+2+3+... = -1/12$" is justified not as a "sum in the usual sense", but as a "value in the sense of being analytically continued through the zeta function".
+where $B_2=1/6$ is the second Bernoulli number. Thus $-1/12$ is the value given by analytic continuation (the zeta-regularized value). Writing $1+2+3+\dots=-1/12$ is a shorthand that suppresses this regularization; it does not say that the ordinary sum is negative. The relationship to Ramanujan summation also depends on the precise summation method being used ([Bietenholz, “Ramanujan summation and the Casimir effect”](https://arxiv.org/abs/2201.00076)).
 
 ---
 
-## 4. Practical Examples in Physics: The Casimir Effect and Superstring Theory
+## 4. Physics Applications: The Casimir Effect and Bosonic String Theory
 
-This value of $-\frac{1}{12}$ is not just a mathematical puzzle. Surprisingly, this value also appears in the physical world of reality, and its effects have been observed in experiments.
+The value $-1/12$ also appears in discussions of regularizing divergent mode sums in physics. It does not, by itself, explain an experimentally observed force.
 
-### The Casimir Effect
+### The Casimir effect
 
-In the world of quantum mechanics, even a perfect vacuum does not have zero energy. Energy known as "zero-point energy" is constantly fluctuating.
+The allowed frequencies of a quantum field depend on its boundary conditions. In the Casimir effect, changing the arrangement of conducting plates changes the electromagnetic field modes and produces a force between the plates.
 
-In 1948, the Dutch physicist Hendrik Casimir predicted that if two metal plates are placed parallel to each other with a very small gap in a vacuum, an attractive force will act between the metal plates. This is called the **Casimir effect**.
-
-When calculating this attractive force, it is necessary to sum up the energies of countless electromagnetic wave modes (frequencies) existing between the metal plates. Within this calculation formula, the divergent series $\sum_{n=1}^{\infty} n = 1 + 2 + 3 + \dots$ appears exactly.
-
-When physicists use zeta function regularization (as part of a technique called renormalization) to process this infinity and replace this sum with $-\frac{1}{12}$, the calculation result is derived as a finite force. And what is important is the fact that **this calculation result matches the measured values in actual experiments beautifully**.
-
-### Bosonic String Theory
-
-Furthermore, this value plays an important role even in the early model of superstring theory (bosonic string theory), which treats all matter in the universe as one-dimensional "strings".
-
-For bosonic string theory to hold without mathematical contradictions, the number of spacetime dimensions $D$ must satisfy certain conditions. In the process of summing up the energies of the vibrational modes of the string, the infinite sum $1 + 2 + 3 + \dots$ again appears, and if this is taken as $-\frac{1}{12}$, the equation becomes as follows:
+The zero-point energy $\frac{1}{2}\sum\hbar\omega$ for each configuration diverges. To obtain the physical force, one compares the configuration with a reference in which the plates are infinitely far apart and regularizes the difference as needed. For ideal parallel conducting plates, the energy per unit area and pressure are
 
 $$
-\frac{D - 2}{2} \times \left(-\frac{1}{12}\right) + 1 = 0
+\frac{E}{A}=-\frac{\pi^2\hbar c}{720a^3},\qquad
+P=-\frac{\pi^2\hbar c}{240a^4}.
 $$
 
-Solving this gives $D = 26$. In other words, the result derived is that bosonic string theory only holds in a **26-dimensional spacetime**. (In the superstring theory incorporating fermions later on, it becomes 10 dimensions, but the mathematical structure behind it is similar.)
+The calculation involves the full mode spectrum; it is not obtained simply by replacing $1+2+3+\dots$ with $-1/12$ ([Casimir, 1948](https://web.mit.edu/kardar/www/research/seminars/Casimir/Casimir1948.pdf), [Bietenholz, 2022](https://arxiv.org/abs/2201.00076)).
+
+Zeta-function regularization is one method used to handle this kind of mode sum. Regularization is a calculational method; it does not turn a divergent ordinary sum into a convergent series.
+
+### Bosonic string theory
+
+Bosonic string theory is a distinct string theory, not an early version of superstring theory. In the standard light-cone quantization of a bosonic string in flat spacetime, there are $D-2$ physical transverse modes. Zeta-regularizing their zero-point energy gives the open-string intercept $a$:
+
+$$
+a=-\frac{D-2}{2}\sum_{n=1}^{\infty}n
+\;\overset{\zeta\text{ regularization}}{=}\;
+\frac{D-2}{24}.
+$$
+
+For the standard open-string spectrum to preserve Lorentz symmetry, $a=1$ is required, giving the critical dimension $D=26$. This result follows from regularizing the oscillator zero-point energy and imposing a consistency condition on the quantum theory; it is not an ordinary sum equal to $-1/12$.
+
+The critical dimension of superstring theory is $10$, derived from consistency conditions in a theory that includes fermions. It does not follow by directly applying the bosonic-string calculation above ([Krishnan, “An Invitation to String Theory”](https://arxiv.org/abs/hep-th/0603102)).
 
 ---
 
 ## 5. Conclusion
 
-To anyone seeing the equation "$1 + 2 + 3 + 4 + \dots = -\frac{1}{12}$" for the first time, it might feel like an obvious mistake or sophistry. In fact, in the definition of "addition" that we use in everyday life, this series diverges to infinity.
+The shorthand $1+2+3+4+\dots=-1/12$ can be misleading unless the ordinary sum is distinguished from a regularized value. The ordinary partial sums diverge to $+\infty$; $-1/12$ is a value associated with an explicitly specified regularization or summation method, such as analytic continuation of the zeta function.
 
-However, when mathematics extended the concept of functions using a tool called "analytic continuation", a new landscape opened up there. And what is even more amazing is that the abstract concept explored by mathematicians out of pure intellectual curiosity later became an essential puzzle piece for unraveling the structure of the universe in cutting-edge physics like quantum mechanics and string theory.
+Analytic continuation and regularization are mathematical tools for extending functions or handling divergent mode sums. Their use requires stating how they are defined and which conditions apply in the physical calculation.
 
-Ramanujan summation can be said to be one of the most beautiful examples that teaches us the depth of mathematics and the mysterious connection that exists between mathematics and physics.
+Ramanujan summation is one example of the subtle relationship between different summation methods and the mathematical tools used in physics.
 
 ```mermaid
 graph LR
-    Subgraph1["Mathematical Exploration"]
-    A1["Divergent Series"] -->|"Algebraic processing"| A2["Ramanujan Summation"]
-    A3["Riemann Zeta Function"] -->|"Analytic continuation"| A2
-    
-    Subgraph2["Physical Applications"]
-    A2 -->|"Zeta function regularization"| B1["Calculation of Casimir effect"]
-    A2 -->|"Determination of dimensions"| B2["Superstring theory (26 dimensions)"]
-    
-    B1 --> C["Verification by experiment"]
+    A1["Ordinary sum diverges"] -->|"Specify a summation method"| A2["Regularized value (method stated)"]
+    A3["Riemann zeta function"] -->|"Analytic continuation"| A2
+    A2 -->|"Zeta regularization"| B1["Casimir-effect calculation"]
+    A2 -->|"Zeta regularization and consistency condition"| B2["Bosonic string (D=26)"]
+    B1 --> C["Difference between configurations"]
 ```
