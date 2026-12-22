@@ -95647,6 +95647,26 @@
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/grothendieck/review.id.json",
       "evidenceHash": "6dd4718b92628133d86cd88f0c75a80e3f94328d8d185875b15b0b2d1dec8c45"
+    },
+    "post/grothendieck/index.ko.md": {
+      "source": "post/grothendieck/index.md",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "fb9b9ca1c12365e77a1e1f72f04ff1d18ae3495a4724170fa82af8b87cc79bce",
+      "translationHash": "414e6595ae29b541b04706be0be38bf68c5445a4cf22218e8b8335af3846d514",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/grothendieck/review.ko.json",
+      "evidenceHash": "edeadf5b8a0bae3eec245d139e6762bb7e870cc9f81dcb1a0eadd3cbcdbcce33"
+    },
+    "post/grothendieck/index.pt.md": {
+      "source": "post/grothendieck/index.md",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "fb9b9ca1c12365e77a1e1f72f04ff1d18ae3495a4724170fa82af8b87cc79bce",
+      "translationHash": "3c400c1ee86897fa1e1d489d9329bbcb824a04e498cc93916c19325aa596802f",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/grothendieck/review.pt.json",
+      "evidenceHash": "131c430c858ed4b555da1b51f39ac9870c7539d2709a92e83647c7e2843168f2"
     }
   },
   "updatedAt": "2026-12-22"
