@@ -24,7 +24,7 @@ CPUは依存関係やメモリ待ちの影響を減らすため、分岐予測�
 シリコンダイ（半導体チップ）の限られた面積（トランジスタ・バジェット）をどのように配分するかが、両者のアーキテクチャの違いを決定づけています。
 
 - **CPUのダイ面積配分**: CPUのキャッシュや制御回路に使う面積は製品ごとに異なります。「どのCPUでもダイの半分以上を占める」と一般化できる根拠はありません。
-- **GPUのダイ面積配分**: GPUはSM内の並列演算器に多くの面積を割きますが、キャッシュや制御回路も備えています。各要素の割合は世代や製品により異なり、「ダイの大部分がCUDAコア」と一律には言えません。NVIDIAはGPUをSM、L2キャッシュ、高帯域幅DRAMを含む構成として説明しています（[GPU Performance Background](https://docs.nvidia.com/deeplearning/performance/dl-performance-gpu-background/)。
+- **GPUのダイ面積配分**: GPUはSM内の並列演算器に多くの面積を割きますが、キャッシュや制御回路も備えています。各要素の割合は世代や製品により異なり、「ダイの大部分がCUDAコア」と一律には言えません。NVIDIAはGPUをSM、L2キャッシュ、高帯域幅DRAMを含む構成として説明しています（[GPU Performance Background](https://docs.nvidia.com/deeplearning/performance/dl-performance-gpu-background/)）。
 
 GPUはキャッシュを使わずに遅延を隠すわけではありません。キャッシュを含むメモリ階層に加え、実行可能なワープをスケジュールして、別のワープの命令を発行することで待ち時間を隠せる場合があります。効果は常駐ワープ数や命令の依存関係などに左右され、占有率だけで性能は決まりません。[NVIDIA CUDA Programming Guide](https://docs.nvidia.com/cuda/cuda-programming-guide/03-advanced/advanced-kernel-programming.html#simt-execution-model)を参照してください。
 
@@ -186,7 +186,7 @@ CPUは依存関係やメモリ待ちの影響を減らすため、分岐予測�
 シリコンダイ（半導体チップ）の限られた面積（トランジスタ・バジェット）をどのように配分するかが、両者のアーキテクチャの違いを決定づけています。
 
 - **CPUのダイ面積配分**: CPUのキャッシュや制御回路に使う面積は製品ごとに異なります。「どのCPUでもダイの半分以上を占める」と一般化できる根拠はありません。
-- **GPUのダイ面積配分**: GPUはSM内の並列演算器に多くの面積を割きますが、キャッシュや制御回路も備えています。各要素の割合は世代や製品により異なり、「ダイの大部分がCUDAコア」と一律には言えません。NVIDIAはGPUをSM、L2キャッシュ、高帯域幅DRAMを含む構成として説明しています（[GPU Performance Background](https://docs.nvidia.com/deeplearning/performance/dl-performance-gpu-background/)。
+- **GPUのダイ面積配分**: GPUはSM内の並列演算器に多くの面積を割きますが、キャッシュや制御回路も備えています。各要素の割合は世代や製品により異なり、「ダイの大部分がCUDAコア」と一律には言えません。NVIDIAはGPUをSM、L2キャッシュ、高帯域幅DRAMを含む構成として説明しています（[GPU Performance Background](https://docs.nvidia.com/deeplearning/performance/dl-performance-gpu-background/)）。
 
 GPUはキャッシュを使わずに遅延を隠すわけではありません。キャッシュを含むメモリ階層に加え、実行可能なワープをスケジュールして、別のワープの命令を発行することで待ち時間を隠せる場合があります。効果は常駐ワープ数や命令の依存関係などに左右され、占有率だけで性能は決まりません。[NVIDIA CUDA Programming Guide](https://docs.nvidia.com/cuda/cuda-programming-guide/03-advanced/advanced-kernel-programming.html#simt-execution-model)を参照してください。
 
