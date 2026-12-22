@@ -106,6 +106,14 @@ Zwischen $\text{pf}(x \succ y,\; \mathcal{E})$ und $y \succ x$ besteht kein form
 
 Während <strong>Gary Watson</strong> P2 verwirft und zwischen <strong>Bewertungssystem ($\text{Val}(x) > \text{Val}(y)$)</strong> und <strong>Motivationssystem ($\text{Mot}(y) > \text{Mot}(x)$)</strong> unterscheidet, zeigt <strong>Richard Holton</strong> (1999), dass alltägliche <strong>Willensschwäche</strong> ein diachrones Phänomen ist: das <strong>vorschnelle Wiederaufrollen (Reconsideration) eines zuvor gefassten Vorsatzes (Resolution)</strong>, der genau als zweistufige Intention (mit einem Meta-Verbot der Neuberatung in der Versuchung) gebildet wurde.
 
+| Falltyp | Akrasia: gegen das aktuelle Urteil handeln | Willensschwäche: einen früheren Vorsatz aufgeben | Beispiel |
+| :--- | :--- | :--- | :--- |
+| Typische Überschneidung | Ja: urteilt weiterhin $x \succ y$, tut aber $y$ | Ja: verletzt den früheren Vorsatz für $x$ | Beschließt mittags, früh schlafen zu gehen, scrollt aber um zwei Uhr nachts weiter, obwohl sie das für schlechter hält. |
+| Willensschwäche ohne Akrasia | Nein: bei $t_1$ lautet das Urteil nun $y \succ x$ | Ja: berät neu und gibt den Vorsatz auf | Beschließt, mit dem Rauchen aufzuhören, redet sich auf einer Feier ein, Rauchen sei jetzt besser, und tut es. |
+| Akrasia ohne Willensschwäche | Ja: handelt gegen das aktuelle moralische Urteil | Nein: kein früherer Vorsatz wird verletzt | Huckleberry Finn hält es für seine Pflicht, Jim zu verraten, tut es aber aus Mitgefühl nicht. |
+
+Amélie Oksenberg Rorty (1980) untersucht, an welcher Stelle praktisches Denken scheitert. Alfred Mele (1987, 2012) verbindet die heißen und kalten Systeme von Walter Mischel mit der Frage, wie Aufmerksamkeit die Selbstkontrolle beeinflusst.
+
 ---
 
 ## 4. Hyperbolische Diskontierung in der Verhaltensökonomik und Strategien der Selbstkontrolle
@@ -113,6 +121,14 @@ Während <strong>Gary Watson</strong> P2 verwirft und zwischen <strong>Bewertung
 ### 4.1 Samuelsons exponentielle vs. Ainslies hyperbolische Diskontierung
 
 Während Paul Samuelsons (1937) <strong>exponentielles Diskontierungsmodell</strong> $U_{\text{exp}}(A, D) = A \cdot e^{-rD}$ eine konstante Diskontrate $r$ und strikte <strong>Zeitkonsistenz</strong> aufweist, bewies <strong>George Ainslie</strong> (1975, *Picoeconomics*, 1992), dass Menschen zukünftige Belohnungen mit der Verzögerung $D = T - t$ nach einer <strong>hyperbolischen Diskontierungsfunktion</strong> entwerten:
+
+Das Verhältnis der exponentiell diskontierten Werte von LL und SS lautet:
+
+$$
+\frac{U_{\text{exp}}(\text{LL}, t)}{U_{\text{exp}}(\text{SS}, t)} = \frac{A_{\text{LL}}}{A_{\text{SS}}} \cdot e^{-r(t_{\text{LL}} - t_{\text{SS}})}
+$$
+
+Die aktuelle Zeit $t$ kürzt sich heraus. Das relative Verhältnis der beiden Belohnungen ändert sich daher nicht im Zeitverlauf.
 
 $$V(D) = \frac{A}{1 + k D} = \frac{A}{1 + k(T - t)}, \qquad \rho(D) = -\frac{V'(D)}{V(D)} = \frac{k}{1 + k D}$$
 
@@ -123,6 +139,7 @@ $$\frac{50}{1 + 0.5(10 - t^*)} = \frac{100}{1 + 0.5(15 - t^*)} \implies 8.5 - 0.
 | Zeitpunkt $t$ | Verzögerung $D_{\text{SS}}$ | Verzögerung $D_{\text{LL}}$ | Hyperbolischer Wert $V_{\text{SS}}(t)$ | Hyperbolischer Wert $V_{\text{LL}}(t)$ | Dominante Wahl & Psychischer Zustand |
 | :---: | :---: | :---: | :---: | :---: | :--- |
 | $t = 0$ | $10$ | $15$ | $8.33$ | <strong>$11.76$</strong> | <strong>LL dominant:</strong> Kühle Planung & Vorsatzbildung ($\text{LL} \succ \text{SS}$) |
+| $t = 4$ | $6$ | $11$ | $12.50$ | <strong>$15.38$</strong> | <strong>LL dominant:</strong> Die Versuchung ist noch fern, der Vorsatz hält |
 | <strong>$t^* = 7$</strong> | <strong>$3$</strong> | <strong>$8$</strong> | <strong>$20.00$</strong> | <strong>$20.00$</strong> | <strong>Indifferenz-/Kreuzungspunkt:</strong> Maximaler innerer Konflikt |
 | $t = 9$ | $1$ | $6$ | <strong>$33.33$</strong> | $25.00$ | <strong>SS dominant (Präferenzumkehr):</strong> Hyperbolischer Anstieg & Akrasia |
 | $t = 10$ | $0$ | $5$ | <strong>$50.00$</strong> | $28.57$ | <strong>SS-Maximum:</strong> Nachgeben gegenüber der Versuchung, danach Reue |
@@ -157,5 +174,32 @@ flowchart TD
 
 1. <strong>Jon Elsters (*Ulysses and the Sirens*, 1979) Selbstbindung (Precommitment):</strong> Wie Homers <strong>Odysseus (Ulysses)</strong> sich an den Mast binden ließ, bevor er die Sirenen hörte, entzieht das rationale Selbst $S_{t_0}$ dem zukünftigen impulsiven Selbst $S_{t_1}$ die Option SS oder belegt sie mit einer sofortigen Strafe $C = 15$ ($33.33 - 15 = 18.33 < 25.00$).
 2. <strong>George Ainslies Entscheidungsbündelung (Bundling via Bright-Line Rules):</strong> Da Hyperbeln bei großen Verzögerungen viel flacher abfallen als Exponentialkurven, kehrt die Bündelung von nur $N+1 = 5$ Entscheidungen im Abstand $\tau = 10$ unter einer klaren persönlichen Regel das Verhältnis bei $t = 9$ um:
+   $$V_{\text{bundle}}^{\text{LL}}(t) = \sum_{i=0}^{N} \frac{A_{\text{LL}}}{1 + k(D_{\text{LL}} + i \cdot \tau)}, \qquad V_{\text{bundle}}^{\text{SS}}(t) = \sum_{i=0}^{N} \frac{A_{\text{SS}}}{1 + k(D_{\text{SS}} + i \cdot \tau)}$$
    $$V_{\text{bundle}}^{\text{LL}}(9) = \sum_{i=0}^{4} \frac{100}{1 + 0.5(6 + 10i)} \approx \mathbf{52.68} > V_{\text{bundle}}^{\text{SS}}(9) = \sum_{i=0}^{4} \frac{50}{1 + 0.5(1 + 10i)} \approx \mathbf{50.73}$$
    Dies beweist mathematisch, warum die Ausrede <strong>„Nur dieses eine Mal“</strong> tödlich für die Selbstkontrolle ist: Sie entbündelt die heutige Wahl von der Serie und zerstört die Glaubwürdigkeit der Regel. Wahre praktische Weisheit (φρόνησις) besteht im vorausschauenden Entwurf unserer Umwelt- und Regelarchitektur.
+
+## 5. Schluss: praktische Weisheit als Selbsterkenntnis und Gestaltung der Umwelt
+
+Dieser Artikel hat 2.400 Jahre philosophischer und wissenschaftlicher Debatten über Akrasia nachgezeichnet: das Rätsel, zu wissen, was man tun sollte, und dennoch anders zu handeln. Daraus ergeben sich vier zentrale Einsichten:
+
+1. **Sokrates' Einsicht bleibt aktuell:** Zeitliche Nähe verzerrt unsere subjektive Bewertung von Lust und Schmerz. Die Verhaltensökonomik beschreibt diesen Effekt mit der hyperbolischen Diskontierungsfunktion $V(D)=\frac{A}{1+kD}$.
+2. **Von Platon und Aristoteles zur Neurowissenschaft:** Der Geist ist kein einzelner Rechner. Er verbindet ein rationales System zur Bewertung langfristiger Gesamtwerte ($\delta$) mit einem Begehrenssystem, das auf unmittelbare Belohnungen reagiert ($\beta$). Eine starke Leidenschaft kann verhindern, dass die konkrete Prämisse des praktischen Syllogismus handlungsleitend wird.
+3. **Davidson und Holton erklären unterschiedliche Strukturen:** Eine Person kann das bedingte Gesamturteil $\text{pf}(x \succ y,\;\mathcal{E})$ bewahren und zugleich unter irrationaler kausaler Störung die unbedingte Absicht $y \succ x$ bilden (Davidson). Willensschwäche kann außerdem darin bestehen, einen früheren Vorsatz bei Versuchung vorschnell neu zu prüfen und aufzugeben (Holton).
+4. **Selbstkontrolle braucht Selbstbindung und persönliche Regeln:** Praktische Weisheit ($\phi\rho\acute{o}\nu\eta\sigma\iota\varsigma$) bedeutet nicht nur, der Versuchung im letzten Moment zu widerstehen. Sie verlangt, die eigene Anfälligkeit für zeitliche Verzerrungen und Begierden nüchtern anzuerkennen und äußere Beschränkungen oder Regeln vorzubereiten, die tägliche Entscheidungen zu einem Ganzen verbinden.
+
+## Literatur
+
+- Platon, *Protagoras* (352a–358d) und *Politeia* (Buch IV, 436a–441c).
+- Aristoteles, *Nikomachische Ethik* (Buch VII, 1145a–1152a).
+- Donald Davidson (1970), „How is Weakness of the Will Possible?“, in *Moral Concepts*, hg. von Joel Feinberg; wiederabgedruckt in *Essays on Actions and Events* (1980), S. 21–42.
+- Donald Davidson (1982), „Paradoxes of Irrationality“.
+- Gary Watson (1977), „Scepticism about Weakness of Will“, *The Philosophical Review*, 86(3), 316–339.
+- Amélie Oksenberg Rorty (1980), „Where Does the Akratic Break Take Place?“, *Australasian Journal of Philosophy*, 58(4), 333–346.
+- Alfred R. Mele (1987), *Irrationality: An Essay on Akrasia, Self-Deception, and Self-Control*.
+- Richard Holton (1999), „Intention and Weakness of Will“, *The Journal of Philosophy*, 96(5), 241–262.
+- George Ainslie (1975), „Specious Reward: A Behavioral Theory of Impulsiveness and Impulse Control“, *Psychological Bulletin*, 82(4), 463–496.
+- George Ainslie (1992), *Picoeconomics: The Strategic Interaction of Successive Motivational States within the Person*.
+- Jon Elster (1979), *Ulysses and the Sirens: Studies in Rationality and Irrationality*.
+- Thomas C. Schelling (1984), *Choice and Consequence*.
+- David Laibson (1997), „Golden Eggs and Hyperbolic Discounting“, *Quarterly Journal of Economics*, 112(2), 443–478.
+- Samuel M. McClure et al. (2004), „Separate Neural Systems Value Immediate and Delayed Monetary Rewards“, *Science*, 306(5695), 503–507.
