@@ -24974,18 +24974,18 @@
       "translationHash": "49becffb44b41b0b931c782234c3fcc236ccd6463d0c40297f5d28494c8ccef0",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/ai-shogi.json",
-      "evidenceHash": "96173f4bf78e5204da5f15033b75fc77e76c5151baef6b43df0d60e901291966",
+      "evidenceHash": "0b1e747a5035ee799571b5a5e72756411db1e1d06491dc42c6bd7c877e507754",
       "scopeIncomplete": true
     },
     "post/ai-shogi/index.ar.md": {
       "source": "post/ai-shogi/index.md",
-      "reviewedAt": "2026-11-28",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
-      "sourceHash": "5185c8b5fe4010d796c58434663598b86de1ace2d70075accf8e076b9dc364e3",
-      "translationHash": "543fe3667c75b5d8e3abe42db68c54fe3b1c57aa10ce0844c2fe7c191a58d7ac",
+      "sourceHash": "2b6160db6683879d18ba61cb9ec7fcd9e6385610c49c28429870fb4cb720296d",
+      "translationHash": "47ad3a257d47c39a34b0dd3283ce63b48d206ceb52ebb21064085ad1680d359e",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/ai-shogi.json",
-      "evidenceHash": "649eef965c87508343077e43fdd5b9d72ee38e857c859a037129c80c7e337c61",
+      "evidenceHash": "a5c1dd83d2ee796c31a6cbb429885281cfc71fe9baf2ab0ad3536b087f419923",
       "scopeIncomplete": true
     },
     "post/ai-shogi/index.de.md": {
