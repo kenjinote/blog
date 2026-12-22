@@ -96701,6 +96701,126 @@
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/history-of-bytedance/review.json",
       "evidenceHash": "cd62cfdc4d33ed8a536cb9bb34d0a4f7f73187ea8355c395b5e6bfa64b1c6ad1"
+    },
+    "post/physics-laser/index.ar.md": {
+      "source": "post/physics-laser/index.md",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "f4eafe3f08a5b65d7d3e8f99055e8b3bb111882db36c8b614455c85de32ec9a8",
+      "translationHash": "da2b66b98c81761ae14c9c5278e4cb967d17c551bc63bacd30a9667c02544dc0",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/physics-laser/review.json",
+      "evidenceHash": "6fe7bc4f7b1307215b35f16bed3f4472d069f0b629de2da77c3f5ebc6891a2da"
+    },
+    "post/physics-laser/index.de.md": {
+      "source": "post/physics-laser/index.md",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "f4eafe3f08a5b65d7d3e8f99055e8b3bb111882db36c8b614455c85de32ec9a8",
+      "translationHash": "0a68029e8cce727436ff7ae39c601856545bd43e9ac83ae2474ef8b21f7bd72f",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/physics-laser/review.json",
+      "evidenceHash": "b40035873a515df61ea9d7e56d003a552f88c095006a2ae0c79d10cbdb2c39a4"
+    },
+    "post/physics-laser/index.en.md": {
+      "source": "post/physics-laser/index.md",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "f4eafe3f08a5b65d7d3e8f99055e8b3bb111882db36c8b614455c85de32ec9a8",
+      "translationHash": "432a83ce1975f9fc5f98cf9ee6edf4e3d201a959e54e65235c72fbc0af775c6c",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/physics-laser/review.json",
+      "evidenceHash": "4e1c0f8c6e84bdb6e7dc30c36714f9946c20e2be7face11c6f190c92c359d58f"
+    },
+    "post/physics-laser/index.es.md": {
+      "source": "post/physics-laser/index.md",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "f4eafe3f08a5b65d7d3e8f99055e8b3bb111882db36c8b614455c85de32ec9a8",
+      "translationHash": "2b90f30bcb095befd83b586bea5264a064bb1d4c8fe06b2538549894a3e79359",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/physics-laser/review.json",
+      "evidenceHash": "2806142c4ffb9e62d7e3425ce219330701f56ab5050833d66c1c95fdc8bb3792"
+    },
+    "post/physics-laser/index.fr.md": {
+      "source": "post/physics-laser/index.md",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "f4eafe3f08a5b65d7d3e8f99055e8b3bb111882db36c8b614455c85de32ec9a8",
+      "translationHash": "f5099f5c95443d82b341546919e61bf150a6b53de12977fb2cb38ead3210d049",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/physics-laser/review.json",
+      "evidenceHash": "eadce86d5e209caa97628c845a346131c4d6698a44167f4ee4a773236b0606dd"
+    },
+    "post/physics-laser/index.hi.md": {
+      "source": "post/physics-laser/index.md",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "f4eafe3f08a5b65d7d3e8f99055e8b3bb111882db36c8b614455c85de32ec9a8",
+      "translationHash": "c0250eea3f5fdd6893dd76082271dd70e2f56cd84d40651c909d644f0c34c366",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/physics-laser/review.json",
+      "evidenceHash": "65ec9b3a0b8c21a0412c2d87efc10716875e2b9a64ff389744b010afb74cc71b"
+    },
+    "post/physics-laser/index.id.md": {
+      "source": "post/physics-laser/index.md",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "f4eafe3f08a5b65d7d3e8f99055e8b3bb111882db36c8b614455c85de32ec9a8",
+      "translationHash": "04a2b6441b509bb90070286b4f5e2b953ccee325ab8ad53610908b1450fce805",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/physics-laser/review.json",
+      "evidenceHash": "a8f3d83c951341775135f41e0fd7a81c578e04f7da4150951442bd287936c4bc"
+    },
+    "post/physics-laser/index.ko.md": {
+      "source": "post/physics-laser/index.md",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "f4eafe3f08a5b65d7d3e8f99055e8b3bb111882db36c8b614455c85de32ec9a8",
+      "translationHash": "2deeabffae43c32a3c79f5c9819b06af910f26ac371f934bceaea03786b10160",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/physics-laser/review.json",
+      "evidenceHash": "c690c9b82a01f368f0e771f7ed60095c6813631ce8f0481cb69b1271bcdbac8e"
+    },
+    "post/physics-laser/index.pt.md": {
+      "source": "post/physics-laser/index.md",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "f4eafe3f08a5b65d7d3e8f99055e8b3bb111882db36c8b614455c85de32ec9a8",
+      "translationHash": "494557f9fa69804b4eb32eebdad64859735c3a3b6ab1f560a187ea72686bce61",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/physics-laser/review.json",
+      "evidenceHash": "50b206e1a09c9ef7db6af17975d4185cce84f4d5ad320be78f4f2d948f64f886"
+    },
+    "post/physics-laser/index.ru.md": {
+      "source": "post/physics-laser/index.md",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "f4eafe3f08a5b65d7d3e8f99055e8b3bb111882db36c8b614455c85de32ec9a8",
+      "translationHash": "6c26d5313ab71f695875b4268200b528952abfed0533c3771e5ce2f725f3a4e4",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/physics-laser/review.json",
+      "evidenceHash": "875fa412d47a4b23ca350d220f8af945cd336056c4e29111ad3057d794f85a98"
+    },
+    "post/physics-laser/index.zh-cn.md": {
+      "source": "post/physics-laser/index.md",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "f4eafe3f08a5b65d7d3e8f99055e8b3bb111882db36c8b614455c85de32ec9a8",
+      "translationHash": "44520f542610a966af18a468acf319e8ae044466eb426c02e3ba90d2eb43d168",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/physics-laser/review.json",
+      "evidenceHash": "6a23d06ceb63be8c16c6768e3095c2b47bdf80e8a29c1342bdefac37cf14c369"
+    },
+    "post/physics-laser/index.zh-tw.md": {
+      "source": "post/physics-laser/index.md",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "f4eafe3f08a5b65d7d3e8f99055e8b3bb111882db36c8b614455c85de32ec9a8",
+      "translationHash": "e6b14182f427aeefa4f59e0ac5ad18ec63da1e19713d3218d2d80dd82f4488df",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/physics-laser/review.json",
+      "evidenceHash": "92a08674a94691182fb703349d27dc62db5755efc6f0fb20c020d3d2a9acdc51"
     }
   },
   "updatedAt": "2026-12-22"

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "article": "post/physics-laser",
+  "updatedAt": "2026-12-22",
+  "reviewer": "Codex (AI)",
+  "status": "all_existing_translations_reviewed_pending_site_checks",
+  "source": {
+    "file": "post/physics-laser/index.md",
+    "hash": "f4eafe3f08a5b65d7d3e8f99055e8b3bb111882db36c8b614455c85de32ec9a8"
+  },
+  "translationInventory": {
+    "existingLocales": [
+      "ar",
+      "de",
+      "en",
+      "es",
+      "fr",
+      "hi",
+      "id",
+      "ko",
+      "pt",
+      "ru",
+      "zh-cn",
+      "zh-tw"
+    ],
+    "missingLocales": [
+      "th"
+    ],
+    "checkedAgainstBundle": "content/post/physics-laser"
+  },
+  "completedScope": "Compared all twelve existing editions with the current Japanese source, covering title and metadata, all five sections, conclusion, equations, Mermaid diagram, technical terms and cited links. Recorded source and translation hashes for each locale.",
+  "remaining": [
+    "Native-language and laser-physics specialist sign-off has not been recorded.",
+    "External link availability was not exhaustively checked.",
+    "Full-site build, rendered-page/accessibility, publication and post-publication checks remain pending."
+  ]
+}

@@ -11,112 +11,88 @@ tags: ["laser", "optics", "quantum"]
 
 # Fisika: Cara Kerja Laser - Emisi Terstimulasi, Inversi Populasi, dan Penguatan Cahaya
 
-Dalam peradaban modern saat ini, teknologi laser telah menjadi pilar penting yang menopang kehidupan sehari-hari. Mulai dari kabel serat optik bawah laut yang mengalirkan data internet global dan pemindai kode batang di pusat perbelanjaan, hingga bedah refraksi mata, pemotongan presisi baja industri, dan sensor LiDAR pada mobil otonom, teknologi laser hadir di berbagai sektor industri mutakhir.
+Laser digunakan di banyak bidang, termasuk komunikasi serat optik, pemindaian kode batang, kedokteran, pemrosesan material, dan LiDAR.
 
-Meskipun sangat populer, tidak banyak orang yang memahami arti sebenarnya dari kata **LASER** atau mekanisme fisika kuantum yang mendasarinya. LASER merupakan singkatan dari **"Light Amplification by Stimulated Emission of Radiation"** (Penguatan Cahaya melalui Emisi Radiasi Terstimulasi).
+“LASER” merupakan singkatan dari “Light Amplification by Stimulated Emission of Radiation” (penguatan cahaya melalui emisi terstimulasi radiasi).
 
-Artikel ini mengulas secara mendalam prinsip operasional laser berdasarkan tiga pilar utamanya: **Emisi Terstimulasi (Stimulated Emission)**, **Inversi Populasi (Population Inversion)**, dan **Resonator Optik (Optical Resonator)**.
+Artikel ini menjelaskan tiga bagian dasar kerja laser: emisi terstimulasi, inversi populasi, dan resonator optik.
 
-## 1. Interaksi Cahaya dan Atom: Tiga Proses Radiasi Einstein
+## 1. Cahaya dan Atom: Absorpsi, Emisi Spontan, dan Emisi Terstimulasi
 
-Untuk memahami cara kerja laser, kita harus meninjau interaksi kuantum antara foton dan elektron dalam atom. Pada tahun 1917, Albert Einstein membuktikan bahwa interaksi antara cahaya dan materi dikendalikan oleh tiga proses mikroskopis utama:
+Dalam makalah tahun 1917, Albert Einstein membahas interaksi radiasi dengan materi dan memperkenalkan koefisien untuk absorpsi, emisi spontan, dan emisi terstimulasi ([makalah](https://www.rle.mit.edu/cua_pub/8.421_S16/Papers/Einstein%201917.pdf)). Membedakan proses-proses ini penting untuk memahami laser.
 
-### Penyerapan (Absorption)
-Ketika atom berada pada tingkat energi rendah (keadaan dasar: $E_1$), kedatangan foton dengan energi tepat $h\nu = E_2 - E_1$ ($h$ adalah konstanta Planck, $\nu$ adalah frekuensi cahaya) akan diserap oleh elektron, menyebabkannya bertransisi ke tingkat energi yang lebih tinggi (keadaan tereksitasi: $E_2$).
+### Absorpsi
+Ketika atom berada pada keadaan energi yang lebih rendah ($E_1$), atom dapat menyerap cahaya dengan energi yang sesuai dengan selisih transisi $h\nu=E_2-E_1$ dan berpindah ke keadaan yang lebih tinggi ($E_2$). Di sini, $h$ adalah konstanta Planck dan $\nu$ adalah frekuensi cahaya.
 
-### Emisi Spontan (Spontaneous Emission)
-Atom pada keadaan tereksitasi ($E_2$) bersifat tidak stabil. Tanpa rangsangan eksternal, atom tersebut akan meluruh kembali ke tingkat energi rendah ($E_1$) dengan melepaskan foton berenergi $E_2 - E_1$. Foton yang dipancarkan secara spontan ini memiliki arah, fase, dan polarisasi yang sepenuhnya acak. Inilah cahaya tidak koheren yang dihasilkan lampu pijar, lampu neon, dan Matahari.
+### Emisi Spontan
+Atom tereksitasi dapat berpindah secara probabilistik ke keadaan energi yang lebih rendah tanpa dirangsang oleh medan cahaya eksternal, sambil memancarkan cahaya dengan energi yang sesuai dengan selisih tingkat. Emisi ini tidak tersinkron fase dengan medan yang datang; distribusi arah dan polarisasinya bergantung pada transisi serta lingkungannya. Emisi spontan berperan dalam fluoresensi, tetapi cahaya Matahari adalah radiasi termal dari materi panas dan tidak dapat dijelaskan hanya sebagai emisi spontan dari atom yang terisolasi.
 
-### Emisi Terstimulasi (Stimulated Emission)
-Inilah proses kunci yang memungkinkan terciptanya laser. Ketika sebuah atom telah berada dalam keadaan tereksitasi $E_2$, dan sebutir foton eksternal berenergi tepat $E_2 - E_1$ melintas di dekatnya, medan elektromagnetik foton tersebut akan "menstimulasi" atom untuk meluruh ke keadaan dasar sambil memancarkan foton kedua.
-
-Hal yang luar biasa adalah foton baru yang dihasilkan merupakan **klon kuantum sempurna** dari foton yang memicunya: foton tersebut memiliki **panjang gelombang yang sama, fase yang sama, arah rambat yang sama, dan polarisasi yang sama persis**. Dengan demikian, satu foton yang masuk menghasilkan dua foton yang identik dan koheren sempurna, menghasilkan penguatan cahaya.
+### Emisi Terstimulasi
+Emisi terstimulasi merupakan proses utama dalam kerja laser. Ketika cahaya yang sesuai dengan energi transisi $h\nu=E_2-E_1$ berinteraksi dengan atom dalam keadaan tereksitasi $E_2$, atom dapat berpindah ke keadaan yang lebih rendah $E_1$ sambil memancarkan cahaya. Dalam deskripsi kuantum, emisi ini menambah foton ke mode optik yang sama dengan medan pemicunya sehingga okupansi foton pada mode tersebut meningkat. Hubungan fase, arah rambat, dan polarisasi bergantung pada mode medan dan transisinya. Proses ini memungkinkan penguatan optik.
 
 ```mermaid
 flowchart TD
-    A["Atom dalam Keadaan Tereksitasi (Energi E2)"] --> B["Foton Pemicu yang Datang (h*nu)"]
-    B --> C["Dua Foton Koheren yang Identik (2 * h*nu)"]
-    C --> D["Penguatan Muka Gelombang Cahaya Sefase"]
+    A["Atom dalam keadaan tereksitasi"] --> B["Cahaya datang dalam satu mode optik"]
+    B --> C["Emisi terstimulasi menambahkan cahaya ke mode yang sama"]
+    C --> D["Mode optik tersebut diperkuat"]
 ```
 
-## 2. Inversi Populasi (Population Inversion): Syarat Mutlak Penguatan Cahaya
+## 2. Inversi Populasi: Syarat untuk Penguatan Optik Bersih
 
-Jika emisi terstimulasi dapat menggandakan foton, mengapa benda-benda biasa di sekitar kita tidak memancarkan sinar laser secara alami?
+Agar medium laser menghasilkan penguatan optik bersih, emisi terstimulasi harus melampaui absorpsi pada transisi yang digunakan. Dalam kesetimbangan termal, distribusi Boltzmann biasanya membuat tingkat energi yang lebih rendah memiliki populasi lebih besar sehingga absorpsi dominan. Pada model sederhana dua tingkat dengan degenerasi yang sama, inversi dinyatakan dengan populasi tingkat atas yang lebih besar daripada tingkat bawah, $N_2>N_1$. Pada laser nyata, degenerasi tingkat dan kekuatan transisi juga berpengaruh; syarat yang relevan adalah adanya penguatan bersih pada transisi laser.
 
-Dalam kondisi kesetimbangan termal standar, distribusi atom pada tingkat-tingkat energi mematuhi **distribusi Boltzmann**. Jumlah atom pada keadaan dasar berenergi rendah ($N_1$) jauh lebih banyak daripada jumlah atom pada keadaan tereksitasi ($N_2$), yaitu $N_1 \gg N_2$.
-Ketika seberkas cahaya melewati medium tersebut, probabilitas penyerapan resonan jauh lebih tinggi daripada probabilitas emisi terstimulasi. Cahaya akan teredam secara eksponensial.
+### Eksitasi (pemompaan)
+Untuk membentuk inversi, energi harus diberikan dari luar agar medium dijauhkan dari kesetimbangan termal. Proses ini disebut pemompaan. Metodenya meliputi pemompaan optik menggunakan lampu atau laser lain, pemompaan listrik melalui pelepasan muatan atau injeksi arus, serta pemompaan kimia yang memanfaatkan energi reaksi kimia.
 
-Agar terjadi penguatan cahaya bersih (osilasi laser), kesetimbangan termal harus diubah menjadi kondisi non-ekuilibrium di mana **jumlah atom pada keadaan tereksitasi melebihi jumlah atom pada keadaan dasar ($N_2 > N_1$)**. Kondisi anomali termodinamika ini disebut **Inversi Populasi (Population Inversion)**.
+### Sistem tiga tingkat dan empat tingkat
+Laser rubi merupakan contoh umum sistem tiga tingkat. Atom dipompa dari keadaan dasar ke tingkat yang lebih tinggi, lalu dengan cepat relaksasi ke tingkat laser atas yang metastabil. Transisi laser mengembalikannya ke keadaan dasar. Karena tingkat laser bawah adalah keadaan dasar, sebagian besar atom perlu dipompa agar inversi tercapai.
 
-### Mekanisme Pemompaan (Pumping)
-Karena inversi populasi menyalahi kesetimbangan alami, energi eksternal harus dipompakan terus-menerus ke dalam medium untuk memaksa elektron naik ke tingkat energi atas. Proses ini disebut **pemompaan (pumping)**:
-- **Pemompaan Optik**: Menggunakan lampu kilat busur xenon berdaya tinggi atau dioda laser pembantu (umum pada laser zat padat seperti kristal rubi dan Nd:YAG).
-- **Pemompaan Elektrik (Pelepasan Gas & Injeksi Arus)**: Melalui pelepasan muatan listrik tegangan tinggi pada tabung gas (seperti laser He-Ne atau $\text{CO}_2$) atau injeksi arus maju pada sambungan p-n semikonduktor.
-- **Pemompaan Kimia**: Memanfaatkan energi eksotermik dari reaksi kimia berkecepatan tinggi.
+Laser Nd:YAG merupakan contoh umum sistem empat tingkat. Atom yang dipompa relaksasi ke tingkat laser atas, lalu setelah transisi laser segera meninggalkan tingkat laser bawah menuju keadaan dasar. Karena tingkat laser bawah tetap berpopulasi rendah, inversi umumnya lebih mudah dicapai daripada pada sistem tiga tingkat. Laser helium-neon juga merupakan sistem multitingkat, tetapi melibatkan perpindahan energi melalui tumbukan dari helium tereksitasi ke neon; sistem ini tidak tepat dijelaskan sebagai pemompaan langsung neon yang sederhana.
 
-### Sistem Tiga Tingkat vs Empat Tingkat
-Untuk membentuk inversi populasi secara efisien, media penguat laser memanfaatkan konfigurasi energi tiga atau empat tingkat:
+Contoh diagram tingkat energi dapat dilihat pada [catatan kuliah optika laser dari University of Arizona](https://wp.optics.arizona.edu/opti544/wp-content/uploads/sites/54/2021/03/OPTI-544-Lecture-Posted-03222021.pdf).
 
-* **Sistem Tiga Tingkat (contoh: Laser Rubi)**:
-  Atom dipompa dari $E_1$ ke $E_3$, lalu meluruh cepat tanpa radiasi ke tingkat metastabil $E_2$. Emisi laser terjadi antara $E_2$ dan tingkat dasar $E_1$. Karena tingkat laser bawah adalah tingkat dasar tempat berkumpulnya sebagian besar atom, lebih dari 50% atom dalam medium harus dipompa ke atas hanya untuk mencapai ambang transparansi ($N_2 = N_1$), yang membutuhkan daya pompa sangat masif.
+## 3. Resonator Optik: Umpan Balik dan Osilasi Laser
 
-* **Sistem Empat Tingkat (contoh: Nd:YAG, He-Ne)**:
-  Atom dipompa dari $E_0$ ke $E_3$, meluruh ke $E_2$, bertransisi laser ke $E_1$, lalu meluruh sangat cepat kembali ke $E_0$. Karena tingkat bawah $E_1$ berada jauh di atas tingkat dasar termal, tingkat ini hampir kosong pada suhu kamar ($N_1 \approx 0$). Oleh karena itu, sedikit daya pompa sudah mampu menciptakan kondisi $N_2 > N_1$, memberikan efisiensi yang berkali-kali lipat lebih unggul.
+Dengan inversi populasi, medium penguat dapat memperkuat mode optik tertentu. Osilasi yang berkelanjutan memerlukan umpan balik untuk mengembalikan cahaya ke medium penguat. Banyak laser menggunakan resonator optik yang dibentuk oleh dua cermin di sekitar medium, tetapi ada pula rancangan lain seperti resonator cincin. Satu cermin memantulkan sebagian besar cahaya; kopler keluaran meneruskan sebagian cahaya sesuai rancangan. Tidak ada persentase refleksi atau transmisi tetap yang berlaku untuk semua laser.
 
-## 3. Resonator Optik: Umpan Balik dan Terjadinya Osilasi
+1. Pemompaan membentuk inversi populasi, sedangkan emisi spontan dan sumber lain menyediakan cahaya awal dalam mode resonator.
+2. Cahaya yang merambat dalam mode yang didukung resonator diperkuat saat melewati medium penguat.
+3. Resonator mengembalikan sebagian cahaya melalui medium. Osilasi dimulai ketika penguatan dalam satu putaran penuh dapat mengatasi rugi-rugi; sebagian cahaya lalu keluar melalui kopler keluaran.
+4. Laser nyata memiliki lebar garis dan koherensi yang terbatas, bergantung pada resonator, medium penguat, rugi-rugi, dan derau. Laser dapat beroperasi kontinu atau berpulsa.
 
-Inversi populasi menciptakan medium penguat cahaya. Namun, sekali lintasan cahaya melalui medium hanya menghasilkan penguatan yang sangat kecil. Untuk mengubah penguat tersebut menjadi osilator mandiri yang memancarkan berkas terarah berdaya tinggi, diperlukan lingkaran umpan balik optik positif berupa **Resonator Optik (Kavitas Optik)**.
+### Ambang Laser dan Persamaan Laju
 
-Resonator optik terdiri dari dua cermin yang dipasang sejajar pada kedua ujung medium aktif:
-1. **Cermin Pemantul Total (High Reflector)**: Memiliki reflektivitas mendekati 100%.
-2. **Cermin Pemantul Sebagian / Penggandeng Keluaran (Output Coupler)**: Memantulkan sebagian besar cahaya (95% hingga 99%) kembali ke dalam kavitas dan meneruskan sebagian kecil (1% hingga 5%) ke luar sebagai berkas sinar laser yang dapat dimanfaatkan.
+Ambang laser adalah kondisi saat penguatan dalam satu putaran penuh resonator mengimbangi rugi-rugi. Perubahan populasi dan medan optik terhadap waktu biasanya dijelaskan dengan persamaan laju yang saling terkopel, termasuk populasi tingkat energi dan jumlah foton di dalam resonator. Sebagai contoh terbatas, model sederhana dua tingkat dengan degenerasi sama dapat memakai persamaan berikut untuk kerapatan populasi tingkat atas:
 
-### Siklus Osilasi
-1. Saat pemompaan dimulai dan inversi populasi terbentuk, beberapa atom mengalami emisi spontan dan memancarkan foton awal.
-2. Foton yang bergerak sejajar dengan sumbu optik kavitas akan merangsang emisi terstimulasi secara berantai.
-3. Saat mencapai ujung kavitas, cermin memantulkan cahaya untuk melintasi medium berkali-kali.
-4. Pada setiap lintasan bolak-balik, emisi terstimulasi melipatgandakan jumlah foton yang sefase dan sefrekuensi secara eksponensial.
-5. Sebagian cahaya berdaya tinggi keluar menembus cermin semi-transparan membentuk **berkas sinar laser** yang stabil dan koheren.
+$$
+\frac{dN_2}{dt}=R-\frac{N_2}{\tau}-B\rho(\nu)(N_2-N_1)
+$$
 
-### Ambang Batas Laser dan Persamaan Laju
+Di sini, $N_2,N_1$ adalah kerapatan populasi tingkat, $R$ laju pemompaan per satuan volume, $\tau$ umur emisi spontan, $B$ koefisien Einstein untuk transisi terstimulasi, dan $\rho(\nu)$ kerapatan energi radiasi di sekitar frekuensi $\nu$. Persamaan tunggal ini hanya menggambarkan perubahan populasi tingkat atas. Perhitungan keluaran, proses penyalaan, atau osilasi relaksasi memerlukan model terkopel yang lebih lengkap, termasuk tingkat bawah, medan di dalam resonator, dan rugi-rugi resonator.
 
-Osilasi laser hanya akan terjadi jika penguatan optik dalam satu putaran melampaui total kehilangan daya di dalam kavitas (transmisi cermin, penyerapan, penghamburan). Titik kritis ini disebut **Ambang Batas Laser (Laser Threshold)**.
+## 4. Karakteristik Umum Radiasi Laser
 
-Dinamika populasi atom dan kerapatan foton dimodelkan melalui **Persamaan Laju (Rate Equations)**:
+Osilasi laser terjadi karena penguatan optik melalui emisi terstimulasi dan umpan balik dari resonator optik. Sifat yang teramati bergantung pada medium penguat, resonator, dan kondisi operasi. Berikut ini adalah kecenderungan umum, bukan sifat ideal yang selalu tercapai sempurna pada setiap laser.
 
-$$ \frac{dN_2}{dt} = R_p - \frac{N_2}{\tau} - B \rho(\nu) (N_2 - N_1) $$
+1. **Lebar spektrum yang sempit**: Banyak laser memiliki spektrum lebih sempit daripada sumber pita lebar karena resonator memilih frekuensi yang diperkuat. Lebar garis sebenarnya bergantung pada jenis laser dan kondisi operasinya; cahaya laser tidak benar-benar monokromatik.
+2. **Direksionalitas**: Resonator mengutamakan cahaya yang merambat pada arah tertentu, sehingga keluaran laser biasanya berupa berkas yang relatif sempit. Berkas tetap menyebar pada sudut tertentu yang bergantung pada desain dan panjang gelombang.
+3. **Koherensi**: Emisi terstimulasi memperkuat cahaya dalam mode optik yang mempertahankan hubungan fase dengan medan pemicunya. Pada laser nyata, korelasi fase terbatas dalam waktu dan jarak, serta dipengaruhi lebar garis dan derau.
+4. **Intensitas tinggi**: Memfokuskan daya optik yang cukup ke titik kecil dapat menghasilkan intensitas tinggi. Besarnya bergantung pada daya keluaran, ukuran titik fokus, durasi pulsa, dan kondisi operasi lainnya; tidak semua laser memiliki intensitas yang sama.
 
-Di mana:
-- $N_2, N_1$ adalah kerapatan populasi tingkat atas dan bawah,
-- $R_p$ adalah laju pemompaan volume,
-- $\tau$ adalah waktu paruh emisi spontan tingkat atas,
-- $B$ adalah koefisien Einstein untuk emisi terstimulasi,
-- $\rho(\nu)$ adalah kerapatan energi radiasi dalam kavitas.
-
-Penyelesaian persamaan ini digunakan untuk menghitung daya pompa ambang batas, daya keluaran stabil, dan karakteristik osilasi relaksasi.
-
-## 4. Empat Karakteristik Unggul Sinar Laser
-
-Melalui perpaduan emisi terstimulasi dan seleksi mode oleh resonator optik, sinar laser memiliki empat karakteristik istimewa yang tidak dimiliki oleh sumber cahaya biasa:
-
-1. **Monokromatisitas (Monochromaticity)**:
-   Transisi terjadi di antara tingkat kuantum yang sangat spesifik, menghasilkan lebar pita spektrum ($\Delta\lambda$) yang sangat sempit dan warna spektral yang luar biasa murni.
-2. **Direksionalitas (Directivity)**:
-   Hanya mode cahaya yang sejajar sumbu optik yang diperkuat berulang kali. Divergensi berkas sangat kecil; sinar laser yang ditembakkan ke permukaan Bulan sejauh hampir 400.000 km hanya melebar beberapa kilometer saja.
-3. **Koherensi (Spasial dan Temporal)**:
-   Semua foton bergerak sefase secara sempurna. **Koherensi spasial** memungkinkan pembuatan gambar holografi 3D; **koherensi temporal** menjaga keteraturan fase pada jarak rambat yang sangat jauh, memungkinkan deteksi gelombang gravitasi pada observatorium LIGO.
-4. **Intensitas dan Kerapatan Energi Tinggi (High Intensity)**:
-   Koherensi yang sempurna memungkinkan berkas difokuskan hingga batas difraksi pada titik berukuran mikrometer ($\sim 1\ \mu\text{m}$). Titik fokus ini menghasilkan kerapatan daya hingga tingkat gigawatt per sentimeter persegi yang sanggup menguapkan logam titanium atau memicu fusi nuklir terkurung inersial.
+Untuk pengantar tentang osilasi dan direksionalitas laser, lihat [OpenStax](https://openstax.org/books/university-physics-volume-3/pages/8-6-lasers) dan [Cambridge University Press](https://www.cambridge.org/core/books/abs/principles-of-photonics/laser-oscillation/EAE57C0DF25BCAC5FD21ECF4984F72C9).
 
 ## 5. Teknologi Terkini dan Prospek Masa Depan
 
-Kemajuan rekayasa material telah melahirkan berbagai jenis arsitektur laser:
+Sistem laser menggunakan berbagai medium penguat dan arsitektur.
 
-- **Dioda Laser Semikonduktor**: Berukuran mikroskopis dengan efisiensi konversi daya di atas 50%, menjadi penggerak utama komunikasi serat optik dan gawai elektronik.
-- **Laser Serat (Fiber Laser)**: Menggunakan serat silika terdoping unsur tanah jarang (seperti iterbium) sebagai media penguat. Disipasi panas yang prima dan daya multikilowatt menjadikannya standar utama dalam pemotongan dan pengelasan logam industri berat.
-- **Laser Pulsa Sangat Singkat (Fisika Femtodetik dan Attodetik)**:
-  Teknologi penguncian mode (Mode-locking) mampu memampatkan energi optik ke dalam pulsa femtodetik ($10^{-15}\text{ detik}$) atau attodetik ($10^{-18}\text{ detik}$). Karena pulsa berakhir sebelum panas merambat ke atom sekitar ("ablasi dingin"), laser ini digunakan dalam bedah refraksi mata presisi (SMILE) dan pemotongan wafer mikroprosesor. Hadiah Nobel Fisika tahun 2023 diberikan kepada pelopor laser attodetik yang berhasil merekam dinamika elektron di dalam atom secara langsung.
+- **Laser semikonduktor (dioda laser)** berukuran ringkas dan banyak digunakan dalam komunikasi optik serta perangkat CD, DVD, dan Blu-ray.
+- **Laser zat padat**, seperti Nd:YAG dan titanium-safir, menggunakan kristal atau kaca sebagai medium penguat. Bergantung pada rancangannya, laser ini digunakan untuk pemrosesan material, kedokteran, dan penelitian.
+- **Laser serat** menggunakan serat optik yang didoping unsur tanah jarang sebagai medium penguat. Laser ini dapat menghasilkan daya rata-rata tinggi dan kualitas berkas yang baik, serta digunakan antara lain untuk pemrosesan material industri.
+
+Penguncian mode menyelaraskan fase beberapa mode longitudinal di dalam resonator dan umum digunakan untuk menghasilkan pulsa ultra-pendek, terutama pada rentang femtodetik ($10^{-15}$ s). Pulsa attodetik ($10^{-18}$ s) dihasilkan dengan metode seperti pembangkitan harmonik tinggi; komponen harmonik yang koheren digabungkan untuk membentuk pulsa ultrasingkat. Nobel Fisika 2023 diberikan untuk metode eksperimental yang menghasilkan pulsa cahaya attodetik guna mempelajari dinamika elektron dalam materi ([Nobel Prize](https://www.nobelprize.org/uploads/2023/10/advanced-physicsprize2023-2.pdf)).
+
+Contoh-contohnya dijelaskan oleh [Cambridge University Press tentang laser semikonduktor](https://www.cambridge.org/core/books/abs/lasers-and-electrooptics/semiconductor-lasers/EAA0554B0EF2F6C4607891E1A8FB8D95), [panduan keselamatan laser dari Boston University](https://www.bu.edu/research/files/2017/03/BU-BMC-Laser-Safety-Manual-Rev3-V3-2016-10-13-reformat-FINAL1.pdf), dan [Lawrence Livermore National Laboratory tentang laser serat](https://lmf.llnl.gov/science/expanding-photonics-frontiers/fiber-lasers).
 
 ## Kesimpulan
 
-Mulai dari prediksi teoretis Einstein pada tahun 1917 hingga laser rubi pertama yang dinyalakan oleh Theodore Maiman pada tahun 1960, laser merupakan salah satu pencapaian terbesar dalam fisika kuantum terapan. Pengendalian tingkat energi atomik, inversi populasi, dan resonator optik telah memberikan umat manusia instrumen cahaya paling presisi dan berdaya guna tinggi sepanjang sejarah.
+Pada 1917, teori kuantum radiasi Einstein membahas emisi terstimulasi, proses yang kemudian digunakan pada laser. Pada Mei 1960, Theodore Maiman dan rekan-rekannya mendemonstrasikan laser pertama yang berfungsi, dengan rubi sebagai medium penguat. Laser menggabungkan penguatan optik, inversi populasi, dan umpan balik; sifatnya bergantung pada desain. Kini laser digunakan dalam komunikasi, pengukuran, penelitian, manufaktur, dan kedokteran ([makalah Einstein tahun 1917](https://www.rle.mit.edu/cua_pub/8.421_S16/Papers/Einstein%201917.pdf); [sejarah laser pertama dari HRL Laboratories](https://www.hrl.com/lasers/lsr_laser.html)).

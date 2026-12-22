@@ -1,0 +1,435 @@
+{
+  "version": 1,
+  "article": "post/physics-laser",
+  "reviewedAt": "2026-12-21",
+  "reviewer": "Codex (AI)",
+  "sourceHash": "f4eafe3f08a5b65d7d3e8f99055e8b3bb111882db36c8b614455c85de32ec9a8",
+  "scope": "Full AI cross-language review completed for the Japanese source and all twelve available translations, including the title and metadata, introduction, Sections 1–5, conclusion, terminology, formulas, Mermaid diagram, and cited references. All twelve translation records match their exact current source and translation hashes. Native-language/specialist signoff, exhaustive external-link availability checks, and production publication confirmation remain pending.",
+  "reviews": {
+    "post/physics-laser/index.ar.md": {
+      "source": "post/physics-laser/index.md",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "f4eafe3f08a5b65d7d3e8f99055e8b3bb111882db36c8b614455c85de32ec9a8",
+      "translationHash": "da2b66b98c81761ae14c9c5278e4cb967d17c551bc63bacd30a9667c02544dc0",
+      "reviewKind": "ai",
+      "summary": "Full AI cross-language review of the Arabic title, metadata, introduction, Sections 1–5, equation, Mermaid diagram, conclusion, terminology and cited links against the current Japanese source. Standardized الانقلاب السكاني for population inversion. Replaced the overstated “exceptional physical properties” heading with “common properties” and clarified that attosecond pulses form through coherent combination of high harmonics. External link availability and rendered/deployed output remain pending.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared title, description, introduction, all sections and conclusion with Japanese; corrected the overstated section 4 heading and clarified attosecond pulse formation."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Standardized الانقلاب السكاني for population inversion and checked Arabic terms for stimulated emission, optical mode, gain medium, resonator, output coupler, linewidth, coherence, mode locking and laser categories."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked transition energy, equal-degeneracy scope of N2>N1, rate-equation notation and quantities, and femtosecond/attosecond exponents. No unsupported numerical calculation was added."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code blocks are present. Checked Mermaid diagram labels and their consistency with same-mode amplification."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared link destinations and anchor meanings with the source and reviewed nearby factual claims. External link availability was not exhaustively rechecked in this pass."
+        }
+      },
+      "limitations": [
+        "AI review only; no native-language editor or laser-physics specialist has confirmed the Arabic prose.",
+        "External link availability and build, rendered-page, deployment and live-site verification remain pending."
+      ]
+    },
+    "post/physics-laser/index.de.md": {
+      "source": "post/physics-laser/index.md",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "f4eafe3f08a5b65d7d3e8f99055e8b3bb111882db36c8b614455c85de32ec9a8",
+      "translationHash": "0a68029e8cce727436ff7ae39c601856545bd43e9ac83ae2474ef8b21f7bd72f",
+      "reviewKind": "ai",
+      "summary": "Full AI cross-language review of the German title, metadata, introduction, Sections 1–5, equation, Mermaid diagram, conclusion, terminology and cited links against the current Japanese source. Replaced the overstated “four outstanding properties” heading with “common properties” and clarified that attosecond pulses form through coherent combination of high harmonics. Checked qualifications around inversion, resonators, laser properties, system examples and output modeling. External link availability and rendered/deployed output remain pending.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared title, description, introduction, all sections and conclusion with Japanese; corrected the overstated section 4 heading and clarified attosecond pulse formation."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked German terminology for stimulated emission, optical mode, population inversion, gain medium, resonator, output coupler, linewidth, coherence, mode locking and laser categories."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked transition energy, equal-degeneracy scope of N2>N1, rate-equation notation and quantities, and femtosecond/attosecond exponents. No unsupported numerical calculation was added."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code blocks are present. Checked Mermaid diagram labels and their consistency with same-mode amplification."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared link destinations and anchor meanings with the source and reviewed nearby factual claims. External link availability was not exhaustively rechecked in this pass."
+        }
+      },
+      "limitations": [
+        "AI review only; no native-language editor or laser-physics specialist has confirmed the German prose.",
+        "External link availability and build, rendered-page, deployment and live-site verification remain pending."
+      ]
+    },
+    "post/physics-laser/index.en.md": {
+      "source": "post/physics-laser/index.md",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "f4eafe3f08a5b65d7d3e8f99055e8b3bb111882db36c8b614455c85de32ec9a8",
+      "translationHash": "432a83ce1975f9fc5f98cf9ee6edf4e3d201a959e54e65235c72fbc0af775c6c",
+      "reviewKind": "ai",
+      "summary": "Full AI cross-language review of the English title, metadata, introduction, Sections 1–5, equations, Mermaid diagram, conclusion, terminology and cited links against the current Japanese source. Changed “Four Defining Characteristics” to “Common Properties” because the source describes general properties rather than universal defining traits. Clarified that attosecond pulses form through coherent combination of high harmonics. Confirmed the equal-degeneracy scope of the simplified population equation, the distinctions among absorption/spontaneous/stimulated emission, the qualified laser-system examples, and the translated links. No executable code appears in the article; Mermaid labels and equation notation were checked. External link availability and rendered/deployed output remain to be checked.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared title, description, introduction, every section, conclusion, examples and qualifications with the Japanese source; corrected the section 4 title overstatement and attosecond pulse description."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked translations of stimulated emission, optical mode, population inversion, gain medium, resonator, output coupler, linewidth, coherence, mode locking and laser categories for consistent use."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked transition energy, equal-degeneracy condition for N2>N1, rate-equation symbols and units, and femtosecond/attosecond exponents against the source. No computed numerical output is asserted."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code blocks are present. Checked the Mermaid diagram wording and its consistency with same-mode amplification."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared link destinations and anchor meaning with the source and reviewed claims around cited references. External link availability was not exhaustively rechecked in this pass."
+        }
+      },
+      "limitations": [
+        "AI review only; no native-language editor or laser-physics specialist has confirmed the English prose.",
+        "External link availability and build, rendered-page, deployment and live-site verification remain pending."
+      ]
+    },
+    "post/physics-laser/index.es.md": {
+      "source": "post/physics-laser/index.md",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "f4eafe3f08a5b65d7d3e8f99055e8b3bb111882db36c8b614455c85de32ec9a8",
+      "translationHash": "2b90f30bcb095befd83b586bea5264a064bb1d4c8fe06b2538549894a3e79359",
+      "reviewKind": "ai",
+      "summary": "Full AI cross-language review of the Spanish title, metadata, introduction, Sections 1–5, equation, Mermaid diagram, conclusion, terminology and cited links against the current Japanese source. Replaced the overstated “four singular properties” heading with “common properties” and clarified that attosecond pulses form through coherent combination of high harmonics. Checked qualifications around inversion, resonators, laser properties, system examples and output modeling. External link availability and rendered/deployed output remain pending.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared title, description, introduction, all sections and conclusion with Japanese; corrected the overstated section 4 heading and clarified attosecond pulse formation."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Spanish terminology for stimulated emission, optical mode, population inversion, gain medium, resonator, output coupler, linewidth, coherence, mode locking and laser categories."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked transition energy, equal-degeneracy scope of N2>N1, rate-equation notation and quantities, and femtosecond/attosecond exponents. No unsupported numerical calculation was added."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code blocks are present. Checked Mermaid diagram labels and their consistency with same-mode amplification."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared link destinations and anchor meanings with the source and reviewed nearby factual claims. External link availability was not exhaustively rechecked in this pass."
+        }
+      },
+      "limitations": [
+        "AI review only; no native-language editor or laser-physics specialist has confirmed the Spanish prose.",
+        "External link availability and build, rendered-page, deployment and live-site verification remain pending."
+      ]
+    },
+    "post/physics-laser/index.fr.md": {
+      "source": "post/physics-laser/index.md",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "f4eafe3f08a5b65d7d3e8f99055e8b3bb111882db36c8b614455c85de32ec9a8",
+      "translationHash": "f5099f5c95443d82b341546919e61bf150a6b53de12977fb2cb38ead3210d049",
+      "reviewKind": "ai",
+      "summary": "Full AI cross-language review of the French title, metadata, introduction, Sections 1–5, equation, Mermaid diagram, conclusion, terminology and cited links against the current Japanese source. Replaced the overstated “four remarkable properties” heading with “common properties” and clarified that attosecond pulses form through coherent combination of high harmonics. Checked qualifications around inversion, resonators, laser properties, system examples and output modeling. External link availability and rendered/deployed output remain pending.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared title, description, introduction, all sections and conclusion with Japanese; corrected the overstated section 4 heading and clarified attosecond pulse formation."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked French terminology for stimulated emission, optical mode, population inversion, gain medium, resonator, output coupler, linewidth, coherence, mode locking and laser categories."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked transition energy, equal-degeneracy scope of N2>N1, rate-equation notation and quantities, and femtosecond/attosecond exponents. No unsupported numerical calculation was added."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code blocks are present. Checked Mermaid diagram labels and their consistency with same-mode amplification."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared link destinations and anchor meanings with the source and reviewed nearby factual claims. External link availability was not exhaustively rechecked in this pass."
+        }
+      },
+      "limitations": [
+        "AI review only; no native-language editor or laser-physics specialist has confirmed the French prose.",
+        "External link availability and build, rendered-page, deployment and live-site verification remain pending."
+      ]
+    },
+    "post/physics-laser/index.hi.md": {
+      "source": "post/physics-laser/index.md",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "f4eafe3f08a5b65d7d3e8f99055e8b3bb111882db36c8b614455c85de32ec9a8",
+      "translationHash": "c0250eea3f5fdd6893dd76082271dd70e2f56cd84d40651c909d644f0c34c366",
+      "reviewKind": "ai",
+      "summary": "Full AI cross-language review of the Hindi title, metadata, introduction, Sections 1–5, equation, Mermaid diagram, conclusion, terminology and cited links against the current Japanese source. Standardized जनसंख्या व्युत्क्रमण for population inversion. Replaced the overstated “four unique characteristics” heading with “common properties” and clarified that attosecond pulses form through coherent combination of high harmonics. External link availability and rendered/deployed output remain pending.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared title, description, introduction, all sections and conclusion with Japanese; corrected the overstated section 4 heading and clarified attosecond pulse formation."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Standardized जनसंख्या व्युत्क्रमण for population inversion and checked Hindi terms for stimulated emission, optical mode, gain medium, resonator, output coupler, linewidth, coherence, mode locking and laser categories."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked transition energy, equal-degeneracy scope of N2>N1, rate-equation notation and quantities, and femtosecond/attosecond exponents. No unsupported numerical calculation was added."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code blocks are present. Checked Mermaid diagram labels and their consistency with same-mode amplification."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared link destinations and anchor meanings with the source and reviewed nearby factual claims. External link availability was not exhaustively rechecked in this pass."
+        }
+      },
+      "limitations": [
+        "AI review only; no native-language editor or laser-physics specialist has confirmed the Hindi prose.",
+        "External link availability and build, rendered-page, deployment and live-site verification remain pending."
+      ]
+    },
+    "post/physics-laser/index.id.md": {
+      "source": "post/physics-laser/index.md",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "f4eafe3f08a5b65d7d3e8f99055e8b3bb111882db36c8b614455c85de32ec9a8",
+      "translationHash": "04a2b6441b509bb90070286b4f5e2b953ccee325ab8ad53610908b1450fce805",
+      "reviewKind": "ai",
+      "summary": "Full AI cross-language review of the Indonesian title, metadata, introduction, Sections 1–5, equation, Mermaid diagram, conclusion, terminology and cited links against the current Japanese source. Replaced the overstated “four excellent characteristics” heading with “common characteristics” and clarified that attosecond pulses form through coherent combination of high harmonics. Checked qualifications around inversion, resonators, laser properties, system examples and output modeling. External link availability and rendered/deployed output remain pending.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared title, description, introduction, all sections and conclusion with Japanese; corrected the overstated section 4 heading and clarified attosecond pulse formation."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Indonesian terminology for stimulated emission, optical mode, population inversion, gain medium, resonator, output coupler, linewidth, coherence, mode locking and laser categories."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked transition energy, equal-degeneracy scope of N2>N1, rate-equation notation and quantities, and femtosecond/attosecond exponents. No unsupported numerical calculation was added."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code blocks are present. Checked Mermaid diagram labels and their consistency with same-mode amplification."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared link destinations and anchor meanings with the source and reviewed nearby factual claims. External link availability was not exhaustively rechecked in this pass."
+        }
+      },
+      "limitations": [
+        "AI review only; no native-language editor or laser-physics specialist has confirmed the Indonesian prose.",
+        "External link availability and build, rendered-page, deployment and live-site verification remain pending."
+      ]
+    },
+    "post/physics-laser/index.ko.md": {
+      "source": "post/physics-laser/index.md",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "f4eafe3f08a5b65d7d3e8f99055e8b3bb111882db36c8b614455c85de32ec9a8",
+      "translationHash": "2deeabffae43c32a3c79f5c9819b06af910f26ac371f934bceaea03786b10160",
+      "reviewKind": "ai",
+      "summary": "Full AI cross-language review of the Korean title, metadata, introduction, Sections 1–5, equation, Mermaid diagram, conclusion, terminology and cited links against the current Japanese source. Standardized population inversion as 밀도 반전 to match the title and common technical usage. Replaced the overstated “four outstanding properties” heading with “general properties” and clarified that attosecond pulses form through coherent combination of high harmonics. External link availability and rendered/deployed output remain pending.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared title, description, introduction, all sections and conclusion with Japanese; corrected the overstated section 4 heading and clarified attosecond pulse formation."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Standardized 밀도 반전 for population inversion and checked Korean terms for stimulated emission, optical mode, gain medium, resonator, output coupler, linewidth, coherence, mode locking and laser categories."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked transition energy, equal-degeneracy scope of N2>N1, rate-equation notation and quantities, and femtosecond/attosecond exponents. No unsupported numerical calculation was added."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code blocks are present. Checked Mermaid diagram labels and their consistency with same-mode amplification."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared link destinations and anchor meanings with the source and reviewed nearby factual claims. External link availability was not exhaustively rechecked in this pass."
+        }
+      },
+      "limitations": [
+        "AI review only; no native-language editor or laser-physics specialist has confirmed the Korean prose.",
+        "External link availability and build, rendered-page, deployment and live-site verification remain pending."
+      ]
+    },
+    "post/physics-laser/index.pt.md": {
+      "source": "post/physics-laser/index.md",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "f4eafe3f08a5b65d7d3e8f99055e8b3bb111882db36c8b614455c85de32ec9a8",
+      "translationHash": "494557f9fa69804b4eb32eebdad64859735c3a3b6ab1f560a187ea72686bce61",
+      "reviewKind": "ai",
+      "summary": "Full AI cross-language review of the Portuguese title, metadata, introduction, Sections 1–5, equation, Mermaid diagram, conclusion, terminology and cited links against the current Japanese source. Replaced the overstated “four distinctive properties” heading with “common properties” and clarified that attosecond pulses form through coherent combination of high harmonics. Checked qualifications around inversion, resonators, laser properties, system examples and output modeling. External link availability and rendered/deployed output remain pending.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared title, description, introduction, all sections and conclusion with Japanese; corrected the overstated section 4 heading and clarified attosecond pulse formation."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Portuguese terminology for stimulated emission, optical mode, population inversion, gain medium, resonator, output coupler, linewidth, coherence, mode locking and laser categories."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked transition energy, equal-degeneracy scope of N2>N1, rate-equation notation and quantities, and femtosecond/attosecond exponents. No unsupported numerical calculation was added."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code blocks are present. Checked Mermaid diagram labels and their consistency with same-mode amplification."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared link destinations and anchor meanings with the source and reviewed nearby factual claims. External link availability was not exhaustively rechecked in this pass."
+        }
+      },
+      "limitations": [
+        "AI review only; no native-language editor or laser-physics specialist has confirmed the Portuguese prose.",
+        "External link availability and build, rendered-page, deployment and live-site verification remain pending."
+      ]
+    },
+    "post/physics-laser/index.ru.md": {
+      "source": "post/physics-laser/index.md",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "f4eafe3f08a5b65d7d3e8f99055e8b3bb111882db36c8b614455c85de32ec9a8",
+      "translationHash": "6c26d5313ab71f695875b4268200b528952abfed0533c3771e5ce2f725f3a4e4",
+      "reviewKind": "ai",
+      "summary": "Full AI cross-language review of the Russian title, metadata, introduction, Sections 1–5, equation, Mermaid diagram, conclusion, terminology and cited links against the current Japanese source. Replaced the overstated “four unique properties” heading with “common properties” and clarified that attosecond pulses form through coherent combination of high harmonics. Checked qualifications around inversion, resonators, laser properties, system examples and output modeling. External link availability and rendered/deployed output remain pending.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared title, description, introduction, all sections and conclusion with Japanese; corrected the overstated section 4 heading and clarified attosecond pulse formation."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Russian terminology for stimulated emission, optical mode, population inversion, gain medium, resonator, output coupler, linewidth, coherence, mode locking and laser categories."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked transition energy, equal-degeneracy scope of N2>N1, rate-equation notation and quantities, and femtosecond/attosecond exponents. No unsupported numerical calculation was added."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code blocks are present. Checked Mermaid diagram labels and their consistency with same-mode amplification."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared link destinations and anchor meanings with the source and reviewed nearby factual claims. External link availability was not exhaustively rechecked in this pass."
+        }
+      },
+      "limitations": [
+        "AI review only; no native-language editor or laser-physics specialist has confirmed the Russian prose.",
+        "External link availability and build, rendered-page, deployment and live-site verification remain pending."
+      ]
+    },
+    "post/physics-laser/index.zh-cn.md": {
+      "source": "post/physics-laser/index.md",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "f4eafe3f08a5b65d7d3e8f99055e8b3bb111882db36c8b614455c85de32ec9a8",
+      "translationHash": "44520f542610a966af18a468acf319e8ae044466eb426c02e3ba90d2eb43d168",
+      "reviewKind": "ai",
+      "summary": "Full AI cross-language review of the Simplified Chinese title, metadata, introduction, Sections 1–5, equation, Mermaid diagram, conclusion, terminology and cited links against the current Japanese source. Replaced the overstated “four great defining traits” heading with “common properties” and clarified that attosecond pulses form through coherent combination of high harmonics. Checked qualifications around inversion, resonators, laser properties, system examples and output modeling. External link availability and rendered/deployed output remain pending.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared title, description, introduction, all sections and conclusion with Japanese; corrected the overstated section 4 heading and clarified attosecond pulse formation."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked consistent Simplified Chinese terminology for stimulated emission, optical mode, population inversion, gain medium, resonator, output coupler, linewidth, coherence, mode locking and laser categories."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked transition energy, equal-degeneracy scope of N2>N1, rate-equation notation and quantities, and femtosecond/attosecond exponents. No unsupported numerical calculation was added."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code blocks are present. Checked Mermaid diagram labels and their consistency with same-mode amplification."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared link destinations and anchor meanings with the source and reviewed nearby factual claims. External link availability was not exhaustively rechecked in this pass."
+        }
+      },
+      "limitations": [
+        "AI review only; no native-language editor or laser-physics specialist has confirmed the Simplified Chinese prose.",
+        "External link availability and build, rendered-page, deployment and live-site verification remain pending."
+      ]
+    },
+    "post/physics-laser/index.zh-tw.md": {
+      "source": "post/physics-laser/index.md",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "f4eafe3f08a5b65d7d3e8f99055e8b3bb111882db36c8b614455c85de32ec9a8",
+      "translationHash": "e6b14182f427aeefa4f59e0ac5ad18ec63da1e19713d3218d2d80dd82f4488df",
+      "reviewKind": "ai",
+      "summary": "Full AI cross-language review of the Traditional Chinese title, metadata, introduction, Sections 1–5, equation, Mermaid diagram, conclusion, terminology and cited links against the current Japanese source. Replaced the overstated “four great defining traits” heading with “common properties” and clarified that attosecond pulses form through coherent combination of high harmonics. Checked qualifications around inversion, resonators, laser properties, system examples and output modeling. External link availability and rendered/deployed output remain pending.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared title, description, introduction, all sections and conclusion with Japanese; corrected the overstated section 4 heading and clarified attosecond pulse formation."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked consistent Traditional Chinese terminology for stimulated emission, optical mode, population inversion, gain medium, resonator, output coupler, linewidth, coherence, mode locking and laser categories."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked transition energy, equal-degeneracy scope of N2>N1, rate-equation notation and quantities, and femtosecond/attosecond exponents. No unsupported numerical calculation was added."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code blocks are present. Checked Mermaid diagram labels and their consistency with same-mode amplification."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared link destinations and anchor meanings with the source and reviewed nearby factual claims. External link availability was not exhaustively rechecked in this pass."
+        }
+      },
+      "limitations": [
+        "AI review only; no native-language editor or laser-physics specialist has confirmed the Traditional Chinese prose.",
+        "External link availability and build, rendered-page, deployment and live-site verification remain pending."
+      ]
+    }
+  },
+  "limitations": [
+    "Review was performed by AI; no native-language editor or laser-physics specialist has confirmed the translations.",
+    "External link availability was not exhaustively checked for every cited URL.",
+    "Local Hugo build and generated-page checks passed, but deployment and live-site verification remain pending."
+  ]
+}

@@ -11,112 +11,88 @@ tags: ["laser", "optics", "quantum"]
 
 # Physique : Principes du Laser - Émission Stimulée, Inversion de Population et Amplification Optique
 
-Dans notre société moderne, le laser est devenu une technologie indispensable et omniprésente. Qu'il s'agisse des autoroutes de fibres optiques qui irriguent l'Internet mondial, des scanners de codes-barres, des bistouris chirurgicaux, des opérations de correction de la vision au laser, de la découpe industrielle des métaux ou des capteurs LiDAR indispensables aux véhicules autonomes, la technologie laser irrigue l'ensemble de l'appareil productif contemporain.
+Les lasers sont utilisés dans de nombreux domaines, notamment les communications par fibre optique, la lecture de codes-barres, la médecine, le traitement des matériaux et le LiDAR.
 
-Pourtant, peu de personnes connaissent la signification exacte de l'acronyme **LASER** ou les mécanismes microscopiques de physique quantique qui le sous-tendent. LASER signifie **« Light Amplification by Stimulated Emission of Radiation »** (Amplification de la lumière par émission stimulée de rayonnement).
+« LASER » est l’acronyme de « Light Amplification by Stimulated Emission of Radiation » (amplification de la lumière par émission stimulée de rayonnement).
 
-Cet article présente une analyse approfondie des principes physiques du laser, articulée autour de ses trois piliers fondateurs : **l'Émission Stimulée**, **l'Inversion de Population** et **la Cavité Résonnante Optique**.
+Cet article présente trois éléments essentiels du fonctionnement d’un laser : l’émission stimulée, l’inversion de population et le résonateur optique.
 
-## 1. Interaction Lumière-Matière : Les Trois Processus Fondamentaux d'Einstein
+## 1. Lumière et atomes : absorption, émission spontanée et émission stimulée
 
-Pour comprendre le fonctionnement d'un laser, il convient d'analyser la façon dont les photons interagissent avec les électrons atomiques. Dès 1917, Albert Einstein a démontré dans sa théorie quantique du rayonnement que l'interaction entre lumière et matière est régie par trois processus microscopiques majeurs :
+Dans un article de 1917, Albert Einstein a traité l’interaction entre le rayonnement et la matière et introduit des coefficients pour l’absorption, l’émission spontanée et l’émission stimulée ([article](https://www.rle.mit.edu/cua_pub/8.421_S16/Papers/Einstein%201917.pdf)). Distinguer ces processus est important pour comprendre les lasers.
 
 ### Absorption
-Lorsqu'un atome se trouve sur un niveau d'énergie fondamental ($E_1$), un photon incident possédant une énergie rigoureusement égale à $h\nu = E_2 - E_1$ ($h$ étant la constante de Planck et $\nu$ la fréquence de l'onde) peut être absorbé. L'atome capte cette énergie et franchit le saut quantique vers l'état excité ($E_2$).
+Lorsqu’un atome se trouve dans un état d’énergie inférieur ($E_1$), il peut absorber une lumière dont l’énergie correspond à l’écart de transition $h\nu=E_2-E_1$ et passer à l’état supérieur ($E_2$). Ici, $h$ est la constante de Planck et $\nu$ la fréquence de la lumière.
 
-### Émission Spontanée (Spontaneous Emission)
-Un atome situé dans un état excité ($E_2$) est intrinsèquement instable. Même en l'absence de toute perturbation extérieure, il retombe spontanément après une durée de vie moyenne vers l'état inférieur ($E_1$) en émettant un photon d'énergie $E_2 - E_1$. Ce photon est émis dans une direction spatiale imprévisible, avec une phase et une polarisation aléatoires. C'est cette émission incohérente qui engendre la lumière des ampoules classiques, des tubes néon et du Soleil.
+### Émission spontanée
+Un atome excité peut passer de façon probabiliste à un état d’énergie inférieur sans être stimulé par un champ lumineux externe et émettre une lumière dont l’énergie correspond à l’écart entre les niveaux. Cette émission n’est pas synchronisée en phase avec un champ incident ; ses distributions angulaire et de polarisation dépendent de la transition et de l’environnement. L’émission spontanée intervient dans la fluorescence, mais la lumière du Soleil est un rayonnement thermique de matière chaude et ne s’explique pas simplement par l’émission spontanée d’atomes isolés.
 
-### Émission Stimulée (Stimulated Emission)
-Ce processus constitue le cœur battant du laser. Si un atome se trouve déjà dans l'état excité $E_2$ et qu'un photon incident possédant l'énergie exacte $E_2 - E_1$ passe à proximité, le champ électromagnétique de ce photon va stimuler l'atome excité, provoquant sa désexcitation immédiate vers $E_1$.
-
-L'atome libère alors un second photon qui s'avère être un **clone quantique parfait** du photon incident : il possède **la même longueur d'onde, la même phase, la même direction de propagation et le même état de polarisation**. Un photon incident donne ainsi naissance à deux photons identiques et parfaitement cohérents, réalisant une amplification optique nette.
+### Émission stimulée
+L’émission stimulée est au cœur du fonctionnement du laser. Lorsqu’une lumière résonnant avec l’énergie de transition $h\nu=E_2-E_1$ interagit avec un atome dans l’état excité $E_2$, celui-ci peut passer à l’état inférieur $E_1$ et émettre de la lumière. Dans la description quantique, cette émission s’ajoute au même mode optique que le champ stimulant et augmente son occupation en photons. La relation de phase, la direction de propagation et la polarisation dépendent du mode du champ et de la transition. Ce processus permet l’amplification optique.
 
 ```mermaid
 flowchart TD
-    A["Atome à l'état excité (Énergie E2)"] --> B["Photon incident stimulant (h*nu)"]
-    B --> C["Deux photons cohérents et identiques (2 * h*nu)"]
-    C --> D["Amplification en phase du front d'onde"]
+    A["Atome dans un état excité"] --> B["Lumière incidente dans un mode optique"]
+    B --> C["L’émission stimulée ajoute de la lumière au même mode"]
+    C --> D["Ce mode optique est amplifié"]
 ```
 
-## 2. L'Inversion de Population : Condition Préalable à l'Amplification
+## 2. Inversion de population : condition du gain optique net
 
-Puisque l'émission stimulée permet de cloner les photons, pourquoi la matière ordinaire n'émet-elle pas spontanément des rayons laser ?
+Pour qu’un milieu laser fournisse un gain optique net, l’émission stimulée doit l’emporter sur l’absorption pour la transition utilisée. À l’équilibre thermique, la distribution de Boltzmann favorise généralement le niveau d’énergie inférieur, de sorte que l’absorption domine. Dans un modèle simple à deux niveaux de même dégénérescence, l’inversion se traduit par une population plus élevée au niveau supérieur qu’au niveau inférieur, $N_2>N_1$. Dans les lasers réels, la dégénérescence des niveaux et la force des transitions comptent aussi ; la condition pertinente est un gain net sur la transition laser.
 
-À l'équilibre thermodynamique standard, la répartition des atomes sur les différents niveaux d'énergie obéit rigoureusement à la **loi de distribution de Boltzmann**. La population atomique sur le niveau fondamental de basse énergie ($N_1$) est toujours immensément supérieure à la population sur le niveau excité ($N_2$), soit $N_1 \gg N_2$.
-Dans ces conditions, lorsqu'un faisceau lumineux traverse un milieu, la probabilité d'absorption résonnante l'emporte massivement sur celle d'émission stimulée, provoquant une atténuation exponentielle de la lumière.
+### Excitation (pompage)
+Pour créer l’inversion, il faut fournir de l’énergie de l’extérieur afin d’éloigner le milieu de l’équilibre thermique. C’est le pompage. On peut notamment utiliser le pompage optique par lampe ou autre laser, le pompage électrique par décharge ou injection de courant, et le pompage chimique qui exploite l’énergie d’une réaction chimique.
 
-Pour obtenir une amplification optique nette (oscillation laser), il faut obligatoirement briser cet équilibre thermique et créer une situation hors équilibre dans laquelle **le nombre d'atomes à l'état excité dépasse le nombre d'atomes à l'état fondamental ($N_2 > N_1$)**. Cet état s'appelle **l'Inversion de Population (Population Inversion)**.
+### Systèmes à trois et quatre niveaux
+Le laser à rubis est un exemple classique de système à trois niveaux. Les atomes sont pompés depuis l’état fondamental vers un niveau supérieur, puis se relaxent rapidement vers un niveau laser supérieur métastable. La transition laser les ramène à l’état fondamental. Comme le niveau laser inférieur est l’état fondamental, une grande fraction des atomes doit être pompée pour obtenir l’inversion.
 
-### Mécanismes de Pompage (Pumping)
-Pour créer et maintenir l'inversion de population, un apport continu d'énergie externe est indispensable : c'est le « pompage ». Plusieurs méthodes sont couramment employées :
-- **Pompage Optique** : Utilisation de lampes flash puissantes ou de diodes laser (fréquent pour les lasers solides comme le rubis ou le Nd:YAG).
-- **Pompage Électrique (Décharge ou Injection)** : Application d'une décharge haute tension dans un gaz (He-Ne, $\text{CO}_2$) ou injection d'un courant de polarisation directe à travers une jonction p-n semi-conductrice.
-- **Pompage Chimique** : Exploitation de l'énergie thermique et radiative dégagée lors de réactions chimiques violentes.
+Le laser Nd:YAG est un exemple classique de système à quatre niveaux. Les atomes pompés se relaxent vers le niveau laser supérieur puis, après la transition laser, quittent rapidement le niveau laser inférieur vers l’état fondamental. Ce niveau inférieur restant peu peuplé, l’inversion est généralement plus facile à obtenir que dans un système à trois niveaux. Le laser hélium-néon est lui aussi un système à plusieurs niveaux, mais il comporte un transfert d’énergie par collision de l’hélium excité vers le néon ; il ne se résume pas à un pompage direct simple du néon.
 
-### Systèmes à Trois et Quatre Niveaux
-Pour optimiser l'inversion de population, les milieux à gain mettent en œuvre des configurations d'énergie à 3 ou 4 niveaux :
+Pour des exemples de schémas de niveaux d’énergie, consultez les [notes de cours d’optique laser de l’Université d’Arizona](https://wp.optics.arizona.edu/opti544/wp-content/uploads/sites/54/2021/03/OPTI-544-Lecture-Posted-03222021.pdf).
 
-* **Système à Trois Niveaux (ex. Laser à Rubis)** :
-  Les atomes sont pompés du niveau fondamental $E_1$ vers le niveau supérieur $E_3$, puis retombent très rapidement par transition non radiative (chaleur) sur un état métastable intermédiaire $E_2$. L'émission laser a lieu entre $E_2$ et l'état fondamental $E_1$. Comme le niveau bas est le niveau fondamental où réside la totalité des atomes au repos, il est nécessaire d'exciter plus de la moitié de l'ensemble des atomes du cristal pour atteindre le seuil de transparence ($N_2 = N_1$), ce qui requiert des puissances de pompage considérables.
+## 3. Le résonateur optique : rétroaction et oscillation laser
 
-* **Système à Quatre Niveaux (ex. Nd:YAG, He-Ne)** :
-  Les atomes sont pompés de $E_0$ vers $E_3$, retombent sur le niveau métastable $E_2$, effectuent la transition laser vers le niveau $E_1$, puis se désexcitent très vite vers le niveau fondamental $E_0$. Comme le niveau bas $E_1$ est situé au-dessus du niveau fondamental thermique, il est pratiquement vide à température ambiante ($N_1 \approx 0$). Dès lors, un pompage modéré suffit à instaurer la condition $N_2 > N_1$, offrant un rendement énergétique nettement supérieur.
+En présence d’une inversion de population, un milieu amplificateur peut amplifier un mode optique donné. Le maintien de l’oscillation nécessite une rétroaction qui renvoie la lumière dans le milieu amplificateur. Beaucoup de lasers utilisent un résonateur optique composé de deux miroirs de part et d’autre du milieu, mais il existe d’autres configurations, comme les résonateurs en anneau. Un miroir réfléchit la majeure partie de la lumière ; le coupleur de sortie en transmet une fraction déterminée par la conception. Il n’existe pas de pourcentage fixe de réflexion ou de transmission valable pour tous les lasers.
 
-## 3. La Cavité Résonnante Optique : Rétroaction et Oscillation
+1. Le pompage crée l’inversion de population, tandis que l’émission spontanée et d’autres sources fournissent une lumière initiale dans les modes du résonateur.
+2. La lumière circulant dans les modes pris en charge par le résonateur est amplifiée lorsqu’elle traverse le milieu amplificateur.
+3. Le résonateur renvoie une partie de la lumière à travers le milieu. L’oscillation commence lorsque le gain par tour complet peut compenser les pertes ; une partie de la lumière sort alors par le coupleur.
+4. Un laser réel possède une largeur de raie et une cohérence finies, qui dépendent du résonateur, du milieu amplificateur, des pertes et du bruit. Un laser peut fonctionner en continu ou par impulsions.
 
-L'inversion de population confère au milieu des propriétés d'amplificateur optique. Cependant, lors d'un passage unique dans le milieu, l'amplification reste modeste. Pour convertir cet amplificateur en un oscillateur produisant un faisceau continu puissant et directif, il faut confiner la lumière dans une boucle de rétroaction positive : la **Cavité Résonnante Optique (Optical Resonator)**.
+### Seuil laser et équations de taux
 
-Cette cavité est formée de deux miroirs positionnés de part et d'autre du milieu actif selon l'axe optique :
-1. **Miroir à Réflectivité Maximale (High Reflector)** : Réflectivité proche de 100 %.
-2. **Miroir Semi-Réfléchissant / Coupleur de Sortie (Output Coupler)** : Réfléchit l'essentiel de la lumière vers la cavité (95 % à 99 %) et laisse échapper une petite fraction (1 % à 5 %), qui constitue le faisceau laser émis vers l'extérieur.
+Le seuil laser correspond à la condition où le gain sur un tour complet du résonateur compense les pertes. L’évolution temporelle des populations et du champ optique est généralement décrite par des équations de taux couplées, qui comprennent les populations des niveaux et le nombre de photons dans le résonateur. À titre d’exemple limité, un modèle simple à deux niveaux de même dégénérescence peut utiliser l’équation suivante pour la densité de population du niveau supérieur :
 
-### Cycle d'Oscillation
-1. Dès l'amorçage du pompage, l'inversion de population génère les premiers photons par émission spontanée.
-2. Les photons émis parallèlement à l'axe optique traversent le milieu et déclenchent des cascades d'émission stimulée.
-3. Arrivée aux extrémités, la lumière est renvoyée par les miroirs pour retraverser le milieu actif.
-4. À chaque aller-retour, l'émission stimulée multiplie exponentiellement le nombre de photons partageant la même fréquence et la même phase.
-5. Une fraction constante s'échappe par le miroir semi-transparent sous forme de **faisceau laser** puissant et cohérent.
+$$
+\frac{dN_2}{dt}=R-\frac{N_2}{\tau}-B\rho(\nu)(N_2-N_1)
+$$
 
-### Seuil Laser et Équations de Taux
+Ici, $N_2,N_1$ sont les densités de population des niveaux, $R$ le taux de pompage par unité de volume, $\tau$ la durée de vie de l’émission spontanée, $B$ le coefficient d’Einstein des transitions stimulées et $\rho(\nu)$ la densité d’énergie du rayonnement près de la fréquence $\nu$. Cette équation seule décrit uniquement la variation de la population du niveau supérieur. Le calcul de la sortie, du démarrage ou des oscillations de relaxation exige un modèle couplé plus complet comprenant le niveau inférieur, le champ dans le résonateur et les pertes.
 
-L'émission laser ne s'établit que si le gain optique par aller-retour compense l'ensemble des pertes de la cavité (transmission, diffusion, absorption). Ce seuil s'appelle le **Seuil d'Oscillation Laser (Laser Threshold)**.
+## 4. Propriétés Courantes du Rayonnement Laser
 
-L'évolution couplée des populations atomiques et de la densité de photons est modélisée par les **Équations de Taux (Rate Equations)** :
+L’oscillation laser résulte du gain optique produit par l’émission stimulée et de la rétroaction d’un résonateur optique. Les propriétés observées dépendent du milieu amplificateur, du résonateur et des conditions de fonctionnement. Les points suivants décrivent des tendances courantes, et non des propriétés idéales parfaitement réalisées par chaque laser.
 
-$$ \frac{dN_2}{dt} = R_p - \frac{N_2}{\tau} - B \rho(\nu) (N_2 - N_1) $$
+1. **Largeur spectrale étroite** : De nombreux lasers ont un spectre plus étroit que les sources à large bande, car le résonateur sélectionne les fréquences amplifiées. La largeur de raie réelle dépend du laser et de ses conditions de fonctionnement ; la lumière laser n’est pas parfaitement monochromatique.
+2. **Directivité** : Le résonateur favorise la propagation dans certaines directions ; le faisceau émis est donc généralement relativement étroit. Il diverge néanmoins selon un angle fini, qui dépend notamment de sa conception et de sa longueur d’onde.
+3. **Cohérence** : L’émission stimulée amplifie la lumière dans un mode optique qui conserve une relation de phase avec le champ stimulant. Dans un laser réel, la corrélation de phase est limitée dans le temps et l’espace et dépend de la largeur de raie et du bruit.
+4. **Forte intensité** : Concentrer une puissance optique suffisante sur une petite zone peut produire une forte intensité. Celle-ci dépend de la puissance de sortie, de la taille du foyer, de la durée d’impulsion et d’autres conditions ; elle n’est pas identique pour tous les lasers.
 
-Où :
-- $N_2, N_1$ sont les densités de population des niveaux concernés,
-- $R_p$ est le taux volumique de pompage,
-- $\tau$ est la durée de vie radiative d'émission spontanée,
-- $B$ est le coefficient d'Einstein pour l'émission stimulée,
-- $\rho(\nu)$ est la densité volumique d'énergie du rayonnement dans la cavité.
-
-La résolution de ces équations différentielles détermine la puissance de seuil, la puissance d'émission stable et les régimes d'oscillations de relaxation.
-
-## 4. Les Quatre Propriétés Remarquables du Faisceau Laser
-
-Grâce à la cohérence de l'émission stimulée et à la géométrie de la cavité résonnante, le faisceau laser possède quatre caractéristiques physiques hors du commun :
-
-1. **Monochromaticité (Monochromaticity)** :
-   La transition quantique intervenant entre deux niveaux très précis, la largeur spectrale ($\Delta\lambda$) est extrêmement étroite, conférant à la lumière une pureté de couleur inégalable.
-2. **Directivité (Directivity)** :
-   Seuls les modes optiques se propageant selon l'axe longitudinal survivent aux réflexions multiples. Le faisceau présente ainsi une divergence angulaire minime, lui permettant d'atteindre la Lune après 384 000 km avec une tache de quelques kilomètres seulement.
-3. **Cohérence Temporelle et Spatiale (Coherence)** :
-   Tous les photons oscillent rigoureusement en phase. La **cohérence spatiale** assure un front d'onde uniforme sur toute la section du faisceau (fondement de l'holographie) ; la **coherénce temporelle** maintient la stabilité de phase sur de très longues distances, permettant la mesure d'ondes gravitationnelles par interférométrie (LIGO/Virgo).
-4. **Focalisation et Densité d'Énergie Élevée (High Intensity)** :
-   La cohérence permet de focaliser le faisceau en un point de dimension micrométrique ($\sim 1\ \mu\text{m}$), atteignant des densités de puissance de l'ordre du gigawatt par centimètre carré, capables de sublimer les métaux ou d'initier la fusion nucléaire par confinement inertiel.
+Pour une introduction à l’oscillation et à la directivité des lasers, voir [OpenStax](https://openstax.org/books/university-physics-volume-3/pages/8-6-lasers) et [Cambridge University Press](https://www.cambridge.org/core/books/abs/principles-of-photonics/laser-oscillation/EAE57C0DF25BCAC5FD21ECF4984F72C9).
 
 ## 5. Frontières Technologiques et Perspectives d'Avenir
 
-Les progrès de la physique de la matière condensée ont permis l'éclosion de nombreuses familles de lasers :
+Les systèmes laser utilisent différents milieux amplificateurs et différentes architectures.
 
-- **Lasers à Semi-Conducteurs (Diodes Laser)** : Extrêmement compacts, avec un rendement supérieur à 50 %, ils sont au cœur des télécommunications optiques et de l'électronique grand public.
-- **Lasers à Fibre** : Utilisent des fibres dopées aux terres rares (ytterbium, erbium) comme milieu à gain. Leur excellente dissipation thermique et leurs puissances continues de plusieurs dizaines de kilowatts en font la référence absolue pour le soudage et la découpe industrielle.
-- **Lasers à Impulsions Ultracourtes (Femtoseconde et Attoseconde)** :
-  Grâce aux techniques de verrouillage de modes (Mode-locking), l'énergie est compressée dans des impulsions de quelques femtosecondes ($10^{-15}\text{ s}$) ou attosecondes ($10^{-18}\text{ s}$). La durée d'interaction étant plus courte que le temps de diffusion thermique, l'usinage s'effectue sans dommage thermique (« ablation à froid »), trouvant une application majeure en chirurgie oculaire (SMILE) et dans la gravure de circuits intégrés. Le prix Nobel de physique 2023 a récompensé les pionniers de la physique attoseconde pour avoir rendu possible l'observation directe du mouvement des électrons au sein des atomes.
+- **Les lasers à semi-conducteurs (diodes laser)** sont compacts et très utilisés dans les communications optiques ainsi que dans les lecteurs CD, DVD et Blu-ray.
+- **Les lasers à solide**, comme Nd:YAG et titane-saphir, utilisent un cristal ou un verre comme milieu amplificateur. Selon leur conception, ils servent au traitement des matériaux, en médecine et en recherche.
+- **Les lasers à fibre** utilisent une fibre optique dopée avec des éléments de terres rares comme milieu amplificateur. Ils peuvent fournir une puissance moyenne élevée et une bonne qualité de faisceau ; ils servent notamment au traitement industriel des matériaux.
+
+Le verrouillage de modes synchronise les phases de plusieurs modes longitudinaux de la cavité et sert couramment à produire des impulsions ultracourtes, notamment dans le domaine des femtosecondes ($10^{-15}$ s). Les impulsions attosecondes ($10^{-18}$ s) sont produites par des méthodes telles que la génération d’harmoniques élevées, dont les composantes cohérentes se combinent pour former une impulsion ultracourte. Le Nobel de physique 2023 a récompensé des méthodes expérimentales produisant des impulsions lumineuses attosecondes pour étudier la dynamique des électrons dans la matière ([Nobel Prize](https://www.nobelprize.org/uploads/2023/10/advanced-physicsprize2023-2.pdf)).
+
+Pour des exemples, voir [Cambridge University Press sur les lasers à semi-conducteurs](https://www.cambridge.org/core/books/abs/lasers-and-electrooptics/semiconductor-lasers/EAA0554B0EF2F6C4607891E1A8FB8D95), le [manuel de sécurité laser de l’Université de Boston](https://www.bu.edu/research/files/2017/03/BU-BMC-Laser-Safety-Manual-Rev3-V3-2016-10-13-reformat-FINAL1.pdf) et la présentation des [lasers à fibre par le Lawrence Livermore National Laboratory](https://lmf.llnl.gov/science/expanding-photonics-frontiers/fiber-lasers).
 
 ## Conclusion
 
-De la prédiction théorique formulée par Albert Einstein en 1917 jusqu'au premier faisceau allumé par Theodore Maiman en 1960, le laser illustre le triomphe de la physique quantique appliquée. La maîtrise des états énergétiques atomiques, l'inversion de population et le confinement résonnant continuent de repousser les frontières de la science moderne et de l'ingénierie.
+En 1917, la théorie quantique du rayonnement d’Einstein traitait de l’émission stimulée, un processus utilisé plus tard dans les lasers. En mai 1960, Theodore Maiman et ses collègues ont démontré le premier laser fonctionnel, dont le rubis était le milieu amplificateur. Les lasers associent gain optique, inversion de population et rétroaction ; leurs propriétés dépendent de leur conception. Ils sont aujourd’hui utilisés dans les communications, la mesure, la recherche, la fabrication et la médecine ([article d’Einstein de 1917](https://www.rle.mit.edu/cua_pub/8.421_S16/Papers/Einstein%201917.pdf) ; [histoire du premier laser par HRL Laboratories](https://www.hrl.com/lasers/lsr_laser.html)).

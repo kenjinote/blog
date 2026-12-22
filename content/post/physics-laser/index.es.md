@@ -11,112 +11,88 @@ tags: ["laser", "optics", "quantum"]
 
 # Física: Cómo Funciona el Láser - Emisión Estimulada, Inversión de Población y Amplificación Óptica
 
-En la sociedad contemporánea, el láser se ha convertido en una tecnología angular e imprescindible. Desde las redes de fibra óptica submarinas que canalizan el tráfico global de Internet y los lectores de códigos de barras, hasta las intervenciones quirúrgicas de corrección visual, el corte industrial de alta precisión y los sensores LiDAR de los vehículos autónomos, la tecnología láser sustenta los sectores productivos más avanzados.
+Los láseres se utilizan en muchos ámbitos, como las comunicaciones por fibra óptica, la lectura de códigos de barras, la medicina, el procesamiento de materiales y LiDAR.
 
-A pesar de su ubicuidad, pocas personas conocen con precisión el origen del término **LÁSER** o los procesos cuánticos que rigen su funcionamiento. LÁSER es un acrónimo de **"Light Amplification by Stimulated Emission of Radiation"** (Amplificación de Luz por Emisión Estimulada de Radiación).
+“LASER” es el acrónimo de “Light Amplification by Stimulated Emission of Radiation” (amplificación de luz mediante emisión estimulada de radiación).
 
-En este artículo abordamos los principios físicos del láser a través de sus tres pilares fundamentales: la **Emisión Estimulada (Stimulated Emission)**, la **Inversión de Población (Population Inversion)** y el **Resonador Óptico (Optical Resonator)**.
+Este artículo explica tres elementos básicos del funcionamiento del láser: emisión estimulada, inversión de población y resonador óptico.
 
-## 1. Interacción entre Luz y Materia: Los Tres Procesos de Einstein
+## 1. Luz y átomos: absorción, emisión espontánea y emisión estimulada
 
-Para entender la generación del haz láser, es necesario examinar cómo interactúan los fotones con los átomos. En 1917, Albert Einstein demostró que dicha interacción se rige por tres procesos cuánticos fundamentales:
+En un artículo de 1917, Albert Einstein trató la interacción entre la radiación y la materia e introdujo coeficientes para la absorción, la emisión espontánea y la emisión estimulada ([artículo](https://www.rle.mit.edu/cua_pub/8.421_S16/Papers/Einstein%201917.pdf)). Distinguir estos procesos es importante para comprender los láseres.
 
-### Absorción (Absorption)
-Cuando un átomo se encuentra en su nivel de menor energía (estado fundamental: $E_1$), la llegada de un fotón con energía exacta $h\nu = E_2 - E_1$ (donde $h$ es la constante de Planck y $\nu$ la frecuencia de la onda) provoca que el electrón absorba la energía del fotón y salte al nivel superior excitado ($E_2$).
+### Absorción
+Cuando un átomo está en un estado de menor energía ($E_1$), puede absorber luz cuya energía coincide con la diferencia de transición $h\nu=E_2-E_1$ y pasar al estado superior ($E_2$). Aquí, $h$ es la constante de Planck y $\nu$ es la frecuencia de la luz.
 
-### Emisión Espontánea (Spontaneous Emission)
-Un átomo en estado excitado ($E_2$) es inestable. Transcurrido un tiempo de vida característico, el átomo decae espontáneamente al estado inferior ($E_1$), liberando un fotón de energía $E_2 - E_1$. Los fotones emitidos espontáneamente poseen direcciones espaciales, fases iniciales y estados de polarización completamente aleatorios. Esta es la luz incoherente que emiten las bombillas incandescentes, los tubos fluorescentes y el Sol.
+### Emisión espontánea
+Un átomo excitado puede pasar probabilísticamente a un estado de menor energía sin que lo estimule un campo luminoso externo y emitir luz con una energía correspondiente a la diferencia entre niveles. Esta emisión no queda sincronizada en fase con un campo incidente; sus distribuciones angular y de polarización dependen de la transición y del entorno. La emisión espontánea interviene en la fluorescencia, pero la luz solar es radiación térmica de materia caliente y no se explica simplemente como emisión espontánea de átomos aislados.
 
-### Emisión Estimulada (Stimulated Emission)
-Este es el proceso nuclear que hace posible el láser. Si un átomo se encuentra ya en el estado excitado $E_2$ y un fotón incidente con energía idéntica a $E_2 - E_1$ pasa en su proximidad, el campo electromagnético del fotón estimula al átomo para que decaiga inmediatamente al estado fundamental emitiendo un segundo fotón.
-
-Lo extraordinario de la emisión estimulada es que el fotón generado es un **clon cuántico perfecto** del fotón estimulador: posee **la misma longitud de onda, la misma fase, la misma dirección de propagación y la misma polarización**. De este modo, un solo fotón incidente da lugar a dos fotones idénticos y perfectamente coherentes, produciendo la amplificación neta de la luz.
+### Emisión estimulada
+La emisión estimulada es fundamental para el funcionamiento del láser. Cuando una luz resonante con la energía de transición $h\nu=E_2-E_1$ interactúa con un átomo en el estado excitado $E_2$, el átomo puede pasar al estado de menor energía $E_1$ y emitir luz. En la descripción cuántica, esa emisión se suma al mismo modo óptico que el campo estimulador y aumenta la ocupación de fotones de dicho modo. La relación de fase, la dirección de propagación y la polarización dependen del modo del campo y de la transición. Este proceso permite la amplificación óptica.
 
 ```mermaid
 flowchart TD
-    A["Átomo en Estado Excitado (Energía E2)"] --> B["Fotón Incidente Estimulador (h*nu)"]
-    B --> C["Dos Fotones Idénticos y Coherentes (2 * h*nu)"]
-    C --> D["Amplificación Coherente del Frente de Onda"]
+    A["Átomo en estado excitado"] --> B["Luz incidente en un modo óptico"]
+    B --> C["La emisión estimulada añade luz al mismo modo"]
+    C --> D["Se amplifica ese modo óptico"]
 ```
 
-## 2. Inversión de Población (Population Inversion): Condición Vital para la Amplificación
+## 2. Inversión de población: condición para obtener ganancia óptica neta
 
-Si la emisión estimulada multiplica fotones, ¿por qué los objetos comunes en reposo no emiten rayos láser espontáneamente?
+Para que un medio láser produzca ganancia óptica neta, la emisión estimulada debe superar a la absorción en la transición utilizada. En equilibrio térmico, la distribución de Boltzmann suele hacer que el nivel de menor energía esté más poblado, por lo que predomina la absorción. En un modelo sencillo de dos niveles con igual degeneración, la inversión se representa mediante una población mayor en el nivel superior que en el inferior, $N_2>N_1$. En láseres reales también influyen la degeneración de los niveles y la intensidad de las transiciones; la condición relevante es que haya ganancia neta en la transición láser.
 
-En condiciones ordinarias de equilibrio térmico, la distribución de los átomos en los diferentes niveles de energía sigue la **distribución de Boltzmann**. El número de átomos en el estado fundamental de baja energía ($N_1$) es inmensamente superior al número de átomos en el estado excitado ($N_2$), es decir, $N_1 \gg N_2$.
-Bajo este régimen, la probabilidad de que un fotón sea reabsorbido por un átomo en estado fundamental supera con creces la probabilidad de emisión estimulada, haciendo que la luz se atenúe exponencialmente al atravesar la materia.
+### Excitación (bombeo)
+Para crear la inversión hay que aportar energía desde el exterior y alejar el medio del equilibrio térmico. Este proceso se denomina bombeo. Entre los métodos están el bombeo óptico con una lámpara u otro láser, el bombeo eléctrico mediante descarga o inyección de corriente y el bombeo químico, que aprovecha la energía de una reacción química.
 
-Para obtener una amplificación neta de luz (oscilación láser), es obligatorio revertir este equilibrio y lograr un estado fuera del equilibrio térmico donde **la población en el nivel superior excitado supere a la del nivel inferior ($N_2 > N_1$)**. Esta condición se denomina **Inversión de Población (Population Inversion)**.
+### Sistemas de tres y cuatro niveles
+El láser de rubí es un ejemplo típico de sistema de tres niveles. Los átomos se bombean desde el estado fundamental a un nivel superior y después se relajan rápidamente a un nivel láser superior metaestable. La transición láser los devuelve al estado fundamental. Como el nivel láser inferior es el fundamental, hay que bombear una fracción grande de los átomos para lograr la inversión.
 
-### Mecanismos de Bombeo (Pumping)
-Dado que la inversión de población viola el equilibrio térmico natural, se debe inyectar energía externa continua para forzar a los electrones hacia los niveles energéticos superiores. Este aporte energético se denomina **bombeo**. Entre los métodos más habituales se encuentran:
-- **Bombeo Óptico**: Empleo de lámparas de destello de xenón o diodos láser auxiliares (habitual en láseres de estado sólido como el Nd:YAG o rubí).
-- **Bombeo Eléctrico (Descarga y Corriente)**: Aplicación de una descarga de alto voltaje en tubos de gas (como en láseres de He-Ne o $\text{CO}_2$) o inyección de corriente eléctrica directa en uniones p-n de semiconductores.
-- **Bombeo Químico**: Explotación de la energía desprendida en reacciones químicas fuertemente exotérmicas.
+El láser Nd:YAG es un ejemplo típico de sistema de cuatro niveles. Los átomos bombeados se relajan al nivel láser superior y, tras la transición láser, abandonan rápidamente el nivel láser inferior hacia el estado fundamental. Como el nivel láser inferior permanece poco poblado, la inversión suele ser más fácil de alcanzar que en un sistema de tres niveles. El láser de helio-neón también es un sistema multinivel, pero incluye transferencia de energía por colisiones del helio excitado al neón; no se describe correctamente como un simple bombeo directo del neón.
 
-### Sistemas de Tres y Cuatro Niveles
-Para sostener la inversión de población de manera eficiente, los medios de ganancia se articulan en configuraciones de tres o cuatro niveles energéticos:
+Para ver ejemplos de esquemas de niveles de energía, consulte los [apuntes de óptica láser de la Universidad de Arizona](https://wp.optics.arizona.edu/opti544/wp-content/uploads/sites/54/2021/03/OPTI-544-Lecture-Posted-03222021.pdf).
 
-* **Sistema de Tres Niveles (ej. Láser de Rubí)**:
-  Los átomos son bombeados desde el estado fundamental $E_1$ al nivel superior $E_3$, decayendo rápidamente sin emisión de radiación térmica al nivel intermedio metaestable $E_2$. La emisión láser ocurre entre $E_2$ y el estado fundamental $E_1$. Dado que el nivel inferior del láser es el estado fundamental donde reside la mayoría de los átomos, se necesita excitar a más del 50% de todos los átomos del cristal solo para alcanzar el umbral de transparencia ($N_2 = N_1$), lo que exige potencias de bombeo colosales.
+## 3. El resonador óptico: realimentación y oscilación láser
 
-* **Sistema de Cuatro Niveles (ej. Nd:YAG, He-Ne)**:
-  Los átomos se bombean de $E_0$ a $E_3$, decaen al nivel metaestable superior $E_2$, realizan la transición estimulada hacia el nivel inferior $E_1$, y desde allí decaen de forma ultrarrápida al estado base $E_0$. Como el nivel $E_1$ está situado muy por encima del nivel fundamental, se encuentra prácticamente desierto a temperatura ambiente ($N_1 \approx 0$). De este modo, basta excitar una pequeña fracción de átomos hacia $E_2$ para generar de inmediato la condición $N_2 > N_1$, logrando una eficiencia energética incomparablemente superior.
+Con inversión de población, un medio de ganancia puede amplificar un modo óptico seleccionado. Para mantener la oscilación se necesita realimentación que devuelva luz al medio de ganancia. Muchos láseres usan un resonador óptico formado por dos espejos situados alrededor del medio, aunque existen otros diseños, como los resonadores en anillo. Un espejo refleja la mayor parte de la luz; el acoplador de salida transmite una fracción determinada por el diseño. No hay un porcentaje fijo de reflexión o transmisión aplicable a todos los láseres.
 
-## 3. El Resonador Óptico: Confinamiento, Retroalimentación y Oscilación
+1. El bombeo crea la inversión de población, mientras que la emisión espontánea y otras fuentes aportan luz inicial a los modos del resonador.
+2. La luz que viaja en los modos admitidos por el resonador se amplifica al atravesar el medio de ganancia.
+3. El resonador devuelve parte de la luz a través del medio. La oscilación comienza cuando la ganancia por vuelta completa puede compensar las pérdidas; entonces una parte de la luz sale por el acoplador.
+4. Un láser real tiene anchura de línea y coherencia finitas, condicionadas por el resonador, el medio de ganancia, las pérdidas y el ruido. Puede funcionar de forma continua o pulsada.
 
-La inversión de población crea un medio amplificador, pero un único paso de la luz a través de él produce una ganancia reducida. Para convertir el amplificador en un oscilador continuo que emita un haz colimado de alta potencia, se requiere un bucle de retroalimentación óptica positiva: el **Resonador Óptico (Cavidad Óptica)**.
+### Umbral de oscilación y ecuaciones de tasa
 
-El resonador consta de dos espejos enfrentados en los extremos del medio activo alineados con el eje óptico:
-1. **Espejo Total (High Reflector)**: Presenta una reflectividad cercana al 100%.
-2. **Espejo de Salida o Acoplador de Salida (Output Coupler)**: Refleja la mayor parte de la luz hacia el interior (95%〜99%) para retroalimentar la amplificación y transmite una pequeña fracción (1%〜5%), que constituye el haz láser útil.
+El umbral láser es la condición en que la ganancia en una vuelta completa del resonador compensa las pérdidas. La evolución temporal de las poblaciones y del campo óptico suele describirse mediante ecuaciones de tasa acopladas que incluyen las poblaciones de los niveles y el número de fotones dentro del resonador. Como ejemplo limitado, un modelo sencillo de dos niveles con igual degeneración puede usar la siguiente ecuación para la densidad de población del nivel superior:
 
-### El Ciclo de Oscilación
-1. Al activarse el bombeo y lograrse la inversión de población, se originan fotones iniciales por emisión espontánea.
-2. Aquellos fotones que viajan exactamente paralelos al eje óptico estimulan la emisión de nuevos fotones idénticos a su paso por el medio.
-3. Al alcanzar los extremos, los espejos reflejan el haz, haciéndolo transitar una y otra vez por el cristal o gas activo.
-4. En cada trayecto de ida y vuelta, la emisión estimulada multiplica exponencialmente los fotones de idéntica fase y frecuencia.
-5. El haz coherente emerge a través del espejo semitransparente, formando el **haz láser continuo y monocromático**.
+$$
+\frac{dN_2}{dt}=R-\frac{N_2}{\tau}-B\rho(\nu)(N_2-N_1)
+$$
 
-### Umbral de Oscilación y Ecuaciones de Tasa
+Aquí, $N_2,N_1$ son las densidades de población de los niveles, $R$ es la tasa de bombeo por unidad de volumen, $\tau$ es la vida media de la emisión espontánea, $B$ es el coeficiente de Einstein para las transiciones estimuladas y $\rho(\nu)$ es la densidad de energía de radiación cerca de la frecuencia $\nu$. Esta ecuación solo describe el cambio de población del nivel superior. Para calcular la salida, el encendido o las oscilaciones de relajación hace falta un modelo acoplado más completo que incluya el nivel inferior, el campo intracavidad y las pérdidas del resonador.
 
-Para que se inicie y mantenga la oscilación láser, la ganancia óptica por ciclo debe superar la totalidad de las pérdidas de la cavidad (transmisión, absorción, dispersión). Este punto crítico se denomina **Umbral Láser (Laser Threshold)**.
+## 4. Propiedades Comunes de la Radiación Láser
 
-La dinámica cuántica entre la densidad de población atómica y la densidad de fotones se describe mediante las **Ecuaciones de Tasa (Rate Equations)**:
+La oscilación láser se produce por la ganancia óptica de la emisión estimulada y la realimentación de una cavidad resonante. Las propiedades observadas dependen del medio de ganancia, la cavidad y las condiciones de funcionamiento. Lo siguiente describe tendencias habituales, no propiedades ideales que todos los láseres alcancen perfectamente.
 
-$$ \frac{dN_2}{dt} = R_p - \frac{N_2}{\tau} - B \rho(\nu) (N_2 - N_1) $$
+1. **Anchura espectral estrecha**: Muchos láseres tienen un espectro más estrecho que las fuentes de banda ancha porque la cavidad selecciona las frecuencias que se amplifican. La anchura de línea real depende del láser y de sus condiciones de funcionamiento; la luz láser no es perfectamente monocromática.
+2. **Direccionalidad**: La cavidad favorece la luz que viaja en determinadas direcciones, por lo que la salida suele formar un haz relativamente estrecho. Aun así, el haz diverge con un ángulo finito que depende del diseño y de la longitud de onda.
+3. **Coherencia**: La emisión estimulada amplifica luz en un modo óptico que mantiene una relación de fase con el campo que la estimula. En un láser real, la correlación de fase es finita tanto en el tiempo como en el espacio, y depende de la anchura espectral y del ruido.
+4. **Alta intensidad**: Al concentrar suficiente potencia óptica en una zona pequeña se puede obtener una intensidad alta. El valor depende de la potencia de salida, el tamaño del foco, la duración del pulso y otras condiciones; no todos los láseres tienen la misma intensidad.
 
-Donde:
-- $N_2, N_1$ son las densidades poblacionales de los niveles superior e inferior,
-- $R_p$ es la tasa de bombeo externo,
-- $\tau$ es la vida media de emisión espontánea del nivel superior,
-- $B$ es el coeficiente de Einstein para la emisión estimulada,
-- $\rho(\nu)$ es la densidad de energía de radiación en la cavidad.
-
-La resolución de estas ecuaciones permite determinar con exactitud la potencia de umbral, la potencia óptica de salida en régimen continuo y las oscilaciones de relajación.
-
-## 4. Las Cuatro Propiedades Singulares de la Radiación Láser
-
-Gracias a la clonación cuántica de fotones y a la selectividad espacial de la cavidad óptica, la luz láser exhibe cuatro propiedades incomparables:
-
-1. **Monocromaticidad (Monochromaticity)**:
-   Al originarse entre transiciones cuánticas discretas muy definidas, el ancho de banda espectral ($\Delta\lambda$) es extraordinariamente estrecho, produciendo un color de pureza espectral inalcanzable para fuentes térmicas.
-2. **Direccionalidad (Directivity)**:
-   Solo los fotones que viajan en rigurosa trayectoria axial se amplifican repetidamente. La divergencia del haz es prácticamente nula; un haz dirigido a la Luna tras recorrer casi 400.000 km apenas se expande unos pocos kilómetros.
-3. **Coherencia Espacial y Temporal (Coherence)**:
-   Todos los fotones avanzan sincronizados en fase. La **coherencia espacial** permite que el frente de onda conserve uniformidad en toda su sección transversal (base de la holografía tridimensional); la **coherencia temporal** mantiene la correlación de fase en grandes distancias, permitiendo la detección de ondas gravitacionales en observatorios como LIGO.
-4. **Elevada Brillo y Densidad de Energía (High Intensity)**:
-   Su coherencia permite enfocar el haz con lentes hasta alcanzar el límite de difracción (un punto del tamaño de una longitud de onda, $\sim 1\ \mu\text{m}$). Concentrando densidades de gigavatios por centímetro cuadrado, corta titanio con facilidad o desencadena reacciones de fusión nuclear controlada.
+Para una introducción a la oscilación y direccionalidad de los láseres, véanse [OpenStax](https://openstax.org/books/university-physics-volume-3/pages/8-6-lasers) y [Cambridge University Press](https://www.cambridge.org/core/books/abs/principles-of-photonics/laser-oscillation/EAE57C0DF25BCAC5FD21ECF4984F72C9).
 
 ## 5. Tecnologías Láser de Vanguardia y Perspectivas Futuras
 
-La investigación en ciencia de materiales ha diversificado los emisores láser en múltiples arquitecturas:
+Los sistemas láser utilizan distintos medios de ganancia y arquitecturas.
 
-- **Láseres de Diodo Semiconductor**: Extremadamente compactos y con rendimientos de conversión eléctrica superiores al 50%. Se emplean de forma masiva en telecomunicaciones y electrónica de consumo.
-- **Láseres de Fibra**: Utilizan fibras de sílice dopadas con tierras raras (itrio, iterbio) como medio de ganancia. Su refrigeración óptima y potencias continuas multimercado los han consolidado como el estándar hegemónico en el corte y soldadura industrial.
-- **Láseres de Pulsos Ultracortos (Física de Femtosegundos y Atosegundos)**:
-  Mediante el bloqueo de modos (Mode-locking), la energía luminosa se comprime en pulsos de femtosegundos ($10^{-15}\text{ s}$) o atosegundos ($10^{-18}\text{ s}$). Dado que el pulso finaliza antes de que el calor pueda transmitirse a la red cristalina contigua ("ablación en frío"), se emplean en cirugía ocular (SMILE) y en el corte de microchips sin daño térmico. En 2023, el Premio Nobel de Física reconoció los avances en pulsos de atosegundos por permitir filmar el movimiento de electrones en átomos en tiempo real.
+- **Láseres semiconductores (diodos láser)**: son compactos y se usan ampliamente en comunicaciones ópticas y en equipos de CD, DVD y Blu-ray.
+- **Láseres de estado sólido**, como Nd:YAG y titanio-zafiro: emplean un cristal o vidrio como medio de ganancia. Según su diseño, se usan en el procesamiento de materiales, la medicina y la investigación.
+- **Láseres de fibra**: utilizan como medio de ganancia una fibra óptica dopada con elementos de tierras raras. Pueden ofrecer una potencia media alta y buena calidad del haz, y se emplean, entre otras aplicaciones, en el procesamiento industrial de materiales.
+
+El bloqueo de modos sincroniza las fases de varios modos longitudinales de la cavidad y se usa habitualmente para generar pulsos ultracortos, sobre todo en el rango de los femtosegundos ($10^{-15}$ s). Los pulsos de attosegundos ($10^{-18}$ s) se producen mediante métodos como la generación de altos armónicos, cuyos componentes coherentes se combinan para formar un pulso ultracorto. El Nobel de Física de 2023 reconoció métodos experimentales para generar pulsos de luz de attosegundos con los que estudiar la dinámica de los electrones en la materia ([Nobel Prize](https://www.nobelprize.org/uploads/2023/10/advanced-physicsprize2023-2.pdf)).
+
+Hay ejemplos en [Cambridge University Press sobre láseres semiconductores](https://www.cambridge.org/core/books/abs/lasers-and-electrooptics/semiconductor-lasers/EAA0554B0EF2F6C4607891E1A8FB8D95), el [manual de seguridad láser de la Universidad de Boston](https://www.bu.edu/research/files/2017/03/BU-BMC-Laser-Safety-Manual-Rev3-V3-2016-10-13-reformat-FINAL1.pdf) y la explicación sobre [láseres de fibra del Lawrence Livermore National Laboratory](https://lmf.llnl.gov/science/expanding-photonics-frontiers/fiber-lasers).
 
 ## Conclusión
 
-Desde la predicción teórica de Einstein en 1917 hasta el primer láser de rubí encendido por Theodore Maiman en 1960, el láser simboliza uno de los mayores hitos de la física moderna. La armonía entre los estados cuánticos del átomo, la inversión de población y la retroalimentación resonante dota a la humanidad de una herramienta de luz sin igual para transformar la ciencia y la industria.
+En 1917, la teoría cuántica de la radiación de Einstein trató la emisión estimulada, un proceso que más tarde se empleó en los láseres. En mayo de 1960, Theodore Maiman y sus colegas demostraron el primer láser funcional, cuyo medio de ganancia era el rubí. Los láseres combinan ganancia óptica, inversión de población y realimentación; sus propiedades dependen de su diseño. Hoy se utilizan en comunicaciones, medición, investigación, fabricación y medicina ([artículo de Einstein de 1917](https://www.rle.mit.edu/cua_pub/8.421_S16/Papers/Einstein%201917.pdf); [historia del primer láser de HRL Laboratories](https://www.hrl.com/lasers/lsr_laser.html)).
