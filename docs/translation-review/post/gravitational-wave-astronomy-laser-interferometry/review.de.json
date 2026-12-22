@@ -1,0 +1,78 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/gravitational-wave-astronomy-laser-interferometry/index.de.md": {
+      "source": "post/gravitational-wave-astronomy-laser-interferometry/index.md",
+      "sourceHash": "4eff30ba2120f64223b4fdea4ed320e8a2b2986bf41fa6b70c839917dce466a7",
+      "translationHash": "ad0b41784b573ee33f9f8818e9279b93fd5b2b8107a66c604a8d946ac4c171b4",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete German article section by section with the Japanese source, including the introduction, six chapters, conclusion, every paragraph, and headings. Corrected the quadrupole derivation and power claim; the SQL and squeezing claims; the FDT explanation; the matched-filter SNR; the inflation timeline; the reach claim for third-generation detectors; and a corrupted concluding sentence."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked German terminology throughout for general relativity, weak-field approximation, trace reversal, TT gauge, quadrupole moment, pulsar timing, interferometer optics, shot and radiation-pressure noise, SQL, squeezing, thermal noise, KAGRA, chirp mass, inspiral/merger/ringdown, matched filtering, multimessenger astronomy, and primordial gravitational waves."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 12 displayed equations against the current Japanese source. The stress-energy identity, trace-free quadrupole luminosity, FDT displacement PSD, and normalized matched-filter SNR now match. Also checked the displayed GW170817 speed bound and the numerical values in the reviewed formula passages."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The complete German article contains no executable code or diagrams."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the five German links to the A+ plan, LIGO SQL measurement, LIGO FDT report, Cosmic Explorer sensitivity, and the cited claim in each adjacent passage."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the German edition with the Japanese source. Corrected scientific and mathematical errors, qualified future-detector claims, repaired an obvious translation corruption, and checked all 12 display equations.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native German editor has signed off.",
+        "This review checks translation fidelity and the cited claims listed below; it is not an exhaustive independent fact-check of every historical or astrophysical claim in both versions.",
+        "No rendered browser, accessibility, full-site build, or deployed-page review was performed."
+      ],
+      "sources": [
+        {
+          "title": "LIGO, gravitational-wave quadrupole radiation formula",
+          "url": "https://dcc.ligo.org/public/0036/G060036/000/G060036-00.pdf#page=2",
+          "note": "Checked trace-free quadrupole luminosity expression and coefficient."
+        },
+        {
+          "title": "SLAC lecture notes, quadrupole identity",
+          "url": "https://www.slac.stanford.edu/econf/C0507252/lec_notes/Buonanno2/buonanno2.pdf#page=8",
+          "note": "Checked the factor 1/(2c^2) in the stress-energy identity."
+        },
+        {
+          "title": "LIGO, matched filtering and SNR",
+          "url": "https://dcc.ligo.org/public/0151/G1800650/002/LOSC_ODW_20180326.pdf",
+          "note": "Checked the normalized matched-filter expression."
+        },
+        {
+          "title": "LIGO Instrument Science White Paper 2025, A+",
+          "url": "https://dcc.ligo.org/public/0197/T2400407/001/Instrument_Science_White_Paper_2025_v1.pdf",
+          "note": "Checked the A+ filter-cavity plan."
+        },
+        {
+          "title": "LIGO quantum-noise measurement below SQL",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39298573/",
+          "note": "Checked the reported LIGO Livingston result, up to 3 dB below SQL from 35 to 75 Hz."
+        },
+        {
+          "title": "LIGO thermal-noise/FDT report",
+          "url": "https://dcc.ligo.org/public/0127/T1600290/010/NikhilMathur_LIGOSURF_PR2.pdf",
+          "note": "Checked the FDT-based noise formulation."
+        },
+        {
+          "title": "Cosmic Explorer, Astrophysical Sensitivity",
+          "url": "https://cosmicexplorer.org/sensitivity.html",
+          "note": "Supports exploration of binary black holes at redshifts of 10 and above; it does not support claiming all such mergers will be detected."
+        }
+      ]
+    }
+  }
+}

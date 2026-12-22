@@ -6,7 +6,7 @@
   "status": "partial_article_review_in_progress",
   "source": {
     "file": "post/gravitational-wave-astronomy-laser-interferometry/index.md",
-    "hash": "f27a4a5d629f1d8abe8edf0c9d5264dd84dd1a85a556c09051241879be3e7f9b",
+    "hash": "4eff30ba2120f64223b4fdea4ed320e8a2b2986bf41fa6b70c839917dce466a7",
     "editions": 1
   },
   "partialReview": {
@@ -30,10 +30,15 @@
     }
   },
   "remaining": [
-    "Compare all remaining Arabic prose, claims, equations, examples, terminology, and links against the Japanese source.",
-    "Review every other existing translation for this article; do not treat any as reviewed yet.",
-    "Check references and numerical/scientific claims throughout the full article.",
-    "Run appropriate integration, rendering, and deployed-page checks after article/language reviews are complete.",
+    "Complete the full-article AI comparison for Arabic and English, then review the other existing translations against the current Japanese source.",
+    "Check scientific references and numerical claims throughout all editions, including KAGRA and LISA details.",
+    "Run full-site integration, rendered-page, accessibility, and deployed-page checks after translation review is complete.",
     "Obtain native-language review where available."
-  ]
+  ],
+  "fullReview_de": {
+    "translation": "post/gravitational-wave-astronomy-laser-interferometry/index.de.md",
+    "translationHash": "ad0b41784b573ee33f9f8818e9279b93fd5b2b8107a66c604a8d946ac4c171b4",
+    "evidence": "docs/translation-review/post/gravitational-wave-astronomy-laser-interferometry/review.de.json",
+    "scope": "Complete German article: all prose, headings, terminology, 12 display equations, and links."
+  }
 }
