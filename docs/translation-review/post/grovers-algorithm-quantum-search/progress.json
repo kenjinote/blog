@@ -1,0 +1,80 @@
+{
+  "version": 1,
+  "article": "post/grovers-algorithm-quantum-search",
+  "updatedAt": "2026-12-22",
+  "reviewer": "Codex (AI)",
+  "status": "partial_section_6_reviewed_article_scope_incomplete",
+  "scope": "Reviewed current Section 6 across the Japanese source and all 12 translations. Replaced the claim that 2^64 AES-128 trials are practical on classical clusters with the distinction between ideal quantum-oracle query complexity and full fault-tolerant attack cost; aligned AES guidance with NIST; separated hash preimage search from collision search; and added NIST references. Also statically inspected the shared Qiskit example and removed unused plotting/NumPy imports in all editions. The example was not executed.",
+  "source": {
+    "file": "post/grovers-algorithm-quantum-search/index.md",
+    "hash": "f6ed26a1d5adf48a133576e272dcd03c3bf63242662df9dfd56db42c82b409bc"
+  },
+  "translations": {
+    "ar": {
+      "file": "post/grovers-algorithm-quantum-search/index.ar.md",
+      "hash": "48d5749797bed3fa634a2a5ba9e71e6f4a643cc1052213d6be6c07099bea9c10",
+      "status": "unreviewed"
+    },
+    "de": {
+      "file": "post/grovers-algorithm-quantum-search/index.de.md",
+      "hash": "f89b64ce7f364775ba18c17b34f5731549a8158d8c6ef27d20f7d864f5ac553c",
+      "status": "unreviewed"
+    },
+    "en": {
+      "file": "post/grovers-algorithm-quantum-search/index.en.md",
+      "hash": "2f1b112b60bb6bc37f98ac3069981016ab1ab7c38c59eb83c150bd34c3316726",
+      "status": "unreviewed"
+    },
+    "es": {
+      "file": "post/grovers-algorithm-quantum-search/index.es.md",
+      "hash": "dd28fee56a87e9a92fa8234d639038fe00376208c2fb5a72d9ec03a4211a489b",
+      "status": "unreviewed"
+    },
+    "fr": {
+      "file": "post/grovers-algorithm-quantum-search/index.fr.md",
+      "hash": "3bc02d9bc3e2e6be8125017615b640ab0cf4ab1de29c98ee6fffb679d0bd033d",
+      "status": "unreviewed"
+    },
+    "hi": {
+      "file": "post/grovers-algorithm-quantum-search/index.hi.md",
+      "hash": "c2af4c712071342f0b4980c7b830fb4f352bb6f5876e254ce35b070680e8602f",
+      "status": "unreviewed"
+    },
+    "id": {
+      "file": "post/grovers-algorithm-quantum-search/index.id.md",
+      "hash": "c48862034c31c6495c64de1548cb4ffcbd0da509e6178063d9f4ad280a240677",
+      "status": "unreviewed"
+    },
+    "ko": {
+      "file": "post/grovers-algorithm-quantum-search/index.ko.md",
+      "hash": "80563a0ad54be23a4a81a6d8266e793c668eec482f52fbdc10af347df04dfbea",
+      "status": "unreviewed"
+    },
+    "pt": {
+      "file": "post/grovers-algorithm-quantum-search/index.pt.md",
+      "hash": "3c845859190a43ec61860e1397a77aee0f45edb7fe39df3659da5b2939a72764",
+      "status": "unreviewed"
+    },
+    "ru": {
+      "file": "post/grovers-algorithm-quantum-search/index.ru.md",
+      "hash": "527786bbff6628a4fb522f00f94df7df985f5e44c14e8e2a8b3844f4cb97da01",
+      "status": "unreviewed"
+    },
+    "zh-cn": {
+      "file": "post/grovers-algorithm-quantum-search/index.zh-cn.md",
+      "hash": "ea63176a1fcfb8c66bacfc22f06a6176b8a03a246556eea8db53f97a920c9805",
+      "status": "unreviewed"
+    },
+    "zh-tw": {
+      "file": "post/grovers-algorithm-quantum-search/index.zh-tw.md",
+      "hash": "2e88dc319099344d817fd435a0ed1442cdb2f92fe967d133e064ab480e4e7071",
+      "status": "unreviewed"
+    }
+  },
+  "remaining": [
+    "Review Sections 1–5 and 7–8 in all editions for meaning, terminology, mathematics, code, and links.",
+    "Compare every equation, diagram, and code block against the Japanese source; run the Qiskit example after the textual review.",
+    "Update the AI review ledger only after the full article pass.",
+    "Obtain native-language review and complete rendered/accessibility/deployment checks."
+  ]
+}

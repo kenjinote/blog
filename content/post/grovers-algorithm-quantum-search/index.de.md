@@ -166,9 +166,6 @@ Der Einfachheit halber betrachten wir den Fall $N=4$ ($n=2$ Qubits). Wir setzen 
 ```python
 from qiskit import QuantumCircuit
 from qiskit_aer import AerSimulator
-from qiskit.visualization import plot_histogram
-import matplotlib.pyplot as plt
-import numpy as np
 
 # Anzahl der Qubits
 n = 2
@@ -213,27 +210,21 @@ In diesem einfachen Beispiel haben wir das Orakel und den Diffusionsoperator mit
 
 Mit zunehmender Skalierung wird das Design des Orakels und die Implementierung von multikontrollierten Gattern für den Diffusionsoperator (wie Multi-Controlled Toffoli) komplexer, aber die grundlegende Struktur bleibt dieselbe, unabhängig davon, wie viele Qubits hinzugefügt werden.
 
-## 6. Die Bedrohung der Kryptographie durch Grovers Algorithmus
+## 6. Grovers Algorithmus und Kryptografie
 
-Grovers Algorithmus ist nicht nur ein mathematisches Puzzle oder eine abstrakte Datenbanksuchmaschine, sondern stellt eine sehr konkrete Bedrohung für die Cybersicherheit in der realen Welt dar. Besonders betroffen sind die "symmetrische Kryptographie" (Symmetric-key cryptography), vertreten durch AES (Advanced Encryption Standard), und "Hash-Funktionen" wie SHA-256.
+### Auswirkungen auf symmetrische Verschlüsselung
 
-### Auswirkungen auf die Symmetrische Kryptographie
+AES-128 hat $2^{128}$ mögliche Schlüssel. Bei einer idealen unstrukturierten Suche nach einem einzigen richtigen Schlüssel benötigt Grovers Algorithmus ungefähr $(\pi/4)2^{64}$ Quantenorakel-Aufrufe. Das entspricht nicht $2^{64}$ klassischen AES-Versuchen: Das Orakel muss AES als reversiblen Quantenschaltkreis implementieren und Kandidatenschlüssel prüfen.
 
-Bei Verschlüsselungsmethoden wie AES-128 beträgt die Schlüssellänge 128 Bit, was $2^{128}$ mögliche Schlüsselkombinationen bedeutet. Bei einem Brute-Force-Angriff mit einem klassischen Computer sind im schlimmsten Fall $2^{128}$ Berechnungen erforderlich. Dies würde selbst mit modernen Supercomputern länger als das Alter des Universums dauern, weshalb es in der Praxis als "sicher" gilt.
+Zu den realen Angriffskosten gehören Gatterzahl und Schaltkreistiefe, Fehlerkorrektur, Laufzeit und Parallelisierung. Grover-Iterationen müssen seriell ausgeführt werden; Parallelisierung erhält den quadratischen Vorteil nicht kostenlos. NIST erklärt, dass Quantenhardwarekosten und die serielle Ausführung dazu führen können, dass Grover gegen AES praktisch wenig oder gar keinen Vorteil bietet. Die aktuellen NIST-Hinweise erlauben die weitere Nutzung von AES-128, AES-192 und AES-256, sofern keine neue kryptanalytische Schwäche gefunden wird. Daher ist es unzutreffend, AES-128 wegen Quantencomputern als praktisch unsicher oder einen allgemeinen NIST-Zwang zum Wechsel auf AES-256 zu bezeichnen. ([NIST-FAQ zu Post-Quanten-Kryptografie](https://csrc.nist.gov/Projects/Post-Quantum-Cryptography/faqs))
 
-Wenn jedoch ein Angreifer einen groß angelegten, fehlertoleranten Quantencomputer (FTQC) verwendet und Grovers Algorithmus anwendet, wobei er die kryptographische Funktion als Orakel behandelt, wird die Berechnung zum Finden des korrekten Schlüssels drastisch auf $O(\sqrt{2^{128}}) = O(2^{64})$ reduziert.
+Für AES-256 liegt die ideale Zahl der Grover-Abfragen bei etwa $(\pi/4)2^{128}$. Ein größerer Schlüsselraum bietet zusätzliche Reserve; aus der Abfragekomplexität allein folgt jedoch keine praktische Angriffsmöglichkeit.
 
-$2^{64}$ Operationen sind in einer realistischen Zeit (Wochen bis Monate) selbst auf heutigen klassischen Computerclustern durchführbar. Das bedeutet, dass mit dem Aufkommen von Quantencomputern Chiffren mit einem 128-Bit-Schlüssel nicht mehr als sicher angesehen werden können.
+### Hashfunktionen und Public-Key-Kryptografie
 
-### Übergang zur Post-Quanten-Kryptographie (PQC) und Gegenmaßnahmen
+Grover reduziert die Zahl der Abfragen für eine generische Urbildsuche quadratisch. Die Suche nach Hash-Kollisionen ist ein anderes Problem und darf nicht mit Grovers Urbildkomplexität gleichgesetzt werden. NIST bewertet AES-Schlüsselsuche und SHA-3-Kollisionssuche in seinen Post-Quanten-Kriterien als getrennte Referenzangriffe. Daraus folgt keine allgemeine, durch Grover ausgelöste Umstellung auf SHA-384 oder SHA-512. ([NIST-Evaluationskriterien](https://csrc.nist.gov/Projects/Post-Quantum-Cryptography/Post-Quantum-Cryptography-Standardization/Evaluation-Criteria/Security-%28Evaluation-Criteria%29))
 
-Die Gegenmaßnahme gegen diese Bedrohung ist im Prinzip sehr einfach: Man verdoppelt einfach die Schlüssellänge.
-
-Wenn man AES-256 verwendet, ist der Schlüsselraum $2^{256}$. Selbst mit Grovers Algorithmus wäre die erforderliche Komplexität $\sqrt{2^{256}} = 2^{128}$, was bedeutet, dass die gleiche Stärke wie bei AES-128 auf einem klassischen Computer erhalten bleibt.
-
-Daher empfehlen Standardisierungsorganisationen wie das NIST (National Institute of Standards and Technology) in den USA und Sicherheitsbehörden verschiedener Länder angesichts der zukünftigen Quantenbedrohung nachdrücklich die "Verwendung von Schlüssellängen von 256 Bit oder mehr" für den Betrieb symmetrischer Kryptographie. Ähnliches gilt für Hash-Funktionen: Da der Widerstand gegen Kollisions- und Preimage-Angriffe für SHA-256 abnimmt, ist ein Übergang zu SHA-384 und SHA-512 im Gange.
-
-Somit ist Grovers Algorithmus neben Shors Algorithmus, der asymmetrische Kryptographie (RSA und [ECC](/de/p/elliptic-curve-cryptography-math-cpp/)) schwächt, ein Algorithmus, der einen wichtigen Wendepunkt in der Geschichte der Informationssicherheit markiert.
+Für Public-Key-Kryptografie besteht eine andere Gefahr: Ein ausreichend großer fehlertoleranter Quantencomputer könnte mit Shors Algorithmus RSA und elliptische-Kurven-Kryptografie bedrohen. Das ist von Grovers Suche nach symmetrischen Schlüsseln zu unterscheiden.
 
 ## 7. Anwendungen und Entwicklung: Die Zukunft von Grovers Algorithmus
 

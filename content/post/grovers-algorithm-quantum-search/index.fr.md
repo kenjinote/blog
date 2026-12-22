@@ -166,9 +166,6 @@ Pour simplifier, nous considérerons le cas où $N=4$ ($n=2$ qubits). Nous défi
 ```python
 from qiskit import QuantumCircuit
 from qiskit_aer import AerSimulator
-from qiskit.visualization import plot_histogram
-import matplotlib.pyplot as plt
-import numpy as np
 
 # Nombre de qubits
 n = 2
@@ -213,25 +210,21 @@ Dans cet exemple simple, nous avons construit l'oracle et l'opérateur de diffus
 
 Au fur et à mesure que l'échelle augmente, la conception de l'oracle et l'implémentation de portes multi-contrôlées pour l'opérateur de diffusion (comme la porte de Toffoli multi-contrôlée) deviennent plus complexes, mais la structure de base reste la même, quel que soit le nombre de qubits.
 
-## 6. La menace de l'algorithme de Grover pour la cryptographie
+## 6. Algorithme de Grover et cryptographie
 
-L'algorithme de Grover ne se limite pas à des énigmes mathématiques ou à des recherches abstraites dans des bases de données ; il constitue une menace très concrète pour la cybersécurité du monde réel. Sont particulièrement touchées la « cryptographie à clé symétrique » (Symmetric-key cryptography), représentée par AES (Advanced Encryption Standard), et les « fonctions de hachage » telles que SHA-256.
+### Effets sur la cryptographie symétrique
 
-### Impact sur la cryptographie à clé symétrique
-Dans une méthode de chiffrement comme AES-128, la longueur de la clé est de 128 bits, ce qui signifie qu'il y a $2^{128}$ combinaisons de clés possibles. Si une attaque par force brute est menée avec un ordinateur classique, $2^{128}$ calculs sont nécessaires dans le pire des cas. Même avec les supercalculateurs actuels, cela prendrait bien plus de temps que l'âge de l'univers, ce qui le rend fonctionnellement « sûr » en pratique.
+AES-128 possède $2^{128}$ clés possibles. Dans une recherche non structurée idéale d’une seule clé correcte, Grover nécessite environ $(\pi/4)2^{64}$ requêtes à un oracle quantique. Cela n’équivaut pas à effectuer $2^{64}$ essais AES classiques : l’oracle doit implémenter AES dans un circuit quantique réversible et vérifier les clés candidates.
 
-Cependant, si un attaquant utilise un ordinateur quantique tolérant aux pannes à grande échelle (FTQC : Fault-Tolerant Quantum Computer) et applique l'algorithme de Grover en traitant la fonction de chiffrement comme un oracle, la complexité pour trouver la clé correcte est considérablement réduite à $O(\sqrt{2^{128}}) = O(2^{64})$.
+Le coût réel comprend le nombre et la profondeur des portes quantiques, la correction d’erreurs, la durée d’exécution et la parallélisation. Les itérations de Grover sont sérielles ; la parallélisation ne conserve pas gratuitement le même gain quadratique. Le NIST explique que le coût du matériel quantique et cette contrainte sérielle pourraient laisser à Grover peu ou pas d’avantage pratique contre AES. Les recommandations actuelles du NIST permettent de continuer à utiliser AES-128, AES-192 et AES-256, en supposant qu’aucune nouvelle faiblesse cryptanalytique ne soit découverte. Il est donc inexact d’affirmer que les ordinateurs quantiques ont rendu AES-128 pratiquement vulnérable ou que le NIST impose partout le passage à AES-256. ([FAQ du NIST sur la cryptographie post-quantique](https://csrc.nist.gov/Projects/Post-Quantum-Cryptography/faqs))
 
-$2^{64}$ opérations est une échelle réalisable dans un délai raisonnable (de quelques semaines à quelques mois) même pour des clusters d'ordinateurs classiques modernes. En d'autres termes, avec l'avènement des ordinateurs quantiques, les chiffrements utilisant une clé de 128 bits ne peuvent plus être considérés comme sûrs.
+Pour AES-256, le nombre idéal de requêtes de Grover est d’environ $(\pi/4)2^{128}$. Un espace de clés plus grand apporte une marge supplémentaire, mais la complexité en requêtes ne suffit pas à établir la faisabilité d’une attaque.
 
-### Transition vers la cryptographie post-quantique et contre-mesures
-La contre-mesure à cette menace est, en principe, extrêmement simple. Il suffit de doubler la longueur de la clé.
+### Fonctions de hachage et cryptographie à clé publique
 
-Si l'on utilise AES-256, l'espace des clés devient $2^{256}$. Même en appliquant l'algorithme de Grover, la complexité requise sera de $\sqrt{2^{256}} = 2^{128}$, ce qui signifie qu'il conservera une force équivalente à celle d'AES-128 sur un ordinateur classique.
+Grover réduit quadratiquement le nombre de requêtes d’une recherche générique de préimage. La recherche de collisions de hachage est un problème distinct et ne doit pas recevoir la complexité de Grover pour les préimages. Les critères post-quantiques du NIST évaluent séparément la recherche de clés AES et les collisions de SHA-3. Cela ne justifie pas d’affirmer que Grover a déclenché une migration générale vers SHA-384 ou SHA-512. ([Critères d’évaluation du NIST](https://csrc.nist.gov/Projects/Post-Quantum-Cryptography/Post-Quantum-Cryptography-Standardization/Evaluation-Criteria/Security-%28Evaluation-Criteria%29))
 
-Par conséquent, les organismes de normalisation tels que le NIST (Institut national des normes et de la technologie américain) et les agences de sécurité de divers pays recommandent fortement « d'utiliser une longueur de clé de 256 bits ou plus » pour l'utilisation de la cryptographie à clé symétrique, en prévision des futures menaces quantiques. Il en va de même pour les fonctions de hachage : la résistance aux attaques par collision ou aux attaques de pré-image sur SHA-256 étant diminuée, une transition vers SHA-384 et SHA-512 est en cours.
-
-Ainsi, l'algorithme de Grover, avec l'algorithme de Shor (qui neutralise la cryptographie à clé publique comme RSA et [ECC](/fr/p/elliptic-curve-cryptography-math-cpp/)), est un algorithme qui marque un tournant majeur dans l'histoire de la sécurité de l'information.
+La cryptographie à clé publique fait face à une autre menace : un ordinateur quantique tolérant aux fautes et suffisamment grand pourrait menacer RSA et la cryptographie sur courbes elliptiques avec l’algorithme de Shor. Ce risque est distinct de la recherche de clés symétriques par Grover.
 
 ## 7. Applications et développements : L'avenir de l'algorithme de Grover
 

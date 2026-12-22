@@ -166,9 +166,6 @@ $$ k \approx \frac{\pi}{4}\sqrt{N} $$
 ```python
 from qiskit import QuantumCircuit
 from qiskit_aer import AerSimulator
-from qiskit.visualization import plot_histogram
-import matplotlib.pyplot as plt
-import numpy as np
 
 # 量子位元數
 n = 2
@@ -213,25 +210,21 @@ print("\n測量結果:", counts)
 
 當規模變大時，神諭的設計及擴散運算子的多重控制閘（如 Multi-Controlled Toffoli）的實作會變得複雜，但無論量子位元數如何增加，其基本結構是相同的。
 
-## 6. Grover 演算法帶來的密碼技術威脅
+## 6. Grover演算法與密碼學
 
-Grover 演算法不僅僅是數學上的謎題或抽象的資料庫搜尋，它對現實世界的網路安全帶來了極為具體的威脅。受影響最大的主要是以 AES（進階加密標準）為代表的「對稱金鑰加密（Symmetric-key cryptography）」，以及如 SHA-256 的「雜湊函數」。
+### 對對稱式金鑰密碼的影響
 
-### 對稱金鑰加密的影響
-在如 AES-128 的加密方式中，金鑰長度為 128 位元，可能的金鑰組合有 $2^{128}$ 種。若使用古典電腦進行暴力破解攻擊，最壞情況下需要 $2^{128}$ 次計算。這即使使用目前的超級電腦，也需要遠超過宇宙年齡的時間，因此在實務上被視為是「安全的」。
+AES-128有 $2^{128}$ 種可能金鑰。在理想的非結構化搜尋中尋找唯一正確金鑰，Grover演算法約需 $(\pi/4)2^{64}$ 次量子預言機查詢。這不等於在古典電腦上試驗 $2^{64}$ 次AES：預言機必須以可逆量子電路實作AES，並驗證候選金鑰。
 
-然而，如果攻擊者使用大規模具備容錯能力的量子電腦（FTQC: Fault-Tolerant Quantum Computer），並應用 Grover 演算法，將加密函數視為神諭處理，搜尋正確金鑰的計算量將大幅縮減至 $O(\sqrt{2^{128}}) = O(2^{64})$。
+實際攻擊成本還包括量子閘數量與電路深度、錯誤更正、執行時間及平行化。Grover迭代必須序列執行；平行化無法免費保留相同的二次加速。NIST指出，量子硬體成本和序列執行需求可能使Grover攻擊AES的實際優勢很小，甚至不存在。NIST現行指引允許繼續使用AES-128、AES-192和AES-256，前提是沒有發現新的密碼分析弱點。因此，不能說量子電腦已使AES-128在實務上不安全，也不能說NIST普遍要求改用AES-256。([NIST後量子密碼常見問題](https://csrc.nist.gov/Projects/Post-Quantum-Cryptography/faqs))
 
-$2^{64}$ 次運算，是現代古典電腦叢集也能在合理時間內（數週到數個月）執行的規模。也就是說，隨著量子電腦的出現，擁有 128 位元金鑰長度的加密法將不再安全。
+對AES-256而言，Grover理想查詢數約為 $(\pi/4)2^{128}$。較大的金鑰空間提供額外餘裕，但僅憑查詢複雜度無法判定攻擊是否切實可行。
 
-### 轉向抗量子密碼（後量子密碼）與對策
-針對這種威脅的對策，原理上非常簡單，只需將金鑰長度加倍即可。
+### 雜湊函數與公開金鑰密碼
 
-如果使用 AES-256，金鑰空間將變為 $2^{256}$。即使應用 Grover 演算法，所需的計算量也會是 $\sqrt{2^{256}} = 2^{128}$，這意味著它在古典電腦上能保持與 AES-128 同等的強度。
+Grover演算法可將一般原像搜尋的查詢數以平方根量級降低。雜湊碰撞搜尋是不同問題，不能套用Grover原像搜尋的複雜度。NIST後量子評估標準將AES金鑰搜尋和SHA-3碰撞搜尋視為不同的參考攻擊，分別評估。這不足以支持「Grover已促使普遍改用SHA-384或SHA-512」的說法。([NIST評估標準](https://csrc.nist.gov/Projects/Post-Quantum-Cryptography/Post-Quantum-Cryptography-Standardization/Evaluation-Criteria/Security-%28Evaluation-Criteria%29))
 
-因此，以 NIST（美國國家標準暨技術研究院）為首的標準化組織與各國安全機構，著眼於未來的量子威脅，強烈建議在對稱金鑰加密的運用上「使用 256 位元以上的金鑰長度」。雜湊函數也同樣如此，因為對 SHA-256 的碰撞攻擊與原像攻擊抵抗力會降低，目前也正在推動轉移至 SHA-384 或 SHA-512。
-
-就這樣，Grover 演算法與能使公鑰加密（RSA 與 [ECC](/zh-tw/p/elliptic-curve-cryptography-math-cpp/)）失效的 Shor 演算法並列，成為了資訊安全歷史上的一個重大轉捩點。
+公開金鑰密碼面臨另一種威脅：足夠大型且具容錯能力的量子電腦執行Shor演算法後，可能威脅RSA與橢圓曲線密碼。這與Grover搜尋對稱式金鑰是不同問題。
 
 ## 7. 應用與發展：Grover 演算法的未來
 

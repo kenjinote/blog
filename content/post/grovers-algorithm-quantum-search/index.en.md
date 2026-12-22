@@ -166,9 +166,6 @@ Here, for simplicity, we consider the case where $N=4$ ($n=2$ qubits). We set th
 ```python
 from qiskit import QuantumCircuit
 from qiskit_aer import AerSimulator
-from qiskit.visualization import plot_histogram
-import matplotlib.pyplot as plt
-import numpy as np
 
 # Number of qubits
 n = 2
@@ -213,25 +210,21 @@ In this simple example, we constructed the oracle and diffusion operator with a 
 
 As the scale grows, designing the oracle and implementing the diffusion operator's multi-controlled gates (like Multi-Controlled Toffoli) becomes more complex, but the basic structure remains the same no matter how much the number of qubits increases.
 
-## 6. The Threat Grover's Algorithm Poses to Cryptography
+## 6. Grover's algorithm and cryptography
 
-Grover's algorithm goes beyond mere mathematical puzzles or abstract database searches, posing highly concrete threats to real-world cybersecurity. Particularly affected are "Symmetric-key cryptography" represented by AES (Advanced Encryption Standard), and "Hash functions" such as SHA-256.
+### Effects on symmetric-key cryptography
 
-### Impact on Symmetric-Key Cryptography
-In encryption schemes like AES-128, the key length is 128 bits, and there are $2^{128}$ possible key combinations. When conducting a brute-force attack with a classical computer, it requires at worst $2^{128}$ computations. This would take much longer than the age of the universe even using current supercomputers, making it considered "secure" for practical use.
+AES-128 has $2^{128}$ possible keys. In an ideal unstructured search for one correct key, Grover's algorithm needs about $(\pi/4)2^{64}$ quantum-oracle queries. This is not equivalent to performing $2^{64}$ classical AES trials. The oracle must implement AES as a reversible quantum circuit and verify candidate keys.
 
-However, if an attacker uses a large-scale Fault-Tolerant Quantum Computer (FTQC) and applies Grover's algorithm, treating the cryptographic function as an oracle, the computational complexity to search for the correct key is drastically reduced to $O(\sqrt{2^{128}}) = O(2^{64})$.
+Real attack costs include the quantum circuit's gate count and depth, error correction, runtime, and parallelization. Grover iterations are serial, and parallelization does not preserve the same quadratic speedup at no cost. NIST explains that quantum hardware costs and this serial requirement may leave Grover with little or no practical advantage against AES. NIST's current guidance allows continued use of AES-128, AES-192, and AES-256, assuming no new cryptanalytic weakness is found. It is therefore inaccurate to say that quantum computers have made AES-128 practically unsafe or that NIST universally requires migration to AES-256. ([NIST PQC FAQ](https://csrc.nist.gov/Projects/Post-Quantum-Cryptography/faqs))
 
-$2^{64}$ operations is on a scale that is executable in a realistic amount of time (weeks to months) even by modern classical computer clusters. In other words, with the emergence of quantum computers, cryptography with a 128-bit key length can no longer be said to be secure.
+For AES-256, the ideal Grover query count is about $(\pi/4)2^{128}$. A larger key space gives additional margin, but query complexity alone does not establish the practicality of an attack.
 
-### Transition and Countermeasures for Post-Quantum Cryptography
-The countermeasure to this threat is, in principle, very simple: double the key length.
+### Hash functions and public-key cryptography
 
-If AES-256 is used, the key space becomes $2^{256}$. Even if Grover's algorithm is applied, the required computational complexity becomes $\sqrt{2^{256}} = 2^{128}$, which means it retains strength equivalent to AES-128 on classical computers.
+Grover's algorithm quadratically reduces the query count for generic preimage search. Hash-collision search is a different problem and should not be assigned Grover's preimage complexity. NIST's post-quantum evaluation criteria treat AES key search and SHA-3 collision search as separate reference attacks. There is no basis here for claiming that Grover has triggered a general migration to SHA-384 or SHA-512. ([NIST evaluation criteria](https://csrc.nist.gov/Projects/Post-Quantum-Cryptography/Post-Quantum-Cryptography-Standardization/Evaluation-Criteria/Security-%28Evaluation-Criteria%29))
 
-For this reason, standardizing organizations such as NIST (National Institute of Standards and Technology) and security agencies around the world strongly recommend "using a key length of 256 bits or more" in the operation of symmetric-key cryptography, anticipating future quantum threats. The same applies to hash functions; as resistance to collision attacks and preimage attacks against SHA-256 decreases, the transition to SHA-384 and SHA-512 is underway.
-
-In this way, Grover's algorithm, along with Shor's algorithm which neutralizes public-key cryptography (RSA and [ECC](/en/p/elliptic-curve-cryptography-math-cpp/)), is an algorithm that marks a significant turning point in the history of information security.
+Public-key cryptography faces a different threat: a sufficiently large fault-tolerant quantum computer running Shor's algorithm could threaten RSA and elliptic-curve cryptography. That is distinct from Grover's key search against symmetric cryptography.
 
 ## 7. Applications and Evolution: The Future of Grover's Algorithm
 

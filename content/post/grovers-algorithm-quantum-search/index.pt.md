@@ -166,9 +166,6 @@ Para simplificar, vamos considerar o caso de $N=4$ (Qubits $n=2$). A resposta co
 ```python
 from qiskit import QuantumCircuit
 from qiskit_aer import AerSimulator
-from qiskit.visualization import plot_histogram
-import matplotlib.pyplot as plt
-import numpy as np
 
 # Número de qubits
 n = 2
@@ -213,25 +210,21 @@ Neste exemplo simples, o oráculo e o operador de difusão foram construídos us
 
 À medida que a escala aumenta, o design do oráculo e a implementação da porta multi-controlada (como a Multi-Controlled Toffoli) do operador de difusão se tornam mais complexos, mas a estrutura básica continua a mesma, não importa o quanto o número de qubits aumente.
 
-## 6. As ameaças que o algoritmo de Grover traz à criptografia
+## 6. O algoritmo de Grover e a criptografia
 
-O algoritmo de Grover não é apenas um enigma matemático ou uma busca abstrata em banco de dados; ele representa uma ameaça muito concreta à segurança cibernética no mundo real. Ele afeta em especial a "criptografia de chave simétrica" (Symmetric-key cryptography), representada pelo AES (Advanced Encryption Standard), e as "funções hash", como SHA-256.
+### Efeitos sobre a criptografia simétrica
 
-### Impactos na criptografia de chave simétrica
-Em esquemas de criptografia como o AES-128, o comprimento da chave é de 128 bits, e há $2^{128}$ combinações de chaves possíveis. Executar um ataque de força bruta (brute-force attack) em um computador clássico exige, no pior dos casos, cálculos da ordem de $2^{128}$. Como isso demandaria muito mais tempo do que a própria idade do universo mesmo usando os supercomputadores de hoje, este método é considerado prático e "seguro".
+O AES-128 tem $2^{128}$ chaves possíveis. Em uma busca não estruturada ideal por uma única chave correta, Grover requer cerca de $(\pi/4)2^{64}$ consultas a um oráculo quântico. Isso não equivale a testar AES $2^{64}$ vezes em um computador clássico: o oráculo precisa implementar AES em um circuito quântico reversível e verificar as chaves candidatas.
 
-No entanto, se um invasor utilizar um computador quântico de grande escala tolerante a falhas (FTQC: Fault-Tolerant Quantum Computer) aplicando o algoritmo de Grover, ao tratar a função de criptografia como o oráculo, a complexidade computacional para buscar a chave correta é drasticamente reduzida para $O(\sqrt{2^{128}}) = O(2^{64})$.
+O custo real do ataque inclui número e profundidade de portas quânticas, correção de erros, tempo de execução e paralelização. As iterações de Grover são seriais; paralelizá-las não mantém gratuitamente o mesmo ganho quadrático. O NIST explica que o custo do hardware quântico e essa exigência serial podem deixar a vantagem prática de Grover contra o AES pequena ou inexistente. A orientação atual do NIST permite continuar usando AES-128, AES-192 e AES-256, supondo que nenhuma nova fraqueza criptanalítica seja descoberta. Portanto, não é correto dizer que computadores quânticos tornaram o AES-128 praticamente inseguro ou que o NIST exige universalmente a migração para AES-256. ([FAQ do NIST sobre criptografia pós-quântica](https://csrc.nist.gov/Projects/Post-Quantum-Cryptography/faqs))
 
-As operações de $2^{64}$ estão em uma escala onde podem ser executadas em uma quantidade realista de tempo (semanas a meses) nos atuais clusters computacionais clássicos. Em outras palavras, com o advento dos computadores quânticos, as criptografias com 128 bits de comprimento de chave não podem mais ser ditas seguras.
+Para AES-256, o número ideal de consultas de Grover é cerca de $(\pi/4)2^{128}$. Um espaço de chaves maior oferece margem adicional, mas a complexidade de consultas, por si só, não demonstra que um ataque seja prático.
 
-### Transição e contramedidas para criptografia pós-quântica (PQC)
-Em princípio, as contramedidas para essa ameaça são extremamente simples: basta duplicar o comprimento da chave.
+### Funções hash e criptografia de chave pública
 
-Se usarmos o AES-256, o espaço das chaves será $2^{256}$. Mesmo que o algoritmo de Grover seja aplicado, o esforço computacional necessário será $\sqrt{2^{256}} = 2^{128}$, o que significa manter a força equivalente à do AES-128 em um computador clássico.
+Grover reduz quadraticamente as consultas de uma busca genérica por pré-imagem. A busca por colisões de hash é um problema diferente e não deve receber a complexidade de Grover para pré-imagens. Os critérios pós-quânticos do NIST tratam a busca de chaves AES e a busca de colisões SHA-3 como ataques de referência separados. Isso não sustenta a afirmação de que Grover provocou uma migração geral para SHA-384 ou SHA-512. ([Critérios de avaliação do NIST](https://csrc.nist.gov/Projects/Post-Quantum-Cryptography/Post-Quantum-Cryptography-Standardization/Evaluation-Criteria/Security-%28Evaluation-Criteria%29))
 
-Por isso, prevendo essa futura ameaça quântica, entidades de padronização, como o NIST (Instituto Nacional de Padrões e Tecnologia dos EUA), e organizações de segurança em todo o mundo recomendam vivamente "o uso de chaves com 256 bits ou mais" para a criptografia de chave simétrica. Para funções hash também ocorre o mesmo: a resistência a ataques de colisão e resistência à preimagem sobre o SHA-256 cai, impulsionando a transição para SHA-384 ou SHA-512.
-
-Portanto, ao lado do Algoritmo de Shor (que desabilita a criptografia de chave pública como RSA e [ECC](/pt/p/elliptic-curve-cryptography-math-cpp/)), o Algoritmo de Grover figura como uma das contribuições algorítmicas de mudança histórica na segurança da informação.
+A criptografia de chave pública enfrenta outra ameaça: um computador quântico tolerante a falhas e suficientemente grande poderia ameaçar RSA e a criptografia de curvas elípticas com o algoritmo de Shor. Isso é distinto da busca de chaves simétricas por Grover.
 
 ## 7. Aplicações e desenvolvimentos: O futuro do algoritmo de Grover
 

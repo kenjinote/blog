@@ -166,9 +166,6 @@ Demi kesederhanaan, mari kita gunakan $N=4$ ($n=2$ qubit). Misal jawabannya adal
 ```python
 from qiskit import QuantumCircuit
 from qiskit_aer import AerSimulator
-from qiskit.visualization import plot_histogram
-import matplotlib.pyplot as plt
-import numpy as np
 
 # Jumlah qubit
 n = 2
@@ -213,25 +210,21 @@ Pada contoh sederhana ini, kita membuat Oracle dan operator difusi hanya menggun
 
 Jika skalanya lebih besar, mendesain Oracle maupun Multi-Controlled Toffoli akan makin rumit, tapi prinsip dasarnya akan tetap sama berapapun jumlah qubitnya.
 
-## 6. Ancaman Algoritma Grover terhadap Kriptografi
+## 6. Algoritma Grover dan kriptografi
 
-Algoritma Grover bukan cuma teka-teki matematis. Ia adalah ancaman dunia nyata bagi *cyber security*, terutama bagi kriptografi kunci simetris (seperti AES) maupun fungsi hash (seperti SHA-256).
+### Dampak pada kriptografi kunci simetris
 
-### Dampak pada Kriptografi Kunci Simetris
-Pada enkripsi AES-128, panjang kunci adalah 128-bit, sehingga ada $2^{128}$ kemungkinan. Komputer klasik butuh maksimal $2^{128}$ operasi *brute-force*, sehingga waktu yang dibutuhkan melebihi usia alam semesta, makanya dibilang "aman" secara praktis.
+AES-128 memiliki $2^{128}$ kemungkinan kunci. Dalam pencarian tak terstruktur ideal untuk satu kunci yang benar, Grover memerlukan sekitar $(\pi/4)2^{64}$ kueri ke oracle kuantum. Ini tidak sama dengan mencoba AES sebanyak $2^{64}$ kali pada komputer klasik: oracle harus menjalankan AES sebagai sirkuit kuantum reversibel dan memeriksa kunci kandidat.
 
-Namun, jika *hacker* memakai *Fault-Tolerant Quantum Computer* (FTQC) skala besar dengan algoritma Grover, dengan fungsi enkripsi sebagai Oracle, waktu pencariannya tinggal $O(\sqrt{2^{128}}) = O(2^{64})$.
+Biaya serangan nyata mencakup jumlah dan kedalaman gerbang kuantum, koreksi kesalahan, waktu jalan, dan paralelisasi. Iterasi Grover harus dijalankan secara serial; paralelisasi tidak mempertahankan percepatan kuadratik yang sama tanpa biaya. NIST menjelaskan bahwa biaya perangkat keras kuantum dan kebutuhan serial ini dapat membuat keunggulan praktis Grover terhadap AES kecil atau tidak ada. Panduan NIST saat ini mengizinkan penggunaan AES-128, AES-192, dan AES-256 berlanjut, dengan asumsi tidak ditemukan kelemahan kriptanalisis baru. Karena itu, tidak tepat mengatakan komputer kuantum telah membuat AES-128 tidak aman dalam praktik atau NIST mewajibkan migrasi umum ke AES-256. ([FAQ NIST tentang kriptografi pascakuantum](https://csrc.nist.gov/Projects/Post-Quantum-Cryptography/faqs))
 
-Proses komputasi sebesar $2^{64}$ bisa diselesaikan di waktu yang realistis (beberapa minggu/bulan) walau hanya memakai *cluster* komputer klasik *high-end* modern. Jadi jika komputer kuantum ini benar-benar terwujud, kunci 128-bit tidak lagi aman.
+Untuk AES-256, jumlah kueri Grover ideal sekitar $(\pi/4)2^{128}$. Ruang kunci yang lebih besar memberi margin tambahan, tetapi kompleksitas kueri saja tidak membuktikan bahwa serangan praktis dilakukan.
 
-### Migrasi ke Kriptografi Pasca-Kuantum (Post-Quantum Cryptography)
-Solusinya sebenarnya sangat sederhana secara prinsip: Gandakan panjang kuncinya.
+### Fungsi hash dan kriptografi kunci publik
 
-Jika kita pakai AES-256, maka ruang kuncinya $2^{256}$. Dengan algoritma Grover, perhitungannya jadi $\sqrt{2^{256}} = 2^{128}$, yang sama kuatnya dengan AES-128 di hadapan komputer klasik.
+Grover mengurangi kueri pencarian preimage generik secara kuadratik. Pencarian collision hash adalah masalah berbeda dan tidak seharusnya diberi kompleksitas Grover untuk preimage. Kriteria evaluasi pascakuantum NIST memperlakukan pencarian kunci AES dan pencarian collision SHA-3 sebagai serangan acuan yang berbeda. Ini tidak mendukung klaim bahwa Grover telah memicu migrasi umum ke SHA-384 atau SHA-512. ([Kriteria evaluasi NIST](https://csrc.nist.gov/Projects/Post-Quantum-Cryptography/Post-Quantum-Cryptography-Standardization/Evaluation-Criteria/Security-%28Evaluation-Criteria%29))
 
-Itu sebabnya lembaga standardisasi seperti NIST mulai mengharuskan "pemakaian kunci minimal 256-bit". Hal yang sama juga berlaku untuk fungsi *hash*, migrasi ke SHA-384 atau SHA-512 sedang digalakkan karena ketahanan SHA-256 melemah.
-
-Seperti algoritma Shor yang melumpuhkan kriptografi kunci publik (RSA/[ECC](/id/p/elliptic-curve-cryptography-math-cpp/)), algoritma Grover adalah tonggak sejarah yang krusial di dunia keamanan informasi.
+Kriptografi kunci publik menghadapi ancaman berbeda: komputer kuantum toleran-kesalahan yang cukup besar dapat mengancam RSA dan kriptografi kurva eliptik melalui algoritma Shor. Ini berbeda dari pencarian kunci simetris oleh Grover.
 
 ## 7. Aplikasi dan Perkembangan: Masa Depan Algoritma Grover
 

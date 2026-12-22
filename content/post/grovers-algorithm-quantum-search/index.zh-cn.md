@@ -166,9 +166,6 @@ $$ k \approx \frac{\pi}{4}\sqrt{N} $$
 ```python
 from qiskit import QuantumCircuit
 from qiskit_aer import AerSimulator
-from qiskit.visualization import plot_histogram
-import matplotlib.pyplot as plt
-import numpy as np
 
 # 量子比特数
 n = 2
@@ -213,25 +210,21 @@ print("\n测量结果:", counts)
 
 当规模变大时，预言机的设计和扩散算子的多控门（如Multi-Controlled Toffoli）的实现会变得复杂，但无论量子比特数增加多少，其基本结构是相同的。
 
-## 6. Grover算法对密码技术的威胁
+## 6. Grover算法与密码学
 
-Grover算法不仅局限于数学谜题或抽象的数据库搜索，它对现实世界的网络安全构成了非常具体的威胁。受影响最大的是以AES（Advanced Encryption Standard）为代表的“对称密钥加密（Symmetric-key cryptography）”以及SHA-256等“哈希函数”。
+### 对对称密钥密码的影响
 
-### 对对称密钥加密的影响
-在像AES-128这样的加密方式中，密钥长度为128位，存在的可能密钥组合有 $2^{128}$ 种。如果使用经典计算机进行暴力破解攻击（Brute-force attack），最坏需要 $2^{128}$ 次计算。即使使用目前的超级计算机，这也需要远超宇宙年龄的时间，因此在实用中被认为是“安全”的。
+AES-128有 $2^{128}$ 个可能密钥。在理想的非结构化搜索中寻找唯一正确密钥，Grover算法约需 $(\pi/4)2^{64}$ 次量子预言机查询。这不等同于在经典计算机上试验 $2^{64}$ 次AES：预言机必须用可逆量子电路实现AES，并验证候选密钥。
 
-然而，如果攻击者利用大规模且具备容错能力的量子计算机（FTQC: Fault-Tolerant Quantum Computer），并应用Grover算法，通过将加密函数视为预言机，搜索正确密钥的计算量将急剧减少至 $O(\sqrt{2^{128}}) = O(2^{64})$。
+实际攻击成本还包括量子门数量和电路深度、纠错、运行时间及并行化。Grover迭代需要串行执行；并行化不能无代价地保留同样的二次加速。NIST指出，量子硬件成本和串行执行要求可能使Grover攻击AES的实际优势很小甚至没有。NIST当前指南允许继续使用AES-128、AES-192和AES-256，前提是没有发现新的密码分析弱点。因此，不能说量子计算机已使AES-128在实际中不安全，也不能说NIST普遍要求迁移到AES-256。([NIST后量子密码常见问题](https://csrc.nist.gov/Projects/Post-Quantum-Cryptography/faqs))
 
-$2^{64}$ 次运算在现代的经典计算机集群中也是在现实时间（几周到几个月）内可执行的规模。也就是说，随着量子计算机的出现，具有128位密钥长度的加密技术将不再安全。
+对AES-256，Grover理想查询数约为 $(\pi/4)2^{128}$。更大的密钥空间提供额外余量，但仅凭查询复杂度不能判断攻击是否现实可行。
 
-### 向抗量子密码（后量子密码）的过渡与对策
-从原理上讲，应对这一威胁的对策非常简单。只要将密钥长度翻倍即可。
+### 哈希函数与公钥密码
 
-如果使用AES-256，密钥空间就是 $2^{256}$。即使应用Grover算法，所需的计算量也是 $\sqrt{2^{256}} = 2^{128}$，这意味着它将保持与经典计算机下AES-128同等的强度。
+Grover算法将通用原像搜索所需查询数平方级降低。哈希碰撞搜索是另一类问题，不能套用Grover原像搜索的复杂度。NIST后量子评估标准将AES密钥搜索和SHA-3碰撞搜索作为不同的参考攻击分别评估。这不足以支持“Grover已推动普遍迁移到SHA-384或SHA-512”的说法。([NIST评估标准](https://csrc.nist.gov/Projects/Post-Quantum-Cryptography/Post-Quantum-Cryptography-Standardization/Evaluation-Criteria/Security-%28Evaluation-Criteria%29))
 
-因此，NIST（美国国家标准与技术研究院）等标准化组织和各国的安全机构，考虑到未来的量子威胁，强烈建议在对称密钥加密的应用中“使用256位以上的密钥长度”。对于哈希函数也是如此，由于抗SHA-256碰撞攻击和原像攻击的能力下降，目前正推进向SHA-384和SHA-512的过渡。
-
-如此一来，Grover算法与使公钥加密（RSA和[ECC](/zh-cn/p/elliptic-curve-cryptography-math-cpp/)）失效的Shor算法齐名，共同成为了信息安全历史上具有重大转折意义的算法。
+公钥密码面临另一种威胁：足够大型且具容错能力的量子计算机运行Shor算法后，可能威胁RSA和椭圆曲线密码。这与Grover搜索对称密钥是不同的问题。
 
 ## 7. 应用与发展：Grover算法的未来
 
