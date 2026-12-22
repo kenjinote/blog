@@ -30,8 +30,8 @@
     }
   },
   "remaining": [
-    "Complete the full-article AI comparison for Arabic and English, then review the other existing translations against the current Japanese source.",
-    "Review the remaining German/Spanish subject claims where primary references have not yet been established, and check all other translations' links and numbers.",
+    "Complete full-article AI comparisons for Arabic and English and verify all other existing translations against the current Japanese source.",
+    "Review the remaining translations' technical claims, calculations, terminology, and links.",
     "Run full-site integration, rendered-page, accessibility, and deployed-page checks after translation review is complete.",
     "Obtain native-language review where available."
   ],
@@ -46,5 +46,11 @@
     "translationHash": "f0f8a004c75ef279f15cbaa11641a6506d40b7879b518e2068e13fd6d1cc8a40",
     "evidence": "docs/translation-review/post/gravitational-wave-astronomy-laser-interferometry/review.es.json",
     "scope": "Complete Spanish article: front matter, all prose, headings, 12 display equations, and links."
+  },
+  "fullReview_fr": {
+    "translation": "post/gravitational-wave-astronomy-laser-interferometry/index.fr.md",
+    "translationHash": "97435815ddaa0f8e85c93d2d7d50840549d045bd0be325d21afd44b6c27000a4",
+    "evidence": "docs/translation-review/post/gravitational-wave-astronomy-laser-interferometry/review.fr.json",
+    "scope": "Complete French article: front matter, all prose, headings, 12 display equations, and links."
   }
 }
