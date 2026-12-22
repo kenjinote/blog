@@ -8,19 +8,15 @@ tags: ["math", "quantum-computing", "algorithm", "science"]
 image: eyecatch.jpg
 ---
 
-## 1. Introdução: Limites clássicos do problema de busca e a ascensão dos computadores quânticos
+## 1. Introdução: busca não estruturada e computação quântica
 
-Na ciência da computação moderna, a "busca" é uma das tarefas mais fundamentais e importantes. Seja para encontrar informações específicas de clientes em um banco de dados, descobrir a rota ideal em uma rede vasta ou quebrar uma chave criptográfica por força bruta, a eficiência dos [algoritmos de busca](/pt/p/search-algorithms-linear-binary-hash-table-principles/) afeta diretamente o desempenho de qualquer sistema.
+A busca aparece em muitas tarefas computacionais, como localizar um registro em um banco de dados ou testar chaves criptográficas candidatas. Alguns problemas, como encontrar a melhor rota, têm uma estrutura que pode ser aproveitada e não devem ser tratados automaticamente como buscas não estruturadas.
 
-Em particular, quando os dados não possuem nenhuma estrutura (não classificados, sem regras), isso é chamado de "problema de busca em banco de dados não estruturado". Por exemplo, suponha que haja N caixas alinhadas e apenas uma delas contenha o prêmio. A aparência externa das caixas é toda igual, e é impossível saber o conteúdo até abri-las. Nesse caso, o número de tentativas necessárias para um computador clássico (os computadores que usamos no nosso dia a dia) encontrar o prêmio será, no pior dos casos, N vezes, e em média N/2 vezes. Ou seja, a complexidade computacional (complexidade de tempo) é proporcional ao número de dados N, e é denotada como $O(N)$.
+Aqui consideramos uma busca entre $N$ candidatos em que o único teste disponível verifica se um candidato é solução. Com uma solução, a busca clássica por oráculo exige até $N$ consultas no pior caso, ou cerca de $N/2$ em média se a posição da solução for uniforme. No modelo padrão de complexidade de consultas, o algoritmo quântico de Grover reduz o número para $O(\sqrt{N})$, uma melhoria quadrática para esse problema. Consulte o artigo original de Grover e a prova posterior de optimalidade. ([Grover, 1996](https://arxiv.org/abs/quant-ph/9605043); [Zalka, 1999](https://arxiv.org/abs/quant-ph/9711070))
 
-Se N for pequeno, um algoritmo de $O(N)$ não representa um problema. Mas quando N atinge números astronômicos como milhões, centenas de milhões ou mesmo $2^{128}$ e $2^{256}$, um computador clássico não conseguirá concluir a busca nem se levasse toda a duração da vida do universo. Este é o limite físico e matemático na busca não estruturada clássica.
+Os limites $O(N)$ e $O(\sqrt{N})$ contam consultas ao oráculo. Eles não incluem o custo de implementar o oráculo, preparar dados, acessar memória, nem o tempo e a energia totais. Portanto, o resultado não é um limite físico para toda busca nem uma vantagem geral de tempo de execução dos computadores quânticos.
 
-No entanto, com o surgimento do "computador quântico", que utiliza propriedades estranhas da mecânica quântica (sobreposição, emaranhamento e interferência) como recursos computacionais, revelou-se a possibilidade de romper esse limite. Em 1996, Lov Grover, afiliado ao Bell Labs, publicou um algoritmo revolucionário que consegue executar buscas em bancos de dados não estruturados com uma complexidade de $O(\sqrt{N})$. Este é o "Algoritmo de Grover" (Grover's Algorithm).
-
-A redução da complexidade de $O(N)$ para $O(\sqrt{N})$ é chamada de "Aceleração Quadrática" (Quadratic Speedup). À primeira vista, pode parecer um impacto menor em comparação com a aceleração exponencial (Exponential Speedup) da fatoração de números primos pelo Algoritmo de Shor (Shor's Algorithm). No entanto, como a busca não estruturada aparece como uma subtarefa em diversos problemas, a gama de aplicações do Algoritmo de Grover é extremamente ampla, com impacto decisivo em problemas de otimização combinatória, aprendizado de máquina e, especialmente, na segurança das técnicas criptográficas modernas (criptografia de chave simétrica).
-
-Neste artigo, exploraremos profundamente por que e como esse algoritmo de Grover acelera as buscas, abordando desde sua fundamentação matemática até a implementação de circuitos quânticos, além do impacto que ele trará à sociedade.
+Em uma busca de chaves como AES-128, há $2^{128}$ chaves possíveis, e uma busca ideal de Grover exige cerca de $(\pi/4)2^{64}$ consultas ao oráculo. Esse número, sozinho, não determina se um ataque criptográfico real é viável; os custos práticos são discutidos na Seção 6.
 
 ## 2. Fundamentos da mecânica quântica: Sobreposição e amplitude de probabilidade
 
@@ -226,20 +222,20 @@ Grover reduz quadraticamente as consultas de uma busca genérica por pré-imagem
 
 A criptografia de chave pública enfrenta outra ameaça: um computador quântico tolerante a falhas e suficientemente grande poderia ameaçar RSA e a criptografia de curvas elípticas com o algoritmo de Shor. Isso é distinto da busca de chaves simétricas por Grover.
 
-## 7. Aplicações e desenvolvimentos: O futuro do algoritmo de Grover
+## 7. Aplicações e direções de pesquisa
 
-O algoritmo de Grover não se restringe às buscas não estruturadas, estando sujeito a muita pesquisa quanto à sua expansão e aplicação em diversos campos.
+### Busca em problemas NP-completos
 
-- **Aplicação a problemas NP-completos como o Problema de Satisfatibilidade (SAT)**: Uma abordagem que utiliza as iterações de Grover para acelerar a exploração ao buscar pelo espaço de soluções em problemas de otimização combinatória. O desenvolvimento de métodos híbridos aliando algoritmos quânticos com algoritmos clássicos heurísticos está avançando.
-- **Aprendizado de máquina quântico (Quantum Machine Learning - QML)**: Pesquisas que buscam acelerar o processo de treinamento usando o mecanismo de amplificação de amplitudes na otimização de cálculos de distância entre os pontos de dados ou para clusters (clustering).
-- **Caminhada Quântica (Quantum Walk)**: [Algoritmos de busca](/pt/p/search-algorithms-linear-binary-hash-table-principles/) para dados melhor estruturados, como os problemas de busca em gráficos. Pode ser interpretado como uma generalização do algoritmo de Grover e é visto com muita esperança para a análise de redes, etc.
+Em um problema SAT com $n$ variáveis, uma busca exaustiva pode examinar até $2^n$ atribuições. No modelo ideal de oráculo, Grover reduz as consultas a $O(2^{n/2})$ quando há uma solução. É uma melhoria quadrática, mas continua exponencial em $n$; não torna os problemas NP-completos geralmente fáceis. Também são estudados métodos híbridos que combinam heurísticas clássicas e busca quântica.
 
-## 8. Conclusão: O verdadeiro valor e os limites da computação quântica
+### Aprendizado de máquina quântico e caminhadas quânticas
 
-O algoritmo de Grover é um exemplo clássico de como os computadores quânticos podem demonstrar uma clara superioridade sobre os computadores clássicos. A redução quadrática do tempo de $O(N)$ necessário classicamente, encurtado para $O(\sqrt{N})$, mostra eficácia tremenda quando o volume de dados torna-se monumental.
+Amplificação e estimativa de amplitude são estudadas como componentes de alguns algoritmos quânticos de aprendizado de máquina e otimização. Qualquer benefício depende da construção do oráculo, carregamento dos dados, correção de erros e modelo de custos; isso não demonstra uma aceleração geral do aprendizado.
 
-Por outro lado, é crucial entender que o algoritmo de Grover não é uma varinha mágica. Foi apontado que, quando grandes custos computacionais são investidos na própria estrutura de criação do oráculo, ou se há um gargalo no carregamento dos dados (implementação da RAM quântica, qRAM), pode ser impossível atingir a aceleração prometida na teoria. Além disso, quando contabilizado o custo indireto associado à correção de erro quântico, será preciso aguardar muitos outros grandes avanços de hardware e software antes que se possa realmente superar as plataformas de computação clássicas de forma sistemática.
+Caminhadas quânticas são outro quadro para buscas em espaços estruturados, como grafos. Algumas construções se relacionam à amplificação de amplitude de Grover, mas não é preciso descrever todas as caminhadas quânticas como uma generalização simples do algoritmo. O desempenho depende do grafo e do modelo de custos. ([Algoritmos de busca](/pt/p/search-algorithms-linear-binary-hash-table-principles/))
 
-No entanto, a sua beleza teórica e o peso da sua influência são inabaláveis. O algoritmo orquestra magicamente a manipulação do conceito não-intuitivo de amplitude de probabilidade, para extrair a única resposta correta no meio do ruído ensurdecedor, servindo de testemunho sobre quão brilhantemente nós, humanos, podemos domar as leis da natureza (mecânica quântica) como fonte de força computacional, apresentando assim, os frutos finais de todo nosso engenho e brilhantismo.
+## 8. Conclusão: complexidade de consultas e custo de execução ([Grover, 1996](https://arxiv.org/abs/quant-ph/9605043); [Zalka, 1999](https://arxiv.org/abs/quant-ph/9711070))
 
-Para os engenheiros e pesquisadores do futuro, compreender a fundo o mecanismo do algoritmo de Grover os municiará com as armas de que precisarão para sobreviver e transcender na iminente era da computação quântica. O universo da ciência da informação quântica está apenas abrindo os olhos e quem sabe veremos, não em um dia tão remoto, o descobrimento de algoritmos de alcance ainda mais ilimitado.
+O resultado de Grover é uma redução quadrática do número de consultas para busca não estruturada em um modelo ideal de oráculo. Com $N$ candidatos e uma solução, a busca clássica exige $O(N)$ consultas, enquanto a busca quântica exige $O(\sqrt{N})$. Isso, por si só, não prova que o tempo real, o consumo de energia ou o custo total serão menores que na computação clássica.
+
+Uma comparação prática deve incluir a implementação e verificação do oráculo, a preparação dos dados, a correção de erros quânticos e a execução serial. A possibilidade de obter vantagem depende da estrutura do problema, do acesso aos dados e do desempenho do hardware quântico e dos métodos clássicos. A busca de Grover é um resultado fundamental dos algoritmos quânticos, mas sua complexidade de consultas não equivale a uma vantagem geral de tempo de execução.

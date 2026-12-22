@@ -8,19 +8,15 @@ tags: ["math", "quantum-computing", "algorithm", "science"]
 image: eyecatch.jpg
 ---
 
-## 1. Introduction: The Classical Limits of Search Problems and the Rise of Quantum Computers
+## 1. Introduction: unstructured search and quantum computing
 
-In modern computer science, "search" is one of the most fundamental and important tasks. Whether it's finding specific customer information from a database, finding the optimal route through a vast network, or brute-forcing cryptographic keys, the efficiency of [search algorithms](/en/p/search-algorithms-linear-binary-hash-table-principles/) directly ties to the performance of any system.
+Search appears in many computational tasks, from finding a database entry to checking candidate cryptographic keys. Some problems, such as finding an optimal route, have exploitable structure and should not automatically be treated as unstructured search.
 
-In particular, when data lacks any structure (unsorted, no regularity), this is called an "unstructured database search problem." For example, suppose there are N boxes lined up, and only one of them contains a prize. All boxes look identical on the outside, and you won't know the contents until you open them. In this case, the number of attempts a classical computer (the computers we use everyday) needs to find the prize is N times in the worst case, and N/2 times on average. In other words, the computational complexity (time complexity) is proportional to the number of data items N, expressed as $O(N)$.
+Here, consider a search over $N$ candidates where the only available test is whether a candidate is a solution. With one solution, classical oracle search needs up to $N$ queries in the worst case, or about $N/2$ on average if the solution position is uniform. In the standard query-complexity model, Grover's quantum algorithm reduces the number of queries to $O(\sqrt{N})$, a quadratic improvement for this problem. See Grover's original paper and the later optimality proof. ([Grover, 1996](https://arxiv.org/abs/quant-ph/9605043); [Zalka, 1999](https://arxiv.org/abs/quant-ph/9711070))
 
-If N is small, an $O(N)$ algorithm is fine, but when N becomes an astronomical number like millions, hundreds of millions, or even $2^{128}$ or $2^{256}$, a classical computer would not be able to complete the search even if it spent the entire lifespan of the universe. This is the physical and mathematical limit in classical unstructured search.
+The bounds $O(N)$ and $O(\sqrt{N})$ count oracle queries. They do not include the cost of implementing the oracle, preparing data, accessing memory, or the total runtime and energy. The result is therefore not a physical limit for every search problem or a general runtime advantage for quantum computers.
 
-However, the advent of "quantum computers," which utilize the bizarre properties of quantum mechanics (superposition, entanglement, interference) as computational resources, showed the potential to break through this limit. In 1996, Lov Grover, who belonged to Bell Labs, published a groundbreaking algorithm that could perform unstructured database searches with a complexity of $O(\sqrt{N})$. This is "Grover's Algorithm".
-
-The reduction in complexity from $O(N)$ to $O(\sqrt{N})$ is called "Quadratic Speedup." At first glance, the impact might seem small compared to the exponential speedup of prime factorization by Shor's Algorithm. However, because unstructured search appears as a subtask in virtually all problems, the application range of Grover's algorithm is extremely broad, and it has a decisive impact on combinatorial optimization problems, machine learning, and especially the security of modern cryptographic techniques (symmetric-key cryptography).
-
-In this article, we will delve thoroughly into why and how this Grover's algorithm accelerates search, from its mathematical foundations to quantum circuit implementation, and even its impact on society.
+For a key search such as AES-128, there are $2^{128}$ possible keys, and an ideal Grover search uses about $(\pi/4)2^{64}$ oracle queries. That number alone does not determine whether a real cryptographic attack is feasible; practical costs are discussed in Section 6.
 
 ## 2. Fundamentals of Quantum Mechanics: Superposition and Probability Amplitude
 
@@ -226,20 +222,20 @@ Grover's algorithm quadratically reduces the query count for generic preimage se
 
 Public-key cryptography faces a different threat: a sufficiently large fault-tolerant quantum computer running Shor's algorithm could threaten RSA and elliptic-curve cryptography. That is distinct from Grover's key search against symmetric cryptography.
 
-## 7. Applications and Evolution: The Future of Grover's Algorithm
+## 7. Applications and research directions
 
-Grover's algorithm is not limited to unstructured searches; its applications and extensions to various fields are being researched.
+### Searching NP-complete problems
 
-- **Application to NP-complete problems such as the Boolean Satisfiability Problem (SAT)**: Approaches that utilize Grover iterations to accelerate searches in the solution space of combinatorial optimization problems. Development of hybrid methods combining heuristic classical algorithms with quantum algorithms is progressing.
-- **Quantum Machine Learning (QML)**: Research aiming to accelerate the learning process by applying amplitude amplification mechanisms to distance calculations between data points and clustering optimization.
-- **Quantum Walk**: [Search algorithms](/en/p/search-algorithms-linear-binary-hash-table-principles/) for data with more structure, such as search problems on graphs. It can be seen as a generalization of Grover's algorithm and is viewed as promising for network analysis, etc.
+For a SAT problem with $n$ variables, a brute-force search considers up to $2^n$ assignments. In the ideal oracle model, Grover search reduces the number of queries to $O(2^{n/2})$ when there is one solution. This is a quadratic improvement, but it remains exponential in $n$; it does not make NP-complete problems generally easy. Hybrid approaches that combine classical heuristics with quantum search are also studied.
 
-## 8. Conclusion: The True Value and Limits of Quantum Computing
+### Quantum machine learning and quantum walks
 
-Grover's algorithm is a prime example demonstrating that quantum computers can show a clear superiority over classical computers. The quadratic speedup, which shortens a task requiring $O(N)$ classically to $O(\sqrt{N})$, exerts an immense effect as the data volume becomes massive.
+Amplitude amplification and amplitude estimation are studied as components of some quantum machine-learning and optimization algorithms. Any benefit depends on oracle construction, data loading, error correction, and the cost model; they do not establish a general speedup for learning.
 
-On the other hand, it is also necessary to understand that Grover's algorithm is not a magic wand. It has been pointed out that if constructing the oracle itself incurs large computational costs, or if there is a bottleneck in data loading (implementing Quantum RAM, qRAM), the theoretical speedup may not be obtained. Additionally, considering the overhead of quantum error correction, many hardware and software breakthroughs are still needed to actually surpass the performance of classical computers.
+Quantum walks are another framework for searching structured spaces such as graphs. Some constructions are related to Grover-style amplitude amplification, but it is not accurate to describe all quantum walks as a simple generalization of Grover's algorithm. Performance depends on the graph and cost model. ([Search algorithms](/en/p/search-algorithms-linear-binary-hash-table-principles/))
 
-However, its theoretical beauty and the magnitude of its impact are unshakable. This algorithm, which skillfully manipulates the unintuitive concept of probability amplitudes to vividly amplify only the correct answer from a sea of noise, can be said to be a crystallization of human intellect showing how humans can tame the laws of nature (quantum mechanics) as computational resources.
+## 8. Conclusion: query complexity and execution cost ([Grover, 1996](https://arxiv.org/abs/quant-ph/9605043); [Zalka, 1999](https://arxiv.org/abs/quant-ph/9711070))
 
-For future engineers and researchers, deeply understanding the mechanics of Grover's algorithm will undoubtedly become a powerful weapon for surviving the coming era of quantum computing. The world of quantum information science has only just begun, and the day when further unknown algorithms are discovered may not be too far off.
+Grover's result is a quadratic reduction in the number of queries for unstructured search in an ideal oracle model. With $N$ candidates and one solution, classical search takes $O(N)$ queries, while quantum search takes $O(\sqrt{N})$. This result alone does not show that wall-clock time, energy use, or total cost will be lower than for classical computing.
+
+A practical comparison must include implementing and checking the oracle, preparing data, quantum error correction, and serial execution. Whether an advantage is achievable depends on the problem structure, data access, and the relative performance of quantum hardware and classical methods. Grover search is a foundational quantum-algorithm result, but its query complexity should not be read as a general runtime advantage.

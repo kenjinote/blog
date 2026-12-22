@@ -8,19 +8,15 @@ tags: ["math", "quantum-computing", "algorithm", "science"]
 image: eyecatch.jpg
 ---
 
-## 1. Einleitung: Klassische Grenzen von Suchproblemen und der Aufstieg von Quantencomputern
+## 1. Einleitung: unstrukturierte Suche und Quantencomputing
 
-In der modernen Informatik ist die "Suche" eine der grundlegendsten und wichtigsten Aufgaben. Ob das Suchen bestimmter Kundeninformationen aus einer Datenbank, das Finden der optimalen Route durch ein riesiges Netzwerk oder das Brute-Force-Knacken eines kryptographischen Schlüssels - die Effizienz von [Suchalgorithmen](/de/p/search-algorithms-linear-binary-hash-table-principles/) ist direkt an die Leistung eines jeden Systems gekoppelt.
+Suche kommt in vielen Rechenaufgaben vor, etwa beim Finden eines Datenbankeintrags oder beim Prüfen möglicher kryptografischer Schlüssel. Manche Probleme, zum Beispiel die Suche nach einer optimalen Route, besitzen nutzbare Struktur und sollten nicht automatisch als unstrukturierte Suche behandelt werden.
 
-Besonders wenn die Daten keine Struktur aufweisen (unsortiert, keine Regelmäßigkeit), nennt man dies das "Suchproblem in einer unstrukturierten Datenbank". Angenommen, es gibt N Schachteln in einer Reihe, und nur in einer davon ist ein Gewinn. Die Schachteln sehen alle gleich aus, und man weiß erst, was drin ist, wenn man sie öffnet. In diesem Fall benötigt ein klassischer Computer (die Art, die wir heute täglich benutzen), im schlimmsten Fall N Versuche und im Durchschnitt N/2 Versuche, um den Gewinn zu finden. Das bedeutet, dass die zeitliche Komplexität (Zeitkomplexität) proportional zur Datenmenge N ist und als $O(N)$ ausgedrückt wird.
+Betrachtet wird hier eine Suche unter $N$ Kandidaten, bei der nur geprüft werden kann, ob ein Kandidat eine Lösung ist. Bei einer Lösung benötigt die klassische Orakelsuche im schlechtesten Fall $N$ Abfragen; ist die Lösungsposition gleichverteilt, sind es im Mittel etwa $N/2$. Im üblichen Abfragekomplexitätsmodell reduziert Grovers Quantenalgorithmus die Zahl auf $O(\sqrt{N})$ und erzielt für dieses Problem eine quadratische Verbesserung. Siehe Grovers Originalarbeit und den späteren Optimalitätsbeweis. ([Grover, 1996](https://arxiv.org/abs/quant-ph/9605043); [Zalka, 1999](https://arxiv.org/abs/quant-ph/9711070))
 
-Wenn N klein ist, ist ein $O(N)$-Algorithmus kein Problem. Wenn N jedoch astronomische Zahlen wie Millionen, Hunderte von Millionen oder sogar $2^{128}$ und $2^{256}$ erreicht, kann ein klassischer Computer die Suche selbst dann nicht abschließen, wenn er bis zum Ende der Lebensdauer des Universums rechnet. Dies ist die physikalische und mathematische Grenze in der klassischen unstrukturierten Suche.
+Die Schranken $O(N)$ und $O(\sqrt{N})$ zählen Orakelabfragen. Sie enthalten weder die Kosten der Orakelimplementierung noch Datenvorbereitung, Speicherzugriff oder Gesamtaufwand an Laufzeit und Energie. Das Ergebnis ist daher keine physikalische Grenze für jedes Suchproblem und kein allgemeiner Laufzeitvorteil von Quantencomputern.
 
-Mit dem Aufkommen von "Quantencomputern", die die seltsamen Eigenschaften der Quantenmechanik (Superposition, Verschränkung, Interferenz) als Rechenressourcen nutzen, wurde jedoch die Möglichkeit aufgezeigt, diese Grenze zu durchbrechen. Im Jahr 1996 veröffentlichte Lov Grover von den Bell Laboratories einen bahnbrechenden Algorithmus, der eine unstrukturierte Datenbanksuchen mit einer Komplexität von $O(\sqrt{N})$ durchführen kann. Dies ist "Grovers Algorithmus" (Grover's Algorithm).
-
-Die Reduzierung der Komplexität von $O(N)$ auf $O(\sqrt{N})$ wird als "quadratische Beschleunigung" (Quadratic Speedup) bezeichnet. Auf den ersten Blick mag die Auswirkung im Vergleich zur exponentiellen Beschleunigung (Exponential Speedup) bei der Primfaktorzerlegung durch Shors Algorithmus klein erscheinen. Da die unstrukturierte Suche jedoch als Teilaufgabe in fast allen Problemen auftritt, ist der Anwendungsbereich von Grovers Algorithmus extrem breit und hat einen entscheidenden Einfluss auf kombinatorische Optimierungsprobleme, maschinelles Lernen und insbesondere auf die Sicherheit der modernen Kryptographie (Symmetrische Verschlüsselung).
-
-In diesem Artikel werden wir eingehend untersuchen, warum und wie dieser Grover-Algorithmus die Suche beschleunigt, von seinen mathematischen Grundlagen über die Implementierung in Quantenschaltungen bis hin zu seinen Auswirkungen auf die Gesellschaft.
+Bei einer Schlüsselsuche wie AES-128 gibt es $2^{128}$ mögliche Schlüssel; eine ideale Grover-Suche benötigt etwa $(\pi/4)2^{64}$ Orakelabfragen. Diese Zahl allein entscheidet nicht, ob ein realer kryptografischer Angriff praktikabel ist. Die praktischen Kosten werden in Abschnitt 6 behandelt.
 
 ## 2. Grundlagen der Quantenmechanik: Superposition und Wahrscheinlichkeitsamplitude
 
@@ -226,20 +222,20 @@ Grover reduziert die Zahl der Abfragen für eine generische Urbildsuche quadrati
 
 Für Public-Key-Kryptografie besteht eine andere Gefahr: Ein ausreichend großer fehlertoleranter Quantencomputer könnte mit Shors Algorithmus RSA und elliptische-Kurven-Kryptografie bedrohen. Das ist von Grovers Suche nach symmetrischen Schlüsseln zu unterscheiden.
 
-## 7. Anwendungen und Entwicklung: Die Zukunft von Grovers Algorithmus
+## 7. Anwendungen und Forschungsrichtungen
 
-Grovers Algorithmus ist nicht auf die unstrukturierte Suche beschränkt; seine Anwendungen und Erweiterungen in verschiedenen Bereichen werden intensiv erforscht.
+### Suche bei NP-vollständigen Problemen
 
-- **Anwendung auf NP-vollständige Probleme wie das Erfüllbarkeitsproblem (SAT)**: Bei der Erkundung des Lösungsraums von kombinatorischen Optimierungsproblemen ist dies ein Ansatz, um die Suche mithilfe von Grover-Iterationen zu beschleunigen. Es werden hybride Methoden entwickelt, die heuristische klassische Algorithmen und Quantenalgorithmen kombinieren.
-- **Quanten-Maschinelles Lernen (QML)**: Forschung zur Beschleunigung von Lernprozessen durch Anwendung von Amplitudenverstärkungsmechanismen bei der Entfernungsberechnung zwischen Datenpunkten oder der Optimierung von Clustering.
-- **Quanten-Spaziergang (Quantum Walk)**: [Suchalgorithmen](/de/p/search-algorithms-linear-binary-hash-table-principles/) für stärker strukturierte Daten, wie z.B. Suchprobleme auf Graphen. Sie können als Verallgemeinerung von Grovers Algorithmus angesehen werden und sind vielversprechend für die Netzwerkanalyse.
+Bei einem SAT-Problem mit $n$ Variablen kann eine vollständige Suche bis zu $2^n$ Belegungen prüfen. Im idealen Orakelmodell senkt Grovers Suche die Zahl der Abfragen bei einer Lösung auf $O(2^{n/2})$. Das ist eine quadratische Verbesserung, bleibt aber exponentiell in $n$ und macht NP-vollständige Probleme nicht allgemein einfach. Hybride Verfahren aus klassischen Heuristiken und Quantensuche werden ebenfalls untersucht.
 
-## 8. Fazit: Der wahre Wert und die Grenzen des Quantencomputings
+### Quanten-Maschinelles Lernen und Quanten-Walks
 
-Grovers Algorithmus ist ein Paradebeispiel dafür, wie Quantencomputer einen klaren Vorteil gegenüber klassischen Computern zeigen können. Die quadratische Beschleunigung, die eine klassisch mit $O(N)$ verbundene Aufgabe auf $O(\sqrt{N})$ reduziert, entfaltet eine enorme Wirkung, wenn die Datenmengen gigantisch werden.
+Amplitudenverstärkung und Amplitudenschätzung werden als Bausteine mancher quantenmaschineller Lern- und Optimierungsalgorithmen erforscht. Ein möglicher Vorteil hängt von Orakelkonstruktion, Datenladen, Fehlerkorrektur und Kostenmodell ab; ein allgemeiner Lernvorteil ist damit nicht belegt.
 
-Andererseits muss man auch verstehen, dass Grovers Algorithmus kein magischer Zauberstab ist. Es wurde darauf hingewiesen, dass die theoretische Beschleunigung möglicherweise nicht erreicht wird, wenn die Konstruktion des Orakels selbst hohe Rechenkosten verursacht oder wenn es einen Engpass beim Lesen von Daten gibt (Implementierung von Quanten-RAM, qRAM). Berücksichtigt man zudem den Overhead der Quantenfehlerkorrektur (Quantum Error Correction), sind noch viele Durchbrüche in Hardware und Software nötig, um die Leistung klassischer Computer tatsächlich zu übertreffen.
+Quanten-Walks bilden einen weiteren Rahmen für die Suche in strukturierten Räumen wie Graphen. Manche Konstruktionen stehen mit Grover-artiger Amplitudenverstärkung in Beziehung. Es wäre jedoch ungenau, alle Quanten-Walks als einfache Verallgemeinerung von Grovers Algorithmus zu bezeichnen. Die Leistung hängt vom Graphen und Kostenmodell ab. ([Suchalgorithmen](/de/p/search-algorithms-linear-binary-hash-table-principles/))
 
-Doch die theoretische Schönheit und die enormen Auswirkungen bleiben unbestreitbar. Dieser Algorithmus, der das kontraintuitive Konzept der Wahrscheinlichkeitsamplitude geschickt manipuliert, um nur die richtige Antwort brillant aus einem Meer von Rauschen zu verstärken, kann als ein Meisterwerk der menschlichen Intelligenz bezeichnet werden, das zeigt, wie die Menschheit die Gesetze der Natur (Quantenmechanik) als Rechenressource zähmen kann.
+## 8. Fazit: Abfragekomplexität und Ausführungskosten ([Grover, 1996](https://arxiv.org/abs/quant-ph/9605043); [Zalka, 1999](https://arxiv.org/abs/quant-ph/9711070))
 
-Für zukünftige Ingenieure und Forscher sollte ein tiefes Verständnis des Mechanismus von Grovers Algorithmus eine mächtige Waffe sein, um im kommenden Zeitalter des Quantencomputings zu bestehen. Die Welt der Quanteninformationswissenschaft hat gerade erst begonnen, und der Tag, an dem weitere, noch unbekannte Algorithmen entdeckt werden, ist vielleicht gar nicht mehr so fern.
+Grovers Ergebnis ist eine quadratische Verringerung der Abfragen für unstrukturierte Suche im idealen Orakelmodell. Bei $N$ Kandidaten und einer Lösung benötigt die klassische Suche $O(N)$ Abfragen, die Quantensuche $O(\sqrt{N})$. Daraus folgt allein nicht, dass Laufzeit, Energieverbrauch oder Gesamtkosten geringer als bei klassischer Berechnung sind.
+
+Ein praktischer Vergleich muss die Implementierung und Prüfung des Orakels, Datenvorbereitung, Quantenfehlerkorrektur und serielle Ausführung berücksichtigen. Ob ein Vorteil erreichbar ist, hängt von Problemstruktur, Datenzugriff und der Leistung von Quantenhardware und klassischen Verfahren ab. Grover-Suche ist ein grundlegendes Ergebnis der Quantenalgorithmen; ihre Abfragekomplexität ist aber kein allgemeiner Laufzeitvorteil.

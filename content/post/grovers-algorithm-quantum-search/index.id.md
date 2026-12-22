@@ -8,19 +8,15 @@ tags: ["math", "quantum-computing", "algorithm", "science"]
 image: eyecatch.jpg
 ---
 
-## 1. Pendahuluan: Batasan Klasik pada Masalah Pencarian dan Kemunculan Komputer Kuantum
+## 1. Pendahuluan: pencarian tak terstruktur dan komputasi kuantum
 
-Dalam ilmu komputer modern, "pencarian" adalah salah satu tugas yang paling dasar dan penting. Mulai dari mencari informasi pelanggan tertentu di database, menemukan rute optimal di jaringan yang luas, hingga meretas kunci kriptografi dengan brute-force, efisiensi [algoritma pencarian](/id/p/search-algorithms-linear-binary-hash-table-principles/) terhubung langsung dengan kinerja seluruh sistem.
+Pencarian muncul dalam banyak tugas komputasi, misalnya mencari entri basis data atau menguji kandidat kunci kriptografi. Beberapa masalah, seperti mencari rute optimal, memiliki struktur yang dapat dimanfaatkan dan tidak otomatis tergolong pencarian tak terstruktur.
 
-Khususnya, jika data tidak memiliki struktur sama sekali (tidak diurutkan, tidak berpola), masalah ini disebut "masalah pencarian pada database tidak terstruktur". Misalnya, ada N buah kotak berjajar, dan hanya salah satunya yang berisi hadiah. Penampilan luar semua kotak sama persis, dan Anda tidak akan tahu isinya sampai membukanya. Dalam hal ini, komputer klasik (komputer yang biasa kita gunakan sehari-hari) akan membutuhkan jumlah percobaan rata-rata N/2 kali, dan dalam skenario terburuk N kali, untuk menemukan kotak yang berisi hadiah. Artinya, kompleksitas komputasinya (kompleksitas waktu) berbanding lurus dengan jumlah data N, dan ditulis sebagai $O(N)$.
+Di sini kita mempertimbangkan pencarian di antara $N$ kandidat, dengan satu-satunya pengujian untuk menentukan apakah kandidat merupakan solusi. Jika hanya ada satu solusi, pencarian oracle klasik memerlukan hingga $N$ kueri pada kasus terburuk, atau sekitar $N/2$ kueri rata-rata jika posisi solusi seragam. Dalam model kompleksitas kueri standar, algoritma kuantum Grover mengurangi jumlahnya menjadi $O(\sqrt{N})$, yaitu peningkatan kuadratik untuk masalah ini. Lihat makalah asli Grover dan bukti optimalitas berikutnya. ([Grover, 1996](https://arxiv.org/abs/quant-ph/9605043); [Zalka, 1999](https://arxiv.org/abs/quant-ph/9711070))
 
-Jika N kecil, algoritma $O(N)$ tidak masalah. Namun, jika N mencapai jutaan, ratusan juta, atau bahkan angka astronomis seperti $2^{128}$ atau $2^{256}$, komputer klasik tidak akan mampu menyelesaikan pencarian bahkan jika membutuhkan waktu hingga akhir usia alam semesta. Ini adalah batas fisik dan matematis dari pencarian tidak terstruktur secara klasik.
+Batas $O(N)$ dan $O(\sqrt{N})$ menghitung kueri oracle. Batas ini tidak mencakup biaya implementasi oracle, penyiapan data, akses memori, waktu jalan total, atau energi. Jadi, hasil tersebut bukan batas fisik bagi semua masalah pencarian maupun keunggulan waktu jalan umum komputer kuantum.
 
-Namun, dengan kemunculan "komputer kuantum", yang memanfaatkan sifat aneh dari mekanika kuantum (superposisi, keterikatan, dan interferensi) sebagai sumber daya komputasi, batasan ini berpotensi untuk ditembus. Pada tahun 1996, Lov Grover, yang saat itu bekerja di Bell Labs, mempublikasikan sebuah algoritma terobosan yang mampu melakukan pencarian database tidak terstruktur dengan kompleksitas waktu $O(\sqrt{N})$. Inilah yang disebut "Algoritma Grover (Grover's Algorithm)".
-
-Pengurangan kompleksitas dari $O(N)$ menjadi $O(\sqrt{N})$ disebut "percepatan kuadrat (Quadratic Speedup)". Pada pandangan pertama, dampaknya mungkin terasa kecil dibandingkan percepatan eksponensial (Exponential Speedup) dari algoritma Shor untuk faktorisasi bilangan prima. Namun, karena pencarian tidak terstruktur muncul sebagai subtugas di berbagai masalah, cakupan aplikasi algoritma Grover sangat luas. Ini berdampak signifikan terhadap masalah optimisasi kombinatorial, pembelajaran mesin, dan yang paling krusial, keamanan teknologi kriptografi modern (kriptografi kunci simetris).
-
-Dalam artikel ini, kami akan membahas secara mendalam mengapa dan bagaimana Algoritma Grover mempercepat proses pencarian, mulai dari dasar matematikanya hingga implementasi sirkuit kuantum, serta dampaknya terhadap masyarakat.
+Dalam pencarian kunci seperti AES-128 terdapat $2^{128}$ kemungkinan kunci, dan pencarian Grover ideal memerlukan sekitar $(\pi/4)2^{64}$ kueri oracle. Angka itu saja tidak menentukan kelayakan serangan kriptografi nyata; biaya praktis dibahas pada Bagian 6.
 
 ## 2. Dasar-dasar Mekanika Kuantum: Superposisi dan Amplitudo Probabilitas
 
@@ -226,20 +222,20 @@ Grover mengurangi kueri pencarian preimage generik secara kuadratik. Pencarian c
 
 Kriptografi kunci publik menghadapi ancaman berbeda: komputer kuantum toleran-kesalahan yang cukup besar dapat mengancam RSA dan kriptografi kurva eliptik melalui algoritma Shor. Ini berbeda dari pencarian kunci simetris oleh Grover.
 
-## 7. Aplikasi dan Perkembangan: Masa Depan Algoritma Grover
+## 7. Aplikasi dan arah penelitian
 
-Algoritma Grover tidak cuma untuk mencari *database* tak beraturan, banyak bidang lain yang dikembangkan berdasarkannya.
+### Pencarian pada masalah NP-complete
 
-- **Penerapan di soal *NP-Complete* (seperti SAT)**: Proses pencarian ruang jawaban optimalisasi kombinatorial bisa dipercepat pakai iterasi Grover. Pendekatan gabungan algoritma kuantum dan klasik/heuristik sedang marak.
-- **Quantum Machine Learning (QML)**: Modifikasi amplifikasi amplitudo dalam optimasi jarak (*clustering*) agar proses *learning* lebih cepat.
-- **Quantum Walk**: Generalisasi algoritma Grover buat data yang berstruktur seperti *graph*, yang diproyeksi ampuh buat analisis jaringan.
+Untuk masalah SAT dengan $n$ variabel, pencarian brute-force dapat memeriksa hingga $2^n$ penetapan. Dalam model oracle ideal, pencarian Grover mengurangi jumlah kueri menjadi $O(2^{n/2})$ jika terdapat satu solusi. Ini merupakan peningkatan kuadratik, tetapi tetap eksponensial terhadap $n; hal ini tidak membuat masalah NP-complete menjadi mudah secara umum. Metode hibrida yang menggabungkan heuristik klasik dan pencarian kuantum juga diteliti.
 
-## 8. Kesimpulan: Potensi dan Batasan Komputasi Kuantum
+### Pembelajaran mesin kuantum dan quantum walk
 
-Algoritma Grover adalah contoh sempurna keunggulan mutlak komputer kuantum atas komputer klasik. Memangkas proses *O(N)* jadi *O(√N)* adalah efek dramatis yang luar biasa saat mengurus miliaran data.
+Amplifikasi amplitudo dan estimasi amplitudo diteliti sebagai komponen beberapa algoritma pembelajaran mesin kuantum dan optimisasi. Manfaatnya bergantung pada konstruksi oracle, pemuatan data, koreksi kesalahan, dan model biaya; hal itu tidak membuktikan percepatan umum untuk pembelajaran.
 
-Namun kita harus paham bahwa Grover bukan "tongkat sihir". Bisa saja pembuatan Oracle ternyata amat berat, atau terkendala sewaktu meload data (QRAM bottleneck), alhasil kecepatannya tidak sesuai bayangan ideal teori. *Overhead* untuk perbaikan *error* (QEC) juga berarti masih ada jalan panjang yang harus dilalui oleh terobosan *hardware* maupun *software*.
+Quantum walk merupakan kerangka lain untuk pencarian pada ruang terstruktur seperti graf. Beberapa konstruksinya berkaitan dengan amplifikasi amplitudo ala Grover, tetapi tidak tepat menyebut semua quantum walk sebagai generalisasi sederhana algoritma Grover. Kinerja bergantung pada graf dan model biaya. ([Algoritma pencarian](/id/p/search-algorithms-linear-binary-hash-table-principles/))
 
-Terlepas dari itu, nilai estetika teoritis dari memanipulasi *probabilitas* dan memancing kemunculan jawaban tepat di tengah samudra kekacauan ini begitu apik. Ia membuktikan betapa indahnya ketika manusia sanggup mengontrol hukum alam (*Mekanika Kuantum*) untuk komputasi.
+## 8. Kesimpulan: kompleksitas kueri dan biaya eksekusi ([Grover, 1996](https://arxiv.org/abs/quant-ph/9605043); [Zalka, 1999](https://arxiv.org/abs/quant-ph/9711070))
 
-Bagi insinyur dan peneliti masa depan, pemahaman tajam soal cara kerja algoritma ini adalah senjata vital menyambut Era Kuantum. Sains informasi kuantum baru saja lahir, dan algoritma *super* selanjutnya barangkali segera menyusul dalam waktu dekat.
+Hasil Grover adalah pengurangan kuadratik jumlah kueri untuk pencarian tak terstruktur dalam model oracle ideal. Dengan $N$ kandidat dan satu solusi, pencarian klasik memerlukan $O(N)$ kueri, sedangkan pencarian kuantum memerlukan $O(\sqrt{N})$. Hasil ini saja tidak membuktikan bahwa waktu nyata, energi, atau biaya total lebih rendah daripada komputasi klasik.
+
+Perbandingan praktis perlu memasukkan implementasi dan pemeriksaan oracle, persiapan data, koreksi kesalahan kuantum, dan eksekusi serial. Kemungkinan memperoleh keuntungan bergantung pada struktur masalah, akses data, serta kinerja perangkat keras kuantum dan metode klasik. Pencarian Grover merupakan hasil dasar algoritma kuantum, tetapi kompleksitas kuerinya tidak sama dengan keunggulan waktu eksekusi yang umum.
