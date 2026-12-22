@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/group-testing-combinatorial-search-dorfman-pooling-disjunct-matrices-information-theory/index.ar.md": {
+      "reviewKind": "ai",
+      "source": "post/group-testing-combinatorial-search-dorfman-pooling-disjunct-matrices-information-theory/index.ja.md",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "877e85c8006319eb25ed83e98340d8d7e3d2069c5a3feb8c60f821b90ccb0e03",
+      "translationHash": "574fd1b6913f5d1d9be26b59854feede7bb4ab8c5b7e8fb9a9dbbdc9ab2a65a1",
+      "summary": "Compared the complete Arabic edition with the Japanese source and expanded the substantially condensed translation. Restored the four-part Dorfman section, counting and entropy bounds, adaptive and counterfeit-coin material, separable/disjunct definitions and COMP/DD/SCOMP decoding, the concrete 6x9 example, grid and Reed–Solomon constructions, non-adaptive scaling and comparison table, noisy testing, compressed sensing, network/genomics applications, and conclusion. Corrected a malformed Arabic phrase and reorganized sections to follow the source. Both editions now have 27 headings, 26 display-math blocks, and two Mermaid diagrams. Neither has Markdown links.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all seven sections and their examples. Restored missing derivation, explanation, matrix example, scaling discussion, application subsections, and conclusion. Checked the 12-coin branches summarized in Arabic and the COMP result for sample 5 against the source matrix."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Arabic and retained technical forms for adaptive/non-adaptive group testing, d-separable and d-disjunct matrices, COMP, DD, SCOMP, finite fields, Reed–Solomon, NCOMP, compressed sensing, RIP, OMP, and P-BEST."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared formulas, numerical examples, the 6x9 matrix and outcome vector, and both comparison tables. The source and Arabic edition each have 26 display-math blocks. Checked the Dorfman optimum, entropy/counting bounds, Reed–Solomon construction condition, and upper/lower test-count orders. P-BEST and historical/scientific claims were checked for correspondence to the source, not independently proved."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the two Mermaid blocks: Dorfman two-stage flow and the d-disjunct witness diagram. Neither edition contains executable source-code samples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Searched both complete Markdown files for Markdown link destinations; neither contains any destinations to compare."
+        }
+      },
+      "limitations": [
+        "This was an AI review; no native Arabic editor or domain specialist has signed off.",
+        "Historical, clinical, and research claims were checked against the Japanese source but not all independently verified against primary literature. The Arabic P-BEST paragraph explicitly retains this limit.",
+        "No Hugo-rendered page, accessibility audit, or deployed-page verification was performed; article/site publication checks remain pending."
+      ]
+    }
+  }
+}
