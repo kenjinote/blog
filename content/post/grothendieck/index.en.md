@@ -1,6 +1,5 @@
 ---
 title: "Alexander Grothendieck: The Life and Achievements of the 20th Century's Greatest Mathematician"
-date: "2026-09-24T19:44:38+09:00"
 description: "A detailed explanation of the extraordinary life and revolutionary achievements in algebraic geometry of Alexander Grothendieck. We delve into how his thoughts and philosophy influenced modern mathematics."
 slug: "grothendieck"
 date: 2026-09-20T20:30:00+09:00
@@ -11,7 +10,7 @@ tags: ["Grothendieck", "Algebraic Geometry", "Scheme Theory", "Category Theory"]
 
 # [Alexander Grothendieck: The Life and Achievements of the 20th Century's Greatest Mathematician](https://kenji.blog/en/p/grothendieck/)
 
-[Alexander Grothendieck](https://kenji.blog/en/p/grothendieck/) is one of the greatest mathematicians in history who brought about a fundamental paradigm shift in the mathematics community of the late 20th century, particularly in the field of algebraic geometry. His achievements went far beyond solving individual open problems; they fundamentally reconstructed the very language and conceptual framework of mathematics itself. In this article, we will provide a detailed explanation of his extraordinary and dramatic life, as well as his immeasurable impact on modern mathematics.
+[Alexander Grothendieck](https://kenji.blog/en/p/grothendieck/) is regarded as one of history's greatest mathematicians. In the second half of the 20th century, he brought a fundamental paradigm shift to mathematics, particularly to algebraic geometry. His achievements went far beyond solving individual open problems; they fundamentally reconstructed the language and conceptual framework of mathematics itself. This article explores his extraordinary life and his immeasurable impact on modern mathematics.
 
 ## 1. A Tumultuous Childhood and the Shadow of War
 
@@ -41,7 +40,7 @@ In 1948, he moved to Paris, the center of mathematics, and participated in the l
 
 He then moved to the University of Nancy, where he was mentored by two outstanding mathematicians, Laurent Schwartz and Jean Dieudonné. One day, Schwartz and Dieudonné presented Grothendieck with 14 unsolved problems that had been left open in their recently published papers.
 
-To their astonishment, a few months later, Grothendieck returned and submitted notes that **completely solved all 14 unsolved problems** . He created entirely new concepts, such as the "topological tensor product" and "nuclear space," wiping out the problems from their roots. With this achievement, he instantly gained worldwide fame in the field of functional analysis.
+To their astonishment, a few months later Grothendieck returned with notes that **solved all 14 problems**. He introduced ideas such as the "topological tensor product" and "nuclear spaces," addressing the problems from the ground up. This achievement quickly brought him international recognition in functional analysis.
 
 ```mermaid
 timeline
@@ -60,13 +59,13 @@ After reaching the pinnacle of functional analysis, he surprisingly shifted his 
 
 ### The Tohoku Paper
 
-His paper "Sur quelques points d'algèbre homologique" (On some points of homological algebra), published in the Japanese *Tohoku Mathematical Journal* in 1957, is a historical paper that merged category theory and homological algebra, establishing the concept of an **[Abel](https://kenji.blog/en/p/abel/)ian Category** . This made it possible to rigorously define sheaf cohomology over any topological space.
+His 1957 paper "Sur quelques points d'algèbre homologique" (On Some Points of Homological Algebra), published in the Japanese *Tohoku Mathematical Journal*, is a landmark work that connected category theory with homological algebra and established the concept of an **[abelian category](https://kenji.blog/en/p/abel/)**. This made it possible to define sheaf cohomology rigorously over arbitrary topological spaces.
 
 ### The Founding of IHÉS and EGA/SGA
 
 In 1958, the Institut des Hautes Études Scientifiques (IHÉS) was established in France, and Grothendieck was welcomed as a founding member and professor in its mathematics division. The following 12 years marked his "Golden Age."
 
-Together with Jean Dieudonné, Jean-Pierre Serre, and others, he embarked on a monumental project to completely rewrite the foundations of algebraic geometry. This became the *Éléments de géométrie algébrique* (commonly known as **EGA** ). Furthermore, the records of the seminars conducted under his direction were published as the *Séminaire de Géométrie Algébrique* (commonly known as **SGA** ). These are massive works spanning thousands of pages, and they continue to be read today as the "sacred texts" of modern algebraic geometry.
+Together with Jean Dieudonné, Jean-Pierre Serre, and others, he embarked on a monumental project to completely rewrite the foundations of algebraic geometry. This became the *Éléments de géométrie algébrique* (commonly known as **EGA**). Furthermore, the records of the seminars conducted under his direction were published as the *Séminaire de Géométrie Algébrique* (commonly known as **SGA**). These works span thousands of pages and continue to be read as foundational texts in modern algebraic geometry.
 
 ## 4. Revolutionary Mathematical Concepts
 
@@ -74,7 +73,7 @@ Grothendieck's greatest contribution was fundamentally generalizing the objects 
 
 ### Scheme Theory
 
-Traditionally, algebraic geometry was studied over "fields" such as complex numbers. Grothendieck pushed this concept to its limit by introducing the concept of a **Scheme** .
+Traditionally, algebraic geometry was studied over fields such as the complex numbers. Grothendieck greatly extended this framework by introducing the concept of a **scheme**.
 
 For a commutative ring $R$, the set of all its prime ideals endowed with a topology and a structure sheaf is called an affine scheme, denoted as $\text{Spec}(R)$.
 
@@ -82,15 +81,15 @@ $$ \text{Spec}(R) = \{ \mathfrak{p} \mid \mathfrak{p} \text{ is a prime ideal of
 
 This allowed problems in number theory—such as finding integer solutions to equations—to be treated as geometric properties of spaces.
 
-### Étale Cohomology and the Weil Conjectures
+### Étale Cohomology and the [Weil](https://kenji.blog/en/p/weil/) Conjectures
 
-One of Grothendieck's main goals was to prove the "Weil Conjectures" regarding algebraic varieties over finite fields. He expanded the classical concept of topological spaces and founded an entirely new theory called **Étale Cohomology** . Using this powerful weapon, he proved part of the Weil Conjectures, and the final part was proven by his brilliant student, Pierre Deligne.
+One of Grothendieck's main goals was to prove the Weil conjectures about algebraic varieties over finite fields. He generalized classical topological methods and developed a new theory called **étale cohomology**. Using this powerful tool, he proved part of the Weil conjectures; Pierre Deligne, his student, proved the final part.
 
 ### Topos Theory and Motives
 
-Grothendieck's thinking ascended even further up the staircase of abstraction. He created the concept of a **Topos** , which generalizes the very concept of space itself.
+Grothendieck's thinking climbed further up the ladder of abstraction. He introduced the concept of a **topos**, which generalizes the very notion of space.
 
-Furthermore, he proposed the concept of a **Motive** as a universal object that integrates various different cohomology theories. The theory of motives is still not completely understood today and remains one of the greatest exploration themes in modern mathematics.
+He also proposed the concept of a **motive** as a universal object that brings together different cohomology theories. The theory of motives remains incompletely understood and is still a major area of research in modern mathematics.
 
 ```mermaid
 graph TD
@@ -111,9 +110,9 @@ Grothendieck explained his mathematical approach using the analogy of a "nutcrac
 
 ## 6. Dessins d'enfants and Anabelian Geometry
 
-Entering the 1980s, he proposed new theories that approached the deepest mysteries of mathematics starting from very simple and visual concepts.
+In the 1980s, he proposed new theories that approached deep mathematical questions through simple, visual ideas.
 
-One of these was **"Dessins d'enfants" (Children's Drawings)** . He discovered that from simple graphs drawn on curved surfaces like a sphere, one could extract the action of the absolute [Galois](https://kenji.blog/en/p/galois/) group, a highly mysterious and complex object in number theory.
+One of these was **"Dessins d'enfants" (children's drawings)**. He showed how the action of the absolute [Galois group](https://kenji.blog/en/p/galois/), a mysterious and complex object in number theory, could be recovered from simple [graphs](https://kenji.blog/en/p/tree-graph-data-structures-search-dfs-bfs-dijkstra/) drawn on curved surfaces such as a sphere.
 
 Furthermore, he proposed a program called **"Anabelian Geometry."** This is the astonishing conjecture that for certain algebraic varieties, the original geometric and number-theoretic objects can be completely reconstructed solely from the topological data known as the fundamental group.
 

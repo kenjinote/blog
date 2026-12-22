@@ -1,0 +1,107 @@
+{
+  "version": 1,
+  "article": "post/grothendieck",
+  "updatedAt": "2026-12-22",
+  "reviewer": "Codex (AI)",
+  "status": "all_existing_translations_reviewed_pending_site_checks",
+  "source": {
+    "file": "post/grothendieck/index.md",
+    "hash": "fb9b9ca1c12365e77a1e1f72f04ff1d18ae3495a4724170fa82af8b87cc79bce"
+  },
+  "fullReview_ar": {
+    "translation": "post/grothendieck/index.ar.md",
+    "translationHash": "c30ab419e2a200468e7735fd9a19c18fa09c4ff8964db4104d638d818c189389",
+    "evidence": "docs/translation-review/post/grothendieck/review.ar.json",
+    "scope": "Complete Arabic edition: front matter, all prose and headings, the Spec(R) formula, timeline and concept Mermaid diagrams, and all five distinct internal-link destinations."
+  },
+  "translationInventory": {
+    "existingLocales": [
+      "ar",
+      "de",
+      "en",
+      "es",
+      "fr",
+      "hi",
+      "id",
+      "ko",
+      "pt",
+      "ru",
+      "zh-cn",
+      "zh-tw"
+    ],
+    "missingLocales": [
+      "th"
+    ],
+    "checkedAgainstBundle": "content/post/grothendieck"
+  },
+  "remaining": [
+    "Run full-site integration, rendered-page, accessibility, and deployed-page checks.",
+    "Obtain native-language review where available."
+  ],
+  "fullReview_de": {
+    "translation": "post/grothendieck/index.de.md",
+    "translationHash": "bae15a59a40e81905dc727034650c07c5ba625caedb96420e3f6135844a2941e",
+    "evidence": "docs/translation-review/post/grothendieck/review.de.json",
+    "scope": "Complete German edition: front matter, all prose and headings, the Spec(R) formula, timeline and concept Mermaid diagrams, and all five distinct internal-link destinations."
+  },
+  "fullReview_en": {
+    "translation": "post/grothendieck/index.en.md",
+    "translationHash": "f42fc27274199f2ede0862b13098c65e320bf3dac6d661476cba34f369133a5a",
+    "evidence": "docs/translation-review/post/grothendieck/review.en.json",
+    "scope": "Complete English edition: front matter, all prose and headings, the Spec(R) formula, timeline and concept Mermaid diagrams, and all five distinct internal-link destinations."
+  },
+  "fullReview_es": {
+    "translation": "post/grothendieck/index.es.md",
+    "translationHash": "a2c927a3a356d5fbbc3f5da31f55e8b77ea7240549c9251ab71131ebe64856fe",
+    "evidence": "docs/translation-review/post/grothendieck/review.es.json",
+    "scope": "Complete Spanish edition: front matter, all prose and headings, the Spec(R) formula, timeline and concept Mermaid diagrams, and all five distinct internal-link destinations."
+  },
+  "fullReview_fr": {
+    "translation": "post/grothendieck/index.fr.md",
+    "translationHash": "28b86dac1bf2f503d47a81b6d2376a9e18aa39a5d5d0b13feee07dcb41e4b137",
+    "evidence": "docs/translation-review/post/grothendieck/review.fr.json",
+    "scope": "Complete French edition: front matter, all prose and headings, the Spec(R) formula, timeline and concept Mermaid diagrams, and all five distinct internal-link destinations."
+  },
+  "fullReview_hi": {
+    "translation": "post/grothendieck/index.hi.md",
+    "translationHash": "a3dafb76e92e58bcb8cfb9a75a03b1da471e43ae1cd8ede35d7e08a83934d3da",
+    "evidence": "docs/translation-review/post/grothendieck/review.hi.json",
+    "scope": "Complete Hindi edition: front matter, all prose and headings, the Spec(R) formula, timeline and concept Mermaid diagrams, and all five distinct internal-link destinations."
+  },
+  "fullReview_id": {
+    "translation": "post/grothendieck/index.id.md",
+    "translationHash": "17785e2d08277883a584bfe171c13ef2730598a99e2999e3ea0e32dfe533568e",
+    "evidence": "docs/translation-review/post/grothendieck/review.id.json",
+    "scope": "Complete Indonesian edition: front matter, all prose and headings, the Spec(R) formula, timeline and concept Mermaid diagrams, and all five distinct internal-link destinations."
+  },
+  "fullReview_ko": {
+    "translation": "post/grothendieck/index.ko.md",
+    "translationHash": "414e6595ae29b541b04706be0be38bf68c5445a4cf22218e8b8335af3846d514",
+    "evidence": "docs/translation-review/post/grothendieck/review.ko.json",
+    "scope": "Complete Korean edition: front matter, all prose and headings, the Spec(R) formula, timeline and concept Mermaid diagrams, and all five distinct internal-link destinations."
+  },
+  "fullReview_pt": {
+    "translation": "post/grothendieck/index.pt.md",
+    "translationHash": "3c400c1ee86897fa1e1d489d9329bbcb824a04e498cc93916c19325aa596802f",
+    "evidence": "docs/translation-review/post/grothendieck/review.pt.json",
+    "scope": "Complete Portuguese edition: front matter, all prose and headings, the Spec(R) formula, timeline and concept Mermaid diagrams, and all five distinct internal-link destinations."
+  },
+  "fullReview_ru": {
+    "translation": "post/grothendieck/index.ru.md",
+    "translationHash": "f75d1091c7104e14dd7e4e0e5029e32470eadea9a6acbe33b62864d1d9f69105",
+    "evidence": "docs/translation-review/post/grothendieck/review.ru.json",
+    "scope": "Complete Russian edition: front matter, all prose and headings, the Spec(R) formula, timeline and concept Mermaid diagrams, and all five distinct internal-link destinations."
+  },
+  "fullReview_zh-cn": {
+    "translation": "post/grothendieck/index.zh-cn.md",
+    "translationHash": "869658dbfdeff5448ef20a1d62deef893cc875bfa92f54a649d024388e1ae67b",
+    "evidence": "docs/translation-review/post/grothendieck/review.zh-cn.json",
+    "scope": "Complete Simplified Chinese edition: front matter, all prose and headings, the Spec(R) formula, timeline and concept Mermaid diagrams, and all five distinct internal-link destinations."
+  },
+  "fullReview_zh-tw": {
+    "translation": "post/grothendieck/index.zh-tw.md",
+    "translationHash": "c47124840dfad990fd7e658874d9bb4afbee5eb8f3acf39eb79b0144636d6558",
+    "evidence": "docs/translation-review/post/grothendieck/review.zh-tw.json",
+    "scope": "Complete Traditional Chinese edition: front matter, all prose and headings, the Spec(R) formula, timeline and concept Mermaid diagrams, and all five distinct internal-link destinations."
+  }
+}
