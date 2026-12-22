@@ -95433,6 +95433,16 @@
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/gravitational-wave-astronomy-laser-interferometry/review.pt.json",
       "evidenceHash": "f7d0eda04fc09f0bd5b2f4cf856cba5173f8ad7c8b043214ac681ef72a30e841"
+    },
+    "post/gravitational-wave-astronomy-laser-interferometry/index.ru.md": {
+      "source": "post/gravitational-wave-astronomy-laser-interferometry/index.md",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "081e7de57acbce826411349305a8cfa9486e63e2f44d05333a209ba773a0709f",
+      "translationHash": "15cfffe5bc1a70d08b4cc02f30db50d40d7f9c567b9d00c83bd0b48894ddb81e",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/gravitational-wave-astronomy-laser-interferometry/review.ru.json",
+      "evidenceHash": "b42f1ce4070f19af2d45653673adff62b4b6e081be38ab5643e085f75b2d1458"
     }
   },
   "updatedAt": "2026-12-22"

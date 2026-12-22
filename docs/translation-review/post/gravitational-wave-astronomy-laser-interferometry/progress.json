@@ -31,7 +31,7 @@
   },
   "remaining": [
     "Complete full-article AI comparisons for Arabic and English; their current records cover selected physics passages only.",
-    "Review Russian, Simplified Chinese, and Traditional Chinese editions against the current Japanese source; record each existing edition separately.",
+    "Review Simplified Chinese and Traditional Chinese editions against the current Japanese source; record each separately.",
     "Confirm that no Thai translation exists for this article, or review it if one is added.",
     "Run full-site integration, rendered-page, accessibility, and deployed-page checks after all translations of this article are reviewed.",
     "Obtain native-language review where available."
@@ -77,5 +77,11 @@
     "translationHash": "43a1fd92bf64d0bcb9fd1caa6f7e870b243501259a3131c2a11b9deb6af84c93",
     "evidence": "docs/translation-review/post/gravitational-wave-astronomy-laser-interferometry/review.id.json",
     "scope": "Complete Indonesian article: front matter, all prose, 26 headings, 12 displayed equations, and all eight article links."
+  },
+  "fullReview_ru": {
+    "translation": "post/gravitational-wave-astronomy-laser-interferometry/index.ru.md",
+    "translationHash": "15cfffe5bc1a70d08b4cc02f30db50d40d7f9c567b9d00c83bd0b48894ddb81e",
+    "evidence": "docs/translation-review/post/gravitational-wave-astronomy-laser-interferometry/review.ru.json",
+    "scope": "Complete Russian article: front matter, all prose, 26 headings, 12 displayed equations, and all eight article links."
   }
 }
