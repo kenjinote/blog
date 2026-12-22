@@ -27,11 +27,17 @@
       "status": "full_scope_ai_review",
       "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)"
+    },
+    "post/graphrag-knowledge-graph-integration/index.es.md": {
+      "sha256": "f7443046c0c41f71deb1006913ce9767e68da1a93826ac07bb6732deb10e24e3",
+      "status": "full_scope_ai_review",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)"
     }
   },
   "scope": {
-    "editions": 4,
-    "translations": 3,
+    "editions": 5,
+    "translations": 4,
     "reviewedSections": [
       "Section 1: vector top-k global-query limitations and chunking trade-offs",
       "Section 2: graph relations, multi-step retrieval, global summaries, and hallucination limitations",
@@ -39,7 +45,8 @@
       "Section 4: indexing cost, model/schema selection, hybrid search, and database selection",
       "Section 5: conclusion claims and adoption caveat",
       "English translation: same selected GraphRAG passages in Sections 1–5 checked against Japanese source",
-      "German translation: full article compared against Japanese source, including all prose sections, terminology, diagrams, and links"
+      "German translation: full article compared against Japanese source, including all prose sections, terminology, diagrams, and links",
+      "Spanish translation: full article compared against Japanese source, including all prose sections, terminology, diagrams, and links"
     ],
     "note": "AI reviewed the full German edition and selected passages in Arabic and English. All other article editions and languages remain unreviewed."
   },
@@ -148,6 +155,41 @@
         "AI review may miss German stylistic or language-specific issues; native-speaker review has not been performed.",
         "The deployed page and rendered layout have not been checked."
       ]
+    },
+    "post/graphrag-knowledge-graph-integration/index.es.md": {
+      "source": "post/graphrag-knowledge-graph-integration/index.md",
+      "sourceHash": "edfae44cc9e6142ebf6e994ec655c26657c0ac85c81c8e820b56eac922f29561",
+      "translationHash": "f7443046c0c41f71deb1006913ce9767e68da1a93826ac07bb6732deb10e24e3",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared every section and the conclusion in the complete Spanish edition with the Japanese source. Corrected overclaims about global vector search, context loss, graph benefits, answer quality, and future adoption."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked RAG, búsqueda vectorial, top-k, grafo de conocimiento, nodos y aristas, resolución de entidades, resúmenes de comunidades, búsqueda local/global, índice de grafo, esquema, búsqueda híbrida y términos de bases de datos throughout the full article."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The complete article contains no mathematical formulas or derivations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams and labels with the Japanese source; their structure and meaning align. There are no executable code examples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked that the Spanish edition links to Microsoft Global Search, the GraphRAG overview, and the original Microsoft Research paper, and that each target supports its nearby claim."
+        }
+      },
+      "summary": "Completed an AI comparison of the full Spanish edition against the Japanese source, including all prose, terminology, diagrams and links. Corrected unsupported guarantees and recorded the exact revisions.",
+      "limitations": [
+        "AI review may miss Spanish stylistic or regional usage issues; native-speaker review has not been performed.",
+        "The deployed page and rendered layout have not been checked."
+      ]
     }
   },
   "findings": [
@@ -155,7 +197,8 @@
     "Clarified that graph relationships can improve traceability but do not guarantee accurate answers or eliminate hallucinations.",
     "Qualified claims about context loss, indexing cost, model/schema choices, hybrid retrieval, and GraphRAG adoption.",
     "Applied the same qualified GraphRAG claims to the English edition and checked them against the Japanese source and Microsoft primary documentation.",
-    "Compared the complete German edition; qualified unsupported guarantees about retrieval quality, hallucination reduction, cost, model and database selection, and future adoption."
+    "Compared the complete German edition; qualified unsupported guarantees about retrieval quality, hallucination reduction, cost, model and database selection, and future adoption.",
+    "Compared the complete Spanish edition; qualified unsupported guarantees about retrieval quality, hallucination reduction, cost, model and database selection, and future adoption."
   ],
   "referencesChecked": [
     "Microsoft GraphRAG Global Search: https://microsoft.github.io/graphrag/query/global_search/",
@@ -164,7 +207,7 @@
   ],
   "notChecked": [
     "Mermaid diagrams, remaining internal/external links, native-speaker review, browser rendering, and publication verification.",
-    "All GraphRAG editions other than Japanese, Arabic, English, and German; native-speaker review and deployed-page verification."
+    "All GraphRAG editions other than Japanese, Arabic, English, German, and Spanish; native-speaker review and deployed-page verification."
   ],
   "remaining": [
     "Complete full-article comparison for Arabic and English, then review the remaining GraphRAG translations and all other articles in priority order.",

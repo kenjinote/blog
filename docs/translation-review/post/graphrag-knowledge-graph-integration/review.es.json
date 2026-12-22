@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/graphrag-knowledge-graph-integration/index.es.md": {
+      "source": "post/graphrag-knowledge-graph-integration/index.md",
+      "sourceHash": "edfae44cc9e6142ebf6e994ec655c26657c0ac85c81c8e820b56eac922f29561",
+      "translationHash": "f7443046c0c41f71deb1006913ce9767e68da1a93826ac07bb6732deb10e24e3",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared every section and the conclusion in the complete Spanish edition with the Japanese source. Corrected overclaims about global vector search, context loss, graph benefits, answer quality, and future adoption."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked RAG, búsqueda vectorial, top-k, grafo de conocimiento, nodos y aristas, resolución de entidades, resúmenes de comunidades, búsqueda local/global, índice de grafo, esquema, búsqueda híbrida y términos de bases de datos throughout the full article."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The complete article contains no mathematical formulas or derivations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams and labels with the Japanese source; their structure and meaning align. There are no executable code examples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked that the Spanish edition links to Microsoft Global Search, the GraphRAG overview, and the original Microsoft Research paper, and that each target supports its nearby claim."
+        }
+      },
+      "summary": "Completed an AI comparison of the full Spanish edition against the Japanese source, including all prose, terminology, diagrams and links. Corrected unsupported guarantees and recorded the exact revisions.",
+      "limitations": [
+        "AI review may miss Spanish stylistic or regional usage issues; native-speaker review has not been performed.",
+        "The deployed page and rendered layout have not been checked."
+      ]
+    }
+  }
+}
