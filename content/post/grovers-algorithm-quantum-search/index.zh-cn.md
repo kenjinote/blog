@@ -69,7 +69,7 @@ flowchart TD
     B --> C["均匀叠加态 |s>"]
     
     subgraph GroverIteration ["Grover迭代（O(√N)次）"]
-        C --> D["预言机 U_f (相位反转)"]
+        C --> D["预言机 O_f (相位反转)"]
         D --> E["扩散算子 U_s (绕均值反转)"]
     end
     
@@ -86,7 +86,7 @@ $$ |s\rangle = H^{\otimes n} |0\rangle^{\otimes n} = \frac{1}{\sqrt{N}} \sum_{x=
 
 ### 4.2 预言机相位反转
 
-对均匀叠加态 $|s\rangle$ 应用预言机 $U_f$。如前所述，只有正确答案状态 $|w\rangle$ 的概率幅的符号（相位）会被反转。
+对均匀叠加态 $|s\rangle$ 应用预言机 $O_f$。如前所述，只有正确答案状态 $|w\rangle$ 的概率幅的符号（相位）会被反转。
 
 $$ O_f |s\rangle = \frac{1}{\sqrt{N}} \sum_{x \neq w} |x\rangle - \frac{1}{\sqrt{N}} |w\rangle $$
 

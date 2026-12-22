@@ -71,7 +71,7 @@ flowchart TD
     B --> C["समान सुपरपोजिशन अवस्था |s>"]
     
     subgraph GroverIteration ["ग्रोवर की पुनरावृत्ति (O(√N) बार)"]
-        C --> D["ऑरेकल U_f (चरण उलट)"]
+        C --> D["ऑरेकल O_f (चरण उलट)"]
         D --> E["डिफ्यूजन ऑपरेटर U_s (माध्य के चारों ओर उलटाव)"]
     end
     
@@ -88,7 +88,7 @@ $$ |s\rangle = H^{\otimes n} |0\rangle^{\otimes n} = \frac{1}{\sqrt{N}} \sum_{x=
 
 ### 4.2 ऑरेकल द्वारा चरण उलटना
 
-ऑरेकल $U_f$ समान सुपरपोजिशन अवस्था $|s\rangle$ पर लागू होता है। जैसा कि पहले उल्लेख किया गया है, केवल सही अवस्था $|w\rangle$ के संभाव्यता आयाम का चिह्न (चरण) उलट जाता है।
+ऑरेकल $O_f$ समान सुपरपोजिशन अवस्था $|s\rangle$ पर लागू होता है। जैसा कि पहले उल्लेख किया गया है, केवल सही अवस्था $|w\rangle$ के संभाव्यता आयाम का चिह्न (चरण) उलट जाता है।
 
 $$ O_f |s\rangle = \frac{1}{\sqrt{N}} \sum_{x \neq w} |x\rangle - \frac{1}{\sqrt{N}} |w\rangle $$
 
@@ -223,6 +223,8 @@ $n$ चरों वाली SAT समस्या में पूरा ख�
 Amplitude amplification और amplitude estimation को कुछ quantum machine-learning तथा optimization algorithms के घटकों के रूप में पढ़ा जा रहा है। कोई भी लाभ oracle बनाने, data loading, error correction और लागत-मॉडल पर निर्भर करता है; इससे learning में सामान्य गति-वृद्धि सिद्ध नहीं होती।
 
 Quantum walks ग्राफ जैसे संरचित स्थानों में खोज का एक अलग ढाँचा हैं। कुछ निर्माण Grover-जैसी amplitude amplification से जुड़े हैं, लेकिन सभी quantum walks को Grover algorithm का सरल generalization कहना सही नहीं। प्रदर्शन ग्राफ और लागत-मॉडल पर निर्भर करता है।
+
+संबंधित शास्त्रीय खोज एल्गोरिदम के लिए [खोज एल्गोरिदम लेख](/hi/p/search-algorithms-linear-binary-hash-table-principles/) भी देखें।
 
 ## 8. निष्कर्ष: query complexity और execution cost ([Grover, 1996](https://arxiv.org/abs/quant-ph/9605043); [Zalka, 1999](https://arxiv.org/abs/quant-ph/9711070))
 

@@ -3,78 +3,77 @@
   "article": "post/grovers-algorithm-quantum-search",
   "updatedAt": "2026-12-22",
   "reviewer": "Codex (AI)",
-  "status": "partial_sections_1_2_3_6_7_8_reviewed_article_scope_incomplete",
-  "scope": "Compared and revised current Sections 1, 2, 3, 6, 7, and 8 across the Japanese source and all 12 translations. Sections 1–3 define the oracle-query model, clarify superposition and measurement, and distinguish the reversible bit oracle from the phase oracle with its auxiliary register. Section 6 distinguishes ideal Grover query counts from full AES attack costs, follows current NIST symmetric-key guidance, and separates hash preimage from collision search. Sections 7–8 qualify SAT, quantum-walk, and practical-speedup claims. The Qiskit example was statically inspected and unused plotting/NumPy imports were removed; it was not executed.",
+  "status": "ai_article_review_completed_native_review_and_publication_checks_pending",
+  "scope": "Compared all eight sections, all 15 displayed equations, the Mermaid diagram, Qiskit code, terminology and links in the Japanese source and all 12 translations. Corrected the distinction between reversible bit oracle U_f and input-only phase oracle O_f, fixed damaged LaTeX commands, aligned phase-oracle notation in equations and diagram, and added the related article link to editions that lacked it. Static Python-token comparison confirmed identical executable code structure across editions, allowing translated comments and print labels. The Qiskit example was not executed.",
   "source": {
     "file": "post/grovers-algorithm-quantum-search/index.md",
-    "hash": "c54fdb7ee2e10a6fffdc5016210512d0620d83f2835405e0f002ae08757b2913"
+    "hash": "411e7dae5b5df3864330d68cea9a1d05115e910e52dc4de758a0f8cd1198d6fc"
   },
   "translations": {
     "ar": {
       "file": "post/grovers-algorithm-quantum-search/index.ar.md",
-      "hash": "1aaa0284f1a8f930ff7db938e21c9dbf67f8f0ff69b917d8ac412cb6f3f9730d",
-      "status": "unreviewed"
+      "hash": "ee48b378586297259399d66818c236b6c2ae7ab525e642e0d30901cea8cbdf78",
+      "status": "ai_reviewed"
     },
     "de": {
       "file": "post/grovers-algorithm-quantum-search/index.de.md",
-      "hash": "ec419024988526e1b3077744115ffdd93b37c7c6e3ee92167dfc2f0775e2ee20",
-      "status": "unreviewed"
+      "hash": "06581db196c8b35cda93a7ebae9731570847f40e29132adfb232d2040a0d3c35",
+      "status": "ai_reviewed"
     },
     "en": {
       "file": "post/grovers-algorithm-quantum-search/index.en.md",
-      "hash": "89f15cbeb399c0d160ff2a50366a2ea7224c3a84cd811461bf18eb8294a34977",
-      "status": "unreviewed"
+      "hash": "1bed55d2ca9ea617c230318259bedaf77bd30d1b115fdee25ae08638df01d8e0",
+      "status": "ai_reviewed"
     },
     "es": {
       "file": "post/grovers-algorithm-quantum-search/index.es.md",
-      "hash": "cd475d9e6af784dae6c712080681538e8c6022813ffebad88a4ca1db59bb7384",
-      "status": "unreviewed"
+      "hash": "015805b15452a30754f3144c82f094c2aa5822040463f9e84a021e7e6a110276",
+      "status": "ai_reviewed"
     },
     "fr": {
       "file": "post/grovers-algorithm-quantum-search/index.fr.md",
-      "hash": "1c3389f5d5134e5a71f97b2b52f824575aff6c7ea253f507bf0c541026572987",
-      "status": "unreviewed"
+      "hash": "27eaeb60ea4f902546a62b0a13e0725405f935f41328a1790120d48214c872a4",
+      "status": "ai_reviewed"
     },
     "hi": {
       "file": "post/grovers-algorithm-quantum-search/index.hi.md",
-      "hash": "df31a1548604d2bf7fd88c57929ff4a434fc3592d74d70046fb8d9346b3ceabf",
-      "status": "unreviewed"
+      "hash": "28847184e2789c562e97dd98c74eed9739fd092aa6b35bfc091d4da242f1773c",
+      "status": "ai_reviewed"
     },
     "id": {
       "file": "post/grovers-algorithm-quantum-search/index.id.md",
-      "hash": "abba1d079af70c67d4ce44b17a6fd996f74ef318a411d74323077b7e1ad89196",
-      "status": "unreviewed"
+      "hash": "efa59a78876ec95e107abe33868d93f85d7581efba525ffceb543a6b8cda26ec",
+      "status": "ai_reviewed"
     },
     "ko": {
       "file": "post/grovers-algorithm-quantum-search/index.ko.md",
-      "hash": "fe2588eddb1f739d8faa9390eae8adcc7368c7c2a48082463f1ddbec615f32a7",
-      "status": "unreviewed"
+      "hash": "fb06836f20903ecaf68f82a259c4fb1f735241aa12d35ec4208643d6f1505a12",
+      "status": "ai_reviewed"
     },
     "pt": {
       "file": "post/grovers-algorithm-quantum-search/index.pt.md",
-      "hash": "8d4719c21456ad51a48050711a011af7282bf280a86a7d81c058c2c120b94e69",
-      "status": "unreviewed"
+      "hash": "1078f2b0e2968ba431433258962cf054ffacb035889a034098caf248611a749d",
+      "status": "ai_reviewed"
     },
     "ru": {
       "file": "post/grovers-algorithm-quantum-search/index.ru.md",
-      "hash": "151db884284f7a96377fd8ceb2bda48d84a2201cc0ae583598e573f501f85110",
-      "status": "unreviewed"
+      "hash": "2a6dba3e14e47fa6b9016740da59be874579c851f9985b31f0efe03df62f1d0e",
+      "status": "ai_reviewed"
     },
     "zh-cn": {
       "file": "post/grovers-algorithm-quantum-search/index.zh-cn.md",
-      "hash": "ca1a85794c8a08b31559da04c472c363b27517d63b9196a11ff76c2edcef075a",
-      "status": "unreviewed"
+      "hash": "5fff0885cfef750837b64c2ebdc2a9c87404f54f40b20789ab04f78ae00d4711",
+      "status": "ai_reviewed"
     },
     "zh-tw": {
       "file": "post/grovers-algorithm-quantum-search/index.zh-tw.md",
-      "hash": "95937ba37f4f759231bbf350dbb737a465188ba37dc57b394c98c31f439c3180",
-      "status": "unreviewed"
+      "hash": "a9a698d09c638aab588e6a9f7de954f595d52b107714a5e45bb02b162cf7ad04",
+      "status": "ai_reviewed"
     }
   },
   "remaining": [
-    "Review Sections 4–5 in all 13 editions for meaning, terminology, mathematics, code, and links.",
-    "Compare the diffusion equations, Grover iteration, diagram, and Qiskit code block against the Japanese source; do not mark the article reviewed until this pass is complete.",
-    "Record the AI review in the ledger only after the full article pass and current hashes are verified.",
-    "Independent native-language review and final rendered/accessibility/deployment checks remain pending."
+    "Native-language review for fluency and nuance in all 12 translations.",
+    "Execute or otherwise validate the Qiskit example in its supported environment.",
+    "Check rendered pages, accessibility, links and deployment after publication."
   ]
 }

@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/grovers-algorithm-quantum-search/index.ar.md": {
+      "source": "post/grovers-algorithm-quantum-search/index.md",
+      "sourceHash": "411e7dae5b5df3864330d68cea9a1d05115e910e52dc4de758a0f8cd1198d6fc",
+      "translationHash": "ee48b378586297259399d66818c236b6c2ae7ab525e642e0d30901cea8cbdf78",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared all eight sections with the Japanese source. Corrected the oracle notation so the reversible bit oracle U_f, ancilla phase-kickback equation, input-only phase oracle O_f, Grover iteration, diagram and diffuser are consistent. Restored damaged LaTeX commands and aligned related links. No other meaning or numeric mismatch was identified in this pass.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all eight sections, including the search model, superposition and measurement, one-solution assumption, Grover iteration, complexity limits, cryptography, applications and conclusion. The multiple-solution qualification is preserved."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked distinctions among reversible bit oracle U_f, phase oracle O_f, auxiliary qubit, phase kickback, diffusion operator, query complexity, AES key search, hash preimage and collision search."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 15 display equations with the Japanese source. Checked normalization and uniform-state formulas, oracle action, diffuser, two-dimensional rotation, theta and iteration-count approximation, and the N=4 example."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared Qiskit code in all editions by Python token structure while allowing translated comments and print labels. Circuit operations and API calls match the source. The ideal N=4, one-iteration example is described as returning |11> with probability 1. The sample was statically inspected and not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified all six external reference URLs match the source and the related search-algorithms link resolves to the corresponding localized source file in the repository. Deployed HTTP responses were not checked."
+        }
+      },
+      "limitations": [
+        "Proofreading was performed by Codex (AI); no human or native-language reviewer has confirmed fluency or nuance.",
+        "The Qiskit example was statically inspected but not executed, and Hugo rendering/accessibility were not checked in this pass.",
+        "The linked pages were checked in the local source tree, but deployed HTTP status and post-publication rendering remain unverified."
+      ]
+    },
+    "post/grovers-algorithm-quantum-search/index.de.md": {
+      "source": "post/grovers-algorithm-quantum-search/index.md",
+      "sourceHash": "411e7dae5b5df3864330d68cea9a1d05115e910e52dc4de758a0f8cd1198d6fc",
+      "translationHash": "06581db196c8b35cda93a7ebae9731570847f40e29132adfb232d2040a0d3c35",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared all eight sections with the Japanese source. Corrected the oracle notation so the reversible bit oracle U_f, ancilla phase-kickback equation, input-only phase oracle O_f, Grover iteration, diagram and diffuser are consistent. Restored damaged LaTeX commands and aligned related links. No other meaning or numeric mismatch was identified in this pass.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all eight sections, including the search model, superposition and measurement, one-solution assumption, Grover iteration, complexity limits, cryptography, applications and conclusion. The multiple-solution qualification is preserved."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked distinctions among reversible bit oracle U_f, phase oracle O_f, auxiliary qubit, phase kickback, diffusion operator, query complexity, AES key search, hash preimage and collision search."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 15 display equations with the Japanese source. Checked normalization and uniform-state formulas, oracle action, diffuser, two-dimensional rotation, theta and iteration-count approximation, and the N=4 example."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared Qiskit code in all editions by Python token structure while allowing translated comments and print labels. Circuit operations and API calls match the source. The ideal N=4, one-iteration example is described as returning |11> with probability 1. The sample was statically inspected and not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified all six external reference URLs match the source and the related search-algorithms link resolves to the corresponding localized source file in the repository. Deployed HTTP responses were not checked."
+        }
+      },
+      "limitations": [
+        "Proofreading was performed by Codex (AI); no human or native-language reviewer has confirmed fluency or nuance.",
+        "The Qiskit example was statically inspected but not executed, and Hugo rendering/accessibility were not checked in this pass.",
+        "The linked pages were checked in the local source tree, but deployed HTTP status and post-publication rendering remain unverified."
+      ]
+    },
+    "post/grovers-algorithm-quantum-search/index.en.md": {
+      "source": "post/grovers-algorithm-quantum-search/index.md",
+      "sourceHash": "411e7dae5b5df3864330d68cea9a1d05115e910e52dc4de758a0f8cd1198d6fc",
+      "translationHash": "1bed55d2ca9ea617c230318259bedaf77bd30d1b115fdee25ae08638df01d8e0",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared all eight sections with the Japanese source. Corrected the oracle notation so the reversible bit oracle U_f, ancilla phase-kickback equation, input-only phase oracle O_f, Grover iteration, diagram and diffuser are consistent. Restored damaged LaTeX commands and aligned related links. No other meaning or numeric mismatch was identified in this pass.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all eight sections, including the search model, superposition and measurement, one-solution assumption, Grover iteration, complexity limits, cryptography, applications and conclusion. The multiple-solution qualification is preserved."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked distinctions among reversible bit oracle U_f, phase oracle O_f, auxiliary qubit, phase kickback, diffusion operator, query complexity, AES key search, hash preimage and collision search."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 15 display equations with the Japanese source. Checked normalization and uniform-state formulas, oracle action, diffuser, two-dimensional rotation, theta and iteration-count approximation, and the N=4 example."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared Qiskit code in all editions by Python token structure while allowing translated comments and print labels. Circuit operations and API calls match the source. The ideal N=4, one-iteration example is described as returning |11> with probability 1. The sample was statically inspected and not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified all six external reference URLs match the source and the related search-algorithms link resolves to the corresponding localized source file in the repository. Deployed HTTP responses were not checked."
+        }
+      },
+      "limitations": [
+        "Proofreading was performed by Codex (AI); no human or native-language reviewer has confirmed fluency or nuance.",
+        "The Qiskit example was statically inspected but not executed, and Hugo rendering/accessibility were not checked in this pass.",
+        "The linked pages were checked in the local source tree, but deployed HTTP status and post-publication rendering remain unverified."
+      ]
+    },
+    "post/grovers-algorithm-quantum-search/index.es.md": {
+      "source": "post/grovers-algorithm-quantum-search/index.md",
+      "sourceHash": "411e7dae5b5df3864330d68cea9a1d05115e910e52dc4de758a0f8cd1198d6fc",
+      "translationHash": "015805b15452a30754f3144c82f094c2aa5822040463f9e84a021e7e6a110276",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared all eight sections with the Japanese source. Corrected the oracle notation so the reversible bit oracle U_f, ancilla phase-kickback equation, input-only phase oracle O_f, Grover iteration, diagram and diffuser are consistent. Restored damaged LaTeX commands and aligned related links. No other meaning or numeric mismatch was identified in this pass.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all eight sections, including the search model, superposition and measurement, one-solution assumption, Grover iteration, complexity limits, cryptography, applications and conclusion. The multiple-solution qualification is preserved."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked distinctions among reversible bit oracle U_f, phase oracle O_f, auxiliary qubit, phase kickback, diffusion operator, query complexity, AES key search, hash preimage and collision search."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 15 display equations with the Japanese source. Checked normalization and uniform-state formulas, oracle action, diffuser, two-dimensional rotation, theta and iteration-count approximation, and the N=4 example."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared Qiskit code in all editions by Python token structure while allowing translated comments and print labels. Circuit operations and API calls match the source. The ideal N=4, one-iteration example is described as returning |11> with probability 1. The sample was statically inspected and not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified all six external reference URLs match the source and the related search-algorithms link resolves to the corresponding localized source file in the repository. Deployed HTTP responses were not checked."
+        }
+      },
+      "limitations": [
+        "Proofreading was performed by Codex (AI); no human or native-language reviewer has confirmed fluency or nuance.",
+        "The Qiskit example was statically inspected but not executed, and Hugo rendering/accessibility were not checked in this pass.",
+        "The linked pages were checked in the local source tree, but deployed HTTP status and post-publication rendering remain unverified."
+      ]
+    },
+    "post/grovers-algorithm-quantum-search/index.fr.md": {
+      "source": "post/grovers-algorithm-quantum-search/index.md",
+      "sourceHash": "411e7dae5b5df3864330d68cea9a1d05115e910e52dc4de758a0f8cd1198d6fc",
+      "translationHash": "27eaeb60ea4f902546a62b0a13e0725405f935f41328a1790120d48214c872a4",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared all eight sections with the Japanese source. Corrected the oracle notation so the reversible bit oracle U_f, ancilla phase-kickback equation, input-only phase oracle O_f, Grover iteration, diagram and diffuser are consistent. Restored damaged LaTeX commands and aligned related links. No other meaning or numeric mismatch was identified in this pass.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all eight sections, including the search model, superposition and measurement, one-solution assumption, Grover iteration, complexity limits, cryptography, applications and conclusion. The multiple-solution qualification is preserved."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked distinctions among reversible bit oracle U_f, phase oracle O_f, auxiliary qubit, phase kickback, diffusion operator, query complexity, AES key search, hash preimage and collision search."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 15 display equations with the Japanese source. Checked normalization and uniform-state formulas, oracle action, diffuser, two-dimensional rotation, theta and iteration-count approximation, and the N=4 example."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared Qiskit code in all editions by Python token structure while allowing translated comments and print labels. Circuit operations and API calls match the source. The ideal N=4, one-iteration example is described as returning |11> with probability 1. The sample was statically inspected and not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified all six external reference URLs match the source and the related search-algorithms link resolves to the corresponding localized source file in the repository. Deployed HTTP responses were not checked."
+        }
+      },
+      "limitations": [
+        "Proofreading was performed by Codex (AI); no human or native-language reviewer has confirmed fluency or nuance.",
+        "The Qiskit example was statically inspected but not executed, and Hugo rendering/accessibility were not checked in this pass.",
+        "The linked pages were checked in the local source tree, but deployed HTTP status and post-publication rendering remain unverified."
+      ]
+    },
+    "post/grovers-algorithm-quantum-search/index.hi.md": {
+      "source": "post/grovers-algorithm-quantum-search/index.md",
+      "sourceHash": "411e7dae5b5df3864330d68cea9a1d05115e910e52dc4de758a0f8cd1198d6fc",
+      "translationHash": "28847184e2789c562e97dd98c74eed9739fd092aa6b35bfc091d4da242f1773c",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared all eight sections with the Japanese source. Corrected the oracle notation so the reversible bit oracle U_f, ancilla phase-kickback equation, input-only phase oracle O_f, Grover iteration, diagram and diffuser are consistent. Restored damaged LaTeX commands and aligned related links. No other meaning or numeric mismatch was identified in this pass.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all eight sections, including the search model, superposition and measurement, one-solution assumption, Grover iteration, complexity limits, cryptography, applications and conclusion. The multiple-solution qualification is preserved."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked distinctions among reversible bit oracle U_f, phase oracle O_f, auxiliary qubit, phase kickback, diffusion operator, query complexity, AES key search, hash preimage and collision search."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 15 display equations with the Japanese source. Checked normalization and uniform-state formulas, oracle action, diffuser, two-dimensional rotation, theta and iteration-count approximation, and the N=4 example."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared Qiskit code in all editions by Python token structure while allowing translated comments and print labels. Circuit operations and API calls match the source. The ideal N=4, one-iteration example is described as returning |11> with probability 1. The sample was statically inspected and not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified all six external reference URLs match the source and the related search-algorithms link resolves to the corresponding localized source file in the repository. Deployed HTTP responses were not checked."
+        }
+      },
+      "limitations": [
+        "Proofreading was performed by Codex (AI); no human or native-language reviewer has confirmed fluency or nuance.",
+        "The Qiskit example was statically inspected but not executed, and Hugo rendering/accessibility were not checked in this pass.",
+        "The linked pages were checked in the local source tree, but deployed HTTP status and post-publication rendering remain unverified."
+      ]
+    },
+    "post/grovers-algorithm-quantum-search/index.id.md": {
+      "source": "post/grovers-algorithm-quantum-search/index.md",
+      "sourceHash": "411e7dae5b5df3864330d68cea9a1d05115e910e52dc4de758a0f8cd1198d6fc",
+      "translationHash": "efa59a78876ec95e107abe33868d93f85d7581efba525ffceb543a6b8cda26ec",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared all eight sections with the Japanese source. Corrected the oracle notation so the reversible bit oracle U_f, ancilla phase-kickback equation, input-only phase oracle O_f, Grover iteration, diagram and diffuser are consistent. Restored damaged LaTeX commands and aligned related links. No other meaning or numeric mismatch was identified in this pass.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all eight sections, including the search model, superposition and measurement, one-solution assumption, Grover iteration, complexity limits, cryptography, applications and conclusion. The multiple-solution qualification is preserved."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked distinctions among reversible bit oracle U_f, phase oracle O_f, auxiliary qubit, phase kickback, diffusion operator, query complexity, AES key search, hash preimage and collision search."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 15 display equations with the Japanese source. Checked normalization and uniform-state formulas, oracle action, diffuser, two-dimensional rotation, theta and iteration-count approximation, and the N=4 example."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared Qiskit code in all editions by Python token structure while allowing translated comments and print labels. Circuit operations and API calls match the source. The ideal N=4, one-iteration example is described as returning |11> with probability 1. The sample was statically inspected and not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified all six external reference URLs match the source and the related search-algorithms link resolves to the corresponding localized source file in the repository. Deployed HTTP responses were not checked."
+        }
+      },
+      "limitations": [
+        "Proofreading was performed by Codex (AI); no human or native-language reviewer has confirmed fluency or nuance.",
+        "The Qiskit example was statically inspected but not executed, and Hugo rendering/accessibility were not checked in this pass.",
+        "The linked pages were checked in the local source tree, but deployed HTTP status and post-publication rendering remain unverified."
+      ]
+    },
+    "post/grovers-algorithm-quantum-search/index.ko.md": {
+      "source": "post/grovers-algorithm-quantum-search/index.md",
+      "sourceHash": "411e7dae5b5df3864330d68cea9a1d05115e910e52dc4de758a0f8cd1198d6fc",
+      "translationHash": "fb06836f20903ecaf68f82a259c4fb1f735241aa12d35ec4208643d6f1505a12",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared all eight sections with the Japanese source. Corrected the oracle notation so the reversible bit oracle U_f, ancilla phase-kickback equation, input-only phase oracle O_f, Grover iteration, diagram and diffuser are consistent. Restored damaged LaTeX commands and aligned related links. No other meaning or numeric mismatch was identified in this pass.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all eight sections, including the search model, superposition and measurement, one-solution assumption, Grover iteration, complexity limits, cryptography, applications and conclusion. The multiple-solution qualification is preserved."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked distinctions among reversible bit oracle U_f, phase oracle O_f, auxiliary qubit, phase kickback, diffusion operator, query complexity, AES key search, hash preimage and collision search."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 15 display equations with the Japanese source. Checked normalization and uniform-state formulas, oracle action, diffuser, two-dimensional rotation, theta and iteration-count approximation, and the N=4 example."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared Qiskit code in all editions by Python token structure while allowing translated comments and print labels. Circuit operations and API calls match the source. The ideal N=4, one-iteration example is described as returning |11> with probability 1. The sample was statically inspected and not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified all six external reference URLs match the source and the related search-algorithms link resolves to the corresponding localized source file in the repository. Deployed HTTP responses were not checked."
+        }
+      },
+      "limitations": [
+        "Proofreading was performed by Codex (AI); no human or native-language reviewer has confirmed fluency or nuance.",
+        "The Qiskit example was statically inspected but not executed, and Hugo rendering/accessibility were not checked in this pass.",
+        "The linked pages were checked in the local source tree, but deployed HTTP status and post-publication rendering remain unverified."
+      ]
+    },
+    "post/grovers-algorithm-quantum-search/index.pt.md": {
+      "source": "post/grovers-algorithm-quantum-search/index.md",
+      "sourceHash": "411e7dae5b5df3864330d68cea9a1d05115e910e52dc4de758a0f8cd1198d6fc",
+      "translationHash": "1078f2b0e2968ba431433258962cf054ffacb035889a034098caf248611a749d",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared all eight sections with the Japanese source. Corrected the oracle notation so the reversible bit oracle U_f, ancilla phase-kickback equation, input-only phase oracle O_f, Grover iteration, diagram and diffuser are consistent. Restored damaged LaTeX commands and aligned related links. No other meaning or numeric mismatch was identified in this pass.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all eight sections, including the search model, superposition and measurement, one-solution assumption, Grover iteration, complexity limits, cryptography, applications and conclusion. The multiple-solution qualification is preserved."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked distinctions among reversible bit oracle U_f, phase oracle O_f, auxiliary qubit, phase kickback, diffusion operator, query complexity, AES key search, hash preimage and collision search."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 15 display equations with the Japanese source. Checked normalization and uniform-state formulas, oracle action, diffuser, two-dimensional rotation, theta and iteration-count approximation, and the N=4 example."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared Qiskit code in all editions by Python token structure while allowing translated comments and print labels. Circuit operations and API calls match the source. The ideal N=4, one-iteration example is described as returning |11> with probability 1. The sample was statically inspected and not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified all six external reference URLs match the source and the related search-algorithms link resolves to the corresponding localized source file in the repository. Deployed HTTP responses were not checked."
+        }
+      },
+      "limitations": [
+        "Proofreading was performed by Codex (AI); no human or native-language reviewer has confirmed fluency or nuance.",
+        "The Qiskit example was statically inspected but not executed, and Hugo rendering/accessibility were not checked in this pass.",
+        "The linked pages were checked in the local source tree, but deployed HTTP status and post-publication rendering remain unverified."
+      ]
+    },
+    "post/grovers-algorithm-quantum-search/index.ru.md": {
+      "source": "post/grovers-algorithm-quantum-search/index.md",
+      "sourceHash": "411e7dae5b5df3864330d68cea9a1d05115e910e52dc4de758a0f8cd1198d6fc",
+      "translationHash": "2a6dba3e14e47fa6b9016740da59be874579c851f9985b31f0efe03df62f1d0e",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared all eight sections with the Japanese source. Corrected the oracle notation so the reversible bit oracle U_f, ancilla phase-kickback equation, input-only phase oracle O_f, Grover iteration, diagram and diffuser are consistent. Restored damaged LaTeX commands and aligned related links. No other meaning or numeric mismatch was identified in this pass.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all eight sections, including the search model, superposition and measurement, one-solution assumption, Grover iteration, complexity limits, cryptography, applications and conclusion. The multiple-solution qualification is preserved."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked distinctions among reversible bit oracle U_f, phase oracle O_f, auxiliary qubit, phase kickback, diffusion operator, query complexity, AES key search, hash preimage and collision search."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 15 display equations with the Japanese source. Checked normalization and uniform-state formulas, oracle action, diffuser, two-dimensional rotation, theta and iteration-count approximation, and the N=4 example."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared Qiskit code in all editions by Python token structure while allowing translated comments and print labels. Circuit operations and API calls match the source. The ideal N=4, one-iteration example is described as returning |11> with probability 1. The sample was statically inspected and not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified all six external reference URLs match the source and the related search-algorithms link resolves to the corresponding localized source file in the repository. Deployed HTTP responses were not checked."
+        }
+      },
+      "limitations": [
+        "Proofreading was performed by Codex (AI); no human or native-language reviewer has confirmed fluency or nuance.",
+        "The Qiskit example was statically inspected but not executed, and Hugo rendering/accessibility were not checked in this pass.",
+        "The linked pages were checked in the local source tree, but deployed HTTP status and post-publication rendering remain unverified."
+      ]
+    },
+    "post/grovers-algorithm-quantum-search/index.zh-cn.md": {
+      "source": "post/grovers-algorithm-quantum-search/index.md",
+      "sourceHash": "411e7dae5b5df3864330d68cea9a1d05115e910e52dc4de758a0f8cd1198d6fc",
+      "translationHash": "5fff0885cfef750837b64c2ebdc2a9c87404f54f40b20789ab04f78ae00d4711",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared all eight sections with the Japanese source. Corrected the oracle notation so the reversible bit oracle U_f, ancilla phase-kickback equation, input-only phase oracle O_f, Grover iteration, diagram and diffuser are consistent. Restored damaged LaTeX commands and aligned related links. No other meaning or numeric mismatch was identified in this pass.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all eight sections, including the search model, superposition and measurement, one-solution assumption, Grover iteration, complexity limits, cryptography, applications and conclusion. The multiple-solution qualification is preserved."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked distinctions among reversible bit oracle U_f, phase oracle O_f, auxiliary qubit, phase kickback, diffusion operator, query complexity, AES key search, hash preimage and collision search."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 15 display equations with the Japanese source. Checked normalization and uniform-state formulas, oracle action, diffuser, two-dimensional rotation, theta and iteration-count approximation, and the N=4 example."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared Qiskit code in all editions by Python token structure while allowing translated comments and print labels. Circuit operations and API calls match the source. The ideal N=4, one-iteration example is described as returning |11> with probability 1. The sample was statically inspected and not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified all six external reference URLs match the source and the related search-algorithms link resolves to the corresponding localized source file in the repository. Deployed HTTP responses were not checked."
+        }
+      },
+      "limitations": [
+        "Proofreading was performed by Codex (AI); no human or native-language reviewer has confirmed fluency or nuance.",
+        "The Qiskit example was statically inspected but not executed, and Hugo rendering/accessibility were not checked in this pass.",
+        "The linked pages were checked in the local source tree, but deployed HTTP status and post-publication rendering remain unverified."
+      ]
+    },
+    "post/grovers-algorithm-quantum-search/index.zh-tw.md": {
+      "source": "post/grovers-algorithm-quantum-search/index.md",
+      "sourceHash": "411e7dae5b5df3864330d68cea9a1d05115e910e52dc4de758a0f8cd1198d6fc",
+      "translationHash": "a9a698d09c638aab588e6a9f7de954f595d52b107714a5e45bb02b162cf7ad04",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared all eight sections with the Japanese source. Corrected the oracle notation so the reversible bit oracle U_f, ancilla phase-kickback equation, input-only phase oracle O_f, Grover iteration, diagram and diffuser are consistent. Restored damaged LaTeX commands and aligned related links. No other meaning or numeric mismatch was identified in this pass.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all eight sections, including the search model, superposition and measurement, one-solution assumption, Grover iteration, complexity limits, cryptography, applications and conclusion. The multiple-solution qualification is preserved."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked distinctions among reversible bit oracle U_f, phase oracle O_f, auxiliary qubit, phase kickback, diffusion operator, query complexity, AES key search, hash preimage and collision search."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 15 display equations with the Japanese source. Checked normalization and uniform-state formulas, oracle action, diffuser, two-dimensional rotation, theta and iteration-count approximation, and the N=4 example."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared Qiskit code in all editions by Python token structure while allowing translated comments and print labels. Circuit operations and API calls match the source. The ideal N=4, one-iteration example is described as returning |11> with probability 1. The sample was statically inspected and not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified all six external reference URLs match the source and the related search-algorithms link resolves to the corresponding localized source file in the repository. Deployed HTTP responses were not checked."
+        }
+      },
+      "limitations": [
+        "Proofreading was performed by Codex (AI); no human or native-language reviewer has confirmed fluency or nuance.",
+        "The Qiskit example was statically inspected but not executed, and Hugo rendering/accessibility were not checked in this pass.",
+        "The linked pages were checked in the local source tree, but deployed HTTP status and post-publication rendering remain unverified."
+      ]
+    }
+  }
+}

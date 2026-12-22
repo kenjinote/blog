@@ -71,7 +71,7 @@ flowchart TD
     B --> C["균등한 중첩 상태 |s>"]
     
     subgraph GroverIteration ["그로버 반복(O(√N)회)"]
-        C --> D["오라클 U_f (위상 반전)"]
+        C --> D["오라클 O_f (위상 반전)"]
         D --> E["디퓨전 연산자 U_s (평균 주위의 반전)"]
     end
     
@@ -88,7 +88,7 @@ $$ |s\rangle = H^{\otimes n} |0\rangle^{\otimes n} = \frac{1}{\sqrt{N}} \sum_{x=
 
 ### 4.2 오라클에 의한 위상 반전
 
-균등한 중첩 상태 $|s\rangle$ 에 대해 오라클 $U_f$ 를 적용합니다. 앞서 말했듯이 정답 상태 $|w\rangle$ 의 확률 진폭 부호(위상)만 반전됩니다.
+균등한 중첩 상태 $|s\rangle$ 에 대해 오라클 $O_f$ 를 적용합니다. 앞서 말했듯이 정답 상태 $|w\rangle$ 의 확률 진폭 부호(위상)만 반전됩니다.
 
 $$ O_f |s\rangle = \frac{1}{\sqrt{N}} \sum_{x \neq w} |x\rangle - \frac{1}{\sqrt{N}} |w\rangle $$
 

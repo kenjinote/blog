@@ -69,7 +69,7 @@ flowchart TD
     B --> C["Estado de superposición uniforme |s>"]
     
     subgraph GroverIteration ["Iteración de Grover (O(√N) veces)"]
-        C --> D["Oráculo U_f (Inversión de fase)"]
+        C --> D["Oráculo O_f (Inversión de fase)"]
         D --> E["Operador de difusión U_s (Inversión sobre la media)"]
     end
     
@@ -86,7 +86,7 @@ En este estado, la probabilidad de observar todos los estados es igual, $1/N$. T
 
 ### 4.2 Inversión de Fase por el Oráculo
 
-Aplicamos el oráculo $U_f$ al estado de superposición uniforme $|s\rangle$. Como se mencionó antes, solo se invierte el signo (fase) de la amplitud de probabilidad del estado correcto $|w\rangle$.
+Aplicamos el oráculo $O_f$ al estado de superposición uniforme $|s\rangle$. Como se mencionó antes, solo se invierte el signo (fase) de la amplitud de probabilidad del estado correcto $|w\rangle$.
 
 $$ O_f |s\rangle = \frac{1}{\sqrt{N}} \sum_{x \neq w} |x\rangle - \frac{1}{\sqrt{N}} |w\rangle $$
 

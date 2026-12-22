@@ -69,7 +69,7 @@ flowchart TD
     B --> C["Status superposisi merata |s>"]
     
     subgraph GroverIteration ["Iterasi Grover (O(√N) kali)"]
-        C --> D["Oracle U_f (Pembalikan Fasa)"]
+        C --> D["Oracle O_f (Pembalikan Fasa)"]
         D --> E["Operator Difusi U_s (Pembalikan thd Rata-rata)"]
     end
     
@@ -86,7 +86,7 @@ Pada status ini, probabilitas untuk mengamati semua status adalah sama, yaitu $1
 
 ### 4.2 Pembalikan Fasa oleh Oracle
 
-Terapkan Oracle $U_f$ ke status superposisi $|s\rangle$. Seperti yang dijelaskan sebelumnya, hanya tanda (fasa) amplitudo probabilitas jawaban benar $|w\rangle$ yang akan dibalik.
+Terapkan Oracle $O_f$ ke status superposisi $|s\rangle$. Seperti yang dijelaskan sebelumnya, hanya tanda (fasa) amplitudo probabilitas jawaban benar $|w\rangle$ yang akan dibalik.
 
 $$ O_f |s\rangle = \frac{1}{\sqrt{N}} \sum_{x \neq w} |x\rangle - \frac{1}{\sqrt{N}} |w\rangle $$
 

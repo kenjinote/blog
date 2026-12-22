@@ -69,7 +69,7 @@ flowchart TD
     B --> C["均勻疊加狀態 |s>"]
     
     subgraph GroverIteration ["Grover 迭代（O(√N)次）"]
-        C --> D["神諭 U_f (相位反轉)"]
+        C --> D["神諭 O_f (相位反轉)"]
         D --> E["擴散運算子 U_s (平均值反轉)"]
     end
     
@@ -86,7 +86,7 @@ $$ |s\rangle = H^{\otimes n} |0\rangle^{\otimes n} = \frac{1}{\sqrt{N}} \sum_{x=
 
 ### 4.2 神諭相位反轉
 
-對均勻疊加狀態 $|s\rangle$ 應用神諭 $U_f$。如前所述，只有正確解答狀態 $|w\rangle$ 的機率幅正負號（相位）會被反轉。
+對均勻疊加狀態 $|s\rangle$ 應用神諭 $O_f$。如前所述，只有正確解答狀態 $|w\rangle$ 的機率幅正負號（相位）會被反轉。
 
 $$ O_f |s\rangle = \frac{1}{\sqrt{N}} \sum_{x \neq w} |x\rangle - \frac{1}{\sqrt{N}} |w\rangle $$
 

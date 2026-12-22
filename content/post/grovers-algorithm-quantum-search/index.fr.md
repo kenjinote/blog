@@ -69,7 +69,7 @@ flowchart TD
     B --> C["État de superposition uniforme |s>"]
     
     subgraph GroverIteration ["Itération de Grover (O(√N) fois)"]
-        C --> D["Oracle U_f (Inversion de phase)"]
+        C --> D["Oracle O_f (Inversion de phase)"]
         D --> E["Opérateur de diffusion U_s (Inversion autour de la moyenne)"]
     end
     
@@ -86,7 +86,7 @@ Dans cet état, la probabilité d'observer n'importe quel état est égale à $1
 
 ### 4.2 Inversion de phase par l'oracle
 
-L'oracle $U_f$ est appliqué à l'état de superposition uniforme $|s\rangle$. Comme mentionné précédemment, seul le signe (la phase) de l'amplitude de probabilité de l'état correct $|w\rangle$ est inversé.
+L'oracle $O_f$ est appliqué à l'état de superposition uniforme $|s\rangle$. Comme mentionné précédemment, seul le signe (la phase) de l'amplitude de probabilité de l'état correct $|w\rangle$ est inversé.
 
 $$ O_f |s\rangle = \frac{1}{\sqrt{N}} \sum_{x \neq w} |x\rangle - \frac{1}{\sqrt{N}} |w\rangle $$
 

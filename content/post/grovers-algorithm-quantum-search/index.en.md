@@ -69,7 +69,7 @@ flowchart TD
     B --> C["Uniform superposition state |s>"]
     
     subgraph GroverIteration ["Grover Iteration (O(√N) times)"]
-        C --> D["Oracle U_f (Phase flip)"]
+        C --> D["Oracle O_f (Phase flip)"]
         D --> E["Diffusion Operator U_s (Inversion about mean)"]
     end
     
@@ -86,7 +86,7 @@ In this state, the probability of observing any state is equal at $1/N$. The pro
 
 ### 4.2 Oracle Phase Flip
 
-Apply the oracle $U_f$ to the uniform superposition state $|s\rangle$. As mentioned earlier, only the sign (phase) of the probability amplitude of the correct state $|w\rangle$ is inverted.
+Apply the oracle $O_f$ to the uniform superposition state $|s\rangle$. As mentioned earlier, only the sign (phase) of the probability amplitude of the correct state $|w\rangle$ is inverted.
 
 $$ O_f |s\rangle = \frac{1}{\sqrt{N}} \sum_{x \neq w} |x\rangle - \frac{1}{\sqrt{N}} |w\rangle $$
 

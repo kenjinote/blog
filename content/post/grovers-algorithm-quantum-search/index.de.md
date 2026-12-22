@@ -71,7 +71,7 @@ flowchart TD
     B --> C["Gleichmäßige Superposition |s>"]
     
     subgraph GroverIteration ["Grover-Iteration (O(√N) mal)"]
-        C --> D["Orakel U_f (Phasenumkehr)"]
+        C --> D["Orakel O_f (Phasenumkehr)"]
         D --> E["Diffusionsoperator U_s (Inversion um den Mittelwert)"]
     end
     
@@ -88,7 +88,7 @@ In diesem Zustand ist die Wahrscheinlichkeit, einen beliebigen Zustand zu beobac
 
 ### 4.2 Phasenumkehr durch das Orakel
 
-Das Orakel $U_f$ wird auf den gleichmäßigen Superpositionszustand $|s\rangle$ angewendet. Wie bereits erwähnt, wird nur das Vorzeichen (die Phase) der Wahrscheinlichkeitsamplitude des korrekten Zustands $|w\rangle$ umgekehrt.
+Das Orakel $O_f$ wird auf den gleichmäßigen Superpositionszustand $|s\rangle$ angewendet. Wie bereits erwähnt, wird nur das Vorzeichen (die Phase) der Wahrscheinlichkeitsamplitude des korrekten Zustands $|w\rangle$ umgekehrt.
 
 $$ O_f |s\rangle = \frac{1}{\sqrt{N}} \sum_{x \neq w} |x\rangle - \frac{1}{\sqrt{N}} |w\rangle $$
 

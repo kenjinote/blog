@@ -97445,6 +97445,126 @@
       "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/genetically-modified-crops-biotechnology-agriculture-safety-future/review.json",
       "evidenceHash": "222d6afbe5408720cebeb9cd13da595c3025cbfbb3e46e45905caf26cafc4314"
+    },
+    "post/grovers-algorithm-quantum-search/index.ar.md": {
+      "source": "post/grovers-algorithm-quantum-search/index.md",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "411e7dae5b5df3864330d68cea9a1d05115e910e52dc4de758a0f8cd1198d6fc",
+      "translationHash": "ee48b378586297259399d66818c236b6c2ae7ab525e642e0d30901cea8cbdf78",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/grovers-algorithm-quantum-search/ai-review.json",
+      "evidenceHash": "a005a231ac62eb1011858ff84e22ebefa040982c472d1ed20857a74163446fd9"
+    },
+    "post/grovers-algorithm-quantum-search/index.de.md": {
+      "source": "post/grovers-algorithm-quantum-search/index.md",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "411e7dae5b5df3864330d68cea9a1d05115e910e52dc4de758a0f8cd1198d6fc",
+      "translationHash": "06581db196c8b35cda93a7ebae9731570847f40e29132adfb232d2040a0d3c35",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/grovers-algorithm-quantum-search/ai-review.json",
+      "evidenceHash": "00505658463774a2aabc4796f3f332d1c970b9b0d492919116f2e1593762bbec"
+    },
+    "post/grovers-algorithm-quantum-search/index.en.md": {
+      "source": "post/grovers-algorithm-quantum-search/index.md",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "411e7dae5b5df3864330d68cea9a1d05115e910e52dc4de758a0f8cd1198d6fc",
+      "translationHash": "1bed55d2ca9ea617c230318259bedaf77bd30d1b115fdee25ae08638df01d8e0",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/grovers-algorithm-quantum-search/ai-review.json",
+      "evidenceHash": "6b638b8bcba4ddf80a7ee5906003c4107820f157486e47f8c7262b9f43d8c598"
+    },
+    "post/grovers-algorithm-quantum-search/index.es.md": {
+      "source": "post/grovers-algorithm-quantum-search/index.md",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "411e7dae5b5df3864330d68cea9a1d05115e910e52dc4de758a0f8cd1198d6fc",
+      "translationHash": "015805b15452a30754f3144c82f094c2aa5822040463f9e84a021e7e6a110276",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/grovers-algorithm-quantum-search/ai-review.json",
+      "evidenceHash": "264db7b2067113b09a0b5126e86b350ff7d4178e035a4af02d7d84df915679fb"
+    },
+    "post/grovers-algorithm-quantum-search/index.fr.md": {
+      "source": "post/grovers-algorithm-quantum-search/index.md",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "411e7dae5b5df3864330d68cea9a1d05115e910e52dc4de758a0f8cd1198d6fc",
+      "translationHash": "27eaeb60ea4f902546a62b0a13e0725405f935f41328a1790120d48214c872a4",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/grovers-algorithm-quantum-search/ai-review.json",
+      "evidenceHash": "a1323c68b3b38de43a84e7fb84c93e5e9e9ca785c4693ef8db98cfe77c52636a"
+    },
+    "post/grovers-algorithm-quantum-search/index.hi.md": {
+      "source": "post/grovers-algorithm-quantum-search/index.md",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "411e7dae5b5df3864330d68cea9a1d05115e910e52dc4de758a0f8cd1198d6fc",
+      "translationHash": "28847184e2789c562e97dd98c74eed9739fd092aa6b35bfc091d4da242f1773c",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/grovers-algorithm-quantum-search/ai-review.json",
+      "evidenceHash": "5eaec2d3077daadcdb81ba6aaf0358ba21ac74d0876a72cb66df9c93f208e28a"
+    },
+    "post/grovers-algorithm-quantum-search/index.id.md": {
+      "source": "post/grovers-algorithm-quantum-search/index.md",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "411e7dae5b5df3864330d68cea9a1d05115e910e52dc4de758a0f8cd1198d6fc",
+      "translationHash": "efa59a78876ec95e107abe33868d93f85d7581efba525ffceb543a6b8cda26ec",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/grovers-algorithm-quantum-search/ai-review.json",
+      "evidenceHash": "969e5f0f30ad2c8944a4ab0fe32ce7a4831bc0887bccadf773a5935e0a633526"
+    },
+    "post/grovers-algorithm-quantum-search/index.ko.md": {
+      "source": "post/grovers-algorithm-quantum-search/index.md",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "411e7dae5b5df3864330d68cea9a1d05115e910e52dc4de758a0f8cd1198d6fc",
+      "translationHash": "fb06836f20903ecaf68f82a259c4fb1f735241aa12d35ec4208643d6f1505a12",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/grovers-algorithm-quantum-search/ai-review.json",
+      "evidenceHash": "890702e137f449185328e7f9ec5c1392b197ed13ef66341a9a7fe7e2e4e13ff3"
+    },
+    "post/grovers-algorithm-quantum-search/index.pt.md": {
+      "source": "post/grovers-algorithm-quantum-search/index.md",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "411e7dae5b5df3864330d68cea9a1d05115e910e52dc4de758a0f8cd1198d6fc",
+      "translationHash": "1078f2b0e2968ba431433258962cf054ffacb035889a034098caf248611a749d",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/grovers-algorithm-quantum-search/ai-review.json",
+      "evidenceHash": "494cc0ef320200ca5f0084175d909bb0860521c8628309790732ae537ba3e900"
+    },
+    "post/grovers-algorithm-quantum-search/index.ru.md": {
+      "source": "post/grovers-algorithm-quantum-search/index.md",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "411e7dae5b5df3864330d68cea9a1d05115e910e52dc4de758a0f8cd1198d6fc",
+      "translationHash": "2a6dba3e14e47fa6b9016740da59be874579c851f9985b31f0efe03df62f1d0e",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/grovers-algorithm-quantum-search/ai-review.json",
+      "evidenceHash": "47a363246377436f33822b9255e0cfbbb215d28ac489f54622c23011a1f6aed5"
+    },
+    "post/grovers-algorithm-quantum-search/index.zh-cn.md": {
+      "source": "post/grovers-algorithm-quantum-search/index.md",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "411e7dae5b5df3864330d68cea9a1d05115e910e52dc4de758a0f8cd1198d6fc",
+      "translationHash": "5fff0885cfef750837b64c2ebdc2a9c87404f54f40b20789ab04f78ae00d4711",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/grovers-algorithm-quantum-search/ai-review.json",
+      "evidenceHash": "bf78e29a9e8a728143c60680d14c1f2d381629529fa03756015472f7c101c4bd"
+    },
+    "post/grovers-algorithm-quantum-search/index.zh-tw.md": {
+      "source": "post/grovers-algorithm-quantum-search/index.md",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "411e7dae5b5df3864330d68cea9a1d05115e910e52dc4de758a0f8cd1198d6fc",
+      "translationHash": "a9a698d09c638aab588e6a9f7de954f595d52b107714a5e45bb02b162cf7ad04",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/grovers-algorithm-quantum-search/ai-review.json",
+      "evidenceHash": "5312f2e61d35d854d89778a36809749d0ec9f7820e38a24aaaaa6b4a45423638"
     }
   },
   "updatedAt": "2026-12-22"
