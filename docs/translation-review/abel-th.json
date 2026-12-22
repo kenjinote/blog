@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/abel/index.th.md": {
+      "reviewKind": "ai",
+      "reviewer": "Codex (AI)",
+      "reviewedAt": "2026-12-22",
+      "source": "post/abel/index.md",
+      "sourceHash": "12ca1e35a48d0c74347319473abc01dd4715e987ba0b84c9450a434bc53dcf96",
+      "translationHash": "2b79cc95886552c7e9485d3454334c5f7c3d8ddbda0ee33b318f7cb6a88d315f",
+      "summary": "Created the previously missing Thai edition and compared all biographical and mathematical sections with the Japanese source. Preserved both display equations, the qualification that only the general quintic is not solvable by radicals, and all six reference URLs. Spot-checked core dates and historical claims against the Abel Prize biography and mathematical history references.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all eight headings and their paragraphs. Preserved the distinctions between the general quintic and individual solvable quintics, the limits of radicals-only formulas, delayed review versus unsupported sabotage claims, later naming of Abelian groups, and the letter arriving after Abel’s death."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Thai wording and consistency for quintic equation, Abel–Ruffini theorem, radicals, algebraic functions, elliptic functions, Abelian group, Abelian integral/function, and Abel’s limit theorem. Retained historical journal and personal names."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared both display equations character for character after trimming surrounding whitespace: the general quintic with a≠0 and Abel’s limit theorem. Exponents, indices, limit direction, and summation bounds are unchanged."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "Neither source nor translation contains code blocks or code examples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all six Markdown destinations with the Japanese source: four Abel Prize biography pages, Store norske leksikon, and MacTutor. All URLs are preserved."
+        }
+      },
+      "limitations": [
+        "This was an AI review; no native Thai editor or professional historian of mathematics has signed off.",
+        "Historical details were spot-checked against the Abel Prize’s official biography and the cited Store norske leksikon and MacTutor pages; this was not an exhaustive archival fact audit.",
+        "No Hugo-rendered page, accessibility review, or deployed-page check was performed."
+      ]
+    }
+  }
+}

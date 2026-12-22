@@ -96067,6 +96067,16 @@
       "reviewKind": "ai",
       "evidence": "docs/translation-review/abc-conjecture-th.json",
       "evidenceHash": "01a4250a1b3fde3a51fbbdb2cb9ae859b0e224d4e3bf6e30d3a599c97eb6df12"
+    },
+    "post/abel/index.th.md": {
+      "source": "post/abel/index.md",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "12ca1e35a48d0c74347319473abc01dd4715e987ba0b84c9450a434bc53dcf96",
+      "translationHash": "2b79cc95886552c7e9485d3454334c5f7c3d8ddbda0ee33b318f7cb6a88d315f",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/abel-th.json",
+      "evidenceHash": "385091bc23e09c7c2fe3c9d8d057a9acc9518dd4db810cec8e9c127b7a43ade6"
     }
   },
   "updatedAt": "2026-12-22"
