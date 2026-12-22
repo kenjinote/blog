@@ -25041,14 +25041,13 @@
     },
     "post/ai-shogi/index.ko.md": {
       "source": "post/ai-shogi/index.md",
-      "reviewedAt": "2026-11-28",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
-      "sourceHash": "5185c8b5fe4010d796c58434663598b86de1ace2d70075accf8e076b9dc364e3",
-      "translationHash": "3c63705dbd2a6929736568f6ac38e5e666de199e66f6c3217d4cbb982553c590",
+      "sourceHash": "2b6160db6683879d18ba61cb9ec7fcd9e6385610c49c28429870fb4cb720296d",
+      "translationHash": "9dc5b76f02c62c9f53850e451a81da3dca0580ca0d1d90b99c43b636fc5bade0",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/ai-shogi.json",
-      "evidenceHash": "bb21f972928f504f9e514fc7876b7826d9897620ece7b0e782e1312a426c4bac",
-      "scopeIncomplete": true
+      "evidenceHash": "efc524271683ba3fd977ff6a559784a1cc43c926392ae06be5e1aaf242558abd"
     },
     "post/ai-shogi/index.pt.md": {
       "source": "post/ai-shogi/index.md",
