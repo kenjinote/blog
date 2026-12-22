@@ -74,7 +74,7 @@ Jika beberapa utas mengakses alamat berbeda pada bank yang sama, akses akan dise
 
 ## Bab 4: Pipeline Operasi Perkalian-Penjumlahan Tensor Core
 
-Perangkat keras revolusioner yang pertama kali diperkenalkan pada arsitektur Volta dan kemudian secara dramatis meningkatkan performa GPU adalah **Tensor Core**. Perkembangan eksplosif dalam AI dan deep learning tidak akan mungkin terjadi tanpa Tensor Core.
+NVIDIA memperkenalkan Tensor Core bersama arsitektur Volta untuk mempercepat operasi perkalian matriks yang didukung. Generasi GPU berikutnya memperluas tipe data dan operasi yang didukung. Tensor Core digunakan pada banyak beban kerja AI dan deep learning, tetapi tidak semua beban kerja menggunakannya. Lihat [NVIDIA Turing Tuning Guide](https://docs.nvidia.com/cuda/turing-tuning-guide/).
 
 ### 4.1 Implementasi Perangkat Keras dari Matrix Multiply-Accumulate (MMA)
 Perkalian matriks (GEMM) merupakan komponen umum dalam beban kerja jaringan saraf, termasuk operasi pada matriks bobot dan aktivasi. Operasi matrix multiply-accumulate dapat ditulis sebagai $D = A \times B + C$, dengan dimensi A dan B yang kompatibel, C sebagai matriks akumulator, dan D sebagai hasilnya.
@@ -236,7 +236,7 @@ Jika beberapa utas mengakses alamat berbeda pada bank yang sama, akses akan dise
 
 ## Suplemen Tambahan Bab 4: Pipeline Operasi Perkalian-Penjumlahan Tensor Core
 
-Perangkat keras revolusioner yang pertama kali diperkenalkan pada arsitektur Volta dan kemudian secara dramatis meningkatkan performa prosesor komputasi grafis adalah **Tensor Core**. Perkembangan eksplosif dalam AI dan deep learning tidak akan mungkin terjadi tanpa Tensor Core.
+NVIDIA memperkenalkan Tensor Core bersama arsitektur Volta untuk mempercepat operasi perkalian matriks yang didukung. Generasi GPU berikutnya memperluas tipe data dan operasi yang didukung. Tensor Core digunakan pada banyak beban kerja AI dan deep learning, tetapi tidak semua beban kerja menggunakannya. Lihat [NVIDIA Turing Tuning Guide](https://docs.nvidia.com/cuda/turing-tuning-guide/).
 
 ### 4.1 Implementasi Perangkat Keras dari Matrix Multiply-Accumulate (MMA)
 Perkalian matriks (GEMM) merupakan komponen umum dalam beban kerja jaringan saraf, termasuk operasi pada matriks bobot dan aktivasi. Operasi matrix multiply-accumulate dapat ditulis sebagai $D = A \times B + C$, dengan dimensi A dan B yang kompatibel, C sebagai matriks akumulator, dan D sebagai hasilnya.

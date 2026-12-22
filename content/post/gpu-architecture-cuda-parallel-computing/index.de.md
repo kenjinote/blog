@@ -74,7 +74,7 @@ Wenn mehrere Threads auf verschiedene Adressen derselben Bank zugreifen, werden 
 
 ## Kapitel 4: Die Multiply-Accumulate-Pipeline des Tensor-Cores
 
-Die revolutionäre Hardware, die zuerst mit der Volta-Architektur eingeführt wurde und die GPU-Leistung seitdem dramatisch gesteigert hat, ist der **Tensor-Core**. Die explosive Entwicklung der KI und des Deep Learning wäre ohne Tensor-Cores undenkbar.
+NVIDIA führte Tensor Cores mit der Volta-Architektur ein, um unterstützte Matrixmultiplikationen zu beschleunigen. Spätere GPU-Generationen erweiterten die unterstützten Datentypen und Operationen. Tensor Cores werden in vielen KI- und Deep-Learning-Workloads eingesetzt, aber nicht jeder Workload verwendet sie. Siehe den [NVIDIA Turing Tuning Guide](https://docs.nvidia.com/cuda/turing-tuning-guide/).
 
 ### 4.1 Hardware-Implementierung von Matrix-Multiply-Accumulate (MMA)
 Matrixmultiplikation (GEMM) ist ein häufiger Baustein in neuronalen Netzen, etwa bei Operationen mit Gewichts- und Aktivierungsmatrizen. Eine Matrix-Multiply-Accumulate-Operation lässt sich als $D = A \times B + C$ schreiben: A und B haben kompatible Dimensionen, C ist die Akkumulatormatrix und D das Ergebnis.
@@ -236,7 +236,7 @@ Wenn mehrere Threads auf verschiedene Adressen derselben Bank zugreifen, werden 
 
 ## Ergänzung zu Kapitel 4: Die Multiply-Accumulate-Pipeline des Tensor-Cores
 
-Die revolutionäre Hardware, die zuerst mit der Volta-Architektur eingeführt wurde und die Leistung von Grafikprozessoren seitdem dramatisch gesteigert hat, ist der **Tensor-Core**. Die explosive Entwicklung der KI und des Deep Learning wäre ohne Tensor-Cores undenkbar.
+NVIDIA führte Tensor Cores mit der Volta-Architektur ein, um unterstützte Matrixmultiplikationen zu beschleunigen. Spätere GPU-Generationen erweiterten die unterstützten Datentypen und Operationen. Tensor Cores werden in vielen KI- und Deep-Learning-Workloads eingesetzt, aber nicht jeder Workload verwendet sie. Siehe den [NVIDIA Turing Tuning Guide](https://docs.nvidia.com/cuda/turing-tuning-guide/).
 
 ### 4.1 Hardware-Implementierung von Matrix-Multiply-Accumulate (MMA)
 Matrixmultiplikation (GEMM) ist ein häufiger Baustein in neuronalen Netzen, etwa bei Operationen mit Gewichts- und Aktivierungsmatrizen. Eine Matrix-Multiply-Accumulate-Operation lässt sich als $D = A \times B + C$ schreiben: A und B haben kompatible Dimensionen, C ist die Akkumulatormatrix und D das Ergebnis.

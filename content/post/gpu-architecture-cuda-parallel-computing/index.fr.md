@@ -74,7 +74,7 @@ Lorsque plusieurs threads accèdent à des adresses différentes d’une même b
 
 ## Chapitre 4 : Le pipeline d'opérations de multiplication et d'accumulation (MAC) des Tensor Cores
 
-Introduits pour la première fois avec l'architecture Volta, les **Tensor Cores** sont le matériel révolutionnaire qui a considérablement boosté les performances des GPU par la suite. Le développement explosif de l'IA et du deep learning ne peut être raconté sans mentionner les Tensor Cores.
+NVIDIA a introduit les Tensor Cores avec l’architecture Volta pour accélérer les multiplications de matrices prises en charge. Les générations de GPU suivantes ont élargi les types de données et les opérations pris en charge. Les Tensor Cores sont utilisés dans de nombreux workloads d’IA et d’apprentissage profond, mais tous ne les utilisent pas. Voir le [guide de réglage NVIDIA Turing](https://docs.nvidia.com/cuda/turing-tuning-guide/).
 
 ### 4.1 Implémentation matérielle de la multiplication matricielle (MMA)
 La multiplication de matrices (GEMM) est une opération courante dans les réseaux neuronaux, notamment avec des matrices de poids et d’activations. Un produit matrice avec accumulation peut s’écrire $D = A \times B + C$, où A et B ont des dimensions compatibles, C est la matrice d’accumulation et D le résultat.
@@ -236,7 +236,7 @@ Lorsque plusieurs threads accèdent à des adresses différentes d’une même b
 
 ## Supplément du Chapitre 4 : Le pipeline d'opérations de multiplication et d'accumulation (MAC) des Tensor Cores
 
-Introduits pour la première fois avec l'architecture Volta, les **Tensor Cores** sont le matériel révolutionnaire qui a considérablement boosté les performances des processeurs de calcul graphiques par la suite. Le développement explosif de l'IA et du deep learning ne peut être raconté sans mentionner les Tensor Cores.
+NVIDIA a introduit les Tensor Cores avec l’architecture Volta pour accélérer les multiplications de matrices prises en charge. Les générations de GPU suivantes ont élargi les types de données et les opérations pris en charge. Les Tensor Cores sont utilisés dans de nombreux workloads d’IA et d’apprentissage profond, mais tous ne les utilisent pas. Voir le [guide de réglage NVIDIA Turing](https://docs.nvidia.com/cuda/turing-tuning-guide/).
 
 ### 4.1 Implémentation matérielle de la multiplication matricielle (MMA)
 La multiplication de matrices (GEMM) est une opération courante dans les réseaux neuronaux, notamment avec des matrices de poids et d’activations. Un produit matrice avec accumulation peut s’écrire $D = A \times B + C$, où A et B ont des dimensions compatibles, C est la matrice d’accumulation et D le résultat.

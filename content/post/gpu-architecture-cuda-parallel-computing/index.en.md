@@ -74,7 +74,7 @@ When multiple threads access different addresses in the same bank, the accesses 
 
 ## Chapter 4: The Multiply-Accumulate Pipeline of the Tensor Core
 
-First introduced in the Volta architecture, the revolutionary hardware that dramatically boosted GPU performance thereafter is the **Tensor Core**. The explosive development of AI and deep learning cannot be discussed without tensor cores.
+NVIDIA introduced Tensor Cores with Volta to accelerate supported matrix multiply operations. Later GPU architectures expanded the supported data types and operations. Tensor Cores are used in many AI and deep-learning workloads, but a workload does not necessarily use them. See the [NVIDIA Turing Tuning Guide](https://docs.nvidia.com/cuda/turing-tuning-guide/).
 
 ### 4.1 Hardware Implementation of Matrix Multiply-Accumulate (MMA)
 Matrix multiplication (GEMM) is a common building block in neural-network workloads, including operations on weight and activation matrices. A matrix multiply-accumulate can be written as $D = A \times B + C$, where A and B have compatible dimensions, C is the accumulator matrix, and D is the result.
@@ -235,7 +235,7 @@ When multiple threads access different addresses in the same bank, the accesses 
 
 ## Supplement Chapter 4: The Multiply-Accumulate Pipeline of the Tensor Core
 
-First introduced in the Volta architecture, the revolutionary hardware that dramatically boosted graphics processing unit performance thereafter is the **Tensor Core**. The explosive development of AI and deep learning cannot be discussed without tensor cores.
+NVIDIA introduced Tensor Cores with Volta to accelerate supported matrix multiply operations. Later GPU architectures expanded the supported data types and operations. Tensor Cores are used in many AI and deep-learning workloads, but a workload does not necessarily use them. See the [NVIDIA Turing Tuning Guide](https://docs.nvidia.com/cuda/turing-tuning-guide/).
 
 ### 4.1 Hardware Implementation of Matrix Multiply-Accumulate (MMA)
 Matrix multiplication (GEMM) is a common building block in neural-network workloads, including operations on weight and activation matrices. A matrix multiply-accumulate can be written as $D = A \times B + C$, where A and B have compatible dimensions, C is the accumulator matrix, and D is the result.

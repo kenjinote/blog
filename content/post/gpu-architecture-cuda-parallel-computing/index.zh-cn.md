@@ -74,7 +74,7 @@ warp的执行上下文（包括程序计数器和寄存器）在其生命周期�
 
 ## 第4章：Tensor Core的乘加运算流水线
 
-在Volta架构中首次引入，并极大提升了后续GPU性能的革命性硬件就是**Tensor Core（张量核心）**。AI和深度学习的爆发式发展，离不开Tensor Core。
+NVIDIA 在 Volta 架构中引入了 Tensor Core，用于加速受支持的矩阵乘法。后续 GPU 世代扩展了支持的数据类型和运算。许多 AI 和深度学习工作负载会使用 Tensor Core，但并非所有任务都会用到它。参见 [NVIDIA Turing Tuning Guide](https://docs.nvidia.com/cuda/turing-tuning-guide/)。
 
 ### 4.1 矩阵乘加运算（MMA）的硬件实现
 矩阵乘法（GEMM）是神经网络工作负载中的常见计算构件，包括对权重矩阵和激活矩阵进行的运算。矩阵乘加运算可写为 $D = A \times B + C$，其中 A 和 B 的维度相容，C 是累加矩阵，D 是结果矩阵。
@@ -236,7 +236,7 @@ warp的执行上下文（包括程序计数器和寄存器）在其生命周期�
 
 ## 补充第4章的说明：Tensor Core的乘加运算流水线
 
-在Volta架构中首次引入，并极大提升了后续图形运算处理器性能的革命性硬件就是**Tensor Core（张量核心）**。AI和深度学习的爆发式发展，离不开Tensor Core。
+NVIDIA 在 Volta 架构中引入了 Tensor Core，用于加速受支持的矩阵乘法。后续 GPU 世代扩展了支持的数据类型和运算。许多 AI 和深度学习工作负载会使用 Tensor Core，但并非所有任务都会用到它。参见 [NVIDIA Turing Tuning Guide](https://docs.nvidia.com/cuda/turing-tuning-guide/)。
 
 ### 4.1 矩阵乘加运算（MMA）的硬件实现
 矩阵乘法（GEMM）是神经网络工作负载中的常见计算构件，包括对权重矩阵和激活矩阵进行的运算。矩阵乘加运算可写为 $D = A \times B + C$，其中 A 和 B 的维度相容，C 是累加矩阵，D 是结果矩阵。

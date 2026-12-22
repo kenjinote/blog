@@ -74,7 +74,7 @@ Shared memory, thread block (और समर्थित कॉन्फ़ि�
 
 ## अध्याय 4: टेंसर कोर (Tensor Core) पाइपलाइन की गणना करें
 
-Volta आर्किटेक्चर में पहली बार पेश किया गया, **टेंसर कोर (Tensor Core)** क्रांतिकारी हार्डवेयर है जिसने बाद के GPU के प्रदर्शन को काफी बढ़ा दिया। AI और डीप लर्निंग के विस्फोटक विकास की टेंसर कोर के बिना कल्पना नहीं की जा सकती।
+NVIDIA ने Volta architecture के साथ Tensor Cores शुरू किए, ताकि समर्थित matrix multiplication तेज़ हो सके। बाद की GPU पीढ़ियों में समर्थित data types और operations बढ़े। Tensor Cores कई AI और deep-learning workloads में उपयोग होते हैं, लेकिन हर workload उनका उपयोग नहीं करता। [NVIDIA Turing Tuning Guide](https://docs.nvidia.com/cuda/turing-tuning-guide/) देखें।
 
 ### 4.1 मैट्रिक्स गुणा-संचय (MMA) का हार्डवेयर कार्यान्वयन
 Matrix multiplication (GEMM), neural-network workloads का एक सामान्य building block है; इसमें weight और activation matrices पर होने वाली operations शामिल हैं। Matrix multiply-accumulate को $D = A \times B + C$ लिखा जा सकता है, जहाँ A और B के dimensions compatible हैं, C accumulator matrix है और D परिणाम है।
@@ -236,7 +236,7 @@ Shared memory, thread block (और समर्थित कॉन्फ़ि�
 
 ## पूरक अध्याय 4 का परिशिष्ट: टेंसर कोर (Tensor Core) पाइपलाइन की गणना करें
 
-Volta आर्किटेक्चर में पहली बार पेश किया गया, **टेंसर कोर (Tensor Core)** क्रांतिकारी हार्डवेयर है जिसने बाद के ग्राफिक्स कंप्यूटिंग प्रोसेसर के प्रदर्शन को काफी बढ़ा दिया। AI और डीप लर्निंग के विस्फोटक विकास की टेंसर कोर के बिना कल्पना नहीं की जा सकती।
+NVIDIA ने Volta architecture के साथ Tensor Cores शुरू किए, ताकि समर्थित matrix multiplication तेज़ हो सके। बाद की GPU पीढ़ियों में समर्थित data types और operations बढ़े। Tensor Cores कई AI और deep-learning workloads में उपयोग होते हैं, लेकिन हर workload उनका उपयोग नहीं करता। [NVIDIA Turing Tuning Guide](https://docs.nvidia.com/cuda/turing-tuning-guide/) देखें।
 
 ### 4.1 मैट्रिक्स गुणा-संचय (MMA) का हार्डवेयर कार्यान्वयन
 Matrix multiplication (GEMM), neural-network workloads का एक सामान्य building block है; इसमें weight और activation matrices पर होने वाली operations शामिल हैं। Matrix multiply-accumulate को $D = A \times B + C$ लिखा जा सकता है, जहाँ A और B के dimensions compatible हैं, C accumulator matrix है और D परिणाम है।

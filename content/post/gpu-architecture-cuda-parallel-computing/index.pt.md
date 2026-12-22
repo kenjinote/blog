@@ -74,7 +74,7 @@ Quando várias threads acessam endereços diferentes do mesmo banco, os acessos 
 
 ## Capítulo 4: O Pipeline de Operação Multiplicar e Somar dos Tensor Cores
 
-Introduzido pela primeira vez na arquitetura Volta e responsável por elevar dramaticamente o desempenho das GPUs seguintes, o hardware revolucionário é o **Tensor Core**. A explosiva evolução da IA e do aprendizado profundo é impensável sem a presença dele.
+A NVIDIA introduziu os Tensor Cores com a arquitetura Volta para acelerar operações de multiplicação de matrizes compatíveis. Gerações posteriores de GPUs ampliaram os tipos de dados e as operações suportados. Tensor Cores são usados em muitas cargas de trabalho de IA e deep learning, mas nem toda carga de trabalho os utiliza. Consulte o [NVIDIA Turing Tuning Guide](https://docs.nvidia.com/cuda/turing-tuning-guide/).
 
 ### 4.1 A Implementação em Hardware da Multiplicação e Soma de Matrizes (MMA)
 A multiplicação de matrizes (GEMM) é um componente comum em cargas de trabalho de redes neurais, incluindo operações sobre matrizes de pesos e ativações. Uma operação de multiplicação e acumulação de matrizes pode ser escrita como $D = A \times B + C$, em que A e B têm dimensões compatíveis, C é a matriz acumuladora e D é o resultado.
@@ -234,7 +234,7 @@ Quando várias threads acessam endereços diferentes do mesmo banco, os acessos 
 
 ## Apêndice Complementar ao Capítulo 4: O Pipeline de Operação Multiplicar e Somar dos Tensor Cores
 
-Introduzido pela primeira vez na arquitetura Volta e responsável por elevar dramaticamente o desempenho posterior dos processadores de computação gráfica, o hardware revolucionário é o **Tensor Core**. A explosiva evolução da IA e do aprendizado profundo é impensável sem a presença dele.
+A NVIDIA introduziu os Tensor Cores com a arquitetura Volta para acelerar operações de multiplicação de matrizes compatíveis. Gerações posteriores de GPUs ampliaram os tipos de dados e as operações suportados. Tensor Cores são usados em muitas cargas de trabalho de IA e deep learning, mas nem toda carga de trabalho os utiliza. Consulte o [NVIDIA Turing Tuning Guide](https://docs.nvidia.com/cuda/turing-tuning-guide/).
 
 ### 4.1 A Implementação em Hardware da Multiplicação e Soma de Matrizes (MMA)
 A multiplicação de matrizes (GEMM) é um componente comum em cargas de trabalho de redes neurais, incluindo operações sobre matrizes de pesos e ativações. Uma operação de multiplicação e acumulação de matrizes pode ser escrita como $D = A \times B + C$, em que A e B têm dimensões compatíveis, C é a matriz acumuladora e D é o resultado.
