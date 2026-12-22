@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/graphrag-knowledge-graph-integration/index.id.md": {
+      "source": "post/graphrag-knowledge-graph-integration/index.md",
+      "sourceHash": "edfae44cc9e6142ebf6e994ec655c26657c0ac85c81c8e820b56eac922f29561",
+      "translationHash": "7f1a7dd31eb65d0d5e5924e1af216e3913766bde53fd0207cec2dc389f94b877",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all sections and the conclusion in the full Indonesian edition with the Japanese source. Corrected absolute claims about global vector search, context loss, graph benefits, answer quality, and adoption."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked RAG, pencarian vektor, top-k, knowledge graph, node/edge, entity resolution, ringkasan komunitas, pencarian lokal/global, indeks grafik, skema, pencarian hibrida, and database terminology throughout."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The complete article contains no mathematical formulas or derivations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams and labels with the Japanese source; structure and meaning align. There are no executable code examples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked that the Indonesian edition links to Microsoft Global Search, the GraphRAG overview, and the original Microsoft Research paper, with each supporting its nearby claim."
+        }
+      },
+      "summary": "Completed an AI comparison of the full Indonesian edition against the Japanese source, including all prose, terminology, diagrams and links. Corrected unsupported guarantees and recorded exact revisions.",
+      "limitations": [
+        "AI review may miss Indonesian stylistic or regional usage issues; native-speaker review has not been performed.",
+        "The deployed page and rendered layout have not been checked."
+      ]
+    }
+  }
+}
