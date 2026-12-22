@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/adhesion-science-molecular-bonding-epoxy-structural-mechanics/index.th.md": {
+      "reviewKind": "ai",
+      "reviewer": "Codex (AI)",
+      "reviewedAt": "2026-12-22",
+      "source": "post/adhesion-science-molecular-bonding-epoxy-structural-mechanics/index.ja.md",
+      "sourceHash": "e5ce53c74d06f9a3a727b21d6ddbdf8b8eaf280c39d0c77ab2bbb20a7e61dd27",
+      "translationHash": "f8b9346fecb81e5f3f4a94e44acf7e020bb9be2a1c2050f8572ed25682f2c888",
+      "summary": "Created the previously missing Thai edition and compared all 28 headings and prose sections with the Japanese source. Preserved all six Mermaid diagrams and two ASCII schematics, all three display equations and their mathematical symbols, and all six reference links. Translated the explanatory annotation inside the Dahlquist equation while retaining its symbols, threshold, frequency, and units.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full article across all nine major sections and 28 headings. Preserved the five adhesion mechanism overview and four detailed mechanisms, wetting and surface treatment, cyanoacrylate/epoxy/anaerobic curing, PSA and Dahlquist qualifications, adhesive/cohesive failure distinction, shear-lag and peel stress, aircraft joining caveats, gecko/mussel mechanisms, NDI/self-healing limitations, and conclusion."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Thai terminology for mechanical interlocking, physical adsorption, van der Waals forces, hydrogen bonding, silane coupling, diffusion, wetting, surface free energy, contact angle, epoxy curing, PSA viscoelasticity, cohesive/adhesive failure, shear-lag, peel stress, CFRP, NDI, and self-healing. Kept standard acronyms and chemical names."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked all three display equations: Young’s equation, spreading coefficient, and Dahlquist criterion. Symbols, inequalities, numeric threshold, and units are preserved; the parenthetical explanatory phrase in the Dahlquist display is translated into Thai. Checked inline chemical formulas, bond energies, material symbols, and units against source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Translated labels in all six Mermaid diagrams and both plain-text ASCII schematics. Preserved all graph structures, diagram identifiers, arrows, and schematic layout; there are no executable code examples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all six Markdown link destinations: FAA AC 20-107B, Boeing 787 design, FAA AC 43-214A, and the three cited adhesive inspection/self-healing papers. All URLs are preserved."
+        }
+      },
+      "limitations": [
+        "This was an AI review; no native Thai editor or specialist in adhesion science or aerospace structures has signed off.",
+        "The work checked translation fidelity against the Japanese source; it is not an independent fact audit of every technical claim or cited paper.",
+        "No Hugo-rendered page, accessibility review, or deployed-page check was performed."
+      ]
+    }
+  }
+}

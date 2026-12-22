@@ -96097,6 +96097,16 @@
       "reviewKind": "ai",
       "evidence": "docs/translation-review/acoustic-levitation-th.json",
       "evidenceHash": "482ddf4db0d407ca69fc2d3b7e1e4b11ff53aa189e4e31f20f18365533cddab7"
+    },
+    "post/adhesion-science-molecular-bonding-epoxy-structural-mechanics/index.th.md": {
+      "source": "post/adhesion-science-molecular-bonding-epoxy-structural-mechanics/index.ja.md",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "e5ce53c74d06f9a3a727b21d6ddbdf8b8eaf280c39d0c77ab2bbb20a7e61dd27",
+      "translationHash": "f8b9346fecb81e5f3f4a94e44acf7e020bb9be2a1c2050f8572ed25682f2c888",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/adhesion-science-th.json",
+      "evidenceHash": "b0861fe97920722a4ef2a8c645e6cd0384577743683fdaf3ccd3a56f44a43632"
     }
   },
   "updatedAt": "2026-12-22"
