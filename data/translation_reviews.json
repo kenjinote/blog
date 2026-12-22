@@ -95917,6 +95917,16 @@
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/gravitational-wave-astronomy-laser-interferometry/review.pt.json",
       "evidenceHash": "c6316c7e10acb5f5e0744777a2ebabe16baf6558466ea5525a2f1d0aa9ba2dc2"
+    },
+    "post/agatha-christie-detective-fiction-misdirection-narrative-art/index.th.md": {
+      "source": "post/agatha-christie-detective-fiction-misdirection-narrative-art/index.ja.md",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "6ad630ea385548fb45abe2e4a9b4c9add6ecb9cfd723677ca08d84a585a9e05a",
+      "translationHash": "1836bae3d7113429cea2db3257966dabf1376f02664275e90d6ce79a8d3709d8",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/agatha-christie-detective-fiction-misdirection-narrative-art/review.th.json",
+      "evidenceHash": "30882f802e05b11aa36b6948a28b773ba53fce91e19b3e7557ab87e876da65f6"
     }
   },
   "updatedAt": "2026-12-22"

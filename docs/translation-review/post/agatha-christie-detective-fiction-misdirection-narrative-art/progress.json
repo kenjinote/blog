@@ -1,8 +1,8 @@
 {
   "version": 1,
   "article": "post/agatha-christie-detective-fiction-misdirection-narrative-art",
-  "status": "partial_ai_revalidation_after_source_revision",
-  "updatedAt": "2026-12-19",
+  "status": "partial_ai_revalidation_all_available_editions",
+  "updatedAt": "2026-12-22",
   "source": "index.ja.md",
   "sourceHash": "6ad630ea385548fb45abe2e4a9b4c9add6ecb9cfd723677ca08d84a585a9e05a",
   "reviewer": "Codex (AI)",
@@ -17,13 +17,14 @@
     "ko",
     "pt",
     "ru",
+    "th",
     "zh-cn",
     "zh-tw"
   ],
   "pendingLocales": [],
-  "completedScope": "Revalidated all twelve existing translated editions (Arabic, German, English, Spanish, French, Hindi, Indonesian, Korean, Portuguese, Russian, Simplified Chinese, and Traditional Chinese) against the current Japanese source. Compared all sections, six diagrams, terminology, plot summaries, shared external links, and historical/medical claims; clarified the 1971 poisoning-investigation wording across translations.",
+  "completedScope": "Revalidated the twelve existing translated editions and completed a full AI review of the Thai edition against the current Japanese source. Compared section coverage, all six Mermaid diagrams, terminology, plot summaries, shared links, and selected historical/medical claims; restored the Thai introduction link and clarified the historical certificate wording.",
   "remainingScope": [
     "Independent native-speaker and Christie-studies editorial review is not recorded.",
-    "The local rendered article and public page have not been reviewed; publication remains pending."
+    "The local rendered article and public page have not been reviewed; publication and post-publication verification remain pending."
   ]
 }

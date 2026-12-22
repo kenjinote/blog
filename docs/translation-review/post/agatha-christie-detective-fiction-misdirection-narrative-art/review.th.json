@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/agatha-christie-detective-fiction-misdirection-narrative-art/index.th.md": {
+      "source": "post/agatha-christie-detective-fiction-misdirection-narrative-art/index.ja.md",
+      "sourceHash": "6ad630ea385548fb45abe2e4a9b4c9add6ecb9cfd723677ca08d84a585a9e05a",
+      "translationHash": "1836bae3d7113429cea2db3257966dabf1376f02664275e90d6ce79a8d3709d8",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Thai edition with the Japanese source, including front matter, introduction, all seven numbered sections, conclusion, and bibliography. Confirmed the four novel summaries, three thallium cases, qualifications, and analytical caveats. Restored the omitted Agatha Christie Limited link and removed an unsupported legal qualifier from the certificate description."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Thai wording for detective fiction, narrative misdirection, confirmation bias, inattentional blindness, fair play, narrator, focalization, Poirot and Miss Marple, the Assistant to an Apothecary Certificate, and thallium."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article body has no equations, calculations, or mathematical derivations; the front matter math flag does not correspond to mathematical content."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all six Mermaid diagrams with the Japanese source, including node labels and relationships. There are no executable code examples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all six source link destinations with the Thai edition. Restored the missing Agatha Christie Limited link; the other five bibliography links are retained with matching destinations."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the Thai translation against the Japanese article. Corrected the missing official company link and an over-specific credential description, checked the complete prose and six diagrams, and spot-checked the principal historical and thallium claims against cited sources.",
+      "limitations": [
+        "Reviewer was Codex (AI); no independent native Thai editor or Christie-studies specialist has signed off.",
+        "This was a translation-fidelity review with selected source checks, not an exhaustive fact-check of every claim or a line-by-line collation against the Christie novels.",
+        "No rendered browser, accessibility, full-site build, or deployed-page review was performed."
+      ],
+      "sources": [
+        {
+          "title": "Agatha Christie Limited, About Agatha Christie",
+          "url": "https://www.agathachristielimited.com/about",
+          "note": "Supports the more-than-two-billion published books and more-than-100-languages statements."
+        },
+        {
+          "title": "Agatha Christie official site, The Pale Horse",
+          "url": "https://www.agathachristie.com/stories/the-pale-horse",
+          "note": "Supports the 1971 Bovingdon case and the 1975 and 1977 cases described in the article."
+        },
+        {
+          "title": "National WWI Museum and Memorial, A Mysterious Museum Affair",
+          "url": "https://www.theworldwar.org/learn/about-wwi/mysterious-museum-affair",
+          "note": "Supports the 1917 Assistant to an Apothecary Certificate and the pharmacy duties."
+        },
+        {
+          "title": "ATSDR, Thallium ToxFAQs",
+          "url": "https://wwwn.cdc.gov/tsp/ToxFAQs/ToxFAQsDetails.aspx?faqid=308&toxid=49",
+          "note": "Supports hair loss as one observed symptom of thallium poisoning."
+        }
+      ]
+    }
+  }
+}
