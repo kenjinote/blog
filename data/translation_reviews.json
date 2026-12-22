@@ -25071,25 +25071,23 @@
     },
     "post/ai-shogi/index.zh-cn.md": {
       "source": "post/ai-shogi/index.md",
-      "reviewedAt": "2026-11-28",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
-      "sourceHash": "5185c8b5fe4010d796c58434663598b86de1ace2d70075accf8e076b9dc364e3",
-      "translationHash": "9111448f41b108fb9a82133d29c7fa4e429b0b2bbf792d558b6be4a5c1d8339e",
+      "sourceHash": "2b6160db6683879d18ba61cb9ec7fcd9e6385610c49c28429870fb4cb720296d",
+      "translationHash": "df289c6cb317fbb02b73a6707173499b14eb73adf836671e40cef77aa388dbae",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/ai-shogi.json",
-      "evidenceHash": "c402a98551cc2f258bb6febf4319577c01d29cec88745a1bf0c30fba664bd429",
-      "scopeIncomplete": true
+      "evidenceHash": "8e724726b8da5eb1fe6d61424ad8528de7e1322027d5658db76bf56498c6560e"
     },
     "post/ai-shogi/index.zh-tw.md": {
       "source": "post/ai-shogi/index.md",
-      "reviewedAt": "2026-11-28",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
-      "sourceHash": "5185c8b5fe4010d796c58434663598b86de1ace2d70075accf8e076b9dc364e3",
-      "translationHash": "58def30399d2506dbf5d2a5de06bf48d20d0634e70694283dd17c6ada9b1428c",
+      "sourceHash": "2b6160db6683879d18ba61cb9ec7fcd9e6385610c49c28429870fb4cb720296d",
+      "translationHash": "ee6a27e4261cde9de9819d9be2a78cf34bdf88221869e3eb8a1b5df0549f9c7a",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/ai-shogi.json",
-      "evidenceHash": "4d6a6dbf1af3a0c987ff6e679d71989cedd9ba8538638cb96333a02453ecf10f",
-      "scopeIncomplete": true
+      "evidenceHash": "5e1b2be336944332d447cd5aec81729338648fd8383834cd8a326637e2217bc7"
     },
     "post/akrasia-weakness-of-will-socrates-aristotle-davidson-practical-rationality/index.en.md": {
       "source": "post/akrasia-weakness-of-will-socrates-aristotle-davidson-practical-rationality/index.ja.md",
