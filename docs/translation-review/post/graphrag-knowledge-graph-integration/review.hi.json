@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/graphrag-knowledge-graph-integration/index.hi.md": {
+      "source": "post/graphrag-knowledge-graph-integration/index.md",
+      "sourceHash": "edfae44cc9e6142ebf6e994ec655c26657c0ac85c81c8e820b56eac922f29561",
+      "translationHash": "459cff7c169699f22c78d98cca0857aafd6e3f00f3ac9da01babbd7c66879325",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared every section and conclusion in the complete Hindi edition against the Japanese source. Corrected overclaims about global vector search, context loss, graph benefits, answer quality, and adoption, and repaired the introductory wording."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked RAG, vector search, top-k, knowledge graph, nodes and edges, entity resolution, community summaries, local/global search, graph index, schema, hybrid search, and database terms throughout."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The complete article contains no mathematical formulas or derivations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams and labels with the Japanese source; translated the first diagram labels and checked structure and meaning. There are no executable code examples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked that the Hindi edition links to Microsoft Global Search, the GraphRAG overview, and the original Microsoft Research paper, and that each supports the nearby claim."
+        }
+      },
+      "summary": "Completed an AI comparison of the full Hindi edition against the Japanese source, including all prose, terminology, diagrams and links. Corrected unsupported guarantees and recorded the exact revisions.",
+      "limitations": [
+        "AI review may miss Hindi language-specific style issues; native-speaker review has not been performed.",
+        "The deployed page and rendered layout have not been checked."
+      ]
+    }
+  }
+}
