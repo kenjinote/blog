@@ -95589,6 +95589,138 @@
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/web-security-basics-cors-csp/review.json",
       "evidenceHash": "07c3f85ad48878347265dd8bf41e70238cc6afa53656e4039c3b8ec5597dd835"
+    },
+    "post/web-application-vulnerability-owasp-top-10/index.en.md": {
+      "source": "post/web-application-vulnerability-owasp-top-10/index.md",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "5f79f9af255ce93445e8ae7d07e95045512e8f977bfef90c3f9393f45a9cf998",
+      "translationHash": "57cebbef635ef80b26f3214c1d7325d260764e09e8b4c55ca1e3398732616033",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/web-application-vulnerability-owasp-top-10/progress.json",
+      "evidenceHash": "0acb7c24a04146879902444d830b4e2d8e9636a9fce1c4be3246c5970b3edaad",
+      "scopeIncomplete": true
+    },
+    "post/web-application-vulnerability-owasp-top-10/index.zh-cn.md": {
+      "source": "post/web-application-vulnerability-owasp-top-10/index.md",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "5f79f9af255ce93445e8ae7d07e95045512e8f977bfef90c3f9393f45a9cf998",
+      "translationHash": "bd74e80bb7660be5649aa2cc6c78cd4230888bbb15ec72e9f1f81ddc960211d5",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/web-application-vulnerability-owasp-top-10/progress.json",
+      "evidenceHash": "495429d8262346748372e869ab5aa8c7acbb2ff58b1bbd2a68e1e06e12c92f04",
+      "scopeIncomplete": true
+    },
+    "post/web-application-vulnerability-owasp-top-10/index.es.md": {
+      "source": "post/web-application-vulnerability-owasp-top-10/index.md",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "5f79f9af255ce93445e8ae7d07e95045512e8f977bfef90c3f9393f45a9cf998",
+      "translationHash": "8e50ca9105a6004a1430c91583477d9d711cecbe9308e46cdf17cb454665aa7a",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/web-application-vulnerability-owasp-top-10/progress.json",
+      "evidenceHash": "a4ff69e284bf1094840568c5542e935ff974b6eae9b5d0cbcf310f6803bc9f9f",
+      "scopeIncomplete": true
+    },
+    "post/web-application-vulnerability-owasp-top-10/index.ko.md": {
+      "source": "post/web-application-vulnerability-owasp-top-10/index.md",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "5f79f9af255ce93445e8ae7d07e95045512e8f977bfef90c3f9393f45a9cf998",
+      "translationHash": "80642a185164deb903794cb338c51be3214e0a1614024fda56c406db01ec5795",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/web-application-vulnerability-owasp-top-10/progress.json",
+      "evidenceHash": "e1f7ff68ba078a84ab493fc2d4e6d60686f2584506d44cc6adc9048db77b156f",
+      "scopeIncomplete": true
+    },
+    "post/web-application-vulnerability-owasp-top-10/index.pt.md": {
+      "source": "post/web-application-vulnerability-owasp-top-10/index.md",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "5f79f9af255ce93445e8ae7d07e95045512e8f977bfef90c3f9393f45a9cf998",
+      "translationHash": "2775aec7443cb1095b552c3e6cd2fd677d321b36078e28a16e8f0c1b4a7cee93",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/web-application-vulnerability-owasp-top-10/progress.json",
+      "evidenceHash": "5f7f4e22ef0b7233f66efad95347c39e3a09ed703dbf9eecb1cee50304b87078",
+      "scopeIncomplete": true
+    },
+    "post/web-application-vulnerability-owasp-top-10/index.zh-tw.md": {
+      "source": "post/web-application-vulnerability-owasp-top-10/index.md",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "5f79f9af255ce93445e8ae7d07e95045512e8f977bfef90c3f9393f45a9cf998",
+      "translationHash": "f1a5aab052137e8673479270a6e26b73122c4ae9774ef34af4fbd332ec553789",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/web-application-vulnerability-owasp-top-10/progress.json",
+      "evidenceHash": "d07b7807ccc2ae08100f769f80713ec2930864865f0c0f713a5872da5d4290a0",
+      "scopeIncomplete": true
+    },
+    "post/web-application-vulnerability-owasp-top-10/index.hi.md": {
+      "source": "post/web-application-vulnerability-owasp-top-10/index.md",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "5f79f9af255ce93445e8ae7d07e95045512e8f977bfef90c3f9393f45a9cf998",
+      "translationHash": "6037693e2b03ec000c3a51211c31b7374967b1dbbafb16aec4f5edd8693e6f5d",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/web-application-vulnerability-owasp-top-10/progress.json",
+      "evidenceHash": "700913d6a919c2f2b15d617a14c806ee53e7034be6a845952e67356c37257fa0",
+      "scopeIncomplete": true
+    },
+    "post/web-application-vulnerability-owasp-top-10/index.fr.md": {
+      "source": "post/web-application-vulnerability-owasp-top-10/index.md",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "5f79f9af255ce93445e8ae7d07e95045512e8f977bfef90c3f9393f45a9cf998",
+      "translationHash": "f280c76eccd27ff4b50a9409b3ca05523d5df245da0a51caabb8572175db6793",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/web-application-vulnerability-owasp-top-10/progress.json",
+      "evidenceHash": "84c4db91b7e90383bc2290a643c69b327507f1242ee484001382a98c6622f4c2",
+      "scopeIncomplete": true
+    },
+    "post/web-application-vulnerability-owasp-top-10/index.de.md": {
+      "source": "post/web-application-vulnerability-owasp-top-10/index.md",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "5f79f9af255ce93445e8ae7d07e95045512e8f977bfef90c3f9393f45a9cf998",
+      "translationHash": "91104205a02ca6ad3a21a0194797fd8b3956c6628869e234fc4910d7e3e19f41",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/web-application-vulnerability-owasp-top-10/progress.json",
+      "evidenceHash": "bb7faa85967dd3276b83557ab55601aac1be7826490842514d32dc009dca2322",
+      "scopeIncomplete": true
+    },
+    "post/web-application-vulnerability-owasp-top-10/index.ar.md": {
+      "source": "post/web-application-vulnerability-owasp-top-10/index.md",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "5f79f9af255ce93445e8ae7d07e95045512e8f977bfef90c3f9393f45a9cf998",
+      "translationHash": "52e2ab5b10e65440aab83f43e06d0f687b21978b45dd9e29ba2d29845f756646",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/web-application-vulnerability-owasp-top-10/progress.json",
+      "evidenceHash": "247b4e97db781d8ea130d85f14773d9eff1ae8353620f8175fa1b08e8f7c4e54",
+      "scopeIncomplete": true
+    },
+    "post/web-application-vulnerability-owasp-top-10/index.ru.md": {
+      "source": "post/web-application-vulnerability-owasp-top-10/index.md",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "5f79f9af255ce93445e8ae7d07e95045512e8f977bfef90c3f9393f45a9cf998",
+      "translationHash": "718e3364582ca148aa0f1784caa8e78056d8a371c6e7878230835d6066283279",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/web-application-vulnerability-owasp-top-10/progress.json",
+      "evidenceHash": "747069a868aa57930138d682e3a3a2c9564c01aa6c2c00beeabcc37f01e7aa36",
+      "scopeIncomplete": true
+    },
+    "post/web-application-vulnerability-owasp-top-10/index.id.md": {
+      "source": "post/web-application-vulnerability-owasp-top-10/index.md",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "5f79f9af255ce93445e8ae7d07e95045512e8f977bfef90c3f9393f45a9cf998",
+      "translationHash": "9ac4752b3bb8a89c2abd155e42c5412c4d1083854991df4e12aae12da672594e",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/web-application-vulnerability-owasp-top-10/progress.json",
+      "evidenceHash": "5edad6cf00bda92ffd85cec761f3acef976d2e3e1320a1ab43582bab8be669cb",
+      "scopeIncomplete": true
     }
   },
   "updatedAt": "2026-12-22"
