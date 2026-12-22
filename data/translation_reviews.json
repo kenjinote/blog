@@ -97193,6 +97193,126 @@
       "evidence": "docs/translation-review/post/web3-smart-contract-ethereum-solidity/review.json",
       "evidenceHash": "9bf6abf760314c70dff8fac56a823a37cf19e97ec204d8d4dea3213beacdb241",
       "scopeIncomplete": false
+    },
+    "post/whatsapp-messaging-app-encryption/index.ar.md": {
+      "source": "post/whatsapp-messaging-app-encryption/index.md",
+      "sourceHash": "f201b91238127083828d06eb159689fde83e753558c4ebd6afddb8fb178566bd",
+      "translationHash": "bd514fba31376daa50e73158c443ef021dd82fdacef0df5d428280b1b40d275c",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/whatsapp-messaging-app-encryption/review.json",
+      "evidenceHash": "b723d4f6ee05d48fd3f52ed03de2525b4c6f8b7fb7e59385f3f69184d88fd02d"
+    },
+    "post/whatsapp-messaging-app-encryption/index.de.md": {
+      "source": "post/whatsapp-messaging-app-encryption/index.md",
+      "sourceHash": "f201b91238127083828d06eb159689fde83e753558c4ebd6afddb8fb178566bd",
+      "translationHash": "259f50e13174a8ef3fd536e8ef9b1d4ba8fbdd771d1489664cff86373920735c",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/whatsapp-messaging-app-encryption/review.json",
+      "evidenceHash": "30359d185242375b6c702597ec5e4daa22fa393b45ae411333cb944812083762"
+    },
+    "post/whatsapp-messaging-app-encryption/index.en.md": {
+      "source": "post/whatsapp-messaging-app-encryption/index.md",
+      "sourceHash": "f201b91238127083828d06eb159689fde83e753558c4ebd6afddb8fb178566bd",
+      "translationHash": "fd425c9b3c08563355ca7df6b8e6bb6441ad975dcf91dd542ba8f4ecbc452acc",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/whatsapp-messaging-app-encryption/review.json",
+      "evidenceHash": "3d2a65c57e5414b3b8069a21f22f2d965749dbd657679c7fb4edee4f15f385a8"
+    },
+    "post/whatsapp-messaging-app-encryption/index.es.md": {
+      "source": "post/whatsapp-messaging-app-encryption/index.md",
+      "sourceHash": "f201b91238127083828d06eb159689fde83e753558c4ebd6afddb8fb178566bd",
+      "translationHash": "761521d6bdaa7749002536a968cf4132e7859dc7a03f95aa5574724a76aa2cf6",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/whatsapp-messaging-app-encryption/review.json",
+      "evidenceHash": "56a08550787dd6930c7793c0e8e026f0f1de7cdd50feae1e82991c964ea3cd16"
+    },
+    "post/whatsapp-messaging-app-encryption/index.fr.md": {
+      "source": "post/whatsapp-messaging-app-encryption/index.md",
+      "sourceHash": "f201b91238127083828d06eb159689fde83e753558c4ebd6afddb8fb178566bd",
+      "translationHash": "06ff3eb2b01812e5db4e9e24f8d27d8292181b4ca29653fc26109eeb2dfed04c",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/whatsapp-messaging-app-encryption/review.json",
+      "evidenceHash": "626c6c4be65295722ecc2e946d54f561c44d571d0103d291c874e396eb5496c1"
+    },
+    "post/whatsapp-messaging-app-encryption/index.hi.md": {
+      "source": "post/whatsapp-messaging-app-encryption/index.md",
+      "sourceHash": "f201b91238127083828d06eb159689fde83e753558c4ebd6afddb8fb178566bd",
+      "translationHash": "358eaee44c631a21d045c23d645595b0e68a06c7b1891db7faebf1df09a39e60",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/whatsapp-messaging-app-encryption/review.json",
+      "evidenceHash": "3d4c886ed9f8ab4d00d0f404aab55ba81826c111f4c35391510da75c348e5a80"
+    },
+    "post/whatsapp-messaging-app-encryption/index.id.md": {
+      "source": "post/whatsapp-messaging-app-encryption/index.md",
+      "sourceHash": "f201b91238127083828d06eb159689fde83e753558c4ebd6afddb8fb178566bd",
+      "translationHash": "7546d76169abce1b6ef3ad82d58a64f47c66fcf18d9091f45b6db5fdf01fc584",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/whatsapp-messaging-app-encryption/review.json",
+      "evidenceHash": "ec76f082b145c340d918b0102ea7c81de5f169838834798658b464cfa20b5fdb"
+    },
+    "post/whatsapp-messaging-app-encryption/index.ko.md": {
+      "source": "post/whatsapp-messaging-app-encryption/index.md",
+      "sourceHash": "f201b91238127083828d06eb159689fde83e753558c4ebd6afddb8fb178566bd",
+      "translationHash": "87907a3905d60a4b987b1480458d6f6d7da860f31e7816aaf758a0b0d243cf49",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/whatsapp-messaging-app-encryption/review.json",
+      "evidenceHash": "92dd4df8b4419a248308b2202bf3e76db667b94b526f93278422e1b74aae9b70"
+    },
+    "post/whatsapp-messaging-app-encryption/index.pt.md": {
+      "source": "post/whatsapp-messaging-app-encryption/index.md",
+      "sourceHash": "f201b91238127083828d06eb159689fde83e753558c4ebd6afddb8fb178566bd",
+      "translationHash": "752e45ec6cc097400fc291fbee93ae062e92a46e2337b40da87195d3f341b05b",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/whatsapp-messaging-app-encryption/review.json",
+      "evidenceHash": "80dc70d47d4450f44c9ed3305510e46332cf7f41fd7dbb4dd8249373a8f15b6d"
+    },
+    "post/whatsapp-messaging-app-encryption/index.ru.md": {
+      "source": "post/whatsapp-messaging-app-encryption/index.md",
+      "sourceHash": "f201b91238127083828d06eb159689fde83e753558c4ebd6afddb8fb178566bd",
+      "translationHash": "733edd08ce15307ad70c2ec572053dad1eae9c8dcf69c81fe12c38e2c40b22ef",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/whatsapp-messaging-app-encryption/review.json",
+      "evidenceHash": "0b578438c7cbb2db9aeff3fd7846be6c9c9219116eec8ebdac44b094e1e1a446"
+    },
+    "post/whatsapp-messaging-app-encryption/index.zh-cn.md": {
+      "source": "post/whatsapp-messaging-app-encryption/index.md",
+      "sourceHash": "f201b91238127083828d06eb159689fde83e753558c4ebd6afddb8fb178566bd",
+      "translationHash": "6d60851189e322e3bccd6aec7b628db80a278bda98a637efdd8d611c55f062bf",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/whatsapp-messaging-app-encryption/review.json",
+      "evidenceHash": "532d62f1071c6a19bb6675c29ac74eb7b61e0e40b9c08833bf038201bf6be6c7"
+    },
+    "post/whatsapp-messaging-app-encryption/index.zh-tw.md": {
+      "source": "post/whatsapp-messaging-app-encryption/index.md",
+      "sourceHash": "f201b91238127083828d06eb159689fde83e753558c4ebd6afddb8fb178566bd",
+      "translationHash": "95600fad43c68e1374d611ea37692faa2b585bca6a66bc0fcc4c11a854c13bda",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/whatsapp-messaging-app-encryption/review.json",
+      "evidenceHash": "972dde26eb56eec31c8b555fd3f28a4ed74b317daa416012b0838a763d9f51e7"
     }
   },
   "updatedAt": "2026-12-22"

@@ -68,11 +68,12 @@ sequenceDiagram
     participant Bob as Bob
 
     Alice->>Alice: Cria mensagem "Olá"
-    Alice->>Alice: Criptografa com chave compartilhada -> [Texto Cifrado]
+    Alice->>Alice: Deriva a chave da mensagem a partir do estado do ratchet
+    Alice->>Alice: Criptografa com a chave da mensagem -> [Texto Cifrado]
     Alice->>Server: Envia [Texto Cifrado]
     Server->>Bob: Encaminha [Texto Cifrado] (Servidor não pode descriptografar)
-    Bob->>Bob: Deriva a chave compartilhada usando sua própria chave privada
-    Bob->>Bob: Descriptografa [Texto Cifrado] -> "Olá"
+    Bob->>Bob: Deriva a chave da mensagem recebida a partir do estado do ratchet
+    Bob->>Bob: Descriptografa [Texto Cifrado] com a chave da mensagem -> "Olá"
 ```
 
 ### 4.2. Adoção do Signal Protocol
@@ -82,7 +83,7 @@ A E2EE do WhatsApp adota o "Signal Protocol" desenvolvido pela Open Whisper Syst
 O núcleo do Signal Protocol está em um mecanismo chamado "Double Ratchet Algorithm". Este é um mecanismo que gera uma nova chave de criptografia cada vez que uma mensagem é enviada.
 
 1. **Sigilo de Encaminhamento (Forward Secrecy)**: Mesmo na improvável eventualidade de uma chave em um determinado momento ser comprometida, mensagens anteriores não podem ser descriptografadas.
-2. **Sigilo Futuro (Future Secrecy / Post-Compromise Security)**: Mesmo após o vazamento de uma chave, a segurança das mensagens futuras é restaurada à medida que novas chaves são geradas no processo de continuação da comunicação.
+2. **Segurança após comprometimento (Post-Compromise Security)**: Depois que o comprometimento do dispositivo termina, um novo segredo do ratchet Diffie–Hellman, desconhecido pelo invasor, pode restaurar a proteção das mensagens posteriores. Derivar novas chaves de mensagem apenas da cadeia simétrica não recupera a segurança.
 
 Baseando-se em esquemas de criptografia de chave pública, como a troca de chaves Diffie-Hellman (ECDH), o sistema mantém um nível extremamente alto de segurança, atualizando e descartando constantemente as chaves a cada sessão.
 

@@ -68,11 +68,12 @@ sequenceDiagram
     participant Bob as Bob
 
     Alice->>Alice: Nachricht erstellen "Hallo"
-    Alice->>Alice: Verschlüsseln mit gemeinsamem Schlüssel -> [Geheimtext]
+    Alice->>Alice: Nachrichtenschlüssel aus dem Ratchet-Zustand ableiten
+    Alice->>Alice: Mit dem Nachrichtenschlüssel verschlüsseln -> [Geheimtext]
     Alice->>Server: [Geheimtext] senden
     Server->>Bob: [Geheimtext] weiterleiten (Server kann nicht entschlüsseln)
-    Bob->>Bob: Ableitung des gemeinsamen Schlüssels mit eigenem privaten Schlüssel
-    Bob->>Bob: [Geheimtext] entschlüsseln -> "Hallo"
+    Bob->>Bob: Empfangenen Nachrichtenschlüssel aus dem Ratchet-Zustand ableiten
+    Bob->>Bob: [Geheimtext] mit dem Nachrichtenschlüssel entschlüsseln -> "Hallo"
 ```
 
 ### 4.2. Die Einführung des Signal-Protokolls
@@ -81,8 +82,8 @@ Die E2EE von WhatsApp verwendet das von Open Whisper Systems (jetzt Signal Found
 
 Der Kern des Signal-Protokolls liegt in einem Mechanismus, der "Double Ratchet Algorithm" genannt wird. Dies ist ein System, das jedes Mal, wenn eine Nachricht gesendet wird, einen neuen kryptographischen Schlüssel generiert.
 
-1. **Forward Secrecy (Folgenlosigkeit)**: Selbst im unwahrscheinlichen Fall, dass ein Schlüssel zu einem bestimmten Zeitpunkt kompromittiert wird, können frühere Nachrichten aus der Vergangenheit nicht entschlüsselt werden.
-2. **Future Secrecy / Post-Compromise Security (Zukünftige Sicherheit)**: Selbst nachdem ein Schlüssel kompromittiert wurde, wird die Sicherheit zukünftiger Nachrichten wiederhergestellt, da im weiteren Verlauf der Kommunikation neue Schlüssel generiert werden.
+1. **Vorwärtsgeheimnis (Forward Secrecy)**: Selbst wenn ein Schlüssel zu einem bestimmten Zeitpunkt kompromittiert wird, können frühere Nachrichten dadurch nicht entschlüsselt werden.
+2. **Sicherheit nach einer Kompromittierung (Post-Compromise Security)**: Nachdem ein Angriff auf ein Gerät beendet ist, kann ein neues Diffie–Hellman-Ratchet-Geheimnis, das dem Angreifer unbekannt ist, den Schutz späterer Nachrichten wiederherstellen. Allein aus der symmetrischen Schlüsselkette neue Nachrichtenschlüssel abzuleiten, stellt die Sicherheit nicht wieder her.
 
 Basierend auf der Public-Key-Kryptographie wie dem Diffie-Hellman-Schlüsselaustausch (ECDH) hält es ein extrem hohes Sicherheitsniveau aufrecht, indem Schlüssel für jede Sitzung ständig aktualisiert und verworfen werden.
 

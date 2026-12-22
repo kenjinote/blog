@@ -68,11 +68,12 @@ sequenceDiagram
     participant Bob as Bob
 
     Alice->>Alice: Crea mensaje "Hola"
-    Alice->>Alice: Cifra con llave simétrica -> [Texto cifrado]
+    Alice->>Alice: Deriva la clave del mensaje a partir del estado de la ratchet
+    Alice->>Alice: Cifra con la clave del mensaje -> [Texto cifrado]
     Alice->>Server: Envía [Texto cifrado]
     Server->>Bob: Transfiere [Texto cifrado] (El servidor no puede descifrar)
-    Bob->>Bob: Deriva la llave simétrica usando su propia llave privada
-    Bob->>Bob: Descifra [Texto cifrado] -> "Hola"
+    Bob->>Bob: Deriva la clave receptora del mensaje a partir del estado de la ratchet
+    Bob->>Bob: Descifra [Texto cifrado] con la clave del mensaje -> "Hola"
 ```
 
 ### 4.2. Adopción de Signal Protocol
@@ -82,7 +83,7 @@ El E2EE de WhatsApp utiliza el "Signal Protocol" desarrollado por Open Whisper S
 El núcleo de Signal Protocol reside en un mecanismo llamado "Double Ratchet Algorithm". Este es un sistema que genera una nueva clave de cifrado cada vez que se envía un mensaje.
 
 1. **Secreto hacia adelante (Forward Secrecy)**: Incluso en el caso poco probable de que se filtre la clave en un momento dado, los mensajes pasados anteriores a eso no podrán ser descifrados.
-2. **Secreto futuro (Future Secrecy / Post-Compromise Security)**: Incluso después de que se filtre una clave, dado que se generan nuevas claves en el proceso de continuar la comunicación, se recupera la seguridad de los mensajes futuros.
+2. **Seguridad tras una intrusión (Post-Compromise Security)**: Una vez que termina la intrusión del dispositivo, un nuevo secreto del ratchet Diffie-Hellman que el atacante desconozca puede restablecer la protección de los mensajes posteriores. Derivar nuevas claves de mensaje únicamente de la cadena simétrica no recupera la seguridad.
 
 Al basarse en métodos de criptografía de clave pública como el intercambio de claves Diffie-Hellman (ECDH) y actualizar y destruir constantemente las claves para cada sesión, mantiene un nivel de seguridad extremadamente alto.
 

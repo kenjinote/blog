@@ -68,11 +68,12 @@ sequenceDiagram
     participant Bob as Bob
 
     Alice->>Alice: Création du message "Bonjour"
-    Alice->>Alice: Chiffrement avec clé commune -> [Texte chiffré]
+    Alice->>Alice: Dérivation de la clé du message à partir de l’état du ratchet
+    Alice->>Alice: Chiffrement avec la clé du message -> [Texte chiffré]
     Alice->>Server: Envoi de [Texte chiffré]
     Server->>Bob: Transfert de [Texte chiffré] (Indéchiffrable par le serveur)
-    Bob->>Bob: Dérivation de la clé commune avec sa propre clé privée
-    Bob->>Bob: Déchiffrement de [Texte chiffré] -> "Bonjour"
+    Bob->>Bob: Dérivation de la clé du message reçu à partir de l’état du ratchet
+    Bob->>Bob: Déchiffrement de [Texte chiffré] avec la clé du message -> "Bonjour"
 ```
 
 ### 4.2. L'adoption de Signal Protocol
@@ -82,7 +83,7 @@ L'E2EE de WhatsApp utilise le « Signal Protocol » développé par Open Whisper
 Le cœur du Signal Protocol réside dans le mécanisme appelé « Double Ratchet Algorithm ». Il s'agit d'un système qui génère une nouvelle clé de chiffrement à chaque fois qu'un message est envoyé.
 
 1. **Confidentialité persistante (Forward Secrecy)** : Même si la clé à un instant donné est compromise, les messages passés antérieurs ne peuvent pas être déchiffrés.
-2. **Confidentialité future (Future Secrecy / Post-Compromise Security)** : Même après la compromission d'une clé, de nouvelles clés sont générées au fur et à mesure de la communication, rétablissant ainsi la sécurité des futurs messages.
+2. **Sécurité après compromission (Post-Compromise Security)** : Une fois l’intrusion de l’appareil terminée, un nouveau secret du ratchet Diffie–Hellman, inconnu de l’attaquant, peut rétablir la protection des messages suivants. Dériver de nouvelles clés de message à partir de la seule chaîne symétrique ne rétablit pas la sécurité.
 
 Basé sur la cryptographie à clé publique telle que l'échange de clés Diffie-Hellman (ECDH), un niveau de sécurité extrêmement élevé est maintenu en renouvelant et détruisant constamment les clés à chaque session.
 

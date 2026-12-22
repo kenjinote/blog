@@ -1,0 +1,531 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/whatsapp-messaging-app-encryption/index.en.md": {
+      "source": "post/whatsapp-messaging-app-encryption/index.md",
+      "sourceHash": "f201b91238127083828d06eb159689fde83e753558c4ebd6afddb8fb178566bd",
+      "translationHash": "fd425c9b3c08563355ca7df6b8e6bb6441ad975dcf91dd542ba8f4ecbc452acc",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full English article, all sections and subsections against Japanese. Corrected the Post-Compromise Security explanation: recovery requires a fresh Diffie–Hellman ratchet secret unknown to the attacker; deriving new keys from the symmetric chain alone is insufficient. Matched the diagrams to message-key derivation from ratchet state."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked consistent use and transfer of Erlang, FreeBSD, TCP socket, end-to-end encryption, Signal Protocol, Double Ratchet, forward secrecy, post-compromise security, ECDH, metadata, and financial inclusion. No native English editorial sign-off."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the nine-nines availability figure (99.9999999%) and encryption/key claims for faithful transfer. No derivation or benchmark is presented; the security mechanism was checked against the Signal Double Ratchet specification."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams against the Japanese source. Updated them to show message keys derived from ratchet state and used for encryption/decryption; diagram rendering and executable behavior were not tested."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "No Markdown links occur in the English edition."
+        }
+      },
+      "summary": "Completed an AI comparison of the full English article against the Japanese source. Corrected the ratchet diagrams and post-compromise explanation so recovery depends on a fresh Diffie–Hellman ratchet secret unknown to the attacker. Checked meaning, terminology, numerical claims, diagrams, and link applicability.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native English editor has signed off.",
+        "The explanation was checked against Signal’s published Double Ratchet specification; the implementation used by WhatsApp was not audited.",
+        "Mermaid rendering, application behavior, device compromise scenarios, and deployed pages were not tested."
+      ],
+      "sources": [
+        {
+          "title": "Signal, The Double Ratchet Algorithm, revision 4 (2025-11-04)",
+          "url": "https://signal.org/docs/specifications/doubleratchet/",
+          "note": "Supports unique per-message keys, Diffie–Hellman ratchet updates, and the condition that break-in recovery depends on future inputs adding sufficient entropy; does not establish that a particular WhatsApp version implements the specification correctly."
+        }
+      ]
+    },
+    "post/whatsapp-messaging-app-encryption/index.zh-cn.md": {
+      "source": "post/whatsapp-messaging-app-encryption/index.md",
+      "sourceHash": "f201b91238127083828d06eb159689fde83e753558c4ebd6afddb8fb178566bd",
+      "translationHash": "6d60851189e322e3bccd6aec7b628db80a278bda98a637efdd8d611c55f062bf",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full Simplified Chinese article, all six sections and subsections against Japanese. Corrected the Double Ratchet diagram to show each endpoint deriving a message key from ratchet state, and corrected Post-Compromise Security: recovery requires a fresh Diffie–Hellman ratchet secret unknown to the attacker; deriving keys from the symmetric chain alone is insufficient."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Erlang, FreeBSD, TCP socket, E2EE, Signal Protocol, Double Ratchet, forward secrecy, post-compromise security, ECDH, metadata, and financial inclusion against the source. No native Chinese editorial sign-off."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the 99.9999999% availability statement and encryption/key claims for faithful transfer. No derivation or benchmark is given. Double Ratchet security wording was checked against Signal’s official specification."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams with the Japanese source and revised the message-key steps to match ratchet-state derivation. Mermaid rendering and executable behavior were not tested."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "No Markdown links occur in the Simplified Chinese edition."
+        }
+      },
+      "summary": "Completed an AI comparison of the full Simplified Chinese article against Japanese. Corrected the diagrams and post-compromise explanation to distinguish message-key derivation from recovery through a fresh Diffie–Hellman ratchet secret.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native Simplified Chinese editor has signed off.",
+        "The Signal protocol specification was reviewed; WhatsApp’s deployed implementation was not audited.",
+        "Mermaid rendering, application behavior, device-compromise scenarios, and deployed pages were not tested."
+      ],
+      "sources": [
+        {
+          "title": "Signal, The Double Ratchet Algorithm, revision 4 (2025-11-04)",
+          "url": "https://signal.org/docs/specifications/doubleratchet/",
+          "note": "Supports unique per-message keys, Diffie–Hellman ratchet updates, and the condition that break-in recovery depends on future inputs adding sufficient entropy; does not establish that a particular WhatsApp version implements the specification correctly."
+        }
+      ]
+    },
+    "post/whatsapp-messaging-app-encryption/index.es.md": {
+      "source": "post/whatsapp-messaging-app-encryption/index.md",
+      "sourceHash": "f201b91238127083828d06eb159689fde83e753558c4ebd6afddb8fb178566bd",
+      "translationHash": "761521d6bdaa7749002536a968cf4132e7859dc7a03f95aa5574724a76aa2cf6",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full Spanish article, all sections and subsections against Japanese. Corrected the Double Ratchet diagram to show message-key derivation from ratchet state and corrected Post-Compromise Security: a fresh Diffie–Hellman ratchet secret unknown to the attacker is needed to restore protection; the symmetric chain alone is insufficient."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Erlang, FreeBSD, TCP socket, E2EE, Signal Protocol, Double Ratchet, forward secrecy, post-compromise security, ECDH, metadata, and financial inclusion against the source. No native Spanish editorial sign-off."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the nine-nines availability figure (99.9999999%) and encryption/key claims for faithful transfer. No derivation or benchmark is given. The ratchet explanation was checked against Signal’s official specification."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams with the Japanese source and updated message-key derivation steps. Mermaid rendering and executable behavior were not tested."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "No Markdown links occur in the Spanish edition."
+        }
+      },
+      "summary": "Completed an AI comparison of the full Spanish article against the Japanese source. Corrected the ratchet diagrams and post-compromise explanation to distinguish message-key derivation from recovery through a fresh Diffie–Hellman ratchet secret.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native Spanish editor has signed off.",
+        "Signal’s specification was reviewed; WhatsApp’s deployed implementation was not audited.",
+        "Mermaid rendering, application behavior, device-compromise scenarios, and deployed pages were not tested."
+      ],
+      "sources": [
+        {
+          "title": "Signal, The Double Ratchet Algorithm, revision 4 (2025-11-04)",
+          "url": "https://signal.org/docs/specifications/doubleratchet/",
+          "note": "Supports unique per-message keys, Diffie–Hellman ratchet updates, and the condition that break-in recovery depends on future inputs adding sufficient entropy; does not establish that a particular WhatsApp version implements the specification correctly."
+        }
+      ]
+    },
+    "post/whatsapp-messaging-app-encryption/index.ko.md": {
+      "source": "post/whatsapp-messaging-app-encryption/index.md",
+      "sourceHash": "f201b91238127083828d06eb159689fde83e753558c4ebd6afddb8fb178566bd",
+      "translationHash": "87907a3905d60a4b987b1480458d6f6d7da860f31e7816aaf758a0b0d243cf49",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full Korean article, all sections and subsections against Japanese. Corrected the Double Ratchet diagram to show message-key derivation from ratchet state and corrected Post-Compromise Security: a fresh Diffie–Hellman ratchet secret unknown to the attacker is needed to restore protection; the symmetric chain alone is insufficient."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Erlang, FreeBSD, TCP socket, E2EE, Signal Protocol, Double Ratchet, forward secrecy, post-compromise security, ECDH, metadata, and financial inclusion against the source. No native Korean editorial sign-off."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the nine-nines availability figure (99.9999999%) and encryption/key claims for faithful transfer. No derivation or benchmark is given. The ratchet explanation was checked against Signal’s official specification."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams with the Japanese source and updated message-key derivation steps. Mermaid rendering and executable behavior were not tested."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "No Markdown links occur in the Korean edition."
+        }
+      },
+      "summary": "Completed an AI comparison of the full Korean article against the Japanese source. Corrected the ratchet diagrams and post-compromise explanation to distinguish message-key derivation from recovery through a fresh Diffie–Hellman ratchet secret.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native Korean editor has signed off.",
+        "Signal’s specification was reviewed; WhatsApp’s deployed implementation was not audited.",
+        "Mermaid rendering, application behavior, device-compromise scenarios, and deployed pages were not tested."
+      ],
+      "sources": [
+        {
+          "title": "Signal, The Double Ratchet Algorithm, revision 4 (2025-11-04)",
+          "url": "https://signal.org/docs/specifications/doubleratchet/",
+          "note": "Supports unique per-message keys, Diffie–Hellman ratchet updates, and the condition that break-in recovery depends on future inputs adding sufficient entropy; does not establish that a particular WhatsApp version implements the specification correctly."
+        }
+      ]
+    },
+    "post/whatsapp-messaging-app-encryption/index.pt.md": {
+      "source": "post/whatsapp-messaging-app-encryption/index.md",
+      "sourceHash": "f201b91238127083828d06eb159689fde83e753558c4ebd6afddb8fb178566bd",
+      "translationHash": "752e45ec6cc097400fc291fbee93ae062e92a46e2337b40da87195d3f341b05b",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full Portuguese article, all sections and subsections against Japanese. Corrected the Double Ratchet diagram to show message-key derivation from ratchet state and corrected Post-Compromise Security: a fresh Diffie–Hellman ratchet secret unknown to the attacker is needed to restore protection; the symmetric chain alone is insufficient."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Erlang, FreeBSD, TCP socket, E2EE, Signal Protocol, Double Ratchet, forward secrecy, post-compromise security, ECDH, metadata, and financial inclusion against the source. No native Portuguese editorial sign-off."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the nine-nines availability figure (99.9999999%) and encryption/key claims for faithful transfer. No derivation or benchmark is given. The ratchet explanation was checked against Signal’s official specification."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams with the Japanese source and updated message-key derivation steps. Mermaid rendering and executable behavior were not tested."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "No Markdown links occur in the Portuguese edition."
+        }
+      },
+      "summary": "Completed an AI comparison of the full Portuguese article against the Japanese source. Corrected the ratchet diagrams and post-compromise explanation to distinguish message-key derivation from recovery through a fresh Diffie–Hellman ratchet secret.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native Portuguese editor has signed off.",
+        "Signal’s specification was reviewed; WhatsApp’s deployed implementation was not audited.",
+        "Mermaid rendering, application behavior, device-compromise scenarios, and deployed pages were not tested."
+      ],
+      "sources": [
+        {
+          "title": "Signal, The Double Ratchet Algorithm, revision 4 (2025-11-04)",
+          "url": "https://signal.org/docs/specifications/doubleratchet/",
+          "note": "Supports unique per-message keys, Diffie–Hellman ratchet updates, and the condition that break-in recovery depends on future inputs adding sufficient entropy; does not establish that a particular WhatsApp version implements the specification correctly."
+        }
+      ]
+    },
+    "post/whatsapp-messaging-app-encryption/index.zh-tw.md": {
+      "source": "post/whatsapp-messaging-app-encryption/index.md",
+      "sourceHash": "f201b91238127083828d06eb159689fde83e753558c4ebd6afddb8fb178566bd",
+      "translationHash": "95600fad43c68e1374d611ea37692faa2b585bca6a66bc0fcc4c11a854c13bda",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full Traditional Chinese article, all sections and subsections against Japanese. Corrected the Double Ratchet diagram to show message-key derivation from ratchet state and corrected Post-Compromise Security: a fresh Diffie–Hellman ratchet secret unknown to the attacker is needed to restore protection; the symmetric chain alone is insufficient."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Erlang, FreeBSD, TCP socket, E2EE, Signal Protocol, Double Ratchet, forward secrecy, post-compromise security, ECDH, metadata, and financial inclusion against the source. No native Traditional Chinese editorial sign-off."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the nine-nines availability figure (99.9999999%) and encryption/key claims for faithful transfer. No derivation or benchmark is given. The ratchet explanation was checked against Signal’s official specification."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams with the Japanese source and updated message-key derivation steps. Mermaid rendering and executable behavior were not tested."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "No Markdown links occur in the Traditional Chinese edition."
+        }
+      },
+      "summary": "Completed an AI comparison of the full Traditional Chinese article against the Japanese source. Corrected the ratchet diagrams and post-compromise explanation to distinguish message-key derivation from recovery through a fresh Diffie–Hellman ratchet secret.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native Traditional Chinese editor has signed off.",
+        "Signal’s specification was reviewed; WhatsApp’s deployed implementation was not audited.",
+        "Mermaid rendering, application behavior, device-compromise scenarios, and deployed pages were not tested."
+      ],
+      "sources": [
+        {
+          "title": "Signal, The Double Ratchet Algorithm, revision 4 (2025-11-04)",
+          "url": "https://signal.org/docs/specifications/doubleratchet/",
+          "note": "Supports unique per-message keys, Diffie–Hellman ratchet updates, and the condition that break-in recovery depends on future inputs adding sufficient entropy; does not establish that a particular WhatsApp version implements the specification correctly."
+        }
+      ]
+    },
+    "post/whatsapp-messaging-app-encryption/index.hi.md": {
+      "source": "post/whatsapp-messaging-app-encryption/index.md",
+      "sourceHash": "f201b91238127083828d06eb159689fde83e753558c4ebd6afddb8fb178566bd",
+      "translationHash": "358eaee44c631a21d045c23d645595b0e68a06c7b1891db7faebf1df09a39e60",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full Hindi article, all sections and subsections against Japanese. Corrected the Double Ratchet diagram to show message-key derivation from ratchet state and corrected Post-Compromise Security: a fresh Diffie–Hellman ratchet secret unknown to the attacker is needed to restore protection; the symmetric chain alone is insufficient."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Erlang, FreeBSD, TCP socket, E2EE, Signal Protocol, Double Ratchet, forward secrecy, post-compromise security, ECDH, metadata, and financial inclusion against the source. No native Hindi editorial sign-off."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the nine-nines availability figure (99.9999999%) and encryption/key claims for faithful transfer. No derivation or benchmark is given. The ratchet explanation was checked against Signal’s official specification."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams with the Japanese source and updated message-key derivation steps. Mermaid rendering and executable behavior were not tested."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "No Markdown links occur in the Hindi edition."
+        }
+      },
+      "summary": "Completed an AI comparison of the full Hindi article against the Japanese source. Corrected the ratchet diagrams and post-compromise explanation to distinguish message-key derivation from recovery through a fresh Diffie–Hellman ratchet secret, and corrected a terminal punctuation character.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native Hindi editor has signed off.",
+        "Signal’s specification was reviewed; WhatsApp’s deployed implementation was not audited.",
+        "Mermaid rendering, application behavior, device-compromise scenarios, and deployed pages were not tested."
+      ],
+      "sources": [
+        {
+          "title": "Signal, The Double Ratchet Algorithm, revision 4 (2025-11-04)",
+          "url": "https://signal.org/docs/specifications/doubleratchet/",
+          "note": "Supports unique per-message keys, Diffie–Hellman ratchet updates, and the condition that break-in recovery depends on future inputs adding sufficient entropy; does not establish that a particular WhatsApp version implements the specification correctly."
+        }
+      ]
+    },
+    "post/whatsapp-messaging-app-encryption/index.fr.md": {
+      "source": "post/whatsapp-messaging-app-encryption/index.md",
+      "sourceHash": "f201b91238127083828d06eb159689fde83e753558c4ebd6afddb8fb178566bd",
+      "translationHash": "06ff3eb2b01812e5db4e9e24f8d27d8292181b4ca29653fc26109eeb2dfed04c",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full French article, all sections and subsections against Japanese. Corrected the Double Ratchet diagram to show message-key derivation from ratchet state and corrected Post-Compromise Security: a fresh Diffie–Hellman ratchet secret unknown to the attacker is needed to restore protection; the symmetric chain alone is insufficient."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Erlang, FreeBSD, TCP socket, E2EE, Signal Protocol, Double Ratchet, forward secrecy, post-compromise security, ECDH, metadata, and financial inclusion against the source. No native French editorial sign-off."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the nine-nines availability figure (99.9999999%) and encryption/key claims for faithful transfer. No derivation or benchmark is given. The ratchet explanation was checked against Signal’s official specification."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams with the Japanese source and updated message-key derivation steps. Mermaid rendering and executable behavior were not tested."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "No Markdown links occur in the French edition."
+        }
+      },
+      "summary": "Completed an AI comparison of the full French article against the Japanese source. Corrected the ratchet diagrams and post-compromise explanation to distinguish message-key derivation from recovery through a fresh Diffie–Hellman ratchet secret.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native French editor has signed off.",
+        "Signal’s specification was reviewed; WhatsApp’s deployed implementation was not audited.",
+        "Mermaid rendering, application behavior, device-compromise scenarios, and deployed pages were not tested."
+      ],
+      "sources": [
+        {
+          "title": "Signal, The Double Ratchet Algorithm, revision 4 (2025-11-04)",
+          "url": "https://signal.org/docs/specifications/doubleratchet/",
+          "note": "Supports unique per-message keys, Diffie–Hellman ratchet updates, and the condition that break-in recovery depends on future inputs adding sufficient entropy; does not establish that a particular WhatsApp version implements the specification correctly."
+        }
+      ]
+    },
+    "post/whatsapp-messaging-app-encryption/index.de.md": {
+      "source": "post/whatsapp-messaging-app-encryption/index.md",
+      "sourceHash": "f201b91238127083828d06eb159689fde83e753558c4ebd6afddb8fb178566bd",
+      "translationHash": "259f50e13174a8ef3fd536e8ef9b1d4ba8fbdd771d1489664cff86373920735c",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full German article, all sections and subsections against Japanese. Corrected the Double Ratchet diagram to show message-key derivation from ratchet state and corrected Post-Compromise Security: a fresh Diffie–Hellman ratchet secret unknown to the attacker is needed to restore protection; the symmetric chain alone is insufficient."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Corrected Forward Secrecy from the mistranslated Folgenlosigkeit to Vorwärtsgeheimnis. Checked Erlang, FreeBSD, TCP socket, E2EE, Signal Protocol, Double Ratchet, post-compromise security, ECDH, metadata, and financial inclusion. No native German editorial sign-off."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the nine-nines availability figure (99.9999999%) and encryption/key claims for faithful transfer. No derivation or benchmark is given. The ratchet explanation was checked against Signal’s official specification."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams with the Japanese source and updated message-key derivation steps. Mermaid rendering and executable behavior were not tested."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "No Markdown links occur in the German edition."
+        }
+      },
+      "summary": "Completed an AI comparison of the full German article against the Japanese source. Corrected the ratchet diagrams, the Forward Secrecy term, and the post-compromise explanation to distinguish message-key derivation from recovery through a fresh Diffie–Hellman ratchet secret.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native German editor has signed off.",
+        "Signal’s specification was reviewed; WhatsApp’s deployed implementation was not audited.",
+        "Mermaid rendering, application behavior, device-compromise scenarios, and deployed pages were not tested."
+      ],
+      "sources": [
+        {
+          "title": "Signal, The Double Ratchet Algorithm, revision 4 (2025-11-04)",
+          "url": "https://signal.org/docs/specifications/doubleratchet/",
+          "note": "Supports unique per-message keys, Diffie–Hellman ratchet updates, and the condition that break-in recovery depends on future inputs adding sufficient entropy; does not establish that a particular WhatsApp version implements the specification correctly."
+        }
+      ]
+    },
+    "post/whatsapp-messaging-app-encryption/index.ar.md": {
+      "source": "post/whatsapp-messaging-app-encryption/index.md",
+      "sourceHash": "f201b91238127083828d06eb159689fde83e753558c4ebd6afddb8fb178566bd",
+      "translationHash": "bd514fba31376daa50e73158c443ef021dd82fdacef0df5d428280b1b40d275c",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full Arabic article, all sections and subsections against Japanese. Corrected the Double Ratchet diagram to show message-key derivation from ratchet state and corrected Post-Compromise Security: a fresh Diffie–Hellman ratchet secret unknown to the attacker is needed to restore protection; the symmetric chain alone is insufficient."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Erlang, FreeBSD, TCP socket, E2EE, Signal Protocol, Double Ratchet, forward secrecy, post-compromise security, ECDH, metadata, and financial inclusion against the source. No native Arabic editorial sign-off."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the nine-nines availability figure (99.9999999%) and encryption/key claims for faithful transfer. No derivation or benchmark is given. The ratchet explanation was checked against Signal’s official specification."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams with the Japanese source and updated message-key derivation steps. Mermaid rendering and executable behavior were not tested."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "No Markdown links occur in the Arabic edition."
+        }
+      },
+      "summary": "Completed an AI comparison of the full Arabic article against the Japanese source. Corrected the ratchet diagrams and post-compromise explanation to distinguish message-key derivation from recovery through a fresh Diffie–Hellman ratchet secret.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native Arabic editor has signed off.",
+        "Signal’s specification was reviewed; WhatsApp’s deployed implementation was not audited.",
+        "Mermaid rendering, application behavior, device-compromise scenarios, and deployed pages were not tested."
+      ],
+      "sources": [
+        {
+          "title": "Signal, The Double Ratchet Algorithm, revision 4 (2025-11-04)",
+          "url": "https://signal.org/docs/specifications/doubleratchet/",
+          "note": "Supports unique per-message keys, Diffie–Hellman ratchet updates, and the condition that break-in recovery depends on future inputs adding sufficient entropy; does not establish that a particular WhatsApp version implements the specification correctly."
+        }
+      ]
+    },
+    "post/whatsapp-messaging-app-encryption/index.ru.md": {
+      "source": "post/whatsapp-messaging-app-encryption/index.md",
+      "sourceHash": "f201b91238127083828d06eb159689fde83e753558c4ebd6afddb8fb178566bd",
+      "translationHash": "733edd08ce15307ad70c2ec572053dad1eae9c8dcf69c81fe12c38e2c40b22ef",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full Russian article, all sections and subsections against Japanese. Corrected the Double Ratchet diagram to show message-key derivation from ratchet state and corrected Post-Compromise Security: a fresh Diffie–Hellman ratchet secret unknown to the attacker is needed to restore protection; the symmetric chain alone is insufficient."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Removed a malformed character in the Signal Protocol paragraph. Checked Erlang, FreeBSD, TCP socket, E2EE, Signal Protocol, Double Ratchet, forward secrecy, post-compromise security, ECDH, metadata, and financial inclusion. No native Russian editorial sign-off."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the nine-nines availability figure (99.9999999%) and encryption/key claims for faithful transfer. No derivation or benchmark is given. The ratchet explanation was checked against Signal’s official specification."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams with the Japanese source and updated message-key derivation steps. Mermaid rendering and executable behavior were not tested."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "No Markdown links occur in the Russian edition."
+        }
+      },
+      "summary": "Completed an AI comparison of the full Russian article against the Japanese source. Corrected the ratchet diagrams, malformed text, and post-compromise explanation to distinguish message-key derivation from recovery through a fresh Diffie–Hellman ratchet secret.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native Russian editor has signed off.",
+        "Signal’s specification was reviewed; WhatsApp’s deployed implementation was not audited.",
+        "Mermaid rendering, application behavior, device-compromise scenarios, and deployed pages were not tested."
+      ],
+      "sources": [
+        {
+          "title": "Signal, The Double Ratchet Algorithm, revision 4 (2025-11-04)",
+          "url": "https://signal.org/docs/specifications/doubleratchet/",
+          "note": "Supports unique per-message keys, Diffie–Hellman ratchet updates, and the condition that break-in recovery depends on future inputs adding sufficient entropy; does not establish that a particular WhatsApp version implements the specification correctly."
+        }
+      ]
+    },
+    "post/whatsapp-messaging-app-encryption/index.id.md": {
+      "source": "post/whatsapp-messaging-app-encryption/index.md",
+      "sourceHash": "f201b91238127083828d06eb159689fde83e753558c4ebd6afddb8fb178566bd",
+      "translationHash": "7546d76169abce1b6ef3ad82d58a64f47c66fcf18d9091f45b6db5fdf01fc584",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full Indonesian article, all sections and subsections against Japanese. Corrected the Double Ratchet diagram to show message-key derivation from ratchet state and corrected Post-Compromise Security: a fresh Diffie–Hellman ratchet secret unknown to the attacker is needed to restore protection; the symmetric chain alone is insufficient."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Erlang, FreeBSD, TCP socket, E2EE, Signal Protocol, Double Ratchet, forward secrecy, post-compromise security, ECDH, metadata, and financial inclusion against the source. No native Indonesian editorial sign-off."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the nine-nines availability figure (99.9999999%) and encryption/key claims for faithful transfer. No derivation or benchmark is given. The ratchet explanation was checked against Signal’s official specification."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams with the Japanese source and updated message-key derivation steps. Mermaid rendering and executable behavior were not tested."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "No Markdown links occur in the Indonesian edition."
+        }
+      },
+      "summary": "Completed an AI comparison of the full Indonesian article against the Japanese source. Corrected the ratchet diagrams and post-compromise explanation to distinguish message-key derivation from recovery through a fresh Diffie–Hellman ratchet secret.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native Indonesian editor has signed off.",
+        "Signal’s specification was reviewed; WhatsApp’s deployed implementation was not audited.",
+        "Mermaid rendering, application behavior, device-compromise scenarios, and deployed pages were not tested."
+      ],
+      "sources": [
+        {
+          "title": "Signal, The Double Ratchet Algorithm, revision 4 (2025-11-04)",
+          "url": "https://signal.org/docs/specifications/doubleratchet/",
+          "note": "Supports unique per-message keys, Diffie–Hellman ratchet updates, and the condition that break-in recovery depends on future inputs adding sufficient entropy; does not establish that a particular WhatsApp version implements the specification correctly."
+        }
+      ]
+    }
+  },
+  "buildVerification": {
+    "command": "hugo --renderToMemory --quiet --source . --contentDir 'content/post/whatsapp-messaging-app-encryption'",
+    "hugoVersion": "v0.139.0 extended",
+    "exitCode": 0,
+    "generatedTranslatedArticlePages": 12,
+    "renderedChecks": "Article-only render completed on 2026-12-20 after source and translation edits in the 12 existing translated locales.",
+    "warnings": [
+      "Browser presentation, accessibility, deployed routes, and post-publication behavior were not reviewed."
+    ]
+  }
+}

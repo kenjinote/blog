@@ -68,11 +68,12 @@ sequenceDiagram
     participant Bob as Bob
 
     Alice->>Alice: Create Message "Hello"
-    Alice->>Alice: Encrypt with shared key -> [Ciphertext]
+    Alice->>Alice: Derive message key from ratchet state
+    Alice->>Alice: Encrypt with message key -> [Ciphertext]
     Alice->>Server: Send [Ciphertext]
     Server->>Bob: Forward [Ciphertext] (Server cannot decrypt)
-    Bob->>Bob: Derive shared key using own private key
-    Bob->>Bob: Decrypt [Ciphertext] -> "Hello"
+    Bob->>Bob: Derive receiving message key from ratchet state
+    Bob->>Bob: Decrypt [Ciphertext] with message key -> "Hello"
 ```
 
 ### 4.2. Adoption of the Signal Protocol
@@ -82,7 +83,7 @@ WhatsApp's E2EE adopts the "Signal Protocol" developed by Open Whisper Systems (
 The core of the Signal Protocol lies in a mechanism called the "Double Ratchet Algorithm." This is a mechanism that generates a new encryption key every time a message is sent.
 
 1. **Forward Secrecy**: Even if a key at a certain point in time is compromised, past messages before that will not be decrypted.
-2. **Future Secrecy (Post-Compromise Security)**: Even after a key is compromised, new keys are generated in the process of continuing communication, so the safety of future messages is restored.
+2. **Post-Compromise Security**: After a device compromise ends, a fresh Diffie–Hellman ratchet secret unknown to the attacker can restore protection for later messages. Deriving new message keys from the symmetric-key chain alone does not recover from a compromise.
 
 Based on public-key cryptography such as Diffie-Hellman key exchange (ECDH), it maintains an extremely high level of security by constantly updating and discarding keys for each session.
 

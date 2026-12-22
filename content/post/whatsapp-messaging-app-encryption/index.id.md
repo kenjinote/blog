@@ -68,11 +68,12 @@ sequenceDiagram
     participant Bob as Bob
 
     Alice->>Alice: Buat pesan "Halo"
-    Alice->>Alice: Enkripsi dengan kunci umum -> [Teks sandi]
+    Alice->>Alice: Turunkan kunci pesan dari status ratchet
+    Alice->>Alice: Enkripsi dengan kunci pesan -> [Teks sandi]
     Alice->>Server: Kirim [Teks sandi]
     Server->>Bob: Teruskan [Teks sandi] (Server tidak dapat mendekripsi)
-    Bob->>Bob: Dapatkan kunci umum menggunakan kunci privat sendiri
-    Bob->>Bob: Dekripsi [Teks sandi] -> "Halo"
+    Bob->>Bob: Turunkan kunci pesan yang diterima dari status ratchet
+    Bob->>Bob: Dekripsi [Teks sandi] dengan kunci pesan -> "Halo"
 ```
 
 ### 4.2. Mengadopsi Protokol Signal
@@ -82,7 +83,7 @@ E2EE WhatsApp menggunakan "Protokol Signal" yang dikembangkan oleh Open Whisper 
 Inti dari Protokol Signal adalah mekanisme yang disebut "Double Ratchet Algorithm". Ini adalah sistem yang menghasilkan kunci enkripsi baru setiap kali pesan dikirim.
 
 1. **Kerahasiaan Maju (Forward Secrecy)**: Bahkan jika kunci bocor pada waktu tertentu, pesan sebelumnya tidak dapat didekripsi.
-2. **Kerahasiaan Masa Depan (Future Secrecy / Post-Compromise Security)**: Bahkan setelah kunci bocor, karena kunci baru dihasilkan dalam proses komunikasi lanjutan, keamanan pesan di masa depan dipulihkan.
+2. **Keamanan setelah kompromi (Post-Compromise Security)**: Setelah penyusupan perangkat berakhir, rahasia ratchet Diffie–Hellman baru yang tidak diketahui penyerang dapat memulihkan perlindungan pesan berikutnya. Menurunkan kunci pesan baru hanya dari rantai simetris tidak memulihkan keamanan.
 
 Berdasarkan kriptografi kunci publik seperti pertukaran kunci Diffie-Hellman (ECDH), protokol ini mempertahankan tingkat keamanan yang sangat tinggi dengan terus memperbarui dan membuang kunci untuk setiap sesi.
 

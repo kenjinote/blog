@@ -68,11 +68,12 @@ sequenceDiagram
     participant Bob as 鲍勃
 
     Alice->>Alice: 创建消息“你好”
-    Alice->>Alice: 用共享密钥加密 -> [密文]
+    Alice->>Alice: 从棘轮状态派生消息密钥
+    Alice->>Alice: 使用消息密钥加密 -> [密文]
     Alice->>Server: 发送 [密文]
     Server->>Bob: 转发 [密文] (服务器无法解密)
-    Bob->>Bob: 使用自己的私钥推导出共享密钥
-    Bob->>Bob: 解密 [密文] -> “你好”
+    Bob->>Bob: 从接收端棘轮状态派生消息密钥
+    Bob->>Bob: 使用消息密钥解密 [密文] -> “你好”
 ```
 
 ### 4.2. 采用 Signal Protocol
@@ -82,7 +83,7 @@ WhatsApp 的 E2EE 采用了由 Open Whisper Systems（现在的 Signal Foundatio
 Signal Protocol 的核心在于一种被称为“双棘轮算法 (Double Ratchet Algorithm)”的机制。这是一种每次发送消息时都会生成新加密密钥的机制。
 
 1. **前向安全性 (Forward Secrecy)**: 万一某个时间点的密钥被泄露，在此之前的过去消息也不会被解密。
-2. **后向安全性 (Future Secrecy / Post-Compromise Security)**: 即使密钥被泄露，在继续通信的过程中也会生成新密钥，因此未来消息的安全性得以恢复。
+2. **事后入侵安全性 (Post-Compromise Security)**: 设备入侵结束后，若双方通过新的 Diffie–Hellman 棘轮步骤共享攻击者未知的秘密，后续消息的保护可以恢复。仅从对称密钥链派生新的消息密钥并不能恢复安全性。
 
 它以 Diffie-Hellman 密钥交换 (ECDH) 等公钥加密方式为基础，在每个会话中不断更新和销毁密钥，从而维持着极高的安全水平。
 

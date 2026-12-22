@@ -68,11 +68,12 @@ sequenceDiagram
     participant Bob as 밥
 
     Alice->>Alice: 메시지 작성 "안녕하세요"
-    Alice->>Alice: 대칭키로 암호화 -> [암호문]
+    Alice->>Alice: 래칫 상태에서 메시지 키 도출
+    Alice->>Alice: 메시지 키로 암호화 -> [암호문]
     Alice->>Server: [암호문] 전송
     Server->>Bob: [암호문] 전달 (서버는 해독 불가)
-    Bob->>Bob: 자신의 개인키를 사용해 대칭키 도출
-    Bob->>Bob: [암호문] 복호화 -> "안녕하세요"
+    Bob->>Bob: 수신 측 래칫 상태에서 메시지 키 도출
+    Bob->>Bob: 메시지 키로 [암호문] 복호화 -> "안녕하세요"
 ```
 
 ### 4.2. Signal Protocol의 채택
@@ -82,7 +83,7 @@ WhatsApp의 E2EE는 Open Whisper Systems(현재의 Signal Foundation)가 개발�
 Signal Protocol의 핵심은 "Double Ratchet Algorithm"이라고 불리는 메커니즘에 있습니다. 이는 메시지를 보낼 때마다 새로운 암호키를 생성하는 시스템입니다.
 
 1. **전방 향후 안전성(Forward Secrecy)**: 만일 어느 시점의 키가 유출되더라도, 그 이전의 과거 메시지는 해독되지 않습니다.
-2. **사후 향후 안전성(Future Secrecy / Post-Compromise Security)**: 키가 유출된 후라도 통신을 계속하는 과정에서 새로운 키가 생성되기 때문에, 미래 메시지의 안전성은 회복됩니다.
+2. **침해 후 보안(Post-Compromise Security)**: 기기 침해가 끝난 뒤 공격자가 모르는 새로운 Diffie–Hellman 래칫 비밀값이 공유되면 이후 메시지의 보호가 회복될 수 있습니다. 대칭키 체인에서 새 메시지 키를 도출하는 것만으로는 침해 후 보안이 회복되지 않습니다.
 
 Diffie-Hellman 키 교환(ECDH) 등의 공개키 암호 방식을 기반으로, 세션마다 키를 끊임없이 갱신하고 폐기함으로써 극히 높은 보안 수준을 유지하고 있습니다.
 

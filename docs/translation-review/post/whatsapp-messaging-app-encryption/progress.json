@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "article": "post/whatsapp-messaging-app-encryption",
+  "updatedAt": "2026-12-22",
+  "reviewer": "Codex (AI)",
+  "status": "all_existing_translations_reviewed_pending_site_checks",
+  "source": {
+    "file": "post/whatsapp-messaging-app-encryption/index.md",
+    "hash": "f201b91238127083828d06eb159689fde83e753558c4ebd6afddb8fb178566bd"
+  },
+  "translationInventory": {
+    "existingLocales": [
+      "ar",
+      "de",
+      "en",
+      "es",
+      "fr",
+      "hi",
+      "id",
+      "ko",
+      "pt",
+      "ru",
+      "zh-cn",
+      "zh-tw"
+    ],
+    "missingLocales": [
+      "th"
+    ],
+    "checkedAgainstBundle": "content/post/whatsapp-messaging-app-encryption"
+  },
+  "completedScope": "Compared all twelve available translations against the Japanese source across the complete article. Checked ratchet terminology, numerical claims, both Mermaid diagrams, and the no-link scope. Cross-checked break-in recovery wording against Signal’s published Double Ratchet specification.",
+  "remaining": [
+    "No independent native-language editor has signed off.",
+    "WhatsApp’s deployed implementation was not audited; this is a translation review against the Signal specification.",
+    "Mermaid rendering, application behavior, accessibility, publication, and post-publication checks remain pending."
+  ]
+}
