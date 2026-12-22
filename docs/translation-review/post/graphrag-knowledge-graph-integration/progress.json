@@ -21,20 +21,27 @@
       "status": "partial_scope",
       "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)"
+    },
+    "post/graphrag-knowledge-graph-integration/index.de.md": {
+      "sha256": "e6823af47c2c6cd09bc4f7814038554ffd35e6e8b1cd0ed1843c10656c35cbf2",
+      "status": "full_scope_ai_review",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)"
     }
   },
   "scope": {
-    "editions": 3,
-    "translations": 2,
+    "editions": 4,
+    "translations": 3,
     "reviewedSections": [
       "Section 1: vector top-k global-query limitations and chunking trade-offs",
       "Section 2: graph relations, multi-step retrieval, global summaries, and hallucination limitations",
       "Section 3: GraphRAG scope and Microsoft implementation reference",
       "Section 4: indexing cost, model/schema selection, hybrid search, and database selection",
       "Section 5: conclusion claims and adoption caveat",
-      "English translation: same selected GraphRAG passages in Sections 1–5 checked against Japanese source"
+      "English translation: same selected GraphRAG passages in Sections 1–5 checked against Japanese source",
+      "German translation: full article compared against Japanese source, including all prose sections, terminology, diagrams, and links"
     ],
-    "note": "AI compared only the listed Japanese, Arabic, and English passages. Other paragraphs, diagrams, and language editions remain unreviewed."
+    "note": "AI reviewed the full German edition and selected passages in Arabic and English. All other article editions and languages remain unreviewed."
   },
   "reviews": {
     "post/graphrag-knowledge-graph-integration/index.ar.md": {
@@ -106,13 +113,49 @@
         "Only selected paragraphs in Sections 1–5 were compared; remaining paragraphs, diagrams, and language editions are unreviewed.",
         "Native-speaker review and deployed-page verification have not been performed."
       ]
+    },
+    "post/graphrag-knowledge-graph-integration/index.de.md": {
+      "source": "post/graphrag-knowledge-graph-integration/index.md",
+      "sourceHash": "edfae44cc9e6142ebf6e994ec655c26657c0ac85c81c8e820b56eac922f29561",
+      "translationHash": "e6823af47c2c6cd09bc4f7814038554ffd35e6e8b1cd0ed1843c10656c35cbf2",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all sections and conclusion in the complete German edition against the Japanese source. Corrected absolute claims about global vector search, chunk context loss, graph benefits, answer quality, and adoption."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked RAG, vector search, top-k retrieval, knowledge graph, nodes and edges, entity resolution, community summaries, local/global search, graph index, schema, hybrid search, and database terms across the full article."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The full article contains no mathematical formulas or derivations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams and their labels with the Japanese source; their structure and meaning align. The article contains no executable code examples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked that the German edition includes the source links for Microsoft Global Search, the GraphRAG overview, and the original Microsoft Research paper, and that each link supports its nearby claim."
+        }
+      },
+      "summary": "Completed an AI comparison of the full German article against the Japanese source, including all prose sections, terminology, both Mermaid diagrams, and links. Corrected overclaims and recorded this exact source and translation revision.",
+      "limitations": [
+        "AI review may miss German stylistic or language-specific issues; native-speaker review has not been performed.",
+        "The deployed page and rendered layout have not been checked."
+      ]
     }
   },
   "findings": [
     "Qualified the claim that vector search cannot answer global questions; simple top-k retrieval may struggle, while GraphRAG global search aggregates community summaries.",
     "Clarified that graph relationships can improve traceability but do not guarantee accurate answers or eliminate hallucinations.",
     "Qualified claims about context loss, indexing cost, model/schema choices, hybrid retrieval, and GraphRAG adoption.",
-    "Applied the same qualified GraphRAG claims to the English edition and checked them against the Japanese source and Microsoft primary documentation."
+    "Applied the same qualified GraphRAG claims to the English edition and checked them against the Japanese source and Microsoft primary documentation.",
+    "Compared the complete German edition; qualified unsupported guarantees about retrieval quality, hallucination reduction, cost, model and database selection, and future adoption."
   ],
   "referencesChecked": [
     "Microsoft GraphRAG Global Search: https://microsoft.github.io/graphrag/query/global_search/",
@@ -120,12 +163,11 @@
     "Microsoft Research, From Local to Global: A Graph RAG Approach to Query-Focused Summarization: https://www.microsoft.com/en-us/research/publication/from-local-to-global-a-graph-rag-approach-to-query-focused-summarization/"
   ],
   "notChecked": [
-    "Other article paragraphs and all languages except the listed Arabic passages.",
     "Mermaid diagrams, remaining internal/external links, native-speaker review, browser rendering, and publication verification.",
-    "All GraphRAG editions other than Japanese, Arabic, and English; remaining paragraphs and Mermaid diagrams in the article."
+    "All GraphRAG editions other than Japanese, Arabic, English, and German; native-speaker review and deployed-page verification."
   ],
   "remaining": [
-    "Continue Arabic review through remaining content, then check other translations and all other articles in priority order.",
-    "Perform required site integration/accessibility and publication checks after full review."
+    "Complete full-article comparison for Arabic and English, then review the remaining GraphRAG translations and all other articles in priority order.",
+    "Perform required site integration, accessibility, and publication checks after full review."
   ]
 }

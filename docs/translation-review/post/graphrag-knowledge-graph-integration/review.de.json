@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/graphrag-knowledge-graph-integration/index.de.md": {
+      "source": "post/graphrag-knowledge-graph-integration/index.md",
+      "sourceHash": "edfae44cc9e6142ebf6e994ec655c26657c0ac85c81c8e820b56eac922f29561",
+      "translationHash": "e6823af47c2c6cd09bc4f7814038554ffd35e6e8b1cd0ed1843c10656c35cbf2",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all sections and conclusion in the complete German edition against the Japanese source. Corrected absolute claims about global vector search, chunk context loss, graph benefits, answer quality, and adoption."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked RAG, vector search, top-k retrieval, knowledge graph, nodes and edges, entity resolution, community summaries, local/global search, graph index, schema, hybrid search, and database terms across the full article."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The full article contains no mathematical formulas or derivations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams and their labels with the Japanese source; their structure and meaning align. The article contains no executable code examples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked that the German edition includes the source links for Microsoft Global Search, the GraphRAG overview, and the original Microsoft Research paper, and that each link supports its nearby claim."
+        }
+      },
+      "summary": "Completed an AI comparison of the full German article against the Japanese source, including all prose sections, terminology, both Mermaid diagrams, and links. Corrected overclaims and recorded this exact source and translation revision.",
+      "limitations": [
+        "AI review may miss German stylistic or language-specific issues; native-speaker review has not been performed.",
+        "The deployed page and rendered layout have not been checked."
+      ]
+    }
+  }
+}
