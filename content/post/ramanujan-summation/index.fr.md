@@ -1,223 +1,162 @@
 ---
-title: "Sommation de Ramanujan - L'interprétation mathématique contre-intuitive où « 1+2+3+... = -1/12 »"
-description: "Que se passe-t-il si l'on additionne « 1+2+3+4+... » à l'infini ? En toute logique, cela devrait diverger vers l'infini, mais dans certains domaines des mathématiques, il est connu que le résultat étonnant est « -1/12 ». Cet article explique en détail la « sommation de Ramanujan » qui conduit à ce résultat contre-intuitif, en abordant son contexte mathématique et ses applications en physique."
+title: "Sommation de Ramanujan et sens régularisé de 1+2+3+…=-1/12"
+description: "La somme ordinaire des entiers positifs diverge, tandis que le prolongement analytique donne ζ(-1)=-1/12. Cet article distingue la sommation de Ramanujan de la régularisation zêta et présente la somme d'Abel, l'effet Casimir et la théorie des cordes bosoniques."
 slug: "ramanujan-summation"
 date: "2026-09-14T13:20:38+09:00"
 image: "eyecatch.jpg"
 categories: ["mathematics", "physics"]
 tags:
-  - "Série infinie"
+  - "Séries infinies"
   - "Prolongement analytique"
   - "Ramanujan"
   - "Fonction zêta"
   - "Mécanique quantique"
 ---
 
-## 1. Introduction : L'étrangeté de l'addition à l'infini
+## 1. Introduction : L'idée étrange d'additionner une infinité de termes
 
-Dans notre intuition quotidienne, si nous additionnons des nombres positifs indéfiniment, la somme augmentera sans limite. En d'autres termes, il est naturel de penser que si nous continuons le calcul de « $1 + 2 + 3 + 4 + \dots$ » à l'infini, le résultat sera **l'infini ( $\infty$ )**. Mathématiquement, on dit que la série « diverge ».
+Dans une addition ordinaire, les sommes partielles croissent sans limite lorsque l'on ajoute des nombres positifs. La série $1+2+3+4+\dots$ diverge donc vers $+\infty$ au sens usuel.
 
-Cependant, dans le monde des mathématiques avancées, telles que la physique théorique et l'analyse complexe, une valeur très étrange peut être attribuée à cette addition infinie. Voici la formule :
+Cependant, certaines méthodes de sommation ou de régularisation associent une valeur finie à des séries divergentes. Une écriture abrégée bien connue est
 
 $$
-1 + 2 + 3 + 4 + \dots = -\frac{1}{12}
+1+2+3+4+\dots=-\frac{1}{12}.
 $$
 
-Bien que nous additionnions des entiers positifs à l'infini, la somme devient inexplicablement une **fraction négative**. Ce résultat contre-intuitif est devenu célèbre lorsque le génie des mathématiques indien [Srinivasa Ramanujan](https://kenji.blog/fr/p/ramanujan/) l'a mentionné dans une lettre adressée au mathématicien britannique G. H. Hardy.
+Cela ne signifie pas que la somme ordinaire des entiers positifs est négative. Cette écriture abrège une valeur régularisée, par exemple celle qu'on obtient par prolongement analytique de la fonction zêta. Le mathématicien indien [Srinivasa Ramanujan](https://kenji.blog/fr/p/ramanujan/) a lui aussi étudié une méthode de sommation des séries divergentes, mais la sommation de Ramanujan et la régularisation zêta ont des définitions distinctes qu'il ne faut pas confondre.
 
-Dans cet article, nous expliquerons la méthode appelée « sommation de Ramanujan » ([Ramanujan Summation](https://kenji.blog/fr/p/ramanujan-summation/)), comment cette valeur étrange est dérivée, et comment elle est liée aux phénomènes physiques du monde réel.
+Cet article distingue les sommes ordinaires des valeurs régularisées, présente la sommation d'Abel et le prolongement analytique de la fonction zêta, puis explique comment des méthodes de régularisation apparentées interviennent dans les discussions sur l'effet Casimir et la théorie des cordes bosoniques.
 
 ---
 
-## 2. Séries divergentes et redéfinition de la « somme »
+## 2. Séries divergentes et différentes méthodes de sommation
 
-### Série de Grandi (Grandi's series)
+### La série de Grandi
 
-Pour comprendre la sommation de Ramanujan, examinons d'abord une autre série infinie un peu plus simple. Il s'agit de la série « $1 - 1 + 1 - 1 + \dots$ ». Elle est appelée la **série de Grandi**, d'après le nom de celui qui l'a découverte.
-
-$$
-S_1 = 1 - 1 + 1 - 1 + 1 - 1 + \dots
-$$
-
-Quelle est la somme de cette série ? Si nous changeons l'ordre d'addition et ajoutons des parenthèses, nous obtenons des résultats différents.
-
-1. Si **(1 - 1) + (1 - 1) + ...** on obtient $0 + 0 + \dots = 0$
-2. Si **1 - (1 - 1) - (1 - 1) - ...** on obtient $1 - 0 - 0 - \dots = 1$
-
-Ainsi, selon la façon de calculer, le résultat peut être $0$ ou $1$. Selon les définitions mathématiques standard, une telle série « diverge » et n'a pas de valeur définie. Cependant, en utilisant une astuce algébrique, une valeur intéressante peut être dérivée.
-
-Soustrayons $S_1$ du nombre entier 1 :
+Commençons par la série de Grandi :
 
 $$
-1 - S_1 = 1 - (1 - 1 + 1 - 1 + \dots)
-$$
-$$
-1 - S_1 = 1 - 1 + 1 - 1 + \dots = S_1
+1-1+1-1+\dots
 $$
 
-Par conséquent, nous obtenons $1 - S_1 = S_1$, et en résolvant ceci, nous trouvons **$S_1 = \frac{1}{2}$**.
-Puisque l'état oscille entre $0$ et $1$, il peut sembler intuitivement acceptable de lui attribuer leur moyenne, soit $\frac{1}{2}$.
+Ses sommes partielles ordinaires alternent entre $1$ et $0$ et n'ont donc pas de limite. La série diverge au sens usuel ; il n'est pas justifié de regrouper ses termes pour obtenir $0$ ou $1$.
 
-### Une autre série : La série alternée
-
-Considérons ensuite la série $S_2$ suivante :
+La sommation d'Abel est une autre méthode. Pour $0<x<1$, la série entière converge, puis on prend sa limite lorsque $x\to1^-$ :
 
 $$
-S_2 = 1 - 2 + 3 - 4 + 5 - \dots
+\lim_{x\to1^-}(1-x+x^2-x^3+\dots)
+=\lim_{x\to1^-}\frac{1}{1+x}=\frac{1}{2}.
 $$
 
-Imaginons l'opération consistant à l'additionner à elle-même. Le point clé est de décaler un peu l'addition.
+Ainsi, $1/2$ est la somme d'Abel de la série de Grandi, et non sa somme ordinaire.
+
+### Une autre série : la série alternée
+
+Considérons maintenant
 
 $$
-\begin{array}{rcrrrrrl}
-S_2 & = & 1 & -2 & +3 & -4 & +5 & -\dots \\
-{}+S_2 & = & & +1 & -2 & +3 & -4 & +\dots \\
-\hline
-2S_2 & = & 1 & -1 & +1 & -1 & +1 & -\dots
-\end{array}
+1-2+3-4+5-\dots.
 $$
 
-Comme vous l'avez peut-être remarqué, le côté droit correspond à la série de Grandi $S_1$ vue précédemment. Par conséquent,
+Cette série ne converge pas non plus au sens usuel. Pour $0<x<1$, sa série entière régularisée par la méthode d'Abel vaut
 
 $$
-2S_2 = S_1 = \frac{1}{2}
+1-2x+3x^2-4x^3+\dots=\frac{1}{(1+x)^2}.
 $$
 
-En résolvant ceci, nous obtenons **$S_2 = \frac{1}{4}$**.
+Sa limite lorsque $x\to1^-$ est $1/4$. C'est la somme d'Abel de la série alternée, et non sa somme ordinaire.
 
-### Enfin, vers la sommation de Ramanujan
+### Vers la sommation de Ramanujan
 
-Nous sommes maintenant prêts. Considérons le sujet principal, la somme de tous les nombres entiers naturels, $S$.
-
-$$
-S = 1 + 2 + 3 + 4 + 5 + 6 + \dots
-$$
-
-Soustrayons le $S_2$ précédent de ceci.
+Les sommes partielles ordinaires des entiers positifs croissent sans limite :
 
 $$
-S - S_2 = (1 + 2 + 3 + 4 + 5 + 6 + \dots) - (1 - 2 + 3 - 4 + 5 - 6 + \dots)
+1+2+3+4+\dots=+\infty\quad (\text{somme ordinaire}).
 $$
 
-En effectuant la soustraction terme à terme, les termes impairs s'annulent et les termes pairs doublent.
+Les raisonnements sur la somme d'Abel et les règles algébriques habituelles pour les sommes finies ne peuvent pas être appliqués sans justification aux séries divergentes. Par exemple, soustraire terme à terme $1-2+3-4+\dots$ de $1+2+3+\dots$ ne démontre pas l'existence d'une somme ordinaire finie.
 
-$$
-S - S_2 = 0 + 4 + 0 + 8 + 0 + 12 + \dots = 4 + 8 + 12 + \dots
-$$
-
-Le côté droit peut être factorisé par $4$.
-
-$$
-S - S_2 = 4(1 + 2 + 3 + \dots) = 4S
-$$
-
-Nous obtenons ainsi l'équation $S - S_2 = 4S$. En réorganisant les termes, on a :
-
-$$
--3S = S_2
-$$
-
-Comme nous avons trouvé précédemment que $S_2 = \frac{1}{4}$, nous pouvons substituer cette valeur.
-
-$$
--3S = \frac{1}{4}
-$$
-$$
-S = -\frac{1}{12}
-$$
-
-C'est ainsi qu'a été dérivée l'étonnante équation **$1 + 2 + 3 + 4 + \dots = -\frac{1}{12}$**.
+Il existe des méthodes de sommation et de régularisation qui associent des valeurs finies à des séries divergentes. La valeur connue $-1/12$ est la valeur $\zeta(-1)$ obtenue par prolongement analytique de la fonction zêta et apparaît dans d'autres contextes de régularisation ; ce n'est pas la somme ordinaire. Il faut préciser la méthode et sa définition ([Bietenholz, « From Ramanujan to renormalization »](https://arxiv.org/abs/2102.09371)).
 
 ---
 
 ## 3. Prolongement analytique et fonction zêta de [Riemann](https://kenji.blog/fr/p/riemann/)
 
-De telles opérations algébriques peuvent sembler, à première vue, n'être qu'un simple tour de passe-passe ou un sophisme. Appliquer sans condition les opérations arithmétiques habituelles aux séries divergentes n'est pas permis dans les mathématiques rigoureuses.
+Les manipulations algébriques parfois présentées pour les séries divergentes peuvent ressembler à des artifices. On ne peut pas appliquer des règles arithmétiques à une série divergente sans vérifier que les opérations sont valides.
 
-Cependant, ce résultat n'est en aucun cas dénué de sens. Dans les mathématiques modernes, cela peut être corroboré en utilisant le concept rigoureux de **prolongement analytique (Analytic Continuation)**.
+Le prolongement analytique fournit une méthode précise pour étendre une fonction au-delà du domaine où sa série initiale converge.
 
 ### La fonction zêta de [Riemann](https://kenji.blog/fr/p/riemann/)
 
-Pour expliquer le prolongement analytique, nous introduisons la **fonction zêta de [Riemann](https://kenji.blog/fr/p/riemann/)** $\zeta(s)$. La fonction zêta est définie comme suit :
+Pour les nombres complexes $s$ tels que $\operatorname{Re}(s)>1$, la fonction zêta de Riemann est définie par la série convergente
 
 $$
-\zeta(s) = 1^{-s} + 2^{-s} + 3^{-s} + 4^{-s} + \dots = \sum_{n=1}^{\infty} \frac{1}{n^s}
+\zeta(s)=\sum_{n=1}^{\infty}\frac{1}{n^s}
+=1^{-s}+2^{-s}+3^{-s}+4^{-s}+\dots.
 $$
 
-Ici, $s$ est un nombre complexe. Cette série ne converge et n'a une valeur finie que lorsque la partie réelle de $s$ est supérieure à $1$ ( $\text{Re}(s) > 1$ ).
-
-Par exemple, lorsque $s = 2$, cela devient le célèbre problème de Bâle, et il est connu qu'elle converge vers $\zeta(2) = \frac{\pi^2}{6}$.
+Pour $s=2$, on retrouve le problème de Bâle, avec $\zeta(2)=\pi^2/6$.
 
 ### Extension par prolongement analytique
 
-Alors, que se passe-t-il si l'on remplace $s$ par $-1$ ?
+Pour $s=-1$, la série initiale $\sum_{n=1}^{\infty}n^{-s}$ ne converge pas, mais la fonction zêta prolongée analytiquement possède une valeur en ce point :
 
 $$
-\zeta(-1) = 1^1 + 2^1 + 3^1 + 4^1 + \dots = 1 + 2 + 3 + 4 + \dots
+\zeta(-1)=-\frac{B_2}{2}=-\frac{1}{12},
 $$
 
-C'est exactement la somme de tous les entiers naturels que nous recherchons. Cependant, comme $s = -1$ est en dehors du domaine de convergence dans la définition originale de la fonction zêta, elle ne peut pas être calculée directement.
-
-Les mathématiciens utilisent alors une technique appelée **prolongement analytique**. Il s'agit d'une méthode pour étendre une fonction lisse définie dans un certain domaine vers un domaine plus vaste où elle n'était pas définie à l'origine, tout en conservant ses propriétés (telles que la dérivabilité).
-
-```mermaid
-graph TD
-    A["Fonction zêta Re(s) > 1"] -->|"Prolongement analytique"| B["Extension à tout le plan complexe"]
-    B --> C["Substitution de s = -1"]
-    C --> D["ζ(-1) = -1/12"]
-```
-
-[Riemann](https://kenji.blog/fr/p/riemann/) a prouvé que la fonction zêta peut être étendue de manière unique à l'ensemble du plan complexe (à l'exception du pôle en $s=1$). Si l'on calcule la valeur pour $s = -1$ dans la fonction zêta étendue, on découvre remarquablement que le résultat est **$-\frac{1}{12}$**.
-
-En d'autres termes, l'équation « $1+2+3+... = -1/12$ » n'est pas justifiée comme une « somme au sens habituel », mais comme une « valeur au sens du prolongement analytique via la fonction zêta ».
+où $B_2=1/6$ est le deuxième nombre de Bernoulli. Ainsi, $-1/12$ est la valeur obtenue par prolongement analytique, c'est-à-dire la valeur régularisée par la fonction zêta. Écrire $1+2+3+\dots=-1/12$ est une notation abrégée qui omet cette régularisation ; cela ne signifie pas que la somme ordinaire soit négative. Le lien avec la sommation de Ramanujan dépend lui aussi de la méthode de sommation précise employée ([Bietenholz, « Ramanujan summation and the Casimir effect »](https://arxiv.org/abs/2201.00076)).
 
 ---
 
-## 4. Exemples pratiques en physique : Effet Casimir et théorie des supercordes
+## 4. Applications en physique : effet Casimir et théorie des cordes bosoniques
 
-Cette valeur de $-\frac{1}{12}$ ne se limite pas à un simple puzzle mathématique. Étonnamment, cette valeur apparaît également dans le monde physique réel, et ses effets ont été observés par des expériences.
+La valeur $-1/12$ apparaît aussi dans les discussions sur la régularisation des sommes divergentes de modes en physique. À elle seule, elle n'explique pas une force mesurée expérimentalement.
 
-### Effet Casimir
+### L'effet Casimir
 
-Dans le monde de la mécanique quantique, même dans un vide parfait, l'énergie n'est pas nulle. Une énergie appelée « énergie du point zéro » fluctue constamment.
+Les fréquences permises d'un champ quantique dépendent de ses conditions aux limites. Dans l'effet Casimir, la disposition des plaques conductrices modifie les modes du champ électromagnétique et produit une force entre les plaques.
 
-En 1948, le physicien néerlandais Hendrik Casimir a prédit que si deux plaques métalliques sont placées parallèlement avec un très petit espace dans le vide, une force d'attraction s'exercerait entre elles. C'est ce qu'on appelle **l'effet Casimir**.
+L'énergie de point zéro $\frac{1}{2}\sum\hbar\omega$ diverge pour chaque configuration. Pour calculer la force physique, on compare la configuration à une référence où les plaques sont séparées d'une distance infinie et on régularise la différence si nécessaire. Pour deux plaques conductrices idéales et parallèles, l'énergie par unité de surface et la pression sont
 
-Lors du calcul de cette force d'attraction, il est nécessaire d'additionner les énergies d'une infinité de modes (fréquences) d'ondes électromagnétiques existant entre les plaques métalliques. Dans cette formule, c'est précisément la série divergente $\sum_{n=1}^{\infty} n = 1 + 2 + 3 + \dots$ qui apparaît.
+$$
+\frac{E}{A}=-\frac{\pi^2\hbar c}{720a^3},\qquad
+P=-\frac{\pi^2\hbar c}{240a^4}.
+$$
 
-Pour traiter cet infini, les physiciens utilisent la régularisation de la fonction zêta (dans le cadre d'une méthode de renormalisation), et en remplaçant cette somme par $-\frac{1}{12}$, le résultat du calcul dérive une force finie. De plus, ce qui est important, c'est que **le résultat de ce calcul correspond parfaitement aux mesures réelles expérimentales**.
+Le calcul porte sur l'ensemble du spectre des modes ; il ne consiste pas simplement à remplacer $1+2+3+\dots$ par $-1/12$ ([Casimir, 1948](https://web.mit.edu/kardar/www/research/seminars/Casimir/Casimir1948.pdf), [Bietenholz, 2022](https://arxiv.org/abs/2201.00076)).
+
+La régularisation par la fonction zêta est l'une des méthodes permettant de traiter ce type de somme de modes. La régularisation est un outil de calcul ; elle ne transforme pas une somme ordinaire divergente en série convergente.
 
 ### Théorie des cordes bosoniques
 
-De plus, cette valeur joue un rôle important dans le modèle initial de la théorie des supercordes (théorie des cordes bosoniques), qui traite toute la matière de l'univers comme des « cordes » unidimensionnelles.
-
-Pour que la théorie des cordes bosoniques soit mathématiquement cohérente, le nombre de dimensions de l'espace-temps, $D$, doit remplir certaines conditions. Lors du processus d'addition des énergies des modes de vibration de la corde, la somme infinie $1 + 2 + 3 + \dots$ apparaît de nouveau, et si elle est définie à $-\frac{1}{12}$, l'équation devient la suivante :
+La théorie des cordes bosoniques est une théorie distincte, et non une version primitive de la théorie des supercordes. Dans la quantification standard en jauge du cône de lumière d'une corde bosonique en espace-temps plat, il existe $D-2$ modes transverses physiques. La régularisation zêta de leur énergie de point zéro donne l'intercept $a$ du spectre de la corde ouverte :
 
 $$
-\frac{D - 2}{2} \times \left(-\frac{1}{12}\right) + 1 = 0
+a=-\frac{D-2}{2}\sum_{n=1}^{\infty}n
+\;\overset{\text{régularisation zêta}}{=}\;
+\frac{D-2}{24}.
 $$
 
-En résolvant ceci, nous obtenons $D = 26$. Cela signifie que l'on en déduit que la théorie des cordes bosoniques ne peut exister que dans un **espace-temps à 26 dimensions**. (Plus tard, dans la théorie des supercordes incluant les fermions, cela devient 10 dimensions, mais la structure mathématique sous-jacente est similaire.)
+Pour que le spectre standard de la corde ouverte préserve la symétrie de Lorentz, il faut $a=1$. On obtient alors la dimension critique $D=26$. Ce résultat découle de la régularisation de l'énergie de point zéro des oscillateurs et d'une condition de cohérence de la théorie quantique ; il ne signifie pas que la somme ordinaire vaut $-1/12$.
+
+La dimension critique de la théorie des supercordes est $10$ et découle de conditions de cohérence dans une théorie qui inclut des fermions. Elle ne résulte pas de l'application directe du calcul précédent pour la corde bosonique ([Krishnan, « An Invitation to String Theory »](https://arxiv.org/abs/hep-th/0603102)).
 
 ---
 
 ## 5. Conclusion
 
-Pour quiconque voit l'équation « $1 + 2 + 3 + 4 + \dots = -\frac{1}{12}$ » pour la première fois, elle peut sembler être une erreur flagrante ou un sophisme. En effet, selon la définition de « l'addition » que nous utilisons quotidiennement, cette série diverge vers l'infini.
+La notation abrégée $1+2+3+4+\dots=-1/12$ peut induire en erreur si l'on ne distingue pas la somme ordinaire d'une valeur régularisée. Les sommes partielles ordinaires divergent vers $+\infty$ ; $-1/12$ est une valeur associée à une méthode de sommation ou de régularisation explicitement indiquée, comme le prolongement analytique de la fonction zêta.
 
-Cependant, lorsque les mathématiques ont utilisé l'outil du « prolongement analytique » pour étendre le concept de fonction, un nouveau paysage s'est ouvert. Plus étonnant encore, ce concept abstrait, exploré par les mathématiciens par pure curiosité intellectuelle, est devenu plus tard une pièce de puzzle essentielle pour percer les mystères de la structure de l'univers dans la physique de pointe, telle que la mécanique quantique et la théorie des cordes.
+Le prolongement analytique et la régularisation sont des outils mathématiques permettant d'étendre des fonctions ou de traiter des sommes divergentes de modes. Lorsqu'on les utilise, il faut préciser leur définition et les conditions appliquées dans le calcul physique.
 
-La sommation de Ramanujan est l'un des exemples les plus beaux de la profondeur des mathématiques et des connexions mystérieuses qui existent entre les mathématiques et la physique.
+La sommation de Ramanujan illustre les différences subtiles entre les méthodes de sommation et les outils mathématiques employés en physique.
 
 ```mermaid
 graph LR
-    Subgraph1["Exploration mathématique"]
-    A1["Séries divergentes"] -->|"Traitement algébrique"| A2["Sommation de Ramanujan"]
+    A1["La somme ordinaire diverge"] -->|"Préciser la méthode de sommation"| A2["Valeur régularisée (méthode indiquée)"]
     A3["Fonction zêta de Riemann"] -->|"Prolongement analytique"| A2
-    
-    Subgraph2["Applications physiques"]
-    A2 -->|"Régularisation de la fonction zêta"| B1["Calcul de l'effet Casimir"]
-    A2 -->|"Détermination des dimensions"| B2["Théorie des supercordes (26 dimensions)"]
-    
-    B1 --> C["Démonstration expérimentale"]
+    A2 -->|"Régularisation zêta"| B1["Calcul de l'effet Casimir"]
+    A2 -->|"Régularisation zêta et condition de cohérence"| B2["Corde bosonique (D=26)"]
+    B1 --> C["Différence entre configurations"]
 ```
