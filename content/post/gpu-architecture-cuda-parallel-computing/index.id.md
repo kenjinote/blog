@@ -46,7 +46,7 @@ Divergensi dapat mengurangi pemanfaatan lane atau menambah jumlah instruksi yang
 
 ## Bab 3: Anatomi Perangkat Keras Streaming Multiprocessor (SM)
 
-GPU dikonfigurasi sebagai kumpulan dari banyak **Streaming Multiprocessor (SM)**. SM adalah mesin komputasi GPU yang sebenarnya. Dalam arsitektur terbaru (misalnya Hopper H100), lebih dari 100 SM disematkan pada satu die GPU.
+GPU dikonfigurasi sebagai kumpulan dari banyak **Streaming Multiprocessor (SM)**. SM adalah mesin komputasi GPU yang sebenarnya. Dalam arsitektur terbaru (misalnya Hopper H100), lebih dari 100 SM disematkan pada satu die GPU. Dokumen arsitektur H100 NVIDIA mencantumkan 132 SM untuk H100 SXM5 dan 114 SM untuk H100 PCIe. [NVIDIA H100 GPU Architecture Whitepaper](https://resources.nvidia.com/en-us-hopper-architecture)
 
 ### 3.1 Konfigurasi Pipeline Internal SM
 SM selanjutnya dibagi secara internal ke dalam beberapa sub-partisi (biasanya empat), yang masing-masing memiliki penjadwal warp dan unit dispatch independen.
@@ -208,7 +208,7 @@ Divergensi dapat mengurangi pemanfaatan lane atau menambah jumlah instruksi yang
 
 ## Suplemen Tambahan Bab 3: Anatomi Perangkat Keras Streaming Multiprocessor (SM)
 
-Prosesor komputasi grafis dikonfigurasi sebagai kumpulan dari banyak **Streaming Multiprocessor (SM)**. SM adalah mesin komputasi yang sebenarnya. Dalam arsitektur terbaru (misalnya Hopper H100), lebih dari 100 SM disematkan pada satu die prosesor komputasi grafis.
+Prosesor komputasi grafis dikonfigurasi sebagai kumpulan dari banyak **Streaming Multiprocessor (SM)**. SM adalah mesin komputasi yang sebenarnya. Dalam arsitektur terbaru (misalnya Hopper H100), lebih dari 100 SM disematkan pada satu die prosesor komputasi grafis. Dokumen arsitektur H100 NVIDIA mencantumkan 132 SM untuk H100 SXM5 dan 114 SM untuk H100 PCIe. [NVIDIA H100 GPU Architecture Whitepaper](https://resources.nvidia.com/en-us-hopper-architecture)
 
 ### 3.1 Konfigurasi Pipeline Internal SM
 SM selanjutnya dibagi secara internal ke dalam beberapa sub-partisi (biasanya empat), yang masing-masing memiliki penjadwal warp dan unit dispatch independen.

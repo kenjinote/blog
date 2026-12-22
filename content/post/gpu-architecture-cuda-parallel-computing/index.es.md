@@ -46,7 +46,7 @@ La divergencia puede reducir la utilización de las lanes o aumentar las instruc
 
 ## Capítulo 3: Anatomía del hardware del Multiprocesador de Transmisión (SM)
 
-La GPU está compuesta por un conjunto de numerosos **Multiprocesadores de Transmisión (SM: Streaming Multiprocessor)**. El SM es el verdadero motor de cálculo de la GPU. En arquitecturas modernas (ej: Hopper H100), hay más de 100 SM integrados en un solo chip de GPU.
+La GPU está compuesta por un conjunto de numerosos **Multiprocesadores de Transmisión (SM: Streaming Multiprocessor)**. El SM es el verdadero motor de cálculo de la GPU. En arquitecturas modernas (ej: Hopper H100), hay más de 100 SM integrados en un solo chip de GPU. El documento de arquitectura H100 de NVIDIA indica 132 SM para H100 SXM5 y 114 SM para H100 PCIe. [NVIDIA H100 GPU Architecture Whitepaper](https://resources.nvidia.com/en-us-hopper-architecture)
 
 ### 3.1 Estructura del pipeline dentro del SM
 El SM se divide internamente en varias subparticiones (generalmente 4), cada una con su propio programador de warps (Warp Scheduler) y unidad de despacho (Dispatch Unit).
@@ -208,7 +208,7 @@ La divergencia puede reducir la utilización de las lanes o aumentar las instruc
 
 ## Suplemento al Capítulo 3: Anatomía del hardware del Multiprocesador de Transmisión (SM)
 
-El procesador de cálculo gráfico está compuesto por un conjunto de numerosos **Multiprocesadores de Transmisión (SM: Streaming Multiprocessor)**. El SM es el verdadero motor de cálculo del procesador de cálculo gráfico. En arquitecturas modernas (ej: Hopper H100), hay más de 100 SM integrados en un solo chip de procesador de cálculo gráfico.
+El procesador de cálculo gráfico está compuesto por un conjunto de numerosos **Multiprocesadores de Transmisión (SM: Streaming Multiprocessor)**. El SM es el verdadero motor de cálculo del procesador de cálculo gráfico. En arquitecturas modernas (ej: Hopper H100), hay más de 100 SM integrados en un solo chip de procesador de cálculo gráfico. El documento de arquitectura H100 de NVIDIA indica 132 SM para H100 SXM5 y 114 SM para H100 PCIe. [NVIDIA H100 GPU Architecture Whitepaper](https://resources.nvidia.com/en-us-hopper-architecture)
 
 ### 3.1 Estructura del pipeline dentro del SM
 El SM se divide internamente en varias subparticiones (generalmente 4), cada una con su propio programador de warps (Warp Scheduler) y unidad de despacho (Dispatch Unit).

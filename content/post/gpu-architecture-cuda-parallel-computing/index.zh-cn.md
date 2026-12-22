@@ -46,7 +46,7 @@ GPU以32个线程组成的warp组织执行。warp调度器会选择就绪的warp
 
 ## 第3章：流式多处理器（SM）的硬件解剖
 
-GPU是由大量**流式多处理器（SM: Streaming Multiprocessor）**集合而成的。SM才是GPU真正的计算引擎。在最新的架构（例如：Hopper H100）中，单个GPU芯片上搭载了100多个SM。
+GPU是由大量**流式多处理器（SM: Streaming Multiprocessor）**集合而成的。SM才是GPU真正的计算引擎。在最新的架构（例如：Hopper H100）中，单个GPU芯片上搭载了100多个SM。 NVIDIA的H100架构白皮书列出：H100 SXM5有132个SM，H100 PCIe有114个SM。 [NVIDIA H100 GPU Architecture Whitepaper](https://resources.nvidia.com/en-us-hopper-architecture)
 
 ### 3.1 SM内部的流水线构成
 SM内部进一步被划分为多个子分区（通常是4个），每个分区拥有独立的Warp调度器和调度单元。
@@ -208,7 +208,7 @@ GPU以32个线程组成的warp组织执行。warp调度器会选择就绪的warp
 
 ## 补充第3章的说明：流式多处理器（SM）的硬件解剖
 
-图形运算处理器是由大量**流式多处理器（SM: Streaming Multiprocessor）**集合而成的。SM才是图形运算处理器真正的计算引擎。在最新的架构（例如：Hopper H100）中，单个图形运算处理器芯片上搭载了100多个SM。
+图形运算处理器是由大量**流式多处理器（SM: Streaming Multiprocessor）**集合而成的。SM才是图形运算处理器真正的计算引擎。在最新的架构（例如：Hopper H100）中，单个图形运算处理器芯片上搭载了100多个SM。 NVIDIA的H100架构白皮书列出：H100 SXM5有132个SM，H100 PCIe有114个SM。 [NVIDIA H100 GPU Architecture Whitepaper](https://resources.nvidia.com/en-us-hopper-architecture)
 
 ### 3.1 SM内部的流水线构成
 SM内部进一步被划分为多个子分区（通常是4个），每个分区拥有独立的Warp调度器和调度单元。

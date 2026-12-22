@@ -46,7 +46,7 @@ CUDA의 SIMT 모델에서는 워프의 활성 레인에 공통 명령어를 발�
 
 ## 제3장: 스트리밍 멀티프로세서(SM)의 하드웨어 해부
 
-GPU는 다수의 **스트리밍 멀티프로세서(SM: Streaming Multiprocessor)**의 집합체로 구성되어 있습니다. SM이야말로 GPU의 진정한 계산 엔진입니다. 최신 아키텍처(예: Hopper H100)에서는 하나의 GPU 다이에 100개 이상의 SM이 탑재되어 있습니다.
+GPU는 다수의 **스트리밍 멀티프로세서(SM: Streaming Multiprocessor)**의 집합체로 구성되어 있습니다. SM이야말로 GPU의 진정한 계산 엔진입니다. 최신 아키텍처(예: Hopper H100)에서는 하나의 GPU 다이에 100개 이상의 SM이 탑재되어 있습니다. NVIDIA H100 아키텍처 백서는 H100 SXM5에 132개 SM, H100 PCIe에 114개 SM이 있다고 명시합니다. [NVIDIA H100 GPU Architecture Whitepaper](https://resources.nvidia.com/en-us-hopper-architecture)
 
 ### 3.1 SM 내부의 파이프라인 구성
 SM은 내부에 다시 여러 개의 서브 파티션(보통 4개)으로 분할되어 있으며, 각각이 독립적인 워프 스케줄러와 디스패치 유닛을 가지고 있습니다.
@@ -208,7 +208,7 @@ CUDA의 SIMT 모델에서는 워프의 활성 레인에 공통 명령어를 발�
 
 ## 추보 제3장의 보충: 스트리밍 멀티프로세서(SM)의 하드웨어 해부
 
-그래픽스 연산 프로세서는 다수의 **스트리밍 멀티프로세서(SM: Streaming Multiprocessor)**의 집합체로 구성되어 있습니다. SM이야말로 그래픽스 연산 프로세서의 진정한 계산 엔진입니다. 최신 아키텍처(예: Hopper H100)에서는 하나의 그래픽스 연산 프로세서 다이에 100개 이상의 SM이 탑재되어 있습니다.
+그래픽스 연산 프로세서는 다수의 **스트리밍 멀티프로세서(SM: Streaming Multiprocessor)**의 집합체로 구성되어 있습니다. SM이야말로 그래픽스 연산 프로세서의 진정한 계산 엔진입니다. 최신 아키텍처(예: Hopper H100)에서는 하나의 그래픽스 연산 프로세서 다이에 100개 이상의 SM이 탑재되어 있습니다. NVIDIA H100 아키텍처 백서는 H100 SXM5에 132개 SM, H100 PCIe에 114개 SM이 있다고 명시합니다. [NVIDIA H100 GPU Architecture Whitepaper](https://resources.nvidia.com/en-us-hopper-architecture)
 
 ### 3.1 SM 내부의 파이프라인 구성
 SM은 내부에 다시 여러 개의 서브 파티션(보통 4개)으로 분할되어 있으며, 각각이 독립적인 워프 스케줄러와 디스패치 유닛을 가지고 있습니다.

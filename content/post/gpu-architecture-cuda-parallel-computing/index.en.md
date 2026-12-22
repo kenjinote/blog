@@ -46,7 +46,7 @@ Divergence can reduce lane utilization or increase the instructions executed. It
 
 ## Chapter 3: Hardware Anatomy of the Streaming Multiprocessor (SM)
 
-A GPU is constructed as a collection of numerous **Streaming Multiprocessors (SMs)**. The SM is the true computation engine of the GPU. In modern architectures (e.g., Hopper H100), over 100 SMs are mounted on a single GPU die.
+A GPU is constructed as a collection of numerous **Streaming Multiprocessors (SMs)**. The SM is the true computation engine of the GPU. In modern architectures (e.g., Hopper H100), over 100 SMs are mounted on a single GPU die. NVIDIA’s H100 architecture whitepaper lists 132 SMs for H100 SXM5 and 114 SMs for H100 PCIe. [NVIDIA H100 GPU Architecture Whitepaper](https://resources.nvidia.com/en-us-hopper-architecture)
 
 ### 3.1 Pipeline Structure Inside the SM
 An SM is internally further divided into multiple sub-partitions (usually four), each with an independent warp scheduler and dispatch unit.
@@ -207,7 +207,7 @@ Divergence can reduce lane utilization or increase the instructions executed. It
 
 ## Supplement Chapter 3: Hardware Anatomy of the Streaming Multiprocessor (SM)
 
-A graphics processing unit is constructed as a collection of numerous **Streaming Multiprocessors (SMs)**. The SM is the true computation engine of the graphics processing unit. In modern architectures (e.g., Hopper H100), over 100 SMs are mounted on a single graphics processing unit die.
+A graphics processing unit is constructed as a collection of numerous **Streaming Multiprocessors (SMs)**. The SM is the true computation engine of the graphics processing unit. In modern architectures (e.g., Hopper H100), over 100 SMs are mounted on a single graphics processing unit die. NVIDIA’s H100 architecture whitepaper lists 132 SMs for H100 SXM5 and 114 SMs for H100 PCIe. [NVIDIA H100 GPU Architecture Whitepaper](https://resources.nvidia.com/en-us-hopper-architecture)
 
 ### 3.1 Pipeline Structure Inside the SM
 An SM is internally further divided into multiple sub-partitions (usually four), each with an independent warp scheduler and dispatch unit.

@@ -46,7 +46,7 @@ GPU以32個執行緒組成的warp來組織執行。warp排程器會選擇就緒�
 
 ## 第3章：串流多處理器（SM）的硬體解剖
 
-GPU是由多個**串流多處理器（SM: Streaming Multiprocessor）**的集合體所構成。SM正是GPU真正的運算引擎。在最新的架構（例：Hopper H100）中，單一GPU晶粒上搭載了超過100個SM。
+GPU是由多個**串流多處理器（SM: Streaming Multiprocessor）**的集合體所構成。SM正是GPU真正的運算引擎。在最新的架構（例：Hopper H100）中，單一GPU晶粒上搭載了超過100個SM。 NVIDIA的H100架構白皮書列出：H100 SXM5有132個SM，H100 PCIe有114個SM。 [NVIDIA H100 GPU Architecture Whitepaper](https://resources.nvidia.com/en-us-hopper-architecture)
 
 ### 3.1 SM內部的管線結構
 SM內部進一步被分割為多個子分割區（通常是4個），每個分割區都有獨立的Warp排程器與派發單元。
@@ -208,7 +208,7 @@ GPU以32個執行緒組成的warp來組織執行。warp排程器會選擇就緒�
 
 ## 追補第3章的補充：串流多處理器（SM）的硬體解剖
 
-圖形運算處理器是由多個**串流多處理器（SM: Streaming Multiprocessor）**的集合體所構成。SM正是圖形運算處理器真正的運算引擎。在最新的架構（例：Hopper H100）中，單一圖形運算處理器晶粒上搭載了超過100個SM。
+圖形運算處理器是由多個**串流多處理器（SM: Streaming Multiprocessor）**的集合體所構成。SM正是圖形運算處理器真正的運算引擎。在最新的架構（例：Hopper H100）中，單一圖形運算處理器晶粒上搭載了超過100個SM。 NVIDIA的H100架構白皮書列出：H100 SXM5有132個SM，H100 PCIe有114個SM。 [NVIDIA H100 GPU Architecture Whitepaper](https://resources.nvidia.com/en-us-hopper-architecture)
 
 ### 3.1 SM內部的管線結構
 SM內部進一步被分割為多個子分割區（通常是4個），每個分割區都有獨立的Warp排程器與派發單元。

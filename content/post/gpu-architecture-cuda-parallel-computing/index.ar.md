@@ -46,7 +46,7 @@ image: "eyecatch.jpg"
 
 ## الفصل 3: تشريح أجهزة المعالج المتعدد المتدفق (SM)
 
-تتكون وحدة معالجة الرسومات من مجموعة من **المعالجات المتعددة المتدفقة (SM: Streaming Multiprocessors)**. SM هو محرك الحساب الحقيقي لوحدة معالجة الرسومات. في البنى الحديثة (مثل Hopper H100)، تحتوي شريحة وحدة معالجة الرسومات الواحدة على أكثر من 100 SM.
+تتكون وحدة معالجة الرسومات من مجموعة من **المعالجات المتعددة المتدفقة (SM: Streaming Multiprocessors)**. SM هو محرك الحساب الحقيقي لوحدة معالجة الرسومات. في البنى الحديثة (مثل Hopper H100)، تحتوي شريحة وحدة معالجة الرسومات الواحدة على أكثر من 100 SM. وتذكر وثيقة بنية H100 من NVIDIA أن H100 SXM5 يضم 132 وحدة SM وأن H100 PCIe يضم 114 وحدة SM. [NVIDIA H100 GPU Architecture Whitepaper](https://resources.nvidia.com/en-us-hopper-architecture)
 
 ### 3.1 هيكل خط الأنابيب داخل SM
 ينقسم SM داخليًا إلى أقسام فرعية متعددة (عادةً 4)، لكل منها مجدول Warp ووحدة إرسال مستقلة.
@@ -346,7 +346,7 @@ __global__ void transposeSharedOptimized(float *odata, const float *idata, int w
 ## المراجع وقائمة القراءة الموصى بها
 
 1. **NVIDIA CUDA C++ Programming Guide**: مرجع رسمي لنموذج تنفيذ CUDA والذاكرة وميزات البرمجة ([CUDA C++ Programming Guide](https://docs.nvidia.com/cuda/cuda-c-programming-guide/)).
-2. **NVIDIA Hopper Architecture In-Depth**: مادة رسمية من NVIDIA عن SM وTensor Core وFP8 وTransformer Engine في جيل Hopper. التفاصيل خاصة بالجيل والمنتج ([NVIDIA Hopper Architecture In-Depth](https://developer.nvidia.com/blog/nvidia-hopper-architecture-in-depth/)).
+2. **NVIDIA Hopper Architecture In-Depth**: مادة رسمية من NVIDIA عن SM وTensor Core وFP8 وTransformer Engine في جيل Hopper. التفاصيل خاصة بالجيل والمنتج ([NVIDIA Hopper Architecture In-Depth](https://developer.nvidia.com/blog/nvidia-hopper-architecture-in-depth/)). [NVIDIA H100 GPU Architecture Whitepaper](https://resources.nvidia.com/en-us-hopper-architecture).
 3. **Computer Architecture: A Quantitative Approach (John L. Hennessy, David A. Patterson)**.
 4. **Programming Massively Parallel Processors: A Hands-on Approach (David B. Kirk, Wen-mei W. Hwu)**.
 5. **Dissecting the NVIDIA Volta GPU Architecture via Microbenchmarking**: تقرير بحثي يدرس البنية الدقيقة لـVolta باستخدام القياس المصغر وتحليل التعليمات. تنطبق نتائجه على تكوين Volta المختبر ولا ينبغي تعميمها مباشرة على الأجيال اللاحقة ([arXiv:1804.06826](https://arxiv.org/abs/1804.06826)).

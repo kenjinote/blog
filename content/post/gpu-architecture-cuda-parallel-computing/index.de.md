@@ -46,7 +46,7 @@ Divergenz kann die Lane-Auslastung senken oder die Zahl ausgeführter Instruktio
 
 ## Kapitel 3: Hardware-Anatomie des Streaming Multiprocessors (SM)
 
-Die GPU ist als Ansammlung zahlreicher **Streaming Multiprocessors (SM)** aufgebaut. Der SM ist die wahre Berechnungsmaschine der GPU. In der neuesten Architektur (z.B. Hopper H100) sind über 100 SMs auf einem einzigen GPU-Die untergebracht.
+Die GPU ist als Ansammlung zahlreicher **Streaming Multiprocessors (SM)** aufgebaut. Der SM ist die wahre Berechnungsmaschine der GPU. In der neuesten Architektur (z.B. Hopper H100) sind über 100 SMs auf einem einzigen GPU-Die untergebracht. Das NVIDIA-H100-Architektur-Whitepaper nennt 132 SMs für H100 SXM5 und 114 SMs für H100 PCIe. [NVIDIA H100 GPU Architecture Whitepaper](https://resources.nvidia.com/en-us-hopper-architecture)
 
 ### 3.1 Die Pipeline-Struktur im Inneren des SM
 Ein SM ist intern weiter in mehrere Unterpartitionen (normalerweise 4) unterteilt, von denen jede einen unabhängigen Warp-Scheduler und eine Dispatch-Einheit hat.
@@ -208,7 +208,7 @@ Divergenz kann die Lane-Auslastung senken oder die Zahl ausgeführter Instruktio
 
 ## Ergänzung zu Kapitel 3: Hardware-Anatomie des Streaming Multiprocessors (SM)
 
-Ein Grafikprozessor ist als Ansammlung zahlreicher **Streaming Multiprocessors (SM)** aufgebaut. Der SM ist die wahre Berechnungsmaschine des Grafikprozessors. In der neuesten Architektur (z.B. Hopper H100) sind über 100 SMs auf einem einzigen Grafikprozessor-Die untergebracht.
+Ein Grafikprozessor ist als Ansammlung zahlreicher **Streaming Multiprocessors (SM)** aufgebaut. Der SM ist die wahre Berechnungsmaschine des Grafikprozessors. In der neuesten Architektur (z.B. Hopper H100) sind über 100 SMs auf einem einzigen Grafikprozessor-Die untergebracht. Das NVIDIA-H100-Architektur-Whitepaper nennt 132 SMs für H100 SXM5 und 114 SMs für H100 PCIe. [NVIDIA H100 GPU Architecture Whitepaper](https://resources.nvidia.com/en-us-hopper-architecture)
 
 ### 3.1 Die Pipeline-Struktur im Inneren des SM
 Ein SM ist intern weiter in mehrere Unterpartitionen (normalerweise 4) unterteilt, von denen jede einen unabhängigen Warp-Scheduler und eine Dispatch-Einheit hat.

@@ -46,7 +46,7 @@ La divergence peut réduire l’utilisation des lanes ou augmenter le nombre d�
 
 ## Chapitre 3 : Anatomie matérielle du Streaming Multiprocessor (SM)
 
-Le GPU est structuré comme un ensemble de nombreux **Streaming Multiprocessors (SM)**. Le SM est le véritable moteur de calcul du GPU. Dans les architectures récentes (ex. Hopper H100), une seule puce GPU intègre plus de 100 SM.
+Le GPU est structuré comme un ensemble de nombreux **Streaming Multiprocessors (SM)**. Le SM est le véritable moteur de calcul du GPU. Dans les architectures récentes (ex. Hopper H100), une seule puce GPU intègre plus de 100 SM. Le livre blanc de NVIDIA sur l’architecture H100 indique 132 SM pour le H100 SXM5 et 114 SM pour le H100 PCIe. [NVIDIA H100 GPU Architecture Whitepaper](https://resources.nvidia.com/en-us-hopper-architecture)
 
 ### 3.1 La structure du pipeline à l'intérieur du SM
 Un SM est subdivisé en plusieurs sous-partitions (généralement 4), chacune possédant un ordonnanceur de warp (warp scheduler) et une unité de dispatch indépendants.
@@ -208,7 +208,7 @@ La divergence peut réduire l’utilisation des lanes ou augmenter le nombre d�
 
 ## Supplément du Chapitre 3 : Anatomie matérielle du Streaming Multiprocessor (SM)
 
-Le processeur de calcul graphique est structuré comme un ensemble de nombreux **Streaming Multiprocessors (SM)**. Le SM est le véritable moteur de calcul du processeur de calcul graphique. Dans les architectures récentes (ex. Hopper H100), une seule puce (die) de processeur de calcul graphique intègre plus de 100 SM.
+Le processeur de calcul graphique est structuré comme un ensemble de nombreux **Streaming Multiprocessors (SM)**. Le SM est le véritable moteur de calcul du processeur de calcul graphique. Dans les architectures récentes (ex. Hopper H100), une seule puce (die) de processeur de calcul graphique intègre plus de 100 SM. Le livre blanc de NVIDIA sur l’architecture H100 indique 132 SM pour le H100 SXM5 et 114 SM pour le H100 PCIe. [NVIDIA H100 GPU Architecture Whitepaper](https://resources.nvidia.com/en-us-hopper-architecture)
 
 ### 3.1 La structure du pipeline à l'intérieur du SM
 Un SM est subdivisé en plusieurs sous-partitions (généralement 4), chacune possédant un ordonnanceur de warp (warp scheduler) et une unité de dispatch indépendants.

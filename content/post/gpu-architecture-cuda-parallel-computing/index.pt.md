@@ -46,7 +46,7 @@ A divergência pode reduzir a utilização das lanes ou aumentar o número de in
 
 ## Capítulo 3: Dissecação do Hardware do Multiprocessador de Streaming (SM)
 
-Uma GPU é composta por um vasto agrupamento de **multiprocessadores de streaming (SM: Streaming Multiprocessor)**. O SM é o verdadeiro motor de computação da GPU. Em arquiteturas mais recentes (ex: Hopper H100), mais de 100 SMs são instalados em um único die de GPU.
+Uma GPU é composta por um vasto agrupamento de **multiprocessadores de streaming (SM: Streaming Multiprocessor)**. O SM é o verdadeiro motor de computação da GPU. Em arquiteturas mais recentes (ex: Hopper H100), mais de 100 SMs são instalados em um único die de GPU. O whitepaper de arquitetura H100 da NVIDIA informa 132 SMs para o H100 SXM5 e 114 SMs para o H100 PCIe. [NVIDIA H100 GPU Architecture Whitepaper](https://resources.nvidia.com/en-us-hopper-architecture)
 
 ### 3.1 A Estrutura do Pipeline Interno do SM
 O SM é ainda dividido em várias sub-partições internas (geralmente quatro), cada uma possuindo seu próprio agendador de warps e unidade de despacho.
@@ -206,7 +206,7 @@ A divergência pode reduzir a utilização das lanes ou aumentar o número de in
 
 ## Apêndice Complementar ao Capítulo 3: Dissecação do Hardware do Multiprocessador de Streaming (SM)
 
-Um processador de computação gráfica é composto por um vasto agrupamento de **multiprocessadores de streaming (SM: Streaming Multiprocessor)**. O SM é o verdadeiro motor de computação do processador de computação gráfica. Em arquiteturas mais recentes (ex: Hopper H100), mais de 100 SMs são instalados em um único die de processador de computação gráfica.
+Um processador de computação gráfica é composto por um vasto agrupamento de **multiprocessadores de streaming (SM: Streaming Multiprocessor)**. O SM é o verdadeiro motor de computação do processador de computação gráfica. Em arquiteturas mais recentes (ex: Hopper H100), mais de 100 SMs são instalados em um único die de processador de computação gráfica. O whitepaper de arquitetura H100 da NVIDIA informa 132 SMs para o H100 SXM5 e 114 SMs para o H100 PCIe. [NVIDIA H100 GPU Architecture Whitepaper](https://resources.nvidia.com/en-us-hopper-architecture)
 
 ### 3.1 A Estrutura do Pipeline Interno do SM
 O SM é ainda dividido em várias sub-partições internas (geralmente quatro), cada uma possuindo seu próprio agendador de warps e unidade de despacho.
