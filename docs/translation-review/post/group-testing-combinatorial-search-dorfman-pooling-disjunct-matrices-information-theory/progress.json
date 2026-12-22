@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "article": "post/group-testing-combinatorial-search-dorfman-pooling-disjunct-matrices-information-theory",
+  "updatedAt": "2026-12-22",
+  "reviewer": "Codex (AI)",
+  "status": "all_existing_translations_reviewed_pending_site_checks",
+  "source": {
+    "file": "post/group-testing-combinatorial-search-dorfman-pooling-disjunct-matrices-information-theory/index.ja.md",
+    "hash": "877e85c8006319eb25ed83e98340d8d7e3d2069c5a3feb8c60f821b90ccb0e03"
+  },
+  "translationInventory": {
+    "existingLocales": [
+      "ar",
+      "de",
+      "en",
+      "es",
+      "fr",
+      "hi",
+      "id",
+      "ko",
+      "pt",
+      "ru",
+      "th",
+      "zh-cn",
+      "zh-tw"
+    ],
+    "missingLocales": [],
+    "checkedAgainstBundle": "content/post/group-testing-combinatorial-search-dorfman-pooling-disjunct-matrices-information-theory"
+  },
+  "completedScope": "Compared all thirteen translated editions with the Japanese source across the complete seven-section article. Restored omitted explanations and the worked disjunct-matrix example; checked terminology, mathematical examples, diagram content and link destinations. The Thai edition was added and reviewed in this pass.",
+  "remaining": [
+    "Native-language and domain-specialist review has not been recorded.",
+    "Rendered-page, accessibility, full-site integration, publication and post-publication checks remain pending."
+  ]
+}

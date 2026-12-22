@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/group-testing-combinatorial-search-dorfman-pooling-disjunct-matrices-information-theory/index.es.md": {
+      "reviewKind": "ai",
+      "source": "post/group-testing-combinatorial-search-dorfman-pooling-disjunct-matrices-information-theory/index.ja.md",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "877e85c8006319eb25ed83e98340d8d7e3d2069c5a3feb8c60f821b90ccb0e03",
+      "translationHash": "6d7d1951ff7020073399b995fe7afc92a6a136c269a19c212abff543936ec3e9",
+      "summary": "Compared the complete Japanese source and Spanish edition. Expanded the condensed translation to restore all seven sections and the source-aligned subsections, including Dorfman expectation and optimum, counting and entropy bounds, Hwang splitting, all 12-coin weighing branches, separable/disjunct definitions, COMP/DD/SCOMP, the 6x9 matrix example, finite-field pooling, scaling bounds, noisy testing, compressed sensing, applications, and conclusion. Both editions now have 27 headings, 26 display-math blocks, and two Mermaid diagrams. Neither has Markdown links; the Spanish edition retains an additional checked overview table.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete introduction and sections 1–7. Restored omitted source explanations and examples, including Sterrett, the entropy approximation and Dorfman gap, adaptive search, 12-coin branches and the 13-coin note, decoding and matrix example, pooling constructions, bounds, and application subsections. Corrected the exact p=0.0001 pool-size wording."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Spanish terminology for pruebas grupales/Group Testing, adaptive and non-adaptive designs, d-separable and d-disjunct matrices, testigo, COMP, DD, SCOMP, finite fields, Reed–Solomon, noisy testing, Compressed Sensing, RIP, OMP, and P-BEST."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all displayed formulas, numeric examples, the 6x9 matrix, and the 12-coin case branches. Both editions have 26 display-math blocks. Checked the Dorfman optimum and exact table values, entropy/counting bounds, the finite-field condition w>=d(k-1)+1 with w<=q, and T=wq. Primary verification of all factual claims was outside this translation comparison."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the two Mermaid diagrams: Dorfman two-stage workflow and the d-disjunct witness construction. Both editions contain two Mermaid blocks and neither has executable code samples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Searched both complete Markdown files for Markdown link destinations; neither contains any, so there are no link targets to compare."
+        }
+      },
+      "limitations": [
+        "This was an AI review; no native Spanish editor or domain specialist has signed off.",
+        "Historical, clinical, and research claims were compared with the Japanese source but not all independently verified against primary literature; the P-BEST paragraph states this limitation.",
+        "No Hugo-rendered page, accessibility review, or deployed-page check was performed; publication checks remain pending."
+      ]
+    }
+  }
+}

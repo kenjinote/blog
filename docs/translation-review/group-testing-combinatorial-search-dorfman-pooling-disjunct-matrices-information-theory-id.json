@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/group-testing-combinatorial-search-dorfman-pooling-disjunct-matrices-information-theory/index.id.md": {
+      "reviewKind": "ai",
+      "source": "post/group-testing-combinatorial-search-dorfman-pooling-disjunct-matrices-information-theory/index.ja.md",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "877e85c8006319eb25ed83e98340d8d7e3d2069c5a3feb8c60f821b90ccb0e03",
+      "translationHash": "5137e89bbf2b7dab7f83fcb8b9a4d78532da81954735190b4406cd6255e7f13d",
+      "summary": "Compared the complete Japanese source and Indonesian edition. Expanded the condensed translation to restore all seven sections and the detailed material on Dorfman pooling and its optimum, information bounds, Hwang, each branch of the 12-coin puzzle, separable/disjunct matrices, COMP/DD/SCOMP, the 6x9 example, grid and Reed-Solomon constructions, non-adaptive bounds, noise, compressed sensing, applications, and conclusion. Both editions have 27 headings, 26 display-math blocks, and two Mermaid diagrams. Neither has Markdown links; the Indonesian edition retains an additional checked overview table.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the entire introduction and sections 1–7. Restored missing derivations, table details, adaptive search and PCR discussion, complete 12-coin weighing branches and 13-coin note, matrix decoding, finite-field construction, asymptotic test bounds, and applications. Corrected the approximate versus exact p=0.0001 pool-size wording."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Indonesian wording for Group Testing, adaptive/non-adaptive, d-separable/d-disjunct, support and witness tests, COMP, DD, SCOMP, finite fields, Reed-Solomon, noisy testing, Compressed Sensing, RIP, OMP, and P-BEST. Corrected the non-Indonesian phrase that had appeared in the introduction."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared displayed equations, numeric table, matrix and outcome vector, Reed-Solomon construction parameters, information bounds, and the 12-coin branches. Both editions have 26 display-math blocks. Checked w>=d(k-1)+1 with w<=q and T=wq. Primary-source verification of all historical and clinical claims was outside this translation comparison."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams: the two-stage pooling flow and the d-disjunct witness diagram. Both editions contain two Mermaid blocks and neither has executable source-code examples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Searched both complete Markdown files for Markdown link destinations; neither contains any destinations to compare."
+        }
+      },
+      "limitations": [
+        "This was an AI review; no native Indonesian editor or domain specialist has signed off.",
+        "Historical, clinical, and research claims were compared with the Japanese source but not all independently checked against primary literature; this limit is stated in the P-BEST paragraph.",
+        "No Hugo-rendered page, accessibility review, or deployed-page check was performed; publication checks remain pending."
+      ]
+    }
+  }
+}

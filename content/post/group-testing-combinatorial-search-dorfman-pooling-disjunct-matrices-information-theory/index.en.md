@@ -67,9 +67,13 @@ When the prevalence $p$ is small ($p \ll 1$ and $kp \ll 1$), we can apply the fi
 
 $$f(k) \approx \frac{1}{k} + k p$$
 
-Treating $k$ as a continuous variable and differentiating with respect to $k$ (or applying the AM–GM inequality $\frac{1}{k} + kp \ge 2\sqrt{\frac{1}{k} \cdot kp} = 2\sqrt{p}$) immediately yields the optimal pool size $k^*$ and the minimum expected tests per person:
+Treating $k$ as a continuous variable and differentiating with respect to $k$ (or applying the AM–GM inequality $\frac{1}{k} + kp \ge 2\sqrt{\frac{1}{k} \cdot kp} = 2\sqrt{p}$) gives the optimal pool size $k^*$:
 
-$$\frac{d}{dk}\left(\frac{1}{k} + kp\right) = -\frac{1}{k^2} + p = 0 \implies k^* \approx \frac{1}{\sqrt{p}}, \qquad \frac{\mathbb{E}[T]_{\min}}{N} \approx 2\sqrt{p}$$
+$$\frac{d}{dk}\left(\frac{1}{k} + kp\right) = -\frac{1}{k^2} + p = 0 \implies k^* \approx \frac{1}{\sqrt{p}}$$
+
+Substituting this pool size into the approximation gives the minimum expected tests per person:
+
+$$\frac{\mathbb{E}[T]_{\min}}{N} \approx 2\sqrt{p}$$
 
 > [!TIP]
 > <strong>Dorfman's Square-Root Law and Finucan's Refinement</strong>:
@@ -291,19 +295,24 @@ When working with random pooling matrices in probabilistic group testing (where 
 - <strong>DD (Definite Defectives)</strong>: First run COMP to eliminate all items appearing in negative tests; call the surviving candidate set $\mathcal{P}$. Next, inspect each positive test $i$ ($\mathbf{y}_i = 1$). If a positive test $i$ contains <strong>only a single surviving candidate $j \in \mathcal{P}$</strong>, then item $j$ *must* be truly positive! DD outputs only these uniquely explained positives, guaranteeing zero false positives.
 - <strong>SCOMP (Sequential COMP)</strong>: Start with the Definite Defectives found by DD. If some positive tests remain unexplained, greedily add the surviving candidate in $\mathcal{P}$ that explains the largest number of currently unexplained positive tests, repeating until all positive tests are accounted for.
 
-### 4.4 The $O(d^2 \log N)$ Upper and Lower Bounds for $d$-Disjunct Matrices
+### 4.4 A Concrete $1$-Disjunct Matrix: 9 Samples and 6 Tests
 
-How many rows $T$ must a $d$-disjunct matrix $\mathbf{M} \in \{0, 1\}^{T \times N}$ have?
+To make the abstract definition concrete, consider a $6 \times 9$ pooling matrix that identifies one positive sample ($d = 1$) among $N = 9$ samples using $T = 6$ non-adaptive tests. It corresponds to a $3 \times 3$ grid in which each sample is included in exactly two tests:
 
-- <strong>Probabilistic Existence & Explicit Constructions ($T = O(d^2 \log N)$)</strong>:
-  Suppose we construct $\mathbf{M}$ randomly by setting each entry $M_{i, j} = 1$ independently with probability $p_{\text{pool}} = \frac{1}{d + 1}$. For a fixed negative column $j_0$ and a fixed set $S$ of $d$ positive columns, the probability that a single row $i$ acts as a valid witness ($M_{i, j_0} = 1$ and $M_{i, j} = 0$ for all $j \in S$) is:
-  $$q_{\text{witness}} = \frac{1}{d + 1} \left(1 - \frac{1}{d + 1}\right)^d \ge \frac{1}{(d + 1)e}$$
-  The probability that all $T$ independent rows fail to be a witness for this specific pair $(j_0, S)$ is $(1 - q_{\text{witness}})^T \le \exp(-T / [(d+1)e])$. Taking a union bound over all $N \binom{N-1}{d} \le N^{d+1}$ choices of $(j_0, S)$, the probability that $\mathbf{M}$ fails to be $d$-disjunct is strictly less than $1$ whenever:
-  $$N^{d+1} \exp\left(-\frac{T}{(d+1)e}\right) < 1 \implies T = O\left(d^2 \log N\right)$$
-- <strong>The Combinatorial Lower Bound ($T = \Omega\left(\frac{d^2}{\log d} \log N\right)$)</strong>:
-  Can any clever deterministic design beat $d^2 \log N$ and reach the information-theoretic $d \log N$ scaling while remaining strictly $d$-disjunct? A celebrated theorem proved independently by <strong>D'yachkov and Rykov (1982)</strong>, <strong>Ruszinkó (1994)</strong>, and <strong>Füredi (1996)</strong> shows that *every* $d$-disjunct matrix (and even every $d$-separable matrix) with $N$ columns must have at least:
-  $$T \ge \Omega\left(\frac{d^2}{\log d} \log N\right)$$
-  rows! This quadratic $d^2$ factor is the fundamental mathematical price of requiring <strong>zero-error, single-stage (non-adaptive) worst-case guarantees</strong> across all $\binom{N}{d}$ subsets. (If one relaxes the worst-case guarantee to allow an exponentially small failure probability $\epsilon \to 0$ over a random defective set, non-adaptive random designs with DD or linear-programming decoding recover the information-theoretic scaling $T = O(d \log N)$.)
+$$\mathbf{M} = \begin{pmatrix}
+1 & 1 & 1 & 0 & 0 & 0 & 0 & 0 & 0 \\
+0 & 0 & 0 & 1 & 1 & 1 & 0 & 0 & 0 \\
+0 & 0 & 0 & 0 & 0 & 0 & 1 & 1 & 1 \\
+1 & 0 & 0 & 1 & 0 & 0 & 1 & 0 & 0 \\
+0 & 1 & 0 & 0 & 1 & 0 & 0 & 1 & 0 \\
+0 & 0 & 1 & 0 & 0 & 1 & 0 & 0 & 1
+\end{pmatrix}$$
+
+Every column has Hamming weight $w = 2$, and any pair of columns overlaps in at most one row. Thus no column's support is contained in another's, so $\mathbf{M}$ is $1$-disjunct. If only sample $5$ is positive ($S = \{5\}$), the outcome vector is column $5$:
+
+$$\mathbf{y} = \mathbf{M}_{*, 5} = (0, 1, 0, 0, 1, 0)^\top$$
+
+Pools $2$ and $5$ are positive; pools $1$, $3$, $4$, and $6$ are negative. COMP removes every sample that appeared in a negative pool: pools $1$ and $3$ remove samples $1$, $2$, $3$, $7$, $8$, and $9$, while pools $4$ and $6$ remove samples $1$, $3$, $4$, $6$, $7$, and $9$. Sample $5$ is the only one left.
 
 ---
 
@@ -341,7 +350,7 @@ Kautz and Singleton (1964) formalized this geometric insight using <strong>polyn
 
 Let us prove why this Reed–Solomon pooling matrix is guaranteed to be <strong>$d$-disjunct</strong>:
 - Every sample $j$ participates in exactly $w$ pools (one per direction $x_m$).
-- By the Fundamental Theorem of Algebra over $\mathbb{F}_q$, two distinct polynomials $P_{j_0}(x)$ and $P_j(x)$ of degree at most $k - 1$ can agree at <strong>at most $\lambda = k - 1$ values of $x$</strong>.
+- By the polynomial root bound over the finite field $\mathbb{F}_q$, two distinct polynomials $P_{j_0}(x)$ and $P_j(x)$ of degree at most $k - 1$ can agree at <strong>at most $\lambda = k - 1$ values of $x$</strong>.
 - Therefore, any single positive sample $j \in S$ can overlap with a negative sample $j_0 \notin S$ in at most $k - 1$ pools. Across all $d$ positive samples in $S$, the total number of pools of $j_0$ that can be "contaminated" (covered) by $S$ is at most $d(k - 1)$.
 - Consequently, as long as we choose the number of pooling directions $w$ (with $w \le q$) to satisfy:
   $$w \ge d(k - 1) + 1 \implies d \le \left\lfloor \frac{w - 1}{k - 1} \right\rfloor$$
@@ -357,6 +366,40 @@ Let us prove why this Reed–Solomon pooling matrix is guaranteed to be <strong>
 > - Direction $x = 2$: $P_j(2) = a_0 + 2a_1 \bmod 11$ ($11$ Diagonal Pools of slope $2$)
 >
 > Using just <strong>$T = 3 \times 11 = 33$ simultaneous tests</strong>, any $2$ positive samples among $100$ (or $121$) individuals are identified in a <strong>single PCR round with zero ghost positives</strong>!
+
+### 5.3 Test-Count Scaling for Non-Adaptive Group Testing: $O(d^2 \log N)$ and the Theoretical Limit
+
+For general $N$ and $d$, how many rows (tests) are needed to construct a $d$-disjunct matrix?
+
+1. <strong>Existence upper bound (random matrices and explicit constructions)</strong>: Generate a random binary matrix in which each sample independently joins each pool with probability $p_{\text{pool}} = \frac{1}{d+1}$. A union-bound argument shows that a $d$-disjunct matrix exists with
+   $$T = O\left(d^2 \log N\right)$$
+   rows. Explicit constructions, including the Kautz–Singleton construction and the construction of Porat and Rothschild (2008), also achieve $T = O(d^2 \log N)$ with polynomial-time construction.
+
+2. <strong>Combinatorial lower bound (D'yachkov–Rykov, Ruszinkó, and Füredi)</strong>: Could a more clever non-adaptive design reach the information-theoretic scale $O(d \log(N/d))$? Results by D'yachkov and Rykov (1982), Ruszinkó (1994), and Füredi (1996) show that every $d$-disjunct matrix needs at least
+   $$T = \Omega\left(\frac{d^2}{\log d} \log N\right)$$
+   rows.
+
+- <strong>Probabilistic Existence & Explicit Constructions ($T = O(d^2 \log N)$)</strong>:
+  Suppose we construct $\mathbf{M}$ randomly by setting each entry $M_{i, j} = 1$ independently with probability $p_{\text{pool}} = \frac{1}{d + 1}$. For a fixed negative column $j_0$ and a fixed set $S$ of $d$ positive columns, the probability that a single row $i$ acts as a valid witness ($M_{i, j_0} = 1$ and $M_{i, j} = 0$ for all $j \in S$) is:
+  $$q_{\text{witness}} = \frac{1}{d + 1} \left(1 - \frac{1}{d + 1}\right)^d \ge \frac{1}{(d + 1)e}$$
+  The probability that all $T$ independent rows fail to be a witness for this specific pair $(j_0, S)$ is $(1 - q_{\text{witness}})^T \le \exp(-T / [(d+1)e])$. Taking a union bound over all $N \binom{N-1}{d} \le N^{d+1}$ choices of $(j_0, S)$, the probability that $\mathbf{M}$ fails to be $d$-disjunct is strictly less than $1$ whenever:
+  $$N^{d+1} \exp\left(-\frac{T}{(d+1)e}\right) < 1 \implies T = O\left(d^2 \log N\right)$$
+- <strong>The Combinatorial Lower Bound ($T = \Omega\left(\frac{d^2}{\log d} \log N\right)$)</strong>:
+  Can any clever deterministic design beat $d^2 \log N$ and reach the information-theoretic $d \log N$ scaling while remaining strictly $d$-disjunct? A celebrated theorem proved independently by <strong>D'yachkov and Rykov (1982)</strong>, <strong>Ruszinkó (1994)</strong>, and <strong>Füredi (1996)</strong> shows that every $d$-disjunct matrix with $N$ columns must have:
+  $$T = \Omega\left(\frac{d^2}{\log d} \log N\right)$$
+  rows! This quadratic $d^2$ factor is the fundamental mathematical price of requiring <strong>zero-error, single-stage (non-adaptive) worst-case guarantees</strong> across all $\binom{N}{d}$ subsets. (If one relaxes the worst-case guarantee to allow an exponentially small failure probability $\epsilon \to 0$ over a random defective set, non-adaptive random designs with DD or linear-programming decoding recover the information-theoretic scaling $T = O(d \log N)$.)
+
+
+
+Thus, zero-error non-adaptive testing with a worst-case guarantee for every positive set pays for parallelization: compared with adaptive testing, its test count grows from about $d$ to about $d^2 / \log d$. If an exponentially small error probability is allowed instead, probabilistic non-adaptive group testing can achieve $T = O(d \log N)$.
+
+| Paradigm / method | Number of tests $T$ (asymptotic order) | Number of stages (time) | Decoding complexity | Error guarantee |
+| :--- | :--- | :--- | :--- | :--- |
+| <strong>Individual testing</strong> | $T = N$ | $1$ stage | $O(N)$ | Zero error (test everyone) |
+| <strong>Dorfman's two-stage method (1943)</strong> | $\mathbb{E}[T] \approx 2\sqrt{Nd}$ | $2$ stages | $O(N)$ | Zero error (two stages) |
+| <strong>Adaptive binary splitting (Hwang, 1972)</strong> | $T = d \log_2(N/d) + O(d)$ | $O(d \log(N/d))$ stages | $O(d \log N)$ | Zero error (achieves the information-theoretic lower bound) |
+| <strong>Non-adaptive $d$-disjunct matrix (Kautz–Singleton / COMP)</strong> | $T = O(d^2 \log N)$<br/>(lower bound $\Omega(\frac{d^2}{\log d}\log N)$) | <strong>$1$ stage (fully parallel)</strong> | $O(TN) = O(d^2 N \log N)$ | Zero error for every $|S| \le d$ |
+| <strong>Probabilistic NAGT (DD / LP; small error allowed)</strong> | $T = O(d \log(N/d))$ | <strong>$1$ stage (fully parallel)</strong> | $O(TN)$ or $\text{poly}(N)$ | High-probability success ($\mathbb{P}_{\text{err}} \to 0$) |
 
 ---
 

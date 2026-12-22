@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/group-testing-combinatorial-search-dorfman-pooling-disjunct-matrices-information-theory/index.zh-cn.md": {
+      "reviewKind": "ai",
+      "source": "post/group-testing-combinatorial-search-dorfman-pooling-disjunct-matrices-information-theory/index.ja.md",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "877e85c8006319eb25ed83e98340d8d7e3d2069c5a3feb8c60f821b90ccb0e03",
+      "translationHash": "3b2fa1741d63b5dd86cf464eb43ee2f53ad7575ad8e76c07ee512481d332a910",
+      "summary": "Compared the complete Japanese article with the Simplified Chinese edition and restored omitted explanations across all seven sections, including the exact and approximate Dorfman examples, Finucan and Sterrett refinements, information bounds, Hwang splitting, all weighing outcomes for the 12-coin puzzle, non-adaptive matrix definitions and decoding, grid ghosts, finite-field parameters, asymptotic bounds, noisy testing, compressed sensing, and applications. The final files have 27 headings, 26 display-math blocks, and two Mermaid diagrams. Neither file contains Markdown link destinations.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the introduction and all seven sections for core claims, conditions, examples, and conclusion. Restored missing source-aligned discussion and checked numerical pool examples, 12-coin branch logic, the 6×9 matrix outcome, and finite-field construction conditions. The P-BEST figures are explicitly identified as claims compared with the source but not independently verified against the primary paper."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Simplified Chinese terminology for 群体检测/组合搜索, 自适应/非自适应, 混样池, 可分/析取矩阵, 见证行, COMP/DD/SCOMP, 有限域, Reed–Solomon, 稀释效应, 压缩感知, and P-BEST."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 26 display-math blocks and the numerical examples. Checked the Dorfman expectation and 2√p approximation, counting and entropy bounds, Hwang order, 3^3 coin bound, Boolean OR model, 6×9 matrix and sample-5 result, finite-field root/intersection condition and w≥d(k−1)+1 with w≤q, asymptotic upper/lower bounds, and sparse-recovery equations. Algebraically condensed expressions retain the source meaning. Historical and scientific claims were not all independently checked against primary literature."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams retained for the Dorfman two-stage process and matrix/OR decoding. Both files contain two Mermaid blocks and neither contains executable code examples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Searched both complete Markdown files for Markdown link destinations; neither contains any, so there are no translated destinations to compare."
+        }
+      },
+      "limitations": [
+        "This was an AI review; no native Simplified Chinese editor or domain specialist has signed off.",
+        "Historical, clinical, and research claims were compared with the Japanese source but not all independently fact-checked against primary literature; P-BEST figures are called out in the article.",
+        "No Hugo-rendered page, accessibility review, or deployed-page check was performed."
+      ]
+    }
+  }
+}

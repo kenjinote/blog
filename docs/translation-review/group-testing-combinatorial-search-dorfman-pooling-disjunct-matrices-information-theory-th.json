@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/group-testing-combinatorial-search-dorfman-pooling-disjunct-matrices-information-theory/index.th.md": {
+      "reviewKind": "ai",
+      "source": "post/group-testing-combinatorial-search-dorfman-pooling-disjunct-matrices-information-theory/index.ja.md",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "877e85c8006319eb25ed83e98340d8d7e3d2069c5a3feb8c60f821b90ccb0e03",
+      "translationHash": "10ed78008ea2e09d83fa9187f849d8eba06449becebae11be5dad2df1575d527",
+      "summary": "Created the previously missing Thai edition and compared its complete seven-section content with the Japanese source. The translation includes the Dorfman derivation and numeric table, information bounds, Hwang splitting, all major 12-coin outcomes and 13-coin limitation, matrix definitions and COMP-family decoding, the 9-sample matrix, grid ghosts, finite-field design, asymptotic bounds, noise, compressed sensing, communication, and P-BEST. Both files have 27 headings, 26 display-math blocks, and two Mermaid diagrams; neither contains Markdown link destinations.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete introduction and all seven sections with the Japanese source. Checked the Dorfman expectation and numerical values, counting/entropy bounds, adaptive-search order, 12-coin branches and 13-coin argument, 6×9 matrix outcome, finite-field design condition, and application summaries. P-BEST numeric claims are marked in Thai as source-comparison only and not independently checked against the primary paper."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Thai terminology and consistency for การตรวจแบบกลุ่ม, แบบปรับตัว/ไม่ปรับตัว, เมทริกซ์ d-separable/d-disjunct, แถวพยาน, การเจือจาง, compressed sensing, and established names Dorfman, Hwang, Kautz–Singleton, Reed–Solomon, COMP, DD, SCOMP, and P-BEST."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 26 display-math blocks and worked numeric examples. Checked the Dorfman expected-test expression and 2√p approximation, combinatorial and entropy lower bounds, Hwang bound, 3^3 coin count, Boolean OR model, 6×9 matrix and sample-5 result, finite-field intersection condition and w≥d(k−1)+1 with w≤q, asymptotic bounds, and sparse-recovery expressions. Historical and scientific claims were not all independently verified against primary literature."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Checked the two Mermaid diagrams for Dorfman pooling and matrix/OR decoding. Both files contain two Mermaid blocks and no executable code examples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Searched both complete Markdown files for Markdown link destinations; neither contains any."
+        }
+      },
+      "limitations": [
+        "This was an AI review; no native Thai editor or domain specialist has signed off.",
+        "Historical, clinical, and research claims were compared with the Japanese source but not all independently fact-checked against primary literature; the P-BEST figures are explicitly marked as unverified against the primary paper.",
+        "No Hugo-rendered page, accessibility review, or deployed-page check was performed."
+      ]
+    }
+  }
+}

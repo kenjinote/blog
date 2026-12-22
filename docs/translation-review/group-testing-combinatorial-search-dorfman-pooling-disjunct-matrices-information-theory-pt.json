@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/group-testing-combinatorial-search-dorfman-pooling-disjunct-matrices-information-theory/index.pt.md": {
+      "reviewKind": "ai",
+      "source": "post/group-testing-combinatorial-search-dorfman-pooling-disjunct-matrices-information-theory/index.ja.md",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "877e85c8006319eb25ed83e98340d8d7e3d2069c5a3feb8c60f821b90ccb0e03",
+      "translationHash": "4e28c14717f891843967582ec4fc619253e4bfc3b8249f4fb94adee17b76cbef",
+      "summary": "Compared the complete Japanese source and Portuguese edition. Expanded the condensed translation to restore all seven sections and detailed material on Dorfman expectations and optimization, information bounds, Hwang splitting, all 12-coin branches and the 13-coin note, separable/disjunct matrices, COMP/DD/SCOMP, the 6x9 matrix, grid and Reed-Solomon constructions, non-adaptive bounds, noise, compressed sensing, applications, and conclusion. Both editions have 27 headings, 26 display-math blocks, and two Mermaid diagrams. Neither contains Markdown links; Portuguese retains an additional checked comparison table.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete introduction and sections 1–7. Restored missing explanations and examples, including Sterrett, the entropy expansion and Dorfman gap, adaptive search, every 12-coin branch, the 13-coin note, the decoding example, finite-field construction and bounds, applications, and conclusion. Corrected approximate versus exact p=0.0001 pool size."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Portuguese usage for testagem em grupo/Group Testing, adaptativo/não adaptativo, d-separável/d-disjunto, teste testemunha, COMP, DD, SCOMP, corpos finitos, Reed-Solomon, ruído, Compressed Sensing, RIP, OMP, and P-BEST."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared formulas, numeric values, the 6x9 matrix and outcome, all coin-puzzle branches, and Reed-Solomon parameters. Both editions have 26 display-math blocks. Checked w>=d(k-1)+1 with w<=q, T=wq, the exact integer optima, and test-count bounds. Independent verification of historical/clinical claims against primary literature was outside this translation comparison."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the two Mermaid diagrams for Dorfman pooling and the d-disjunct witness property. Both editions have two Mermaid blocks and neither includes executable code examples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Searched the complete Japanese and Portuguese Markdown files for Markdown link destinations; neither contains any."
+        }
+      },
+      "limitations": [
+        "This was an AI review; no native Portuguese editor or domain specialist has signed off.",
+        "Historical, clinical, and research claims were compared with the Japanese source but not all independently verified against primary literature; the P-BEST paragraph records this limitation.",
+        "No Hugo-rendered page, accessibility review, or deployed-page check was performed; publication checks remain pending."
+      ]
+    }
+  }
+}

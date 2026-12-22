@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/group-testing-combinatorial-search-dorfman-pooling-disjunct-matrices-information-theory/index.hi.md": {
+      "reviewKind": "ai",
+      "source": "post/group-testing-combinatorial-search-dorfman-pooling-disjunct-matrices-information-theory/index.ja.md",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "877e85c8006319eb25ed83e98340d8d7e3d2069c5a3feb8c60f821b90ccb0e03",
+      "translationHash": "5ef4531fcae3f163253dc5cc3055fad5f10eb89adcce38627003bd58e14618a0",
+      "summary": "Compared the complete Japanese source and Hindi edition. Expanded the abridged translation to restore all seven sections and detailed source material: Dorfman expectation/optimum, information bounds, Hwang splitting, all 12-coin branches, d-separable/disjunct definitions, COMP/DD/SCOMP, the 6x9 worked matrix, finite-field pooling, test-count bounds, noisy testing, compressed sensing, applications, and conclusion. Both editions have 27 headings, 26 display-math blocks, and two Mermaid diagrams. Neither has Markdown links; the Hindi edition retains an additional checked overview table.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full introduction and sections 1–7. Restored omitted derivation, numerical examples and exact optimum distinction, entropy/counting explanation, Hwang and PCR discussion, 12-coin branches and 13-coin note, matrix decoding example, pooling construction, scaling bounds, and application details."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Hindi technical wording and retained standard forms for Group Testing, adaptive/non-adaptive, d-separable/d-disjunct, witness test, COMP, DD, SCOMP, finite fields, Reed–Solomon, NCOMP, compressed sensing, RIP, OMP, and P-BEST."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all displayed formulas, the numeric table, the 6x9 matrix and outcome, Reed–Solomon parameters, entropy/counting bounds, and each 12-coin weighing branch. Both files have 26 display-math blocks. Checked w>=d(k-1)+1 with w<=q and T=wq. Independent primary-source verification of historical and clinical claims was outside this translation comparison."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the two Mermaid diagrams for Dorfman pooling and the d-disjunct witness property. Both editions have two Mermaid blocks and neither contains executable code samples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Searched the full Japanese and Hindi Markdown files for Markdown link destinations; neither contains any to compare."
+        }
+      },
+      "limitations": [
+        "This was an AI review; no native Hindi editor or domain specialist has signed off.",
+        "Historical, clinical, and research claims were compared with the Japanese source but not all independently verified against primary literature; the P-BEST paragraph says so explicitly.",
+        "No Hugo-rendered page, accessibility review, or deployed-page check was performed; publication checks remain pending."
+      ]
+    }
+  }
+}

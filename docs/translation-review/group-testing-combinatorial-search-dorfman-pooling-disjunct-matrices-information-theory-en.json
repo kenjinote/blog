@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/group-testing-combinatorial-search-dorfman-pooling-disjunct-matrices-information-theory/index.en.md": {
+      "reviewKind": "ai",
+      "source": "post/group-testing-combinatorial-search-dorfman-pooling-disjunct-matrices-information-theory/index.ja.md",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "877e85c8006319eb25ed83e98340d8d7e3d2069c5a3feb8c60f821b90ccb0e03",
+      "translationHash": "79cb766c5290593f6d17c45b50798d56d1f663e9029ff3f514759badcf5d120e",
+      "summary": "Compared the complete Japanese source and English edition. Restored the missing 9-sample/6-test 1-disjunct matrix worked example and the test-count comparison in section 5.3, integrated the existing detailed upper/lower-bound explanation into that source-aligned section, split the Dorfman optimum into the two source formulas, corrected the lower-bound notation, and used the finite-field polynomial root bound terminology. No Markdown links occur in either file.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete introduction and sections 1–7. Restored the omitted concrete COMP example and the section 5.3 scaling discussion/table; retained the English edition's additional upper/lower-bound derivation in section 5.3. Checked the worked 6x9 matrix outcome for sample 5 against the Japanese source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked group-testing, adaptive/non-adaptive, separable/disjunct, COMP, DD, SCOMP, pooling, finite-field, and compressed-sensing terminology. Replaced the incorrect finite-field 'Fundamental Theorem of Algebra' label with the polynomial root bound, which is the result used by the argument."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared formulas, numerical examples, tables, and matrix/decoder notation across the full article. The final files have 26 display-math blocks each; restored the separate optimal-pool-size and minimum-cost equations and corrected T >= Omega(...) to T = Omega(...). Checked that the 9-sample matrix yields y=(0,1,0,0,1,0)^T for sample 5 and that COMP leaves sample 5. Independent verification of all historical and scientific claims was outside this translation comparison."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagram blocks; both editions contain the corresponding flowchart and disjunct-matrix concept diagram. Neither edition contains executable code samples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Searched both complete Markdown files for Markdown link destinations; neither has any, so there are no translated link targets to compare."
+        }
+      },
+      "limitations": [
+        "This was an AI comparison, not sign-off by a native English editor or a domain specialist.",
+        "Historical, clinical, and research claims were compared with the Japanese source but were not all independently fact-checked against primary literature.",
+        "No rendered Hugo page, accessibility review, or deployed-page check was performed; these remain pending for the article and site-wide review goal."
+      ]
+    }
+  }
+}
