@@ -4,39 +4,39 @@
   "reviews": {
     "post/akrasia-weakness-of-will-socrates-aristotle-davidson-practical-rationality/index.en.md": {
       "reviewKind": "ai",
-      "reviewedAt": "2026-11-25",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
       "source": "post/akrasia-weakness-of-will-socrates-aristotle-davidson-practical-rationality/index.ja.md",
-      "sourceHash": "2b8226675bf3882c8fb07bbc10bbb5d26ba38b3b45d0869106f85689fc64086b",
-      "translationHash": "fdc0bf1ef9953ac8d980ce1675ee118467dfa4d076e05f6a4b8bde85fbac3aa6",
-      "summary": "Compared the complete English edition paragraph by paragraph with the Japanese source and checked meaning, terminology, equations and numerical examples, both Mermaid diagrams, and references/links. Corrected omissions and unsupported details during the review.",
+      "sourceHash": "3cc6aee21d672cd63ca83085f9a08799af9d2906378767d5a2f08be61b451e1c",
+      "translationHash": "a044eac46992bd4deb6f7e09ec370a9e4cbbb6f85a79a8570a6a457f31425a61",
+      "summary": "Rechecked the complete English edition against the current Japanese source revision, including meaning, terminology, all mathematical examples, both Mermaid diagrams, and the bibliography/DOI links. The translation file is unchanged from its prior full review; confirmed that formulas and numeric examples represented inline or in tables still match the current source.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Reviewed the introduction, sections 2–8, and conclusion against the Japanese source. Restored missing context and explanations in the Davidson, Watson/Holton, neuroeconomics, self-binding, and conclusion sections; checked the strict three-part definition and source examples."
+          "note": "Rechecked the introduction and sections 2–8, including the strict definition, Socratic argument, Plato/Aristotle, Davidson, Watson/Holton/Rorty/Mele, discounting, self-binding/bundling, and conclusion against the current Japanese file."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked consistent use and distinctions for akrasia/incontinence, continence/enkrateia, the four Aristotelian states and weakness/impetuosity, all-things-considered, prima facie/all-out judgments, exponential/hyperbolic discounting, SS/LL, precommitment, bundling, and Hot/Cool analogy."
+          "note": "Rechecked akrasia/incontinence, continence/enkrateia, the four Aristotelian states, weakness/impetuosity, all-things-considered and conditional/all-out judgments, valuation/motivation, exponential/hyperbolic discounting, SS/LL, precommitment, and bundling."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked exponential discounting and time cancellation, hyperbolic value and instantaneous rate, preference-reversal derivation, the t=0/4/7/9/10 table, and N+1 bundled-choice totals. Independently recalculated the example values and bundle sums; equivalent formulas are sometimes inline or in tables rather than separate display blocks."
+          "note": "Rechecked exponential discounting and time cancellation, hyperbolic value and instantaneous rate, preference-reversal derivation, t=0/4/7/9/10 examples, and the N+1 bundle totals against the current source. Equivalent expressions are also represented inline or in the table."
         },
         "code": {
           "status": "checked",
-          "note": "Compared both Mermaid diagrams with the Japanese source: the practical-syllogism graph has 7 nodes/6 edges; the self-control graph has 9 nodes/8 edges. Node labels and edge relationships correspond. No executable fenced code block occurs in either edition."
+          "note": "Rechecked both Mermaid diagrams against the source: the practical-syllogism graph has 7 nodes/6 edges and the self-control graph has 9 nodes/8 edges; labels and relationships correspond. No executable fenced code occurs."
         },
         "links": {
           "status": "checked",
-          "note": "Compared all seven Markdown DOI label/target pairs and all 32 canonical bibliography rows with the Japanese edition; targets and reference entries match. DOI landing-page retrieval was restricted by publisher redirects/403 responses during this review, so endpoint content was not independently fetched."
+          "note": "Rechecked all seven Markdown DOI label/target pairs and all 32 bibliography rows against the Japanese edition. DOI endpoints were not independently fetched; identifiers and destinations match the source."
         }
       },
       "limitations": [
-        "This is an AI-assisted review by Codex; no human or native-speaker certification.",
-        "The review checks the current source and translation hashes recorded in the ledger; a later edit makes this record stale.",
-        "Publisher landing pages for DOI links could not be fetched through the review browser; the DOI identifiers and destinations match the Japanese source.",
-        "Public deployment and post-publication verification remain pending; the other eleven translations of this article remain unreviewed."
+        "Review performed by Codex (AI); no human or native English editor has certified idiom or philosophical terminology.",
+        "DOI landing-page content was not independently fetched; the DOI identifiers and destinations were compared with the Japanese source.",
+        "The other eleven translations have prior individual AI review records but have not yet been rechecked against this current source revision.",
+        "Public deployment and post-publication verification remain pending."
       ]
     }
   }

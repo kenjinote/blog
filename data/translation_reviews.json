@@ -25091,24 +25091,24 @@
     },
     "post/akrasia-weakness-of-will-socrates-aristotle-davidson-practical-rationality/index.en.md": {
       "source": "post/akrasia-weakness-of-will-socrates-aristotle-davidson-practical-rationality/index.ja.md",
-      "reviewedAt": "2026-11-25",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
-      "sourceHash": "2b8226675bf3882c8fb07bbc10bbb5d26ba38b3b45d0869106f85689fc64086b",
-      "translationHash": "fdc0bf1ef9953ac8d980ce1675ee118467dfa4d076e05f6a4b8bde85fbac3aa6",
+      "sourceHash": "3cc6aee21d672cd63ca83085f9a08799af9d2906378767d5a2f08be61b451e1c",
+      "translationHash": "a044eac46992bd4deb6f7e09ec370a9e4cbbb6f85a79a8570a6a457f31425a61",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/akrasia-en.json",
-      "evidenceHash": "c068240bd57873777162e35efd14fd25b06ff306c3eb0e5ca953c25a7b85a243",
+      "evidenceHash": "97c2fce3a6f45b89416c9574926450bb791d52b3af66f6a637dd09a0dbe89ab3",
       "scopeIncomplete": true
     },
     "post/akrasia-weakness-of-will-socrates-aristotle-davidson-practical-rationality/index.zh-cn.md": {
       "source": "post/akrasia-weakness-of-will-socrates-aristotle-davidson-practical-rationality/index.ja.md",
-      "reviewedAt": "2026-11-25",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
-      "sourceHash": "2b8226675bf3882c8fb07bbc10bbb5d26ba38b3b45d0869106f85689fc64086b",
-      "translationHash": "c831369efce72e30f45714cde75574cd14add57e1f5bf5738e53b2f5a46de0dc",
+      "sourceHash": "3cc6aee21d672cd63ca83085f9a08799af9d2906378767d5a2f08be61b451e1c",
+      "translationHash": "d056dd7b254b2b6a73e41e60f5aa1455260349ef799f4c3925c7aa9f43dc4c62",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/akrasia-zh-cn.json",
-      "evidenceHash": "02e2636fdd5708ca4420bea538243eb6ed2d1e23e4db2d199af8b13f9f701500",
+      "evidenceHash": "ec773e6a95f8453475e37fa5adca02d62290dd350a5734205a17e78a22b93cfa",
       "scopeIncomplete": true
     },
     "post/akrasia-weakness-of-will-socrates-aristotle-davidson-practical-rationality/index.es.md": {
