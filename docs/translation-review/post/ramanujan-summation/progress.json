@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "article": "post/ramanujan-summation",
+  "updatedAt": "2026-12-22",
+  "reviewer": "Codex (AI)",
+  "status": "in_progress",
+  "source": {
+    "file": "post/ramanujan-summation/index.md",
+    "hash": "6ba46e3a3158e8b89170afb8eedea9870155762a250b1aa31e6ce7b005fa46ac"
+  },
+  "fullReview_en": {
+    "translation": "post/ramanujan-summation/index.en.md",
+    "translationHash": "629427cd27210efbbc28afaf57ab9299eaaaf6e5f2d452f6e3d2653747f378f4",
+    "evidence": "docs/translation-review/post/ramanujan-summation/review.en.json",
+    "scope": "Complete English article: metadata, all prose and headings, displayed and inline mathematics, one Mermaid diagram, and all eight links."
+  },
+  "fullReview_ar": {
+    "translation": "post/ramanujan-summation/index.ar.md",
+    "translationHash": "a62f8fd9b3ca24221d51237148322517a257d303c6cede2486f5aba3381681b2",
+    "evidence": "docs/translation-review/post/ramanujan-summation/review.ar.json",
+    "scope": "Complete Arabic article: metadata, all prose and headings, displayed and inline mathematics, one Mermaid diagram, and all eight links."
+  },
+  "remaining": [
+    "Review the German, Spanish, French, Hindi, Indonesian, Korean, Portuguese, Russian, Simplified Chinese, and Traditional Chinese editions against the current Japanese source.",
+    "No Thai translation is present as of this review; check again before closing the article review.",
+    "Run full-site integration, rendered-page, accessibility, and deployed-page checks after all existing translations are reviewed.",
+    "Obtain native-language review where available."
+  ]
+}
