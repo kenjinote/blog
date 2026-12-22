@@ -203,10 +203,14 @@ Access-Control-Max-Age: 86400
 Untuk model sederhana ini, $L$ adalah latensi satu arah, $2L$ adalah waktu pulang-pergi, dan $S$ adalah waktu pemrosesan server. Estimasi ini tidak mencakup pembentukan koneksi, batas cache browser, atau paralelisasi.
 
 Permintaan origin yang sama pada umumnya:
-$ T_{normal} = 2L + S $
+$$
+T_{normal} = 2L + S
+$$
 
 Permintaan CORS yang tidak dicache (dengan preflight):
-$ T_{cors\_uncached} = 4L + S_{options} + S_{actual} $
+$$
+T_{cors\_uncached} = 4L + S_{options} + S_{actual}
+$$
 
 Untuk permintaan dengan preflight yang dicache, perkiraan waktu yang disederhanakan adalah:
 
@@ -246,7 +250,7 @@ flowchart TD
     A["Pengguna mengakses halaman"] --> B["Server merespons dengan header CSP"]
     B --> C{"Apakah ada skrip<br>inline dalam HTML?"}
     C -- "Ya" --> D{"Apakah diizinkan<br>oleh CSP (nonce/hash)?"}
-    D -- "Tidak" --> E["Browser memblokir eksekusi skrip<br>(Mencegah serangan XSS)"]
+    D -- "Tidak" --> E["Browser memblokir eksekusi skrip<br>(Mengurangi dampak XSS)"]
     D -- "Ya" --> F["Eksekusi skrip"]
     C -- "Tidak" --> G["Lanjut ke evaluasi skrip eksternal"]
 ```
@@ -338,7 +342,7 @@ Saat menerapkan tindakan keamanan yang kuat, Anda harus selalu mempertimbangkan 
 
 ## 3.1 Keamanan vs Kenyamanan
 
-Sebagai contoh, mengatur SameSite ke `Strict` membatasi pengiriman beberapa Cookie dari situs lain dan dapat mengurangi risiko [CSRF](https://kenji.blog/id/p/web-application-vulnerability-owasp-top-10/). Pengaturan ini tidak mencakup semua ancaman, termasuk permintaan dari origin lain di situs yang sama. Pengaturan ini juga dapat memengaruhi kemudahan penggunaan: pengguna yang datang melalui tautan email promosi mungkin dianggap belum login. Pilih `Lax` sesuai karakteristik aplikasi, serta pertimbangkan OTP atau autentikasi ulang untuk operasi penting.
+Sebagai contoh, mengatur SameSite ke `Strict` membatasi pengiriman beberapa Cookie dari situs lain dan dapat mengurangi risiko [CSRF](https://kenji.blog/id/p/web-application-vulnerability-owasp-top-10/). Pengaturan ini tidak mencakup semua ancaman, termasuk permintaan dari origin lain di situs yang sama. Pengaturan ini juga dapat memengaruhi kemudahan penggunaan: pengguna yang datang melalui tautan email promosi mungkin dianggap belum login. Pilih `Lax` sesuai karakteristik aplikasi, serta pertimbangkan OTP atau [autentikasi ulang](https://kenji.blog/id/p/oauth2-oidc-authentication-authorization-difference/) untuk operasi penting.
 
 ## 3.2 Keamanan vs Performa
 

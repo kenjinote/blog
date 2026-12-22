@@ -1,0 +1,518 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/web-security-basics-cors-csp/index.es.md": {
+      "source": "post/web-security-basics-cors-csp/index.md",
+      "sourceHash": "bcd98418f5204850f855b95b6cf99a1b17a2a9a83047b14e192b31672f8f0cad",
+      "translationHash": "5f1c5074643ee25a62e89f797c744e2bd327fc6821e61593b3d6fa4658fd111d",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete Spanish edition against Japanese section by section. Checked XSS/CSRF conditions and mitigations, SOP/CORS response-versus-request behavior, CSP limits, SameSite modes, cache model, trade-offs, and conclusion. Corrected the Cookie auto-attachment caveat, the claim that CSP guarantees security, and a CSP diagram label that overstated XSS prevention."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked origin versus site, cross-origin response sharing, preflight, CSRF tokens, SameSite, CSP, nonce/hash, and context-specific output encoding terms."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the latency formulas and variable meanings with Japanese. L is one-way latency, 2L is a round trip, preflight adds a round trip and OPTIONS processing, and caching removes that overhead in the simplified model; browser caps and network conditions are retained as caveats."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared JavaScript escaping, HTML form, HTTP headers, and Mermaid examples with the source. Confirmed 28 code fences and 4 Mermaid blocks, including the stored-XSS data flow, CSRF flow, Content-Type preflight, and CSP nonce/hash/report examples. Snippets were checked statically and not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed the localized internal OWASP article target exists. Opened all six linked OWASP, WHATWG, W3C, and MDN references; URLs match the Japanese source."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the Spanish edition against Japanese. Clarified output-context encoding, corrected CORS/SOP and CSRF caveats, and aligned CSP and caching claims with the source and current references. Exact source and translation revisions are identified by their hashes above.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native Spanish-speaking security editor has not signed off.",
+        "Code examples were checked statically but not executed; Mermaid diagrams were not visually inspected in a browser.",
+        "No browser visual, screen-reader, or accessibility review was performed.",
+        "The branch edits are pushed, but the public page showed older content at the last check. Production publication and post-publication verification remain pending."
+      ]
+    },
+    "post/web-security-basics-cors-csp/index.en.md": {
+      "source": "post/web-security-basics-cors-csp/index.md",
+      "sourceHash": "bcd98418f5204850f855b95b6cf99a1b17a2a9a83047b14e192b31672f8f0cad",
+      "translationHash": "fae5d17ed7349e9633e72fc51daf7644f350e6493caf29aa75e02069bd951611",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete English edition against the Japanese source section by section. Checked XSS/CSRF assumptions and defenses, SOP/CORS response-sharing behavior, CSP policy and reporting, SameSite limits, performance trade-offs, and conclusion. Clarified context-specific output encoding and changed the formula explanation to a qualified simplified estimate."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked same-origin versus same-site, response sharing versus request sending, CORS safelist and preflight, CSRF tokens, SameSite, CSP, nonce/hash, and reporting terminology."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the performance model with Japanese: L is one-way latency, 2L is round-trip, uncached preflight adds a round trip and OPTIONS processing, and the cached estimate omits that overhead under the stated simplifications. Checked the formula labels and retained connection/browser-cap caveats."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the JavaScript, HTML, HTTP, and Mermaid examples with the source. Confirmed 28 code fences and 4 Mermaid blocks. Checked the XSS data-flow, CSRF flow, Content-Type preflight headers, CSP fallback, nonce/hash placeholders, and Reporting-Endpoints example. Snippets were checked statically and not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed the localized OWASP internal target exists. Opened all six linked OWASP, WHATWG, W3C, and MDN references successfully; the URLs match the Japanese source."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the English edition against the Japanese source. Clarified XSS output-context handling, corrected CORS/SOP and security-performance claims, and verified equations, code examples, Mermaid flows, and reference links. The English source and translation revisions are identified by the hashes above.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native English-speaking security editor has not signed off.",
+        "Code examples were checked statically but not executed; Mermaid diagrams were not visually inspected in a browser.",
+        "No browser visual, screen-reader, or accessibility review was performed.",
+        "The branch edits are pushed, but the public page showed older content at the last check. Production publication and post-publication verification remain pending."
+      ]
+    },
+    "post/web-security-basics-cors-csp/index.de.md": {
+      "source": "post/web-security-basics-cors-csp/index.md",
+      "sourceHash": "bcd98418f5204850f855b95b6cf99a1b17a2a9a83047b14e192b31672f8f0cad",
+      "translationHash": "325283a46d5b497e34b08ca7a14d04404187912f6b4544515203505dbeb2bbf8",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete German edition against the Japanese source, section by section. Checked the XSS types and output-context caveats, stored-XSS data flow, CSRF conditions and defenses, SOP/CORS request-versus-response behavior, CSP restrictions and reporting, SameSite modes and limitations, performance trade-offs, and conclusion. Corrected overbroad SOP language, added the missing stored-XSS data-flow arrow, qualified CSP/CORS security and performance claims, clarified that XSS defense uses context-appropriate output encoding, and aligned the section introduction with the source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked origin versus site, response sharing versus request sending, CORS safelist and preflight, CSRF tokens, SameSite, CSP directives, nonce, hash, and Reporting-Endpoints terminology."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the latency model with the Japanese source: L is one-way latency, 2L is round-trip latency, uncached preflight adds another round trip and OPTIONS processing, and cached results avoid that overhead under the stated simplifications. Confirmed the formula labels and caveats are consistent; replaced an unqualified near-normal-performance claim with a simplified-model estimate."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the JavaScript escaping example, CSRF form, HTTP header examples, and Mermaid diagrams with the source. Confirmed all 28 code fences and 4 Mermaid blocks are present; checked nonce freshness and unpredictability, exact-byte hash wording, placeholder labeling, and the CSP reporting example. Code snippets were reviewed statically and not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the localized internal OWASP article target exists. Opened all six linked OWASP, WHATWG, W3C, and MDN references successfully; the six URLs match the source."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the German edition against the Japanese source. Corrected the SOP description and stored-XSS diagram, clarified CSP nonce and hash requirements, and qualified the security and caching claims. The current German file and source revisions are identified by the hashes above.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native German-speaking security editor has not signed off.",
+        "Code examples were checked statically but not executed; Mermaid diagrams were not visually inspected in a browser.",
+        "No browser visual, screen-reader, or accessibility review was performed.",
+        "The branch edits are pushed, but the public page still showed older content at the last check. Production publication and post-publication verification remain pending."
+      ]
+    },
+    "post/web-security-basics-cors-csp/index.zh-cn.md": {
+      "source": "post/web-security-basics-cors-csp/index.md",
+      "sourceHash": "bcd98418f5204850f855b95b6cf99a1b17a2a9a83047b14e192b31672f8f0cad",
+      "translationHash": "698506deb83fe5c97ab8a01aa8599813950ee0fc3caae2a9650792a7f4ada645",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Simplified Chinese article section by section with Japanese. Checked XSS types and output-context limits, the stored-XSS flow, CSRF conditions and defenses, the SOP/CORS distinction and preflight behavior, CSP directives/nonces/hashes/reporting, SameSite modes and caveats, performance trade-offs, and conclusion. Added the missing localized OAuth reauthentication link."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked cross-site versus cross-origin, response sharing versus request sending, authentication/authorization, output encoding, sanitization, CSRF token, CORS safelisted request/preflight, CSP nonce/hash/reporting, and SameSite/Secure throughout."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all three CORS latency equations with Japanese and restored block-math delimiters on the normal and uncached estimates. The cached estimate remains qualified by the article’s stated simplifications and browser/network caveats."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all 14 fenced examples with Japanese: two JavaScript examples, HTML forms/scripts, HTTP headers, and four Mermaid diagrams (same block order and line structure). Diagram labels and security caveats were reviewed statically; no browser visual rendering was done."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all internal links against the corresponding Simplified Chinese localized destinations and all seven distinct external URLs against Japanese, including OWASP, WHATWG, W3C, and MDN references. Link targets were not verified on the deployed site."
+        }
+      },
+      "summary": "Completed AI proofreading of the full Simplified Chinese Web security article against the current Japanese source. Fixed two CORS equations from inline to display math and restored the localized OAuth reauthentication link. Checked article meaning, security terminology, formulas, code/diagram blocks, and references.",
+      "limitations": [
+        "Reviewer is Codex (AI); no native-language security editor has signed off.",
+        "Mermaid diagrams were checked statically, not visually rendered in a browser.",
+        "No full-site build, accessibility review, deployment, or post-publication verification was performed for this revision."
+      ],
+      "referencesChecked": [
+        "OWASP XSS Prevention Cheat Sheet: https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html",
+        "OWASP CSRF Prevention Cheat Sheet: https://cheatsheetseries.owasp.org/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.html",
+        "WHATWG Fetch Standard: https://fetch.spec.whatwg.org/",
+        "W3C Content Security Policy Level 3: https://www.w3.org/TR/CSP3/",
+        "MDN CORS: https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CORS",
+        "MDN Cookies: https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Cookies"
+      ],
+      "buildVerification": {
+        "command": "not run after full Simplified Chinese article review",
+        "status": "not verified",
+        "reason": "No current rendered-page or deployed-page result is claimed."
+      }
+    },
+    "post/web-security-basics-cors-csp/index.ko.md": {
+      "source": "post/web-security-basics-cors-csp/index.md",
+      "sourceHash": "bcd98418f5204850f855b95b6cf99a1b17a2a9a83047b14e192b31672f8f0cad",
+      "translationHash": "c1ec5ad7fc5754b9dffab1db8fb99aa7ec0d90eaabe674a6ea6df20a5adfe54c",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Korean article section by section with the Japanese source. Checked XSS/CSRF conditions and defenses, SOP/CORS separation between request sending and response reading, preflight behavior, CSP impact/limits and reporting, SameSite modes/caveats, trade-offs, and conclusion."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Korean rendering of cross-site/cross-origin, authentication/authorization, context-appropriate output encoding, CSRF token, same-site versus origin, preflight, CSP nonce/hash/reporting, and SameSite/Secure terminology."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all three CORS latency estimates with the source and corrected the normal and uncached formulas from inline to display math; the cached estimate and its simplifying assumptions remain aligned. Display-math block count now matches the source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all 14 fenced examples in order: two JavaScript blocks, HTML, HTTP headers, and four Mermaid diagrams. Block types and line structure match the source; Korean strings/diagram labels were checked statically. No browser visual rendering was performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all external references against Japanese and internal links against Korean-localized destinations, including the restored OAuth reauthentication link. The Korean edition intentionally adds internal OWASP links in the introduction. Deployed targets were not checked."
+        }
+      },
+      "summary": "Completed AI proofreading of the full Korean Web security article against the current Japanese source. Fixed two CORS equations to use display math and restored the localized OAuth reauthentication link. Reviewed meaning, terminology, equations, code/diagrams, and links.",
+      "limitations": [
+        "Reviewer is Codex (AI); no native-language security editor has signed off.",
+        "Mermaid diagrams were checked statically, not visually rendered in a browser.",
+        "No full-site build, accessibility review, deployment, or post-publication verification was performed for this revision."
+      ],
+      "referencesChecked": [
+        "OWASP XSS Prevention Cheat Sheet: https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html",
+        "OWASP CSRF Prevention Cheat Sheet: https://cheatsheetseries.owasp.org/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.html",
+        "WHATWG Fetch Standard: https://fetch.spec.whatwg.org/",
+        "W3C Content Security Policy Level 3: https://www.w3.org/TR/CSP3/",
+        "MDN CORS: https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CORS",
+        "MDN Cookies: https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Cookies"
+      ],
+      "buildVerification": {
+        "command": "not run after full Korean article review",
+        "status": "not verified",
+        "reason": "No current rendered-page or deployed-page result is claimed."
+      }
+    },
+    "post/web-security-basics-cors-csp/index.pt.md": {
+      "source": "post/web-security-basics-cors-csp/index.md",
+      "sourceHash": "bcd98418f5204850f855b95b6cf99a1b17a2a9a83047b14e192b31672f8f0cad",
+      "translationHash": "a2d37af5986c2f378583a509d6fd557fff7655410e0207e7958f6f4a611031cf",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Portuguese article section by section with Japanese. Checked XSS types and context-dependent defenses, CSRF conditions and token/SameSite limits, SOP/CORS distinction and preflight, CSP behavior/nonces/hashes/reporting, SameSite modes and caveats, trade-offs, and conclusion."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked cross-site versus cross-origin, authentication/authorization, output-context encoding, CSRF token, safe-listed request/preflight, CSP directives, nonce/hash/reporting, SameSite and Secure terminology."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the three CORS latency equations and assumptions with Japanese. Corrected the normal and uncached formulas to block math; the cached estimate remains in block math and retains the network/browser caveats."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all 14 fenced examples in order: two JavaScript blocks, HTML examples, HTTP headers, and four Mermaid diagrams. Block types and line structure match Japanese; Portuguese strings and diagram labels were checked statically. No browser rendering was performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked source links against Portuguese-localized destinations and all six distinct external references. Added the missing localized OAuth reauthentication link. The Portuguese introduction adds two localized internal OWASP links; these are intentional. Deployed targets were not checked."
+        }
+      },
+      "summary": "Completed AI proofreading of the full Portuguese Web security article against the current Japanese source. Fixed two CORS formulas to use display math and added the localized OAuth reauthentication link. Reviewed meaning, terminology, equations, code/diagrams, and links.",
+      "limitations": [
+        "Reviewer is Codex (AI); no native-language security editor has signed off.",
+        "Mermaid diagrams were checked statically, not visually rendered in a browser.",
+        "No full-site build, accessibility review, deployment, or post-publication verification was performed for this revision."
+      ],
+      "referencesChecked": [
+        "OWASP XSS Prevention Cheat Sheet: https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html",
+        "OWASP CSRF Prevention Cheat Sheet: https://cheatsheetseries.owasp.org/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.html",
+        "WHATWG Fetch Standard: https://fetch.spec.whatwg.org/",
+        "W3C Content Security Policy Level 3: https://www.w3.org/TR/CSP3/",
+        "MDN CORS: https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CORS",
+        "MDN Cookies: https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Cookies"
+      ],
+      "buildVerification": {
+        "command": "not run after full Portuguese article review",
+        "status": "not verified",
+        "reason": "No current rendered-page or deployed-page result is claimed."
+      }
+    },
+    "post/web-security-basics-cors-csp/index.fr.md": {
+      "source": "post/web-security-basics-cors-csp/index.md",
+      "sourceHash": "bcd98418f5204850f855b95b6cf99a1b17a2a9a83047b14e192b31672f8f0cad",
+      "translationHash": "f9a2fb6976d98a79e490128e9f9ebf206198457101a60d2623373b3f9d8bcbf1",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete French article section by section with Japanese. Checked XSS/CSRF assumptions and defenses, SOP/CORS response-reading versus request-sending behavior, preflight, CSP restrictions/limits and reporting, SameSite modes and caveats, trade-offs, and conclusion."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked same-site versus same-origin, output-context encoding, authentication/authorization, CSRF tokens, CORS preflight and credentials, CSP nonce/hash/reporting, and SameSite/Secure usage."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the three CORS latency equations and simplifications with Japanese. Corrected the normal and uncached estimates from inline to display math; the cached estimate remains aligned with the connection/browser-cap caveats."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the 14 fenced examples in order: JavaScript, HTML, HTTP headers, and four Mermaid diagrams. Their block types and line structure match Japanese; localized strings and labels were checked statically, without browser visual rendering."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked references against the French-localized internal destinations and the six distinct external sources. Added the missing French OAuth reauthentication link. The French introduction intentionally adds two OWASP links. Deployed targets were not checked."
+        }
+      },
+      "summary": "Completed AI proofreading of the full French Web security article against the current Japanese source. Fixed two CORS formulas to use display math and added the localized OAuth reauthentication link. Checked meaning, terminology, equations, code/diagrams, and links.",
+      "limitations": [
+        "Reviewer is Codex (AI); no native-language security editor has signed off.",
+        "Mermaid diagrams were checked statically, not visually rendered in a browser.",
+        "No full-site build, accessibility review, deployment, or post-publication verification was performed for this revision."
+      ],
+      "referencesChecked": [
+        "OWASP XSS Prevention Cheat Sheet: https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html",
+        "OWASP CSRF Prevention Cheat Sheet: https://cheatsheetseries.owasp.org/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.html",
+        "WHATWG Fetch Standard: https://fetch.spec.whatwg.org/",
+        "W3C Content Security Policy Level 3: https://www.w3.org/TR/CSP3/",
+        "MDN CORS: https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CORS",
+        "MDN Cookies: https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Cookies"
+      ],
+      "buildVerification": {
+        "command": "not run after full French article review",
+        "status": "not verified",
+        "reason": "No current rendered-page or deployed-page result is claimed."
+      }
+    },
+    "post/web-security-basics-cors-csp/index.id.md": {
+      "source": "post/web-security-basics-cors-csp/index.md",
+      "sourceHash": "bcd98418f5204850f855b95b6cf99a1b17a2a9a83047b14e192b31672f8f0cad",
+      "translationHash": "be99a416b476431ca70fc3690fb7cbf8e631a02b2106d544ab1011c877b01a1c",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete Indonesian edition section by section against Japanese. Checked XSS and CSRF conditions and mitigations, SOP/CORS behavior, CSP limits and reporting, SameSite modes and exceptions, performance trade-offs, and conclusion. Corrected the CSP diagram to say it reduces XSS impact, matching the surrounding caveat and source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked origin versus site, response sharing versus request sending, safe-listed requests and preflight, CSRF tokens, SameSite, CSP directives, nonce/hash, context-specific output encoding, and reauthentication terminology."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all three CORS latency estimates and the meaning of L, S, S_options, and S_actual. Restored display-math delimiters for the same-origin and uncached-preflight equations; retained the simplifications and browser/network caveats."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all 14 fenced blocks in order (4 Mermaid, 2 JavaScript, 2 HTML, 6 HTTP) and checked the XSS examples, CSRF flow/form, preflight headers, CSP policy, nonce/hash placeholders, reporting headers, and SameSite example. Code was checked statically, not executed; diagrams were not browser-rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all six external reference URLs with Japanese and checked the localized internal OWASP and OAuth/OIDC targets exist in the content tree. Added the missing localized reauthentication link."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the Indonesian edition against the Japanese source. Corrected two missing display-math delimiters, added the localized reauthentication link, and changed an overstrong CSP diagram label to match the source. Exact source and translation revisions are identified by hashes.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native Indonesian-speaking security editor has not signed off.",
+        "Code examples were checked statically but not executed; Mermaid diagrams were not visually inspected in a browser.",
+        "No browser visual, screen-reader, or accessibility review was performed.",
+        "No site build or production post-publication verification was performed."
+      ]
+    },
+    "post/web-security-basics-cors-csp/index.hi.md": {
+      "source": "post/web-security-basics-cors-csp/index.md",
+      "sourceHash": "bcd98418f5204850f855b95b6cf99a1b17a2a9a83047b14e192b31672f8f0cad",
+      "translationHash": "010b0f8492946d2d01b42980aa597e099e59189d296df19f24a59bbc24bcfa14",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the full Hindi edition section by section against Japanese. Checked XSS/CSRF conditions and defenses, SOP/CORS behavior, CSP limitations and reports, SameSite modes and exceptions, usability/performance trade-offs, and conclusion. Corrected the CSP diagram wording to say that it reduces XSS impact, matching the source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked origin versus site, response sharing versus request sending, safelisted requests and preflight, CSRF tokens, SameSite, CSP directives, nonce/hash, context-specific output encoding, and reauthentication terminology."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all three CORS latency estimates and definitions of L, S, S_options, and S_actual. Restored display-math delimiters for the same-origin and uncached-preflight formulas; retained the model simplifications and browser/network caveats."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all 14 fenced blocks in order (4 Mermaid, 2 JavaScript, 2 HTML, 6 HTTP). Checked the XSS examples, CSRF flow and form, preflight headers, CSP policy, nonce/hash placeholders, reporting headers, and SameSite example. Snippets were checked statically, not executed; diagrams were not rendered in a browser."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all six external reference URLs with Japanese and confirmed localized internal OWASP and OAuth/OIDC targets exist. Added the missing localized reauthentication link."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the Hindi edition against the Japanese source. Restored two missing display-math delimiters, added the localized reauthentication link, and corrected an overstrong CSP diagram label. Exact source and translation revisions are identified by hashes.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native Hindi-speaking security editor has not signed off.",
+        "Code examples were checked statically but not executed; Mermaid diagrams were not visually inspected in a browser.",
+        "No browser visual, screen-reader, or accessibility review was performed.",
+        "No site build or production post-publication verification was performed."
+      ]
+    },
+    "post/web-security-basics-cors-csp/index.ru.md": {
+      "source": "post/web-security-basics-cors-csp/index.md",
+      "sourceHash": "bcd98418f5204850f855b95b6cf99a1b17a2a9a83047b14e192b31672f8f0cad",
+      "translationHash": "e325b4ef28198967e1b2b705cddacd1ea84c9bc659dc7b22a54b1871bb8fc9b4",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete Russian edition section by section against Japanese. Checked XSS and CSRF conditions/mitigations, SOP/CORS behavior, CSP limitations/reporting, SameSite modes and exceptions, performance/usability trade-offs, and conclusion. Clarified the section heading, corrected an overstrong CSP diagram label, and added the missing reauthentication link."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked origin versus site, response sharing versus request sending, safelist and preflight, CSRF tokens, SameSite, CSP directives, nonce/hash, context-specific output encoding, and reauthentication terms."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all three CORS timing estimates and definitions of L, S, S_options, and S_actual. Restored display-math delimiters for same-origin and uncached-preflight formulas; retained simplifications and browser/network caveats."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all 14 fenced blocks in order (4 Mermaid, 2 JavaScript, 2 HTML, 6 HTTP). Checked XSS examples, CSRF flow/form, preflight headers, CSP policy, nonce/hash placeholders, reporting headers, and SameSite example. Snippets were checked statically, not executed; diagrams were not rendered in a browser."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all six external reference URLs with Japanese and confirmed localized internal OWASP and OAuth/OIDC targets exist. Added the missing localized reauthentication link."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the Russian edition against the Japanese source. Restored two missing display-math delimiters, added the localized reauthentication link, corrected a CSP diagram claim and clarified the section heading. Exact source and translation revisions are identified by hashes.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native Russian-speaking security editor has not signed off.",
+        "Code examples were checked statically but not executed; Mermaid diagrams were not visually inspected in a browser.",
+        "No browser visual, screen-reader, or accessibility review was performed.",
+        "No site build or production post-publication verification was performed."
+      ]
+    },
+    "post/web-security-basics-cors-csp/index.zh-tw.md": {
+      "source": "post/web-security-basics-cors-csp/index.md",
+      "sourceHash": "bcd98418f5204850f855b95b6cf99a1b17a2a9a83047b14e192b31672f8f0cad",
+      "translationHash": "e0497810b0482d4b66d424b43eaf2d100e3c1e37d1afe6f655eaf516f46c612e",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete Traditional Chinese edition section by section against Japanese. Checked XSS/CSRF conditions and mitigations, SOP/CORS behavior, CSP limits and reports, SameSite modes and exceptions, performance/usability trade-offs, and conclusion. Rewrote the XSS definition to match the source, qualified the Strict claim with same-site cross-origin limits, and corrected the CSP diagram claim."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked origin versus site, response sharing versus request sending, safelist/preflight, CSRF tokens, SameSite, CSP directives, nonce/hash, context-specific output encoding, and reauthentication terminology."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all three CORS latency estimates and the meanings of L, S, S_options, and S_actual. Restored display-math delimiters for same-origin and uncached-preflight formulas and retained the assumptions and caveats."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all 14 fenced blocks in order (4 Mermaid, 2 JavaScript, 2 HTML, 6 HTTP). Checked XSS examples, CSRF flow/form, preflight headers, CSP policy, nonce/hash placeholders, reporting headers, and SameSite example. Code was checked statically, not executed; diagrams were not browser-rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all six external reference URLs with Japanese and confirmed localized OWASP and OAuth/OIDC targets exist. Added the missing localized reauthentication link."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the Traditional Chinese edition against Japanese. Restored two missing display-math delimiters, corrected the XSS definition and overstrong CSP/SameSite claims, and added the localized reauthentication link. Exact revisions are identified by hashes.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native Traditional Chinese-speaking security editor has not signed off.",
+        "Code examples were checked statically but not executed; Mermaid diagrams were not visually inspected in a browser.",
+        "No browser visual, screen-reader, or accessibility review was performed.",
+        "No site build or production post-publication verification was performed."
+      ]
+    },
+    "post/web-security-basics-cors-csp/index.ar.md": {
+      "source": "post/web-security-basics-cors-csp/index.md",
+      "sourceHash": "bcd98418f5204850f855b95b6cf99a1b17a2a9a83047b14e192b31672f8f0cad",
+      "translationHash": "7333525b75baf27eee30bb35cfd1d41a2e58ebbf48617cef2a07a5b67c3b2bf5",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the full Arabic edition section by section against Japanese. Checked XSS/CSRF conditions and defenses, SOP/CORS behavior, CSP limits/reporting, SameSite modes and exceptions, performance/usability trade-offs, and conclusion. Corrected the CSP diagram to say it limits XSS impact."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked origin versus site, response sharing versus request sending, safe-list/preflight, CSRF tokens, SameSite, CSP directives, nonce/hash, context-specific output encoding, and reauthentication terms."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the three CORS timing estimates and the meanings of L, S, S_options, and S_actual. Restored display-math delimiters for same-origin and uncached-preflight formulas while retaining simplifications and browser/network caveats."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all 14 fenced blocks in order (4 Mermaid, 2 JavaScript, 2 HTML, 6 HTTP). Checked XSS examples, CSRF flow/form, preflight headers, CSP policy, nonce/hash placeholders, reporting headers, and SameSite example. Snippets were checked statically, not executed; diagrams were not rendered in a browser."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all six external reference URLs with Japanese and confirmed localized internal OWASP and OAuth/OIDC targets exist. Added the missing localized reauthentication link."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the Arabic edition against Japanese. Restored two missing display-math delimiters, added the localized reauthentication link, and corrected an overstrong CSP diagram label. Exact source and translation revisions are identified by hashes.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native Arabic-speaking security editor has not signed off.",
+        "Code examples were checked statically but not executed; Mermaid diagrams were not visually inspected in a browser.",
+        "No browser visual, screen-reader, or accessibility review was performed.",
+        "No site build or production post-publication verification was performed."
+      ]
+    }
+  },
+  "buildVerification": {
+    "date": "2026-12-22",
+    "command": "hugo --contentDir .tmp/cors-review-20261222/content --destination .tmp/cors-review-20261222/public --minify --disableKinds home,section,taxonomy,term,RSS,sitemap,robotsTXT --printPathWarnings --printI18nWarnings",
+    "hugoVersion": "v0.139.0 extended windows/amd64",
+    "exitCode": 0,
+    "localizedArticleRoutes": 13,
+    "checks": [
+      "All 13 article routes were generated.",
+      "Each generated article route contains the article identity and has an html lang value matching its locale (ja, en, zh-cn, es, ko, pt, zh-tw, hi, fr, de, ar, ru, id).",
+      "English rendered output contains the Reporting-Endpoints example and SameSite=Lax guidance."
+    ],
+    "warnings": [
+      "Hugo reports missing Portuguese theme translation strings and a Thai privacy-policy string; these are unrelated theme strings."
+    ],
+    "notChecked": [
+      "Full-site integration",
+      "Browser visual review in this build",
+      "Assistive-technology review",
+      "Deployed-page and post-publication checks"
+    ]
+  }
+}

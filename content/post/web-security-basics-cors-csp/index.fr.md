@@ -203,10 +203,10 @@ Access-Control-Max-Age: 86400
 Pour simplifier, $L$ représente la latence dans un sens, $2L$ l'aller-retour et $S$ le temps de traitement du serveur. Cette estimation exclut l'établissement de la connexion, les limites de cache du navigateur et le parallélisme.
 
 Requête classique de même origine :
-$ T_{normal} = 2L + S $
+$$ T_{normal} = 2L + S $$
 
 Requête CORS non mise en cache (avec Preflight) :
-$ T_{cors\_uncached} = 4L + S_{options} + S_{actual} $
+$$ T_{cors\_uncached} = 4L + S_{options} + S_{actual} $$
 
 Pour une requête dont le preflight est en cache, l'estimation simplifiée du temps est la suivante :
 
@@ -338,7 +338,7 @@ Lors de l'introduction de mesures de sécurité solides, il faut toujours prendr
 
 ## 3.1 Sécurité vs Confort d'utilisation
 
-Par exemple, régler SameSite sur `Strict` limite l'envoi de certains cookies depuis d'autres sites et peut réduire le risque de [CSRF](https://kenji.blog/fr/p/web-application-vulnerability-owasp-top-10/). Cela ne couvre pas toutes les menaces, notamment les requêtes provenant d'une autre origine du même site. Ce réglage peut aussi nuire à l'ergonomie : un utilisateur arrivant depuis un lien promotionnel peut être considéré comme non connecté. Choisissez `Lax` selon les caractéristiques de l'application et envisagez des mots de passe à usage unique ou une réauthentification pour les opérations importantes.
+Par exemple, régler SameSite sur `Strict` limite l'envoi de certains cookies depuis d'autres sites et peut réduire le risque de [CSRF](https://kenji.blog/fr/p/web-application-vulnerability-owasp-top-10/). Cela ne couvre pas toutes les menaces, notamment les requêtes provenant d'une autre origine du même site. Ce réglage peut aussi nuire à l'ergonomie : un utilisateur arrivant depuis un lien promotionnel peut être considéré comme non connecté. Choisissez `Lax` selon les caractéristiques de l'application et envisagez des mots de passe à usage unique ou une [réauthentification](https://kenji.blog/fr/p/oauth2-oidc-authentication-authorization-difference/) pour les opérations importantes.
 
 ## 3.2 Sécurité vs Performances
 

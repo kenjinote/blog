@@ -203,10 +203,10 @@ Access-Control-Max-Age: 86400
 在这个简化模型中，$L$ 表示单向网络延迟，$2L$ 表示往返延迟，$S$ 表示服务器处理时间。估算不包含连接建立、浏览器缓存上限或并行处理。
 
 正常的同源请求：
-$ T_{normal} = 2L + S $
+$$ T_{normal} = 2L + S $$
 
 未缓存的CORS请求（带有预检请求）：
-$ T_{cors\_uncached} = 4L + S_{options} + S_{actual} $
+$$ T_{cors\_uncached} = 4L + S_{options} + S_{actual} $$
 
 预检结果已缓存时，简化的请求耗时估算如下：
 
@@ -338,7 +338,7 @@ Set-Cookie: session_id=abc123xyz; SameSite=Strict; Secure; HttpOnly
 
 ## 3.1 安全性 vs 便利性
 
-例如，将SameSite设为 `Strict` 可限制从其他站点发送部分Cookie，并可能降低[CSRF](https://kenji.blog/zh-cn/p/web-application-vulnerability-owasp-top-10/)风险。但它不能覆盖所有威胁，包括来自同一站点另一个源的请求。此外，这也可能影响使用体验：用户通过促销邮件中的链接访问时，可能会被视为未登录。应根据应用特性选择 `Lax`，并考虑在重要操作中要求一次性密码或重新认证。
+例如，将SameSite设为 `Strict` 可限制从其他站点发送部分Cookie，并可能降低[CSRF](https://kenji.blog/zh-cn/p/web-application-vulnerability-owasp-top-10/)风险。但它不能覆盖所有威胁，包括来自同一站点另一个源的请求。此外，这也可能影响使用体验：用户通过促销邮件中的链接访问时，可能会被视为未登录。应根据应用特性选择 `Lax`，并考虑在重要操作中要求一次性密码或[重新认证](https://kenji.blog/zh-cn/p/oauth2-oidc-authentication-authorization-difference/)。
 
 ## 3.2 安全性 vs 性能
 

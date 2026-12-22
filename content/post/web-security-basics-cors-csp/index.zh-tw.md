@@ -28,7 +28,7 @@ Web應用程式持續演進，從單純的文件檢視器，蛻變為高度的�
 
 ## 1.1 跨站指令碼 (XSS)
 
-跨站指令碼（XSS）是一種攻擊手法，攻擊者將惡意的腳本注入到有漏洞的網站中，並讓瀏覽該網站的受害者在瀏覽器上執行該腳本。這可能讓攻擊者讀取頁面腳本可存取的資料、代替使用者執行操作，或散佈惡意軟體。若工作階段Cookie設有HttpOnly，腳本無法直接讀取其值，但仍可能借用使用者權限發出請求。
+XSS漏洞會讓不受信任的輸入在瀏覽器中以網站權限執行程式碼。程式碼可能讀取頁面可取得的資料，或代替使用者執行操作。它無法直接讀取HttpOnly Cookie的值，但仍可能送出已驗證的請求。
 
 ### 1.1.1 XSS的種類
 
@@ -203,10 +203,14 @@ Access-Control-Max-Age: 86400
 在這個簡化模型中，$L$ 表示單向網路延遲，$2L$ 表示往返延遲，$S$ 表示伺服器處理時間。估算不包含連線建立、瀏覽器快取上限或平行處理。
 
 一般的同源請求：
-$ T_{normal} = 2L + S $
+$$
+T_{normal} = 2L + S
+$$
 
 未快取的CORS請求（有預檢請求）：
-$ T_{cors\_uncached} = 4L + S_{options} + S_{actual} $
+$$
+T_{cors\_uncached} = 4L + S_{options} + S_{actual}
+$$
 
 預檢結果已快取時，簡化的請求耗時估算如下：
 
@@ -246,7 +250,7 @@ flowchart TD
     A["使用者存取頁面"] --> B["伺服器回傳附帶CSP標頭的回應"]
     B --> C{"HTML內是否存在內聯<br>腳本？"}
     C -->|"Yes"| D{"是否受到CSP許可<br>(nonce/hash)？"}
-    D -->|"No"| E["瀏覽器阻擋腳本執行<br>(防禦XSS攻擊)"]
+    D -->|"No"| E["瀏覽器阻擋腳本執行<br>(降低XSS的影響)"]
     D -->|"Yes"| F["執行腳本"]
     C -->|"No"| G["進入外部腳本讀取判定"]
 ```
@@ -338,7 +342,7 @@ Set-Cookie: session_id=abc123xyz; SameSite=Strict; Secure; HttpOnly
 
 ## 3.1 安全性 vs 便利性
 
-例如，如果將Cookie的 SameSite 屬性設定為 `Strict` ，對抗[CSRF](https://kenji.blog/zh-tw/p/web-application-vulnerability-owasp-top-10/)會非常有效，但當使用者點擊促銷郵件的連結存取自家網站時，可能會被當作未登入狀態處理，進而損害UX（使用者體驗）。我們需要根據應用程式的特性選擇 `Lax` ，並在重要的操作時要求輸入一次性密碼或重新驗證，以取得平衡。
+例如，將Cookie的 SameSite 屬性設為 `Strict` 可限制部分來自其他網站的Cookie傳送，並降低CSRF風險，但無法涵蓋所有威脅，包括來自同一網站其他來源的請求。使用者點擊促銷郵件連結進入網站時，也可能被視為尚未登入而影響體驗。應依應用程式特性選擇 `Lax`，並考慮在重要操作要求一次性密碼或[重新驗證](https://kenji.blog/zh-tw/p/oauth2-oidc-authentication-authorization-difference/)。
 
 ## 3.2 安全性 vs 效能
 

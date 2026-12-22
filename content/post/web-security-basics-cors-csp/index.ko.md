@@ -203,10 +203,10 @@ Access-Control-Max-Age: 86400
 단순화한 모델에서 $L$은 편도 네트워크 지연, $2L$은 왕복 지연, $S$는 서버 처리 시간입니다. 연결 설정, 브라우저 캐시 상한, 병렬 처리는 포함하지 않습니다.
 
 일반적인 동일 출처 요청:
-$ T_{normal} = 2L + S $
+$$ T_{normal} = 2L + S $$
 
 캐시되지 않은 CORS 요청 (사전 요청 포함):
-$ T_{cors\_uncached} = 4L + S_{options} + S_{actual} $
+$$ T_{cors\_uncached} = 4L + S_{options} + S_{actual} $$
 
 프리플라이트가 캐시된 요청의 단순화된 시간 추정치는 다음과 같습니다.
 
@@ -338,7 +338,7 @@ Set-Cookie: session_id=abc123xyz; SameSite=Strict; Secure; HttpOnly
 
 ## 3.1 보안 vs 편의성
 
-예를 들어 SameSite를 `Strict`로 설정하면 다른 사이트에서 일부 Cookie가 전송되는 것을 억제해 [CSRF](https://kenji.blog/ko/p/web-application-vulnerability-owasp-top-10/) 위험을 줄일 수 있습니다. 같은 사이트의 다른 오리진에서 오는 요청 등 모든 위협을 막지는 못합니다. 또한 프로모션 이메일 링크로 방문한 사용자가 로그인되지 않은 상태로 취급될 수 있어 사용성이 나빠질 수 있습니다. 애플리케이션 특성에 맞춰 `Lax`를 선택하고 중요한 작업에는 일회용 비밀번호나 재인증을 고려하세요.
+예를 들어 SameSite를 `Strict`로 설정하면 다른 사이트에서 일부 Cookie가 전송되는 것을 억제해 [CSRF](https://kenji.blog/ko/p/web-application-vulnerability-owasp-top-10/) 위험을 줄일 수 있습니다. 같은 사이트의 다른 오리진에서 오는 요청 등 모든 위협을 막지는 못합니다. 또한 프로모션 이메일 링크로 방문한 사용자가 로그인되지 않은 상태로 취급될 수 있어 사용성이 나빠질 수 있습니다. 애플리케이션 특성에 맞춰 `Lax`를 선택하고 중요한 작업에는 일회용 비밀번호나 [재인증](https://kenji.blog/ko/p/oauth2-oidc-authentication-authorization-difference/)을 고려하세요.
 
 ## 3.2 보안 vs 성능
 

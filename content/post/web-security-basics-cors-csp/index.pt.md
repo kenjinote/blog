@@ -203,10 +203,10 @@ Access-Control-Max-Age: 86400
 Neste modelo simplificado, $L$ é a latência de ida, $2L$ o tempo de ida e volta e $S$ o processamento do servidor. A estimativa não inclui estabelecimento da conexão, limites de cache do navegador nem paralelismo.
 
 Solicitação normal da mesma origem:
-$ T_{normal} = 2L + S $
+$$ T_{normal} = 2L + S $$
 
 Solicitação CORS sem cache (com preflight):
-$ T_{cors\_uncached} = 4L + S_{options} + S_{actual} $
+$$ T_{cors\_uncached} = 4L + S_{options} + S_{actual} $$
 
 Para uma solicitação com preflight em cache, a estimativa simplificada de tempo é:
 
@@ -338,7 +338,7 @@ Ao introduzir medidas de segurança robustas, é preciso sempre considerar o tra
 
 ## 3.1 Segurança vs Conveniência
 
-Por exemplo, definir SameSite como `Strict` limita o envio de alguns Cookies a partir de outros sites e pode reduzir o risco de [CSRF](https://kenji.blog/pt/p/web-application-vulnerability-owasp-top-10/). Isso não cobre todas as ameaças, inclusive solicitações de outra origem do mesmo site. Também pode afetar a usabilidade: quem acessar pelo link de um e-mail promocional talvez seja tratado como desconectado. Escolha `Lax` conforme as características da aplicação e considere senhas de uso único ou reautenticação para operações importantes.
+Por exemplo, definir SameSite como `Strict` limita o envio de alguns Cookies a partir de outros sites e pode reduzir o risco de [CSRF](https://kenji.blog/pt/p/web-application-vulnerability-owasp-top-10/). Isso não cobre todas as ameaças, inclusive solicitações de outra origem do mesmo site. Também pode afetar a usabilidade: quem acessar pelo link de um e-mail promocional talvez seja tratado como desconectado. Escolha `Lax` conforme as características da aplicação e considere senhas de uso único ou [reautenticação](https://kenji.blog/pt/p/oauth2-oidc-authentication-authorization-difference/) para operações importantes.
 
 ## 3.2 Segurança vs Desempenho
 
