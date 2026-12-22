@@ -109,6 +109,14 @@ flowchart TD
 * <strong>加里·沃森（Gary Watson, 1977）</strong>直接拒絕了 P2，區分了<strong>評價系統（$\text{Val}(x) > \text{Val}(y)$）</strong>與<strong>動機系統（$\text{Mot}(y) > \text{Mot}(x)$）</strong>：不自制者在無條件評價上依然認為 $x$ 最好，但對 $y$ 的慾望在因果強度上壓倒了評價。
 * <strong>理查德·霍爾頓（Richard Holton, 1999）</strong>則指出，日常所謂的<strong>「意志薄弱」</strong>並非共時性的違背最優判斷（Akrasia），而是<strong>歷時性地未能堅守先前的「決心（Resolution）」</strong>。決心是一種雙層意向結構：既包含在 $t_1$ 執行 $x$ 的一階意向，又包含在誘惑出現時<strong>「不重新審議（not to reconsider）」</strong>的二階元意向。當誘惑來臨時輕易重啟審議並推翻決心，才是意志薄弱的本質。
 
+| 現象類別 | 共時地違背判斷（Akrasia） | 歷時地放棄決心（意志薄弱） | 例子 |
+| :--- | :--- | :--- | :--- |
+| 典型重疊 | 有：仍判斷 $x \succ y$，卻做了 $y$ | 有：違背先前關於 $x$ 的決心 | 中午決定早點睡，凌晨兩點仍認為滑手機更糟，卻繼續滑手機。 |
+| 有意志薄弱、無阿克拉西亞 | 無：到 $t_1$ 時判斷變成 $y \succ x$ | 有：重新考慮並放棄決心 | 決定戒菸後，在聚會上說服自己此刻吸菸更好，並照做。 |
+| 有阿克拉西亞、無意志薄弱 | 有：違背當下的道德判斷 | 無：並未違背先前決心 | 哈克·費恩認為舉報吉姆是道德義務，卻出於同情沒有舉報。 |
+
+此外，艾蜜莉·羅蒂（Amélie Rorty，1980）分析了執行層面的阿克拉西亞；阿爾弗雷德·梅勒（Alfred Mele，1987、2012）則結合沃爾特·米歇爾的冷熱系統理論，討論注意力如何影響自我控制。
+
 ---
 
 ## 4. 行為經濟學的雙曲貼現與尤利西斯式的自我控制策略
@@ -116,6 +124,14 @@ flowchart TD
 ### 4.1 薩繆爾森的指數貼現 vs. 艾因斯利的「雙曲貼現（Hyperbolic Discounting）」
 
 1937年保羅·薩繆爾森提出的標準<strong>指數貼現模型</strong>假設貼現率恆定為 $r > 0$，即 $U_{\text{exp}}(A, D) = A \cdot e^{-rD}$。此時，延遲為 $D_{\text{LL}}$ 的較大遠期回報（LL）與延遲為 $D_{\text{SS}}$ 的較小近期回報（SS）的價值比值與當前時間 $t$ 無關，具有嚴格的<strong>時間一致性（Time Consistency）</strong>，兩條曲線永不相交。
+
+具體而言，其價值比為：
+
+$$
+\frac{U_{\text{exp}}(\text{LL}, t)}{U_{\text{exp}}(\text{SS}, t)} = \frac{A_{\text{LL}}}{A_{\text{SS}}} \cdot e^{-r(t_{\text{LL}} - t_{\text{SS}})}
+$$
+
+當前時間 $t$ 會約去，因此兩項回報的相對價值不會隨時間推移而逆轉。
 
 然而，精神病學家與行為經濟學家<strong>喬治·艾因斯利（George Ainslie, 1975, 1992）</strong>透過大量實證研究證明，人類與動物實際遵循的是與延遲時間 $D = T - t$ 成反比的<strong>雙曲貼現函數（Hyperbolic Discounting）</strong>：
 
@@ -130,6 +146,7 @@ $$\frac{50}{1 + 0.5(10 - t^*)} = \frac{100}{1 + 0.5(15 - t^*)} \implies 8.5 - 0.
 | 當前時刻 $t$ | SS 延遲 $D_{\text{SS}}$ | LL 延遲 $D_{\text{LL}}$ | SS 雙曲價值 $V_{\text{SS}}(t)$ | LL 雙曲價值 $V_{\text{LL}}(t)$ | 占優選擇與心理狀態 |
 | :---: | :---: | :---: | :---: | :---: | :--- |
 | $t = 0$ | $10$ | $15$ | $8.33$ | <strong>$11.76$</strong> | <strong>LL 占優</strong>：清晨冷靜規劃，立下決心（$\text{LL} \succ \text{SS}$） |
+| $t = 4$ | $6$ | $11$ | $12.50$ | <strong>$15.38$</strong> | <strong>LL 占優</strong>：距離誘惑尚遠，決心仍然穩定 |
 | <strong>$t^* = 7$</strong> | <strong>$3$</strong> | <strong>$8$</strong> | <strong>$20.00$</strong> | <strong>$20.00$</strong> | <strong>偏好逆轉交叉點</strong>：內心衝突達到極點的分水嶺 |
 | $t = 9$ | $1$ | $6$ | <strong>$33.33$</strong> | $25.00$ | <strong>SS 占優（偏好逆轉）</strong>：多巴胺衝動飆升，意志薄弱發作 |
 | $t = 10$ | $0$ | $5$ | <strong>$50.00$</strong> | $28.57$ | <strong>SS 爆發峰值</strong>：向眼前誘惑屈服，隨後陷入悔恨 |
@@ -166,5 +183,32 @@ flowchart TD
 
 1. <strong>喬恩·埃爾斯特（Jon Elster, 1979）與謝林的「預先承諾（Precommitment）」</strong>：正如荷馬史詩中<strong>尤利西斯（奧德修斯）</strong>在靠近塞壬女妖島之前，用蜂蠟封住水手耳朵並將自己緊緊綁在桅杆上一樣，冷靜時的自我 $S_{t_0}$ 透過物理移除選項、簽訂帶有即時懲罰成本 $C$ 的契約（使 $V_{\text{SS}}(9) - C < V_{\text{LL}}(9)$）或設置強制延遲，預先限制未來衝動自我 $S_{t_1}$ 的行動空間。
 2. <strong>艾因斯利的「個人規則與選擇捆綁（Bundling）」</strong>：由於雙曲線在遠期具有比指數函數厚得多的長尾（Fat Tail），如果主體建立一條界限分明的個人規則（如「工作日午夜12點後絕不看手機」），將當前選擇與未來間隔 $\tau = 10$ 的連續 $N+1 = 5$ 次選擇捆綁為一個整體判例：
+   $$V_{\text{bundle}}^{\text{LL}}(t) = \sum_{i=0}^{N} \frac{A_{\text{LL}}}{1 + k(D_{\text{LL}} + i \cdot \tau)}, \qquad V_{\text{bundle}}^{\text{SS}}(t) = \sum_{i=0}^{N} \frac{A_{\text{SS}}}{1 + k(D_{\text{SS}} + i \cdot \tau)}$$
    $$V_{\text{bundle}}^{\text{LL}}(9) = \sum_{i=0}^{4} \frac{100}{1 + 0.5(6 + 10i)} \approx \mathbf{52.68} > V_{\text{bundle}}^{\text{SS}}(9) = \sum_{i=0}^{4} \frac{50}{1 + 0.5(1 + 10i)} \approx \mathbf{50.73}$$
    原本在單次博弈中以 $25.00 < 33.33$ 落敗的遠期理性選擇，透過短短5次選擇的捆綁即實現了 $52.68 > 50.73$ 的反超！這也從數學上揭示了為什麼<strong>「今天只是特殊例外（下不為例）」</strong>是最致命的自我欺騙：一旦允許把今晚的選擇從規則束中剝離出來，個人規則在未來自我眼中的信譽便會瞬間崩塌。真正的實踐智慧（φρόνησις），正是在清醒之時設計外部約束與內部原則的架構藝術。
+
+## 5. 結語：實踐智慧作為自我認識與環境設計
+
+對阿克拉西亞這個「明知不該如此卻仍然選擇」的謎題，本文梳理了長達 2400 年的哲學與科學討論。主要結論如下：
+
+1. **蘇格拉底洞見的現代意義**：蘇格拉底指出，時間上的接近會扭曲人們對快樂與痛苦的主觀判斷；這個洞見可由行為經濟學的雙曲貼現函數 $V(D)=\frac{A}{1+kD}$ 加以刻畫。
+2. **從柏拉圖、亞里斯多德到神經科學**：人的心智並非單一的計算系統，而是由評估長期整體價值的理性系統（$\delta$ 系統）與回應眼前獎賞的欲望系統（$\beta$ 系統）共同構成。強烈情欲會妨礙實踐三段論中的具體小前提發揮作用。
+3. **戴維森與霍爾頓揭示的邏輯結構**：人可能保留全盤考量下的條件判斷 $\text{pf}(x \succ y,\;\mathcal{E})$，卻在非理性因果干擾下形成無條件意向 $y \succ x$（戴維森）；在誘惑中輕易重新審議並放棄先前的決心，本身也構成意志薄弱的核心（霍爾頓）。
+4. **以預先承諾與選擇捆綁克服誘惑**：實踐智慧（$\phi\rho\acute{o}\nu\eta\sigma\iota\varsigma$）不是在誘惑迫近時單靠意志力硬撐，而是在冷靜時承認自身容易受到時間錯覺和情欲影響，並預先設置外部約束，或用明確的個人規則把每天的選擇連成一致的整體。
+
+## 參考文獻
+
+- 柏拉圖：《普羅泰戈拉篇》（352a–358d）與《理想國》（第四卷，436a–441c）。
+- 亞里斯多德：《尼各馬科倫理學》（第七卷，1145a–1152a）。
+- Donald Davidson（1970），“How is Weakness of the Will Possible?”，收入 Joel Feinberg 編《Moral Concepts》；後收入《Essays on Actions and Events》（1980），第 21–42 頁。
+- Donald Davidson（1982），“Paradoxes of Irrationality”。
+- Gary Watson（1977），“Scepticism about Weakness of Will”，*The Philosophical Review*，86(3)，316–339。
+- Amélie Oksenberg Rorty（1980），“Where Does the Akratic Break Take Place?”，*Australasian Journal of Philosophy*，58(4)，333–346。
+- Alfred R. Mele（1987），*Irrationality: An Essay on Akrasia, Self-Deception, and Self-Control*。
+- Richard Holton（1999），“Intention and Weakness of Will”，*The Journal of Philosophy*，96(5)，241–262。
+- George Ainslie（1975），“Specious Reward: A Behavioral Theory of Impulsiveness and Impulse Control”，*Psychological Bulletin*，82(4)，463–496。
+- George Ainslie（1992），*Picoeconomics: The Strategic Interaction of Successive Motivational States within the Person*。
+- Jon Elster（1979），*Ulysses and the Sirens: Studies in Rationality and Irrationality*。
+- Thomas C. Schelling（1984），*Choice and Consequence*。
+- David Laibson（1997），“Golden Eggs and Hyperbolic Discounting”，*Quarterly Journal of Economics*，112(2)，443–478。
+- Samuel M. McClure 等（2004），“Separate Neural Systems Value Immediate and Delayed Monetary Rewards”，*Science*，306(5695)，503–507。
