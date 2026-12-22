@@ -103,6 +103,14 @@ Mantener simultáneamente $\text{pf}(x \succ y,\; \mathcal{E})$ y $y \succ x$ no
 
 Mientras <strong>Gary Watson</strong> rechaza P2 separando el <strong>sistema de valoración ($\text{Val}(x) > \text{Val}(y)$)</strong> del <strong>sistema motivacional ($\text{Mot}(y) > \text{Mot}(x)$)</strong>, <strong>Richard Holton</strong> (1999) demuestra que la <strong>debilidad de la voluntad</strong> ordinaria es un fallo diacrónico: la <strong>reconsideración demasiado precipitada de una resolución previa</strong>, la cual combinaba una intención de primer orden con una metaintención de *no reabrir la deliberación* bajo la tentación.
 
+| Tipo de caso | Akrasia: actuar contra el juicio presente | Debilidad de la voluntad: abandonar una resolución previa | Ejemplo |
+| :--- | :--- | :--- | :--- |
+| Solapamiento típico | Sí: aún juzga $x \succ y$, pero hace $y$ | Sí: viola su resolución anterior a favor de $x$ | Decide acostarse pronto al mediodía, pero a las dos de la madrugada sigue mirando el teléfono aunque juzga que es peor. |
+| Debilidad de la voluntad sin akrasia | No: en $t_1$ ahora juzga $y \succ x$ | Sí: reabre la deliberación y abandona la resolución | Tras decidir dejar de fumar, se convence en una reunión de que fumar ahora es mejor y lo hace. |
+| Akrasia sin debilidad de la voluntad | Sí: actúa contra el juicio moral presente | No: no viola una resolución previa | Huck Finn cree que debe denunciar a Jim, pero no lo hace por compasión. |
+
+Amélie Oksenberg Rorty (1980) analiza dónde se quiebra el razonamiento práctico; Alfred Mele (1987, 2012), a partir de los sistemas frío y caliente de Walter Mischel, estudia cómo la atención influye en el autocontrol.
+
 ---
 
 ## 4. Descuento hiperbólico en economía conductual y estrategias de autocontrol
@@ -110,6 +118,14 @@ Mientras <strong>Gary Watson</strong> rechaza P2 separando el <strong>sistema de
 ### 4.1 Descuento exponencial (Samuelson) vs. hiperbólico (Ainslie)
 
 Mientras que el modelo de <strong>descuento exponencial</strong> de Paul Samuelson (1937), $U_{\text{exp}}(A, D) = A \cdot e^{-rD}$, garantiza una estricta <strong>consistencia temporal</strong>, <strong>George Ainslie</strong> (1975, *Picoeconomics*, 1992) demostró que los humanos y animales descuentan las recompensas futuras según una <strong>función de descuento hiperbólico</strong> inversamente proporcional a la demora $D = T - t$:
+
+La razón entre los valores de LL y SS bajo descuento exponencial es:
+
+$$
+\frac{U_{\text{exp}}(\text{LL}, t)}{U_{\text{exp}}(\text{SS}, t)} = \frac{A_{\text{LL}}}{A_{\text{SS}}} \cdot e^{-r(t_{\text{LL}} - t_{\text{SS}})}
+$$
+
+El tiempo actual $t$ se cancela, por lo que la razón entre ambos valores no cambia con el paso del tiempo.
 
 $$V(D) = \frac{A}{1 + k D} = \frac{A}{1 + k(T - t)}, \qquad \rho(D) = -\frac{V'(D)}{V(D)} = \frac{k}{1 + k D}$$
 
@@ -120,6 +136,7 @@ $$\frac{50}{1 + 0.5(10 - t^*)} = \frac{100}{1 + 0.5(15 - t^*)} \implies 8.5 - 0.
 | Instante $t$ | Demora $D_{\text{SS}}$ | Demora $D_{\text{LL}}$ | Valor hiperbólico $V_{\text{SS}}(t)$ | Valor hiperbólico $V_{\text{LL}}(t)$ | Elección dominante y estado psicológico |
 | :---: | :---: | :---: | :---: | :---: | :--- |
 | $t = 0$ | $10$ | $15$ | $8.33$ | <strong>$11.76$</strong> | <strong>LL dominante:</strong> Planificación fría y resolución ($\text{LL} \succ \text{SS}$) |
+| $t = 4$ | $6$ | $11$ | $12.50$ | <strong>$15.38$</strong> | <strong>LL dominante:</strong> La tentación aún queda lejos y la resolución se mantiene |
 | <strong>$t^* = 7$</strong> | <strong>$3$</strong> | <strong>$8$</strong> | <strong>$20.00$</strong> | <strong>$20.00$</strong> | <strong>Punto de cruce:</strong> Máximo conflicto interno |
 | $t = 9$ | $1$ | $6$ | <strong>$33.33$</strong> | $25.00$ | <strong>SS dominante (Inversión):</strong> Pico hiperbólico y akrasia |
 | $t = 10$ | $0$ | $5$ | <strong>$50.00$</strong> | $28.57$ | <strong>Pico de SS:</strong> Indulgencia inmediata seguida de arrepentimiento |
@@ -154,5 +171,32 @@ flowchart TD
 
 1. <strong>El precompromiso de Jon Elster (*Ulysses and the Sirens*, 1979):</strong> Como <strong>Ulises</strong> haciéndose atar al mástil antes de escuchar a las Sirenas, el yo racional $S_{t_0}$ restringe de antemano al yo impulsivo $S_{t_1}$ eliminando físicamente SS o imponiéndole una penalización inmediata $C = 15$ ($33.33 - 15 = 18.33 < 25.00$).
 2. <strong>El empaquetamiento de elecciones (Bundling) de George Ainslie:</strong> Dado que las curvas hiperbólicas poseen colas mucho más gruesas a largo plazo que las exponenciales, adoptar una <strong>regla personal de línea clara (Bright-Line Rule)</strong> que agrupe $N+1 = 5$ elecciones sucesivas espaciadas por $\tau = 10$ invierte la desigualdad en $t = 9$:
+   $$V_{\text{bundle}}^{\text{LL}}(t) = \sum_{i=0}^{N} \frac{A_{\text{LL}}}{1 + k(D_{\text{LL}} + i \cdot \tau)}, \qquad V_{\text{bundle}}^{\text{SS}}(t) = \sum_{i=0}^{N} \frac{A_{\text{SS}}}{1 + k(D_{\text{SS}} + i \cdot \tau)}$$
    $$V_{\text{bundle}}^{\text{LL}}(9) = \sum_{i=0}^{4} \frac{100}{1 + 0.5(6 + 10i)} \approx \mathbf{52.68} > V_{\text{bundle}}^{\text{SS}}(9) = \sum_{i=0}^{4} \frac{50}{1 + 0.5(1 + 10i)} \approx \mathbf{50.73}$$
    Esto explica matemáticamente por qué la racionalización <strong>«Solo por esta vez»</strong> es letal: separa la elección de esta noche de la serie futura y destruye la credibilidad de la regla. La verdadera sabiduría práctica (φρόνησις) consiste en diseñar preventivamente nuestra arquitectura de precompromisos y reglas personales.
+
+## 5. Conclusión: la sabiduría práctica como autoconocimiento y diseño del entorno
+
+Este artículo ha recorrido 2400 años de debate filosófico y científico sobre la akrasia, el enigma de saber qué conviene hacer y aun así elegir otra cosa. Sus conclusiones principales son:
+
+1. **La intuición socrática sigue vigente:** la proximidad temporal distorsiona la valoración subjetiva del placer y el dolor; la economía conductual puede describir este efecto mediante el descuento hiperbólico $V(D)=\frac{A}{1+kD}$.
+2. **De Platón y Aristóteles a la neurociencia:** la mente no es un calculador único, sino que combina un sistema racional que evalúa el valor global a largo plazo ($\delta$) con un sistema apetitivo que responde a recompensas inmediatas ($\beta$). Una pasión intensa puede impedir que la premisa particular del silogismo práctico guíe la acción.
+3. **Davidson y Holton explican dos estructuras distintas:** una persona puede conservar el juicio condicional global $\text{pf}(x \succ y,\;\mathcal{E})$ y formar a la vez la intención incondicional $y \succ x$ bajo una interferencia causal irracional (Davidson); también puede mostrar debilidad de la voluntad al reabrir con ligereza una resolución previa y abandonarla ante la tentación (Holton).
+4. **El autocontrol requiere precompromiso y reglas personales:** la sabiduría práctica ($\phi\rho\acute{o}\nu\eta\sigma\iota\varsigma$) no consiste solo en resistir cuando la tentación ya está cerca. Consiste en reconocer en calma nuestra vulnerabilidad a la distorsión temporal y al apetito, y preparar restricciones externas o reglas personales que unan nuestras decisiones diarias.
+
+## Referencias
+
+- Platón, *Protágoras* (352a–358d) y *República* (libro IV, 436a–441c).
+- Aristóteles, *Ética nicomáquea* (libro VII, 1145a–1152a).
+- Donald Davidson (1970), “How is Weakness of the Will Possible?”, en *Moral Concepts*, ed. Joel Feinberg; reimpreso en *Essays on Actions and Events* (1980), pp. 21–42.
+- Donald Davidson (1982), “Paradoxes of Irrationality”.
+- Gary Watson (1977), “Scepticism about Weakness of Will”, *The Philosophical Review*, 86(3), 316–339.
+- Amélie Oksenberg Rorty (1980), “Where Does the Akratic Break Take Place?”, *Australasian Journal of Philosophy*, 58(4), 333–346.
+- Alfred R. Mele (1987), *Irrationality: An Essay on Akrasia, Self-Deception, and Self-Control*.
+- Richard Holton (1999), “Intention and Weakness of Will”, *The Journal of Philosophy*, 96(5), 241–262.
+- George Ainslie (1975), “Specious Reward: A Behavioral Theory of Impulsiveness and Impulse Control”, *Psychological Bulletin*, 82(4), 463–496.
+- George Ainslie (1992), *Picoeconomics: The Strategic Interaction of Successive Motivational States within the Person*.
+- Jon Elster (1979), *Ulysses and the Sirens: Studies in Rationality and Irrationality*.
+- Thomas C. Schelling (1984), *Choice and Consequence*.
+- David Laibson (1997), “Golden Eggs and Hyperbolic Discounting”, *Quarterly Journal of Economics*, 112(2), 443–478.
+- Samuel M. McClure et al. (2004), “Separate Neural Systems Value Immediate and Delayed Monetary Rewards”, *Science*, 306(5695), 503–507.

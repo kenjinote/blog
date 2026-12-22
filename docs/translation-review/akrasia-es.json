@@ -3,39 +3,39 @@
   "reviews": {
     "post/akrasia-weakness-of-will-socrates-aristotle-davidson-practical-rationality/index.es.md": {
       "source": "post/akrasia-weakness-of-will-socrates-aristotle-davidson-practical-rationality/index.ja.md",
-      "sourceHash": "2b8226675bf3882c8fb07bbc10bbb5d26ba38b3b45d0869106f85689fc64086b",
-      "translationHash": "bab22036884ca4b62b4455500baf4422a6d08ba6f67a63614219f8b1d5f3da18",
-      "reviewedAt": "2026-11-25",
+      "sourceHash": "3cc6aee21d672cd63ca83085f9a08799af9d2906378767d5a2f08be61b451e1c",
+      "translationHash": "f0e8d206f39487ff8e3559df91f8d5aec8ab279355e8ca77d3aa5a8be360d5c3",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "summary": "Compared the complete Spanish edition with the Japanese source across meaning, terminology, mathematics, diagrams/code, references and links. Restored the omitted procrastination example and philosophical problem statement in the introduction, and aligned the bundling diagram with the source’s general penalty condition.",
+      "summary": "Rechecked the Spanish edition against the current Japanese source. Restored the Holton comparison table, exponential value-ratio explanation, t=4 row, general bundling formula, conclusion and source-aligned 14-item bibliography. Recalculated the hyperbolic table and bundled-choice values; compared both Mermaid diagrams.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the complete edition by corresponding sections (the Spanish edition groups Japanese sections 4–7 under its sections 3–4). Checked the strict three-part definition, Medea/Ovid framing, Socratic measurement argument, Plato/Aristotle distinctions, Davidson triad and conditional judgments, Watson/Holton/Rorty/Mele, behavioral-economics and neuroimaging caveats, precommitment/bundling, and conclusion. Restored the missing procrastination example and the judgment-to-action question in the introduction."
+          "note": "Compared the Spanish article by corresponding sections and restored the Holton three-case comparison, Rorty/Mele discussion, conclusion and bibliography that were absent from the current file. This is an AI language review, not native-speaker certification."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked consistent distinctions for akrasia/incontinencia and continence, Aristotelian virtue/weakness/impetuosity, practical syllogism, Davidsonian conditional and all-out judgments, Watson valuation and motivation, Holton resolution/reconsideration, exponential/hyperbolic discounting, present bias, precommitment and bundling."
+          "note": "Checked the distinctions among akrasia/incontinencia, continence, practical syllogism, conditional and all-out judgments, valuation and motivation, Holton resolutions, exponential/hyperbolic discounting, precommitment and bundling against the Japanese source."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked exponential value-ratio cancellation, hyperbolic value and instantaneous discount-rate functions, Laibson beta-delta notation, crossing at t*=7 and the t=0/4/7/9/10 table. Independently recalculated the table values and five-choice bundle at t=9 with N=4 and tau=10: LL≈52.68, SS≈50.73. The numerical C=15 example in the prose is source-supported; the diagram now uses the general inequality V_SS(t)-C < V_LL(t)."
+          "note": "Checked exponential value-ratio cancellation, hyperbolic value/rate equations, reversal at t*=7, table values at t=0/4/7/9/10, and the five-choice bundle (N=4, tau=10) at t=9: LL≈52.68 and SS≈50.73."
         },
         "code": {
           "status": "checked",
-          "note": "Compared both Mermaid diagrams with the source. The practical-syllogism graph has 7 nodes/6 edges and the self-control graph 9 nodes/8 edges; labels and relationships correspond. No executable fenced code block occurs in either edition."
+          "note": "Compared both Mermaid diagrams with the Japanese source and checked node labels and edge relationships. No executable fenced code blocks occur."
         },
         "links": {
           "status": "checked",
-          "note": "All 32 bibliography rows match the Japanese source exactly, including all seven Markdown DOI labels and destinations. DOI landing-page content could not be independently fetched during this review because publisher redirects/403 responses blocked retrieval."
+          "note": "Neither the Japanese source nor the Spanish edition contains Markdown links. Checked the 14 bibliography entries against the source; external publication details were not independently verified."
         }
       },
       "limitations": [
-        "AI review by Codex; no human or native-speaker certification.",
-        "The review applies to the exact source and translation hashes recorded here; later edits make it stale.",
-        "Publisher DOI landing pages were not independently fetched; identifiers, destinations and bibliography parity were checked against the source.",
-        "Public deployment and post-publication verification remain pending; other translations of this article and the site-wide review queue remain incomplete."
+        "Review performed by Codex (AI); no human or native-speaker certification.",
+        "Evidence is tied to the exact source and translation hashes recorded here; later edits make it stale.",
+        "External publication details were checked for source-list parity only, not independently verified against publishers.",
+        "Public deployment and post-publication verification are pending; other translations of this article and the site-wide review queue remain unfinished."
       ]
     }
   }

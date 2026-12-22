@@ -25113,13 +25113,13 @@
     },
     "post/akrasia-weakness-of-will-socrates-aristotle-davidson-practical-rationality/index.es.md": {
       "source": "post/akrasia-weakness-of-will-socrates-aristotle-davidson-practical-rationality/index.ja.md",
-      "reviewedAt": "2026-11-25",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
-      "sourceHash": "2b8226675bf3882c8fb07bbc10bbb5d26ba38b3b45d0869106f85689fc64086b",
-      "translationHash": "bab22036884ca4b62b4455500baf4422a6d08ba6f67a63614219f8b1d5f3da18",
+      "sourceHash": "3cc6aee21d672cd63ca83085f9a08799af9d2906378767d5a2f08be61b451e1c",
+      "translationHash": "f0e8d206f39487ff8e3559df91f8d5aec8ab279355e8ca77d3aa5a8be360d5c3",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/akrasia-es.json",
-      "evidenceHash": "764202bee99b2274c34270f907d67ce88181d05b05f1d878f8c753dff8b69b89",
+      "evidenceHash": "ba5db22d22b47f57e5646089297d1a1441a9f1dfa70f3440ad24f2cbeba75283",
       "scopeIncomplete": true
     },
     "post/akrasia-weakness-of-will-socrates-aristotle-davidson-practical-rationality/index.ko.md": {
