@@ -75,11 +75,17 @@
       "status": "full_scope_ai_review",
       "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)"
+    },
+    "post/graphrag-knowledge-graph-integration/index.zh-tw.md": {
+      "sha256": "bd0f3555e918c4a8e4ac1197bacc3ccf92353e6351f413159e75cd7dc5324843",
+      "status": "full_scope_ai_review",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)"
     }
   },
   "scope": {
-    "editions": 12,
-    "translations": 11,
+    "editions": 13,
+    "translations": 12,
     "reviewedSections": [
       "Section 1: vector top-k global-query limitations and chunking trade-offs",
       "Section 2: graph relations, multi-step retrieval, global summaries, and hallucination limitations",
@@ -97,9 +103,10 @@
       "English translation: full article compared against Japanese source, including all prose sections, terminology, diagrams, and links",
       "Portuguese translation: full article compared against Japanese source, including all prose sections, terminology, diagrams, and links",
       "Russian translation: full article compared against Japanese source, including all prose sections, terminology, diagrams, and links",
-      "Simplified Chinese translation: full article compared against Japanese source, including all prose sections, terminology, diagrams, and links"
+      "Simplified Chinese translation: full article compared against Japanese source, including all prose sections, terminology, diagrams, and links",
+      "Traditional Chinese translation: full article compared against Japanese source, including all prose sections, terminology, diagrams, and links"
     ],
-    "note": "AI reviewed the full Arabic, English, German, Spanish, French, Hindi, Indonesian, and Korean editions. Remaining editions are not marked as reviewed."
+    "note": "AI compared the complete Japanese article with all 12 existing translated editions. Native-speaker review and deployed-page verification remain outstanding."
   },
   "reviews": {
     "post/graphrag-knowledge-graph-integration/index.ar.md": {
@@ -486,6 +493,41 @@
         "AI review may miss Simplified Chinese language-specific style issues; native-speaker review has not been performed.",
         "The deployed page and rendered layout have not been checked."
       ]
+    },
+    "post/graphrag-knowledge-graph-integration/index.zh-tw.md": {
+      "source": "post/graphrag-knowledge-graph-integration/index.md",
+      "sourceHash": "edfae44cc9e6142ebf6e994ec655c26657c0ac85c81c8e820b56eac922f29561",
+      "translationHash": "bd0f3555e918c4a8e4ac1197bacc3ccf92353e6351f413159e75cd7dc5324843",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared every section and conclusion in the complete Traditional Chinese edition with the Japanese source. Corrected global-search, context-loss, graph-benefit, implementation-scope, answer-quality, and adoption claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked RAG, 向量搜尋, top-k, 知識圖譜, 節點/邊, 實體消歧, 社群摘要, 局部/全局搜尋, 圖索引, 綱要, 混合搜尋, and database terminology throughout; corrected Predicate terminology."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The complete article contains no mathematical formulas or derivations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams and labels with the Japanese source; structure and meaning align. There are no executable code examples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked Microsoft Global Search, GraphRAG overview, and Microsoft Research paper links and that each supports the nearby claim."
+        }
+      },
+      "summary": "Completed an AI comparison of the full Traditional Chinese edition against the Japanese source, including all prose, terminology, diagrams and links. Corrected unsupported guarantees and terminology and recorded exact revisions.",
+      "limitations": [
+        "AI review may miss Traditional Chinese regional or stylistic issues; native-speaker review has not been performed.",
+        "The deployed page and rendered layout have not been checked."
+      ]
     }
   },
   "findings": [
@@ -503,7 +545,8 @@
     "Completed the English full-article comparison and qualified extraction, entity-resolution, community, and local/global search claims.",
     "Compared the complete Portuguese edition and qualified unsupported retrieval, hallucination, cost, model and database selection, and adoption claims.",
     "Compared the complete Russian edition and qualified unsupported retrieval, hallucination, implementation-scope, cost, model/database selection, and adoption claims.",
-    "Compared the complete Simplified Chinese edition and qualified unsupported retrieval, hallucination, implementation-scope, cost, model/database selection, and adoption claims."
+    "Compared the complete Simplified Chinese edition and qualified unsupported retrieval, hallucination, implementation-scope, cost, model/database selection, and adoption claims.",
+    "Compared the complete Traditional Chinese edition, corrected the Subject-Predicate-Object terminology, and qualified unsupported retrieval, hallucination, implementation-scope, cost, and adoption claims."
   ],
   "referencesChecked": [
     "Microsoft GraphRAG Global Search: https://microsoft.github.io/graphrag/query/global_search/",
@@ -511,11 +554,11 @@
     "Microsoft Research, From Local to Global: A Graph RAG Approach to Query-Focused Summarization: https://www.microsoft.com/en-us/research/publication/from-local-to-global-a-graph-rag-approach-to-query-focused-summarization/"
   ],
   "notChecked": [
-    "Mermaid diagrams, remaining internal/external links, native-speaker review, browser rendering, and publication verification.",
-    "Remaining GraphRAG editions, native-speaker review, and deployed-page verification."
+    "Native-speaker review for all editions; deployed-page rendering and publication checks.",
+    "Thai edition is not present in the repository and was not reviewed."
   ],
   "remaining": [
-    "Review remaining GraphRAG translations and all other articles in priority order.",
-    "Perform required site integration, accessibility, and publication checks after full review."
+    "Begin the next article in the review queue.",
+    "After completing all article editions, perform site integration, accessibility, and publication checks."
   ]
 }

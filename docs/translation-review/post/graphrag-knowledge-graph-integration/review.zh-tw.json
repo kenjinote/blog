@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/graphrag-knowledge-graph-integration/index.zh-tw.md": {
+      "source": "post/graphrag-knowledge-graph-integration/index.md",
+      "sourceHash": "edfae44cc9e6142ebf6e994ec655c26657c0ac85c81c8e820b56eac922f29561",
+      "translationHash": "bd0f3555e918c4a8e4ac1197bacc3ccf92353e6351f413159e75cd7dc5324843",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared every section and conclusion in the complete Traditional Chinese edition with the Japanese source. Corrected global-search, context-loss, graph-benefit, implementation-scope, answer-quality, and adoption claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked RAG, 向量搜尋, top-k, 知識圖譜, 節點/邊, 實體消歧, 社群摘要, 局部/全局搜尋, 圖索引, 綱要, 混合搜尋, and database terminology throughout; corrected Predicate terminology."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The complete article contains no mathematical formulas or derivations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams and labels with the Japanese source; structure and meaning align. There are no executable code examples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked Microsoft Global Search, GraphRAG overview, and Microsoft Research paper links and that each supports the nearby claim."
+        }
+      },
+      "summary": "Completed an AI comparison of the full Traditional Chinese edition against the Japanese source, including all prose, terminology, diagrams and links. Corrected unsupported guarantees and terminology and recorded exact revisions.",
+      "limitations": [
+        "AI review may miss Traditional Chinese regional or stylistic issues; native-speaker review has not been performed.",
+        "The deployed page and rendered layout have not been checked."
+      ]
+    }
+  }
+}
