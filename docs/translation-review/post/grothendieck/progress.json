@@ -35,7 +35,7 @@
     "checkedAgainstBundle": "content/post/grothendieck"
   },
   "remaining": [
-    "Review the Spanish, French, Hindi, Indonesian, Korean, Portuguese, Russian, Simplified Chinese, and Traditional Chinese editions against the Japanese source.",
+    "Review the French, Hindi, Indonesian, Korean, Portuguese, Russian, Simplified Chinese, and Traditional Chinese editions against the Japanese source.",
     "After all existing translations are reviewed, run full-site integration, rendered-page, accessibility, and deployed-page checks.",
     "Obtain native-language review where available."
   ],
@@ -50,5 +50,11 @@
     "translationHash": "f42fc27274199f2ede0862b13098c65e320bf3dac6d661476cba34f369133a5a",
     "evidence": "docs/translation-review/post/grothendieck/review.en.json",
     "scope": "Complete English edition: front matter, all prose and headings, the Spec(R) formula, timeline and concept Mermaid diagrams, and all five distinct internal-link destinations."
+  },
+  "fullReview_es": {
+    "translation": "post/grothendieck/index.es.md",
+    "translationHash": "a2c927a3a356d5fbbc3f5da31f55e8b77ea7240549c9251ab71131ebe64856fe",
+    "evidence": "docs/translation-review/post/grothendieck/review.es.json",
+    "scope": "Complete Spanish edition: front matter, all prose and headings, the Spec(R) formula, timeline and concept Mermaid diagrams, and all five distinct internal-link destinations."
   }
 }

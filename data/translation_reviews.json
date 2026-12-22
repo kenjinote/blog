@@ -95607,6 +95607,16 @@
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/grothendieck/review.en.json",
       "evidenceHash": "bf7feb3187dd9eacd1f4e08cfb359849721e38aea3310c3f61119d0a76ab044c"
+    },
+    "post/grothendieck/index.es.md": {
+      "source": "post/grothendieck/index.md",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "fb9b9ca1c12365e77a1e1f72f04ff1d18ae3495a4724170fa82af8b87cc79bce",
+      "translationHash": "a2c927a3a356d5fbbc3f5da31f55e8b77ea7240549c9251ab71131ebe64856fe",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/grothendieck/review.es.json",
+      "evidenceHash": "f441e4456b0c70857383ecc0752d27f77662071267424f6385139c8451d71908"
     }
   },
   "updatedAt": "2026-12-22"
