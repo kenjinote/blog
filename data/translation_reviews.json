@@ -96107,6 +96107,16 @@
       "reviewKind": "ai",
       "evidence": "docs/translation-review/adhesion-science-th.json",
       "evidenceHash": "b0861fe97920722a4ef2a8c645e6cd0384577743683fdaf3ccd3a56f44a43632"
+    },
+    "post/aether-luminiferous-physics-history/index.th.md": {
+      "source": "post/aether-luminiferous-physics-history/index.md",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "913e3aef2e515cf2a43e330a686b3cf3849d90ffebef577b991db3863289a5d8",
+      "translationHash": "ae390ca5dc8b2fef0e2ec349a8d52e56ba3f8dd268d5a2da1437c62dde880f14",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/aether-luminiferous-physics-history-th.json",
+      "evidenceHash": "091efdd13dcf33e4ecdf5973d9274581d19e46dbf311a7e3d0a096d51b23eb1f"
     }
   },
   "updatedAt": "2026-12-22"

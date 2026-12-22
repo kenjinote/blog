@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/aether-luminiferous-physics-history/index.th.md": {
+      "reviewKind": "ai",
+      "reviewer": "Codex (AI)",
+      "reviewedAt": "2026-12-22",
+      "source": "post/aether-luminiferous-physics-history/index.md",
+      "sourceHash": "913e3aef2e515cf2a43e330a686b3cf3849d90ffebef577b991db3863289a5d8",
+      "translationHash": "ae390ca5dc8b2fef0e2ec349a8d52e56ba3f8dd268d5a2da1437c62dde880f14",
+      "summary": "Created the previously missing Thai edition and compared all nine headings and prose sections with the Japanese source. Preserved the distinction between the historical luminiferous ether and modern fields, the Michelson–Morley null result’s model-specific scope, the two 1905 relativity postulates, the 1920 use of “ether” in a different sense, and the single Mermaid diagram.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all nine headings and their prose. Preserved the historical particle/wave debate and ether motivation, its required contradictory properties, Maxwell’s equations not proving a mechanical medium, the specific null result and its limits, Lorentz’s theoretical role, special relativity’s postulates, distinctions among modern vacuum fields/dark matter/dark energy, and the conclusion that Michelson–Morley alone neither refuted all meanings of ether nor created relativity."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Thai wording for luminiferous ether, transverse/longitudinal waves, polarization, vacuum permittivity and magnetic permeability, inertial frame, interferometer/fringe, null result, Lorentz transformation, quantum field/vacuum fluctuation, and dark matter/energy."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "There are no display equations. Preserved inline light-speed symbol c and explained the Maxwell constant context using standard Thai technical terms for vacuum permittivity and permeability."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Translated labels in the one Mermaid diagram, retaining node identifiers, graph structure, and arrows. No executable code appears."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The source article has no Markdown links, and the Thai translation adds none."
+        }
+      },
+      "limitations": [
+        "This was an AI review; no native Thai editor or historian of physics has signed off.",
+        "Spot-checked the 1887 Michelson–Morley paper’s expected 0.4 fringe and much smaller observed displacement, and Einstein’s 1905 statement that introducing a luminiferous ether is superfluous. This was not an exhaustive historical audit.",
+        "No Hugo-rendered page, accessibility review, or deployed-page check was performed."
+      ]
+    }
+  }
+}
