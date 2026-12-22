@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/acoustic-levitation-standing-waves-radiation-force-ultrasonic-physics/index.th.md": {
+      "reviewKind": "ai",
+      "reviewer": "Codex (AI)",
+      "reviewedAt": "2026-12-22",
+      "source": "post/acoustic-levitation-standing-waves-radiation-force-ultrasonic-physics/index.ja.md",
+      "sourceHash": "edd4925382fd8b64bd441a3a49834dd9448635bc6eb41950e451ccb4137865ba",
+      "translationHash": "573bd4be53eaf5bd53d2d87b1b6d3d208f8d7a62007ddf44b5ecd6afa84be2cf",
+      "summary": "Created the previously missing Thai edition and compared all 21 headings and paragraphs with the Japanese source. Preserved all 19 display-math blocks exactly, translated all five Mermaid diagrams, retained the four-row application table, and preserved the internal link and four bibliography destinations. Checked the model assumptions and device-dependent qualifications throughout.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all 21 headings and prose sections. Preserved linear versus second-order effects, mean force and boundary-condition qualifications, standing-wave node/antinode geometry, Gor’kov model assumptions, gravity balance and one-dimensional stability caveat, phased-array demonstrations versus tractor-beam overclaim, size/pressure/drop-instability limits, application caveats, and the conclusion."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Thai terminology for acoustic radiation force/pressure, standing waves, pressure nodes and antinodes, Gor’kov potential, monopole and dipole factors, compressibility, phased arrays, acoustic contrast, acoustic streaming, Faraday waves, and the listed instabilities. Retained names and established technical symbols."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 19 display-math blocks in order; each is text-identical to the Japanese source. This includes the Euler equation, momentum flux and equation-of-state expansion, standing-wave pressure/velocity, Gor’kov potential and contrast factors, force derivation and gravity balance, and wavelength/acoustic-level examples. Inline formulas and numerical units were also reviewed."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Translated labels in all five Mermaid diagrams while preserving graph structure, identifiers, arrows, and mathematical symbols. There are no executable code examples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Preserved the internal Navier–Stokes link and all four bibliography destinations: Gor’kov, Marzo et al., Cancino-Jaque et al., and Saroj and Thaokar."
+        }
+      },
+      "limitations": [
+        "This was an AI review; no native Thai editor or specialist in acoustics has signed off.",
+        "The review checked translation fidelity against the Japanese article and spot-checked source context; it is not an independent reproduction of the acoustic-levitation derivation or a full peer review of every cited paper.",
+        "No Hugo-rendered page, accessibility review, or deployed-page check was performed."
+      ]
+    }
+  }
+}

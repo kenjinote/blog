@@ -96087,6 +96087,16 @@
       "reviewKind": "ai",
       "evidence": "docs/translation-review/accelerometer-sensor-mechanism-th.json",
       "evidenceHash": "7ce8dd46958879778f62cc13e3ced1b6518e7ba7cb45fe27bdcaf768648a3bdc"
+    },
+    "post/acoustic-levitation-standing-waves-radiation-force-ultrasonic-physics/index.th.md": {
+      "source": "post/acoustic-levitation-standing-waves-radiation-force-ultrasonic-physics/index.ja.md",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "edd4925382fd8b64bd441a3a49834dd9448635bc6eb41950e451ccb4137865ba",
+      "translationHash": "573bd4be53eaf5bd53d2d87b1b6d3d208f8d7a62007ddf44b5ecd6afa84be2cf",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/acoustic-levitation-th.json",
+      "evidenceHash": "482ddf4db0d407ca69fc2d3b7e1e4b11ff53aa189e4e31f20f18365533cddab7"
     }
   },
   "updatedAt": "2026-12-22"
