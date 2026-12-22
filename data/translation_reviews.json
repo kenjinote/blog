@@ -96077,6 +96077,16 @@
       "reviewKind": "ai",
       "evidence": "docs/translation-review/abel-th.json",
       "evidenceHash": "385091bc23e09c7c2fe3c9d8d057a9acc9518dd4db810cec8e9c127b7a43ade6"
+    },
+    "post/accelerometer-sensor-mechanism/index.th.md": {
+      "source": "post/accelerometer-sensor-mechanism/index.md",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "37f3906ef0c806fbc002e174a096e2740b5961f7f177fe94fbdbdbfc1512f218",
+      "translationHash": "30a30eb998332a3749024bdf855b4c89d3a8e14f8156bd868177b7aef66e2320",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/accelerometer-sensor-mechanism-th.json",
+      "evidenceHash": "7ce8dd46958879778f62cc13e3ced1b6518e7ba7cb45fe27bdcaf768648a3bdc"
     }
   },
   "updatedAt": "2026-12-22"

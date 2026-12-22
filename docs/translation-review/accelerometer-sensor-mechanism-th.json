@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/accelerometer-sensor-mechanism/index.th.md": {
+      "reviewKind": "ai",
+      "reviewer": "Codex (AI)",
+      "reviewedAt": "2026-12-22",
+      "source": "post/accelerometer-sensor-mechanism/index.md",
+      "sourceHash": "37f3906ef0c806fbc002e174a096e2740b5961f7f177fe94fbdbdbfc1512f218",
+      "translationHash": "30a30eb998332a3749024bdf855b4c89d3a8e14f8156bd868177b7aef66e2320",
+      "summary": "Created the previously missing Thai edition and compared all eight headings with the Japanese source. Preserved the specific-force explanation, the gravity/linear-acceleration ambiguity, MEMS proof-mass and spring model, capacitive and piezoresistive methods, safety nuance about automotive airbags, all formula tokens, and all six source URLs.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all eight headings and their paragraphs. Preserved the distinction between specific force and gravity, the near-1g rest and near-0g free-fall examples, the inability of an accelerometer alone to separate gravity from linear acceleration, the proof-mass model caveat, both sensing methods, application examples, and the fact that vehicle-specific validated systems control airbag deployment."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Thai terms for specific force, proof mass, MEMS, capacitance, parallel-plate capacitor, comb electrodes, piezoresistive sensing, bridge circuit, bandwidth, sensor fusion, gyroscope, and orientation. Preserved standard product and company names."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the inline equations and units: F=ma, 1g, 9.80665 m/s^2, 0g, and C=epsilon A/d, including epsilon, A, and d definitions. Numeric values, symbols, and units are preserved."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "Neither the Japanese source nor Thai translation contains code blocks or executable code examples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all six Markdown link destinations: STMicroelectronics, Analog Devices inclination note, Bosch Sensortec fusion software, Analog Devices sensor overview, Analog Devices FAQ, and PCB Piezotronics. All URLs are preserved."
+        }
+      },
+      "limitations": [
+        "This was an AI review; no native Thai editor or sensor engineer has signed off.",
+        "The Japanese article’s listed manufacturer sources were spot-checked for the related technical context, but the review did not revalidate every product-specific claim in depth.",
+        "No Hugo-rendered page, accessibility review, or deployed-page check was performed."
+      ]
+    }
+  }
+}
