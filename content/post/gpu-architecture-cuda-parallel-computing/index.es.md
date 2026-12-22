@@ -102,8 +102,9 @@ La combinación de accesos a memoria global depende de la generación de GPU y d
 Si los accesos de un warp no pueden agruparse, pueden requerirse más transacciones y disminuir el ancho de banda útil. El impacto depende de la alineación, el patrón de acceso y la generación de GPU; no existe una reducción fija.
 
 ### 5.2 Ejemplo de código en CUDA C++: Optimización de la transposición de matrices y memoria compartida
-A continuación, se muestra un ejemplo de código kernel optimizado para la transposición de matrices (Matrix Transpose), que evita los accesos no coalescentes y utiliza la memoria compartida para mejorar drásticamente el rendimiento.
+
 Este es un ejemplo de kernel de transposición con memoria compartida. Supone `TILE_DIM=32`, `BLOCK_ROWS=8` y dimensiones de bloque `(32,8)`; se omite el código de lanzamiento en el host. El rendimiento efectivo depende del tamaño de la matriz y de la GPU, así que debe medirse en el sistema objetivo.
+
 ```cpp
 // Kernel de transposición de matrices optimizado utilizando memoria compartida
 // Configurado con TILE_DIM = 32, BLOCK_ROWS = 8
@@ -118,7 +119,7 @@ __global__ void transposeSharedOptimized(float *odata, const float *idata, int w
     int yIndex = blockIdx.y * TILE_DIM + threadIdx.y;
 
     // Índices globales en la matriz de salida (para escritura)
-    // Se intercambian X e Y del bloque para asegurar el acceso coalescente al escribir
+    // Intercambiar coordenadas del bloque para calcular índices de salida en el tile transpuesto.
     int xIndex_out = blockIdx.y * TILE_DIM + threadIdx.x;
     int yIndex_out = blockIdx.x * TILE_DIM + threadIdx.y;
 
@@ -264,8 +265,9 @@ La combinación de accesos a memoria global depende de la generación de GPU y d
 Si los accesos de un warp no pueden agruparse, pueden requerirse más transacciones y disminuir el ancho de banda útil. El impacto depende de la alineación, el patrón de acceso y la generación de GPU; no existe una reducción fija.
 
 ### 5.2 Ejemplo de código en CUDA C++: Optimización de la transposición de matrices y memoria compartida
-A continuación, se muestra un ejemplo de código kernel optimizado para la transposición de matrices (Matrix Transpose), que evita los accesos no coalescentes y utiliza la memoria compartida para mejorar drásticamente el rendimiento.
+
 Este es un ejemplo de kernel de transposición con memoria compartida. Supone `TILE_DIM=32`, `BLOCK_ROWS=8` y dimensiones de bloque `(32,8)`; se omite el código de lanzamiento en el host. El rendimiento efectivo depende del tamaño de la matriz y de la GPU, así que debe medirse en el sistema objetivo.
+
 ```cpp
 // Kernel de transposición de matrices optimizado utilizando memoria compartida
 // Configurado con TILE_DIM = 32, BLOCK_ROWS = 8
@@ -280,7 +282,7 @@ __global__ void transposeSharedOptimized(float *odata, const float *idata, int w
     int yIndex = blockIdx.y * TILE_DIM + threadIdx.y;
 
     // Índices globales en la matriz de salida (para escritura)
-    // Se intercambian X e Y del bloque para asegurar el acceso coalescente al escribir
+    // Intercambiar coordenadas del bloque para calcular índices de salida en el tile transpuesto.
     int xIndex_out = blockIdx.y * TILE_DIM + threadIdx.x;
     int yIndex_out = blockIdx.x * TILE_DIM + threadIdx.y;
 

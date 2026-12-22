@@ -102,8 +102,9 @@ GPUの高い演算能力を生かすには、データ供給も重要です。�
 アクセスがワープ内でまとまらない場合、必要なメモリ取引が増えて有効帯域幅が下がることがあります。影響はアラインメント、アクセス形状、GPU世代によって異なり、固定の低下率では表せません。
 
 ### 5.2 CUDA C++コード例：行列転置の最適化と共有メモリ
-以下は、非コアレスド・アクセスを回避し、共有メモリを活用してパフォーマンスを劇的に改善する行列転置（Matrix Transpose）の最適化されたカーネルコードの例です。
+
 これは共有メモリを用いる転置カーネル例です。`TILE_DIM=32`、`BLOCK_ROWS=8`、ブロック寸法`(32,8)`を前提とし、ホスト側の起動コードは省略しています。実効性能は行列サイズやGPUに依存するため、対象環境で測定してください。
+
 ```cpp
 // 共有メモリを用いた最適化された行列転置カーネル
 // TILE_DIM = 32, BLOCK_ROWS = 8 に設定
@@ -118,7 +119,7 @@ __global__ void transposeSharedOptimized(float *odata, const float *idata, int w
     int yIndex = blockIdx.y * TILE_DIM + threadIdx.y;
 
     // 出力行列上のグローバルインデックス（書き込み用）
-    // ブロックのXとYを入れ替えて、書き込み時のコアレッシングを確保
+    // ブロック座標を交換し、転置先タイルの出力座標を計算します。
     int xIndex_out = blockIdx.y * TILE_DIM + threadIdx.x;
     int yIndex_out = blockIdx.x * TILE_DIM + threadIdx.y;
 
@@ -264,8 +265,9 @@ GPUの高い演算能力を生かすには、データ供給も重要です。�
 アクセスがワープ内でまとまらない場合、必要なメモリ取引が増えて有効帯域幅が下がることがあります。影響はアラインメント、アクセス形状、GPU世代によって異なり、固定の低下率では表せません。
 
 ### 5.2 CUDA C++コード例：行列転置の最適化と共有メモリ
-以下は、非コアレスド・アクセスを回避し、共有メモリを活用してパフォーマンスを劇的に改善する行列転置（Matrix Transpose）の最適化されたカーネルコードの例です。
+
 これは共有メモリを用いる転置カーネル例です。`TILE_DIM=32`、`BLOCK_ROWS=8`、ブロック寸法`(32,8)`を前提とし、ホスト側の起動コードは省略しています。実効性能は行列サイズやGPUに依存するため、対象環境で測定してください。
+
 ```cpp
 // 共有メモリを用いた最適化された行列転置カーネル
 // TILE_DIM = 32, BLOCK_ROWS = 8 に設定
@@ -280,7 +282,7 @@ __global__ void transposeSharedOptimized(float *odata, const float *idata, int w
     int yIndex = blockIdx.y * TILE_DIM + threadIdx.y;
 
     // 出力行列上のグローバルインデックス（書き込み用）
-    // ブロックのXとYを入れ替えて、書き込み時のコアレッシングを確保
+    // ブロック座標を交換し、転置先タイルの出力座標を計算します。
     int xIndex_out = blockIdx.y * TILE_DIM + threadIdx.x;
     int yIndex_out = blockIdx.x * TILE_DIM + threadIdx.y;
 

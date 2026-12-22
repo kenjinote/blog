@@ -102,8 +102,9 @@ Global-memory coalescing depends on GPU generation and access pattern. NVIDIA’
 When warp accesses cannot be coalesced, more memory transactions may be needed and useful bandwidth can fall. The impact depends on alignment, access pattern, and GPU generation; there is no fixed slowdown ratio.
 
 ### 5.2 CUDA C++ Code Example: Matrix Transpose Optimization and Shared Memory
-Below is an example of an optimized kernel code for Matrix Transpose that dramatically improves performance by avoiding uncoalesced access and utilizing shared memory.
+
 This is an example transpose kernel using shared memory. It assumes `TILE_DIM=32`, `BLOCK_ROWS=8`, and block dimensions `(32,8)`; host launch code is omitted. Effective performance depends on matrix size and GPU, so measure it on the target system.
+
 ```cpp
 // Optimized matrix transpose kernel using shared memory
 // Assumes TILE_DIM = 32, BLOCK_ROWS = 8
@@ -118,7 +119,7 @@ __global__ void transposeSharedOptimized(float *odata, const float *idata, int w
     int yIndex = blockIdx.y * TILE_DIM + threadIdx.y;
 
     // Global index on output matrix (for writing)
-    // Swap block X and Y to ensure coalescing during writing
+    // Swap block coordinates to compute output coordinates in the transposed tile.
     int xIndex_out = blockIdx.y * TILE_DIM + threadIdx.x;
     int yIndex_out = blockIdx.x * TILE_DIM + threadIdx.y;
 
@@ -263,8 +264,9 @@ Global-memory coalescing depends on GPU generation and access pattern. NVIDIA’
 When warp accesses cannot be coalesced, more memory transactions may be needed and useful bandwidth can fall. The impact depends on alignment, access pattern, and GPU generation; there is no fixed slowdown ratio.
 
 ### 5.2 CUDA C++ Code Example: Matrix Transpose Optimization and Shared Memory
-Below is an example of an optimized kernel code for Matrix Transpose that dramatically improves performance by avoiding uncoalesced access and utilizing shared memory.
+
 This is an example transpose kernel using shared memory. It assumes `TILE_DIM=32`, `BLOCK_ROWS=8`, and block dimensions `(32,8)`; host launch code is omitted. Effective performance depends on matrix size and GPU, so measure it on the target system.
+
 ```cpp
 // Optimized matrix transpose kernel using shared memory
 // Assumes TILE_DIM = 32, BLOCK_ROWS = 8
@@ -279,7 +281,7 @@ __global__ void transposeSharedOptimized(float *odata, const float *idata, int w
     int yIndex = blockIdx.y * TILE_DIM + threadIdx.y;
 
     // Global index on output matrix (for writing)
-    // Swap block X and Y to ensure coalescing during writing
+    // Swap block coordinates to compute output coordinates in the transposed tile.
     int xIndex_out = blockIdx.y * TILE_DIM + threadIdx.x;
     int yIndex_out = blockIdx.x * TILE_DIM + threadIdx.y;
 

@@ -102,8 +102,9 @@ image: "eyecatch.jpg"
 إذا تعذر دمج وصول warp، فقد يلزم عدد أكبر من معاملات الذاكرة وتنخفض السعة الفعلية. يعتمد الأثر على المحاذاة ونمط الوصول وجيل GPU، ولا توجد نسبة انخفاض ثابتة.
 
 ### 5.2 مثال كود CUDA C++: تحسين تبديل المصفوفة والذاكرة المشتركة
-فيما يلي مثال على كود نواة محسّن لتبديل المصفوفات (Matrix Transpose) يتجنب الوصول غير المدمج ويستفيد من الذاكرة المشتركة لتحسين الأداء بشكل كبير.
+
 هذا مثال على نواة تحويل مصفوفة تستخدم الذاكرة المشتركة. يفترض `TILE_DIM=32` و`BLOCK_ROWS=8` وأبعاد كتلة `(32,8)`؛ وقد حُذف كود الإطلاق على المضيف. يعتمد الأداء الفعلي على حجم المصفوفة وGPU، لذا ينبغي قياسه على النظام المستهدف.
+
 ```cpp
 // نواة تبديل المصفوفة المحسنة باستخدام الذاكرة المشتركة
 // تعيين TILE_DIM = 32 و BLOCK_ROWS = 8
@@ -118,7 +119,7 @@ __global__ void transposeSharedOptimized(float *odata, const float *idata, int w
     int yIndex = blockIdx.y * TILE_DIM + threadIdx.y;
 
     // الفهرس العام على مصفوفة الإخراج (للكتابة)
-    // التبديل بين X و Y للكتلة لضمان الدمج أثناء الكتابة
+    // تبديل إحداثيي الكتلة لحساب إحداثيات الإخراج في البلاطة المحولة.
     int xIndex_out = blockIdx.y * TILE_DIM + threadIdx.x;
     int yIndex_out = blockIdx.x * TILE_DIM + threadIdx.y;
 
@@ -252,7 +253,9 @@ __global__ void transposeSharedOptimized(float *odata, const float *idata, int w
 ### 5.1 الوصول المدمج للذاكرة العامة (Coalescing)
 
 ### 5.2 مثال كود CUDA C++: تحسين تبديل المصفوفة والذاكرة المشتركة
+
 هذا مثال على نواة تحويل مصفوفة تستخدم الذاكرة المشتركة. يفترض `TILE_DIM=32` و`BLOCK_ROWS=8` وأبعاد كتلة `(32,8)`؛ وقد حُذف كود الإطلاق على المضيف. يعتمد الأداء الفعلي على حجم المصفوفة وGPU، لذا ينبغي قياسه على النظام المستهدف.
+
 ```cpp
 // نواة تبديل المصفوفة المحسنة باستخدام الذاكرة المشتركة
 // تعيين TILE_DIM = 32 و BLOCK_ROWS = 8
@@ -266,7 +269,7 @@ __global__ void transposeSharedOptimized(float *odata, const float *idata, int w
     int xIndex = blockIdx.x * TILE_DIM + threadIdx.x;
     int yIndex = blockIdx.y * TILE_DIM + threadIdx.y;
 
-    // الفهرس العام على مصفوفة الإخراج (للكتابة)
+    // تبديل إحداثيي الكتلة لحساب إحداثيات الإخراج في البلاطة المحولة.
     int xIndex_out = blockIdx.y * TILE_DIM + threadIdx.x;
     int yIndex_out = blockIdx.x * TILE_DIM + threadIdx.y;
 

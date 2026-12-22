@@ -102,8 +102,9 @@ Die Zusammenfassung globaler Speicherzugriffe hängt von GPU-Generation und Zugr
 Lassen sich Warp-Zugriffe nicht bündeln, können mehr Speichertransaktionen nötig sein und die nutzbare Bandbreite sinken. Die Auswirkung hängt von Ausrichtung, Zugriffsmuster und GPU-Generation ab; ein fester Verlustwert gilt nicht.
 
 ### 5.2 CUDA C++ Codebeispiel: Matrixtranspositionsoptimierung und Shared Memory
-Das Folgende ist ein Beispiel für einen optimierten Kernelcode zur Matrixtransposition, der nicht-koaleszierten Zugriff vermeidet und Shared Memory nutzt, um die Leistung drastisch zu verbessern.
+
 Dies ist ein Beispiel für einen Transpose-Kernel mit Shared Memory. Es setzt `TILE_DIM=32`, `BLOCK_ROWS=8` und Blockdimensionen `(32,8)` voraus; der Host-Startcode ist ausgelassen. Die tatsächliche Leistung hängt von Matrixgröße und GPU ab und sollte auf dem Zielsystem gemessen werden.
+
 ```cpp
 // Optimierter Matrixtranspositionskernel mit Shared Memory
 // Eingestellt auf TILE_DIM = 32, BLOCK_ROWS = 8
@@ -118,7 +119,7 @@ __global__ void transposeSharedOptimized(float *odata, const float *idata, int w
     int yIndex = blockIdx.y * TILE_DIM + threadIdx.y;
 
     // Globaler Index auf der Ausgabematrix (zum Schreiben)
-    // Vertausche die X- und Y-Koordinaten des Blocks, um Coalescing beim Schreiben sicherzustellen
+    // Blockkoordinaten tauschen, um Ausgabeindizes im transponierten Tile zu berechnen.
     int xIndex_out = blockIdx.y * TILE_DIM + threadIdx.x;
     int yIndex_out = blockIdx.x * TILE_DIM + threadIdx.y;
 
@@ -264,8 +265,9 @@ Die Zusammenfassung globaler Speicherzugriffe hängt von GPU-Generation und Zugr
 Lassen sich Warp-Zugriffe nicht bündeln, können mehr Speichertransaktionen nötig sein und die nutzbare Bandbreite sinken. Die Auswirkung hängt von Ausrichtung, Zugriffsmuster und GPU-Generation ab; ein fester Verlustwert gilt nicht.
 
 ### 5.2 CUDA C++ Codebeispiel: Matrixtranspositionsoptimierung und Shared Memory
-Das Folgende ist ein Beispiel für einen optimierten Kernelcode zur Matrixtransposition, der nicht-koaleszierten Zugriff vermeidet und Shared Memory nutzt, um die Leistung drastisch zu verbessern.
+
 Dies ist ein Beispiel für einen Transpose-Kernel mit Shared Memory. Es setzt `TILE_DIM=32`, `BLOCK_ROWS=8` und Blockdimensionen `(32,8)` voraus; der Host-Startcode ist ausgelassen. Die tatsächliche Leistung hängt von Matrixgröße und GPU ab und sollte auf dem Zielsystem gemessen werden.
+
 ```cpp
 // Optimierter Matrixtranspositionskernel mit Shared Memory
 // Eingestellt auf TILE_DIM = 32, BLOCK_ROWS = 8
@@ -280,7 +282,7 @@ __global__ void transposeSharedOptimized(float *odata, const float *idata, int w
     int yIndex = blockIdx.y * TILE_DIM + threadIdx.y;
 
     // Globaler Index auf der Ausgabematrix (zum Schreiben)
-    // Vertausche die X- und Y-Koordinaten des Blocks, um Coalescing beim Schreiben sicherzustellen
+    // Blockkoordinaten tauschen, um Ausgabeindizes im transponierten Tile zu berechnen.
     int xIndex_out = blockIdx.y * TILE_DIM + threadIdx.x;
     int yIndex_out = blockIdx.x * TILE_DIM + threadIdx.y;
 

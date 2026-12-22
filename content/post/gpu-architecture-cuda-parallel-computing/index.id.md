@@ -102,8 +102,9 @@ Koalesensi akses memori global bergantung pada generasi GPU dan pola akses. Pand
 Jika akses warp tidak dapat dikoalesensikan, transaksi memori yang diperlukan bisa bertambah dan bandwidth efektif dapat turun. Dampaknya bergantung pada alignment, pola akses, dan generasi GPU; tidak ada rasio penurunan tetap.
 
 ### 5.2 Contoh Kode C++ CUDA: Optimasi Transpos Matriks dan Memori Bersama
-Berikut adalah contoh kode kernel yang dioptimalkan untuk transpos matriks (Matrix Transpose), yang menghindari akses non-coalesced dan memanfaatkan memori bersama untuk meningkatkan performa secara dramatis.
+
 Ini adalah contoh kernel transpose yang menggunakan shared memory. Contoh ini mengasumsikan `TILE_DIM=32`, `BLOCK_ROWS=8`, dan dimensi blok `(32,8)`; kode peluncuran di sisi host tidak disertakan. Kinerja efektif bergantung pada ukuran matriks dan GPU, jadi ukurlah pada sistem target.
+
 ```cpp
 // Kernel transpos matriks yang dioptimalkan menggunakan memori bersama
 // Ditetapkan TILE_DIM = 32, BLOCK_ROWS = 8
@@ -118,7 +119,7 @@ __global__ void transposeSharedOptimized(float *odata, const float *idata, int w
     int yIndex = blockIdx.y * TILE_DIM + threadIdx.y;
 
     // Indeks global pada matriks keluaran (untuk menulis)
-    // Menukar koordinat X dan Y dari blok untuk memastikan coalescing saat penulisan
+    // Tukar koordinat blok untuk menghitung indeks keluaran pada tile yang ditranspos.
     int xIndex_out = blockIdx.y * TILE_DIM + threadIdx.x;
     int yIndex_out = blockIdx.x * TILE_DIM + threadIdx.y;
 
@@ -264,8 +265,9 @@ Koalesensi akses memori global bergantung pada generasi GPU dan pola akses. Pand
 Jika akses warp tidak dapat dikoalesensikan, transaksi memori yang diperlukan bisa bertambah dan bandwidth efektif dapat turun. Dampaknya bergantung pada alignment, pola akses, dan generasi GPU; tidak ada rasio penurunan tetap.
 
 ### 5.2 Contoh Kode C++ CUDA: Optimasi Transpos Matriks dan Memori Bersama
-Berikut adalah contoh kode kernel yang dioptimalkan untuk transpos matriks (Matrix Transpose), yang menghindari akses non-coalesced dan memanfaatkan memori bersama untuk meningkatkan performa secara dramatis.
+
 Ini adalah contoh kernel transpose yang menggunakan shared memory. Contoh ini mengasumsikan `TILE_DIM=32`, `BLOCK_ROWS=8`, dan dimensi blok `(32,8)`; kode peluncuran di sisi host tidak disertakan. Kinerja efektif bergantung pada ukuran matriks dan GPU, jadi ukurlah pada sistem target.
+
 ```cpp
 // Kernel transpos matriks yang dioptimalkan menggunakan memori bersama
 // Ditetapkan TILE_DIM = 32, BLOCK_ROWS = 8
@@ -280,7 +282,7 @@ __global__ void transposeSharedOptimized(float *odata, const float *idata, int w
     int yIndex = blockIdx.y * TILE_DIM + threadIdx.y;
 
     // Indeks global pada matriks keluaran (untuk menulis)
-    // Menukar koordinat X dan Y dari blok untuk memastikan coalescing saat penulisan
+    // Tukar koordinat blok untuk menghitung indeks keluaran pada tile yang ditranspos.
     int xIndex_out = blockIdx.y * TILE_DIM + threadIdx.x;
     int yIndex_out = blockIdx.x * TILE_DIM + threadIdx.y;
 

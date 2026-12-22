@@ -102,8 +102,9 @@ FP8, INT8, INT4는 일부 세대와 명령에서 지원된다. 낮은 정밀도�
 워프 접근을 코얼레싱할 수 없으면 메모리 트랜잭션 수가 늘어 유효 대역폭이 낮아질 수 있다. 영향은 정렬, 접근 패턴, GPU 세대에 따라 달라지며 고정된 저하율은 없다.
 
 ### 5.2 CUDA C++ 코드 예제: 행렬 전치 최적화와 공유 메모리
-아래는 비병합 접근을 회피하고 공유 메모리를 활용하여 성능을 획기적으로 개선하는 행렬 전치(Matrix Transpose)의 최적화된 커널 코드 예시입니다.
+
 이 코드는 shared memory를 사용하는 행렬 전치 커널 예시입니다. `TILE_DIM=32`, `BLOCK_ROWS=8`, 블록 크기 `(32,8)`을 가정하며 호스트 측 실행 코드는 생략했습니다. 실제 성능은 행렬 크기와 GPU에 따라 달라지므로 대상 시스템에서 측정해야 합니다.
+
 ```cpp
 // 공유 메모리를 사용한 최적화된 행렬 전치 커널
 // TILE_DIM = 32, BLOCK_ROWS = 8 로 설정
@@ -118,7 +119,7 @@ __global__ void transposeSharedOptimized(float *odata, const float *idata, int w
     int yIndex = blockIdx.y * TILE_DIM + threadIdx.y;
 
     // 출력 행렬상의 글로벌 인덱스(쓰기용)
-    // 블록의 X와 Y를 맞바꾸어 쓰기 시의 코얼레싱을 확보
+    // 전치된 타일의 출력 좌표를 계산하도록 블록 좌표를 바꿉니다.
     int xIndex_out = blockIdx.y * TILE_DIM + threadIdx.x;
     int yIndex_out = blockIdx.x * TILE_DIM + threadIdx.y;
 
@@ -264,8 +265,9 @@ FP8, INT8, INT4는 일부 세대와 명령에서 지원된다. 낮은 정밀도�
 워프 접근을 코얼레싱할 수 없으면 메모리 트랜잭션 수가 늘어 유효 대역폭이 낮아질 수 있다. 영향은 정렬, 접근 패턴, GPU 세대에 따라 달라지며 고정된 저하율은 없다.
 
 ### 5.2 CUDA C++ 코드 예제: 행렬 전치 최적화와 공유 메모리
-아래는 비병합 접근을 회피하고 공유 메모리를 활용하여 성능을 획기적으로 개선하는 행렬 전치(Matrix Transpose)의 최적화된 커널 코드 예시입니다.
+
 이 코드는 shared memory를 사용하는 행렬 전치 커널 예시입니다. `TILE_DIM=32`, `BLOCK_ROWS=8`, 블록 크기 `(32,8)`을 가정하며 호스트 측 실행 코드는 생략했습니다. 실제 성능은 행렬 크기와 GPU에 따라 달라지므로 대상 시스템에서 측정해야 합니다.
+
 ```cpp
 // 공유 메모리를 사용한 최적화된 행렬 전치 커널
 // TILE_DIM = 32, BLOCK_ROWS = 8 로 설정
@@ -280,7 +282,7 @@ __global__ void transposeSharedOptimized(float *odata, const float *idata, int w
     int yIndex = blockIdx.y * TILE_DIM + threadIdx.y;
 
     // 출력 행렬상의 글로벌 인덱스(쓰기용)
-    // 블록의 X와 정렬을 맞바꾸어 쓰기 시의 코얼레싱을 확보
+    // 전치된 타일의 출력 좌표를 계산하도록 블록 좌표를 바꿉니다.
     int xIndex_out = blockIdx.y * TILE_DIM + threadIdx.x;
     int yIndex_out = blockIdx.x * TILE_DIM + threadIdx.y;
 

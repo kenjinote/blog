@@ -102,8 +102,9 @@ FP8、INT8和INT4仅在部分代际与指令中提供。低精度可能减少数
 如果warp内的访问无法合并，可能需要更多内存事务并降低有效带宽。影响取决于对齐、访问模式和GPU代际，没有固定的性能下降比例。
 
 ### 5.2 CUDA C++代码示例：矩阵转置的优化与共享内存
-以下是一个经过优化的矩阵转置（Matrix Transpose）内核代码示例，它避免了非合并访问，并利用共享内存显著提高了性能。
+
 这是一个使用共享内存的矩阵转置内核示例。假设`TILE_DIM=32`、`BLOCK_ROWS=8`、线程块维度为`(32,8)`；此处省略主机端启动代码。实际性能取决于矩阵大小和GPU，应在目标系统上测量。
+
 ```cpp
 // 使用共享内存优化的矩阵转置内核
 // 设置为 TILE_DIM = 32, BLOCK_ROWS = 8
@@ -118,7 +119,7 @@ __global__ void transposeSharedOptimized(float *odata, const float *idata, int w
     int yIndex = blockIdx.y * TILE_DIM + threadIdx.y;
 
     // 输出矩阵上的全局索引（用于写入）
-    // 交换块的X和Y，以确保写入时的合并访问
+    // 交换块坐标，以计算转置 tile 中的输出索引。
     int xIndex_out = blockIdx.y * TILE_DIM + threadIdx.x;
     int yIndex_out = blockIdx.x * TILE_DIM + threadIdx.y;
 
@@ -264,8 +265,9 @@ FP8、INT8和INT4仅在部分代际与指令中提供。低精度可能减少数
 如果warp内的访问无法合并，可能需要更多内存事务并降低有效带宽。影响取决于对齐、访问模式和GPU代际，没有固定的性能下降比例。
 
 ### 5.2 CUDA C++代码示例：矩阵转置的优化与共享内存
-以下是一个经过优化的矩阵转置（Matrix Transpose）内核代码示例，它避免了非合并访问，并利用共享内存显著提高了性能。
+
 这是一个使用共享内存的矩阵转置内核示例。假设`TILE_DIM=32`、`BLOCK_ROWS=8`、线程块维度为`(32,8)`；此处省略主机端启动代码。实际性能取决于矩阵大小和GPU，应在目标系统上测量。
+
 ```cpp
 // 使用共享内存优化的矩阵转置内核
 // 设置为 TILE_DIM = 32, BLOCK_ROWS = 8
@@ -280,7 +282,7 @@ __global__ void transposeSharedOptimized(float *odata, const float *idata, int w
     int yIndex = blockIdx.y * TILE_DIM + threadIdx.y;
 
     // 输出矩阵上的全局索引（用于写入）
-    // 交换块的X和Y，以确保写入时的合并访问
+    // 交换块坐标，以计算转置 tile 中的输出索引。
     int xIndex_out = blockIdx.y * TILE_DIM + threadIdx.x;
     int yIndex_out = blockIdx.x * TILE_DIM + threadIdx.y;
 

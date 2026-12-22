@@ -102,8 +102,9 @@ FP8、INT8和INT4僅在部分世代與指令中提供。低精度可能減少資
 若warp內的存取無法合併，可能需要更多記憶體交易並降低有效頻寬。影響取決於對齊、存取模式及GPU世代，沒有固定的效能下降比例。
 
 ### 5.2 CUDA C++程式碼範例：矩陣轉置的最佳化與共用記憶體
-以下是迴避非合併存取，並活用共用記憶體來戲劇性改善效能的矩陣轉置（Matrix Transpose）最佳化核心（Kernel）程式碼範例。
+
 這是使用共享記憶體的矩陣轉置核心範例。假設`TILE_DIM=32`、`BLOCK_ROWS=8`、區塊維度為`(32,8)`；此處省略主機端啟動程式碼。實際效能取決於矩陣大小和GPU，應在目標系統上測量。
+
 ```cpp
 // 使用共用記憶體的最佳化矩陣轉置核心
 // 設定為 TILE_DIM = 32, BLOCK_ROWS = 8
@@ -118,7 +119,7 @@ __global__ void transposeSharedOptimized(float *odata, const float *idata, int w
     int yIndex = blockIdx.y * TILE_DIM + threadIdx.y;
 
     // 輸出矩陣上的全域索引（寫入用）
-    // 交換區塊的X與Y，確保寫入時的合併存取
+    // 交換區塊座標，以計算轉置 tile 中的輸出索引。
     int xIndex_out = blockIdx.y * TILE_DIM + threadIdx.x;
     int yIndex_out = blockIdx.x * TILE_DIM + threadIdx.y;
 
@@ -264,8 +265,9 @@ FP8、INT8和INT4僅在部分世代與指令中提供。低精度可能減少資
 若warp內的存取無法合併，可能需要更多記憶體交易並降低有效頻寬。影響取決於對齊、存取模式及GPU世代，沒有固定的效能下降比例。
 
 ### 5.2 CUDA C++程式碼範例：矩陣轉置的最佳化與共用記憶體
-以下是迴避非合併存取，並活用共用記憶體來戲劇性改善效能的矩陣轉置（Matrix Transpose）最佳化核心程式碼範例。
+
 這是使用共享記憶體的矩陣轉置核心範例。假設`TILE_DIM=32`、`BLOCK_ROWS=8`、區塊維度為`(32,8)`；此處省略主機端啟動程式碼。實際效能取決於矩陣大小和GPU，應在目標系統上測量。
+
 ```cpp
 // 使用共用記憶體的最佳化矩陣轉置核心
 // 設定為 TILE_DIM = 32, BLOCK_ROWS = 8
@@ -280,7 +282,7 @@ __global__ void transposeSharedOptimized(float *odata, const float *idata, int w
     int yIndex = blockIdx.y * TILE_DIM + threadIdx.y;
 
     // 輸出矩陣上的全域索引（寫入用）
-    // 交換區塊的X與Y，確保寫入時的合併存取
+    // 交換區塊座標，以計算轉置 tile 中的輸出索引。
     int xIndex_out = blockIdx.y * TILE_DIM + threadIdx.x;
     int yIndex_out = blockIdx.x * TILE_DIM + threadIdx.y;
 

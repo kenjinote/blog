@@ -102,8 +102,9 @@ Global memory GPU से जुड़ी DRAM होती है, जैसे 
 यदि warp के accesses coalesce नहीं होते, तो अधिक memory transactions लग सकते हैं और उपयोगी bandwidth घट सकती है। प्रभाव alignment, access pattern और GPU पीढ़ी पर निर्भर है; कोई निश्चित गिरावट दर नहीं है।
 
 ### 5.2 CUDA C++ कोड उदाहरण: मैट्रिक्स ट्रांसपोज़ेशन और शेयर्ड मेमोरी का अनुकूलन
-नीचे मैट्रिक्स ट्रांसपोज़ के लिए एक अनुकूलित कर्नेल कोड का उदाहरण दिया गया है जो नॉन-कोलेस्ड एक्सेस से बचा जाता है और प्रदर्शन को नाटकीय रूप से बेहतर बनाने के लिए शेयर्ड मेमोरी का लाभ उठाता है।
+
 यह shared memory का उपयोग करने वाले transpose kernel का उदाहरण है। इसमें `TILE_DIM=32`, `BLOCK_ROWS=8` और block dimensions `(32,8)` माने गए हैं; host-side launch code शामिल नहीं है। वास्तविक प्रदर्शन matrix के आकार और GPU पर निर्भर करता है, इसलिए लक्ष्य प्रणाली पर मापें।
+
 ```cpp
 // शेयर्ड मेमोरी का उपयोग करके अनुकूलित मैट्रिक्स ट्रांसपोज़ कर्नेल
 // TILE_DIM = 32, BLOCK_ROWS = 8 पर सेट
@@ -118,7 +119,7 @@ __global__ void transposeSharedOptimized(float *odata, const float *idata, int w
     int yIndex = blockIdx.y * TILE_DIM + threadIdx.y;
 
     // आउटपुट मैट्रिक्स पर वैश्विक सूचकांक (लिखने के लिए)
-    // लिखते समय कोलेसिंग सुनिश्चित करने के लिए ब्लॉक X और Y की अदला-बदली करें
+    // transposed tile में output indices निकालने के लिए block coordinates बदलें।
     int xIndex_out = blockIdx.y * TILE_DIM + threadIdx.x;
     int yIndex_out = blockIdx.x * TILE_DIM + threadIdx.y;
 
@@ -264,8 +265,9 @@ Global memory GPU से जुड़ी DRAM होती है, जैसे 
 यदि warp के accesses coalesce नहीं होते, तो अधिक memory transactions लग सकते हैं और उपयोगी bandwidth घट सकती है। प्रभाव alignment, access pattern और GPU पीढ़ी पर निर्भर है; कोई निश्चित गिरावट दर नहीं है।
 
 ### 5.2 CUDA C++ कोड उदाहरण: मैट्रिक्स ट्रांसपोज़ेशन और शेयर्ड मेमोरी का अनुकूलन
-नीचे मैट्रिक्स ट्रांसपोज़ के लिए एक अनुकूलित कर्नेल कोड का उदाहरण दिया गया है जो नॉन-कोलेस्ड एक्सेस से बचा जाता है और प्रदर्शन को नाटकीय रूप से बेहतर बनाने के लिए शेयर्ड मेमोरी का लाभ उठाता है।
+
 यह shared memory का उपयोग करने वाले transpose kernel का उदाहरण है। इसमें `TILE_DIM=32`, `BLOCK_ROWS=8` और block dimensions `(32,8)` माने गए हैं; host-side launch code शामिल नहीं है। वास्तविक प्रदर्शन matrix के आकार और GPU पर निर्भर करता है, इसलिए लक्ष्य प्रणाली पर मापें।
+
 ```cpp
 // शेयर्ड मेमोरी का उपयोग करके अनुकूलित मैट्रिक्स ट्रांसपोज़ कर्नेल
 // TILE_DIM = 32, BLOCK_ROWS = 8 पर सेट
@@ -280,7 +282,7 @@ __global__ void transposeSharedOptimized(float *odata, const float *idata, int w
     int yIndex = blockIdx.y * TILE_DIM + threadIdx.y;
 
     // आउटपुट मैट्रिक्स पर वैश्विक सूचकांक (लिखने के लिए)
-    // लिखते समय कोलेसिंग सुनिश्चित करने के लिए ब्लॉक X और Y की अदला-बदली करें
+    // transposed tile में output indices निकालने के लिए block coordinates बदलें।
     int xIndex_out = blockIdx.y * TILE_DIM + threadIdx.x;
     int yIndex_out = blockIdx.x * TILE_DIM + threadIdx.y;
 
