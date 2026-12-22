@@ -96047,6 +96047,16 @@
       "reviewKind": "ai",
       "evidence": "docs/translation-review/ag03-noise-fix-th.json",
       "evidenceHash": "3012124a6f6580892450da75c09c402303b5a4c90e900b39c3ba90fa211d4799"
+    },
+    "post/AI(StableDiffusion)を使ってイラスト画像生成する方法/index.th.md": {
+      "source": "post/AI(StableDiffusion)を使ってイラスト画像生成する方法/index.md",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "675441e70efd6bdf4f5abd502174bf81c7e8d9eeca564fc29130d5b79aa8098d",
+      "translationHash": "92cbf17bc4ac98c4f5715624c7940a32d79b5ae3bab7acf7e997af772423e571",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/stable-diffusion-illustration-th.json",
+      "evidenceHash": "a2987c2f7ad3e8125fcf3fc180b24d0915de2c8c4eaf5c095b71a9d9f5a75d2d"
     }
   },
   "updatedAt": "2026-12-22"

@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/AI(StableDiffusion)を使ってイラスト画像生成する方法/index.th.md": {
+      "reviewKind": "ai",
+      "source": "post/AI(StableDiffusion)を使ってイラスト画像生成する方法/index.md",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "675441e70efd6bdf4f5abd502174bf81c7e8d9eeca564fc29130d5b79aa8098d",
+      "translationHash": "92cbf17bc4ac98c4f5715624c7940a32d79b5ae3bab7acf7e997af772423e571",
+      "summary": "Created the previously missing Thai edition. Compared the complete article structure, all four code blocks byte-for-byte, all four image paths, and all eight Markdown link occurrences with the Japanese source. Preserved the Colab GPU availability caveat, model-card/license cautions, EasyNegative textual-inversion setup, platform-specific notes, and source dates.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the introduction, prerequisites, all eight generation steps, model/license and GPU caveats, Windows/Colab settings, outputs, and reference list. Preserved that GPU availability varies and that generated-image rights or legality are not guaranteed."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Thai terms for latent diffusion, model weights, model card, CreativeML OpenRAIL-M, GPU allocation, Diffusers pipeline, Textual Inversion embedding, prompt/negative prompt, and hardware accelerator."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "Neither the Japanese source nor Thai translation contains mathematical formulas or derivations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all four fenced code blocks byte-for-byte with the Japanese source: package install, imports, pipeline/model and embedding load, and prompt/image generation. Code was preserved unchanged and not executed in Colab."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all eight Markdown link destinations in order, including the model link and seven reference-list occurrences. Also checked all four relative image paths (img_2.webp, img_1.webp, img_3.webp, img_4.webp)."
+        }
+      },
+      "limitations": [
+        "This was an AI review; no native Thai editor or Stable Diffusion specialist has signed off.",
+        "Colab resource availability, current Diffusers behavior, and model-license conditions were translated from the source and not independently rechecked against live documentation in this review.",
+        "No Colab execution, Hugo-rendered page, accessibility review, or deployed-page check was performed."
+      ]
+    }
+  }
+}
