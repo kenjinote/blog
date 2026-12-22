@@ -96117,6 +96117,16 @@
       "reviewKind": "ai",
       "evidence": "docs/translation-review/aether-luminiferous-physics-history-th.json",
       "evidenceHash": "091efdd13dcf33e4ecdf5973d9274581d19e46dbf311a7e3d0a096d51b23eb1f"
+    },
+    "post/affiliate-marketing-mechanism/index.th.md": {
+      "source": "post/affiliate-marketing-mechanism/index.md",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "f9ecb1d82e6582af0e8b6ba2b79633099433d473b2cc2488876a242e82cb1fb8",
+      "translationHash": "8e06fdfcef549d19c2d08f94609e8aeb7fe184dde285ff6b335240f01cebb257",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/affiliate-marketing-mechanism-th.json",
+      "evidenceHash": "627928dce1f3020d1d8d695e603837ccf5d7e043e04408d099a09c4ff791b5ac"
     }
   },
   "updatedAt": "2026-12-22"

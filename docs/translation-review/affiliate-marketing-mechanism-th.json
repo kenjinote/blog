@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/affiliate-marketing-mechanism/index.th.md": {
+      "reviewKind": "ai",
+      "reviewer": "Codex (AI)",
+      "reviewedAt": "2026-12-22",
+      "source": "post/affiliate-marketing-mechanism/index.md",
+      "sourceHash": "f9ecb1d82e6582af0e8b6ba2b79633099433d473b2cc2488876a242e82cb1fb8",
+      "translationHash": "8e06fdfcef549d19c2d08f94609e8aeb7fe184dde285ff6b335240f01cebb257",
+      "summary": "Created the previously missing Thai edition and compared all 16 headings and prose sections with the Japanese source. Preserved both Mermaid diagrams and all seven internal/external link destinations. Checked the nuanced distinctions between client-side and server-side tracking, ITP conditions, redirect status codes, and privacy/consent obligations against official WebKit, Google, and IETF material.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all 16 headings and the complete article. Preserved the four-party affiliate ecosystem, click attribution flow, 302/307 versus permanent 301 use, first/third-party storage distinctions, qualified ITP effects, S2S postback flow and operational tradeoffs, fingerprinting risks, clean-room/server-side GTM caveats, and the conclusion that S2S does not automatically ensure accuracy or privacy."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Thai terms and consistency for ASP, merchant, publisher/affiliate, click ID, redirect, conversion, first-party/third-party cookie, LocalStorage/SessionStorage, ITP, postback, server-to-server, fingerprinting, data clean room, and server-side GTM. Kept protocol and product names."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The source and translation contain no mathematical equations or numerical derivations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Translated labels in both Mermaid diagrams and preserved graph structure, node identifiers, sequence numbers, and arrows. There are no executable code samples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all seven destinations: two internal links (HTTP history and privacy article) and five references (WebKit tracking prevention, ITP 2.2, Google server-side tagging, RFC 9110, and WebKit policy). All are preserved."
+        }
+      },
+      "limitations": [
+        "This was an AI review; no native Thai editor, privacy specialist, or affiliate-platform engineer has signed off.",
+        "Spot-checked current WebKit tracking-prevention behavior, the historical ITP 2.2 link-decoration rule, Google’s server-side tagging description, and HTTP redirect semantics against official documentation. This is not legal advice or a full review of every platform implementation and applicable jurisdiction.",
+        "No Hugo-rendered page, accessibility review, or deployed-page check was performed."
+      ]
+    }
+  }
+}
