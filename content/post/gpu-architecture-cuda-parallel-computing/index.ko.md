@@ -31,9 +31,9 @@ GPU는 캐시를 쓰지 않고 메모리 지연을 숨기는 것이 아니다. �
 ## 제2장: SIMT 실행 모델의 본질
 
 ### 2.1 SIMD와 SIMT의 차이
-병렬 처리의 분류로 플린의 분류학(Flynn's taxonomy)이 있지만, GPU의 실행 모델은 종종 SIMD(Single Instruction, Multiple Data)와 비교됩니다. CPU의 벡터 확장 명령어(AVX 등)는 순수한 SIMD이며, 하나의 명령어로 여러 데이터(예: 256비트 폭의 레지스터에 저장된 8개의 32비트 부동소수점 수)를 동시에 처리합니다. SIMD에서는 데이터 요소마다 다른 분기(if-else)를 수행하는 것이 매우 어렵습니다.
+병렬 처리의 분류로 플린의 분류학(Flynn's taxonomy)이 있지만, GPU의 실행 모델은 종종 SIMD(Single Instruction, Multiple Data)와 비교됩니다. CPU의 벡터 확장 명령어(AVX 등)는 순수한 SIMD이며, 하나의 명령어로 여러 데이터(예: 256비트 폭의 레지스터에 저장된 8개의 32비트 부동소수점 수)를 동시에 처리합니다. SIMD에서는 데이터 요소마다 다른 분기(if-else)를 수행하는 것이 매우 어렵습니다. [Intel 벡터화 가이드](https://www.intel.com/content/www/us/en/docs/opencl-sdk/developer-guide-processor-graphics/2019-4/vectorization-basics-for-intel-architecture.html)
 
-반면, NVIDIA가 제창한 CUDA의 실행 모델은 **SIMT(Single Instruction, Multiple Threads)**라고 불립니다. SIMT에서는 여러 독립적인 '스레드'가 그룹(후술할 '워프')을 형성하고, 같은 명령어를 공유하여 실행합니다. 그러나 SIMD와 달리 SIMT의 각 스레드는 **독립적인 레지스터 상태와 명령어 주소 카운터(프로그래밍 모델 상)**를 가지고 있습니다. 이를 통해 프로그래머는 마치 각 스레드가 독립적으로 동작하는 것처럼 코드를 작성할 수 있습니다.
+반면, NVIDIA가 제창한 CUDA의 실행 모델은 **SIMT(Single Instruction, Multiple Threads)**라고 불립니다. SIMT에서는 여러 독립적인 '스레드'가 그룹(후술할 '워프')을 형성하고, 같은 명령어를 공유하여 실행합니다. 그러나 SIMD와 달리 SIMT의 각 스레드는 **독립적인 레지스터 상태와 명령어 주소 카운터(프로그래밍 모델 상)**를 가지고 있습니다. 이를 통해 프로그래머는 마치 각 스레드가 독립적으로 동작하는 것처럼 코드를 작성할 수 있습니다. 이는 프로그래밍 모델에 대한 설명이며, 실제 하드웨어 실행 세부 사항은 GPU 아키텍처에 따라 달라질 수 있습니다. [CUDA Programming Guide](https://docs.nvidia.com/cuda/cuda-programming-guide/01-introduction/programming-model.html)
 
 ### 2.2 32스레드 단위의 '워프(Warp)'
 GPU는 32개 스레드로 이루어진 워프 단위로 실행을 구성합니다. 워프 스케줄러는 실행 가능한 워프를 선택해 활성 레인에 공통 명령을 발행합니다. 각 레인은 서로 다른 데이터를 처리하며, 물리적인 실행 폭과 동시성은 아키텍처에 따라 달라집니다.
@@ -193,9 +193,9 @@ GPU는 캐시를 쓰지 않고 메모리 지연을 숨기는 것이 아니다. �
 ## 추보 제2장의 보충: SIMT 실행 모델의 본질
 
 ### 2.1 SIMD와 SIMT의 차이
-병렬 처리의 분류로 플린의 분류학(Flynn's taxonomy)이 있지만, 그래픽스 연산 프로세서의 실행 모델은 종종 SIMD(Single Instruction, Multiple Data)와 비교됩니다. 범용 연산 프로세서의 벡터 확장 명령어(AVX 등)는 순수한 SIMD이며, 하나의 명령어로 여러 데이터(예: 256비트 폭의 레지스터에 저장된 8개의 32비트 부동소수점 수)를 동시에 처리합니다. SIMD에서는 데이터 요소마다 다른 분기(if-else)를 수행하는 것이 매우 어렵습니다.
+병렬 처리의 분류로 플린의 분류학(Flynn's taxonomy)이 있지만, 그래픽스 연산 프로세서의 실행 모델은 종종 SIMD(Single Instruction, Multiple Data)와 비교됩니다. 범용 연산 프로세서의 벡터 확장 명령어(AVX 등)는 순수한 SIMD이며, 하나의 명령어로 여러 데이터(예: 256비트 폭의 레지스터에 저장된 8개의 32비트 부동소수점 수)를 동시에 처리합니다. SIMD에서는 데이터 요소마다 다른 분기(if-else)를 수행하는 것이 매우 어렵습니다. [Intel 벡터화 가이드](https://www.intel.com/content/www/us/en/docs/opencl-sdk/developer-guide-processor-graphics/2019-4/vectorization-basics-for-intel-architecture.html)
 
-반면, NVIDIA가 제창한 CUDA의 실행 모델은 **SIMT(Single Instruction, Multiple Threads)**라고 불립니다. SIMT에서는 여러 독립적인 '스레드'가 그룹(후술할 '워프')을 형성하고, 같은 명령어를 공유하여 실행합니다. 그러나 SIMD와 달리 SIMT의 각 스레드는 **독립적인 레지스터 상태와 명령어 주소 카운터(프로그래밍 모델 상)**를 가지고 있습니다. 이를 통해 프로그래머는 마치 각 스레드가 독립적으로 동작하는 것처럼 코드를 작성할 수 있습니다.
+반면, NVIDIA가 제창한 CUDA의 실행 모델은 **SIMT(Single Instruction, Multiple Threads)**라고 불립니다. SIMT에서는 여러 독립적인 '스레드'가 그룹(후술할 '워프')을 형성하고, 같은 명령어를 공유하여 실행합니다. 그러나 SIMD와 달리 SIMT의 각 스레드는 **독립적인 레지스터 상태와 명령어 주소 카운터(프로그래밍 모델 상)**를 가지고 있습니다. 이를 통해 프로그래머는 마치 각 스레드가 독립적으로 동작하는 것처럼 코드를 작성할 수 있습니다. 이는 프로그래밍 모델에 대한 설명이며, 실제 하드웨어 실행 세부 사항은 GPU 아키텍처에 따라 달라질 수 있습니다. [CUDA Programming Guide](https://docs.nvidia.com/cuda/cuda-programming-guide/01-introduction/programming-model.html)
 
 ### 2.2 32스레드 단위의 '워프(Warp)'
 GPU는 32개 스레드로 이루어진 워프 단위로 실행을 구성합니다. 워프 스케줄러는 실행 가능한 워프를 선택해 활성 레인에 공통 명령을 발행합니다. 각 레인은 서로 다른 데이터를 처리하며, 물리적인 실행 폭과 동시성은 아키텍처에 따라 달라집니다.

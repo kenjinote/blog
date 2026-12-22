@@ -31,9 +31,9 @@ GPUはキャッシュを使わずに遅延を隠すわけではありません�
 ## 第2章：SIMT実行モデルの本質
 
 ### 2.1 SIMDとSIMTの違い
-並列処理の分類としてFlynnのタクソノミー（Flynn's taxonomy）がありますが、GPUの実行モデルはしばしばSIMD（Single Instruction, Multiple Data）と比較されます。CPUのベクタ拡張命令（AVXなど）は純粋なSIMDであり、1つの命令で複数のデータ（例えば256ビット幅のレジスタに格納された8個の32ビット浮動小数点数）を同時に処理します。SIMDでは、データの要素ごとに異なる分岐（if-else）を行うことは非常に困難です。
+並列処理の分類としてFlynnのタクソノミー（Flynn's taxonomy）がありますが、GPUの実行モデルはしばしばSIMD（Single Instruction, Multiple Data）と比較されます。CPUのベクタ拡張命令（AVXなど）は純粋なSIMDであり、1つの命令で複数のデータ（例えば256ビット幅のレジスタに格納された8個の32ビット浮動小数点数）を同時に処理します。SIMDでは、データの要素ごとに異なる分岐（if-else）を行うことは非常に困難です。 [Intelのベクトル化ガイド](https://www.intel.com/content/www/us/en/docs/opencl-sdk/developer-guide-processor-graphics/2019-4/vectorization-basics-for-intel-architecture.html)
 
-一方、NVIDIAが提唱したCUDAの実行モデルは**SIMT（Single Instruction, Multiple Threads）**と呼ばれます。SIMTでは、複数の独立した「スレッド」がグループ（後述の「ワープ」）を形成し、同じ命令を共有して実行します。しかし、SIMDとは異なり、SIMTの各スレッドは**独立したレジスタ状態と命令アドレスカウンタ（プログラミングモデル上）**を持っています。これにより、プログラマはあたかも各スレッドが独立して動作しているかのようにコードを書くことができます。
+一方、NVIDIAが提唱したCUDAの実行モデルは**SIMT（Single Instruction, Multiple Threads）**と呼ばれます。SIMTでは、複数の独立した「スレッド」がグループ（後述の「ワープ」）を形成し、同じ命令を共有して実行します。しかし、SIMDとは異なり、SIMTの各スレッドは**独立したレジスタ状態と命令アドレスカウンタ（プログラミングモデル上）**を持っています。これにより、プログラマはあたかも各スレッドが独立して動作しているかのようにコードを書くことができます。 これはプログラミングモデルの説明であり、物理的な命令実行の詳細はGPUアーキテクチャによって異なります。 [CUDA Programming Guide](https://docs.nvidia.com/cuda/cuda-programming-guide/01-introduction/programming-model.html)
 
 ### 2.2 32スレッド単位の「ワープ（Warp）」
 GPUは32スレッドのワープを実行単位として扱います。ワープスケジューラは実行可能なワープを選び、共通の命令を有効なレーンに発行します。各レーンは異なるデータを処理しますが、物理的な実行幅や同時性はアーキテクチャに依存します。
@@ -193,9 +193,9 @@ GPUはキャッシュを使わずに遅延を隠すわけではありません�
 ## 追補第2章の補足：SIMT実行モデルの本質
 
 ### 2.1 SIMDとSIMTの違い
-並列処理の分類としてFlynnのタクソノミー（Flynn's taxonomy）がありますが、グラフィックス演算プロセッサの実行モデルはしばしばSIMD（Single Instruction, Multiple Data）と比較されます。汎用演算プロセッサのベクタ拡張命令（AVXなど）は純粋なSIMDであり、1つの命令で複数のデータ（例えば256ビット幅のレジスタに格納された8個の32ビット浮動小数点数）を同時に処理します。SIMDでは、データの要素ごとに異なる分岐（if-else）を行うことは非常に困難です。
+並列処理の分類としてFlynnのタクソノミー（Flynn's taxonomy）がありますが、グラフィックス演算プロセッサの実行モデルはしばしばSIMD（Single Instruction, Multiple Data）と比較されます。汎用演算プロセッサのベクタ拡張命令（AVXなど）は純粋なSIMDであり、1つの命令で複数のデータ（例えば256ビット幅のレジスタに格納された8個の32ビット浮動小数点数）を同時に処理します。SIMDでは、データの要素ごとに異なる分岐（if-else）を行うことは非常に困難です。 [Intelのベクトル化ガイド](https://www.intel.com/content/www/us/en/docs/opencl-sdk/developer-guide-processor-graphics/2019-4/vectorization-basics-for-intel-architecture.html)
 
-一方、NVIDIAが提唱したCUDAの実行モデルは**SIMT（Single Instruction, Multiple Threads）**と呼ばれます。SIMTでは、複数の独立した「スレッド」がグループ（後述の「ワープ」）を形成し、同じ命令を共有して実行します。しかし、SIMDとは異なり、SIMTの各スレッドは**独立したレジスタ状態と命令アドレスカウンタ（プログラミングモデル上）**を持っています。これにより、プログラマはあたかも各スレッドが独立して動作しているかのようにコードを書くことができます。
+一方、NVIDIAが提唱したCUDAの実行モデルは**SIMT（Single Instruction, Multiple Threads）**と呼ばれます。SIMTでは、複数の独立した「スレッド」がグループ（後述の「ワープ」）を形成し、同じ命令を共有して実行します。しかし、SIMDとは異なり、SIMTの各スレッドは**独立したレジスタ状態と命令アドレスカウンタ（プログラミングモデル上）**を持っています。これにより、プログラマはあたかも各スレッドが独立して動作しているかのようにコードを書くことができます。 これはプログラミングモデルの説明であり、物理的な命令実行の詳細はGPUアーキテクチャによって異なります。 [CUDA Programming Guide](https://docs.nvidia.com/cuda/cuda-programming-guide/01-introduction/programming-model.html)
 
 ### 2.2 32スレッド単位の「ワープ（Warp）」
 GPUは32スレッドのワープを実行単位として扱います。ワープスケジューラは実行可能なワープを選び、共通の命令を有効なレーンに発行します。各レーンは異なるデータを処理しますが、物理的な実行幅や同時性はアーキテクチャに依存します。

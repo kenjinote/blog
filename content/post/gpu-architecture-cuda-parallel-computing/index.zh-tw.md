@@ -31,9 +31,9 @@ GPU並非透過不使用快取來隱藏記憶體延遲。它採用包含快取�
 ## 第2章：SIMT執行模型的本質
 
 ### 2.1 SIMD與SIMT的差異
-在平行處理的分類中，雖然有Flynn氏分類法（Flynn's taxonomy），但GPU的執行模型經常被拿來與SIMD（Single Instruction, Multiple Data）比較。CPU的向量擴充指令（如AVX等）是純粹的SIMD，以1個指令同時處理多筆資料（例如存放在256位元寬暫存器中的8個32位元浮點數）。在SIMD中，要讓資料的每個元素執行不同的分支（if-else）是非常困難的。
+在平行處理的分類中，雖然有Flynn氏分類法（Flynn's taxonomy），但GPU的執行模型經常被拿來與SIMD（Single Instruction, Multiple Data）比較。CPU的向量擴充指令（如AVX等）是純粹的SIMD，以1個指令同時處理多筆資料（例如存放在256位元寬暫存器中的8個32位元浮點數）。在SIMD中，要讓資料的每個元素執行不同的分支（if-else）是非常困難的。 [Intel向量化指南](https://www.intel.com/content/www/us/en/docs/opencl-sdk/developer-guide-processor-graphics/2019-4/vectorization-basics-for-intel-architecture.html)
 
-另一方面，NVIDIA提倡的CUDA執行模型被稱為**SIMT（Single Instruction, Multiple Threads）**。在SIMT中，多個獨立的「執行緒」組成群組（後述的「Warp」），共用並執行相同的指令。但是，與SIMD不同的是，SIMT的各個執行緒**擁有獨立的暫存器狀態與指令位址計數器（在程式設計模型上）**。因此，程式設計師在撰寫程式碼時，可以彷彿各個執行緒都在獨立運作一般。
+另一方面，NVIDIA提倡的CUDA執行模型被稱為**SIMT（Single Instruction, Multiple Threads）**。在SIMT中，多個獨立的「執行緒」組成群組（後述的「Warp」），共用並執行相同的指令。但是，與SIMD不同的是，SIMT的各個執行緒**擁有獨立的暫存器狀態與指令位址計數器（在程式設計模型上）**。因此，程式設計師在撰寫程式碼時，可以彷彿各個執行緒都在獨立運作一般。 這是對程式設計模型的說明；實體執行細節可能因GPU架構而異。 [CUDA Programming Guide](https://docs.nvidia.com/cuda/cuda-programming-guide/01-introduction/programming-model.html)
 
 ### 2.2 以32個執行緒為單位的「Warp」
 GPU以32個執行緒組成的warp來組織執行。warp排程器會選擇就緒的warp，並向其中的啟用通道發出共同指令。每個通道處理自己的資料；實際執行寬度與並行程度取決於架構。
@@ -193,9 +193,9 @@ GPU並非透過不使用快取來隱藏記憶體延遲。它採用包含快取�
 ## 追補第2章的補充：SIMT執行模型的本質
 
 ### 2.1 SIMD與SIMT的差異
-在平行處理的分類中，雖然有Flynn氏分類法（Flynn's taxonomy），但圖形運算處理器的執行模型經常被拿來與SIMD（Single Instruction, Multiple Data）比較。通用運算處理器的向量擴充指令（如AVX等）是純粹的SIMD，以1個指令同時處理多筆資料（例如存放在256位元寬暫存器中的8個32位元浮點數）。在SIMD中，要讓資料的每個元素執行不同的分支（if-else）是非常困難的。
+在平行處理的分類中，雖然有Flynn氏分類法（Flynn's taxonomy），但圖形運算處理器的執行模型經常被拿來與SIMD（Single Instruction, Multiple Data）比較。通用運算處理器的向量擴充指令（如AVX等）是純粹的SIMD，以1個指令同時處理多筆資料（例如存放在256位元寬暫存器中的8個32位元浮點數）。在SIMD中，要讓資料的每個元素執行不同的分支（if-else）是非常困難的。 [Intel向量化指南](https://www.intel.com/content/www/us/en/docs/opencl-sdk/developer-guide-processor-graphics/2019-4/vectorization-basics-for-intel-architecture.html)
 
-另一方面，NVIDIA提倡的CUDA執行模型被稱為**SIMT（Single Instruction, Multiple Threads）**。在SIMT中，多個獨立的「執行緒」組成群組（後述的「Warp」），共用並執行相同的指令。但是，與SIMD不同的是，SIMT的各個執行緒**擁有獨立的暫存器狀態與指令位址計數器（在程式設計模型上）**。因此，程式設計師在撰寫程式碼時，可以彷彿各個執行緒都在獨立運作一般。
+另一方面，NVIDIA提倡的CUDA執行模型被稱為**SIMT（Single Instruction, Multiple Threads）**。在SIMT中，多個獨立的「執行緒」組成群組（後述的「Warp」），共用並執行相同的指令。但是，與SIMD不同的是，SIMT的各個執行緒**擁有獨立的暫存器狀態與指令位址計數器（在程式設計模型上）**。因此，程式設計師在撰寫程式碼時，可以彷彿各個執行緒都在獨立運作一般。 這是對程式設計模型的說明；實體執行細節可能因GPU架構而異。 [CUDA Programming Guide](https://docs.nvidia.com/cuda/cuda-programming-guide/01-introduction/programming-model.html)
 
 ### 2.2 以32個執行緒為單位的「Warp」
 GPU以32個執行緒組成的warp來組織執行。warp排程器會選擇就緒的warp，並向其中的啟用通道發出共同指令。每個通道處理自己的資料；實際執行寬度與並行程度取決於架構。

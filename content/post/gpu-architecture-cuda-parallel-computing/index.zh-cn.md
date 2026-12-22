@@ -31,9 +31,9 @@ GPU并非通过不使用缓存来隐藏内存延迟。它采用包含缓存的�
 ## 第2章：SIMT执行模型的本质
 
 ### 2.1 SIMD与SIMT的区别
-作为并行处理的分类，有弗林分类法（Flynn's taxonomy），GPU的执行模型经常被拿来与SIMD（Single Instruction, Multiple Data）进行比较。CPU的向量扩展指令（如AVX等）是纯粹的SIMD，一条指令同时处理多个数据（例如存储在256位宽寄存器中的8个32位浮点数）。在SIMD中，针对数据的每个元素执行不同的分支（if-else）是非常困难的。
+作为并行处理的分类，有弗林分类法（Flynn's taxonomy），GPU的执行模型经常被拿来与SIMD（Single Instruction, Multiple Data）进行比较。CPU的向量扩展指令（如AVX等）是纯粹的SIMD，一条指令同时处理多个数据（例如存储在256位宽寄存器中的8个32位浮点数）。在SIMD中，针对数据的每个元素执行不同的分支（if-else）是非常困难的。 [Intel向量化指南](https://www.intel.com/content/www/us/en/docs/opencl-sdk/developer-guide-processor-graphics/2019-4/vectorization-basics-for-intel-architecture.html)
 
-另一方面，NVIDIA提出的CUDA执行模型被称为**SIMT（Single Instruction, Multiple Threads）**。在SIMT中，多个独立的“线程”形成一个组（后文所述的“Warp”），共享并执行相同的指令。然而，与SIMD不同，SIMT的每个线程都拥有**独立的寄存器状态和指令地址计数器（在编程模型上）**。这使得程序员能够像每个线程都在独立运行一样来编写代码。
+另一方面，NVIDIA提出的CUDA执行模型被称为**SIMT（Single Instruction, Multiple Threads）**。在SIMT中，多个独立的“线程”形成一个组（后文所述的“Warp”），共享并执行相同的指令。然而，与SIMD不同，SIMT的每个线程都拥有**独立的寄存器状态和指令地址计数器（在编程模型上）**。这使得程序员能够像每个线程都在独立运行一样来编写代码。 这是对编程模型的说明；物理执行细节可能因GPU架构而异。 [CUDA Programming Guide](https://docs.nvidia.com/cuda/cuda-programming-guide/01-introduction/programming-model.html)
 
 ### 2.2 以32个线程为单位的“Warp”
 GPU以32个线程组成的warp组织执行。warp调度器会选择就绪的warp，并向其中的活动通道发出一条公共指令。每个通道处理自己的数据；实际执行宽度和并发程度取决于具体架构。
@@ -193,9 +193,9 @@ GPU并非通过不使用缓存来隐藏内存延迟。它采用包含缓存的�
 ## 补充第2章的说明：SIMT执行模型的本质
 
 ### 2.1 SIMD与SIMT的区别
-作为并行处理的分类，有弗林分类法（Flynn's taxonomy），图形运算处理器的执行模型经常被拿来与SIMD（Single Instruction, Multiple Data）进行比较。通用运算处理器的向量扩展指令（如AVX等）是纯粹的SIMD，一条指令同时处理多个数据（例如存储在256位宽寄存器中的8个32位浮点数）。在SIMD中，针对数据的每个元素执行不同的分支（if-else）是非常困难的。
+作为并行处理的分类，有弗林分类法（Flynn's taxonomy），图形运算处理器的执行模型经常被拿来与SIMD（Single Instruction, Multiple Data）进行比较。通用运算处理器的向量扩展指令（如AVX等）是纯粹的SIMD，一条指令同时处理多个数据（例如存储在256位宽寄存器中的8个32位浮点数）。在SIMD中，针对数据的每个元素执行不同的分支（if-else）是非常困难的。 [Intel向量化指南](https://www.intel.com/content/www/us/en/docs/opencl-sdk/developer-guide-processor-graphics/2019-4/vectorization-basics-for-intel-architecture.html)
 
-另一方面，NVIDIA提出的CUDA执行模型被称为**SIMT（Single Instruction, Multiple Threads）**。在SIMT中，多个独立的“线程”形成一个组（后文所述的“Warp”），共享并执行相同的指令。然而，与SIMD不同，SIMT的每个线程都拥有**独立的寄存器状态和指令地址计数器（在编程模型上）**。这使得程序员能够像每个线程都在独立运行一样来编写代码。
+另一方面，NVIDIA提出的CUDA执行模型被称为**SIMT（Single Instruction, Multiple Threads）**。在SIMT中，多个独立的“线程”形成一个组（后文所述的“Warp”），共享并执行相同的指令。然而，与SIMD不同，SIMT的每个线程都拥有**独立的寄存器状态和指令地址计数器（在编程模型上）**。这使得程序员能够像每个线程都在独立运行一样来编写代码。 这是对编程模型的说明；物理执行细节可能因GPU架构而异。 [CUDA Programming Guide](https://docs.nvidia.com/cuda/cuda-programming-guide/01-introduction/programming-model.html)
 
 ### 2.2 以32个线程为单位的“Warp”
 GPU以32个线程组成的warp组织执行。warp调度器会选择就绪的warp，并向其中的活动通道发出一条公共指令。每个通道处理自己的数据；实际执行宽度和并发程度取决于具体架构。
