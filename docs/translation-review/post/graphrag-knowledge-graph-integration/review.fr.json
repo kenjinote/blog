@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/graphrag-knowledge-graph-integration/index.fr.md": {
+      "source": "post/graphrag-knowledge-graph-integration/index.md",
+      "sourceHash": "edfae44cc9e6142ebf6e994ec655c26657c0ac85c81c8e820b56eac922f29561",
+      "translationHash": "1149ba1e103c3a2d3529eeafa9a2119d0ca923f4015f83a2943a35d09deb335f",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared every section and the conclusion in the complete French edition with the Japanese source. Corrected claims about global vector search, chunk context loss, graph benefits, answer quality, and adoption."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked RAG, recherche vectorielle, top-k, graphe de connaissances, nœuds/arêtes, résolution des entités, résumés de communautés, recherche locale/globale, index de graphe, schéma, recherche hybride, and database terminology throughout."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The complete article contains no mathematical formulas or derivations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams and labels with the Japanese source; their structure and meaning align. There are no executable code examples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked that the French edition includes the Microsoft Global Search, GraphRAG overview, and Microsoft Research paper links, and that each target supports its nearby claim."
+        }
+      },
+      "summary": "Completed an AI comparison of the full French edition against the Japanese source, including all prose, terminology, diagrams and links. Corrected unsupported guarantees and recorded the exact revisions.",
+      "limitations": [
+        "AI review may miss French style or regional usage issues; native-speaker review has not been performed.",
+        "The deployed page and rendered layout have not been checked."
+      ]
+    }
+  }
+}
