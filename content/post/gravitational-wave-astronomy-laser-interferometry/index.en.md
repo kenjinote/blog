@@ -61,7 +61,7 @@ Even after the existence of gravitational waves became theoretically certain, th
 In 1974, Russell Hulse and Joseph Taylor discovered the neutron star binary system "PSR B1913+16" using the Arecibo radio telescope. This binary system orbits its common center of mass with a period of about 7.75 hours. As a result of precisely observing the arrival timing of radio pulses from the pulsar over many years, they found that the orbital period was shortening (the orbit was decaying) by about 76 microseconds per year.
 
 The energy loss rate (luminosity) $P$ due to gravitational wave radiation from a binary system is written using the trace-free mass quadrupole $Q_{ij} = I_{ij} - \frac{1}{3}\delta_{ij}I_{kk}$ as follows:
-$$ P = \frac{G}{5c^5} \left\langle \dddot{Q}_{ij} \dddot{Q}^{ij} \right\rangle $$
+$$ P = \frac{G}{5c^5} \left\langle \dddot{Q}_{ij} \dddot{Q}_{ij} \right\rangle $$
 Assuming a Keplerian orbit with orbital eccentricity $e$, the rate of change of the period $T$, denoted as $\dot{T}$, can be theoretically derived. The observed amount of orbital decay perfectly matched (within a 0.2% error margin) the "energy loss due to gravitational wave radiation" predicted by general relativity. This became the first indirect evidence for the existence of gravitational waves, and Hulse and Taylor were awarded the Nobel Prize in Physics in 1993 for this achievement.
 
 ### The Illusion of Joseph Weber's Resonant Bar Detectors
@@ -132,7 +132,7 @@ Cryogenic operation is considered an essential technology for next-generation (t
 
 ## Chapter 5: September 14, 2015 - The Full Picture of the Historic Detection GW150914 and the Mathematics of Waveform Analysis
 
-The moment when a century of theoretical exploration and decades of extreme engineering challenges bore fruit arrived suddenly. On September 14, 2015, at 09:50:45 UTC, both Advanced LIGO detectors in Hanford and Livingston recorded the exact same waveform showing a magnificent match. This was "GW150914," the first gravitational wave directly detected in human history.
+On September 14, 2015, at 09:50:45 UTC, the Advanced LIGO detectors at Hanford and Livingston recorded GW150914. The signal arrived at Livingston about 7 milliseconds before it reached Hanford. After accounting for the arrival-time difference and the detectors’ different orientations, the waveforms match; this was the first direct detection of gravitational waves ([LIGO](https://ligo.org/detections/gw150914/)).
 
 ### Binary Black Hole Merger and Mass Defect
 
@@ -165,15 +165,15 @@ GW150914 not only proved the "reality of binary black holes" for the first time,
 
 ## Chapter 6: The Dawn of Multi-Messenger Astronomy and the Future of Cosmology
 
-The detection of gravitational waves is a monumental pillar of physics in its own right, but its true value lies in collaboration with other observation methods. Light, radio waves, X-rays, neutrinos, and gravitational waves. The era of "Multi-Messenger Astronomy," which observes the same celestial phenomena from multiple angles using various "messengers," has begun.
+Gravitational-wave detection is a major achievement in its own right, and its scientific value grows when combined with other observations. Multi-messenger astronomy studies the same celestial event through several messengers, including light, radio waves, X-rays, neutrinos, and gravitational waves.
 
 ### GW170817: Neutron Star Merger and Simultaneous Observation of Electromagnetic Counterparts
 
 Its biggest highlight is "GW170817," observed on August 17, 2017. This was not a black hole, but a gravitational wave from the merger of two neutron stars. Unlike a black hole merger, when neutron stars collide, a massive amount of matter (neutron-rich matter) is scattered into space, accompanied by intense electromagnetic radiation.
 
-Just 1.7 seconds after the arrival of the gravitational wave, NASA's Fermi Gamma-ray Space Telescope captured a short gamma-ray burst (GRB 170817A). This definitively proved the long-standing hypothesis that "the origin of short gamma-ray bursts is the merger of neutron stars." Furthermore, the fact that gravitational waves and gamma rays traveled a distance of 130 million light-years and arrived with a difference of only 1.7 seconds showed that the propagation speed of gravitational waves $v_{GW}$ and the speed of light $c$ match with extremely high precision:
+About 1.7 seconds after the gravitational-wave signal, NASA’s Fermi satellite detected the short gamma-ray burst GRB 170817A. The joint observation provided the first direct evidence that neutron-star mergers can produce short gamma-ray bursts. The arrival-time difference after the signals traveled about 130 million light-years also constrained the difference between the propagation speeds of gravitational waves $v_{GW}$ and light $c$ ([LIGO summary](https://ligo.org/science-summaries/gw170817grb/)).
 $$ -3 \times 10^{-15} < \frac{v_{GW}-c}{c} < +7 \times 10^{-16} $$
-This result killed off in one fell swoop many modified gravity theories (such as some tensor-scalar theories) that predicted the speed of gravitational waves to be different from the speed of light, which had been proposed to explain dark energy.
+This result placed strong constraints on some modified-gravity theories, including tensor-scalar models that predicted gravitational waves would travel at a speed different from light ([LIGO-Virgo study](https://arxiv.org/abs/1710.05834)).
 
 ### Kilonovae and Deciphering the Origin of Heavy Elements (Gold and Platinum)
 
@@ -183,7 +183,7 @@ Until then, the main origins of heavy elements in the universe, such as gold, pl
 
 ### Early Universe Inflation and Primordial Gravitational Waves
 
-One of the ultimate targets that gravitational wave astronomy sets its sights on is "Primordial Gravitational Waves." The "Inflation theory" posits that the universe underwent exponential rapid expansion immediately after its birth, prior to the Big Bang. During this dramatic expansion, quantum fluctuations of space were stretched to macroscopic scales and are believed to have been fixed as tensor-type fluctuations shaking the entire universe—namely, primordial gravitational waves.
+One important target of gravitational-wave astronomy is primordial gravitational waves. Inflation theory proposes that the very early universe underwent exponential expansion. Quantum fluctuations of space during this period may have been stretched to macroscopic scales, leaving tensor perturbations that could be observed as primordial gravitational waves.
 
 Primordial gravitational waves are expected to leave traces in the polarization pattern (B-mode polarization) of the Cosmic Microwave Background (CMB), and also drift through space as a direct Stochastic Gravitational-Wave Background. If these can be detected, it will be direct evidence for the inflation theory and the greatest key to unlocking the laws of quantum gravity in the extreme energy regime of particle physics (Grand Unified Theory, Planck scale).
 
@@ -191,9 +191,9 @@ Primordial gravitational waves are expected to leave traces in the polarization 
 
 Current ground detectors (LIGO, Virgo, KAGRA) target the frequency band from 10Hz to several kHz (mergers of stellar-mass black holes and neutron stars). However, the universe is teeming with even lower-frequency (slower period) gravitational waves. Examples include the mergers of supermassive black holes of millions to billions of solar masses at the centers of galaxies, and Extreme Mass Ratio Inspirals (EMRI) of compact stars.
 
-To capture these, plans are underway to move beyond the limits of seismic noise on the ground and build huge interferometers in space. This is the "LISA (Laser Interferometer Space Antenna)" project, driven primarily by the European Space Agency (ESA). LISA is a space interferometer of an astounding scale, linking three spacecraft flying in a triangular formation 2.5 million kilometers apart in a heliocentric orbit with laser links (scheduled for launch in the mid-2030s). Its frequency band will be $10^{-4}$ Hz to $10^{-1}$ Hz, allowing it to comprehensively cover the merger history of supermassive black holes across the universe and close in on the mysteries of galaxy formation and evolution.
+To observe these sources without the limits imposed by ground-based seismic noise, the European Space Agency (ESA) is leading development of LISA (Laser Interferometer Space Antenna). Three spacecraft will form a triangle with 2.5-million-kilometer arms and communicate by laser links. The launch is planned for 2035 ([ESA LISA mission](https://www.esa.int/missions/about-us/directorates/science/lisa/lisa)). Its frequency band will span $10^{-4}$ to $10^{-1}$ Hz, allowing it to study supermassive black-hole mergers and the formation and evolution of galaxies.
 
-Simultaneously on the ground, concepts for third-generation detectors (Europe's Einstein Telescope, America's Cosmic Explorer) with arm lengths extending from 10km to 40km are progressing. If these are realized, they will be able to capture every black hole merger occurring out to the edge of the observable universe (redshift $z>10$).
+On the ground, third-generation detectors with 10–40 km arms are being developed, including the Einstein Telescope in Europe and Cosmic Explorer in the United States. If built, they would extend the observable range and may detect some binary black-hole mergers at redshifts $z>10$ ([Cosmic Explorer sensitivity](https://cosmicexplorer.org/sensitivity.html)).
 
 ---
 
@@ -203,4 +203,4 @@ The direct detection of gravitational waves was an extraordinary feat exactly 10
 
 Laser interferometers battling the fluctuations of microscopic quantum noise and thermal noise, quieting the tremors of the Earth, and capturing the extreme distortions of spacetime. Behind them lie the tenacity and wisdom of thousands of scientists and engineers over several generations. The profound emotion of the moment when the quadrupole formula and post-Newtonian expansion, which were merely strings of mathematical equations, perfectly matched the heartbeat of the real universe proves the profundity of physics as a discipline and the triumph of human intellect.
 
-We are now merely standing at the entrance to gravitational-wave astronomy. The advancement of the international observation network by LIGO, Virgo, and KAGRA, the construction of next-generation ground detectors, and the launch of space interferometers including LISA. The symphony of multi-messengers played by gravitational waves, electromagnetic waves, and neutrinos will surely continue to tell us the deepest, most violent, and most beautiful secrets of the universe. Humanity, having finished solving the final homework left by Einstein, is now stepping powerfully towards the frontiers of an unknown cosmology that even Einstein could not have imagined.
+We are only at the beginning of gravitational-wave astronomy. The international LIGO, Virgo, and KAGRA network continues to improve, next-generation ground detectors are being planned, and space interferometers such as LISA are in development. The multi-messenger symphony of gravitational waves, electromagnetic waves, and neutrinos will help us uncover more of the universe. Having met one of the challenges left by Einstein, humanity is moving toward unexplored frontiers in cosmology.

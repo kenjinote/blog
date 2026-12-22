@@ -3,34 +3,13 @@
   "article": "post/gravitational-wave-astronomy-laser-interferometry",
   "updatedAt": "2026-12-22",
   "reviewer": "Codex (AI)",
-  "status": "partial_article_review_in_progress",
+  "status": "all_existing_translations_reviewed_pending_site_checks",
   "source": {
     "file": "post/gravitational-wave-astronomy-laser-interferometry/index.md",
     "hash": "081e7de57acbce826411349305a8cfa9486e63e2f44d05333a209ba773a0709f",
     "editions": 1
   },
-  "partialReview": {
-    "translation": "post/gravitational-wave-astronomy-laser-interferometry/index.ar.md",
-    "translationHash": "8dd58cff3ba7c104c2090dd84955c47d4d20a49e811505fc324793e04d6265eb",
-    "evidence": "docs/translation-review/post/gravitational-wave-astronomy-laser-interferometry/review.ar.partial.json",
-    "scope": "Selected physics passages: quadrupole derivation and power, SQL and squeezing, thermal noise/FDT, and matched-filter SNR.",
-    "findings": [
-      "Added 1/c^2 to the stress-energy identity.",
-      "Replaced the quadrupole luminosity expression with the trace-free quadrupole and G/(5c^5).",
-      "Qualified the SQL definition and frequency-dependent squeezing results.",
-      "Corrected the FDT displacement PSD to use mechanical admittance and removed an over-generalized approximation.",
-      "Corrected the matched-filter SNR to the normalized noise-weighted inner product.",
-      "Applied the same verified corrections to the selected English passages."
-    ],
-    "english": {
-      "translation": "post/gravitational-wave-astronomy-laser-interferometry/index.en.md",
-      "translationHash": "ee57a219551200627e2311023bbe02d932c652e94265a450ed25e7666c87277e",
-      "evidence": "docs/translation-review/post/gravitational-wave-astronomy-laser-interferometry/review.en.partial.json",
-      "scope": "Selected physics passages: quadrupole derivation and power, SQL and squeezing, FDT/thermal noise, and matched-filter SNR."
-    }
-  },
   "remaining": [
-    "Complete full-article AI comparisons for Arabic and English; their current records cover selected physics passages only.",
     "Confirm that no Thai translation exists for this article, or review it if one is added.",
     "Run full-site integration, rendered-page, accessibility, and deployed-page checks after all translations of this article are reviewed.",
     "Obtain native-language review where available."
@@ -73,7 +52,7 @@
   },
   "fullReview_id": {
     "translation": "post/gravitational-wave-astronomy-laser-interferometry/index.id.md",
-    "translationHash": "43a1fd92bf64d0bcb9fd1caa6f7e870b243501259a3131c2a11b9deb6af84c93",
+    "translationHash": "127aac39c1d5e4a770422488c54636a6322085eade9f67f3d7df7635d057000b",
     "evidence": "docs/translation-review/post/gravitational-wave-astronomy-laser-interferometry/review.id.json",
     "scope": "Complete Indonesian article: front matter, all prose, 26 headings, 12 displayed equations, and all eight article links."
   },
@@ -94,5 +73,17 @@
     "translationHash": "5d8eaf97833acd273396cdc606e70776756525146535c84dc3f1c47cac7d5eba",
     "evidence": "docs/translation-review/post/gravitational-wave-astronomy-laser-interferometry/review.zh-tw.json",
     "scope": "Complete Traditional Chinese article: front matter, all prose, 26 headings, 12 displayed equations, and all eight article links."
+  },
+  "fullReview_en": {
+    "translation": "post/gravitational-wave-astronomy-laser-interferometry/index.en.md",
+    "translationHash": "fada0ca5fe58d582e9235d7eb0f2e79de03b23cde065ab92815ec4802b9a5e71",
+    "evidence": "docs/translation-review/post/gravitational-wave-astronomy-laser-interferometry/review.en.json",
+    "scope": "Complete English article: front matter, all prose, 26 headings, 12 displayed equations, and all eight article links."
+  },
+  "fullReview_ar": {
+    "translation": "post/gravitational-wave-astronomy-laser-interferometry/index.ar.md",
+    "translationHash": "14d10099e1c817e82edff30bb20c3530f82584e64e770f552e6e8f179b85b046",
+    "evidence": "docs/translation-review/post/gravitational-wave-astronomy-laser-interferometry/review.ar.json",
+    "scope": "Complete Arabic article: front matter, all prose, 26 headings, 12 displayed equations, and all eight article links."
   }
 }

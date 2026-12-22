@@ -61,7 +61,7 @@ Bahkan ketika keberadaan gelombang gravitasi telah dipastikan secara teoritis, p
 Pada tahun 1974, Russell Hulse dan Joseph Taylor menggunakan teleskop radio Arecibo untuk menemukan sistem biner bintang neutron "PSR B1913+16". Sistem biner ini mengorbit pusat gravitasi satu sama lain dengan periode sekitar 7,75 jam. Setelah pengamatan waktu kedatangan pulsa radio dari pulsar dengan cermat selama bertahun-tahun, mereka menemukan bahwa periode orbit memendek (orbit meluruh) sekitar 76 mikrodetik per tahun.
 
 Tingkat hilangnya energi (luminositas) $P$ akibat radiasi gelombang gravitasi dari sistem biner dihitung menggunakan rumus kuadrupol sebagai berikut:
-$$ P = \frac{G}{5c^5} \left\langle \dddot{Q}_{ij} \dddot{Q}^{ij} \right\rangle $$
+$$ P = \frac{G}{5c^5} \left\langle \dddot{Q}_{ij} \dddot{Q}_{ij} \right\rangle $$
 Dengan mengasumsikan gerak Kepler yang memiliki eksentrisitas orbit $e$, laju perubahan $\dot{T}$ dari periode $T$ dapat diturunkan secara teoritis. Peluruhan orbit yang diamati ternyata sangat cocok dengan "hilangnya energi akibat radiasi gelombang gravitasi" yang diprediksi oleh teori relativitas umum ini (dengan kesalahan kurang dari 0,2%). Ini menjadi bukti tak langsung pertama atas keberadaan gelombang gravitasi, dan karena pencapaian ini, Hulse dan Taylor dianugerahi Penghargaan Nobel Fisika pada tahun 1993.
 
 ### Ilusi Detektor Tipe Bar Resonansi Joseph Weber
