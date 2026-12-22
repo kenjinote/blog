@@ -103,7 +103,7 @@ Jika akses warp tidak dapat dikoalesensikan, transaksi memori yang diperlukan bi
 
 ### 5.2 Contoh Kode C++ CUDA: Optimasi Transpos Matriks dan Memori Bersama
 
-Ini adalah contoh kernel transpose yang menggunakan shared memory. Contoh ini mengasumsikan `TILE_DIM=32`, `BLOCK_ROWS=8`, dan dimensi blok `(32,8)`; kode peluncuran di sisi host tidak disertakan. Kinerja efektif bergantung pada ukuran matriks dan GPU, jadi ukurlah pada sistem target.
+Ini adalah contoh kernel transpose dengan memori bersama. Contoh ini mengasumsikan `TILE_DIM=32`, `BLOCK_ROWS=8`, dimensi blok `(32,8)`, dan dimensi grid `(ceil(width/TILE_DIM), ceil(height/TILE_DIM))`; kode peluncuran host tidak disertakan. Contoh ini menunjukkan pengaturan akses di dalam tile, tetapi tidak menjamin peningkatan kinerja. Ukur pada ukuran matriks dan GPU target.
 
 ```cpp
 // Kernel transpos matriks yang dioptimalkan menggunakan memori bersama
@@ -265,7 +265,7 @@ Jika akses warp tidak dapat dikoalesensikan, transaksi memori yang diperlukan bi
 
 ### 5.2 Contoh Kode C++ CUDA: Optimasi Transpos Matriks dan Memori Bersama
 
-Ini adalah contoh kernel transpose yang menggunakan shared memory. Contoh ini mengasumsikan `TILE_DIM=32`, `BLOCK_ROWS=8`, dan dimensi blok `(32,8)`; kode peluncuran di sisi host tidak disertakan. Kinerja efektif bergantung pada ukuran matriks dan GPU, jadi ukurlah pada sistem target.
+Ini adalah contoh kernel transpose dengan memori bersama. Contoh ini mengasumsikan `TILE_DIM=32`, `BLOCK_ROWS=8`, dimensi blok `(32,8)`, dan dimensi grid `(ceil(width/TILE_DIM), ceil(height/TILE_DIM))`; kode peluncuran host tidak disertakan. Contoh ini menunjukkan pengaturan akses di dalam tile, tetapi tidak menjamin peningkatan kinerja. Ukur pada ukuran matriks dan GPU target.
 
 ```cpp
 // Kernel transpos matriks yang dioptimalkan menggunakan memori bersama

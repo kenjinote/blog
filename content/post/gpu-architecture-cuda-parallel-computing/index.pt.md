@@ -103,7 +103,7 @@ Quando os acessos de um warp não podem ser agrupados, podem ser necessárias ma
 
 ### 5.2 Exemplo de Código CUDA C++: Otimização da Transposição de Matriz e Memória Compartilhada
 
-Este é um exemplo de kernel de transposição que usa memória compartilhada. Ele pressupõe `TILE_DIM=32`, `BLOCK_ROWS=8` e dimensões de bloco `(32,8)`; o código de lançamento no host foi omitido. O desempenho efetivo depende do tamanho da matriz e da GPU e deve ser medido no sistema-alvo.
+Este é um exemplo de kernel de transposição com memória compartilhada. Ele pressupõe `TILE_DIM=32`, `BLOCK_ROWS=8`, dimensões de bloco `(32,8)` e dimensões de grid `(ceil(width/TILE_DIM), ceil(height/TILE_DIM))`; o código de lançamento no host foi omitido. O exemplo organiza os acessos dentro de um tile, mas não garante ganho de desempenho. Meça para os tamanhos de matriz e a GPU de destino.
 
 ```cpp
 // Kernel de transposição de matriz otimizado usando memória compartilhada
@@ -263,7 +263,7 @@ Quando os acessos de um warp não podem ser agrupados, podem ser necessárias ma
 
 ### 5.2 Exemplo de Código CUDA C++: Otimização da Transposição de Matriz e Memória Compartilhada
 
-Este é um exemplo de kernel de transposição que usa memória compartilhada. Ele pressupõe `TILE_DIM=32`, `BLOCK_ROWS=8` e dimensões de bloco `(32,8)`; o código de lançamento no host foi omitido. O desempenho efetivo depende do tamanho da matriz e da GPU e deve ser medido no sistema-alvo.
+Este é um exemplo de kernel de transposição com memória compartilhada. Ele pressupõe `TILE_DIM=32`, `BLOCK_ROWS=8`, dimensões de bloco `(32,8)` e dimensões de grid `(ceil(width/TILE_DIM), ceil(height/TILE_DIM))`; o código de lançamento no host foi omitido. O exemplo organiza os acessos dentro de um tile, mas não garante ganho de desempenho. Meça para os tamanhos de matriz e a GPU de destino.
 
 ```cpp
 // Kernel de transposição de matriz otimizado usando memória compartilhada

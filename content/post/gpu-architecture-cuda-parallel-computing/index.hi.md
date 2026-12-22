@@ -103,7 +103,7 @@ Global memory GPU से जुड़ी DRAM होती है, जैसे 
 
 ### 5.2 CUDA C++ कोड उदाहरण: मैट्रिक्स ट्रांसपोज़ेशन और शेयर्ड मेमोरी का अनुकूलन
 
-यह shared memory का उपयोग करने वाले transpose kernel का उदाहरण है। इसमें `TILE_DIM=32`, `BLOCK_ROWS=8` और block dimensions `(32,8)` माने गए हैं; host-side launch code शामिल नहीं है। वास्तविक प्रदर्शन matrix के आकार और GPU पर निर्भर करता है, इसलिए लक्ष्य प्रणाली पर मापें।
+यह shared-memory transpose kernel `TILE_DIM=32`, `BLOCK_ROWS=8`, block dimensions `(32,8)` और grid dimensions `(ceil(width/TILE_DIM), ceil(height/TILE_DIM))` मानता है; host launch code शामिल नहीं है। यह tile के भीतर accesses व्यवस्थित करने का उदाहरण है, speedup की गारंटी नहीं। लक्ष्य matrix आकारों और GPU पर मापें।
 
 ```cpp
 // शेयर्ड मेमोरी का उपयोग करके अनुकूलित मैट्रिक्स ट्रांसपोज़ कर्नेल
@@ -265,7 +265,7 @@ Global memory GPU से जुड़ी DRAM होती है, जैसे 
 
 ### 5.2 CUDA C++ कोड उदाहरण: मैट्रिक्स ट्रांसपोज़ेशन और शेयर्ड मेमोरी का अनुकूलन
 
-यह shared memory का उपयोग करने वाले transpose kernel का उदाहरण है। इसमें `TILE_DIM=32`, `BLOCK_ROWS=8` और block dimensions `(32,8)` माने गए हैं; host-side launch code शामिल नहीं है। वास्तविक प्रदर्शन matrix के आकार और GPU पर निर्भर करता है, इसलिए लक्ष्य प्रणाली पर मापें।
+यह shared-memory transpose kernel `TILE_DIM=32`, `BLOCK_ROWS=8`, block dimensions `(32,8)` और grid dimensions `(ceil(width/TILE_DIM), ceil(height/TILE_DIM))` मानता है; host launch code शामिल नहीं है। यह tile के भीतर accesses व्यवस्थित करने का उदाहरण है, speedup की गारंटी नहीं। लक्ष्य matrix आकारों और GPU पर मापें।
 
 ```cpp
 // शेयर्ड मेमोरी का उपयोग करके अनुकूलित मैट्रिक्स ट्रांसपोज़ कर्नेल

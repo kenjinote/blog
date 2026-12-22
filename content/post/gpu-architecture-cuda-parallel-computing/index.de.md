@@ -103,7 +103,7 @@ Lassen sich Warp-Zugriffe nicht bündeln, können mehr Speichertransaktionen nö
 
 ### 5.2 CUDA C++ Codebeispiel: Matrixtranspositionsoptimierung und Shared Memory
 
-Dies ist ein Beispiel für einen Transpose-Kernel mit Shared Memory. Es setzt `TILE_DIM=32`, `BLOCK_ROWS=8` und Blockdimensionen `(32,8)` voraus; der Host-Startcode ist ausgelassen. Die tatsächliche Leistung hängt von Matrixgröße und GPU ab und sollte auf dem Zielsystem gemessen werden.
+Dies ist ein Beispiel für einen Transpose-Kernel mit Shared Memory. Es setzt `TILE_DIM=32`, `BLOCK_ROWS=8`, Blockdimensionen `(32,8)` und Griddimensionen `(ceil(width/TILE_DIM), ceil(height/TILE_DIM))` voraus; der Host-Startcode ist ausgelassen. Das Beispiel ordnet Zugriffe innerhalb eines Tiles, garantiert aber keine Beschleunigung. Messen Sie für die Zielmatrixgrößen und GPU.
 
 ```cpp
 // Optimierter Matrixtranspositionskernel mit Shared Memory
@@ -265,7 +265,7 @@ Lassen sich Warp-Zugriffe nicht bündeln, können mehr Speichertransaktionen nö
 
 ### 5.2 CUDA C++ Codebeispiel: Matrixtranspositionsoptimierung und Shared Memory
 
-Dies ist ein Beispiel für einen Transpose-Kernel mit Shared Memory. Es setzt `TILE_DIM=32`, `BLOCK_ROWS=8` und Blockdimensionen `(32,8)` voraus; der Host-Startcode ist ausgelassen. Die tatsächliche Leistung hängt von Matrixgröße und GPU ab und sollte auf dem Zielsystem gemessen werden.
+Dies ist ein Beispiel für einen Transpose-Kernel mit Shared Memory. Es setzt `TILE_DIM=32`, `BLOCK_ROWS=8`, Blockdimensionen `(32,8)` und Griddimensionen `(ceil(width/TILE_DIM), ceil(height/TILE_DIM))` voraus; der Host-Startcode ist ausgelassen. Das Beispiel ordnet Zugriffe innerhalb eines Tiles, garantiert aber keine Beschleunigung. Messen Sie für die Zielmatrixgrößen und GPU.
 
 ```cpp
 // Optimierter Matrixtranspositionskernel mit Shared Memory

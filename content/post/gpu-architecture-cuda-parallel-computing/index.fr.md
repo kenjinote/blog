@@ -103,7 +103,7 @@ Lorsque les accès d’un warp ne peuvent pas être regroupés, davantage de tra
 
 ### 5.2 Exemple de code CUDA C++ : Optimisation de la transposition de matrice et mémoire partagée
 
-Voici un exemple de kernel de transposition utilisant la mémoire partagée. Il suppose `TILE_DIM=32`, `BLOCK_ROWS=8` et un bloc de dimensions `(32,8)` ; le code de lancement côté hôte est omis. Les performances réelles dépendent de la taille de la matrice et du GPU et doivent être mesurées sur le système cible.
+Voici un exemple de kernel de transposition avec mémoire partagée. Il suppose `TILE_DIM=32`, `BLOCK_ROWS=8`, des dimensions de bloc `(32,8)` et une grille de dimensions `(ceil(width/TILE_DIM), ceil(height/TILE_DIM))` ; le code de lancement côté hôte est omis. Il illustre l’organisation des accès dans une tuile, sans garantir d’accélération. Mesurez-le pour les tailles de matrice et le GPU visés.
 
 ```cpp
 // Kernel de transposition de matrice optimisé utilisant la mémoire partagée
@@ -265,7 +265,7 @@ Lorsque les accès d’un warp ne peuvent pas être regroupés, davantage de tra
 
 ### 5.2 Exemple de code CUDA C++ : Optimisation de la transposition de matrice et mémoire partagée
 
-Voici un exemple de kernel de transposition utilisant la mémoire partagée. Il suppose `TILE_DIM=32`, `BLOCK_ROWS=8` et un bloc de dimensions `(32,8)` ; le code de lancement côté hôte est omis. Les performances réelles dépendent de la taille de la matrice et du GPU et doivent être mesurées sur le système cible.
+Voici un exemple de kernel de transposition avec mémoire partagée. Il suppose `TILE_DIM=32`, `BLOCK_ROWS=8`, des dimensions de bloc `(32,8)` et une grille de dimensions `(ceil(width/TILE_DIM), ceil(height/TILE_DIM))` ; le code de lancement côté hôte est omis. Il illustre l’organisation des accès dans une tuile, sans garantir d’accélération. Mesurez-le pour les tailles de matrice et le GPU visés.
 
 ```cpp
 // Kernel de transposition de matrice optimisé utilisant la mémoire partagée

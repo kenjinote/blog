@@ -103,7 +103,7 @@ When warp accesses cannot be coalesced, more memory transactions may be needed a
 
 ### 5.2 CUDA C++ Code Example: Matrix Transpose Optimization and Shared Memory
 
-This is an example transpose kernel using shared memory. It assumes `TILE_DIM=32`, `BLOCK_ROWS=8`, and block dimensions `(32,8)`; host launch code is omitted. Effective performance depends on matrix size and GPU, so measure it on the target system.
+This is an example transpose kernel using shared memory. It assumes `TILE_DIM=32`, `BLOCK_ROWS=8`, block dimensions `(32,8)`, and grid dimensions `(ceil(width/TILE_DIM), ceil(height/TILE_DIM))`; host launch code is omitted. It illustrates arranging accesses within a tile but does not guarantee a speedup. Measure it for the target matrix sizes and GPU.
 
 ```cpp
 // Optimized matrix transpose kernel using shared memory
@@ -264,7 +264,7 @@ When warp accesses cannot be coalesced, more memory transactions may be needed a
 
 ### 5.2 CUDA C++ Code Example: Matrix Transpose Optimization and Shared Memory
 
-This is an example transpose kernel using shared memory. It assumes `TILE_DIM=32`, `BLOCK_ROWS=8`, and block dimensions `(32,8)`; host launch code is omitted. Effective performance depends on matrix size and GPU, so measure it on the target system.
+This is an example transpose kernel using shared memory. It assumes `TILE_DIM=32`, `BLOCK_ROWS=8`, block dimensions `(32,8)`, and grid dimensions `(ceil(width/TILE_DIM), ceil(height/TILE_DIM))`; host launch code is omitted. It illustrates arranging accesses within a tile but does not guarantee a speedup. Measure it for the target matrix sizes and GPU.
 
 ```cpp
 // Optimized matrix transpose kernel using shared memory
