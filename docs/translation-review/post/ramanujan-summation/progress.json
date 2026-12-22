@@ -1,0 +1,110 @@
+{
+  "version": 1,
+  "article": "post/ramanujan-summation",
+  "updatedAt": "2026-12-22",
+  "reviewer": "Codex (AI)",
+  "status": "all_existing_translations_reviewed_pending_site_checks",
+  "source": {
+    "file": "post/ramanujan-summation/index.md",
+    "hash": "6ba46e3a3158e8b89170afb8eedea9870155762a250b1aa31e6ce7b005fa46ac"
+  },
+  "fullReview_en": {
+    "translation": "post/ramanujan-summation/index.en.md",
+    "translationHash": "629427cd27210efbbc28afaf57ab9299eaaaf6e5f2d452f6e3d2653747f378f4",
+    "evidence": "docs/translation-review/post/ramanujan-summation/review.en.json",
+    "scope": "Complete English article: metadata, all prose and headings, displayed and inline mathematics, one Mermaid diagram, and all eight links."
+  },
+  "fullReview_ar": {
+    "translation": "post/ramanujan-summation/index.ar.md",
+    "translationHash": "a62f8fd9b3ca24221d51237148322517a257d303c6cede2486f5aba3381681b2",
+    "evidence": "docs/translation-review/post/ramanujan-summation/review.ar.json",
+    "scope": "Complete Arabic article: metadata, all prose and headings, displayed and inline mathematics, one Mermaid diagram, and all eight links."
+  },
+  "fullReview_de": {
+    "translation": "post/ramanujan-summation/index.de.md",
+    "translationHash": "347f1ed0af31ac87fc88c5bae3ea68531abbd632bab8bbd1194af068648aacb8",
+    "evidence": "docs/translation-review/post/ramanujan-summation/review.de.json",
+    "scope": "Complete German article: metadata, all prose and headings, displayed and inline mathematics, one Mermaid diagram, and all eight links."
+  },
+  "fullReview_es": {
+    "translation": "post/ramanujan-summation/index.es.md",
+    "translationHash": "b7ae7967d26ace88bc11f8969358a50b1e9d680db202031b10848c9c85663553",
+    "evidence": "docs/translation-review/post/ramanujan-summation/review.es.json",
+    "scope": "Complete Spanish article: metadata, all prose and headings, displayed and inline mathematics, one Mermaid diagram, and all eight links."
+  },
+  "fullReview_fr": {
+    "translation": "post/ramanujan-summation/index.fr.md",
+    "translationHash": "a15dcf2fbd549cd9da25e115f84cfa5b5dbfc9caab69a0cca4647f4c9f8e5a6f",
+    "evidence": "docs/translation-review/post/ramanujan-summation/review.fr.json",
+    "scope": "Complete French article: metadata, all prose and headings, displayed and inline mathematics, one Mermaid diagram, and all eight links."
+  },
+  "fullReview_hi": {
+    "translation": "post/ramanujan-summation/index.hi.md",
+    "translationHash": "aee81fcaf77bfde27a8f89cdd7eb54049b460bb21cb88a7963706e9f3add8b22",
+    "evidence": "docs/translation-review/post/ramanujan-summation/review.hi.json",
+    "scope": "Complete Hindi article: metadata, all prose and headings, displayed and inline mathematics, one Mermaid diagram, and all eight links."
+  },
+  "fullReview_id": {
+    "translation": "post/ramanujan-summation/index.id.md",
+    "translationHash": "db08d76e26eb99a0dc72de26844b658f2918b10822475d303a78e5ad78f9c0b2",
+    "evidence": "docs/translation-review/post/ramanujan-summation/review.id.json",
+    "scope": "Complete Indonesian article: metadata, all prose and headings, displayed and inline mathematics, one Mermaid diagram, and all eight links."
+  },
+  "fullReview_ko": {
+    "translation": "post/ramanujan-summation/index.ko.md",
+    "translationHash": "60746fb8d4336a424b0f9734b9ecb9af4f682332d60b0e67abdec619d5668801",
+    "evidence": "docs/translation-review/post/ramanujan-summation/review.ko.json",
+    "scope": "Complete Korean article: metadata, all prose and headings, displayed and inline mathematics, one Mermaid diagram, and all eight links."
+  },
+  "fullReview_pt": {
+    "translation": "post/ramanujan-summation/index.pt.md",
+    "translationHash": "4e8e5f3161fe31c58285ae19312ce2534eaf1b2ef69e20b637efbbd422583ddb",
+    "evidence": "docs/translation-review/post/ramanujan-summation/review.pt.json",
+    "scope": "Complete Portuguese article: metadata, all prose and headings, displayed and inline mathematics, one Mermaid diagram, and all eight links."
+  },
+  "fullReview_ru": {
+    "translation": "post/ramanujan-summation/index.ru.md",
+    "translationHash": "9cb3b4858436bb2294bfc11f431319b5dd45564cd5ddb689bbd95c4cceef2a08",
+    "evidence": "docs/translation-review/post/ramanujan-summation/review.ru.json",
+    "scope": "Complete Russian article: metadata, all prose and headings, displayed and inline mathematics, one Mermaid diagram, and all eight links."
+  },
+  "fullReview_zh-cn": {
+    "translation": "post/ramanujan-summation/index.zh-cn.md",
+    "translationHash": "2b3fca0a834ef0998dc002be7f51548f2af576c8a399d34acbda7abfea5988eb",
+    "evidence": "docs/translation-review/post/ramanujan-summation/review.zh-cn.json",
+    "scope": "Complete Simplified Chinese article: metadata, all prose and headings, displayed and inline mathematics, one Mermaid diagram, and all eight links."
+  },
+  "fullReview_zh-tw": {
+    "translation": "post/ramanujan-summation/index.zh-tw.md",
+    "translationHash": "4f06b174ae469dc2f185bb59920d445b39f3e0d3eaad7102e5975c73503a1fa1",
+    "evidence": "docs/translation-review/post/ramanujan-summation/review.zh-tw.json",
+    "scope": "Complete Traditional Chinese article: metadata, all prose and headings, displayed and inline mathematics, one Mermaid diagram, and all eight links."
+  },
+  "translationInventory": {
+    "existingLocales": [
+      "en",
+      "ar",
+      "de",
+      "es",
+      "fr",
+      "hi",
+      "id",
+      "ko",
+      "pt",
+      "ru",
+      "zh-cn",
+      "zh-tw"
+    ],
+    "missingLocales": [
+      "th"
+    ],
+    "checkedAgainstBundle": "content/post/ramanujan-summation"
+  },
+  "remaining": [
+    "Run full-site integration, rendered-page, accessibility, and deployed-page checks after all existing translations are reviewed.",
+    "Obtain native-language review where available."
+  ],
+  "qualityCorrections": [
+    "Traditional Chinese Abel-sum equation in Section 2 duplicated and malformed; corrected and rechecked against the Japanese source."
+  ]
+}

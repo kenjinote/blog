@@ -96941,6 +96941,126 @@
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/physics-led-mechanism/review.json",
       "evidenceHash": "70c362366ceef8035e5315aa4d33248afa80702888537181300b4fed871fa979"
+    },
+    "post/ramanujan-summation/index.ar.md": {
+      "source": "post/ramanujan-summation/index.md",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "6ba46e3a3158e8b89170afb8eedea9870155762a250b1aa31e6ce7b005fa46ac",
+      "translationHash": "a62f8fd9b3ca24221d51237148322517a257d303c6cede2486f5aba3381681b2",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/ramanujan-summation/review.ar.json",
+      "evidenceHash": "07c05f7deeefe175269ca983f1da7f04b6331320d5fe3512e531e030f7dbfc68"
+    },
+    "post/ramanujan-summation/index.de.md": {
+      "source": "post/ramanujan-summation/index.md",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "6ba46e3a3158e8b89170afb8eedea9870155762a250b1aa31e6ce7b005fa46ac",
+      "translationHash": "347f1ed0af31ac87fc88c5bae3ea68531abbd632bab8bbd1194af068648aacb8",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/ramanujan-summation/review.de.json",
+      "evidenceHash": "cd29e3268500ae7c47bf02a048f7ddd070b69a78b6da04701b278f14b9b39190"
+    },
+    "post/ramanujan-summation/index.en.md": {
+      "source": "post/ramanujan-summation/index.md",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "6ba46e3a3158e8b89170afb8eedea9870155762a250b1aa31e6ce7b005fa46ac",
+      "translationHash": "629427cd27210efbbc28afaf57ab9299eaaaf6e5f2d452f6e3d2653747f378f4",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/ramanujan-summation/review.en.json",
+      "evidenceHash": "a43a6bb75fce8ab0516be250ffcd5e961d199d42b45e5a75ff0ef779ce223662"
+    },
+    "post/ramanujan-summation/index.es.md": {
+      "source": "post/ramanujan-summation/index.md",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "6ba46e3a3158e8b89170afb8eedea9870155762a250b1aa31e6ce7b005fa46ac",
+      "translationHash": "b7ae7967d26ace88bc11f8969358a50b1e9d680db202031b10848c9c85663553",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/ramanujan-summation/review.es.json",
+      "evidenceHash": "4f4a7b9eab3fed578aee9c197ef2d7374bf53afa6b4af5ef1c0dac024359dbc5"
+    },
+    "post/ramanujan-summation/index.fr.md": {
+      "source": "post/ramanujan-summation/index.md",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "6ba46e3a3158e8b89170afb8eedea9870155762a250b1aa31e6ce7b005fa46ac",
+      "translationHash": "a15dcf2fbd549cd9da25e115f84cfa5b5dbfc9caab69a0cca4647f4c9f8e5a6f",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/ramanujan-summation/review.fr.json",
+      "evidenceHash": "8e54ca6c9021b02bcf44a8f6c3bcaa966e1f24f425c5d2bb28cd897f2d484614"
+    },
+    "post/ramanujan-summation/index.hi.md": {
+      "source": "post/ramanujan-summation/index.md",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "6ba46e3a3158e8b89170afb8eedea9870155762a250b1aa31e6ce7b005fa46ac",
+      "translationHash": "aee81fcaf77bfde27a8f89cdd7eb54049b460bb21cb88a7963706e9f3add8b22",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/ramanujan-summation/review.hi.json",
+      "evidenceHash": "4a31f090a1d2ddcd8596cd66e5ba67afdac26c66a328f422fdeeff67192b708d"
+    },
+    "post/ramanujan-summation/index.id.md": {
+      "source": "post/ramanujan-summation/index.md",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "6ba46e3a3158e8b89170afb8eedea9870155762a250b1aa31e6ce7b005fa46ac",
+      "translationHash": "db08d76e26eb99a0dc72de26844b658f2918b10822475d303a78e5ad78f9c0b2",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/ramanujan-summation/review.id.json",
+      "evidenceHash": "caec33e4cb3b05aeab324def515192169619081a6634fc6cbafb2cfde21190a4"
+    },
+    "post/ramanujan-summation/index.ko.md": {
+      "source": "post/ramanujan-summation/index.md",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "6ba46e3a3158e8b89170afb8eedea9870155762a250b1aa31e6ce7b005fa46ac",
+      "translationHash": "60746fb8d4336a424b0f9734b9ecb9af4f682332d60b0e67abdec619d5668801",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/ramanujan-summation/review.ko.json",
+      "evidenceHash": "b1a0a70720db50ce8fe95bb38e188b12f420f6694e3cbdeb06784eb9ee1dd19d"
+    },
+    "post/ramanujan-summation/index.pt.md": {
+      "source": "post/ramanujan-summation/index.md",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "6ba46e3a3158e8b89170afb8eedea9870155762a250b1aa31e6ce7b005fa46ac",
+      "translationHash": "4e8e5f3161fe31c58285ae19312ce2534eaf1b2ef69e20b637efbbd422583ddb",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/ramanujan-summation/review.pt.json",
+      "evidenceHash": "ded6b97a0b665b7959591b3bd47fcec6154dfd131a98187a494cfc94453032dc"
+    },
+    "post/ramanujan-summation/index.ru.md": {
+      "source": "post/ramanujan-summation/index.md",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "6ba46e3a3158e8b89170afb8eedea9870155762a250b1aa31e6ce7b005fa46ac",
+      "translationHash": "9cb3b4858436bb2294bfc11f431319b5dd45564cd5ddb689bbd95c4cceef2a08",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/ramanujan-summation/review.ru.json",
+      "evidenceHash": "330fc096434f69ba35c88f116771186441cc07aa68ac897f75d6ddad78d3f394"
+    },
+    "post/ramanujan-summation/index.zh-cn.md": {
+      "source": "post/ramanujan-summation/index.md",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "6ba46e3a3158e8b89170afb8eedea9870155762a250b1aa31e6ce7b005fa46ac",
+      "translationHash": "2b3fca0a834ef0998dc002be7f51548f2af576c8a399d34acbda7abfea5988eb",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/ramanujan-summation/review.zh-cn.json",
+      "evidenceHash": "f93b9083e15bb71487a58bf0e9e4f8ab8371ba6dfd3b45939838972d205f80bd"
+    },
+    "post/ramanujan-summation/index.zh-tw.md": {
+      "source": "post/ramanujan-summation/index.md",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "6ba46e3a3158e8b89170afb8eedea9870155762a250b1aa31e6ce7b005fa46ac",
+      "translationHash": "4f06b174ae469dc2f185bb59920d445b39f3e0d3eaad7102e5975c73503a1fa1",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/ramanujan-summation/review.zh-tw.json",
+      "evidenceHash": "3fef7173c218edac8ca04623c357ec43758d94be0bbcc74327c861d64dd5a1dd"
     }
   },
   "updatedAt": "2026-12-22"

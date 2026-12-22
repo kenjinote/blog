@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/ramanujan-summation/index.en.md": {
+      "source": "post/ramanujan-summation/index.md",
+      "sourceHash": "6ba46e3a3158e8b89170afb8eedea9870155762a250b1aa31e6ce7b005fa46ac",
+      "translationHash": "629427cd27210efbbc28afaf57ab9299eaaaf6e5f2d452f6e3d2653747f378f4",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete English edition against the revised Japanese source, including front matter, all five sections, conclusion, and diagrams. Corrected the distinction between ordinary sums and regularized values; removed invalid regrouping arguments; distinguished Ramanujan summation from zeta regularization; and corrected the Casimir-effect and bosonic-string explanations."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked terminology for divergent series, partial sums, Abel summation, analytic continuation, zeta regularization, Bernoulli numbers, zero-point energy, Casimir force, bosonic strings, intercept, and critical dimension."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the displayed equations and inline formula claims with the Japanese source. Checked the Abel sums 1/2 and 1/4, ζ(-1)=-B2/2=-1/12, the ideal-plate Casimir energy and pressure, and the light-cone bosonic-string intercept a=(D-2)/24 leading to D=26 when a=1."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Checked the Mermaid summary diagram against the article; it labels the ordinary sum as divergent, identifies regularization explicitly, and no longer implies that the Casimir measurement directly verifies replacing the integer series by -1/12. No executable code is present."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all eight English article links with the source: localized internal links and citations for Ramanujan summation, the zeta-function/Casimir discussion, Casimir's 1948 paper, and bosonic string theory."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the English edition against the revised Japanese source. Corrected misleading mathematics and physics, checked displayed equations and the Mermaid diagram, and aligned article links and citations.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "This is a translation-fidelity and focused technical review, not an exhaustive independent fact-check of every claim in both editions.",
+        "No rendered-browser, accessibility, full-site build, or deployed-page review was performed."
+      ],
+      "sources": [
+        {
+          "title": "Bietenholz, From Ramanujan to renormalization",
+          "url": "https://arxiv.org/abs/2102.09371",
+          "note": "Background on Ramanujan summation and its relation to regularization."
+        },
+        {
+          "title": "Bietenholz, Ramanujan summation and the Casimir effect",
+          "url": "https://arxiv.org/abs/2201.00076",
+          "note": "Discusses regularized values and the Casimir-effect connection."
+        },
+        {
+          "title": "Casimir, On the attraction between two perfectly conducting plates (1948)",
+          "url": "https://web.mit.edu/kardar/www/research/seminars/Casimir/Casimir1948.pdf",
+          "note": "Original derivation treats the divergent zero-point sums through their finite difference."
+        },
+        {
+          "title": "Krishnan, An Invitation to String Theory",
+          "url": "https://arxiv.org/abs/hep-th/0603102",
+          "note": "Reference for the bosonic-string critical dimension and distinction from superstring theory."
+        }
+      ]
+    }
+  }
+}
