@@ -152,7 +152,7 @@ __global__ void transposeSharedOptimized(float *odata, const float *idata, int w
 
 ### 5.3 缓存层次与特殊内存
 - **L1/L2缓存策略**：PTX缓存操作符是提示，其效果取决于具体指令。`.cg`绕过L1并在全局层级（L2及以下）缓存，`.cs`表示流式访问或优先驱逐处理。这不意味着只访问一次的数据通常会绕过L2。参见NVIDIA的[PTX ISA缓存操作符](https://docs.nvidia.com/cuda/parallel-thread-execution/#cache-operators)。
-- **纹理内存 / 常量内存**: 专用于图像处理的纹理内存，利用专用缓存来处理具有2D空间局部性的访问。常量内存对于所有线程读取相同常量的广播访问具有极高的效率。
+- **纹理/表面内存与常量内存**：纹理和表面读取使用针对二维空间局部性优化的纹理缓存。缓存命中可降低 DRAM 带宽需求，但不一定缩短读取延迟。Warp 中的线程读取同一地址时，常量内存可以高效服务；对不同地址的请求会拆分，可能降低吞吐量。参见 [NVIDIA CUDA 编程指南](https://docs.nvidia.com/cuda/cuda-programming-guide/)。
 
 ## 第6章：深度学习时代下GPU的未来
 
@@ -314,7 +314,7 @@ __global__ void transposeSharedOptimized(float *odata, const float *idata, int w
 
 ### 5.3 缓存层次与特殊内存
 - **L1/L2缓存策略**：PTX缓存操作符是提示，其效果取决于具体指令。`.cg`绕过L1并在全局层级（L2及以下）缓存，`.cs`表示流式访问或优先驱逐处理。这不意味着只访问一次的数据通常会绕过L2。参见NVIDIA的[PTX ISA缓存操作符](https://docs.nvidia.com/cuda/parallel-thread-execution/#cache-operators)。
-- **纹理内存 / 常量内存**: 专用于图像处理的纹理内存，利用专用缓存来处理具有2D空间局部性的访问。常量内存对于所有线程读取相同常量的广播访问具有极高的效率。
+- **纹理/表面内存与常量内存**：纹理和表面读取使用针对二维空间局部性优化的纹理缓存。缓存命中可降低 DRAM 带宽需求，但不一定缩短读取延迟。Warp 中的线程读取同一地址时，常量内存可以高效服务；对不同地址的请求会拆分，可能降低吞吐量。参见 [NVIDIA CUDA 编程指南](https://docs.nvidia.com/cuda/cuda-programming-guide/)。
 
 ## 补充第6章的说明：深度学习时代下图形运算处理器的未来
 

@@ -152,7 +152,7 @@ __global__ void transposeSharedOptimized(float *odata, const float *idata, int w
 
 ### 5.3 快取階層與特殊記憶體
 - **L1/L2快取策略**：PTX快取運算子是提示，其效果取決於具體指令。`.cg`會繞過L1並在全域層級（L2及以下）快取；`.cs`表示串流存取或優先逐出處理。這不代表只存取一次的資料通常會繞過L2。參見NVIDIA的[PTX ISA快取運算子](https://docs.nvidia.com/cuda/parallel-thread-execution/#cache-operators)。
-- **紋理記憶體（Texture Memory） / 常數記憶體（Constant Memory）**：專門用於影像處理的紋理記憶體，會針對具有2D空間局部性的存取活用專用快取。常數記憶體則對於所有執行緒讀取相同常數的廣播存取，能展現極高的效率。
+- **紋理／表面記憶體與常數記憶體**：紋理與表面讀取會使用針對二維空間區域性最佳化的紋理快取。快取命中可降低 DRAM 頻寬需求，但不一定縮短讀取延遲。Warp 中的執行緒讀取相同位址時，常數記憶體可有效處理；對不同位址的要求會拆分，可能降低吞吐量。參閱 [NVIDIA CUDA 程式設計指南](https://docs.nvidia.com/cuda/cuda-programming-guide/)。
 
 ## 第6章：深度學習時代的GPU未來
 
@@ -314,7 +314,7 @@ __global__ void transposeSharedOptimized(float *odata, const float *idata, int w
 
 ### 5.3 快取階層與特殊記憶體
 - **L1/L2快取策略**：PTX快取運算子是提示，其效果取決於具體指令。`.cg`會繞過L1並在全域層級（L2及以下）快取；`.cs`表示串流存取或優先逐出處理。這不代表只存取一次的資料通常會繞過L2。參見NVIDIA的[PTX ISA快取運算子](https://docs.nvidia.com/cuda/parallel-thread-execution/#cache-operators)。
-- **紋理記憶體 / 常數記憶體**：專門用於影像處理的紋理記憶體，會針對具有2D空間局部性的存取活用專用快取。常數記憶體則對於所有執行緒讀取相同常數的廣播存取，能展現極高的效率。
+- **紋理／表面記憶體與常數記憶體**：紋理與表面讀取會使用針對二維空間區域性最佳化的紋理快取。快取命中可降低 DRAM 頻寬需求，但不一定縮短讀取延遲。Warp 中的執行緒讀取相同位址時，常數記憶體可有效處理；對不同位址的要求會拆分，可能降低吞吐量。參閱 [NVIDIA CUDA 程式設計指南](https://docs.nvidia.com/cuda/cuda-programming-guide/)。
 
 ## 追補第6章的補充：深度學習時代中的圖形運算處理器未來
 

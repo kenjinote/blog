@@ -152,7 +152,7 @@ __global__ void transposeSharedOptimized(float *odata, const float *idata, int w
 
 ### 5.3 कैश पदानुक्रम और विशेष मेमोरी
 - **L1/L2 कैश नीति**: PTX कैश ऑपरेटर संकेत हैं और उनका प्रभाव निर्देश पर निर्भर करता है। `.cg` L1 को बायपास करके वैश्विक स्तर (L2 और उससे नीचे) पर कैश करता है, जबकि `.cs` स्ट्रीमिंग या प्राथमिक निष्कासन का संकेत देता है। इससे यह सामान्य नियम नहीं बनता कि एक बार उपयोग किया गया डेटा L2 को बायपास करेगा। NVIDIA के [PTX ISA कैश ऑपरेटर](https://docs.nvidia.com/cuda/parallel-thread-execution/#cache-operators) देखें।
-- **टेक्सचर मेमोरी / कॉन्स्टेंट मेमोरी**: छवि प्रसंस्करण में विशेष टेक्सचर मेमोरी 2D स्थानिक स्थानीयता वाले एक्सेस के लिए एक समर्पित कैश का उपयोग करती है। कॉन्स्टेंट मेमोरी ब्रॉडकास्ट एक्सेस के लिए अत्यधिक कुशल है जहां सभी थ्रेड एक ही स्थिरांक पढ़ते हैं।
+- **Texture/Surface Memory और Constant Memory**: Texture और surface reads, 2D spatial locality के लिए optimized texture cache का उपयोग करते हैं। Cache hit से DRAM bandwidth की मांग घटती है, लेकिन fetch latency आवश्यक रूप से कम नहीं होती। Constant memory warp को तब कुशलता से सेवा दे सकती है जब उसके threads एक ही address पढ़ें; अलग-अलग addresses की requests विभाजित होती हैं और throughput घटा सकती हैं। [NVIDIA CUDA Programming Guide](https://docs.nvidia.com/cuda/cuda-programming-guide/) देखें।
 
 ## अध्याय 6: डीप लर्निंग युग में GPU का भविष्य
 
@@ -314,7 +314,7 @@ __global__ void transposeSharedOptimized(float *odata, const float *idata, int w
 
 ### 5.3 कैश पदानुक्रम और विशेष मेमोरी
 - **L1/L2 कैश नीति**: PTX कैश ऑपरेटर संकेत हैं और उनका प्रभाव निर्देश पर निर्भर करता है। `.cg` L1 को बायपास करके वैश्विक स्तर (L2 और उससे नीचे) पर कैश करता है, जबकि `.cs` स्ट्रीमिंग या प्राथमिक निष्कासन का संकेत देता है। इससे यह सामान्य नियम नहीं बनता कि एक बार उपयोग किया गया डेटा L2 को बायपास करेगा। NVIDIA के [PTX ISA कैश ऑपरेटर](https://docs.nvidia.com/cuda/parallel-thread-execution/#cache-operators) देखें।
-- **टेक्सचर मेमोरी / कॉन्स्टेंट मेमोरी**: छवि प्रसंस्करण में विशेष टेक्सचर मेमोरी 2D स्थानिक स्थानीयता वाले एक्सेस के लिए एक समर्पित कैश का उपयोग करती है। कॉन्स्टेंट मेमोरी ब्रॉडकास्ट एक्सेस के लिए अत्यधिक कुशल है जहां सभी थ्रेड एक ही स्थिरांक पढ़ते हैं।
+- **Texture/Surface Memory और Constant Memory**: Texture और surface reads, 2D spatial locality के लिए optimized texture cache का उपयोग करते हैं। Cache hit से DRAM bandwidth की मांग घटती है, लेकिन fetch latency आवश्यक रूप से कम नहीं होती। Constant memory warp को तब कुशलता से सेवा दे सकती है जब उसके threads एक ही address पढ़ें; अलग-अलग addresses की requests विभाजित होती हैं और throughput घटा सकती हैं। [NVIDIA CUDA Programming Guide](https://docs.nvidia.com/cuda/cuda-programming-guide/) देखें।
 
 ## पूरक अध्याय 6 का परिशिष्ट: डीप लर्निंग युग में ग्राफिक्स कंप्यूटिंग प्रोसेसर का भविष्य
 

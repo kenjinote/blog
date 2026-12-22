@@ -152,7 +152,7 @@ Los 3 puntos clave de este código son:
 
 ### 5.3 Jerarquía de cachés y memorias especiales
 - **Política de caché L1/L2**: Los operadores de caché de PTX son indicaciones cuyo efecto depende de la instrucción. `.cg` omite L1 y almacena en caché en el nivel global (L2 e inferiores), mientras que `.cs` indica tratamiento de streaming o expulsión preferente. No implican que los datos usados una sola vez omitan L2. Véanse los [operadores de caché de PTX ISA de NVIDIA](https://docs.nvidia.com/cuda/parallel-thread-execution/#cache-operators).
-- **Memoria de texturas / Memoria constante**: La memoria de texturas, especializada en el procesamiento de imágenes, aprovecha un caché dedicado para accesos que tienen localidad espacial en 2D. La memoria constante cuenta con una eficiencia extremadamente alta para accesos de transmisión (broadcast) donde todos los hilos leen la misma constante.
+- **Memoria de textura/superficie y memoria constante**: Las lecturas de textura y superficie usan la caché de textura, optimizada para la localidad espacial 2D. Un acierto de caché reduce la demanda de ancho de banda de DRAM, pero no necesariamente la latencia de lectura. La memoria constante puede atender eficientemente a un warp cuando sus hilos leen la misma dirección; las solicitudes a direcciones distintas se dividen y pueden reducir el rendimiento. Consulte la [guía de programación CUDA de NVIDIA](https://docs.nvidia.com/cuda/cuda-programming-guide/).
 
 ## Capítulo 6: El futuro de la GPU en la era del aprendizaje profundo
 
@@ -314,7 +314,7 @@ Los 3 puntos clave de este código son:
 
 ### 5.3 Jerarquía de cachés y memorias especiales
 - **Política de caché L1/L2**: Los operadores de caché de PTX son indicaciones cuyo efecto depende de la instrucción. `.cg` omite L1 y almacena en caché en el nivel global (L2 e inferiores), mientras que `.cs` indica tratamiento de streaming o expulsión preferente. No implican que los datos usados una sola vez omitan L2. Véanse los [operadores de caché de PTX ISA de NVIDIA](https://docs.nvidia.com/cuda/parallel-thread-execution/#cache-operators).
-- **Memoria de texturas / Memoria constante**: La memoria de texturas, especializada en el procesamiento de imágenes, aprovecha un caché dedicado para accesos que tienen localidad espacial en 2D. La memoria constante cuenta con una eficiencia extremadamente alta para accesos de transmisión (broadcast) donde todos los hilos leen la misma constante.
+- **Memoria de textura/superficie y memoria constante**: Las lecturas de textura y superficie usan la caché de textura, optimizada para la localidad espacial 2D. Un acierto de caché reduce la demanda de ancho de banda de DRAM, pero no necesariamente la latencia de lectura. La memoria constante puede atender eficientemente a un warp cuando sus hilos leen la misma dirección; las solicitudes a direcciones distintas se dividen y pueden reducir el rendimiento. Consulte la [guía de programación CUDA de NVIDIA](https://docs.nvidia.com/cuda/cuda-programming-guide/).
 
 ## Suplemento al Capítulo 6: El futuro de los procesadores de cálculo gráfico en la era del aprendizaje profundo
 

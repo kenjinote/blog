@@ -152,7 +152,7 @@ There are three key points in this code:
 
 ### 5.3 Cache Hierarchy and Special Memory
 - **L1/L2 Cache Policies**: PTX cache operators are hints whose behavior depends on the instruction. For example, `.cg` bypasses L1 and caches at the global level (L2 and below), while `.cs` indicates streaming or evict-first treatment. They do not establish a general rule that data accessed once bypasses L2. See NVIDIA’s [PTX ISA cache operators](https://docs.nvidia.com/cuda/parallel-thread-execution/#cache-operators).
-- **Texture Memory / Constant Memory**: Texture memory, specialized for image processing, utilizes dedicated caches for accesses with 2D spatial locality. Constant memory boasts extremely high efficiency for broadcast accesses where all threads read the same constant.
+- **Texture/Surface Memory and Constant Memory**: Texture and surface reads use the texture cache, which is optimized for 2D spatial locality. A cache hit reduces DRAM bandwidth demand but does not necessarily reduce fetch latency. Constant memory can serve a warp efficiently when its threads read the same address; requests to different addresses are split and can reduce throughput. See the [NVIDIA CUDA Programming Guide](https://docs.nvidia.com/cuda/cuda-programming-guide/).
 
 ## Chapter 6: The Future of GPUs in the Deep Learning Era
 
@@ -313,7 +313,7 @@ There are three key points in this code:
 
 ### 5.3 Cache Hierarchy and Special Memory
 - **L1/L2 Cache Policies**: PTX cache operators are hints whose behavior depends on the instruction. For example, `.cg` bypasses L1 and caches at the global level (L2 and below), while `.cs` indicates streaming or evict-first treatment. They do not establish a general rule that data accessed once bypasses L2. See NVIDIA’s [PTX ISA cache operators](https://docs.nvidia.com/cuda/parallel-thread-execution/#cache-operators).
-- **Texture Memory / Constant Memory**: Texture memory, specialized for image processing, utilizes dedicated caches for accesses with 2D spatial locality. Constant memory boasts extremely high efficiency for broadcast accesses where all threads read the same constant.
+- **Texture/Surface Memory and Constant Memory**: Texture and surface reads use the texture cache, which is optimized for 2D spatial locality. A cache hit reduces DRAM bandwidth demand but does not necessarily reduce fetch latency. Constant memory can serve a warp efficiently when its threads read the same address; requests to different addresses are split and can reduce throughput. See the [NVIDIA CUDA Programming Guide](https://docs.nvidia.com/cuda/cuda-programming-guide/).
 
 ## Supplement Chapter 6: The Future of Graphics Processing Units in the Deep Learning Era
 

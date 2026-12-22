@@ -152,7 +152,7 @@ Ada 3 poin penting dalam kode ini:
 
 ### 5.3 Hierarki Cache dan Memori Khusus
 - **Kebijakan Cache L1/L2**: Operator cache PTX adalah petunjuk yang efeknya bergantung pada instruksi. `.cg` melewati L1 dan melakukan cache pada tingkat global (L2 dan di bawahnya), sedangkan `.cs` menandakan perlakuan streaming atau evict-first. Ini tidak berarti bahwa data yang dipakai sekali selalu melewati L2. Lihat [operator cache PTX ISA NVIDIA](https://docs.nvidia.com/cuda/parallel-thread-execution/#cache-operators).
-- **Memori Tekstur / Memori Konstanta**: Memori tekstur yang dikhususkan untuk pemrosesan gambar memanfaatkan cache khusus untuk akses yang memiliki lokalitas spasial 2D. Memori konstanta memiliki efisiensi yang sangat tinggi untuk akses broadcast di mana semua utas membaca konstanta yang sama.
+- **Memori Tekstur/Permukaan dan Memori Konstanta**: Pembacaan tekstur dan permukaan menggunakan cache tekstur yang dioptimalkan untuk lokalitas spasial 2D. Cache hit mengurangi kebutuhan bandwidth DRAM, tetapi tidak selalu mengurangi latensi pengambilan. Memori konstanta dapat melayani warp secara efisien ketika thread-threadnya membaca alamat yang sama; permintaan ke alamat berbeda akan dipecah dan dapat menurunkan throughput. Lihat [NVIDIA CUDA Programming Guide](https://docs.nvidia.com/cuda/cuda-programming-guide/).
 
 ## Bab 6: Masa Depan GPU di Era Deep Learning
 
@@ -314,7 +314,7 @@ Ada 3 poin penting dalam kode ini:
 
 ### 5.3 Hierarki Cache dan Memori Khusus
 - **Kebijakan Cache L1/L2**: Operator cache PTX adalah petunjuk yang efeknya bergantung pada instruksi. `.cg` melewati L1 dan melakukan cache pada tingkat global (L2 dan di bawahnya), sedangkan `.cs` menandakan perlakuan streaming atau evict-first. Ini tidak berarti bahwa data yang dipakai sekali selalu melewati L2. Lihat [operator cache PTX ISA NVIDIA](https://docs.nvidia.com/cuda/parallel-thread-execution/#cache-operators).
-- **Memori Tekstur / Memori Konstanta**: Memori tekstur yang dikhususkan untuk pemrosesan gambar memanfaatkan cache khusus untuk akses yang memiliki lokalitas spasial 2D. Memori konstanta memiliki efisiensi yang sangat tinggi untuk akses broadcast di mana semua utas membaca konstanta yang sama.
+- **Memori Tekstur/Permukaan dan Memori Konstanta**: Pembacaan tekstur dan permukaan menggunakan cache tekstur yang dioptimalkan untuk lokalitas spasial 2D. Cache hit mengurangi kebutuhan bandwidth DRAM, tetapi tidak selalu mengurangi latensi pengambilan. Memori konstanta dapat melayani warp secara efisien ketika thread-threadnya membaca alamat yang sama; permintaan ke alamat berbeda akan dipecah dan dapat menurunkan throughput. Lihat [NVIDIA CUDA Programming Guide](https://docs.nvidia.com/cuda/cuda-programming-guide/).
 
 ## Suplemen Tambahan Bab 6: Masa Depan Prosesor Komputasi Grafis di Era Deep Learning
 

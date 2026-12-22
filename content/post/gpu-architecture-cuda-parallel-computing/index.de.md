@@ -152,7 +152,7 @@ Es gibt 3 Hauptpunkte in diesem Code:
 
 ### 5.3 Cache-Hierarchie und spezieller Speicher
 - **L1/L2-Cache-Richtlinien**: PTX-Cacheoperatoren sind Hinweise; ihre Wirkung hängt von der Anweisung ab. `.cg` umgeht L1 und cached auf globaler Ebene (L2 und darunter), während `.cs` Streaming- beziehungsweise Evict-first-Behandlung signalisiert. Daraus folgt nicht allgemein, dass einmal verwendete Daten L2 umgehen. Siehe NVIDIAs [PTX-ISA-Cacheoperatoren](https://docs.nvidia.com/cuda/parallel-thread-execution/#cache-operators).
-- **Texture Memory / Constant Memory**: Der für die Bildverarbeitung optimierte Texture Memory nutzt einen speziellen Cache für Zugriffe mit 2D-räumlicher Lokalität. Der Constant Memory bietet eine extrem hohe Effizienz für Broadcast-Zugriffe, bei denen alle Threads dieselbe Konstante lesen.
+- **Texture-/Surface-Memory und Constant Memory**: Texture- und Surface-Lesezugriffe verwenden den Texture Cache, der für 2D-räumliche Lokalität optimiert ist. Ein Cache-Treffer senkt den DRAM-Bandbreitenbedarf, verkürzt aber nicht zwangsläufig die Abruflatenz. Constant Memory kann einen Warp effizient bedienen, wenn dessen Threads dieselbe Adresse lesen; Anforderungen an verschiedene Adressen werden aufgeteilt und können den Durchsatz verringern. Siehe den [NVIDIA CUDA Programming Guide](https://docs.nvidia.com/cuda/cuda-programming-guide/).
 
 ## Kapitel 6: Die Zukunft von GPUs im Zeitalter des Deep Learning
 
@@ -314,7 +314,7 @@ Es gibt 3 Hauptpunkte in diesem Code:
 
 ### 5.3 Cache-Hierarchie und spezieller Speicher
 - **L1/L2-Cache-Richtlinien**: PTX-Cacheoperatoren sind Hinweise; ihre Wirkung hängt von der Anweisung ab. `.cg` umgeht L1 und cached auf globaler Ebene (L2 und darunter), während `.cs` Streaming- beziehungsweise Evict-first-Behandlung signalisiert. Daraus folgt nicht allgemein, dass einmal verwendete Daten L2 umgehen. Siehe NVIDIAs [PTX-ISA-Cacheoperatoren](https://docs.nvidia.com/cuda/parallel-thread-execution/#cache-operators).
-- **Texture Memory / Constant Memory**: Der für die Bildverarbeitung optimierte Texture Memory nutzt einen speziellen Cache für Zugriffe mit 2D-räumlicher Lokalität. Der Constant Memory bietet eine extrem hohe Effizienz für Broadcast-Zugriffe, bei denen alle Threads dieselbe Konstante lesen.
+- **Texture-/Surface-Memory und Constant Memory**: Texture- und Surface-Lesezugriffe verwenden den Texture Cache, der für 2D-räumliche Lokalität optimiert ist. Ein Cache-Treffer senkt den DRAM-Bandbreitenbedarf, verkürzt aber nicht zwangsläufig die Abruflatenz. Constant Memory kann einen Warp effizient bedienen, wenn dessen Threads dieselbe Adresse lesen; Anforderungen an verschiedene Adressen werden aufgeteilt und können den Durchsatz verringern. Siehe den [NVIDIA CUDA Programming Guide](https://docs.nvidia.com/cuda/cuda-programming-guide/).
 
 ## Ergänzung zu Kapitel 6: Die Zukunft von Grafikprozessoren im Zeitalter des Deep Learning
 
