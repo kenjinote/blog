@@ -132,7 +132,7 @@ Le refroidissement cryogénique est une technologie requise pour les télescopes
 
 ## Chapitre 5 : 14 septembre 2015 - L'histoire complète de la détection historique GW150914 et la mathématique de l'analyse des ondes
 
-Le moment où un siècle de recherche théorique et des décennies de défis en ingénierie extrême ont porté leurs fruits est arrivé soudainement. Le 14 septembre 2015 à 9 h 50 min 45 s (Temps Universel Coordonné), les deux détecteurs d'Advanced LIGO à Hanford et Livingston ont enregistré exactement la même forme d'onde avec une concordance parfaite. Ce fut « GW150914 », la toute première onde gravitationnelle directement détectée dans l'histoire de l'humanité.
+Le moment où un siècle de recherche théorique et des décennies de défis en ingénierie extrême ont porté leurs fruits est arrivé soudainement. Le 14 septembre 2015 à 09 h 50 min 45 s UTC, les détecteurs d'Advanced LIGO de Hanford et de Livingston ont enregistré des signaux issus du même événement. Le signal est arrivé à Livingston 7 millisecondes avant Hanford. Après correction de ce décalage et prise en compte de l'orientation différente des détecteurs, les formes d'onde concordent bien. Il s'agissait de GW150914, la première onde gravitationnelle détectée directement dans l'histoire de l'humanité ([collaboration scientifique LIGO](https://ligo.org/detections/gw150914/)).
 
 ### La fusion d'un système binaire de trous noirs et le déficit de masse
 
@@ -173,7 +173,7 @@ Le plus grand événement de ce type a été « GW170817 », observé le 17 aoû
 
 Seulement 1,7 seconde après le signal gravitationnel, le télescope spatial Fermi de la NASA a détecté le sursaut gamma court GRB 170817A. Cette observation conjointe a constitué la première preuve directe que des fusions d'étoiles à neutrons peuvent produire des sursauts gamma courts ([résumé de la collaboration scientifique LIGO](https://ligo.org/science-summaries/gw170817grb/)). De plus, le fait que les ondes gravitationnelles et les rayons gamma aient voyagé sur une distance de 130 millions d'années-lumière et soient arrivés avec un décalage de seulement 1,7 seconde a montré que la vitesse de propagation des ondes gravitationnelles $v_{GW}$ et la vitesse de la lumière $c$ correspondent avec une précision extrêmement élevée.
 $$ -3 \times 10^{-15} < \frac{v_{GW}-c}{c} < +7 \times 10^{-16} $$
-Ce résultat a instantanément éliminé de nombreuses théories modifiées de la gravité (telles que certaines théories tenseur-scalaire) qui avaient été proposées pour expliquer l'énergie noire et qui prédisaient que la vitesse des ondes gravitationnelles différerait de celle de la lumière.
+Ce résultat a imposé de fortes contraintes aux théories modifiées de la gravité, notamment à certaines théories tenseur-scalaire proposées pour expliquer l'énergie noire et prédisant une vitesse de propagation des ondes gravitationnelles différente de celle de la lumière ([étude LIGO-Virgo sur GW170817 et GRB 170817A](https://arxiv.org/abs/1710.05834)).
 
 ### Kilonova et l'élucidation de l'origine des éléments lourds (or et platine)
 

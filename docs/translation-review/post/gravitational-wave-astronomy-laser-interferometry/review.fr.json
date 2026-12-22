@@ -3,8 +3,8 @@
   "reviews": {
     "post/gravitational-wave-astronomy-laser-interferometry/index.fr.md": {
       "source": "post/gravitational-wave-astronomy-laser-interferometry/index.md",
-      "sourceHash": "b58425ed34723c214c45c08409c7f1926ab278205fff992ac0d49bb9d1f56ef4",
-      "translationHash": "97435815ddaa0f8e85c93d2d7d50840549d045bd0be325d21afd44b6c27000a4",
+      "sourceHash": "081e7de57acbce826411349305a8cfa9486e63e2f44d05333a209ba773a0709f",
+      "translationHash": "f44b943b3b73be24df180e4dedb8feea1fa9d718c8839482ddc5e62c9f165be7",
       "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -27,7 +27,7 @@
         },
         "links": {
           "status": "checked",
-          "note": "Checked all seven links in the reviewed passages: A+ plan, LIGO SQL measurement, LIGO FDT report, LIGO GW170817/GRB explanation, ESA LISA mission, Cosmic Explorer sensitivity, and their adjacent claims."
+          "note": "Checked all eight article links in the reviewed sections: A+ plan, LIGO SQL measurement, FDT report, LIGO GW150914, GW170817/GRB evidence, modified-gravity constraints, ESA LISA mission, and Cosmic Explorer sensitivity."
         }
       },
       "summary": "Completed a full-scope AI comparison of the French edition with the Japanese source. Corrected scientific and mathematical errors, qualified overstated claims, repaired French phrasing, and checked the displayed equations and cited links.",
@@ -50,7 +50,7 @@
         {
           "title": "LIGO, matched filtering and SNR",
           "url": "https://dcc.ligo.org/public/0151/G1800650/002/LOSC_ODW_20180326.pdf",
-          "note": "Supports the normalized matched-filter SNR based on the noise-weighted inner product."
+          "note": "Supports the normalized matched-filter SNR."
         },
         {
           "title": "LIGO Instrument Science White Paper 2025, A+",
@@ -60,7 +60,7 @@
         {
           "title": "LIGO quantum-noise measurement below SQL",
           "url": "https://pubmed.ncbi.nlm.nih.gov/39298573/",
-          "note": "Supports the measurement at LIGO Livingston, up to 3 dB below SQL from 35 to 75 Hz."
+          "note": "Supports the Livingston measurement, up to 3 dB below SQL from 35 to 75 Hz."
         },
         {
           "title": "LIGO thermal-noise/FDT report",
@@ -70,7 +70,7 @@
         {
           "title": "ESA, LISA mission page",
           "url": "https://www.esa.int/missions/about-us/directorates/science/lisa/lisa",
-          "note": "Confirms three spacecraft, 2.5 million km arms, and launch planned for 2035."
+          "note": "Confirms three spacecraft, 2.5 million km arms, launch planned for 2035."
         },
         {
           "title": "Cosmic Explorer, Astrophysical Sensitivity",
@@ -81,6 +81,16 @@
           "title": "LIGO Scientific Collaboration, GW170817 and GRB 170817A",
           "url": "https://ligo.org/science-summaries/gw170817grb/",
           "note": "Confirms first direct evidence that colliding neutron stars can produce short gamma-ray bursts."
+        },
+        {
+          "title": "LIGO Scientific Collaboration, GW150914",
+          "url": "https://ligo.org/detections/gw150914/",
+          "note": "Confirms the 7 ms arrival-time difference and the detector-orientation correction used to compare the observed signals."
+        },
+        {
+          "title": "LIGO-Virgo, GW170817 and GRB 170817A study",
+          "url": "https://arxiv.org/abs/1710.05834",
+          "note": "Supports the speed-of-gravity constraint and its implications for modified-gravity theories."
         }
       ]
     }

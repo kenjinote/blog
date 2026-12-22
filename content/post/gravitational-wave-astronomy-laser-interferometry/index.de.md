@@ -132,7 +132,7 @@ Kryotechnik ist eine wesentliche Technologie für die nächste (dritte) Generati
 
 ## Kapitel 5: 14. September 2015 – Das Gesamtbild der historischen Detektion von GW150914 und die Mathematik der Wellenformanalyse
 
-Der Moment, in dem 100 Jahre theoretische Erforschung und Jahrzehnte extremer technischer Herausforderungen Früchte trugen, kam plötzlich. Am 14. September 2015 um 09:50:45 Uhr (Koordinierte Weltzeit) zeichneten die beiden Advanced LIGO-Detektoren in Hanford und Livingston dieselbe Wellenform auf und zeigten eine perfekte Übereinstimmung. Dies ist die Gravitationswelle „GW150914“, die erstmals in der Geschichte der Menschheit direkt nachgewiesen wurde.
+Der Moment, in dem 100 Jahre theoretische Erforschung und Jahrzehnte extremer technischer Herausforderungen Früchte trugen, kam plötzlich. Am 14. September 2015 um 09:50:45 Uhr UTC registrierten die beiden Advanced-LIGO-Detektoren in Hanford und Livingston Signale desselben Ereignisses. Das Signal traf in Livingston 7 Millisekunden früher ein als in Hanford. Nach Korrektur dieses Zeitunterschieds und Berücksichtigung der unterschiedlichen Detektorausrichtung stimmen die Wellenformen gut überein. Dies war die Gravitationswelle GW150914, die erstmals in der Geschichte der Menschheit direkt nachgewiesen wurde ([LIGO Scientific Collaboration](https://ligo.org/detections/gw150914/)).
 
 ### Die Verschmelzung des Schwarzen-Loch-Binärsystems und der Massendefekt
 
@@ -173,7 +173,7 @@ Ihr größter Höhepunkt war „GW170817“, beobachtet am 17. August 2017. Hier
 
 Nur 1,7 Sekunden nach dem Gravitationswellensignal erfasste NASAs Gammastrahlen-Weltraumteleskop Fermi einen kurzen Gammablitz (GRB 170817A). Die gemeinsame Beobachtung von Gravitationswellen und Gammastrahlen war der erste direkte Beleg dafür, dass Neutronensternverschmelzungen kurze Gammablitze hervorbringen können ([Zusammenfassung der LIGO Scientific Collaboration](https://ligo.org/science-summaries/gw170817grb/)). Darüber hinaus zeigte die Tatsache, dass Gravitationswellen und Gammastrahlen eine Entfernung von 130 Millionen Lichtjahren reisten und mit einem Unterschied von nur 1,7 Sekunden ankamen, dass die Ausbreitungsgeschwindigkeit $v_{GW}$ von Gravitationswellen und die Lichtgeschwindigkeit $c$ mit extrem hoher Genauigkeit übereinstimmen.
 $$ -3 \times 10^{-15} < \frac{v_{GW}-c}{c} < +7 \times 10^{-16} $$
-Dieses Ergebnis beseitigte auf einen Schlag viele modifizierte Gravitationstheorien (wie einige Tensor-Skalar-Theorien), die vorgeschlagen worden waren, um die Dunkle Energie zu erklären, und die vorhersagten, dass die Geschwindigkeit von Gravitationswellen von der Lichtgeschwindigkeit abweicht.
+Dieses Ergebnis schränkte modifizierte Gravitationstheorien stark ein, darunter einige Tensor-Skalar-Theorien zur Erklärung der Dunklen Energie, die eine von der Lichtgeschwindigkeit abweichende Ausbreitungsgeschwindigkeit der Gravitationswellen vorhersagen ([LIGO-Virgo-Studie zu GW170817 und GRB 170817A](https://arxiv.org/abs/1710.05834)).
 
 ### Die Kilonova und die Aufklärung der Herkunft schwerer Elemente (Gold, Platin)
 

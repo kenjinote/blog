@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/gravitational-wave-astronomy-laser-interferometry/index.hi.md": {
+      "source": "post/gravitational-wave-astronomy-laser-interferometry/index.md",
+      "sourceHash": "081e7de57acbce826411349305a8cfa9486e63e2f44d05333a209ba773a0709f",
+      "translationHash": "0b7fdb88f224c749863f012c4e0299e62ec0daa465fa9cc6edcf39f395220da9",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Hindi article with the Japanese source, including front matter, introduction, all six chapters, and conclusion. Corrected the quadrupole derivation and luminosity, SQL and squeezing claims, thermal-noise response and notation, matched-filter SNR, the seismic-noise magnitude mistranslation, the GW150914 detector comparison, the short-GRB claim, inflation wording, modified-gravity impact, LISA mission wording, third-generation reach, and the conclusion. Fixed a corruption in the LISA orbit description."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Hindi terminology throughout for general relativity, weak-field approximation, trace reversal, TT gauge, quadrupole moment, pulsar timing, resonant bars, interferometer optics, shot/radiation-pressure noise, SQL, squeezed light, FDT, KAGRA, chirp mass, inspiral/merger/ringdown, matched filtering, multimessenger astronomy, and primordial gravitational waves."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 12 display equations against the current Japanese source. Corrected the stress-energy identity, trace-free quadrupole luminosity, thermal-noise displacement PSD, and normalized matched-filter SNR. Verified the remaining display equations and the GW170817 speed bound."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The complete Hindi article contains no executable code or diagrams."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all eight article links in the reviewed passages: A+ plan, LIGO SQL measurement, FDT report, LIGO GW150914, GW170817/GRB evidence, modified-gravity constraints, ESA LISA mission, and Cosmic Explorer sensitivity."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the Hindi edition against the Japanese source. Corrected scientific and mathematical errors, repaired a major LISA mistranslation and an order-of-magnitude error, qualified multiple claims, and checked all 12 display equations and cited links.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native Hindi editor has signed off.",
+        "This review checks translation fidelity and the cited claims listed below; it is not an exhaustive independent fact-check of every historical or astrophysical claim in both versions.",
+        "No rendered browser, accessibility, full-site build, or deployed-page review was performed."
+      ],
+      "sources": [
+        {
+          "title": "LIGO, gravitational-wave quadrupole radiation formula",
+          "url": "https://dcc.ligo.org/public/0036/G060036/000/G060036-00.pdf#page=2",
+          "note": "Supports the trace-free quadrupole luminosity formula and coefficient."
+        },
+        {
+          "title": "SLAC lecture notes, quadrupole identity",
+          "url": "https://www.slac.stanford.edu/econf/C0507252/lec_notes/Buonanno2/buonanno2.pdf#page=8",
+          "note": "Supports the factor 1/(2c^2) in the stress-energy identity."
+        },
+        {
+          "title": "LIGO, matched filtering and SNR",
+          "url": "https://dcc.ligo.org/public/0151/G1800650/002/LOSC_ODW_20180326.pdf",
+          "note": "Supports the normalized matched-filter SNR."
+        },
+        {
+          "title": "LIGO Instrument Science White Paper 2025, A+",
+          "url": "https://dcc.ligo.org/public/0197/T2400407/001/Instrument_Science_White_Paper_2025_v1.pdf",
+          "note": "Supports the A+ filter-cavity plan."
+        },
+        {
+          "title": "LIGO quantum-noise measurement below SQL",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39298573/",
+          "note": "Supports the Livingston measurement, up to 3 dB below SQL from 35 to 75 Hz."
+        },
+        {
+          "title": "LIGO thermal-noise/FDT report",
+          "url": "https://dcc.ligo.org/public/0127/T1600290/010/NikhilMathur_LIGOSURF_PR2.pdf",
+          "note": "Supports the FDT response formulation."
+        },
+        {
+          "title": "ESA, LISA mission page",
+          "url": "https://www.esa.int/missions/about-us/directorates/science/lisa/lisa",
+          "note": "Confirms three spacecraft, 2.5 million km arms, launch planned for 2035."
+        },
+        {
+          "title": "Cosmic Explorer, Astrophysical Sensitivity",
+          "url": "https://cosmicexplorer.org/sensitivity.html",
+          "note": "Supports reach to redshifts of 10 and above for binary black holes; not all such mergers will be detected."
+        },
+        {
+          "title": "LIGO Scientific Collaboration, GW170817 and GRB 170817A",
+          "url": "https://ligo.org/science-summaries/gw170817grb/",
+          "note": "Confirms first direct evidence that colliding neutron stars can produce short gamma-ray bursts."
+        },
+        {
+          "title": "LIGO Scientific Collaboration, GW150914",
+          "url": "https://ligo.org/detections/gw150914/",
+          "note": "Confirms the 7 ms arrival-time difference and the detector-orientation correction used to compare the observed signals."
+        },
+        {
+          "title": "LIGO-Virgo, GW170817 and GRB 170817A study",
+          "url": "https://arxiv.org/abs/1710.05834",
+          "note": "Supports the speed-of-gravity constraint and its implications for modified-gravity theories."
+        }
+      ]
+    }
+  }
+}

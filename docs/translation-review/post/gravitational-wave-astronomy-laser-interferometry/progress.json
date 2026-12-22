@@ -6,7 +6,7 @@
   "status": "partial_article_review_in_progress",
   "source": {
     "file": "post/gravitational-wave-astronomy-laser-interferometry/index.md",
-    "hash": "b58425ed34723c214c45c08409c7f1926ab278205fff992ac0d49bb9d1f56ef4",
+    "hash": "081e7de57acbce826411349305a8cfa9486e63e2f44d05333a209ba773a0709f",
     "editions": 1
   },
   "partialReview": {
@@ -37,20 +37,26 @@
   ],
   "fullReview_de": {
     "translation": "post/gravitational-wave-astronomy-laser-interferometry/index.de.md",
-    "translationHash": "d776875da4a07bbc5a562252cce339f31d43936b2e96c73065a0262863dd1c9d",
+    "translationHash": "1602b734f429e991293a3a978842222471e9f5289b296bbace12ec6f2aeca35f",
     "evidence": "docs/translation-review/post/gravitational-wave-astronomy-laser-interferometry/review.de.json",
     "scope": "Complete German article: all prose, headings, terminology, 12 display equations, and links."
   },
   "fullReview_es": {
     "translation": "post/gravitational-wave-astronomy-laser-interferometry/index.es.md",
-    "translationHash": "f0f8a004c75ef279f15cbaa11641a6506d40b7879b518e2068e13fd6d1cc8a40",
+    "translationHash": "eef9024b91a6353503aa284d2bded7102f380eaac8d1c986701b1c701a70d8ec",
     "evidence": "docs/translation-review/post/gravitational-wave-astronomy-laser-interferometry/review.es.json",
     "scope": "Complete Spanish article: front matter, all prose, headings, 12 display equations, and links."
   },
   "fullReview_fr": {
     "translation": "post/gravitational-wave-astronomy-laser-interferometry/index.fr.md",
-    "translationHash": "97435815ddaa0f8e85c93d2d7d50840549d045bd0be325d21afd44b6c27000a4",
+    "translationHash": "f44b943b3b73be24df180e4dedb8feea1fa9d718c8839482ddc5e62c9f165be7",
     "evidence": "docs/translation-review/post/gravitational-wave-astronomy-laser-interferometry/review.fr.json",
     "scope": "Complete French article: front matter, all prose, headings, 12 display equations, and links."
+  },
+  "fullReview_hi": {
+    "translation": "post/gravitational-wave-astronomy-laser-interferometry/index.hi.md",
+    "translationHash": "0b7fdb88f224c749863f012c4e0299e62ec0daa465fa9cc6edcf39f395220da9",
+    "evidence": "docs/translation-review/post/gravitational-wave-astronomy-laser-interferometry/review.hi.json",
+    "scope": "Complete Hindi article: front matter, all prose, headings, 12 display equations, and links."
   }
 }
