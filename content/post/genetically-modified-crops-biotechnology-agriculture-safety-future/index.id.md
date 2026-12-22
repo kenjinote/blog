@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Sains Tanaman Transgenik dan Penyuntingan Genom: Prinsip Molekuler, Biosafety, Regulasi Internasional, dan Ketahanan Pangan Masa Depan"
 slug: "genetically-modified-crops-biotechnology-agriculture-safety-future"
 date: "2026-10-04T00:00:00+09:00"
@@ -208,7 +208,7 @@ BIO["Pokok penilaian risiko lingkungan"]
 BIO --> NT["Dampak pada organisme non-target dan paparan nyata"]
 BIO --> GF["Aliran gen lewat serbuk sari/benih dan kemungkinan persilangan"]
 BIO --> RES["Evolusi resistensi gulma dan hama dalam praktik pengelolaan"]
-NT --> MON["Serbuk sari jagung Bt: nilai menurut sifat dan wilayah"]
+NT --> MON["Serbuk sari jagung Bt: nilai menurut tanaman, sifat, dan wilayah"]
 GF --> ISO["Langkah koeksistensi sesuai tanaman dan kondisi lokal"]
 RES --> REF["Refugia dan langkah pengelolaan resistensi lain"]
 ```

@@ -1,4 +1,4 @@
-﻿---
+---
 title: "The Science of Genetically Modified Crops and Genome Editing: Molecular Principles, Safety Assessments, Ecological Impacts, Regulatory Frameworks, and Future Food Security"
 slug: "genetically-modified-crops-biotechnology-agriculture-safety-future"
 date: "2026-10-04T00:00:00+09:00"
@@ -259,7 +259,7 @@ flowchart TD
     BIO --> NT["Non-target effects and actual exposure"]
     BIO --> GF["Pollen/seed gene flow and crossability"]
     BIO --> RES["Weed and pest resistance under management practices"]
-    NT --> MON["Bt corn pollen: assess by event, trait, and region"]
+    NT --> MON["Bt corn pollen: assess by crop, trait, and region"]
     GF --> ISO["Coexistence measures depend on crop and local conditions"]
     RES --> REF["Refuges and other resistance-management measures"]
 ```

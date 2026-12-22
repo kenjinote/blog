@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Science des cultures génétiquement modifiées et édition génomique : Principes moléculaires, biosécurité, cadres juridiques et sécurité alimentaire future"
 slug: "genetically-modified-crops-biotechnology-agriculture-safety-future"
 date: "2026-10-04T00:00:00+09:00"
@@ -208,7 +208,7 @@ BIO["Questions clés de l’évaluation des risques environnementaux"]
 BIO --> NT["Effets sur les organismes non ciblés et exposition réelle"]
 BIO --> GF["Flux de gènes par pollen/graines et possibilité de croisement"]
 BIO --> RES["Évolution des résistances des adventices et ravageurs"]
-NT --> MON["Pollen de maïs Bt : évaluer selon le caractère et la région"]
+NT --> MON["Pollen de maïs Bt : évaluer selon la culture, le caractère et la région"]
 GF --> ISO["Mesures de coexistence selon la culture et le contexte local"]
 RES --> REF["Refuges et autres mesures de gestion des résistances"]
 ```

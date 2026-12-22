@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Ciencia de los cultivos transgénicos y edición genómica: Principios moleculares, bioseguridad, legislación y seguridad alimentaria"
 slug: "genetically-modified-crops-biotechnology-agriculture-safety-future"
 date: "2026-10-04T00:00:00+09:00"
@@ -208,7 +208,7 @@ BIO["Aspectos principales de la evaluación ambiental"]
 BIO --> NT["Efectos en organismos no objetivo y exposición real"]
 BIO --> GF["Flujo génico por polen/semillas y posibilidad de cruzamiento"]
 BIO --> RES["Evolución de resistencia en malezas y plagas"]
-NT --> MON["Polen de maíz Bt: evaluar según rasgo y región"]
+NT --> MON["Polen de maíz Bt: evaluar según cultivo, rasgo y región"]
 GF --> ISO["Medidas de coexistencia según cultivo y condiciones locales"]
 RES --> REF["Refugios y otras medidas de manejo de resistencia"]
 ```

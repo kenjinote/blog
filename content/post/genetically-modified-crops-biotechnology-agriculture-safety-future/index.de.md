@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Wissenschaft gentechnisch veränderter Pflanzen und Genom-Editierung: Molekulare Grundlagen, Sicherheitsbewertung, Ökologie, Gesetzgebung und globale Ernährungssicherheit"
 slug: "genetically-modified-crops-biotechnology-agriculture-safety-future"
 date: "2026-10-04T00:00:00+09:00"
@@ -209,7 +209,7 @@ BIO["Zentrale Fragen der Umwelt-Risikobewertung"]
 BIO --> NT["Nichtzielwirkungen und tatsächliche Exposition"]
 BIO --> GF["Genfluss über Pollen/Saat und Kreuzbarkeit"]
 BIO --> RES["Resistenzentwicklung bei Unkräutern und Schädlingen"]
-NT --> MON["Bt-Maispollen: Bewertung nach Merkmal und Region"]
+NT --> MON["Bt-Maispollen: Bewertung nach Kultur, Merkmal und Region"]
 GF --> ISO["Koexistenzmaßnahmen nach Kultur und lokalen Bedingungen"]
 RES --> REF["Refugien und weitere Resistenzmaßnahmen"]
 ```

@@ -3,94 +3,94 @@
   "article": "post/genetically-modified-crops-biotechnology-agriculture-safety-future",
   "updatedAt": "2026-12-22",
   "reviewer": "Codex (AI)",
-  "status": "partial_documented_sections_introduction_1_1_to_1_4_2_1_to_2_5_3_1_to_3_5_4_1_to_4_4_5_1_to_5_4_6_1_to_6_4_7_1_to_7_3_8_1_to_8_4_9_1_to_9_5_10_1_to_10_2_and_conclusion_reviewed_article_scope_incomplete",
-  "scope": "Compared the Japanese introduction, documented sections of Chapters 1–10, and conclusion with the English edition and all 11 other translations. Chapter 10.1–10.2 now distinguish proof-of-concept tomato editing from commercial varieties and describe molecular farming and Covifenz status without unsupported performance claims. The introduction and conclusion now use context-specific language and avoid universal claims about safety, food security, and environmental outcomes. Independent native-language review, full-site integration, visual/accessibility, deployment, and post-publication checks remain pending.",
+  "status": "partial_documented_sections_introduction_1_1_to_1_4_2_1_to_2_5_3_1_to_3_5_4_1_to_4_4_5_1_to_5_4_6_1_to_6_4_7_1_to_7_3_8_1_to_8_4_9_1_to_9_5_10_1_to_10_2_and_conclusion_ai_reviewed_scope_incomplete",
+  "scope": "Compared the Japanese source with the full English edition and 11 concise localized editions from the introduction through Sections 1.1–10.2 and the conclusion. All 40 numbered subsections, seven diagrams, and two tables are present in each edition. Current Sections 4.1–6.4 were rechecked across all editions on 2026-12-22; corrected the Hindi Section 4.3 income scale and aligned the translated Section 6.1 diagram labels. AI review is documented; independent native-speaker, full-site integration, visual/accessibility, deployment, and post-publication checks remain pending.",
   "source": {
     "file": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.ja.md",
-    "hash": "d8f9728731ece6964f19a8f1550529868f243c311f0ba6e475bc3da82f622d84",
+    "hash": "f6add9a5231ba7ec0064e5982169e83028b6faf9b370b99e1001e1233cf77a2d",
     "editions": 1
   },
   "translations": {
     "ar": {
       "file": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.ar.md",
-      "hash": "e4804e3e758e343bf87d5e2cdfd8898dd4f28f00b8ca98d56d8c341f7a779285",
+      "hash": "bcbf50bb57c3842cdc7dc8eedb4383a1a066eca84099dbd420320c0284f7dc2d",
       "status": "scope_incomplete",
       "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)"
     },
     "de": {
       "file": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.de.md",
-      "hash": "f795a2414175541982c0b8d1258605d187f4c114391e17b12733edb4fed35bef",
+      "hash": "7aa10a314688de61f03432fe690bf1ba4edc945354ec71e30dbd253a9393a739",
       "status": "scope_incomplete",
       "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)"
     },
     "en": {
       "file": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.en.md",
-      "hash": "14c8b96d0256f1105e79ea9c526973da2e33673856db20bf910a56fd2d2fe254",
+      "hash": "fcc32d49de2b8869fcb10bc34f045c2b718e78b7327e1a8de6b83aa57353506a",
       "status": "scope_incomplete",
       "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)"
     },
     "es": {
       "file": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.es.md",
-      "hash": "e453f4e5825b286bd5e07c513a890dff9efba4bfe99e9d9bb77cd6230d9f70b6",
+      "hash": "eb40514dae03c19c476159d7c7e13a8344525ba7cf954bafd6c2bd2f65857fe1",
       "status": "scope_incomplete",
       "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)"
     },
     "fr": {
       "file": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.fr.md",
-      "hash": "c4b24c64b5912bf3d17b0cb09b087254db8578482f80a820b048a782725142f0",
+      "hash": "8ce3f7e6eedb5269d2b94e2e11513d97c77b948a433e49c0443500811963ee9b",
       "status": "scope_incomplete",
       "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)"
     },
     "hi": {
       "file": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.hi.md",
-      "hash": "c7426946c9b93a5e8de20f5421c0eff42ee4fac870b294e5b96c425bc85df211",
+      "hash": "1bbbf458e12d08e70b90bfa1837266c50aebfeb1d17ab0ea969c9fc5e27266c9",
       "status": "scope_incomplete",
       "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)"
     },
     "id": {
       "file": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.id.md",
-      "hash": "0fa0ac89f4ca47caa6d5a82f59c5caf38ea664d4de2c1c159915d2fbf2ded315",
+      "hash": "9193f68dd5a1452a5db8ff45e5dbc09dff1c5d0044f45beded80ad8470e7e475",
       "status": "scope_incomplete",
       "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)"
     },
     "ko": {
       "file": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.ko.md",
-      "hash": "95ffb73dde917c2d7a8ae8185e5d4ac336bd772c58e6099206b900d5a24c7b0a",
+      "hash": "b7f90ef410e6a9c02d1afe0cdbea2da9c20b0664887969018d2f348f55ba9482",
       "status": "scope_incomplete",
       "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)"
     },
     "pt": {
       "file": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.pt.md",
-      "hash": "d981258315fae3e279df68caffd084f4f898f6eac86635565c6360fdcf801401",
+      "hash": "05f9ceb974886899e47affa3c2b5aabcad80b2521e0c92486c7cde7bdba1b2b1",
       "status": "scope_incomplete",
       "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)"
     },
     "ru": {
       "file": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.ru.md",
-      "hash": "df124e5bdfd77b3ea94037b97714b08c5c3d76bff3e6de8e522707c9ed62b769",
+      "hash": "5adbb298fef511aa4ea3b332fe53230aca7290c0fbe50ef9cacfdf2a090a4fc2",
       "status": "scope_incomplete",
       "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)"
     },
     "zh-cn": {
       "file": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.zh-cn.md",
-      "hash": "ef870bda898f7abea39fa97e631c869a69b5173ec294beb9f0d7b65fd91e858e",
+      "hash": "a11d268bddb9e475771d8cd41bc79518afe8761a1a32f574b6a5d7edc8dcca91",
       "status": "scope_incomplete",
       "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)"
     },
     "zh-tw": {
       "file": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.zh-tw.md",
-      "hash": "41d762bc5d967632043fbdb471597fb8eb8ed3bf0d3fb293a547ea74be9aed07",
+      "hash": "25a815f89534c9372a45e0c6a2e5347eb6ed63c9f92f73d4c8230b627c954b86",
       "status": "scope_incomplete",
       "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)"
