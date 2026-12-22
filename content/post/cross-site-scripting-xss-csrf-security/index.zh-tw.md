@@ -13,7 +13,7 @@ tags:
   - web-security
 image: eyecatch.jpg
 date: 2026-09-27T23:49:42+09:00
-lastmod: 2026-11-23T02:00:00+09:00
+lastmod: 2026-12-22T00:00:00+09:00
 ---
 
 ## 前言
@@ -124,7 +124,7 @@ CSRF 是一種攻擊手法，攻擊者會將使用者誘導至陷阱網站，並
 `SameSite` 屬性控制跨站請求時Cookie的傳送，是縱深防禦的一層。一般應用程式應將它與CSRF Token或Origin驗證搭配使用，不應視為替代方案。
 
 *   `SameSite=Strict`：包含點擊連結等頂層導航在內，在任何跨站請求中都不會發送 Cookie。雖然這是最安全的，但可能會影響使用者體驗 (UX)，例如從其他網站連結過來時無法保持登入狀態。
-*   `SameSite=Lax`：在載入圖片或 POST 請求等跨站請求中不會發送 Cookie，但在透過點擊連結（GET 請求）進行頂層導航時會發送。這是目前許多瀏覽器預設的行為。這可以防止大部分由惡意 POST 表單提交所引起的 CSRF 攻擊。
+*   `SameSite=Lax`：跨站請求（例如載入圖片或POST）不會傳送Cookie，但使用安全方法的頂層導覽（例如點擊GET連結）會傳送Cookie。這可阻擋大多數透過惡意跨站POST表單發動的CSRF攻擊，但無法保護會變更狀態的GET端點。省略此屬性時，部分瀏覽器會預設採用Lax。只有在這種預設情況下，Cookie設定後約兩分鐘內的跨站POST也可能傳送Cookie。請明確設定SameSite，不要依賴預設值；明確設定`SameSite=Lax`時不適用這項兩分鐘例外。
 *   `SameSite=None`：解除SameSite對跨站傳送的限制，且必須設定 `Secure`；其他Cookie傳送條件與瀏覽器限制仍然有效。
 
 SameSite依站點而非Origin區分：同一可註冊網域下的兄弟子網域可能被視為同站。Lax也無法保護使用GET變更狀態的端點。狀態變更應使用適當的HTTP方法，並結合伺服器端CSRF驗證。瀏覽器預設的Lax行為可能有例外，應明確設定應用程式所需的Cookie屬性。

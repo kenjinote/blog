@@ -13,7 +13,7 @@ tags:
   - web-security
 image: eyecatch.jpg
 date: 2026-09-27T23:49:42+09:00
-lastmod: 2026-11-23T02:00:00+09:00
+lastmod: 2026-12-22T00:00:00+09:00
 ---
 
 ## 引言
@@ -124,7 +124,7 @@ XSS是“在浏览器内执行恶意脚本”，而CSRF则是“滥用浏览器�
 `SameSite` 属性控制跨站请求时Cookie的发送，是纵深防御的一层。通用应用应将它与CSRF Token或Origin验证结合使用，不应将其视为替代措施。
 
 *   `SameSite=Strict`: 包括点击链接等顶层导航在内，在任何跨站请求中都不会发送Cookie。这是最安全的，但可能会影响UX，例如从其他网站的链接跳转过来时无法保持登录状态。
-*   `SameSite=Lax`: 在加载图片或发送POST请求等跨站请求时不会发送Cookie，但在通过点击链接（GET请求）进行的顶层导航中会发送。这是当前许多浏览器的默认行为。这可以防止大部分通过恶意POST表单提交发起的CSRF攻击。
+*   `SameSite=Lax`：跨站请求（如加载图片或发送POST）不会携带Cookie，但使用安全方法的顶层导航（如点击GET链接）会携带Cookie。这可以阻止大多数通过恶意跨站POST表单发起的CSRF攻击，但不能保护会改变状态的GET端点。省略该属性时，部分浏览器会默认采用Lax。仅在这种默认情况下，Cookie设置后约两分钟内的跨站POST也可能携带Cookie。请显式设置SameSite，不要依赖默认值；显式设置`SameSite=Lax`时不适用这项两分钟例外。
 *   `SameSite=None`: 解除SameSite对跨站发送的限制，且必须设置 `Secure`；其他Cookie发送条件和浏览器限制仍然有效。
 
 SameSite按站点而非Origin划分：同一可注册域名下的兄弟子域可能属于同站。Lax也无法保护使用GET改变状态的接口。状态变更应使用适当的HTTP方法，并结合服务器端CSRF验证。浏览器默认Lax行为可能有例外，应明确设置应用所需的Cookie属性。

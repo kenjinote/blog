@@ -13,7 +13,7 @@ tags:
   - web-security
 image: eyecatch.jpg
 date: 2026-09-27T23:49:42+09:00
-lastmod: 2026-11-28T00:00:00+09:00
+lastmod: 2026-12-22T00:00:00+09:00
 ---
 
 ## บทนำ

@@ -13,7 +13,7 @@ tags:
   - web-security
 image: eyecatch.jpg
 date: 2026-09-27T23:49:42+09:00
-lastmod: 2026-11-23T02:00:00+09:00
+lastmod: 2026-12-22T00:00:00+09:00
 ---
 
 ## Introduction
@@ -125,7 +125,7 @@ The steps above describe a simple equality check. Relying on equality alone is n
 The `SameSite` cookie attribute is a defense layer that controls cookie sending on cross-site requests. In general-purpose applications, combine it with CSRF tokens or Origin validation rather than treating it as a replacement for them.
 
 *   `SameSite=Strict`: Cookies are not sent for any cross-site requests, including top-level navigations such as link clicks. It is the safest, but it may affect UX, such as not maintaining the login state when clicking links from other sites.
-*   `SameSite=Lax`: Cookies are not sent for cross-site requests like image loading or POST requests, but they are sent for top-level navigations via link clicks (GET requests). This is the default behavior in many current browsers. This prevents the majority of CSRF attacks via malicious POST form submissions.
+*   `SameSite=Lax`: Cookies are withheld on cross-site requests such as image loads and POSTs, but sent on top-level safe-method navigations such as GET link clicks. This can block most CSRF attacks using malicious cross-site POST forms, but it does not protect state-changing GET endpoints. Some browsers apply Lax when the attribute is omitted. With this default only, a more permissive exception may send the cookie on a cross-site POST for about two minutes after it is set. Set SameSite explicitly rather than relying on the default; the two-minute exception does not apply to an explicit `SameSite=Lax` attribute.
 *   `SameSite=None`: Removes the SameSite restriction on cross-site sending and requires `Secure`. It does not override other cookie-sending conditions or browser restrictions.
 
 SameSite is scoped to sites, not origins: sibling subdomains of the same registrable domain may be considered same-site. Lax also cannot protect a state-changing GET endpoint. Use appropriate HTTP methods for state changes together with server-side CSRF validation. Because browser-default Lax behavior can have exceptions, explicitly set the cookie attributes the application requires.

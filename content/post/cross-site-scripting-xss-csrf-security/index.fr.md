@@ -13,7 +13,7 @@ tags:
   - web-security
 image: eyecatch.jpg
 date: 2026-09-27T23:49:42+09:00
-lastmod: 2026-11-23T02:00:00+09:00
+lastmod: 2026-12-22T00:00:00+09:00
 ---
 
 ## Introduction
@@ -124,7 +124,7 @@ Les étapes ci-dessus décrivent une simple vérification d’égalité. Il est 
 L’attribut `SameSite` contrôle l’envoi intersite des cookies et constitue une couche de défense. Dans les applications généralistes, combinez-le avec des jetons CSRF ou une validation d’Origin plutôt que de les remplacer.
 
 *   `SameSite=Strict`: Les cookies ne sont envoyés dans aucune requête cross-site, y compris les navigations de niveau supérieur comme les clics sur des liens. C'est le plus sûr, mais cela peut affecter l'expérience utilisateur (UX), car l'état de connexion n'est pas maintenu lors du suivi de liens depuis d'autres sites.
-*   `SameSite=Lax`: Les cookies ne sont pas envoyés dans les requêtes cross-site comme le chargement d'images ou les requêtes POST, mais sont envoyés dans les navigations de niveau supérieur via les clics sur des liens (requêtes GET). C'est le comportement par défaut de nombreux navigateurs actuels. Cela empêche la majorité des CSRF causés par des soumissions de formulaires POST malveillants.
+*   `SameSite=Lax` : les cookies ne sont pas envoyés avec les requêtes intersites, comme le chargement d’images ou les requêtes POST, mais le sont lors des navigations de premier niveau utilisant une méthode sûre, comme un clic sur un lien GET. Cela peut bloquer la plupart des attaques CSRF par formulaire POST malveillant intersite, mais ne protège pas les points de terminaison GET qui modifient l’état. Lorsque l’attribut est omis, certains navigateurs appliquent Lax par défaut. Avec cette valeur par défaut uniquement, le cookie peut aussi être envoyé dans une requête POST intersite pendant environ deux minutes après sa création. Définissez SameSite explicitement au lieu de dépendre de la valeur par défaut ; l’exception de deux minutes ne s’applique pas à un attribut `SameSite=Lax` explicite.
 *   `SameSite=None` : Supprime la restriction SameSite sur l’envoi intersite et exige `Secure`. Les autres conditions d’envoi et restrictions du navigateur restent applicables.
 
 SameSite distingue les sites, pas les origines : des sous-domaines frères d’un même domaine enregistrable peuvent être considérés comme appartenant au même site. Lax ne protège pas non plus une route qui modifie l’état par GET. Utilisez des méthodes HTTP appropriées pour les changements d’état et une validation CSRF côté serveur. Le comportement Lax par défaut pouvant comporter des exceptions, définissez explicitement les attributs nécessaires.

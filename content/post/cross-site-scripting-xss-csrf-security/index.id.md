@@ -13,7 +13,7 @@ tags:
   - web-security
 image: eyecatch.jpg
 date: 2026-09-27T23:49:42+09:00
-lastmod: 2026-11-23T02:00:00+09:00
+lastmod: 2026-12-22T00:00:00+09:00
 ---
 
 ## Pendahuluan
@@ -124,7 +124,7 @@ Langkah di atas hanya menjelaskan pemeriksaan kesamaan sederhana. Mengandalkan k
 Atribut `SameSite` mengatur pengiriman cookie lintas situs dan merupakan salah satu lapisan pertahanan. Pada aplikasi umum, gabungkan dengan token CSRF atau validasi Origin, bukan sebagai penggantinya.
 
 *   `SameSite=Strict`: Cookie tidak dikirim dalam permintaan lintas situs apa pun, termasuk navigasi tingkat atas (top-level navigation) seperti klik tautan. Ini adalah yang paling aman, tetapi dapat memengaruhi UX karena status login tidak akan dipertahankan saat mengikuti tautan dari situs lain.
-*   `SameSite=Lax`: Cookie tidak dikirim pada permintaan lintas situs seperti memuat gambar atau permintaan POST, namun dikirim pada navigasi tingkat atas akibat klik tautan (permintaan GET). Ini adalah perilaku default dari banyak browser saat ini. Hal ini dapat mencegah sebagian besar CSRF akibat pengiriman formulir POST berbahaya.
+*   `SameSite=Lax`: Cookie tidak dikirim pada permintaan lintas situs seperti pemuatan gambar atau permintaan POST, tetapi dikirim pada navigasi tingkat atas dengan metode aman, misalnya klik tautan GET. Ini dapat memblokir sebagian besar serangan CSRF melalui formulir POST lintas situs yang berbahaya, tetapi tidak melindungi endpoint GET yang mengubah keadaan. Jika atribut dihilangkan, sebagian browser menerapkan Lax secara default. Hanya pada nilai default ini, cookie dapat ikut dikirim pada permintaan POST lintas situs selama sekitar dua menit setelah ditetapkan. Tetapkan SameSite secara eksplisit dan jangan mengandalkan nilai default; pengecualian dua menit tidak berlaku jika `SameSite=Lax` ditetapkan secara eksplisit.
 *   `SameSite=None`: Menghapus pembatasan SameSite untuk pengiriman lintas situs dan memerlukan `Secure`. Syarat pengiriman cookie serta pembatasan browser lainnya tetap berlaku.
 
 SameSite membedakan situs, bukan origin: subdomain saudara pada domain terdaftar yang sama dapat dianggap satu situs. Lax juga tidak melindungi endpoint yang mengubah status melalui GET. Gunakan metode HTTP yang tepat untuk perubahan status beserta validasi CSRF di server. Karena perilaku Lax bawaan browser dapat memiliki pengecualian, tetapkan atribut cookie yang diperlukan secara eksplisit.

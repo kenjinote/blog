@@ -13,7 +13,7 @@ tags:
   - web-security
 image: eyecatch.jpg
 date: 2026-09-27T23:49:42+09:00
-lastmod: 2026-11-23T02:00:00+09:00
+lastmod: 2026-12-22T00:00:00+09:00
 ---
 
 ## Introdução
@@ -124,7 +124,7 @@ Os passos acima descrevem uma simples comparação de igualdade. Não é recomen
 O atributo `SameSite` controla o envio de cookies entre sites e é uma camada de defesa. Em aplicações de uso geral, combine-o com tokens CSRF ou validação de Origin, em vez de tratá-lo como substituto.
 
 *   `SameSite=Strict`: O cookie não será enviado em nenhuma requisição de origem cruzada, incluindo navegações de nível superior, como cliques em links. É o mais seguro, mas pode afetar a experiência do usuário (UX), como não manter o status de login ao clicar em um link de outro site.
-*   `SameSite=Lax`: Os cookies não são enviados em requisições entre sites, como carregamento de imagens ou requisições POST, mas são enviados em navegações de nível superior por meio de cliques em links (requisições GET). É o comportamento padrão em muitos navegadores atuais. Isso pode evitar a maioria das vulnerabilidades CSRF por envios de formulários POST maliciosos.
+*   `SameSite=Lax`: os cookies não são enviados em requisições entre sites, como carregamento de imagens ou requisições POST, mas são enviados em navegações de nível superior que usam métodos seguros, como clicar em um link GET. Isso pode bloquear a maioria dos ataques CSRF por formulários POST maliciosos entre sites, mas não protege endpoints GET que alteram o estado. Se o atributo for omitido, alguns navegadores usam Lax como padrão. Somente com esse valor padrão, o cookie também pode ser enviado em uma requisição POST entre sites durante cerca de dois minutos após ser definido. Defina SameSite explicitamente em vez de depender do padrão; a exceção de dois minutos não se aplica a `SameSite=Lax` definido explicitamente.
 *   `SameSite=None`: Remove a restrição de SameSite ao envio entre sites e exige `Secure`. As demais condições de envio e restrições do navegador continuam valendo.
 
 SameSite distingue sites, não origens: subdomínios irmãos do mesmo domínio registrável podem ser considerados do mesmo site. Lax também não protege um endpoint que altera estado por GET. Use métodos HTTP adequados para mudanças de estado e validação CSRF no servidor. Como o comportamento Lax padrão pode ter exceções, configure explicitamente os atributos necessários.

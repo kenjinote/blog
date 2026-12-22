@@ -13,7 +13,7 @@ tags:
   - web-security
 image: eyecatch.jpg
 date: 2026-09-27T23:49:42+09:00
-lastmod: 2026-11-23T02:00:00+09:00
+lastmod: 2026-12-22T00:00:00+09:00
 ---
 
 ## Einführung
@@ -124,7 +124,7 @@ Die Schritte oben beschreiben einen einfachen Gleichheitsvergleich. Darauf allei
 Das Cookie-Attribut `SameSite` steuert das Senden bei Cross-Site-Anfragen und bildet eine Schutzschicht. In allgemeinen Anwendungen sollte es mit CSRF-Tokens oder einer Origin-Prüfung kombiniert werden, statt diese zu ersetzen.
 
 *   `SameSite=Strict`: Cookies werden bei keinen Cross-Site-Anfragen gesendet, einschließlich Top-Level-Navigationen wie dem Klicken auf Links. Es ist am sichersten, kann sich aber auf die UX auswirken, wie z.B. das Nicht-Aufrechterhalten des Login-Status über Links von anderen Websites.
-*   `SameSite=Lax`: Cookies werden bei Cross-Site-Anfragen wie dem Laden von Bildern oder POST-Anfragen nicht gesendet, aber bei Top-Level-Navigationen durch Klicks auf Links (GET-Anfragen). Dies ist das aktuelle Standardverhalten vieler Browser. Dadurch kann der Großteil von CSRF durch böswillige POST-Formular-Übermittlungen verhindert werden.
+*   `SameSite=Lax`: Cookies werden bei Cross-Site-Anfragen wie Bildabrufen oder POST-Anfragen nicht gesendet, jedoch bei Top-Level-Navigationen mit sicheren Methoden, etwa beim Klick auf einen GET-Link. Dadurch lassen sich die meisten CSRF-Angriffe über bösartige Cross-Site-POST-Formulare verhindern, zustandsändernde GET-Endpunkte bleiben jedoch ungeschützt. Fehlt das Attribut, verwenden manche Browser standardmäßig Lax. Nur bei diesem Standardwert kann das Cookie innerhalb von etwa zwei Minuten nach dem Setzen auch bei einer Cross-Site-POST-Anfrage mitgesendet werden. Setzen Sie SameSite ausdrücklich und verlassen Sie sich nicht auf den Standardwert; bei ausdrücklich gesetztem `SameSite=Lax` gilt die Zwei-Minuten-Ausnahme nicht.
 *   `SameSite=None`: Hebt die SameSite-Beschränkung für Cross-Site-Anfragen auf und erfordert `Secure`. Andere Sendebedingungen und Browserbeschränkungen gelten weiterhin.
 
 SameSite unterscheidet Sites, nicht Ursprünge: Geschwister-Subdomains derselben registrierbaren Domain können als gleichseitig gelten. Lax schützt auch keinen Endpunkt, der per GET den Zustand ändert. Verwenden Sie geeignete HTTP-Methoden für Zustandsänderungen und eine serverseitige CSRF-Prüfung. Da das standardmäßige Lax-Verhalten Ausnahmen haben kann, sollten notwendige Cookie-Attribute ausdrücklich gesetzt werden.

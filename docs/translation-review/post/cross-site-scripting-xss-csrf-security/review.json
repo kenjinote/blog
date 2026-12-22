@@ -3,19 +3,19 @@
   "reviews": {
     "post/cross-site-scripting-xss-csrf-security/index.en.md": {
       "source": "post/cross-site-scripting-xss-csrf-security/index.md",
-      "sourceHash": "2515096a2a52b3ca6c95aff831b547d2bcbb9bd6e7aeaba71dc614ce9ff94770",
-      "translationHash": "d78be72cc7f561cbae067a24ecef72af45e44c0b921303bdd386baed3775082e",
-      "reviewedAt": "2026-12-19",
+      "sourceHash": "0eec85b22bc3b9c341b6a795d7d73e920c464f8437bda6242c0ecc8703c763e3",
+      "translationHash": "3313af609e5cad700cc371088a14f7c9d17e52b7d4fc89cc3fe2ab2d3508a861",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared this edition section by section with Japanese, including stored/reflected/DOM-based XSS, same-origin script impact, CSRF flow assumptions, defense options, and the XSS/CSRF relationship. Targeted recheck on 2026-12-19 aligned the CSP introduction with the Japanese source and current OWASP guidance: CSP is a supplementary layer that can limit XSS impact, not a primary/root-cause defense."
+          "note": "Compared this edition section by section with Japanese, including stored/reflected/DOM-based XSS, same-origin script impact, CSRF flow assumptions, defense options, and the XSS/CSRF relationship. Targeted recheck on 2026-12-19 aligned the CSP introduction with the Japanese source and current OWASP guidance: CSP is a supplementary layer that can limit XSS impact, not a primary/root-cause defense. Current OWASP CSRF guidance and MDN Set-Cookie were checked on 2026-12-22; the new distinction between explicit and default Lax, including the default-only two-minute POST exception, is aligned in the source and all translations."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked local terms for output encoding/context, CSP, HttpOnly, CSRF synchronizer token, double-submit, same-site vs same-origin, and SameSite cookie modes. Rechecked the localized CSP wording as an additional defense layer; resource restriction wording no longer implies that a host allowlist is the only CSP model."
+          "note": "Checked local terms for output encoding/context, CSP, HttpOnly, CSRF synchronizer token, double-submit, same-site vs same-origin, and SameSite cookie modes. Rechecked the localized CSP wording as an additional defense layer; resource restriction wording no longer implies that a host allowlist is the only CSP model. Clarified explicit SameSite=Lax versus browser-default Lax when the attribute is omitted."
         },
         "mathematics": {
           "status": "not_applicable",
@@ -27,10 +27,10 @@
         },
         "links": {
           "status": "checked",
-          "note": "All six OWASP and MDN reference URLs match Japanese across editions and were opened successfully; no localized internal article links occur. Reopened the OWASP XSS Prevention Cheat Sheet for the CSP wording update; the existing reference URL remains valid."
+          "note": "All six OWASP and MDN reference URLs match Japanese across editions and were opened successfully; no localized internal article links occur. Reopened the OWASP XSS Prevention Cheat Sheet for the CSP wording update; the existing reference URL remains valid. Reopened current OWASP CSRF Prevention and MDN Set-Cookie references on 2026-12-22 and confirmed the two-minute default-Lax exception."
         }
       },
-      "summary": "Completed a full-scope AI comparison of the en edition against Japanese. Security mechanisms, mitigation caveats, examples and references align. Confirmed that the third-party-cookie assumptions and limits of SameSite are retained. Native-editor sign-off is still needed. Targeted CSP review on 2026-12-19: softened the overstatement that CSP is an extremely powerful standalone defense, and aligned this description with OWASP guidance that CSP is an additional defense layer. Other previously reviewed article content is unchanged.",
+      "summary": "Completed a full-scope AI comparison of the en edition against Japanese. Security mechanisms, mitigation caveats, examples and references align. Confirmed that the third-party-cookie assumptions and limits of SameSite are retained. Native-editor sign-off is still needed. Targeted CSP review on 2026-12-19: softened the overstatement that CSP is an extremely powerful standalone defense, and aligned this description with OWASP guidance that CSP is an additional defense layer. Other previously reviewed article content is unchanged. Targeted current-guidance review on 2026-12-22: distinguished explicit SameSite=Lax from browsers applying Lax when the attribute is omitted, and documented the approximately two-minute cross-site POST exception for the default-only mode.",
       "limitations": [
         "Reviewer was Codex (AI); no native-speaking security editor has signed off.",
         "Code examples were checked statically but not executed; no vulnerable application was deployed or tested.",
@@ -40,19 +40,19 @@
     },
     "post/cross-site-scripting-xss-csrf-security/index.zh-cn.md": {
       "source": "post/cross-site-scripting-xss-csrf-security/index.md",
-      "sourceHash": "2515096a2a52b3ca6c95aff831b547d2bcbb9bd6e7aeaba71dc614ce9ff94770",
-      "translationHash": "cf3b43313460446fe5cdf1635a965ddc0886aefdcfdeab4af8fc5c1cbf50bf52",
-      "reviewedAt": "2026-12-19",
+      "sourceHash": "0eec85b22bc3b9c341b6a795d7d73e920c464f8437bda6242c0ecc8703c763e3",
+      "translationHash": "fa08e9009976f02fa22cbb2f5a829b94f055bcb80134d6dde13bf4854bd3aba9",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared this edition section by section with Japanese, including stored/reflected/DOM-based XSS, same-origin script impact, CSRF flow assumptions, defense options, and the XSS/CSRF relationship. Targeted recheck on 2026-12-19 aligned the CSP introduction with the Japanese source and current OWASP guidance: CSP is a supplementary layer that can limit XSS impact, not a primary/root-cause defense."
+          "note": "Compared this edition section by section with Japanese, including stored/reflected/DOM-based XSS, same-origin script impact, CSRF flow assumptions, defense options, and the XSS/CSRF relationship. Targeted recheck on 2026-12-19 aligned the CSP introduction with the Japanese source and current OWASP guidance: CSP is a supplementary layer that can limit XSS impact, not a primary/root-cause defense. Current OWASP CSRF guidance and MDN Set-Cookie were checked on 2026-12-22; the new distinction between explicit and default Lax, including the default-only two-minute POST exception, is aligned in the source and all translations."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked local terms for output encoding/context, CSP, HttpOnly, CSRF synchronizer token, double-submit, same-site vs same-origin, and SameSite cookie modes. Rechecked the localized CSP wording as an additional defense layer; resource restriction wording no longer implies that a host allowlist is the only CSP model."
+          "note": "Checked local terms for output encoding/context, CSP, HttpOnly, CSRF synchronizer token, double-submit, same-site vs same-origin, and SameSite cookie modes. Rechecked the localized CSP wording as an additional defense layer; resource restriction wording no longer implies that a host allowlist is the only CSP model. Clarified explicit SameSite=Lax versus browser-default Lax when the attribute is omitted."
         },
         "mathematics": {
           "status": "not_applicable",
@@ -64,10 +64,10 @@
         },
         "links": {
           "status": "checked",
-          "note": "All six OWASP and MDN reference URLs match Japanese across editions and were opened successfully; no localized internal article links occur. Reopened the OWASP XSS Prevention Cheat Sheet for the CSP wording update; the existing reference URL remains valid."
+          "note": "All six OWASP and MDN reference URLs match Japanese across editions and were opened successfully; no localized internal article links occur. Reopened the OWASP XSS Prevention Cheat Sheet for the CSP wording update; the existing reference URL remains valid. Reopened current OWASP CSRF Prevention and MDN Set-Cookie references on 2026-12-22 and confirmed the two-minute default-Lax exception."
         }
       },
-      "summary": "Completed a full-scope AI comparison of the zh-cn edition against Japanese. Security mechanisms, mitigation caveats, examples and references align. Confirmed that the third-party-cookie assumptions and limits of SameSite are retained. Native-editor sign-off is still needed. Targeted CSP review on 2026-12-19: softened the overstatement that CSP is an extremely powerful standalone defense, and aligned this description with OWASP guidance that CSP is an additional defense layer. Other previously reviewed article content is unchanged.",
+      "summary": "Completed a full-scope AI comparison of the zh-cn edition against Japanese. Security mechanisms, mitigation caveats, examples and references align. Confirmed that the third-party-cookie assumptions and limits of SameSite are retained. Native-editor sign-off is still needed. Targeted CSP review on 2026-12-19: softened the overstatement that CSP is an extremely powerful standalone defense, and aligned this description with OWASP guidance that CSP is an additional defense layer. Other previously reviewed article content is unchanged. Targeted current-guidance review on 2026-12-22: distinguished explicit SameSite=Lax from browsers applying Lax when the attribute is omitted, and documented the approximately two-minute cross-site POST exception for the default-only mode.",
       "limitations": [
         "Reviewer was Codex (AI); no native-speaking security editor has signed off.",
         "Code examples were checked statically but not executed; no vulnerable application was deployed or tested.",
@@ -77,19 +77,19 @@
     },
     "post/cross-site-scripting-xss-csrf-security/index.es.md": {
       "source": "post/cross-site-scripting-xss-csrf-security/index.md",
-      "sourceHash": "2515096a2a52b3ca6c95aff831b547d2bcbb9bd6e7aeaba71dc614ce9ff94770",
-      "translationHash": "71f262c3ccadfaf3bbfc367c32a55fdc50ef6c3b727627ecb3bf73b70268774e",
-      "reviewedAt": "2026-12-19",
+      "sourceHash": "0eec85b22bc3b9c341b6a795d7d73e920c464f8437bda6242c0ecc8703c763e3",
+      "translationHash": "64d68db6d1ba5ed90e33fca3298e3a5019d198a43506922f9be2ea134d4d6ea4",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared this edition section by section with Japanese, including stored/reflected/DOM-based XSS, same-origin script impact, CSRF flow assumptions, defense options, and the XSS/CSRF relationship. Targeted recheck on 2026-12-19 aligned the CSP introduction with the Japanese source and current OWASP guidance: CSP is a supplementary layer that can limit XSS impact, not a primary/root-cause defense."
+          "note": "Compared this edition section by section with Japanese, including stored/reflected/DOM-based XSS, same-origin script impact, CSRF flow assumptions, defense options, and the XSS/CSRF relationship. Targeted recheck on 2026-12-19 aligned the CSP introduction with the Japanese source and current OWASP guidance: CSP is a supplementary layer that can limit XSS impact, not a primary/root-cause defense. Current OWASP CSRF guidance and MDN Set-Cookie were checked on 2026-12-22; the new distinction between explicit and default Lax, including the default-only two-minute POST exception, is aligned in the source and all translations."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked local terms for output encoding/context, CSP, HttpOnly, CSRF synchronizer token, double-submit, same-site vs same-origin, and SameSite cookie modes. Rechecked the localized CSP wording as an additional defense layer; resource restriction wording no longer implies that a host allowlist is the only CSP model."
+          "note": "Checked local terms for output encoding/context, CSP, HttpOnly, CSRF synchronizer token, double-submit, same-site vs same-origin, and SameSite cookie modes. Rechecked the localized CSP wording as an additional defense layer; resource restriction wording no longer implies that a host allowlist is the only CSP model. Clarified explicit SameSite=Lax versus browser-default Lax when the attribute is omitted."
         },
         "mathematics": {
           "status": "not_applicable",
@@ -101,10 +101,10 @@
         },
         "links": {
           "status": "checked",
-          "note": "All six OWASP and MDN reference URLs match Japanese across editions and were opened successfully; no localized internal article links occur. Reopened the OWASP XSS Prevention Cheat Sheet for the CSP wording update; the existing reference URL remains valid."
+          "note": "All six OWASP and MDN reference URLs match Japanese across editions and were opened successfully; no localized internal article links occur. Reopened the OWASP XSS Prevention Cheat Sheet for the CSP wording update; the existing reference URL remains valid. Reopened current OWASP CSRF Prevention and MDN Set-Cookie references on 2026-12-22 and confirmed the two-minute default-Lax exception."
         }
       },
-      "summary": "Completed a full-scope AI comparison of the es edition against Japanese. Security mechanisms, mitigation caveats, examples and references align. Confirmed that the third-party-cookie assumptions and limits of SameSite are retained. Native-editor sign-off is still needed. Targeted CSP review on 2026-12-19: softened the overstatement that CSP is an extremely powerful standalone defense, and aligned this description with OWASP guidance that CSP is an additional defense layer. Other previously reviewed article content is unchanged.",
+      "summary": "Completed a full-scope AI comparison of the es edition against Japanese. Security mechanisms, mitigation caveats, examples and references align. Confirmed that the third-party-cookie assumptions and limits of SameSite are retained. Native-editor sign-off is still needed. Targeted CSP review on 2026-12-19: softened the overstatement that CSP is an extremely powerful standalone defense, and aligned this description with OWASP guidance that CSP is an additional defense layer. Other previously reviewed article content is unchanged. Targeted current-guidance review on 2026-12-22: distinguished explicit SameSite=Lax from browsers applying Lax when the attribute is omitted, and documented the approximately two-minute cross-site POST exception for the default-only mode.",
       "limitations": [
         "Reviewer was Codex (AI); no native-speaking security editor has signed off.",
         "Code examples were checked statically but not executed; no vulnerable application was deployed or tested.",
@@ -114,19 +114,19 @@
     },
     "post/cross-site-scripting-xss-csrf-security/index.ko.md": {
       "source": "post/cross-site-scripting-xss-csrf-security/index.md",
-      "sourceHash": "2515096a2a52b3ca6c95aff831b547d2bcbb9bd6e7aeaba71dc614ce9ff94770",
-      "translationHash": "36118f8902cefafdd0bbb385956625599e97afa6cb8247caf359730e6194ad27",
-      "reviewedAt": "2026-12-19",
+      "sourceHash": "0eec85b22bc3b9c341b6a795d7d73e920c464f8437bda6242c0ecc8703c763e3",
+      "translationHash": "c448cac5865ba202294ef6d275642511700287440381469b8ef1cf7c68bdd457",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared this edition section by section with Japanese, including stored/reflected/DOM-based XSS, same-origin script impact, CSRF flow assumptions, defense options, and the XSS/CSRF relationship. Targeted recheck on 2026-12-19 aligned the CSP introduction with the Japanese source and current OWASP guidance: CSP is a supplementary layer that can limit XSS impact, not a primary/root-cause defense."
+          "note": "Compared this edition section by section with Japanese, including stored/reflected/DOM-based XSS, same-origin script impact, CSRF flow assumptions, defense options, and the XSS/CSRF relationship. Targeted recheck on 2026-12-19 aligned the CSP introduction with the Japanese source and current OWASP guidance: CSP is a supplementary layer that can limit XSS impact, not a primary/root-cause defense. Current OWASP CSRF guidance and MDN Set-Cookie were checked on 2026-12-22; the new distinction between explicit and default Lax, including the default-only two-minute POST exception, is aligned in the source and all translations."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked local terms for output encoding/context, CSP, HttpOnly, CSRF synchronizer token, double-submit, same-site vs same-origin, and SameSite cookie modes. Rechecked the localized CSP wording as an additional defense layer; resource restriction wording no longer implies that a host allowlist is the only CSP model."
+          "note": "Checked local terms for output encoding/context, CSP, HttpOnly, CSRF synchronizer token, double-submit, same-site vs same-origin, and SameSite cookie modes. Rechecked the localized CSP wording as an additional defense layer; resource restriction wording no longer implies that a host allowlist is the only CSP model. Clarified explicit SameSite=Lax versus browser-default Lax when the attribute is omitted."
         },
         "mathematics": {
           "status": "not_applicable",
@@ -138,10 +138,10 @@
         },
         "links": {
           "status": "checked",
-          "note": "All six OWASP and MDN reference URLs match Japanese across editions and were opened successfully; no localized internal article links occur. Reopened the OWASP XSS Prevention Cheat Sheet for the CSP wording update; the existing reference URL remains valid."
+          "note": "All six OWASP and MDN reference URLs match Japanese across editions and were opened successfully; no localized internal article links occur. Reopened the OWASP XSS Prevention Cheat Sheet for the CSP wording update; the existing reference URL remains valid. Reopened current OWASP CSRF Prevention and MDN Set-Cookie references on 2026-12-22 and confirmed the two-minute default-Lax exception."
         }
       },
-      "summary": "Completed a full-scope AI comparison of the ko edition against Japanese. Security mechanisms, mitigation caveats, examples and references align. Confirmed that the third-party-cookie assumptions and limits of SameSite are retained. Native-editor sign-off is still needed. Targeted CSP review on 2026-12-19: softened the overstatement that CSP is an extremely powerful standalone defense, and aligned this description with OWASP guidance that CSP is an additional defense layer. Other previously reviewed article content is unchanged.",
+      "summary": "Completed a full-scope AI comparison of the ko edition against Japanese. Security mechanisms, mitigation caveats, examples and references align. Confirmed that the third-party-cookie assumptions and limits of SameSite are retained. Native-editor sign-off is still needed. Targeted CSP review on 2026-12-19: softened the overstatement that CSP is an extremely powerful standalone defense, and aligned this description with OWASP guidance that CSP is an additional defense layer. Other previously reviewed article content is unchanged. Targeted current-guidance review on 2026-12-22: distinguished explicit SameSite=Lax from browsers applying Lax when the attribute is omitted, and documented the approximately two-minute cross-site POST exception for the default-only mode.",
       "limitations": [
         "Reviewer was Codex (AI); no native-speaking security editor has signed off.",
         "Code examples were checked statically but not executed; no vulnerable application was deployed or tested.",
@@ -151,19 +151,19 @@
     },
     "post/cross-site-scripting-xss-csrf-security/index.pt.md": {
       "source": "post/cross-site-scripting-xss-csrf-security/index.md",
-      "sourceHash": "2515096a2a52b3ca6c95aff831b547d2bcbb9bd6e7aeaba71dc614ce9ff94770",
-      "translationHash": "181b2d39d7d098b17825901c744fb51a624d5cfbc08562419a185f8ed1d159b8",
-      "reviewedAt": "2026-12-19",
+      "sourceHash": "0eec85b22bc3b9c341b6a795d7d73e920c464f8437bda6242c0ecc8703c763e3",
+      "translationHash": "600ae507d8733c91aa5952b0ff74d28bf41abf0e05466aa563be6947e986498f",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared this edition section by section with Japanese, including stored/reflected/DOM-based XSS, same-origin script impact, CSRF flow assumptions, defense options, and the XSS/CSRF relationship. Targeted recheck on 2026-12-19 aligned the CSP introduction with the Japanese source and current OWASP guidance: CSP is a supplementary layer that can limit XSS impact, not a primary/root-cause defense."
+          "note": "Compared this edition section by section with Japanese, including stored/reflected/DOM-based XSS, same-origin script impact, CSRF flow assumptions, defense options, and the XSS/CSRF relationship. Targeted recheck on 2026-12-19 aligned the CSP introduction with the Japanese source and current OWASP guidance: CSP is a supplementary layer that can limit XSS impact, not a primary/root-cause defense. Current OWASP CSRF guidance and MDN Set-Cookie were checked on 2026-12-22; the new distinction between explicit and default Lax, including the default-only two-minute POST exception, is aligned in the source and all translations."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked local terms for output encoding/context, CSP, HttpOnly, CSRF synchronizer token, double-submit, same-site vs same-origin, and SameSite cookie modes. Rechecked the localized CSP wording as an additional defense layer; resource restriction wording no longer implies that a host allowlist is the only CSP model."
+          "note": "Checked local terms for output encoding/context, CSP, HttpOnly, CSRF synchronizer token, double-submit, same-site vs same-origin, and SameSite cookie modes. Rechecked the localized CSP wording as an additional defense layer; resource restriction wording no longer implies that a host allowlist is the only CSP model. Clarified explicit SameSite=Lax versus browser-default Lax when the attribute is omitted."
         },
         "mathematics": {
           "status": "not_applicable",
@@ -175,10 +175,10 @@
         },
         "links": {
           "status": "checked",
-          "note": "All six OWASP and MDN reference URLs match Japanese across editions and were opened successfully; no localized internal article links occur. Reopened the OWASP XSS Prevention Cheat Sheet for the CSP wording update; the existing reference URL remains valid."
+          "note": "All six OWASP and MDN reference URLs match Japanese across editions and were opened successfully; no localized internal article links occur. Reopened the OWASP XSS Prevention Cheat Sheet for the CSP wording update; the existing reference URL remains valid. Reopened current OWASP CSRF Prevention and MDN Set-Cookie references on 2026-12-22 and confirmed the two-minute default-Lax exception."
         }
       },
-      "summary": "Completed a full-scope AI comparison of the pt edition against Japanese. Security mechanisms, mitigation caveats, examples and references align. Confirmed that the third-party-cookie assumptions and limits of SameSite are retained. Native-editor sign-off is still needed. Targeted CSP review on 2026-12-19: softened the overstatement that CSP is an extremely powerful standalone defense, and aligned this description with OWASP guidance that CSP is an additional defense layer. Other previously reviewed article content is unchanged.",
+      "summary": "Completed a full-scope AI comparison of the pt edition against Japanese. Security mechanisms, mitigation caveats, examples and references align. Confirmed that the third-party-cookie assumptions and limits of SameSite are retained. Native-editor sign-off is still needed. Targeted CSP review on 2026-12-19: softened the overstatement that CSP is an extremely powerful standalone defense, and aligned this description with OWASP guidance that CSP is an additional defense layer. Other previously reviewed article content is unchanged. Targeted current-guidance review on 2026-12-22: distinguished explicit SameSite=Lax from browsers applying Lax when the attribute is omitted, and documented the approximately two-minute cross-site POST exception for the default-only mode.",
       "limitations": [
         "Reviewer was Codex (AI); no native-speaking security editor has signed off.",
         "Code examples were checked statically but not executed; no vulnerable application was deployed or tested.",
@@ -188,19 +188,19 @@
     },
     "post/cross-site-scripting-xss-csrf-security/index.th.md": {
       "source": "post/cross-site-scripting-xss-csrf-security/index.md",
-      "sourceHash": "2515096a2a52b3ca6c95aff831b547d2bcbb9bd6e7aeaba71dc614ce9ff94770",
-      "translationHash": "71337dc4e9fca60fecf907e681d70c9e7d02cb7cf527064dd4d87338d776c523",
-      "reviewedAt": "2026-12-19",
+      "sourceHash": "0eec85b22bc3b9c341b6a795d7d73e920c464f8437bda6242c0ecc8703c763e3",
+      "translationHash": "e31c2df83f2fd90b27aeed7869cc8828f8a39cb6fc2ed5dc15daf2dcc8b2c5f7",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared this edition section by section with Japanese, including stored/reflected/DOM-based XSS, same-origin script impact, CSRF flow assumptions, defense options, and the XSS/CSRF relationship. Targeted recheck on 2026-12-19 aligned the CSP introduction with the Japanese source and current OWASP guidance: CSP is a supplementary layer that can limit XSS impact, not a primary/root-cause defense."
+          "note": "Compared this edition section by section with Japanese, including stored/reflected/DOM-based XSS, same-origin script impact, CSRF flow assumptions, defense options, and the XSS/CSRF relationship. Targeted recheck on 2026-12-19 aligned the CSP introduction with the Japanese source and current OWASP guidance: CSP is a supplementary layer that can limit XSS impact, not a primary/root-cause defense. Current OWASP CSRF guidance and MDN Set-Cookie were checked on 2026-12-22; the new distinction between explicit and default Lax, including the default-only two-minute POST exception, is aligned in the source and all translations."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked local terms for output encoding/context, CSP, HttpOnly, CSRF synchronizer token, double-submit, same-site vs same-origin, and SameSite cookie modes. Rechecked the localized CSP wording as an additional defense layer; resource restriction wording no longer implies that a host allowlist is the only CSP model."
+          "note": "Checked local terms for output encoding/context, CSP, HttpOnly, CSRF synchronizer token, double-submit, same-site vs same-origin, and SameSite cookie modes. Rechecked the localized CSP wording as an additional defense layer; resource restriction wording no longer implies that a host allowlist is the only CSP model. Clarified explicit SameSite=Lax versus browser-default Lax when the attribute is omitted."
         },
         "mathematics": {
           "status": "not_applicable",
@@ -212,10 +212,10 @@
         },
         "links": {
           "status": "checked",
-          "note": "All six OWASP and MDN reference URLs match Japanese across editions and were opened successfully; no localized internal article links occur. Reopened the OWASP XSS Prevention Cheat Sheet for the CSP wording update; the existing reference URL remains valid."
+          "note": "All six OWASP and MDN reference URLs match Japanese across editions and were opened successfully; no localized internal article links occur. Reopened the OWASP XSS Prevention Cheat Sheet for the CSP wording update; the existing reference URL remains valid. Reopened current OWASP CSRF Prevention and MDN Set-Cookie references on 2026-12-22 and confirmed the two-minute default-Lax exception."
         }
       },
-      "summary": "Completed a full-scope AI comparison of the th edition against Japanese. Security mechanisms, mitigation caveats, examples and references align. Confirmed that the third-party-cookie assumptions and limits of SameSite are retained. Native-editor sign-off is still needed. Targeted CSP review on 2026-12-19: softened the overstatement that CSP is an extremely powerful standalone defense, and aligned this description with OWASP guidance that CSP is an additional defense layer. Other previously reviewed article content is unchanged.",
+      "summary": "Completed a full-scope AI comparison of the th edition against Japanese. Security mechanisms, mitigation caveats, examples and references align. Confirmed that the third-party-cookie assumptions and limits of SameSite are retained. Native-editor sign-off is still needed. Targeted CSP review on 2026-12-19: softened the overstatement that CSP is an extremely powerful standalone defense, and aligned this description with OWASP guidance that CSP is an additional defense layer. Other previously reviewed article content is unchanged. Targeted current-guidance review on 2026-12-22: distinguished explicit SameSite=Lax from browsers applying Lax when the attribute is omitted, and documented the approximately two-minute cross-site POST exception for the default-only mode.",
       "limitations": [
         "Reviewer was Codex (AI); no native-speaking security editor has signed off.",
         "Code examples were checked statically but not executed; no vulnerable application was deployed or tested.",
@@ -225,19 +225,19 @@
     },
     "post/cross-site-scripting-xss-csrf-security/index.zh-tw.md": {
       "source": "post/cross-site-scripting-xss-csrf-security/index.md",
-      "sourceHash": "2515096a2a52b3ca6c95aff831b547d2bcbb9bd6e7aeaba71dc614ce9ff94770",
-      "translationHash": "4c29ab9d7b24d7585326c0adf233d0ee1b957e023214c30f3ff6186ddff2be40",
-      "reviewedAt": "2026-12-19",
+      "sourceHash": "0eec85b22bc3b9c341b6a795d7d73e920c464f8437bda6242c0ecc8703c763e3",
+      "translationHash": "da705cd570a6f01c834480644754acf2343a13c15e9c85b9d842437a285d0570",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared this edition section by section with Japanese, including stored/reflected/DOM-based XSS, same-origin script impact, CSRF flow assumptions, defense options, and the XSS/CSRF relationship. Targeted recheck on 2026-12-19 aligned the CSP introduction with the Japanese source and current OWASP guidance: CSP is a supplementary layer that can limit XSS impact, not a primary/root-cause defense."
+          "note": "Compared this edition section by section with Japanese, including stored/reflected/DOM-based XSS, same-origin script impact, CSRF flow assumptions, defense options, and the XSS/CSRF relationship. Targeted recheck on 2026-12-19 aligned the CSP introduction with the Japanese source and current OWASP guidance: CSP is a supplementary layer that can limit XSS impact, not a primary/root-cause defense. Current OWASP CSRF guidance and MDN Set-Cookie were checked on 2026-12-22; the new distinction between explicit and default Lax, including the default-only two-minute POST exception, is aligned in the source and all translations."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked local terms for output encoding/context, CSP, HttpOnly, CSRF synchronizer token, double-submit, same-site vs same-origin, and SameSite cookie modes. Rechecked the localized CSP wording as an additional defense layer; resource restriction wording no longer implies that a host allowlist is the only CSP model."
+          "note": "Checked local terms for output encoding/context, CSP, HttpOnly, CSRF synchronizer token, double-submit, same-site vs same-origin, and SameSite cookie modes. Rechecked the localized CSP wording as an additional defense layer; resource restriction wording no longer implies that a host allowlist is the only CSP model. Clarified explicit SameSite=Lax versus browser-default Lax when the attribute is omitted."
         },
         "mathematics": {
           "status": "not_applicable",
@@ -249,10 +249,10 @@
         },
         "links": {
           "status": "checked",
-          "note": "All six OWASP and MDN reference URLs match Japanese across editions and were opened successfully; no localized internal article links occur. Reopened the OWASP XSS Prevention Cheat Sheet for the CSP wording update; the existing reference URL remains valid."
+          "note": "All six OWASP and MDN reference URLs match Japanese across editions and were opened successfully; no localized internal article links occur. Reopened the OWASP XSS Prevention Cheat Sheet for the CSP wording update; the existing reference URL remains valid. Reopened current OWASP CSRF Prevention and MDN Set-Cookie references on 2026-12-22 and confirmed the two-minute default-Lax exception."
         }
       },
-      "summary": "Completed a full-scope AI comparison of the zh-tw edition against Japanese. Security mechanisms, mitigation caveats, examples and references align. Confirmed that the third-party-cookie assumptions and limits of SameSite are retained. Native-editor sign-off is still needed. Targeted CSP review on 2026-12-19: softened the overstatement that CSP is an extremely powerful standalone defense, and aligned this description with OWASP guidance that CSP is an additional defense layer. Other previously reviewed article content is unchanged.",
+      "summary": "Completed a full-scope AI comparison of the zh-tw edition against Japanese. Security mechanisms, mitigation caveats, examples and references align. Confirmed that the third-party-cookie assumptions and limits of SameSite are retained. Native-editor sign-off is still needed. Targeted CSP review on 2026-12-19: softened the overstatement that CSP is an extremely powerful standalone defense, and aligned this description with OWASP guidance that CSP is an additional defense layer. Other previously reviewed article content is unchanged. Targeted current-guidance review on 2026-12-22: distinguished explicit SameSite=Lax from browsers applying Lax when the attribute is omitted, and documented the approximately two-minute cross-site POST exception for the default-only mode.",
       "limitations": [
         "Reviewer was Codex (AI); no native-speaking security editor has signed off.",
         "Code examples were checked statically but not executed; no vulnerable application was deployed or tested.",
@@ -262,19 +262,19 @@
     },
     "post/cross-site-scripting-xss-csrf-security/index.hi.md": {
       "source": "post/cross-site-scripting-xss-csrf-security/index.md",
-      "sourceHash": "2515096a2a52b3ca6c95aff831b547d2bcbb9bd6e7aeaba71dc614ce9ff94770",
-      "translationHash": "c24faf4f03aefa66d252d92cb982e70890bbb6d60d13f8aab6fcfc99ed19df2d",
-      "reviewedAt": "2026-12-19",
+      "sourceHash": "0eec85b22bc3b9c341b6a795d7d73e920c464f8437bda6242c0ecc8703c763e3",
+      "translationHash": "bf935a9a9699a25e30903e9fb3ad9bee587b2775f1c99c141041d7129828b9ef",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared this edition section by section with Japanese, including stored/reflected/DOM-based XSS, same-origin script impact, CSRF flow assumptions, defense options, and the XSS/CSRF relationship. Targeted recheck on 2026-12-19 aligned the CSP introduction with the Japanese source and current OWASP guidance: CSP is a supplementary layer that can limit XSS impact, not a primary/root-cause defense."
+          "note": "Compared this edition section by section with Japanese, including stored/reflected/DOM-based XSS, same-origin script impact, CSRF flow assumptions, defense options, and the XSS/CSRF relationship. Targeted recheck on 2026-12-19 aligned the CSP introduction with the Japanese source and current OWASP guidance: CSP is a supplementary layer that can limit XSS impact, not a primary/root-cause defense. Current OWASP CSRF guidance and MDN Set-Cookie were checked on 2026-12-22; the new distinction between explicit and default Lax, including the default-only two-minute POST exception, is aligned in the source and all translations."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked local terms for output encoding/context, CSP, HttpOnly, CSRF synchronizer token, double-submit, same-site vs same-origin, and SameSite cookie modes. Rechecked the localized CSP wording as an additional defense layer; resource restriction wording no longer implies that a host allowlist is the only CSP model."
+          "note": "Checked local terms for output encoding/context, CSP, HttpOnly, CSRF synchronizer token, double-submit, same-site vs same-origin, and SameSite cookie modes. Rechecked the localized CSP wording as an additional defense layer; resource restriction wording no longer implies that a host allowlist is the only CSP model. Clarified explicit SameSite=Lax versus browser-default Lax when the attribute is omitted."
         },
         "mathematics": {
           "status": "not_applicable",
@@ -286,10 +286,10 @@
         },
         "links": {
           "status": "checked",
-          "note": "All six OWASP and MDN reference URLs match Japanese across editions and were opened successfully; no localized internal article links occur. Reopened the OWASP XSS Prevention Cheat Sheet for the CSP wording update; the existing reference URL remains valid."
+          "note": "All six OWASP and MDN reference URLs match Japanese across editions and were opened successfully; no localized internal article links occur. Reopened the OWASP XSS Prevention Cheat Sheet for the CSP wording update; the existing reference URL remains valid. Reopened current OWASP CSRF Prevention and MDN Set-Cookie references on 2026-12-22 and confirmed the two-minute default-Lax exception."
         }
       },
-      "summary": "Completed a full-scope AI comparison of the hi edition against Japanese. Security mechanisms, mitigation caveats, examples and references align. Confirmed that the third-party-cookie assumptions and limits of SameSite are retained. Native-editor sign-off is still needed. Targeted CSP review on 2026-12-19: softened the overstatement that CSP is an extremely powerful standalone defense, and aligned this description with OWASP guidance that CSP is an additional defense layer. Other previously reviewed article content is unchanged.",
+      "summary": "Completed a full-scope AI comparison of the hi edition against Japanese. Security mechanisms, mitigation caveats, examples and references align. Confirmed that the third-party-cookie assumptions and limits of SameSite are retained. Native-editor sign-off is still needed. Targeted CSP review on 2026-12-19: softened the overstatement that CSP is an extremely powerful standalone defense, and aligned this description with OWASP guidance that CSP is an additional defense layer. Other previously reviewed article content is unchanged. Targeted current-guidance review on 2026-12-22: distinguished explicit SameSite=Lax from browsers applying Lax when the attribute is omitted, and documented the approximately two-minute cross-site POST exception for the default-only mode.",
       "limitations": [
         "Reviewer was Codex (AI); no native-speaking security editor has signed off.",
         "Code examples were checked statically but not executed; no vulnerable application was deployed or tested.",
@@ -299,19 +299,19 @@
     },
     "post/cross-site-scripting-xss-csrf-security/index.fr.md": {
       "source": "post/cross-site-scripting-xss-csrf-security/index.md",
-      "sourceHash": "2515096a2a52b3ca6c95aff831b547d2bcbb9bd6e7aeaba71dc614ce9ff94770",
-      "translationHash": "a34257fd6c2f3014cbd47bb42d9cab75acff3a6656001306469f15cf108f7dc8",
-      "reviewedAt": "2026-12-19",
+      "sourceHash": "0eec85b22bc3b9c341b6a795d7d73e920c464f8437bda6242c0ecc8703c763e3",
+      "translationHash": "8ed359f88c8f528308e3843b96fb11c722357fce3dbe1995889262ebb66afcde",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared this edition section by section with Japanese, including stored/reflected/DOM-based XSS, same-origin script impact, CSRF flow assumptions, defense options, and the XSS/CSRF relationship. Targeted recheck on 2026-12-19 aligned the CSP introduction with the Japanese source and current OWASP guidance: CSP is a supplementary layer that can limit XSS impact, not a primary/root-cause defense."
+          "note": "Compared this edition section by section with Japanese, including stored/reflected/DOM-based XSS, same-origin script impact, CSRF flow assumptions, defense options, and the XSS/CSRF relationship. Targeted recheck on 2026-12-19 aligned the CSP introduction with the Japanese source and current OWASP guidance: CSP is a supplementary layer that can limit XSS impact, not a primary/root-cause defense. Current OWASP CSRF guidance and MDN Set-Cookie were checked on 2026-12-22; the new distinction between explicit and default Lax, including the default-only two-minute POST exception, is aligned in the source and all translations."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked local terms for output encoding/context, CSP, HttpOnly, CSRF synchronizer token, double-submit, same-site vs same-origin, and SameSite cookie modes. Rechecked the localized CSP wording as an additional defense layer; resource restriction wording no longer implies that a host allowlist is the only CSP model."
+          "note": "Checked local terms for output encoding/context, CSP, HttpOnly, CSRF synchronizer token, double-submit, same-site vs same-origin, and SameSite cookie modes. Rechecked the localized CSP wording as an additional defense layer; resource restriction wording no longer implies that a host allowlist is the only CSP model. Clarified explicit SameSite=Lax versus browser-default Lax when the attribute is omitted."
         },
         "mathematics": {
           "status": "not_applicable",
@@ -323,10 +323,10 @@
         },
         "links": {
           "status": "checked",
-          "note": "All six OWASP and MDN reference URLs match Japanese across editions and were opened successfully; no localized internal article links occur. Reopened the OWASP XSS Prevention Cheat Sheet for the CSP wording update; the existing reference URL remains valid."
+          "note": "All six OWASP and MDN reference URLs match Japanese across editions and were opened successfully; no localized internal article links occur. Reopened the OWASP XSS Prevention Cheat Sheet for the CSP wording update; the existing reference URL remains valid. Reopened current OWASP CSRF Prevention and MDN Set-Cookie references on 2026-12-22 and confirmed the two-minute default-Lax exception."
         }
       },
-      "summary": "Completed a full-scope AI comparison of the fr edition against Japanese. Security mechanisms, mitigation caveats, examples and references align. Confirmed that the third-party-cookie assumptions and limits of SameSite are retained. Native-editor sign-off is still needed. Targeted CSP review on 2026-12-19: softened the overstatement that CSP is an extremely powerful standalone defense, and aligned this description with OWASP guidance that CSP is an additional defense layer. Other previously reviewed article content is unchanged.",
+      "summary": "Completed a full-scope AI comparison of the fr edition against Japanese. Security mechanisms, mitigation caveats, examples and references align. Confirmed that the third-party-cookie assumptions and limits of SameSite are retained. Native-editor sign-off is still needed. Targeted CSP review on 2026-12-19: softened the overstatement that CSP is an extremely powerful standalone defense, and aligned this description with OWASP guidance that CSP is an additional defense layer. Other previously reviewed article content is unchanged. Targeted current-guidance review on 2026-12-22: distinguished explicit SameSite=Lax from browsers applying Lax when the attribute is omitted, and documented the approximately two-minute cross-site POST exception for the default-only mode.",
       "limitations": [
         "Reviewer was Codex (AI); no native-speaking security editor has signed off.",
         "Code examples were checked statically but not executed; no vulnerable application was deployed or tested.",
@@ -336,19 +336,19 @@
     },
     "post/cross-site-scripting-xss-csrf-security/index.de.md": {
       "source": "post/cross-site-scripting-xss-csrf-security/index.md",
-      "sourceHash": "2515096a2a52b3ca6c95aff831b547d2bcbb9bd6e7aeaba71dc614ce9ff94770",
-      "translationHash": "eb5ce70890886b33ccdc21f23ef995592da72e17f4d6e1b1ecbb1abe00718151",
-      "reviewedAt": "2026-12-19",
+      "sourceHash": "0eec85b22bc3b9c341b6a795d7d73e920c464f8437bda6242c0ecc8703c763e3",
+      "translationHash": "c716088d31afdb79706d52cab34c657d9b63d94f858e358012b06174cb01fe40",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared this edition section by section with Japanese, including stored/reflected/DOM-based XSS, same-origin script impact, CSRF flow assumptions, defense options, and the XSS/CSRF relationship. Targeted recheck on 2026-12-19 aligned the CSP introduction with the Japanese source and current OWASP guidance: CSP is a supplementary layer that can limit XSS impact, not a primary/root-cause defense."
+          "note": "Compared this edition section by section with Japanese, including stored/reflected/DOM-based XSS, same-origin script impact, CSRF flow assumptions, defense options, and the XSS/CSRF relationship. Targeted recheck on 2026-12-19 aligned the CSP introduction with the Japanese source and current OWASP guidance: CSP is a supplementary layer that can limit XSS impact, not a primary/root-cause defense. Current OWASP CSRF guidance and MDN Set-Cookie were checked on 2026-12-22; the new distinction between explicit and default Lax, including the default-only two-minute POST exception, is aligned in the source and all translations."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked local terms for output encoding/context, CSP, HttpOnly, CSRF synchronizer token, double-submit, same-site vs same-origin, and SameSite cookie modes. Rechecked the localized CSP wording as an additional defense layer; resource restriction wording no longer implies that a host allowlist is the only CSP model."
+          "note": "Checked local terms for output encoding/context, CSP, HttpOnly, CSRF synchronizer token, double-submit, same-site vs same-origin, and SameSite cookie modes. Rechecked the localized CSP wording as an additional defense layer; resource restriction wording no longer implies that a host allowlist is the only CSP model. Clarified explicit SameSite=Lax versus browser-default Lax when the attribute is omitted."
         },
         "mathematics": {
           "status": "not_applicable",
@@ -360,10 +360,10 @@
         },
         "links": {
           "status": "checked",
-          "note": "All six OWASP and MDN reference URLs match Japanese across editions and were opened successfully; no localized internal article links occur. Reopened the OWASP XSS Prevention Cheat Sheet for the CSP wording update; the existing reference URL remains valid."
+          "note": "All six OWASP and MDN reference URLs match Japanese across editions and were opened successfully; no localized internal article links occur. Reopened the OWASP XSS Prevention Cheat Sheet for the CSP wording update; the existing reference URL remains valid. Reopened current OWASP CSRF Prevention and MDN Set-Cookie references on 2026-12-22 and confirmed the two-minute default-Lax exception."
         }
       },
-      "summary": "Completed a full-scope AI comparison of the de edition against Japanese. Security mechanisms, mitigation caveats, examples and references align. Confirmed that the third-party-cookie assumptions and limits of SameSite are retained. Native-editor sign-off is still needed. Targeted CSP review on 2026-12-19: softened the overstatement that CSP is an extremely powerful standalone defense, and aligned this description with OWASP guidance that CSP is an additional defense layer. Other previously reviewed article content is unchanged.",
+      "summary": "Completed a full-scope AI comparison of the de edition against Japanese. Security mechanisms, mitigation caveats, examples and references align. Confirmed that the third-party-cookie assumptions and limits of SameSite are retained. Native-editor sign-off is still needed. Targeted CSP review on 2026-12-19: softened the overstatement that CSP is an extremely powerful standalone defense, and aligned this description with OWASP guidance that CSP is an additional defense layer. Other previously reviewed article content is unchanged. Targeted current-guidance review on 2026-12-22: distinguished explicit SameSite=Lax from browsers applying Lax when the attribute is omitted, and documented the approximately two-minute cross-site POST exception for the default-only mode.",
       "limitations": [
         "Reviewer was Codex (AI); no native-speaking security editor has signed off.",
         "Code examples were checked statically but not executed; no vulnerable application was deployed or tested.",
@@ -373,19 +373,19 @@
     },
     "post/cross-site-scripting-xss-csrf-security/index.ar.md": {
       "source": "post/cross-site-scripting-xss-csrf-security/index.md",
-      "sourceHash": "2515096a2a52b3ca6c95aff831b547d2bcbb9bd6e7aeaba71dc614ce9ff94770",
-      "translationHash": "aa0cc75fc1ff639adda4e6ac5e371a9d4c79a7b7136987143495fd60d09b441f",
-      "reviewedAt": "2026-12-19",
+      "sourceHash": "0eec85b22bc3b9c341b6a795d7d73e920c464f8437bda6242c0ecc8703c763e3",
+      "translationHash": "95a8cc6b05f7a53de992ee54bc53981bd4e4892fb02c4f16026e1702a729f38b",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared this edition section by section with Japanese, including stored/reflected/DOM-based XSS, same-origin script impact, CSRF flow assumptions, defense options, and the XSS/CSRF relationship. Targeted recheck on 2026-12-19 aligned the CSP introduction with the Japanese source and current OWASP guidance: CSP is a supplementary layer that can limit XSS impact, not a primary/root-cause defense."
+          "note": "Compared this edition section by section with Japanese, including stored/reflected/DOM-based XSS, same-origin script impact, CSRF flow assumptions, defense options, and the XSS/CSRF relationship. Targeted recheck on 2026-12-19 aligned the CSP introduction with the Japanese source and current OWASP guidance: CSP is a supplementary layer that can limit XSS impact, not a primary/root-cause defense. Current OWASP CSRF guidance and MDN Set-Cookie were checked on 2026-12-22; the new distinction between explicit and default Lax, including the default-only two-minute POST exception, is aligned in the source and all translations."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked local terms for output encoding/context, CSP, HttpOnly, CSRF synchronizer token, double-submit, same-site vs same-origin, and SameSite cookie modes. Rechecked the localized CSP wording as an additional defense layer; resource restriction wording no longer implies that a host allowlist is the only CSP model."
+          "note": "Checked local terms for output encoding/context, CSP, HttpOnly, CSRF synchronizer token, double-submit, same-site vs same-origin, and SameSite cookie modes. Rechecked the localized CSP wording as an additional defense layer; resource restriction wording no longer implies that a host allowlist is the only CSP model. Clarified explicit SameSite=Lax versus browser-default Lax when the attribute is omitted."
         },
         "mathematics": {
           "status": "not_applicable",
@@ -397,10 +397,10 @@
         },
         "links": {
           "status": "checked",
-          "note": "All six OWASP and MDN reference URLs match Japanese across editions and were opened successfully; no localized internal article links occur. Reopened the OWASP XSS Prevention Cheat Sheet for the CSP wording update; the existing reference URL remains valid."
+          "note": "All six OWASP and MDN reference URLs match Japanese across editions and were opened successfully; no localized internal article links occur. Reopened the OWASP XSS Prevention Cheat Sheet for the CSP wording update; the existing reference URL remains valid. Reopened current OWASP CSRF Prevention and MDN Set-Cookie references on 2026-12-22 and confirmed the two-minute default-Lax exception."
         }
       },
-      "summary": "Completed a full-scope AI comparison of the ar edition against Japanese. Security mechanisms, mitigation caveats, examples and references align. Confirmed that the third-party-cookie assumptions and limits of SameSite are retained. Native-editor sign-off is still needed. Targeted CSP review on 2026-12-19: softened the overstatement that CSP is an extremely powerful standalone defense, and aligned this description with OWASP guidance that CSP is an additional defense layer. Other previously reviewed article content is unchanged.",
+      "summary": "Completed a full-scope AI comparison of the ar edition against Japanese. Security mechanisms, mitigation caveats, examples and references align. Confirmed that the third-party-cookie assumptions and limits of SameSite are retained. Native-editor sign-off is still needed. Targeted CSP review on 2026-12-19: softened the overstatement that CSP is an extremely powerful standalone defense, and aligned this description with OWASP guidance that CSP is an additional defense layer. Other previously reviewed article content is unchanged. Targeted current-guidance review on 2026-12-22: distinguished explicit SameSite=Lax from browsers applying Lax when the attribute is omitted, and documented the approximately two-minute cross-site POST exception for the default-only mode.",
       "limitations": [
         "Reviewer was Codex (AI); no native-speaking security editor has signed off.",
         "Code examples were checked statically but not executed; no vulnerable application was deployed or tested.",
@@ -410,19 +410,19 @@
     },
     "post/cross-site-scripting-xss-csrf-security/index.ru.md": {
       "source": "post/cross-site-scripting-xss-csrf-security/index.md",
-      "sourceHash": "2515096a2a52b3ca6c95aff831b547d2bcbb9bd6e7aeaba71dc614ce9ff94770",
-      "translationHash": "6238879a563f1c51052e8a42f28331d4f4141822d226f4565c066fc6a62cd497",
-      "reviewedAt": "2026-12-19",
+      "sourceHash": "0eec85b22bc3b9c341b6a795d7d73e920c464f8437bda6242c0ecc8703c763e3",
+      "translationHash": "d3a8bc7e059e4a0833018603beafd4d800df24249aa20a36251cb564d039b39e",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared this edition section by section with Japanese, including stored/reflected/DOM-based XSS, same-origin script impact, CSRF flow assumptions, defense options, and the XSS/CSRF relationship. Targeted recheck on 2026-12-19 aligned the CSP introduction with the Japanese source and current OWASP guidance: CSP is a supplementary layer that can limit XSS impact, not a primary/root-cause defense."
+          "note": "Compared this edition section by section with Japanese, including stored/reflected/DOM-based XSS, same-origin script impact, CSRF flow assumptions, defense options, and the XSS/CSRF relationship. Targeted recheck on 2026-12-19 aligned the CSP introduction with the Japanese source and current OWASP guidance: CSP is a supplementary layer that can limit XSS impact, not a primary/root-cause defense. Current OWASP CSRF guidance and MDN Set-Cookie were checked on 2026-12-22; the new distinction between explicit and default Lax, including the default-only two-minute POST exception, is aligned in the source and all translations."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked local terms for output encoding/context, CSP, HttpOnly, CSRF synchronizer token, double-submit, same-site vs same-origin, and SameSite cookie modes. Rechecked the localized CSP wording as an additional defense layer; resource restriction wording no longer implies that a host allowlist is the only CSP model."
+          "note": "Checked local terms for output encoding/context, CSP, HttpOnly, CSRF synchronizer token, double-submit, same-site vs same-origin, and SameSite cookie modes. Rechecked the localized CSP wording as an additional defense layer; resource restriction wording no longer implies that a host allowlist is the only CSP model. Clarified explicit SameSite=Lax versus browser-default Lax when the attribute is omitted."
         },
         "mathematics": {
           "status": "not_applicable",
@@ -434,10 +434,10 @@
         },
         "links": {
           "status": "checked",
-          "note": "All six OWASP and MDN reference URLs match Japanese across editions and were opened successfully; no localized internal article links occur. Reopened the OWASP XSS Prevention Cheat Sheet for the CSP wording update; the existing reference URL remains valid."
+          "note": "All six OWASP and MDN reference URLs match Japanese across editions and were opened successfully; no localized internal article links occur. Reopened the OWASP XSS Prevention Cheat Sheet for the CSP wording update; the existing reference URL remains valid. Reopened current OWASP CSRF Prevention and MDN Set-Cookie references on 2026-12-22 and confirmed the two-minute default-Lax exception."
         }
       },
-      "summary": "Completed a full-scope AI comparison of the ru edition against Japanese. Security mechanisms, mitigation caveats, examples and references align. Confirmed that the third-party-cookie assumptions and limits of SameSite are retained. Native-editor sign-off is still needed. Targeted CSP review on 2026-12-19: softened the overstatement that CSP is an extremely powerful standalone defense, and aligned this description with OWASP guidance that CSP is an additional defense layer. Other previously reviewed article content is unchanged.",
+      "summary": "Completed a full-scope AI comparison of the ru edition against Japanese. Security mechanisms, mitigation caveats, examples and references align. Confirmed that the third-party-cookie assumptions and limits of SameSite are retained. Native-editor sign-off is still needed. Targeted CSP review on 2026-12-19: softened the overstatement that CSP is an extremely powerful standalone defense, and aligned this description with OWASP guidance that CSP is an additional defense layer. Other previously reviewed article content is unchanged. Targeted current-guidance review on 2026-12-22: distinguished explicit SameSite=Lax from browsers applying Lax when the attribute is omitted, and documented the approximately two-minute cross-site POST exception for the default-only mode.",
       "limitations": [
         "Reviewer was Codex (AI); no native-speaking security editor has signed off.",
         "Code examples were checked statically but not executed; no vulnerable application was deployed or tested.",
@@ -447,19 +447,19 @@
     },
     "post/cross-site-scripting-xss-csrf-security/index.id.md": {
       "source": "post/cross-site-scripting-xss-csrf-security/index.md",
-      "sourceHash": "2515096a2a52b3ca6c95aff831b547d2bcbb9bd6e7aeaba71dc614ce9ff94770",
-      "translationHash": "f393876661e83dc37993978f6baab36c61a6cdf3199e5d64817ecd26b212a765",
-      "reviewedAt": "2026-12-19",
+      "sourceHash": "0eec85b22bc3b9c341b6a795d7d73e920c464f8437bda6242c0ecc8703c763e3",
+      "translationHash": "6358e2235bd324e72a16b10b640affa14d3fdd9aaa0a8a5bacd6fce9a80a9177",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared this edition section by section with Japanese, including stored/reflected/DOM-based XSS, same-origin script impact, CSRF flow assumptions, defense options, and the XSS/CSRF relationship. Targeted recheck on 2026-12-19 aligned the CSP introduction with the Japanese source and current OWASP guidance: CSP is a supplementary layer that can limit XSS impact, not a primary/root-cause defense."
+          "note": "Compared this edition section by section with Japanese, including stored/reflected/DOM-based XSS, same-origin script impact, CSRF flow assumptions, defense options, and the XSS/CSRF relationship. Targeted recheck on 2026-12-19 aligned the CSP introduction with the Japanese source and current OWASP guidance: CSP is a supplementary layer that can limit XSS impact, not a primary/root-cause defense. Current OWASP CSRF guidance and MDN Set-Cookie were checked on 2026-12-22; the new distinction between explicit and default Lax, including the default-only two-minute POST exception, is aligned in the source and all translations."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked local terms for output encoding/context, CSP, HttpOnly, CSRF synchronizer token, double-submit, same-site vs same-origin, and SameSite cookie modes. Rechecked the localized CSP wording as an additional defense layer; resource restriction wording no longer implies that a host allowlist is the only CSP model."
+          "note": "Checked local terms for output encoding/context, CSP, HttpOnly, CSRF synchronizer token, double-submit, same-site vs same-origin, and SameSite cookie modes. Rechecked the localized CSP wording as an additional defense layer; resource restriction wording no longer implies that a host allowlist is the only CSP model. Clarified explicit SameSite=Lax versus browser-default Lax when the attribute is omitted."
         },
         "mathematics": {
           "status": "not_applicable",
@@ -471,10 +471,10 @@
         },
         "links": {
           "status": "checked",
-          "note": "All six OWASP and MDN reference URLs match Japanese across editions and were opened successfully; no localized internal article links occur. Reopened the OWASP XSS Prevention Cheat Sheet for the CSP wording update; the existing reference URL remains valid."
+          "note": "All six OWASP and MDN reference URLs match Japanese across editions and were opened successfully; no localized internal article links occur. Reopened the OWASP XSS Prevention Cheat Sheet for the CSP wording update; the existing reference URL remains valid. Reopened current OWASP CSRF Prevention and MDN Set-Cookie references on 2026-12-22 and confirmed the two-minute default-Lax exception."
         }
       },
-      "summary": "Completed a full-scope AI comparison of the id edition against Japanese. Security mechanisms, mitigation caveats, examples and references align. Confirmed that the third-party-cookie assumptions and limits of SameSite are retained. Native-editor sign-off is still needed. Targeted CSP review on 2026-12-19: softened the overstatement that CSP is an extremely powerful standalone defense, and aligned this description with OWASP guidance that CSP is an additional defense layer. Other previously reviewed article content is unchanged.",
+      "summary": "Completed a full-scope AI comparison of the id edition against Japanese. Security mechanisms, mitigation caveats, examples and references align. Confirmed that the third-party-cookie assumptions and limits of SameSite are retained. Native-editor sign-off is still needed. Targeted CSP review on 2026-12-19: softened the overstatement that CSP is an extremely powerful standalone defense, and aligned this description with OWASP guidance that CSP is an additional defense layer. Other previously reviewed article content is unchanged. Targeted current-guidance review on 2026-12-22: distinguished explicit SameSite=Lax from browsers applying Lax when the attribute is omitted, and documented the approximately two-minute cross-site POST exception for the default-only mode.",
       "limitations": [
         "Reviewer was Codex (AI); no native-speaking security editor has signed off.",
         "Code examples were checked statically but not executed; no vulnerable application was deployed or tested.",

@@ -13,7 +13,7 @@ tags:
   - web-security
 image: eyecatch.jpg
 date: 2026-09-27T23:49:42+09:00
-lastmod: 2026-11-23T02:00:00+09:00
+lastmod: 2026-12-22T00:00:00+09:00
 ---
 
 ## Introducción
@@ -124,7 +124,7 @@ Los pasos anteriores describen una comprobación simple de igualdad. No se recom
 El atributo `SameSite` controla el envío de cookies entre sitios y constituye una capa de defensa. En aplicaciones de uso general debe combinarse con tokens CSRF o validación de Origin, en lugar de sustituirlos.
 
 *   `SameSite=Strict`: Las Cookies no se envían en ninguna solicitud entre sitios, incluida la navegación de nivel superior, como al hacer clic en enlaces. Es el más seguro, pero puede afectar la experiencia del usuario (UX), ya que el estado de inicio de sesión no se mantiene al usar enlaces de otros sitios.
-*   `SameSite=Lax`: Las Cookies no se envían en solicitudes entre sitios como la carga de imágenes o solicitudes POST, pero sí se envían en la navegación de nivel superior provocada por clics en enlaces (solicitudes GET). Es el comportamiento predeterminado en muchos navegadores actuales. Con esto, se puede prevenir la mayor parte del CSRF causado por el envío de formularios POST maliciosos.
+*   `SameSite=Lax`: Las cookies no se envían en solicitudes entre sitios, como la carga de imágenes o las solicitudes POST, pero sí en navegaciones de nivel superior con métodos seguros, como al hacer clic en un enlace GET. Esto puede bloquear la mayoría de los ataques CSRF mediante formularios POST maliciosos entre sitios, pero no protege los endpoints GET que cambian el estado. Si se omite el atributo, algunos navegadores aplican Lax de forma predeterminada. Solo con ese valor predeterminado, puede enviarse la cookie en una solicitud POST entre sitios durante unos dos minutos después de establecerla. Especifique SameSite explícitamente en vez de depender del valor predeterminado; la excepción de dos minutos no se aplica a un atributo `SameSite=Lax` explícito.
 *   `SameSite=None`: Elimina la restricción de SameSite para el envío entre sitios y requiere `Secure`. Siguen aplicándose las demás condiciones de envío y las restricciones del navegador.
 
 SameSite distingue sitios, no orígenes: los subdominios hermanos del mismo dominio registrable pueden considerarse del mismo sitio. Lax tampoco protege un endpoint que cambia el estado mediante GET. Deben usarse métodos HTTP apropiados para los cambios de estado junto con validación CSRF en el servidor. Como el comportamiento Lax predeterminado puede tener excepciones, deben establecerse explícitamente los atributos necesarios.
