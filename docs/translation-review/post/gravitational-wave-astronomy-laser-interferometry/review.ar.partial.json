@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/gravitational-wave-astronomy-laser-interferometry/index.ar.md": {
+      "source": "post/gravitational-wave-astronomy-laser-interferometry/index.md",
+      "sourceHash": "f27a4a5d629f1d8abe8edf0c9d5264dd84dd1a85a556c09051241879be3e7f9b",
+      "translationHash": "8dd58cff3ba7c104c2090dd84955c47d4d20a49e811505fc324793e04d6265eb",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Partial comparison only: checked the quadrupole identity and radiation-power derivation; SQL and frequency-dependent squeezing passages; fluctuation-dissipation passage; and matched-filter SNR passage against the Japanese source. Corrected missing 1/c^2, trace-free quadrupole and coefficient, overstatement of SQL and squeezing performance, thermal-noise response notation, and the normalized SNR expression. Remaining article prose and all other language editions are not reviewed."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked terminology only in the audited passages for quadrupole moment, SQL, shot noise, radiation-pressure noise, squeezing, mechanical admittance, and matched filtering. Article-wide terminology review remains incomplete."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked displayed equations in the audited passages: stress-energy/quadrupole identity, quadrupole luminosity, thermal-noise displacement PSD, and normalized matched-filter SNR. Other equations and numerical examples in the article remain unchecked."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code occurs in the audited passages. Other article sections and diagrams have not been reviewed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the A+ instrument-science and LIGO SQL measurement references added in the audited squeezing passage, and the LIGO FDT/noise reference in the audited thermal-noise passage. Other article links are unchecked."
+        }
+      },
+      "summary": "Partial AI review of selected physics passages in the Arabic translation against the Japanese source. Corrected four scientific/formula issues and qualified the squeezing claims. The complete Arabic article, remaining article material, other translations, native-language review, and publication checks remain outstanding.",
+      "limitations": [
+        "This is a partial review, not a full-article or full-language review; ledger status must remain scope_incomplete.",
+        "AI Arabic phrasing has not been checked by a native speaker.",
+        "The article has not been built or visually checked in a browser; deployed-page verification has not been performed."
+      ],
+      "sources": [
+        {
+          "title": "LIGO, gravitational-wave quadrupole radiation formula",
+          "url": "https://dcc.ligo.org/public/0036/G060036/000/G060036-00.pdf#page=2",
+          "note": "Supports the trace-free quadrupole luminosity coefficient G/(5c^5)."
+        },
+        {
+          "title": "SLAC lecture notes, quadrupole identity",
+          "url": "https://www.slac.stanford.edu/econf/C0507252/lec_notes/Buonanno2/buonanno2.pdf#page=8",
+          "note": "Supports the factor 1/(2c^2) in the stress-energy identity."
+        },
+        {
+          "title": "LIGO, matched filtering and SNR",
+          "url": "https://dcc.ligo.org/public/0151/G1800650/002/LOSC_ODW_20180326.pdf",
+          "note": "Supports the normalized matched-filter SNR based on the noise-weighted inner product."
+        },
+        {
+          "title": "LIGO Instrument Science White Paper 2025, A+",
+          "url": "https://dcc.ligo.org/public/0197/T2400407/001/Instrument_Science_White_Paper_2025_v1.pdf",
+          "note": "Supports the A+ filter-cavity plan and bounded implementation claims."
+        },
+        {
+          "title": "LIGO quantum-noise measurement below SQL",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39298573/",
+          "note": "Supports the reported Livingston measurement, up to 3 dB below SQL from 35 to 75 Hz."
+        },
+        {
+          "title": "LIGO thermal-noise/FDT report",
+          "url": "https://dcc.ligo.org/public/0127/T1600290/010/NikhilMathur_LIGOSURF_PR2.pdf",
+          "note": "Supports FDT response formulation; geometry-specific thermal noise requires system details."
+        }
+      ]
+    }
+  }
+}

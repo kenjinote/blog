@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "article": "post/gravitational-wave-astronomy-laser-interferometry",
+  "updatedAt": "2026-12-22",
+  "reviewer": "Codex (AI)",
+  "status": "partial_article_review_in_progress",
+  "source": {
+    "file": "post/gravitational-wave-astronomy-laser-interferometry/index.md",
+    "hash": "f27a4a5d629f1d8abe8edf0c9d5264dd84dd1a85a556c09051241879be3e7f9b",
+    "editions": 1
+  },
+  "partialReview": {
+    "translation": "post/gravitational-wave-astronomy-laser-interferometry/index.ar.md",
+    "translationHash": "8dd58cff3ba7c104c2090dd84955c47d4d20a49e811505fc324793e04d6265eb",
+    "evidence": "docs/translation-review/post/gravitational-wave-astronomy-laser-interferometry/review.ar.partial.json",
+    "scope": "Selected physics passages: quadrupole derivation and power, SQL and squeezing, thermal noise/FDT, and matched-filter SNR.",
+    "findings": [
+      "Added 1/c^2 to the stress-energy identity.",
+      "Replaced the quadrupole luminosity expression with the trace-free quadrupole and G/(5c^5).",
+      "Qualified the SQL definition and frequency-dependent squeezing results.",
+      "Corrected the FDT displacement PSD to use mechanical admittance and removed an over-generalized approximation.",
+      "Corrected the matched-filter SNR to the normalized noise-weighted inner product."
+    ]
+  },
+  "remaining": [
+    "Compare all remaining Arabic prose, claims, equations, examples, terminology, and links against the Japanese source.",
+    "Review every other existing translation for this article; do not treat any as reviewed yet.",
+    "Check references and numerical/scientific claims throughout the full article.",
+    "Run appropriate integration, rendering, and deployed-page checks after article/language reviews are complete.",
+    "Obtain native-language review where available."
+  ]
+}

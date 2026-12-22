@@ -95841,6 +95841,19 @@
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/graphrag-knowledge-graph-integration/review.zh-tw.json",
       "evidenceHash": "ed834298da9d709f78599b7ae07f4e7f444dbc42295558d6cd300fc0377a04c5"
+    },
+    "post/gravitational-wave-astronomy-laser-interferometry/index.ar.md": {
+      "source": "post/gravitational-wave-astronomy-laser-interferometry/index.md",
+      "sourceHash": "f27a4a5d629f1d8abe8edf0c9d5264dd84dd1a85a556c09051241879be3e7f9b",
+      "translationHash": "8dd58cff3ba7c104c2090dd84955c47d4d20a49e811505fc324793e04d6265eb",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": {
+        "reason": "Partial AI review of selected physics passages only; full Arabic article comparison and the other language editions remain pending."
+      },
+      "evidence": "docs/translation-review/post/gravitational-wave-astronomy-laser-interferometry/review.ar.partial.json",
+      "evidenceHash": "cb4bc65d8939f68ff45a312d873679455255ceb4f8eefc7056afa41fddf9cc6d"
     }
   },
   "updatedAt": "2026-12-22"
