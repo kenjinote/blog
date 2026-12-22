@@ -24982,10 +24982,10 @@
       "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
       "sourceHash": "2b6160db6683879d18ba61cb9ec7fcd9e6385610c49c28429870fb4cb720296d",
-      "translationHash": "47ad3a257d47c39a34b0dd3283ce63b48d206ceb52ebb21064085ad1680d359e",
+      "translationHash": "da137d0e7cd35a49e534fe006a5d66f34184fe159c110bd8ce96c4c248b436c1",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/ai-shogi.json",
-      "evidenceHash": "a5c1dd83d2ee796c31a6cbb429885281cfc71fe9baf2ab0ad3536b087f419923",
+      "evidenceHash": "ee2eaa592747078c0924a5ee70e404ddabffad08054da9dd42ee08a0238e30e3",
       "scopeIncomplete": true
     },
     "post/ai-shogi/index.de.md": {
