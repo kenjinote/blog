@@ -4,10 +4,10 @@
   "reviewedAt": "2026-12-22",
   "source": "post/ai-shogi/index.md",
   "sourceHash": "2b6160db6683879d18ba61cb9ec7fcd9e6385610c49c28429870fb4cb720296d",
-  "scope": "English, Arabic, German, Spanish, French, and Hindi editions were compared with the Japanese source in full and corrected where they added unsupported details. The source publication date metadata was deduplicated, lastmod added, and the AlphaZero paper linked. The other six translations retain earlier records and have not been marked current against this source revision.",
+  "scope": "English, Arabic, German, Spanish, French, Hindi, and Indonesian editions were compared with the Japanese source in full and corrected where they added unsupported details. The source publication date metadata was deduplicated, lastmod added, and the AlphaZero paper linked. The other five translations retain earlier records and have not been marked current against this source revision.",
   "findings": [
-    "English, Arabic, German, Spanish, French, and Hindi: removed unsupported branching-factor and engine-specific claims; aligned Bonanza, Denou-sen, AlphaZero, modern study, strategy patterns, and conclusions to the Japanese source.",
-    "The source and all six reviewed editions link the AlphaZero paper; all six reviewed translations include the internal search-algorithms link.",
+    "English, Arabic, German, Spanish, French, Hindi, and Indonesian: removed unsupported branching-factor and engine-specific claims; aligned Bonanza, Denou-sen, AlphaZero, modern study, strategy patterns, and conclusions to the Japanese source.",
+    "The source and all seven reviewed editions link the AlphaZero paper; all seven reviewed translations include the internal search-algorithms link.",
     "The Japanese source metadata now contains one publication date and a separate lastmod."
   ],
   "reviews": {
@@ -223,38 +223,37 @@
     },
     "post/ai-shogi/index.id.md": {
       "source": "post/ai-shogi/index.md",
-      "sourceHash": "5185c8b5fe4010d796c58434663598b86de1ace2d70075accf8e076b9dc364e3",
-      "translationHash": "9a61d555d430817170049d0acf58cc5585e31c5ddfcd67424206aeef8c629f0d",
-      "reviewedAt": "2026-11-28",
+      "sourceHash": "2b6160db6683879d18ba61cb9ec7fcd9e6385610c49c28429870fb4cb720296d",
+      "translationHash": "777dcdb63ceab76599c508385e84b4e7c39a79f3801128f3ffbdcac0688120d6",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "summary": "Compared the full Indonesian edition with the Japanese source across all five sections, terminology, complexity estimates, the phase diagram, and the internal search-algorithms link. Corrected unsupported details, removed source-free references, and restored missing subsection headings. Duplicate publication-date metadata was removed in this reviewed revision; the article body is unchanged.",
+      "summary": "Compared the full Indonesian edition with the Japanese source across all five sections, rules, strategy terminology, AI history, numerical estimates, four math delimiters, the phase diagram, and links. Removed unsupported details and restored the source scope; added the AlphaZero paper DOI and internal search-algorithms link.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared all sections on rules, shogi strategy, AI milestones, changes in professional and amateur study, and future applications against the Japanese source. Removed the erroneous duplicate date added by the 2026-09-24 batch update; retained the prior, source-backed publication date. Article text was unchanged."
+          "note": "Compared all sections and conclusion with the Japanese source. Removed unsupported details about branching factors, Bonanza internals, match scores, named current players, and unrelated applications; restored the source meaning and scope."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked shogi and drop-rule terminology, static/ranging rook, castles, tesuji, speed calculation, tsumi/hisshi, evaluation functions, Minimax, alpha-beta pruning, machine learning, and reinforcement learning."
+          "note": "Checked the shogi drop rule, Benteng Statis/Benteng Bergerak, castles, tesuji, speed calculation, tsumi/hisshi, evaluation function, minimax, alpha-beta pruning, Bonanza, and AlphaZero."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked state-space estimates 10^71 and 10^47, game-tree estimates 10^226 and 10^123, and removed unsupported branching-factor figures."
+          "note": "Checked shogi estimates 10^71 and 10^226 and chess comparisons 10^47 and 10^123 against the source, including displayed math and inline values."
         },
         "code": {
           "status": "checked",
-          "note": "Compared the Mermaid phase diagram: five nodes, four sequential transitions, and the repetition-draw return edge. No executable code samples occur."
+          "note": "Compared the Mermaid phase diagram, its five nodes, sequential phase transitions, and repetition-draw return edge with the source. No executable code samples occur."
         },
         "links": {
           "status": "checked",
-          "note": "Restored and checked the single internal link to the search-algorithms article in each edition."
+          "note": "Checked the internal search-algorithms link and added the AlphaZero research paper DOI link to the Indonesian edition."
         }
       },
       "limitations": [
         "Review performed by Codex (AI); no human editor or native Indonesian reviewer has confirmed idiom or specialized shogi terminology.",
-        "This entry covers only the Indonesian edition and the exact source and translation hashes listed; 5 other translations were not yet recorded as reviewed at entry time.",
-        "Claims in the Japanese source were checked for translation fidelity, not independently fact-checked against tournament archives or research papers."
+        "The AlphaZero result was checked against the linked 2018 research paper; other Japanese-source claims were checked for translation fidelity, not independently fact-checked."
       ]
     },
     "post/ai-shogi/index.ko.md": {

@@ -1,6 +1,7 @@
 ---
 title: "Permainan Papan dan AI: Aturan Shogi, Pola Strategis, dan Evolusi Kecerdasan Buatan"
 date: "2026-09-24T19:44:38+09:00"
+lastmod: 2026-12-22T00:00:00+09:00
 image: "eyecatch.jpg"
 categories: ["ai", "gaming"]
 tags: ["Shogi", "Board Games", "Artificial Intelligence"]
@@ -9,19 +10,17 @@ slug: "ai-shogi"
 
 # Permainan Papan dan AI: Aturan Shogi, Pola Strategis, dan Evolusi Kecerdasan Buatan
 
-**Shogi** (catur Jepang), permainan strategi giliran tradisional yang diasah selama berabad-abad di Jepang, memiliki kedalaman taktis dan dinamika posisi luar biasa yang memikat para master dan ilmuwan dari generasi ke generasi. Dalam ranah ilmu komputer dan kecerdasan buatan (AI), shogi berdiri selama puluhan tahun sebagai tantangan akbar yang sangat berat. Setelah Deep Blue milik IBM menaklukkan catur barat pada tahun 1997, fokus penelitian beralih secara alami ke shogi — permainan dengan faktor percabangan astronomis dan aturan peletakan bidak tangkapan yang tiada duanya.
+Shogi adalah permainan papan tradisional Jepang yang kedalaman dan kerumitannya telah memikat banyak orang selama berabad-abad. Selama bertahun-tahun, shogi juga menjadi tolok ukur penting dalam ilmu komputer, khususnya penelitian kecerdasan buatan (AI). Setelah AI menaklukkan catur, shogi menjadi tantangan besar berikutnya.
 
-Artikel ini membahas aturan dasar dan kompleksitas matematis shogi, pola strategis dalam tiga fase permainannya, lompatan teknologi AI dari heuristik manual hingga pembelajaran penguatan mendalam (deep reinforcement learning), serta pergeseran paradigma yang merevolusi dunia pemain profesional saat ini.
+Artikel ini menjelaskan aturan dasar dan pola strategis shogi, perkembangan AI untuk permainan ini, serta pengaruhnya saat ini terhadap praktik pemain profesional dan amatir.
 
 ## 1. Aturan Dasar dan Keunikan Struktural: Mengapa Shogi Kebal Brute Force
 
 Shogi adalah permainan zero-sum, berhingga, deterministik, dan berinformasi sempurna yang dimainkan oleh dua pemain di atas papan 9x9 petak. Setiap pemain memulai dengan 20 buah bidak. Tujuan akhirnya serupa dengan catur konvensional: melakukan skakmat (*Tsumi*) terhadap Raja lawan (*Osho* atau *Gyokuso*).
 
-Perbedaan paling revolusioner yang memisahkan shogi dari catur barat maupun Xiangqi adalah **aturan peletakan bidak** (*Mochigoma*). Ketika seorang pemain menangkap bidak lawan, bidak tersebut tidak disingkirkan dari permainan; melainkan disimpan di tangan sebagai cadangan. Pada giliran berikutnya, alih-alih menggerakkan bidak di papan, pemain dapat memilih untuk "menerjunkan" (*Drop*) bidak cadangan ke kotak kosong mana pun sebagai bidaknya sendiri.
+Salah satu ciri yang membedakan shogi dari permainan sejenis catur, seperti catur dan xiangqi, adalah aturan bidak tangkapan. Pemain dapat menempatkan kembali bidak yang ditangkap ke papan sebagai bidaknya sendiri. Aturan ini membuat jumlah pilihan yang tersedia meningkat pesat seiring berlangsungnya permainan.
 
-Mekanisme tunggal ini mengubah total lanskap komputasi permainan. Dalam catur biasa, pertukaran bidak menyederhanakan papan dan mengerucutkan opsi menuju babak akhir. Dalam shogi, pertukaran bidak mempertahankan jumlah total pasukan; bukannya menurun, jumlah pilihan langkah justru melonjak drastis seiring berjalannya pertandingan.
-
-Dalam teori permainan kombinatorial, skala permainan diukur melalui dua metrik utama: **kompleksitas ruang status** dan **kompleksitas pohon permainan**:
+Ada dua ukuran untuk menggambarkan kompleksitas permainan: kompleksitas ruang keadaan dan kompleksitas pohon permainan. Perkiraan untuk shogi adalah:
 
 $$
 \text{Kompleksitas Ruang Status} \approx 10^{71}
@@ -30,91 +29,80 @@ $$
 \text{Kompleksitas Pohon Permainan} \approx 10^{226}
 $$
 
-Dibandingkan dengan catur barat (ruang status sekitar $10^{47}$ dan pohon permainan sekitar $10^{123}$), shogi menuntut kapasitas kalkulasi yang luar biasa raksasa. Rata-rata percabangan langkah legal mencapai sekitar 80 opsi per giliran (dibandingkan sekitar 35 pada catur barat). Tanpa pemangkasan cabang pencarian yang cerdas, superkomputer mana pun akan tersesat dalam belantara kombinasi ini.
+Dibandingkan sebagai acuan, catur diperkirakan memiliki sekitar $10^{47}$ keadaan dan kompleksitas pohon permainan $10^{123}$. Karena bidak yang ditangkap dapat dimainkan kembali, pilihan dalam shogi tetap banyak bahkan menjelang akhir permainan.
 
 ```mermaid
 flowchart TD
-    A["Kondisi Awal (Papan 9x9, 40 Bidak)"] --> B["Pembukaan (Penyebaran dan Benteng)"]
-    B --> C["Permainan Tengah (Benturan dan Sabaki)"]
-    C --> D["Babak Akhir (Perhitungan Kecepatan dan Mat)"]
-    D --> E["Skakmat (Tsumi)"]
-    C -. "Remis Pengulangan / Sennichite" .-> A
+    A["Posisi awal"] --> B["Pembukaan"]
+    B --> C["Permainan tengah"]
+    C --> D["Babak akhir"]
+    D --> E["Skakmat"]
+    C -. "Seri karena pengulangan" .-> A
 ```
 
 ## 2. Progresi Permainan dan Pola Strategis
 
-Sebuah pertandingan shogi terbagi menjadi tiga fase utama yang terstruktur: Pembukaan (*Joban*), Permainan Tengah (*Chuban*), dan Babak Akhir (*Shuban*). Masing-masing fase memerlukan pendekatan kognitif yang berbeda:
+Permainan shogi terbagi menjadi tiga tahap: pembukaan (*Joban*), permainan tengah (*Chuban*), dan babak akhir (*Shuban*). Setiap tahap memiliki pola strategis tersendiri:
 
-### 1. Pembukaan: Penempatan Formasi, Benteng, dan Varian Benteng
-Fase pembukaan berfokus pada memobilisasi bidak dari formasi awal, merancang struktur serang, dan mengamankan Raja di dalam benteng pertahanan (*Kakoi*). Polarisasi taktis utama dalam pembukaan shogi ditentukan oleh penempatan Benteng (*Hisha*):
+### 1. Pembukaan: formasi dan pilihan gaya
+Pada pembukaan, pemain menggerakkan bidak dari posisi awal, membangun benteng pertahanan di sekitar raja, dan menyiapkan formasi serangan. Secara umum, gaya bermain dibagi menjadi Benteng Statis dan Benteng Bergerak:
 
-- **Benteng Statis (Ibisha)**: Benteng dipertahankan di sayap kanan aslinya (jalur 2 untuk pemain Hitam). Gaya ini berorientasi pada serangan vertikal frontal, mencakup sistem terkenal seperti *Yagura* (Benteng Menara), *Kakugawari* (Pertukaran Gajah), dan *Aigakari*.
-- **Benteng Bergeser (Furibisha)**: Benteng digeser ke arah tengah atau sayap kiri (jalur 3 hingga 5). Varian seperti *Shikenbisha* (Benteng Jalur 4) atau *Nakabisha* (Benteng Jalur Pusat) mengutamakan keluwesan manuver dan serangan balik.
+- **Benteng Statis**: benteng tetap di sisi kanan papan, dekat posisi awalnya. Yagura, pertukaran gajah, dan serangan dua sayap adalah beberapa contohnya.
+- **Benteng Bergerak**: benteng berpindah ke sisi kiri atau tengah papan. Benteng jalur keempat, Benteng jalur ketiga, dan Benteng Tengah adalah beberapa contohnya.
 
-Pada saat yang sama, membangun benteng pelindung Raja adalah hal mutlak. Struktur pertahanan kokoh seperti **Benteng Mino** atau benteng superpadat **Anaguma** (Liang Luak), di mana Raja dikubur di sudut terdalam papan, sangat penting untuk menahan gempuran taktis mendadak.
+Benteng seperti Mino dan Anaguma juga penting. Membangun pertahanan yang sesuai dengan gaya pembukaan lawan adalah kunci.
 
-### 2. Permainan Tengah: Taktik Kontak dan Visi Global (Taikyokukan)
-Permainan tengah pecah saat kedua belah pihak mulai melakukan kontak fisik antarbidak. Di fase ini, perhitungan taktis mendalam berpadu dengan intuisi posisi global (*Taikyokukan*):
+### 2. Permainan tengah: pertukaran bidak dan pandangan menyeluruh
+Pada permainan tengah, bidak kedua pemain saling berhadapan berdasarkan formasi yang telah dibangun. Pemain memerlukan pandangan menyeluruh dan kemampuan menghitung variasi:
 
-- **Tesuji (Jurus Taktis Standar)**: Manuver taktis teruji dengan efisiensi tinggi, seperti menjatuhkan pion korban (*Tatakino-fu*) untuk merusak formasi lawan atau garpuan dua arah Benteng Silang (*Juji-bisha*).
-- **Keuntungan Material vs Keluwesan Bidak (Sabaki)**: Di shogi, akumulasi bidak tangkapan (*Komadoku*) sering kali kalah penting dibandingkan kelancaran pergerakan dan koordinasi bidak (*Sabaki*). Bidak besar yang terjebak dan pasif justru menjadi beban.
+- **Tesuji**: langkah taktis yang efektif dalam posisi tertentu. Contohnya adalah menyerang dengan pion dan taktik Benteng Silang; ada banyak pola lainnya.
+- **Nilai dan keaktifan bidak**: posisi ditentukan bukan hanya oleh jumlah bidak bernilai tinggi yang dimiliki, tetapi juga oleh seberapa efektif bidak di papan dan apakah ada bidak yang tidak aktif.
 
-Memilih momen yang tepat untuk melancarkan serangan (*Shikake*) membutuhkan kematangan pertimbangan posisi.
+Pemain harus menentukan kapan memulai pertarungan dan bagaimana menanggapi serangan lawan.
 
-### 3. Babak Akhir: Kalkulasi Kecepatan dan Skakmat
-Berbeda dari babak akhir catur barat yang lambat dan teknis, babak akhir shogi adalah balapan kecepatan hidup-mati. Karena bidak cadangan dapat diterjunkan langsung di depan hidung Raja lawan, pertahanan pasif mustahil bertahan lama.
+### 3. Babak akhir: perhitungan kecepatan dan skakmat
+Babak akhir adalah perlombaan untuk menskakmat raja lawan sambil menjaga raja sendiri. Kecepatan relatif sangat penting.
 
-- **Kalkulasi Kecepatan (Sokudo)**: Kompas utama babak akhir adalah kecepatan relatif. Tujuannya bukan membuat Raja sendiri aman seratus persen, melainkan menghitung secara cermat apakah kita bisa menumbangkan Raja lawan satu langkah lebih cepat.
-- **Tsumi (Skakmat) dan Hisshi (Brinkmate)**: *Tsumi* adalah rangkaian skak tanpa henti yang berujung pada penangkapan Raja lawan. *Hisshi* adalah kondisi ancaman mat mutlak di mana apa pun langkah pembelaan lawan berikutnya, skakmat tak terhindarkan akan jatuh pada giliran selanjutnya.
+- **Perhitungan kecepatan**: pemain membandingkan jumlah langkah yang diperlukan untuk menskakmat raja lawan dengan jumlah langkah untuk menskakmat lawan atau menyelamatkan rajanya sendiri. Tujuannya menemukan urutan langkah yang menang, bahkan dengan selisih satu langkah.
+- **Tsumi dan hisshi**: *tsumi* adalah posisi skakmat. *Hisshi* adalah posisi ketika tidak ada pertahanan yang dapat mencegah skakmat berikutnya. Untuk mengenalinya, pemain harus menghitung variasi dengan tepat.
 
-## 3. Evolusi Teknologi AI Shogi
+## 3. Perkembangan AI untuk shogi: dari pencarian menyeluruh hingga deep learning
 
-Sejarah AI dalam shogi melukiskan perjalanan transformatif ilmu komputer modern, beralih dari aturan manual yang kaku menuju jaringan saraf tiruan yang belajar mandiri.
+Sejarah AI untuk shogi mencerminkan kemajuan ilmu komputer. Setelah program catur IBM, Deep Blue, mengalahkan juara dunia pada 1997, banyak peneliti mulai mengembangkan program shogi.
 
-### Era Awal: Heuristik Buatan Tangan dan Keterbatasan Minimax
-Sepanjang dekade 1980-an dan 1990-an, mesin shogi mengandalkan algoritma Minimax dan pemangkasan Alpha-Beta yang dipadukan dengan fungsi evaluasi manual. Para pemrogram bersama pemain profesional memasukkan bobot numerik secara manual untuk menilai nilai bidak, keamanan Raja, dan penguasaan petak.
+### Program awal dan penyesuaian manual fungsi evaluasi
+Program shogi awal terdiri atas fungsi evaluasi yang memberi nilai numerik pada posisi dan [algoritma pencarian](/p/search-algorithms-linear-binary-hash-table-principles/) untuk memeriksa posisi berikutnya. Metode pencariannya mencakup minimax dan pemangkasan alpha-beta yang membuatnya lebih efisien.
 
-Namun, akibat besarnya ruang pencarian dan komplikasi bidak cadangan, sistem berbasis aturan manual penuh dengan kelemahan konseptual, sehingga mesin selalu kalah dari pemain amatir tingkat mahir.
+Pengembang dan pemain yang membantu menyesuaikan parameter fungsi evaluasi secara manual. Cara ini memiliki keterbatasan dalam menilai posisi shogi yang rumit secara akurat.
 
-### Terobosan Bonanza: Optimalisasi Pembelajaran Mesin (2005)
-Pada tahun 2005, Kunihito Hoki merevolusi kancah AI melalui **Bonanza**. Alih-alih menyetel bobot secara manual, Bonanza menerapkan optimasi parameter otomatis melalui machine learning ("Metode Bonanza"). Berdasarkan puluhan ribu rekaman pertandingan profesional (*Kifu*), Bonanza menyetel ratusan ribu bobot konfigurasi pasangan dan kelompok bidak (tabel KPP dan KKP) secara mandiri.
+### Bonanza: penggunaan pembelajaran mesin
+Program Bonanza yang muncul pada 2005 menjadi perubahan penting. Program ini menggunakan catatan pertandingan profesional dan pembelajaran mesin untuk mengoptimalkan bobot fungsi evaluasi secara otomatis. Metode ini dikenal sebagai Metode Bonanza.
 
-Pendekatan ini memberi AI pemahaman posisi yang organik dan melampaui intuisi manusia, menjadi fondasi arsitektur bagi seluruh mesin catur modern setelahnya.
+Kemampuan program dalam menilai posisi pun meningkat. Pendekatan ini menjadi rujukan bagi pengembangan program shogi berikutnya.
 
-### Serial Turnamen Denou-sen dan Kemenangan AI (2012–2017)
-Memasuki dekade 2010-an, mesin komputer telah menyamai level grandmaster teratas. Melalui rangkaian turnamen resmi **Denou-sen** yang digelar oleh Asosiasi Shogi Jepang dan Dwango, program-program mutakhir seperti *GPS Shogi*, *YaneuraOu*, dan **Ponanza** (dikembangkan oleh Kazusuke Yamamoto) mengalahkan para pemain profesional papan atas satu per satu.
+### Denou-sen dan kemenangan AI
+Pada 2010-an, program shogi mendekati tingkat pemain profesional terbaik. Dalam pertandingan resmi antara profesional dan program, AI mulai mengalahkan pemain profesional. Pada 2017, Amahiko Sato, Meijin saat itu, kalah dari Ponanza.
 
-Puncaknya terjadi pada musim semi 2017: dalam turnamen Denou-sen ke-2, pemegang gelar tertinggi Meijin saat itu, **Amahiko Sato**, ditaklukkan dengan skor 0–2 oleh **Ponanza**. Ini secara resmi mengukuhkan supremasi kecerdasan buatan atas kemampuan terbaik manusia dalam shogi.
+### AlphaZero dan hadirnya deep learning
+AlphaZero, yang dikembangkan Google DeepMind, mempelajari aturan dan meningkatkan kemampuannya dengan bermain melawan dirinya sendiri melalui pembelajaran penguatan. Dalam beberapa jam, program ini mengalahkan elmo, salah satu program shogi terkuat pada masa itu ([makalah penelitian](https://doi.org/10.1126/science.aar6404)).
 
-### Era AlphaZero dan Jaringan Saraf Tiruan Dalam
-Pada akhir 2017, Google DeepMind menggemparkan dunia dengan **AlphaZero**. Tanpa mempelajari data pertandingan manusia dan hanya berbekal aturan dasar, AlphaZero berlatih melalui simulasi mandiri (reinforcement learning murni) dipadukan dengan Monte Carlo Tree Search (MCTS). Hanya dalam hitungan jam, ia mampu menundukkan juara bertahan komputer dunia, *elmo*.
+Kini, program seperti Suisho dan dlshogi menggunakan evaluasi berbasis deep learning dan dikembangkan secara terbuka. Program tersebut dapat bermain pada tingkat tinggi di komputer pribadi biasa.
 
-Kini, komunitas pengembang sumber terbuka melahirkan mesin-mesin canggih seperti **dlshogi** (berbasis jaringan konvolusi dalam pada GPU) dan **Suisho** (arsitektur NNUE supercepat pada CPU), memungkinkan komputer rumahan biasa memiliki daya analisis yang jauh melampaui para legenda masa lalu.
+## 4. Perubahan yang dibawa AI ke dunia shogi
 
-## 4. Pergeseran Paradigma di Dunia Shogi Modern
+Setelah AI melampaui manusia, peran pemain profesional berubah dari berusaha mengalahkan AI menjadi belajar dan berkembang bersamanya. Kehadiran AI membawa beberapa perubahan pada shogi masa kini.
 
-Keunggulan AI tidak mematikan shogi, melainkan memicu kelahiran kembali intelektual yang luar biasa di panggung profesional:
+### 1. Peninjauan kembali teori pembukaan
+Evaluasi AI menunjukkan bahwa beberapa langkah yang dianggap merugikan atau di luar teori dapat efektif. Misalnya, program cenderung menyukai posisi seimbang dengan raja yang tidak terlalu terlindungi dan peluang untuk melakukan serangan balik, dibandingkan pertahanan yang sangat rapat. Strategi lama kembali dinilai dan strategi baru muncul dari analisis AI.
 
-### 1. Pembongkaran Dogma Pembukaan Klasik
-Selama ratusan tahun, teori pembukaan berkembang lewat kesepakatan empiris. Mesin AI mematahkan mitos lama hanya dalam hitungan bulan. AI membuktikan bahwa membangun benteng pertahanan yang terlalu berat membuang tempo berharga. Sebagai gantinya, AI mempopulerkan formasi Raja yang lebih fleksibel dan ringan dengan potensi serangan balik cepat. Varian kuno yang sempat ditinggalkan kini bangkit kembali, dan inovasi taktik ciptaan AI telah menjadi standar turnamen profesional.
+### 2. Sarana belajar yang penting
+Mulai dari siswa Shoreikai, lembaga pelatihan calon profesional, hingga pemain bergelar terbaik, AI umum digunakan untuk belajar. Setelah pertandingan, pemain menganalisis kesalahan dan langkah bagus yang terlewat, lalu mempersiapkan pertandingan berikutnya. Tingkat kesesuaian dengan langkah yang disarankan AI juga dapat menjadi salah satu ukuran kemampuan.
 
-### 2. AI sebagai Alat Riset Wajib
-Saat ini, mulai dari siswa akademi *Shoreikai* hingga grandmaster pemegang delapan gelar seperti Sota Fujii, latihan harian bersama mesin AI adalah hal wajib. Evaluasi pascapertandingan menitikberatkan pada penemuan celah taktis dan penghitungan "tingkat kesesuaian langkah dengan pilihan utama AI".
+### 3. Apresiasi baru terhadap permainan manusia
+AI juga membuat orang kembali menghargai permainan manusia: tekanan waktu, ketegangan psikologis, dan keputusan intuitif merupakan bagian dari daya tariknya. Meski AI menunjukkan langkah terbaik, cara pemain berpikir dan mengambil keputusan tetap menarik untuk diamati.
 
-### 3. Penemuan Kembali Nilai Kemanusiaan
-Menariknya, kesempurnaan mesin kalkulasi justru menonjolkan keindahan psikologi manusia. Desakan waktu (byo-yomi), kelelahan fisik, ketegangan mental, dan lompatan intuisi yang berani menghadirkan drama emosional yang tak bisa ditiru mesin. Justru karena AI memperlihatkan langkah mutlak yang sempurna di papan, penonton dapat semakin menghargai perjuangan dan keberanian master manusia yang bertarung di batas kemampuannya.
+## 5. Kesimpulan: AI dan masa depan permainan papan
 
-## 5. Kesimpulan: AI dan Masa Depan Kecerdasan Kombinatorial
+Hubungan shogi dan AI menunjukkan sejarah panjang tantangan teknis sekaligus contoh hidup berdampingan antara manusia dan mesin. AI adalah alat yang kuat untuk mempelajari permainan, dan kehadirannya tidak mengurangi daya tarik shogi. Sebagai guru dan rekan belajar baru, AI justru mempercepat perkembangan shogi.
 
-Perjumpaan shogi dan kecerdasan buatan menyajikan contoh nyata sinergi harmonis antara kecerdasan manusia dan mesin komputasi. AI tidak melenyapkan misteri shogi, melainkan menjadi mentor terbaik yang mengakselerasi pemahaman taktik manusia ke tingkat yang belum pernah terbayangkan.
-
-Di luar 81 petak papan shogi, teknologi yang dimatangkan dalam menaklukkan pohon permainan ini — reduksi ruang pencarian masif, jaringan evaluasi saraf tiruan, dan pembelajaran penguatan — kini aktif memecahkan tantangan dunia nyata di bidang logistik global, bioinformatika molekuler, penemuan obat baru, hingga sistem kemudi otonom.
-
-Perpaduan antara tradisi luhur Jepang dan kecerdasan buatan membuktikan bahwa ketepatan hitungan algoritma tidak memadamkan keindahan seni berpikir, melainkan menyinarinya dengan lebih cemerlang.
-
----
-
-*Daftar Pustaka*
-- Hoki, K. (2006). "Bonanza: The Shogi Program Using Automatic Parameter Tuning". *IPSJ SIG Notes*.
-- Silver, D., et al. (2018). "A general reinforcement learning algorithm that masters chess, shogi, and Go through self-play". *Science*, 362(6419), 1140-1144.
-- Arsip pertandingan dan laporan teknis resmi Denou-sen (Japan Shogi Association & Dwango).
+Perkembangan AI untuk shogi kelak mungkin membantu menyelesaikan persoalan masyarakat yang rumit, seperti dalam bidang medis, keuangan, dan kendaraan otonom. Kecerdasan yang dikembangkan di dunia terbatas di atas papan dapat membantu memperkaya masyarakat.
