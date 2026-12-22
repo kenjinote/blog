@@ -83,38 +83,37 @@
     },
     "post/ai-shogi/index.de.md": {
       "source": "post/ai-shogi/index.md",
-      "sourceHash": "5185c8b5fe4010d796c58434663598b86de1ace2d70075accf8e076b9dc364e3",
-      "translationHash": "4cf5f29394b98a290ba5894b582dcfc8cf1b60d1273289cc396d7683a64852b9",
-      "reviewedAt": "2026-11-28",
+      "sourceHash": "2b6160db6683879d18ba61cb9ec7fcd9e6385610c49c28429870fb4cb720296d",
+      "translationHash": "919a593c9cd01c30bdb3844ea0b174a4d397dba38d1727ee27b71ebac7050dcd",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "summary": "Compared the full German edition with the Japanese source across all five sections, terminology, complexity estimates, the phase diagram, and the internal search-algorithms link. Corrected unsupported details, removed source-free references, and restored missing subsection headings. Duplicate publication-date metadata was removed in this reviewed revision; the article body is unchanged.",
+      "summary": "Compared the full German edition with the Japanese source across all five sections, rules, strategy terminology, AI history, numerical estimates, four math blocks, one phase diagram, and links. Removed unsupported branching-factor, engine-specific, and match details and restored the source scope.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared all sections on rules, shogi strategy, AI milestones, changes in professional and amateur study, and future applications against the Japanese source. Removed the erroneous duplicate date added by the 2026-09-24 batch update; retained the prior, source-backed publication date. Article text was unchanged."
+          "note": "Compared all sections and the conclusion with the Japanese source. Removed translation-only details and aligned the Shogi-AI history, current study, and applications with the source."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked shogi and drop-rule terminology, static/ranging rook, castles, tesuji, speed calculation, tsumi/hisshi, evaluation functions, Minimax, alpha-beta pruning, machine learning, and reinforcement learning."
+          "note": "Checked Shogi drop rule, statischer/schwenkender Turm, Burgen, Tesuji, Geschwindigkeitsberechnung, Tsumi/Hisshi, Bewertungsfunktion, Minimax, Alpha-Beta-Pruning, Bonanza, and AlphaZero."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked state-space estimates 10^71 and 10^47, game-tree estimates 10^226 and 10^123, and removed unsupported branching-factor figures."
+          "note": "Checked estimates 10^71 and 10^226 and chess comparisons 10^47 and 10^123 against the source; reviewed all four math blocks."
         },
         "code": {
           "status": "checked",
-          "note": "Compared the Mermaid phase diagram: five nodes, four sequential transitions, and the repetition-draw return edge. No executable code samples occur."
+          "note": "Compared the Mermaid phase diagram, five nodes, and repetition-draw return edge with the source. No executable code samples occur."
         },
         "links": {
           "status": "checked",
-          "note": "Restored and checked the single internal link to the search-algorithms article in each edition."
+          "note": "Checked the source’s internal search-algorithms link and added the AlphaZero paper DOI to the German and Japanese editions."
         }
       },
       "limitations": [
-        "Review performed by Codex (AI); no human editor or native German reviewer has confirmed idiom or specialized shogi terminology.",
-        "This entry covers only the German edition and the exact source and translation hashes listed; 9 other translations were not yet recorded as reviewed at entry time.",
-        "Claims in the Japanese source were checked for translation fidelity, not independently fact-checked against tournament archives or research papers."
+        "Review performed by Codex (AI); no human editor or native German reviewer has confirmed idiom or specialized Shogi terminology.",
+        "The AlphaZero result was checked against the linked 2018 research paper; no independent engine reproduction or current engine benchmark is claimed."
       ]
     },
     "post/ai-shogi/index.es.md": {
