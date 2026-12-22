@@ -56,8 +56,14 @@
     "evidence": "docs/translation-review/post/ramanujan-summation/review.ko.json",
     "scope": "Complete Korean article: metadata, all prose and headings, displayed and inline mathematics, one Mermaid diagram, and all eight links."
   },
+  "fullReview_pt": {
+    "translation": "post/ramanujan-summation/index.pt.md",
+    "translationHash": "4e8e5f3161fe31c58285ae19312ce2534eaf1b2ef69e20b637efbbd422583ddb",
+    "evidence": "docs/translation-review/post/ramanujan-summation/review.pt.json",
+    "scope": "Complete Portuguese article: metadata, all prose and headings, displayed and inline mathematics, one Mermaid diagram, and all eight links."
+  },
   "remaining": [
-    "Review the Portuguese, Russian, Simplified Chinese, and Traditional Chinese editions against the current Japanese source.",
+    "Review the Russian, Simplified Chinese, and Traditional Chinese editions against the current Japanese source.",
     "No Thai translation is present as of this review; check again before closing the article review.",
     "Run full-site integration, rendered-page, accessibility, and deployed-page checks after all existing translations are reviewed.",
     "Obtain native-language review where available."

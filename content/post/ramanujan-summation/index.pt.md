@@ -1,223 +1,162 @@
 ---
-title: "Soma de Ramanujan (Ramanujan Summation) - A interpretação matemática contraintuitiva de que \"1+2+3+... = -1/12\""
-description: "O que acontece se somarmos infinitamente \"1+2+3+4+...\"? Normalmente, pensaríamos que diverge para o infinito, mas em certas áreas da matemática, é conhecido um resultado surpreendente: \"-1/12\". Neste artigo, explicaremos detalhadamente a \"Soma de Ramanujan\", que deriva esse resultado contraintuitivo, juntamente com sua base matemática e aplicações na física."
+title: "Soma de Ramanujan e o significado regularizado de 1+2+3+…=-1/12"
+description: "A soma usual dos inteiros positivos diverge, enquanto a continuação analítica fornece ζ(-1)=-1/12. Este artigo distingue a soma de Ramanujan da regularização zeta e explica a soma de Abel, o efeito Casimir e a teoria das cordas bosônicas."
 slug: "ramanujan-summation"
 date: "2026-09-14T13:20:38+09:00"
 image: "eyecatch.jpg"
 categories: ["mathematics", "physics"]
 tags:
-  - "Série infinita"
+  - "Séries infinitas"
   - "Continuação analítica"
   - "Ramanujan"
   - "Função zeta"
   - "Mecânica quântica"
 ---
 
-## 1. Introdução: O mistério de somar o infinito
+## 1. Introdução: A ideia estranha de somar infinitos termos
 
-No nosso senso comum diário, se continuarmos a somar números positivos, a soma aumentará sem limites. Em outras palavras, é natural pensar que se continuarmos o cálculo " $1 + 2 + 3 + 4 + \dots$ " infinitamente, o resultado será o **infinito ( $\infty$ )** . Matematicamente, diz-se que isso "diverge".
+Na adição usual, as somas parciais crescem sem limite quando adicionamos números positivos. Portanto, a série $1+2+3+4+\dots$ diverge para $+\infty$ no sentido usual.
 
-No entanto, no mundo avançado da matemática, como a física teórica e a análise complexa, valores muito estranhos às vezes são atribuídos a essas adições infinitas. Essa é a seguinte equação:
+No entanto, alguns métodos de soma ou regularização atribuem um valor finito a certas séries divergentes. Uma abreviação conhecida é
 
 $$
-1 + 2 + 3 + 4 + \dots = -\frac{1}{12}
+1+2+3+4+\dots=-\frac{1}{12}.
 $$
 
-Apesar de somarmos infinitamente inteiros positivos, por algum motivo o resultado se torna uma **fração negativa** . Este resultado contraintuitivo tornou-se famoso quando o gênio matemático indiano [Srinivasa Ramanujan](https://kenji.blog/pt/p/ramanujan/) mencionou isso em uma carta ao matemático britânico G.H. Hardy.
+Isso não significa que a soma usual dos inteiros positivos seja negativa. A expressão é uma forma abreviada de indicar um valor regularizado, como o obtido pela continuação analítica da função zeta. O matemático indiano [Srinivasa Ramanujan](https://kenji.blog/pt/p/ramanujan/) também estudou um método de soma para séries divergentes, mas a soma de Ramanujan e a regularização zeta têm definições diferentes e não devem ser confundidas.
 
-Neste artigo, explicaremos esse método chamado "[Soma de Ramanujan (Ramanujan Summation)](https://kenji.blog/pt/p/ramanujan-summation/)", como esse valor bizarro é derivado e como ele está conectado aos fenômenos físicos do mundo real.
+Este artigo distingue somas usuais de valores regularizados, apresenta a soma de Abel e a continuação analítica da função zeta, e explica como métodos de regularização relacionados aparecem em discussões sobre o efeito Casimir e a teoria das cordas bosônicas.
 
 ---
 
-## 2. Séries divergentes e a redefinição de "soma"
+## 2. Séries divergentes e diferentes métodos de soma
 
-### Série de Grandi (Grandi's series)
+### A série de Grandi
 
-Como um primeiro passo para entender a Soma de Ramanujan, vejamos outra série infinita um pouco mais simples. É a série " $1 - 1 + 1 - 1 + \dots$ ". Isso é chamado de **série de Grandi** , em homenagem ao seu descobridor.
-
-$$
-S_1 = 1 - 1 + 1 - 1 + 1 - 1 + \dots
-$$
-
-Qual será a soma desta série? Se mudarmos a ordem de adição e usarmos parênteses, obteremos resultados diferentes.
-
-1. Se fizermos **(1 - 1) + (1 - 1) + ...** teremos $0 + 0 + \dots = 0$
-2. Se fizermos **1 - (1 - 1) - (1 - 1) - ...** teremos $1 - 0 - 0 - \dots = 1$
-
-Dessa forma, dependendo de como calculamos, o resultado pode ser $0$ ou $1$ . De acordo com a definição padrão da matemática, essas séries "divergem" e não são fixadas em um único valor. No entanto, usando um truque algébrico, um valor interessante pode ser derivado.
-
-Vamos subtrair $S_1$ de 1.
+Vamos começar pela série de Grandi:
 
 $$
-1 - S_1 = 1 - (1 - 1 + 1 - 1 + \dots)
-$$
-$$
-1 - S_1 = 1 - 1 + 1 - 1 + \dots = S_1
+1-1+1-1+\dots
 $$
 
-Portanto, temos $1 - S_1 = S_1$ , e resolvendo isso obtemos **$S_1 = \frac{1}{2}$** .
-Como o estado alterna entre $0$ e $1$ , atribuir a média de $\frac{1}{2}$ pode, de certa forma, fazer sentido intuitivamente.
+Suas somas parciais usuais alternam entre $1$ e $0$ e, portanto, não têm limite. A série diverge no sentido usual, e não é válido reagrupar seus termos para obter $0$ ou $1$.
 
-### Outra série: Série alternada
-
-Em seguida, consideraremos a seguinte série $S_2$ .
+A soma de Abel é um método diferente. Para $0<x<1$, a série de potências converge; depois, calculamos o limite quando $x\to1^-$:
 
 $$
-S_2 = 1 - 2 + 3 - 4 + 5 - \dots
+\lim_{x\to1^-}(1-x+x^2-x^3+\dots)
+=\lim_{x\to1^-}\frac{1}{1+x}=\frac{1}{2}.
 $$
 
-Considere a operação de somar isso duas vezes. O truque é deslocá-lo um pouco antes de somar.
+Assim, $1/2$ é a soma de Abel da série de Grandi, não sua soma usual.
+
+### Outra série: a série alternada
+
+Agora, consideremos
 
 $$
-\begin{array}{rcrrrrrl}
-S_2 & = & 1 & -2 & +3 & -4 & +5 & -\dots \\
-{}+S_2 & = & & +1 & -2 & +3 & -4 & +\dots \\
-\hline
-2S_2 & = & 1 & -1 & +1 & -1 & +1 & -\dots
-\end{array}
+1-2+3-4+5-\dots.
 $$
 
-Como você deve ter notado, o lado direito se tornou a série de Grandi $S_1$ mencionada anteriormente. Portanto,
+Essa série também não converge no sentido usual. Para $0<x<1$, a série de potências regularizada pelo método de Abel é
 
 $$
-2S_2 = S_1 = \frac{1}{2}
+1-2x+3x^2-4x^3+\dots=\frac{1}{(1+x)^2}.
 $$
 
-Resolvendo isso, obtemos **$S_2 = \frac{1}{4}$** .
+O limite quando $x\to1^-$ é $1/4$. Esse é o valor de Abel da série alternada, não sua soma usual.
 
-### Finalmente, rumo à Soma de Ramanujan
+### Rumo à soma de Ramanujan
 
-A preparação está completa. Vamos considerar o nosso tópico principal, a soma de todos os números naturais $S$ .
-
-$$
-S = 1 + 2 + 3 + 4 + 5 + 6 + \dots
-$$
-
-A partir disso, subtrairemos o $S_2$ anterior.
+As somas parciais usuais dos inteiros positivos crescem sem limite:
 
 $$
-S - S_2 = (1 + 2 + 3 + 4 + 5 + 6 + \dots) - (1 - 2 + 3 - 4 + 5 - 6 + \dots)
+1+2+3+4+\dots=+\infty\quad (\text{soma usual}).
 $$
 
-Quando subtraímos termo a termo, os termos de ordem ímpar se cancelam e os termos de ordem par são dobrados.
+Os argumentos anteriores sobre a soma de Abel e as regras algébricas habituais para somas finitas não podem ser aplicados sem justificativa a séries divergentes. Por exemplo, subtrair termo a termo $1-2+3-4+\dots$ de $1+2+3+\dots$ não demonstra a existência de uma soma usual finita.
 
-$$
-S - S_2 = 0 + 4 + 0 + 8 + 0 + 12 + \dots = 4 + 8 + 12 + \dots
-$$
-
-O lado direito pode ser fatorado por $4$ .
-
-$$
-S - S_2 = 4(1 + 2 + 3 + \dots) = 4S
-$$
-
-Portanto, obtemos a equação $S - S_2 = 4S$ . Reorganizando isso,
-
-$$
--3S = S_2
-$$
-
-Como encontramos anteriormente que $S_2 = \frac{1}{4}$ , substituímos isso.
-
-$$
--3S = \frac{1}{4}
-$$
-$$
-S = -\frac{1}{12}
-$$
-
-Assim, derivamos a surpreendente igualdade de que **$1 + 2 + 3 + 4 + \dots = -\frac{1}{12}$** .
+Há métodos de soma e regularização que associam valores finitos a séries divergentes. O conhecido valor $-1/12$ é o valor $\zeta(-1)$ obtido pela continuação analítica da função zeta e aparece também em outros contextos de regularização; não é a soma usual. É preciso informar qual método está sendo usado e como é definido ([Bietenholz, “From Ramanujan to renormalization”](https://arxiv.org/abs/2102.09371)).
 
 ---
 
 ## 3. Continuação analítica e a função zeta de [Riemann](https://kenji.blog/pt/p/riemann/)
 
-Operações algébricas como as acima podem, à primeira vista, parecer meros truques ou sofismas. A aplicação incondicional da aritmética normal a séries divergentes não é permitida na matemática rigorosa.
+As manipulações algébricas às vezes apresentadas para séries divergentes podem parecer truques. Não se devem aplicar operações aritméticas a uma série divergente sem verificar se são válidas.
 
-No entanto, este resultado não é de forma alguma sem sentido. Na matemática moderna, isso pode ser justificado usando um conceito rigoroso chamado **continuação analítica (Analytic Continuation)** .
+A continuação analítica oferece um método preciso para estender uma função além da região em que sua série original converge.
 
-### Função zeta de [Riemann](https://kenji.blog/pt/p/riemann/)
+### A função zeta de [Riemann](https://kenji.blog/pt/p/riemann/)
 
-Para explicar a continuação analítica, introduzimos a **função zeta de [Riemann](https://kenji.blog/pt/p/riemann/)** $\zeta(s)$ . A função zeta é definida da seguinte forma:
-
-$$
-\zeta(s) = 1^{-s} + 2^{-s} + 3^{-s} + 4^{-s} + \dots = \sum_{n=1}^{\infty} \frac{1}{n^s}
-$$
-
-Aqui $s$ é um número complexo. Esta série converge e tem um valor finito apenas se a parte real de $s$ for maior que $1$ ( $\text{Re}(s) > 1$ ).
-
-Por exemplo, quando $s = 2$ , isso se torna o famoso problema de Basileia, e é conhecido por convergir para $\zeta(2) = \frac{\pi^2}{6}$ .
-
-### Expansão por continuação analítica
-
-Então, o que acontece se substituirmos $s = -1$ ?
+Para números complexos $s$ com $\operatorname{Re}(s)>1$, a função zeta de Riemann é definida pela série convergente
 
 $$
-\zeta(-1) = 1^1 + 2^1 + 3^1 + 4^1 + \dots = 1 + 2 + 3 + 4 + \dots
+\zeta(s)=\sum_{n=1}^{\infty}\frac{1}{n^s}
+=1^{-s}+2^{-s}+3^{-s}+4^{-s}+\dots.
 $$
 
-Isso é exatamente a soma de todos os números naturais que estamos procurando. No entanto, na definição original da função zeta, $s = -1$ está fora do domínio de convergência, portanto não pode ser calculado diretamente.
+Para $s=2$, temos o problema de Basileia, com $\zeta(2)=\pi^2/6$.
 
-Assim, os matemáticos usam a técnica da **continuação analítica** . Este é um método de estender uma função suave definida em uma certa região para uma região mais ampla onde não foi originalmente definida, mantendo suas propriedades (como a diferenciabilidade).
+### Extensão pela continuação analítica
 
-```mermaid
-graph TD
-    A["Função zeta Re(s) > 1"] -->|"Continuação analítica"| B["Expansão para todo o plano complexo"]
-    B --> C["Substituição de s = -1"]
-    C --> D["ζ(-1) = -1/12"]
-```
+Em $s=-1$, a série original $\sum_{n=1}^{\infty}n^{-s}$ não converge, mas a função zeta continuada analiticamente tem um valor nesse ponto:
 
-[Riemann](https://kenji.blog/pt/p/riemann/) provou que a função zeta pode ser estendida de forma única para todo o plano complexo (exceto pelo polo em $s=1$ ). Se calcularmos o valor em $s = -1$ usando a função zeta estendida, vemos que resulta brilhantemente em **$-\frac{1}{12}$** .
+$$
+\zeta(-1)=-\frac{B_2}{2}=-\frac{1}{12},
+$$
 
-Em outras palavras, a equação " $1+2+3+... = -1/12$ " é justificada não como uma "soma no sentido normal", mas como um "valor no sentido da continuação analítica através da função zeta".
+em que $B_2=1/6$ é o segundo número de Bernoulli. Portanto, $-1/12$ é o valor obtido pela continuação analítica, ou seja, o valor regularizado pela função zeta. Escrever $1+2+3+\dots=-1/12$ é uma abreviação que omite essa regularização; não quer dizer que a soma usual seja negativa. A relação com a soma de Ramanujan também depende do método de soma específico ([Bietenholz, “Ramanujan summation and the Casimir effect”](https://arxiv.org/abs/2201.00076)).
 
 ---
 
-## 4. Aplicações práticas na física: Efeito Casimir e teoria das supercordas
+## 4. Aplicações na física: o efeito Casimir e a teoria das cordas bosônicas
 
-Este valor de $-\frac{1}{12}$ não se limita a ser apenas um quebra-cabeça matemático. Surpreendentemente, este valor também aparece no mundo físico real, e seus efeitos foram observados através de experimentos.
+O valor $-1/12$ também aparece nas discussões sobre regularização de somas divergentes de modos na física. Ele não explica, por si só, uma força medida experimentalmente.
 
-### Efeito Casimir
+### O efeito Casimir
 
-No mundo da mecânica quântica, mesmo em um vácuo perfeito, a energia não é zero. A energia chamada "energia de ponto zero" está constantemente flutuando.
+As frequências permitidas de um campo quântico dependem de suas condições de contorno. No efeito Casimir, a disposição das placas condutoras altera os modos do campo eletromagnético e produz uma força entre as placas.
 
-Em 1948, o físico holandês Hendrik Casimir previu que se duas placas de metal fossem colocadas paralelamente com um espaço muito pequeno em um vácuo, uma força de atração atuaria entre as placas. Isso é chamado de **efeito Casimir** .
+A energia de ponto zero $\frac{1}{2}\sum\hbar\omega$ diverge para cada configuração. Para calcular a força física, comparamos a configuração com uma referência em que as placas estão infinitamente afastadas e, quando necessário, regularizamos a diferença. Para placas condutoras ideais e paralelas, a energia por unidade de área e a pressão são
 
-Ao calcular essa força de atração, é necessário somar as energias dos inúmeros modos (frequências) de ondas eletromagnéticas existentes entre as placas de metal. Nesta equação de cálculo, aparece exatamente a série divergente $\sum_{n=1}^{\infty} n = 1 + 2 + 3 + \dots$ .
+$$
+\frac{E}{A}=-\frac{\pi^2\hbar c}{720a^3},\qquad
+P=-\frac{\pi^2\hbar c}{240a^4}.
+$$
 
-Quando os físicos usam a regularização da função zeta para lidar com esse infinito (como parte de uma técnica chamada renormalização) e substituem essa soma por $-\frac{1}{12}$ , o resultado do cálculo é derivado como uma força finita. E o que é importante é o fato de que **este resultado de cálculo concorda perfeitamente com os valores medidos em experimentos reais** .
+O cálculo envolve o espectro completo de modos; não se obtém simplesmente substituindo $1+2+3+\dots$ por $-1/12$ ([Casimir, 1948](https://web.mit.edu/kardar/www/research/seminars/Casimir/Casimir1948.pdf), [Bietenholz, 2022](https://arxiv.org/abs/2201.00076)).
+
+A regularização da função zeta é um dos métodos usados para tratar esse tipo de soma de modos. A regularização é uma ferramenta de cálculo; ela não transforma uma soma usual divergente em uma série convergente.
 
 ### Teoria das cordas bosônicas
 
-Além disso, no modelo inicial da teoria das supercordas (teoria das cordas bosônicas), que trata toda a matéria do universo como "cordas" unidimensionais, este valor desempenha um papel importante.
-
-Para que a teoria das cordas bosônicas seja matematicamente consistente, o número de dimensões do espaço-tempo $D$ deve satisfazer condições específicas. No processo de somar as energias dos modos vibracionais da corda, a soma infinita $1 + 2 + 3 + \dots$ também aparece, e quando isso é definido como $-\frac{1}{12}$ , a equação se torna:
+A teoria das cordas bosônicas é uma teoria distinta, não uma versão inicial da teoria das supercordas. Na quantização padrão no cone de luz de uma corda bosônica em um espaço-tempo plano, existem $D-2$ modos transversais físicos. A regularização zeta de sua energia de ponto zero fornece o intercepto $a$ da corda aberta:
 
 $$
-\frac{D - 2}{2} \times \left(-\frac{1}{12}\right) + 1 = 0
+a=-\frac{D-2}{2}\sum_{n=1}^{\infty}n
+\;\overset{\text{regularização zeta}}{=}\;
+\frac{D-2}{24}.
 $$
 
-Resolvendo isso, obtemos $D = 26$ . Ou seja, conclui-se que a teoria das cordas bosônicas só é válida em um **espaço-tempo de 26 dimensões** . (Mais tarde, na teoria das supercordas que incorpora férmions, torna-se 10 dimensões, mas a estrutura matemática subjacente é semelhante.)
+Para que o espectro padrão da corda aberta preserve a simetria de Lorentz, é necessário que $a=1$. Daí resulta a dimensão crítica $D=26$. Esse resultado decorre da regularização da energia de ponto zero dos osciladores e da imposição de uma condição de consistência à teoria quântica; não significa que a soma usual seja $-1/12$.
+
+A dimensão crítica da teoria das supercordas é $10$ e é obtida de condições de consistência em uma teoria que inclui férmions. Ela não resulta da aplicação direta do cálculo da corda bosônica acima ([Krishnan, “An Invitation to String Theory”](https://arxiv.org/abs/hep-th/0603102)).
 
 ---
 
 ## 5. Conclusão
 
-A equação " $1 + 2 + 3 + 4 + \dots = -\frac{1}{12}$ " pode parecer um erro óbvio ou um sofisma para quem a vê pela primeira vez. Na verdade, na definição de "adição" que usamos diariamente, esta série diverge para o infinito.
+A forma abreviada $1+2+3+4+\dots=-1/12$ pode induzir ao erro se não distinguirmos a soma usual de um valor regularizado. As somas parciais usuais divergem para $+\infty$; $-1/12$ é um valor associado a um método de soma ou regularização explicitamente indicado, como a continuação analítica da função zeta.
 
-No entanto, quando a matemática usou a ferramenta da "continuação analítica" para expandir o conceito de funções, uma nova paisagem se abriu. E ainda mais surpreendente é que esses conceitos abstratos explorados pelos matemáticos por pura curiosidade intelectual mais tarde se tornaram peças essenciais do quebra-cabeça para desvendar a estrutura do universo na física de ponta, como a mecânica quântica e a teoria das cordas.
+A continuação analítica e a regularização são ferramentas matemáticas para estender funções ou tratar somas divergentes de modos. Ao usá-las, é preciso informar como são definidas e quais condições se aplicam no cálculo físico.
 
-A Soma de Ramanujan pode ser dita como um dos exemplos mais belos que nos ensinam sobre a profundidade da matemática e a conexão mística que existe entre a matemática e a física.
+A soma de Ramanujan é um exemplo das diferenças sutis entre métodos de soma e das ferramentas matemáticas usadas na física.
 
 ```mermaid
 graph LR
-    Subgraph1["Exploração matemática"]
-    A1["Série divergente"] -->|"Manipulação algébrica"| A2["Soma de Ramanujan"]
+    A1["A soma usual diverge"] -->|"Especificar o método de soma"| A2["Valor regularizado (método indicado)"]
     A3["Função zeta de Riemann"] -->|"Continuação analítica"| A2
-    
-    Subgraph2["Aplicações na física"]
-    A2 -->|"Regularização da função zeta"| B1["Cálculo do efeito Casimir"]
-    A2 -->|"Determinação de dimensões"| B2["Teoria das supercordas (26 dimensões)"]
-    
-    B1 --> C["Comprovação experimental"]
+    A2 -->|"Regularização zeta"| B1["Cálculo do efeito Casimir"]
+    A2 -->|"Regularização zeta e condição de consistência"| B2["Corda bosônica (D=26)"]
+    B1 --> C["Diferença entre configurações"]
 ```
