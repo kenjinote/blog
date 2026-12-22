@@ -1,4 +1,4 @@
----
+﻿---
 title: "Sains Tanaman Transgenik dan Penyuntingan Genom: Prinsip Molekuler, Biosafety, Regulasi Internasional, dan Ketahanan Pangan Masa Depan"
 slug: "genetically-modified-crops-biotechnology-agriculture-safety-future"
 date: "2026-10-04T00:00:00+09:00"
@@ -34,12 +34,7 @@ flowchart TD
 ## Bab 1: Sejarah pemuliaan tanaman dan prinsip DNA rekombinan
 
 ### 1.1 Domestikasi, persilangan, dan mutasi terinduksi
-
-Sejak pertanian dimulai, manusia menyeleksi tanaman berdasarkan sifat seperti hasil panen, rasa, dan kemudahan panen. Jagung didomestikasi dari teosinte; perubahan pada pengatur transkripsi *tga1* berperan penting dalam membuka biji yang sebelumnya tertutup gluma keras. Namun domestikasi bukan hasil satu gen saja, melainkan akumulasi berbagai perubahan genetik dan seleksi. ([Wang et al., Nature 2005](https://www.nature.com/articles/nature03863))
-
-Dalam persilangan, pemulia mengawinkan galur induk lalu menyeleksi sifat yang diinginkan pada keturunannya. Heterosis, ketika hibrida F1 dapat melampaui induknya pada sifat tertentu, berkontribusi pada peningkatan produktivitas beberapa tanaman. Pemindahan gen lewat persilangan umumnya terbatas pada spesies dan bahan pemuliaan yang kompatibel, meski persilangan jauh dan teknik seperti penyelamatan embrio kadang dapat mengatasi hambatan. Wilayah yang tidak diinginkan di dekat gen sasaran dapat ikut terbawa (linkage drag), tetapi hal itu tidak selalu terjadi dan pengurangannya tidak memerlukan jangka waktu tetap.
-
-Pemuliaan mutasi menghasilkan variasi genetik dengan radiasi atau bahan kimia, lalu menyeleksi varian berguna dari populasi pemuliaan. Metode ini tidak menargetkan mutasi tertentu sebelumnya; seleksi, serta persilangan dan evaluasi bila diperlukan, merupakan bagian proses. Ini bukan penghancuran seragam seluruh genom: tanaman dengan perubahan yang tidak diinginkan dapat disisihkan. Basis data FAO/IAEA mencatat varietas mutan yang dilaporkan telah dirilis secara resmi oleh negara peserta. ([Basis data Varietas Mutan FAO/IAEA](https://nucleus.iaea.org/Sites/Mvd/SitePages/Home.Aspx))
+Sejak pertanian dimulai, manusia memilih tanaman dengan sifat yang diinginkan. Jagung didomestikasi dari teosinte; perubahan pada regulator transkripsi *tga1* berperan penting dalam menampakkan biji yang sebelumnya tertutup gluma keras, bersama perubahan genetik lainnya. Dalam persilangan, pemulia menyeleksi sifat yang diinginkan dari keturunan; linkage drag dapat terjadi, tetapi tidak selalu. Pemuliaan mutasi menginduksi variasi dengan radiasi atau bahan kimia lalu menyeleksi varian berguna; metode ini tidak menargetkan mutasi tertentu sejak awal dan bukan berarti merusak seluruh genom. ([studi *tga1*](https://www.nature.com/articles/nature03863); [basis data varietas mutan FAO/IAEA](https://nucleus.iaea.org/Sites/Mvd/SitePages/Home.Aspx))
 
 ```mermaid
 flowchart TD
@@ -51,20 +46,10 @@ flowchart TD
 ```
 
 ### 1.2 Perangkat DNA rekombinan
+Enzim restriksi mengenali dan memotong urutan DNA tertentu; ligase menyambungkan ujung DNA. Situs pengenalan dan kofaktor berbeda menurut enzim. Pada 1973, Cohen, Chang, Boyer, dan Helling melaporkan plasmid rekombinan yang dirakit dari fragmen plasmid berbeda lalu dimasukkan ke *E. coli*. ([artikel asli](https://pmc.ncbi.nlm.nih.gov/articles/PMC427208/))
 
-Teknologi DNA rekombinan memungkinkan fragmen DNA disambungkan secara in vitro untuk membuat molekul yang dapat bereplikasi dan dipertahankan di dalam sel. Enzim restriksi mengenali dan memotong urutan DNA tertentu; lokasi pengenalan dan ujung yang dihasilkan berbeda-beda, dan tidak semua enzim mengenali urutan palindromik. DNA ligase menyambungkan ujung DNA dengan ikatan kovalen; kofaktornya dapat berupa ATP atau NAD+, bergantung pada enzim. Plasmid dan fag dapat menjadi vektor untuk membawa DNA ke sel inang agar direplikasi atau dipertahankan.
-
-Pada 1973, Stanley Cohen, Annie Chang, Herbert Boyer, dan Robert Helling menyambungkan secara in vitro fragmen hasil pemotongan enzim restriksi dari plasmid yang berbeda, lalu memasukkan plasmid rekombinan yang berfungsi ke *E. coli*. Eksperimen ini menunjukkan bahwa materi genetik dari sumber berbeda dapat digabungkan dan dipertahankan pada bakteri; eksperimen tersebut tidak berarti teknologi umum untuk memindahkan setiap gen tunggal persis sesuai rancangan sudah selesai dibuat. ([Cohen et al., PNAS 1973](https://pmc.ncbi.nlm.nih.gov/articles/PMC427208/))
-
-### 1.3 Metode memasukkan DNA ke sel tanaman: Agrobacterium dan bombardemen partikel
-
-Dua metode yang umum untuk memasukkan DNA ke tanaman ialah transfer melalui *Agrobacterium* dan bombardemen partikel. Ketersediaan serta efisiensinya bergantung pada spesies, kultivar, jaringan, dan protokol.
-
-#### ① Transformasi melalui *Agrobacterium tumefaciens*
-
-Sebagian strain *Agrobacterium* memindahkan T-DNA dari plasmid Ti ke sel tanaman dan dapat menyebabkan crown gall. Transformasi memakai strain dan vektor yang telah dihilangkan bagian pemicu tumor; gen sasaran ditempatkan di antara batas T-DNA. Produk gen *vir* membantu membentuk dan memindahkan T-DNA untai tunggal. T-DNA masuk ke inti dan dapat berintegrasi secara acak ke genom; mekanismenya bukan satu jalur sederhana. ([Gelvin 2012](https://pmc.ncbi.nlm.nih.gov/articles/PMC3355731/), [van Kregten dkk. 2016](https://www.nature.com/articles/nplants2016164))
-
-Riset awal banyak berfokus pada dikotil, tetapi transformasi padi melalui *Agrobacterium* dilaporkan pada 1994. Kini metode ini digunakan pada banyak tanaman, termasuk monokotil. Efisiensi tetap bergantung pada kultivar dan kondisi eksperimen; hasilnya tidak selalu berefisiensi tinggi atau berjumlah salinan rendah. ([Hiei dkk. 1994](https://onlinelibrary.wiley.com/doi/10.1046/j.1365-313X.1994.6020271.x))
+### 1.3 Pemindahan DNA ke tanaman
+Transformasi *Agrobacterium* menggunakan vektor T-DNA yang direkayasa; DNA yang ditransfer dapat berintegrasi secara acak ke genom tanaman dan prosesnya tidak hanya melalui satu jalur sederhana. Metode ini dilaporkan pada padi pada 1994, tetapi efisiensinya bergantung pada varietas dan kondisi. Biolistik memasukkan DNA yang menempel pada partikel logam; parameter dan hasilnya bergantung pada protokol, dan metode ini juga digunakan untuk transformasi plastida. ([transformasi padi](https://onlinelibrary.wiley.com/doi/10.1046/j.1365-313X.1994.6020271.x); [biolistik](https://doi.org/10.1080/02726358708904533))
 
 ```mermaid
 flowchart LR
@@ -74,10 +59,6 @@ NUC --> CALLUS["Kultur jaringan dan regenerasi"]
 CALLUS --> SELECT["Seleksi dan evaluasi sel transforman"]
 ```
 
-#### ② Bombardemen partikel (gene gun)
-
-Metode fisik ini mempercepat partikel, sering kali emas atau tungsten berlapis DNA, ke jaringan tanaman. Sanford dan kolega melaporkan bentuk awalnya pada 1987. Jenis partikel, alat, dan kondisinya bervariasi menurut protokol sehingga ukuran atau tekanan tunggal bukan standar universal. Hasil integrasi juga beragam dan dapat berupa sisipan kompleks. Metode ini banyak dipakai untuk transformasi plastida, termasuk kloroplas. ([Sanford dkk. 1987](https://doi.org/10.1080/02726358708904533), [Ye dkk. 1990](https://pubmed.ncbi.nlm.nih.gov/2103474/))
-
 ### 1.4 Kaset ekspresi
 Kaset dapat memuat promotor, urutan pengkode, wilayah terminator/pemrosesan RNA, dan penanda seleksi. Optimasi kodon tidak dengan sendirinya menjamin ekspresi yang lebih tinggi; beberapa desain memungkinkan penanda dihapus kemudian, tetapi hal ini tidak berlaku universal.
 
@@ -85,15 +66,9 @@ Kaset dapat memuat promotor, urutan pengkode, wilayah terminator/pemrosesan RNA,
 
 ## Bab 2: Biokimia Sifat Transgenik Utama
 
-### 2.1 Toleransi herbisida: glifosat dan glufosinat
-
-Tanaman toleran herbisida dapat memudahkan pengendalian gulma dalam kondisi penggunaan terdaftar. Efektivitasnya bergantung pada tanaman, gulma, produk, dan aplikasi; ketergantungan berulang pada satu cara kerja dapat menyeleksi gulma resisten.
-
-#### ① Toleransi glifosat
-
-Glifosat menghambat EPSPS pada jalur shikimat yang digunakan tanaman dan banyak mikroorganisme untuk membuat asam amino aromatik. EPSPS memakai S3P dan PEP sebagai substrat. Glifosat berikatan di situs PEP: penghambatannya kompetitif terhadap PEP dan unkompetitif terhadap S3P. Hewan tidak memiliki jalur ini dan memperoleh asam amino dari makanan. ([Studi struktur](https://pmc.ncbi.nlm.nih.gov/articles/PMC2665107/))
-
-Tanaman Roundup Ready mengekspresikan CP4-EPSPS dari *Agrobacterium* sp. strain CP4. Enzim ini kurang peka terhadap glifosat dan dapat mempertahankan aktivitas, sehingga tanaman toleran saat herbisida digunakan sesuai ketentuan terdaftar; bukan berarti kebal sepenuhnya. ([Studi CP4-EPSPS](https://pmc.ncbi.nlm.nih.gov/articles/PMC6333898/))
+### 2.1 Toleransi Herbisida: Glifosat dan Glufosinat
+- **Glifosat** menghambat EPSPS pada jalur sikimat dengan berikatan di lokasi PEP; penghambatannya kompetitif terhadap PEP dan uncompetitive (akompetitif) terhadap S3P. CP4-EPSPS dari *Agrobacterium* sp. CP4 kurang sensitif terhadap glifosat sehingga tanaman dapat toleran bila digunakan sesuai ketentuan produk, bukan kebal sepenuhnya.
+- **Glufosinat** menghambat glutamin sintetase (GS), yang dapat menyebabkan akumulasi amonia dan mengganggu metabolisme tanaman. PAT yang dikodekan oleh *pat* atau *bar* mengasetilasi fosfinotrisin menjadi produk yang tidak menghambat GS. *pat* terkait dengan *Streptomyces viridochromogenes* dan *bar* dengan *S. hygroscopicus*.
 
 ```mermaid
 flowchart TD
@@ -103,27 +78,20 @@ ENZ -- "penghambatan mengganggu jalur" --> ARO["sintesis asam amino aromatik men
 CP4["CP4-EPSPS yang dimasukkan"] -- "kurang peka terhadap glifosat" --> BYPASS["Tanaman toleran pada penggunaan terdaftar"]
 ```
 
-#### ② Toleransi glufosinat
-
-Glufosinat berkaitan dengan fosfinotrisin (PPT) mikroba dan menghambat glutamin sintetase (GS), yang terlibat dalam asimilasi nitrogen tanaman. Hal ini dapat meningkatkan amonia dan menurunkan glutamin. ([Penilaian PAT oleh EPA](https://archive.epa.gov/scipoly/sap/meetings/web/pdf/pipinertenvironmentalriskassessment11-18-05.pdf#page=2))
-
-Gen *pat* dan *bar* yang dimasukkan mengode PAT. Dengan asetil-KoA, PAT mengasetilasi PPT menjadi produk yang tidak menghambat GS. *pat* berasal dari *Streptomyces viridochromogenes* dan *bar* dari *S. hygroscopicus*. ([Penilaian FAO](https://www.fao.org/fileadmin/user_upload/gmfp/docs/A1081-GM-AppR-SD1.pdf#page=10))
-
 ### 2.2 Ketahanan Hama: Protein Cry dari Bacillus thuringiensis
-
-Tanaman Bt menghasilkan protein Cry insektisida yang berasal dari bakteri tanah *Bacillus thuringiensis* dan dapat mengendalikan hama sasaran yang rentan. Bergantung pada tanaman, tekanan hama, dan pengelolaan setempat, tanaman ini dapat mengurangi sebagian penggunaan insektisida kimia. Pengelolaan hama terpadu, pengelolaan resistensi, dan penilaian dampak pada organisme non-target tetap diperlukan. ([EPA tentang tanaman Bt dan pengelolaan resistensi](https://www.epa.gov/regulation-biotechnology-under-tsca-and-fifra/insect-resistance-management-bt-plant-incorporated))
-
-Pada beberapa protein Cry, prekursor kristalin yang tertelan dilarutkan atau diproses di usus tengah serangga sasaran; protein aktif kemudian berinteraksi dengan komponen permukaan sel. Dalam satu studi Cry1Ab, ikatan pada reseptor mirip kadherin membantu pemotongan proteolitik dan pembentukan pra-pori oligomer. Pembentukan pori adalah salah satu model representatif; reseptor dan rinciannya berbeda menurut protein Cry dan spesies sasaran. Gangguan fungsi usus dapat memengaruhi makan dan kelangsungan hidup, tetapi respons serta waktunya tidak berlaku umum bagi semua protein Cry dan serangga. ([Studi primer Cry1Ab](https://pubmed.ncbi.nlm.nih.gov/11904158/))
-
-Keamanan tidak dapat dibuktikan hanya dengan klaim bahwa semua protein langsung dihancurkan asam lambung atau bahwa organisme non-target sama sekali tidak memiliki reseptor terkait. Setiap tanaman dan sifat dinilai berdasarkan toksisitas dan potensi alergen protein yang dimasukkan, komposisi pangan, ekspresi, paparan pangan dan lingkungan, serta dampak relevan pada organisme non-target. ([Panduan EPA untuk penilaian risiko artropoda non-target](https://www.epa.gov/sites/default/files/2015-09/documents/tier-based-testing.pdf))
+1. **Pelarutan Basa**: Kristal protoksin (130 kDa) hanya larut dalam usus tengah larva lepidoptera yang bersifat basa kuat (pH 9,0–11,0).
+2. **Aktivasi Proteolitik**: Protease serangga memotong protoksin menjadi toksin aktif 65 kDa.
+3. **Pengikatan Reseptor & Pembentukan Pori**: Toksin berikatan dengan reseptor cadherin pada mikrovili, membentuk pori 1–2 nm yang menyebabkan lisis sel osmotik dan kematian ulat.
+4. **Penilaian keamanan**: Dampak protein Cry bergantung pada jenis protein dan spesies sasaran. Setiap tanaman Bt dinilai secara kasus per kasus, termasuk toksisitas dan alergenisitas protein yang dimasukkan, komposisi pangan, paparan, serta dampak lingkungan yang relevan. Selektivitas terhadap hama tertentu tidak berarti risikonya nol bagi semua organisme.
 
 ```mermaid
 flowchart TD
- INGEST["Larva rentan memakan jaringan tanaman Bt"] --> PROCESS["Aktivasi Cry bergantung pada toksin, serangga, dan kondisi usus"]
- PROCESS --> BIND["Cry aktif dapat mengikat reseptor serangga rentan"]
- BIND --> MODE["Jalur representatif: oligomerisasi dan pori membran"]
- MODE --> EFFECT["Gangguan usus dapat memengaruhi makan dan kelangsungan hidup"]
- MAMMAL["Paparan mamalia: penilaian per kasus"]
+    INGEST["Larva Lepidoptera yang rentan memakan jaringan tanaman Bt"] --> STOMACH["Sebagian protoxin Cry larut dalam usus tengah yang basa (pH 9–11)"]
+    STOMACH --> PROTEASE["Aktivasi proteolitik; tahapan dan ukuran berbeda menurut toksin dan spesies"]
+    PROTEASE --> RECEPTOR["Contoh Cry1Ab: pengikatan pada reseptor mirip kadherin"]
+    RECEPTOR --> OLIGO["Oligomerisasi dan pembentukan pori merupakan salah satu model kerja"]
+    OLIGO --> LYSIS["Fungsi usus tengah dapat terganggu → makan dan kelangsungan hidup dapat terdampak"]
+    MAMMAL["Paparan protein Bt melalui makanan"] --> PEPSIN["Toksisitas, alergenisitas, komposisi, dan paparan dinilai untuk tiap produk"]
 ```
 
 ### 2.3 Ketahanan Virus dan Biofortifikasi
@@ -159,8 +127,7 @@ Dalam uji lapangan 2009–2011, hasil biji rata-rata 6% lebih tinggi daripada ko
 
 ## Bab 3: Penyuntingan Genom Terarah
 ### 3.1 Perubahan terarah
-
-“GMO konvensional” dan “penyuntingan genom” bukan dua kategori seragam yang saling meniadakan. Di sini dibedakan transformasi umum yang memasukkan DNA dari metode yang mengubah urutan terpilih dengan nuklease terarah. Pada transformasi, lokasi penyisipan dan jumlah salinan mungkin tidak sepenuhnya terkendali; karena itu galur hasilnya diseleksi dan dikarakterisasi. Penyuntingan genom menargetkan wilayah tertentu, tetapi hasil perbaikan bervariasi; perubahan di luar target dan perubahan besar di lokasi target juga mungkin perlu dinilai. ([Penilaian EFSA atas tanaman hasil penyuntingan genom](https://www.efsa.europa.eu/en/news/existing-guidance-appropriate-assessment-genome-editing-plants))
+Penyuntingan genom menargetkan wilayah tertentu, tetapi hasil perbaikannya tidak selalu dapat diprediksi sepenuhnya. Urutan varian kecil kadang tidak cukup untuk memastikan cara pembuatannya; hal itu tidak berarti analisis atau penelusuran asal selalu mustahil.
 
 | Kriteria | Transformasi umum dengan DNA yang dimasukkan | Contoh penyuntingan genom terarah |
 | :--- | :--- | :--- |
@@ -169,18 +136,10 @@ Dalam uji lapangan 2009–2011, hasil biji rata-rata 6% lebih tinggi daripada ko
 | **Sifat perubahan** | Lokasi penyisipan, jumlah salinan, dan ekspresi dapat berbeda antargalur dan dikarakterisasi untuk tiap galur. | Beberapa suntingan bertipe perubahan yang juga dapat muncul secara alami atau melalui pemuliaan konvensional, tetapi mutasi tertentu dan dampak biologisnya tidak otomatis sama. |
 | **Deteksi dan asal** | Urutan yang dimasukkan atau sambungan penyisipannya sering dapat dideteksi jika diketahui. | Urutan saja mungkin tidak mengungkap cara varian kecil dibuat. Kemampuan mendeteksi dan menentukan asal adalah dua hal berbeda; catatan dan validasi juga penting. |
 
-Suntingan terarah tidak berarti semua hasil dapat diprediksi sempurna atau metodenya menjamin keamanan. Penilaian perlu mempertimbangkan produk akhir dan tujuan penggunaannya.
-
 ### 3.2 ZFN, TALEN, dan CRISPR-Cas
 ZFN dan TALEN mengenali target dengan protein, sedangkan CRISPR-Cas memakai RNA pemandu. SpCas9 umumnya memerlukan PAM seperti NGG; Cas lain memiliki persyaratan berbeda.
-
-
-Nuklease ini memotong lokasi DNA terpilih, lalu perbaikan sel menghasilkan perubahan. Setiap penerapan perlu menilai rancangan, pengantaran, efisiensi, dan perubahan yang tidak diinginkan; spesifisitas tidak selalu terjamin. Studi tahun 2012 menunjukkan Cas9 dari sistem CRISPR bakteri sebagai enzim pemotong DNA yang dapat diprogram dengan RNA.
-Sumber: [Jinek et al. (2012)](https://pubmed.ncbi.nlm.nih.gov/22745249/).
-
 ### 3.3 Kategori SDN dan regulasi
-
-Kategori SDN menjelaskan rancangan penyuntingan dengan nuklease terarah, tetapi tidak selalu berpadanan satu per satu dengan kategori hukum tiap yurisdiksi.
+SDN-1 tidak memakai cetakan perbaikan, SDN-2 memakai cetakan pendek, dan SDN-3 mengarahkan penyisipan fragmen DNA lebih besar. DNA asing dan status regulasi bergantung pada metode pengiriman, produk akhir, dan yurisdiksi. Jepang menerbitkan notifikasi tomat tinggi GABA dan ikan dengan bagian dapat dimakan lebih banyak; perubahan komposisi saja tidak membuktikan manfaat kesehatan.
 
 | Kategori | Templat perbaikan | Hasil umum | Catatan |
 | :--- | :--- | :--- | :--- |
@@ -188,44 +147,12 @@ Kategori SDN menjelaskan rancangan penyuntingan dengan nuklease terarah, tetapi 
 | **SDN-2** | Templat pendek | Perubahan kecil yang dipandu templat. | Periksa jenis templat dan urutan akhir. |
 | **SDN-3** | Fragmen DNA lebih besar | Penyisipan urutan DNA pada lokasi terpilih. | Hasil dapat cisgenik atau transgenik menurut asal dan rancangan urutannya. |
 
-Aturan berbeda menurut yurisdiksi, produk akhir, DNA tersisa, dan tujuan penggunaan. UE mengadopsi aturan tanaman hasil mutagenesis terarah dan cisgenesis pada 17 Juni 2026; aturan berlaku sejak 16 Juli 2026 dan diterapkan mulai 17 Juli 2028. Sampai saat itu, aturan GMO yang ada tetap berlaku; aturan pelaksanaan masih disiapkan. ([Komisi Eropa: peraturan](https://food.ec.europa.eu/plants/new-genomic-techniques/legislation-plants_en))
-
-Jepang menerbitkan notifikasi pangan hasil penyuntingan genom, termasuk tomat dengan GABA lebih tinggi dan ikan kakap merah dengan bagian yang dapat dimakan lebih banyak. Notifikasi atau perubahan komposisi tidak dengan sendirinya membuktikan manfaat kesehatan. ([Daftar Kementerian Kesehatan Jepang](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/shokuhin/bio/genomed/newpage_00010.html))
-
 ### 3.4 Penyuntingan Basa dan Prime Editing
 Penyunting basa umumnya menargetkan perubahan C→T atau A→G tanpa sengaja membuat patahan untai ganda; nick satu untai, perubahan tetangga dalam jendela edit, dan efek di luar target tetap mungkin. Prime editing menggabungkan Cas9 nickase, transkriptase balik, dan pegRNA untuk membuat substitusi, insersi, atau delesi; efisiensi serta produk samping berbeda menurut organisme dan target.
-
-Sumber: [Komor et al. (2016)](https://www.nature.com/articles/nature17946); [Anzalone et al. (2019)](https://pmc.ncbi.nlm.nih.gov/articles/PMC6907074/); [Plant prime-editing review](https://academic.oup.com/jxb/article/75/17/5344/7609109).
-
 ### 3.5 Contoh dan Batasan
 Jepang menerbitkan notifikasi tomat tinggi GABA dan ikan hasil penyuntingan dengan perubahan pertumbuhan atau porsi yang dapat dimakan; kenaikan suatu komponen tidak membuktikan manfaat klinis. Pada 2016, USDA-APHIS menyatakan jamur anti-pencokelatan yang dijelaskan dalam pengajuan tertentu tidak diatur berdasarkan aturan hama tanaman yang saat itu dikelola badan tersebut; ini bukan persetujuan keamanan global. Riset pengurangan alergen tertentu tidak membuktikan pangan bebas alergen atau aman bagi semua pasien; penyakit celiac bukan alergi gandum biasa.
 
-Sumber: [USDA-APHIS response](https://www.aphis.usda.gov/sites/default/files/15-321-01_air_response_signed.pdf#page=1).
-
 ## Bab 4: Tren Budidaya Global dan Dampak Sosial-Ekonomi
-ISAAA melaporkan bahwa pada 2024 lebih dari 20 tanaman bioteknologi/GM dibudidayakan di 31 negara; Amerika Serikat mencatat area terbesar, 79,9 juta hektar. Angka ini berasal dari seri data tertentu dan tidak dapat langsung dibandingkan dengan estimasi yang memakai definisi atau cakupan tanaman berbeda. ([ISAAA Brief 57](https://isaaa.org/resources/publications/briefs/57/); [ringkasan ISAAA 2024](https://www.isaaa.org/kc/cropbiotechupdate/article/default.asp?ID=21764))
-
-Untuk 1996–2020, PG Economics memperkirakan kenaikan kumulatif pendapatan petani sebesar US$261,3 miliar; laporan itu mengatribusikan 72% pada kenaikan hasil/produksi dan 28% pada penghematan biaya. Untuk periode yang sama, laporan memperkirakan penggunaan bahan aktif pestisida 748,6 juta kg (7,2%) lebih rendah serta EIQ 17,3% lebih rendah dibandingkan skenario tanaman konvensional yang dimodelkan. Angka tersebut merupakan estimasi berdasarkan metode dan asumsi laporan, bukan dampak universal yang diukur di semua tempat. Tanpa olah tanah tidak terbatas pada sistem GM, dan dampak karbon serta tanah bergantung pada lokasi dan pengelolaan. ([laporan PG Economics](https://pgeconomics.co.uk/pdf/Globalimpactbiotechcropsfinalreportoctober2022.pdf); [analisis pestisida yang ditelaah sejawat](https://pmc.ncbi.nlm.nih.gov/articles/PMC9578716/))
-
-Konsentrasi pasar benih berbeda menurut tanaman, negara, tahun, dan definisi pasar. Aturan untuk menanam kembali benih hasil panen bergantung pada hukum nasional, perlindungan varietas atau paten, dan syarat pembelian; tidak ada larangan tunggal yang berlaku bagi semua petani dan benih GM. ([OECD](https://www.oecd.org/en/publications/concentration-in-seed-markets_9789264308367-en.html); [FAQ UPOV](https://www.upov.int/en/plant-variety-protection/learn/faqs/))
-
----
-
-## Bab 5: Penilaian Keamanan Pangan dan Konsensus Ilmiah
-**Kesetaraan Substansial**: Setiap pangan dinilai satu per satu dengan pembanding konvensional yang sesuai, termasuk perubahan yang disengaja maupun tidak disengaja. Perbandingan ini bukan jaminan otomatis bahwa risiko tidak ada.
-**Toksisitas dan alergenisitas**: Data serta pengujian tambahan bergantung pada produk dan sifatnya. Penilaian alergenisitas menggabungkan beberapa bukti; pencarian sekuens atau uji pepsin saja tidak dapat memastikan alergi. Tidak ada aturan universal bahwa protein harus terurai sempurna dalam dua menit.
-**Membaca bukti**: Laporan National Academies AS tahun 2016 tidak menemukan bukti kuat bahwa risiko kesehatan manusia berbeda antara tanaman rekayasa genetika yang tersedia saat itu dan tanaman konvensional, sambil mengakui keterbatasan dalam mendeteksi efek halus atau jangka panjang. WHO menekankan penilaian tiap pangan secara kasus per kasus, bukan generalisasi untuk semua pangan GM.
-- **Cara menafsirkan dua studi yang sering dikutip**: Royal Society menilai studi kentang Pusztai memiliki kelemahan metodologis dan tidak mendukung kesimpulan; artikel Séralini ditarik pada 2013 karena datanya dinilai tidak konklusif dan kesimpulannya tidak andal. Hal ini bukan bukti penipuan dan tidak dapat digeneralisasi untuk semua pangan transgenik.
-
----
-
-## Bab 6: Penilaian Risiko Ekologis dan Biosafety
-- **Protokol Cartagena**: Prosedur persetujuan berdasarkan informasi awal umumnya berlaku sebelum perpindahan lintas batas pertama yang disengaja untuk pelepasan LMO ke lingkungan negara pengimpor. Pangan/pakan, pemrosesan, transit, dan penggunaan tertutup memiliki ketentuan atau pengecualian berbeda.
-- **Organisme non-target**: Penilaian di AS memperkirakan risiko terhadap populasi kupu-kupu monarch dari serbuk sari beberapa event jagung Bt rendah atau dapat diabaikan dalam kondisi yang diteliti. Ini bukan kesimpulan umum untuk semua event, serangga, atau wilayah.
-- **Aliran gen**: Persilangan bergantung pada spesies tanaman, kerabat yang kompatibel, dan lokasi. Tanaman canola liar dan persilangan telah ditemukan; frekuensi serta dampak ekologisnya perlu dinilai terpisah. Jarak isolasi berbeda-beda.
-- **Pengelolaan resistensi**: Penggunaan berulang herbisida dengan cara kerja serupa dapat menyeleksi gulma resisten. Refuge non-Bt dapat memperlambat resistensi dengan asumsi tertentu, tetapi tidak menjamin pencegahan; ketentuan berbeda menurut sifat, hama, dan wilayah.
-
-## Bab 7: Perbandingan Sistem Regulasi
 
 ### 4.1 Indikator adopsi menurut ISAAA
 
@@ -247,6 +174,8 @@ Pembahasan konsentrasi pasar benih dan sifat tanaman perlu menyebut tanaman, neg
 
 Hak menanam kembali benih hasil panen bergantung pada hukum nasional, cakupan perlindungan varietas atau paten, syarat pembelian, dan jenis tanaman. Pengecualian benih simpanan petani dalam UPOV bersifat opsional bagi anggota dengan syarat tertentu; tidak ada satu aturan untuk semua petani atau benih GM. Mahkamah Agung AS memutus perkara tertentu tentang perbanyakan benih berpaten tanpa izin. Harga, pilihan, varietas lokal, dan otonomi petani tetap menjadi isu kebijakan, tetapi adopsi GM saja tidak berarti semua petani wajib membeli benih dan pestisida dari satu perusahaan setiap tahun. ([FAQ UPOV](https://www.upov.int/en/plant-variety-protection/learn/faqs/), [putusan AS](https://www.govinfo.gov/content/pkg/USREPORTS-569/pdf/USREPORTS-569-278.pdf))
 
+## Bab 5: Penilaian Keamanan Pangan dan Konsensus Ilmiah
+
 ### 5.1 Kesepadanan substansial dan penilaian kasus per kasus
 
 Pedoman Codex membandingkan pangan dari tanaman dengan DNA rekombinan dengan pembanding konvensional yang sesuai, serta menelaah perubahan yang disengaja maupun tidak disengaja. Perbandingan ini merupakan titik awal penilaian keamanan, bukan kesimpulan otomatis bahwa pangan aman hanya karena serupa dan bukan bukti risiko nol. Toksisitas, kemungkinan alergenisitas, komponen penting secara gizi, dan kestabilan materi genetik yang dimasukkan dinilai berdasarkan data khusus produk. ([Pedoman Codex](https://www.who.int/docs/default-source/food-safety/food-genetically-modified/cxg-045e.pdf), [ikhtisar WHO](https://www.who.int/news-room/questions-and-answers/item/FAQ-genetically-modified-foods))
@@ -266,6 +195,8 @@ Laporan National Academies AS tahun 2016 tidak menemukan bukti kuat tentang perb
 Kedua studi sering disebut dalam perdebatan keamanan pangan GM; hasil dan batasannya perlu dibedakan:
 - **Studi kentang GM Pusztai:** hasil pemberian pakan kepada tikus diterbitkan sebagai surat penelitian di *The Lancet* pada 1999. Royal Society menilai desain, pelaksanaan, dan analisisnya memiliki beberapa kelemahan, menyatakan kesimpulan tidak semestinya ditarik, dan tidak menemukan bukti meyakinkan tentang dampak buruk kentang yang diuji. Satu studi tidak dapat digeneralisasi ke semua pangan GM. Tinjauan itu tidak membuktikan artikel ditarik atau kekurangan protein menjadi satu-satunya penjelasan. ([Royal Society](https://royalsociety.org/-/media/policy/publications/1999/10092.pdf#page=1), [PubMed](https://pubmed.ncbi.nlm.nih.gov/10533866/))
 - **Studi jagung NK603 Séralini:** artikel 2012 melaporkan tumor dan kematian pada tikus yang diberi NK603 dan/atau Roundup. Jurnal menariknya pada 2013 setelah editor menilai datanya tidak konklusif dan kesimpulannya tidak dapat diandalkan. EFSA menilai kelompok perlakuan terlalu kecil untuk menyimpulkan kanker atau kematian jangka panjang. Kritik ini tidak membuktikan jagung GM menyebabkan tumor ataupun adanya penipuan. ([Pemberitahuan penarikan](https://www.prnewswire.com/news-releases/elsevier-announces-article-retraction-from-journal-food-and-chemical-toxicology-233754901.html), [EFSA](https://www.efsa.europa.eu/en/press/news/121128))
+
+## Bab 6: Penilaian Risiko Ekologis dan Biosafety
 
 ### 6.1 Protokol Cartagena dan keanekaragaman hayati
 
@@ -306,6 +237,10 @@ Refugia non-Bt menyediakan serangga rentan yang dapat kawin dengan serangga resi
 
 Ukuran, lokasi, dan tanaman refugia bergantung pada hama sasaran, sifat Bt, dan aturan lokal. Persyaratan EPA AS saat ini bervariasi menurut tanaman dan sifat, misalnya 5%, 10%, 20%, atau 50%. Refugia bukan jaminan pencegahan permanen; efektivitasnya bergantung pada rancangan, kepatuhan, dan pemantauan. ([Persyaratan EPA](https://www.epa.gov/regulation-biotechnology-under-tsca-and-fifra/insect-resistance-management-bt-plant-incorporated), [makalah EPA](https://www.epa.gov/sites/default/files/2018-07/documents/position_paper_07132018.pdf))
 
+## Bab 7: Perbandingan Sistem Regulasi
+
+
+
 ### 7.1 Amerika Serikat: kewenangan tiap lembaga
 Kerangka Koordinasi federal tahun 1986 membagi pengawasan menurut tujuan penggunaan dan undang-undang yang berlaku. USDA-APHIS menangani organisme hasil rekayasa tertentu yang dapat berisiko bagi kesehatan tanaman. FDA terutama bertanggung jawab atas keamanan pangan dan pakan; konsultasi varietas tanaman baru bersifat sukarela dan tidak ada persetujuan awal FDA yang berlaku umum untuk semua varietas baru. EPA mengatur pelindung yang diproduksi tanaman (PIP), seperti protein Bt tertentu, berdasarkan hukum pestisida. Karena itu, menyebut seluruh sistem AS sekadar “berbasis produk” kurang tepat.
 
@@ -324,8 +259,6 @@ Dalam prosedur keamanan pangan Jepang saat ini, pengembang berkonsultasi dengan 
 Aturan dapat berubah; periksa sumber resmi untuk keputusan tiap produk: [APHIS dan SECURE](https://www.aphis.usda.gov/biotechnology/court-vacatur-2020-biotechnology-regulations), [FDA](https://www.fda.gov/food/food-new-plant-varieties/programs-food-new-plant-varieties), [EPA](https://www.epa.gov/regulation-biotechnology-under-tsca-and-fifra/overview-plant-incorporated-protectants), [Komisi Eropa](https://food.ec.europa.eu/plants/new-genomic-techniques/legislation-plants_en), [MAFF Jepang](https://www.maff.go.jp/j/syouan/nouan/carta/tetuduki/nbt_tetuzuki.html), dan [CAA Jepang](https://www.caa.go.jp/policies/policy/standards_evaluation/bio/genome_edited_food/), [CAA genome-editing food labeling](https://www.caa.go.jp/policies/policy/food_labeling/quality/genome/assets/food_labeling_cms201_240401_03.pdf)。
 
 ---
-
-Sumber: [USDA-APHIS regulations](https://www.aphis.usda.gov/web/biotechnology/regulations).
 
 ## Bab 8: Psikologi Konsumen, Pelabelan, dan Komunikasi Sains
 

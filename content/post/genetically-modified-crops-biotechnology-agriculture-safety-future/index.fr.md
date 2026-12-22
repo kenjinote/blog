@@ -1,4 +1,4 @@
----
+﻿---
 title: "Science des cultures génétiquement modifiées et édition génomique : Principes moléculaires, biosécurité, cadres juridiques et sécurité alimentaire future"
 slug: "genetically-modified-crops-biotechnology-agriculture-safety-future"
 date: "2026-10-04T00:00:00+09:00"
@@ -34,12 +34,7 @@ flowchart TD
 ## Chapitre 1 : Histoire de l’amélioration des plantes et principes de l’ADN recombinant
 
 ### 1.1 Domestication, croisements et mutations induites
-
-Depuis le début de l’agriculture, les humains sélectionnent les plantes pour des caractères comme le rendement, le goût ou la facilité de récolte. Le maïs a été domestiqué à partir de la téosinte ; une modification du régulateur transcriptionnel *tga1* a contribué à exposer les grains auparavant enfermés dans des glumes dures. La domestication ne s’explique toutefois pas par un seul gène, mais par l’accumulation de changements génétiques et de sélection. ([Wang et al., Nature 2005](https://www.nature.com/articles/nature03863))
-
-En croisement, les sélectionneurs accouplent des lignées parentales et choisissent des caractères souhaités parmi les descendants. L’hétérosis, par lequel un hybride F1 peut dépasser ses parents pour certains caractères, a contribué aux gains de productivité de certaines cultures. Le transfert de gènes par croisement est généralement limité aux espèces et ressources de sélection compatibles ; des croisements éloignés et des techniques comme le sauvetage d’embryons peuvent parfois franchir des barrières. Une région voisine indésirable peut accompagner un gène recherché (traînée de liaison), mais cela n’est ni inévitable ni résolu dans un délai fixe.
-
-La sélection par mutation induit une variation génétique par irradiation ou agents chimiques, puis sélectionne les variants utiles dans une population. Elle ne vise pas à l’avance une mutation précise ; la sélection, puis si nécessaire le croisement et l’évaluation, font partie du processus. Elle ne détruit pas uniformément tout le génome : les plantes porteuses de changements indésirables peuvent être écartées. La base FAO/AIEA recense les variétés mutantes que les pays participants ont déclarées officiellement diffusées. ([Base FAO/AIEA des variétés mutantes](https://nucleus.iaea.org/Sites/Mvd/SitePages/Home.Aspx))
+Depuis les débuts de l’agriculture, les humains sélectionnent des plantes présentant des caractères recherchés. Le maïs a été domestiqué à partir de la téosinte ; une variation du régulateur de transcription *tga1* a joué un rôle important dans l’exposition de grains auparavant enfermés dans des glumes dures, parmi d’autres changements génétiques. En sélection par croisement, les caractères souhaités sont choisis parmi la descendance ; le linkage drag peut se produire, sans être inévitable. La sélection par mutation induit de la variation par rayonnements ou agents chimiques, puis sélectionne des variants utiles ; elle ne cible pas une mutation à l’avance et ne détruit pas uniformément tout le génome. ([étude de *tga1*](https://www.nature.com/articles/nature03863) ; [base FAO/AIEA des variétés mutantes](https://nucleus.iaea.org/Sites/Mvd/SitePages/Home.Aspx))
 
 ```mermaid
 flowchart TD
@@ -51,20 +46,10 @@ flowchart TD
 ```
 
 ### 1.2 Outils de l’ADN recombinant
+Les enzymes de restriction reconnaissent et coupent des séquences précises ; les ligases relient des extrémités d’ADN. Les sites reconnus et les cofacteurs diffèrent selon l’enzyme. En 1973, Cohen, Chang, Boyer et Helling ont décrit des plasmides recombinants assemblés à partir de fragments de plasmides distincts puis introduits dans *E. coli*. ([article original](https://pmc.ncbi.nlm.nih.gov/articles/PMC427208/))
 
-La technologie de l’ADN recombinant a permis d’assembler in vitro des fragments d’ADN et de créer des molécules capables de se répliquer et de se maintenir dans des cellules. Les enzymes de restriction reconnaissent et coupent des séquences précises ; leurs sites de reconnaissance et les extrémités produites varient, et toutes ne reconnaissent pas des séquences palindromiques. Les ligases relient les extrémités de l’ADN par des liaisons covalentes ; selon l’enzyme, leur cofacteur peut être l’ATP ou le NAD+. Des plasmides et des phages peuvent servir de vecteurs pour transporter l’ADN dans des cellules hôtes et permettre sa réplication ou son maintien.
-
-En 1973, Stanley Cohen, Annie Chang, Herbert Boyer et Robert Helling ont assemblé in vitro des fragments coupés par des enzymes de restriction provenant de plasmides distincts, puis introduit des plasmides recombinants fonctionnels dans *E. coli*. L’expérience a montré qu’il était possible de combiner du matériel génétique d’origines différentes et de le maintenir dans des bactéries ; elle ne signifiait pas qu’une technologie générale permettant de transférer exactement comme prévu n’importe quel gène unique était déjà au point. ([Cohen et al., PNAS 1973](https://pmc.ncbi.nlm.nih.gov/articles/PMC427208/))
-
-### 1.3 Méthodes de transfert d’ADN dans les plantes : Agrobacterium et biolistique
-
-Deux méthodes représentatives d’introduction d’ADN dans les plantes sont le transfert médié par *Agrobacterium* et le bombardement de particules. Leur disponibilité et leur efficacité dépendent de l’espèce, de la variété, du tissu et du protocole.
-
-#### ① Transformation médiée par *Agrobacterium tumefaciens*
-
-Certaines souches d’*Agrobacterium* transfèrent le T-DNA d’un plasmide Ti dans les cellules végétales et peuvent provoquer la galle du collet. La transformation emploie des souches et vecteurs désarmés, privés des régions tumorales ; le gène d’intérêt est placé entre les bordures du T-DNA. Les produits des gènes *vir* contribuent à former et transférer le T-DNA simple brin. Celui-ci atteint le noyau et peut s’intégrer au hasard au génome ; le mécanisme ne se réduit pas à une voie unique. ([Gelvin 2012](https://pmc.ncbi.nlm.nih.gov/articles/PMC3355731/), [van Kregten et al. 2016](https://www.nature.com/articles/nplants2016164))
-
-Les premiers travaux portaient surtout sur les dicotylédones, mais la transformation du riz par *Agrobacterium* a été publiée en 1994. La méthode est maintenant utilisée sur de nombreuses cultures, y compris des monocotylédones. Son efficacité dépend toujours de la variété et des conditions expérimentales ; elle n’est pas uniformément élevée ni à faible nombre de copies. ([Hiei et al. 1994](https://onlinelibrary.wiley.com/doi/10.1046/j.1365-313X.1994.6020271.x))
+### 1.3 Transfert d’ADN dans les plantes
+La transformation par *Agrobacterium* utilise des vecteurs T-DNA modifiés ; l’ADN transféré peut s’intégrer de façon aléatoire au génome végétal, par des mécanismes qui ne se réduisent pas à une seule voie. La méthode a été décrite chez le riz en 1994, mais son efficacité dépend du cultivar et des conditions. Le bombardement de particules introduit de l’ADN fixé sur des particules métalliques ; paramètres et résultats varient selon le protocole, et la méthode sert aussi à transformer des plastes. ([transformation du riz](https://onlinelibrary.wiley.com/doi/10.1046/j.1365-313X.1994.6020271.x) ; [bombardement de particules](https://doi.org/10.1080/02726358708904533))
 
 ```mermaid
 flowchart LR
@@ -74,10 +59,6 @@ NUC --> CALLUS["Culture de tissus et régénération"]
 CALLUS --> SELECT["Sélection et évaluation des cellules transformées"]
 ```
 
-#### ② Bombardement de particules (canon à gènes)
-
-Cette méthode physique accélère vers le tissu végétal des particules, souvent d’or ou de tungstène, recouvertes d’ADN. Sanford et ses collègues en ont décrit une première forme en 1987. Particules, appareil et conditions varient selon le protocole ; aucune taille ni pression n’est universelle. L’intégration est variable et peut produire des insertions complexes. La méthode a aussi largement servi à transformer les plastes, dont les chloroplastes. ([Sanford et al. 1987](https://doi.org/10.1080/02726358708904533), [Ye et al. 1990](https://pubmed.ncbi.nlm.nih.gov/2103474/))
-
 ### 1.4 Cassettes d’expression
 Une cassette peut comprendre un promoteur, une séquence codante, une région de terminaison/traitement de l’ARN et un marqueur de sélection. L’optimisation des codons ne garantit pas à elle seule une expression plus élevée ; certains dispositifs permettent ensuite d’éliminer un marqueur, mais ce n’est pas universel.
 
@@ -86,14 +67,8 @@ Une cassette peut comprendre un promoteur, une séquence codante, une région de
 ## Chapitre 2 : Biochimie des caractères transgéniques majeurs
 
 ### 2.1 Tolérance aux herbicides : glyphosate et glufosinate
-
-Les cultures tolérantes peuvent simplifier le désherbage dans les conditions d’utilisation autorisées. L’efficacité dépend de la culture, des adventices, du produit et de l’application ; la dépendance répétée à un même mode d’action peut sélectionner des adventices résistantes.
-
-#### ① Tolérance au glyphosate
-
-Le glyphosate inhibe l’EPSPS de la voie du shikimate, utilisée par les plantes et de nombreux microorganismes pour synthétiser les acides aminés aromatiques. L’EPSPS utilise le S3P et le PEP. Le glyphosate se lie au site du PEP : il est compétitif vis-à-vis du PEP et incompétitif vis-à-vis du S3P. Les animaux n’ont pas cette voie et obtiennent ces acides aminés par l’alimentation. ([Étude structurale](https://pmc.ncbi.nlm.nih.gov/articles/PMC2665107/))
-
-Les cultures Roundup Ready expriment CP4-EPSPS d’*Agrobacterium* sp. souche CP4. Cette enzyme est moins sensible au glyphosate et peut conserver son activité ; la culture le tolère donc dans les conditions autorisées, sans en être totalement immunisée. ([Étude CP4-EPSPS](https://pmc.ncbi.nlm.nih.gov/articles/PMC6333898/))
+- **Glyphosate** : il inhibe l’EPSPS de la voie du shikimate et se lie au site de fixation du PEP ; l’inhibition est compétitive vis-à-vis du PEP et incompétitive vis-à-vis du S3P. CP4-EPSPS, issu d’*Agrobacterium* sp. CP4, est moins sensible au glyphosate et permet une tolérance dans les conditions d’emploi autorisées, sans immunité complète.
+- **Glufosinate** : il inhibe la glutamine synthétase (GS), ce qui peut entraîner une accumulation d’ammoniac et perturber le métabolisme végétal. La PAT codée par *pat* ou *bar* acétyle la phosphinothricine en un produit qui n’inhibe pas la GS. *pat* est associé à *Streptomyces viridochromogenes* et *bar* à *S. hygroscopicus*.
 
 ```mermaid
 flowchart TD
@@ -103,27 +78,20 @@ ENZ -- "l’inhibition perturbe la voie" --> ARO["réduction de la synthèse d�
 CP4["CP4-EPSPS introduite"] -- "moins sensible au glyphosate" --> BYPASS["Tolérance dans les conditions autorisées"]
 ```
 
-#### ② Tolérance au glufosinate
-
-Le glufosinate est apparenté à la phosphinothricine (PPT) microbienne et inhibe la glutamine synthétase (GS), impliquée dans l’assimilation de l’azote par les plantes. Cela peut entraîner une accumulation d’ammoniac et une baisse de glutamine. ([Évaluation EPA de PAT](https://archive.epa.gov/scipoly/sap/meetings/web/pdf/pipinertenvironmentalriskassessment11-18-05.pdf#page=2))
-
-Les gènes introduits *pat* et *bar* codent la PAT. Avec l’acétyl-CoA, elle N-acétyle le PPT et le transforme en produit qui n’inhibe pas la GS. *pat* est associé à *Streptomyces viridochromogenes* et *bar* à *S. hygroscopicus*. ([Évaluation FAO](https://www.fao.org/fileadmin/user_upload/gmfp/docs/A1081-GM-AppR-SD1.pdf#page=10))
-
 ### 2.2 Résistance aux insectes : Toxines Cry de Bacillus thuringiensis
-
-Les cultures Bt expriment des protéines Cry insecticides dérivées de la bactérie du sol *Bacillus thuringiensis* et peuvent lutter contre des ravageurs cibles sensibles. Selon la culture, la pression des ravageurs et la gestion locale, elles peuvent réduire certaines applications d’insecticides chimiques. La lutte intégrée, la gestion de la résistance et l’évaluation des effets sur les organismes non ciblés restent nécessaires. ([EPA : cultures Bt et gestion de la résistance](https://www.epa.gov/regulation-biotechnology-under-tsca-and-fifra/insect-resistance-management-bt-plant-incorporated))
-
-Pour certaines protéines Cry, le précurseur cristallin ingéré est solubilisé ou transformé dans l’intestin moyen de l’insecte cible ; la protéine active interagit ensuite avec des composants de surface cellulaire. Dans une étude sur Cry1Ab, la liaison à un récepteur de type cadhérine a favorisé le clivage protéolytique et la formation d’un prépore oligomérique. La formation de pores est un modèle représentatif ; récepteurs et mécanismes varient selon les protéines Cry et les espèces cibles. Une atteinte de l’intestin peut influer sur l’alimentation et la survie, mais la réponse et sa chronologie ne se généralisent pas à tous les Cry et insectes. ([Étude primaire sur Cry1Ab](https://pubmed.ncbi.nlm.nih.gov/11904158/))
-
-La sécurité ne peut être établie par une seule affirmation, par exemple que toutes les protéines sont immédiatement détruites par l’acide gastrique ou que les organismes non ciblés n’ont aucun récepteur pertinent. Chaque culture et caractère sont évalués pour la toxicité et l’allergénicité de la protéine introduite, la composition alimentaire, l’expression, l’exposition alimentaire et environnementale ainsi que les effets pertinents sur les organismes non ciblés. ([Guide de l’EPA sur l’évaluation des risques pour les arthropodes non ciblés](https://www.epa.gov/sites/default/files/2015-09/documents/tier-based-testing.pdf))
+1. **Solubilisation** : Les cristaux de protoxine (130 kDa) se dissolvent uniquement dans le tube digestif alcalin (pH 9,0–11,0) des insectes cibles.
+2. **Activation protéolytique** : Des protéases d'insectes clivent le protoxine en toxine active de 65 kDa.
+3. **Liaison aux récepteurs & Pores lytiques** : La toxine se lie aux récepteurs cadhérines des microvillosités, formant des pores oligomériques de 1–2 nm provoquant la lyse osmotique et la mort de la larve.
+4. **Évaluation de la sécurité** : L’effet des protéines Cry dépend de la protéine et de l’espèce cible. Chaque plante Bt est évaluée au cas par cas, notamment pour la toxicité et l’allergénicité de la protéine introduite, la composition, l’exposition et les effets environnementaux pertinents. La sélectivité pour certains ravageurs ne signifie pas un risque nul pour tous les organismes.
 
 ```mermaid
 flowchart TD
- INGEST["Des larves sensibles consomment du tissu Bt"] --> PROCESS["L’activation de Cry varie selon toxine, insecte et intestin"]
- PROCESS --> BIND["Cry actif peut se lier aux récepteurs d’insectes sensibles"]
- BIND --> MODE["Voie représentative : oligomérisation et pores membranaires"]
- MODE --> EFFECT["Une atteinte intestinale peut influer sur alimentation et survie"]
- MAMMAL["Exposition des mammifères : évaluer au cas par cas"]
+    INGEST["Une larve sensible de lépidoptère consomme des tissus d’une plante Bt"] --> STOMACH["Certaines protoxines Cry se dissolvent dans l’intestin moyen alcalin (pH 9–11)"]
+    STOMACH --> PROTEASE["Activation protéolytique ; les étapes et la taille varient selon la toxine et l’espèce"]
+    PROTEASE --> RECEPTOR["Exemple de Cry1Ab : liaison à un récepteur de type cadhérine"]
+    RECEPTOR --> OLIGO["L’oligomérisation et la formation de pores constituent un mode d’action représentatif"]
+    OLIGO --> LYSIS["La fonction intestinale peut être perturbée → l’alimentation et la survie peuvent être affectées"]
+    MAMMAL["Exposition alimentaire aux protéines Bt"] --> PEPSIN["Évaluer la toxicité, l’allergénicité, la composition et l’exposition pour chaque produit"]
 ```
 
 ### 2.3 Résistance virale et biofortification
@@ -159,8 +127,7 @@ Lors d’essais au champ menés de 2009 à 2011, le rendement moyen en grain ét
 
 ## Chapitre 3 : Édition ciblée du génome
 ### 3.1 Modification ciblée
-
-« OGM classique » et « édition du génome » ne sont pas deux catégories uniformes et mutuellement exclusives. On distingue ici la transformation courante qui introduit de l’ADN des méthodes qui modifient une séquence choisie avec une nucléase ciblée. Lors d’une transformation, la position d’insertion et le nombre de copies peuvent ne pas être entièrement maîtrisés ; les lignées obtenues sont donc sélectionnées et caractérisées. L’édition vise une région choisie, mais les réparations varient ; les changements hors cible et les altérations importantes au site ciblé peuvent aussi nécessiter une évaluation. ([Évaluation par l’EFSA des plantes éditées](https://www.efsa.europa.eu/en/news/existing-guidance-appropriate-assessment-genome-editing-plants))
+L’édition vise des régions choisies, sans garantir des réparations entièrement prévisibles. La séquence seule ne permet pas toujours de connaître l’origine d’une petite variante ; cela ne signifie pas que son analyse ou sa traçabilité soit toujours impossible.
 
 | Critère | Transformation courante avec ADN introduit | Exemples d’édition ciblée du génome |
 | :--- | :--- | :--- |
@@ -169,18 +136,10 @@ Lors d’essais au champ menés de 2009 à 2011, le rendement moyen en grain ét
 | **Nature de la modification** | Le site d’insertion, le nombre de copies et l’expression peuvent varier selon la lignée et sont caractérisés pour chacune. | Certaines modifications sont d’un type pouvant aussi apparaître naturellement ou par sélection conventionnelle, mais la mutation précise et son effet biologique ne sont pas automatiquement identiques. |
 | **Détection et origine** | Les séquences introduites ou leurs jonctions peuvent souvent être détectées lorsqu’elles sont connues. | La séquence seule ne révèle pas toujours comment une petite variante a été créée. Détection et détermination de l’origine sont deux questions distinctes ; les dossiers et la validation comptent aussi. |
 
-Cibler un site ne signifie pas que chaque résultat soit parfaitement prévisible ni que la méthode garantisse la sécurité. L’évaluation doit porter sur le produit final et son usage prévu.
-
 ### 3.2 ZFN, TALEN et CRISPR-Cas
 ZFN et TALEN reconnaissent la cible par des protéines ; CRISPR-Cas utilise un ARN guide. SpCas9 requiert généralement un PAM tel que NGG, tandis que d’autres Cas ont d’autres exigences.
-
-
-Ces nucléases coupent des sites choisis de l’ADN, puis la réparation cellulaire produit les modifications. La conception, la délivrance, l’efficacité et les changements involontaires doivent être évalués pour chaque application ; la spécificité n’est pas toujours garantie. L’étude de 2012 a montré Cas9, issu d’un système CRISPR bactérien, comme une enzyme de coupure de l’ADN programmable par ARN.
-Sources: [Jinek et al. (2012)](https://pubmed.ncbi.nlm.nih.gov/22745249/).
-
 ### 3.3 Catégories SDN et réglementation
-
-Les catégories SDN décrivent des façons de concevoir des éditions par nucléase ciblée, sans correspondre partout terme à terme aux catégories juridiques.
+SDN-1 n’utilise pas de matrice de réparation, SDN-2 en utilise une courte et SDN-3 dirige l’insertion d’un fragment d’ADN plus long. ADN étranger et statut réglementaire dépendent de la délivrance, du produit final et du pays. Le Japon publie des notifications de tomate riche en GABA et de poissons à part comestible augmentée ; une modification de composition ne prouve pas à elle seule un bénéfice clinique.
 
 | Catégorie | Modèle de réparation | Résultat typique | Précision |
 | :--- | :--- | :--- | :--- |
@@ -188,44 +147,12 @@ Les catégories SDN décrivent des façons de concevoir des éditions par nuclé
 | **SDN-2** | Modèle court | Petite modification guidée par le modèle. | Vérifier le type de modèle et la séquence finale. |
 | **SDN-3** | Fragment d’ADN plus grand | Insertion d’ADN à un site choisi. | Selon l’origine et la conception, le résultat peut être cisgénique ou transgénique. |
 
-La réglementation varie selon la juridiction, le produit final, l’ADN résiduel et l’usage. L’UE a adopté le 17 juin 2026 des règles pour les plantes issues de mutagenèse ciblée et de cisgenèse ; elles sont entrées en vigueur le 16 juillet 2026 et s’appliqueront le 17 juillet 2028. D’ici là, les règles actuelles sur les OGM restent applicables ; des actes d’exécution sont en préparation. ([Commission européenne : législation](https://food.ec.europa.eu/plants/new-genomic-techniques/legislation-plants_en))
-
-Le Japon publie des notifications d’aliments édités, notamment une tomate à teneur accrue en GABA et une daurade à partie comestible augmentée. Une notification ou une variation de composition ne prouve pas à elle seule un bénéfice pour la santé. ([Liste du ministère japonais de la Santé](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/shokuhin/bio/genomed/newpage_00010.html))
-
 ### 3.4 Édition de bases et prime editing
 Les éditeurs de bases visent souvent C→T ou A→G sans provoquer volontairement de cassure double brin ; un nick, des changements voisins dans la fenêtre d’édition et des effets hors cible restent possibles. Le prime editing associe Cas9 nickase, transcriptase inverse et pegRNA pour introduire substitutions, insertions ou délétions, avec une efficacité et des sous-produits variables selon l’organisme et la cible.
-
-Sources: [Komor et al. (2016)](https://www.nature.com/articles/nature17946); [Anzalone et al. (2019)](https://pmc.ncbi.nlm.nih.gov/articles/PMC6907074/); [Plant prime-editing review](https://academic.oup.com/jxb/article/75/17/5344/7609109).
-
 ### 3.5 Exemples et limites
 Le Japon publie des notifications de tomate riche en GABA et de poissons édités pour modifier croissance ou part comestible ; une hausse de composant ne prouve pas un bénéfice clinique. En 2016, l’USDA-APHIS a estimé qu’un champignon anti-brunissement décrit dans une demande précise n’était pas réglementé par les règles phytosanitaires alors administrées par l’agence ; ce n’est ni une approbation générale de sécurité ni une exemption mondiale. Réduire certains allergènes ne prouve pas l’absence d’allergènes ou la sécurité pour tous ; la maladie cœliaque n’est pas une allergie ordinaire au blé.
 
-Sources: [USDA-APHIS response](https://www.aphis.usda.gov/sites/default/files/15-321-01_air_response_signed.pdf#page=1).
-
 ## Chapitre 4 : Tendances mondiales et impacts socio-économiques
-Selon ISAAA, plus de 20 cultures biotechnologiques/GM ont été cultivées dans 31 pays en 2024 ; les États-Unis ont déclaré la plus grande superficie, soit 79,9 millions d'hectares. Cette valeur relève d'une série de données précise et ne se compare pas directement aux estimations reposant sur d'autres définitions ou périmètres de cultures. ([ISAAA Brief 57](https://isaaa.org/resources/publications/briefs/57/) ; [synthèse ISAAA pour 2024](https://www.isaaa.org/kc/cropbiotechupdate/article/default.asp?ID=21764))
-
-Pour 1996–2020, PG Economics estime le gain cumulé de revenu agricole à 261,3 milliards de dollars : 72 % seraient attribuables aux gains de rendement/production et 28 % à la baisse des coûts. Le rapport estime aussi, sur la même période, une baisse de 748,6 millions de kg (7,2 %) de matières actives pesticides et un EIQ inférieur de 17,3 % par rapport à un scénario conventionnel modélisé. Ce sont des estimations dépendant des méthodes et hypothèses du rapport, pas des effets mesurés universellement. Le semis direct n'est pas propre aux systèmes GM ; les effets sur le sol et le carbone dépendent du lieu et des pratiques. ([rapport de PG Economics](https://pgeconomics.co.uk/pdf/Globalimpactbiotechcropsfinalreportoctober2022.pdf) ; [analyse évaluée par les pairs sur les pesticides](https://pmc.ncbi.nlm.nih.gov/articles/PMC9578716/))
-
-La concentration varie selon la culture, le pays, l'année et la définition du marché. Le droit de ressemer des graines récoltées dépend du droit national, de la protection des variétés ou des brevets et des conditions d'achat ; il n'existe pas d'interdiction unique applicable à tous les agriculteurs et semences GM. ([OCDE](https://www.oecd.org/en/publications/concentration-in-seed-markets_9789264308367-en.html) ; [FAQ de l'UPOV](https://www.upov.int/en/plant-variety-protection/learn/faqs/))
-
----
-
-## Chapitre 5 : Innocuité sanitaire et consensus scientifique
-**Équivalence en substance** : Chaque aliment est évalué au cas par cas par comparaison avec un équivalent conventionnel approprié, en tenant compte des changements voulus et non voulus. Cette comparaison ne garantit pas automatiquement l’absence de risque.
-**Toxicité et allergénicité** : Les données et essais complémentaires dépendent du produit et du caractère introduit. L’évaluation de l’allergénicité combine plusieurs indices ; une recherche de séquence ou une digestion à la pepsine ne prédit pas à elle seule une allergie. Il n’existe pas de règle universelle de dégradation complète en deux minutes.
-**Lecture des données** : Le rapport 2016 des National Academies des États-Unis n’a pas trouvé de preuve étayée d’une différence de risque pour la santé entre les cultures modifiées alors commercialisées et les cultures conventionnelles, tout en reconnaissant les limites pour détecter les effets subtils ou à long terme. L’OMS demande une évaluation au cas par cas, sans généralisation à tous les aliments GM.
-- **Interpréter deux études souvent citées** : La Royal Society a jugé l'étude de Pusztai méthodologiquement défaillante et impropre à toute conclusion ; l'article de Séralini a été rétracté en 2013, les données ayant été jugées non concluantes et ses conclusions peu fiables. Cela ne constitue pas une preuve de fraude et ne permet pas de généraliser à tous les aliments GM.
-
----
-
-## Chapitre 6 : Biosécurité et risques écologiques
-- **Protocole de Cartagena** : La procédure d’accord préalable s’applique en principe avant le premier mouvement transfrontière intentionnel d’un OVM destiné à être introduit délibérément dans l’environnement du pays importateur. Des règles ou exceptions différentes concernent l’alimentation, la transformation, le transit et l’utilisation confinée.
-- **Organismes non ciblés** : Les évaluations américaines ont estimé faible ou négligeable, dans les conditions étudiées, le risque pour les populations de monarques lié au pollen de certains événements de maïs Bt. Cette conclusion ne vaut pas pour tous les événements, insectes ou milieux.
-- **Flux de gènes** : Les croisements dépendent de l’espèce, des apparentés compatibles et du lieu. Des repousses et des croisements de colza ont été documentés ; leur fréquence et leurs effets écologiques doivent être évalués séparément. Les distances d’isolement varient.
-- **Gestion de la résistance** : La répétition d’herbicides aux modes d’action similaires peut sélectionner des adventices résistantes. Les refuges non-Bt peuvent ralentir la résistance sous certaines hypothèses, sans la prévenir à coup sûr ; les exigences varient selon le caractère, le ravageur et la région.
-
-## Chapitre 7 : Comparaison des systèmes réglementaires
 
 ### 4.1 Indicateurs d’adoption de l’ISAAA
 
@@ -247,6 +174,8 @@ Toute analyse de la concentration des marchés des semences et des caractères d
 
 La possibilité de ressemer des graines récoltées dépend du droit national, de la protection variétale ou des brevets, du contrat d’achat et de la culture. L’exception UPOV pour les semences de ferme est facultative pour les membres sous certaines conditions : aucune règle unique ne s’applique à tous. La Cour suprême des États-Unis a tranché un cas précis de multiplication non autorisée de semences brevetées. Prix, choix, variétés locales et autonomie des agriculteurs sont des enjeux politiques importants, mais l’adoption de cultures GM n’impose pas à elle seule d’acheter chaque année semences et pesticides auprès d’une seule entreprise. ([FAQ de l’UPOV](https://www.upov.int/en/plant-variety-protection/learn/faqs/), [décision américaine](https://www.govinfo.gov/content/pkg/USREPORTS-569/pdf/USREPORTS-569-278.pdf))
 
+## Chapitre 5 : Innocuité sanitaire et consensus scientifique
+
 ### 5.1 Équivalence substantielle et évaluation au cas par cas
 
 La directive du Codex compare un aliment issu d’une plante à ADN recombinant à un équivalent conventionnel approprié, en examinant les changements prévus et imprévus. Cette comparaison amorce l’évaluation de l’innocuité ; elle ne conclut pas automatiquement à la sécurité parce que deux aliments se ressemblent et ne prouve pas l’absence de risque. La toxicité, l’allergénicité possible, les composants nutritionnels importants et la stabilité du matériel génétique introduit sont évalués à partir de données propres au produit. ([Directive du Codex](https://www.who.int/docs/default-source/food-safety/food-genetically-modified/cxg-045e.pdf), [présentation de l’OMS](https://www.who.int/news-room/questions-and-answers/item/FAQ-genetically-modified-foods))
@@ -266,6 +195,8 @@ Le rapport 2016 des National Academies des États-Unis n’a trouvé aucun élé
 Ces études sont citées dans les débats sur l’innocuité des aliments GM ; leurs résultats et limites doivent être distingués :
 - **Étude de Pusztai sur la pomme de terre GM :** les résultats d’alimentation de rats ont paru comme lettre de recherche dans *The Lancet* en 1999. La Royal Society a relevé plusieurs défauts de conception, d’exécution et d’analyse, déconseillé toute conclusion et n’a trouvé aucun élément convaincant d’effets nocifs des pommes de terre testées. Une seule étude ne permet pas de généraliser à tous les aliments GM. L’examen n’a établi ni le retrait de l’article ni que le manque de protéines expliquait seul les résultats. ([Royal Society](https://royalsociety.org/-/media/policy/publications/1999/10092.pdf#page=1), [PubMed](https://pubmed.ncbi.nlm.nih.gov/10533866/))
 - **Étude de Séralini sur le maïs NK603 :** l’article de 2012 a signalé tumeurs et mortalité chez des rats recevant du maïs NK603 et/ou du Roundup. La revue l’a retiré en 2013, son rédacteur jugeant les données non concluantes et les conclusions peu fiables. L’EFSA a estimé les groupes trop petits pour conclure sur le cancer ou la mortalité à long terme. Ces critiques ne prouvent ni que le maïs GM a causé les tumeurs ni une fraude. ([Avis de retrait](https://www.prnewswire.com/news-releases/elsevier-announces-article-retraction-from-journal-food-and-chemical-toxicology-233754901.html), [EFSA](https://www.efsa.europa.eu/en/press/news/121128))
+
+## Chapitre 6 : Biosécurité et risques écologiques
 
 ### 6.1 Protocole de Cartagena et biodiversité
 
@@ -306,6 +237,10 @@ Les refuges non-Bt fournissent des insectes sensibles pouvant s’accoupler avec
 
 La taille, l’emplacement et la culture du refuge dépendent du ravageur, du caractère Bt et des règles locales. Les exigences actuelles de l’EPA américaine varient, par exemple, de 5 % à 50 % selon culture et caractère. Le refuge ne garantit pas une prévention permanente ; il s’inscrit dans une gestion qui demande conception, respect et surveillance. ([Exigences EPA](https://www.epa.gov/regulation-biotechnology-under-tsca-and-fifra/insect-resistance-management-bt-plant-incorporated), [document EPA](https://www.epa.gov/sites/default/files/2018-07/documents/position_paper_07132018.pdf))
 
+## Chapitre 7 : Comparaison des systèmes réglementaires
+
+
+
 ### 7.1 États-Unis : compétences des agences
 Le cadre fédéral coordonné de 1986 répartit la surveillance selon l’usage prévu et les lois applicables. USDA-APHIS traite certains organismes modifiés susceptibles de présenter un risque pour la santé des plantes. La FDA assume la responsabilité principale de la sécurité des aliments et des aliments pour animaux ; sa consultation sur les nouvelles variétés est volontaire et il n’existe pas d’autorisation préalable générale de la FDA pour toute nouvelle variété. L’EPA réglemente les protecteurs incorporés aux plantes (PIP), comme certaines protéines Bt, selon les lois sur les pesticides. Résumer l’ensemble du système américain comme « fondé sur le produit » est donc inexact.
 
@@ -324,8 +259,6 @@ Dans la procédure japonaise actuelle sur les aliments, les développeurs consul
 Les règles évoluent ; vérifier les décisions applicables à chaque produit auprès des autorités. Sources : [APHIS et SECURE](https://www.aphis.usda.gov/biotechnology/court-vacatur-2020-biotechnology-regulations), [FDA](https://www.fda.gov/food/food-new-plant-varieties/programs-food-new-plant-varieties), [EPA](https://www.epa.gov/regulation-biotechnology-under-tsca-and-fifra/overview-plant-incorporated-protectants), [Commission européenne](https://food.ec.europa.eu/plants/new-genomic-techniques/legislation-plants_en), [MAFF du Japon](https://www.maff.go.jp/j/syouan/nouan/carta/tetuduki/nbt_tetuzuki.html) et [Agence japonaise de la consommation](https://www.caa.go.jp/policies/policy/standards_evaluation/bio/genome_edited_food/), [CAA genome-editing food labeling](https://www.caa.go.jp/policies/policy/food_labeling/quality/genome/assets/food_labeling_cms201_240401_03.pdf).
 
 ---
-
-Sources: [USDA-APHIS regulations](https://www.aphis.usda.gov/web/biotechnology/regulations).
 
 ## Chapitre 8 : Psychologie du consommateur, étiquetage et communication scientifique
 

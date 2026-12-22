@@ -1,4 +1,4 @@
----
+﻿---
 title: "The Science of Genetically Modified Crops and Genome Editing: Molecular Principles, Safety Assessments, Ecological Impacts, Regulatory Frameworks, and Future Food Security"
 slug: "genetically-modified-crops-biotechnology-agriculture-safety-future"
 date: "2026-10-04T00:00:00+09:00"
@@ -103,21 +103,30 @@ Glufosinate is related to the microbial compound phosphinothricin (PPT). It inhi
 The introduced *pat* and *bar* genes encode phosphinothricin N-acetyltransferase (PAT). The *pat* gene is associated with *Streptomyces viridochromogenes* and *bar* with *S. hygroscopicus*. Using acetyl-CoA, PAT N-acetylates PPT to a product that does not inhibit GS, contributing to crop tolerance. ([FAO assessment](https://www.fao.org/fileadmin/user_upload/gmfp/docs/A1081-GM-AppR-SD1.pdf#page=10))
 
 ### 2.2 Insect Resistance: Bt Cry Proteins
+Insect-resistant crops express insecticidal crystal proteins (**Cry proteins**) derived from the ubiquitous soil bacterium *Bacillus thuringiensis* (Bt). Bt sprays have been used in agriculture for decades. Bt crops can reduce applications of some conventional insecticides for susceptible target pests, but outcomes vary by crop, pest pressure, and local management. They do not eliminate the need for integrated pest management, resistance management, or assessment of non-target effects.
 
-Bt crops express insecticidal Cry proteins derived from the soil bacterium *Bacillus thuringiensis* (Bt) and can control susceptible target pests. Depending on crop, pest pressure, and local management, they may reduce applications of some chemical insecticides. Integrated pest management, resistance management, and assessment of non-target effects remain necessary. ([EPA on Bt crops and resistance management](https://www.epa.gov/regulation-biotechnology-under-tsca-and-fifra/insect-resistance-management-bt-plant-incorporated))
+#### A representative Cry mode of action
 
-For some Cry proteins, an ingested crystalline precursor is solubilized or processed in the target insect’s midgut, and the active protein interacts with cell-surface components. In one Cry1Ab study, binding to a cadherin-like receptor promoted proteolytic cleavage and oligomeric pre-pore formation. Pore formation is one representative model; receptors and details vary among Cry proteins and target species. Midgut dysfunction can affect feeding and survival, but the response and timing should not be generalized to every Cry protein or insect. ([Primary Cry1Ab study](https://pubmed.ncbi.nlm.nih.gov/11904158/))
-
-Safety cannot be established by a single claim that every protein is immediately destroyed by stomach acid or that non-target organisms have no relevant receptors. Each crop and trait is assessed for the introduced protein’s toxicity and allergenicity, food composition, expression, dietary and environmental exposure, and relevant non-target effects. ([EPA guidance on non-target arthropod risk assessment](https://www.epa.gov/sites/default/files/2015-09/documents/tier-based-testing.pdf))
+The pore-forming steps below describe a commonly studied pathway for some Cry proteins and susceptible insects. The molecular details vary among Cry proteins and target species.
+1. **Solubilization**: The ingested crystalline protoxin (typically 130–140 kDa) is completely insoluble at neutral or acidic pH. For some Cry proteins and susceptible target insects, alkaline midgut conditions help solubilize the protoxin; pH and activation conditions vary among toxins and species.
+2. **Proteolytic Activation**: Insect midgut endoproteases cleave N-terminal and C-terminal prosegments, liberating an active core toxin of ~60–65 kDa consisting of three structural domains: Domain I (a seven-helix bundle mediating membrane insertion), Domain II (three antiparallel β-sheets dictating receptor recognition), and Domain III (a β-sandwich involved in receptor binding and ion channel stabilization).
+3. **Specific Receptor Binding**: The core toxin binds with high nanomolar affinity to specific cadherin-like transmembrane proteins (CAD) and aminopeptidase N (APN) on the microvillar brush border membrane of midgut epithelial cells.
+4. **Oligomerization and Membrane Insertion**: Receptor binding induces proteolytic cleavage of the α-1 helix, driving toxin monomers to assemble into a tetrameric pre-pore oligomer. This oligomer undergoes a conformational shift, inserting its hydrophobic helical hairpins into the lipid bilayer.
+5. **Colloid-Osmotic Lysis**: The resulting cation-permeable lytic pores (1–2 nm diameter) disrupt intracellular osmotic equilibrium. Influx of water and cations causes catastrophic swelling and lysis of midgut epithelial cells, gut wall perforation, paralysis, septicemia, and larval death within 48–72 hours.
 
 ```mermaid
 flowchart TD
- INGEST["Susceptible larvae ingest Bt crop tissue"] --> PROCESS["Cry activation varies by toxin, insect, and gut conditions"]
- PROCESS --> BIND["Activated Cry may bind receptors in susceptible insect gut"]
- BIND --> MODE["Representative pathway: oligomerization and membrane pores"]
- MODE --> EFFECT["Gut dysfunction may stop feeding and affect survival"]
- MAMMAL["Mammalian dietary exposure: assess case by case"]
+    INGEST["A susceptible lepidopteran larva feeds on Bt foliage"] --> STOMACH["Some Cry protoxins dissolve in the alkaline midgut (pH 9–11)"]
+    STOMACH --> PROTEASE["Proteolytic activation; steps and size vary by toxin and species"]
+    PROTEASE --> RECEPTOR["Cry1Ab example: binding to a cadherin-like receptor"]
+    RECEPTOR --> OLIGO["Oligomerization and pore formation are a representative mode of action"]
+    OLIGO --> LYSIS["Midgut function may be impaired → feeding and survival may be affected"]
+    MAMMAL["Dietary exposure to Bt proteins"] --> PEPSIN["Assess toxicity, allergenicity, composition, and exposure for each product"]
 ```
+
+#### Food and non-target safety assessment
+
+The safety of a Bt crop cannot be established by a single claim that every Cry protein is destroyed within seconds or that all mammals and non-target organisms lack relevant receptors. Cry proteins and target species differ. Regulators assess each crop and trait case by case, including the introduced protein’s toxicity and allergenicity, food composition, expression and exposure, and relevant environmental effects. Bt traits can be selective for target pests, but this does not imply zero risk to every organism or replace resistance-management and non-target assessments.
 
 ### 2.3 Viral Resistance: Coat-Protein-Mediated Resistance
 

@@ -1,4 +1,4 @@
----
+﻿---
 title: "转基因作物与基因编辑科学全书：分子生物学原理、安全性评估、生态影响、国际法规与未来粮食安全"
 slug: "genetically-modified-crops-biotechnology-agriculture-safety-future"
 date: "2026-10-04T00:00:00+09:00"
@@ -34,12 +34,7 @@ flowchart TD
 ## 第1章：植物育种与重组DNA技术
 
 ### 1.1 驯化、杂交和诱变
-
-自农业开始以来，人们就通过选择来改良作物，目标包括产量、口味和收获便利性。玉米由大刍草驯化而来；转录调控因子 *tga1* 的变化对露出原先被坚硬颖壳包裹的籽粒具有重要作用。但玉米驯化并非由单一基因造成，而是多种遗传变化与持续选择累积的结果。([Wang等，Nature 2005](https://www.nature.com/articles/nature03863))
-
-杂交育种中，育种者让亲本品系交配，再从后代中选择所需性状。F1杂种在某些性状上可能超过亲本，这种杂种优势促进了部分作物的生产力提升。通过杂交转移基因通常受可交配物种和育种材料限制；远缘杂交及胚胎拯救等技术有时可以跨越障碍。目标基因附近的不良区域可能随之转移（连锁拖带），但这并非必然，也没有固定的清除年限。
-
-诱变育种用辐射或化学物质诱发遗传变异，再从育种群体中筛选有用变异。它不会预先指定某个突变；筛选以及必要时的杂交和评估都是流程的一部分。这不等于均匀破坏整个基因组，带有不良变化的植株可以被淘汰。FAO/IAEA数据库记录了参与国报告正式发布的突变品种。([FAO/IAEA突变品种数据库](https://nucleus.iaea.org/Sites/Mvd/SitePages/Home.Aspx))
+自农业出现以来，人类一直通过选择理想性状改良作物。玉米由类蜀黍驯化而来；转录调控因子 *tga1* 的变化对硬质颖壳包裹的籽粒露出起了重要作用，驯化还涉及其他遗传变化。杂交育种从后代中筛选目标性状；连锁累赘可能发生，但并非必然。诱变育种用辐射或化学物质产生遗传变异，再筛选有用类型；它不预先指定某个突变，也不等于无差别破坏整个基因组。([*tga1*研究](https://www.nature.com/articles/nature03863)；[FAO/IAEA突变品种数据库](https://nucleus.iaea.org/Sites/Mvd/SitePages/Home.Aspx))
 
 ```mermaid
 flowchart TD
@@ -51,20 +46,10 @@ flowchart TD
 ```
 
 ### 1.2 重组DNA工具
+限制性内切酶识别并切割特定DNA序列，连接酶连接DNA末端；识别位点和所需辅因子因酶而异。1973年，Cohen、Chang、Boyer和Helling报告了由不同质粒片段组装并导入 *E. coli* 的重组质粒。([原始论文](https://pmc.ncbi.nlm.nih.gov/articles/PMC427208/))
 
-重组DNA技术使研究者能够在体外连接DNA片段，并构建可在细胞中复制和维持的分子。限制酶识别并切割特定DNA序列；不同酶的识别位点和切割末端各异，也并非都识别回文序列。DNA连接酶以共价键连接DNA末端；所需辅因子因酶而异，可以是ATP或NAD+。质粒和噬菌体可作载体，将DNA带入宿主细胞并使其复制或维持。
-
-1973年，Stanley Cohen、Annie Chang、Herbert Boyer和Robert Helling在体外连接来自不同质粒的限制酶切片段，再将有功能的重组质粒导入大肠杆菌（*E. coli*）。这一实验表明，可以组合不同来源的遗传物质并在细菌中维持；它并不意味着当时已经能按设计精确转移任意单个基因。([Cohen等，PNAS 1973](https://pmc.ncbi.nlm.nih.gov/articles/PMC427208/))
-
-### 1.3 植物细胞DNA导入方法：农杆菌与粒子轰击
-
-将DNA导入植物的代表性方法包括农杆菌介导转化和粒子轰击。可用方法及效率取决于植物种类、品种、组织和实验方案。
-
-#### ① *Agrobacterium tumefaciens* 介导转化
-
-部分农杆菌菌株可将Ti质粒中的T-DNA转入植物细胞，并引起冠瘿病。遗传转化使用去除了致瘤区域的失活菌株和载体，将目标基因置于T-DNA边界之间。*vir*基因产物帮助形成并转运单链T-DNA。T-DNA进入细胞核后可能随机整合到植物基因组；整合机制并非单一简单途径。([Gelvin 2012](https://pmc.ncbi.nlm.nih.gov/articles/PMC3355731/)；[van Kregten等，2016](https://www.nature.com/articles/nplants2016164))
-
-早期研究多集中于双子叶植物，但农杆菌介导的水稻转化于1994年已有报道。此后该方法用于包括单子叶植物在内的多种作物。效率仍取决于品种和实验条件，并非始终高效或低拷贝。([Hiei等，1994](https://onlinelibrary.wiley.com/doi/10.1046/j.1365-313X.1994.6020271.x))
+### 1.3 向植物导入DNA
+农杆菌转化使用改造后的T-DNA载体；转移的DNA可能随机整合进植物基因组，整合机制并非单一简单途径。1994年已有水稻转化报告，但效率取决于品种和条件。基因枪将附着在金属微粒上的DNA送入植物组织，参数和结果因方案而异，也用于质体转化。([水稻转化研究](https://onlinelibrary.wiley.com/doi/10.1046/j.1365-313X.1994.6020271.x)；[微粒轰击研究](https://doi.org/10.1080/02726358708904533))
 
 ```mermaid
 flowchart LR
@@ -74,10 +59,6 @@ NUC --> CALLUS["组织培养与再生"]
 CALLUS --> SELECT["筛选并评估转化细胞"]
 ```
 
-#### ② 粒子轰击（基因枪）
-
-这是一种物理方法，将包覆DNA的金或钨等微粒加速送入植物组织。Sanford等人于1987年报告了早期形式。微粒、设备和条件随方案而异，因此不存在普遍适用的单一粒径或压力。整合结果也不一致，可能形成复杂插入结构。该方法还广泛用于质体转化，包括叶绿体。([Sanford等，1987](https://doi.org/10.1080/02726358708904533)；[Ye等，1990](https://pubmed.ncbi.nlm.nih.gov/2103474/))
-
 ### 1.4 表达盒
 表达盒可包括启动子、编码序列、转录终止/RNA加工区域和筛选标记。密码子优化本身不能保证表达量提高；部分设计可以在后续去除标记，但并非所有品系的通用做法。
 
@@ -85,45 +66,32 @@ CALLUS --> SELECT["筛选并评估转化细胞"]
 
 ## 第2章：主要转基因性状的生物化学作用机理
 
-### 2.1 除草剂耐受：草甘膦与草铵膦
-
-耐除草剂作物可在登记的使用条件下耐受特定除草剂，从而简化杂草管理。效果取决于作物、杂草、制剂和施用条件；反复依赖同一作用机制可能选择出抗性杂草。
-
-#### ① 草甘膦耐受
-
-草甘膦抑制EPSPS。该酶属于莽草酸途径，植物和许多微生物利用此途径合成芳香族氨基酸。EPSPS以S3P和PEP为底物。草甘膦结合PEP结合位点：相对于PEP为竞争性抑制，相对于S3P为反竞争性抑制。动物没有莽草酸途径，需从食物获得芳香族氨基酸。([EPSPS结构研究](https://pmc.ncbi.nlm.nih.gov/articles/PMC2665107/))
-
-Roundup Ready等作物表达来自*Agrobacterium* sp. CP4菌株的CP4-EPSPS。该酶对草甘膦不太敏感，能较好维持活性，使作物在登记条件下耐受施药；这并非完全免疫。([CP4-EPSPS研究](https://pmc.ncbi.nlm.nih.gov/articles/PMC6333898/))
+### 2.1 耐除草剂性状：草甘膦与草铵膦
+- **草甘膦**：抑制莽草酸途径中的EPSPS，并结合在PEP结合位点；相对于PEP是竞争性抑制，相对于S3P则为反竞争性抑制。来自 *Agrobacterium* sp. CP4 的 CP4-EPSPS 对草甘膦敏感性较低，使作物在按登记条件施用时表现出耐受性，并非完全免疫。
+- **草铵膦**：抑制谷氨酰胺合成酶（GS），可能造成氨积累并扰乱植物代谢。*pat* 或 *bar* 编码的PAT会乙酰化草铵膦中的膦丝菌素，使其转化为不抑制GS的产物。*pat* 与 *Streptomyces viridochromogenes* 相关，*bar* 与 *S. hygroscopicus* 相关。
 
 ```mermaid
 flowchart TD
-PEP["磷酸烯醇式丙酮酸（PEP）"] & S3P["莽草酸-3-磷酸（S3P）"] --> ENZEPSPS酶
-GLY["草甘膦"] -. "结合PEP位点并抑制" .-> ENZ
-ENZ -- "受抑制后途径受阻" --> ARO["芳香族氨基酸合成减少"]
-CP4["导入的CP4-EPSPS"] -- "对草甘膦较不敏感" --> BYPASS["作物耐受登记条件下的使用"]
+    PEP["磷酸烯醇式丙酮酸 (PEP)"] & S3P["莽草酸-3-磷酸 (S3P)"] --> ENZ{"EPSPS酶"}
+    GLY["草甘膦"] -. "结合PEP位点并抑制" .-> ENZ
+    ENZ -- "受抑后途径受阻" --> ARO["芳香族氨基酸合成下降"]
+    CP4["导入的CP4-EPSPS"] -- "对草甘膦敏感性较低" --> BYPASS["按登记条件施用时作物耐受"]
 ```
 
-#### ② 草铵膦耐受
-
-草铵膦与微生物产生的膦丝菌素（PPT）相关，并抑制植物氮同化过程中的谷氨酰胺合成酶（GS），可能导致氨积累、谷氨酰胺减少。([EPA的PAT评估](https://archive.epa.gov/scipoly/sap/meetings/web/pdf/pipinertenvironmentalriskassessment11-18-05.pdf#page=2))
-
-导入的*pat*和*bar*基因编码PAT。PAT利用乙酰辅酶A对PPT进行N-乙酰化，将其转化为不抑制GS的产物。*pat*与*Streptomyces viridochromogenes*有关，*bar*与*S. hygroscopicus*有关。([FAO评估](https://www.fao.org/fileadmin/user_upload/gmfp/docs/A1081-GM-AppR-SD1.pdf#page=10))
-
 ### 2.2 抗虫性状：苏云金芽孢杆菌（Bt）Cry晶体蛋白
-
-Bt作物表达源自土壤细菌苏云金芽孢杆菌（*Bacillus thuringiensis*）的杀虫Cry蛋白，可控制敏感的目标害虫。效果取决于作物、害虫压力和当地管理方式，可能减少部分化学杀虫剂的使用；综合害虫管理、抗性管理和非靶标生物影响评估仍不可少。([EPA关于Bt作物与抗性管理](https://www.epa.gov/regulation-biotechnology-under-tsca-and-fifra/insect-resistance-management-bt-plant-incorporated))
-
-对某些Cry蛋白，昆虫摄入的晶体前体会在目标昆虫中肠溶解或加工，活化蛋白随后与细胞表面成分相互作用。一项Cry1Ab研究发现，与类钙黏蛋白受体结合可促进蛋白水解切割和寡聚体前孔形成。成孔只是代表性作用模型之一；不同Cry蛋白和目标物种的受体及具体机制会有差异。中肠功能受损可能影响取食和存活，但不能把反应及发生时间推广到所有Cry蛋白和昆虫。([Cry1Ab原始研究](https://pubmed.ncbi.nlm.nih.gov/11904158/))
-
-不能仅凭“所有蛋白都会被胃酸立即分解”或“非靶标生物完全没有相关受体”等单一说法证明安全。应针对每种作物和性状评估导入蛋白的毒性与致敏性、食品组成、表达量、膳食与环境暴露，以及相关的非靶标影响。([EPA非靶标节肢动物风险评估指南](https://www.epa.gov/sites/default/files/2015-09/documents/tier-based-testing.pdf))
+1. **碱性肠道溶解**：无活性的晶体原毒素（约130 kDa）仅在鳞翅目昆虫特有的强碱性中肠（pH 9.0–11.0）中溶解。
+2. **蛋白酶切激活**：昆虫肠道蛋白酶将其特异性剪切为约65 kDa的活性核心毒素。
+3. **特异结合与穿孔**：核心毒素特异结合中肠微绒毛膜上的钙粘蛋白受体，寡聚化形成直径1–2 nm的阳离子孔道，破坏细胞渗透压，导致中肠穿孔、败血症与昆虫死亡。
+4. **安全性评估**：Cry蛋白的作用取决于蛋白类型和目标物种。每种Bt作物都应单独评估，包括导入蛋白的毒性与致敏性、食品成分、暴露情况及相关环境影响。对某些害虫具有选择性，并不意味着对所有生物都绝对无风险。
 
 ```mermaid
 flowchart TD
- INGEST["敏感幼虫取食Bt作物组织"] --> PROCESS["Cry活化因毒素、昆虫和肠道条件而异"]
- PROCESS --> BIND["活化Cry可能与敏感昆虫受体结合"]
- BIND --> MODE["代表性途径：寡聚化并形成膜孔"]
- MODE --> EFFECT["肠道受损可能影响取食和存活"]
- MAMMAL["哺乳动物暴露：按个案评估"]
+    INGEST["易感鳞翅目幼虫取食Bt作物组织"] --> STOMACH["部分Cry原毒素会在碱性中肠（pH 9–11）中溶解"]
+    STOMACH --> PROTEASE["经蛋白酶活化；过程和分子量因毒素与物种而异"]
+    PROTEASE --> RECEPTOR["Cry1Ab研究示例：与类钙黏蛋白受体结合"]
+    RECEPTOR --> OLIGO["寡聚化和成孔是具有代表性的作用模型"]
+    OLIGO --> LYSIS["中肠功能可能受损 → 取食和生存可能受到影响"]
+    MAMMAL["膳食中接触Bt蛋白"] --> PEPSIN["按具体产品评估毒性、致敏性、成分和暴露"]
 ```
 
 ### 2.3 抗病毒病与生物强化
@@ -159,8 +127,7 @@ BETA --> VITA["维生素A；可利用量受饮食影响"]
 
 ## 第3章：靶向基因组编辑
 ### 3.1 定向改变
-
-“传统GMO”和“基因组编辑”不是两个整齐划一、彼此排斥的类别。这里区分导入DNA的典型转化方法与利用靶向核酸酶改变选定序列的方法。转化过程中，DNA插入位置和拷贝数可能无法完全控制，因此要对获得的品系进行筛选和表征。基因组编辑虽瞄准特定区域，修复结果却各不相同；靶外变化和靶位点的大幅改变也可能需要评估。([EFSA对基因组编辑植物的评估](https://www.efsa.europa.eu/en/news/existing-guidance-appropriate-assessment-genome-editing-plants))
+基因组编辑可瞄准选定区域，但修复结果并非完全可预测。仅凭小变异的序列有时无法判断其产生方式；这不等于总是无法检测或追溯。
 
 | 比较项 | 导入DNA的典型转化 | 靶向基因组编辑示例 |
 | :--- | :--- | :--- |
@@ -169,18 +136,10 @@ BETA --> VITA["维生素A；可利用量受饮食影响"]
 | **变异性质** | 插入位点、拷贝数和表达量可能因品系而异，应逐个表征。 | 某些编辑属于自然变异或传统育种也可能产生的类型，但具体突变及其生物学效应并不会因此自动相同。 |
 | **检测与来源** | 已知的导入序列或插入连接处往往可以检测。 | 仅凭小变异的序列有时无法判断其产生方式。能否检测与能否判定来源是不同问题；记录和验证也很重要。 |
 
-定点编辑不代表每种结果都完全可预测，也不代表该方法自动保证安全。评估应考虑最终产品及其预期用途。
-
 ### 3.2 ZFN、TALEN与CRISPR-Cas
 ZFN和TALEN用蛋白质识别靶点，CRISPR-Cas使用引导RNA。常用SpCas9通常需要NGG等PAM；其他Cas的要求不同。
-
-
-这些核酸酶会切割选定的DNA位点，随后由细胞修复机制产生变化。每种应用都应评估设计、递送、效率和非预期变化；特异性并非总能保证。2012年的研究将细菌CRISPR系统中的Cas9展示为可由RNA编程的DNA切割酶。
-参考资料: [Jinek et al. (2012)](https://pubmed.ncbi.nlm.nih.gov/22745249/).
-
 ### 3.3 SDN类别与监管
-
-SDN分类用于说明靶向核酸酶编辑的设计方式，但不一定与各司法辖区的法律分类一一对应。
+SDN-1不提供修复模板，SDN-2使用短模板，SDN-3则定向插入较长DNA片段。外源DNA残留和监管状态取决于递送方法、最终产品及司法辖区。日本公布了高GABA番茄和可食部分增加的鱼类申报信息；成分变化本身不等于健康获益已获证明。
 
 | 类别 | 修复模板 | 典型结果 | 说明 |
 | :--- | :--- | :--- | :--- |
@@ -188,44 +147,12 @@ SDN分类用于说明靶向核酸酶编辑的设计方式，但不一定与各�
 | **SDN-2** | 短模板 | 按模板引导的小幅序列改变。 | 应检查模板类型和最终序列。 |
 | **SDN-3** | 较大的DNA片段 | 在选定位点插入DNA序列。 | 根据序列来源和设计，结果可能属于顺式基因或转基因。 |
 
-监管因司法辖区、最终产品、残留DNA和预期用途而异。欧盟于2026年6月17日通过针对靶向诱变和顺式基因转移植物的规则；该规则于2026年7月16日生效，并将从2028年7月17日起适用。在此之前，现行GMO规则继续有效，实施细则仍在准备中。([欧盟委员会：法规](https://food.ec.europa.eu/plants/new-genomic-techniques/legislation-plants_en))
-
-日本公布基因组编辑食品的申报信息，包括高GABA番茄和可食部分增加的真鲷。申报或测得的成分变化本身并不能证明健康益处。([日本厚生劳动省清单](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/shokuhin/bio/genomed/newpage_00010.html))
-
 ### 3.4 碱基编辑与先导编辑
 碱基编辑通常在不刻意造成双链断裂的情况下实现C→T或A→G变化；单链切口、编辑窗口内的邻近碱基变化及脱靶效应仍可能发生。先导编辑结合Cas9切口酶、逆转录酶和pegRNA，可尝试引入替换、插入或缺失，但效率和副产物会随生物种类与靶点而变。
-
-参考资料: [Komor et al. (2016)](https://www.nature.com/articles/nature17946); [Anzalone et al. (2019)](https://pmc.ncbi.nlm.nih.gov/articles/PMC6907074/); [Plant prime-editing review](https://academic.oup.com/jxb/article/75/17/5344/7609109).
-
 ### 3.5 案例与限制
 日本公布了高GABA番茄以及生长或可食部分性状经过编辑的鱼类申报信息；成分增加本身不能证明临床健康获益。2016年，USDA-APHIS认为一项具体申请中描述的抗褐变蘑菇不受该机构当时执行的植物害虫法规管辖；这不是全球性的安全批准。降低某些过敏原的研究不等于食品无过敏原或对所有患者安全；乳糜泻也不同于普通小麦过敏。
 
-参考资料: [USDA-APHIS response](https://www.aphis.usda.gov/sites/default/files/15-321-01_air_response_signed.pdf#page=1).
-
 ## 第4章：全球种植格局与农业经济影响
-ISAAA称，2024年有31个国家种植了20多种生物技术/转基因作物；美国报告的种植面积最大，为7,990万公顷。该数字属于特定统计序列，不能与定义或作物范围不同的估算值直接比较。([ISAAA Brief 57](https://isaaa.org/resources/publications/briefs/57/)；[ISAAA 2024年摘要](https://www.isaaa.org/kc/cropbiotechupdate/article/default.asp?ID=21764))
-
-PG Economics估算，1996—2020年农户收入累计增加2,613亿美元，其中72%归因于产量/生产增加，28%归因于成本降低。同一时期，报告估算农药有效成分用量比建模的常规作物情景少7.486亿公斤（7.2%），EIQ低17.3%。这些是依赖该报告方法和假设的估算，并非所有地区都实测到的普遍效果。免耕并非GM体系专有，土壤与碳排结果也取决于地点和管理方式。([PG Economics报告](https://pgeconomics.co.uk/pdf/Globalimpactbiotechcropsfinalreportoctober2022.pdf)；[经同行评审的农药使用分析](https://pmc.ncbi.nlm.nih.gov/articles/PMC9578716/))
-
-种子市场集中度因作物、国家、年份和市场定义而异。收获种子能否再次播种取决于国家法律、品种或专利保护及购买条款，不能将其概括为适用于所有农户和GM种子的统一禁令。([OECD](https://www.oecd.org/en/publications/concentration-in-seed-markets_9789264308367-en.html)；[UPOV常见问题](https://www.upov.int/en/plant-variety-protection/learn/faqs/))
-
----
-
-## 第5章：人体健康安全性评估与科学共识
-**实质等同性**：对每种食品逐案评估，与适当的常规对照品比较，并同时考虑预期和非预期变化。比较本身不等于自动保证无风险。
-**毒性与致敏性评估**：所需数据和补充试验取决于具体产品和性状。致敏性评估综合多种证据；序列检索或胃蛋白酶消化试验都不能单独预测过敏，也不存在“必须在两分钟内完全分解”的通用标准。
-**如何理解证据**：美国国家科学院等机构2016年报告未发现当时上市的转基因作物与常规作物在人类健康风险方面存在差异的有力证据，同时承认细微或长期影响难以检测。WHO强调逐种评估，不能把结论概括到所有转基因食品。
-- **如何理解两项常被引用的研究**：英国皇家学会认为，普斯陶伊的转基因马铃薯研究在方法上存在缺陷，不能据此得出结论；塞拉利尼论文则于2013年因数据无法得出定论、论文结论不可靠而被撤稿。这不等于认定存在造假，也不能据此概括所有转基因食品。
-
----
-
-## 第6章：生态环境与生物安全综合评估
-- **卡塔赫纳生物安全议定书**：事先知情同意程序通常适用于拟在进口方环境中有意释放的LMO首次有意越境转移。直接用作食品/饲料、加工、过境和封闭使用另有规定或例外。
-- **非靶标生物**：美国评估认为，在所研究条件下，某些Bt玉米事件花粉对帝王蝶种群的风险较低或可忽略。这并不适用于所有事件、昆虫和地区。
-- **基因流动**：杂交取决于作物、可交配近缘种和当地条件。已有油菜逸生植株及杂交的记录；发生频率与生态后果应分别评估。隔离要求因地而异。
-- **抗性治理**：反复使用作用机制相近的除草剂可能选择出抗性杂草。非Bt庇护区在特定假设下可延缓害虫抗性，但不能保证永久阻止；面积和要求随性状、害虫及地区而变。
-
-## 第7章：监管制度比较
 
 ### 4.1 ISAAA采用情况指标
 
@@ -247,6 +174,8 @@ PG Economics报告估算，1996—2020年农户收入累计增加2,613亿美元�
 
 收获后的种子能否再次播种，取决于国家法律、品种权或专利范围、购买合同和作物。UPOV允许成员国在一定条件下自行设置农户留种例外，并非适用于所有农户或GM种子的统一规则。美国最高法院曾就未经许可繁殖专利种子的个案作出裁决。种子价格、选择、地方品种和农户自主权都是重要政策议题，但采用GM作物本身并不意味着所有农户每年都必须向同一家公司购买种子和农药。([UPOV常见问题](https://www.upov.int/en/plant-variety-protection/learn/faqs/)，[美国判决](https://www.govinfo.gov/content/pkg/USREPORTS-569/pdf/USREPORTS-569-278.pdf))
 
+## 第5章：人体健康安全性评估与科学共识
+
 ### 5.1 实质等同性与逐案评估
 
 Codex指南将重组DNA植物来源食品与适当的传统对照食品比较，并考察预期和非预期变化。比较是安全评估的起点；食品相似并不自动意味着安全，也不能证明风险为零。毒性、潜在致敏性、营养重要成分以及导入遗传物质的稳定性等，都要依据具体产品的数据评估。([Codex植物食品指南](https://www.who.int/docs/default-source/food-safety/food-genetically-modified/cxg-045e.pdf)，[世界卫生组织说明](https://www.who.int/news-room/questions-and-answers/item/FAQ-genetically-modified-foods))
@@ -266,6 +195,8 @@ Codex指南将重组DNA植物来源食品与适当的传统对照食品比较，
 这两项研究常出现在GM食品安全讨论中，应区分结果与局限：
 - **普斯陶伊的GM马铃薯研究：**大鼠喂养结果于1999年以研究通讯形式发表于《柳叶刀》。英国皇家学会指出设计、实施和分析存在多项问题，认为不应据此得出结论，也未发现测试马铃薯造成不良影响的有力证据。一项动物、产品、基因和转化方法的研究不能推广到所有GM食品。该评估没有证明论文被撤稿，也没有证明蛋白质不足是结果的唯一解释。([英国皇家学会](https://royalsociety.org/-/media/policy/publications/1999/10092.pdf#page=1)，[PubMed](https://pubmed.ncbi.nlm.nih.gov/10533866/))
 - **塞拉利尼的NK603玉米研究：**2012年论文报告，接受NK603玉米和/或Roundup的大鼠出现肿瘤和死亡。期刊于2013年撤稿，编辑认为数据不足以得出结论、论文结论不可靠。EFSA指出，各处理组样本量太小，无法对长期致癌性或死亡率作结论。这些批评并不证明肿瘤由GM玉米导致，也不等于认定研究造假。([撤稿通知](https://www.prnewswire.com/news-releases/elsevier-announces-article-retraction-from-journal-food-and-chemical-toxicology-233754901.html)，[EFSA评估](https://www.efsa.europa.eu/en/press/news/121128))
+
+## 第6章：生态环境与生物安全综合评估
 
 ### 6.1《卡塔赫纳议定书》与生物多样性
 
@@ -306,6 +237,10 @@ Bt作物在一些生产体系中可减少广谱杀虫剂使用。其对非目标
 
 避难所面积、位置和作物构成取决于目标害虫、Bt性状和当地规定。美国EPA现行要求因作物和性状而异，例如5%、10%、20%或50%。避难所不能永久保证阻止抗性；其作用还依赖合理设计、遵守要求和监测。([EPA现行要求](https://www.epa.gov/regulation-biotechnology-under-tsca-and-fifra/insect-resistance-management-bt-plant-incorporated)，[EPA文件](https://www.epa.gov/sites/default/files/2018-07/documents/position_paper_07132018.pdf))
 
+## 第7章：监管制度比较
+
+
+
 ### 7.1 美国：各机构按法定职责监管
 1986年建立的联邦协调框架按照产品用途和各机构的法定权限分配监管职责。USDA-APHIS依据植物保护法管理可能危害植物健康的部分基因改造生物。FDA主要负责食品和饲料安全；其新品种咨询是自愿的，并不存在适用于所有新品种的一般性FDA上市前审批。EPA依据农药法规监管植物内生保护物质（PIP），例如某些Bt蛋白。因此，把美国整个制度简单概括为“产品导向”并不准确。
 
@@ -324,8 +259,6 @@ Bt作物在一些生产体系中可减少广谱杀虫剂使用。其对非目标
 法规可能变化，具体产品应查阅主管部门最新说明。来源：[APHIS和SECURE](https://www.aphis.usda.gov/biotechnology/court-vacatur-2020-biotechnology-regulations)、[FDA](https://www.fda.gov/food/food-new-plant-varieties/programs-food-new-plant-varieties)、[EPA](https://www.epa.gov/regulation-biotechnology-under-tsca-and-fifra/overview-plant-incorporated-protectants)、[欧盟委员会](https://food.ec.europa.eu/plants/new-genomic-techniques/legislation-plants_en)、[日本农林水产省](https://www.maff.go.jp/j/syouan/nouan/carta/tetuduki/nbt_tetuzuki.html)和[日本消费者厅](https://www.caa.go.jp/policies/policy/standards_evaluation/bio/genome_edited_food/), [CAA genome-editing food labeling](https://www.caa.go.jp/policies/policy/food_labeling/quality/genome/assets/food_labeling_cms201_240401_03.pdf)。
 
 ---
-
-参考资料: [USDA-APHIS regulations](https://www.aphis.usda.gov/web/biotechnology/regulations).
 
 ## 第8章：消费者心理、标签与科学传播
 
