@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/graphrag-knowledge-graph-integration/index.ko.md": {
+      "source": "post/graphrag-knowledge-graph-integration/index.md",
+      "sourceHash": "edfae44cc9e6142ebf6e994ec655c26657c0ac85c81c8e820b56eac922f29561",
+      "translationHash": "06d8581ae087235cfcf25681fa4a224426c8bff1e2dff6c107b4f7e1efd05fc2",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared every section and conclusion in the complete Korean edition with the Japanese source. Corrected global vector-search, context-loss, graph-benefit, answer-quality, implementation-scope, and adoption claims, and fixed an entity-resolution mistranslation."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked RAG, vector search, top-k, knowledge graph, nodes/edges, entity resolution, community summaries, local/global search, graph index, schema, hybrid search, and database terms throughout."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The complete article contains no mathematical formulas or derivations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams and labels with the Japanese source; structure and meaning align. There are no executable code examples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked that the Korean edition links to Microsoft Global Search, the GraphRAG overview, and the original Microsoft Research paper, and that each supports the nearby claim."
+        }
+      },
+      "summary": "Completed an AI comparison of the full Korean edition against the Japanese source, including all prose, terminology, diagrams and links. Corrected unsupported guarantees and a mistranslation, and recorded exact revisions.",
+      "limitations": [
+        "AI review may miss Korean language-specific style issues; native-speaker review has not been performed.",
+        "The deployed page and rendered layout have not been checked."
+      ]
+    }
+  }
+}
