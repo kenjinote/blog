@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/group-testing-combinatorial-search-dorfman-pooling-disjunct-matrices-information-theory/index.de.md": {
+      "reviewKind": "ai",
+      "source": "post/group-testing-combinatorial-search-dorfman-pooling-disjunct-matrices-information-theory/index.ja.md",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "877e85c8006319eb25ed83e98340d8d7e3d2069c5a3feb8c60f821b90ccb0e03",
+      "translationHash": "c3710459b077bd5397fdc55e0c485721a709c0f878c4d95b5226c0cd9616446d",
+      "summary": "Compared the complete Japanese source and German edition. Restored the section 1.2 heading and the expected-test derivation, restored source-aligned counting/entropy, adaptive-search, coin, matrix, Reed–Solomon, scaling, and applications structure, and corrected the incomplete 12-coin explanation with explicit weighing branches. Clarified the finite-field construction and restored missing equations. Both editions have 27 headings, 26 display-math blocks, and two Mermaid diagrams; neither has Markdown links.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full introduction and sections 1–7. Expanded shortened source material including Dorfman expectation/optimum, the entropy approximation, Hwang search, all branches of the 12-coin example, disjunct decoding, the 6x9 matrix, pooling constructions, test-count bounds, and applications. Corrected the 12-coin branch counts and the exact-vs-asymptotic p=0.0001 pool-size wording."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked German usage for Group Testing, adaptive/non-adaptive, d-separable/d-disjunct, witness tests, COMP, DD, SCOMP, finite fields, Reed–Solomon, noisy testing, and compressed sensing. Explained the indicator x_j in the pooling-matrix section."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared derivations, displayed equations, tables, and the 6x9 matrix example. Both editions now have 26 display-math blocks. Verified the entropy approximation, w>=d(k-1)+1 finite-field condition, T=wq construction, Dorfman numerical values, and all 12-coin second-weighing branches. Independent verification of all source factual claims was outside this translation review."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams, the two-stage pooling flow and d-disjunct witness diagram. Both files have two Mermaid blocks and neither contains executable code examples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Searched both complete Markdown files for Markdown link destinations; neither contains any, so there are no link targets to compare."
+        }
+      },
+      "limitations": [
+        "This was an AI review; no native German editor or domain specialist has signed off.",
+        "Historical, clinical, and research claims were compared with the Japanese source but not all independently checked against primary literature.",
+        "No rendered Hugo page, accessibility review, or deployed-page check was performed; publication checks remain pending."
+      ]
+    }
+  }
+}

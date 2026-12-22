@@ -95917,6 +95917,16 @@
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/gravitational-wave-astronomy-laser-interferometry/review.pt.json",
       "evidenceHash": "c6316c7e10acb5f5e0744777a2ebabe16baf6558466ea5525a2f1d0aa9ba2dc2"
+    },
+    "post/group-testing-combinatorial-search-dorfman-pooling-disjunct-matrices-information-theory/index.de.md": {
+      "source": "post/group-testing-combinatorial-search-dorfman-pooling-disjunct-matrices-information-theory/index.ja.md",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "877e85c8006319eb25ed83e98340d8d7e3d2069c5a3feb8c60f821b90ccb0e03",
+      "translationHash": "c3710459b077bd5397fdc55e0c485721a709c0f878c4d95b5226c0cd9616446d",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/group-testing-combinatorial-search-dorfman-pooling-disjunct-matrices-information-theory-de.json",
+      "evidenceHash": "8baa16f4fd8804b7100123746e4e1c52a27d27895ac35d16a99a69094578c8d6"
     }
   },
   "updatedAt": "2026-12-22"
