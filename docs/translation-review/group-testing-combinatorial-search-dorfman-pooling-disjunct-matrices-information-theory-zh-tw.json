@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/group-testing-combinatorial-search-dorfman-pooling-disjunct-matrices-information-theory/index.zh-tw.md": {
+      "reviewKind": "ai",
+      "source": "post/group-testing-combinatorial-search-dorfman-pooling-disjunct-matrices-information-theory/index.ja.md",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "877e85c8006319eb25ed83e98340d8d7e3d2069c5a3feb8c60f821b90ccb0e03",
+      "translationHash": "0928a233d7c4a5c69254536e38acc4b5cf1b2530cc6c8ce93ae7a44b6026be1a",
+      "summary": "Compared the complete Japanese article with the Traditional Chinese edition. Expanded the condensed draft to cover all seven sections and aligned it with the complete Simplified Chinese review, including Dorfman expectations and refinements, information bounds, Hwang splitting, 12-coin weighing cases, disjunct matrices and decoders, the 9-sample matrix, grid ghosts, finite-field design, asymptotic bounds, noisy testing, compressed sensing, and applications. Applied OpenCC s2twp conversion and normalized Taiwan terminology and transliterations. Both files have 27 headings, 26 display-math blocks, and two Mermaid diagrams; neither has Markdown link destinations.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the introduction and all seven sections against the Japanese source and checked correspondence with the reviewed Simplified Chinese edition. Verified the Dorfman numeric example, counting/entropy expressions, Hwang order, 12-coin branches and 13-coin limitation, 6×9 matrix output, finite-field parameter conditions, and source qualification on P-BEST figures."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Traditional Chinese usage for 群體檢測/組合搜尋, 自適應/非自適應, 檢體/混樣, 可分/析取矩陣, 見證池, 有限體, 里德—所羅門, 香農, 壓縮感知, and P-BEST. OpenCC s2twp was used for script conversion; transliterations were normalized to match the existing Traditional Chinese metadata."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 26 display-math blocks and numeric examples with the Japanese and Simplified Chinese editions. Checked the Dorfman expectation and 2√p approximation, counting and entropy bounds, 3^3 coin count, Boolean OR and matrix example, finite-field intersection and w≥d(k−1)+1 with w≤q, asymptotic bounds, and sparse-recovery expressions. Historical/scientific claims were not all independently checked against primary literature."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the two Mermaid diagrams for Dorfman pooling and matrix/OR decoding. Both files contain two Mermaid blocks and no executable code examples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Searched both complete Markdown files for Markdown link destinations; neither contains any."
+        }
+      },
+      "limitations": [
+        "This was an AI review; no native Traditional Chinese editor or domain specialist has signed off.",
+        "Historical, clinical, and research claims were compared with the Japanese source but not all independently fact-checked against primary literature; the P-BEST numbers are explicitly marked as not independently verified.",
+        "No Hugo-rendered page, accessibility review, or deployed-page check was performed."
+      ]
+    }
+  }
+}
