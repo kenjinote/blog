@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/grothendieck/index.ru.md": {
+      "source": "post/grothendieck/index.md",
+      "sourceHash": "fb9b9ca1c12365e77a1e1f72f04ff1d18ae3495a4724170fa82af8b87cc79bce",
+      "translationHash": "f75d1091c7104e14dd7e4e0e5029e32470eadea9a6acbe33b62864d1d9f69105",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Russian edition against the Japanese source, including front matter, all seven numbered sections, conclusion, timeline and concept diagram. Corrected the misleading heading for internment camps, the repeated 14-problem wording, the abelian-category link, the typo in the scheme-theory diagram, and terminology for étale cohomology, topos, motives and anabelian geometry."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the Russian mathematical terminology for functional analysis, topological tensor products, nuclear spaces, abelian categories, sheaf cohomology, affine schemes, prime ideals, étale cohomology, topos, motives, dessins d'enfants, the absolute Galois group and anabelian geometry."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the Spec(R) formula structure and prime-ideal definition with the source, and checked the statements about abelian categories, sheaf cohomology, étale cohomology and the Weil conjectures. This is a translation review, not an independent proof-check of every mathematical claim."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams with the source. Both diagrams and the timeline are present, with their relationships and chronology retained; labels are translated into Russian."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared internal destinations with the Japanese source and localized all five distinct destinations for Russian: Grothendieck, Abelian categories, Weil, graph theory and Galois."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the Russian edition against the Japanese source. Improved terminology and prose, checked the formula and both Mermaid diagrams, and confirmed all five distinct internal-link destinations.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "Historical details and mathematical exposition were checked for translation fidelity and against cited institutional/original sources; this is not an exhaustive independent fact-check of every claim in both editions.",
+        "No rendered-browser, accessibility, full-site build, or deployed-page review was performed."
+      ],
+      "sources": [
+        {
+          "title": "IHES, Alexander Grothendieck scientific heritage",
+          "url": "https://expo-patrimoine.ihes.fr/?lang=en&page=3",
+          "note": "Institutional archive biography for his early life, studies, IHES period, Fields Medal, departure and later life."
+        },
+        {
+          "title": "IHES, Alexander Grothendieck, permanent professor 1958–1970",
+          "url": "https://www.ihes.fr/en/professeur/alexander-grothendieck-1/",
+          "note": "Institutional biography for the IHES period, EGA and SGA, and Deligne's role."
+        },
+        {
+          "title": "Grothendieck, Sur quelques points d'algèbre homologique (1957), J-STAGE",
+          "url": "https://www.jstage.jst.go.jp/article/tmj1949/9/2/9_2_119/_article",
+          "note": "Original Tohoku Mathematical Journal paper record; confirms title, author, year and publication details."
+        },
+        {
+          "title": "Grothendieck, Sur quelques points d'algèbre homologique (original paper text)",
+          "url": "https://matematicas.unex.es/~navarro/res/tohoku.pdf",
+          "note": "Original paper introduction describes the common framework connecting sheaf cohomology and derived functors."
+        }
+      ]
+    }
+  }
+}

@@ -3,7 +3,7 @@
   "article": "post/grothendieck",
   "updatedAt": "2026-12-22",
   "reviewer": "Codex (AI)",
-  "status": "in_progress",
+  "status": "all_existing_translations_reviewed_pending_site_checks",
   "source": {
     "file": "post/grothendieck/index.md",
     "hash": "fb9b9ca1c12365e77a1e1f72f04ff1d18ae3495a4724170fa82af8b87cc79bce"
@@ -35,8 +35,7 @@
     "checkedAgainstBundle": "content/post/grothendieck"
   },
   "remaining": [
-    "Review the Russian, Simplified Chinese, and Traditional Chinese editions against the Japanese source.",
-    "After all existing translations are reviewed, run full-site integration, rendered-page, accessibility, and deployed-page checks.",
+    "Run full-site integration, rendered-page, accessibility, and deployed-page checks.",
     "Obtain native-language review where available."
   ],
   "fullReview_de": {
@@ -86,5 +85,23 @@
     "translationHash": "3c400c1ee86897fa1e1d489d9329bbcb824a04e498cc93916c19325aa596802f",
     "evidence": "docs/translation-review/post/grothendieck/review.pt.json",
     "scope": "Complete Portuguese edition: front matter, all prose and headings, the Spec(R) formula, timeline and concept Mermaid diagrams, and all five distinct internal-link destinations."
+  },
+  "fullReview_ru": {
+    "translation": "post/grothendieck/index.ru.md",
+    "translationHash": "f75d1091c7104e14dd7e4e0e5029e32470eadea9a6acbe33b62864d1d9f69105",
+    "evidence": "docs/translation-review/post/grothendieck/review.ru.json",
+    "scope": "Complete Russian edition: front matter, all prose and headings, the Spec(R) formula, timeline and concept Mermaid diagrams, and all five distinct internal-link destinations."
+  },
+  "fullReview_zh-cn": {
+    "translation": "post/grothendieck/index.zh-cn.md",
+    "translationHash": "869658dbfdeff5448ef20a1d62deef893cc875bfa92f54a649d024388e1ae67b",
+    "evidence": "docs/translation-review/post/grothendieck/review.zh-cn.json",
+    "scope": "Complete Simplified Chinese edition: front matter, all prose and headings, the Spec(R) formula, timeline and concept Mermaid diagrams, and all five distinct internal-link destinations."
+  },
+  "fullReview_zh-tw": {
+    "translation": "post/grothendieck/index.zh-tw.md",
+    "translationHash": "c47124840dfad990fd7e658874d9bb4afbee5eb8f3acf39eb79b0144636d6558",
+    "evidence": "docs/translation-review/post/grothendieck/review.zh-tw.json",
+    "scope": "Complete Traditional Chinese edition: front matter, all prose and headings, the Spec(R) formula, timeline and concept Mermaid diagrams, and all five distinct internal-link destinations."
   }
 }
