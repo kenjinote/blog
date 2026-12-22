@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/group-testing-combinatorial-search-dorfman-pooling-disjunct-matrices-information-theory/index.ru.md": {
+      "reviewKind": "ai",
+      "source": "post/group-testing-combinatorial-search-dorfman-pooling-disjunct-matrices-information-theory/index.ja.md",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "877e85c8006319eb25ed83e98340d8d7e3d2069c5a3feb8c60f821b90ccb0e03",
+      "translationHash": "43a8378cb2e40fe1217e1d8e08a6de79921ea28811b282fec98b455d55bd28b8",
+      "summary": "Compared the complete Japanese source and Russian edition. Expanded the condensed Russian draft to cover all seven sections, restoring the source-aligned explanations and examples for Dorfman pooling and optimization, counting and entropy bounds, adaptive search and the 12-coin puzzle, separable/disjunct matrices and COMP-family decoding, the 9-sample/6-test matrix, grid and Reed–Solomon constructions, test-count bounds, noisy testing, compressed sensing, applications, and conclusion. The editions have 27 headings, 26 display-math blocks, and two Mermaid diagrams. Neither file contains Markdown link destinations.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete introduction and sections 1–7, including all examples, equations, prose claims, the 12-coin weighing branches, matrix example, finite-field construction, and conclusion. Restored omitted source material and checked for meaning and qualification changes; the P-BEST paragraph explicitly retains the source limitation that its numerical claims were not independently checked against the primary paper."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Russian terms and consistency for групповое тестирование, адаптивное/неадаптивное тестирование, объединение проб, тест-пулы, матрицы, разделимость/дизъюнктность, ПЦР, конечные поля, Reed–Solomon, сжатые измерения, and P-BEST; retained established algorithm names COMP, DD, and SCOMP."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the 26 display-math blocks, numerical examples, 6×9 matrix and stated outcome, 12-coin decision branches, and asymptotic bounds. Checked the pool-size approximation and 2√p rate, entropy/counting expressions, Hwang bound, Boolean OR model, and Reed–Solomon conditions w≥d(k−1)+1 with w≤q and T=wq. The Russian formulas are equivalent where algebraically condensed. Independent verification of historical or scientific claims against primary literature was outside this translation comparison."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams for the two-stage Dorfman process and disjunct-matrix witness property. Both files contain two Mermaid blocks and neither contains executable code samples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Searched both complete Markdown files for Markdown link destinations; neither contains any, so there are no translated link targets to compare."
+        }
+      },
+      "limitations": [
+        "This was an AI review; no native Russian editor or domain specialist has signed off.",
+        "Historical, clinical, and research claims were compared with the Japanese source but not all independently verified against primary literature; the P-BEST paragraph records this limitation.",
+        "No Hugo-rendered page, accessibility review, or deployed-page check was performed; publication checks remain pending."
+      ]
+    }
+  }
+}
