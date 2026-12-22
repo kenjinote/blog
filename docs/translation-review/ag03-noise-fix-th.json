@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/AG03ノイズ解消方法/index.th.md": {
+      "reviewKind": "ai",
+      "source": "post/AG03ノイズ解消方法/index.md",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "20ec78204bdb449169ea9a5cbd162748d1622434a09d2dc6a732506bdc567256",
+      "translationHash": "63ad4da4f6124a212988236e3de1f651f3286a81ce5cff420f85c5959849655a",
+      "summary": "Created the previously missing Thai edition and compared all source sections. Preserved the author’s environment-specific driver-update outcome, its non-generalizable limitation, Windows installation sequence, dated driver-version claim, Windows on Arm qualification, AG Controller note, Mac standard-driver note, troubleshooting cautions, and all eight source link occurrences.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the title, introduction, Windows steps 1–4, Windows on Arm and controller caveats, Mac section, continued-noise guidance, BIOS/UEFI caution, and references. Preserved that the driver update improved one author environment and is not a universal fix."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Thai terms for audio noise, driver update/reinstallation, USB connection, administrator execution, device recognition, Windows on Arm, AG DSP Controller/AG Controller, OS standard driver, and troubleshooting settings."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "Neither the Japanese source nor Thai translation contains mathematical formulas or numerical derivations. The V2.1.12 and V2.1.3 strings are software version identifiers and were copied with the source dates/qualifications."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Preserved the Setup.exe filename and the instruction to right-click and run as administrator. Neither edition contains executable code samples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all eight Markdown link occurrences in order (four unique Yamaha destinations repeated in the references list); every destination matches the Japanese source."
+        }
+      },
+      "limitations": [
+        "This was an AI review; no native Thai editor or Yamaha support specialist has signed off.",
+        "The dated driver-version and compatibility statements were translated from the Japanese source and not independently rechecked on Yamaha pages in this review.",
+        "No Hugo-rendered page, accessibility review, or deployed-page check was performed."
+      ]
+    }
+  }
+}

@@ -96037,6 +96037,16 @@
       "reviewKind": "ai",
       "evidence": "docs/translation-review/two-envelopes-paradox-th.json",
       "evidenceHash": "6fe72cd994c250be667b4ebc437cc638ca2e07304bfe4bfffaf67c51e25d4153"
+    },
+    "post/AG03ノイズ解消方法/index.th.md": {
+      "source": "post/AG03ノイズ解消方法/index.md",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "20ec78204bdb449169ea9a5cbd162748d1622434a09d2dc6a732506bdc567256",
+      "translationHash": "63ad4da4f6124a212988236e3de1f651f3286a81ce5cff420f85c5959849655a",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/ag03-noise-fix-th.json",
+      "evidenceHash": "3012124a6f6580892450da75c09c402303b5a4c90e900b39c3ba90fa211d4799"
     }
   },
   "updatedAt": "2026-12-22"
