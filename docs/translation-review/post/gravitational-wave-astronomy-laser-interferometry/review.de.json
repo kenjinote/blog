@@ -3,8 +3,8 @@
   "reviews": {
     "post/gravitational-wave-astronomy-laser-interferometry/index.de.md": {
       "source": "post/gravitational-wave-astronomy-laser-interferometry/index.md",
-      "sourceHash": "4eff30ba2120f64223b4fdea4ed320e8a2b2986bf41fa6b70c839917dce466a7",
-      "translationHash": "ad0b41784b573ee33f9f8818e9279b93fd5b2b8107a66c604a8d946ac4c171b4",
+      "sourceHash": "b58425ed34723c214c45c08409c7f1926ab278205fff992ac0d49bb9d1f56ef4",
+      "translationHash": "d776875da4a07bbc5a562252cce339f31d43936b2e96c73065a0262863dd1c9d",
       "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -40,37 +40,47 @@
         {
           "title": "LIGO, gravitational-wave quadrupole radiation formula",
           "url": "https://dcc.ligo.org/public/0036/G060036/000/G060036-00.pdf#page=2",
-          "note": "Checked trace-free quadrupole luminosity expression and coefficient."
+          "note": "Supports the trace-free quadrupole luminosity formula and coefficient."
         },
         {
           "title": "SLAC lecture notes, quadrupole identity",
           "url": "https://www.slac.stanford.edu/econf/C0507252/lec_notes/Buonanno2/buonanno2.pdf#page=8",
-          "note": "Checked the factor 1/(2c^2) in the stress-energy identity."
+          "note": "Supports the factor 1/(2c^2) in the stress-energy identity."
         },
         {
           "title": "LIGO, matched filtering and SNR",
           "url": "https://dcc.ligo.org/public/0151/G1800650/002/LOSC_ODW_20180326.pdf",
-          "note": "Checked the normalized matched-filter expression."
+          "note": "Supports the normalized matched-filter SNR based on the noise-weighted inner product."
         },
         {
           "title": "LIGO Instrument Science White Paper 2025, A+",
           "url": "https://dcc.ligo.org/public/0197/T2400407/001/Instrument_Science_White_Paper_2025_v1.pdf",
-          "note": "Checked the A+ filter-cavity plan."
+          "note": "Supports the A+ filter-cavity plan."
         },
         {
           "title": "LIGO quantum-noise measurement below SQL",
           "url": "https://pubmed.ncbi.nlm.nih.gov/39298573/",
-          "note": "Checked the reported LIGO Livingston result, up to 3 dB below SQL from 35 to 75 Hz."
+          "note": "Supports the measurement at LIGO Livingston, up to 3 dB below SQL from 35 to 75 Hz."
         },
         {
           "title": "LIGO thermal-noise/FDT report",
           "url": "https://dcc.ligo.org/public/0127/T1600290/010/NikhilMathur_LIGOSURF_PR2.pdf",
-          "note": "Checked the FDT-based noise formulation."
+          "note": "Supports the FDT response formulation."
+        },
+        {
+          "title": "ESA, LISA mission page",
+          "url": "https://www.esa.int/missions/about-us/directorates/science/lisa/lisa",
+          "note": "Confirms three spacecraft, 2.5 million km arms, and launch planned for 2035."
         },
         {
           "title": "Cosmic Explorer, Astrophysical Sensitivity",
           "url": "https://cosmicexplorer.org/sensitivity.html",
-          "note": "Supports exploration of binary black holes at redshifts of 10 and above; it does not support claiming all such mergers will be detected."
+          "note": "Supports reach to redshifts of 10 and above for binary black holes; does not imply all such mergers will be detected."
+        },
+        {
+          "title": "LIGO Scientific Collaboration, GW170817 and GRB 170817A",
+          "url": "https://ligo.org/science-summaries/gw170817grb/",
+          "note": "Confirms first direct evidence that colliding neutron stars can produce short gamma-ray bursts."
         }
       ]
     }
