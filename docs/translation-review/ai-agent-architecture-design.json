@@ -193,19 +193,19 @@
     "post/ai-agent-architecture-design/index.hi.md": {
       "source": "post/ai-agent-architecture-design/index.md",
       "sourceHash": "821fe5dd4ee14a4a71e4cf28ae86e6ce0c0df22f6183732d3f2fdf232dcf169f",
-      "translationHash": "77d29270fd5b00d9c485a79d58024bc3b3f34f352f9b2ac6141a91c7d0e1d05c",
-      "reviewedAt": "2026-11-25",
+      "translationHash": "b9359470da49fc26f2ca2f8d5986c445aad74b4d605e5fa7d7b7ffd837b8f438",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "summary": "Compared the complete hi edition with the Japanese source across all sections, diagrams, key terminology and link scope. Checked the Hindi edition’s agent, ReAct, planning, memory/RAG, Reflection/Reflexion, and multi-agent terminology; corrected nonstandard Episodic Memory transliteration and punctuation.",
+      "summary": "Compared the complete hi edition with the Japanese source across all sections, diagrams, key terminology and link scope. Checked the Hindi edition’s agent, ReAct, planning, memory/RAG, Reflection/Reflexion, and multi-agent terminology; Corrected the Hindi transliteration of Episodic Memory to एपिसोडिक मेमोरी.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared all seven numbered sections and conclusion, including named patterns, components, examples and caveats, with the complete Japanese source."
+          "note": "Compared all seven numbered sections and conclusion, including named patterns, components, examples and caveats, with the complete Japanese source. Rechecked the corrected memory-router/reflection wording against the Japanese source."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked the Hindi edition’s agent, ReAct, planning, memory/RAG, Reflection/Reflexion, and multi-agent terminology; corrected nonstandard Episodic Memory transliteration and punctuation."
+          "note": "Checked the Hindi edition’s agent, ReAct, planning, memory/RAG, Reflection/Reflexion, and multi-agent terminology; corrected nonstandard Episodic Memory transliteration and punctuation. Corrected the Hindi transliteration of Episodic Memory to एपिसोडिक मेमोरी."
         },
         "mathematics": {
           "status": "not_applicable",
@@ -409,19 +409,19 @@
     "post/ai-agent-architecture-design/index.zh-tw.md": {
       "source": "post/ai-agent-architecture-design/index.md",
       "sourceHash": "821fe5dd4ee14a4a71e4cf28ae86e6ce0c0df22f6183732d3f2fdf232dcf169f",
-      "translationHash": "ca59bc445105bb10c6306e5b0977da5cf85735004760e0ab1fcb0b60df720e56",
-      "reviewedAt": "2026-11-25",
+      "translationHash": "5ff6f520a2877e52d34423bcf42bb9b2daf58825a1922d6eda9bfddb0b166a59",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "summary": "Compared the complete zh-tw edition with the Japanese source across all sections, diagrams, key terminology and link scope. Checked the Traditional Chinese edition against the Japanese source, including ReAct, planning, memory/RAG, Reflection/Reflexion, multi-agent roles, and LangGraph/AutoGen; corrected the actor calling the memory-search tool.",
+      "summary": "Compared the complete zh-tw edition with the Japanese source across all sections, diagrams, key terminology and link scope. Checked the Traditional Chinese edition against the Japanese source, including ReAct, planning, memory/RAG, Reflection/Reflexion, multi-agent roles, and LangGraph/AutoGen; Corrected the memory-router sentence so the agent, not code, is the actor explicitly calling the knowledge-search tool.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared all seven numbered sections and conclusion, including named patterns, components, examples and caveats, with the complete Japanese source."
+          "note": "Compared all seven numbered sections and conclusion, including named patterns, components, examples and caveats, with the complete Japanese source. Rechecked the corrected memory-router/reflection wording against the Japanese source."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked the Traditional Chinese edition against the Japanese source, including ReAct, planning, memory/RAG, Reflection/Reflexion, multi-agent roles, and LangGraph/AutoGen; corrected the actor calling the memory-search tool."
+          "note": "Checked the Traditional Chinese edition against the Japanese source, including ReAct, planning, memory/RAG, Reflection/Reflexion, multi-agent roles, and LangGraph/AutoGen; corrected the actor calling the memory-search tool. Corrected the memory-router sentence so the agent, not code, is the actor explicitly calling the knowledge-search tool."
         },
         "mathematics": {
           "status": "not_applicable",

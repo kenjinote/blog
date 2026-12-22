@@ -2,6 +2,7 @@
 title: "AI 代理架構設計的深層探討：從提示詞到自主型多代理系統"
 description: "AI 代理的進化、ReAct 模式、Plan-and-Solve、記憶機制、反思 (Reflection)，以及多代理系統，構建次世代 AI 系統的全面指南"
 date: 2026-09-25T23:13:32+09:00
+lastmod: 2026-12-22T00:00:00+09:00
 slug: ai-agent-architecture-design
 categories: ["technology", "software-development"]
 tags: ["tech", "ai", "agent", "architecture", "design"]
@@ -127,7 +128,7 @@ graph TD
 
 ### 記憶路由器的設計
 
-在進階系統中，會實作「記憶路由器模組」來判斷應該將什麼樣的資訊作為記憶儲存，以及何時該進行檢索。除了代碼明確呼叫「檢索知識的工具」之外，也存在由系統隱式地將相關資訊注入提示詞的架構。
+在進階系統中，會實作「記憶路由器模組」來判斷應該將什麼樣的資訊作為記憶儲存，以及何時該進行檢索。除了代理明確呼叫「檢索知識的工具」之外，也存在由系統隱式地將相關資訊注入提示詞的架構。
 
 ## 5. 通往自我進化之路：Reflection (自我反思與修正) 機制
 
