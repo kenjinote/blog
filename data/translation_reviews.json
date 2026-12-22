@@ -95337,7 +95337,103 @@
       "evidence": "docs/translation-review/post/granular-matter-physics-jamming-transition-friction-sand-rheology/review.json",
       "evidenceHash": "401ce16a48a6d534a3cce4a20af7b82dad37c8cd6707f6276d94fba0f9440be0",
       "scopeIncomplete": false
+    },
+    "post/gravitational-wave-astronomy-laser-interferometry/index.ar.md": {
+      "source": "post/gravitational-wave-astronomy-laser-interferometry/index.md",
+      "sourceHash": "081e7de57acbce826411349305a8cfa9486e63e2f44d05333a209ba773a0709f",
+      "translationHash": "8dd58cff3ba7c104c2090dd84955c47d4d20a49e811505fc324793e04d6265eb",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": {
+        "reason": "Partial AI review of selected physics passages only; full Arabic article comparison and the other language editions remain pending."
+      },
+      "evidence": "docs/translation-review/post/gravitational-wave-astronomy-laser-interferometry/review.ar.partial.json",
+      "evidenceHash": "39baf58eadda3c7d8d344b3cfd1ec2ee6da0ebd035935954579d5380262fa0dd"
+    },
+    "post/gravitational-wave-astronomy-laser-interferometry/index.de.md": {
+      "source": "post/gravitational-wave-astronomy-laser-interferometry/index.md",
+      "sourceHash": "081e7de57acbce826411349305a8cfa9486e63e2f44d05333a209ba773a0709f",
+      "translationHash": "1602b734f429e991293a3a978842222471e9f5289b296bbace12ec6f2aeca35f",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/gravitational-wave-astronomy-laser-interferometry/review.de.json",
+      "evidenceHash": "90aae4115eb488c7741f9a2ca7ce123c3cc36e6834e1633eb9b0f536067585d0"
+    },
+    "post/gravitational-wave-astronomy-laser-interferometry/index.en.md": {
+      "source": "post/gravitational-wave-astronomy-laser-interferometry/index.md",
+      "sourceHash": "081e7de57acbce826411349305a8cfa9486e63e2f44d05333a209ba773a0709f",
+      "translationHash": "ee57a219551200627e2311023bbe02d932c652e94265a450ed25e7666c87277e",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": {
+        "reason": "Partial AI review of selected physics passages; full English article and all other language editions remain pending."
+      },
+      "evidence": "docs/translation-review/post/gravitational-wave-astronomy-laser-interferometry/review.en.partial.json",
+      "evidenceHash": "bb61e6fba798c41a10ac3721e2fdbe852a3d1d9894a99863b1052d217d0a6e48"
+    },
+    "post/gravitational-wave-astronomy-laser-interferometry/index.es.md": {
+      "source": "post/gravitational-wave-astronomy-laser-interferometry/index.md",
+      "sourceHash": "081e7de57acbce826411349305a8cfa9486e63e2f44d05333a209ba773a0709f",
+      "translationHash": "eef9024b91a6353503aa284d2bded7102f380eaac8d1c986701b1c701a70d8ec",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/gravitational-wave-astronomy-laser-interferometry/review.es.json",
+      "evidenceHash": "e4b8c3ebc3a11da231a1385dd1947151945136c47586f5222a8fd06d9e1aec95"
+    },
+    "post/gravitational-wave-astronomy-laser-interferometry/index.fr.md": {
+      "source": "post/gravitational-wave-astronomy-laser-interferometry/index.md",
+      "sourceHash": "081e7de57acbce826411349305a8cfa9486e63e2f44d05333a209ba773a0709f",
+      "translationHash": "f44b943b3b73be24df180e4dedb8feea1fa9d718c8839482ddc5e62c9f165be7",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/gravitational-wave-astronomy-laser-interferometry/review.fr.json",
+      "evidenceHash": "b8f22aaea4baf04b61fa8fc5ed4bdc94ea035be5bdb3743a893197a84617d9df"
+    },
+    "post/gravitational-wave-astronomy-laser-interferometry/index.hi.md": {
+      "source": "post/gravitational-wave-astronomy-laser-interferometry/index.md",
+      "sourceHash": "081e7de57acbce826411349305a8cfa9486e63e2f44d05333a209ba773a0709f",
+      "translationHash": "0b7fdb88f224c749863f012c4e0299e62ec0daa465fa9cc6edcf39f395220da9",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/gravitational-wave-astronomy-laser-interferometry/review.hi.json",
+      "evidenceHash": "2f0d08b7da802e4f24d6e7c13d5554aed9f193d54c3b6120a0d49a8d9bc9c854"
+    },
+    "post/gravitational-wave-astronomy-laser-interferometry/index.id.md": {
+      "source": "post/gravitational-wave-astronomy-laser-interferometry/index.md",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "081e7de57acbce826411349305a8cfa9486e63e2f44d05333a209ba773a0709f",
+      "translationHash": "43a1fd92bf64d0bcb9fd1caa6f7e870b243501259a3131c2a11b9deb6af84c93",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/gravitational-wave-astronomy-laser-interferometry/review.id.json",
+      "evidenceHash": "43442f3faab7b6e371de3c52525e53d933926d53d2306fb9044d732a4b289a13"
+    },
+    "post/gravitational-wave-astronomy-laser-interferometry/index.ko.md": {
+      "source": "post/gravitational-wave-astronomy-laser-interferometry/index.md",
+      "sourceHash": "081e7de57acbce826411349305a8cfa9486e63e2f44d05333a209ba773a0709f",
+      "translationHash": "b81323d7127b69a85ffb2de4885d367605b8e7ed9c94c5e6765281275a544b67",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/gravitational-wave-astronomy-laser-interferometry/review.ko.json",
+      "evidenceHash": "61cef447e0039b0c4a688a96b502d38cb6e4e6ba9d748dd15effa097e6e4cc4f"
+    },
+    "post/gravitational-wave-astronomy-laser-interferometry/index.pt.md": {
+      "source": "post/gravitational-wave-astronomy-laser-interferometry/index.md",
+      "sourceHash": "081e7de57acbce826411349305a8cfa9486e63e2f44d05333a209ba773a0709f",
+      "translationHash": "bd14174013b7a321785b83986578c7b89e6559726c45467c3d7661b11528e1cc",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/gravitational-wave-astronomy-laser-interferometry/review.pt.json",
+      "evidenceHash": "f7d0eda04fc09f0bd5b2f4cf856cba5173f8ad7c8b043214ac681ef72a30e841"
     }
   },
-  "updatedAt": "2026-12-21"
+  "updatedAt": "2026-12-22"
 }
