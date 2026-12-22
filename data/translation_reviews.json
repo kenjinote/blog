@@ -24608,127 +24608,123 @@
     },
     "post/ai-agent-communication-protocols/index.ar.md": {
       "source": "post/ai-agent-communication-protocols/index.md",
-      "reviewedAt": "2026-11-25",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
-      "sourceHash": "948c24382250bb712152e4cb44483399d566b7db45ee64825155dd72b792c1b8",
-      "translationHash": "6ff0f974e6dce4e048a65632661f47b2d27a5d19fd34e55b5bb35ffdbb8eab9b",
+      "sourceHash": "ac0c4c09c24ae14a44d1f710bac5bd8d24cc209d0a11ddba3a365c89925eb6bd",
+      "translationHash": "31c6ca671ff0dbd1b44ba8316cc717330c997b0b1dba309a0a525c366bb610b6",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/ai-agent-communication-protocols.json",
-      "evidenceHash": "33c73149c8f95354ffb68654ee6e283e0f5101609260f0e23f66471426e3f021"
+      "evidenceHash": "ddb0f61da7c4892a996438813f8dd9ea5ceffd97e5e4d3a5ae4efe66afbffb44"
     },
     "post/ai-agent-communication-protocols/index.de.md": {
       "source": "post/ai-agent-communication-protocols/index.md",
-      "reviewedAt": "2026-11-25",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
-      "sourceHash": "948c24382250bb712152e4cb44483399d566b7db45ee64825155dd72b792c1b8",
-      "translationHash": "120a6d03526c272ee4999dcbbe6f8b7cc35331510b16e8ef1fc93acb16978d21",
+      "sourceHash": "ac0c4c09c24ae14a44d1f710bac5bd8d24cc209d0a11ddba3a365c89925eb6bd",
+      "translationHash": "d06a32f7bfda920f7073b2be43b2b2cc321561cb95d40aa610f2ca0f6c034ba8",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/ai-agent-communication-protocols.json",
-      "evidenceHash": "ca1697b983453daeb3fdefe784b6bee8867cc6f74575f44963d3b8c438986013"
+      "evidenceHash": "9c21bc28ef67c41d1d2ca7d65404e918d2bf3c4f1f5c9a12a8735ebf69100c01"
     },
     "post/ai-agent-communication-protocols/index.en.md": {
       "source": "post/ai-agent-communication-protocols/index.md",
-      "reviewedAt": "2026-11-25",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
-      "sourceHash": "948c24382250bb712152e4cb44483399d566b7db45ee64825155dd72b792c1b8",
-      "translationHash": "f543a2b3bc31ce05732bce246ac8b1e9208e5b5db8c2d0580fa4fa92a30f37ce",
+      "sourceHash": "ac0c4c09c24ae14a44d1f710bac5bd8d24cc209d0a11ddba3a365c89925eb6bd",
+      "translationHash": "d57eb876f6baa01f1f1250ec5d500288685d2e3f830f3005fd6d4b9a2d8a09b5",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/ai-agent-communication-protocols.json",
-      "evidenceHash": "92b9ea30a7b131be807610af25719ea4f474c0dd998ab5c77a4f703415960343"
+      "evidenceHash": "3cefc4971dbbe5a8230914405d4fc203987853c74ee1d6c3efcd4278d0f586e9"
     },
     "post/ai-agent-communication-protocols/index.es.md": {
       "source": "post/ai-agent-communication-protocols/index.md",
-      "reviewedAt": "2026-11-25",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
-      "sourceHash": "948c24382250bb712152e4cb44483399d566b7db45ee64825155dd72b792c1b8",
-      "translationHash": "3cff65e3a6d4902e5cbd11afd28d2fd92fb3d270da966f801ba0d64cd26fdbf6",
+      "sourceHash": "ac0c4c09c24ae14a44d1f710bac5bd8d24cc209d0a11ddba3a365c89925eb6bd",
+      "translationHash": "4460ddcba6a0bec166206be7c9e55270e7009bfd2e68de11165cb217e717b469",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/ai-agent-communication-protocols.json",
-      "evidenceHash": "afbf0501cdd3b04006c883ecc96e830f933907a4660cd8df916ddbb0415e6d2c"
+      "evidenceHash": "d5e9c5370331e806c3286b93284402717afa4cebf609caf4fa4b0a297c9464a4"
     },
     "post/ai-agent-communication-protocols/index.fr.md": {
       "source": "post/ai-agent-communication-protocols/index.md",
-      "reviewedAt": "2026-11-25",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
-      "sourceHash": "948c24382250bb712152e4cb44483399d566b7db45ee64825155dd72b792c1b8",
-      "translationHash": "910eac96e6442ed4095191aa9e6df479b8366f15d3b667c05b52f363aacf0e32",
+      "sourceHash": "ac0c4c09c24ae14a44d1f710bac5bd8d24cc209d0a11ddba3a365c89925eb6bd",
+      "translationHash": "431eaa9cfb33fd800303c69728bcd3bb08cf0a1cf51ed6835e7749c358298626",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/ai-agent-communication-protocols.json",
-      "evidenceHash": "6e36ab6d8420b4f1a99a793118df06887e50d3cc2ee72d6db72c316ae88a380e"
+      "evidenceHash": "5bbdfaa557d20e04bceeafe3fa0d2ad6457d893733f5b43b084bbef557689a9b"
     },
     "post/ai-agent-communication-protocols/index.hi.md": {
       "source": "post/ai-agent-communication-protocols/index.md",
-      "reviewedAt": "2026-11-25",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
-      "sourceHash": "948c24382250bb712152e4cb44483399d566b7db45ee64825155dd72b792c1b8",
-      "translationHash": "14eb22dfd6a9bd53e657b9bb22b3367e7f8406a11c316e842daaa6a1fcfbf1b4",
+      "sourceHash": "ac0c4c09c24ae14a44d1f710bac5bd8d24cc209d0a11ddba3a365c89925eb6bd",
+      "translationHash": "47e260d85b9c472427588fe35e6193f95adb61652b4d9a06d8d4f8d44b7b5ffb",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/ai-agent-communication-protocols.json",
-      "evidenceHash": "87057650ab554c67f731fc89c49e5cf9a6b3c82441cac494173294edef57a7e9"
+      "evidenceHash": "6826bdaa11f34b8a13e4967d4934634e6629b9760a99634307f2ad60fd8a3d1b"
     },
     "post/ai-agent-communication-protocols/index.id.md": {
       "source": "post/ai-agent-communication-protocols/index.md",
-      "reviewedAt": "2026-11-25",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
-      "sourceHash": "948c24382250bb712152e4cb44483399d566b7db45ee64825155dd72b792c1b8",
-      "translationHash": "0e2267433fb5b566783686d8c6267128ab210a5bb6bde8f5d73e10ab756683dc",
+      "sourceHash": "ac0c4c09c24ae14a44d1f710bac5bd8d24cc209d0a11ddba3a365c89925eb6bd",
+      "translationHash": "bef2dd7aeeb3a5599b01a1b2ba4a1a89d0f69faf54f7b84913ba63e2fe21814f",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/ai-agent-communication-protocols.json",
-      "evidenceHash": "fd499a54fb4e1a5ab13c02a12598e941be1341d52be4590ccbbe09240a8308e7"
+      "evidenceHash": "c898875ddea59aaf844c4ff5913899d233c0535bb9fe21e6bfe123b97a81fb15"
     },
     "post/ai-agent-communication-protocols/index.ko.md": {
       "source": "post/ai-agent-communication-protocols/index.md",
-      "reviewedAt": "2026-11-25",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
-      "sourceHash": "948c24382250bb712152e4cb44483399d566b7db45ee64825155dd72b792c1b8",
-      "translationHash": "884543e3bfea69bfbffc06465d86505d04e943cf13c1da40def85906661da113",
+      "sourceHash": "ac0c4c09c24ae14a44d1f710bac5bd8d24cc209d0a11ddba3a365c89925eb6bd",
+      "translationHash": "57f1680fce7a8241defa3851461e8a506dff9db0f2b80809e4d364de5c679069",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/ai-agent-communication-protocols.json",
-      "evidenceHash": "af32e22f263173cd805b2f776de03ee6d394bdc194d15f81cf67800c2bf2a381",
-      "scopeIncomplete": true
+      "evidenceHash": "405bf0e1350878dcc4194d625f41cf697805fa55f3603ca9f5a280fbd80f614d"
     },
     "post/ai-agent-communication-protocols/index.pt.md": {
       "source": "post/ai-agent-communication-protocols/index.md",
-      "reviewedAt": "2026-11-25",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
-      "sourceHash": "948c24382250bb712152e4cb44483399d566b7db45ee64825155dd72b792c1b8",
-      "translationHash": "6030195345d3b1eecefef464c225951e79e96464f2234c38965bdfa5ae9430f6",
+      "sourceHash": "ac0c4c09c24ae14a44d1f710bac5bd8d24cc209d0a11ddba3a365c89925eb6bd",
+      "translationHash": "61ec500abdab53a65b20beccc16fb53f0c2dbfd7297a159d012b91bd6ef01441",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/ai-agent-communication-protocols.json",
-      "evidenceHash": "a84baa7949adeb8879d5134a9c3b90ff80013cdb4915260a4c041ab881c168a9",
-      "scopeIncomplete": true
+      "evidenceHash": "6bd7fc570308a5b0a8b255d26053c0258c9b64f265d0a8e0fb4575206c0fe031"
     },
     "post/ai-agent-communication-protocols/index.ru.md": {
       "source": "post/ai-agent-communication-protocols/index.md",
-      "reviewedAt": "2026-11-25",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
-      "sourceHash": "948c24382250bb712152e4cb44483399d566b7db45ee64825155dd72b792c1b8",
-      "translationHash": "26a2a004cf71aa0fa3dbf681eab04ee6f88555152c637c2c9e2d89cb38643ed1",
+      "sourceHash": "ac0c4c09c24ae14a44d1f710bac5bd8d24cc209d0a11ddba3a365c89925eb6bd",
+      "translationHash": "5368fb76dc163041039624aa00558fe4fc6e2cd005fa82dc814a97fe3410ba06",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/ai-agent-communication-protocols.json",
-      "evidenceHash": "444694e03316cbe5bb3d5e2e850c248e6db6ebd064476d9ee2c1765039131aba",
-      "scopeIncomplete": true
+      "evidenceHash": "a5d481815af5d3dffd403a8f9f17c028848659498e901473a25f108a26a07dc7"
     },
     "post/ai-agent-communication-protocols/index.zh-cn.md": {
       "source": "post/ai-agent-communication-protocols/index.md",
-      "reviewedAt": "2026-11-25",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
-      "sourceHash": "948c24382250bb712152e4cb44483399d566b7db45ee64825155dd72b792c1b8",
-      "translationHash": "7186e5b364d14c7bc6f3537bc3d117b55832fdca9b19a8d744e4e23d73c6f0bc",
+      "sourceHash": "ac0c4c09c24ae14a44d1f710bac5bd8d24cc209d0a11ddba3a365c89925eb6bd",
+      "translationHash": "f0879650818c309fd86f95323c8b284334e2a01d7d7ac1581d0db735cd13dafd",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/ai-agent-communication-protocols.json",
-      "evidenceHash": "622cd1270ef9653e501c61a1e759809df535e2588eef775bf7cccec060f43d87",
-      "scopeIncomplete": true
+      "evidenceHash": "341cc89a328e6c4dfd2e661a36f5989a621ca507fde7d1522bbbb0a303bca61c"
     },
     "post/ai-agent-communication-protocols/index.zh-tw.md": {
       "source": "post/ai-agent-communication-protocols/index.md",
-      "reviewedAt": "2026-11-25",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
-      "sourceHash": "948c24382250bb712152e4cb44483399d566b7db45ee64825155dd72b792c1b8",
-      "translationHash": "0599914da767363d961e506b1224d19d1d20926d9afcfff0f0dec80ece7bdaa8",
+      "sourceHash": "ac0c4c09c24ae14a44d1f710bac5bd8d24cc209d0a11ddba3a365c89925eb6bd",
+      "translationHash": "93baef61c47c5e34fbd60ef6f5c8856b4175ec5175d983da6ec671e814f74f2d",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/ai-agent-communication-protocols.json",
-      "evidenceHash": "a01df31b4ae49a20f37edfabac56cc2615ab658ecb40b0980ab65a5a60402816"
+      "evidenceHash": "8ebf22665e8acb3362c117c64081761f3b4acf1db791dec6c8867d19ab896b94"
     },
     "post/ai-chess/index.ar.md": {
       "source": "post/ai-chess/index.md",

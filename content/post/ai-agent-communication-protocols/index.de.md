@@ -2,6 +2,7 @@
 title: "Geschichte der Kommunikationsprotokolle zwischen KI-Agenten"
 description: "Von FIPA-ACL bis zu modernen Multi-Agenten-Umgebungen (wie AutoGen). Ein tiefer Einblick in die Entwicklung der Agentenkommunikation und die Bedeutung der Standardisierung."
 date: 2026-09-27T13:55:36+09:00
+lastmod: 2026-12-22T00:00:00+09:00
 slug: ai-agent-communication-protocols
 categories:
   - technology
@@ -68,7 +69,7 @@ Damit einhergehend **kehren die Kommunikationsprotokolle zwischen Agenten zunehm
 
 ### Das Dialog-Paradigma durch AutoGen
 
-**AutoGen**, entwickelt von Microsoft, ist ein Framework, in dem mehrere LLM-Agenten Aufgaben durch Dialog lösen. In AutoGen senden sich Agenten gegenseitig Nachrichten in natürlicher Sprache.
+**AutoGen**, entwickelt von Microsoft Research, ist ein Framework, in dem mehrere LLM-Agenten Aufgaben durch Dialog lösen. In AutoGen senden Agenten einander Nachrichten in natürlicher Sprache. Das AutoGen-Repository ist inzwischen archiviert und wird von Microsoft nicht mehr gepflegt; das Projekt wird von der Community betreut. Für neue Projekte verweist Microsoft auf das [Microsoft Agent Framework](https://github.com/microsoft/agent-framework).
 
 ```mermaid
 graph LR
@@ -96,7 +97,7 @@ Obwohl die natürlichsprachliche Kommunikation mit LLMs extrem flexibel und für
 
 1. **Nicht-Determinismus und Interpretationsabweichungen**: Da natürliche Sprache Mehrdeutigkeiten enthält, besteht immer das Risiko, dass der empfangende Agent die Absicht der Nachricht missversteht (einschließlich Halluzinationen). Dies liegt daran, dass es kein striktes Performative wie bei FIPA-ACL gibt.
 2. **Erschöpfung des Kontextfensters**: Wenn die Kommunikation in Form eines Dialogs erfolgt und der Gesprächsverlauf zu lang wird, belastet dies das Kontextfenster des LLMs. Dies erhöht die Verarbeitungskosten (Token-Verbrauch) und führt zu dem Problem, dass wichtige Informationen verloren gehen (Lost in the Middle).
-3. **Mangelnde Standardisierung der Kommunikation**: Derzeit haben Frameworks wie AutoGen, CrewAI und LangChain jeweils unterschiedliche Mechanismen für Kommunikation und Zustandsverwaltung, und es gibt keinen Standardweg, um Agenten, die mit unterschiedlichen Frameworks erstellt wurden, miteinander zu verbinden.
+3. **Herausforderungen bei der Interoperabilität**: Kommunikations- und Zustandsverwaltungsmechanismen unterscheiden sich je nach Framework. Die Version 1.0 des [Agent2Agent (A2A) Protocol](https://github.com/a2aproject/A2A/blob/main/docs/specification.md) wurde als offener Standard für Kommunikation und Interoperabilität zwischen unabhängigen KI-Agenten veröffentlicht. Die Unterstützung durch Frameworks und Dienste ist jedoch nicht einheitlich.
 
 ## 5. Ausblick auf neue Standardprotokolle
 
@@ -109,7 +110,11 @@ Zum Beispiel ein Format, das einen standardisierten JSON-Header (Sender, Absicht
 
 ### Das Potenzial des MCP (Model Context Protocol)
 
-In letzter Zeit hat das **MCP (Model Context Protocol)** als Standard für die Verbindung von LLMs mit externen Werkzeugen und Datenquellen an Aufmerksamkeit gewonnen. Derzeit liegt der Schwerpunkt auf der Verbindung zwischen LLMs und Werkzeugen, aber es ist möglich, dass solche Protokolle erweitert werden und zu einem Standard für die Offenlegung von Fähigkeiten (Discovery) und die Delegation von Autorität in der „Agent-zu-Agent“-Kommunikation werden.
+**MCP (Model Context Protocol)** ist ein offener Standard, der KI-Anwendungen und Agenten mit externen Werkzeugen, Datenquellen und Workflows verbindet. Es ist selbst kein allgemeines Protokoll für die Kommunikation zwischen Agenten. [MCP-Überblick](https://modelcontextprotocol.io/docs/2026-07-28/getting-started/intro)
+
+### Agent2Agent (A2A) Protocol
+
+Das [A2A Protocol](https://github.com/a2aproject/A2A/blob/main/docs/specification.md) ermöglicht unabhängigen KI-Agenten aus unterschiedlichen Frameworks oder von verschiedenen Anbietern, Fähigkeiten zu entdecken, Aufgaben zu delegieren und zusammenzuarbeiten. Die Spezifikation v1.0 ist veröffentlicht. Ein Standard bedeutet jedoch nicht, dass alle Agenten und Dienste interoperabel sind; die tatsächliche Kompatibilität hängt von Implementierung, unterstützten Funktionen sowie Authentifizierungs- und Sicherheitseinstellungen ab.
 
 ### Dezentrale Agentennetzwerke
 
@@ -119,4 +124,4 @@ In Verbindung mit Web3 und dezentralen Technologien entwickeln sich auch Protoko
 
 Die Kommunikationsprotokolle zwischen KI-Agenten begannen mit strengen logischen Systemen wie FIPA-ACL, durchliefen die Ära der Web-APIs und sind heute beim flexiblen, natürlichsprachlichen Dialog mittels LLMs angelangt.
 
-In Zukunft werden „Standardprotokolle der nächsten Generation“ benötigt, die diese Flexibilität beibehalten und gleichzeitig die Robustheit, Interoperabilität und Effizienz als System gewährleisten. Eine Zukunft, in der Agenten mit unterschiedlichen Designphilosophien autonom in einer gemeinsamen Sprache und mit gemeinsamen Protokollen orchestriert werden, steht kurz bevor.
+A2A v1.0 ist als offener Standard für die Kommunikation zwischen Agenten veröffentlicht; MCP verbindet KI-Anwendungen mit externen Werkzeugen und Daten. Die Implementierungen und der Unterstützungsumfang unterscheiden sich jedoch zwischen Frameworks und Diensten. Die nächste Herausforderung besteht darin, sichere Implementierungen und Authentifizierung zu vereinheitlichen und die tatsächliche Interoperabilität über unterschiedliche Umgebungen hinweg zu erweitern.

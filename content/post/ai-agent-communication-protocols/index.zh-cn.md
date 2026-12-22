@@ -2,6 +2,7 @@
 title: "AI智能体间通信协议发展史"
 description: "从FIPA-ACL到现代多智能体环境（如AutoGen）。深入探讨智能体通信的演变及标准化的重要性。"
 date: 2026-09-27T13:55:36+09:00
+lastmod: 2026-12-22T00:00:00+09:00
 slug: ai-agent-communication-protocols
 categories:
   - technology
@@ -68,7 +69,7 @@ graph TD
 
 ### AutoGen带来的对话范式
 
-微软开发的**AutoGen**是一个允许多个LLM智能体通过对话协同解决任务的框架。在AutoGen中，智能体之间使用自然语言互相发送消息。
+由 Microsoft Research 开发的 **AutoGen** 可让多个 LLM 智能体通过对话解决任务并用自然语言互发消息。其仓库现已归档，Microsoft 不再维护，项目由社区管理。新项目可采用 [Microsoft Agent Framework](https://github.com/microsoft/agent-framework)。
 
 ```mermaid
 graph LR
@@ -96,7 +97,7 @@ CrewAI中的通信主要是围绕**任务委派（Delegation）**和**结果交�
 
 1. **非确定性与解释偏差**: 由于自然语言固有的模糊性，接收方智能体总是存在误解消息意图（包括产生幻觉）的风险。这是因为缺乏像FIPA-ACL中那样严格的行动表达（Performative）。
 2. **上下文窗口枯竭**: 当以对话形式进行通信时，过长的对话历史会挤压LLM的上下文窗口，不仅增加了处理成本（Token消耗量），还会引发重要信息被埋没（Lost in the Middle）的问题。
-3. **缺乏标准化的通信**: 目前，像AutoGen、CrewAI、LangChain等不同的框架各自具有不同的通信和状态管理机制，目前尚不存在连接使用不同框架构建的智能体之间的标准手段。
+3. **互操作性挑战**：不同框架的通信和状态管理机制不同。[Agent2Agent（A2A）Protocol](https://github.com/a2aproject/A2A/blob/main/docs/specification.md) v1.0 已作为独立 AI 智能体通信的开放标准发布，但各框架和服务的支持并不一致。
 
 ## 5. 迈向新标准协议的展望
 
@@ -109,7 +110,11 @@ CrewAI中的通信主要是围绕**任务委派（Delegation）**和**结果交�
 
 ### MCP (Model Context Protocol) 的潜力
 
-最近，作为连接LLM与外部工具和数据源的标准规范，**MCP (Model Context Protocol)**等备受关注。虽然目前它主要用于LLM与工具之间的连接，但随着此类协议的扩展，它有望成为“智能体间”通信中披露能力（Discovery）和委派权限的标准规范。
+**MCP（Model Context Protocol）**是连接 AI 应用和智能体与外部工具、数据源及工作流的开放标准。它本身不是通用的智能体间通信协议。[MCP 概览](https://modelcontextprotocol.io/docs/2026-07-28/getting-started/intro)
+
+### Agent2Agent（A2A）Protocol
+
+[A2A Protocol](https://github.com/a2aproject/A2A/blob/main/docs/specification.md) 让不同框架或提供方构建的独立 AI 智能体能够发现能力、委派任务并协作。其 v1.0 规范已发布。但标准的存在不代表所有智能体都能互操作；实际兼容性取决于实现、支持功能以及身份验证和安全配置。
 
 ### 去中心化智能体网络
 
@@ -119,4 +124,4 @@ CrewAI中的通信主要是围绕**任务委派（Delegation）**和**结果交�
 
 AI智能体间通信协议从诸如FIPA-ACL这样严格的逻辑体系起步，历经Web API时代，如今已发展到基于LLM的灵活的自然语言对话。
 
-展望未来，我们需要一种“下一代标准协议”，它不仅能保持这种灵活性，还能保障作为系统的稳健性、互操作性和效率。那些拥有不同设计理念的智能体们，通过共通的语言和协议被自主编排和协作的未来，已经近在咫尺。
+A2A v1.0 是智能体间通信的开放标准，MCP 则连接 AI 应用与外部工具和数据。不同框架和服务的实现及支持程度仍有差异。接下来的挑战是协调安全实现并扩大不同环境中的实际互操作范围。

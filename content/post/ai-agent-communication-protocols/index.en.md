@@ -2,6 +2,7 @@
 title: "History of Communication Protocols Between AI Agents"
 description: "From FIPA-ACL to modern multi-agent environments (such as AutoGen). Taking a deep dive into the evolution of agent communication and the importance of standardization."
 date: 2026-09-27T13:55:36+09:00
+lastmod: 2026-12-22T00:00:00+09:00
 slug: ai-agent-communication-protocols
 categories:
   - technology
@@ -68,7 +69,7 @@ Along with this, communication protocols between agents are also **returning fro
 
 ### The Interaction Paradigm by AutoGen
 
-**AutoGen**, developed by Microsoft, is a framework where multiple LLM agents solve tasks through conversation. In AutoGen, agents send messages to each other in natural language.
+**AutoGen**, developed at Microsoft Research, is a framework where multiple LLM agents solve tasks through conversation. In AutoGen, agents send messages to each other in natural language. The repository is now archived and no longer maintained by Microsoft; it is community-managed. Microsoft directs new projects to the [Microsoft Agent Framework](https://github.com/microsoft/agent-framework).
 
 ```mermaid
 graph LR
@@ -96,7 +97,7 @@ While natural language-based communication using LLMs is extremely flexible and 
 
 1. **Non-determinism and Interpretation Variability**: Since natural language inherently has ambiguity, there is always a risk that the receiving agent may misunderstand the intent of the message (including hallucinations). This is because there are no strict Performatives like those in FIPA-ACL.
 2. **Context Window Exhaustion**: When communicating in a conversational format, a long conversation history strains the LLM's context window, increasing processing costs (token consumption) and causing the "Lost in the Middle" problem where important information gets buried.
-3. **Lack of Communication Standardization**: Currently, the mechanisms for communication and state management differ for each framework, such as AutoGen, CrewAI, and LangChain, and there is no standard means to link agents built with different frameworks.
+3. **Interoperability challenges**: Communication and state-management mechanisms differ across frameworks. Version 1.0 of the [Agent2Agent (A2A) Protocol](https://github.com/a2aproject/A2A/blob/main/docs/specification.md) has been published as an open standard for communication and interoperability between independent AI agents, but support across frameworks and services is not uniform.
 
 ## 5. Prospects for New Standard Protocols
 
@@ -109,7 +110,11 @@ For example, a format that has a standardized JSON header (sender, intent, refer
 
 ### The Potential of MCP (Model Context Protocol)
 
-Recently, **MCP (Model Context Protocol)** has been gaining attention as a standard for connecting LLMs with external tools and data sources. Currently, the main focus is on the integration of LLMs and tools, but as these protocols expand, they have the potential to become standard specifications for capability disclosure (Discovery) and delegation of authority in "agent-to-agent" communication.
+**MCP (Model Context Protocol)** is an open standard for connecting AI applications and agents to external tools, data sources, and workflows. It is not itself a general-purpose agent-to-agent communication protocol. [MCP overview](https://modelcontextprotocol.io/docs/2026-07-28/getting-started/intro)
+
+### Agent2Agent (A2A) Protocol
+
+The [A2A Protocol](https://github.com/a2aproject/A2A/blob/main/docs/specification.md) is an open standard that enables independent AI agents built with different frameworks or by different providers to discover capabilities, delegate tasks, and collaborate. Version 1.0 is published. Its existence does not mean every agent or service can interoperate: practical compatibility depends on implementations, supported features, and authentication and security configuration.
 
 ### Decentralized Agent Networks
 
@@ -119,4 +124,4 @@ Linked with Web3 and decentralized technologies, protocols (e.g., Fetch.ai's AEA
 
 Communication protocols between AI agents started from a strict logical system like FIPA-ACL, passed through the era of Web APIs, and have now reached flexible natural language-based dialogues by LLMs.
 
-In the future, "next-generation standard protocols" that guarantee robustness, interoperability, and efficiency as a system while maintaining this flexibility are required. The future where agents with different design philosophies are autonomously orchestrated with a common language and protocol is just around the corner.
+A2A v1.0 is published as an open standard for agent-to-agent communication, while MCP connects AI applications to external tools and data. Implementations and support still vary across frameworks and services. The next challenge is to align implementations, including authentication and safe operation, and expand practical interoperability across environments.

@@ -2,6 +2,7 @@
 title: "AI 代理間的通訊協定史"
 description: "從 FIPA-ACL 到現代多代理環境（如 AutoGen 等）。深入探討代理通訊的演進與標準化的重要性。"
 date: 2026-09-27T13:55:36+09:00
+lastmod: 2026-12-22T00:00:00+09:00
 slug: ai-agent-communication-protocols
 categories:
   - technology
@@ -68,7 +69,7 @@ graph TD
 
 ### AutoGen 的對話典範
 
-由微軟開發的 **AutoGen**，是一個讓多個 LLM 代理透過對話來解決任務的框架。在 AutoGen 中，代理們會以自然語言相互傳送訊息。
+由 Microsoft Research 開發的 **AutoGen** 讓多個 LLM 代理透過對話解決任務，並以自然語言互傳訊息。其儲存庫現已封存，Microsoft 不再維護，改由社群管理。新專案可採用 [Microsoft Agent Framework](https://github.com/microsoft/agent-framework)。
 
 ```mermaid
 graph LR
@@ -96,7 +97,7 @@ CrewAI 中的通訊主要由**任務的委派（Delegation）**與**結果的交
 
 1. **非決定性與解讀偏差**：由於自然語言帶有模糊性，接收端代理誤解訊息意圖（包含幻覺，Hallucination）的風險始終存在。這是因為缺乏了如同 FIPA-ACL 中那樣嚴格的 Performative。
 2. **上下文視窗（Context Window）枯竭**：在以對話形式進行通訊時，一旦對話紀錄變長，就會對 LLM 的上下文視窗造成壓力，除了增加處理成本（Token 消耗量），也會發生重要資訊被埋沒（Lost in the Middle）的問題。
-3. **缺乏通訊的標準化**：目前，AutoGen、CrewAI、LangChain 等每個框架的通訊與狀態管理機制各不相同，缺乏讓建構在不同框架上的代理彼此連結的標準手段。
+3. **互通性挑戰**：不同框架的通訊與狀態管理機制各異。[Agent2Agent（A2A）Protocol](https://github.com/a2aproject/A2A/blob/main/docs/specification.md) v1.0 已作為獨立 AI 代理通訊的開放標準發布，但各框架與服務的支援並不一致。
 
 ## 5. 邁向新標準協定的展望
 
@@ -109,7 +110,11 @@ CrewAI 中的通訊主要由**任務的委派（Delegation）**與**結果的交
 
 ### MCP (Model Context Protocol) 的潛力
 
-最近，作為連接 LLM 與外部工具・資料來源的標準規格，**MCP (Model Context Protocol)** 等技術備受矚目。雖然目前主要用於 LLM 與工具的整合，但這類協定若能延伸擴展，未來有可能成為「代理對代理」通訊中能力揭露（Discovery）與權限委派的標準規格。
+**MCP（Model Context Protocol）**是連接 AI 應用程式與代理至外部工具、資料來源及工作流程的開放標準。它本身並非通用代理間通訊協定。[MCP 概覽](https://modelcontextprotocol.io/docs/2026-07-28/getting-started/intro)
+
+### Agent2Agent（A2A）Protocol
+
+[A2A Protocol](https://github.com/a2aproject/A2A/blob/main/docs/specification.md) 讓不同框架或供應商打造的獨立 AI 代理探索能力、委派任務並合作。v1.0 規格已發布。但標準存在不代表所有代理都能互通；實際相容性取決於實作、支援功能，以及驗證與安全設定。
 
 ### 分散式代理網路
 
@@ -119,4 +124,4 @@ CrewAI 中的通訊主要由**任務的委派（Delegation）**與**結果的交
 
 AI 代理間的通訊協定，從如同 FIPA-ACL 般的嚴謹邏輯體系開始，歷經 Web API 時代，如今發展到了由 LLM 驅動的靈活自然語言對話。
 
-展望未來，我們需要的是一個既能維持這份靈活性，又能確保系統的強健性、互通性與效率的「次世代標準協定」。設計理念相異的代理們，能以共通的語言與協定進行自主編排的未來，已經近在眼前。
+A2A v1.0 是代理間通訊的開放標準，MCP 則連接 AI 應用程式與外部工具和資料。各框架與服務的實作及支援程度仍有差異。接下來的挑戰是協調安全實作，並擴大不同環境中的實際互通範圍。

@@ -2,6 +2,7 @@
 title: "Sejarah Protokol Komunikasi Antar Agen AI"
 description: "Dari FIPA-ACL hingga lingkungan multi-agen modern (AutoGen, dll.). Menggali lebih dalam tentang evolusi komunikasi agen dan pentingnya standardisasi."
 date: 2026-09-27T13:55:36+09:00
+lastmod: 2026-12-22T00:00:00+09:00
 slug: ai-agent-communication-protocols
 categories:
   - technology
@@ -68,7 +69,7 @@ Seiring dengan ini, protokol komunikasi antar agen juga **sedang kembali dari "d
 
 ### Paradigma Dialog dengan AutoGen
 
-**AutoGen**, yang dikembangkan oleh Microsoft, adalah sebuah kerangka kerja di mana beberapa agen LLM menyelesaikan tugas melalui dialog. Di AutoGen, agen saling mengirim pesan dalam bahasa alami.
+**AutoGen**, yang dikembangkan di Microsoft Research, memungkinkan beberapa agen LLM menyelesaikan tugas melalui percakapan dan bertukar pesan dalam bahasa alami. Repositorinya kini diarsipkan dan tidak lagi dipelihara Microsoft; proyek dikelola komunitas. Untuk proyek baru, Microsoft mengarahkan pengguna ke [Microsoft Agent Framework](https://github.com/microsoft/agent-framework).
 
 ```mermaid
 graph LR
@@ -96,7 +97,7 @@ Komunikasi berbasis bahasa alami yang menggunakan LLM sangat fleksibel dan mudah
 
 1. **Non-determinisme dan perbedaan interpretasi**: Karena bahasa alami melibatkan ambiguitas, selalu ada risiko bahwa agen penerima salah memahami maksud pesan (termasuk halusinasi). Ini karena tidak ada Performative ketat seperti yang ada pada FIPA-ACL.
 2. **Kehabisan Context Window**: Saat berkomunikasi dalam format dialog, jika riwayat percakapan menjadi panjang, hal itu akan menekan context window LLM, meningkatkan biaya pemrosesan (konsumsi token), dan menyebabkan masalah di mana informasi penting terkubur (Lost in the Middle).
-3. **Kurangnya Standardisasi Komunikasi**: Saat ini, mekanisme komunikasi dan manajemen status berbeda-beda untuk setiap kerangka kerja, seperti AutoGen, CrewAI, dan LangChain, dan tidak ada cara standar untuk menghubungkan agen yang dibangun dengan kerangka kerja yang berbeda.
+3. **Tantangan interoperabilitas**: Mekanisme komunikasi dan pengelolaan status berbeda antar-framework. Versi 1.0 [Agent2Agent (A2A) Protocol](https://github.com/a2aproject/A2A/blob/main/docs/specification.md) telah diterbitkan sebagai standar terbuka komunikasi antaragen AI independen, tetapi dukungan framework dan layanan belum seragam.
 
 ## 5. Prospek Menuju Protokol Standar Baru
 
@@ -109,7 +110,11 @@ Misalnya, format yang memiliki header JSON terstandarisasi (pengirim, niat, ID t
 
 ### Potensi MCP (Model Context Protocol)
 
-Baru-baru ini, **MCP (Model Context Protocol)** dan lainnya menarik perhatian sebagai standar untuk menghubungkan LLM dengan alat eksternal dan sumber data. Saat ini, fokus utamanya adalah kolaborasi antara LLM dan alat, tetapi protokol ini dapat diperluas dan menjadi standar untuk pengungkapan kemampuan (Discovery) dan pendelegasian wewenang dalam komunikasi "agen-ke-agen".
+**MCP (Model Context Protocol)** adalah standar terbuka untuk menghubungkan aplikasi dan agen AI ke alat, sumber data, serta alur kerja eksternal. MCP bukan protokol umum komunikasi ant agen itu sendiri. [Ikhtisar MCP](https://modelcontextprotocol.io/docs/2026-07-28/getting-started/intro)
+
+### Agent2Agent (A2A) Protocol
+
+[A2A Protocol](https://github.com/a2aproject/A2A/blob/main/docs/specification.md) memungkinkan agen AI independen dari framework atau penyedia berbeda menemukan kemampuan, mendelegasikan tugas, dan berkolaborasi. Spesifikasi v1.0 telah diterbitkan. Adanya standar tidak menjamin semua agen kompatibel; kompatibilitas bergantung pada implementasi, fitur yang didukung, serta konfigurasi autentikasi dan keamanan.
 
 ### Jaringan Agen Terdesentralisasi
 
@@ -119,4 +124,4 @@ Protokol untuk agen otonom agar dapat berkomunikasi dengan aman, bernegosiasi, d
 
 Protokol komunikasi antar agen AI dimulai dari sistem logika ketat seperti FIPA-ACL, melewati era Web API, dan saat ini telah mencapai dialog berbasis bahasa alami yang fleksibel oleh LLM.
 
-Di masa depan, sambil mempertahankan fleksibilitas ini, diperlukan "protokol standar generasi berikutnya" untuk menjamin ketahanan, interoperabilitas, dan efisiensi sebagai sebuah sistem. Masa depan di mana agen dengan filosofi desain yang berbeda diorkestrasi secara otonom menggunakan bahasa dan protokol yang sama sudah di depan mata.
+A2A v1.0 adalah standar terbuka komunikasi antagen, sedangkan MCP menghubungkan aplikasi AI ke alat dan data eksternal. Implementasi dan dukungan tetap berbeda antar-framework dan layanan. Tantangan berikutnya adalah menyelaraskan implementasi aman dan memperluas interoperabilitas nyata lintas lingkungan.
