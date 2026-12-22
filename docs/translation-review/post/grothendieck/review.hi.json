@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/grothendieck/index.hi.md": {
+      "source": "post/grothendieck/index.md",
+      "sourceHash": "fb9b9ca1c12365e77a1e1f72f04ff1d18ae3495a4724170fa82af8b87cc79bce",
+      "translationHash": "a3dafb76e92e58bcb8cfb9a75a03b1da471e43ae1cd8ede35d7e08a83934d3da",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Hindi edition against the Japanese source, including front matter, all seven numbered sections, conclusion, timeline and concept diagram. Reworked awkward wording and corrected the prime-ideal definition, the nuclear-space term, and the wording of the 14-problem passage."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Hindi mathematical terms for क्रमविनिमेय वलय, अभाज्य आदर्श, एफाइन स्कीम, संरचना शीफ, एबेलियन श्रेणी, शीफ कोहोमोलॉजी, एटेल कोहोमोलॉजी, टोपोस, मोटिफ, निरपेक्ष गाल्वा समूह and एनाबेलियन ज्यामिति. Retained transliterations where they are recognizable technical terms."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Corrected the formula description so each point p is an अभाज्य आदर्श (prime ideal) of R, and compared the Spec(R) formula structure and the source statements about abelian categories, sheaf cohomology, étale cohomology and the Weil conjectures. This is a translation review, not an independent proof-check of every mathematical claim."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams with the source. Both diagrams and the timeline are present, with their relationships and chronology retained; Hindi labels were corrected where needed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared internal destinations with the Japanese source and localized all five distinct destinations for Hindi: Grothendieck, Abelian categories, Weil, graph theory and Galois. The Hindi edition contains seven link occurrences."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the Hindi edition against the Japanese source. Corrected a mistranslated prime-ideal definition and technical terms, checked both diagrams and the formula, and restored all five distinct internal-link destinations.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "Historical details and mathematical exposition were checked for translation fidelity and against cited institutional/original sources; this is not an exhaustive independent fact-check of every claim in both editions.",
+        "No rendered-browser, accessibility, full-site build, or deployed-page review was performed."
+      ],
+      "sources": [
+        {
+          "title": "IHES, Alexander Grothendieck scientific heritage",
+          "url": "https://expo-patrimoine.ihes.fr/?lang=en&page=3",
+          "note": "Institutional archive biography for his early life, studies, IHES period, Fields Medal, departure and later life."
+        },
+        {
+          "title": "IHES, Alexander Grothendieck, permanent professor 1958–1970",
+          "url": "https://www.ihes.fr/en/professeur/alexander-grothendieck-1/",
+          "note": "Institutional biography for the IHES period, EGA and SGA, and Deligne's role."
+        },
+        {
+          "title": "Grothendieck, Sur quelques points d'algèbre homologique (1957), J-STAGE",
+          "url": "https://www.jstage.jst.go.jp/article/tmj1949/9/2/9_2_119/_article",
+          "note": "Original Tohoku Mathematical Journal paper record; confirms title, author, year and publication details."
+        },
+        {
+          "title": "Grothendieck, Sur quelques points d'algèbre homologique (original paper text)",
+          "url": "https://matematicas.unex.es/~navarro/res/tohoku.pdf",
+          "note": "Original paper introduction describes the common framework connecting sheaf cohomology and derived functors."
+        }
+      ]
+    }
+  }
+}
