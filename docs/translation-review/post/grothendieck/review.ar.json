@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/grothendieck/index.ar.md": {
+      "source": "post/grothendieck/index.md",
+      "sourceHash": "fb9b9ca1c12365e77a1e1f72f04ff1d18ae3495a4724170fa82af8b87cc79bce",
+      "translationHash": "c30ab419e2a200468e7735fd9a19c18fa09c4ff8964db4104d638d818c189389",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Arabic edition against the Japanese source, including front matter, all seven numbered sections, conclusion, timeline and concept diagrams. Corrected the mistranslation of cohomology as symmetry, clarified the prime-ideal definition, fixed the Arabic term for anabelian geometry, and restored the source's graph and Galois links."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Arabic mathematical terms for abelian category, homological algebra, sheaf cohomology, affine scheme, prime ideal, étale cohomology, motives, dessins d'enfants, absolute Galois group, and anabelian geometry. Used transliterations with English terms where that avoids confusing cohomology with symmetry."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the Spec(R) definition against the source: its points are prime ideals of the commutative ring R. Compared the statements about abelian categories, sheaf cohomology, étale cohomology and the Weil conjectures; this is a focused translation review, not an independent proof-check of the mathematical claims."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Checked both Mermaid diagrams against the source and corrected the concept diagram labels for étale cohomology and motives. The timeline and concept graph retain their source relationships."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the five distinct internal destinations against the Japanese source and localized each for Arabic: Grothendieck, Abelian categories, Weil, graph theory, and Galois. The translation contains seven link occurrences across those destinations."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the Arabic edition against the Japanese source. Corrected major terminology errors, checked the scheme formula and both diagrams, and restored all distinct internal-link destinations.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "Historical details and mathematical exposition were checked for translation fidelity and against the cited institutional/original sources; this is not an exhaustive independent fact-check of every claim in both editions.",
+        "No rendered-browser, accessibility, full-site build, or deployed-page review was performed."
+      ],
+      "sources": [
+        {
+          "title": "IHES, Alexander Grothendieck scientific heritage",
+          "url": "https://expo-patrimoine.ihes.fr/?lang=en&page=3",
+          "note": "Institutional archive biography for his early life, studies, IHES period, Fields Medal, departure and later life."
+        },
+        {
+          "title": "IHES, Alexander Grothendieck, permanent professor 1958–1970",
+          "url": "https://www.ihes.fr/en/professeur/alexander-grothendieck-1/",
+          "note": "Institutional biography for the IHES period, EGA and SGA, and Deligne's role."
+        },
+        {
+          "title": "Grothendieck, Sur quelques points d'algèbre homologique (1957), J-STAGE",
+          "url": "https://www.jstage.jst.go.jp/article/tmj1949/9/2/9_2_119/_article",
+          "note": "Original Tohoku Mathematical Journal paper record; confirms title, author, year and publication details."
+        },
+        {
+          "title": "Grothendieck, Sur quelques points d'algèbre homologique (original paper text)",
+          "url": "https://matematicas.unex.es/~navarro/res/tohoku.pdf",
+          "note": "Original paper introduction describes the common framework connecting sheaf cohomology and derived functors."
+        }
+      ]
+    }
+  }
+}
