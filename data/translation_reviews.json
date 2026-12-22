@@ -96027,6 +96027,16 @@
       "reviewKind": "ai",
       "evidence": "docs/translation-review/group-testing-combinatorial-search-dorfman-pooling-disjunct-matrices-information-theory-th.json",
       "evidenceHash": "a2afebf25a0c3cd5b425e42a43851bc71c1708847b23b9ffbd173ef92e872eab"
+    },
+    "post/2つの封筒のパラドックス/index.th.md": {
+      "source": "post/2つの封筒のパラドックス/index.md",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "1cb48c7776629f98c46ebc2aa8161c53b46f198f1600ab2e8e2cc3fad9f8d723",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/two-envelopes-paradox-th.json",
+      "evidenceHash": "6fe72cd994c250be667b4ebc437cc638ca2e07304bfe4bfffaf67c51e25d4153"
     }
   },
   "updatedAt": "2026-12-22"
