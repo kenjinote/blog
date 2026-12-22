@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/graphrag-knowledge-graph-integration/index.ru.md": {
+      "source": "post/graphrag-knowledge-graph-integration/index.md",
+      "sourceHash": "edfae44cc9e6142ebf6e994ec655c26657c0ac85c81c8e820b56eac922f29561",
+      "translationHash": "ce266f1e8095ece035068e634bf1b6bcd3770f871d9675da5118993d06c434bb",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared every section and conclusion in the full Russian edition against the Japanese source. Corrected claims about global vector search, context loss, graph benefits, implementation scope, answer quality, and adoption."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked RAG, vector top-k, граф знаний, узлы/рёбра, разрешение сущностей, резюме сообществ, локальный/глобальный поиск, графовый индекс, схема, гибридный поиск, and database terminology throughout."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The complete article contains no mathematical formulas or derivations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams and labels with the Japanese source; structure and meaning align. There are no executable code examples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked Microsoft Global Search, GraphRAG overview, and Microsoft Research paper links and that each supports the nearby claim."
+        }
+      },
+      "summary": "Completed an AI comparison of the full Russian edition against the Japanese source, including all prose, terminology, diagrams and links. Corrected unsupported guarantees and recorded exact revisions.",
+      "limitations": [
+        "AI review may miss Russian editorial or language-specific issues; native-speaker review has not been performed.",
+        "The deployed page and rendered layout have not been checked."
+      ]
+    }
+  }
+}
