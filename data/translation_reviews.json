@@ -95737,11 +95737,10 @@
       "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
       "sourceHash": "edfae44cc9e6142ebf6e994ec655c26657c0ac85c81c8e820b56eac922f29561",
-      "translationHash": "af61802135b21c07d9683f58f75838c3c0ac0d8bdbabccf559274a807cfda09a",
+      "translationHash": "8be25e9a74fc6448b34d142cd9674e10efb1f05597a00b9c2e2b6d12ecc849c1",
       "reviewKind": "ai",
-      "evidence": "docs/translation-review/post/graphrag-knowledge-graph-integration/progress.json",
-      "evidenceHash": "2d04e3ecea8ec10535860bacc1e84b66342907afd20a6d4403c3b8ba16c48129",
-      "scopeIncomplete": true
+      "evidence": "docs/translation-review/post/graphrag-knowledge-graph-integration/review.en.full.json",
+      "evidenceHash": "334ac4a8add52a66dd6dc9a9eff681e57a48b273a3a90c1093300d29ae216bb9"
     },
     "post/graphrag-knowledge-graph-integration/index.de.md": {
       "source": "post/graphrag-knowledge-graph-integration/index.md",

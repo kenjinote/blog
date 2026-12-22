@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/graphrag-knowledge-graph-integration/index.en.md": {
+      "source": "post/graphrag-knowledge-graph-integration/index.md",
+      "sourceHash": "edfae44cc9e6142ebf6e994ec655c26657c0ac85c81c8e820b56eac922f29561",
+      "translationHash": "8be25e9a74fc6448b34d142cd9674e10efb1f05597a00b9c2e2b6d12ecc849c1",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared every section and conclusion in the complete English edition with the Japanese source. Corrected extraction, entity-resolution, community-summary, and implementation-specific query claims; confirmed earlier changes on global retrieval, chunking, graph benefits, hybrid search, cost, and adoption."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked RAG, vector top-k, knowledge graph, nodes/edges, entity resolution, community summaries, graph index, local/global search, hybrid retrieval, schema, and database terminology throughout."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The complete article contains no mathematical formulas or derivations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams and labels with the Japanese source; structure and meaning align. There are no executable code examples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the Microsoft Global Search, GraphRAG overview, and Microsoft Research paper links and their support for adjacent claims."
+        }
+      },
+      "summary": "Completed an AI comparison of the full English edition against the Japanese source, including all prose, terminology, diagrams and links. The previous record covered selected passages; this record covers the entire current English edition.",
+      "limitations": [
+        "AI review may miss English editorial or technical nuance; native-speaker review has not been performed.",
+        "The deployed page and rendered layout have not been checked."
+      ]
+    }
+  }
+}

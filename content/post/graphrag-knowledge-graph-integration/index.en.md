@@ -101,15 +101,14 @@ This is the core of GraphRAG. An LLM is used to extract entities (nodes) and rel
 The LLM is given a prompt like the following:
 "From the following text, extract all people, organizations, locations, and concepts, identify the relationships between them, and output in the format of (Source Node, Relationship, Target Node, Description)."
 
-Through this process, explicit facts in the text are converted into structured data.
+This process converts information extracted from text into structured data. Extraction can contain errors or omissions, so its quality should be checked for the intended use.
 
 #### 1.3 Graph Construction & Entity Resolution
-The extracted triples are integrated to construct a single giant graph. At this time, "Entity Resolution" becomes extremely important.
-For example, if entities such as "Apple Inc.", "Apple", and "the company" are extracted from different chunks, they must be identified as referring to the same thing and merged as the same node on the graph.
+The extracted triples can be combined into a graph. Entity resolution matters: names such as "Apple Inc.", "Apple", and "the company" may refer to the same entity, but automatic merging is not always correct and may need review.
 
 #### 1.4 Community Detection & Summarization
-Graph theory algorithms (e.g., Leiden algorithm, Louvain method) are applied to the constructed knowledge graph to detect densely connected groups of nodes (communities). These communities represent "topics" or "themes" within the dataset.
-Furthermore, the LLM is used to generate summaries of each community (Community Summary). By performing hierarchical clustering, summaries of different granularities are created, from the global level to the detailed level.
+Algorithms such as Leiden or Louvain can be applied to the graph to detect groups of nodes (communities). These groups may reveal topics or patterns in the data, depending on the graph and settings.
+An LLM can generate community summaries. In Microsoft's implementation, hierarchical organization produces summaries at different levels of detail. These are model-generated outputs and may contain errors.
 
 ```mermaid
 graph TD
@@ -123,22 +122,22 @@ graph TD
 
 ### Phase 2: Query Phase
 
-After the index is built, this is the phase where answers to user questions are generated. GraphRAG uses different search strategies (Local Search / Global Search) depending on the nature of the question.
+After the index is built, answers to user questions are generated. Microsoft's implementation offers different search strategies (Local Search / Global Search); other GraphRAG implementations may differ.
 
 #### 2.1 Local Search
 Suitable for detailed questions regarding specific entities or facts. (e.g., "What was Mr. X's role in the Y incident?")
 
-1. **Entity Identification**: Extracts important entities from the user's question.
-2. **Node Retrieval**: Finds nodes in the knowledge graph related to the extracted entities.
-3. **Context Collection**: Collects edges (relationships) directly connected to the found nodes, related text chunks, and summaries of the communities to which the nodes belong.
-4. **Answer Generation**: Passes the collected information as a prompt to the LLM to generate an answer.
+1. **Entity Identification**: The implementation may identify important entities in the user's question.
+2. **Node Retrieval**: Nodes related to those entities are searched in the graph index.
+3. **Context Collection**: Depending on the implementation, related edges, text chunks, and community summaries are collected.
+4. **Answer Generation**: The collected context may be passed to the LLM to generate an answer. The answer should be checked against its sources.
 
 #### 2.2 Global Search
 Suitable for broad, summarization-type questions spanning the entire dataset. (e.g., "Summarize the main themes and conflict structures in this dataset")
 
-1. **Parallel Processing of Community Summaries**: For the question, previously generated community summaries are passed to the LLM (in parallel, if necessary) to evaluate and filter how useful each summary is for answering the question.
-2. **Intermediate Answer Generation**: For each community summary determined to be useful, an intermediate answer (Intermediate Response) is generated.
-3. **Final Answer Integration**: Integrates all intermediate answers to generate the final comprehensive answer. This is a process similar to the concept of Map-Reduce.
+1. **Process Community Summaries**: In Microsoft GraphRAG Global Search, an LLM evaluates community summaries for relevance; processing can be parallelized.
+2. **Generate Intermediate Answers**: Intermediate answers are produced from relevant summaries.
+3. **Combine Answers**: Intermediate answers are combined into a final answer. The process resembles MapReduce but does not guarantee completeness or correctness.
 
 ---
 
