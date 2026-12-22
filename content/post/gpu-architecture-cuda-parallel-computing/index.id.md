@@ -15,19 +15,18 @@ Teknologi mendasar yang mendukung ilmu komputasi tingkat lanjut modern, kecerdas
 ## Bab 1: Titik Percabangan Filosofi Desain CPU dan GPU
 
 ### 1.1 Mengejar Latensi Rendah vs Mengejar Throughput Tinggi
-CPU (Central Processing Unit), yang merupakan prosesor tujuan umum, dan GPU, yang dikhususkan untuk komputasi paralel, memiliki filosofi desain yang sangat berbeda sejak awal penciptaannya. CPU telah berevolusi dengan tujuan utama "latensi rendah (meminimalkan penundaan)" yaitu "seberapa cepat menyelesaikan satu tugas (utas/thread)". Di sisi lain, GPU mengejar "throughput tinggi (memaksimalkan volume pemrosesan)", yaitu "berapa banyak pemrosesan yang dapat diselesaikan per satuan waktu secara keseluruhan dengan menggabungkan tugas-tugas dalam jumlah besar".
+CPU dan GPU biasanya dirancang dengan keseimbangan yang berbeda antara latensi dan throughput. CPU cenderung memberikan kinerja per-thread yang kuat untuk pekerjaan umum, sedangkan GPU menargetkan throughput tinggi ketika banyak operasi dapat berjalan secara paralel. Ini adalah kecenderungan umum; rancangan sebenarnya bergantung pada arsitektur, produk, dan beban kerja.
 
-CPU harus dengan cepat menangani pemrosesan yang tidak dapat diprediksi, seperti mengendalikan sistem operasi, menjalankan aplikasi dengan kondisi percabangan yang kompleks, dan gangguan acak dari pengguna. Untuk alasan ini, CPU dilengkapi dengan sirkuit prediksi percabangan tingkat lanjut, eksekusi out-of-order (mekanisme yang mengeksekusi instruksi di luar urutan), dan cache memori L1/L2/L3 yang sangat besar untuk menyembunyikan penundaan akses memori sambil memaksimalkan kinerja utas tunggal secara ekstrem.
+CPU dapat menggunakan prediksi percabangan, eksekusi out-of-order, dan cache untuk mengurangi dampak dependensi serta waktu tunggu memori. Ukuran dan penerapan sumber daya ini berbeda antarproduk, dan keberadaannya saja tidak menjamin kinerja single-thread yang lebih tinggi untuk setiap tugas.
 
-Sebaliknya, GPU pada awalnya diciptakan untuk memproses tugas-tugas yang sangat dapat diparalelkan, seperti menerapkan operasi bayangan yang sama ke jutaan piksel pada layar. Alih-alih mengalokasikan area die untuk sirkuit kontrol yang kompleks atau cache raksasa, GPU memilih untuk mengemas unit aritmatika (ALU: Arithmetic Logic Unit) sederhana hingga batas maksimum.
-
+Secara historis, beban kerja grafis, termasuk penerapan operasi shading pada banyak elemen, turut mendorong perkembangan GPU. GPU modern juga memiliki cache dan logika kontrol. Sesuai tujuan desainnya, GPU menyeimbangkan sumber daya tersebut dengan sumber daya untuk eksekusi paralel; GPU tidak hanya terdiri dari unit aritmetika sederhana.
 ### 1.2 Rasio Alokasi Cache, Sirkuit Kontrol, dan ALU pada Area Die
 Bagaimana mengalokasikan area terbatas (anggaran transistor) dari die silikon (chip semikonduktor) sangat menentukan perbedaan arsitektur di antara keduanya.
 
-- **Alokasi Area Die CPU**: Lebih dari setengah die ditempati oleh memori cache berkapasitas besar (SRAM) dan sirkuit kontrol tingkat lanjut (prediksi percabangan, pengambilan instruksi, dekode, penjadwalan, dll.). Proporsi yang ditempati oleh ALU yang melakukan operasi aktual relatif kecil.
-- **Alokasi Area Die GPU**: Memori cache dan sirkuit kontrol dijaga seminimal mungkin yang diperlukan, dan sebagian besar die ditempati oleh ALU (CUDA core) yang jumlahnya mencapai ribuan hingga puluhan ribu.
+- **Alokasi area die CPU**: Luas untuk cache dan logika kontrol berbeda pada tiap CPU. Tidak ada dasar untuk menggeneralisasi bahwa bagian tersebut menempati lebih dari separuh setiap die CPU.
+- **Alokasi area die GPU**: GPU mencurahkan banyak area untuk unit eksekusi paralel di dalam SM, tetapi juga memiliki cache dan logika kontrol. Proporsinya berbeda menurut produk dan generasi; jadi tidak tepat menyatakan bahwa sebagian besar die selalu berupa CUDA core. NVIDIA menjelaskan GPU sebagai gabungan SM, cache L2, dan DRAM berbandwidth tinggi ([GPU Performance Background](https://docs.nvidia.com/deeplearning/performance/dl-performance-gpu-background/)).
 
-GPU tidak menyembunyikan penundaan (latensi) akses memori dengan cache, melainkan menyembunyikannya melalui "context switching". Ketika sekelompok utas menunggu data tiba dari memori, GPU segera mengeksekusi operasi dari kelompok utas lain, sehingga unit operasi tetap beroperasi (tingkat hunian/occupancy tinggi). Inilah implementasi fisik dari "pengejaran throughput tinggi" pada GPU. Karena multithreading tingkat perangkat keras (Hardware Multithreading) dilakukan dengan sangat ringan, diasumsikan ada ribuan hingga puluhan ribu utas paralel.
+GPU tidak menyembunyikan latensi memori dengan menghindari cache. GPU memakai hierarki memori yang mencakup cache dan dapat mengeluarkan instruksi dari warp lain yang siap saat satu warp menunggu. Besarnya latensi yang tersembunyi bergantung pada warp siap yang aktif dan dependensi instruksi; occupancy saja tidak menentukan kinerja. Lihat [NVIDIA CUDA Programming Guide](https://docs.nvidia.com/cuda/cuda-programming-guide/03-advanced/advanced-kernel-programming.html#simt-execution-model).
 
 ## Bab 2: Esensi Model Eksekusi SIMT
 
@@ -37,20 +36,13 @@ Sebagai klasifikasi pemrosesan paralel, ada Taksonomi Flynn (Flynn's taxonomy), 
 Di sisi lain, model eksekusi CUDA yang diusulkan oleh NVIDIA disebut **SIMT (Single Instruction, Multiple Threads)**. Dalam SIMT, beberapa "utas" independen membentuk sebuah grup (disebut "warp", yang akan dibahas nanti) dan berbagi serta mengeksekusi instruksi yang sama. Namun, tidak seperti SIMD, setiap utas dalam SIMT memiliki **status register independen dan penghitung alamat instruksi (pada model pemrograman)**. Hal ini memungkinkan programmer untuk menulis kode seolah-olah setiap utas beroperasi secara independen.
 
 ### 2.2 "Warp" dalam Unit 32 Utas
-Perangkat keras GPU tidak menjadwalkan utas secara individual, melainkan mengelola dan mengeksekusinya dalam satuan yang disebut **"Warp", yaitu pengelompokan 32 utas** (Pada GPU AMD disebut Wavefront, dan terkadang menggunakan satuan 64 utas).
-
-Unit pengambilan dan dekode instruksi di dalam Streaming Multiprocessor (SM) mengambil satu instruksi per warp dan menerbitkan (dispatch) instruksi yang sama ke semua 32 utas dalam warp tersebut. Artinya, 32 utas dalam sebuah warp, secara fisik pada saat yang persis bersamaan, mengeksekusi instruksi yang sama terhadap data berbeda yang mereka miliki. Inilah inti dari SIMT.
+GPU mengatur eksekusi dalam warp yang terdiri atas 32 utas. Penjadwal warp memilih warp yang siap dan mengeluarkan instruksi bersama untuk lane yang aktif. Setiap lane memproses datanya sendiri, sedangkan lebar eksekusi fisik dan tingkat konkurensi bergantung pada arsitektur.
 
 ### 2.3 Penalti Fisik dari Warp Divergence (Ketidaksesuaian Percabangan)
-Meskipun setiap utas dapat bertindak seolah-olah memiliki penghitung program yang independen, secara fisik semua utas dalam sebuah warp harus mengeksekusi instruksi yang sama. Lalu, apa yang terjadi jika ada percabangan kondisional seperti `if-else` di dalam kode, dan kebenaran kondisi percabangan berbeda di antara utas-utas di dalam warp?
 
-Fenomena ini disebut **Warp Divergence (Ketidaksesuaian Percabangan)**.
+Dalam model SIMT CUDA, satu instruksi bersama diterbitkan kepada lane aktif dalam sebuah warp. Jika lane dalam warp mengambil jalur percabangan yang berbeda, instruksi pada setiap jalur yang diperlukan dijalankan dengan lane yang mengikuti jalur tersebut aktif dan lane lainnya tidak aktif. Compiler juga dapat mengubah percabangan bersyarat menjadi instruksi predikatif, sehingga urutan instruksi yang dihasilkan bergantung pada kode dan arsitektur.
 
-Ketika warp divergence terjadi, perangkat keras akan melakukan pemrosesan dalam langkah-langkah berikut:
-1. Pertama, instruksi hanya dieksekusi untuk utas yang kondisi `if`-nya bernilai benar (utas aktif). Pada saat ini, utas yang kondisinya bernilai salah akan "ditutupi (di-mask/dinonaktifkan)", dan hasil operasi tidak akan ditulis.
-2. Selanjutnya, beralih ke jalur kondisi `else` (atau jalur jika kondisinya salah), dan kali ini utas yang sebelumnya ditutupi menjadi aktif, sementara utas yang tadinya benar akan ditutupi, lalu instruksi dieksekusi.
-
-Dengan kata lain, ketika ada beberapa jalur percabangan, perangkat keras terpaksa mengeksekusi jalur-jalur tersebut secara **serial (berurutan) alih-alih paralel**. Sebagai contoh ekstrem, jika 32 utas dalam sebuah warp mengambil 32 jalur percabangan yang berbeda, waktu eksekusi akan melonjak 32 kali lipat. Warp divergence adalah salah satu faktor terbesar yang secara drastis mengurangi throughput komputasi GPU, dan ini adalah anti-pola yang paling harus dihindari dalam desain algoritma. Secara fisik, ini berarti meskipun ALU mengkonsumsi daya, mereka menghasilkan "siklus sia-sia" yang tidak membuahkan hasil perhitungan valid karena mereka ditutupi.
+Divergensi dapat mengurangi pemanfaatan lane atau menambah jumlah instruksi yang dijalankan. Dampaknya bergantung pada panjang jalur, thread yang berpartisipasi, dan instruksi yang dihasilkan; 32 kemungkinan jalur tidak selalu membuat seluruh kernel 32 kali lebih lambat. Ukur dampaknya melalui profiling sebelum melakukan optimasi. Lihat [NVIDIA CUDA Best Practices Guide](https://docs.nvidia.com/cuda/cuda-c-best-practices-guide/#branching-and-divergence).
 
 ## Bab 3: Anatomi Perangkat Keras Streaming Multiprocessor (SM)
 
@@ -59,26 +51,26 @@ GPU dikonfigurasi sebagai kumpulan dari banyak **Streaming Multiprocessor (SM)**
 ### 3.1 Konfigurasi Pipeline Internal SM
 SM selanjutnya dibagi secara internal ke dalam beberapa sub-partisi (biasanya empat), yang masing-masing memiliki penjadwal warp dan unit dispatch independen.
 
-- **Penjadwal Warp (Warp Scheduler)**: Memilih warp yang berada dalam keadaan siap dieksekusi (keadaan di mana register dan memori sudah siap). Penjadwal GPU dapat beralih antar warp dengan zero overhead, dan ini adalah kunci untuk menyembunyikan latensi akses memori.
+- **Penjadwal Warp (Warp Scheduler)**: Memilih warp yang siap dieksekusi lalu menerbitkan instruksi untuknya. Penerbitan instruksi dari warp lain yang siap dapat membantu menyamarkan waktu tunggu, tetapi tidak menjamin bahwa pergantian warp selalu tanpa biaya atau seluruh latensi dapat disamarkan.
 - **Unit Dispatch (Dispatch Unit)**: Menerbitkan instruksi ke warp yang telah dijadwalkan.
 - **CUDA Core (INT32 / FP32 / FP64 ALU)**: Unit yang melakukan operasi bilangan bulat aktual dan operasi floating-point.
 - **Unit Load/Store (LD/ST Unit)**: Bertanggung jawab untuk membaca dari dan menulis ke memori.
 - **Special Function Unit (SFU)**: Perangkat keras khusus yang dengan cepat menghitung fungsi transenden seperti sin, cos, exp, dan nilai kebalikan.
 
-Pipeline instruksi dirancang sangat dalam, memiliki tahapan fetch, decode, scheduling, register read, execution (beberapa siklus), dan write-back. Latensi operasi FMA (Fused Multiply-Add) FP32 biasanya memakan waktu beberapa hingga belasan siklus, tetapi dengan menerbitkan instruksi dari warp yang berbeda setiap siklus, pipeline selalu dipertahankan dalam keadaan penuh.
+Rincian pipeline dan latensi instruksi bergantung pada arsitektur GPU serta jenis instruksi. NVIDIA menerbitkan throughput aritmetika menurut Compute Capability. Mengeluarkan instruksi dari warp lain yang siap dapat membantu menutupi latensi, tetapi tidak menjamin pipeline selalu penuh. Lihat [NVIDIA CUDA Best Practices Guide](https://docs.nvidia.com/cuda/cuda-c-best-practices-guide/#throughput-of-native-arithmetic-instructions).
 
 ### 3.2 File Register Raksasa dan Register Pressure
-SM dilengkapi dengan **file register** yang sangat besar dan tidak bisa dibandingkan dengan CPU (misalnya: SRAM 64KB hingga 256KB per SM). Hal ini ditujukan untuk menampung semua konteks dari ribuan utas yang dieksekusi secara bersamaan pada SM.
+Setiap SM memiliki file register untuk menyimpan nilai lokal utas. Kapasitasnya berbeda menurut arsitektur GPU dan merupakan sumber daya terbatas yang digunakan bersama oleh utas yang menetap di SM. Compiler menentukan penggunaan register per utas, yang memengaruhi jumlah blok dan warp yang dapat menetap secara bersamaan.
 
-Context switch dapat diselesaikan dalam nol siklus karena tidak perlu memindahkan (spill) status register utas ke memori. Namun, saat jumlah register yang digunakan per utas meningkat, jumlah warp yang dapat diluncurkan secara bersamaan di SM (occupancy) akan menurun. Ini disebut **Register Pressure (Tekanan Register)**. Ketika register habis, data akan di-spill ke memori lokal berkecepatan rendah (secara fisik merupakan bagian dari memori global), yang menyebabkan penurunan kinerja yang sangat merugikan.
+Konteks eksekusi warp, termasuk penghitung program dan register, tetap berada di SM selama warp tersebut hidup. Karena itu, perpindahan antarwarp tidak perlu menyimpan lalu memulihkan konteks tersebut ke memori. Penggunaan register yang lebih besar per utas dapat mengurangi jumlah warp yang dapat menetap secara bersamaan. Jika kebutuhan register melampaui alokasi yang tersedia, compiler dapat melakukan spill nilai ke memori lokal; lalu lintas memori tambahan ini dapat memengaruhi kinerja.
 
 ### 3.3 Memori Bersama (Shared Memory) dan Konflik Bank
-Di dalam SM, terdapat memori on-chip super cepat yang secara eksplisit dapat dikendalikan oleh programmer, yaitu **Memori Bersama (Shared Memory)**. Memori ini berbagi area fisik SRAM yang sama dengan cache L1, tetapi berfungsi sebagai cache data eksplisit dan digunakan untuk berbagi data serta sinkronisasi di antara utas-utas dalam sebuah blok.
+Shared memory adalah penyimpanan on-chip yang dikelola programmer untuk bertukar dan menggunakan kembali data di dalam blok utas (dan, pada konfigurasi yang didukung, di dalam kluster). Pada GPU yang mendukungnya, L1 dan shared memory menggunakan sumber daya cache data terpadu; kapasitas yang dapat dialokasikan dan pembagiannya bergantung pada arsitektur serta pengaturan kernel.
 
 Struktur fisik memori bersama dibagi menjadi beberapa modul independen (biasanya 32) yang disebut **Bank Memori (Memory Banks)**. Alamat 32-bit yang berurutan akan di-interleave (dialokasikan) ke bank yang berbeda.
 
-Ketika 32 utas dalam sebuah warp mengakses **bank yang berbeda** secara bersamaan, akses diproses sepenuhnya secara paralel (dalam 1 siklus). Ini disebut bebas konflik bank (bank conflict-free).
-Namun, jika beberapa utas mencoba mengakses **alamat yang berbeda di bank yang sama** pada waktu bersamaan, permintaan tersebut akan diserialisasi, sehingga menimbulkan penalti (penundaan). Ini disebut **Konflik Bank (Bank Conflict)**. Misalnya, konflik bank 2-jalur akan menggandakan waktu akses, dan dalam kasus terburuk, konflik 32-jalur akan menunda waktu hingga 32 kali lipat. Dalam algoritma seperti transpos matriks, konflik bank yang parah terjadi karena akses berjarak (stride access), sehingga optimasi tingkat lanjut yang menghindari konflik dengan menggunakan padding (teknik menyisipkan data dummy untuk menggeser alamat memori) menjadi sangat penting.
+Jika akses warp dipetakan ke bank yang berbeda, akses dapat dilayani tanpa serialisasi akibat konflik bank. Namun, ini tidak berarti seluruh instruksi selesai dalam satu siklus; perilakunya bergantung pada lebar akses, bentuk permintaan, dan generasi GPU.
+Jika beberapa utas mengakses alamat berbeda pada bank yang sama, akses akan diserialisasi dan terjadi konflik bank. Dampaknya bergantung pada permintaan dan pola akses; tingkat konflik bukan pengali tetap untuk seluruh waktu akses. Padding dapat mengurangi konflik pada pola tertentu seperti transpos matriks, tetapi manfaatnya perlu diperiksa berdasarkan pola akses sebenarnya dan hasil profiling.
 
 ## Bab 4: Pipeline Operasi Perkalian-Penjumlahan Tensor Core
 
@@ -87,37 +79,36 @@ Perangkat keras revolusioner yang pertama kali diperkenalkan pada arsitektur Vol
 ### 4.1 Implementasi Perangkat Keras dari Matrix Multiply-Accumulate (MMA)
 Sebagian besar perhitungan dalam deep learning adalah perkalian matriks (GEMM: General Matrix Multiply) antara matriks bobot jaringan saraf dan data masukan. Rumus perhitungannya dinyatakan sebagai $D = A \times B + C$ (di mana $A, B$ adalah matriks masukan, dan $C$ adalah matriks akumulator).
 
-Pada CUDA core konvensional, perkalian matriks ini dihitung satu elemen pada satu waktu menggunakan instruksi FMA (Fused Multiply-Add). Sebaliknya, Tensor Core adalah **sirkuit khusus yang mengeksekusi operasi perkalian-penjumlahan dari matriks kecil (misalnya 4x4 atau 16x16) pada tingkat perangkat keras dalam 1 siklus (atau beberapa siklus)**.
+Tensor Core adalah perangkat keras khusus untuk mempercepat operasi matrix multiply-accumulate (MMA) dengan tipe data dan fragmen matriks yang didukung. Bentuk serta tipe data yang didukung bergantung pada arsitektur dan API. Dimensi tile tidak berarti operasi 4×4 atau 16×16 selesai dalam satu siklus. Lihat [NVIDIA CUDA Programming Guide](https://docs.nvidia.com/cuda/cuda-c-programming-guide/).
 
-Secara fisik, puluhan hingga ratusan multiplier dan pohon penjumlahan raksasa dihubungkan secara langsung dengan kabel, menyelesaikan perkalian-penjumlahan sekaligus tanpa harus menulis ulang hasil antara ke register. Hal ini menghasilkan throughput komputasi (TFLOPS) per area yang jauh lebih tinggi dibandingkan dengan CUDA core biasa.
+Tensor Core menjalankan operasi MMA dengan perangkat keras paralel khusus, tetapi jumlah multiplier dan susunan adder berbeda menurut produk dan generasi. Akumulator MMA direpresentasikan sebagai fragmen register, sehingga tidak tepat menyatakan bahwa hasil antara tidak pernah ditulis ke register. Lihat [NVIDIA PTX ISA](https://docs.nvidia.com/cuda/parallel-thread-execution/).
 
 ### 4.2 Rahasia Presisi Campuran (Mixed-Precision)
-Esensi lain dari Tensor Core adalah dukungannya terhadap operasi **Mixed-Precision (Presisi Campuran)**.
-Dalam deep learning, ada banyak situasi selama proses perhitungan di mana presisi tinggi (FP32/FP64) tidak diperlukan. Tensor Core memiliki pipeline di mana matriks masukan $A$ dan $B$ dibaca dalam presisi rendah (FP16, BF16, atau presisi lebih rendah lagi seperti FP8, INT8, INT4), perkalian internal dilakukan dalam presisi rendah, dan kemudian proses penjumlahan (akumulasi) dilakukan dalam presisi yang lebih tinggi (FP32 atau INT32).
 
-- **FP16 / BF16**: Standar untuk pelatihan. BF16 (Bfloat16) memiliki bagian eksponen 8-bit yang sama dengan FP32, dan jangkauan dinamisnya yang luas membuatnya lebih mudah untuk mencegah hilangnya gradien.
-- **FP8 / INT8 / INT4**: Kunci percepatan untuk Inferensi (Inference). Karena volume transfer data (bandwidth memori) juga berkurang, throughput meningkat secara dramatis.
-
-Pada arsitektur Hopper, "FP8 Tensor Core" diperkenalkan, yang secara dramatis mempercepat perhitungan model Transformer dan secara teoritis mencapai throughput puluhan kali lipat dibandingkan dengan FP32. Dari sisi perangkat lunak (CUDA), Tensor Core dikendalikan secara langsung melalui API `wmma` (Warp-Level Matrix Multiply and Accumulate) atau instruksi PTX `mma.sync`, melakukan pemrosesan kolektif yang sangat kompleks di mana utas dalam sebuah warp berkoordinasi untuk memuat potongan matriks ke dalam register, menghitung, dan menyimpannya.
+Format input, operasi MMA, dan kombinasi akumulator pada Tensor Core bergantung pada generasi GPU serta instruksi/API; dukungannya tidak sama pada semua GPU.
+FP16 dan BF16 umum digunakan untuk pelatihan. BF16 memiliki eksponen 8-bit seperti FP32 dan mantisa yang lebih pendek, sehingga rentang dinamisnya lebih lebar daripada FP16, tetapi tidak menjamin hilangnya masalah vanishing gradient.
+FP8, INT8, dan INT4 tersedia pada generasi serta instruksi tertentu. Presisi lebih rendah dapat mengurangi volume data dan meningkatkan throughput teoretis, tetapi akurasi dan kecepatan nyata bergantung pada kuantisasi/penskalaan, model, dan kernel. Sebagai contoh, Tensor Core Hopper mendukung input FP8 dengan akumulasi FP16 atau FP32 ([NVIDIA Hopper Architecture](https://developer.nvidia.com/blog/nvidia-hopper-architecture-in-depth/)).
 
 ## Bab 5: Hierarki Memori CUDA dan Teknik Optimasi
 
-Sebesar apa pun kemampuan komputasi GPU, kinerjanya tidak akan maksimal jika pasokan data menjadi hambatan (masalah memory wall). Tidaklah berlebihan untuk mengatakan bahwa 90% optimasi dalam pemrograman CUDA adalah "optimasi akses memori".
+Kinerja komputasi yang tinggi juga memerlukan pasokan data yang efisien. Bandwidth atau latensi memori dapat menjadi hambatan pada sebagian beban kerja, tetapi sasaran optimasi bergantung pada beban tersebut. Gunakan profiling untuk menemukan bottleneck ([NVIDIA CUDA Best Practices Guide](https://docs.nvidia.com/cuda/cuda-c-best-practices-guide/index.html#performance-metrics)).
 
 ### 5.1 Akses Coalescing ke Memori Global
-**Memori global**, yang merupakan memori utama GPU (HBM atau GDDR), memiliki bandwidth yang sangat lebar (misalnya beberapa TB/s), tetapi latensinya juga sangat besar, mencapai ratusan siklus.
+Memori global adalah DRAM yang terpasang pada GPU, seperti HBM atau GDDR. Kapasitas, bandwidth, dan latensinya berbeda menurut produk dan kondisi akses; biaya aksesnya dapat lebih tinggi daripada memori on-chip.
 
-Prinsip mutlak untuk memaksimalkan efisiensi akses ke memori global adalah **Coalescing (Penggabungan)**.
-Pengontrol memori GPU mengakses memori dalam transaksi unit 32-byte, 64-byte, atau 128-byte. Saat 32 utas dalam warp mengakses memori, jika alamat memori mereka berada dalam area yang berdampingan (dalam batas 128-byte yang diselaraskan), perangkat keras akan **menggabungkan (coalesce) permintaan ini menjadi satu transaksi memori** untuk diproses.
+Saat beberapa utas mengakses alamat yang berdekatan, coalescing merupakan optimasi penting yang dapat mengurangi transaksi memori. Penerapan dan manfaatnya bergantung pada pola akses dan hasil profiling.
+Koalesensi akses memori global bergantung pada generasi GPU dan pola akses. Panduan NVIDIA saat ini menunjukkan bahwa pada Compute Capability 6.0 atau lebih baru, warp yang membaca 32 nilai 32-bit berurutan dari array selaras menggunakan empat transaksi 32-byte. Ketidakselarasan atau thread yang tidak aktif dapat mengubah jumlahnya; satu transaksi tidak dijamin. Lihat [NVIDIA CUDA Best Practices Guide](https://docs.nvidia.com/cuda/cuda-c-best-practices-guide/index.html#coalesced-access-to-global-memory).
 
-Sebaliknya, jika utas mengakses alamat secara acak, atau melakukan akses berjarak (stride), penggabungan tidak akan terjadi, dan banyak transaksi akan dihasilkan. Hal ini disebut "akses non-coalesced", sebuah bug performa fatal yang dapat mengurangi bandwidth memori efektif menjadi kurang dari sepersepuluh.
+Jika akses warp tidak dapat dikoalesensikan, transaksi memori yang diperlukan bisa bertambah dan bandwidth efektif dapat turun. Dampaknya bergantung pada alignment, pola akses, dan generasi GPU; tidak ada rasio penurunan tetap.
 
 ### 5.2 Contoh Kode C++ CUDA: Optimasi Transpos Matriks dan Memori Bersama
 Berikut adalah contoh kode kernel yang dioptimalkan untuk transpos matriks (Matrix Transpose), yang menghindari akses non-coalesced dan memanfaatkan memori bersama untuk meningkatkan performa secara dramatis.
-
+Ini adalah contoh kernel transpose yang menggunakan shared memory. Contoh ini mengasumsikan `TILE_DIM=32`, `BLOCK_ROWS=8`, dan dimensi blok `(32,8)`; kode peluncuran di sisi host tidak disertakan. Kinerja efektif bergantung pada ukuran matriks dan GPU, jadi ukurlah pada sistem target.
 ```cpp
 // Kernel transpos matriks yang dioptimalkan menggunakan memori bersama
 // Ditetapkan TILE_DIM = 32, BLOCK_ROWS = 8
+constexpr int TILE_DIM = 32;
+constexpr int BLOCK_ROWS = 8;
 __global__ void transposeSharedOptimized(float *odata, const float *idata, int width, int height) {
     // Deklarasi memori bersama. Menambahkan padding '+ 1' untuk menghindari konflik bank
     __shared__ float tile[TILE_DIM][TILE_DIM + 1];
@@ -154,12 +145,12 @@ __global__ void transposeSharedOptimized(float *odata, const float *idata, int w
 ```
 
 Ada 3 poin penting dalam kode ini:
-1. **Coalescing saat membaca**: Membaca dari `idata` dilakukan dalam arah X yang berkelanjutan pada `threadIdx.x`, sehingga di-coalesce secara sempurna.
-2. **Coalescing saat menulis**: Menulis ke `odata` juga dirancang agar berkesinambungan pada arah `threadIdx.x` dengan menukar koordinat blok, sehingga di-coalesce.
-3. **Padding di memori bersama**: Dengan menggeser 1 elemen (`tile[TILE_DIM][TILE_DIM + 1]`), konflik bank yang terjadi saat mengakses kolom secara searah (`tile[threadIdx.x][threadIdx.y + j]`) pada saat penulisan dapat dihilangkan sepenuhnya.
+**Pembacaan input**: Di setiap baris tile, lane `threadIdx.x` yang berdekatan membaca nilai float yang berdekatan. Tile tepi dapat memiliki lane nonaktif; jumlah transaksi juga bergantung pada alignment dan tata letak.
+**Penulisan output**: Pertukaran koordinat blok membuat posisi output berdekatan sepanjang `threadIdx.x`. Lane tepi dapat nonaktif, dan jumlah transaksi sebenarnya bergantung antara lain pada alignment.
+**Padding shared memory**: Stride baris `TILE_DIM+1` menghindari konflik bank pada pola transpose float 32-bit ini. Hal ini khusus untuk bentuk tile dan pemetaan bank tersebut, bukan jaminan bebas konflik untuk pola sembarang.
 
 ### 5.3 Hierarki Cache dan Memori Khusus
-- **Kebijakan Cache L1/L2**: Dalam arsitektur GPU terbaru, programmer dapat mengendalikan perilaku cache sebagai petunjuk menggunakan instruksi PTX (seperti `.ca`, `.cg`, `.cs`). Misalnya, data yang hanya akan diakses sekali dapat mem-bypass cache L2 (streaming access) untuk mencegah polusi cache.
+- **Kebijakan Cache L1/L2**: Operator cache PTX adalah petunjuk yang efeknya bergantung pada instruksi. `.cg` melewati L1 dan melakukan cache pada tingkat global (L2 dan di bawahnya), sedangkan `.cs` menandakan perlakuan streaming atau evict-first. Ini tidak berarti bahwa data yang dipakai sekali selalu melewati L2. Lihat [operator cache PTX ISA NVIDIA](https://docs.nvidia.com/cuda/parallel-thread-execution/#cache-operators).
 - **Memori Tekstur / Memori Konstanta**: Memori tekstur yang dikhususkan untuk pemrosesan gambar memanfaatkan cache khusus untuk akses yang memiliki lokalitas spasial 2D. Memori konstanta memiliki efisiensi yang sangat tinggi untuk akses broadcast di mana semua utas membaca konstanta yang sama.
 
 ## Bab 6: Masa Depan GPU di Era Deep Learning
@@ -167,33 +158,18 @@ Ada 3 poin penting dalam kode ini:
 Bukan hanya peningkatan performa dari satu GPU tunggal, tetapi penskalaan keseluruhan sistem kini menjadi garda terdepan dari ilmu komputasi.
 
 ### 6.1 Interkoneksi Berkecepatan Ultra dengan NVLink dan NVSwitch
-LLM (Large Language Model) yang masif tidak akan muat di dalam memori satu GPU (misalnya 80GB atau 144GB). Untuk melakukan paralelisasi model (tensor parallel atau pipeline parallel), data dalam skala terabyte perlu dipertukarkan antar GPU setiap detiknya.
-Karena bus PCIe (PCI Express) konvensional tidak dapat memenuhi kebutuhan bandwidth ini, NVIDIA mengembangkan interkonek berkecepatan tinggi eksklusif yang disebut **NVLink**. Lebih lanjut, melalui chip sakelar yang disebut **NVSwitch**, dimungkinkan untuk menggabungkan 8 hingga 256 GPU menggunakan sakelar crossbar non-blocking yang utuh, membangun sebuah kluster yang bertindak seolah-olah merupakan satu GPU raksasa.
+Bobot, aktivasi, dan KV cache LLM besar dapat melebihi memori satu GPU, bergantung pada model, presisi, ukuran batch, dan panjang konteks. Paralelisme model, seperti paralelisme tensor atau pipeline, merupakan salah satu cara membagi pekerjaan ke beberapa GPU. Volume komunikasi dan kebutuhan bandwidth bergantung pada strategi serta beban kerja; tidak semua konfigurasi memerlukan lalu lintas antar-GPU hingga terabyte per detik.
+Sistem NVIDIA menggunakan NVLink dan NVSwitch untuk komunikasi antar-GPU. Sistem HGX dengan delapan GPU menyediakan komunikasi non-blocking; NVLink Switch System generasi H100 dijelaskan untuk klaster hingga 256 GPU H100. Ini adalah fabric interkoneksi, bukan satu GPU. [NVIDIA HGX NVLink/NVSwitch](https://developer.nvidia.com/blog/nvidia-nvlink-and-nvidia-nvswitch-supercharge-large-language-model-inference/); [H100-generation NVLink Switch System](https://developer.nvidia.com/blog/upgrading-multi-gpu-interconnectivity-with-the-third-generation-nvidia-nvswitch/).
 
 ### 6.2 Ekosistem Transformer Engine dan FP8
-Untuk mengoptimalkan arsitektur Transformer yang telah menjadi standar de facto tidak hanya dalam pemrosesan bahasa alami tetapi juga pengenalan gambar dan suara, arsitektur Hopper dilengkapi dengan mekanisme kolaborasi perangkat keras dan lunak khusus yang disebut **Transformer Engine**.
-Sistem ini secara dinamis memantau informasi statistik tensor dan secara otomatis mengubah presisi perhitungan antara FP8 dan FP16 lapis demi lapis (Dynamic Scaling), mewujudkan kecepatan perhitungan ekstrem dan penghematan bandwidth memori sambil mencegah degradasi presisi.
+Transformer Engine menyediakan resep penskalaan untuk kuantisasi dan komputasi FP8, serta mendukung beban kerja FP8 yang menggunakan Tensor Core Hopper. Resepnya mencakup metode berdasarkan nilai tensor saat ini dan penskalaan tertunda berdasarkan riwayat nilai absolut maksimum (amax). Format yang didukung serta dampaknya terhadap akurasi dan kecepatan bergantung pada resep, model, dan perangkat keras. Karena itu, akurasi tidak dijamin dan hasilnya perlu dievaluasi pada beban kerja sebenarnya.
 
 ### 6.3 Hukum Penskalaan Kluster GPU dan Prospek Masa Depan
-Seperti yang ditunjukkan oleh "Scaling Laws (Hukum Penskalaan)" OpenAI, semakin banyak parameter model dan volume perhitungan yang ditambahkan, kinerja AI akan terus meningkat. Sejalan dengan ini, GPU telah berevolusi dari sekadar prosesor menjadi kluster puluhan ribu unit yang terhubung oleh serat optik, menjadikan "pusat data itu sendiri sebagai sebuah GPU raksasa (superkomputer)".
-
-Evolusi arsitektur ke depannya kemungkinan akan mengarah ke adopsi fotonik silikon (interkonek optik), CPO (Co-Packaged Optics), dan peningkatan lebih lanjut pada teknologi penumpukan 3D dari SRAM ke HBM. Namun, "memaksimalkan throughput melalui pemrosesan paralel", yang merupakan DNA GPU sejak awal kelahirannya, akan terus membuka jalan bagi garis depan ilmu komputasi.
-
+Hukum penskalaan yang diusulkan OpenAI menjelaskan hubungan empiris antara loss model bahasa, ukuran model, jumlah data, dan komputasi pelatihan. Hukum ini tidak menjamin bahwa penambahan parameter atau komputasi saja akan meningkatkan kemampuan tanpa batas. Kluster GPU menghubungkan banyak GPU terpisah dan mengoordinasikannya dengan perangkat lunak terdistribusi; kluster tidak benar-benar menjadi satu GPU.
+Interkoneksi optik dan optik terkemas bersama masih menjadi bidang riset dan pengembangan, bukan penerapan masa depan yang pasti. HBM dan SRAM pada chip memiliki peran berbeda dalam hierarki memori; HBM bukan jalur penggantian SRAM melalui satu teknologi penumpukan 3D. Desain sebenarnya berbeda menurut generasi produk dan beban kerja.
 
 
 ## [Analisis Tambahan] Analisis Matematis Penjadwalan dan Occupancy pada GPU
-
----
-title: "Arsitektur Paralel Masif Prosesor Komputasi Grafis dan Fisika CUDA: Prinsip Komputasi SIMT, Warp, dan Tensor Core"
-description: "Desain internal prosesor komputasi grafis yang mengejar throughput tinggi secara ekstrem. Esensi dari SM, penjadwalan warp, tensor core, dan optimasi memori bersama."
-slug: "gpu-architecture-cuda-parallel-computing"
-date: "2026-10-03T05:00:00+09:00"
-categories: ["architecture", "technology"]
-tags: ["gpu", "cuda", "parallel-computing", "hardware"]
-image: "eyecatch.jpg"
----
-
-# Arsitektur Paralel Masif Prosesor Komputasi Grafis dan Fisika CUDA: Prinsip Komputasi SIMT, Warp, dan Tensor Core
 
 Teknologi mendasar yang mendukung ilmu komputasi tingkat lanjut modern, kecerdasan buatan, pembelajaran mendalam (deep learning), dan grafik komputer definisi tinggi adalah Prosesor Komputasi Grafis (Graphics Processing Unit). Dalam artikel ini, kita akan menggali lebih dalam aspek fisik dan perangkat keras dari arsitektur prosesor komputasi grafis dan CUDA (Compute Unified Device Architecture), platform komputasi paralel yang berjalan di atasnya. Bukan sekadar tata bahasa pemrograman, tetapi anatomi menyeluruh dari perangkat keras mengenai "mengapa dirancang seperti itu" dan "bagaimana ia mencapai throughput komputasi yang ekstrem" dari perspektif Streaming Multiprocessor (SM), model eksekusi SIMT, penjadwalan warp, tensor core, dan hierarki memori.
 
@@ -209,10 +185,10 @@ Sebaliknya, prosesor komputasi grafis pada awalnya diciptakan untuk memproses tu
 ### 1.2 Rasio Alokasi Cache, Sirkuit Kontrol, dan ALU pada Area Die
 Bagaimana mengalokasikan area terbatas (anggaran transistor) dari die silikon (chip semikonduktor) sangat menentukan perbedaan arsitektur di antara keduanya.
 
-- **Alokasi Area Die Prosesor Komputasi Tujuan Umum**: Lebih dari setengah die ditempati oleh memori cache berkapasitas besar (SRAM) dan sirkuit kontrol tingkat lanjut (prediksi percabangan, pengambilan instruksi, dekode, penjadwalan, dll.). Proporsi yang ditempati oleh ALU yang melakukan operasi aktual relatif kecil.
-- **Alokasi Area Die Prosesor Komputasi Grafis**: Memori cache dan sirkuit kontrol dijaga seminimal mungkin yang diperlukan, dan sebagian besar die ditempati oleh ALU (CUDA core) yang jumlahnya mencapai ribuan hingga puluhan ribu.
+- **Alokasi area die CPU**: Luas untuk cache dan logika kontrol berbeda pada tiap CPU. Tidak ada dasar untuk menggeneralisasi bahwa bagian tersebut menempati lebih dari separuh setiap die CPU.
+- **Alokasi area die GPU**: GPU mencurahkan banyak area untuk unit eksekusi paralel di dalam SM, tetapi juga memiliki cache dan logika kontrol. Proporsinya berbeda menurut produk dan generasi; jadi tidak tepat menyatakan bahwa sebagian besar die selalu berupa CUDA core. NVIDIA menjelaskan GPU sebagai gabungan SM, cache L2, dan DRAM berbandwidth tinggi ([GPU Performance Background](https://docs.nvidia.com/deeplearning/performance/dl-performance-gpu-background/)).
 
-Prosesor komputasi grafis tidak menyembunyikan penundaan (latensi) akses memori dengan cache, melainkan menyembunyikannya melalui "context switching". Ketika sekelompok utas menunggu data tiba dari memori, perangkat ini segera mengeksekusi operasi dari kelompok utas lain, sehingga unit operasi tetap beroperasi (tingkat hunian/occupancy tinggi). Inilah implementasi fisik dari "pengejaran throughput tinggi" pada prosesor komputasi grafis. Karena multithreading tingkat perangkat keras (Hardware Multithreading) dilakukan dengan sangat ringan, diasumsikan ada ribuan hingga puluhan ribu utas paralel.
+GPU tidak menyembunyikan latensi memori dengan menghindari cache. GPU memakai hierarki memori yang mencakup cache dan dapat mengeluarkan instruksi dari warp lain yang siap saat satu warp menunggu. Besarnya latensi yang tersembunyi bergantung pada warp siap yang aktif dan dependensi instruksi; occupancy saja tidak menentukan kinerja. Lihat [NVIDIA CUDA Programming Guide](https://docs.nvidia.com/cuda/cuda-programming-guide/03-advanced/advanced-kernel-programming.html#simt-execution-model).
 
 ## Suplemen Tambahan Bab 2: Esensi Model Eksekusi SIMT
 
@@ -222,20 +198,13 @@ Sebagai klasifikasi pemrosesan paralel, ada Taksonomi Flynn (Flynn's taxonomy), 
 Di sisi lain, model eksekusi CUDA yang diusulkan oleh NVIDIA disebut **SIMT (Single Instruction, Multiple Threads)**. Dalam SIMT, beberapa "utas" independen membentuk sebuah grup (disebut "warp", yang akan dibahas nanti) dan berbagi serta mengeksekusi instruksi yang sama. Namun, tidak seperti SIMD, setiap utas dalam SIMT memiliki **status register independen dan penghitung alamat instruksi (pada model pemrograman)**. Hal ini memungkinkan programmer untuk menulis kode seolah-olah setiap utas beroperasi secara independen.
 
 ### 2.2 "Warp" dalam Unit 32 Utas
-Perangkat keras prosesor komputasi grafis tidak menjadwalkan utas secara individual, melainkan mengelola dan mengeksekusinya dalam satuan yang disebut **"Warp", yaitu pengelompokan 32 utas** (Pada prosesor komputasi grafis AMD disebut Wavefront, dan terkadang menggunakan satuan 64 utas).
-
-Unit pengambilan dan dekode instruksi di dalam Streaming Multiprocessor (SM) mengambil satu instruksi per warp dan menerbitkan (dispatch) instruksi yang sama ke semua 32 utas dalam warp tersebut. Artinya, 32 utas dalam sebuah warp, secara fisik pada saat yang persis bersamaan, mengeksekusi instruksi yang sama terhadap data berbeda yang mereka miliki. Inilah inti dari SIMT.
+GPU mengatur eksekusi dalam warp yang terdiri atas 32 utas. Penjadwal warp memilih warp yang siap dan mengeluarkan instruksi bersama untuk lane yang aktif. Setiap lane memproses datanya sendiri, sedangkan lebar eksekusi fisik dan tingkat konkurensi bergantung pada arsitektur.
 
 ### 2.3 Penalti Fisik dari Warp Divergence (Ketidaksesuaian Percabangan)
-Meskipun setiap utas dapat bertindak seolah-olah memiliki penghitung program yang independen, secara fisik semua utas dalam sebuah warp harus mengeksekusi instruksi yang sama. Lalu, apa yang terjadi jika ada percabangan kondisional seperti `if-else` di dalam kode, dan kebenaran kondisi percabangan berbeda di antara utas-utas di dalam warp?
 
-Fenomena ini disebut **Warp Divergence (Ketidaksesuaian Percabangan)**.
+Dalam model SIMT CUDA, satu instruksi bersama diterbitkan kepada lane aktif dalam sebuah warp. Jika lane dalam warp mengambil jalur percabangan yang berbeda, instruksi pada setiap jalur yang diperlukan dijalankan dengan lane yang mengikuti jalur tersebut aktif dan lane lainnya tidak aktif. Compiler juga dapat mengubah percabangan bersyarat menjadi instruksi predikatif, sehingga urutan instruksi yang dihasilkan bergantung pada kode dan arsitektur.
 
-Ketika warp divergence terjadi, perangkat keras akan melakukan pemrosesan dalam langkah-langkah berikut:
-1. Pertama, instruksi hanya dieksekusi untuk utas yang kondisi `if`-nya bernilai benar (utas aktif). Pada saat ini, utas yang kondisinya bernilai salah akan "ditutupi (di-mask/dinonaktifkan)", dan hasil operasi tidak akan ditulis.
-2. Selanjutnya, beralih ke jalur kondisi `else` (atau jalur jika kondisinya salah), dan kali ini utas yang sebelumnya ditutupi menjadi aktif, sementara utas yang tadinya benar akan ditutupi, lalu instruksi dieksekusi.
-
-Dengan kata lain, ketika ada beberapa jalur percabangan, perangkat keras terpaksa mengeksekusi jalur-jalur tersebut secara **serial (berurutan) alih-alih paralel**. Sebagai contoh ekstrem, jika 32 utas dalam sebuah warp mengambil 32 jalur percabangan yang berbeda, waktu eksekusi akan melonjak 32 kali lipat. Warp divergence adalah salah satu faktor terbesar yang secara drastis mengurangi throughput komputasi prosesor komputasi grafis, dan ini adalah anti-pola yang paling harus dihindari dalam desain algoritma. Secara fisik, ini berarti meskipun ALU mengkonsumsi daya, mereka menghasilkan "siklus sia-sia" yang tidak membuahkan hasil perhitungan valid karena mereka ditutupi.
+Divergensi dapat mengurangi pemanfaatan lane atau menambah jumlah instruksi yang dijalankan. Dampaknya bergantung pada panjang jalur, thread yang berpartisipasi, dan instruksi yang dihasilkan; 32 kemungkinan jalur tidak selalu membuat seluruh kernel 32 kali lebih lambat. Ukur dampaknya melalui profiling sebelum melakukan optimasi. Lihat [NVIDIA CUDA Best Practices Guide](https://docs.nvidia.com/cuda/cuda-c-best-practices-guide/#branching-and-divergence).
 
 ## Suplemen Tambahan Bab 3: Anatomi Perangkat Keras Streaming Multiprocessor (SM)
 
@@ -244,26 +213,26 @@ Prosesor komputasi grafis dikonfigurasi sebagai kumpulan dari banyak **Streaming
 ### 3.1 Konfigurasi Pipeline Internal SM
 SM selanjutnya dibagi secara internal ke dalam beberapa sub-partisi (biasanya empat), yang masing-masing memiliki penjadwal warp dan unit dispatch independen.
 
-- **Penjadwal Warp (Warp Scheduler)**: Memilih warp yang berada dalam keadaan siap dieksekusi (keadaan di mana register dan memori sudah siap). Penjadwal prosesor komputasi grafis dapat beralih antar warp dengan zero overhead, dan ini adalah kunci untuk menyembunyikan latensi akses memori.
+- **Penjadwal Warp (Warp Scheduler)**: Memilih warp yang siap dieksekusi lalu menerbitkan instruksi untuknya. Penerbitan instruksi dari warp lain yang siap dapat membantu menyamarkan waktu tunggu, tetapi tidak menjamin bahwa pergantian warp selalu tanpa biaya atau seluruh latensi dapat disamarkan.
 - **Unit Dispatch (Dispatch Unit)**: Menerbitkan instruksi ke warp yang telah dijadwalkan.
 - **CUDA Core (INT32 / FP32 / FP64 ALU)**: Unit yang melakukan operasi bilangan bulat aktual dan operasi floating-point.
 - **Unit Load/Store (LD/ST Unit)**: Bertanggung jawab untuk membaca dari dan menulis ke memori.
 - **Special Function Unit (SFU)**: Perangkat keras khusus yang dengan cepat menghitung fungsi transenden seperti sin, cos, exp, dan nilai kebalikan.
 
-Pipeline instruksi dirancang sangat dalam, memiliki tahapan fetch, decode, scheduling, register read, execution (beberapa siklus), dan write-back. Latensi operasi FMA (Fused Multiply-Add) FP32 biasanya memakan waktu beberapa hingga belasan siklus, tetapi dengan menerbitkan instruksi dari warp yang berbeda setiap siklus, pipeline selalu dipertahankan dalam keadaan penuh.
+Rincian pipeline dan latensi instruksi bergantung pada arsitektur GPU serta jenis instruksi. NVIDIA menerbitkan throughput aritmetika menurut Compute Capability. Mengeluarkan instruksi dari warp lain yang siap dapat membantu menutupi latensi, tetapi tidak menjamin pipeline selalu penuh. Lihat [NVIDIA CUDA Best Practices Guide](https://docs.nvidia.com/cuda/cuda-c-best-practices-guide/#throughput-of-native-arithmetic-instructions).
 
 ### 3.2 File Register Raksasa dan Register Pressure
-SM dilengkapi dengan **file register** yang sangat besar dan tidak bisa dibandingkan dengan prosesor komputasi tujuan umum (misalnya: SRAM 64KB hingga 256KB per SM). Hal ini ditujukan untuk menampung semua konteks dari ribuan utas yang dieksekusi secara bersamaan pada SM.
+Setiap SM memiliki file register untuk menyimpan nilai lokal utas. Kapasitasnya berbeda menurut arsitektur GPU dan merupakan sumber daya terbatas yang digunakan bersama oleh utas yang menetap di SM. Compiler menentukan penggunaan register per utas, yang memengaruhi jumlah blok dan warp yang dapat menetap secara bersamaan.
 
-Context switch dapat diselesaikan dalam nol siklus karena tidak perlu memindahkan (spill) status register utas ke memori. Namun, saat jumlah register yang digunakan per utas meningkat, jumlah warp yang dapat diluncurkan secara bersamaan di SM (occupancy) akan menurun. Ini disebut **Register Pressure (Tekanan Register)**. Ketika register habis, data akan di-spill ke memori lokal berkecepatan rendah (secara fisik merupakan bagian dari memori global), yang menyebabkan penurunan kinerja yang sangat merugikan.
+Konteks eksekusi warp, termasuk penghitung program dan register, tetap berada di SM selama warp tersebut hidup. Karena itu, perpindahan antarwarp tidak perlu menyimpan lalu memulihkan konteks tersebut ke memori. Penggunaan register yang lebih besar per utas dapat mengurangi jumlah warp yang dapat menetap secara bersamaan. Jika kebutuhan register melampaui alokasi yang tersedia, compiler dapat melakukan spill nilai ke memori lokal; lalu lintas memori tambahan ini dapat memengaruhi kinerja.
 
 ### 3.3 Memori Bersama (Shared Memory) dan Konflik Bank
-Di dalam SM, terdapat memori on-chip super cepat yang secara eksplisit dapat dikendalikan oleh programmer, yaitu **Memori Bersama (Shared Memory)**. Memori ini berbagi area fisik SRAM yang sama dengan cache L1, tetapi berfungsi sebagai cache data eksplisit dan digunakan untuk berbagi data serta sinkronisasi di antara utas-utas dalam sebuah blok.
+Shared memory adalah penyimpanan on-chip yang dikelola programmer untuk bertukar dan menggunakan kembali data di dalam blok utas (dan, pada konfigurasi yang didukung, di dalam kluster). Pada GPU yang mendukungnya, L1 dan shared memory menggunakan sumber daya cache data terpadu; kapasitas yang dapat dialokasikan dan pembagiannya bergantung pada arsitektur serta pengaturan kernel.
 
 Struktur fisik memori bersama dibagi menjadi beberapa modul independen (biasanya 32) yang disebut **Bank Memori (Memory Banks)**. Alamat 32-bit yang berurutan akan di-interleave (dialokasikan) ke bank yang berbeda.
 
-Ketika 32 utas dalam sebuah warp mengakses **bank yang berbeda** secara bersamaan, akses diproses sepenuhnya secara paralel (dalam 1 siklus). Ini disebut bebas konflik bank (bank conflict-free).
-Namun, jika beberapa utas mencoba mengakses **alamat yang berbeda di bank yang sama** pada waktu bersamaan, permintaan tersebut akan diserialisasi, sehingga menimbulkan penalti (penundaan). Ini disebut **Konflik Bank (Bank Conflict)**. Misalnya, konflik bank 2-jalur akan menggandakan waktu akses, dan dalam kasus terburuk, konflik 32-jalur akan menunda waktu hingga 32 kali lipat. Dalam algoritma seperti transpos matriks, konflik bank yang parah terjadi karena akses berjarak (stride access), sehingga optimasi tingkat lanjut yang menghindari konflik dengan menggunakan padding (teknik menyisipkan data dummy untuk menggeser alamat memori) menjadi sangat penting.
+Jika akses warp dipetakan ke bank yang berbeda, akses dapat dilayani tanpa serialisasi akibat konflik bank. Namun, ini tidak berarti seluruh instruksi selesai dalam satu siklus; perilakunya bergantung pada lebar akses, bentuk permintaan, dan generasi GPU.
+Jika beberapa utas mengakses alamat berbeda pada bank yang sama, akses akan diserialisasi dan terjadi konflik bank. Dampaknya bergantung pada permintaan dan pola akses; tingkat konflik bukan pengali tetap untuk seluruh waktu akses. Padding dapat mengurangi konflik pada pola tertentu seperti transpos matriks, tetapi manfaatnya perlu diperiksa berdasarkan pola akses sebenarnya dan hasil profiling.
 
 ## Suplemen Tambahan Bab 4: Pipeline Operasi Perkalian-Penjumlahan Tensor Core
 
@@ -272,37 +241,36 @@ Perangkat keras revolusioner yang pertama kali diperkenalkan pada arsitektur Vol
 ### 4.1 Implementasi Perangkat Keras dari Matrix Multiply-Accumulate (MMA)
 Sebagian besar perhitungan dalam deep learning adalah perkalian matriks (GEMM: General Matrix Multiply) antara matriks bobot jaringan saraf dan data masukan. Rumus perhitungannya dinyatakan sebagai $D = A \times B + C$ (di mana $A, B$ adalah matriks masukan, dan $C$ adalah matriks akumulator).
 
-Pada CUDA core konvensional, perkalian matriks ini dihitung satu elemen pada satu waktu menggunakan instruksi FMA (Fused Multiply-Add). Sebaliknya, Tensor Core adalah **sirkuit khusus yang mengeksekusi operasi perkalian-penjumlahan dari matriks kecil (misalnya 4x4 atau 16x16) pada tingkat perangkat keras dalam 1 siklus (atau beberapa siklus)**.
+Tensor Core adalah perangkat keras khusus untuk mempercepat operasi matrix multiply-accumulate (MMA) dengan tipe data dan fragmen matriks yang didukung. Bentuk serta tipe data yang didukung bergantung pada arsitektur dan API. Dimensi tile tidak berarti operasi 4×4 atau 16×16 selesai dalam satu siklus. Lihat [NVIDIA CUDA Programming Guide](https://docs.nvidia.com/cuda/cuda-c-programming-guide/).
 
-Secara fisik, puluhan hingga ratusan multiplier dan pohon penjumlahan raksasa dihubungkan secara langsung dengan kabel, menyelesaikan perkalian-penjumlahan sekaligus tanpa harus menulis ulang hasil antara ke register. Hal ini menghasilkan throughput komputasi (TFLOPS) per area yang jauh lebih tinggi dibandingkan dengan CUDA core biasa.
+Tensor Core menjalankan operasi MMA dengan perangkat keras paralel khusus, tetapi jumlah multiplier dan susunan adder berbeda menurut produk dan generasi. Akumulator MMA direpresentasikan sebagai fragmen register, sehingga tidak tepat menyatakan bahwa hasil antara tidak pernah ditulis ke register. Lihat [NVIDIA PTX ISA](https://docs.nvidia.com/cuda/parallel-thread-execution/).
 
 ### 4.2 Rahasia Presisi Campuran (Mixed-Precision)
-Esensi lain dari Tensor Core adalah dukungannya terhadap operasi **Mixed-Precision (Presisi Campuran)**.
-Dalam deep learning, ada banyak situasi selama proses perhitungan di mana presisi tinggi (FP32/FP64) tidak diperlukan. Tensor Core memiliki pipeline di mana matriks masukan $A$ dan $B$ dibaca dalam presisi rendah (FP16, BF16, atau presisi lebih rendah lagi seperti FP8, INT8, INT4), perkalian internal dilakukan dalam presisi rendah, dan kemudian proses penjumlahan (akumulasi) dilakukan dalam presisi yang lebih tinggi (FP32 atau INT32).
 
-- **FP16 / BF16**: Standar untuk pelatihan. BF16 (Bfloat16) memiliki bagian eksponen 8-bit yang sama dengan FP32, dan jangkauan dinamisnya yang luas membuatnya lebih mudah untuk mencegah hilangnya gradien.
-- **FP8 / INT8 / INT4**: Kunci percepatan untuk Inferensi (Inference). Karena volume transfer data (bandwidth memori) juga berkurang, throughput meningkat secara dramatis.
-
-Pada arsitektur Hopper, "FP8 Tensor Core" diperkenalkan, yang secara dramatis mempercepat perhitungan model Transformer dan secara teoritis mencapai throughput puluhan kali lipat dibandingkan dengan FP32. Dari sisi perangkat lunak (CUDA), Tensor Core dikendalikan secara langsung melalui API `wmma` (Warp-Level Matrix Multiply and Accumulate) atau instruksi PTX `mma.sync`, melakukan pemrosesan kolektif yang sangat kompleks di mana utas dalam sebuah warp berkoordinasi untuk memuat potongan matriks ke dalam register, menghitung, dan menyimpannya.
+Format input, operasi MMA, dan kombinasi akumulator pada Tensor Core bergantung pada generasi GPU serta instruksi/API; dukungannya tidak sama pada semua GPU.
+FP16 dan BF16 umum digunakan untuk pelatihan. BF16 memiliki eksponen 8-bit seperti FP32 dan mantisa yang lebih pendek, sehingga rentang dinamisnya lebih lebar daripada FP16, tetapi tidak menjamin hilangnya masalah vanishing gradient.
+FP8, INT8, dan INT4 tersedia pada generasi serta instruksi tertentu. Presisi lebih rendah dapat mengurangi volume data dan meningkatkan throughput teoretis, tetapi akurasi dan kecepatan nyata bergantung pada kuantisasi/penskalaan, model, dan kernel. Sebagai contoh, Tensor Core Hopper mendukung input FP8 dengan akumulasi FP16 atau FP32 ([NVIDIA Hopper Architecture](https://developer.nvidia.com/blog/nvidia-hopper-architecture-in-depth/)).
 
 ## Suplemen Tambahan Bab 5: Hierarki Memori CUDA dan Teknik Optimasi
 
-Sebesar apa pun kemampuan komputasi prosesor komputasi grafis, kinerjanya tidak akan maksimal jika pasokan data menjadi hambatan (masalah memory wall). Tidaklah berlebihan untuk mengatakan bahwa 90% optimasi dalam pemrograman CUDA adalah "optimasi akses memori".
+Kinerja komputasi yang tinggi juga memerlukan pasokan data yang efisien. Bandwidth atau latensi memori dapat menjadi hambatan pada sebagian beban kerja, tetapi sasaran optimasi bergantung pada beban tersebut. Gunakan profiling untuk menemukan bottleneck ([NVIDIA CUDA Best Practices Guide](https://docs.nvidia.com/cuda/cuda-c-best-practices-guide/index.html#performance-metrics)).
 
 ### 5.1 Akses Coalescing ke Memori Global
-**Memori global**, yang merupakan memori utama prosesor komputasi grafis (HBM atau GDDR), memiliki bandwidth yang sangat lebar (misalnya beberapa TB/s), tetapi latensinya juga sangat besar, mencapai ratusan siklus.
+Memori global adalah DRAM yang terpasang pada GPU, seperti HBM atau GDDR. Kapasitas, bandwidth, dan latensinya berbeda menurut produk dan kondisi akses; biaya aksesnya dapat lebih tinggi daripada memori on-chip.
 
-Prinsip mutlak untuk memaksimalkan efisiensi akses ke memori global adalah **Coalescing (Penggabungan)**.
-Pengontrol memori prosesor komputasi grafis mengakses memori dalam transaksi unit 32-byte, 64-byte, atau 128-byte. Saat 32 utas dalam warp mengakses memori, jika alamat memori mereka berada dalam area yang berdampingan (dalam batas 128-byte yang diselaraskan), perangkat keras akan **menggabungkan (coalesce) permintaan ini menjadi satu transaksi memori** untuk diproses.
+Saat beberapa utas mengakses alamat yang berdekatan, coalescing merupakan optimasi penting yang dapat mengurangi transaksi memori. Penerapan dan manfaatnya bergantung pada pola akses dan hasil profiling.
+Koalesensi akses memori global bergantung pada generasi GPU dan pola akses. Panduan NVIDIA saat ini menunjukkan bahwa pada Compute Capability 6.0 atau lebih baru, warp yang membaca 32 nilai 32-bit berurutan dari array selaras menggunakan empat transaksi 32-byte. Ketidakselarasan atau thread yang tidak aktif dapat mengubah jumlahnya; satu transaksi tidak dijamin. Lihat [NVIDIA CUDA Best Practices Guide](https://docs.nvidia.com/cuda/cuda-c-best-practices-guide/index.html#coalesced-access-to-global-memory).
 
-Sebaliknya, jika utas mengakses alamat secara acak, atau melakukan akses berjarak (stride), penggabungan tidak akan terjadi, dan banyak transaksi akan dihasilkan. Hal ini disebut "akses non-coalesced", sebuah bug performa fatal yang dapat mengurangi bandwidth memori efektif menjadi kurang dari sepersepuluh.
+Jika akses warp tidak dapat dikoalesensikan, transaksi memori yang diperlukan bisa bertambah dan bandwidth efektif dapat turun. Dampaknya bergantung pada alignment, pola akses, dan generasi GPU; tidak ada rasio penurunan tetap.
 
 ### 5.2 Contoh Kode C++ CUDA: Optimasi Transpos Matriks dan Memori Bersama
 Berikut adalah contoh kode kernel yang dioptimalkan untuk transpos matriks (Matrix Transpose), yang menghindari akses non-coalesced dan memanfaatkan memori bersama untuk meningkatkan performa secara dramatis.
-
+Ini adalah contoh kernel transpose yang menggunakan shared memory. Contoh ini mengasumsikan `TILE_DIM=32`, `BLOCK_ROWS=8`, dan dimensi blok `(32,8)`; kode peluncuran di sisi host tidak disertakan. Kinerja efektif bergantung pada ukuran matriks dan GPU, jadi ukurlah pada sistem target.
 ```cpp
 // Kernel transpos matriks yang dioptimalkan menggunakan memori bersama
 // Ditetapkan TILE_DIM = 32, BLOCK_ROWS = 8
+constexpr int TILE_DIM = 32;
+constexpr int BLOCK_ROWS = 8;
 __global__ void transposeSharedOptimized(float *odata, const float *idata, int width, int height) {
     // Deklarasi memori bersama. Menambahkan padding '+ 1' untuk menghindari konflik bank
     __shared__ float tile[TILE_DIM][TILE_DIM + 1];
@@ -339,12 +307,12 @@ __global__ void transposeSharedOptimized(float *odata, const float *idata, int w
 ```
 
 Ada 3 poin penting dalam kode ini:
-1. **Coalescing saat membaca**: Membaca dari `idata` dilakukan dalam arah X yang berkelanjutan pada `threadIdx.x`, sehingga di-coalesce secara sempurna.
-2. **Coalescing saat menulis**: Menulis ke `odata` juga dirancang agar berkesinambungan pada arah `threadIdx.x` dengan menukar koordinat blok, sehingga di-coalesce.
-3. **Padding di memori bersama**: Dengan menggeser 1 elemen (`tile[TILE_DIM][TILE_DIM + 1]`), konflik bank yang terjadi saat mengakses kolom secara searah (`tile[threadIdx.x][threadIdx.y + j]`) pada saat penulisan dapat dihilangkan sepenuhnya.
+**Pembacaan input**: Di setiap baris tile, lane `threadIdx.x` yang berdekatan membaca nilai float yang berdekatan. Tile tepi dapat memiliki lane nonaktif; jumlah transaksi juga bergantung pada alignment dan tata letak.
+**Penulisan output**: Pertukaran koordinat blok membuat posisi output berdekatan sepanjang `threadIdx.x`. Lane tepi dapat nonaktif, dan jumlah transaksi sebenarnya bergantung antara lain pada alignment.
+**Padding shared memory**: Stride baris `TILE_DIM+1` menghindari konflik bank pada pola transpose float 32-bit ini. Hal ini khusus untuk bentuk tile dan pemetaan bank tersebut, bukan jaminan bebas konflik untuk pola sembarang.
 
 ### 5.3 Hierarki Cache dan Memori Khusus
-- **Kebijakan Cache L1/L2**: Dalam arsitektur prosesor komputasi grafis terbaru, programmer dapat mengendalikan perilaku cache sebagai petunjuk menggunakan instruksi PTX (seperti `.ca`, `.cg`, `.cs`). Misalnya, data yang hanya akan diakses sekali dapat mem-bypass cache L2 (streaming access) untuk mencegah polusi cache.
+- **Kebijakan Cache L1/L2**: Operator cache PTX adalah petunjuk yang efeknya bergantung pada instruksi. `.cg` melewati L1 dan melakukan cache pada tingkat global (L2 dan di bawahnya), sedangkan `.cs` menandakan perlakuan streaming atau evict-first. Ini tidak berarti bahwa data yang dipakai sekali selalu melewati L2. Lihat [operator cache PTX ISA NVIDIA](https://docs.nvidia.com/cuda/parallel-thread-execution/#cache-operators).
 - **Memori Tekstur / Memori Konstanta**: Memori tekstur yang dikhususkan untuk pemrosesan gambar memanfaatkan cache khusus untuk akses yang memiliki lokalitas spasial 2D. Memori konstanta memiliki efisiensi yang sangat tinggi untuk akses broadcast di mana semua utas membaca konstanta yang sama.
 
 ## Suplemen Tambahan Bab 6: Masa Depan Prosesor Komputasi Grafis di Era Deep Learning
@@ -352,48 +320,45 @@ Ada 3 poin penting dalam kode ini:
 Bukan hanya peningkatan performa dari satu prosesor komputasi grafis tunggal, tetapi penskalaan keseluruhan sistem kini menjadi garda terdepan dari ilmu komputasi.
 
 ### 6.1 Interkoneksi Berkecepatan Ultra dengan NVLink dan NVSwitch
-LLM (Large Language Model) yang masif tidak akan muat di dalam memori satu prosesor komputasi grafis (misalnya 80GB atau 144GB). Untuk melakukan paralelisasi model (tensor parallel atau pipeline parallel), data dalam skala terabyte perlu dipertukarkan antar perangkat setiap detiknya.
-Karena bus PCIe (PCI Express) konvensional tidak dapat memenuhi kebutuhan bandwidth ini, NVIDIA mengembangkan interkonek berkecepatan tinggi eksklusif yang disebut **NVLink**. Lebih lanjut, melalui chip sakelar yang disebut **NVSwitch**, dimungkinkan untuk menggabungkan 8 hingga 256 unit prosesor komputasi grafis menggunakan sakelar crossbar non-blocking yang utuh, membangun sebuah kluster yang bertindak seolah-olah merupakan satu prosesor raksasa.
+Bobot, aktivasi, dan KV cache LLM besar dapat melebihi memori satu GPU, bergantung pada model, presisi, ukuran batch, dan panjang konteks. Paralelisme model, seperti paralelisme tensor atau pipeline, merupakan salah satu cara membagi pekerjaan ke beberapa GPU. Volume komunikasi dan kebutuhan bandwidth bergantung pada strategi serta beban kerja; tidak semua konfigurasi memerlukan lalu lintas antar-GPU hingga terabyte per detik.
+Sistem NVIDIA menggunakan NVLink dan NVSwitch untuk komunikasi antar-GPU. Sistem HGX dengan delapan GPU menyediakan komunikasi non-blocking; NVLink Switch System generasi H100 dijelaskan untuk klaster hingga 256 GPU H100. Ini adalah fabric interkoneksi, bukan satu GPU. [NVIDIA HGX NVLink/NVSwitch](https://developer.nvidia.com/blog/nvidia-nvlink-and-nvidia-nvswitch-supercharge-large-language-model-inference/); [H100-generation NVLink Switch System](https://developer.nvidia.com/blog/upgrading-multi-gpu-interconnectivity-with-the-third-generation-nvidia-nvswitch/).
 
 ### 6.2 Ekosistem Transformer Engine dan FP8
-Untuk mengoptimalkan arsitektur Transformer yang telah menjadi standar de facto tidak hanya dalam pemrosesan bahasa alami tetapi juga pengenalan gambar dan suara, arsitektur Hopper dilengkapi dengan mekanisme kolaborasi perangkat keras dan lunak khusus yang disebut **Transformer Engine**.
-Sistem ini secara dinamis memantau informasi statistik tensor dan secara otomatis mengubah presisi perhitungan antara FP8 dan FP16 lapis demi lapis (Dynamic Scaling), mewujudkan kecepatan perhitungan ekstrem dan penghematan bandwidth memori sambil mencegah degradasi presisi.
+Transformer Engine menyediakan resep penskalaan untuk kuantisasi dan komputasi FP8, serta mendukung beban kerja FP8 yang menggunakan Tensor Core Hopper. Resepnya mencakup metode berdasarkan nilai tensor saat ini dan penskalaan tertunda berdasarkan riwayat nilai absolut maksimum (amax). Format yang didukung serta dampaknya terhadap akurasi dan kecepatan bergantung pada resep, model, dan perangkat keras. Karena itu, akurasi tidak dijamin dan hasilnya perlu dievaluasi pada beban kerja sebenarnya.
 
 ### 6.3 Hukum Penskalaan Kluster Prosesor Komputasi Grafis dan Prospek Masa Depan
-Seperti yang ditunjukkan oleh "Scaling Laws (Hukum Penskalaan)" OpenAI, semakin banyak parameter model dan volume perhitungan yang ditambahkan, kinerja AI akan terus meningkat. Sejalan dengan ini, prosesor komputasi grafis telah berevolusi dari sekadar prosesor menjadi kluster puluhan ribu unit yang terhubung oleh serat optik, menjadikan "pusat data itu sendiri sebagai sebuah prosesor raksasa (superkomputer)".
-
-Evolusi arsitektur ke depannya kemungkinan akan mengarah ke adopsi fotonik silikon (interkonek optik), CPO (Co-Packaged Optics), dan peningkatan lebih lanjut pada teknologi penumpukan 3D dari SRAM ke HBM. Namun, "memaksimalkan throughput melalui pemrosesan paralel", yang merupakan DNA prosesor komputasi grafis sejak awal kelahirannya, akan terus membuka jalan bagi garis depan ilmu komputasi.
-
+Hukum penskalaan yang diusulkan OpenAI menjelaskan hubungan empiris antara loss model bahasa, ukuran model, jumlah data, dan komputasi pelatihan. Hukum ini tidak menjamin bahwa penambahan parameter atau komputasi saja akan meningkatkan kemampuan tanpa batas. Kluster GPU menghubungkan banyak GPU terpisah dan mengoordinasikannya dengan perangkat lunak terdistribusi; kluster tidak benar-benar menjadi satu GPU.
+Interkoneksi optik dan optik terkemas bersama masih menjadi bidang riset dan pengembangan, bukan penerapan masa depan yang pasti. HBM dan SRAM pada chip memiliki peran berbeda dalam hierarki memori; HBM bukan jalur penggantian SRAM melalui satu teknologi penumpukan 3D. Desain sebenarnya berbeda menurut generasi produk dan beban kerja.
 ## Kesimpulan: Menuju Puncak Ilmu Komputasi
 
-Arsitektur GPU adalah mesin komputasi yang paling kompleks dan paling dikhususkan untuk throughput yang pernah diciptakan umat manusia. Jika CPU adalah "sebuah mobil balap F1 berkinerja sangat tinggi", maka GPU dapat diibaratkan sebagai "sistem logistik raksasa di mana puluhan ribu truk pengangkut membawa barang pada saat bersamaan dengan gerakan yang terkoordinasi".
+Dalam SIMT, instruksi dikeluarkan kepada warp; menjalankan pekerjaan dari warp lain yang siap terkadang dapat menyamarkan waktu tunggu. Akses memori yang terkonsolidasi dapat mengurangi jumlah transaksi, bergantung pada pola akses. Tensor Core mempercepat operasi matriks yang didukung, dengan format dan manfaat yang bergantung pada generasi GPU serta perangkat lunak. Desain ini bertujuan meningkatkan throughput dalam batas daya, memori, dan luas die.
 
-Eksekusi instruksi per warp oleh SIMT, penjadwalan perangkat keras yang beralih di antara ribuan utas dalam nol siklus, akses coalescing yang memaksimalkan bandwidth hingga batasnya, dan pipeline Tensor Core yang memelopori terobosan deep learning. Semua ini adalah puncak dari dedikasi yang hampir gila dari para insinyur mengenai "bagaimana memaksimalkan volume total perhitungan titik mengambang (floating-point) dalam batasan hukum fisika (kecepatan cahaya, panas, listrik, batas miniaturisasi silikon)".
+Throughput GPU dapat terbantu oleh penjadwalan warp, akses memori terkonsolidasi untuk pola yang sesuai, dan Tensor Core untuk operasi matriks yang didukung. Mekanisme ini tidak berarti ribuan utas berpindah dalam nol siklus atau bandwidth selalu maksimal. Kinerja efektif bergantung pada perangkat keras dan beban kerja.
 
 Bagi para insinyur perangkat lunak, peneliti AI, dan peneliti HPC di masa depan, memahami arsitektur GPU bukan sekadar pengetahuan umum. Ini adalah "mata pelajaran wajib" untuk secara intuitif memahami apa yang terjadi di balik kerangka kerja (seperti PyTorch dan TensorFlow) dan untuk memaksimalkan kemampuan perangkat keras secara ekstrem.
-Menghindari konflik bank memori, menghilangkan warp divergence, dan menjaga pipeline Tensor Core tetap terisi dengan data. Pada akhir pengoptimalan tersebut, masa depan di mana komputasi yang dulunya membutuhkan waktu berbulan-bulan dengan superkomputer kini dapat diselesaikan dalam beberapa jam dengan beberapa GPU di atas meja, kini telah menjadi kenyataan.
+Optimasi sebaiknya dimulai dengan profiling beban kerja sebenarnya untuk menemukan hambatannya. Mengurangi konflik bank atau warp divergence dan meningkatkan penggunaan ulang data dapat membantu kernel tertentu. Percepatan bergantung pada tugas, sistem pembanding, perangkat keras, dan perangkat lunak; tidak ada perbandingan umum dari berbulan-bulan di superkomputer menjadi berjam-jam di beberapa GPU desktop.
 
 Kita sekarang hidup di era keemasan arsitektur komputer yang paling menarik dalam sejarah manusia. Mungkin Andalah yang membaca artikel ini yang akan memahami esensi dari fisika CUDA dan arsitektur paralel masif GPU, serta menciptakan inovasi generasi berikutnya.
 
 ## Daftar Istilah (Glossary)
 
-- **SM (Streaming Multiprocessor)**: Blok perhitungan utama pada GPU. Setara dengan inti (core) pada CPU, tetapi menampung banyak CUDA core, penjadwal warp, memori bersama, dll. di dalamnya.
+- **SM (Streaming Multiprocessor)**: Unit eksekusi utama di dalam GPU. Unit ini menjadwalkan warp dan menyediakan pipeline eksekusi serta sumber daya seperti register dan shared memory; unit ini tidak setara satu banding satu dengan inti CPU.
 - **SIMT (Single Instruction, Multiple Threads)**: Model eksekusi khas GPU di mana semua utas di dalam sebuah warp berbagi instruksi yang sama sambil melakukan perhitungan terhadap data yang independen.
 - **Warp**: Sekumpulan 32 utas. Unit minimum penjadwalan dan penerbitan instruksi oleh perangkat keras.
 - **Warp Divergence (Ketidaksesuaian Percabangan)**: Fenomena di mana utas di dalam sebuah warp memiliki kondisi percabangan yang berbeda, menyebabkan jalur eksekusi diserialisasi dan throughput menurun.
-- **Tensor Core**: Sirkuit khusus yang memproses operasi perkalian-penjumlahan matriks (MMA) sekaligus pada tingkat perangkat keras. Dikhususkan untuk percepatan deep learning.
-- **Coalesced Access (Akses Bersebelahan/Tergabung)**: Mekanisme di mana perangkat keras menggabungkan akses ke dalam satu transaksi ketika utas dalam warp mengakses alamat memori yang berurutan, guna mewujudkan bandwidth tinggi.
-- **Shared Memory (Memori Bersama)**: Memori scratchpad L1 super cepat yang dapat dikontrol oleh programmer yang disematkan di dalam SM.
+- **Tensor Core**: Unit eksekusi untuk mempercepat operasi matrix multiply-accumulate (MMA) yang didukung. Format data, bentuk matriks, dan kinerja yang didukung berbeda menurut generasi GPU dan API.
+- **Coalesced Access**: Perangkat keras menggabungkan permintaan memori global yang berdekatan dari thread dalam warp untuk mengurangi jumlah transaksi. Ukuran dan jumlah transaksi bergantung pada generasi GPU, pola akses, dan alignment; hasilnya tidak selalu satu transaksi ([NVIDIA CUDA Best Practices Guide](https://docs.nvidia.com/cuda/cuda-c-best-practices-guide/index.html#coalesced-access-to-global-memory)).
+- **Shared Memory (Memori Bersama)**: Memori on-chip yang dikelola programmer untuk bertukar dan menggunakan kembali data di dalam blok utas (atau kluster pada konfigurasi yang didukung). Pembagian sumber dayanya dengan L1 bergantung pada arsitektur.
 - **Bank Conflict (Konflik Bank)**: Pada memori bersama, penalti ketika beberapa utas mencoba mengakses alamat berbeda di bank yang sama pada saat bersamaan, yang menyebabkan akses diserialisasi.
-- **Occupancy (Tingkat Hunian)**: Rasio persentase aktual dari jumlah warp yang dapat diaktifkan secara bersamaan di SM terhadap nilai maksimum teoretisnya. Semakin tinggi, semakin mudah menyembunyikan latensi akses memori.
-- **Register Spilling (Pelimpahan Register)**: Fenomena ketika jumlah register yang digunakan oleh sebuah utas melebihi batas perangkat keras, dan kelebihan data dipindahkan ke memori yang lambat (memori lokal).
+- **Occupancy (Tingkat Hunian)**: Perbandingan jumlah warp yang menetap di SM selama kernel berjalan dengan jumlah maksimum yang didukung perangkat keras. Occupancy lebih tinggi dapat membantu menyamarkan latensi, tetapi tidak menentukan kinerja dengan sendirinya.
+- **Register Spilling (Pelimpahan Register)**: Compiler menempatkan nilai lokal utas ke memori lokal ketika kebutuhan register atau batas sumber daya mengharuskannya. Lalu lintas memori tambahan dapat memengaruhi kinerja.
 
 ## Referensi dan Daftar Bacaan yang Disarankan
 
-1. **NVIDIA CUDA C++ Programming Guide**: Dokumen resmi yang wajib dibaca oleh setiap programmer CUDA. Mencakup pola akses memori dan praktik terbaik optimasi secara menyeluruh.
-2. **NVIDIA Ampere / Hopper Architecture Whitepaper**: Whitepaper resmi yang mendeskripsikan rincian pipeline Tensor Core, transfer memori asinkron, dan implementasi perangkat keras Transformer Engine.
-3. **Computer Architecture: A Quantitative Approach (John L. Hennessy, David A. Patterson)**: Karya klasik tentang arsitektur komputer. Memberikan wawasan mendalam tentang perbedaan filosofi desain antara CPU dan GPU, hierarki cache, dan paralelisme tingkat instruksi.
-4. **Programming Massively Parallel Processors: A Hands-on Approach (David B. Kirk, Wen-mei W. Hwu)**: Buku teks yang menjelaskan pemrograman CUDA dari perspektif desain algoritma. Implementasi dari teknik tiling memori bersama, reduksi, prefix sum, dan lainnya dijelaskan secara rinci.
-5. **Dissecting the NVIDIA Volta GPU Architecture via Microbenchmarking**: Makalah akademis. Mahakarya yang mengungkapkan latensi cache yang tidak dipublikasikan oleh NVIDIA dan throughput akurat Tensor Core menggunakan microbenchmarking.
+1. **NVIDIA CUDA C++ Programming Guide**: Referensi resmi untuk model eksekusi, memori, dan fitur pemrograman CUDA ([CUDA C++ Programming Guide](https://docs.nvidia.com/cuda/cuda-c-programming-guide/)).
+2. **NVIDIA Hopper Architecture In-Depth**: Materi resmi NVIDIA tentang SM Hopper, Tensor Core, FP8, dan Transformer Engine. Detailnya khusus untuk generasi dan produk tertentu ([NVIDIA Hopper Architecture In-Depth](https://developer.nvidia.com/blog/nvidia-hopper-architecture-in-depth/)).
+3. **Computer Architecture: A Quantitative Approach (John L. Hennessy, David A. Patterson)**.
+4. **Programming Massively Parallel Processors: A Hands-on Approach (David B. Kirk, Wen-mei W. Hwu)**.
+5. **Dissecting the NVIDIA Volta GPU Architecture via Microbenchmarking**: Laporan riset yang mengkaji mikroarsitektur Volta melalui microbenchmark dan analisis instruksi. Temuannya berlaku untuk konfigurasi Volta yang diuji dan tidak dapat langsung digeneralisasi ke generasi berikutnya ([arXiv:1804.06826](https://arxiv.org/abs/1804.06826)).
 
 Pengetahuan tentang arsitektur yang dijelaskan dalam artikel ini mungkin ada yang menjadi usang seiring dengan evolusi perangkat keras, namun prinsip-prinsip dasar fisik mengenai "memaksimalkan bandwidth, memanfaatkan paralelisme, dan menyembunyikan latensi" akan terus bertahan sebagai kebenaran universal dalam ilmu komputer.
