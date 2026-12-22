@@ -96057,6 +96057,16 @@
       "reviewKind": "ai",
       "evidence": "docs/translation-review/stable-diffusion-illustration-th.json",
       "evidenceHash": "a2987c2f7ad3e8125fcf3fc180b24d0915de2c8c4eaf5c095b71a9d9f5a75d2d"
+    },
+    "post/abc-conjecture/index.th.md": {
+      "source": "post/abc-conjecture/index.md",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "d6d4f96368db3a429fdf7ce0d1b77f2891515e0343550837409217cf5b44833b",
+      "translationHash": "1ddf05f269d09585d3e3093d1b91abf62048c54c4604cff82262312864215db3",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/abc-conjecture-th.json",
+      "evidenceHash": "01a4250a1b3fde3a51fbbdb2cb9ae859b0e224d4e3bf6e30d3a599c97eb6df12"
     }
   },
   "updatedAt": "2026-12-22"

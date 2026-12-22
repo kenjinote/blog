@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/abc-conjecture/index.th.md": {
+      "reviewKind": "ai",
+      "reviewer": "Codex (AI)",
+      "reviewedAt": "2026-12-22",
+      "source": "post/abc-conjecture/index.md",
+      "sourceHash": "d6d4f96368db3a429fdf7ce0d1b77f2891515e0343550837409217cf5b44833b",
+      "translationHash": "1ddf05f269d09585d3e3093d1b91abf62048c54c4604cff82262312864215db3",
+      "summary": "Created the previously missing Thai edition and compared all six sections with the Japanese source. Preserved the ABC inequality and epsilon-dependent constant, IUT and peer-review distinctions, the cited positions, the Fermat consequence, both display-math blocks, the Lean sorry marker, and all seven link destinations. Clarified the source status passage as reflecting its December 13 update and noted that later Lean-proof material has appeared, with limits requiring separate assessment.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all six article sections. Preserved the ABC inequality and epsilon-dependent constant, the IUT claim/publication/disagreement distinctions, the Scholze–Stix and Mochizuki positions, the separate December 7 announcement, the conditional Fermat consequence, and the caveat that the article does not reconstruct or adjudicate the IUT proof. Clarified that the source status sentence reflects its December 13 last-modified date and added a qualified note that later Lean-proof material appeared."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Thai terms and names for radical, coprime integers, number fields, Diophantine geometry, IUT, Hodge theatres, log-theta lattice, peer review, theorem statement, and Lean. Preserved personal names and mathematical abbreviations."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared both display-math blocks and inline formulas: rad(n), the ABC inequality, Fermat equation, and the scaling argument with invariant radical and unbounded z^(nk). No formula or exponent was changed."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Preserved the Lean placeholder `sorry` exactly and explained its role as the omitted proof. No executable code samples occur in the article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all seven Markdown link destinations, including the Lean statement archive, Waterloo independent explanation, Ellenberg reference, PRIMS issue, Scholze–Stix report, 2025 Mochizuki report, and 2012 overview. All destinations are preserved."
+        }
+      },
+      "limitations": [
+        "This was an AI review; no native Thai editor or number-theory specialist has signed off.",
+        "A Waterloo-hosted paper dated December 19, 2026 says proofs by Alpöge, an anonymous collaborator, and Claude have since appeared and discusses Luke Serna’s Lean edition. It also records substantial limits: no person had read the proof in full, and some hand-written definitions were not formally shown to match textbook definitions. The Japanese source lastmod is December 13, 2026, so its status conclusion is stale; this review flags that source-update issue rather than silently treating the earlier conclusion as current consensus.",
+        "No Hugo-rendered page, accessibility review, or deployed-page check was performed."
+      ]
+    }
+  }
+}
