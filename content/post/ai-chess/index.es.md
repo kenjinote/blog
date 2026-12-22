@@ -7,6 +7,7 @@ image: "eyecatch.jpg"
 draft: false
 categories: ["ai", "gaming"]
 tags: ["Chess", "Deep Blue", "Artificial Intelligence"]
+lastmod: 2026-12-22T00:00:00+09:00
 ---
 
 # Juegos de Mesa e IA: Reglas del Ajedrez, Patrones Estratégicos y de Deep Blue a AlphaZero
@@ -21,12 +22,12 @@ El ajedrez es un juego para dos jugadores, de suma cero, finito, determinista y 
 
 ### Piezas y Mecánicas de Movimiento
 Cada jugador dispone de seis tipos de piezas con vectores geométricos específicos:
-- **Rey (King)**: Se desplaza una casilla en cualquier dirección (horizontal, vertical o diagonal). Su caída determina el fin del juego.
+- **Rey (King)**: Se mueve una casilla en cualquier dirección. El rey no se captura; la partida termina con jaque mate.
 - **Dama (Queen)**: La pieza más poderosa; puede desplazarse cualquier número de casillas libres en horizontal, vertical o diagonal.
 - **Torre (Rook)**: Se mueve horizontal o verticalmente a lo largo de filas y columnas.
 - **Alfil (Bishop)**: Se desplaza en diagonal cualquier número de casillas, quedando limitado de por vida a casillas de un mismo color.
 - **Caballo (Knight)**: Su movimiento dibuja una «L» (dos casillas en una dirección y una en perpendicular); es la única pieza capaz de saltar sobre otras.
-- **Peón (Pawn)**: Avanza una casilla hacia adelante (opcionalmente dos en su movimiento inicial) y captura en diagonal. Dispone de reglas singulares como la captura al paso y la promoción (coronación) al alcanzar la octava fila.
+- **Peón (Pawn)**: Avanza una casilla (opcionalmente dos en su primer movimiento) y captura en diagonal. Se promociona al llegar a su última fila: la octava para las blancas y la primera para las negras.
 
 ### Las Tres Fases de una Partida
 Una partida de ajedrez se divide tradicionalmente en tres fases:
@@ -43,21 +44,16 @@ flowchart TD
 
 ### La Complejidad del Árbol de Juego: El Número de Shannon
 
-Para calibrar el inmenso reto computacional que representa el ajedrez, en 1950 el matemático Claude Shannon calculó una estimación del número total de partidas posibles, bautizado como el **Número de Shannon**:
-
-$$ \text{Complejidad del Árbol de Juego} \approx 10^{120} $$
-
-Asimismo, el número de configuraciones legales posibles en el tablero (complejidad del espacio de estados) se estima en:
-
-$$ \text{Complejidad del Espacio de Estados} \approx 10^{43} \sim 10^{47} $$
-
-Comparado con el número estimado de átomos en el universo observable (alrededor de $10^{80}$), el número de Shannon es astronómico. Esto prueba que el ajedrez **jamás podrá resolverse por fuerza bruta exhaustiva**: ningún superordenador podría calcular todos los caminos posibles desde la jugada inicial hasta el mate.
+En su trabajo de 1950, Claude Shannon estimó de forma aproximada unos $10^{120}$ recorridos posibles del árbol de juego y unas $10^{43}$ disposiciones de piezas en el tablero. La segunda cifra es una estimación combinatoria y no cuenta únicamente posiciones legales.
+$$ \text{Variantes posibles del árbol de juego} \approx 10^{120} $$
+$$ \text{Número aproximado de disposiciones de piezas} \approx 10^{43} $$
+Son estimaciones aproximadas que dependen de la definición y del método de recuento. Muestran por qué no es práctico explorar exhaustivamente todo el árbol de juego, pero no prueban que cualquier método futuro para resolver el ajedrez sea imposible. ([Shannon, 1950](https://doi.org/10.1080/14786445008521796))
 
 ## 2. Patrones Estratégicos y la Intuición Humana
 
 ¿Cómo han logrado los grandes maestros humanos dominar un juego con tantas variantes? La psicología cognitiva demostró que el secreto radica en el **reconocimiento de patrones (Pattern Recognition) y la fragmentación mental (Chunking)**.
 
-Un gran maestro no analiza todas las jugadas legales; gracias a miles de horas de estudio, percibe el tablero en bloques conceptuales significativos. Su mente descarta instantáneamente más del 98% de las jugadas posibles y concentra su cálculo profundo únicamente en dos o tres variantes críticas.
+Los jugadores fuertes no calculan por completo todas las continuaciones legales. La experiencia y el reconocimiento de patrones les ayudan a centrar el análisis en jugadas candidatas prometedoras. Aquí no se puede justificar un porcentaje exacto.
 
 La mente ajedrecística fusiona dos dimensiones:
 - **Táctica (Tactics)**: Maniobras forzadas a corto plazo para ganar material o dar mate (clavadas, horquillas, ataques a la descubierta).
@@ -73,9 +69,9 @@ Los primeros motores de ajedrez se basaron en el **algoritmo Minimax** combinado
 En mayo de 1997, el superordenador de IBM **Deep Blue** hizo historia al derrotar al campeón mundial Garry Kasparov en un encuentro a seis partidas ($3\frac{1}{2} - 2\frac{1}{2}$).
 
 El motor de Deep Blue descansaba en una potencia de cálculo por fuerza bruta sin precedentes:
-- **Hardware Especializado**: Integraba un superordenador IBM RS/6000 SP de 30 nodos conectado a 480 chips VLSI diseñados exclusivamente para calcular ajedrez.
-- **Velocidad de Búsqueda**: Evaluaba más de **200 millones de posiciones por segundo**, profundizando habitualmente de 6 a 8 jugadas completas, y hasta más de 20 jugadas en líneas tácticas forzadas.
-- **Conocimiento Humano Codificado**: Su función de evaluación contenía miles de parámetros ajustados por grandes maestros, respaldada por una base de datos de aperturas y tablas de finales de 5 piezas.
+- **Hardware paralelo especializado**: Deep Blue utilizó hardware paralelo especializado para evaluar muchas jugadas. IBM informa de unos 200 millones de posiciones por segundo; las cifras de procesadores y chips de ajedrez describen distintos niveles del sistema. ([IBM: Deep Blue](https://www.ibm.com/history/deep-blue))
+
+- **Conocimiento ajedrecístico**: La evaluación incorporaba conocimientos humanos de ajedrez y el sistema utilizaba bases de datos de aperturas y finales. ([IBM: Deep Blue](https://www.ibm.com/history/deep-blue))
 
 ### Trascendencia y Limitaciones
 La derrota de Kasparov conmocionó al mundo. Sin embargo, los investigadores sabían que Deep Blue no poseía verdadera inteligencia: no comprendía conceptos de ajedrez ni aprendía por sí mismo. Era la cúspide de la fuerza bruta y el procesamiento paralelo masivo.
@@ -84,7 +80,7 @@ La derrota de Kasparov conmocionó al mundo. Sin embargo, los investigadores sab
 
 Durante dos décadas tras Deep Blue, los programas de ajedrez perfeccionaron el paradigma alfa-beta en procesadores estándar. Pero en diciembre de 2017, Google DeepMind presentó **AlphaZero**, transformando radicalmente la inteligencia artificial.
 
-En un duelo a 100 partidas contra Stockfish 8 (el motor tradicional más fuerte del momento), AlphaZero logró 28 victorias, 72 tablas y **cero derrotas**.
+En el experimento publicado, AlphaZero jugó 100 partidas contra Stockfish 8 con un minuto por jugada y obtuvo 28 victorias, 72 tablas y ninguna derrota. El resultado corresponde a ese protocolo experimental y no constituye una clasificación general de motores. ([artículo de AlphaZero](https://arxiv.org/abs/1712.01815))
 
 ### La Innovación Algorítmica de AlphaZero
 AlphaZero rompió con todos los métodos precedentes:
@@ -92,19 +88,13 @@ AlphaZero rompió con todos los métodos precedentes:
 1. **Aprendizaje por Refuerzo desde Cero (Tabula Rasa)**: No recibió libros de aperturas, tablas de finales ni partidas humanas; únicamente las reglas básicas del juego.
 2. **Autoaprendizaje mediante Juego Autónomo (Self-Play)**: Jugando millones de partidas contra sí mismo, aprendió desde cero las leyes del ajedrez mediante ensayo, error y refuerzo de estrategias victoriosas.
 3. **Red Neuronal Profunda Dual**: Una red convolucional profunda evaluaba simultáneamente la probabilidad de las mejores jugadas (política) y la probabilidad de victoria (valor).
-4. **Búsqueda en Árbol de Montecarlo (MCTS)**: Mientras Stockfish 8 evaluaba 60 millones de posiciones por segundo, AlphaZero evaluaba tan solo **60.000 posiciones por segundo**. Guiada por la intuición de la red neuronal, su búsqueda era sumamente selectiva y profunda, emulando la visión posicional de un gran maestro.
+4. **Búsqueda en Árbol de Montecarlo (MCTS)**: El artículo indica unos 80.000 posiciones por segundo para AlphaZero y unos 70 millones para Stockfish en la configuración evaluada. El hardware y los métodos de evaluación eran distintos, así que no es una comparación directa del tiempo de ejecución ni de la fuerza de juego. ([artículo de AlphaZero](https://arxiv.org/abs/1712.01815))
 
 El estilo de AlphaZero fascinó a la comunidad internacional. Grandmasters veteranos lo describieron como «un juego alienígena pero de enorme belleza», caracterizado por audaces sacrificios de material a cambio de una asfixiante actividad de piezas y dominio territorial a largo plazo.
 
-## 5. La Era Moderna: Fusión Híbrida y Stockfish NNUE
+## 5. Motores modernos y Stockfish NNUE
 
-AlphaZero demostró la superioridad del aprendizaje profundo, pero requería superordenadores TPU inaccesibles para el usuario común. La comunidad de código abierto respondió con una innovación revolucionaria: **NNUE (Efficiently Updatable Neural Network)**.
-
-Originario del shogi por ordenador, el sistema NNUE se incorporó a Stockfish 12 en 2020:
-- Sustituyó las viejas funciones de evaluación manuales por una red neuronal ligera entrenada con cientos de millones de posiciones.
-- Gracias a instrucciones SIMD en procesadores comerciales, la red se actualiza de manera incremental a la velocidad de la poda alfa-beta, combinando un gran volumen de búsqueda con un juicio posicional de nivel neuronal.
-
-Hoy en día, **Stockfish 16+ con NNUE** supera ampliamente los **3500 puntos de Elo**, un nivel inalcanzable para cualquier ser humano (el pico histórico de Magnus Carlsen ronda los 2882 puntos).
+Stockfish continúa desarrollándose como motor de ajedrez de código abierto. La versión 12, publicada en 2020, combinó la búsqueda alfa-beta con una red de evaluación NNUE. El proyecto destacó su eficiencia en CPU y mantuvo disponible la evaluación clásica. Las puntuaciones Elo dependen del hardware, el control de tiempo y el método de prueba; una cifra aislada no es una clasificación universal. ([Stockfish 12](https://stockfishchess.org/blog/2020/stockfish-12/))
 
 ## 6. Conclusión: La Coevolución del Hombre y la Máquina
 
@@ -113,6 +103,6 @@ La historia de la IA en el ajedrez transitó desde el cálculo artesanal hasta l
 En la actualidad, la IA ya no es un adversario a batir, sino un maestro imprescindible:
 - Todos los grandes maestros analizan sus partidas e innovan en aperturas con motores neuronales.
 - Ideas que la ortodoxia humana consideraba dudosas (como el avance agresivo de peones laterales de torre $h4/a4$) han revitalizado defensas clásicas.
-- Las técnicas perfeccionadas en el ajedrez —MCTS, aprendizaje por refuerzo y redes neuronales eficientes— son la base de los mayores avances en plegamiento de proteínas (AlphaFold), optimización industrial y diseño de nuevos materiales.
+- El aprendizaje profundo también se utiliza fuera del ajedrez, por ejemplo en las predicciones de estructura de proteínas de AlphaFold. Esto no es una aplicación de la búsqueda en árbol de Montecarlo del ajedrez.
 
 Sobre los 64 escaques del tablero, el intelecto humano y la inteligencia artificial continúan enriqueciéndose mutuamente en una fascinante aventura del pensamiento.

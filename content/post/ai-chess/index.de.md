@@ -7,6 +7,7 @@ image: "eyecatch.jpg"
 draft: false
 categories: ["ai", "gaming"]
 tags: ["Chess", "Deep Blue", "Artificial Intelligence"]
+lastmod: 2026-12-22T00:00:00+09:00
 ---
 
 # Brettspiele & KI: Schachregeln, strategische Muster und die Entwicklung von Deep Blue bis AlphaZero
@@ -21,12 +22,12 @@ Schach ist ein deterministisches, endliches Nullsummenspiel mit vollständiger I
 
 ### Figurenarten und Zuggeometrie
 Das Spiel umfasst sechs Figurenarten mit spezifischen Bewegungsregeln:
-- **König (King)**: Zieht ein Feld in jede Richtung; fällt der König, ist das Spiel verloren.
+- **König (King)**: Zieht ein Feld in jede Richtung. Der König wird nicht geschlagen; die Partie endet durch Schachmatt.
 - **Dame (Queen)**: Die stärkste Figur; zieht horizontal, vertikal und diagonal beliebig viele freie Felder.
 - **Turm (Rook)**: Zieht horizontal und vertikal entlang von Reihen und Linien.
 - **Läufer (Bishop)**: Zieht ausschließlich diagonal und bleibt dauerhaft an seine Feldfarbe gebunden.
 - **Springer (Knight)**: Zieht in L-Form (zwei Felder geradeaus, ein Feld quer); als einzige Figur kann er andere Figuren überspringen.
-- **Bauer (Pawn)**: Zieht ein Feld vorwärts (im ersten Zug wahlweise zwei Felder) und schlägt diagonal. Besitzt Spezialregeln wie das Schlagen en passant und die Bauernumwandlung (Promotion) auf der achten Reihe.
+- **Bauer (Pawn)**: Zieht ein Feld vorwärts (im ersten Zug wahlweise zwei) und schlägt diagonal. Auf der letzten Reihe wird er umgewandelt: Reihe 8 für Weiß, Reihe 1 für Schwarz.
 
 ### Die drei Phasen einer Partie
 Eine Schachpartie gliedert sich klassisch in drei Phasen:
@@ -43,21 +44,16 @@ flowchart TD
 
 ### Die Spielbaum-Komplexität: Die Shannon-Zahl
 
-Wie gewaltig die rechnerische Herausforderung des Schachs für Computer ist, verdeutlicht die 1950 von Claude Shannon berechnete Zahl möglicher Zugfolgen – die **Shannon-Zahl**:
-
-$$ \text{Spielbaum-Komplexität} \approx 10^{120} $$
-
-Die Gesamtzahl aller theoretisch möglichen, legalen Brettstellungen (Zustandsraum-Komplexität) wird auf etwa geschätzt:
-
-$$ \text{Zustandsraum-Komplexität} \approx 10^{43} \sim 10^{47} $$
-
-Verglichen mit der geschätzten Anzahl aller Atome im beobachtbaren Universum (rund $10^{80}$) belegt die Shannon-Zahl unmissverständlich: **Schach kann niemals durch vollständiges Durchrechnen aller Züge (Brute-Force) gelöst werden**. Intelligente Programme müssen den Suchbaum drastisch beschneiden.
+Claude Shannon schätzte 1950 in seiner Arbeit grob, dass der Spielbaum etwa $10^{120}$ mögliche Zugfolgen und die Anordnungen der Figuren auf dem Brett etwa $10^{43}$ umfassen. Die zweite Zahl ist eine kombinatorische Näherung und zählt nicht ausschließlich legale Stellungen.
+$$ \text{Mögliche Zugfolgen im Spielbaum} \approx 10^{120} $$
+$$ \text{Grobe Zahl der Figurenanordnungen} \approx 10^{43} $$
+Dies sind Näherungswerte, die von Definition und Zählweise abhängen. Sie zeigen, dass eine vollständige Durchsuchung des Spielbaums praktisch nicht durchführbar ist, beweisen aber keine Unmöglichkeit für jede künftige Berechnungsmethode. ([Shannon, 1950](https://doi.org/10.1080/14786445008521796))
 
 ## 2. Strategische Muster und menschliche Großmeister-Intuition
 
 Wie bewältigen menschliche Großmeister diese kombinatorische Explosion? Die Kognitionspsychologie (u. a. Herbert Simon) zeigte, dass dies auf **Mustererkennung (Pattern Recognition) und Chunking** beruht.
 
-Großmeister berechnen nicht jeden Zug: Sie erfassen Stellungsbilder intuitiv in Sinnzusammenhängen. Sie blenden 98 % aller legalen Züge unbewusst aus und vertiefen ihre Analyse nur auf zwei oder drei vielversprechende Varianten.
+Starke Spieler berechnen nicht jede legale Fortsetzung vollständig. Erfahrung und Mustererkennung helfen ihnen, die Analyse auf aussichtsreiche Kandidatenzüge zu richten. Eine genaue Prozentangabe lässt sich hier nicht belegen.
 
 Das schachliche Denken vereint zwei Dimensionen:
 - **Taktik (Tactics)**: Kurzfristige Forcierserien zur Materialgewinnung oder Mattführung (Fesselung, Spieß, Abzugsschach).
@@ -73,9 +69,9 @@ Frühe Schachprogramme basierten auf dem **Minimax-Algorithmus**, der **Alpha-Be
 Im Mai 1997 besiegte der von IBM entwickelte Supercomputer **Deep Blue** den amtierenden Weltmeister Garry Kasparov in einem Sechs-Partien-Wettkampf mit $3\frac{1}{2} : 2\frac{1}{2}$ – ein globales Medienereignis.
 
 Deep Blues Stärke basierte auf extremer Brute-Force-Hardware-Leistung:
-- **Spezialprozessoren**: Ein IBM RS/6000 SP Supercomputer mit 30 Rechenknoten und 480 eigens gefertigten VLSI-Schachchips.
-- **Berechnungsgeschwindigkeit**: Evaluierung von über **200 Millionen Stellungen pro Sekunde**, standardmäßig 6 bis 8 Züge im Voraus, in taktischen Zwangslagen über 20 Züge tief.
-- **Großmeister-Wissen**: Die Bewertungsfunktion enthielt tausende manuell kalibrierte Parameter, ergänzt durch eine Eröffnungsbibliothek mit Hunderttausenden Partien und Endspieldatenbanken für 5 Figuren.
+- **Parallele Spezialhardware**: Deep Blue nutzte spezialisierte Parallelhardware zur Bewertung vieler Züge. IBM nennt rund 200 Millionen Stellungen pro Sekunde; Prozessor- und Schachchipzahlen beschreiben unterschiedliche Ebenen des Systems. ([IBM: Deep Blue](https://www.ibm.com/history/deep-blue))
+
+- **Schachwissen**: Die Bewertung bezog menschliche Schachexpertise ein; außerdem nutzte das System Eröffnungs- und Endspieldatenbanken. ([IBM: Deep Blue](https://www.ibm.com/history/deep-blue))
 
 ### Bedeutung und Grenzen
 Kasparovs Niederlage galt als Zeitenwende. Doch Informatiker erkannten: Deep Blue dachte nicht im eigentlichen Sinne; er verstand kein Schach, sondern rechnete Variantenbäume in unvorstellbarer Geschwindigkeit durch. Es war der Triumph spezialisierter Ingenieurskunst, aber noch keine allgemeine lernfähige KI.
@@ -84,7 +80,7 @@ Kasparovs Niederlage galt als Zeitenwende. Doch Informatiker erkannten: Deep Blu
 
 Zwanzig Jahre lang dominierten verfeinerte Alpha-Beta-Engines auf Standardprozessoren (wie Stockfish). Doch im Dezember 2017 erschütterte Google DeepMind mit **AlphaZero** die Schachwelt.
 
-In einem 100-Partien-Wettkampf gegen das damals weltweit stärkste Programm Stockfish 8 siegte AlphaZero überlegen mit 28 Siegen, 72 Remis und **null Niederlagen**.
+Im veröffentlichten Versuch spielte AlphaZero 100 Partien gegen Stockfish 8 mit einer Minute Bedenkzeit pro Zug und erzielte 28 Siege, 72 Remis und keine Niederlage. Das Ergebnis gilt für genau dieses Versuchsprotokoll und ist keine allgemeine Rangliste von Schachprogrammen. ([AlphaZero-Arbeit](https://arxiv.org/abs/1712.01815))
 
 ### Der algorithmische Durchbruch von AlphaZero
 AlphaZero brach radikal mit allen bisherigen Prinzipien:
@@ -92,19 +88,13 @@ AlphaZero brach radikal mit allen bisherigen Prinzipien:
 1. **Tabula-Rasa-Lernen**: AlphaZero erhielt weder Eröffnungsbücher noch Endspieldatenbanken oder menschliche Meisterpartien – lediglich die Grundregeln des Spiels.
 2. **Selbstspiel (Self-Play)**: Durch Millionen Partien gegen sich selbst lernte das System durch bestärkendes Lernen (Reinforcement Learning) innerhalb weniger Stunden die Prinzipien der Schachtheorie aus dem Nichts.
 3. **Duale tiefe neuronale Netze**: Ein tiefes Convolutional Neural Network liefert simultan die Zugbewertung (**Policy**, welche Züge vielversprechend sind) und die Stellungseinschätzung (**Value**, Siegwahrscheinlichkeit).
-4. **Monte-Carlo-Baumsuche (MCTS)**: Während Stockfish 8 rund 60 Millionen Stellungen pro Sekunde analysierte, prüfte AlphaZero lediglich etwa **60.000 Stellungen pro Sekunde**. Geleitet von neuronaler Intuition berechnete es nur hochrelevante Äste – ganz ähnlich einem menschlichen Großmeister.
+4. **Monte-Carlo-Baumsuche (MCTS)**: Die Arbeit nennt für AlphaZero etwa 80.000 und für Stockfish etwa 70 Millionen Stellungen pro Sekunde in der untersuchten Konfiguration. Hardware und Auswertungsverfahren unterschieden sich; die Zahlen sind daher kein direkter Vergleich von Laufzeit oder Spielstärke. ([AlphaZero-Arbeit](https://arxiv.org/abs/1712.01815))
 
 AlphaZeros Spielweise verblüffte die Fachwelt: Es opferte scheinbar mühelos Bauern oder Figuren für langfristige Aktivität und Raumvorteile. Großmeister beschrieben seinen Stil als „überirdisch schön“.
 
-## 5. Moderne hybride Schach-KI: Stockfish NNUE
+## 5. Moderne Schachprogramme und Stockfish NNUE
 
-AlphaZero bewies die Überlegenheit neuronaler Stellungsbewertung, benötigte jedoch gewaltige Google-TPU-Rechenzentren. Die Open-Source-Gemeinschaft schuf daraufhin eine geniale Synthese: **NNUE (Efficiently Updatable Neural Network)**.
-
-Ursprünglich im Shogi entwickelt, wurde NNUE 2020 in Stockfish 12 integriert:
-- Es ersetzt alte handgeschriebene Bewertungsfunktionen durch ein kompaktes neuronales Netz, das auf Millionen Stellungen trainiert wurde.
-- Dank optimierter CPU-Vektorbefehle aktualisiert sich das Netz extrem schnell während der Alpha-Beta-Suche, was tiefste Suchtiefen mit feinster neuronaler Intuition verbindet.
-
-Aktuelle Versionen wie **Stockfish 16+ NNUE** erreichen Elo-Werte von über **3500**, weit jenseits des menschlichen Rekords (Magnus Carlsen ca. 2882 Elo).
+Stockfish wird als Open-Source-Schachprogramm weiterentwickelt. Version 12 führte 2020 NNUE als Bewertungsnetz in die Alpha-Beta-Suche ein. Das Projekt hob die effiziente Nutzung von CPUs hervor; die klassische Bewertung blieb ebenfalls verfügbar. Elo-Werte hängen von Hardware, Bedenkzeit und Testverfahren ab und bilden keine universelle Rangliste. ([Stockfish 12](https://stockfishchess.org/blog/2020/stockfish-12/))
 
 ## 6. Fazit: Die Koevolution von Mensch und Maschine
 
@@ -113,6 +103,6 @@ Die Evolution der Schach-KI entwickelte sich vom regelbasierten Formalismus übe
 Heute ist die KI kein Gegner mehr, sondern ein unersetzlicher Partner:
 - Großmeister nutzen neuronale Engines täglich zur Eröffnungsvorbereitung und Fehleranalyse.
 - Ungewöhnliche Züge (wie das Vorrücken von Randbauern $h4/a4$), die früher als fehlerhaft galten, wurden durch KI neu belebt.
-- Die im Schach gereiften Methoden (MCTS, Reinforcement Learning) revolutionieren heute Proteinfaltung (AlphaFold), Materialforschung und logistische Optimierungsprozesse.
+- Tiefe neuronale Netze werden auch außerhalb des Schachs eingesetzt, etwa bei der Proteinstrukturvorhersage durch AlphaFold. Das ist keine Anwendung der Monte-Carlo-Baumsuche aus dem Schach.
 
 Auf den 64 Feldern des Schachbretts haben Mensch und Maschine gemeinsam neue Horizonte des Denkens erschlossen.

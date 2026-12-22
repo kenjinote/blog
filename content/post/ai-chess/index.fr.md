@@ -7,6 +7,7 @@ image: "eyecatch.jpg"
 draft: false
 categories: ["ai", "gaming"]
 tags: ["Chess", "Deep Blue", "Artificial Intelligence"]
+lastmod: 2026-12-22T00:00:00+09:00
 ---
 
 # Jeux de Société & IA : Règles des Échecs, Schémas Stratégiques et de Deep Blue à AlphaZero
@@ -21,12 +22,12 @@ Le jeu d'échecs est un jeu à deux joueurs, à somme nulle, fini, déterministe
 
 ### Types de Pièces et Vecteurs de Déplacement
 Chaque armée comprend six pièces aux trajectoires bien définies :
-- **Le Roi (King)** : Se déplace d'une case dans toutes les directions. Sa perte entraîne la fin immédiate de la partie.
+- **Le Roi (King)** : Se déplace d’une case dans toutes les directions. Le roi n’est pas capturé ; la partie se termine par échec et mat.
 - **La Dame (Queen)** : La pièce maîtresse la plus puissante ; se déplace en ligne droite (lignes, colonnes ou diagonales) d'un nombre quelconque de cases inoccupées.
 - **La Tour (Rook)** : Parcourt verticalement les colonnes et horizontalement les rangées.
 - **Le Fou (Bishop)** : Glisse uniquement en diagonale, restant cantonné toute la partie aux cases de sa couleur d'origine.
 - **Le Cavalier (Knight)** : Effectue un saut en « L » (deux cases dans une direction puis une perpendiculaire) ; c'est la seule pièce habilitée à sauter par-dessus les autres.
-- **Le Pion (Pawn)** : Avance d'une case (ou deux lors de son coup initial) et capture en diagonale. Il bénéficie de coups spéciaux tels que la prise en passant et la promotion dès qu'il atteint la huitième rangée.
+- **Le Pion (Pawn)** : Avance d’une case (deux lors de son premier coup, au choix) et capture en diagonale. Il est promu sur sa dernière rangée : la huitième pour les Blancs et la première pour les Noirs.
 
 ### Les Trois Phases de la Partie
 Une partie d'échecs s'articule traditionnellement en trois phases distinctes :
@@ -43,21 +44,16 @@ flowchart TD
 
 ### La Complexité de l'Arbre de Jeu : Le Nombre de Shannon
 
-Pour mesurer l'immensité du défi que posent les échecs à l'informatique, Claude Shannon calcula en 1950 le nombre théorique de parties possibles, désormais connu sous le nom de **Nombre de Shannon** :
-
-$$ \text{Complexité de l'Arbre de Jeu} \approx 10^{120} $$
-
-De surcroît, le nombre de positions légales envisageables sur l'échiquier (complexité de l'espace d'états) est estimé à :
-
-$$ \text{Complexité de l'Espace d'États} \approx 10^{43} \sim 10^{47} $$
-
-Comparé au nombre d'atomes dans l'Univers observable (environ $10^{80}$), le nombre de Shannon démontre irréfutablement que **le jeu d'échecs ne pourra jamais être résolu par recherche exhaustive (force brute)**. Les algorithmes d'IA ont dû apprendre à élaguer l'arbre des possibles.
+Dans son article de 1950, Claude Shannon a estimé grossièrement à environ $10^{120}$ le nombre de variantes possibles de l’arbre de jeu et à environ $10^{43}$ les dispositions possibles des pièces sur l’échiquier. Le second chiffre est une estimation combinatoire qui ne se limite pas aux positions légales.
+$$ \text{Variantes possibles de l’arbre de jeu} \approx 10^{120} $$
+$$ \text{Nombre approximatif de dispositions des pièces} \approx 10^{43} $$
+Ce sont des estimations approximatives qui dépendent des définitions et du mode de comptage. Elles montrent pourquoi explorer tout l’arbre de jeu par force brute est impraticable, sans prouver que toute méthode future de résolution des échecs soit impossible. ([Shannon, 1950](https://doi.org/10.1080/14786445008521796))
 
 ## 2. Motifs Stratégiques et Intuition des Grands Maîtres
 
 Comment les champions humains parviennent-ils à maîtriser cette infinité de combinaisons ? Les recherches en psychologie cognitive (menées notamment par Herbert Simon) ont démontré que ce talent repose sur **la reconnaissance de motifs (Pattern Recognition) et la fragmentation (Chunking)**.
 
-Un grand maître n'évalue pas chaque coup légal un par un : son regard synthétise la position en configurations globales cohérentes. Il écarte d'emblée plus de 98 % des coups possibles pour concentrer son calcul sur deux ou trois variantes critiques.
+Les joueurs expérimentés ne calculent pas intégralement toutes les continuations légales. L’expérience et la reconnaissance des motifs les aident à concentrer leur analyse sur les coups candidats prometteurs. Aucun pourcentage précis n’est étayé ici.
 
 La pensée échiquéenne conjugue deux volets :
 - **La Tactique (Tactics)** : Suites de coups forcés visant un gain matériel immédiat ou le mat (clouage, enfilade, échec à la découverte).
@@ -73,9 +69,9 @@ Les premiers moteurs d'échecs reposaient sur **l'algorithme Minimax**, optimis�
 En mai 1997, le supercalculateur d'IBM **Deep Blue** entra dans l'histoire en terrassant le champion du monde en titre Garry Kasparov lors d'un match en six parties ($3\frac{1}{2} - 2\frac{1}{2}$).
 
 La force colossale de Deep Blue reposait sur une puissance de calcul brutale :
-- **Matériel Dédié** : Un superordinateur IBM RS/6000 SP à 30 nœuds, intégrant 480 puces VLSI conçues sur mesure pour le calcul exclusif des coups d'échecs.
-- **Vitesse de Calcul** : Il évaluait plus de **200 millions de positions par seconde**, anticipant de 6 à 8 demi-coups de façon courante, et jusqu'à plus de 20 coups dans les séquences tactiques forcées.
-- **Bibliothèque d'Experts** : Sa fonction d'évaluation intégrait des milliers de paramètres calibrés avec l'aide du grand maître Joel Benjamin, complétés par une bibliothèque d'ouvertures de plusieurs centaines de milliers de parties et des tables de finales parfaites à 5 pièces.
+- **Matériel spécialisé et parallèle** : Deep Blue utilisait du matériel parallèle spécialisé pour évaluer de nombreux coups. IBM indique environ 200 millions de positions par seconde ; les nombres de processeurs et de puces décrivent différents niveaux du système. ([IBM : Deep Blue](https://www.ibm.com/history/deep-blue))
+
+- **Connaissances échiquéennes** : L’évaluation intégrait une expertise humaine des échecs et le système utilisait des bases de données d’ouvertures et de finales. ([IBM : Deep Blue](https://www.ibm.com/history/deep-blue))
 
 ### Portée et Limites
 La défaite de Kasparov fit grand bruit dans le monde entier. Cependant, les spécialistes savaient que Deep Blue ne manifestait aucune intelligence générale : il ne comprenait pas le jeu et ne pouvait progresser par lui-même. C'était le triomphe de la puissance matérielle brute et de la miniaturisation électronique.
@@ -84,7 +80,7 @@ La défaite de Kasparov fit grand bruit dans le monde entier. Cependant, les sp�
 
 Pendant vingt ans après Deep Blue, les moteurs traditionnels ont dominé grâce à des calculs de plus en plus profonds sur processeurs standards. Mais en décembre 2017, Google DeepMind dévoila **AlphaZero**, bouleversant les fondations de l'IA.
 
-Opposé à Stockfish 8 (le meilleur moteur mondial de l'époque) dans un match de 100 parties, AlphaZero s'imposa sans concéder la moindre défaite : 28 victoires, 72 nulles et **zéro défaite**.
+Dans l’expérience publiée, AlphaZero a disputé 100 parties contre Stockfish 8 avec une minute par coup : 28 victoires, 72 nulles et aucune défaite. Ce résultat vaut pour ce protocole expérimental et ne constitue pas un classement général des moteurs. ([article AlphaZero](https://arxiv.org/abs/1712.01815))
 
 ### Les Percées Conceptuelles d'AlphaZero
 AlphaZero s'affranchissait totalement du savoir humain :
@@ -92,19 +88,13 @@ AlphaZero s'affranchissait totalement du savoir humain :
 1. **Apprentissage par Renforcement Tabula Rasa** : Aucune partie humaine, aucune bibliothèque d'ouvertures ni table de finales ne lui fut fournie, hormis les règles fondamentales du jeu.
 2. **Auto-apprentissage (Self-Play)** : En disputant des millions de parties contre lui-même, AlphaZero a réinventé en quelques heures des siècles de théorie échiquéenne par pur apprentissage par renforcement.
 3. **Réseau de Neurones Profond à Deux Têtes** : Un unique réseau convolutif profond évalue à la fois la probabilité des meilleurs coups (politique) et les chances de victoire de la position (valeur).
-4. **Recherche Arborescente Monte-Carlo (MCTS)** : Alors que Stockfish 8 calculait 60 millions de coups par seconde, AlphaZero n'en examinait que **60 000 par seconde**. Guidé par son intuition neuronale, il explorait sélectivement et profondément les variantes les plus pertinentes, à l'image des grands maîtres.
+4. **Recherche arborescente Monte-Carlo (MCTS)** : L’article indique environ 80 000 positions par seconde pour AlphaZero et 70 millions pour Stockfish dans la configuration étudiée. Le matériel et les méthodes d’évaluation différaient ; ces chiffres ne comparent donc directement ni le temps d’exécution ni la force de jeu. ([article AlphaZero](https://arxiv.org/abs/1712.01815))
 
 Le style de jeu d'AlphaZero stupéfia le monde des échecs. Des champions qualifièrent son jeu « d'extraterrestre et d'une beauté pure », marqué par une recherche obsessionnelle de l'activité des pièces, n'hésitant pas à sacrifier des pions pour paralyser durablement l'adversaire.
 
-## 5. L'Ère Hybride Moderne : L'Avènement de Stockfish NNUE
+## 5. Moteurs modernes et Stockfish NNUE
 
-AlphaZero prouva l'écrasante supériorité de l'évaluation neuronale, mais nécessitait d'immenses fermes de serveurs TPU. La communauté des développeurs open source releva le défi en inventant l'architecture **NNUE (Efficiently Updatable Neural Network)**.
-
-Créée initialement pour le shogi, la technologie NNUE fut intégrée à Stockfish 12 en 2020 :
-- Elle remplaça les anciennes fonctions d'évaluation codées à la main par un réseau de neurones compact entraîné sur des centaines de millions de positions.
-- Grâce aux instructions vectorielles des processeurs grand public, NNUE s'actualise instantanément lors de l'élagage alpha-bêta, alliant la vitesse de calcul brute à la profondeur d'analyse d'un réseau neuronal.
-
-Aujourd'hui, **Stockfish 16+ NNUE** culmine à plus de **3500 points Elo**, surclassant largement les meilleurs humains de l'histoire (Magnus Carlsen plafonnant à 2882 points).
+Stockfish continue d’être développé comme moteur d’échecs open source. Parue en 2020, la version 12 a associé la recherche alpha-bêta à un réseau d’évaluation NNUE. Le projet a mis en avant son efficacité sur processeur tout en conservant l’évaluation classique. Les classements Elo dépendent du matériel, du contrôle du temps et du protocole de test ; une valeur isolée ne constitue pas un classement universel. ([Stockfish 12](https://stockfishchess.org/blog/2020/stockfish-12/))
 
 ## 6. Conclusion : La Coévolution entre l'Homme et l'IA
 
@@ -113,6 +103,6 @@ De la mécanisation des règles logiques à la force brute de Deep Blue, puis à
 Désormais, l'IA n'est plus perçue comme une rivale hostile, mais comme une source d'inspiration inestimable :
 - Les grands maîtres professionnels s'entraînent quotidiennement avec des moteurs neuronaux pour explorer des nouveautés théoriques.
 - Des ouvertures autrefois jugées passives reprennent vie grâce aux manœuvres atypiques révélées par l'IA (comme l'avancée agressive des pions de tour $h4/a4$).
-- Les algorithmes perfectionnés sur l'échiquier (MCTS, apprentissage par renforcement profond) irriguent aujourd'hui la recherche sur le repliement des protéines (AlphaFold), la synthèse de nouveaux médicaments et la logistique mondiale.
+- L’apprentissage profond est également utilisé hors des échecs, notamment pour les prédictions de structure des protéines d’AlphaFold. Il ne s’agit pas d’une application de la recherche arborescente Monte-Carlo des échecs.
 
 Sur les 64 cases de l'échiquier, l'intelligence humaine et l'intelligence artificielle poursuivent un dialogue fécond qui continue d'éclairer l'avenir des sciences.
