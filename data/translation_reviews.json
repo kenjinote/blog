@@ -95697,6 +95697,16 @@
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/grothendieck/review.zh-tw.json",
       "evidenceHash": "e766d6ec4778e4d375b469dccc2d054776bf88b93ff4cf92a8c670fa33ad0b61"
+    },
+    "post/group-testing-combinatorial-search-dorfman-pooling-disjunct-matrices-information-theory/index.en.md": {
+      "source": "post/group-testing-combinatorial-search-dorfman-pooling-disjunct-matrices-information-theory/index.ja.md",
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "877e85c8006319eb25ed83e98340d8d7e3d2069c5a3feb8c60f821b90ccb0e03",
+      "translationHash": "79cb766c5290593f6d17c45b50798d56d1f663e9029ff3f514759badcf5d120e",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/group-testing-combinatorial-search-dorfman-pooling-disjunct-matrices-information-theory-en.json",
+      "evidenceHash": "199132d108fff29347da5b222498f60c22013f33671740f4345bb88392d0c400"
     }
   },
   "updatedAt": "2026-12-22"
