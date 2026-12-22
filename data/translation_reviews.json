@@ -97352,10 +97352,10 @@
       "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
       "sourceHash": "339ddaf35af13f170cb7cd73ac8fa5e10abae3f5aa78bb8bca2ed31a13738223",
-      "translationHash": "d05e95494820b062c870dbd08d994985cafdca491b8ce6a22178bb9f09c2b1e3",
+      "translationHash": "b2ee0926e6d660f405c61f077f96d1d6a0bd36e2822dd854e0269ee1b6089319",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/gpu-architecture-cuda-parallel-computing/review.json",
-      "evidenceHash": "c2361c436ced8086497894bb8a6f4a07de9717a9619f1634eb18d79bd234da34",
+      "evidenceHash": "6dbc4e2db72f2bdafebffe9eb3b78c5d77301dbcba43c46c2c77c21960d379cd",
       "scopeIncomplete": true
     },
     "post/gpu-architecture-cuda-parallel-computing/index.pt.md": {
@@ -97418,10 +97418,10 @@
       "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
       "sourceHash": "339ddaf35af13f170cb7cd73ac8fa5e10abae3f5aa78bb8bca2ed31a13738223",
-      "translationHash": "857b44f7e31ab2d0ba27380adaa0f2fbd4c05e3a5f6f736db72e90db95ba79f2",
+      "translationHash": "2077760db8359948823a0a280b988f6e07bce1a0c94921cf28ca411a07a9e473",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/gpu-architecture-cuda-parallel-computing/review.json",
-      "evidenceHash": "46387880213a4a42374e5bbbd4a42714b580094e24ceeaa9f67d8c0b79116bee",
+      "evidenceHash": "c9aca9ce5d7fa653c661545b6f85b8dd678b67852b9bd97ad76de117ec35bd90",
       "scopeIncomplete": true
     },
     "post/gpu-architecture-cuda-parallel-computing/index.ru.md": {

@@ -152,7 +152,7 @@ __global__ void transposeSharedOptimized(float *odata, const float *idata, int w
 
 ### 5.3 캐시 계층과 특수 메모리
 - **L1/L2 캐시 정책**: PTX 캐시 연산자는 명령어에 따라 동작이 달라지는 힌트다. `.cg`는 L1을 우회해 전역 수준(L2 이하)에 캐시하고, `.cs`는 스트리밍 또는 우선 퇴출 처리를 나타낸다. 한 번만 사용하는 데이터가 일반적으로 L2를 우회한다는 뜻은 아니다. NVIDIA의 [PTX ISA 캐시 연산자](https://docs.nvidia.com/cuda/parallel-thread-execution/#cache-operators)를 참고하라.
-- **텍스처/서피스 메모리와 상수 메모리**: 텍스처 및 서피스 읽기는 2D 공간 지역성에 최적화된 텍스처 캐시를 사용합니다. 캐시 적중은 DRAM 대역폭 요구를 줄이지만 읽기 지연 시간을 반드시 줄이지는 않습니다. 상수 메모리는 워프의 스레드들이 같은 주소를 읽을 때 효율적으로 처리할 수 있습니다. 서로 다른 주소를 읽는 요청은 분할되어 처리량을 낮출 수 있습니다. [NVIDIA CUDA Programming Guide](https://docs.nvidia.com/cuda/cuda-programming-guide)를 참조하세요.
+- **텍스처/서피스 메모리와 상수 메모리**: 텍스처 및 서피스 읽기는 2D 공간 지역성에 최적화된 텍스처 캐시를 사용합니다. 캐시 적중은 DRAM 대역폭 요구를 줄이지만 읽기 지연 시간을 반드시 줄이지는 않습니다. 상수 메모리는 워프의 스레드들이 같은 주소를 읽을 때 효율적으로 처리할 수 있습니다. 서로 다른 주소를 읽는 요청은 분할되어 처리량을 낮출 수 있습니다. [NVIDIA CUDA Programming Guide](https://docs.nvidia.com/cuda/cuda-programming-guide/)를 참조하세요.
 
 ## 제6장: 딥러닝 시대에서의 GPU의 미래
 
@@ -314,7 +314,7 @@ __global__ void transposeSharedOptimized(float *odata, const float *idata, int w
 
 ### 5.3 캐시 계층과 특수 메모리
 - **L1/L2 캐시 정책**: PTX 캐시 연산자는 명령어에 따라 동작이 달라지는 힌트다. `.cg`는 L1을 우회해 전역 수준(L2 이하)에 캐시하고, `.cs`는 스트리밍 또는 우선 퇴출 처리를 나타낸다. 한 번만 사용하는 데이터가 일반적으로 L2를 우회한다는 뜻은 아니다. NVIDIA의 [PTX ISA 캐시 연산자](https://docs.nvidia.com/cuda/parallel-thread-execution/#cache-operators)를 참고하라.
-- **텍스처/서피스 메모리와 상수 메모리**: 텍스처 및 서피스 읽기는 2D 공간 지역성에 최적화된 텍스처 캐시를 사용합니다. 캐시 적중은 DRAM 대역폭 요구를 줄이지만 읽기 지연 시간을 반드시 줄이지는 않습니다. 상수 메모리는 워프의 스레드들이 같은 주소를 읽을 때 효율적으로 처리할 수 있습니다. 서로 다른 주소를 읽는 요청은 분할되어 처리량을 낮출 수 있습니다. [NVIDIA CUDA Programming Guide](https://docs.nvidia.com/cuda/cuda-programming-guide)를 참조하세요.
+- **텍스처/서피스 메모리와 상수 메모리**: 텍스처 및 서피스 읽기는 2D 공간 지역성에 최적화된 텍스처 캐시를 사용합니다. 캐시 적중은 DRAM 대역폭 요구를 줄이지만 읽기 지연 시간을 반드시 줄이지는 않습니다. 상수 메모리는 워프의 스레드들이 같은 주소를 읽을 때 효율적으로 처리할 수 있습니다. 서로 다른 주소를 읽는 요청은 분할되어 처리량을 낮출 수 있습니다. [NVIDIA CUDA Programming Guide](https://docs.nvidia.com/cuda/cuda-programming-guide/)를 참조하세요.
 
 ## 추보 제6장의 보충: 딥러닝 시대에서의 그래픽스 연산 프로세서의 미래
 
