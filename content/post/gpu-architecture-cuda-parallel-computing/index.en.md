@@ -176,12 +176,11 @@ The foundational technology supporting modern advanced computational science, ar
 ## Supplement Chapter 1: The Divergence in Design Philosophy Between General-Purpose Processors and Graphics Processing Units
 
 ### 1.1 Pursuit of Low Latency vs. Pursuit of High Throughput
-The general-purpose processor (Central Processing Unit) and the graphics processing unit, which is specialized for parallel computing, have fundamentally different design philosophies stemming from their origins. The general-purpose processor has evolved with the supreme mandate of "low latency (minimizing delay)," focusing on "how fast a single task (thread) can be finished." On the other hand, the graphics processing unit pursues "high throughput (maximizing processing volume)," focusing on "how much processing can be completed per unit of time as a whole by bundling massive amounts of tasks."
+CPUs and GPUs are often designed with different balances between latency and throughput. CPUs tend to provide strong per-thread performance for general-purpose work, while GPUs target high throughput when many operations can run in parallel. These are broad tendencies; the actual design varies by architecture, product, and workload.
 
-The general-purpose processor must swiftly handle unpredictable processes such as operating system control, application execution with complex branching conditions, and random interrupt handling from users. For this reason, it is equipped with highly advanced branch prediction circuits, out-of-order execution (a mechanism that executes instructions out of sequence), and huge L1/L2/L3 cache memories, maximizing the performance of a single thread while hiding memory access delays.
+A CPU may use branch prediction, out-of-order execution, and caches to reduce the effects of dependencies and memory waits. The size and implementation of these resources vary across products, and they do not by themselves guarantee higher single-thread performance for every task.
 
-In contrast, the graphics processing unit was originally created to handle highly parallelizable tasks, such as applying the same shading calculations to millions of pixels on a screen. Rather than allocating die area to complex control circuits and huge caches, the choice was made to pack as many simple arithmetic logic units (ALUs) as possible to the absolute limit.
-
+Graphics workloads, including applying shading operations to many elements, historically helped drive GPU development. Modern GPUs also contain caches and control logic. Their designs balance those resources with parallel execution resources according to the design goals; GPUs are not made up only of simple arithmetic units.
 ### 1.2 Die Area Allocation Ratio of Cache, Control Circuits, and ALUs
 How the limited area (transistor budget) of a silicon die (semiconductor chip) is allocated determines the architectural differences between the two.
 

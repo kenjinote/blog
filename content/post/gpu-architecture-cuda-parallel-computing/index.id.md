@@ -177,12 +177,11 @@ Teknologi mendasar yang mendukung ilmu komputasi tingkat lanjut modern, kecerdas
 ## Suplemen Tambahan Bab 1: Titik Percabangan Filosofi Desain Prosesor Komputasi Tujuan Umum dan Prosesor Komputasi Grafis
 
 ### 1.1 Mengejar Latensi Rendah vs Mengejar Throughput Tinggi
-Prosesor komputasi tujuan umum (Central Processing Unit) dan prosesor komputasi grafis, yang dikhususkan untuk komputasi paralel, memiliki filosofi desain yang sangat berbeda sejak awal penciptaannya. Prosesor komputasi tujuan umum telah berevolusi dengan tujuan utama "latensi rendah (meminimalkan penundaan)" yaitu "seberapa cepat menyelesaikan satu tugas (utas)". Di sisi lain, prosesor komputasi grafis mengejar "throughput tinggi (memaksimalkan volume pemrosesan)", yaitu "berapa banyak pemrosesan yang dapat diselesaikan per satuan waktu secara keseluruhan dengan menggabungkan tugas-tugas dalam jumlah besar".
+CPU dan GPU biasanya dirancang dengan keseimbangan yang berbeda antara latensi dan throughput. CPU cenderung memberikan kinerja per-thread yang kuat untuk pekerjaan umum, sedangkan GPU menargetkan throughput tinggi ketika banyak operasi dapat berjalan secara paralel. Ini adalah kecenderungan umum; rancangan sebenarnya bergantung pada arsitektur, produk, dan beban kerja.
 
-Prosesor komputasi tujuan umum harus dengan cepat menangani pemrosesan yang tidak dapat diprediksi, seperti mengendalikan sistem operasi, menjalankan aplikasi dengan kondisi percabangan yang kompleks, dan gangguan acak dari pengguna. Untuk alasan ini, ia dilengkapi dengan sirkuit prediksi percabangan tingkat lanjut, eksekusi out-of-order (mekanisme yang mengeksekusi instruksi di luar urutan), dan cache memori L1/L2/L3 yang sangat besar untuk menyembunyikan penundaan akses memori sambil memaksimalkan kinerja utas tunggal secara ekstrem.
+CPU dapat menggunakan prediksi percabangan, eksekusi out-of-order, dan cache untuk mengurangi dampak dependensi serta waktu tunggu memori. Ukuran dan penerapan sumber daya ini berbeda antarproduk, dan keberadaannya saja tidak menjamin kinerja single-thread yang lebih tinggi untuk setiap tugas.
 
-Sebaliknya, prosesor komputasi grafis pada awalnya diciptakan untuk memproses tugas-tugas yang sangat dapat diparalelkan, seperti menerapkan operasi bayangan yang sama ke jutaan piksel pada layar. Alih-alih mengalokasikan area die untuk sirkuit kontrol yang kompleks atau cache raksasa, ia memilih untuk mengemas unit aritmatika (ALU: Arithmetic Logic Unit) sederhana hingga batas maksimum.
-
+Secara historis, beban kerja grafis, termasuk penerapan operasi shading pada banyak elemen, turut mendorong perkembangan GPU. GPU modern juga memiliki cache dan logika kontrol. Sesuai tujuan desainnya, GPU menyeimbangkan sumber daya tersebut dengan sumber daya untuk eksekusi paralel; GPU tidak hanya terdiri dari unit aritmetika sederhana.
 ### 1.2 Rasio Alokasi Cache, Sirkuit Kontrol, dan ALU pada Area Die
 Bagaimana mengalokasikan area terbatas (anggaran transistor) dari die silikon (chip semikonduktor) sangat menentukan perbedaan arsitektur di antara keduanya.
 
