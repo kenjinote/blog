@@ -30,6 +30,7 @@ jobs:
   # Build job
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 60
     env:
       HUGO_VERSION: 0.139.0
     steps:
@@ -70,6 +71,7 @@ jobs:
             --buildFuture \
             --baseURL "https://kenji.blog/"
       - name: Verify multilingual pages
+        timeout-minutes: 10
         run: python3 scripts/check_multilingual.py public
       - name: Build search index
         run: npm run search:index
