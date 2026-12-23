@@ -9,14 +9,20 @@ from urllib.parse import unquote, urlsplit
 from xml.etree import ElementTree
 
 
-LANGUAGES = {"ja", "en", "zh-cn", "es", "ko", "pt", "zh-tw", "hi", "fr", "de", "ar", "ru", "id"}
+LANGUAGES = {"ja", "en", "zh-cn", "es", "ko", "pt", "zh-tw", "hi", "fr", "de", "ar", "ru", "id", "th"}
+# Hugo publishes Thai HTML with its BCP 47 languageCode (th-TH), while the
+# site's language key and URL prefix remain `th`. Pagefind lowercases the HTML
+# tag when naming its language index.
+SITE_TO_INDEX_LANGUAGE = {"th": "th-th"}
+HTML_TO_SITE_LANGUAGE = {"th-th": "th"}
 NAMESPACE = "{http://www.sitemaps.org/schemas/sitemap/0.9}"
 
 
 def validate(root):
     bundle = root / "pagefind"
     entry = json.loads((bundle / "pagefind-entry.json").read_text(encoding="utf-8"))
-    assert set(entry["languages"]) == LANGUAGES, "Search languages differ from site languages"
+    expected_index_languages = {SITE_TO_INDEX_LANGUAGE.get(language, language) for language in LANGUAGES}
+    assert set(entry["languages"]) == expected_index_languages, "Search languages differ from site languages"
     expected = Counter()
     for sitemap in ElementTree.parse(root / "sitemap.xml").iter(f"{NAMESPACE}loc"):
         sitemap_path = root / unquote(urlsplit(sitemap.text).path).lstrip("/")
@@ -27,10 +33,12 @@ def validate(root):
             html = (root / path.lstrip("/") / "index.html").read_text(encoding="utf-8")
             if "data-pagefind-body" not in html:
                 continue
-            language = re.search(r"<html\b[^>]*\blang=[\"']?([\w-]+)", html).group(1)
+            html_language = re.search(r"<html\b[^>]*\blang=[\"']?([\w-]+)", html).group(1).lower()
+            language = HTML_TO_SITE_LANGUAGE.get(html_language, html_language)
             expected[language] += 1
     for language in sorted(LANGUAGES):
-        details = entry["languages"][language]
+        index_language = SITE_TO_INDEX_LANGUAGE.get(language, language)
+        details = entry["languages"][index_language]
         assert expected[language] > 0, f"No published articles found for {language}"
         assert details["page_count"] == expected[language], (
             f"{language}: indexed {details['page_count']}, expected {expected[language]}"
