@@ -76,3 +76,9 @@ id:
   missing: Halaman ini belum tersedia dalam bahasa yang dipilih. Anda dapat melanjutkan membaca di sini.
   home: Kunjungi beranda dalam bahasa yang dipilih
   noScript: 'Bahasa yang tersedia untuk halaman ini:'
+th:
+  label: ภาษา
+  unavailable: ไม่มีคำแปล
+  missing: หน้านี้ยังไม่มีฉบับแปลเป็นภาษาที่เลือก คุณสามารถอ่านต่อที่หน้านี้ได้
+  home: ไปยังหน้าแรกของภาษาที่เลือก
+  noScript: 'ภาษาของหน้านี้ที่มีให้บริการ:'

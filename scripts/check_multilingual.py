@@ -9,6 +9,13 @@ from xml.etree import ElementTree
 NS = "{http://www.sitemaps.org/schemas/sitemap/0.9}"
 
 
+def language_matches(hreflang, html_lang):
+    """Match an HTML language tag to an equal or more general hreflang."""
+    hreflang = hreflang.casefold().replace("_", "-")
+    html_lang = html_lang.casefold().replace("_", "-")
+    return html_lang == hreflang or ("-" not in hreflang and html_lang.split("-", 1)[0] == hreflang)
+
+
 class PageParser(HTMLParser):
     def __init__(self):
         super().__init__()
@@ -72,7 +79,9 @@ def validate(root):
         try:
             parser.feed(prefix.split("</aside>", 1)[0] + "</aside>")
             assert parser.canonical == url, f"Canonical differs from sitemap: {parser.canonical}"
-            assert parser.alternates.get(parser.language) == url, "Missing self hreflang"
+            self_hreflang = next((code for code in parser.alternates
+                                  if code != "x-default" and language_matches(code, parser.language)), None)
+            assert self_hreflang and parser.alternates[self_hreflang] == url, "Missing self hreflang"
             assert parser.status, "Missing untranslated-page notice"
             assert parser.options, "Missing language selector"
             for language, target in parser.options.items():
@@ -88,7 +97,7 @@ def validate(root):
             assert urlsplit(target).scheme == "https", f"Non-HTTPS alternate: {target}"
             assert target in pages, f"Alternate missing from sitemap: {url} -> {target}"
             target_language, target_alternates = pages[target]
-            assert language == "x-default" or target_language == language, f"Wrong target language: {target}"
+            assert language == "x-default" or language_matches(language, target_language), f"Wrong target language: {target}"
             assert target_alternates == alternates, f"Non-reciprocal translation group: {url} -> {target}"
     print(f"Multilingual verified: {len(pages)} pages; unique, reciprocal hreflang and matching sidebar URLs")
 
