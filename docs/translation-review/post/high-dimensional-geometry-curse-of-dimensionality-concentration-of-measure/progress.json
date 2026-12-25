@@ -59,7 +59,8 @@
     "Rechecked section 2 in the Japanese source, full English edition, and all 11 concise translations. Fixed the Japanese inside/outside unit-ball wording, corrected the d=1000 table values in Japanese and English from the exact Gamma-function formula (volume 3.08e-886, surface area 3.08e-883, cube-volume ratio 2.87e-1187, unit-volume radius 7.683), aligned all translated sphere-cap exponents with d-1, clarified the spherical inner-product CLT scaling, corrected Gaussian fixed-radius probability statements, and removed an unjustified exact equality for Gaussian norm concentration.",
     "Compared the concise section 2 in all 11 available translations with the full Japanese/English concentration section. Made the Gaussian claim explicit as P(||x||_2 <= R) -> 0 for each fixed R as d -> infinity across all editions (using existing equivalent wording in Korean and both Chinese editions), and removed a duplicated contradictory k-NN clause in Russian. Checked the scoped render contains the new formula in all 11 translated pages.",
     "Compared the JL/manifold summary in all 11 available translations with the Japanese and full English section 5. Added the high-probability qualifier for Gaussian random projections across all translations; removed German wording that said distances were preserved exactly; corrected Korean and both Chinese claims that JL directly provides compressed-sensing or LSH guarantees, clarifying their separate assumptions and guarantees.",
-    "Corrected all 11 translated summary tables that called the Gaussian origin “empty”; they now state the fixed-radius probability limit P(||X||_2 <= R) -> 0, matching the full article and avoiding an absolute no-samples claim."
+    "Corrected all 11 translated summary tables that called the Gaussian origin “empty”; they now state the fixed-radius probability limit P(||X||_2 <= R) -> 0, matching the full article and avoiding an absolute no-samples claim.",
+    "Compared the Japanese and English full-edition bibliography link sets: each has the same 8 unique outbound URLs, and all 8 render as links in both scoped pages. Checked each endpoint; seven returned HTTP 200. The Aggarwal DOI resolves toward Springer, whose endpoint returned HTTP 503 in this environment; publisher/search metadata matched the cited paper, so the DOI is not classified as dead and needs a later recheck."
   ],
   "verification": {
     "renderEvidence": "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/render-check-2026-12-25.json",
@@ -92,7 +93,8 @@
     "section6Evidence": "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/section6-check-2026-12-25.json",
     "section1Evidence": "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/section1-check-2026-12-25.json",
     "section3LocalizedEvidence": "section3-localized-check-2026-12-25.json",
-    "section4LocalizedEvidence": "section4-localized-check-2026-12-25.json"
+    "section4LocalizedEvidence": "section4-localized-check-2026-12-25.json",
+    "bibliographyLinksEvidence": "bibliography-links-check-2026-12-25.json"
   },
   "remaining": [
     "Compare the complete Japanese source and each available translation line by line, including all meaning, terminology, equations, code, and references/links.",
@@ -104,7 +106,8 @@
     "Continue verifying all references and links across the full Japanese and English articles and all available translations; section 6 bibliography review is partial.",
     "Complete line-by-line meaning, terminology, equation, code, and link checks for all sections in the Japanese source and every available translation; no available translation is fully reviewed or ledger-attested yet.",
     "Review the deployed article pages after a published build.",
-    "Investigate Portuguese UI-string and JSON-home-layout warnings from the full-site build."
+    "Investigate Portuguese UI-string and JSON-home-layout warnings from the full-site build.",
+    "Recheck the Aggarwal et al. Springer DOI when the publisher endpoint is available; its canonical DOI was confirmed but the endpoint returned HTTP 503 during this audit."
   ],
   "limitations": [
     "This is an in-progress record, not a full-scope review or ledger attestation.",

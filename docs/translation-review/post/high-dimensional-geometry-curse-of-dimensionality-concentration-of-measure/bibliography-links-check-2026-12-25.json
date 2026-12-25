@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "checkedAt": "2026-12-25",
+  "reviewer": "Codex (AI)",
+  "scope": "Outbound bibliography links in the full Japanese and English editions, plus generated link rendering.",
+  "result": {
+    "japaneseUniqueOutboundUrls": 8,
+    "englishUniqueOutboundUrls": 8,
+    "setsMatch": true,
+    "renderedOutboundLinks": {
+      "ja": 8,
+      "en": 8
+    },
+    "httpChecks": [
+      {
+        "url": "https://doi.org/10.1016/S0022-0000(03)00025-4",
+        "status": 200,
+        "target": "Elsevier / ScienceDirect; title and journal metadata matched Achlioptas (2003)"
+      },
+      {
+        "url": "https://doi.org/10.1007/3-540-44503-X_27",
+        "status": 503,
+        "target": "Springer endpoint returned 503; DOI/title association was corroborated by publisher-indexed citations"
+      },
+      {
+        "url": "https://doi.org/10.1214/074921707000000148",
+        "status": 200,
+        "target": "Project Euclid"
+      },
+      {
+        "url": "https://proceedings.mlr.press/v38/choromanska15.html",
+        "status": 200,
+        "target": "PMLR; title, authors, venue, volume and pages matched"
+      },
+      {
+        "url": "https://doi.org/10.1214/aos/1015957395",
+        "status": 200,
+        "target": "Project Euclid"
+      },
+      {
+        "url": "https://www.jmlr.org/papers/v9/vandermaaten08a.html",
+        "status": 200,
+        "target": "JMLR; title, authors, volume, issue, pages and year matched"
+      },
+      {
+        "url": "https://doi.org/10.21105/joss.00861",
+        "status": 200,
+        "target": "JOSS; title, authors, volume, issue, article number and year matched"
+      },
+      {
+        "url": "https://arxiv.org/abs/2209.10652",
+        "status": 200,
+        "target": "arXiv; title and author list matched"
+      }
+    ]
+  },
+  "limitations": [
+    "Springer returned HTTP 503 from this environment; this does not establish that the canonical DOI is dead. Recheck publisher access later.",
+    "This checks existing URLs only; references without URLs and deployed-page behavior remain outside this check."
+  ]
+}
