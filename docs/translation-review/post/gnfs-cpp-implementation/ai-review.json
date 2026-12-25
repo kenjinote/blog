@@ -1,0 +1,459 @@
+{
+  "version": 1,
+  "article": "GNFS C++ Educational Skeleton",
+  "reviewedAt": "2026-12-26",
+  "source": "post/gnfs-cpp-implementation/index.md",
+  "sourceHash": "570bdf111639c31f804fc4650b2cc47e098ec288a890a09a315e71e4ce7187b4",
+  "scope": "Complete Japanese source and all 12 translations. Checked the introduction, seven numbered sections, conclusion, five display equations, six code blocks, terminology, and all article links. Verified that the sample is an educational skeleton and does not factor inputs. Corrected stale or overstated claims about polynomial irreducibility, RSA-270, sieve bounds and cache behavior, partial relations, filtering, Block Wiedemann parallelism, ideal squares, quadratic-character constraints, and gcd-based factor extraction.",
+  "findings": [
+    "Replaced the unsupported claim that a single gcd always yields a factor; the text and examples now test both gcd(X-Y,N) and gcd(X+Y,N), and note that a dependency may be trivial.",
+    "Clarified that base-m expansion does not guarantee polynomial irreducibility and that practical sieving may combine partial relations with large-prime cofactors.",
+    "Removed unsupported cache-fit, fixed-bound, matrix-densification, and perfect-parallelization claims.",
+    "Aligned code output and comments with the placeholder behavior; all six C++ blocks have the same structure across editions.",
+    "Fixed split link labels and checked all unique article targets; every target returned HTTP 200."
+  ],
+  "references": [
+    {
+      "title": "CADO-NFS official project site",
+      "url": "https://cado-nfs.gitlabpages.inria.fr/"
+    },
+    {
+      "title": "Emmanuel Thomé, Square Root Algorithms for the Number Field Sieve",
+      "url": "https://members.loria.fr/EThome/files/nfs-sqrt.pdf"
+    }
+  ],
+  "reviews": {
+    "post/gnfs-cpp-implementation/index.en.md": {
+      "source": "post/gnfs-cpp-implementation/index.md",
+      "sourceHash": "570bdf111639c31f804fc4650b2cc47e098ec288a890a09a315e71e4ce7187b4",
+      "translationHash": "dce2e7bbe23ba76a2ad41a31fa338215cad7fb7aaa1c6e2a13a03b5efa0ef553",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete en edition with the Japanese source across all seven numbered sections, conclusion, five display equations, six C++ examples, terminology, and links. Corrected inaccurate factor-extraction claims, polynomial irreducibility assumptions, sieve/cache assertions, filtering descriptions, and algebraic-square-root explanations. The code is labeled as a non-working educational skeleton.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the full Japanese source and this complete translation. Corrected contradictions between the educational-skeleton notice and earlier factorization-success claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Compared GNFS stage names, polynomial selection, factor bases, smooth and partial relations, special-q lattice sieving, filtering, singleton removal, clique merging, GF(2), Block Wiedemann, quadratic characters, and algebraic square roots."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the five display equations, the evaluation map into Z/NZ, irreducibility caveat, dependency conditions, and both gcd(X-Y,N) and gcd(X+Y,N) factor candidates."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all six C++ examples across the editions after removing comments and string literals. Marked omitted or placeholder computations and aligned the examples to try both gcd signs. The skeleton was not compiled or executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared translated internal links and the CADO-NFS reference, repaired split link labels, and sent HTTP HEAD requests to all unique targets; each returned HTTP 200."
+        }
+      },
+      "limitations": [
+        "Review performed by Codex (AI); a native-language editor and number-theory specialist have not confirmed idiom or specialist terminology.",
+        "This record applies only to the exact source and translation hashes listed here.",
+        "The C++ examples are educational placeholders and were not compiled or executed; this review does not validate a production GNFS implementation."
+      ]
+    },
+    "post/gnfs-cpp-implementation/index.zh-cn.md": {
+      "source": "post/gnfs-cpp-implementation/index.md",
+      "sourceHash": "570bdf111639c31f804fc4650b2cc47e098ec288a890a09a315e71e4ce7187b4",
+      "translationHash": "d28b4aa1d3c1804b9e5352486ca754fab8c7c3cf3c0098c58f3ef2649be2a101",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete zh-cn edition with the Japanese source across all seven numbered sections, conclusion, five display equations, six C++ examples, terminology, and links. Corrected inaccurate factor-extraction claims, polynomial irreducibility assumptions, sieve/cache assertions, filtering descriptions, and algebraic-square-root explanations. The code is labeled as a non-working educational skeleton.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the full Japanese source and this complete translation. Corrected contradictions between the educational-skeleton notice and earlier factorization-success claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Compared GNFS stage names, polynomial selection, factor bases, smooth and partial relations, special-q lattice sieving, filtering, singleton removal, clique merging, GF(2), Block Wiedemann, quadratic characters, and algebraic square roots."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the five display equations, the evaluation map into Z/NZ, irreducibility caveat, dependency conditions, and both gcd(X-Y,N) and gcd(X+Y,N) factor candidates."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all six C++ examples across the editions after removing comments and string literals. Marked omitted or placeholder computations and aligned the examples to try both gcd signs. The skeleton was not compiled or executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared translated internal links and the CADO-NFS reference, repaired split link labels, and sent HTTP HEAD requests to all unique targets; each returned HTTP 200."
+        }
+      },
+      "limitations": [
+        "Review performed by Codex (AI); a native-language editor and number-theory specialist have not confirmed idiom or specialist terminology.",
+        "This record applies only to the exact source and translation hashes listed here.",
+        "The C++ examples are educational placeholders and were not compiled or executed; this review does not validate a production GNFS implementation."
+      ]
+    },
+    "post/gnfs-cpp-implementation/index.es.md": {
+      "source": "post/gnfs-cpp-implementation/index.md",
+      "sourceHash": "570bdf111639c31f804fc4650b2cc47e098ec288a890a09a315e71e4ce7187b4",
+      "translationHash": "fcaa55c4fa822eeed795d814ea076dfcfd2a7523496937caa3a70c63b430fad9",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete es edition with the Japanese source across all seven numbered sections, conclusion, five display equations, six C++ examples, terminology, and links. Corrected inaccurate factor-extraction claims, polynomial irreducibility assumptions, sieve/cache assertions, filtering descriptions, and algebraic-square-root explanations. The code is labeled as a non-working educational skeleton.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the full Japanese source and this complete translation. Corrected contradictions between the educational-skeleton notice and earlier factorization-success claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Compared GNFS stage names, polynomial selection, factor bases, smooth and partial relations, special-q lattice sieving, filtering, singleton removal, clique merging, GF(2), Block Wiedemann, quadratic characters, and algebraic square roots."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the five display equations, the evaluation map into Z/NZ, irreducibility caveat, dependency conditions, and both gcd(X-Y,N) and gcd(X+Y,N) factor candidates."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all six C++ examples across the editions after removing comments and string literals. Marked omitted or placeholder computations and aligned the examples to try both gcd signs. The skeleton was not compiled or executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared translated internal links and the CADO-NFS reference, repaired split link labels, and sent HTTP HEAD requests to all unique targets; each returned HTTP 200."
+        }
+      },
+      "limitations": [
+        "Review performed by Codex (AI); a native-language editor and number-theory specialist have not confirmed idiom or specialist terminology.",
+        "This record applies only to the exact source and translation hashes listed here.",
+        "The C++ examples are educational placeholders and were not compiled or executed; this review does not validate a production GNFS implementation."
+      ]
+    },
+    "post/gnfs-cpp-implementation/index.ko.md": {
+      "source": "post/gnfs-cpp-implementation/index.md",
+      "sourceHash": "570bdf111639c31f804fc4650b2cc47e098ec288a890a09a315e71e4ce7187b4",
+      "translationHash": "ffe88961a718140d637c88c10647ec075be90dac6d2944765a4e4ed0a59e6076",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete ko edition with the Japanese source across all seven numbered sections, conclusion, five display equations, six C++ examples, terminology, and links. Corrected inaccurate factor-extraction claims, polynomial irreducibility assumptions, sieve/cache assertions, filtering descriptions, and algebraic-square-root explanations. The code is labeled as a non-working educational skeleton.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the full Japanese source and this complete translation. Corrected contradictions between the educational-skeleton notice and earlier factorization-success claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Compared GNFS stage names, polynomial selection, factor bases, smooth and partial relations, special-q lattice sieving, filtering, singleton removal, clique merging, GF(2), Block Wiedemann, quadratic characters, and algebraic square roots."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the five display equations, the evaluation map into Z/NZ, irreducibility caveat, dependency conditions, and both gcd(X-Y,N) and gcd(X+Y,N) factor candidates."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all six C++ examples across the editions after removing comments and string literals. Marked omitted or placeholder computations and aligned the examples to try both gcd signs. The skeleton was not compiled or executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared translated internal links and the CADO-NFS reference, repaired split link labels, and sent HTTP HEAD requests to all unique targets; each returned HTTP 200."
+        }
+      },
+      "limitations": [
+        "Review performed by Codex (AI); a native-language editor and number-theory specialist have not confirmed idiom or specialist terminology.",
+        "This record applies only to the exact source and translation hashes listed here.",
+        "The C++ examples are educational placeholders and were not compiled or executed; this review does not validate a production GNFS implementation."
+      ]
+    },
+    "post/gnfs-cpp-implementation/index.pt.md": {
+      "source": "post/gnfs-cpp-implementation/index.md",
+      "sourceHash": "570bdf111639c31f804fc4650b2cc47e098ec288a890a09a315e71e4ce7187b4",
+      "translationHash": "37b91aab53216f6ee60ab449b07e447ac5f3afca81d48aa54639b12df3c1bcb1",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete pt edition with the Japanese source across all seven numbered sections, conclusion, five display equations, six C++ examples, terminology, and links. Corrected inaccurate factor-extraction claims, polynomial irreducibility assumptions, sieve/cache assertions, filtering descriptions, and algebraic-square-root explanations. The code is labeled as a non-working educational skeleton.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the full Japanese source and this complete translation. Corrected contradictions between the educational-skeleton notice and earlier factorization-success claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Compared GNFS stage names, polynomial selection, factor bases, smooth and partial relations, special-q lattice sieving, filtering, singleton removal, clique merging, GF(2), Block Wiedemann, quadratic characters, and algebraic square roots."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the five display equations, the evaluation map into Z/NZ, irreducibility caveat, dependency conditions, and both gcd(X-Y,N) and gcd(X+Y,N) factor candidates."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all six C++ examples across the editions after removing comments and string literals. Marked omitted or placeholder computations and aligned the examples to try both gcd signs. The skeleton was not compiled or executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared translated internal links and the CADO-NFS reference, repaired split link labels, and sent HTTP HEAD requests to all unique targets; each returned HTTP 200."
+        }
+      },
+      "limitations": [
+        "Review performed by Codex (AI); a native-language editor and number-theory specialist have not confirmed idiom or specialist terminology.",
+        "This record applies only to the exact source and translation hashes listed here.",
+        "The C++ examples are educational placeholders and were not compiled or executed; this review does not validate a production GNFS implementation."
+      ]
+    },
+    "post/gnfs-cpp-implementation/index.zh-tw.md": {
+      "source": "post/gnfs-cpp-implementation/index.md",
+      "sourceHash": "570bdf111639c31f804fc4650b2cc47e098ec288a890a09a315e71e4ce7187b4",
+      "translationHash": "ca77cb360ed45000049e9d123f21931a23539b06037880fe78a3db8f9a9f56e1",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete zh-tw edition with the Japanese source across all seven numbered sections, conclusion, five display equations, six C++ examples, terminology, and links. Corrected inaccurate factor-extraction claims, polynomial irreducibility assumptions, sieve/cache assertions, filtering descriptions, and algebraic-square-root explanations. The code is labeled as a non-working educational skeleton.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the full Japanese source and this complete translation. Corrected contradictions between the educational-skeleton notice and earlier factorization-success claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Compared GNFS stage names, polynomial selection, factor bases, smooth and partial relations, special-q lattice sieving, filtering, singleton removal, clique merging, GF(2), Block Wiedemann, quadratic characters, and algebraic square roots."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the five display equations, the evaluation map into Z/NZ, irreducibility caveat, dependency conditions, and both gcd(X-Y,N) and gcd(X+Y,N) factor candidates."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all six C++ examples across the editions after removing comments and string literals. Marked omitted or placeholder computations and aligned the examples to try both gcd signs. The skeleton was not compiled or executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared translated internal links and the CADO-NFS reference, repaired split link labels, and sent HTTP HEAD requests to all unique targets; each returned HTTP 200."
+        }
+      },
+      "limitations": [
+        "Review performed by Codex (AI); a native-language editor and number-theory specialist have not confirmed idiom or specialist terminology.",
+        "This record applies only to the exact source and translation hashes listed here.",
+        "The C++ examples are educational placeholders and were not compiled or executed; this review does not validate a production GNFS implementation."
+      ]
+    },
+    "post/gnfs-cpp-implementation/index.hi.md": {
+      "source": "post/gnfs-cpp-implementation/index.md",
+      "sourceHash": "570bdf111639c31f804fc4650b2cc47e098ec288a890a09a315e71e4ce7187b4",
+      "translationHash": "9abc7b388279f5d515d50be1df6213f50407e3ae1ba58781e19ed6100bcb247f",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete hi edition with the Japanese source across all seven numbered sections, conclusion, five display equations, six C++ examples, terminology, and links. Corrected inaccurate factor-extraction claims, polynomial irreducibility assumptions, sieve/cache assertions, filtering descriptions, and algebraic-square-root explanations. The code is labeled as a non-working educational skeleton.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the full Japanese source and this complete translation. Corrected contradictions between the educational-skeleton notice and earlier factorization-success claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Compared GNFS stage names, polynomial selection, factor bases, smooth and partial relations, special-q lattice sieving, filtering, singleton removal, clique merging, GF(2), Block Wiedemann, quadratic characters, and algebraic square roots."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the five display equations, the evaluation map into Z/NZ, irreducibility caveat, dependency conditions, and both gcd(X-Y,N) and gcd(X+Y,N) factor candidates."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all six C++ examples across the editions after removing comments and string literals. Marked omitted or placeholder computations and aligned the examples to try both gcd signs. The skeleton was not compiled or executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared translated internal links and the CADO-NFS reference, repaired split link labels, and sent HTTP HEAD requests to all unique targets; each returned HTTP 200."
+        }
+      },
+      "limitations": [
+        "Review performed by Codex (AI); a native-language editor and number-theory specialist have not confirmed idiom or specialist terminology.",
+        "This record applies only to the exact source and translation hashes listed here.",
+        "The C++ examples are educational placeholders and were not compiled or executed; this review does not validate a production GNFS implementation."
+      ]
+    },
+    "post/gnfs-cpp-implementation/index.fr.md": {
+      "source": "post/gnfs-cpp-implementation/index.md",
+      "sourceHash": "570bdf111639c31f804fc4650b2cc47e098ec288a890a09a315e71e4ce7187b4",
+      "translationHash": "cfe9fbc7640bf03a0b9a7fee72211c46ac2df408edf972cb1d6b1e9e423280cc",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete fr edition with the Japanese source across all seven numbered sections, conclusion, five display equations, six C++ examples, terminology, and links. Corrected inaccurate factor-extraction claims, polynomial irreducibility assumptions, sieve/cache assertions, filtering descriptions, and algebraic-square-root explanations. The code is labeled as a non-working educational skeleton.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the full Japanese source and this complete translation. Corrected contradictions between the educational-skeleton notice and earlier factorization-success claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Compared GNFS stage names, polynomial selection, factor bases, smooth and partial relations, special-q lattice sieving, filtering, singleton removal, clique merging, GF(2), Block Wiedemann, quadratic characters, and algebraic square roots."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the five display equations, the evaluation map into Z/NZ, irreducibility caveat, dependency conditions, and both gcd(X-Y,N) and gcd(X+Y,N) factor candidates."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all six C++ examples across the editions after removing comments and string literals. Marked omitted or placeholder computations and aligned the examples to try both gcd signs. The skeleton was not compiled or executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared translated internal links and the CADO-NFS reference, repaired split link labels, and sent HTTP HEAD requests to all unique targets; each returned HTTP 200."
+        }
+      },
+      "limitations": [
+        "Review performed by Codex (AI); a native-language editor and number-theory specialist have not confirmed idiom or specialist terminology.",
+        "This record applies only to the exact source and translation hashes listed here.",
+        "The C++ examples are educational placeholders and were not compiled or executed; this review does not validate a production GNFS implementation."
+      ]
+    },
+    "post/gnfs-cpp-implementation/index.de.md": {
+      "source": "post/gnfs-cpp-implementation/index.md",
+      "sourceHash": "570bdf111639c31f804fc4650b2cc47e098ec288a890a09a315e71e4ce7187b4",
+      "translationHash": "3d9978f954e2a80e0d88b26fa391409b21bc6502adab94ae92c65896637b6248",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete de edition with the Japanese source across all seven numbered sections, conclusion, five display equations, six C++ examples, terminology, and links. Corrected inaccurate factor-extraction claims, polynomial irreducibility assumptions, sieve/cache assertions, filtering descriptions, and algebraic-square-root explanations. The code is labeled as a non-working educational skeleton.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the full Japanese source and this complete translation. Corrected contradictions between the educational-skeleton notice and earlier factorization-success claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Compared GNFS stage names, polynomial selection, factor bases, smooth and partial relations, special-q lattice sieving, filtering, singleton removal, clique merging, GF(2), Block Wiedemann, quadratic characters, and algebraic square roots."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the five display equations, the evaluation map into Z/NZ, irreducibility caveat, dependency conditions, and both gcd(X-Y,N) and gcd(X+Y,N) factor candidates."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all six C++ examples across the editions after removing comments and string literals. Marked omitted or placeholder computations and aligned the examples to try both gcd signs. The skeleton was not compiled or executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared translated internal links and the CADO-NFS reference, repaired split link labels, and sent HTTP HEAD requests to all unique targets; each returned HTTP 200."
+        }
+      },
+      "limitations": [
+        "Review performed by Codex (AI); a native-language editor and number-theory specialist have not confirmed idiom or specialist terminology.",
+        "This record applies only to the exact source and translation hashes listed here.",
+        "The C++ examples are educational placeholders and were not compiled or executed; this review does not validate a production GNFS implementation."
+      ]
+    },
+    "post/gnfs-cpp-implementation/index.ar.md": {
+      "source": "post/gnfs-cpp-implementation/index.md",
+      "sourceHash": "570bdf111639c31f804fc4650b2cc47e098ec288a890a09a315e71e4ce7187b4",
+      "translationHash": "efb56402005801773437da234ffc3c6f482ff7eec7dfb16e5d1edc37c25c016d",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete ar edition with the Japanese source across all seven numbered sections, conclusion, five display equations, six C++ examples, terminology, and links. Corrected inaccurate factor-extraction claims, polynomial irreducibility assumptions, sieve/cache assertions, filtering descriptions, and algebraic-square-root explanations. The code is labeled as a non-working educational skeleton.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the full Japanese source and this complete translation. Corrected contradictions between the educational-skeleton notice and earlier factorization-success claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Compared GNFS stage names, polynomial selection, factor bases, smooth and partial relations, special-q lattice sieving, filtering, singleton removal, clique merging, GF(2), Block Wiedemann, quadratic characters, and algebraic square roots."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the five display equations, the evaluation map into Z/NZ, irreducibility caveat, dependency conditions, and both gcd(X-Y,N) and gcd(X+Y,N) factor candidates."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all six C++ examples across the editions after removing comments and string literals. Marked omitted or placeholder computations and aligned the examples to try both gcd signs. The skeleton was not compiled or executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared translated internal links and the CADO-NFS reference, repaired split link labels, and sent HTTP HEAD requests to all unique targets; each returned HTTP 200."
+        }
+      },
+      "limitations": [
+        "Review performed by Codex (AI); a native-language editor and number-theory specialist have not confirmed idiom or specialist terminology.",
+        "This record applies only to the exact source and translation hashes listed here.",
+        "The C++ examples are educational placeholders and were not compiled or executed; this review does not validate a production GNFS implementation."
+      ]
+    },
+    "post/gnfs-cpp-implementation/index.ru.md": {
+      "source": "post/gnfs-cpp-implementation/index.md",
+      "sourceHash": "570bdf111639c31f804fc4650b2cc47e098ec288a890a09a315e71e4ce7187b4",
+      "translationHash": "bacb3eb2f4a7ab586db52bbf527fea74ee8d9901158f7a9bb6623a827a3efac9",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete ru edition with the Japanese source across all seven numbered sections, conclusion, five display equations, six C++ examples, terminology, and links. Corrected inaccurate factor-extraction claims, polynomial irreducibility assumptions, sieve/cache assertions, filtering descriptions, and algebraic-square-root explanations. The code is labeled as a non-working educational skeleton.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the full Japanese source and this complete translation. Corrected contradictions between the educational-skeleton notice and earlier factorization-success claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Compared GNFS stage names, polynomial selection, factor bases, smooth and partial relations, special-q lattice sieving, filtering, singleton removal, clique merging, GF(2), Block Wiedemann, quadratic characters, and algebraic square roots."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the five display equations, the evaluation map into Z/NZ, irreducibility caveat, dependency conditions, and both gcd(X-Y,N) and gcd(X+Y,N) factor candidates."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all six C++ examples across the editions after removing comments and string literals. Marked omitted or placeholder computations and aligned the examples to try both gcd signs. The skeleton was not compiled or executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared translated internal links and the CADO-NFS reference, repaired split link labels, and sent HTTP HEAD requests to all unique targets; each returned HTTP 200."
+        }
+      },
+      "limitations": [
+        "Review performed by Codex (AI); a native-language editor and number-theory specialist have not confirmed idiom or specialist terminology.",
+        "This record applies only to the exact source and translation hashes listed here.",
+        "The C++ examples are educational placeholders and were not compiled or executed; this review does not validate a production GNFS implementation."
+      ]
+    },
+    "post/gnfs-cpp-implementation/index.id.md": {
+      "source": "post/gnfs-cpp-implementation/index.md",
+      "sourceHash": "570bdf111639c31f804fc4650b2cc47e098ec288a890a09a315e71e4ce7187b4",
+      "translationHash": "c4524e5709d07218188b4d6503d50cedfe385f0a7672db1c4731fa888104bbaa",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete id edition with the Japanese source across all seven numbered sections, conclusion, five display equations, six C++ examples, terminology, and links. Corrected inaccurate factor-extraction claims, polynomial irreducibility assumptions, sieve/cache assertions, filtering descriptions, and algebraic-square-root explanations. The code is labeled as a non-working educational skeleton.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the full Japanese source and this complete translation. Corrected contradictions between the educational-skeleton notice and earlier factorization-success claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Compared GNFS stage names, polynomial selection, factor bases, smooth and partial relations, special-q lattice sieving, filtering, singleton removal, clique merging, GF(2), Block Wiedemann, quadratic characters, and algebraic square roots."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the five display equations, the evaluation map into Z/NZ, irreducibility caveat, dependency conditions, and both gcd(X-Y,N) and gcd(X+Y,N) factor candidates."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all six C++ examples across the editions after removing comments and string literals. Marked omitted or placeholder computations and aligned the examples to try both gcd signs. The skeleton was not compiled or executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared translated internal links and the CADO-NFS reference, repaired split link labels, and sent HTTP HEAD requests to all unique targets; each returned HTTP 200."
+        }
+      },
+      "limitations": [
+        "Review performed by Codex (AI); a native-language editor and number-theory specialist have not confirmed idiom or specialist terminology.",
+        "This record applies only to the exact source and translation hashes listed here.",
+        "The C++ examples are educational placeholders and were not compiled or executed; this review does not validate a production GNFS implementation."
+      ]
+    }
+  }
+}

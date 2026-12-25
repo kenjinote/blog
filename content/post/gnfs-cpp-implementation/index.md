@@ -1,30 +1,27 @@
 ---
-title: '一般数体篩法（GNFS）をC++で実装｜RSA暗号解読アルゴリズムの仕組み'
-date: "2026-09-24T19:44:38+09:00"
+title: "一般数体篩法（GNFS）の仕組みをC++の学習用骨格で解説"
 slug: "gnfs-cpp-implementation"
 date: 2026-09-05T13:04:59+09:00
 tags: ["GNFS", "C++", "RSA", "数学", "暗号"]
 draft: false
 image: "eyecatch.jpg"
 categories: ["math-cryptography-quantum"]
-description: 'RSA暗号の解読に使われる素因数分解アルゴリズム「一般数体篩法（GNFS）」の仕組みをC++の実装コード付きで徹底解説。Boostライブラリを活用した計算ロジックや代数的整数論の深淵に迫る、プログラミング好き必見の内容です。'
+description: "一般数体篩法（GNFS）の主要5段階を概説します。掲載コードは処理の流れを示す教育用の骨格で、実際の素因数分解は行いません。"
 ---
 
-# 【完全解剖】最強の暗号解読アルゴリズム「GNFS」をC++で実装して理解する
+# GNFSの5段階を学ぶ：C++の教育用スケルトン
 
-現代のインターネットを根底から支えている「[RSA](https://kenji.blog/p/modern-cryptography-public-key-hash-signature/)暗号」。その堅牢性は「巨大な合成数を素因数分解することは、現在のコンピュータでは事実上不可能である」という数学的信念に依存しています。
+現代の[RSA公開鍵](https://kenji.blog/p/modern-cryptography-public-key-hash-signature/)では、法 $N=pq$ は二つの大きな素数の積です。一般数体篩法（GNFS）は、大きな整数を分解するための代表的な古典アルゴリズムです。RSAの安全性は、鍵の法を現実的な計算資源で因数分解することが難しい点に依存します。
 
-しかし、人類は決して諦めていません。現在、古典コンピュータ（[量子コンピュータ](https://kenji.blog/p/quantum-computing-shors-algorithm/)ではない通常のコンピュータ）において、巨大な素因数分解を行うための **人類最強・最先端のアルゴリズム ** が存在します。それが ** 「一般数体篩法（GNFS：General Number Field Sieve）」** です。
-
-本記事では、このGNFSの最先端の計算ロジックを、C++（Boostライブラリの多倍長整数 `boost::multiprecision` を使用）で厳密にモデル化した実装コードを全公開し、その裏側にある「代数的整数論」の深淵を徹底的に解説します。
-
-数学の神秘と、それをねじ伏せるコンピュータサイエンスの力技を、ぜひソースコードとともに堪能してください。
+この記事ではGNFSの5段階を概説し、各段階の役割を示すC++の学習用骨格を掲載します。
 
 ---
 
-## 1. GNFS 最先端ロジック・フレームワーク（全ソースコード）
+注意：以下のコードはGNFSソルバーではなく、5段階の名前とデータの流れを示す学習用の骨組みです。素数基底生成、篩、フィルタリング、ヌル空間計算、代数的平方根計算は省略またはダミーで、入力 N の因数分解は成功しません。実用実装については[CADO-NFS](https://cado-nfs.gitlabpages.inria.fr/)を参照してください。
 
-まずは、今回解説するGNFSのC++実装の全貌を掲載します。実際の数体篩法（CADO-NFSなど）は数十万行に及ぶ超巨大な[分散システム](https://kenji.blog/p/cap-theorem-distributed-systems/)ですが、本コードはGNFSを構成する **「5つの必須[パイプライン](https://kenji.blog/p/cicd-pipeline-github-actions-best-practices/)（フェーズ）」** を抽出してクラス設計し、数学的な意味を失わずに最小構成でモデル化したものです。
+## 1. GNFSの5段階を示すC++学習用スケルトン
+
+以下のコードは、GNFSの5つの概念段階をクラスに対応付けた説明用の骨組みです。実際の数体篩法ソフトウェアであるCADO-NFSとは異なり、ここでは計算の中核を省略しています。
 
 ```cpp
 #include <iostream>
@@ -39,10 +36,8 @@ description: 'RSA暗号の解読に使われる素因数分解アルゴリズム
 using namespace boost::multiprecision;
 
 // ============================================================================
-// [SOTA GNFS] General Number Field Sieve (一般数体篩法) 最先端ロジックフレームワーク
-// 
-// 本コードは、CADO-NFS等で用いられる最先端のGNFSの5つのパイプラインを
-// C++ (Boost) のクラス設計として厳密にモデル化したものです。
+// [GNFS Educational Skeleton] General Number Field Sieve
+// Educational outline only; core computations are omitted or mocked.
 // ============================================================================
 
 struct Relation {
@@ -53,7 +48,7 @@ struct Relation {
 };
 
 // ============================================================================
-// Phase 1: Polynomial Selection (KleinJungのアルゴリズム)
+// Phase 1: Polynomial Selection (Kleinjungのアルゴリズム)
 // ============================================================================
 class PolynomialSelector {
 public:
@@ -64,7 +59,7 @@ public:
 
     PolynomialSelector(int d) : degree(d) {}
 
-    // base-m 展開を基にした初期多項式の生成 (実際はより高度な格子基底簡約 LLL を使用)
+        // Placeholder; production polynomial selection and optimization are omitted.
     void select(const cpp_int& N) {
         std::cout << "[Phase 1] Polynomial Selection (Degree " << degree << ") starting..." << std::endl;
         // 簡易的な base-m 展開 (d次)
@@ -87,9 +82,9 @@ public:
             f[i] = temp % m;
             temp /= m;
         }
-        
+
         g = {-m, 1}; // g(x) = x - m
-        
+
         std::cout << "          -> m = " << m << std::endl;
         std::cout << "          -> f(x) = ";
         for(int i = degree; i >= 0; --i) {
@@ -123,15 +118,15 @@ public:
         std::vector<Relation> relations;
         // モック実装: 実際の格子篩は数百GBのメモリ空間をブロック単位でスキャンする
         // (a, b) のペアを特殊素数 q ごとの格子 (a = i*q + j*...) にマッピングし、
-        // キャッシュ効率を極限まで高めたシーブ(篩)を実行する。
-        
+        // Placeholder only; this example does not model cache behavior.
+
         // デモ用にダミーのリレーションを1つ追加
-        Relation r; r.a = 17; r.b = 3; 
-        r.rational_primes = {2, 5}; 
+        Relation r; r.a = 17; r.b = 3;
+        r.rational_primes = {2, 5};
         r.algebraic_primes = {3, 7};
         relations.push_back(r);
-        
-        std::cout << "[Phase 2] Found " << relations.size() << " relations." << std::endl;
+
+        std::cout << "[Phase 2] Created " << relations.size() << " placeholder relation(s)." << std::endl;
         return relations;
     }
 };
@@ -142,11 +137,11 @@ public:
 class Filter {
 public:
     void reduce_matrix(std::vector<Relation>& relations) {
-        std::cout << "[Phase 3] Filtering Relations..." << std::endl;
+        std::cout << "[Phase 3] Filtering placeholder reached..." << std::endl;
         // 1. Singleton removal (1度しか出現しない素数を持つリレーションの削除)
-        // 2. Clique merging (疎な行列を密にするためのリレーション結合)
-        // 実際にはUnion-Findアルゴリズムなどで数億行の行列を数百万行まで圧縮する。
-        std::cout << "[Phase 3] Matrix size reduced optimally." << std::endl;
+        // Combining relations can reduce matrix rows or weight; details are omitted.
+        // Filtering is a placeholder; the real algorithms are omitted.
+        std::cout << "[Phase 3] Placeholder returned; no matrix filtering was performed." << std::endl;
     }
 };
 
@@ -158,15 +153,15 @@ public:
     // 近年のスパコン環境では Block Lanczos 法よりも、分散コンピューティングに
     // 適した Block Wiedemann 法 (Coppersmith実装) が最先端として利用される。
     std::vector<std::vector<int>> solve_nullspace(const std::vector<Relation>& relations) {
-        std::cout << "[Phase 4] Block Wiedemann algorithm over GF(2) starting..." << std::endl;
+        std::cout << "[Phase 4] Linear-algebra placeholder reached..." << std::endl;
         // スパース行列(疎行列)とベクトルの積演算を反復し、
         // M * x = 0 mod 2 となる解ベクトル(カーネル)を複数見つける。
-        
+
         std::vector<std::vector<int>> dependencies; // 依存関係のリスト
         // ダミーデータ
-        dependencies.push_back({0}); 
-        
-        std::cout << "[Phase 4] Found " << dependencies.size() << " linear dependencies (perfect squares)." << std::endl;
+        dependencies.push_back({0});
+
+        std::cout << "[Phase 4] Found " << dependencies.size() << " placeholder dependencies (not computed squares)." << std::endl;
         return dependencies;
     }
 };
@@ -177,12 +172,12 @@ public:
 class AlgebraicSquareRoot {
 public:
     void compute_and_factor(const std::vector<Relation>& relations, const std::vector<int>& dep, const cpp_int& N) {
-        std::cout << "[Phase 5] Algebraic Square Root computation..." << std::endl;
-        
+        std::cout << "[Phase 5] Algebraic-square-root placeholder reached..." << std::endl;
+
         // 1. 有理側の平方根 V の計算 (単純な整数演算)
-        cpp_int V = 1; 
+        cpp_int V = 1;
         // V = sqrt( prod(a - bm) ) mod N
-        
+
         // 2. 代数側の平方根 gamma の計算 (Montgomery's method 等)
         // 巨大な代数体 O_K の要素 gamma を求め、準同型写像 phi で現実の世界にマッピングする
         // Y = phi(gamma) mod N
@@ -191,11 +186,13 @@ public:
         // イデアル類群と単数群の障害(Obstruction)を回避するため、
         // Phase 2と4で平方剰余指標(Quadratic Characters)の列が追加されている前提。
 
-        std::cout << "          -> Homomorphism map phi applied." << std::endl;
-        std::cout << "[Phase 5] Calculating GCD(V - Y, N)..." << std::endl;
-        
-        cpp_int factor = gcd(V - Y, N); // GCD(X-Y, N)
-        
+        std::cout << "          -> Placeholder only; no homomorphism was evaluated." << std::endl;
+        std::cout << "[Phase 5] Trying both GCD(V-Y,N) and GCD(V+Y,N)..." << std::endl;
+
+        cpp_int factor = gcd(V - Y, N);
+
+        if (factor <= 1 || factor >= N) factor = gcd(V + Y, N);
+
         if (factor > 1 && factor < N) {
             std::cout << "\n================================================================" << std::endl;
             std::cout << "[SUCCESS] Non-trivial factor found: " << factor << std::endl;
@@ -212,18 +209,18 @@ public:
 // ============================================================================
 int main() {
     std::cout << "================================================================" << std::endl;
-    std::cout << "  [SOTA GNFS] General Number Field Sieve Engine (Boost C++)     " << std::endl;
+    std::cout << "  [GNFS Educational Skeleton] General Number Field Sieve Engine (Boost C++)     " << std::endl;
     std::cout << "================================================================" << std::endl;
-    
-    // RSA-270等、素因数分解したい巨大な合成数 N
+
+    // Illustrative input only; not a named RSA challenge or degree rule.
     cpp_int N("233108530344407544527637656910680524145619812480305449042948611968495918245135782867888369318577116418213919268572658314913060672626911354027609793166341626693946596196427744273886601876896313468704059066746903123910748277606548649151920812699309766587514735456594993207");
-    
-    // 多項式の次数 (130桁超えの場合は通常 5次〜6次 を選択)
-    int degree = 6; 
-    
+
+    // Illustrative degree only; real selection depends on the input and tuning.
+    int degree = 6;
+
     // パイプラインの初期化
     PolynomialSelector poly_select(degree);
-    LatticeSieve sieve(10000000, 20000000); // 実際のバウンドは数千万〜数億
+    LatticeSieve sieve(10000000, 20000000); // Toy bounds only; not a recommended parameter set.
     Filter filter;
     LinearAlgebraGF2 linalg;
     AlgebraicSquareRoot sqrt_step;
@@ -232,48 +229,41 @@ int main() {
 
     // 1. 多項式選択
     poly_select.select(N);
-    
+
     // 2. 篩（シーブ）処理
     sieve.generate_factor_bases();
     std::vector<Relation> relations = sieve.sieve(poly_select);
-    
+
     // 3. フィルタリング（行列圧縮）
     filter.reduce_matrix(relations);
-    
+
     // 4. 線形代数（GF(2)上のヌルスペース探索）
     std::vector<std::vector<int>> dependencies = linalg.solve_nullspace(relations);
-    
+
     // 5. 代数的平方根の計算とGCD
     for (const auto& dep : dependencies) {
         sqrt_step.compute_and_factor(relations, dep, N);
     }
-    
+
     auto end_time = std::chrono::high_resolution_clock::now();
     std::chrono::duration<double> elapsed = end_time - start_time;
-    std::cout << "\n[System] SOTA GNFS Pipeline completed in " << elapsed.count() << " seconds." << std::endl;
-    
+    std::cout << "\n[System] GNFS Educational Skeleton Pipeline completed in " << elapsed.count() << " seconds." << std::endl;
+
     return 0;
 }
 ```
-
-それでは、このコードがどのようにして暗号の壁を破壊していくのか。5つのフェーズごとに、その緻密なアルゴリズムと高度な数学をかみ砕いて解説していきます。
 
 ---
 
 ## 2. GNFSの最終目的： $X^2 \equiv Y^2 \pmod N$
 
-GNFSのみならず、現代の巨大素因数分解アルゴリズムのほとんどが目指すゴールは、次の合同式を満たす非自明なペア $(X, Y)$ を見つけることです。
+GNFSの最終段階では、合同式 $X^2\equiv Y^2\pmod N$ を満たす平方根の組を構成し、GCDから因数を取り出します。
 
 $$X^2 \equiv Y^2 \pmod N$$
 
-この式は、「$X^2$ と $Y^2$ を $N$ で割った余りが等しい」ことを意味します。これを変形すると、
-$X^2 - Y^2 \equiv 0 \pmod N$
-つまり、$(X-Y)(X+Y)$ が $N$ の倍数になります。
+この合同式から $N\mid(X-Y)(X+Y)$ が従います。$N$ が奇数の半素数で、$X\not\equiv\pm Y\pmod N$ となる平方根の組が得られれば、通常は $\gcd(X-Y,N)$ と $\gcd(X+Y,N)$ の少なくとも一方から非自明な因数を得られます。片方だけでは自明な値になることがあるため、両方を試します。
 
-もし $X \not\equiv \pm Y \pmod N$ （非自明な解）であれば、$(X-Y)$ と $N$ の間には「1より大きく $N$ より小さい公約数」が存在することになります。
-ここで、[ユークリッドの互除法](https://kenji.blog/p/euclidean-algorithm/)を用いて **$\gcd(X-Y, N)$** を計算すれば、$N$ の素因数がいとも簡単に求まります。
-
-しかし、この $X$ と $Y$ を見つけるのは砂漠から針を探すようなもの。そこでGNFSは、「現実の整数の世界」と「多項式の代数体の世界」という **2つの世界** を作り出し、計算を分散させるという天才的なアプローチをとります。
+GNFSの難所はこの合同式を満たす組を作ることです。掲載コードはその計算を実装していないため、因数を生成しません。
 
 ---
 
@@ -303,10 +293,11 @@ $$f(x) = c_d x^d + c_{d-1} x^{d-1} + \dots + c_1 x + c_0$$
 
 この多項式 $f(x)$ には、 **「変数 $x$ に $m$ を代入すると、ちょうど $N$ になる（$f(m) = N$）」** という極めて重要な性質があります。言い換えれば、$f(m) \equiv 0 \pmod N$ です。
 有理側の多項式は $g(x) = x - m$ と定義されます。
+この基数展開は $f(m)=N$ を満たしますが、$f(x)$ の既約性は保証しません。実用のGNFSでは、多項式の既約性などを確認し、選択・最適化します。
 
-これにより、$f(x)=0$ の根 $\alpha$ が支配する **「代数体の世界 $\mathbb{Z}[\alpha]$」 ** と、通常の ** 「有理数（整数）の世界 $\mathbb{Z}$」** が、$x \to m$ という「環準同型写像（Homomorphism）」によって強固に結びつけられます。
+$f(m)\equiv0\pmod N$ なので、評価 $\alpha\mapsto m$ は $\mathbb{Z}[\alpha]\to\mathbb{Z}/N\mathbb{Z}$ の環準同型を定めます。
 
-最先端のCADO-NFS等では、KleinJungのアルゴリズムやLLL格子基底簡約アルゴリズムを用いて、多項式の係数が極端に大きくならず、かつ後続のステップで素数が出現しやすい（滑らかになりやすい）ような「最高に都合の良い多項式 $f(x)$」を数ヶ月かけて探索します。
+多項式選択では係数の大きさや根の性質、後続段階で滑らかな値が得られる見込みを考慮します。Kleinjungの方法やLLLを使う最適化がありますが、所要時間は入力と設定に依存し、数か月と一律には言えません。
 
 ---
 
@@ -317,8 +308,8 @@ class LatticeSieve {
     // ...
     std::vector<Relation> sieve(const PolynomialSelector& poly) {
         // ...
-        // (a, b) のペアを特殊素数 q ごとの格子にマッピングし、
-        // キャッシュ効率を極限まで高めたシーブ(篩)を実行する。
+// Special-q の合同条件で候補を格子に制限する処理のプレースホルダー。
+        // Placeholder only; this example does not model cache behavior.
         // ...
     }
 };
@@ -330,12 +321,12 @@ class LatticeSieve {
 1. **有理側の値** ： $a - bm$
 2. **代数側のノルム** ： $b^d f(a/b)$
 
-GNFSの目的は、この **「有理側と代数側の値が、両方とも小さな素因数のみで完全に分解できるペア（Relation：リレーション）」** を数千万〜数億個集めることです。
+ここでは両側が因子基底の範囲で滑らかな関係式を基本例として説明します。実用実装では大きな素因数を一つ以上含む部分関係式も受け入れ、後で組み合わせることがあります。必要な関係式数は入力と設定で変わります。
 
 初期のGNFSでは、$(a, b)$ を $xy$ 平面上に並べて端から順に素数で割っていく「直線篩（Line Sieve）」が使われていました。しかし、これではメモリのあちこちへアクセスするためキャッシュミスが多発し、非常に遅いという弱点がありました。
 
 そこで、現在の最先端コードでは **「特殊 $q$ 格子篩（Special-q Lattice Sieve）」** という手法が用いられます。
-ある適度に大きな素数 $q$ を固定し、「代数側の値が必ず $q$ で割り切れるような $(a, b)$ のペア」だけを計算対象にします。この条件を満たす $(a, b)$ は平面上の「格子（Lattice）」を形成するため、計算する[アドレス](https://kenji.blog/p/c-language-pointers-memory-management-stack-heap/)のジャンプ幅が一定になり、CPUのL1/L2キャッシュに完璧にフィットします。
+特殊$q$条件は候補を格子に制限しますが、キャッシュ適合や一定のメモリアクセス幅を保証しません。
 この格子篩の導入により、GNFSの計算速度は劇的に向上しました。
 
 ---
@@ -346,24 +337,16 @@ GNFSの目的は、この **「有理側と代数側の値が、両方とも小�
 class Filter {
 public:
     void reduce_matrix(std::vector<Relation>& relations) {
-        // 1. Singleton removal (1度しか出現しない素数を持つリレーションの削除)
-        // 2. Clique merging (疎な行列を密にするためのリレーション結合)
+        // Singleton removal and clique merging are omitted in this skeleton.
     }
 };
 ```
 
-Phase 2で世界中のコンピュータが数ヶ月かけて集めた数億個のリレーション。しかし、これをそのまま次の「連立方程式を解くステップ（行列計算）」に投げ込むと、スーパーコンピュータのメモリがパンクしてしまいます。
+関係式を集めた後、Filteringで線形代数に渡すデータを整理します。
 
-そこで **Filtering（フィルタリング）** と呼ばれる、行列の超圧縮プロセスが行われます。
+1. **Singleton removal**: ある素数（素イデアル）が一つの関係式にしか現れない場合、その関係式を除くと、その列の指数を偶数にする依存関係を作れません。この操作を繰り返すと、不要な関係式を連鎖的に除けます。
 
-1. **Singleton removal（特異点パージ）** 
-   ある巨大な素数 $p$ が、数億個のリレーションの中で「たった1回」しか登場しなかったとします。私たちが目指すのは「すべての素数の指数を偶数（2の倍数）にすること」ですから、1回しか登場しない素数は絶対に偶数にできません。
-   したがって、その素数を含むリレーションは「使い道がないゴミ」として即座に削除（パージ）されます。これが連鎖的に起こることで、数億行あったデータがどんどん削られていきます。
-
-2. **Clique merging（クリークマージ）** 
-   さらに、特定の素数を共有するリレーション同士を掛け合わせる（足し合わせる）ことで、行の数を減らしつつ、疎な（スカスカな）行列をより密な状態へと圧縮します（[グラフ理論](https://kenji.blog/p/graph-theory-dijkstra-a-star/)のクリーク探索に似た手法を用います）。
-
-この最適化により、巨大なスパース行列は計算可能なサイズへと劇的に圧縮されます。
+2. **Clique merging**: 共有する素因数を持つ関係式を組み合わせ、行数や非零要素数を減らします。行列を密にする操作ではありません。実際のフィルタリングは、より多くの構造化された処理を含みます。
 
 ---
 
@@ -383,67 +366,48 @@ public:
 集めたリレーションを掛け合わせて **「素因数の指数がすべて偶数になる組み合わせ」** を探します。
 
 これは数学的には、各素数の指数の「偶数・奇数（つまり0か1）」を要素とする巨大な行列 $M$ と、どのリレーションを使うかを表すベクトル $x$ を用いて、
-**$M \cdot x \equiv 0 \pmod 2$** 
+**$M \cdot x \equiv 0 \pmod 2$**
 となる解ベクトル $x$ （ヌルスペース・カーネル）を求めることに他なりません。
 
 数百万行 × 数百万列という、とてつもないサイズの行列の連立方程式を解かなければなりません。通常の[ガウス](https://kenji.blog/p/gauss/)の消去法では計算量が $O(N^3)$ となり、宇宙が終わるまで計算が終わりません。
 
 そこで、最先端の実装では **「Block Wiedemann（ブ[ロック](https://kenji.blog/p/rdbms-transaction-acid-isolation-level-lock/)・ヴィーデマン）法」** が採用されています。
 これは、行列 $M$ が「非常にスパース（0がほとんど）」であることを利用し、行列とベクトルの掛け算を反復的に行うことで解を導き出すクリロフ部分空間法の一種です。
-旧来のBlock Lanczos法と異なり、Block Wiedemann法は計算プロセスを複数のクラスターに完全に分割できるため、現代の分散クラウドコンピューティングやスーパーコンピュータでの並列計算において圧倒的な威力を発揮します。
+Block Wiedemann法は疎なGF(2)行列に使われるKrylov部分空間法の一つで、実装によって複数プロセスへ分散できます。並列化の効率は行列と実装に依存します。
 
 ---
 
-## 7. Phase 5: 代数的平方根（Algebraic Square Root）と暗号崩壊
+## 7. Phase 5: 代数的平方根と因数の抽出
 
 ```cpp
 class AlgebraicSquareRoot {
 public:
     void compute_and_factor(...) {
-        // 1. 有理側の平方根 V の計算
-        cpp_int V = 1; 
-        
-        // 2. 代数側の平方根 gamma の計算
+        // Placeholder: compute the rational square root from even exponents.
+        cpp_int V = 1;
+
+        // Placeholder: compute the algebraic square root separately.
         cpp_int Y = 1;
 
         // ...
-        cpp_int factor = gcd(V - Y, N); // GCD(X-Y, N)
+        cpp_int factor = gcd(V - Y, N);
+        if (factor <= 1 || factor >= N) factor = gcd(V + Y, N);
     }
 };
 ```
 
-Phase 4の行列計算により、我々は「掛け合わせるとすべての素因数が偶数乗になるリレーションの集合 $S$」を手に入れました。
-これにより、有理側と代数側、それぞれの世界で「2乗」を構築することができます。
 
-有理側は単なる整数の掛け算なので、平方根 $V$ を計算するのは容易です。
+線形代数の依存関係で指数を偶数にしても、代数側のイデアルが要素の平方になるとは限りません。二次指標などの制約と、別途の代数的平方根計算が必要です。掲載コードの V=1, Y=1 はダミーで、この計算をしません。
+
+有理側の平方根を V とします。$f(m)\equiv0\pmod N$ なので、評価写像 $\phi:\mathbb{Z}[\alpha]\to\mathbb{Z}/N\mathbb{Z}$（$\alpha\mapsto m$）で代数側の平方根を Y に写します。X=V と置くと $X^2\equiv Y^2\pmod N$ です。$\gcd(X-Y,N)$ と $\gcd(X+Y,N)$ を試し、両方が自明なら別の依存関係を使います。
+
 $$V^2 = \prod_{S} (a - bm)$$
 
-**しかし、本当の地獄は「代数側」にあります。** 
-代数体の世界 $\mathbb{Z}[\alpha]$ では、素因数分解の一意性が成り立たないため、イデアルを用いて計算を行ってきました。行列計算で保証されたのは **「イデアルの2乗」になることだけであり、「要素の2乗（$\gamma^2$）」になることは保証されていない** のです。
-
-ここには「イデアル類群の障害」と「単数群の障害」という、代数的整数論における強烈な壁が立ち塞がります。
-GNFSでは、この壁を打ち破るために **「平方剰余指標（Quadratic Characters）」** という魔法を使います。
-Phase 4の行列に、あらかじめ数十個の特別な素イデアルに対する平方剰余（[ルジャンドル](https://kenji.blog/p/legendre/)記号）の列をこっそり追加しておくのです。これにより、見つかった集合 $S$ は、圧倒的な確率で障害をスルーし、無事に「真の要素の2乗 $\gamma^2$」を形成してくれます。
-
-$\gamma$ を求める作業（代数的平方根）は、Montgomery法などの非常に複雑なアルゴリズムを用いて計算されます。
-
-そしてついに、代数側の平方根 $\gamma$ を、環準同型写像 $\phi$ によって現実の世界にワープ（$x$ に $m$ を代入）させ、$Y$ を得ます。
-有理側の $V$ をそのまま $X$ と置けば、ついに追い求めた絶対等式が完成します。
-
-**$$X^2 \equiv Y^2 \pmod N$$** 
-
-あとは $\gcd(X-Y, N)$ を計算するだけ。0.001秒の処理が走り抜け、非自明な因数が画面に印字された瞬間、難攻不落を誇った[RSA](https://kenji.blog/p/modern-cryptography-public-key-hash-signature/)暗号は完全に崩壊します。
+**$$X^2 \equiv Y^2 \pmod N$$**
 
 ---
 
 ## 結び
 
-GNFSは、単なるプログラミングのテクニックではありません。
-抽象代数学、環論、イデアル類群といった「純粋数学の深淵」を、スーパーコンピュータの分散アーキテクチャやキャッシュ最適化といった「極限のエンジニアリング」でねじ伏せた、人類の知性の結晶です。
-
-私たちが何気なく送信しているチャットやクレジットカードの情報は、このような天文学的な数学の攻防の上に守られているのです。
-
-このC++フレームワークを通じて、最先端の暗号解読アルゴリズムの裏側にある「数学と計算機のロマン」を感じていただければ幸いです。
-
-
+GNFSの実計算では、十分な関係式の収集、フィルタリング、線形代数、代数的平方根の計算が必要です。掲載コードはこれらを実装していないため、因数分解結果は出せません。ここでのC++コードは各段階を把握するための学習用骨格であり、実用的な処理は[CADO-NFS](https://cado-nfs.gitlabpages.inria.fr/)などの実装を参照してください。
 

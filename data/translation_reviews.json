@@ -95577,6 +95577,126 @@
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/physics-quantum-mechanics/ai-review.json",
       "evidenceHash": "a8f76fac8a73dbfa3017c72e56d206908d73db128b1467ab0c82cc404891b39a"
+    },
+    "post/gnfs-cpp-implementation/index.en.md": {
+      "source": "post/gnfs-cpp-implementation/index.md",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "570bdf111639c31f804fc4650b2cc47e098ec288a890a09a315e71e4ce7187b4",
+      "translationHash": "dce2e7bbe23ba76a2ad41a31fa338215cad7fb7aaa1c6e2a13a03b5efa0ef553",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/gnfs-cpp-implementation/ai-review.json",
+      "evidenceHash": "79c2e64787ff7077443bfa2b9b279d267c678033c59bc3c40db5614cb2e16ae2"
+    },
+    "post/gnfs-cpp-implementation/index.zh-cn.md": {
+      "source": "post/gnfs-cpp-implementation/index.md",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "570bdf111639c31f804fc4650b2cc47e098ec288a890a09a315e71e4ce7187b4",
+      "translationHash": "d28b4aa1d3c1804b9e5352486ca754fab8c7c3cf3c0098c58f3ef2649be2a101",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/gnfs-cpp-implementation/ai-review.json",
+      "evidenceHash": "c3e313506c09f3c322aad1cde4bd4a4215bfee349f13331909cdc8eb8e66d845"
+    },
+    "post/gnfs-cpp-implementation/index.es.md": {
+      "source": "post/gnfs-cpp-implementation/index.md",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "570bdf111639c31f804fc4650b2cc47e098ec288a890a09a315e71e4ce7187b4",
+      "translationHash": "fcaa55c4fa822eeed795d814ea076dfcfd2a7523496937caa3a70c63b430fad9",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/gnfs-cpp-implementation/ai-review.json",
+      "evidenceHash": "593c4be992d24795593de3f04bd300d3ccb2dc2c2d4fdccdf9bb0dbbc135bcae"
+    },
+    "post/gnfs-cpp-implementation/index.ko.md": {
+      "source": "post/gnfs-cpp-implementation/index.md",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "570bdf111639c31f804fc4650b2cc47e098ec288a890a09a315e71e4ce7187b4",
+      "translationHash": "ffe88961a718140d637c88c10647ec075be90dac6d2944765a4e4ed0a59e6076",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/gnfs-cpp-implementation/ai-review.json",
+      "evidenceHash": "cbd05718686f5f1dac4575635f46c5354fe27710330b085cd989060edeeb20ba"
+    },
+    "post/gnfs-cpp-implementation/index.pt.md": {
+      "source": "post/gnfs-cpp-implementation/index.md",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "570bdf111639c31f804fc4650b2cc47e098ec288a890a09a315e71e4ce7187b4",
+      "translationHash": "37b91aab53216f6ee60ab449b07e447ac5f3afca81d48aa54639b12df3c1bcb1",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/gnfs-cpp-implementation/ai-review.json",
+      "evidenceHash": "821906cd4a899ea568f4381441627bc52d7761c19509b51de3f18bb97da8856a"
+    },
+    "post/gnfs-cpp-implementation/index.zh-tw.md": {
+      "source": "post/gnfs-cpp-implementation/index.md",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "570bdf111639c31f804fc4650b2cc47e098ec288a890a09a315e71e4ce7187b4",
+      "translationHash": "ca77cb360ed45000049e9d123f21931a23539b06037880fe78a3db8f9a9f56e1",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/gnfs-cpp-implementation/ai-review.json",
+      "evidenceHash": "d2edc15c5750f211bea4082a61e787232bbc04633d82d648c0b1b2762a6fade8"
+    },
+    "post/gnfs-cpp-implementation/index.hi.md": {
+      "source": "post/gnfs-cpp-implementation/index.md",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "570bdf111639c31f804fc4650b2cc47e098ec288a890a09a315e71e4ce7187b4",
+      "translationHash": "9abc7b388279f5d515d50be1df6213f50407e3ae1ba58781e19ed6100bcb247f",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/gnfs-cpp-implementation/ai-review.json",
+      "evidenceHash": "ef83f09a8f980944c1f0e68ac56120fae06559ebeed040a2c8b873e62aa99bec"
+    },
+    "post/gnfs-cpp-implementation/index.fr.md": {
+      "source": "post/gnfs-cpp-implementation/index.md",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "570bdf111639c31f804fc4650b2cc47e098ec288a890a09a315e71e4ce7187b4",
+      "translationHash": "cfe9fbc7640bf03a0b9a7fee72211c46ac2df408edf972cb1d6b1e9e423280cc",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/gnfs-cpp-implementation/ai-review.json",
+      "evidenceHash": "da69c279302bdcf582f9de51ccdd7f95fa7edfae82c6feb403d9fe5cc01dc0d3"
+    },
+    "post/gnfs-cpp-implementation/index.de.md": {
+      "source": "post/gnfs-cpp-implementation/index.md",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "570bdf111639c31f804fc4650b2cc47e098ec288a890a09a315e71e4ce7187b4",
+      "translationHash": "3d9978f954e2a80e0d88b26fa391409b21bc6502adab94ae92c65896637b6248",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/gnfs-cpp-implementation/ai-review.json",
+      "evidenceHash": "a64b0046248ed4a83be34ee39019de5b7039659ecba009868d53b40e72023f36"
+    },
+    "post/gnfs-cpp-implementation/index.ar.md": {
+      "source": "post/gnfs-cpp-implementation/index.md",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "570bdf111639c31f804fc4650b2cc47e098ec288a890a09a315e71e4ce7187b4",
+      "translationHash": "efb56402005801773437da234ffc3c6f482ff7eec7dfb16e5d1edc37c25c016d",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/gnfs-cpp-implementation/ai-review.json",
+      "evidenceHash": "2aecc049407eb5d5804a96db40ec68c1159fb09aa490bba5226b31b8c936ffab"
+    },
+    "post/gnfs-cpp-implementation/index.ru.md": {
+      "source": "post/gnfs-cpp-implementation/index.md",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "570bdf111639c31f804fc4650b2cc47e098ec288a890a09a315e71e4ce7187b4",
+      "translationHash": "bacb3eb2f4a7ab586db52bbf527fea74ee8d9901158f7a9bb6623a827a3efac9",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/gnfs-cpp-implementation/ai-review.json",
+      "evidenceHash": "b32cf7f5c052c1546301a5d5485ba738d8690662e345a5255f61ac3599e16aff"
+    },
+    "post/gnfs-cpp-implementation/index.id.md": {
+      "source": "post/gnfs-cpp-implementation/index.md",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "570bdf111639c31f804fc4650b2cc47e098ec288a890a09a315e71e4ce7187b4",
+      "translationHash": "c4524e5709d07218188b4d6503d50cedfe385f0a7672db1c4731fa888104bbaa",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/gnfs-cpp-implementation/ai-review.json",
+      "evidenceHash": "d632073b1810d9809fbab55ca4145eab775c9f971fab35dc73a73a13c10c8348"
     }
   },
   "updatedAt": "2026-12-26"

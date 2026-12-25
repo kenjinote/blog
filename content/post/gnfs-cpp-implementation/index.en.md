@@ -1,30 +1,27 @@
 ---
-title: 'Implementing General Number Field Sieve (GNFS) in C++ | Mechanism of RSA Cryptanalysis Algorithm'
-date: "2026-09-24T19:44:38+09:00"
+title: "GNFS Explained with an Educational C++ Skeleton"
 slug: "gnfs-cpp-implementation"
 date: 2026-09-05T13:04:59+09:00
 tags: ["GNFS", "C++", "RSA", "Math", "Cryptography"]
 draft: false
 image: "eyecatch.jpg"
 categories: ["math-cryptography-quantum"]
-description: 'A thorough explanation with C++ implementation code of the mechanism of the ''General Number Field Sieve (GNFS)'', a prime factorization algorithm used to crack RSA encryption. Must-see content for programming enthusiasts, approaching the abyss of calculation logic using the Boost library and algebraic number theory.'
+description: "An overview of GNFS’s five main stages. The code is an educational skeleton that illustrates the flow; it does not perform an actual factorization."
 ---
 
-# [Complete Anatomy] Understanding the Strongest Cryptanalysis Algorithm "GNFS" by Implementing it in C++
+# Five GNFS Stages: An Educational C++ Skeleton
 
-The "[RSA](https://kenji.blog/en/p/modern-cryptography-public-key-hash-signature/) cryptography" fundamentally supports the modern Internet. Its robustness relies on the mathematical belief that "factoring huge composite numbers is practically impossible with current computers."
+In a [public RSA key](https://kenji.blog/en/p/modern-cryptography-public-key-hash-signature/), the modulus $N=pq$ is the product of two large primes. The General Number Field Sieve (GNFS) is one of the established classical methods for factoring large integers. RSA security depends on the practical difficulty of factoring a key’s modulus with available computing resources.
 
-However, humanity has never given up. Currently, for classical computers (regular computers, not quantum computers), there exists the **strongest and most advanced algorithm of humanity ** for performing giant prime factorizations. That is the **"General Number Field Sieve (GNFS)"**.
-
-In this article, we will strictly model the state-of-the-art computational logic of GNFS in C++ (using the multiple-precision integer `boost::multiprecision` from the Boost library), publish the entire implementation code, and thoroughly explain the depths of "algebraic number theory" behind it.
-
-Please enjoy the mystery of mathematics and the brute force of computer science that wrestles it down, along with the source code.
+This article outlines five GNFS stages and uses an educational C++ skeleton to illustrate their roles.
 
 ---
 
-## 1. GNFS [State](https://kenji.blog/en/p/iac-infrastructure-as-code-terraform/)-of-the-Art Logic Framework (Full Source Code)
+Note: The code below is not a GNFS solver. It is an educational skeleton showing stage names and data flow. Factor-base generation, sieving, filtering, nullspace computation, and the algebraic square-root step are omitted or replaced with dummy data, so the input N is not factored. For a full implementation, see [CADO-NFS](https://cado-nfs.gitlabpages.inria.fr/).
 
-First, here is the full picture of the C++ implementation of GNFS that we will explain this time. The actual number field sieve (such as CADO-NFS) is an ultra-massive distributed system spanning hundreds of thousands of lines, but this code extracts the **"5 essential pipelines (phases)"** that make up GNFS, designs them as classes, and models them in a minimal configuration without losing their mathematical meaning.
+## 1. An Educational C++ Skeleton for the Five GNFS Stages
+
+The code below maps five conceptual GNFS stages to C++ classes. Unlike a complete number field sieve implementation such as CADO-NFS, it omits the core computations.
 
 ```cpp
 #include <iostream>
@@ -39,10 +36,8 @@ First, here is the full picture of the C++ implementation of GNFS that we will e
 using namespace boost::multiprecision;
 
 // ============================================================================
-// [SOTA GNFS] General Number Field Sieve State-of-the-Art Logic Framework
-// 
-// This code strictly models the 5 pipelines of state-of-the-art GNFS used in
-// CADO-NFS etc., as a class design in C++ (Boost).
+// [GNFS Educational Skeleton] General Number Field Sieve
+// Educational outline only; core computations are omitted or mocked.
 // ============================================================================
 
 struct Relation {
@@ -53,7 +48,7 @@ struct Relation {
 };
 
 // ============================================================================
-// Phase 1: Polynomial Selection (KleinJung's algorithm)
+// Phase 1: Polynomial Selection (Kleinjung's algorithm)
 // ============================================================================
 class PolynomialSelector {
 public:
@@ -64,7 +59,7 @@ public:
 
     PolynomialSelector(int d) : degree(d) {}
 
-    // Initial polynomial generation based on base-m expansion (actually uses more advanced lattice basis reduction LLL)
+        // Placeholder; production polynomial selection and optimization are omitted.
     void select(const cpp_int& N) {
         std::cout << "[Phase 1] Polynomial Selection (Degree " << degree << ") starting..." << std::endl;
         // Simple base-m expansion (degree d)
@@ -87,9 +82,9 @@ public:
             f[i] = temp % m;
             temp /= m;
         }
-        
+
         g = {-m, 1}; // g(x) = x - m
-        
+
         std::cout << "          -> m = " << m << std::endl;
         std::cout << "          -> f(x) = ";
         for(int i = degree; i >= 0; --i) {
@@ -102,7 +97,7 @@ public:
 // ============================================================================
 // Phase 2: Lattice Sieving
 // ============================================================================
-// In recent GNFS, instead of Line Sieve, Special-q Lattice Sieving by 
+// In recent GNFS, instead of Line Sieve, Special-q Lattice Sieving by
 // Franke-Kleinjung et al. is the de facto standard.
 class LatticeSieve {
     uint32_t rational_bound;
@@ -123,15 +118,15 @@ public:
         std::vector<Relation> relations;
         // Mock implementation: Actual lattice sieving scans hundreds of GB of memory space block by block.
         // It maps (a, b) pairs to lattices for each special prime q (a = i*q + j*...),
-        // and executes a sieve that maximizes cache efficiency.
-        
+        // Placeholder for candidate enumeration under q-specific congruence conditions.
+
         // Add one dummy relation for demo
-        Relation r; r.a = 17; r.b = 3; 
-        r.rational_primes = {2, 5}; 
+        Relation r; r.a = 17; r.b = 3;
+        r.rational_primes = {2, 5};
         r.algebraic_primes = {3, 7};
         relations.push_back(r);
-        
-        std::cout << "[Phase 2] Found " << relations.size() << " relations." << std::endl;
+
+        std::cout << "[Phase 2] Created " << relations.size() << " placeholder relation(s)." << std::endl;
         return relations;
     }
 };
@@ -142,11 +137,11 @@ public:
 class Filter {
 public:
     void reduce_matrix(std::vector<Relation>& relations) {
-        std::cout << "[Phase 3] Filtering Relations..." << std::endl;
+        std::cout << "[Phase 3] Filtering placeholder reached..." << std::endl;
         // 1. Singleton removal (removing relations with primes that appear only once)
-        // 2. Clique merging (merging relations to make a sparse matrix denser)
-        // In reality, it compresses a matrix of hundreds of millions of rows down to several million using algorithms like Union-Find.
-        std::cout << "[Phase 3] Matrix size reduced optimally." << std::endl;
+        // Combining relations can reduce matrix rows or weight; details are omitted.
+        // Filtering is a placeholder; the real algorithms are omitted.
+        std::cout << "[Phase 3] Placeholder returned; no matrix filtering was performed." << std::endl;
     }
 };
 
@@ -156,17 +151,17 @@ public:
 class LinearAlgebraGF2 {
 public:
     // In modern supercomputing environments, the Block Wiedemann method (Coppersmith implementation),
-    // which is more suitable for distributed computing than the Block Lanczos method, is used as the state-of-the-art.
+    // Block Wiedemann is one method for sparse GF(2) linear algebra.
     std::vector<std::vector<int>> solve_nullspace(const std::vector<Relation>& relations) {
-        std::cout << "[Phase 4] Block Wiedemann algorithm over GF(2) starting..." << std::endl;
+        std::cout << "[Phase 4] Linear-algebra placeholder reached..." << std::endl;
         // Iterates matrix-vector multiplication of a sparse matrix,
         // and finds multiple solution vectors (kernels) where M * x = 0 mod 2.
-        
+
         std::vector<std::vector<int>> dependencies; // List of dependencies
         // Dummy data
-        dependencies.push_back({0}); 
-        
-        std::cout << "[Phase 4] Found " << dependencies.size() << " linear dependencies (perfect squares)." << std::endl;
+        dependencies.push_back({0});
+
+        std::cout << "[Phase 4] Found " << dependencies.size() << " placeholder dependencies (not computed squares)." << std::endl;
         return dependencies;
     }
 };
@@ -177,25 +172,27 @@ public:
 class AlgebraicSquareRoot {
 public:
     void compute_and_factor(const std::vector<Relation>& relations, const std::vector<int>& dep, const cpp_int& N) {
-        std::cout << "[Phase 5] Algebraic Square Root computation..." << std::endl;
-        
+        std::cout << "[Phase 5] Algebraic-square-root placeholder reached..." << std::endl;
+
         // 1. Compute the rational side square root V (simple integer arithmetic)
-        cpp_int V = 1; 
+        cpp_int V = 1;
         // V = sqrt( prod(a - bm) ) mod N
-        
+
         // 2. Compute the algebraic side square root gamma (Montgomery's method, etc.)
-        // Find an element gamma in the huge algebraic field O_K, and map it to the real world using the homomorphism map phi
+        // Placeholder: a real implementation computes an algebraic square root and evaluates it modulo N.
         // Y = phi(gamma) mod N
         cpp_int Y = 1;
 
-        // Assuming that sequences of Quadratic Characters were added in Phases 2 and 4 
+        // Assuming that sequences of Quadratic Characters were added in Phases 2 and 4
         // to bypass the obstruction of the ideal class group and the unit group.
 
-        std::cout << "          -> Homomorphism map phi applied." << std::endl;
-        std::cout << "[Phase 5] Calculating GCD(V - Y, N)..." << std::endl;
-        
-        cpp_int factor = gcd(V - Y, N); // GCD(X-Y, N)
-        
+        std::cout << "          -> Placeholder only; no homomorphism was evaluated." << std::endl;
+        std::cout << "[Phase 5] Trying both GCD(V-Y,N) and GCD(V+Y,N)..." << std::endl;
+
+        cpp_int factor = gcd(V - Y, N);
+
+        if (factor <= 1 || factor >= N) factor = gcd(V + Y, N);
+
         if (factor > 1 && factor < N) {
             std::cout << "\n================================================================" << std::endl;
             std::cout << "[SUCCESS] Non-trivial factor found: " << factor << std::endl;
@@ -212,18 +209,18 @@ public:
 // ============================================================================
 int main() {
     std::cout << "================================================================" << std::endl;
-    std::cout << "  [SOTA GNFS] General Number Field Sieve Engine (Boost C++)     " << std::endl;
+    std::cout << "  [GNFS Educational Skeleton] General Number Field Sieve Engine (Boost C++)     " << std::endl;
     std::cout << "================================================================" << std::endl;
-    
-    // Huge composite number N to factor, such as RSA-270
+
+    // Illustrative input only; not a named RSA challenge or degree rule.
     cpp_int N("233108530344407544527637656910680524145619812480305449042948611968495918245135782867888369318577116418213919268572658314913060672626911354027609793166341626693946596196427744273886601876896313468704059066746903123910748277606548649151920812699309766587514735456594993207");
-    
-    // Degree of the polynomial (normally select degree 5-6 for numbers over 130 digits)
-    int degree = 6; 
-    
+
+    // Illustrative degree only; real selection depends on the input and tuning.
+    int degree = 6;
+
     // Initialize pipeline
     PolynomialSelector poly_select(degree);
-    LatticeSieve sieve(10000000, 20000000); // Actual bounds are tens of millions to hundreds of millions
+    LatticeSieve sieve(10000000, 20000000); // Toy bounds only; not a recommended parameter set.
     Filter filter;
     LinearAlgebraGF2 linalg;
     AlgebraicSquareRoot sqrt_step;
@@ -232,48 +229,41 @@ int main() {
 
     // 1. Polynomial selection
     poly_select.select(N);
-    
+
     // 2. Sieving process
     sieve.generate_factor_bases();
     std::vector<Relation> relations = sieve.sieve(poly_select);
-    
+
     // 3. Filtering (matrix compression)
     filter.reduce_matrix(relations);
-    
+
     // 4. Linear algebra (nullspace search over GF(2))
     std::vector<std::vector<int>> dependencies = linalg.solve_nullspace(relations);
-    
+
     // 5. Algebraic square root computation and GCD
     for (const auto& dep : dependencies) {
         sqrt_step.compute_and_factor(relations, dep, N);
     }
-    
+
     auto end_time = std::chrono::high_resolution_clock::now();
     std::chrono::duration<double> elapsed = end_time - start_time;
-    std::cout << "\n[System] SOTA GNFS Pipeline completed in " << elapsed.count() << " seconds." << std::endl;
-    
+    std::cout << "\n[System] GNFS Educational Skeleton Pipeline completed in " << elapsed.count() << " seconds." << std::endl;
+
     return 0;
 }
 ```
-
-Now, how does this code destroy the cryptographic wall? I will break down and explain the meticulous algorithm and advanced mathematics phase by phase.
 
 ---
 
 ## 2. The Final Goal of GNFS: $X^2 \equiv Y^2 \pmod N$
 
-The goal that not only GNFS but most modern large integer factorization algorithms aim for is to find a non-trivial pair $(X, Y)$ that satisfies the following congruence:
+In the final stage of GNFS, one constructs a square-root pair satisfying $X^2\equiv Y^2\pmod N$ and uses gcds to seek a factor.
 
 $$X^2 \equiv Y^2 \pmod N$$
 
-This equation means that "the remainders of $X^2$ and $Y^2$ divided by $N$ are equal". If we transform this:
-$X^2 - Y^2 \equiv 0 \pmod N$
-In other words, $(X-Y)(X+Y)$ becomes a multiple of $N$.
+This congruence implies $N\mid(X-Y)(X+Y)$. For an odd semiprime $N$, a square-root pair with $X\not\equiv\pm Y\pmod N$ lets a proper factor be obtained from at least one of $\gcd(X-Y,N)$ and $\gcd(X+Y,N)$. Either gcd alone can be trivial, so both are tested.
 
-If $X \not\equiv \pm Y \pmod N$ (a non-trivial solution), then between $(X-Y)$ and $N$, there exists a "common divisor greater than 1 and less than $N$".
-Here, if we compute **$\gcd(X-Y, N)$** using the [Euclide](https://kenji.blog/p/euclid/)an algorithm, the prime factors of $N$ can be easily found.
-
-However, finding these $X$ and $Y$ is like looking for a needle in a desert. Thus, GNFS takes the genius approach of creating **two worlds**, the "real integer world" and the "algebraic field of polynomials world", and distributing the computation.
+The hard part in GNFS is constructing such a pair. The code in this article does not implement that computation and does not produce factors.
 
 ---
 
@@ -303,10 +293,11 @@ $$f(x) = c_d x^d + c_{d-1} x^{d-1} + \dots + c_1 x + c_0$$
 
 This polynomial $f(x)$ has the extremely important property that **"substituting $m$ for the variable $x$ evaluates exactly to $N$ ($f(m) = N$)"**. In other words, $f(m) \equiv 0 \pmod N$.
 The rational side polynomial is defined as $g(x) = x - m$.
+This base-$m$ construction gives $f(m)=N$ but does not guarantee that $f(x)$ is irreducible. Practical GNFS must validate irreducibility and other polynomial properties during selection and optimization.
 
-This strongly connects the **"algebraic field world $\mathbb{Z}[\alpha]$"** ruled by the root $\alpha$ of $f(x)=0$, and the normal **"rational (integer) world $\mathbb{Z}$"**, via a "ring homomorphism" of $x \to m$.
+$f(m)\equiv0\pmod N$, so evaluation at $\alpha\mapsto m$ defines a ring homomorphism $\mathbb{Z}[\alpha]\to\mathbb{Z}/N\mathbb{Z}$.
 
-In state-of-the-art systems like CADO-NFS, it takes months to search for the "most convenient polynomial $f(x)$" using KleinJung's algorithm and the LLL lattice basis reduction algorithm, so that the coefficients of the polynomial do not become excessively large, and primes are likely to appear (become smooth) in the subsequent steps.
+Polynomial selection balances coefficient size, root properties, and expected smoothness later. Methods include Kleinjung-style selection and LLL-based optimization; runtime depends on the input and parameters, so there is no general months-long estimate.
 
 ---
 
@@ -317,8 +308,8 @@ class LatticeSieve {
     // ...
     std::vector<Relation> sieve(const PolynomialSelector& poly) {
         // ...
-        // Maps (a, b) pairs to lattices for each special prime q,
-        // and executes a sieve that maximizes cache efficiency.
+// Placeholder for candidate enumeration under special-q congruence conditions.
+// Placeholder for candidate enumeration under special-q congruence conditions.
         // ...
     }
 };
@@ -330,12 +321,12 @@ An infinite number of integer pairs $(a, b)$ are generated, and the following tw
 1. **Rational side value**: $a - bm$
 2. **Algebraic side norm**: $b^d f(a/b)$
 
-The goal of GNFS is to collect tens of millions to hundreds of millions of these **"pairs (Relations) where both the rational side and algebraic side values can be completely factored into only small prime factors"**.
+The basic description uses relations whose values are smooth over the chosen factor bases. Practical implementations may also accept partial relations with one or more large prime cofactors and combine them later. The required relation count depends on the input and parameters.
 
 In the early GNFS, a "Line Sieve" was used, lining up $(a, b)$ on the $xy$ plane and sequentially dividing them by primes from the edges. However, this caused frequent cache misses due to accessing various parts of memory, and its weakness was being extremely slow.
 
 Therefore, the current state-of-the-art code uses the **"Special-q Lattice Sieve"** method.
-By fixing a moderately large prime $q$, we restrict the calculation targets to only "pairs of $(a, b)$ where the algebraic side value is always divisible by $q$". Since $(a, b)$ satisfying this condition form a "lattice" on the plane, the jump width of calculated addresses becomes constant, fitting perfectly into the CPU's L1/L2 cache.
+The special-$q$ condition restricts candidates to a lattice; it does not guarantee cache fit or a fixed memory-access stride.
 With the introduction of this lattice sieving, the calculation speed of GNFS improved dramatically.
 
 ---
@@ -346,24 +337,16 @@ With the introduction of this lattice sieving, the calculation speed of GNFS imp
 class Filter {
 public:
     void reduce_matrix(std::vector<Relation>& relations) {
-        // 1. Singleton removal (removing relations with primes that appear only once)
-        // 2. Clique merging (merging relations to make a sparse matrix denser)
+        // Singleton removal and clique merging are omitted in this skeleton.
     }
 };
 ```
 
-Hundreds of millions of relations collected over months by computers around the world in Phase 2. However, if this is thrown as-is into the next "step of solving simultaneous equations (matrix calculation)", the supercomputer's memory will blow up.
+After relation collection, filtering prepares the data for linear algebra.
 
-Thus, an ultra-compression process of the matrix called **Filtering** is performed.
+1. **Singleton removal**: If a prime or prime ideal occurs in only one relation, its relation cannot participate in a dependency that makes the corresponding exponent even; removing it can trigger further removals.
 
-1. **Singleton removal**
-   Suppose a huge prime $p$ appeared "only once" in hundreds of millions of relations. Since our goal is to "make the exponents of all primes even (multiples of 2)", a prime that appears only once can never be made even.
-   Therefore, relations containing that prime are immediately removed (purged) as "useless garbage". As this happens in a chain reaction, the data that had hundreds of millions of rows is rapidly reduced.
-
-2. **Clique merging**
-   Furthermore, by multiplying (adding) relations that share specific primes together, it reduces the number of rows while compressing the sparse (empty) matrix into a denser state (using a method similar to clique search in graph theory).
-
-With this optimization, the massive sparse matrix is dramatically compressed to a computable size.
+2. **Clique merging**: Relations sharing factors are combined to reduce row count or matrix weight. This does not make the matrix dense. Production filtering includes additional structured steps.
 
 ---
 
@@ -390,58 +373,41 @@ We must solve a system of simultaneous equations for a matrix of an enormous siz
 
 Thus, the **"Block Wiedemann method"** is adopted in state-of-the-art implementations.
 This is a type of Krylov subspace method that leverages the fact that the matrix $M$ is "extremely sparse (mostly 0s)" to derive a solution by iteratively performing matrix-vector multiplications.
-Unlike the older Block Lanczos method, the Block Wiedemann method can completely divide the computational process across multiple clusters, making it overwhelmingly powerful for parallel computing in modern distributed cloud computing and supercomputers.
+Block Wiedemann is a Krylov-subspace method used for sparse GF(2) matrices and can be distributed across processes in some implementations. Parallel efficiency depends on the matrix and implementation.
 
 ---
 
-## 7. Phase 5: Algebraic Square Root and [Crypto](https://kenji.blog/en/p/cryptocurrency-and-bitcoin/)graphic Collapse
+## 7. Phase 5: Algebraic Square Root and Factor Extraction
 
 ```cpp
 class AlgebraicSquareRoot {
 public:
     void compute_and_factor(...) {
-        // 1. Compute the rational side square root V
-        cpp_int V = 1; 
-        
-        // 2. Compute the algebraic side square root gamma
+        // Placeholder: compute the rational square root from even exponents.
+        cpp_int V = 1;
+
+        // Placeholder: compute the algebraic square root separately.
         cpp_int Y = 1;
 
         // ...
-        cpp_int factor = gcd(V - Y, N); // GCD(X-Y, N)
+        cpp_int factor = gcd(V - Y, N);
+        if (factor <= 1 || factor >= N) factor = gcd(V + Y, N);
     }
 };
 ```
 
-Through the matrix calculation in Phase 4, we obtained a "set of relations $S$ whose product yields even powers for all prime factors".
-With this, we can construct a "square" in both the rational side and the algebraic side worlds.
 
-For the rational side, it's just integer multiplication, so computing the square root $V$ is easy.
+Even exponents from a dependency do not by themselves ensure that the algebraic ideal is the square of an element. Extra constraints such as quadratic characters and a separate algebraic-square-root computation are needed. The code's V=1 and Y=1 are placeholders; it performs neither computation.
+
+Let V be the rational square root. Since $f(m)\equiv0\pmod N$, evaluation $\phi:\mathbb{Z}[\alpha]\to\mathbb{Z}/N\mathbb{Z}$ with $\alpha\mapsto m$ maps the algebraic square root to Y. Setting X=V gives $X^2\equiv Y^2\pmod N$. Try both $\gcd(X-Y,N)$ and $\gcd(X+Y,N)$; if both are trivial, use another dependency.
+
 $$V^2 = \prod_{S} (a - bm)$$
 
-**However, the real hell lies on the "algebraic side".**
-In the algebraic field world $\mathbb{Z}[\alpha]$, since the uniqueness of prime factorization does not hold, calculations have been performed using ideals. What was guaranteed by the matrix calculation is **only that it becomes a "square of an ideal", and it is not guaranteed that it becomes a "square of an element ($\gamma^2$)"**.
-
-Here stands a formidable wall in algebraic number theory: the "obstruction of the ideal class group" and the "obstruction of the unit group".
-In GNFS, we use the magic of **"Quadratic Characters"** to break through this wall.
-Columns of quadratic residues ([Legendre](https://kenji.blog/en/p/legendre/) symbols) for several tens of special prime ideals are secretly added in advance to the matrix in Phase 4. As a result, the found set $S$ ignores the obstructions with an overwhelming probability and successfully forms the "true square of an element $\gamma^2$".
-
-The work of finding $\gamma$ (algebraic square root) is computed using highly complex algorithms such as Montgomery's method.
-
-And finally, we warp the algebraic side square root $\gamma$ into the real world (by substituting $m$ for $x$) via the ring homomorphism $\phi$, yielding $Y$.
-If we simply set the rational side $V$ as $X$, the absolute equation we have been pursuing is finally complete.
-
 **$$X^2 \equiv Y^2 \pmod N$$**
-
-All that is left is to compute $\gcd(X-Y, N)$. Running through the 0.001-second process, the moment a non-trivial factor is printed on the screen, the proudly impregnable [RSA](https://kenji.blog/en/p/modern-cryptography-public-key-hash-signature/) cryptography completely collapses.
 
 ---
 
 ## Conclusion
 
-GNFS is not just a programming technique.
-It is a crystal of human intellect that has wrestled down the "depths of pure mathematics" like abstract algebra, ring theory, and ideal class groups using "extreme engineering" like supercomputer distributed architectures and cache optimizations.
-
-The chat messages and credit card information we casually transmit are protected upon such astronomical mathematical defense and offense.
-
-Through this C++ framework, I hope you have felt the "romance of mathematics and computers" behind state-of-the-art cryptanalysis algorithms.
+A real GNFS computation requires enough relations, filtering, linear algebra, and an algebraic square-root calculation. The code shown here does not implement those steps and therefore produces no factors. It is an educational skeleton; for practical factoring, see [CADO-NFS](https://cado-nfs.gitlabpages.inria.fr/).
 

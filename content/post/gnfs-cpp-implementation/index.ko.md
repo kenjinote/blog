@@ -7,15 +7,14 @@
 
 
 
-title: '일반 수체 체(GNFS)를 C++로 구현｜RSA 암호 해독 알고리즘의 원리'
-date: "2026-09-24T19:44:38+09:00"
+title: "C++ 학습용 뼈대로 이해하는 GNFS"
 slug: "gnfs-cpp-implementation"
 date: 2026-09-05T13:04:59+09:00
 tags: ["GNFS", "C++", "RSA", "수학", "암호"]
 draft: false
 image: "eyecatch.jpg"
 categories: ["math-cryptography-quantum"]
-description: 'RSA 암호 해독에 사용되는 소인수분해 알고리즘 ''일반 수체 체(GNFS)''의 원리를 C++ 구현 코드와 함께 철저히 해설합니다. Boost 라이브러리를 활용한 계산 로직이나 대수적 정수론의 심연에 다가가는, 프로그래밍 애호가라면 꼭 봐야 할 내용입니다.'
+description: "GNFS의 주요 다섯 단계를 소개합니다. 코드는 흐름을 보여 주는 학습용 뼈대이며 실제 인수분해를 수행하지 않습니다."
 ---
 
 
@@ -26,21 +25,19 @@ description: 'RSA 암호 해독에 사용되는 소인수분해 알고리즘 ''�
 
 
 
-# 【완전 해부】 최강의 암호 해독 알고리즘 「GNFS」를 C++로 구현하여 이해하기
+# GNFS의 다섯 단계: C++ 학습용 뼈대
 
-현대 인터넷의 근간을 지탱하는 「[RSA](https://kenji.blog/ko/p/modern-cryptography-public-key-hash-signature/) 암호」. 그 견고함은 「거대한 합성수를 소인수분해하는 것은 현재의 컴퓨터로는 사실상 불가능하다」는 수학적 신념에 의존하고 있습니다.
+[RSA 공개키](https://kenji.blog/ko/p/modern-cryptography-public-key-hash-signature/)의 모듈러스 $N=pq$는 큰 두 소수의 곱입니다. 일반 수체 체(General Number Field Sieve, GNFS)는 큰 정수를 인수분해하는 것으로 알려진 고전적 방법 중 하나입니다. RSA 보안은 사용 가능한 계산 자원으로 키의 모듈러스를 현실적으로 인수분해하기 어렵다는 점에 의존합니다.
 
-하지만 인류는 결코 포기하지 않았습니다. 현재 고전 컴퓨터(양자 컴퓨터가 아닌 일반 컴퓨터)에서 거대한 소인수분해를 수행하기 위한 **인류 최강·최첨단 알고리즘 ** 이 존재합니다. 그것이 바로 ** 「일반 수체 체(GNFS: General Number Field Sieve)」** 입니다.
-
-본 기사에서는 이 GNFS의 최첨단 계산 로직을 C++(Boost 라이브러리의 다정밀도 정수 `boost::multiprecision`을 사용)로 엄밀하게 모델화한 구현 코드를 전면 공개하고, 그 이면에 있는 「대수적 정수론」의 심연을 철저히 해설합니다.
-
-수학의 신비와 그것을 굴복시키는 컴퓨터 사이언스의 힘을 꼭 소스 코드와 함께 만끽하시기 바랍니다.
+이 글은 GNFS의 다섯 단계를 개괄하고 각 단계의 역할을 보여 주는 C++ 학습용 뼈대를 소개합니다.
 
 ---
 
-## 1. GNFS 최첨단 로직 프레임워크 (전체 소스 코드)
+참고: 아래 코드는 GNFS 솔버가 아니라 단계와 데이터 흐름을 보여 주는 학습용 뼈대입니다. 인수 기저 생성, 체질, 필터링, 영공간 계산, 대수적 제곱근 단계는 생략되었거나 더미 데이터를 사용하므로 입력 N을 인수분해하지 않습니다. 완전한 구현은 [CADO-NFS](https://cado-nfs.gitlabpages.inria.fr/)를 참고하세요.
 
-먼저, 이번에 해설할 GNFS의 C++ 구현의 전모를 싣습니다. 실제 수체 체(CADO-NFS 등)는 수십만 줄에 달하는 초대형 분산 시스템이지만, 본 코드는 GNFS를 구성하는 **「5가지 필수 파이프라인(단계)」** 을 추출하여 클래스로 설계하고, 수학적인 의미를 잃지 않으면서 최소 구성으로 모델화한 것입니다.
+## 1. GNFS 다섯 단계를 보여 주는 C++ 학습용 뼈대
+
+아래 코드는 GNFS의 개념적 다섯 단계를 C++ 클래스로 연결합니다. CADO-NFS 같은 완전한 수체 체 구현과 달리 핵심 계산은 생략되어 있습니다.
 
 ```cpp
 #include <iostream>
@@ -55,10 +52,8 @@ description: 'RSA 암호 해독에 사용되는 소인수분해 알고리즘 ''�
 using namespace boost::multiprecision;
 
 // ============================================================================
-// [SOTA GNFS] General Number Field Sieve (일반 수체 체) 최첨단 로직 프레임워크
-// 
-// 본 코드는 CADO-NFS 등에서 사용되는 최첨단 GNFS의 5가지 파이프라인을
-// C++ (Boost)의 클래스 설계로서 엄밀하게 모델화한 것입니다.
+// [GNFS Educational Skeleton] General Number Field Sieve
+// Educational outline only; core computations are omitted or mocked.
 // ============================================================================
 
 struct Relation {
@@ -69,7 +64,7 @@ struct Relation {
 };
 
 // ============================================================================
-// Phase 1: Polynomial Selection (KleinJung의 알고리즘)
+// Phase 1: Polynomial Selection (Kleinjung의 알고리즘)
 // ============================================================================
 class PolynomialSelector {
 public:
@@ -80,7 +75,7 @@ public:
 
     PolynomialSelector(int d) : degree(d) {}
 
-    // base-m 전개를 기반으로 한 초기 다항식 생성 (실제로는 더 고도화된 격자 기저 축소 LLL을 사용)
+        // Placeholder; production polynomial selection and optimization are omitted.
     void select(const cpp_int& N) {
         std::cout << "[Phase 1] Polynomial Selection (Degree " << degree << ") starting..." << std::endl;
         // 간단한 base-m 전개 (d차)
@@ -103,9 +98,9 @@ public:
             f[i] = temp % m;
             temp /= m;
         }
-        
+
         g = {-m, 1}; // g(x) = x - m
-        
+
         std::cout << "          -> m = " << m << std::endl;
         std::cout << "          -> f(x) = ";
         for(int i = degree; i >= 0; --i) {
@@ -140,14 +135,14 @@ public:
         // 모의 구현: 실제 격자 체는 수백 GB의 메모리 공간을 블록 단위로 스캔한다.
         // (a, b)의 쌍을 특수 소수 q마다의 격자 (a = i*q + j*...) 에 매핑하고,
         // 캐시 효율을 극한까지 높인 체(Sieve)를 실행한다.
-        
+
         // 데모용으로 더미 관계식(relation)을 1개 추가
-        Relation r; r.a = 17; r.b = 3; 
-        r.rational_primes = {2, 5}; 
+        Relation r; r.a = 17; r.b = 3;
+        r.rational_primes = {2, 5};
         r.algebraic_primes = {3, 7};
         relations.push_back(r);
-        
-        std::cout << "[Phase 2] Found " << relations.size() << " relations." << std::endl;
+
+        std::cout << "[Phase 2] Created " << relations.size() << " placeholder relation(s)." << std::endl;
         return relations;
     }
 };
@@ -158,11 +153,11 @@ public:
 class Filter {
 public:
     void reduce_matrix(std::vector<Relation>& relations) {
-        std::cout << "[Phase 3] Filtering Relations..." << std::endl;
+        std::cout << "[Phase 3] Filtering placeholder reached..." << std::endl;
         // 1. Singleton removal (1번밖에 출현하지 않는 소수를 가진 관계식 삭제)
         // 2. Clique merging (희소 행렬을 조밀하게 만들기 위한 관계식 결합)
-        // 실제로는 Union-Find 알고리즘 등으로 수억 행의 행렬을 수백만 행까지 압축한다.
-        std::cout << "[Phase 3] Matrix size reduced optimally." << std::endl;
+        // Filtering is a placeholder; the real algorithms are omitted.
+        std::cout << "[Phase 3] Placeholder returned; no matrix filtering was performed." << std::endl;
     }
 };
 
@@ -174,15 +169,15 @@ public:
     // 최근의 슈퍼컴퓨터 환경에서는 Block Lanczos 법보다 분산 컴퓨팅에
     // 적합한 Block Wiedemann 법(Coppersmith 구현)이 최첨단 기술로 사용된다.
     std::vector<std::vector<int>> solve_nullspace(const std::vector<Relation>& relations) {
-        std::cout << "[Phase 4] Block Wiedemann algorithm over GF(2) starting..." << std::endl;
+        std::cout << "[Phase 4] Linear-algebra placeholder reached..." << std::endl;
         // 스파스(희소) 행렬과 벡터의 곱셈 연산을 반복하여,
         // M * x = 0 mod 2 가 되는 해 벡터(커널)를 여러 개 찾는다.
-        
+
         std::vector<std::vector<int>> dependencies; // 의존 관계 리스트
         // 더미 데이터
-        dependencies.push_back({0}); 
-        
-        std::cout << "[Phase 4] Found " << dependencies.size() << " linear dependencies (perfect squares)." << std::endl;
+        dependencies.push_back({0});
+
+        std::cout << "[Phase 4] Found " << dependencies.size() << " placeholder dependencies (not computed squares)." << std::endl;
         return dependencies;
     }
 };
@@ -193,12 +188,12 @@ public:
 class AlgebraicSquareRoot {
 public:
     void compute_and_factor(const std::vector<Relation>& relations, const std::vector<int>& dep, const cpp_int& N) {
-        std::cout << "[Phase 5] Algebraic Square Root computation..." << std::endl;
-        
+        std::cout << "[Phase 5] Algebraic-square-root placeholder reached..." << std::endl;
+
         // 1. 유리 측 제곱근 V의 계산 (단순 정수 연산)
-        cpp_int V = 1; 
+        cpp_int V = 1;
         // V = sqrt( prod(a - bm) ) mod N
-        
+
         // 2. 대수 측 제곱근 gamma의 계산 (Montgomery's method 등)
         // 거대한 대수체 O_K의 원소 gamma를 구하고, 준동형 사상 phi로 현실 세계에 매핑한다.
         // Y = phi(gamma) mod N
@@ -207,11 +202,13 @@ public:
         // 아이디얼 군과 단수 군의 장애물(Obstruction)을 회피하기 위해,
         // Phase 2와 4에서 이차 잉여 기호(Quadratic Characters) 열이 추가되어 있다는 전제.
 
-        std::cout << "          -> Homomorphism map phi applied." << std::endl;
-        std::cout << "[Phase 5] Calculating GCD(V - Y, N)..." << std::endl;
-        
-        cpp_int factor = gcd(V - Y, N); // GCD(X-Y, N)
-        
+        std::cout << "          -> Placeholder only; no homomorphism was evaluated." << std::endl;
+        std::cout << "[Phase 5] Trying both GCD(V-Y,N) and GCD(V+Y,N)..." << std::endl;
+
+        cpp_int factor = gcd(V - Y, N);
+
+        if (factor <= 1 || factor >= N) factor = gcd(V + Y, N);
+
         if (factor > 1 && factor < N) {
             std::cout << "\n================================================================" << std::endl;
             std::cout << "[SUCCESS] Non-trivial factor found: " << factor << std::endl;
@@ -228,18 +225,18 @@ public:
 // ============================================================================
 int main() {
     std::cout << "================================================================" << std::endl;
-    std::cout << "  [SOTA GNFS] General Number Field Sieve Engine (Boost C++)     " << std::endl;
+    std::cout << "  [GNFS Educational Skeleton] General Number Field Sieve Engine (Boost C++)     " << std::endl;
     std::cout << "================================================================" << std::endl;
-    
-    // RSA-270 등, 소인수분해하고 싶은 거대한 합성수 N
+
+    // Illustrative input only; not a named RSA challenge or degree rule.
     cpp_int N("233108530344407544527637656910680524145619812480305449042948611968495918245135782867888369318577116418213919268572658314913060672626911354027609793166341626693946596196427744273886601876896313468704059066746903123910748277606548649151920812699309766587514735456594993207");
-    
-    // 다항식의 차수 (130자리가 넘는 경우는 통상 5~6차를 선택)
-    int degree = 6; 
-    
+
+    // Illustrative degree only; real selection depends on the input and tuning.
+    int degree = 6;
+
     // 파이프라인 초기화
     PolynomialSelector poly_select(degree);
-    LatticeSieve sieve(10000000, 20000000); // 실제 바운드는 수천만~수억
+    LatticeSieve sieve(10000000, 20000000); // Toy bounds only; not a recommended parameter set.
     Filter filter;
     LinearAlgebraGF2 linalg;
     AlgebraicSquareRoot sqrt_step;
@@ -248,48 +245,41 @@ int main() {
 
     // 1. 다항식 선택
     poly_select.select(N);
-    
+
     // 2. 체(Sieve) 처리
     sieve.generate_factor_bases();
     std::vector<Relation> relations = sieve.sieve(poly_select);
-    
+
     // 3. 필터링 (행렬 압축)
     filter.reduce_matrix(relations);
-    
+
     // 4. 선형 대수 (GF(2)에서의 널 스페이스 탐색)
     std::vector<std::vector<int>> dependencies = linalg.solve_nullspace(relations);
-    
+
     // 5. 대수적 제곱근 계산 및 GCD
     for (const auto& dep : dependencies) {
         sqrt_step.compute_and_factor(relations, dep, N);
     }
-    
+
     auto end_time = std::chrono::high_resolution_clock::now();
     std::chrono::duration<double> elapsed = end_time - start_time;
-    std::cout << "\n[System] SOTA GNFS Pipeline completed in " << elapsed.count() << " seconds." << std::endl;
-    
+    std::cout << "\n[System] GNFS Educational Skeleton Pipeline completed in " << elapsed.count() << " seconds." << std::endl;
+
     return 0;
 }
 ```
-
-그렇다면 이 코드가 어떻게 암호의 장벽을 부숴나가는 것일까요. 5개의 단계별로 그 치밀한 알고리즘과 고도의 수학을 알기 쉽게 해설해 보겠습니다.
 
 ---
 
 ## 2. GNFS의 최종 목적: $X^2 \equiv Y^2 \pmod N$
 
-GNFS뿐만 아니라 현대의 거대 소인수분해 알고리즘 대부분이 목표로 하는 것은 다음 합동식을 만족하는 자명하지 않은 쌍 $(X, Y)$를 찾는 것입니다.
+GNFS의 마지막 단계에서는 $X^2\equiv Y^2\pmod N$을 만족하는 제곱근 쌍을 구성하고 GCD로 인수를 찾습니다.
 
 $$X^2 \equiv Y^2 \pmod N$$
 
-이 식은 「$X^2$과 $Y^2$을 $N$으로 나눈 나머지가 같다」는 것을 의미합니다. 이를 변형하면,
-$X^2 - Y^2 \equiv 0 \pmod N$
-즉, $(X-Y)(X+Y)$가 $N$의 배수가 됩니다.
+이 합동식에서 $N\mid(X-Y)(X+Y)$가 나옵니다. $N$이 두 홀수 소수의 곱이고 제곱근 쌍이 $X\not\equiv\pm Y\pmod N$을 만족하면 $\gcd(X-Y,N)$과 $\gcd(X+Y,N)$ 중 적어도 하나가 진인수를 줍니다. 한쪽 GCD는 자명할 수 있으므로 둘 다 시도합니다.
 
-만약 $X \not\equiv \pm Y \pmod N$ (비자명한 해)라면, $(X-Y)$와 $N$ 사이에는 「1보다 크고 $N$보다 작은 공약수」가 존재하게 됩니다.
-여기서 [유클리드 호제법](https://kenji.blog/p/euclidean-algorithm/)을 사용하여 **$\gcd(X-Y, N)$** 을 계산하면, $N$의 소인수를 아주 쉽게 구할 수 있습니다.
-
-하지만 이 $X$와 $Y$를 찾는 것은 사막에서 바늘을 찾는 것과 같습니다. 그래서 GNFS는 「현실의 정수 세계」와 「다항식의 대수체 세계」라는 **두 세계** 를 만들어내고, 계산을 분산시키는 천재적인 접근법을 취합니다.
+GNFS의 어려운 부분은 이 쌍을 구성하는 것입니다. 이 글의 코드는 그 계산을 구현하지 않아 인수를 내지 않습니다.
 
 ---
 
@@ -319,10 +309,11 @@ $$f(x) = c_d x^d + c_{d-1} x^{d-1} + \dots + c_1 x + c_0$$
 
 이 다항식 $f(x)$에는 **「변수 $x$에 $m$을 대입하면 정확히 $N$이 된다 ($f(m) = N$)」** 는 매우 중요한 성질이 있습니다. 다시 말해, $f(m) \equiv 0 \pmod N$입니다.
 유리 측 다항식은 $g(x) = x - m$으로 정의됩니다.
+이 기저-$m$ 전개는 $f(m)=N$을 만족하지만 $f(x)$의 기약성을 보장하지 않습니다. 실제 GNFS는 다항식 선택과 최적화 중 기약성 등 여러 성질을 확인합니다.
 
 이로 인해, $f(x)=0$의 근 $\alpha$가 지배하는 **「대수체의 세계 $\mathbb{Z}[\alpha]$」 ** 와 일반적인 ** 「유리수(정수)의 세계 $\mathbb{Z}$」** 가 $x \to m$이라는 「환 준동형 사상(Homomorphism)」에 의해 강력하게 연결됩니다.
 
-최첨단 CADO-NFS 등에서는 KleinJung의 알고리즘이나 LLL 격자 기저 축소 알고리즘을 사용하여, 다항식의 계수가 극단적으로 커지지 않으면서 후속 단계에서 소수가 쉽게 나타날 수 있는 (매끄러워지기 쉬운) 「가장 적합한 다항식 $f(x)$」를 수개월에 걸쳐 탐색합니다.
+다항식 선택은 계수 크기, 근의 성질, 후속 단계에서 매끄러운 값을 얻을 가능성을 고려합니다. Kleinjung 계열 및 LLL 기반 최적화가 있지만 시간은 입력과 매개변수에 따라 달라집니다.
 
 ---
 
@@ -346,12 +337,12 @@ class LatticeSieve {
 1. **유리 측의 값**: $a - bm$
 2. **대수 측의 노름(Norm)**: $b^d f(a/b)$
 
-GNFS의 목적은 이 **「유리 측과 대수 측의 값이 모두 작은 소인수로만 완전히 분해되는 쌍(Relation: 관계식)」** 을 수천만에서 수억 개 모으는 것입니다.
+기본 설명은 선택한 인수 기저에서 매끄러운 값으로 분해되는 관계식을 사용합니다. 실제 구현은 큰 소인수 여인수를 하나 이상 포함한 부분 관계식도 받아들여 나중에 결합할 수 있습니다. 필요한 관계식 수는 입력과 매개변수에 따라 달라집니다.
 
 초기 GNFS에서는 $(a, b)$를 $xy$ 평면에 나열하고 가장자리부터 차례로 소수로 나누어가는 「직선 체(Line Sieve)」가 사용되었습니다. 하지만 이 방식은 메모리의 여기저기를 접근하기 때문에 캐시 미스가 다발하여, 매우 느리다는 약점이 있었습니다.
 
 그래서 현재의 최첨단 코드에서는 **「특수 $q$ 격자 체 (Special-q Lattice Sieve)」** 라는 기법이 사용됩니다.
-어떤 적당히 큰 소수 $q$를 고정하고, 「대수 측의 값이 반드시 $q$로 나누어떨어지는 $(a, b)$ 쌍」만을 계산 대상으로 삼습니다. 이 조건을 만족하는 $(a, b)$는 평면상에서 「격자(Lattice)」를 형성하므로, 계산할 주소의 점프 폭이 일정해져 CPU의 L1/L2 캐시에 완벽하게 들어맞습니다.
+특수-$q$ 조건은 후보를 격자로 제한할 뿐, 캐시 적합성이나 고정된 메모리 접근 간격을 보장하지 않습니다.
 이 격자 체의 도입으로 GNFS의 계산 속도는 비약적으로 향상되었습니다.
 
 ---
@@ -362,24 +353,16 @@ GNFS의 목적은 이 **「유리 측과 대수 측의 값이 모두 작은 소�
 class Filter {
 public:
     void reduce_matrix(std::vector<Relation>& relations) {
-        // 1. Singleton removal (1번밖에 출현하지 않는 소수를 가진 관계식 삭제)
-        // 2. Clique merging (희소 행렬을 조밀하게 만들기 위한 관계식 결합)
+        // Singleton removal and clique merging are omitted in this skeleton.
     }
 };
 ```
 
-Phase 2에서 전 세계의 컴퓨터가 수개월에 걸쳐 모은 수억 개의 관계식. 하지만 이를 그대로 다음의 「연립방정식을 푸는 단계(행렬 계산)」에 밀어 넣으면, 슈퍼컴퓨터의 메모리가 펑크나게 됩니다.
+관계식을 모은 뒤 필터링으로 선형대수에 넘길 데이터를 정리합니다.
 
-그래서 **필터링(Filtering)** 이라 불리는, 행렬의 초압축 프로세스가 수행됩니다.
+1. **싱글턴 제거**: 소수나 소 아이디얼이 관계식 하나에만 있으면 해당 관계식은 지수를 짝수로 만드는 종속 관계에 참여할 수 없습니다. 이를 제거하면 추가 제거가 이어질 수 있습니다.
 
-1. **Singleton removal (특이점 제거)**
-   어떤 거대한 소수 $p$가 수억 개의 관계식 중에서 「단 1번」만 등장했다고 가정해봅시다. 우리가 목표로 하는 것은 「모든 소수의 지수를 짝수(2의 배수)로 만드는 것」이므로, 1번만 등장하는 소수는 절대 짝수로 만들 수 없습니다.
-   따라서 그 소수를 포함하는 관계식은 「쓸모없는 쓰레기」로 간주되어 즉시 삭제(제거)됩니다. 이것이 연쇄적으로 일어나면서 수억 행이었던 데이터가 점점 줄어듭니다.
-
-2. **Clique merging (클리크 병합)**
-   게다가 특정 소수를 공유하는 관계식끼리 곱하여(더하여) 행의 수를 줄이면서, 스파스한(듬성듬성한) 행렬을 보다 밀집된 상태로 압축합니다(그래프 이론의 클리크 탐색과 유사한 기법 사용).
-
-이 최적화를 통해 거대한 스파스 행렬은 계산 가능한 크기로 극적으로 압축됩니다.
+2. **클리크 병합**: 인수를 공유하는 관계식을 결합해 행 수나 행렬 가중치를 줄이며, 행렬을 조밀하게 만들지는 않습니다. 실제 필터링에는 추가 구조화 단계가 있습니다.
 
 ---
 
@@ -410,55 +393,36 @@ public:
 
 ---
 
-## 7. Phase 5: 대수적 제곱근 (Algebraic Square Root)과 암호 붕괴
+## 7. Phase 5: 대수적 제곱근과 인수 추출
 
 ```cpp
 class AlgebraicSquareRoot {
 public:
     void compute_and_factor(...) {
         // 1. 유리 측 제곱근 V의 계산
-        cpp_int V = 1; 
-        
+        cpp_int V = 1;
+
         // 2. 대수 측 제곱근 gamma의 계산
         cpp_int Y = 1;
 
         // ...
-        cpp_int factor = gcd(V - Y, N); // GCD(X-Y, N)
+        cpp_int factor = gcd(V - Y, N);
+        if (factor <= 1 || factor >= N) factor = gcd(V + Y, N);
     }
 };
 ```
 
-Phase 4의 행렬 계산으로 인해 우리는 「곱하면 모든 소인수가 짝수승이 되는 관계식의 집합 $S$」를 손에 넣었습니다.
-이로써 유리 측과 대수 측, 각각의 세계에서 「제곱」을 구성할 수 있습니다.
+종속 관계에서 지수가 짝수여도 대수적 아이디얼이 원소의 제곱임을 보장하지 않습니다. 이차 특성 같은 추가 조건과 별도의 대수적 제곱근 계산이 필요합니다. 코드의 V=1, Y=1은 자리표시자이며 이 계산은 수행하지 않습니다.
 
-유리 측은 단순한 정수의 곱셈이므로 제곱근 $V$를 계산하는 것은 쉽습니다.
+유리 측 제곱근을 V라 하겠습니다. $f(m)\equiv0\pmod N$이므로 평가 사상 $\phi:\mathbb{Z}[\alpha]\to\mathbb{Z}/N\mathbb{Z}$, $\alpha\mapsto m$이 대수적 제곱근을 Y로 보냅니다. X=V로 두면 $X^2\equiv Y^2\pmod N$입니다. $\gcd(X-Y,N)$과 $\gcd(X+Y,N)$을 모두 시도하고, 둘 다 자명하면 다른 종속 관계를 사용합니다.
+
 $$V^2 = \prod_{S} (a - bm)$$
 
-**하지만 진짜 지옥은 「대수 측」에 있습니다.**
-대수체의 세계 $\mathbb{Z}[\alpha]$에서는 소인수분해의 유일성이 성립하지 않기 때문에, 아이디얼을 사용하여 계산을 수행해 왔습니다. 행렬 계산으로 보장된 것은 **「아이디얼의 제곱」이 되는 것뿐이며, 「원소의 제곱($\gamma^2$)」이 되는 것은 보장되지 않은** 것입니다.
-
-여기에는 「아이디얼 군의 장애물」과 「단수 군의 장애물」이라는 대수적 정수론의 거대한 벽이 가로막고 있습니다.
-GNFS에서는 이 벽을 깨뜨리기 위해 **「이차 잉여 기호 (Quadratic Characters)」** 라는 마법을 사용합니다.
-Phase 4의 행렬에 미리 수십 개의 특별한 소아이디얼에 대한 이차 잉여(르장드르 기호)의 열을 몰래 추가해 두는 것입니다. 이로 인해 찾아낸 집합 $S$는 압도적인 확률로 장애물을 통과하여 무사히 「진정한 원소의 제곱 $\gamma^2$」을 형성해 줍니다.
-
-$\gamma$를 구하는 작업(대수적 제곱근)은 Montgomery 법 등의 매우 복잡한 알고리즘을 사용하여 계산됩니다.
-
-그리고 마침내 대수 측의 제곱근 $\gamma$를, 환 준동형 사상 $\phi$를 통해 현실 세계로 워프($x$에 $m$ 대입)시켜 $Y$를 얻습니다.
-유리 측의 $V$를 그대로 $X$로 두면, 마침내 쫓고 쫓던 절대 등식이 완성됩니다.
-
 **$$X^2 \equiv Y^2 \pmod N$$**
-
-남은 것은 $\gcd(X-Y, N)$을 계산하는 것뿐입니다. 0.001초의 처리가 순식간에 지나가고 비자명한 인수가 화면에 인쇄되는 순간, 난공불락을 자랑하던 [RSA](https://kenji.blog/ko/p/modern-cryptography-public-key-hash-signature/) 암호는 완전히 붕괴됩니다.
 
 ---
 
 ## 맺음말
 
-GNFS는 단순한 프로그래밍 테크닉이 아닙니다.
-추상대수학, 환론, 아이디얼 군과 같은 「순수 수학의 심연」을 슈퍼컴퓨터의 분산 아키텍처나 캐시 최적화와 같은 「극한의 엔지니어링」으로 굴복시킨 인류 지성의 결정체입니다.
-
-우리가 무심코 전송하고 있는 채팅이나 신용카드 정보는 이러한 천문학적인 수학의 공방 위에서 지켜지고 있는 것입니다.
-
-이 C++ 프레임워크를 통해 최첨단 암호 해독 알고리즘의 이면에 있는 「수학과 컴퓨터의 로망」을 느껴보시기 바랍니다.
-
+실제 GNFS 계산에는 충분한 관계식 수집, 필터링, 선형대수, 대수적 제곱근 계산이 필요합니다. 여기의 코드는 이 단계를 구현하지 않으므로 인수를 구하지 못합니다. 이는 학습용 뼈대이며, 실제 인수분해에는 [CADO-NFS](https://cado-nfs.gitlabpages.inria.fr/) 같은 구현을 참고하세요.
 
