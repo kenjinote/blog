@@ -22,9 +22,9 @@ In der modernen Softwareentwicklung gibt es keinen Tag, an dem man nicht das Wor
 
 Um Agile zu verstehen, müssen wir zunächst seine Vorgeschichte verstehen. Anfang des 20. Jahrhunderts revolutionierte das von Frederick Taylor vorgeschlagene "Scientific Management (Taylorismus)" die Fertigungsindustrie. Diese Methode, die die Arbeit der Arbeiter unterteilt und als messbaren und vorhersehbaren Prozess verwaltet, hat in der Fabrikproduktion enorme Ergebnisse erzielt.
 
-Auch in der frühen Softwareentwicklung (1970er bis 1990er Jahre) wurde dieser tayloristische Ansatz übernommen. Das ist das "Wasserfallmodell". Dieser Ansatz, bei dem Phasen wie Anforderungsdefinition, Basisdesign, Detaildesign, Implementierung, Test und Betrieb in einer Richtung wie ein fallender Wasserfall durchlaufen werden, war als Analogie zum Bau- oder Fertigungssektor leicht verständlich.
+Frühe Softwareprojekte nutzten auch planorientierte Ansätze mit Phasen für Anforderungen, Entwurf, Implementierung und Tests. Eine direkte Verbindung zum Taylorismus ist eine Interpretation, keine einfache historische Herleitung des Wasserfallmodells. Phasen können bei stabilen Anforderungen passen; bei Unsicherheit kann spätes Feedback Nacharbeit erhöhen.
 
-Software ist jedoch ein "Produkt des Denkens" ohne physische Substanz. Es ist nicht ungewöhnlich, dass sich Anforderungen während der Erstellung ändern, und oft wird erst nach der Fertigstellung klar, was der Benutzer wirklich wollte. Die tayloristische "Trennung von Planung und Ausführung" führte in der sich schnell verändernden Welt der Software zu einer Tragödie der Erstarrung und enormen Nacharbeiten.
+Anforderungen an Software können sich während der Entwicklung ändern, und manchmal werden die Bedürfnisse der Nutzer erst nach der Fertigstellung klar. Bei hoher Unsicherheit kann verspätetes Feedback zwischen den Phasen zusätzliche Nacharbeit verursachen.
 
 ## 2. Die Geburt des agilen Manifests für Softwareentwicklung
 
@@ -59,7 +59,7 @@ graph TD
 *   **Complex (Komplex)**: Ein Zustand, in dem Ursache und Wirkung erst im Nachhinein verstanden werden können. Versuch und Irrtum sowie aufkommende Praktiken (Emergent Practice) sind erforderlich.
 *   **Chaotic (Chaotisch)**: Ein Zustand, in dem es keinen Kausalzusammenhang zwischen Ursache und Wirkung gibt. Schnelles Handeln zur Reaktion (Novel Practice) ist erforderlich.
 
-Ein Großteil der Softwareentwicklung fällt in die Domäne "Complex (Komplex)". Da viele Variablen wie Marktbedürfnisse, technologischer Fortschritt und die Kommunikation innerhalb des Teams interagieren, funktionieren detaillierte Vorausplanungen (Wasserfall) nicht. Agile ist ein Framework zur Anpassung an diese komplexe Domäne, indem der Zyklus von "Probe (Versuchen) -> Sense (Wahrnehmen) -> Respond (Reagieren)" in kurzen Zyklen wiederholt wird.
+Softwarearbeit umfasst unterschiedliche Problemtypen. Bei Produktentwicklung mit unsicheren Anforderungen und Umgebungen treten oft komplexe Herausforderungen auf, bei denen kurze Experimente und Feedback helfen. Es gibt auch klare oder analysierbare Aufgaben; Wasserfall ist daher nicht für jede Softwarearbeit ungeeignet.
 
 ## 4. Scrum: Ein auf Empirie basierendes Framework
 
@@ -75,11 +75,11 @@ Scrum stützt sich auf die drei Säulen der Empirie: "Transparenz (Transparency)
 
 ### Scrum-Events
 
-Scrum führt die folgenden Events durch, wobei eine Timebox namens "Sprint" (in der Regel 1 bis 4 Wochen) als Grundeinheit dient.
+Ein Sprint ist ein Ereignis fester Länge von höchstens einem Monat. Das Team wählt eine gleichbleibende Dauer, die zur Arbeit passt.
 
 *   **Sprint Planning**: Plant, was im Sprint erreicht werden soll und wie.
-*   **Daily Scrum**: Die Entwickler synchronisieren täglich in 15 Minuten ihren Fortschritt und passen den Plan an.
-*   **Sprint Review**: Präsentiert die Ergebnisse des Sprints (Inkrement) den Stakeholdern und holt Feedback ein.
+*   **Daily Scrum**: Ein 15-minütiges Ereignis, bei dem Developers den Fortschritt zum Sprint-Ziel prüfen und Sprint Backlog sowie kurzfristigen Plan bei Bedarf anpassen. Es ist keine bloße Statusrunde.
+*   **Sprint Review**: Scrum Team und Stakeholder prüfen das Sprint-Ergebnis und Veränderungen im Umfeld und stimmen gemeinsam die nächsten Schritte ab. Es ist eine Arbeitssitzung, nicht nur eine Vorführung.
 *   **Sprint Retrospective**: Reflektiert die Prozesse und Beziehungen des Teams und legt Verbesserungen (Kaizen) für den nächsten Sprint fest.
 
 Scrum ist ein sehr leichtgewichtiges Framework, wird aber als "schwer zu meistern (Hard to master)" angesehen. Da es Selbstorganisation und hohe Disziplin vom Team fordert, kollidiert es oft mit traditionellen Top-Down-Organisationskulturen.
@@ -97,13 +97,13 @@ graph LR
     C -- "Pull" --> D["Done"]
 ```
 
-Während Scrum "Iterationen" mit Timeboxen (Sprints) betont, konzentriert sich Kanban auf den "Fluss (Flow)" der Arbeit. Durch die Begrenzung des WIP wird verhindert, dass mehr Arbeit begonnen wird, als das Team bewältigen kann, wodurch Engpässe aufgedeckt werden. Basierend auf dem Gesetz von Little (Lead Time = WIP / Throughput) führt dies zu kürzeren Vorlaufzeiten und einer höheren Qualität.
+WIP-Grenzen machen Warteschlangen und Engpässe sichtbar und helfen, den Fluss zu verbessern. In einem stabilen System setzt Little’s Law die durchschnittliche Durchlaufzeit mit durchschnittlichem WIP geteilt durch Durchsatz in Beziehung; das Gesetz garantiert keine höhere Qualität.
 
 ## 6. Technische Exzellenz und XP (Extreme Programming)
 
 Agile wird oft als Managementmethode diskutiert, aber wahre Agilität kann ohne technischen Rückhalt nicht erreicht werden. Hier wird "XP (Extreme Programming)" wichtig.
 
-Viele der Praktiken, die im modernen Software-Engineering als wesentlich erachtet werden, wie testgetriebene Entwicklung (TDD), Pair Programming, Continuous Integration (CI) und Refactoring, wurden durch XP systematisiert.
+TDD, Pair Programming, Continuous Integration und Refactoring gehören zu den Praktiken, die XP betonte und als Ansatz bündelte. XP hat nicht jede dieser Praktiken erfunden.
 
 Um "kontinuierlich funktionierende Software bereitzustellen", muss der Quellcode immer sauber und sicher gegenüber Änderungen sein (garantiert durch Tests). Wenn Sie nur den Scrum-Prozess durchlaufen und technische Schulden (Technical Debt) unbehandelt lassen, wird die Codebasis dem Tempo der Veränderungen irgendwann nicht mehr standhalten können und zusammenbrechen.
 

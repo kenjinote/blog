@@ -22,9 +22,9 @@ In modern software development, not a day goes by without hearing the word "Agil
 
 To understand Agile, we must first understand its prehistory. In the early 20th century, the "Scientific Management" (Taylorism) advocated by Frederick Taylor revolutionized the manufacturing industry. This method of breaking down workers' tasks and managing them as a measurable and predictable process achieved tremendous results in factory production.
 
-In early software development (1970s-1990s), this Taylorist approach was also adopted. That was the "Waterfall model". This method of proceeding one-way like a waterfall—requirements definition, basic design, detailed design, implementation, testing, operation—was easy to understand as an analogy to construction and manufacturing.
+Early software projects also used plan-driven approaches that moved through requirements, design, implementation, and testing in stages. Linking this directly to Taylorism is an interpretation; the Waterfall model was not simply derived from Taylor. Staged methods can suit stable requirements, while late feedback can increase rework under uncertainty.
 
-However, software is a "product of thought" that has no physical substance. It is common for requirements to change during construction, and it is not unusual for what users truly wanted to become clear only after completion. In the fast-changing world of software, the Taylorist "separation of planning and execution" resulted in the tragedy of rigidification and enormous rework.
+Software requirements can change during development, and users’ needs may become clear only after a product is finished. When uncertainty is high, delayed feedback across stages can lead to more rework.
 
 ## 2. The Birth of the Agile Manifesto
 
@@ -59,7 +59,7 @@ graph TD
 *   **Complex**: A state where cause and effect are only known in retrospect. Trial and error and emergent practices are necessary.
 *   **Chaotic**: A state where there is no cause-and-effect relationship. Rapid action (novel practice) is necessary.
 
-Much of software development falls into the "Complex" domain. Because numerous variables interact with each other—market needs, technological progress, communication within the team, etc.—careful upfront planning (Waterfall) does not work. Agile is a framework for adapting to this complex domain by repeating short cycles of "Probe -> Sense -> Respond".
+Software work spans different kinds of problems. Product development with uncertain requirements and environments often involves complex challenges, where short experiments and feedback help. Some work is clear or analyzable, so waterfall is not unsuitable for every software task.
 
 ## 4. Scrum: An Empiricism-Based Framework
 
@@ -75,11 +75,11 @@ Scrum is supported by three pillars of empiricism: "Transparency", "Inspection",
 
 ### Scrum Events
 
-Scrum uses timeboxes called "Sprints" (usually 1-4 weeks) as the basic unit to conduct the following events:
+A Sprint is a fixed-length event of one month or less. The team chooses a consistent duration that fits its work.
 
 *   **Sprint Planning**: Plans what to achieve and how to achieve it in the Sprint.
-*   **Daily Scrum**: A 15-minute daily event where developers sync progress and adjust plans.
-*   **Sprint Review**: Presents the outcome of the Sprint (increment) to stakeholders and gets feedback.
+*   **Daily Scrum**: A 15-minute event for Developers to inspect progress toward the Sprint Goal and adapt the Sprint Backlog and near-term plan as needed. It is not merely a status-report meeting.
+*   **Sprint Review**: The Scrum Team and stakeholders inspect the Sprint outcome and changes in their environment, then collaborate on what to do next. It is a working session, not just a demo.
 *   **Sprint Retrospective**: Reflects on the team's processes and relationships, and decides on improvements (Kaizen) for the next Sprint.
 
 Scrum is a very lightweight framework, but it is considered "hard to master". Because it requires team self-organization and high discipline, it often conflicts with traditional top-down organizational cultures.
@@ -97,13 +97,13 @@ graph LR
     C -- "Pull" --> D["Done"]
 ```
 
-While Scrum emphasizes "iteration" through timeboxing (Sprints), Kanban emphasizes the "flow" of work. By limiting WIP, it prevents pushing work beyond the team's capacity and makes bottlenecks visible. This shortens lead time and improves quality based on Little's Law (Lead Time = WIP / Throughput).
+WIP limits help reveal queues and bottlenecks so a team can improve flow. In a stable system, Little’s Law relates average lead time to average WIP divided by throughput; the law itself does not guarantee higher quality.
 
 ## 6. Technical Excellence and XP (Extreme Programming)
 
 Agile is often talked about as a management method, but true Agile cannot be realized without technical backing. This is where "XP (Extreme Programming)" becomes important.
 
-Many of the practices considered essential in modern software engineering, such as Test-Driven Development (TDD), pair programming, Continuous Integration (CI), and refactoring, were systematized by XP.
+TDD, pair programming, continuous integration, and refactoring are among the practices XP emphasized and organized into a development approach. XP did not originate every one of these practices.
 
 To "continuously deliver working software", the source code must always be clean and safe against changes (guaranteed by testing). Even if you just run the Scrum process while leaving technical debt unaddressed, the codebase will eventually be unable to withstand the speed of change and will collapse.
 

@@ -22,9 +22,9 @@ En el desarrollo de software moderno, no hay un solo día en que no escuchemos l
 
 Para entender Ágil, primero debemos comprender su prehistoria. A principios del siglo XX, la "Administración Científica" (Taylorismo), propuesta por Frederick Taylor, revolucionó la industria manufacturera. Este enfoque, que dividía el trabajo de los obreros y lo gestionaba como un proceso medible y predecible, logró resultados extraordinarios en la producción en fábricas.
 
-En el desarrollo de software inicial (décadas de 1970 a 1990), también se adoptó este enfoque taylorista. Así nació el "Modelo en Cascada" (Waterfall). Este método, que avanza unidireccionalmente como una cascada a través de fases como la definición de requisitos, el diseño básico, el diseño detallado, la implementación, las pruebas y la operación, era fácil de entender como una analogía de las industrias de la construcción y la manufactura.
+Los primeros proyectos de software también usaron enfoques dirigidos por planes, con fases de requisitos, diseño, implementación y pruebas. Vincularlos directamente con el taylorismo es una interpretación, no una derivación histórica simple del modelo en cascada. Las fases pueden servir con requisitos estables; con incertidumbre, la retroalimentación tardía puede aumentar el retrabajo.
 
-Sin embargo, el software es un "producto del pensamiento" que no tiene una entidad física. Es común que los requisitos cambien durante la construcción, y no es raro que lo que el usuario realmente quería solo quede claro una vez que el producto está terminado. La "separación de la planificación y la ejecución" taylorista resultó en la tragedia de la rigidez y retrabajos masivos en el mundo del software, que cambia rápidamente.
+Los requisitos del software pueden cambiar durante el desarrollo, y las necesidades de los usuarios quizá solo queden claras al terminar el producto. Cuando hay mucha incertidumbre, la retroalimentación tardía entre fases puede generar más retrabajo.
 
 ## 2. El Nacimiento del Manifiesto Ágil para el Desarrollo de Software
 
@@ -59,7 +59,7 @@ graph TD
 *   **Complex (Complejo)**: Un estado donde la causa y el efecto solo se conocen a posteriori. Requiere prueba y error, y prácticas emergentes (Emergent Practice).
 *   **Chaotic (Caótico)**: Un estado donde no existe causalidad entre causa y efecto. Requiere una respuesta mediante una acción rápida (Novel Practice).
 
-Gran parte del desarrollo de software pertenece al dominio "Complex (Complejo)". Debido a que numerosas variables, como las necesidades del mercado, los avances tecnológicos y la comunicación dentro del equipo, interactúan entre sí, la planificación meticulosa por adelantado (cascada) no funciona. Ágil es un marco para adaptarse a este dominio complejo mediante la repetición de ciclos cortos de "sondear (probe) -> percibir (sense) -> responder (respond)".
+El trabajo de software abarca distintos tipos de problemas. El desarrollo de productos con requisitos y entornos inciertos suele plantear desafíos complejos, en los que ayudan los experimentos breves y la retroalimentación. También hay tareas claras o analizables; por tanto, el modelo en cascada no es inadecuado para todo trabajo de software.
 
 ## 4. Scrum: Un Marco Basado en el Empirismo
 
@@ -75,11 +75,11 @@ Scrum se apoya en 3 pilares del empirismo: "Transparencia" (Transparency), "Insp
 
 ### Eventos de Scrum
 
-Scrum utiliza bloques de tiempo (timeboxes) llamados "Sprints" (generalmente de 1 a 4 semanas) como unidad básica y lleva a cabo los siguientes eventos:
+El Sprint es un evento de duración fija, de un mes como máximo. El equipo elige una duración constante que se adapte a su trabajo.
 
 *   **Sprint Planning (Planificación del Sprint)**: Planifica qué se logrará en el sprint y cómo.
-*   **Daily Scrum (Scrum Diario)**: En 15 minutos diarios, los desarrolladores sincronizan su progreso y ajustan el plan.
-*   **Sprint Review (Revisión del Sprint)**: Presenta el resultado del sprint (incremento) a las partes interesadas (stakeholders) y obtiene feedback.
+*   **Daily Scrum**: Evento de 15 minutos para que los Developers inspeccionen el progreso hacia el Sprint Goal y adapten el Sprint Backlog y el plan inmediato cuando sea necesario. No es solo una reunión de estado.
+*   **Sprint Review (Revisión del Sprint)**: El Scrum Team y las partes interesadas inspeccionan el resultado del Sprint y los cambios del entorno, y colaboran para decidir los siguientes pasos. Es una sesión de trabajo, no solo una demostración.
 *   **Sprint Retrospective (Retrospectiva del Sprint)**: Reflexiona sobre los procesos y relaciones del equipo, y decide mejoras (Kaizen) para el siguiente sprint.
 
 Scrum es un marco muy ligero, pero se dice que es "difícil de dominar" (Hard to master). Esto se debe a que exige autoorganización y alta disciplina del equipo, lo que a menudo choca con la cultura organizacional tradicional vertical (top-down).
@@ -97,13 +97,13 @@ graph LR
     C -- "Pull" --> D["Done"]
 ```
 
-Mientras que Scrum enfatiza la "iteración" mediante bloques de tiempo (sprints), Kanban enfatiza el "flujo" (flow) del trabajo. Al limitar el WIP, se evita introducir trabajo que exceda la capacidad del equipo y se visibilizan los cuellos de botella. Esto permite reducir el tiempo de ciclo (lead time) y mejorar la calidad basándose en la Ley de Little (Lead Time = WIP / Throughput).
+Los límites de WIP ayudan a mostrar colas y cuellos de botella para mejorar el flujo. En un sistema estable, la ley de Little relaciona el plazo medio con el WIP medio dividido por el rendimiento; la ley no garantiza por sí sola mayor calidad.
 
 ## 6. Excelencia Técnica y XP (Programación Extrema)
 
 A menudo se habla de Ágil como una técnica de gestión, pero sin respaldo técnico no se puede lograr un Ágil verdadero. Aquí es donde cobra importancia "XP" (Extreme Programming).
 
-Muchas de las prácticas consideradas esenciales en la ingeniería de software moderna, como el Desarrollo Guiado por Pruebas (TDD), la Programación en Parejas (Pair Programming), la Integración Continua (CI) y la Refactorización, fueron sistematizadas por XP.
+XP destacó y reunió en un enfoque de desarrollo prácticas como TDD, la programación en parejas, la integración continua y la refactorización. XP no inventó todas estas prácticas.
 
 Para "entregar software funcionando continuamente", el código fuente debe estar siempre limpio y ser seguro frente a los cambios (respaldado por pruebas). Si solo se ejecuta el proceso de Scrum dejando abandonada la deuda técnica (Technical Debt), la base de código eventualmente no podrá soportar la velocidad de los cambios y colapsará.
 

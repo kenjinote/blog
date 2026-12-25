@@ -22,9 +22,9 @@ Dalam pengembangan perangkat lunak modern, tidak ada hari tanpa mendengar kata '
 
 Untuk memahami Agile, pertama-tama kita perlu memahami prasejarahnya. Pada awal abad ke-20, 'Manajemen Ilmiah (Taylorisme)' yang diusulkan oleh Frederick Taylor membawa revolusi ke industri manufaktur. Membagi pekerjaan pekerja menjadi tugas-tugas kecil dan mengelolanya sebagai proses yang dapat diukur dan diprediksi, metode ini mencapai hasil luar biasa dalam produksi pabrik.
 
-Dalam pengembangan perangkat lunak awal (1970-an hingga 1990-an), pendekatan Tayloristik ini juga diadopsi. Itulah 'Model Waterfall'. Metode di mana proses seperti definisi persyaratan, desain dasar, desain rinci, implementasi, pengujian, dan operasi dilanjutkan dalam satu arah seperti air terjun yang jatuh, ini mudah dipahami sebagai analogi untuk industri konstruksi atau manufaktur.
+Proyek perangkat lunak awal juga menggunakan pendekatan berbasis rencana dengan tahap kebutuhan, desain, implementasi, dan pengujian. Mengaitkannya langsung dengan Taylorisme adalah sebuah interpretasi, bukan asal-usul Waterfall yang sederhana. Pendekatan bertahap dapat sesuai untuk kebutuhan yang stabil; saat tidak pasti, umpan balik yang terlambat dapat menambah pengerjaan ulang.
 
-Namun, perangkat lunak adalah 'produk pemikiran' yang tidak memiliki entitas fisik. Adalah hal biasa jika persyaratan berubah selama konstruksi, dan tidak jarang apa yang benar-benar diinginkan pengguna hanya menjadi jelas setelah produk selesai. Di dunia perangkat lunak yang cepat berubah, 'pemisahan perencanaan dan pelaksanaan' ala Taylorisme mengakibatkan tragedi berupa kekakuan dan pengulangan pekerjaan yang besar-besaran.
+Kebutuhan perangkat lunak dapat berubah selama pengembangan, dan kebutuhan pengguna kadang baru jelas setelah produk selesai. Saat ketidakpastian tinggi, umpan balik yang terlambat antar-tahap dapat menyebabkan lebih banyak pengerjaan ulang.
 
 ## 2. Kelahiran Manifesto Pengembangan Perangkat Lunak Agile
 
@@ -59,7 +59,7 @@ graph TD
 *   **Complex (Kompleks)**: Keadaan di mana sebab dan akibat hanya dapat diketahui setelah kejadian. Memerlukan uji coba (trial and error) dan praktik yang muncul (Emergent Practice).
 *   **Chaotic (Kacau)**: Keadaan di mana tidak ada hubungan sebab akibat. Membutuhkan tindakan cepat (Novel Practice).
 
-Sebagian besar pengembangan perangkat lunak termasuk dalam domain 'Complex (Kompleks)'. Karena banyak variabel, seperti kebutuhan pasar, kemajuan teknologi, dan komunikasi dalam tim yang saling memengaruhi, perencanaan terperinci sebelumnya (Waterfall) tidak akan berhasil. Agile adalah sebuah framework untuk beradaptasi dengan domain kompleks ini dengan mengulangi 'Probe (Uji) -> Sense (Rasakan) -> Respond (Tanggapi)' dalam siklus yang pendek.
+Pekerjaan perangkat lunak mencakup berbagai jenis masalah. Pengembangan produk dengan kebutuhan dan lingkungan yang tidak pasti sering menghadapi tantangan kompleks, yang dapat dibantu oleh eksperimen singkat dan umpan balik. Ada juga pekerjaan yang jelas atau dapat dianalisis; jadi metode waterfall tidak selalu tidak cocok untuk setiap pekerjaan perangkat lunak.
 
 ## 4. Scrum: Framework Berbasis Empirisme
 
@@ -75,11 +75,11 @@ Scrum didukung oleh 3 pilar empirisme: 'Transparansi (Transparency)', 'Inspeksi 
 
 ### Acara Scrum
 
-Scrum menggunakan batasan waktu (timebox) yang disebut 'Sprint' (biasanya 1 hingga 4 minggu) sebagai unit dasar, dan menjalankan acara-acara berikut:
+Sprint adalah event dengan durasi tetap, paling lama satu bulan. Tim memilih durasi konsisten yang sesuai dengan pekerjaannya.
 
 *   **Sprint Planning**: Merencanakan apa dan bagaimana hal itu akan dicapai dalam sprint.
-*   **Daily Scrum**: 15 menit setiap hari, pengembang menyinkronkan kemajuan dan menyesuaikan rencana.
-*   **Sprint Review**: Mempresentasikan hasil dari sprint (Increment) kepada pemangku kepentingan untuk mendapatkan umpan balik.
+*   **Daily Scrum**: Event 15 menit bagi Developers untuk memeriksa kemajuan menuju Sprint Goal dan menyesuaikan Sprint Backlog serta rencana jangka dekat bila perlu. Ini bukan sekadar rapat laporan status.
+*   **Sprint Review**: Scrum Team dan pemangku kepentingan memeriksa hasil Sprint serta perubahan lingkungan, lalu bersama-sama menentukan langkah berikutnya. Ini sesi kerja, bukan sekadar demonstrasi.
 *   **Sprint Retrospective**: Meninjau kembali proses dan hubungan tim, serta memutuskan langkah-langkah perbaikan (Kaizen) untuk sprint berikutnya.
 
 Scrum adalah kerangka kerja yang sangat ringan, tetapi dikatakan 'sangat sulit untuk dikuasai (Hard to master)'. Ini karena ia menuntut pengorganisasian mandiri dan disiplin tim yang tinggi, yang seringkali berbenturan dengan budaya organisasi top-down tradisional.
@@ -97,13 +97,13 @@ graph LR
     C -- "Pull" --> D["Done"]
 ```
 
-Sementara Scrum menekankan 'iterasi' melalui timebox (Sprint), Kanban menekankan 'alur (flow)' pekerjaan. Dengan membatasi WIP, Kanban mencegah masuknya pekerjaan yang melebihi kapasitas tim dan menyoroti bottleneck (hambatan). Berdasarkan Hukum Little (Lead Time = WIP / Throughput), ini mewujudkan pengurangan lead time dan peningkatan kualitas.
+Batas WIP membantu menampilkan antrean dan hambatan agar alur kerja dapat diperbaiki. Dalam sistem yang stabil, Hukum Little menghubungkan lead time rata-rata dengan WIP rata-rata dibagi throughput; hukum ini sendiri tidak menjamin kualitas yang lebih tinggi.
 
 ## 6. Keunggulan Teknis dan XP (Extreme Programming)
 
 Agile sering dibicarakan sebagai teknik manajemen, namun Agile sejati tidak dapat diwujudkan tanpa dukungan teknis. Di sinilah 'XP (Extreme Programming)' menjadi penting.
 
-Banyak praktik yang dianggap penting dalam rekayasa perangkat lunak modern, seperti Test-Driven Development (TDD), Pair Programming, Continuous Integration (CI), dan Refactoring, disistematisasikan oleh XP.
+TDD, pemrograman berpasangan, integrasi berkelanjutan, dan refactoring termasuk praktik yang ditekankan XP dan dirangkum dalam pendekatan pengembangan. XP tidak menciptakan semua praktik tersebut.
 
 Untuk 'secara terus-menerus memberikan perangkat lunak yang berfungsi', kode sumber (source code) harus selalu bersih dan aman terhadap perubahan (dijamin dengan pengujian). Bahkan jika proses Scrum dijalankan sementara technical debt (utang teknis) dibiarkan, basis kode pada akhirnya tidak akan mampu bertahan terhadap kecepatan perubahan dan akan gagal.
 

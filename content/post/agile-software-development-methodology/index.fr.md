@@ -22,9 +22,9 @@ Dans le développement logiciel moderne, il ne se passe pas un jour sans que l'o
 
 Pour comprendre l'agile, il faut d'abord comprendre sa préhistoire. Au début du 20ème siècle, « l'organisation scientifique du travail (taylorisme) », proposée par Frederick Taylor, a révolutionné l'industrie manufacturière. Cette méthode, qui divise le travail des ouvriers et le gère comme un processus mesurable et prévisible, a donné d'excellents résultats dans la production en usine.
 
-Dans les premiers jours du développement logiciel (des années 1970 aux années 1990), cette approche tayloriste a également été adoptée. C'est le « modèle en cascade (Waterfall) ». Cette méthode, qui fait avancer les étapes telles que la définition des exigences, la conception de base, la conception détaillée, l'implémentation, les tests et l'exploitation à sens unique comme une cascade, était facile à comprendre en tant qu'analogie de la construction ou de la fabrication.
+Les premiers projets logiciels ont aussi utilisé des approches planifiées en phases : exigences, conception, réalisation et tests. Le lien direct avec le taylorisme est une interprétation, pas une origine historique simple du modèle en cascade. Les phases peuvent convenir à des exigences stables ; en situation incertaine, un retour tardif peut accroître les reprises.
 
-Cependant, le logiciel est un « produit de la pensée » sans réalité physique. Il est courant que les exigences changent pendant la construction, et il n'est pas rare que ce que l'utilisateur voulait vraiment ne devienne clair qu'une fois le projet terminé. La « séparation de la planification et de l'exécution » tayloriste, dans le monde du logiciel en évolution rapide, a conduit à la tragédie de la rigidité et de retouches massives.
+Les exigences logicielles peuvent changer pendant le développement, et les besoins des utilisateurs ne deviennent parfois clairs qu’une fois le produit terminé. Quand l’incertitude est forte, des retours tardifs entre les phases peuvent entraîner davantage de reprises.
 
 ## 2. La naissance du Manifeste pour le développement agile de logiciels
 
@@ -59,7 +59,7 @@ graph TD
 *   **Complex (Complexe)** : L'état où la cause et l'effet ne sont connus qu'a posteriori. Les essais-erreurs et les pratiques émergentes (Emergent Practice) sont nécessaires.
 *   **Chaotic (Chaotique)** : L'état où il n'existe pas de relation de cause à effet. Une réponse par une action rapide (Novel Practice) est nécessaire.
 
-La majeure partie du développement logiciel appartient au domaine « Complex (Complexe) ». Comme de nombreuses variables interagissent, telles que les besoins du marché, les avancées technologiques et la communication au sein de l'équipe, une planification préalable minutieuse (en cascade) ne fonctionne pas. L'agile est un cadre pour s'adapter à ce domaine complexe en répétant des cycles courts de « Sonde (Probe) → Sens (Sense) → Réponse (Respond) ».
+Le travail logiciel couvre des problèmes variés. Le développement de produits aux exigences et environnements incertains comporte souvent des défis complexes, pour lesquels de courtes expériences et des retours sont utiles. Certaines tâches restent claires ou analysables : le cycle en cascade n’est donc pas inadapté à tout travail logiciel.
 
 ## 4. Scrum : un framework basé sur l'empirisme
 
@@ -75,11 +75,11 @@ Scrum repose sur les trois piliers de l'empirisme : la « Transparence (Transpar
 
 ### Les événements Scrum
 
-Scrum utilise des blocs de temps appelés « Sprints » (généralement 1 à 4 semaines) comme unité de base pour réaliser les événements suivants :
+Un Sprint est un événement de durée fixe d’un mois au maximum. L’équipe choisit une durée constante adaptée à son travail.
 
 *   **Planification du Sprint (Sprint Planning)** : Planifie ce qui sera accompli dans le sprint et comment.
-*   **Mêlée quotidienne (Daily Scrum)** : 15 minutes par jour, les développeurs synchronisent leurs progrès et ajustent le plan.
-*   **Revue de Sprint (Sprint Review)** : Présente les résultats du sprint (l'incrément) aux parties prenantes et recueille leurs retours.
+*   **Mêlée quotidienne (Daily Scrum)** : événement de 15 minutes où les Developers inspectent l’avancement vers le Sprint Goal et adaptent le Sprint Backlog et le plan proche si nécessaire. Ce n’est pas une simple réunion de statut.
+*   **Revue de Sprint (Sprint Review)** : l’équipe Scrum et les parties prenantes inspectent le résultat du Sprint et les changements de contexte, puis déterminent ensemble la suite. C’est une séance de travail, pas seulement une démonstration.
 *   **Rétrospective de Sprint (Sprint Retrospective)** : Réfléchit sur le processus et les relations de l'équipe, et décide des améliorations (Kaizen) pour le sprint suivant.
 
 Scrum est un framework très léger, mais il est considéré comme « très difficile à maîtriser (Hard to master) ». En effet, parce qu'il exige l'auto-organisation et une grande discipline de la part de l'équipe, il a tendance à se heurter à la culture organisationnelle traditionnelle descendante (top-down).
@@ -97,13 +97,13 @@ graph LR
     C -- "Pull" --> D["Done"]
 ```
 
-Alors que Scrum met l'accent sur les « itérations » à l'aide de blocs de temps (sprints), Kanban met l'accent sur le « flux » de travail. En limitant le WIP, on empêche l'introduction d'une quantité de travail qui dépasse la capacité de l'équipe et on rend les goulots d'étranglement visibles. Grâce à cela, basé sur la loi de Little (Lead Time = WIP / Throughput), on réalise une réduction des délais de livraison et une amélioration de la qualité.
+Les limites de WIP révèlent files d’attente et goulots afin d’améliorer le flux. Dans un système stable, la loi de Little relie le délai moyen au WIP moyen divisé par le débit ; elle ne garantit pas à elle seule une meilleure qualité.
 
 ## 6. L'excellence technique et XP (eXtreme Programming)
 
 L'agile est souvent présenté comme une méthode de gestion, mais le véritable agile ne peut être atteint sans un soutien technique. C'est là que « XP (eXtreme Programming) » devient important.
 
-De nombreuses pratiques considérées comme essentielles dans l'ingénierie logicielle moderne, telles que le développement piloté par les tests (TDD), la programmation en binôme, l'intégration continue (CI) et la refactorisation, ont été systématisées par XP.
+XP a mis en avant et regroupé dans une démarche des pratiques telles que le TDD, la programmation en binôme, l’intégration continue et la refactorisation. XP n’a pas inventé chacune de ces pratiques.
 
 Afin de « fournir continuellement des logiciels opérationnels », le code source doit toujours être propre et sûr face aux modifications (garanti par des tests). Même si vous vous contentez de faire tourner le processus Scrum tout en ignorant la dette technique (Technical Debt), la base de code finira par ne plus pouvoir supporter le rythme du changement, et le projet s'effondrera.
 
