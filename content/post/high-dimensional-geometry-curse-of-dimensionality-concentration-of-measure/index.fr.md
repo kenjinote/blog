@@ -74,7 +74,7 @@ Formulée par Richard Bellman en 1957, la <strong>malédiction de la dimensionna
 
 Pourquoi l’apprentissage profond, les grands modèles de langage et les bases vectorielles fonctionnent-ils dans certaines tâches de grande dimension ? L’<strong>hypothèse de la variété (Manifold Hypothesis)</strong> suppose que certaines données peuvent se concentrer près d’un ensemble de faible dimension ; ce n’est pas une loi universelle et cette hypothèse doit être vérifiée pour chaque jeu de données et chaque tâche. Indépendamment, le <strong>lemme de Johnson-Lindenstrauss (1984)</strong> garantit une conservation approximative des distances d’un ensemble fini de points après une projection de dimension adaptée.
 
-Ce lemme prouve qu'en projetant linéairement $N$ points de $\mathbb{R}^d$ via une matrice aléatoire gaussienne vers un sous-espace de dimension $m = O(\varepsilon^{-2} \log N)$, les carrés de toutes les distances euclidiennes entre paires sont préservés à un facteur $(1 \pm \varepsilon)$ près — où $m$ est <strong>totalement indépendant de la dimension ambiante $d$</strong> !
+Ce lemme prouve qu'en projetant linéairement $N$ points de $\mathbb{R}^d$ via une matrice aléatoire gaussienne vers un sous-espace de dimension $m = O(\varepsilon^{-2} \log N)$, les carrés de toutes les distances euclidiennes entre paires sont préservés avec une forte probabilité à un facteur $(1 \pm \varepsilon)$ près — où $m$ est <strong>totalement indépendant de la dimension ambiante $d$</strong> !
 
 | Propriété géométrique & probabiliste | Intuition en basse dimension ($d = 2, 3$) | Réalité mathématique en grande dimension ($d \gg 100$) |
 | :--- | :--- | :--- |

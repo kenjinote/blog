@@ -74,7 +74,7 @@ Der 1957 von Richard Bellman geprägte <strong>Fluch der Dimensionalität</stron
 
 Warum funktionieren Deep Learning, große Sprachmodelle und Vektordatenbanken in vielen hochdimensionalen Aufgaben? Die <strong>Mannigfaltigkeitshypothese (Manifold Hypothesis)</strong> nimmt für manche Datensätze eine Konzentration nahe einer niedrigdimensionalen Menge an; sie ist jedoch keine allgemeine Gesetzmäßigkeit und muss für Daten und Aufgabe geprüft werden. Unabhängig davon garantiert das <strong>Johnson-Lindenstrauss-Lemma (1984)</strong> für jede endliche Punktmenge eine annähernde Erhaltung der Abstände bei geeigneter Dimensionsreduktion.
 
-Das JL-Lemma beweist: Weil hochdimensionale Zufallsrichtungen fast orthogonal sind, genügt eine lineare Zufallsprojektion $f(\mathbf{x}) = \frac{1}{\sqrt{m}} R \mathbf{x}$ in einen Zielraum der Dimension $m = O(\varepsilon^{-2} \log N)$, um die Quadrate aller paarweisen euklidischen Abstände zwischen $N$ Punkten bis auf einen Faktor $(1 \pm \varepsilon)$ exakt zu erhalten – <strong>völlig unabhängig von der Ausgangsdimension $d$</strong>!
+Das JL-Lemma besagt: Für eine feste Menge von $N$ Punkten erhält eine lineare Zufallsprojektion $f(\mathbf{x}) = \frac{1}{\sqrt{m}} R \mathbf{x}$ in einen Zielraum der Dimension $m = O(\varepsilon^{-2} \log N)$ mit hoher Wahrscheinlichkeit die Quadrate aller paarweisen euklidischen Abstände näherungsweise innerhalb eines Faktors $(1 \pm \varepsilon)$ – <strong>unabhängig von der Ausgangsdimension $d$</strong>.
 
 | Geometrische & stochastische Eigenschaft | Niedrigdimensionale Intuition ($d = 2, 3$) | Hochdimensionale mathematische Realität ($d \gg 100$) |
 | :--- | :--- | :--- |

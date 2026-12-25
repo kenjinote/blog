@@ -11,18 +11,18 @@
     "hash": "c1fe6a16970d39f59aba5f053594f4e94fbbdbf9c56b6c338d77113014b79cbc"
   },
   "translations": {
-    "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.ar.md": "4c0e369a32506609df5af9b699d4966774e4d9e0ac7569bd5e75848eee74b94d",
-    "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.de.md": "d7e9f0cbcef69ca5f106690d8cada1f8d7483be02a24eaefd1c4529bd786cc8b",
+    "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.ar.md": "9630de371dd27cbdb8a86a925eff8a5293eb8d1523b7f22f473e0fd1f8b25ad1",
+    "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.de.md": "3df3977aa8afcc5fd6878b111953a64268ec9cb58114c01deec5420734d19198",
     "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.en.md": "c02e0df8c316ce5a7d613e9cdbbc9e0b2e5fd276125a2c591a99be7163edb937",
-    "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.es.md": "a299bf28adda5f4529be3a4794b3aa2b73dc635c3b887ebb5997b53c522ac9ee",
-    "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.fr.md": "38663f9580927d1df7ca14ff5d5621907731d2021b3d992e23d58252161ee257",
-    "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.hi.md": "77fc21857cb470f089da3ef944f797d9bbd6c9c73bfe383bcce6187adf3e4b20",
-    "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.id.md": "5b020c1762585768f6bc7f9dbe29122ccb24d97cd8a03ee50c3083fb4f1b31a1",
-    "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.ko.md": "09448918397e62e2b7d20899ea837cdf2f43f96004d25c34b135e73ecd18b940",
-    "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.pt.md": "9e0d56849a5b24dccb0f35be8d0ee0f0e4f844db187e714da0bc4289edfe4e6c",
-    "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.ru.md": "4de1982cf5e85bd242f67a0c216c92431763db985c3a81c10209f055305ae46e",
-    "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.zh-cn.md": "18a435b27f3f1dbb529044f1ce618d826c77fef9779b8e6436b04598ec507478",
-    "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.zh-tw.md": "9b87257bc8a684bb670a0a1a7fb78f1349a869842725cecf121b973388271891"
+    "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.es.md": "89b9009fa4582c6066adbf696968c671ae6b2fe2d243d0e84fc3b718323dfdf6",
+    "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.fr.md": "45dbe4590ae5009c69527da2bd5f1dd9b6f494404248fef2ab9536310a13f41c",
+    "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.hi.md": "efaa32fd931a66f11f960836cb7da1794de0a9df84359db538ffee489330d316",
+    "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.id.md": "c559d9b65f25b287396485422a6d9b5cb352ad848c2cdc3c1a7347c346f76713",
+    "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.ko.md": "1e59a59417ff4f3a6e02d409b74435c139b1a8dfbbb4ce2f04461cf0a3e2741a",
+    "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.pt.md": "78e31aeb6f5cc1e7dcc951b0fa5ab2570811b2701aa3e4e58f3ae6ddc7cf693a",
+    "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.ru.md": "4dd0292924ce4d368b50a179de05d760d5c9076445e3a37ba54b078075e959c6",
+    "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.zh-cn.md": "122849e256a65af12a83b2495db21f04f545f00580dcc6eb2efff71a106a51a6",
+    "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.zh-tw.md": "591c080de79a32815dc6147ec8268b9ac466399d4154d7da196c480f8de62669"
   },
   "completedWork": [
     "Compared the hypercube-radius claim in the Japanese source, full English edition, and 11 concise localized editions. Replaced the false inference that almost all cube volume lies in tiny neighborhoods of vertices with E||X||^2=d/3 and Var(||X||^2)=4d/45, distinguishing the typical radius sqrt(d/3) from the vertex radius sqrt(d).",
@@ -57,7 +57,8 @@
     "Reviewed and aligned the full Japanese and English conclusions: made the O(1/d) shell statement quantify its constant through the exact shell fraction 1-(1-c/d)^d -> 1-e^-c; restored the strict union-bound packing capacity N < exp((d-1) epsilon^2/4) in Japanese; stated that Gaussian mass in every fixed-radius ball tends to zero; aligned the concluding examples; and corrected the Toy Models of Superposition bibliography entry and arXiv link.",
     "Reviewed the complete section 1 in the Japanese source and English edition and compared its claims and formulas with all 11 concise localized editions. Corrected the one-mole classical phase-space coordinate count, qualified the 99.99% shell claim by its constant, replaced the false “no points at all near the Gaussian origin” claim with the fixed-radius probability limit, stated JL distortion for squared distances within 1±epsilon at high probability, repaired the broken Japanese epsilon line, and qualified the norm-squared diagram by IID coordinates. Corrected the orthant/quadrant term in Arabic, Hindi, Korean, and both Chinese editions.",
     "Rechecked section 2 in the Japanese source, full English edition, and all 11 concise translations. Fixed the Japanese inside/outside unit-ball wording, corrected the d=1000 table values in Japanese and English from the exact Gamma-function formula (volume 3.08e-886, surface area 3.08e-883, cube-volume ratio 2.87e-1187, unit-volume radius 7.683), aligned all translated sphere-cap exponents with d-1, clarified the spherical inner-product CLT scaling, corrected Gaussian fixed-radius probability statements, and removed an unjustified exact equality for Gaussian norm concentration.",
-    "Compared the concise section 2 in all 11 available translations with the full Japanese/English concentration section. Made the Gaussian claim explicit as P(||x||_2 <= R) -> 0 for each fixed R as d -> infinity across all editions (using existing equivalent wording in Korean and both Chinese editions), and removed a duplicated contradictory k-NN clause in Russian. Checked the scoped render contains the new formula in all 11 translated pages."
+    "Compared the concise section 2 in all 11 available translations with the full Japanese/English concentration section. Made the Gaussian claim explicit as P(||x||_2 <= R) -> 0 for each fixed R as d -> infinity across all editions (using existing equivalent wording in Korean and both Chinese editions), and removed a duplicated contradictory k-NN clause in Russian. Checked the scoped render contains the new formula in all 11 translated pages.",
+    "Compared the JL/manifold summary in all 11 available translations with the Japanese and full English section 5. Added the high-probability qualifier for Gaussian random projections across all translations; removed German wording that said distances were preserved exactly; corrected Korean and both Chinese claims that JL directly provides compressed-sensing or LSH guarantees, clarifying their separate assumptions and guarantees."
   ],
   "verification": {
     "renderEvidence": "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/render-check-2026-12-25.json",
@@ -89,7 +90,8 @@
     "section5Evidence": "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/section5-check-2026-12-25.json",
     "section6Evidence": "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/section6-check-2026-12-25.json",
     "section1Evidence": "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/section1-check-2026-12-25.json",
-    "section3LocalizedEvidence": "section3-localized-check-2026-12-25.json"
+    "section3LocalizedEvidence": "section3-localized-check-2026-12-25.json",
+    "section4LocalizedEvidence": "section4-localized-check-2026-12-25.json"
   },
   "remaining": [
     "Compare the complete Japanese source and each available translation line by line, including all meaning, terminology, equations, code, and references/links.",

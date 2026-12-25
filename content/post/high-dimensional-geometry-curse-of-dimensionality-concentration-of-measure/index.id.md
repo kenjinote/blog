@@ -74,7 +74,7 @@ Dicetuskan oleh Richard Bellman pada tahun 1957, <strong>kutukan dimensi (Curse 
 
 Mengapa pembelajaran mendalam, model bahasa besar, dan basis data vektor dapat bekerja pada beberapa tugas berdimensi tinggi? <strong>Hipotesis manifold</strong> mengasumsikan bahwa sebagian data mungkin terkonsentrasi dekat himpunan berdimensi rendah; ini bukan hukum universal dan perlu diuji untuk setiap data dan tugas. Secara terpisah, <strong>Lema Johnson-Lindenstrauss (1984)</strong> menjamin jarak pada himpunan titik berhingga tetap terjaga secara aproksimatif setelah proyeksi ke dimensi yang sesuai.
 
-Lema JL membuktikan bahwa memproyeksikan $N$ titik di $\mathbb{R}^d$ secara linear menggunakan matriks Gaussian acak ke subruang berdimensi $m = O(\varepsilon^{-2} \log N)$ mampu mempertahankan kuadrat semua jarak Euclidean berpasangan dalam faktor $(1 \pm \varepsilon)$ — di mana $m$ <strong>sama sekali tidak bergantung pada dimensi awal $d$</strong>!
+Lema JL membuktikan bahwa memproyeksikan $N$ titik di $\mathbb{R}^d$ secara linear menggunakan matriks Gaussian acak ke subruang berdimensi $m = O(\varepsilon^{-2} \log N)$ dengan probabilitas tinggi mempertahankan kuadrat semua jarak Euclidean berpasangan dalam faktor $(1 \pm \varepsilon)$ — di mana $m$ <strong>sama sekali tidak bergantung pada dimensi awal $d$</strong>!
 
 | Sifat Geometris & Probabilistik | Intuisi Dimensi Rendah ($d = 2, 3$) | Realitas Matematika Dimensi Tinggi ($d \gg 100$) |
 | :--- | :--- | :--- |

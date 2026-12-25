@@ -74,7 +74,7 @@ Formulada por Richard Bellman em 1957, a <strong>maldição da dimensionalidade 
 
 Por que aprendizado profundo, grandes modelos de linguagem e bancos de dados vetoriais funcionam em algumas tarefas de alta dimensão? A <strong>hipótese da variedade (Manifold Hypothesis)</strong> supõe que certos dados podem se concentrar perto de um conjunto de baixa dimensão; ela não é uma lei universal e deve ser verificada para cada conjunto de dados e tarefa. Separadamente, o <strong>lema de Johnson-Lindenstrauss (1984)</strong> garante a preservação aproximada das distâncias de qualquer conjunto finito de pontos após uma projeção para uma dimensão adequada.
 
-O lema JL prova que, projetando linearmente $N$ pontos de $\mathbb{R}^d$ por meio de uma matriz aleatória gaussiana para um subespaço de dimensão $m = O(\varepsilon^{-2} \log N)$, os quadrados de todas as distâncias euclidianas entre pares são preservados dentro de um fator $(1 \pm \varepsilon)$, onde $m$ é <strong>totalmente independente da dimensão original $d$</strong>!
+O lema JL prova que, projetando linearmente $N$ pontos de $\mathbb{R}^d$ por meio de uma matriz aleatória gaussiana para um subespaço de dimensão $m = O(\varepsilon^{-2} \log N)$, os quadrados de todas as distâncias euclidianas entre pares são preservados com alta probabilidade dentro de um fator $(1 \pm \varepsilon)$, onde $m$ é <strong>totalmente independente da dimensão original $d$</strong>!
 
 | Propriedade geométrica e probabilística | Intuição em baixa dimensão ($d = 2, 3$) | Realidade matemática em alta dimensão ($d \gg 100$) |
 | :--- | :--- | :--- |
