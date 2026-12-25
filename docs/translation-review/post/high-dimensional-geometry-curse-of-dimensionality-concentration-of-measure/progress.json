@@ -1,0 +1,93 @@
+{
+  "version": 1,
+  "article": "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure",
+  "updatedAt": "2026-12-25",
+  "reviewer": "Codex (AI)",
+  "kind": "ai",
+  "status": "partial_ai_review_in_progress",
+  "scopeIncomplete": true,
+  "source": {
+    "file": "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.ja.md",
+    "hash": "1e9affe1775085d5a37bb76c4080f8d93591b1dbcf472033985e073533f6c7dc"
+  },
+  "translations": {
+    "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.ar.md": "6d5282262aab48cd348f5cf09354de363e09edbc5a37edf7354223597048e5a9",
+    "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.de.md": "938cd03b4973cda408f8c7bfb1f935c52ddf0102cfb4e4bd54c536c286a319ba",
+    "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.en.md": "4e80391b27151a58cd08ab464f4b4b89018172c171da4080871416464764bfd7",
+    "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.es.md": "37aa01ad0924c4324f504db714de56b41f7a83c9439608d6a951bc7b723e299f",
+    "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.fr.md": "8be1ac9a75c63067db470b555baf5ffc5c82228ca6743e41b51346ba0eb186cd",
+    "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.hi.md": "b59340246675900f1a29cd9609e275a32d1089b71217ee5683583953eaa5d3b4",
+    "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.id.md": "b4e58548168a2f42fefeac22b39ece6e5e1d28f273c2625c5cb0f6d2ffa60a34",
+    "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.ko.md": "edc34b37aa0c54a67c38e964d0b573d09c53a391d04201d1d83405a769617e5d",
+    "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.pt.md": "a6b9a9481a5caccbab6b1e38b62d63c643511782e898f6f03eb3653f7cac78ea",
+    "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.ru.md": "604609af711c4c70ad1d0a5702cd3a91adf52b53b73c34ea6ed2aeb60fc4a6b3",
+    "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.zh-cn.md": "adcda7380c61d67d664dd0ceef2a6dbba28a18b17ccb6fc44105a6a7778beeca",
+    "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.zh-tw.md": "a3649ed267929205f331bdaac41c1416587b9676533e11ddfc67a34db4180234"
+  },
+  "completedWork": [
+    "Compared the hypercube-radius claim in the Japanese source, full English edition, and 11 concise localized editions. Replaced the false inference that almost all cube volume lies in tiny neighborhoods of vertices with E||X||^2=d/3 and Var(||X||^2)=4d/45, distinguishing the typical radius sqrt(d/3) from the vertex radius sqrt(d).",
+    "Localized and reviewed all 13 summary diagrams and the additional full diagrams in Japanese and English. Removed orphaned English Mermaid source from the 11 concise translations and restored each localized diagram closing fence so later article sections remain outside the diagram.",
+    "Corrected eight literal tab characters that had broken theta notation in localized formulas.",
+    "Shortened diagram labels in German, Spanish, and French to avoid mid-word wrapping; verified the final German, Spanish, and French renders visually.",
+    "Rechecked the spherical-cap inner-product tail against a published MIT course theorem; retained the valid two-sided bound and clarified independent uniform unit-vector sampling.",
+    "Qualified all concise translation tables with the unit-sphere sampling condition for angular concentration and with suitable IID-coordinate, moment, and fixed-sample-size conditions for nearest/farthest distance contrast. The result is explicitly about distances from a fixed query, not arbitrary point pairs.",
+    "Corrected the Japanese d=1000 quasi-orthogonal packing example: epsilon=0.25 gives an angle band of about 75.5–104.5 degrees and supports millions of vectors by the stated union bound; the previous 85–95 degree claim did not match the stated count.",
+    "Tightened the full English and Japanese probability-method argument to use a strict union-bound inequality and corrected convergence-in-probability notation. Explicitly restricted distance-collapse to fixed N and qualified equatorial concentration as applying separately to each fixed equator.",
+    "Rebuilt all 13 existing editions with Hugo and reran desktop (1440px) and mobile (390px) Edge/Playwright checks. Every page returned HTTP 200 with expected diagrams, zero math/diagram/page errors and duplicate IDs; mobile horizontal overflow was false in every locale.",
+    "Ran static checks across the 13 edition files: no literal tabs, malformed E notation, known corrupted bibliography initials, or Mermaid fence-count mismatches.",
+    "Audited the Japanese and English bibliography against cited material and added missing records for Stone (1980), Achlioptas (2003), Aggarwal et al. (2001), Bickel and Li (2007), Laurent and Massart (2000), Narayanan and Mitter (2010), Candès et al. (2006), and Elhage et al. (2022). Corrected Donoho (2000) to the Aide-Memoire title and corrected the Aggarwal paper title/metadata.",
+    "Qualified the manifold hypothesis as a data- and task-dependent modeling assumption. Rewrote the cited Bickel–Li and Narayanan–Mitter results with their distinct assumptions instead of claiming one universal intrinsic-dimension MSE rate; removed unsourced benchmark intrinsic-dimension ranges.",
+    "Removed unsupported Hamming/Milman attribution for the hypercube construction and softened claims that near-orthogonality by itself explains compressed sensing or LLM superposition.",
+    "Updated all 11 concise translations to distinguish the manifold hypothesis from the JL guarantee and to state that manifold structure must be checked for each dataset and task.",
+    "Rebuilt the edited 13 editions with Hugo and reran Edge/Playwright desktop and mobile checks: 13/13 passed at each viewport, expected diagrams, zero math/diagram/page errors or duplicate IDs, and no mobile horizontal overflow.",
+    "Rechecked static notation, Mermaid fences, presence of key citations in both full editions, and HTTPS scheme for all bibliography URLs.",
+    "Rechecked Gaussian latent interpolation and hubness claims against the JMLR hubness paper; distinguished pointwise Gaussian density from radial probability mass, qualified SLERP as optional, and revised the Japanese/English full hubness sections plus all 13 edition summaries to separate distance contrast collapse from data-dependent hubness.",
+    "Revised the high-dimensional distance section in Japanese and English to state the fixed-query, fixed-sample assumptions, avoid claiming universal equidistance or algorithm failure, correct the L2 table row, and make metric choice data/task dependent; rerendered all 13 editions.",
+    "Revised the full Japanese and English measure-concentration section: replaced an overly broad universal claim with the specific sphere and Gaussian hypotheses, used a median-centered Levy bound with universal constants, and removed unsupported exp(-10^23) and universal SGD-loss-landscape claims. Added and checked the cited Choromanska et al. primary paper.",
+    "Reviewed the JL section in the Japanese and English full editions: corrected the explicit dimension bound example and union-bound wording, separated JL from compressed sensing and LSH guarantees, qualified t-SNE/UMAP and generative-model preservation claims, and added primary bibliography entries for the cited visualization methods.",
+    "Compared the complete introductory section and overview diagram in the Japanese source and full English edition. Removed an accidentally corrupted Japanese attribution sentence and corrected the Japanese JL summary: output dimension depends on point count N and error epsilon, and dimension reduction is useful only when the required output dimension is below the input dimension.",
+    "Compared Japanese and English section 2. Restored the Japanese derivation and Stirling asymptotic for the unit-volume ball radius, corrected the RMS-coordinate condition for points inside the unit ball in both languages, and removed an impossible inequality and unsupported volume comparison from the Japanese packing example.",
+    "Rebuilt the edited article bundle: all 13 available editions generated, the article-scoped multilingual validation passed on 146 pages, and the math-rendering check passed."
+  ],
+  "verification": {
+    "renderEvidence": "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/render-check-2026-12-25.json",
+    "desktop": "13/13 editions rendered at 1440px; HTTP 200, expected diagrams and at least one equation; zero math/diagram/page errors or duplicate IDs.",
+    "mobile": "13/13 editions rendered at 390x844; same checks passed. Body scroll width matched the viewport in all locales; long tables are horizontally scrollable.",
+    "diagrams": {
+      "ar": 1,
+      "de": 1,
+      "en": 2,
+      "es": 1,
+      "fr": 1,
+      "hi": 1,
+      "id": 1,
+      "ko": 1,
+      "ja": 2,
+      "pt": 1,
+      "ru": 1,
+      "zh-cn": 1,
+      "zh-tw": 1
+    },
+    "static": "13 edition files checked for literal tabs, malformed E notation, corrupted bibliography initials, and Mermaid fence-count consistency; key citations and HTTPS bibliography URLs checked.",
+    "visualReview": "Earlier visual inspection covers German, Spanish, and French diagram labels; this pass verified rendering/overflow but did not perform full native-speaker or full-page visual review.",
+    "mobileEvidence": "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/render-check-mobile-2026-12-25.json",
+    "fullSiteBuild": "Local full Hugo build passed (14 locales); all 13 available editions for this article generated. check_multilingual.py passed on 50,397 pages. Deployment was not checked.",
+    "fullBuildEvidence": "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/full-build-check-2026-12-25.json",
+    "section2Evidence": "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/section2-check-2026-12-25.json"
+  },
+  "remaining": [
+    "Compare the complete Japanese source and each available translation line by line, including all meaning, terminology, equations, code, and references/links.",
+    "Verify every substantive claim and cited bibliographic detail in the full Japanese and English articles against primary sources; continue reviewing translated summaries for naturalness and complete fidelity.",
+    "Create per-translation evidence and ledger records only after full-scope review; these 12 translations are not yet marked reviewed.",
+    "Check the missing Thai edition separately; no index.th.md exists in this article bundle.",
+    "The local full-site build passed; deployed-page check remains pending.",
+    "Continue verifying bibliography URLs and internal references across the article; the prior check was only a partial pass.",
+    "Investigate Hugo warnings for missing Portuguese UI strings and the missing JSON home layout."
+  ],
+  "limitations": [
+    "This is an in-progress record, not a full-scope review or ledger attestation.",
+    "Reviewer is AI; a native-speaking editor has not signed off.",
+    "The local full-site build and multilingual URL validation passed; deployed-page review remains pending.",
+    "The full Japanese and English articles and all translated summaries have not been audited line by line; the recent changes cover selected high-impact claims only."
+  ]
+}
