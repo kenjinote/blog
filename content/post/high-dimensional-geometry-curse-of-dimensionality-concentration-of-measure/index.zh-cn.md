@@ -80,7 +80,7 @@ JL引理证明：正是因为高维随机向量高度正交且模长极其稳定
 | :--- | :--- | :--- |
 | <strong>球体内部体积分布</strong> | 均匀分布在球心与表面之间 | <strong>$>99.99\%$ 集中在表面厚度 $O(1/d)$ 的薄壳上（内部全空）</strong> |
 | <strong>两个独立随机向量的夹角</strong> | 在 $0^\circ$ 到 $180^\circ$ 之间广泛分布 | <strong>对于在球面上独立均匀抽取的两个单位向量，$0<\varepsilon<1,\quad \mathbb{P}(|\langle \mathbf{u}, \mathbf{v} \rangle| < \varepsilon) \ge 1 - 2e^{-(d-1)\varepsilon^2/2}$（在高维空间中近乎正交）</strong> |
-| <strong>标准高斯分布 $\mathcal{N}(\mathbf{0}, I_d)$</strong> | 样本密集聚集在均值原点 $\mathbf{0}$ 附近 | <strong>原点附近几乎无样本，集中在半径 $\sqrt{d} \pm O(1)$ 的薄球壳上</strong> |
+| <strong>标准高斯分布 $\mathcal{N}(\mathbf{0}, I_d)$</strong> | 样本密集聚集在均值原点 $\mathbf{0}$ 附近 | <strong>对每个固定 $R>0$，$\mathbb{P}(\|\mathbf{x}\|_2 \le R) \to 0$；概率质量集中在半径为 $\sqrt{d} \pm O(1)$ 的薄球壳上</strong> |
 | <strong>点对距离对比度 $(D_{\max}-D_{\min})/D_{\min}$</strong> | 最近邻与最远邻距离差异显著 | <strong>在适当假设下（包括坐标独立同分布、矩条件适当且样本量固定）：固定查询点到最近与最远数据点的距离相对差趋于 $0$</strong> |
 
 $$

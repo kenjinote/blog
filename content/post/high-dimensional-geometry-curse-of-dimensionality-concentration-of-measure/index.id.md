@@ -80,7 +80,7 @@ Lema JL membuktikan bahwa memproyeksikan $N$ titik di $\mathbb{R}^d$ secara line
 | :--- | :--- | :--- |
 | <strong>Distribusi Volume Bola</strong> | Merata antara pusat dan permukaan | <strong>$>99,99\%$ terkonsentrasi di kulit tipis setebal $O(1/d)$</strong> |
 | <strong>Sudut Dua Vektor Acak</strong> | Tersebar luas dari $0^\circ$ hingga $180^\circ$ | <strong>Untuk dua vektor satuan yang dipilih secara independen dan seragam pada bola, $0<\varepsilon<1,\quad \mathbb{P}(|\langle \mathbf{u}, \mathbf{v} \rangle| < \varepsilon) \ge 1 - 2e^{-(d-1)\varepsilon^2/2}$ (hampir ortogonal pada dimensi tinggi)</strong> |
-| <strong>Gaussian Standar $\mathcal{N}(\mathbf{0}, I_d)$</strong> | Mengumpul di sekitar rata-rata $\mathbf{0}$ | <strong>Titik asal kosong; massa berada di cangkang berjari-jari $\sqrt{d} \pm O(1)$</strong> |
+| <strong>Gaussian Standar $\mathcal{N}(\mathbf{0}, I_d)$</strong> | Mengumpul di sekitar rata-rata $\mathbf{0}$ | <strong>Untuk setiap $R>0$ tetap, $\mathbb{P}(\|\mathbf{x}\|_2 \le R) \to 0$; massa terkonsentrasi di cangkang berjari-jari $\sqrt{d} \pm O(1)$</strong> |
 | <strong>Kontras $(D_{\max}-D_{\min})/D_{\min}$</strong> | Tetangga terdekat & terjauh sangat berbeda | <strong>Dengan asumsi yang sesuai, termasuk koordinat independen-identik, momen yang sesuai, dan ukuran sampel tetap: selisih relatif jarak titik data terdekat dan terjauh dari satu kueri tetap menuju $0$</strong> |
 
 $$

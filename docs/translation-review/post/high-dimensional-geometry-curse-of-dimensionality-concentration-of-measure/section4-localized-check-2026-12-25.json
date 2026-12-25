@@ -21,16 +21,18 @@
     "Stated that Gaussian random projections preserve all pairwise squared distances within 1±epsilon with high probability when the target dimension is sufficiently large.",
     "Removed the German word implying exact preservation; the JL guarantee is approximate within the stated distortion factor.",
     "Corrected Korean and both Chinese editions: compressed sensing and LSH use related random measurements or embeddings but require distinct assumptions/guarantees and do not follow from JL alone.",
-    "Kept the target dimension dependence O(epsilon^-2 log N), independent of ambient dimension d."
+    "Kept the target dimension dependence O(epsilon^-2 log N), independent of ambient dimension d.",
+    "Replaced the imprecise table shorthand “the origin is empty” in all 11 locales with the precise statement that for each fixed R>0, P(||X||_2 <= R) tends to zero as d tends to infinity."
   ],
   "build": {
     "result": "passed",
-    "mode": "Hugo article-scoped build; 13 available editions generated",
+    "mode": "Latest Hugo article-scoped rebuild after table correction; 13 available editions generated",
     "articleScopedMultilingualValidation": "passed on all 13 article pages: canonical/self hreflang, reciprocal alternates, and matching selector",
     "renderedChecks": "high-probability wording present in all 11 translated summaries; Korean and Chinese JL/CS/LSH clarification present",
     "mathRenderingCheck": "passed: python scripts/test_math_rendering.py",
     "translationReviewTests": "passed: python scripts/test_translation_reviews.py (6 tests) and python scripts/translation_reviews.py check (3,700 current; 289 translation-changed; 4,764 source-changed; 4,279 unreviewed records site-wide)",
-    "multilingualUnitTests": "passed: python scripts/test_multilingual.py (10 tests; 19 fixture pages)"
+    "multilingualUnitTests": "passed: python scripts/test_multilingual.py (10 tests; 19 fixture pages)",
+    "fixedRadiusTableClaim": "verified in rendered HTML for all 11 translated summaries"
   },
   "limitations": [
     "This checks the concise JL/manifold summary only, not complete line-by-line review of the full article in all languages.",

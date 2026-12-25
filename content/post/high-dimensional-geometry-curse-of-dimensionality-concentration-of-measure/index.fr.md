@@ -80,7 +80,7 @@ Ce lemme prouve qu'en projetant linéairement $N$ points de $\mathbb{R}^d$ via u
 | :--- | :--- | :--- |
 | <strong>Répartition du volume dans la boule</strong> | Réparti entre le centre et la surface | <strong>$>99{,}99\%$ concentré dans une écorce mince d'épaisseur $O(1/d)$</strong> |
 | <strong>Angle entre deux vecteurs aléatoires</strong> | Distribué largement de $0^\circ$ à $180^\circ$ | <strong>Pour deux vecteurs unitaires indépendants et uniformes sur la sphère, $0<\varepsilon<1,\quad \mathbb{P}(|\langle \mathbf{u}, \mathbf{v} \rangle| < \varepsilon) \ge 1 - 2e^{-(d-1)\varepsilon^2/2}$ (presque orthogonaux en grande dimension)</strong> |
-| <strong>Loi normale standard $\mathcal{N}(\mathbf{0}, I_d)$</strong> | Concentrée autour de la moyenne $\mathbf{0}$ | <strong>Origine vide ; masse concentrée sur la coquille de rayon $\sqrt{d} \pm O(1)$</strong> |
+| <strong>Loi normale standard $\mathcal{N}(\mathbf{0}, I_d)$</strong> | Concentrée autour de la moyenne $\mathbf{0}$ | <strong>Pour tout $R>0$ fixé, $\mathbb{P}(\|\mathbf{x}\|_2 \le R) \to 0$ ; la masse se concentre sur une coquille de rayon $\sqrt{d} \pm O(1)$</strong> |
 | <strong>Contraste $(D_{\max}-D_{\min})/D_{\min}$</strong> | Voisin proche et lointain bien distincts | <strong>Sous des hypothèses adaptées, dont des coordonnées indépendantes et identiquement distribuées, des moments adaptés et une taille d’échantillon fixe : l’écart relatif entre le point de données le plus proche et le plus lointain d’une requête fixe tend vers $0$</strong> |
 
 $$

@@ -11,18 +11,18 @@
     "hash": "c1fe6a16970d39f59aba5f053594f4e94fbbdbf9c56b6c338d77113014b79cbc"
   },
   "translations": {
-    "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.ar.md": "9630de371dd27cbdb8a86a925eff8a5293eb8d1523b7f22f473e0fd1f8b25ad1",
-    "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.de.md": "3df3977aa8afcc5fd6878b111953a64268ec9cb58114c01deec5420734d19198",
+    "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.ar.md": "93dc16c99f80a01927ef717b7d398e760b2e8dc37819b9f8d3c5b331112adec3",
+    "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.de.md": "f022116def8c68175a2219803ab610d0449c3e4c928546d94c62c7705abb6b5c",
     "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.en.md": "c02e0df8c316ce5a7d613e9cdbbc9e0b2e5fd276125a2c591a99be7163edb937",
-    "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.es.md": "89b9009fa4582c6066adbf696968c671ae6b2fe2d243d0e84fc3b718323dfdf6",
-    "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.fr.md": "45dbe4590ae5009c69527da2bd5f1dd9b6f494404248fef2ab9536310a13f41c",
-    "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.hi.md": "efaa32fd931a66f11f960836cb7da1794de0a9df84359db538ffee489330d316",
-    "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.id.md": "c559d9b65f25b287396485422a6d9b5cb352ad848c2cdc3c1a7347c346f76713",
-    "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.ko.md": "1e59a59417ff4f3a6e02d409b74435c139b1a8dfbbb4ce2f04461cf0a3e2741a",
-    "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.pt.md": "78e31aeb6f5cc1e7dcc951b0fa5ab2570811b2701aa3e4e58f3ae6ddc7cf693a",
-    "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.ru.md": "4dd0292924ce4d368b50a179de05d760d5c9076445e3a37ba54b078075e959c6",
-    "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.zh-cn.md": "122849e256a65af12a83b2495db21f04f545f00580dcc6eb2efff71a106a51a6",
-    "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.zh-tw.md": "591c080de79a32815dc6147ec8268b9ac466399d4154d7da196c480f8de62669"
+    "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.es.md": "7a5a67a2a8d4ae97fbf1fbf843c2a228a5cdfe6175cfceb9f9bef55a6c60017b",
+    "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.fr.md": "60e38e995ad954cab71119fd0e95c49df1e3872891b4c082f2847cce95b9bb34",
+    "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.hi.md": "d57073c248ef0268bab5cd1b9d0afc5782a67ea03ce0e4396a866c9d0c1de476",
+    "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.id.md": "fc426a6c48b22df4af1aec49c1680d0a1340afecbb6eee5e5bb48e8fa9694731",
+    "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.ko.md": "572d3437667324fe27a48c85022809c8ba2d29be49ecc48f584221a74ed7060e",
+    "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.pt.md": "c146588bbf76c08fa4a78e6942750d820379ba80d0ca365d1f9ec85510e09237",
+    "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.ru.md": "e76ef2c396fe8bf2c4aedb286ec5ab6613b660ff87e38fd1cfc807bb059e17cf",
+    "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.zh-cn.md": "1f47f3ea46694f3d42005c5f8205affa3ed492b95fccdc312e8876721c360af8",
+    "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.zh-tw.md": "de967386ab367dfaab64b69586f5637c35643e878385c2a3461c1cdee7a25e51"
   },
   "completedWork": [
     "Compared the hypercube-radius claim in the Japanese source, full English edition, and 11 concise localized editions. Replaced the false inference that almost all cube volume lies in tiny neighborhoods of vertices with E||X||^2=d/3 and Var(||X||^2)=4d/45, distinguishing the typical radius sqrt(d/3) from the vertex radius sqrt(d).",
@@ -58,7 +58,8 @@
     "Reviewed the complete section 1 in the Japanese source and English edition and compared its claims and formulas with all 11 concise localized editions. Corrected the one-mole classical phase-space coordinate count, qualified the 99.99% shell claim by its constant, replaced the false “no points at all near the Gaussian origin” claim with the fixed-radius probability limit, stated JL distortion for squared distances within 1±epsilon at high probability, repaired the broken Japanese epsilon line, and qualified the norm-squared diagram by IID coordinates. Corrected the orthant/quadrant term in Arabic, Hindi, Korean, and both Chinese editions.",
     "Rechecked section 2 in the Japanese source, full English edition, and all 11 concise translations. Fixed the Japanese inside/outside unit-ball wording, corrected the d=1000 table values in Japanese and English from the exact Gamma-function formula (volume 3.08e-886, surface area 3.08e-883, cube-volume ratio 2.87e-1187, unit-volume radius 7.683), aligned all translated sphere-cap exponents with d-1, clarified the spherical inner-product CLT scaling, corrected Gaussian fixed-radius probability statements, and removed an unjustified exact equality for Gaussian norm concentration.",
     "Compared the concise section 2 in all 11 available translations with the full Japanese/English concentration section. Made the Gaussian claim explicit as P(||x||_2 <= R) -> 0 for each fixed R as d -> infinity across all editions (using existing equivalent wording in Korean and both Chinese editions), and removed a duplicated contradictory k-NN clause in Russian. Checked the scoped render contains the new formula in all 11 translated pages.",
-    "Compared the JL/manifold summary in all 11 available translations with the Japanese and full English section 5. Added the high-probability qualifier for Gaussian random projections across all translations; removed German wording that said distances were preserved exactly; corrected Korean and both Chinese claims that JL directly provides compressed-sensing or LSH guarantees, clarifying their separate assumptions and guarantees."
+    "Compared the JL/manifold summary in all 11 available translations with the Japanese and full English section 5. Added the high-probability qualifier for Gaussian random projections across all translations; removed German wording that said distances were preserved exactly; corrected Korean and both Chinese claims that JL directly provides compressed-sensing or LSH guarantees, clarifying their separate assumptions and guarantees.",
+    "Corrected all 11 translated summary tables that called the Gaussian origin “empty”; they now state the fixed-radius probability limit P(||X||_2 <= R) -> 0, matching the full article and avoiding an absolute no-samples claim."
   ],
   "verification": {
     "renderEvidence": "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/render-check-2026-12-25.json",

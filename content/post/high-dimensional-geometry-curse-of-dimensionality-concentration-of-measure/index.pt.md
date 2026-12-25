@@ -80,7 +80,7 @@ O lema JL prova que, projetando linearmente $N$ pontos de $\mathbb{R}^d$ por mei
 | :--- | :--- | :--- |
 | <strong>Distribuição de volume na esfera</strong> | Distribuído entre o centro e a superfície | <strong>$>99,99\%$ concentrado em uma casca superficial de espessura $O(1/d)$</strong> |
 | <strong>Ângulo entre dois vetores aleatórios</strong> | Ampla distribuição entre $0^\circ$ e $180^\circ$ | <strong>Para dois vetores unitários independentes e uniformes na esfera, $0<\varepsilon<1,\quad \mathbb{P}(|\langle \mathbf{u}, \mathbf{v} \rangle| < \varepsilon) \ge 1 - 2e^{-(d-1)\varepsilon^2/2}$ (quase ortogonais em alta dimensão)</strong> |
-| <strong>Normal padrão $\mathcal{N}(\mathbf{0}, I_d)$</strong> | Agrupada ao redor da média $\mathbf{0}$ | <strong>Origem vazia; massa concentrada na casca de raio $\sqrt{d} \pm O(1)$</strong> |
+| <strong>Normal padrão $\mathcal{N}(\mathbf{0}, I_d)$</strong> | Agrupada ao redor da média $\mathbf{0}$ | <strong>Para todo $R>0$ fixo, $\mathbb{P}(\|\mathbf{x}\|_2 \le R) \to 0$; a massa concentra-se na casca de raio $\sqrt{d} \pm O(1)$</strong> |
 | <strong>Contraste $(D_{\max}-D_{\min})/D_{\min}$</strong> | Vizinho próximo e distante bem distintos | <strong>Sob hipóteses adequadas, incluindo coordenadas independentes e identicamente distribuídas, momentos adequados e tamanho de amostra fixo: a diferença relativa entre os dados mais próximo e mais distante de uma consulta fixa tende a $0$</strong> |
 
 $$

@@ -80,7 +80,7 @@ Das JL-Lemma besagt: Für eine feste Menge von $N$ Punkten erhält eine lineare 
 | :--- | :--- | :--- |
 | <strong>Volumenverteilung in der Kugel</strong> | Gleichmäßig zwischen Zentrum und Rand | <strong>$>99{,}99\%$ in einer dünnen Schale der Dicke $O(1/d)$ an der Oberfläche</strong> |
 | <strong>Winkel zweier Zufallsvektoren</strong> | Breit über $0^\circ$ bis $180^\circ$ verteilt | <strong>Für zwei unabhängig und gleichverteilt auf der Einheitssphäre gezogene Einheitsvektoren gilt $0<\varepsilon<1,\quad \mathbb{P}(|\langle \mathbf{u}, \mathbf{v} \rangle| < \varepsilon) \ge 1 - 2e^{-(d-1)\varepsilon^2/2}$ (im Hochdimensionalen nahezu orthogonal)</strong> |
-| <strong>Standard-Gaußverteilung $\mathcal{N}(\mathbf{0}, I_d)$</strong> | Dicht gedrängt um den Mittelwert $\mathbf{0}$ | <strong>Ursprung ist leer; Masse liegt auf Kugelschale vom Radius $\sqrt{d} \pm O(1)$</strong> |
+| <strong>Standard-Gaußverteilung $\mathcal{N}(\mathbf{0}, I_d)$</strong> | Dicht gedrängt um den Mittelwert $\mathbf{0}$ | <strong>Für jedes feste $R>0$ gilt $\mathbb{P}(\|\mathbf{x}\|_2 \le R) \to 0$; die Masse liegt auf einer Kugelschale mit Radius $\sqrt{d} \pm O(1)$</strong> |
 | <strong>Distanzkontrast $(D_{\max}-D_{\min})/D_{\min}$</strong> | Nächster und fernster Punkt klar getrennt | <strong>Unter passenden Annahmen, darunter unabhängige, identisch verteilte Koordinaten mit passenden Momentbedingungen und fester Stichprobengröße: Der relative Abstandsunterschied zum nächsten und fernsten Datenpunkt bei einer festen Anfrage geht gegen $0$</strong> |
 
 $$

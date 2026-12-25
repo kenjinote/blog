@@ -80,7 +80,7 @@ El lema JL demuestra que proyectando linealmente $N$ puntos de $\mathbb{R}^d$ me
 | :--- | :--- | :--- |
 | <strong>Distribución de volumen en la esfera</strong> | Repartido entre el centro y la superficie | <strong>$>99.99\%$ concentrado en una corteza superficial de grosor $O(1/d)$</strong> |
 | <strong>Ángulo entre dos vectores aleatorios</strong> | Amplia distribución entre $0^\circ$ y $180^\circ$ | <strong>Para dos vectores unitarios independientes y uniformes en la esfera, $0<\varepsilon<1,\quad \mathbb{P}(|\langle \mathbf{u}, \mathbf{v} \rangle| < \varepsilon) \ge 1 - 2e^{-(d-1)\varepsilon^2/2}$ (casi ortogonales en alta dimensión)</strong> |
-| <strong>Normal estándar $\mathcal{N}(\mathbf{0}, I_d)$</strong> | Agrupada alrededor de la media $\mathbf{0}$ | <strong>Origen vacío; masa concentrada en la cáscara de radio $\sqrt{d} \pm O(1)$</strong> |
+| <strong>Normal estándar $\mathcal{N}(\mathbf{0}, I_d)$</strong> | Agrupada alrededor de la media $\mathbf{0}$ | <strong>Para todo $R>0$ fijo, $\mathbb{P}(\|\mathbf{x}\|_2 \le R) \to 0$; la masa se concentra en una cáscara de radio $\sqrt{d} \pm O(1)$</strong> |
 | <strong>Contraste $(D_{\max}-D_{\min})/D_{\min}$</strong> | Vecino cercano y lejano bien diferenciados | <strong>Bajo supuestos adecuados, incluida la distribución independiente e idéntica de coordenadas, momentos adecuados y tamaño de muestra fijo: la diferencia relativa entre el dato más cercano y el más lejano a una consulta fija tiende a $0$</strong> |
 
 $$

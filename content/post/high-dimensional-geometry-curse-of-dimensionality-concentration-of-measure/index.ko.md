@@ -80,7 +80,7 @@ JL 보조정리는 고차원 무작위 벡터들의 직교성과 노름 집중�
 | :--- | :--- | :--- |
 | <strong>구 내부의 부피 분포</strong> | 중심부와 표면 사이에 고르게 분포 | <strong>$>99.99\%$가 표면 아래 두께 $O(1/d)$인 얇은 껍질에 집중 (내부는 빈 공간)</strong> |
 | <strong>두 무작위 단위벡터의 사이각</strong> | $0^\circ \sim 180^\circ$에 걸쳐 다양하게 분포 | <strong>구면에서 독립적으로 균등 추출한 두 단위벡터에 대해 $0<\varepsilon<1,\quad \mathbb{P}(|\langle \mathbf{u}, \mathbf{v} \rangle| < \varepsilon) \ge 1 - 2e^{-(d-1)\varepsilon^2/2}$ (고차원에서 거의 직교)</strong> |
-| <strong>표준 가우스 분포 $\mathcal{N}(\mathbf{0}, I_d)$</strong> | 평균인 원점 $\mathbf{0}$ 주변에 표본 밀집 | <strong>원점 근처엔 표본이 없으며 반지름 $\sqrt{d} \pm O(1)$ 구면 껍질에 집중</strong> |
+| <strong>표준 가우스 분포 $\mathcal{N}(\mathbf{0}, I_d)$</strong> | 평균인 원점 $\mathbf{0}$ 주변에 표본 밀집 | <strong>고정된 $R>0$마다 $\mathbb{P}(\|\mathbf{x}\|_2 \le R) \to 0$이며, 질량은 반지름 $\sqrt{d} \pm O(1)$인 구면 껍질에 집중</strong> |
 | <strong>거리 대비 $(D_{\max}-D_{\min})/D_{\min}$</strong> | 가장 가까운 점과 먼 점의 거리 차이 뚜렷 | <strong>좌표의 독립·동일 분포, 적절한 모멘트 조건, 고정된 표본 크기 등을 가정할 때, 고정된 질의점에서 가장 가까운 데이터 점과 가장 먼 데이터 점까지 거리의 상대 차이가 $0$으로 수렴</strong> |
 
 $$
