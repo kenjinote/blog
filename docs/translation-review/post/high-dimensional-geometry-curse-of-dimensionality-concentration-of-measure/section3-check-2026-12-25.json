@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "checkedAt": "2026-12-25",
+  "reviewer": "Codex (AI)",
+  "scope": "Section 3 Japanese source and full English edition, with the 13-edition article bundle rebuilt",
+  "build": {
+    "result": "passed",
+    "availableEditionsGenerated": 13,
+    "articleScopedMultilingualValidation": "passed on 146 pages",
+    "mathRenderingCheck": "passed"
+  },
+  "reviewFindings": [
+    "Narrowed the introductory concentration claim to assumption-dependent examples rather than a universal statement about symmetric spaces or distributions.",
+    "Corrected the false implication that most points on a high-dimensional sphere are simultaneously close to every equator; the result applies separately to each fixed equator.",
+    "Clarified that the spherical-coordinate tail bound applies by rotational invariance to a fixed direction and equivalently to an independent uniform direction.",
+    "Changed the Gaussian norm standard-deviation statement to its asymptotic form."
+  ],
+  "primarySource": {
+    "title": "High-Dimensional Probability, Chapter 3: Random Vectors in High Dimensions",
+    "author": "Roman Vershynin",
+    "url": "https://www.math.uci.edu/~rvershyn/papers/HDP-book/HDP-2.pdf",
+    "checkedClaims": [
+      "Uniform-sphere one-dimensional marginals converge to a standard Gaussian after sqrt(d) scaling.",
+      "Rotational invariance makes the distribution of the inner product with a fixed unit vector independent of the chosen direction.",
+      "Independent uniform unit vectors have inner product of order 1/sqrt(d) with high probability.",
+      "Sub-Gaussian random vectors concentrate in a constant-width shell around radius sqrt(d)."
+    ]
+  },
+  "limitations": [
+    "No browser-level visual review was performed during this scoped rebuild.",
+    "Hugo still emits Portuguese UI-string and JSON-home-layout warnings."
+  ]
+}

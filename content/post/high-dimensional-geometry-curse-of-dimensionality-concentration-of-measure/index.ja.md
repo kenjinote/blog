@@ -168,7 +168,7 @@ $$r_d = D_{\text{center}} - \frac{1}{2} = \frac{\sqrt{d} - 1}{2}$$
 
 ## 3. 測度集中現象（Concentration of Measure）の3つの顔
 
-高次元空間における体積や確率分布の振る舞いを支配する最も根源的な法則が、<strong>測度集中現象（Concentration of Measure Phenomenon）</strong>である。直観的に言えば、「高次元空間において対称性を持つ図形や確率分布を考えると、その体積（確率質量）のほぼ $100\%$ が、ごく薄い特定の領域に極端に集中する」という現象である。ここでは、その最も重要な3つの現れを導出しよう。
+高次元幾何学で繰り返し現れる現象の一つが、<strong>測度集中（Concentration of Measure）</strong>である。空間や確率分布に適切な条件があると、多くの点で値がほとんど変わらない関数や、確率質量の大半が典型的な領域の近くに集まることがある。集中の形と強さは、空間・測度・関数の仮定によって異なる。ここでは、単位球、一様球面分布、標準ガウス分布に現れる三つの例を導出する。
 
 ### 3.1 薄殻への集中（Thin-Shell Concentration）：高次元オレンジは「皮」しかない
 
@@ -211,7 +211,7 @@ $$f_{U_1}(t) = \frac{\Gamma\left(\frac{d}{2}\right)}{\sqrt{\pi}\,\Gamma\left(\fr
 
 $$1 = \mathbb{E}\left[\sum_{i=1}^d U_i^2\right] = d \cdot \mathbb{E}[U_1^2] \implies \mathbb{E}[U_1] = 0, \quad \operatorname{Var}(U_1) = \mathbb{E}[U_1^2] = \frac{1}{d}$$
 
-すなわち、標準偏差は $\operatorname{Std}(U_1) = \frac{1}{\sqrt{d}}$ である！さらに不等式 $1 - t^2 \le e^{-t^2}$ を用いると、任意の $\varepsilon \in (0, 1)$ に対して、北極からの内積 $|U_1|$ が $\varepsilon$ 以上離れた「高緯度帯（北極・南極側）」に点が存在する確率（面積の割合）は、次の指数関数的テールバウンド（Sub-Gaussian Tail Bound）で抑えられる。
+すなわち、標準偏差は $\operatorname{Std}(U_1) = \frac{1}{\sqrt{d}}$ である！さらに不等式 $1 - t^2 \le e^{-t^2}$ を用いると、任意の $\varepsilon \in (0, 1)$ に対して、北極からの内積 $|U_1|$ が $\varepsilon$ 以上離れた「高緯度帯（北極・南極側）」に点が存在する確率（面積の割合）は、次の指数関数的テールバウンド（Sub-Gaussian Tail Bound）で抑えられる。回転対称性により、この結果は任意に固定した単位ベクトル $\mathbf{v}$ との内積にも当てはまり、$\mathbf{v}$ を独立一様な単位ベクトルとして選ぶ場合にも同じ分布となる。
 
 $$\mathbb{P}\left(|U_1| \ge \varepsilon\right) = \mathbb{P}\left(|\langle \mathbf{u}, \mathbf{v} \rangle| \ge \varepsilon\right) \le 2 \exp\left(-\frac{(d-1)\varepsilon^2}{2}\right)$$
 
@@ -219,7 +219,7 @@ $$\mathbb{P}\left(|U_1| \ge \varepsilon\right) = \mathbb{P}\left(|\langle \mathb
 
 この数理から、2つの驚くべき結論が導かれる。
 
-1. <strong>赤道への集中パラドックス</strong>：球面 $S^{d-1}$ の面積のほぼ $100\%$ は、赤道 $u_1 = 0$ から幅 $\pm O(1/\sqrt{d})$ の極めて細いベルト地帯に集中している。しかも、球面には特別な「北極」など存在しない。あなたがどの方向を北極に選ぼうとも、球面の面積のほぼすべてはその北極に対する赤道のすぐ近くに集まっている（すなわち、<strong>高次元球面のほぼすべての点は、あらゆる大円（赤道）のすぐ近くに同時に位置している</strong>）。
+1. <strong>赤道への集中</strong>：球面 $S^{d-1}$ の面積のほぼ $100\%$ は、任意に固定した赤道 $u_1 = 0$ の周囲に幅 $\pm O(1/\sqrt{d})$ の極めて細いベルト地帯として集中している。球面には特別な北極はないため、どの方向を北極として固定しても、その方向に対応する赤道について同じ結論が成り立つ。これは、一つの点がすべての赤道の近くに同時にあるという意味ではない。
 2. <strong>ランダムベクトルの準直交性（Quasi-Orthogonality）</strong>：高次元球面から独立一様に2つの単位ベクトル $\mathbf{u}, \mathbf{v} \in S^{d-1}$ を選ぶと、それらの内積は $\langle \mathbf{u}, \mathbf{v} \rangle \approx \pm \frac{1}{\sqrt{d}} \to 0$ となり、なす角 $\theta = \arccos(\langle \mathbf{u}, \mathbf{v} \rangle)$ はほぼ確実に $90^\circ$（直交）になる。
 
 さらに、この準直交性を応用してみよう。$d$ 次元空間において、厳密に直交するベクトル（$\langle \mathbf{u}_i, \mathbf{u}_j \rangle = 0$）は最大で $d$ 本しか取れない。しかし、「内積の絶対値が $\varepsilon$ 以下（$|\langle \mathbf{u}_i, \mathbf{u}_j \rangle| \le \varepsilon$）であるような『ほぼ直交する』ベクトル」なら、何本まで配置できるだろうか？
@@ -252,7 +252,7 @@ $$\mathbb{E}\left[\|\mathbf{x}\|_2^2\right] = d, \qquad \operatorname{Var}\left(
 
 $$\mathbb{E}\left[\|\mathbf{x}\|_2\right] = \sqrt{2}\,\frac{\Gamma\left(\frac{d+1}{2}\right)}{\Gamma\left(\frac{d}{2}\right)} = \sqrt{d} - \frac{1}{4\sqrt{d}} + \mathcal{O}(d^{-3/2}), \qquad \operatorname{Var}\left(\|\mathbf{x}\|_2\right) = d - \left(\mathbb{E}[\|\mathbf{x}\|_2]\right)^2 \approx \frac{1}{2}$$
 
-となる！注目すべきは、次元 $d$ が $100$ になろうが $10000$ になろうが、<strong>ユークリッドノルム $\|\mathbf{x}\|_2$ の標準偏差は次元 $d$ に依存せず、常に定数 $\frac{1}{\sqrt{2}} \approx 0.707$ のまま</strong>だという事実である。カイ二乗分布に対する Laurent-Massart の集中不等式（またはガウス空間上の1-リプシッツ関数に対する集中不等式）を適用すると、任意の $t > 0$ に対して、
+となる！注目すべきは、次元 $d$ が大きくなるにつれて、<strong>ユークリッドノルム $\|\mathbf{x}\|_2$ の標準偏差が定数 $\frac{1}{\sqrt{2}} \approx 0.707$ に近づく</strong>という事実である。カイ二乗分布に対する Laurent-Massart の集中不等式（またはガウス空間上の1-リプシッツ関数に対する集中不等式）を適用すると、任意の $t > 0$ に対して、
 
 $$\mathbb{P}\left( \big| \|\mathbf{x}\|_2 - \sqrt{d} \big| \ge t \right) \le 2 \exp\left(-\frac{t^2}{2}\right)$$
 
