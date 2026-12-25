@@ -8,12 +8,12 @@
   "scopeIncomplete": true,
   "source": {
     "file": "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.ja.md",
-    "hash": "86caaa8800e82d0ab9ba2e96911cfc458e441af3603c674dc78ec32dbd7570c8"
+    "hash": "6dc3e86bc11472fcf1aba7390a4eac45a71a1281e4b688aef4dd7052702391a6"
   },
   "translations": {
     "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.ar.md": "6d5282262aab48cd348f5cf09354de363e09edbc5a37edf7354223597048e5a9",
     "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.de.md": "938cd03b4973cda408f8c7bfb1f935c52ddf0102cfb4e4bd54c536c286a319ba",
-    "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.en.md": "8114bf8dfd20f9071cd18be7839aff29d42a1981fc2a034bfe0300f9d28c4b3c",
+    "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.en.md": "3eea7b3c14ebbdfd2b227eeff46977f1e5c1ed7183ab2a0e64f2673c4a0c82da",
     "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.es.md": "37aa01ad0924c4324f504db714de56b41f7a83c9439608d6a951bc7b723e299f",
     "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.fr.md": "8be1ac9a75c63067db470b555baf5ffc5c82228ca6743e41b51346ba0eb186cd",
     "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.hi.md": "b59340246675900f1a29cd9609e275a32d1089b71217ee5683583953eaa5d3b4",
@@ -53,7 +53,8 @@
     "Compared Japanese and English section 4 against the cited distance-concentration, nonparametric-rate, and hubness papers. Qualified grid sparsity and Stone-rate assumptions; fixed the Japanese distinction between normalized powered distances and raw norms; added positive finite-moment assumptions; and removed a universal L-infinity convergence claim unsupported by those assumptions.",
     "Rebuilt the latest section 4 edits: all 13 available editions generated; article-scoped multilingual validation passed on 146 pages; math-rendering check passed.",
     "Compared Japanese and English sections 5.1–5.3. Confirmed the sphere and Gaussian concentration bounds use distinct measures; aligned the Japanese intrinsic-dimension caveat with the English edition; clarified the JL proof skips zero-distance duplicate pairs.",
-    "Rebuilt sections 5.1–5.3 edits: all 13 available editions generated; article-scoped multilingual validation passed on 146 pages; math-rendering check passed."
+    "Rebuilt sections 5.1–5.3 edits: all 13 available editions generated; article-scoped multilingual validation passed on 146 pages; math-rendering check passed.",
+    "Reviewed and aligned the full Japanese and English conclusions: made the O(1/d) shell statement quantify its constant through the exact shell fraction 1-(1-c/d)^d -> 1-e^-c; restored the strict union-bound packing capacity N < exp((d-1) epsilon^2/4) in Japanese; stated that Gaussian mass in every fixed-radius ball tends to zero; aligned the concluding examples; and corrected the Toy Models of Superposition bibliography entry and arXiv link."
   ],
   "verification": {
     "renderEvidence": "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/render-check-2026-12-25.json",
@@ -82,7 +83,8 @@
     "section2Evidence": "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/section2-check-2026-12-25.json",
     "section3Evidence": "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/section3-check-2026-12-25.json",
     "section4Evidence": "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/section4-check-2026-12-25.json",
-    "section5Evidence": "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/section5-check-2026-12-25.json"
+    "section5Evidence": "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/section5-check-2026-12-25.json",
+    "section6Evidence": "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/section6-check-2026-12-25.json"
   },
   "remaining": [
     "Compare the complete Japanese source and each available translation line by line, including all meaning, terminology, equations, code, and references/links.",
@@ -90,8 +92,11 @@
     "Create per-translation evidence and ledger records only after full-scope review; these 12 translations are not yet marked reviewed.",
     "Check the missing Thai edition separately; no index.th.md exists in this article bundle.",
     "The local full-site build passed; deployed-page check remains pending.",
-    "Continue verifying bibliography URLs and internal references across the article; the prior check was only a partial pass.",
-    "Investigate Hugo warnings for missing Portuguese UI strings and the missing JSON home layout."
+    "Investigate Hugo warnings for missing Portuguese UI strings and the missing JSON home layout.",
+    "Continue verifying all references and links across the full Japanese and English articles and all available translations; section 6 bibliography review is partial.",
+    "Complete line-by-line meaning, terminology, equation, code, and link checks for all sections in the Japanese source and every available translation; no available translation is fully reviewed or ledger-attested yet.",
+    "Review the deployed article pages after a published build.",
+    "Investigate Portuguese UI-string and JSON-home-layout warnings from the full-site build."
   ],
   "limitations": [
     "This is an in-progress record, not a full-scope review or ledger attestation.",

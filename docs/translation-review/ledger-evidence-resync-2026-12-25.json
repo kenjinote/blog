@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "checkedAt": "2026-12-25",
+  "kind": "ledger-evidence-digest-resynchronization",
+  "reviewer": "Codex (AI)",
+  "scope": "Twelve existing AI partial-review entries for the genetically modified crops article. Source and translation hashes were verified against current files; only each ledger evidenceHash was stale relative to the referenced review.json entry.",
+  "entries": [
+    {
+      "translation": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.ar.md",
+      "oldEvidenceHash": "5b101bef20f8e8dd331e1635812da8845af5e2210f9a52cb0b3aff8d565c44d8",
+      "newEvidenceHash": "b36a4c8cae45ce27eb0e52fdaa7468b002aa3e6de68cfbbc46c57517e398d0ef",
+      "sourceAndTranslationHashesMatch": true,
+      "scopeIncomplete": true
+    },
+    {
+      "translation": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.de.md",
+      "oldEvidenceHash": "5b101bef20f8e8dd331e1635812da8845af5e2210f9a52cb0b3aff8d565c44d8",
+      "newEvidenceHash": "127a8ff4e3613b6e0121adf58ec1aca3e7c1a03ec0a36e7d19c1959c4781d331",
+      "sourceAndTranslationHashesMatch": true,
+      "scopeIncomplete": true
+    },
+    {
+      "translation": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.en.md",
+      "oldEvidenceHash": "a5c3ee1c75c92731429e769367c3e098aaad384705c057607b958ce9b77a4159",
+      "newEvidenceHash": "ef06fa79c6ff5a401b38b75fafb8210faa0cd1a309c228285388cb64181703c4",
+      "sourceAndTranslationHashesMatch": true,
+      "scopeIncomplete": true
+    },
+    {
+      "translation": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.es.md",
+      "oldEvidenceHash": "5b101bef20f8e8dd331e1635812da8845af5e2210f9a52cb0b3aff8d565c44d8",
+      "newEvidenceHash": "22a9ab54a1ec1ba639e8e21e9120965ba27813997eda112ae8c7a0fd2bcc828f",
+      "sourceAndTranslationHashesMatch": true,
+      "scopeIncomplete": true
+    },
+    {
+      "translation": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.fr.md",
+      "oldEvidenceHash": "5b101bef20f8e8dd331e1635812da8845af5e2210f9a52cb0b3aff8d565c44d8",
+      "newEvidenceHash": "9292047617c76cdcbb7ee0ffddd9a8f26a5b209f234d4699bdc4d08ffcaab8f4",
+      "sourceAndTranslationHashesMatch": true,
+      "scopeIncomplete": true
+    },
+    {
+      "translation": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.hi.md",
+      "oldEvidenceHash": "5b101bef20f8e8dd331e1635812da8845af5e2210f9a52cb0b3aff8d565c44d8",
+      "newEvidenceHash": "935a0840563cef6b80598039537b38262701b807afef4855d171b92786d27471",
+      "sourceAndTranslationHashesMatch": true,
+      "scopeIncomplete": true
+    },
+    {
+      "translation": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.id.md",
+      "oldEvidenceHash": "5b101bef20f8e8dd331e1635812da8845af5e2210f9a52cb0b3aff8d565c44d8",
+      "newEvidenceHash": "b82dd306114b4e76610725b3f293da350410bc52262be629592e18eb9692eaf9",
+      "sourceAndTranslationHashesMatch": true,
+      "scopeIncomplete": true
+    },
+    {
+      "translation": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.ko.md",
+      "oldEvidenceHash": "5b101bef20f8e8dd331e1635812da8845af5e2210f9a52cb0b3aff8d565c44d8",
+      "newEvidenceHash": "f641d2f8b24395b0b34d94aba53561b3c00f32a3d4c0a0a9e1d1eeddd6ed1af8",
+      "sourceAndTranslationHashesMatch": true,
+      "scopeIncomplete": true
+    },
+    {
+      "translation": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.pt.md",
+      "oldEvidenceHash": "5b101bef20f8e8dd331e1635812da8845af5e2210f9a52cb0b3aff8d565c44d8",
+      "newEvidenceHash": "0d323bfe7b9c028e817dd8c752c24d3c72b07484ab7438148dded16c66b53ee1",
+      "sourceAndTranslationHashesMatch": true,
+      "scopeIncomplete": true
+    },
+    {
+      "translation": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.ru.md",
+      "oldEvidenceHash": "5b101bef20f8e8dd331e1635812da8845af5e2210f9a52cb0b3aff8d565c44d8",
+      "newEvidenceHash": "a81e32d73f78d59575f2a97d89632f4c82930dbc0c27edfc04848c561abbd9e6",
+      "sourceAndTranslationHashesMatch": true,
+      "scopeIncomplete": true
+    },
+    {
+      "translation": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.zh-cn.md",
+      "oldEvidenceHash": "5b101bef20f8e8dd331e1635812da8845af5e2210f9a52cb0b3aff8d565c44d8",
+      "newEvidenceHash": "466334fa776a2e39d0c7d20eb40c0cac34372ba948f4c088e0e705b5edf0ea54",
+      "sourceAndTranslationHashesMatch": true,
+      "scopeIncomplete": true
+    },
+    {
+      "translation": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.zh-tw.md",
+      "oldEvidenceHash": "5b101bef20f8e8dd331e1635812da8845af5e2210f9a52cb0b3aff8d565c44d8",
+      "newEvidenceHash": "152f17a5fa31fe23ff88ccf2d31a72563163ee1c07a7052efec3fbe2b5289038",
+      "sourceAndTranslationHashesMatch": true,
+      "scopeIncomplete": true
+    }
+  ],
+  "invariant": "All twelve evidence entries remain scopeIncomplete=true. No review dates, source hashes, translation hashes, reviewer identities, or review scopes were changed."
+}

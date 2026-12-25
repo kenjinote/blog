@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "checkedAt": "2026-12-25",
+  "reviewer": "Codex (AI)",
+  "scope": "Section 6 conclusions and bibliography entries in the Japanese source and full English edition; 11 concise editions confirmed to have no corresponding section 6 or bibliography section.",
+  "reviewFindings": [
+    "Replaced the imprecise “almost all in O(1/d)” conclusion with the exact outer-shell fraction 1-(1-c/d)^d and its limit 1-e^-c, making explicit that the constant depends on the target mass fraction.",
+    "Added the strict union-bound packing condition N < exp((d-1) epsilon^2/4) to the Japanese conclusion so its exponential-capacity claim matches the full English edition and the derivation in section 3.2.",
+    "Replaced the claim that probability mass near the Gaussian origin is zero with the precise statement that for every fixed R, P(||X||_2 <= R) tends to zero as d tends to infinity.",
+    "Aligned the closing examples across Japanese and English and aligned the Toy Models of Superposition citation and arXiv URL."
+  ],
+  "primarySources": [
+    {
+      "title": "Lecture 2: Concentration of Measure",
+      "author": "Roman Vershynin",
+      "url": "https://www.math.uci.edu/~rvershyn/teaching/2006-07/280/lec2.pdf",
+      "checkedClaims": [
+        "For any fixed c>0, the unit-ball outer shell of thickness c/d has volume fraction tending to 1-exp(-c)."
+      ]
+    },
+    {
+      "title": "High-Dimensional Probability, Chapter 3.3",
+      "author": "Roman Vershynin",
+      "url": "https://www.math.uci.edu/~rvershyn/papers/HDP-book/HDP-2.pdf",
+      "checkedClaims": [
+        "A standard Gaussian vector has independent standard normal coordinates and rotation-invariant density; its squared norm is therefore chi-square with d degrees of freedom."
+      ]
+    },
+    {
+      "title": "Toy Models of Superposition",
+      "authors": "Elhage et al.",
+      "url": "https://arxiv.org/abs/2209.10652",
+      "checkedClaims": [
+        "Verified the title, author list, year, and arXiv identifier."
+      ]
+    }
+  ],
+  "build": {
+    "hugo": "passed",
+    "availableArticleEditionsGenerated": 13,
+    "articleScopedMultilingualValidation": "passed: all 13 editions had matching canonical URLs, self hreflang, reciprocal translation alternates, and matching sidebar destinations",
+    "mathRenderingCheck": "passed"
+  },
+  "limitations": [
+    "The repository-wide check_multilingual.py cannot be applied to this isolated article-only build: it also scans the generated Thai homepage, which has no page in the isolated source bundle. No full-site multilingual result is claimed for this pass.",
+    "The 11 concise translations have no corresponding conclusion or references section; their prior body content still requires full line-by-line review.",
+    "This is a partial AI review, not native-speaker sign-off and not a translation-ledger attestation.",
+    "The deployed-page check remains pending."
+  ]
+}

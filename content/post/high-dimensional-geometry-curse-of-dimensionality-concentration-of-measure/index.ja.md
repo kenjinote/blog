@@ -468,13 +468,13 @@ $$P_{\text{fail}} \le \binom{N}{2} \cdot 2 \exp\left( -m \left(\frac{\varepsilon
 
 高次元空間の世界を旅して、私たちは何を見たのか。最後に全体の論理的なつながりを振り返ろう。
 
-1. $d$ 次元空間では、半径 $r$ の球の体積が $r^d$ に比例するため、その微分である表面積は $d \cdot r^{d-1}$ となり、<strong>体積のほぼすべてが表面から厚さ $O(1/d)$ の薄皮（Thin Shell）へ吸い寄せられる</strong>。
+1. $d$ 次元空間では、半径 $r$ の球の体積が $r^d$ に比例する。単位球の表面から厚さ $c/d$ の殻に入る体積の割合は $1-(1-c/d)^d$ で、$d \to \infty$ では $1-e^{-c}$ に近づく。したがって、<strong>任意に高い割合を含めるには定数 $c$ を十分大きく選べばよく、必要な殻の厚さは $O(1/d)$ となる</strong>。
 2. 一方、直交座標系におけるピタゴラスの定理 $\|\mathbf{x}\|_2 = \sqrt{\sum_{i=1}^d x_i^2}$ により、超立方体 $[-1,1]^d$ の頂点は原点から $\sqrt{d}$ の彼方へ伸びていく。そのため、<strong>単位球の体積は $d=5$ をピークに $0$ へ消滅し、超立方体から一様に選んだ点の距離の二乗は期待値 $d/3$ に集中するため、典型的な距離は $\sqrt{d/3}$ 程度であり、頂点の距離 $\sqrt{d}$ とは異なる。単位球内の体積比 $V_d(1)/2^d$ は $0$ に近づくが、これは体積が頂点近傍へ集中することを意味しない。$d \ge 10$ では球充填の中心球が箱の壁を突き破る</strong>。
-3. 任意に固定した赤道ごとに球面上の面積のほぼすべてがその周囲 $\pm O(1/\sqrt{d})$ に集中する。球面から独立一様に選んだ2つの単位ベクトルは<strong>ほぼ確実に準直交する</strong>。この性質は超高次元計算で利用され、重ね合わせ表現を考える幾何学的な直感にもなる。
-4. 確率密度が原点で最大となる標準ガウス分布 $\mathcal{N}(\mathbf{0}, I_d)$ すら、球の表面積 $r^{d-1}$ との掛け算によって、原点付近の確率質量はゼロとなり、<strong>半径 $\sqrt{d}$、厚さ $O(1)$ のシャボン玉（球殻）の上に極端に集中する</strong>。
+3. 任意に固定した赤道ごとに球面上の面積のほぼすべてがその周囲 $\pm O(1/\sqrt{d})$ に集中する。球面から独立一様に選んだ2つの単位ベクトルは<strong>ほぼ確実に準直交する</strong>。さらに、任意の $0<\varepsilon<1$ に対し、ユニオンバウンドから $N < \exp((d-1)\varepsilon^2/4)$ を満たす本数の単位ベクトルを、すべてのペアの内積が絶対値 $\varepsilon$ 未満となるように選べる。この指数的な容量は超高次元計算や重ね合わせ表現を考える幾何学的な直感になる。
+4. 確率密度が原点で最大となる標準ガウス分布 $\mathcal{N}(\mathbf{0}, I_d)$ でも、任意の固定半径 $R$ に対して $\mathbb{P}(\|X\|_2\le R)\to0$（$d\to\infty$）となる。球の表面積 $r^{d-1}$ と密度の積で半径方向の質量が変わるため、確率質量は<strong>半径 $\sqrt{d}$ の周囲、厚さ $O(1)$ の球殻に集中する</strong>。
 5. 指数的なグリッド増加と、適切な仮定のもとでの距離コントラストの崩壊は、高次元解析における課題となる。ハブ現象は距離集中と関連するが別の現象であり、データや検索条件に依存する。一方、測度集中や<strong>ジョンソン・リンデンシュトラウスの補題</strong>（$m = O(\varepsilon^{-2} \ln N)$）などは、高次元データの解析や、距離を保つ次元削減に役立つ。
 
-3次元の世界に閉じ込められた私たちの肉眼は、100次元や1万次元の球を直接「見る」ことは決してできない。しかし、ガウス積分、大数の法則、そして測度集中不等式という<strong>数学の眼（レンズ）</strong>を通すとき、私たちは3次元の錯覚を脱ぎ捨て、高次元空間の鮮やかな幾何学的秩序を手に取るように理解し、自在に設計することができるのである。
+3次元の世界に閉じ込められた私たちの肉眼は、1000次元の球面や10次元の超立方体を直接「見る」ことは決してできない。しかし、ガウス積分、大数の法則、そして測度集中不等式という<strong>数学の眼（レンズ）</strong>を通すとき、私たちは3次元の錯覚を脱ぎ捨て、高次元空間の鮮やかな幾何学的秩序を手に取るように理解し、自在に設計することができるのである。
 
 ---
 
@@ -499,5 +499,5 @@ $$P_{\text{fail}} \le \binom{N}{2} \cdot 2 \exp\left( -m \left(\frac{\varepsilon
 - Narayanan, H., & Mitter, S. (2010). "Sample Complexity of Testing the Manifold Hypothesis." In *Advances in Neural Information Processing Systems 23*.
 - Radovanović, M., Nanopoulos, A., & Ivanović, M. (2010). "Hubs in space: Popular nearest neighbors in high-dimensional data." *Journal of Machine Learning Research*, 11, 2487–2531.
 - Vershynin, R. (2018). *High-Dimensional Probability: An Introduction with Applications in Data Science*. Cambridge University Press.
-- Elhage, N., Hume, T., Olsson, C., et al. (2022). "Toy Models of Superposition." Anthropic. arXiv:2209.10652.
+- Elhage, N., Hume, T., Olsson, C., Schiefer, N., Henighan, T., Kravec, S., et al. (2022). "Toy Models of Superposition." *Transformer Circuits Thread*, Anthropic. https://arxiv.org/abs/2209.10652.
 - Blum, A., Hopcroft, J., & Kannan, R. (2020). *Foundations of Data Science*. Cambridge University Press. (特に Chapter 2: High-Dimensional Space)
