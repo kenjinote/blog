@@ -513,5 +513,13 @@
       "The live site still serves the earlier diagram and Appendix 2 wording; reviewed branch changes have not been published to production.",
       "Browser visual review, production deployment and post-publication confirmation remain pending."
     ]
+  },
+  "publishedVerification": {
+    "checkedAt": "2026-12-26",
+    "reviewer": "Codex (AI)",
+    "result": "pass",
+    "verifiedTranslations": 13,
+    "evidence": "post/central-limit-theorem/published-check-2026-12-26.json",
+    "method": "Sealed a fresh isolated Hugo build and compared each published article body, links, code, title/description metadata, canonical URL, and hreflang alternates. All 13 routes returned HTTP 200 and matched."
   }
 }

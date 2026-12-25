@@ -1,0 +1,576 @@
+[
+  {
+    "lang": "ar",
+    "diagrams": 2,
+    "equations": 0,
+    "mathErrors": 0,
+    "diagramErrors": 1,
+    "diagramErrorDetails": [
+      "Unsupported markdown: listدمج👨 (U+1F468)🌾 (U+1F33E)👨‍🌾 (مزارع)"
+    ],
+    "diagramEdgeMarkers": [
+      [
+        null,
+        "url(#mermaid-1798222311465_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222311465_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222311465_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222311530_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222311530_flowchart-v2-pointEnd)"
+      ]
+    ],
+    "duplicateIds": 2,
+    "duplicateIdValues": [
+      "L_A_B_0",
+      "L_B_C_1"
+    ],
+    "path": "ar/p/history-of-unicode-encoding/index.html",
+    "expectedDiagrams": 2,
+    "httpStatus": 200,
+    "pageErrors": []
+  },
+  {
+    "lang": "de",
+    "diagrams": 2,
+    "equations": 0,
+    "mathErrors": 0,
+    "diagramErrors": 1,
+    "diagramErrorDetails": [
+      "Unsupported markdown: listKombination👨 (U+1F468)🌾 (U+1F33E)👨‍🌾 (Bauer)"
+    ],
+    "diagramEdgeMarkers": [
+      [
+        null,
+        "url(#mermaid-1798222312343_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222312343_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222312343_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222312400_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222312400_flowchart-v2-pointEnd)"
+      ]
+    ],
+    "duplicateIds": 2,
+    "duplicateIdValues": [
+      "L_A_B_0",
+      "L_B_C_1"
+    ],
+    "path": "de/p/history-of-unicode-encoding/index.html",
+    "expectedDiagrams": 2,
+    "httpStatus": 200,
+    "pageErrors": []
+  },
+  {
+    "lang": "en",
+    "diagrams": 2,
+    "equations": 0,
+    "mathErrors": 0,
+    "diagramErrors": 1,
+    "diagramErrorDetails": [
+      "Unsupported markdown: listCombine👨 (U+1F468)🌾 (U+1F33E)👨‍🌾 (Farmer)"
+    ],
+    "diagramEdgeMarkers": [
+      [
+        null,
+        "url(#mermaid-1798222313208_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222313208_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222313208_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222313263_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222313263_flowchart-v2-pointEnd)"
+      ]
+    ],
+    "duplicateIds": 2,
+    "duplicateIdValues": [
+      "L_A_B_0",
+      "L_B_C_1"
+    ],
+    "path": "en/p/history-of-unicode-encoding/index.html",
+    "expectedDiagrams": 2,
+    "httpStatus": 200,
+    "pageErrors": []
+  },
+  {
+    "lang": "es",
+    "diagrams": 2,
+    "equations": 0,
+    "mathErrors": 0,
+    "diagramErrors": 1,
+    "diagramErrorDetails": [
+      "Unsupported markdown: listCombinación👨 (U+1F468)🌾 (U+1F33E)👨‍🌾 (Granjero)"
+    ],
+    "diagramEdgeMarkers": [
+      [
+        null,
+        "url(#mermaid-1798222314118_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222314118_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222314118_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222314185_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222314185_flowchart-v2-pointEnd)"
+      ]
+    ],
+    "duplicateIds": 2,
+    "duplicateIdValues": [
+      "L_A_B_0",
+      "L_B_C_1"
+    ],
+    "path": "es/p/history-of-unicode-encoding/index.html",
+    "expectedDiagrams": 2,
+    "httpStatus": 200,
+    "pageErrors": []
+  },
+  {
+    "lang": "fr",
+    "diagrams": 2,
+    "equations": 0,
+    "mathErrors": 0,
+    "diagramErrors": 1,
+    "diagramErrorDetails": [
+      "Unsupported markdown: listCombinaison👨 (U+1F468)🌾 (U+1F33E)👨‍🌾 (Agriculteur)"
+    ],
+    "diagramEdgeMarkers": [
+      [
+        null,
+        "url(#mermaid-1798222314992_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222314992_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222314992_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222315053_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222315053_flowchart-v2-pointEnd)"
+      ]
+    ],
+    "duplicateIds": 2,
+    "duplicateIdValues": [
+      "L_A_B_0",
+      "L_B_C_1"
+    ],
+    "path": "fr/p/history-of-unicode-encoding/index.html",
+    "expectedDiagrams": 2,
+    "httpStatus": 200,
+    "pageErrors": []
+  },
+  {
+    "lang": "hi",
+    "diagrams": 2,
+    "equations": 0,
+    "mathErrors": 0,
+    "diagramErrors": 1,
+    "diagramErrorDetails": [
+      "Unsupported markdown: listसंयोजन👨 (U+1F468)🌾 (U+1F33E)👨‍🌾 (किसान)"
+    ],
+    "diagramEdgeMarkers": [
+      [
+        null,
+        "url(#mermaid-1798222315905_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222315905_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222315905_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222315959_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222315959_flowchart-v2-pointEnd)"
+      ]
+    ],
+    "duplicateIds": 2,
+    "duplicateIdValues": [
+      "L_A_B_0",
+      "L_B_C_1"
+    ],
+    "path": "hi/p/history-of-unicode-encoding/index.html",
+    "expectedDiagrams": 2,
+    "httpStatus": 200,
+    "pageErrors": []
+  },
+  {
+    "lang": "id",
+    "diagrams": 2,
+    "equations": 0,
+    "mathErrors": 0,
+    "diagramErrors": 1,
+    "diagramErrorDetails": [
+      "Unsupported markdown: listGabung👨 (U+1F468)🌾 (U+1F33E)👨‍🌾 (Petani)"
+    ],
+    "diagramEdgeMarkers": [
+      [
+        null,
+        "url(#mermaid-1798222316765_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222316765_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222316765_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222316824_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222316824_flowchart-v2-pointEnd)"
+      ]
+    ],
+    "duplicateIds": 2,
+    "duplicateIdValues": [
+      "L_A_B_0",
+      "L_B_C_1"
+    ],
+    "path": "id/p/history-of-unicode-encoding/index.html",
+    "expectedDiagrams": 2,
+    "httpStatus": 200,
+    "pageErrors": []
+  },
+  {
+    "lang": "ko",
+    "diagrams": 2,
+    "equations": 0,
+    "mathErrors": 0,
+    "diagramErrors": 1,
+    "diagramErrorDetails": [
+      "Unsupported markdown: list결합👨 (U+1F468)🌾 (U+1F33E)👨‍🌾 (농부)"
+    ],
+    "diagramEdgeMarkers": [
+      [
+        null,
+        "url(#mermaid-1798222317497_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222317497_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222317497_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222317557_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222317557_flowchart-v2-pointEnd)"
+      ]
+    ],
+    "duplicateIds": 2,
+    "duplicateIdValues": [
+      "L_A_B_0",
+      "L_B_C_1"
+    ],
+    "path": "ko/p/history-of-unicode-encoding/index.html",
+    "expectedDiagrams": 2,
+    "httpStatus": 200,
+    "pageErrors": []
+  },
+  {
+    "lang": "ja",
+    "diagrams": 2,
+    "equations": 0,
+    "mathErrors": 0,
+    "diagramErrors": 1,
+    "diagramErrorDetails": [
+      "Unsupported markdown: list結合👨 (U+1F468)🌾 (U+1F33E)👨‍🌾 (農家)"
+    ],
+    "diagramEdgeMarkers": [
+      [
+        null,
+        "url(#mermaid-1798222318432_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222318432_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222318432_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222318492_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222318492_flowchart-v2-pointEnd)"
+      ]
+    ],
+    "duplicateIds": 2,
+    "duplicateIdValues": [
+      "L_A_B_0",
+      "L_B_C_1"
+    ],
+    "path": "p/history-of-unicode-encoding/index.html",
+    "expectedDiagrams": 2,
+    "httpStatus": 200,
+    "pageErrors": []
+  },
+  {
+    "lang": "pt",
+    "diagrams": 2,
+    "equations": 0,
+    "mathErrors": 0,
+    "diagramErrors": 1,
+    "diagramErrorDetails": [
+      "Unsupported markdown: listCombinação👨 (U+1F468)🌾 (U+1F33E)👨‍🌾 (Agricultor)"
+    ],
+    "diagramEdgeMarkers": [
+      [
+        null,
+        "url(#mermaid-1798222319179_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222319179_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222319179_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222319234_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222319234_flowchart-v2-pointEnd)"
+      ]
+    ],
+    "duplicateIds": 2,
+    "duplicateIdValues": [
+      "L_A_B_0",
+      "L_B_C_1"
+    ],
+    "path": "pt/p/history-of-unicode-encoding/index.html",
+    "expectedDiagrams": 2,
+    "httpStatus": 200,
+    "pageErrors": []
+  },
+  {
+    "lang": "ru",
+    "diagrams": 2,
+    "equations": 0,
+    "mathErrors": 0,
+    "diagramErrors": 1,
+    "diagramErrorDetails": [
+      "Unsupported markdown: listОбъединение👨 (U+1F468)🌾 (U+1F33E)👨‍🌾 (Фермер)"
+    ],
+    "diagramEdgeMarkers": [
+      [
+        null,
+        "url(#mermaid-1798222320080_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222320080_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222320080_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222320132_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222320132_flowchart-v2-pointEnd)"
+      ]
+    ],
+    "duplicateIds": 2,
+    "duplicateIdValues": [
+      "L_A_B_0",
+      "L_B_C_1"
+    ],
+    "path": "ru/p/history-of-unicode-encoding/index.html",
+    "expectedDiagrams": 2,
+    "httpStatus": 200,
+    "pageErrors": []
+  },
+  {
+    "lang": "th-TH",
+    "diagrams": 2,
+    "equations": 0,
+    "mathErrors": 0,
+    "diagramErrors": 1,
+    "diagramErrorDetails": [
+      "Unsupported markdown: listรวมเข้าด้วยกัน👨 (U+1F468)🌾 (U+1F33E)👨‍🌾 (ชาวนา)"
+    ],
+    "diagramEdgeMarkers": [
+      [
+        null,
+        "url(#mermaid-1798222320964_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222320964_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222320964_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222321017_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222321017_flowchart-v2-pointEnd)"
+      ]
+    ],
+    "duplicateIds": 2,
+    "duplicateIdValues": [
+      "L_A_B_0",
+      "L_B_C_1"
+    ],
+    "path": "th/p/history-of-unicode-encoding/index.html",
+    "expectedDiagrams": 2,
+    "httpStatus": 200,
+    "pageErrors": []
+  },
+  {
+    "lang": "zh-cn",
+    "diagrams": 2,
+    "equations": 0,
+    "mathErrors": 0,
+    "diagramErrors": 1,
+    "diagramErrorDetails": [
+      "Unsupported markdown: list结合👨 (U+1F468)🌾 (U+1F33E)👨‍🌾 (农夫)"
+    ],
+    "diagramEdgeMarkers": [
+      [
+        null,
+        "url(#mermaid-1798222321700_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222321700_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222321700_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222321756_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222321756_flowchart-v2-pointEnd)"
+      ]
+    ],
+    "duplicateIds": 2,
+    "duplicateIdValues": [
+      "L_A_B_0",
+      "L_B_C_1"
+    ],
+    "path": "zh-cn/p/history-of-unicode-encoding/index.html",
+    "expectedDiagrams": 2,
+    "httpStatus": 200,
+    "pageErrors": []
+  },
+  {
+    "lang": "zh-tw",
+    "diagrams": 2,
+    "equations": 0,
+    "mathErrors": 0,
+    "diagramErrors": 1,
+    "diagramErrorDetails": [
+      "Unsupported markdown: list結合👨 (U+1F468)🌾 (U+1F33E)👨‍🌾 (農夫)"
+    ],
+    "diagramEdgeMarkers": [
+      [
+        null,
+        "url(#mermaid-1798222322606_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222322606_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222322606_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222322666_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222322666_flowchart-v2-pointEnd)"
+      ]
+    ],
+    "duplicateIds": 2,
+    "duplicateIdValues": [
+      "L_A_B_0",
+      "L_B_C_1"
+    ],
+    "path": "zh-tw/p/history-of-unicode-encoding/index.html",
+    "expectedDiagrams": 2,
+    "httpStatus": 200,
+    "pageErrors": []
+  }
+]

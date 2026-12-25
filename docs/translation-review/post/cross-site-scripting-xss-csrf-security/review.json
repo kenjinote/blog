@@ -482,5 +482,13 @@
         "The reviewed edits are committed and pushed on branch codex/review-all-translations; the article has not been published and deployed-page checks remain pending."
       ]
     }
+  },
+  "publishedVerification": {
+    "checkedAt": "2026-12-26",
+    "reviewer": "Codex (AI)",
+    "result": "pass",
+    "verifiedTranslations": 13,
+    "evidence": "post/cross-site-scripting-xss-csrf-security/published-check-2026-12-26.json",
+    "method": "Sealed a fresh isolated Hugo build and compared each published article body, links, code, title/description metadata, canonical URL, and hreflang alternates. All 13 routes returned HTTP 200 and matched."
   }
 }

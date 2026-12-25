@@ -3,19 +3,19 @@
   "reviews": {
     "post/history-of-unicode-encoding/index.en.md": {
       "source": "post/history-of-unicode-encoding/index.md",
-      "sourceHash": "189e520a5bc0d003cbb80cade44dc0625034260a85595fefdf370311a5196d4c",
-      "translationHash": "3668878100cae8a1a1b85afd63a9d47f70715120753acff39109867a9131e057",
-      "reviewedAt": "2026-12-15",
+      "sourceHash": "481db915aefb564d6ee77fe98c73c06805d78c1ea863775a8ef31a4b6888441a",
+      "translationHash": "5cec7e7b0321aee7c199b1065cb23357e7e70a59fdf98bfaf0e924506e4a503b",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the localized history and explanations against Japanese, especially ASCII capacity, legacy encodings, the Shift_JIS-to-Windows-1252 mojibake example, Unicode code space, UTF-8 synchronization, UTF-16 surrogate pairs and ZWJ emoji. Checked that both Mermaid examples preserve the same flow. Supplemental fact verification on 2026-12-19 confirmed the U+0000–U+10FFFF code-space count and historical emoji counts against the Unicode Core Specification and UTS #51. Independently decoded the displayed Shift_JIS byte sequence as こんにちは and checked its different Windows-1252 vs ISO-8859-1 interpretations."
+          "note": "Compared the localized history and explanations against Japanese, especially ASCII capacity, legacy encodings, the Shift_JIS-to-Windows-1252 mojibake example, Unicode code space, UTF-8 synchronization, UTF-16 surrogate pairs and ZWJ emoji. Checked that both Mermaid examples preserve the same flow. Supplemental fact verification on 2026-12-19 confirmed the U+0000–U+10FFFF code-space count and historical emoji counts against the Unicode Core Specification and UTS #51. Independently decoded the displayed Shift_JIS byte sequence as こんにちは and checked its different Windows-1252 vs ISO-8859-1 interpretations. On 2026-12-24, corrected this edition to distinguish the 7-bit ASCII standard (0–127) from separate 8-bit encodings that retained the ASCII range and assigned characters to 128–255; the same clarification was applied across all 13 translations. Added Unicode Technical Report #17 as a primary reference for encoding-form distinctions."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked locale terms for code point vs encoded character count, code unit vs code point, grapheme cluster, decoder, mojibake, self-synchronization and ZWJ against the technical context."
+          "note": "Checked locale terms for code point vs encoded character count, code unit vs code point, grapheme cluster, decoder, mojibake, self-synchronization and ZWJ against the technical context. On 2026-12-24, corrected this edition to distinguish the 7-bit ASCII standard (0–127) from separate 8-bit encodings that retained the ASCII range and assigned characters to 128–255; the same clarification was applied across all 13 translations. Added Unicode Technical Report #17 as a primary reference for encoding-form distinctions."
         },
         "mathematics": {
           "status": "not_applicable",
@@ -23,36 +23,36 @@
         },
         "code": {
           "status": "not_applicable",
-          "note": "There are no executable code samples. The two Mermaid diagrams were structurally compared across editions under meaning review."
+          "note": "There are no executable code samples. The two Mermaid diagrams were structurally compared across editions under meaning review. On 2026-12-26, found and corrected a shared Mermaid parse defect: an edge label began with + and was interpreted as an unsupported Markdown list. Replaced it with a localized ZWJ description; all 14 editions then rendered with zero diagram errors or duplicate IDs. On 2026-12-26, browser verification also found duplicate Mermaid SVG IDs because both diagrams reused node IDs A/B/C. Prefixed the second diagram node IDs with E_; the subsequent 14-edition browser render passed with zero diagram errors or duplicate IDs. On 2026-12-26, browser verification found and corrected a shared Mermaid Markdown-list parse defect from an edge label beginning with +, then fixed duplicate SVG IDs by prefixing the second diagram nodes with E_. The final browser render passed for all 14 editions with zero diagram errors or duplicate IDs."
         },
         "links": {
           "status": "checked",
-          "note": "All eight reference links match Japanese in every edition and were opened: Unicode FAQ, Rob Pike UTF-8 history, UTS #51, UAX #29, RFC 3629 and MDN String.length (two in-text references are repeated in the bibliography). Reopened the official Unicode Core Specification and UTS #51 to verify code-space and emoji-history figures; reference destinations remain valid."
+          "note": "All eight reference links match Japanese in every edition and were opened: Unicode FAQ, Rob Pike UTF-8 history, UTS #51, UAX #29, RFC 3629 and MDN String.length (two in-text references are repeated in the bibliography). Reopened the official Unicode Core Specification and UTS #51 to verify code-space and emoji-history figures; reference destinations remain valid. Added and checked the Unicode Technical Report #17 encoding-model reference in all editions."
         }
       },
-      "summary": "Completed a full-scope AI comparison of the en edition against Japanese. Technical concepts, examples and historical facts align with the references; no verified locale-specific defect was found.",
+      "summary": "Completed a full-scope AI comparison of the en edition against Japanese. Technical concepts, examples and historical facts align with the references; a shared Mermaid rendering defect was found and corrected. Supplemental full-edition verification on 2026-12-24: clarified that ASCII remains a 7-bit encoding and that byte values 128–255 belong to separate 8-bit encodings; added the official Unicode encoding-model reference across all editions. On 2026-12-26, found and corrected a shared Mermaid parse defect: an edge label began with + and was interpreted as an unsupported Markdown list. Replaced it with a localized ZWJ description; all 14 editions then rendered with zero diagram errors or duplicate IDs. On 2026-12-26, browser verification also found duplicate Mermaid SVG IDs because both diagrams reused node IDs A/B/C. Prefixed the second diagram node IDs with E_; the subsequent 14-edition browser render passed with zero diagram errors or duplicate IDs. On 2026-12-26, browser verification found and corrected a shared Mermaid Markdown-list parse defect from an edge label beginning with +, then fixed duplicate SVG IDs by prefixing the second diagram nodes with E_. The final browser render passed for all 14 editions with zero diagram errors or duplicate IDs.",
       "limitations": [
         "Reviewer was Codex (AI); no native-speaking editor has signed off.",
         "Historical claims and technical definitions were checked against the cited references, but this is not a formal standards conformance audit.",
         "Rendered HTML was structurally checked, but no browser visual, assistive-technology or deployed-page review was completed.",
-        "The reviewed article and evidence are committed and pushed on branch codex/review-all-translations; the article has not been published, and deployed-page checks remain pending."
+        "The current review edits have not been committed or published. Full-site rendering, accessibility review, and live-page verification remain pending."
       ]
     },
     "post/history-of-unicode-encoding/index.zh-cn.md": {
       "source": "post/history-of-unicode-encoding/index.md",
-      "sourceHash": "189e520a5bc0d003cbb80cade44dc0625034260a85595fefdf370311a5196d4c",
-      "translationHash": "ae00e97d7df06d8315e5f32c76f5a40abc321ea770d4bdaaea527764273cd1e3",
-      "reviewedAt": "2026-12-15",
+      "sourceHash": "481db915aefb564d6ee77fe98c73c06805d78c1ea863775a8ef31a4b6888441a",
+      "translationHash": "49ebf5a283559af20062e2a383eafadb591cba9a788703146701c579782787de",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the localized history and explanations against Japanese, especially ASCII capacity, legacy encodings, the Shift_JIS-to-Windows-1252 mojibake example, Unicode code space, UTF-8 synchronization, UTF-16 surrogate pairs and ZWJ emoji. Checked that both Mermaid examples preserve the same flow. Supplemental fact verification on 2026-12-19 confirmed the U+0000–U+10FFFF code-space count and historical emoji counts against the Unicode Core Specification and UTS #51. Independently decoded the displayed Shift_JIS byte sequence as こんにちは and checked its different Windows-1252 vs ISO-8859-1 interpretations."
+          "note": "Compared the localized history and explanations against Japanese, especially ASCII capacity, legacy encodings, the Shift_JIS-to-Windows-1252 mojibake example, Unicode code space, UTF-8 synchronization, UTF-16 surrogate pairs and ZWJ emoji. Checked that both Mermaid examples preserve the same flow. Supplemental fact verification on 2026-12-19 confirmed the U+0000–U+10FFFF code-space count and historical emoji counts against the Unicode Core Specification and UTS #51. Independently decoded the displayed Shift_JIS byte sequence as こんにちは and checked its different Windows-1252 vs ISO-8859-1 interpretations. On 2026-12-24, corrected this edition to distinguish the 7-bit ASCII standard (0–127) from separate 8-bit encodings that retained the ASCII range and assigned characters to 128–255; the same clarification was applied across all 13 translations. Added Unicode Technical Report #17 as a primary reference for encoding-form distinctions."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked locale terms for code point vs encoded character count, code unit vs code point, grapheme cluster, decoder, mojibake, self-synchronization and ZWJ against the technical context."
+          "note": "Checked locale terms for code point vs encoded character count, code unit vs code point, grapheme cluster, decoder, mojibake, self-synchronization and ZWJ against the technical context. On 2026-12-24, corrected this edition to distinguish the 7-bit ASCII standard (0–127) from separate 8-bit encodings that retained the ASCII range and assigned characters to 128–255; the same clarification was applied across all 13 translations. Added Unicode Technical Report #17 as a primary reference for encoding-form distinctions."
         },
         "mathematics": {
           "status": "not_applicable",
@@ -60,36 +60,36 @@
         },
         "code": {
           "status": "not_applicable",
-          "note": "There are no executable code samples. The two Mermaid diagrams were structurally compared across editions under meaning review."
+          "note": "There are no executable code samples. The two Mermaid diagrams were structurally compared across editions under meaning review. On 2026-12-26, found and corrected a shared Mermaid parse defect: an edge label began with + and was interpreted as an unsupported Markdown list. Replaced it with a localized ZWJ description; all 14 editions then rendered with zero diagram errors or duplicate IDs. On 2026-12-26, browser verification also found duplicate Mermaid SVG IDs because both diagrams reused node IDs A/B/C. Prefixed the second diagram node IDs with E_; the subsequent 14-edition browser render passed with zero diagram errors or duplicate IDs. On 2026-12-26, browser verification found and corrected a shared Mermaid Markdown-list parse defect from an edge label beginning with +, then fixed duplicate SVG IDs by prefixing the second diagram nodes with E_. The final browser render passed for all 14 editions with zero diagram errors or duplicate IDs."
         },
         "links": {
           "status": "checked",
-          "note": "All eight reference links match Japanese in every edition and were opened: Unicode FAQ, Rob Pike UTF-8 history, UTS #51, UAX #29, RFC 3629 and MDN String.length (two in-text references are repeated in the bibliography). Reopened the official Unicode Core Specification and UTS #51 to verify code-space and emoji-history figures; reference destinations remain valid."
+          "note": "All eight reference links match Japanese in every edition and were opened: Unicode FAQ, Rob Pike UTF-8 history, UTS #51, UAX #29, RFC 3629 and MDN String.length (two in-text references are repeated in the bibliography). Reopened the official Unicode Core Specification and UTS #51 to verify code-space and emoji-history figures; reference destinations remain valid. Added and checked the Unicode Technical Report #17 encoding-model reference in all editions."
         }
       },
-      "summary": "Completed a full-scope AI comparison of the zh-cn edition against Japanese. Technical concepts, examples and historical facts align with the references; no verified locale-specific defect was found.",
+      "summary": "Completed a full-scope AI comparison of the zh-cn edition against Japanese. Technical concepts, examples and historical facts align with the references; a shared Mermaid rendering defect was found and corrected. Supplemental full-edition verification on 2026-12-24: clarified that ASCII remains a 7-bit encoding and that byte values 128–255 belong to separate 8-bit encodings; added the official Unicode encoding-model reference across all editions. On 2026-12-26, found and corrected a shared Mermaid parse defect: an edge label began with + and was interpreted as an unsupported Markdown list. Replaced it with a localized ZWJ description; all 14 editions then rendered with zero diagram errors or duplicate IDs. On 2026-12-26, browser verification also found duplicate Mermaid SVG IDs because both diagrams reused node IDs A/B/C. Prefixed the second diagram node IDs with E_; the subsequent 14-edition browser render passed with zero diagram errors or duplicate IDs. On 2026-12-26, browser verification found and corrected a shared Mermaid Markdown-list parse defect from an edge label beginning with +, then fixed duplicate SVG IDs by prefixing the second diagram nodes with E_. The final browser render passed for all 14 editions with zero diagram errors or duplicate IDs.",
       "limitations": [
         "Reviewer was Codex (AI); no native-speaking editor has signed off.",
         "Historical claims and technical definitions were checked against the cited references, but this is not a formal standards conformance audit.",
         "Rendered HTML was structurally checked, but no browser visual, assistive-technology or deployed-page review was completed.",
-        "The reviewed article and evidence are committed and pushed on branch codex/review-all-translations; the article has not been published, and deployed-page checks remain pending."
+        "The current review edits have not been committed or published. Full-site rendering, accessibility review, and live-page verification remain pending."
       ]
     },
     "post/history-of-unicode-encoding/index.es.md": {
       "source": "post/history-of-unicode-encoding/index.md",
-      "sourceHash": "189e520a5bc0d003cbb80cade44dc0625034260a85595fefdf370311a5196d4c",
-      "translationHash": "da3f91791445137bc6017ac527dad09bd63ca8377cc496f887fdd14d983dada8",
-      "reviewedAt": "2026-12-15",
+      "sourceHash": "481db915aefb564d6ee77fe98c73c06805d78c1ea863775a8ef31a4b6888441a",
+      "translationHash": "c0ae293f79765ea320c2cb1b518bceb93a5ec209eb355d5933261921409a49f5",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the localized history and explanations against Japanese, especially ASCII capacity, legacy encodings, the Shift_JIS-to-Windows-1252 mojibake example, Unicode code space, UTF-8 synchronization, UTF-16 surrogate pairs and ZWJ emoji. Checked that both Mermaid examples preserve the same flow. Supplemental fact verification on 2026-12-19 confirmed the U+0000–U+10FFFF code-space count and historical emoji counts against the Unicode Core Specification and UTS #51. Independently decoded the displayed Shift_JIS byte sequence as こんにちは and checked its different Windows-1252 vs ISO-8859-1 interpretations."
+          "note": "Compared the localized history and explanations against Japanese, especially ASCII capacity, legacy encodings, the Shift_JIS-to-Windows-1252 mojibake example, Unicode code space, UTF-8 synchronization, UTF-16 surrogate pairs and ZWJ emoji. Checked that both Mermaid examples preserve the same flow. Supplemental fact verification on 2026-12-19 confirmed the U+0000–U+10FFFF code-space count and historical emoji counts against the Unicode Core Specification and UTS #51. Independently decoded the displayed Shift_JIS byte sequence as こんにちは and checked its different Windows-1252 vs ISO-8859-1 interpretations. On 2026-12-24, corrected this edition to distinguish the 7-bit ASCII standard (0–127) from separate 8-bit encodings that retained the ASCII range and assigned characters to 128–255; the same clarification was applied across all 13 translations. Added Unicode Technical Report #17 as a primary reference for encoding-form distinctions."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked locale terms for code point vs encoded character count, code unit vs code point, grapheme cluster, decoder, mojibake, self-synchronization and ZWJ against the technical context."
+          "note": "Checked locale terms for code point vs encoded character count, code unit vs code point, grapheme cluster, decoder, mojibake, self-synchronization and ZWJ against the technical context. On 2026-12-24, corrected this edition to distinguish the 7-bit ASCII standard (0–127) from separate 8-bit encodings that retained the ASCII range and assigned characters to 128–255; the same clarification was applied across all 13 translations. Added Unicode Technical Report #17 as a primary reference for encoding-form distinctions."
         },
         "mathematics": {
           "status": "not_applicable",
@@ -97,36 +97,36 @@
         },
         "code": {
           "status": "not_applicable",
-          "note": "There are no executable code samples. The two Mermaid diagrams were structurally compared across editions under meaning review."
+          "note": "There are no executable code samples. The two Mermaid diagrams were structurally compared across editions under meaning review. On 2026-12-26, found and corrected a shared Mermaid parse defect: an edge label began with + and was interpreted as an unsupported Markdown list. Replaced it with a localized ZWJ description; all 14 editions then rendered with zero diagram errors or duplicate IDs. On 2026-12-26, browser verification also found duplicate Mermaid SVG IDs because both diagrams reused node IDs A/B/C. Prefixed the second diagram node IDs with E_; the subsequent 14-edition browser render passed with zero diagram errors or duplicate IDs. On 2026-12-26, browser verification found and corrected a shared Mermaid Markdown-list parse defect from an edge label beginning with +, then fixed duplicate SVG IDs by prefixing the second diagram nodes with E_. The final browser render passed for all 14 editions with zero diagram errors or duplicate IDs."
         },
         "links": {
           "status": "checked",
-          "note": "All eight reference links match Japanese in every edition and were opened: Unicode FAQ, Rob Pike UTF-8 history, UTS #51, UAX #29, RFC 3629 and MDN String.length (two in-text references are repeated in the bibliography). Reopened the official Unicode Core Specification and UTS #51 to verify code-space and emoji-history figures; reference destinations remain valid."
+          "note": "All eight reference links match Japanese in every edition and were opened: Unicode FAQ, Rob Pike UTF-8 history, UTS #51, UAX #29, RFC 3629 and MDN String.length (two in-text references are repeated in the bibliography). Reopened the official Unicode Core Specification and UTS #51 to verify code-space and emoji-history figures; reference destinations remain valid. Added and checked the Unicode Technical Report #17 encoding-model reference in all editions."
         }
       },
-      "summary": "Completed a full-scope AI comparison of the es edition against Japanese. Technical concepts, examples and historical facts align with the references; no verified locale-specific defect was found.",
+      "summary": "Completed a full-scope AI comparison of the es edition against Japanese. Technical concepts, examples and historical facts align with the references; a shared Mermaid rendering defect was found and corrected. Supplemental full-edition verification on 2026-12-24: clarified that ASCII remains a 7-bit encoding and that byte values 128–255 belong to separate 8-bit encodings; added the official Unicode encoding-model reference across all editions. On 2026-12-26, found and corrected a shared Mermaid parse defect: an edge label began with + and was interpreted as an unsupported Markdown list. Replaced it with a localized ZWJ description; all 14 editions then rendered with zero diagram errors or duplicate IDs. On 2026-12-26, browser verification also found duplicate Mermaid SVG IDs because both diagrams reused node IDs A/B/C. Prefixed the second diagram node IDs with E_; the subsequent 14-edition browser render passed with zero diagram errors or duplicate IDs. On 2026-12-26, browser verification found and corrected a shared Mermaid Markdown-list parse defect from an edge label beginning with +, then fixed duplicate SVG IDs by prefixing the second diagram nodes with E_. The final browser render passed for all 14 editions with zero diagram errors or duplicate IDs.",
       "limitations": [
         "Reviewer was Codex (AI); no native-speaking editor has signed off.",
         "Historical claims and technical definitions were checked against the cited references, but this is not a formal standards conformance audit.",
         "Rendered HTML was structurally checked, but no browser visual, assistive-technology or deployed-page review was completed.",
-        "The reviewed article and evidence are committed and pushed on branch codex/review-all-translations; the article has not been published, and deployed-page checks remain pending."
+        "The current review edits have not been committed or published. Full-site rendering, accessibility review, and live-page verification remain pending."
       ]
     },
     "post/history-of-unicode-encoding/index.ko.md": {
       "source": "post/history-of-unicode-encoding/index.md",
-      "sourceHash": "189e520a5bc0d003cbb80cade44dc0625034260a85595fefdf370311a5196d4c",
-      "translationHash": "45fb5c6b993004381c884b8622fd8c7a67fe9931ccf0f6114e531423f1bef4ab",
-      "reviewedAt": "2026-12-15",
+      "sourceHash": "481db915aefb564d6ee77fe98c73c06805d78c1ea863775a8ef31a4b6888441a",
+      "translationHash": "c76f8969b2a65f02c42fca3888acf59b4c2adecc7cd88cd65a39195f5cba5902",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the localized history and explanations against Japanese, especially ASCII capacity, legacy encodings, the Shift_JIS-to-Windows-1252 mojibake example, Unicode code space, UTF-8 synchronization, UTF-16 surrogate pairs and ZWJ emoji. Checked that both Mermaid examples preserve the same flow. Supplemental fact verification on 2026-12-19 confirmed the U+0000–U+10FFFF code-space count and historical emoji counts against the Unicode Core Specification and UTS #51. Independently decoded the displayed Shift_JIS byte sequence as こんにちは and checked its different Windows-1252 vs ISO-8859-1 interpretations."
+          "note": "Compared the localized history and explanations against Japanese, especially ASCII capacity, legacy encodings, the Shift_JIS-to-Windows-1252 mojibake example, Unicode code space, UTF-8 synchronization, UTF-16 surrogate pairs and ZWJ emoji. Checked that both Mermaid examples preserve the same flow. Supplemental fact verification on 2026-12-19 confirmed the U+0000–U+10FFFF code-space count and historical emoji counts against the Unicode Core Specification and UTS #51. Independently decoded the displayed Shift_JIS byte sequence as こんにちは and checked its different Windows-1252 vs ISO-8859-1 interpretations. On 2026-12-24, corrected this edition to distinguish the 7-bit ASCII standard (0–127) from separate 8-bit encodings that retained the ASCII range and assigned characters to 128–255; the same clarification was applied across all 13 translations. Added Unicode Technical Report #17 as a primary reference for encoding-form distinctions."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked locale terms for code point vs encoded character count, code unit vs code point, grapheme cluster, decoder, mojibake, self-synchronization and ZWJ against the technical context."
+          "note": "Checked locale terms for code point vs encoded character count, code unit vs code point, grapheme cluster, decoder, mojibake, self-synchronization and ZWJ against the technical context. On 2026-12-24, corrected this edition to distinguish the 7-bit ASCII standard (0–127) from separate 8-bit encodings that retained the ASCII range and assigned characters to 128–255; the same clarification was applied across all 13 translations. Added Unicode Technical Report #17 as a primary reference for encoding-form distinctions."
         },
         "mathematics": {
           "status": "not_applicable",
@@ -134,36 +134,36 @@
         },
         "code": {
           "status": "not_applicable",
-          "note": "There are no executable code samples. The two Mermaid diagrams were structurally compared across editions under meaning review."
+          "note": "There are no executable code samples. The two Mermaid diagrams were structurally compared across editions under meaning review. On 2026-12-26, found and corrected a shared Mermaid parse defect: an edge label began with + and was interpreted as an unsupported Markdown list. Replaced it with a localized ZWJ description; all 14 editions then rendered with zero diagram errors or duplicate IDs. On 2026-12-26, browser verification also found duplicate Mermaid SVG IDs because both diagrams reused node IDs A/B/C. Prefixed the second diagram node IDs with E_; the subsequent 14-edition browser render passed with zero diagram errors or duplicate IDs. On 2026-12-26, browser verification found and corrected a shared Mermaid Markdown-list parse defect from an edge label beginning with +, then fixed duplicate SVG IDs by prefixing the second diagram nodes with E_. The final browser render passed for all 14 editions with zero diagram errors or duplicate IDs."
         },
         "links": {
           "status": "checked",
-          "note": "All eight reference links match Japanese in every edition and were opened: Unicode FAQ, Rob Pike UTF-8 history, UTS #51, UAX #29, RFC 3629 and MDN String.length (two in-text references are repeated in the bibliography). Reopened the official Unicode Core Specification and UTS #51 to verify code-space and emoji-history figures; reference destinations remain valid."
+          "note": "All eight reference links match Japanese in every edition and were opened: Unicode FAQ, Rob Pike UTF-8 history, UTS #51, UAX #29, RFC 3629 and MDN String.length (two in-text references are repeated in the bibliography). Reopened the official Unicode Core Specification and UTS #51 to verify code-space and emoji-history figures; reference destinations remain valid. Added and checked the Unicode Technical Report #17 encoding-model reference in all editions."
         }
       },
-      "summary": "Completed a full-scope AI comparison of the ko edition against Japanese. Technical concepts, examples and historical facts align with the references; no verified locale-specific defect was found.",
+      "summary": "Completed a full-scope AI comparison of the ko edition against Japanese. Technical concepts, examples and historical facts align with the references; a shared Mermaid rendering defect was found and corrected. Supplemental full-edition verification on 2026-12-24: clarified that ASCII remains a 7-bit encoding and that byte values 128–255 belong to separate 8-bit encodings; added the official Unicode encoding-model reference across all editions. On 2026-12-26, found and corrected a shared Mermaid parse defect: an edge label began with + and was interpreted as an unsupported Markdown list. Replaced it with a localized ZWJ description; all 14 editions then rendered with zero diagram errors or duplicate IDs. On 2026-12-26, browser verification also found duplicate Mermaid SVG IDs because both diagrams reused node IDs A/B/C. Prefixed the second diagram node IDs with E_; the subsequent 14-edition browser render passed with zero diagram errors or duplicate IDs. On 2026-12-26, browser verification found and corrected a shared Mermaid Markdown-list parse defect from an edge label beginning with +, then fixed duplicate SVG IDs by prefixing the second diagram nodes with E_. The final browser render passed for all 14 editions with zero diagram errors or duplicate IDs.",
       "limitations": [
         "Reviewer was Codex (AI); no native-speaking editor has signed off.",
         "Historical claims and technical definitions were checked against the cited references, but this is not a formal standards conformance audit.",
         "Rendered HTML was structurally checked, but no browser visual, assistive-technology or deployed-page review was completed.",
-        "The reviewed article and evidence are committed and pushed on branch codex/review-all-translations; the article has not been published, and deployed-page checks remain pending."
+        "The current review edits have not been committed or published. Full-site rendering, accessibility review, and live-page verification remain pending."
       ]
     },
     "post/history-of-unicode-encoding/index.pt.md": {
       "source": "post/history-of-unicode-encoding/index.md",
-      "sourceHash": "189e520a5bc0d003cbb80cade44dc0625034260a85595fefdf370311a5196d4c",
-      "translationHash": "368dbfba1919a69b56fd8a401c166f96a7f9f072d94f276252a18017b2378f9c",
-      "reviewedAt": "2026-12-15",
+      "sourceHash": "481db915aefb564d6ee77fe98c73c06805d78c1ea863775a8ef31a4b6888441a",
+      "translationHash": "a7326f94b4c057c1b3f8781f8f640daa6a61fcc8e078cf0b4cdd9ffd49b77ea7",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the localized history and explanations against Japanese, especially ASCII capacity, legacy encodings, the Shift_JIS-to-Windows-1252 mojibake example, Unicode code space, UTF-8 synchronization, UTF-16 surrogate pairs and ZWJ emoji. Checked that both Mermaid examples preserve the same flow. Supplemental fact verification on 2026-12-19 confirmed the U+0000–U+10FFFF code-space count and historical emoji counts against the Unicode Core Specification and UTS #51. Independently decoded the displayed Shift_JIS byte sequence as こんにちは and checked its different Windows-1252 vs ISO-8859-1 interpretations."
+          "note": "Compared the localized history and explanations against Japanese, especially ASCII capacity, legacy encodings, the Shift_JIS-to-Windows-1252 mojibake example, Unicode code space, UTF-8 synchronization, UTF-16 surrogate pairs and ZWJ emoji. Checked that both Mermaid examples preserve the same flow. Supplemental fact verification on 2026-12-19 confirmed the U+0000–U+10FFFF code-space count and historical emoji counts against the Unicode Core Specification and UTS #51. Independently decoded the displayed Shift_JIS byte sequence as こんにちは and checked its different Windows-1252 vs ISO-8859-1 interpretations. On 2026-12-24, corrected this edition to distinguish the 7-bit ASCII standard (0–127) from separate 8-bit encodings that retained the ASCII range and assigned characters to 128–255; the same clarification was applied across all 13 translations. Added Unicode Technical Report #17 as a primary reference for encoding-form distinctions."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked locale terms for code point vs encoded character count, code unit vs code point, grapheme cluster, decoder, mojibake, self-synchronization and ZWJ against the technical context."
+          "note": "Checked locale terms for code point vs encoded character count, code unit vs code point, grapheme cluster, decoder, mojibake, self-synchronization and ZWJ against the technical context. On 2026-12-24, corrected this edition to distinguish the 7-bit ASCII standard (0–127) from separate 8-bit encodings that retained the ASCII range and assigned characters to 128–255; the same clarification was applied across all 13 translations. Added Unicode Technical Report #17 as a primary reference for encoding-form distinctions."
         },
         "mathematics": {
           "status": "not_applicable",
@@ -171,36 +171,36 @@
         },
         "code": {
           "status": "not_applicable",
-          "note": "There are no executable code samples. The two Mermaid diagrams were structurally compared across editions under meaning review."
+          "note": "There are no executable code samples. The two Mermaid diagrams were structurally compared across editions under meaning review. On 2026-12-26, found and corrected a shared Mermaid parse defect: an edge label began with + and was interpreted as an unsupported Markdown list. Replaced it with a localized ZWJ description; all 14 editions then rendered with zero diagram errors or duplicate IDs. On 2026-12-26, browser verification also found duplicate Mermaid SVG IDs because both diagrams reused node IDs A/B/C. Prefixed the second diagram node IDs with E_; the subsequent 14-edition browser render passed with zero diagram errors or duplicate IDs. On 2026-12-26, browser verification found and corrected a shared Mermaid Markdown-list parse defect from an edge label beginning with +, then fixed duplicate SVG IDs by prefixing the second diagram nodes with E_. The final browser render passed for all 14 editions with zero diagram errors or duplicate IDs."
         },
         "links": {
           "status": "checked",
-          "note": "All eight reference links match Japanese in every edition and were opened: Unicode FAQ, Rob Pike UTF-8 history, UTS #51, UAX #29, RFC 3629 and MDN String.length (two in-text references are repeated in the bibliography). Reopened the official Unicode Core Specification and UTS #51 to verify code-space and emoji-history figures; reference destinations remain valid."
+          "note": "All eight reference links match Japanese in every edition and were opened: Unicode FAQ, Rob Pike UTF-8 history, UTS #51, UAX #29, RFC 3629 and MDN String.length (two in-text references are repeated in the bibliography). Reopened the official Unicode Core Specification and UTS #51 to verify code-space and emoji-history figures; reference destinations remain valid. Added and checked the Unicode Technical Report #17 encoding-model reference in all editions."
         }
       },
-      "summary": "Completed a full-scope AI comparison of the pt edition against Japanese. Technical concepts, examples and historical facts align with the references; no verified locale-specific defect was found.",
+      "summary": "Completed a full-scope AI comparison of the pt edition against Japanese. Technical concepts, examples and historical facts align with the references; a shared Mermaid rendering defect was found and corrected. Supplemental full-edition verification on 2026-12-24: clarified that ASCII remains a 7-bit encoding and that byte values 128–255 belong to separate 8-bit encodings; added the official Unicode encoding-model reference across all editions. On 2026-12-26, found and corrected a shared Mermaid parse defect: an edge label began with + and was interpreted as an unsupported Markdown list. Replaced it with a localized ZWJ description; all 14 editions then rendered with zero diagram errors or duplicate IDs. On 2026-12-26, browser verification also found duplicate Mermaid SVG IDs because both diagrams reused node IDs A/B/C. Prefixed the second diagram node IDs with E_; the subsequent 14-edition browser render passed with zero diagram errors or duplicate IDs. On 2026-12-26, browser verification found and corrected a shared Mermaid Markdown-list parse defect from an edge label beginning with +, then fixed duplicate SVG IDs by prefixing the second diagram nodes with E_. The final browser render passed for all 14 editions with zero diagram errors or duplicate IDs.",
       "limitations": [
         "Reviewer was Codex (AI); no native-speaking editor has signed off.",
         "Historical claims and technical definitions were checked against the cited references, but this is not a formal standards conformance audit.",
         "Rendered HTML was structurally checked, but no browser visual, assistive-technology or deployed-page review was completed.",
-        "The reviewed article and evidence are committed and pushed on branch codex/review-all-translations; the article has not been published, and deployed-page checks remain pending."
+        "The current review edits have not been committed or published. Full-site rendering, accessibility review, and live-page verification remain pending."
       ]
     },
     "post/history-of-unicode-encoding/index.th.md": {
       "source": "post/history-of-unicode-encoding/index.md",
-      "sourceHash": "189e520a5bc0d003cbb80cade44dc0625034260a85595fefdf370311a5196d4c",
-      "translationHash": "6abcbd0fcd8b9bb85aee52ae423f6b27d496de6d30c0efed008de5f98a7e1fcb",
-      "reviewedAt": "2026-12-16",
+      "sourceHash": "481db915aefb564d6ee77fe98c73c06805d78c1ea863775a8ef31a4b6888441a",
+      "translationHash": "2bc5a7e2cfe9773e677b680d0f179b24362e83c469a1b1189db9eea1bfebbaa0",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the localized history and explanations against Japanese, especially ASCII capacity, legacy encodings, the Shift_JIS-to-Windows-1252 mojibake example, Unicode code space, UTF-8 synchronization, UTF-16 surrogate pairs and ZWJ emoji. Checked that both Mermaid examples preserve the same flow. Supplemental fact verification on 2026-12-19 confirmed the U+0000–U+10FFFF code-space count and historical emoji counts against the Unicode Core Specification and UTS #51. Independently decoded the displayed Shift_JIS byte sequence as こんにちは and checked its different Windows-1252 vs ISO-8859-1 interpretations."
+          "note": "Compared the localized history and explanations against Japanese, especially ASCII capacity, legacy encodings, the Shift_JIS-to-Windows-1252 mojibake example, Unicode code space, UTF-8 synchronization, UTF-16 surrogate pairs and ZWJ emoji. Checked that both Mermaid examples preserve the same flow. Supplemental fact verification on 2026-12-19 confirmed the U+0000–U+10FFFF code-space count and historical emoji counts against the Unicode Core Specification and UTS #51. Independently decoded the displayed Shift_JIS byte sequence as こんにちは and checked its different Windows-1252 vs ISO-8859-1 interpretations. On 2026-12-24, corrected this edition to distinguish the 7-bit ASCII standard (0–127) from separate 8-bit encodings that retained the ASCII range and assigned characters to 128–255; the same clarification was applied across all 13 translations. Added Unicode Technical Report #17 as a primary reference for encoding-form distinctions."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked locale terms for code point vs encoded character count, code unit vs code point, grapheme cluster, decoder, mojibake, self-synchronization and ZWJ against the technical context."
+          "note": "Checked locale terms for code point vs encoded character count, code unit vs code point, grapheme cluster, decoder, mojibake, self-synchronization and ZWJ against the technical context. On 2026-12-24, corrected this edition to distinguish the 7-bit ASCII standard (0–127) from separate 8-bit encodings that retained the ASCII range and assigned characters to 128–255; the same clarification was applied across all 13 translations. Added Unicode Technical Report #17 as a primary reference for encoding-form distinctions."
         },
         "mathematics": {
           "status": "not_applicable",
@@ -208,36 +208,36 @@
         },
         "code": {
           "status": "not_applicable",
-          "note": "There are no executable code samples. The two Mermaid diagrams were structurally compared across editions under meaning review."
+          "note": "There are no executable code samples. The two Mermaid diagrams were structurally compared across editions under meaning review. On 2026-12-26, found and corrected a shared Mermaid parse defect: an edge label began with + and was interpreted as an unsupported Markdown list. Replaced it with a localized ZWJ description; all 14 editions then rendered with zero diagram errors or duplicate IDs. On 2026-12-26, browser verification also found duplicate Mermaid SVG IDs because both diagrams reused node IDs A/B/C. Prefixed the second diagram node IDs with E_; the subsequent 14-edition browser render passed with zero diagram errors or duplicate IDs. On 2026-12-26, browser verification found and corrected a shared Mermaid Markdown-list parse defect from an edge label beginning with +, then fixed duplicate SVG IDs by prefixing the second diagram nodes with E_. The final browser render passed for all 14 editions with zero diagram errors or duplicate IDs."
         },
         "links": {
           "status": "checked",
-          "note": "All eight reference links match Japanese in every edition and were opened: Unicode FAQ, Rob Pike UTF-8 history, UTS #51, UAX #29, RFC 3629 and MDN String.length (two in-text references are repeated in the bibliography). Reopened the official Unicode Core Specification and UTS #51 to verify code-space and emoji-history figures; reference destinations remain valid."
+          "note": "All eight reference links match Japanese in every edition and were opened: Unicode FAQ, Rob Pike UTF-8 history, UTS #51, UAX #29, RFC 3629 and MDN String.length (two in-text references are repeated in the bibliography). Reopened the official Unicode Core Specification and UTS #51 to verify code-space and emoji-history figures; reference destinations remain valid. Added and checked the Unicode Technical Report #17 encoding-model reference in all editions."
         }
       },
-      "summary": "Completed a full-scope AI comparison of the th edition against Japanese. Technical concepts, examples and historical facts align with the references; no verified locale-specific defect was found.",
+      "summary": "Completed a full-scope AI comparison of the th edition against Japanese. Technical concepts, examples and historical facts align with the references; a shared Mermaid rendering defect was found and corrected. Supplemental full-edition verification on 2026-12-24: clarified that ASCII remains a 7-bit encoding and that byte values 128–255 belong to separate 8-bit encodings; added the official Unicode encoding-model reference across all editions. On 2026-12-26, found and corrected a shared Mermaid parse defect: an edge label began with + and was interpreted as an unsupported Markdown list. Replaced it with a localized ZWJ description; all 14 editions then rendered with zero diagram errors or duplicate IDs. On 2026-12-26, browser verification also found duplicate Mermaid SVG IDs because both diagrams reused node IDs A/B/C. Prefixed the second diagram node IDs with E_; the subsequent 14-edition browser render passed with zero diagram errors or duplicate IDs. On 2026-12-26, browser verification found and corrected a shared Mermaid Markdown-list parse defect from an edge label beginning with +, then fixed duplicate SVG IDs by prefixing the second diagram nodes with E_. The final browser render passed for all 14 editions with zero diagram errors or duplicate IDs.",
       "limitations": [
         "Reviewer was Codex (AI); no native-speaking editor has signed off.",
         "Historical claims and technical definitions were checked against the cited references, but this is not a formal standards conformance audit.",
         "Rendered HTML was structurally checked, but no browser visual, assistive-technology or deployed-page review was completed.",
-        "The reviewed article and evidence are committed and pushed on branch codex/review-all-translations; the article has not been published, and deployed-page checks remain pending."
+        "The current review edits have not been committed or published. Full-site rendering, accessibility review, and live-page verification remain pending."
       ]
     },
     "post/history-of-unicode-encoding/index.zh-tw.md": {
       "source": "post/history-of-unicode-encoding/index.md",
-      "sourceHash": "189e520a5bc0d003cbb80cade44dc0625034260a85595fefdf370311a5196d4c",
-      "translationHash": "6e07f82f8d41153d9ab04bc3480138255498664f414f9f95918a27dec95284ca",
-      "reviewedAt": "2026-12-15",
+      "sourceHash": "481db915aefb564d6ee77fe98c73c06805d78c1ea863775a8ef31a4b6888441a",
+      "translationHash": "90d42d4b8204a0cd3b7defdbe7b057674773feeb32bf79a26a79a7379fb9a16d",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the localized history and explanations against Japanese, especially ASCII capacity, legacy encodings, the Shift_JIS-to-Windows-1252 mojibake example, Unicode code space, UTF-8 synchronization, UTF-16 surrogate pairs and ZWJ emoji. Checked that both Mermaid examples preserve the same flow. Supplemental fact verification on 2026-12-19 confirmed the U+0000–U+10FFFF code-space count and historical emoji counts against the Unicode Core Specification and UTS #51. Independently decoded the displayed Shift_JIS byte sequence as こんにちは and checked its different Windows-1252 vs ISO-8859-1 interpretations."
+          "note": "Compared the localized history and explanations against Japanese, especially ASCII capacity, legacy encodings, the Shift_JIS-to-Windows-1252 mojibake example, Unicode code space, UTF-8 synchronization, UTF-16 surrogate pairs and ZWJ emoji. Checked that both Mermaid examples preserve the same flow. Supplemental fact verification on 2026-12-19 confirmed the U+0000–U+10FFFF code-space count and historical emoji counts against the Unicode Core Specification and UTS #51. Independently decoded the displayed Shift_JIS byte sequence as こんにちは and checked its different Windows-1252 vs ISO-8859-1 interpretations. On 2026-12-24, corrected this edition to distinguish the 7-bit ASCII standard (0–127) from separate 8-bit encodings that retained the ASCII range and assigned characters to 128–255; the same clarification was applied across all 13 translations. Added Unicode Technical Report #17 as a primary reference for encoding-form distinctions."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked locale terms for code point vs encoded character count, code unit vs code point, grapheme cluster, decoder, mojibake, self-synchronization and ZWJ against the technical context."
+          "note": "Checked locale terms for code point vs encoded character count, code unit vs code point, grapheme cluster, decoder, mojibake, self-synchronization and ZWJ against the technical context. On 2026-12-24, corrected this edition to distinguish the 7-bit ASCII standard (0–127) from separate 8-bit encodings that retained the ASCII range and assigned characters to 128–255; the same clarification was applied across all 13 translations. Added Unicode Technical Report #17 as a primary reference for encoding-form distinctions."
         },
         "mathematics": {
           "status": "not_applicable",
@@ -245,36 +245,36 @@
         },
         "code": {
           "status": "not_applicable",
-          "note": "There are no executable code samples. The two Mermaid diagrams were structurally compared across editions under meaning review."
+          "note": "There are no executable code samples. The two Mermaid diagrams were structurally compared across editions under meaning review. On 2026-12-26, found and corrected a shared Mermaid parse defect: an edge label began with + and was interpreted as an unsupported Markdown list. Replaced it with a localized ZWJ description; all 14 editions then rendered with zero diagram errors or duplicate IDs. On 2026-12-26, browser verification also found duplicate Mermaid SVG IDs because both diagrams reused node IDs A/B/C. Prefixed the second diagram node IDs with E_; the subsequent 14-edition browser render passed with zero diagram errors or duplicate IDs. On 2026-12-26, browser verification found and corrected a shared Mermaid Markdown-list parse defect from an edge label beginning with +, then fixed duplicate SVG IDs by prefixing the second diagram nodes with E_. The final browser render passed for all 14 editions with zero diagram errors or duplicate IDs."
         },
         "links": {
           "status": "checked",
-          "note": "All eight reference links match Japanese in every edition and were opened: Unicode FAQ, Rob Pike UTF-8 history, UTS #51, UAX #29, RFC 3629 and MDN String.length (two in-text references are repeated in the bibliography). Reopened the official Unicode Core Specification and UTS #51 to verify code-space and emoji-history figures; reference destinations remain valid."
+          "note": "All eight reference links match Japanese in every edition and were opened: Unicode FAQ, Rob Pike UTF-8 history, UTS #51, UAX #29, RFC 3629 and MDN String.length (two in-text references are repeated in the bibliography). Reopened the official Unicode Core Specification and UTS #51 to verify code-space and emoji-history figures; reference destinations remain valid. Added and checked the Unicode Technical Report #17 encoding-model reference in all editions."
         }
       },
-      "summary": "Completed a full-scope AI comparison of the zh-tw edition against Japanese. Technical concepts, examples and historical facts align with the references; no verified locale-specific defect was found.",
+      "summary": "Completed a full-scope AI comparison of the zh-tw edition against Japanese. Technical concepts, examples and historical facts align with the references; a shared Mermaid rendering defect was found and corrected. Supplemental full-edition verification on 2026-12-24: clarified that ASCII remains a 7-bit encoding and that byte values 128–255 belong to separate 8-bit encodings; added the official Unicode encoding-model reference across all editions. On 2026-12-26, found and corrected a shared Mermaid parse defect: an edge label began with + and was interpreted as an unsupported Markdown list. Replaced it with a localized ZWJ description; all 14 editions then rendered with zero diagram errors or duplicate IDs. On 2026-12-26, browser verification also found duplicate Mermaid SVG IDs because both diagrams reused node IDs A/B/C. Prefixed the second diagram node IDs with E_; the subsequent 14-edition browser render passed with zero diagram errors or duplicate IDs. On 2026-12-26, browser verification found and corrected a shared Mermaid Markdown-list parse defect from an edge label beginning with +, then fixed duplicate SVG IDs by prefixing the second diagram nodes with E_. The final browser render passed for all 14 editions with zero diagram errors or duplicate IDs.",
       "limitations": [
         "Reviewer was Codex (AI); no native-speaking editor has signed off.",
         "Historical claims and technical definitions were checked against the cited references, but this is not a formal standards conformance audit.",
         "Rendered HTML was structurally checked, but no browser visual, assistive-technology or deployed-page review was completed.",
-        "The reviewed article and evidence are committed and pushed on branch codex/review-all-translations; the article has not been published, and deployed-page checks remain pending."
+        "The current review edits have not been committed or published. Full-site rendering, accessibility review, and live-page verification remain pending."
       ]
     },
     "post/history-of-unicode-encoding/index.hi.md": {
       "source": "post/history-of-unicode-encoding/index.md",
-      "sourceHash": "189e520a5bc0d003cbb80cade44dc0625034260a85595fefdf370311a5196d4c",
-      "translationHash": "8e193fb349c7b23ee245c47e5fc3f9c6ac63ad6d46eabe5838f02b2ce0035e92",
-      "reviewedAt": "2026-12-15",
+      "sourceHash": "481db915aefb564d6ee77fe98c73c06805d78c1ea863775a8ef31a4b6888441a",
+      "translationHash": "7489ad10cd91d023a22bddc2b4540959469dcf17b78583bfe165ded48cfa1360",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the localized history and explanations against Japanese, especially ASCII capacity, legacy encodings, the Shift_JIS-to-Windows-1252 mojibake example, Unicode code space, UTF-8 synchronization, UTF-16 surrogate pairs and ZWJ emoji. Checked that both Mermaid examples preserve the same flow. Supplemental fact verification on 2026-12-19 confirmed the U+0000–U+10FFFF code-space count and historical emoji counts against the Unicode Core Specification and UTS #51. Independently decoded the displayed Shift_JIS byte sequence as こんにちは and checked its different Windows-1252 vs ISO-8859-1 interpretations."
+          "note": "Compared the localized history and explanations against Japanese, especially ASCII capacity, legacy encodings, the Shift_JIS-to-Windows-1252 mojibake example, Unicode code space, UTF-8 synchronization, UTF-16 surrogate pairs and ZWJ emoji. Checked that both Mermaid examples preserve the same flow. Supplemental fact verification on 2026-12-19 confirmed the U+0000–U+10FFFF code-space count and historical emoji counts against the Unicode Core Specification and UTS #51. Independently decoded the displayed Shift_JIS byte sequence as こんにちは and checked its different Windows-1252 vs ISO-8859-1 interpretations. On 2026-12-24, corrected this edition to distinguish the 7-bit ASCII standard (0–127) from separate 8-bit encodings that retained the ASCII range and assigned characters to 128–255; the same clarification was applied across all 13 translations. Added Unicode Technical Report #17 as a primary reference for encoding-form distinctions."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked locale terms for code point vs encoded character count, code unit vs code point, grapheme cluster, decoder, mojibake, self-synchronization and ZWJ against the technical context."
+          "note": "Checked locale terms for code point vs encoded character count, code unit vs code point, grapheme cluster, decoder, mojibake, self-synchronization and ZWJ against the technical context. On 2026-12-24, corrected this edition to distinguish the 7-bit ASCII standard (0–127) from separate 8-bit encodings that retained the ASCII range and assigned characters to 128–255; the same clarification was applied across all 13 translations. Added Unicode Technical Report #17 as a primary reference for encoding-form distinctions."
         },
         "mathematics": {
           "status": "not_applicable",
@@ -282,36 +282,36 @@
         },
         "code": {
           "status": "not_applicable",
-          "note": "There are no executable code samples. The two Mermaid diagrams were structurally compared across editions under meaning review."
+          "note": "There are no executable code samples. The two Mermaid diagrams were structurally compared across editions under meaning review. On 2026-12-26, found and corrected a shared Mermaid parse defect: an edge label began with + and was interpreted as an unsupported Markdown list. Replaced it with a localized ZWJ description; all 14 editions then rendered with zero diagram errors or duplicate IDs. On 2026-12-26, browser verification also found duplicate Mermaid SVG IDs because both diagrams reused node IDs A/B/C. Prefixed the second diagram node IDs with E_; the subsequent 14-edition browser render passed with zero diagram errors or duplicate IDs. On 2026-12-26, browser verification found and corrected a shared Mermaid Markdown-list parse defect from an edge label beginning with +, then fixed duplicate SVG IDs by prefixing the second diagram nodes with E_. The final browser render passed for all 14 editions with zero diagram errors or duplicate IDs."
         },
         "links": {
           "status": "checked",
-          "note": "All eight reference links match Japanese in every edition and were opened: Unicode FAQ, Rob Pike UTF-8 history, UTS #51, UAX #29, RFC 3629 and MDN String.length (two in-text references are repeated in the bibliography). Reopened the official Unicode Core Specification and UTS #51 to verify code-space and emoji-history figures; reference destinations remain valid."
+          "note": "All eight reference links match Japanese in every edition and were opened: Unicode FAQ, Rob Pike UTF-8 history, UTS #51, UAX #29, RFC 3629 and MDN String.length (two in-text references are repeated in the bibliography). Reopened the official Unicode Core Specification and UTS #51 to verify code-space and emoji-history figures; reference destinations remain valid. Added and checked the Unicode Technical Report #17 encoding-model reference in all editions."
         }
       },
-      "summary": "Completed a full-scope AI comparison of the hi edition against Japanese. Technical concepts, examples and historical facts align with the references; no verified locale-specific defect was found.",
+      "summary": "Completed a full-scope AI comparison of the hi edition against Japanese. Technical concepts, examples and historical facts align with the references; a shared Mermaid rendering defect was found and corrected. Supplemental full-edition verification on 2026-12-24: clarified that ASCII remains a 7-bit encoding and that byte values 128–255 belong to separate 8-bit encodings; added the official Unicode encoding-model reference across all editions. On 2026-12-26, found and corrected a shared Mermaid parse defect: an edge label began with + and was interpreted as an unsupported Markdown list. Replaced it with a localized ZWJ description; all 14 editions then rendered with zero diagram errors or duplicate IDs. On 2026-12-26, browser verification also found duplicate Mermaid SVG IDs because both diagrams reused node IDs A/B/C. Prefixed the second diagram node IDs with E_; the subsequent 14-edition browser render passed with zero diagram errors or duplicate IDs. On 2026-12-26, browser verification found and corrected a shared Mermaid Markdown-list parse defect from an edge label beginning with +, then fixed duplicate SVG IDs by prefixing the second diagram nodes with E_. The final browser render passed for all 14 editions with zero diagram errors or duplicate IDs.",
       "limitations": [
         "Reviewer was Codex (AI); no native-speaking editor has signed off.",
         "Historical claims and technical definitions were checked against the cited references, but this is not a formal standards conformance audit.",
         "Rendered HTML was structurally checked, but no browser visual, assistive-technology or deployed-page review was completed.",
-        "The reviewed article and evidence are committed and pushed on branch codex/review-all-translations; the article has not been published, and deployed-page checks remain pending."
+        "The current review edits have not been committed or published. Full-site rendering, accessibility review, and live-page verification remain pending."
       ]
     },
     "post/history-of-unicode-encoding/index.fr.md": {
       "source": "post/history-of-unicode-encoding/index.md",
-      "sourceHash": "189e520a5bc0d003cbb80cade44dc0625034260a85595fefdf370311a5196d4c",
-      "translationHash": "da66eb5d3a39523229c64f75c3a08e41896ceeaac1d50fd8c3259ce4094815ef",
-      "reviewedAt": "2026-12-15",
+      "sourceHash": "481db915aefb564d6ee77fe98c73c06805d78c1ea863775a8ef31a4b6888441a",
+      "translationHash": "ad42603d289973446b2d9ab441b3c1e1f3c0de9066cf8e4e5fde3e13eaf3f0b2",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the localized history and explanations against Japanese, especially ASCII capacity, legacy encodings, the Shift_JIS-to-Windows-1252 mojibake example, Unicode code space, UTF-8 synchronization, UTF-16 surrogate pairs and ZWJ emoji. Checked that both Mermaid examples preserve the same flow. Supplemental fact verification on 2026-12-19 confirmed the U+0000–U+10FFFF code-space count and historical emoji counts against the Unicode Core Specification and UTS #51. Independently decoded the displayed Shift_JIS byte sequence as こんにちは and checked its different Windows-1252 vs ISO-8859-1 interpretations."
+          "note": "Compared the localized history and explanations against Japanese, especially ASCII capacity, legacy encodings, the Shift_JIS-to-Windows-1252 mojibake example, Unicode code space, UTF-8 synchronization, UTF-16 surrogate pairs and ZWJ emoji. Checked that both Mermaid examples preserve the same flow. Supplemental fact verification on 2026-12-19 confirmed the U+0000–U+10FFFF code-space count and historical emoji counts against the Unicode Core Specification and UTS #51. Independently decoded the displayed Shift_JIS byte sequence as こんにちは and checked its different Windows-1252 vs ISO-8859-1 interpretations. On 2026-12-24, corrected this edition to distinguish the 7-bit ASCII standard (0–127) from separate 8-bit encodings that retained the ASCII range and assigned characters to 128–255; the same clarification was applied across all 13 translations. Added Unicode Technical Report #17 as a primary reference for encoding-form distinctions."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked locale terms for code point vs encoded character count, code unit vs code point, grapheme cluster, decoder, mojibake, self-synchronization and ZWJ against the technical context."
+          "note": "Checked locale terms for code point vs encoded character count, code unit vs code point, grapheme cluster, decoder, mojibake, self-synchronization and ZWJ against the technical context. On 2026-12-24, corrected this edition to distinguish the 7-bit ASCII standard (0–127) from separate 8-bit encodings that retained the ASCII range and assigned characters to 128–255; the same clarification was applied across all 13 translations. Added Unicode Technical Report #17 as a primary reference for encoding-form distinctions."
         },
         "mathematics": {
           "status": "not_applicable",
@@ -319,36 +319,36 @@
         },
         "code": {
           "status": "not_applicable",
-          "note": "There are no executable code samples. The two Mermaid diagrams were structurally compared across editions under meaning review."
+          "note": "There are no executable code samples. The two Mermaid diagrams were structurally compared across editions under meaning review. On 2026-12-26, found and corrected a shared Mermaid parse defect: an edge label began with + and was interpreted as an unsupported Markdown list. Replaced it with a localized ZWJ description; all 14 editions then rendered with zero diagram errors or duplicate IDs. On 2026-12-26, browser verification also found duplicate Mermaid SVG IDs because both diagrams reused node IDs A/B/C. Prefixed the second diagram node IDs with E_; the subsequent 14-edition browser render passed with zero diagram errors or duplicate IDs. On 2026-12-26, browser verification found and corrected a shared Mermaid Markdown-list parse defect from an edge label beginning with +, then fixed duplicate SVG IDs by prefixing the second diagram nodes with E_. The final browser render passed for all 14 editions with zero diagram errors or duplicate IDs."
         },
         "links": {
           "status": "checked",
-          "note": "All eight reference links match Japanese in every edition and were opened: Unicode FAQ, Rob Pike UTF-8 history, UTS #51, UAX #29, RFC 3629 and MDN String.length (two in-text references are repeated in the bibliography). Reopened the official Unicode Core Specification and UTS #51 to verify code-space and emoji-history figures; reference destinations remain valid."
+          "note": "All eight reference links match Japanese in every edition and were opened: Unicode FAQ, Rob Pike UTF-8 history, UTS #51, UAX #29, RFC 3629 and MDN String.length (two in-text references are repeated in the bibliography). Reopened the official Unicode Core Specification and UTS #51 to verify code-space and emoji-history figures; reference destinations remain valid. Added and checked the Unicode Technical Report #17 encoding-model reference in all editions."
         }
       },
-      "summary": "Completed a full-scope AI comparison of the fr edition against Japanese. Technical concepts, examples and historical facts align with the references; no verified locale-specific defect was found.",
+      "summary": "Completed a full-scope AI comparison of the fr edition against Japanese. Technical concepts, examples and historical facts align with the references; a shared Mermaid rendering defect was found and corrected. Supplemental full-edition verification on 2026-12-24: clarified that ASCII remains a 7-bit encoding and that byte values 128–255 belong to separate 8-bit encodings; added the official Unicode encoding-model reference across all editions. On 2026-12-26, found and corrected a shared Mermaid parse defect: an edge label began with + and was interpreted as an unsupported Markdown list. Replaced it with a localized ZWJ description; all 14 editions then rendered with zero diagram errors or duplicate IDs. On 2026-12-26, browser verification also found duplicate Mermaid SVG IDs because both diagrams reused node IDs A/B/C. Prefixed the second diagram node IDs with E_; the subsequent 14-edition browser render passed with zero diagram errors or duplicate IDs. On 2026-12-26, browser verification found and corrected a shared Mermaid Markdown-list parse defect from an edge label beginning with +, then fixed duplicate SVG IDs by prefixing the second diagram nodes with E_. The final browser render passed for all 14 editions with zero diagram errors or duplicate IDs.",
       "limitations": [
         "Reviewer was Codex (AI); no native-speaking editor has signed off.",
         "Historical claims and technical definitions were checked against the cited references, but this is not a formal standards conformance audit.",
         "Rendered HTML was structurally checked, but no browser visual, assistive-technology or deployed-page review was completed.",
-        "The reviewed article and evidence are committed and pushed on branch codex/review-all-translations; the article has not been published, and deployed-page checks remain pending."
+        "The current review edits have not been committed or published. Full-site rendering, accessibility review, and live-page verification remain pending."
       ]
     },
     "post/history-of-unicode-encoding/index.de.md": {
       "source": "post/history-of-unicode-encoding/index.md",
-      "sourceHash": "189e520a5bc0d003cbb80cade44dc0625034260a85595fefdf370311a5196d4c",
-      "translationHash": "20f679bf99fb8f88b2a90a467a9813cb2dbd37a22402fc9d033e5c4129843e24",
-      "reviewedAt": "2026-12-15",
+      "sourceHash": "481db915aefb564d6ee77fe98c73c06805d78c1ea863775a8ef31a4b6888441a",
+      "translationHash": "aa43dbdc9372ebffc88f13252403f6cf094da3d635cd1549deb52672261e7849",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the localized history and explanations against Japanese, especially ASCII capacity, legacy encodings, the Shift_JIS-to-Windows-1252 mojibake example, Unicode code space, UTF-8 synchronization, UTF-16 surrogate pairs and ZWJ emoji. Checked that both Mermaid examples preserve the same flow. Supplemental fact verification on 2026-12-19 confirmed the U+0000–U+10FFFF code-space count and historical emoji counts against the Unicode Core Specification and UTS #51. Independently decoded the displayed Shift_JIS byte sequence as こんにちは and checked its different Windows-1252 vs ISO-8859-1 interpretations."
+          "note": "Compared the localized history and explanations against Japanese, especially ASCII capacity, legacy encodings, the Shift_JIS-to-Windows-1252 mojibake example, Unicode code space, UTF-8 synchronization, UTF-16 surrogate pairs and ZWJ emoji. Checked that both Mermaid examples preserve the same flow. Supplemental fact verification on 2026-12-19 confirmed the U+0000–U+10FFFF code-space count and historical emoji counts against the Unicode Core Specification and UTS #51. Independently decoded the displayed Shift_JIS byte sequence as こんにちは and checked its different Windows-1252 vs ISO-8859-1 interpretations. On 2026-12-24, corrected this edition to distinguish the 7-bit ASCII standard (0–127) from separate 8-bit encodings that retained the ASCII range and assigned characters to 128–255; the same clarification was applied across all 13 translations. Added Unicode Technical Report #17 as a primary reference for encoding-form distinctions."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked locale terms for code point vs encoded character count, code unit vs code point, grapheme cluster, decoder, mojibake, self-synchronization and ZWJ against the technical context."
+          "note": "Checked locale terms for code point vs encoded character count, code unit vs code point, grapheme cluster, decoder, mojibake, self-synchronization and ZWJ against the technical context. On 2026-12-24, corrected this edition to distinguish the 7-bit ASCII standard (0–127) from separate 8-bit encodings that retained the ASCII range and assigned characters to 128–255; the same clarification was applied across all 13 translations. Added Unicode Technical Report #17 as a primary reference for encoding-form distinctions."
         },
         "mathematics": {
           "status": "not_applicable",
@@ -356,36 +356,36 @@
         },
         "code": {
           "status": "not_applicable",
-          "note": "There are no executable code samples. The two Mermaid diagrams were structurally compared across editions under meaning review."
+          "note": "There are no executable code samples. The two Mermaid diagrams were structurally compared across editions under meaning review. On 2026-12-26, found and corrected a shared Mermaid parse defect: an edge label began with + and was interpreted as an unsupported Markdown list. Replaced it with a localized ZWJ description; all 14 editions then rendered with zero diagram errors or duplicate IDs. On 2026-12-26, browser verification also found duplicate Mermaid SVG IDs because both diagrams reused node IDs A/B/C. Prefixed the second diagram node IDs with E_; the subsequent 14-edition browser render passed with zero diagram errors or duplicate IDs. On 2026-12-26, browser verification found and corrected a shared Mermaid Markdown-list parse defect from an edge label beginning with +, then fixed duplicate SVG IDs by prefixing the second diagram nodes with E_. The final browser render passed for all 14 editions with zero diagram errors or duplicate IDs."
         },
         "links": {
           "status": "checked",
-          "note": "All eight reference links match Japanese in every edition and were opened: Unicode FAQ, Rob Pike UTF-8 history, UTS #51, UAX #29, RFC 3629 and MDN String.length (two in-text references are repeated in the bibliography). Reopened the official Unicode Core Specification and UTS #51 to verify code-space and emoji-history figures; reference destinations remain valid."
+          "note": "All eight reference links match Japanese in every edition and were opened: Unicode FAQ, Rob Pike UTF-8 history, UTS #51, UAX #29, RFC 3629 and MDN String.length (two in-text references are repeated in the bibliography). Reopened the official Unicode Core Specification and UTS #51 to verify code-space and emoji-history figures; reference destinations remain valid. Added and checked the Unicode Technical Report #17 encoding-model reference in all editions."
         }
       },
-      "summary": "Completed a full-scope AI comparison of the de edition against Japanese. Technical concepts, examples and historical facts align with the references; no verified locale-specific defect was found.",
+      "summary": "Completed a full-scope AI comparison of the de edition against Japanese. Technical concepts, examples and historical facts align with the references; a shared Mermaid rendering defect was found and corrected. Supplemental full-edition verification on 2026-12-24: clarified that ASCII remains a 7-bit encoding and that byte values 128–255 belong to separate 8-bit encodings; added the official Unicode encoding-model reference across all editions. On 2026-12-26, found and corrected a shared Mermaid parse defect: an edge label began with + and was interpreted as an unsupported Markdown list. Replaced it with a localized ZWJ description; all 14 editions then rendered with zero diagram errors or duplicate IDs. On 2026-12-26, browser verification also found duplicate Mermaid SVG IDs because both diagrams reused node IDs A/B/C. Prefixed the second diagram node IDs with E_; the subsequent 14-edition browser render passed with zero diagram errors or duplicate IDs. On 2026-12-26, browser verification found and corrected a shared Mermaid Markdown-list parse defect from an edge label beginning with +, then fixed duplicate SVG IDs by prefixing the second diagram nodes with E_. The final browser render passed for all 14 editions with zero diagram errors or duplicate IDs.",
       "limitations": [
         "Reviewer was Codex (AI); no native-speaking editor has signed off.",
         "Historical claims and technical definitions were checked against the cited references, but this is not a formal standards conformance audit.",
         "Rendered HTML was structurally checked, but no browser visual, assistive-technology or deployed-page review was completed.",
-        "The reviewed article and evidence are committed and pushed on branch codex/review-all-translations; the article has not been published, and deployed-page checks remain pending."
+        "The current review edits have not been committed or published. Full-site rendering, accessibility review, and live-page verification remain pending."
       ]
     },
     "post/history-of-unicode-encoding/index.ar.md": {
       "source": "post/history-of-unicode-encoding/index.md",
-      "sourceHash": "189e520a5bc0d003cbb80cade44dc0625034260a85595fefdf370311a5196d4c",
-      "translationHash": "e15bf08d569684cca786802c45822f32cba9c409297bb798f2303d93a365b4af",
-      "reviewedAt": "2026-12-16",
+      "sourceHash": "481db915aefb564d6ee77fe98c73c06805d78c1ea863775a8ef31a4b6888441a",
+      "translationHash": "35ac745249a3ea8ecda1721040550f741def682074d52ff1d2dd48b83021ec95",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the localized history and explanations against Japanese, especially ASCII capacity, legacy encodings, the Shift_JIS-to-Windows-1252 mojibake example, Unicode code space, UTF-8 synchronization, UTF-16 surrogate pairs and ZWJ emoji. Checked that both Mermaid examples preserve the same flow. Supplemental fact verification on 2026-12-19 confirmed the U+0000–U+10FFFF code-space count and historical emoji counts against the Unicode Core Specification and UTS #51. Independently decoded the displayed Shift_JIS byte sequence as こんにちは and checked its different Windows-1252 vs ISO-8859-1 interpretations."
+          "note": "Compared the localized history and explanations against Japanese, especially ASCII capacity, legacy encodings, the Shift_JIS-to-Windows-1252 mojibake example, Unicode code space, UTF-8 synchronization, UTF-16 surrogate pairs and ZWJ emoji. Checked that both Mermaid examples preserve the same flow. Supplemental fact verification on 2026-12-19 confirmed the U+0000–U+10FFFF code-space count and historical emoji counts against the Unicode Core Specification and UTS #51. Independently decoded the displayed Shift_JIS byte sequence as こんにちは and checked its different Windows-1252 vs ISO-8859-1 interpretations. Full Arabic edition re-read against the current Japanese source on 2026-12-19, including both Mermaid flows, the mojibake example, UTF-8 properties, surrogate-pair and ZWJ explanations, and historical counts; no meaning mismatch was found. Current Unicode codespace and emoji-history figures were checked against Unicode 17 Chapter 2 and UTS #51. On 2026-12-24, corrected this edition to distinguish the 7-bit ASCII standard (0–127) from separate 8-bit encodings that retained the ASCII range and assigned characters to 128–255; the same clarification was applied across all 13 translations. Added Unicode Technical Report #17 as a primary reference for encoding-form distinctions."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked locale terms for code point vs encoded character count, code unit vs code point, grapheme cluster, decoder, mojibake, self-synchronization and ZWJ against the technical context. Rechecked the current term for the decoding method in context."
+          "note": "Checked locale terms for code point vs encoded character count, code unit vs code point, grapheme cluster, decoder, mojibake, self-synchronization and ZWJ against the technical context. Rechecked the current term for the decoding method in context. On 2026-12-24, corrected this edition to distinguish the 7-bit ASCII standard (0–127) from separate 8-bit encodings that retained the ASCII range and assigned characters to 128–255; the same clarification was applied across all 13 translations. Added Unicode Technical Report #17 as a primary reference for encoding-form distinctions."
         },
         "mathematics": {
           "status": "not_applicable",
@@ -393,36 +393,36 @@
         },
         "code": {
           "status": "not_applicable",
-          "note": "There are no executable code samples. The two Mermaid diagrams were structurally compared across editions under meaning review."
+          "note": "There are no executable code samples. The two Mermaid diagrams were structurally compared across editions under meaning review. On 2026-12-26, found and corrected a shared Mermaid parse defect: an edge label began with + and was interpreted as an unsupported Markdown list. Replaced it with a localized ZWJ description; all 14 editions then rendered with zero diagram errors or duplicate IDs. On 2026-12-26, browser verification also found duplicate Mermaid SVG IDs because both diagrams reused node IDs A/B/C. Prefixed the second diagram node IDs with E_; the subsequent 14-edition browser render passed with zero diagram errors or duplicate IDs. On 2026-12-26, browser verification found and corrected a shared Mermaid Markdown-list parse defect from an edge label beginning with +, then fixed duplicate SVG IDs by prefixing the second diagram nodes with E_. The final browser render passed for all 14 editions with zero diagram errors or duplicate IDs."
         },
         "links": {
           "status": "checked",
-          "note": "All eight reference links match Japanese in every edition and were opened: Unicode FAQ, Rob Pike UTF-8 history, UTS #51, UAX #29, RFC 3629 and MDN String.length (two in-text references are repeated in the bibliography). Reopened the official Unicode Core Specification and UTS #51 to verify code-space and emoji-history figures; reference destinations remain valid."
+          "note": "All eight reference links match Japanese in every edition and were opened: Unicode FAQ, Rob Pike UTF-8 history, UTS #51, UAX #29, RFC 3629 and MDN String.length (two in-text references are repeated in the bibliography). Reopened the official Unicode Core Specification and UTS #51 to verify code-space and emoji-history figures; reference destinations remain valid. Rechecked that all localized destinations and reference URLs match the Japanese edition after the Arabic text update. Added and checked the Unicode Technical Report #17 encoding-model reference in all editions."
         }
       },
-      "summary": "Revalidated the current Arabic wording in the Shift_JIS-to-Windows-1252 explanation; the Arabic phrase now accurately describes the decoding method used. Rechecked the current Arabic paragraph against the Japanese source and English edition: it now says to distinguish the actual byte sequence from the decoding method used, matching the Shift_JIS/Windows-1252 example.",
+      "summary": "Completed and revalidated a full-scope AI comparison of the current Arabic edition against Japanese. Meaning, terminology, diagrams, Unicode facts and reference links align; a shared Mermaid rendering defect was found and corrected. Supplemental full-edition verification on 2026-12-24: clarified that ASCII remains a 7-bit encoding and that byte values 128–255 belong to separate 8-bit encodings; added the official Unicode encoding-model reference across all editions. On 2026-12-26, found and corrected a shared Mermaid parse defect: an edge label began with + and was interpreted as an unsupported Markdown list. Replaced it with a localized ZWJ description; all 14 editions then rendered with zero diagram errors or duplicate IDs. On 2026-12-26, browser verification also found duplicate Mermaid SVG IDs because both diagrams reused node IDs A/B/C. Prefixed the second diagram node IDs with E_; the subsequent 14-edition browser render passed with zero diagram errors or duplicate IDs. On 2026-12-26, browser verification found and corrected a shared Mermaid Markdown-list parse defect from an edge label beginning with +, then fixed duplicate SVG IDs by prefixing the second diagram nodes with E_. The final browser render passed for all 14 editions with zero diagram errors or duplicate IDs.",
       "limitations": [
         "Reviewer was Codex (AI); no native-speaking editor has signed off.",
         "Historical claims and technical definitions were checked against the cited references, but this is not a formal standards conformance audit.",
         "Rendered HTML was structurally checked, but no browser visual, assistive-technology or deployed-page review was completed.",
-        "The reviewed article and evidence are committed and pushed on branch codex/review-all-translations; the article has not been published, and deployed-page checks remain pending."
+        "The current review edits have not been committed or published. Full-site rendering, accessibility review, and live-page verification remain pending."
       ]
     },
     "post/history-of-unicode-encoding/index.ru.md": {
       "source": "post/history-of-unicode-encoding/index.md",
-      "sourceHash": "189e520a5bc0d003cbb80cade44dc0625034260a85595fefdf370311a5196d4c",
-      "translationHash": "04180ecf270c3ae1c6dd26fe20420ccf953af218c51850ac2879b40eaf66f8d7",
-      "reviewedAt": "2026-12-15",
+      "sourceHash": "481db915aefb564d6ee77fe98c73c06805d78c1ea863775a8ef31a4b6888441a",
+      "translationHash": "3f0e4adf3f8b5f00d0b167cdac95cbd777e3aefa9ee15534abd8dddd792284e8",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the localized history and explanations against Japanese, especially ASCII capacity, legacy encodings, the Shift_JIS-to-Windows-1252 mojibake example, Unicode code space, UTF-8 synchronization, UTF-16 surrogate pairs and ZWJ emoji. Checked that both Mermaid examples preserve the same flow. Supplemental fact verification on 2026-12-19 confirmed the U+0000–U+10FFFF code-space count and historical emoji counts against the Unicode Core Specification and UTS #51. Independently decoded the displayed Shift_JIS byte sequence as こんにちは and checked its different Windows-1252 vs ISO-8859-1 interpretations."
+          "note": "Compared the localized history and explanations against Japanese, especially ASCII capacity, legacy encodings, the Shift_JIS-to-Windows-1252 mojibake example, Unicode code space, UTF-8 synchronization, UTF-16 surrogate pairs and ZWJ emoji. Checked that both Mermaid examples preserve the same flow. Supplemental fact verification on 2026-12-19 confirmed the U+0000–U+10FFFF code-space count and historical emoji counts against the Unicode Core Specification and UTS #51. Independently decoded the displayed Shift_JIS byte sequence as こんにちは and checked its different Windows-1252 vs ISO-8859-1 interpretations. On 2026-12-24, corrected this edition to distinguish the 7-bit ASCII standard (0–127) from separate 8-bit encodings that retained the ASCII range and assigned characters to 128–255; the same clarification was applied across all 13 translations. Added Unicode Technical Report #17 as a primary reference for encoding-form distinctions."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked locale terms for code point vs encoded character count, code unit vs code point, grapheme cluster, decoder, mojibake, self-synchronization and ZWJ against the technical context."
+          "note": "Checked locale terms for code point vs encoded character count, code unit vs code point, grapheme cluster, decoder, mojibake, self-synchronization and ZWJ against the technical context. On 2026-12-24, corrected this edition to distinguish the 7-bit ASCII standard (0–127) from separate 8-bit encodings that retained the ASCII range and assigned characters to 128–255; the same clarification was applied across all 13 translations. Added Unicode Technical Report #17 as a primary reference for encoding-form distinctions."
         },
         "mathematics": {
           "status": "not_applicable",
@@ -430,36 +430,36 @@
         },
         "code": {
           "status": "not_applicable",
-          "note": "There are no executable code samples. The two Mermaid diagrams were structurally compared across editions under meaning review."
+          "note": "There are no executable code samples. The two Mermaid diagrams were structurally compared across editions under meaning review. On 2026-12-26, found and corrected a shared Mermaid parse defect: an edge label began with + and was interpreted as an unsupported Markdown list. Replaced it with a localized ZWJ description; all 14 editions then rendered with zero diagram errors or duplicate IDs. On 2026-12-26, browser verification also found duplicate Mermaid SVG IDs because both diagrams reused node IDs A/B/C. Prefixed the second diagram node IDs with E_; the subsequent 14-edition browser render passed with zero diagram errors or duplicate IDs. On 2026-12-26, browser verification found and corrected a shared Mermaid Markdown-list parse defect from an edge label beginning with +, then fixed duplicate SVG IDs by prefixing the second diagram nodes with E_. The final browser render passed for all 14 editions with zero diagram errors or duplicate IDs."
         },
         "links": {
           "status": "checked",
-          "note": "All eight reference links match Japanese in every edition and were opened: Unicode FAQ, Rob Pike UTF-8 history, UTS #51, UAX #29, RFC 3629 and MDN String.length (two in-text references are repeated in the bibliography). Reopened the official Unicode Core Specification and UTS #51 to verify code-space and emoji-history figures; reference destinations remain valid."
+          "note": "All eight reference links match Japanese in every edition and were opened: Unicode FAQ, Rob Pike UTF-8 history, UTS #51, UAX #29, RFC 3629 and MDN String.length (two in-text references are repeated in the bibliography). Reopened the official Unicode Core Specification and UTS #51 to verify code-space and emoji-history figures; reference destinations remain valid. Added and checked the Unicode Technical Report #17 encoding-model reference in all editions."
         }
       },
-      "summary": "Completed a full-scope AI comparison of the ru edition against Japanese. Technical concepts, examples and historical facts align with the references; no verified locale-specific defect was found.",
+      "summary": "Completed a full-scope AI comparison of the ru edition against Japanese. Technical concepts, examples and historical facts align with the references; a shared Mermaid rendering defect was found and corrected. Supplemental full-edition verification on 2026-12-24: clarified that ASCII remains a 7-bit encoding and that byte values 128–255 belong to separate 8-bit encodings; added the official Unicode encoding-model reference across all editions. On 2026-12-26, found and corrected a shared Mermaid parse defect: an edge label began with + and was interpreted as an unsupported Markdown list. Replaced it with a localized ZWJ description; all 14 editions then rendered with zero diagram errors or duplicate IDs. On 2026-12-26, browser verification also found duplicate Mermaid SVG IDs because both diagrams reused node IDs A/B/C. Prefixed the second diagram node IDs with E_; the subsequent 14-edition browser render passed with zero diagram errors or duplicate IDs. On 2026-12-26, browser verification found and corrected a shared Mermaid Markdown-list parse defect from an edge label beginning with +, then fixed duplicate SVG IDs by prefixing the second diagram nodes with E_. The final browser render passed for all 14 editions with zero diagram errors or duplicate IDs.",
       "limitations": [
         "Reviewer was Codex (AI); no native-speaking editor has signed off.",
         "Historical claims and technical definitions were checked against the cited references, but this is not a formal standards conformance audit.",
         "Rendered HTML was structurally checked, but no browser visual, assistive-technology or deployed-page review was completed.",
-        "The reviewed article and evidence are committed and pushed on branch codex/review-all-translations; the article has not been published, and deployed-page checks remain pending."
+        "The current review edits have not been committed or published. Full-site rendering, accessibility review, and live-page verification remain pending."
       ]
     },
     "post/history-of-unicode-encoding/index.id.md": {
       "source": "post/history-of-unicode-encoding/index.md",
-      "sourceHash": "189e520a5bc0d003cbb80cade44dc0625034260a85595fefdf370311a5196d4c",
-      "translationHash": "6ddf2611a49c651cd5b58d5cae2df5b06276a6a471dd3e6657c0171c72457e52",
-      "reviewedAt": "2026-12-15",
+      "sourceHash": "481db915aefb564d6ee77fe98c73c06805d78c1ea863775a8ef31a4b6888441a",
+      "translationHash": "d3fbc652ab375dad289ac1836aee751e0cb69d98a2f85930c53653af3f46e79d",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the localized history and explanations against Japanese, especially ASCII capacity, legacy encodings, the Shift_JIS-to-Windows-1252 mojibake example, Unicode code space, UTF-8 synchronization, UTF-16 surrogate pairs and ZWJ emoji. Checked that both Mermaid examples preserve the same flow. Supplemental fact verification on 2026-12-19 confirmed the U+0000–U+10FFFF code-space count and historical emoji counts against the Unicode Core Specification and UTS #51. Independently decoded the displayed Shift_JIS byte sequence as こんにちは and checked its different Windows-1252 vs ISO-8859-1 interpretations."
+          "note": "Compared the localized history and explanations against Japanese, especially ASCII capacity, legacy encodings, the Shift_JIS-to-Windows-1252 mojibake example, Unicode code space, UTF-8 synchronization, UTF-16 surrogate pairs and ZWJ emoji. Checked that both Mermaid examples preserve the same flow. Supplemental fact verification on 2026-12-19 confirmed the U+0000–U+10FFFF code-space count and historical emoji counts against the Unicode Core Specification and UTS #51. Independently decoded the displayed Shift_JIS byte sequence as こんにちは and checked its different Windows-1252 vs ISO-8859-1 interpretations. On 2026-12-24, corrected this edition to distinguish the 7-bit ASCII standard (0–127) from separate 8-bit encodings that retained the ASCII range and assigned characters to 128–255; the same clarification was applied across all 13 translations. Added Unicode Technical Report #17 as a primary reference for encoding-form distinctions."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked locale terms for code point vs encoded character count, code unit vs code point, grapheme cluster, decoder, mojibake, self-synchronization and ZWJ against the technical context."
+          "note": "Checked locale terms for code point vs encoded character count, code unit vs code point, grapheme cluster, decoder, mojibake, self-synchronization and ZWJ against the technical context. On 2026-12-24, corrected this edition to distinguish the 7-bit ASCII standard (0–127) from separate 8-bit encodings that retained the ASCII range and assigned characters to 128–255; the same clarification was applied across all 13 translations. Added Unicode Technical Report #17 as a primary reference for encoding-form distinctions."
         },
         "mathematics": {
           "status": "not_applicable",
@@ -467,20 +467,29 @@
         },
         "code": {
           "status": "not_applicable",
-          "note": "There are no executable code samples. The two Mermaid diagrams were structurally compared across editions under meaning review."
+          "note": "There are no executable code samples. The two Mermaid diagrams were structurally compared across editions under meaning review. On 2026-12-26, found and corrected a shared Mermaid parse defect: an edge label began with + and was interpreted as an unsupported Markdown list. Replaced it with a localized ZWJ description; all 14 editions then rendered with zero diagram errors or duplicate IDs. On 2026-12-26, browser verification also found duplicate Mermaid SVG IDs because both diagrams reused node IDs A/B/C. Prefixed the second diagram node IDs with E_; the subsequent 14-edition browser render passed with zero diagram errors or duplicate IDs. On 2026-12-26, browser verification found and corrected a shared Mermaid Markdown-list parse defect from an edge label beginning with +, then fixed duplicate SVG IDs by prefixing the second diagram nodes with E_. The final browser render passed for all 14 editions with zero diagram errors or duplicate IDs."
         },
         "links": {
           "status": "checked",
-          "note": "All eight reference links match Japanese in every edition and were opened: Unicode FAQ, Rob Pike UTF-8 history, UTS #51, UAX #29, RFC 3629 and MDN String.length (two in-text references are repeated in the bibliography). Reopened the official Unicode Core Specification and UTS #51 to verify code-space and emoji-history figures; reference destinations remain valid."
+          "note": "All eight reference links match Japanese in every edition and were opened: Unicode FAQ, Rob Pike UTF-8 history, UTS #51, UAX #29, RFC 3629 and MDN String.length (two in-text references are repeated in the bibliography). Reopened the official Unicode Core Specification and UTS #51 to verify code-space and emoji-history figures; reference destinations remain valid. Added and checked the Unicode Technical Report #17 encoding-model reference in all editions."
         }
       },
-      "summary": "Completed a full-scope AI comparison of the id edition against Japanese. Technical concepts, examples and historical facts align with the references; no verified locale-specific defect was found.",
+      "summary": "Completed a full-scope AI comparison of the id edition against Japanese. Technical concepts, examples and historical facts align with the references; a shared Mermaid rendering defect was found and corrected. Supplemental full-edition verification on 2026-12-24: clarified that ASCII remains a 7-bit encoding and that byte values 128–255 belong to separate 8-bit encodings; added the official Unicode encoding-model reference across all editions. On 2026-12-26, found and corrected a shared Mermaid parse defect: an edge label began with + and was interpreted as an unsupported Markdown list. Replaced it with a localized ZWJ description; all 14 editions then rendered with zero diagram errors or duplicate IDs. On 2026-12-26, browser verification also found duplicate Mermaid SVG IDs because both diagrams reused node IDs A/B/C. Prefixed the second diagram node IDs with E_; the subsequent 14-edition browser render passed with zero diagram errors or duplicate IDs. On 2026-12-26, browser verification found and corrected a shared Mermaid Markdown-list parse defect from an edge label beginning with +, then fixed duplicate SVG IDs by prefixing the second diagram nodes with E_. The final browser render passed for all 14 editions with zero diagram errors or duplicate IDs.",
       "limitations": [
         "Reviewer was Codex (AI); no native-speaking editor has signed off.",
         "Historical claims and technical definitions were checked against the cited references, but this is not a formal standards conformance audit.",
         "Rendered HTML was structurally checked, but no browser visual, assistive-technology or deployed-page review was completed.",
-        "The reviewed article and evidence are committed and pushed on branch codex/review-all-translations; the article has not been published, and deployed-page checks remain pending."
+        "The current review edits have not been committed or published. Full-site rendering, accessibility review, and live-page verification remain pending."
       ]
     }
+  },
+  "publishedVerification": {
+    "checkedAt": "2026-12-26",
+    "reviewer": "Codex (AI)",
+    "result": "pending_after_local_revision_change",
+    "lastResult": "mismatch",
+    "checkedTranslations": 13,
+    "previousEvidence": "post/history-of-unicode-encoding/published-check-2026-12-26.json",
+    "note": "The prior live comparison found 13 mismatches before the Mermaid fixes. Source and translations changed afterward; rerun a sealed live comparison after deployment."
   }
 }

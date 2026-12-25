@@ -23,7 +23,7 @@ ASCIIは7ビット（0〜127）を用いて、アルファベットの大文字�
 
 ## 2. バベルの塔：ローカルエンコーディングと「文字化け」の時代
 
-コンピュータが世界中に普及するにつれ、各国は7ビットASCIIを8ビットへ拡張して128〜255の値も使う方式や、複数のバイトを組み合わせる独自のエンコーディング方式を開発しました。
+コンピュータが世界中に普及するにつれ、ASCIIの0〜127との互換性を保ちながら、8ビット値の128〜255にも文字を割り当てる方式や、複数のバイトを組み合わせる独自のエンコーディング方式が各地で作られました。
 
 - **ISO-8859系**: ヨーロッパ言語向けに設計された8ビットエンコーディング群（ISO-8859-1やLatin-1など）。
 - **Shift_JIS (SJIS)**: 日本のパソコン（特にMS-DOSやWindows）で広く普及した、1バイト文字（半角カタカナなど）と2バイト文字（漢字・ひらがな）を混在させる方式。
@@ -75,8 +75,8 @@ UTF-16では、補助平面の1コードポイントを2つの16ビットコー�
 
 ```mermaid
 graph TD
-    A["👨 (U+1F468)"] -- "+ ZWJ (U+200D) +" --> B["🌾 (U+1F33E)"]
-    B -- "結合" --> C["👨‍🌾 (農家)"]
+    E_A["👨 (U+1F468)"] -- "ZWJ（U+200D）で結合" --> E_B["🌾 (U+1F33E)"]
+    E_B -- "結合" --> E_C["👨‍🌾 (農家)"]
 ```
 
 ## 結び：人類の知識を未来へつなぐ基盤
@@ -95,3 +95,4 @@ ASCIIの128個の符号位置から、世界の多様な文字を共通の体系
 - [Unicode Standard Annex #29: Unicode Text Segmentation](https://unicode.org/reports/tr29/)
 - [IETF RFC 3629: UTF-8](https://www.rfc-editor.org/rfc/rfc3629.html)
 - [MDN: String.length](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/length)
+- [Unicode Technical Report #17: Character Encoding Model](https://www.unicode.org/reports/tr17/)

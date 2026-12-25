@@ -23,7 +23,7 @@ ASCII menggunakan 7 bit (0 hingga 127) untuk mendefinisikan huruf besar dan keci
 
 ## 2. Menara Babel: Era Penyandian Lokal dan "Mojibake"
 
-Seiring penyebaran komputer, berbagai negara memperluas ASCII 7-bit menjadi 8-bit dengan memakai nilai byte tambahan 128 hingga 255, atau mengembangkan penyandian multibyte masing-masing.
+Seiring penyebaran komputer, muncul pengodean 8-bit yang mempertahankan rentang ASCII 0–127 sekaligus memberikan karakter pada nilai byte 128–255; pengodean multibyte yang terpisah juga dikembangkan.
 
 - **Keluarga ISO-8859**: Kelompok penyandian 8-bit yang dirancang untuk bahasa-bahasa Eropa (seperti ISO-8859-1 dan Latin-1).
 - **Shift_JIS (SJIS)**: Metode yang mencampur karakter 1-byte (seperti katakana half-width) dan karakter 2-byte (kanji, hiragana) yang menyebar luas di PC Jepang (terutama MS-DOS dan Windows).
@@ -75,8 +75,8 @@ Dengan hadirnya Emoji, Unicode berevolusi melampaui kerangka "karakter" menjadi 
 
 ```mermaid
 graph TD
-    A["👨 (U+1F468)"] -- "+ ZWJ (U+200D) +" --> B["🌾 (U+1F33E)"]
-    B -- "Gabung" --> C["👨‍🌾 (Petani)"]
+    E_A["👨 (U+1F468)"] -- "Gabungkan dengan ZWJ (U+200D)" --> E_B["🌾 (U+1F33E)"]
+    E_B -- "Gabung" --> E_C["👨‍🌾 (Petani)"]
 ```
 
 ## Penutup: Fondasi untuk Menghubungkan Pengetahuan Umat Manusia ke Masa Depan
@@ -95,3 +95,4 @@ Di balik emoji "😂" yang kita kirimkan dengan santai, tersembunyi drama "perju
 - [Unicode Standard Annex #29: Unicode Text Segmentation](https://unicode.org/reports/tr29/)
 - [IETF RFC 3629: UTF-8](https://www.rfc-editor.org/rfc/rfc3629.html)
 - [MDN: String.length](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/length)
+- [Unicode Technical Report #17: Character Encoding Model](https://www.unicode.org/reports/tr17/)

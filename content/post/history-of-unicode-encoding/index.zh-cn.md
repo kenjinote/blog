@@ -23,7 +23,7 @@ ASCII使用7位（0到127）定义了英文字母的大小写、数字、基本�
 
 ## 2. 巴别塔：本地编码与“乱码”时代
 
-随着计算机在全球普及，各国将7位ASCII扩展为8位，使用新增的字节值128到255，或开发各自的多字节编码。
+随着计算机在全球普及，出现了保留ASCII的0至127范围、同时将字符分配给128至255字节值的8位编码；此外也发展出独立的多字节编码。
 
 - **ISO-8859系列**: 为欧洲语言设计的8位编码群（如ISO-8859-1或Latin-1）。
 - **Shift_JIS (SJIS)**: 在日本个人电脑（尤其是MS-DOS和Windows）上广泛普及的混合单字节字符（如半角片假名）和双字节字符（汉字、平假名）的编码方式。
@@ -75,8 +75,8 @@ Emoji的引入，让Unicode超越了单纯“文字”的范畴，进化为传�
 
 ```mermaid
 graph TD
-    A["👨 (U+1F468)"] -- "+ ZWJ (U+200D) +" --> B["🌾 (U+1F33E)"]
-    B -- "结合" --> C["👨‍🌾 (农夫)"]
+    E_A["👨 (U+1F468)"] -- "通过 ZWJ (U+200D) 连接" --> E_B["🌾 (U+1F33E)"]
+    E_B -- "结合" --> E_C["👨‍🌾 (农夫)"]
 ```
 
 ## 结语：将人类知识传承到未来的基石
@@ -95,3 +95,4 @@ Unicode标准收录了古埃及圣书体、楔形文字、少数语言文字和�
 - [Unicode Standard Annex #29: Unicode Text Segmentation](https://unicode.org/reports/tr29/)
 - [IETF RFC 3629: UTF-8](https://www.rfc-editor.org/rfc/rfc3629.html)
 - [MDN: String.length](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/length)
+- [Unicode Technical Report #17: Character Encoding Model](https://www.unicode.org/reports/tr17/)

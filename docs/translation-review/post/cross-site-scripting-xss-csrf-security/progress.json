@@ -1,7 +1,7 @@
 {
   "version": 1,
   "article": "post/cross-site-scripting-xss-csrf-security",
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-24",
   "reviewer": "Codex (AI)",
   "kind": "ai",
   "status": "full_scope_ai_review_complete_full_site_build_verified_pending_publication_and_postpublication_check",
@@ -273,5 +273,19 @@
       "finding": "Removed wording that could overstate CSP as a very powerful or standalone defense; describes CSP as an additional layer that may limit XSS impact. The code example and following caveat about strict nonce/hash policies remain.",
       "source": "https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html"
     }
-  }
+  },
+  "validationHistory": [
+    {
+      "date": "2026-12-24",
+      "reviewer": "Codex (AI)",
+      "scope": "Read-only revalidation of current Japanese source and all 13 translations. Recomputed every file hash against the recorded review versions and compared nested HTML form and HTTP CSP code blocks exactly across editions.",
+      "result": "All 14 file hashes match the recorded review. Both HTTP and HTML snippets match exactly in all 13 translations. This targeted pass did not repeat the prior semantic, link, or browser review."
+    },
+    {
+      "date": "2026-12-24",
+      "reviewer": "Codex (AI)",
+      "scope": "Read-only revalidation of current Japanese source and all 13 translations. Recomputed every file hash against the recorded review versions and compared nested HTML form and HTTP CSP code blocks exactly across editions.",
+      "result": "All 14 file hashes match the recorded review. Both HTTP and HTML snippets match exactly in all 13 translations. This targeted pass did not repeat the prior semantic, link, or browser review."
+    }
+  ]
 }

@@ -1,0 +1,132 @@
+[
+  {
+    "translation": "post/central-limit-theorem/index.en.md",
+    "sourceHash": "3c9f641bcb5fa75c09f5e22349b492bcb8be4829782c3265b166e0c0e0fac3c6",
+    "translationHash": "0714e6e59ee70948e15b8456d9e7c902e03cefd2b784c6ceb29dff8e293b3044",
+    "url": "https://kenji.blog/en/p/central-limit-theorem/",
+    "localBodyHash": "07af3440c73946ab749eca50d0a08fc41e19b18a436cdda7c6c294ee2bcf5571",
+    "httpStatus": 200,
+    "publishedBodyHash": "07af3440c73946ab749eca50d0a08fc41e19b18a436cdda7c6c294ee2bcf5571",
+    "status": "verified"
+  },
+  {
+    "translation": "post/central-limit-theorem/index.zh-cn.md",
+    "sourceHash": "3c9f641bcb5fa75c09f5e22349b492bcb8be4829782c3265b166e0c0e0fac3c6",
+    "translationHash": "f4fe882500c019b0631b8c32396af6efc858a6ab70ca1b4e2e855046adf167de",
+    "url": "https://kenji.blog/zh-cn/p/central-limit-theorem/",
+    "localBodyHash": "5143d0b451f493a12589b1a3bc4f0f8e2c52cbaf9c29c90673a23e2b2cb4ae1e",
+    "httpStatus": 200,
+    "publishedBodyHash": "5143d0b451f493a12589b1a3bc4f0f8e2c52cbaf9c29c90673a23e2b2cb4ae1e",
+    "status": "verified"
+  },
+  {
+    "translation": "post/central-limit-theorem/index.es.md",
+    "sourceHash": "3c9f641bcb5fa75c09f5e22349b492bcb8be4829782c3265b166e0c0e0fac3c6",
+    "translationHash": "8cfc16de06159b7066d552bfec01c01ececc618ddd1a433301409f76f442e995",
+    "url": "https://kenji.blog/es/p/central-limit-theorem/",
+    "localBodyHash": "715da12f824530c56511634f8821a1cee7c1281db03da2cc2226beee04ebbf0c",
+    "httpStatus": 200,
+    "publishedBodyHash": "715da12f824530c56511634f8821a1cee7c1281db03da2cc2226beee04ebbf0c",
+    "status": "verified"
+  },
+  {
+    "translation": "post/central-limit-theorem/index.ko.md",
+    "sourceHash": "3c9f641bcb5fa75c09f5e22349b492bcb8be4829782c3265b166e0c0e0fac3c6",
+    "translationHash": "6bb3b41b518c4c09a1fdaa9f19761fc00fc1ceee9e8ca7e340d955c3a04648c6",
+    "url": "https://kenji.blog/ko/p/central-limit-theorem/",
+    "localBodyHash": "7a2a9bb6aebe497f5f5564d20af7ca2567a6c83f04e7b5cce26cd8a974189ca8",
+    "httpStatus": 200,
+    "publishedBodyHash": "7a2a9bb6aebe497f5f5564d20af7ca2567a6c83f04e7b5cce26cd8a974189ca8",
+    "status": "verified"
+  },
+  {
+    "translation": "post/central-limit-theorem/index.pt.md",
+    "sourceHash": "3c9f641bcb5fa75c09f5e22349b492bcb8be4829782c3265b166e0c0e0fac3c6",
+    "translationHash": "52cc76f4fb048513d2df21f20df04fd3477ec54d7ff6b30978ab21725e59f399",
+    "url": "https://kenji.blog/pt/p/central-limit-theorem/",
+    "localBodyHash": "1f3f376a428e58605697540f02f93fc7dac5d42dccefe921531ec7f3b7599f64",
+    "httpStatus": 200,
+    "publishedBodyHash": "1f3f376a428e58605697540f02f93fc7dac5d42dccefe921531ec7f3b7599f64",
+    "status": "verified"
+  },
+  {
+    "translation": "post/central-limit-theorem/index.zh-tw.md",
+    "sourceHash": "3c9f641bcb5fa75c09f5e22349b492bcb8be4829782c3265b166e0c0e0fac3c6",
+    "translationHash": "13348d5eea4d97efc8106a35920e07512643eb382a1a62b835961a8d2a21c9f0",
+    "url": "https://kenji.blog/zh-tw/p/central-limit-theorem/",
+    "localBodyHash": "fa3ed7faa76d3493a6755b4aa0d4b8fc900009313294a57780d0b0107286151e",
+    "httpStatus": 200,
+    "publishedBodyHash": "fa3ed7faa76d3493a6755b4aa0d4b8fc900009313294a57780d0b0107286151e",
+    "status": "verified"
+  },
+  {
+    "translation": "post/central-limit-theorem/index.hi.md",
+    "sourceHash": "3c9f641bcb5fa75c09f5e22349b492bcb8be4829782c3265b166e0c0e0fac3c6",
+    "translationHash": "01cd59cac08700e4fcdef7ff1b73fe775be13ab23206c638df479889c66cd931",
+    "url": "https://kenji.blog/hi/p/central-limit-theorem/",
+    "localBodyHash": "de5ed14a953884d5731e5dc03095a981de48059fd0df653237b9c8583edf5978",
+    "httpStatus": 200,
+    "publishedBodyHash": "de5ed14a953884d5731e5dc03095a981de48059fd0df653237b9c8583edf5978",
+    "status": "verified"
+  },
+  {
+    "translation": "post/central-limit-theorem/index.fr.md",
+    "sourceHash": "3c9f641bcb5fa75c09f5e22349b492bcb8be4829782c3265b166e0c0e0fac3c6",
+    "translationHash": "611bdf5f0e4ce1af04981d8d6787f3ea3eff2487351d47f28d6f0d459b1a9074",
+    "url": "https://kenji.blog/fr/p/central-limit-theorem/",
+    "localBodyHash": "1c65c7f53d35f4fb68fb7ad461c02f47298630a5fb808e45b81b5b2f25283b18",
+    "httpStatus": 200,
+    "publishedBodyHash": "1c65c7f53d35f4fb68fb7ad461c02f47298630a5fb808e45b81b5b2f25283b18",
+    "status": "verified"
+  },
+  {
+    "translation": "post/central-limit-theorem/index.de.md",
+    "sourceHash": "3c9f641bcb5fa75c09f5e22349b492bcb8be4829782c3265b166e0c0e0fac3c6",
+    "translationHash": "037744f25cd478115ba35489500952b395c87a530809545a3e7083621d8dad40",
+    "url": "https://kenji.blog/de/p/central-limit-theorem/",
+    "localBodyHash": "68406b1a752282bdafed3e3d889da0eae242aeacf5bc1ae2b763405819588af7",
+    "httpStatus": 200,
+    "publishedBodyHash": "68406b1a752282bdafed3e3d889da0eae242aeacf5bc1ae2b763405819588af7",
+    "status": "verified"
+  },
+  {
+    "translation": "post/central-limit-theorem/index.ar.md",
+    "sourceHash": "3c9f641bcb5fa75c09f5e22349b492bcb8be4829782c3265b166e0c0e0fac3c6",
+    "translationHash": "5f58cb0c483fe062c362917dd525bb992c8283c6c10dd1f9a9c5f9912d784ef3",
+    "url": "https://kenji.blog/ar/p/central-limit-theorem/",
+    "localBodyHash": "a2762c3b456cbd2488094779192a9b6f78300d441e29d805257a53569e5517e2",
+    "httpStatus": 200,
+    "publishedBodyHash": "a2762c3b456cbd2488094779192a9b6f78300d441e29d805257a53569e5517e2",
+    "status": "verified"
+  },
+  {
+    "translation": "post/central-limit-theorem/index.ru.md",
+    "sourceHash": "3c9f641bcb5fa75c09f5e22349b492bcb8be4829782c3265b166e0c0e0fac3c6",
+    "translationHash": "a00a56fc18f6417f3f5cf60ed7e0738081cf603035213ece8c4c18529a59e40a",
+    "url": "https://kenji.blog/ru/p/central-limit-theorem/",
+    "localBodyHash": "1f87358073eff84c459c8fdce7143c123787b1ed8b1e1410812747532f56b0b7",
+    "httpStatus": 200,
+    "publishedBodyHash": "1f87358073eff84c459c8fdce7143c123787b1ed8b1e1410812747532f56b0b7",
+    "status": "verified"
+  },
+  {
+    "translation": "post/central-limit-theorem/index.id.md",
+    "sourceHash": "3c9f641bcb5fa75c09f5e22349b492bcb8be4829782c3265b166e0c0e0fac3c6",
+    "translationHash": "0f7646de8cabc78c888f74234e0157faadfd607017ef25457c08d148315925ec",
+    "url": "https://kenji.blog/id/p/central-limit-theorem/",
+    "localBodyHash": "aea7981734f73de1e6236069ee78cf0a427eb920e1f33a2c3cf3c53ab0f21a9d",
+    "httpStatus": 200,
+    "publishedBodyHash": "aea7981734f73de1e6236069ee78cf0a427eb920e1f33a2c3cf3c53ab0f21a9d",
+    "status": "verified"
+  },
+  {
+    "translation": "post/central-limit-theorem/index.th.md",
+    "sourceHash": "3c9f641bcb5fa75c09f5e22349b492bcb8be4829782c3265b166e0c0e0fac3c6",
+    "translationHash": "daca7caefe11b82efb7dc6d54c5c1c8f0c19f53eff1f8c936fd48a740f64a2d6",
+    "url": "https://kenji.blog/th/p/central-limit-theorem/",
+    "localBodyHash": "b72bf946934e2c6040f603e76d8f1b39d5e14466fb51169e1dbfd61c479edfff",
+    "httpStatus": 200,
+    "publishedBodyHash": "b72bf946934e2c6040f603e76d8f1b39d5e14466fb51169e1dbfd61c479edfff",
+    "status": "verified"
+  }
+]

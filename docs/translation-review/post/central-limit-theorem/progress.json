@@ -248,8 +248,10 @@
     "note": "Full-site Hugo build at 975813c3297be2357226a452f080f1158911a9bb produced 91,570 HTML index pages across 14 configured languages; all 42 priority article routes including Thai were verified. This is not a production deployment."
   },
   "publication": {
-    "status": "not_published",
-    "postPublicationChecks": "Pending review, merge, deployment, and verification of deployed localized pages."
+    "status": "verified",
+    "checkedAt": "2026-12-26",
+    "postPublicationChecks": "Verified all 13 localized published routes against a fresh isolated Hugo build. Every route returned HTTP 200 and its article-body, links, code, metadata, canonical URL, and alternate-language URLs matched the sealed local output.",
+    "evidence": "post/central-limit-theorem/published-check-2026-12-26.json"
   },
   "buildVerification": {
     "date": "2026-12-17",

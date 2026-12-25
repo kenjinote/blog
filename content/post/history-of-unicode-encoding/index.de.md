@@ -23,7 +23,7 @@ ASCII definierte Groß- und Kleinbuchstaben, Zahlen, grundlegende Symbole sowie 
 
 ## 2. Der Turm zu Babel: Die Ära der lokalen Kodierungen und des „Zeichensalats“
 
-Mit der weltweiten Verbreitung von Computern erweiterten verschiedene Länder das 7-Bit-ASCII auf 8 Bit und nutzten die zusätzlichen Bytewerte 128 bis 255 oder entwickelten eigene Mehrbyte-Kodierungen.
+Mit der weltweiten Verbreitung von Computern entstanden 8-Bit-Kodierungen, die den ASCII-Bereich von 0 bis 127 beibehielten und zusätzlich den Bytewerten 128 bis 255 Zeichen zuwiesen; daneben gab es eigene Mehrbyte-Kodierungen.
 
 - **ISO-8859-Familie**: Eine für europäische Sprachen entwickelte Gruppe von 8-Bit-Kodierungen (wie ISO-8859-1 und Latin-1).
 - **Shift_JIS (SJIS)**: Ein auf japanischen PCs (insbesondere MS-DOS und Windows) weit verbreitetes System, das 1-Byte-Zeichen (wie Half-Width-Katakana) und 2-Byte-Zeichen (Kanji, Hiragana) mischte.
@@ -75,8 +75,8 @@ Mit der Einführung von Emojis ging Unicode über den bloßen Rahmen von „Zeic
 
 ```mermaid
 graph TD
-    A["👨 (U+1F468)"] -- "+ ZWJ (U+200D) +" --> B["🌾 (U+1F33E)"]
-    B -- "Kombination" --> C["👨‍🌾 (Bauer)"]
+    E_A["👨 (U+1F468)"] -- "Verknüpfung durch ZWJ (U+200D)" --> E_B["🌾 (U+1F33E)"]
+    E_B -- "Kombination" --> E_C["👨‍🌾 (Bauer)"]
 ```
 
 ## Fazit: Das Fundament, das das Wissen der Menschheit mit der Zukunft verbindet
@@ -95,3 +95,4 @@ Hinter dem „😂“, das wir so beiläufig versenden, verbirgt sich das jahrze
 - [Unicode Standard Annex #29: Unicode Text Segmentation](https://unicode.org/reports/tr29/)
 - [IETF RFC 3629: UTF-8](https://www.rfc-editor.org/rfc/rfc3629.html)
 - [MDN: String.length](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/length)
+- [Unicode Technical Report #17: Character Encoding Model](https://www.unicode.org/reports/tr17/)

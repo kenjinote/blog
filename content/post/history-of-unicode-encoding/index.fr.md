@@ -23,7 +23,7 @@ L'ASCII utilisait 7 bits (0 à 127) pour définir les lettres majuscules et minu
 
 ## 2. La Tour de Babel : L'ère des encodages locaux et du « Mojibake »
 
-Avec la diffusion des ordinateurs, différents pays ont étendu l’ASCII de 7 à 8 bits, en utilisant les valeurs d’octet supplémentaires de 128 à 255, ou ont développé leurs propres encodages multioctets.
+Avec la diffusion des ordinateurs, des encodages sur 8 bits ont été créés en conservant la plage ASCII de 0 à 127 et en attribuant des caractères aux valeurs d’octet de 128 à 255 ; des encodages multioctets distincts ont également été développés.
 
 - **Famille ISO-8859** : Groupes d'encodages 8 bits conçus pour les langues européennes (comme ISO-8859-1 et Latin-1).
 - **Shift_JIS (SJIS)** : Une méthode largement répandue sur les PC japonais (notamment MS-DOS et Windows) qui mélangeait des caractères sur un octet (comme les katakanas demi-chasse) et sur deux octets (kanjis et hiraganas).
@@ -75,8 +75,8 @@ Avec l'introduction des emojis, Unicode a dépassé le simple cadre des « carac
 
 ```mermaid
 graph TD
-    A["👨 (U+1F468)"] -- "+ ZWJ (U+200D) +" --> B["🌾 (U+1F33E)"]
-    B -- "Combinaison" --> C["👨‍🌾 (Agriculteur)"]
+    E_A["👨 (U+1F468)"] -- "Jonction par ZWJ (U+200D)" --> E_B["🌾 (U+1F33E)"]
+    E_B -- "Combinaison" --> E_C["👨‍🌾 (Agriculteur)"]
 ```
 
 ## Conclusion : Une fondation pour relier le savoir de l'humanité à l'avenir
@@ -95,3 +95,4 @@ Derrière ce simple « 😂 » que nous envoyons avec insouciance se cache tout 
 - [Unicode Standard Annex #29: Unicode Text Segmentation](https://unicode.org/reports/tr29/)
 - [IETF RFC 3629: UTF-8](https://www.rfc-editor.org/rfc/rfc3629.html)
 - [MDN: String.length](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/length)
+- [Unicode Technical Report #17: Character Encoding Model](https://www.unicode.org/reports/tr17/)

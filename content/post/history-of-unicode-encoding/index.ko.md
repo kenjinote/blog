@@ -23,7 +23,7 @@ ASCII는 7비트(0~127)를 사용하여 알파벳 대소문자, 숫자, 기본�
 
 ## 2. 바벨탑: 로컬 인코딩과 '글자 깨짐'의 시대
 
-컴퓨터가 세계로 보급되면서 각국은 7비트 ASCII를 8비트로 확장해 추가 바이트 값 128~255를 사용하거나 독자적인 다중 바이트 인코딩을 개발했습니다.
+컴퓨터가 세계로 보급되면서 ASCII 범위인 0~127과의 호환성을 유지하면서 바이트 값 128~255에도 문자를 할당하는 8비트 인코딩이 등장했고, 별도의 다중 바이트 인코딩도 개발되었습니다.
 
 - **ISO-8859 계열**: 유럽 언어를 위해 설계된 8비트 인코딩군 (ISO-8859-1이나 Latin-1 등).
 - **Shift_JIS (SJIS)**: 일본의 PC(특히 MS-DOS나 Windows)에서 널리 보급된, 1바이트 문자(반각 가타카나 등)와 2바이트 문자(한자, 히라가나)를 혼재시키는 방식.
@@ -75,8 +75,8 @@ Unicode는 일본 이동통신사에서 사용하던 이모지 문자 722개의 
 
 ```mermaid
 graph TD
-    A["👨 (U+1F468)"] -- "+ ZWJ (U+200D) +" --> B["🌾 (U+1F33E)"]
-    B -- "결합" --> C["👨‍🌾 (농부)"]
+    E_A["👨 (U+1F468)"] -- "ZWJ (U+200D)로 결합" --> E_B["🌾 (U+1F33E)"]
+    E_B -- "결합" --> E_C["👨‍🌾 (농부)"]
 ```
 
 ## 맺음말: 인류의 지식을 미래로 잇는 기반
@@ -95,3 +95,4 @@ graph TD
 - [Unicode Standard Annex #29: Unicode Text Segmentation](https://unicode.org/reports/tr29/)
 - [IETF RFC 3629: UTF-8](https://www.rfc-editor.org/rfc/rfc3629.html)
 - [MDN: String.length](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/length)
+- [Unicode Technical Report #17: Character Encoding Model](https://www.unicode.org/reports/tr17/)
