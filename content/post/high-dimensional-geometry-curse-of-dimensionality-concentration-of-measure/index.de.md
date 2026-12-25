@@ -33,10 +33,10 @@ $$
 
 Wo befindet sich das Volumen innerhalb einer hochdimensionalen Kugel? Da das Volumenverhältnis einer um $(1-\varepsilon)$ geschrumpften inneren Kugel zur Gesamtkugel $(1-\varepsilon)^d \le e^{-\varepsilon d}$ beträgt, enthält in $d = 1000$ Dimensionen selbst für $\varepsilon = 0{,}01$ das innere $99\%$ des Radius nur den Bruchteil $0{,}99^{1000} \approx 0{,}000043$ des Volumens! Das heißt: <strong>Über $99{,}995\%$ des Volumens einer hochdimensionalen Kugel drängen sich in einer hauchdünnen Schale (Thin Shell) der Dicke $O(1/d)$ direkt unter der Oberfläche</strong> – das Innere ist praktisch leer!
 
-Ebenso zeigt die Kugeloberfläche eine extreme <strong>Äquatorkonzentration</strong>: Wählt man einen beliebigen Nordpol $\mathbf{p}$, liegt fast die gesamte Oberfläche innerhalb eines schmalen Gürtels der Breite $\pm O(1/\sqrt{d})$ um den Äquator. Daraus folgt unmittelbar: Zieht man zwei unabhängige Zufallsvektoren $\mathbf{u}, \mathbf{v} \in S^{d-1}$ auf der Einheitssphäre, ist ihr Skalarprodukt $\langle \mathbf{u}, \mathbf{v} \rangle$ asymptotisch normalverteilt mit Varianz $1/d$ ($\mathbb{P}(|\langle \mathbf{u}, \mathbf{v} \rangle| \ge \varepsilon) \le 2e^{-d\varepsilon^2/2}$). <strong>Im hochdimensionalen Raum stehen zwei unabhängig und gleichverteilt gewählte Einheitsvektoren mit überwältigender Wahrscheinlichkeit nahezu senkrecht aufeinander ($\theta \approx 90^\circ$)</strong>! Selbst die hochdimensionale Standardnormalverteilung $\mathbf{x} \sim \mathcal{N}(\mathbf{0}, I_d)$ hat nahe ihrem Modus im Ursprung $\mathbf{0}$ fast keine Wahrscheinlichkeitsmasse, sondern konzentriert sich nach dem <strong>Gaußschen Ringtheorem (Gaussian Annulus Theorem)</strong> scharf auf einer Kugelschale vom Radius $\sqrt{d} \pm O(1)$:
+Ebenso zeigt die Kugeloberfläche eine extreme <strong>Äquatorkonzentration</strong>: Wählt man einen beliebigen Nordpol $\mathbf{p}$, liegt fast die gesamte Oberfläche innerhalb eines schmalen Gürtels der Breite $\pm O(1/\sqrt{d})$ um den Äquator. Daraus folgt unmittelbar: Zieht man zwei unabhängige Zufallsvektoren $\mathbf{u}, \mathbf{v} \in S^{d-1}$ auf der Einheitssphäre, hat ihr Skalarprodukt $\langle \mathbf{u}, \mathbf{v} \rangle$ Erwartungswert $0$ und Varianz $1/d$; nach Skalierung mit $\sqrt{d}$ konvergiert es in Verteilung gegen $\mathcal{N}(0,1)$ ($\mathbb{P}(|\langle \mathbf{u}, \mathbf{v} \rangle| \ge \varepsilon) \le 2e^{-(d-1)\varepsilon^2/2}$). <strong>Im hochdimensionalen Raum stehen zwei unabhängig und gleichverteilt gewählte Einheitsvektoren mit überwältigender Wahrscheinlichkeit nahezu senkrecht aufeinander ($\theta \approx 90^\circ$)</strong>! Selbst die hochdimensionale Standardnormalverteilung $\mathbf{x} \sim \mathcal{N}(\mathbf{0}, I_d)$ hat nahe ihrem Modus im Ursprung $\mathbf{0}$ fast keine Wahrscheinlichkeitsmasse, sondern konzentriert sich nach dem <strong>Gaußschen Ringtheorem (Gaussian Annulus Theorem)</strong> scharf auf einer Kugelschale vom Radius $\sqrt{d} \pm O(1)$:
 
 $$
-\mathbb{P}\!\left( \big| \langle \mathbf{u}, \mathbf{v} \rangle \big| \ge \varepsilon \right) \le 2 \exp\!\left(-\frac{d \varepsilon^2}{2}\right), \qquad \|\mathbf{x}\|_2 = \sqrt{\sum_{i=1}^d x_i^2} = \sqrt{d} \pm \mathcal{O}(1) \quad (\mathbf{x} \sim \mathcal{N}(\mathbf{0}, I_d))
+\mathbb{P}\!\left( \big| \langle \mathbf{u}, \mathbf{v} \rangle \big| \ge \varepsilon \right) \le 2 \exp\!\left(-\frac{(d-1) \varepsilon^2}{2}\right)
 $$
 
 
@@ -51,7 +51,7 @@ flowchart TD
     E["Gauß-Schale:<br/>Radius etwa √d"]
     F["Distanzkontrast<br/>geht gegen null"]
     G["Dimensionsfluch:<br/>Suche nach Nachbarn leidet"]
-    H["JL-Lemma:<br/>m=O(ε^-2 log N)<br/>Abstände bleiben erhalten"]
+    H["JL-Lemma:<br/>m=O(ε^-2 log N)<br/>Abstände bleiben nahezu erhalten"]
     A --> B
     B --> C
     B --> D
@@ -79,7 +79,7 @@ Das JL-Lemma beweist: Weil hochdimensionale Zufallsrichtungen fast orthogonal si
 | Geometrische & stochastische Eigenschaft | Niedrigdimensionale Intuition ($d = 2, 3$) | Hochdimensionale mathematische Realität ($d \gg 100$) |
 | :--- | :--- | :--- |
 | <strong>Volumenverteilung in der Kugel</strong> | Gleichmäßig zwischen Zentrum und Rand | <strong>$>99{,}99\%$ in einer dünnen Schale der Dicke $O(1/d)$ an der Oberfläche</strong> |
-| <strong>Winkel zweier Zufallsvektoren</strong> | Breit über $0^\circ$ bis $180^\circ$ verteilt | <strong>Für zwei unabhängig und gleichverteilt auf der Einheitssphäre gezogene Einheitsvektoren gilt $0<\varepsilon<1,\quad \mathbb{P}(|\langle \mathbf{u}, \mathbf{v} \rangle| < \varepsilon) \ge 1 - 2e^{-d\varepsilon^2/2}$ (im Hochdimensionalen nahezu orthogonal)</strong> |
+| <strong>Winkel zweier Zufallsvektoren</strong> | Breit über $0^\circ$ bis $180^\circ$ verteilt | <strong>Für zwei unabhängig und gleichverteilt auf der Einheitssphäre gezogene Einheitsvektoren gilt $0<\varepsilon<1,\quad \mathbb{P}(|\langle \mathbf{u}, \mathbf{v} \rangle| < \varepsilon) \ge 1 - 2e^{-(d-1)\varepsilon^2/2}$ (im Hochdimensionalen nahezu orthogonal)</strong> |
 | <strong>Standard-Gaußverteilung $\mathcal{N}(\mathbf{0}, I_d)$</strong> | Dicht gedrängt um den Mittelwert $\mathbf{0}$ | <strong>Ursprung ist leer; Masse liegt auf Kugelschale vom Radius $\sqrt{d} \pm O(1)$</strong> |
 | <strong>Distanzkontrast $(D_{\max}-D_{\min})/D_{\min}$</strong> | Nächster und fernster Punkt klar getrennt | <strong>Unter passenden Annahmen, darunter unabhängige, identisch verteilte Koordinaten mit passenden Momentbedingungen und fester Stichprobengröße: Der relative Abstandsunterschied zum nächsten und fernsten Datenpunkt bei einer festen Anfrage geht gegen $0$</strong> |
 

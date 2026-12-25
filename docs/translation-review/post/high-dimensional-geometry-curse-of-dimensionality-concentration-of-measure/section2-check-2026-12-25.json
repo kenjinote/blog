@@ -22,10 +22,14 @@
   "reviewFindings": [
     "Japanese section 2 lacked the unit-volume ball radius formula and asymptotic that appear in English; added both.",
     "The RMS coordinate condition for points inside the unit ball was imprecise in both languages; clarified it and contrasted it with the uniform-cube expectation.",
-    "Removed an impossible inequality and unsupported cube-volume comparison from the Japanese sphere-packing example."
+    "Removed an impossible inequality and unsupported cube-volume comparison from the Japanese sphere-packing example.",
+    "Corrected a Japanese statement that mislabeled the fraction V_d(1)/2^d as outside the unit ball; it is the fraction inside the ball.",
+    "Recomputed the d=1000 table values independently from V_d(1)=pi^(d/2)/Gamma(d/2+1): V=3.08e-886, surface area dV=3.08e-883, V/2^d=2.87e-1187, and unit-volume radius R=7.683; corrected the Japanese and English tables.",
+    "Aligned the 11 translated spherical-cap tail bounds with the section theorem exponent (d-1), clarified that the inner product has variance 1/d while its sqrt(d)-scaled limit is standard normal, stated Gaussian fixed-radius ball probabilities tend to zero, and removed displayed exact-equality claims for Gaussian norms."
   ],
   "limitations": [
     "No browser-level visual review was performed in this scoped build.",
-    "Hugo emitted existing Portuguese UI-string and JSON-home-layout warnings."
+    "Hugo emitted existing Portuguese UI-string and JSON-home-layout warnings.",
+    "The 11 localized versions were checked for the section 2 mathematical claims and formulas described above; this record does not claim full-article line-by-line translation review."
   ]
 }

@@ -33,10 +33,10 @@ $$
 
 ¿Dónde se aloja el volumen dentro de una bola de alta dimensión? Dado que la razón de volumen entre una bola interior de radio $(1-\varepsilon)R$ y la bola total es $(1-\varepsilon)^d \le e^{-\varepsilon d}$, en dimensión $d = 1000$, incluso tomando $\varepsilon = 0.01$, el $99\%$ interior del radio apenas contiene el $0.99^{1000} \approx 0.000043$ del volumen. Es decir, <strong>más del $99.995\%$ del volumen de una esfera de alta dimensión se comprime en una finísima corteza superficial (Thin Shell) de espesor $O(1/d)$</strong>, mientras que su interior está prácticamente vacío.
 
-Del mismo modo, el área superficial presenta una extraordinaria <strong>concentración ecuatorial</strong>: fijado cualquier polo norte $\mathbf{p}$, casi toda el área de $S^{d-1}$ se concentra en una franja de anchura $\pm O(1/\sqrt{d})$ alrededor del ecuador. De aquí se sigue que dos vectores unitarios independientes elegidos al azar $\mathbf{u}, \mathbf{v} \in S^{d-1}$ tienen producto escalar $\langle \mathbf{u}, \mathbf{v} \rangle$ con varianza $1/d$ ($\mathbb{P}(|\langle \mathbf{u}, \mathbf{v} \rangle| \ge \varepsilon) \le 2e^{-d\varepsilon^2/2}$): <strong>en alta dimensión, dos vectores unitarios independientes y uniformes son casi con certeza ortogonales ($\theta \approx 90^\circ$)</strong>. Incluso la distribución normal estándar $\mathbf{x} \sim \mathcal{N}(\mathbf{0}, I_d)$ abandona su moda en el origen $\mathbf{0}$ y, por el <strong>teorema del anillo gaussiano (Gaussian Annulus Theorem)</strong>, se concentra sobre una cáscara esférica de radio $\sqrt{d} \pm O(1)$:
+Del mismo modo, el área superficial presenta una extraordinaria <strong>concentración ecuatorial</strong>: fijado cualquier polo norte $\mathbf{p}$, casi toda el área de $S^{d-1}$ se concentra en una franja de anchura $\pm O(1/\sqrt{d})$ alrededor del ecuador. De aquí se sigue que dos vectores unitarios independientes elegidos al azar $\mathbf{u}, \mathbf{v} \in S^{d-1}$ tienen producto escalar $\langle \mathbf{u}, \mathbf{v} \rangle$ con varianza $1/d$ ($\mathbb{P}(|\langle \mathbf{u}, \mathbf{v} \rangle| \ge \varepsilon) \le 2e^{-(d-1)\varepsilon^2/2}$): <strong>en alta dimensión, dos vectores unitarios independientes y uniformes son casi con certeza ortogonales ($\theta \approx 90^\circ$)</strong>. Incluso la distribución normal estándar $\mathbf{x} \sim \mathcal{N}(\mathbf{0}, I_d)$ abandona su moda en el origen $\mathbf{0}$ y, por el <strong>teorema del anillo gaussiano (Gaussian Annulus Theorem)</strong>, se concentra sobre una cáscara esférica de radio $\sqrt{d} \pm O(1)$:
 
 $$
-\mathbb{P}\!\left( \big| \langle \mathbf{u}, \mathbf{v} \rangle \big| \ge \varepsilon \right) \le 2 \exp\!\left(-\frac{d \varepsilon^2}{2}\right), \qquad \|\mathbf{x}\|_2 = \sqrt{\sum_{i=1}^d x_i^2} = \sqrt{d} \pm \mathcal{O}(1) \quad (\mathbf{x} \sim \mathcal{N}(\mathbf{0}, I_d))
+\mathbb{P}\!\left( \big| \langle \mathbf{u}, \mathbf{v} \rangle \big| \ge \varepsilon \right) \le 2 \exp\!\left(-\frac{(d-1) \varepsilon^2}{2}\right)
 $$
 
 
@@ -51,7 +51,7 @@ flowchart TD
     E["Capa gaussiana:<br/>radio ≈ √d"]
     F["El contraste de distancias<br/>tiende a cero"]
     G["Maldición dimensional:<br/>la búsqueda local empeora"]
-    H["Lema JL:<br/>m=O(ε^-2 log N)<br/>preserva distancias"]
+    H["Lema JL:<br/>m=O(ε^-2 log N)<br/>preserva distancias aproximadamente"]
     A --> B
     B --> C
     B --> D
@@ -79,7 +79,7 @@ El lema JL demuestra que proyectando linealmente $N$ puntos de $\mathbb{R}^d$ me
 | Propiedad geométrica y probabilística | Intuición en baja dimensión ($d = 2, 3$) | Realidad matemática en alta dimensión ($d \gg 100$) |
 | :--- | :--- | :--- |
 | <strong>Distribución de volumen en la esfera</strong> | Repartido entre el centro y la superficie | <strong>$>99.99\%$ concentrado en una corteza superficial de grosor $O(1/d)$</strong> |
-| <strong>Ángulo entre dos vectores aleatorios</strong> | Amplia distribución entre $0^\circ$ y $180^\circ$ | <strong>Para dos vectores unitarios independientes y uniformes en la esfera, $0<\varepsilon<1,\quad \mathbb{P}(|\langle \mathbf{u}, \mathbf{v} \rangle| < \varepsilon) \ge 1 - 2e^{-d\varepsilon^2/2}$ (casi ortogonales en alta dimensión)</strong> |
+| <strong>Ángulo entre dos vectores aleatorios</strong> | Amplia distribución entre $0^\circ$ y $180^\circ$ | <strong>Para dos vectores unitarios independientes y uniformes en la esfera, $0<\varepsilon<1,\quad \mathbb{P}(|\langle \mathbf{u}, \mathbf{v} \rangle| < \varepsilon) \ge 1 - 2e^{-(d-1)\varepsilon^2/2}$ (casi ortogonales en alta dimensión)</strong> |
 | <strong>Normal estándar $\mathcal{N}(\mathbf{0}, I_d)$</strong> | Agrupada alrededor de la media $\mathbf{0}$ | <strong>Origen vacío; masa concentrada en la cáscara de radio $\sqrt{d} \pm O(1)$</strong> |
 | <strong>Contraste $(D_{\max}-D_{\min})/D_{\min}$</strong> | Vecino cercano y lejano bien diferenciados | <strong>Bajo supuestos adecuados, incluida la distribución independiente e idéntica de coordenadas, momentos adecuados y tamaño de muestra fijo: la diferencia relativa entre el dato más cercano y el más lejano a una consulta fija tiende a $0$</strong> |
 

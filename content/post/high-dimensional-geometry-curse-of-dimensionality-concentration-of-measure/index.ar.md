@@ -33,10 +33,10 @@ $$
 
 أين يتوزع الحجم داخل كرة عالية الأبعاد؟ بما أن نسبة حجم كرة داخلية نصف قطرها $(1-\varepsilon)R$ إلى الكرة الكلية هي $(1-\varepsilon)^d \le e^{-\varepsilon d}$، ففي الفضاء ذي البُعد $d = 1000$، حتى لو أخذنا $\varepsilon = 0.01$، فإن الـ $99\%$ الداخلية من نصف القطر لا تحوي سوى $0.99^{1000} \approx 0.000043$ من الحجم! أي أن <strong>أكثر من $99.995\%$ من حجم الكرة عالية الأبعاد ينضغط في قشرة سطحية رقيقة جداً (Thin Shell) سمكها $O(1/d)$ تحت السطح مباشرة</strong>، بينما يكاد جوف الكرة يكون فارغاً تماماً!
 
-وبالمثل، تُظهر مساحة سطح الكرة الفائقة <strong>تركّزاً استوائياً</strong> مذهلاً: فعند تثبيت أي قطب شمالي $\mathbf{p}$، تتركز معظم مساحة $S^{d-1}$ في حزام ضيق عرضه $\pm O(1/\sqrt{d})$ حول خط الاستواء. وينتج عن ذلك أن أي متجهين عشوائيين مستقلين $\mathbf{u}, \mathbf{v} \in S^{d-1}$ يكون لحاصل ضربهما الداخلي $\langle \mathbf{u}, \mathbf{v} \rangle$ تباين قدره $1/d$ ($\mathbb{P}(|\langle \mathbf{u}, \mathbf{v} \rangle| \ge \varepsilon) \le 2e^{-d\varepsilon^2/2}$): <strong>في الأبعاد العالية، يكون المتجهان الوحديان المستقلان المختاران بانتظام متعامدين تقريباً ($\theta \approx 90^\circ$) باحتمال يقترب من اليقين</strong>! وحتى التوزيع الطبيعي المعياري $\mathbf{x} \sim \mathcal{N}(\mathbf{0}, I_d)$ يهجر نقطة الأصل $\mathbf{0}$ ويتركز وفق <strong>مبرهنة الحلقة الغاوسية (Gaussian Annulus Theorem)</strong> على قشرة كروية نصف قطرها $\sqrt{d} \pm O(1)$:
+وبالمثل، تُظهر مساحة سطح الكرة الفائقة <strong>تركّزاً استوائياً</strong> مذهلاً: فعند تثبيت أي قطب شمالي $\mathbf{p}$، تتركز معظم مساحة $S^{d-1}$ في حزام ضيق عرضه $\pm O(1/\sqrt{d})$ حول خط الاستواء. وينتج عن ذلك أن أي متجهين عشوائيين مستقلين $\mathbf{u}, \mathbf{v} \in S^{d-1}$ يكون لحاصل ضربهما الداخلي $\langle \mathbf{u}, \mathbf{v} \rangle$ تباين قدره $1/d$ ($\mathbb{P}(|\langle \mathbf{u}, \mathbf{v} \rangle| \ge \varepsilon) \le 2e^{-(d-1)\varepsilon^2/2}$): <strong>في الأبعاد العالية، يكون المتجهان الوحديان المستقلان المختاران بانتظام متعامدين تقريباً ($\theta \approx 90^\circ$) باحتمال يقترب من اليقين</strong>! وحتى التوزيع الطبيعي المعياري $\mathbf{x} \sim \mathcal{N}(\mathbf{0}, I_d)$ يهجر نقطة الأصل $\mathbf{0}$ ويتركز وفق <strong>مبرهنة الحلقة الغاوسية (Gaussian Annulus Theorem)</strong> على قشرة كروية نصف قطرها $\sqrt{d} \pm O(1)$:
 
 $$
-\mathbb{P}\!\left( \big| \langle \mathbf{u}, \mathbf{v} \rangle \big| \ge \varepsilon \right) \le 2 \exp\!\left(-\frac{d \varepsilon^2}{2}\right), \qquad \|\mathbf{x}\|_2 = \sqrt{\sum_{i=1}^d x_i^2} = \sqrt{d} \pm \mathcal{O}(1) \quad (\mathbf{x} \sim \mathcal{N}(\mathbf{0}, I_d))
+\mathbb{P}\!\left( \big| \langle \mathbf{u}, \mathbf{v} \rangle \big| \ge \varepsilon \right) \le 2 \exp\!\left(-\frac{(d-1) \varepsilon^2}{2}\right)
 $$
 
 
@@ -51,7 +51,7 @@ flowchart TD
     E["قشرة غاوسية:<br/>نصف قطرها √d"]
     F["تباين المسافات<br/>يؤول إلى الصفر"]
     G["لعنة الأبعاد:<br/>تضعف كفاءة أقرب جار"]
-    H["لمّة JL:<br/>m=O(ε^-2 log N)<br/>مع حفظ المسافات"]
+    H["لمّة JL:<br/>m=O(ε^-2 log N)<br/>حفظ تقريبي للمسافات"]
     A --> B
     B --> C
     B --> D
@@ -79,7 +79,7 @@ flowchart TD
 | الخاصية الهندسية والاحتمالية | الحدس في الأبعاد المنخفضة ($d = 2, 3$) | الحقيقة الرياضية في الأبعاد العالية ($d \gg 100$) |
 | :--- | :--- | :--- |
 | <strong>توزيع الحجم داخل الكرة</strong> | موزع بين المركز والسطح | <strong>$>99.99\%$ مضغوط في قشرة سطحية سمكها $O(1/d)$ (الجوف فارغ)</strong> |
-| <strong>الزاوية بين متجهين عشوائيين</strong> | موزعة على نطاق واسع من $0^\circ$ إلى $180^\circ$ | <strong>لمتجهين وحديين مستقلين وموزعين بانتظام على الكرة، $0<\varepsilon<1,\quad \mathbb{P}(|\langle \mathbf{u}, \mathbf{v} \rangle| < \varepsilon) \ge 1 - 2e^{-d\varepsilon^2/2}$ (ويقتربان من التعامد في الأبعاد العالية)</strong> |
+| <strong>الزاوية بين متجهين عشوائيين</strong> | موزعة على نطاق واسع من $0^\circ$ إلى $180^\circ$ | <strong>لمتجهين وحديين مستقلين وموزعين بانتظام على الكرة، $0<\varepsilon<1,\quad \mathbb{P}(|\langle \mathbf{u}, \mathbf{v} \rangle| < \varepsilon) \ge 1 - 2e^{-(d-1)\varepsilon^2/2}$ (ويقتربان من التعامد في الأبعاد العالية)</strong> |
 | <strong>التوزيع الطبيعي $\mathcal{N}(\mathbf{0}, I_d)$</strong> | متجمع حول المتوسط في نقطة الأصل $\mathbf{0}$ | <strong>نقطة الأصل فارغة؛ الكتلة على قشرة كروية نصف قطرها $\sqrt{d} \pm O(1)$</strong> |
 | <strong>تباين المسافات $(D_{\max}-D_{\min})/D_{\min}$</strong> | فرق واضح بين الجار الأقرب والأبعد | <strong>في ظل افتراضات مناسبة، منها استقلال وتطابق توزيع الإحداثيات وتحقق شروط العزوم، مع ثبات حجم العينة: يقترب الفرق النسبي بين أقرب نقطة وأبعدها عن استعلام ثابت من $0$</strong> |
 

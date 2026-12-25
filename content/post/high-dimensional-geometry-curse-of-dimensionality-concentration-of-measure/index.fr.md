@@ -33,10 +33,10 @@ $$
 
 Où se répartit le volume à l'intérieur d'une boule de grande dimension ? Le rapport de volume entre une boule intérieure de rayon $(1-\varepsilon)R$ et la boule totale étant $(1-\varepsilon)^d \le e^{-\varepsilon d}$, en dimension $d = 1000$, même pour $\varepsilon = 0{,}01$, les $99\%$ intérieurs du rayon ne contiennent que $0{,}99^{1000} \approx 0{,}000043$ du volume total ! Autrement dit, <strong>plus de $99{,}995\%$ du volume d'une boule de grande dimension est comprimé dans une pellicule superficielle (Thin Shell) d'épaisseur $O(1/d)$</strong>, tandis que l'intérieur est presque entièrement vide !
 
-De même, l'aire sur l'hypersphère présente une spectaculaire <strong>concentration équatoriale</strong> : pour tout pôle Nord fixé $\mathbf{p}$, la quasi-totalité de la surface de $S^{d-1}$ se concentre dans une bande de largeur $\pm O(1/\sqrt{d})$ autour de l'équateur. Il en résulte que deux vecteurs unitaires indépendants tirés uniformément au hasard $\mathbf{u}, \mathbf{v} \in S^{d-1}$ ont un produit scalaire $\langle \mathbf{u}, \mathbf{v} \rangle$ de variance $1/d$ ($\mathbb{P}(|\langle \mathbf{u}, \mathbf{v} \rangle| \ge \varepsilon) \le 2e^{-d\varepsilon^2/2}$) : <strong>en grande dimension, deux vecteurs unitaires indépendants et uniformes sont presque sûrement quasi orthogonaux ($\theta \approx 90^\circ$)</strong> ! Même la loi normale standard $\mathbf{x} \sim \mathcal{N}(\mathbf{0}, I_d)$ déserte son mode à l'origine $\mathbf{0}$ pour se concentrer, selon le <strong>théorème de l'anneau gaussien (Gaussian Annulus Theorem)</strong>, sur une coquille sphérique de rayon $\sqrt{d} \pm O(1)$ :
+De même, l'aire sur l'hypersphère présente une spectaculaire <strong>concentration équatoriale</strong> : pour tout pôle Nord fixé $\mathbf{p}$, la quasi-totalité de la surface de $S^{d-1}$ se concentre dans une bande de largeur $\pm O(1/\sqrt{d})$ autour de l'équateur. Il en résulte que deux vecteurs unitaires indépendants tirés uniformément au hasard $\mathbf{u}, \mathbf{v} \in S^{d-1}$ ont un produit scalaire $\langle \mathbf{u}, \mathbf{v} \rangle$ de variance $1/d$ ($\mathbb{P}(|\langle \mathbf{u}, \mathbf{v} \rangle| \ge \varepsilon) \le 2e^{-(d-1)\varepsilon^2/2}$) : <strong>en grande dimension, deux vecteurs unitaires indépendants et uniformes sont presque sûrement quasi orthogonaux ($\theta \approx 90^\circ$)</strong> ! Même la loi normale standard $\mathbf{x} \sim \mathcal{N}(\mathbf{0}, I_d)$ déserte son mode à l'origine $\mathbf{0}$ pour se concentrer, selon le <strong>théorème de l'anneau gaussien (Gaussian Annulus Theorem)</strong>, sur une coquille sphérique de rayon $\sqrt{d} \pm O(1)$ :
 
 $$
-\mathbb{P}\!\left( \big| \langle \mathbf{u}, \mathbf{v} \rangle \big| \ge \varepsilon \right) \le 2 \exp\!\left(-\frac{d \varepsilon^2}{2}\right), \qquad \|\mathbf{x}\|_2 = \sqrt{\sum_{i=1}^d x_i^2} = \sqrt{d} \pm \mathcal{O}(1) \quad (\mathbf{x} \sim \mathcal{N}(\mathbf{0}, I_d))
+\mathbb{P}\!\left( \big| \langle \mathbf{u}, \mathbf{v} \rangle \big| \ge \varepsilon \right) \le 2 \exp\!\left(-\frac{(d-1) \varepsilon^2}{2}\right)
 $$
 
 
@@ -51,7 +51,7 @@ flowchart TD
     E["Coquille gaussienne :<br/>rayon ≈ √d"]
     F["Le contraste des distances<br/>tend vers zéro"]
     G["Fléau dimensionnel :<br/>voisins moins nets"]
-    H["Lemme JL :<br/>m=O(ε^-2 log N)<br/>distances préservées"]
+    H["Lemme JL :<br/>m=O(ε^-2 log N)<br/>distances approximativement préservées"]
     A --> B
     B --> C
     B --> D
@@ -79,7 +79,7 @@ Ce lemme prouve qu'en projetant linéairement $N$ points de $\mathbb{R}^d$ via u
 | Propriété géométrique & probabiliste | Intuition en basse dimension ($d = 2, 3$) | Réalité mathématique en grande dimension ($d \gg 100$) |
 | :--- | :--- | :--- |
 | <strong>Répartition du volume dans la boule</strong> | Réparti entre le centre et la surface | <strong>$>99{,}99\%$ concentré dans une écorce mince d'épaisseur $O(1/d)$</strong> |
-| <strong>Angle entre deux vecteurs aléatoires</strong> | Distribué largement de $0^\circ$ à $180^\circ$ | <strong>Pour deux vecteurs unitaires indépendants et uniformes sur la sphère, $0<\varepsilon<1,\quad \mathbb{P}(|\langle \mathbf{u}, \mathbf{v} \rangle| < \varepsilon) \ge 1 - 2e^{-d\varepsilon^2/2}$ (presque orthogonaux en grande dimension)</strong> |
+| <strong>Angle entre deux vecteurs aléatoires</strong> | Distribué largement de $0^\circ$ à $180^\circ$ | <strong>Pour deux vecteurs unitaires indépendants et uniformes sur la sphère, $0<\varepsilon<1,\quad \mathbb{P}(|\langle \mathbf{u}, \mathbf{v} \rangle| < \varepsilon) \ge 1 - 2e^{-(d-1)\varepsilon^2/2}$ (presque orthogonaux en grande dimension)</strong> |
 | <strong>Loi normale standard $\mathcal{N}(\mathbf{0}, I_d)$</strong> | Concentrée autour de la moyenne $\mathbf{0}$ | <strong>Origine vide ; masse concentrée sur la coquille de rayon $\sqrt{d} \pm O(1)$</strong> |
 | <strong>Contraste $(D_{\max}-D_{\min})/D_{\min}$</strong> | Voisin proche et lointain bien distincts | <strong>Sous des hypothèses adaptées, dont des coordonnées indépendantes et identiquement distribuées, des moments adaptés et une taille d’échantillon fixe : l’écart relatif entre le point de données le plus proche et le plus lointain d’une requête fixe tend vers $0$</strong> |
 

@@ -8,21 +8,21 @@
   "scopeIncomplete": true,
   "source": {
     "file": "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.ja.md",
-    "hash": "bedff53ec70d497a4fc0afbe0c1a52b1905b5c5a396e17abb18f5b2ce76f5b5d"
+    "hash": "c1fe6a16970d39f59aba5f053594f4e94fbbdbf9c56b6c338d77113014b79cbc"
   },
   "translations": {
-    "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.ar.md": "5937e574af5ddabb64371723fb87642c6d7a2522a8cbebe131ee709c85177ded",
-    "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.de.md": "938cd03b4973cda408f8c7bfb1f935c52ddf0102cfb4e4bd54c536c286a319ba",
-    "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.en.md": "6595f09de71fc2a276e05f946ba5b99100ca87bfb1d07e1446db50d773049323",
-    "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.es.md": "37aa01ad0924c4324f504db714de56b41f7a83c9439608d6a951bc7b723e299f",
-    "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.fr.md": "8be1ac9a75c63067db470b555baf5ffc5c82228ca6743e41b51346ba0eb186cd",
-    "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.hi.md": "e2e07f057becbbd34054b0dcf4c53458a26f4b0a0a21ebd3bb6fec60cb037e02",
-    "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.id.md": "b4e58548168a2f42fefeac22b39ece6e5e1d28f273c2625c5cb0f6d2ffa60a34",
-    "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.ko.md": "9f69423dfd4726f6355936e3e1a7cd9c2218c7bb1585bfe980871ca493b7cc6f",
-    "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.pt.md": "a6b9a9481a5caccbab6b1e38b62d63c643511782e898f6f03eb3653f7cac78ea",
-    "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.ru.md": "604609af711c4c70ad1d0a5702cd3a91adf52b53b73c34ea6ed2aeb60fc4a6b3",
-    "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.zh-cn.md": "95fc64e2107dbfa1d339bdf179e11792e9a90ffd71e73c864e2bc82181634afc",
-    "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.zh-tw.md": "f219dc78ed87fbdb578117b0974de9ab6991e754b12d7373b683b76abbffb10e"
+    "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.ar.md": "d75585b3676f6745c1264c7849c8335153b95a706a969ba64fe7fef06a45baa7",
+    "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.de.md": "09d3348d223f1d4a24264fb2f6a27b18c71da267fd25d52b2d49c3fb8fb1b94a",
+    "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.en.md": "c02e0df8c316ce5a7d613e9cdbbc9e0b2e5fd276125a2c591a99be7163edb937",
+    "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.es.md": "76ff84bdd542c5dcab416c55d2452df67d4ed496f14d865a46af00ae55f8a276",
+    "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.fr.md": "283f07a0e3dc3021adb76b9379e7d73166b0d0a04362faf6803303ec533749d1",
+    "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.hi.md": "d7106ba48fa8edce749b0ea46b4feded0fb320e3285273ef288a9abc6c9c4692",
+    "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.id.md": "2f293d8eb32d8d196583dcc48764e89388362e8cdef863932b1bc93c70e4e9de",
+    "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.ko.md": "09448918397e62e2b7d20899ea837cdf2f43f96004d25c34b135e73ecd18b940",
+    "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.pt.md": "77117e728a36e0934c9a82839aa64b829c6426d8115631f5d025fe75cb8964b7",
+    "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.ru.md": "0bfc94f1458d83dd7939d809dab41111ff76adfaf5f0b0f288effd750ac92fb7",
+    "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.zh-cn.md": "18a435b27f3f1dbb529044f1ce618d826c77fef9779b8e6436b04598ec507478",
+    "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.zh-tw.md": "9b87257bc8a684bb670a0a1a7fb78f1349a869842725cecf121b973388271891"
   },
   "completedWork": [
     "Compared the hypercube-radius claim in the Japanese source, full English edition, and 11 concise localized editions. Replaced the false inference that almost all cube volume lies in tiny neighborhoods of vertices with E||X||^2=d/3 and Var(||X||^2)=4d/45, distinguishing the typical radius sqrt(d/3) from the vertex radius sqrt(d).",
@@ -55,7 +55,8 @@
     "Compared Japanese and English sections 5.1–5.3. Confirmed the sphere and Gaussian concentration bounds use distinct measures; aligned the Japanese intrinsic-dimension caveat with the English edition; clarified the JL proof skips zero-distance duplicate pairs.",
     "Rebuilt sections 5.1–5.3 edits: all 13 available editions generated; article-scoped multilingual validation passed on 146 pages; math-rendering check passed.",
     "Reviewed and aligned the full Japanese and English conclusions: made the O(1/d) shell statement quantify its constant through the exact shell fraction 1-(1-c/d)^d -> 1-e^-c; restored the strict union-bound packing capacity N < exp((d-1) epsilon^2/4) in Japanese; stated that Gaussian mass in every fixed-radius ball tends to zero; aligned the concluding examples; and corrected the Toy Models of Superposition bibliography entry and arXiv link.",
-    "Reviewed the complete section 1 in the Japanese source and English edition and compared its claims and formulas with all 11 concise localized editions. Corrected the one-mole classical phase-space coordinate count, qualified the 99.99% shell claim by its constant, replaced the false “no points at all near the Gaussian origin” claim with the fixed-radius probability limit, stated JL distortion for squared distances within 1±epsilon at high probability, repaired the broken Japanese epsilon line, and qualified the norm-squared diagram by IID coordinates. Corrected the orthant/quadrant term in Arabic, Hindi, Korean, and both Chinese editions."
+    "Reviewed the complete section 1 in the Japanese source and English edition and compared its claims and formulas with all 11 concise localized editions. Corrected the one-mole classical phase-space coordinate count, qualified the 99.99% shell claim by its constant, replaced the false “no points at all near the Gaussian origin” claim with the fixed-radius probability limit, stated JL distortion for squared distances within 1±epsilon at high probability, repaired the broken Japanese epsilon line, and qualified the norm-squared diagram by IID coordinates. Corrected the orthant/quadrant term in Arabic, Hindi, Korean, and both Chinese editions.",
+    "Rechecked section 2 in the Japanese source, full English edition, and all 11 concise translations. Fixed the Japanese inside/outside unit-ball wording, corrected the d=1000 table values in Japanese and English from the exact Gamma-function formula (volume 3.08e-886, surface area 3.08e-883, cube-volume ratio 2.87e-1187, unit-volume radius 7.683), aligned all translated sphere-cap exponents with d-1, clarified the spherical inner-product CLT scaling, corrected Gaussian fixed-radius probability statements, and removed an unjustified exact equality for Gaussian norm concentration."
   ],
   "verification": {
     "renderEvidence": "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/render-check-2026-12-25.json",

@@ -33,10 +33,10 @@ $$
 
 그렇다면 고차원 구 내부에서 부피는 어디에 분포할까요? 반지름을 $(1-\varepsilon)$배 축소한 내부 구와 전체 구의 부피비는 $(1-\varepsilon)^d \le e^{-\varepsilon d}$이므로, $d = 1000$차원 공간에서는 $\varepsilon = 0.01$만 잡아도 반지름 $99\%$ 내부 코어의 부피 비율이 $0.99^{1000} \approx 0.000043$에 불과합니다! 즉 <strong>고차원 구 부피의 $99.995\%$ 이상은 표면 바로 아래 두께 $O(1/d)$인 종잇장처럼 얇은 껍질(Thin Shell)에 압축되어 있으며</strong>, 구의 내부는 사실상 완전히 텅 비어 있습니다!
 
-마찬가지로 구면 위의 면적 측도는 <strong>적도 집중(Equatorial Concentration)</strong> 현상을 보입니다. 임의의 북극 벡터 $\mathbf{p}$를 잡으면 구면 표면적의 거의 전부가 적도면으로부터 $\pm O(1/\sqrt{d})$ 이내의 좁은 띠에 집중됩니다. 이로부터 놀라운 정리가 도출됩니다. 고차원 구면에서 독립적으로 무작위 추출한 두 단위벡터 $\mathbf{u}, \mathbf{v} \in S^{d-1}$의 내적 $\langle \mathbf{u}, \mathbf{v} \rangle$은 분산 $1/d$인 점근적 정규분포를 따르며($\mathbb{P}(|\langle \mathbf{u}, \mathbf{v} \rangle| \ge \varepsilon) \le 2e^{-d\varepsilon^2/2}$), 따라서 <strong>고차원 공간에서 독립적으로 균등 추출한 두 단위벡터는 거의 확실하게 서로 직교($\theta \approx 90^\circ$)합니다</strong>! 나아가 고차원 표준 정규분포 $\mathbf{x} \sim \mathcal{N}(\mathbf{0}, I_d)$조차 평균인 원점 $\mathbf{0}$ 근처에는 표본이 전혀 존재하지 않으며, <strong>가우스 고리 정리(Gaussian Annulus Theorem)</strong>에 의해 반지름 $\sqrt{d}$, 두께 $O(1)$인 얇은 구면 껍질 위에만 표본이 집중됩니다:
+마찬가지로 구면 위의 면적 측도는 <strong>적도 집중(Equatorial Concentration)</strong> 현상을 보입니다. 임의의 북극 벡터 $\mathbf{p}$를 잡으면 구면 표면적의 거의 전부가 적도면으로부터 $\pm O(1/\sqrt{d})$ 이내의 좁은 띠에 집중됩니다. 이로부터 놀라운 정리가 도출됩니다. 고차원 구면에서 독립적으로 무작위 추출한 두 단위벡터 $\mathbf{u}, \mathbf{v} \in S^{d-1}$의 내적 $\langle \mathbf{u}, \mathbf{v} \rangle$은 평균이 $0$, 분산이 $1/d$이며, $\sqrt{d}$를 곱한 값은 표준 정규분포로 수렴하며($\mathbb{P}(|\langle \mathbf{u}, \mathbf{v} \rangle| \ge \varepsilon) \le 2e^{-(d-1)\varepsilon^2/2}$), 따라서 <strong>고차원 공간에서 독립적으로 균등 추출한 두 단위벡터는 거의 확실하게 서로 직교($\theta \approx 90^\circ$)합니다</strong>! 나아가 고차원 표준 정규분포 $\mathbf{x} \sim \mathcal{N}(\mathbf{0}, I_d)$조차 임의의 고정 반경 $R$에 대해 원점 중심 반경 $R$ 구 안에 들어갈 확률은 $d\to\infty$일 때 $0$으로 수렴하며, <strong>가우스 고리 정리(Gaussian Annulus Theorem)</strong>에 의해 반지름 $\sqrt{d}$, 두께 $O(1)$인 얇은 구면 껍질 위에만 표본이 집중됩니다:
 
 $$
-\mathbb{P}\!\left( \big| \langle \mathbf{u}, \mathbf{v} \rangle \big| \ge \varepsilon \right) \le 2 \exp\!\left(-\frac{d \varepsilon^2}{2}\right), \qquad \|\mathbf{x}\|_2 = \sqrt{\sum_{i=1}^d x_i^2} = \sqrt{d} \pm \mathcal{O}(1) \quad (\mathbf{x} \sim \mathcal{N}(\mathbf{0}, I_d))
+\mathbb{P}\!\left( \big| \langle \mathbf{u}, \mathbf{v} \rangle \big| \ge \varepsilon \right) \le 2 \exp\!\left(-\frac{(d-1) \varepsilon^2}{2}\right)
 $$
 
 
@@ -51,7 +51,7 @@ flowchart TD
     E["가우스 껍질:<br/>반지름 ≈ √d"]
     F["거리 대비<br/>0으로 수렴"]
     G["차원의 저주:<br/>최근접 탐색 성능 저하"]
-    H["JL 보조정리:<br/>m=O(ε^-2 log N)<br/>거리를 보존"]
+    H["JL 보조정리:<br/>m=O(ε^-2 log N)<br/>거리를 근사적으로 보존"]
     A --> B
     B --> C
     B --> D
@@ -79,7 +79,7 @@ JL 보조정리는 고차원 무작위 벡터들의 직교성과 노름 집중�
 | 기하학적·확률적 속성 | 저차원 직관 ($d = 2, 3$) | 고차원 공간의 실제 수학적 법칙 ($d \gg 100$) |
 | :--- | :--- | :--- |
 | <strong>구 내부의 부피 분포</strong> | 중심부와 표면 사이에 고르게 분포 | <strong>$>99.99\%$가 표면 아래 두께 $O(1/d)$인 얇은 껍질에 집중 (내부는 빈 공간)</strong> |
-| <strong>두 무작위 단위벡터의 사이각</strong> | $0^\circ \sim 180^\circ$에 걸쳐 다양하게 분포 | <strong>구면에서 독립적으로 균등 추출한 두 단위벡터에 대해 $0<\varepsilon<1,\quad \mathbb{P}(|\langle \mathbf{u}, \mathbf{v} \rangle| < \varepsilon) \ge 1 - 2e^{-d\varepsilon^2/2}$ (고차원에서 거의 직교)</strong> |
+| <strong>두 무작위 단위벡터의 사이각</strong> | $0^\circ \sim 180^\circ$에 걸쳐 다양하게 분포 | <strong>구면에서 독립적으로 균등 추출한 두 단위벡터에 대해 $0<\varepsilon<1,\quad \mathbb{P}(|\langle \mathbf{u}, \mathbf{v} \rangle| < \varepsilon) \ge 1 - 2e^{-(d-1)\varepsilon^2/2}$ (고차원에서 거의 직교)</strong> |
 | <strong>표준 가우스 분포 $\mathcal{N}(\mathbf{0}, I_d)$</strong> | 평균인 원점 $\mathbf{0}$ 주변에 표본 밀집 | <strong>원점 근처엔 표본이 없으며 반지름 $\sqrt{d} \pm O(1)$ 구면 껍질에 집중</strong> |
 | <strong>거리 대비 $(D_{\max}-D_{\min})/D_{\min}$</strong> | 가장 가까운 점과 먼 점의 거리 차이 뚜렷 | <strong>좌표의 독립·동일 분포, 적절한 모멘트 조건, 고정된 표본 크기 등을 가정할 때, 고정된 질의점에서 가장 가까운 데이터 점과 가장 먼 데이터 점까지 거리의 상대 차이가 $0$으로 수렴</strong> |
 

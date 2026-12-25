@@ -33,10 +33,10 @@ $$
 
 如果观察一个高维球体内部，它的体积分布在哪里？由于缩放因子为 $(1-\varepsilon)$ 的内球体积与整个球体积之比为 $(1-\varepsilon)^d \le e^{-\varepsilon d}$，在 $d = 1000$ 维空间中，即使取 $\varepsilon = 0.01$，内部 $99\%$ 半径的球芯所占体积也仅有 $0.99^{1000} \approx 0.000043$！也就是说，<strong>高维球体 $99.995\%$ 以上的体积都密集挤压在表面下方厚度仅为 $O(1/d)$ 的一层极薄的“果皮”薄壳（Thin Shell）上</strong>，球体内部几乎完全是空的！
 
-同样地，球面上的测度呈现出惊人的<strong>赤道集中（Equatorial Concentration）</strong>：任意固定一个北极方向 $\mathbf{p}$，球面上绝大部分面积都集中在距离赤道平面 $\pm O(1/\sqrt{d})$ 的狭窄带内。由此直接导出一个反直觉定理：在高维空间中独立均匀随机抽取两个单位向量 $\mathbf{u}, \mathbf{v} \in S^{d-1}$，它们的内积 $\langle \mathbf{u}, \mathbf{v} \rangle$ 服从方差为 $1/d$ 的渐近正态分布，$\mathbb{P}(|\langle \mathbf{u}, \mathbf{v} \rangle| \ge \varepsilon) \le 2e^{-d\varepsilon^2/2}$。因此，<strong>高维空间中独立均匀抽取的两个单位向量几乎必然相互正交（夹角 $\theta \approx 90^\circ$）</strong>！甚至连高维标准高斯分布 $\mathbf{x} \sim \mathcal{N}(\mathbf{0}, I_d)$ 也不再聚集于原点均值（原点虽然概率密度最高，但体积微元 $r^{d-1}dr$ 为零），而是由<strong>高斯环定理（Gaussian Annulus Theorem）</strong>严格锁定在半径为 $\sqrt{d}$、宽度为 $O(1)$ 的薄球壳上：
+同样地，球面上的测度呈现出惊人的<strong>赤道集中（Equatorial Concentration）</strong>：任意固定一个北极方向 $\mathbf{p}$，球面上绝大部分面积都集中在距离赤道平面 $\pm O(1/\sqrt{d})$ 的狭窄带内。由此直接导出一个反直觉定理：在高维空间中独立均匀随机抽取两个单位向量 $\mathbf{u}, \mathbf{v} \in S^{d-1}$，它们的内积 $\langle \mathbf{u}, \mathbf{v} \rangle$ 均值为 $0$、方差为 $1/d$，乘以 $\sqrt{d}$ 后依分布收敛到标准正态分布，$\mathbb{P}(|\langle \mathbf{u}, \mathbf{v} \rangle| \ge \varepsilon) \le 2e^{-(d-1)\varepsilon^2/2}$。因此，<strong>高维空间中独立均匀抽取的两个单位向量几乎必然相互正交（夹角 $\theta \approx 90^\circ$）</strong>！甚至连高维标准高斯分布 $\mathbf{x} \sim \mathcal{N}(\mathbf{0}, I_d)$ 也不再聚集于原点均值（对任意固定半径 $R$，落入原点中心的半径 $R$ 球内的概率随 $d\to\infty$ 趋于 $0$），而是由<strong>高斯环定理（Gaussian Annulus Theorem）</strong>严格锁定在半径为 $\sqrt{d}$、宽度为 $O(1)$ 的薄球壳上：
 
 $$
-\mathbb{P}\!\left( \big| \langle \mathbf{u}, \mathbf{v} \rangle \big| \ge \varepsilon \right) \le 2 \exp\!\left(-\frac{d \varepsilon^2}{2}\right), \qquad \|\mathbf{x}\|_2 = \sqrt{\sum_{i=1}^d x_i^2} = \sqrt{d} \pm \mathcal{O}(1) \quad (\mathbf{x} \sim \mathcal{N}(\mathbf{0}, I_d))
+\mathbb{P}\!\left( \big| \langle \mathbf{u}, \mathbf{v} \rangle \big| \ge \varepsilon \right) \le 2 \exp\!\left(-\frac{(d-1) \varepsilon^2}{2}\right)
 $$
 
 
@@ -51,7 +51,7 @@ flowchart TD
     E["高斯壳层：<br/>半径约为 √d"]
     F["距离对比度<br/>趋近于零"]
     G["维数灾难：<br/>近邻搜索变难"]
-    H["JL 引理：<br/>m=O(ε^-2 log N)<br/>距离得以保留"]
+    H["JL 引理：<br/>m=O(ε^-2 log N)<br/>距离近似保留"]
     A --> B
     B --> C
     B --> D
@@ -79,7 +79,7 @@ JL引理证明：正是因为高维随机向量高度正交且模长极其稳定
 | 几何与概率属性 | 低维空间直觉 ($d = 2, 3$) | 高维空间真实物理与数学规律 ($d \gg 100$) |
 | :--- | :--- | :--- |
 | <strong>球体内部体积分布</strong> | 均匀分布在球心与表面之间 | <strong>$>99.99\%$ 集中在表面厚度 $O(1/d)$ 的薄壳上（内部全空）</strong> |
-| <strong>两个独立随机向量的夹角</strong> | 在 $0^\circ$ 到 $180^\circ$ 之间广泛分布 | <strong>对于在球面上独立均匀抽取的两个单位向量，$0<\varepsilon<1,\quad \mathbb{P}(|\langle \mathbf{u}, \mathbf{v} \rangle| < \varepsilon) \ge 1 - 2e^{-d\varepsilon^2/2}$（在高维空间中近乎正交）</strong> |
+| <strong>两个独立随机向量的夹角</strong> | 在 $0^\circ$ 到 $180^\circ$ 之间广泛分布 | <strong>对于在球面上独立均匀抽取的两个单位向量，$0<\varepsilon<1,\quad \mathbb{P}(|\langle \mathbf{u}, \mathbf{v} \rangle| < \varepsilon) \ge 1 - 2e^{-(d-1)\varepsilon^2/2}$（在高维空间中近乎正交）</strong> |
 | <strong>标准高斯分布 $\mathcal{N}(\mathbf{0}, I_d)$</strong> | 样本密集聚集在均值原点 $\mathbf{0}$ 附近 | <strong>原点附近几乎无样本，集中在半径 $\sqrt{d} \pm O(1)$ 的薄球壳上</strong> |
 | <strong>点对距离对比度 $(D_{\max}-D_{\min})/D_{\min}$</strong> | 最近邻与最远邻距离差异显著 | <strong>在适当假设下（包括坐标独立同分布、矩条件适当且样本量固定）：固定查询点到最近与最远数据点的距离相对差趋于 $0$</strong> |
 

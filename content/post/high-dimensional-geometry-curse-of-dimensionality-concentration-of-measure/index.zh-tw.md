@@ -33,10 +33,10 @@ $$
 
 如果觀察一個高維球體內部，它的體積分佈在哪裡？由於縮放因子為 $(1-\varepsilon)$ 的內球體積與整個球體積之比為 $(1-\varepsilon)^d \le e^{-\varepsilon d}$，在 $d = 1000$ 維空間中，即使取 $\varepsilon = 0.01$，內部 $99\%$ 半徑的球芯所佔體積也僅有 $0.99^{1000} \approx 0.000043$！也就是說，<strong>高維球體 $99.995\%$ 以上的體積都密集擠壓在表面下方厚度僅為 $O(1/d)$ 的一層極薄的「果皮」薄殼（Thin Shell）上</strong>，球體內部幾乎完全是空的！
 
-同樣地，球面上的測度呈現出驚人的<strong>赤道集中（Equatorial Concentration）</strong>：任意固定一個北極方向 $\mathbf{p}$，球面上絕大部分面積都集中在距離赤道平面 $\pm O(1/\sqrt{d})$ 的狹窄帶內。由此直接導出一個反直覺定理：在高維空間中獨立均勻隨機抽取兩個單位向量 $\mathbf{u}, \mathbf{v} \in S^{d-1}$，它們的內積 $\langle \mathbf{u}, \mathbf{v} \rangle$ 服從變異數為 $1/d$ 的漸近常態分佈，$\mathbb{P}(|\langle \mathbf{u}, \mathbf{v} \rangle| \ge \varepsilon) \le 2e^{-d\varepsilon^2/2}$。因此，<strong>高維空間中獨立均勻抽取的兩個單位向量幾乎必然相互正交（夾角 $\theta \approx 90^\circ$）</strong>！甚至連高維標準高斯分佈 $\mathbf{x} \sim \mathcal{N}(\mathbf{0}, I_d)$ 也不再聚集於原點平均值（原點雖然機率密度最高，但體積微元 $r^{d-1}dr$ 為零），而是由<strong>高斯環定理（Gaussian Annulus Theorem）</strong>嚴格鎖定在半徑為 $\sqrt{d}$、寬度為 $O(1)$ 的薄球殼上：
+同樣地，球面上的測度呈現出驚人的<strong>赤道集中（Equatorial Concentration）</strong>：任意固定一個北極方向 $\mathbf{p}$，球面上絕大部分面積都集中在距離赤道平面 $\pm O(1/\sqrt{d})$ 的狹窄帶內。由此直接導出一個反直覺定理：在高維空間中獨立均勻隨機抽取兩個單位向量 $\mathbf{u}, \mathbf{v} \in S^{d-1}$，它們的內積 $\langle \mathbf{u}, \mathbf{v} \rangle$ 平均值為 $0$、變異數為 $1/d$，乘以 $\sqrt{d}$ 後依分佈收斂至標準常態分佈，$\mathbb{P}(|\langle \mathbf{u}, \mathbf{v} \rangle| \ge \varepsilon) \le 2e^{-(d-1)\varepsilon^2/2}$。因此，<strong>高維空間中獨立均勻抽取的兩個單位向量幾乎必然相互正交（夾角 $\theta \approx 90^\circ$）</strong>！甚至連高維標準高斯分佈 $\mathbf{x} \sim \mathcal{N}(\mathbf{0}, I_d)$ 也不再聚集於原點平均值（對任意固定半徑 $R$，落入原點中心半徑 $R$ 球內的機率隨 $d\to\infty$ 趨近 $0$），而是由<strong>高斯環定理（Gaussian Annulus Theorem）</strong>嚴格鎖定在半徑為 $\sqrt{d}$、寬度為 $O(1)$ 的薄球殼上：
 
 $$
-\mathbb{P}\!\left( \big| \langle \mathbf{u}, \mathbf{v} \rangle \big| \ge \varepsilon \right) \le 2 \exp\!\left(-\frac{d \varepsilon^2}{2}\right), \qquad \|\mathbf{x}\|_2 = \sqrt{\sum_{i=1}^d x_i^2} = \sqrt{d} \pm \mathcal{O}(1) \quad (\mathbf{x} \sim \mathcal{N}(\mathbf{0}, I_d))
+\mathbb{P}\!\left( \big| \langle \mathbf{u}, \mathbf{v} \rangle \big| \ge \varepsilon \right) \le 2 \exp\!\left(-\frac{(d-1) \varepsilon^2}{2}\right)
 $$
 
 
@@ -51,7 +51,7 @@ flowchart TD
     E["高斯殼層：<br/>半徑約為 √d"]
     F["距離對比度<br/>趨近於零"]
     G["維度災難：<br/>近鄰搜尋變難"]
-    H["JL 引理：<br/>m=O(ε^-2 log N)<br/>距離得以保留"]
+    H["JL 引理：<br/>m=O(ε^-2 log N)<br/>距離近似保留"]
     A --> B
     B --> C
     B --> D
@@ -79,7 +79,7 @@ JL引理證明：正是因為高維隨機向量高度正交且模長極其穩定
 | 幾何與機率屬性 | 低維空間直覺 ($d = 2, 3$) | 高維空間真實物理與數學規律 ($d \gg 100$) |
 | :--- | :--- | :--- |
 | <strong>球體內部體積分佈</strong> | 均勻分佈在球心與表面之間 | <strong>$>99.99\%$ 集中在表面厚度 $O(1/d)$ 的薄殼上（內部全空）</strong> |
-| <strong>兩個獨立隨機向量的夾角</strong> | 在 $0^\circ$ 到 $180^\circ$ 之間廣泛分佈 | <strong>對於在球面上獨立均勻抽取的兩個單位向量，$0<\varepsilon<1,\quad \mathbb{P}(|\langle \mathbf{u}, \mathbf{v} \rangle| < \varepsilon) \ge 1 - 2e^{-d\varepsilon^2/2}$（在高維空間中近乎正交）</strong> |
+| <strong>兩個獨立隨機向量的夾角</strong> | 在 $0^\circ$ 到 $180^\circ$ 之間廣泛分佈 | <strong>對於在球面上獨立均勻抽取的兩個單位向量，$0<\varepsilon<1,\quad \mathbb{P}(|\langle \mathbf{u}, \mathbf{v} \rangle| < \varepsilon) \ge 1 - 2e^{-(d-1)\varepsilon^2/2}$（在高維空間中近乎正交）</strong> |
 | <strong>標準高斯分佈 $\mathcal{N}(\mathbf{0}, I_d)$</strong> | 樣本密集聚集在平均值原點 $\mathbf{0}$ 附近 | <strong>原點附近幾乎無樣本，集中在半徑 $\sqrt{d} \pm O(1)$ 的薄球殼上</strong> |
 | <strong>點對距離對比度 $(D_{\max}-D_{\min})/D_{\min}$</strong> | 最近鄰與最遠鄰距離差異顯著 | <strong>在適當假設下（包括座標獨立同分布、動差條件適當且樣本量固定）：固定查詢點到最近與最遠資料點的距離相對差趨近 $0$</strong> |
 

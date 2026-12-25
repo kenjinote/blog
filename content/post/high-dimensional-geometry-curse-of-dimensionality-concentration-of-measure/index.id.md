@@ -33,10 +33,10 @@ $$
 
 Di manakah letak volume di dalam bola berdimensi tinggi? Karena rasio volume bola dalam berjari-jari $(1-\varepsilon)R$ terhadap bola utuh adalah $(1-\varepsilon)^d \le e^{-\varepsilon d}$, pada dimensi $d = 1000$, bahkan untuk $\varepsilon = 0,01$, bagian $99\%$ jari-jari terdalam hanya memuat $0,99^{1000} \approx 0,000043$ dari total volume! Artinya, <strong>lebih dari $99,995\%$ volume bola berdimensi tinggi terperas di dalam lapisan kulit tipis (Thin Shell) setebal $O(1/d)$ tepat di bawah permukaan</strong>, sedangkan bagian dalamnya nyaris kosong melompong!
 
-Demikian pula, luas permukaan hipersfera menunjukkan <strong>konsentrasi ekuatorial</strong> yang ekstrem: untuk kutub utara $\mathbf{p}$ mana pun, hampir seluruh luas permukaan $S^{d-1}$ terkonsentrasi di sabuk sempit selebar $\pm O(1/\sqrt{d})$ di sekitar khatulistiwa. Akibatnya, dua vektor satuan acak independen $\mathbf{u}, \mathbf{v} \in S^{d-1}$ memiliki hasil kali dalam $\langle \mathbf{u}, \mathbf{v} \rangle$ dengan varians $1/d$ ($\mathbb{P}(|\langle \mathbf{u}, \mathbf{v} \rangle| \ge \varepsilon) \le 2e^{-d\varepsilon^2/2}$): <strong>di dimensi tinggi, dua vektor satuan yang dipilih secara independen dan seragam hampir pasti saling tegak lurus ($\theta \approx 90^\circ$)</strong>! Bahkan distribusi Gaussian standar $\mathbf{x} \sim \mathcal{N}(\mathbf{0}, I_d)$ meninggalkan titik asalnya $\mathbf{0}$ dan menurut <strong>teorema cincin Gaussian (Gaussian Annulus Theorem)</strong> terkonsentrasi pada cangkang bola berjari-jari $\sqrt{d} \pm O(1)$:
+Demikian pula, luas permukaan hipersfera menunjukkan <strong>konsentrasi ekuatorial</strong> yang ekstrem: untuk kutub utara $\mathbf{p}$ mana pun, hampir seluruh luas permukaan $S^{d-1}$ terkonsentrasi di sabuk sempit selebar $\pm O(1/\sqrt{d})$ di sekitar khatulistiwa. Akibatnya, dua vektor satuan acak independen $\mathbf{u}, \mathbf{v} \in S^{d-1}$ memiliki hasil kali dalam $\langle \mathbf{u}, \mathbf{v} \rangle$ dengan varians $1/d$ ($\mathbb{P}(|\langle \mathbf{u}, \mathbf{v} \rangle| \ge \varepsilon) \le 2e^{-(d-1)\varepsilon^2/2}$): <strong>di dimensi tinggi, dua vektor satuan yang dipilih secara independen dan seragam hampir pasti saling tegak lurus ($\theta \approx 90^\circ$)</strong>! Bahkan distribusi Gaussian standar $\mathbf{x} \sim \mathcal{N}(\mathbf{0}, I_d)$ meninggalkan titik asalnya $\mathbf{0}$ dan menurut <strong>teorema cincin Gaussian (Gaussian Annulus Theorem)</strong> terkonsentrasi pada cangkang bola berjari-jari $\sqrt{d} \pm O(1)$:
 
 $$
-\mathbb{P}\!\left( \big| \langle \mathbf{u}, \mathbf{v} \rangle \big| \ge \varepsilon \right) \le 2 \exp\!\left(-\frac{d \varepsilon^2}{2}\right), \qquad \|\mathbf{x}\|_2 = \sqrt{\sum_{i=1}^d x_i^2} = \sqrt{d} \pm \mathcal{O}(1) \quad (\mathbf{x} \sim \mathcal{N}(\mathbf{0}, I_d))
+\mathbb{P}\!\left( \big| \langle \mathbf{u}, \mathbf{v} \rangle \big| \ge \varepsilon \right) \le 2 \exp\!\left(-\frac{(d-1) \varepsilon^2}{2}\right)
 $$
 
 
@@ -51,7 +51,7 @@ flowchart TD
     E["Selubung Gaussian:<br/>radius ≈ √d"]
     F["Kontras jarak<br/>menuju nol"]
     G["Kutukan dimensi:<br/>pencarian tetangga melemah"]
-    H["Lemma JL:<br/>m=O(ε^-2 log N)<br/>jarak tetap terjaga"]
+    H["Lemma JL:<br/>m=O(ε^-2 log N)<br/>jarak hampir tetap terjaga"]
     A --> B
     B --> C
     B --> D
@@ -79,7 +79,7 @@ Lema JL membuktikan bahwa memproyeksikan $N$ titik di $\mathbb{R}^d$ secara line
 | Sifat Geometris & Probabilistik | Intuisi Dimensi Rendah ($d = 2, 3$) | Realitas Matematika Dimensi Tinggi ($d \gg 100$) |
 | :--- | :--- | :--- |
 | <strong>Distribusi Volume Bola</strong> | Merata antara pusat dan permukaan | <strong>$>99,99\%$ terkonsentrasi di kulit tipis setebal $O(1/d)$</strong> |
-| <strong>Sudut Dua Vektor Acak</strong> | Tersebar luas dari $0^\circ$ hingga $180^\circ$ | <strong>Untuk dua vektor satuan yang dipilih secara independen dan seragam pada bola, $0<\varepsilon<1,\quad \mathbb{P}(|\langle \mathbf{u}, \mathbf{v} \rangle| < \varepsilon) \ge 1 - 2e^{-d\varepsilon^2/2}$ (hampir ortogonal pada dimensi tinggi)</strong> |
+| <strong>Sudut Dua Vektor Acak</strong> | Tersebar luas dari $0^\circ$ hingga $180^\circ$ | <strong>Untuk dua vektor satuan yang dipilih secara independen dan seragam pada bola, $0<\varepsilon<1,\quad \mathbb{P}(|\langle \mathbf{u}, \mathbf{v} \rangle| < \varepsilon) \ge 1 - 2e^{-(d-1)\varepsilon^2/2}$ (hampir ortogonal pada dimensi tinggi)</strong> |
 | <strong>Gaussian Standar $\mathcal{N}(\mathbf{0}, I_d)$</strong> | Mengumpul di sekitar rata-rata $\mathbf{0}$ | <strong>Titik asal kosong; massa berada di cangkang berjari-jari $\sqrt{d} \pm O(1)$</strong> |
 | <strong>Kontras $(D_{\max}-D_{\min})/D_{\min}$</strong> | Tetangga terdekat & terjauh sangat berbeda | <strong>Dengan asumsi yang sesuai, termasuk koordinat independen-identik, momen yang sesuai, dan ukuran sampel tetap: selisih relatif jarak titik data terdekat dan terjauh dari satu kueri tetap menuju $0$</strong> |
 
