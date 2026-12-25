@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "checkedAt": "2026-12-25",
+  "reviewer": "Codex (AI)",
+  "scope": "Localized summary section 2 in all 11 available translations, compared with Japanese and full English section 3 on measure concentration.",
+  "locales": [
+    "ar",
+    "de",
+    "es",
+    "fr",
+    "hi",
+    "id",
+    "ko",
+    "pt",
+    "ru",
+    "zh-cn",
+    "zh-tw"
+  ],
+  "reviewFindings": [
+    "Preserved the distinction between pointwise Gaussian density at the origin and radial probability mass.",
+    "Made the limiting claim explicit: for every fixed R>0, P(||X||_2 <= R) tends to zero as d tends to infinity; Korean and both Chinese editions already stated this and were retained.",
+    "Checked that the sphere inner-product variance is 1/d, and where the CLT is stated, sqrt(d) times the inner product converges to N(0,1); the spherical-cap tail exponent uses d-1 in every edition.",
+    "Removed a duplicated and internally contradictory k-NN sentence in Russian.",
+    "Rechecked the translated diagram statements for thin-shell concentration, equatorial concentration, Gaussian radius, distance contrast, and approximate JL distance preservation."
+  ],
+  "build": {
+    "result": "passed",
+    "mode": "Hugo article-scoped build; 13 available article editions generated",
+    "articleScopedMultilingualValidation": "passed on all 13 article pages: canonical URLs, unique self hreflang, reciprocal alternates, and matching language selector",
+    "mathRenderingCheck": "passed: python scripts/test_math_rendering.py",
+    "fixedRadiusFormula": "Fixed-radius Gaussian probability claim verified in rendered HTML for all 11 concise translations; present as an equation in eight locales and as localized prose in Korean and both Chinese editions."
+  },
+  "limitations": [
+    "This covers the concise concentration summary section only, not full-article line-by-line translation review.",
+    "No native-speaker review was performed.",
+    "No Thai edition exists for this article.",
+    "Hugo emitted existing warnings for the missing search/archive layouts, JSON home layout, and Portuguese UI strings."
+  ]
+}
