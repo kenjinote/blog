@@ -1,0 +1,686 @@
+[
+  {
+    "lang": "ar",
+    "diagrams": 1,
+    "equations": 75,
+    "mathErrors": 0,
+    "diagramErrors": 0,
+    "diagramErrorDetails": [],
+    "diagramEdgeMarkers": [
+      [
+        null,
+        "url(#mermaid-1798204008026_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204008026_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204008026_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204008026_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204008026_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204008026_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204008026_flowchart-v2-pointEnd)"
+      ]
+    ],
+    "duplicateIds": 0,
+    "duplicateIdValues": [],
+    "path": "ar/p/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.html",
+    "expectedDiagrams": 1,
+    "httpStatus": 200,
+    "pageErrors": []
+  },
+  {
+    "lang": "de",
+    "diagrams": 1,
+    "equations": 76,
+    "mathErrors": 0,
+    "diagramErrors": 0,
+    "diagramErrorDetails": [],
+    "diagramEdgeMarkers": [
+      [
+        null,
+        "url(#mermaid-1798204009326_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204009326_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204009326_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204009326_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204009326_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204009326_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204009326_flowchart-v2-pointEnd)"
+      ]
+    ],
+    "duplicateIds": 0,
+    "duplicateIdValues": [],
+    "path": "de/p/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.html",
+    "expectedDiagrams": 1,
+    "httpStatus": 200,
+    "pageErrors": []
+  },
+  {
+    "lang": "en",
+    "diagrams": 2,
+    "equations": 651,
+    "mathErrors": 0,
+    "diagramErrors": 0,
+    "diagramErrorDetails": [],
+    "diagramEdgeMarkers": [
+      [
+        null,
+        "url(#mermaid-1798204011384_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204011384_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204011384_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204011384_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204011384_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204011384_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204011384_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204011384_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204011384_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204011384_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204011384_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204011384_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204011384_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204011384_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204011384_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204011531_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204011531_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204011531_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204011531_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204011531_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204011531_flowchart-v2-pointEnd)"
+      ]
+    ],
+    "duplicateIds": 0,
+    "duplicateIdValues": [],
+    "path": "en/p/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.html",
+    "expectedDiagrams": 2,
+    "httpStatus": 200,
+    "pageErrors": []
+  },
+  {
+    "lang": "es",
+    "diagrams": 1,
+    "equations": 77,
+    "mathErrors": 0,
+    "diagramErrors": 0,
+    "diagramErrorDetails": [],
+    "diagramEdgeMarkers": [
+      [
+        null,
+        "url(#mermaid-1798204012870_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204012870_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204012870_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204012870_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204012870_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204012870_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204012870_flowchart-v2-pointEnd)"
+      ]
+    ],
+    "duplicateIds": 0,
+    "duplicateIdValues": [],
+    "path": "es/p/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.html",
+    "expectedDiagrams": 1,
+    "httpStatus": 200,
+    "pageErrors": []
+  },
+  {
+    "lang": "fr",
+    "diagrams": 1,
+    "equations": 76,
+    "mathErrors": 0,
+    "diagramErrors": 0,
+    "diagramErrorDetails": [],
+    "diagramEdgeMarkers": [
+      [
+        null,
+        "url(#mermaid-1798204014152_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204014152_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204014152_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204014152_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204014152_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204014152_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204014152_flowchart-v2-pointEnd)"
+      ]
+    ],
+    "duplicateIds": 0,
+    "duplicateIdValues": [],
+    "path": "fr/p/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.html",
+    "expectedDiagrams": 1,
+    "httpStatus": 200,
+    "pageErrors": []
+  },
+  {
+    "lang": "hi",
+    "diagrams": 1,
+    "equations": 77,
+    "mathErrors": 0,
+    "diagramErrors": 0,
+    "diagramErrorDetails": [],
+    "diagramEdgeMarkers": [
+      [
+        null,
+        "url(#mermaid-1798204015498_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204015498_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204015498_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204015498_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204015498_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204015498_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204015498_flowchart-v2-pointEnd)"
+      ]
+    ],
+    "duplicateIds": 0,
+    "duplicateIdValues": [],
+    "path": "hi/p/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.html",
+    "expectedDiagrams": 1,
+    "httpStatus": 200,
+    "pageErrors": []
+  },
+  {
+    "lang": "id",
+    "diagrams": 1,
+    "equations": 77,
+    "mathErrors": 0,
+    "diagramErrors": 0,
+    "diagramErrorDetails": [],
+    "diagramEdgeMarkers": [
+      [
+        null,
+        "url(#mermaid-1798204016757_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204016757_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204016757_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204016757_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204016757_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204016757_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204016757_flowchart-v2-pointEnd)"
+      ]
+    ],
+    "duplicateIds": 0,
+    "duplicateIdValues": [],
+    "path": "id/p/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.html",
+    "expectedDiagrams": 1,
+    "httpStatus": 200,
+    "pageErrors": []
+  },
+  {
+    "lang": "ko",
+    "diagrams": 1,
+    "equations": 79,
+    "mathErrors": 0,
+    "diagramErrors": 0,
+    "diagramErrorDetails": [],
+    "diagramEdgeMarkers": [
+      [
+        null,
+        "url(#mermaid-1798204018178_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204018178_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204018178_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204018178_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204018178_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204018178_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204018178_flowchart-v2-pointEnd)"
+      ]
+    ],
+    "duplicateIds": 0,
+    "duplicateIdValues": [],
+    "path": "ko/p/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.html",
+    "expectedDiagrams": 1,
+    "httpStatus": 200,
+    "pageErrors": []
+  },
+  {
+    "lang": "ja",
+    "diagrams": 2,
+    "equations": 610,
+    "mathErrors": 0,
+    "diagramErrors": 0,
+    "diagramErrorDetails": [],
+    "diagramEdgeMarkers": [
+      [
+        null,
+        "url(#mermaid-1798204020176_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204020176_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204020176_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204020176_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204020176_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204020176_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204020176_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204020176_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204020176_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204020176_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204020176_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204020176_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204020176_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204020176_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204020176_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204020470_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204020470_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204020470_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204020470_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204020470_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204020470_flowchart-v2-pointEnd)"
+      ]
+    ],
+    "duplicateIds": 0,
+    "duplicateIdValues": [],
+    "path": "p/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.html",
+    "expectedDiagrams": 2,
+    "httpStatus": 200,
+    "pageErrors": []
+  },
+  {
+    "lang": "pt",
+    "diagrams": 1,
+    "equations": 77,
+    "mathErrors": 0,
+    "diagramErrors": 0,
+    "diagramErrorDetails": [],
+    "diagramEdgeMarkers": [
+      [
+        null,
+        "url(#mermaid-1798204021781_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204021781_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204021781_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204021781_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204021781_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204021781_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204021781_flowchart-v2-pointEnd)"
+      ]
+    ],
+    "duplicateIds": 0,
+    "duplicateIdValues": [],
+    "path": "pt/p/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.html",
+    "expectedDiagrams": 1,
+    "httpStatus": 200,
+    "pageErrors": []
+  },
+  {
+    "lang": "ru",
+    "diagrams": 1,
+    "equations": 78,
+    "mathErrors": 0,
+    "diagramErrors": 0,
+    "diagramErrorDetails": [],
+    "diagramEdgeMarkers": [
+      [
+        null,
+        "url(#mermaid-1798204023086_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204023086_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204023086_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204023086_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204023086_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204023086_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204023086_flowchart-v2-pointEnd)"
+      ]
+    ],
+    "duplicateIds": 0,
+    "duplicateIdValues": [],
+    "path": "ru/p/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.html",
+    "expectedDiagrams": 1,
+    "httpStatus": 200,
+    "pageErrors": []
+  },
+  {
+    "lang": "zh-cn",
+    "diagrams": 1,
+    "equations": 80,
+    "mathErrors": 0,
+    "diagramErrors": 0,
+    "diagramErrorDetails": [],
+    "diagramEdgeMarkers": [
+      [
+        null,
+        "url(#mermaid-1798204024459_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204024459_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204024459_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204024459_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204024459_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204024459_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204024459_flowchart-v2-pointEnd)"
+      ]
+    ],
+    "duplicateIds": 0,
+    "duplicateIdValues": [],
+    "path": "zh-cn/p/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.html",
+    "expectedDiagrams": 1,
+    "httpStatus": 200,
+    "pageErrors": []
+  },
+  {
+    "lang": "zh-tw",
+    "diagrams": 1,
+    "equations": 80,
+    "mathErrors": 0,
+    "diagramErrors": 0,
+    "diagramErrorDetails": [],
+    "diagramEdgeMarkers": [
+      [
+        null,
+        "url(#mermaid-1798204025787_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204025787_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204025787_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204025787_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204025787_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204025787_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798204025787_flowchart-v2-pointEnd)"
+      ]
+    ],
+    "duplicateIds": 0,
+    "duplicateIdValues": [],
+    "path": "zh-tw/p/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.html",
+    "expectedDiagrams": 1,
+    "httpStatus": 200,
+    "pageErrors": []
+  }
+]

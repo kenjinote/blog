@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.es.md": {
+      "source": "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.ja.md",
+      "sourceHash": "2954f7daf8a6ef03367f3276cedc31a1141c54f03e9c6679aec89d40d395ecea",
+      "translation": "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.es.md",
+      "translationHash": "0a57f38323d9d3ae27b7a348d278480b77c4b5f69085e6ed6d4bed056176985c",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scope": "Complete text currently present in the concise Spanish edition: four sections, comparison table, three displayed math blocks, and one localized Mermaid diagram, compared with the corresponding Japanese and English claims. Does not attest full-article coverage.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all four current sections on ball/hypercube geometry, concentration, distance contrast/hubness, and manifold/JL methods. Clarified that the JL guarantee applies to a finite set and holds with high probability."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked high-dimensional ball and hypercube, thin-shell and equatorial concentration, Gaussian annulus, distance contrast, hubness, manifold hypothesis, and Johnson-Lindenstrauss terminology."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked all three displayed math blocks and inline claims: fixed-fraction shell thickness, fixed-radius Gaussian probability, distance-contrast assumptions, and JL dimension and high-probability statement."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code. Reviewed the one localized Mermaid overview for parity with the concise edition."
+        },
+        "links": {
+          "status": "checked",
+          "note": "No outbound URLs or bibliography are present. The source sections 5 and 6 and seven bibliography URLs are omitted; full-article link coverage remains incomplete."
+        }
+      },
+      "summary": "Reviewed all text currently present in the concise Spanish edition. Clarified the JL finite-set, high-probability guarantee and corrected the casing in the thin-shell paragraph. The edition omits source sections 5 and 6 and its bibliography; this is not a full-article attestation.",
+      "limitations": [
+        "AI review; native Spanish editorial signoff pending.",
+        "This concise edition omits full source sections 5 and 6 and all bibliography links."
+      ]
+    }
+  }
+}

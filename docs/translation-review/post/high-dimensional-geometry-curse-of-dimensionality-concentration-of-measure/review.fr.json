@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.fr.md": {
+      "source": "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.ja.md",
+      "sourceHash": "2954f7daf8a6ef03367f3276cedc31a1141c54f03e9c6679aec89d40d395ecea",
+      "translation": "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.fr.md",
+      "translationHash": "c497bc04d3bcdadf4cf99f978a58eb88cb92706456af723848cd1549ce2fece7",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scope": "Complete text currently present in the concise French edition: four sections, comparison table, three displayed math blocks, and one localized Mermaid diagram, compared with corresponding Japanese and English claims. This does not attest full-article coverage.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all four current sections on ball/hypercube geometry, concentration, distance contrast/hubness, and manifold/JL methods. Corrected the thin-shell paragraph capitalization and made the JL high-probability scope explicit."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked high-dimensional ball/hypercube, thin-shell and equatorial concentration, Gaussian annulus, distance contrast, hubness, manifold hypothesis, and Johnson-Lindenstrauss terminology."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked all three displayed math blocks and inline claims: fixed-fraction shell thickness, fixed-radius Gaussian probability, distance-contrast assumptions, and JL finite-set bound with independent standard Gaussian entries and high-probability preservation."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code is present. Reviewed the single localized Mermaid overview for parity with the concise edition."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The concise edition has no outbound URLs or bibliography. Source sections 5 and 6 and seven bibliography links are omitted, so full-article link coverage remains incomplete."
+        }
+      },
+      "summary": "Reviewed all text currently present in the concise French edition and corrected JL scope and probability wording. This four-section summary omits source sections 5 and 6 and the bibliography; this is not a full-article attestation.",
+      "limitations": [
+        "AI review; native French editorial signoff pending.",
+        "This concise edition omits source sections 5 and 6 and all bibliography links."
+      ]
+    }
+  }
+}

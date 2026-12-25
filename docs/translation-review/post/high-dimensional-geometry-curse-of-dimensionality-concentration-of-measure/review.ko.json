@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.ko.md": {
+      "source": "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.ja.md",
+      "sourceHash": "2954f7daf8a6ef03367f3276cedc31a1141c54f03e9c6679aec89d40d395ecea",
+      "translation": "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.ko.md",
+      "translationHash": "69262acacb1008824d273996522c7c0f952d0034e0864d5603de3145a15f6322",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scope": "Complete text currently present in the concise Korean edition: four sections, comparison table, three displayed math blocks, and one localized Mermaid diagram, compared with corresponding Japanese and English claims. Does not attest full-article coverage.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all four sections on ball/hypercube geometry, measure concentration, distance contrast/hubness, and manifold/JL methods. Replaced the absolute claim that samples never occur near the Gaussian origin with the fixed-radius probability limit."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked high-dimensional ball and cube, shell/equatorial concentration, Gaussian annulus, quasi-orthogonality, distance contrast, hubness, manifold hypothesis, and JL terminology."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked three displayed formula blocks and inline claims. Verified fixed-fraction shell thickness, Gaussian fixed-radius probability, and finite-set JL distance preservation; distinguished the d=1000 shell example. Rechecked the reconstructed Gaussian comparison-table row in the current file."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code. Reviewed the single localized Mermaid overview for parity with the concise article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "No outbound links or bibliography are present. The source reference section and its seven URLs are omitted, so full-article link coverage remains incomplete."
+        }
+      },
+      "summary": "Reviewed all current Korean summary text and corrected thin-shell, Gaussian fixed-radius, and JL guarantee scope statements. This edition contains four summary sections and omits source sections 5 and 6 and the bibliography; this is not a full-article attestation.",
+      "limitations": [
+        "AI review; native Korean editorial signoff pending.",
+        "The concise edition omits source sections 5 and 6 and all bibliography links."
+      ]
+    }
+  }
+}

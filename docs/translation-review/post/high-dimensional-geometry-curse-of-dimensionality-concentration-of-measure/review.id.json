@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.id.md": {
+      "source": "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.ja.md",
+      "sourceHash": "2954f7daf8a6ef03367f3276cedc31a1141c54f03e9c6679aec89d40d395ecea",
+      "translation": "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.id.md",
+      "translationHash": "7db04fa9b355e07ad494e274361a8e46467b73119e67702b4cc85d3af21d0fa7",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scope": "Complete text currently present in the concise Indonesian edition: four sections, comparison table, three displayed math blocks, and one localized Mermaid diagram, compared with corresponding Japanese and English claims. This does not attest full-article coverage.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all four current sections covering ball and hypercube geometry, concentration, distance contrast and hubness, and manifold/JL methods. Clarified that the JL guarantee applies to a finite set and preserves pairwise squared distances with high probability."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Indonesian terminology for high-dimensional geometry, thin-shell and equatorial concentration, Gaussian annulus, distance contrast, hubness, manifold hypothesis, and Johnson-Lindenstrauss lemma."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the three displayed math blocks and inline claims, including fixed-fraction shell thickness, fixed-radius Gaussian probability, distance-contrast assumptions, and JL dimension and probability wording."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code is present. Reviewed the single localized Mermaid overview for parity with the concise edition and aligned its JL label with the text."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The concise edition has no outbound URLs or bibliography. Source sections 5 and 6 and seven bibliography links are omitted, so full-article link coverage remains incomplete."
+        }
+      },
+      "summary": "Reviewed all text currently present in the concise Indonesian edition and made the finite-set, high-probability JL guarantee explicit in the text and diagram. This four-section summary omits source sections 5 and 6 and the bibliography; this is not a full-article attestation.",
+      "limitations": [
+        "AI review; native Indonesian editorial signoff pending.",
+        "This concise edition omits source sections 5 and 6 and all bibliography links."
+      ]
+    }
+  }
+}

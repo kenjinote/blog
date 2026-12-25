@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "checkedAt": "2026-12-25",
+  "reviewer": "Codex (AI)",
+  "scope": "Sections 5.1–5.3, Japanese source and full English edition, with the 13-edition article bundle rebuilt",
+  "build": {
+    "result": "passed",
+    "availableEditionsGenerated": 13,
+    "articleScopedMultilingualValidation": "passed on 146 pages",
+    "mathRenderingCheck": "passed"
+  },
+  "reviewFindings": [
+    "Section 5.1 distinguishes unit-sphere Lévy concentration from dimension-free Gaussian concentration and states their respective centers and assumptions.",
+    "Added the English edition's caveat that intrinsic-dimension estimates depend on dataset, metric, and estimation method.",
+    "Clarified in the JL proof that zero-distance duplicate pairs need no normalization and are preserved trivially.",
+    "Checked the JL sufficient-dimension expression, the N=1,000,000 and epsilon=0.1 example, the chi-square tail exponent, and the union-bound strictness."
+  ],
+  "primarySources": [
+    {
+      "title": "Extensions of Lipschitz Mappings into a Hilbert Space",
+      "authors": "Johnson and Lindenstrauss",
+      "url": "https://web.stanford.edu/class/cs114/readings/JL-Johnson.pdf",
+      "checkedClaims": ["The 1984 paper's geometric lemma gives a target dimension logarithmic in the number of points for fixed distortion."]
+    },
+    {
+      "title": "Local Polynomial Regression on Unknown Manifolds",
+      "authors": "Bickel and Li",
+      "url": "https://www.stat.berkeley.edu/~bickel/Bickel_Li_LPRoUM.pdf",
+      "checkedClaims": ["Under their assumptions, local polynomial regression adapts to smooth lower-dimensional structure."]
+    },
+    {
+      "title": "Sample Complexity of Testing the Manifold Hypothesis",
+      "authors": "Narayanan and Mitter",
+      "url": "https://papers.neurips.cc/paper_files/paper/2010/file/8a1e808b55fde9455cb3d8857ed88389-Paper.pdf",
+      "checkedClaims": ["With bounds on dimension, volume, and curvature, their manifold-fitting sample complexity is independent of ambient dimension."]
+    }
+  ],
+  "limitations": [
+    "No browser-level visual review was performed during this scoped rebuild.",
+    "The 11 concise editions have not been fully compared line by line.",
+    "Hugo still emits Portuguese UI-string and JSON-home-layout warnings."
+  ]
+}

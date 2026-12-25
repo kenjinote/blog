@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.de.md": {
+      "source": "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.ja.md",
+      "sourceHash": "2954f7daf8a6ef03367f3276cedc31a1141c54f03e9c6679aec89d40d395ecea",
+      "translation": "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.de.md",
+      "translationHash": "3970c1e48fd56a9197ebf42b4a96958495d139e520a02c453160ea56b5225058",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scope": "Complete text currently present in the concise German edition: four sections, comparison table, three displayed math blocks, and one localized Mermaid diagram, compared with the corresponding Japanese and English claims. Does not attest full-article coverage.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all four sections on ball and hypercube geometry, concentration, distance contrast/hubness, and manifold/JL methods. Corrected the JL claim to say approximate pairwise-distance preservation with high probability for finite sets."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked high-dimensional ball and hypercube, thin-shell and equatorial concentration, Gaussian annulus, distance contrast, hubness, manifold hypothesis, and Johnson-Lindenstrauss terminology."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked all three displayed formula blocks and inline claims. Verified the fixed-volume-fraction shell thickness, fixed-radius Gaussian limit, distance-contrast assumptions, and JL dimension/probability statement. The Gaussian projection matrix distribution is stated."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code is present. Reviewed the single localized Mermaid overview against the concise edition."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The concise edition contains no outbound links or bibliography. The source sections 5 and 6 and seven bibliography URLs are omitted, so full-article link coverage is incomplete."
+        }
+      },
+      "summary": "Reviewed all text currently present in the concise German edition. Corrected JL wording to specify finite sets, approximate preservation, high probability, and a Gaussian matrix. This edition remains a four-section summary and omits source sections 5 and 6 and the bibliography.",
+      "limitations": [
+        "AI review; native German editorial signoff pending.",
+        "The concise edition omits full source sections 5 and 6 and all bibliography links."
+      ]
+    }
+  }
+}

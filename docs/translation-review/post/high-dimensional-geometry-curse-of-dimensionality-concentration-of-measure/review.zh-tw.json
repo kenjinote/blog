@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.zh-tw.md": {
+      "source": "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.ja.md",
+      "sourceHash": "2954f7daf8a6ef03367f3276cedc31a1141c54f03e9c6679aec89d40d395ecea",
+      "translation": "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.zh-tw.md",
+      "translationHash": "85696b00354f80e02bce95ef44b1c72d740f22e033bf2e8986645d90429cc6fb",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scope": "Complete text currently present in the concise Traditional Chinese edition: four sections, its comparison table, three displayed math blocks, and one localized Mermaid diagram, compared with the corresponding Japanese and English claims. This does not attest full-article coverage.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the four existing sections on ball volume and hypercube geometry, measure concentration, distance contrast/hubness, and manifold/JL methods. Corrected the fixed-radius Gaussian probability statement. Source sections 5 and 6 are not separately covered. Rechecked the Gaussian comparison-table row after stating the fixed-radius probability limit explicitly. Rechecked the current prose and comparison table: the fixed-radius probability limit is used instead of claiming the origin neighborhood is empty."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked high-dimensional ball/cube, shell concentration, equatorial concentration, Gaussian annulus, distance contrast, hubness, manifold hypothesis, and JL terminology."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked all three displayed formula blocks and inline claims. Corrected fixed-volume-fraction shell thickness, Gaussian fixed-radius probability, and the finite-set JL scope; kept the d=1000 1%-radius calculation separate. The Gaussian summary now states Pr(||X||_2 <= R) -> 0 for every fixed R > 0 as d grows. The Gaussian row and section 2 now state Pr(||X||_2 <= R) -> 0 for fixed R as dimension grows. Rechecked the reconstructed Gaussian comparison-table row in the current file."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "There is no executable code. Reviewed the single localized Mermaid overview for topic parity with the concise edition."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The concise edition has no outbound URLs or bibliography. The source references and seven URLs are omitted, so full-article link coverage remains incomplete."
+        }
+      },
+      "summary": "Reviewed all text currently present in the concise Traditional Chinese edition and corrected the thin-shell rate, Gaussian origin-probability wording, and JL guarantee scope. This edition summarizes four sections and omits source sections 5 and 6 and the bibliography; this is not a full-article attestation. The Gaussian prose and table now use the fixed-radius probability limit.",
+      "limitations": [
+        "AI review; native Traditional Chinese editorial signoff pending.",
+        "This concise edition omits full source sections 5 and 6 and the bibliography/URLs."
+      ]
+    }
+  }
+}

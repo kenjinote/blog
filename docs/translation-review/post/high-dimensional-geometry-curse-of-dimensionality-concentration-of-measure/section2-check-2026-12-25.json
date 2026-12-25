@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "checkedAt": "2026-12-25",
+  "reviewer": "Codex (AI)",
+  "scope": "Section 2 Japanese source and full English edition, rendered output",
+  "build": {
+    "result": "passed",
+    "mode": "Hugo build with only this article bundle as content",
+    "availableEditionsGenerated": 13,
+    "thaiEditionPresent": false
+  },
+  "multilingualValidation": {
+    "result": "passed",
+    "pages": 146,
+    "command": "python scripts/check_multilingual.py <article-scoped output>"
+  },
+  "mathValidation": {
+    "result": "passed",
+    "command": "python scripts/test_math_rendering.py",
+    "renderedHtml": "Japanese and English section pages retain TeX delimiters and Gamma notation."
+  },
+  "reviewFindings": [
+    "Japanese section 2 lacked the unit-volume ball radius formula and asymptotic that appear in English; added both.",
+    "The RMS coordinate condition for points inside the unit ball was imprecise in both languages; clarified it and contrasted it with the uniform-cube expectation.",
+    "Removed an impossible inequality and unsupported cube-volume comparison from the Japanese sphere-packing example."
+  ],
+  "limitations": [
+    "No browser-level visual review was performed in this scoped build.",
+    "Hugo emitted existing Portuguese UI-string and JSON-home-layout warnings."
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "checkedAt": "2026-12-25",
+  "reviewer": "Codex (AI)",
+  "scope": "Local Hugo full-site build and multilingual output verification",
+  "build": {
+    "result": "passed",
+    "hugo": "0.139.0 extended",
+    "elapsed": "702898 ms",
+    "languages": ["ja", "en", "zh-cn", "es", "ko", "pt", "zh-tw", "hi", "fr", "de", "ar", "ru", "id", "th"],
+    "localePageCounts": {
+      "ja": 3877,
+      "en": 3696,
+      "zh-cn": 3876,
+      "es": 3863,
+      "ko": 3902,
+      "pt": 3867,
+      "zh-tw": 3899,
+      "hi": 3954,
+      "fr": 3867,
+      "de": 3852,
+      "ar": 3953,
+      "ru": 3888,
+      "id": 3867,
+      "th": 125
+    }
+  },
+  "article": {
+    "expectedAvailableEditions": 13,
+    "htmlGenerated": 13,
+    "thaiSourcePresent": false
+  },
+  "multilingualValidation": {
+    "result": "passed",
+    "pages": 50397,
+    "command": "python scripts/check_multilingual.py <temporary Hugo output>",
+    "detail": "Unique hreflang, reciprocal translation sets, canonical URLs, and matching sidebar destinations."
+  },
+  "warnings": [
+    "Hugo warned that no json home layout exists.",
+    "Hugo emitted missing translated-string warnings for Portuguese UI labels although i18n/pt.yaml exists; follow-up is required."
+  ],
+  "cleanup": "Recursive deletion of the temporary build output was rejected by the runtime policy; it remains at C:\\Users\\KENJIN~1\\AppData\\Local\\Temp\\kenji-highdim-intro-build-78a6a4f0039f4964b37bdb7a4238e782."
+}

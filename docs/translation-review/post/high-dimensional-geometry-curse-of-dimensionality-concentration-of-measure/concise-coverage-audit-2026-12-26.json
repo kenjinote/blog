@@ -1,0 +1,121 @@
+{
+  "version": 1,
+  "checkedAt": "2026-12-26",
+  "reviewer": "Codex (AI)",
+  "scope": "Structural coverage comparison of the full Japanese and English editions against the 11 existing concise localized editions for high-dimensional geometry. This is not a semantic sign-off.",
+  "result": {
+    "editions": {
+      "ja": {
+        "topLevelSections": 7,
+        "subsections": 12,
+        "displayMathBlocks": 45,
+        "mermaidDiagrams": 2,
+        "outboundUrls": 7,
+        "hasReferencesHeading": true
+      },
+      "en": {
+        "topLevelSections": 7,
+        "subsections": 12,
+        "displayMathBlocks": 44,
+        "mermaidDiagrams": 2,
+        "outboundUrls": 7,
+        "hasReferencesHeading": true
+      },
+      "ar": {
+        "topLevelSections": 4,
+        "subsections": 0,
+        "displayMathBlocks": 3,
+        "mermaidDiagrams": 1,
+        "outboundUrls": 0,
+        "hasReferencesHeading": false
+      },
+      "de": {
+        "topLevelSections": 4,
+        "subsections": 0,
+        "displayMathBlocks": 3,
+        "mermaidDiagrams": 1,
+        "outboundUrls": 0,
+        "hasReferencesHeading": false
+      },
+      "es": {
+        "topLevelSections": 4,
+        "subsections": 0,
+        "displayMathBlocks": 3,
+        "mermaidDiagrams": 1,
+        "outboundUrls": 0,
+        "hasReferencesHeading": false
+      },
+      "fr": {
+        "topLevelSections": 4,
+        "subsections": 0,
+        "displayMathBlocks": 3,
+        "mermaidDiagrams": 1,
+        "outboundUrls": 0,
+        "hasReferencesHeading": false
+      },
+      "hi": {
+        "topLevelSections": 4,
+        "subsections": 0,
+        "displayMathBlocks": 3,
+        "mermaidDiagrams": 1,
+        "outboundUrls": 0,
+        "hasReferencesHeading": false
+      },
+      "id": {
+        "topLevelSections": 4,
+        "subsections": 0,
+        "displayMathBlocks": 3,
+        "mermaidDiagrams": 1,
+        "outboundUrls": 0,
+        "hasReferencesHeading": false
+      },
+      "ko": {
+        "topLevelSections": 4,
+        "subsections": 0,
+        "displayMathBlocks": 3,
+        "mermaidDiagrams": 1,
+        "outboundUrls": 0,
+        "hasReferencesHeading": false
+      },
+      "pt": {
+        "topLevelSections": 4,
+        "subsections": 0,
+        "displayMathBlocks": 3,
+        "mermaidDiagrams": 1,
+        "outboundUrls": 0,
+        "hasReferencesHeading": false
+      },
+      "ru": {
+        "topLevelSections": 4,
+        "subsections": 0,
+        "displayMathBlocks": 3,
+        "mermaidDiagrams": 1,
+        "outboundUrls": 0,
+        "hasReferencesHeading": false
+      },
+      "zh-cn": {
+        "topLevelSections": 4,
+        "subsections": 0,
+        "displayMathBlocks": 3,
+        "mermaidDiagrams": 1,
+        "outboundUrls": 0,
+        "hasReferencesHeading": false
+      },
+      "zh-tw": {
+        "topLevelSections": 4,
+        "subsections": 0,
+        "displayMathBlocks": 3,
+        "mermaidDiagrams": 1,
+        "outboundUrls": 0,
+        "hasReferencesHeading": false
+      }
+    },
+    "finding": "The Japanese and English editions each contain six numbered article sections plus references, 19 top-level headings, 2 Mermaid diagrams, and 7 outbound URLs. Each of the 11 concise localized editions contains only four top-level sections, one diagram, and no bibliography heading or outbound URLs. They summarize some topics but do not cover the entire source article at section and reference scope.",
+    "missingFromConciseEditions": [
+      "Japanese source sections 5 and 6 as standalone coverage",
+      "the source references section and all seven outbound bibliography URLs",
+      "source-level subsection detail (the concise editions have no ### headings)"
+    ],
+    "action": "Do not attest these 11 editions as full-article, line-by-line reviewed. Expand or explicitly establish an approved summary scope before ledger sign-off; separately review all text currently present."
+  }
+}

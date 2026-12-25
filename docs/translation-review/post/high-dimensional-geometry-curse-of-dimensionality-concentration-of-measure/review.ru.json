@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.ru.md": {
+      "source": "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.ja.md",
+      "sourceHash": "2954f7daf8a6ef03367f3276cedc31a1141c54f03e9c6679aec89d40d395ecea",
+      "translation": "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.ru.md",
+      "translationHash": "3e85d954ef605384fc0e7a6144e31c019bb268655c6f39ff0f1717283f701209",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scope": "Complete text currently present in the concise Russian edition: four sections, comparison table, three displayed math blocks, and one localized Mermaid diagram, compared with corresponding Japanese and English claims. This does not attest full-article coverage.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all four current sections covering ball and hypercube geometry, concentration, distance contrast and hubness, and manifold/JL methods. Removed a redundant distance-search clause and clarified finite-set, high-probability JL preservation."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Russian terminology for high-dimensional geometry, thin-shell and equatorial concentration, Gaussian annulus, distance contrast, hubness, manifold hypothesis, and Johnson-Lindenstrauss lemma."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked all three displayed math blocks and inline claims, including fixed-fraction shell thickness, fixed-radius Gaussian probability, distance-contrast assumptions, the spherical inner-product bound, and JL dimension and probability wording."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code is present. Reviewed the single localized Mermaid overview and aligned its JL label with the high-probability text."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The concise edition has no outbound URLs or bibliography. Source sections 5 and 6 and seven bibliography links are omitted, so full-article link coverage remains incomplete."
+        }
+      },
+      "summary": "Reviewed all text currently present in the concise Russian edition. Removed a redundant sentence fragment and clarified JL finite-set scope and high-probability preservation in prose and diagram. This four-section summary omits source sections 5 and 6 and the bibliography; this is not a full-article attestation.",
+      "limitations": [
+        "AI review; native Russian editorial signoff pending.",
+        "This concise edition omits source sections 5 and 6 and all bibliography links."
+      ]
+    }
+  }
+}

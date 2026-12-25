@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "checkedAt": "2026-12-26",
+  "reviewer": "Codex (AI)",
+  "scope": "The full Japanese source and full English edition bibliography and every outbound URL in those two files.",
+  "result": {
+    "japaneseUniqueUrls": 7,
+    "englishUniqueUrls": 7,
+    "setsMatch": true,
+    "httpChecks": [
+      {
+        "url": "https://doi.org/10.1007/3-540-44503-X_27",
+        "status": 503,
+        "note": "Springer endpoint returned 503. Crossref API returned HTTP 200 and confirmed canonical title, authors, proceedings volume, and pages; publisher landing availability remains unverified."
+      },
+      {
+        "url": "https://doi.org/10.1016/S0022-0000(03)00025-4",
+        "status": 200
+      },
+      {
+        "url": "https://doi.org/10.1214/074921707000000148",
+        "status": 200
+      },
+      {
+        "url": "https://doi.org/10.1214/aos/1015957395",
+        "status": 200
+      },
+      {
+        "url": "https://doi.org/10.21105/joss.00861",
+        "status": 200
+      },
+      {
+        "url": "https://proceedings.mlr.press/v38/choromanska15.html",
+        "status": 200
+      },
+      {
+        "url": "https://www.jmlr.org/papers/v9/vandermaaten08a.html",
+        "status": 200
+      }
+    ],
+    "crossrefMetadata": {
+      "url": "https://api.crossref.org/works/10.1007/3-540-44503-X_27",
+      "status": 200,
+      "title": "On the Surprising Behavior of Distance Metrics in High Dimensional Space",
+      "authors": [
+        "Charu C. Aggarwal",
+        "Alexander Hinneburg",
+        "Daniel A. Keim"
+      ],
+      "container": "Lecture Notes in Computer Science, Database Theory — ICDT 2001",
+      "pages": "420-434",
+      "year": 2001
+    }
+  },
+  "limitations": [
+    "The Springer publisher endpoint returned 503; this does not prove the DOI is dead. Crossref confirms metadata, but publisher page availability needs a later recheck."
+  ]
+}

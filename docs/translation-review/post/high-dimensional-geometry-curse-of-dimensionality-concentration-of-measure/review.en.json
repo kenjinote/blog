@@ -1,0 +1,84 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.en.md": {
+      "source": "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.ja.md",
+      "sourceHash": "2954f7daf8a6ef03367f3276cedc31a1141c54f03e9c6679aec89d40d395ecea",
+      "translationHash": "8229ea425d1c44c7c89eb6caf27cf681c7fdfdabced6570134cdf492e9322a59",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete full English edition against the Japanese source across the introduction, sections 2–5, conclusion, and references. Existing dated section 2–5 evidence records the full comparison; this pass checked sections 1 and 6 and fixed unsupported absolute Gaussian wording, JL probability qualifiers, and an English-only packing claim. Rechecked the current thin-shell correction and related JL claim after both files changed. Rechecked the current thin-shell correction and related JL claim after both files changed. Corrected the section 3.3 and conclusion wording so vanishing probability is stated for every fixed-radius ball as d grows, not as exact zero probability in a neighborhood. Rechecked section 3.3 and conclusion: each fixed-radius ball has probability tending to zero as d grows; finite-dimensional neighborhoods are not assigned exactly zero probability."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked high-dimensional geometry and probability terminology throughout: unit ball/hypersphere, hypercube, thin-shell and equatorial concentration, Gaussian annulus, distance contrast, hubness, manifold hypothesis, intrinsic dimension, Johnson–Lindenstrauss, and superposition."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 21 displayed math blocks and the inline formulas against the Japanese source. Existing sections 2–5 checks cover the volume derivation, sphere/cube examples, concentration assumptions, distance claims, and JL bound. Corrected the fixed-radius Gaussian limit and stated the high-probability qualifier for JL in the introduction and conclusion. Corrected and rechecked the fixed-volume-fraction shell thickness R(1-delta^(1/d)) ~ -R log(delta)/d = O(R/d), distinguishing it from the d=1000, 1%-radius example. Verified fixed-volume-fraction shell thickness R(1-delta^(1/d)) ~ -R log(delta)/d = O(R/d), separately from the d=1000, 1%-radius example. Rechecked the radial density factor and exact fixed-radius Gaussian probability limit. Corrected the radial-density explanation to distinguish the zero radial-density value at r=0 from the positive, vanishing-with-d probability of a fixed-radius ball."
+        },
+        "code": {
+          "status": "checked",
+          "note": "The article has no executable code. Reviewed the two English Mermaid diagrams against the Japanese diagrams and verified their labels describe the same concepts."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all 21 bibliography records and the seven unique outbound URL targets in the Japanese and English editions; sets match. Six endpoints returned HTTP 200. The Aggarwal DOI publisher endpoint returned 503, while Crossref returned 200 with matching canonical metadata; publisher availability remains unresolved."
+        }
+      },
+      "summary": "Current full-scope AI review of the English edition against the current Japanese source. Rechecked the full text and prior section evidence after the shell-asymptotic correction; JL is separated from distinct compressed-sensing, LSH, and ANN guarantees. Corrected the Gaussian radial-density explanation and conclusion to state the fixed-radius probability limit. The Gaussian radial-density explanation now states the fixed-radius probability limit without claiming exact zero probability in finite dimensions.",
+      "limitations": [
+        "Reviewer is AI; native English-language editorial signoff is pending.",
+        "The Springer DOI landing endpoint returned HTTP 503; Crossref confirmed metadata, but live publisher accessibility was not confirmed.",
+        "Prior section 2–5 evidence files are listed in the article progress ledger."
+      ],
+      "sources": [
+        {
+          "title": "Crossref DOI metadata",
+          "url": "https://api.crossref.org/works/10.1007/3-540-44503-X_27",
+          "note": "Confirmed the canonical singular title, three authors, proceedings metadata, and pages."
+        },
+        {
+          "title": "High-Dimensional Probability, Chapter 3: Random Vectors in High Dimensions",
+          "url": "https://www.math.uci.edu/~rvershyn/papers/HDP-book/HDP-2.pdf",
+          "note": "Referenced by the existing section 3 check for thin-shell and Gaussian concentration claims."
+        },
+        {
+          "title": "Extensions of Lipschitz Mappings into a Hilbert Space",
+          "url": "https://web.stanford.edu/class/cs114/readings/JL-Johnson.pdf",
+          "note": "Referenced by the existing section 5 check for the Johnson–Lindenstrauss result."
+        }
+      ],
+      "scope": "Complete English edition compared with the current Japanese source: all prose, headings, 21 displayed math blocks, two Mermaid diagrams, terminology, and all 21 bibliography records/seven unique outbound URLs; rechecked the corrected thin-shell asymptotic and JL-related claims.",
+      "translation": "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.en.md"
+    }
+  },
+  "crossLocaleCorrections": {
+    "thinShell": "Applied across ja/en/ar/de/es/fr/hi/id/ko/pt/ru/zh-cn/zh-tw. For fixed omitted fraction delta, thickness R(1-delta^(1/d)) ~ -R log(delta)/d = O(R/d). The d=1000 and 1%-radius example is a separate numerical case.",
+    "jlScope": [
+      "zh-cn",
+      "zh-tw",
+      "ko"
+    ],
+    "gaussianFixedRadius": [
+      "ja",
+      "en",
+      "ar",
+      "de",
+      "es",
+      "fr",
+      "hi",
+      "id",
+      "ko",
+      "pt",
+      "ru",
+      "zh-cn",
+      "zh-tw"
+    ],
+    "validation": "13/13 editions built and rendered; multilingual validation passed on 146 generated pages."
+  }
+}
