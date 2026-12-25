@@ -10,7 +10,7 @@ tags: ["Hilbert", "História da Matemática", "Geometria", "Análise Funcional",
 
 ## 1. Introdução: O Pai da Matemática Moderna
 
-[David Hilbert](https://kenji.blog/pt/p/hilbert/) (23 de janeiro de 1862 – 14 de fevereiro de 1943) foi um matemático alemão, amplamente reconhecido como um dos mais influentes e brilhantes matemáticos do final do século XIX e início do século XX. Frequentemente comparado ao seu brilhante contemporâneo francês [Henri Poincaré](/pt/p/poincare/), Hilbert enfatizava a lógica estrita e o formalismo, em contraste com a dependência de Poincaré da intuição. [Hilbert](https://kenji.blog/pt/p/hilbert/) influenciou profundamente quase todos os campos da matemática moderna, ganhando o apelido de **"O Rei da Matemática"**.
+[David Hilbert](https://kenji.blog/pt/p/hilbert/) (23 de janeiro de 1862 – 14 de fevereiro de 1943) foi um matemático alemão e uma das figuras mais influentes da matemática do fim do século XIX e início do século XX. É frequentemente comparado ao matemático francês [Henri Poincaré](/pt/p/poincare/): Poincaré costuma ser associado a abordagens intuitivas, enquanto Hilbert é especialmente conhecido por enfatizar a lógica rigorosa e o formalismo. Esse contraste simplifica as diferentes ênfases dos dois; ambos recorreram à intuição e à demonstração rigorosa. [Hilbert](https://kenji.blog/pt/p/hilbert/) influenciou decisivamente quase todos os campos da matemática moderna e também ficou conhecido como **“o rei da matemática”**.
 
 Suas contribuições abrangem a teoria dos invariantes, teoria dos números algébricos, axiomatização da geometria, equações integrais, análise funcional (espaços de [Hilbert](https://kenji.blog/pt/p/hilbert/)) e física teórica (os fundamentos matemáticos da relatividade geral). Seu maior legado reside não apenas na resolução de problemas em aberto isolados, mas em reimaginar fundamentalmente a estrutura e a natureza da própria matemática, estabelecendo os novos paradigmas do axiomatismo e formalismo. Neste artigo, damos uma olhada profunda e detalhada nos episódios dramáticos da vida de [Hilbert](https://kenji.blog/pt/p/hilbert/) e em suas brilhantes realizações.
 
@@ -73,9 +73,9 @@ Estes problemas englobavam todos os campos da matemática na época e serviram c
 
 1. **A [Hipótese do Contínuo](/pt/p/continuum-hypothesis/)** (1º Problema): Existe um conjunto cuja cardinalidade está estritamente entre a dos inteiros e a dos números reais? Mais tarde, Gödel e Cohen provaram que isto é independente dos axiomas padrão ZFC.
 2. **A Consistência dos Axiomas da Aritmética** (2º Problema): Prove que os axiomas da aritmética são consistentes usando apenas métodos finitistas.
-3. **A Igualdade de Volumes de Dois Tetraedros com Bases e Alturas Iguais** (3º Problema): Podem dois desses poliedros sempre ser particionados em um número finito de peças e remontados um no outro? Isso foi resolvido negativamente por seu aluno Max Dehn.
+3. **Poliedros de mesmo volume e equivalência por dissecação** (3º problema): O terceiro problema de Hilbert perguntava se quaisquer dois poliedros de mesmo volume podem ser cortados em um número finito de peças poliédricas e remontados para formar um o outro. Max Dehn respondeu que não: ele encontrou tetraedros de mesmo volume que não podem ser transformados um no outro por corte e remontagem.
 6. **Axiomatização da Física** (6º Problema): Axiomatizar ramos da física onde a matemática desempenha um papel crucial, como a teoria das probabilidades e a mecânica.
-8. **Problemas Relacionados à Distribuição de Números Primos** (8º Problema): A infame Hipótese de [Riemann](https://kenji.blog/pt/p/riemann/) e a [Conjectura de Goldbach](https://kenji.blog/pt/p/goldbachs-conjecture/). Eles continuam sem solução até hoje.
+8. **Problemas Relacionados à Distribuição de Números Primos** (8º Problema): A [hipótese de Riemann](https://kenji.blog/pt/p/riemann/) e a conjectura forte de Goldbach (todo número par maior que 2 é a soma de dois números primos). Ambas continuam em aberto.
 10. **Determinação da Solubilidade de uma Equação Diofantina** (10º Problema): Encontrar um algoritmo geral para determinar se uma dada equação polinomial com coeficientes inteiros tem uma solução inteira. Em 1970, Matiyasevich provou que tal algoritmo não existe.
 
 Os problemas de [Hilbert](https://kenji.blog/pt/p/hilbert/) continuam a ser sinais vitais para os matemáticos modernos ainda hoje.
@@ -84,7 +84,9 @@ Os problemas de [Hilbert](https://kenji.blog/pt/p/hilbert/) continuam a ser sina
 
 Entrando nos anos 1900, o interesse de [Hilbert](https://kenji.blog/pt/p/hilbert/) mudou da álgebra e geometria para a análise. Ele estudou profundamente a teoria das equações integrais do matemático sueco Ivar Fredholm e construiu uma teoria espectral em espaços de dimensão infinita.
 
-Através desse processo, ele introduziu o conceito de **espaço de [Hilbert](https://kenji.blog/pt/p/hilbert/)**, uma generalização do espaço euclidiano de dimensão finita para infinitas dimensões. O produto interno $\langle x, y \rangle$ em um espaço de produto interno $\mathcal{H}$ é estritamente definido como um espaço que possui linearidade e simetria hermitiana, e satisfaz a completude (todas as sequências de [Cauchy](https://kenji.blog/pt/p/cauchy/) convergem). Expresso matematicamente, o produto interno satisfaz:
+Esse trabalho ajudou a moldar a teoria que mais tarde seria conhecida como espaços de Hilbert, uma generalização dos espaços euclidianos de dimensão finita para dimensões infinitas.
+
+Um produto interno em um espaço vetorial complexo é linear no primeiro argumento e satisfaz a simetria hermitiana. Um espaço de Hilbert $\mathcal{H}$ é um espaço com produto interno completo em relação à norma induzida; isto é, toda sequência de Cauchy em $\mathcal{H}$ converge em $\mathcal{H}$. Em fórmulas, o produto interno satisfaz estas propriedades:
 
 $$
 \langle a x_1 + b x_2, y \rangle = a \langle x_1, y \rangle + b \langle x_2, y \rangle
@@ -95,13 +97,13 @@ $$
 
 Aqui, $x, y, x_1, x_2 \in \mathcal{H}$ e $a, b \in \mathbb{C}$ (números complexos), e $\overline{\langle y, x \rangle}$ denota o complexo conjugado. A norma é induzida por $\|x\| = \sqrt{\langle x, x \rangle}$.
 
-Surpreendentemente, essa teoria abstrata, que [Hilbert](https://kenji.blog/pt/p/hilbert/) construiu por pura curiosidade matemática, provou-se, décadas depois, ser a linguagem matemática perfeita para descrever os estados dos sistemas físicos na nascente mecânica quântica. Quando Werner Heisenberg formulou a mecânica matricial e Erwin Schrödinger formulou a mecânica ondulatória, a teoria dos espaços de [Hilbert](https://kenji.blog/pt/p/hilbert/) tornou-se uma ferramenta indispensável, principalmente através do trabalho de [John von Neumann](/pt/p/von-neumann/). É um exemplo impressionante da matemática antecipando a física.
+Décadas depois, ideias desenvolvidas a partir dessa teoria tornaram-se uma estrutura matemática importante para descrever estados físicos na mecânica quântica. Quando Heisenberg formulou a mecânica matricial e Schrödinger formulou a mecânica ondulatória, a teoria dos espaços de Hilbert — sobretudo por meio do trabalho de John von Neumann — tornou-se uma ferramenta indispensável. É um exemplo de como a pesquisa matemática abstrata mais tarde sustentou a física.
 
 ## 9. Incursão na Física e a Ação de Einstein-[Hilbert](https://kenji.blog/pt/p/hilbert/)
 
 [Hilbert](https://kenji.blog/pt/p/hilbert/) costumava brincar que "a física é muito difícil para os físicos", e ele pretendia reconstruir os fundamentos da física usando rigorosos métodos axiomáticos matemáticos (relacionado ao seu 6º problema).
 
-Em 1915, durante o período em que Albert Einstein lutava para completar as equações do campo gravitacional da relatividade geral, [Hilbert](https://kenji.blog/pt/p/hilbert/) também trabalhava no problema. Usando a técnica matematicamente elegante do princípio variacional, Hilbert derivou as equações corretas do campo gravitacional quase simultaneamente com Einstein. Hoje, a integral de ação subjacente a essa teoria é conhecida como a **ação de Einstein-[Hilbert](https://kenji.blog/pt/p/hilbert/)**.
+Em novembro de 1915, Hilbert e Einstein trabalhavam em paralelo na teoria da gravidade da relatividade geral. Hilbert submeteu um artigo datado de 20 de novembro, enquanto Einstein apresentou a forma final das equações do campo gravitacional em 25 de novembro. As análises das provas tipográficas de Hilbert que sobreviveram indicam que a versão submetida ainda não continha uma teoria geralmente covariante nem a forma final explícita das equações de campo. Por isso, é controversa a afirmação de que Hilbert concluiu as equações antes de Einstein. A integral de ação associada a essa teoria é hoje conhecida como **ação de Einstein-Hilbert**.
 
 $$
 S = \int \left( \frac{R}{16 \pi G} + \mathcal{L}_M \right) \sqrt{-g} \, d^4x
@@ -109,7 +111,6 @@ $$
 
 Significado da fórmula: Aqui, $R$ é a curvatura escalar representando a curvatura do espaço-tempo, $G$ é a constante gravitacional de Newton, $g$ é o determinante do tensor métrico, $\mathcal{L}_M$ é a densidade lagrangiana dos campos de matéria e $\text{a integração é realizada sobre todo o espaço-tempo}$.
 
-Embora uma disputa de prioridade pudesse ter surgido entre Einstein e [Hilbert](https://kenji.blog/pt/p/hilbert/), [Hilbert](https://kenji.blog/pt/p/hilbert/) respeitava profundamente a magnífica intuição física de Einstein e declarou publicamente que "foi Einstein quem descobriu essa equação", nunca afirmando a prioridade para si mesmo.
 
 ## 10. O Programa de [Hilbert](https://kenji.blog/pt/p/hilbert/): A Busca Pela Consistência Absoluta na Matemática
 
@@ -119,9 +120,9 @@ Ele procurou reconstruir toda a matemática como um "sistema formal", tratando t
 
 ```mermaid
 graph LR
-    A["Formalização da Matemática (Construção do Sistema Axiomático)"] --> B["Prova de Completude"]
-    A --> C["Prova de Consistência"]
-    A --> D["Prova de Decidibilidade (Existência de Algoritmo)"]
+    H_A["Formalização da Matemática (Construção do Sistema Axiomático)"] --> H_B["Prova de Completude"]
+    H_A --> H_C["Prova de Consistência"]
+    H_A --> H_D["Prova de Decidibilidade (Existência de Algoritmo)"]
 ```
 
 Este programa desencadeou debates ferozes (a crise fundacional) com intuicionistas como L. E. J. Brouwer. No entanto, [Hilbert](https://kenji.blog/pt/p/hilbert/) empurrou com ousadia o seu programa para a frente, declarando: "Ninguém nos expulsará do paraíso que Cantor criou para nós."
@@ -130,15 +131,15 @@ Este programa desencadeou debates ferozes (a crise fundacional) com intuicionist
 
 Porém, em 1931, o jovem lógico austríaco [Kurt Gödel](https://kenji.blog/pt/p/godel/) publicou os seus **teoremas da incompletude**, desferindo um golpe decisivo no Programa de [Hilbert](https://kenji.blog/pt/p/hilbert/).
 
-Gödel provou de forma matemática e perfeita que em qualquer sistema formal suficientemente poderoso e que contenha os axiomas da aritmética, existirão sempre proposições que são "verdadeiras dentro do sistema, mas não podem ser provadas nem refutadas" (Primeiro Teorema da Incompletude), e que "é impossível provar a consistência do sistema dentro do próprio sistema" (Segundo Teorema da Incompletude).
+Gödel demonstrou que todo sistema formal consistente, efetivamente axiomatizado e suficientemente poderoso para expressar a aritmética elementar contém enunciados que não pode provar nem refutar dentro do próprio sistema (primeiro teorema da incompletude). Na formalização padrão, esse sistema também não pode provar a própria consistência (segundo teorema da incompletude).
 
-Isso demonstrou que a construção do "sistema matemático perfeito onde tudo pode ser provado, incluindo a sua própria consistência", com a qual [Hilbert](https://kenji.blog/pt/p/hilbert/) sonhara, era impossível. Embora Hilbert tenha ficado inicialmente, segundo relatos, profundamente decepcionado e irritado com esse resultado, os métodos rigorosos da metamatemática e da lógica formal desenvolvidos durante a busca do Programa de Hilbert acabaram conduzindo diretamente à fundação da ciência da computação e da ciência da computação teórica por [Alan Turing](https://kenji.blog/pt/p/turing/).
+Os métodos de metamatemática e lógica formal desenvolvidos em torno do Programa de Hilbert tornaram-se fundamentos importantes da ciência da computação teórica. Os trabalhos de Alan Turing e outros, que formalizaram a noção de computação, também ajudaram a moldar a ciência da computação.
 
 ## 12. Anos Finais em Göttingen: A Ascensão dos Nazistas e o Fim de um Santuário Matemático
 
 Na década de 1930, o Partido Nazista, liderado por Adolf Hitler, tomou o poder na Alemanha. A "Lei para a Restauração do Serviço Público Profissional" foi promulgada em 1933, resultando na expulsão cruel de muitos matemáticos judeus de destaque e estudiosos dissidentes na Universidade de Göttingen, incluindo [Emmy Noether](https://kenji.blog/pt/p/noether/), Hermann Weyl, Richard Courant e Max Born.
 
-Göttingen, outrora um santuário matemático vibrante onde talentos de todo o mundo se reuniam, entrou em colapso quase da noite para o dia. Certa vez, num banquete, o Ministro da Educação nazista, Bernhard [Rust](https://kenji.blog/pt/p/webassembly-wasm-current-future/), perguntou a Hilbert: "Como está a matemática no seu instituto agora que ele foi liberto da influência judaica?" [Hilbert](https://kenji.blog/pt/p/hilbert/) respondeu com raiva e tristeza: "Instituto de Matemática? Não existe mais nenhum."
+Göttingen, outrora um santuário matemático vibrante onde talentos de todo o mundo se reuniam, entrou em colapso quase da noite para o dia. Certa vez, num banquete, o Ministro da Educação nazista, Bernhard Rust, perguntou a Hilbert: "Como está a matemática no seu instituto agora que ele foi liberto da influência judaica?" [Hilbert](https://kenji.blog/pt/p/hilbert/) respondeu com raiva e tristeza: "Instituto de Matemática? Não existe mais nenhum."
 
 Em 14 de fevereiro de 1943, em plena Segunda Guerra Mundial, [Hilbert](https://kenji.blog/pt/p/hilbert/) faleceu na solidão, aos 81 anos, em Göttingen, depois que a maioria de seus ex-alunos havia fugido para a América e outros lugares. Muito poucas pessoas compareceram ao seu funeral.
 
@@ -157,7 +158,7 @@ Na sua lápide estão gravadas as famosas palavras que encerraram o seu discurso
 ## Cronologia
 
 * **1862**: Nasce em Wehlau, perto de Königsberg, Prússia Oriental.
-* **1880**: [Ingress](https://kenji.blog/pt/p/kubernetes-k8s-architecture-pod-service-ingress/)a na Universidade de Königsberg. Conhece Minkowski e Hurwitz.
+* **1880**: Ingressa na Universidade de Königsberg. Conhece Minkowski e Hurwitz.
 * **1885**: Obtém o seu Doutorado pela Universidade de Königsberg.
 * **1888**: Prova o "teorema da base de [Hilbert](https://kenji.blog/pt/p/hilbert/)" na teoria dos invariantes.
 * **1895**: Nomeado professor na Universidade de Göttingen a convite de Klein.

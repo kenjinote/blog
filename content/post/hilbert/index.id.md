@@ -10,7 +10,7 @@ tags: ["Hilbert", "Sejarah Matematika", "Geometri", "Analisis Fungsional", "Fisi
 
 ## 1. Pendahuluan: Bapak Matematika Modern
 
-[David Hilbert](https://kenji.blog/id/p/hilbert/) (23 Januari 1862 – 14 Februari 1943) adalah seorang matematikawan Jerman, diakui secara luas sebagai salah satu matematikawan paling berpengaruh dan terhebat pada akhir abad ke-19 dan awal abad ke-20. Sering dibandingkan dengan rekannya yang brilian dari Prancis, [Henri Poincaré](/id/p/poincare/), Hilbert menekankan logika dan formalisme yang ketat, berbeda dengan ketergantungan Poincaré pada intuisi. [Hilbert](https://kenji.blog/id/p/hilbert/) sangat memengaruhi hampir setiap bidang matematika modern, membuatnya mendapat julukan **"Raja Matematika"**.
+[David Hilbert](https://kenji.blog/id/p/hilbert/) (23 Januari 1862 – 14 Februari 1943) adalah matematikawan Jerman dan salah satu tokoh paling berpengaruh dalam matematika pada akhir abad ke-19 dan awal abad ke-20. Ia sering dibandingkan dengan matematikawan Prancis [Henri Poincaré](/id/p/poincare/): Poincaré kerap dikaitkan dengan pendekatan intuitif, sedangkan Hilbert dikenal terutama karena penekanannya pada logika yang ketat dan formalisme. Perbandingan ini menyederhanakan perbedaan penekanan mereka; keduanya menggunakan intuisi dan pembuktian yang ketat. [Hilbert](https://kenji.blog/id/p/hilbert/) memberi pengaruh besar pada hampir semua bidang matematika modern dan juga dikenal sebagai **“Raja Matematika.”**
 
 Kontribusinya membentang di seluruh teori invarian, teori bilangan aljabar, aksiomatisasi geometri, persamaan integral, analisis fungsional (ruang [Hilbert](https://kenji.blog/id/p/hilbert/)), dan fisika teoretis (dasar-dasar matematika relativitas umum). Warisan terbesarnya tidak hanya terletak pada pemecahan masalah terbuka yang terisolasi, tetapi dalam membayangkan kembali struktur dan sifat matematika itu sendiri secara mendasar, membangun paradigma baru aksiomatisme dan formalisme. Dalam artikel ini, kita akan melihat lebih dalam dan mendetail pada episode kehidupan dramatis [Hilbert](https://kenji.blog/id/p/hilbert/) dan pencapaiannya yang cemerlang.
 
@@ -73,9 +73,9 @@ Masalah-masalah ini mencakup semua bidang matematika pada saat itu dan berfungsi
 
 1. **[Hipotesis Kontinum](/id/p/continuum-hypothesis/)** (Masalah ke-1): Apakah ada himpunan yang kardinalitasnya benar-benar berada di antara bilangan bulat dan bilangan real? Belakangan, Gödel dan Cohen membuktikan bahwa ini independen dari aksioma ZFC standar.
 2. **Konsistensi Aksioma Aritmatika** (Masalah ke-2): Buktikan bahwa aksioma aritmatika konsisten dengan hanya menggunakan metode finitis.
-3. **Kesamaan Volume Dua Tetrahedron dengan Basis dan Ketinggian yang Sama** (Masalah ke-3): Bisakah dua polihedron semacam itu selalu dipartisi menjadi potongan-potongan yang jumlahnya terbatas dan dipasang kembali satu sama lain? Ini diselesaikan secara negatif oleh muridnya Max Dehn.
+3. **Polihedron bervolume sama dan masalah diseksi** (Masalah ke-3): Masalah ketiga Hilbert menanyakan apakah sembarang dua polihedron dengan volume sama dapat dipotong menjadi sejumlah berhingga bagian polihedron lalu disusun ulang menjadi satu sama lain. Max Dehn menjawab tidak: ia menemukan tetrahedron bervolume sama yang tidak dapat diubah satu menjadi yang lain melalui pemotongan dan penyusunan ulang.
 6. **Aksiomatisasi Fisika** (Masalah ke-6): Aksiomatisasi cabang-cabang fisika di mana matematika memainkan peran penting, seperti teori probabilitas dan mekanika.
-8. **Masalah Mengenai Distribusi Bilangan Prima** (Masalah ke-8): Hipotesis [Riemann](https://kenji.blog/id/p/riemann/) yang terkenal dan Dugaan Goldbach. Ini tetap tidak terpecahkan hari ini.
+8. **Masalah Mengenai Distribusi Bilangan Prima** (Masalah ke-8): [Hipotesis Riemann](https://kenji.blog/id/p/riemann/) dan konjektur kuat Goldbach (setiap bilangan genap yang lebih besar dari 2 adalah jumlah dua bilangan prima). Keduanya masih terbuka.
 10. **Penentuan Keterpecahan Persamaan Diophantine** (Masalah ke-10): Temukan algoritma umum untuk menentukan apakah persamaan polinomial yang diberikan dengan koefisien bilangan bulat memiliki solusi bilangan bulat. Pada tahun 1970, Matiyasevich membuktikan bahwa algoritma semacam itu tidak ada.
 
 Masalah-masalah [Hilbert](https://kenji.blog/id/p/hilbert/) tetap menjadi penunjuk jalan penting bagi matematikawan modern bahkan hingga hari ini.
@@ -84,7 +84,9 @@ Masalah-masalah [Hilbert](https://kenji.blog/id/p/hilbert/) tetap menjadi penunj
 
 Memasuki tahun 1900-an, minat [Hilbert](https://kenji.blog/id/p/hilbert/) bergeser dari aljabar dan geometri ke analisis. Ia mempelajari secara mendalam teori persamaan integral dari matematikawan Swedia Ivar Fredholm dan membangun teori spektral dalam ruang berdimensi tak terhingga.
 
-Melalui proses ini, ia memperkenalkan konsep **ruang [Hilbert](https://kenji.blog/id/p/hilbert/)**, generalisasi ruang [Euklides](/id/p/euclid/) berdimensi terhingga ke dalam dimensi tak terhingga. Hasil kali dalam $\langle x, y \rangle$ dalam ruang hasil kali dalam $\mathcal{H}$ didefinisikan secara ketat sebagai ruang yang memiliki linearitas dan simetri Hermitian, serta memenuhi kelengkapan (semua barisan [Cauchy](https://kenji.blog/id/p/cauchy/) konvergen). Diungkapkan secara matematis, hasil kali dalam memenuhi:
+Karya ini turut membentuk teori yang kemudian dikenal sebagai ruang Hilbert, yaitu generalisasi ruang Euclidean berdimensi hingga ke dimensi tak hingga.
+
+Hasil kali dalam pada ruang vektor kompleks bersifat linear terhadap argumen pertama dan memenuhi simetri Hermitian. Ruang Hilbert $\mathcal{H}$ adalah ruang hasil kali dalam yang lengkap terhadap norma terinduksi; artinya, setiap barisan Cauchy di $\mathcal{H}$ konvergen di $\mathcal{H}$. Dalam notasi matematis, hasil kali dalam memenuhi sifat-sifat berikut:
 
 $$
 \langle a x_1 + b x_2, y \rangle = a \langle x_1, y \rangle + b \langle x_2, y \rangle
@@ -95,13 +97,13 @@ $$
 
 Di sini, $x, y, x_1, x_2 \in \mathcal{H}$ dan $a, b \in \mathbb{C}$ (bilangan kompleks), dan $\overline{\langle y, x \rangle}$ menunjukkan konjugat kompleks. Norma diinduksi oleh $\|x\| = \sqrt{\langle x, x \rangle}$.
 
-Hebatnya, teori abstrak yang dibangun [Hilbert](https://kenji.blog/id/p/hilbert/) dari rasa keingintahuan matematika murni ini, beberapa dekade kemudian ternyata menjadi bahasa matematika yang sempurna untuk menggambarkan keadaan sistem fisik dalam mekanika kuantum yang baru lahir. Ketika Werner Heisenberg merumuskan mekanika matriks dan Erwin Schrödinger merumuskan mekanika gelombang, teori ruang [Hilbert](https://kenji.blog/id/p/hilbert/) menjadi alat yang sangat diperlukan, terutama melalui karya [John von Neumann](/id/p/von-neumann/). Ini adalah contoh luar biasa dari matematika yang mengantisipasi fisika.
+Beberapa dekade kemudian, gagasan yang berkembang dari teori ini menjadi kerangka matematika penting untuk menggambarkan keadaan fisik dalam mekanika kuantum. Ketika Heisenberg merumuskan mekanika matriks dan Schrödinger merumuskan mekanika gelombang, teori ruang Hilbert—terutama melalui karya John von Neumann—menjadi alat yang tak tergantikan. Ini menunjukkan bagaimana riset matematika abstrak kemudian dapat menopang fisika.
 
 ## 9. Penjelajahan ke Fisika dan Aksi Einstein-[Hilbert](https://kenji.blog/id/p/hilbert/)
 
 [Hilbert](https://kenji.blog/id/p/hilbert/) sering bercanda bahwa "fisika terlalu sulit bagi fisikawan", dan ia bertujuan untuk merekonstruksi dasar-dasar fisika menggunakan metode aksiomatik matematika yang ketat (terkait dengan masalah ke-6 miliknya).
 
-Pada tahun 1915, selama periode ketika Albert Einstein berjuang untuk menyelesaikan persamaan medan gravitasi untuk relativitas umum, [Hilbert](https://kenji.blog/id/p/hilbert/) juga sedang mengerjakan masalah tersebut. Menggunakan teknik prinsip variasional yang elegan secara matematis, Hilbert menurunkan persamaan medan gravitasi yang benar hampir bersamaan dengan Einstein. Saat ini, integral aksi yang mendasari teori ini dikenal sebagai **aksi Einstein-[Hilbert](https://kenji.blog/id/p/hilbert/)**.
+Pada November 1915, Hilbert dan Einstein bekerja secara paralel pada teori gravitasi dalam relativitas umum. Hilbert menyerahkan makalah bertanggal 20 November, sedangkan Einstein memaparkan bentuk akhir persamaan medan gravitasi pada 25 November. Analisis terhadap cetakan bukti Hilbert yang masih tersimpan menunjukkan bahwa versi yang ia serahkan belum memuat teori yang kovarian secara umum maupun bentuk eksplisit akhir persamaan medan. Karena itu, klaim bahwa Hilbert menyelesaikan persamaan tersebut sebelum Einstein masih diperdebatkan. Integral aksi yang terkait dengan teori ini kini dikenal sebagai **aksi Einstein-Hilbert**.
 
 $$
 S = \int \left( \frac{R}{16 \pi G} + \mathcal{L}_M \right) \sqrt{-g} \, d^4x
@@ -109,7 +111,6 @@ $$
 
 Arti rumus: Di sini, $R$ adalah kelengkungan skalar yang mewakili kelengkungan ruang-waktu, $G$ adalah konstanta gravitasi Newton, $g$ adalah determinan tensor metrik, $\mathcal{L}_M$ adalah rapat Lagrangian dari medan materi, dan $\text{integrasi dilakukan pada seluruh ruang-waktu}$.
 
-Sementara perselisihan prioritas antara Einstein dan [Hilbert](https://kenji.blog/id/p/hilbert/) bisa saja muncul, [Hilbert](https://kenji.blog/id/p/hilbert/) sangat menghormati intuisi fisik Einstein yang luar biasa dan secara terbuka menyatakan bahwa "Einstein-lah yang menemukan persamaan ini", tidak pernah menegaskan prioritas untuk dirinya sendiri.
 
 ## 10. Program [Hilbert](https://kenji.blog/id/p/hilbert/): Pencarian Konsistensi Mutlak dalam Matematika
 
@@ -119,9 +120,9 @@ Ia berusaha untuk merekonstruksi seluruh matematika sebagai "sistem formal", mem
 
 ```mermaid
 graph LR
-    A["Formalisasi Matematika (Konstruksi Sistem Aksioma)"] --> B["Bukti Kelengkapan"]
-    A --> C["Bukti Konsistensi"]
-    A --> D["Bukti Keputusan (Keberadaan Algoritma)"]
+    H_A["Formalisasi Matematika (Konstruksi Sistem Aksioma)"] --> H_B["Bukti Kelengkapan"]
+    H_A --> H_C["Bukti Konsistensi"]
+    H_A --> H_D["Bukti Keputusan (Keberadaan Algoritma)"]
 ```
 
 Program ini memicu perdebatan sengit (krisis fondasional) dengan para intuisionis seperti L. E. J. Brouwer. Namun, [Hilbert](https://kenji.blog/id/p/hilbert/) dengan berani mendorong programnya maju, menyatakan, "Tidak ada yang akan mengusir kita dari surga yang telah diciptakan Cantor untuk kita."
@@ -130,15 +131,15 @@ Program ini memicu perdebatan sengit (krisis fondasional) dengan para intuisioni
 
 Namun, pada tahun 1931, ahli logika muda Austria [Kurt Gödel](https://kenji.blog/id/p/godel/) menerbitkan **teorema ketidaklengkapan** miliknya, memberikan pukulan telak pada Program [Hilbert](https://kenji.blog/id/p/hilbert/).
 
-Gödel secara matematis dan sempurna membuktikan bahwa dalam sistem formal apa pun yang cukup kuat yang mengandung aksioma aritmatika, akan selalu ada proposisi yang "benar di dalam sistem tetapi tidak dapat dibuktikan atau disangkal" (Teorema Ketidaklengkapan Pertama), dan bahwa "mustahil untuk membuktikan konsistensi sistem di dalam sistem itu sendiri" (Teorema Ketidaklengkapan Kedua).
+Gödel menunjukkan bahwa setiap sistem formal yang konsisten, diaksiomatisasi secara efektif, dan cukup kuat untuk menyatakan aritmetika elementer memuat pernyataan yang tidak dapat dibuktikan maupun disangkal di dalam sistem itu (teorema ketidaklengkapan pertama). Dalam formalisasi standar, sistem seperti itu juga tidak dapat membuktikan konsistensinya sendiri (teorema ketidaklengkapan kedua).
 
-Hal ini menunjukkan bahwa pembangunan "sistem matematika sempurna di mana semuanya dapat dibuktikan, termasuk konsistensinya sendiri", yang telah diimpikan [Hilbert](https://kenji.blog/id/p/hilbert/), adalah mustahil. Meskipun Hilbert dilaporkan awalnya sangat kecewa dan marah dengan hasil ini, metode metamatematika dan logika formal yang ketat yang dikembangkan selama pencarian Program Hilbert pada akhirnya mengarah langsung ke pendirian ilmu komputer dan ilmu komputer teoretis oleh [Alan Turing](https://kenji.blog/id/p/turing/).
+Metode metamatematika dan logika formal yang berkembang di sekitar Program Hilbert menjadi landasan penting bagi ilmu komputer teoretis. Karya Alan Turing dan tokoh lainnya, yang memformalkan konsep komputasi, turut membentuk perkembangan ilmu komputer selanjutnya.
 
 ## 12. Tahun-tahun Terakhir di Göttingen: Bangkitnya Nazi dan Berakhirnya Tempat Suci Matematika
 
 Pada tahun 1930-an, Partai Nazi, yang dipimpin oleh Adolf Hitler, merebut kekuasaan di Jerman. "Undang-Undang Pemulihan Layanan Sipil Profesional" diberlakukan pada tahun 1933, yang mengakibatkan pengusiran kejam terhadap banyak matematikawan Yahudi terkemuka dan cendekiawan pembangkang di Universitas Göttingen, termasuk [Emmy Noether](https://kenji.blog/id/p/noether/), Hermann Weyl, Richard Courant, dan Max Born.
 
-Göttingen, yang pernah menjadi tempat suci matematika yang semarak di mana bakat-bakat dari seluruh dunia berkumpul, runtuh hampir dalam semalam. Suatu kali, di sebuah jamuan makan, Menteri Pendidikan Nazi Bernhard [Rust](https://kenji.blog/id/p/webassembly-wasm-current-future/) bertanya kepada Hilbert, "Bagaimana matematika di institut Anda sekarang karena telah dibebaskan dari pengaruh Yahudi?" [Hilbert](https://kenji.blog/id/p/hilbert/) menjawab dengan marah dan sedih: "Institut Matematika? Benar-benar tidak ada lagi."
+Göttingen, yang pernah menjadi tempat suci matematika yang semarak di mana bakat-bakat dari seluruh dunia berkumpul, runtuh hampir dalam semalam. Suatu kali, di sebuah jamuan makan, Menteri Pendidikan Nazi Bernhard Rust bertanya kepada Hilbert, "Bagaimana matematika di institut Anda sekarang karena telah dibebaskan dari pengaruh Yahudi?" [Hilbert](https://kenji.blog/id/p/hilbert/) menjawab dengan marah dan sedih: "Institut Matematika? Benar-benar tidak ada lagi."
 
 Pada 14 Februari 1943, di tengah-tengah Perang Dunia II, [Hilbert](https://kenji.blog/id/p/hilbert/) meninggal dalam kesendirian pada usia 81 tahun di Göttingen, setelah sebagian besar mantan muridnya melarikan diri ke Amerika dan tempat lain. Sangat sedikit orang yang menghadiri pemakamannya.
 

@@ -10,9 +10,9 @@ tags: ["Hilbert", "History of Mathematics", "Geometry", "Functional Analysis", "
 
 ## 1. Introduction: The Father of Modern Mathematics
 
-[David Hilbert](https://kenji.blog/en/p/hilbert/) (January 23, 1862 – February 14, 1943) was a German mathematician, widely recognized as one of the most influential and greatest mathematicians of the late 19th and early 20th centuries. Often compared to his brilliant French contemporary [Henri Poincaré](/en/p/poincare/), Hilbert emphasized strict logic and formalism, in contrast to Poincaré's reliance on intuition. [Hilbert](https://kenji.blog/en/p/hilbert/) profoundly influenced almost every field of modern mathematics, earning him the moniker **"The King of Mathematics"**.
+[David Hilbert](https://kenji.blog/en/p/hilbert/) (January 23, 1862 – February 14, 1943) was a German mathematician and one of the most influential figures in mathematics in the late 19th and early 20th centuries. He is often compared with the French mathematician [Henri Poincaré](/en/p/poincare/): Poincaré is commonly associated with intuitive approaches, while Hilbert is especially known for rigorous logic and formalism. This contrast simplifies their different emphases; both used intuition and rigorous proof. [Hilbert](https://kenji.blog/en/p/hilbert/) had a decisive influence on nearly every field of modern mathematics and was also known as **“the king of mathematics.”**
 
-His contributions span invariant theory, algebraic number theory, the axiomatization of geometry, integral equations, functional analysis ([Hilbert](https://kenji.blog/en/p/hilbert/) spaces), and theoretical physics (the mathematical foundations of general relativity). His greatest legacy lies not merely in solving isolated open problems, but in fundamentally reimagining the structure and nature of mathematics itself, establishing the new paradigms of axiomatism and formalism. In this article, we take a deep and detailed look back at the dramatic life episodes of [Hilbert](https://kenji.blog/en/p/hilbert/) and his brilliant achievements.
+His contributions span invariant theory, algebraic number theory, the axiomatization of geometry, integral equations, functional analysis ([Hilbert](https://kenji.blog/en/p/hilbert/) spaces), and theoretical physics (the mathematical foundations of general relativity). His greatest legacy lies not merely in solving isolated open problems, but in fundamentally reimagining the structure and nature of mathematics itself, establishing the new paradigms of the axiomatic method and formalism. In this article, we take a deep and detailed look back at the dramatic life episodes of [Hilbert](https://kenji.blog/en/p/hilbert/) and his brilliant achievements.
 
 ## 2. Birth and Early Days in Königsberg: Awakening in the City of Learning
 
@@ -51,7 +51,7 @@ In this report, he applied [Galois theory](https://kenji.blog/en/p/galois-theory
 
 ## 5. Axiomatization of Geometry: The Philosophy of "Tables, Chairs, and Beer Mugs"
 
-In 1899, [Hilbert](https://kenji.blog/en/p/hilbert/) published the book "Grundlagen der Geometrie" (Foundations of Geometry). It completely reconstructed the axiom system of [Euclide](https://kenji.blog/en/p/euclid/)an geometry, which had been the absolute foundation of geometry for over 2000 years, from a modern perspective.
+In 1899, [Hilbert](https://kenji.blog/en/p/hilbert/) published the book "Grundlagen der Geometrie" (Foundations of Geometry). It completely reconstructed the axiom system of [Euclidean geometry](https://kenji.blog/en/p/euclid/), which had been the absolute foundation of geometry for over 2000 years, from a modern perspective.
 
 [Euclid](https://kenji.blog/en/p/euclid/)'s "Elements" contained several implicit assumptions and elements reliant on visual intuition. [Hilbert](https://kenji.blog/en/p/hilbert/) rigorously eliminated these, presenting a strictly defined axiom system consisting of five groups: axioms of incidence, order, congruence, parallels, and continuity.
 
@@ -72,10 +72,10 @@ In 1900, at the second International Congress of Mathematicians (ICM) held in Pa
 These problems encompassed all fields of mathematics at the time and served as a massive driving force for subsequent mathematical development. Here are a few of the most famous ones:
 
 1. **The [Continuum Hypothesis](https://kenji.blog/en/p/continuum-hypothesis/)** (1st Problem): Is there a set whose cardinality is strictly between that of the integers and the real numbers? Later, Gödel and Cohen proved that this is independent of the standard ZFC axioms.
-2. **The [Consistency](https://kenji.blog/en/p/cap-theorem-distributed-systems-tradeoff/) of the Axioms of Arithmetic** (2nd Problem): Prove that the axioms of arithmetic are consistent using only finitistic methods.
-3. **The Equality of Volumes of Two Tetrahedra of Equal Bases and Equal Altitudes** (3rd Problem): Can two such polyhedra always be partitioned into finitely many pieces and reassembled into each other? This was resolved negatively by his student Max Dehn.
+2. **The Consistency of the Axioms of Arithmetic** (2nd Problem): Prove that the axioms of arithmetic are consistent using only finitistic methods.
+3. **Equal-volume polyhedra and scissors congruence** (3rd Problem): Hilbert’s third problem asked whether any two polyhedra of equal volume can be cut into finitely many polyhedral pieces and reassembled into one another. Max Dehn answered no: he found equal-volume tetrahedra that cannot be transformed into each other by cutting and reassembly.
 6. **Axiomatization of Physics** (6th Problem): Axiomatize branches of physics where mathematics plays a crucial role, such as probability theory and mechanics.
-8. **Problems Concerning Prime Number Distribution** (8th Problem): The infamous [Riemann](https://kenji.blog/en/p/riemann/) Hypothesis and [Goldbach's Conjecture](https://kenji.blog/en/p/goldbachs-conjecture/). These remain unsolved today.
+8. **Problems Concerning Prime Number Distribution** (8th Problem): The [Riemann Hypothesis](https://kenji.blog/en/p/riemann/) and the strong Goldbach conjecture (every even integer greater than 2 is the sum of two primes). Both remain open.
 10. **Determination of the Solvability of a Diophantine Equation** (10th Problem): Find a general algorithm to determine whether a given polynomial equation with integer coefficients has an integer solution. In 1970, Matiyasevich proved that no such algorithm exists.
 
 [Hilbert](https://kenji.blog/en/p/hilbert/)'s problems remain crucial signposts for modern mathematicians even today.
@@ -84,7 +84,9 @@ These problems encompassed all fields of mathematics at the time and served as a
 
 Entering the 1900s, [Hilbert](https://kenji.blog/en/p/hilbert/)'s interest shifted from algebra and geometry to analysis. He deeply studied the integral equation theory of the Swedish mathematician Ivar Fredholm and constructed a spectral theory in infinite-dimensional spaces.
 
-Through this process, he introduced the concept of **[Hilbert](https://kenji.blog/en/p/hilbert/) space**, a generalization of finite-dimensional Euclidean space into infinite dimensions. The inner product $\langle x, y \rangle$ in an inner product space $\mathcal{H}$ is strictly defined as a space that possesses linearity and Hermitian symmetry, and satisfies completeness (all [Cauchy](https://kenji.blog/en/p/cauchy/) sequences converge). Expressed mathematically, the inner product satisfies:
+This work helped shape the theory later known as Hilbert spaces, which generalizes finite-dimensional Euclidean spaces to infinite dimensions.
+
+An inner product on a complex vector space is linear in its first argument and conjugate symmetric. A Hilbert space $\mathcal{H}$ is an inner product space that is complete with respect to the induced norm: every Cauchy sequence in $\mathcal{H}$ converges in $\mathcal{H}$. In symbols, the inner product satisfies:
 
 $$
 \langle a x_1 + b x_2, y \rangle = a \langle x_1, y \rangle + b \langle x_2, y \rangle
@@ -95,13 +97,13 @@ $$
 
 Here, $x, y, x_1, x_2 \in \mathcal{H}$ and $a, b \in \mathbb{C}$ (complex numbers), and $\overline{\langle y, x \rangle}$ denotes the complex conjugate. The norm is induced by $\|x\| = \sqrt{\langle x, x \rangle}$.
 
-Astonishingly, this abstract theory, which [Hilbert](https://kenji.blog/en/p/hilbert/) constructed out of pure mathematical curiosity, turned out decades later to be the perfect mathematical language for describing the states of physical systems in the newly born quantum mechanics. When Werner Heisenberg formulated matrix mechanics and Erwin Schrödinger formulated wave mechanics, the theory of [Hilbert](https://kenji.blog/en/p/hilbert/) spaces became an indispensable tool, primarily through the work of [John von Neumann](/en/p/von-neumann/). It is a stunning example of mathematics anticipating physics.
+Decades later, ideas developed from this theory became an important mathematical framework for describing physical states in quantum mechanics. As Heisenberg formulated matrix mechanics and Schrödinger formulated wave mechanics, Hilbert-space theory—especially through the work of John von Neumann—became an indispensable tool. This is an example of abstract mathematical research later supporting physics.
 
 ## 9. Foray into Physics and the Einstein-[Hilbert](https://kenji.blog/en/p/hilbert/) Action
 
 [Hilbert](https://kenji.blog/en/p/hilbert/) often joked that "physics is too difficult for physicists," and he aimed to reconstruct the foundations of physics using rigorous mathematical axiomatic methods (related to his 6th problem).
 
-In 1915, during the period when Albert Einstein was struggling to complete the gravitational field equations for general relativity, [Hilbert](https://kenji.blog/en/p/hilbert/) was also working on the problem. Using the mathematically elegant technique of the variational principle, Hilbert derived the correct gravitational field equations almost simultaneously with Einstein. Today, the action integral underlying this theory is known as the **Einstein-[Hilbert](https://kenji.blog/en/p/hilbert/) action**.
+In November 1915, Hilbert and Einstein were working in parallel on the theory of gravity in general relativity. Hilbert submitted a paper dated November 20, while Einstein presented the final form of the gravitational field equations on November 25. Analyses of Hilbert’s surviving proofs indicate that the version he submitted did not yet contain a generally covariant theory or the explicit final form of the field equations. The claim that Hilbert completed the equations before Einstein is therefore disputed. The action integral associated with this theory is now known as the **Einstein-Hilbert action**.
 
 $$
 S = \int \left( \frac{R}{16 \pi G} + \mathcal{L}_M \right) \sqrt{-g} \, d^4x
@@ -109,9 +111,8 @@ $$
 
 Meaning of the formula: Here, $R$ is the scalar curvature representing the curvature of spacetime, $G$ is Newton's gravitational constant, $g$ is the determinant of the metric tensor, $\mathcal{L}_M$ is the Lagrangian density of the matter fields, and $\text{the integration is performed over the entire spacetime}$.
 
-While a priority dispute between Einstein and [Hilbert](https://kenji.blog/en/p/hilbert/) could have arisen, [Hilbert](https://kenji.blog/en/p/hilbert/) deeply respected Einstein's magnificent physical intuition and publicly stated that "it was Einstein who discovered this equation," never asserting priority himself.
 
-## 10. [Hilbert](https://kenji.blog/en/p/hilbert/)'s Program: The Quest for Absolute [Consistency](https://kenji.blog/en/p/cap-theorem-distributed-systems-tradeoff/) in Mathematics
+## 10. [Hilbert](https://kenji.blog/en/p/hilbert/)'s Program: The Quest for Absolute Consistency in Mathematics
 
 Following World War I, in response to the "crisis in the foundations of mathematics" sparked by paradoxes in set theory (such as [Russell's paradox](/en/p/russells-paradox/)), [Hilbert](https://kenji.blog/en/p/hilbert/) proposed the most ambitious project of his life: **[Hilbert](https://kenji.blog/en/p/hilbert/)'s Program**.
 
@@ -119,9 +120,9 @@ He sought to reconstruct all of mathematics as a "formal system," treating all m
 
 ```mermaid
 graph LR
-    A["Formalization of Mathematics (Construction of Axiom System)"] --> B["Proof of Completeness"]
-    A --> C["Proof of Consistency"]
-    A --> D["Proof of Decidability (Existence of Algorithm)"]
+    H_A["Formalization of Mathematics (Construction of Axiom System)"] --> H_B["Proof of Completeness"]
+    H_A --> H_C["Proof of Consistency"]
+    H_A --> H_D["Proof of Decidability (Existence of Algorithm)"]
 ```
 
 This program triggered fierce debates (the foundational crisis) with intuitionists like L. E. J. Brouwer. However, [Hilbert](https://kenji.blog/en/p/hilbert/) boldly pushed his program forward, declaring, "No one shall expel us from the paradise that Cantor has created for us."
@@ -130,15 +131,15 @@ This program triggered fierce debates (the foundational crisis) with intuitionis
 
 However, in 1931, the young Austrian logician [Kurt Gödel](https://kenji.blog/en/p/godel/) published his **incompleteness theorems**, delivering a decisive blow to [Hilbert](https://kenji.blog/en/p/hilbert/)'s Program.
 
-Gödel mathematically and perfectly proved that in any sufficiently powerful formal system containing the axioms of arithmetic, there will always exist propositions that are "true within the system but cannot be proven or disproven" (First Incompleteness Theorem), and that "it is impossible to prove the consistency of the system within the system itself" (Second Incompleteness Theorem).
+Gödel showed that any consistent, effectively axiomatized formal system strong enough to express elementary arithmetic contains statements that it can neither prove nor refute (the first incompleteness theorem). Under the standard formalization, such a system also cannot prove its own consistency (the second incompleteness theorem).
 
-This demonstrated that the construction of the "perfect mathematical system where everything can be proven, including its own consistency," which [Hilbert](https://kenji.blog/en/p/hilbert/) had dreamed of, was impossible. Although Hilbert was reportedly initially deeply disappointed and angered by this result, the rigorous methods of metamathematics and formal logic developed during the pursuit of Hilbert's Program ultimately led directly to the founding of computer science and theoretical computer science by [Alan Turing](https://kenji.blog/en/p/turing/).
+The methods of metamathematics and formal logic developed around Hilbert’s Program became important foundations for theoretical computer science. Work by Alan Turing and others, which formalized the notion of computation, also helped shape computer science.
 
 ## 12. Late Years in Göttingen: The Rise of the Nazis and the End of a Mathematical Sanctuary
 
-In the 1930s, the Nazi Party, led by Adolf Hitler, seized power in Germany. The "Law for the Restoration of the Professional Civil [Service](https://kenji.blog/en/p/kubernetes-k8s-architecture-pod-service-ingress/)" was enacted in 1933, resulting in the ruthless expulsion of many outstanding Jewish mathematicians and dissident scholars at the University of Göttingen, including [Emmy Noether](https://kenji.blog/en/p/noether/), Hermann Weyl, Richard Courant, and Max Born.
+In the 1930s, the Nazi Party, led by Adolf Hitler, seized power in Germany. The "Law for the Restoration of the Professional Civil Service" was enacted in 1933, resulting in the ruthless expulsion of many outstanding Jewish mathematicians and dissident scholars at the University of Göttingen, including [Emmy Noether](https://kenji.blog/en/p/noether/), Hermann Weyl, Richard Courant, and Max Born.
 
-Göttingen, once a vibrant mathematical sanctuary where talent from all over the world gathered, collapsed almost overnight. Once, at a banquet, the Nazi Minister of Education Bernhard [Rust](https://kenji.blog/en/p/webassembly-wasm-current-future/) asked Hilbert, "How is mathematics at your institution now that it has been freed from the Jewish influence?" [Hilbert](https://kenji.blog/en/p/hilbert/) replied with anger and sorrow: "Mathematical Institute? There is really none any more."
+Göttingen, once a vibrant mathematical sanctuary where talent from all over the world gathered, collapsed almost overnight. Once, at a banquet, the Nazi Minister of Education Bernhard Rust asked Hilbert, "How is mathematics at your institution now that it has been freed from the Jewish influence?" [Hilbert](https://kenji.blog/en/p/hilbert/) replied with anger and sorrow: "Mathematical Institute? There is really none any more."
 
 On February 14, 1943, in the midst of World War II, [Hilbert](https://kenji.blog/en/p/hilbert/) passed away in solitude at the age of 81 in Göttingen, after most of his former students had fled to America and elsewhere. Very few people attended his funeral.
 

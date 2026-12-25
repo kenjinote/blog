@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/hilbert/index.ar.md": {
+      "source": "post/hilbert/index.md",
+      "sourceHash": "ff83b47a74793d62e328901d9665e007548c5d47f348660bb3de442d45736d95",
+      "translationHash": "40d75709b5c6945769efde191d173e822f3a5a3a6234ea0ac60dc0fd0aa37db0",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete article from the introduction through the chronology in this locale against the Japanese source. Verified the softened Poincaré/Hilbert contrast, invariant-theory account, Hilbert problems, quantum-mechanics context, qualified Hilbert–Einstein priority discussion, Gödel conditions, and conclusion. Corrected the documented translation issues in the affected editions."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized mathematical and historical terms, including cardinality/continuum hypothesis, Gordan and Dehn, axiomatization, class field theory, Hilbert space, inner product, Cauchy sequence, metamathematics, and the strong Goldbach conjecture. Corrected Arabic Gordan/metamathematics wording and Korean cardinality wording."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all three display equations across the Japanese source and 12 translations; the mathematical expressions are byte-identical after whitespace normalization. Checked first-argument linearity and conjugate symmetry for complex inner products, completeness in the induced norm, the equal-volume/scissors-congruence statement for Hilbert’s third problem, the standard hypotheses for Gödel’s theorems, and the integer-coefficient scope of the Diophantine problem. Clarified that the strong Goldbach conjecture, rather than the proved ternary/weak form, remains open."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams in all 13 editions: the enrollment diagram has five directed edges and the Hilbert-program diagram has three; IDs in the second diagram use the H_ prefix to avoid collisions. Rendered all 13 localized article pages locally in Edge; each returned HTTP 200 with two rendered diagrams, rendered math, no page errors, no math errors, no Mermaid errors, and no duplicate DOM IDs."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked 520 internal article links across the 13 editions against localized article slugs in the content tree; all resolved to an existing locale and slug. Corrected the Japanese Riemann link to the current /p/riemann/ route and removed duplicate name links in Korean and Chinese editions."
+        }
+      },
+      "summary": "Completed full-scope AI source-to-translation review of this locale against the Japanese source. Corrected the description of Hilbert’s third problem, the definition of complex Hilbert spaces, the qualified Hilbert–Einstein priority account, the scope of Gödel’s incompleteness theorems, and the distinction between the still-open strong Goldbach conjecture and the proved weak/ternary theorem. Repaired locale-specific terminology and links. All review claims are tied to the exact source and translation hashes below.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native-speaking editor has not signed off.",
+        "Browser rendering, Mermaid parsing, math rendering, HTTP responses, and duplicate IDs were checked locally. Screen-reader behavior and independent visual review by native readers remain pending.",
+        "The revisions and review evidence are local and have not yet been published; deployed-page verification remains pending."
+      ]
+    },
+    "post/hilbert/index.de.md": {
+      "source": "post/hilbert/index.md",
+      "sourceHash": "ff83b47a74793d62e328901d9665e007548c5d47f348660bb3de442d45736d95",
+      "translationHash": "64ecde5a7e788a9d36885a92e9bc81dd3d21e7c0616a0e21ba07334fd8914f33",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete article from the introduction through the chronology in this locale against the Japanese source. Verified the softened Poincaré/Hilbert contrast, invariant-theory account, Hilbert problems, quantum-mechanics context, qualified Hilbert–Einstein priority discussion, Gödel conditions, and conclusion. Corrected the documented translation issues in the affected editions."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized mathematical and historical terms, including cardinality/continuum hypothesis, Gordan and Dehn, axiomatization, class field theory, Hilbert space, inner product, Cauchy sequence, metamathematics, and the strong Goldbach conjecture. Corrected Arabic Gordan/metamathematics wording and Korean cardinality wording."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all three display equations across the Japanese source and 12 translations; the mathematical expressions are byte-identical after whitespace normalization. Checked first-argument linearity and conjugate symmetry for complex inner products, completeness in the induced norm, the equal-volume/scissors-congruence statement for Hilbert’s third problem, the standard hypotheses for Gödel’s theorems, and the integer-coefficient scope of the Diophantine problem. Clarified that the strong Goldbach conjecture, rather than the proved ternary/weak form, remains open."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams in all 13 editions: the enrollment diagram has five directed edges and the Hilbert-program diagram has three; IDs in the second diagram use the H_ prefix to avoid collisions. Rendered all 13 localized article pages locally in Edge; each returned HTTP 200 with two rendered diagrams, rendered math, no page errors, no math errors, no Mermaid errors, and no duplicate DOM IDs."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked 520 internal article links across the 13 editions against localized article slugs in the content tree; all resolved to an existing locale and slug. Corrected the Japanese Riemann link to the current /p/riemann/ route and removed duplicate name links in Korean and Chinese editions."
+        }
+      },
+      "summary": "Completed full-scope AI source-to-translation review of this locale against the Japanese source. Corrected the description of Hilbert’s third problem, the definition of complex Hilbert spaces, the qualified Hilbert–Einstein priority account, the scope of Gödel’s incompleteness theorems, and the distinction between the still-open strong Goldbach conjecture and the proved weak/ternary theorem. Repaired locale-specific terminology and links. All review claims are tied to the exact source and translation hashes below.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native-speaking editor has not signed off.",
+        "Browser rendering, Mermaid parsing, math rendering, HTTP responses, and duplicate IDs were checked locally. Screen-reader behavior and independent visual review by native readers remain pending.",
+        "The revisions and review evidence are local and have not yet been published; deployed-page verification remains pending."
+      ]
+    },
+    "post/hilbert/index.en.md": {
+      "source": "post/hilbert/index.md",
+      "sourceHash": "ff83b47a74793d62e328901d9665e007548c5d47f348660bb3de442d45736d95",
+      "translationHash": "6b33c3fc92149fe94ffb599b760d72f58235fcd97b8ef96a04143ab6af16c27c",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete article from the introduction through the chronology in this locale against the Japanese source. Verified the softened Poincaré/Hilbert contrast, invariant-theory account, Hilbert problems, quantum-mechanics context, qualified Hilbert–Einstein priority discussion, Gödel conditions, and conclusion. Corrected the documented translation issues in the affected editions."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized mathematical and historical terms, including cardinality/continuum hypothesis, Gordan and Dehn, axiomatization, class field theory, Hilbert space, inner product, Cauchy sequence, metamathematics, and the strong Goldbach conjecture. Corrected Arabic Gordan/metamathematics wording and Korean cardinality wording."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all three display equations across the Japanese source and 12 translations; the mathematical expressions are byte-identical after whitespace normalization. Checked first-argument linearity and conjugate symmetry for complex inner products, completeness in the induced norm, the equal-volume/scissors-congruence statement for Hilbert’s third problem, the standard hypotheses for Gödel’s theorems, and the integer-coefficient scope of the Diophantine problem. Clarified that the strong Goldbach conjecture, rather than the proved ternary/weak form, remains open."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams in all 13 editions: the enrollment diagram has five directed edges and the Hilbert-program diagram has three; IDs in the second diagram use the H_ prefix to avoid collisions. Rendered all 13 localized article pages locally in Edge; each returned HTTP 200 with two rendered diagrams, rendered math, no page errors, no math errors, no Mermaid errors, and no duplicate DOM IDs."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked 520 internal article links across the 13 editions against localized article slugs in the content tree; all resolved to an existing locale and slug. Corrected the Japanese Riemann link to the current /p/riemann/ route and removed duplicate name links in Korean and Chinese editions."
+        }
+      },
+      "summary": "Completed full-scope AI source-to-translation review of this locale against the Japanese source. Corrected the description of Hilbert’s third problem, the definition of complex Hilbert spaces, the qualified Hilbert–Einstein priority account, the scope of Gödel’s incompleteness theorems, and the distinction between the still-open strong Goldbach conjecture and the proved weak/ternary theorem. Repaired locale-specific terminology and links. All review claims are tied to the exact source and translation hashes below.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native-speaking editor has not signed off.",
+        "Browser rendering, Mermaid parsing, math rendering, HTTP responses, and duplicate IDs were checked locally. Screen-reader behavior and independent visual review by native readers remain pending.",
+        "The revisions and review evidence are local and have not yet been published; deployed-page verification remains pending."
+      ]
+    },
+    "post/hilbert/index.es.md": {
+      "source": "post/hilbert/index.md",
+      "sourceHash": "ff83b47a74793d62e328901d9665e007548c5d47f348660bb3de442d45736d95",
+      "translationHash": "5029d080fd92aadfd7476b6b5669ef818dd6c8955b11a6f26e9ad5f241245af3",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete article from the introduction through the chronology in this locale against the Japanese source. Verified the softened Poincaré/Hilbert contrast, invariant-theory account, Hilbert problems, quantum-mechanics context, qualified Hilbert–Einstein priority discussion, Gödel conditions, and conclusion. Corrected the documented translation issues in the affected editions."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized mathematical and historical terms, including cardinality/continuum hypothesis, Gordan and Dehn, axiomatization, class field theory, Hilbert space, inner product, Cauchy sequence, metamathematics, and the strong Goldbach conjecture. Corrected Arabic Gordan/metamathematics wording and Korean cardinality wording."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all three display equations across the Japanese source and 12 translations; the mathematical expressions are byte-identical after whitespace normalization. Checked first-argument linearity and conjugate symmetry for complex inner products, completeness in the induced norm, the equal-volume/scissors-congruence statement for Hilbert’s third problem, the standard hypotheses for Gödel’s theorems, and the integer-coefficient scope of the Diophantine problem. Clarified that the strong Goldbach conjecture, rather than the proved ternary/weak form, remains open."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams in all 13 editions: the enrollment diagram has five directed edges and the Hilbert-program diagram has three; IDs in the second diagram use the H_ prefix to avoid collisions. Rendered all 13 localized article pages locally in Edge; each returned HTTP 200 with two rendered diagrams, rendered math, no page errors, no math errors, no Mermaid errors, and no duplicate DOM IDs."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked 520 internal article links across the 13 editions against localized article slugs in the content tree; all resolved to an existing locale and slug. Corrected the Japanese Riemann link to the current /p/riemann/ route and removed duplicate name links in Korean and Chinese editions."
+        }
+      },
+      "summary": "Completed full-scope AI source-to-translation review of this locale against the Japanese source. Corrected the description of Hilbert’s third problem, the definition of complex Hilbert spaces, the qualified Hilbert–Einstein priority account, the scope of Gödel’s incompleteness theorems, and the distinction between the still-open strong Goldbach conjecture and the proved weak/ternary theorem. Repaired locale-specific terminology and links. All review claims are tied to the exact source and translation hashes below.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native-speaking editor has not signed off.",
+        "Browser rendering, Mermaid parsing, math rendering, HTTP responses, and duplicate IDs were checked locally. Screen-reader behavior and independent visual review by native readers remain pending.",
+        "The revisions and review evidence are local and have not yet been published; deployed-page verification remains pending."
+      ]
+    },
+    "post/hilbert/index.fr.md": {
+      "source": "post/hilbert/index.md",
+      "sourceHash": "ff83b47a74793d62e328901d9665e007548c5d47f348660bb3de442d45736d95",
+      "translationHash": "d048ac450e8a20a52b11df5a3cd11da238bdcb13706e9e34c5ee4f7a1cbf5f53",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete article from the introduction through the chronology in this locale against the Japanese source. Verified the softened Poincaré/Hilbert contrast, invariant-theory account, Hilbert problems, quantum-mechanics context, qualified Hilbert–Einstein priority discussion, Gödel conditions, and conclusion. Corrected the documented translation issues in the affected editions."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized mathematical and historical terms, including cardinality/continuum hypothesis, Gordan and Dehn, axiomatization, class field theory, Hilbert space, inner product, Cauchy sequence, metamathematics, and the strong Goldbach conjecture. Corrected Arabic Gordan/metamathematics wording and Korean cardinality wording."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all three display equations across the Japanese source and 12 translations; the mathematical expressions are byte-identical after whitespace normalization. Checked first-argument linearity and conjugate symmetry for complex inner products, completeness in the induced norm, the equal-volume/scissors-congruence statement for Hilbert’s third problem, the standard hypotheses for Gödel’s theorems, and the integer-coefficient scope of the Diophantine problem. Clarified that the strong Goldbach conjecture, rather than the proved ternary/weak form, remains open."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams in all 13 editions: the enrollment diagram has five directed edges and the Hilbert-program diagram has three; IDs in the second diagram use the H_ prefix to avoid collisions. Rendered all 13 localized article pages locally in Edge; each returned HTTP 200 with two rendered diagrams, rendered math, no page errors, no math errors, no Mermaid errors, and no duplicate DOM IDs."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked 520 internal article links across the 13 editions against localized article slugs in the content tree; all resolved to an existing locale and slug. Corrected the Japanese Riemann link to the current /p/riemann/ route and removed duplicate name links in Korean and Chinese editions."
+        }
+      },
+      "summary": "Completed full-scope AI source-to-translation review of this locale against the Japanese source. Corrected the description of Hilbert’s third problem, the definition of complex Hilbert spaces, the qualified Hilbert–Einstein priority account, the scope of Gödel’s incompleteness theorems, and the distinction between the still-open strong Goldbach conjecture and the proved weak/ternary theorem. Repaired locale-specific terminology and links. All review claims are tied to the exact source and translation hashes below.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native-speaking editor has not signed off.",
+        "Browser rendering, Mermaid parsing, math rendering, HTTP responses, and duplicate IDs were checked locally. Screen-reader behavior and independent visual review by native readers remain pending.",
+        "The revisions and review evidence are local and have not yet been published; deployed-page verification remains pending."
+      ]
+    },
+    "post/hilbert/index.hi.md": {
+      "source": "post/hilbert/index.md",
+      "sourceHash": "ff83b47a74793d62e328901d9665e007548c5d47f348660bb3de442d45736d95",
+      "translationHash": "371b97a872dcbe039f03039271e1a23297c4805e268c38edf0114cd39f94dce0",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete article from the introduction through the chronology in this locale against the Japanese source. Verified the softened Poincaré/Hilbert contrast, invariant-theory account, Hilbert problems, quantum-mechanics context, qualified Hilbert–Einstein priority discussion, Gödel conditions, and conclusion. Corrected the documented translation issues in the affected editions."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized mathematical and historical terms, including cardinality/continuum hypothesis, Gordan and Dehn, axiomatization, class field theory, Hilbert space, inner product, Cauchy sequence, metamathematics, and the strong Goldbach conjecture. Corrected Arabic Gordan/metamathematics wording and Korean cardinality wording."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all three display equations across the Japanese source and 12 translations; the mathematical expressions are byte-identical after whitespace normalization. Checked first-argument linearity and conjugate symmetry for complex inner products, completeness in the induced norm, the equal-volume/scissors-congruence statement for Hilbert’s third problem, the standard hypotheses for Gödel’s theorems, and the integer-coefficient scope of the Diophantine problem. Clarified that the strong Goldbach conjecture, rather than the proved ternary/weak form, remains open."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams in all 13 editions: the enrollment diagram has five directed edges and the Hilbert-program diagram has three; IDs in the second diagram use the H_ prefix to avoid collisions. Rendered all 13 localized article pages locally in Edge; each returned HTTP 200 with two rendered diagrams, rendered math, no page errors, no math errors, no Mermaid errors, and no duplicate DOM IDs."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked 520 internal article links across the 13 editions against localized article slugs in the content tree; all resolved to an existing locale and slug. Corrected the Japanese Riemann link to the current /p/riemann/ route and removed duplicate name links in Korean and Chinese editions."
+        }
+      },
+      "summary": "Completed full-scope AI source-to-translation review of this locale against the Japanese source. Corrected the description of Hilbert’s third problem, the definition of complex Hilbert spaces, the qualified Hilbert–Einstein priority account, the scope of Gödel’s incompleteness theorems, and the distinction between the still-open strong Goldbach conjecture and the proved weak/ternary theorem. Repaired locale-specific terminology and links. All review claims are tied to the exact source and translation hashes below.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native-speaking editor has not signed off.",
+        "Browser rendering, Mermaid parsing, math rendering, HTTP responses, and duplicate IDs were checked locally. Screen-reader behavior and independent visual review by native readers remain pending.",
+        "The revisions and review evidence are local and have not yet been published; deployed-page verification remains pending."
+      ]
+    },
+    "post/hilbert/index.id.md": {
+      "source": "post/hilbert/index.md",
+      "sourceHash": "ff83b47a74793d62e328901d9665e007548c5d47f348660bb3de442d45736d95",
+      "translationHash": "a1552cdbec376e5d253f4f89477a1401a6edc5223eee21fa23d48d2803ce2209",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete article from the introduction through the chronology in this locale against the Japanese source. Verified the softened Poincaré/Hilbert contrast, invariant-theory account, Hilbert problems, quantum-mechanics context, qualified Hilbert–Einstein priority discussion, Gödel conditions, and conclusion. Corrected the documented translation issues in the affected editions."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized mathematical and historical terms, including cardinality/continuum hypothesis, Gordan and Dehn, axiomatization, class field theory, Hilbert space, inner product, Cauchy sequence, metamathematics, and the strong Goldbach conjecture. Corrected Arabic Gordan/metamathematics wording and Korean cardinality wording."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all three display equations across the Japanese source and 12 translations; the mathematical expressions are byte-identical after whitespace normalization. Checked first-argument linearity and conjugate symmetry for complex inner products, completeness in the induced norm, the equal-volume/scissors-congruence statement for Hilbert’s third problem, the standard hypotheses for Gödel’s theorems, and the integer-coefficient scope of the Diophantine problem. Clarified that the strong Goldbach conjecture, rather than the proved ternary/weak form, remains open."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams in all 13 editions: the enrollment diagram has five directed edges and the Hilbert-program diagram has three; IDs in the second diagram use the H_ prefix to avoid collisions. Rendered all 13 localized article pages locally in Edge; each returned HTTP 200 with two rendered diagrams, rendered math, no page errors, no math errors, no Mermaid errors, and no duplicate DOM IDs."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked 520 internal article links across the 13 editions against localized article slugs in the content tree; all resolved to an existing locale and slug. Corrected the Japanese Riemann link to the current /p/riemann/ route and removed duplicate name links in Korean and Chinese editions."
+        }
+      },
+      "summary": "Completed full-scope AI source-to-translation review of this locale against the Japanese source. Corrected the description of Hilbert’s third problem, the definition of complex Hilbert spaces, the qualified Hilbert–Einstein priority account, the scope of Gödel’s incompleteness theorems, and the distinction between the still-open strong Goldbach conjecture and the proved weak/ternary theorem. Repaired locale-specific terminology and links. All review claims are tied to the exact source and translation hashes below.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native-speaking editor has not signed off.",
+        "Browser rendering, Mermaid parsing, math rendering, HTTP responses, and duplicate IDs were checked locally. Screen-reader behavior and independent visual review by native readers remain pending.",
+        "The revisions and review evidence are local and have not yet been published; deployed-page verification remains pending."
+      ]
+    },
+    "post/hilbert/index.ko.md": {
+      "source": "post/hilbert/index.md",
+      "sourceHash": "ff83b47a74793d62e328901d9665e007548c5d47f348660bb3de442d45736d95",
+      "translationHash": "a64ab0ccae5f4b1bc0e97dcc3ca2fc60f8360c0d438a5a2c10ddb3a28759f3c2",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete article from the introduction through the chronology in this locale against the Japanese source. Verified the softened Poincaré/Hilbert contrast, invariant-theory account, Hilbert problems, quantum-mechanics context, qualified Hilbert–Einstein priority discussion, Gödel conditions, and conclusion. Corrected the documented translation issues in the affected editions."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized mathematical and historical terms, including cardinality/continuum hypothesis, Gordan and Dehn, axiomatization, class field theory, Hilbert space, inner product, Cauchy sequence, metamathematics, and the strong Goldbach conjecture. Corrected Arabic Gordan/metamathematics wording and Korean cardinality wording."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all three display equations across the Japanese source and 12 translations; the mathematical expressions are byte-identical after whitespace normalization. Checked first-argument linearity and conjugate symmetry for complex inner products, completeness in the induced norm, the equal-volume/scissors-congruence statement for Hilbert’s third problem, the standard hypotheses for Gödel’s theorems, and the integer-coefficient scope of the Diophantine problem. Clarified that the strong Goldbach conjecture, rather than the proved ternary/weak form, remains open."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams in all 13 editions: the enrollment diagram has five directed edges and the Hilbert-program diagram has three; IDs in the second diagram use the H_ prefix to avoid collisions. Rendered all 13 localized article pages locally in Edge; each returned HTTP 200 with two rendered diagrams, rendered math, no page errors, no math errors, no Mermaid errors, and no duplicate DOM IDs."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked 520 internal article links across the 13 editions against localized article slugs in the content tree; all resolved to an existing locale and slug. Corrected the Japanese Riemann link to the current /p/riemann/ route and removed duplicate name links in Korean and Chinese editions."
+        }
+      },
+      "summary": "Completed full-scope AI source-to-translation review of this locale against the Japanese source. Corrected the description of Hilbert’s third problem, the definition of complex Hilbert spaces, the qualified Hilbert–Einstein priority account, the scope of Gödel’s incompleteness theorems, and the distinction between the still-open strong Goldbach conjecture and the proved weak/ternary theorem. Repaired locale-specific terminology and links. All review claims are tied to the exact source and translation hashes below.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native-speaking editor has not signed off.",
+        "Browser rendering, Mermaid parsing, math rendering, HTTP responses, and duplicate IDs were checked locally. Screen-reader behavior and independent visual review by native readers remain pending.",
+        "The revisions and review evidence are local and have not yet been published; deployed-page verification remains pending."
+      ]
+    },
+    "post/hilbert/index.pt.md": {
+      "source": "post/hilbert/index.md",
+      "sourceHash": "ff83b47a74793d62e328901d9665e007548c5d47f348660bb3de442d45736d95",
+      "translationHash": "7863d7ccba3461975e634efed613d451c02c38e81b13f1f2289d918395822e67",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete article from the introduction through the chronology in this locale against the Japanese source. Verified the softened Poincaré/Hilbert contrast, invariant-theory account, Hilbert problems, quantum-mechanics context, qualified Hilbert–Einstein priority discussion, Gödel conditions, and conclusion. Corrected the documented translation issues in the affected editions."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized mathematical and historical terms, including cardinality/continuum hypothesis, Gordan and Dehn, axiomatization, class field theory, Hilbert space, inner product, Cauchy sequence, metamathematics, and the strong Goldbach conjecture. Corrected Arabic Gordan/metamathematics wording and Korean cardinality wording."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all three display equations across the Japanese source and 12 translations; the mathematical expressions are byte-identical after whitespace normalization. Checked first-argument linearity and conjugate symmetry for complex inner products, completeness in the induced norm, the equal-volume/scissors-congruence statement for Hilbert’s third problem, the standard hypotheses for Gödel’s theorems, and the integer-coefficient scope of the Diophantine problem. Clarified that the strong Goldbach conjecture, rather than the proved ternary/weak form, remains open."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams in all 13 editions: the enrollment diagram has five directed edges and the Hilbert-program diagram has three; IDs in the second diagram use the H_ prefix to avoid collisions. Rendered all 13 localized article pages locally in Edge; each returned HTTP 200 with two rendered diagrams, rendered math, no page errors, no math errors, no Mermaid errors, and no duplicate DOM IDs."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked 520 internal article links across the 13 editions against localized article slugs in the content tree; all resolved to an existing locale and slug. Corrected the Japanese Riemann link to the current /p/riemann/ route and removed duplicate name links in Korean and Chinese editions."
+        }
+      },
+      "summary": "Completed full-scope AI source-to-translation review of this locale against the Japanese source. Corrected the description of Hilbert’s third problem, the definition of complex Hilbert spaces, the qualified Hilbert–Einstein priority account, the scope of Gödel’s incompleteness theorems, and the distinction between the still-open strong Goldbach conjecture and the proved weak/ternary theorem. Repaired locale-specific terminology and links. All review claims are tied to the exact source and translation hashes below.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native-speaking editor has not signed off.",
+        "Browser rendering, Mermaid parsing, math rendering, HTTP responses, and duplicate IDs were checked locally. Screen-reader behavior and independent visual review by native readers remain pending.",
+        "The revisions and review evidence are local and have not yet been published; deployed-page verification remains pending."
+      ]
+    },
+    "post/hilbert/index.ru.md": {
+      "source": "post/hilbert/index.md",
+      "sourceHash": "ff83b47a74793d62e328901d9665e007548c5d47f348660bb3de442d45736d95",
+      "translationHash": "1ac33bf439e2417297d3fe972bd4b2910024a7a450ad7835e42fdc2147893a3b",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete article from the introduction through the chronology in this locale against the Japanese source. Verified the softened Poincaré/Hilbert contrast, invariant-theory account, Hilbert problems, quantum-mechanics context, qualified Hilbert–Einstein priority discussion, Gödel conditions, and conclusion. Corrected the documented translation issues in the affected editions."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized mathematical and historical terms, including cardinality/continuum hypothesis, Gordan and Dehn, axiomatization, class field theory, Hilbert space, inner product, Cauchy sequence, metamathematics, and the strong Goldbach conjecture. Corrected Arabic Gordan/metamathematics wording and Korean cardinality wording."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all three display equations across the Japanese source and 12 translations; the mathematical expressions are byte-identical after whitespace normalization. Checked first-argument linearity and conjugate symmetry for complex inner products, completeness in the induced norm, the equal-volume/scissors-congruence statement for Hilbert’s third problem, the standard hypotheses for Gödel’s theorems, and the integer-coefficient scope of the Diophantine problem. Clarified that the strong Goldbach conjecture, rather than the proved ternary/weak form, remains open."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams in all 13 editions: the enrollment diagram has five directed edges and the Hilbert-program diagram has three; IDs in the second diagram use the H_ prefix to avoid collisions. Rendered all 13 localized article pages locally in Edge; each returned HTTP 200 with two rendered diagrams, rendered math, no page errors, no math errors, no Mermaid errors, and no duplicate DOM IDs."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked 520 internal article links across the 13 editions against localized article slugs in the content tree; all resolved to an existing locale and slug. Corrected the Japanese Riemann link to the current /p/riemann/ route and removed duplicate name links in Korean and Chinese editions."
+        }
+      },
+      "summary": "Completed full-scope AI source-to-translation review of this locale against the Japanese source. Corrected the description of Hilbert’s third problem, the definition of complex Hilbert spaces, the qualified Hilbert–Einstein priority account, the scope of Gödel’s incompleteness theorems, and the distinction between the still-open strong Goldbach conjecture and the proved weak/ternary theorem. Repaired locale-specific terminology and links. All review claims are tied to the exact source and translation hashes below.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native-speaking editor has not signed off.",
+        "Browser rendering, Mermaid parsing, math rendering, HTTP responses, and duplicate IDs were checked locally. Screen-reader behavior and independent visual review by native readers remain pending.",
+        "The revisions and review evidence are local and have not yet been published; deployed-page verification remains pending."
+      ]
+    },
+    "post/hilbert/index.zh-cn.md": {
+      "source": "post/hilbert/index.md",
+      "sourceHash": "ff83b47a74793d62e328901d9665e007548c5d47f348660bb3de442d45736d95",
+      "translationHash": "5c40ad5085ed6c0a8bf645f0bca4a40d6fbd7f9bae1c2f5b06d7eb9d915230b0",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete article from the introduction through the chronology in this locale against the Japanese source. Verified the softened Poincaré/Hilbert contrast, invariant-theory account, Hilbert problems, quantum-mechanics context, qualified Hilbert–Einstein priority discussion, Gödel conditions, and conclusion. Corrected the documented translation issues in the affected editions."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized mathematical and historical terms, including cardinality/continuum hypothesis, Gordan and Dehn, axiomatization, class field theory, Hilbert space, inner product, Cauchy sequence, metamathematics, and the strong Goldbach conjecture. Corrected Arabic Gordan/metamathematics wording and Korean cardinality wording."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all three display equations across the Japanese source and 12 translations; the mathematical expressions are byte-identical after whitespace normalization. Checked first-argument linearity and conjugate symmetry for complex inner products, completeness in the induced norm, the equal-volume/scissors-congruence statement for Hilbert’s third problem, the standard hypotheses for Gödel’s theorems, and the integer-coefficient scope of the Diophantine problem. Clarified that the strong Goldbach conjecture, rather than the proved ternary/weak form, remains open."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams in all 13 editions: the enrollment diagram has five directed edges and the Hilbert-program diagram has three; IDs in the second diagram use the H_ prefix to avoid collisions. Rendered all 13 localized article pages locally in Edge; each returned HTTP 200 with two rendered diagrams, rendered math, no page errors, no math errors, no Mermaid errors, and no duplicate DOM IDs."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked 520 internal article links across the 13 editions against localized article slugs in the content tree; all resolved to an existing locale and slug. Corrected the Japanese Riemann link to the current /p/riemann/ route and removed duplicate name links in Korean and Chinese editions."
+        }
+      },
+      "summary": "Completed full-scope AI source-to-translation review of this locale against the Japanese source. Corrected the description of Hilbert’s third problem, the definition of complex Hilbert spaces, the qualified Hilbert–Einstein priority account, the scope of Gödel’s incompleteness theorems, and the distinction between the still-open strong Goldbach conjecture and the proved weak/ternary theorem. Repaired locale-specific terminology and links. All review claims are tied to the exact source and translation hashes below.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native-speaking editor has not signed off.",
+        "Browser rendering, Mermaid parsing, math rendering, HTTP responses, and duplicate IDs were checked locally. Screen-reader behavior and independent visual review by native readers remain pending.",
+        "The revisions and review evidence are local and have not yet been published; deployed-page verification remains pending."
+      ]
+    },
+    "post/hilbert/index.zh-tw.md": {
+      "source": "post/hilbert/index.md",
+      "sourceHash": "ff83b47a74793d62e328901d9665e007548c5d47f348660bb3de442d45736d95",
+      "translationHash": "3496b612a50b2725bb988eedd2b8af7d3ba0d2048f4e2b5bc888fcca7e346b81",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete article from the introduction through the chronology in this locale against the Japanese source. Verified the softened Poincaré/Hilbert contrast, invariant-theory account, Hilbert problems, quantum-mechanics context, qualified Hilbert–Einstein priority discussion, Gödel conditions, and conclusion. Corrected the documented translation issues in the affected editions."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized mathematical and historical terms, including cardinality/continuum hypothesis, Gordan and Dehn, axiomatization, class field theory, Hilbert space, inner product, Cauchy sequence, metamathematics, and the strong Goldbach conjecture. Corrected Arabic Gordan/metamathematics wording and Korean cardinality wording."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all three display equations across the Japanese source and 12 translations; the mathematical expressions are byte-identical after whitespace normalization. Checked first-argument linearity and conjugate symmetry for complex inner products, completeness in the induced norm, the equal-volume/scissors-congruence statement for Hilbert’s third problem, the standard hypotheses for Gödel’s theorems, and the integer-coefficient scope of the Diophantine problem. Clarified that the strong Goldbach conjecture, rather than the proved ternary/weak form, remains open."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams in all 13 editions: the enrollment diagram has five directed edges and the Hilbert-program diagram has three; IDs in the second diagram use the H_ prefix to avoid collisions. Rendered all 13 localized article pages locally in Edge; each returned HTTP 200 with two rendered diagrams, rendered math, no page errors, no math errors, no Mermaid errors, and no duplicate DOM IDs."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked 520 internal article links across the 13 editions against localized article slugs in the content tree; all resolved to an existing locale and slug. Corrected the Japanese Riemann link to the current /p/riemann/ route and removed duplicate name links in Korean and Chinese editions."
+        }
+      },
+      "summary": "Completed full-scope AI source-to-translation review of this locale against the Japanese source. Corrected the description of Hilbert’s third problem, the definition of complex Hilbert spaces, the qualified Hilbert–Einstein priority account, the scope of Gödel’s incompleteness theorems, and the distinction between the still-open strong Goldbach conjecture and the proved weak/ternary theorem. Repaired locale-specific terminology and links. All review claims are tied to the exact source and translation hashes below.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native-speaking editor has not signed off.",
+        "Browser rendering, Mermaid parsing, math rendering, HTTP responses, and duplicate IDs were checked locally. Screen-reader behavior and independent visual review by native readers remain pending.",
+        "The revisions and review evidence are local and have not yet been published; deployed-page verification remains pending."
+      ]
+    }
+  }
+}

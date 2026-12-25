@@ -10,9 +10,9 @@ tags: ["Hilbert", "Geschichte der Mathematik", "Geometrie", "Funktionalanalysis"
 
 ## 1. Einleitung: Der Vater der modernen Mathematik
 
-[David Hilbert](https://kenji.blog/de/p/hilbert/) (23. Januar 1862 – 14. Februar 1943) war ein deutscher Mathematiker und gilt weithin als einer der einflussreichsten und bedeutendsten Mathematiker des späten 19. und frühen 20. Jahrhunderts. Oft mit seinem brillanten französischen Zeitgenossen [Henri Poincaré](/de/p/poincare/) verglichen, betonte Hilbert im Gegensatz zu Poincarés Verlass auf die Intuition die strenge Logik und den Formalismus. [Hilbert](https://kenji.blog/de/p/hilbert/) beeinflusste fast jeden Bereich der modernen Mathematik zutiefst und verdiente sich den Beinamen **"Der König der Mathematik"**.
+[David Hilbert](https://kenji.blog/de/p/hilbert/) (23. Januar 1862 – 14. Februar 1943) war ein deutscher Mathematiker und zählt zu den einflussreichsten Mathematikern des späten 19. und frühen 20. Jahrhunderts. Er wird oft mit dem französischen Mathematiker [Henri Poincaré](/de/p/poincare/) verglichen: Poincaré wird häufig mit intuitiven Ansätzen verbunden, Hilbert besonders mit strenger Logik und Formalismus. Dieser Gegensatz vereinfacht ihre unterschiedlichen Schwerpunkte; beide nutzten Intuition und strenge Beweise. [Hilbert](https://kenji.blog/de/p/hilbert/) prägte nahezu alle Gebiete der modernen Mathematik und wurde auch **„König der Mathematik“** genannt.
 
-Seine Beiträge umfassen die Invariantentheorie, die algebraische Zahlentheorie, die Axiomatisierung der Geometrie, Integralgleichungen, die Funktionalanalysis ([Hilbert](https://kenji.blog/de/p/hilbert/)räume) und die theoretische Physik (die mathematischen Grundlagen der allgemeinen Relativitätstheorie). Sein größtes Vermächtnis liegt nicht nur in der Lösung isolierter offener Probleme, sondern in der grundlegenden Neugestaltung der Struktur und Natur der Mathematik selbst, wodurch die neuen Paradigmen des Axiomatismus und Formalismus etabliert wurden. In diesem Artikel werfen wir einen tiefen und detaillierten Blick auf die dramatischen Lebensepisoden [Hilbert](https://kenji.blog/de/p/hilbert/)s und seine brillanten Errungenschaften.
+Seine Beiträge umfassen die Invariantentheorie, die algebraische Zahlentheorie, die Axiomatisierung der Geometrie, Integralgleichungen, die Funktionalanalysis ([Hilbert](https://kenji.blog/de/p/hilbert/)räume) und die theoretische Physik (die mathematischen Grundlagen der allgemeinen Relativitätstheorie). Sein größtes Vermächtnis liegt nicht nur in der Lösung isolierter offener Probleme, sondern in der grundlegenden Neugestaltung der Struktur und Natur der Mathematik selbst, wodurch die neuen Paradigmen der axiomatischen Methode und des Formalismus etabliert wurden. In diesem Artikel werfen wir einen tiefen und detaillierten Blick auf die dramatischen Lebensepisoden [Hilbert](https://kenji.blog/de/p/hilbert/)s und seine brillanten Errungenschaften.
 
 ## 2. Geburt und frühe Tage in Königsberg: Erwachen in der Stadt der Gelehrsamkeit
 
@@ -47,7 +47,7 @@ Die Legende besagt, dass Gordan, als er diesen abstrakten Beweis sah, der völli
 
 Nach seinem Erfolg in der Invariantentheorie wandte sich [Hilbert](https://kenji.blog/de/p/hilbert/) der algebraischen Zahlentheorie zu. Im Auftrag der Deutschen Mathematiker-Vereinigung verfasste er 1897 den "Zahlbericht", ein monumentales Werk, das das vorhandene Wissen der algebraischen Zahlentheorie zusammenfasste und aus einer völlig neuen Perspektive rekonstruierte.
 
-In diesem Bericht wandte er die [Galois](https://kenji.blog/de/p/galois/)theorie auf die Zahlentheorie an und legte den Grundstein für Hilberts Klassenkörpertheorie. Die Klassenkörpertheorie, die später von [Teiji Takagi](/de/p/takagi-teiji/) und Emil Artin perfektioniert wurde, gilt als eine der schönsten Theorien der Zahlentheorie des 20. Jahrhunderts. [Hilbert](https://kenji.blog/de/p/hilbert/) gelang es, scheinbar unzusammenhängende Ergebnisse in der Zahlentheorie unter höheren, schönen Gesetzen zu vereinen.
+In diesem Bericht wandte er die [Galois-Theorie](https://kenji.blog/de/p/galois/) auf die Zahlentheorie an und legte den Grundstein für Hilberts Klassenkörpertheorie. Die Klassenkörpertheorie, die später von [Teiji Takagi](/de/p/takagi-teiji/) und Emil Artin perfektioniert wurde, gilt als eine der schönsten Theorien der Zahlentheorie des 20. Jahrhunderts. [Hilbert](https://kenji.blog/de/p/hilbert/) gelang es, scheinbar unzusammenhängende Ergebnisse in der Zahlentheorie unter höheren, schönen Gesetzen zu vereinen.
 
 ## 5. Axiomatisierung der Geometrie: Die Philosophie von "Tischen, Stühlen und Bierseideln"
 
@@ -73,9 +73,9 @@ Diese Probleme umfassten alle Bereiche der damaligen Mathematik und dienten als 
 
 1. **Die [Kontinuumshypothese](/de/p/continuum-hypothesis/)** (1. Problem): Gibt es eine Menge, deren Mächtigkeit streng zwischen der der ganzen Zahlen und der reellen Zahlen liegt? Später bewiesen Gödel und Cohen, dass dies unabhängig von den Standard-ZFC-Axiomen ist.
 2. **Die Widerspruchsfreiheit der arithmetischen Axiome** (2. Problem): Beweisen Sie, dass die Axiome der Arithmetik konsistent sind, wobei nur finite Methoden verwendet werden.
-3. **Die Volumengleichheit zweier Tetraeder mit gleichen Grundflächen und gleichen Höhen** (3. Problem): Können zwei solche Polyeder immer in endlich viele Stücke zerlegt und wieder zusammengesetzt werden? Dies wurde von seinem Studenten Max Dehn negativ gelöst.
+3. **Polyeder gleichen Volumens und das Zerlegungsproblem** (3. Problem): Hilberts dritte Frage lautete, ob sich je zwei Polyeder gleichen Volumens in endlich viele polyedrische Stücke zerlegen und so wieder zusammensetzen lassen, dass das eine zum anderen wird. Max Dehn beantwortete sie mit Nein: Er fand Tetraeder gleichen Volumens, die sich nicht durch Zerlegen und Zusammensetzen ineinander überführen lassen.
 6. **Axiomatisierung der Physik** (6. Problem): Axiomatisieren Sie Zweige der Physik, in denen die Mathematik eine entscheidende Rolle spielt, wie etwa die Wahrscheinlichkeitstheorie und die Mechanik.
-8. **Probleme bezüglich der Primzahlverteilung** (8. Problem): Die berüchtigte [Riemann](https://kenji.blog/de/p/riemann/)sche Vermutung und [die Goldbachsche Vermutung](/de/p/goldbachs-conjecture/). Diese sind bis heute ungelöst.
+8. **Probleme bezüglich der Primzahlverteilung** (8. Problem): Die [Riemannsche Vermutung](https://kenji.blog/de/p/riemann/) und die starke Goldbachsche Vermutung (jede gerade Zahl größer als 2 ist die Summe zweier Primzahlen). Beide sind weiterhin offen.
 10. **Entscheidung über die Lösbarkeit einer diophantischen Gleichung** (10. Problem): Finden Sie einen allgemeinen Algorithmus, um zu bestimmen, ob eine gegebene Polynomgleichung mit ganzzahligen Koeffizienten eine ganzzahlige Lösung hat. 1970 bewies Matijassewitsch, dass ein solcher Algorithmus nicht existiert.
 
 [Hilbert](https://kenji.blog/de/p/hilbert/)s Probleme bleiben auch heute noch entscheidende Wegweiser für moderne Mathematiker.
@@ -84,7 +84,9 @@ Diese Probleme umfassten alle Bereiche der damaligen Mathematik und dienten als 
 
 Zu Beginn der 1900er Jahre verlagerte sich [Hilbert](https://kenji.blog/de/p/hilbert/)s Interesse von der Algebra und Geometrie zur Analysis. Er studierte intensiv die Integralgleichungstheorie des schwedischen Mathematikers Ivar Fredholm und konstruierte eine Spektraltheorie in unendlichdimensionalen Räumen.
 
-In diesem Prozess führte er das Konzept des **[Hilbert](https://kenji.blog/de/p/hilbert/)raums** ein, eine Verallgemeinerung des endlichdimensionalen euklidischen Raums auf unendliche Dimensionen. Das innere Produkt $\langle x, y \rangle$ in einem Prähilbertraum $\mathcal{H}$ ist streng definiert als ein Raum, der Linearität und hermitesche Symmetrie besitzt und die Vollständigkeit erfüllt (alle [Cauchy](https://kenji.blog/de/p/cauchy/)-Folgen konvergieren). Mathematisch ausgedrückt erfüllt das innere Produkt:
+Diese Arbeit trug zur Entwicklung der später als Hilberträume bezeichneten Theorie bei, die endlichdimensionale euklidische Räume auf unendlich viele Dimensionen verallgemeinert.
+
+Ein inneres Produkt auf einem komplexen Vektorraum ist im ersten Argument linear und erfüllt die hermitesche Symmetrie. Ein Hilbertraum $\mathcal{H}$ ist ein bezüglich der induzierten Norm vollständiger innerer Produktraum; das heißt, jede Cauchy-Folge in $\mathcal{H}$ konvergiert in $\mathcal{H}$. In Formeln erfüllt das innere Produkt folgende Eigenschaften:
 
 $$
 \langle a x_1 + b x_2, y \rangle = a \langle x_1, y \rangle + b \langle x_2, y \rangle
@@ -95,13 +97,13 @@ $$
 
 Hierbei sind $x, y, x_1, x_2 \in \mathcal{H}$ und $a, b \in \mathbb{C}$ (komplexe Zahlen), und $\overline{\langle y, x \rangle}$ bezeichnet die komplex Konjugierte. Die Norm wird durch $\|x\| = \sqrt{\langle x, x \rangle}$ induziert.
 
-Erstaunlicherweise stellte sich diese abstrakte Theorie, die [Hilbert](https://kenji.blog/de/p/hilbert/) aus reiner mathematischer Neugier konstruiert hatte, Jahrzehnte später als die perfekte mathematische Sprache heraus, um die Zustände physikalischer Systeme in der neu geborenen Quantenmechanik zu beschreiben. Als Werner Heisenberg die Matrizenmechanik und Erwin Schrödinger die Wellenmechanik formulierten, wurde die Theorie der [Hilbert](https://kenji.blog/de/p/hilbert/)räume, vor allem durch die Arbeit von [John von Neumann](/de/p/von-neumann/), zu einem unverzichtbaren Werkzeug. Es ist ein atemberaubendes Beispiel dafür, dass die Mathematik der Physik vorausging.
+Jahrzehnte später wurden die aus dieser Theorie hervorgegangenen Ideen zu einem wichtigen mathematischen Rahmen, um Zustände physikalischer Systeme in der Quantenmechanik zu beschreiben. Als Heisenberg die Matrizenmechanik und Schrödinger die Wellenmechanik formulierten, wurde die Theorie der Hilberträume – besonders durch die Arbeit von John von Neumann – zu einem unverzichtbaren Werkzeug. Das zeigt, wie abstrakte mathematische Forschung später die Physik stützen kann.
 
 ## 9. Ausflug in die Physik und die Einstein-[Hilbert](https://kenji.blog/de/p/hilbert/)-Wirkung
 
 [Hilbert](https://kenji.blog/de/p/hilbert/) scherzte oft, dass "die Physik für die Physiker zu schwer ist", und er zielte darauf ab, die Grundlagen der Physik mithilfe strenger mathematischer axiomatischer Methoden (im Zusammenhang mit seinem 6. Problem) zu rekonstruieren.
 
-1915, während der Zeit, in der Albert Einstein darum kämpfte, die Gravitationsfeldgleichungen der allgemeinen Relativitätstheorie fertigzustellen, arbeitete auch [Hilbert](https://kenji.blog/de/p/hilbert/) an diesem Problem. Mit der mathematisch eleganten Technik des Variationsprinzips leitete Hilbert fast zeitgleich mit Einstein die korrekten Gravitationsfeldgleichungen ab. Heute ist das dieser Theorie zugrunde liegende Wirkungs-Integral als **Einstein-[Hilbert](https://kenji.blog/de/p/hilbert/)-Wirkung** bekannt.
+Im November 1915 arbeiteten Hilbert und Einstein parallel an der Gravitationstheorie der allgemeinen Relativitätstheorie. Hilbert reichte eine auf den 20. November datierte Arbeit ein; Einstein stellte am 25. November die endgültige Form der Gravitationsfeldgleichungen vor. Analysen der erhaltenen Druckfahnen zeigen, dass Hilberts eingereichte Fassung noch keine allgemein kovariante Theorie und keine explizite endgültige Form der Feldgleichungen enthielt. Daher ist die Behauptung umstritten, Hilbert habe die Gleichungen vor Einstein fertiggestellt. Das mit dieser Theorie verbundene Wirkungsintegral ist heute als **Einstein-Hilbert-Wirkung** bekannt.
 
 $$
 S = \int \left( \frac{R}{16 \pi G} + \mathcal{L}_M \right) \sqrt{-g} \, d^4x
@@ -109,7 +111,6 @@ $$
 
 Bedeutung der Formel: Hierbei ist $R$ die Skalarkrümmung, die die Krümmung der Raumzeit darstellt, $G$ ist die Newtonsche Gravitationskonstante, $g$ ist die Determinante des metrischen Tensors, $\mathcal{L}_M$ ist die [Lagrange](https://kenji.blog/de/p/lagrange/)-Dichte der Materiefelder und $\text{die Integration erfolgt über die gesamte Raumzeit}$.
 
-Obwohl es zu einem Prioritätsstreit zwischen Einstein und [Hilbert](https://kenji.blog/de/p/hilbert/) hätte kommen können, respektierte [Hilbert](https://kenji.blog/de/p/hilbert/) Einsteins großartige physikalische Intuition zutiefst und erklärte öffentlich, dass "es Einstein war, der diese Gleichung entdeckte", ohne jemals selbst Prioritätsansprüche geltend zu machen.
 
 ## 10. Das [Hilbert](https://kenji.blog/de/p/hilbert/)programm: Die Suche nach absoluter Widerspruchsfreiheit in der Mathematik
 
@@ -119,9 +120,9 @@ Er versuchte, die gesamte Mathematik als "formales System" zu rekonstruieren, in
 
 ```mermaid
 graph LR
-    A["Formalisierung der Mathematik (Konstruktion eines Axiomensystems)"] --> B["Beweis der Vollständigkeit"]
-    A --> C["Beweis der Widerspruchsfreiheit"]
-    A --> D["Beweis der Entscheidbarkeit (Existenz eines Algorithmus)"]
+    H_A["Formalisierung der Mathematik (Konstruktion eines Axiomensystems)"] --> H_B["Beweis der Vollständigkeit"]
+    H_A --> H_C["Beweis der Widerspruchsfreiheit"]
+    H_A --> H_D["Beweis der Entscheidbarkeit (Existenz eines Algorithmus)"]
 ```
 
 Dieses Programm löste heftige Debatten (den Grundlagenstreit) mit Intuitionisten wie L. E. J. Brouwer aus. [Hilbert](https://kenji.blog/de/p/hilbert/) trieb sein Programm jedoch kühn voran und erklärte: "Aus dem Paradies, das Cantor uns geschaffen hat, soll uns niemand vertreiben können."
@@ -130,15 +131,15 @@ Dieses Programm löste heftige Debatten (den Grundlagenstreit) mit Intuitioniste
 
 Im Jahr 1931 veröffentlichte jedoch der junge österreichische Logiker [Kurt Gödel](https://kenji.blog/de/p/godel/) seine **Unvollständigkeitssätze**, die dem [Hilbert](https://kenji.blog/de/p/hilbert/)programm einen vernichtenden Schlag versetzten.
 
-Gödel bewies mathematisch und perfekt, dass es in jedem hinreichend mächtigen formalen System, das die Axiome der Arithmetik enthält, immer Aussagen geben wird, die "innerhalb des Systems wahr sind, aber nicht bewiesen oder widerlegt werden können" (Erster Unvollständigkeitssatz), und dass "es unmöglich ist, die Konsistenz des Systems innerhalb des Systems selbst zu beweisen" (Zweiter Unvollständigkeitssatz).
+Gödel zeigte, dass jedes konsistente, effektiv axiomatisierte formale System, das stark genug ist, elementare Arithmetik auszudrücken, Aussagen enthält, die im System weder bewiesen noch widerlegt werden können (erster Unvollständigkeitssatz). In der üblichen Formalisierung kann ein solches System außerdem seine eigene Konsistenz nicht beweisen (zweiter Unvollständigkeitssatz).
 
-Dies zeigte, dass die Konstruktion des "perfekten mathematischen Systems, in dem alles bewiesen werden kann, einschließlich seiner eigenen Konsistenz", wovon [Hilbert](https://kenji.blog/de/p/hilbert/) geträumt hatte, unmöglich war. Obwohl Hilbert Berichten zufolge anfangs zutiefst enttäuscht und verärgert über dieses Ergebnis war, führten die strengen Methoden der Metamathematik und der formalen Logik, die während der Verfolgung des Hilbertprogramms entwickelt wurden, letztendlich direkt zur Gründung der Informatik und der theoretischen Informatik durch [Alan Turing](https://kenji.blog/de/p/turing/).
+Die im Umfeld des Hilbertprogramms entwickelten Methoden der Metamathematik und formalen Logik wurden zu wichtigen Grundlagen der theoretischen Informatik. Auch die Arbeiten von Alan Turing und anderen, die den Begriff der Berechnung formalisierten, prägten später die Informatik entscheidend.
 
 ## 12. Späte Jahre in Göttingen: Der Aufstieg der Nazis und das Ende eines mathematischen Heiligtums
 
 In den 1930er Jahren ergriff die NSDAP unter der Führung von Adolf Hitler die Macht in Deutschland. 1933 wurde das "Gesetz zur Wiederherstellung des Berufsbeamtentums" erlassen, was zur rücksichtslosen Vertreibung vieler herausragender jüdischer Mathematiker und regimekritischer Wissenschaftler an der Universität Göttingen führte, darunter [Emmy Noether](https://kenji.blog/de/p/noether/), Hermann Weyl, Richard Courant und Max Born.
 
-Göttingen, einst ein pulsierendes mathematisches Heiligtum, in dem sich Talente aus der ganzen Welt versammelten, brach fast über Nacht zusammen. Einmal fragte der NS-Erziehungsminister Bernhard [Rust](https://kenji.blog/de/p/webassembly-wasm-current-future/) Hilbert auf einem Bankett: "Wie ist die Mathematik in Ihrem Institut, nachdem sie von dem jüdischen Einfluss befreit worden ist?" [Hilbert](https://kenji.blog/de/p/hilbert/) antwortete voller Wut und Trauer: "Mathematisches Institut? Das gibt es ja gar nicht mehr."
+Göttingen, einst ein pulsierendes mathematisches Heiligtum, in dem sich Talente aus der ganzen Welt versammelten, brach fast über Nacht zusammen. Einmal fragte der NS-Erziehungsminister Bernhard Rust Hilbert auf einem Bankett: "Wie ist die Mathematik in Ihrem Institut, nachdem sie von dem jüdischen Einfluss befreit worden ist?" [Hilbert](https://kenji.blog/de/p/hilbert/) antwortete voller Wut und Trauer: "Mathematisches Institut? Das gibt es ja gar nicht mehr."
 
 Am 14. Februar 1943, mitten im Zweiten Weltkrieg, verstarb [Hilbert](https://kenji.blog/de/p/hilbert/) einsam im Alter von 81 Jahren in Göttingen, nachdem die meisten seiner ehemaligen Studenten nach Amerika und anderswohin geflohen waren. Nur sehr wenige Menschen besuchten sein Begräbnis.
 

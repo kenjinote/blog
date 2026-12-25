@@ -10,7 +10,7 @@ tags: ["Hilbert", "Histoire des Mathématiques", "Géométrie", "Analyse Fonctio
 
 ## 1. Introduction : Le Père des Mathématiques Modernes
 
-[David Hilbert](https://kenji.blog/fr/p/hilbert/) (23 janvier 1862 – 14 février 1943) était un mathématicien allemand, largement reconnu comme l'un des mathématiciens les plus influents et les plus grands de la fin du XIXe et du début du XXe siècle. Souvent comparé à son brillant contemporain français [Henri Poincaré](/fr/p/poincare/), Hilbert mettait l'accent sur la logique stricte et le formalisme, contrairement à Poincaré qui s'appuyait sur l'intuition. [Hilbert](https://kenji.blog/fr/p/hilbert/) a profondément influencé presque tous les domaines des mathématiques modernes, ce qui lui a valu le surnom de **"Le Roi des Mathématiques"**.
+[David Hilbert](https://kenji.blog/fr/p/hilbert/) (23 janvier 1862 – 14 février 1943) était un mathématicien allemand, l’une des figures les plus influentes des mathématiques de la fin du XIXe et du début du XXe siècle. On le compare souvent au mathématicien français [Henri Poincaré](/fr/p/poincare/) : Poincaré est souvent associé aux approches intuitives, tandis que Hilbert est particulièrement connu pour l’importance qu’il accordait à la logique rigoureuse et au formalisme. Cette opposition simplifie leurs accents respectifs ; tous deux recouraient à l’intuition et à la démonstration rigoureuse. [Hilbert](https://kenji.blog/fr/p/hilbert/) a profondément marqué presque tous les domaines des mathématiques modernes et était aussi surnommé **« le roi des mathématiques »**.
 
 Ses contributions couvrent la théorie des invariants, la théorie algébrique des nombres, l'axiomatisation de la géométrie, les équations intégrales, l'analyse fonctionnelle (espaces de [Hilbert](https://kenji.blog/fr/p/hilbert/)) et la physique théorique (les fondements mathématiques de la relativité générale). Son plus grand héritage ne réside pas simplement dans la résolution de problèmes ouverts isolés, mais dans la réinvention fondamentale de la structure et de la nature des mathématiques elles-mêmes, en établissant les nouveaux paradigmes de l'axiomatisme et du formalisme. Dans cet article, nous jetons un regard profond et détaillé sur les épisodes dramatiques de la vie de [Hilbert](https://kenji.blog/fr/p/hilbert/) et sur ses brillantes réalisations.
 
@@ -73,9 +73,9 @@ Ces problèmes englobaient tous les domaines des mathématiques de l'époque et 
 
 1. **L'[Hypothèse du Continu](/fr/p/continuum-hypothesis/)** (1er Problème) : Existe-t-il un ensemble dont la cardinalité se situe strictement entre celle des entiers et celle des nombres réels ? Plus tard, Gödel et Cohen ont prouvé que cela est indépendant des axiomes ZFC standard.
 2. **La Cohérence des Axiomes de l'Arithmétique** (2e Problème) : Prouver que les axiomes de l'arithmétique sont cohérents en utilisant uniquement des méthodes finitistes.
-3. **L'Égalité des Volumes de Deux Tétraèdres de Bases Égales et de Hauteurs Égales** (3e Problème) : Deux tels polyèdres peuvent-ils toujours être partitionnés en un nombre fini de morceaux et réassemblés l'un dans l'autre ? Cela a été résolu négativement par son étudiant Max Dehn.
+3. **Polyèdres de même volume et équidécomposition** (3e problème) : Le troisième problème de Hilbert demandait si deux polyèdres quelconques de même volume peuvent être découpés en un nombre fini de morceaux polyédriques puis réassemblés l’un pour former l’autre. Max Dehn répondit par la négative : il trouva des tétraèdres de même volume qui ne peuvent pas être transformés l’un en l’autre par découpage et réassemblage.
 6. **Axiomatisation de la Physique** (6e Problème) : Axiomatiser les branches de la physique où les mathématiques jouent un rôle crucial, comme la théorie des probabilités et la mécanique.
-8. **Problèmes Concernant la Distribution des Nombres Premiers** (8e Problème) : La fameuse Hypothèse de [Riemann](https://kenji.blog/fr/p/riemann/) et [la Conjecture de Goldbach](/fr/p/goldbachs-conjecture/). Ceux-ci restent non résolus aujourd'hui.
+8. **Problèmes Concernant la Distribution des Nombres Premiers** (8e Problème) : L’[hypothèse de Riemann](https://kenji.blog/fr/p/riemann/) et la conjecture forte de Goldbach (tout entier pair supérieur à 2 est la somme de deux nombres premiers). Les deux restent ouvertes.
 10. **Détermination de la Résolubilité d'une Équation Diophantienne** (10e Problème) : Trouver un algorithme général pour déterminer si une équation polynomiale donnée avec des coefficients entiers a une solution entière. En 1970, Matiyasevich a prouvé qu'un tel algorithme n'existe pas.
 
 Les problèmes d'[Hilbert](https://kenji.blog/fr/p/hilbert/) restent des repères cruciaux pour les mathématiciens modernes, même aujourd'hui.
@@ -84,7 +84,9 @@ Les problèmes d'[Hilbert](https://kenji.blog/fr/p/hilbert/) restent des repère
 
 Entrant dans les années 1900, l'intérêt d'[Hilbert](https://kenji.blog/fr/p/hilbert/) est passé de l'algèbre et la géométrie à l'analyse. Il a étudié en profondeur la théorie des équations intégrales du mathématicien suédois Ivar Fredholm et a construit une théorie spectrale dans des espaces de dimension infinie.
 
-Grâce à ce processus, il a introduit le concept d'**espace de [Hilbert](https://kenji.blog/fr/p/hilbert/)**, une généralisation de l'espace euclidien de dimension finie à des dimensions infinies. Le produit scalaire $\langle x, y \rangle$ dans un espace préhilbertien $\mathcal{H}$ est strictement défini comme un espace qui possède la linéarité et la symétrie hermitienne, et satisfait la complétude (toutes les suites de [Cauchy](https://kenji.blog/fr/p/cauchy/) convergent). Exprimé mathématiquement, le produit scalaire satisfait :
+Ces travaux ont contribué à façonner la théorie qui sera plus tard connue sous le nom d’espaces de Hilbert, une généralisation des espaces euclidiens de dimension finie aux dimensions infinies.
+
+Un produit scalaire sur un espace vectoriel complexe est linéaire par rapport à son premier argument et vérifie la symétrie hermitienne. Un espace de Hilbert $\mathcal{H}$ est un espace à produit scalaire complet pour la norme induite ; autrement dit, toute suite de Cauchy de $\mathcal{H}$ converge dans $\mathcal{H}$. En formules, le produit scalaire vérifie les propriétés suivantes :
 
 $$
 \langle a x_1 + b x_2, y \rangle = a \langle x_1, y \rangle + b \langle x_2, y \rangle
@@ -95,13 +97,13 @@ $$
 
 Ici, $x, y, x_1, x_2 \in \mathcal{H}$ et $a, b \in \mathbb{C}$ (nombres complexes), et $\overline{\langle y, x \rangle}$ désigne le conjugué complexe. La norme est induite par $\|x\| = \sqrt{\langle x, x \rangle}$.
 
-Étonnamment, cette théorie abstraite, qu'[Hilbert](https://kenji.blog/fr/p/hilbert/) a construite par pure curiosité mathématique, s'est avérée des décennies plus tard être le langage mathématique parfait pour décrire les états des systèmes physiques dans la mécanique quantique naissante. Lorsque Werner Heisenberg a formulé la mécanique matricielle et Erwin Schrödinger a formulé la mécanique ondulatoire, la théorie des espaces de [Hilbert](https://kenji.blog/fr/p/hilbert/) est devenue un outil indispensable, principalement grâce aux travaux de [John von Neumann](/fr/p/von-neumann/). C'est un exemple frappant des mathématiques anticipant la physique.
+Des décennies plus tard, les idées issues de cette théorie sont devenues un cadre mathématique important pour décrire les états physiques en mécanique quantique. Lorsque Heisenberg a formulé la mécanique matricielle et Schrödinger la mécanique ondulatoire, la théorie des espaces de Hilbert — notamment grâce aux travaux de John von Neumann — est devenue un outil indispensable. Cet exemple montre comment la recherche mathématique abstraite a ensuite contribué aux fondements de la physique.
 
 ## 9. Incursion dans la Physique et l'Action d'Einstein-[Hilbert](https://kenji.blog/fr/p/hilbert/)
 
 [Hilbert](https://kenji.blog/fr/p/hilbert/) plaisantait souvent en disant que "la physique est trop difficile pour les physiciens", et il visait à reconstruire les fondements de la physique en utilisant des méthodes axiomatiques mathématiques rigoureuses (en lien avec son 6ème problème).
 
-En 1915, pendant la période où Albert Einstein luttait pour achever les équations du champ gravitationnel pour la relativité générale, [Hilbert](https://kenji.blog/fr/p/hilbert/) travaillait également sur le problème. Utilisant la technique mathématiquement élégante du principe variationnel, Hilbert a dérivé les équations correctes du champ gravitationnel presque simultanément avec Einstein. Aujourd'hui, l'intégrale d'action sous-jacente à cette théorie est connue sous le nom d'**action d'Einstein-[Hilbert](https://kenji.blog/fr/p/hilbert/)**.
+En novembre 1915, Hilbert et Einstein travaillaient en parallèle sur la théorie de la gravitation dans le cadre de la relativité générale. Hilbert soumit un article daté du 20 novembre, tandis qu’Einstein présenta la forme définitive des équations du champ gravitationnel le 25 novembre. L’analyse des épreuves conservées de Hilbert indique que la version soumise ne contenait pas encore de théorie généralement covariante ni la forme explicite définitive des équations de champ. L’affirmation selon laquelle Hilbert aurait achevé les équations avant Einstein reste donc discutée. L’intégrale d’action associée à cette théorie est aujourd’hui appelée **action d’Einstein-Hilbert**.
 
 $$
 S = \int \left( \frac{R}{16 \pi G} + \mathcal{L}_M \right) \sqrt{-g} \, d^4x
@@ -109,7 +111,6 @@ $$
 
 Signification de la formule : Ici, $R$ est la courbure scalaire représentant la courbure de l'espace-temps, $G$ est la constante gravitationnelle de Newton, $g$ est le déterminant du tenseur métrique, $\mathcal{L}_M$ est la densité lagrangienne des champs de matière, et $\text{l'intégration est effectuée sur l'ensemble de l'espace-temps}$.
 
-Bien qu'un différend de priorité entre Einstein et [Hilbert](https://kenji.blog/fr/p/hilbert/) ait pu surgir, [Hilbert](https://kenji.blog/fr/p/hilbert/) respectait profondément la magnifique intuition physique d'Einstein et a déclaré publiquement que "c'est Einstein qui a découvert cette équation", ne revendiquant jamais la priorité lui-même.
 
 ## 10. Le Programme de [Hilbert](https://kenji.blog/fr/p/hilbert/) : La Quête de la Cohérence Absolue en Mathématiques
 
@@ -119,9 +120,9 @@ Il cherchait à reconstruire toutes les mathématiques comme un "système formel
 
 ```mermaid
 graph LR
-    A["Formalisation des Mathématiques (Construction du Système d'Axiomes)"] --> B["Preuve de Complétude"]
-    A --> C["Preuve de Cohérence"]
-    A --> D["Preuve de Décidabilité (Existence d'Algorithme)"]
+    H_A["Formalisation des Mathématiques (Construction du Système d'Axiomes)"] --> H_B["Preuve de Complétude"]
+    H_A --> H_C["Preuve de Cohérence"]
+    H_A --> H_D["Preuve de Décidabilité (Existence d'Algorithme)"]
 ```
 
 Ce programme a déclenché de féroces débats (la crise des fondements) avec des intuitionnistes comme L. E. J. Brouwer. Cependant, [Hilbert](https://kenji.blog/fr/p/hilbert/) a audacieusement poussé son programme en avant, déclarant : "Personne ne nous chassera du paradis que Cantor a créé pour nous."
@@ -130,15 +131,15 @@ Ce programme a déclenché de féroces débats (la crise des fondements) avec de
 
 Cependant, en 1931, le jeune logicien autrichien [Kurt Gödel](https://kenji.blog/fr/p/godel/) a publié ses **théorèmes d'incomplétude**, portant un coup décisif au Programme de [Hilbert](https://kenji.blog/fr/p/hilbert/).
 
-Gödel a prouvé mathématiquement et parfaitement que dans tout système formel suffisamment puissant contenant les axiomes de l'arithmétique, il existera toujours des propositions qui sont "vraies au sein du système mais qui ne peuvent être ni prouvées ni réfutées" (Premier Théorème d'Incomplétude), et qu' "il est impossible de prouver la cohérence du système au sein du système lui-même" (Second Théorème d'Incomplétude).
+Gödel a montré que tout système formel cohérent, effectivement axiomatisé et assez puissant pour exprimer l’arithmétique élémentaire contient des énoncés que le système ne peut ni démontrer ni réfuter (premier théorème d’incomplétude). Dans la formalisation standard, un tel système ne peut pas non plus démontrer sa propre cohérence (second théorème d’incomplétude).
 
-Cela a démontré que la construction du "système mathématique parfait où tout peut être prouvé, y compris sa propre cohérence", dont [Hilbert](https://kenji.blog/fr/p/hilbert/) avait rêvé, était impossible. Bien qu'Hilbert ait été initialement profondément déçu et en colère face à ce résultat, les méthodes rigoureuses de la métamathématique et de la logique formelle développées lors de la poursuite du Programme de Hilbert ont finalement conduit directement à la fondation de l'informatique et de l'informatique théorique par [Alan Turing](https://kenji.blog/fr/p/turing/).
+Les méthodes de métamathématiques et de logique formelle développées autour du programme de Hilbert sont devenues des fondements importants de l’informatique théorique. Les travaux d’Alan Turing et d’autres, qui ont formalisé la notion de calcul, ont également contribué de manière décisive au développement ultérieur de l’informatique.
 
 ## 12. Les Dernières Années à Göttingen : La Montée des Nazis et la Fin d'un Sanctuaire Mathématique
 
 Dans les années 1930, le parti nazi, dirigé par Adolf Hitler, a pris le pouvoir en Allemagne. La "Loi sur la restauration de la fonction publique professionnelle" a été promulguée en 1933, entraînant l'expulsion impitoyable de nombreux mathématiciens juifs exceptionnels et de chercheurs dissidents de l'Université de Göttingen, dont [Emmy Noether](https://kenji.blog/fr/p/noether/), Hermann Weyl, Richard Courant et Max Born.
 
-Göttingen, autrefois un sanctuaire mathématique vibrant où se rassemblaient des talents du monde entier, s'est effondré presque du jour au lendemain. Une fois, lors d'un banquet, le ministre nazi de l'Éducation Bernhard [Rust](https://kenji.blog/fr/p/webassembly-wasm-current-future/) a demandé à Hilbert : "Comment vont les mathématiques dans votre institut maintenant qu'il a été libéré de l'influence juive ?" [Hilbert](https://kenji.blog/fr/p/hilbert/) a répondu avec colère et tristesse : "L'Institut de mathématiques ? Il n'y en a vraiment plus."
+Göttingen, autrefois un sanctuaire mathématique vibrant où se rassemblaient des talents du monde entier, s'est effondré presque du jour au lendemain. Une fois, lors d'un banquet, le ministre nazi de l'Éducation Bernhard Rust a demandé à Hilbert : "Comment vont les mathématiques dans votre institut maintenant qu'il a été libéré de l'influence juive ?" [Hilbert](https://kenji.blog/fr/p/hilbert/) a répondu avec colère et tristesse : "L'Institut de mathématiques ? Il n'y en a vraiment plus."
 
 Le 14 février 1943, en pleine Seconde Guerre mondiale, [Hilbert](https://kenji.blog/fr/p/hilbert/) décéda dans la solitude à l'âge de 81 ans à Göttingen, après que la plupart de ses anciens étudiants aient fui en Amérique et ailleurs. Très peu de personnes ont assisté à ses funérailles.
 

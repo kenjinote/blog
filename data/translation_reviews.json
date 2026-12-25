@@ -95457,6 +95457,126 @@
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/review.ar.json",
       "evidenceHash": "3c3bd3a6336cb92bb9e54d1893e679960297ecbb9fae23f7b288b89b83941c9a"
+    },
+    "post/hilbert/index.ar.md": {
+      "source": "post/hilbert/index.md",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "ff83b47a74793d62e328901d9665e007548c5d47f348660bb3de442d45736d95",
+      "translationHash": "40d75709b5c6945769efde191d173e822f3a5a3a6234ea0ac60dc0fd0aa37db0",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/hilbert/review.json",
+      "evidenceHash": "97b20b1ed4c6f718eec6bb74e6c7b6fda14ef2e7169c1b8824cbe50bdf200fee"
+    },
+    "post/hilbert/index.de.md": {
+      "source": "post/hilbert/index.md",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "ff83b47a74793d62e328901d9665e007548c5d47f348660bb3de442d45736d95",
+      "translationHash": "64ecde5a7e788a9d36885a92e9bc81dd3d21e7c0616a0e21ba07334fd8914f33",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/hilbert/review.json",
+      "evidenceHash": "d23cfed850c7399fd7146a58299cc3c28f7ff6631187758470b0d943ab61e44d"
+    },
+    "post/hilbert/index.en.md": {
+      "source": "post/hilbert/index.md",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "ff83b47a74793d62e328901d9665e007548c5d47f348660bb3de442d45736d95",
+      "translationHash": "6b33c3fc92149fe94ffb599b760d72f58235fcd97b8ef96a04143ab6af16c27c",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/hilbert/review.json",
+      "evidenceHash": "eebeabaa4406c4e8864e2f02d5468ef2a6892e23bca717379a424095d86978ba"
+    },
+    "post/hilbert/index.es.md": {
+      "source": "post/hilbert/index.md",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "ff83b47a74793d62e328901d9665e007548c5d47f348660bb3de442d45736d95",
+      "translationHash": "5029d080fd92aadfd7476b6b5669ef818dd6c8955b11a6f26e9ad5f241245af3",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/hilbert/review.json",
+      "evidenceHash": "a6701fb15d11a9855b86715857767ae159d4b70fe3dd8866a44980d2f995a778"
+    },
+    "post/hilbert/index.fr.md": {
+      "source": "post/hilbert/index.md",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "ff83b47a74793d62e328901d9665e007548c5d47f348660bb3de442d45736d95",
+      "translationHash": "d048ac450e8a20a52b11df5a3cd11da238bdcb13706e9e34c5ee4f7a1cbf5f53",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/hilbert/review.json",
+      "evidenceHash": "e9b396e4817802d3251bff8c55232b028588fc2b7498a36fb89775b556fcba3f"
+    },
+    "post/hilbert/index.hi.md": {
+      "source": "post/hilbert/index.md",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "ff83b47a74793d62e328901d9665e007548c5d47f348660bb3de442d45736d95",
+      "translationHash": "371b97a872dcbe039f03039271e1a23297c4805e268c38edf0114cd39f94dce0",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/hilbert/review.json",
+      "evidenceHash": "176b1958b8d60524ef09e9de88d863213e359f1326ad2890443cd0f39e86b705"
+    },
+    "post/hilbert/index.id.md": {
+      "source": "post/hilbert/index.md",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "ff83b47a74793d62e328901d9665e007548c5d47f348660bb3de442d45736d95",
+      "translationHash": "a1552cdbec376e5d253f4f89477a1401a6edc5223eee21fa23d48d2803ce2209",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/hilbert/review.json",
+      "evidenceHash": "5a06fbf329e8434d54bdbfac5e84b138d82fdc3ad7289acdef539cbdad417f8f"
+    },
+    "post/hilbert/index.ko.md": {
+      "source": "post/hilbert/index.md",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "ff83b47a74793d62e328901d9665e007548c5d47f348660bb3de442d45736d95",
+      "translationHash": "a64ab0ccae5f4b1bc0e97dcc3ca2fc60f8360c0d438a5a2c10ddb3a28759f3c2",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/hilbert/review.json",
+      "evidenceHash": "c901bb67a4779a7c5dd4f148957cc19f48e673e44a9a5c9f4539293ac538c433"
+    },
+    "post/hilbert/index.pt.md": {
+      "source": "post/hilbert/index.md",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "ff83b47a74793d62e328901d9665e007548c5d47f348660bb3de442d45736d95",
+      "translationHash": "7863d7ccba3461975e634efed613d451c02c38e81b13f1f2289d918395822e67",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/hilbert/review.json",
+      "evidenceHash": "c6b7d4b9d8c8f3a00ac97dba2c33759e8ceb894cdeb5753ae9df56782ac802d0"
+    },
+    "post/hilbert/index.ru.md": {
+      "source": "post/hilbert/index.md",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "ff83b47a74793d62e328901d9665e007548c5d47f348660bb3de442d45736d95",
+      "translationHash": "1ac33bf439e2417297d3fe972bd4b2910024a7a450ad7835e42fdc2147893a3b",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/hilbert/review.json",
+      "evidenceHash": "7ec10e0399812a9905bb88e0d2fa514490c8b6ce30c61a5d76f280b537021701"
+    },
+    "post/hilbert/index.zh-cn.md": {
+      "source": "post/hilbert/index.md",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "ff83b47a74793d62e328901d9665e007548c5d47f348660bb3de442d45736d95",
+      "translationHash": "5c40ad5085ed6c0a8bf645f0bca4a40d6fbd7f9bae1c2f5b06d7eb9d915230b0",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/hilbert/review.json",
+      "evidenceHash": "e0485fda68b2018a177b7494a60e3e4d05796859cd3ce3999cdae00ff6089ddd"
+    },
+    "post/hilbert/index.zh-tw.md": {
+      "source": "post/hilbert/index.md",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "ff83b47a74793d62e328901d9665e007548c5d47f348660bb3de442d45736d95",
+      "translationHash": "3496b612a50b2725bb988eedd2b8af7d3ba0d2048f4e2b5bc888fcca7e346b81",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/hilbert/review.json",
+      "evidenceHash": "7424f7f27ee874983d8175a60617a3f52aa96f3fa2548f71dd196fcfc895fbab"
     }
   },
   "updatedAt": "2026-12-26"
