@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "checkedAt": "2026-12-25",
+  "reviewer": "Codex (AI)",
+  "scope": "Complete section 1 in the Japanese source and full English edition; claim and formula comparison against the corresponding opening sections of the 11 concise editions.",
+  "reviewFindings": [
+    "Corrected the one-mole monatomic-gas phase-space count to about 3.6×10^24 classical position-and-momentum coordinates (6 coordinates for each of 6.02×10^23 particles).",
+    "Qualified the 99.99% thin-shell statement by saying the constant multiple c/d depends on the target fraction; made clear equatorial concentration applies separately to each fixed equator.",
+    "Replaced the claim that no Gaussian sample appears near the origin with the precise limit that for every fixed R, P(||X||_2≤R) tends to zero as d grows.",
+    "Specified that JL preserves pairwise squared distances within factors 1±epsilon with high probability and output dimension O(epsilon^-2 log N); fixed the broken Japanese epsilon markup.",
+    "Qualified the norm-squared diagram with IID coordinates, and corrected the term for d-dimensional orthants in Arabic, Hindi, Korean, and Simplified and Traditional Chinese."
+  ],
+  "primarySources": [
+    {
+      "title": "SI Units – Amount of Substance",
+      "publisher": "NIST",
+      "url": "https://www.nist.gov/pml/owm/si-units-amount-substance",
+      "checkedClaims": [
+        "One mole contains exactly 6.02214076×10^23 specified elementary entities; multiplying by six classical phase coordinates per monatomic particle gives about 3.6×10^24 coordinates."
+      ]
+    },
+    {
+      "title": "Extensions of Lipschitz Mappings into a Hilbert Space",
+      "authors": "Johnson and Lindenstrauss (1984)",
+      "url": "https://web.stanford.edu/class/cs114/readings/JL-Johnson.pdf",
+      "checkedClaims": [
+        "The original paper states that n Euclidean points can be moved to a dimension proportional to log n (with the constant depending on distortion) while expanding or contracting pairwise distances by a bounded factor."
+      ]
+    },
+    {
+      "title": "Lecture 2: Concentration of Measure",
+      "author": "Roman Vershynin",
+      "url": "https://www.math.uci.edu/~rvershyn/teaching/2006-07/280/lec2.pdf",
+      "checkedClaims": [
+        "Volume of a unit ball is concentrated in an outer shell of width O(1/d), with the constant controlling the target mass fraction."
+      ]
+    }
+  ],
+  "build": {
+    "hugo": "passed",
+    "availableArticleEditionsGenerated": 13,
+    "articleScopedMultilingualValidation": "passed: canonical/self hreflang, reciprocal alternates, and sidebar destinations matched in all 13 pages",
+    "mathRenderingCheck": "passed"
+  },
+  "limitations": [
+    "This is section-scoped AI review, not full-article review or native-speaker sign-off.",
+    "Concise editions are summaries and do not reproduce all sections of the full English edition.",
+    "The article contains no Thai edition; no index.th.md is present."
+  ]
+}
