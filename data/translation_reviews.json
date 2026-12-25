@@ -24488,125 +24488,123 @@
     },
     "post/ai-agent-architecture-design/index.ar.md": {
       "source": "post/ai-agent-architecture-design/index.md",
-      "reviewedAt": "2026-11-25",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
-      "sourceHash": "821fe5dd4ee14a4a71e4cf28ae86e6ce0c0df22f6183732d3f2fdf232dcf169f",
-      "translationHash": "0037226d98943fd236c1454b78e3e3c24b5f0cb32032f21bfcd97a2613a7dc4a",
+      "sourceHash": "c8cbb5faa0b2c7668d6f61bc6da9c4011dbec5bd542142c78601cc2cc09e2a36",
+      "translationHash": "2969801c4cb2eaf4a633ddc7a8fe81038c369c5726e4b2d6a2b979b51d14df4e",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/ai-agent-architecture-design.json",
-      "evidenceHash": "5863057ab18f3d1525a04588f4d5ba2fc4de5e54b0d939a1d42c3fdb7694c790"
+      "evidenceHash": "51375d529be0ed4e3d7b0f0252b623c1b8a48635c82458b99a54e6eee353abe4"
     },
     "post/ai-agent-architecture-design/index.de.md": {
       "source": "post/ai-agent-architecture-design/index.md",
-      "reviewedAt": "2026-11-25",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
-      "sourceHash": "821fe5dd4ee14a4a71e4cf28ae86e6ce0c0df22f6183732d3f2fdf232dcf169f",
-      "translationHash": "2fb69b7d84c5bc03bc00d3ad119ac3164d6eed37bb17c58fc1d286b8757d3667",
+      "sourceHash": "c8cbb5faa0b2c7668d6f61bc6da9c4011dbec5bd542142c78601cc2cc09e2a36",
+      "translationHash": "12eec5c8130f08a19b7a58222ac58f1d11c94e7972940a42e6c2081a34a5aed5",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/ai-agent-architecture-design.json",
-      "evidenceHash": "ea77e7361aa7441976e4fbe834bec3c7c29e939b659cfec1fe2117a1a33e2b68"
+      "evidenceHash": "cf4e67e8b2356db18e4358ccad8bd9e4e8d7b4471a65fc6578b3ebff59583f7f"
     },
     "post/ai-agent-architecture-design/index.en.md": {
       "source": "post/ai-agent-architecture-design/index.md",
-      "reviewedAt": "2026-11-25",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
-      "sourceHash": "821fe5dd4ee14a4a71e4cf28ae86e6ce0c0df22f6183732d3f2fdf232dcf169f",
-      "translationHash": "75245f6672d56c940e1dc189f641e0465d727a63e1ed062bbb0e229b206cbfb8",
+      "sourceHash": "c8cbb5faa0b2c7668d6f61bc6da9c4011dbec5bd542142c78601cc2cc09e2a36",
+      "translationHash": "373b5f9576196bf0797ef5f97c9af3af339541f603a570334a2bb1812a9b1860",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/ai-agent-architecture-design.json",
-      "evidenceHash": "20323999734d73d552d515d643be2c90681d700091d641de33e422f0675dd6a5"
+      "evidenceHash": "90d6de579b767b50bb1b07df5ae9f89795a974a2a34e3843c5b59cbdc090c779"
     },
     "post/ai-agent-architecture-design/index.es.md": {
       "source": "post/ai-agent-architecture-design/index.md",
-      "reviewedAt": "2026-11-25",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
-      "sourceHash": "821fe5dd4ee14a4a71e4cf28ae86e6ce0c0df22f6183732d3f2fdf232dcf169f",
-      "translationHash": "21e13d64b7795ddbf841847cfdc22767ae93dca03b382be7c2770eb6c69c34dd",
+      "sourceHash": "c8cbb5faa0b2c7668d6f61bc6da9c4011dbec5bd542142c78601cc2cc09e2a36",
+      "translationHash": "8e061e218b3532db084d16cacae99c78be565078e521c4e8447d661b3ee58369",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/ai-agent-architecture-design.json",
-      "evidenceHash": "331b729af513e273a44dc02f8ccf6bd5ceb0f3ee2e7c40f59afaaa5c95c18a90"
+      "evidenceHash": "87db130c312a845a87de51f093df108d03ff0789ec3942bc1950bfb4b648983c"
     },
     "post/ai-agent-architecture-design/index.fr.md": {
       "source": "post/ai-agent-architecture-design/index.md",
-      "reviewedAt": "2026-11-25",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
-      "sourceHash": "821fe5dd4ee14a4a71e4cf28ae86e6ce0c0df22f6183732d3f2fdf232dcf169f",
-      "translationHash": "1d2e56a4826150421376194f4b7e124376cf5540ad3193c649c6a352427cbaec",
+      "sourceHash": "c8cbb5faa0b2c7668d6f61bc6da9c4011dbec5bd542142c78601cc2cc09e2a36",
+      "translationHash": "83c27d9aa79e27bd0ca81d0c43d135b75562f09f8e6edaeeab96d4cd491def77",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/ai-agent-architecture-design.json",
-      "evidenceHash": "77968d2f7d04abd9f857540b188c97578e20fd70b08572c59eebb03d6c21ecd2"
+      "evidenceHash": "fb15b874a04eccbcf074c7e2192ed4cc075eb64d5547cb41e7c8c2ab1db8a4ef"
     },
     "post/ai-agent-architecture-design/index.hi.md": {
       "source": "post/ai-agent-architecture-design/index.md",
-      "reviewedAt": "2026-11-25",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
-      "sourceHash": "821fe5dd4ee14a4a71e4cf28ae86e6ce0c0df22f6183732d3f2fdf232dcf169f",
-      "translationHash": "77d29270fd5b00d9c485a79d58024bc3b3f34f352f9b2ac6141a91c7d0e1d05c",
+      "sourceHash": "c8cbb5faa0b2c7668d6f61bc6da9c4011dbec5bd542142c78601cc2cc09e2a36",
+      "translationHash": "5cd6b8e4ed644ce81284c2659309c46104923189379bb7c5af6166bc22a1b12a",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/ai-agent-architecture-design.json",
-      "evidenceHash": "bda8428bbe86164be850ea0e6231d5380306600a4e8096ea1f41a4ed48df98f5",
-      "scopeIncomplete": true
+      "evidenceHash": "267281f26683728b8d8bb748c025b1016baba99d279a058170409cd1a07b160b"
     },
     "post/ai-agent-architecture-design/index.id.md": {
       "source": "post/ai-agent-architecture-design/index.md",
-      "reviewedAt": "2026-11-25",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
-      "sourceHash": "821fe5dd4ee14a4a71e4cf28ae86e6ce0c0df22f6183732d3f2fdf232dcf169f",
-      "translationHash": "50a0277de9666c4d731b888c3818817d2c4211aab76939cfd8643c42b350d753",
+      "sourceHash": "c8cbb5faa0b2c7668d6f61bc6da9c4011dbec5bd542142c78601cc2cc09e2a36",
+      "translationHash": "9bdfd02c93ba41437ab6118756d1f619c6ca5d429ca1747c2af0c3cb677cfb52",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/ai-agent-architecture-design.json",
-      "evidenceHash": "cc4f3a7d07490c1212ca6d3797888836ec543afcf98dd21d8c09c9f1f5e4c94b"
+      "evidenceHash": "337e0950bbe00fb05f7420a9d188563a54d9c354c78dcefe978ad14a8e5464bb"
     },
     "post/ai-agent-architecture-design/index.ko.md": {
       "source": "post/ai-agent-architecture-design/index.md",
-      "reviewedAt": "2026-11-25",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
-      "sourceHash": "821fe5dd4ee14a4a71e4cf28ae86e6ce0c0df22f6183732d3f2fdf232dcf169f",
-      "translationHash": "01e1e187667b60c2587a98ac2ad9c378f4ab48decc115bcf893e566caff06383",
+      "sourceHash": "c8cbb5faa0b2c7668d6f61bc6da9c4011dbec5bd542142c78601cc2cc09e2a36",
+      "translationHash": "c828a8e1af90cac3de84f5c8d7848862c8c5afc588962f4199e9db5ae5373207",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/ai-agent-architecture-design.json",
-      "evidenceHash": "3c1aa05b7b8b19271f4a932481f13e4637e959bec8e3a7af333dec90743e038a"
+      "evidenceHash": "35415886c5c9ad56985837b4bf299e4c1eb7973671d7f2543d635e5c5811abb8"
     },
     "post/ai-agent-architecture-design/index.pt.md": {
       "source": "post/ai-agent-architecture-design/index.md",
-      "reviewedAt": "2026-11-25",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
-      "sourceHash": "821fe5dd4ee14a4a71e4cf28ae86e6ce0c0df22f6183732d3f2fdf232dcf169f",
-      "translationHash": "1380c3f58a00a6aabee3c888ac60d06e5deae5ca4b37c5264d19d9ba867143c5",
+      "sourceHash": "c8cbb5faa0b2c7668d6f61bc6da9c4011dbec5bd542142c78601cc2cc09e2a36",
+      "translationHash": "aa0469065fa33444b4e66d4ba4feabc802b2fcd87550a5d12efcef9a42fc4b0f",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/ai-agent-architecture-design.json",
-      "evidenceHash": "da4eb3a417defed2dd0f1d1d75c251933b8788094139062d4a957aed5b4387d6"
+      "evidenceHash": "be7941cc1f4ea05f4685fd63d92a06987b507f376a462e523527195e9aad4258"
     },
     "post/ai-agent-architecture-design/index.ru.md": {
       "source": "post/ai-agent-architecture-design/index.md",
-      "reviewedAt": "2026-11-25",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
-      "sourceHash": "821fe5dd4ee14a4a71e4cf28ae86e6ce0c0df22f6183732d3f2fdf232dcf169f",
-      "translationHash": "ba06a6d1aca4b5467477ba1b71dce06ee6cf69f1f47a06a78011fff6919a6104",
+      "sourceHash": "c8cbb5faa0b2c7668d6f61bc6da9c4011dbec5bd542142c78601cc2cc09e2a36",
+      "translationHash": "71933724ef3453a534a1418e7b7f9e32cd8b0440dbad27a0b4b9daedf7e31a14",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/ai-agent-architecture-design.json",
-      "evidenceHash": "b069d87b2c995b212a42b27cb20c77c8897729201e1fea991e5dc29be02b7139"
+      "evidenceHash": "7daec5d43f15b22dd4a95e51de79b7d02d53dbd652dd3b8692ccfcd57418e923"
     },
     "post/ai-agent-architecture-design/index.zh-cn.md": {
       "source": "post/ai-agent-architecture-design/index.md",
-      "reviewedAt": "2026-11-25",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
-      "sourceHash": "821fe5dd4ee14a4a71e4cf28ae86e6ce0c0df22f6183732d3f2fdf232dcf169f",
-      "translationHash": "6c43ea32ef9dce60bea2587d43f9699e2cde53af1ce15750579baab982bcb9e7",
+      "sourceHash": "c8cbb5faa0b2c7668d6f61bc6da9c4011dbec5bd542142c78601cc2cc09e2a36",
+      "translationHash": "29119e5d004999ccc8459030284c44f48866e6497d772b81e16e95d72c750b79",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/ai-agent-architecture-design.json",
-      "evidenceHash": "dcc1b58e8c3a91b6e24003c28726bee04af1e92bc43cfaafc766601e58a7feeb"
+      "evidenceHash": "78c64399d7224d69f569bbfd40ebf556ba238f5a7b873e8d443f5e6f6106985d"
     },
     "post/ai-agent-architecture-design/index.zh-tw.md": {
       "source": "post/ai-agent-architecture-design/index.md",
-      "reviewedAt": "2026-11-25",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
-      "sourceHash": "821fe5dd4ee14a4a71e4cf28ae86e6ce0c0df22f6183732d3f2fdf232dcf169f",
-      "translationHash": "ca59bc445105bb10c6306e5b0977da5cf85735004760e0ab1fcb0b60df720e56",
+      "sourceHash": "c8cbb5faa0b2c7668d6f61bc6da9c4011dbec5bd542142c78601cc2cc09e2a36",
+      "translationHash": "f2fd9d10ddbc761f6cad9f35ec5125bdacc47270f32a702f22192039d71ec7d1",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/ai-agent-architecture-design.json",
-      "evidenceHash": "fee2604caa5ec9d3ac97b8384a193b4d550d405ca7e3cbcae25cb8cd8ab63d3c",
-      "scopeIncomplete": true
+      "evidenceHash": "cd22cd04f017ae1e96bb313a413b9d1952e3471a3a3ea6ae7373685ddb386c92"
     },
     "post/ai-agent-communication-protocols/index.ar.md": {
       "source": "post/ai-agent-communication-protocols/index.md",

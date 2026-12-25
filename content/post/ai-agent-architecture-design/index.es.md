@@ -10,16 +10,16 @@ image: eyecatch.jpg
 
 # Profundidades del diseño de la arquitectura de agentes de IA: desde prompts hasta agentes autónomos múltiples
 
-En la ingeniería de software moderna, el diseño de agentes de Inteligencia Artificial (IA) centrados en Modelos de Lenguaje Grande (LLM, por sus siglas en inglés) es una de las áreas más destacadas. La fase de simplemente crear "chatbots inteligentes" ha terminado, y se está produciendo un cambio de paradigma hacia el desarrollo de "agentes autónomos" donde el propio sistema percibe su entorno, planifica, utiliza herramientas y se autocorrige mientras realiza tareas complejas.
+Los agentes basados en LLM son un campo activo de investigación y desarrollo de software. Algunos sistemas combinan herramientas, estado, planificación y evaluación de resultados, pero la autonomía depende de la tarea y los permisos; el diseño puede incluir aprobación humana.
 
-En este artículo, explicaremos exhaustivamente con un detalle abrumador la evolución de las arquitecturas de agentes de IA y sus patrones de diseño principales, desde la era del prompting simple hasta los sistemas multiagente más avanzados.
+Este artículo presenta patrones representativos de diseño de agentes. Son opciones, no una arquitectura válida para cualquier tarea.
 
-## 1. Cambio de paradigma: Evolución del prompting a agentes autónomos
+## 1. Del prompting a los sistemas de agentes
 
-El uso temprano de los LLM, como se ve en el Zero-shot y el Few-shot prompting, era un paradigma similar a una "llamada a función", donde el modelo devolvía un texto probabilísticamente plausible a una única consulta. Sin embargo, este enfoque tenía varias limitaciones fatales:
+Las primeras aplicaciones de LLM solían usar prompts zero-shot o few-shot para generar texto a partir de una sola entrada. Una configuración básica, sin herramientas ni estado, no continúa por sí sola un trabajo de varios pasos.
 
 *   **Olvido de contexto y falta de razonamiento a largo plazo**: Como se completaba en una única entrada/salida, era difícil mantener un razonamiento consistente basado en pasos pasados en tareas complejas de múltiples etapas.
-*   **Alucinaciones incontrolables (Hallucination)**: Sin un mecanismo para verificar datos factuales externos, existía el riesgo de generar información falsa con confianza.
+* **Verificación limitada de hechos**: Sin contrastar con información externa, un modelo puede producir contenido incorrecto con seguridad. La búsqueda, las herramientas, los validadores y la revisión humana reducen el riesgo, pero no eliminan los errores.
 *   **Falta de capacidad de acción**: No tenían medios para interactuar activamente con el mundo digital (APIs, sistemas de archivos, bases de datos).
 
 Para resolver estos problemas surgió el concepto de "agentes". Un agente trata al LLM no solo como un "generador de texto", sino como el "cerebro del sistema (motor de razonamiento)".
@@ -61,7 +61,7 @@ graph TD
 ### Ventajas y limitaciones de ReAct
 
 **Ventajas:**
-*   **Transparencia del razonamiento**: Dado que se visualiza el proceso de pensamiento de "por qué el agente tomó esa acción", la depuración es fácil.
+*   **Inspección de la trayectoria**: Registrar Thought, Action y Observation facilita revisar una ejecución, pero no garantiza que Thought explique fielmente el razonamiento interno ni una transparencia completa.
 *   **Adaptabilidad al entorno**: Como el siguiente pensamiento se basa en el resultado de la acción (Observation), puede responder de manera flexible a errores inesperados o cambios dinámicos en el entorno.
 
 **Limitaciones:**
@@ -72,7 +72,7 @@ Para resolver este "bucle miope", se introdujo el enfoque "Plan-and-Solve", que 
 
 ## 3. Tener una visión global: Enfoque Plan-and-Solve
 
-Si ReAct es un enfoque de "pensar mientras se camina", Plan-and-Solve (o Plan-and-Execute) es un enfoque de "dibujar un mapa antes de empezar a caminar". En tareas complejas, una planificación cuidadosa por adelantado es esencial, en lugar de acciones improvisadas.
+ReAct elige el siguiente paso según los resultados de las acciones; Plan-and-Solve planifica primero las subtareas. Puede ayudar en tareas de varias etapas con dependencias, pero planificar tiene un coste y puede requerir cambios.
 
 ### El proceso de Plan-and-Solve
 
@@ -106,20 +106,20 @@ Por lo tanto, en las arquitecturas avanzadas Plan-and-Solve, se incorpora un **m
 
 ## 4. Convertir el pasado en poder: Integración de la memoria a corto y largo plazo
 
-Para los agentes autónomos, la "Memoria (Memory)" es extremadamente importante. Al igual que los humanos toman decisiones actuales basadas en experiencias pasadas, los agentes pueden mejorar drásticamente su rendimiento aprovechando el historial de interacción pasado y el conocimiento externo.
+La memoria del agente permite conservar información de conversaciones o tareas para usarla después. La información pertinente puede ayudar, pero datos obsoletos o recuperaciones incorrectas pueden perjudicar las decisiones; hay que definir qué guardar, actualizar, borrar y atribuir a fuentes.
 
-Los sistemas de memoria de los agentes generalmente se diseñan en una estructura de dos niveles: "memoria a corto plazo" y "memoria a largo plazo".
+Distinguir entre el estado de la conversación y la información conservada entre conversaciones es un modelo posible. Los tipos y el almacenamiento dependen de la aplicación.
 
 ### Memoria a corto plazo (Short-term Memory)
 
 La memoria a corto plazo es la información que se retiene **dentro de la ventana de contexto del LLM**. Esto incluye el historial de conversación actual, el historial del bucle ReAct más reciente, el contexto de la tarea actual, etc.
 
-*   **Desafío**: La ventana de contexto tiene un límite (por ejemplo, 128K, 1M tokens), y en tareas largas y complejas, se desbordará rápidamente.
+*   **Desafío**: Los límites de la ventana de contexto varían según el modelo. Los historiales largos y muchos resultados de herramientas pueden afectar los límites de entrada y el coste.
 *   **Solución**: Se requieren estrategias de gestión del contexto, como resumir y mantener información antigua (Summary Buffer Memory) y eliminar el historial de menor importancia.
 
 ### Memoria a largo plazo (Long-term Memory) y bases de datos vectoriales
 
-La memoria a largo plazo es un mecanismo para persistir grandes cantidades de experiencia pasada y conocimiento más allá de los límites de la ventana de contexto. Aquí, **la base de datos vectorial (Vector Database)** juega un papel principal.
+La memoria a largo plazo conserva información entre conversaciones. La búsqueda vectorial es una forma de recuperar contenido semánticamente parecido; también existen el almacenamiento estructurado, la búsqueda de texto completo y las claves-valor, que pueden combinarse.
 
 1.  **Almacenamiento de memoria**: Cuando un agente completa una tarea, los conocimientos adquiridos, los fragmentos de código exitosos o las preferencias del usuario se extraen como texto, se convierten en vectores de alta dimensión utilizando un modelo de incrustación (Embedding Model) y se guardan en la base de datos vectorial.
 2.  **Recuperación de memoria (RAG: Retrieval-Augmented Generation)**: Al abordar una nueva tarea, la situación actual o la consulta se vectorizan y se realiza una búsqueda de similitud en la base de datos vectorial.
@@ -160,11 +160,11 @@ Dos enfoques representativos son:
 *   **Self-Refine**: Un único LLM desempeña los roles tanto de Actor como de Evaluador, realizando una "autocrítica" sobre su propio output y repitiendo la mejora.
 *   **Reflexion**: Una arquitectura avanzada donde el agente recibe feedback del entorno (por ejemplo, puntuaciones de juegos, mensajes de error de API), verbaliza la lección de "por qué falló" (Memoria Episódica) basándose en eso, y lo utiliza para el siguiente intento.
 
-Al implementar la reflexión, se espera una reducción en las alucinaciones y una mejora significativa en las tasas de éxito en tareas de codificación complejas.
+La reflexión ha mejorado resultados en tareas y benchmarks concretos, pero no garantiza en general menos alucinaciones ni más éxito. Las críticas también pueden ser erróneas; conviene validarlas y limitar los intentos y el tiempo de ejecución.
 
 ## 6. La próxima frontera: Configuración y práctica de sistemas multiagente
 
-El enfoque de dejar todo a un solo agente (God Agent) alcanza su límite a medida que las tareas se vuelven más complejas. Los "sistemas multiagente", donde múltiples agentes especializados en dominios específicos colaboran, se están convirtiendo en la tendencia principal actual.
+En tareas complejas, concentrar todas las responsabilidades en un solo agente puede resultar difícil. Repartir funciones entre varios agentes es una opción, pero aumenta el coste de coordinación, comunicación y verificación, y no siempre supera a un agente o un flujo de trabajo convencional.
 
 ### Cooperación mediante la división de roles
 
@@ -177,19 +177,19 @@ En un sistema multiagente, los roles se dividen de manera similar a un equipo de
 
 Esto permite que cada agente se centre en su propia área de especialización (prompt del sistema y herramientas), mejorando la calidad general.
 
-### Frameworks representativos: LangGraph y AutoGen
+### Frameworks representativos: LangGraph y Microsoft Agent Framework
 
 Los frameworks para construir multiagentes también están evolucionando rápidamente.
 
 **1. LangGraph (Ecosistema LangChain)**
-LangGraph adopta un enfoque de definición explícita del flujo de trabajo del agente como un **grafo (nodos y aristas)**. Al pasar estados entre nodos y construir grafos cíclicos (bucles), los flujos de ReAct o Reflection son fáciles de controlar, lo que lo hace adecuado para construir sistemas robustos de nivel comercial.
+LangGraph es un entorno de orquestación que define flujos con estado compartido, nodos y aristas, y combina pasos deterministas con pasos guiados por modelos. Puede servir cuando se necesita controlar explícitamente el estado y la ejecución; el marco por sí solo no garantiza calidad de producción.
 
-**2. AutoGen (Microsoft)**
-AutoGen es un framework multiagente basado en **conversaciones (Conversation)**. Los agentes avanzan en las tareas intercambiando mensajes de chat entre ellos. Un enrutador configurado (como GroupChatManager) controla "qué agente debe hablar a continuación", y se caracteriza por la facilidad con la que se generan comportamientos colaborativos emergentes.
+**2. Microsoft Agent Framework (sucesor de AutoGen)**
+Microsoft Agent Framework es un SDK para agentes y flujos de trabajo que aprovecha la experiencia de AutoGen y Semantic Kernel. El proyecto AutoGen está archivado y ya no recibe mantenimiento. Quienes ya lo usan deberían consultar la guía de migración; para proyectos nuevos hay que revisar la documentación y el soporte vigentes.
 
 ### Topologías de la arquitectura multiagente
 
-Existen varios patrones típicos (topologías) de colaboración multiagente:
+Elija la topología según las dependencias, el impacto de los fallos, la comunicación, el coste y los puntos de revisión humana; compárela con un agente único o un flujo normal mediante un conjunto pequeño de evaluación.
 
 1.  **Secuencial (Sequential)**: Un tipo de canalización donde las tareas se traspasan en orden como A -> B -> C.
 2.  **Jerárquica (Hierarchical)**: Un agente gerente supervisa múltiples agentes trabajadores y consolida instrucciones y resultados.
@@ -199,7 +199,7 @@ La clave del diseño arquitectónico es seleccionar la topología óptima depend
 
 ## 7. Conclusión: Perspectivas futuras de los agentes de IA autónomos
 
-Comenzando desde la era de la ingeniería de prompts, adquiriendo razonamiento y acción con ReAct, planificación con Plan-and-Solve, acumulación de experiencia mediante Memory, autoevolución a través de Reflection y organización mediante multiagentes; la arquitectura de los agentes de IA ha logrado una evolución asombrosa en solo unos pocos años.
+El diseño de agentes emplea patrones de herramientas, planificación, estado, evaluación y colaboración. No son etapas inevitables ni soluciones universales: selecciónelos y evalúelos según la tarea.
 
 En cuanto a las perspectivas futuras, se espera que las siguientes áreas se desarrollen aún más:
 
@@ -208,3 +208,13 @@ En cuanto a las perspectivas futuras, se espera que las siguientes áreas se des
 *   **Colaboración con humanos (Human-in-the-Loop)**: Refinamiento de sistemas híbridos donde el agente no es completamente autónomo, sino que solicita ayuda humana sin problemas en decisiones importantes o situaciones de incertidumbre.
 
 El diseño de arquitecturas de agentes de IA va más allá de la mera programación; es un desafío muy intelectual y emocionante de "cómo implementar modelos cognitivos como sistemas". Esperamos que los patrones y principios discutidos en este artículo ayuden a nuestros lectores a construir la próxima generación de sistemas.
+
+## 8. Referencias
+
+* [ReAct: Synergizing Reasoning and Acting in Language Models](https://arxiv.org/abs/2210.03629)
+* [Plan-and-Solve Prompting](https://arxiv.org/abs/2305.04091)
+* [Self-Refine: Iterative Refinement with Self-Feedback](https://arxiv.org/abs/2303.17651)
+* [Reflexion: Language Agents with Verbal Reinforcement Learning](https://arxiv.org/abs/2303.11366)
+* [LangGraph overview](https://docs.langchain.com/oss/python/langgraph/overview)
+* [Microsoft Agent Framework overview](https://learn.microsoft.com/en-us/agent-framework/overview/agent-framework-overview)
+* [AutoGen archive and Microsoft Agent Framework migration guide](https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-autogen)

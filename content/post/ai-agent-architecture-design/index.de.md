@@ -10,16 +10,16 @@ image: eyecatch.jpg
 
 # Die Tiefen des KI-Agenten-Architekturdesigns: Vom Prompting bis zum autonomen Multi-Agenten-System
 
-In der modernen Softwareentwicklung ist das Design von KI-Agenten, das sich um große Sprachmodelle (LLMs) zentriert, einer der Bereiche, die die meiste Aufmerksamkeit erregen. Die Phase des bloßen Erstellens eines "cleveren Chatbots" ist vorbei; es findet ein Paradigmenwechsel hin zur Entwicklung von "autonomen Agenten" statt, bei denen das System selbst die Umgebung wahrnimmt, plant, Werkzeuge einsetzt, sich selbst korrigiert und komplexe Aufgaben ausführt.
+LLM-basierte Agenten sind ein aktives Forschungs- und Entwicklungsfeld. Systeme kombinieren Werkzeugnutzung, Zustand, Planung und Bewertung, doch der Autonomiegrad hängt von Aufgabe und Berechtigungen ab; menschliche Freigaben können vorgesehen sein.
 
-In diesem Artikel werden wir die Evolution der KI-Agenten-Architektur und ihre zentralen Entwurfsmuster von der Ära des einfachen Promptings bis hin zu den neuesten Multi-Agenten-Systemen detailliert und umfassend erläutern.
+Dieser Artikel stellt verbreitete Entwurfsmuster vor. Sie sind Optionen und keine Architektur, die für jede Aufgabe passt.
 
-## 1. Paradigmenwechsel: Die Evolution vom Prompting zu autonomen Agenten
+## 1. Vom Prompting zu agentischen Systemen
 
-Die frühe Nutzung von LLMs, typischerweise durch Zero-Shot- oder Few-Shot-Prompting, war einem "Funktionsaufruf" ähnlich, bei dem das Modell eine probabilistisch plausible Textantwort auf eine einzelne Abfrage zurückgab. Dieser Ansatz hatte jedoch mehrere fatale Einschränkungen:
+Frühe LLM-Anwendungen erzeugten mit Zero-Shot- oder Few-Shot-Prompts meist Text zu einer einzelnen Eingabe. Ein einfaches Setup ohne Werkzeugaufrufe oder Zustand kann mehrstufige Abläufe nicht eigenständig fortsetzen.
 
 *   **Verlust des Kontexts und mangelndes langfristiges Schlussfolgern**: Da die Interaktion mit einer einzigen Eingabe und Ausgabe abgeschlossen war, war es bei komplexen, mehrstufigen Aufgaben schwierig, basierend auf früheren Schritten kohärent zu schlussfolgern.
-*   **Unkontrollierbare Halluzinationen**: Es gab keinen Mechanismus zum Abgleich mit externen Faktendaten, was das Risiko barg, dass das Modell mit Überzeugung falsche Informationen ausgab.
+* **Unzureichende Faktenprüfung**: Ohne Abgleich mit externen Quellen kann ein Modell falsche Inhalte überzeugend formulieren. Suche, Tools, Prüfungen und menschliche Kontrolle können das Risiko senken, aber Fehler nicht vollständig ausschließen.
 *   **Fehlende Handlungsfähigkeit**: Es gab keine Möglichkeit, aktiv mit der digitalen Welt (APIs, Dateisysteme, Datenbanken) zu interagieren.
 
 Das Konzept des "Agenten" entstand, um diese Probleme zu lösen. Agenten behandeln das LLM nicht nur als "Textgenerator", sondern als das "Gehirn (Inferenz-Engine) des Systems".
@@ -61,7 +61,7 @@ graph TD
 ### Vorteile und Grenzen von ReAct
 
 **Vorteile:**
-*   **Transparenz der Inferenz**: Der Denkprozess ("Warum hat der Agent diese Aktion ausgeführt?") wird sichtbar gemacht, was das Debugging erleichtert.
+*   **Ablauf prüfen**: Aufzeichnungen von Thought, Action und Observation helfen, den Ablauf zu untersuchen. Sie garantieren jedoch weder eine getreue Erklärung interner Schlussfolgerungen noch vollständige Transparenz.
 *   **Anpassungsfähigkeit an die Umgebung**: Da der nächste Gedanke auf den Ergebnissen der Aktion (Beobachtung) basiert, kann das System flexibel auf unerwartete Fehler oder dynamische Umgebungsänderungen reagieren.
 
 **Grenzen:**
@@ -72,7 +72,7 @@ Um diese "kurzsichtige Schleife" zu überwinden, wurde der "Plan-and-Solve"-Ansa
 
 ## 3. Die Gesamtperspektive einnehmen: Der Plan-and-Solve-Ansatz
 
-Wenn ReAct der Ansatz ist, "beim Gehen zu denken", dann ist Plan-and-Solve (oder Plan-and-Execute) der Ansatz, "eine Karte zu zeichnen, bevor man losgeht". Bei komplexen Aufgaben ist eine sorgfältige Vorausplanung unerlässlich, anstatt ad hoc zu handeln.
+ReAct bestimmt den nächsten Schritt anhand der Handlungsergebnisse; Plan-and-Solve plant Teilschritte im Voraus. Das kann bei abhängigen mehrstufigen Aufgaben helfen, verursacht aber Planungsaufwand und erfordert bei Änderungen oft eine Aktualisierung.
 
 ### Der Plan-and-Solve-Prozess
 
@@ -106,20 +106,20 @@ Daher beinhalten fortschrittliche Plan-and-Solve-Architekturen einen Mechanismus
 
 ## 4. Die Vergangenheit als Stärke nutzen: Integration von Kurzzeit- und Langzeitgedächtnis
 
-Das "Gedächtnis (Memory)" ist für autonome Agenten extrem wichtig. Genau wie Menschen aktuelle Entscheidungen auf der Grundlage vergangener Erfahrungen treffen, können Agenten ihre Leistung drastisch verbessern, indem sie frühere Interaktionshistorien und externes Wissen nutzen.
+Agentengedächtnis hält Gesprächs- oder Aufgabeninformationen zur späteren Nutzung fest. Passende Informationen können helfen, veraltete Daten oder falsche Abrufe aber schaden; daher müssen Speicherung, Aktualisierung, Löschung und Quellen festgelegt werden.
 
-Das Speichersystem eines Agenten wird im Allgemeinen als zweistufige Struktur konzipiert: "Kurzzeitgedächtnis" und "Langzeitgedächtnis".
+Gesprächszustand und dauerhaft gespeicherte Informationen getrennt zu behandeln, ist ein mögliches Modell. Art und Speichertechnik hängen von der Anwendung ab.
 
 ### Kurzzeitgedächtnis (Short-term Memory)
 
 Das Kurzzeitgedächtnis sind die Informationen, die **im Kontextfenster des LLMs** gehalten werden. Dies umfasst den aktuellen Gesprächsverlauf, die Historie der jüngsten ReAct-Schleifen und den Kontext der aktuellen Aufgabe.
 
-*   **Herausforderung**: Das Kontextfenster hat eine Obergrenze (z. B. 128K, 1M Token) und läuft bei langen und komplexen Aufgaben schnell über.
+*   **Herausforderung**: Kontextfenster haben modellabhängige Grenzen. Lange Verläufe und viele Tool-Ergebnisse können Eingabelimits und Kosten beeinflussen.
 *   **Lösung**: Es bedarf Strategien für das Kontextmanagement, wie das Zusammenfassen und Beibehalten alter Informationen (Summary Buffer Memory) oder das Entfernen weniger wichtiger Historien.
 
 ### Langzeitgedächtnis (Long-term Memory) und Vektordatenbanken
 
-Das Langzeitgedächtnis ist ein Mechanismus, um riesige Mengen an vergangenen Erfahrungen und Wissen über die Grenzen des Kontextfensters hinaus dauerhaft zu speichern. Hier spielt die **Vektordatenbank (Vector Database)** die Hauptrolle.
+Langzeitgedächtnis speichert Informationen über Gespräche hinweg. Vektorsuche ist eine Möglichkeit, semantisch ähnliche Inhalte abzurufen; strukturierter Speicher, Volltextsuche und Schlüssel-Wert-Speicher sind weitere Optionen und können kombiniert werden.
 
 1.  **Speichern von Erinnerungen**: Wenn ein Agent eine Aufgabe abschließt, extrahiert er gewonnene Erkenntnisse, erfolgreiche Code-Snippets oder Benutzerpräferenzen als Text, wandelt sie mithilfe eines Embedding-Modells in hochdimensionale Vektoren um und speichert sie in der Vektordatenbank.
 2.  **Abrufen von Erinnerungen (RAG: Retrieval-Augmented Generation)**: Wenn eine neue Aufgabe in Angriff genommen wird, wird die aktuelle Situation oder Abfrage vektorisiert und eine Ähnlichkeitssuche in der Vektordatenbank durchgeführt.
@@ -160,11 +160,11 @@ Zwei repräsentative Methoden sind:
 *   **Self-Refine**: Ein einzelnes LLM übernimmt sowohl die Rolle des Actors als auch des Evaluators, führt "Selbstkritik" an der eigenen Ausgabe durch und iteriert Verbesserungen.
 *   **Reflexion**: Eine fortschrittliche Architektur, bei der der Agent Feedback aus der Umgebung (z. B. Spielstände, API-Fehlermeldungen) erhält, Lektionen ("Warum bin ich gescheitert?", Episodic Memory) verbalisiert und sie für den nächsten Versuch nutzt.
 
-Durch die Implementierung von Reflexion werden eine Reduzierung von Halluzinationen und eine signifikante Verbesserung der Erfolgsquote bei komplexen Codierungsaufgaben erwartet.
+Reflection-Ansätze zeigten Verbesserungen bei bestimmten Aufgaben und Benchmarks, garantieren aber weder allgemein weniger Halluzinationen noch höhere Erfolgsraten. Auch Kritik kann falsch sein; Ergebnisse sollten geprüft und Wiederholungen sowie Laufzeit begrenzt werden.
 
 ## 6. Die nächste Grenze: Aufbau und Praxis von Multi-Agenten-Systemen
 
-Der Ansatz, alles einem einzigen Agenten zu überlassen (God Agent), stößt an seine Grenzen, wenn Aufgaben komplexer werden. "Multi-Agenten-Systeme", in denen mehrere auf bestimmte Domänen spezialisierte Agenten zusammenarbeiten, werden zum aktuellen Mainstream.
+Bei komplexen Aufgaben kann es schwierig sein, alle Verantwortung einem Agenten zu übertragen. Mehrere spezialisierte Agenten sind eine mögliche Aufteilung, erhöhen aber Koordinations-, Kommunikations- und Prüfaufwand und sind nicht automatisch besser als ein Agent oder ein gewöhnlicher Workflow.
 
 ### Koordination durch Aufgabenteilung
 
@@ -177,19 +177,19 @@ In einem Multi-Agenten-System werden die Rollen wie in einem Softwareentwicklung
 
 Dadurch kann sich jeder Agent auf seinen Fachbereich (System-Prompt und Werkzeuge) konzentrieren, was die Gesamtqualität verbessert.
 
-### Repräsentative Frameworks: LangGraph und AutoGen
+### Repräsentative Frameworks: LangGraph und Microsoft Agent Framework
 
 Auch Frameworks zum Aufbau von Multi-Agenten entwickeln sich rasant.
 
 **1. LangGraph (LangChain-Ökosystem)**
-LangGraph verfolgt einen Ansatz, bei dem der Workflow des Agenten explizit als **Graph (Knoten und Kanten)** definiert wird. Da Zustände (State) zwischen Knoten übergeben und zyklische Graphen (Schleifen) konstruiert werden können, lassen sich ReAct- und Reflexions-Flows leichter kontrollieren. Dies eignet sich für den Aufbau robuster Systeme auf kommerziellem Niveau.
+LangGraph ist eine Orchestrierungsplattform, die Workflows mit gemeinsamem Zustand, Knoten und Kanten definiert und deterministische mit modellgesteuerten Schritten kombiniert. Sie eignet sich, wenn Zustand und Ablauf explizit gesteuert werden sollen; Produktionsqualität garantiert das Framework allein nicht.
 
-**2. AutoGen (Microsoft)**
-AutoGen ist ein **konversationsbasiertes (Conversation)** Multi-Agenten-Framework. Agenten treiben Aufgaben voran, indem sie Chat-Nachrichten austauschen. Ein konfigurierter Router (wie GroupChatManager) steuert, "welcher Agent als Nächstes sprechen soll", was kollaboratives, emergentes Verhalten begünstigt.
+**2. Microsoft Agent Framework (Nachfolger von AutoGen)**
+Microsoft Agent Framework ist ein SDK für Agenten und Workflows, das auf Erfahrungen mit AutoGen und Semantic Kernel aufbaut. Das AutoGen-Projekt wurde archiviert und wird nicht mehr gewartet. Bestehende Nutzer sollten den Migrationsleitfaden prüfen; bei neuen Projekten sind aktuelle Dokumentation und Supportstatus zu kontrollieren.
 
 ### Topologie der Multi-Agenten-Architektur
 
-Es gibt einige typische Muster (Topologien) für die Multi-Agenten-Koordination:
+Wählen Sie die Architektur nach Abhängigkeiten, Fehlerrisiken, Kommunikationsaufwand, Kosten und menschlichen Prüfpunkten und vergleichen Sie sie mit einem kleinen Testsatz mit einem Einzelagenten oder einem normalen Workflow.
 
 1.  **Sequenziell (Sequential)**: Ein Pipeline-Typ, bei dem Aufgaben der Reihe nach weitergegeben werden (A -> B -> C).
 2.  **Hierarchisch (Hierarchical)**: Ein Manager-Agent beaufsichtigt mehrere Worker-Agenten und übernimmt die Anweisungen und die Aggregation der Ergebnisse.
@@ -199,7 +199,7 @@ Der Schlüssel zum Architekturdesign liegt in der Auswahl der optimalen Topologi
 
 ## 7. Fazit: Zukunftsaussichten autonomer KI-Agenten
 
-Angefangen bei der Ära des Prompt-Engineerings über den Erwerb von Schlussfolgern und Handeln durch ReAct, die Planungsfähigkeit durch Plan-and-Solve, die Ansammlung von Erfahrungen durch Memory, die Selbstentwicklung durch Reflexion bis hin zur Organisation durch Multi-Agenten: Die Architektur von KI-Agenten hat in nur wenigen Jahren eine erstaunliche Evolution durchgemacht.
+Agentenarchitekturen nutzen Muster für Tools, Planung, Zustandsverwaltung, Bewertung und Zusammenarbeit. Das sind keine zwangsläufigen Entwicklungsstufen oder Universallösungen; wählen und bewerten Sie sie passend zur Aufgabe.
 
 Mit Blick auf die Zukunft wird eine weitere Entwicklung in den folgenden Bereichen erwartet:
 
@@ -208,3 +208,13 @@ Mit Blick auf die Zukunft wird eine weitere Entwicklung in den folgenden Bereich
 *   **Mensch-Maschine-Kollaboration (Human-in-the-Loop)**: Die Verfeinerung hybrider Systeme, bei denen Agenten nicht vollständig autonom arbeiten, sondern bei wichtigen Entscheidungen oder in unsicheren Situationen nahtlos menschliche Hilfe anfordern.
 
 Das Design von KI-Agenten-Architekturen geht über bloße Programmierung hinaus; es ist eine hochintelligente und spannende Herausforderung in der Frage, "wie man kognitive Modelle als Systeme implementiert". Wir hoffen, dass die in diesem Artikel erläuterten Muster und Prinzipien den Lesern beim Aufbau von Systemen der nächsten Generation helfen werden.
+
+## 8. Quellen
+
+* [ReAct: Synergizing Reasoning and Acting in Language Models](https://arxiv.org/abs/2210.03629)
+* [Plan-and-Solve Prompting](https://arxiv.org/abs/2305.04091)
+* [Self-Refine: Iterative Refinement with Self-Feedback](https://arxiv.org/abs/2303.17651)
+* [Reflexion: Language Agents with Verbal Reinforcement Learning](https://arxiv.org/abs/2303.11366)
+* [LangGraph overview](https://docs.langchain.com/oss/python/langgraph/overview)
+* [Microsoft Agent Framework overview](https://learn.microsoft.com/en-us/agent-framework/overview/agent-framework-overview)
+* [AutoGen archive and Microsoft Agent Framework migration guide](https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-autogen)

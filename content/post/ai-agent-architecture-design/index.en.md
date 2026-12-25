@@ -10,16 +10,16 @@ image: eyecatch.jpg
 
 # Deep Dive into AI Agent Architecture Design: From Prompts to Autonomous Multi-Agents
 
-In modern software engineering, the design of AI agents centered around Large Language Models (LLMs) is one of the most highly anticipated areas. We have moved past the stage of simply creating "smart chatbots," experiencing a paradigm shift towards the development of "autonomous agents" where the system itself perceives the environment, makes plans, utilizes tools, and executes complex tasks while self-correcting.
+LLM-based agents are an active area of research and software development. Some systems combine tool use, state, planning, and outcome evaluation, but autonomy varies with the task and permissions; human approval can be part of the design.
 
-In this article, we will thoroughly and extensively explain the evolution of AI agent architecture and its core design patterns, from the era of simple prompting to the latest multi-agent systems.
+This article introduces representative agent design patterns. They are options, not one architecture that fits every task.
 
-## 1. Paradigm Shift: Evolution from Prompting to Autonomous Agents
+## 1. From Prompting to Agent Systems
 
-Early use of LLMs, represented by Zero-shot and Few-shot prompting, was a paradigm akin to "function calling," where the model would return a probabilistically plausible text in response to a single query. However, this approach had several fatal limitations.
+Early LLM applications often used zero-shot or few-shot prompts to generate text for a single input. A basic setup without tool execution or state does not continue multi-step work on its own.
 
 *   **Context Forgetting and Lack of Long-term Reasoning**: Because it concluded with a single input/output, it was difficult to maintain consistent reasoning based on past steps in complex, multi-step tasks.
-*   **Uncontrollable Hallucination**: Without a mechanism to cross-reference external factual data, there was a risk of outputting incorrect information with absolute certainty.
+* **Limited fact checking**: Without checking against external information, a model may produce incorrect content with confidence. Search, tools, validators, and human review can reduce this risk but cannot eliminate errors.
 *   **Lack of Action Capability**: It had no means to actively interact with the digital world (APIs, file systems, databases).
 
 To solve these challenges, the concept of the "agent" emerged. An agent treats the LLM not merely as a "text generator" but as the "brain of the system (reasoning engine)."
@@ -61,7 +61,7 @@ graph TD
 ### Advantages and Limitations of ReAct
 
 **Advantages:**
-*   **Reasoning Transparency**: The thought process of "why the agent took that action" is visualized, making debugging easier.
+*   **Inspecting the trajectory**: Recording Thought, Action, and Observation can make a run easier to inspect. It does not guarantee that a generated Thought faithfully explains internal reasoning or makes behavior fully transparent.
 *   **Adaptability to the Environment**: Because the next thought is based on the result of an action (Observation), it can flexibly respond to unexpected errors or dynamic environmental changes.
 
 **Limitations:**
@@ -72,7 +72,7 @@ To solve this "myopic loop," the "Plan-and-Solve" approach, explained in the nex
 
 ## 3. Having a Global Perspective: Plan-and-Solve Approach
 
-If ReAct is the approach of "thinking while walking," Plan-and-Solve (or Plan-and-Execute) is the approach of "drawing a map before walking." In complex tasks, careful advance planning is essential rather than haphazard actions.
+ReAct chooses the next step from action results, while Plan-and-Solve plans subtasks first. Planning can help with dependent, multi-step tasks, but it adds cost and may need revision as conditions change.
 
 ### The Plan-and-Solve Process
 
@@ -106,20 +106,20 @@ Therefore, advanced Plan-and-Solve architectures incorporate a **mechanism to dy
 
 ## 4. Turning the Past into Power: Integrating Short-term and Long-term Memory
 
-"Memory" is extremely important for autonomous agents. Just as humans make present judgments based on past experiences, agents can dramatically improve their performance by utilizing past interaction history and external knowledge.
+Agent memory is a design for retaining conversation or task information for later use. Relevant information can help, but stale data or incorrect retrieval can harm decisions, so systems need rules for what to store, update, delete, and attribute to sources.
 
-An agent's memory system is generally designed with a two-tier structure of "short-term memory" and "long-term memory."
+Separating in-conversation state from information retained across conversations is one possible model. The types and storage methods depend on the application.
 
 ### Short-term Memory
 
 Short-term memory is information held **within the LLM's context window**. This includes the current conversation history, the history of the most recent ReAct loop, and the context of the current task.
 
-*   **Challenge**: The context window has an upper limit (e.g., 128K, 1M tokens, etc.) and will quickly overflow in long, complex tasks.
+*   **Challenge**: Context-window limits vary by model. Long histories and many tool results can affect input limits and cost.
 *   **Countermeasure**: Context management strategies are necessary, such as summarizing and retaining old information (Summary Buffer Memory) or deleting less important history.
 
 ### Long-term Memory and Vector Databases
 
-Long-term memory is a mechanism that goes beyond the limits of the context window to persist vast amounts of past experience and knowledge. Here, **Vector Databases** take center stage.
+Long-term memory stores information across conversations. Vector search is one way to retrieve semantically similar information; structured storage, full-text search, and key-value storage are other options and can be combined.
 
 1.  **Storing Memory**: When an agent completes a task, it extracts obtained insights, successful code snippets, or user preferences as text, converts them into high-dimensional vectors using an Embedding Model, and stores them in a vector DB.
 2.  **Retrieving Memory (RAG: Retrieval-Augmented Generation)**: When tackling a new task, the current situation or query is vectorized, and a similarity search is performed against the vector DB.
@@ -160,11 +160,11 @@ Two representative methods include the following:
 *   **Self-Refine**: A single LLM takes on both the roles of Actor and Evaluator, conducting "self-critique" on its own output and repeatedly making improvements.
 *   **Reflexion**: An advanced architecture where the agent receives feedback from the environment (e.g., game score, API error message), verbalizes lessons learned about "why it failed" (Episodic Memory) based on that feedback, and utilizes them in the next attempt.
 
-Implementing Reflection is expected to reduce hallucinations and significantly improve success rates in complex coding tasks.
+Reflection methods have improved results on particular tasks and benchmarks, but they do not generally guarantee fewer hallucinations or higher success. Critiques can also be wrong, so validate them and cap retries and runtime.
 
 ## 6. The Next Frontier: Composition and Practice of Multi-Agent Systems
 
-The approach of leaving everything to a single agent (God Agent) reaches its limits as tasks become more complex. "Multi-agent systems," where multiple agents specialized in specific domains collaborate, are becoming the current mainstream.
+For complex tasks, placing every responsibility in one agent can be difficult. Splitting roles among multiple agents is one option, but coordination, communication, and verification add cost; it is not always better than a single agent or a conventional workflow.
 
 ### Collaboration through Role Division
 
@@ -177,19 +177,19 @@ In a multi-agent system, roles are divided much like a software development team
 
 This allows each agent to focus on its own area of expertise (system prompt and tools), improving overall quality.
 
-### Representative Frameworks: LangGraph and AutoGen
+### Representative Frameworks: LangGraph and Microsoft Agent Framework
 
 Frameworks for building multi-agents are also rapidly evolving.
 
 **1. LangGraph (LangChain Ecosystem)**
-LangGraph takes an approach that explicitly defines agent workflows as **graphs (nodes and edges)**. Because state is passed between nodes and cyclic graphs (loops) can be constructed, it is easy to control ReAct and Reflection flows, making it suitable for building robust, commercial-level systems.
+LangGraph is an orchestration runtime for defining workflows with shared state, nodes, and edges, and combining deterministic steps with model-driven steps. It can suit applications that need explicit control over state and execution flow; the framework alone does not guarantee production quality.
 
-**2. AutoGen (Microsoft)**
-AutoGen is a **Conversation-based** multi-agent framework. Agents advance tasks by exchanging chat messages with each other. The configured router (like GroupChatManager) controls "which agent should speak next," making it easier to generate emergent collaborative behavior.
+**2. Microsoft Agent Framework (successor to AutoGen)**
+Microsoft Agent Framework is an SDK for agents and workflows that builds on experience from AutoGen and Semantic Kernel. The AutoGen project is archived and no longer maintained. Existing users should review the migration guide; new projects should check current documentation and support status.
 
 ### Topologies of Multi-Agent Architecture
 
-There are several typical patterns (topologies) for multi-agent collaboration.
+Choose a topology based on task dependencies, failure impact, communication, cost, and human review points, then compare it with a single agent or ordinary workflow on a small evaluation set.
 
 1.  **Sequential**: A pipeline type that hands off tasks in order: A -> B -> C.
 2.  **Hierarchical**: A manager agent oversees multiple worker agents and aggregates instructions and results.
@@ -199,7 +199,7 @@ Selecting the optimal topology according to the nature of the target task is the
 
 ## 7. Conclusion: Future Prospects of Autonomous AI Agents
 
-Starting from the era of prompt engineering, to acquiring reasoning and acting with ReAct, planning with Plan-and-Solve, accumulating experience with Memory, self-evolving with Reflection, and organizing with Multi-Agents. The architecture of AI agents has undergone astonishing evolution in just a few years.
+Agent design uses patterns for tools, planning, state, evaluation, and collaboration. These are not inevitable stages of progress or universal solutions; select and evaluate them for the task.
 
 As for future prospects, the following areas are expected to develop further.
 
@@ -208,3 +208,13 @@ As for future prospects, the following areas are expected to develop further.
 *   **Human-in-the-Loop Collaboration**: The refinement of hybrid systems where agents are not completely autonomous, but seamlessly ask humans for help in important decision-making or uncertain situations.
 
 The design of AI agent architecture goes beyond mere programming; it is an extremely intellectual and exciting challenge of "how to implement cognitive models as a system." We hope the patterns and principles explained in this article will serve as a stepping stone for your next-generation system construction.
+
+## 8. References
+
+* [ReAct: Synergizing Reasoning and Acting in Language Models](https://arxiv.org/abs/2210.03629)
+* [Plan-and-Solve Prompting](https://arxiv.org/abs/2305.04091)
+* [Self-Refine: Iterative Refinement with Self-Feedback](https://arxiv.org/abs/2303.17651)
+* [Reflexion: Language Agents with Verbal Reinforcement Learning](https://arxiv.org/abs/2303.11366)
+* [LangGraph overview](https://docs.langchain.com/oss/python/langgraph/overview)
+* [Microsoft Agent Framework overview](https://learn.microsoft.com/en-us/agent-framework/overview/agent-framework-overview)
+* [AutoGen archive and Microsoft Agent Framework migration guide](https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-autogen)

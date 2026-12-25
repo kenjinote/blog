@@ -10,16 +10,16 @@ image: eyecatch.jpg
 
 # Mendalami Desain Arsitektur Agen AI: Dari Prompt hingga Agen Multi-Otonom
 
-Dalam rekayasa perangkat lunak modern, desain agen AI yang berpusat pada Large Language Models (LLM) adalah salah satu bidang yang paling menarik perhatian. Fase pembuatan sekadar "chatbot pintar" telah berlalu, dan terjadi pergeseran paradigma menuju pengembangan "agen otonom" di mana sistem itu sendiri yang mengenali lingkungan, menyusun rencana, memanfaatkan alat, dan melakukan koreksi mandiri sambil menjalankan tugas-tugas kompleks.
+Agen berbasis LLM merupakan bidang riset dan pengembangan perangkat lunak yang aktif. Sebagian sistem menggabungkan penggunaan alat, state, perencanaan, dan evaluasi hasil, tetapi tingkat otonomi bergantung pada tugas dan izin; desainnya dapat menyertakan persetujuan manusia.
 
-Artikel ini memberikan panduan yang sangat mendetail dan komprehensif mengenai evolusi arsitektur agen AI, mulai dari era prompting sederhana hingga sistem multi-agen modern, beserta pola desain intinya.
+Artikel ini memperkenalkan pola desain agen yang representatif. Pola tersebut adalah pilihan, bukan satu arsitektur yang cocok untuk semua tugas.
 
-## 1. Pergeseran Paradigma: Evolusi dari Prompting ke Agen Otonom
+## 1. Dari Prompting ke Sistem Agen
 
-Penggunaan awal LLM pada dasarnya mirip dengan "pemanggilan fungsi", di mana model mengembalikan teks yang secara probabilistik masuk akal sebagai respons terhadap kueri tunggal, seperti yang terlihat pada Zero-shot dan Few-shot prompting. Namun, pendekatan ini memiliki beberapa keterbatasan yang fatal.
+Penggunaan LLM awal sering memakai prompt zero-shot atau few-shot untuk menghasilkan teks dari satu masukan. Konfigurasi dasar tanpa eksekusi alat atau state tidak melanjutkan pekerjaan bertahap dengan sendirinya.
 
 *   **Melupakan Konteks dan Kurangnya Penalaran Jangka Panjang**: Karena prosesnya selesai dalam satu siklus input/output, sulit untuk mempertahankan penalaran yang konsisten berdasarkan langkah-langkah sebelumnya dalam tugas multi-tahap yang kompleks.
-*   **Halusinasi yang Tidak Terkendali**: Karena tidak ada mekanisme untuk memverifikasi dengan data fakta eksternal, terdapat risiko model menghasilkan informasi yang salah dengan tingkat keyakinan tinggi.
+* **Pemeriksaan fakta terbatas**: Tanpa pencocokan dengan informasi eksternal, model dapat menyampaikan isi yang salah dengan yakin. Pencarian, alat, validator, dan tinjauan manusia dapat mengurangi risiko, tetapi tidak menghapus semua kesalahan.
 *   **Kurangnya Kemampuan Bertindak**: Model tidak memiliki sarana untuk secara aktif berinteraksi dengan dunia digital (API, sistem file, basis data).
 
 Untuk mengatasi masalah ini, konsep "agen" muncul. Agen memperlakukan LLM bukan sekadar "generator teks", melainkan sebagai "otak sistem" (mesin penalaran).
@@ -61,7 +61,7 @@ graph TD
 ### Keuntungan dan Keterbatasan ReAct
 
 **Keuntungan:**
-*   **Transparansi Penalaran**: Proses pemikiran di balik "mengapa agen mengambil tindakan tersebut" divisualisasikan, sehingga mempermudah proses debugging.
+*   **Memeriksa jejak eksekusi**: Mencatat Thought, Action, dan Observation dapat membantu meninjau jalannya eksekusi. Namun, hal itu tidak menjamin Thought menjelaskan penalaran internal secara setia atau membuat perilaku sepenuhnya transparan.
 *   **Kemampuan Adaptasi terhadap Lingkungan**: Karena langkah pemikiran berikutnya didasarkan pada hasil tindakan (Observation), agen dapat beradaptasi secara fleksibel terhadap kesalahan tak terduga atau perubahan lingkungan yang dinamis.
 
 **Keterbatasan:**
@@ -72,7 +72,7 @@ Untuk mengatasi "siklus miopik" ini, pendekatan "Plan-and-Solve" diperkenalkan, 
 
 ## 3. Memiliki Perspektif Makro: Pendekatan Plan-and-Solve
 
-Jika ReAct adalah pendekatan "berpikir sambil berjalan", Plan-and-Solve (atau Plan-and-Execute) adalah pendekatan "menggambar peta sebelum mulai berjalan". Untuk tugas-tugas kompleks, perencanaan yang matang sebelumnya sangatlah penting alih-alih bertindak tanpa arah.
+ReAct memilih langkah berikutnya dari hasil tindakan, sedangkan Plan-and-Solve merencanakan subtugas terlebih dahulu. Perencanaan dapat membantu tugas bertahap yang saling bergantung, tetapi menambah biaya dan mungkin perlu diperbarui saat keadaan berubah.
 
 ### Proses Plan-and-Solve
 
@@ -106,20 +106,20 @@ Oleh karena itu, dalam arsitektur Plan-and-Solve tingkat lanjut, **mekanisme unt
 
 ## 4. Mengubah Masa Lalu Menjadi Kekuatan: Integrasi Memori Jangka Pendek dan Jangka Panjang
 
-"Memori" (Memory) sangat krusial bagi agen otonom. Sama seperti manusia yang membuat keputusan saat ini berdasarkan pengalaman masa lalu, agen dapat secara dramatis meningkatkan kinerjanya dengan memanfaatkan riwayat interaksi masa lalu atau pengetahuan eksternal.
+Memori agen dirancang untuk menyimpan informasi percakapan atau tugas agar dapat digunakan kembali. Informasi yang relevan dapat membantu, tetapi data usang atau hasil retrieval yang keliru dapat merusak keputusan; tentukan apa yang disimpan, diperbarui, dihapus, dan dikaitkan dengan sumber.
 
-Sistem memori agen umumnya dirancang dalam struktur dua lapis: "memori jangka pendek" dan "memori jangka panjang".
+Memisahkan state dalam percakapan dari informasi yang disimpan lintas percakapan adalah salah satu model. Jenis dan cara penyimpanannya bergantung pada aplikasi.
 
 ### Memori Jangka Pendek (Short-term Memory)
 
 Memori jangka pendek adalah informasi yang disimpan **di dalam context window LLM**. Ini mencakup riwayat percakapan saat ini, riwayat siklus ReAct terbaru, dan konteks tugas yang sedang berjalan.
 
-*   **Tantangan**: Context window memiliki batas atas (misalnya, 128K atau 1M token), dan akan cepat penuh dalam tugas yang panjang dan kompleks.
+*   **Tantangan**: Batas context window berbeda menurut model. Riwayat panjang dan banyak hasil alat dapat memengaruhi batas input dan biaya.
 *   **Solusi**: Strategi manajemen konteks diperlukan, seperti menyimpan ringkasan informasi lama (Summary Buffer Memory) atau menghapus riwayat yang kurang penting.
 
 ### Memori Jangka Panjang (Long-term Memory) dan Basis Data Vektor
 
-Memori jangka panjang adalah mekanisme untuk melanggengkan sejumlah besar pengalaman dan pengetahuan masa lalu melebihi batasan context window. Di sini, **Basis Data Vektor (Vector Database)** memainkan peran utama.
+Memori jangka panjang menyimpan informasi lintas percakapan. Pencarian vektor adalah salah satu cara mengambil informasi yang mirip secara semantik; penyimpanan terstruktur, pencarian teks lengkap, dan key-value juga merupakan pilihan dan dapat digabungkan.
 
 1.  **Menyimpan Memori**: Ketika agen menyelesaikan tugas, wawasan yang diperoleh, cuplikan kode yang berhasil, atau preferensi pengguna diekstraksi sebagai teks, diubah menjadi vektor berdimensi tinggi menggunakan Model Embedding, dan disimpan dalam Vector DB.
 2.  **Mencari Memori (RAG: Retrieval-Augmented Generation)**: Saat menangani tugas baru, agen melakukan vektorisasi pada situasi atau kueri saat ini dan melakukan pencarian kemiripan terhadap Vector DB.
@@ -160,11 +160,11 @@ Dua pendekatan umum meliputi:
 *   **Self-Refine**: LLM tunggal bertindak sebagai Actor dan Evaluator, melakukan "kritik diri" pada outputnya sendiri, dan mengulangi proses perbaikan.
 *   **Reflexion**: Sebuah arsitektur canggih di mana agen menerima umpan balik dari lingkungan (misalnya, skor permainan, pesan kesalahan API), menggunakan itu untuk merumuskan pelajaran tentang "mengapa sistem ini gagal" dalam bahasa alami (Memori Episodik), dan menerapkannya pada percobaan berikutnya.
 
-Penerapan Reflection diharapkan dapat secara signifikan mengurangi halusinasi dan meningkatkan tingkat keberhasilan dalam tugas pengkodean yang kompleks.
+Reflection menunjukkan peningkatan pada tugas dan benchmark tertentu, tetapi tidak menjamin pengurangan halusinasi atau keberhasilan yang lebih tinggi secara umum. Kritik juga bisa keliru; validasi hasil serta batasi percobaan ulang dan waktu proses.
 
 ## 6. Frontier Berikutnya: Komposisi dan Praktik Sistem Multi-Agen
 
-Pendekatan yang menyerahkan segalanya kepada satu agen tunggal (God Agent) akan mencapai batasnya seiring dengan meningkatnya kompleksitas tugas. "Sistem Multi-Agen", di mana beberapa agen yang berspesialisasi dalam domain tertentu bekerja sama, kini menjadi tren utama.
+Pada tugas kompleks, menempatkan semua tanggung jawab pada satu agen dapat menyulitkan. Pembagian peran ke beberapa agen adalah pilihan, tetapi menambah biaya koordinasi, komunikasi, dan verifikasi; hasilnya tidak selalu lebih baik daripada satu agen atau workflow biasa.
 
 ### Kolaborasi melalui Pembagian Peran
 
@@ -177,19 +177,19 @@ Dalam sistem multi-agen, peran dibagi-bagi seperti halnya dalam tim pengembangan
 
 Hal ini memungkinkan setiap agen untuk fokus pada bidang keahliannya sendiri (system prompt dan alatnya), yang pada akhirnya meningkatkan kualitas keseluruhan.
 
-### Framework Terkemuka: LangGraph dan AutoGen
+### Framework Terkemuka: LangGraph dan Microsoft Agent Framework
 
 Framework untuk membangun sistem multi-agen juga berkembang pesat.
 
 **1. LangGraph (Ekosistem LangChain)**
-LangGraph mengambil pendekatan dengan secara eksplisit mendefinisikan alur kerja agen sebagai **grafik (node dan edge)**. Ia mengoper state (status) antar node dan mampu membangun grafik siklik (loop). Hal ini memudahkan pengontrolan alur ReAct atau Reflection, sehingga ideal untuk membangun sistem level komersial yang tangguh.
+LangGraph adalah runtime orkestrasi yang mendefinisikan workflow melalui state bersama, node, dan edge, serta memadukan langkah deterministik dengan langkah berbasis model. Ini dapat dipilih saat kontrol eksplisit atas state dan alur eksekusi diperlukan; framework saja tidak menjamin kualitas produksi.
 
-**2. AutoGen (Microsoft)**
-AutoGen adalah framework multi-agen berbasis **percakapan (Conversation)**. Agen menyelesaikan tugas dengan saling bertukar pesan obrolan. Router yang dikonfigurasi (seperti GroupChatManager) mengontrol "agen mana yang harus berbicara selanjutnya", yang merupakan karakteristik pemicu lahirnya perilaku kooperatif yang kolaboratif.
+**2. Microsoft Agent Framework (penerus AutoGen)**
+Microsoft Agent Framework adalah SDK untuk agen dan workflow yang meneruskan pengalaman AutoGen dan Semantic Kernel. Proyek AutoGen telah diarsipkan dan tidak lagi dipelihara. Pengguna lama sebaiknya membaca panduan migrasi; proyek baru perlu memeriksa dokumentasi dan dukungan terkini.
 
 ### Topologi Arsitektur Multi-Agen
 
-Ada beberapa pola (topologi) tipikal untuk kolaborasi multi-agen.
+Pilih topologi berdasarkan dependensi tugas, dampak kegagalan, komunikasi, biaya, dan titik tinjauan manusia, lalu bandingkan dengan agen tunggal atau workflow biasa memakai set evaluasi kecil.
 
 1.  **Sekuensial (Sequential)**: Tipe pipeline di mana tugas dialihkan secara berurutan, seperti A -> B -> C.
 2.  **Hierarkis (Hierarchical)**: Agen manajer mengawasi beberapa agen pekerja, mendistribusikan instruksi, dan mengumpulkan hasil.
@@ -199,7 +199,7 @@ Kunci desain arsitektur ini adalah memilih topologi yang optimal berdasarkan sif
 
 ## 7. Penutup: Prospek Masa Depan Agen AI Otonom
 
-Dimulai dengan era prompt engineering, akuisisi penalaran dan tindakan melalui ReAct, perencanaan melalui Plan-and-Solve, akumulasi pengalaman melalui Memory, evolusi mandiri melalui Reflection, dan pengorganisasian melalui multi-agen. Arsitektur agen AI telah mengalami evolusi yang mencengangkan hanya dalam beberapa tahun.
+Desain agen mencakup pola untuk alat, perencanaan, state, evaluasi, dan kolaborasi. Ini bukan tahap perkembangan yang pasti atau solusi universal; pilih dan evaluasi sesuai tugas.
 
 Ke depannya, area-area berikut ini diharapkan akan berkembang lebih jauh.
 
@@ -208,3 +208,13 @@ Ke depannya, area-area berikut ini diharapkan akan berkembang lebih jauh.
 *   **Kolaborasi dengan Manusia (Human-in-the-Loop)**: Penyempurnaan sistem hybrid di mana agen tidak sepenuhnya otonom, melainkan meminta bantuan manusia secara mulus dalam pengambilan keputusan penting atau situasi yang tidak pasti.
 
 Merancang arsitektur agen AI lebih dari sekadar pemrograman belaka; ini adalah tantangan yang sangat intelektual dan menarik tentang "bagaimana mengimplementasikan model kognitif sebagai sebuah sistem". Kami berharap pola dan prinsip yang dibahas dalam artikel ini dapat membantu Anda dalam membangun sistem generasi berikutnya.
+
+## 8. Referensi
+
+* [ReAct: Synergizing Reasoning and Acting in Language Models](https://arxiv.org/abs/2210.03629)
+* [Plan-and-Solve Prompting](https://arxiv.org/abs/2305.04091)
+* [Self-Refine: Iterative Refinement with Self-Feedback](https://arxiv.org/abs/2303.17651)
+* [Reflexion: Language Agents with Verbal Reinforcement Learning](https://arxiv.org/abs/2303.11366)
+* [LangGraph overview](https://docs.langchain.com/oss/python/langgraph/overview)
+* [Microsoft Agent Framework overview](https://learn.microsoft.com/en-us/agent-framework/overview/agent-framework-overview)
+* [AutoGen archive and Microsoft Agent Framework migration guide](https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-autogen)
