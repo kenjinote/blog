@@ -21,13 +21,13 @@ La mecánica cuántica es una de las teorías más rigurosamente comprobadas de 
 
 ## 2. La Verdadera Naturaleza de la Materia: La Dualidad Onda-Partícula
 
-Uno de los conceptos más revolucionarios de la física es la **Dualidad Onda-Partícula (Wave-particle duality)**. La física clásica trazaba una frontera rígida: la materia estaba formada por "partículas" con masa localizada, mientras que la luz y el sonido eran "ondas continuas" que se propagaban por el espacio. La mecánica cuántica abolió esta distinción, revelando que cualquier entidad del cosmos manifiesta propiedades ondulatorias o corpusculares en función del modo en que se observe.
+Uno de los conceptos más revolucionarios de la física es la **Dualidad Onda-Partícula (Wave-particle duality)**. Los objetos cuánticos no son simplemente partículas y ondas clásicas a la vez. Según el montaje experimental, los detectores registran sucesos localizados, mientras que la distribución de muchos sucesos puede mostrar interferencia ondulatoria. «Dualidad» resume estos distintos comportamientos cuánticos.
 
 En 1905, Albert Einstein introdujo la **Hipótesis del Cuanto de Luz**, demostrando que la luz se propaga en paquetes discretos de energía llamados **fotones** ($E = h\nu$), lo que explicó magistralmente el efecto fotoeléctrico. En 1924, Louis de Broglie generalizó esta simetría: si las ondas electromagnéticas actúan como partículas, los corpúsculos materiales (como los electrones) deben poseer una longitud de onda asociada:
 
 $$ \lambda = \frac{h}{p} $$
 
-Donde $p = mv$ es el momento lineal. Los posteriores experimentos de difracción de electrones de Davisson y Germer confirmaron que los haces de electrones se difractan e interfieren como los rayos X, consolidando la realidad de las ondas de materia.
+Aquí $p$ es el momento; para una partícula no relativista, $p = mv$. Los experimentos de difracción de electrones de Davisson y Germer confirmaron la predicción de las ondas de materia.
 
 ## 3. El Corazón del Misterio Cuántico: El Experimento de la Doble Rendija
 
@@ -47,33 +47,33 @@ Si fuesen ondas continuas como las del agua, al cruzar las rendijas emergerían 
 ### El Desconcertante Resultado Real
 Cuando los físicos redujeron la cadencia del cañón para disparar los electrones **uno a uno**, asegurando que solo hubiese una única partícula en el aparato en cada instante, cada electrón impactó en la pantalla como un punto discreto e indivisible (comportamiento corpuscular).
 
-Sin embargo, a medida que miles de electrones aislados fueron acumulándose, la distribución espacial de todos los impactos reveló un impecable **patrón de interferencia**. Aunque viajaron en estricta soledad, cada electrón se comportó como una onda de probabilidad que **atravesó ambas rendijas al mismo tiempo**, interfirió consigo mismo y se materializó en la pantalla conforme a esa distribución ondulatoria.
+La distribución coincide con la predicción cuántica según la cual se superponen las amplitudes asociadas a los dos caminos. Este resultado, por sí solo, no demuestra que cada electrón siguiera una trayectoria clásica a través de ambas rendijas.
 
-### El Acto de Medición Altera la Realidad
+### Información de camino e interferencia
 Intrigados por esta autointerferencia, los científicos instalaron un detector microscópico junto a las rendijas para observar por cuál de ellas pasaba realmente cada electrón.
 
-En cuanto el detector se activó e identificó la trayectoria, el **patrón de interferencia desapareció al instante**, transformándose en dos simples franjas clásicas. El mero hecho de «observar o medir» eliminó la coherencia cuántica y forzó al electrón a actuar como una partícula clásica. Este fenómeno se conoce como el **Problema de la Medida (Measurement Problem)**.
+La interacción física entre el electrón y el detector registra información sobre el camino y reduce o suprime la interferencia entre ellos. No hace falta un observador consciente. La cuestión más amplia de cómo surgen los resultados de una medición y cómo deben entenderse se conoce como el **Problema de la Medida (Measurement Problem)**.
 
 ## 4. Superposición de Estados e Interpretación Probabilística
 
-La capacidad de una partícula cuántica de transitar por múltiples caminos simultáneos se denomina **Superposición Cuántica (Superposition)**.
+Cuando una medición no distingue entre alternativas como los dos caminos, sus amplitudes cuánticas pueden superponerse. Este es un ejemplo de **Superposición Cuántica (Superposition)**.
 
-En la física cuántica, una partícula no posee una posición espacial definida antes de interactuar; existe como una superposición lineal de estados posibles descrita mediante la **Función de Onda ($\Psi$)**. En 1926, Max Born formuló la **Interpretación Probabilística (Escuela de Copenhague)**: el cuadrado del módulo de la función de onda representa la **densidad de probabilidad** de hallar a la partícula en un punto dado al realizar una medición:
+El estado cuántico se describe mediante una **función de onda ($\Psi$)** compleja. Según la regla propuesta por Max Born en 1926, el cuadrado del módulo de la función de onda da la **densidad de probabilidad** para las mediciones de posición. Esta regla se llama regla de Born y no es lo mismo que la interpretación de Copenhague:
 
 $$ P(\mathbf{r}) = |\Psi(\mathbf{r}, t)|^2 $$
 
-Antes de la medición, el electrón existe en una superposición coherente:
+En un experimento idealizado de dos caminos, el estado previo a medir qué camino se tomó puede representarse como una superposición:
 
 $$ |\psi\rangle = \frac{1}{\sqrt{2}} |\text{Rendija A}\rangle + \frac{1}{\sqrt{2}} |\text{Rendija B}\rangle $$
 
-En el instante exacto en que se realiza la medición, se produce el **Colapso de la Función de Onda (Wave function collapse)**, y el abanico continuo de probabilidades se reduce instantáneamente a un único valor propio real. Einstein rechazó esta naturaleza intrínsecamente probabilística con su célebre frase: *«Dios no juega a los dados con el universo»*. Sin embargo, un siglo de experimentos ha ratificado que la probabilidad cuántica es la ley suprema del microcosmos.
+En los tratamientos de libro de texto, la medición suele representarse actualizando el estado de acuerdo con el resultado registrado; a esto se le llama a veces **colapso de la función de onda**. Sigue en debate si esa actualización es un proceso físico o parte de una interpretación. La regla de Born da las probabilidades de los resultados, pero no resuelve por sí sola el problema de la medida. Einstein objetó la descripción probabilística: *«Dios no juega a los dados con el universo»*.
 
 ```mermaid
 graph TD
     A["Estado Cuántico (Función de Onda Psi)"] --> B["Superposición Lineal de Estados"]
     B --> C{"Acto de Medición / Observación"}
-    C -->|Colapso de la Función de Onda| D["Estado Propio Definido A (Probabilidad P_A)"]
-    C -->|Colapso de la Función de Onda| E["Estado Propio Definido B (Probabilidad P_B)"]
+    C -->|resultado registrado| D["Resultado A (probabilidad de Born P_A)"]
+    C -->|resultado registrado| E["Resultado B (probabilidad de Born P_B)"]
 ```
 
 ## 5. La Ecuación de Schrödinger: El Pilar Dinámico del Mundo Cuántico
@@ -104,20 +104,20 @@ Para poner en evidencia lo que consideraba una laguna conceptual, concibió en 1
 5. Si no se desintegra, el mecanismo no se activa y el felino permanece con vida.
 
 ### ¿Cuál es el estado del gato antes de abrir la caja?
-La desintegración del núcleo es un fenómeno cuántico. Según la ortodoxia de Copenhague, mientras la caja permanezca cerrada y no sea observada, el átomo se encuentra en una superposición de «desintegrado» y «no desintegrado».
+En una descripción cuántica del dispositivo completo, los estados de desintegración y no desintegración pueden estar correlacionados con los del detector y el gato.
 
-Dado que la vida del gato está mecánicamente entrelazada con el estado del átomo, la deducción lógica resulta sobrecogedora: antes de abrir la caja, **el gato se encuentra en una superposición simultánea de estar vivo y muerto a la vez**:
+El experimento pone de relieve la tensión que surge al extender una descripción cuántica a sistemas macroscópicos: los estados del gato, el átomo y el aparato quedan correlacionados. No afirma que el resultado solo se produzca al abrir la caja:
 
 $$ |\Psi_{\text{sistema}}\rangle = \frac{1}{\sqrt{2}} |\text{Gato Vivo}\rangle + \frac{1}{\sqrt{2}} |\text{Gato Muerto}\rangle $$
 
-Solo en el instante en que un observador exterior abre la compuerta y mira en su interior, la función de onda colapsa en una de las dos realidades macroscópicas clásicas.
+La formulación tampoco implica que se necesite la conciencia humana para que ocurra un resultado.
 
 ### Significado, Decoherencia y Mundos Paralelos
 Schrödinger diseñó esta paradoja para ilustrar lo absurdo de extrapolar las reglas microscópicas a entidades macroscópicas sin una frontera clara.
 
-La física moderna resuelve este dilema mediante la **Decoherencia Cuántica (Quantum Decoherence)**: los sistemas macroscópicos como un gato o un contador Geiger están formados por billones de partículas en colisión constante con el entorno térmico. En apenas $10^{-20}$ segundos, las fases cuánticas de la superposición se disipan en el entorno circundante, haciendo que el sistema aparente un comportamiento determinista clásico mucho antes de que un ser humano mire dentro.
+La **decoherencia cuántica** describe cómo las interacciones con el entorno suprimen la interferencia observable entre alternativas macroscópicamente distintas. Ayuda a explicar por qué estos sistemas parecen clásicos, pero sigue en debate si basta por sí sola para explicar por qué se observa un único resultado. La escala temporal depende del sistema y su entorno; no existe un valor universal.
 
-Otra explicación influyente es la **Interpretación de los Muchos Mundos (Many-worlds interpretation)** formulada por Hugh Everett en 1957: la función de onda nunca colapsa; al abrir la caja, el universo entero se bifurca en dos realidades paralelas, una en la que el gato sobrevive y otra en la que perece.
+La **Interpretación de los Muchos Mundos**, propuesta por Hugh Everett III en 1957, no considera fundamental el colapso de la función de onda. Tras una medición, el estado total continúa una evolución unitaria en ramas correlacionadas con resultados distintos. Es una interpretación de la mecánica cuántica, no una explicación única establecida experimentalmente.
 
 ## 7. Entrelazamiento Cuántico: La "Acción Fantasmagórica a Distancia"
 
@@ -125,20 +125,20 @@ Otro fenómeno extraordinario de la física cuántica es el **Entrelazamiento Cu
 
 $$ |\Phi^+\rangle = \frac{1}{\sqrt{2}} \left( |\uparrow\uparrow\rangle + |\downarrow\downarrow\rangle \right) $$
 
-Aunque estas partículas sean trasladadas a extremos opuestos del universo observable, medir el espín de una de ellas fija de forma instantánea (**sin retraso temporal**) el estado cuántico de la otra.
+Las mediciones de partículas entrelazadas muestran correlaciones cuánticas incluso a grandes distancias. Los resultados individuales no se pueden controlar; por tanto, estas correlaciones no permiten enviar información más rápido que la luz.
 
-Einstein desconfió profundamente de esta aparente transmisión superlumínica de información y la tildó con desdén de *"acción fantasmagórica a distancia"*, argumentando que la mecánica cuántica era incompleta y requería variables ocultas locales. Sin embargo, en 1964 John Bell formuló su teorema, y experimentos pioneros (galardonados con el Premio Nobel de Física en 2022) demostraron que no existen tales variables ocultas: la naturaleza es intrínsecamente **no local**.
+Einstein llamó a estas correlaciones *«acción fantasmagórica a distancia»* y sostuvo que la mecánica cuántica podía ser incompleta. Bell mostró que las teorías que satisfacen ciertas hipótesis de localidad deben cumplir desigualdades que la mecánica cuántica puede violar. Los experimentos de desigualdades de Bell, incluidos los reconocidos con el Nobel de Física de 2022, descartan explicaciones locales de variables ocultas bajo los supuestos experimentales. No permiten la comunicación superlumínica.
 
 ## 8. La Segunda Revolución Cuántica y Tecnologías del Futuro
 
 Las propiedades contraintuitivas de la mecánica cuántica impulsan hoy la denominada **Segunda Revolución Cuántica**:
 
-- **Computación Cuántica (Quantum Computing)**: Los bits cuánticos (**qubits**) aprovechan la superposición y el entrelazamiento para procesar simultáneamente espacios de estados exponenciales, logrando ventajas masivas en algoritmos criptográficos (Shor), diseño molecular de fármacos y optimización logística.
-- **Distribución de Claves Cuánticas (QKD)**: La criptografía cuántica utiliza el teorema de no clonación para garantizar una seguridad inviolable: cualquier intento de interceptar la clave altera irreversiblemente el estado cuántico, alertando a los comunicantes.
-- **Sensores Cuánticos**: Centros de vacante de nitrógeno (NV) en diamante y trampas de iones miden campos gravitatorios y magnéticos con precisión atómica, habilitando la navegación de submarinos sin GPS y el mapeo cerebral no invasivo.
+- **Computación cuántica**: Los algoritmos cuánticos aprovechan la interferencia y el entrelazamiento para obtener ventajas en tareas concretas. El algoritmo de Shor ofrece un método de tiempo polinómico para factorizar enteros, pero los computadores cuánticos no prueban simplemente todas las posibilidades en paralelo ni aceleran cualquier problema. Construir máquinas tolerantes a fallos a gran escala sigue siendo un reto técnico.
+- **Distribución de claves cuánticas (QKD)**: Protocolos como BB84 usan estados cuánticos para establecer claves compartidas. La escucha clandestina puede introducir errores detectables estadísticamente. La seguridad depende de las hipótesis y la implementación del protocolo y de autenticar el canal clásico; QKD no vuelve invulnerable toda una red.
+- **Sensores cuánticos**: Sistemas cuánticos, incluidos los centros nitrógeno-vacante del diamante, se utilizan o estudian para medir con gran sensibilidad campos magnéticos, gravedad y tiempo. La navegación independiente del GPS y la imagen cerebral no invasiva siguen siendo campos de investigación y desarrollo.
 
 ## 9. Conclusión: Invitación al Abismo Cuántico
 
-La mecánica cuántica desafía las convicciones más arraigadas del sentido común humano. En palabras del célebre [Richard Feynman](/p/biography-richard-feynman/): *«Creo que puedo decir con seguridad que nadie entiende la mecánica cuántica»*. 
+La mecánica cuántica desafía la intuición clásica. Predice resultados de medición localizados junto con distribuciones de probabilidad que interfieren, plantea preguntas sobre cómo entender las mediciones y describe correlaciones entre partículas entrelazadas distantes sin permitir comunicaciones más rápidas que la luz. Como dijo [Richard Feynman](/p/biography-richard-feynman/): *«Creo que puedo decir con seguridad que nadie entiende la mecánica cuántica»*.
 
 Sin embargo, al formular sus leyes matemáticas y contrastarlas experimentalmente, la humanidad ha descubierto las reglas más profundas que gobiernan el tejido del cosmos. En el enigma de la doble rendija y en la incertidumbre del gato de Schrödinger se revelan los secretos más asombrosos de nuestra existencia.

@@ -1,0 +1,466 @@
+{
+  "version": 1,
+  "article": "Physics: Foundations of Quantum Mechanics",
+  "reviewedAt": "2026-12-26",
+  "source": "post/physics-quantum-mechanics/index.md",
+  "sourceHash": "07706bd3401316155192f685772cbc3209161e315216df0e53be05d983af0e6e",
+  "scope": "Compared the complete Japanese article with all twelve available translations. Checked all nine sections, terminology, six display equations, the four-edge Mermaid diagram, and both internal Feynman links. Corrected overstatements that treated quantum objects as classical waves and particles simultaneously, claimed an electron follows both classical slit paths, attributed measurement to consciousness, conflated the Born rule with Copenhagen, treated collapse as an uncontested physical mechanism, generalized decoherence times or claimed it solves the single-outcome problem, inferred faster-than-light communication or unrestricted hidden-variable conclusions from Bell tests, or promised general quantum-computing/QKD/sensor capabilities. Added the missing shared equations to the Japanese source and corrected remaining contradictory passages in several translations.",
+  "findings": [
+    "Aligned the Japanese source with translations by restoring the de Broglie relation, Born rule, idealized two-path state, cat-state expression, and Bell state.",
+    "Revised translations where earlier wording still claimed immediate disappearance of interference, consciousness-dependent results, or an unqualified alive-and-dead cat state before a person opened the box.",
+    "Distinguished the Born rule from the Copenhagen interpretation and textbook state updates from settled physical claims.",
+    "Qualified decoherence, Bell-inequality, quantum-computing, QKD, and quantum-sensor explanations across the editions."
+  ],
+  "references": [
+    {
+      "title": "Nobel Foundation 2022 physics guide",
+      "url": "https://www.nobelprize.org/uploads/2022/10/popular-physicsprize2022-3.pdf"
+    },
+    {
+      "title": "Stanford Encyclopedia of Philosophy: The Role of Decoherence in Quantum Mechanics",
+      "url": "https://plato.stanford.edu/entries/qm-decoherence/"
+    },
+    {
+      "title": "IBM Quantum: Searching for quantum advantage",
+      "url": "https://www.ibm.com/quantum/blog/optimization-white-paper"
+    },
+    {
+      "title": "UK government QKD research report",
+      "url": "https://www.gov.uk/government/publications/quantum-key-distribution-research-report/quantum-key-distribution-research-report"
+    }
+  ],
+  "reviews": {
+    "post/physics-quantum-mechanics/index.en.md": {
+      "source": "post/physics-quantum-mechanics/index.md",
+      "sourceHash": "07706bd3401316155192f685772cbc3209161e315216df0e53be05d983af0e6e",
+      "translationHash": "47e6e149725140a22cfa1b728e9d9c8d1997186200b290f8829b07f0b28d2e1e",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete en edition with the Japanese source across all nine numbered sections, six display equations, the Mermaid diagram, and both internal links. Corrected overstatements about duality, path measurement, Born rule and collapse, the cat thought experiment, decoherence, Bell tests, and quantum applications where found.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete edition section by section with the Japanese source, including the introduction, double-slit setup and result, measurement, Schrödinger equation, cat thought experiment, entanglement, applications, and conclusion."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the localized terms for wave-particle duality, probability amplitudes, Born rule, measurement problem, decoherence, many-worlds interpretation, entanglement, Bell inequalities, quantum computing, QKD, and sensors against the Japanese source."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all six display equations: de Broglie wavelength, Born probability density, idealized two-path state, Schrödinger equation, schematic cat state, and Bell state. Checked the nonrelativistic qualification for p = mv and corresponding symbols."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the Mermaid measurement diagram structure and outcome paths with the Japanese source. No executable code examples occur in this article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked both internal Richard Feynman links against the Japanese source; both point to /p/biography-richard-feynman/, whose article bundle exists."
+        }
+      },
+      "limitations": [
+        "Review performed by Codex (AI); no human editor or native-language reviewer has confirmed idiom or specialist terminology.",
+        "This record applies only to the exact Japanese source and translation hashes listed here.",
+        "This pass checked translation fidelity and high-impact scientific wording; it is not a substitute for specialist peer review of every underlying physics claim."
+      ]
+    },
+    "post/physics-quantum-mechanics/index.zh-cn.md": {
+      "source": "post/physics-quantum-mechanics/index.md",
+      "sourceHash": "07706bd3401316155192f685772cbc3209161e315216df0e53be05d983af0e6e",
+      "translationHash": "53ad933dbc3057d6e398ff4dd39ff03b83be93d367b1ab72891dd7d503600506",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete zh-cn edition with the Japanese source across all nine numbered sections, six display equations, the Mermaid diagram, and both internal links. Corrected overstatements about duality, path measurement, Born rule and collapse, the cat thought experiment, decoherence, Bell tests, and quantum applications where found.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete edition section by section with the Japanese source, including the introduction, double-slit setup and result, measurement, Schrödinger equation, cat thought experiment, entanglement, applications, and conclusion."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the localized terms for wave-particle duality, probability amplitudes, Born rule, measurement problem, decoherence, many-worlds interpretation, entanglement, Bell inequalities, quantum computing, QKD, and sensors against the Japanese source."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all six display equations: de Broglie wavelength, Born probability density, idealized two-path state, Schrödinger equation, schematic cat state, and Bell state. Checked the nonrelativistic qualification for p = mv and corresponding symbols."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the Mermaid measurement diagram structure and outcome paths with the Japanese source. No executable code examples occur in this article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked both internal Richard Feynman links against the Japanese source; both point to /p/biography-richard-feynman/, whose article bundle exists."
+        }
+      },
+      "limitations": [
+        "Review performed by Codex (AI); no human editor or native-language reviewer has confirmed idiom or specialist terminology.",
+        "This record applies only to the exact Japanese source and translation hashes listed here.",
+        "This pass checked translation fidelity and high-impact scientific wording; it is not a substitute for specialist peer review of every underlying physics claim."
+      ]
+    },
+    "post/physics-quantum-mechanics/index.es.md": {
+      "source": "post/physics-quantum-mechanics/index.md",
+      "sourceHash": "07706bd3401316155192f685772cbc3209161e315216df0e53be05d983af0e6e",
+      "translationHash": "b4e52d2c6d38edde464761fb698ddcb856e5f6d72f630d4521db64d682a12ed4",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete es edition with the Japanese source across all nine numbered sections, six display equations, the Mermaid diagram, and both internal links. Corrected overstatements about duality, path measurement, Born rule and collapse, the cat thought experiment, decoherence, Bell tests, and quantum applications where found.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete edition section by section with the Japanese source, including the introduction, double-slit setup and result, measurement, Schrödinger equation, cat thought experiment, entanglement, applications, and conclusion."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the localized terms for wave-particle duality, probability amplitudes, Born rule, measurement problem, decoherence, many-worlds interpretation, entanglement, Bell inequalities, quantum computing, QKD, and sensors against the Japanese source."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all six display equations: de Broglie wavelength, Born probability density, idealized two-path state, Schrödinger equation, schematic cat state, and Bell state. Checked the nonrelativistic qualification for p = mv and corresponding symbols."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the Mermaid measurement diagram structure and outcome paths with the Japanese source. No executable code examples occur in this article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked both internal Richard Feynman links against the Japanese source; both point to /p/biography-richard-feynman/, whose article bundle exists."
+        }
+      },
+      "limitations": [
+        "Review performed by Codex (AI); no human editor or native-language reviewer has confirmed idiom or specialist terminology.",
+        "This record applies only to the exact Japanese source and translation hashes listed here.",
+        "This pass checked translation fidelity and high-impact scientific wording; it is not a substitute for specialist peer review of every underlying physics claim."
+      ]
+    },
+    "post/physics-quantum-mechanics/index.ko.md": {
+      "source": "post/physics-quantum-mechanics/index.md",
+      "sourceHash": "07706bd3401316155192f685772cbc3209161e315216df0e53be05d983af0e6e",
+      "translationHash": "f933991b884bae5f7e43f4062d151bca436fcccd62da2dd0f80c5ca6c90cfed3",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete ko edition with the Japanese source across all nine numbered sections, six display equations, the Mermaid diagram, and both internal links. Corrected overstatements about duality, path measurement, Born rule and collapse, the cat thought experiment, decoherence, Bell tests, and quantum applications where found.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete edition section by section with the Japanese source, including the introduction, double-slit setup and result, measurement, Schrödinger equation, cat thought experiment, entanglement, applications, and conclusion."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the localized terms for wave-particle duality, probability amplitudes, Born rule, measurement problem, decoherence, many-worlds interpretation, entanglement, Bell inequalities, quantum computing, QKD, and sensors against the Japanese source."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all six display equations: de Broglie wavelength, Born probability density, idealized two-path state, Schrödinger equation, schematic cat state, and Bell state. Checked the nonrelativistic qualification for p = mv and corresponding symbols."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the Mermaid measurement diagram structure and outcome paths with the Japanese source. No executable code examples occur in this article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked both internal Richard Feynman links against the Japanese source; both point to /p/biography-richard-feynman/, whose article bundle exists."
+        }
+      },
+      "limitations": [
+        "Review performed by Codex (AI); no human editor or native-language reviewer has confirmed idiom or specialist terminology.",
+        "This record applies only to the exact Japanese source and translation hashes listed here.",
+        "This pass checked translation fidelity and high-impact scientific wording; it is not a substitute for specialist peer review of every underlying physics claim."
+      ]
+    },
+    "post/physics-quantum-mechanics/index.pt.md": {
+      "source": "post/physics-quantum-mechanics/index.md",
+      "sourceHash": "07706bd3401316155192f685772cbc3209161e315216df0e53be05d983af0e6e",
+      "translationHash": "cea0dff39a4f59eef28c2992cd05219ff435c0378cba259d747021a4d85cfa6f",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete pt edition with the Japanese source across all nine numbered sections, six display equations, the Mermaid diagram, and both internal links. Corrected overstatements about duality, path measurement, Born rule and collapse, the cat thought experiment, decoherence, Bell tests, and quantum applications where found.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete edition section by section with the Japanese source, including the introduction, double-slit setup and result, measurement, Schrödinger equation, cat thought experiment, entanglement, applications, and conclusion."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the localized terms for wave-particle duality, probability amplitudes, Born rule, measurement problem, decoherence, many-worlds interpretation, entanglement, Bell inequalities, quantum computing, QKD, and sensors against the Japanese source."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all six display equations: de Broglie wavelength, Born probability density, idealized two-path state, Schrödinger equation, schematic cat state, and Bell state. Checked the nonrelativistic qualification for p = mv and corresponding symbols."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the Mermaid measurement diagram structure and outcome paths with the Japanese source. No executable code examples occur in this article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked both internal Richard Feynman links against the Japanese source; both point to /p/biography-richard-feynman/, whose article bundle exists."
+        }
+      },
+      "limitations": [
+        "Review performed by Codex (AI); no human editor or native-language reviewer has confirmed idiom or specialist terminology.",
+        "This record applies only to the exact Japanese source and translation hashes listed here.",
+        "This pass checked translation fidelity and high-impact scientific wording; it is not a substitute for specialist peer review of every underlying physics claim."
+      ]
+    },
+    "post/physics-quantum-mechanics/index.zh-tw.md": {
+      "source": "post/physics-quantum-mechanics/index.md",
+      "sourceHash": "07706bd3401316155192f685772cbc3209161e315216df0e53be05d983af0e6e",
+      "translationHash": "e38a99177d6cc75d132a13cb9bad0bcb5ebdc3ee8e7ba87492c6831b107b9b71",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete zh-tw edition with the Japanese source across all nine numbered sections, six display equations, the Mermaid diagram, and both internal links. Corrected overstatements about duality, path measurement, Born rule and collapse, the cat thought experiment, decoherence, Bell tests, and quantum applications where found.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete edition section by section with the Japanese source, including the introduction, double-slit setup and result, measurement, Schrödinger equation, cat thought experiment, entanglement, applications, and conclusion."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the localized terms for wave-particle duality, probability amplitudes, Born rule, measurement problem, decoherence, many-worlds interpretation, entanglement, Bell inequalities, quantum computing, QKD, and sensors against the Japanese source."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all six display equations: de Broglie wavelength, Born probability density, idealized two-path state, Schrödinger equation, schematic cat state, and Bell state. Checked the nonrelativistic qualification for p = mv and corresponding symbols."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the Mermaid measurement diagram structure and outcome paths with the Japanese source. No executable code examples occur in this article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked both internal Richard Feynman links against the Japanese source; both point to /p/biography-richard-feynman/, whose article bundle exists."
+        }
+      },
+      "limitations": [
+        "Review performed by Codex (AI); no human editor or native-language reviewer has confirmed idiom or specialist terminology.",
+        "This record applies only to the exact Japanese source and translation hashes listed here.",
+        "This pass checked translation fidelity and high-impact scientific wording; it is not a substitute for specialist peer review of every underlying physics claim."
+      ]
+    },
+    "post/physics-quantum-mechanics/index.hi.md": {
+      "source": "post/physics-quantum-mechanics/index.md",
+      "sourceHash": "07706bd3401316155192f685772cbc3209161e315216df0e53be05d983af0e6e",
+      "translationHash": "a53f6e30aa84b3de123ef949e2914d1251b6de42c65f54d0e8dd825ab291f19b",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete hi edition with the Japanese source across all nine numbered sections, six display equations, the Mermaid diagram, and both internal links. Corrected overstatements about duality, path measurement, Born rule and collapse, the cat thought experiment, decoherence, Bell tests, and quantum applications where found.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete edition section by section with the Japanese source, including the introduction, double-slit setup and result, measurement, Schrödinger equation, cat thought experiment, entanglement, applications, and conclusion."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the localized terms for wave-particle duality, probability amplitudes, Born rule, measurement problem, decoherence, many-worlds interpretation, entanglement, Bell inequalities, quantum computing, QKD, and sensors against the Japanese source."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all six display equations: de Broglie wavelength, Born probability density, idealized two-path state, Schrödinger equation, schematic cat state, and Bell state. Checked the nonrelativistic qualification for p = mv and corresponding symbols."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the Mermaid measurement diagram structure and outcome paths with the Japanese source. No executable code examples occur in this article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked both internal Richard Feynman links against the Japanese source; both point to /p/biography-richard-feynman/, whose article bundle exists."
+        }
+      },
+      "limitations": [
+        "Review performed by Codex (AI); no human editor or native-language reviewer has confirmed idiom or specialist terminology.",
+        "This record applies only to the exact Japanese source and translation hashes listed here.",
+        "This pass checked translation fidelity and high-impact scientific wording; it is not a substitute for specialist peer review of every underlying physics claim."
+      ]
+    },
+    "post/physics-quantum-mechanics/index.fr.md": {
+      "source": "post/physics-quantum-mechanics/index.md",
+      "sourceHash": "07706bd3401316155192f685772cbc3209161e315216df0e53be05d983af0e6e",
+      "translationHash": "36e184db843b0c0b0c56bb28d65d300f74601d5cb9fc3b1359e4538b15e9e0c1",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete fr edition with the Japanese source across all nine numbered sections, six display equations, the Mermaid diagram, and both internal links. Corrected overstatements about duality, path measurement, Born rule and collapse, the cat thought experiment, decoherence, Bell tests, and quantum applications where found.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete edition section by section with the Japanese source, including the introduction, double-slit setup and result, measurement, Schrödinger equation, cat thought experiment, entanglement, applications, and conclusion."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the localized terms for wave-particle duality, probability amplitudes, Born rule, measurement problem, decoherence, many-worlds interpretation, entanglement, Bell inequalities, quantum computing, QKD, and sensors against the Japanese source."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all six display equations: de Broglie wavelength, Born probability density, idealized two-path state, Schrödinger equation, schematic cat state, and Bell state. Checked the nonrelativistic qualification for p = mv and corresponding symbols."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the Mermaid measurement diagram structure and outcome paths with the Japanese source. No executable code examples occur in this article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked both internal Richard Feynman links against the Japanese source; both point to /p/biography-richard-feynman/, whose article bundle exists."
+        }
+      },
+      "limitations": [
+        "Review performed by Codex (AI); no human editor or native-language reviewer has confirmed idiom or specialist terminology.",
+        "This record applies only to the exact Japanese source and translation hashes listed here.",
+        "This pass checked translation fidelity and high-impact scientific wording; it is not a substitute for specialist peer review of every underlying physics claim."
+      ]
+    },
+    "post/physics-quantum-mechanics/index.de.md": {
+      "source": "post/physics-quantum-mechanics/index.md",
+      "sourceHash": "07706bd3401316155192f685772cbc3209161e315216df0e53be05d983af0e6e",
+      "translationHash": "e303d79e4d884e0ac62dac7cca357680a70e7768b646028a35ce6f4e1a9b95c2",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete de edition with the Japanese source across all nine numbered sections, six display equations, the Mermaid diagram, and both internal links. Corrected overstatements about duality, path measurement, Born rule and collapse, the cat thought experiment, decoherence, Bell tests, and quantum applications where found.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete edition section by section with the Japanese source, including the introduction, double-slit setup and result, measurement, Schrödinger equation, cat thought experiment, entanglement, applications, and conclusion."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the localized terms for wave-particle duality, probability amplitudes, Born rule, measurement problem, decoherence, many-worlds interpretation, entanglement, Bell inequalities, quantum computing, QKD, and sensors against the Japanese source."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all six display equations: de Broglie wavelength, Born probability density, idealized two-path state, Schrödinger equation, schematic cat state, and Bell state. Checked the nonrelativistic qualification for p = mv and corresponding symbols."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the Mermaid measurement diagram structure and outcome paths with the Japanese source. No executable code examples occur in this article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked both internal Richard Feynman links against the Japanese source; both point to /p/biography-richard-feynman/, whose article bundle exists."
+        }
+      },
+      "limitations": [
+        "Review performed by Codex (AI); no human editor or native-language reviewer has confirmed idiom or specialist terminology.",
+        "This record applies only to the exact Japanese source and translation hashes listed here.",
+        "This pass checked translation fidelity and high-impact scientific wording; it is not a substitute for specialist peer review of every underlying physics claim."
+      ]
+    },
+    "post/physics-quantum-mechanics/index.ar.md": {
+      "source": "post/physics-quantum-mechanics/index.md",
+      "sourceHash": "07706bd3401316155192f685772cbc3209161e315216df0e53be05d983af0e6e",
+      "translationHash": "5abd1730ba4cf51fe231c79ca275cc04c6b2ff8970a9727298177f6e92ae2fc7",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete ar edition with the Japanese source across all nine numbered sections, six display equations, the Mermaid diagram, and both internal links. Corrected overstatements about duality, path measurement, Born rule and collapse, the cat thought experiment, decoherence, Bell tests, and quantum applications where found.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete edition section by section with the Japanese source, including the introduction, double-slit setup and result, measurement, Schrödinger equation, cat thought experiment, entanglement, applications, and conclusion."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the localized terms for wave-particle duality, probability amplitudes, Born rule, measurement problem, decoherence, many-worlds interpretation, entanglement, Bell inequalities, quantum computing, QKD, and sensors against the Japanese source."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all six display equations: de Broglie wavelength, Born probability density, idealized two-path state, Schrödinger equation, schematic cat state, and Bell state. Checked the nonrelativistic qualification for p = mv and corresponding symbols."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the Mermaid measurement diagram structure and outcome paths with the Japanese source. No executable code examples occur in this article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked both internal Richard Feynman links against the Japanese source; both point to /p/biography-richard-feynman/, whose article bundle exists."
+        }
+      },
+      "limitations": [
+        "Review performed by Codex (AI); no human editor or native-language reviewer has confirmed idiom or specialist terminology.",
+        "This record applies only to the exact Japanese source and translation hashes listed here.",
+        "This pass checked translation fidelity and high-impact scientific wording; it is not a substitute for specialist peer review of every underlying physics claim."
+      ]
+    },
+    "post/physics-quantum-mechanics/index.ru.md": {
+      "source": "post/physics-quantum-mechanics/index.md",
+      "sourceHash": "07706bd3401316155192f685772cbc3209161e315216df0e53be05d983af0e6e",
+      "translationHash": "6f5d3149f788c9713ea5ae7360cbb4356de84e565b2597fd44bc3c661ed49a67",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete ru edition with the Japanese source across all nine numbered sections, six display equations, the Mermaid diagram, and both internal links. Corrected overstatements about duality, path measurement, Born rule and collapse, the cat thought experiment, decoherence, Bell tests, and quantum applications where found.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete edition section by section with the Japanese source, including the introduction, double-slit setup and result, measurement, Schrödinger equation, cat thought experiment, entanglement, applications, and conclusion."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the localized terms for wave-particle duality, probability amplitudes, Born rule, measurement problem, decoherence, many-worlds interpretation, entanglement, Bell inequalities, quantum computing, QKD, and sensors against the Japanese source."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all six display equations: de Broglie wavelength, Born probability density, idealized two-path state, Schrödinger equation, schematic cat state, and Bell state. Checked the nonrelativistic qualification for p = mv and corresponding symbols."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the Mermaid measurement diagram structure and outcome paths with the Japanese source. No executable code examples occur in this article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked both internal Richard Feynman links against the Japanese source; both point to /p/biography-richard-feynman/, whose article bundle exists."
+        }
+      },
+      "limitations": [
+        "Review performed by Codex (AI); no human editor or native-language reviewer has confirmed idiom or specialist terminology.",
+        "This record applies only to the exact Japanese source and translation hashes listed here.",
+        "This pass checked translation fidelity and high-impact scientific wording; it is not a substitute for specialist peer review of every underlying physics claim."
+      ]
+    },
+    "post/physics-quantum-mechanics/index.id.md": {
+      "source": "post/physics-quantum-mechanics/index.md",
+      "sourceHash": "07706bd3401316155192f685772cbc3209161e315216df0e53be05d983af0e6e",
+      "translationHash": "d74175e48ce338069c869a236ca6e6702d1e665aa0ffbe9084ce22ad65dca116",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete id edition with the Japanese source across all nine numbered sections, six display equations, the Mermaid diagram, and both internal links. Corrected overstatements about duality, path measurement, Born rule and collapse, the cat thought experiment, decoherence, Bell tests, and quantum applications where found.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete edition section by section with the Japanese source, including the introduction, double-slit setup and result, measurement, Schrödinger equation, cat thought experiment, entanglement, applications, and conclusion."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the localized terms for wave-particle duality, probability amplitudes, Born rule, measurement problem, decoherence, many-worlds interpretation, entanglement, Bell inequalities, quantum computing, QKD, and sensors against the Japanese source."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all six display equations: de Broglie wavelength, Born probability density, idealized two-path state, Schrödinger equation, schematic cat state, and Bell state. Checked the nonrelativistic qualification for p = mv and corresponding symbols."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the Mermaid measurement diagram structure and outcome paths with the Japanese source. No executable code examples occur in this article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked both internal Richard Feynman links against the Japanese source; both point to /p/biography-richard-feynman/, whose article bundle exists."
+        }
+      },
+      "limitations": [
+        "Review performed by Codex (AI); no human editor or native-language reviewer has confirmed idiom or specialist terminology.",
+        "This record applies only to the exact Japanese source and translation hashes listed here.",
+        "This pass checked translation fidelity and high-impact scientific wording; it is not a substitute for specialist peer review of every underlying physics claim."
+      ]
+    }
+  }
+}

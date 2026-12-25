@@ -95457,6 +95457,126 @@
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/review.ar.json",
       "evidenceHash": "3c3bd3a6336cb92bb9e54d1893e679960297ecbb9fae23f7b288b89b83941c9a"
+    },
+    "post/physics-quantum-mechanics/index.en.md": {
+      "source": "post/physics-quantum-mechanics/index.md",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "07706bd3401316155192f685772cbc3209161e315216df0e53be05d983af0e6e",
+      "translationHash": "47e6e149725140a22cfa1b728e9d9c8d1997186200b290f8829b07f0b28d2e1e",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/physics-quantum-mechanics/ai-review.json",
+      "evidenceHash": "50b92c253fa8c4dd5bb052bd378e502c388b45a832e64c8aae6f7608f188f7ba"
+    },
+    "post/physics-quantum-mechanics/index.zh-cn.md": {
+      "source": "post/physics-quantum-mechanics/index.md",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "07706bd3401316155192f685772cbc3209161e315216df0e53be05d983af0e6e",
+      "translationHash": "53ad933dbc3057d6e398ff4dd39ff03b83be93d367b1ab72891dd7d503600506",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/physics-quantum-mechanics/ai-review.json",
+      "evidenceHash": "b14108c42ffac745715f86c760dffa036ff5ce3698da3bc664ffb24e9ddee975"
+    },
+    "post/physics-quantum-mechanics/index.es.md": {
+      "source": "post/physics-quantum-mechanics/index.md",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "07706bd3401316155192f685772cbc3209161e315216df0e53be05d983af0e6e",
+      "translationHash": "b4e52d2c6d38edde464761fb698ddcb856e5f6d72f630d4521db64d682a12ed4",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/physics-quantum-mechanics/ai-review.json",
+      "evidenceHash": "8938c231c3fcd9ad704a9d8ced09fb5265669b3bc712def601ccc5ee261307a2"
+    },
+    "post/physics-quantum-mechanics/index.ko.md": {
+      "source": "post/physics-quantum-mechanics/index.md",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "07706bd3401316155192f685772cbc3209161e315216df0e53be05d983af0e6e",
+      "translationHash": "f933991b884bae5f7e43f4062d151bca436fcccd62da2dd0f80c5ca6c90cfed3",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/physics-quantum-mechanics/ai-review.json",
+      "evidenceHash": "feac44d46f0ac10ae5ec04ee9415a97becf9bd68a3cc2e84dfd164a930016ad1"
+    },
+    "post/physics-quantum-mechanics/index.pt.md": {
+      "source": "post/physics-quantum-mechanics/index.md",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "07706bd3401316155192f685772cbc3209161e315216df0e53be05d983af0e6e",
+      "translationHash": "cea0dff39a4f59eef28c2992cd05219ff435c0378cba259d747021a4d85cfa6f",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/physics-quantum-mechanics/ai-review.json",
+      "evidenceHash": "fa5b956b42990a70cb94a599c4f07d68efdd8ce9eab45c809c285b781a298eed"
+    },
+    "post/physics-quantum-mechanics/index.zh-tw.md": {
+      "source": "post/physics-quantum-mechanics/index.md",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "07706bd3401316155192f685772cbc3209161e315216df0e53be05d983af0e6e",
+      "translationHash": "e38a99177d6cc75d132a13cb9bad0bcb5ebdc3ee8e7ba87492c6831b107b9b71",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/physics-quantum-mechanics/ai-review.json",
+      "evidenceHash": "aacb6d7091022d6b118fbe4027ad33a5ce650f309b310e7c50b4e9f0d73a4045"
+    },
+    "post/physics-quantum-mechanics/index.hi.md": {
+      "source": "post/physics-quantum-mechanics/index.md",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "07706bd3401316155192f685772cbc3209161e315216df0e53be05d983af0e6e",
+      "translationHash": "a53f6e30aa84b3de123ef949e2914d1251b6de42c65f54d0e8dd825ab291f19b",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/physics-quantum-mechanics/ai-review.json",
+      "evidenceHash": "3154cf1e5efb051132baabde639ecf94f1ffc0ca5956c5b25f3cac03e17acfd1"
+    },
+    "post/physics-quantum-mechanics/index.fr.md": {
+      "source": "post/physics-quantum-mechanics/index.md",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "07706bd3401316155192f685772cbc3209161e315216df0e53be05d983af0e6e",
+      "translationHash": "36e184db843b0c0b0c56bb28d65d300f74601d5cb9fc3b1359e4538b15e9e0c1",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/physics-quantum-mechanics/ai-review.json",
+      "evidenceHash": "d4d4d5938f95fcfd7be7f15f97cc67a59a9b9c532a3a9d59c8a91b3722355f69"
+    },
+    "post/physics-quantum-mechanics/index.de.md": {
+      "source": "post/physics-quantum-mechanics/index.md",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "07706bd3401316155192f685772cbc3209161e315216df0e53be05d983af0e6e",
+      "translationHash": "e303d79e4d884e0ac62dac7cca357680a70e7768b646028a35ce6f4e1a9b95c2",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/physics-quantum-mechanics/ai-review.json",
+      "evidenceHash": "3ac8f907082888d0f1ff75d9697355de762fd060b0e9f59d6c77a03e4c2b6d03"
+    },
+    "post/physics-quantum-mechanics/index.ar.md": {
+      "source": "post/physics-quantum-mechanics/index.md",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "07706bd3401316155192f685772cbc3209161e315216df0e53be05d983af0e6e",
+      "translationHash": "5abd1730ba4cf51fe231c79ca275cc04c6b2ff8970a9727298177f6e92ae2fc7",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/physics-quantum-mechanics/ai-review.json",
+      "evidenceHash": "c93998c8ce973345623475a09635f4c11d4e60150206f36f4cd0b3c0133eb895"
+    },
+    "post/physics-quantum-mechanics/index.ru.md": {
+      "source": "post/physics-quantum-mechanics/index.md",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "07706bd3401316155192f685772cbc3209161e315216df0e53be05d983af0e6e",
+      "translationHash": "6f5d3149f788c9713ea5ae7360cbb4356de84e565b2597fd44bc3c661ed49a67",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/physics-quantum-mechanics/ai-review.json",
+      "evidenceHash": "990663b58313e8fc507b1e0ac41ad248313c6c39c44bc114a06443cc2ef4af78"
+    },
+    "post/physics-quantum-mechanics/index.id.md": {
+      "source": "post/physics-quantum-mechanics/index.md",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "07706bd3401316155192f685772cbc3209161e315216df0e53be05d983af0e6e",
+      "translationHash": "d74175e48ce338069c869a236ca6e6702d1e665aa0ffbe9084ce22ad65dca116",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/physics-quantum-mechanics/ai-review.json",
+      "evidenceHash": "a8f76fac8a73dbfa3017c72e56d206908d73db128b1467ab0c82cc404891b39a"
     }
   },
   "updatedAt": "2026-12-26"

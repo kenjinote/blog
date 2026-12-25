@@ -21,13 +21,13 @@ La mécanique quantique s'affirme aujourd'hui comme la théorie scientifique la 
 
 ## 2. La Véritable Nature de la Matière : La Dualité Onde-Corpuscule
 
-L'un des concepts les plus novateurs de la physique contemporaine est la **Dualité Onde-Corpuscule (Wave-particle duality)**. La physique classique imposait une séparation hermétique : la matière était constituée de « corpuscules » matériels localisés, tandis que la lumière et le son étaient des « ondes » continues se propageant dans l'espace. La mécanique quantique a aboli cette dichotomie, démontrant que toute entité physique manifeste simultanément des propriétés d'onde et de particule selon le protocole de mesure employé.
+L'un des concepts les plus novateurs de la physique est la **Dualité Onde-Corpuscule (Wave-particle duality)**. Les objets quantiques ne sont pas simplement des particules et des ondes classiques à la fois. Selon le protocole expérimental, les détecteurs enregistrent des événements localisés, tandis que la distribution de nombreux événements peut présenter des interférences ondulatoires. La « dualité » résume ces comportements quantiques différents.
 
 En 1905, Albert Einstein introduisit **l'hypothèse des quanta de lumière**, avançant que la lumière transporte son énergie sous forme de paquets discrets baptisés **photons** ($E = h\nu$, où $h$ est la constante de Planck et $\nu$ la fréquence de l'onde), expliquant de manière éclatante l'effet photoélectrique. En 1924, le physicien français Louis de Broglie franchit une étape supplémentaire : si la lumière possède des propriétés corpusculaires, alors les particules de matière (comme les électrons) doivent réciproquement posséder une longueur d'onde associée :
 
 $$ \lambda = \frac{h}{p} $$
 
-Où $p = mv$ représente la quantité de mouvement. Les expériences de diffraction électronique menées ultérieurement par Davisson et Germer confirmèrent que les faisceaux d'électrons interfèrent exactement comme des rayons X, établissant définitivement la réalité des ondes de matière.
+Ici, $p$ désigne la quantité de mouvement ; pour une particule non relativiste, $p = mv$. Les expériences de diffraction électronique de Davisson et Germer ont confirmé la prédiction des ondes de matière.
 
 ## 3. Le Cœur du Mystère Quantique : L'Expérience des Fentes d'Young
 
@@ -48,19 +48,19 @@ Si des vagues d'eau traversaient ces fentes, deux fronts d'onde circulaires éme
 Lorsque les physiciens règlent le canon pour expédier les électrons **un par un**, s'assurant qu'une seule particule traverse l'appareil à la fois, chaque électron marque l'écran d'un impact ponctuel, net et indivisible (comportement d'un corpuscule).
 
 Pourtant, après l'accumulation de milliers d'impacts individuels, la répartition globale des points forme indiscutablement une **figure d'interférence** !
-Ce résultat prouve qu'un électron isolé voyage sous forme d'onde de probabilité, **traverse simultanément les deux fentes à la fois**, interfère avec lui-même et atterrit selon la distribution spatiale dictée par cette interférence.
+La distribution concorde avec la prédiction quantique selon laquelle les amplitudes associées aux deux chemins se superposent. À lui seul, ce résultat ne prouve pas que chaque électron ait suivi une trajectoire classique passant par les deux fentes.
 
-### L'Acte de Mesure Bouleverse la Réalité
+### Information sur le chemin et interférences
 Déconcertés, les chercheurs placèrent un détecteur à proximité immédiate des fentes pour observer quelle trajectoire l'électron emprunte effectivement.
 
-Dès l'instant où le dispositif enregistra par quelle fente chaque particule passait, la **figure d'interférence s'évanouit instantanément** pour laisser place à deux bandes classiques !
+L’interaction physique entre l’électron et le détecteur enregistre des informations sur le chemin et réduit ou supprime l’interférence entre les chemins. Aucune conscience humaine n’est nécessaire. La question plus générale de l’apparition et de l’interprétation des résultats de mesure est appelée **Problème de la Mesure (Measurement Problem)**.
 La particule quantique semble réagir au fait d'être observée. L'acte même de la mesure détruit la cohérence de l'onde de probabilité et force l'électron à se figer dans un état corpusculaire classique. Ce phénomène constitue le célèbre **Problème de la Mesure (Measurement Problem)**.
 
 ## 4. Superposition d'États et Interprétation Probabiliste
 
-La faculté d'une particule quantique d'emprunter plusieurs chemins à la fois se nomme la **Superposition Quantique (Superposition)**.
+Lorsque la mesure ne distingue pas des possibilités telles que les deux chemins, leurs amplitudes quantiques peuvent se superposer. C’est un exemple de **Superposition Quantique (Superposition)**.
 
-Dans le monde quantique, une particule non perturbée ne réside pas en un point défini de l'espace ; elle existe sous forme d'une superposition linéaire de tous les états possibles, modélisée mathématiquement par une **Fonction d'Onde ($\Psi$)**. En 1926, Max Born formula la règle de l'**Interprétation Probabiliste (École de Copenhague)** : le carré de la valeur absolue de l'amplitude de la fonction d'onde représente la **densité de probabilité** de trouver la particule en un point donné lors d'une mesure :
+L’état quantique est décrit par une **Fonction d’Onde ($\Psi$)** complexe. Selon la règle proposée par Max Born en 1926, le carré du module de la fonction d’onde donne la **densité de probabilité** des mesures de position. Cette règle de Born ne se confond pas avec l’interprétation de Copenhague :
 
 $$ P(\mathbf{r}) = |\Psi(\mathbf{r}, t)|^2 $$
 
@@ -68,14 +68,14 @@ Avant la mesure, l'électron est décrit par une superposition cohérente :
 
 $$ |\psi\rangle = \frac{1}{\sqrt{2}} |\text{Fente A}\rangle + \frac{1}{\sqrt{2}} |\text{Fente B}\rangle $$
 
-Lors de l'intervention de l'appareil de mesure, la fonction d'onde subit un **Effondrement de la Fonction d'Onde (Wave function collapse)**, et l'infinité des probabilités s'évanouit instantanément au profit d'un état propre unique. Rétif à cette vision fondamentalement probabiliste, Albert Einstein proclama : *« Dieu ne joue pas aux dés avec l'univers ! »*. Néanmoins, un siècle d'expérimentations irréfutables a confirmé la nature intrinsèquement probabiliste du monde quantique.
+Dans les présentations de manuel, une mesure est souvent représentée par une mise à jour de l’état correspondant au résultat enregistré, parfois appelée **effondrement de la fonction d’onde**. Le statut de cette mise à jour — processus physique ou élément d’une interprétation — fait débat. La règle de Born donne les probabilités des résultats, mais ne résout pas à elle seule le problème de la mesure. Einstein contestait cette description probabiliste : *« Dieu ne joue pas aux dés avec l’univers ! »*
 
 ```mermaid
 graph TD
     A["État Quantique (Fonction d'Onde Psi)"] --> B["Superposition Cohérente d'États"]
     B --> C{"Acte de Mesure / Observation"}
-    C -->|Effondrement Instantané| D["État Propre Défini A (Probabilité P_A)"]
-    C -->|Effondrement Instantané| E["État Propre Défini B (Probabilité P_B)"]
+    C -->|résultat enregistré| D["Résultat A (probabilité de Born P_A)"]
+    C -->|résultat enregistré| E["Résultat B (probabilité de Born P_B)"]
 ```
 
 ## 5. L'Équation de Schrödinger : Loi Suprême de la Dynamique Quantique
@@ -106,20 +106,20 @@ Pour souligner les apories de cette vision, il imagina en 1935 sa célèbre exp�
 5. S'il n'y a pas de désintégration, aucun poison n'est libéré et l'animal reste en vie.
 
 ### Quel est l'état du chat avant l'ouverture de la boîte ?
-La désintégration d'un noyau radioactif est un phénomène purement quantique. Selon l'interprétation de Copenhague, tant qu'aucun observateur n'a ouvert la boîte, l'atome est dans une superposition d'états : « désintégré » et « non désintégré ».
+Dans une description quantique de l’ensemble du dispositif, les états de désintégration et de non-désintégration peuvent être corrélés à ceux du détecteur et du chat.
 
-Comme la vie du chat est corrélée à l'état de l'atome, la logique impose une conclusion vertigineuse : avant l'ouverture du caisson, **le chat se trouve dans une superposition d'états à la fois vivant et mort** :
+L’expérience met en évidence la tension qui apparaît lorsqu’on étend une description quantique à un système macroscopique : les états du chat, de l’atome et de l’appareil sont corrélés. Elle ne prétend pas que le résultat ne se produit qu’à l’ouverture de la boîte :
 
 $$ |\Psi_{\text{système}}\rangle = \frac{1}{\sqrt{2}} |\text{Chat Vivant}\rangle + \frac{1}{\sqrt{2}} |\text{Chat Mort}\rangle $$
 
-Ce n'est qu'au moment précis où un observateur humain soulève le couvercle que la fonction d'onde s'effondre brutalement sur l'une des deux réalités macroscopiques !
+La formulation n’implique pas non plus que la conscience humaine soit nécessaire pour qu’un résultat survienne.
 
 ### Décohérence Quantique et Mondes Parallèles
 Schrödinger n'a pas proposé cette expérience pour soutenir l'existence réelle de chats zombies, mais pour mettre en lumière l'incongruité d'appliquer aveuglément les concepts microscopiques à l'échelle humaine.
 
-La physique moderne résout en grande partie cette énigme grâce à la théorie de la **Décohérence Quantique (Quantum Decoherence)** : un objet macroscopique tel qu'un chat ou un compteur Geiger compte plus de $10^{26}$ atomes constamment heurtés par les molécules d'air et les photons thermiques. En une infime fraction de seconde ($10^{-20}\text{ s}$), les phases quantiques de la superposition se dispersent de manière irréversible dans l'environnement, conférant au système une apparence classique bien avant que quiconque n'ouvre la boîte.
+La **décohérence quantique** décrit comment les interactions avec l’environnement suppriment les interférences observables entre des alternatives macroscopiquement différentes. Elle aide à expliquer l’apparence classique de ces systèmes, mais la question de savoir si elle suffit à expliquer pourquoi un résultat unique est observé reste débattue. L’échelle de temps dépend du système et de son environnement ; il n’existe pas de valeur universelle.
 
-Une autre interprétation renommée est la **Théorie des Mondes Multiples (Many-worlds interpretation)** d'Hugh Everett (1957) : la fonction d'onde ne s'effondre jamais ; lors de la mesure, l'univers tout entier se scinde en deux branches parallèles autonomes : l'une où le chat est vivant, l'autre où il est mort.
+L’**interprétation des mondes multiples**, proposée par Hugh Everett III en 1957, ne pose pas l’effondrement de la fonction d’onde comme loi fondamentale. Après une mesure, l’état total continue d’évoluer unitairement vers des branches corrélées à différents résultats. C’est une interprétation de la mécanique quantique, et non une explication unique établie par l’expérience.
 
 ## 7. L'Intrication Quantique : « L'Action Fantomatique à Distance »
 
@@ -127,20 +127,20 @@ Autre merveille du panthéon quantique, **l'Intrication Quantique (Quantum entan
 
 $$ |\Phi^+\rangle = \frac{1}{\sqrt{2}} \left( |\uparrow\uparrow\rangle + |\downarrow\downarrow\rangle \right) $$
 
-Même si ces particules sont séparées par des années-lumière, mesurer l'état de la première fixe instantanément (avec un décalage temporel nul) l'état quantique de la seconde.
+Les mesures de particules intriquées présentent des corrélations quantiques même à grande distance. Les résultats individuels ne sont pas contrôlables ; ces corrélations ne permettent donc pas de transmettre des informations plus vite que la lumière.
 
-Einstein rejeta vigoureusement cette conséquence, la qualifiant avec ironie d'*« action fantomatique à distance »* (spukhafte Fernwirkung), persuadé qu'il existait des variables cachées locales. Or, en 1964, John Stewart Bell formula ses fameuses inégalités. Les expériences pionnières d'Alain Aspect, John Clauser et Anton Zeilinger (prix Nobel de physique 2022) prouvèrent que ces inégalités sont violées : la nature est fondamentalement **non locale**.
+Einstein qualifia ces corrélations d’*« action fantomatique à distance »* et soutint que la mécanique quantique pouvait être incomplète. Bell montra que les théories satisfaisant certaines hypothèses de localité doivent respecter des inégalités que la mécanique quantique peut violer. Les expériences sur les inégalités de Bell, dont les travaux récompensés par le Nobel de physique 2022, excluent des explications par variables cachées locales dans le cadre des hypothèses expérimentales. Elles ne permettent pas la communication supraluminique.
 
 ## 8. La Seconde Révolution Quantique et ses Applications
 
 Ce qui ne semblait jadis être qu'une querelle philosophique donne aujourd'hui naissance à la **Seconde Révolution Quantique** :
 
-- **Informatique Quantique (Quantum Computing)** : En exploitant les bits quantiques (**qubits**), la superposition et l'intrication permettent d'explorer des espaces de calcul gigantesques en parallèle, offrant des accélérations foudroyantes pour la factorisation (algorithme de Shor), la simulation moléculaire et l'optimisation logistique.
-- **Cryptographie Quantique (QKD)** : Fondée sur le théorème de non-clonage quantique, toute tentative d'interception d'une clé secrète perturbe immédiatement les photons transmis, rendant la communication inviolable selon les lois mêmes de la physique.
-- **Capteurs Quantiques** : Utilisant des centres NV dans le diamant et des interféromètres atomiques pour mesurer les champs magnétiques et gravitationnels avec une précision extrême, ouvrant la voie à la navigation sous-marine sans GPS et à l'imagerie cérébrale de haute résolution.
+- **Informatique quantique** : Les algorithmes quantiques exploitent l’interférence et l’intrication pour obtenir des avantages sur certaines tâches. L’algorithme de Shor fournit une méthode de factorisation en temps polynomial, mais les ordinateurs quantiques n’essaient pas simplement toutes les possibilités en parallèle et n’accélèrent pas tous les problèmes. Les machines tolérantes aux fautes à grande échelle restent un défi technique.
+- **Distribution quantique de clés (QKD)** : Des protocoles comme BB84 utilisent des états quantiques pour établir des clés partagées. Une écoute clandestine peut introduire des erreurs détectables statistiquement. La sécurité dépend des hypothèses et de l’implémentation du protocole ainsi que de l’authentification du canal classique ; la QKD ne rend pas tout un réseau invulnérable.
+- **Capteurs quantiques** : Des systèmes quantiques, notamment les centres azote-lacune du diamant, sont utilisés ou étudiés pour mesurer avec une grande sensibilité les champs magnétiques, la gravité et le temps. La navigation indépendante du GPS et l’imagerie cérébrale non invasive restent des domaines de recherche et de développement.
 
 ## 9. Conclusion : Plongée dans le Mystère Fondamental
 
-La mécanique quantique bouleverse nos certitudes les plus intimes : des particules occupent plusieurs états à la fois, l'observation forge le réel physique, et des entités distantes demeurent unies par-delà le cosmos. 
+La mécanique quantique met à l’épreuve l’intuition classique. Elle prévoit des résultats de mesure localisés ainsi que des distributions de probabilité qui interfèrent, soulève des questions sur l’interprétation des mesures et décrit des corrélations entre particules intriquées éloignées sans permettre de communication plus rapide que la lumière.
 
 Comme l'énonça avec lucidité [Richard Feynman](/p/biography-richard-feynman/) : *« Je crois pouvoir affirmer sans trop me tromper que personne ne comprend la mécanique quantique. »* C'est précisément dans cette incompréhension fertile que l'humanité puise ses plus grandes découvertes contemporaines.
