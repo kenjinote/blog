@@ -1,0 +1,172 @@
+{
+  "version": 1,
+  "checkedAt": "2026-12-26",
+  "reviewer": "Codex (AI)",
+  "scope": "Basic DOM structural accessibility smoke check on all 13 generated article pages: document title/language, main landmark, one article h1, heading sequence, image alt attributes, and accessible names for links/buttons/form controls.",
+  "summary": {
+    "pages": 13,
+    "structuralIssues": 0
+  },
+  "pages": [
+    {
+      "lang": "ar",
+      "titlePresent": true,
+      "mainCount": 1,
+      "h1Count": 1,
+      "imagesWithoutAlt": 0,
+      "unnamedLinks": 0,
+      "unnamedButtons": 0,
+      "unlabeledControls": 0,
+      "headingJumps": [],
+      "path": "ar/p/gravitational-wave-astronomy-laser-interferometry/index.html"
+    },
+    {
+      "lang": "de",
+      "titlePresent": true,
+      "mainCount": 1,
+      "h1Count": 1,
+      "imagesWithoutAlt": 0,
+      "unnamedLinks": 0,
+      "unnamedButtons": 0,
+      "unlabeledControls": 0,
+      "headingJumps": [],
+      "path": "de/p/gravitational-wave-astronomy-laser-interferometry/index.html"
+    },
+    {
+      "lang": "en",
+      "titlePresent": true,
+      "mainCount": 1,
+      "h1Count": 1,
+      "imagesWithoutAlt": 0,
+      "unnamedLinks": 0,
+      "unnamedButtons": 0,
+      "unlabeledControls": 0,
+      "headingJumps": [],
+      "path": "en/p/gravitational-wave-astronomy-laser-interferometry/index.html"
+    },
+    {
+      "lang": "es",
+      "titlePresent": true,
+      "mainCount": 1,
+      "h1Count": 1,
+      "imagesWithoutAlt": 0,
+      "unnamedLinks": 0,
+      "unnamedButtons": 0,
+      "unlabeledControls": 0,
+      "headingJumps": [],
+      "path": "es/p/gravitational-wave-astronomy-laser-interferometry/index.html"
+    },
+    {
+      "lang": "fr",
+      "titlePresent": true,
+      "mainCount": 1,
+      "h1Count": 1,
+      "imagesWithoutAlt": 0,
+      "unnamedLinks": 0,
+      "unnamedButtons": 0,
+      "unlabeledControls": 0,
+      "headingJumps": [],
+      "path": "fr/p/gravitational-wave-astronomy-laser-interferometry/index.html"
+    },
+    {
+      "lang": "hi",
+      "titlePresent": true,
+      "mainCount": 1,
+      "h1Count": 1,
+      "imagesWithoutAlt": 0,
+      "unnamedLinks": 0,
+      "unnamedButtons": 0,
+      "unlabeledControls": 0,
+      "headingJumps": [],
+      "path": "hi/p/gravitational-wave-astronomy-laser-interferometry/index.html"
+    },
+    {
+      "lang": "id",
+      "titlePresent": true,
+      "mainCount": 1,
+      "h1Count": 1,
+      "imagesWithoutAlt": 0,
+      "unnamedLinks": 0,
+      "unnamedButtons": 0,
+      "unlabeledControls": 0,
+      "headingJumps": [],
+      "path": "id/p/gravitational-wave-astronomy-laser-interferometry/index.html"
+    },
+    {
+      "lang": "ko",
+      "titlePresent": true,
+      "mainCount": 1,
+      "h1Count": 1,
+      "imagesWithoutAlt": 0,
+      "unnamedLinks": 0,
+      "unnamedButtons": 0,
+      "unlabeledControls": 0,
+      "headingJumps": [],
+      "path": "ko/p/gravitational-wave-astronomy-laser-interferometry/index.html"
+    },
+    {
+      "lang": "ja",
+      "titlePresent": true,
+      "mainCount": 1,
+      "h1Count": 1,
+      "imagesWithoutAlt": 0,
+      "unnamedLinks": 0,
+      "unnamedButtons": 0,
+      "unlabeledControls": 0,
+      "headingJumps": [],
+      "path": "p/gravitational-wave-astronomy-laser-interferometry/index.html"
+    },
+    {
+      "lang": "pt",
+      "titlePresent": true,
+      "mainCount": 1,
+      "h1Count": 1,
+      "imagesWithoutAlt": 0,
+      "unnamedLinks": 0,
+      "unnamedButtons": 0,
+      "unlabeledControls": 0,
+      "headingJumps": [],
+      "path": "pt/p/gravitational-wave-astronomy-laser-interferometry/index.html"
+    },
+    {
+      "lang": "ru",
+      "titlePresent": true,
+      "mainCount": 1,
+      "h1Count": 1,
+      "imagesWithoutAlt": 0,
+      "unnamedLinks": 0,
+      "unnamedButtons": 0,
+      "unlabeledControls": 0,
+      "headingJumps": [],
+      "path": "ru/p/gravitational-wave-astronomy-laser-interferometry/index.html"
+    },
+    {
+      "lang": "zh-cn",
+      "titlePresent": true,
+      "mainCount": 1,
+      "h1Count": 1,
+      "imagesWithoutAlt": 0,
+      "unnamedLinks": 0,
+      "unnamedButtons": 0,
+      "unlabeledControls": 0,
+      "headingJumps": [],
+      "path": "zh-cn/p/gravitational-wave-astronomy-laser-interferometry/index.html"
+    },
+    {
+      "lang": "zh-tw",
+      "titlePresent": true,
+      "mainCount": 1,
+      "h1Count": 1,
+      "imagesWithoutAlt": 0,
+      "unnamedLinks": 0,
+      "unnamedButtons": 0,
+      "unlabeledControls": 0,
+      "headingJumps": [],
+      "path": "zh-tw/p/gravitational-wave-astronomy-laser-interferometry/index.html"
+    }
+  ],
+  "limitations": [
+    "This is a structural smoke check, not a complete WCAG conformance audit; keyboard operation, screen-reader behavior, color contrast, and language quality were not exhaustively assessed.",
+    "Native-language editorial review remains pending."
+  ]
+}

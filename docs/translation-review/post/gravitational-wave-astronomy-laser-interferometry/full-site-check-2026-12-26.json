@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "checkedAt": "2026-12-26",
+  "reviewer": "Codex (AI)",
+  "scope": "Full current worktree production Hugo build and GitHub Pages build-stage validation after the sidebar heading correction, plus all existing editions of the gravitational-wave article.",
+  "build": {
+    "command": "hugo --minify --buildFuture --baseURL https://kenji.blog/ --destination <temporary output>",
+    "hugoVersion": "0.139.0",
+    "elapsedMilliseconds": 658449,
+    "exitCode": 0,
+    "locales": {
+      "ja": 3877,
+      "en": 3696,
+      "zh-cn": 3876,
+      "es": 3863,
+      "ko": 3902,
+      "pt": 3867,
+      "zh-tw": 3899,
+      "hi": 3954,
+      "fr": 3867,
+      "de": 3852,
+      "ar": 3953,
+      "ru": 3888,
+      "id": 3867,
+      "th": 125
+    },
+    "warnings": [
+      "No layout file for JSON home output.",
+      "Portuguese UI strings are missing: toggleMenu, darkMode, notFound title/subtitle, search title/placeholder, footer labels, archive/category/tag widget titles, list labels, and article labels."
+    ]
+  },
+  "validation": {
+    "testMultilingual": "11 tests passed; fixture checked 19 pages.",
+    "testMathRendering": "1 test passed.",
+    "testTranslationReviews": "7 tests passed.",
+    "translationReviewLedger": "Source worktree only: 8946 current; 1068 missing locales; 108 scope-incomplete; 3996 unreviewed. This is not a census for the pushed branch.",
+    "multilingualPages": "50397 pages verified; canonical, reciprocal hreflang, and language-switch URLs passed.",
+    "pagefind": {
+      "languages": 14,
+      "indexedPages": 14097,
+      "indexedWords": 1616600,
+      "check": "passed"
+    },
+    "httpsPublicationUrls": {
+      "html": 91803,
+      "xml": 58,
+      "searchIndexFiles": 0,
+      "result": "passed"
+    },
+    "gravitationalWaveRender": "render-check-2026-12-26.json; 13/13 pages passed.",
+    "gravitationalWaveAccessibility": "accessibility-check-2026-12-26.json; 13/13 pages passed the stated structural smoke checks."
+  },
+  "limitations": [
+    "The full-site build and integration scans were run on the source worktree listed under validationEnvironment, not on the clean push branch base. The reviewed article files match that base, and the sidebar template edit is identical; rerun the full build on the final merge candidate before deployment.",
+    "This validates a local worktree, not the deployed Pages artifact.",
+    "Accessibility smoke checks are not full WCAG certification.",
+    "Reviewer is AI; native-language signoff is pending."
+  ],
+  "validationEnvironment": {
+    "sourceWorktree": "C:/work/kenji.blog",
+    "sourceHead": "0c3cd25b7",
+    "pushBranch": "codex/gravitational-wave-site-checks",
+    "pushBranchBase": "29fde115a",
+    "note": "The full-site build and 50,397-page scans ran in the source worktree, which had extensive pre-existing uncommitted review edits. The gravitational-wave content files were verified identical to the push-branch base, and the sidebar heading edit was carried over unchanged. Re-run the complete build on the final merge candidate before deployment."
+  }
+}

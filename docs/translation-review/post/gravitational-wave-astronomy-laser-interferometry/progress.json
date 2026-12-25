@@ -1,17 +1,18 @@
 {
   "version": 1,
   "article": "post/gravitational-wave-astronomy-laser-interferometry",
-  "updatedAt": "2026-12-22",
+  "updatedAt": "2026-12-26",
   "reviewer": "Codex (AI)",
-  "status": "all_existing_translations_reviewed_pending_site_checks",
+  "status": "article_reviews_and_source_worktree_checks_passed_pending_clean_branch_build_publication_and_native_review",
   "source": {
     "file": "post/gravitational-wave-astronomy-laser-interferometry/index.md",
     "hash": "081e7de57acbce826411349305a8cfa9486e63e2f44d05333a209ba773a0709f",
     "editions": 1
   },
   "remaining": [
-    "Run full-site integration, rendered-page, accessibility, and deployed-page checks after all translations of this article are reviewed.",
-    "Obtain native-language review where available."
+    "Run the full production build, Pagefind, multilingual, HTTPS, and article render checks on the clean push/merge candidate.",
+    "Review the published article pages after reviewed changes are merged and deployed.",
+    "Obtain native-language editorial review where available; current records identify AI review only."
   ],
   "fullReview_de": {
     "translation": "post/gravitational-wave-astronomy-laser-interferometry/index.de.md",
@@ -87,5 +88,19 @@
   },
   "confirmedMissingLocales": [
     "th"
-  ]
+  ],
+  "completedSiteChecks": [
+    "Full production Hugo build passed with version 0.139.0 and 14 locales after the shared sidebar heading correction.",
+    "Multilingual validation passed on 50,397 pages.",
+    "Pagefind built and verified 14,097 pages across 14 languages.",
+    "HTTPS publication URL checks passed on 91,803 HTML and 58 XML files.",
+    "All 13 existing gravitational-wave editions passed Edge render checks with HTTP 200 and no math/runtime/diagram errors or duplicate IDs.",
+    "All 13 editions passed the documented basic DOM accessibility smoke checks with zero reported structural issues.",
+    "The 11 multilingual tests, math-rendering test, and 7 translation review tests passed in the source worktree; all 12 article translation records also validate on the push branch."
+  ],
+  "verification": {
+    "renderEvidence": "post/gravitational-wave-astronomy-laser-interferometry/render-check-2026-12-26.json",
+    "accessibilityEvidence": "post/gravitational-wave-astronomy-laser-interferometry/accessibility-check-2026-12-26.json",
+    "fullSiteCheckEvidence": "post/gravitational-wave-astronomy-laser-interferometry/full-site-check-2026-12-26.json"
+  }
 }
