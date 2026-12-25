@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "checkedAt": "2026-12-25",
+  "reviewer": "Codex (AI)",
+  "scope": "Section 4 Japanese source and full English edition, with the 13-edition article bundle rebuilt",
+  "build": {
+    "result": "passed",
+    "availableEditionsGenerated": 13,
+    "articleScopedMultilingualValidation": "passed on 146 pages",
+    "mathRenderingCheck": "passed"
+  },
+  "reviewFindings": [
+    "Qualified grid-cell sparsity to the grid and local-estimation setting; noted that lower-dimensional structure changes the behavior of real data.",
+    "Qualified the Stone minimax rate to suitable nonparametric regression smoothness classes and design conditions.",
+    "Corrected the Japanese statement that raw norms converge to a constant; only the normalized powered distances converge to the finite moment, while raw norms share a dimension-dependent leading scale.",
+    "Specified p >= 1 and positive finite moments for the finite-Lp distance argument, and removed a universal L-infinity contrast rate that those assumptions do not establish.",
+    "Kept the fixed-N condition explicit and described the coordinate-i.i.d. derivation as a sufficient special case of Beyer et al.'s broader result."
+  ],
+  "primarySources": [
+    {
+      "title": "When Is Nearest Neighbor Meaningful?",
+      "authors": "Beyer, Goldstein, Ramakrishnan, and Shaft",
+      "url": "https://members.loria.fr/MOBerger/Enseignement/Master2/Exposes/beyer.pdf",
+      "checkedClaims": ["The nearest/farthest contrast vanishes only under stated workload conditions; high-dimensional nearest-neighbor search is not universally meaningless."]
+    },
+    {
+      "title": "On the Surprising Behavior of Distance Metrics in High Dimensional Space",
+      "authors": "Aggarwal, Hinneburg, and Keim",
+      "url": "https://bib.dbvis.de/uploadedFiles/155.pdf",
+      "checkedClaims": ["Finite-Lp relative contrast and absolute spread depend on the metric and distributional assumptions."]
+    },
+    {
+      "title": "Optimal Rates of Convergence for Nonparametric Estimators",
+      "author": "Stone",
+      "url": "https://sites.stat.washington.edu/courses/stat527/s14/readings/Stone_Annals_1980.pdf",
+      "checkedClaims": ["The dimension-dependent minimax-rate discussion concerns nonparametric estimator settings and smoothness assumptions."]
+    },
+    {
+      "title": "Hubs in Space: Popular Nearest Neighbors in High-Dimensional Data",
+      "authors": "Radovanović, Nanopoulos, and Ivanović",
+      "url": "https://www.jmlr.org/papers/volume11/radovanovic10a/radovanovic10a.pdf",
+      "checkedClaims": ["Hubness is workload- and distribution-dependent; Gaussian radial offsets in standard-deviation units can change expected query distances with dimension."]
+    }
+  ],
+  "limitations": [
+    "No browser-level visual review was performed during this scoped rebuild.",
+    "Concise localized editions have not yet received full line-by-line review.",
+    "Hugo still emits Portuguese UI-string and JSON-home-layout warnings."
+  ]
+}

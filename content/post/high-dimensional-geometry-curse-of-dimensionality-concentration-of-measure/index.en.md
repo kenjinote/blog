@@ -272,17 +272,17 @@ In 1957, while studying dynamic programming and optimal control, Richard Bellman
 
 ### 4.1 Exponential Sample Complexity and the Sparsity of High-Dimensional Grids
 
-Suppose we want to approximate a Lipschitz function or estimate an unknown probability density supported on the unit hypercube $[0, 1]^d$ by partitioning each coordinate axis into $1/\varepsilon$ intervals of width $\varepsilon = 0.1$. The total number of grid cells required to cover $[0, 1]^d$ is:
+Suppose we use an axis-aligned grid to approximate a function or estimate a density on the unit hypercube $[0, 1]^d$, with interval width $\varepsilon = 0.1$ along each coordinate. The total number of grid cells is:
 
 $$N(\varepsilon, d) = \left(\frac{1}{\varepsilon}\right)^d = 10^d.$$
 
-In $d = 2$ dimensions, a grid of resolution $0.1$ has $10^2 = 100$ cells. In $d = 100$ dimensions, it requires $10^{100}$ cells—a Googol, exceeding the estimated number of atoms in the observable universe ($\sim 10^{80}$) by twenty orders of magnitude!
+In $d = 2$ dimensions, a grid of resolution $0.1$ has $10^2 = 100$ cells. In $d = 100$ dimensions, it has $10^{100}$ cells—a Googol, exceeding the estimated number of atoms in the observable universe ($\sim 10^{80}$) by twenty orders of magnitude. Filling every cell requires at least one sample per cell, and random sampling needs more to make full coverage likely.
 
-Viewed another way, suppose we sample $n$ data points uniformly in $[0, 1]^d$. For a new query point $\mathbf{x}_0$ to find at least one training sample within distance $r$, the ball around $\mathbf{x}_0$ must have volume roughly $1/n$, which requires radius $r \sim n^{-1/d}$. In nonparametric statistics (such as Kernel Density Estimation or local polynomial regression for $s$-times differentiable functions), Stone (1980) proved that the minimax optimal Mean Squared Error (MSE) decays at the rate:
+For $n$ uniform samples in $[0,1]^d$, a neighborhood with volume on the order of $1/n$ has radius on the order of $n^{-1/d}$, showing how slowly local neighborhoods shrink as $d$ grows. For nonparametric regression over suitable smoothness classes and regular design conditions, the minimax optimal Mean Squared Error (MSE) has the representative rate established by Stone (1980):
 
 $$\operatorname{MSE}(n) = \mathcal{O}\left(n^{-\frac{2s}{2s + d}}\right).$$
 
-When $d$ is large (e.g., $d = 100, s = 2$), the exponent $-\frac{4}{104} = -\frac{1}{26}$ is tiny: to cut the MSE in half, you must multiply your dataset size $n$ by $2^{26} \approx 6.7 \times 10^7$! In high dimensions, every finite dataset is astronomically sparse, and every data point sits isolated in a vast empty desert.
+When $d$ is large (e.g., $d = 100, s = 2$), the exponent $-\frac{4}{104} = -\frac{1}{26}$ is small: under this asymptotic rate, halving the MSE requires multiplying $n$ by $2^{26} \approx 6.7 \times 10^7$. This describes the cost of unstructured grid and local estimation; data supported near a lower-dimensional structure can behave differently.
 
 ---
 
@@ -294,11 +294,11 @@ In a landmark 1999 paper (*"When Is 'Nearest Neighbor' Meaningful?"*), Kevin Bey
 
 $$D_{\min}^{(d)} = \min_{1 \le i \le N} \|\mathbf{X}_i - \mathbf{Q}\|_p, \qquad D_{\max}^{(d)} = \max_{1 \le i \le N} \|\mathbf{X}_i - \mathbf{Q}\|_p.$$
 
-For a fixed number $N$ of data points, suppose the coordinates $X_{i,j}$ ($j = 1, \dots, d$) are i.i.d. across dimensions with mean $\mu_p = \mathbb{E}[|X_{i,j} - Q_j|^p]$ and variance $\sigma_p^2 = \operatorname{Var}(|X_{i,j} - Q_j|^p)$. Then the $p$-th power of the $L_p$ distance is a sum of $d$ i.i.d. random variables:
+Let $p \ge 1$, fix $N$, and suppose the coordinates $X_{i,j}$ ($j = 1, \dots, d$) are i.i.d. across dimensions with $\mu_p = \mathbb{E}[|X_{i,j} - Q_j|^p] > 0$ and $0 < \sigma_p^2 = \operatorname{Var}(|X_{i,j} - Q_j|^p) < \infty$. Then the $p$-th power of the $L_p$ distance is a sum of $d$ i.i.d. random variables:
 
 $$\left(\|\mathbf{X}_i - \mathbf{Q}\|_p\right)^p = \sum_{j=1}^d |X_{i,j} - Q_j|^p.$$
 
-By the Law of Large Numbers and Central Limit Theorem, as $d \to \infty$, the expected value of $\|\mathbf{X}_i - \mathbf{Q}\|_p^p$ grows linearly as $d \mu_p$, whereas its standard deviation grows only as $\sqrt{d}\,\sigma_p$. Dividing by $d$ shows that $\frac{1}{d}\|\mathbf{X}_i - \mathbf{Q}\|_p^p \xrightarrow{p} \mu_p$ for all $N$ points simultaneously when $N$ is fixed. Consequently, Beyer et al. proved that <strong>the relative contrast between the farthest point and the nearest point vanishes to zero</strong>:
+By the Law of Large Numbers and Central Limit Theorem, as $d \to \infty$, the expected value of $\|\mathbf{X}_i - \mathbf{Q}\|_p^p$ grows linearly as $d \mu_p$, whereas its standard deviation grows only as $\sqrt{d}\,\sigma_p$. Dividing by $d$ shows that $\frac{1}{d}\|\mathbf{X}_i - \mathbf{Q}\|_p^p \xrightarrow{p} \mu_p$ for all $N$ points simultaneously when $N$ is fixed. Under these assumptions, <strong>the relative contrast between the farthest point and the nearest point vanishes to zero</strong>; this is a special case of the broader result established by Beyer et al.:
 
 $$\frac{D_{\max}^{(d)} - D_{\min}^{(d)}}{D_{\min}^{(d)}} \xrightarrow[d \to \infty]{p} 0.$$
 
@@ -312,8 +312,8 @@ Look at the exponent $\frac{1}{p} - \frac{1}{2}$ on the fluctuation term:
 | :--- | :--- | :--- | :--- | :--- |
 | $L_1$ (Manhattan) | $\Theta(d)$ | $\Theta(\sqrt{d}) \to \infty$ | $\mathcal{O}(d^{-1/2}) \to 0$ | Absolute spread grows, relative spread vanishes |
 | $L_2$ (Euclidean) | $\Theta(d^{1/2})$ | $O_p(1)$ for fixed $N$ | $O_p(d^{-1/2}) \to 0$ | For a fixed query and fixed $N$, distances share the leading scale $\propto \sqrt{d}$ |
-| $L_p$ ($p \ge 3$) | $\Theta(d^{1/p})$ | $\mathcal{O}(d^{1/p - 1/2}) \to 0$ | $\mathcal{O}(d^{-1/2}) \to 0$ | Even the absolute spread $D_{\max} - D_{\min}$ collapses to $0$! |
-| $L_\infty$ (Chebyshev) | $\Theta(\ln d)$ or bounded | $\to 0$ | $\to 0$ | Dominated by extreme coordinate; complete loss of contrast |
+| $L_p$ ($p \ge 3$) | $\Theta(d^{1/p})$ | $\mathcal{O}_p(d^{1/p - 1/2}) \to 0$ | $\mathcal{O}_p(d^{-1/2}) \to 0$ | Under the finite-moment assumptions, even the absolute spread tends to $0$. |
+| $L_\infty$ (Chebyshev) | Depends on coordinate tails | No universal rate | Not implied by finite $p$-moment assumptions | Extreme-value behavior depends on additional tail assumptions. |
 
 Under the assumptions above, for a fixed query and a fixed number $N$ of data points, the nearest and farthest distances have the same leading scale and their relative contrast tends to zero. This does not say that every pair of points in every high-dimensional data set is equidistant. In settings where the contrast is small, rankings can become sensitive to modest perturbations or irrelevant features, which may reduce the usefulness of naive $k$-NN or distance-based clustering. Whether $L_1$, $L_2$, cosine similarity, or another measure works best depends on the data and task; the asymptotic result alone does not establish a universally superior metric.
 
