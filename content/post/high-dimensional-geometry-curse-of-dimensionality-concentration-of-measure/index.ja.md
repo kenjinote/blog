@@ -409,6 +409,8 @@ $$\mathbb{P}\left( \big| f(\mathbf{x}) - \mathbb{E}[f(\mathbf{x})] \big| \ge t \
 
 たとえば自然画像・音声・文章などの一部のデータを、外囲空間（Ambient Space）$\mathbb{R}^d$ の中の低次元な<strong>非線形多様体（Manifold）$\mathcal{M}$</strong>、またはその近傍で近似するモデルがある。多様体の自由度の数を<strong>本質的次元（Intrinsic Dimension: $d_{\text{int}}$）</strong>と呼ぶ。
 
+本質的次元の推定値は、データセット、距離尺度、推定方法によって異なり、ベンチマーク全体に共通する唯一の標準値があるわけではない。
+
 多様体上の学習では、問題設定によって本質的次元が外囲次元より重要な役割を果たす。Bickel and Li (2007) は、滑らかさやサンプリングに関する仮定のもとで、多様体上の局所多項式回帰が多様体の次元に応じた収束率を達成できることを示した。Narayanan and Mitter (2010) は別の問題として、多様体の次元・体積・曲率に上限を置く条件のもとで、外囲次元に依存しない多様体推定の標本複雑性を示している。これらの結果を、回帰・分類・近傍探索すべてに共通する単一の誤差率として一般化することはできない。多様体仮説は有用なモデル化の考え方だが、実データが厳密な低次元多様体に載るとは限らず、適用できる結論は課題・データ・距離の定義や幾何学的仮定に依存する。
 
 ---
@@ -435,7 +437,7 @@ $$\mathbb{P}\left( \big| f(\mathbf{x}) - \mathbb{E}[f(\mathbf{x})] \big| \ge t \
 なぜランダム行列で距離を保てるのだろうか。以下の証明では、ガウス射影から得られるカイ二乗分布の集中を使う。これは第3.3節のガウス円環の議論と関連するが、同じ不等式そのものではない。
 
 <strong>【JL補題の簡潔な証明スケッチ】</strong>
-任意の2点の差ベクトルを正規化した単位ベクトルを $\mathbf{u} = \frac{\mathbf{x}_i - \mathbf{x}_j}{\|\mathbf{x}_i - \mathbf{x}_j\|_2} \in S^{d-1}$ とおく。線形性より、$\|f(\mathbf{u})\|_2^2 \in [1-\varepsilon, 1+\varepsilon]$ が示せればよい。
+差が $0$ でない任意のペア $(i,j)$ について、差ベクトルを正規化した単位ベクトルを $\mathbf{u} = \frac{\mathbf{x}_i - \mathbf{x}_j}{\|\mathbf{x}_i - \mathbf{x}_j\|_2} \in S^{d-1}$ とおく。線形性より、$\|f(\mathbf{u})\|_2^2 \in [1-\varepsilon, 1+\varepsilon]$ が示せればよい。重複する点のペアは距離 $0$ を自明に保つ。
 ランダム行列 $R$ の第 $k$ 行ベクトルを $\mathbf{r}_k \sim \mathcal{N}(\mathbf{0}, I_d)$（$k = 1, \dots, m$）とすると、$\|\mathbf{u}\|_2 = 1$ より、内積 $Z_k = \langle \mathbf{r}_k, \mathbf{u} \rangle$ は独立な1次元標準正規分布 $\mathcal{N}(0, 1)$ に従う（正規分布の回転不変性）。したがって、射影後のノルムの2乗は
 
 $$\|f(\mathbf{u})\|_2^2 = \frac{1}{m} \sum_{k=1}^m \langle \mathbf{r}_k, \mathbf{u} \rangle^2 = \frac{1}{m} \sum_{k=1}^m Z_k^2 \sim \frac{1}{m} \chi^2_m$$

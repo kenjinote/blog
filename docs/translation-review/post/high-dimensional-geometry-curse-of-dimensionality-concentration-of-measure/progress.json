@@ -8,7 +8,7 @@
   "scopeIncomplete": true,
   "source": {
     "file": "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.ja.md",
-    "hash": "5282637786ea4fabce033c205547eae87d306cd4ace54537fe4346e9ef99137e"
+    "hash": "86caaa8800e82d0ab9ba2e96911cfc458e441af3603c674dc78ec32dbd7570c8"
   },
   "translations": {
     "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/index.ar.md": "6d5282262aab48cd348f5cf09354de363e09edbc5a37edf7354223597048e5a9",
@@ -51,7 +51,9 @@
     "Compared Japanese and English section 3. Replaced a universal concentration claim with assumption-dependent wording, corrected the false reading that most points are near every equator at once, identified the rotational-invariance scope of the coordinate tail bound, and made the Gaussian radius fluctuation statement asymptotic.",
     "Rebuilt the latest section 3 edits: all 13 available editions generated; article-scoped multilingual validation passed on 146 pages; math-rendering check passed; the corrected fixed-equator wording was present in both Japanese and English HTML.",
     "Compared Japanese and English section 4 against the cited distance-concentration, nonparametric-rate, and hubness papers. Qualified grid sparsity and Stone-rate assumptions; fixed the Japanese distinction between normalized powered distances and raw norms; added positive finite-moment assumptions; and removed a universal L-infinity convergence claim unsupported by those assumptions.",
-    "Rebuilt the latest section 4 edits: all 13 available editions generated; article-scoped multilingual validation passed on 146 pages; math-rendering check passed."
+    "Rebuilt the latest section 4 edits: all 13 available editions generated; article-scoped multilingual validation passed on 146 pages; math-rendering check passed.",
+    "Compared Japanese and English sections 5.1–5.3. Confirmed the sphere and Gaussian concentration bounds use distinct measures; aligned the Japanese intrinsic-dimension caveat with the English edition; clarified the JL proof skips zero-distance duplicate pairs.",
+    "Rebuilt sections 5.1–5.3 edits: all 13 available editions generated; article-scoped multilingual validation passed on 146 pages; math-rendering check passed."
   ],
   "verification": {
     "renderEvidence": "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/render-check-2026-12-25.json",
@@ -79,7 +81,8 @@
     "fullBuildEvidence": "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/full-build-check-2026-12-25.json",
     "section2Evidence": "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/section2-check-2026-12-25.json",
     "section3Evidence": "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/section3-check-2026-12-25.json",
-    "section4Evidence": "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/section4-check-2026-12-25.json"
+    "section4Evidence": "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/section4-check-2026-12-25.json",
+    "section5Evidence": "post/high-dimensional-geometry-curse-of-dimensionality-concentration-of-measure/section5-check-2026-12-25.json"
   },
   "remaining": [
     "Compare the complete Japanese source and each available translation line by line, including all meaning, terminology, equations, code, and references/links.",
