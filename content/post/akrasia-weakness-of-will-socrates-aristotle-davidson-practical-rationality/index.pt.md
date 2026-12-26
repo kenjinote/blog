@@ -3,7 +3,7 @@ title: "Por que escolhemos o que sabemos ser pior? Akrasia, fraqueza da vontade 
 description: "Uma investigação filosófica e matemática sobre a akrasia (fraqueza da vontade): do intelectualismo socrático no Protágoras, a alma tripartida de Platão e o silogismo prático de Aristóteles aos juízos condicionais de Donald Davidson, às resoluções de Richard Holton, ao desconto hiperbólico V(D)=A/(1+kD) de George Ainslie e ao pré-compromisso de Ulisses em Jon Elster."
 slug: "akrasia-weakness-of-will-socrates-aristotle-davidson-practical-rationality"
 date: "2026-10-14T12:00:00+09:00"
-lastmod: "2026-12-26T17:04:51+09:00"
+lastmod: "2026-12-26T17:06:48+09:00"
 image: "eyecatch.jpg"
 categories:
   - "Filosofia"
@@ -164,7 +164,25 @@ $$\frac{U_{\text{exp}}(\text{LL}, t)}{U_{\text{exp}}(\text{SS}, t)} = \frac{A_{\
 
 O instante atual de avaliação, $t$, se cancela nessa razão. Portanto, a comparação depende somente do intervalo entre as recompensas, não do momento da avaliação. Se a pessoa preferir LL inicialmente, o modelo exponencial não prevê a inversão dessa preferência.
 
+Essa propriedade decorre de uma hipótese central do modelo de Samuelson: a taxa de desconto por unidade de tempo $r>0$ permanece constante. Se o valor de uma recompensa futura $A$ recebida no instante $T$ for avaliado no instante $t$, com atraso $D=T-t\geq0$, seu valor subjetivo é:
+
+$$U_{\text{exp}}(A,D)=A\cdot e^{-rD}=A\cdot e^{-r(T-t)}$$
+
+Para SS, uma recompensa menor em $t_{\text{SS}}$, e LL, uma recompensa maior em $t_{\text{LL}}$ ($t_{\text{SS}}<t_{\text{LL}}$ e $A_{\text{SS}}<A_{\text{LL}}$), a razão completa é:
+
+$$\frac{U_{\text{exp}}(\text{LL},t)}{U_{\text{exp}}(\text{SS},t)}=\frac{A_{\text{LL}}e^{-r(t_{\text{LL}}-t)}}{A_{\text{SS}}e^{-r(t_{\text{SS}}-t)}}=\frac{A_{\text{LL}}}{A_{\text{SS}}}e^{-r(t_{\text{LL}}-t_{\text{SS}})}$$
+
+O cancelamento de $t$ é o que mantém a preferência consistente ao longo do tempo. Se LL for preferida durante o planejamento, as curvas exponenciais não se cruzam depois, de modo que esse modelo não produz inversão de preferência nem akrasia.
+
+Contudo, desde experimentos com pombos e ratos (Richard Herrnstein e James Mazur, 1987) até estudos de escolhas humanas sobre dinheiro e saúde (Richard Thaler, 1981), os resultados empíricos indicam que o desconto temporal observado se afasta sistematicamente do modelo exponencial. George Ainslie (1975; *Picoeconomics*, 1992) propôs que pessoas e outros animais seguem um <strong>desconto hiperbólico</strong>, no qual o valor diminui com o atraso segundo uma curva hiperbólica.
+
 $$V(D) = \frac{A}{1 + k D} = \frac{A}{1 + k(T - t)}, \qquad \rho(D) = -\frac{V'(D)}{V(D)} = \frac{k}{1 + k D}$$
+
+Aqui $V(D)$ é o valor subjetivo atual da recompensa objetiva $A$, após o atraso $D=T-t$, e $k>0$ mede a impulsividade ou a inclinação do desconto hiperbólico. David Laibson (1997) apresentou uma aproximação em tempo discreto, o modelo quase hiperbólico $\beta$–$\delta$, muito usado para analisar o <strong>viés pelo presente (Present Bias)</strong>:
+
+$$U_t=u_t+\beta\sum_{\tau=1}^{\infty}\delta^{\tau}u_{t+\tau},\qquad 0<\beta<1$$
+
+A taxa instantânea de desconto é $\rho(D)=-V'(D)/V(D)$. No modelo exponencial, ela é sempre a constante $r$. No modelo hiperbólico, $\rho(D)=k/(1+kD)$ é pequena quando o resultado está distante, mas aumenta à medida que $D$ se aproxima de zero e chega a $k$. Assim, uma pessoa pode planejar com paciência quando a recompensa ainda está longe e, quando a tentação imediata se aproxima, ver o valor subjetivo de SS subir abruptamente e ultrapassar LL.
 
 Com o parâmetro de impulsividade $k = 0.5$, uma tentação imediata $A_{\text{SS}} = 50$ em $t_{\text{SS}} = 10$ e uma recompensa maior $A_{\text{LL}} = 100$ em $t_{\text{LL}} = 15$, o <strong>ponto de inversão de preferências $t^*$</strong> onde $V_{\text{SS}}(t^*) = V_{\text{LL}}(t^*)$ é:
 

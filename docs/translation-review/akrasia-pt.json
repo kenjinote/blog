@@ -4,15 +4,15 @@
     "post/akrasia-weakness-of-will-socrates-aristotle-davidson-practical-rationality/index.pt.md": {
       "source": "post/akrasia-weakness-of-will-socrates-aristotle-davidson-practical-rationality/index.ja.md",
       "sourceHash": "3cc6aee21d672cd63ca83085f9a08799af9d2906378767d5a2f08be61b451e1c",
-      "translationHash": "2531f552234f35e4f99b9b53fc15dd360a483377ac41d7eb7193109ce0ca3a9b",
+      "translationHash": "c7858e20cd10da84d21f404720ae4aab3df8b50b3689f80d3645a12f6c253901",
       "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "summary": "Targeted AI re-review of current-source material missing from the Portuguese edition: restored Holton’s comparison, Rorty/Mele discussion, exponential value-ratio explanation, t=4 row, general bundling equation, conclusion, and source-aligned 14-item bibliography. Supplemental AI re-review on 2026-12-26 expanded the Davidson section and Socrates’ argument about the common value scale and temporal-perspective illusion. This remains a partial article-wide review.",
+      "summary": "Targeted AI re-review of current-source material missing from the Portuguese edition: restored Holton’s comparison, Rorty/Mele discussion, exponential value-ratio explanation, t=4 row, general bundling equation, conclusion, and source-aligned 14-item bibliography. Supplemental AI re-review on 2026-12-26 expanded the Davidson and Socrates arguments and added the exponential/hyperbolic comparison details, Laibson β–δ model, and interpretation of the instantaneous discount rate. This remains a partial article-wide review.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Targeted re-review against the current Japanese source. Restored Holton’s three-case distinction, Rorty’s practical-reasoning stages, Mele’s attention/Hot-Cool discussion, and a concise conclusion. The 2026-12-26 pass expanded Socrates’ argument about the common value scale, the apparent contradiction in 'knowing the worse but choosing pleasure', temporal-perspective illusion, and the art of measurement. Supplemental comparison covered the full Davidson argument: P1/P2/P3, Hempel’s probability analogy, conflicting r1/r2 reasons, total-evidence and all-out judgments, and the Principle of Continence/mental partitioning. Other article sections still require a full comparison."
+          "note": "Targeted re-review against the current Japanese source. Restored Holton’s three-case distinction, Rorty’s practical-reasoning stages, Mele’s attention/Hot-Cool discussion, and a concise conclusion. The 2026-12-26 pass expanded Socrates’ common value scale and temporal-perspective argument, plus the exponential/hyperbolic transition and empirical context. Supplemental comparison covered the full Davidson argument: P1/P2/P3, Hempel’s probability analogy, conflicting r1/r2 reasons, total-evidence and all-out judgments, and the Principle of Continence/mental partitioning. Other article sections still require a full comparison."
         },
         "terminology": {
           "status": "checked",
@@ -20,7 +20,7 @@
         },
         "mathematics": {
           "status": "checked",
-          "note": "Restored the exponential value-ratio equation, t=4 row (SS=12.50, LL=15.38), and general bundling equation. Recalculated the N=4, tau=10 bundle totals (LL≈52.68, SS≈50.73). Other mathematical passages remain to be checked against the current source. Supplemental 2026-12-26: restored and checked all four Davidson judgment expressions (r1, r2, total evidence E, and unconditional y ≻ x) against the Japanese source; existing discounting and bundling formulas were not changed."
+          "note": "Restored the full exponential value-ratio cancellation, hyperbolic value and instantaneous-rate interpretation, Laibson β–δ expression, t=4 row (SS=12.50, LL=15.38), and general bundling equation. Recalculated the N=4, tau=10 bundle totals (LL≈52.68, SS≈50.73). Other mathematical passages remain to be checked against the current source. Supplemental 2026-12-26: restored and checked all four Davidson judgment expressions (r1, r2, total evidence E, and unconditional y ≻ x) against the Japanese source."
         },
         "code": {
           "status": "checked",
@@ -45,7 +45,7 @@
     "tool": "Hugo v0.139.0 extended",
     "scope": "Isolated content slice rendered the Japanese source and 12 existing translations (13 article routes; no Thai translation file exists for this article).",
     "result": "Exit 0; all 13 article routes rendered.",
-    "checks": "The isolated Hugo build rendered the Japanese source and 12 existing translations (13 article routes). The Portuguese route includes the expanded Davidson section and the 2026-12-26 Socrates argument; five rendered-output assertions passed. No Japanese-script text remains in the Portuguese edition. Mermaid edge structure matches the Japanese source.",
+    "checks": "The isolated Hugo build rendered the Japanese source and 12 existing translations (13 article routes). The Portuguese route includes the expanded Davidson and Socrates arguments, plus the exponential/hyperbolic comparison; seven math-render assertions passed. Five assertions covered the Socrates addition. No Japanese-script text remains in the Portuguese edition. Mermaid edge structure matches the Japanese source.",
     "limitations": "This is an isolated article build, not a full-site integration build. Hugo emitted missing Portuguese theme-string warnings. No browser visual, accessibility, or deployed-page review was performed."
   }
 }
