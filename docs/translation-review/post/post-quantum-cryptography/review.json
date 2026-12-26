@@ -3,19 +3,19 @@
   "reviews": {
     "post/post-quantum-cryptography/index.ar.md": {
       "source": "post/post-quantum-cryptography/index.md",
-      "sourceHash": "d0ef33bbbad8da7a56c11cb4a72023fec1c7865302e18a6ea9a74ffe7bb51a8f",
-      "translationHash": "30295fc2de2bd66732424429eb5bbb9ae6ccdce149e7f723876b7e985078092e",
+      "sourceHash": "5b024d02b32a0019bde4e86996e36fbd5d83506ad08d95d50cc823739a3ba542",
+      "translationHash": "3c32e4bf413daefa5f81e65d226f7427eb9314e80d49bd3831852a93fac4c92c",
       "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "部分範囲のみ。公開鍵と共通鍵、ショアの影響範囲、NP困難性と個別方式、MQ・符号ベース方式、QKD、PQC実装形態、ML-KEM、NIST状況、リスク別移行案内を照合。記事全体は未確認。"
+          "note": "部分範囲のみ。公開鍵と共通鍵、ショア、格子問題、NP困難性と個別方式、MQ・符号ベース方式、QKD、PQC実装形態、ML-KEM、NIST状況、リスク別移行を照合。記事全体は未確認。"
         },
         "terminology": {
           "status": "checked",
-          "note": "対象節の公開鍵・共通鍵、PQC、最悪ケース、MQ、シンドローム復号、McEliece、QKD、ML-KEM/KEM、HQC/FALCON/FIPS 206の用語を照合。その他は未確認。"
+          "note": "格子点探索と最短・最近ベクトル問題、LWE、最悪ケース、MQ、シンドローム復号、McEliece、QKD、KEM/共有秘密、HQC/FALCON/FIPS 206の用語を対象節で照合。その他は未確認。"
         },
         "mathematics": {
           "status": "not_applicable",
@@ -38,19 +38,19 @@
     },
     "post/post-quantum-cryptography/index.de.md": {
       "source": "post/post-quantum-cryptography/index.md",
-      "sourceHash": "d0ef33bbbad8da7a56c11cb4a72023fec1c7865302e18a6ea9a74ffe7bb51a8f",
-      "translationHash": "e401261c5b80ed9616d7882f86ca297f8b210de8d50d77e24214933c442eea76",
+      "sourceHash": "5b024d02b32a0019bde4e86996e36fbd5d83506ad08d95d50cc823739a3ba542",
+      "translationHash": "f70f4545863807c7e8b5021ee1e48943d06f62f07f0dd5aeff30d06f37a3204f",
       "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "部分範囲のみ。公開鍵と共通鍵、ショアの影響範囲、NP困難性と個別方式、MQ・符号ベース方式、QKD、PQC実装形態、ML-KEM、NIST状況、リスク別移行案内を照合。記事全体は未確認。"
+          "note": "部分範囲のみ。公開鍵と共通鍵、ショア、格子問題、NP困難性と個別方式、MQ・符号ベース方式、QKD、PQC実装形態、ML-KEM、NIST状況、リスク別移行を照合。記事全体は未確認。"
         },
         "terminology": {
           "status": "checked",
-          "note": "対象節の公開鍵・共通鍵、PQC、最悪ケース、MQ、シンドローム復号、McEliece、QKD、ML-KEM/KEM、HQC/FALCON/FIPS 206の用語を照合。その他は未確認。"
+          "note": "格子点探索と最短・最近ベクトル問題、LWE、最悪ケース、MQ、シンドローム復号、McEliece、QKD、KEM/共有秘密、HQC/FALCON/FIPS 206の用語を対象節で照合。その他は未確認。"
         },
         "mathematics": {
           "status": "not_applicable",
@@ -73,19 +73,19 @@
     },
     "post/post-quantum-cryptography/index.en.md": {
       "source": "post/post-quantum-cryptography/index.md",
-      "sourceHash": "d0ef33bbbad8da7a56c11cb4a72023fec1c7865302e18a6ea9a74ffe7bb51a8f",
-      "translationHash": "b46d11223d167dcafad015b9f213c05be782adaee2336557e3037a8fdf5e6a70",
+      "sourceHash": "5b024d02b32a0019bde4e86996e36fbd5d83506ad08d95d50cc823739a3ba542",
+      "translationHash": "3024c74fbc6d0874cee7c129cfed0727dec87f15b0f060bf6e4a757da44fff2c",
       "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "部分範囲のみ。公開鍵と共通鍵、ショアの影響範囲、NP困難性と個別方式、MQ・符号ベース方式、QKD、PQC実装形態、ML-KEM、NIST状況、リスク別移行案内を照合。記事全体は未確認。"
+          "note": "部分範囲のみ。公開鍵と共通鍵、ショア、格子問題、NP困難性と個別方式、MQ・符号ベース方式、QKD、PQC実装形態、ML-KEM、NIST状況、リスク別移行を照合。記事全体は未確認。"
         },
         "terminology": {
           "status": "checked",
-          "note": "対象節の公開鍵・共通鍵、PQC、最悪ケース、MQ、シンドローム復号、McEliece、QKD、ML-KEM/KEM、HQC/FALCON/FIPS 206の用語を照合。その他は未確認。"
+          "note": "格子点探索と最短・最近ベクトル問題、LWE、最悪ケース、MQ、シンドローム復号、McEliece、QKD、KEM/共有秘密、HQC/FALCON/FIPS 206の用語を対象節で照合。その他は未確認。"
         },
         "mathematics": {
           "status": "not_applicable",
@@ -108,19 +108,19 @@
     },
     "post/post-quantum-cryptography/index.es.md": {
       "source": "post/post-quantum-cryptography/index.md",
-      "sourceHash": "d0ef33bbbad8da7a56c11cb4a72023fec1c7865302e18a6ea9a74ffe7bb51a8f",
-      "translationHash": "d813298642c349d0e569bc97bd5feb1a4f5f0fd9b7ae3f474b819d837738e611",
+      "sourceHash": "5b024d02b32a0019bde4e86996e36fbd5d83506ad08d95d50cc823739a3ba542",
+      "translationHash": "7e8df49121bf920736d991d0baef9b5bc37f3a3029e966c625e2fea5032305c3",
       "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "部分範囲のみ。公開鍵と共通鍵、ショアの影響範囲、NP困難性と個別方式、MQ・符号ベース方式、QKD、PQC実装形態、ML-KEM、NIST状況、リスク別移行案内を照合。記事全体は未確認。"
+          "note": "部分範囲のみ。公開鍵と共通鍵、ショア、格子問題、NP困難性と個別方式、MQ・符号ベース方式、QKD、PQC実装形態、ML-KEM、NIST状況、リスク別移行を照合。記事全体は未確認。"
         },
         "terminology": {
           "status": "checked",
-          "note": "対象節の公開鍵・共通鍵、PQC、最悪ケース、MQ、シンドローム復号、McEliece、QKD、ML-KEM/KEM、HQC/FALCON/FIPS 206の用語を照合。その他は未確認。"
+          "note": "格子点探索と最短・最近ベクトル問題、LWE、最悪ケース、MQ、シンドローム復号、McEliece、QKD、KEM/共有秘密、HQC/FALCON/FIPS 206の用語を対象節で照合。その他は未確認。"
         },
         "mathematics": {
           "status": "not_applicable",
@@ -143,19 +143,19 @@
     },
     "post/post-quantum-cryptography/index.fr.md": {
       "source": "post/post-quantum-cryptography/index.md",
-      "sourceHash": "d0ef33bbbad8da7a56c11cb4a72023fec1c7865302e18a6ea9a74ffe7bb51a8f",
-      "translationHash": "84ca80a638750fb6183f32abfa24d9c5a8064fbf1b9eb18c86c73416266e73d5",
+      "sourceHash": "5b024d02b32a0019bde4e86996e36fbd5d83506ad08d95d50cc823739a3ba542",
+      "translationHash": "7c2fc725142fc7cfc4f1e8293bec73bd93800778c1554d674872636cd0fb3b29",
       "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "部分範囲のみ。公開鍵と共通鍵、ショアの影響範囲、NP困難性と個別方式、MQ・符号ベース方式、QKD、PQC実装形態、ML-KEM、NIST状況、リスク別移行案内を照合。記事全体は未確認。"
+          "note": "部分範囲のみ。公開鍵と共通鍵、ショア、格子問題、NP困難性と個別方式、MQ・符号ベース方式、QKD、PQC実装形態、ML-KEM、NIST状況、リスク別移行を照合。記事全体は未確認。"
         },
         "terminology": {
           "status": "checked",
-          "note": "対象節の公開鍵・共通鍵、PQC、最悪ケース、MQ、シンドローム復号、McEliece、QKD、ML-KEM/KEM、HQC/FALCON/FIPS 206の用語を照合。その他は未確認。"
+          "note": "格子点探索と最短・最近ベクトル問題、LWE、最悪ケース、MQ、シンドローム復号、McEliece、QKD、KEM/共有秘密、HQC/FALCON/FIPS 206の用語を対象節で照合。その他は未確認。"
         },
         "mathematics": {
           "status": "not_applicable",
@@ -178,19 +178,19 @@
     },
     "post/post-quantum-cryptography/index.hi.md": {
       "source": "post/post-quantum-cryptography/index.md",
-      "sourceHash": "d0ef33bbbad8da7a56c11cb4a72023fec1c7865302e18a6ea9a74ffe7bb51a8f",
-      "translationHash": "4fd400cc18199a8ea83168b761854b5b16e53c54b93e1f7ec0c6e7ade3dfbe8e",
+      "sourceHash": "5b024d02b32a0019bde4e86996e36fbd5d83506ad08d95d50cc823739a3ba542",
+      "translationHash": "e82cd3dfd3867a64179467f565ee642125272e82a0f4bdd1f208476152d1d455",
       "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "部分範囲のみ。公開鍵と共通鍵、ショアの影響範囲、NP困難性と個別方式、MQ・符号ベース方式、QKD、PQC実装形態、ML-KEM、NIST状況、リスク別移行案内を照合。記事全体は未確認。"
+          "note": "部分範囲のみ。公開鍵と共通鍵、ショア、格子問題、NP困難性と個別方式、MQ・符号ベース方式、QKD、PQC実装形態、ML-KEM、NIST状況、リスク別移行を照合。記事全体は未確認。"
         },
         "terminology": {
           "status": "checked",
-          "note": "対象節の公開鍵・共通鍵、PQC、最悪ケース、MQ、シンドローム復号、McEliece、QKD、ML-KEM/KEM、HQC/FALCON/FIPS 206の用語を照合。その他は未確認。"
+          "note": "格子点探索と最短・最近ベクトル問題、LWE、最悪ケース、MQ、シンドローム復号、McEliece、QKD、KEM/共有秘密、HQC/FALCON/FIPS 206の用語を対象節で照合。その他は未確認。"
         },
         "mathematics": {
           "status": "not_applicable",
@@ -213,19 +213,19 @@
     },
     "post/post-quantum-cryptography/index.id.md": {
       "source": "post/post-quantum-cryptography/index.md",
-      "sourceHash": "d0ef33bbbad8da7a56c11cb4a72023fec1c7865302e18a6ea9a74ffe7bb51a8f",
-      "translationHash": "7d13b110b2e846cf1362a6b9ba8e933ae6a302dc809381b7d0e47e741d9b2079",
+      "sourceHash": "5b024d02b32a0019bde4e86996e36fbd5d83506ad08d95d50cc823739a3ba542",
+      "translationHash": "9c7b5e3cf99d5499da3c1c660e8508978cdd2a1b45df0469848977626f938f2b",
       "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "部分範囲のみ。公開鍵と共通鍵、ショアの影響範囲、NP困難性と個別方式、MQ・符号ベース方式、QKD、PQC実装形態、ML-KEM、NIST状況、リスク別移行案内を照合。記事全体は未確認。"
+          "note": "部分範囲のみ。公開鍵と共通鍵、ショア、格子問題、NP困難性と個別方式、MQ・符号ベース方式、QKD、PQC実装形態、ML-KEM、NIST状況、リスク別移行を照合。記事全体は未確認。"
         },
         "terminology": {
           "status": "checked",
-          "note": "対象節の公開鍵・共通鍵、PQC、最悪ケース、MQ、シンドローム復号、McEliece、QKD、ML-KEM/KEM、HQC/FALCON/FIPS 206の用語を照合。その他は未確認。"
+          "note": "格子点探索と最短・最近ベクトル問題、LWE、最悪ケース、MQ、シンドローム復号、McEliece、QKD、KEM/共有秘密、HQC/FALCON/FIPS 206の用語を対象節で照合。その他は未確認。"
         },
         "mathematics": {
           "status": "not_applicable",
@@ -248,19 +248,19 @@
     },
     "post/post-quantum-cryptography/index.ko.md": {
       "source": "post/post-quantum-cryptography/index.md",
-      "sourceHash": "d0ef33bbbad8da7a56c11cb4a72023fec1c7865302e18a6ea9a74ffe7bb51a8f",
-      "translationHash": "db29755f718b78c8a690b5feb7a41f986e167d78ce4054fc35accaf22e8c82f5",
+      "sourceHash": "5b024d02b32a0019bde4e86996e36fbd5d83506ad08d95d50cc823739a3ba542",
+      "translationHash": "894b1317b05c06da82343c03634558676c3d47a2d012babac75ca087315f746e",
       "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "部分範囲のみ。公開鍵と共通鍵、ショアの影響範囲、NP困難性と個別方式、MQ・符号ベース方式、QKD、PQC実装形態、ML-KEM、NIST状況、リスク別移行案内を照合。記事全体は未確認。"
+          "note": "部分範囲のみ。公開鍵と共通鍵、ショア、格子問題、NP困難性と個別方式、MQ・符号ベース方式、QKD、PQC実装形態、ML-KEM、NIST状況、リスク別移行を照合。記事全体は未確認。"
         },
         "terminology": {
           "status": "checked",
-          "note": "対象節の公開鍵・共通鍵、PQC、最悪ケース、MQ、シンドローム復号、McEliece、QKD、ML-KEM/KEM、HQC/FALCON/FIPS 206の用語を照合。その他は未確認。"
+          "note": "格子点探索と最短・最近ベクトル問題、LWE、最悪ケース、MQ、シンドローム復号、McEliece、QKD、KEM/共有秘密、HQC/FALCON/FIPS 206の用語を対象節で照合。その他は未確認。"
         },
         "mathematics": {
           "status": "not_applicable",
@@ -283,19 +283,19 @@
     },
     "post/post-quantum-cryptography/index.pt.md": {
       "source": "post/post-quantum-cryptography/index.md",
-      "sourceHash": "d0ef33bbbad8da7a56c11cb4a72023fec1c7865302e18a6ea9a74ffe7bb51a8f",
-      "translationHash": "aa6b8fadd7c0418ab95b4f5207635f6cfad2e3474c5ccf655649810f488c4efc",
+      "sourceHash": "5b024d02b32a0019bde4e86996e36fbd5d83506ad08d95d50cc823739a3ba542",
+      "translationHash": "59fe5654fb1f9d774374c53a489f64b187d04749e07d1c89b391725278849126",
       "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "部分範囲のみ。公開鍵と共通鍵、ショアの影響範囲、NP困難性と個別方式、MQ・符号ベース方式、QKD、PQC実装形態、ML-KEM、NIST状況、リスク別移行案内を照合。記事全体は未確認。"
+          "note": "部分範囲のみ。公開鍵と共通鍵、ショア、格子問題、NP困難性と個別方式、MQ・符号ベース方式、QKD、PQC実装形態、ML-KEM、NIST状況、リスク別移行を照合。記事全体は未確認。"
         },
         "terminology": {
           "status": "checked",
-          "note": "対象節の公開鍵・共通鍵、PQC、最悪ケース、MQ、シンドローム復号、McEliece、QKD、ML-KEM/KEM、HQC/FALCON/FIPS 206の用語を照合。その他は未確認。"
+          "note": "格子点探索と最短・最近ベクトル問題、LWE、最悪ケース、MQ、シンドローム復号、McEliece、QKD、KEM/共有秘密、HQC/FALCON/FIPS 206の用語を対象節で照合。その他は未確認。"
         },
         "mathematics": {
           "status": "not_applicable",
@@ -318,19 +318,19 @@
     },
     "post/post-quantum-cryptography/index.ru.md": {
       "source": "post/post-quantum-cryptography/index.md",
-      "sourceHash": "d0ef33bbbad8da7a56c11cb4a72023fec1c7865302e18a6ea9a74ffe7bb51a8f",
-      "translationHash": "53dd61754b5413a7a8552d0805c41224b323d65f1c1ef4293396952d43f4aeec",
+      "sourceHash": "5b024d02b32a0019bde4e86996e36fbd5d83506ad08d95d50cc823739a3ba542",
+      "translationHash": "a0c03e3e4068fbe88f4d7e92acb13176f7924ec919ad3914ac11b61c6f4f1cd5",
       "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "部分範囲のみ。公開鍵と共通鍵、ショアの影響範囲、NP困難性と個別方式、MQ・符号ベース方式、QKD、PQC実装形態、ML-KEM、NIST状況、リスク別移行案内を照合。記事全体は未確認。"
+          "note": "部分範囲のみ。公開鍵と共通鍵、ショア、格子問題、NP困難性と個別方式、MQ・符号ベース方式、QKD、PQC実装形態、ML-KEM、NIST状況、リスク別移行を照合。記事全体は未確認。"
         },
         "terminology": {
           "status": "checked",
-          "note": "対象節の公開鍵・共通鍵、PQC、最悪ケース、MQ、シンドローム復号、McEliece、QKD、ML-KEM/KEM、HQC/FALCON/FIPS 206の用語を照合。その他は未確認。"
+          "note": "格子点探索と最短・最近ベクトル問題、LWE、最悪ケース、MQ、シンドローム復号、McEliece、QKD、KEM/共有秘密、HQC/FALCON/FIPS 206の用語を対象節で照合。その他は未確認。"
         },
         "mathematics": {
           "status": "not_applicable",
@@ -353,19 +353,19 @@
     },
     "post/post-quantum-cryptography/index.zh-cn.md": {
       "source": "post/post-quantum-cryptography/index.md",
-      "sourceHash": "d0ef33bbbad8da7a56c11cb4a72023fec1c7865302e18a6ea9a74ffe7bb51a8f",
-      "translationHash": "7dcb22b48eccfde7404dc4ed41adf4a8385455355f9b93763f453992d41e7cf0",
+      "sourceHash": "5b024d02b32a0019bde4e86996e36fbd5d83506ad08d95d50cc823739a3ba542",
+      "translationHash": "9d7b70df0597f6ee197f38e9ae2d4cb21ec486bd7ea50559ebffa785916ebc91",
       "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "部分範囲のみ。公開鍵と共通鍵、ショアの影響範囲、NP困難性と個別方式、MQ・符号ベース方式、QKD、PQC実装形態、ML-KEM、NIST状況、リスク別移行案内を照合。記事全体は未確認。"
+          "note": "部分範囲のみ。公開鍵と共通鍵、ショア、格子問題、NP困難性と個別方式、MQ・符号ベース方式、QKD、PQC実装形態、ML-KEM、NIST状況、リスク別移行を照合。記事全体は未確認。"
         },
         "terminology": {
           "status": "checked",
-          "note": "対象節の公開鍵・共通鍵、PQC、最悪ケース、MQ、シンドローム復号、McEliece、QKD、ML-KEM/KEM、HQC/FALCON/FIPS 206の用語を照合。その他は未確認。"
+          "note": "格子点探索と最短・最近ベクトル問題、LWE、最悪ケース、MQ、シンドローム復号、McEliece、QKD、KEM/共有秘密、HQC/FALCON/FIPS 206の用語を対象節で照合。その他は未確認。"
         },
         "mathematics": {
           "status": "not_applicable",
@@ -388,19 +388,19 @@
     },
     "post/post-quantum-cryptography/index.zh-tw.md": {
       "source": "post/post-quantum-cryptography/index.md",
-      "sourceHash": "d0ef33bbbad8da7a56c11cb4a72023fec1c7865302e18a6ea9a74ffe7bb51a8f",
-      "translationHash": "7081a387be1b90daf03123e03bd9f746c7a4a30b19addb5b717e11057a6d71b4",
+      "sourceHash": "5b024d02b32a0019bde4e86996e36fbd5d83506ad08d95d50cc823739a3ba542",
+      "translationHash": "5f2a988560cff90c74f3e8e24ae0a64bfaf99092604b375a979a8c8edae5d3c0",
       "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "部分範囲のみ。公開鍵と共通鍵、ショアの影響範囲、NP困難性と個別方式、MQ・符号ベース方式、QKD、PQC実装形態、ML-KEM、NIST状況、リスク別移行案内を照合。記事全体は未確認。"
+          "note": "部分範囲のみ。公開鍵と共通鍵、ショア、格子問題、NP困難性と個別方式、MQ・符号ベース方式、QKD、PQC実装形態、ML-KEM、NIST状況、リスク別移行を照合。記事全体は未確認。"
         },
         "terminology": {
           "status": "checked",
-          "note": "対象節の公開鍵・共通鍵、PQC、最悪ケース、MQ、シンドローム復号、McEliece、QKD、ML-KEM/KEM、HQC/FALCON/FIPS 206の用語を照合。その他は未確認。"
+          "note": "格子点探索と最短・最近ベクトル問題、LWE、最悪ケース、MQ、シンドローム復号、McEliece、QKD、KEM/共有秘密、HQC/FALCON/FIPS 206の用語を対象節で照合。その他は未確認。"
         },
         "mathematics": {
           "status": "not_applicable",

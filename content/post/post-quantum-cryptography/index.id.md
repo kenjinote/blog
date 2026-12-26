@@ -55,7 +55,7 @@ graph LR
 
 ### 1. Kriptografi Berbasis Kisi (Lattice-based Cryptography)
 
-Saat ini, "kriptografi kisi" adalah yang paling menjanjikan dan menjadi arus utama di bidang PQC. Kriptografi kisi mendasarkan keamanannya pada masalah titik-titik yang tersusun teratur (titik kisi) dalam ruang multidimensi. Masalah yang terkenal termasuk "Masalah Vektor Terpendek (SVP: Shortest Vector Problem)" dan "Masalah Pembelajaran dengan Kesalahan (LWE: Learning With Errors)".
+Kisi didefinisikan oleh vektor basis; menemukan sembarang titik kisi bukanlah masalah sulit. Masalah yang relevan mencakup pencarian vektor terpendek atau terdekat beserta varian aproksimasinya. Belum diketahui algoritma klasik maupun kuantum yang efisien untuk contoh berdimensi tinggi terkait. LWE menambahkan galat kecil pada relasi linear di atas medan berhingga, sehingga pemulihan rahasia atau pembedaan sampel berderau menjadi sulit.
 
 **Ringkasan Mekanisme:** 
 Bayangkan titik-titik yang tak terhitung jumlahnya tersusun dalam pola kisi dalam ruang berdimensi sangat tinggi (ratusan hingga ribuan dimensi). Menemukan titik kisi tertentu itu mudah dalam 2 atau 3 dimensi, tetapi pada ratusan dimensi, baik komputer klasik maupun kuantum belum menemukan algoritma untuk menemukannya secara efisien. Secara khusus, masalah LWE memanfaatkan sifat di mana "menambahkan 'kebisingan (kesalahan)' kecil secara sengaja ke dalam sistem persamaan linear membuat sangat sulit untuk menebak variabel aslinya".
@@ -127,7 +127,7 @@ Pada tahun 2024, NIST akhirnya mengumumkan tiga algoritma berikut sebagai Standa
 1. **FIPS 203: ML-KEM (sebelumnya: CRYSTALS-Kyber)** 
    - **Tujuan:** Mekanisme enkapsulasi kunci (KEM) / Pembentukan rahasia bersama
    - **Teknologi Dasar:** Kriptografi Kisi (Module-LWE)
-   - **Karakteristik:** Menawarkan keseimbangan yang sangat baik antara ukuran kunci dan kecepatan, dan berfungsi sebagai pembagian kunci PQC default untuk penggunaan internet umum seperti komunikasi Web (TLS) dan aplikasi pesan yang aman.
+   - **Karakteristik:** FIPS 203 menstandarkan KEM untuk membentuk rahasia bersama. Protokol komunikasi menurunkan kunci simetris dari rahasia tersebut untuk mengenkripsi data. Standar ini dapat digunakan untuk menerapkan PQC pada protokol seperti TLS dan pesan aman.
 
 2. **FIPS 204: ML-DSA (sebelumnya: CRYSTALS-Dilithium)** 
    - **Tujuan:** Tanda Tangan Digital

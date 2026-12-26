@@ -57,7 +57,7 @@ graph LR
 
 ### 1. Criptografía basada en retículos (Lattice-based Cryptography)
 
-Actualmente, la criptografía basada en retículos es la más prometedora y predominante en el campo de la PQC. Su seguridad se fundamenta en problemas relacionados con puntos dispuestos regularmente (puntos de retículo) en espacios multidimensionales. Problemas famosos incluyen el "Problema del Vector Más Corto (SVP)" y el "Aprendizaje con Errores (LWE)".
+Una retícula se define mediante vectores de base; encontrar cualquier punto no es el problema difícil. Son relevantes hallar el vector más corto o más cercano y sus variantes de aproximación. No se conocen algoritmos clásicos ni cuánticos eficientes para las instancias de alta dimensión pertinentes. LWE añade pequeños errores a relaciones lineales sobre un cuerpo finito, lo que dificulta recuperar el secreto o distinguir muestras con ruido.
 
 **Resumen del funcionamiento:** 
 Imagine innumerables puntos dispuestos como una cuadrícula (retículo) en un espacio de altísima dimensión (cientos a miles de dimensiones). Encontrar un punto de retículo específico es fácil en 2 o 3 dimensiones, pero a cientos de dimensiones, no se ha descubierto un algoritmo eficiente para encontrarlo, ni para computadoras clásicas ni cuánticas. El problema LWE, en particular, aprovecha la propiedad de que "si se agrega intencionalmente un pequeño 'ruido (error)' a un sistema de ecuaciones lineales, se vuelve drásticamente más difícil adivinar las variables originales".
@@ -129,7 +129,7 @@ En 2024, el NIST anunció finalmente los siguientes tres algoritmos como Estánd
 1. **FIPS 203: ML-KEM (anteriormente CRYSTALS-Kyber)** 
    - **Uso:** Mecanismo de encapsulación de claves (KEM) / Establecimiento de un secreto compartido
    - **Tecnología base:** Criptografía de retículos (Module-LWE)
-   - **Características:** Excelente equilibrio entre tamaño de clave y velocidad. Actuará como el intercambio de claves PQC predeterminado en aplicaciones comunes de Internet, como la comunicación web (TLS) y las aplicaciones de mensajería segura.
+   - **Características:** FIPS 203 estandariza un KEM para establecer un secreto compartido. El protocolo de comunicación deriva claves simétricas de ese secreto para cifrar los datos. Es una opción normalizada para incorporar PQC a protocolos como TLS y la mensajería segura.
 
 2. **FIPS 204: ML-DSA (anteriormente CRYSTALS-Dilithium)** 
    - **Uso:** Firma digital

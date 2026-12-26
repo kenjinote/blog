@@ -57,7 +57,7 @@ graph LR
 
 ### 1. Lattice-based Cryptography
 
-Currently, "Lattice-based Cryptography" is considered the most promising and mainstream approach in the field of PQC. It bases its security on problems related to points (lattice points) regularly arranged in a multidimensional space. Famous problems include the "Shortest Vector Problem (SVP)" and the "Learning With Errors (LWE) problem."
+A lattice is defined by basis vectors; finding an arbitrary lattice point is not the hard problem. Cryptographically relevant problems include finding a shortest or nearest vector and their approximation variants. No efficient classical or quantum algorithms are known for the relevant high-dimensional instances. LWE adds small errors to linear relations over a finite field, making it difficult to recover the secret or distinguish noisy samples.
 
 **Mechanism Overview:** 
 Imagine countless points arranged in a grid within a very high-dimensional (hundreds to thousands of dimensions) space. Finding a specific lattice point is easy in 2 or 3 dimensions, but in hundreds of dimensions, no efficient algorithm has been found for either classical or quantum computers. The LWE problem, in particular, exploits the property that "if small 'noise (errors)' is intentionally added to a system of linear equations, deducing the original variables becomes drastically harder."
@@ -129,7 +129,7 @@ In 2024, NIST finally published the following three algorithms as official Feder
 1. **FIPS 203: ML-KEM (Formerly: CRYSTALS-Kyber)** 
    - **Use Case:** Key Encapsulation Mechanism (KEM) / Establishment of a shared secret
    - **Underlying Tech:** Lattice-based Cryptography (Module-LWE)
-   - **Features:** It offers an excellent balance of key size and speed, serving as the default PQC key exchange for general internet use, such as web communications (TLS) and secure messaging apps.
+   - **Features:** FIPS 203 standardizes a KEM for establishing a shared secret. The surrounding protocol derives symmetric keys from that secret to encrypt data. It is a standardized option for introducing PQC into protocols such as TLS and secure messaging.
 
 2. **FIPS 204: ML-DSA (Formerly: CRYSTALS-Dilithium)** 
    - **Use Case:** [Digital Signature](https://kenji.blog/en/p/modern-cryptography-public-key-hash-signature/)s

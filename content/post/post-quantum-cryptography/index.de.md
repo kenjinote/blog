@@ -57,7 +57,7 @@ graph LR
 
 ### 1. Gitterbasierte Kryptographie (Lattice-based Cryptography)
 
-Derzeit gilt die "gitterbasierte Kryptographie" als die vielversprechendste und am weitesten verbreitete Methode im Bereich der PQC. Gitterbasierte Kryptographie stützt ihre Sicherheit auf Probleme im Zusammenhang mit regelmäßig angeordneten Punkten (Gitterpunkten) in vieldimensionalen Räumen. Bekannte Probleme sind das "Kürzeste-Vektor-Problem (SVP: Shortest Vector Problem)" und das "Learning With Errors (LWE)"-Problem.
+Ein Gitter wird durch Basisvektoren definiert; irgendeinen Gitterpunkt zu finden ist nicht das schwierige Problem. Kryptografisch relevant sind etwa das Problem des kürzesten oder nächsten Vektors und Näherungsvarianten. Für einschlägige hochdimensionale Fälle sind keine effizienten klassischen oder Quantenalgorithmen bekannt. Bei LWE werden kleinen linearen Beziehungen über einem endlichen Körper Fehler hinzugefügt, sodass Geheimniswiedergewinnung und das Erkennen verrauschter Stichproben schwierig werden.
 
 **Überblick über die Funktionsweise:** 
 Stellen Sie sich unzählige Punkte vor, die in einem gitterartigen Muster in einem Raum mit extrem hoher Dimension (Hunderte bis Tausende von Dimensionen) angeordnet sind. Einen bestimmten Gitterpunkt in zwei oder drei Dimensionen zu finden, ist einfach, aber in Hunderten von Dimensionen wurde noch kein Algorithmus entdeckt, um ihn effizient zu finden, weder mit einem klassischen noch mit einem Quantencomputer. Insbesondere das LWE-Problem nutzt die Eigenschaft, dass "wenn man absichtlich ein kleines 'Rauschen (Fehler)' zu einem System linearer Gleichungen hinzufügt, es drastisch schwieriger wird, die ursprünglichen Variablen zu erraten".
@@ -129,7 +129,7 @@ Im Jahr 2024 veröffentlichte NIST schließlich die folgenden drei Algorithmen a
 1. **FIPS 203: ML-KEM (früher: CRYSTALS-Kyber)** 
    - **Verwendung:** Key Encapsulation Mechanism (KEM) / Etablierung eines gemeinsamen Geheimnisses
    - **Basistechnologie:** Gitterbasierte Kryptographie (Module-LWE)
-   - **Eigenschaften:** Hervorragendes Gleichgewicht zwischen Schlüsselgröße und Geschwindigkeit; dient als Standard-PQC-Schlüsselaustausch für allgemeine Internetanwendungen wie Webkommunikation (TLS) und sichere Messaging-Apps.
+   - **Eigenschaften:** FIPS 203 standardisiert ein KEM zur Etablierung eines gemeinsamen Geheimnisses. Das Kommunikationsprotokoll leitet daraus symmetrische Schlüssel zur Datenverschlüsselung ab. Der Standard kann die PQC-Einführung etwa in TLS und sicherem Messaging unterstützen.
 
 2. **FIPS 204: ML-DSA (früher: CRYSTALS-Dilithium)** 
    - **Verwendung:** Digitale Signatur

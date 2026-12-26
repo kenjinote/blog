@@ -57,7 +57,7 @@ graph LR
 
 ### 1. Cryptographie fondée sur les réseaux (Lattice-based Cryptography)
 
-Actuellement, cette "cryptographie fondée sur les réseaux" est considérée comme la plus prometteuse et constitue la tendance principale dans le domaine de la PQC. La cryptographie sur les réseaux base sa sécurité sur des problèmes liés à des points régulièrement espacés (points de réseau) dans un espace multidimensionnel. Parmi les problèmes célèbres figurent le "problème du vecteur le plus court (SVP : Shortest Vector Problem)" et le "problème d'apprentissage avec erreurs (LWE : Learning With Errors)".
+Un réseau est défini par des vecteurs de base ; trouver un point quelconque n’est pas le problème difficile. Les problèmes pertinents incluent la recherche du vecteur le plus court ou le plus proche et leurs variantes d’approximation. Aucun algorithme classique ou quantique efficace n’est connu pour les instances de grande dimension concernées. LWE ajoute de petites erreurs à des relations linéaires sur un corps fini, compliquant la récupération du secret ou la distinction d’échantillons bruités.
 
 **Aperçu du mécanisme :** 
 Imaginez un nombre infini de points disposés en réseau dans un espace à très haute dimension (des centaines à des milliers de dimensions). Trouver un point de réseau spécifique est facile en 2 ou 3 dimensions, mais avec des centaines de dimensions, aucun algorithme efficace n'a été découvert pour y parvenir, ni pour les ordinateurs classiques ni pour les quantiques. En particulier, le problème LWE exploite la propriété selon laquelle « ajouter intentionnellement un petit "bruit (erreur)" à un système d'équations linéaires rend considérablement plus difficile la déduction des variables originales ».
@@ -129,7 +129,7 @@ En 2024, le NIST a finalement annoncé les trois algorithmes suivants en tant qu
 1. **FIPS 203: ML-KEM (anciennement : CRYSTALS-Kyber)** 
    - **Utilisation :** Mécanisme d'encapsulation de clé (KEM) / Établissement d'un secret partagé
    - **Technologie de base :** Cryptographie fondée sur les réseaux (Module-LWE)
-   - **Caractéristiques :** Excellent équilibre entre la taille de la clé et la vitesse, il servira d'échange de clés PQC par défaut pour des utilisations Internet générales telles que les communications web (TLS) et les applications de messagerie sécurisées.
+   - **Caractéristiques :** FIPS 203 normalise un KEM qui établit un secret partagé. Le protocole de communication dérive de ce secret des clés symétriques pour chiffrer les données. Cette norme peut servir à intégrer la PQC dans des protocoles comme TLS et la messagerie sécurisée.
 
 2. **FIPS 204: ML-DSA (anciennement : CRYSTALS-Dilithium)** 
    - **Utilisation :** Signature numérique

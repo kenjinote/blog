@@ -57,7 +57,7 @@ graph LR
 
 ### 1. Criptografia baseada em reticulados (Lattice-based Cryptography)
 
-Atualmente, esta "criptografia baseada em reticulados" é considerada a mais promissora e é a principal tendência no campo da PQC. A criptografia de reticulados baseia sua segurança em problemas relacionados a pontos dispostos regularmente (pontos de reticulado) em um espaço multidimensional. Problemas famosos incluem o "Problema do Vetor Mais Curto (SVP: Shortest Vector Problem)" e o "Problema de Aprendizado com Erros (LWE: Learning With Errors)".
+Uma rede é definida por vetores de base; encontrar qualquer ponto não é o problema difícil. São relevantes encontrar o vetor mais curto ou mais próximo e suas variantes de aproximação. Não se conhecem algoritmos clássicos ou quânticos eficientes para as instâncias de alta dimensão pertinentes. O LWE acrescenta pequenos erros a relações lineares sobre um corpo finito, dificultando recuperar o segredo ou distinguir amostras ruidosas.
 
 **Visão geral do mecanismo:** 
 Imagine que inumeráveis pontos estão dispostos em forma de grade (reticulado) dentro de um espaço de dimensão muito alta (centenas a milhares de dimensões). Encontrar um ponto de reticulado específico é fácil em 2 ou 3 dimensões, mas quando se trata de centenas de dimensões, ainda não foi descoberto nenhum algoritmo que o encontre de forma eficiente, seja em um computador clássico ou quântico. O problema LWE, em particular, utiliza a propriedade de que "se você adicionar propositalmente um pequeno 'ruído (erro)' a um sistema de equações lineares, torna-se drasticamente mais difícil adivinhar as variáveis originais".
@@ -129,7 +129,7 @@ Em 2024, o NIST finalmente anunciou os seguintes três algoritmos como Padrões 
 1. **FIPS 203: ML-KEM (Nome anterior: CRYSTALS-Kyber)** 
    - **Uso:** Mecanismo de encapsulamento de chaves (KEM) / Estabelecimento de um segredo compartilhado
    - **Tecnologia base:** Criptografia baseada em reticulados (Module-LWE)
-   - **Características:** Oferece um excelente equilíbrio entre o tamanho da chave e a velocidade. Servirá como o compartilhamento de chaves PQC padrão para usos comuns da internet, como comunicação na Web (TLS) e aplicativos de mensagens seguros.
+   - **Características:** O FIPS 203 padroniza um KEM para estabelecer um segredo compartilhado. O protocolo de comunicação deriva desse segredo chaves simétricas para cifrar os dados. É uma opção padronizada para introduzir PQC em protocolos como TLS e mensagens seguras.
 
 2. **FIPS 204: ML-DSA (Nome anterior: CRYSTALS-Dilithium)** 
    - **Uso:** Assinatura digital
