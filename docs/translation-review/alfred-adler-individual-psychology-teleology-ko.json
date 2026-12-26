@@ -5,10 +5,10 @@
       "source": "post/alfred-adler-individual-psychology-teleology/index.md",
       "sourceHash": "cc9ef755ac449833603ef374d85e49f69d520d5a91a8b2b7bd89f1c027aed092",
       "translationHash": "5720ebf9acb5f3703046bb7fdf978ccb537aa66a8143c816bde575260d034259",
-      "reviewedAt": "2026-11-25",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "summary": "일본어 원문과 한국어판 전체를 대조하고, 아들러 상담의 단계 명칭 오류를 바로잡았습니다.",
+      "summary": "Full-section Korean AI re-review against the current Japanese source. Corrected all five remaining uses of the inaccurate “재정위” term to “재정향” for reorientation; checked section coverage and all four Mermaid structures.",
       "checks": {
         "meaning": {
           "status": "checked",
@@ -16,26 +16,33 @@
         },
         "terminology": {
           "status": "checked",
-          "note": "개인심리학, 목적론/원인론, 기관열등성, 열등감/열등 콤플렉스, 우월성 추구, 라이프스타일, 공동체 감각, 인생 과제, 과제의 분리, 용기부여, 초기 회상, 가족 구도, 재정향 용어를 확인했습니다. 한국어 아들러 상담 자료에서도 Reorientation에 ‘재정향’을 사용합니다."
+          "note": "Checked Korean Adlerian psychology terminology throughout, including the five reorientation labels; standardized 재정위 to 재정향 in prose, diagram labels and headings."
         },
         "mathematics": {
-          "status": "checked",
-          "note": "원문과 번역 모두 수식이나 수학 모형은 없습니다. 날짜, 나이 및 숫자 사례를 대조했습니다. 1870년 출생, 1907년 기관열등성 연구, 1902/1910/1911/1912년 연혁, 100점 칭찬 사례, 30곳 이상 아동상담소, 80% 완성도 예시의 값은 유지됩니다."
+          "status": "not_applicable",
+          "note": "Neither this edition nor the Japanese source contains formulas, calculations or quantitative derivations."
         },
         "code": {
           "status": "checked",
-          "note": "Mermaid 4개 도식의 노드·간선 구조가 원문과 일치합니다(7/4, 6/4, 6/6, 4/2). 8개 텍스트 도식의 순서와 내용도 대조했습니다. 실행 가능한 코드는 없습니다."
+          "note": "No executable code occurs. The eight text figures and four Mermaid diagrams are present; the four Mermaid directed edge structures match the Japanese source."
         },
         "links": {
-          "status": "not_applicable",
-          "note": "원문과 한국어판 모두 확인 대상인 하이퍼링크나 참고문헌 절이 없습니다."
+          "status": "checked",
+          "note": "Neither current edition contains Markdown link destinations, raw URLs or a bibliography section."
         }
       },
       "limitations": [
-        "Codex의 AI 교정이며 인간 또는 한국어 원어민 검수를 대체하지 않습니다.",
-        "원문 자체에 인용이 없는 역사·심리학·과학적 주장이 있습니다. 이 검토는 번역 대조이며 주장의 독립적인 사실 검증은 아닙니다.",
-        "수정 후 Hugo 프로덕션 빌드와 254개 페이지의 다국어 hreflang/사이드바 검사를 통과했습니다. 공개 및 배포 후 검증은 아직이며, 이 문서의 다른 8개 언어와 전 사이트 리뷰 대기열은 미검토입니다."
-      ]
+        "AI review by Codex; no human or native-Korean editor has certified idiom or specialized terminology.",
+        "Historical and psychological claims were compared to the Japanese source and not independently fact-checked.",
+        "The isolated Hugo build rendered all 13 translated article routes. Full-site integration, public deployment and post-publication confirmation remain pending; other translations and the wider review queue remain."
+      ],
+      "renderVerification": {
+        "date": "2026-12-26",
+        "tool": "Hugo v0.139.0 extended; isolated article content bundle; production minified build",
+        "result": "Exit 0; Japanese source and all 12 translations rendered (13 article routes).",
+        "checks": "Korean and Hindi routes include the corrected terminology; all four Mermaid diagrams retain matching directed structures.",
+        "limitations": "The isolated build emitted expected missing search/archive and Portuguese theme-string warnings. No full-site integration, browser accessibility review or public post-publication confirmation."
+      }
     }
   }
 }

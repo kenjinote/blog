@@ -4,11 +4,11 @@
     "post/alfred-adler-individual-psychology-teleology/index.hi.md": {
       "source": "post/alfred-adler-individual-psychology-teleology/index.md",
       "sourceHash": "cc9ef755ac449833603ef374d85e49f69d520d5a91a8b2b7bd89f1c027aed092",
-      "translationHash": "6c20d48a52f1f463dffe214ccfa8343e161ea94a1491d4bd2b155b89ad6f6719",
-      "reviewedAt": "2026-11-25",
+      "translationHash": "c247babe7e370736f7d24984742b8a6b0b4c43b2b573da0da39e1322d4ed317a",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "summary": "पूरे हिंदी अनुवाद को जापानी स्रोत से मिलाया और दो भ्रामक शब्दावली विकल्प सुधारे।",
+      "summary": "Full-section Hindi AI re-review against the current Japanese source. Corrected the mistranslation of pragmatism as utilitarianism and replaced the misleading “family constellation” rendering with a clear family-structure term; checked section coverage and all four Mermaid structures.",
       "checks": {
         "meaning": {
           "status": "checked",
@@ -16,26 +16,33 @@
         },
         "terminology": {
           "status": "checked",
-          "note": "व्यक्तिगत मनोविज्ञान, कारणवाद/उद्देश्यवाद, अंग हीनता, हीन भावना/हीनता ग्रंथि, श्रेष्ठता की खोज, जीवन शैली, सामुदायिक भावना, जीवन के कार्य, कार्यों का पृथक्करण, प्रोत्साहन, प्रारंभिक स्मृतियाँ, पारिवारिक संरचना और पुनरभिविन्यास शब्द जाँचे। Pragmatism के लिए प्रयोजनवाद चुना, जो हिंदी दर्शन-स्रोतों में प्रयुक्त रूप है; Family Constellation में परिवार के संबंधों व जन्मक्रम की संरचना अभिप्रेत है।"
+          "note": "Checked Hindi renderings of Adlerian terms, including प्रयोजनवाद for pragmatism and पारिवारिक संरचना for Family Constellation; removed उपयोगितावादी दर्शन and पारिवारिक नक्षत्र."
         },
         "mathematics": {
-          "status": "checked",
-          "note": "दोनों संस्करणों में समीकरण या गणितीय मॉडल नहीं हैं। तिथियाँ, उम्र और संख्यात्मक उदाहरण जाँचे: 1870 जन्म, 1907 अंग-अधीनता अध्ययन, 1902/1910/1911/1912 की कालरेखा, 100 अंक, 30 से अधिक क्लीनिक और 80% उदाहरण में कोई संख्यात्मक परिवर्तन नहीं मिला।"
+          "status": "not_applicable",
+          "note": "Neither this edition nor the Japanese source contains formulas, calculations or quantitative derivations."
         },
         "code": {
           "status": "checked",
-          "note": "चारों Mermaid आरेखों में नोड और संबंध स्रोत के अनुरूप हैं (7/4, 6/4, 6/6, 4/2)। आठ पाठ-आधारित आरेखों की विषयवस्तु और क्रम जाँचे। संशोधित शब्दावली को शीर्षक, गद्य, सारणी और आरेख के सभी संबंधित स्थानों पर लागू किया। कोई executable code नहीं है।"
+          "note": "No executable code occurs. The eight text figures and four Mermaid diagrams are present; the four Mermaid directed edge structures match the Japanese source."
         },
         "links": {
-          "status": "not_applicable",
-          "note": "जापानी स्रोत और हिंदी अनुवाद में तुलना योग्य hyperlink targets या bibliography section नहीं हैं।"
+          "status": "checked",
+          "note": "Neither current edition contains Markdown link destinations, raw URLs or a bibliography section."
         }
       },
       "limitations": [
-        "यह Codex की AI proofreading है; किसी मानव या हिंदी के native speaker से प्रमाणित नहीं।",
-        "मूल लेख में बिना citations वाले इतिहास, मनोविज्ञान और विज्ञान संबंधी दावे हैं; यह समीक्षा केवल अनुवाद को मूल से मिलाती है, दावों की स्वतंत्र तथ्य-जाँच नहीं करती।",
-        "सुधार के बाद Hugo production build और 254 पृष्ठों की बहुभाषी hreflang/sidebar जाँच सफल हुई। सार्वजनिक प्रकाशन और प्रकाशन-पश्चात सत्यापन बाकी हैं; इस लेख के छह अन्य अनुवाद तथा व्यापक साइट कतार की समीक्षा बाकी है।"
-      ]
+        "AI review by Codex; no human or native-Hindi editor has certified idiom or specialized terminology.",
+        "Historical and psychological claims were compared to the Japanese source and not independently fact-checked.",
+        "The isolated Hugo build rendered all 13 translated article routes. Full-site integration, public deployment and post-publication confirmation remain pending; other translations and the wider review queue remain."
+      ],
+      "renderVerification": {
+        "date": "2026-12-26",
+        "tool": "Hugo v0.139.0 extended; isolated article content bundle; production minified build",
+        "result": "Exit 0; Japanese source and all 12 translations rendered (13 article routes).",
+        "checks": "Korean and Hindi routes include the corrected terminology; all four Mermaid diagrams retain matching directed structures.",
+        "limitations": "The isolated build emitted expected missing search/archive and Portuguese theme-string warnings. No full-site integration, browser accessibility review or public post-publication confirmation."
+      }
     }
   }
 }

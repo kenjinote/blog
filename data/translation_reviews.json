@@ -25255,14 +25255,14 @@
     },
     "post/alfred-adler-individual-psychology-teleology/index.ko.md": {
       "source": "post/alfred-adler-individual-psychology-teleology/index.md",
-      "reviewedAt": "2026-11-25",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "sourceHash": "cc9ef755ac449833603ef374d85e49f69d520d5a91a8b2b7bd89f1c027aed092",
       "translationHash": "5720ebf9acb5f3703046bb7fdf978ccb537aa66a8143c816bde575260d034259",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/alfred-adler-individual-psychology-teleology-ko.json",
-      "evidenceHash": "411b10cd7308197d3deddbbcb3eb47adaba05905053d42d614b6b1d830524f06",
-      "scopeIncomplete": true
+      "evidenceHash": "2f4fe0e3ea674a03e34ad54b709eeb131f18b6e1fad1277f6e4650f42164dbee",
+      "scopeIncomplete": false
     },
     "post/alfred-adler-individual-psychology-teleology/index.pt.md": {
       "source": "post/alfred-adler-individual-psychology-teleology/index.md",
@@ -25286,14 +25286,14 @@
     },
     "post/alfred-adler-individual-psychology-teleology/index.hi.md": {
       "source": "post/alfred-adler-individual-psychology-teleology/index.md",
-      "reviewedAt": "2026-11-25",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "sourceHash": "cc9ef755ac449833603ef374d85e49f69d520d5a91a8b2b7bd89f1c027aed092",
-      "translationHash": "6c20d48a52f1f463dffe214ccfa8343e161ea94a1491d4bd2b155b89ad6f6719",
+      "translationHash": "c247babe7e370736f7d24984742b8a6b0b4c43b2b573da0da39e1322d4ed317a",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/alfred-adler-individual-psychology-teleology-hi.json",
-      "evidenceHash": "abc5a1891ccca21294cc11bcdf59b1783171439a3e889499f99bf271d5166422",
-      "scopeIncomplete": true
+      "evidenceHash": "73350fe2109c4e8698bf17a5e2c2504c9dad12b0cc418603bf5b2efc869c6876",
+      "scopeIncomplete": false
     },
     "post/alfred-adler-individual-psychology-teleology/index.fr.md": {
       "source": "post/alfred-adler-individual-psychology-teleology/index.md",
