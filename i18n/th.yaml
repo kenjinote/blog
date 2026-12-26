@@ -68,3 +68,5 @@ footer:
 
     designedBy:
         other: ธีม {{ .Theme }} ออกแบบโดย {{ .DesignedBy }}
+    privacyPolicy:
+        other: นโยบายความเป็นส่วนตัว
