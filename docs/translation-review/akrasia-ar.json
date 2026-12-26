@@ -4,7 +4,7 @@
     "post/akrasia-weakness-of-will-socrates-aristotle-davidson-practical-rationality/index.ar.md": {
       "source": "post/akrasia-weakness-of-will-socrates-aristotle-davidson-practical-rationality/index.ja.md",
       "sourceHash": "3cc6aee21d672cd63ca83085f9a08799af9d2906378767d5a2f08be61b451e1c",
-      "translationHash": "da20470ed2790e9eb8cae1bbb2fe39267441a93faba555f9f1e319192f0874ea",
+      "translationHash": "f5c54c5dab82c635bb92a1ab64818136b6b38e24cd2eb215ed960edfd1157845",
       "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -12,11 +12,11 @@
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Targeted re-review against the current Japanese source. Restored the missing Holton three-case comparison, Rorty’s four possible breakdown stages, Mele’s attention/Hot-Cool account, and a four-point conclusion. Full article-wide comparison against this source revision remains pending. Supplemental 2026-12-26 comparison covered the complete Davidson argument: restored P1/P2/P3 definitions, the Hempel probability analogy, conflicting r1/r2 reasons, total-evidence and all-out judgments, and the Principle of Continence/mental partitioning. Other article sections still require a full comparison."
+          "note": "The 2026-12-26 pass expanded Socrates’ common value scale, apparent contradiction in choosing pleasure while knowing the worse, temporal-perspective illusion, and art of measurement. It also restored Aristotle’s two akrasia subtypes, possession versus active exercise of knowledge, and the perceptual-premise mechanism in the practical syllogism. Earlier additions covered Holton, Rorty, and Mele; supplemental comparison covered the complete Davidson argument. Other article sections still require comparison against the exact current source."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked Arabic terminology in the additions for akrasia, weakness of will, Holton’s resolutions/reconsideration, Rorty’s practical-reasoning stages, Mele’s attentional focus, hot/cool representations, and bundling. Supplemental 2026-12-26: checked localized terminology for the inconsistent triad, prima facie and all-out judgments, total available reasons, Principle of Continence, and non-rational mental causation."
+          "note": "Checked Arabic terminology in the additions for akrasia, weakness of will, Holton’s resolutions/reconsideration, Rorty’s practical-reasoning stages, Mele’s attentional focus, hot/cool representations, and bundling. Supplemental 2026-12-26: checked localized terminology for the inconsistent triad, prima facie and all-out judgments, total available reasons, Principle of Continence, and non-rational mental causation. New additions checked Greek terms and Arabic wording for commensurable value, akrasia subtypes, possession versus exercise of knowledge, practical-syllogism universal and perceptual premises."
         },
         "mathematics": {
           "status": "checked",
@@ -31,10 +31,10 @@
           "note": "Restored the 14 bibliography entries and compared their author/title/publication details with the current Japanese source. Hyperlinked destinations elsewhere in the article remain to be rechecked."
         }
       },
-      "summary": "Targeted AI re-review of current-source material missing from the Arabic edition: restored the Holton comparison, Rorty/Mele discussion, exponential value-ratio explanation, t=4 table row, general bundling formula, conclusion, and source-aligned 14-item bibliography. Supplemental AI re-review on 2026-12-26 expanded the Davidson section to preserve the current Japanese source’s P1/P2/P3 definitions, probability analogy, conflicting reasons, conditional versus unconditional judgments, and Continence principle. This remains a partial article-wide review.",
+      "summary": "Targeted AI re-review of current-source material missing from the Arabic edition. The 2026-12-26 pass expanded the Socrates argument and Aristotle’s knowledge/practical-syllogism explanation. Davidson was also re-reviewed in full. Holton, Rorty/Mele, selected discounting math, conclusion, and 14 references had prior targeted review. Article-wide comparison remains incomplete.",
       "limitations": [
         "Review performed by Codex (AI); no human or native-language editor has certified idiom or specialized philosophical terminology.",
-        "This pass compared the complete Davidson section. All other article sections still require comparison against the exact current Japanese source.",
+        "The 2026-12-26 additions compare the Socrates and Aristotle material. Other article sections still require comparison against the exact current Japanese source.",
         "The two Mermaid diagrams were checked structurally but not rendered in a browser; accessible and visual review remains pending.",
         "Hyperlinked destinations and public deployed-page verification remain pending."
       ]
@@ -45,7 +45,7 @@
     "tool": "Hugo v0.139.0 extended",
     "scope": "Isolated content slice rendered the Japanese source and 12 existing translations (13 article routes; no Thai translation file exists for this article).",
     "result": "Exit 0; all 13 article routes rendered.",
-    "checks": "The revised localized Davidson section appears in its language route. Four formal judgment expressions and both Mermaid flowcharts were compared against the Japanese source.",
+    "checks": "The isolated Hugo build rendered the Japanese source and 12 existing translations (13 article routes). The updated Arabic Socrates and Aristotle sections appeared in the Arabic route; eight rendered-output assertions passed. The Davidson formulas and both Mermaid flowcharts were previously compared against the Japanese source.",
     "limitations": "This is an isolated article build, not a full-site integration build. Hugo emitted missing Portuguese theme-string warnings. No browser visual, accessibility, or deployed-page review was performed."
   }
 }
