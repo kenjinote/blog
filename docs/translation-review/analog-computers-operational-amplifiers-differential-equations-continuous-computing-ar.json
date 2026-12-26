@@ -4,38 +4,46 @@
     "post/analog-computers-operational-amplifiers-differential-equations-continuous-computing/index.ar.md": {
       "source": "post/analog-computers-operational-amplifiers-differential-equations-continuous-computing/index.ja.md",
       "sourceHash": "1efc7e026408df4db6d2b2d8825ae8807522f5504846e8c52bfd1534bc8f3451",
-      "translationHash": "15d0ee74ba597554c75c38e0da2f6669d38df405929ca897ad0992c9e2cde3d3",
-      "reviewedAt": "2026-11-25",
+      "translationHash": "9eea0420e2a588528df4c2f4c07af1330015039e5b556dde72e5f9683ef7bfc3",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "summary": "قارنت الترجمة العربية كاملة بالأصل الياباني وأكملت المقاطع التي كانت مختصرة أو غائبة، مع ضبط هيكل الفصول والرسوم والمعادلات.",
+      "summary": "Full-section AI re-review against the current Japanese source. Restored the missing scaling and nonlinear-operation discussion, Apollo hybrid-computer history, complete 21st-century revival sections and conclusion. Rechecked the op-amp derivations, oscillator model, noise and ENOB comparison, crossbar equations, and diagram structures.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "طوبقت المقدمة والفصول الثمانية ومحتواها: السلالة الميكانيكية، المضخم العملياتي، حل المعادلات، التقييس والعمليات غير الخطية، الضوضاء والدقة، الحواسيب الهجينة في أبولو، الحوسبة التناظرية الحديثة والخاتمة. أُضيفت تفاصيل كانت مفقودة عن تقييس السعة والزمن، عناصر الحساب غير الخطي، shot noise وانجراف المكامل، ENOB وكلفة الدقة، أدوار الحاسوب الهجين ومراكز محاكاة أبولو، ومصفوفات التقاطع والختام."
+          "note": "Compared all eight top-level sections and twelve subsections against the current Japanese source: mechanical integrators; op-amp and virtual ground; summing and Miller integration; Kelvin bootstrap solution of the damped oscillator; amplitude/time scaling and nonlinear operators; thermal noise and precision; Apollo hybrid computers; in-memory AI, photonics, neuromorphic circuits, Neural ODE and Ising machines; conclusion. Restored missing scaling/nonlinear content, Apollo history, modern-revival explanations and conclusion."
         },
         "terminology": {
           "status": "checked",
-          "note": "تم التحقق من اتساق مصطلحات الحوسبة التناظرية/الرقمية، التكامل، المضخم العملياتي، الأرضي الافتراضي، التقييس، التشغيل التكراري، ضوضاء جونسون-نايكويست، ENOB، الحاسوب الهجين، الميمريستور، الضوئيات، الرقائق العصبية وآلات إيزينغ."
+          "note": "Checked terms for mechanical integration, operational amplifier, negative feedback, virtual ground, KCL, Miller integrator, time and amplitude scaling, Rep-Op, ENOB, hybrid/HILS, AIMC, MVM, crossbar, photonics, neuromorphic circuits, Neural ODE and Ising machines."
         },
         "mathematics": {
           "status": "checked",
-          "note": "قورنت معادلات التكامل الميكانيكي، كسب المضخم والأرضي الافتراضي، الجمع والتكامل، المتذبذب المخمّد وطريقة Bootstrap، التقييس الزمني والسعوي، المضاعف رباعي الأرباع، ضوضاء جونسون-نايكويست وshot noise، ENOB وكلفة البتات، MVM، قانونا أوم وكيرشوف وهاملتوني إيزينغ. المصدر يعرض 13 كتلة display math والترجمة 7؛ المعادلات الأخرى موجودة بصيغة inline، ولم يُعثر على علاقة أو قيمة مفقودة بعد الإضافات."
+          "note": "Compared the source integral definition, open-loop gain and virtual-ground relation, weighted-sum circuit, derivative and integral forms of the Miller integrator, oscillator equation and isolated acceleration form, quarter-square multiplier identity, Johnson–Nyquist noise, ENOB, MVM and crossbar-current equations. The Arabic edition has 14 display blocks versus 13 in Japanese because the Neural ODE relation is promoted from inline to display; source relationships and numerical claims are represented."
         },
         "code": {
           "status": "checked",
-          "note": "قورنت رسوم Mermaid الثلاثة؛ تطابق عدد الأسطر وبنية العقد والروابط (18/10/7، 8/6/7، 8/5/3). أُضيف رسم مصفوفة التقاطع الغائب. لا يوجد كود تنفيذي."
+          "note": "No executable program code occurs in the article. The three Mermaid diagrams were structurally compared with the Japanese source; directed edges match. Three plain-text circuit/diagram blocks remain as translated text layouts."
         },
         "links": {
-          "status": "not_applicable",
-          "note": "لا يحتوي الأصل الياباني ولا الترجمة العربية على روابط تشعبية أو مراجع ببليوغرافية للمقارنة."
+          "status": "checked",
+          "note": "Neither current edition contains Markdown link destinations, raw URLs or a bibliography section."
         }
       },
       "limitations": [
-        "هذه مراجعة لغوية وتقنية بمساعدة الذكاء الاصطناعي من Codex، وليست مراجعة بشرية أو اعتماداً من مختص عربي.",
-        "الأصل يتضمن ادعاءات تاريخية وعلمية غير موثقة بمراجع؛ قارنت الترجمة بالأصل ولم أتحقق مستقلاً من صحتها.",
-        "نجح بناء Hugo الإنتاجي وفحص متعدد اللغات لـ268 صفحة بعد إضافة المقال إلى شجرة التحقق: hreflang فريد ومتبادل وعناوين الشريط الجانبي مطابقة. النشر والتحقق بعد النشر معلقان، كما أن الترجمات الإحدى عشرة الأخرى لهذا المقال وبقية طابور الموقع لم تُراجع بعد."
-      ]
+        "AI review by Codex; no native-Arabic editor or analog-computing specialist has certified terminology or technical claims.",
+        "Technical and historical claims were checked against the Japanese article; they were not independently fact-checked in this review.",
+        "The isolated production-mode Hugo build rendered the Japanese article and 12 translations. Full-site integration, public deployment and post-publication confirmation remain pending; the other 11 translations and broader site queue still require review."
+      ],
+      "renderVerification": {
+        "date": "2026-12-26",
+        "tool": "Hugo v0.139.0 extended; isolated article content bundle; production minified build",
+        "scope": "Japanese source plus 12 existing translations (13 article routes; no Thai file for this article).",
+        "result": "Exit 0; all 13 article routes rendered.",
+        "checks": "The Arabic route contains the restored Apollo, scaling/ENOB, AIMC and conclusion sections; 3 Mermaid diagrams retain matching structures.",
+        "limitations": "The isolated build emitted missing search/archive and Portuguese theme-string warnings. No full-site integration, browser visual/accessibility or production post-publication review was performed."
+      }
     }
   }
 }
