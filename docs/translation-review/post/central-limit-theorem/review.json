@@ -27,17 +27,17 @@
         },
         "links": {
           "status": "checked",
-          "note": "Supplemental full-reference check on 2026-12-26: all eight Markdown link occurrences and seven unique destinations match the Japanese source in order. Four localized internal destinations and the MIT lecture PDF returned HTTP 200. The DOI route returned HTTP 503 from the Springer backend. The Zenodo record for the same Lindeberg article and DOI was readable through the web retrieval tool, but a direct HEAD request returned HTTP 403; it is linked as an alternative, with automated availability still uncertain."
+          "note": "Supplemental full-reference check on 2026-12-26: all eight Markdown link occurrences and seven unique destinations match the Japanese source in order. Four localized internal destinations and the MIT lecture PDF returned HTTP 200. The DOI route returned HTTP 503 from the Springer backend. The Zenodo record for the same Lindeberg article and DOI was readable through the web retrieval tool, but a direct HEAD request returned HTTP 403; it is linked as an alternative, with automated availability still uncertain. Supplemental 2026-12-26 recheck: Zenodo web retrieval shows the same 1922 Lindeberg article, matching DOI, and article.pdf (719.9 kB); the PDF itself was not opened and direct HTTP retrieval remains unverified."
         }
       },
-      "summary": "Completed a full-scope AI comparison of the en edition against the Japanese source. Confirmed meaning, terminology, mathematics, code and links. Corrected the process diagram so readers standardize sample means before the CLT normal-limit conclusion. The translation remains subject to native-editor review. Revalidated the current edition hash on 2026-12-16, including the qualified theorem scope, the iid finite-variance diagram precondition, the law-of-large-numbers comparison, and the Lindeberg bibliography entry. Supplemental validation on 2026-12-19: rechecked the four display equations across all editions, confirmed identical executable Python ASTs in all 13 translations, and ran the shared source code successfully. Added the Zenodo archived PDF as a second access route for the Lindeberg 1922 reference after the Springer DOI endpoint returned HTTP 503. Added a Zenodo record/PDF link beside the Lindeberg DOI as an alternative access route after the publisher endpoint returned HTTP 503.",
+      "summary": "Completed a full-scope AI comparison of the en edition against the Japanese source. Confirmed meaning, terminology, mathematics, code and links. Corrected the process diagram so readers standardize sample means before the CLT normal-limit conclusion. The translation remains subject to native-editor review. Revalidated the current edition hash on 2026-12-16, including the qualified theorem scope, the iid finite-variance diagram precondition, the law-of-large-numbers comparison, and the Lindeberg bibliography entry. Supplemental validation on 2026-12-19: rechecked the four display equations across all editions, confirmed identical executable Python ASTs in all 13 translations, and ran the shared source code successfully. Added the Zenodo archived PDF as a second access route for the Lindeberg 1922 reference after the Springer DOI endpoint returned HTTP 503. Added a Zenodo record/PDF link beside the Lindeberg DOI as an alternative access route after the publisher endpoint returned HTTP 503. Supplemental 2026-12-26: confirmed via Zenodo record-page retrieval that the alternate archive identifies the same 1922 paper and DOI and lists article.pdf; direct PDF retrieval remains unverified.",
       "limitations": [
         "Reviewer was Codex (AI); a native-speaking editor has not signed off.",
         "The Python source block ran successfully under the non-interactive Agg backend; visual review of the resulting figure, article browser rendering and assistive-technology behavior remain pending.",
         "Rendered output has not yet received browser visual, screen-reader or deployed-page review.",
         "The reviewed revisions and evidence are committed and pushed on branch codex/review-all-translations; the article has not been published, and deployed-page checks remain pending.",
         "The isolated article build succeeded; full-site integration at the current revision, browser visual/accessibility review, and public deployment verification remain outstanding.",
-        "The Springer DOI endpoint returned HTTP 503 and direct HEAD on Zenodo returned HTTP 403. A web-retrieved Zenodo record lists the same article and DOI; direct reader availability still needs confirmation."
+        "The DOI route previously returned HTTP 503; Zenodo record metadata and file listing are readable, but the PDF itself was not opened and direct HTTP file retrieval remains unverified."
       ],
       "linkAvailabilityCheck": {
         "date": "2026-12-26",
@@ -45,8 +45,14 @@
         "uniqueDestinations": 7,
         "http200": "Four localized internal article pages and the MIT lecture PDF.",
         "doi": "https://doi.org/10.1007/BF01494395 returned HTTP 503 after resolving to the Springer backend.",
-        "archive": "The Zenodo web record identifies J. W. Lindeberg’s 1922 paper and the same DOI and lists article.pdf. Direct HEAD request to https://zenodo.org/records/2412242 returned HTTP 403.",
-        "limitation": "The DOI and archive endpoints rejected direct automated HEAD requests; the Zenodo page was readable through web retrieval. The archive link is included as an alternate route, but direct reader availability remains to be confirmed."
+        "archive": "Web retrieval opened the Zenodo record and verified the matching 1922 paper, DOI, and article.pdf file listing (719.9 kB). Direct PDF retrieval remains unverified.",
+        "limitation": "The record metadata and file listing are verified; the PDF itself was not opened, and direct HTTP access previously returned 403.",
+        "zenodoRecordPage": {
+          "checkedAt": "2026-12-26T15:35:13+09:00",
+          "url": "https://zenodo.org/records/2412242",
+          "observed": "The public record page was readable through web retrieval. It identifies J. W. Lindeberg, the title “Eine neue Herleitung des Exponentialgesetzes in der Wahrscheinlichkeitsrechnung”, DOI 10.1007/bf01494395, and lists article.pdf (719.9 kB).",
+          "limitation": "The article PDF was not opened or downloaded. A previous direct HTTP HEAD request to the record returned 403, so ordinary-browser file retrieval is not independently confirmed."
+        }
       },
       "renderVerification": {
         "date": "2026-12-26",
@@ -83,17 +89,17 @@
         },
         "links": {
           "status": "checked",
-          "note": "Supplemental full-reference check on 2026-12-26: all eight Markdown link occurrences and seven unique destinations match the Japanese source in order. Four localized internal destinations and the MIT lecture PDF returned HTTP 200. The DOI route returned HTTP 503 from the Springer backend. The Zenodo record for the same Lindeberg article and DOI was readable through the web retrieval tool, but a direct HEAD request returned HTTP 403; it is linked as an alternative, with automated availability still uncertain."
+          "note": "Supplemental full-reference check on 2026-12-26: all eight Markdown link occurrences and seven unique destinations match the Japanese source in order. Four localized internal destinations and the MIT lecture PDF returned HTTP 200. The DOI route returned HTTP 503 from the Springer backend. The Zenodo record for the same Lindeberg article and DOI was readable through the web retrieval tool, but a direct HEAD request returned HTTP 403; it is linked as an alternative, with automated availability still uncertain. Supplemental 2026-12-26 recheck: Zenodo web retrieval shows the same 1922 Lindeberg article, matching DOI, and article.pdf (719.9 kB); the PDF itself was not opened and direct HTTP retrieval remains unverified."
         }
       },
-      "summary": "Completed a full-scope AI comparison of the zh-cn edition against the Japanese source. Confirmed meaning, terminology, mathematics, code and links. Corrected the process diagram so readers standardize sample means before the CLT normal-limit conclusion. The translation remains subject to native-editor review. Revalidated the current edition hash on 2026-12-16, including the qualified theorem scope, the iid finite-variance diagram precondition, the law-of-large-numbers comparison, and the Lindeberg bibliography entry. Supplemental validation on 2026-12-19: rechecked the four display equations across all editions, confirmed identical executable Python ASTs in all 13 translations, and ran the shared source code successfully. Added the Zenodo archived PDF as a second access route for the Lindeberg 1922 reference after the Springer DOI endpoint returned HTTP 503. Added a Zenodo record/PDF link beside the Lindeberg DOI as an alternative access route after the publisher endpoint returned HTTP 503.",
+      "summary": "Completed a full-scope AI comparison of the zh-cn edition against the Japanese source. Confirmed meaning, terminology, mathematics, code and links. Corrected the process diagram so readers standardize sample means before the CLT normal-limit conclusion. The translation remains subject to native-editor review. Revalidated the current edition hash on 2026-12-16, including the qualified theorem scope, the iid finite-variance diagram precondition, the law-of-large-numbers comparison, and the Lindeberg bibliography entry. Supplemental validation on 2026-12-19: rechecked the four display equations across all editions, confirmed identical executable Python ASTs in all 13 translations, and ran the shared source code successfully. Added the Zenodo archived PDF as a second access route for the Lindeberg 1922 reference after the Springer DOI endpoint returned HTTP 503. Added a Zenodo record/PDF link beside the Lindeberg DOI as an alternative access route after the publisher endpoint returned HTTP 503. Supplemental 2026-12-26: confirmed via Zenodo record-page retrieval that the alternate archive identifies the same 1922 paper and DOI and lists article.pdf; direct PDF retrieval remains unverified.",
       "limitations": [
         "Reviewer was Codex (AI); a native-speaking editor has not signed off.",
         "The Python source block ran successfully under the non-interactive Agg backend; visual review of the resulting figure, article browser rendering and assistive-technology behavior remain pending.",
         "Rendered output has not yet received browser visual, screen-reader or deployed-page review.",
         "The reviewed revisions and evidence are committed and pushed on branch codex/review-all-translations; the article has not been published, and deployed-page checks remain pending.",
         "The isolated article build succeeded; full-site integration at the current revision, browser visual/accessibility review, and public deployment verification remain outstanding.",
-        "The Springer DOI endpoint returned HTTP 503 and direct HEAD on Zenodo returned HTTP 403. A web-retrieved Zenodo record lists the same article and DOI; direct reader availability still needs confirmation."
+        "The DOI route previously returned HTTP 503; Zenodo record metadata and file listing are readable, but the PDF itself was not opened and direct HTTP file retrieval remains unverified."
       ],
       "linkAvailabilityCheck": {
         "date": "2026-12-26",
@@ -101,8 +107,14 @@
         "uniqueDestinations": 7,
         "http200": "Four localized internal article pages and the MIT lecture PDF.",
         "doi": "https://doi.org/10.1007/BF01494395 returned HTTP 503 after resolving to the Springer backend.",
-        "archive": "The Zenodo web record identifies J. W. Lindeberg’s 1922 paper and the same DOI and lists article.pdf. Direct HEAD request to https://zenodo.org/records/2412242 returned HTTP 403.",
-        "limitation": "The DOI and archive endpoints rejected direct automated HEAD requests; the Zenodo page was readable through web retrieval. The archive link is included as an alternate route, but direct reader availability remains to be confirmed."
+        "archive": "Web retrieval opened the Zenodo record and verified the matching 1922 paper, DOI, and article.pdf file listing (719.9 kB). Direct PDF retrieval remains unverified.",
+        "limitation": "The record metadata and file listing are verified; the PDF itself was not opened, and direct HTTP access previously returned 403.",
+        "zenodoRecordPage": {
+          "checkedAt": "2026-12-26T15:35:13+09:00",
+          "url": "https://zenodo.org/records/2412242",
+          "observed": "The public record page was readable through web retrieval. It identifies J. W. Lindeberg, the title “Eine neue Herleitung des Exponentialgesetzes in der Wahrscheinlichkeitsrechnung”, DOI 10.1007/bf01494395, and lists article.pdf (719.9 kB).",
+          "limitation": "The article PDF was not opened or downloaded. A previous direct HTTP HEAD request to the record returned 403, so ordinary-browser file retrieval is not independently confirmed."
+        }
       },
       "renderVerification": {
         "date": "2026-12-26",
@@ -139,17 +151,17 @@
         },
         "links": {
           "status": "checked",
-          "note": "Supplemental full-reference check on 2026-12-26: all eight Markdown link occurrences and seven unique destinations match the Japanese source in order. Four localized internal destinations and the MIT lecture PDF returned HTTP 200. The DOI route returned HTTP 503 from the Springer backend. The Zenodo record for the same Lindeberg article and DOI was readable through the web retrieval tool, but a direct HEAD request returned HTTP 403; it is linked as an alternative, with automated availability still uncertain."
+          "note": "Supplemental full-reference check on 2026-12-26: all eight Markdown link occurrences and seven unique destinations match the Japanese source in order. Four localized internal destinations and the MIT lecture PDF returned HTTP 200. The DOI route returned HTTP 503 from the Springer backend. The Zenodo record for the same Lindeberg article and DOI was readable through the web retrieval tool, but a direct HEAD request returned HTTP 403; it is linked as an alternative, with automated availability still uncertain. Supplemental 2026-12-26 recheck: Zenodo web retrieval shows the same 1922 Lindeberg article, matching DOI, and article.pdf (719.9 kB); the PDF itself was not opened and direct HTTP retrieval remains unverified."
         }
       },
-      "summary": "Completed a full-scope AI comparison of the es edition against the Japanese source. Confirmed meaning, terminology, mathematics, code and links. Corrected the process diagram so readers standardize sample means before the CLT normal-limit conclusion. The translation remains subject to native-editor review. Revalidated the current edition hash on 2026-12-16, including the qualified theorem scope, the iid finite-variance diagram precondition, the law-of-large-numbers comparison, and the Lindeberg bibliography entry. Supplemental validation on 2026-12-19: rechecked the four display equations across all editions, confirmed identical executable Python ASTs in all 13 translations, and ran the shared source code successfully. Added the Zenodo archived PDF as a second access route for the Lindeberg 1922 reference after the Springer DOI endpoint returned HTTP 503. Added a Zenodo record/PDF link beside the Lindeberg DOI as an alternative access route after the publisher endpoint returned HTTP 503.",
+      "summary": "Completed a full-scope AI comparison of the es edition against the Japanese source. Confirmed meaning, terminology, mathematics, code and links. Corrected the process diagram so readers standardize sample means before the CLT normal-limit conclusion. The translation remains subject to native-editor review. Revalidated the current edition hash on 2026-12-16, including the qualified theorem scope, the iid finite-variance diagram precondition, the law-of-large-numbers comparison, and the Lindeberg bibliography entry. Supplemental validation on 2026-12-19: rechecked the four display equations across all editions, confirmed identical executable Python ASTs in all 13 translations, and ran the shared source code successfully. Added the Zenodo archived PDF as a second access route for the Lindeberg 1922 reference after the Springer DOI endpoint returned HTTP 503. Added a Zenodo record/PDF link beside the Lindeberg DOI as an alternative access route after the publisher endpoint returned HTTP 503. Supplemental 2026-12-26: confirmed via Zenodo record-page retrieval that the alternate archive identifies the same 1922 paper and DOI and lists article.pdf; direct PDF retrieval remains unverified.",
       "limitations": [
         "Reviewer was Codex (AI); a native-speaking editor has not signed off.",
         "The Python source block ran successfully under the non-interactive Agg backend; visual review of the resulting figure, article browser rendering and assistive-technology behavior remain pending.",
         "Rendered output has not yet received browser visual, screen-reader or deployed-page review.",
         "The reviewed revisions and evidence are committed and pushed on branch codex/review-all-translations; the article has not been published, and deployed-page checks remain pending.",
         "The isolated article build succeeded; full-site integration at the current revision, browser visual/accessibility review, and public deployment verification remain outstanding.",
-        "The Springer DOI endpoint returned HTTP 503 and direct HEAD on Zenodo returned HTTP 403. A web-retrieved Zenodo record lists the same article and DOI; direct reader availability still needs confirmation."
+        "The DOI route previously returned HTTP 503; Zenodo record metadata and file listing are readable, but the PDF itself was not opened and direct HTTP file retrieval remains unverified."
       ],
       "linkAvailabilityCheck": {
         "date": "2026-12-26",
@@ -157,8 +169,14 @@
         "uniqueDestinations": 7,
         "http200": "Four localized internal article pages and the MIT lecture PDF.",
         "doi": "https://doi.org/10.1007/BF01494395 returned HTTP 503 after resolving to the Springer backend.",
-        "archive": "The Zenodo web record identifies J. W. Lindeberg’s 1922 paper and the same DOI and lists article.pdf. Direct HEAD request to https://zenodo.org/records/2412242 returned HTTP 403.",
-        "limitation": "The DOI and archive endpoints rejected direct automated HEAD requests; the Zenodo page was readable through web retrieval. The archive link is included as an alternate route, but direct reader availability remains to be confirmed."
+        "archive": "Web retrieval opened the Zenodo record and verified the matching 1922 paper, DOI, and article.pdf file listing (719.9 kB). Direct PDF retrieval remains unverified.",
+        "limitation": "The record metadata and file listing are verified; the PDF itself was not opened, and direct HTTP access previously returned 403.",
+        "zenodoRecordPage": {
+          "checkedAt": "2026-12-26T15:35:13+09:00",
+          "url": "https://zenodo.org/records/2412242",
+          "observed": "The public record page was readable through web retrieval. It identifies J. W. Lindeberg, the title “Eine neue Herleitung des Exponentialgesetzes in der Wahrscheinlichkeitsrechnung”, DOI 10.1007/bf01494395, and lists article.pdf (719.9 kB).",
+          "limitation": "The article PDF was not opened or downloaded. A previous direct HTTP HEAD request to the record returned 403, so ordinary-browser file retrieval is not independently confirmed."
+        }
       },
       "renderVerification": {
         "date": "2026-12-26",
@@ -195,17 +213,17 @@
         },
         "links": {
           "status": "checked",
-          "note": "Supplemental full-reference check on 2026-12-26: all eight Markdown link occurrences and seven unique destinations match the Japanese source in order. Four localized internal destinations and the MIT lecture PDF returned HTTP 200. The DOI route returned HTTP 503 from the Springer backend. The Zenodo record for the same Lindeberg article and DOI was readable through the web retrieval tool, but a direct HEAD request returned HTTP 403; it is linked as an alternative, with automated availability still uncertain."
+          "note": "Supplemental full-reference check on 2026-12-26: all eight Markdown link occurrences and seven unique destinations match the Japanese source in order. Four localized internal destinations and the MIT lecture PDF returned HTTP 200. The DOI route returned HTTP 503 from the Springer backend. The Zenodo record for the same Lindeberg article and DOI was readable through the web retrieval tool, but a direct HEAD request returned HTTP 403; it is linked as an alternative, with automated availability still uncertain. Supplemental 2026-12-26 recheck: Zenodo web retrieval shows the same 1922 Lindeberg article, matching DOI, and article.pdf (719.9 kB); the PDF itself was not opened and direct HTTP retrieval remains unverified."
         }
       },
-      "summary": "Completed a full-scope AI comparison of the ko edition against the Japanese source. Confirmed meaning, terminology, mathematics, code and links. Corrected the process diagram so readers standardize sample means before the CLT normal-limit conclusion. The translation remains subject to native-editor review. Revalidated the current edition hash on 2026-12-16, including the qualified theorem scope, the iid finite-variance diagram precondition, the law-of-large-numbers comparison, and the Lindeberg bibliography entry. Supplemental validation on 2026-12-19: rechecked the four display equations across all editions, confirmed identical executable Python ASTs in all 13 translations, and ran the shared source code successfully. Added the Zenodo archived PDF as a second access route for the Lindeberg 1922 reference after the Springer DOI endpoint returned HTTP 503. Added a Zenodo record/PDF link beside the Lindeberg DOI as an alternative access route after the publisher endpoint returned HTTP 503.",
+      "summary": "Completed a full-scope AI comparison of the ko edition against the Japanese source. Confirmed meaning, terminology, mathematics, code and links. Corrected the process diagram so readers standardize sample means before the CLT normal-limit conclusion. The translation remains subject to native-editor review. Revalidated the current edition hash on 2026-12-16, including the qualified theorem scope, the iid finite-variance diagram precondition, the law-of-large-numbers comparison, and the Lindeberg bibliography entry. Supplemental validation on 2026-12-19: rechecked the four display equations across all editions, confirmed identical executable Python ASTs in all 13 translations, and ran the shared source code successfully. Added the Zenodo archived PDF as a second access route for the Lindeberg 1922 reference after the Springer DOI endpoint returned HTTP 503. Added a Zenodo record/PDF link beside the Lindeberg DOI as an alternative access route after the publisher endpoint returned HTTP 503. Supplemental 2026-12-26: confirmed via Zenodo record-page retrieval that the alternate archive identifies the same 1922 paper and DOI and lists article.pdf; direct PDF retrieval remains unverified.",
       "limitations": [
         "Reviewer was Codex (AI); a native-speaking editor has not signed off.",
         "The Python source block ran successfully under the non-interactive Agg backend; visual review of the resulting figure, article browser rendering and assistive-technology behavior remain pending.",
         "Rendered output has not yet received browser visual, screen-reader or deployed-page review.",
         "The reviewed revisions and evidence are committed and pushed on branch codex/review-all-translations; the article has not been published, and deployed-page checks remain pending.",
         "The isolated article build succeeded; full-site integration at the current revision, browser visual/accessibility review, and public deployment verification remain outstanding.",
-        "The Springer DOI endpoint returned HTTP 503 and direct HEAD on Zenodo returned HTTP 403. A web-retrieved Zenodo record lists the same article and DOI; direct reader availability still needs confirmation."
+        "The DOI route previously returned HTTP 503; Zenodo record metadata and file listing are readable, but the PDF itself was not opened and direct HTTP file retrieval remains unverified."
       ],
       "linkAvailabilityCheck": {
         "date": "2026-12-26",
@@ -213,8 +231,14 @@
         "uniqueDestinations": 7,
         "http200": "Four localized internal article pages and the MIT lecture PDF.",
         "doi": "https://doi.org/10.1007/BF01494395 returned HTTP 503 after resolving to the Springer backend.",
-        "archive": "The Zenodo web record identifies J. W. Lindeberg’s 1922 paper and the same DOI and lists article.pdf. Direct HEAD request to https://zenodo.org/records/2412242 returned HTTP 403.",
-        "limitation": "The DOI and archive endpoints rejected direct automated HEAD requests; the Zenodo page was readable through web retrieval. The archive link is included as an alternate route, but direct reader availability remains to be confirmed."
+        "archive": "Web retrieval opened the Zenodo record and verified the matching 1922 paper, DOI, and article.pdf file listing (719.9 kB). Direct PDF retrieval remains unverified.",
+        "limitation": "The record metadata and file listing are verified; the PDF itself was not opened, and direct HTTP access previously returned 403.",
+        "zenodoRecordPage": {
+          "checkedAt": "2026-12-26T15:35:13+09:00",
+          "url": "https://zenodo.org/records/2412242",
+          "observed": "The public record page was readable through web retrieval. It identifies J. W. Lindeberg, the title “Eine neue Herleitung des Exponentialgesetzes in der Wahrscheinlichkeitsrechnung”, DOI 10.1007/bf01494395, and lists article.pdf (719.9 kB).",
+          "limitation": "The article PDF was not opened or downloaded. A previous direct HTTP HEAD request to the record returned 403, so ordinary-browser file retrieval is not independently confirmed."
+        }
       },
       "renderVerification": {
         "date": "2026-12-26",
@@ -251,17 +275,17 @@
         },
         "links": {
           "status": "checked",
-          "note": "Supplemental full-reference check on 2026-12-26: all eight Markdown link occurrences and seven unique destinations match the Japanese source in order. Four localized internal destinations and the MIT lecture PDF returned HTTP 200. The DOI route returned HTTP 503 from the Springer backend. The Zenodo record for the same Lindeberg article and DOI was readable through the web retrieval tool, but a direct HEAD request returned HTTP 403; it is linked as an alternative, with automated availability still uncertain."
+          "note": "Supplemental full-reference check on 2026-12-26: all eight Markdown link occurrences and seven unique destinations match the Japanese source in order. Four localized internal destinations and the MIT lecture PDF returned HTTP 200. The DOI route returned HTTP 503 from the Springer backend. The Zenodo record for the same Lindeberg article and DOI was readable through the web retrieval tool, but a direct HEAD request returned HTTP 403; it is linked as an alternative, with automated availability still uncertain. Supplemental 2026-12-26 recheck: Zenodo web retrieval shows the same 1922 Lindeberg article, matching DOI, and article.pdf (719.9 kB); the PDF itself was not opened and direct HTTP retrieval remains unverified."
         }
       },
-      "summary": "Completed a full-scope AI comparison of the pt edition against the Japanese source. Confirmed meaning, terminology, mathematics, code and links. Corrected the process diagram so readers standardize sample means before the CLT normal-limit conclusion. The translation remains subject to native-editor review. Revalidated the current edition hash on 2026-12-16, including the qualified theorem scope, the iid finite-variance diagram precondition, the law-of-large-numbers comparison, and the Lindeberg bibliography entry. Supplemental validation on 2026-12-19: rechecked the four display equations across all editions, confirmed identical executable Python ASTs in all 13 translations, and ran the shared source code successfully. Added the Zenodo archived PDF as a second access route for the Lindeberg 1922 reference after the Springer DOI endpoint returned HTTP 503. Added a Zenodo record/PDF link beside the Lindeberg DOI as an alternative access route after the publisher endpoint returned HTTP 503.",
+      "summary": "Completed a full-scope AI comparison of the pt edition against the Japanese source. Confirmed meaning, terminology, mathematics, code and links. Corrected the process diagram so readers standardize sample means before the CLT normal-limit conclusion. The translation remains subject to native-editor review. Revalidated the current edition hash on 2026-12-16, including the qualified theorem scope, the iid finite-variance diagram precondition, the law-of-large-numbers comparison, and the Lindeberg bibliography entry. Supplemental validation on 2026-12-19: rechecked the four display equations across all editions, confirmed identical executable Python ASTs in all 13 translations, and ran the shared source code successfully. Added the Zenodo archived PDF as a second access route for the Lindeberg 1922 reference after the Springer DOI endpoint returned HTTP 503. Added a Zenodo record/PDF link beside the Lindeberg DOI as an alternative access route after the publisher endpoint returned HTTP 503. Supplemental 2026-12-26: confirmed via Zenodo record-page retrieval that the alternate archive identifies the same 1922 paper and DOI and lists article.pdf; direct PDF retrieval remains unverified.",
       "limitations": [
         "Reviewer was Codex (AI); a native-speaking editor has not signed off.",
         "The Python source block ran successfully under the non-interactive Agg backend; visual review of the resulting figure, article browser rendering and assistive-technology behavior remain pending.",
         "Rendered output has not yet received browser visual, screen-reader or deployed-page review.",
         "The reviewed revisions and evidence are committed and pushed on branch codex/review-all-translations; the article has not been published, and deployed-page checks remain pending.",
         "The isolated article build succeeded; full-site integration at the current revision, browser visual/accessibility review, and public deployment verification remain outstanding.",
-        "The Springer DOI endpoint returned HTTP 503 and direct HEAD on Zenodo returned HTTP 403. A web-retrieved Zenodo record lists the same article and DOI; direct reader availability still needs confirmation."
+        "The DOI route previously returned HTTP 503; Zenodo record metadata and file listing are readable, but the PDF itself was not opened and direct HTTP file retrieval remains unverified."
       ],
       "linkAvailabilityCheck": {
         "date": "2026-12-26",
@@ -269,8 +293,14 @@
         "uniqueDestinations": 7,
         "http200": "Four localized internal article pages and the MIT lecture PDF.",
         "doi": "https://doi.org/10.1007/BF01494395 returned HTTP 503 after resolving to the Springer backend.",
-        "archive": "The Zenodo web record identifies J. W. Lindeberg’s 1922 paper and the same DOI and lists article.pdf. Direct HEAD request to https://zenodo.org/records/2412242 returned HTTP 403.",
-        "limitation": "The DOI and archive endpoints rejected direct automated HEAD requests; the Zenodo page was readable through web retrieval. The archive link is included as an alternate route, but direct reader availability remains to be confirmed."
+        "archive": "Web retrieval opened the Zenodo record and verified the matching 1922 paper, DOI, and article.pdf file listing (719.9 kB). Direct PDF retrieval remains unverified.",
+        "limitation": "The record metadata and file listing are verified; the PDF itself was not opened, and direct HTTP access previously returned 403.",
+        "zenodoRecordPage": {
+          "checkedAt": "2026-12-26T15:35:13+09:00",
+          "url": "https://zenodo.org/records/2412242",
+          "observed": "The public record page was readable through web retrieval. It identifies J. W. Lindeberg, the title “Eine neue Herleitung des Exponentialgesetzes in der Wahrscheinlichkeitsrechnung”, DOI 10.1007/bf01494395, and lists article.pdf (719.9 kB).",
+          "limitation": "The article PDF was not opened or downloaded. A previous direct HTTP HEAD request to the record returned 403, so ordinary-browser file retrieval is not independently confirmed."
+        }
       },
       "renderVerification": {
         "date": "2026-12-26",
@@ -307,16 +337,16 @@
         },
         "links": {
           "status": "checked",
-          "note": "Supplemental full-reference check on 2026-12-26: all eight Markdown link occurrences and seven unique destinations match the Japanese source in order. Four localized internal destinations and the MIT lecture PDF returned HTTP 200. The DOI route returned HTTP 503 from the Springer backend. The Zenodo record for the same Lindeberg article and DOI was readable through the web retrieval tool, but a direct HEAD request returned HTTP 403; it is linked as an alternative, with automated availability still uncertain."
+          "note": "Supplemental full-reference check on 2026-12-26: all eight Markdown link occurrences and seven unique destinations match the Japanese source in order. Four localized internal destinations and the MIT lecture PDF returned HTTP 200. The DOI route returned HTTP 503 from the Springer backend. The Zenodo record for the same Lindeberg article and DOI was readable through the web retrieval tool, but a direct HEAD request returned HTTP 403; it is linked as an alternative, with automated availability still uncertain. Supplemental 2026-12-26 recheck: Zenodo web retrieval shows the same 1922 Lindeberg article, matching DOI, and article.pdf (719.9 kB); the PDF itself was not opened and direct HTTP retrieval remains unverified."
         }
       },
-      "summary": "Full-text AI content review of the Thai central limit theorem edition against the current Japanese source. Restored one missing cross-reference and checked mathematical statements, Python, Mermaid structure, terminology, and references. Added the Zenodo archived PDF as a second access route for the Lindeberg 1922 reference after the Springer DOI endpoint returned HTTP 503. Added a Zenodo record/PDF link beside the Lindeberg DOI as an alternative access route after the publisher endpoint returned HTTP 503.",
+      "summary": "Full-text AI content review of the Thai central limit theorem edition against the current Japanese source. Restored one missing cross-reference and checked mathematical statements, Python, Mermaid structure, terminology, and references. Added the Zenodo archived PDF as a second access route for the Lindeberg 1922 reference after the Springer DOI endpoint returned HTTP 503. Added a Zenodo record/PDF link beside the Lindeberg DOI as an alternative access route after the publisher endpoint returned HTTP 503. Supplemental 2026-12-26: confirmed via Zenodo record-page retrieval that the alternate archive identifies the same 1922 paper and DOI and lists article.pdf; direct PDF retrieval remains unverified.",
       "limitations": [
         "AI review; no human or native Thai editor has certified idiom or specialized terminology.",
         "Isolated Hugo rendering for all 14 article pages succeeded; full-site integration at the current revision remains pending.",
         "Browser visual and assistive-technology review were not performed.",
         "The public Thai page returned HTTP 200 but lacks the Zenodo alternate link in the reviewed local edition; the reviewed revision is not yet confirmed in production. Post-publication verification remains pending.",
-        "The Springer DOI endpoint returned HTTP 503 and direct HEAD on Zenodo returned HTTP 403. A web-retrieved Zenodo record lists the same article and DOI; direct reader availability still needs confirmation."
+        "The DOI route previously returned HTTP 503; Zenodo record metadata and file listing are readable, but the PDF itself was not opened and direct HTTP file retrieval remains unverified."
       ],
       "scopeIncomplete": true,
       "renderVerification": {
@@ -333,8 +363,14 @@
         "uniqueDestinations": 7,
         "http200": "Four localized internal article pages and the MIT lecture PDF.",
         "doi": "https://doi.org/10.1007/BF01494395 returned HTTP 503 after resolving to the Springer backend.",
-        "archive": "The Zenodo web record identifies J. W. Lindeberg’s 1922 paper and the same DOI and lists article.pdf. Direct HEAD request to https://zenodo.org/records/2412242 returned HTTP 403.",
-        "limitation": "The DOI and archive endpoints rejected direct automated HEAD requests; the Zenodo page was readable through web retrieval. The archive link is included as an alternate route, but direct reader availability remains to be confirmed."
+        "archive": "Web retrieval opened the Zenodo record and verified the matching 1922 paper, DOI, and article.pdf file listing (719.9 kB). Direct PDF retrieval remains unverified.",
+        "limitation": "The record metadata and file listing are verified; the PDF itself was not opened, and direct HTTP access previously returned 403.",
+        "zenodoRecordPage": {
+          "checkedAt": "2026-12-26T15:35:13+09:00",
+          "url": "https://zenodo.org/records/2412242",
+          "observed": "The public record page was readable through web retrieval. It identifies J. W. Lindeberg, the title “Eine neue Herleitung des Exponentialgesetzes in der Wahrscheinlichkeitsrechnung”, DOI 10.1007/bf01494395, and lists article.pdf (719.9 kB).",
+          "limitation": "The article PDF was not opened or downloaded. A previous direct HTTP HEAD request to the record returned 403, so ordinary-browser file retrieval is not independently confirmed."
+        }
       },
       "publicPageVerification": {
         "checkedAt": "2026-12-26T15:17:13+09:00",
@@ -370,17 +406,17 @@
         },
         "links": {
           "status": "checked",
-          "note": "Supplemental full-reference check on 2026-12-26: all eight Markdown link occurrences and seven unique destinations match the Japanese source in order. Four localized internal destinations and the MIT lecture PDF returned HTTP 200. The DOI route returned HTTP 503 from the Springer backend. The Zenodo record for the same Lindeberg article and DOI was readable through the web retrieval tool, but a direct HEAD request returned HTTP 403; it is linked as an alternative, with automated availability still uncertain."
+          "note": "Supplemental full-reference check on 2026-12-26: all eight Markdown link occurrences and seven unique destinations match the Japanese source in order. Four localized internal destinations and the MIT lecture PDF returned HTTP 200. The DOI route returned HTTP 503 from the Springer backend. The Zenodo record for the same Lindeberg article and DOI was readable through the web retrieval tool, but a direct HEAD request returned HTTP 403; it is linked as an alternative, with automated availability still uncertain. Supplemental 2026-12-26 recheck: Zenodo web retrieval shows the same 1922 Lindeberg article, matching DOI, and article.pdf (719.9 kB); the PDF itself was not opened and direct HTTP retrieval remains unverified."
         }
       },
-      "summary": "Completed a full-scope AI comparison of the zh-tw edition against the Japanese source. Confirmed meaning, terminology, mathematics, code and links. Corrected the process diagram so readers standardize sample means before the CLT normal-limit conclusion. The translation remains subject to native-editor review. Revalidated the current edition hash on 2026-12-16, including the qualified theorem scope, the iid finite-variance diagram precondition, the law-of-large-numbers comparison, and the Lindeberg bibliography entry. Supplemental validation on 2026-12-19: rechecked the four display equations across all editions, confirmed identical executable Python ASTs in all 13 translations, and ran the shared source code successfully. Added the Zenodo archived PDF as a second access route for the Lindeberg 1922 reference after the Springer DOI endpoint returned HTTP 503. Added a Zenodo record/PDF link beside the Lindeberg DOI as an alternative access route after the publisher endpoint returned HTTP 503.",
+      "summary": "Completed a full-scope AI comparison of the zh-tw edition against the Japanese source. Confirmed meaning, terminology, mathematics, code and links. Corrected the process diagram so readers standardize sample means before the CLT normal-limit conclusion. The translation remains subject to native-editor review. Revalidated the current edition hash on 2026-12-16, including the qualified theorem scope, the iid finite-variance diagram precondition, the law-of-large-numbers comparison, and the Lindeberg bibliography entry. Supplemental validation on 2026-12-19: rechecked the four display equations across all editions, confirmed identical executable Python ASTs in all 13 translations, and ran the shared source code successfully. Added the Zenodo archived PDF as a second access route for the Lindeberg 1922 reference after the Springer DOI endpoint returned HTTP 503. Added a Zenodo record/PDF link beside the Lindeberg DOI as an alternative access route after the publisher endpoint returned HTTP 503. Supplemental 2026-12-26: confirmed via Zenodo record-page retrieval that the alternate archive identifies the same 1922 paper and DOI and lists article.pdf; direct PDF retrieval remains unverified.",
       "limitations": [
         "Reviewer was Codex (AI); a native-speaking editor has not signed off.",
         "The Python source block ran successfully under the non-interactive Agg backend; visual review of the resulting figure, article browser rendering and assistive-technology behavior remain pending.",
         "Rendered output has not yet received browser visual, screen-reader or deployed-page review.",
         "The reviewed revisions and evidence are committed and pushed on branch codex/review-all-translations; the article has not been published, and deployed-page checks remain pending.",
         "The isolated article build succeeded; full-site integration at the current revision, browser visual/accessibility review, and public deployment verification remain outstanding.",
-        "The Springer DOI endpoint returned HTTP 503 and direct HEAD on Zenodo returned HTTP 403. A web-retrieved Zenodo record lists the same article and DOI; direct reader availability still needs confirmation."
+        "The DOI route previously returned HTTP 503; Zenodo record metadata and file listing are readable, but the PDF itself was not opened and direct HTTP file retrieval remains unverified."
       ],
       "linkAvailabilityCheck": {
         "date": "2026-12-26",
@@ -388,8 +424,14 @@
         "uniqueDestinations": 7,
         "http200": "Four localized internal article pages and the MIT lecture PDF.",
         "doi": "https://doi.org/10.1007/BF01494395 returned HTTP 503 after resolving to the Springer backend.",
-        "archive": "The Zenodo web record identifies J. W. Lindeberg’s 1922 paper and the same DOI and lists article.pdf. Direct HEAD request to https://zenodo.org/records/2412242 returned HTTP 403.",
-        "limitation": "The DOI and archive endpoints rejected direct automated HEAD requests; the Zenodo page was readable through web retrieval. The archive link is included as an alternate route, but direct reader availability remains to be confirmed."
+        "archive": "Web retrieval opened the Zenodo record and verified the matching 1922 paper, DOI, and article.pdf file listing (719.9 kB). Direct PDF retrieval remains unverified.",
+        "limitation": "The record metadata and file listing are verified; the PDF itself was not opened, and direct HTTP access previously returned 403.",
+        "zenodoRecordPage": {
+          "checkedAt": "2026-12-26T15:35:13+09:00",
+          "url": "https://zenodo.org/records/2412242",
+          "observed": "The public record page was readable through web retrieval. It identifies J. W. Lindeberg, the title “Eine neue Herleitung des Exponentialgesetzes in der Wahrscheinlichkeitsrechnung”, DOI 10.1007/bf01494395, and lists article.pdf (719.9 kB).",
+          "limitation": "The article PDF was not opened or downloaded. A previous direct HTTP HEAD request to the record returned 403, so ordinary-browser file retrieval is not independently confirmed."
+        }
       },
       "renderVerification": {
         "date": "2026-12-26",
@@ -426,17 +468,17 @@
         },
         "links": {
           "status": "checked",
-          "note": "Supplemental full-reference check on 2026-12-26: all eight Markdown link occurrences and seven unique destinations match the Japanese source in order. Four localized internal destinations and the MIT lecture PDF returned HTTP 200. The DOI route returned HTTP 503 from the Springer backend. The Zenodo record for the same Lindeberg article and DOI was readable through the web retrieval tool, but a direct HEAD request returned HTTP 403; it is linked as an alternative, with automated availability still uncertain."
+          "note": "Supplemental full-reference check on 2026-12-26: all eight Markdown link occurrences and seven unique destinations match the Japanese source in order. Four localized internal destinations and the MIT lecture PDF returned HTTP 200. The DOI route returned HTTP 503 from the Springer backend. The Zenodo record for the same Lindeberg article and DOI was readable through the web retrieval tool, but a direct HEAD request returned HTTP 403; it is linked as an alternative, with automated availability still uncertain. Supplemental 2026-12-26 recheck: Zenodo web retrieval shows the same 1922 Lindeberg article, matching DOI, and article.pdf (719.9 kB); the PDF itself was not opened and direct HTTP retrieval remains unverified."
         }
       },
-      "summary": "Completed a full-scope AI comparison of the hi edition against the Japanese source. Confirmed meaning, terminology, mathematics, code and links. Corrected the process diagram so readers standardize sample means before the CLT normal-limit conclusion. The translation remains subject to native-editor review. Revalidated the current edition hash on 2026-12-16, including the qualified theorem scope, the iid finite-variance diagram precondition, the law-of-large-numbers comparison, and the Lindeberg bibliography entry. Supplemental validation on 2026-12-19: rechecked the four display equations across all editions, confirmed identical executable Python ASTs in all 13 translations, and ran the shared source code successfully. Added the Zenodo archived PDF as a second access route for the Lindeberg 1922 reference after the Springer DOI endpoint returned HTTP 503. Added a Zenodo record/PDF link beside the Lindeberg DOI as an alternative access route after the publisher endpoint returned HTTP 503.",
+      "summary": "Completed a full-scope AI comparison of the hi edition against the Japanese source. Confirmed meaning, terminology, mathematics, code and links. Corrected the process diagram so readers standardize sample means before the CLT normal-limit conclusion. The translation remains subject to native-editor review. Revalidated the current edition hash on 2026-12-16, including the qualified theorem scope, the iid finite-variance diagram precondition, the law-of-large-numbers comparison, and the Lindeberg bibliography entry. Supplemental validation on 2026-12-19: rechecked the four display equations across all editions, confirmed identical executable Python ASTs in all 13 translations, and ran the shared source code successfully. Added the Zenodo archived PDF as a second access route for the Lindeberg 1922 reference after the Springer DOI endpoint returned HTTP 503. Added a Zenodo record/PDF link beside the Lindeberg DOI as an alternative access route after the publisher endpoint returned HTTP 503. Supplemental 2026-12-26: confirmed via Zenodo record-page retrieval that the alternate archive identifies the same 1922 paper and DOI and lists article.pdf; direct PDF retrieval remains unverified.",
       "limitations": [
         "Reviewer was Codex (AI); a native-speaking editor has not signed off.",
         "The Python source block ran successfully under the non-interactive Agg backend; visual review of the resulting figure, article browser rendering and assistive-technology behavior remain pending.",
         "Rendered output has not yet received browser visual, screen-reader or deployed-page review.",
         "The reviewed revisions and evidence are committed and pushed on branch codex/review-all-translations; the article has not been published, and deployed-page checks remain pending.",
         "The isolated article build succeeded; full-site integration at the current revision, browser visual/accessibility review, and public deployment verification remain outstanding.",
-        "The Springer DOI endpoint returned HTTP 503 and direct HEAD on Zenodo returned HTTP 403. A web-retrieved Zenodo record lists the same article and DOI; direct reader availability still needs confirmation."
+        "The DOI route previously returned HTTP 503; Zenodo record metadata and file listing are readable, but the PDF itself was not opened and direct HTTP file retrieval remains unverified."
       ],
       "linkAvailabilityCheck": {
         "date": "2026-12-26",
@@ -444,8 +486,14 @@
         "uniqueDestinations": 7,
         "http200": "Four localized internal article pages and the MIT lecture PDF.",
         "doi": "https://doi.org/10.1007/BF01494395 returned HTTP 503 after resolving to the Springer backend.",
-        "archive": "The Zenodo web record identifies J. W. Lindeberg’s 1922 paper and the same DOI and lists article.pdf. Direct HEAD request to https://zenodo.org/records/2412242 returned HTTP 403.",
-        "limitation": "The DOI and archive endpoints rejected direct automated HEAD requests; the Zenodo page was readable through web retrieval. The archive link is included as an alternate route, but direct reader availability remains to be confirmed."
+        "archive": "Web retrieval opened the Zenodo record and verified the matching 1922 paper, DOI, and article.pdf file listing (719.9 kB). Direct PDF retrieval remains unverified.",
+        "limitation": "The record metadata and file listing are verified; the PDF itself was not opened, and direct HTTP access previously returned 403.",
+        "zenodoRecordPage": {
+          "checkedAt": "2026-12-26T15:35:13+09:00",
+          "url": "https://zenodo.org/records/2412242",
+          "observed": "The public record page was readable through web retrieval. It identifies J. W. Lindeberg, the title “Eine neue Herleitung des Exponentialgesetzes in der Wahrscheinlichkeitsrechnung”, DOI 10.1007/bf01494395, and lists article.pdf (719.9 kB).",
+          "limitation": "The article PDF was not opened or downloaded. A previous direct HTTP HEAD request to the record returned 403, so ordinary-browser file retrieval is not independently confirmed."
+        }
       },
       "renderVerification": {
         "date": "2026-12-26",
@@ -482,17 +530,17 @@
         },
         "links": {
           "status": "checked",
-          "note": "Supplemental full-reference check on 2026-12-26: all eight Markdown link occurrences and seven unique destinations match the Japanese source in order. Four localized internal destinations and the MIT lecture PDF returned HTTP 200. The DOI route returned HTTP 503 from the Springer backend. The Zenodo record for the same Lindeberg article and DOI was readable through the web retrieval tool, but a direct HEAD request returned HTTP 403; it is linked as an alternative, with automated availability still uncertain."
+          "note": "Supplemental full-reference check on 2026-12-26: all eight Markdown link occurrences and seven unique destinations match the Japanese source in order. Four localized internal destinations and the MIT lecture PDF returned HTTP 200. The DOI route returned HTTP 503 from the Springer backend. The Zenodo record for the same Lindeberg article and DOI was readable through the web retrieval tool, but a direct HEAD request returned HTTP 403; it is linked as an alternative, with automated availability still uncertain. Supplemental 2026-12-26 recheck: Zenodo web retrieval shows the same 1922 Lindeberg article, matching DOI, and article.pdf (719.9 kB); the PDF itself was not opened and direct HTTP retrieval remains unverified."
         }
       },
-      "summary": "Completed a full-scope AI comparison of the fr edition against the Japanese source. Confirmed meaning, terminology, mathematics, code and links. Corrected the process diagram so readers standardize sample means before the CLT normal-limit conclusion. The translation remains subject to native-editor review. Revalidated the current edition hash on 2026-12-16, including the qualified theorem scope, the iid finite-variance diagram precondition, the law-of-large-numbers comparison, and the Lindeberg bibliography entry. Supplemental validation on 2026-12-19: rechecked the four display equations across all editions, confirmed identical executable Python ASTs in all 13 translations, and ran the shared source code successfully. Added the Zenodo archived PDF as a second access route for the Lindeberg 1922 reference after the Springer DOI endpoint returned HTTP 503. Added a Zenodo record/PDF link beside the Lindeberg DOI as an alternative access route after the publisher endpoint returned HTTP 503.",
+      "summary": "Completed a full-scope AI comparison of the fr edition against the Japanese source. Confirmed meaning, terminology, mathematics, code and links. Corrected the process diagram so readers standardize sample means before the CLT normal-limit conclusion. The translation remains subject to native-editor review. Revalidated the current edition hash on 2026-12-16, including the qualified theorem scope, the iid finite-variance diagram precondition, the law-of-large-numbers comparison, and the Lindeberg bibliography entry. Supplemental validation on 2026-12-19: rechecked the four display equations across all editions, confirmed identical executable Python ASTs in all 13 translations, and ran the shared source code successfully. Added the Zenodo archived PDF as a second access route for the Lindeberg 1922 reference after the Springer DOI endpoint returned HTTP 503. Added a Zenodo record/PDF link beside the Lindeberg DOI as an alternative access route after the publisher endpoint returned HTTP 503. Supplemental 2026-12-26: confirmed via Zenodo record-page retrieval that the alternate archive identifies the same 1922 paper and DOI and lists article.pdf; direct PDF retrieval remains unverified.",
       "limitations": [
         "Reviewer was Codex (AI); a native-speaking editor has not signed off.",
         "The Python source block ran successfully under the non-interactive Agg backend; visual review of the resulting figure, article browser rendering and assistive-technology behavior remain pending.",
         "Rendered output has not yet received browser visual, screen-reader or deployed-page review.",
         "The reviewed revisions and evidence are committed and pushed on branch codex/review-all-translations; the article has not been published, and deployed-page checks remain pending.",
         "The isolated article build succeeded; full-site integration at the current revision, browser visual/accessibility review, and public deployment verification remain outstanding.",
-        "The Springer DOI endpoint returned HTTP 503 and direct HEAD on Zenodo returned HTTP 403. A web-retrieved Zenodo record lists the same article and DOI; direct reader availability still needs confirmation."
+        "The DOI route previously returned HTTP 503; Zenodo record metadata and file listing are readable, but the PDF itself was not opened and direct HTTP file retrieval remains unverified."
       ],
       "linkAvailabilityCheck": {
         "date": "2026-12-26",
@@ -500,8 +548,14 @@
         "uniqueDestinations": 7,
         "http200": "Four localized internal article pages and the MIT lecture PDF.",
         "doi": "https://doi.org/10.1007/BF01494395 returned HTTP 503 after resolving to the Springer backend.",
-        "archive": "The Zenodo web record identifies J. W. Lindeberg’s 1922 paper and the same DOI and lists article.pdf. Direct HEAD request to https://zenodo.org/records/2412242 returned HTTP 403.",
-        "limitation": "The DOI and archive endpoints rejected direct automated HEAD requests; the Zenodo page was readable through web retrieval. The archive link is included as an alternate route, but direct reader availability remains to be confirmed."
+        "archive": "Web retrieval opened the Zenodo record and verified the matching 1922 paper, DOI, and article.pdf file listing (719.9 kB). Direct PDF retrieval remains unverified.",
+        "limitation": "The record metadata and file listing are verified; the PDF itself was not opened, and direct HTTP access previously returned 403.",
+        "zenodoRecordPage": {
+          "checkedAt": "2026-12-26T15:35:13+09:00",
+          "url": "https://zenodo.org/records/2412242",
+          "observed": "The public record page was readable through web retrieval. It identifies J. W. Lindeberg, the title “Eine neue Herleitung des Exponentialgesetzes in der Wahrscheinlichkeitsrechnung”, DOI 10.1007/bf01494395, and lists article.pdf (719.9 kB).",
+          "limitation": "The article PDF was not opened or downloaded. A previous direct HTTP HEAD request to the record returned 403, so ordinary-browser file retrieval is not independently confirmed."
+        }
       },
       "renderVerification": {
         "date": "2026-12-26",
@@ -538,17 +592,17 @@
         },
         "links": {
           "status": "checked",
-          "note": "Supplemental full-reference check on 2026-12-26: all eight Markdown link occurrences and seven unique destinations match the Japanese source in order. Four localized internal destinations and the MIT lecture PDF returned HTTP 200. The DOI route returned HTTP 503 from the Springer backend. The Zenodo record for the same Lindeberg article and DOI was readable through the web retrieval tool, but a direct HEAD request returned HTTP 403; it is linked as an alternative, with automated availability still uncertain."
+          "note": "Supplemental full-reference check on 2026-12-26: all eight Markdown link occurrences and seven unique destinations match the Japanese source in order. Four localized internal destinations and the MIT lecture PDF returned HTTP 200. The DOI route returned HTTP 503 from the Springer backend. The Zenodo record for the same Lindeberg article and DOI was readable through the web retrieval tool, but a direct HEAD request returned HTTP 403; it is linked as an alternative, with automated availability still uncertain. Supplemental 2026-12-26 recheck: Zenodo web retrieval shows the same 1922 Lindeberg article, matching DOI, and article.pdf (719.9 kB); the PDF itself was not opened and direct HTTP retrieval remains unverified."
         }
       },
-      "summary": "Completed a full-scope AI comparison of the de edition against the Japanese source. Confirmed meaning, terminology, mathematics, code and links. Corrected the process diagram so readers standardize sample means before the CLT normal-limit conclusion. The translation remains subject to native-editor review. Revalidated the current edition hash on 2026-12-16, including the qualified theorem scope, the iid finite-variance diagram precondition, the law-of-large-numbers comparison, and the Lindeberg bibliography entry. Supplemental validation on 2026-12-19: rechecked the four display equations across all editions, confirmed identical executable Python ASTs in all 13 translations, and ran the shared source code successfully. Added the Zenodo archived PDF as a second access route for the Lindeberg 1922 reference after the Springer DOI endpoint returned HTTP 503. Added a Zenodo record/PDF link beside the Lindeberg DOI as an alternative access route after the publisher endpoint returned HTTP 503.",
+      "summary": "Completed a full-scope AI comparison of the de edition against the Japanese source. Confirmed meaning, terminology, mathematics, code and links. Corrected the process diagram so readers standardize sample means before the CLT normal-limit conclusion. The translation remains subject to native-editor review. Revalidated the current edition hash on 2026-12-16, including the qualified theorem scope, the iid finite-variance diagram precondition, the law-of-large-numbers comparison, and the Lindeberg bibliography entry. Supplemental validation on 2026-12-19: rechecked the four display equations across all editions, confirmed identical executable Python ASTs in all 13 translations, and ran the shared source code successfully. Added the Zenodo archived PDF as a second access route for the Lindeberg 1922 reference after the Springer DOI endpoint returned HTTP 503. Added a Zenodo record/PDF link beside the Lindeberg DOI as an alternative access route after the publisher endpoint returned HTTP 503. Supplemental 2026-12-26: confirmed via Zenodo record-page retrieval that the alternate archive identifies the same 1922 paper and DOI and lists article.pdf; direct PDF retrieval remains unverified.",
       "limitations": [
         "Reviewer was Codex (AI); a native-speaking editor has not signed off.",
         "The Python source block ran successfully under the non-interactive Agg backend; visual review of the resulting figure, article browser rendering and assistive-technology behavior remain pending.",
         "Rendered output has not yet received browser visual, screen-reader or deployed-page review.",
         "The reviewed revisions and evidence are committed and pushed on branch codex/review-all-translations; the article has not been published, and deployed-page checks remain pending.",
         "The isolated article build succeeded; full-site integration at the current revision, browser visual/accessibility review, and public deployment verification remain outstanding.",
-        "The Springer DOI endpoint returned HTTP 503 and direct HEAD on Zenodo returned HTTP 403. A web-retrieved Zenodo record lists the same article and DOI; direct reader availability still needs confirmation."
+        "The DOI route previously returned HTTP 503; Zenodo record metadata and file listing are readable, but the PDF itself was not opened and direct HTTP file retrieval remains unverified."
       ],
       "linkAvailabilityCheck": {
         "date": "2026-12-26",
@@ -556,8 +610,14 @@
         "uniqueDestinations": 7,
         "http200": "Four localized internal article pages and the MIT lecture PDF.",
         "doi": "https://doi.org/10.1007/BF01494395 returned HTTP 503 after resolving to the Springer backend.",
-        "archive": "The Zenodo web record identifies J. W. Lindeberg’s 1922 paper and the same DOI and lists article.pdf. Direct HEAD request to https://zenodo.org/records/2412242 returned HTTP 403.",
-        "limitation": "The DOI and archive endpoints rejected direct automated HEAD requests; the Zenodo page was readable through web retrieval. The archive link is included as an alternate route, but direct reader availability remains to be confirmed."
+        "archive": "Web retrieval opened the Zenodo record and verified the matching 1922 paper, DOI, and article.pdf file listing (719.9 kB). Direct PDF retrieval remains unverified.",
+        "limitation": "The record metadata and file listing are verified; the PDF itself was not opened, and direct HTTP access previously returned 403.",
+        "zenodoRecordPage": {
+          "checkedAt": "2026-12-26T15:35:13+09:00",
+          "url": "https://zenodo.org/records/2412242",
+          "observed": "The public record page was readable through web retrieval. It identifies J. W. Lindeberg, the title “Eine neue Herleitung des Exponentialgesetzes in der Wahrscheinlichkeitsrechnung”, DOI 10.1007/bf01494395, and lists article.pdf (719.9 kB).",
+          "limitation": "The article PDF was not opened or downloaded. A previous direct HTTP HEAD request to the record returned 403, so ordinary-browser file retrieval is not independently confirmed."
+        }
       },
       "renderVerification": {
         "date": "2026-12-26",
@@ -594,17 +654,17 @@
         },
         "links": {
           "status": "checked",
-          "note": "Supplemental full-reference check on 2026-12-26: all eight Markdown link occurrences and seven unique destinations match the Japanese source in order. Four localized internal destinations and the MIT lecture PDF returned HTTP 200. The DOI route returned HTTP 503 from the Springer backend. The Zenodo record for the same Lindeberg article and DOI was readable through the web retrieval tool, but a direct HEAD request returned HTTP 403; it is linked as an alternative, with automated availability still uncertain."
+          "note": "Supplemental full-reference check on 2026-12-26: all eight Markdown link occurrences and seven unique destinations match the Japanese source in order. Four localized internal destinations and the MIT lecture PDF returned HTTP 200. The DOI route returned HTTP 503 from the Springer backend. The Zenodo record for the same Lindeberg article and DOI was readable through the web retrieval tool, but a direct HEAD request returned HTTP 403; it is linked as an alternative, with automated availability still uncertain. Supplemental 2026-12-26 recheck: Zenodo web retrieval shows the same 1922 Lindeberg article, matching DOI, and article.pdf (719.9 kB); the PDF itself was not opened and direct HTTP retrieval remains unverified."
         }
       },
-      "summary": "Completed a full-scope AI comparison of the ar edition against the Japanese source. Confirmed meaning, terminology, mathematics, code and links. Corrected the process diagram so readers standardize sample means before the CLT normal-limit conclusion. The translation remains subject to native-editor review. Revalidated the current edition hash on 2026-12-16, including the qualified theorem scope, the iid finite-variance diagram precondition, the law-of-large-numbers comparison, and the Lindeberg bibliography entry. Supplemental validation on 2026-12-19: rechecked the four display equations across all editions, confirmed identical executable Python ASTs in all 13 translations, and ran the shared source code successfully. Added the Zenodo archived PDF as a second access route for the Lindeberg 1922 reference after the Springer DOI endpoint returned HTTP 503. Added a Zenodo record/PDF link beside the Lindeberg DOI as an alternative access route after the publisher endpoint returned HTTP 503.",
+      "summary": "Completed a full-scope AI comparison of the ar edition against the Japanese source. Confirmed meaning, terminology, mathematics, code and links. Corrected the process diagram so readers standardize sample means before the CLT normal-limit conclusion. The translation remains subject to native-editor review. Revalidated the current edition hash on 2026-12-16, including the qualified theorem scope, the iid finite-variance diagram precondition, the law-of-large-numbers comparison, and the Lindeberg bibliography entry. Supplemental validation on 2026-12-19: rechecked the four display equations across all editions, confirmed identical executable Python ASTs in all 13 translations, and ran the shared source code successfully. Added the Zenodo archived PDF as a second access route for the Lindeberg 1922 reference after the Springer DOI endpoint returned HTTP 503. Added a Zenodo record/PDF link beside the Lindeberg DOI as an alternative access route after the publisher endpoint returned HTTP 503. Supplemental 2026-12-26: confirmed via Zenodo record-page retrieval that the alternate archive identifies the same 1922 paper and DOI and lists article.pdf; direct PDF retrieval remains unverified.",
       "limitations": [
         "Reviewer was Codex (AI); a native-speaking editor has not signed off.",
         "The Python source block ran successfully under the non-interactive Agg backend; visual review of the resulting figure, article browser rendering and assistive-technology behavior remain pending.",
         "Rendered output has not yet received browser visual, screen-reader or deployed-page review.",
         "The reviewed revisions and evidence are committed and pushed on branch codex/review-all-translations; the article has not been published, and deployed-page checks remain pending.",
         "The isolated article build succeeded; full-site integration at the current revision, browser visual/accessibility review, and public deployment verification remain outstanding.",
-        "The Springer DOI endpoint returned HTTP 503 and direct HEAD on Zenodo returned HTTP 403. A web-retrieved Zenodo record lists the same article and DOI; direct reader availability still needs confirmation."
+        "The DOI route previously returned HTTP 503; Zenodo record metadata and file listing are readable, but the PDF itself was not opened and direct HTTP file retrieval remains unverified."
       ],
       "linkAvailabilityCheck": {
         "date": "2026-12-26",
@@ -612,8 +672,14 @@
         "uniqueDestinations": 7,
         "http200": "Four localized internal article pages and the MIT lecture PDF.",
         "doi": "https://doi.org/10.1007/BF01494395 returned HTTP 503 after resolving to the Springer backend.",
-        "archive": "The Zenodo web record identifies J. W. Lindeberg’s 1922 paper and the same DOI and lists article.pdf. Direct HEAD request to https://zenodo.org/records/2412242 returned HTTP 403.",
-        "limitation": "The DOI and archive endpoints rejected direct automated HEAD requests; the Zenodo page was readable through web retrieval. The archive link is included as an alternate route, but direct reader availability remains to be confirmed."
+        "archive": "Web retrieval opened the Zenodo record and verified the matching 1922 paper, DOI, and article.pdf file listing (719.9 kB). Direct PDF retrieval remains unverified.",
+        "limitation": "The record metadata and file listing are verified; the PDF itself was not opened, and direct HTTP access previously returned 403.",
+        "zenodoRecordPage": {
+          "checkedAt": "2026-12-26T15:35:13+09:00",
+          "url": "https://zenodo.org/records/2412242",
+          "observed": "The public record page was readable through web retrieval. It identifies J. W. Lindeberg, the title “Eine neue Herleitung des Exponentialgesetzes in der Wahrscheinlichkeitsrechnung”, DOI 10.1007/bf01494395, and lists article.pdf (719.9 kB).",
+          "limitation": "The article PDF was not opened or downloaded. A previous direct HTTP HEAD request to the record returned 403, so ordinary-browser file retrieval is not independently confirmed."
+        }
       },
       "renderVerification": {
         "date": "2026-12-26",
@@ -650,17 +716,17 @@
         },
         "links": {
           "status": "checked",
-          "note": "Supplemental full-reference check on 2026-12-26: all eight Markdown link occurrences and seven unique destinations match the Japanese source in order. Four localized internal destinations and the MIT lecture PDF returned HTTP 200. The DOI route returned HTTP 503 from the Springer backend. The Zenodo record for the same Lindeberg article and DOI was readable through the web retrieval tool, but a direct HEAD request returned HTTP 403; it is linked as an alternative, with automated availability still uncertain."
+          "note": "Supplemental full-reference check on 2026-12-26: all eight Markdown link occurrences and seven unique destinations match the Japanese source in order. Four localized internal destinations and the MIT lecture PDF returned HTTP 200. The DOI route returned HTTP 503 from the Springer backend. The Zenodo record for the same Lindeberg article and DOI was readable through the web retrieval tool, but a direct HEAD request returned HTTP 403; it is linked as an alternative, with automated availability still uncertain. Supplemental 2026-12-26 recheck: Zenodo web retrieval shows the same 1922 Lindeberg article, matching DOI, and article.pdf (719.9 kB); the PDF itself was not opened and direct HTTP retrieval remains unverified."
         }
       },
-      "summary": "Completed a full-scope AI comparison of the ru edition against the Japanese source. Confirmed meaning, terminology, mathematics, code and links. Corrected the process diagram so readers standardize sample means before the CLT normal-limit conclusion. The translation remains subject to native-editor review. Revalidated the current edition hash on 2026-12-16, including the qualified theorem scope, the iid finite-variance diagram precondition, the law-of-large-numbers comparison, and the Lindeberg bibliography entry. Supplemental validation on 2026-12-19: rechecked the four display equations across all editions, confirmed identical executable Python ASTs in all 13 translations, and ran the shared source code successfully. Added the Zenodo archived PDF as a second access route for the Lindeberg 1922 reference after the Springer DOI endpoint returned HTTP 503. Added a Zenodo record/PDF link beside the Lindeberg DOI as an alternative access route after the publisher endpoint returned HTTP 503.",
+      "summary": "Completed a full-scope AI comparison of the ru edition against the Japanese source. Confirmed meaning, terminology, mathematics, code and links. Corrected the process diagram so readers standardize sample means before the CLT normal-limit conclusion. The translation remains subject to native-editor review. Revalidated the current edition hash on 2026-12-16, including the qualified theorem scope, the iid finite-variance diagram precondition, the law-of-large-numbers comparison, and the Lindeberg bibliography entry. Supplemental validation on 2026-12-19: rechecked the four display equations across all editions, confirmed identical executable Python ASTs in all 13 translations, and ran the shared source code successfully. Added the Zenodo archived PDF as a second access route for the Lindeberg 1922 reference after the Springer DOI endpoint returned HTTP 503. Added a Zenodo record/PDF link beside the Lindeberg DOI as an alternative access route after the publisher endpoint returned HTTP 503. Supplemental 2026-12-26: confirmed via Zenodo record-page retrieval that the alternate archive identifies the same 1922 paper and DOI and lists article.pdf; direct PDF retrieval remains unverified.",
       "limitations": [
         "Reviewer was Codex (AI); a native-speaking editor has not signed off.",
         "The Python source block ran successfully under the non-interactive Agg backend; visual review of the resulting figure, article browser rendering and assistive-technology behavior remain pending.",
         "Rendered output has not yet received browser visual, screen-reader or deployed-page review.",
         "The reviewed revisions and evidence are committed and pushed on branch codex/review-all-translations; the article has not been published, and deployed-page checks remain pending.",
         "The isolated article build succeeded; full-site integration at the current revision, browser visual/accessibility review, and public deployment verification remain outstanding.",
-        "The Springer DOI endpoint returned HTTP 503 and direct HEAD on Zenodo returned HTTP 403. A web-retrieved Zenodo record lists the same article and DOI; direct reader availability still needs confirmation."
+        "The DOI route previously returned HTTP 503; Zenodo record metadata and file listing are readable, but the PDF itself was not opened and direct HTTP file retrieval remains unverified."
       ],
       "linkAvailabilityCheck": {
         "date": "2026-12-26",
@@ -668,8 +734,14 @@
         "uniqueDestinations": 7,
         "http200": "Four localized internal article pages and the MIT lecture PDF.",
         "doi": "https://doi.org/10.1007/BF01494395 returned HTTP 503 after resolving to the Springer backend.",
-        "archive": "The Zenodo web record identifies J. W. Lindeberg’s 1922 paper and the same DOI and lists article.pdf. Direct HEAD request to https://zenodo.org/records/2412242 returned HTTP 403.",
-        "limitation": "The DOI and archive endpoints rejected direct automated HEAD requests; the Zenodo page was readable through web retrieval. The archive link is included as an alternate route, but direct reader availability remains to be confirmed."
+        "archive": "Web retrieval opened the Zenodo record and verified the matching 1922 paper, DOI, and article.pdf file listing (719.9 kB). Direct PDF retrieval remains unverified.",
+        "limitation": "The record metadata and file listing are verified; the PDF itself was not opened, and direct HTTP access previously returned 403.",
+        "zenodoRecordPage": {
+          "checkedAt": "2026-12-26T15:35:13+09:00",
+          "url": "https://zenodo.org/records/2412242",
+          "observed": "The public record page was readable through web retrieval. It identifies J. W. Lindeberg, the title “Eine neue Herleitung des Exponentialgesetzes in der Wahrscheinlichkeitsrechnung”, DOI 10.1007/bf01494395, and lists article.pdf (719.9 kB).",
+          "limitation": "The article PDF was not opened or downloaded. A previous direct HTTP HEAD request to the record returned 403, so ordinary-browser file retrieval is not independently confirmed."
+        }
       },
       "renderVerification": {
         "date": "2026-12-26",
@@ -706,17 +778,17 @@
         },
         "links": {
           "status": "checked",
-          "note": "Supplemental full-reference check on 2026-12-26: all eight Markdown link occurrences and seven unique destinations match the Japanese source in order. Four localized internal destinations and the MIT lecture PDF returned HTTP 200. The DOI route returned HTTP 503 from the Springer backend. The Zenodo record for the same Lindeberg article and DOI was readable through the web retrieval tool, but a direct HEAD request returned HTTP 403; it is linked as an alternative, with automated availability still uncertain."
+          "note": "Supplemental full-reference check on 2026-12-26: all eight Markdown link occurrences and seven unique destinations match the Japanese source in order. Four localized internal destinations and the MIT lecture PDF returned HTTP 200. The DOI route returned HTTP 503 from the Springer backend. The Zenodo record for the same Lindeberg article and DOI was readable through the web retrieval tool, but a direct HEAD request returned HTTP 403; it is linked as an alternative, with automated availability still uncertain. Supplemental 2026-12-26 recheck: Zenodo web retrieval shows the same 1922 Lindeberg article, matching DOI, and article.pdf (719.9 kB); the PDF itself was not opened and direct HTTP retrieval remains unverified."
         }
       },
-      "summary": "Completed a full-scope AI comparison of the id edition against the Japanese source. Confirmed meaning, terminology, mathematics, code and links. Corrected the process diagram so readers standardize sample means before the CLT normal-limit conclusion. The translation remains subject to native-editor review. Revalidated the current edition hash on 2026-12-16, including the qualified theorem scope, the iid finite-variance diagram precondition, the law-of-large-numbers comparison, and the Lindeberg bibliography entry. Supplemental validation on 2026-12-19: rechecked the four display equations across all editions, confirmed identical executable Python ASTs in all 13 translations, and ran the shared source code successfully. Added the Zenodo archived PDF as a second access route for the Lindeberg 1922 reference after the Springer DOI endpoint returned HTTP 503. Added a Zenodo record/PDF link beside the Lindeberg DOI as an alternative access route after the publisher endpoint returned HTTP 503.",
+      "summary": "Completed a full-scope AI comparison of the id edition against the Japanese source. Confirmed meaning, terminology, mathematics, code and links. Corrected the process diagram so readers standardize sample means before the CLT normal-limit conclusion. The translation remains subject to native-editor review. Revalidated the current edition hash on 2026-12-16, including the qualified theorem scope, the iid finite-variance diagram precondition, the law-of-large-numbers comparison, and the Lindeberg bibliography entry. Supplemental validation on 2026-12-19: rechecked the four display equations across all editions, confirmed identical executable Python ASTs in all 13 translations, and ran the shared source code successfully. Added the Zenodo archived PDF as a second access route for the Lindeberg 1922 reference after the Springer DOI endpoint returned HTTP 503. Added a Zenodo record/PDF link beside the Lindeberg DOI as an alternative access route after the publisher endpoint returned HTTP 503. Supplemental 2026-12-26: confirmed via Zenodo record-page retrieval that the alternate archive identifies the same 1922 paper and DOI and lists article.pdf; direct PDF retrieval remains unverified.",
       "limitations": [
         "Reviewer was Codex (AI); a native-speaking editor has not signed off.",
         "The Python source block ran successfully under the non-interactive Agg backend; visual review of the resulting figure, article browser rendering and assistive-technology behavior remain pending.",
         "Rendered output has not yet received browser visual, screen-reader or deployed-page review.",
         "The reviewed revisions and evidence are committed and pushed on branch codex/review-all-translations; the article has not been published, and deployed-page checks remain pending.",
         "The isolated article build succeeded; full-site integration at the current revision, browser visual/accessibility review, and public deployment verification remain outstanding.",
-        "The Springer DOI endpoint returned HTTP 503 and direct HEAD on Zenodo returned HTTP 403. A web-retrieved Zenodo record lists the same article and DOI; direct reader availability still needs confirmation."
+        "The DOI route previously returned HTTP 503; Zenodo record metadata and file listing are readable, but the PDF itself was not opened and direct HTTP file retrieval remains unverified."
       ],
       "linkAvailabilityCheck": {
         "date": "2026-12-26",
@@ -724,8 +796,14 @@
         "uniqueDestinations": 7,
         "http200": "Four localized internal article pages and the MIT lecture PDF.",
         "doi": "https://doi.org/10.1007/BF01494395 returned HTTP 503 after resolving to the Springer backend.",
-        "archive": "The Zenodo web record identifies J. W. Lindeberg’s 1922 paper and the same DOI and lists article.pdf. Direct HEAD request to https://zenodo.org/records/2412242 returned HTTP 403.",
-        "limitation": "The DOI and archive endpoints rejected direct automated HEAD requests; the Zenodo page was readable through web retrieval. The archive link is included as an alternate route, but direct reader availability remains to be confirmed."
+        "archive": "Web retrieval opened the Zenodo record and verified the matching 1922 paper, DOI, and article.pdf file listing (719.9 kB). Direct PDF retrieval remains unverified.",
+        "limitation": "The record metadata and file listing are verified; the PDF itself was not opened, and direct HTTP access previously returned 403.",
+        "zenodoRecordPage": {
+          "checkedAt": "2026-12-26T15:35:13+09:00",
+          "url": "https://zenodo.org/records/2412242",
+          "observed": "The public record page was readable through web retrieval. It identifies J. W. Lindeberg, the title “Eine neue Herleitung des Exponentialgesetzes in der Wahrscheinlichkeitsrechnung”, DOI 10.1007/bf01494395, and lists article.pdf (719.9 kB).",
+          "limitation": "The article PDF was not opened or downloaded. A previous direct HTTP HEAD request to the record returned 403, so ordinary-browser file retrieval is not independently confirmed."
+        }
       },
       "renderVerification": {
         "date": "2026-12-26",
