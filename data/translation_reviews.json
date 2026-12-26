@@ -40009,13 +40009,13 @@
     },
     "post/biography-sun-tzu/index.en.md": {
       "source": "post/biography-sun-tzu/index.md",
-      "reviewedAt": "2026-11-28",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
-      "sourceHash": "0a15de18863aab1e5e48d309f3312d79a8b14254573a28a415435db60fdb2218",
-      "translationHash": "2554b262abf8310f0302234e863127519736496f9e79d9eca336fb14607b9f44",
+      "sourceHash": "398555108bcd1a6b60fdf0cd585c87312c34a0555b017580ead59a7b18ef86ad",
+      "translationHash": "c14f89262836f01c2445c9d5508f10105c1eca988a9a0b666d6ee50e7aad2c9a",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/biography-sun-tzu/index.en.json",
-      "evidenceHash": "f7be993c6475750dc720ce0e003289dcb0ec4d14e61b264abf924d9f6178b588",
+      "evidenceHash": "06935747ed74e66b09e3a10269cc50e1f54b7acbe2eb03ff213be138f583efe5",
       "scopeIncomplete": true
     },
     "post/biography-sun-tzu/index.de.md": {
