@@ -3,7 +3,7 @@ title: "Por que escolhemos o que sabemos ser pior? Akrasia, fraqueza da vontade 
 description: "Uma investigação filosófica e matemática sobre a akrasia (fraqueza da vontade): do intelectualismo socrático no Protágoras, a alma tripartida de Platão e o silogismo prático de Aristóteles aos juízos condicionais de Donald Davidson, às resoluções de Richard Holton, ao desconto hiperbólico V(D)=A/(1+kD) de George Ainslie e ao pré-compromisso de Ulisses em Jon Elster."
 slug: "akrasia-weakness-of-will-socrates-aristotle-davidson-practical-rationality"
 date: "2026-10-14T12:00:00+09:00"
-lastmod: "2026-12-26T17:17:25+09:00"
+lastmod: "2026-12-26T17:19:52+09:00"
 image: "eyecatch.jpg"
 categories:
   - "Filosofia"
@@ -241,11 +241,35 @@ flowchart TD
     end
 ```
 
-1. <strong>O pré-compromisso de Jon Elster (*Ulysses and the Sirens*, 1979):</strong> Como <strong>Ulisses</strong> fazendo-se amarrar ao mastro antes de ouvir as Sereias, o eu racional $S_{t_0}$ restringe antecipadamente o eu impulsivo $S_{t_1}$ eliminando fisicamente SS ou impondo-lhe uma penalidade imediata $C = 15$ ($33.33 - 15 = 18.33 < 25.00$).
-2. <strong>O agrupamento de escolhas (Bundling) de George Ainslie:</strong> Como as curvas hiperbólicas possuem caudas muito mais espessas no longo prazo do que as exponenciais, adotar uma <strong>regra pessoal de linha clara (Bright-Line Rule)</strong> que agrupe $N+1 = 5$ escolhas sucessivas espaçadas por $\tau = 10$ inverte a desigualdade em $t = 9$:
-   $$V_{\text{bundle}}^{\text{LL}}(t) = \sum_{i=0}^{N} \frac{A_{\text{LL}}}{1 + k(D_{\text{LL}} + i \cdot \tau)}, \qquad V_{\text{bundle}}^{\text{SS}}(t) = \sum_{i=0}^{N} \frac{A_{\text{SS}}}{1 + k(D_{\text{SS}} + i \cdot \tau)}$$
-   $$V_{\text{bundle}}^{\text{LL}}(9) = \sum_{i=0}^{4} \frac{100}{1 + 0.5(6 + 10i)} \approx \mathbf{52.68} > V_{\text{bundle}}^{\text{SS}}(9) = \sum_{i=0}^{4} \frac{50}{1 + 0.5(1 + 10i)} \approx \mathbf{50.73}$$
-   Isso explica matematicamente por que a racionalização <strong>"Só desta vez"</strong> é fatal: ela desagrupa a escolha de hoje da série futura e destrói a credibilidade da regra. A verdadeira sabedoria prática (φρόνησις) consiste em projetar preventivamente nossa arquitetura de pré-compromissos e regras pessoais.
+#### Ulisses e as Sereias: pré-compromisso externo
+
+<strong>Thomas Schelling</strong> (*Choice and Consequence*, 1984) e <strong>Jon Elster</strong> (*Ulysses and the Sirens*, 1979) descrevem o autocontrole como um jogo entre o eu calmo $S_{t_0}$ e um eu futuro $S_{t_1}$ mais vulnerável à tentação. Na *Odisseia*, Ulisses prevê que, ao ouvir o canto das Sereias, desejará desviar o navio até a ilha. Antes de chegar perto, manda os marinheiros taparem os ouvidos com cera e pede que o amarrem ao mastro. Também ordena que, se depois implorar para ser solto, não obedeçam e apertem ainda mais as cordas. O eu presente não confia que o eu futuro mantenha o plano.
+
+O pré-compromisso pode modificar a situação futura de três maneiras:
+
+1. <strong>Eliminar a opção:</strong> tornar SS fisicamente indisponível em $t_1$ — deixar o celular fora do quarto, não comprar doces para casa ou aderir à autoexclusão de uma plataforma de apostas.
+2. <strong>Alterar o pagamento ou firmar um contrato de compromisso:</strong> impor antecipadamente um custo $C>0$ a SS. No exemplo anterior, em $t=9$, SS vale $33.33$ e LL vale $25.00$. Uma penalidade de $C=15$ reduz o valor líquido de SS a $33.33-15=18.33<25.00$, eliminando a inversão.
+3. <strong>Inserir um período de espera (cooling-off):</strong> fazer com que exista um atraso entre desejar SS e recebê-la. Se a opção imediata for adiada, por exemplo, até $D_{\text{SS}}\geq4$, o pico de valor perto de $D=0$ diminui; no exemplo, $V_{\text{SS}}=50/(1+0.5\cdot4)\approx16.67<25.00=V_{\text{LL}}$.
+
+#### Ainslie: regras pessoais e agrupamento de escolhas
+
+Não é possível amarrar fisicamente a si mesmo ao mastro em todas as situações. Em *Picoeconomics* (1992) e *Breakdown of Will* (2001), <strong>George Ainslie</strong> explica a força de vontade como negociação numa espécie de <strong>dilema do prisioneiro intertemporal repetido</strong> entre os eus de agora e os eus futuros. A tentação vence mais facilmente quando cada decisão é tratada como isolada: em $t=9$, por exemplo, uma única recompensa SS vale $33.33$, contra $25.00$ de LL.
+
+Uma <strong>regra pessoal de linha clara (Bright-Line Personal Rule)</strong> muda a comparação. Se a pessoa decide “nos dias úteis não uso o celular depois da meia-noite”, a escolha desta noite se torna precedente para escolhas futuras. A pessoa passa a comparar o valor de uma série de $N+1$ recompensas SS com o valor da série LL. Como o desconto hiperbólico diminui mais lentamente a valores distantes que o exponencial, as caudas da série somam valores futuros relevantes:
+
+$$V_{\text{bundle}}^{\text{LL}}(t)=\sum_{i=0}^{N}\frac{A_{\text{LL}}}{1+k(D_{\text{LL}}+i\cdot\tau)},\qquad V_{\text{bundle}}^{\text{SS}}(t)=\sum_{i=0}^{N}\frac{A_{\text{SS}}}{1+k(D_{\text{SS}}+i\cdot\tau)}$$
+
+Com $A_{\text{SS}}=50$, $A_{\text{LL}}=100$, $k=0.5$, intervalo $\tau=10$ e cinco escolhas agrupadas ($i=0,1,2,3,4$), em $t=9$ as esperas para SS são $1,11,21,31,41$:
+
+$$V_{\text{bundle}}^{\text{SS}}(9)=\frac{50}{1.5}+\frac{50}{6.5}+\frac{50}{11.5}+\frac{50}{16.5}+\frac{50}{21.5}\approx33.33+7.69+4.35+3.03+2.33=50.73$$
+
+Para LL, as esperas são $6,16,26,36,46$:
+
+$$V_{\text{bundle}}^{\text{LL}}(9)=\frac{100}{4}+\frac{100}{9}+\frac{100}{14}+\frac{100}{19}+\frac{100}{24}\approx25+11.11+7.14+5.26+4.17=52.68$$
+
+Assim, embora a escolha isolada favoreça SS, o pacote de cinco escolhas preserva a vantagem de LL: $52.68>50.73$. Dizer <strong>“só desta vez”</strong> tenta retirar a decisão de hoje do pacote e compará-la como um caso isolado; ao aceitar exceções vagas, o agente enfraquece a credibilidade da regra para os eus futuros. Por isso, a regra deve ter uma fronteira clara e verificável, como um horário definido, e também prever como retomá-la após um deslize para que uma falha não leve ao abandono de todo o plano.
+
+A sabedoria prática (φρόνησις) não exige confiar apenas na força de vontade durante a tentação. Ela também consiste em reconhecer com calma os próprios limites e planejar antes o ambiente e as regras pessoais que protegerão decisões futuras.
 
 ---
 

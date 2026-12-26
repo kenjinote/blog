@@ -4,7 +4,7 @@
     "post/akrasia-weakness-of-will-socrates-aristotle-davidson-practical-rationality/index.pt.md": {
       "source": "post/akrasia-weakness-of-will-socrates-aristotle-davidson-practical-rationality/index.ja.md",
       "sourceHash": "3cc6aee21d672cd63ca83085f9a08799af9d2906378767d5a2f08be61b451e1c",
-      "translationHash": "269de011e2eaff90cc0196d3918f4c4f218c950d9f51d74707ec4f20aa4060d7",
+      "translationHash": "d44e6c147d4d61000c369b8c88b74a93deca117e257e0201da05b1f8a4d5c657",
       "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -12,7 +12,7 @@
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Targeted re-review against the current Japanese source. Restored Aristotle’s two akrasia subtypes, the distinction between possessing and actively using knowledge, and the practical syllogism’s perceptual premise mechanism. Also restored Watson’s rejection of P2, valuation/motivation split, and compulsion dilemma; expanded Holton’s planning-theory resolution, its two-tier structure, and why non-reconsideration can be rational; and restored Rorty’s practical-reasoning stages and Mele’s attention/Hot-Cool discussion. The 2026-12-26 pass expanded Socrates’ common value scale and temporal-perspective argument, plus the exponential/hyperbolic transition and empirical context. Supplemental comparison covered the full Davidson argument: P1/P2/P3, Hempel’s probability analogy, conflicting r1/r2 reasons, total-evidence and all-out judgments, and the Principle of Continence/mental partitioning. Other article sections still require a full comparison."
+          "note": "Targeted re-review against the current Japanese source. Restored Aristotle’s two akrasia subtypes, the distinction between possessing and actively using knowledge, and the practical syllogism’s perceptual-premise mechanism. Expanded the self-control section with the Ulysses story, three precommitment methods, Ainslie’s intertemporal bargaining, a five-choice bundling calculation, and lessons about clear rules and recovery after a lapse. Also restored Watson’s rejection of P2, valuation/motivation split, and compulsion dilemma; Holton’s planning-theory resolution and non-reconsideration rationale; and Rorty/Mele material. The 2026-12-26 pass expanded Socrates’ common value scale and temporal-perspective argument, plus the exponential/hyperbolic transition and empirical context. Supplemental comparison covered the full Davidson argument. Other article sections still require a full comparison."
         },
         "terminology": {
           "status": "checked",
@@ -20,7 +20,7 @@
         },
         "mathematics": {
           "status": "checked",
-          "note": "Restored the full exponential value-ratio cancellation, hyperbolic value and instantaneous-rate interpretation, Laibson β–δ expression, t=4 row (SS=12.50, LL=15.38), and general bundling equation. Recalculated the N=4, tau=10 bundle totals (LL≈52.68, SS≈50.73). Other mathematical passages remain to be checked against the current source. Supplemental 2026-12-26: restored and checked all four Davidson judgment expressions (r1, r2, total evidence E, and unconditional y ≻ x) against the Japanese source."
+          "note": "Restored the full exponential value-ratio cancellation, hyperbolic value and instantaneous-rate interpretation, Laibson β–δ expression, t=4 row (SS=12.50, LL=15.38), and general bundling equation. Checked the cooling-off example at D_SS=4 (16.67<25.00) and the five-choice totals (LL≈52.68, SS≈50.73) against the Japanese source. Other mathematical passages remain to be checked. Supplemental 2026-12-26: restored and checked all four Davidson judgment expressions (r1, r2, total evidence E, and unconditional y ≻ x)."
         },
         "code": {
           "status": "checked",
@@ -45,7 +45,7 @@
     "tool": "Hugo v0.139.0 extended",
     "scope": "Isolated content slice rendered the Japanese source and 12 existing translations (13 article routes; no Thai translation file exists for this article).",
     "result": "Exit 0; all 13 article routes rendered.",
-    "checks": "The isolated Hugo build rendered the Japanese source and 12 existing translations (13 article routes). The Portuguese route includes the expanded Davidson, Socrates, exponential/hyperbolic, Watson, Holton, and Aristotle arguments; seven math assertions, seven Watson/Holton assertions, and seven Aristotle assertions passed, as did five Socrates assertions. No Japanese-script text remains in the Portuguese edition. Mermaid edge structure matches the Japanese source.",
+    "checks": "The isolated Hugo build rendered the Japanese source and 12 existing translations (13 article routes). The Portuguese route includes the expanded Davidson, Socrates, exponential/hyperbolic, Watson, Holton, Aristotle, and precommitment/bundling arguments; eight assertions passed for precommitment and bundle results. Earlier checks passed seven math, seven Watson/Holton, seven Aristotle, and five Socrates assertions. The repository-wide translation ledger check passed after restoring a tracked article bundle absent from the worktree. No Japanese-script text remains in the Portuguese edition. Mermaid edge structure matches the Japanese source.",
     "limitations": "This is an isolated article build, not a full-site integration build. Hugo emitted missing Portuguese theme-string warnings. No browser visual, accessibility, or deployed-page review was performed."
   }
 }
