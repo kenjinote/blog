@@ -40031,13 +40031,13 @@
     },
     "post/biography-sun-tzu/index.es.md": {
       "source": "post/biography-sun-tzu/index.md",
-      "reviewedAt": "2026-11-28",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
-      "sourceHash": "0a15de18863aab1e5e48d309f3312d79a8b14254573a28a415435db60fdb2218",
-      "translationHash": "f3b01c25b5ee401263798120b47c95c7c3fee741a676978ac380efa9954e3ee4",
+      "sourceHash": "398555108bcd1a6b60fdf0cd585c87312c34a0555b017580ead59a7b18ef86ad",
+      "translationHash": "29afca7f13db20404d670765d54cbd39b0c6f7580727cee21d54e8fcbb5d5fda",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/biography-sun-tzu/index.es.json",
-      "evidenceHash": "62ee881b06a883e25d4e9fa1c25ab8c5c65d66a5641036ec8dd651377d36c949",
+      "evidenceHash": "ee6e4449d16911786a06020bd8ece83a257439992ce43811a042b770dad308ba",
       "scopeIncomplete": true
     },
     "post/biography-sun-tzu/index.fr.md": {
@@ -40108,13 +40108,13 @@
     },
     "post/biography-sun-tzu/index.zh-cn.md": {
       "source": "post/biography-sun-tzu/index.md",
-      "reviewedAt": "2026-11-28",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
-      "sourceHash": "0a15de18863aab1e5e48d309f3312d79a8b14254573a28a415435db60fdb2218",
-      "translationHash": "533c9b008b97a15082959296cb480509b1f93829bc519a356a825ba2a314e78a",
+      "sourceHash": "398555108bcd1a6b60fdf0cd585c87312c34a0555b017580ead59a7b18ef86ad",
+      "translationHash": "aca878f0f5868c4b6e9dbc4918e2799cdac43eed0b24466155ae0c2a20a6ccde",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/biography-sun-tzu/index.zh-cn.json",
-      "evidenceHash": "7cb3ace31dcc44bf3d6d7bac77e498069f72538c33c6b853f3dd6ed633ad1b05",
+      "evidenceHash": "8debe7f55e20a41160bbd8915ffbcf73038b332a451f71b2600ac16ac3becc7e",
       "scopeIncomplete": true
     },
     "post/biography-sun-tzu/index.zh-tw.md": {
