@@ -18,35 +18,21 @@ In modern system construction, security is not something to be added as an after
 
 ## 1. Basic Concepts of Zero Trust Architecture
 
-The perimeter defense model of the past was based on the assumption that "the internal network is secure". However, with the migration to the cloud and the spread of remote work, this assumption has collapsed.
-
-Zero Trust Architecture (ZTA) is based on the principle of "Never trust, always verify". This is an approach that requires strict authentication and authorization for every request, regardless of whether it is inside or outside the network.
+Zero trust grants no implicit trust based solely on network location. Authentication and authorization use information about the subject, device, requested resource and context. Continuous evaluation depends on the implementation.
 
 ## 2. Network Separation and Defense in Depth
 
 ### Logical Separation with VPC (Virtual Private Cloud)
 
-The first layer of defense for the system infrastructure is the logical separation of the network using a VPC. Instead of placing all resources on a flat network, subnets are divided according to their roles.
-
-*   **Public Subnets**: Place only load balancers (such as ALBs) and NAT gateways that directly receive access from the internet.
-*   **Private Subnets**: Place application servers and container clusters, and block direct access from the internet.
-*   **Database Subnets**: Place databases and cache servers, allowing access only from the application layer.
-
-By layering in this way, even if the public layer is compromised, direct damage to the database can be prevented.
+Separate subnets and routes by role and restrict traffic with security groups and other controls. An internet-facing ALB accepts client requests. A public NAT gateway can provide outbound access for private subnets. Restrict database access to the applications that need it.
 
 ### Edge Defense with WAF (Web Application Firewall)
 
-At the network perimeter (edge), WAF is utilized to defend against attacks on the application layer. WAF filters attacks targeting common vulnerabilities listed in the OWASP Top 10, such as SQL Injection, Cross-Site Scripting (XSS), and OS Command Injection.
-
-Additionally, by configuring rate limiting on the WAF, it is essential to protect the system from DDoS attacks and brute-force attacks.
+Associate AWS WAF with a supported resource such as an ALB or CloudFront. It evaluates HTTP(S) requests against configured rules. Rate-based rules help limit excessive requests. Application security and DDoS protection also need separate attention.
 
 ## 3. IAM and the Principle of Least Privilege (PoLP)
 
-Strict permission management using IAM (Identity and Access Management) is necessary for access control between the components that make up the system. What is important here is the **Principle of Least Privilege (PoLP)**.
-
-*   **Elimination of Static Credentials**: Absolutely avoid hard-coding long-term credentials, such as access keys and secret keys, within the application.
-*   **Use of Temporary Credentials**: Adopt a method where an IAM role is assigned to the instance or container running the application, and a temporary token is obtained via STS (Security Token Service) to call the API.
-*   **Reducing Permission Scope**: Policies should not be powerful ones like "AmazonS3FullAccess", but rather narrowed down to the minimum necessary actions and resources, such as "only `s3:GetObject` and `s3:PutObject` for a specific prefix within a specific S3 bucket".
+Use temporary credentials through IAM roles for workloads and keep long-term keys out of code. For example, allow GetObject and PutObject only for a required S3 prefix. Review both the role trust policy and permissions policy.
 
 ## 4. Data Protection: Data at Rest and Data in Transit
 
@@ -54,30 +40,29 @@ To maintain the confidentiality and integrity of data, appropriate encryption mu
 
 ### Data at Rest (Encryption of Stored Data)
 
-Data stored in databases, storage (such as S3), and block volumes (such as EBS) is encrypted using KMS (Key Management Service). For particularly highly sensitive systems, Envelope Encryption is recommended. This is a method in which the "data key" that encrypts the data itself is further encrypted with a "root key (Customer Managed Key: CMK)" managed by KMS. This makes it possible to perform data key rotation and access control securely and efficiently.
+Configure encryption at rest to suit the service and requirements. Envelope encryption protects data with a data key and protects that key with a KMS key. Rotating a KMS key and replacing existing data keys are separate operations.
 
 ### Data in Transit (Encryption of Transmitted Data)
 
-All data flowing over the network is encrypted using TLS 1.2 or higher (TLS 1.3 is recommended). Enforcing encryption not only for communication from the internet but also between components within the VPC (e.g., communication from the application server to the database) is a requirement for Zero Trust.
+Protect traffic with TLS and validate certificates. Prefer TLS 1.3 where supported, with secure TLS 1.2 when needed. Encrypt traffic inside the VPC according to requirements.
 
 ## 5. Architectural Visualization
 
-The following diagram is an overview of a robust system architecture that combines the components discussed so far.
-
 ```mermaid
-graph TD
-    Client["ユーザー / デバイス"] -- "HTTPS Request" --> WAF["AWS WAF"]
-    WAF -- "トラフィック検査" --> ALB["Application Load Balancer"]
-    
-    subgraph VPC ["VPC (Virtual Private Cloud)"]
-        ALB -- "ルーティング" --> App["アプリケーション層 (プライベートサブネット)"]
-        App -- "IAM Role Assume" --> IAM["IAM (一時クレデンシャル)"]
-        App -- "データ復号・暗号化" --> KMS["KMS (Key Management Service)"]
-        App -- "クエリ実行 (TLS暗号化)" --> DB["データベース層 (隔離サブネット)"]
+flowchart TD
+    Client["Client"]
+    WAF["AWS WAF"]
+    subgraph VPC["VPC"]
+        ALB["Application Load Balancer"]
+        App["Application / private subnet"]
+        DB["Database / restricted subnet"]
+        ALB -->|Route| App
+        App -->|TLS| DB
     end
-    
-    style Client fill:#f9f,stroke:#333,stroke-width:2px
-    style VPC fill:#f4f4f9,stroke:#666,stroke-width:2px,stroke-dasharray: 5 5
+    Client -->|HTTPS| ALB
+    WAF -.->|Web ACL association| ALB
+    App -->|Temporary credentials| STS["AWS STS / IAM role"]
+    App -->|Key operations| KMS["AWS KMS"]
 ```
 
 ## 6. Enforcing Defensive Programming
@@ -88,8 +73,10 @@ In addition to infrastructure security configurations, the application code itse
 2.  **Secure Defaults**: System configurations and variable initialization should start from the most secure state (access denied, features disabled, etc.) and broaden permissions only when explicitly permitted.
 3.  **Appropriate Error Handling**: Error messages must not include information that could allow guessing of stack traces or internal structures (such as database schema information). Return generic error messages to the user and log detailed logs only to a secure central logging infrastructure.
 
+Alongside validation, use parameterized SQL queries and context-appropriate HTML output encoding. Keep secrets out of logs.
+
 ## Conclusion
 
 A robust system architecture is not completed simply by introducing a single security tool. It is only realized by combining Defense in Depth, such as network control via VPC, perimeter defense via WAF, strict enforcement of least privilege via IAM, data encryption via KMS, and defensive programming.
 
-Deeply understanding the principles of Zero Trust and embedding "verification" at every touchpoint of the system is arguably the only way to protect systems and data from today's sophisticated cyber threats.
+[AWS WAF](https://docs.aws.amazon.com/waf/latest/developerguide/waf-chapter.html) · [IAM](https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html) · [KMS](https://docs.aws.amazon.com/kms/latest/developerguide/kms-cryptography.html)

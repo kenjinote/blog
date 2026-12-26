@@ -18,35 +18,21 @@ Na construção de sistemas modernos, a segurança não é algo a ser adicionado
 
 ## 1. Conceito Básico da Arquitetura Zero Trust
 
-No modelo de defesa de perímetro do passado, assumia-se que "a rede corporativa é segura". No entanto, com a migração para a nuvem e a popularização do trabalho remoto, essa premissa entrou em colapso.
-
-A arquitetura zero trust (ZTA) baseia-se no princípio de "nunca confiar, sempre verificar" (Never trust, always verify). É uma abordagem que requer autenticação e autorização rigorosas para todas as solicitações, não importando se vêm de dentro ou fora da rede.
+A confiança zero não concede confiança implícita apenas pela localização na rede. Autenticação e autorização consideram sujeito, dispositivo, recurso e contexto. A avaliação contínua depende da implementação.
 
 ## 2. Isolamento de Rede e Defesa em Profundidade
 
 ### Isolamento Lógico usando VPC (Virtual Private Cloud)
 
-A primeira camada de defesa da infraestrutura do sistema é o isolamento lógico da rede usando VPC. Em vez de colocar todos os recursos em uma rede plana, dividimos a rede em sub-redes com base em suas funções.
-
-*   **Sub-rede Pública**: Hospeda apenas os balanceadores de carga (como ALB) ou gateways NAT, que recebem acesso direto da internet.
-*   **Sub-rede Privada**: Hospeda os servidores de aplicação ou clusters de contêineres, bloqueando o acesso direto a partir da internet.
-*   **Sub-rede de Banco de Dados**: Hospeda os bancos de dados ou servidores de cache, permitindo o acesso apenas a partir da camada de aplicação.
-
-Ao hierarquizar desta forma, mesmo na improvável eventualidade da camada pública ser comprometida, é possível evitar danos diretos ao banco de dados.
+Separe sub-redes e rotas por função e limite o tráfego com grupos de segurança. Um ALB público recebe solicitações. Um NAT público permite saída de sub-redes privadas. Restrinja o acesso ao banco às aplicações necessárias.
 
 ### Defesa de Borda usando WAF (Web Application Firewall)
 
-Na borda da rede (edge), utilizamos o WAF para nos defender contra ataques na camada de aplicação. O WAF filtra ataques que exploram vulnerabilidades comuns, como as listadas no OWASP Top 10, como Injeção de SQL (SQL Injection), Cross-Site Scripting (XSS) e Injeção de Comando no SO.
-
-Além disso, é essencial proteger o sistema contra ataques DDoS e de força bruta através da configuração de limitação de taxa (Rate Limiting) no WAF.
+Associe o AWS WAF a um recurso compatível como ALB ou CloudFront. Ele avalia solicitações HTTP(S) pelas regras configuradas. Regras de taxa ajudam a limitar solicitações excessivas. Segurança da aplicação e proteção DDoS exigem outras medidas.
 
 ## 3. IAM e o Princípio do Menor Privilégio (PoLP)
 
-Para o controle de acesso entre cada componente que forma o sistema, um rigoroso gerenciamento de permissões através do IAM (Identity and Access Management) é necessário. O que é importante aqui é o **Princípio do Menor Privilégio (Principle of Least Privilege: PoLP)**.
-
-*   **Eliminação de Credenciais Estáticas**: Evite absolutamente incluir informações de autenticação de longo prazo, como chaves de acesso ou chaves secretas (hardcoded) no aplicativo.
-*   **Utilização de Credenciais Temporárias**: Adote a abordagem de atribuir funções (IAM roles) às instâncias ou contêineres que executam os aplicativos, e obtenha tokens temporários através do STS (Security Token Service) para invocar APIs.
-*   **Redução do Escopo de Permissões**: As políticas não devem ser amplas como "AmazonS3FullAccess", mas devem ser restritas às ações e recursos mínimos necessários, como "apenas `s3:GetObject` e `s3:PutObject` para um prefixo específico dentro de um bucket S3 específico".
+Use credenciais temporárias por funções IAM e evite chaves duradouras no código. Permita GetObject e PutObject apenas no prefixo S3 necessário. Revise as políticas de confiança e permissões da função.
 
 ## 4. Proteção de Dados: Data at Rest e Data in Transit
 
@@ -54,30 +40,29 @@ Para manter a confidencialidade e integridade dos dados, é necessário aplicar 
 
 ### Data at Rest (Criptografia de Dados em Repouso)
 
-Os dados armazenados em bancos de dados, armazenamento (como S3) e volumes de bloco (como EBS) são criptografados usando o KMS (Key Management Service). Especialmente em sistemas altamente sensíveis, a criptografia de envelope (Envelope Encryption) é recomendada. Esta é uma técnica que criptografa a "chave de dados" que criptografa os próprios dados, com uma "chave raiz (Customer Managed Key: CMK)" adicionalmente gerenciada pelo KMS. Isso permite rotacionar a chave de dados e fazer o controle de acesso de forma segura e eficiente.
+Configure a criptografia em repouso conforme o serviço e os requisitos. A criptografia por envelope protege os dados com uma chave de dados, protegida por uma chave KMS. Rotacionar a chave KMS e substituir chaves de dados são operações distintas.
 
 ### Data in Transit (Criptografia de Dados em Trânsito)
 
-Todos os dados trafegados na rede são criptografados usando o TLS 1.2 ou superior (recomendado TLS 1.3). Forçar a criptografia não apenas para as comunicações pela internet, mas também para as comunicações entre componentes dentro de uma VPC (por exemplo, a comunicação de um servidor de aplicação para um banco de dados) é um requisito do zero trust.
+Proteja o tráfego com TLS e valide certificados. Prefira TLS 1.3 quando disponível e use TLS 1.2 seguro se necessário. Criptografe também o tráfego interno da VPC conforme os requisitos.
 
 ## 5. Visualização da Arquitetura
 
-O diagrama abaixo é uma visão geral de uma arquitetura de sistema robusta combinando os componentes que foram explicados até aqui.
-
 ```mermaid
-graph TD
-    Client["ユーザー / デバイス"] -- "HTTPS Request" --> WAF["AWS WAF"]
-    WAF -- "トラフィック検査" --> ALB["Application Load Balancer"]
-    
-    subgraph VPC ["VPC (Virtual Private Cloud)"]
-        ALB -- "ルーティング" --> App["アプリケーション層 (プライベートサブネット)"]
-        App -- "IAM Role Assume" --> IAM["IAM (一時クレデンシャル)"]
-        App -- "データ復号・暗号化" --> KMS["KMS (Key Management Service)"]
-        App -- "クエリ実行 (TLS暗号化)" --> DB["データベース層 (隔離サブネット)"]
+flowchart TD
+    Client["Client"]
+    WAF["AWS WAF"]
+    subgraph VPC["VPC"]
+        ALB["Application Load Balancer"]
+        App["Application / private subnet"]
+        DB["Database / restricted subnet"]
+        ALB -->|Route| App
+        App -->|TLS| DB
     end
-    
-    style Client fill:#f9f,stroke:#333,stroke-width:2px
-    style VPC fill:#f4f4f9,stroke:#666,stroke-width:2px,stroke-dasharray: 5 5
+    Client -->|HTTPS| ALB
+    WAF -.->|Web ACL association| ALB
+    App -->|Temporary credentials| STS["AWS STS / IAM role"]
+    App -->|Key operations| KMS["AWS KMS"]
 ```
 
 ## 6. Implementação Rigorosa de Programação Defensiva
@@ -88,8 +73,10 @@ Além da configuração de segurança da infraestrutura, o próprio código do a
 2.  **Valores Padrão Seguros**: As configurações iniciais de variáveis ou do sistema devem começar no estado mais seguro (acesso negado, função desativada etc.) e ampliar os privilégios apenas se explicitamente permitido.
 3.  **Tratamento de Erros Apropriado**: As mensagens de erro não devem conter rastreamento de pilha (stack trace) ou informações que permitam deduzir a estrutura interna (como informações de esquema de banco de dados). Retorne uma mensagem de erro genérica para o usuário e registre logs detalhados apenas em um sistema de infraestrutura central de logs seguro.
 
+Além da validação, use consultas SQL parametrizadas e codificação HTML adequada ao contexto. Não registre segredos.
+
 ## Conclusão
 
 Uma arquitetura de sistema robusta não é alcançada apenas com a introdução de uma única ferramenta de segurança. Ela só é realizada através da combinação de defesa em profundidade (Defense in Depth), como o controle de rede via VPC, defesa de borda usando WAF, implementação rigorosa do menor privilégio com IAM, criptografia de dados com KMS e a programação defensiva.
 
-Compreender profundamente os princípios do zero trust e incorporar a "verificação" em todos os pontos de contato do sistema é possivelmente a única forma de proteger os sistemas e dados contra as ameaças cibernéticas sofisticadas de hoje.
+[AWS WAF](https://docs.aws.amazon.com/waf/latest/developerguide/waf-chapter.html) · [IAM](https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html) · [KMS](https://docs.aws.amazon.com/kms/latest/developerguide/kms-cryptography.html)
