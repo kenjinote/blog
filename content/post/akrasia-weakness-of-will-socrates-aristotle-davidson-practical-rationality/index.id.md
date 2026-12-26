@@ -3,7 +3,7 @@ title: "Mengapa Kita Memilih Apa yang Kita Tahu Lebih Buruk? Akrasia, Kelemahan 
 description: "Penyelidikan filosofis dan matematis tentang akrasia (kelemahan kehendak): dari intelektualisme Sokrates dalam Protagoras, jiwa tripartit Plato, dan silogisme praktis Aristoteles hingga penilaian bersyarat Donald Davidson, teori resolusi Richard Holton, diskonto hiperbolik V(D)=A/(1+kD) George Ainslie, dan pra-komitmen Ulysses menurut Jon Elster."
 slug: "akrasia-weakness-of-will-socrates-aristotle-davidson-practical-rationality"
 date: "2026-10-14T12:00:00+09:00"
-lastmod: "2026-12-26T15:54:41+09:00"
+lastmod: "2026-12-26T18:11:59+09:00"
 image: "eyecatch.jpg"
 categories:
   - "Filsafat"
@@ -19,9 +19,9 @@ draft: false
 
 ## 1. Pendahuluan: Ponsel Pintar Pukul 3 Pagi dan *Medea* Karya Euripides — Mendefinisikan Akrasia (ἀκρασία)
 
-Besok pagi pukul 08.00 Anda memiliki presentasi atau ujian yang sangat menentukan. Anda tahu lebih baik daripada siapa pun bahwa jika Anda tidak segera tidur sekarang, kinerja kognitif Anda besok akan rusak parah. Namun pada pukul 03.00 dini hari, ibu jari Anda masih terus menggulir layar ponsel pintar tanpa henti. Atau bayangkan seorang pasien yang dengan tulus menyetujui peringatan dokter bahwa kesehatan jantung adalah prioritas utamanya, tetapi secara sengaja meraih makanan penutup berkalori tinggi di tengah malam.
+Besok pagi pukul 08.00 Anda memiliki presentasi atau ujian yang sangat menentukan. Anda tahu lebih baik daripada siapa pun bahwa jika Anda tidak segera tidur sekarang, kinerja kognitif Anda besok akan rusak parah. Namun pada pukul 03.00 dini hari, ibu jari Anda masih terus menggulir layar ponsel pintar tanpa henti. Atau bayangkan seorang pasien yang dengan tulus menyetujui peringatan dokter bahwa kesehatan jantung adalah prioritas utamanya, tetapi secara sengaja meraih makanan penutup berkalori tinggi di tengah malam. Seseorang juga dapat menunda pekerjaan atau penelitian yang penting bagi kariernya, menghabiskan waktu untuk urusan kecil dan menonton video, lalu diliputi penyesalan dan kebencian terhadap diri sendiri.
 
-Para filsuf Yunani Kuno menamai fenomena universal ini <strong>akrasia (ἀκρασία)</strong> — berasal dari awalan privatif $\alpha$- ("tanpa") dan $\kappa\rho\acute{\alpha}\tau\omicron\varsigma$ (*kratos*, "kekuasaan, kendali, atau penguasaan") — yang secara harfiah berarti <strong>"kurangnya penguasaan diri"</strong> atau <strong>"inkontinensia"</strong> (bahasa Latin *incontinentia*, dan dalam filsafat modern diterjemahkan sebagai <strong>"kelemahan kehendak / weakness of will"</strong>). Dalam tragedi *Medea* karya Euripides (431 SM, baris 1078–1080) dan *Metamorphoses* karya Ovidius (7.20–21), keretakan batin ini memperoleh rumusan abadi:
+Para filsuf Yunani Kuno menamai fenomena universal ini <strong>akrasia (ἀκρασία)</strong> — berasal dari awalan privatif $\alpha$- ("tanpa") dan $\kappa\rho\acute{\alpha}\tau\omicron\varsigma$ (*kratos*, "kekuasaan, kendali, atau penguasaan") — yang secara harfiah berarti <strong>"kurangnya penguasaan diri"</strong> atau <strong>"inkontinensia"</strong> (bahasa Latin *incontinentia*, dan dalam filsafat modern diterjemahkan sebagai <strong>"kelemahan kehendak / weakness of will"</strong>). Dalam tragedi *Medea* karya Euripides (431 SM, baris 1078–1080), ketika hendak membalas dendam kepada Jason dengan membunuh anak-anaknya sendiri, Medea berkata bahwa ia memahami kejahatan mengerikan yang akan dilakukannya, tetapi amarahnya lebih kuat daripada pertimbangannya dan menjadi sumber malapetaka terbesar bagi manusia. Penyair Romawi Ovidius, melalui suara Medea dalam *Metamorphoses* (7.20–21), merumuskan keretakan batin yang sama:
 
 > <strong>"Video meliora proboque, deteriora sequor."</strong>
 > ("Aku melihat yang lebih baik dan menyetujuinya, namun aku mengikuti yang lebih buruk.")
@@ -40,10 +40,13 @@ Mengapa akrasia ketat menjadi skandal filosofis? Karena baik psikologi awam maup
 
 ### 2.1 Seni Pengukuran Sokrates dan Ilusi Perspektif Temporal
 
-Dalam dialog Plato *Protagoras* (352a–358d), Sokrates membantah pandangan orang banyak (οἱ πολλοί) bahwa pengetahuan (ἐπιστήμη) sering diseret-seret oleh nafsu dan kenikmatan "layaknya seorang budak (ἀνδράποδον)". Menurut <strong>Intelektualisme Sokrates</strong>, pengetahuan sejati bersifat memerintah secara mutlak, sehingga <strong>"tidak seorang pun berbuat salah atau jahat secara sukarela" (οὐδεὶς ἑκὼν ἁμαρτάνει)</strong>.
+Dalam dialog Plato *Protagoras* (352a–358d), Sokrates membantah pandangan orang banyak (οἱ πολλοί) bahwa pengetahuan (ἐπιστήμη) diseret-seret oleh nafsu dan kenikmatan "layaknya seorang budak (ἀνδράποδον)". Menurut <strong>Intelektualisme Sokrates</strong>, pengetahuan sejati tidak dapat dikalahkan, sehingga <strong>"tidak seorang pun berbuat salah secara sukarela" (οὐδεὶς ἑκὼν ἁμαρτάνει)</strong>.
 
-Lalu mengapa manusia terus-menerus mengorbankan <strong>kebaikan masa depan yang lebih besar (LL: Larger-Later)</strong> demi <strong>kenikmatan sesaat yang lebih kecil (SS: Smaller-Sooner)</strong>? Sokrates mendiagnosis adanya <strong>ilusi optik perspektif temporal</strong>: sebagaimana kedekatan spasial membuat benda tampak lebih besar daripada ukuran aslinya, kedekatan waktu membuat kenikmatan instan tampak raksasa dibandingkan rasa sakit atau imbalan di masa depan yang jauh. Pada detik tindakan $t$, penilaian evaluatif agen itu sendiri berbalik ($y \succ x$). Karena itu, penyelamat hidup kita bukanlah gertakan kemauan semata, melainkan ilmu eksakta: <strong>"seni pengukuran" (μετρητικὴ τέχνη)</strong>.
+Sokrates memulai dari satu ukuran nilai yang, menurutnya, sudah tersirat dalam cara orang berbicara: suatu tindakan disebut baik bila manfaat dan kenikmatan keseluruhannya melebihi rasa sakit dan kerugiannya; tindakan disebut buruk bila rasa sakit pada akhirnya lebih besar. Jika seseorang dikatakan tahu bahwa tindakan $y$ itu buruk tetapi "dikalahkan oleh kebaikan" di dalamnya, penggantian istilah "baik/buruk" dengan "kenikmatan/rasa sakit" menyingkap masalahnya: orang itu seolah menganggap kenikmatan kecil lebih kuat daripada kerugian besar yang sudah diketahuinya, sekaligus memilih yang lebih sedikit daripada yang lebih banyak menurut ukuran yang sama.
 
+Mengapa manusia mengorbankan <strong>kebaikan masa depan yang lebih besar (LL: Larger-Later)</strong> demi <strong>kenikmatan sesaat yang lebih kecil (SS: Smaller-Sooner)</strong>? Dalam *Protagoras* (356c–e), Sokrates membandingkannya dengan ilusi optik: benda yang dekat tampak lebih besar daripada benda jauh meskipun ukurannya sama. Demikian pula kenikmatan yang segera hadir membesar dalam pandangan subjektif, sementara rasa sakit atau imbalan yang jauh tampak mengecil. Karena itu, yang menyelamatkan hidup bukan kemampuan melihat secara dekat, melainkan <strong>"seni pengukuran" (μετρητικὴ τέχνη)</strong> untuk mengoreksi perspektif waktu.
+
+Menurut Sokrates, pada saat bertindak $t$, orang itu tidak mempertahankan penilaian jelas $x \succ y$ lalu sengaja melawannya. Ilusi temporal membuatnya keliru menilai $y$ lebih baik daripada $x$ ($y \succ x$). Jadi, apa yang disebut menyerah kepada kenikmatan sebenarnya merupakan ketidaktahuan; obatnya adalah mengukur nilai secara tepat, bukan sekadar mengandalkan kemauan.
 ### 2.2 Jiwa Tripartit Plato dan *Etika Nikomakea* Buku VII Karya Aristoteles
 
 Dalam *Republik* (Buku IV, 436a–441c), Plato melampaui monisme Sokrates melalui <strong>Prinsip Oposisi</strong> dan membagi jiwa menjadi tiga bagian: <strong>bagian rasional (λογιστικόν)</strong>, <strong>bagian bersemangat/emosi mulia (θυμοειδές)</strong>, dan <strong>bagian nafsu/apetitif (ἐπιθυμητικόν)</strong> — yang diilustrasikan lewat kisah <strong>Leontius</strong>, yang mengutuk matanya sendiri sambil membukanya paksa untuk menatap mayat-mayat tempat eksekusi.
@@ -148,13 +151,19 @@ Dalam artikelnya tahun 1980, “Where Does the Akratic Break Take Place?”, <st
 
 ### 4.1 Diskonto Eksponensial (Samuelson) vs. Hiperbolik (Ainslie)
 
-Sementara model <strong>diskonto eksponensial</strong> Paul Samuelson (1937), $U_{\text{exp}}(A, D) = A \cdot e^{-rD}$, menjamin <strong>konsistensi waktu</strong> yang ketat, <strong>George Ainslie</strong> (1975, *Picoeconomics*, 1992) membuktikan bahwa manusia dan hewan mendiskonto imbalan masa depan menurut <strong>fungsi diskonto hiperbolik</strong> yang berbanding terbalik dengan penundaan $D = T - t$:
+Model <strong>diskonto eksponensial</strong> Paul Samuelson (1937) menyatakan nilai saat ini dari imbalan objektif $A$ setelah penundaan $D=T-t$ sebagai $U_{\text{exp}}(A,D)=A \cdot e^{-rD}$, dengan tingkat diskonto konstan $r>0$. Model ini menjamin <strong>konsistensi waktu</strong>: rasio nilai dua imbalan tidak berubah saat waktu penilaian bergeser. Namun, <strong>George Ainslie</strong> (1975, *Picoeconomics*, 1992) menunjukkan bahwa manusia dan hewan mendiskonto imbalan masa depan menurut <strong>fungsi diskonto hiperbolik</strong> yang berbanding terbalik dengan penundaan $D=T-t$:
 
 Rasio nilai kini pilihan yang lebih besar dan lebih lambat (LL) terhadap pilihan yang lebih kecil dan lebih cepat (SS) dalam model eksponensial adalah:
 
-$$\frac{U_{\text{exp}}(\text{LL}, t)}{U_{\text{exp}}(\text{SS}, t)} = \frac{A_{\text{LL}}}{A_{\text{SS}}} \cdot e^{-r(t_{\text{LL}} - t_{\text{SS}})}$$
+$$U_{\text{exp}}(A,D)=A \cdot e^{-rD}=A \cdot e^{-r(T-t)}$$
+
+Untuk imbalan LL yang lebih besar dan lebih lambat serta imbalan SS yang lebih kecil dan lebih cepat, rasio nilai saat ini pada setiap $t\leq t_{\text{SS}}$ adalah:
+
+$$\frac{U_{\text{exp}}(\text{LL}, t)}{U_{\text{exp}}(\text{SS}, t)} = \frac{A_{\text{LL}} \cdot e^{-r(t_{\text{LL}} - t)}}{A_{\text{SS}} \cdot e^{-r(t_{\text{SS}} - t)}} = \frac{A_{\text{LL}}}{A_{\text{SS}}} \cdot e^{-r(t_{\text{LL}} - t_{\text{SS}})}$$
 
 Waktu saat penilaian dilakukan, $t$, saling meniadakan dalam rasio tersebut. Maka perbandingan hanya bergantung pada selisih waktu kedua imbalan, bukan pada waktu penilaian. Jika seseorang memilih LL pada awalnya, model eksponensial tidak memprediksi pembalikan preferensi itu.
+
+Model kuasi-hiperbolik David Laibson (1997) menuliskan utilitas saat ini sebagai $U_t=u_t+\beta\sum_{\tau=1}^{\infty}\delta^\tau u_{t+\tau}$, dengan $0<\beta<1$. Model ini memisahkan pengaruh khusus imbalan yang langsung diterima dan banyak digunakan untuk menganalisis bias masa kini.
 
 $$V(D) = \frac{A}{1 + k D} = \frac{A}{1 + k(T - t)}, \qquad \rho(D) = -\frac{V'(D)}{V(D)} = \frac{k}{1 + k D}$$
 
@@ -170,7 +179,9 @@ $$\frac{50}{1 + 0.5(10 - t^*)} = \frac{100}{1 + 0.5(15 - t^*)} \implies 8.5 - 0.
 | $t = 9$ | $1$ | $6$ | <strong>$33.33$</strong> | $25.00$ | <strong>SS Dominan (Pembalikan):</strong> Lonjakan hiperbolik & akrasia |
 | $t = 10$ | $0$ | $5$ | <strong>$50.00$</strong> | $28.57$ | <strong>Puncak SS:</strong> Pemuasan instan diikuti penyesalan |
 
-Neuroekonomi (McClure et al., *Science*, 2004) lewat fMRI mengonfirmasi bahwa hal ini mencerminkan kompetisi antara <strong>sistem dopamin mesolimbik $\beta$</strong> (striatum ventral, aktif saat $D \to 0$) dan <strong>sistem eksekutif frontoparietal $\delta$</strong> (dlPFC).
+Penelitian neuroekonomi Samuel McClure dan kolega (*Science*, 2004) menggunakan fMRI untuk mengaitkan pilihan imbalan segera dan tertunda dengan persaingan dua sistem. <strong>Sistem $\beta$</strong> mencakup sirkuit dopamin mesolimbik, termasuk striatum ventral dan korteks prefrontal medial (mPFC); sistem ini merespons secara selektif imbalan segera ketika $D\to0$, dan dapat dipetakan ke bagian berhasrat Plato serta representasi "panas" Walter Mischel.
+
+<strong>Sistem $\delta$</strong> mencakup korteks prefrontal dorsolateral (dlPFC) dan korteks parietal posterior (PPC), yang membandingkan nilai jangka panjang meskipun imbalan tertunda. Sistem ini dapat dipetakan ke bagian rasional Plato, seni pengukuran Sokrates, dan penilaian Davidson setelah mempertimbangkan semua alasan.
 
 ### 4.2 Pra-komitmen (*Ulysses dan Siren*) dan Penggabungan Pilihan (Bundling)
 

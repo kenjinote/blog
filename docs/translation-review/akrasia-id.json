@@ -4,48 +4,47 @@
     "post/akrasia-weakness-of-will-socrates-aristotle-davidson-practical-rationality/index.id.md": {
       "source": "post/akrasia-weakness-of-will-socrates-aristotle-davidson-practical-rationality/index.ja.md",
       "sourceHash": "3cc6aee21d672cd63ca83085f9a08799af9d2906378767d5a2f08be61b451e1c",
-      "translationHash": "1b8eab7b6129be918a13907b322e9cb6e4e94a8a557d28eb2307ad533a7e667b",
+      "translationHash": "d23dfd1036afff3c7b9880ddaac1da48fa7d419605f63daa2fa9866c2dbc51be",
       "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
+      "scopeIncomplete": false,
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Targeted re-review against the current Japanese source. Restored Holton’s three-case comparison, Rorty’s four practical-reasoning stages, Mele’s attention/Hot-Cool discussion, and the four-point conclusion. The complete article-wide comparison against this source revision remains pending. Supplemental 2026-12-26 comparison covered the complete Davidson argument: restored P1/P2/P3 definitions, the Hempel probability analogy, conflicting r1/r2 reasons, total-evidence and all-out judgments, and the Principle of Continence/mental partitioning. Other article sections still require a full comparison."
+          "note": "Compared the full Indonesian article against all current Japanese sections: everyday cases and strict three-part definition; Socrates’ shared value scale and perspective illusion; Plato’s tripartite soul and Leontius; Aristotle’s character types, knowledge states and practical syllogism; Davidson P1/P2/P3, probability analogy, conditional and unconditional judgments, Continence and mental partitioning; Watson, Holton, Rorty and Mele; exponential/hyperbolic discounting, Laibson beta-delta model and beta/delta neural systems; precommitment, bundling and conclusion. Restored omitted reasoning and examples in the introduction, Socrates section and economics section."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked Indonesian terms in restored passages for akrasia, weakness of will, Holton’s resolutions/reconsideration, practical reasoning, attention, Hot/Cool representations, and bundling. Supplemental 2026-12-26: checked localized terminology for the inconsistent triad, prima facie and all-out judgments, total available reasons, Principle of Continence, and non-rational mental causation."
+          "note": "Checked Indonesian terminology for akrasia/weakness of will, Socratic intellectualism, Plato’s soul parts, Aristotle’s character types and knowledge states, Davidson’s prima facie and all-things-considered judgments, Principle of Continence, valuation/motivation, resolution/reconsideration, present bias, precommitment and bundling."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Restored the exponential value-ratio equation, t=4 row (SS=12.50, LL=15.38), and general bundling equation. Recalculated the N=4, tau=10 bundle totals (LL≈52.68, SS≈50.73). Other mathematical passages remain to be checked against the current source. Supplemental 2026-12-26: restored and checked all four Davidson judgment expressions (r1, r2, total evidence E, and unconditional y ≻ x) against the Japanese source; existing discounting and bundling formulas were not changed."
+          "note": "Compared Davidson’s formal judgment expressions and probability example; exponential utility and LL/SS ratio; hyperbolic value and instantaneous discount rate; beta-delta equation; t*=7 derivation; discount table values at t=0,4,7,9,10; commitment penalty; and N=4 bundle totals (LL≈52.68, SS≈50.73). Equivalent equations are sometimes combined into fewer display blocks than the Japanese source."
         },
         "code": {
           "status": "checked",
-          "note": "No executable code occurs. Supplemental 2026-12-26 static comparison confirmed both Mermaid flowcharts have the same edge structure as the Japanese source; browser rendering remains unverified."
+          "note": "No executable code occurs. Both Mermaid diagrams were checked structurally; each has six directed edges and the edge sets match the Japanese source. Browser rendering and accessibility were not reviewed."
         },
         "links": {
           "status": "checked",
-          "note": "Restored and compared the 14 bibliography entries with the current Japanese source. Hyperlinked destinations elsewhere in the article remain to be checked."
+          "note": "Neither article body contains Markdown links or raw URLs. All 14 bibliography entries match by author, title, date, venue and page range; Indonesian typography uses curly quotation marks in several titles."
         }
       },
-      "summary": "Targeted AI re-review of current-source material missing from the Indonesian edition: restored the Holton comparison, Rorty/Mele discussion, exponential value-ratio explanation, t=4 row, general bundling equation, conclusion, and source-aligned 14-item bibliography. Supplemental AI re-review on 2026-12-26 expanded the Davidson section to preserve the current Japanese source’s P1/P2/P3 definitions, probability analogy, conflicting reasons, conditional versus unconditional judgments, and Continence principle. This remains a partial article-wide review.",
+      "summary": "Full-section AI comparison of the Indonesian edition against the current Japanese source, sections 1–8. Restored the omitted Socratic value-scale argument and temporal-perspective explanation, added the procrastination and Medea examples, and restored Laibson’s beta-delta model and the two-system neuroscience explanation. Checked terminology, equations, calculations, tables, diagrams, conclusion and bibliography. AI review only; native-language certification and production review remain pending.",
       "limitations": [
         "Review performed by Codex (AI); no human or native-language editor has certified idiom or specialized philosophical terminology.",
-        "This pass compared the complete Davidson section. All other article sections still require comparison against the exact current Japanese source.",
-        "The two Mermaid diagrams were checked structurally but not rendered in a browser; accessible and visual review remains pending.",
-        "Hyperlinked destinations and public deployed-page verification remain pending."
+        "The two Mermaid diagrams were compared structurally but not visually reviewed in a browser; accessibility review remains pending.",
+        "No public deployed-page or production browser verification was performed."
       ]
     }
   },
   "renderVerification": {
     "date": "2026-12-26",
     "tool": "Hugo v0.139.0 extended",
-    "scope": "Isolated content slice rendered the Japanese source and 12 existing translations (13 article routes; no Thai translation file exists for this article).",
-    "result": "Exit 0; all 13 article routes rendered.",
-    "checks": "The revised localized Davidson section appears in its language route. Four formal judgment expressions and both Mermaid flowcharts were compared against the Japanese source.",
-    "limitations": "This is an isolated article build, not a full-site integration build. Hugo emitted missing Portuguese theme-string warnings. No browser visual, accessibility, or deployed-page review was performed."
+    "scope": "Isolated content slice rendered the Japanese source and 12 existing translations (13 article routes; this article has no Thai translation file).",
+    "result": "Exit 0; isolated production-mode Hugo build completed.",
+    "checks": "Updated Indonesian text rendered in its language route. Article equations, tables and Mermaid blocks were present; diagrams, table values and bibliography were compared against the Japanese source.",
+    "limitations": "Isolated article build, not a full-site integration build. Hugo emitted missing-page/layout and Portuguese theme-string warnings from the slice setup. No browser visual, accessibility or deployed-page review was performed."
   }
 }

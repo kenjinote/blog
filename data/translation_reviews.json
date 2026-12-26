@@ -25206,11 +25206,11 @@
       "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "sourceHash": "3cc6aee21d672cd63ca83085f9a08799af9d2906378767d5a2f08be61b451e1c",
-      "translationHash": "1b8eab7b6129be918a13907b322e9cb6e4e94a8a557d28eb2307ad533a7e667b",
+      "translationHash": "d23dfd1036afff3c7b9880ddaac1da48fa7d419605f63daa2fa9866c2dbc51be",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/akrasia-id.json",
-      "evidenceHash": "1cb766fced40811edf809c58f871a8947577c9040aa182665250eb6a7afa908a",
-      "scopeIncomplete": true
+      "evidenceHash": "39c94faa060ccb97a9286784d8e6a5dde77b7845430b8ac404b7851dd34aa9ea",
+      "scopeIncomplete": false
     },
     "post/alfred-adler-individual-psychology-teleology/index.ar.md": {
       "source": "post/alfred-adler-individual-psychology-teleology/index.md",
