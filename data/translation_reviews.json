@@ -25094,8 +25094,7 @@
       "translationHash": "a044eac46992bd4deb6f7e09ec370a9e4cbbb6f85a79a8570a6a457f31425a61",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/akrasia-en.json",
-      "evidenceHash": "97c2fce3a6f45b89416c9574926450bb791d52b3af66f6a637dd09a0dbe89ab3",
-      "scopeIncomplete": true
+      "evidenceHash": "97c2fce3a6f45b89416c9574926450bb791d52b3af66f6a637dd09a0dbe89ab3"
     },
     "post/akrasia-weakness-of-will-socrates-aristotle-davidson-practical-rationality/index.zh-cn.md": {
       "source": "post/akrasia-weakness-of-will-socrates-aristotle-davidson-practical-rationality/index.ja.md",
@@ -25105,8 +25104,7 @@
       "translationHash": "d056dd7b254b2b6a73e41e60f5aa1455260349ef799f4c3925c7aa9f43dc4c62",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/akrasia-zh-cn.json",
-      "evidenceHash": "ec773e6a95f8453475e37fa5adca02d62290dd350a5734205a17e78a22b93cfa",
-      "scopeIncomplete": true
+      "evidenceHash": "ec773e6a95f8453475e37fa5adca02d62290dd350a5734205a17e78a22b93cfa"
     },
     "post/akrasia-weakness-of-will-socrates-aristotle-davidson-practical-rationality/index.es.md": {
       "source": "post/akrasia-weakness-of-will-socrates-aristotle-davidson-practical-rationality/index.ja.md",
@@ -25116,8 +25114,7 @@
       "translationHash": "f0e8d206f39487ff8e3559df91f8d5aec8ab279355e8ca77d3aa5a8be360d5c3",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/akrasia-es.json",
-      "evidenceHash": "ba5db22d22b47f57e5646089297d1a1441a9f1dfa70f3440ad24f2cbeba75283",
-      "scopeIncomplete": true
+      "evidenceHash": "ba5db22d22b47f57e5646089297d1a1441a9f1dfa70f3440ad24f2cbeba75283"
     },
     "post/akrasia-weakness-of-will-socrates-aristotle-davidson-practical-rationality/index.ko.md": {
       "source": "post/akrasia-weakness-of-will-socrates-aristotle-davidson-practical-rationality/index.ja.md",
@@ -25149,8 +25146,7 @@
       "translationHash": "d478b3ff567084c41e618a567de946aa6cebf09a1edbf37cecf6894186bfb1de",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/akrasia-zh-tw.json",
-      "evidenceHash": "864efc6e131360e2dfaafead4c61ba0443ad7275fb275f842342dfcbed1b64f9",
-      "scopeIncomplete": true
+      "evidenceHash": "864efc6e131360e2dfaafead4c61ba0443ad7275fb275f842342dfcbed1b64f9"
     },
     "post/akrasia-weakness-of-will-socrates-aristotle-davidson-practical-rationality/index.hi.md": {
       "source": "post/akrasia-weakness-of-will-socrates-aristotle-davidson-practical-rationality/index.ja.md",
@@ -25171,8 +25167,7 @@
       "translationHash": "488d7daf7b919a00d328ae760ed1de10f380053718636ba5d28ed09cb99782d6",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/akrasia-fr.json",
-      "evidenceHash": "fcb1aae1ecffc59b4a33d041a609647292aaa3a2d1d957c6ce8f5375abe2a452",
-      "scopeIncomplete": true
+      "evidenceHash": "fcb1aae1ecffc59b4a33d041a609647292aaa3a2d1d957c6ce8f5375abe2a452"
     },
     "post/akrasia-weakness-of-will-socrates-aristotle-davidson-practical-rationality/index.de.md": {
       "source": "post/akrasia-weakness-of-will-socrates-aristotle-davidson-practical-rationality/index.ja.md",
@@ -25182,8 +25177,7 @@
       "translationHash": "fbeae1b6167d19f3f7cb5df0c2fbd49cf7de1d4b2c40e74a3ca41dadc047d833",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/akrasia-de.json",
-      "evidenceHash": "44b89b40e70425d5149ae2bb986adcfb6497c3c24c1aae407191824160379020",
-      "scopeIncomplete": true
+      "evidenceHash": "44b89b40e70425d5149ae2bb986adcfb6497c3c24c1aae407191824160379020"
     },
     "post/akrasia-weakness-of-will-socrates-aristotle-davidson-practical-rationality/index.ar.md": {
       "source": "post/akrasia-weakness-of-will-socrates-aristotle-davidson-practical-rationality/index.ja.md",
