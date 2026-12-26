@@ -70,14 +70,14 @@ graph LR
 
 ### 2. ハッシュベース暗号（Hash-based Cryptography）
 
-ハッシュベース暗号は、デジタル署名に特化したPQCアルゴリズムです。安全性の根拠は、SHA-2やSHA-3といった安全な「暗号学的ハッシュ関数」が持つ衝突耐性や一方向性にのみ依存しています。
+ハッシュベース方式は主にデジタル署名に使われ、暗号学的ハッシュ関数の安全性に基づきます。ただし安全性は無条件の証明ではなく、使用するハッシュ関数、具体的な構成、パラメータ、実装に関する仮定に依存します。
 
 **仕組みの概要：** 
 「ランポート署名（Lamport Signature）」と呼ばれる、1回しか使えない使い捨ての署名方式（ワンタイム署名）を出発点とします。これを「マークルツリー（Merkle [Tree](https://kenji.blog/p/tree-graph-data-structures-search-dfs-bfs-dijkstra/)）」と呼ばれる[木構造](https://kenji.blog/p/tree-graph-data-structures-search-dfs-bfs-dijkstra/)のデータ形式で束ねることで、1つの鍵ペアで複数回の署名を可能にしています。
 
 **長所：** 
-- セキュリティの根拠が極めて堅牢であり、「ハッシュ関数が安全である限り安全」という強い証明がある。
-- 数学的構造への依存が少ないため、予期せぬ解読法が見つかるリスクが低い。
+- 安全性はハッシュ関数の性質に帰着できる構成がありますが、具体的な安全性境界と実装条件の下で評価する必要があります。
+- 格子などとは異なる安全性仮定を提供しますが、ハッシュ関数や署名構成にリスクがないという意味ではありません。
 
 **短所：** 
 - 鍵共有（KEM）には使用できず、デジタル署名のみ。
@@ -91,11 +91,11 @@ NISTは、ステートレスなハッシュベース署名として「SLH-DSA (�
 多変数二次方程式系を解く一般のMQ問題は、定式化によってNP困難とされます。ただし、これは最悪ケースの計算量に関する性質であり、特定の暗号方式の安全性を直接保証しません。実際の安全性は、公開鍵や問題インスタンスの生成方法、パラメータ、既知の攻撃を踏まえて個別に評価します。Rainbowのように古典攻撃で破られた提案もあります。
 
 **仕組みの概要：** 
-送信者は、[公開鍵](https://kenji.blog/p/modern-cryptography-public-key-hash-signature/)として渡された多数の変数を持つ複雑な方程式に、平文（またはハッシュ値）を代入して暗号文（署名）を作成します。正当な受信者は、秘密鍵として「方程式の構造を簡単に解ける形に変換する隠された情報（トラップドア）」を持っており、これを用いて復号（または署名検証）を行います。
+多変数方式の多くは署名方式です。一般的な構成では、秘密鍵に含まれるトラップドアを使って二次方程式系を解き、署名を生成します。公開鍵側の方程式は署名検証に使います。方式によって設計は異なるため、公開鍵暗号による平文暗号化と署名生成を同じ操作として扱えません。
 
 **長所：** 
-- 署名サイズが非常に小さい。
-- 署名の検証速度が極めて高速。リソースが限られたIoTデバイスなどに適している。
+- 一部の方式では署名サイズを小さくできますが、すべての構成に当てはまる特徴ではありません。
+- 検証速度も方式や実装によって異なり、IoTへの適性は鍵サイズ、署名サイズ、計算量を含めて判断します。
 
 **短所：** 
 - 公開鍵のサイズが非常に大きい（数十キロバイト〜数百キロバイトになることもある）。
@@ -128,31 +128,31 @@ NISTは、ステートレスなハッシュベース署名として「SLH-DSA (�
 1. **FIPS 203: ML-KEM（旧名: CRYSTALS-Kyber）** 
    - **用途:** 鍵カプセル化メカニズム（KEM）／共有秘密の確立
    - **ベース技術:** [格子暗号](/p/lattice-based-cryptography-math-intuition/)（Module-LWE）
-   - **特徴:** FIPS 203は共有秘密を確立するKEMです。通信プロトコルはその秘密から共通鍵を導出してデータを暗号化します。TLSやセキュアメッセージングなどへのPQC導入に使える標準方式です。
+   - **特徴:** FIPS 203は共有秘密を確立するKEMです。通信プロトコルはその秘密から共通鍵を導出してデータを暗号化します。TLSやセキュアメッセージングなどへのPQC導入に使える標準方式です。 [NIST FIPS 203](https://csrc.nist.gov/pubs/fips/203/final)
 
 2. **FIPS 204: ML-DSA（旧名: CRYSTALS-Dilithium）** 
    - **用途:** デジタル署名
-   - **ベース技術:** [格子暗号](/p/lattice-based-cryptography-math-intuition/)（Module-LWE）
-   - **特徴:** デジタル署名の主要な標準。効率的な処理が可能であり、ソフトウェアの署名やドキュメントの[認証](https://kenji.blog/p/oauth2-oidc-authentication-authorization-difference/)など、あらゆる[電子署名](https://kenji.blog/p/modern-cryptography-public-key-hash-signature/)用途の新しい標準となります。
+   - **ベース技術:** モジュール格子ベースのデジタル署名方式。 [NIST FIPS 204](https://csrc.nist.gov/pubs/fips/204/final)
+   - **特徴:** FIPS 204はML-DSAを署名の生成・検証方式として規定します。ソフトウェア署名や文書認証への採用は、プロトコル・製品の対応と用途ごとの要件に基づいて判断します。[NIST FIPS 204](https://csrc.nist.gov/pubs/fips/204/final)
 
 3. **FIPS 205: SLH-DSA（旧名: SPHINCS+）** 
    - **用途:** デジタル署名
    - **ベース技術:** ハッシュベース暗号（ステートレス）
-   - **特徴:** 万が一、将来的に[格子暗号](/p/lattice-based-cryptography-math-intuition/)に[脆弱性](https://kenji.blog/p/web-application-vulnerability-owasp-top-10/)が発見された場合のバックアップとして機能するため、極めて重要な役割を担います。署名サイズは大きくなりますが、長期的な信頼性が求められる用途に適しています。
+   - **特徴:** FIPS 205はハッシュベースのステートレス署名SLH-DSAを規定し、ML-DSAとは異なる構成上の選択肢を提供します。署名サイズや性能の特性を踏まえ、用途に合う場合に使います。「格子方式の脆弱性に対する万能なバックアップ」とは限りません。[NIST FIPS 205](https://csrc.nist.gov/pubs/fips/205/final)
 
 ### さらなる多様性の追求
 
-2025年3月、NISTは格子ベースのML-KEMを補完するKEMとしてHQCを標準化対象に選定しましたが、HQCのFIPSはまだ策定中です。FALCONもFIPS 206として策定中です。さらに2026年10月、NISTはIR 8547で移行ロードマップを公表し、量子計算機に脆弱な方式を2035年までにNIST標準から段階的に廃止し、高リスクのシステムはより早く移行する方針を示しました。[NISTの標準化状況](https://csrc.nist.gov/projects/post-quantum-cryptography)と[IR 8547の概要](https://csrc.nist.gov/News/2026/transition-to-pqc-standards-nist-ir-8547)を参照してください。
+2025年3月、NISTはML-KEMを補完する追加KEMとしてHQCを標準化対象に選定しました。HQCのFIPSは策定中です。FALCONを基にするFN-DSAもFIPS 206として策定中です。2026年10月のNIST IR 8547は、量子計算機に脆弱な方式を2035年までにNIST標準から段階的に廃止し、高リスクシステムはより早く移行する方針を示しています。[NISTのPQC状況](https://csrc.nist.gov/projects/post-quantum-cryptography)と[IR 8547の概要](https://csrc.nist.gov/News/2026/transition-to-pqc-standards-nist-ir-8547)を参照してください。
 
 ---
 
 ## PQCへの移行シナリオと課題：「クリプト・アジリティ」の重要性
 
-NISTから正式な標準規格がリリースされたことで、世界中の政府機関、金融機関、テクノロジー企業は、既存の[RSA](https://kenji.blog/p/modern-cryptography-public-key-hash-signature/)/[ECC](/p/elliptic-curve-cryptography-math-cpp/)からPQCへの移行（マイグレーション）を本格化させます。NSA（米国国家安全保障局）などのガイドラインでも、早期の移行完了が推奨されています。
+NIST標準の公開を受け、各組織は用途やリスクに応じてPQC移行を計画しています。米国国家安全保障システム（NSS）については、NSAがCNSA 2.0への段階的移行を定め、2026年12月には暗号依存関係の棚卸しと近代化計画の加速を求めました。これはNSS向けの方針であり、他の組織は適用される規制・標準と自組織のリスクに沿って進めます。[NSAのCNSA 2.0計画](https://www.nsa.gov/Resources/CNSA-Suite/)と[移行に関する勧告](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/)を参照してください。
 
 ### ハイブリッドアプローチの採用
 
-PQCアルゴリズムは新しいため、古典的な暗号と比べると「時間の試練」を経ていません。実装に潜むバグや新しい攻撃手法が発見されるリスクを考慮し、過渡期においては **「ハイブリッド方式」** が推奨されています。これは、実績のある既存の暗号（例：ECDHE）と新しいPQC（例：ML-KEM）を組み合わせて鍵交換を行う方法です。現在、主要なブラウザやクラウドサービスではこの方式の試験導入が急速に進んでいます。
+ハイブリッド方式は、同じ機能に古典方式とPQC方式を併用する構成です。たとえばプロトコルが対応する場合、ECDHEとML-KEMを組み合わせた鍵確立が考えられます。適切な合成方式なら一方の方式が破られても安全性を保つ設計が可能ですが、交渉・実装・相互運用が複雑になり、実装ミスのリスクも増えます。NSAはNSSにハイブリッド認証製品を一律要求しておらず、採用は規格・相互運用要件に応じて判断するとしています。[NSAのCNSA 2.0 FAQ](https://www.nsa.gov/Portals/75/documents/CNSA%20Suite%20documents%2009-2026/CSI_CNSA_2.0_FAQ_.pdf)
 
 ### クリプト・アジリティ（暗号の俊敏性）の実現
 

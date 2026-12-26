@@ -69,14 +69,14 @@ Sebagian besar algoritma yang saat ini distandarisasi oleh NIST (seperti ML-KEM 
 
 ### 2. Kriptografi Berbasis Hash (Hash-based Cryptography)
 
-Kriptografi berbasis hash adalah algoritma PQC yang dikhususkan untuk tanda tangan digital. Keamanannya murni bergantung pada ketahanan terhadap benturan dan fungsi satu arah dari "fungsi hash kriptografis" yang aman, seperti SHA-2 atau SHA-3.
+Skema berbasis hash terutama digunakan untuk tanda tangan digital dan mengandalkan sifat keamanan fungsi hash kriptografis. Ini bukan bukti keamanan tanpa syarat; keamanannya bergantung pada fungsi hash, konstruksi, parameter, dan implementasi yang dipilih.
 
 **Ringkasan Mekanisme:** 
 Ini dimulai dengan skema tanda tangan sekali pakai (one-time signature) yang disebut "Tanda Tangan Lamport (Lamport Signature)", yang hanya dapat digunakan sekali. Dengan menggabungkannya ke dalam format data [struktur pohon](/id/p/tree-graph-data-structures-search-dfs-bfs-dijkstra/) yang disebut "Merkle [Tree](https://kenji.blog/id/p/tree-graph-data-structures-search-dfs-bfs-dijkstra/)", ia memungkinkan beberapa tanda tangan dengan satu pasang kunci.
 
 **Kelebihan:** 
-- Dasar keamanannya sangat kokoh, dengan bukti kuat bahwa "selama fungsi hash aman, ini aman".
-- Karena kurangnya ketergantungan pada struktur matematika, risiko ditemukannya metode pemecahan yang tidak terduga sangat rendah.
+- Pada beberapa konstruksi, argumen keamanan dapat diturunkan ke sifat fungsi hash yang mendasarinya, tetapi tetap bergantung pada batas keamanan dan asumsi implementasi yang konkret.
+- Skema ini menawarkan asumsi keamanan yang berbeda dari skema kisi, tetapi tidak menghilangkan risiko pada fungsi hash atau konstruksi tanda tangan.
 
 **Kekurangan:** 
 - Tidak dapat digunakan untuk pembagian kunci (KEM), hanya tanda tangan digital.
@@ -90,11 +90,11 @@ NIST menstandarisasi "SLH-DSA (sebelumnya SPHINCS+)" sebagai tanda tangan berbas
 Masalah MQ umum, yaitu menyelesaikan sistem persamaan kuadrat multivariabel, bersifat NP-sulit dalam formulasi tertentu. Namun, ini adalah hasil kompleksitas kasus terburuk dan tidak dengan sendirinya membuktikan keamanan sistem kriptografi tertentu. Keamanan praktis bergantung pada cara sampel dan kunci publik dibuat, parameter, serta serangan yang diketahui. Proposal terdahulu seperti Rainbow telah dipatahkan oleh serangan klasik.
 
 **Ringkasan Mekanisme:** 
-Pengirim membuat ciphertext (tanda tangan) dengan mensubstitusikan plaintext (atau nilai hash) ke dalam persamaan kompleks dengan banyak variabel yang diberikan sebagai kunci publik. Penerima yang sah memiliki "informasi tersembunyi (trapdoor) yang mengubah struktur persamaan menjadi bentuk yang mudah diselesaikan" sebagai kunci rahasia, yang digunakannya untuk mendekripsi (atau memverifikasi tanda tangan).
+Banyak skema multivariabel merupakan skema tanda tangan. Dalam konstruksi umum, trapdoor rahasia memungkinkan penyelesaian sistem kuadrat untuk membuat tanda tangan; persamaan pada kunci publik digunakan untuk memverifikasinya. Konstruksinya berbeda-beda, sehingga pembuatan tanda tangan tidak boleh digambarkan sebagai enkripsi teks biasa dengan kunci publik.
 
 **Kelebihan:** 
-- Ukuran tanda tangan sangat kecil.
-- Kecepatan verifikasi tanda tangan sangat cepat. Sangat cocok untuk perangkat IoT dengan sumber daya terbatas.
+- Beberapa konstruksi dapat menghasilkan tanda tangan berukuran kecil, tetapi tidak semua skema memiliki sifat ini.
+- Kecepatan verifikasi juga bergantung pada skema dan implementasi; kecocokan untuk IoT perlu mempertimbangkan ukuran kunci dan tanda tangan serta biaya komputasi.
 
 **Kekurangan:** 
 - Ukuran kunci publik sangat besar (bisa mencapai puluhan hingga ratusan kilobyte).
@@ -127,30 +127,29 @@ Pada tahun 2024, NIST akhirnya mengumumkan tiga algoritma berikut sebagai Standa
 1. **FIPS 203: ML-KEM (sebelumnya: CRYSTALS-Kyber)** 
    - **Tujuan:** Mekanisme enkapsulasi kunci (KEM) / Pembentukan rahasia bersama
    - **Teknologi Dasar:** Kriptografi Kisi (Module-LWE)
-   - **Karakteristik:** FIPS 203 menstandarkan KEM untuk membentuk rahasia bersama. Protokol komunikasi menurunkan kunci simetris dari rahasia tersebut untuk mengenkripsi data. Standar ini dapat digunakan untuk menerapkan PQC pada protokol seperti TLS dan pesan aman.
+   - **Karakteristik:** FIPS 203 menstandarkan KEM untuk membentuk rahasia bersama. Protokol komunikasi menurunkan kunci simetris dari rahasia tersebut untuk mengenkripsi data. Standar ini dapat digunakan untuk menerapkan PQC pada protokol seperti TLS dan pesan aman. [NIST FIPS 203](https://csrc.nist.gov/pubs/fips/203/final)
 
 2. **FIPS 204: ML-DSA (sebelumnya: CRYSTALS-Dilithium)** 
    - **Tujuan:** Tanda Tangan Digital
-   - **Teknologi Dasar:** Kriptografi Kisi (Module-LWE)
-   - **Karakteristik:** Standar utama untuk tanda tangan digital. Menawarkan pemrosesan yang efisien, dan akan menjadi standar baru untuk semua kasus penggunaan tanda tangan elektronik, seperti penandatanganan perangkat lunak dan otentikasi dokumen.
+   - **Teknologi Dasar:** Tanda tangan digital berbasis kisi modul. [NIST FIPS 204](https://csrc.nist.gov/pubs/fips/204/final)
+   - **Karakteristik:** FIPS 204 menetapkan ML-DSA untuk membuat dan memverifikasi tanda tangan digital. Penggunaannya untuk penandatanganan perangkat lunak atau dokumen bergantung pada dukungan protokol dan produk serta kebutuhan tiap penggunaan. [NIST FIPS 204](https://csrc.nist.gov/pubs/fips/204/final)
 
 3. **FIPS 205: SLH-DSA (sebelumnya: SPHINCS+)** 
    - **Tujuan:** Tanda Tangan Digital
    - **Teknologi Dasar:** Kriptografi Berbasis Hash (Stateless)
-   - **Karakteristik:** Memainkan peran penting karena berfungsi sebagai cadangan (backup) jika kelemahan ditemukan dalam kriptografi kisi di masa depan. Meskipun ukuran tanda tangan lebih besar, ini cocok untuk penggunaan yang memerlukan keandalan jangka panjang.
+   - **Karakteristik:** FIPS 205 menetapkan tanda tangan stateless berbasis hash SLH-DSA dengan konstruksi berbeda dari ML-DSA. Ukuran tanda tangan dan kinerjanya perlu dipertimbangkan sesuai kebutuhan aplikasi; algoritma ini bukan cadangan universal yang dijamin untuk setiap kelemahan skema kisi. [NIST FIPS 205](https://csrc.nist.gov/pubs/fips/205/final)
 
 ### Mengejar Keragaman Lebih Lanjut
 
-Pada Maret 2025, NIST memilih HQC sebagai KEM tambahan untuk melengkapi ML-KEM berbasis kisi; standar FIPS untuk HQC masih dikembangkan. FALCON juga sedang dikembangkan sebagai FIPS 206. Pada Oktober 2026, NIST menerbitkan IR 8547, peta jalan transisi yang secara bertahap menghapus algoritma rentan terhadap komputasi kuantum dari standar NIST pada 2035, dengan migrasi lebih awal untuk sistem berisiko tinggi. Lihat [status PQC NIST](https://csrc.nist.gov/projects/post-quantum-cryptography) dan [ringkasan IR 8547](https://csrc.nist.gov/News/2026/transition-to-pqc-standards-nist-ir-8547).
----
+Pada Maret 2025, NIST memilih HQC sebagai KEM tambahan untuk melengkapi ML-KEM; standar FIPS-nya masih dikembangkan. FN-DSA yang berbasis FALCON juga sedang dikembangkan sebagai FIPS 206. NIST IR 8547 yang diterbitkan pada Oktober 2026 menetapkan penghapusan bertahap algoritma rentan kuantum dari standar NIST pada 2035, dengan migrasi lebih awal untuk sistem berisiko tinggi. Lihat [status PQC NIST](https://csrc.nist.gov/projects/post-quantum-cryptography) dan [ringkasan IR 8547](https://csrc.nist.gov/News/2026/transition-to-pqc-standards-nist-ir-8547).
 
 ## Skenario dan Tantangan Migrasi PQC: Pentingnya "Agility Kripto"
 
-Dengan dirilisnya standar resmi oleh NIST, lembaga pemerintah, lembaga keuangan, dan perusahaan teknologi di seluruh dunia akan mempercepat migrasi mereka dari [RSA](https://kenji.blog/id/p/modern-cryptography-public-key-hash-signature/)/[ECC](/id/p/elliptic-curve-cryptography-math-cpp/) yang ada ke PQC. Pedoman dari Badan Keamanan Nasional AS (NSA) dan lainnya juga merekomendasikan penyelesaian migrasi sejak dini.
+Setelah standar NIST diterbitkan, organisasi merencanakan migrasi PQC sesuai penggunaan dan risikonya. Untuk Sistem Keamanan Nasional AS (NSS), NSA menetapkan transisi bertahap ke CNSA 2.0 dan pada Desember 2026 meminta percepatan inventaris dependensi kriptografi serta rencana modernisasi. Panduan itu khusus untuk NSS; organisasi lain perlu mengikuti aturan dan standar yang berlaku serta menilai risikonya sendiri. Lihat [rencana NSA CNSA 2.0](https://www.nsa.gov/Resources/CNSA-Suite/) dan [anjuran migrasinya](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/).
 
 ### Mengadopsi Pendekatan Hibrida
 
-Karena algoritma PQC masih baru, mereka belum melalui "ujian waktu" seperti kriptografi klasik. Mengingat risiko bug tersembunyi dalam implementasi atau metode serangan baru yang ditemukan, **"Pendekatan Hibrida"** direkomendasikan selama masa transisi. Ini adalah metode pertukaran kunci yang menggabungkan kriptografi yang sudah ada dan terbukti (misalnya: ECDHE) dengan PQC baru (misalnya: ML-KEM). Saat ini, uji coba pendekatan ini berkembang pesat di peramban utama dan layanan cloud.
+Pendekatan hibrida menggabungkan algoritma klasik dan PQC untuk fungsi yang sama. Jika protokol mendukungnya, misalnya ECDHE dan ML-KEM dapat dipadukan untuk pembentukan kunci. Kombiner yang dirancang dengan benar dapat mempertahankan keamanan jika salah satu algoritma dipatahkan, tetapi menambah kompleksitas negosiasi, implementasi, dan interoperabilitas serta dapat meningkatkan risiko kesalahan. NSA tidak mewajibkan produk bersertifikat hibrida secara universal bagi NSS; penerapannya bergantung pada standar dan kebutuhan interoperabilitas. Lihat [FAQ NSA CNSA 2.0](https://www.nsa.gov/Portals/75/documents/CNSA%20Suite%20documents%2009-2026/CSI_CNSA_2.0_FAQ_.pdf).
 
 ### Mencapai Agility Kripto (Kelincahan Kriptografi)
 

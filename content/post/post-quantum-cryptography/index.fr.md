@@ -71,14 +71,14 @@ La plupart des algorithmes actuellement normalisés par le NIST (tels que ML-KEM
 
 ### 2. Cryptographie fondée sur le hachage (Hash-based Cryptography)
 
-La cryptographie fondée sur le hachage est un algorithme PQC spécialisé dans les signatures numériques. Sa sécurité repose uniquement sur la résistance aux collisions et l'unidirectionnalité de "fonctions de hachage cryptographiques" sûres comme SHA-2 ou SHA-3.
+Les schémas fondés sur les fonctions de hachage servent principalement aux signatures numériques et reposent sur les propriétés de sécurité de ces fonctions. Cela ne constitue pas une preuve de sécurité inconditionnelle : la sécurité dépend de la fonction, de la construction, des paramètres et de l’implémentation retenus.
 
 **Aperçu du mécanisme :** 
 Le point de départ est un schéma de signature à usage unique appelé "signature de Lamport (Lamport Signature)". En les regroupant dans une structure de données arborescente appelée "arbre de Merkle (Merkle [Tree](https://kenji.blog/fr/p/tree-graph-data-structures-search-dfs-bfs-dijkstra/))", il devient possible d'effectuer plusieurs signatures avec une seule paire de clés.
 
 **Avantages :** 
-- Le fondement de la sécurité est extrêmement solide, avec une forte preuve que "c'est sûr tant que la fonction de hachage est sûre".
-- Moins dépendant d'une structure mathématique, réduisant le risque de découvrir des méthodes de décryptage inattendues.
+- Pour certaines constructions, les arguments de sécurité se ramènent aux propriétés de la fonction de hachage sous-jacente, mais ils dépendent toujours de bornes précises et d’hypothèses d’implémentation.
+- Elles reposent sur des hypothèses différentes de celles des réseaux, sans supprimer les risques liés aux fonctions de hachage ou aux constructions de signature.
 
 **Inconvénients :** 
 - Ne peut pas être utilisé pour l'échange de clés (KEM), uniquement pour les signatures numériques.
@@ -92,11 +92,11 @@ Le NIST a normalisé "SLH-DSA (anciennement SPHINCS+)" en tant que signature bas
 Le problème MQ général — résoudre des systèmes d’équations quadratiques multivariées — est NP-difficile selon certaines formulations. Il s’agit toutefois d’un résultat de complexité dans le pire cas, qui ne démontre pas à lui seul la sécurité d’un cryptosystème particulier. La sécurité pratique dépend de la génération des instances et des clés publiques, des paramètres et des attaques connues. Des propositions antérieures comme Rainbow ont été cassées par des attaques classiques.
 
 **Aperçu du mécanisme :** 
-L'expéditeur crée un texte chiffré (ou une signature) en substituant le texte clair (ou la valeur de hachage) dans une équation complexe à plusieurs variables fournie en tant que clé publique. Le destinataire légitime possède une "information cachée (trappe)" sous forme de clé secrète permettant de transformer facilement la structure de l'équation sous une forme soluble, et l'utilise pour déchiffrer (ou vérifier la signature).
+De nombreux schémas multivariés sont des schémas de signature. Dans une construction typique, un piège secret permet de résoudre un système quadratique afin de produire une signature ; les équations de la clé publique servent à la vérifier. Les constructions diffèrent : la génération d’une signature ne doit pas être présentée comme le chiffrement d’un texte en clair par une clé publique.
 
 **Avantages :** 
-- La taille de la signature est très petite.
-- La vitesse de vérification de la signature est extrêmement rapide. Convient aux appareils IoT aux ressources limitées.
+- Certaines constructions peuvent produire de petites signatures, mais ce n’est pas le cas de tous les schémas.
+- La vitesse de vérification dépend aussi du schéma et de l’implémentation ; l’adéquation à l’IoT doit tenir compte des tailles de clés et de signatures ainsi que du coût de calcul.
 
 **Inconvénients :** 
 - La taille de la clé publique est très grande (peut atteindre des dizaines à des centaines de kilo-octets).
@@ -129,30 +129,29 @@ En 2024, le NIST a finalement annoncé les trois algorithmes suivants en tant qu
 1. **FIPS 203: ML-KEM (anciennement : CRYSTALS-Kyber)** 
    - **Utilisation :** Mécanisme d'encapsulation de clé (KEM) / Établissement d'un secret partagé
    - **Technologie de base :** Cryptographie fondée sur les réseaux (Module-LWE)
-   - **Caractéristiques :** FIPS 203 normalise un KEM qui établit un secret partagé. Le protocole de communication dérive de ce secret des clés symétriques pour chiffrer les données. Cette norme peut servir à intégrer la PQC dans des protocoles comme TLS et la messagerie sécurisée.
+   - **Caractéristiques :** FIPS 203 normalise un KEM qui établit un secret partagé. Le protocole de communication dérive de ce secret des clés symétriques pour chiffrer les données. Cette norme peut servir à intégrer la PQC dans des protocoles comme TLS et la messagerie sécurisée. [NIST FIPS 203](https://csrc.nist.gov/pubs/fips/203/final)
 
 2. **FIPS 204: ML-DSA (anciennement : CRYSTALS-Dilithium)** 
    - **Utilisation :** Signature numérique
-   - **Technologie de base :** Cryptographie fondée sur les réseaux (Module-LWE)
-   - **Caractéristiques :** Norme principale pour les signatures numériques. Permettant un traitement efficace, elle deviendra la nouvelle norme pour toutes les applications de signature électronique, telles que la signature de logiciels et l'authentification de documents.
+   - **Technologie de base :** Signature numérique fondée sur des réseaux modulaires. [NIST FIPS 204](https://csrc.nist.gov/pubs/fips/204/final)
+   - **Caractéristiques :** FIPS 204 spécifie ML-DSA pour générer et vérifier des signatures numériques. Son emploi pour signer des logiciels ou des documents dépend de la prise en charge par les protocoles et produits ainsi que des exigences de chaque usage. [NIST FIPS 204](https://csrc.nist.gov/pubs/fips/204/final)
 
 3. **FIPS 205: SLH-DSA (anciennement : SPHINCS+)** 
    - **Utilisation :** Signature numérique
    - **Technologie de base :** Cryptographie fondée sur le hachage (sans état)
-   - **Caractéristiques :** Joue un rôle crucial car il sert de sauvegarde au cas où des vulnérabilités seraient découvertes dans la cryptographie sur les réseaux à l'avenir. Bien que la taille de la signature soit plus grande, elle convient aux applications nécessitant une fiabilité à long terme.
+   - **Caractéristiques :** FIPS 205 spécifie la signature sans état SLH-DSA fondée sur le hachage, dont la construction diffère de ML-DSA. La taille des signatures et les performances doivent être évaluées selon l’application ; ce n’est pas une solution de secours universelle garantie contre toute faiblesse des réseaux. [NIST FIPS 205](https://csrc.nist.gov/pubs/fips/205/final)
 
 ### La recherche d'une plus grande diversité
 
-En mars 2025, le NIST a sélectionné HQC comme KEM supplémentaire pour compléter ML-KEM, fondé sur les réseaux ; la norme FIPS pour HQC est encore en préparation. FALCON est également en cours de développement sous la désignation FIPS 206. En octobre 2026, le NIST a publié IR 8547, une feuille de route prévoyant le retrait progressif des algorithmes vulnérables à l’informatique quantique de ses normes d’ici 2035, avec une migration plus précoce pour les systèmes à haut risque. Voir l’[état de la PQC au NIST](https://csrc.nist.gov/projects/post-quantum-cryptography) et le [résumé d’IR 8547](https://csrc.nist.gov/News/2026/transition-to-pqc-standards-nist-ir-8547).
----
+En mars 2025, le NIST a sélectionné HQC comme KEM supplémentaire pour compléter ML-KEM ; sa norme FIPS est encore en préparation. FN-DSA, fondé sur FALCON, est également en cours d’élaboration sous la désignation FIPS 206. Publié en octobre 2026, NIST IR 8547 prévoit le retrait progressif des algorithmes vulnérables au quantique des normes du NIST d’ici 2035, avec une migration plus rapide pour les systèmes à haut risque. Voir l’[état de la PQC au NIST](https://csrc.nist.gov/projects/post-quantum-cryptography) et le [résumé d’IR 8547](https://csrc.nist.gov/News/2026/transition-to-pqc-standards-nist-ir-8547).
 
 ## Scénarios de transition vers la PQC et défis : L'importance de la "Crypto-Agilité"
 
-Avec la publication de normes officielles par le NIST, les agences gouvernementales, les institutions financières et les entreprises technologiques du monde entier accélèrent leur migration (transition) des systèmes existants [RSA](https://kenji.blog/fr/p/modern-cryptography-public-key-hash-signature/)/[ECC](/fr/p/elliptic-curve-cryptography-math-cpp/) vers la PQC. Les directives d'organismes tels que la NSA (Agence nationale de sécurité américaine) recommandent également d'achever cette migration rapidement.
+Après la publication des normes du NIST, les organisations planifient la migration PQC selon leurs usages et leurs risques. Pour les systèmes de sécurité nationale américains (NSS), la NSA a défini une transition par étapes vers CNSA 2.0 et a demandé en décembre 2026 d’accélérer l’inventaire des dépendances cryptographiques et les plans de modernisation. Ces consignes concernent les NSS ; les autres organisations suivent les règles et normes applicables et évaluent leurs propres risques. Voir le [plan NSA CNSA 2.0](https://www.nsa.gov/Resources/CNSA-Suite/) et son [avis de migration](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/).
 
 ### Adoption d'une approche hybride
 
-Étant donné que les algorithmes PQC sont nouveaux, ils n'ont pas subi l'épreuve du temps contrairement aux cryptographies classiques. En tenant compte du risque de bugs cachés dans l'implémentation ou de la découverte de nouvelles méthodes d'attaque, une **"approche hybride"** est recommandée pendant la période de transition. Il s'agit d'une méthode d'échange de clés combinant une cryptographie existante éprouvée (ex. : ECDHE) et une nouvelle PQC (ex. : ML-KEM). Actuellement, les principaux navigateurs et services cloud adoptent rapidement cette méthode à titre expérimental.
+Une approche hybride combine des algorithmes classiques et PQC pour une même fonction. Si le protocole le permet, ECDHE et ML-KEM peuvent par exemple être associés pour établir une clé. Un combinateur correctement conçu peut préserver la sécurité si l’un des algorithmes est cassé, mais il accroît la complexité de négociation, d’implémentation et d’interopérabilité ainsi que le risque d’erreur. La NSA n’impose pas universellement de produits certifiés hybrides aux NSS ; le choix dépend des normes et des besoins d’interopérabilité. Voir la [FAQ NSA sur CNSA 2.0](https://www.nsa.gov/Portals/75/documents/CNSA%20Suite%20documents%2009-2026/CSI_CNSA_2.0_FAQ_.pdf).
 
 ### Réalisation de la crypto-agilité (Crypto-Agility)
 

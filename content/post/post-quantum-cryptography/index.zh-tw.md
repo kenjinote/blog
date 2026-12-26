@@ -71,14 +71,14 @@ graph LR
 
 ### 2. 雜湊密碼學（Hash-based Cryptography）
 
-雜湊密碼學是專門用於數位簽章的 PQC 演算法。其安全性的基礎，僅依賴於 SHA-2 或 SHA-3 等安全的「密碼學雜湊函數」所具備的抗碰撞性與單向性。
+雜湊式方案主要用於數位簽章，並依賴密碼雜湊函式的安全性質。但這不是無條件的安全證明；安全性取決於選用的雜湊函式、具體構造、參數與實作。
 
 **機制概要：** 
 以被稱為「藍波簽章（Lamport Signature）」的只能使用一次的一次性簽章方式為起點。透過將其與被稱為「默克爾樹（Merkle [Tree](https://kenji.blog/zh-tw/p/tree-graph-data-structures-search-dfs-bfs-dijkstra/)）」的樹狀資料結構綁定，實現了使用單一金鑰對進行多次簽章。
 
 **優點：** 
-- 安全性的基礎極其堅固，有著「只要雜湊函數安全就安全」的強力證明。
-- 對數學結構的依賴較少，被發現預期外破解方法的風險較低。
+- 某些構造的安全論證可歸結為底層雜湊函式的性質，但仍須依具體安全界限與實作假設評估。
+- 它們提供不同於格基方案的安全假設，但無法消除雜湊函式或簽章構造本身的風險。
 
 **缺點：** 
 - 無法用於金鑰封裝（KEM），僅限於數位簽章。
@@ -92,11 +92,11 @@ NIST 已經將作為無狀態雜湊簽章的「SLH-DSA (舊名 SPHINCS+)」予�
 一般 MQ 問題，也就是求解多變數二次方程組，在某些形式化定義下屬於 NP 困難問題。但這是關於最壞情況複雜度的結果，本身不能證明特定密碼系統安全。實際安全性取決於問題實例與公開金鑰的產生方式、參數及已知攻擊。Rainbow 等早期方案已遭古典攻擊破解。
 
 **機制概要：** 
-發送方將明文（或雜湊值）代入作為公鑰傳遞的包含多個變數的複雜方程式中，製作出密文（簽章）。合法的接收方擁有「能將方程式結構轉換為容易解開形式的隱藏資訊（陷門）」作為私鑰，並使用它來進行解密（或簽章驗證）。
+許多多變數方案是數位簽章方案。典型構造利用秘密陷門求解二次方程組以產生簽章，並透過公開金鑰中的方程驗證簽章。不同方案的構造各異，因此不應把產生簽章描述成使用公開金鑰加密明文。
 
 **優點：** 
-- 簽章大小非常小。
-- 簽章的驗證速度極快。適合用於資源受限的[物聯網](/zh-tw/p/technology-iot/)（IoT）設備等。
+- 某些構造可提供較小的簽章，但並非所有方案皆如此。
+- 驗證速度也會因方案與實作而異；是否適用於物聯網，須同時考量金鑰與簽章大小及計算成本。
 
 **缺點：** 
 - 公鑰的大小非常大（有時可達數十到數百 KB）。
@@ -129,30 +129,29 @@ NIST 已經將作為無狀態雜湊簽章的「SLH-DSA (舊名 SPHINCS+)」予�
 1. **FIPS 203: ML-KEM（舊名: CRYSTALS-Kyber）** 
    - **用途:** 金鑰封裝機制（KEM）／建立共享秘密
    - **基礎技術:** 晶格密碼學（Module-LWE）
-   - **特徵:** FIPS 203 將用於建立共享秘密的 KEM 標準化。通訊協定再由該秘密衍生對稱金鑰，用來加密資料。這是將 PQC 導入 TLS 與安全訊息等協定的一種標準化方式。
+   - **特徵:** FIPS 203 將用於建立共享秘密的 KEM 標準化。通訊協定再由該秘密衍生對稱金鑰，用來加密資料。這是將 PQC 導入 TLS 與安全訊息等協定的一種標準化方式。 [NIST FIPS 203](https://csrc.nist.gov/pubs/fips/203/final)
 
 2. **FIPS 204: ML-DSA（舊名: CRYSTALS-Dilithium）** 
    - **用途:** 數位簽章
-   - **基礎技術:** 晶格密碼學（Module-LWE）
-   - **特徵:** 數位簽章的主要標準。可進行高效率的處理，將成為軟體簽章或文件驗證等所有電子簽章用途的新標準。
+   - **基礎技術:** 以模格為基礎的數位簽章。 [NIST FIPS 204](https://csrc.nist.gov/pubs/fips/204/final)
+   - **特徵:** FIPS 204 規定用於產生與驗證數位簽章的 ML-DSA。是否用於軟體或文件簽章，取決於協定與產品支援情況及各應用需求。[NIST FIPS 204](https://csrc.nist.gov/pubs/fips/204/final)
 
 3. **FIPS 205: SLH-DSA（舊名: SPHINCS+）** 
    - **用途:** 數位簽章
    - **基礎技術:** 雜湊密碼學（無狀態）
-   - **特徵:** 萬一未來晶格密碼學被發現存在漏洞時，將作為備用方案發揮作用，因此擔負著極其重要的角色。簽章大小雖然較大，但適合需要長期可靠性的用途。
+   - **特徵:** FIPS 205 規定無狀態雜湊簽章 SLH-DSA，其構造與 ML-DSA 不同。應依應用需求權衡簽章大小與效能；它並非因應格基方案任何弱點的保證通用備援方案。[NIST FIPS 205](https://csrc.nist.gov/pubs/fips/205/final)
 
 ### 追求更多的多樣性
 
-2025 年 3 月，NIST 選定 HQC 作為補足格基 ML-KEM 的額外 KEM；HQC 的 FIPS 標準仍在制定中。FALCON 也正以 FIPS 206 的形式開發。2026 年 10 月，NIST 發布 IR 8547 遷移路線圖，計畫在 2035 年前逐步將易受量子計算攻擊的演算法從 NIST 標準中移除，高風險系統應更早遷移。參見[NIST 的 PQC 狀態](https://csrc.nist.gov/projects/post-quantum-cryptography)與[IR 8547 摘要](https://csrc.nist.gov/News/2026/transition-to-pqc-standards-nist-ir-8547)。
----
+2025 年 3 月，NIST 選定 HQC 作為補足 ML-KEM 的額外 KEM；HQC 的 FIPS 標準仍在制定中。以 FALCON 為基礎的 FN-DSA 也正以 FIPS 206 的形式開發。NIST 於 2026 年 10 月發布的 IR 8547 提出在 2035 年前逐步將易受量子計算攻擊的演算法從 NIST 標準中移除，高風險系統則應更早遷移。參見[NIST 的 PQC 狀態](https://csrc.nist.gov/projects/post-quantum-cryptography)與[IR 8547 摘要](https://csrc.nist.gov/News/2026/transition-to-pqc-standards-nist-ir-8547)。
 
 ## 邁向 PQC 的轉移劇本與課題：「密碼敏捷性」的重要性
 
-隨著 NIST 發布正式的標準規格，全球的政府機構、金融機構、科技企業將開始正式推動從現有的 [RSA](https://kenji.blog/zh-tw/p/modern-cryptography-public-key-hash-signature/)/[ECC](/zh-tw/p/elliptic-curve-cryptography-math-cpp/) 轉移（遷移）至 PQC。美國國家安全局（NSA）等機構的指南中，也建議應儘早完成轉移。
+NIST 標準發布後，各組織正依自身用途與風險規劃 PQC 遷移。對美國國家安全系統（NSS），NSA 制定了分階段遷移至 CNSA 2.0 的計畫，並於 2026 年 12 月要求加快密碼相依項目清單與現代化方案的制定。該指引適用於 NSS；其他組織應依適用規則、標準和自身風險評估推進。參見[NSA CNSA 2.0 計畫](https://www.nsa.gov/Resources/CNSA-Suite/)與[遷移建議](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/)。
 
 ### 採用混合式方法
 
-由於 PQC 演算法較為新穎，與古典密碼學相比尚未經歷過「時間的考驗」。考慮到實作中潛藏的錯誤或可能發現新攻擊手法的風險，在過渡時期建議採用 **「混合式方法」** 。這是一種結合具有實績的現有密碼學（例：ECDHE）與新的 PQC（例：ML-KEM）來進行金鑰交換的方法。目前，主流瀏覽器與雲端服務正快速推進這種方法的測試導入。
+混合方式是在同一功能中結合古典演算法與 PQC 演算法。若協定支援，例如可將 ECDHE 與 ML-KEM 結合用於金鑰建立。設計妥當的組合機制可在其中一種演算法遭破解時維持安全性，但會增加協商、實作與互通複雜度，也可能提高實作錯誤風險。NSA 並未普遍要求 NSS 使用經混合認證的產品；是否採用取決於標準與互通需求。參見[NSA CNSA 2.0 常見問題](https://www.nsa.gov/Portals/75/documents/CNSA%20Suite%20documents%2009-2026/CSI_CNSA_2.0_FAQ_.pdf)。
 
 ### 實現密碼敏捷性（Crypto-Agility）
 

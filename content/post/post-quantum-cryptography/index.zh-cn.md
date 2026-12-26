@@ -71,14 +71,14 @@ graph LR
 
 ### 2. 基于哈希的密码（Hash-based Cryptography）
 
-基于哈希的密码是专注于数字签名的PQC算法。其安全性的基础仅仅依赖于安全的“密码学哈希函数”（如SHA-2或SHA-3）所具备的抗碰撞性和单向性。
+基于哈希的方案主要用于数字签名，其安全性依赖密码哈希函数的安全属性。但这并非无条件安全证明；安全性取决于所选哈希函数、具体构造、参数和实现。
 
 **机制概要：** 
 以只能使用一次的所谓“兰波特签名（Lamport Signature）”（一次性签名）为出发点，通过使用被称为“默克尔树（Merkle [Tree](https://kenji.blog/zh-cn/p/tree-graph-data-structures-search-dfs-bfs-dijkstra/)）”的树状数据结构将其捆绑，从而使得一个密钥对能够进行多次签名。
 
 **优点：** 
-- 安全基础极其坚固，有着“只要哈希函数安全则密码安全”的强力证明。
-- 对数学结构的依赖少，发现未预料到的破解方法的风险低。
+- 某些构造的安全论证可以归结为底层哈希函数的属性，但仍须结合具体安全界限和实现假设评估。
+- 它们提供了不同于格基方案的安全假设，但并不能消除哈希函数或签名构造本身的风险。
 
 **缺点：** 
 - 无法用于密钥封装机制（KEM），只能用于数字签名。
@@ -92,11 +92,11 @@ NIST已将“SLH-DSA（旧称 SPHINCS+）”作为无状态哈希签名进行了
 一般MQ问题，即求解多变量二次方程组，在某些形式化定义下属于NP困难问题。但这是关于最坏情况复杂度的结果，本身不能证明某个具体密码系统安全。实际安全性取决于问题实例和公钥的生成方式、参数以及已知攻击。Rainbow等早期方案已被经典攻击破解。
 
 **机制概要：** 
-发送方将明文（或哈希值）代入作为公钥传递过来的具有众多变量的复杂方程中，从而生成密文（签名）。合法的接收方拥有将“方程结构转换为易于求解的形式的隐藏信息（陷门）”作为私钥，利用它来进行解密（或签名验证）。
+许多多变量方案是数字签名方案。典型构造利用秘密陷门求解二次方程组以生成签名，并通过公钥中的方程验证签名。不同方案的构造各异，因此不应把生成签名描述成使用公钥加密明文。
 
 **优点：** 
-- 签名尺寸非常小。
-- 签名验证速度极快。适合于资源受限的[物联网](/zh-cn/p/technology-iot/)设备等。
+- 某些构造可以提供较小的签名，但并非所有方案都如此。
+- 验证速度也因方案和实现而异；是否适用于物联网，需要同时考虑密钥和签名大小以及计算成本。
 
 **缺点：** 
 - 公钥尺寸非常大（有时可达数十至数百千字节）。
@@ -129,30 +129,29 @@ NIST已将“SLH-DSA（旧称 SPHINCS+）”作为无状态哈希签名进行了
 1. **FIPS 203: ML-KEM（旧称: CRYSTALS-Kyber）** 
    - **用途:** 密钥封装机制（KEM）／建立共享秘密
    - **基础技术:** 基于格的密码（Module-LWE）
-   - **特点:** FIPS 203将用于建立共享秘密的KEM标准化。通信协议再从该秘密派生对称密钥，用于加密数据。它是将PQC引入TLS和安全消息等协议的一种标准化方式。
+   - **特点:** FIPS 203将用于建立共享秘密的KEM标准化。通信协议再从该秘密派生对称密钥，用于加密数据。它是将PQC引入TLS和安全消息等协议的一种标准化方式。 [NIST FIPS 203](https://csrc.nist.gov/pubs/fips/203/final)
 
 2. **FIPS 204: ML-DSA（旧称: CRYSTALS-Dilithium）** 
    - **用途:** 数字签名
-   - **基础技术:** 基于格的密码（Module-LWE）
-   - **特点:** 数字签名的主要标准。能够高效处理，将成为软件签名和文档认证等各种电子签名用途的新标准。
+   - **基础技术:** 基于模格的数字签名。 [NIST FIPS 204](https://csrc.nist.gov/pubs/fips/204/final)
+   - **特点:** FIPS 204规定了用于生成和验证数字签名的ML-DSA。是否用于软件或文档签名，取决于协议与产品支持情况以及具体应用要求。[NIST FIPS 204](https://csrc.nist.gov/pubs/fips/204/final)
 
 3. **FIPS 205: SLH-DSA（旧称: SPHINCS+）** 
    - **用途:** 数字签名
    - **基础技术:** 基于哈希的密码（无状态）
-   - **特点:** 万一未来基于格的密码被发现存在漏洞，它将作为备用选项发挥极其重要的作用。虽然签名尺寸较大，但适用于需要长期可靠性的用途。
+   - **特点:** FIPS 205规定了无状态哈希签名SLH-DSA，其构造与ML-DSA不同。应结合应用需求权衡其签名大小和性能；它并非针对格基方案任何弱点都适用的有保证通用后备方案。[NIST FIPS 205](https://csrc.nist.gov/pubs/fips/205/final)
 
 ### 追求进一步的多样性
 
-2025年3月，NIST选择HQC作为补充格基ML-KEM的额外KEM；HQC的FIPS标准仍在制定中。FALCON也正在作为FIPS 206制定。2026年10月，NIST发布了IR 8547迁移路线图，计划到2035年逐步将易受量子计算攻击的算法从NIST标准中移除，高风险系统应更早迁移。参见[NIST的PQC状态](https://csrc.nist.gov/projects/post-quantum-cryptography)和[IR 8547摘要](https://csrc.nist.gov/News/2026/transition-to-pqc-standards-nist-ir-8547)。
----
+2025年3月，NIST选择HQC作为补充ML-KEM的额外KEM；HQC的FIPS标准仍在制定中。基于FALCON的FN-DSA也正在作为FIPS 206制定。NIST于2026年10月发布的IR 8547提出，到2035年逐步将易受量子计算攻击的算法从NIST标准中移除，高风险系统应更早迁移。参见[NIST的PQC状态](https://csrc.nist.gov/projects/post-quantum-cryptography)和[IR 8547摘要](https://csrc.nist.gov/News/2026/transition-to-pqc-standards-nist-ir-8547)。
 
 ## 向PQC迁移的场景与挑战：“密码敏捷性”的重要性
 
-随着NIST正式标准规范的发布，全球各地的政府机构、金融机构和科技公司将全面加速从现有的[RSA](https://kenji.blog/zh-cn/p/modern-cryptography-public-key-hash-signature/)/[ECC](/zh-cn/p/elliptic-curve-cryptography-math-cpp/)向PQC的迁移（Migration）。美国国家安全局（NSA）等机构的指南也建议尽早完成迁移。
+NIST标准发布后，各组织正根据自身用途和风险规划PQC迁移。对于美国国家安全系统（NSS），NSA制定了分阶段迁移至CNSA 2.0的计划，并于2026年12月要求加快密码依赖项清单和现代化方案的制定。该指导针对NSS；其他组织应根据适用规则、标准和自身风险评估推进。参见[NSA CNSA 2.0计划](https://www.nsa.gov/Resources/CNSA-Suite/)和[迁移建议](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/)。
 
 ### 采用混合方法
 
-因为PQC算法较新，与经典密码相比尚未经过“时间的考验”。考虑到实现中潜藏的缺陷或发现新攻击方法的风险，在过渡期建议采用 **“混合方式”** 。这是一种将现有且经过验证的密码（例如：ECDHE）与新型PQC（例如：ML-KEM）结合起来进行密钥交换的方法。目前，主流浏览器和云服务中这种方式的试验性导入正在快速推进。
+混合方式是在同一功能中结合经典算法和PQC算法。若协议支持，例如可将ECDHE与ML-KEM结合用于密钥建立。设计得当的组合机制可以在其中一种算法被攻破时维持安全性，但会增加协商、实现和互操作复杂度，也可能带来更多实现错误风险。NSA并未普遍要求NSS使用经混合认证的产品；是否采用取决于标准和互操作需求。参见[NSA CNSA 2.0常见问题](https://www.nsa.gov/Portals/75/documents/CNSA%20Suite%20documents%2009-2026/CSI_CNSA_2.0_FAQ_.pdf)。
 
 ### 实现密码敏捷性（Crypto-Agility）
 

@@ -71,14 +71,14 @@ Muitos dos algoritmos atualmente sendo padronizados pelo NIST (como ML-KEM e ML-
 
 ### 2. Criptografia baseada em hash (Hash-based Cryptography)
 
-A criptografia baseada em hash é um algoritmo PQC especializado em assinaturas digitais. A base de sua segurança depende exclusivamente da resistência à colisão e da unidirecionalidade de "funções de hash criptográficas" seguras, como SHA-2 e SHA-3.
+Esquemas baseados em hash são usados principalmente para assinaturas digitais e dependem das propriedades de segurança de funções hash criptográficas. Isso não é uma prova de segurança incondicional: a segurança depende da função hash, da construção, dos parâmetros e da implementação escolhidos.
 
 **Visão geral do mecanismo:** 
 Ela tem como ponto de partida um esquema de assinatura descartável de uso único (assinatura de uso único) chamado "Assinatura Lamport (Lamport Signature)". Ao agrupar isso em um formato de dados em estrutura de árvore chamado "Árvore de Merkle (Merkle [Tree](https://kenji.blog/pt/p/tree-graph-data-structures-search-dfs-bfs-dijkstra/))", possibilita múltiplas assinaturas com um único par de chaves.
 
 **Vantagens:** 
-- A base de segurança é extremamente robusta, com a forte prova de que "é segura desde que a função de hash seja segura".
-- Como a dependência de estruturas matemáticas é baixa, o risco de serem descobertos métodos inesperados de decodificação é menor.
+- Em algumas construções, os argumentos de segurança podem ser reduzidos às propriedades da função hash subjacente, mas ainda dependem de limites concretos e de hipóteses de implementação.
+- Oferecem hipóteses de segurança diferentes das dos reticulados, mas não eliminam os riscos nas funções hash nem nas construções de assinatura.
 
 **Desvantagens:** 
 - Não pode ser usada para compartilhamento de chaves (KEM), servindo apenas para assinaturas digitais.
@@ -92,11 +92,11 @@ O NIST padronizou o "SLH-DSA (anteriormente SPHINCS+)" como uma assinatura basea
 O problema MQ geral — resolver sistemas de equações quadráticas multivariáveis — é NP-difícil em certas formulações. Esse resultado, porém, diz respeito à complexidade no pior caso e não comprova por si só a segurança de um criptossistema específico. A segurança prática depende da geração das instâncias e das chaves públicas, dos parâmetros e dos ataques conhecidos. Propostas anteriores, como Rainbow, foram quebradas por ataques clássicos.
 
 **Visão geral do mecanismo:** 
-O remetente cria um texto cifrado (assinatura) substituindo o texto simples (ou valor de hash) em uma equação complexa com muitas variáveis fornecida como chave pública. O destinatário legítimo possui como chave privada uma "informação oculta (alçapão) que converte a estrutura da equação em uma forma fácil de resolver", usando-a para realizar a decodificação (ou verificação de assinatura).
+Muitos esquemas multivariáveis são esquemas de assinatura. Em uma construção típica, uma armadilha secreta permite resolver um sistema quadrático para criar uma assinatura; as equações da chave pública servem para verificá-la. As construções variam, portanto a geração de assinaturas não deve ser descrita como criptografia de texto simples com chave pública.
 
 **Vantagens:** 
-- O tamanho da assinatura é muito pequeno.
-- A velocidade de verificação da assinatura é extremamente alta. É adequado para dispositivos de IoT com recursos limitados.
+- Algumas construções podem gerar assinaturas pequenas, mas isso não vale para todos os esquemas.
+- A velocidade de verificação também varia conforme o esquema e a implementação; a adequação à IoT depende dos tamanhos das chaves e assinaturas e do custo computacional.
 
 **Desvantagens:** 
 - O tamanho da chave pública é muito grande (pode chegar a dezenas ou centenas de kilobytes).
@@ -129,30 +129,29 @@ Em 2024, o NIST finalmente anunciou os seguintes três algoritmos como Padrões 
 1. **FIPS 203: ML-KEM (Nome anterior: CRYSTALS-Kyber)** 
    - **Uso:** Mecanismo de encapsulamento de chaves (KEM) / Estabelecimento de um segredo compartilhado
    - **Tecnologia base:** Criptografia baseada em reticulados (Module-LWE)
-   - **Características:** O FIPS 203 padroniza um KEM para estabelecer um segredo compartilhado. O protocolo de comunicação deriva desse segredo chaves simétricas para cifrar os dados. É uma opção padronizada para introduzir PQC em protocolos como TLS e mensagens seguras.
+   - **Características:** O FIPS 203 padroniza um KEM para estabelecer um segredo compartilhado. O protocolo de comunicação deriva desse segredo chaves simétricas para cifrar os dados. É uma opção padronizada para introduzir PQC em protocolos como TLS e mensagens seguras. [NIST FIPS 203](https://csrc.nist.gov/pubs/fips/203/final)
 
 2. **FIPS 204: ML-DSA (Nome anterior: CRYSTALS-Dilithium)** 
    - **Uso:** Assinatura digital
-   - **Tecnologia base:** Criptografia baseada em reticulados (Module-LWE)
-   - **Características:** O principal padrão para assinaturas digitais. Permite processamento eficiente, tornando-se o novo padrão para todas as aplicações de assinatura eletrônica, como assinaturas de software e autenticação de documentos.
+   - **Tecnologia base:** Assinatura digital baseada em reticulados modulares. [NIST FIPS 204](https://csrc.nist.gov/pubs/fips/204/final)
+   - **Características:** O FIPS 204 especifica o ML-DSA para gerar e verificar assinaturas digitais. O uso na assinatura de software ou documentos depende do suporte de protocolos e produtos e dos requisitos de cada aplicação. [NIST FIPS 204](https://csrc.nist.gov/pubs/fips/204/final)
 
 3. **FIPS 205: SLH-DSA (Nome anterior: SPHINCS+)** 
    - **Uso:** Assinatura digital
    - **Tecnologia base:** Criptografia baseada em hash (stateless)
-   - **Características:** Desempenha um papel vital como um backup caso vulnerabilidades sejam descobertas na criptografia baseada em reticulados no futuro. Embora o tamanho da assinatura seja grande, é adequado para aplicações que exigem confiabilidade de longo prazo.
+   - **Características:** O FIPS 205 especifica a assinatura hash sem estado SLH-DSA, com construção diferente do ML-DSA. O tamanho das assinaturas e o desempenho devem ser avaliados conforme a aplicação; não é uma solução de reserva universal garantida para toda fraqueza dos reticulados. [NIST FIPS 205](https://csrc.nist.gov/pubs/fips/205/final)
 
 ### Busca por Maior Diversidade
 
-Em março de 2025, o NIST selecionou o HQC como KEM adicional para complementar o ML-KEM baseado em reticulados; o padrão FIPS do HQC ainda está em desenvolvimento. O FALCON também está sendo desenvolvido como FIPS 206. Em outubro de 2026, o NIST publicou o IR 8547, um roteiro de transição para retirar gradualmente dos padrões do NIST os algoritmos vulneráveis à computação quântica até 2035, com migração antecipada para sistemas de alto risco. Consulte o [estado da PQC no NIST](https://csrc.nist.gov/projects/post-quantum-cryptography) e o [resumo do IR 8547](https://csrc.nist.gov/News/2026/transition-to-pqc-standards-nist-ir-8547).
----
+Em março de 2025, o NIST selecionou o HQC como KEM adicional para complementar o ML-KEM; seu padrão FIPS ainda está em desenvolvimento. O FN-DSA, baseado no FALCON, também está sendo desenvolvido como FIPS 206. O NIST IR 8547, publicado em outubro de 2026, prevê retirar gradualmente dos padrões do NIST os algoritmos vulneráveis à computação quântica até 2035, com migração antecipada para sistemas de alto risco. Consulte o [estado da PQC no NIST](https://csrc.nist.gov/projects/post-quantum-cryptography) e o [resumo do IR 8547](https://csrc.nist.gov/News/2026/transition-to-pqc-standards-nist-ir-8547).
 
 ## Cenários e Desafios da Transição para a PQC: A Importância da "Agilidade Criptográfica"
 
-Com o lançamento de padrões oficiais pelo NIST, agências governamentais, instituições financeiras e empresas de tecnologia em todo o mundo acelerarão a transição (migração) do [RSA](https://kenji.blog/pt/p/modern-cryptography-public-key-hash-signature/)/[ECC](/pt/p/elliptic-curve-cryptography-math-cpp/) existente para a PQC. Diretrizes de agências como a NSA (Agência de Segurança Nacional dos EUA) também recomendam a conclusão antecipada dessa transição.
+Após a publicação dos padrões do NIST, as organizações planejam a migração para PQC conforme seus usos e riscos. Para os Sistemas de Segurança Nacional dos EUA (NSS), a NSA definiu uma transição gradual para o CNSA 2.0 e, em dezembro de 2026, pediu que fossem acelerados o inventário de dependências criptográficas e os planos de modernização. Essa orientação é específica para NSS; outras organizações devem seguir as regras e normas aplicáveis e avaliar seus próprios riscos. Consulte o [plano NSA CNSA 2.0](https://www.nsa.gov/Resources/CNSA-Suite/) e o [aviso de migração](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/).
 
 ### Adoção da Abordagem Híbrida
 
-Como os algoritmos PQC são novos, eles não passaram pelo "teste do tempo" em comparação com a criptografia clássica. Considerando os riscos de bugs ocultos em implementações ou a descoberta de novos métodos de ataque, recomenda-se uma **"abordagem híbrida"** durante o período de transição. Isso envolve realizar a troca de chaves combinando criptografia existente e comprovada (por exemplo, ECDHE) com a nova PQC (por exemplo, ML-KEM). Atualmente, as principais implementações de teste dessa abordagem estão avançando rapidamente em navegadores e serviços em nuvem.
+Uma abordagem híbrida combina algoritmos clássicos e PQC para a mesma função. Quando o protocolo oferece suporte, ECDHE e ML-KEM podem, por exemplo, ser combinados para estabelecer chaves. Um combinador bem projetado pode preservar a segurança se um algoritmo for quebrado, mas acrescenta complexidade à negociação, à implementação e à interoperabilidade e pode aumentar o risco de erros. A NSA não exige universalmente produtos híbridos certificados para NSS; a adoção depende dos padrões e das necessidades de interoperabilidade. Consulte a [FAQ NSA CNSA 2.0](https://www.nsa.gov/Portals/75/documents/CNSA%20Suite%20documents%2009-2026/CSI_CNSA_2.0_FAQ_.pdf).
 
 ### Atingindo a Agilidade Criptográfica (Crypto-Agility)
 

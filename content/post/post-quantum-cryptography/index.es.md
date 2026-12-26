@@ -71,14 +71,14 @@ Muchos de los algoritmos actualmente estandarizados por el NIST (como ML-KEM y M
 
 ### 2. Criptografía basada en hash (Hash-based Cryptography)
 
-La criptografía basada en hash es un algoritmo PQC especializado en firmas digitales. La base de su seguridad depende únicamente de la resistencia a colisiones y la unidireccionalidad de "funciones hash criptográficas" seguras como SHA-2 y SHA-3.
+Los esquemas basados en hash se usan principalmente para firmas digitales y se apoyan en propiedades de seguridad de las funciones hash criptográficas. Esto no constituye una prueba incondicional: la seguridad depende de la función hash, la construcción, los parámetros y la implementación concretos.
 
 **Resumen del funcionamiento:** 
 Comienza con un esquema de firma de un solo uso llamado "Firma de Lamport". Al agrupar estas firmas utilizando una estructura de datos en forma de árbol llamada "Árbol de Merkle", se permiten múltiples firmas con un solo par de claves.
 
 **Ventajas:** 
-- La base de seguridad es extremadamente robusta; hay una fuerte prueba de que "es seguro mientras la función hash sea segura".
-- Al depender poco de una estructura matemática, el riesgo de que se descubra un método de descifrado imprevisto es bajo.
+- En algunas construcciones, los argumentos de seguridad se reducen a propiedades de la función hash subyacente, pero siguen dependiendo de límites concretos y supuestos de implementación.
+- Ofrecen supuestos de seguridad distintos a los de los retículos, pero no eliminan los riesgos en las funciones hash ni en las construcciones de firma.
 
 **Desventajas:** 
 - Solo se puede usar para firmas digitales, no para el establecimiento de claves (KEM).
@@ -92,11 +92,11 @@ NIST ha estandarizado "SLH-DSA (anteriormente SPHINCS+)" como una firma basada e
 El problema MQ general —resolver sistemas de ecuaciones cuadráticas multivariantes— es NP-difícil bajo ciertas formulaciones. Sin embargo, se trata de un resultado de complejidad en el peor caso y no demuestra por sí solo la seguridad de un criptosistema concreto. La seguridad práctica depende de cómo se generan las instancias y las claves públicas, de los parámetros y de los ataques conocidos. Propuestas anteriores como Rainbow fueron quebradas mediante ataques clásicos.
 
 **Resumen del funcionamiento:** 
-El remitente crea un texto cifrado (firma) sustituyendo el texto sin formato (o el valor hash) en una compleja ecuación con múltiples variables proporcionada como clave pública. El destinatario legítimo posee "información oculta (una puerta trasera) que transforma la estructura de la ecuación en una forma fácil de resolver" como su clave privada, y la utiliza para descifrar (o verificar la firma).
+Muchos esquemas multivariantes son esquemas de firma. En una construcción típica, una trampa secreta permite resolver un sistema cuadrático para crear una firma; las ecuaciones de la clave pública se usan para verificarla. Las construcciones varían, por lo que no debe describirse la generación de firmas como cifrado de texto plano con una clave pública.
 
 **Ventajas:** 
-- El tamaño de la firma es muy pequeño.
-- La velocidad de verificación de la firma es extremadamente rápida. Adecuado para dispositivos IoT con recursos limitados.
+- Algunas construcciones pueden ofrecer firmas pequeñas, pero no es una propiedad de todos los esquemas.
+- La velocidad de verificación también varía según el esquema y la implementación; la idoneidad para IoT depende del tamaño de las claves y firmas y del coste de cálculo.
 
 **Desventajas:** 
 - El tamaño de la clave pública es muy grande (puede ser de decenas a cientos de kilobytes).
@@ -129,30 +129,29 @@ En 2024, el NIST anunció finalmente los siguientes tres algoritmos como Estánd
 1. **FIPS 203: ML-KEM (anteriormente CRYSTALS-Kyber)** 
    - **Uso:** Mecanismo de encapsulación de claves (KEM) / Establecimiento de un secreto compartido
    - **Tecnología base:** Criptografía de retículos (Module-LWE)
-   - **Características:** FIPS 203 estandariza un KEM para establecer un secreto compartido. El protocolo de comunicación deriva claves simétricas de ese secreto para cifrar los datos. Es una opción normalizada para incorporar PQC a protocolos como TLS y la mensajería segura.
+   - **Características:** FIPS 203 estandariza un KEM para establecer un secreto compartido. El protocolo de comunicación deriva claves simétricas de ese secreto para cifrar los datos. Es una opción normalizada para incorporar PQC a protocolos como TLS y la mensajería segura. [NIST FIPS 203](https://csrc.nist.gov/pubs/fips/203/final)
 
 2. **FIPS 204: ML-DSA (anteriormente CRYSTALS-Dilithium)** 
    - **Uso:** Firma digital
-   - **Tecnología base:** Criptografía de retículos (Module-LWE)
-   - **Características:** El estándar principal para firmas digitales. Permite un procesamiento eficiente y se convertirá en el nuevo estándar para todos los propósitos de firmas electrónicas, como la firma de software y la autenticación de documentos.
+   - **Tecnología base:** Firma digital basada en retículos modulares. [NIST FIPS 204](https://csrc.nist.gov/pubs/fips/204/final)
+   - **Características:** FIPS 204 especifica ML-DSA para generar y verificar firmas digitales. Su uso en la firma de software o documentos depende del soporte de protocolos y productos y de los requisitos de cada aplicación. [NIST FIPS 204](https://csrc.nist.gov/pubs/fips/204/final)
 
 3. **FIPS 205: SLH-DSA (anteriormente SPHINCS+)** 
    - **Uso:** Firma digital
    - **Tecnología base:** Criptografía basada en hash (sin estado)
-   - **Características:** Juega un papel crucial al actuar como respaldo en caso de que se descubran vulnerabilidades en la criptografía de retículos en el futuro. Aunque el tamaño de la firma es mayor, es adecuado para aplicaciones que requieren confiabilidad a largo plazo.
+   - **Características:** FIPS 205 especifica la firma hash sin estado SLH-DSA, con una construcción distinta de ML-DSA. Sus características de tamaño de firma y rendimiento deben valorarse según la aplicación; no es una solución de respaldo universal garantizada ante cualquier debilidad de los retículos. [NIST FIPS 205](https://csrc.nist.gov/pubs/fips/205/final)
 
 ### En busca de una mayor diversidad
 
-En marzo de 2025, NIST seleccionó HQC como KEM adicional para complementar ML-KEM, basado en retículas; el estándar FIPS de HQC sigue en desarrollo. FALCON también se está desarrollando como FIPS 206. En octubre de 2026, NIST publicó IR 8547, una hoja de ruta que prevé retirar gradualmente de sus estándares los algoritmos vulnerables a la computación cuántica antes de 2035, con una migración más temprana para los sistemas de alto riesgo. Véanse el [estado de PQC de NIST](https://csrc.nist.gov/projects/post-quantum-cryptography) y el [resumen de IR 8547](https://csrc.nist.gov/News/2026/transition-to-pqc-standards-nist-ir-8547).
----
+En marzo de 2025, NIST seleccionó HQC como KEM adicional para complementar ML-KEM; su estándar FIPS sigue en desarrollo. FN-DSA, basado en FALCON, también se está desarrollando como FIPS 206. IR 8547, publicado por NIST en octubre de 2026, prevé retirar gradualmente de sus estándares los algoritmos vulnerables a la computación cuántica antes de 2035, con una migración más temprana para sistemas de alto riesgo. Véanse el [estado de PQC de NIST](https://csrc.nist.gov/projects/post-quantum-cryptography) y el [resumen de IR 8547](https://csrc.nist.gov/News/2026/transition-to-pqc-standards-nist-ir-8547).
 
 ## Escenarios y desafíos en la transición a PQC: La importancia de la "Agilidad Criptográfica"
 
-Con el lanzamiento de las normas oficiales por parte del NIST, agencias gubernamentales, instituciones financieras y empresas tecnológicas de todo el mundo intensificarán su transición (migración) del [RSA](https://kenji.blog/es/p/modern-cryptography-public-key-hash-signature/)/[ECC](/es/p/elliptic-curve-cryptography-math-cpp/) existente a PQC. Las pautas de la NSA (Agencia de Seguridad Nacional de EE. UU.) y otros también recomiendan completar esta transición de manera temprana.
+Tras la publicación de los estándares de NIST, las organizaciones planifican la migración a PQC según sus usos y riesgos. Para los Sistemas de Seguridad Nacional de EE. UU. (NSS), la NSA estableció una transición gradual a CNSA 2.0 y en diciembre de 2026 pidió acelerar el inventario de dependencias criptográficas y los planes de modernización. Esa directriz se aplica a los NSS; otras organizaciones deben seguir las normas aplicables y evaluar sus propios riesgos. Véanse el [plan NSA CNSA 2.0](https://www.nsa.gov/Resources/CNSA-Suite/) y su [recomendación de migración](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/).
 
 ### Adopción de un enfoque híbrido
 
-Como los algoritmos PQC son nuevos, no han superado la "prueba del tiempo" en comparación con la criptografía clásica. Considerando el riesgo de posibles errores de implementación o el descubrimiento de nuevos métodos de ataque, se recomienda un **"enfoque híbrido"** durante el período de transición. Esto implica combinar criptografía existente probada (por ejemplo, ECDHE) con la nueva PQC (por ejemplo, ML-KEM) para el intercambio de claves. Actualmente, los principales navegadores y servicios en la nube están avanzando rápidamente en implementaciones de prueba de este método.
+Un enfoque híbrido combina algoritmos clásicos y PQC para la misma función. Si el protocolo lo admite, por ejemplo, ECDHE y ML-KEM pueden combinarse para establecer claves. Un combinador bien diseñado puede conservar la seguridad si se rompe uno de los algoritmos, pero añade complejidad a la negociación, la implementación y la interoperabilidad, y puede aumentar el riesgo de errores. La NSA no exige universalmente productos híbridos certificados para los NSS; la decisión depende de las normas y necesidades de interoperabilidad. Véase la [FAQ de NSA sobre CNSA 2.0](https://www.nsa.gov/Portals/75/documents/CNSA%20Suite%20documents%2009-2026/CSI_CNSA_2.0_FAQ_.pdf).
 
 ### Lograr la Agilidad Criptográfica (Crypto-Agility)
 

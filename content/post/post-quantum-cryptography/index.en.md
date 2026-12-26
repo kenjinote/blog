@@ -71,14 +71,14 @@ Many of the algorithms currently being standardized by NIST (such as ML-KEM and 
 
 ### 2. Hash-based Cryptography
 
-Hash-based cryptography is a PQC algorithm specialized for digital signatures. Its security relies entirely on the collision resistance and one-wayness of secure "cryptographic hash functions" like SHA-2 and SHA-3.
+Hash-based schemes are used mainly for digital signatures and rely on security properties of cryptographic hash functions. This is not an unconditional security proof; security depends on the chosen hash function, construction, parameters, and implementation.
 
 **Mechanism Overview:** 
 It starts with a one-time signature scheme called "Lamport Signature." By bundling this in a tree-structured data format called a "Merkle [Tree](https://kenji.blog/en/p/tree-graph-data-structures-search-dfs-bfs-dijkstra/)," it allows for multiple signatures using a single key pair.
 
 **Pros:** 
-- The foundation of its security is extremely solid, carrying a strong proof that it is "secure as long as the hash function is secure."
-- Due to its low reliance on mathematical structures, the risk of unexpected decryption methods being discovered is low.
+- For some constructions, security arguments reduce to properties of the underlying hash function, but they still depend on concrete bounds and implementation assumptions.
+- They provide assumptions different from lattice schemes, but do not eliminate risks in hash functions or signature constructions.
 
 **Cons:** 
 - Cannot be used for Key Encapsulation (KEM); only applicable to digital signatures.
@@ -92,11 +92,11 @@ NIST has standardized "SLH-DSA (formerly SPHINCS+)" as a stateless hash-based si
 The general MQ problem, solving systems of multivariate quadratic equations, is NP-hard under certain formulations. That is a worst-case complexity result and does not by itself establish the security of a particular cryptosystem. Practical security depends on how instances and public keys are generated, the parameters, and known attacks. Earlier proposals such as Rainbow have been broken by classical attacks.
 
 **Mechanism Overview:** 
-The sender creates a ciphertext (or signature) by substituting plaintext (or hash values) into complex equations with numerous variables provided as the public key. The legitimate receiver holds "hidden information (a trapdoor) that transforms the structure of the equations into an easily solvable form" as a private key, and uses this for decryption (or signature verification).
+Many multivariate schemes are signature schemes. In a typical construction, a secret trapdoor makes it feasible to solve a quadratic system to create a signature; the public-key equations are used to verify it. Constructions differ, so signature generation should not be described as encrypting plaintext with a public key.
 
 **Pros:** 
-- Signature sizes are very small.
-- Signature verification speeds are extremely fast. Suitable for IoT devices with limited resources.
+- Some constructions can offer small signatures, but this is not true of every scheme.
+- Verification speed also varies by scheme and implementation; IoT suitability depends on key and signature sizes as well as computation cost.
 
 **Cons:** 
 - Public key sizes are very large (ranging from tens to hundreds of kilobytes).
@@ -129,30 +129,29 @@ In 2024, NIST finally published the following three algorithms as official Feder
 1. **FIPS 203: ML-KEM (Formerly: CRYSTALS-Kyber)** 
    - **Use Case:** Key Encapsulation Mechanism (KEM) / Establishment of a shared secret
    - **Underlying Tech:** Lattice-based Cryptography (Module-LWE)
-   - **Features:** FIPS 203 standardizes a KEM for establishing a shared secret. The surrounding protocol derives symmetric keys from that secret to encrypt data. It is a standardized option for introducing PQC into protocols such as TLS and secure messaging.
+   - **Features:** FIPS 203 standardizes a KEM for establishing a shared secret. The surrounding protocol derives symmetric keys from that secret to encrypt data. It is a standardized option for introducing PQC into protocols such as TLS and secure messaging. [NIST FIPS 203](https://csrc.nist.gov/pubs/fips/203/final)
 
 2. **FIPS 204: ML-DSA (Formerly: CRYSTALS-Dilithium)** 
    - **Use Case:** [Digital Signature](https://kenji.blog/en/p/modern-cryptography-public-key-hash-signature/)s
-   - **Underlying Tech:** Lattice-based Cryptography (Module-LWE)
-   - **Features:** The primary standard for digital signatures. It allows for efficient processing and will become the new standard for all electronic signature applications, including software signing and document authentication.
+   - **Underlying Tech:** Module-lattice-based digital signature. [NIST FIPS 204](https://csrc.nist.gov/pubs/fips/204/final)
+   - **Features:** FIPS 204 specifies ML-DSA for generating and verifying digital signatures. Use for software or document signing depends on protocol and product support and the requirements of each application. [NIST FIPS 204](https://csrc.nist.gov/pubs/fips/204/final)
 
 3. **FIPS 205: SLH-DSA (Formerly: SPHINCS+)** 
    - **Use Case:** [Digital Signature](https://kenji.blog/en/p/modern-cryptography-public-key-hash-signature/)s
    - **Underlying Tech:** Hash-based Cryptography (Stateless)
-   - **Features:** Plays a crucial role by serving as a backup in case vulnerabilities are ever found in lattice-based cryptography. Although the signature size is larger, it is suitable for applications requiring long-term reliability.
+   - **Features:** FIPS 205 specifies the stateless hash-based signature SLH-DSA, offering a construction distinct from ML-DSA. Its signature-size and performance characteristics should be weighed against application needs; it is not a guaranteed universal fallback for every weakness in lattice schemes. [NIST FIPS 205](https://csrc.nist.gov/pubs/fips/205/final)
 
 ### The Pursuit of Further Diversity
 
-In March 2025, NIST selected HQC as an additional KEM to complement lattice-based ML-KEM; an HQC FIPS is still being developed. FALCON is also being developed as FIPS 206. In October 2026, NIST published IR 8547, a transition roadmap that phases quantum-vulnerable algorithms out of NIST standards by 2035, with earlier migration for high-risk systems. See [NIST’s PQC status](https://csrc.nist.gov/projects/post-quantum-cryptography) and the [IR 8547 summary](https://csrc.nist.gov/News/2026/transition-to-pqc-standards-nist-ir-8547).
----
+In March 2025, NIST selected HQC as an additional KEM to complement ML-KEM; its FIPS standard is still in development. FN-DSA, based on FALCON, is also being developed as FIPS 206. NIST IR 8547, published in October 2026, calls for phasing quantum-vulnerable algorithms out of NIST standards by 2035, with earlier migration for high-risk systems. See [NIST’s PQC status](https://csrc.nist.gov/projects/post-quantum-cryptography) and the [IR 8547 summary](https://csrc.nist.gov/News/2026/transition-to-pqc-standards-nist-ir-8547).
 
 ## PQC Migration Scenarios and Challenges: The Importance of "Crypto-Agility"
 
-With the release of official standards from NIST, government agencies, financial institutions, and tech companies around the world will begin transitioning (migrating) from existing [RSA](https://kenji.blog/en/p/modern-cryptography-public-key-hash-signature/)/[ECC](/en/p/elliptic-curve-cryptography-math-cpp/) to PQC in earnest. Guidelines from organizations like the NSA (National Security Agency) also recommend early completion of this migration.
+After publication of the NIST standards, organizations are planning PQC migration according to their use cases and risks. For U.S. National Security Systems (NSS), the NSA set a phased transition to CNSA 2.0 and in December 2026 called for faster inventories of cryptographic dependencies and modernization plans. That guidance is specific to NSS; other organizations should follow applicable rules, standards, and their own risk assessments. See the [NSA CNSA 2.0 plan](https://www.nsa.gov/Resources/CNSA-Suite/) and its [migration advisory](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/).
 
 ### Adopting a Hybrid Approach
 
-Because PQC algorithms are new, they have not withstood the "test of time" compared to classical cryptography. Considering the risks of hidden bugs in implementations or the discovery of new attack methods, a **"Hybrid Approach"** is recommended during this transitional period. This method involves performing key exchanges by combining proven existing cryptography (e.g., ECDHE) with the new PQC (e.g., ML-KEM). Trial introductions of this approach are rapidly advancing in major browsers and cloud services.
+A hybrid approach combines classical and PQC algorithms for the same function. Where a protocol supports it, for example, ECDHE and ML-KEM can be combined for key establishment. A carefully designed combiner can preserve security if one algorithm is broken, but hybrid deployments add negotiation, implementation, and interoperability complexity and can increase implementation risk. The NSA does not universally require hybrid-certified products for NSS; adoption depends on standards and interoperability needs. See the [NSA CNSA 2.0 FAQ](https://www.nsa.gov/Portals/75/documents/CNSA%20Suite%20documents%2009-2026/CSI_CNSA_2.0_FAQ_.pdf).
 
 ### Achieving Crypto-Agility
 

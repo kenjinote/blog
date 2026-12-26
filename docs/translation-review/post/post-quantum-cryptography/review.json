@@ -3,422 +3,422 @@
   "reviews": {
     "post/post-quantum-cryptography/index.ar.md": {
       "source": "post/post-quantum-cryptography/index.md",
-      "sourceHash": "5b024d02b32a0019bde4e86996e36fbd5d83506ad08d95d50cc823739a3ba542",
-      "translationHash": "3c32e4bf413daefa5f81e65d226f7427eb9314e80d49bd3831852a93fac4c92c",
+      "sourceHash": "32be82869d13394e4dcc02ee81e0823a2fff77bcc1b8af8e38e3dbea6aa7d429",
+      "translationHash": "59f028d6e12a0bc43ec461f7bb973e7c3e9a383f45693dd6ee4040e448306126",
       "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "部分範囲のみ。公開鍵と共通鍵、ショア、格子問題、NP困難性と個別方式、MQ・符号ベース方式、QKD、PQC実装形態、ML-KEM、NIST状況、リスク別移行を照合。記事全体は未確認。"
+          "note": "部分範囲のみ。公開鍵・共通鍵、ショア、格子問題、NP困難性と具体的方式、MQ署名、ハッシュ署名、ML-KEM/ML-DSA/SLH-DSA、HQC/FN-DSA、NSA移行方針とハイブリッド方式を照合。記事全体は未確認。"
         },
         "terminology": {
           "status": "checked",
-          "note": "格子点探索と最短・最近ベクトル問題、LWE、最悪ケース、MQ、シンドローム復号、McEliece、QKD、KEM/共有秘密、HQC/FALCON/FIPS 206の用語を対象節で照合。その他は未確認。"
+          "note": "最短・最近ベクトル、LWE、最悪ケース、MQ、シンドローム復号、McEliece、ステートレス署名、KEM/共有秘密、FIPS 203/204/205/206、CNSA 2.0/NSSの用語を対象範囲で照合。"
         },
         "mathematics": {
-          "status": "not_applicable",
-          "note": "今回確認した説明範囲に数式はない。記事中の格子・符号理論などの説明は未確認。"
+          "status": "checked",
+          "note": "格子問題、MQ、シンドローム復号の複雑性表現と最悪ケース・具体的暗号分布の区別を確認して修正。数式の掲載なし。その他の数学説明は未確認。"
         },
         "code": {
-          "status": "not_applicable",
-          "note": "今回確認した段落にコードはない。Mermaid図を含む記事全体のコード・図の照合は未実施。"
+          "status": "checked",
+          "note": "13版それぞれにMermaid図が1つあり、グラフ方向・ノード参照・FIPS分類の構造を確認。ブラウザ上の描画確認は未実施。実行コードの掲載なし。"
         },
         "links": {
           "status": "checked",
-          "note": "誤って暗号資産記事へ向いていたCrypto語リンクを除去し、ショアの記事とNIST一次資料へのリンクを各版で確認。その他の内部リンク、図中リンク、公開後の到達性は未確認。"
+          "note": "記事13版の内部投稿リンク84件について対象スラッグと該当言語ファイルの有無を確認。NIST・NSA一次資料リンクを追加。全外部リンクの到達性、図の表示後確認、公開後確認は未実施。"
         }
       },
-      "summary": "公開鍵・共通鍵の役割、ショアの影響範囲、PQC安全性の根拠、MQ・符号ベース方式、QKD、ML-KEM、NIST標準化とリスク別移行案内を部分照合して修正。",
+      "summary": "公開鍵・共通鍵の役割、ショアの影響範囲、格子・MQ・符号問題の安全性表現、多変数署名、ハッシュ署名、NIST標準の用途と名称、NSA移行方針およびハイブリッド方式を各版で部分照合して修正。",
       "limitations": [
         "Codex (AI) による部分校閲。ネイティブ言語編集者による確認は未実施。",
-        "記事全体の意味・用語・数式・コード・リンクの照合、Mermaid描画確認と公開後確認は未完了。"
+        "記事全体の全段落照合、Mermaid図のブラウザ描画、全外部リンクの到達性、公開後確認は未完了。"
       ]
     },
     "post/post-quantum-cryptography/index.de.md": {
       "source": "post/post-quantum-cryptography/index.md",
-      "sourceHash": "5b024d02b32a0019bde4e86996e36fbd5d83506ad08d95d50cc823739a3ba542",
-      "translationHash": "f70f4545863807c7e8b5021ee1e48943d06f62f07f0dd5aeff30d06f37a3204f",
+      "sourceHash": "32be82869d13394e4dcc02ee81e0823a2fff77bcc1b8af8e38e3dbea6aa7d429",
+      "translationHash": "2f62daaaa3ce0cd6260cb324d6cf6a6a73053410dc6f6f8d3fd35ea8c95fff8c",
       "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "部分範囲のみ。公開鍵と共通鍵、ショア、格子問題、NP困難性と個別方式、MQ・符号ベース方式、QKD、PQC実装形態、ML-KEM、NIST状況、リスク別移行を照合。記事全体は未確認。"
+          "note": "部分範囲のみ。公開鍵・共通鍵、ショア、格子問題、NP困難性と具体的方式、MQ署名、ハッシュ署名、ML-KEM/ML-DSA/SLH-DSA、HQC/FN-DSA、NSA移行方針とハイブリッド方式を照合。記事全体は未確認。"
         },
         "terminology": {
           "status": "checked",
-          "note": "格子点探索と最短・最近ベクトル問題、LWE、最悪ケース、MQ、シンドローム復号、McEliece、QKD、KEM/共有秘密、HQC/FALCON/FIPS 206の用語を対象節で照合。その他は未確認。"
+          "note": "最短・最近ベクトル、LWE、最悪ケース、MQ、シンドローム復号、McEliece、ステートレス署名、KEM/共有秘密、FIPS 203/204/205/206、CNSA 2.0/NSSの用語を対象範囲で照合。"
         },
         "mathematics": {
-          "status": "not_applicable",
-          "note": "今回確認した説明範囲に数式はない。記事中の格子・符号理論などの説明は未確認。"
+          "status": "checked",
+          "note": "格子問題、MQ、シンドローム復号の複雑性表現と最悪ケース・具体的暗号分布の区別を確認して修正。数式の掲載なし。その他の数学説明は未確認。"
         },
         "code": {
-          "status": "not_applicable",
-          "note": "今回確認した段落にコードはない。Mermaid図を含む記事全体のコード・図の照合は未実施。"
+          "status": "checked",
+          "note": "13版それぞれにMermaid図が1つあり、グラフ方向・ノード参照・FIPS分類の構造を確認。ブラウザ上の描画確認は未実施。実行コードの掲載なし。"
         },
         "links": {
           "status": "checked",
-          "note": "誤って暗号資産記事へ向いていたCrypto語リンクを除去し、ショアの記事とNIST一次資料へのリンクを各版で確認。その他の内部リンク、図中リンク、公開後の到達性は未確認。"
+          "note": "記事13版の内部投稿リンク84件について対象スラッグと該当言語ファイルの有無を確認。NIST・NSA一次資料リンクを追加。全外部リンクの到達性、図の表示後確認、公開後確認は未実施。"
         }
       },
-      "summary": "公開鍵・共通鍵の役割、ショアの影響範囲、PQC安全性の根拠、MQ・符号ベース方式、QKD、ML-KEM、NIST標準化とリスク別移行案内を部分照合して修正。",
+      "summary": "公開鍵・共通鍵の役割、ショアの影響範囲、格子・MQ・符号問題の安全性表現、多変数署名、ハッシュ署名、NIST標準の用途と名称、NSA移行方針およびハイブリッド方式を各版で部分照合して修正。",
       "limitations": [
         "Codex (AI) による部分校閲。ネイティブ言語編集者による確認は未実施。",
-        "記事全体の意味・用語・数式・コード・リンクの照合、Mermaid描画確認と公開後確認は未完了。"
+        "記事全体の全段落照合、Mermaid図のブラウザ描画、全外部リンクの到達性、公開後確認は未完了。"
       ]
     },
     "post/post-quantum-cryptography/index.en.md": {
       "source": "post/post-quantum-cryptography/index.md",
-      "sourceHash": "5b024d02b32a0019bde4e86996e36fbd5d83506ad08d95d50cc823739a3ba542",
-      "translationHash": "3024c74fbc6d0874cee7c129cfed0727dec87f15b0f060bf6e4a757da44fff2c",
+      "sourceHash": "32be82869d13394e4dcc02ee81e0823a2fff77bcc1b8af8e38e3dbea6aa7d429",
+      "translationHash": "1dc31107049796fa4c37866b83b96abcd52ff6fd71c97a32b89c7ff7d84cb5c6",
       "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "部分範囲のみ。公開鍵と共通鍵、ショア、格子問題、NP困難性と個別方式、MQ・符号ベース方式、QKD、PQC実装形態、ML-KEM、NIST状況、リスク別移行を照合。記事全体は未確認。"
+          "note": "部分範囲のみ。公開鍵・共通鍵、ショア、格子問題、NP困難性と具体的方式、MQ署名、ハッシュ署名、ML-KEM/ML-DSA/SLH-DSA、HQC/FN-DSA、NSA移行方針とハイブリッド方式を照合。記事全体は未確認。"
         },
         "terminology": {
           "status": "checked",
-          "note": "格子点探索と最短・最近ベクトル問題、LWE、最悪ケース、MQ、シンドローム復号、McEliece、QKD、KEM/共有秘密、HQC/FALCON/FIPS 206の用語を対象節で照合。その他は未確認。"
+          "note": "最短・最近ベクトル、LWE、最悪ケース、MQ、シンドローム復号、McEliece、ステートレス署名、KEM/共有秘密、FIPS 203/204/205/206、CNSA 2.0/NSSの用語を対象範囲で照合。"
         },
         "mathematics": {
-          "status": "not_applicable",
-          "note": "今回確認した説明範囲に数式はない。記事中の格子・符号理論などの説明は未確認。"
+          "status": "checked",
+          "note": "格子問題、MQ、シンドローム復号の複雑性表現と最悪ケース・具体的暗号分布の区別を確認して修正。数式の掲載なし。その他の数学説明は未確認。"
         },
         "code": {
-          "status": "not_applicable",
-          "note": "今回確認した段落にコードはない。Mermaid図を含む記事全体のコード・図の照合は未実施。"
+          "status": "checked",
+          "note": "13版それぞれにMermaid図が1つあり、グラフ方向・ノード参照・FIPS分類の構造を確認。ブラウザ上の描画確認は未実施。実行コードの掲載なし。"
         },
         "links": {
           "status": "checked",
-          "note": "誤って暗号資産記事へ向いていたCrypto語リンクを除去し、ショアの記事とNIST一次資料へのリンクを各版で確認。その他の内部リンク、図中リンク、公開後の到達性は未確認。"
+          "note": "記事13版の内部投稿リンク84件について対象スラッグと該当言語ファイルの有無を確認。NIST・NSA一次資料リンクを追加。全外部リンクの到達性、図の表示後確認、公開後確認は未実施。"
         }
       },
-      "summary": "公開鍵・共通鍵の役割、ショアの影響範囲、PQC安全性の根拠、MQ・符号ベース方式、QKD、ML-KEM、NIST標準化とリスク別移行案内を部分照合して修正。",
+      "summary": "公開鍵・共通鍵の役割、ショアの影響範囲、格子・MQ・符号問題の安全性表現、多変数署名、ハッシュ署名、NIST標準の用途と名称、NSA移行方針およびハイブリッド方式を各版で部分照合して修正。",
       "limitations": [
         "Codex (AI) による部分校閲。ネイティブ言語編集者による確認は未実施。",
-        "記事全体の意味・用語・数式・コード・リンクの照合、Mermaid描画確認と公開後確認は未完了。"
+        "記事全体の全段落照合、Mermaid図のブラウザ描画、全外部リンクの到達性、公開後確認は未完了。"
       ]
     },
     "post/post-quantum-cryptography/index.es.md": {
       "source": "post/post-quantum-cryptography/index.md",
-      "sourceHash": "5b024d02b32a0019bde4e86996e36fbd5d83506ad08d95d50cc823739a3ba542",
-      "translationHash": "7e8df49121bf920736d991d0baef9b5bc37f3a3029e966c625e2fea5032305c3",
+      "sourceHash": "32be82869d13394e4dcc02ee81e0823a2fff77bcc1b8af8e38e3dbea6aa7d429",
+      "translationHash": "a43e48f7b77a276a8e8d2e4153b98b8a5857b300f15fd7a8cf6298baf9017fe0",
       "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "部分範囲のみ。公開鍵と共通鍵、ショア、格子問題、NP困難性と個別方式、MQ・符号ベース方式、QKD、PQC実装形態、ML-KEM、NIST状況、リスク別移行を照合。記事全体は未確認。"
+          "note": "部分範囲のみ。公開鍵・共通鍵、ショア、格子問題、NP困難性と具体的方式、MQ署名、ハッシュ署名、ML-KEM/ML-DSA/SLH-DSA、HQC/FN-DSA、NSA移行方針とハイブリッド方式を照合。記事全体は未確認。"
         },
         "terminology": {
           "status": "checked",
-          "note": "格子点探索と最短・最近ベクトル問題、LWE、最悪ケース、MQ、シンドローム復号、McEliece、QKD、KEM/共有秘密、HQC/FALCON/FIPS 206の用語を対象節で照合。その他は未確認。"
+          "note": "最短・最近ベクトル、LWE、最悪ケース、MQ、シンドローム復号、McEliece、ステートレス署名、KEM/共有秘密、FIPS 203/204/205/206、CNSA 2.0/NSSの用語を対象範囲で照合。"
         },
         "mathematics": {
-          "status": "not_applicable",
-          "note": "今回確認した説明範囲に数式はない。記事中の格子・符号理論などの説明は未確認。"
+          "status": "checked",
+          "note": "格子問題、MQ、シンドローム復号の複雑性表現と最悪ケース・具体的暗号分布の区別を確認して修正。数式の掲載なし。その他の数学説明は未確認。"
         },
         "code": {
-          "status": "not_applicable",
-          "note": "今回確認した段落にコードはない。Mermaid図を含む記事全体のコード・図の照合は未実施。"
+          "status": "checked",
+          "note": "13版それぞれにMermaid図が1つあり、グラフ方向・ノード参照・FIPS分類の構造を確認。ブラウザ上の描画確認は未実施。実行コードの掲載なし。"
         },
         "links": {
           "status": "checked",
-          "note": "誤って暗号資産記事へ向いていたCrypto語リンクを除去し、ショアの記事とNIST一次資料へのリンクを各版で確認。その他の内部リンク、図中リンク、公開後の到達性は未確認。"
+          "note": "記事13版の内部投稿リンク84件について対象スラッグと該当言語ファイルの有無を確認。NIST・NSA一次資料リンクを追加。全外部リンクの到達性、図の表示後確認、公開後確認は未実施。"
         }
       },
-      "summary": "公開鍵・共通鍵の役割、ショアの影響範囲、PQC安全性の根拠、MQ・符号ベース方式、QKD、ML-KEM、NIST標準化とリスク別移行案内を部分照合して修正。",
+      "summary": "公開鍵・共通鍵の役割、ショアの影響範囲、格子・MQ・符号問題の安全性表現、多変数署名、ハッシュ署名、NIST標準の用途と名称、NSA移行方針およびハイブリッド方式を各版で部分照合して修正。",
       "limitations": [
         "Codex (AI) による部分校閲。ネイティブ言語編集者による確認は未実施。",
-        "記事全体の意味・用語・数式・コード・リンクの照合、Mermaid描画確認と公開後確認は未完了。"
+        "記事全体の全段落照合、Mermaid図のブラウザ描画、全外部リンクの到達性、公開後確認は未完了。"
       ]
     },
     "post/post-quantum-cryptography/index.fr.md": {
       "source": "post/post-quantum-cryptography/index.md",
-      "sourceHash": "5b024d02b32a0019bde4e86996e36fbd5d83506ad08d95d50cc823739a3ba542",
-      "translationHash": "7c2fc725142fc7cfc4f1e8293bec73bd93800778c1554d674872636cd0fb3b29",
+      "sourceHash": "32be82869d13394e4dcc02ee81e0823a2fff77bcc1b8af8e38e3dbea6aa7d429",
+      "translationHash": "0f8cd8fe821e19f7a02aec55705ccae2088df2b9cb0c016489c92b281eae8850",
       "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "部分範囲のみ。公開鍵と共通鍵、ショア、格子問題、NP困難性と個別方式、MQ・符号ベース方式、QKD、PQC実装形態、ML-KEM、NIST状況、リスク別移行を照合。記事全体は未確認。"
+          "note": "部分範囲のみ。公開鍵・共通鍵、ショア、格子問題、NP困難性と具体的方式、MQ署名、ハッシュ署名、ML-KEM/ML-DSA/SLH-DSA、HQC/FN-DSA、NSA移行方針とハイブリッド方式を照合。記事全体は未確認。"
         },
         "terminology": {
           "status": "checked",
-          "note": "格子点探索と最短・最近ベクトル問題、LWE、最悪ケース、MQ、シンドローム復号、McEliece、QKD、KEM/共有秘密、HQC/FALCON/FIPS 206の用語を対象節で照合。その他は未確認。"
+          "note": "最短・最近ベクトル、LWE、最悪ケース、MQ、シンドローム復号、McEliece、ステートレス署名、KEM/共有秘密、FIPS 203/204/205/206、CNSA 2.0/NSSの用語を対象範囲で照合。"
         },
         "mathematics": {
-          "status": "not_applicable",
-          "note": "今回確認した説明範囲に数式はない。記事中の格子・符号理論などの説明は未確認。"
+          "status": "checked",
+          "note": "格子問題、MQ、シンドローム復号の複雑性表現と最悪ケース・具体的暗号分布の区別を確認して修正。数式の掲載なし。その他の数学説明は未確認。"
         },
         "code": {
-          "status": "not_applicable",
-          "note": "今回確認した段落にコードはない。Mermaid図を含む記事全体のコード・図の照合は未実施。"
+          "status": "checked",
+          "note": "13版それぞれにMermaid図が1つあり、グラフ方向・ノード参照・FIPS分類の構造を確認。ブラウザ上の描画確認は未実施。実行コードの掲載なし。"
         },
         "links": {
           "status": "checked",
-          "note": "誤って暗号資産記事へ向いていたCrypto語リンクを除去し、ショアの記事とNIST一次資料へのリンクを各版で確認。その他の内部リンク、図中リンク、公開後の到達性は未確認。"
+          "note": "記事13版の内部投稿リンク84件について対象スラッグと該当言語ファイルの有無を確認。NIST・NSA一次資料リンクを追加。全外部リンクの到達性、図の表示後確認、公開後確認は未実施。"
         }
       },
-      "summary": "公開鍵・共通鍵の役割、ショアの影響範囲、PQC安全性の根拠、MQ・符号ベース方式、QKD、ML-KEM、NIST標準化とリスク別移行案内を部分照合して修正。",
+      "summary": "公開鍵・共通鍵の役割、ショアの影響範囲、格子・MQ・符号問題の安全性表現、多変数署名、ハッシュ署名、NIST標準の用途と名称、NSA移行方針およびハイブリッド方式を各版で部分照合して修正。",
       "limitations": [
         "Codex (AI) による部分校閲。ネイティブ言語編集者による確認は未実施。",
-        "記事全体の意味・用語・数式・コード・リンクの照合、Mermaid描画確認と公開後確認は未完了。"
+        "記事全体の全段落照合、Mermaid図のブラウザ描画、全外部リンクの到達性、公開後確認は未完了。"
       ]
     },
     "post/post-quantum-cryptography/index.hi.md": {
       "source": "post/post-quantum-cryptography/index.md",
-      "sourceHash": "5b024d02b32a0019bde4e86996e36fbd5d83506ad08d95d50cc823739a3ba542",
-      "translationHash": "e82cd3dfd3867a64179467f565ee642125272e82a0f4bdd1f208476152d1d455",
+      "sourceHash": "32be82869d13394e4dcc02ee81e0823a2fff77bcc1b8af8e38e3dbea6aa7d429",
+      "translationHash": "4dca3fc3029366a4c1428a1dad7384a6256fb40814225e4684923bc1e05c5145",
       "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "部分範囲のみ。公開鍵と共通鍵、ショア、格子問題、NP困難性と個別方式、MQ・符号ベース方式、QKD、PQC実装形態、ML-KEM、NIST状況、リスク別移行を照合。記事全体は未確認。"
+          "note": "部分範囲のみ。公開鍵・共通鍵、ショア、格子問題、NP困難性と具体的方式、MQ署名、ハッシュ署名、ML-KEM/ML-DSA/SLH-DSA、HQC/FN-DSA、NSA移行方針とハイブリッド方式を照合。記事全体は未確認。"
         },
         "terminology": {
           "status": "checked",
-          "note": "格子点探索と最短・最近ベクトル問題、LWE、最悪ケース、MQ、シンドローム復号、McEliece、QKD、KEM/共有秘密、HQC/FALCON/FIPS 206の用語を対象節で照合。その他は未確認。"
+          "note": "最短・最近ベクトル、LWE、最悪ケース、MQ、シンドローム復号、McEliece、ステートレス署名、KEM/共有秘密、FIPS 203/204/205/206、CNSA 2.0/NSSの用語を対象範囲で照合。"
         },
         "mathematics": {
-          "status": "not_applicable",
-          "note": "今回確認した説明範囲に数式はない。記事中の格子・符号理論などの説明は未確認。"
+          "status": "checked",
+          "note": "格子問題、MQ、シンドローム復号の複雑性表現と最悪ケース・具体的暗号分布の区別を確認して修正。数式の掲載なし。その他の数学説明は未確認。"
         },
         "code": {
-          "status": "not_applicable",
-          "note": "今回確認した段落にコードはない。Mermaid図を含む記事全体のコード・図の照合は未実施。"
+          "status": "checked",
+          "note": "13版それぞれにMermaid図が1つあり、グラフ方向・ノード参照・FIPS分類の構造を確認。ブラウザ上の描画確認は未実施。実行コードの掲載なし。"
         },
         "links": {
           "status": "checked",
-          "note": "誤って暗号資産記事へ向いていたCrypto語リンクを除去し、ショアの記事とNIST一次資料へのリンクを各版で確認。その他の内部リンク、図中リンク、公開後の到達性は未確認。"
+          "note": "記事13版の内部投稿リンク84件について対象スラッグと該当言語ファイルの有無を確認。NIST・NSA一次資料リンクを追加。全外部リンクの到達性、図の表示後確認、公開後確認は未実施。"
         }
       },
-      "summary": "公開鍵・共通鍵の役割、ショアの影響範囲、PQC安全性の根拠、MQ・符号ベース方式、QKD、ML-KEM、NIST標準化とリスク別移行案内を部分照合して修正。",
+      "summary": "公開鍵・共通鍵の役割、ショアの影響範囲、格子・MQ・符号問題の安全性表現、多変数署名、ハッシュ署名、NIST標準の用途と名称、NSA移行方針およびハイブリッド方式を各版で部分照合して修正。",
       "limitations": [
         "Codex (AI) による部分校閲。ネイティブ言語編集者による確認は未実施。",
-        "記事全体の意味・用語・数式・コード・リンクの照合、Mermaid描画確認と公開後確認は未完了。"
+        "記事全体の全段落照合、Mermaid図のブラウザ描画、全外部リンクの到達性、公開後確認は未完了。"
       ]
     },
     "post/post-quantum-cryptography/index.id.md": {
       "source": "post/post-quantum-cryptography/index.md",
-      "sourceHash": "5b024d02b32a0019bde4e86996e36fbd5d83506ad08d95d50cc823739a3ba542",
-      "translationHash": "9c7b5e3cf99d5499da3c1c660e8508978cdd2a1b45df0469848977626f938f2b",
+      "sourceHash": "32be82869d13394e4dcc02ee81e0823a2fff77bcc1b8af8e38e3dbea6aa7d429",
+      "translationHash": "b2c91444b498614b961d0d627908d4e0828b926857e65f985b8860996afdf922",
       "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "部分範囲のみ。公開鍵と共通鍵、ショア、格子問題、NP困難性と個別方式、MQ・符号ベース方式、QKD、PQC実装形態、ML-KEM、NIST状況、リスク別移行を照合。記事全体は未確認。"
+          "note": "部分範囲のみ。公開鍵・共通鍵、ショア、格子問題、NP困難性と具体的方式、MQ署名、ハッシュ署名、ML-KEM/ML-DSA/SLH-DSA、HQC/FN-DSA、NSA移行方針とハイブリッド方式を照合。記事全体は未確認。"
         },
         "terminology": {
           "status": "checked",
-          "note": "格子点探索と最短・最近ベクトル問題、LWE、最悪ケース、MQ、シンドローム復号、McEliece、QKD、KEM/共有秘密、HQC/FALCON/FIPS 206の用語を対象節で照合。その他は未確認。"
+          "note": "最短・最近ベクトル、LWE、最悪ケース、MQ、シンドローム復号、McEliece、ステートレス署名、KEM/共有秘密、FIPS 203/204/205/206、CNSA 2.0/NSSの用語を対象範囲で照合。"
         },
         "mathematics": {
-          "status": "not_applicable",
-          "note": "今回確認した説明範囲に数式はない。記事中の格子・符号理論などの説明は未確認。"
+          "status": "checked",
+          "note": "格子問題、MQ、シンドローム復号の複雑性表現と最悪ケース・具体的暗号分布の区別を確認して修正。数式の掲載なし。その他の数学説明は未確認。"
         },
         "code": {
-          "status": "not_applicable",
-          "note": "今回確認した段落にコードはない。Mermaid図を含む記事全体のコード・図の照合は未実施。"
+          "status": "checked",
+          "note": "13版それぞれにMermaid図が1つあり、グラフ方向・ノード参照・FIPS分類の構造を確認。ブラウザ上の描画確認は未実施。実行コードの掲載なし。"
         },
         "links": {
           "status": "checked",
-          "note": "誤って暗号資産記事へ向いていたCrypto語リンクを除去し、ショアの記事とNIST一次資料へのリンクを各版で確認。その他の内部リンク、図中リンク、公開後の到達性は未確認。"
+          "note": "記事13版の内部投稿リンク84件について対象スラッグと該当言語ファイルの有無を確認。NIST・NSA一次資料リンクを追加。全外部リンクの到達性、図の表示後確認、公開後確認は未実施。"
         }
       },
-      "summary": "公開鍵・共通鍵の役割、ショアの影響範囲、PQC安全性の根拠、MQ・符号ベース方式、QKD、ML-KEM、NIST標準化とリスク別移行案内を部分照合して修正。",
+      "summary": "公開鍵・共通鍵の役割、ショアの影響範囲、格子・MQ・符号問題の安全性表現、多変数署名、ハッシュ署名、NIST標準の用途と名称、NSA移行方針およびハイブリッド方式を各版で部分照合して修正。",
       "limitations": [
         "Codex (AI) による部分校閲。ネイティブ言語編集者による確認は未実施。",
-        "記事全体の意味・用語・数式・コード・リンクの照合、Mermaid描画確認と公開後確認は未完了。"
+        "記事全体の全段落照合、Mermaid図のブラウザ描画、全外部リンクの到達性、公開後確認は未完了。"
       ]
     },
     "post/post-quantum-cryptography/index.ko.md": {
       "source": "post/post-quantum-cryptography/index.md",
-      "sourceHash": "5b024d02b32a0019bde4e86996e36fbd5d83506ad08d95d50cc823739a3ba542",
-      "translationHash": "894b1317b05c06da82343c03634558676c3d47a2d012babac75ca087315f746e",
+      "sourceHash": "32be82869d13394e4dcc02ee81e0823a2fff77bcc1b8af8e38e3dbea6aa7d429",
+      "translationHash": "c7acde4aad29ea412ae24d94271d94f7364e0af33428a0aa70247b91eb64dc77",
       "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "部分範囲のみ。公開鍵と共通鍵、ショア、格子問題、NP困難性と個別方式、MQ・符号ベース方式、QKD、PQC実装形態、ML-KEM、NIST状況、リスク別移行を照合。記事全体は未確認。"
+          "note": "部分範囲のみ。公開鍵・共通鍵、ショア、格子問題、NP困難性と具体的方式、MQ署名、ハッシュ署名、ML-KEM/ML-DSA/SLH-DSA、HQC/FN-DSA、NSA移行方針とハイブリッド方式を照合。記事全体は未確認。"
         },
         "terminology": {
           "status": "checked",
-          "note": "格子点探索と最短・最近ベクトル問題、LWE、最悪ケース、MQ、シンドローム復号、McEliece、QKD、KEM/共有秘密、HQC/FALCON/FIPS 206の用語を対象節で照合。その他は未確認。"
+          "note": "最短・最近ベクトル、LWE、最悪ケース、MQ、シンドローム復号、McEliece、ステートレス署名、KEM/共有秘密、FIPS 203/204/205/206、CNSA 2.0/NSSの用語を対象範囲で照合。"
         },
         "mathematics": {
-          "status": "not_applicable",
-          "note": "今回確認した説明範囲に数式はない。記事中の格子・符号理論などの説明は未確認。"
+          "status": "checked",
+          "note": "格子問題、MQ、シンドローム復号の複雑性表現と最悪ケース・具体的暗号分布の区別を確認して修正。数式の掲載なし。その他の数学説明は未確認。"
         },
         "code": {
-          "status": "not_applicable",
-          "note": "今回確認した段落にコードはない。Mermaid図を含む記事全体のコード・図の照合は未実施。"
+          "status": "checked",
+          "note": "13版それぞれにMermaid図が1つあり、グラフ方向・ノード参照・FIPS分類の構造を確認。ブラウザ上の描画確認は未実施。実行コードの掲載なし。"
         },
         "links": {
           "status": "checked",
-          "note": "誤って暗号資産記事へ向いていたCrypto語リンクを除去し、ショアの記事とNIST一次資料へのリンクを各版で確認。その他の内部リンク、図中リンク、公開後の到達性は未確認。"
+          "note": "記事13版の内部投稿リンク84件について対象スラッグと該当言語ファイルの有無を確認。NIST・NSA一次資料リンクを追加。全外部リンクの到達性、図の表示後確認、公開後確認は未実施。"
         }
       },
-      "summary": "公開鍵・共通鍵の役割、ショアの影響範囲、PQC安全性の根拠、MQ・符号ベース方式、QKD、ML-KEM、NIST標準化とリスク別移行案内を部分照合して修正。",
+      "summary": "公開鍵・共通鍵の役割、ショアの影響範囲、格子・MQ・符号問題の安全性表現、多変数署名、ハッシュ署名、NIST標準の用途と名称、NSA移行方針およびハイブリッド方式を各版で部分照合して修正。",
       "limitations": [
         "Codex (AI) による部分校閲。ネイティブ言語編集者による確認は未実施。",
-        "記事全体の意味・用語・数式・コード・リンクの照合、Mermaid描画確認と公開後確認は未完了。"
+        "記事全体の全段落照合、Mermaid図のブラウザ描画、全外部リンクの到達性、公開後確認は未完了。"
       ]
     },
     "post/post-quantum-cryptography/index.pt.md": {
       "source": "post/post-quantum-cryptography/index.md",
-      "sourceHash": "5b024d02b32a0019bde4e86996e36fbd5d83506ad08d95d50cc823739a3ba542",
-      "translationHash": "59fe5654fb1f9d774374c53a489f64b187d04749e07d1c89b391725278849126",
+      "sourceHash": "32be82869d13394e4dcc02ee81e0823a2fff77bcc1b8af8e38e3dbea6aa7d429",
+      "translationHash": "9dcabadb255bbf2cda13179ab2581883dcf177f27982c48089c6c404ec711601",
       "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "部分範囲のみ。公開鍵と共通鍵、ショア、格子問題、NP困難性と個別方式、MQ・符号ベース方式、QKD、PQC実装形態、ML-KEM、NIST状況、リスク別移行を照合。記事全体は未確認。"
+          "note": "部分範囲のみ。公開鍵・共通鍵、ショア、格子問題、NP困難性と具体的方式、MQ署名、ハッシュ署名、ML-KEM/ML-DSA/SLH-DSA、HQC/FN-DSA、NSA移行方針とハイブリッド方式を照合。記事全体は未確認。"
         },
         "terminology": {
           "status": "checked",
-          "note": "格子点探索と最短・最近ベクトル問題、LWE、最悪ケース、MQ、シンドローム復号、McEliece、QKD、KEM/共有秘密、HQC/FALCON/FIPS 206の用語を対象節で照合。その他は未確認。"
+          "note": "最短・最近ベクトル、LWE、最悪ケース、MQ、シンドローム復号、McEliece、ステートレス署名、KEM/共有秘密、FIPS 203/204/205/206、CNSA 2.0/NSSの用語を対象範囲で照合。"
         },
         "mathematics": {
-          "status": "not_applicable",
-          "note": "今回確認した説明範囲に数式はない。記事中の格子・符号理論などの説明は未確認。"
+          "status": "checked",
+          "note": "格子問題、MQ、シンドローム復号の複雑性表現と最悪ケース・具体的暗号分布の区別を確認して修正。数式の掲載なし。その他の数学説明は未確認。"
         },
         "code": {
-          "status": "not_applicable",
-          "note": "今回確認した段落にコードはない。Mermaid図を含む記事全体のコード・図の照合は未実施。"
+          "status": "checked",
+          "note": "13版それぞれにMermaid図が1つあり、グラフ方向・ノード参照・FIPS分類の構造を確認。ブラウザ上の描画確認は未実施。実行コードの掲載なし。"
         },
         "links": {
           "status": "checked",
-          "note": "誤って暗号資産記事へ向いていたCrypto語リンクを除去し、ショアの記事とNIST一次資料へのリンクを各版で確認。その他の内部リンク、図中リンク、公開後の到達性は未確認。"
+          "note": "記事13版の内部投稿リンク84件について対象スラッグと該当言語ファイルの有無を確認。NIST・NSA一次資料リンクを追加。全外部リンクの到達性、図の表示後確認、公開後確認は未実施。"
         }
       },
-      "summary": "公開鍵・共通鍵の役割、ショアの影響範囲、PQC安全性の根拠、MQ・符号ベース方式、QKD、ML-KEM、NIST標準化とリスク別移行案内を部分照合して修正。",
+      "summary": "公開鍵・共通鍵の役割、ショアの影響範囲、格子・MQ・符号問題の安全性表現、多変数署名、ハッシュ署名、NIST標準の用途と名称、NSA移行方針およびハイブリッド方式を各版で部分照合して修正。",
       "limitations": [
         "Codex (AI) による部分校閲。ネイティブ言語編集者による確認は未実施。",
-        "記事全体の意味・用語・数式・コード・リンクの照合、Mermaid描画確認と公開後確認は未完了。"
+        "記事全体の全段落照合、Mermaid図のブラウザ描画、全外部リンクの到達性、公開後確認は未完了。"
       ]
     },
     "post/post-quantum-cryptography/index.ru.md": {
       "source": "post/post-quantum-cryptography/index.md",
-      "sourceHash": "5b024d02b32a0019bde4e86996e36fbd5d83506ad08d95d50cc823739a3ba542",
-      "translationHash": "a0c03e3e4068fbe88f4d7e92acb13176f7924ec919ad3914ac11b61c6f4f1cd5",
+      "sourceHash": "32be82869d13394e4dcc02ee81e0823a2fff77bcc1b8af8e38e3dbea6aa7d429",
+      "translationHash": "31a5daa19443c6e5a68caac4d2741afee1a1bc7e40adbb289dfd0684288d3307",
       "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "部分範囲のみ。公開鍵と共通鍵、ショア、格子問題、NP困難性と個別方式、MQ・符号ベース方式、QKD、PQC実装形態、ML-KEM、NIST状況、リスク別移行を照合。記事全体は未確認。"
+          "note": "部分範囲のみ。公開鍵・共通鍵、ショア、格子問題、NP困難性と具体的方式、MQ署名、ハッシュ署名、ML-KEM/ML-DSA/SLH-DSA、HQC/FN-DSA、NSA移行方針とハイブリッド方式を照合。記事全体は未確認。"
         },
         "terminology": {
           "status": "checked",
-          "note": "格子点探索と最短・最近ベクトル問題、LWE、最悪ケース、MQ、シンドローム復号、McEliece、QKD、KEM/共有秘密、HQC/FALCON/FIPS 206の用語を対象節で照合。その他は未確認。"
+          "note": "最短・最近ベクトル、LWE、最悪ケース、MQ、シンドローム復号、McEliece、ステートレス署名、KEM/共有秘密、FIPS 203/204/205/206、CNSA 2.0/NSSの用語を対象範囲で照合。"
         },
         "mathematics": {
-          "status": "not_applicable",
-          "note": "今回確認した説明範囲に数式はない。記事中の格子・符号理論などの説明は未確認。"
+          "status": "checked",
+          "note": "格子問題、MQ、シンドローム復号の複雑性表現と最悪ケース・具体的暗号分布の区別を確認して修正。数式の掲載なし。その他の数学説明は未確認。"
         },
         "code": {
-          "status": "not_applicable",
-          "note": "今回確認した段落にコードはない。Mermaid図を含む記事全体のコード・図の照合は未実施。"
+          "status": "checked",
+          "note": "13版それぞれにMermaid図が1つあり、グラフ方向・ノード参照・FIPS分類の構造を確認。ブラウザ上の描画確認は未実施。実行コードの掲載なし。"
         },
         "links": {
           "status": "checked",
-          "note": "誤って暗号資産記事へ向いていたCrypto語リンクを除去し、ショアの記事とNIST一次資料へのリンクを各版で確認。その他の内部リンク、図中リンク、公開後の到達性は未確認。"
+          "note": "記事13版の内部投稿リンク84件について対象スラッグと該当言語ファイルの有無を確認。NIST・NSA一次資料リンクを追加。全外部リンクの到達性、図の表示後確認、公開後確認は未実施。"
         }
       },
-      "summary": "公開鍵・共通鍵の役割、ショアの影響範囲、PQC安全性の根拠、MQ・符号ベース方式、QKD、ML-KEM、NIST標準化とリスク別移行案内を部分照合して修正。",
+      "summary": "公開鍵・共通鍵の役割、ショアの影響範囲、格子・MQ・符号問題の安全性表現、多変数署名、ハッシュ署名、NIST標準の用途と名称、NSA移行方針およびハイブリッド方式を各版で部分照合して修正。",
       "limitations": [
         "Codex (AI) による部分校閲。ネイティブ言語編集者による確認は未実施。",
-        "記事全体の意味・用語・数式・コード・リンクの照合、Mermaid描画確認と公開後確認は未完了。"
+        "記事全体の全段落照合、Mermaid図のブラウザ描画、全外部リンクの到達性、公開後確認は未完了。"
       ]
     },
     "post/post-quantum-cryptography/index.zh-cn.md": {
       "source": "post/post-quantum-cryptography/index.md",
-      "sourceHash": "5b024d02b32a0019bde4e86996e36fbd5d83506ad08d95d50cc823739a3ba542",
-      "translationHash": "9d7b70df0597f6ee197f38e9ae2d4cb21ec486bd7ea50559ebffa785916ebc91",
+      "sourceHash": "32be82869d13394e4dcc02ee81e0823a2fff77bcc1b8af8e38e3dbea6aa7d429",
+      "translationHash": "e927d5aadb9279e9df1a3e38afb23c325765dbe9725c681ff371dfe0153824d3",
       "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "部分範囲のみ。公開鍵と共通鍵、ショア、格子問題、NP困難性と個別方式、MQ・符号ベース方式、QKD、PQC実装形態、ML-KEM、NIST状況、リスク別移行を照合。記事全体は未確認。"
+          "note": "部分範囲のみ。公開鍵・共通鍵、ショア、格子問題、NP困難性と具体的方式、MQ署名、ハッシュ署名、ML-KEM/ML-DSA/SLH-DSA、HQC/FN-DSA、NSA移行方針とハイブリッド方式を照合。記事全体は未確認。"
         },
         "terminology": {
           "status": "checked",
-          "note": "格子点探索と最短・最近ベクトル問題、LWE、最悪ケース、MQ、シンドローム復号、McEliece、QKD、KEM/共有秘密、HQC/FALCON/FIPS 206の用語を対象節で照合。その他は未確認。"
+          "note": "最短・最近ベクトル、LWE、最悪ケース、MQ、シンドローム復号、McEliece、ステートレス署名、KEM/共有秘密、FIPS 203/204/205/206、CNSA 2.0/NSSの用語を対象範囲で照合。"
         },
         "mathematics": {
-          "status": "not_applicable",
-          "note": "今回確認した説明範囲に数式はない。記事中の格子・符号理論などの説明は未確認。"
+          "status": "checked",
+          "note": "格子問題、MQ、シンドローム復号の複雑性表現と最悪ケース・具体的暗号分布の区別を確認して修正。数式の掲載なし。その他の数学説明は未確認。"
         },
         "code": {
-          "status": "not_applicable",
-          "note": "今回確認した段落にコードはない。Mermaid図を含む記事全体のコード・図の照合は未実施。"
+          "status": "checked",
+          "note": "13版それぞれにMermaid図が1つあり、グラフ方向・ノード参照・FIPS分類の構造を確認。ブラウザ上の描画確認は未実施。実行コードの掲載なし。"
         },
         "links": {
           "status": "checked",
-          "note": "誤って暗号資産記事へ向いていたCrypto語リンクを除去し、ショアの記事とNIST一次資料へのリンクを各版で確認。その他の内部リンク、図中リンク、公開後の到達性は未確認。"
+          "note": "記事13版の内部投稿リンク84件について対象スラッグと該当言語ファイルの有無を確認。NIST・NSA一次資料リンクを追加。全外部リンクの到達性、図の表示後確認、公開後確認は未実施。"
         }
       },
-      "summary": "公開鍵・共通鍵の役割、ショアの影響範囲、PQC安全性の根拠、MQ・符号ベース方式、QKD、ML-KEM、NIST標準化とリスク別移行案内を部分照合して修正。",
+      "summary": "公開鍵・共通鍵の役割、ショアの影響範囲、格子・MQ・符号問題の安全性表現、多変数署名、ハッシュ署名、NIST標準の用途と名称、NSA移行方針およびハイブリッド方式を各版で部分照合して修正。",
       "limitations": [
         "Codex (AI) による部分校閲。ネイティブ言語編集者による確認は未実施。",
-        "記事全体の意味・用語・数式・コード・リンクの照合、Mermaid描画確認と公開後確認は未完了。"
+        "記事全体の全段落照合、Mermaid図のブラウザ描画、全外部リンクの到達性、公開後確認は未完了。"
       ]
     },
     "post/post-quantum-cryptography/index.zh-tw.md": {
       "source": "post/post-quantum-cryptography/index.md",
-      "sourceHash": "5b024d02b32a0019bde4e86996e36fbd5d83506ad08d95d50cc823739a3ba542",
-      "translationHash": "5f2a988560cff90c74f3e8e24ae0a64bfaf99092604b375a979a8c8edae5d3c0",
+      "sourceHash": "32be82869d13394e4dcc02ee81e0823a2fff77bcc1b8af8e38e3dbea6aa7d429",
+      "translationHash": "4737167ef5037600f4e11eecc09f73c5cfcc03089622c0266969bf1d8b033c18",
       "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "部分範囲のみ。公開鍵と共通鍵、ショア、格子問題、NP困難性と個別方式、MQ・符号ベース方式、QKD、PQC実装形態、ML-KEM、NIST状況、リスク別移行を照合。記事全体は未確認。"
+          "note": "部分範囲のみ。公開鍵・共通鍵、ショア、格子問題、NP困難性と具体的方式、MQ署名、ハッシュ署名、ML-KEM/ML-DSA/SLH-DSA、HQC/FN-DSA、NSA移行方針とハイブリッド方式を照合。記事全体は未確認。"
         },
         "terminology": {
           "status": "checked",
-          "note": "格子点探索と最短・最近ベクトル問題、LWE、最悪ケース、MQ、シンドローム復号、McEliece、QKD、KEM/共有秘密、HQC/FALCON/FIPS 206の用語を対象節で照合。その他は未確認。"
+          "note": "最短・最近ベクトル、LWE、最悪ケース、MQ、シンドローム復号、McEliece、ステートレス署名、KEM/共有秘密、FIPS 203/204/205/206、CNSA 2.0/NSSの用語を対象範囲で照合。"
         },
         "mathematics": {
-          "status": "not_applicable",
-          "note": "今回確認した説明範囲に数式はない。記事中の格子・符号理論などの説明は未確認。"
+          "status": "checked",
+          "note": "格子問題、MQ、シンドローム復号の複雑性表現と最悪ケース・具体的暗号分布の区別を確認して修正。数式の掲載なし。その他の数学説明は未確認。"
         },
         "code": {
-          "status": "not_applicable",
-          "note": "今回確認した段落にコードはない。Mermaid図を含む記事全体のコード・図の照合は未実施。"
+          "status": "checked",
+          "note": "13版それぞれにMermaid図が1つあり、グラフ方向・ノード参照・FIPS分類の構造を確認。ブラウザ上の描画確認は未実施。実行コードの掲載なし。"
         },
         "links": {
           "status": "checked",
-          "note": "誤って暗号資産記事へ向いていたCrypto語リンクを除去し、ショアの記事とNIST一次資料へのリンクを各版で確認。その他の内部リンク、図中リンク、公開後の到達性は未確認。"
+          "note": "記事13版の内部投稿リンク84件について対象スラッグと該当言語ファイルの有無を確認。NIST・NSA一次資料リンクを追加。全外部リンクの到達性、図の表示後確認、公開後確認は未実施。"
         }
       },
-      "summary": "公開鍵・共通鍵の役割、ショアの影響範囲、PQC安全性の根拠、MQ・符号ベース方式、QKD、ML-KEM、NIST標準化とリスク別移行案内を部分照合して修正。",
+      "summary": "公開鍵・共通鍵の役割、ショアの影響範囲、格子・MQ・符号問題の安全性表現、多変数署名、ハッシュ署名、NIST標準の用途と名称、NSA移行方針およびハイブリッド方式を各版で部分照合して修正。",
       "limitations": [
         "Codex (AI) による部分校閲。ネイティブ言語編集者による確認は未実施。",
-        "記事全体の意味・用語・数式・コード・リンクの照合、Mermaid描画確認と公開後確認は未完了。"
+        "記事全体の全段落照合、Mermaid図のブラウザ描画、全外部リンクの到達性、公開後確認は未完了。"
       ]
     }
   }

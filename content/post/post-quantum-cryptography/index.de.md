@@ -71,14 +71,14 @@ Viele der derzeit vom NIST standardisierten Algorithmen (wie ML-KEM und ML-DSA) 
 
 ### 2. Hash-basierte Kryptographie (Hash-based Cryptography)
 
-Die hashbasierte Kryptographie ist ein auf digitale Signaturen spezialisierter PQC-Algorithmus. Die Grundlage ihrer Sicherheit hängt ausschließlich von der Kollisionsresistenz und Einwegfunktion sicherer "kryptographischer Hash-Funktionen" wie SHA-2 und SHA-3 ab.
+Hashbasierte Verfahren werden vor allem für digitale Signaturen eingesetzt und stützen sich auf Sicherheitseigenschaften kryptografischer Hashfunktionen. Das ist jedoch kein bedingungsloser Sicherheitsbeweis; die Sicherheit hängt von der verwendeten Hashfunktion, der konkreten Konstruktion, den Parametern und der Implementierung ab.
 
 **Überblick über die Funktionsweise:** 
 Der Ausgangspunkt ist ein Einweg-Signaturschema (One-Time-Signatur), das nur einmal verwendet werden kann, genannt "Lamport-Signatur". Durch die Bündelung dieser mit einer baumartigen Datenstruktur, dem sogenannten "Merkle-Baum", wird es möglich, mehrere Signaturen mit einem einzigen Schlüsselpaar zu erstellen.
 
 **Vorteile:** 
-- Die Sicherheitsgrundlage ist extrem robust, mit einem starken Beweis, dass sie "sicher ist, solange die Hash-Funktion sicher ist".
-- Da es weniger Abhängigkeit von mathematischen Strukturen gibt, ist das Risiko, eine unerwartete Entschlüsselungsmethode zu finden, gering.
+- Bei manchen Konstruktionen lassen sich Sicherheitsargumente auf Eigenschaften der Hashfunktion zurückführen; sie müssen dennoch für konkrete Sicherheitsgrenzen und Implementierungen bewertet werden.
+- Sie bieten andere Sicherheitsannahmen als Gitterverfahren, schließen Risiken bei Hashfunktionen oder Signaturkonstruktionen aber nicht aus.
 
 **Nachteile:** 
 - Kann nicht für den Schlüsselaustausch (KEM) verwendet werden, nur für digitale Signaturen.
@@ -92,11 +92,11 @@ NIST standardisiert "SLH-DSA (ehemals SPHINCS+)" als zustandslose hashbasierte S
 Das allgemeine MQ-Problem, also das Lösen multivariater quadratischer Gleichungssysteme, ist je nach Formulierung NP-schwer. Diese Aussage betrifft jedoch den Worst Case und belegt nicht unmittelbar die Sicherheit eines konkreten Kryptosystems. Die praktische Bewertung hängt von der Erzeugung der Instanzen und öffentlichen Schlüssel, den Parametern und bekannten Angriffen ab. Frühere Vorschläge wie Rainbow wurden durch klassische Angriffe gebrochen.
 
 **Überblick über die Funktionsweise:** 
-Der Sender erstellt einen Chiffretext (Signatur), indem er Klartext (oder einen Hash-Wert) in eine komplexe Gleichung mit vielen Variablen einfügt, die als öffentlicher Schlüssel bereitgestellt wird. Der rechtmäßige Empfänger besitzt "verborgene Informationen (eine Trapdoor), die die Struktur der Gleichung in eine leicht lösbare Form umwandeln" als privaten Schlüssel und verwendet diesen zum Entschlüsseln (oder zur Signaturüberprüfung).
+Viele multivariate Verfahren sind Signaturverfahren. Bei einer typischen Konstruktion ermöglicht eine geheime Trapdoor das Lösen eines quadratischen Gleichungssystems zur Signaturerzeugung; die Gleichungen im öffentlichen Schlüssel dienen der Verifikation. Die Konstruktionen unterscheiden sich, daher dürfen Signaturerzeugung und Verschlüsselung von Klartext nicht gleichgesetzt werden.
 
 **Vorteile:** 
-- Sehr kleine Signaturgrößen.
-- Extrem schnelle Signaturüberprüfung. Geeignet für IoT-Geräte mit begrenzten Ressourcen.
+- Einige Konstruktionen ermöglichen kleine Signaturen; das gilt jedoch nicht für alle Verfahren.
+- Auch die Verifikationsgeschwindigkeit hängt von Verfahren und Implementierung ab; die Eignung für IoT muss Schlüssel- und Signaturgrößen sowie Rechenaufwand berücksichtigen.
 
 **Nachteile:** 
 - Die Größe des öffentlichen Schlüssels ist sehr groß (oft von mehreren Dutzend bis Hunderten von Kilobyte).
@@ -129,30 +129,29 @@ Im Jahr 2024 veröffentlichte NIST schließlich die folgenden drei Algorithmen a
 1. **FIPS 203: ML-KEM (früher: CRYSTALS-Kyber)** 
    - **Verwendung:** Key Encapsulation Mechanism (KEM) / Etablierung eines gemeinsamen Geheimnisses
    - **Basistechnologie:** Gitterbasierte Kryptographie (Module-LWE)
-   - **Eigenschaften:** FIPS 203 standardisiert ein KEM zur Etablierung eines gemeinsamen Geheimnisses. Das Kommunikationsprotokoll leitet daraus symmetrische Schlüssel zur Datenverschlüsselung ab. Der Standard kann die PQC-Einführung etwa in TLS und sicherem Messaging unterstützen.
+   - **Eigenschaften:** FIPS 203 standardisiert ein KEM zur Etablierung eines gemeinsamen Geheimnisses. Das Kommunikationsprotokoll leitet daraus symmetrische Schlüssel zur Datenverschlüsselung ab. Der Standard kann die PQC-Einführung etwa in TLS und sicherem Messaging unterstützen. [NIST FIPS 203](https://csrc.nist.gov/pubs/fips/203/final)
 
 2. **FIPS 204: ML-DSA (früher: CRYSTALS-Dilithium)** 
    - **Verwendung:** Digitale Signatur
-   - **Basistechnologie:** Gitterbasierte Kryptographie (Module-LWE)
-   - **Eigenschaften:** Der primäre Standard für digitale Signaturen. Es ermöglicht eine effiziente Verarbeitung und wird der neue Standard für alle elektronischen Signaturanwendungen sein, wie z. B. Software-Signaturen und Dokumentenauthentifizierung.
+   - **Basistechnologie:** Modulgitterbasierte digitale Signatur. [NIST FIPS 204](https://csrc.nist.gov/pubs/fips/204/final)
+   - **Eigenschaften:** FIPS 204 spezifiziert ML-DSA zum Erzeugen und Prüfen digitaler Signaturen. Der Einsatz etwa für Software- oder Dokumentensignaturen richtet sich nach Protokoll- und Produktunterstützung sowie den jeweiligen Anforderungen. [NIST FIPS 204](https://csrc.nist.gov/pubs/fips/204/final)
 
 3. **FIPS 205: SLH-DSA (früher: SPHINCS+)** 
    - **Verwendung:** Digitale Signatur
    - **Basistechnologie:** Hash-basierte Kryptographie (zustandslos)
-   - **Eigenschaften:** Spielt eine entscheidende Rolle, da es als Backup fungiert, falls in Zukunft Schwachstellen in der gitterbasierten Kryptographie entdeckt werden sollten. Die Signaturgröße ist größer, aber es eignet sich für Anwendungen, die eine langfristige Zuverlässigkeit erfordern.
+   - **Eigenschaften:** FIPS 205 spezifiziert die zustandslose, hashbasierte Signatur SLH-DSA und bietet neben ML-DSA eine anders aufgebaute Option. Sie wird entsprechend Signaturgröße, Leistung und Anwendungsanforderungen ausgewählt und ist kein pauschal garantierter Ersatz bei jeder Schwäche von Gitterverfahren. [NIST FIPS 205](https://csrc.nist.gov/pubs/fips/205/final)
 
 ### Das Streben nach weiterer Diversität
 
-Im März 2025 wählte NIST HQC als zusätzliche KEM zur Ergänzung des gitterbasierten ML-KEM aus; ein FIPS-Standard für HQC wird noch ausgearbeitet. Auch FALCON wird als FIPS 206 weiterentwickelt. Im Oktober 2026 veröffentlichte NIST mit IR 8547 einen Übergangsfahrplan, nach dem quantencomputerverwundbare Algorithmen bis 2035 schrittweise aus NIST-Standards entfernt werden sollen; Systeme mit hohem Risiko sollen früher umstellen. Siehe den [PQC-Status bei NIST](https://csrc.nist.gov/projects/post-quantum-cryptography) und die [Zusammenfassung zu IR 8547](https://csrc.nist.gov/News/2026/transition-to-pqc-standards-nist-ir-8547).
----
+Im März 2025 wählte NIST HQC als zusätzliches KEM zur Ergänzung von ML-KEM aus; der FIPS-Standard für HQC ist noch in Arbeit. Auch FN-DSA auf Basis von FALCON wird als FIPS 206 entwickelt. NIST IR 8547 vom Oktober 2026 sieht vor, quantenverwundbare Algorithmen bis 2035 schrittweise aus NIST-Standards zu entfernen und Hochrisikosysteme früher umzustellen. Siehe den [PQC-Status bei NIST](https://csrc.nist.gov/projects/post-quantum-cryptography) und die [Zusammenfassung zu IR 8547](https://csrc.nist.gov/News/2026/transition-to-pqc-standards-nist-ir-8547).
 
 ## Übergangsszenarien zur PQC und Herausforderungen: Die Bedeutung der "Crypto-Agility"
 
-Mit der Veröffentlichung formeller Standards durch das NIST werden Regierungsbehörden, Finanzinstitute und Technologieunternehmen auf der ganzen Welt den Übergang (Migration) vom bestehenden [RSA](https://kenji.blog/de/p/modern-cryptography-public-key-hash-signature/)/[ECC](/de/p/elliptic-curve-cryptography-math-cpp/) zur PQC ernsthaft einleiten. Richtlinien von Organisationen wie der NSA (National Security Agency) empfehlen ebenfalls einen baldigen Abschluss der Migration.
+Nach Veröffentlichung der NIST-Standards planen Organisationen die PQC-Migration entsprechend Einsatz und Risiko. Für die US-Nationalen Sicherheitssysteme (NSS) hat die NSA einen stufenweisen Wechsel zu CNSA 2.0 festgelegt und im Dezember 2026 dazu aufgerufen, Inventarisierung kryptografischer Abhängigkeiten und Modernisierungspläne zu beschleunigen. Diese Vorgaben gelten für NSS; andere Organisationen richten sich nach den für sie geltenden Regeln, Standards und Risiken. Siehe den [CNSA-2.0-Plan der NSA](https://www.nsa.gov/Resources/CNSA-Suite/) und die [NSA-Empfehlung zur Migration](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/).
 
 ### Annahme eines hybriden Ansatzes
 
-Da PQC-Algorithmen neu sind, haben sie im Vergleich zur klassischen Kryptographie nicht den "Test der Zeit" bestanden. Um das Risiko von Fehlern in der Implementierung oder der Entdeckung neuer Angriffsmethoden zu berücksichtigen, wird während der Übergangsphase ein **"hybrider Ansatz"** empfohlen. Hierbei wird ein bewährtes bestehendes Kryptosystem (z. B. ECDHE) mit einem neuen PQC (z. B. ML-KEM) für den Schlüsselaustausch kombiniert. Derzeit schreitet die probeweise Einführung dieses Ansatzes in großen Browsern und Cloud-Diensten rasant voran.
+Ein hybrides Verfahren kombiniert für dieselbe Funktion klassische Kryptografie und PQC. Unterstützt das Protokoll es, kann beispielsweise ECDHE mit ML-KEM zur Schlüsselvereinbarung kombiniert werden. Eine sorgfältig konstruierte Kombination kann Sicherheit bewahren, falls eines der Verfahren gebrochen wird; sie erhöht jedoch die Komplexität von Aushandlung, Implementierung und Interoperabilität sowie das Fehlerrisiko. Die NSA verlangt von NSS nicht pauschal hybrid zertifizierte Produkte; die Entscheidung richtet sich nach Standards und Interoperabilitätsanforderungen. [NSA-FAQ zu CNSA 2.0](https://www.nsa.gov/Portals/75/documents/CNSA%20Suite%20documents%2009-2026/CSI_CNSA_2.0_FAQ_.pdf)
 
 ### Erreichen von Crypto-Agility (Kryptographische Agilität)
 
