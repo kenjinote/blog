@@ -207,11 +207,11 @@ function makeCaretaker(targetCap) {
 
 1. <strong>seL4 形式化验证微内核</strong>：全球首个拥有完整 Isabelle/HOL 机器证明的操作系统微内核。seL4 内核实行零环境权限，所有内核资源（线程控制块 TCB、虚拟地址空间 VSpace、IPC 端点、物理内存页帧）均只能通过线程 <strong>CSpace（CNode 表）</strong>中的能力句柄访问。通过 `seL4_CNode_Mint` 可对能力进行权限位掩码衰减或附加不可伪造的身份徽章（Badge），并通过内核维护的<strong>能力派生树（CDT）</strong>执行传递性撤销 `seL4_CNode_Revoke`。
 2. <strong>FreeBSD Capsicum 沙箱框架</strong>：由剑桥大学与 Google 研发，将标准 UNIX 文件描述符（`fd`）提升为真正的能力。进程调用 `cap_enter()` 进入能力模式后，内核将无条件拦截所有访问全局命名空间的系统调用（如 `open()`、`connect()`、`bind()`，返回 `ECAPMODE` 错误）。进程只能操作已持有的文件描述符，并通过 `openat(dir_fd, "sub/file", ...)` 在受限子目录内进行相对查找（严禁 `".."` 逃逸），同时利用 `cap_rights_limit(fd, &rights)` 细粒度剥离超过 60 种描述符权限位。
-3. <strong>CHERI 与 ARM Morello 硅片级硬件能力指针</strong>：由剑桥大学与 SRI 联合设计、ARM 在 <strong>Morello</strong> 处理器（7nm 四核架构）及 <strong>CHERIoT-RISC-V</strong> 中流片实现的硬件架构。CHERI 将传统的 64 位整数指针替换为 <strong>128 位硬件能力寄存器 + 1 位带外有效性标签（Tag Bit）</strong>：
-
+3. <strong>CHERI 硬件能力</strong>：CHERI 将指针与边界、权限等元数据关联，并通过硬件机制保护能力的完整性。能力宽度是该架构原生指针宽度的两倍：64 位架构为 128 位，32 位架构为 64 位。另有一个独立的 1 位有效性标签，由普通可寻址数据之外的架构状态维护。例如，CHERIoT 使用 32 位地址和 64 位能力。
 $$
-\underbrace{\text{Tag (1 bit)}}_{\text{硬件防伪标签位}} \;\Big|\; \underbrace{\text{Permissions (18 bits)}}_{\text{读写执行权限掩码}} \;\Big|\; \underbrace{\text{Object Type (18 bits)}}_{\text{硬件封装类型}} \;\Big|\; \underbrace{\text{Compressed Bounds (28 bits)}}_{\text{浮点压缩基址与上界 [Base, Top)}} \;\Big|\; \underbrace{\text{Address Cursor (64 bits)}}_{\text{64位虚拟地址游标}}
+\underbrace{\text{Validity tag (1 bit)}}_{\text{out-of-band, non-addressable}} \qquad
+\underbrace{\text{Capability payload (64 or 128 bits)}}_{\text{address + architecture-specific metadata}}
 $$
+这是概念图，并非通用的位布局：元数据字段和边界压缩会随 CHERI 实现及架构而变化。内存标签的粒度和实现方式也可能不同。边界与权限检查有助于阻止越界访问，但不能消除所有内存安全错误。详情请参阅 [CHERI C/C++ Programming Guide](https://ctsrd-cheri.github.io/cheri-c-programming/background/cheri-capabilities.html)。
 
-每次内存加载、存储或取指时，CPU 在单周期内并行校验地址游标是否严格位于 `[Base, Top)` 区间内且符合权限掩码；若程序试图用普通整数指令篡改内存中的能力字节，内存控制器硬件会自动将该地址的 1 位带外 Tag 清零，使伪造的指针彻底无法解引用，从物理硅片层面根除了缓冲区溢出与 ROP 攻击。
 4. <strong>WebAssembly WASI 与云端 Macaroons</strong>：WebAssembly 模块默认处于零环境权限沙箱中，WASI 运行时要求宿主显式注入预打开的目录能力描述符（如 `--dir /var/app/data`），模块无法打开任何未授权路径。而在分布式云微服务中，Google 提出的 <strong>Macaroons</strong> 利用嵌套 HMAC 链式签名实现了无需中央数据库协助的客户端自主权限衰减（附加时间、IP、只读等上下文限制条件 Caveats），成为现代零信任云架构的核心基石。

@@ -207,11 +207,11 @@ function makeCaretaker(targetCap) {
 
 1. <strong>seL4 形式化驗證微核心</strong>：全球首個擁有完整 Isabelle/HOL 機器證明的作業系統微核心。seL4 核心實行零環境權限，所有核心資源（執行緒控制區塊 TCB、虛擬位址空間 VSpace、IPC 端點、實體記憶體頁框）均只能透過執行緒 <strong>CSpace（CNode 表）</strong>中的能力控制代碼存取。透過 `seL4_CNode_Mint` 可對能力進行權限位元遮罩衰減或附加不可偽造的身分徽章（Badge），並透過核心維護的<strong>能力派生樹（CDT）</strong>執行傳遞性撤銷 `seL4_CNode_Revoke`。
 2. <strong>FreeBSD Capsicum 沙箱框架</strong>：由劍橋大學與 Google 研發，將標準 UNIX 檔案描述元（`fd`）提升為真正的能力。行程呼叫 `cap_enter()` 進入能力模式後，核心將無條件攔截所有存取全域命名空間的系統呼叫（如 `open()`、`connect()`、`bind()`，回傳 `ECAPMODE` 錯誤）。行程只能操作已持有的檔案描述元，並透過 `openat(dir_fd, "sub/file", ...)` 在受限子目錄內進行相對查找（嚴禁 `".."` 逃逸），同時利用 `cap_rights_limit(fd, &rights)` 細粒度剝離超過 60 種描述元權限位元。
-3. <strong>CHERI 與 ARM Morello 矽晶片級硬體能力指標</strong>：由劍橋大學與 SRI 聯合設計、ARM 在 <strong>Morello</strong> 處理器（7nm 四核心架構）及 <strong>CHERIoT-RISC-V</strong> 中實現的硬體架構。CHERI 將傳統的 64 位元整數指標替換為 <strong>128 位元硬體能力暫存器 + 1 位元帶外有效性標籤（Tag Bit）</strong>：
-
+3. <strong>CHERI 硬體能力</strong>：CHERI 將指標與界限、權限等中繼資料關聯，並透過硬體機制保護能力的完整性。能力寬度是該架構原生指標寬度的兩倍：64 位元架構為 128 位元，32 位元架構為 64 位元。另有一個獨立的 1 位元有效性標籤，由一般可定址資料之外的架構狀態維護。例如，CHERIoT 使用 32 位元位址和 64 位元能力。
 $$
-\underbrace{\text{Tag (1 bit)}}_{\text{硬體防偽標籤位元}} \;\Big|\; \underbrace{\text{Permissions (18 bits)}}_{\text{讀寫執行權限遮罩}} \;\Big|\; \underbrace{\text{Object Type (18 bits)}}_{\text{硬體封裝類型}} \;\Big|\; \underbrace{\text{Compressed Bounds (28 bits)}}_{\text{浮點壓縮基底與上界 [Base, Top)}} \;\Big|\; \underbrace{\text{Address Cursor (64 bits)}}_{\text{64位元虛擬位址游標}}
+\underbrace{\text{Validity tag (1 bit)}}_{\text{out-of-band, non-addressable}} \qquad
+\underbrace{\text{Capability payload (64 or 128 bits)}}_{\text{address + architecture-specific metadata}}
 $$
+這是概念圖，並非通用的位元配置：中繼資料欄位和界限壓縮會隨 CHERI 實作及架構而異。記憶體標籤的粒度和實作方式也可能不同。界限與權限檢查有助於阻止越界存取，但無法消除所有記憶體安全錯誤。詳情請參閱 [CHERI C/C++ Programming Guide](https://ctsrd-cheri.github.io/cheri-c-programming/background/cheri-capabilities.html)。
 
-每次記憶體載入、儲存或取指時，CPU 在單週期內平行校驗位址游標是否嚴格位於 `[Base, Top)` 區間內且符合權限遮罩；若程式試圖用一般整數指令竄改記憶體中的能力位元組，記憶體控制器硬體會自動將該位址的 1 位元帶外 Tag 清零，使偽造的指標徹底無法解參照，從實體晶片層面根除了緩衝區溢位與 ROP 攻擊。
 4. <strong>WebAssembly WASI 與雲端 Macaroons</strong>：WebAssembly 模組預設處於零環境權限沙箱中，WASI 執行期要求宿主顯式注入預先開啟的目錄能力描述元（如 `--dir /var/app/data`），模組無法開啟任何未授權路徑。而在分散式雲端微服務中，Google 提出的 <strong>Macaroons</strong> 利用巢狀 HMAC 鏈式簽章實現了無需中央資料庫協助的用戶端自主權限衰減（附加時間、IP、唯讀等脈絡限制條件 Caveats），成為現代零信任雲端架構的核心基石。

@@ -441,16 +441,12 @@ That is the mission of <strong>CHERI (Capability Hardware Enhanced RISC Instruct
 
 In conventional 64-bit architectures (x86-64, AArch64, RISC-V), a C/C++ pointer is just a 64-bit integer (`uintptr_t`). Any integer can be cast to a pointer, incrementing a pointer past the end of an array silently steps into adjacent memory (buffer overflow), and corrupting a return address on the stack hijacks control flow (ROP/JOP).
 
-CHERI replaces architectural pointers with <strong>128-bit Hardware Capabilities plus a 1-bit Out-of-Band Validity Tag</strong>:
-
+3. <strong>CHERI hardware capabilities</strong>: CHERI associates pointers with metadata such as bounds and permissions, and uses hardware mechanisms to protect capability integrity. A capability is twice the width of the architecture’s native pointer: 128 bits on a 64-bit architecture and 64 bits on a 32-bit architecture. A separate 1-bit validity tag is maintained outside ordinary addressable data. For example, CHERIoT uses 32-bit addresses and 64-bit capabilities.
 $$
-\underbrace{\text{Tag (1 bit)}}_{\text{Hardware Provenance Bit}} \;\Big|\; \underbrace{\text{Permissions (18 bits)}}_{\text{Load, Store, Exec, Cap-RW}} \;\Big|\; \underbrace{\text{Object Type (18 bits)}}_{\text{Hardware Seal / Unseal}} \;\Big|\; \underbrace{\text{Compressed Bounds (28 bits)}}_{\text{Floating-Point Base & Top}} \;\Big|\; \underbrace{\text{Address Cursor (64 bits)}}_{\text{64-bit Virtual Address}}
+\underbrace{\text{Validity tag (1 bit)}}_{\text{out-of-band, non-addressable}} \qquad
+\underbrace{\text{Capability payload (64 or 128 bits)}}_{\text{address + architecture-specific metadata}}
 $$
-
-CHERI enforces three hardware invariants directly in silicon:
-1. <strong>Single-Cycle Spatial Bounds & Permission Checking</strong>: Whenever a capability register (`c0`–`c31`) is dereferenced by a load, store, or instruction fetch, the CPU verifies in parallel that the 64-bit cursor lies strictly within `[Base, Top)` and that the Permissions mask allows the operation. Stepping even one byte out of bounds triggers an immediate hardware `SIGPROT` fault.
-2. <strong>1-Bit Out-of-Band Tag Memory (No Forgery)</strong>: Every aligned 128-bit word in DRAM has an associated 1-bit <strong>Tag</strong> stored in dedicated tag memory (inaccessible to normal data instructions). The tag is `1` *if and only if* the 128-bit value was derived from a valid capability via a legitimate capability instruction. If a program overwrites even a single byte of a capability in memory using an integer `store` instruction, <strong>the memory controller hardware automatically clears the Tag bit to `0`</strong>, rendering the forged pointer un-dereferenceable!
-3. <strong>Hardware Monotonicity</strong>: Instructions like `CSetBounds` and `CAndPerm` can only <strong>narrow</strong> the bounds `[Base, Top)` or <strong>remove</strong> permission bits; no unprivileged instruction can ever widen bounds or add permissions. When `malloc(128)` allocates a buffer from its heap capability, it executes `CSetBounds` to return a pointer physically locked to those exact 128 bytes. Even a buggy C library function cannot read or write a single byte outside the buffer passed to it!
+This is a conceptual diagram, not a universal bit layout: metadata fields and bounds compression vary by CHERI implementation and architecture. The granularity and implementation of in-memory tags also vary. Bounds and permission checks help prevent out-of-bounds accesses, but do not eliminate every memory-safety bug. See the [CHERI C/C++ Programming Guide](https://ctsrd-cheri.github.io/cheri-c-programming/background/cheri-capabilities.html) for details.
 
 ### 6.3 WebAssembly (WASI), Hardened JavaScript (SES), and Macaroons
 

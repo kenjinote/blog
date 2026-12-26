@@ -3,23 +3,23 @@
   "reviews": {
     "post/capability-based-security-acls-confused-deputy-problem-object-capabilities-least-privilege/index.fr.md": {
       "source": "post/capability-based-security-acls-confused-deputy-problem-object-capabilities-least-privilege/index.ja.md",
-      "sourceHash": "0133f8ffadabcea0fc4b4e72c5c2d372a5d6b7cb0fe338125817a71619874fe8",
-      "translationHash": "797882f15cf3921ff4602bfcbd2c0b286cb8a13499b0abbfbd0240d7e35a894f",
-      "reviewedAt": "2026-11-28",
+      "sourceHash": "69005d95307e90c67cfcf92b754baf05be79d97f5683e92983b9c75f07bdbc77",
+      "translationHash": "bcbe16aabe922982635d1ded8544bc118b9a12763a68212f05551eae1096d2da",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the complete French article with the Japanese source across all 32 headings and through the conclusion. Expanded the former condensed translation to restore sections 3.3–3.5, OCap invariants and acquisition laws, all four delegation/attenuation/revocation patterns, and the detailed kernel, hardware, WASI, SES, and Macaroon sections. Expanded kernel sections to retain the source details on seL4 Badges, Capsicum ECAPMODE/openat confinement and fine-grained rights, and Fuchsia handle size/rights."
+          "note": "Compared the complete French article with the Japanese source across all 32 headings and through the conclusion. Expanded the former condensed translation to restore sections 3.3–3.5, OCap invariants and acquisition laws, all four delegation/attenuation/revocation patterns, and the detailed kernel, hardware, WASI, SES, and Macaroon sections. Expanded kernel sections to retain the source details on seL4 Badges, Capsicum ECAPMODE/openat confinement and fine-grained rights, and Fuchsia handle size/rights. Supplemental re-review dated 2026-12-26 corrected the CHERI width distinction (64-bit capabilities on CHERIoT versus 128-bit on 64-bit architectures), removed universal field-width claims, and aligned the explanation of bounds/permission enforcement with the Japanese source."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked French terms for ACL, autorité ambiante, désignation/autorité, capacité/OCap, POLA, TOCTOU, CSRF, SSRF, facette, Caretaker, membrane, Sealer/Unsealer, CSpace, seL4, Capsicum, CHERI, WASI, SES, Macaroons, and Biscuit. Kept standard product/API names and code identifiers unchanged. Also aligned the illustrative access-right set with the Japanese source."
+          "note": "Checked French terms for ACL, autorité ambiante, désignation/autorité, capacité/OCap, POLA, TOCTOU, CSRF, SSRF, facette, Caretaker, membrane, Sealer/Unsealer, CSpace, seL4, Capsicum, CHERI, WASI, SES, Macaroons, and Biscuit. Kept standard product/API names and code identifiers unchanged. Also aligned the illustrative access-right set with the Japanese source. Supplemental CHERI terminology distinguishes the capability payload from its separate validity tag, and describes metadata and tag granularity as implementation-dependent."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Compared six displayed formulas: access-control matrix, ACL(o), CSpace(s), introduction rule, CHERI bit layout, and Macaroon HMAC chain. The CHERI layout clearly separates the 128-bit payload from the 1-bit out-of-band validity tag."
+          "note": "Compared six displayed formulas: access-control matrix, ACL(o), CSpace(s), introduction rule, CHERI bit layout, and Macaroon HMAC chain. The CHERI layout clearly separates the 128-bit payload from the 1-bit out-of-band validity tag. Replaced the unsupported fixed 18/18/28/64 field diagram with a conceptual payload/tag diagram; it intentionally does not claim a universal encoding."
         },
         "code": {
           "status": "checked",
@@ -27,15 +27,35 @@
         },
         "links": {
           "status": "checked",
-          "note": "Neither source nor translation contains Markdown link targets. Compared inline illustrative URLs and endpoints; live availability was not checked."
+          "note": "Neither source nor translation contains Markdown link targets. Compared inline illustrative URLs and endpoints; live availability was not checked. Added and checked the official CHERI C/C++ Programming Guide link for capability widths, tags, and implementation variation."
         }
       },
-      "summary": "Proofread the full French capability-security article against the Japanese source: 32 headings, six displayed formulas, three JavaScript code fences, two Mermaid diagrams, and content through the conclusion. Replaced the condensed translation with the omitted material and restored source alignment. Preserved additional Capsicum and Fuchsia implementation details during final comparison. Corrected the illustrative access-right set to match the source.",
+      "summary": "Proofread the full French capability-security article against the Japanese source: 32 headings, six displayed formulas, three JavaScript code fences, two Mermaid diagrams, and content through the conclusion. Replaced the condensed translation with the omitted material and restored source alignment. Preserved additional Capsicum and Fuchsia implementation details during final comparison. Corrected the illustrative access-right set to match the source. Supplemental CHERI review corrected capability widths, removed unsubstantiated implementation-specific encoding and absolute security claims, and synchronized this edition with the current Japanese source.",
       "limitations": [
         "Reviewer is AI (Codex), not a native French editor; native-speaker review remains useful for idiom and publication polish.",
         "This was a translation-fidelity review, not independent fact-checking of all historical, hardware, cryptographic, or security claims in the Japanese source.",
-        "Code was inspected but not run; Mermaid was inspected as text but not rendered. No site build, deployment, or public-page check was performed."
-      ]
+        "No full-site build, deployment, or public-page check was performed. A Hugo article-only content-slice build completed successfully and rendered all 13 existing routes; publication has not been checked.",
+        "The 2026-12-26 supplemental pass rechecked the CHERI subsection only. The prior article-wide alignment review is retained, but this record remains scope-incomplete and does not claim a new full-article fact check or native-speaker edit."
+      ],
+      "supplementalReview": {
+        "reviewedAt": "2026-12-26",
+        "scope": "CHERI subsection: capability width, out-of-band validity tag, architecture-specific metadata layout, bounds and permission claims, and official reference link.",
+        "sources": [
+          {
+            "title": "CHERI C/C++ Programming Guide — CHERI capabilities",
+            "url": "https://ctsrd-cheri.github.io/cheri-c-programming/background/cheri-capabilities.html",
+            "usedFor": "Capability width is twice the native pointer width (128 bits on 64-bit, 64 bits on 32-bit); separate 1-bit validity tag; layout varies by architecture; tags are maintained with capability-granularity memory."
+          },
+          {
+            "title": "CHERIoT Programmers Guide — Decomposing permissions in CHERIoT",
+            "url": "https://cheriot.org/book/cheriot-programmers-guide.pdf",
+            "usedFor": "CHERIoT has 32-bit addresses, 64-bit capabilities, and a separate validity tag."
+          }
+        ],
+        "limitations": "AI source-alignment and targeted fact-check of this subsection; no native-speaker review and no claim that all security claims elsewhere in the article were independently verified.",
+        "renderCheck": "Hugo v0.139.0 article-only content-slice build succeeded; output inspection verified all 13 existing article routes include the generic tag/payload diagram and exactly one official guide link. Full-site build was interrupted before completion."
+      },
+      "scopeIncomplete": true
     }
   }
 }

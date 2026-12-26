@@ -205,11 +205,11 @@ function makeCaretaker(targetCap) {
 
 1. <strong>형식 검증 마이크로커널 seL4</strong>: Isabelle/HOL 정리 증명기로 기능적 정확성과 무결성이 완벽히 수학적으로 증명된 최초의 OS 커널입니다. seL4는 주변 권한이 전혀 없으며, 스레드 제어 블록(TCB), 주소 공간(VSpace), IPC 엔드포인트, 물리 메모리 프레임 등 모든 자원은 스레드의 <strong>CSpace(CNode 테이블)</strong>에 저장된 역량을 통해서만 접근됩니다. `seL4_CNode_Mint`로 권한을 감쇠하거나 위조 불가능한 배지(Badge)를 부착하며, 커널 내 <strong>역량 파생 트리(CDT)</strong>를 통해 `seL4_CNode_Revoke`로 전이적 철회를 수행합니다.
 2. <strong>FreeBSD Capsicum 샌드박스</strong>: 케임브리지 대학교와 구글이 개발한 프레임워크로, UNIX 파일 디스크립터(`fd`)를 진정한 역량으로 승격시켰습니다. 프로세스가 `cap_enter()` 시스템 호출을 실행하면 커널은 전역 네임스페이스에 접근하는 모든 시스템 호출(`open()`, `connect()`, `bind()` 등)을 `ECAPMODE` 오류로 차단합니다. 이후 프로세스는 이미 보유한 파일 디스크립터와 `openat(dir_fd, ...)`를 통한 하위 상대 경로만 조작할 수 있으며, `cap_rights_limit(fd, &rights)`로 60여 개의 정밀한 권한 비트를 비가역적으로 축소합니다.
-3. <strong>실리콘 하드웨어 역량 포인터 CHERI와 ARM Morello</strong>: 케임브리지 대학교와 SRI가 설계하고 ARM이 <strong>Morello</strong> 프로세서 보드 및 <strong>CHERIoT-RISC-V</strong>로 구현한 하드웨어 아키텍처입니다. CHERI는 64비트 정수 포인터를 <strong>128비트 하드웨어 역량 + 1비트 대역 외 유효성 태그(Tag Bit)</strong>로 대체합니다.
-
+3. <strong>CHERI 하드웨어 역량</strong>: CHERI는 포인터에 경계와 권한 같은 메타데이터를 연결하고, 하드웨어 메커니즘으로 역량의 무결성을 보호합니다. 역량의 폭은 아키텍처의 기본 포인터 폭의 두 배로, 64비트 아키텍처에서는 128비트, 32비트 아키텍처에서는 64비트입니다. 별도의 1비트 유효성 태그는 일반적으로 주소 지정 가능한 데이터 바깥에서 관리됩니다. 예를 들어 CHERIoT는 32비트 주소와 64비트 역량을 사용합니다.
 $$
-\underbrace{\text{Tag (1 bit)}}_{\text{하드웨어 출처 태그}} \;\Big|\; \underbrace{\text{Permissions (18 bits)}}_{\text{로드/스토어/실행 권한}} \;\Big|\; \underbrace{\text{Object Type (18 bits)}}_{\text{하드웨어 봉인 타입}} \;\Big|\; \underbrace{\text{Compressed Bounds (28 bits)}}_{\text{압축된 경계 [Base, Top)}} \;\Big|\; \underbrace{\text{Address Cursor (64 bits)}}_{\text{64비트 가상 주소}}
+\underbrace{\text{Validity tag (1 bit)}}_{\text{out-of-band, non-addressable}} \qquad
+\underbrace{\text{Capability payload (64 or 128 bits)}}_{\text{address + architecture-specific metadata}}
 $$
+이 그림은 개념도이며 보편적인 비트 배치를 나타내지 않습니다. 메타데이터 필드와 경계 압축 방식은 CHERI 구현 및 아키텍처에 따라 다릅니다. 메모리 태그의 단위와 구현 방식도 달라질 수 있습니다. 경계 및 권한 검사는 범위 밖 접근을 막는 데 도움이 되지만 모든 메모리 안전성 오류를 없애지는 않습니다. 자세한 내용은 [CHERI C/C++ Programming Guide](https://ctsrd-cheri.github.io/cheri-c-programming/background/cheri-capabilities.html)를 참고하세요.
 
-CPU는 모든 메모리 접근 시 단일 사이클 내에 주소가 `[Base, Top)` 범위 내에 있는지와 권한 비트를 병렬 검증합니다. 일반 정수 스토어 명령어로 역량 메모리를 1바이트라도 덮어쓰면 하드웨어가 즉시 Tag 비트를 `0`으로 지워 포인터 위조와 버퍼 오버플로우, ROP 공격을 실리콘 수준에서 원천 봉쇄합니다.
 4. <strong>WebAssembly WASI와 클라우드 Macaroons</strong>: WASI 런타임은 전역 파일시스템 접근을 불허하며 호스트가 명시적으로 주입한 디렉터리 역량 디스크립터만 사용할 수 있습니다. 또한 분산 클라우드 환경에서 구글의 <strong>Macaroons</strong>는 연쇄 HMAC 서명을 통해 중앙 서버 조회 없이도 토큰 보유자가 스스로 조건(Caveats)을 추가해 권한을 감쇠할 수 있는 암호학적 역량을 제공합니다.

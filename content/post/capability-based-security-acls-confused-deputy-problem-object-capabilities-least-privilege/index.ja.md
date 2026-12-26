@@ -411,16 +411,12 @@ Google がゼロから設計した次世代OS <strong>Fuchsia</strong> のマイ
 ### 6.2 ハードウェア（半導体）によるケイパビリティ：CHERI と ARM Morello
 ソフトウェアやOSカーネルだけでなく、<strong>CPUの命令セットアーキテクチャ（ISA）とメモリ回路そのものをケイパビリティ化する</strong>壮大なプロジェクトが、ケンブリッジ大学と SRI International が主導し ARM 社がプロトタイプチップ <strong>ARM Morello</strong> として実装した <strong>CHERI（Capability Hardware Enhanced RISC Instructions）</strong> である。
 
-C / C++ 言語におけるメモリ安全性の欠如（バッファオーバーフロー、Use-After-Free、任意の整数からポインタへのキャスト）は、CPUが「単なる64ビット整数（アドレス指定）」をそのまま「メモリアクセス権限」として扱ってしまうことに起因している。CHERI は、CPUレジスタおよびメモリ上のすべてのポインタを <strong>128ビットのハードウェア・ケイパビリティ ＋ 1ビットの帯域外タグ（Tag Bit）</strong> に置き換える。
-
+3. <strong>CHERIのハードウェア・ケイパビリティ</strong>：CHERIはポインタに境界や権限などのメタデータを結び付け、偽造を防ぐためのハードウェア機構を備える。ケイパビリティのデータ幅はネイティブポインタ幅の2倍で、64ビット環境では128ビット、32ビット環境では64ビットとなる。これとは別に、正当性を示す1ビットのタグがあり、通常のアドレス可能なデータには含まれない。たとえばCHERIoTは32ビットアドレスと64ビット・ケイパビリティを用いる。
 $$
-\underbrace{\text{Tag (1 bit)}}_{\text{ハードウェア有効性ビット（メモリECC領域等で管理）}} \;\Big|\; \underbrace{\text{Permissions (18 bits)}}_{\text{Load / Store / Execute / Cap}} \;\Big|\; \underbrace{\text{Object Type (18 bits)}}_{\text{Sealing 用識別子}} \;\Big|\; \underbrace{\text{Compressed Bounds (28 bits)}}_{\text{下限 Base と上限 Top の浮動小数点圧縮}} \;\Big|\; \underbrace{\text{Address Cursor (64 bits)}}_{\text{現在の仮想メモリアドレス}}
+\underbrace{\text{Validity tag (1 bit)}}_{\text{out-of-band, non-addressable}} \qquad
+\underbrace{\text{Capability payload (64 or 128 bits)}}_{\text{address + architecture-specific metadata}}
 $$
-
-CHERI アーキテクチャは、シリコン回路レベルで以下の3つの絶対規則（ハードウェア不変条件）を強制する。
-1. <strong>境界検査（Bounds Checking in Silicon）</strong>：ポインタ（ケイパビリティレジスタ `c0`〜`c31`）を経由してロード／ストア／命令フェッチを行う際、CPUは1クロックサイクル内で現在の64ビットアドレスが `[Base, Top)` の範囲内に収まっているか、および Permissions ビットが該当操作を許可しているかを並列検査する。1バイトでも範囲外に出れば即座にハードウェア例外が発生し、バッファオーバーフローは物理的に不可能になる。
-2. <strong>タグによる偽造防止（Provenance Validity Tag）</strong>：128ビットのケイパビリティごとに、プログラマが直接書き換えることのできない <strong>1ビットの有効性タグ（Tag Bit）</strong> が物理DRAM上で紐づけられている。正当なケイパビリティ命令によって既存の有効なケイパビリティから派生した場合のみ `Tag = 1` が維持される。もし攻撃者が整数ストア命令（`str x0, [sp]`）でメモリ上のポインタ値を1バイトでも書き換えようとすると、<strong>メモリコントローラが自動的に `Tag = 0` にクリア</strong>し、そのポインタをデリファレンスした瞬間にCPUがトラップする。
-3. <strong>単調減少性（Monotonicity）</strong>：ハードウェア命令（`CSetBounds`, `CAndPerm`）は、既存のケイパビリティの境界 `[Base, Top)` を<strong>狭めること（減衰）</strong>や権限ビットを<strong>削ること</strong>はできるが、決して広げることはできない。例えば `malloc(64)` はヒープ全体のケイパビリティから 64バイトの境界に縮小したケイパビリティを返すため、呼び出し元が隣接するヒープチャンクを破壊することはハードウェア的に起こり得ない。
+この図は概念図であり、メタデータのビット配置や境界圧縮方式はCHERIの実装・アーキテクチャによって異なる。メモリ上のタグの粒度や実装方法も一律ではない。権限と境界の検査は範囲外アクセスを防ぐのに役立つが、あらゆるメモリ安全性の問題をなくすものではない。詳細は[CHERI C/C++ Programming Guide](https://ctsrd-cheri.github.io/cheri-c-programming/background/cheri-capabilities.html)を参照。
 
 ### 6.3 WebAssembly（WASI）、Hardened JavaScript、分散トークン Macaroons
 

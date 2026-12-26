@@ -3,23 +3,23 @@
   "reviews": {
     "post/capability-based-security-acls-confused-deputy-problem-object-capabilities-least-privilege/index.ar.md": {
       "source": "post/capability-based-security-acls-confused-deputy-problem-object-capabilities-least-privilege/index.ja.md",
-      "sourceHash": "0133f8ffadabcea0fc4b4e72c5c2d372a5d6b7cb0fe338125817a71619874fe8",
-      "translationHash": "857da565616a10bf029877203fc0f0af89a6d883db2a58cda1c7170a7b2859dd",
-      "reviewedAt": "2026-11-27",
+      "sourceHash": "69005d95307e90c67cfcf92b754baf05be79d97f5683e92983b9c75f07bdbc77",
+      "translationHash": "62657e2a3e0df0425cc2963e19a46fdb61d7cd7426fff9b24ca89d3210e91224",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the complete Arabic article with the Japanese source across all 32 headings, including the ACL/valet-key introduction, access-control matrix, full confused-deputy case and mitigations, OCap invariants and propagation laws, attenuation/revocation patterns, modern implementations, and practical conclusion. Added omitted source sections 3.3–3.5, OCap/POLA explanations, implementation details, and conclusion; no material section omission remains."
+          "note": "Compared the complete Arabic article with the Japanese source across all 32 headings, including the ACL/valet-key introduction, access-control matrix, full confused-deputy case and mitigations, OCap invariants and propagation laws, attenuation/revocation patterns, modern implementations, and practical conclusion. Added omitted source sections 3.3–3.5, OCap/POLA explanations, implementation details, and conclusion; no material section omission remains. Supplemental re-review dated 2026-12-26 corrected the CHERI width distinction (64-bit capabilities on CHERIoT versus 128-bit on 64-bit architectures), removed universal field-width claims, and aligned the explanation of bounds/permission enforcement with the Japanese source."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked ACL, Ambient Authority, Designation/Authority, Capability/OCap, POLA, TOCTOU, CSRF, SSRF, Facet, Caretaker, Membrane, Sealer/Unsealer, CSpace, seL4, Capsicum, CHERI, WASI, Macaroons and related Arabic terms. Corrected a corrupted Valet Key heading and aligned section 3.1 Home files license wording with the source."
+          "note": "Checked ACL, Ambient Authority, Designation/Authority, Capability/OCap, POLA, TOCTOU, CSRF, SSRF, Facet, Caretaker, Membrane, Sealer/Unsealer, CSpace, seL4, Capsicum, CHERI, WASI, Macaroons and related Arabic terms. Corrected a corrupted Valet Key heading and aligned section 3.1 Home files license wording with the source. Supplemental CHERI terminology distinguishes the capability payload from its separate validity tag, and describes metadata and tag granularity as implementation-dependent."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Rechecked all six displayed formula blocks against the revised Japanese source. The CHERI layout now distinguishes the 128-bit payload (permissions, object type, bounds, cursor) from the separate 1-bit out-of-band validity tag."
+          "note": "Rechecked all six displayed formula blocks against the revised Japanese source. The CHERI layout now distinguishes the 128-bit payload (permissions, object type, bounds, cursor) from the separate 1-bit out-of-band validity tag. Replaced the unsupported fixed 18/18/28/64 field diagram with a conceptual payload/tag diagram; it intentionally does not claim a universal encoding."
         },
         "code": {
           "status": "checked",
@@ -27,15 +27,35 @@
         },
         "links": {
           "status": "checked",
-          "note": "The Japanese source and Arabic translation contain no Markdown links, so there are no internal link destinations to verify."
+          "note": "The Japanese source and Arabic translation contain no Markdown links, so there are no internal link destinations to verify. Added and checked the official CHERI C/C++ Programming Guide link for capability widths, tags, and implementation variation."
         }
       },
-      "summary": "Proofread the complete Arabic capability-security article against the Japanese source: 32 headings, six displayed formula blocks, four executable-code blocks, and two Mermaid diagrams. Expanded omitted source sections, corrected wording and code/diagram alignment, and checked all content through the conclusion. Rechecked and synchronized the CHERI bit-layout correction in the Japanese source and all language files.",
+      "summary": "Proofread the complete Arabic capability-security article against the Japanese source: 32 headings, six displayed formula blocks, four executable-code blocks, and two Mermaid diagrams. Expanded omitted source sections, corrected wording and code/diagram alignment, and checked all content through the conclusion. Rechecked and synchronized the CHERI bit-layout correction in the Japanese source and all language files. Supplemental CHERI review corrected capability widths, removed unsubstantiated implementation-specific encoding and absolute security claims, and synchronized this edition with the current Japanese source.",
       "limitations": [
         "Reviewer is AI (Codex), not a native Arabic-language editor; native-speaker editorial review remains advisable, especially for technical security terminology and prose quality.",
         "Translation fidelity was checked against the Japanese source; the revised CHERI bit-layout separates the 128-bit payload from its out-of-band tag, but the hardware-encoding details were not independently fact-checked.",
-        "Code was inspected but not run; Mermaid was inspected as text but not rendered. The site has not been rebuilt or published, so rendered-page and live URL verification remain pending."
-      ]
+        "Code was inspected but not run; Mermaid was inspected as text but not rendered. The site has not been rebuilt or published, so rendered-page and live URL verification remain pending.",
+        "The 2026-12-26 supplemental pass rechecked the CHERI subsection only. The prior article-wide alignment review is retained, but this record remains scope-incomplete and does not claim a new full-article fact check or native-speaker edit."
+      ],
+      "supplementalReview": {
+        "reviewedAt": "2026-12-26",
+        "scope": "CHERI subsection: capability width, out-of-band validity tag, architecture-specific metadata layout, bounds and permission claims, and official reference link.",
+        "sources": [
+          {
+            "title": "CHERI C/C++ Programming Guide — CHERI capabilities",
+            "url": "https://ctsrd-cheri.github.io/cheri-c-programming/background/cheri-capabilities.html",
+            "usedFor": "Capability width is twice the native pointer width (128 bits on 64-bit, 64 bits on 32-bit); separate 1-bit validity tag; layout varies by architecture; tags are maintained with capability-granularity memory."
+          },
+          {
+            "title": "CHERIoT Programmers Guide — Decomposing permissions in CHERIoT",
+            "url": "https://cheriot.org/book/cheriot-programmers-guide.pdf",
+            "usedFor": "CHERIoT has 32-bit addresses, 64-bit capabilities, and a separate validity tag."
+          }
+        ],
+        "limitations": "AI source-alignment and targeted fact-check of this subsection; no native-speaker review and no claim that all security claims elsewhere in the article were independently verified.",
+        "renderCheck": "Hugo v0.139.0 article-only content-slice build succeeded; output inspection verified all 13 existing article routes include the generic tag/payload diagram and exactly one official guide link. Full-site build was interrupted before completion."
+      },
+      "scopeIncomplete": true
     }
   }
 }
