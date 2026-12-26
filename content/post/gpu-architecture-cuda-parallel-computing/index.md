@@ -111,7 +111,7 @@ GPUの高い演算能力を生かすには、データ供給も重要です。�
 constexpr int TILE_DIM = 32;
 constexpr int BLOCK_ROWS = 8;
 __global__ void transposeSharedOptimized(float *odata, const float *idata, int width, int height) {
-    // 共有メモリの宣言。バンク衝突を回避するために '+ 1' のパディングを入れる
+    // この32-bit float転置パターンの列読み出しでバンク衝突を避けるため、行幅を1要素分増やす
     __shared__ float tile[TILE_DIM][TILE_DIM + 1];
 
     // 入力行列上のグローバルインデックス（読み込み用）
@@ -138,7 +138,7 @@ __global__ void transposeSharedOptimized(float *odata, const float *idata, int w
     for (int j = 0; j < TILE_DIM; j += BLOCK_ROWS) {
         if (xIndex_out < height && (yIndex_out + j) < width) {
             // 共有メモリからは転置された位置から読み出す。
-            // [TILE_DIM+1]のパディングにより、列方向のアクセスでもバンク衝突が発生しない
+            // このタイル形状とアクセスパターンに対する説明であり、他のアクセスでも衝突しない保証ではない
             odata[(yIndex_out + j) * height + xIndex_out] = tile[threadIdx.x][threadIdx.y + j];
         }
     }
@@ -273,7 +273,7 @@ GPUの高い演算能力を生かすには、データ供給も重要です。�
 constexpr int TILE_DIM = 32;
 constexpr int BLOCK_ROWS = 8;
 __global__ void transposeSharedOptimized(float *odata, const float *idata, int width, int height) {
-    // 共有メモリの宣言。バンク衝突を回避するために '+ 1' のパディングを入れる
+    // この32-bit float転置パターンの列読み出しでバンク衝突を避けるため、行幅を1要素分増やす
     __shared__ float tile[TILE_DIM][TILE_DIM + 1];
 
     // 入力行列上のグローバルインデックス（読み込み用）
@@ -300,7 +300,7 @@ __global__ void transposeSharedOptimized(float *odata, const float *idata, int w
     for (int j = 0; j < TILE_DIM; j += BLOCK_ROWS) {
         if (xIndex_out < height && (yIndex_out + j) < width) {
             // 共有メモリからは転置された位置から読み出す。
-            // [TILE_DIM+1]のパディングにより、列方向のアクセスでもバンク衝突が発生しない
+            // このタイル形状とアクセスパターンに対する説明であり、他のアクセスでも衝突しない保証ではない
             odata[(yIndex_out + j) * height + xIndex_out] = tile[threadIdx.x][threadIdx.y + j];
         }
     }

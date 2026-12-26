@@ -111,7 +111,7 @@ FP8、INT8和INT4仅在部分代际与指令中提供。低精度可能减少数
 constexpr int TILE_DIM = 32;
 constexpr int BLOCK_ROWS = 8;
 __global__ void transposeSharedOptimized(float *odata, const float *idata, int width, int height) {
-    // 共享内存声明。为了避免Bank冲突，加入了 '+ 1' 的填充
+    // 在此32位float转置模式中，行宽增加一个元素，以避免按列读取时发生Bank冲突
     __shared__ float tile[TILE_DIM][TILE_DIM + 1];
 
     // 输入矩阵上的全局索引（用于读取）
@@ -138,7 +138,7 @@ __global__ void transposeSharedOptimized(float *odata, const float *idata, int w
     for (int j = 0; j < TILE_DIM; j += BLOCK_ROWS) {
         if (xIndex_out < height && (yIndex_out + j) < width) {
             // 从共享内存中按转置后的位置读出。
-            // 借助[TILE_DIM+1]的填充，即使是列方向的访问也不会发生Bank冲突
+            // 这只适用于此tile形状和访问模式；不保证其他模式不会发生冲突。
             odata[(yIndex_out + j) * height + xIndex_out] = tile[threadIdx.x][threadIdx.y + j];
         }
     }
@@ -273,7 +273,7 @@ FP8、INT8和INT4仅在部分代际与指令中提供。低精度可能减少数
 constexpr int TILE_DIM = 32;
 constexpr int BLOCK_ROWS = 8;
 __global__ void transposeSharedOptimized(float *odata, const float *idata, int width, int height) {
-    // 共享内存声明。为了避免Bank冲突，加入了 '+ 1' 的填充
+    // 在此32位float转置模式中，行宽增加一个元素，以避免按列读取时发生Bank冲突
     __shared__ float tile[TILE_DIM][TILE_DIM + 1];
 
     // 输入矩阵上的全局索引（用于读取）
@@ -300,7 +300,7 @@ __global__ void transposeSharedOptimized(float *odata, const float *idata, int w
     for (int j = 0; j < TILE_DIM; j += BLOCK_ROWS) {
         if (xIndex_out < height && (yIndex_out + j) < width) {
             // 从共享内存中按转置后的位置读出。
-            // 借助[TILE_DIM+1]的填充，即使是列方向的访问也不会发生Bank冲突
+            // 这只适用于此tile形状和访问模式；不保证其他模式不会发生冲突。
             odata[(yIndex_out + j) * height + xIndex_out] = tile[threadIdx.x][threadIdx.y + j];
         }
     }

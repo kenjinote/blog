@@ -111,7 +111,7 @@ Este es un ejemplo de kernel de transposición con memoria compartida. Supone `T
 constexpr int TILE_DIM = 32;
 constexpr int BLOCK_ROWS = 8;
 __global__ void transposeSharedOptimized(float *odata, const float *idata, int width, int height) {
-    // Declaración de memoria compartida. Se añade un padding de '+ 1' para evitar conflictos de banco
+    // En este patrón de transposición de float de 32 bits, se amplía la fila un elemento para evitar conflictos de banco al leer columnas
     __shared__ float tile[TILE_DIM][TILE_DIM + 1];
 
     // Índices globales en la matriz de entrada (para lectura)
@@ -138,7 +138,7 @@ __global__ void transposeSharedOptimized(float *odata, const float *idata, int w
     for (int j = 0; j < TILE_DIM; j += BLOCK_ROWS) {
         if (xIndex_out < height && (yIndex_out + j) < width) {
             // Se lee desde la memoria compartida en la posición transpuesta.
-            // Gracias al padding de [TILE_DIM+1], no ocurren conflictos de banco ni siquiera al acceder por columnas
+            // Esto se aplica a esta forma de bloque y patrón de acceso; no garantiza que otros patrones estén libres de conflictos.
             odata[(yIndex_out + j) * height + xIndex_out] = tile[threadIdx.x][threadIdx.y + j];
         }
     }
@@ -273,7 +273,7 @@ Este es un ejemplo de kernel de transposición con memoria compartida. Supone `T
 constexpr int TILE_DIM = 32;
 constexpr int BLOCK_ROWS = 8;
 __global__ void transposeSharedOptimized(float *odata, const float *idata, int width, int height) {
-    // Declaración de memoria compartida. Se añade un padding de '+ 1' para evitar conflictos de banco
+    // En este patrón de transposición de float de 32 bits, se amplía la fila un elemento para evitar conflictos de banco al leer columnas
     __shared__ float tile[TILE_DIM][TILE_DIM + 1];
 
     // Índices globales en la matriz de entrada (para lectura)
@@ -300,7 +300,7 @@ __global__ void transposeSharedOptimized(float *odata, const float *idata, int w
     for (int j = 0; j < TILE_DIM; j += BLOCK_ROWS) {
         if (xIndex_out < height && (yIndex_out + j) < width) {
             // Se lee desde la memoria compartida en la posición transpuesta.
-            // Gracias al padding de [TILE_DIM+1], no ocurren conflictos de banco ni siquiera al acceder por columnas
+            // Esto se aplica a esta forma de bloque y patrón de acceso; no garantiza que otros patrones estén libres de conflictos.
             odata[(yIndex_out + j) * height + xIndex_out] = tile[threadIdx.x][threadIdx.y + j];
         }
     }

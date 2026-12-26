@@ -111,7 +111,7 @@ FP8、INT8和INT4僅在部分世代與指令中提供。低精度可能減少資
 constexpr int TILE_DIM = 32;
 constexpr int BLOCK_ROWS = 8;
 __global__ void transposeSharedOptimized(float *odata, const float *idata, int width, int height) {
-    // 宣告共用記憶體。為了迴避Bank衝突加入 '+ 1' 的填補（Padding）
+    // 在此32位float轉置模式中，列寬增加一個元素，以避免按欄讀取時發生Bank衝突
     __shared__ float tile[TILE_DIM][TILE_DIM + 1];
 
     // 輸入矩陣上的全域索引（讀取用）
@@ -138,7 +138,7 @@ __global__ void transposeSharedOptimized(float *odata, const float *idata, int w
     for (int j = 0; j < TILE_DIM; j += BLOCK_ROWS) {
         if (xIndex_out < height && (yIndex_out + j) < width) {
             // 從共用記憶體的轉置位置讀出。
-            // 透過 [TILE_DIM+1] 的填補，即使在列方向存取也不會發生Bank衝突
+            // 這僅適用於此tile形狀與存取模式；不保證其他模式不會發生衝突。
             odata[(yIndex_out + j) * height + xIndex_out] = tile[threadIdx.x][threadIdx.y + j];
         }
     }
@@ -273,7 +273,7 @@ FP8、INT8和INT4僅在部分世代與指令中提供。低精度可能減少資
 constexpr int TILE_DIM = 32;
 constexpr int BLOCK_ROWS = 8;
 __global__ void transposeSharedOptimized(float *odata, const float *idata, int width, int height) {
-    // 宣告共用記憶體。為了迴避Bank衝突加入 '+ 1' 的填補
+    // 在此32位float轉置模式中，列寬增加一個元素，以避免按欄讀取時發生Bank衝突
     __shared__ float tile[TILE_DIM][TILE_DIM + 1];
 
     // 輸入矩陣上的全域索引（讀取用）
@@ -300,7 +300,7 @@ __global__ void transposeSharedOptimized(float *odata, const float *idata, int w
     for (int j = 0; j < TILE_DIM; j += BLOCK_ROWS) {
         if (xIndex_out < height && (yIndex_out + j) < width) {
             // 從共用記憶體的轉置位置讀出。
-            // 透過 [TILE_DIM+1] 的填補，即使在列方向存取也不會發生Bank衝突
+            // 這僅適用於此tile形狀與存取模式；不保證其他模式不會發生衝突。
             odata[(yIndex_out + j) * height + xIndex_out] = tile[threadIdx.x][threadIdx.y + j];
         }
     }

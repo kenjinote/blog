@@ -111,7 +111,7 @@ Ini adalah contoh kernel transpose dengan memori bersama. Contoh ini mengasumsik
 constexpr int TILE_DIM = 32;
 constexpr int BLOCK_ROWS = 8;
 __global__ void transposeSharedOptimized(float *odata, const float *idata, int width, int height) {
-    // Deklarasi memori bersama. Menambahkan padding '+ 1' untuk menghindari konflik bank
+    // Pada pola transpose float 32-bit ini, lebar baris ditambah satu elemen untuk menghindari konflik bank saat pembacaan kolom
     __shared__ float tile[TILE_DIM][TILE_DIM + 1];
 
     // Indeks global pada matriks masukan (untuk membaca)
@@ -138,7 +138,7 @@ __global__ void transposeSharedOptimized(float *odata, const float *idata, int w
     for (int j = 0; j < TILE_DIM; j += BLOCK_ROWS) {
         if (xIndex_out < height && (yIndex_out + j) < width) {
             // Membaca dari posisi yang telah ditransposisi dari memori bersama.
-            // Dengan padding [TILE_DIM+1], konflik bank tidak terjadi bahkan saat mengakses searah kolom
+            // Ini berlaku untuk bentuk tile dan pola akses ini; pola lain belum tentu bebas dari konflik.
             odata[(yIndex_out + j) * height + xIndex_out] = tile[threadIdx.x][threadIdx.y + j];
         }
     }
@@ -273,7 +273,7 @@ Ini adalah contoh kernel transpose dengan memori bersama. Contoh ini mengasumsik
 constexpr int TILE_DIM = 32;
 constexpr int BLOCK_ROWS = 8;
 __global__ void transposeSharedOptimized(float *odata, const float *idata, int width, int height) {
-    // Deklarasi memori bersama. Menambahkan padding '+ 1' untuk menghindari konflik bank
+    // Pada pola transpose float 32-bit ini, lebar baris ditambah satu elemen untuk menghindari konflik bank saat pembacaan kolom
     __shared__ float tile[TILE_DIM][TILE_DIM + 1];
 
     // Indeks global pada matriks masukan (untuk membaca)
@@ -300,7 +300,7 @@ __global__ void transposeSharedOptimized(float *odata, const float *idata, int w
     for (int j = 0; j < TILE_DIM; j += BLOCK_ROWS) {
         if (xIndex_out < height && (yIndex_out + j) < width) {
             // Membaca dari posisi yang telah ditransposisi dari memori bersama.
-            // Dengan padding [TILE_DIM+1], konflik bank tidak terjadi bahkan saat mengakses searah kolom
+            // Ini berlaku untuk bentuk tile dan pola akses ini; pola lain belum tentu bebas dari konflik.
             odata[(yIndex_out + j) * height + xIndex_out] = tile[threadIdx.x][threadIdx.y + j];
         }
     }

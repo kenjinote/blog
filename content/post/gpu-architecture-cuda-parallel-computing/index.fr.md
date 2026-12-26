@@ -111,7 +111,7 @@ Voici un exemple de kernel de transposition avec mémoire partagée. Il suppose 
 constexpr int TILE_DIM = 32;
 constexpr int BLOCK_ROWS = 8;
 __global__ void transposeSharedOptimized(float *odata, const float *idata, int width, int height) {
-    // Déclaration de la mémoire partagée. Ajout d'un padding de '+ 1' pour éviter les conflits de banques
+    // Dans ce schéma de transposition de float 32 bits, la ligne est élargie d'un élément pour éviter les conflits de banques lors des lectures en colonne
     __shared__ float tile[TILE_DIM][TILE_DIM + 1];
 
     // Index global sur la matrice d'entrée (pour la lecture)
@@ -138,7 +138,7 @@ __global__ void transposeSharedOptimized(float *odata, const float *idata, int w
     for (int j = 0; j < TILE_DIM; j += BLOCK_ROWS) {
         if (xIndex_out < height && (yIndex_out + j) < width) {
             // Lecture depuis la mémoire partagée à partir de la position transposée.
-            // Grâce au padding [TILE_DIM+1], aucun conflit de banque ne se produit même lors d'un accès par colonnes
+            // Cela vaut pour cette forme de tuile et ce schéma d'accès ; cela ne garantit pas l'absence de conflits dans d'autres schémas.
             odata[(yIndex_out + j) * height + xIndex_out] = tile[threadIdx.x][threadIdx.y + j];
         }
     }
@@ -273,7 +273,7 @@ Voici un exemple de kernel de transposition avec mémoire partagée. Il suppose 
 constexpr int TILE_DIM = 32;
 constexpr int BLOCK_ROWS = 8;
 __global__ void transposeSharedOptimized(float *odata, const float *idata, int width, int height) {
-    // Déclaration de la mémoire partagée. Ajout d'un padding de '+ 1' pour éviter les conflits de banques
+    // Dans ce schéma de transposition de float 32 bits, la ligne est élargie d'un élément pour éviter les conflits de banques lors des lectures en colonne
     __shared__ float tile[TILE_DIM][TILE_DIM + 1];
 
     // Index global sur la matrice d'entrée (pour la lecture)
@@ -300,7 +300,7 @@ __global__ void transposeSharedOptimized(float *odata, const float *idata, int w
     for (int j = 0; j < TILE_DIM; j += BLOCK_ROWS) {
         if (xIndex_out < height && (yIndex_out + j) < width) {
             // Lecture depuis la mémoire partagée à partir de la position transposée.
-            // Grâce au padding [TILE_DIM+1], aucun conflit de banque ne se produit même lors d'un accès par colonnes
+            // Cela vaut pour cette forme de tuile et ce schéma d'accès ; cela ne garantit pas l'absence de conflits dans d'autres schémas.
             odata[(yIndex_out + j) * height + xIndex_out] = tile[threadIdx.x][threadIdx.y + j];
         }
     }

@@ -111,7 +111,7 @@ image: "eyecatch.jpg"
 constexpr int TILE_DIM = 32;
 constexpr int BLOCK_ROWS = 8;
 __global__ void transposeSharedOptimized(float *odata, const float *idata, int width, int height) {
-    // إعلان الذاكرة المشتركة. يتم إضافة حشو '+ 1' لتجنب تعارض البنوك
+    // في نمط تحويل مصفوفة float ذي 32 بت، تُزاد قيمة عرض الصف بعنصر واحد لتجنب تعارض البنوك في قراءة الأعمدة
     __shared__ float tile[TILE_DIM][TILE_DIM + 1];
 
     // الفهرس العام على مصفوفة الإدخال (للقراءة)
@@ -138,7 +138,7 @@ __global__ void transposeSharedOptimized(float *odata, const float *idata, int w
     for (int j = 0; j < TILE_DIM; j += BLOCK_ROWS) {
         if (xIndex_out < height && (yIndex_out + j) < width) {
             // اقرأ من الموقع المبدل من الذاكرة المشتركة.
-            // بفضل حشو [TILE_DIM+1]، لن يحدث تعارض البنوك حتى عند الوصول في اتجاه العمود
+            // ينطبق ذلك على شكل البلاطة ونمط الوصول المحددين، ولا يضمن تجنب التعارض في الأنماط الأخرى.
             odata[(yIndex_out + j) * height + xIndex_out] = tile[threadIdx.x][threadIdx.y + j];
         }
     }
@@ -268,7 +268,7 @@ __global__ void transposeSharedOptimized(float *odata, const float *idata, int w
 constexpr int TILE_DIM = 32;
 constexpr int BLOCK_ROWS = 8;
 __global__ void transposeSharedOptimized(float *odata, const float *idata, int width, int height) {
-    // إعلان الذاكرة المشتركة. يتم إضافة حشو '+ 1' لتجنب تعارض البنوك
+    // في نمط تحويل مصفوفة float ذي 32 بت، تُزاد قيمة عرض الصف بعنصر واحد لتجنب تعارض البنوك في قراءة الأعمدة
     __shared__ float tile[TILE_DIM][TILE_DIM + 1];
 
     // الفهرس العام على مصفوفة الإدخال (للقراءة)

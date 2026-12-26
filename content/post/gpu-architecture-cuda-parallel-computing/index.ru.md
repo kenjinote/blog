@@ -111,7 +111,7 @@ FP8, INT8 и INT4 доступны на отдельных поколениях 
 constexpr int TILE_DIM = 32;
 constexpr int BLOCK_ROWS = 8;
 __global__ void transposeSharedOptimized(float *odata, const float *idata, int width, int height) {
-    // Объявление разделяемой памяти. Добавляем '+ 1' (падинг) для предотвращения конфликтов банков
+    // В этом шаблоне транспонирования 32-битных float ширина строки увеличена на один элемент, чтобы избежать конфликтов банков при чтении столбцов
     __shared__ float tile[TILE_DIM][TILE_DIM + 1];
 
     // Глобальные индексы во входной матрице (для чтения)
@@ -138,7 +138,7 @@ __global__ void transposeSharedOptimized(float *odata, const float *idata, int w
     for (int j = 0; j < TILE_DIM; j += BLOCK_ROWS) {
         if (xIndex_out < height && (yIndex_out + j) < width) {
             // Читаем из разделяемой памяти из транспонированной позиции.
-            // Благодаря падингу [TILE_DIM+1] конфликт банков не возникает даже при доступе по направлению столбца
+            // Это относится к данной форме тайла и шаблону доступа; для других шаблонов отсутствие конфликтов не гарантируется.
             odata[(yIndex_out + j) * height + xIndex_out] = tile[threadIdx.x][threadIdx.y + j];
         }
     }
@@ -273,7 +273,7 @@ FP8, INT8 и INT4 доступны на отдельных поколениях 
 constexpr int TILE_DIM = 32;
 constexpr int BLOCK_ROWS = 8;
 __global__ void transposeSharedOptimized(float *odata, const float *idata, int width, int height) {
-    // Объявление разделяемой памяти. Добавляем '+ 1' в качестве заполнения для предотвращения конфликтов банков.
+    // В этом шаблоне транспонирования 32-битных float ширина строки увеличена на один элемент, чтобы избежать конфликтов банков при чтении столбцов
     __shared__ float tile[TILE_DIM][TILE_DIM + 1];
 
     // Глобальные индексы во входной матрице (для чтения)
@@ -300,7 +300,7 @@ __global__ void transposeSharedOptimized(float *odata, const float *idata, int w
     for (int j = 0; j < TILE_DIM; j += BLOCK_ROWS) {
         if (xIndex_out < height && (yIndex_out + j) < width) {
             // Читаем из разделяемой памяти из транспонированной позиции.
-            // Благодаря заполнению [TILE_DIM+1] конфликт банков не возникает даже при доступе по столбцам
+            // Это относится к данной форме тайла и шаблону доступа; для других шаблонов отсутствие конфликтов не гарантируется.
             odata[(yIndex_out + j) * height + xIndex_out] = tile[threadIdx.x][threadIdx.y + j];
         }
     }

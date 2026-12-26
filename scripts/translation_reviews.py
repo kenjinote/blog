@@ -89,6 +89,8 @@ def status(translation, source, ledger):
         return "source_changed"
     if review["translationHash"] != digest(content_path(translation)):
         return "translation_changed"
+    if review.get("scopeIncomplete"):
+        return "scope_incomplete"
     return "current"
 
 
@@ -116,6 +118,7 @@ def rows(ledger):
                 "reviewer": review.get("reviewer", ""),
                 "reviewKind": review.get("reviewKind", "human" if review else ""),
                 "humanConfirmed": bool(review and review.get("reviewKind", "human") == "human"),
+                "scopeIncomplete": bool(review and review.get("scopeIncomplete")),
                 "evidence": review.get("evidence", ""),
                 "source": review_source,
                 "translation": translation,

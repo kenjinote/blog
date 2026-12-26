@@ -111,7 +111,7 @@ This is an example transpose kernel using shared memory. It assumes `TILE_DIM=32
 constexpr int TILE_DIM = 32;
 constexpr int BLOCK_ROWS = 8;
 __global__ void transposeSharedOptimized(float *odata, const float *idata, int width, int height) {
-    // Shared memory declaration. Add padding '+ 1' to avoid bank conflicts
+    // For this 32-bit float transpose pattern, increase the row width by one element to avoid bank conflicts during column reads
     __shared__ float tile[TILE_DIM][TILE_DIM + 1];
 
     // Global index on input matrix (for reading)
@@ -138,7 +138,7 @@ __global__ void transposeSharedOptimized(float *odata, const float *idata, int w
     for (int j = 0; j < TILE_DIM; j += BLOCK_ROWS) {
         if (xIndex_out < height && (yIndex_out + j) < width) {
             // Read from transposed position in shared memory.
-            // Padding of [TILE_DIM+1] prevents bank conflicts even for column-wise access
+            // This applies to this tile shape and access pattern; it does not guarantee conflict-free behavior for other patterns.
             odata[(yIndex_out + j) * height + xIndex_out] = tile[threadIdx.x][threadIdx.y + j];
         }
     }
@@ -272,7 +272,7 @@ This is an example transpose kernel using shared memory. It assumes `TILE_DIM=32
 constexpr int TILE_DIM = 32;
 constexpr int BLOCK_ROWS = 8;
 __global__ void transposeSharedOptimized(float *odata, const float *idata, int width, int height) {
-    // Shared memory declaration. Add padding '+ 1' to avoid bank conflicts
+    // For this 32-bit float transpose pattern, increase the row width by one element to avoid bank conflicts during column reads
     __shared__ float tile[TILE_DIM][TILE_DIM + 1];
 
     // Global index on input matrix (for reading)
@@ -299,7 +299,7 @@ __global__ void transposeSharedOptimized(float *odata, const float *idata, int w
     for (int j = 0; j < TILE_DIM; j += BLOCK_ROWS) {
         if (xIndex_out < height && (yIndex_out + j) < width) {
             // Read from transposed position in shared memory.
-            // Padding of [TILE_DIM+1] prevents bank conflicts even for column-wise access
+            // This applies to this tile shape and access pattern; it does not guarantee conflict-free behavior for other patterns.
             odata[(yIndex_out + j) * height + xIndex_out] = tile[threadIdx.x][threadIdx.y + j];
         }
     }

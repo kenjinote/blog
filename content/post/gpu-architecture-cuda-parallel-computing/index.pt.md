@@ -111,7 +111,7 @@ Este é um exemplo de kernel de transposição com memória compartilhada. Ele p
 constexpr int TILE_DIM = 32;
 constexpr int BLOCK_ROWS = 8;
 __global__ void transposeSharedOptimized(float *odata, const float *idata, int width, int height) {
-    // Declaração da memória compartilhada. A adição de '+ 1' é um padding inserido para evitar conflitos de banco
+    // Neste padrão de transposição de float de 32 bits, a linha ganha um elemento para evitar conflitos de banco durante leituras por coluna
     __shared__ float tile[TILE_DIM][TILE_DIM + 1];
 
     // Índices globais da matriz de entrada (para leitura)
@@ -138,7 +138,7 @@ __global__ void transposeSharedOptimized(float *odata, const float *idata, int w
     for (int j = 0; j < TILE_DIM; j += BLOCK_ROWS) {
         if (xIndex_out < height && (yIndex_out + j) < width) {
             // Lê da memória compartilhada já a partir de posições transpostas.
-            // O padding [TILE_DIM+1] impede a ocorrência de conflitos de banco, mesmo acessando no sentido das colunas
+            // Isso vale para esta forma de bloco e padrão de acesso; não garante ausência de conflitos em outros padrões.
             odata[(yIndex_out + j) * height + xIndex_out] = tile[threadIdx.x][threadIdx.y + j];
         }
     }
@@ -271,7 +271,7 @@ Este é um exemplo de kernel de transposição com memória compartilhada. Ele p
 constexpr int TILE_DIM = 32;
 constexpr int BLOCK_ROWS = 8;
 __global__ void transposeSharedOptimized(float *odata, const float *idata, int width, int height) {
-    // Declaração da memória compartilhada. A adição de '+ 1' é um padding inserido para evitar conflitos de banco
+    // Neste padrão de transposição de float de 32 bits, a linha ganha um elemento para evitar conflitos de banco durante leituras por coluna
     __shared__ float tile[TILE_DIM][TILE_DIM + 1];
 
     // Índices globais da matriz de entrada (para leitura)
@@ -298,7 +298,7 @@ __global__ void transposeSharedOptimized(float *odata, const float *idata, int w
     for (int j = 0; j < TILE_DIM; j += BLOCK_ROWS) {
         if (xIndex_out < height && (yIndex_out + j) < width) {
             // Lê da memória compartilhada já a partir de posições transpostas.
-            // O padding [TILE_DIM+1] impede a ocorrência de conflitos de banco, mesmo acessando no sentido das colunas
+            // Isso vale para esta forma de bloco e padrão de acesso; não garante ausência de conflitos em outros padrões.
             odata[(yIndex_out + j) * height + xIndex_out] = tile[threadIdx.x][threadIdx.y + j];
         }
     }

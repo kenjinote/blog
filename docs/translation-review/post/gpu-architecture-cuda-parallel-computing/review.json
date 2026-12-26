@@ -8,9 +8,9 @@
   "reviews": {
     "post/gpu-architecture-cuda-parallel-computing/index.en.md": {
       "source": "post/gpu-architecture-cuda-parallel-computing/index.md",
-      "sourceHash": "7b7698dd734c772dbba69fd0094a961e602b184f39771cc45fc91bc4d15a3b4b",
-      "translationHash": "a479977dc7dd17c8163c54c9d954a4ca2ca1d009fb16c1eaf8afd5ccfeeee492",
-      "reviewedAt": "2026-12-22",
+      "sourceHash": "721eb606817b3852d63958d18a998c3f62917564f47faac6986a40806854a7b6",
+      "translationHash": "6da6f5621c2d6326ab3a5dc26db4c213bbf1484a90119965f50f7d5f75f5a589",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
@@ -29,7 +29,7 @@
         },
         "code": {
           "status": "not_applicable",
-          "note": "The edited prose paragraph contains no code example; CUDA code elsewhere in this article was not checked. Checked that executable lines in the two CUDA transpose code blocks match the Japanese source across the translations; this did not verify the kernel algorithm or performance claims. Added the previously missing TILE_DIM/BLOCK_ROWS definitions to both snippets and compared executable lines across editions. Static inspection only; the kernel was not compiled or executed. The measured-speedup claim was removed and launch assumptions were retained; executable code was not compiled or run. Also reviewed the CUDA transpose index mapping: the input tile coordinates, transposed output coordinates, and output leading dimension are consistent for a transpose, provided the grid covers `(ceil(width/TILE_DIM), ceil(height/TILE_DIM))`. Added this grid assumption to both examples in the source and all translations. This was a static index review; the kernel was not compiled or benchmarked. Performed a static audit of both repeated transpose kernels across all 13 editions: each has two matching C++ blocks, and executable code is identical across editions. Checked TILE_DIM=32, BLOCK_ROWS=8, the documented (32,8) block and ceil(width/TILE_DIM) × ceil(height/TILE_DIM) grid, bounds checks, synchronization, and row-major output indexing. The host launch is omitted; nvcc is unavailable, so compilation, execution, sanitizer checks, and benchmarking remain outstanding."
+          "note": "The edited prose paragraph contains no code example; CUDA code elsewhere in this article was not checked. Checked that executable lines in the two CUDA transpose code blocks match the Japanese source across the translations; this did not verify the kernel algorithm or performance claims. Added the previously missing TILE_DIM/BLOCK_ROWS definitions to both snippets and compared executable lines across editions. Static inspection only; the kernel was not compiled or executed. The measured-speedup claim was removed and launch assumptions were retained; executable code was not compiled or run. Also reviewed the CUDA transpose index mapping: the input tile coordinates, transposed output coordinates, and output leading dimension are consistent for a transpose, provided the grid covers `(ceil(width/TILE_DIM), ceil(height/TILE_DIM))`. Added this grid assumption to both examples in the source and all translations. This was a static index review; the kernel was not compiled or benchmarked. Performed a static audit of both repeated transpose kernels across all 13 editions: each has two matching C++ blocks, and executable code is identical across editions. Checked TILE_DIM=32, BLOCK_ROWS=8, the documented (32,8) block and ceil(width/TILE_DIM) × ceil(height/TILE_DIM) grid, bounds checks, synchronization, and row-major output indexing. The host launch is omitted; nvcc is unavailable, so compilation, execution, sanitizer checks, and benchmarking remain outstanding. On 2026-12-26, corrected both repeated CUDA transpose code examples in the Japanese source and all twelve translations: comments now limit the TILE_DIM+1 padding explanation to this 32-bit-float tile/access pattern and state that other patterns are not guaranteed conflict-free. Structural check found 49 headings and 40 URL occurrences in every edition. The code was not compiled or run."
         },
         "links": {
           "status": "checked",
@@ -45,9 +45,9 @@
     },
     "post/gpu-architecture-cuda-parallel-computing/index.zh-cn.md": {
       "source": "post/gpu-architecture-cuda-parallel-computing/index.md",
-      "sourceHash": "7b7698dd734c772dbba69fd0094a961e602b184f39771cc45fc91bc4d15a3b4b",
-      "translationHash": "b508e4415f977a21f644edb365fcf6265f01937a7fe8019d89ea24848803507a",
-      "reviewedAt": "2026-12-22",
+      "sourceHash": "721eb606817b3852d63958d18a998c3f62917564f47faac6986a40806854a7b6",
+      "translationHash": "9200048b4a8e756c2854a00a9ad986756cc09d5d86c5de30b0021dc6262fe923",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
@@ -66,7 +66,7 @@
         },
         "code": {
           "status": "not_applicable",
-          "note": "The edited prose paragraph contains no code example; CUDA code elsewhere in this article was not checked. Checked that executable lines in the two CUDA transpose code blocks match the Japanese source across the translations; this did not verify the kernel algorithm or performance claims. Added the previously missing TILE_DIM/BLOCK_ROWS definitions to both snippets and compared executable lines across editions. Static inspection only; the kernel was not compiled or executed. The measured-speedup claim was removed and launch assumptions were retained; executable code was not compiled or run. Also reviewed the CUDA transpose index mapping: the input tile coordinates, transposed output coordinates, and output leading dimension are consistent for a transpose, provided the grid covers `(ceil(width/TILE_DIM), ceil(height/TILE_DIM))`. Added this grid assumption to both examples in the source and all translations. This was a static index review; the kernel was not compiled or benchmarked. Performed a static audit of both repeated transpose kernels across all 13 editions: each has two matching C++ blocks, and executable code is identical across editions. Checked TILE_DIM=32, BLOCK_ROWS=8, the documented (32,8) block and ceil(width/TILE_DIM) × ceil(height/TILE_DIM) grid, bounds checks, synchronization, and row-major output indexing. The host launch is omitted; nvcc is unavailable, so compilation, execution, sanitizer checks, and benchmarking remain outstanding."
+          "note": "The edited prose paragraph contains no code example; CUDA code elsewhere in this article was not checked. Checked that executable lines in the two CUDA transpose code blocks match the Japanese source across the translations; this did not verify the kernel algorithm or performance claims. Added the previously missing TILE_DIM/BLOCK_ROWS definitions to both snippets and compared executable lines across editions. Static inspection only; the kernel was not compiled or executed. The measured-speedup claim was removed and launch assumptions were retained; executable code was not compiled or run. Also reviewed the CUDA transpose index mapping: the input tile coordinates, transposed output coordinates, and output leading dimension are consistent for a transpose, provided the grid covers `(ceil(width/TILE_DIM), ceil(height/TILE_DIM))`. Added this grid assumption to both examples in the source and all translations. This was a static index review; the kernel was not compiled or benchmarked. Performed a static audit of both repeated transpose kernels across all 13 editions: each has two matching C++ blocks, and executable code is identical across editions. Checked TILE_DIM=32, BLOCK_ROWS=8, the documented (32,8) block and ceil(width/TILE_DIM) × ceil(height/TILE_DIM) grid, bounds checks, synchronization, and row-major output indexing. The host launch is omitted; nvcc is unavailable, so compilation, execution, sanitizer checks, and benchmarking remain outstanding. On 2026-12-26, corrected both repeated CUDA transpose code examples in the Japanese source and all twelve translations: comments now limit the TILE_DIM+1 padding explanation to this 32-bit-float tile/access pattern and state that other patterns are not guaranteed conflict-free. Structural check found 49 headings and 40 URL occurrences in every edition. The code was not compiled or run."
         },
         "links": {
           "status": "checked",
@@ -82,9 +82,9 @@
     },
     "post/gpu-architecture-cuda-parallel-computing/index.es.md": {
       "source": "post/gpu-architecture-cuda-parallel-computing/index.md",
-      "sourceHash": "7b7698dd734c772dbba69fd0094a961e602b184f39771cc45fc91bc4d15a3b4b",
-      "translationHash": "5ffa279ba61d21a734c285783d037ece68abf558bbaad013ba29541cbaae4833",
-      "reviewedAt": "2026-12-22",
+      "sourceHash": "721eb606817b3852d63958d18a998c3f62917564f47faac6986a40806854a7b6",
+      "translationHash": "cbb64ce9bde3eeb148e52a3c1b8364d4a62f201d722ca3bc9b48b01afdcc8602",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
@@ -103,7 +103,7 @@
         },
         "code": {
           "status": "not_applicable",
-          "note": "The edited prose paragraph contains no code example; CUDA code elsewhere in this article was not checked. Checked that executable lines in the two CUDA transpose code blocks match the Japanese source across the translations; this did not verify the kernel algorithm or performance claims. Added the previously missing TILE_DIM/BLOCK_ROWS definitions to both snippets and compared executable lines across editions. Static inspection only; the kernel was not compiled or executed. The measured-speedup claim was removed and launch assumptions were retained; executable code was not compiled or run. Also reviewed the CUDA transpose index mapping: the input tile coordinates, transposed output coordinates, and output leading dimension are consistent for a transpose, provided the grid covers `(ceil(width/TILE_DIM), ceil(height/TILE_DIM))`. Added this grid assumption to both examples in the source and all translations. This was a static index review; the kernel was not compiled or benchmarked. Performed a static audit of both repeated transpose kernels across all 13 editions: each has two matching C++ blocks, and executable code is identical across editions. Checked TILE_DIM=32, BLOCK_ROWS=8, the documented (32,8) block and ceil(width/TILE_DIM) × ceil(height/TILE_DIM) grid, bounds checks, synchronization, and row-major output indexing. The host launch is omitted; nvcc is unavailable, so compilation, execution, sanitizer checks, and benchmarking remain outstanding."
+          "note": "The edited prose paragraph contains no code example; CUDA code elsewhere in this article was not checked. Checked that executable lines in the two CUDA transpose code blocks match the Japanese source across the translations; this did not verify the kernel algorithm or performance claims. Added the previously missing TILE_DIM/BLOCK_ROWS definitions to both snippets and compared executable lines across editions. Static inspection only; the kernel was not compiled or executed. The measured-speedup claim was removed and launch assumptions were retained; executable code was not compiled or run. Also reviewed the CUDA transpose index mapping: the input tile coordinates, transposed output coordinates, and output leading dimension are consistent for a transpose, provided the grid covers `(ceil(width/TILE_DIM), ceil(height/TILE_DIM))`. Added this grid assumption to both examples in the source and all translations. This was a static index review; the kernel was not compiled or benchmarked. Performed a static audit of both repeated transpose kernels across all 13 editions: each has two matching C++ blocks, and executable code is identical across editions. Checked TILE_DIM=32, BLOCK_ROWS=8, the documented (32,8) block and ceil(width/TILE_DIM) × ceil(height/TILE_DIM) grid, bounds checks, synchronization, and row-major output indexing. The host launch is omitted; nvcc is unavailable, so compilation, execution, sanitizer checks, and benchmarking remain outstanding. On 2026-12-26, corrected both repeated CUDA transpose code examples in the Japanese source and all twelve translations: comments now limit the TILE_DIM+1 padding explanation to this 32-bit-float tile/access pattern and state that other patterns are not guaranteed conflict-free. Structural check found 49 headings and 40 URL occurrences in every edition. The code was not compiled or run."
         },
         "links": {
           "status": "checked",
@@ -119,9 +119,9 @@
     },
     "post/gpu-architecture-cuda-parallel-computing/index.ko.md": {
       "source": "post/gpu-architecture-cuda-parallel-computing/index.md",
-      "sourceHash": "7b7698dd734c772dbba69fd0094a961e602b184f39771cc45fc91bc4d15a3b4b",
-      "translationHash": "4d85c2d52cea20933ecbac974445fb07ccde625a1f5bcbf727ccb561ec1715ac",
-      "reviewedAt": "2026-12-22",
+      "sourceHash": "721eb606817b3852d63958d18a998c3f62917564f47faac6986a40806854a7b6",
+      "translationHash": "d5f012a0d5716f111a3c2ff278709af155ee7e86e516966f9727b02e26e9bc1e",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
@@ -140,7 +140,7 @@
         },
         "code": {
           "status": "not_applicable",
-          "note": "The edited prose paragraph contains no code example; CUDA code elsewhere in this article was not checked. Checked that executable lines in the two CUDA transpose code blocks match the Japanese source across the translations; this did not verify the kernel algorithm or performance claims. Added the previously missing TILE_DIM/BLOCK_ROWS definitions to both snippets and compared executable lines across editions. Static inspection only; the kernel was not compiled or executed. The measured-speedup claim was removed and launch assumptions were retained; executable code was not compiled or run. Also reviewed the CUDA transpose index mapping: the input tile coordinates, transposed output coordinates, and output leading dimension are consistent for a transpose, provided the grid covers `(ceil(width/TILE_DIM), ceil(height/TILE_DIM))`. Added this grid assumption to both examples in the source and all translations. This was a static index review; the kernel was not compiled or benchmarked. Performed a static audit of both repeated transpose kernels across all 13 editions: each has two matching C++ blocks, and executable code is identical across editions. Checked TILE_DIM=32, BLOCK_ROWS=8, the documented (32,8) block and ceil(width/TILE_DIM) × ceil(height/TILE_DIM) grid, bounds checks, synchronization, and row-major output indexing. The host launch is omitted; nvcc is unavailable, so compilation, execution, sanitizer checks, and benchmarking remain outstanding."
+          "note": "The edited prose paragraph contains no code example; CUDA code elsewhere in this article was not checked. Checked that executable lines in the two CUDA transpose code blocks match the Japanese source across the translations; this did not verify the kernel algorithm or performance claims. Added the previously missing TILE_DIM/BLOCK_ROWS definitions to both snippets and compared executable lines across editions. Static inspection only; the kernel was not compiled or executed. The measured-speedup claim was removed and launch assumptions were retained; executable code was not compiled or run. Also reviewed the CUDA transpose index mapping: the input tile coordinates, transposed output coordinates, and output leading dimension are consistent for a transpose, provided the grid covers `(ceil(width/TILE_DIM), ceil(height/TILE_DIM))`. Added this grid assumption to both examples in the source and all translations. This was a static index review; the kernel was not compiled or benchmarked. Performed a static audit of both repeated transpose kernels across all 13 editions: each has two matching C++ blocks, and executable code is identical across editions. Checked TILE_DIM=32, BLOCK_ROWS=8, the documented (32,8) block and ceil(width/TILE_DIM) × ceil(height/TILE_DIM) grid, bounds checks, synchronization, and row-major output indexing. The host launch is omitted; nvcc is unavailable, so compilation, execution, sanitizer checks, and benchmarking remain outstanding. On 2026-12-26, corrected both repeated CUDA transpose code examples in the Japanese source and all twelve translations: comments now limit the TILE_DIM+1 padding explanation to this 32-bit-float tile/access pattern and state that other patterns are not guaranteed conflict-free. Structural check found 49 headings and 40 URL occurrences in every edition. The code was not compiled or run."
         },
         "links": {
           "status": "checked",
@@ -156,9 +156,9 @@
     },
     "post/gpu-architecture-cuda-parallel-computing/index.pt.md": {
       "source": "post/gpu-architecture-cuda-parallel-computing/index.md",
-      "sourceHash": "7b7698dd734c772dbba69fd0094a961e602b184f39771cc45fc91bc4d15a3b4b",
-      "translationHash": "f3b519a50cf1c3bc7c91716511672cfbcb0ee4896da6d0f44e8cbf28047b6122",
-      "reviewedAt": "2026-12-22",
+      "sourceHash": "721eb606817b3852d63958d18a998c3f62917564f47faac6986a40806854a7b6",
+      "translationHash": "232b26e5a61dba4f2ebc94a61b1974e6142ab771f9a0dfe851551da0b1752085",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
@@ -177,7 +177,7 @@
         },
         "code": {
           "status": "not_applicable",
-          "note": "The edited prose paragraph contains no code example; CUDA code elsewhere in this article was not checked. Checked that executable lines in the two CUDA transpose code blocks match the Japanese source across the translations; this did not verify the kernel algorithm or performance claims. Added the previously missing TILE_DIM/BLOCK_ROWS definitions to both snippets and compared executable lines across editions. Static inspection only; the kernel was not compiled or executed. The measured-speedup claim was removed and launch assumptions were retained; executable code was not compiled or run. Also reviewed the CUDA transpose index mapping: the input tile coordinates, transposed output coordinates, and output leading dimension are consistent for a transpose, provided the grid covers `(ceil(width/TILE_DIM), ceil(height/TILE_DIM))`. Added this grid assumption to both examples in the source and all translations. This was a static index review; the kernel was not compiled or benchmarked. Performed a static audit of both repeated transpose kernels across all 13 editions: each has two matching C++ blocks, and executable code is identical across editions. Checked TILE_DIM=32, BLOCK_ROWS=8, the documented (32,8) block and ceil(width/TILE_DIM) × ceil(height/TILE_DIM) grid, bounds checks, synchronization, and row-major output indexing. The host launch is omitted; nvcc is unavailable, so compilation, execution, sanitizer checks, and benchmarking remain outstanding."
+          "note": "The edited prose paragraph contains no code example; CUDA code elsewhere in this article was not checked. Checked that executable lines in the two CUDA transpose code blocks match the Japanese source across the translations; this did not verify the kernel algorithm or performance claims. Added the previously missing TILE_DIM/BLOCK_ROWS definitions to both snippets and compared executable lines across editions. Static inspection only; the kernel was not compiled or executed. The measured-speedup claim was removed and launch assumptions were retained; executable code was not compiled or run. Also reviewed the CUDA transpose index mapping: the input tile coordinates, transposed output coordinates, and output leading dimension are consistent for a transpose, provided the grid covers `(ceil(width/TILE_DIM), ceil(height/TILE_DIM))`. Added this grid assumption to both examples in the source and all translations. This was a static index review; the kernel was not compiled or benchmarked. Performed a static audit of both repeated transpose kernels across all 13 editions: each has two matching C++ blocks, and executable code is identical across editions. Checked TILE_DIM=32, BLOCK_ROWS=8, the documented (32,8) block and ceil(width/TILE_DIM) × ceil(height/TILE_DIM) grid, bounds checks, synchronization, and row-major output indexing. The host launch is omitted; nvcc is unavailable, so compilation, execution, sanitizer checks, and benchmarking remain outstanding. On 2026-12-26, corrected both repeated CUDA transpose code examples in the Japanese source and all twelve translations: comments now limit the TILE_DIM+1 padding explanation to this 32-bit-float tile/access pattern and state that other patterns are not guaranteed conflict-free. Structural check found 49 headings and 40 URL occurrences in every edition. The code was not compiled or run."
         },
         "links": {
           "status": "checked",
@@ -193,9 +193,9 @@
     },
     "post/gpu-architecture-cuda-parallel-computing/index.zh-tw.md": {
       "source": "post/gpu-architecture-cuda-parallel-computing/index.md",
-      "sourceHash": "7b7698dd734c772dbba69fd0094a961e602b184f39771cc45fc91bc4d15a3b4b",
-      "translationHash": "873c3348ec8d232897fc2aeb635389f51e02ae8f0a922782e2ed9d66c1f64064",
-      "reviewedAt": "2026-12-22",
+      "sourceHash": "721eb606817b3852d63958d18a998c3f62917564f47faac6986a40806854a7b6",
+      "translationHash": "b692de5dd4a8a1e01056719c3abf44dc9d1c5fa2d2a45ae9f813753186012421",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
@@ -214,7 +214,7 @@
         },
         "code": {
           "status": "not_applicable",
-          "note": "The edited prose paragraph contains no code example; CUDA code elsewhere in this article was not checked. Checked that executable lines in the two CUDA transpose code blocks match the Japanese source across the translations; this did not verify the kernel algorithm or performance claims. Added the previously missing TILE_DIM/BLOCK_ROWS definitions to both snippets and compared executable lines across editions. Static inspection only; the kernel was not compiled or executed. The measured-speedup claim was removed and launch assumptions were retained; executable code was not compiled or run. Also reviewed the CUDA transpose index mapping: the input tile coordinates, transposed output coordinates, and output leading dimension are consistent for a transpose, provided the grid covers `(ceil(width/TILE_DIM), ceil(height/TILE_DIM))`. Added this grid assumption to both examples in the source and all translations. This was a static index review; the kernel was not compiled or benchmarked. Performed a static audit of both repeated transpose kernels across all 13 editions: each has two matching C++ blocks, and executable code is identical across editions. Checked TILE_DIM=32, BLOCK_ROWS=8, the documented (32,8) block and ceil(width/TILE_DIM) × ceil(height/TILE_DIM) grid, bounds checks, synchronization, and row-major output indexing. The host launch is omitted; nvcc is unavailable, so compilation, execution, sanitizer checks, and benchmarking remain outstanding."
+          "note": "The edited prose paragraph contains no code example; CUDA code elsewhere in this article was not checked. Checked that executable lines in the two CUDA transpose code blocks match the Japanese source across the translations; this did not verify the kernel algorithm or performance claims. Added the previously missing TILE_DIM/BLOCK_ROWS definitions to both snippets and compared executable lines across editions. Static inspection only; the kernel was not compiled or executed. The measured-speedup claim was removed and launch assumptions were retained; executable code was not compiled or run. Also reviewed the CUDA transpose index mapping: the input tile coordinates, transposed output coordinates, and output leading dimension are consistent for a transpose, provided the grid covers `(ceil(width/TILE_DIM), ceil(height/TILE_DIM))`. Added this grid assumption to both examples in the source and all translations. This was a static index review; the kernel was not compiled or benchmarked. Performed a static audit of both repeated transpose kernels across all 13 editions: each has two matching C++ blocks, and executable code is identical across editions. Checked TILE_DIM=32, BLOCK_ROWS=8, the documented (32,8) block and ceil(width/TILE_DIM) × ceil(height/TILE_DIM) grid, bounds checks, synchronization, and row-major output indexing. The host launch is omitted; nvcc is unavailable, so compilation, execution, sanitizer checks, and benchmarking remain outstanding. On 2026-12-26, corrected both repeated CUDA transpose code examples in the Japanese source and all twelve translations: comments now limit the TILE_DIM+1 padding explanation to this 32-bit-float tile/access pattern and state that other patterns are not guaranteed conflict-free. Structural check found 49 headings and 40 URL occurrences in every edition. The code was not compiled or run."
         },
         "links": {
           "status": "checked",
@@ -230,9 +230,9 @@
     },
     "post/gpu-architecture-cuda-parallel-computing/index.hi.md": {
       "source": "post/gpu-architecture-cuda-parallel-computing/index.md",
-      "sourceHash": "7b7698dd734c772dbba69fd0094a961e602b184f39771cc45fc91bc4d15a3b4b",
-      "translationHash": "490807cb575d4131820bfac7ce1c2995580ba8f46d8b919d166fea065bca4ca5",
-      "reviewedAt": "2026-12-22",
+      "sourceHash": "721eb606817b3852d63958d18a998c3f62917564f47faac6986a40806854a7b6",
+      "translationHash": "ab24af49cecd3d9509f2a21215efdff95325a55eab1a52465d689025fe840200",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
@@ -251,7 +251,7 @@
         },
         "code": {
           "status": "not_applicable",
-          "note": "The edited prose paragraph contains no code example; CUDA code elsewhere in this article was not checked. Checked that executable lines in the two CUDA transpose code blocks match the Japanese source across the translations; this did not verify the kernel algorithm or performance claims. Added the previously missing TILE_DIM/BLOCK_ROWS definitions to both snippets and compared executable lines across editions. Static inspection only; the kernel was not compiled or executed. The measured-speedup claim was removed and launch assumptions were retained; executable code was not compiled or run. Also reviewed the CUDA transpose index mapping: the input tile coordinates, transposed output coordinates, and output leading dimension are consistent for a transpose, provided the grid covers `(ceil(width/TILE_DIM), ceil(height/TILE_DIM))`. Added this grid assumption to both examples in the source and all translations. This was a static index review; the kernel was not compiled or benchmarked. Performed a static audit of both repeated transpose kernels across all 13 editions: each has two matching C++ blocks, and executable code is identical across editions. Checked TILE_DIM=32, BLOCK_ROWS=8, the documented (32,8) block and ceil(width/TILE_DIM) × ceil(height/TILE_DIM) grid, bounds checks, synchronization, and row-major output indexing. The host launch is omitted; nvcc is unavailable, so compilation, execution, sanitizer checks, and benchmarking remain outstanding."
+          "note": "The edited prose paragraph contains no code example; CUDA code elsewhere in this article was not checked. Checked that executable lines in the two CUDA transpose code blocks match the Japanese source across the translations; this did not verify the kernel algorithm or performance claims. Added the previously missing TILE_DIM/BLOCK_ROWS definitions to both snippets and compared executable lines across editions. Static inspection only; the kernel was not compiled or executed. The measured-speedup claim was removed and launch assumptions were retained; executable code was not compiled or run. Also reviewed the CUDA transpose index mapping: the input tile coordinates, transposed output coordinates, and output leading dimension are consistent for a transpose, provided the grid covers `(ceil(width/TILE_DIM), ceil(height/TILE_DIM))`. Added this grid assumption to both examples in the source and all translations. This was a static index review; the kernel was not compiled or benchmarked. Performed a static audit of both repeated transpose kernels across all 13 editions: each has two matching C++ blocks, and executable code is identical across editions. Checked TILE_DIM=32, BLOCK_ROWS=8, the documented (32,8) block and ceil(width/TILE_DIM) × ceil(height/TILE_DIM) grid, bounds checks, synchronization, and row-major output indexing. The host launch is omitted; nvcc is unavailable, so compilation, execution, sanitizer checks, and benchmarking remain outstanding. On 2026-12-26, corrected both repeated CUDA transpose code examples in the Japanese source and all twelve translations: comments now limit the TILE_DIM+1 padding explanation to this 32-bit-float tile/access pattern and state that other patterns are not guaranteed conflict-free. Structural check found 49 headings and 40 URL occurrences in every edition. The code was not compiled or run."
         },
         "links": {
           "status": "checked",
@@ -267,9 +267,9 @@
     },
     "post/gpu-architecture-cuda-parallel-computing/index.fr.md": {
       "source": "post/gpu-architecture-cuda-parallel-computing/index.md",
-      "sourceHash": "7b7698dd734c772dbba69fd0094a961e602b184f39771cc45fc91bc4d15a3b4b",
-      "translationHash": "b4ff575eb6800e4ec875d70b3c9196ee7f70ac61a62141efbbd79d27b48995a0",
-      "reviewedAt": "2026-12-22",
+      "sourceHash": "721eb606817b3852d63958d18a998c3f62917564f47faac6986a40806854a7b6",
+      "translationHash": "7ae985d1425706e6c5b73d6bc86f184859f857fceab90aa489027a7587f032d6",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
@@ -288,7 +288,7 @@
         },
         "code": {
           "status": "not_applicable",
-          "note": "The edited prose paragraph contains no code example; CUDA code elsewhere in this article was not checked. Checked that executable lines in the two CUDA transpose code blocks match the Japanese source across the translations; this did not verify the kernel algorithm or performance claims. Added the previously missing TILE_DIM/BLOCK_ROWS definitions to both snippets and compared executable lines across editions. Static inspection only; the kernel was not compiled or executed. The measured-speedup claim was removed and launch assumptions were retained; executable code was not compiled or run. Also reviewed the CUDA transpose index mapping: the input tile coordinates, transposed output coordinates, and output leading dimension are consistent for a transpose, provided the grid covers `(ceil(width/TILE_DIM), ceil(height/TILE_DIM))`. Added this grid assumption to both examples in the source and all translations. This was a static index review; the kernel was not compiled or benchmarked. Performed a static audit of both repeated transpose kernels across all 13 editions: each has two matching C++ blocks, and executable code is identical across editions. Checked TILE_DIM=32, BLOCK_ROWS=8, the documented (32,8) block and ceil(width/TILE_DIM) × ceil(height/TILE_DIM) grid, bounds checks, synchronization, and row-major output indexing. The host launch is omitted; nvcc is unavailable, so compilation, execution, sanitizer checks, and benchmarking remain outstanding."
+          "note": "The edited prose paragraph contains no code example; CUDA code elsewhere in this article was not checked. Checked that executable lines in the two CUDA transpose code blocks match the Japanese source across the translations; this did not verify the kernel algorithm or performance claims. Added the previously missing TILE_DIM/BLOCK_ROWS definitions to both snippets and compared executable lines across editions. Static inspection only; the kernel was not compiled or executed. The measured-speedup claim was removed and launch assumptions were retained; executable code was not compiled or run. Also reviewed the CUDA transpose index mapping: the input tile coordinates, transposed output coordinates, and output leading dimension are consistent for a transpose, provided the grid covers `(ceil(width/TILE_DIM), ceil(height/TILE_DIM))`. Added this grid assumption to both examples in the source and all translations. This was a static index review; the kernel was not compiled or benchmarked. Performed a static audit of both repeated transpose kernels across all 13 editions: each has two matching C++ blocks, and executable code is identical across editions. Checked TILE_DIM=32, BLOCK_ROWS=8, the documented (32,8) block and ceil(width/TILE_DIM) × ceil(height/TILE_DIM) grid, bounds checks, synchronization, and row-major output indexing. The host launch is omitted; nvcc is unavailable, so compilation, execution, sanitizer checks, and benchmarking remain outstanding. On 2026-12-26, corrected both repeated CUDA transpose code examples in the Japanese source and all twelve translations: comments now limit the TILE_DIM+1 padding explanation to this 32-bit-float tile/access pattern and state that other patterns are not guaranteed conflict-free. Structural check found 49 headings and 40 URL occurrences in every edition. The code was not compiled or run."
         },
         "links": {
           "status": "checked",
@@ -304,9 +304,9 @@
     },
     "post/gpu-architecture-cuda-parallel-computing/index.de.md": {
       "source": "post/gpu-architecture-cuda-parallel-computing/index.md",
-      "sourceHash": "7b7698dd734c772dbba69fd0094a961e602b184f39771cc45fc91bc4d15a3b4b",
-      "translationHash": "602fa50fc8c92747c4bab19070b77160656ad4379eb50e216102a9d0aed26e19",
-      "reviewedAt": "2026-12-22",
+      "sourceHash": "721eb606817b3852d63958d18a998c3f62917564f47faac6986a40806854a7b6",
+      "translationHash": "b746dc4822e013e173417198c09233a292ea0c0aa8fa7e21d0a5fa3fbbd5b63e",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
@@ -325,7 +325,7 @@
         },
         "code": {
           "status": "not_applicable",
-          "note": "The edited prose paragraph contains no code example; CUDA code elsewhere in this article was not checked. Checked that executable lines in the two CUDA transpose code blocks match the Japanese source across the translations; this did not verify the kernel algorithm or performance claims. Added the previously missing TILE_DIM/BLOCK_ROWS definitions to both snippets and compared executable lines across editions. Static inspection only; the kernel was not compiled or executed. The measured-speedup claim was removed and launch assumptions were retained; executable code was not compiled or run. Also reviewed the CUDA transpose index mapping: the input tile coordinates, transposed output coordinates, and output leading dimension are consistent for a transpose, provided the grid covers `(ceil(width/TILE_DIM), ceil(height/TILE_DIM))`. Added this grid assumption to both examples in the source and all translations. This was a static index review; the kernel was not compiled or benchmarked. Performed a static audit of both repeated transpose kernels across all 13 editions: each has two matching C++ blocks, and executable code is identical across editions. Checked TILE_DIM=32, BLOCK_ROWS=8, the documented (32,8) block and ceil(width/TILE_DIM) × ceil(height/TILE_DIM) grid, bounds checks, synchronization, and row-major output indexing. The host launch is omitted; nvcc is unavailable, so compilation, execution, sanitizer checks, and benchmarking remain outstanding."
+          "note": "The edited prose paragraph contains no code example; CUDA code elsewhere in this article was not checked. Checked that executable lines in the two CUDA transpose code blocks match the Japanese source across the translations; this did not verify the kernel algorithm or performance claims. Added the previously missing TILE_DIM/BLOCK_ROWS definitions to both snippets and compared executable lines across editions. Static inspection only; the kernel was not compiled or executed. The measured-speedup claim was removed and launch assumptions were retained; executable code was not compiled or run. Also reviewed the CUDA transpose index mapping: the input tile coordinates, transposed output coordinates, and output leading dimension are consistent for a transpose, provided the grid covers `(ceil(width/TILE_DIM), ceil(height/TILE_DIM))`. Added this grid assumption to both examples in the source and all translations. This was a static index review; the kernel was not compiled or benchmarked. Performed a static audit of both repeated transpose kernels across all 13 editions: each has two matching C++ blocks, and executable code is identical across editions. Checked TILE_DIM=32, BLOCK_ROWS=8, the documented (32,8) block and ceil(width/TILE_DIM) × ceil(height/TILE_DIM) grid, bounds checks, synchronization, and row-major output indexing. The host launch is omitted; nvcc is unavailable, so compilation, execution, sanitizer checks, and benchmarking remain outstanding. On 2026-12-26, corrected both repeated CUDA transpose code examples in the Japanese source and all twelve translations: comments now limit the TILE_DIM+1 padding explanation to this 32-bit-float tile/access pattern and state that other patterns are not guaranteed conflict-free. Structural check found 49 headings and 40 URL occurrences in every edition. The code was not compiled or run."
         },
         "links": {
           "status": "checked",
@@ -341,9 +341,9 @@
     },
     "post/gpu-architecture-cuda-parallel-computing/index.ar.md": {
       "source": "post/gpu-architecture-cuda-parallel-computing/index.md",
-      "sourceHash": "7b7698dd734c772dbba69fd0094a961e602b184f39771cc45fc91bc4d15a3b4b",
-      "translationHash": "4d25074c96b10d7dd7c568d164d5acfeb54ea05bd7e35e04b4e4f80e9c07bb9f",
-      "reviewedAt": "2026-12-22",
+      "sourceHash": "721eb606817b3852d63958d18a998c3f62917564f47faac6986a40806854a7b6",
+      "translationHash": "b9cf844e64b92bc66dcd70c8752cab957e480f4ce2fc2105109025c97b978de4",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
@@ -362,7 +362,7 @@
         },
         "code": {
           "status": "not_applicable",
-          "note": "The edited prose paragraph contains no code example; CUDA code elsewhere in this article was not checked. Checked that executable lines in the two CUDA transpose code blocks match the Japanese source across the translations; this did not verify the kernel algorithm or performance claims. Added the previously missing TILE_DIM/BLOCK_ROWS definitions to both snippets and compared executable lines across editions. Static inspection only; the kernel was not compiled or executed. The measured-speedup claim was removed and launch assumptions were retained; executable code was not compiled or run. Also reviewed the CUDA transpose index mapping: the input tile coordinates, transposed output coordinates, and output leading dimension are consistent for a transpose, provided the grid covers `(ceil(width/TILE_DIM), ceil(height/TILE_DIM))`. Added this grid assumption to both examples in the source and all translations. This was a static index review; the kernel was not compiled or benchmarked. Performed a static audit of both repeated transpose kernels across all 13 editions: each has two matching C++ blocks, and executable code is identical across editions. Checked TILE_DIM=32, BLOCK_ROWS=8, the documented (32,8) block and ceil(width/TILE_DIM) × ceil(height/TILE_DIM) grid, bounds checks, synchronization, and row-major output indexing. The host launch is omitted; nvcc is unavailable, so compilation, execution, sanitizer checks, and benchmarking remain outstanding."
+          "note": "The edited prose paragraph contains no code example; CUDA code elsewhere in this article was not checked. Checked that executable lines in the two CUDA transpose code blocks match the Japanese source across the translations; this did not verify the kernel algorithm or performance claims. Added the previously missing TILE_DIM/BLOCK_ROWS definitions to both snippets and compared executable lines across editions. Static inspection only; the kernel was not compiled or executed. The measured-speedup claim was removed and launch assumptions were retained; executable code was not compiled or run. Also reviewed the CUDA transpose index mapping: the input tile coordinates, transposed output coordinates, and output leading dimension are consistent for a transpose, provided the grid covers `(ceil(width/TILE_DIM), ceil(height/TILE_DIM))`. Added this grid assumption to both examples in the source and all translations. This was a static index review; the kernel was not compiled or benchmarked. Performed a static audit of both repeated transpose kernels across all 13 editions: each has two matching C++ blocks, and executable code is identical across editions. Checked TILE_DIM=32, BLOCK_ROWS=8, the documented (32,8) block and ceil(width/TILE_DIM) × ceil(height/TILE_DIM) grid, bounds checks, synchronization, and row-major output indexing. The host launch is omitted; nvcc is unavailable, so compilation, execution, sanitizer checks, and benchmarking remain outstanding. On 2026-12-26, corrected both repeated CUDA transpose code examples in the Japanese source and all twelve translations: comments now limit the TILE_DIM+1 padding explanation to this 32-bit-float tile/access pattern and state that other patterns are not guaranteed conflict-free. Structural check found 49 headings and 40 URL occurrences in every edition. The code was not compiled or run."
         },
         "links": {
           "status": "checked",
@@ -378,9 +378,9 @@
     },
     "post/gpu-architecture-cuda-parallel-computing/index.ru.md": {
       "source": "post/gpu-architecture-cuda-parallel-computing/index.md",
-      "sourceHash": "7b7698dd734c772dbba69fd0094a961e602b184f39771cc45fc91bc4d15a3b4b",
-      "translationHash": "a609665dabd0e37327abb1652d1242c1d75b369139e3cbae76e5f56e38e7588d",
-      "reviewedAt": "2026-12-22",
+      "sourceHash": "721eb606817b3852d63958d18a998c3f62917564f47faac6986a40806854a7b6",
+      "translationHash": "973d813d2214f1d8e069d15ca8136ae16ca0e8873188fc517a914d609ddbbf53",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
@@ -399,7 +399,7 @@
         },
         "code": {
           "status": "not_applicable",
-          "note": "The edited prose paragraph contains no code example; CUDA code elsewhere in this article was not checked. Checked that executable lines in the two CUDA transpose code blocks match the Japanese source across the translations; this did not verify the kernel algorithm or performance claims. Added the previously missing TILE_DIM/BLOCK_ROWS definitions to both snippets and compared executable lines across editions. Static inspection only; the kernel was not compiled or executed. The measured-speedup claim was removed and launch assumptions were retained; executable code was not compiled or run. Also reviewed the CUDA transpose index mapping: the input tile coordinates, transposed output coordinates, and output leading dimension are consistent for a transpose, provided the grid covers `(ceil(width/TILE_DIM), ceil(height/TILE_DIM))`. Added this grid assumption to both examples in the source and all translations. This was a static index review; the kernel was not compiled or benchmarked. Performed a static audit of both repeated transpose kernels across all 13 editions: each has two matching C++ blocks, and executable code is identical across editions. Checked TILE_DIM=32, BLOCK_ROWS=8, the documented (32,8) block and ceil(width/TILE_DIM) × ceil(height/TILE_DIM) grid, bounds checks, synchronization, and row-major output indexing. The host launch is omitted; nvcc is unavailable, so compilation, execution, sanitizer checks, and benchmarking remain outstanding."
+          "note": "The edited prose paragraph contains no code example; CUDA code elsewhere in this article was not checked. Checked that executable lines in the two CUDA transpose code blocks match the Japanese source across the translations; this did not verify the kernel algorithm or performance claims. Added the previously missing TILE_DIM/BLOCK_ROWS definitions to both snippets and compared executable lines across editions. Static inspection only; the kernel was not compiled or executed. The measured-speedup claim was removed and launch assumptions were retained; executable code was not compiled or run. Also reviewed the CUDA transpose index mapping: the input tile coordinates, transposed output coordinates, and output leading dimension are consistent for a transpose, provided the grid covers `(ceil(width/TILE_DIM), ceil(height/TILE_DIM))`. Added this grid assumption to both examples in the source and all translations. This was a static index review; the kernel was not compiled or benchmarked. Performed a static audit of both repeated transpose kernels across all 13 editions: each has two matching C++ blocks, and executable code is identical across editions. Checked TILE_DIM=32, BLOCK_ROWS=8, the documented (32,8) block and ceil(width/TILE_DIM) × ceil(height/TILE_DIM) grid, bounds checks, synchronization, and row-major output indexing. The host launch is omitted; nvcc is unavailable, so compilation, execution, sanitizer checks, and benchmarking remain outstanding. On 2026-12-26, corrected both repeated CUDA transpose code examples in the Japanese source and all twelve translations: comments now limit the TILE_DIM+1 padding explanation to this 32-bit-float tile/access pattern and state that other patterns are not guaranteed conflict-free. Structural check found 49 headings and 40 URL occurrences in every edition. The code was not compiled or run."
         },
         "links": {
           "status": "checked",
@@ -415,9 +415,9 @@
     },
     "post/gpu-architecture-cuda-parallel-computing/index.id.md": {
       "source": "post/gpu-architecture-cuda-parallel-computing/index.md",
-      "sourceHash": "7b7698dd734c772dbba69fd0094a961e602b184f39771cc45fc91bc4d15a3b4b",
-      "translationHash": "eef10f6e8a9164586c8528aa64053544649ca1aff9fb1a896653fb1e8530eace",
-      "reviewedAt": "2026-12-22",
+      "sourceHash": "721eb606817b3852d63958d18a998c3f62917564f47faac6986a40806854a7b6",
+      "translationHash": "ed858e0ef6255b73568a9ec21a7b8cc7f7a2b9b1816a85372985c6a56e871a57",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
@@ -436,7 +436,7 @@
         },
         "code": {
           "status": "not_applicable",
-          "note": "The edited prose paragraph contains no code example; CUDA code elsewhere in this article was not checked. Checked that executable lines in the two CUDA transpose code blocks match the Japanese source across the translations; this did not verify the kernel algorithm or performance claims. Added the previously missing TILE_DIM/BLOCK_ROWS definitions to both snippets and compared executable lines across editions. Static inspection only; the kernel was not compiled or executed. The measured-speedup claim was removed and launch assumptions were retained; executable code was not compiled or run. Also reviewed the CUDA transpose index mapping: the input tile coordinates, transposed output coordinates, and output leading dimension are consistent for a transpose, provided the grid covers `(ceil(width/TILE_DIM), ceil(height/TILE_DIM))`. Added this grid assumption to both examples in the source and all translations. This was a static index review; the kernel was not compiled or benchmarked. Performed a static audit of both repeated transpose kernels across all 13 editions: each has two matching C++ blocks, and executable code is identical across editions. Checked TILE_DIM=32, BLOCK_ROWS=8, the documented (32,8) block and ceil(width/TILE_DIM) × ceil(height/TILE_DIM) grid, bounds checks, synchronization, and row-major output indexing. The host launch is omitted; nvcc is unavailable, so compilation, execution, sanitizer checks, and benchmarking remain outstanding."
+          "note": "The edited prose paragraph contains no code example; CUDA code elsewhere in this article was not checked. Checked that executable lines in the two CUDA transpose code blocks match the Japanese source across the translations; this did not verify the kernel algorithm or performance claims. Added the previously missing TILE_DIM/BLOCK_ROWS definitions to both snippets and compared executable lines across editions. Static inspection only; the kernel was not compiled or executed. The measured-speedup claim was removed and launch assumptions were retained; executable code was not compiled or run. Also reviewed the CUDA transpose index mapping: the input tile coordinates, transposed output coordinates, and output leading dimension are consistent for a transpose, provided the grid covers `(ceil(width/TILE_DIM), ceil(height/TILE_DIM))`. Added this grid assumption to both examples in the source and all translations. This was a static index review; the kernel was not compiled or benchmarked. Performed a static audit of both repeated transpose kernels across all 13 editions: each has two matching C++ blocks, and executable code is identical across editions. Checked TILE_DIM=32, BLOCK_ROWS=8, the documented (32,8) block and ceil(width/TILE_DIM) × ceil(height/TILE_DIM) grid, bounds checks, synchronization, and row-major output indexing. The host launch is omitted; nvcc is unavailable, so compilation, execution, sanitizer checks, and benchmarking remain outstanding. On 2026-12-26, corrected both repeated CUDA transpose code examples in the Japanese source and all twelve translations: comments now limit the TILE_DIM+1 padding explanation to this 32-bit-float tile/access pattern and state that other patterns are not guaranteed conflict-free. Structural check found 49 headings and 40 URL occurrences in every edition. The code was not compiled or run."
         },
         "links": {
           "status": "checked",

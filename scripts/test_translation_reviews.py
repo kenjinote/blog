@@ -93,6 +93,15 @@ class ReviewTest(unittest.TestCase):
         self.assertTrue(row["humanConfirmed"])
         self.assertEqual(row["reviewKind"], "human")
 
+    def test_incomplete_review_is_not_reported_as_current(self):
+        self.evidence()
+        self.record()
+        ledger = reviews.load_ledger()
+        ledger["reviews"][self.target]["scopeIncomplete"] = True
+        row = next(row for row in reviews.rows(ledger) if row["language"] == "en")
+        self.assertEqual(row["status"], "scope_incomplete")
+        self.assertTrue(row["scopeIncomplete"])
+
 
 if __name__ == "__main__":
     unittest.main()

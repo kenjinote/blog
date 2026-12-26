@@ -111,7 +111,7 @@ Global memory GPU से जुड़ी DRAM होती है, जैसे 
 constexpr int TILE_DIM = 32;
 constexpr int BLOCK_ROWS = 8;
 __global__ void transposeSharedOptimized(float *odata, const float *idata, int width, int height) {
-    // शेयर्ड मेमोरी घोषणा। बैंक संघर्षों से बचने के लिए '+ 1' पैडिंग सम्मिलित करें
+    // इस 32-बिट float ट्रांसपोज़ पैटर्न में कॉलम रीड के बैंक संघर्ष से बचने के लिए पंक्ति की चौड़ाई एक तत्व बढ़ाई जाती है
     __shared__ float tile[TILE_DIM][TILE_DIM + 1];
 
     // इनपुट मैट्रिक्स पर वैश्विक सूचकांक (पढ़ने के लिए)
@@ -138,7 +138,7 @@ __global__ void transposeSharedOptimized(float *odata, const float *idata, int w
     for (int j = 0; j < TILE_DIM; j += BLOCK_ROWS) {
         if (xIndex_out < height && (yIndex_out + j) < width) {
             // शेयर्ड मेमोरी से ट्रांसपोज़ किए गए स्थान से पढ़ें।
-            // [TILE_DIM+1] पैडिंग के कारण, कॉलम दिशा में एक्सेस करते समय कोई बैंक संघर्ष नहीं होता है
+            // यह इसी टाइल आकार और एक्सेस पैटर्न पर लागू होता है; अन्य पैटर्न में संघर्ष न होने की गारंटी नहीं देता।
             odata[(yIndex_out + j) * height + xIndex_out] = tile[threadIdx.x][threadIdx.y + j];
         }
     }
@@ -273,7 +273,7 @@ Global memory GPU से जुड़ी DRAM होती है, जैसे 
 constexpr int TILE_DIM = 32;
 constexpr int BLOCK_ROWS = 8;
 __global__ void transposeSharedOptimized(float *odata, const float *idata, int width, int height) {
-    // शेयर्ड मेमोरी घोषणा। बैंक संघर्षों से बचने के लिए '+ 1' पैडिंग सम्मिलित करें
+    // इस 32-बिट float ट्रांसपोज़ पैटर्न में कॉलम रीड के बैंक संघर्ष से बचने के लिए पंक्ति की चौड़ाई एक तत्व बढ़ाई जाती है
     __shared__ float tile[TILE_DIM][TILE_DIM + 1];
 
     // इनपुट मैट्रिक्स पर वैश्विक सूचकांक (पढ़ने के लिए)
@@ -300,7 +300,7 @@ __global__ void transposeSharedOptimized(float *odata, const float *idata, int w
     for (int j = 0; j < TILE_DIM; j += BLOCK_ROWS) {
         if (xIndex_out < height && (yIndex_out + j) < width) {
             // शेयर्ड मेमोरी से ट्रांसपोज़ किए गए स्थान से पढ़ें।
-            // [TILE_DIM+1] पैडिंग के कारण, कॉलम दिशा में एक्सेस करते समय कोई बैंक संघर्ष नहीं होता है
+            // यह इसी टाइल आकार और एक्सेस पैटर्न पर लागू होता है; अन्य पैटर्न में संघर्ष न होने की गारंटी नहीं देता।
             odata[(yIndex_out + j) * height + xIndex_out] = tile[threadIdx.x][threadIdx.y + j];
         }
     }

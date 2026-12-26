@@ -111,7 +111,7 @@ Dies ist ein Beispiel für einen Transpose-Kernel mit Shared Memory. Es setzt `T
 constexpr int TILE_DIM = 32;
 constexpr int BLOCK_ROWS = 8;
 __global__ void transposeSharedOptimized(float *odata, const float *idata, int width, int height) {
-    // Deklaration von Shared Memory. '+ 1' Padding wird hinzugefügt, um Bankkonflikte zu vermeiden
+    // Für dieses 32-Bit-Float-Transpositionsmuster wird die Zeilenbreite um ein Element erhöht, um Bankkonflikte beim Spaltenlesen zu vermeiden
     __shared__ float tile[TILE_DIM][TILE_DIM + 1];
 
     // Globaler Index auf der Eingabematrix (zum Lesen)
@@ -138,7 +138,7 @@ __global__ void transposeSharedOptimized(float *odata, const float *idata, int w
     for (int j = 0; j < TILE_DIM; j += BLOCK_ROWS) {
         if (xIndex_out < height && (yIndex_out + j) < width) {
             // Vom Shared Memory an der transponierten Position lesen.
-            // Durch das [TILE_DIM+1]-Padding treten auch beim Zugriff in Spaltenrichtung keine Bankkonflikte auf
+            // Diese Aussage gilt für diese Kachelform und dieses Zugriffsmuster; sie garantiert keine konfliktfreien anderen Muster.
             odata[(yIndex_out + j) * height + xIndex_out] = tile[threadIdx.x][threadIdx.y + j];
         }
     }
@@ -273,7 +273,7 @@ Dies ist ein Beispiel für einen Transpose-Kernel mit Shared Memory. Es setzt `T
 constexpr int TILE_DIM = 32;
 constexpr int BLOCK_ROWS = 8;
 __global__ void transposeSharedOptimized(float *odata, const float *idata, int width, int height) {
-    // Deklaration von Shared Memory. '+ 1' Padding wird hinzugefügt, um Bankkonflikte zu vermeiden
+    // Für dieses 32-Bit-Float-Transpositionsmuster wird die Zeilenbreite um ein Element erhöht, um Bankkonflikte beim Spaltenlesen zu vermeiden
     __shared__ float tile[TILE_DIM][TILE_DIM + 1];
 
     // Globaler Index auf der Eingabematrix (zum Lesen)
@@ -300,7 +300,7 @@ __global__ void transposeSharedOptimized(float *odata, const float *idata, int w
     for (int j = 0; j < TILE_DIM; j += BLOCK_ROWS) {
         if (xIndex_out < height && (yIndex_out + j) < width) {
             // Vom Shared Memory an der transponierten Position lesen.
-            // Durch das [TILE_DIM+1]-Padding treten auch beim Zugriff in Spaltenrichtung keine Bankkonflikte auf
+            // Diese Aussage gilt für diese Kachelform und dieses Zugriffsmuster; sie garantiert keine konfliktfreien anderen Muster.
             odata[(yIndex_out + j) * height + xIndex_out] = tile[threadIdx.x][threadIdx.y + j];
         }
     }

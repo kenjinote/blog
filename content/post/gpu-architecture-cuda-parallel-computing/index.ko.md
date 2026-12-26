@@ -111,7 +111,7 @@ FP8, INT8, INT4는 일부 세대와 명령에서 지원된다. 낮은 정밀도�
 constexpr int TILE_DIM = 32;
 constexpr int BLOCK_ROWS = 8;
 __global__ void transposeSharedOptimized(float *odata, const float *idata, int width, int height) {
-    // 공유 메모리 선언. 뱅크 충돌을 피하기 위해 '+ 1' 패딩을 넣음
+    // 이 32비트 float 전치 패턴에서 열 읽기 시 뱅크 충돌을 피하도록 행 너비를 요소 하나만큼 늘림
     __shared__ float tile[TILE_DIM][TILE_DIM + 1];
 
     // 입력 행렬상의 글로벌 인덱스(읽기용)
@@ -138,7 +138,7 @@ __global__ void transposeSharedOptimized(float *odata, const float *idata, int w
     for (int j = 0; j < TILE_DIM; j += BLOCK_ROWS) {
         if (xIndex_out < height && (yIndex_out + j) < width) {
             // 공유 메모리에서는 전치된 위치에서 읽어냄.
-            // [TILE_DIM+1] 패딩으로 인해 열 방향 접근 시에도 뱅크 충돌이 발생하지 않음
+            // 이 타일 형태와 접근 패턴에 해당하며, 다른 패턴에서도 충돌이 없음을 보장하지 않음
             odata[(yIndex_out + j) * height + xIndex_out] = tile[threadIdx.x][threadIdx.y + j];
         }
     }
@@ -273,7 +273,7 @@ FP8, INT8, INT4는 일부 세대와 명령에서 지원된다. 낮은 정밀도�
 constexpr int TILE_DIM = 32;
 constexpr int BLOCK_ROWS = 8;
 __global__ void transposeSharedOptimized(float *odata, const float *idata, int width, int height) {
-    // 공유 메모리 선언. 뱅크 충돌을 피하기 위해 '+ 1' 패딩을 넣음
+    // 이 32비트 float 전치 패턴에서 열 읽기 시 뱅크 충돌을 피하도록 행 너비를 요소 하나만큼 늘림
     __shared__ float tile[TILE_DIM][TILE_DIM + 1];
 
     // 입력 행렬상의 글로벌 인덱스(읽기용)
@@ -300,7 +300,7 @@ __global__ void transposeSharedOptimized(float *odata, const float *idata, int w
     for (int j = 0; j < TILE_DIM; j += BLOCK_ROWS) {
         if (xIndex_out < height && (yIndex_out + j) < width) {
             // 공유 메모리에서는 전치된 위치에서 읽어냄.
-            // [TILE_DIM+1] 패딩으로 인해 열 방향 접근 시에도 뱅크 충돌이 발생하지 않음
+            // 이 타일 형태와 접근 패턴에 해당하며, 다른 패턴에서도 충돌이 없음을 보장하지 않음
             odata[(yIndex_out + j) * height + xIndex_out] = tile[threadIdx.x][threadIdx.y + j];
         }
     }

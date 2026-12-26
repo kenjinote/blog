@@ -1,0 +1,495 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/hasse/index.en.md": {
+      "source": "post/hasse/index.md",
+      "sourceHash": "1a5f29e82e969f3e3f3180baa2279f9e361fed93ec801864fb9cd79076625fa5",
+      "translationHash": "7702b33e225970eeb25b7c908bf3eb8c004e08ec105ee276ca2c877ed9431a72",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete English title and sections 1–14 with the Japanese original. Corrected the opening, several idioms and overstatements, the class-field explanation, and the section 12 historical account. Also made the section 14 death statement explicit and removed wording that could imply suicide. On 2026-12-26, rechecked the nontrivial-zero definition in Section 6 against the source. The Japanese text now explicitly excludes only the all-zero vector; all twelve translations already expressed that meaning."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed p-adic numbers, local-global principle, Hasse-Minkowski, quadratic forms, Hasse-Weil bound, class field theory, local/global fields, and Artin reciprocity throughout."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the quadratic-form local-global statement, Hasse-Minkowski criterion, elliptic-curve bound, and general Hasse-Weil bound."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Reviewed the English article diagram; it now uses bottom-to-top arrows for the divisor order, with all 12 cover relations matching the Japanese source."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Reviewed English link contexts and checked all 65 unique Markdown URL targets across the bundle; all returned HTTP 200."
+        }
+      },
+      "summary": "Full-text AI review of the English edition against the Japanese original across all 14 sections. Improved the title and opening, corrected awkward or overbroad wording, clarified class field theory and the quadratic-form criterion, corrected the Hasse-Weil and Nazi-era history passages, and aligned the Hasse diagram with the divisibility order. All 65 unique Markdown URL targets returned HTTP 200.",
+      "limitations": [
+        "AI review; no human confirmation.",
+        "Historical claims outside the sourced section 12 summary were checked for translation fidelity, not independently fact-checked.",
+        "No Hugo rendering or published-page verification."
+      ],
+      "scopeIncomplete": true,
+      "remainingScope": "Hugo rendering and published-page verification remain; historical facts outside the cited section 12 summary have not been independently researched."
+    },
+    "post/hasse/index.zh-cn.md": {
+      "source": "post/hasse/index.md",
+      "sourceHash": "1a5f29e82e969f3e3f3180baa2279f9e361fed93ec801864fb9cd79076625fa5",
+      "translationHash": "f23767f5e4c20104d652b1872a0c107685823f00051d89d829eee8e528adcea1",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Simplified Chinese title and sections 1–14 with the Japanese original. Corrected a duplicated phrase, softened an overstatement about Göttingen, and improved the Hasse-diagram, editorial and conclusion wording. On 2026-12-26, rechecked the nontrivial-zero definition in Section 6 against the source. The Japanese text now explicitly excludes only the all-zero vector; all twelve translations already expressed that meaning."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed p-adic numbers, local-global principle, Hasse-Minkowski, quadratic forms, Hasse-Weil bound, finite fields, class field theory, abelian Galois groups, and the Riemann-hypothesis terminology throughout."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the nontrivial-zero criterion for rational quadratic forms, requiring nontrivial solutions over the reals and every p-adic field, the Hasse-Weil curve bound, and the distinction from Weil conjectures and Deligne’s result."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Reviewed the Simplified Chinese Hasse diagram and verified its bottom-to-top divisibility order and all 12 cover relations against the Japanese source."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Reviewed Simplified Chinese link contexts and checked all 65 unique Markdown URL targets across the Hasse bundle; all returned HTTP 200."
+        }
+      },
+      "summary": "Full-text AI review of the Simplified Chinese edition against the Japanese original across all 14 sections. Corrected a duplicated phrase and several literal passages, clarified the class-field and nontrivial local-solubility statements, checked mathematical terminology and diagram direction, and retained the sourced historical account. All 65 unique Markdown URL targets returned HTTP 200.",
+      "limitations": [
+        "AI review; no human confirmation.",
+        "Historical claims outside the cited section 12 summary were checked for translation fidelity, not independently fact-checked.",
+        "No Hugo rendering or published-page verification."
+      ],
+      "scopeIncomplete": true,
+      "remainingScope": "Hugo rendering and published-page verification remain; historical facts outside the cited section 12 summary have not been independently researched."
+    },
+    "post/hasse/index.es.md": {
+      "source": "post/hasse/index.md",
+      "sourceHash": "1a5f29e82e969f3e3f3180baa2279f9e361fed93ec801864fb9cd79076625fa5",
+      "translationHash": "164f0b8e74617ba967ffba4587c78f427d27c0c0aa099da542a3a80e8e448be0",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Spanish title and sections 1–14 with the Japanese original. Fixed the suicide implication in the death sentence and improved idioms, the Noether passage, and several awkward literal translations. On 2026-12-26, rechecked the nontrivial-zero definition in Section 6 against the source. The Japanese text now explicitly excludes only the all-zero vector; all twelve translations already expressed that meaning."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed p-adic numbers, local-global principle, Hasse-Minkowski, quadratic forms, Hasse-Weil bound, class field theory, local/global fields, and Artin reciprocity throughout."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the quadratic-form local-global statement, Hasse-Minkowski criterion, elliptic-curve bound, and general Hasse-Weil bound."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Reviewed the Spanish edition diagram; it uses the conventional bottom-to-top arrows for divisibility, and all 12 cover relations match the source."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Reviewed Spanish link contexts and checked all 65 unique Markdown URL targets across the bundle; all returned HTTP 200."
+        }
+      },
+      "summary": "Full-text AI review of the Spanish edition against the Japanese original across all 14 sections. Corrected the death sentence that could imply suicide, improved awkward idioms and terminology, clarified the quadratic-form and class-field descriptions, and aligned the Hasse diagram with the divisibility order. All 65 unique Markdown URL targets returned HTTP 200.",
+      "limitations": [
+        "AI review; no human confirmation.",
+        "Historical claims outside the sourced section 12 summary were checked for translation fidelity, not independently fact-checked.",
+        "No Hugo rendering or published-page verification."
+      ],
+      "scopeIncomplete": true,
+      "remainingScope": "Hugo rendering and published-page verification remain; historical facts outside the cited section 12 summary have not been independently researched."
+    },
+    "post/hasse/index.ko.md": {
+      "source": "post/hasse/index.md",
+      "sourceHash": "1a5f29e82e969f3e3f3180baa2279f9e361fed93ec801864fb9cd79076625fa5",
+      "translationHash": "bdad96aa8dd428c73e26cc266960bd1c64053e6540e50e14bf936b5115094483",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Korean title and sections 1–14 with the Japanese original. Corrected a mistranslation of class field theory, a nontrivial-solution error, and literal phrasing in sections 1, 3, 7, 11, 13 and 14. On 2026-12-26, rechecked the nontrivial-zero definition in Section 6 against the source. The Japanese text now explicitly excludes only the all-zero vector; all twelve translations already expressed that meaning."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed p-adic numbers, local-global principle, Hasse-Minkowski, quadratic forms, Hasse-Weil bound, finite fields, class field theory (류체론), abelian Galois groups, central simple algebras and Artin reciprocity throughout."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked that the quadratic-form criterion requires nontrivial solutions over the rationals, reals and every p-adic field; checked the Hasse-Weil bound and the distinction from the Weil conjectures and Deligne’s result."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Reviewed the Korean Hasse diagram and verified its bottom-to-top divisibility order and all 12 cover relations against the Japanese source."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Reviewed Korean link contexts and checked all 65 unique Markdown URL targets across the Hasse bundle; all returned HTTP 200."
+        }
+      },
+      "summary": "Full-text AI review of the Korean edition against the Japanese original across all 14 sections. Corrected the class-field mistranslation, the nontrivial-solution description, the divisibility term and literal phrasing; checked mathematical statements, diagram direction and the sourced historical account. All 65 unique Markdown URL targets returned HTTP 200.",
+      "limitations": [
+        "AI review; no human confirmation.",
+        "Historical claims outside the cited section 12 summary were checked for translation fidelity, not independently fact-checked.",
+        "No Hugo rendering or published-page verification."
+      ],
+      "scopeIncomplete": true,
+      "remainingScope": "Hugo rendering and published-page verification remain; historical facts outside the cited section 12 summary have not been independently researched."
+    },
+    "post/hasse/index.pt.md": {
+      "source": "post/hasse/index.md",
+      "sourceHash": "1a5f29e82e969f3e3f3180baa2279f9e361fed93ec801864fb9cd79076625fa5",
+      "translationHash": "6a892b11f5886a4052c64810b42d34fc9938c6ddd53c01d1eef70265a3744690",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Portuguese title and sections 1–14 with the Japanese original. Improved literal phrasing in the opening, Göttingen, Noether, editorial and conclusion passages, and retained the corrected historical account. On 2026-12-26, rechecked the nontrivial-zero definition in Section 6 against the source. The Japanese text now explicitly excludes only the all-zero vector; all twelve translations already expressed that meaning."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed p-adic numbers, local-global principle, Hasse-Minkowski, quadratic forms, Hasse-Weil bound, finite fields, class field theory, abelian Galois groups, number fields and Artin reciprocity throughout."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the nontrivial-zero criterion for rational quadratic forms, the real and p-adic conditions, elliptic-curve and general Hasse-Weil bounds, and the distinction between the Weil conjectures and Deligne’s 1974 result."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Reviewed the Portuguese Hasse diagram and verified its bottom-to-top divisibility order and all 12 cover relations against the Japanese source."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Reviewed Portuguese link contexts and checked all 65 unique Markdown URL targets across the Hasse bundle; all returned HTTP 200."
+        }
+      },
+      "summary": "Full-text AI review of the Portuguese edition against the Japanese original across all 14 sections. Corrected literal phrasing and terminology, clarified the class-field definition and nontrivial local-solubility condition, confirmed the Hasse bounds and diagram, and retained the sourced historical account. All 65 unique Markdown URL targets returned HTTP 200.",
+      "limitations": [
+        "AI review; no human confirmation.",
+        "Historical claims outside the cited section 12 summary were checked for translation fidelity, not independently fact-checked.",
+        "No Hugo rendering or published-page verification."
+      ],
+      "scopeIncomplete": true,
+      "remainingScope": "Hugo rendering and published-page verification remain; historical facts outside the cited section 12 summary have not been independently researched."
+    },
+    "post/hasse/index.zh-tw.md": {
+      "source": "post/hasse/index.md",
+      "sourceHash": "1a5f29e82e969f3e3f3180baa2279f9e361fed93ec801864fb9cd79076625fa5",
+      "translationHash": "4ec23836d219f7d992bf4cfd2f1b885be69af3efde44164b51489b0d73cb2a0f",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Traditional Chinese title and sections 1–14 with the Japanese original. Corrected duplicated phrasing, overstatement about Göttingen, and literal passages in the Hasse-diagram, Noether, editorial and conclusion sections. On 2026-12-26, rechecked the nontrivial-zero definition in Section 6 against the source. The Japanese text now explicitly excludes only the all-zero vector; all twelve translations already expressed that meaning."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed p-adic numbers, local-global principle, Hasse-Minkowski, quadratic forms, Hasse-Weil bound, finite fields, class field theory, abelian Galois groups and Artin reciprocity; standardized 局部-全域 terminology."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the nontrivial-zero criterion for rational quadratic forms, requiring nontrivial solutions over the reals and each p-adic field, the Hasse-Weil curve bound, and the distinction from Weil conjectures and Deligne’s result."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Reviewed the Traditional Chinese Hasse diagram and verified its bottom-to-top divisibility order and all 12 cover relations against the Japanese source."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Reviewed Traditional Chinese link contexts and checked all 65 unique Markdown URL targets across the Hasse bundle; all returned HTTP 200."
+        }
+      },
+      "summary": "Full-text AI review of the Traditional Chinese edition against the Japanese original across all 14 sections. Standardized local-global terminology, clarified the nontrivial local-solubility condition, corrected literal phrasing, and checked the mathematical statements and diagram direction. All 65 unique Markdown URL targets returned HTTP 200.",
+      "limitations": [
+        "AI review; no human confirmation.",
+        "Historical claims outside the cited section 12 summary were checked for translation fidelity, not independently fact-checked.",
+        "No Hugo rendering or published-page verification."
+      ],
+      "scopeIncomplete": true,
+      "remainingScope": "Hugo rendering and published-page verification remain; historical facts outside the cited section 12 summary have not been independently researched."
+    },
+    "post/hasse/index.hi.md": {
+      "source": "post/hasse/index.md",
+      "sourceHash": "1a5f29e82e969f3e3f3180baa2279f9e361fed93ec801864fb9cd79076625fa5",
+      "translationHash": "c80302d77892defc721b098127e37666e435ede07d6813c9bfd864af904c91af",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Hindi title and sections 1–14 with the Japanese original. Corrected the nontrivial-solution explanation, the Noether phrasing, the section 12 historical account, and several other meaning/grammar issues. Also made the section 14 death statement explicit and removed wording that could imply suicide. On 2026-12-26, rechecked the nontrivial-zero definition in Section 6 against the source. The Japanese text now explicitly excludes only the all-zero vector; all twelve translations already expressed that meaning."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed p-adic numbers, Hasse principle, Hasse-Minkowski and Hasse-Weil, class field theory, local/global class field theory, reciprocity, and algebra terms throughout."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the quadratic-form local-global statement and Hasse-Minkowski equivalence, the elliptic-curve formula, and the general Hasse-Weil bound."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Replaced the misleading downward arrow diagram with the same conventional bottom-to-top divisibility Hasse diagram in all 13 editions; verified all 12 cover relations and identical graph structure."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Reviewed Hindi link context, corrected the unrelated link in the opening, and checked all 65 unique Markdown URL targets across the bundle; all returned HTTP 200."
+        }
+      },
+      "summary": "Full-text AI review of the Hindi edition against the Japanese original across all 14 sections. Corrected the broken opening link, the nontrivial-solution translation, class-field theory terminology, Noether phrasing, terminology and grammar issues, and the section 12 historical summary. Checked the mathematical statements and diagram structure; all 65 unique Markdown URL targets returned HTTP 200.",
+      "limitations": [
+        "AI review; no human confirmation.",
+        "Historical claims outside the sourced section 12 summary were checked for translation fidelity, not independently fact-checked.",
+        "No Hugo rendering or published-page verification."
+      ],
+      "scopeIncomplete": true,
+      "remainingScope": "Hugo rendering and published-page verification remain; historical facts outside the cited section 12 summary have not been independently researched."
+    },
+    "post/hasse/index.fr.md": {
+      "source": "post/hasse/index.md",
+      "sourceHash": "1a5f29e82e969f3e3f3180baa2279f9e361fed93ec801864fb9cd79076625fa5",
+      "translationHash": "a09e996d157cadcaf45d2449ce20e658bacf27c2a0ce6563724b9334f0870a16",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete French title and sections 1–14 with the Japanese original. Corrected the nontrivial-solution mistranslation, the section 14 death wording, and several awkward literal translations. On 2026-12-26, rechecked the nontrivial-zero definition in Section 6 against the source. The Japanese text now explicitly excludes only the all-zero vector; all twelve translations already expressed that meaning."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed p-adic numbers, local-global principle, Hasse-Minkowski, quadratic forms, Hasse-Weil bound, théorie des corps de classes, and Artin reciprocity throughout."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the quadratic-form local-global statement and nontrivial-zero condition, elliptic-curve bound, and general Hasse-Weil bound."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Reviewed the French edition diagram; it uses the conventional bottom-to-top arrows for divisibility, and all 12 cover relations match the source."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Reviewed French link contexts and checked all 65 unique Markdown URL targets across the bundle; all returned HTTP 200."
+        }
+      },
+      "summary": "Full-text AI review of the French edition against the Japanese original across all 14 sections. Corrected the nontrivial-solution mistranslation, class-field terminology, the death sentence that could imply suicide, and several awkward literal phrases. The diagram follows the divisor order, and all 65 unique URL targets returned HTTP 200.",
+      "limitations": [
+        "AI review; no human confirmation.",
+        "Historical claims outside the sourced section 12 summary were checked for translation fidelity, not independently fact-checked.",
+        "No Hugo rendering or published-page verification."
+      ],
+      "scopeIncomplete": true,
+      "remainingScope": "Hugo rendering and published-page verification remain; historical facts outside the cited section 12 summary have not been independently researched."
+    },
+    "post/hasse/index.de.md": {
+      "source": "post/hasse/index.md",
+      "sourceHash": "1a5f29e82e969f3e3f3180baa2279f9e361fed93ec801864fb9cd79076625fa5",
+      "translationHash": "831a0e65ae88b49a2ed581802e2b92f93d15820d7cbcbd258fb656e24fc42a00",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete German title and sections 1–14 with the Japanese original. Corrected awkward literal translations, clarified the local-global scope and historical account, and improved the class-field and Noether passages. On 2026-12-26, rechecked the nontrivial-zero definition in Section 6 against the source. The Japanese text now explicitly excludes only the all-zero vector; all twelve translations already expressed that meaning."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed p-adic numbers, local-global principle, Hasse-Minkowski theorem, quadratic forms, Hasse-Weil bound, class field theory, abelian Galois groups, and Artin reciprocity throughout."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the nontrivial-zero criterion for rational quadratic forms, local fields, elliptic and general Hasse-Weil bounds, and the finite-field/Weil-conjecture distinction."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Reviewed the German Hasse diagram and verified its bottom-to-top divisibility order and all 12 cover relations against the Japanese source."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Reviewed German link contexts and checked all 65 unique Markdown URL targets across the Hasse bundle; all returned HTTP 200."
+        }
+      },
+      "summary": "Full-text AI review of the German edition against the Japanese original across all 14 sections. Corrected translation and terminology issues, clarified the quadratic-form criterion and class field theory, aligned the Hasse diagram, and revised the Hasse-Weil and historical passages. All 65 unique Markdown URL targets returned HTTP 200.",
+      "limitations": [
+        "AI review; no human confirmation.",
+        "Historical claims outside the cited section 12 summary were checked for translation fidelity, not independently fact-checked.",
+        "No Hugo rendering or published-page verification."
+      ],
+      "scopeIncomplete": true,
+      "remainingScope": "Hugo rendering and published-page verification remain; historical facts outside the cited section 12 summary have not been independently researched."
+    },
+    "post/hasse/index.ar.md": {
+      "source": "post/hasse/index.md",
+      "sourceHash": "1a5f29e82e969f3e3f3180baa2279f9e361fed93ec801864fb9cd79076625fa5",
+      "translationHash": "a4ad29b1f332fc18a0b1ee5d3c0b8f8856a299c5e8e0c1c3189502125f647013",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Arabic title and sections 1–14 with the Japanese original. Fixed the class-field theory mistranslation and several meaning/grammar issues in sections 8–10. Also made the section 14 death statement explicit and removed wording that could imply suicide. On 2026-12-26, rechecked the nontrivial-zero definition in Section 6 against the source. The Japanese text now explicitly excludes only the all-zero vector; all twelve translations already expressed that meaning."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed p-adic numbers, local-global principle, Hasse-Minkowski, class field theory (الحقول الصنفية), Hasse-Weil bound, genus, zeta functions, and named results throughout."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the quadratic-form local-global statement, Hasse-Minkowski equivalence, elliptic-curve bound, and general Hasse-Weil bound; formulas and scope match the Japanese source after correction."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Replaced the misleading downward arrow diagram with the same conventional bottom-to-top divisibility Hasse diagram in all 13 editions; verified all 12 cover relations and identical graph structure."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Reviewed Arabic link context and the corrected p-adic/Hasse references. All 65 unique Markdown URL targets across the bundle returned HTTP 200."
+        }
+      },
+      "summary": "Full-text AI review of the Arabic edition against the Japanese original across all 14 sections. Corrected the p-adic term in the opening, the class-field theory mistranslation, awkward phrasing in the Noether section, the geometric-connectedness term, and the inaccurate local-global and Hasse-Weil explanations. The Nazi-era summary was revised with cited sources. All 65 unique URL targets returned HTTP 200; the diagram and mathematical statements were checked.",
+      "limitations": [
+        "AI review; no human confirmation.",
+        "Historical claims outside the Nazi-era summary and mathematical claims outside sections 5, 6, and 8 were checked for translation fidelity, not independently fact-checked.",
+        "No Hugo rendering or published-page verification."
+      ],
+      "scopeIncomplete": true,
+      "remainingScope": "Hugo rendering and published-page verification remain; historical facts outside the cited section 12 summary have not been independently researched."
+    },
+    "post/hasse/index.ru.md": {
+      "source": "post/hasse/index.md",
+      "sourceHash": "1a5f29e82e969f3e3f3180baa2279f9e361fed93ec801864fb9cd79076625fa5",
+      "translationHash": "0ab9451b0464ead6ee52de463b381d1edf938330fb557157eb9e2a09bbbb8b1c",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Russian title and sections 1–14 with the Japanese original. Reworked literal phrasing in the opening, Göttingen, Hasse diagram, Noether, class-field, editorial and conclusion passages; retained the revised historical account. On 2026-12-26, rechecked the nontrivial-zero definition in Section 6 against the source. The Japanese text now explicitly excludes only the all-zero vector; all twelve translations already expressed that meaning."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed p-adic numbers, local-global principle, Hasse-Minkowski, quadratic forms, Hasse-Weil bound, finite fields, class field theory, abelian Galois groups, number fields and Artin reciprocity throughout."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the nontrivial-zero criterion for rational quadratic forms, including nontrivial solutions over the reals and every p-adic field, the Hasse-Weil curve bound, and the distinction from Weil conjectures and Deligne’s result."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Reviewed the Russian Hasse diagram and verified its bottom-to-top divisibility order and all 12 cover relations against the Japanese source."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Reviewed Russian link contexts and checked all 65 unique Markdown URL targets across the Hasse bundle; all returned HTTP 200."
+        }
+      },
+      "summary": "Full-text AI review of the Russian edition against the Japanese original across all 14 sections. Corrected literal phrasing and terminology, clarified the class-field definition and nontrivial local-solubility condition, checked mathematical bounds and diagram direction, and retained the sourced historical account. All 65 unique Markdown URL targets returned HTTP 200.",
+      "limitations": [
+        "AI review; no human confirmation.",
+        "Historical claims outside the cited section 12 summary were checked for translation fidelity, not independently fact-checked.",
+        "No Hugo rendering or published-page verification."
+      ],
+      "scopeIncomplete": true,
+      "remainingScope": "Hugo rendering and published-page verification remain; historical facts outside the cited section 12 summary have not been independently researched."
+    },
+    "post/hasse/index.id.md": {
+      "source": "post/hasse/index.md",
+      "sourceHash": "1a5f29e82e969f3e3f3180baa2279f9e361fed93ec801864fb9cd79076625fa5",
+      "translationHash": "4c601877844e13535dfc2465596b0002768c02c75b0c77b919e1969543b65806",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Indonesian title and sections 1–14 with the Japanese original. Corrected literal phrasing in the opening, Göttingen, Noether, editorial and conclusion passages, and aligned the historical account with the source. On 2026-12-26, rechecked the nontrivial-zero definition in Section 6 against the source. The Japanese text now explicitly excludes only the all-zero vector; all twelve translations already expressed that meaning."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed p-adic numbers, local-global principle, Hasse-Minkowski, quadratic forms, Hasse-Weil bound, fields, class field theory, abelian Galois groups and Artin reciprocity throughout; standardized Indonesian medan/p-adik terminology."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the nontrivial-zero criterion for rational quadratic forms, the real and p-adic conditions, elliptic-curve bound, general Hasse-Weil bound, and the distinction from Weil conjectures and Deligne’s 1974 result."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Reviewed the Indonesian Hasse diagram and verified its bottom-to-top divisibility order and all 12 cover relations against the Japanese source."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Reviewed Indonesian link contexts and checked all 65 unique Markdown URL targets across the Hasse bundle; all returned HTTP 200."
+        }
+      },
+      "summary": "Full-text AI review of the Indonesian edition against the Japanese original across all 14 sections. Corrected literal phrasing and inconsistent terminology, clarified the class-field and Noether passages, confirmed mathematical statements and the Hasse diagram, and retained the sourced historical account. All 65 unique Markdown URL targets returned HTTP 200.",
+      "limitations": [
+        "AI review; no human confirmation.",
+        "Historical claims outside the cited section 12 summary were checked for translation fidelity, not independently fact-checked.",
+        "No Hugo rendering or published-page verification."
+      ],
+      "scopeIncomplete": true,
+      "remainingScope": "Hugo rendering and published-page verification remain; historical facts outside the cited section 12 summary have not been independently researched."
+    }
+  },
+  "sources": [
+    {
+      "title": "Cambridge University Press, Local Fields: Diophantine equations",
+      "url": "https://www.cambridge.org/core/books/abs/local-fields/diophantine-equations/9256587C881E8A33770F3A4F09258855"
+    },
+    {
+      "title": "University of Canterbury, Algebraic Function Fields notes (Weil bound)",
+      "url": "https://www.math.canterbury.ac.nz/~f.voloch/Pdfs/algff.pdf#page=19"
+    },
+    {
+      "title": "IHES, Pierre Deligne, La conjecture de Weil I (1974)",
+      "url": "https://pmihes.centre-mersenne.org/articles/10.1007/BF02684373/"
+    },
+    {
+      "title": "MacTutor, Helmut Hasse biography",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Hasse/"
+    },
+    {
+      "title": "Deutsche Biographie, Helmut Hasse",
+      "url": "https://www.deutsche-biographie.de/dbo063122.html"
+    },
+    {
+      "title": "Mermaid flowchart syntax, edge styles and direction",
+      "url": "https://mermaid.js.org/syntax/flowchart.html"
+    },
+    {
+      "title": "Mermaid flowchart syntax, edge styles and direction",
+      "url": "https://mermaid.js.org/syntax/flowchart.html"
+    },
+    {
+      "title": "Mermaid flowchart syntax, edge styles and direction",
+      "url": "https://mermaid.js.org/syntax/flowchart.html"
+    }
+  ]
+}

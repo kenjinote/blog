@@ -1,6 +1,6 @@
 ---
-title: "Helmut Hasse: El gigante de la teoría de números que conectó lo local y lo global"
-description: "Una inmersión profunda en la vida de Helmut Hasse, uno de los principales matemáticos del siglo XX, y sus logros matemáticos, incluyendo el Principio de Hasse y las curvas elípticas."
+title: "Helmut Hasse: el matemático que unió lo local y lo global"
+description: "Una introducción a la vida y a las contribuciones de Helmut Hasse, incluido su trabajo sobre el principio de Hasse, las formas cuadráticas y las curvas elípticas."
 slug: "hasse"
 date: "2026-09-20T20:10:00+09:00"
 image: "eyecatch.jpg"
@@ -15,39 +15,36 @@ tags:
 
 ## 1. Introducción: Conectando lo local y lo global
 
-En el mundo de las matemáticas, particularmente en la teoría de números, muchos lectores pueden haber oído hablar del "principio local-global". La figura central que estableció este profundo concepto y lideró poderosamente la teoría algebraica de números del siglo XX fue el matemático alemán **[Helmut Hasse](https://kenji.blog/es/p/hasse/)** (1898–1979). Él elevó la teoría de los números p-ádicos, iniciada por su mentor [Kurt Hensel](https://kenji.blog/es/p/hensel/), a una poderosa herramienta, construyendo marcos cruciales en las matemáticas modernas.
+En el mundo de las matemáticas, particularmente en la teoría de números, muchos lectores pueden haber oído hablar del "principio local-global". El matemático alemán fue una figura clave en el desarrollo de la teoría algebraica de números del siglo XX y contribuyó a establecer este principio **[Helmut Hasse](https://kenji.blog/es/p/hasse/)** (1898–1979). Él elevó la teoría de los números p-ádicos, iniciada por su mentor [Kurt Hensel](https://kenji.blog/es/p/hensel/), a una poderosa herramienta, construyendo marcos cruciales en las matemáticas modernas.
 
-En este artículo, profundizaremos en los episodios de la turbulenta vida de Hasse y sus brillantes logros matemáticos. El **Principio de Hasse** que él defendió se ha convertido en un concepto indispensable en las matemáticas modernas, continuando inspirando a muchos matemáticos en la actualidad.
+Este artículo repasa la vida de Hasse y presenta sus principales contribuciones matemáticas. El **principio de Hasse** sigue siendo un concepto importante en las matemáticas modernas.
 
 ## 2. Antecedentes y primeros años: De Kassel a la Marina
 
 [Helmut Hasse](https://kenji.blog/es/p/hasse/) nació el 25 de agosto de 1898 en la ciudad de Kassel, en el Imperio Alemán. Su padre era juez, y creció en un ambiente intelectual y estricto. Aunque Hasse mostró un talento extraordinario para las matemáticas desde una edad temprana, su juventud se vio profundamente afectada por el estallido de la Primera Guerra Mundial.
 
-En 1915, siendo aún un adolescente, Hasse se unió a la Marina Imperial Alemana y sirvió a bordo de un buque de guerra. Incluso en la dura e incesante vida militar desgarrada por la guerra, su pasión por las matemáticas nunca se enfrió. Se dice que durante cada permiso, leía ávidamente libros de matemáticas y trabajaba de forma independiente en cálculos, manteniendo una sed inagotable de aprendizaje.
+En 1915, siendo aún un adolescente, Hasse se unió a la Marina Imperial Alemana y sirvió a bordo de un buque de guerra. A pesar de las dificultades de la vida militar durante la guerra, su pasión por las matemáticas nunca decayó. Se dice que durante cada permiso, leía ávidamente libros de matemáticas y trabajaba de forma independiente en cálculos, manteniendo una sed inagotable de aprendizaje.
 
 ## 3. Gotinga y Marburgo: Encuentro con [Kurt Hensel](https://kenji.blog/es/p/hensel/)
 
-Después de que terminó la guerra en 1918, Hasse se matriculó oficialmente en la Universidad de Gotinga. En ese momento, Gotinga era la cúspide mundial de las matemáticas, hogar de gigantes como [David Hilbert](https://kenji.blog/es/p/hilbert/), Edmund Landau y [Emmy Noether](https://kenji.blog/es/p/noether/). Allí, Hasse se encontró con el aliento de las matemáticas de vanguardia, lo que permitió que sus talentos florecieran aún más.
+Después de que terminó la guerra en 1918, Hasse se matriculó oficialmente en la Universidad de Gotinga. En ese momento, Gotinga era la cúspide mundial de las matemáticas, hogar de gigantes como [David Hilbert](https://kenji.blog/es/p/hilbert/), Edmund Landau y [Emmy Noether](https://kenji.blog/es/p/noether/). Allí entró en contacto con la matemática de vanguardia y desarrolló aún más sus capacidades.
 
 Más tarde, Hasse se trasladó a la Universidad de Marburgo, donde tuvo un encuentro fatídico con **[Kurt Hensel](https://kenji.blog/es/p/hensel/)**, quien se convertiría en su mentor de por vida. [Hensel](https://kenji.blog/es/p/hensel/) era el descubridor de un sistema numérico completamente nuevo: los números p-ádicos. Mientras que muchos matemáticos de la época veían los números p-ádicos como meras curiosidades matemáticas, Hasse reconoció de inmediato el inmenso potencial de este nuevo concepto y lo refinó para convertirlo en una poderosa arma para su propia investigación.
 
 ## 4. ¿Qué son los números p-ádicos? Un nuevo sistema numérico
 
-Para comprender los logros de Hasse, no se puede evitar el concepto de los números p-ádicos. Los números reales que usamos a diario se obtienen al completar los números racionales (fracciones) basándose en el concepto de "tamaño (valor absoluto)", un proceso de tomar límites para llenar los vacíos.
+Para comprender la obra de Hasse, conviene conocer el concepto de los números p-ádicos. Los números reales que usamos a diario se obtienen al completar los números racionales (fracciones) basándose en el concepto de "tamaño (valor absoluto)", un proceso de tomar límites para llenar los vacíos.
 
 Sin embargo, [Hensel](https://kenji.blog/es/p/hensel/) introdujo un concepto de "distancia" completamente diferente. Fijando un número primo $p$, dos números racionales se definen como "cercanos" si su diferencia se puede dividir por $p$ muchas veces. Completar los números racionales basándose en esta extraña distancia produce el cuerpo de los números p-ádicos $\mathbb{Q}_p$. En el mundo de los números p-ádicos, series infinitas que divergirían en el mundo real pueden converger, lo que hace posible tratar problemas de congruencia utilizando métodos analíticos.
 
 ## 5. Establecimiento del Principio de Hasse (Principio local-global)
-
-Una de las mayores contribuciones de Hasse es el establecimiento del **Principio local-global** utilizando estos números p-ádicos. Se trata de una gran filosofía matemática que establece que "una condición necesaria y suficiente para que una ecuación tenga una solución sobre el cuerpo de los números racionales (el mundo global) es que tenga soluciones sobre todos los cuerpos p-ádicos y el cuerpo de los números reales (los mundos locales)".
-
-Determinar la existencia de soluciones en cuerpos reales o p-ádicos se reduce a verificar los signos de los números reales o calcular congruencias en cuerpos finitos, respectivamente, lo cual es relativamente fácil. En otras palabras, demuestra el hecho asombroso de que al recopilar toda la información "local", la información "global" se determina por completo.
+El principio local-global no se cumple para toda ecuación. Un ejemplo fundamental es el teorema de Hasse-Minkowski para formas cuadráticas sobre los números racionales. Afirma que una forma cuadrática $Q$ tiene un cero racional no trivial si y solo si tiene un cero no trivial sobre el cuerpo real $\mathbb{R}$ y sobre cada cuerpo $p$-ádico $\mathbb{Q}_p$. Para una forma cuadrática fija, los criterios aritméticos de los cuerpos locales permiten, en la práctica, reducir las comprobaciones a un número finito de lugares.
 
 ## 6. El Teorema de Hasse-Minkowski: Aplicación a las formas cuadráticas
 
 El ejemplo más hermoso de este principio local-global en acción es el **Teorema de Hasse-Minkowski** para formas cuadráticas.
 
-Supongamos que queremos determinar si una ecuación $Q(x_1, x_2, \dots, x_n) = 0$, definida por una forma cuadrática $Q$ con coeficientes racionales, tiene una solución racional no trivial (una solución donde no todas las variables son cero). En este caso, se cumple el siguiente teorema:
+Supongamos que queremos determinar si una ecuación $Q(x_1, x_2, \dots, x_n) = 0$, definida por una forma cuadrática $Q$ con coeficientes racionales, tiene una solución racional no trivial (una solución en la que no todas las variables son cero). En este caso, se cumple el siguiente teorema:
 
 $$
 \text{La ecuación } Q(x) = 0 \text{ tiene una solución no trivial sobre } \mathbb{Q} \iff \text{Tiene soluciones sobre } \mathbb{Q}_p \text{ para todo primo } p \text{ y sobre } \mathbb{R}
@@ -57,24 +54,24 @@ Gracias a este teorema, el problema de determinar la existencia de soluciones ra
 
 ## 7. Diagrama de Hasse: Visualizando estructuras de orden y álgebra
 
-El nombre de Hasse también sobrevive en el **Diagrama de Hasse**, que se usa con frecuencia en el álgebra abstracta y las matemáticas discretas. Es un gráfico para representar visualmente conjuntos parcialmente ordenados. Aunque Hasse mismo no fue el inventor original de este diagrama, su nombre se le atribuyó porque lo usó de manera muy efectiva para comprender estructuras algebraicas.
+El nombre de Hasse también pervive en el **diagrama de Hasse**, que se usa con frecuencia en el álgebra abstracta y las matemáticas discretas. Es un gráfico para representar visualmente conjuntos parcialmente ordenados. Aunque Hasse mismo no fue el inventor original de este diagrama, su nombre se le atribuyó porque lo usó de manera muy efectiva para comprender estructuras algebraicas.
 
 A continuación se muestra un ejemplo de un diagrama de Hasse que introduce el orden de "divisibilidad" al conjunto de divisores de 30.
 
 ```mermaid
-graph TD
-    A["30"] -->|"dividir por 2"| B["15"]
-    A -->|"dividir por 3"| C["10"]
-    A -->|"dividir por 5"| D["6"]
-    B -->|"dividir por 3"| E["5"]
-    B -->|"dividir por 5"| F["3"]
-    C -->|"dividir por 2"| E
-    C -->|"dividir por 5"| G["2"]
-    D -->|"dividir por 2"| F
-    D -->|"dividir por 3"| G
-    E -->|"dividir por 5"| H["1"]
-    F -->|"dividir por 3"| H
-    G -->|"dividir por 2"| H
+graph BT
+    A["1"] --> B["2"]
+    A --> C["3"]
+    A --> D["5"]
+    B --> E["6"]
+    B --> F["10"]
+    C --> E
+    C --> G["15"]
+    D --> F
+    D --> G
+    E --> H["30"]
+    F --> H
+    G --> H
 ```
 
 De esta manera, Hasse fue excepcionalmente hábil para captar de manera intuitiva y visual conceptos abstractos.
@@ -89,7 +86,7 @@ $$
 |N - (q + 1)| \le 2\sqrt{q}
 $$
 
-Esta hermosa desigualdad fue luego extendida a curvas algebraicas generales por su propio alumno [André Weil](https://kenji.blog/es/p/weil/) (las Conjeturas de Weil) y finalmente resuelta por Pierre Deligne, marcando un punto de partida crucial en una gran historia de las matemáticas.
+En general, la cota de Hasse-Weil para una curva $C$ lisa, proyectiva y geométricamente conexa de género $g$ sobre $\mathbb{F}_q$ es $\left|\#C(\mathbb{F}_q)-(q+1)\right|\leq 2g\sqrt{q}$. Por otra parte, Weil formuló conjeturas sobre las funciones zeta de variedades sobre cuerpos finitos; en 1974, Deligne demostró la parte correspondiente a la hipótesis de Riemann.
 
 ## 9. Contribución a la Teoría de Cuerpos de Clases: Teoría Local y Reciprocidad de Artin
 
@@ -99,26 +96,25 @@ En la demostración de la "Ley de Reciprocidad" propuesta por Emil Artin, Hasse 
 
 ## 10. Interacción con [Emmy Noether](https://kenji.blog/es/p/noether/) y sus contemporáneos
 
-Una figura particularmente notable en las interacciones académicas de Hasse es **[Emmy Noether](https://kenji.blog/es/p/noether/)**, a menudo llamada la madre del álgebra abstracta. Hasse resonó profundamente con el enfoque abstracto y estructural de Noether, incorporando activamente su marco de álgebra no conmutativa en su propia investigación teórica de números.
+Una figura particularmente notable en las interacciones académicas de Hasse es **[Emmy Noether](https://kenji.blog/es/p/noether/)**, a menudo llamada la madre del álgebra abstracta. Hasse se sintió profundamente influido por el enfoque abstracto y estructural de Noether, incorporando activamente su marco de álgebra no conmutativa en su propia investigación teórica de números.
 
 Como resultado de esta colaboración, el **Teorema de Albert-Brauer-Hasse-Noether**, demostrado por Hasse, Noether, Richard Brauer y A. A. Albert, se erige como un logro monumental en la teoría de álgebras. Este también es un hermoso ejemplo del principio local-global.
 
-## 11. La obra maestra "Teoría de números" y actividades educativas
+## 11. La obra de referencia "Teoría de números" y la labor docente
 
-Hasse no solo fue un investigador destacado sino también un educador muy apasionado y excelente. Su libro de texto **"Teoría de números"** (Zahlentheorie) fue considerado durante muchos años como una biblia para los estudiantes de teoría algebraica de números. En este libro, explicó cuidadosamente conceptos abstractos y difíciles utilizando ejemplos concretos e intuitivos. Su actitud de valorar la calculabilidad tuvo una profunda influencia en muchos de sus estudiantes.
+Hasse no solo fue un investigador destacado sino también un educador muy apasionado y excelente. Su libro de texto **"Teoría de números"** (Zahlentheorie) fue durante muchos años una obra de referencia para estudiantes de teoría algebraica de números. En este libro, explicó cuidadosamente conceptos abstractos y difíciles utilizando ejemplos concretos e intuitivos. Su énfasis en los métodos de cálculo explícitos influyó profundamente en muchos de sus estudiantes.
 
 ## 12. Tiempos turbulentos: Segunda Guerra Mundial y reconstrucción de la posguerra
+La relación de Hasse con el régimen nazi no puede resumirse diciendo que se vio obligado a hacer concesiones políticas. Sostenía firmes ideas nacionalistas alemanas y aprobaba algunas políticas de Hitler, pero mantuvo vínculos académicos con matemáticos judíos, entre ellos su mentor Kurt Hensel, y se opuso a algunos intentos nazis de subordinar las matemáticas a una doctrina política. Durante la guerra trabajó en problemas militares en una unidad de investigación naval ([MacTutor](https://mathshistory.st-andrews.ac.uk/Biographies/Hasse/), [Deutsche Biographie](https://www.deutsche-biographie.de/dbo063122.html)).
 
-La carrera académica de Hasse se vio muy sacudida por las agitadas olas de su época. En la década de 1930, se desempeñó como director del Instituto de Matemáticas como profesor en la Universidad de Gotinga, pero el instituto sufrió gravemente con el ascenso del régimen nazi. Aunque obligado a hacer compromisos políticos, el propio Hasse luchó por proteger la tradición de las matemáticas en Alemania.
+En septiembre de 1945, las autoridades británicas de ocupación lo destituyeron de su puesto en Gotinga y le retiraron el derecho a enseñar. Después obtuvo un puesto de investigación en Berlín, volvió a la docencia allí en 1948, fue nombrado profesor de la Universidad Humboldt en 1949 y pasó a la Universidad de Hamburgo en 1950.
 
-Después de la Segunda Guerra Mundial, sufrió las dificultades de ser suspendido temporalmente de la enseñanza debido a investigaciones sobre su participación con los nazis. Sin embargo, su talento matemático y su pasión nunca se perdieron; en 1949, se trasladó a la Universidad de Berlín y más tarde a la Universidad de Hamburgo, dedicándose una vez más a la investigación y a fomentar a la próxima generación.
+## 13. La edición de la Revista de Crelle y los últimos años
 
-## 13. Edición del Journal de Crelle y últimos años
-
-Hasse también volcó su pasión en la edición de la revista especializada en matemáticas **"Journal de Crelle"** (Journal für die reine und angewandte Mathematik), donde se desempeñó como editor en jefe. Continuamente proporcionó una plataforma para presentar talento al mundo al publicar activamente artículos prometedores de jóvenes matemáticos. Incluso en el caos de la posguerra, sus esfuerzos hacia la reconstrucción de la comunidad matemática alemana y la reanudación de los intercambios internacionales fueron inconmensurables.
+Hasse también volcó su pasión en la edición de la revista matemática especializada **"Revista de Crelle"** (Journal für die reine und angewandte Mathematik), donde se desempeñó como editor en jefe. Continuamente proporcionó una plataforma para presentar talento al mundo al publicar activamente artículos prometedores de jóvenes matemáticos. Incluso en el caos de la posguerra, sus esfuerzos hacia la reconstrucción de la comunidad matemática alemana y la reanudación de los intercambios internacionales fueron inconmensurables.
 
 ## 14. Conclusión: Legado para las matemáticas modernas
 
-[Helmut Hasse](https://kenji.blog/es/p/hasse/) puso fin a su vida en 1979. El hecho de que siempre integrara magistralmente los conceptos opuestos de "concreto y abstracto" y "local y global" queda demostrado por los numerosos teoremas que dejó atrás.
+[Helmut Hasse](https://kenji.blog/es/p/hasse/) falleció en 1979. El hecho de que siempre integrara magistralmente los conceptos opuestos de "concreto y abstracto" y "local y global" queda demostrado por los numerosos teoremas que dejó atrás.
 
 Su enfoque p-ádico y el Principio de Hasse han ampliado sus aplicaciones en una amplia gama de campos, incluida la geometría aritmética moderna y la criptografía. La figura de un erudito que continuó persiguiendo la verdad mientras sobrevivía a una era turbulenta, y las hermosas teorías matemáticas que tejió, seguramente seguirán siendo una luz guía para aquellos que aspiran a estudiar matemáticas durante mucho tiempo.
