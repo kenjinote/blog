@@ -103,6 +103,22 @@ Manter simultaneamente $\text{pf}(x \succ y,\; \mathcal{E})$ e $y \succ x$ não 
 
 Enquanto <strong>Gary Watson</strong> rejeita P2 separando o <strong>sistema de valoração ($\text{Val}(x) > \text{Val}(y)$)</strong> do <strong>sistema motivacional ($\text{Mot}(y) > \text{Mot}(x)$)</strong>, <strong>Richard Holton</strong> (1999) mostra que a <strong>fraqueza da vontade</strong> comum é uma falha diacrônica: a <strong>reconsideração precipitada de uma resolução prévia</strong>, a qual combinava uma intenção de primeira ordem com uma metaintenção de *não reabrir a deliberação* sob tentação.
 
+### 3.3 A distinção de Holton entre akrasia e fraqueza da vontade
+
+Holton distingue agir contra o melhor juízo no momento presente de abandonar com facilidade uma resolução anterior. Quando a pessoa muda de juízo diante da tentação, pode não haver akrasia sincrônica, mas ainda assim pode haver fraqueza da vontade se ela reconsiderar sem cuidado uma resolução tomada em um momento de calma. Em sentido inverso, alguém pode agir contra seu juízo moral sem ter quebrado uma resolução prévia.
+
+| Categoria | Violação do melhor juízo atual (akrasia) | Abandono precipitado de uma resolução anterior (fraqueza da vontade em Holton) | Exemplo |
+| :--- | :--- | :--- | :--- |
+| Caso clássico sobreposto | Sim: mantém o juízo $x \succ y$, mas faz $y$ | Sim: quebra a resolução de fazer $x$ | Decide não olhar o celular tarde da noite, mas o consulta mesmo julgando ser uma escolha ruim. |
+| Fraqueza da vontade sem akrasia | Não: diante da tentação, o juízo muda para $y \succ x$ | Sim: reconsidera e abandona facilmente a resolução de $x$ | Alguém decide parar de fumar, mas muda de juízo em um encontro social e fuma. |
+| Akrasia sem fraqueza da vontade | Sim: age contra seu juízo moral | Não: nenhuma resolução anterior foi quebrada | Na análise de Jonathan Bennett sobre Huckleberry Finn, Huck considera correto denunciar Jim segundo a moral distorcida de sua sociedade, mas não o denuncia por amizade. |
+
+### 3.4 Rorty e Mele: pontos de ruptura do raciocínio prático e o papel da atenção
+
+Em “Where Does the Akratic Break Take Place?” (1980), <strong>Amélie Oksenberg Rorty</strong> explica que a ruptura akrática pode ocorrer em diferentes etapas do raciocínio prático: no compromisso com um valor geral, na interpretação de uma situação particular, na decisão e formação da intenção, ou na passagem da decisão para a execução física.
+
+<strong>Alfred Mele</strong>, em seus trabalhos sobre irracionalidade e retrocesso do autocontrole (1987, 2012), relaciona as análises de Davidson e Watson à psicologia cognitiva, incluindo a distinção de Walter Mischel entre representações “quentes” e “frias” (Hot/Cool). A avaliação das razões não se converte automaticamente em uma força motivacional equivalente; a proximidade da recompensa e o foco da atenção sobre ela podem intensificar o desejo. Assim, o autocontrole pode ser favorecido ao desviar a atenção dos aspectos sensoriais e emocionais da recompensa próxima e situá-la em um contexto mais abstrato e de longo prazo.
+
 ---
 
 ## 4. Desconto hiperbólico na economia comportamental e estratégias de autocontrole
@@ -110,6 +126,12 @@ Enquanto <strong>Gary Watson</strong> rejeita P2 separando o <strong>sistema de 
 ### 4.1 Desconto exponencial (Samuelson) vs. hiperbólico (Ainslie)
 
 Enquanto o modelo de <strong>desconto exponencial</strong> de Paul Samuelson (1937), $U_{\text{exp}}(A, D) = A \cdot e^{-rD}$, garante estrita <strong>consistência temporal</strong>, <strong>George Ainslie</strong> (1975, *Picoeconomics*, 1992) demonstrou que humanos e animais descontam recompensas futuras segundo uma <strong>função de desconto hiperbólico</strong> inversamente proporcional ao atraso $D = T - t$:
+
+No modelo exponencial, a razão entre o valor presente da recompensa maior e posterior (LL) e o da recompensa menor e próxima (SS) é:
+
+$$\frac{U_{\text{exp}}(\text{LL}, t)}{U_{\text{exp}}(\text{SS}, t)} = \frac{A_{\text{LL}}}{A_{\text{SS}}} \cdot e^{-r(t_{\text{LL}} - t_{\text{SS}})}$$
+
+O instante atual de avaliação, $t$, se cancela nessa razão. Portanto, a comparação depende somente do intervalo entre as recompensas, não do momento da avaliação. Se a pessoa preferir LL inicialmente, o modelo exponencial não prevê a inversão dessa preferência.
 
 $$V(D) = \frac{A}{1 + k D} = \frac{A}{1 + k(T - t)}, \qquad \rho(D) = -\frac{V'(D)}{V(D)} = \frac{k}{1 + k D}$$
 
@@ -120,6 +142,7 @@ $$\frac{50}{1 + 0.5(10 - t^*)} = \frac{100}{1 + 0.5(15 - t^*)} \implies 8.5 - 0.
 | Instante $t$ | Atraso $D_{\text{SS}}$ | Atraso $D_{\text{LL}}$ | Valor hiperbólico $V_{\text{SS}}(t)$ | Valor hiperbólico $V_{\text{LL}}(t)$ | Escolha dominante e estado psicológico |
 | :---: | :---: | :---: | :---: | :---: | :--- |
 | $t = 0$ | $10$ | $15$ | $8.33$ | <strong>$11.76$</strong> | <strong>LL dominante:</strong> Planejamento frio e resolução ($\text{LL} \succ \text{SS}$) |
+| $t = 4$ | $6$ | $11$ | $12.50$ | <strong>$15.38$</strong> | <strong>LL dominante:</strong> A resolução ainda não vacilou |
 | <strong>$t^* = 7$</strong> | <strong>$3$</strong> | <strong>$8$</strong> | <strong>$20.00$</strong> | <strong>$20.00$</strong> | <strong>Ponto de cruzamento:</strong> Conflito interno máximo |
 | $t = 9$ | $1$ | $6$ | <strong>$33.33$</strong> | $25.00$ | <strong>SS dominante (Inversão):</strong> Disparo hiperbólico e akrasia |
 | $t = 10$ | $0$ | $5$ | <strong>$50.00$</strong> | $28.57$ | <strong>Pico de SS:</strong> Indulgência imediata seguida de arrependimento |
@@ -154,5 +177,31 @@ flowchart TD
 
 1. <strong>O pré-compromisso de Jon Elster (*Ulysses and the Sirens*, 1979):</strong> Como <strong>Ulisses</strong> fazendo-se amarrar ao mastro antes de ouvir as Sereias, o eu racional $S_{t_0}$ restringe antecipadamente o eu impulsivo $S_{t_1}$ eliminando fisicamente SS ou impondo-lhe uma penalidade imediata $C = 15$ ($33.33 - 15 = 18.33 < 25.00$).
 2. <strong>O agrupamento de escolhas (Bundling) de George Ainslie:</strong> Como as curvas hiperbólicas possuem caudas muito mais espessas no longo prazo do que as exponenciais, adotar uma <strong>regra pessoal de linha clara (Bright-Line Rule)</strong> que agrupe $N+1 = 5$ escolhas sucessivas espaçadas por $\tau = 10$ inverte a desigualdade em $t = 9$:
+   $$V_{\text{bundle}}^{\text{LL}}(t) = \sum_{i=0}^{N} \frac{A_{\text{LL}}}{1 + k(D_{\text{LL}} + i \cdot \tau)}, \qquad V_{\text{bundle}}^{\text{SS}}(t) = \sum_{i=0}^{N} \frac{A_{\text{SS}}}{1 + k(D_{\text{SS}} + i \cdot \tau)}$$
    $$V_{\text{bundle}}^{\text{LL}}(9) = \sum_{i=0}^{4} \frac{100}{1 + 0.5(6 + 10i)} \approx \mathbf{52.68} > V_{\text{bundle}}^{\text{SS}}(9) = \sum_{i=0}^{4} \frac{50}{1 + 0.5(1 + 10i)} \approx \mathbf{50.73}$$
    Isso explica matematicamente por que a racionalização <strong>"Só desta vez"</strong> é fatal: ela desagrupa a escolha de hoje da série futura e destrói a credibilidade da regra. A verdadeira sabedoria prática (φρόνησις) consiste em projetar preventivamente nossa arquitetura de pré-compromissos e regras pessoais.
+
+---
+
+## 8. Conclusão: autoconhecimento e desenho do ambiente como sabedoria prática
+
+Ao longo deste artigo, acompanhamos um diálogo de 2.400 anos entre filosofia e ciência sobre o enigma da akrasia: por que escolhemos algo mesmo sabendo que é ruim? A proximidade temporal pode distorcer o valor subjetivo de prazeres e dores, como Sócrates observou no *Protágoras*; hoje, essa intuição é representada matematicamente pelo desconto hiperbólico. A mente combina sistemas que avaliam valores de longo prazo e respondem a recompensas perceptivas imediatas. Davidson esclarece como uma intenção pode divergir do juízo considerado em conjunto, enquanto Holton identifica a reconsideração precipitada de resoluções como uma forma central de fraqueza da vontade. A sabedoria prática consiste em reconhecer nossa vulnerabilidade previsível e, quando estamos tranquilos, preparar compromissos e regras pessoais claras que ajudem a proteger as escolhas futuras.
+
+---
+
+## Referências
+
+* Plato. *Protagoras* (352a–358d) & *Republic* (Book IV, 436a–441c).
+* Aristotle. *Nicomachean Ethics* (Book VII, Chapters 1–10, 1145a–1152a).
+* Davidson, Donald (1970). "How is Weakness of the Will Possible?" In *Moral Concepts*, ed. Joel Feinberg, Oxford University Press; reprinted in *Essays on Actions and Events* (1980), Clarendon Press, pp. 21–42.
+* Davidson, Donald (1982). "Paradoxes of Irrationality." In *Philosophical Essays on Freud*, ed. Richard Wollheim and James Hopkins, Cambridge University Press.
+* Watson, Gary (1977). "Scepticism about Weakness of Will." *The Philosophical Review*, 86(3), 316–339.
+* Rorty, Amélie Oksenberg (1980). "Where Does the Akratic Break Take Place?" *Australasian Journal of Philosophy*, 58(4), 333–346.
+* Mele, Alfred R. (1987). *Irrationality: An Essay on Akrasia, Self-Deception, and Self-Control*. Oxford University Press.
+* Holton, Richard (1999). "Intention and Weakness of Will." *The Journal of Philosophy*, 96(5), 241–262.
+* Ainslie, George (1975). "Specious Reward: A Behavioral Theory of Impulsiveness and Impulse Control." *Psychological Bulletin*, 82(4), 463–496.
+* Ainslie, George (1992). *Picoeconomics: The Strategic Interaction of Successive Motivational States within the Person*. Cambridge University Press.
+* Elster, Jon (1979). *Ulysses and the Sirens: Studies in Rationality and Irrationality*. Cambridge University Press.
+* Schelling, Thomas C. (1984). *Choice and Consequence*. Harvard University Press.
+* Laibson, David (1997). "Golden Eggs and Hyperbolic Discounting." *Quarterly Journal of Economics*, 112(2), 443–478.
+* McClure, Samuel M., Laibson, David I., Loewenstein, George, & Cohen, Jonathan D. (2004). "Separate Neural Systems Value Immediate and Delayed Monetary Rewards." *Science*, 306(5695), 503–507.

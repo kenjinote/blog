@@ -3,40 +3,40 @@
   "reviews": {
     "post/akrasia-weakness-of-will-socrates-aristotle-davidson-practical-rationality/index.ru.md": {
       "source": "post/akrasia-weakness-of-will-socrates-aristotle-davidson-practical-rationality/index.ja.md",
-      "sourceHash": "2b8226675bf3882c8fb07bbc10bbb5d26ba38b3b45d0869106f85689fc64086b",
-      "translationHash": "54489d8abab02a1866b8d274a3611ff7e26665cdd46e5acf1c49d3e020c5ca3f",
-      "reviewedAt": "2026-11-25",
+      "sourceHash": "3cc6aee21d672cd63ca83085f9a08799af9d2906378767d5a2f08be61b451e1c",
+      "translationHash": "a719a19a2753faa7adfaa369837e818ebfa423ea066333cc0fb637fb0607b82d",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "summary": "Compared the complete Russian edition with the Japanese source across meaning, terminology, mathematics, diagrams/code, references and links. Qualified the conclusion and changed the penalty diagram from an unsupported fixed example to the source’s general condition.",
+      "summary": "Targeted AI re-review of current-source material missing from the Russian edition: restored Holton’s comparison, Rorty/Mele discussion, exponential value-ratio explanation, t=4 row, general bundling equation, conclusion, and source-aligned 14-item bibliography.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the complete Russian edition by corresponding content. Checked the full introduction and strict definition, Socratic/Medea/Ovid material, Plato/Aristotle, Davidson, Watson/Holton/Rorty/Mele, economic/neural findings and limitations, self-control strategies, and conclusion."
+          "note": "Targeted re-review against the current Japanese source. Restored Holton’s three-case distinction, Rorty’s practical-reasoning stages, Mele’s attention/Hot-Cool discussion, and a concise conclusion. Full article-wide comparison against this source revision remains pending."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked Akrasia/weakness of will, continence, Socratic measurement, Platonic soul parts, Aristotelian categories and practical syllogism, Davidson conditional/all-out judgments, Watson valuation/motivation, Holton’s resolutions, exponential/hyperbolic discounting, precommitment and bundling."
+          "note": "Checked Russian terms in the restored additions for akrasia, weakness of will, resolution/reconsideration, practical reasoning, attentional focus, Hot/Cool representations, and bundling."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked exponential ratio/time cancellation, hyperbolic value and rate, beta-delta notation, t*=7 and the t=0/4/7/9/10 table. Independently recalculated all table values and the N=4, tau=10 bundle at t=9 (LL≈52.68, SS≈50.73). The body’s C=15 example matches the source; the Mermaid diagram now gives V_SS(t)-C < V_LL(t)."
+          "note": "Restored the exponential value-ratio equation, t=4 row (SS=12.50, LL=15.38), and general bundling equation. Recalculated the N=4, tau=10 bundle totals (LL≈52.68, SS≈50.73). Other mathematical passages remain to be checked against the current source."
         },
         "code": {
-          "status": "checked",
-          "note": "Compared both Mermaid diagrams with the source: practical-syllogism graph 7 actual nodes/6 edges; self-control graph 9 actual nodes/8 edges. Labels and relationships correspond. No executable fenced code block occurs in either edition."
+          "status": "not_applicable",
+          "note": "No executable code occurs in the restored material. Existing Mermaid diagrams were not re-reviewed in this targeted pass."
         },
         "links": {
           "status": "checked",
-          "note": "All 32 bibliography rows exactly match the Japanese source, including all seven Markdown DOI labels and URLs. Publisher landing-page content could not be independently fetched because review-browser requests encountered redirects/403 responses."
+          "note": "Restored and compared the 14 bibliography entries with the current Japanese source. Hyperlinked destinations elsewhere in the article remain to be checked."
         }
       },
       "limitations": [
-        "AI review by Codex; no human/native-speaker certification.",
-        "Evidence is tied to the exact Japanese source and Russian translation hashes recorded here; later edits make it stale.",
-        "Publisher DOI landing-page content was not independently fetched; DOI labels, targets and bibliography parity were compared.",
-        "Public deployment/post-publication verification remain pending; other translations of this article and the site-wide review queue remain incomplete."
-      ]
+        "This is a partial review of additions and corrections; all other article sections still require comparison against the exact current Japanese source.",
+        "Review performed by AI; no human or native Russian editor has confirmed idiom or specialized philosophical terminology.",
+        "Full article link checking, rendered-page review, and public deployment verification remain outstanding."
+      ],
+      "scopeIncomplete": true
     }
   }
 }
