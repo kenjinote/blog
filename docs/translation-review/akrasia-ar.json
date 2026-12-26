@@ -4,7 +4,7 @@
     "post/akrasia-weakness-of-will-socrates-aristotle-davidson-practical-rationality/index.ar.md": {
       "source": "post/akrasia-weakness-of-will-socrates-aristotle-davidson-practical-rationality/index.ja.md",
       "sourceHash": "3cc6aee21d672cd63ca83085f9a08799af9d2906378767d5a2f08be61b451e1c",
-      "translationHash": "158d64c22dfca1aa6179597fbf7d52b3982055ee392601c94516b2cf2052dd16",
+      "translationHash": "d1127a4ccc64d78ca51a73a84d299d1124fce08bb5a8b2749b58eda5bb37824c",
       "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -12,7 +12,7 @@
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "The 2026-12-26 pass expanded Socrates’ common value scale, apparent contradiction in choosing pleasure while knowing the worse, temporal-perspective illusion, and art of measurement. It also restored Aristotle’s two akrasia subtypes, possession versus active exercise of knowledge, and the perceptual-premise mechanism in the practical syllogism. Earlier additions covered Holton, Rorty, and Mele; supplemental comparison covered the complete Davidson argument. Other article sections still require comparison against the exact current source. The current pass also restored the exponential/hyperbolic transition and evidence, the full ratio derivation, the β–δ equation, and the instantaneous discount-rate explanation."
+          "note": "The 2026-12-26 pass expanded Socrates’ common value scale, apparent contradiction in choosing pleasure while knowing the worse, temporal-perspective illusion, and art of measurement. It also restored Aristotle’s two akrasia subtypes, possession versus active exercise of knowledge, and the perceptual-premise mechanism in the practical syllogism. Earlier additions covered Holton, Rorty, and Mele; supplemental comparison covered the complete Davidson argument. Other article sections still require comparison against the exact current source. The current pass also restored the exponential/hyperbolic transition and evidence, the full ratio derivation, the β–δ equation, and the instantaneous discount-rate explanation. The current pass also expanded Ulysses’ precommitment story, all three external commitment methods, Ainslie’s repeated intertemporal bargaining, the five-choice bundle, and its lessons on clear rules and recovery after a lapse."
         },
         "terminology": {
           "status": "checked",
@@ -20,7 +20,7 @@
         },
         "mathematics": {
           "status": "checked",
-          "note": "Restored the full exponential value-ratio cancellation and empirical context; added the hyperbolic value and instantaneous-rate interpretation and Laibson β–δ equation. The t*=7 crossing, t=0/4/7/9/10 table, and five-choice bundling totals were previously checked. Other mathematical passages remain to be compared against the current source. Supplemental 2026-12-26: restored and checked all four Davidson judgment expressions (r1, r2, total evidence E, and unconditional y ≻ x) against the Japanese source."
+          "note": "Restored the full exponential value-ratio cancellation and empirical context; added the hyperbolic value and instantaneous-rate interpretation and Laibson β–δ equation. Checked the t*=7 crossing, t=0/4/7/9/10 table, cooling-off example at D_SS=4 (16.67<25.00), and five-choice totals (LL≈52.68>SS≈50.73). Other mathematical passages remain to be compared. Supplemental 2026-12-26: restored and checked all four Davidson judgment expressions against the Japanese source."
         },
         "code": {
           "status": "checked",
@@ -31,10 +31,10 @@
           "note": "Restored the 14 bibliography entries and compared their author/title/publication details with the current Japanese source. Hyperlinked destinations elsewhere in the article remain to be rechecked."
         }
       },
-      "summary": "Targeted AI re-review of current-source material missing from the Arabic edition. The 2026-12-26 pass expanded the Socrates/Aristotle material and the exponential/hyperbolic discounting model. Davidson was also re-reviewed in full. Holton, Rorty/Mele, conclusion, and 14 references had prior targeted review. Article-wide comparison remains incomplete.",
+      "summary": "Targeted AI re-review of current-source material missing from the Arabic edition. The 2026-12-26 pass expanded the Socrates/Aristotle material, the exponential/hyperbolic discounting model, and precommitment/bundling. Davidson was also re-reviewed in full. Holton, Rorty/Mele, conclusion, and 14 references had prior targeted review. Article-wide comparison remains incomplete.",
       "limitations": [
         "Review performed by Codex (AI); no human or native-language editor has certified idiom or specialized philosophical terminology.",
-        "The 2026-12-26 additions compare the Socrates and Aristotle material. Other article sections still require comparison against the exact current Japanese source.",
+        "This pass compares the Socrates, Aristotle, discounting, and self-control sections. Other article sections still require comparison against the exact current Japanese source.",
         "The two Mermaid diagrams were checked structurally but not rendered in a browser; accessible and visual review remains pending.",
         "Hyperlinked destinations and public deployed-page verification remain pending."
       ]
@@ -45,7 +45,7 @@
     "tool": "Hugo v0.139.0 extended",
     "scope": "Isolated content slice rendered the Japanese source and 12 existing translations (13 article routes; no Thai translation file exists for this article).",
     "result": "Exit 0; all 13 article routes rendered.",
-    "checks": "The isolated Hugo build rendered the Japanese source and 12 existing translations (13 article routes). The updated Arabic Socrates, Aristotle, and discounting sections appeared in the Arabic route; eight discounting and eight Socrates/Aristotle assertions passed. The Davidson formulas and both Mermaid flowcharts were previously compared against the Japanese source.",
+    "checks": "The isolated Hugo build rendered the Japanese source and 12 existing translations (13 article routes). The Arabic Socrates/Aristotle, discounting, and precommitment/bundling sections appeared in the Arabic route; eight assertions passed for the precommitment and bundle additions. Earlier passes recorded eight Socrates/Aristotle and eight discounting assertions. Davidson formulas and both Mermaid flowcharts were compared against the Japanese source.",
     "limitations": "This is an isolated article build, not a full-site integration build. Hugo emitted missing Portuguese theme-string warnings. No browser visual, accessibility, or deployed-page review was performed."
   }
 }
