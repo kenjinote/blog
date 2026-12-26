@@ -1,5 +1,5 @@
 ---
-title: 'O segredo para desfrutar de Splatoon 2 por muito tempo! Armas recomendadas e dicas de como se mover'
+title: 'O segredo para desfrutar de Splatoon 2 por muito tempo! Armas recomendadas e dicas de jogabilidade'
 date: "2026-09-24T19:44:38+09:00"
 slug: "Splatoon 2"
 date: 2023-08-01T00:26:30+09:00
@@ -28,7 +28,7 @@ Os pontos de pintura para cada um são os seguintes:
 | Foil Squeezer | 744,678p |
 | Splattershot | 301,238p |
 
-# Sobre o Nível
+# Sobre o ranque
 Sinto que estou indo e voltando entre A+ e S+, e faz um tempo que não consigo alcançar o topo do rank S+, mas estou mais jogando pela diversão das partidas do que para subir de rank.
 (Se subir muito, os oponentes ficam mais fortes e as partidas ficam mais tensas, o que tira um pouco da diversão)
 

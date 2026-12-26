@@ -29,7 +29,7 @@ Poin tinta untuk masing-masing senjata ada di bawah ini.
 | Foil Squeezer | 744,678p |
 | Splattershot | 301,238p |
 
-# Tentang Level
+# Tentang Peringkat
 Rasanya saya terus bergerak di antara A+ dan S+, dan terus berada dalam kondisi di mana saya tidak bisa naik ke posisi atas S+,
 tetapi saya lebih menikmati pertandingannya daripada mencoba naik ke peringkat atas.
 (Jika saya terlalu tinggi, lawan akan menjadi lebih kuat dan akan ada ketegangan, sehingga mengurangi keseruannya)

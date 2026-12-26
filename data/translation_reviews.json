@@ -56686,135 +56686,123 @@
     },
     "post/スプラトゥーン2/index.ar.md": {
       "source": "post/スプラトゥーン2/index.md",
-      "reviewedAt": "2026-12-12",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
-      "sourceHash": "020fff4b8052486531dd82e519fac3e4ec35d4ff954f8e34ea1f2a493dc1b0dc",
-      "translationHash": "30eb88be8c61fdf073a5a97aef5553a622820fbbf70973d876dde96aa0a6f54d",
+      "sourceHash": "4f32a18c080fca9d698a0c8a20e026e8c5ad2c31d050d0e0e51f9479d48c5c36",
+      "translationHash": "e9edc726b8d066c0ea5f194c3334e2c97baf472edfcc166bf27f859dacbf1961",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/スプラトゥーン2/review.json",
-      "evidenceHash": "071211507a94c16b6e2b8770cebd3339b8482c20227656f487c2c6635b2a4285",
-      "scopeIncomplete": true
+      "evidenceHash": "bb5401127b5b77b1d9765dd38e3a4e140f37a7d10a8fdcdac65fdec4d9b826f9"
     },
     "post/スプラトゥーン2/index.de.md": {
       "source": "post/スプラトゥーン2/index.md",
-      "reviewedAt": "2026-12-12",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
-      "sourceHash": "020fff4b8052486531dd82e519fac3e4ec35d4ff954f8e34ea1f2a493dc1b0dc",
-      "translationHash": "54b7839cff096d0ad8570c0cc0698c3e2da61965c06a85d2d07c8606ec3d06ae",
+      "sourceHash": "4f32a18c080fca9d698a0c8a20e026e8c5ad2c31d050d0e0e51f9479d48c5c36",
+      "translationHash": "5eef017ceea54174f6988f3f12a4712299c9cec6a42346ded2eed21aee05da68",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/スプラトゥーン2/review.json",
-      "evidenceHash": "c67a59dca6efdd6640a04d6bafb5417cf4882e79ea3fd0562c05cf7769b4be6d",
-      "scopeIncomplete": true
+      "evidenceHash": "2214ac9c7fdb0c62faec764121c0aca3089e51ad0889e42b5b5f38a88a8170af"
     },
     "post/スプラトゥーン2/index.en.md": {
       "source": "post/スプラトゥーン2/index.md",
-      "reviewedAt": "2026-12-12",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
-      "sourceHash": "020fff4b8052486531dd82e519fac3e4ec35d4ff954f8e34ea1f2a493dc1b0dc",
-      "translationHash": "8e1ac19df4736b3597f845d82e134ff791741259cf3eb356af8963afdc685ac6",
+      "sourceHash": "4f32a18c080fca9d698a0c8a20e026e8c5ad2c31d050d0e0e51f9479d48c5c36",
+      "translationHash": "814b169f52a23edb34be28223c6fc4294a77632151953e1cebbbbc32e93cf8cd",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/スプラトゥーン2/review.json",
-      "evidenceHash": "76a364d76e488c5db2a4ff80d1ca7de8dc0708d612235980f384a3ee20aa8b16",
-      "scopeIncomplete": true
+      "evidenceHash": "5b27a9a273481e757f5448a070008e51767bf0cf284b7409e0fbecc3e1fe1c8d"
     },
     "post/スプラトゥーン2/index.es.md": {
       "source": "post/スプラトゥーン2/index.md",
-      "reviewedAt": "2026-12-12",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
-      "sourceHash": "020fff4b8052486531dd82e519fac3e4ec35d4ff954f8e34ea1f2a493dc1b0dc",
-      "translationHash": "cc45bdc31d13c90dacf72bb9758071eba6d302da606ecf629b200f410297297f",
+      "sourceHash": "4f32a18c080fca9d698a0c8a20e026e8c5ad2c31d050d0e0e51f9479d48c5c36",
+      "translationHash": "ed148637ffdbf1d58810e20fa7fb1f450eebd4b6b1ef19a7d6c57ada00555c23",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/スプラトゥーン2/review.json",
-      "evidenceHash": "9e822d2d62d41f7ce79fc79c086f1ae2a65889fb1e80423656cced65fab9e954",
-      "scopeIncomplete": true
+      "evidenceHash": "0ae6b3de66e88349a089c3e7d42c92bbfd29b2fc66e758111092bcd3ded14b2a"
     },
     "post/スプラトゥーン2/index.fr.md": {
       "source": "post/スプラトゥーン2/index.md",
-      "reviewedAt": "2026-12-12",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
-      "sourceHash": "020fff4b8052486531dd82e519fac3e4ec35d4ff954f8e34ea1f2a493dc1b0dc",
-      "translationHash": "0e35406283efac909f9e156f30a9c41019275a32795163f606da06ffc9db4822",
+      "sourceHash": "4f32a18c080fca9d698a0c8a20e026e8c5ad2c31d050d0e0e51f9479d48c5c36",
+      "translationHash": "9022e8c9c0f6a18a9f684c0bd8e7587a01a211547f0600cb7df5e5735e8de589",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/スプラトゥーン2/review.json",
-      "evidenceHash": "f2069928c33b00a1bc9822b893ac6e6f52e548ac07a3e542f5aefc7f11d2924e",
-      "scopeIncomplete": true
+      "evidenceHash": "969f8db93bc1589a48202a0905878adcf7444f555db02bd1515a5d079c352899"
     },
     "post/スプラトゥーン2/index.hi.md": {
       "source": "post/スプラトゥーン2/index.md",
-      "reviewedAt": "2026-12-12",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
-      "sourceHash": "020fff4b8052486531dd82e519fac3e4ec35d4ff954f8e34ea1f2a493dc1b0dc",
-      "translationHash": "cb4f14a65290b3e3af17dab53f14b4b6d46abadb6d52230312ae8adf0df41a27",
+      "sourceHash": "4f32a18c080fca9d698a0c8a20e026e8c5ad2c31d050d0e0e51f9479d48c5c36",
+      "translationHash": "5795f1d4da3de949c04b4b5b5b2a2ac11987e50eff7729a38d8909a04b9c2166",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/スプラトゥーン2/review.json",
-      "evidenceHash": "cac2e2b603c3458db8ce98723cf50ff3b79e8ac35e748dc39c8f908f79c7e6fd",
-      "scopeIncomplete": true
+      "evidenceHash": "90704fb77daa2d33e484f96223b2d9640e413123c11de32c2b28f48718e5557a"
     },
     "post/スプラトゥーン2/index.id.md": {
       "source": "post/スプラトゥーン2/index.md",
-      "reviewedAt": "2026-12-12",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
-      "sourceHash": "020fff4b8052486531dd82e519fac3e4ec35d4ff954f8e34ea1f2a493dc1b0dc",
-      "translationHash": "0df9ed76454ecd91296108bb03eaeaebb31f30219488dde8f406e08038d99a50",
+      "sourceHash": "4f32a18c080fca9d698a0c8a20e026e8c5ad2c31d050d0e0e51f9479d48c5c36",
+      "translationHash": "c16450b8e45e32caac6d87e937c1d4cb4b4114f740fde8e9199174fc4251ec1e",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/スプラトゥーン2/review.json",
-      "evidenceHash": "9c38df482f991ac38c0bfb98e74a9298a4a2b2effd6cc5509e47489445bf222f",
-      "scopeIncomplete": true
+      "evidenceHash": "15f181af2e4684dda00d33b8afd543bf876e058cd4daf3ce2c2deee9609e260a"
     },
     "post/スプラトゥーン2/index.ko.md": {
       "source": "post/スプラトゥーン2/index.md",
-      "reviewedAt": "2026-12-12",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
-      "sourceHash": "020fff4b8052486531dd82e519fac3e4ec35d4ff954f8e34ea1f2a493dc1b0dc",
-      "translationHash": "27ce4ebbbfffb29372b662606e7fb4d157a2e00403ac205f8bec09b0f3a1108f",
+      "sourceHash": "4f32a18c080fca9d698a0c8a20e026e8c5ad2c31d050d0e0e51f9479d48c5c36",
+      "translationHash": "29c5324c7f8df10673e2a997c4fba909b6a6b6dd5dd46813c87583c094219438",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/スプラトゥーン2/review.json",
-      "evidenceHash": "e24d5f21aeb6c86a335c8170ccf6032df195455dd5d2f711990a0755aa06a162",
-      "scopeIncomplete": true
+      "evidenceHash": "2c62595920559ebd7e83e62e1f1afb3f3a75950f30be9f6825fe3774a3ced759"
     },
     "post/スプラトゥーン2/index.pt.md": {
       "source": "post/スプラトゥーン2/index.md",
-      "reviewedAt": "2026-12-12",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
-      "sourceHash": "020fff4b8052486531dd82e519fac3e4ec35d4ff954f8e34ea1f2a493dc1b0dc",
-      "translationHash": "73cac10bf18631ae9dbd763aaa5103e9dd3a8bf7df3939e719a8dae546100b12",
+      "sourceHash": "4f32a18c080fca9d698a0c8a20e026e8c5ad2c31d050d0e0e51f9479d48c5c36",
+      "translationHash": "728c3bac960e7db9c92b90c56a63b89a5ac849441a3dd47080e1344148cdcd72",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/スプラトゥーン2/review.json",
-      "evidenceHash": "79f336eaa4f99f73f981f03a2c64120badd45adedec7a91840edab921d9c0afc",
-      "scopeIncomplete": true
+      "evidenceHash": "f1c549147a3a9b7f23c0150bf16f0eade050f1092f7f7e5e58ce394e2137f01d"
     },
     "post/スプラトゥーン2/index.ru.md": {
       "source": "post/スプラトゥーン2/index.md",
-      "reviewedAt": "2026-12-12",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
-      "sourceHash": "020fff4b8052486531dd82e519fac3e4ec35d4ff954f8e34ea1f2a493dc1b0dc",
-      "translationHash": "74557f7f9798ccb4eb8dbc1d53e728159e8e64babb50e1b0c212e56e6dd9d137",
+      "sourceHash": "4f32a18c080fca9d698a0c8a20e026e8c5ad2c31d050d0e0e51f9479d48c5c36",
+      "translationHash": "2fb97b28e3f91dd2d8be0fe9f36a1c8c1d10499f74b54d61438a1b930133af2e",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/スプラトゥーン2/review.json",
-      "evidenceHash": "04c086c92da3a3387e35da62bff268496e0432b3ead0c292c55edc305edfe330",
-      "scopeIncomplete": true
+      "evidenceHash": "1f96b93a68ff821aa1245ef0da6f926230f4d6eabe8350898e90d9dbc943e37a"
     },
     "post/スプラトゥーン2/index.zh-cn.md": {
       "source": "post/スプラトゥーン2/index.md",
-      "reviewedAt": "2026-12-12",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
-      "sourceHash": "020fff4b8052486531dd82e519fac3e4ec35d4ff954f8e34ea1f2a493dc1b0dc",
-      "translationHash": "683739e40cbc321bb17e34f949118dab61c007d55d64821d5a6f31520dd7f94a",
+      "sourceHash": "4f32a18c080fca9d698a0c8a20e026e8c5ad2c31d050d0e0e51f9479d48c5c36",
+      "translationHash": "1498e8085386a0f3ee4315a9b2a16abca8f6546a37243b9f6e3ca4429d2d5aa3",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/スプラトゥーン2/review.json",
-      "evidenceHash": "2abecf2496396dc13a46171b6587b93e93d2291c514538cb14414c6837db048b",
-      "scopeIncomplete": true
+      "evidenceHash": "12def556767f554f5f430b2148bc5d740f94711f75315032920fc3b46200ec5a"
     },
     "post/スプラトゥーン2/index.zh-tw.md": {
       "source": "post/スプラトゥーン2/index.md",
-      "reviewedAt": "2026-12-12",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
-      "sourceHash": "020fff4b8052486531dd82e519fac3e4ec35d4ff954f8e34ea1f2a493dc1b0dc",
-      "translationHash": "f7143fa18394cf67fe9ba5ec984ad40919014f04d64f644a995852e60b9acd02",
+      "sourceHash": "4f32a18c080fca9d698a0c8a20e026e8c5ad2c31d050d0e0e51f9479d48c5c36",
+      "translationHash": "db1e445114ede385fa0182e7d6f19f76b6bb10d588a650d6608daf16ebb4235b",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/スプラトゥーン2/review.json",
-      "evidenceHash": "d98a47a0cd4f2a63b4f92273e087917f4d0c4a7199a93b99dc170431ce8aefcf",
-      "scopeIncomplete": true
+      "evidenceHash": "446631568b68ecf147da75dbd5e9031929efe7914cd5d332e9758af440fdc966"
     },
     "post/好きな洋楽/index.ar.md": {
       "source": "post/好きな洋楽/index.md",

@@ -1,5 +1,5 @@
 ---
-title: 'Das Geheimnis, um Splatoon 2 lange zu genießen! Empfohlene Waffen und Tipps zum Bewegen'
+title: 'Das Geheimnis, um Splatoon 2 lange zu genießen! Empfohlene Waffen und Spieltipps'
 date: "2026-09-24T19:44:38+09:00"
 slug: "Splatoon 2"
 date: 2023-08-01T00:26:30+09:00
@@ -28,7 +28,7 @@ Die Einfärbepunkte für jede Waffe sind wie folgt:
 | Quetscher Neo | 744.678p |
 | Kleckser | 301.238p |
 
-# Über das Level
+# Über den Rang
 Ich habe das Gefühl, ständig zwischen A+ und S+ hin- und herzupendeln. Seit einiger Zeit komme ich nicht mehr in die Spitzenränge von S+, aber ich spiele eher aus Spaß am Spiel, als um aufzusteigen.
 (Wenn der Rang zu hoch wird, werden auch die Gegner stärker und es entsteht Anspannung, sodass ich es nicht mehr genießen kann)
 

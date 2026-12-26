@@ -1,5 +1,5 @@
 ---
-title: 'Secrets to Enjoying Splatoon 2 for a Long Time! Recommended Weapons and Positioning Tips'
+title: 'Secrets to Enjoying Splatoon 2 for a Long Time! Recommended Weapons and Gameplay Tips'
 date: "2026-09-24T19:44:38+09:00"
 slug: "Splatoon 2"
 date: 2023-08-01T00:26:30+09:00
@@ -20,7 +20,7 @@ The "Splattershot Jr." is a beginner-friendly weapon, and I used it a lot in the
 
 The turf inked points for each are as follows:
 
-| Weapon | Turf Inked |
+| Weapon | Turf Inked Points |
 | ---- | ---- |
 | Flingza Roller | 6,636,594p |
 | Splat Roller | 6,200,629p |
@@ -28,7 +28,7 @@ The turf inked points for each are as follows:
 | Foil Squeezer | 744,678p |
 | Splattershot | 301,238p |
 
-# Regarding Level
+# Rank
 I've been going back and forth between A+ and S+, and I've been stuck unable to climb to the upper tiers of S+ for a while now. However, rather than trying to climb to the top, I feel like I'm playing just to enjoy the matches.
 (If I get too high up, the opponents get stronger and the tension rises, making it less enjoyable.)
 

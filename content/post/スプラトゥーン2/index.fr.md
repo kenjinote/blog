@@ -1,5 +1,5 @@
 ---
-title: 'Le secret pour profiter longtemps de Splatoon 2 ! Armes recommandées et astuces de positionnement'
+title: 'Le secret pour profiter longtemps de Splatoon 2 ! Armes recommandées et conseils de jeu'
 date: "2026-09-24T19:44:38+09:00"
 slug: "Splatoon 2"
 date: 2023-08-01T00:26:30+09:00
@@ -28,7 +28,7 @@ Les points d'encrage pour chacun sont les suivants :
 | Arroseur léger griffé | 744 678p |
 | Liquidateur | 301 238p |
 
-# À propos du niveau
+# À propos du rang
 J'ai l'impression de faire des allers-retours entre A+ et S+, et je n'arrive pas à atteindre le sommet du rang S+ depuis un moment, mais je joue plus pour m'amuser que pour monter en grade.
 (Si le niveau devient trop élevé, les adversaires deviennent trop forts, ce qui crée de la tension et rend le jeu moins amusant)
 
