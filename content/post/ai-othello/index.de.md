@@ -1,101 +1,106 @@
 ---
-title: "Brettspiele und KI: Othello-Regeln, strategische Muster und der Weg zur vollständigen Lösung"
+title: "Brettspiele und KI: Othello-Regeln, Strategie und die schwache Lösung von 2023"
+description: "Ein Überblick über Othello-Regeln, Strategie und den Beweis von 2023, dass perfektes Spiel von der Anfangsstellung aus zum Remis führt."
+slug: "ai-othello"
 date: "2026-09-24T19:44:38+09:00"
 image: "eyecatch.jpg"
 categories: ["ai", "gaming"]
 tags: ["Othello", "Reversi", "Artificial Intelligence"]
-slug: "ai-othello"
 ---
 
-# Brettspiele und KI: Othello-Regeln, strategische Muster und der Weg zur vollständigen Lösung
+# Brettspiele und KI: Othello-Regeln, Strategie und die schwache Lösung von 2023
 
-„In einer Minute gelernt, ein Leben lang gemeistert (A minute to learn, a lifetime to master)“ — dieser weltberühmte Slogan beschreibt treffend die Faszination von **Othello** (auch bekannt als Reversi). Mit einem minimalistischen 8x8-Gitter und 64 doppelseitigen Scheiben in Schwarz und Weiß wirkt die Spielmechanik denkbar einfach. Dennoch birgt sie eine nahezu unendliche kombinatorische Tiefe, die das menschliche Denken seit Generationen fesselt.
+Othello, auch Reversi genannt, ist ein Brettspiel für zwei Personen mit schwarzen und weißen Spielsteinen auf einem 8 × 8-Brett. Wird ein gegnerischer Steinzug eingeschlossen, werden die Steine dazwischen umgedreht. Die Regeln sind einfach, doch die Wahl legaler Züge und die Berechnung des Endspiels verlangen strategisches Denken.
 
-Mit den rasanten Fortschritten der künstlichen Intelligenz (KI) entwickelte sich Othello neben Schach, Shogi und Go zu einem zentralen Maßstab für heuristische Suchverfahren. Dieser Artikel beleuchtet die mathematische Komplexität des Spiels, die von menschlichen Meistern und Computern entwickelten Strategiemuster sowie den historischen Durchbruch des Jahres 2023: die vollständige mathematische Lösung von Othello.
+Dieser Beitrag stellt Regeln, Schätzungen zur Größe des Spiels, suchbasierte Othello-KI und einige strategische Begriffe vor. Zum Schluss geht es um die 2023 von Hiroki Takizawa veröffentlichte schwache Lösung: Bei perfektem Spiel beider Seiten ist der spieltheoretische Wert der Anfangsstellung ein Remis.
 
-## 1. Othello-Regeln und Spielbaum-Komplexität
+## 1. Othello-Regeln und Spielbaumkomplexität
 
-Die Grundregeln von Othello sind geradlinig. Zwei Kontrahenten, Schwarz und Weiß, setzen abwechselnd Steine auf das Brett. Wird mindestens eine gegnerische Steinreihe (horizontal, vertikal oder diagonal) zwischen dem neu gesetzten und einem bereits liegenden eigenen Stein eingeklemmt, werden die gegnerischen Steine umgedreht. Das Spiel endet, wenn das Brett voll ist oder kein Spieler mehr regelkonform ziehen kann. Sieger ist, wer am Ende die meisten Steine seiner Farbe besitzt.
+Schwarz beginnt, danach ziehen die Seiten abwechselnd. Ein Zug muss einen Stein so setzen, dass zwischen ihm und einem eigenen Stein in einer geraden Linie mindestens ein gegnerischer Stein ohne leeres Feld dazwischen liegt. Die eingeschlossenen gegnerischen Steine werden umgedreht. Ein Zug ist nur erlaubt, wenn dabei mindestens ein gegnerischer Stein umgedreht wird. Hat ein Spieler keinen legalen Zug, muss er passen. Das Spiel endet, wenn das Brett voll ist oder keiner der Spieler einen legalen Zug hat. Wer am Ende mehr Steine besitzt, gewinnt.
 
 ```mermaid
 flowchart LR
     Start["Schwarz am Zug"] --> Move["Stein setzen"]
-    Move --> Flip["Steine umdrehen"]
-    Flip --> Check{Gültiger Zug möglich?}
-    Check -- "Ja" --> Next["Weiß am Zug"]
-    Check -- "Nein" --> Pass["Passen"]
+    Move --> Flip["Eingeschlossene Steine umdrehen"]
+    Flip --> Check{Legalzug vorhanden?}
+    Check -- Ja --> Next["Gegner am Zug"]
+    Check -- Nein --> Pass["Passen"]
     Pass --> Next
 ```
 
-Trotz dieser eingängigen Logik übersteigt die mathematische Vielfalt jede menschliche Intuition. In der kombinatorischen Spieltheorie wird die Dimension eines Spiels primär über zwei Kennzahlen erfasst: die **Zustandsraum-Komplexität** (State-space complexity) und die **Spielbaum-Komplexität** (Game-tree complexity).
+Schätzungen zur Zahl möglicher Brettanordnungen und Spielverläufe beschreiben die Größenordnung eines Spiels. Sie sind nicht unbedingt exakte Zählungen erreichbarer Stellungen oder tatsächlich gespielter Partien.
 
-Für Othello wird die Anzahl erreichbarer legaler Stellungen (Zustandsraum-Komplexität) auf etwa $10^{28}$ geschätzt. Die Gesamtzahl aller möglichen Spielverläufe von der Anfangsstellung bis zum Endspiel (Spielbaum-Komplexität) liegt bei rund $10^{58}$.
+In seiner Dissertation von 1994 schätzte L. V. Allis Othellos Zustandsraumkomplexität auf etwa $10^{28}$ und die Spielbaumkomplexität auf etwa $10^{58}$.
 
 $$
-\text{Spielbaum-Komplexität} \approx 10^{58}
+\text{Spielbaumkomplexität} \approx 10^{58}
 $$
 
-Verglichen mit Schach (ca. $10^{123}$) oder Go (ca. $10^{360}$) ist diese Zahl zwar geringer, doch für moderne Hochleistungsrechner stellt $10^{58}$ nach wie vor eine unüberwindbare Hürde für naive Brute-Force-Suchen dar. Die Othello-KI-Forschung konzentrierte sich daher über Jahrzehnte hinweg auf hocheffiziente Schnittverfahren (Pruning) und präzise Bewertungsfunktionen.
+Alle möglichen Zweige in dieser Größenordnung aufzuzählen, ist praktisch nicht machbar. Praktische Programme nutzen Suchbeschneidung und Stellungsbewertung. Die Komplexitätsschätzungen allein messen nicht die Leistung einer bestimmten Suchmethode.
 
-## 2. Geschichte und Evolution der Othello-KI
+## 2. Othello-KI und ihre technische Entwicklung
 
-Die softwarebasierte Erforschung von Othello setzte bereits in den späten 1970er Jahren ein. Frühe Programme basierten auf klassischen Konzepten der antagonistischen Spielbaumanalyse: dem **Minimax-Algorithmus** in Verbindung mit der **Alpha-Beta-Suche** (Alpha-beta pruning).
+Die Forschung an Othello-Programmen reicht bis in die 1970er Jahre zurück. Frühe Programme stützten sich vor allem auf den **Minimax-Algorithmus** und **Alpha-Beta-Pruning**, beides Teil der Familie der [Suchalgorithmen](/p/search-algorithms-linear-binary-hash-table-principles/).
 
-### Minimax-Algorithmus und Alpha-Beta-Schnitt
-Der Minimax-Ansatz berechnet den besten Zug unter der Annahme, dass der Gegenspieler stets den für den aktiven Spieler ungünstigsten Gegenzug wählt. Da die Verzweigungen bei tieferer Suche exponentiell explodieren, schneidet die Alpha-Beta-Prunings-Methode Teilbäume ab, die das Gesamtergebnis mathematisch nicht mehr verändern können, was die effektive Rechentiefe enorm vergrößert.
+### Minimax und Alpha-Beta-Pruning
 
-### Weiterentwicklung der Bewertungsfunktionen
-Mindestens ebenso entscheidend war die Formulierung der Bewertungsfunktion, die Zwischenstellungen numerisch gewichtet. Anfänglich nutzte man starre Heuristiken wie reine Steinezählung oder feste Gewichtungen für prominente Positionen (z. B. Ecken).
+Minimax sucht mehrere Züge voraus und nimmt an, dass beide Seiten jeweils den eigenen Ausgang maximieren. Alpha-Beta-Pruning überspringt Zweige, die die endgültige Entscheidung nicht beeinflussen können, und verringert so den Suchaufwand.
 
-In den 1990er Jahren revolutionierte maschinelles Lernen die Parameteroptimierung. Über Musterbewertungstabellen (Pattern tables), die die Rand- und Diagonalstrukturen statistisch erfassten, lernten Programme anhand von Millionen Meisterpartien und Selbstspielzyklen hochgradig differenzierte Lagebewertungen. Einen historischen Meilenstein setzte 1997 das von Michael Buro entwickelte Programm **Logistello**, das den amtierenden menschlichen Weltmeister Takeshi Murakami glatt mit 6:0 besiegte.
+### Entwicklung von Bewertungsfunktionen
 
-## 3. Strategische Kernmuster im modernen Othello
+Eine **Bewertungsfunktion** weist einer Stellung einen Zahlenwert zu, der den Vorteil einer Seite schätzt. Frühe Programme verwendeten Heuristiken wie die Steinanzahl und den Wert bestimmter Felder, etwa der Ecken.
 
-Aus dem Zusammenspiel menschlicher Großmeister und rechenstarker Algorithmen haben sich fundamentale strategische Prinzipien herauskristallisiert. Modernes Othello zielt nicht auf frühe Massenumwandlungen ab, sondern auf Tempokontrolle und Positionsstabilität:
+In den 1990er Jahren wurden Verfahren des maschinellen Lernens eingesetzt, um Bewertungsparameter automatisch anzupassen. 1997 besiegte Logistello, ein von Michael Buro entwickeltes Programm, den damaligen Weltmeister Takeshi Murakami in einem Match über sechs Partien mit 6:0. Das Ergebnis zeigte, dass führende Othello-Programme menschliche Spieler in Matches übertroffen hatten.
 
-### 1. Eckkontrolle und „stabile Steine“
-Das unumstößliche Grundgesetz von Othello lautet: Ecken erobern. Ein Stein auf einem der vier Eckfelder kann bis zum Spielende niemals mehr umgedreht werden. Man bezeichnet solche Steine als **stabile Steine** (Stable discs). Eine gesicherte Ecke ermöglicht es, gefahrlose Steinreihen entlang der Außenkanten aufzubauen.
+## 3. Strategische Muster in Othello
 
-### 2. Mobilitätsmanagement
-Im Mittelspiel ist die **Mobilität** (die Anzahl eigener legaler Zugmöglichkeiten) der wichtigste strategische Faktor. Oberstes Ziel ist es, die eigenen Zugoptionen maximal zu halten und gleichzeitig die Mobilität des Gegners systematisch einzuschnüren. Hat der Gegner keine sicheren Felder mehr zur Verfügung, gerät er in Zugzwang und muss katastrophale Züge ausführen, die Ecken oder Außenlinien preisgeben.
+Othello-Strategie dreht sich nicht nur um die Anzahl der Steine. Der Wert von Ecken, die Zahl legaler Züge und die Verteilung leerer Felder hängen von der Stellung und der Spielphase ab.
 
-### 3. Gefahrenzonen: X-Felder und C-Felder
-Felder, die diagonal an eine Ecke grenzen, werden als **X-Felder** bezeichnet; Felder, die entlang des Randes direkt neben einer Ecke liegen, heißen **C-Felder**. Ein verfrühtes Besetzen dieser Felder eröffnet dem Gegner fast immer den direkten Zugriff auf die Ecke. Während Einsteiger diese Felder strikt meiden, setzen Großmeister und Spitzen-KIs gelegentlich gezielte Opfer auf C-Feldern ein, um die Mobilität des Gegners empfindlich zu stören.
+### 1. Ecken und stabile Steine
 
-### 4. Parität (Gerade-Felder-Theorie)
-Im Endspiel entscheidet oft die **Parität**. Die verbleibenden Leerfelder formieren sich meist zu isolierten Zonen. Schafft es ein Spieler, dass eine Zone eine gerade Anzahl an Feldern aufweist und zieht er stets als Zweiter in diese Zone, garantiert er sich den letzten Zug in diesem Areal. Dieser Schlusszug sorgt meist für erhebliche, unumkehrbare Steinumwandlungen.
+Ein Stein auf einem Eckfeld kann später nicht mehr umgedreht werden. Ein solcher Stein heißt **stabiler Stein**. Eine Ecke zu erobern ist oft wertvoll; zugleich müssen der nötige Zugverlauf und die übrige Stellung berücksichtigt werden.
 
-## 4. Der Durchbruch von 2023: Vollständige mathematische Lösung
+### 2. Mobilität
 
-Über Jahrzehnte hinweg blieb eine theoretische Kernfrage ungelöst: Wenn beide Seiten von Zug eins an mathematisch fehlerfrei agieren, wie lautet das deterministische Ergebnis von Othello? Gewinnt Schwarz (Startspieler), gewinnt Weiß oder endet das Spiel unentschieden?
+**Mobilität** bezeichnet die Zahl legaler Züge in einer Stellung. Im Mittelspiel ist es oft sinnvoll, die eigenen Möglichkeiten zu erhalten und die des Gegners einzuschränken. Die Zugzahl allein entscheidet jedoch nicht, wer besser steht; auch Endspielberechnung und stabile Steine spielen eine Rolle.
 
-Im Jahr 2023 gelang dem japanischen Informatiker **Hiroki Takizawa** der mathematische Durchbruch: Er bewies formal, dass **Othello schwach gelöst ist: Bei beiderseits perfektem Spiel endet die Partie ausnahmslos unentschieden (32:32)**.
+### 3. Gefährliche Felder: X- und C-Felder
 
-### Der Lösungsweg
-Die Bewältigung eines Spielbaums von $10^{58}$ Knoten war kein Produkt blinder Rechenkraft. Auf Basis einer extrem optimierten Version der Open-Source-Engine **Edax** vereinte die Forschungsarbeit:
-1. **Hochpräzise Alpha-Beta-Suche mit Muster-Heuristiken**: Eine vortreffliche Sortierung der Zugkandidaten führte zu maximalen Schnittraten.
-2. **Ultraschnelle Endspiel-Löser**: Durch bitweise Logikoperationen (Bitboards) konnten Stellungen mit weniger als 30 verbleibenden Leerfeldern in Sekundenbruchteilen exakt ausgerechnet werden.
-3. **Massiv-parallele Cloud-Infrastruktur**: Umfangreiche Rechencluster prüften über Monate hinweg systematisch jede Verzweigung des Eröffnungsbaums.
+Das diagonal neben einer Ecke liegende Feld heißt **X-Feld**; das an eine Ecke angrenzende Feld am Rand heißt **C-Feld**. Ein Zug dorthin kann dem Gegner die Ecke überlassen und sollte daher sorgfältig bewertet werden. Das Risiko hängt von der Stellung ab; verboten sind diese Züge nicht grundsätzlich.
 
-### Stufen der Spiellösung in der Spieltheorie
-Man unterscheidet in der mathematischen Spieltheorie drei Grade der Lösung:
-- **Ultra-schwach gelöst (Ultra-weakly solved)**: Nur das Endergebnis (Sieg, Niederlage, Remis) ab der Grundstellung ist mathematisch bewiesen, ohne die Zugfolgen vollständig anzugeben.
-- **Schwach gelöst (Weakly solved)**: Es existiert ein konkreter Algorithmus oder ein vollständiger Entscheidungsbaum, der das theoretische Resultat ab dem ersten Zug garantiert.
-- **Stark gelöst (Strongly solved)**: Für jede beliebige, erreichbare Spielstellung lässt sich in vertretbarer Zeit der optimale Folgezug berechnen.
+### 4. Parität
 
-Takizawas Arbeit stellt eine **schwache Lösung** dar. Es ist der bedeutendste Meilenstein bei klassischen Denkspielen seit der Lösung von Dame (Checkers) durch das Team um Jonathan Schaeffer im Jahr 2007.
+Im Endspiel berücksichtigt **Parität** die gerade oder ungerade Zahl leerer Felder in getrennten Regionen sowie die Zugfolge. Der letzte Zug in einer Region kann vorteilhaft sein. Parität allein garantiert aber weder den letzten Zug noch den Sieg. Auch legale Züge, Verbindungen zwischen Regionen und Steinwechsel müssen berechnet werden.
 
-## 5. Die Zukunft von KI und Denkspielen
+## 4. Das Ergebnis von 2023: Othellos schwache Lösung
 
-Dass Othello bei perfektem Spiel mit einem Remis endet, schmälert die Attraktivität des Spiels für den Menschen in keiner Weise. Für den menschlichen Verstand bleibt der Suchraum von $10^{58}$ faktisch unerschöpflich, und weltweite Meisterschaften erfreuen sich ungebrochener Faszination.
+Über viele Jahre fragten Forschende, ob perfektes Spiel von der Anfangsstellung aus zu einem Sieg für Schwarz, einem Sieg für Weiß oder zu einem Remis führen würde.
 
-Darüber hinaus besitzen die bei der Lösung von Othello perfektionierten Algorithmen — Zustandsraumkompression, Bitboard-Beschleunigung und verteilte Lastverteilung — weitreichende Bedeutung für praktische Probleme der modernen Informatik: von logistischer Tourenplanung über biochemische Molekülmodellierung bis hin zur Verifikation von Quantenalgorithmen.
+2023 berichtete Hiroki Takizawas Arbeit eine **schwache Lösung** für Othello auf einem 8 × 8-Brett. Sie zeigte, dass der spieltheoretische Wert der Anfangsstellung bei perfektem Spiel Remis ist. Die Arbeit gibt einen optimalen Spielverlauf und eine Strategie an, die bei Abweichungen des Gegners mindestens ein Remis sichert. Das Ergebnis lautet Remis; eine bestimmte Schlussverteilung von 32:32 wird nicht behauptet.
 
-Das 64-Felder-Brett von Othello bleibt ein zeitloses Zeugnis für das fruchtbare Zusammenspiel von menschlicher Intuition und mathematischer Präzision.
+### Wie der Beweis berechnet wurde
 
----
+Der Beweis zählte nicht alle $10^{58}$ möglichen Spielverläufe auf. Der Autor verbesserte die Konfiguration der Alpha-Beta-Suche, löste mit dem Programm Edax Stellungen mit 36 leeren Feldern und kombinierte diese Ergebnisse, um den Wert der Anfangsstellung zu beweisen. Die Berechnung lief auf einem Computercluster. Laut Arbeit war die Zahl der benötigten Stellungen dank der Suchkonfiguration geringer als zuvor geschätzt.
 
-*Literaturhinweise*
-- Takizawa, H. (2023). "Othello is Solved". arXiv preprint arXiv:2310.19387.
-- Buro, M. (1997). "The Othello Match of the Year: Takeshi Murakami vs. Logistello".
-- Offizielle Turnierberichte und Veröffentlichungen der World Othello Federation (WOF).
+### Kategorien gelöster Spiele
+
+Spiel-Lösungen werden häufig in diese Kategorien eingeteilt:
+- **Ultraschwach gelöst**: Der spieltheoretische Wert der Anfangsstellung ist bekannt, aber es wurde keine Strategie gezeigt, die ihn erreicht.
+- **Schwach gelöst**: Für beide Seiten sind Strategien angegeben, die den spieltheoretischen Wert von der Anfangsstellung aus erreichen.
+- **Stark gelöst**: Wert und optimale Züge sind für jede erreichbare Stellung bekannt.
+
+Die Arbeit berichtet eine schwache Lösung, keine starke Lösung aller erreichbaren Stellungen. Der Autor behauptet nicht, dass das Programm jeden Fehler des Gegners in einen Sieg umwandelt. Die Arbeit ordnet das Ergebnis unter die großen Spiel-Lösungsprojekte nach der schwachen Lösung von Dame im Jahr 2007 ein.
+
+## 5. KI und die Zukunft von Brettspielen
+
+Dass perfektes Spiel von der Anfangsstellung aus zu einem Remis führt, nimmt Othello nicht seinen Reiz. Menschen und Programme machen weiterhin Fehler, deshalb bleiben tatsächliche Partien und Wettbewerbe bedeutsam.
+
+Das Ergebnis zeigt, wie Suchalgorithmen und Rechenressourcen kombiniert werden können, um den Wert einer Anfangsstellung und eine Strategie zu beweisen. [Suchalgorithmen](/p/search-algorithms-linear-binary-hash-table-principles/) werden auch außerhalb von Spielen genutzt. Die Methoden der Othello-Lösung übertragen sich jedoch nicht automatisch auf Wirkstoffforschung, Logistik oder Quantencomputer; jedes Problem braucht ein eigenes Modell und eine eigene Validierung.
+
+Mobilität und Parität helfen bei der Stellungsanalyse, erklären aber für sich allein keine perfekte Zugfolge. Für die schwache Lösung waren explizite Suche und ein Beweis erforderlich.
+
+## 6. Quellen
+
+- [Hiroki Takizawa, „Othello is Solved“ (2023)](https://arxiv.org/abs/2310.19387)
+- [L. V. Allis, „Searching for Solutions in Games and Artificial Intelligence“ (1994)](https://doi.org/10.26481/dis.19940923la)
+- [Michael Buro, „The Othello Match of the Year: Takeshi Murakami vs. Logistello“ (1997)](https://doi.org/10.3233/ICG-1997-20311)

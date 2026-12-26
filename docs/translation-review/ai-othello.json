@@ -4,11 +4,11 @@
   "reviewedAt": "2026-12-26",
   "source": "post/ai-othello/index.md",
   "sourceHash": "22c19928392bf4c2b0987fac5c94be8f571e601def602da6e3759b186356fd35",
-  "scope": "English, Arabic, and Spanish were compared with the current Japanese source. Nine other available editions remain pending against this source revision.",
+  "scope": "English, Arabic, Spanish, German, and French were compared with the current Japanese source. Seven other available editions remain pending against this source revision.",
   "findings": [
     "Revised the source to distinguish Othello’s 2023 weak solution from a strong solution and removed the unsupported claim of an exact 32–32 final score.",
-    "English, Arabic, and Spanish editions were rewritten against the revised source. They preserve the legal-move/pass flowchart, the 10^58 game-tree estimate, two internal search-algorithm links, and three primary references.",
-    "German, French, Hindi, Indonesian, Korean, Portuguese, Russian, Simplified Chinese, and Traditional Chinese remain pending against this source revision."
+    "English, Arabic, Spanish, German, and French editions were compared against the revised source. They preserve the legal-move/pass flowchart, the 10^58 game-tree estimate, two internal search-algorithms links, and three primary references.",
+    "Hindi, Indonesian, Korean, Portuguese, Russian, Simplified Chinese, and Traditional Chinese remain pending against this source revision."
   ],
   "reviews": {
     "post/ai-othello/index.en.md": {
@@ -85,38 +85,38 @@
     },
     "post/ai-othello/index.de.md": {
       "source": "post/ai-othello/index.md",
-      "sourceHash": "ad23807e8b043bcc81ffaa6b56520111e134aac2f07ecce569b3629d9d5d1769",
-      "translationHash": "323581bcad04b0954f5f0f59cd90c4c619894dfd0bed4191f3ebe7ea4b02ec96",
-      "reviewedAt": "2026-11-28",
+      "sourceHash": "22c19928392bf4c2b0987fac5c94be8f571e601def602da6e3759b186356fd35",
+      "translationHash": "0f9e8b8a72a2b449773674cbaa8f8f55bdb9d18e40db7c6432122dcc0ac32f4d",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "summary": "Compared the complete German edition with the Japanese source across all five sections, terminology, numerical estimates, Mermaid rules diagram, and internal links. Corrected unsupported strategic and computational details and restored source content and links. Duplicate publication-date metadata was removed in this reviewed revision; the article body is unchanged.",
+      "summary": "Compared the complete edition with the exact current Japanese source revision. Checked rules, strategic terminology, mathematical estimates, solution categories, the Mermaid diagram, internal links, and references; corrected unsupported claims. This record covers this language only.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared all sections to the Japanese source: Othello rules, complexity measures, AI history, strategic patterns, 2023 proof and applications; removed unsupported implementation claims and restored source scope. Removed the erroneous duplicate date added by the 2026-09-24 batch update; retained the prior, source-backed publication date. Article text was unchanged."
+          "note": "Compared the complete edition with the Japanese source across rules and passes, complexity estimates, AI history, strategy concepts, the 2023 weak solution, conclusion, and references. Removed unsupported claims and accurately distinguished weak from strong solution."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked Othello/Reversi, Minimax, Alpha-Beta-Pruning, Bewertungsfunktion, stabile Steine, Mobilität, X-/C-Felder, Parität, and solution classifications."
+          "note": "Checked Othello/Reversi, legal moves, pass, minimax, alpha-beta pruning, evaluation function, stable discs, mobility, X/C-squares, parity, and ultra-weak/weak/strong solution terminology."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked estimates 10^28 and 10^58, chess/go comparisons 10^123 and 10^360, and the 32:32 draw under optimal play."
+          "note": "Checked Othello complexity estimates 10^28 and 10^58 and the weak-solution result (draw from the initial position) against Allis (1994) and Takizawa (2023). Removed the unsupported exact 32–32 final count."
         },
         "code": {
           "status": "checked",
-          "note": "Compared the Mermaid flowchart node and pass/no-move branches with the source. No executable code samples occur."
+          "note": "Compared the single Mermaid rules flowchart with the source, including Black turn, move, flip, legal-move check, pass, and turn transition. No executable code samples occur."
         },
         "links": {
           "status": "checked",
-          "note": "Restored and checked both internal links to the search-algorithms article."
+          "note": "Checked both internal links to the search-algorithms page and the three references to Takizawa (2023), Allis (1994), and Buro (1997)."
         }
       },
       "limitations": [
-        "Review performed by Codex (AI); no human editor or native German-language reviewer has confirmed idiom or Othello terminology.",
-        "This record covers only the German edition and the exact source and translation hashes listed; nine other available translations remain unreviewed against this source revision.",
-        "Claims in the Japanese source were checked for translation fidelity, not independently fact-checked against the 2023 research paper or tournament records."
+        "Review performed by Codex (AI); no human editor or native-language reviewer has confirmed idiom or specialist Othello terminology.",
+        "This record applies only to this edition and the exact source and translation hashes listed; seven other editions remain pending against this source revision.",
+        "The 2023 solution and 1997 match claims were checked against the cited primary research; strategy explanations were checked for translation fidelity, not as a complete Othello strategy manual."
       ]
     },
     "post/ai-othello/index.es.md": {
@@ -157,38 +157,38 @@
     },
     "post/ai-othello/index.fr.md": {
       "source": "post/ai-othello/index.md",
-      "sourceHash": "ad23807e8b043bcc81ffaa6b56520111e134aac2f07ecce569b3629d9d5d1769",
-      "translationHash": "7f4c82e5799f54fd3b5168cdbb001c5a1bb782541795a0caf578742cacf4b0ca",
-      "reviewedAt": "2026-11-28",
+      "sourceHash": "22c19928392bf4c2b0987fac5c94be8f571e601def602da6e3759b186356fd35",
+      "translationHash": "05276dcf098d1fd9fe4ae9f0b4284c8f91aded61d9f9688f046af7450174f805",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "summary": "Compared the complete French edition with the Japanese source across all five sections, terminology, numerical estimates, Mermaid rules diagram, and internal links. Removed unsupported strategic and computational details and restored the source content and links. Duplicate publication-date metadata was removed in this reviewed revision; the article body is unchanged.",
+      "summary": "Compared the complete edition with the exact current Japanese source revision. Checked rules, strategic terminology, mathematical estimates, solution categories, the Mermaid diagram, internal links, and references; corrected unsupported claims. This record covers this language only.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the full French text to the Japanese source, including rules, complexity measures, AI history, four strategy patterns, the 2023 proof, and applications; removed unsupported specifics and restored the source scope. Removed the erroneous duplicate date added by the 2026-09-24 batch update; retained the prior, source-backed publication date. Article text was unchanged."
+          "note": "Compared the complete edition with the Japanese source across rules and passes, complexity estimates, AI history, strategy concepts, the 2023 weak solution, conclusion, and references. Removed unsupported claims and accurately distinguished weak from strong solution."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked Othello/Reversi, Minimax, élagage alpha-bêta, fonction d’évaluation, pions stables, mobilité, cases X/C, parité, and solution classifications."
+          "note": "Checked Othello/Reversi, legal moves, pass, minimax, alpha-beta pruning, evaluation function, stable discs, mobility, X/C-squares, parity, and ultra-weak/weak/strong solution terminology."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked complexity estimates 10^28 and 10^58, chess/go comparisons 10^123 and 10^360, and the 32–32 draw with optimal play."
+          "note": "Checked Othello complexity estimates 10^28 and 10^58 and the weak-solution result (draw from the initial position) against Allis (1994) and Takizawa (2023). Removed the unsupported exact 32–32 final count."
         },
         "code": {
           "status": "checked",
-          "note": "Compared the one Mermaid rules diagram and its move/pass branches to the source. No executable code samples occur."
+          "note": "Compared the single Mermaid rules flowchart with the source, including Black turn, move, flip, legal-move check, pass, and turn transition. No executable code samples occur."
         },
         "links": {
           "status": "checked",
-          "note": "Added and checked both internal links to the search-algorithms article."
+          "note": "Checked both internal links to the search-algorithms page and the three references to Takizawa (2023), Allis (1994), and Buro (1997)."
         }
       },
       "limitations": [
-        "Review performed by Codex (AI); no human editor or native French-language reviewer has confirmed idiom or Othello terminology.",
-        "This record covers only the French edition and the exact source and translation hashes listed; seven other available translations remain unreviewed against this source revision.",
-        "Claims in the Japanese source were checked for translation fidelity, not independently fact-checked against the 2023 research paper or tournament sources."
+        "Review performed by Codex (AI); no human editor or native-language reviewer has confirmed idiom or specialist Othello terminology.",
+        "This record applies only to this edition and the exact source and translation hashes listed; seven other editions remain pending against this source revision.",
+        "The 2023 solution and 1997 match claims were checked against the cited primary research; strategy explanations were checked for translation fidelity, not as a complete Othello strategy manual."
       ]
     },
     "post/ai-othello/index.hi.md": {

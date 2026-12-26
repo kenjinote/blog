@@ -1,101 +1,106 @@
 ---
-title: "Jeux de plateau et IA : Règles d'Othello, modèles stratégiques et la voie vers la résolution complète"
+title: "Jeux de plateau et IA : Othello, ses règles et la solution faible de 2023"
+description: "Présentation des règles et des stratégies d’Othello, ainsi que de la preuve de 2023 selon laquelle le jeu parfait depuis la position initiale aboutit à une nulle."
+slug: "ai-othello"
 date: "2026-09-24T19:44:38+09:00"
 image: "eyecatch.jpg"
 categories: ["ai", "gaming"]
 tags: ["Othello", "Reversi", "Artificial Intelligence"]
-slug: "ai-othello"
 ---
 
-# Jeux de plateau et IA : Règles d'Othello, modèles stratégiques et la voie vers la résolution complète
+# Jeux de plateau et IA : Othello, ses règles et la solution faible de 2023
 
-« Une minute pour l'apprendre, une vie pour le maîtriser (A minute to learn, a lifetime to master) » — ce célèbre slogan résume la nature fascinante d'**Othello** (ou Reversi), l'un des jeux de réflexion pure les plus populaires au monde. Disputé sur une grille de 8x8 cases avec 64 pions bicolores (noirs et blancs), son principe semble élémentaire, mais la variété vertigineuse de ses configurations a stimulé l'intellect humain depuis plus d'un siècle.
+Othello, également appelé Reversi, est un jeu de plateau pour deux joueurs qui utilisent des pions noirs et blancs sur un plateau de 8 × 8 cases. Lorsqu’un coup encadre des pions adverses, ceux-ci sont retournés. Les règles sont simples, mais le choix des coups légaux et le calcul de la finale demandent une réflexion stratégique.
 
-Avec l'essor fulgurant de l'intelligence artificielle (IA), Othello s'est imposé, au même titre que les échecs, le shogi et le go, comme une référence majeure pour évaluer les algorithmes d'exploration combinatoire. Cet article analyse la complexité intrinsèque d'Othello, les concepts stratégiques majeurs développés par les champions et les machines, ainsi que la portée historique de l'événement de 2023 : la résolution mathématique complète du jeu.
+Cet article présente les règles, des estimations de la taille du jeu, l’IA d’Othello fondée sur la recherche et quelques notions stratégiques. Il se termine par la solution faible publiée dans un article de 2023 par Hiroki Takizawa : depuis la position initiale, la valeur théorique du jeu avec un jeu parfait des deux côtés est la nulle.
 
-## 1. Règles d'Othello et complexité de l'arbre de jeu
+## 1. Règles d’Othello et complexité de l’arbre de jeu
 
-Les règles d'Othello sont remarquablement concises. Deux joueurs, les Noirs et les Blancs, posent tour à tour un pion sur le plateau. Pour être valide, le coup doit encadrer une ou plusieurs lignes de pions adverses (verticales, horizontales ou diagonales) entre le pion joué et un autre pion de sa couleur. Les pions encadrés sont alors retournés. Lorsque le plateau est saturé ou qu'aucun coup légal n'est possible, le camp possédant la majorité des pions remporte la partie.
+Les Noirs commencent, puis les Blancs jouent à tour de rôle. Un coup doit poser un pion de manière à placer un ou plusieurs pions adverses sur une ligne droite entre le nouveau pion et un autre pion de sa couleur, sans case vide entre eux. Les pions adverses ainsi encadrés sont retournés. Un coup qui ne retourne aucun pion est illégal. Si un joueur n’a aucun coup légal, il passe son tour. La partie se termine lorsque le plateau est plein ou lorsqu’aucun des deux joueurs n’a de coup légal. Le joueur qui possède le plus de pions à la fin gagne.
 
 ```mermaid
 flowchart LR
     Start["Tour des Noirs"] --> Move["Poser un pion"]
-    Move --> Flip["Retourner les pions"]
-    Flip --> Check{Coup légal disponible?}
-    Check -- "Oui" --> Next["Tour des Blancs"]
-    Check -- "Non" --> Pass["Passer son tour"]
+    Move --> Flip["Retourner les pions encadrés"]
+    Flip --> Check{Coup légal disponible ?}
+    Check -- Oui --> Next["Tour de l’adversaire"]
+    Check -- Non --> Pass["Passer"]
     Pass --> Next
 ```
 
-Derrière cette apparente simplicité réside une complexité combinatoire colossale. En théorie des jeux, on quantifie la dimension d'un jeu à travers deux notions clés : la **complexité de l'espace d'états** (State-space complexity) et la **complexité de l'arbre de jeu** (Game-tree complexity).
+Les estimations du nombre de configurations du plateau et de déroulements possibles décrivent l’ordre de grandeur d’un jeu. Elles ne constituent pas nécessairement un décompte exact des positions accessibles ou des parties réellement jouées.
 
-Pour Othello, le nombre de positions légales atteignables (complexité de l'espace d'états) est estimé à environ $10^{28}$. Quant au nombre total de parties possibles depuis la configuration initiale jusqu'aux états terminaux (complexité de l'arbre de jeu), il avoisine $10^{58}$.
+Dans sa thèse de doctorat de 1994, L. V. Allis estimait la complexité de l’espace d’états d’Othello à environ $10^{28}$ et celle de l’arbre de jeu à environ $10^{58}$.
 
 $$
-\text{Complexité de l'arbre de jeu} \approx 10^{58}
+\text{Complexité de l’arbre de jeu} \approx 10^{58}
 $$
 
-Bien que ce chiffre soit modeste comparé aux échecs (environ $10^{123}$) ou au go (environ $10^{360}$), il demeure astronomique. Un calcul exhaustif par force brute de $10^{58}$ branches est rigoureusement inaccessible aux supercalculateurs contemporains. Dès lors, le développement des moteurs d'Othello s'est focalisé sur la réduction sélective de l'espace de recherche et le raffinement des fonctions d'évaluation heuristique.
+Énumérer toutes les branches possibles à cette échelle n’est pas praticable. Les programmes réels utilisent l’élagage de la recherche et l’évaluation des positions. Ces estimations de complexité ne mesurent pas à elles seules les performances d’une méthode de recherche particulière.
 
-## 2. Histoire et évolution de l'IA appliquée à Othello
+## 2. L’IA d’Othello et son évolution technique
 
-Les recherches informatiques sur Othello ont débuté dès la fin des années 1970. Les premiers logiciels reposaient sur les principes fondamentaux de la recherche antagoniste : l'**algorithme Minimax** associé à l'**élagage Alpha-Bêta** (Alpha-beta pruning).
+Les recherches sur les programmes d’Othello remontent aux années 1970. Les premiers programmes reposaient principalement sur l’**algorithme minimax** et l’**élagage alpha-bêta**, qui appartiennent à la famille des [algorithmes de recherche](/p/search-algorithms-linear-binary-hash-table-principles/).
 
-### L'algorithme Minimax et l'élagage Alpha-Bêta
-Le principe Minimax détermine le coup optimal en postulant que l'adversaire effectuera systématiquement le choix minimisant le gain du joueur actif. Face à l'explosion exponentielle des branches lors des projections en profondeur, l'élagage Alpha-Bêta permet d'interrompre l'exploration de sous-arbres qui n'ont aucune chance d'influencer la décision finale, démultipliant ainsi la profondeur de calcul utile.
+### Minimax et élagage alpha-bêta
 
-### L'évolution des fonctions d'évaluation
-Parallèlement à la vitesse de recherche, la conception de la fonction d'évaluation heuristique s'est avérée déterminante. Les premiers programmes utilisaient des règles manuelles simplistes, telles que le décompte brut des pions ou l'attribution de valeurs fixes à certaines cases stratégiques (comme les coins).
+Minimax explore plusieurs coups à l’avance en supposant que chaque joueur choisit ce qui maximise son propre résultat. L’élagage alpha-bêta ignore les branches qui ne peuvent pas modifier la décision finale et réduit ainsi la quantité de recherche nécessaire.
 
-Dans les années 1990, l'avènement de l'apprentissage automatique a permis d'optimiser automatiquement les pondérations via des tables de motifs (Pattern tables). En évaluant statistiquement l'impact des configurations locales (bords, diagonales) à partir de millions de parties jouées par des maîtres ou en auto-apprentissage, les machines ont franchi un palier décisif. En 1997, le programme **Logistello**, développé par Michael Buro, a surclassé le champion du monde humain Takeshi Murakami par un score écrasant de 6 à 0, consacrant la supériorité des algorithmes sur l'expertise humaine.
+### Évolution des fonctions d’évaluation
 
-## 3. Modèles stratégiques fondamentaux d'Othello
+Une **fonction d’évaluation** attribue une valeur numérique à une position afin d’estimer quel camp est avantagé. Les premiers programmes s’appuyaient sur des heuristiques telles que le nombre de pions et la valeur de certaines cases, notamment les coins.
 
-L'analyse conjointe des grands maîtres et des moteurs d'IA a dégagé plusieurs préceptes cardinaux. La stratégie moderne ne consiste pas à maximiser le nombre de pions retournés en début de partie, mais à contrôler l'espace et le rythme :
+Dans les années 1990, des méthodes d’apprentissage automatique ont servi à ajuster automatiquement les paramètres d’évaluation. En 1997, Logistello, un programme développé par Michael Buro, a battu le champion du monde en titre Takeshi Murakami par 6 à 0 lors d’un match en six parties. Ce résultat a montré que les meilleurs programmes d’Othello avaient dépassé les joueurs humains en match.
 
-### 1. Contrôle des coins et « pions stables »
-La règle d'or d'Othello est la prise des quatre coins du plateau. Un pion placé dans un coin ne peut plus jamais être retourné d'ici la fin de la partie. On qualifie ces pièces de **pions stables** (Stable discs). Le contrôle d'un coin offre un ancrage solide pour sécuriser progressivement toute une bordure sans risque de réversion.
+## 3. Motifs stratégiques à Othello
 
-### 2. Gestion de la mobilité
-En milieu de partie, la **mobilité** (le nombre de coups légaux accessibles à un joueur) devient le critère prépondérant. L'objectif stratégique suprême consiste à préserver ses propres options tout en étouffant celles de l'adversaire. Lorsque ce dernier est privé de bons coups, il est acculé à une situation de « zugzwang », contraint de jouer des coups désastreux qui cèdent les coins et les bords.
+La stratégie d’Othello ne se réduit pas au nombre de pions. La valeur des coins, les possibilités de coups légaux et la disposition des cases vides varient selon la position et le stade de la partie.
 
-### 3. Les cases critiques : Cases X et cases C
-Les cases situées en diagonale immédiate d'un coin sont appelées **cases X**, tandis que celles bordant directement un coin sur le périmètre sont désignées comme **cases C**. Y placer un pion prématurément permet généralement à l'adversaire de s'emparer sans effort du coin adjacent. Si les débutants doivent impérativement les proscrire, les maîtres et les IA effectuent parfois des sacrifices calculés sur les cases C pour verrouiller la mobilité globale adverse.
+### 1. Coins et pions stables
 
-### 4. La parité (Théorie des espaces pairs)
-Dans la phase finale, la **parité** constitue le facteur décisif. Les cases vides résiduelles forment des zones indépendantes. Si un joueur s'assure qu'une zone comporte un nombre pair de cases libres et réplique à chaque incursion adverse dans cette zone, il est certain d'y jouer le dernier coup. Ce dernier coup d'une région entraîne généralement des retournements massifs et irréversibles.
+Un pion placé dans un coin ne peut plus être retourné. On l’appelle un **pion stable**. Prendre un coin est souvent avantageux, mais il faut également évaluer la séquence nécessaire pour l’obtenir et le reste de la position.
 
-## 4. La percée de 2023 : La résolution mathématique complète
+### 2. Mobilité
 
-Durant des décennies, la théorie des jeux est restée confrontée à cette interrogation fondamentale : en supposant que les deux joueurs jouent de manière absolument parfaite, quelle est l'issue inéluctable d'une partie d'Othello ? Est-ce une victoire des Noirs, une victoire des Blancs ou une partie nulle ?
+La **mobilité** désigne le nombre de coups légaux disponibles dans une position. Au milieu de partie, il est souvent utile de préserver ses propres options et de réduire celles de l’adversaire. Le nombre de coups ne détermine toutefois pas à lui seul quel camp est mieux placé ; le calcul de la finale et la stabilité des pions comptent aussi.
 
-En 2023, le chercheur japonais **Hiroki Takizawa** a publié une démonstration mathématique retentissante : **Othello est désormais faiblement résolu ; lorsque les deux camps adoptent le jeu parfait, l'issue théorique est inévitablement une partie nulle (32 contre 32)**.
+### 3. Cases dangereuses : cases X et C
 
-### Méthodologie et prouesse algorithmique
-Cette résolution d'un arbre de $10^{58}$ nœuds n'a pas été obtenue par une force brute aveugle. En s'appuyant sur une version remaniée du moteur libre de référence **Edax**, la recherche a combiné :
-1. **Un élagage Alpha-Bêta optimisé par tables de motifs** : Un tri prédictif précis des coups a permis d'éliminer la quasi-totalité des branches sous-optimales dès la racine.
-2. **Des résolveurs ultra-rapides de fin de partie** : Grâce à l'algèbre des tables de bits (Bitboard), les calculs exhaustifs ont pu être exécutés en un temps record dès lors qu'il restait moins de 30 cases libres.
-3. **Une infrastructure informatique massivement distribuée** : Des grappes de calcul en nuage ont fonctionné en continu pendant des mois afin de résoudre méthodiquement toutes les transpositions d'ouverture.
+La case en diagonale immédiate d’un coin est une **case X** ; une case adjacente au coin sur le bord est une **case C**. Jouer sur ces cases peut permettre à l’adversaire de prendre le coin ; il faut donc évaluer soigneusement le coup. Le risque dépend de la position environnante : ces coups ne sont pas toujours interdits.
 
-### Les paliers de résolution en théorie des jeux
-On distingue trois degrés de résolution d'un jeu combinatoire :
-- **Ultra-faiblement résolu (Ultra-weakly solved)** : L'issue finale (gain, perte ou nul) depuis l'état initial est établie mathématiquement, sans que la séquence exacte ne soit fournie.
-- **Faiblement résolu (Weakly solved)** : Un algorithme ou un arbre complet de coups optimaux garantissant le résultat théorique depuis le premier coup est entièrement explicité.
-- **Fortement résolu (Strongly solved)** : Le meilleur coup et l'issue finale peuvent être calculés pour n'importe quelle configuration légale du plateau.
+### 4. Parité
 
-La découverte de Takizawa correspond à une **résolution faible**. C'est le résultat le plus marquant obtenu sur un jeu de réflexion mondial depuis la résolution des dames anglaises (Checkers) par l'équipe de Jonathan Schaeffer en 2007.
+En finale, la **parité** consiste à prendre en compte le nombre pair ou impair de cases vides dans des régions distinctes, ainsi que l’ordre des coups. Jouer le dernier coup d’une région peut être utile, mais la parité seule ne garantit ni le dernier coup ni la victoire. Il faut aussi calculer les coups légaux, les liens entre les régions et les retournements de pions.
 
-## 5. L'avenir de l'IA et des jeux combinatoires
+## 4. Le résultat de 2023 : une solution faible d’Othello
 
-Savoir qu'une partie parfaite se solde par un match nul n'altère en rien l'intérêt d'Othello. Pour l'esprit humain, l'immensité combinatoire demeure indomptable, et la richesse tactique du jeu continue d'animer les tournois compétitifs à travers le monde.
+Pendant des années, les chercheurs se sont demandé si un jeu parfait depuis la position initiale donnerait la victoire aux Noirs, aux Blancs ou aboutirait à une partie nulle.
 
-Sur le plan scientifique, les innovations déployées pour résoudre Othello — réduction de l'arbre de recherche, calcul bit-à-bit optimisé et calcul distribué à grande échelle — constituent des briques technologiques précieuses pour l'optimisation industrielle, la recherche opérationnelle, la conception de molécules thérapeutiques et la vérification des systèmes quantiques.
+En 2023, l’article de Hiroki Takizawa a annoncé une **solution faible** d’Othello sur un plateau de 8 × 8. Il établit que la valeur théorique de la position initiale est la nulle avec un jeu parfait. L’article présente une partie optimale et une stratégie qui garantit au moins la nulle si l’adversaire s’en écarte. Il décrit le résultat comme une nulle ; il ne prétend pas que le décompte final soit précisément de 32 à 32.
 
-Le tablier bicolore d'Othello s'affirme comme un chef-d'œuvre où la rigueur algorithmique de l'intelligence artificielle et l'intuition créative de l'esprit humain s'enrichissent mutuellement.
+### Méthode de preuve informatique
 
----
+La preuve n’a pas consisté à énumérer les $10^{58}$ parties possibles. L’auteur a amélioré la configuration de la recherche alpha-bêta, utilisé le programme Edax pour résoudre des positions ayant 36 cases vides, puis combiné ces résultats pour prouver la valeur de la position initiale. Les calculs ont été exécutés sur un cluster informatique. Selon l’article, la configuration de recherche a permis de réduire le nombre de positions nécessaires par rapport aux estimations antérieures.
 
-*Références*
-- Takizawa, H. (2023). "Othello is Solved". Prépublication arXiv arXiv:2310.19387.
-- Buro, M. (1997). "The Othello Match of the Year: Takeshi Murakami vs. Logistello".
-- Rapports techniques et publications de la Fédération Mondiale d'Othello (WOF).
+### Catégories de jeux résolus
+
+La résolution des jeux est souvent décrite au moyen des catégories suivantes :
+- **Solution ultra-faible** : la valeur théorique de la position initiale est connue, mais aucune stratégie permettant de l’atteindre n’a été présentée.
+- **Solution faible** : des stratégies sont présentées pour que les deux joueurs atteignent la valeur théorique depuis la position initiale.
+- **Solution forte** : la valeur et les meilleurs coups sont connus pour toutes les positions accessibles.
+
+L’article rapporte une solution faible, et non une solution forte de toutes les positions accessibles. L’auteur ne prétend pas que le programme transforme toujours une erreur adverse en victoire. L’article situe ce résultat parmi les grands défis de résolution de jeux après la solution faible des dames en 2007.
+
+## 5. IA et avenir des jeux de plateau
+
+Savoir qu’un jeu parfait depuis la position initiale aboutit à la nulle ne retire pas son attrait à Othello. Les humains et les programmes continuent de commettre des erreurs ; les parties et les compétitions réelles gardent donc tout leur intérêt.
+
+Ce résultat montre comment combiner des algorithmes de recherche et des ressources de calcul pour prouver la valeur d’une position initiale et construire une stratégie. Les [algorithmes de recherche](/p/search-algorithms-linear-binary-hash-table-principles/) servent aussi en dehors des jeux, mais les méthodes de résolution d’Othello ne se transposent pas automatiquement à la découverte de médicaments, à la logistique ou à l’informatique quantique. Chaque problème exige son propre modèle et sa propre validation.
+
+La mobilité et la parité aident à raisonner sur les positions, mais elles n’expliquent pas à elles seules une ligne de jeu parfaite. La solution faible a nécessité une recherche et une preuve explicites.
+
+## 6. Références
+
+- [Hiroki Takizawa, “Othello is Solved” (2023)](https://arxiv.org/abs/2310.19387)
+- [L. V. Allis, “Searching for Solutions in Games and Artificial Intelligence” (1994)](https://doi.org/10.26481/dis.19940923la)
+- [Michael Buro, “The Othello Match of the Year: Takeshi Murakami vs. Logistello” (1997)](https://doi.org/10.3233/ICG-1997-20311)

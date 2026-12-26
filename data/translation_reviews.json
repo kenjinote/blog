@@ -24872,14 +24872,13 @@
     },
     "post/ai-othello/index.de.md": {
       "source": "post/ai-othello/index.md",
-      "reviewedAt": "2026-11-28",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
-      "sourceHash": "ad23807e8b043bcc81ffaa6b56520111e134aac2f07ecce569b3629d9d5d1769",
-      "translationHash": "323581bcad04b0954f5f0f59cd90c4c619894dfd0bed4191f3ebe7ea4b02ec96",
+      "sourceHash": "22c19928392bf4c2b0987fac5c94be8f571e601def602da6e3759b186356fd35",
+      "translationHash": "0f9e8b8a72a2b449773674cbaa8f8f55bdb9d18e40db7c6432122dcc0ac32f4d",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/ai-othello.json",
-      "evidenceHash": "6dd5bde1179b1e4245463aa74f3b143eaef83c487d59844922698fae0909f5f8",
-      "scopeIncomplete": true
+      "evidenceHash": "10bc69d637af2688d59e1e7ba4f5b6a2ce7bd257cedc0c956b0dbf2307f51813"
     },
     "post/ai-othello/index.es.md": {
       "source": "post/ai-othello/index.md",
@@ -24893,14 +24892,13 @@
     },
     "post/ai-othello/index.fr.md": {
       "source": "post/ai-othello/index.md",
-      "reviewedAt": "2026-11-28",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
-      "sourceHash": "ad23807e8b043bcc81ffaa6b56520111e134aac2f07ecce569b3629d9d5d1769",
-      "translationHash": "7f4c82e5799f54fd3b5168cdbb001c5a1bb782541795a0caf578742cacf4b0ca",
+      "sourceHash": "22c19928392bf4c2b0987fac5c94be8f571e601def602da6e3759b186356fd35",
+      "translationHash": "05276dcf098d1fd9fe4ae9f0b4284c8f91aded61d9f9688f046af7450174f805",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/ai-othello.json",
-      "evidenceHash": "fa104b2f653d544a246f04b894ef6168c4c63be1a7c1b9d67e9cc5f8a8a14adb",
-      "scopeIncomplete": true
+      "evidenceHash": "83fd3a7669c3b09aeca75b96649ce0a1fcee1413856429d2a9809d9466d34288"
     },
     "post/ai-othello/index.hi.md": {
       "source": "post/ai-othello/index.md",
