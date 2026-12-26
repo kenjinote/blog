@@ -3,434 +3,446 @@
   "reviews": {
     "post/トラックボールDeft Pro（M-DPT1MRBK）のすすめ/index.ar.md": {
       "source": "post/トラックボールDeft Pro（M-DPT1MRBK）のすすめ/index.md",
-      "sourceHash": "b04398e9990d29b6b940f15f934a4846c835782a66e600af229165e184229f24",
-      "translationHash": "9110fdcd7a77eb5f23bcae9c56a90fe8cf3bdda0cababc5829f0ee9e15bac5e0",
-      "reviewedAt": "2026-12-12",
+      "sourceHash": "ff434f3a099b93ac8071e955293320b963f69d4c63e51a22f8c1d8234d0d2109",
+      "translationHash": "4af301dcc8df34f7819c8a53eff37e61731c221d8dfe9a58832aa544b74c61ed",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "日本語原文と記事全体を照合。接続方式3種、有線/2.4GHzレシーバー/Bluetooth、44mmボール、8ボタン、利点・欠点、利用期間約1週間の個人レビューという意味が一致することを確認。"
+          "note": "Compared the full title, description, features, pros, cons and conclusion with the Japanese source. Checked the 8-button count, three connection modes, 44 mm ball, dated price, cleaning interval, finger/wheel operation and pixel-level limitation for translation fidelity. Clarified the 44 mm wording and corrected the sentence that had attributed precision to the ball rather than the large buttons."
         },
         "terminology": {
           "status": "checked",
-          "note": "モデル名M-DPT1MRBK、Deft Pro、トラックボール用語を確認。公式ELECOM製品仕様ではボタン数はホイールボタンを含む8個、ボール径約44mm、USB有線/2.4GHz無線/Bluetooth接続。全言語で「8ボタン」をホイールボタン込みと明確化。"
+          "note": "Checked the Deft Pro model identifier, trackball, wired connection, wireless receiver, Bluetooth, button assignments, cursor, wheel and precision wording against the source."
         },
         "mathematics": {
-          "status": "not_applicable",
-          "note": "数式・数学的主張なし。製品寸法・数値仕様は全版を原文と照合し、メーカー仕様と確認。"
+          "status": "checked",
+          "note": "Compared the numeric values (8 buttons, 3 connection types, 44 mm, price ￥7,012, date and cleaning interval) with the source; no independent product specification or price verification was performed."
         },
         "code": {
           "status": "not_applicable",
-          "note": "コード例なし。ボタン割当図は本文画像として確認し、コードとしては扱わない。"
+          "note": "No code or configuration appears; the only embedded asset is the shared button-assignment image."
         },
         "links": {
           "status": "checked",
-          "note": "英語等7版にあったPaint記事への内部リンクを日本語・アラビア語・ヒンディー語・韓国語・簡体字・繁体字版にも追加し、13ページそれぞれの対応言語URLが生成されることを記事単体ビルドで確認。外部製品ページは記事内リンクではなく照合資料として参照。"
+          "note": "No web links occur in the Japanese source. Removed the unrelated browser-rendering article link from Paint in the affected translations. Confirmed every edition uses the same relative img_1.webp asset and that the file exists in the article bundle."
         }
       },
-      "summary": "Deft Proの使用レビューを原文と照合。ボタン数がホイールボタン込みであることを全言語に明記し、2021年の価格を現行価格でないと注記。Paint記事への翻訳間で欠けていたリンクも全言語に整えた。",
+      "summary": "日本語原文と全段落・数値を照合し、ボタンとボールの取り違え、44 mmの曖昧な表現、ペイント例の誤リンクを修正しました。",
       "limitations": [
-        "校閲者はCodex (AI)。ネイティブ話者による独立校閲は未実施。",
-        "本文の日付は2023年、価格欄が原文で示す日付は2021年で一致しないため、日付を推測で変更せず、記載値を歴史的価格として明記した。現行価格は調査していない。",
-        "本記事と現在利用可能な12翻訳版のみを対象とする。Thai翻訳、公開・公開後確認は未完了。"
+        "Reviewer was Codex (AI); no native-speaker signoff is claimed.",
+        "This record applies only to the exact source and translation hashes above.",
+        "Product specifications, current availability and the dated Amazon price were compared with the author’s source text but not independently verified.",
+        "The shared image was checked for file presence but not visually inspected; no browser accessibility, deployment or post-publication review is claimed."
       ]
     },
     "post/トラックボールDeft Pro（M-DPT1MRBK）のすすめ/index.de.md": {
       "source": "post/トラックボールDeft Pro（M-DPT1MRBK）のすすめ/index.md",
-      "sourceHash": "b04398e9990d29b6b940f15f934a4846c835782a66e600af229165e184229f24",
-      "translationHash": "1dc2aeeebdb3787c10c564f07403358ac9a9df4f2bb3a7128aedbe585ab5c4f7",
-      "reviewedAt": "2026-12-12",
+      "sourceHash": "ff434f3a099b93ac8071e955293320b963f69d4c63e51a22f8c1d8234d0d2109",
+      "translationHash": "13ea70911e0e723973371ccd42e41f5fc4d6747f4be6674537fe0c4385aa5134",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "日本語原文と記事全体を照合。接続方式3種、有線/2.4GHzレシーバー/Bluetooth、44mmボール、8ボタン、利点・欠点、利用期間約1週間の個人レビューという意味が一致することを確認。"
+          "note": "Compared the full title, description, features, pros, cons and conclusion with the Japanese source. Checked the 8-button count, three connection modes, 44 mm ball, dated price, cleaning interval, finger/wheel operation and pixel-level limitation for translation fidelity. Corrected the 44 mm size wording and the mistaken “large ball” translation of the source’s “large buttons”; removed the unrelated Paint link."
         },
         "terminology": {
           "status": "checked",
-          "note": "モデル名M-DPT1MRBK、Deft Pro、トラックボール用語を確認。公式ELECOM製品仕様ではボタン数はホイールボタンを含む8個、ボール径約44mm、USB有線/2.4GHz無線/Bluetooth接続。全言語で「8ボタン」をホイールボタン込みと明確化。"
+          "note": "Checked the Deft Pro model identifier, trackball, wired connection, wireless receiver, Bluetooth, button assignments, cursor, wheel and precision wording against the source."
         },
         "mathematics": {
-          "status": "not_applicable",
-          "note": "数式・数学的主張なし。製品寸法・数値仕様は全版を原文と照合し、メーカー仕様と確認。"
+          "status": "checked",
+          "note": "Compared the numeric values (8 buttons, 3 connection types, 44 mm, price ￥7,012, date and cleaning interval) with the source; no independent product specification or price verification was performed."
         },
         "code": {
           "status": "not_applicable",
-          "note": "コード例なし。ボタン割当図は本文画像として確認し、コードとしては扱わない。"
+          "note": "No code or configuration appears; the only embedded asset is the shared button-assignment image."
         },
         "links": {
           "status": "checked",
-          "note": "英語等7版にあったPaint記事への内部リンクを日本語・アラビア語・ヒンディー語・韓国語・簡体字・繁体字版にも追加し、13ページそれぞれの対応言語URLが生成されることを記事単体ビルドで確認。外部製品ページは記事内リンクではなく照合資料として参照。"
+          "note": "No web links occur in the Japanese source. Removed the unrelated browser-rendering article link from Paint in the affected translations. Confirmed every edition uses the same relative img_1.webp asset and that the file exists in the article bundle."
         }
       },
-      "summary": "Deft Proの使用レビューを原文と照合。ボタン数がホイールボタン込みであることを全言語に明記し、2021年の価格を現行価格でないと注記。Paint記事への翻訳間で欠けていたリンクも全言語に整えた。",
+      "summary": "日本語原文と全段落・数値を照合し、ボタンとボールの取り違え、44 mmの曖昧な表現、ペイント例の誤リンクを修正しました。",
       "limitations": [
-        "校閲者はCodex (AI)。ネイティブ話者による独立校閲は未実施。",
-        "本文の日付は2023年、価格欄が原文で示す日付は2021年で一致しないため、日付を推測で変更せず、記載値を歴史的価格として明記した。現行価格は調査していない。",
-        "本記事と現在利用可能な12翻訳版のみを対象とする。Thai翻訳、公開・公開後確認は未完了。"
+        "Reviewer was Codex (AI); no native-speaker signoff is claimed.",
+        "This record applies only to the exact source and translation hashes above.",
+        "Product specifications, current availability and the dated Amazon price were compared with the author’s source text but not independently verified.",
+        "The shared image was checked for file presence but not visually inspected; no browser accessibility, deployment or post-publication review is claimed."
       ]
     },
     "post/トラックボールDeft Pro（M-DPT1MRBK）のすすめ/index.en.md": {
       "source": "post/トラックボールDeft Pro（M-DPT1MRBK）のすすめ/index.md",
-      "sourceHash": "b04398e9990d29b6b940f15f934a4846c835782a66e600af229165e184229f24",
-      "translationHash": "2857365edfae1561e413bffc8ba55429b730efd440e339e214b40e5fd33ef555",
-      "reviewedAt": "2026-12-12",
+      "sourceHash": "ff434f3a099b93ac8071e955293320b963f69d4c63e51a22f8c1d8234d0d2109",
+      "translationHash": "4dd3dc34f4b653af79507afe654f85e8543820b5f33c39b9915f17c9ec8685b2",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "日本語原文と記事全体を照合。接続方式3種、有線/2.4GHzレシーバー/Bluetooth、44mmボール、8ボタン、利点・欠点、利用期間約1週間の個人レビューという意味が一致することを確認。"
+          "note": "Compared the full title, description, features, pros, cons and conclusion with the Japanese source. Checked the 8-button count, three connection modes, 44 mm ball, dated price, cleaning interval, finger/wheel operation and pixel-level limitation for translation fidelity. Corrected the 44 mm size wording, matched the sentence to the source’s large-button claim, and removed the unrelated browser-rendering link from the Paint example."
         },
         "terminology": {
           "status": "checked",
-          "note": "モデル名M-DPT1MRBK、Deft Pro、トラックボール用語を確認。公式ELECOM製品仕様ではボタン数はホイールボタンを含む8個、ボール径約44mm、USB有線/2.4GHz無線/Bluetooth接続。全言語で「8ボタン」をホイールボタン込みと明確化。"
+          "note": "Checked the Deft Pro model identifier, trackball, wired connection, wireless receiver, Bluetooth, button assignments, cursor, wheel and precision wording against the source."
         },
         "mathematics": {
-          "status": "not_applicable",
-          "note": "数式・数学的主張なし。製品寸法・数値仕様は全版を原文と照合し、メーカー仕様と確認。"
+          "status": "checked",
+          "note": "Compared the numeric values (8 buttons, 3 connection types, 44 mm, price ￥7,012, date and cleaning interval) with the source; no independent product specification or price verification was performed."
         },
         "code": {
           "status": "not_applicable",
-          "note": "コード例なし。ボタン割当図は本文画像として確認し、コードとしては扱わない。"
+          "note": "No code or configuration appears; the only embedded asset is the shared button-assignment image."
         },
         "links": {
           "status": "checked",
-          "note": "英語等7版にあったPaint記事への内部リンクを日本語・アラビア語・ヒンディー語・韓国語・簡体字・繁体字版にも追加し、13ページそれぞれの対応言語URLが生成されることを記事単体ビルドで確認。外部製品ページは記事内リンクではなく照合資料として参照。"
+          "note": "No web links occur in the Japanese source. Removed the unrelated browser-rendering article link from Paint in the affected translations. Confirmed every edition uses the same relative img_1.webp asset and that the file exists in the article bundle."
         }
       },
-      "summary": "Deft Proの使用レビューを原文と照合。ボタン数がホイールボタン込みであることを全言語に明記し、2021年の価格を現行価格でないと注記。Paint記事への翻訳間で欠けていたリンクも全言語に整えた。",
+      "summary": "日本語原文と全段落・数値を照合し、ボタンとボールの取り違え、44 mmの曖昧な表現、ペイント例の誤リンクを修正しました。",
       "limitations": [
-        "校閲者はCodex (AI)。ネイティブ話者による独立校閲は未実施。",
-        "本文の日付は2023年、価格欄が原文で示す日付は2021年で一致しないため、日付を推測で変更せず、記載値を歴史的価格として明記した。現行価格は調査していない。",
-        "本記事と現在利用可能な12翻訳版のみを対象とする。Thai翻訳、公開・公開後確認は未完了。"
+        "Reviewer was Codex (AI); no native-speaker signoff is claimed.",
+        "This record applies only to the exact source and translation hashes above.",
+        "Product specifications, current availability and the dated Amazon price were compared with the author’s source text but not independently verified.",
+        "The shared image was checked for file presence but not visually inspected; no browser accessibility, deployment or post-publication review is claimed."
       ]
     },
     "post/トラックボールDeft Pro（M-DPT1MRBK）のすすめ/index.es.md": {
       "source": "post/トラックボールDeft Pro（M-DPT1MRBK）のすすめ/index.md",
-      "sourceHash": "b04398e9990d29b6b940f15f934a4846c835782a66e600af229165e184229f24",
-      "translationHash": "2967c990a6d72332ea0f187a74a7913296998cf6210e7ccb61abda1a1fa04d5e",
-      "reviewedAt": "2026-12-12",
+      "sourceHash": "ff434f3a099b93ac8071e955293320b963f69d4c63e51a22f8c1d8234d0d2109",
+      "translationHash": "bbe12426e027f23cbadb5adb19bb6e60363cd7a87b5e454adf4bc78d1fc3e4d1",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "日本語原文と記事全体を照合。接続方式3種、有線/2.4GHzレシーバー/Bluetooth、44mmボール、8ボタン、利点・欠点、利用期間約1週間の個人レビューという意味が一致することを確認。"
+          "note": "Compared the full title, description, features, pros, cons and conclusion with the Japanese source. Checked the 8-button count, three connection modes, 44 mm ball, dated price, cleaning interval, finger/wheel operation and pixel-level limitation for translation fidelity. Corrected the 44 mm size wording and the mistaken “large ball” translation of the source’s “large buttons”; removed the unrelated Paint link."
         },
         "terminology": {
           "status": "checked",
-          "note": "モデル名M-DPT1MRBK、Deft Pro、トラックボール用語を確認。公式ELECOM製品仕様ではボタン数はホイールボタンを含む8個、ボール径約44mm、USB有線/2.4GHz無線/Bluetooth接続。全言語で「8ボタン」をホイールボタン込みと明確化。"
+          "note": "Checked the Deft Pro model identifier, trackball, wired connection, wireless receiver, Bluetooth, button assignments, cursor, wheel and precision wording against the source."
         },
         "mathematics": {
-          "status": "not_applicable",
-          "note": "数式・数学的主張なし。製品寸法・数値仕様は全版を原文と照合し、メーカー仕様と確認。"
+          "status": "checked",
+          "note": "Compared the numeric values (8 buttons, 3 connection types, 44 mm, price ￥7,012, date and cleaning interval) with the source; no independent product specification or price verification was performed."
         },
         "code": {
           "status": "not_applicable",
-          "note": "コード例なし。ボタン割当図は本文画像として確認し、コードとしては扱わない。"
+          "note": "No code or configuration appears; the only embedded asset is the shared button-assignment image."
         },
         "links": {
           "status": "checked",
-          "note": "英語等7版にあったPaint記事への内部リンクを日本語・アラビア語・ヒンディー語・韓国語・簡体字・繁体字版にも追加し、13ページそれぞれの対応言語URLが生成されることを記事単体ビルドで確認。外部製品ページは記事内リンクではなく照合資料として参照。"
+          "note": "No web links occur in the Japanese source. Removed the unrelated browser-rendering article link from Paint in the affected translations. Confirmed every edition uses the same relative img_1.webp asset and that the file exists in the article bundle."
         }
       },
-      "summary": "Deft Proの使用レビューを原文と照合。ボタン数がホイールボタン込みであることを全言語に明記し、2021年の価格を現行価格でないと注記。Paint記事への翻訳間で欠けていたリンクも全言語に整えた。",
+      "summary": "日本語原文と全段落・数値を照合し、ボタンとボールの取り違え、44 mmの曖昧な表現、ペイント例の誤リンクを修正しました。",
       "limitations": [
-        "校閲者はCodex (AI)。ネイティブ話者による独立校閲は未実施。",
-        "本文の日付は2023年、価格欄が原文で示す日付は2021年で一致しないため、日付を推測で変更せず、記載値を歴史的価格として明記した。現行価格は調査していない。",
-        "本記事と現在利用可能な12翻訳版のみを対象とする。Thai翻訳、公開・公開後確認は未完了。"
+        "Reviewer was Codex (AI); no native-speaker signoff is claimed.",
+        "This record applies only to the exact source and translation hashes above.",
+        "Product specifications, current availability and the dated Amazon price were compared with the author’s source text but not independently verified.",
+        "The shared image was checked for file presence but not visually inspected; no browser accessibility, deployment or post-publication review is claimed."
       ]
     },
     "post/トラックボールDeft Pro（M-DPT1MRBK）のすすめ/index.fr.md": {
       "source": "post/トラックボールDeft Pro（M-DPT1MRBK）のすすめ/index.md",
-      "sourceHash": "b04398e9990d29b6b940f15f934a4846c835782a66e600af229165e184229f24",
-      "translationHash": "7ddb5302e45f00d38a4552b09b2c2237385bcca2bbf0b1c5a37499c34f044f4b",
-      "reviewedAt": "2026-12-12",
+      "sourceHash": "ff434f3a099b93ac8071e955293320b963f69d4c63e51a22f8c1d8234d0d2109",
+      "translationHash": "79a174ac6fd4e0d355df17bdd2b8576e1134c3baa0471ee665f733ca27aaac49",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "日本語原文と記事全体を照合。接続方式3種、有線/2.4GHzレシーバー/Bluetooth、44mmボール、8ボタン、利点・欠点、利用期間約1週間の個人レビューという意味が一致することを確認。"
+          "note": "Compared the full title, description, features, pros, cons and conclusion with the Japanese source. Checked the 8-button count, three connection modes, 44 mm ball, dated price, cleaning interval, finger/wheel operation and pixel-level limitation for translation fidelity. Corrected the ambiguous 44 mm wording and the mistaken “large ball” translation of the source’s “large buttons”; removed the unrelated Paint link."
         },
         "terminology": {
           "status": "checked",
-          "note": "モデル名M-DPT1MRBK、Deft Pro、トラックボール用語を確認。公式ELECOM製品仕様ではボタン数はホイールボタンを含む8個、ボール径約44mm、USB有線/2.4GHz無線/Bluetooth接続。全言語で「8ボタン」をホイールボタン込みと明確化。"
+          "note": "Checked the Deft Pro model identifier, trackball, wired connection, wireless receiver, Bluetooth, button assignments, cursor, wheel and precision wording against the source."
         },
         "mathematics": {
-          "status": "not_applicable",
-          "note": "数式・数学的主張なし。製品寸法・数値仕様は全版を原文と照合し、メーカー仕様と確認。"
+          "status": "checked",
+          "note": "Compared the numeric values (8 buttons, 3 connection types, 44 mm, price ￥7,012, date and cleaning interval) with the source; no independent product specification or price verification was performed."
         },
         "code": {
           "status": "not_applicable",
-          "note": "コード例なし。ボタン割当図は本文画像として確認し、コードとしては扱わない。"
+          "note": "No code or configuration appears; the only embedded asset is the shared button-assignment image."
         },
         "links": {
           "status": "checked",
-          "note": "英語等7版にあったPaint記事への内部リンクを日本語・アラビア語・ヒンディー語・韓国語・簡体字・繁体字版にも追加し、13ページそれぞれの対応言語URLが生成されることを記事単体ビルドで確認。外部製品ページは記事内リンクではなく照合資料として参照。"
+          "note": "No web links occur in the Japanese source. Removed the unrelated browser-rendering article link from Paint in the affected translations. Confirmed every edition uses the same relative img_1.webp asset and that the file exists in the article bundle."
         }
       },
-      "summary": "Deft Proの使用レビューを原文と照合。ボタン数がホイールボタン込みであることを全言語に明記し、2021年の価格を現行価格でないと注記。Paint記事への翻訳間で欠けていたリンクも全言語に整えた。",
+      "summary": "日本語原文と全段落・数値を照合し、ボタンとボールの取り違え、44 mmの曖昧な表現、ペイント例の誤リンクを修正しました。",
       "limitations": [
-        "校閲者はCodex (AI)。ネイティブ話者による独立校閲は未実施。",
-        "本文の日付は2023年、価格欄が原文で示す日付は2021年で一致しないため、日付を推測で変更せず、記載値を歴史的価格として明記した。現行価格は調査していない。",
-        "本記事と現在利用可能な12翻訳版のみを対象とする。Thai翻訳、公開・公開後確認は未完了。"
+        "Reviewer was Codex (AI); no native-speaker signoff is claimed.",
+        "This record applies only to the exact source and translation hashes above.",
+        "Product specifications, current availability and the dated Amazon price were compared with the author’s source text but not independently verified.",
+        "The shared image was checked for file presence but not visually inspected; no browser accessibility, deployment or post-publication review is claimed."
       ]
     },
     "post/トラックボールDeft Pro（M-DPT1MRBK）のすすめ/index.hi.md": {
       "source": "post/トラックボールDeft Pro（M-DPT1MRBK）のすすめ/index.md",
-      "sourceHash": "b04398e9990d29b6b940f15f934a4846c835782a66e600af229165e184229f24",
-      "translationHash": "a2c95077937365007cb166df34f28eb71e1ae55654b41121ff80552884e95d9d",
-      "reviewedAt": "2026-12-12",
+      "sourceHash": "ff434f3a099b93ac8071e955293320b963f69d4c63e51a22f8c1d8234d0d2109",
+      "translationHash": "4dcd59cacc9c4325cae3bb47a427c422b805ce803f3f22f91a97827598475570",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "日本語原文と記事全体を照合。接続方式3種、有線/2.4GHzレシーバー/Bluetooth、44mmボール、8ボタン、利点・欠点、利用期間約1週間の個人レビューという意味が一致することを確認。"
+          "note": "Compared the full title, description, features, pros, cons and conclusion with the Japanese source. Checked the 8-button count, three connection modes, 44 mm ball, dated price, cleaning interval, finger/wheel operation and pixel-level limitation for translation fidelity. Clarified the 44 mm wording and corrected the sentence that had attributed fine movement to the ball rather than the large buttons."
         },
         "terminology": {
           "status": "checked",
-          "note": "モデル名M-DPT1MRBK、Deft Pro、トラックボール用語を確認。公式ELECOM製品仕様ではボタン数はホイールボタンを含む8個、ボール径約44mm、USB有線/2.4GHz無線/Bluetooth接続。全言語で「8ボタン」をホイールボタン込みと明確化。"
+          "note": "Checked the Deft Pro model identifier, trackball, wired connection, wireless receiver, Bluetooth, button assignments, cursor, wheel and precision wording against the source."
         },
         "mathematics": {
-          "status": "not_applicable",
-          "note": "数式・数学的主張なし。製品寸法・数値仕様は全版を原文と照合し、メーカー仕様と確認。"
+          "status": "checked",
+          "note": "Compared the numeric values (8 buttons, 3 connection types, 44 mm, price ￥7,012, date and cleaning interval) with the source; no independent product specification or price verification was performed."
         },
         "code": {
           "status": "not_applicable",
-          "note": "コード例なし。ボタン割当図は本文画像として確認し、コードとしては扱わない。"
+          "note": "No code or configuration appears; the only embedded asset is the shared button-assignment image."
         },
         "links": {
           "status": "checked",
-          "note": "英語等7版にあったPaint記事への内部リンクを日本語・アラビア語・ヒンディー語・韓国語・簡体字・繁体字版にも追加し、13ページそれぞれの対応言語URLが生成されることを記事単体ビルドで確認。外部製品ページは記事内リンクではなく照合資料として参照。"
+          "note": "No web links occur in the Japanese source. Removed the unrelated browser-rendering article link from Paint in the affected translations. Confirmed every edition uses the same relative img_1.webp asset and that the file exists in the article bundle."
         }
       },
-      "summary": "Deft Proの使用レビューを原文と照合。ボタン数がホイールボタン込みであることを全言語に明記し、2021年の価格を現行価格でないと注記。Paint記事への翻訳間で欠けていたリンクも全言語に整えた。",
+      "summary": "日本語原文と全段落・数値を照合し、ボタンとボールの取り違え、44 mmの曖昧な表現、ペイント例の誤リンクを修正しました。",
       "limitations": [
-        "校閲者はCodex (AI)。ネイティブ話者による独立校閲は未実施。",
-        "本文の日付は2023年、価格欄が原文で示す日付は2021年で一致しないため、日付を推測で変更せず、記載値を歴史的価格として明記した。現行価格は調査していない。",
-        "本記事と現在利用可能な12翻訳版のみを対象とする。Thai翻訳、公開・公開後確認は未完了。"
+        "Reviewer was Codex (AI); no native-speaker signoff is claimed.",
+        "This record applies only to the exact source and translation hashes above.",
+        "Product specifications, current availability and the dated Amazon price were compared with the author’s source text but not independently verified.",
+        "The shared image was checked for file presence but not visually inspected; no browser accessibility, deployment or post-publication review is claimed."
       ]
     },
     "post/トラックボールDeft Pro（M-DPT1MRBK）のすすめ/index.id.md": {
       "source": "post/トラックボールDeft Pro（M-DPT1MRBK）のすすめ/index.md",
-      "sourceHash": "b04398e9990d29b6b940f15f934a4846c835782a66e600af229165e184229f24",
-      "translationHash": "37682f6363d7c3ed4441f17d88a6040678e7deb9f2b0625cd43894f4cfa9d343",
-      "reviewedAt": "2026-12-12",
+      "sourceHash": "ff434f3a099b93ac8071e955293320b963f69d4c63e51a22f8c1d8234d0d2109",
+      "translationHash": "6a5248eac2bca01de176402cdf8b157b6cd88ed358c4072b0403a2de37881e7b",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "日本語原文と記事全体を照合。接続方式3種、有線/2.4GHzレシーバー/Bluetooth、44mmボール、8ボタン、利点・欠点、利用期間約1週間の個人レビューという意味が一致することを確認。"
+          "note": "Compared the full title, description, features, pros, cons and conclusion with the Japanese source. Checked the 8-button count, three connection modes, 44 mm ball, dated price, cleaning interval, finger/wheel operation and pixel-level limitation for translation fidelity. Clarified the 44 mm wording and corrected the sentence that had attributed precision to the ball rather than the large buttons; removed the unrelated Paint link."
         },
         "terminology": {
           "status": "checked",
-          "note": "モデル名M-DPT1MRBK、Deft Pro、トラックボール用語を確認。公式ELECOM製品仕様ではボタン数はホイールボタンを含む8個、ボール径約44mm、USB有線/2.4GHz無線/Bluetooth接続。全言語で「8ボタン」をホイールボタン込みと明確化。"
+          "note": "Checked the Deft Pro model identifier, trackball, wired connection, wireless receiver, Bluetooth, button assignments, cursor, wheel and precision wording against the source."
         },
         "mathematics": {
-          "status": "not_applicable",
-          "note": "数式・数学的主張なし。製品寸法・数値仕様は全版を原文と照合し、メーカー仕様と確認。"
+          "status": "checked",
+          "note": "Compared the numeric values (8 buttons, 3 connection types, 44 mm, price ￥7,012, date and cleaning interval) with the source; no independent product specification or price verification was performed."
         },
         "code": {
           "status": "not_applicable",
-          "note": "コード例なし。ボタン割当図は本文画像として確認し、コードとしては扱わない。"
+          "note": "No code or configuration appears; the only embedded asset is the shared button-assignment image."
         },
         "links": {
           "status": "checked",
-          "note": "英語等7版にあったPaint記事への内部リンクを日本語・アラビア語・ヒンディー語・韓国語・簡体字・繁体字版にも追加し、13ページそれぞれの対応言語URLが生成されることを記事単体ビルドで確認。外部製品ページは記事内リンクではなく照合資料として参照。"
+          "note": "No web links occur in the Japanese source. Removed the unrelated browser-rendering article link from Paint in the affected translations. Confirmed every edition uses the same relative img_1.webp asset and that the file exists in the article bundle."
         }
       },
-      "summary": "Deft Proの使用レビューを原文と照合。ボタン数がホイールボタン込みであることを全言語に明記し、2021年の価格を現行価格でないと注記。Paint記事への翻訳間で欠けていたリンクも全言語に整えた。",
+      "summary": "日本語原文と全段落・数値を照合し、ボタンとボールの取り違え、44 mmの曖昧な表現、ペイント例の誤リンクを修正しました。",
       "limitations": [
-        "校閲者はCodex (AI)。ネイティブ話者による独立校閲は未実施。",
-        "本文の日付は2023年、価格欄が原文で示す日付は2021年で一致しないため、日付を推測で変更せず、記載値を歴史的価格として明記した。現行価格は調査していない。",
-        "本記事と現在利用可能な12翻訳版のみを対象とする。Thai翻訳、公開・公開後確認は未完了。"
+        "Reviewer was Codex (AI); no native-speaker signoff is claimed.",
+        "This record applies only to the exact source and translation hashes above.",
+        "Product specifications, current availability and the dated Amazon price were compared with the author’s source text but not independently verified.",
+        "The shared image was checked for file presence but not visually inspected; no browser accessibility, deployment or post-publication review is claimed."
       ]
     },
     "post/トラックボールDeft Pro（M-DPT1MRBK）のすすめ/index.ko.md": {
       "source": "post/トラックボールDeft Pro（M-DPT1MRBK）のすすめ/index.md",
-      "sourceHash": "b04398e9990d29b6b940f15f934a4846c835782a66e600af229165e184229f24",
-      "translationHash": "d9f069e92c509be2a0c42c0189332721174f876233bd37d7cf862200e7b582c5",
-      "reviewedAt": "2026-12-12",
+      "sourceHash": "ff434f3a099b93ac8071e955293320b963f69d4c63e51a22f8c1d8234d0d2109",
+      "translationHash": "5bbf7e8f66768f5ea46e71d2eab0a81062cf6dcb4ea09fb0d808e2ced4bfb589",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "日本語原文と記事全体を照合。接続方式3種、有線/2.4GHzレシーバー/Bluetooth、44mmボール、8ボタン、利点・欠点、利用期間約1週間の個人レビューという意味が一致することを確認。"
+          "note": "Compared the full title, description, features, pros, cons and conclusion with the Japanese source. Checked the 8-button count, three connection modes, 44 mm ball, dated price, cleaning interval, finger/wheel operation and pixel-level limitation for translation fidelity. Clarified the 44 mm wording and rechecked the button-size statement against the source."
         },
         "terminology": {
           "status": "checked",
-          "note": "モデル名M-DPT1MRBK、Deft Pro、トラックボール用語を確認。公式ELECOM製品仕様ではボタン数はホイールボタンを含む8個、ボール径約44mm、USB有線/2.4GHz無線/Bluetooth接続。全言語で「8ボタン」をホイールボタン込みと明確化。"
+          "note": "Checked the Deft Pro model identifier, trackball, wired connection, wireless receiver, Bluetooth, button assignments, cursor, wheel and precision wording against the source."
         },
         "mathematics": {
-          "status": "not_applicable",
-          "note": "数式・数学的主張なし。製品寸法・数値仕様は全版を原文と照合し、メーカー仕様と確認。"
+          "status": "checked",
+          "note": "Compared the numeric values (8 buttons, 3 connection types, 44 mm, price ￥7,012, date and cleaning interval) with the source; no independent product specification or price verification was performed."
         },
         "code": {
           "status": "not_applicable",
-          "note": "コード例なし。ボタン割当図は本文画像として確認し、コードとしては扱わない。"
+          "note": "No code or configuration appears; the only embedded asset is the shared button-assignment image."
         },
         "links": {
           "status": "checked",
-          "note": "英語等7版にあったPaint記事への内部リンクを日本語・アラビア語・ヒンディー語・韓国語・簡体字・繁体字版にも追加し、13ページそれぞれの対応言語URLが生成されることを記事単体ビルドで確認。外部製品ページは記事内リンクではなく照合資料として参照。"
+          "note": "No web links occur in the Japanese source. Removed the unrelated browser-rendering article link from Paint in the affected translations. Confirmed every edition uses the same relative img_1.webp asset and that the file exists in the article bundle."
         }
       },
-      "summary": "Deft Proの使用レビューを原文と照合。ボタン数がホイールボタン込みであることを全言語に明記し、2021年の価格を現行価格でないと注記。Paint記事への翻訳間で欠けていたリンクも全言語に整えた。",
+      "summary": "日本語原文と全段落・数値を照合し、ボタンとボールの取り違え、44 mmの曖昧な表現、ペイント例の誤リンクを修正しました。",
       "limitations": [
-        "校閲者はCodex (AI)。ネイティブ話者による独立校閲は未実施。",
-        "本文の日付は2023年、価格欄が原文で示す日付は2021年で一致しないため、日付を推測で変更せず、記載値を歴史的価格として明記した。現行価格は調査していない。",
-        "本記事と現在利用可能な12翻訳版のみを対象とする。Thai翻訳、公開・公開後確認は未完了。"
+        "Reviewer was Codex (AI); no native-speaker signoff is claimed.",
+        "This record applies only to the exact source and translation hashes above.",
+        "Product specifications, current availability and the dated Amazon price were compared with the author’s source text but not independently verified.",
+        "The shared image was checked for file presence but not visually inspected; no browser accessibility, deployment or post-publication review is claimed."
       ]
     },
     "post/トラックボールDeft Pro（M-DPT1MRBK）のすすめ/index.pt.md": {
       "source": "post/トラックボールDeft Pro（M-DPT1MRBK）のすすめ/index.md",
-      "sourceHash": "b04398e9990d29b6b940f15f934a4846c835782a66e600af229165e184229f24",
-      "translationHash": "c5e5a9c781fb765cf9ca0af3deac1a3b14dece727739b4aeb2033603d28d2d5a",
-      "reviewedAt": "2026-12-12",
+      "sourceHash": "ff434f3a099b93ac8071e955293320b963f69d4c63e51a22f8c1d8234d0d2109",
+      "translationHash": "ca14492a569e06c02c631d9ffcbfeb716069b4e491a2c108f13f93b9e8117cb5",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "日本語原文と記事全体を照合。接続方式3種、有線/2.4GHzレシーバー/Bluetooth、44mmボール、8ボタン、利点・欠点、利用期間約1週間の個人レビューという意味が一致することを確認。"
+          "note": "Compared the full title, description, features, pros, cons and conclusion with the Japanese source. Checked the 8-button count, three connection modes, 44 mm ball, dated price, cleaning interval, finger/wheel operation and pixel-level limitation for translation fidelity. Corrected the ambiguous 44 mm wording and the mistaken “large ball” translation of the source’s “large buttons”; removed the unrelated Paint link."
         },
         "terminology": {
           "status": "checked",
-          "note": "モデル名M-DPT1MRBK、Deft Pro、トラックボール用語を確認。公式ELECOM製品仕様ではボタン数はホイールボタンを含む8個、ボール径約44mm、USB有線/2.4GHz無線/Bluetooth接続。全言語で「8ボタン」をホイールボタン込みと明確化。"
+          "note": "Checked the Deft Pro model identifier, trackball, wired connection, wireless receiver, Bluetooth, button assignments, cursor, wheel and precision wording against the source."
         },
         "mathematics": {
-          "status": "not_applicable",
-          "note": "数式・数学的主張なし。製品寸法・数値仕様は全版を原文と照合し、メーカー仕様と確認。"
+          "status": "checked",
+          "note": "Compared the numeric values (8 buttons, 3 connection types, 44 mm, price ￥7,012, date and cleaning interval) with the source; no independent product specification or price verification was performed."
         },
         "code": {
           "status": "not_applicable",
-          "note": "コード例なし。ボタン割当図は本文画像として確認し、コードとしては扱わない。"
+          "note": "No code or configuration appears; the only embedded asset is the shared button-assignment image."
         },
         "links": {
           "status": "checked",
-          "note": "英語等7版にあったPaint記事への内部リンクを日本語・アラビア語・ヒンディー語・韓国語・簡体字・繁体字版にも追加し、13ページそれぞれの対応言語URLが生成されることを記事単体ビルドで確認。外部製品ページは記事内リンクではなく照合資料として参照。"
+          "note": "No web links occur in the Japanese source. Removed the unrelated browser-rendering article link from Paint in the affected translations. Confirmed every edition uses the same relative img_1.webp asset and that the file exists in the article bundle."
         }
       },
-      "summary": "Deft Proの使用レビューを原文と照合。ボタン数がホイールボタン込みであることを全言語に明記し、2021年の価格を現行価格でないと注記。Paint記事への翻訳間で欠けていたリンクも全言語に整えた。",
+      "summary": "日本語原文と全段落・数値を照合し、ボタンとボールの取り違え、44 mmの曖昧な表現、ペイント例の誤リンクを修正しました。",
       "limitations": [
-        "校閲者はCodex (AI)。ネイティブ話者による独立校閲は未実施。",
-        "本文の日付は2023年、価格欄が原文で示す日付は2021年で一致しないため、日付を推測で変更せず、記載値を歴史的価格として明記した。現行価格は調査していない。",
-        "本記事と現在利用可能な12翻訳版のみを対象とする。Thai翻訳、公開・公開後確認は未完了。"
+        "Reviewer was Codex (AI); no native-speaker signoff is claimed.",
+        "This record applies only to the exact source and translation hashes above.",
+        "Product specifications, current availability and the dated Amazon price were compared with the author’s source text but not independently verified.",
+        "The shared image was checked for file presence but not visually inspected; no browser accessibility, deployment or post-publication review is claimed."
       ]
     },
     "post/トラックボールDeft Pro（M-DPT1MRBK）のすすめ/index.ru.md": {
       "source": "post/トラックボールDeft Pro（M-DPT1MRBK）のすすめ/index.md",
-      "sourceHash": "b04398e9990d29b6b940f15f934a4846c835782a66e600af229165e184229f24",
-      "translationHash": "14dd451334065cec3b47e076bc50a6ff3b1051c5f34370128f70c72837c64db9",
-      "reviewedAt": "2026-12-12",
+      "sourceHash": "ff434f3a099b93ac8071e955293320b963f69d4c63e51a22f8c1d8234d0d2109",
+      "translationHash": "ee46ca87e2bac0296d61a8cf651e8a3c6dc18d337971c3b906b9e69645017ee3",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "日本語原文と記事全体を照合。接続方式3種、有線/2.4GHzレシーバー/Bluetooth、44mmボール、8ボタン、利点・欠点、利用期間約1週間の個人レビューという意味が一致することを確認。"
+          "note": "Compared the full title, description, features, pros, cons and conclusion with the Japanese source. Checked the 8-button count, three connection modes, 44 mm ball, dated price, cleaning interval, finger/wheel operation and pixel-level limitation for translation fidelity. Clarified the 44 mm wording and corrected the sentence that had attributed precision to the ball rather than the large buttons; removed the unrelated Paint link."
         },
         "terminology": {
           "status": "checked",
-          "note": "モデル名M-DPT1MRBK、Deft Pro、トラックボール用語を確認。公式ELECOM製品仕様ではボタン数はホイールボタンを含む8個、ボール径約44mm、USB有線/2.4GHz無線/Bluetooth接続。全言語で「8ボタン」をホイールボタン込みと明確化。"
+          "note": "Checked the Deft Pro model identifier, trackball, wired connection, wireless receiver, Bluetooth, button assignments, cursor, wheel and precision wording against the source."
         },
         "mathematics": {
-          "status": "not_applicable",
-          "note": "数式・数学的主張なし。製品寸法・数値仕様は全版を原文と照合し、メーカー仕様と確認。"
+          "status": "checked",
+          "note": "Compared the numeric values (8 buttons, 3 connection types, 44 mm, price ￥7,012, date and cleaning interval) with the source; no independent product specification or price verification was performed."
         },
         "code": {
           "status": "not_applicable",
-          "note": "コード例なし。ボタン割当図は本文画像として確認し、コードとしては扱わない。"
+          "note": "No code or configuration appears; the only embedded asset is the shared button-assignment image."
         },
         "links": {
           "status": "checked",
-          "note": "英語等7版にあったPaint記事への内部リンクを日本語・アラビア語・ヒンディー語・韓国語・簡体字・繁体字版にも追加し、13ページそれぞれの対応言語URLが生成されることを記事単体ビルドで確認。外部製品ページは記事内リンクではなく照合資料として参照。"
+          "note": "No web links occur in the Japanese source. Removed the unrelated browser-rendering article link from Paint in the affected translations. Confirmed every edition uses the same relative img_1.webp asset and that the file exists in the article bundle."
         }
       },
-      "summary": "Deft Proの使用レビューを原文と照合。ボタン数がホイールボタン込みであることを全言語に明記し、2021年の価格を現行価格でないと注記。Paint記事への翻訳間で欠けていたリンクも全言語に整えた。",
+      "summary": "日本語原文と全段落・数値を照合し、ボタンとボールの取り違え、44 mmの曖昧な表現、ペイント例の誤リンクを修正しました。",
       "limitations": [
-        "校閲者はCodex (AI)。ネイティブ話者による独立校閲は未実施。",
-        "本文の日付は2023年、価格欄が原文で示す日付は2021年で一致しないため、日付を推測で変更せず、記載値を歴史的価格として明記した。現行価格は調査していない。",
-        "本記事と現在利用可能な12翻訳版のみを対象とする。Thai翻訳、公開・公開後確認は未完了。"
+        "Reviewer was Codex (AI); no native-speaker signoff is claimed.",
+        "This record applies only to the exact source and translation hashes above.",
+        "Product specifications, current availability and the dated Amazon price were compared with the author’s source text but not independently verified.",
+        "The shared image was checked for file presence but not visually inspected; no browser accessibility, deployment or post-publication review is claimed."
       ]
     },
     "post/トラックボールDeft Pro（M-DPT1MRBK）のすすめ/index.zh-cn.md": {
       "source": "post/トラックボールDeft Pro（M-DPT1MRBK）のすすめ/index.md",
-      "sourceHash": "b04398e9990d29b6b940f15f934a4846c835782a66e600af229165e184229f24",
-      "translationHash": "1608c3dee1f1f92246050b794c4f70137a0d929874dddda0fe3540e065de29b6",
-      "reviewedAt": "2026-12-12",
+      "sourceHash": "ff434f3a099b93ac8071e955293320b963f69d4c63e51a22f8c1d8234d0d2109",
+      "translationHash": "f067ac2d73b89d4c281e97bd96dbd02f00164bd571523c484ca1fe64b4189ca3",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "日本語原文と記事全体を照合。接続方式3種、有線/2.4GHzレシーバー/Bluetooth、44mmボール、8ボタン、利点・欠点、利用期間約1週間の個人レビューという意味が一致することを確認。"
+          "note": "Compared the full title, description, features, pros, cons and conclusion with the Japanese source. Checked the 8-button count, three connection modes, 44 mm ball, dated price, cleaning interval, finger/wheel operation and pixel-level limitation for translation fidelity. Clarified the 44 mm wording and corrected the sentence that had attributed fine operation to the ball rather than the large buttons."
         },
         "terminology": {
           "status": "checked",
-          "note": "モデル名M-DPT1MRBK、Deft Pro、トラックボール用語を確認。公式ELECOM製品仕様ではボタン数はホイールボタンを含む8個、ボール径約44mm、USB有線/2.4GHz無線/Bluetooth接続。全言語で「8ボタン」をホイールボタン込みと明確化。"
+          "note": "Checked the Deft Pro model identifier, trackball, wired connection, wireless receiver, Bluetooth, button assignments, cursor, wheel and precision wording against the source."
         },
         "mathematics": {
-          "status": "not_applicable",
-          "note": "数式・数学的主張なし。製品寸法・数値仕様は全版を原文と照合し、メーカー仕様と確認。"
+          "status": "checked",
+          "note": "Compared the numeric values (8 buttons, 3 connection types, 44 mm, price ￥7,012, date and cleaning interval) with the source; no independent product specification or price verification was performed."
         },
         "code": {
           "status": "not_applicable",
-          "note": "コード例なし。ボタン割当図は本文画像として確認し、コードとしては扱わない。"
+          "note": "No code or configuration appears; the only embedded asset is the shared button-assignment image."
         },
         "links": {
           "status": "checked",
-          "note": "英語等7版にあったPaint記事への内部リンクを日本語・アラビア語・ヒンディー語・韓国語・簡体字・繁体字版にも追加し、13ページそれぞれの対応言語URLが生成されることを記事単体ビルドで確認。外部製品ページは記事内リンクではなく照合資料として参照。"
+          "note": "No web links occur in the Japanese source. Removed the unrelated browser-rendering article link from Paint in the affected translations. Confirmed every edition uses the same relative img_1.webp asset and that the file exists in the article bundle."
         }
       },
-      "summary": "Deft Proの使用レビューを原文と照合。ボタン数がホイールボタン込みであることを全言語に明記し、2021年の価格を現行価格でないと注記。Paint記事への翻訳間で欠けていたリンクも全言語に整えた。",
+      "summary": "日本語原文と全段落・数値を照合し、ボタンとボールの取り違え、44 mmの曖昧な表現、ペイント例の誤リンクを修正しました。",
       "limitations": [
-        "校閲者はCodex (AI)。ネイティブ話者による独立校閲は未実施。",
-        "本文の日付は2023年、価格欄が原文で示す日付は2021年で一致しないため、日付を推測で変更せず、記載値を歴史的価格として明記した。現行価格は調査していない。",
-        "本記事と現在利用可能な12翻訳版のみを対象とする。Thai翻訳、公開・公開後確認は未完了。"
+        "Reviewer was Codex (AI); no native-speaker signoff is claimed.",
+        "This record applies only to the exact source and translation hashes above.",
+        "Product specifications, current availability and the dated Amazon price were compared with the author’s source text but not independently verified.",
+        "The shared image was checked for file presence but not visually inspected; no browser accessibility, deployment or post-publication review is claimed."
       ]
     },
     "post/トラックボールDeft Pro（M-DPT1MRBK）のすすめ/index.zh-tw.md": {
       "source": "post/トラックボールDeft Pro（M-DPT1MRBK）のすすめ/index.md",
-      "sourceHash": "b04398e9990d29b6b940f15f934a4846c835782a66e600af229165e184229f24",
-      "translationHash": "4037862de3dcdc8679aba475e79d6424525c61300bff97f568bd0cc0daf36c70",
-      "reviewedAt": "2026-12-12",
+      "sourceHash": "ff434f3a099b93ac8071e955293320b963f69d4c63e51a22f8c1d8234d0d2109",
+      "translationHash": "4005133a246c051fb007620a63a86bb2057341e5aa79269272b5d9fbc58efcc0",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "日本語原文と記事全体を照合。接続方式3種、有線/2.4GHzレシーバー/Bluetooth、44mmボール、8ボタン、利点・欠点、利用期間約1週間の個人レビューという意味が一致することを確認。"
+          "note": "Compared the full title, description, features, pros, cons and conclusion with the Japanese source. Checked the 8-button count, three connection modes, 44 mm ball, dated price, cleaning interval, finger/wheel operation and pixel-level limitation for translation fidelity. Clarified the 44 mm wording and corrected the sentence that had attributed fine operation to the ball rather than the large buttons."
         },
         "terminology": {
           "status": "checked",
-          "note": "モデル名M-DPT1MRBK、Deft Pro、トラックボール用語を確認。公式ELECOM製品仕様ではボタン数はホイールボタンを含む8個、ボール径約44mm、USB有線/2.4GHz無線/Bluetooth接続。全言語で「8ボタン」をホイールボタン込みと明確化。"
+          "note": "Checked the Deft Pro model identifier, trackball, wired connection, wireless receiver, Bluetooth, button assignments, cursor, wheel and precision wording against the source."
         },
         "mathematics": {
-          "status": "not_applicable",
-          "note": "数式・数学的主張なし。製品寸法・数値仕様は全版を原文と照合し、メーカー仕様と確認。"
+          "status": "checked",
+          "note": "Compared the numeric values (8 buttons, 3 connection types, 44 mm, price ￥7,012, date and cleaning interval) with the source; no independent product specification or price verification was performed."
         },
         "code": {
           "status": "not_applicable",
-          "note": "コード例なし。ボタン割当図は本文画像として確認し、コードとしては扱わない。"
+          "note": "No code or configuration appears; the only embedded asset is the shared button-assignment image."
         },
         "links": {
           "status": "checked",
-          "note": "英語等7版にあったPaint記事への内部リンクを日本語・アラビア語・ヒンディー語・韓国語・簡体字・繁体字版にも追加し、13ページそれぞれの対応言語URLが生成されることを記事単体ビルドで確認。外部製品ページは記事内リンクではなく照合資料として参照。"
+          "note": "No web links occur in the Japanese source. Removed the unrelated browser-rendering article link from Paint in the affected translations. Confirmed every edition uses the same relative img_1.webp asset and that the file exists in the article bundle."
         }
       },
-      "summary": "Deft Proの使用レビューを原文と照合。ボタン数がホイールボタン込みであることを全言語に明記し、2021年の価格を現行価格でないと注記。Paint記事への翻訳間で欠けていたリンクも全言語に整えた。",
+      "summary": "日本語原文と全段落・数値を照合し、ボタンとボールの取り違え、44 mmの曖昧な表現、ペイント例の誤リンクを修正しました。",
       "limitations": [
-        "校閲者はCodex (AI)。ネイティブ話者による独立校閲は未実施。",
-        "本文の日付は2023年、価格欄が原文で示す日付は2021年で一致しないため、日付を推測で変更せず、記載値を歴史的価格として明記した。現行価格は調査していない。",
-        "本記事と現在利用可能な12翻訳版のみを対象とする。Thai翻訳、公開・公開後確認は未完了。"
+        "Reviewer was Codex (AI); no native-speaker signoff is claimed.",
+        "This record applies only to the exact source and translation hashes above.",
+        "Product specifications, current availability and the dated Amazon price were compared with the author’s source text but not independently verified.",
+        "The shared image was checked for file presence but not visually inspected; no browser accessibility, deployment or post-publication review is claimed."
       ]
     }
   },

@@ -57082,135 +57082,123 @@
     },
     "post/トラックボールDeft Pro（M-DPT1MRBK）のすすめ/index.ar.md": {
       "source": "post/トラックボールDeft Pro（M-DPT1MRBK）のすすめ/index.md",
-      "reviewedAt": "2026-12-12",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
-      "sourceHash": "b04398e9990d29b6b940f15f934a4846c835782a66e600af229165e184229f24",
-      "translationHash": "9110fdcd7a77eb5f23bcae9c56a90fe8cf3bdda0cababc5829f0ee9e15bac5e0",
+      "sourceHash": "ff434f3a099b93ac8071e955293320b963f69d4c63e51a22f8c1d8234d0d2109",
+      "translationHash": "4af301dcc8df34f7819c8a53eff37e61731c221d8dfe9a58832aa544b74c61ed",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/トラックボールDeft Pro（M-DPT1MRBK）のすすめ/review.json",
-      "evidenceHash": "dfe6db3964710c08f5fb51ea7899c59bb74156c4b6e63427e365f04cf6fdbdeb",
-      "scopeIncomplete": true
+      "evidenceHash": "272711893268856671dad913ee22b57ae4f01ab55d982e9c185ed910d93fb33d"
     },
     "post/トラックボールDeft Pro（M-DPT1MRBK）のすすめ/index.de.md": {
       "source": "post/トラックボールDeft Pro（M-DPT1MRBK）のすすめ/index.md",
-      "reviewedAt": "2026-12-12",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
-      "sourceHash": "b04398e9990d29b6b940f15f934a4846c835782a66e600af229165e184229f24",
-      "translationHash": "1dc2aeeebdb3787c10c564f07403358ac9a9df4f2bb3a7128aedbe585ab5c4f7",
+      "sourceHash": "ff434f3a099b93ac8071e955293320b963f69d4c63e51a22f8c1d8234d0d2109",
+      "translationHash": "13ea70911e0e723973371ccd42e41f5fc4d6747f4be6674537fe0c4385aa5134",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/トラックボールDeft Pro（M-DPT1MRBK）のすすめ/review.json",
-      "evidenceHash": "e33cec368929a64d8b85eb25892fd4a0d57163b14974e78e72e0c10fc527d28f",
-      "scopeIncomplete": true
+      "evidenceHash": "f710da880ef2d8b76705def8daa75aa61bc37c237afb3f71a7e7c6a611872505"
     },
     "post/トラックボールDeft Pro（M-DPT1MRBK）のすすめ/index.en.md": {
       "source": "post/トラックボールDeft Pro（M-DPT1MRBK）のすすめ/index.md",
-      "reviewedAt": "2026-12-12",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
-      "sourceHash": "b04398e9990d29b6b940f15f934a4846c835782a66e600af229165e184229f24",
-      "translationHash": "2857365edfae1561e413bffc8ba55429b730efd440e339e214b40e5fd33ef555",
+      "sourceHash": "ff434f3a099b93ac8071e955293320b963f69d4c63e51a22f8c1d8234d0d2109",
+      "translationHash": "4dd3dc34f4b653af79507afe654f85e8543820b5f33c39b9915f17c9ec8685b2",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/トラックボールDeft Pro（M-DPT1MRBK）のすすめ/review.json",
-      "evidenceHash": "724db8ea090ea58d83ea6f32be22a5411ccefe16c647c50858430e432bef0dde",
-      "scopeIncomplete": true
+      "evidenceHash": "6d60b18b4d61fcfda9022a949f2d808b340bdb9cf1aae70edbedd1018b429e43"
     },
     "post/トラックボールDeft Pro（M-DPT1MRBK）のすすめ/index.es.md": {
       "source": "post/トラックボールDeft Pro（M-DPT1MRBK）のすすめ/index.md",
-      "reviewedAt": "2026-12-12",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
-      "sourceHash": "b04398e9990d29b6b940f15f934a4846c835782a66e600af229165e184229f24",
-      "translationHash": "2967c990a6d72332ea0f187a74a7913296998cf6210e7ccb61abda1a1fa04d5e",
+      "sourceHash": "ff434f3a099b93ac8071e955293320b963f69d4c63e51a22f8c1d8234d0d2109",
+      "translationHash": "bbe12426e027f23cbadb5adb19bb6e60363cd7a87b5e454adf4bc78d1fc3e4d1",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/トラックボールDeft Pro（M-DPT1MRBK）のすすめ/review.json",
-      "evidenceHash": "bea469b0c0af06b4985cc115e00daf5182308fcd98177f1a1158cce1a473b3d7",
-      "scopeIncomplete": true
+      "evidenceHash": "bf148e52e3c5684dfbacdd7e90f13f92a6cb1e359a91ec311cf048cb82944058"
     },
     "post/トラックボールDeft Pro（M-DPT1MRBK）のすすめ/index.fr.md": {
       "source": "post/トラックボールDeft Pro（M-DPT1MRBK）のすすめ/index.md",
-      "reviewedAt": "2026-12-12",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
-      "sourceHash": "b04398e9990d29b6b940f15f934a4846c835782a66e600af229165e184229f24",
-      "translationHash": "7ddb5302e45f00d38a4552b09b2c2237385bcca2bbf0b1c5a37499c34f044f4b",
+      "sourceHash": "ff434f3a099b93ac8071e955293320b963f69d4c63e51a22f8c1d8234d0d2109",
+      "translationHash": "79a174ac6fd4e0d355df17bdd2b8576e1134c3baa0471ee665f733ca27aaac49",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/トラックボールDeft Pro（M-DPT1MRBK）のすすめ/review.json",
-      "evidenceHash": "4772a04d40302266dfc0f9e59405396e3e3fadedeeb6e3406929a64b91ffd861",
-      "scopeIncomplete": true
+      "evidenceHash": "f720fe6fdf7eeac986959f462b08ff4b48424ca1af38fd0f9bd9159defb74ec9"
     },
     "post/トラックボールDeft Pro（M-DPT1MRBK）のすすめ/index.hi.md": {
       "source": "post/トラックボールDeft Pro（M-DPT1MRBK）のすすめ/index.md",
-      "reviewedAt": "2026-12-12",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
-      "sourceHash": "b04398e9990d29b6b940f15f934a4846c835782a66e600af229165e184229f24",
-      "translationHash": "a2c95077937365007cb166df34f28eb71e1ae55654b41121ff80552884e95d9d",
+      "sourceHash": "ff434f3a099b93ac8071e955293320b963f69d4c63e51a22f8c1d8234d0d2109",
+      "translationHash": "4dcd59cacc9c4325cae3bb47a427c422b805ce803f3f22f91a97827598475570",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/トラックボールDeft Pro（M-DPT1MRBK）のすすめ/review.json",
-      "evidenceHash": "42d1c4cf155beb83ba91634e1fc4effe91c4ccd24c6851879897c0c2bbdd58d4",
-      "scopeIncomplete": true
+      "evidenceHash": "8d3b9ce26a8d478a47c63aa2f29874573e03cf394dcd0e8213bf12fb69cfa95a"
     },
     "post/トラックボールDeft Pro（M-DPT1MRBK）のすすめ/index.id.md": {
       "source": "post/トラックボールDeft Pro（M-DPT1MRBK）のすすめ/index.md",
-      "reviewedAt": "2026-12-12",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
-      "sourceHash": "b04398e9990d29b6b940f15f934a4846c835782a66e600af229165e184229f24",
-      "translationHash": "37682f6363d7c3ed4441f17d88a6040678e7deb9f2b0625cd43894f4cfa9d343",
+      "sourceHash": "ff434f3a099b93ac8071e955293320b963f69d4c63e51a22f8c1d8234d0d2109",
+      "translationHash": "6a5248eac2bca01de176402cdf8b157b6cd88ed358c4072b0403a2de37881e7b",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/トラックボールDeft Pro（M-DPT1MRBK）のすすめ/review.json",
-      "evidenceHash": "622e08ca90da19c400e591d7144f714013db053af9767b5857bccb966665fcde",
-      "scopeIncomplete": true
+      "evidenceHash": "abe5482fb1266c0064e5f5f46a5393ef108db01002496cc5004b491cee65c88b"
     },
     "post/トラックボールDeft Pro（M-DPT1MRBK）のすすめ/index.ko.md": {
       "source": "post/トラックボールDeft Pro（M-DPT1MRBK）のすすめ/index.md",
-      "reviewedAt": "2026-12-12",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
-      "sourceHash": "b04398e9990d29b6b940f15f934a4846c835782a66e600af229165e184229f24",
-      "translationHash": "d9f069e92c509be2a0c42c0189332721174f876233bd37d7cf862200e7b582c5",
+      "sourceHash": "ff434f3a099b93ac8071e955293320b963f69d4c63e51a22f8c1d8234d0d2109",
+      "translationHash": "5bbf7e8f66768f5ea46e71d2eab0a81062cf6dcb4ea09fb0d808e2ced4bfb589",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/トラックボールDeft Pro（M-DPT1MRBK）のすすめ/review.json",
-      "evidenceHash": "495e6340c368befdd09c55a292ad4fb06d176fff14c55e13eaf2aa239ec31570",
-      "scopeIncomplete": true
+      "evidenceHash": "4c80a53b51d55817fb589cd7f43f1c98dccb7f839f053c8b74947ec6377979fa"
     },
     "post/トラックボールDeft Pro（M-DPT1MRBK）のすすめ/index.pt.md": {
       "source": "post/トラックボールDeft Pro（M-DPT1MRBK）のすすめ/index.md",
-      "reviewedAt": "2026-12-12",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
-      "sourceHash": "b04398e9990d29b6b940f15f934a4846c835782a66e600af229165e184229f24",
-      "translationHash": "c5e5a9c781fb765cf9ca0af3deac1a3b14dece727739b4aeb2033603d28d2d5a",
+      "sourceHash": "ff434f3a099b93ac8071e955293320b963f69d4c63e51a22f8c1d8234d0d2109",
+      "translationHash": "ca14492a569e06c02c631d9ffcbfeb716069b4e491a2c108f13f93b9e8117cb5",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/トラックボールDeft Pro（M-DPT1MRBK）のすすめ/review.json",
-      "evidenceHash": "3df102f68b1c1e48721aa89cf0e58e7ddbbf8362c70a8c1bcb16308efd78155c",
-      "scopeIncomplete": true
+      "evidenceHash": "a483472cbf5d195fac6fcf0270d1e6f300fd76ba20bcf2709757fb247f289a80"
     },
     "post/トラックボールDeft Pro（M-DPT1MRBK）のすすめ/index.ru.md": {
       "source": "post/トラックボールDeft Pro（M-DPT1MRBK）のすすめ/index.md",
-      "reviewedAt": "2026-12-12",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
-      "sourceHash": "b04398e9990d29b6b940f15f934a4846c835782a66e600af229165e184229f24",
-      "translationHash": "14dd451334065cec3b47e076bc50a6ff3b1051c5f34370128f70c72837c64db9",
+      "sourceHash": "ff434f3a099b93ac8071e955293320b963f69d4c63e51a22f8c1d8234d0d2109",
+      "translationHash": "ee46ca87e2bac0296d61a8cf651e8a3c6dc18d337971c3b906b9e69645017ee3",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/トラックボールDeft Pro（M-DPT1MRBK）のすすめ/review.json",
-      "evidenceHash": "95798d1c08bed53f48c3738aa7f938d04990c7ff4c17c0c2b0ba72f457043231",
-      "scopeIncomplete": true
+      "evidenceHash": "c24571bad710e3f20c8904635544c584ee0d096714cc61d07bbec794ae78e4e6"
     },
     "post/トラックボールDeft Pro（M-DPT1MRBK）のすすめ/index.zh-cn.md": {
       "source": "post/トラックボールDeft Pro（M-DPT1MRBK）のすすめ/index.md",
-      "reviewedAt": "2026-12-12",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
-      "sourceHash": "b04398e9990d29b6b940f15f934a4846c835782a66e600af229165e184229f24",
-      "translationHash": "1608c3dee1f1f92246050b794c4f70137a0d929874dddda0fe3540e065de29b6",
+      "sourceHash": "ff434f3a099b93ac8071e955293320b963f69d4c63e51a22f8c1d8234d0d2109",
+      "translationHash": "f067ac2d73b89d4c281e97bd96dbd02f00164bd571523c484ca1fe64b4189ca3",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/トラックボールDeft Pro（M-DPT1MRBK）のすすめ/review.json",
-      "evidenceHash": "58234b4d48d0b90aad854e1296bb502925984f72243cfc08ee7bf9e3649e0167",
-      "scopeIncomplete": true
+      "evidenceHash": "88431da3b3138cef3e59b1fd8863de5bb6a78e5916898c591349990afadb9504"
     },
     "post/トラックボールDeft Pro（M-DPT1MRBK）のすすめ/index.zh-tw.md": {
       "source": "post/トラックボールDeft Pro（M-DPT1MRBK）のすすめ/index.md",
-      "reviewedAt": "2026-12-12",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
-      "sourceHash": "b04398e9990d29b6b940f15f934a4846c835782a66e600af229165e184229f24",
-      "translationHash": "4037862de3dcdc8679aba475e79d6424525c61300bff97f568bd0cc0daf36c70",
+      "sourceHash": "ff434f3a099b93ac8071e955293320b963f69d4c63e51a22f8c1d8234d0d2109",
+      "translationHash": "4005133a246c051fb007620a63a86bb2057341e5aa79269272b5d9fbc58efcc0",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/トラックボールDeft Pro（M-DPT1MRBK）のすすめ/review.json",
-      "evidenceHash": "147d9532afdc611bf345fc657dfa2fb9f90ea13edaf5f49fa61ce703423b7be4",
-      "scopeIncomplete": true
+      "evidenceHash": "17ba63708d1d922a464d211fee2f21c577f6ae6825e3ccdb87181cab4d4fa5c1"
     },
     "post/オンラインのコード実行環境まとめ/index.ar.md": {
       "source": "post/オンラインのコード実行環境まとめ/index.md",
