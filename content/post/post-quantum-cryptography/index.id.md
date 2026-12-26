@@ -4,32 +4,31 @@ date: "2026-09-24T19:44:38+09:00"
 slug: "post-quantum-cryptography"
 tags: ["Teknologi Kriptografi", "PQC", "Keamanan", "Teknologi Generasi Berikutnya"]
 image: "eyecatch.jpg"
-date: 2026-09-05T22:09:22+09:00
 categories: ["math-cryptography-quantum"]
 description: 'Kriptografi kunci publik memiliki risiko untuk didekripsi di masa mendatang akibat komersialisasi komputer kuantum. Artikel ini menjelaskan secara detail mekanisme dan pentingnya teknologi keamanan generasi berikutnya ''Kriptografi Pasca-Kuantum (PQC)'', yang sedang dikembangkan untuk melawan ancaman ini (Masalah Y2Q).'
 ---
 
 ## Pengantar: "Ancaman" terhadap Teknologi Kriptografi yang Dibawa oleh Komputer Kuantum
 
-Saat ini, komunikasi yang kita lakukan setiap hari di internet——pembayaran perbankan online, penjelajahan situs web (HTTPS), pertukaran pesan di aplikasi, hingga transaksi [blockchain](/id/p/blockchain-technology-smart-contract-distributed-ledger/) dan aset kripto——sebagian besar dilindungi oleh teknologi yang disebut "kriptografi kunci publik". Secara khusus, algoritma seperti kriptografi [RSA](https://kenji.blog/id/p/modern-cryptography-public-key-hash-signature/) dan Kriptografi Kurva Eliptik ([ECC](/id/p/elliptic-curve-cryptography-math-cpp/)) menjadi dasar yang mendukung keandalan masyarakat digital modern.
+Dalam HTTPS serta sebagian sistem pembayaran dan pesan daring, kriptografi kunci publik membantu mengautentikasi pihak lain atau membentuk kunci bersama. Kunci sesi kemudian diturunkan, sedangkan data biasanya dilindungi dengan kriptografi simetris yang lebih efisien. Sistem kunci publik seperti RSA dan [kriptografi kurva eliptik (ECC)](/id/p/elliptic-curve-cryptography-math-cpp/) tetap menjadi komponen penting dunia digital.
 
 Metode kriptografi ini didasarkan pada masalah matematika yang sulit, seperti "faktorisasi bilangan prima besar" atau "masalah logaritma diskrit", yang membutuhkan waktu astronomis untuk dipecahkan oleh komputer klasik saat ini (termasuk superkomputer). Namun, seiring dengan kemajuan pesat **Komputer Kuantum** dalam beberapa tahun terakhir, premis ini akan runtuh secara mendasar jika komputer tersebut dipraktikkan.
 
-Pada tahun 1994, Peter Shor menerbitkan "Algoritma Shor", yang membuktikan secara matematis bahwa faktorisasi bilangan prima dan masalah logaritma diskrit dapat diselesaikan dalam waktu yang sangat singkat jika menggunakan komputer kuantum dengan kinerja yang memadai. Ini berarti ada risiko bahwa semua komunikasi terenkripsi yang melindungi internet saat ini akan dapat didekripsi di masa depan (masalah yang disebut Y2Q: Years to Quantum, atau Q-Day).
+Pada 1994, Peter Shor menunjukkan bahwa [algoritmanya](/id/p/quantum-computing-shors-algorithm/) dapat menyelesaikan faktorisasi bilangan bulat dan logaritma diskret secara efisien dengan komputer kuantum yang cukup besar dan toleran terhadap kesalahan. Hal ini mengancam sistem enkripsi kunci publik dan tanda tangan seperti RSA dan ECC, yang keamanannya bergantung pada sulitnya masalah tersebut. Namun, bukan berarti semua enkripsi internet akan dibobol dengan cara yang sama: kriptografi simetris dan fungsi hash terdampak secara berbeda, dan langkah seperti penggunaan kunci yang lebih panjang sedang dipertimbangkan.
 
 Lebih parah lagi, ada metode serangan yang disebut "Harvest Now, Decrypt Later (Curi data sekarang dan simpan, dekripsi nanti saat kriptografi dapat dipecahkan)". Data yang perlu dirahasiakan selama beberapa dekade, seperti informasi rahasia negara, kekayaan intelektual perusahaan, dan informasi biometrik individu, mungkin telah menjadi sasaran pencurian dengan premis bahwa mereka akan didekripsi di masa depan.
 
-Untuk mengatasi krisis yang belum pernah terjadi sebelumnya ini, kriptografer dan lembaga penelitian di seluruh dunia mengerahkan seluruh upaya untuk mengembangkan teknologi kriptografi generasi berikutnya yang dapat mempertahankan keamanan dari serangan komputer kuantum, yaitu **Kriptografi Pasca-Kuantum (PQC: Post-Quantum [Crypto](https://kenji.blog/id/p/cryptocurrency-and-bitcoin/)graphy)** . Artikel ini akan menjelaskan secara rinci mulai dari dasar-dasar PQC, mekanisme algoritma utama, hingga tren standardisasi global terbaru yang didorong oleh Institut Nasional Standar dan Teknologi AS (NIST).
+Untuk mengatasi krisis yang belum pernah terjadi sebelumnya ini, kriptografer dan lembaga penelitian di seluruh dunia mengerahkan seluruh upaya untuk mengembangkan teknologi kriptografi generasi berikutnya yang dapat mempertahankan keamanan dari serangan komputer kuantum, yaitu **Kriptografi Pasca-Kuantum (PQC: Post-Quantum Cryptography)** . Artikel ini akan menjelaskan secara rinci mulai dari dasar-dasar PQC, mekanisme algoritma utama, hingga tren standardisasi global terbaru yang didorong oleh Institut Nasional Standar dan Teknologi AS (NIST).
 
 ---
 
 ## Apa itu Kriptografi Pasca-Kuantum (PQC)?
 
-Kriptografi Pasca-Kuantum (Post-Quantum [Crypto](https://kenji.blog/id/p/cryptocurrency-and-bitcoin/)graphy, PQC) adalah istilah umum untuk algoritma kriptografi yang dirancang agar dapat beroperasi di komputer klasik yang ada, namun tetap tahan terhadap serangan oleh komputer kuantum skala besar di masa depan (seperti Algoritma Shor).
+Kriptografi Pasca-Kuantum (Post-Quantum Cryptography, PQC) adalah istilah umum untuk algoritma kriptografi yang dirancang agar dapat beroperasi di komputer klasik yang ada, namun tetap tahan terhadap serangan oleh komputer kuantum skala besar di masa depan (seperti Algoritma Shor).
 
-Teknologi yang sering dibingungkan adalah "Kriptografi Kuantum (Quantum [Crypto](https://kenji.blog/id/p/cryptocurrency-and-bitcoin/)graphy)" dan "Distribusi Kunci Kuantum (QKD)", namun ini adalah pendekatan yang sama sekali berbeda. Kriptografi Kuantum (QKD) adalah teknologi berbasis perangkat keras yang menggunakan hukum fisika mekanika kuantum (seperti sifat di mana status berubah saat diamati) untuk membuat penyadapan di jalur komunikasi tidak mungkin secara fisik. Ini membutuhkan serat optik khusus atau peralatan khusus, dan memiliki tantangan seperti biaya implementasi serta batasan jarak.
+Distribusi kunci kuantum (QKD) menggunakan keadaan kuantum untuk membantu dua pihak membentuk kunci bersama. Dengan asumsi protokol terpenuhi, gangguan pada sinyal kuantum dapat mengungkap sebagian upaya penyadapan. Namun dalam praktiknya QKD tidak membuat penyadapan selalu mustahil secara fisik: kelemahan perangkat dan serangan saluran samping dapat lolos dari deteksi, dan kanal komunikasi klasik harus diautentikasi. QKD juga memerlukan peralatan khusus dan sering kali serat optik khusus, dengan kendala biaya dan jarak. Lihat [penjelasan NIST](https://www.nist.gov/cybersecurity-and-privacy/what-quantum-cryptography).
 
-Di sisi lain, **PQC adalah teknologi kriptografi berbasis perangkat lunak yang murni berdasar pada "matematika"** . Oleh karena itu, ia dapat diintegrasikan sebagai pembaruan perangkat software ke infrastruktur internet yang ada, server, ponsel pintar, peramban, dan lainnya, sehingga memiliki penerapan yang sangat tinggi dalam dunia nyata. Perusahaan TI dan lembaga pemerintah di seluruh dunia kini menganggap penting dan mendesak untuk menggantikan (migrasi) [RSA](https://kenji.blog/id/p/modern-cryptography-public-key-hash-signature/) dan [ECC](/id/p/elliptic-curve-cryptography-math-cpp/) yang saat ini digunakan dengan PQC ini.
+Sebaliknya, PQC mencakup algoritma kriptografi yang dirancang untuk berjalan pada komputer klasik. Algoritma ini dapat diterapkan dalam perangkat lunak, perangkat keras, atau keduanya; jalur migrasi bergantung pada produk dan lingkungannya. Dukungan PQC pada infrastruktur, server, ponsel, dan peramban yang ada memerlukan pemeriksaan kompatibilitas protokol, pustaka, dan modul kriptografi, selain pembaruan perangkat lunak bila diperlukan. Fungsi kunci publik berbasis RSA atau ECC dimigrasikan ke PQC sesuai kasus penggunaannya.
 
 ---
 
@@ -54,7 +53,7 @@ graph LR
     style PQC fill:#f9f,stroke:#333,stroke-width:2px
 ```
 
-### 1. Kriptografi Berbasis Kisi (Lattice-based [Crypto](https://kenji.blog/id/p/cryptocurrency-and-bitcoin/)graphy)
+### 1. Kriptografi Berbasis Kisi (Lattice-based Cryptography)
 
 Saat ini, "kriptografi kisi" adalah yang paling menjanjikan dan menjadi arus utama di bidang PQC. Kriptografi kisi mendasarkan keamanannya pada masalah titik-titik yang tersusun teratur (titik kisi) dalam ruang multidimensi. Masalah yang terkenal termasuk "Masalah Vektor Terpendek (SVP: Shortest Vector Problem)" dan "Masalah Pembelajaran dengan Kesalahan (LWE: Learning With Errors)".
 
@@ -68,7 +67,7 @@ Bayangkan titik-titik yang tak terhitung jumlahnya tersusun dalam pola kisi dala
 
 Sebagian besar algoritma yang saat ini distandarisasi oleh NIST (seperti ML-KEM dan ML-DSA) mengadopsi kriptografi berbasis kisi ini.
 
-### 2. Kriptografi Berbasis Hash (Hash-based [Crypto](https://kenji.blog/id/p/cryptocurrency-and-bitcoin/)graphy)
+### 2. Kriptografi Berbasis Hash (Hash-based Cryptography)
 
 Kriptografi berbasis hash adalah algoritma PQC yang dikhususkan untuk tanda tangan digital. Keamanannya murni bergantung pada ketahanan terhadap benturan dan fungsi satu arah dari "fungsi hash kriptografis" yang aman, seperti SHA-2 atau SHA-3.
 
@@ -86,7 +85,7 @@ Ini dimulai dengan skema tanda tangan sekali pakai (one-time signature) yang dis
 
 NIST menstandarisasi "SLH-DSA (sebelumnya SPHINCS+)" sebagai tanda tangan berbasis hash yang stateless.
 
-### 3. Kriptografi Berbasis Polinomial Multivariabel (Multivariate [Crypto](https://kenji.blog/id/p/cryptocurrency-and-bitcoin/)graphy)
+### 3. Kriptografi Berbasis Polinomial Multivariabel (Multivariate Cryptography)
 
 Kriptografi polinomial multivariabel mendasarkan keamanannya pada kesulitan menyelesaikan sistem polinomial kuadratik yang memiliki banyak variabel (Masalah MQ: Multivariate Quadratic problem). Masalah ini diketahui merupakan NP-hard.
 
@@ -101,7 +100,7 @@ Pengirim membuat ciphertext (tanda tangan) dengan mensubstitusikan plaintext (at
 - Ukuran kunci publik sangat besar (bisa mencapai puluhan hingga ratusan kilobyte).
 - Di masa lalu, beberapa algoritma yang menonjol (seperti Rainbow) telah dipecahkan oleh serangan klasik, sehingga sedikit lebih sulit untuk membangun kepercayaan terhadap keamanannya dibandingkan dengan metode lain.
 
-### 4. Kriptografi Berbasis Kode (Code-based [Crypto](https://kenji.blog/id/p/cryptocurrency-and-bitcoin/)graphy)
+### 4. Kriptografi Berbasis Kode (Code-based Cryptography)
 
 Kriptografi berbasis kode adalah penerapan teori "kode koreksi kesalahan" yang digunakan untuk memperbaiki kesalahan di jalur komunikasi ke dalam kriptografi. "Kriptografi McEliece" yang diusulkan pada tahun 1978 adalah yang paling terkenal, dan merupakan salah satu yang tertua di PQC.
 
@@ -126,7 +125,7 @@ Pada tahun 2024, NIST akhirnya mengumumkan tiga algoritma berikut sebagai Standa
 ### Standar FIPS yang Ditetapkan (2024)
 
 1. **FIPS 203: ML-KEM (sebelumnya: CRYSTALS-Kyber)** 
-   - **Tujuan:** Mekanisme Enkapsulasi Kunci (KEM) / Enkripsi dan Pembagian Kunci
+   - **Tujuan:** Mekanisme enkapsulasi kunci (KEM) / Pembentukan rahasia bersama
    - **Teknologi Dasar:** Kriptografi Kisi (Module-LWE)
    - **Karakteristik:** Menawarkan keseimbangan yang sangat baik antara ukuran kunci dan kecepatan, dan berfungsi sebagai pembagian kunci PQC default untuk penggunaan internet umum seperti komunikasi Web (TLS) dan aplikasi pesan yang aman.
 
@@ -142,8 +141,7 @@ Pada tahun 2024, NIST akhirnya mengumumkan tiga algoritma berikut sebagai Standa
 
 ### Mengejar Keragaman Lebih Lanjut
 
-Meskipun NIST telah menyelesaikan proses standardisasi awal, mereka terus mencari algoritma tambahan. Mengingat bahwa standarnya cenderung "kriptografi kisi", memastikan **Keragaman Kripto ([Crypto](https://kenji.blog/id/p/cryptocurrency-and-bitcoin/) Diversity)** dianggap sangat penting. Evaluasi kriptografi berbasis kode dan lainnya sedang berlangsung sebagai standar cadangan untuk pembagian kunci, dan fondasi PQC akan menjadi lebih kuat di masa depan.
-
+Pada Maret 2025, NIST memilih HQC sebagai KEM tambahan untuk melengkapi ML-KEM berbasis kisi; standar FIPS untuk HQC masih dikembangkan. FALCON juga sedang dikembangkan sebagai FIPS 206. Pada Oktober 2026, NIST menerbitkan IR 8547, peta jalan transisi yang secara bertahap menghapus algoritma rentan terhadap komputasi kuantum dari standar NIST pada 2035, dengan migrasi lebih awal untuk sistem berisiko tinggi. Lihat [status PQC NIST](https://csrc.nist.gov/projects/post-quantum-cryptography) dan [ringkasan IR 8547](https://csrc.nist.gov/News/2026/transition-to-pqc-standards-nist-ir-8547).
 ---
 
 ## Skenario dan Tantangan Migrasi PQC: Pentingnya "Agility Kripto"
@@ -156,9 +154,9 @@ Karena algoritma PQC masih baru, mereka belum melalui "ujian waktu" seperti krip
 
 ### Mencapai Agility Kripto (Kelincahan Kriptografi)
 
-Hal terpenting yang perlu disadari oleh perusahaan dan pengembang sistem ke depan adalah memastikan **"Agility Kripto ([Crypto](https://kenji.blog/id/p/cryptocurrency-and-bitcoin/)-Agility)"** . Desain arsitektur yang fleksibel yang memungkinkan algoritma kriptografi untuk dipertukarkan atau diperbarui dengan cepat tanpa menghentikan sistem saat cacat ditemukan pada algoritma atau standar baru muncul sangatlah penting.
+Hal terpenting yang perlu disadari oleh perusahaan dan pengembang sistem ke depan adalah memastikan **"Agility Kripto (Crypto-Agility)"** . Desain arsitektur yang fleksibel yang memungkinkan algoritma kriptografi untuk dipertukarkan atau diperbarui dengan cepat tanpa menghentikan sistem saat cacat ditemukan pada algoritma atau standar baru muncul sangatlah penting.
 
-Langkah pertama yang penting menuju migrasi PQC adalah membuat Inventaris Kriptografi (CBOM: [Crypto](https://kenji.blog/id/p/cryptocurrency-and-bitcoin/)graphy Bill of Materials) untuk memahami secara akurat "di mana", "kriptografi apa", dan "untuk tujuan apa" ia digunakan di dalam sistem internal.
+Langkah pertama yang penting menuju migrasi PQC adalah membuat Inventaris Kriptografi (CBOM: Cryptography Bill of Materials) untuk memahami secara akurat "di mana", "kriptografi apa", dan "untuk tujuan apa" ia digunakan di dalam sistem internal.
 
 ---
 

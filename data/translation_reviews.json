@@ -97647,6 +97647,138 @@
       "evidence": "docs/translation-review/post/hasse/review.json",
       "evidenceHash": "f8a4361988a595f52fc7e10a2f54be14ec81e920458298eb6946dfa6d1d3ec8c",
       "scopeIncomplete": true
+    },
+    "post/post-quantum-cryptography/index.ar.md": {
+      "source": "post/post-quantum-cryptography/index.md",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "35a67ec306dfef3352217f3e7971188ada3a9dd6a9a49c03536d25a7181dfb11",
+      "translationHash": "5c4a8cbd356e48b2ae24379c041b7467b77ed4bb9e9c20b7059e707cebe7482e",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/post-quantum-cryptography/review.json",
+      "evidenceHash": "aaa2ca97575b027e572698a0187ec8296a0ca253facf599e002771f719edcbed",
+      "scopeIncomplete": true
+    },
+    "post/post-quantum-cryptography/index.de.md": {
+      "source": "post/post-quantum-cryptography/index.md",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "35a67ec306dfef3352217f3e7971188ada3a9dd6a9a49c03536d25a7181dfb11",
+      "translationHash": "573eb5e0af1e0d4dc6660f480c975253ca3a1ab08d90642cb10d77748f002a9e",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/post-quantum-cryptography/review.json",
+      "evidenceHash": "02b153a1cbf15eb149e744a3d200f7d5f9fddbfa1cea0d8ee8abaeefcc6d8d61",
+      "scopeIncomplete": true
+    },
+    "post/post-quantum-cryptography/index.en.md": {
+      "source": "post/post-quantum-cryptography/index.md",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "35a67ec306dfef3352217f3e7971188ada3a9dd6a9a49c03536d25a7181dfb11",
+      "translationHash": "5a7a9a15c33f471d6fdac253432085a4e62a8c51703230dbb432a49d23fd8ca8",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/post-quantum-cryptography/review.json",
+      "evidenceHash": "d12f6e503a40f6ea313f5970a727259c597ee9fe88a5f4d10174c10d5c3cbfa1",
+      "scopeIncomplete": true
+    },
+    "post/post-quantum-cryptography/index.es.md": {
+      "source": "post/post-quantum-cryptography/index.md",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "35a67ec306dfef3352217f3e7971188ada3a9dd6a9a49c03536d25a7181dfb11",
+      "translationHash": "3b4ad2c7d592fd0907eaa39532d075a09747edf0fce5adc39de1819a331df657",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/post-quantum-cryptography/review.json",
+      "evidenceHash": "ffb2acda26ff2b280ed5b3983fb95184c10de9b0637d3619271116ba31bda3bd",
+      "scopeIncomplete": true
+    },
+    "post/post-quantum-cryptography/index.fr.md": {
+      "source": "post/post-quantum-cryptography/index.md",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "35a67ec306dfef3352217f3e7971188ada3a9dd6a9a49c03536d25a7181dfb11",
+      "translationHash": "a5350c4526fe2b6c0082afcf130de6e1701c5c3b8f9638e2e3c3e1b03cc1dba8",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/post-quantum-cryptography/review.json",
+      "evidenceHash": "564740f94c398de609a21b957598ae08c05429a4d872dc837f33f524b9274695",
+      "scopeIncomplete": true
+    },
+    "post/post-quantum-cryptography/index.hi.md": {
+      "source": "post/post-quantum-cryptography/index.md",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "35a67ec306dfef3352217f3e7971188ada3a9dd6a9a49c03536d25a7181dfb11",
+      "translationHash": "7f9cd1e45d167f690f64e0d983fe886843770c6c6276e643c18cbe9cc1f5ba4d",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/post-quantum-cryptography/review.json",
+      "evidenceHash": "0fcfe985ee11d43ecf9ecb1748ac3da8df5b929f462c77fc5404788a2d38ff56",
+      "scopeIncomplete": true
+    },
+    "post/post-quantum-cryptography/index.id.md": {
+      "source": "post/post-quantum-cryptography/index.md",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "35a67ec306dfef3352217f3e7971188ada3a9dd6a9a49c03536d25a7181dfb11",
+      "translationHash": "a3170c3f7aca49e74a5b912e80a15cf3c9994dffefd0290a1f993dc48d8d7be4",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/post-quantum-cryptography/review.json",
+      "evidenceHash": "da9079ecfdd86f65faf3e7f732e2fb967d9c8789c521aecc77e9b0523da24f61",
+      "scopeIncomplete": true
+    },
+    "post/post-quantum-cryptography/index.ko.md": {
+      "source": "post/post-quantum-cryptography/index.md",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "35a67ec306dfef3352217f3e7971188ada3a9dd6a9a49c03536d25a7181dfb11",
+      "translationHash": "5643e2a9baa0d7de8f24c21aedd828c25970b6d315134eaa9e8957f303ecf9b6",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/post-quantum-cryptography/review.json",
+      "evidenceHash": "66885994c4ff2a0079bb6d96ee99e2e2e69c73d851e1e60e0da8ba6d2b9f9a50",
+      "scopeIncomplete": true
+    },
+    "post/post-quantum-cryptography/index.pt.md": {
+      "source": "post/post-quantum-cryptography/index.md",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "35a67ec306dfef3352217f3e7971188ada3a9dd6a9a49c03536d25a7181dfb11",
+      "translationHash": "26d0266ce3916a52a86cf6f0e4d9f55596ae84a629257471b1c4d65531947d57",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/post-quantum-cryptography/review.json",
+      "evidenceHash": "c528eef65e1bc21b00573cf00edab8c549587a60c7eaa91c9c0b306b0f6276d7",
+      "scopeIncomplete": true
+    },
+    "post/post-quantum-cryptography/index.ru.md": {
+      "source": "post/post-quantum-cryptography/index.md",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "35a67ec306dfef3352217f3e7971188ada3a9dd6a9a49c03536d25a7181dfb11",
+      "translationHash": "aab076090358f1d439f9e2469c56921b22f6054b51230ea2e58fbd991eef1943",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/post-quantum-cryptography/review.json",
+      "evidenceHash": "bc488b06f6c94a917e7a77c230af30fae10023820dafe65c3b9fd9c772f65b4e",
+      "scopeIncomplete": true
+    },
+    "post/post-quantum-cryptography/index.zh-cn.md": {
+      "source": "post/post-quantum-cryptography/index.md",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "35a67ec306dfef3352217f3e7971188ada3a9dd6a9a49c03536d25a7181dfb11",
+      "translationHash": "50b205334165225f9f32f00034cac082502030cf2574574442564a03c2b6904b",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/post-quantum-cryptography/review.json",
+      "evidenceHash": "2a5fc825165827f0d516e0162a3dcec316774a8b3b0773a3d024ea35f32f6c6c",
+      "scopeIncomplete": true
+    },
+    "post/post-quantum-cryptography/index.zh-tw.md": {
+      "source": "post/post-quantum-cryptography/index.md",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "35a67ec306dfef3352217f3e7971188ada3a9dd6a9a49c03536d25a7181dfb11",
+      "translationHash": "34564573e416838b2f17e9c6b2ced7ae35d5467551a8e00f616b9050cec814ba",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/post-quantum-cryptography/review.json",
+      "evidenceHash": "76bb2756d32da85affeae7fa968111e8c38ef62cfb580594004dccc1a34afa1e",
+      "scopeIncomplete": true
     }
   },
   "updatedAt": "2026-12-26"

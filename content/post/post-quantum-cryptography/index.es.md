@@ -1,41 +1,24 @@
 ---
-
-
-
-
-
-
-
-
 title: '【PQC】La amenaza de los ordenadores cuánticos y el panorama completo de la criptografía postcuántica de próxima generación'
 date: "2026-09-24T19:44:38+09:00"
 slug: "post-quantum-cryptography"
 tags: ["Criptografía", "PQC", "Seguridad", "Tecnología de próxima generación"]
 image: "eyecatch.jpg"
-date: 2026-09-05T22:09:22+09:00
 categories: ["math-cryptography-quantum"]
 description: 'La criptografía de clave pública enfrenta el riesgo de ser descifrada en el futuro debido a la aplicación práctica de los ordenadores cuánticos. Este artículo detalla el funcionamiento y la importancia de la ''Criptografía Postcuántica (PQC)'', una tecnología de seguridad de próxima generación que se está desarrollando para contrarrestar esta amenaza (el problema Y2Q).'
 ---
 
-
-
-
-
-
-
-
-
 ## Introducción: La "amenaza" de las computadoras cuánticas a la criptografía
 
-En la actualidad, gran parte de nuestras comunicaciones diarias en Internet (como los pagos bancarios en línea, la navegación web (HTTPS), los mensajes en aplicaciones de mensajería, el [blockchain](/es/p/blockchain-technology-smart-contract-distributed-ledger/) y las transacciones de criptomonedas) están protegidas por una tecnología llamada "criptografía de clave pública". Específicamente, algoritmos como [RSA](https://kenji.blog/es/p/modern-cryptography-public-key-hash-signature/) y la criptografía de curva elíptica ([ECC](/es/p/elliptic-curve-cryptography-math-cpp/)) constituyen la base fundamental que sustenta la fiabilidad de nuestra sociedad digital moderna.
+En HTTPS y en algunos sistemas de pagos y mensajería en línea, la criptografía de clave pública ayuda a autenticar a la otra parte o a establecer una clave compartida. Después se derivan claves de sesión y, por lo general, los datos se protegen con criptografía simétrica, más eficiente. Los sistemas de clave pública como RSA y la [criptografía de curva elíptica (ECC)](/es/p/elliptic-curve-cryptography-math-cpp/) siguen siendo componentes importantes del mundo digital.
 
 Estos sistemas criptográficos basan su seguridad en problemas matemáticos difíciles, como la "factorización de enteros gigantes" y el "problema del logaritmo discreto", cuya resolución tomaría un tiempo astronómico para las computadoras clásicas actuales (incluyendo las supercomputadoras). Sin embargo, cuando se materialice el rápido progreso reciente y las **"computadoras cuánticas"** se vuelvan prácticas, esta premisa se verá alterada desde sus cimientos.
 
-En 1994, Peter Shor publicó el "[Algoritmo de Shor](https://kenji.blog/es/p/quantum-computing-shors-algorithm/)", demostrando matemáticamente que una computadora cuántica con suficiente capacidad puede resolver la factorización de enteros y los problemas de logaritmos discretos en muy poco tiempo. Esto significa el riesgo (conocido como Y2Q: Years to Quantum, o el problema Q-Day) de que toda la comunicación cifrada que protege la Internet actual sea descifrada en el futuro.
+En 1994, Peter Shor mostró que [su algoritmo](/es/p/quantum-computing-shors-algorithm/) puede resolver eficientemente la factorización de enteros y los logaritmos discretos con un ordenador cuántico suficientemente grande y tolerante a fallos. Esto amenaza los sistemas de cifrado de clave pública y de firma como RSA y ECC, cuya seguridad depende de la dificultad de esos problemas. No significa que todo el cifrado de Internet vaya a romperse del mismo modo: la criptografía simétrica y las funciones hash se ven afectadas de otra manera, y se estudian medidas como ampliar las claves.
 
 Aún más grave es la existencia de una técnica de ataque llamada "Cosechar ahora, descifrar después" (Harvest Now, Decrypt Later), en la cual los datos se roban y almacenan hoy para descifrarlos en el futuro cuando la tecnología lo permita. Los datos que requieren mantenerse confidenciales durante décadas, como la información clasificada del estado, la propiedad intelectual corporativa y la información biométrica personal, ya podrían ser objeto de robo con la premisa de ser descifrados en el futuro.
 
-Para hacer frente a esta crisis sin precedentes, criptógrafos e institutos de investigación de todo el mundo están aunando esfuerzos para desarrollar una tecnología criptográfica de próxima generación que pueda mantener la seguridad incluso contra ataques de computadoras cuánticas: la **Criptografía Post-Cuántica (PQC: Post-Quantum [Crypto](https://kenji.blog/es/p/cryptocurrency-and-bitcoin/)graphy)**. En este artículo, explicaremos en detalle desde los fundamentos de la PQC hasta cómo funcionan sus principales algoritmos, así como las últimas tendencias de estandarización global impulsadas por el Instituto Nacional de Estándares y Tecnología de los Estados Unidos (NIST).
+Para hacer frente a esta crisis sin precedentes, criptógrafos e institutos de investigación de todo el mundo están aunando esfuerzos para desarrollar una tecnología criptográfica de próxima generación que pueda mantener la seguridad incluso contra ataques de computadoras cuánticas: la **Criptografía Post-Cuántica (PQC: Post-Quantum Cryptography)**. En este artículo, explicaremos en detalle desde los fundamentos de la PQC hasta cómo funcionan sus principales algoritmos, así como las últimas tendencias de estandarización global impulsadas por el Instituto Nacional de Estándares y Tecnología de los Estados Unidos (NIST).
 
 ---
 
@@ -43,9 +26,9 @@ Para hacer frente a esta crisis sin precedentes, criptógrafos e institutos de i
 
 La Criptografía Post-Cuántica (PQC) es un término general para los algoritmos criptográficos diseñados para funcionar en las computadoras clásicas existentes y, al mismo tiempo, ser resistentes a ataques de las computadoras cuánticas a gran escala que surgirán en el futuro (como el algoritmo de Shor).
 
-A menudo se confunde con tecnologías como la "Criptografía Cuántica" y la "Distribución Cuántica de Claves (QKD)", pero estos son enfoques completamente diferentes. La Criptografía Cuántica (QKD) es una tecnología basada en hardware que utiliza las leyes de la física cuántica (como la propiedad de que la observación altera el estado) para hacer que las escuchas clandestinas en la ruta de comunicación sean físicamente imposibles. Requiere fibra óptica dedicada y equipo especial, lo que presenta desafíos en términos de costos de implementación y limitaciones de distancia.
+La distribución cuántica de claves (QKD) utiliza estados cuánticos para ayudar a dos partes a establecer una clave compartida. Bajo los supuestos del protocolo, la interferencia con las señales cuánticas puede revelar algunos intentos de escucha. Sin embargo, la QKD no hace que la escucha sea físicamente imposible en todos los casos reales: los defectos de los dispositivos y los ataques por canales laterales pueden eludir la detección, y el canal clásico debe autenticarse. También requiere equipos especializados y, a menudo, fibra dedicada, con límites de coste y distancia. Véase la [introducción de NIST](https://www.nist.gov/cybersecurity-and-privacy/what-quantum-cryptography).
 
-Por otro lado, **la PQC es una tecnología criptográfica basada en software fundamentada puramente en "matemáticas"**. Por lo tanto, puede incorporarse como actualizaciones de software en la infraestructura de Internet existente, servidores, teléfonos inteligentes, navegadores, etc., lo que la hace altamente aplicable en el mundo real. Las empresas de TI y las agencias gubernamentales de todo el mundo consideran urgente reemplazar (migrar) los actuales [RSA](https://kenji.blog/es/p/modern-cryptography-public-key-hash-signature/) y [ECC](/es/p/elliptic-curve-cryptography-math-cpp/) por esta PQC.
+La PQC, en cambio, reúne algoritmos criptográficos diseñados para ejecutarse en ordenadores clásicos. Pueden implementarse en software, en hardware o en ambos; la ruta de migración depende del producto y del entorno. Para incorporar PQC a la infraestructura, los servidores, los teléfonos y los navegadores existentes, además de actualizar software, hay que comprobar la compatibilidad de protocolos, bibliotecas y módulos criptográficos. La migración de funciones de clave pública basadas en RSA o ECC se realiza según cada caso de uso.
 
 ---
 
@@ -72,7 +55,7 @@ graph LR
     style PQC fill:#f9f,stroke:#333,stroke-width:2px
 ```
 
-### 1. Criptografía basada en retículos (Lattice-based [Crypto](https://kenji.blog/es/p/cryptocurrency-and-bitcoin/)graphy)
+### 1. Criptografía basada en retículos (Lattice-based Cryptography)
 
 Actualmente, la criptografía basada en retículos es la más prometedora y predominante en el campo de la PQC. Su seguridad se fundamenta en problemas relacionados con puntos dispuestos regularmente (puntos de retículo) en espacios multidimensionales. Problemas famosos incluyen el "Problema del Vector Más Corto (SVP)" y el "Aprendizaje con Errores (LWE)".
 
@@ -86,7 +69,7 @@ Imagine innumerables puntos dispuestos como una cuadrícula (retículo) en un es
 
 Muchos de los algoritmos actualmente estandarizados por el NIST (como ML-KEM y ML-DSA) utilizan esta criptografía basada en retículos.
 
-### 2. Criptografía basada en hash (Hash-based [Crypto](https://kenji.blog/es/p/cryptocurrency-and-bitcoin/)graphy)
+### 2. Criptografía basada en hash (Hash-based Cryptography)
 
 La criptografía basada en hash es un algoritmo PQC especializado en firmas digitales. La base de su seguridad depende únicamente de la resistencia a colisiones y la unidireccionalidad de "funciones hash criptográficas" seguras como SHA-2 y SHA-3.
 
@@ -104,7 +87,7 @@ Comienza con un esquema de firma de un solo uso llamado "Firma de Lamport". Al a
 
 NIST ha estandarizado "SLH-DSA (anteriormente SPHINCS+)" como una firma basada en hash sin estado.
 
-### 3. Criptografía multivariante (Multivariate [Crypto](https://kenji.blog/es/p/cryptocurrency-and-bitcoin/)graphy)
+### 3. Criptografía multivariante (Multivariate Cryptography)
 
 La criptografía de polinomios multivariantes basa su seguridad en la dificultad de resolver un sistema de ecuaciones polinómicas cuadráticas simultáneas con múltiples variables (el problema MQ). Se sabe que este problema es NP-difícil.
 
@@ -119,7 +102,7 @@ El remitente crea un texto cifrado (firma) sustituyendo el texto sin formato (o 
 - El tamaño de la clave pública es muy grande (puede ser de decenas a cientos de kilobytes).
 - En el pasado, algoritmos prominentes (como Rainbow) han sido quebrados por ataques clásicos, lo que dificulta establecer la confianza en su seguridad en comparación con otros métodos.
 
-### 4. Criptografía basada en códigos (Code-based [Crypto](https://kenji.blog/es/p/cryptocurrency-and-bitcoin/)graphy)
+### 4. Criptografía basada en códigos (Code-based Cryptography)
 
 La criptografía basada en códigos aplica a la criptografía la teoría de los "códigos de corrección de errores" utilizados para corregir errores en las rutas de comunicación. El "criptosistema McEliece", propuesto en 1978, es el más famoso y uno de los más antiguos de la PQC.
 
@@ -144,7 +127,7 @@ En 2024, el NIST anunció finalmente los siguientes tres algoritmos como Estánd
 ### Estándares FIPS Promulgados (2024)
 
 1. **FIPS 203: ML-KEM (anteriormente CRYSTALS-Kyber)** 
-   - **Uso:** Mecanismo de encapsulación de claves (KEM) / Cifrado e intercambio de claves
+   - **Uso:** Mecanismo de encapsulación de claves (KEM) / Establecimiento de un secreto compartido
    - **Tecnología base:** Criptografía de retículos (Module-LWE)
    - **Características:** Excelente equilibrio entre tamaño de clave y velocidad. Actuará como el intercambio de claves PQC predeterminado en aplicaciones comunes de Internet, como la comunicación web (TLS) y las aplicaciones de mensajería segura.
 
@@ -160,8 +143,7 @@ En 2024, el NIST anunció finalmente los siguientes tres algoritmos como Estánd
 
 ### En busca de una mayor diversidad
 
-Si bien el NIST ha completado su proceso de estandarización inicial, continúa explorando más algoritmos. Debido a que el estándar está fuertemente sesgado hacia la "criptografía de retículos", se hace hincapié en asegurar la **"Diversidad Criptográfica" ([Crypto](https://kenji.blog/es/p/cryptocurrency-and-bitcoin/) Diversity)**. Se están evaluando métodos como la criptografía basada en códigos como estándares de respaldo para el intercambio de claves, lo que fortalecerá aún más la base de la PQC en el futuro.
-
+En marzo de 2025, NIST seleccionó HQC como KEM adicional para complementar ML-KEM, basado en retículas; el estándar FIPS de HQC sigue en desarrollo. FALCON también se está desarrollando como FIPS 206. En octubre de 2026, NIST publicó IR 8547, una hoja de ruta que prevé retirar gradualmente de sus estándares los algoritmos vulnerables a la computación cuántica antes de 2035, con una migración más temprana para los sistemas de alto riesgo. Véanse el [estado de PQC de NIST](https://csrc.nist.gov/projects/post-quantum-cryptography) y el [resumen de IR 8547](https://csrc.nist.gov/News/2026/transition-to-pqc-standards-nist-ir-8547).
 ---
 
 ## Escenarios y desafíos en la transición a PQC: La importancia de la "Agilidad Criptográfica"
@@ -172,11 +154,11 @@ Con el lanzamiento de las normas oficiales por parte del NIST, agencias gubernam
 
 Como los algoritmos PQC son nuevos, no han superado la "prueba del tiempo" en comparación con la criptografía clásica. Considerando el riesgo de posibles errores de implementación o el descubrimiento de nuevos métodos de ataque, se recomienda un **"enfoque híbrido"** durante el período de transición. Esto implica combinar criptografía existente probada (por ejemplo, ECDHE) con la nueva PQC (por ejemplo, ML-KEM) para el intercambio de claves. Actualmente, los principales navegadores y servicios en la nube están avanzando rápidamente en implementaciones de prueba de este método.
 
-### Lograr la Agilidad Criptográfica ([Crypto](https://kenji.blog/es/p/cryptocurrency-and-bitcoin/)-Agility)
+### Lograr la Agilidad Criptográfica (Crypto-Agility)
 
-Lo que las empresas y los desarrolladores de sistemas deben tener más presente en el futuro es asegurar la **"Agilidad Criptográfica" ([Crypto](https://kenji.blog/es/p/cryptocurrency-and-bitcoin/)-Agility)**. Es indispensable diseñar una arquitectura flexible que permita reemplazar y actualizar rápidamente los algoritmos criptográficos sin detener el sistema, en caso de que se descubran fallos en los algoritmos en el futuro o surjan nuevos estándares.
+Lo que las empresas y los desarrolladores de sistemas deben tener más presente en el futuro es asegurar la **"Agilidad Criptográfica" (Crypto-Agility)**. Es indispensable diseñar una arquitectura flexible que permita reemplazar y actualizar rápidamente los algoritmos criptográficos sin detener el sistema, en caso de que se descubran fallos en los algoritmos en el futuro o surjan nuevos estándares.
 
-El primer y crucial paso para la transición a PQC es la creación de un Inventario Criptográfico (CBOM: [Crypto](https://kenji.blog/es/p/cryptocurrency-and-bitcoin/)graphy Bill of Materials), que permita saber exactamente "dónde", "qué criptografía" y "con qué propósito" se está utilizando dentro de los sistemas de la empresa.
+El primer y crucial paso para la transición a PQC es la creación de un Inventario Criptográfico (CBOM: Cryptography Bill of Materials), que permita saber exactamente "dónde", "qué criptografía" y "con qué propósito" se está utilizando dentro de los sistemas de la empresa.
 
 ---
 

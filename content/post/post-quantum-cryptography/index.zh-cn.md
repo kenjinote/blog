@@ -4,32 +4,31 @@ date: "2026-09-24T19:44:38+09:00"
 slug: "post-quantum-cryptography"
 tags: ["密码技术", "PQC", "安全", "下一代技术"]
 image: "eyecatch.jpg"
-date: 2026-09-05T22:09:22+09:00
 categories: ["math-cryptography-quantum"]
 description: '随着量子计算机的实用化，公钥密码学在未来将面临被破解的风险。本文将详细讲解为应对这一威胁（Y2Q问题）而正在研发的下一代安全技术“抗量子计算密码学（PQC）”的原理及重要性。'
 ---
 
 ## 引言：量子计算机带来的密码技术“威胁”
 
-目前，我们在互联网上日常进行的通信——在线银行的支付、网站的浏览（HTTPS）、消息应用程序中的交流，乃至[区块链](/zh-cn/p/blockchain-technology-smart-contract-distributed-ledger/)和加密资产的交易——其中很大一部分都受到被称为“公钥密码学”的技术的保护。具体而言，[RSA](https://kenji.blog/zh-cn/p/modern-cryptography-public-key-hash-signature/)加密和椭圆曲线加密（[ECC](/zh-cn/p/elliptic-curve-cryptography-math-cpp/)）等算法，构成了支撑现代数字社会可靠性的根基。
+在HTTPS以及部分在线支付和消息系统中，公钥密码学用于帮助验证通信对方身份或建立共享密钥。随后会派生会话密钥，实际数据通常由效率更高的对称密码保护。RSA和[椭圆曲线密码学（ECC）](/zh-cn/p/elliptic-curve-cryptography-math-cpp/)等公钥方案仍是数字社会的重要基础。
 
 这些密码方式的安全性依据是“大数分解”和“离散对数问题”等数学难题，使用当前的经典计算机（包括超级计算机）去破解需要耗费天文数字般的时间。然而，随着近年来取得显著进展的 **“量子计算机”** 投入实际应用，这一前提将被彻底推翻。
 
-1994年彼得·肖尔（Peter Shor）发表的“肖尔算法”在数学上证明了，如果使用具备足够性能的量子计算机，就能在极短的时间内解决大数分解和离散对数问题。这意味着，目前保护互联网的加密通信在未来都面临着被破解的风险（这被称为 Y2Q：Years to Quantum，或 Q-Day 问题）。
+1994年，彼得·肖尔指出，在足够大型且具备容错能力的量子计算机上，[肖尔算法](/zh-cn/p/quantum-computing-shors-algorithm/)可以高效求解整数分解和离散对数问题。因此，RSA和ECC等安全性依赖这些问题难度的公钥加密与签名方案将面临威胁。但这并不意味着互联网上所有加密都会以相同方式被破解：对称密码和哈希函数受到的影响不同，增加密钥长度等措施也正在被考虑。
 
 更加严重的是存在一种被称为“Harvest Now, Decrypt Later（先窃取存储，待未来能破解时再解密）”的攻击手法。对于国家机密、企业知识产权、个人生物特征信息等需要保密几十年的数据，现在可能已经成为为了未来解密而被窃取的目标。
 
-为了应对这一前所未有的危机，全世界的密码学家和研究机构正全力以赴开发即使面对量子计算机的攻击也能保持安全的新一代密码技术—— **后量子密码学（PQC：Post-Quantum [Crypto](https://kenji.blog/zh-cn/p/cryptocurrency-and-bitcoin/)graphy）** 。本文将详细介绍PQC的基础、主要算法的机制，以及美国国家标准与技术研究院（NIST）推进的全球标准化最新动向。
+为了应对这一前所未有的危机，全世界的密码学家和研究机构正全力以赴开发即使面对量子计算机的攻击也能保持安全的新一代密码技术—— **后量子密码学（PQC：Post-Quantum Cryptography）** 。本文将详细介绍PQC的基础、主要算法的机制，以及美国国家标准与技术研究院（NIST）推进的全球标准化最新动向。
 
 ---
 
 ## 什么是后量子密码学（PQC）？
 
-后量子密码学（Post-Quantum [Crypto](https://kenji.blog/zh-cn/p/cryptocurrency-and-bitcoin/)graphy, PQC）是指设计为既能在现有的经典计算机上运行，又能够抵御未来出现的大规模量子计算机攻击（如肖尔算法等）的一类密码算法的总称。
+后量子密码学（Post-Quantum Cryptography, PQC）是指设计为既能在现有的经典计算机上运行，又能够抵御未来出现的大规模量子计算机攻击（如肖尔算法等）的一类密码算法的总称。
 
-常被混淆的技术有“量子密码学（Quantum [Crypto](https://kenji.blog/zh-cn/p/cryptocurrency-and-bitcoin/)graphy）”和“量子密钥分发（QKD）”，但它们是完全不同的路径。量子密码学（QKD）是利用量子力学的物理法则（如观测会改变状态的特性等），在物理层面上使通信路径上的窃听变得不可能的硬件基础技术。它需要专用的光纤和特殊设备，面临着导入成本和距离限制等挑战。
+量子密钥分发（QKD）利用量子态帮助双方建立共享密钥。在协议假设成立时，量子信号受到干扰可能暴露部分窃听行为。但在现实中，QKD并不能让窃听在所有情况下都在物理上不可能：设备缺陷和侧信道攻击可能绕过检测，而且经典通信信道必须经过认证。QKD还需要专用设备，通常也需要专用光纤，因此受到成本和距离限制。参见[NIST的介绍](https://www.nist.gov/cybersecurity-and-privacy/what-quantum-cryptography)。
 
-另一方面， **PQC说到底是基于“数学”的软件基础密码技术** 。因此，它作为软件更新集成到现有的互联网基础设施、服务器、智能手机和浏览器中是可行的，具有极高的现实社会适用性。全世界的IT企业和政府机构当前的当务之急是将目前使用的[RSA](https://kenji.blog/zh-cn/p/modern-cryptography-public-key-hash-signature/)或[ECC](/zh-cn/p/elliptic-curve-cryptography-math-cpp/)替换（迁移）为这种PQC。
+相比之下，PQC指设计为可在经典计算机上运行的密码算法。它们可以通过软件、硬件或两者结合实现，迁移路径取决于具体产品和环境。要在现有基础设施、服务器、手机和浏览器中支持PQC，除了软件更新，还需要检查协议、库和密码模块的兼容性。基于RSA或ECC的公钥功能应根据具体用途迁移到PQC。
 
 ---
 
@@ -56,7 +55,7 @@ graph LR
     style PQC fill:#f9f,stroke:#333,stroke-width:2px
 ```
 
-### 1. 基于格的密码（Lattice-based [Crypto](https://kenji.blog/zh-cn/p/cryptocurrency-and-bitcoin/)graphy）
+### 1. 基于格的密码（Lattice-based Cryptography）
 
 目前，在PQC领域最被看好且成为主流的是这种“基于格的密码”。[格密码](/zh-cn/p/lattice-based-cryptography-math-intuition/)的安全性基于多维空间中规则排列的点（格点）相关的问题。著名的问题包括“最短向量问题（SVP：Shortest Vector Problem）”和“LWE问题（Learning With Errors）”等。
 
@@ -70,7 +69,7 @@ graph LR
 
 目前NIST正在标准化的算法中，很多（如ML-KEM和ML-DSA）都采用了这种基于格的密码。
 
-### 2. 基于哈希的密码（Hash-based [Crypto](https://kenji.blog/zh-cn/p/cryptocurrency-and-bitcoin/)graphy）
+### 2. 基于哈希的密码（Hash-based Cryptography）
 
 基于哈希的密码是专注于数字签名的PQC算法。其安全性的基础仅仅依赖于安全的“密码学哈希函数”（如SHA-2或SHA-3）所具备的抗碰撞性和单向性。
 
@@ -88,7 +87,7 @@ graph LR
 
 NIST已将“SLH-DSA（旧称 SPHINCS+）”作为无状态哈希签名进行了标准化。
 
-### 3. 多变量多项式密码（Multivariate [Crypto](https://kenji.blog/zh-cn/p/cryptocurrency-and-bitcoin/)graphy）
+### 3. 多变量多项式密码（Multivariate Cryptography）
 
 多变量多项式密码的安全性依据是求解具有众多变量的非线性方程组系统（MQ问题：Multivariate Quadratic problem）的困难程度。已知该问题是NP困难的。
 
@@ -103,7 +102,7 @@ NIST已将“SLH-DSA（旧称 SPHINCS+）”作为无状态哈希签名进行了
 - 公钥尺寸非常大（有时可达数十至数百千字节）。
 - 过去曾出现过有力的算法（如Rainbow）被经典攻击攻破的案例，因此与其他方式相比，建立对其安全性的信任较为困难。
 
-### 4. 基于编码的密码（Code-based [Crypto](https://kenji.blog/zh-cn/p/cryptocurrency-and-bitcoin/)graphy）
+### 4. 基于编码的密码（Code-based Cryptography）
 
 基于编码的密码是将用于纠正通信路径上错误的“纠错码”理论应用到密码学中。1978年提出的“McEliece密码”最为著名，也是PQC中历史最悠久的算法之一。
 
@@ -128,7 +127,7 @@ NIST已将“SLH-DSA（旧称 SPHINCS+）”作为无状态哈希签名进行了
 ### 已制定的FIPS标准（2024年）
 
 1. **FIPS 203: ML-KEM（旧称: CRYSTALS-Kyber）** 
-   - **用途:** 密钥封装机制（KEM）／加密与密钥共享
+   - **用途:** 密钥封装机制（KEM）／建立共享秘密
    - **基础技术:** 基于格的密码（Module-LWE）
    - **特点:** 密钥尺寸和速度的平衡极佳，将作为Web通信（TLS）和安全消息应用程序等一般互联网用途中的默认PQC密钥共享机制。
 
@@ -144,8 +143,7 @@ NIST已将“SLH-DSA（旧称 SPHINCS+）”作为无状态哈希签名进行了
 
 ### 追求进一步的多样性
 
-尽管NIST完成了最初的标准化进程，但仍在继续探索更多的算法。尤其是由于标准过于偏向“基于格的密码”，因此确保 **算法的多样性（[Crypto](https://kenji.blog/zh-cn/p/cryptocurrency-and-bitcoin/) Diversity）** 被认为非常重要。作为密钥共享的备用标准，基于编码的密码等算法的评估正在推进中，预计未来PQC的基础将变得更加牢固。
-
+2025年3月，NIST选择HQC作为补充格基ML-KEM的额外KEM；HQC的FIPS标准仍在制定中。FALCON也正在作为FIPS 206制定。2026年10月，NIST发布了IR 8547迁移路线图，计划到2035年逐步将易受量子计算攻击的算法从NIST标准中移除，高风险系统应更早迁移。参见[NIST的PQC状态](https://csrc.nist.gov/projects/post-quantum-cryptography)和[IR 8547摘要](https://csrc.nist.gov/News/2026/transition-to-pqc-standards-nist-ir-8547)。
 ---
 
 ## 向PQC迁移的场景与挑战：“密码敏捷性”的重要性
@@ -156,11 +154,11 @@ NIST已将“SLH-DSA（旧称 SPHINCS+）”作为无状态哈希签名进行了
 
 因为PQC算法较新，与经典密码相比尚未经过“时间的考验”。考虑到实现中潜藏的缺陷或发现新攻击方法的风险，在过渡期建议采用 **“混合方式”** 。这是一种将现有且经过验证的密码（例如：ECDHE）与新型PQC（例如：ML-KEM）结合起来进行密钥交换的方法。目前，主流浏览器和云服务中这种方式的试验性导入正在快速推进。
 
-### 实现密码敏捷性（[Crypto](https://kenji.blog/zh-cn/p/cryptocurrency-and-bitcoin/)-Agility）
+### 实现密码敏捷性（Crypto-Agility）
 
-企业和系统开发者今后最应该意识到的是确保 **“密码敏捷性（[Crypto](https://kenji.blog/zh-cn/p/cryptocurrency-and-bitcoin/)-Agility）”** 。当未来算法被发现缺陷或出现新标准时，必须具备能够在不停止系统的情况下，迅速更换和更新密码算法的灵活架构设计。
+企业和系统开发者今后最应该意识到的是确保 **“密码敏捷性（Crypto-Agility）”** 。当未来算法被发现缺陷或出现新标准时，必须具备能够在不停止系统的情况下，迅速更换和更新密码算法的灵活架构设计。
 
-准确掌握自己系统内部“在哪里”、“使用了什么密码”、“为了什么目的”，从而制定密码材料清单（CBOM：[Crypto](https://kenji.blog/zh-cn/p/cryptocurrency-and-bitcoin/)graphy Bill of Materials），是迈向PQC迁移的重要第一步。
+准确掌握自己系统内部“在哪里”、“使用了什么密码”、“为了什么目的”，从而制定密码材料清单（CBOM：Cryptography Bill of Materials），是迈向PQC迁移的重要第一步。
 
 ---
 

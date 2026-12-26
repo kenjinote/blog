@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/post-quantum-cryptography/index.ar.md": {
+      "source": "post/post-quantum-cryptography/index.md",
+      "sourceHash": "35a67ec306dfef3352217f3e7971188ada3a9dd6a9a49c03536d25a7181dfb11",
+      "translationHash": "5c4a8cbd356e48b2ae24379c041b7467b77ed4bb9e9c20b7059e707cebe7482e",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "部分範囲のみ。公開鍵と共通鍵の役割、ショアの影響範囲、QKD、PQC実装形態、ML-KEM、NIST標準化状況を照合して修正。記事全体は未確認。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ショアの対象問題、QKD、古典通信路認証、PQC実装形態、ML-KEM/KEM、HQC、FALCON/FIPS 206の用語を対象節で照合。その他の用語は未確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "今回確認した説明範囲に数式はない。記事中の格子・符号理論などの説明は未確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "今回確認した段落にコードはない。Mermaid図を含む記事全体のコード・図の照合は未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "誤って暗号資産記事へ向いていたCrypto語リンクを除去し、ショアの記事とNIST一次資料へのリンクを各版で確認。その他の内部リンク、図中リンク、公開後の到達性は未確認。"
+        }
+      },
+      "summary": "ショアの影響範囲、QKDの実装上の条件、PQCの実装形態、ML-KEMの役割、NISTの標準化・移行状況を原文と各訳文で部分照合し、過大表現を修正。誤リンクと重複dateも整理。",
+      "limitations": [
+        "Codex (AI) による部分校閲。ネイティブ言語編集者による確認は未実施。",
+        "記事全体の意味・用語・数式・コード・リンクの照合、Mermaid描画確認と公開後確認は未完了。"
+      ]
+    },
+    "post/post-quantum-cryptography/index.de.md": {
+      "source": "post/post-quantum-cryptography/index.md",
+      "sourceHash": "35a67ec306dfef3352217f3e7971188ada3a9dd6a9a49c03536d25a7181dfb11",
+      "translationHash": "573eb5e0af1e0d4dc6660f480c975253ca3a1ab08d90642cb10d77748f002a9e",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "部分範囲のみ。公開鍵と共通鍵の役割、ショアの影響範囲、QKD、PQC実装形態、ML-KEM、NIST標準化状況を照合して修正。記事全体は未確認。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ショアの対象問題、QKD、古典通信路認証、PQC実装形態、ML-KEM/KEM、HQC、FALCON/FIPS 206の用語を対象節で照合。その他の用語は未確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "今回確認した説明範囲に数式はない。記事中の格子・符号理論などの説明は未確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "今回確認した段落にコードはない。Mermaid図を含む記事全体のコード・図の照合は未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "誤って暗号資産記事へ向いていたCrypto語リンクを除去し、ショアの記事とNIST一次資料へのリンクを各版で確認。その他の内部リンク、図中リンク、公開後の到達性は未確認。"
+        }
+      },
+      "summary": "ショアの影響範囲、QKDの実装上の条件、PQCの実装形態、ML-KEMの役割、NISTの標準化・移行状況を原文と各訳文で部分照合し、過大表現を修正。誤リンクと重複dateも整理。",
+      "limitations": [
+        "Codex (AI) による部分校閲。ネイティブ言語編集者による確認は未実施。",
+        "記事全体の意味・用語・数式・コード・リンクの照合、Mermaid描画確認と公開後確認は未完了。"
+      ]
+    },
+    "post/post-quantum-cryptography/index.en.md": {
+      "source": "post/post-quantum-cryptography/index.md",
+      "sourceHash": "35a67ec306dfef3352217f3e7971188ada3a9dd6a9a49c03536d25a7181dfb11",
+      "translationHash": "5a7a9a15c33f471d6fdac253432085a4e62a8c51703230dbb432a49d23fd8ca8",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "部分範囲のみ。公開鍵と共通鍵の役割、ショアの影響範囲、QKD、PQC実装形態、ML-KEM、NIST標準化状況を照合して修正。記事全体は未確認。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ショアの対象問題、QKD、古典通信路認証、PQC実装形態、ML-KEM/KEM、HQC、FALCON/FIPS 206の用語を対象節で照合。その他の用語は未確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "今回確認した説明範囲に数式はない。記事中の格子・符号理論などの説明は未確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "今回確認した段落にコードはない。Mermaid図を含む記事全体のコード・図の照合は未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "誤って暗号資産記事へ向いていたCrypto語リンクを除去し、ショアの記事とNIST一次資料へのリンクを各版で確認。その他の内部リンク、図中リンク、公開後の到達性は未確認。"
+        }
+      },
+      "summary": "ショアの影響範囲、QKDの実装上の条件、PQCの実装形態、ML-KEMの役割、NISTの標準化・移行状況を原文と各訳文で部分照合し、過大表現を修正。誤リンクと重複dateも整理。",
+      "limitations": [
+        "Codex (AI) による部分校閲。ネイティブ言語編集者による確認は未実施。",
+        "記事全体の意味・用語・数式・コード・リンクの照合、Mermaid描画確認と公開後確認は未完了。"
+      ]
+    },
+    "post/post-quantum-cryptography/index.es.md": {
+      "source": "post/post-quantum-cryptography/index.md",
+      "sourceHash": "35a67ec306dfef3352217f3e7971188ada3a9dd6a9a49c03536d25a7181dfb11",
+      "translationHash": "3b4ad2c7d592fd0907eaa39532d075a09747edf0fce5adc39de1819a331df657",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "部分範囲のみ。公開鍵と共通鍵の役割、ショアの影響範囲、QKD、PQC実装形態、ML-KEM、NIST標準化状況を照合して修正。記事全体は未確認。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ショアの対象問題、QKD、古典通信路認証、PQC実装形態、ML-KEM/KEM、HQC、FALCON/FIPS 206の用語を対象節で照合。その他の用語は未確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "今回確認した説明範囲に数式はない。記事中の格子・符号理論などの説明は未確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "今回確認した段落にコードはない。Mermaid図を含む記事全体のコード・図の照合は未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "誤って暗号資産記事へ向いていたCrypto語リンクを除去し、ショアの記事とNIST一次資料へのリンクを各版で確認。その他の内部リンク、図中リンク、公開後の到達性は未確認。"
+        }
+      },
+      "summary": "ショアの影響範囲、QKDの実装上の条件、PQCの実装形態、ML-KEMの役割、NISTの標準化・移行状況を原文と各訳文で部分照合し、過大表現を修正。誤リンクと重複dateも整理。",
+      "limitations": [
+        "Codex (AI) による部分校閲。ネイティブ言語編集者による確認は未実施。",
+        "記事全体の意味・用語・数式・コード・リンクの照合、Mermaid描画確認と公開後確認は未完了。"
+      ]
+    },
+    "post/post-quantum-cryptography/index.fr.md": {
+      "source": "post/post-quantum-cryptography/index.md",
+      "sourceHash": "35a67ec306dfef3352217f3e7971188ada3a9dd6a9a49c03536d25a7181dfb11",
+      "translationHash": "a5350c4526fe2b6c0082afcf130de6e1701c5c3b8f9638e2e3c3e1b03cc1dba8",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "部分範囲のみ。公開鍵と共通鍵の役割、ショアの影響範囲、QKD、PQC実装形態、ML-KEM、NIST標準化状況を照合して修正。記事全体は未確認。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ショアの対象問題、QKD、古典通信路認証、PQC実装形態、ML-KEM/KEM、HQC、FALCON/FIPS 206の用語を対象節で照合。その他の用語は未確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "今回確認した説明範囲に数式はない。記事中の格子・符号理論などの説明は未確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "今回確認した段落にコードはない。Mermaid図を含む記事全体のコード・図の照合は未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "誤って暗号資産記事へ向いていたCrypto語リンクを除去し、ショアの記事とNIST一次資料へのリンクを各版で確認。その他の内部リンク、図中リンク、公開後の到達性は未確認。"
+        }
+      },
+      "summary": "ショアの影響範囲、QKDの実装上の条件、PQCの実装形態、ML-KEMの役割、NISTの標準化・移行状況を原文と各訳文で部分照合し、過大表現を修正。誤リンクと重複dateも整理。",
+      "limitations": [
+        "Codex (AI) による部分校閲。ネイティブ言語編集者による確認は未実施。",
+        "記事全体の意味・用語・数式・コード・リンクの照合、Mermaid描画確認と公開後確認は未完了。"
+      ]
+    },
+    "post/post-quantum-cryptography/index.hi.md": {
+      "source": "post/post-quantum-cryptography/index.md",
+      "sourceHash": "35a67ec306dfef3352217f3e7971188ada3a9dd6a9a49c03536d25a7181dfb11",
+      "translationHash": "7f9cd1e45d167f690f64e0d983fe886843770c6c6276e643c18cbe9cc1f5ba4d",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "部分範囲のみ。公開鍵と共通鍵の役割、ショアの影響範囲、QKD、PQC実装形態、ML-KEM、NIST標準化状況を照合して修正。記事全体は未確認。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ショアの対象問題、QKD、古典通信路認証、PQC実装形態、ML-KEM/KEM、HQC、FALCON/FIPS 206の用語を対象節で照合。その他の用語は未確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "今回確認した説明範囲に数式はない。記事中の格子・符号理論などの説明は未確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "今回確認した段落にコードはない。Mermaid図を含む記事全体のコード・図の照合は未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "誤って暗号資産記事へ向いていたCrypto語リンクを除去し、ショアの記事とNIST一次資料へのリンクを各版で確認。その他の内部リンク、図中リンク、公開後の到達性は未確認。"
+        }
+      },
+      "summary": "ショアの影響範囲、QKDの実装上の条件、PQCの実装形態、ML-KEMの役割、NISTの標準化・移行状況を原文と各訳文で部分照合し、過大表現を修正。誤リンクと重複dateも整理。",
+      "limitations": [
+        "Codex (AI) による部分校閲。ネイティブ言語編集者による確認は未実施。",
+        "記事全体の意味・用語・数式・コード・リンクの照合、Mermaid描画確認と公開後確認は未完了。"
+      ]
+    },
+    "post/post-quantum-cryptography/index.id.md": {
+      "source": "post/post-quantum-cryptography/index.md",
+      "sourceHash": "35a67ec306dfef3352217f3e7971188ada3a9dd6a9a49c03536d25a7181dfb11",
+      "translationHash": "a3170c3f7aca49e74a5b912e80a15cf3c9994dffefd0290a1f993dc48d8d7be4",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "部分範囲のみ。公開鍵と共通鍵の役割、ショアの影響範囲、QKD、PQC実装形態、ML-KEM、NIST標準化状況を照合して修正。記事全体は未確認。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ショアの対象問題、QKD、古典通信路認証、PQC実装形態、ML-KEM/KEM、HQC、FALCON/FIPS 206の用語を対象節で照合。その他の用語は未確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "今回確認した説明範囲に数式はない。記事中の格子・符号理論などの説明は未確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "今回確認した段落にコードはない。Mermaid図を含む記事全体のコード・図の照合は未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "誤って暗号資産記事へ向いていたCrypto語リンクを除去し、ショアの記事とNIST一次資料へのリンクを各版で確認。その他の内部リンク、図中リンク、公開後の到達性は未確認。"
+        }
+      },
+      "summary": "ショアの影響範囲、QKDの実装上の条件、PQCの実装形態、ML-KEMの役割、NISTの標準化・移行状況を原文と各訳文で部分照合し、過大表現を修正。誤リンクと重複dateも整理。",
+      "limitations": [
+        "Codex (AI) による部分校閲。ネイティブ言語編集者による確認は未実施。",
+        "記事全体の意味・用語・数式・コード・リンクの照合、Mermaid描画確認と公開後確認は未完了。"
+      ]
+    },
+    "post/post-quantum-cryptography/index.ko.md": {
+      "source": "post/post-quantum-cryptography/index.md",
+      "sourceHash": "35a67ec306dfef3352217f3e7971188ada3a9dd6a9a49c03536d25a7181dfb11",
+      "translationHash": "5643e2a9baa0d7de8f24c21aedd828c25970b6d315134eaa9e8957f303ecf9b6",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "部分範囲のみ。公開鍵と共通鍵の役割、ショアの影響範囲、QKD、PQC実装形態、ML-KEM、NIST標準化状況を照合して修正。記事全体は未確認。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ショアの対象問題、QKD、古典通信路認証、PQC実装形態、ML-KEM/KEM、HQC、FALCON/FIPS 206の用語を対象節で照合。その他の用語は未確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "今回確認した説明範囲に数式はない。記事中の格子・符号理論などの説明は未確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "今回確認した段落にコードはない。Mermaid図を含む記事全体のコード・図の照合は未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "誤って暗号資産記事へ向いていたCrypto語リンクを除去し、ショアの記事とNIST一次資料へのリンクを各版で確認。その他の内部リンク、図中リンク、公開後の到達性は未確認。"
+        }
+      },
+      "summary": "ショアの影響範囲、QKDの実装上の条件、PQCの実装形態、ML-KEMの役割、NISTの標準化・移行状況を原文と各訳文で部分照合し、過大表現を修正。誤リンクと重複dateも整理。",
+      "limitations": [
+        "Codex (AI) による部分校閲。ネイティブ言語編集者による確認は未実施。",
+        "記事全体の意味・用語・数式・コード・リンクの照合、Mermaid描画確認と公開後確認は未完了。"
+      ]
+    },
+    "post/post-quantum-cryptography/index.pt.md": {
+      "source": "post/post-quantum-cryptography/index.md",
+      "sourceHash": "35a67ec306dfef3352217f3e7971188ada3a9dd6a9a49c03536d25a7181dfb11",
+      "translationHash": "26d0266ce3916a52a86cf6f0e4d9f55596ae84a629257471b1c4d65531947d57",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "部分範囲のみ。公開鍵と共通鍵の役割、ショアの影響範囲、QKD、PQC実装形態、ML-KEM、NIST標準化状況を照合して修正。記事全体は未確認。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ショアの対象問題、QKD、古典通信路認証、PQC実装形態、ML-KEM/KEM、HQC、FALCON/FIPS 206の用語を対象節で照合。その他の用語は未確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "今回確認した説明範囲に数式はない。記事中の格子・符号理論などの説明は未確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "今回確認した段落にコードはない。Mermaid図を含む記事全体のコード・図の照合は未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "誤って暗号資産記事へ向いていたCrypto語リンクを除去し、ショアの記事とNIST一次資料へのリンクを各版で確認。その他の内部リンク、図中リンク、公開後の到達性は未確認。"
+        }
+      },
+      "summary": "ショアの影響範囲、QKDの実装上の条件、PQCの実装形態、ML-KEMの役割、NISTの標準化・移行状況を原文と各訳文で部分照合し、過大表現を修正。誤リンクと重複dateも整理。",
+      "limitations": [
+        "Codex (AI) による部分校閲。ネイティブ言語編集者による確認は未実施。",
+        "記事全体の意味・用語・数式・コード・リンクの照合、Mermaid描画確認と公開後確認は未完了。"
+      ]
+    },
+    "post/post-quantum-cryptography/index.ru.md": {
+      "source": "post/post-quantum-cryptography/index.md",
+      "sourceHash": "35a67ec306dfef3352217f3e7971188ada3a9dd6a9a49c03536d25a7181dfb11",
+      "translationHash": "aab076090358f1d439f9e2469c56921b22f6054b51230ea2e58fbd991eef1943",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "部分範囲のみ。公開鍵と共通鍵の役割、ショアの影響範囲、QKD、PQC実装形態、ML-KEM、NIST標準化状況を照合して修正。記事全体は未確認。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ショアの対象問題、QKD、古典通信路認証、PQC実装形態、ML-KEM/KEM、HQC、FALCON/FIPS 206の用語を対象節で照合。その他の用語は未確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "今回確認した説明範囲に数式はない。記事中の格子・符号理論などの説明は未確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "今回確認した段落にコードはない。Mermaid図を含む記事全体のコード・図の照合は未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "誤って暗号資産記事へ向いていたCrypto語リンクを除去し、ショアの記事とNIST一次資料へのリンクを各版で確認。その他の内部リンク、図中リンク、公開後の到達性は未確認。"
+        }
+      },
+      "summary": "ショアの影響範囲、QKDの実装上の条件、PQCの実装形態、ML-KEMの役割、NISTの標準化・移行状況を原文と各訳文で部分照合し、過大表現を修正。誤リンクと重複dateも整理。",
+      "limitations": [
+        "Codex (AI) による部分校閲。ネイティブ言語編集者による確認は未実施。",
+        "記事全体の意味・用語・数式・コード・リンクの照合、Mermaid描画確認と公開後確認は未完了。"
+      ]
+    },
+    "post/post-quantum-cryptography/index.zh-cn.md": {
+      "source": "post/post-quantum-cryptography/index.md",
+      "sourceHash": "35a67ec306dfef3352217f3e7971188ada3a9dd6a9a49c03536d25a7181dfb11",
+      "translationHash": "50b205334165225f9f32f00034cac082502030cf2574574442564a03c2b6904b",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "部分範囲のみ。公開鍵と共通鍵の役割、ショアの影響範囲、QKD、PQC実装形態、ML-KEM、NIST標準化状況を照合して修正。記事全体は未確認。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ショアの対象問題、QKD、古典通信路認証、PQC実装形態、ML-KEM/KEM、HQC、FALCON/FIPS 206の用語を対象節で照合。その他の用語は未確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "今回確認した説明範囲に数式はない。記事中の格子・符号理論などの説明は未確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "今回確認した段落にコードはない。Mermaid図を含む記事全体のコード・図の照合は未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "誤って暗号資産記事へ向いていたCrypto語リンクを除去し、ショアの記事とNIST一次資料へのリンクを各版で確認。その他の内部リンク、図中リンク、公開後の到達性は未確認。"
+        }
+      },
+      "summary": "ショアの影響範囲、QKDの実装上の条件、PQCの実装形態、ML-KEMの役割、NISTの標準化・移行状況を原文と各訳文で部分照合し、過大表現を修正。誤リンクと重複dateも整理。",
+      "limitations": [
+        "Codex (AI) による部分校閲。ネイティブ言語編集者による確認は未実施。",
+        "記事全体の意味・用語・数式・コード・リンクの照合、Mermaid描画確認と公開後確認は未完了。"
+      ]
+    },
+    "post/post-quantum-cryptography/index.zh-tw.md": {
+      "source": "post/post-quantum-cryptography/index.md",
+      "sourceHash": "35a67ec306dfef3352217f3e7971188ada3a9dd6a9a49c03536d25a7181dfb11",
+      "translationHash": "34564573e416838b2f17e9c6b2ced7ae35d5467551a8e00f616b9050cec814ba",
+      "reviewedAt": "2026-12-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "部分範囲のみ。公開鍵と共通鍵の役割、ショアの影響範囲、QKD、PQC実装形態、ML-KEM、NIST標準化状況を照合して修正。記事全体は未確認。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ショアの対象問題、QKD、古典通信路認証、PQC実装形態、ML-KEM/KEM、HQC、FALCON/FIPS 206の用語を対象節で照合。その他の用語は未確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "今回確認した説明範囲に数式はない。記事中の格子・符号理論などの説明は未確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "今回確認した段落にコードはない。Mermaid図を含む記事全体のコード・図の照合は未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "誤って暗号資産記事へ向いていたCrypto語リンクを除去し、ショアの記事とNIST一次資料へのリンクを各版で確認。その他の内部リンク、図中リンク、公開後の到達性は未確認。"
+        }
+      },
+      "summary": "ショアの影響範囲、QKDの実装上の条件、PQCの実装形態、ML-KEMの役割、NISTの標準化・移行状況を原文と各訳文で部分照合し、過大表現を修正。誤リンクと重複dateも整理。",
+      "limitations": [
+        "Codex (AI) による部分校閲。ネイティブ言語編集者による確認は未実施。",
+        "記事全体の意味・用語・数式・コード・リンクの照合、Mermaid描画確認と公開後確認は未完了。"
+      ]
+    }
+  }
+}
