@@ -4,37 +4,37 @@
     "post/analog-computers-operational-amplifiers-differential-equations-continuous-computing/index.de.md": {
       "source": "post/analog-computers-operational-amplifiers-differential-equations-continuous-computing/index.ja.md",
       "sourceHash": "1efc7e026408df4db6d2b2d8825ae8807522f5504846e8c52bfd1534bc8f3451",
-      "translationHash": "b093df854b2fe7fa6c0ef4efeaf8e241248421152ccd101b85bd2a64e5b864c2",
-      "reviewedAt": "2026-11-25",
+      "translationHash": "6cb4d7f7e69254c2600fd8fc5d58534025ad54b8fe66449b306517e89d188731",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "summary": "Die deutsche Übersetzung wurde vollständig mit der japanischen Fassung abgeglichen; fehlende Gliederung und technische Erläuterungen wurden ergänzt.",
+      "summary": "Die deutsche Fassung wurde vollständig mit dem japanischen Ausgangstext abgeglichen. Die fehlenden Abschnitte zum Apollo-Programm und zum Schluss wurden ergänzt. Querverweise in der Mathematik wurden geprüft; die Crossbar-Grafik, Neural-ODE- und Ising-Beziehungen sind jetzt enthalten.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Einleitung und acht Hauptkapitel mit den 20 Überschriften abgeglichen: mechanische Rechengeräte, Operationsverstärker, Differentialgleichungen, Skalierung, Präzision und Rauschen, Apollo-Hybridcomputer, modernes Analogrechnen und Schluss. Die bisher verdichteten Abschnitte zu Skalierung, Rauschquellen, Apollo sowie KI und Crossbar wurden strukturiert und inhaltlich ergänzt."
+          "note": "Alle acht Hauptabschnitte wurden verglichen: Grundlagen, mechanische Rechner, Op-Amp-Schaltungen, Bootstrap-Lösung des Oszillators, Präzision/Rauschen, Apollo-Hybridcomputer, moderne AIMC/Photonik/Neuromorphik/Ising-Systeme und Schluss. Keine Hauptaussage des Quelltexts fehlt; die Abschnitte 6 und 8 wurden ergänzt."
         },
         "terminology": {
           "status": "checked",
-          "note": "Zentrale Begriffe wie Analog-/Digitalrechner, Operationsverstärker, virtueller Massepunkt, Johnson-Nyquist-Rauschen, Shot Noise, Drift, ENOB, Hybridrechner, Von-Neumann-Flaschenhals, Crossbar, Photonik, neuromorphe Systeme und Ising-Maschine wurden im Kontext geprüft; die Präzisionsschwelle und Rolle der Apollo-Hybridrechner stimmen mit dem Ausgangstext überein."
+          "note": "Fachbegriffe und Symbole für Analog-/Digitalrechner, virtuellen Massepunkt, Gegenkopplung, Miller-Integrator, Drift, thermisches Rauschen, ENOB/SNR, Hybridcomputer, HILS, MVM, Memristor-Crossbar, Neural ODE und Ising-Maschine wurden im Kontext geprüft."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Alle Beziehungen und Zahlenwerte geprüft: Op-Amp-Verstärkung und virtueller Massepunkt, Summierer/Integrator, gedämpfter Oszillator, Zeit- und Amplitudenskalierung, Quarter-Square-Multiplikator, Johnson-Nyquist- und Schrotrauschen, ENOB/SNR und Präzisionskosten, MVM, Ohm/Kirchhoff und Ising-Hamiltonian. Das Japanische hat 13 Display-Math-Blöcke, Deutsch 7; die übrigen geprüften Formeln stehen inline. Keine mathematische Auslassung festgestellt."
+          "note": "Die 13 Quellbeziehungen und Zahlenwerte wurden gegen die deutsche Fassung geprüft: mechanischer Integrator, Op-Amp-Verstärkung/virtuelle Masse, gewichteter Summierer, Miller-Integrator, gedämpfter Oszillator samt Anfangswerten, Quarter-Square-Multiplikation, Johnson-Nyquist-Rauschen, effektive Analog-Bitzahl/SNR, MVM und Crossbar-Stromsumme. Neural-ODE-Zustandsgleichung und Ising-Hamiltonian sind ebenfalls enthalten. Abweichungen zwischen Inline- und Display-Mathematik bewahren die Gleichungen."
         },
         "code": {
           "status": "checked",
-          "note": "Die drei Mermaid-Diagramme wurden hinsichtlich Ablauf, Knoten und Verbindungen verglichen. Das Crossbar-Diagramm fehlte zuvor und wurde ergänzt; die drei Diagramme entsprechen nun den drei Quellgrafiken. Kein ausführbarer Code im Artikel."
+          "note": "Alle drei Mermaid-Diagramme wurden strukturell mit dem japanischen Text verglichen: 8/6/4 Knoten und 7/7/3 Verbindungen. Die Crossbar-Grafik war zuvor nicht vorhanden und wurde ergänzt. Ausführbarer Code ist nicht enthalten."
         },
         "links": {
           "status": "not_applicable",
-          "note": "Weder japanischer Ausgangstext noch deutsche Übersetzung enthalten Hyperlinks oder bibliografische Referenzen."
+          "note": "Japanischer Ausgangstext und deutsche Fassung enthalten keine Hyperlinks oder bibliografischen Referenzen."
         }
       },
       "limitations": [
-        "Diese Prüfung wurde von Codex als KI durchgeführt und ist keine menschliche Korrektur oder fachliche Freigabe durch deutschsprachige Analogrechner-Experten.",
-        "Historische und technische Aussagen ohne Belege wurden mit dem Ausgangstext abgeglichen, aber nicht unabhängig quellenkritisch verifiziert.",
-        "Die Darstellung der Formeln unterscheidet sich teilweise (Display- gegenüber Inline-Mathematik). Hugo-Produktionsbuild und Mehrsprachenprüfung waren erfolgreich: 275 Seiten mit eindeutigen, reziproken hreflang-Angaben und passenden Sidebar-URLs. Veröffentlichung und Live-Kontrolle stehen aus; elf weitere Sprachen dieses Artikels und der übrige Prüfbestand sind noch offen."
+        "Prüfung durch Codex (AI); keine menschliche Korrektur oder fachliche Freigabe durch deutschsprachige Analogrechner-Experten.",
+        "Historische und technische Aussagen wurden mit dem japanischen Ausgangstext verglichen, aber nicht unabhängig anhand externer Quellen verifiziert.",
+        "Der artikelbezogene Hugo-Build und die Ausgabe aller drei Diagramme wurden geprüft; keine visuelle Browser- oder Assistenztechnologie-Prüfung, kein vollständiger Produktionsbuild und keine Live-Veröffentlichung geprüft."
       ]
     }
   }

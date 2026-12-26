@@ -25348,14 +25348,13 @@
     },
     "post/analog-computers-operational-amplifiers-differential-equations-continuous-computing/index.de.md": {
       "source": "post/analog-computers-operational-amplifiers-differential-equations-continuous-computing/index.ja.md",
-      "reviewedAt": "2026-11-25",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "sourceHash": "1efc7e026408df4db6d2b2d8825ae8807522f5504846e8c52bfd1534bc8f3451",
-      "translationHash": "b093df854b2fe7fa6c0ef4efeaf8e241248421152ccd101b85bd2a64e5b864c2",
+      "translationHash": "6cb4d7f7e69254c2600fd8fc5d58534025ad54b8fe66449b306517e89d188731",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/analog-computers-operational-amplifiers-differential-equations-continuous-computing-de.json",
-      "evidenceHash": "585632e9420bbbf8bef3fdf18090670b7117b51a9bc436e58e29ab9b8aab4d9f",
-      "scopeIncomplete": true
+      "evidenceHash": "aa73dca84ad81131400375d1f3c66e5c2d351300bceaf796c1faa2b72db722e2"
     },
     "post/analog-computers-operational-amplifiers-differential-equations-continuous-computing/index.en.md": {
       "source": "post/analog-computers-operational-amplifiers-differential-equations-continuous-computing/index.ja.md",
