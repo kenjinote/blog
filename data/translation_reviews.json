@@ -25153,10 +25153,10 @@
       "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "sourceHash": "3cc6aee21d672cd63ca83085f9a08799af9d2906378767d5a2f08be61b451e1c",
-      "translationHash": "5a7d4f041de1c0d1ff7fd2bb10f5119343b74053ff7b53844de5a98232a6aaad",
+      "translationHash": "7c3fbba261393e91f4dd61dc2b65f1bbfa179c60eb529a96d3236fb4ad15abac",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/akrasia-hi.json",
-      "evidenceHash": "50a2f4d725acc1778094c9d2eb21812d97c98e988ddf1536751551727a21d0ec",
+      "evidenceHash": "bc363494cabb00dbc79ead258915d9d6db0c44ff37e0b03ce11ed3a4c6bcdc63",
       "scopeIncomplete": true
     },
     "post/akrasia-weakness-of-will-socrates-aristotle-davidson-practical-rationality/index.fr.md": {
@@ -25184,10 +25184,10 @@
       "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "sourceHash": "3cc6aee21d672cd63ca83085f9a08799af9d2906378767d5a2f08be61b451e1c",
-      "translationHash": "dc73a9881c080be1f45d8a4e39f928e23b88b164ac981d5fb25e419bb1817f24",
+      "translationHash": "da20470ed2790e9eb8cae1bbb2fe39267441a93faba555f9f1e319192f0874ea",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/akrasia-ar.json",
-      "evidenceHash": "be9dbf6f4a5b899eac629b5d0127be0ffa48e635d4c43aa09190d5683ea27619",
+      "evidenceHash": "500dcbd555ee5c3dafa30d65da469a8a2e99ebe7d83f0cba27ea1609bac3b5e2",
       "scopeIncomplete": true
     },
     "post/akrasia-weakness-of-will-socrates-aristotle-davidson-practical-rationality/index.ru.md": {
@@ -25195,10 +25195,10 @@
       "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "sourceHash": "3cc6aee21d672cd63ca83085f9a08799af9d2906378767d5a2f08be61b451e1c",
-      "translationHash": "a719a19a2753faa7adfaa369837e818ebfa423ea066333cc0fb637fb0607b82d",
+      "translationHash": "457f49773fbf05b0eb6ada806ace29e0cc5637cbad26c0889b1533627b8cac6e",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/akrasia-ru.json",
-      "evidenceHash": "3bd83265f3a3f09b42cf4a648e01a008df3ebbb3204605f06f8cc00fc6afa0de",
+      "evidenceHash": "7881a38ffa0a885cd31e6a042fb4ba71c45fa379604fd32fbb40f8b92114695f",
       "scopeIncomplete": true
     },
     "post/akrasia-weakness-of-will-socrates-aristotle-davidson-practical-rationality/index.id.md": {
@@ -25206,10 +25206,10 @@
       "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "sourceHash": "3cc6aee21d672cd63ca83085f9a08799af9d2906378767d5a2f08be61b451e1c",
-      "translationHash": "57b65092aa37f37b294830880fe5bcdd7f21da7d958d43c7671a62014f2baccd",
+      "translationHash": "1b8eab7b6129be918a13907b322e9cb6e4e94a8a557d28eb2307ad533a7e667b",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/akrasia-id.json",
-      "evidenceHash": "64ae66d3020db447d15903cb135ca1ad7ca17292ff0808df2e39992063dff2a8",
+      "evidenceHash": "1cb766fced40811edf809c58f871a8947577c9040aa182665250eb6a7afa908a",
       "scopeIncomplete": true
     },
     "post/alfred-adler-individual-psychology-teleology/index.ar.md": {

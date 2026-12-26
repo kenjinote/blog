@@ -3,6 +3,7 @@ title: "Mengapa Kita Memilih Apa yang Kita Tahu Lebih Buruk? Akrasia, Kelemahan 
 description: "Penyelidikan filosofis dan matematis tentang akrasia (kelemahan kehendak): dari intelektualisme Sokrates dalam Protagoras, jiwa tripartit Plato, dan silogisme praktis Aristoteles hingga penilaian bersyarat Donald Davidson, teori resolusi Richard Holton, diskonto hiperbolik V(D)=A/(1+kD) George Ainslie, dan pra-komitmen Ulysses menurut Jon Elster."
 slug: "akrasia-weakness-of-will-socrates-aristotle-davidson-practical-rationality"
 date: "2026-10-14T12:00:00+09:00"
+lastmod: "2026-12-26T15:54:41+09:00"
 image: "eyecatch.jpg"
 categories:
   - "Filsafat"
@@ -88,16 +89,38 @@ Agen akratik tetap memegang premis mayor universal $U_{\text{reason}}$, tetapi l
 ## 3. Penilaian Bersyarat Davidson dan Teori Resolusi Holton
 
 ### 3.1 Donald Davidson (1970): Trias yang Tidak Konsisten
+Pada 1970, <strong>Donald Davidson</strong> mengajukan <strong>trias yang tidak konsisten (P1, P2, P3)</strong> dalam esainya *How is Weakness of the Will Possible?*: tiga premis tentang tindakan yang disengaja dan penalaran praktis yang tampak saling bertentangan. Dengan merujuk pada logika konfirmasi induktif Carl Hempel, Davidson membedakan penilaian bersyarat dari penilaian tanpa syarat.
 
-Dalam *"How is Weakness of the Will Possible?"* (1970), <strong>Donald Davidson</strong> merumuskan tiga prinsip yang tampak saling bertentangan (<strong>P1</strong>: lebih menginginkan $x$ daripada $y$ berarti melakukan $x$ secara sengaja; <strong>P2</strong>: menilai $x$ lebih baik daripada $y$ berarti lebih menginginkan $x$; <strong>P3</strong>: tindakan inkontinen benar-benar ada).
+#### Trias yang tidak konsisten (P1, P2, P3)
 
-Dengan menganalogikan logika konfirmasi probabilistik Carl Hempel, Davidson membedakan <strong>penilaian bersyarat (*prima facie*)</strong> dari <strong>penilaian tanpa syarat (*all-out*)</strong>:
-1. <strong>Penilaian "setelah mempertimbangkan segalanya" (ATC)</strong> dalam P3 secara logis tetap merupakan penilaian bersyarat relatif terhadap totalitas alasan yang tersedia $\mathcal{E} = \{r_1, r_2, \dots, r_n\}$:
+* <strong>Proposisi P1 — hubungan antara keinginan dan tindakan yang disengaja:</strong> jika seorang pelaku lebih ingin melakukan $x$ daripada $y$ dan percaya bahwa ia bebas melakukan salah satunya, maka ketika ia sengaja melakukan salah satu, ia akan melakukan $x$.
+* <strong>Proposisi P2 — hubungan antara penilaian nilai dan keinginan:</strong> jika seorang pelaku menilai bahwa melakukan $x$ lebih baik daripada $y$, maka ia lebih ingin melakukan $x$ daripada $y$.
+* <strong>Proposisi P3 — adanya tindakan inkontinen:</strong> ada kasus ketika pelaku, setelah mempertimbangkan segala sesuatu, menilai $x$ lebih baik daripada $y$, tetapi tetap sengaja melakukan $y$.
+
+Jika P1 dan P2 benar, P3 seharusnya salah: ketika menilai $x$ lebih baik, pelaku menurut P2 lebih menginginkan $x$ dan menurut P1 akan memilih $x$ saat bertindak dengan sengaja. Namun, orang memang terkadang sengaja bertindak melawan penilaian terbaiknya. Banyak filsuf terdahulu mencoba mengatasi konflik ini dengan menolak salah satu premis: Socrates dan Richard Hare, misalnya, menyangkal atau melemahkan P3, sedangkan model pikiran-terbagi yang terinspirasi Plato dan sebagian pandangan eksternalis memutus hubungan P2 antara penilaian bahwa $x$ lebih baik dan keinginan yang lebih kuat atas $x$. Davidson berpendapat bahwa ketiganya menangkap kebenaran penting tentang tindakan yang disengaja dan harus dipertahankan. Dalam teori kausal tindakannya, tindakan yang disengaja disebabkan secara tepat oleh alasan pelaku — pasangan keyakinan dan keinginan — dan dalam konteks praktis, penilaian bahwa $x$ lebih baik daripada $y$ terkait dengan sikap praktis yang lebih kuat terhadap $x$.
+
+#### Perbedaan penilaian bersyarat dan tanpa syarat
+
+Davidson menjelaskannya dengan analogi penilaian probabilitas. Berdasarkan bukti $e_1$ — “langit tertutup awan gelap” — hipotesis $H$ — “hujan akan segera turun” — mungkin berpeluang tinggi: $\text{pr}(H,e_1)=0.85$. Namun, jika ditambahkan bukti baru $e_2$ — “tekanan udara meningkat pesat dan angin berubah menjadi angin utara yang kering” —, keseluruhan bukti $e_1 \land e_2$ dapat lebih mendukung hipotesis bahwa hujan tidak akan turun: $\text{pr}(\neg H,e_1 \land e_2)=0.90$. Kedua penilaian itu tidak bertentangan secara logis karena masing-masing bergantung pada kondisi bukti yang berbeda. Dari penilaian bersyarat bahwa $H$ sangat mungkin berdasarkan $e_1$, kita tidak dapat menarik kesimpulan tanpa syarat bahwa $H$ pasti sangat mungkin melalui *modus ponens*.
+
+Menurut Davidson, penalaran praktis memiliki struktur serupa. Setiap alasan dapat mendukung penilaian <strong>*prima facie* atau bersyarat</strong> bahwa satu tindakan lebih baik daripada tindakan lain dalam kondisi tertentu.
+
+1. Berdasarkan alasan $r_1$ — “besok pagi ada presentasi penting dan kurang tidur akan sangat merusak kinerja” — tidur sekarang ($x$) lebih baik daripada terus melihat ponsel ($y$):
+   $$\text{pf}(x \succ y,\; r_1)$$
+2. Berdasarkan alasan $r_2$ — “saya sangat ingin tahu kelanjutan video ini dan menontonnya sekarang akan menyenangkan” — terus melihat ponsel ($y$) lebih baik daripada tidur sekarang ($x$):
+   $$\text{pf}(y \succ x,\; r_2)$$
+3. Misalkan $\mathcal{E}=\{r_1,r_2,\dots,r_n\}$ adalah himpunan semua alasan relevan yang diketahui dan dapat digunakan pelaku. Penilaian setelah mempertimbangkan segala sesuatu pun tetap bersyarat pada keseluruhan alasan tersebut:
    $$\text{pf}(x \succ y,\; \mathcal{E})$$
-2. Sebaliknya, niat akhir yang mengatur P1 dan P2 adalah <strong>penilaian tanpa syarat (*sans phrase*)</strong>:
-   $$y \succ x$$
+4. Sebaliknya, niat akhir yang mengarahkan tindakan yang disengaja adalah penilaian tanpa syarat, bukan penilaian yang bergantung pada satu alasan tertentu. Dalam contoh ini, pelaku memilih $y$:
+   $$y \succ x \quad (\text{tanpa syarat, } y \text{ lebih baik})$$
 
-Memegang $\text{pf}(x \succ y,\; \mathcal{E})$ dan $y \succ x$ secara bersamaan tidak mengandung kontradiksi logika formal. Namun agen akratik melanggar <strong>Prinsip Kontinensia (Principle of Continence)</strong> karena melalui <strong>Partisi Mental (Mental Partitioning)</strong>, keinginan parsial $r_2$ bekerja sebagai *"penyebab mental yang bukan merupakan alasan"*.
+Karena itu, mempertahankan sekaligus $\text{pf}(x \succ y,\mathcal{E})$ dan $y \succ x$ bukan kontradiksi formal seperti $A \land \neg A$. P1 dan P2 berlaku pada penilaian tanpa syarat; dalam P3, pelaku mempertahankan penilaian bersyarat yang mempertimbangkan seluruh alasan, tetapi membentuk niat tanpa syarat yang berbeda. Pembedaan ini menjelaskan kemungkinan tindakan inkontinen tanpa menolak P1 atau P2.
+
+#### Prinsip kontinensi dan kompartementalisasi mental
+
+Tidak adanya kontradiksi bukan berarti akrasia rasional. Sebagaimana <strong>Prinsip Bukti Total (Principle of Total Evidence)</strong> Rudolf Carnap menuntut agar semua bukti yang tersedia dipertimbangkan saat membentuk keyakinan, Davidson menyebut norma yang sepadan bagi akal praktis sebagai <strong>Prinsip Kontinensi (Principle of Continence)</strong>: bertindak sesuai hal yang dinilai terbaik berdasarkan seluruh alasan relevan yang tersedia dengan mengubah penilaian itu menjadi pilihan tanpa syarat. Pelaku yang mengalami akrasia menerima norma ini dan tetap mempertahankan $\text{pf}(x \succ y,\mathcal{E})$, tetapi alasan parsial $r_2$ memunculkan penilaian tanpa syarat $y \succ x$ tanpa pembenaran memadai bahwa alasan yang lebih lemah boleh mengalahkan keseluruhan alasan yang lebih baik. Ini adalah <strong>penyebab mental yang bukan alasan</strong>.
+
+Menurut Davidson, pelaku mungkin memiliki alasan untuk melakukan $y$, tetapi tidak memiliki alasan untuk membiarkan alasan yang lebih lemah itu mengalahkan alasan yang lebih baik dalam $\mathcal{E}$. Agar penyebab yang tidak rasional ini bekerja di dalam satu pikiran, diperlukan <strong>kompartementalisasi mental (Mental Partitioning)</strong>, mirip dengan penipuan diri. Sub-sistem dapat konsisten secara internal, sementara di antara sub-sistem terjadi campur tangan kausal belaka, bukan hubungan inferensial yang membenarkan.
 
 ### 3.2 Gary Watson (1977) dan Richard Holton (1999)
 

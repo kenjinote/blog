@@ -4,7 +4,7 @@
     "post/akrasia-weakness-of-will-socrates-aristotle-davidson-practical-rationality/index.hi.md": {
       "source": "post/akrasia-weakness-of-will-socrates-aristotle-davidson-practical-rationality/index.ja.md",
       "sourceHash": "3cc6aee21d672cd63ca83085f9a08799af9d2906378767d5a2f08be61b451e1c",
-      "translationHash": "5a7d4f041de1c0d1ff7fd2bb10f5119343b74053ff7b53844de5a98232a6aaad",
+      "translationHash": "7c3fbba261393e91f4dd61dc2b65f1bbfa179c60eb529a96d3236fb4ad15abac",
       "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -12,31 +12,40 @@
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Targeted re-review against the current Japanese source. Restored the Holton three-case comparison, Rorty’s four practical-reasoning stages, Mele’s attention/Hot-Cool discussion, and the four-point conclusion. Full article-wide comparison against this source revision remains pending."
+          "note": "Targeted re-review against the current Japanese source. Restored the Holton three-case comparison, Rorty’s four practical-reasoning stages, Mele’s attention/Hot-Cool discussion, and the four-point conclusion. Full article-wide comparison against this source revision remains pending. Supplemental 2026-12-26 comparison covered the complete Davidson argument: restored P1/P2/P3 definitions, the Hempel probability analogy, conflicting r1/r2 reasons, total-evidence and all-out judgments, and the Principle of Continence/mental partitioning. Other article sections still require a full comparison."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked Hindi terms in restored material for akrasia, weakness of will, Holton’s resolutions/reconsideration, practical reasoning, attentional focus, Hot/Cool representations, and bundling."
+          "note": "Checked Hindi terms in restored material for akrasia, weakness of will, Holton’s resolutions/reconsideration, practical reasoning, attentional focus, Hot/Cool representations, and bundling. Supplemental 2026-12-26: checked localized terminology for the inconsistent triad, prima facie and all-out judgments, total available reasons, Principle of Continence, and non-rational mental causation."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Restored the exponential value-ratio equation, t=4 row (SS=12.50, LL=15.38), and the general bundling equation. Recalculated the N=4, tau=10 bundle values (LL≈52.68, SS≈50.73). Other math sections remain to be checked against the current source."
+          "note": "Restored the exponential value-ratio equation, t=4 row (SS=12.50, LL=15.38), and the general bundling equation. Recalculated the N=4, tau=10 bundle values (LL≈52.68, SS≈50.73). Other math sections remain to be checked against the current source. Supplemental 2026-12-26: restored and checked all four Davidson judgment expressions (r1, r2, total evidence E, and unconditional y ≻ x) against the Japanese source; existing discounting and bundling formulas were not changed."
         },
         "code": {
-          "status": "not_applicable",
-          "note": "No executable code occurs in the restored material. Existing Mermaid diagrams were not re-reviewed in this targeted pass."
+          "status": "checked",
+          "note": "No executable code occurs. Supplemental 2026-12-26 static comparison confirmed both Mermaid flowcharts have the same edge structure as the Japanese source; browser rendering remains unverified."
         },
         "links": {
           "status": "checked",
           "note": "Restored and compared all 14 bibliography entries with the current Japanese source. Hyperlinked destinations elsewhere in the article remain to be rechecked."
         }
       },
-      "summary": "Targeted AI re-review of current-source material missing from the Hindi edition: restored Holton’s comparison, Rorty/Mele discussion, exponential value-ratio explanation, t=4 row, general bundling equation, conclusion, and the 14-item bibliography.",
+      "summary": "Targeted AI re-review of current-source material missing from the Hindi edition: restored Holton’s comparison, Rorty/Mele discussion, exponential value-ratio explanation, t=4 row, general bundling equation, conclusion, and the 14-item bibliography. Supplemental AI re-review on 2026-12-26 expanded the Davidson section to preserve the current Japanese source’s P1/P2/P3 definitions, probability analogy, conflicting reasons, conditional versus unconditional judgments, and Continence principle. This remains a partial article-wide review.",
       "limitations": [
-        "This is a partial review of additions and corrections; all other article sections still require comparison against the exact current Japanese source.",
-        "Review performed by AI; no human or native Hindi editor has certified idiom or philosophical terminology.",
-        "Full article link checking, rendered-page review, and public deployment verification remain outstanding."
+        "Review performed by Codex (AI); no human or native-language editor has certified idiom or specialized philosophical terminology.",
+        "This pass compared the complete Davidson section. All other article sections still require comparison against the exact current Japanese source.",
+        "The two Mermaid diagrams were checked structurally but not rendered in a browser; accessible and visual review remains pending.",
+        "Hyperlinked destinations and public deployed-page verification remain pending."
       ]
     }
+  },
+  "renderVerification": {
+    "date": "2026-12-26",
+    "tool": "Hugo v0.139.0 extended",
+    "scope": "Isolated content slice rendered the Japanese source and 12 existing translations (13 article routes; no Thai translation file exists for this article).",
+    "result": "Exit 0; all 13 article routes rendered.",
+    "checks": "The revised localized Davidson section appears in its language route. Four formal judgment expressions and both Mermaid flowcharts were compared against the Japanese source.",
+    "limitations": "This is an isolated article build, not a full-site integration build. Hugo emitted missing Portuguese theme-string warnings. No browser visual, accessibility, or deployed-page review was performed."
   }
 }
