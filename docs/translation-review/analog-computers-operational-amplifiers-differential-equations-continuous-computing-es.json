@@ -4,37 +4,37 @@
     "post/analog-computers-operational-amplifiers-differential-equations-continuous-computing/index.es.md": {
       "source": "post/analog-computers-operational-amplifiers-differential-equations-continuous-computing/index.ja.md",
       "sourceHash": "1efc7e026408df4db6d2b2d8825ae8807522f5504846e8c52bfd1534bc8f3451",
-      "translationHash": "5ff010e8f49583c8a185e5954386c3bd45394eab2634329b16499a7bf29c6d9c",
-      "reviewedAt": "2026-11-25",
+      "translationHash": "a4e2cee46dbbbcb64297108055529a3a3a33a0513daf0def1e9b9dcf519324a3",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "summary": "La traducción española se cotejó con el original japonés. Se completaron las secciones sobre precisión y ruido, computadores híbridos, computación analógica moderna y conclusión, y se añadió el diagrama del crossbar.",
+      "summary": "La versión española completa se cotejó con el original japonés. Se añadieron los pasajes de Apolo y la conclusión que faltaban, el diagrama crossbar, la ecuación Neural ODE y el Hamiltoniano de Ising. También se completó la explicación del ruido de disparo, flicker y deriva de offset.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Se contrastaron introducción, historia mecánica, circuitos con amplificadores operacionales, método Bootstrap de Kelvin y las ocho secciones. La versión española original terminaba después de la computación moderna en memoria/fotónica y comprimía el capítulo de Apollo en una frase; se añadieron las subsecciones de ruido y precisión, el capítulo híbrido Apollo, las tres líneas actuales de investigación y la conclusión. Las explicaciones y ejemplos se alinean ahora con el original."
+          "note": "Se compararon los ocho capítulos: fundamentos, cálculo mecánico, circuitos con Op-Amp, método Bootstrap, precisión y ruido, ordenador híbrido del programa Apolo, AIMC/fotónica/neuromórfica e Ising, y conclusión. Se confirmó que las explicaciones, ejemplos y condiciones coinciden con el original; se añadieron los apartados y matices que faltaban."
         },
         "terminology": {
           "status": "checked",
-          "note": "Se revisaron integrador, tierra virtual, retroalimentación Bootstrap, escalado de amplitud y tiempo, ruido Johnson-Nyquist y de disparo, deriva de offset, ENOB, computador híbrido, cuello de botella de von Neumann, memristor, crossbar, fotónica, chip neuromórfico y máquina de Ising. Se conservan siglas y nombres técnicos reconocibles junto con la terminología española."
+          "note": "Se comprobaron en contexto computadora analógica/digital, integrador, tierra virtual, retroalimentación, Bootstrap, ruido térmico, ruido de disparo, ruido 1/f, deriva de offset, ENOB/SNR, ordenador híbrido, HILS, MVM, memristor, crossbar, Neural ODE, fotónica, chip neuromórfico y máquina de Ising. Las siglas y nombres propios se conservaron."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Se verificaron la integración mecánica, ganancia y tierra virtual del Op-Amp, sumador e integrador inversores, oscilador amortiguado y condiciones iniciales, derivada de mayor orden, multiplicador quarter-square, ruido térmico y de disparo, deriva, ENOB/SNR, crecimiento de coste, MVM, ley de Ohm y suma KCL del crossbar. El original tiene 13 bloques de matemática display y el español 8; las demás relaciones se presentan en línea. No se detectó pérdida de una relación o coeficiente."
+          "note": "Se revisaron las 13 relaciones del original, aunque parte se expresa en línea: integral mecánica; ganancia y tierra virtual del Op-Amp; sumador e integrador de Miller; oscilador amortiguado, condición inicial y despeje de la derivada; multiplicador quarter-square; ruido Johnson-Nyquist; relación de bits analógicos/SNR; MVM y corriente de la matriz crossbar. También se verificaron la ecuación de estado Neural ODE y el Hamiltoniano de Ising. No se detectó cambio de signo, coeficiente ni condición."
         },
         "code": {
           "status": "checked",
-          "note": "Se compararon los tres diagramas Mermaid: sus formas son 18 líneas/8 nodos/6 aristas, 8/1/7 y 8/4/3. Se añadió el diagrama de crossbar que faltaba. No hay código ejecutable."
+          "note": "Se comparó la estructura de los tres diagramas Mermaid: 8/6/4 nodos y 7/7/3 conexiones, respectivamente. El diagrama de crossbar que faltaba fue agregado. El artículo no contiene código ejecutable."
         },
         "links": {
           "status": "not_applicable",
-          "note": "Ni el original japonés ni la traducción española contienen hipervínculos Markdown o bibliografía."
+          "note": "Ni el original japonés ni la versión española contienen hipervínculos Markdown ni referencias bibliográficas."
         }
       },
       "limitations": [
-        "Revisión realizada por Codex como IA; no es corrección de un traductor humano ni aprobación técnica de un especialista hispanohablante.",
-        "Las afirmaciones históricas y científicas sin referencias se compararon con el original, pero no se verificaron de forma independiente.",
-        "La compilación de producción Hugo y el validador multilingüe se ejecutaron correctamente: 289 páginas, hreflang únicos y recíprocos y URLs laterales coincidentes. No se publicó el sitio ni se comprobó en producción; faltan siete idiomas de este artículo y queda pendiente el resto del sitio."
+        "Revisión de Codex (AI); no es corrección de una persona traductora ni aprobación de un especialista hispanohablante en computación analógica.",
+        "Las afirmaciones históricas y científicas se compararon con el original, pero no se verificaron de manera independiente con fuentes externas.",
+        "El artículo se compiló con Hugo y se inspeccionó la salida HTML de los tres diagramas; no se hizo revisión visual en navegador ni con tecnología de asistencia, ni se ejecutó la publicación en producción."
       ]
     }
   }

@@ -129,6 +129,8 @@ Toda resistencia $R$ a temperatura absoluta $T > 0\,\text{K}$ genera inevitablem
 
 $$v_{\text{rms}} = \sqrt{4 k_B T R \Delta f}$$
 
+Además se producen ruido de disparo (shot noise), ruido de parpadeo $1/f$ y deriva de offset $V_{\text{os}}$. Esta última se redujo drásticamente en 1949 con el amplificador estabilizado por conmutación de Edwin Goldberg.
+
 Para representar $b$ bits de precisión ($2^b = V_{\max}/v_{\text{noise}}$) en un cable analógico continuo, la relación señal-ruido en potencia debe ser $\text{SNR}_{\text{power}} = 2^{2b}$. <strong>¡Cada bit adicional de precisión multiplica por cuatro la energía o la capacitancia requerida, haciendo que el costo físico analógico escale exponencialmente como $O(2^{2b})$!</strong> Por ello, las computadoras analógicas electrónicas están limitadas a <strong>3 o 4 dígitos decimales ($10\text{–}14\text{ bits}$, error de $0{,}01\% \text{ a } 0{,}1\%$)</strong>. En una computadora digital, cada transistor solo distingue dos estados ($0$ y $1$), por lo que el costo de hardware para $b$ bits crece solo <strong>lineal o polinómicamente como $O(b \text{ a } b^2)$</strong>.
 
 | Dimensión arquitectónica | Computadora analógica electrónica | Computadora digital (Von Neumann) |
