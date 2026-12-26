@@ -4,39 +4,39 @@
     "post/akrasia-weakness-of-will-socrates-aristotle-davidson-practical-rationality/index.ko.md": {
       "source": "post/akrasia-weakness-of-will-socrates-aristotle-davidson-practical-rationality/index.ja.md",
       "sourceHash": "3cc6aee21d672cd63ca83085f9a08799af9d2906378767d5a2f08be61b451e1c",
-      "translationHash": "4c50e642448f554717167401ab140bcea96b4e5831a3ac5aecc1dc04c20247c0",
+      "translationHash": "f7af1cd79c3717043e5ed344260b6f0cf89b605cf4fd67a676fb2e395470c8e9",
       "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
+      "scopeIncomplete": false,
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the Korean introduction and Socrates, Plato, and Aristotle sections against the current Japanese source. Restored the omitted procrastination setup, Medea/Ovid framing, paradox and article roadmap; Socrates’ common value scale, temporal-perspective argument, and Art of Measurement; Plato’s Principle of Opposites and Leontius episode; and Aristotle’s save-the-phenomena framing, virtue/continence/akrasia/vice distinction, two akrasia subtypes, two senses of knowing, and practical-syllogism mechanism. Earlier targeted comparison covered Davidson and selected later material. Watson, Holton, economics, self-control strategies, and final article-wide verification remain pending."
+          "note": "Compared every Korean article section with the current Japanese source, including the introduction; Socrates, Plato, and Aristotle; Davidson; Watson, Holton, Rorty, and Mele; discounting equations and examples; neural-model discussion; precommitment and bundling; and the conclusion. Restored omitted reasoning, distinctions, examples, and formulas. The final pass checked section coverage, conclusion claims, and the complete bibliography."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked Korean philosophical terms in the introduction and Socrates/Plato/Aristotle additions, including akrasia, weakness of will, Socratic intellectualism, temporal perspective, tripartite soul, continence, vice, akrasia subtypes, and practical syllogism. Earlier comparison checked resolution/reconsideration, practical reasoning, attentional focus, Hot/Cool representations, bundling, the inconsistent triad, prima facie and all-out judgments, total available reasons, Principle of Continence, and non-rational mental causation. Later-section terminology still needs comparison."
+          "note": "Checked terminology across the full Korean article, including valuation vs. motivation, resistance vs. compulsion, resolution and non-reconsideration, discount rate, present bias, the β–δ model, self-binding, bright-line rules, bundled choices, the inconsistent triad, prima facie/all-out judgments, total evidence, the Principle of Continence, and phronesis in the conclusion."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Compared the introduction’s x ≻ y / y ≻ x judgments and Aristotle diagram premise labels with the Japanese source. Earlier targeted review checked all four Davidson judgment expressions, the exponential value-ratio equation, t=4 row (SS=12.50, LL=15.38), and general bundling equation; recalculated N=4, tau=10 bundle totals (LL≈52.68, SS≈50.73). Remaining economic formulas still need a complete comparison."
+          "note": "Compared the x ≻ y / y ≻ x and Val/Mot relations; full exponential value-ratio cancellation; hyperbolic value and instantaneous discount-rate functions; β–δ equation; SS/LL value functions; crossing solution t*=7; t=0/t=4/t=7/t=9/t=10 values; penalty inequality; general bundled-value equation; and five-choice bundle totals (LL≈52.68 > SS≈50.73) with the source. Earlier review checked Davidson’s four formal judgment expressions and Aristotle diagram premise labels."
         },
         "code": {
           "status": "checked",
-          "note": "No executable code occurs. Supplemental 2026-12-26 static comparison confirmed both Mermaid flowcharts have the same edge structure as the Japanese source; browser rendering remains unverified."
+          "note": "No executable code occurs. Static comparison confirmed both Mermaid flowcharts have the same node and edge structure as the Japanese source. Browser rendering and accessibility remain unverified."
         },
         "links": {
           "status": "checked",
-          "note": "Restored and compared the 14 bibliography entries with the current Japanese source. Hyperlinked destinations elsewhere in the article remain to be checked."
+          "note": "Compared all 14 bibliography entries against the current Japanese source. Neither article contains Markdown or raw-URL hyperlinks, so there are no in-article destinations to validate."
         }
       },
-      "summary": "AI compared and expanded the Korean introduction and Socrates/Plato/Aristotle sections to restore the full source argument, examples, terms, and practical-syllogism explanation. Earlier targeted passes expanded Davidson, Holton distinctions, Rorty/Mele, selected formulas, conclusion, and the 14-item bibliography. This remains a partial article-wide review.",
+      "summary": "AI completed a section-by-section comparison of the Korean article against the current Japanese source and restored omitted reasoning, distinctions, examples, and formulas. The conclusion and all 14 bibliography entries were included in the final pass. This records AI review only; human/native-speaker certification and production verification remain separate.",
       "limitations": [
         "Review performed by Codex (AI); no human or native Korean editor has certified idiom or specialized philosophical terminology.",
-        "This pass compared the introduction and Socrates/Plato/Aristotle material. Earlier passes covered Davidson and selected later material. Watson, Holton, economic/self-control sections, links, and final article-wide verification remain pending.",
+        "The content review covers the local Japanese source and Korean translation as of the recorded hashes. No human or native-speaker certification was performed. Public production-page verification is pending.",
         "The two Mermaid diagrams were checked structurally but not rendered in a browser; accessible and visual review remains pending.",
-        "Hyperlinked destinations and public deployed-page verification remain pending."
+        "Public deployed-page verification remains pending."
       ]
     }
   },
@@ -45,7 +45,7 @@
     "tool": "Hugo v0.139.0 extended",
     "scope": "Article content slice rendered the Japanese source and 12 existing translations (13 article routes; no Thai translation file exists for this article).",
     "result": "Exit 0; all 13 article routes rendered.",
-    "checks": "Latest isolated Hugo build rendered Japanese and all 13 translations (14 article routes). The Korean route contains the expanded introduction, Socrates’ complete temporal-perspective argument, Plato’s Leontius episode and three soul parts, and Aristotle’s four character types, two akrasia subtypes, and practical-syllogism explanation. Earlier review compared Davidson formulas and both Mermaid structures. No browser visual or accessibility review was performed.",
+    "checks": "Isolated Hugo build rendered the Japanese source and all 12 existing translations (13 article routes). The Korean route includes the reviewed arguments, equations, tables, and both Mermaid diagrams. The diagrams were statically compared with the Japanese source; browser visual and accessibility review were not performed.",
     "limitations": "This is an isolated article build, not a full-site integration build. Hugo emitted missing Portuguese theme-string warnings. No browser visual, accessibility, or deployed-page review was performed."
   }
 }
