@@ -34,7 +34,7 @@ Sebaliknya, PQC mencakup algoritma kriptografi yang dirancang untuk berjalan pad
 
 ## 4 Pendekatan Matematis Utama yang Mendukung PQC
 
-Berbagai algoritma PQC telah diusulkan berdasarkan masalah matematika yang sulit dipecahkan secara efisien bahkan dengan menggunakan komputer kuantum (seperti masalah NP-hard). Di sini, kami memperkenalkan 4 kategori utama yang mendominasi saat ini.
+Skema PQC dirancang berdasarkan keluarga masalah yang saat ini belum diketahui memiliki algoritma klasik atau kuantum yang efisien. Hal ini tidak membuktikan keamanan pascakuantum, dan sifat NP-sulit dari suatu masalah umum saja tidak menjamin keamanan skema tertentu. Penilaian keamanan bergantung pada formulasi masalah, parameter, dan analisis kriptografi yang spesifik. Berikut empat keluarga konstruksi utama.
 
 ### Pendekatan Utama Kriptografi Pasca-Kuantum (PQC)
 
@@ -87,7 +87,7 @@ NIST menstandarisasi "SLH-DSA (sebelumnya SPHINCS+)" sebagai tanda tangan berbas
 
 ### 3. Kriptografi Berbasis Polinomial Multivariabel (Multivariate Cryptography)
 
-Kriptografi polinomial multivariabel mendasarkan keamanannya pada kesulitan menyelesaikan sistem polinomial kuadratik yang memiliki banyak variabel (Masalah MQ: Multivariate Quadratic problem). Masalah ini diketahui merupakan NP-hard.
+Masalah MQ umum, yaitu menyelesaikan sistem persamaan kuadrat multivariabel, bersifat NP-sulit dalam formulasi tertentu. Namun, ini adalah hasil kompleksitas kasus terburuk dan tidak dengan sendirinya membuktikan keamanan sistem kriptografi tertentu. Keamanan praktis bergantung pada cara sampel dan kunci publik dibuat, parameter, serta serangan yang diketahui. Proposal terdahulu seperti Rainbow telah dipatahkan oleh serangan klasik.
 
 **Ringkasan Mekanisme:** 
 Pengirim membuat ciphertext (tanda tangan) dengan mensubstitusikan plaintext (atau nilai hash) ke dalam persamaan kompleks dengan banyak variabel yang diberikan sebagai kunci publik. Penerima yang sah memiliki "informasi tersembunyi (trapdoor) yang mengubah struktur persamaan menjadi bentuk yang mudah diselesaikan" sebagai kunci rahasia, yang digunakannya untuk mendekripsi (atau memverifikasi tanda tangan).
@@ -105,10 +105,10 @@ Pengirim membuat ciphertext (tanda tangan) dengan mensubstitusikan plaintext (at
 Kriptografi berbasis kode adalah penerapan teori "kode koreksi kesalahan" yang digunakan untuk memperbaiki kesalahan di jalur komunikasi ke dalam kriptografi. "Kriptografi McEliece" yang diusulkan pada tahun 1978 adalah yang paling terkenal, dan merupakan salah satu yang tertua di PQC.
 
 **Ringkasan Mekanisme:** 
-Pengirim menyandikan plaintext menggunakan kunci publik penerima (matriks generator kode koreksi kesalahan yang menyembunyikan struktur tertentu), dan menambahkan kesalahan yang disengaja (kebisingan) sebelum mengirim. Penerima menggunakan kunci rahasia untuk menghilangkan kesalahan dan mengambil plaintext. Penyerang kriptografi harus memperbaiki kesalahan dari kode acak yang tidak tahu strukturnya, yang disebut "masalah dekoding sindrom umum" dan terbukti NP-hard.
+Dekode sindrom umum bersifat NP-sulit dalam formulasi standar, tetapi itu merupakan hasil untuk kasus terburuk. Keamanan kriptografi juga bergantung pada ketahanan terhadap serangan atas distribusi spesifik yang digunakan, seperti kode yang dibangkitkan secara acak. Varian McEliece dinilai berdasarkan kode, parameter, serta serangan klasik dan kuantum yang diketahui.
 
 **Kelebihan:** 
-- Telah dipelajari secara menyeluruh selama lebih dari 40 tahun tanpa ditemukan serangan yang efektif, sehingga keandalan keamanannya sangat tinggi.
+- Varian McEliece telah diteliti selama puluhan tahun sejak diusulkan pada 1978, tetapi hal itu bukan jaminan keamanan. Saat ini belum diketahui serangan praktis yang mematahkan varian dengan parameter yang sesuai; analisis kriptografi terus berlangsung dan hasil baru dapat mengubah penilaian.
 - Proses enkripsi dan dekripsi yang cepat.
 
 **Kekurangan:** 
@@ -164,5 +164,5 @@ Langkah pertama yang penting menuju migrasi PQC adalah membuat Inventaris Kripto
 
 Sementara evolusi komputer kuantum akan membawa manfaat besar bagi umat manusia, itu juga merupakan ancaman terbesar bagi keamanan kriptografi yang merupakan fondasi masyarakat digital kita saat ini. Kriptografi Pasca-Kuantum (PQC) bukan lagi sekadar "topik penelitian masa depan yang jauh". Menyusul tonggak penerbitan standar FIPS oleh NIST, PQC kini telah memasuki fase "implementasi dan migrasi" berskala penuh.
 
-Mengingat ancaman "Harvest Now, Decrypt Later", migrasi ke PQC adalah prioritas utama yang harus dimulai "sekarang" untuk setiap organisasi yang menangani data sensitif. Mari kita atasi era komputer kuantum yang akan datang dengan aman dengan memahami secara mendalam teknologi kriptografi generasi berikutnya dan meningkatkan agility kripto sistem kita.
+Untuk bersiap menghadapi ancaman “curi sekarang, dekripsi nanti”, organisasi yang menangani data yang harus tetap rahasia selama bertahun-tahun sebaiknya mulai dengan menginventarisasi penggunaan kriptografi, memetakan dependensi, dan merencanakan migrasi. Prioritas dan jadwal perlu mempertimbangkan masa kerahasiaan data, risiko sistem, serta kendala migrasi; jadwalnya tidak sama untuk semua sistem. NIST IR 8547 menguraikan transisi hingga 2035, dengan tindakan lebih awal untuk sistem berisiko tinggi.
 

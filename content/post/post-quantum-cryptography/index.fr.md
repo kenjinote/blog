@@ -34,7 +34,7 @@ La PQC désigne, en revanche, des algorithmes cryptographiques conçus pour fonc
 
 ## Les 4 principales approches mathématiques soutenant la PQC
 
-Divers algorithmes de PQC ont été proposés, basés sur des problèmes mathématiques difficiles (comme les problèmes NP-difficiles) qui ne peuvent pas être résolus efficacement même avec un ordinateur quantique. Nous présentons ici les quatre catégories principales actuellement dominantes.
+Les schémas de PQC sont conçus à partir de familles de problèmes pour lesquels aucun algorithme classique ou quantique efficace n’est actuellement connu. Cela ne prouve pas leur sécurité face à l’informatique quantique, et la NP-difficulté d’un problème général ne suffit pas à garantir la sécurité d’un schéma particulier. L’évaluation porte sur la formulation précise, les paramètres et les cryptanalyses. Quatre grandes familles de constructions sont présentées ci-dessous.
 
 
 
@@ -89,7 +89,7 @@ Le NIST a normalisé "SLH-DSA (anciennement SPHINCS+)" en tant que signature bas
 
 ### 3. Cryptographie multivariée (Multivariate Cryptography)
 
-La cryptographie multivariée base sa sécurité sur la difficulté de résoudre un système d'équations polynomiales quadratiques à plusieurs variables (le problème MQ : Multivariate Quadratic problem). Ce problème est connu pour être NP-difficile.
+Le problème MQ général — résoudre des systèmes d’équations quadratiques multivariées — est NP-difficile selon certaines formulations. Il s’agit toutefois d’un résultat de complexité dans le pire cas, qui ne démontre pas à lui seul la sécurité d’un cryptosystème particulier. La sécurité pratique dépend de la génération des instances et des clés publiques, des paramètres et des attaques connues. Des propositions antérieures comme Rainbow ont été cassées par des attaques classiques.
 
 **Aperçu du mécanisme :** 
 L'expéditeur crée un texte chiffré (ou une signature) en substituant le texte clair (ou la valeur de hachage) dans une équation complexe à plusieurs variables fournie en tant que clé publique. Le destinataire légitime possède une "information cachée (trappe)" sous forme de clé secrète permettant de transformer facilement la structure de l'équation sous une forme soluble, et l'utilise pour déchiffrer (ou vérifier la signature).
@@ -107,10 +107,10 @@ L'expéditeur crée un texte chiffré (ou une signature) en substituant le texte
 La cryptographie fondée sur les codes applique à la cryptographie la théorie des "codes correcteurs d'erreurs" utilisés pour corriger les erreurs sur les canaux de communication. La "cryptographie de McEliece", proposée en 1978, est la plus célèbre et l'une des plus anciennes du domaine de la PQC.
 
 **Aperçu du mécanisme :** 
-L'expéditeur utilise la clé publique du destinataire (une matrice génératrice d'un code correcteur d'erreurs cachant une structure spécifique) pour encoder le texte clair, puis ajoute des erreurs intentionnelles (du bruit) avant de le transmettre. Le destinataire utilise sa clé secrète pour supprimer les erreurs et récupérer le texte clair. Un cryptanalyste doit corriger les erreurs d'un code aléatoire sans en connaître la structure, ce qui est appelé le "problème général de décodage par syndrome", prouvé NP-difficile.
+Le décodage général de syndrome est NP-difficile selon les formulations usuelles, mais il s’agit d’un résultat dans le pire cas. La sécurité cryptographique dépend aussi de la résistance aux attaques visant les distributions concrètes utilisées, par exemple des codes générés aléatoirement. Les variantes de McEliece sont évaluées selon leurs codes, paramètres et attaques classiques ou quantiques connues.
 
 **Avantages :** 
-- Ayant été étudiée de manière exhaustive pendant plus de 40 ans sans qu'aucune attaque efficace n'ait été trouvée, sa fiabilité en matière de sécurité est extrêmement élevée.
+- Les variantes de McEliece sont étudiées depuis leur proposition en 1978, mais cela ne constitue pas une garantie de sécurité. À ce jour, aucune attaque pratique connue ne casse les variantes dotées de paramètres adaptés ; les analyses se poursuivent et de nouveaux résultats pourraient modifier l’évaluation.
 - Le traitement du chiffrement et du déchiffrement est rapide.
 
 **Inconvénients :** 
@@ -166,5 +166,5 @@ La création d'un inventaire cryptographique (CBOM : Cryptography Bill of Materi
 
 L'évolution de l'informatique quantique apportera d'énormes avantages à l'humanité, mais elle représente également la plus grande menace pour la sécurité cryptographique qui constitue le fondement de notre société numérique actuelle. La cryptographie post-quantique (PQC) n'est plus un "thème de recherche d'un futur lointain". Après avoir franchi l'étape de la publication des normes FIPS par le NIST, la PQC est entrée dans une véritable phase d'"implémentation et de migration".
 
-Compte tenu de la menace "Harvest Now, Decrypt Later", la migration vers la PQC est une priorité absolue qui doit être entreprise "immédiatement" par toutes les organisations traitant des données sensibles. En comprenant en profondeur la technologie de cryptographie de nouvelle génération et en augmentant la crypto-agilité des systèmes, surmontons en toute sécurité l'ère imminente de l'informatique quantique.
+Pour se préparer aux attaques « récolter maintenant, déchiffrer plus tard », les organisations qui traitent des données devant rester confidentielles pendant de nombreuses années devraient commencer par inventorier les usages cryptographiques, cartographier les dépendances et planifier la migration. Les priorités et les délais doivent tenir compte de la durée de confidentialité requise, du risque système et des contraintes de migration ; ils ne sont pas identiques partout. IR 8547 du NIST décrit une transition jusqu’en 2035, plus rapide pour les systèmes à haut risque.
 

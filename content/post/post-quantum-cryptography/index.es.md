@@ -34,7 +34,7 @@ La PQC, en cambio, reúne algoritmos criptográficos diseñados para ejecutarse 
 
 ## Los 4 enfoques matemáticos principales que sustentan la PQC
 
-Se han propuesto varios algoritmos de PQC basados en problemas matemáticos difíciles de resolver de manera eficiente incluso con computadoras cuánticas (como los problemas NP-difíciles). Aquí presentamos las 4 categorías principales que dominan actualmente.
+Los esquemas de PQC se diseñan a partir de familias de problemas para las que actualmente no se conocen algoritmos eficientes, ni clásicos ni cuánticos. Esto no demuestra que sean seguros frente a la computación cuántica, y la NP-dificultad de un problema general no garantiza por sí sola la seguridad de un esquema concreto. La evaluación depende de la formulación específica, los parámetros y el análisis criptográfico. A continuación se presentan cuatro familias principales.
 
 
 
@@ -89,7 +89,7 @@ NIST ha estandarizado "SLH-DSA (anteriormente SPHINCS+)" como una firma basada e
 
 ### 3. Criptografía multivariante (Multivariate Cryptography)
 
-La criptografía de polinomios multivariantes basa su seguridad en la dificultad de resolver un sistema de ecuaciones polinómicas cuadráticas simultáneas con múltiples variables (el problema MQ). Se sabe que este problema es NP-difícil.
+El problema MQ general —resolver sistemas de ecuaciones cuadráticas multivariantes— es NP-difícil bajo ciertas formulaciones. Sin embargo, se trata de un resultado de complejidad en el peor caso y no demuestra por sí solo la seguridad de un criptosistema concreto. La seguridad práctica depende de cómo se generan las instancias y las claves públicas, de los parámetros y de los ataques conocidos. Propuestas anteriores como Rainbow fueron quebradas mediante ataques clásicos.
 
 **Resumen del funcionamiento:** 
 El remitente crea un texto cifrado (firma) sustituyendo el texto sin formato (o el valor hash) en una compleja ecuación con múltiples variables proporcionada como clave pública. El destinatario legítimo posee "información oculta (una puerta trasera) que transforma la estructura de la ecuación en una forma fácil de resolver" como su clave privada, y la utiliza para descifrar (o verificar la firma).
@@ -107,10 +107,10 @@ El remitente crea un texto cifrado (firma) sustituyendo el texto sin formato (o 
 La criptografía basada en códigos aplica a la criptografía la teoría de los "códigos de corrección de errores" utilizados para corregir errores en las rutas de comunicación. El "criptosistema McEliece", propuesto en 1978, es el más famoso y uno de los más antiguos de la PQC.
 
 **Resumen del funcionamiento:** 
-El remitente codifica el texto sin formato utilizando la clave pública del destinatario (una matriz generadora de un código de corrección de errores con una estructura oculta), agrega un error intencional (ruido) y lo envía. El destinatario elimina el error usando la clave privada y extrae el texto sin formato. El atacante debe corregir el error de un código aparentemente aleatorio sin conocer su estructura, lo que se conoce como el "problema general de decodificación de síndrome", probado como NP-difícil.
+La decodificación general de síndromes es NP-difícil según las formulaciones habituales, pero ese es un resultado para el peor caso. La seguridad criptográfica también depende de la resistencia frente a ataques contra las distribuciones concretas utilizadas, como códigos generados aleatoriamente. Las variantes de McEliece se evalúan según sus códigos, parámetros y ataques clásicos y cuánticos conocidos.
 
 **Ventajas:** 
-- Tras más de 40 años de estudio exhaustivo, no se han encontrado ataques efectivos, lo que le otorga una altísima confianza en su seguridad.
+- Las variantes de McEliece se estudian desde su propuesta en 1978, pero ello no constituye una garantía de seguridad. Actualmente no se conoce un ataque práctico que rompa variantes con parámetros adecuados; el análisis continúa y nuevos resultados podrían cambiar la evaluación.
 - Procesamiento de cifrado y descifrado rápido.
 
 **Desventajas:** 
@@ -166,5 +166,5 @@ El primer y crucial paso para la transición a PQC es la creación de un Inventa
 
 Si bien la evolución de las computadoras cuánticas traerá enormes beneficios a la humanidad, también representa la mayor amenaza para la seguridad criptográfica, que es la columna vertebral de nuestra sociedad digital actual. La Criptografía Post-Cuántica (PQC) ya no es un "tema de investigación en un futuro lejano". Con el hito de la publicación de los estándares FIPS por parte del NIST, la PQC ha entrado en una fase de "implementación y transición" a gran escala.
 
-Teniendo en cuenta la amenaza de "Cosechar ahora, descifrar después", migrar a PQC es una prioridad absoluta que todas las organizaciones que manejan datos altamente confidenciales deben abordar "ahora mismo". Comprendiendo profundamente las tecnologías criptográficas de próxima generación y aumentando la agilidad criptográfica de los sistemas, preparémonos para superar de forma segura la inminente era de las computadoras cuánticas.
+Para prepararse frente a «robar ahora y descifrar después», las organizaciones que gestionan datos que deben seguir siendo confidenciales durante años deberían empezar por inventariar el uso de criptografía, identificar dependencias y planificar la migración. Las prioridades y los plazos deben tener en cuenta la vida útil de la confidencialidad, el riesgo del sistema y las limitaciones de migración; no son iguales para todos. IR 8547 de NIST describe una transición hasta 2035 y una actuación más temprana para sistemas de alto riesgo.
 

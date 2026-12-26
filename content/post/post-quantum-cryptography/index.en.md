@@ -34,7 +34,7 @@ PQC, by contrast, refers to cryptographic algorithms designed to run on classica
 
 ## The 4 Major Mathematical Approaches Supporting PQC
 
-Various PQC algorithms have been proposed based on mathematical hard problems (such as NP-hard problems) that cannot be solved efficiently even with a quantum computer. Here, we introduce the four main categories currently in the mainstream.
+PQC schemes are designed around problem families for which no efficient classical or quantum algorithms are currently known. This does not prove post-quantum security, and the NP-hardness of a general problem alone does not establish the security of a specific scheme. Security assessments depend on the concrete problem formulation, parameters, and cryptanalysis. Four major construction families are introduced below.
 
 
 
@@ -89,7 +89,7 @@ NIST has standardized "SLH-DSA (formerly SPHINCS+)" as a stateless hash-based si
 
 ### 3. Multivariate Cryptography
 
-Multivariate cryptography bases its security on the difficulty of solving systems of multivariate quadratic polynomial equations (the Multivariate Quadratic problem, or MQ problem). This problem is known to be NP-hard.
+The general MQ problem, solving systems of multivariate quadratic equations, is NP-hard under certain formulations. That is a worst-case complexity result and does not by itself establish the security of a particular cryptosystem. Practical security depends on how instances and public keys are generated, the parameters, and known attacks. Earlier proposals such as Rainbow have been broken by classical attacks.
 
 **Mechanism Overview:** 
 The sender creates a ciphertext (or signature) by substituting plaintext (or hash values) into complex equations with numerous variables provided as the public key. The legitimate receiver holds "hidden information (a trapdoor) that transforms the structure of the equations into an easily solvable form" as a private key, and uses this for decryption (or signature verification).
@@ -107,10 +107,10 @@ The sender creates a ciphertext (or signature) by substituting plaintext (or has
 Code-based cryptography applies the theory of "error-correcting codes," which are used to correct errors over communication channels, to cryptography. The "McEliece Cryptosystem," proposed in 1978, is the most famous and one of the oldest in PQC.
 
 **Mechanism Overview:** 
-The sender encodes the plaintext using the receiver's public key (a generator matrix of an error-correcting code with a hidden structure) and intentionally adds errors (noise) before sending. The receiver removes the errors using their private key to retrieve the plaintext. An attacker must correct the errors from a seemingly random code without knowing its structure, a problem known as general "syndrome decoding," which has been proven to be NP-hard.
+General syndrome decoding is NP-hard under standard formulations, but that is a worst-case result. Cryptographic security also depends on resistance to attacks against the specific distributions used, such as randomly generated codes. McEliece variants are assessed using their concrete codes, parameters, and known classical and quantum attacks.
 
 **Pros:** 
-- Has been thoroughly studied for over 40 years without any effective attacks being found, so confidence in its security is extremely high.
+- McEliece variants have been studied for decades since the 1978 proposal, but this is not a security guarantee. No practical attack is currently known to break appropriately parameterized variants; cryptanalysis continues, and new results could change the assessment.
 - Fast encryption and decryption processing.
 
 **Cons:** 
@@ -166,5 +166,5 @@ Creating a Cryptography Bill of Materials (CBOM) to accurately grasp "where," "w
 
 The evolution of quantum computers will bring tremendous benefits to humanity, while simultaneously posing the greatest threat to the cryptographic security that forms the foundation of our modern digital society. Post-Quantum Cryptography (PQC) is no longer a "research topic of the distant future." Following the milestone of NIST's publication of the FIPS standards, PQC has fully entered the phase of "implementation and migration."
 
-Given the threat of "Harvest Now, Decrypt Later," transitioning to PQC is an immediate, top-priority task for all organizations handling highly sensitive data. By deeply understanding next-generation cryptographic technologies and enhancing your system's crypto-agility, we can safely navigate the approaching quantum computer era.
+To prepare for “Harvest Now, Decrypt Later,” organizations handling data that must remain confidential for many years should begin by inventorying cryptographic use, mapping dependencies, and planning migration. Priorities and timelines should reflect the data’s confidentiality lifetime, system risk, and migration constraints; they are not identical for every system. NIST IR 8547 outlines a transition through 2035, with earlier action for high-risk systems.
 
