@@ -3,40 +3,39 @@
   "reviews": {
     "post/biography-sun-tzu/index.ru.md": {
       "source": "post/biography-sun-tzu/index.md",
-      "sourceHash": "0a15de18863aab1e5e48d309f3312d79a8b14254573a28a415435db60fdb2218",
-      "translationHash": "e032a14f419434ae7790724223e4e39caeb3b263cf24e0ca27a0a580f31f4518",
-      "reviewedAt": "2026-11-28",
+      "sourceHash": "398555108bcd1a6b60fdf0cd585c87312c34a0555b017580ead59a7b18ef86ad",
+      "translationHash": "db5d1aa0fdffa778d698dba96ce3c86dcc2328e95ff3436204441ea224d737f4",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
+      "scopeIncomplete": true,
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the whole Japanese source and all 12 extant translations: traditional biography versus contemporary evidence, attribution and composition questions, Yinqueshan manuscripts, thirteen-chapter text, core themes, Cao Cao commentary tradition, and later military/business reception. Removed the erroneous duplicate date added by the 2026-09-24 batch update; retained the prior, source-backed publication date. Article text was unchanged."
+          "note": "Re-reviewed the complete Russian title and text against the revised Japanese source. Checked the distinction between Shiji tradition and confirmed history, disputed historicity/authorship, Warring States textual formation, separate Yinqueshan Sunzi/Sun Bin witnesses, three strategic themes, later reception, and conclusion. Historical claims were cross-checked against the sources in docs/translation-review/biography-sun-tzu/source-notes.md."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked Sun Wu/Sunzi/Sun Tzu naming; Qi, Wu, Helü, Sima Qian/Shiji; Warring States; Yinqueshan; Sun Bin; and the distinction between the received text and excavated manuscript witnesses."
+          "note": "Checked Russian names and terms for Sun Wu/Sunzi, Shiji/Sima Qian, Qi, Wu, Helü, Chu, Yinqueshan, Sun Bin, передававшаяся редакция, Сражающиеся царства, сбор сведений, позднейшая рецепция."
         },
         "mathematics": {
           "status": "not_applicable",
-          "note": "No mathematical expressions or quantitative derivations occur; dates are historical reference points."
+          "note": "Neither edition contains formulas, calculations, or quantitative derivations. Dates and the traditional thirteen-chapter count are historical identifiers."
         },
         "code": {
-          "status": "not_applicable",
-          "note": "No executable code, configuration, or Mermaid diagram remains. The original Mermaid arrows were removed because they presented disputed historical and causal claims as certain."
+          "status": "checked",
+          "note": "Compared the Mermaid relationship diagram: both editions distinguish the later biographical tradition from Han tomb manuscript evidence and connect both to unresolved historicity/authorship questions. Neither edition contains executable code."
         },
         "links": {
-          "status": "not_applicable",
-          "note": "No inline Markdown links remain in the Japanese article or translations; research citations are recorded in source-notes.md."
+          "status": "checked",
+          "note": "The four reference links match the Japanese source in target and order. Their claims were checked against the cited academic and historical references; no other Markdown destinations occur."
         }
       },
-      "summary": "孫武の経歴を『史記』の後世の伝承として扱い、実在・著者・本文成立の議論を明記。銀雀山竹簡は本文伝承の証拠に限定し、孫武の生涯を証明すると誤解させる記述、普遍性・軍事機関での必読を断定する表現、因果図を除去。 Duplicate publication-date metadata was removed in this reviewed revision; the article body is unchanged.",
+      "summary": "Full-text AI re-review of the Russian Sun Tzu edition against the revised Japanese article. Qualified traditional biography and authorship claims, added textual-history context and archaeological evidence, and aligned the strategic discussion, diagram, and references.",
       "limitations": [
-        "Reviewer is AI (Codex); no independent sinologist, military historian, or native-speaker review is claimed.",
-        "Applies only to exact Japanese source and translation hashes recorded here.",
-        "Historical and textual claims were checked against references listed in source-notes.md; this is not an exhaustive textual-critical edition.",
-        "The Japanese source is the reference text; local names, transliterations, and book titles merit native-speaker review.",
-        "A Thai translation is now present and AI-reviewed on 2026-11-28; native-speaker review is not claimed. A build including the Thai revision and post-publication inspection remain pending."
+        "AI review; no native Russian editor, sinologist, or independent historian has certified idiom or historical interpretation.",
+        "The source check uses the cited secondary references and is not an exhaustive textual-critical study of the received text.",
+        "Hugo-rendered page and public deployment verification remain outstanding."
       ]
     }
   }
