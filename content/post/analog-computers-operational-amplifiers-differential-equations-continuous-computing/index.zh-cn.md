@@ -169,6 +169,13 @@ $$\text{SNR}_{\text{power}} = \left(\frac{V_{\max}}{v_{\text{noise}}}\right)^2 =
 
 在1960～1970年代的阿波罗登月计划中，NASA 广泛采用了结合两者优势的<strong>混合计算机（Hybrid Computer）</strong>：用模拟计算机实时积分火箭发动机与登月舱的6自由度高频姿态动力学方程（用于硬件在环仿真 HILS），同时用数字计算机执行高精度的地月转移轨道导航计算。
 
+
+模拟计算的有效位数由最大信号与噪声电压之比决定：
+
+$$
+b_{\text{analog}} = \log_2 \left(\frac{V_{\max}}{v_{\text{noise}}}\right) = \frac{1}{2} \log_2 (\text{SNR}_{\text{power}})
+$$
+
 ---
 
 ## 6. 阿波罗计划中混合计算机的黄金时代
@@ -189,6 +196,19 @@ $$\text{SNR}_{\text{power}} = \left(\frac{V_{\max}}{v_{\text{noise}}}\right)^2 =
 3. <strong>硅基光子模拟计算、神经形态芯片与神经常微分方程（Neural ODE）</strong>：利用马赫-曾德尔干涉仪（MZI）网格中激光干涉效应以光速完成矩阵乘法的<strong>光子模拟加速器</strong>、Carver Mead 提出的利用晶体管亚阈值区指数特性直接模拟生物脉冲神经元离子通道动力学方程的<strong>神经形态芯片（Neuromorphic Computing）</strong>，以及将离散网络层还原为连续时间微分方程 $\frac{d\mathbf{h}(t)}{dt} = f(\mathbf{h}(t), t, \theta)$ 的<strong>液态神经网络（Liquid Neural Networks）</strong>，都标志着人类正在走向“数字逻辑控制 + 模拟物理超并行计算”的全新融合时代。
 
 ---
+
+```mermaid
+flowchart TD
+    subgraph Crossbar ["模拟交叉阵列（存内计算）"]
+        V["输入向量：在行线施加电压 V₁、V₂、…、Vₙ"]
+        G["存储单元：电导 Gᵢⱼ（= 1/Rᵢⱼ）存储权重 Wᵢⱼ"]
+        I["欧姆定律：每个交点同时执行乘法 Iᵢⱼ = Gᵢⱼ · Vⱼ"]
+        K["基尔霍夫电流定律：列线自然求和 Iᵢ = Σⱼ Gᵢⱼ Vⱼ"]
+        V --> G --> I --> K
+    end
+```
+
+- <strong>伊辛机与量子退火（模拟量子计算）</strong>：将组合优化问题的能量函数直接映射到超导量子比特、光学参量振荡器（Coherent Ising Machine）或耦合振荡器电路的物理能量上，由系统的物理演化寻找能量最小值；从本质上说，这也是一种模拟计算。 待最小化的伊辛能量为： $H = -\sum_{i<j} J_{ij} \sigma_i \sigma_j - \sum_i h_i \sigma_i$.
 
 ## 8. 结论：离散与连续计算的融合
 

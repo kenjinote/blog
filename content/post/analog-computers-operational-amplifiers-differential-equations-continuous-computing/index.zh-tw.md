@@ -169,6 +169,13 @@ $$\text{SNR}_{\text{power}} = \left(\frac{V_{\max}}{v_{\text{noise}}}\right)^2 =
 
 在1960～1970年代的阿波羅登月計畫中，NASA 廣泛採用了結合兩者優勢的<strong>混合電腦（Hybrid Computer）</strong>：用類比電腦即時積分火箭發動機與登月艙的6自由度高頻姿態動力學方程（用於硬體迴路模擬 HILS），同時用數位電腦執行高精度的地月轉移軌道導航計算。
 
+
+類比計算的有效位元數由最大訊號與雜訊電壓之比決定：
+
+$$
+b_{\text{analog}} = \log_2 \left(\frac{V_{\max}}{v_{\text{noise}}}\right) = \frac{1}{2} \log_2 (\text{SNR}_{\text{power}})
+$$
+
 ---
 
 ## 6. 阿波羅計畫中的混合式電腦黃金時代
@@ -189,6 +196,19 @@ $$\text{SNR}_{\text{power}} = \left(\frac{V_{\max}}{v_{\text{noise}}}\right)^2 =
 3. <strong>矽基光子類比計算、神經形態晶片與神經常微分方程（Neural ODE）</strong>：利用馬赫-曾德爾干涉儀（MZI）網格中雷射干涉效應以光速完成矩陣乘法的<strong>光子類比加速器</strong>、Carver Mead 提出的利用電晶體次臨界區指數特性直接模擬生物脈衝神經元離子通道動力學方程的<strong>神經形態晶片（Neuromorphic Computing）</strong>，以及將離散網路層還原為連續時間微分方程 $\frac{d\mathbf{h}(t)}{dt} = f(\mathbf{h}(t), t, \theta)$ 的<strong>液態神經網路（Liquid Neural Networks）</strong>，都標誌著人類正在走向「數位邏輯控制 + 類比物理超平行計算」的全新融合時代。
 
 ---
+
+```mermaid
+flowchart TD
+    subgraph Crossbar ["類比交叉陣列（記憶體內運算）"]
+        V["輸入向量：在列線施加電壓 V₁、V₂、…、Vₙ"]
+        G["記憶體單元：電導 Gᵢⱼ（= 1/Rᵢⱼ）儲存權重 Wᵢⱼ"]
+        I["歐姆定律：每個交點同時執行乘法 Iᵢⱼ = Gᵢⱼ · Vⱼ"]
+        K["基爾霍夫電流定律：欄線自然加總 Iᵢ = Σⱼ Gᵢⱼ Vⱼ"]
+        V --> G --> I --> K
+    end
+```
+
+- <strong>伊辛機與量子退火（類比量子計算）</strong>：將組合最佳化問題的能量函數直接映射到超導量子位元、光學參量振盪器（Coherent Ising Machine）或耦合振盪器電路的物理能量上，讓系統的物理演化尋找能量最小值；本質上，這也是一種類比計算。 欲最小化的伊辛能量為： $H = -\sum_{i<j} J_{ij} \sigma_i \sigma_j - \sum_i h_i \sigma_i$.
 
 ## 8. 結論：離散與連續計算的融合
 

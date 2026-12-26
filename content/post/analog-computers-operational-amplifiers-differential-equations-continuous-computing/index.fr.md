@@ -141,6 +141,13 @@ Pour représenter une précision de $b$ bits ($2^b = V_{\max}/v_{\text{noise}}$)
 
 Lors du programme spatial Apollo, les <strong>calculateurs hybrides (Hybrid Computers)</strong> associaient la vitesse temps réel de l'analogique (simulation du vol à 6 degrés de liberté avec matériel dans la boucle) à la précision de 64 bits du numérique pour la navigation translunaire.
 
+
+Le nombre de bits effectif du calcul analogique se déduit du rapport entre le signal maximal et la tension de bruit :
+
+$$
+b_{\text{analog}} = \log_2 \left(\frac{V_{\max}}{v_{\text{noise}}}\right) = \frac{1}{2} \log_2 (\text{SNR}_{\text{power}})
+$$
+
 ---
 
 ## 6. L’âge d’or des ordinateurs hybrides dans le programme Apollo
@@ -160,6 +167,25 @@ Aujourd'hui, face à la fin de la loi de Moore et au mur énergétique du transf
 - <strong>Photonique sur silicium, puces neuromorphiques et Neural ODEs</strong> : Les processeurs photoniques utilisent l'interférence laser dans des réseaux d'interféromètres de Mach-Zehnder (MZI) pour calculer à la vitesse de la lumière ; les circuits <strong>neuromorphiques sous le seuil (Subthreshold CMOS)</strong> de Carver Mead exploitent la physique exponentielle des transistors pour émuler directement les équations différentielles des neurones biologiques, tandis que les <strong>Neural ODEs et réseaux liquides</strong> réconcilient équations différentielles continues et intelligence artificielle moderne.
 
 ---
+
+L’évolution continue de l’état d’une Neural ODE est décrite par cette équation différentielle :
+
+$$
+\frac{d\mathbf{h}(t)}{dt} = f(\mathbf{h}(t), t, \theta)
+$$
+
+```mermaid
+flowchart TD
+    subgraph Crossbar ["Matrice croisée analogique (calcul en mémoire)"]
+        V["Vecteur d’entrée : tensions V₁, V₂, ..., Vₙ sur les lignes"]
+        G["Cellules mémoire : la conductance Gᵢⱼ (= 1/Rᵢⱼ) stocke le poids Wᵢⱼ"]
+        I["Loi d’Ohm : Iᵢⱼ = Gᵢⱼ · Vⱼ multiplie simultanément à chaque croisement"]
+        K["Loi des nœuds de Kirchhoff : Iᵢ = Σⱼ Gᵢⱼ Vⱼ additionne les courants de chaque colonne"]
+        V --> G --> I --> K
+    end
+```
+
+- <strong>Machines d’Ising et recuit quantique (calcul quantique analogique)</strong> : l’énergie d’un problème d’optimisation combinatoire est directement mappée sur l’énergie physique d’un système de qubits supraconducteurs, d’oscillateurs paramétriques optiques (Coherent Ising Machine) ou de circuits d’oscillateurs couplés. L’évolution physique du système recherche un minimum d’énergie : c’est, au fond, une autre forme de calcul analogique. L’énergie d’Ising à minimiser est : $H = -\sum_{i<j} J_{ij} \sigma_i \sigma_j - \sum_i h_i \sigma_i$.
 
 ## 8. Conclusion : la synthèse du calcul discret et continu
 

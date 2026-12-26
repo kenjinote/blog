@@ -149,6 +149,13 @@ Hinzu kommen Schrotrauschen, $1/f$-Rauschen und Offset-Drift $V_{\text{os}}$ (di
 
 Im Apollo-Raumfahrtprogramm kombinierten <strong>Hybridrechner (Hybrid Computers)</strong> die Echtzeit-Differentialgleichungslösung analoger Subsysteme (für Hardware-in-the-Loop-Flugsimulatoren) mit der hohen Präzision digitaler Bahnnavigationsrechner.
 
+
+Die effektive Bitzahl des Analogrechners ergibt sich aus dem Verhältnis von maximalem Signalpegel und Rauschspannung:
+
+$$
+b_{\text{analog}} = \log_2 \left(\frac{V_{\max}}{v_{\text{noise}}}\right) = \frac{1}{2} \log_2 (\text{SNR}_{\text{power}})
+$$
+
 ---
 
 ## 6. Das goldene Zeitalter hybrider Computer im Apollo-Programm
@@ -168,6 +175,25 @@ Heute stößt die digitale CMOS-Skalierung an atomare Grenzen, während Deep-Lea
 - <strong>Silizium-Photonik, Neuromorphe Chips und Neural ODEs</strong>: Kohärente optische Prozessoren berechnen Matrixmultiplikationen durch Lichtinterferenz in Mach-Zehnder-Interferometern mit Lichtgeschwindigkeit; <strong>neuromorphe Subthreshold-CMOS-Schaltungen</strong> (nach Carver Mead) bilden die exponentielle Ionenkanal-Physik biologischer Neuronen direkt im Silizium nach, und <strong>Liquid Neural Networks / Neural ODEs</strong> vereinen kontinuierliche Differentialgleichungen mit moderner Künstlicher Intelligenz.
 
 ---
+
+Die kontinuierliche Zustandsentwicklung eines Neural ODE wird durch eine Differentialgleichung beschrieben:
+
+$$
+\frac{d\mathbf{h}(t)}{dt} = f(\mathbf{h}(t), t, \theta)
+$$
+
+```mermaid
+flowchart TD
+    subgraph Crossbar ["Analoges Crossbar-Array (In-Memory Computing)"]
+        V["Eingabevektor: Spannungen V₁, V₂, ..., Vₙ an die Zeilen"]
+        G["Speicherzellen: Leitwert Gᵢⱼ (= 1/Rᵢⱼ) speichert Gewicht Wᵢⱼ"]
+        I["Ohmsches Gesetz: Iᵢⱼ = Gᵢⱼ · Vⱼ multipliziert gleichzeitig an jedem Kreuzungspunkt"]
+        K["Kirchhoffsche Knotenregel: Iᵢ = Σⱼ Gᵢⱼ Vⱼ addiert die Ströme in jeder Spalte"]
+        V --> G --> I --> K
+    end
+```
+
+- <strong>Ising-Maschinen und Quantenannealing (analoge Quantenberechnung)</strong>: Die Energie eines kombinatorischen Optimierungsproblems wird direkt auf die physikalische Energie eines Systems aus supraleitenden Qubits, optischen parametrischen Oszillatoren (Coherent Ising Machine) oder gekoppelten Oszillatorschaltungen abgebildet. Dessen physikalische Relaxation sucht ein Energieminimum – im Kern eine weitere Form des Analogrechnens. Die zu minimierende Ising-Energie lautet: $H = -\sum_{i<j} J_{ij} \sigma_i \sigma_j - \sum_i h_i \sigma_i$.
 
 ## 8. Schluss: Die Verbindung von diskreter und kontinuierlicher Berechnung
 

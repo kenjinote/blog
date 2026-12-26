@@ -141,6 +141,13 @@ Para representar $b$ bits de precisión ($2^b = V_{\max}/v_{\text{noise}}$) en u
 
 Durante el programa Apolo, las <strong>computadoras híbridas (Hybrid Computers)</strong> combinaron la velocidad en tiempo real analógica (simulación de vuelo de 6 grados de libertad con hardware en el lazo) con la precisión digital de 64 bits para la navegación translunar.
 
+
+El número efectivo de bits del cálculo analógico se obtiene de la relación entre la señal máxima y la tensión de ruido:
+
+$$
+b_{\text{analog}} = \log_2 \left(\frac{V_{\max}}{v_{\text{noise}}}\right) = \frac{1}{2} \log_2 (\text{SNR}_{\text{power}})
+$$
+
 ---
 
 ## 6. La edad de oro de los ordenadores híbridos en el programa Apolo
@@ -160,6 +167,25 @@ Hoy, ante el agotamiento de la ley de Moore y el muro energético del movimiento
 - <strong>Fotónica de silicio, chips neuromórficos y Neural ODEs</strong>: Los procesadores fotónicos usan interferencia láser en mallas de interferómetros de Mach-Zehnder (MZI) para multiplicar matrices a la velocidad de la luz; los circuitos <strong>neuromórficos subumbral (Subthreshold CMOS)</strong> de Carver Mead emulan directamente las ecuaciones diferenciales de los canales iónicos neuronales, y las <strong>Neural ODEs / redes neuronales líquidas</strong> unen las ecuaciones diferenciales continuas con la inteligencia artificial moderna.
 
 ---
+
+La evolución continua del estado de una Neural ODE se describe mediante esta ecuación diferencial:
+
+$$
+\frac{d\mathbf{h}(t)}{dt} = f(\mathbf{h}(t), t, \theta)
+$$
+
+```mermaid
+flowchart TD
+    subgraph Crossbar ["Matriz cruzada analógica (cómputo en memoria)"]
+        V["Vector de entrada: tensiones V₁, V₂, ..., Vₙ en los cables de fila"]
+        G["Celdas de memoria: la conductancia Gᵢⱼ (= 1/Rᵢⱼ) almacena el peso Wᵢⱼ"]
+        I["Ley de Ohm: Iᵢⱼ = Gᵢⱼ · Vⱼ multiplica simultáneamente en cada cruce"]
+        K["Ley de corrientes de Kirchhoff: Iᵢ = Σⱼ Gᵢⱼ Vⱼ suma las corrientes de cada columna"]
+        V --> G --> I --> K
+    end
+```
+
+- <strong>Máquinas de Ising y recocido cuántico (computación cuántica analógica)</strong>: La energía de un problema de optimización combinatoria se asigna directamente a la energía física de un sistema de cúbits superconductores, osciladores paramétricos ópticos (Coherent Ising Machine) o circuitos de osciladores acoplados. La evolución física del sistema busca un mínimo de energía; en esencia, es otra forma de cálculo analógico. La energía de Ising que se minimiza es: $H = -\sum_{i<j} J_{ij} \sigma_i \sigma_j - \sum_i h_i \sigma_i$.
 
 ## 8. Conclusión: la síntesis del cálculo discreto y continuo
 

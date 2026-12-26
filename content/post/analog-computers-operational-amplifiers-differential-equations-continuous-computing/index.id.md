@@ -141,6 +141,13 @@ Untuk menyajikan presisi $b$ bit ($2^b = V_{\max}/v_{\text{noise}}$) pada satu k
 
 Dalam program luar angkasa Apollo, <strong>Komputer Hibrida (Hybrid Computers)</strong> menggabungkan kecepatan waktu-nyata analog (simulasi penerbangan 6 derajat kebebasan *Hardware-in-the-Loop*) dengan presisi digital 64-bit untuk navigasi orbit translunar.
 
+
+Jumlah bit efektif komputasi analog ditentukan oleh perbandingan sinyal maksimum dengan tegangan derau:
+
+$$
+b_{\text{analog}} = \log_2 \left(\frac{V_{\max}}{v_{\text{noise}}}\right) = \frac{1}{2} \log_2 (\text{SNR}_{\text{power}})
+$$
+
 ---
 
 ## 6. Masa keemasan komputer hibrida dalam program Apollo
@@ -160,6 +167,25 @@ Kini, saat Hukum Moore mendekati batas atomik dan model kecerdasan buatan (*Deep
 - <strong>Fotonika Silikon, Chip Neuromorfik, dan Neural ODE</strong>: Prosesor fotonik memanfaatkan interferensi laser pada jejaring interferometer Mach-Zehnder (MZI) untuk mengalikan matriks dengan kecepatan cahaya; rangkaian <strong>CMOS sub-ambang neuromorfik</strong> gagasan Carver Mead meniru langsung persamaan diferensial kanal ion neuron biologis, sementara <strong>Neural ODEs dan Liquid Neural Networks</strong> menyatukan kembali persamaan diferensial waktu-kontinu dengan kecerdasan buatan modern.
 
 ---
+
+Perubahan keadaan Neural ODE secara kontinu dinyatakan oleh persamaan diferensial berikut:
+
+$$
+\frac{d\mathbf{h}(t)}{dt} = f(\mathbf{h}(t), t, \theta)
+$$
+
+```mermaid
+flowchart TD
+    subgraph Crossbar ["Array crossbar analog (komputasi dalam memori)"]
+        V["Vektor masukan: tegangan V₁, V₂, ..., Vₙ pada kabel baris"]
+        G["Sel memori: konduktansi Gᵢⱼ (= 1/Rᵢⱼ) menyimpan bobot Wᵢⱼ"]
+        I["Hukum Ohm: Iᵢⱼ = Gᵢⱼ · Vⱼ mengalikan serentak di setiap persilangan"]
+        K["Hukum arus Kirchhoff: Iᵢ = Σⱼ Gᵢⱼ Vⱼ menjumlahkan arus di tiap kolom"]
+        V --> G --> I --> K
+    end
+```
+
+- <strong>Mesin Ising dan quantum annealing (komputasi kuantum analog)</strong>: Energi masalah optimisasi kombinatorial dipetakan langsung ke energi fisik sistem yang menggunakan qubit superkonduktor, osilator parametrik optik (Coherent Ising Machine), atau rangkaian osilator terkopel. Evolusi fisik sistem mencari energi minimum; pada dasarnya ini merupakan bentuk lain komputasi analog. Energi Ising yang diminimalkan adalah: $H = -\sum_{i<j} J_{ij} \sigma_i \sigma_j - \sum_i h_i \sigma_i$.
 
 ## 8. Kesimpulan: sintesis komputasi diskret dan kontinu
 
