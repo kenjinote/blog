@@ -33,10 +33,18 @@
       },
       "summary": "Full-text AI re-review of the Thai Sun Tzu edition against the revised Japanese article. The Japanese source now distinguishes traditional biography from historical evidence, describes textual formation and Yinqueshan finds cautiously, and qualifies later business interpretations; the Thai text was expanded to cover the same scope.",
       "limitations": [
-        "AI review; no native Thai editor, sinologist, or independent historian has certified idiom or the historical interpretation.",
+        "AI review; no native editor, sinologist, or independent historian has certified idiom or historical interpretation.",
         "The source check uses the cited secondary references and is not an exhaustive textual-critical study of the received text.",
-        "Hugo-rendered page and public deployment verification remain outstanding."
-      ]
+        "The isolated Hugo article pages rendered and their canonical/alternate metadata was checked, but full-site integration and public deployment verification remain outstanding."
+      ],
+      "renderVerification": {
+        "date": "2026-12-26",
+        "command": "Hugo v0.139.0; isolated article content bundle; production minified build; baseURL https://kenji.blog/; non-article kinds disabled",
+        "result": "exit 0; generated the Japanese source and all 13 translated article HTML pages",
+        "htmlChecks": "All 14 article pages have a canonical URL and 15 unique alternate links (14 language variants plus x-default).",
+        "warnings": "Hugo emitted missing theme i18n strings for pt: toggleMenu, darkMode, article.tableOfContents, article.readingTime, article.lastUpdatedOn, footer.builtWith, and footer.designedBy.",
+        "limitations": "This isolated bundle build does not verify the full-site build or the public deployment. Keep scopeIncomplete true until those checks pass."
+      }
     }
   }
 }

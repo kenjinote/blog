@@ -40015,7 +40015,7 @@
       "translationHash": "c14f89262836f01c2445c9d5508f10105c1eca988a9a0b666d6ee50e7aad2c9a",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/biography-sun-tzu/index.en.json",
-      "evidenceHash": "06935747ed74e66b09e3a10269cc50e1f54b7acbe2eb03ff213be138f583efe5",
+      "evidenceHash": "d483d73e04e479debe23fd962ec6b7a9de61d28068c86d85e4bb2990304a643e",
       "scopeIncomplete": true
     },
     "post/biography-sun-tzu/index.de.md": {
@@ -40026,7 +40026,7 @@
       "translationHash": "751c5af3b1ccea3426466dfda59d533978a8c3809f886d3f3ed8e97c01d9ff87",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/biography-sun-tzu/index.de.json",
-      "evidenceHash": "864e4596f6546fed9361fb161b98554ff161d720280dbac621dd11e85ce23f4d",
+      "evidenceHash": "40817e6eb8ae006cb6b9dcb16e03d8794299ca723166ed80f75f19bc9a390c7e",
       "scopeIncomplete": true
     },
     "post/biography-sun-tzu/index.es.md": {
@@ -40037,7 +40037,7 @@
       "translationHash": "29afca7f13db20404d670765d54cbd39b0c6f7580727cee21d54e8fcbb5d5fda",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/biography-sun-tzu/index.es.json",
-      "evidenceHash": "ee6e4449d16911786a06020bd8ece83a257439992ce43811a042b770dad308ba",
+      "evidenceHash": "9f01e261a0f4312b48346132873fbc2aba22c45d99b443dea156cc358cd9572b",
       "scopeIncomplete": true
     },
     "post/biography-sun-tzu/index.fr.md": {
@@ -40048,7 +40048,7 @@
       "translationHash": "4ea559c68d40136aefa16b4a25a5b9a03fcd7beabf701ad49bb7b2fdbdb9dba9",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/biography-sun-tzu/index.fr.json",
-      "evidenceHash": "6401993fecd6e367c920fc45465d24479f4306e71981a7ed20921e627d588c65",
+      "evidenceHash": "93dd84246bce5ae9b7d0ffe29e6026ad40d81ed900433ee6c71dd7433bd9e06a",
       "scopeIncomplete": true
     },
     "post/biography-sun-tzu/index.hi.md": {
@@ -40059,7 +40059,7 @@
       "translationHash": "c81bd9ac9a4ed9e2949079bbe943a9c83b689733e2f5106741797cc035ada45f",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/biography-sun-tzu/index.hi.json",
-      "evidenceHash": "92cac5cef108cb069176335340427d1b649cbbb6b33151f54c8d53aea8071a7e",
+      "evidenceHash": "83285ce728a3fa477880f5ce59e911ca1c87ad0814e825750cb7cdefb6bd196b",
       "scopeIncomplete": true
     },
     "post/biography-sun-tzu/index.id.md": {
@@ -40070,7 +40070,7 @@
       "translationHash": "39f4dadb350b596f1e61078f4f76ecb519b2ab73029235f946d5fc75484909d0",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/biography-sun-tzu/index.id.json",
-      "evidenceHash": "504d359438f06b744ca0c05565e936d90ac01e50dddf56e0d37899096a5c6679",
+      "evidenceHash": "2bd3f06ba3fa779e14005bdeb062bc257173874188f915a00c1bd61cb71f0ea8",
       "scopeIncomplete": true
     },
     "post/biography-sun-tzu/index.ko.md": {
@@ -40081,7 +40081,7 @@
       "translationHash": "335d13cd486ccac186c8d5ec3c9d20cad39a1a26a230a42364f7d052c3c57061",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/biography-sun-tzu/index.ko.json",
-      "evidenceHash": "c4b3b4f9d4caa06866b619274951e4575a8bd3eab9f5026da9f84acc850d291f",
+      "evidenceHash": "705ab127bcf4e476887e8c1f73eaad1deb359198d1d6c2575138f1a648f0dac1",
       "scopeIncomplete": true
     },
     "post/biography-sun-tzu/index.pt.md": {
@@ -40092,7 +40092,7 @@
       "translationHash": "c9ffbfbece89eff02ad9e971d41f941b8014895f76f999eba185d707318e4bd8",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/biography-sun-tzu/index.pt.json",
-      "evidenceHash": "5d9ff04562be3a59ba2efdb9a8be44703f7ffee983261767c92a660b2c4fe250",
+      "evidenceHash": "92d5bc55e4679c9724c8b6c2d8d45152bfffb88774d00f847a1610654b3cbcda",
       "scopeIncomplete": true
     },
     "post/biography-sun-tzu/index.ru.md": {
@@ -40103,7 +40103,7 @@
       "translationHash": "db5d1aa0fdffa778d698dba96ce3c86dcc2328e95ff3436204441ea224d737f4",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/biography-sun-tzu/index.ru.json",
-      "evidenceHash": "7b14483f8bb5096a9419feaab054f7f331171ab0319a7e1de617aab867aeae67",
+      "evidenceHash": "a666479a52ef059e0289ae1216a21a15149de3ad71d6a2fc9da67678f09c9de1",
       "scopeIncomplete": true
     },
     "post/biography-sun-tzu/index.zh-cn.md": {
@@ -40114,7 +40114,7 @@
       "translationHash": "aca878f0f5868c4b6e9dbc4918e2799cdac43eed0b24466155ae0c2a20a6ccde",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/biography-sun-tzu/index.zh-cn.json",
-      "evidenceHash": "8debe7f55e20a41160bbd8915ffbcf73038b332a451f71b2600ac16ac3becc7e",
+      "evidenceHash": "2264f18165286cfd967d46c84d802f2c9f97bd736826a4bd4d90a535606b1013",
       "scopeIncomplete": true
     },
     "post/biography-sun-tzu/index.zh-tw.md": {
@@ -40125,7 +40125,7 @@
       "translationHash": "9d8fba0d96efddb2146dfba0c7546f0f59b19a6ea2dc40ff2d0d13c6c926d675",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/biography-sun-tzu/index.zh-tw.json",
-      "evidenceHash": "03a96c374ce575bafede6ed1c322158c73c07d1d6cf35db9f993954b19ffff39",
+      "evidenceHash": "5e832bb8d22a12758a608524e96c784e7d86b8b70368d24d62a38dc1f6f82cba",
       "scopeIncomplete": true
     },
     "post/biography-sun-tzu/index.ar.md": {
@@ -40136,7 +40136,7 @@
       "translationHash": "63835161ba9a79a0e3e394018e95966b5976876d371b5a5a11ac39808995abc7",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/biography-sun-tzu/index.ar.json",
-      "evidenceHash": "c25661bd1f1f6f95de3039e4e6059ba3ee58d155fd5d364543c8694fd2cd2daa",
+      "evidenceHash": "09d4fa03796764915866f59e4e3ab8ed26f43e2f1789afc96be29e86fcc569fc",
       "scopeIncomplete": true
     },
     "post/biography-thomas-edison/index.en.md": {
@@ -48281,7 +48281,7 @@
       "translationHash": "70515c162ac73a43afd7a008cd8f9c1ed6416c797510c0982e9cf90b5a44ba8c",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/biography-sun-tzu/index.th.json",
-      "evidenceHash": "ee7b6099cafa55ed2b1bbfd5a9690f01b037e9d96f1ed76ab2fb2b47293f8e4b",
+      "evidenceHash": "091cb9f7d4142bbfba43ed5507febeacbeaca157c2b77318cdca4df1ed5a932e",
       "scopeIncomplete": true
     },
     "post/ソースコードの行数/index.ar.md": {
