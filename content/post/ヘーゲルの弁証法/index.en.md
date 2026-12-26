@@ -1,5 +1,5 @@
 ---
-title: 'What is Hegel''s Dialectic? The Concept of Aufheben and its Application in Daily Life and Programming'
+title: 'Hegelian Dialectic: Aufheben (Sublation) in Everyday Life and Programming'
 date: "2026-09-24T19:44:38+09:00"
 slug: "HegelのDialectic"
 date: 2022-09-09T23:13:19+09:00
@@ -7,19 +7,19 @@ tags: ["Philosophy","Hegel","Dialectic"]
 draft: false
 image: "images/img.webp"
 categories: ["it-technology"]
-description: 'We explain ''Hegel''s Dialectic'', a concept of overcoming conflicts and contradictions to develop into a higher dimension. We explore it in an easy-to-understand way with familiar examples, not only as a philosophical concept but also through laws of nature and evolution via bug fixes in computer programs.'
+description: 'An accessible introduction to Hegelian dialectic and Aufheben (sublation), with familiar examples from nature and software development.'
 ---
-## What is Hegel's Dialectic?
+## What Is Hegelian Dialectic?
 
-> Hegel grasped the positive significance of the contradictions that reason falls into, and argued that in general, all finite things produce their opposites driven by inherent contradictions, and through mediation, they are both sublated to a higher stage, establishing this as the principle of all movement in the real world.
+> Hegel recognized the positive significance of the contradictions that reason encounters. In general, he argued, every finite thing gives rise to its opposite through contradictions inherent within it; through their mediation, both are sublated to a higher stage. He treated this process as the principle governing all movement in the real world.
 > (From Kotobank)
 
-My interpretation is that all ideologies, assertions, and ideas in the real world are not simply correct in a one-sided manner. They always contain contradictions within them, and in the process of understanding and incorporating these opposing structures, one's awareness develops to a higher level.
+I understand this to mean that no ideology, claim, or way of thinking in the real world is simply right in every respect. Each contains internal contradictions, and by understanding and incorporating its opposing elements, our understanding can develop to a higher level.
 
-I think this applies not only to human thinking but also to all phenomena in the natural world.
+I think this applies not only to human thought but also to phenomena throughout the natural world.
 
-For all matter, every action has a reaction; every movement involves friction; gravity is not just for the sun and earth but mutually affects all matter. The currents of rivers and winds don't just flow in one direction; they are subjected to various forces, changing their flow moment by moment.
+For example, every force has a counterforce; motion is accompanied by friction; and gravity acts between all bodies, not only between the Sun and Earth. Rivers and winds do not flow in a single direction unchanged; their currents shift from moment to moment under various forces.
 
-Speaking in technical terms, computer programs also inherently contain bugs, and by resolving them, they evolve into higher-level programs. A program without bugs could be considered an uninteresting, stagnant program. It will eventually become obsolete.
+In technical terms, computer programs, too, always contain bugs; fixing them can lead to better programs. A bug-free program could be seen as undeveloped and uninteresting, and it will eventually become obsolete.
 
-The surrounding environment is constantly changing with the times. Instead of ignoring self-contradictions, strangely justifying them, or rigidly fixing our mindsets, I want us to always review our ways of thinking and perceiving things, flexibly adapting our thoughts.
+The world around us keeps changing over time. Instead of ignoring our contradictions, trying to justify them in questionable ways, or fixing our views in place, I want to keep revisiting how I think and see things, and stay open to changing my mind.

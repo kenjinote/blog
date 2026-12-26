@@ -21,7 +21,7 @@ entwickelt sich unsere Erkenntnis auf eine höhere Ebene.
 Ich glaube, das gilt nicht nur für menschliches Denken, sondern auch für alle Phänomene in der Natur.
 
 Für alle Materie gilt: Wo eine Aktion ist, ist auch eine Reaktion; wenn sich ein Objekt bewegt, entsteht Reibung; die Schwerkraft wirkt nicht nur zwischen Sonne und Erde, sondern alle Substanzen beeinflussen sich gegenseitig.
-Der Fluss von Flüssen und Wind strömt nicht nur in eine Richtung, sondern ist verschiedenen Kräften ausgesetzt und verändert sich in jedem Moment.
+Flüsse und Winde fließen nicht einfach nur in eine Richtung; verschiedene Kräfte wirken auf sie ein und verändern ihre Strömung in jedem Moment.
 
 Technisch gesehen enthalten auch Computerprogramme intern immer Bugs, und indem man sie behebt, werden sie zu Programmen auf einem höheren Niveau.
 Ich denke, man kann sagen, dass ein Programm ohne Bugs ein uninteressantes Programm ist, das sich nicht mehr weiterentwickelt. Es wird irgendwann obsolet sein.

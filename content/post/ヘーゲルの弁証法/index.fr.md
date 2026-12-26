@@ -21,10 +21,10 @@ notre perception se développe vers un niveau supérieur.
 Je pense que cela s'applique non seulement à la façon de penser humaine, mais aussi à tous les phénomènes du monde naturel.
 
 Pour toute matière, s'il y a une action, il y a une réaction ; si un objet bouge, il y a de la friction ; la gravité affecte mutuellement non seulement le soleil et la terre, mais toutes les substances entre elles.
-Le cours des rivières et le souffle du vent ne vont pas seulement dans une seule direction, mais sont soumis à diverses forces, changeant à chaque instant.
+Les rivières et les vents ne suivent pas une seule direction immuable : diverses forces modifient leur cours à chaque instant.
 
 Techniquement parlant, les programmes informatiques contiennent également toujours des bugs en interne, et c'est en les supprimant qu'ils deviennent des programmes de niveau supérieur.
 Je pense qu'on peut dire qu'un programme sans bugs est un programme inintéressant qui ne se développe plus. Il finira par devenir obsolète.
 
 L'environnement qui nous entoure change constamment avec le temps. Plutôt que d'ignorer ou de justifier bizarrement nos propres contradictions, ou de figer notre façon de penser,
-je souhaite revoir constamment ma façon de penser et de percevoir les choses, et modifier mes réflexions avec souplesse.
+je souhaite réexaminer régulièrement ma façon de penser et de percevoir les choses, et faire évoluer ma pensée avec souplesse.

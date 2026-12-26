@@ -28,8 +28,8 @@ nuestra percepción evoluciona hacia un nivel superior.
 
 Creo que esto se aplica no solo a la forma de pensar de las personas, sino también a todos los fenómenos del mundo natural.
 
-En toda la materia, si hay una acción, hay una reacción; si todo se mueve, hay fricción. La gravedad no solo existe para el sol y la Tierra, sino que todas las sustancias se influyen mutuamente.
-El flujo de un río y el flujo del viento no fluyen simplemente en una sola dirección, sino que, al recibir diversas fuerzas, su flujo cambia en un instante.
+En toda la materia, a una acción le corresponde una reacción, y todo movimiento implica fricción. La gravedad no actúa únicamente entre el Sol y la Tierra: todos los cuerpos se atraen mutuamente.
+Ni los ríos ni el viento fluyen en una sola dirección: distintas fuerzas modifican su curso a cada instante.
 
 Hablando en términos técnicos, los programas de computadora también contienen inevitablemente errores (bugs) en su interior, y al eliminarlos, se desarrollan en programas de mayor nivel.
 Creo que se puede decir que un programa sin errores es un programa aburrido que no ha evolucionado. Tarde o temprano, quedará obsoleto.

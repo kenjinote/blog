@@ -48418,135 +48418,123 @@
     },
     "post/ヘーゲルの弁証法/index.ar.md": {
       "source": "post/ヘーゲルの弁証法/index.md",
-      "reviewedAt": "2026-11-28",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
-      "sourceHash": "f126d01b86ec98cb8ecd11bcd9cc08085f2456f5d565fd7bb66954d8551c385a",
-      "translationHash": "88b0fe9d5ca0a5d0aa79abddff7fa63bf719931884d433900cca23d6bfc0dc70",
+      "sourceHash": "7e3a58e283c41752227b0463470cc874331cde7c0ecdc8badcfe03eccf8655ea",
+      "translationHash": "0d248b750c82740f1a27ee7a244454c55718526e34567ee5f7df6d970634dbd0",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/ヘーゲルの弁証法/index.ar.json",
-      "evidenceHash": "2acac2674479867d439facb6dfccbb204fcb8a5fbd0827ac29d476d980e1fa0a",
-      "scopeIncomplete": true
+      "evidenceHash": "56ab3a2ad90a1602ab0ca43fbb68d0b278f6ef6ab75ec02a5ea4f4db75644d90"
     },
     "post/ヘーゲルの弁証法/index.de.md": {
       "source": "post/ヘーゲルの弁証法/index.md",
-      "reviewedAt": "2026-11-28",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
-      "sourceHash": "f126d01b86ec98cb8ecd11bcd9cc08085f2456f5d565fd7bb66954d8551c385a",
-      "translationHash": "134d16024d2a21fa5bd50c83edfc225d470f39fd13453f9885c48aa4ff657ac1",
+      "sourceHash": "7e3a58e283c41752227b0463470cc874331cde7c0ecdc8badcfe03eccf8655ea",
+      "translationHash": "2fc0a0fcdba15082453953a9e8ac18b4077949caa2acca0c968efd0f99aac6d7",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/ヘーゲルの弁証法/index.de.json",
-      "evidenceHash": "4c9d180578debd3764fbe077b2e7b98806a9567bda3f6f481f5f2758a75401f6",
-      "scopeIncomplete": true
+      "evidenceHash": "b37ccb44579393096ab9b0517faa323585be8083101f93004801b3febdc13ba6"
     },
     "post/ヘーゲルの弁証法/index.en.md": {
       "source": "post/ヘーゲルの弁証法/index.md",
-      "reviewedAt": "2026-11-28",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
-      "sourceHash": "f126d01b86ec98cb8ecd11bcd9cc08085f2456f5d565fd7bb66954d8551c385a",
-      "translationHash": "3d03b4eab2f4097c7f900eabcd914fa1b2362a3a2f2aff0dfc382c079648563e",
+      "sourceHash": "7e3a58e283c41752227b0463470cc874331cde7c0ecdc8badcfe03eccf8655ea",
+      "translationHash": "dc41131e1b65f6f95ed872aae2027817ed9762db9552e9012308e8af48a97a71",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/ヘーゲルの弁証法/index.en.json",
-      "evidenceHash": "800d00285a3c9f0075573988879785b130197394047c873a18de0a028694f667",
-      "scopeIncomplete": true
+      "evidenceHash": "930535df5512c91b2aff1908bfef39edb327fac46b12094f1caf3767223c9bdf"
     },
     "post/ヘーゲルの弁証法/index.es.md": {
       "source": "post/ヘーゲルの弁証法/index.md",
-      "reviewedAt": "2026-11-28",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
-      "sourceHash": "f126d01b86ec98cb8ecd11bcd9cc08085f2456f5d565fd7bb66954d8551c385a",
-      "translationHash": "e3ae0e6128305ded1f2a79701752a2b4572768a40f316feb0141d270958fa97b",
+      "sourceHash": "7e3a58e283c41752227b0463470cc874331cde7c0ecdc8badcfe03eccf8655ea",
+      "translationHash": "abd712f4710259ddc073f004853909d6ad1485bd6fb0c83b6e099b551c068e55",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/ヘーゲルの弁証法/index.es.json",
-      "evidenceHash": "7a09ad08b39818e965e7fecd147077857b2c0798db5cb1dfb379d13b4348d047",
-      "scopeIncomplete": true
+      "evidenceHash": "afc1565e10e6df6bb6742131ded1bfd7d00de5ada1a052620c563c87dc10c158"
     },
     "post/ヘーゲルの弁証法/index.fr.md": {
       "source": "post/ヘーゲルの弁証法/index.md",
-      "reviewedAt": "2026-11-28",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
-      "sourceHash": "f126d01b86ec98cb8ecd11bcd9cc08085f2456f5d565fd7bb66954d8551c385a",
-      "translationHash": "de67a0045623667f1c44ff32f97560ff0b318b0b58f8e02b7636eba81a992027",
+      "sourceHash": "7e3a58e283c41752227b0463470cc874331cde7c0ecdc8badcfe03eccf8655ea",
+      "translationHash": "e4f23dfc7b513022c2e51c3cbefb4e4d68f02e361fb0d487b6cbca98acd12a00",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/ヘーゲルの弁証法/index.fr.json",
-      "evidenceHash": "f26f28f5463ef426590534e964a7bc05681847792ae22411cde3f76ead7dd084",
-      "scopeIncomplete": true
+      "evidenceHash": "9ed76948254cd781417dd5bc3ae79702549ae986664a39c69c11354d8e541b1d"
     },
     "post/ヘーゲルの弁証法/index.hi.md": {
       "source": "post/ヘーゲルの弁証法/index.md",
-      "reviewedAt": "2026-11-28",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
-      "sourceHash": "f126d01b86ec98cb8ecd11bcd9cc08085f2456f5d565fd7bb66954d8551c385a",
-      "translationHash": "1f30c44d852bcd437537ae1d258d9813beeccc2f6bf7fd0d9b1fb767b16be941",
+      "sourceHash": "7e3a58e283c41752227b0463470cc874331cde7c0ecdc8badcfe03eccf8655ea",
+      "translationHash": "1cc8a23c124ef8dd3f27b8eb3db021bcac4d8629367de0f1eb486eed91444d29",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/ヘーゲルの弁証法/index.hi.json",
-      "evidenceHash": "a107814f6b9b0ab63085a0fc8aad48c62f15a498da37b38106c610f43a6d1684",
-      "scopeIncomplete": true
+      "evidenceHash": "b674aa36c97068ab138f8a858d29b575066b047ebd9065f7f21ecc7c8247b3c5"
     },
     "post/ヘーゲルの弁証法/index.id.md": {
       "source": "post/ヘーゲルの弁証法/index.md",
-      "reviewedAt": "2026-11-28",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
-      "sourceHash": "f126d01b86ec98cb8ecd11bcd9cc08085f2456f5d565fd7bb66954d8551c385a",
-      "translationHash": "7b7c6ed3933ee7af6a57f00837b74488852ae14e34de626f9630ce2a545fbf6a",
+      "sourceHash": "7e3a58e283c41752227b0463470cc874331cde7c0ecdc8badcfe03eccf8655ea",
+      "translationHash": "df0539f14362342a6ba2994c485abdd408a45b1d91f84f1b9ab2d64036a2f05a",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/ヘーゲルの弁証法/index.id.json",
-      "evidenceHash": "730c1ea7d747bb75d20188e0f70686bc9ba45ebf0e9389163f6484b89b35d44c",
-      "scopeIncomplete": true
+      "evidenceHash": "ff43548fade8d9f0e48aff16bcd2299361cd62ebfe7bc6bc19ccc8964bbb1788"
     },
     "post/ヘーゲルの弁証法/index.ko.md": {
       "source": "post/ヘーゲルの弁証法/index.md",
-      "reviewedAt": "2026-11-28",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
-      "sourceHash": "f126d01b86ec98cb8ecd11bcd9cc08085f2456f5d565fd7bb66954d8551c385a",
-      "translationHash": "762ccaafc1fc568ff4e57c17810d63c2cff231c6858c11731c5784dff9569001",
+      "sourceHash": "7e3a58e283c41752227b0463470cc874331cde7c0ecdc8badcfe03eccf8655ea",
+      "translationHash": "be3a6468433dd1d8cf03072b069fbfb4c8c9b6dc2f9a096184d19d661902554a",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/ヘーゲルの弁証法/index.ko.json",
-      "evidenceHash": "b4a50ff677bef9e2423d81855d8810be85df33411870dcdb898f4c80fc7d9a0a",
-      "scopeIncomplete": true
+      "evidenceHash": "8d831797d09aa4ea131d51805001c4d33d78dba6c7db65a180b3fea31a0d1c83"
     },
     "post/ヘーゲルの弁証法/index.pt.md": {
       "source": "post/ヘーゲルの弁証法/index.md",
-      "reviewedAt": "2026-11-28",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
-      "sourceHash": "f126d01b86ec98cb8ecd11bcd9cc08085f2456f5d565fd7bb66954d8551c385a",
-      "translationHash": "00b44e3e83bd918fb0a46f3df6c58b720d57bc704db84d68621b3da856970f60",
+      "sourceHash": "7e3a58e283c41752227b0463470cc874331cde7c0ecdc8badcfe03eccf8655ea",
+      "translationHash": "885c1f1e56b7307ceb41a1c387ef96506839fa89098ae09749d2be8ba1fe1234",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/ヘーゲルの弁証法/index.pt.json",
-      "evidenceHash": "d5e45b07fbb188c4f99c2910a214483374932e364aa0f0be0689655ec7e4b06f",
-      "scopeIncomplete": true
+      "evidenceHash": "30c49ebed3a5b4f0dad6b432b8bce1e2169a0d0cd5b7a7dc20e627d5f47353c5"
     },
     "post/ヘーゲルの弁証法/index.ru.md": {
       "source": "post/ヘーゲルの弁証法/index.md",
-      "reviewedAt": "2026-11-28",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
-      "sourceHash": "f126d01b86ec98cb8ecd11bcd9cc08085f2456f5d565fd7bb66954d8551c385a",
-      "translationHash": "9e40888c5c87e31a6c5e843f4ca1d8bda3228db33e2e080296e56312ab4ce231",
+      "sourceHash": "7e3a58e283c41752227b0463470cc874331cde7c0ecdc8badcfe03eccf8655ea",
+      "translationHash": "f5b6630fe941a71953538b125733c3b7f19505b15c3271996e3f4fef3b21c51a",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/ヘーゲルの弁証法/index.ru.json",
-      "evidenceHash": "fef25ba6e87be4b0b1235a40f9b26808bb479b6f8de83afe9fb632977fe07f5d",
-      "scopeIncomplete": true
+      "evidenceHash": "d08a8e559f35ead181e94b5fed39519798d0a97157daedd35b6c10a61ea3ac3b"
     },
     "post/ヘーゲルの弁証法/index.zh-cn.md": {
       "source": "post/ヘーゲルの弁証法/index.md",
-      "reviewedAt": "2026-11-28",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
-      "sourceHash": "f126d01b86ec98cb8ecd11bcd9cc08085f2456f5d565fd7bb66954d8551c385a",
-      "translationHash": "e09d7d53a4a8e7a9b936d07928587c14e53f2e99d118db0ffe8e96e6f158dee8",
+      "sourceHash": "7e3a58e283c41752227b0463470cc874331cde7c0ecdc8badcfe03eccf8655ea",
+      "translationHash": "10de0693ec9a293fd5b00f2e5eabf7d52574abd6e7ba943962799f75bf8b3825",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/ヘーゲルの弁証法/index.zh-cn.json",
-      "evidenceHash": "b82338f099534012e1009014bdc011a5a416835ca9e2a6b902780c5bfbf5ab6f",
-      "scopeIncomplete": true
+      "evidenceHash": "21860dd4c31e8410a4645262eb29dd5f40d2c0c89dfcf3db97c42073cd6ec79f"
     },
     "post/ヘーゲルの弁証法/index.zh-tw.md": {
       "source": "post/ヘーゲルの弁証法/index.md",
-      "reviewedAt": "2026-11-28",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
-      "sourceHash": "f126d01b86ec98cb8ecd11bcd9cc08085f2456f5d565fd7bb66954d8551c385a",
-      "translationHash": "0468017cfb0ceff4040b23ccd6640e77d6427ed2b61a45ba2dda42d401964ecc",
+      "sourceHash": "7e3a58e283c41752227b0463470cc874331cde7c0ecdc8badcfe03eccf8655ea",
+      "translationHash": "7c96f162aef4a417f36e155d656d8edb6a54a23381b70d42dec60a8ca42bf12f",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/ヘーゲルの弁証法/index.zh-tw.json",
-      "evidenceHash": "9197e4fdbc2c1cf1b9cbc608d94a0afeb144b35a7355c5024a596ec65c794523",
-      "scopeIncomplete": true
+      "evidenceHash": "c92ddf58a1763a285cbcd80e8e2739b8d784ae463a2b83e0fe8ef05591cb660d"
     },
     "post/わかるってなんだろう？/index.ar.md": {
       "source": "post/わかるってなんだろう？/index.md",
