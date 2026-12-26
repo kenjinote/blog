@@ -1,8 +1,8 @@
 ---
-title: '【依語言分類】在瀏覽器上執行！免費的線上程式碼執行環境總整理'
-date: "2026-09-24T19:44:38+09:00"
+title: '【依語言分類】在瀏覽器中使用的線上程式設計環境'
 slug: "線上の程式碼執行環境まとめ"
 date: 2023-04-09T14:01:00+09:00
+lastmod: 2026-12-26
 tags: ["線上", "程式碼執行環境", "程式設計"]
 draft: false
 image: "img.webp"
@@ -16,7 +16,7 @@ description: '依語言（Python、JavaScript、C++ 等）整理了免建置環�
 
 Google Colaboratory 是一個可線上執行的 Python 執行環境。
 
-- 也支援使用 GPU。
+- 有時可以使用 GPU，但可用性與使用限制會依資源供應和使用情況而異（[Google Colab 說明](https://colab.research.google.com/notebooks/pro.ipynb)）。
 - 使用 Colab 筆記本，可以在單一文件中撰寫可執行的程式碼與富文本（包括圖片、HTML、LaTeX 等）。
 
 以 Jupyter Notebook 為基礎。
@@ -27,11 +27,11 @@ Google Colaboratory 是一個可線上執行的 Python 執行環境。
 
 ## JavaScript
 
-- [Javascript Playground](https://playcode.io/)
+- [JavaScript Playground](https://playcode.io/)
 
 ## [Java](https://kenji.blog/zh-tw/p/programming-languages-history-paradigm-evolution/)
 
-- [paiza.IO Online Java compiler](https://paiza.io/ja/projects/new?language=java)
+- [paiza.IO Online Java compiler](https://paiza.io/en/projects/new?language=java)
 
 ## Haskell
 
@@ -42,26 +42,22 @@ Google Colaboratory 是一個可線上執行的 Python 執行環境。
 - [Online Swift Playground](https://online.swiftplayground.run/)
 
 ## C++
-- [C++ 14](https://www.onlinegdb.com/online_c++_compiler)
+- [C++ compiler](https://www.onlinegdb.com/online_c++_compiler)
 
 ## 其他
 
-- [AWS Cloud9](https://aws.amazon.com/jp/cloud9/)
+- [AWS Cloud9](https://aws.amazon.com/cloud9/)
 
-由 Amazon AWS 提供的線上整合開發環境。預先封裝了超過 40 種程式語言的工具，如 Node.js、JavaScript、Python、PHP、Ruby、[Go](https://kenji.blog/zh-tw/p/programming-languages-history-paradigm-evolution/)、C++ 等。
+由 Amazon Web Services 提供的線上整合開發環境，可用於 Node.js、JavaScript、Python、PHP、Ruby、[Go](https://kenji.blog/zh-tw/p/programming-languages-history-paradigm-evolution/) 和 C++ 等語言的開發。AWS Cloud9 自 2024 年 7 月 25 日起不再開放新客戶使用，現有客戶仍可繼續使用（[AWS 公告](https://aws.amazon.com/blogs/devops/how-to-migrate-from-aws-cloud9-to-aws-ide-toolkits-or-aws-cloudshell/)）。語言概覽也可參考我們的[程式語言文章](https://kenji.blog/zh-tw/p/programming-languages-history-paradigm-evolution/)。
 
 - [Visual Studio Code for the Web](https://vscode.dev/)
 
-由微軟提供的線上開發環境。但是，需要編譯的語言無法進行執行和偵錯。
+Microsoft 提供的瀏覽器開發環境。瀏覽器沙箱沒有終端機和偵錯工具，因此無法在瀏覽器內編譯、執行或偵錯 Rust、Go 應用程式。不過，可透過 [Remote Tunnels](https://code.visualstudio.com/docs/remote/vscode-web) 連線到另一台電腦，使用其運算資源。
 
-- [paiza.IO](https://paiza.io/projects/CGAcQLfW-IOXYy8Dq2OHBw?locale=ja-jp)
+- [paiza.IO](https://paiza.io/en/)
 
-支援 C、C++、[Java](https://kenji.blog/zh-tw/p/programming-languages-history-paradigm-evolution/)、Ruby、Python、PHP、Perl 等 24 種主要語言的線上執行環境。
+支援 C、C++、[Java](https://kenji.blog/zh-tw/p/programming-languages-history-paradigm-evolution/)、Ruby、Python、PHP、Perl 等多種常用語言的線上執行環境。
 
 - [CodePen](https://codepen.io/)
 
 HTML、CSS、JavaScript 的線上執行環境。
-
-- [codeanywhere](https://codeanywhere.com/)
-
-線上 IDE。可以分享程式碼和聊天。

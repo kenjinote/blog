@@ -1,8 +1,8 @@
 ---
-title: '[حسب اللغة] تعمل في المتصفح! ملخص لبيئات تنفيذ أكواد البرمجة عبر الإنترنت المجانية'
-date: "2026-09-24T19:44:38+09:00"
+title: '[حسب اللغة] بيئات برمجة عبر الإنترنت تعمل من المتصفح'
 slug: "متصل بالإنترنتのبيئة تنفيذ الكودまとめ"
 date: 2023-04-09T14:01:00+09:00
+lastmod: 2026-12-26
 tags: ["عبر الإنترنت", "بيئة تنفيذ الأكواد", "برمجة"]
 draft: false
 image: "img.webp"
@@ -16,7 +16,7 @@ description: 'قمنا بتجميع بيئات مفيدة لتنفيذ الأك�
 
 بيئة Google Colaboratory هي بيئة لتنفيذ Python يمكن تشغيلها عبر الإنترنت.
 
-- يمكن أيضاً استخدام GPU.
+- قد يتوفر استخدام GPU، لكن الإتاحة والحدود تعتمدان على الموارد المتاحة واستخدامك ([معلومات Google Colab](https://colab.research.google.com/notebooks/pro.ipynb)).
 - باستخدام دفاتر Colab، يمكنك كتابة كود قابل للتنفيذ ونص غني (مثل الصور و HTML و LaTeX وما إلى ذلك) في مستند واحد.
 
 وهي مبنية على Jupyter Notebook.
@@ -27,11 +27,11 @@ description: 'قمنا بتجميع بيئات مفيدة لتنفيذ الأك�
 
 ## JavaScript
 
-- [Javascript Playground](https://playcode.io/)
+- [JavaScript Playground](https://playcode.io/)
 
 ## [Java](https://kenji.blog/ar/p/programming-languages-history-paradigm-evolution/)
 
-- [paiza.IO Online Java compiler](https://paiza.io/ja/projects/new?language=java)
+- [paiza.IO Online Java compiler](https://paiza.io/en/projects/new?language=java)
 
 ## Haskell
 
@@ -42,26 +42,22 @@ description: 'قمنا بتجميع بيئات مفيدة لتنفيذ الأك�
 - [Online Swift Playground](https://online.swiftplayground.run/)
 
 ## C++
-- [C++ 14](https://www.onlinegdb.com/online_c++_compiler)
+- [C++ compiler](https://www.onlinegdb.com/online_c++_compiler)
 
 ## أخرى
 
-- [AWS Cloud9](https://aws.amazon.com/jp/cloud9/)
+- [AWS Cloud9](https://aws.amazon.com/cloud9/)
 
-بيئة تطوير متكاملة عبر الإنترنت تقدمها Amazon AWS. تأتي مع أدوات مجمعة مسبقاً لأكثر من 40 لغة برمجة مثل Node.js و JavaScript و Python و PHP و Ruby و [Go](https://kenji.blog/ar/p/programming-languages-history-paradigm-evolution/) و C++ وغيرها.
+بيئة تطوير متكاملة عبر الإنترنت تقدمها Amazon Web Services. يمكن استخدامها لتطوير تطبيقات بلغات مثل Node.js وJavaScript وPython وPHP وRuby و[Go](https://kenji.blog/ar/p/programming-languages-history-paradigm-evolution/) وC++. لم تعد AWS Cloud9 متاحة للعملاء الجدد منذ 25 يوليو 2024، بينما يستطيع العملاء الحاليون مواصلة استخدامها ([إعلان AWS](https://aws.amazon.com/blogs/devops/how-to-migrate-from-aws-cloud9-to-aws-ide-toolkits-or-aws-cloudshell/)). راجع أيضًا مقالنا عن [لغات البرمجة](https://kenji.blog/ar/p/programming-languages-history-paradigm-evolution/).
 
 - [Visual Studio Code for the Web](https://vscode.dev/)
 
-بيئة تطوير عبر الإنترنت تقدمها Microsoft. ومع ذلك، لا يمكن تنفيذ أو تصحيح اللغات التي تتطلب تجميعاً (compile).
+بيئة تطوير من Microsoft تعمل في المتصفح. لا يتوفر فيها الطرفية أو مصحح الأخطاء داخل عزل المتصفح، لذلك لا يمكن تجميع تطبيقات Rust أو Go وتشغيلها وتصحيحها هناك. لكن يمكن الاتصال بجهاز بعيد وتشغيل الكود على موارده باستخدام [Remote Tunnels](https://code.visualstudio.com/docs/remote/vscode-web).
 
-- [paiza.IO](https://paiza.io/projects/CGAcQLfW-IOXYy8Dq2OHBw?locale=ja-jp)
+- [paiza.IO](https://paiza.io/en/)
 
-بيئة تنفيذ عبر الإنترنت تدعم 24 لغة رئيسية مثل C و C++ و [Java](https://kenji.blog/ar/p/programming-languages-history-paradigm-evolution/) و Ruby و Python و PHP و Perl وغيرها.
+بيئة تنفيذ عبر الإنترنت تدعم العديد من اللغات الشائعة، مثل C وC++ و[Java](https://kenji.blog/ar/p/programming-languages-history-paradigm-evolution/) وRuby وPython وPHP وPerl.
 
 - [CodePen](https://codepen.io/)
 
 بيئة تنفيذ عبر الإنترنت لـ HTML و CSS و JavaScript.
-
-- [codeanywhere](https://codeanywhere.com/)
-
-بيئة تطوير متكاملة (IDE) عبر الإنترنت. يمكنك مشاركة الكود والدردشة.

@@ -57190,135 +57190,123 @@
     },
     "post/オンラインのコード実行環境まとめ/index.ar.md": {
       "source": "post/オンラインのコード実行環境まとめ/index.md",
-      "reviewedAt": "2026-12-12",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
-      "sourceHash": "236f1e6d25d3c38d52186fb95d215b1d11908001c40c22413ed344a768c8e50f",
-      "translationHash": "f026b4f7fbb7336ea74891b7f0739d27ad7de99c2c7242d6bd078b8ea08fd8b7",
+      "sourceHash": "18b8e151e648e4c7173e907953bb1bc138b20ec76fbda5d33e621c87c5c87a16",
+      "translationHash": "c8929350f869b0630481975563b986a8b82ed97966083ae9c5227e9ce44b771f",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/オンラインのコード実行環境まとめ/review.json",
-      "evidenceHash": "b50d27a8e05b730c34a57ae87dfe77c5674922fd04d3fa9ff252927a52867cb2",
-      "scopeIncomplete": true
+      "evidenceHash": "c15a9072d6e18abe2b0e0dd9c3270ca42394ce4290612af5431cdf15cc43fd8a"
     },
     "post/オンラインのコード実行環境まとめ/index.de.md": {
       "source": "post/オンラインのコード実行環境まとめ/index.md",
-      "reviewedAt": "2026-12-12",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
-      "sourceHash": "236f1e6d25d3c38d52186fb95d215b1d11908001c40c22413ed344a768c8e50f",
-      "translationHash": "2850d353ee414b698d11509bedf9724f8f7b864c459fcaf5cb949065c1c0555c",
+      "sourceHash": "18b8e151e648e4c7173e907953bb1bc138b20ec76fbda5d33e621c87c5c87a16",
+      "translationHash": "dd7b05bc22e6db49359363f098f4bdf44e9a857865f4676e9514cc2b50a793b2",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/オンラインのコード実行環境まとめ/review.json",
-      "evidenceHash": "703edd5c4b0b2908f7e762d0d41d9ccf615588538d414554662923e1c773b803",
-      "scopeIncomplete": true
+      "evidenceHash": "8930e9c30da8bb166c25e86c2b60cb695e5082b3a8c1723312c5758dfe130bc5"
     },
     "post/オンラインのコード実行環境まとめ/index.en.md": {
       "source": "post/オンラインのコード実行環境まとめ/index.md",
-      "reviewedAt": "2026-12-12",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
-      "sourceHash": "236f1e6d25d3c38d52186fb95d215b1d11908001c40c22413ed344a768c8e50f",
-      "translationHash": "b3f143ac9e42f3d928981e833b0180ca1941b980d809cd0dcb9b84b37d282252",
+      "sourceHash": "18b8e151e648e4c7173e907953bb1bc138b20ec76fbda5d33e621c87c5c87a16",
+      "translationHash": "b6038edb5baabbb017d17e7551e61875368843e49a1a8e78cdb9d3d77defa88b",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/オンラインのコード実行環境まとめ/review.json",
-      "evidenceHash": "47dfe8b64bdc7373508d3b19dfa66fefa3cfb4e1441390db3ef32dfe642d1f72",
-      "scopeIncomplete": true
+      "evidenceHash": "2bd18bd4de3ccad17003ba49c5a21891e17caa6968ed16283926c556335ae032"
     },
     "post/オンラインのコード実行環境まとめ/index.es.md": {
       "source": "post/オンラインのコード実行環境まとめ/index.md",
-      "reviewedAt": "2026-12-12",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
-      "sourceHash": "236f1e6d25d3c38d52186fb95d215b1d11908001c40c22413ed344a768c8e50f",
-      "translationHash": "bf4d5b8af5f30399eea307740e61ce83e839a804eb0781cff65d00d876be4fda",
+      "sourceHash": "18b8e151e648e4c7173e907953bb1bc138b20ec76fbda5d33e621c87c5c87a16",
+      "translationHash": "d43523fc98f3e0afaa10b156fbc4eb1b0231ad48d99cd14844905b29ce0b15b2",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/オンラインのコード実行環境まとめ/review.json",
-      "evidenceHash": "5fc70791a1233bf1f402694b5ab95937970311666334d75eaadf4374a172eeee",
-      "scopeIncomplete": true
+      "evidenceHash": "fc28f773f9f35eb3971feeee7021def8b54bcfe16ceed05b7f7acacc9d756026"
     },
     "post/オンラインのコード実行環境まとめ/index.fr.md": {
       "source": "post/オンラインのコード実行環境まとめ/index.md",
-      "reviewedAt": "2026-12-12",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
-      "sourceHash": "236f1e6d25d3c38d52186fb95d215b1d11908001c40c22413ed344a768c8e50f",
-      "translationHash": "8c77d92f62ba95cda28762def586f31013449d6998154a54b7d3b43387fe5c1b",
+      "sourceHash": "18b8e151e648e4c7173e907953bb1bc138b20ec76fbda5d33e621c87c5c87a16",
+      "translationHash": "20c26c773722f3803cc74b0ae37832207e6e83ff4469fa47c204094b410fae58",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/オンラインのコード実行環境まとめ/review.json",
-      "evidenceHash": "a1031ab63cda162a1a85a6c8d2fec9e2f6eb638b9efa5e827d5719f56c012304",
-      "scopeIncomplete": true
+      "evidenceHash": "b8b065fd45455f3de93b95d908a4ac2c7ba367a044a30ade9a79a3bc0a080acd"
     },
     "post/オンラインのコード実行環境まとめ/index.hi.md": {
       "source": "post/オンラインのコード実行環境まとめ/index.md",
-      "reviewedAt": "2026-12-12",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
-      "sourceHash": "236f1e6d25d3c38d52186fb95d215b1d11908001c40c22413ed344a768c8e50f",
-      "translationHash": "a685238287fa9d16781afa0f80c53da72ed8f2f905216bda84798fa60d9ca915",
+      "sourceHash": "18b8e151e648e4c7173e907953bb1bc138b20ec76fbda5d33e621c87c5c87a16",
+      "translationHash": "930a8d281d9ab80ca6a803c37721491830c6e1049b0caf3850f560cf03cbe3c4",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/オンラインのコード実行環境まとめ/review.json",
-      "evidenceHash": "bd61ae33e05fe7020d8da37c9da6e8c40749eca959bf4f029dfe1cb76dd76375",
-      "scopeIncomplete": true
+      "evidenceHash": "8ae666d35c11484a53aa8d46ceed71e14f041f0a8bb12f813851432d4c1a3b13"
     },
     "post/オンラインのコード実行環境まとめ/index.id.md": {
       "source": "post/オンラインのコード実行環境まとめ/index.md",
-      "reviewedAt": "2026-12-12",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
-      "sourceHash": "236f1e6d25d3c38d52186fb95d215b1d11908001c40c22413ed344a768c8e50f",
-      "translationHash": "70d38a8596c9b41bfa70fc9fa5e03c3cd160bb996dab8f7a4beb40100afcf8c9",
+      "sourceHash": "18b8e151e648e4c7173e907953bb1bc138b20ec76fbda5d33e621c87c5c87a16",
+      "translationHash": "983f2be78ae053c3cd8244bdd2b3cab0bf46f3987dca309d06793c89b1b5718a",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/オンラインのコード実行環境まとめ/review.json",
-      "evidenceHash": "aa31d3e8cfbc482415d7466133c4b2b701a0927d2a2e4b88525714fdd5d3c0b9",
-      "scopeIncomplete": true
+      "evidenceHash": "71e9db65d230a1ab8f023272a2ad39c4e8367915c746bce3faa83c0f9f44f3eb"
     },
     "post/オンラインのコード実行環境まとめ/index.ko.md": {
       "source": "post/オンラインのコード実行環境まとめ/index.md",
-      "reviewedAt": "2026-12-12",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
-      "sourceHash": "236f1e6d25d3c38d52186fb95d215b1d11908001c40c22413ed344a768c8e50f",
-      "translationHash": "a56987a9c6652e73ae90991786cb89cd116f73929ffe54ac97d308a478562d18",
+      "sourceHash": "18b8e151e648e4c7173e907953bb1bc138b20ec76fbda5d33e621c87c5c87a16",
+      "translationHash": "d05ce52b3a035e3bd02198cce4cad28210c1e290e210d957153db2b9f75dcf00",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/オンラインのコード実行環境まとめ/review.json",
-      "evidenceHash": "7502d34eeed33ee5e56b8cb3b05016554306441446c2df7d08cec2f0a40e794e",
-      "scopeIncomplete": true
+      "evidenceHash": "7d748d7ba960558ec564b2ddf44a3a6c04dc14ddc65d7251af6d166b0e27dc89"
     },
     "post/オンラインのコード実行環境まとめ/index.pt.md": {
       "source": "post/オンラインのコード実行環境まとめ/index.md",
-      "reviewedAt": "2026-12-12",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
-      "sourceHash": "236f1e6d25d3c38d52186fb95d215b1d11908001c40c22413ed344a768c8e50f",
-      "translationHash": "a23ba325945d2f5833a3eebcf2dadd5eaf02537556aa64011741f6095b65ad5e",
+      "sourceHash": "18b8e151e648e4c7173e907953bb1bc138b20ec76fbda5d33e621c87c5c87a16",
+      "translationHash": "255ada25367f795dbf157113950644dde82d69dac2cc43ec179c33abe226b3a6",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/オンラインのコード実行環境まとめ/review.json",
-      "evidenceHash": "69e1e801360a24baf5469236e3ec828e62c2230a73c4f8d4fe87a2d6b3f0b53c",
-      "scopeIncomplete": true
+      "evidenceHash": "f3ef30872448874421e280ba0cf409fa1ba704055ae4db859301475f65837c1d"
     },
     "post/オンラインのコード実行環境まとめ/index.ru.md": {
       "source": "post/オンラインのコード実行環境まとめ/index.md",
-      "reviewedAt": "2026-12-12",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
-      "sourceHash": "236f1e6d25d3c38d52186fb95d215b1d11908001c40c22413ed344a768c8e50f",
-      "translationHash": "b9ea47539f940adf9b29dc33a9c30524dfed8066a234950995f15ae68bb4f4b6",
+      "sourceHash": "18b8e151e648e4c7173e907953bb1bc138b20ec76fbda5d33e621c87c5c87a16",
+      "translationHash": "de8017a768f064af88220c56e2c8f9f10abce3fb062ebd94056cab9bf2d4478c",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/オンラインのコード実行環境まとめ/review.json",
-      "evidenceHash": "81ba62f63e565c85c116a35e20c2b5e5aabb3d75804540f049fa3482da404e44",
-      "scopeIncomplete": true
+      "evidenceHash": "70a2a995d88938e06472212877544bfb1189e26c89410a77d4006c334a30da23"
     },
     "post/オンラインのコード実行環境まとめ/index.zh-cn.md": {
       "source": "post/オンラインのコード実行環境まとめ/index.md",
-      "reviewedAt": "2026-12-12",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
-      "sourceHash": "236f1e6d25d3c38d52186fb95d215b1d11908001c40c22413ed344a768c8e50f",
-      "translationHash": "ff41321ccb538b24af001846de4ae1499656091368eb60484a8e06d10fa262af",
+      "sourceHash": "18b8e151e648e4c7173e907953bb1bc138b20ec76fbda5d33e621c87c5c87a16",
+      "translationHash": "e33f139f974e7b00720fb952915ea738e4e6222a280c77b72d3b8cae845806f2",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/オンラインのコード実行環境まとめ/review.json",
-      "evidenceHash": "08042e016594996b41dba2d210002004109a3520e1d0aea8863ec1c5f2154de2",
-      "scopeIncomplete": true
+      "evidenceHash": "ab76d596717cd1d0bd5d98d39a0221b7cf26934f16ec67f58332b3a0d11e69c6"
     },
     "post/オンラインのコード実行環境まとめ/index.zh-tw.md": {
       "source": "post/オンラインのコード実行環境まとめ/index.md",
-      "reviewedAt": "2026-12-12",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
-      "sourceHash": "236f1e6d25d3c38d52186fb95d215b1d11908001c40c22413ed344a768c8e50f",
-      "translationHash": "71393091eb76cd46d9ef3d2cfb2f1503e942ce9fa3c481874513584891483e36",
+      "sourceHash": "18b8e151e648e4c7173e907953bb1bc138b20ec76fbda5d33e621c87c5c87a16",
+      "translationHash": "6a1dcd4d2f00f7e564b99d34a490f16b62976c9f10e2fed6d2aad629ed67a4b2",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/オンラインのコード実行環境まとめ/review.json",
-      "evidenceHash": "61235d05eab3577b500d1312b87cdab4ccc816724324bf7d5fdc2624db2849b5",
-      "scopeIncomplete": true
+      "evidenceHash": "e08a31c9172b2e0055cf65459439149354c1b096aa61ee880d3bde86369cd0d6"
     },
     "post/プログラミングで使えるフォント集/index.ar.md": {
       "source": "post/プログラミングで使えるフォント集/index.md",

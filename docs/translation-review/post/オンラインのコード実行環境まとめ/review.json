@@ -3,434 +3,434 @@
   "reviews": {
     "post/オンラインのコード実行環境まとめ/index.ar.md": {
       "source": "post/オンラインのコード実行環境まとめ/index.md",
-      "sourceHash": "236f1e6d25d3c38d52186fb95d215b1d11908001c40c22413ed344a768c8e50f",
-      "translationHash": "f026b4f7fbb7336ea74891b7f0739d27ad7de99c2c7242d6bd078b8ea08fd8b7",
-      "reviewedAt": "2026-12-12",
+      "sourceHash": "18b8e151e648e4c7173e907953bb1bc138b20ec76fbda5d33e621c87c5c87a16",
+      "translationHash": "c8929350f869b0630481975563b986a8b82ed97966083ae9c5227e9ce44b771f",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "日本語原文とPython実行、ブラウザ内WebContainers、Cloud9の新規利用制限、vscode.devの実行機能制限、Paiza/CodePenの用途およびCodeanywhere終了情報を照合。全12翻訳版で同じサービス状態と利用上の制約が反映されることを確認した。"
+          "note": "日本語原文と12翻訳版について、サービスの役割、利用対象、Cloud9の新規利用停止日と既存顧客の扱い、VS Code Webのブラウザー内制約とRemote Tunnelsによるリモート実行の区別、Colab GPUの利用条件を照合した。終了したCodeanywhereの紹介を全版から削除した。"
         },
         "terminology": {
           "status": "checked",
-          "note": "各翻訳の本文でサービス名、Node.js、WebContainers、GPU利用枠、実行・デバッグ、無料利用制限の意味を確認。ネイティブ話者による独立校閲は未実施。"
+          "note": "各言語の本文・タイトルで、オンライン統合開発環境、ブラウザーサンドボックス、ターミナル、デバッガー、コンパイル、実行、Remote Tunnels、GPU利用上限の意味を確認。サービス名・言語名・日付・数値を確認した。ネイティブ話者による独立校閲は未実施。"
         },
         "mathematics": {
           "status": "not_applicable",
-          "note": "記事に数式・数学的主張はない。"
+          "note": "数式や数学的主張は含まれない。"
         },
         "code": {
           "status": "not_applicable",
-          "note": "実行可能なコード例はない。サービス名・言語名・URLのみ。"
+          "note": "実行可能なコード例は含まれない。サービス名、プログラミング言語名、実行環境の説明のみ。"
         },
         "links": {
           "status": "checked",
-          "note": "StackBlitz WebContainers、AWS Cloud9新規利用案内、VS Code Web、Colab利用情報、Codeanywhere終了告知を提供元資料と照合。Paizaの英語Java/Python実行URLが現行ページとして開くことを確認し、全翻訳版のリンクを英語ページに統一。Rust/Java関連記事の各言語版ファイルが存在すること、および13ページのレンダリングにおけるリンク表示を確認。Rust Playground、PlayCode、Haskell Playground、Swift Playground、OnlineGDB、CodePen各リンク先の個別動作確認は未実施。"
+          "note": "全版のリンク先URLと内部リンクの言語別パスを確認。Cloud9提供状況とVS Code Web機能は各公式資料、ColabのGPU制限はGoogle公式案内で照合。Paiza Javaリンクを英語の新規Javaプロジェクトに統一し、一般リンクを英語トップページに変更。Rust/Java関連記事の各言語版ファイルの存在を確認。その他の外部実行サービスについてはリンク先の実行動作までは試していない。"
         }
       },
-      "summary": "日本語原文と翻訳を照合し、サービスの現在の提供状態・ブラウザ機能・利用枠の説明を更新。終了済みCodeanywhereを候補一覧から除き、StackBlitz WebContainersを追加。Paizaの案内リンクを英語ページに統一した。",
+      "summary": "全13言語版を照合し、AWS Cloud9の新規顧客受付終了、VS Code Webのブラウザー内実行制約とRemote Tunnels、Colab GPUの利用条件を反映。2026年7月1日に終了したCodeanywhereの案内と説明を全版から削除し、タイトルから無条件の無料提供表現を除いた。Paizaの対象言語数を不確かな固定値から説明的な表現に直し、リンクを修正。JavaScript/C++の表示名と翻訳言語別内部リンクも整理した。",
       "limitations": [
-        "校閲者はCodex (AI)。翻訳言語ごとのネイティブ話者による校閲は未実施。",
-        "Paiza以外の一部外部サービスについて、リンク先の稼働状況や個別の実行テストは行っていない。",
-        "対象は現行の日本語原文と存在する12翻訳版。タイ語版は存在せず校閲対象外。公開と公開後確認は未実施。"
+        "校閲者はCodex (AI)。翻訳言語ごとのネイティブ話者による独立校閲は未実施。",
+        "Rust Playground、PlayCode、Haskell Playground、Swift Playground、OnlineGDB、CodePen、paiza.IOの全機能・稼働状況を個別に実行試験したわけではない。",
+        "対象は現存する日本語原文と12翻訳版。タイ語版は存在せず校閲対象外。公開と公開後確認は未実施。"
       ]
     },
     "post/オンラインのコード実行環境まとめ/index.de.md": {
       "source": "post/オンラインのコード実行環境まとめ/index.md",
-      "sourceHash": "236f1e6d25d3c38d52186fb95d215b1d11908001c40c22413ed344a768c8e50f",
-      "translationHash": "2850d353ee414b698d11509bedf9724f8f7b864c459fcaf5cb949065c1c0555c",
-      "reviewedAt": "2026-12-12",
+      "sourceHash": "18b8e151e648e4c7173e907953bb1bc138b20ec76fbda5d33e621c87c5c87a16",
+      "translationHash": "dd7b05bc22e6db49359363f098f4bdf44e9a857865f4676e9514cc2b50a793b2",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "日本語原文とPython実行、ブラウザ内WebContainers、Cloud9の新規利用制限、vscode.devの実行機能制限、Paiza/CodePenの用途およびCodeanywhere終了情報を照合。全12翻訳版で同じサービス状態と利用上の制約が反映されることを確認した。"
+          "note": "日本語原文と12翻訳版について、サービスの役割、利用対象、Cloud9の新規利用停止日と既存顧客の扱い、VS Code Webのブラウザー内制約とRemote Tunnelsによるリモート実行の区別、Colab GPUの利用条件を照合した。終了したCodeanywhereの紹介を全版から削除した。"
         },
         "terminology": {
           "status": "checked",
-          "note": "各翻訳の本文でサービス名、Node.js、WebContainers、GPU利用枠、実行・デバッグ、無料利用制限の意味を確認。ネイティブ話者による独立校閲は未実施。"
+          "note": "各言語の本文・タイトルで、オンライン統合開発環境、ブラウザーサンドボックス、ターミナル、デバッガー、コンパイル、実行、Remote Tunnels、GPU利用上限の意味を確認。サービス名・言語名・日付・数値を確認した。ネイティブ話者による独立校閲は未実施。"
         },
         "mathematics": {
           "status": "not_applicable",
-          "note": "記事に数式・数学的主張はない。"
+          "note": "数式や数学的主張は含まれない。"
         },
         "code": {
           "status": "not_applicable",
-          "note": "実行可能なコード例はない。サービス名・言語名・URLのみ。"
+          "note": "実行可能なコード例は含まれない。サービス名、プログラミング言語名、実行環境の説明のみ。"
         },
         "links": {
           "status": "checked",
-          "note": "StackBlitz WebContainers、AWS Cloud9新規利用案内、VS Code Web、Colab利用情報、Codeanywhere終了告知を提供元資料と照合。Paizaの英語Java/Python実行URLが現行ページとして開くことを確認し、全翻訳版のリンクを英語ページに統一。Rust/Java関連記事の各言語版ファイルが存在すること、および13ページのレンダリングにおけるリンク表示を確認。Rust Playground、PlayCode、Haskell Playground、Swift Playground、OnlineGDB、CodePen各リンク先の個別動作確認は未実施。"
+          "note": "全版のリンク先URLと内部リンクの言語別パスを確認。Cloud9提供状況とVS Code Web機能は各公式資料、ColabのGPU制限はGoogle公式案内で照合。Paiza Javaリンクを英語の新規Javaプロジェクトに統一し、一般リンクを英語トップページに変更。Rust/Java関連記事の各言語版ファイルの存在を確認。その他の外部実行サービスについてはリンク先の実行動作までは試していない。"
         }
       },
-      "summary": "日本語原文と翻訳を照合し、サービスの現在の提供状態・ブラウザ機能・利用枠の説明を更新。終了済みCodeanywhereを候補一覧から除き、StackBlitz WebContainersを追加。Paizaの案内リンクを英語ページに統一した。",
+      "summary": "全13言語版を照合し、AWS Cloud9の新規顧客受付終了、VS Code Webのブラウザー内実行制約とRemote Tunnels、Colab GPUの利用条件を反映。2026年7月1日に終了したCodeanywhereの案内と説明を全版から削除し、タイトルから無条件の無料提供表現を除いた。Paizaの対象言語数を不確かな固定値から説明的な表現に直し、リンクを修正。JavaScript/C++の表示名と翻訳言語別内部リンクも整理した。",
       "limitations": [
-        "校閲者はCodex (AI)。翻訳言語ごとのネイティブ話者による校閲は未実施。",
-        "Paiza以外の一部外部サービスについて、リンク先の稼働状況や個別の実行テストは行っていない。",
-        "対象は現行の日本語原文と存在する12翻訳版。タイ語版は存在せず校閲対象外。公開と公開後確認は未実施。"
+        "校閲者はCodex (AI)。翻訳言語ごとのネイティブ話者による独立校閲は未実施。",
+        "Rust Playground、PlayCode、Haskell Playground、Swift Playground、OnlineGDB、CodePen、paiza.IOの全機能・稼働状況を個別に実行試験したわけではない。",
+        "対象は現存する日本語原文と12翻訳版。タイ語版は存在せず校閲対象外。公開と公開後確認は未実施。"
       ]
     },
     "post/オンラインのコード実行環境まとめ/index.en.md": {
       "source": "post/オンラインのコード実行環境まとめ/index.md",
-      "sourceHash": "236f1e6d25d3c38d52186fb95d215b1d11908001c40c22413ed344a768c8e50f",
-      "translationHash": "b3f143ac9e42f3d928981e833b0180ca1941b980d809cd0dcb9b84b37d282252",
-      "reviewedAt": "2026-12-12",
+      "sourceHash": "18b8e151e648e4c7173e907953bb1bc138b20ec76fbda5d33e621c87c5c87a16",
+      "translationHash": "b6038edb5baabbb017d17e7551e61875368843e49a1a8e78cdb9d3d77defa88b",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "日本語原文とPython実行、ブラウザ内WebContainers、Cloud9の新規利用制限、vscode.devの実行機能制限、Paiza/CodePenの用途およびCodeanywhere終了情報を照合。全12翻訳版で同じサービス状態と利用上の制約が反映されることを確認した。"
+          "note": "日本語原文と12翻訳版について、サービスの役割、利用対象、Cloud9の新規利用停止日と既存顧客の扱い、VS Code Webのブラウザー内制約とRemote Tunnelsによるリモート実行の区別、Colab GPUの利用条件を照合した。終了したCodeanywhereの紹介を全版から削除した。"
         },
         "terminology": {
           "status": "checked",
-          "note": "各翻訳の本文でサービス名、Node.js、WebContainers、GPU利用枠、実行・デバッグ、無料利用制限の意味を確認。ネイティブ話者による独立校閲は未実施。"
+          "note": "各言語の本文・タイトルで、オンライン統合開発環境、ブラウザーサンドボックス、ターミナル、デバッガー、コンパイル、実行、Remote Tunnels、GPU利用上限の意味を確認。サービス名・言語名・日付・数値を確認した。ネイティブ話者による独立校閲は未実施。"
         },
         "mathematics": {
           "status": "not_applicable",
-          "note": "記事に数式・数学的主張はない。"
+          "note": "数式や数学的主張は含まれない。"
         },
         "code": {
           "status": "not_applicable",
-          "note": "実行可能なコード例はない。サービス名・言語名・URLのみ。"
+          "note": "実行可能なコード例は含まれない。サービス名、プログラミング言語名、実行環境の説明のみ。"
         },
         "links": {
           "status": "checked",
-          "note": "StackBlitz WebContainers、AWS Cloud9新規利用案内、VS Code Web、Colab利用情報、Codeanywhere終了告知を提供元資料と照合。Paizaの英語Java/Python実行URLが現行ページとして開くことを確認し、全翻訳版のリンクを英語ページに統一。Rust/Java関連記事の各言語版ファイルが存在すること、および13ページのレンダリングにおけるリンク表示を確認。Rust Playground、PlayCode、Haskell Playground、Swift Playground、OnlineGDB、CodePen各リンク先の個別動作確認は未実施。"
+          "note": "全版のリンク先URLと内部リンクの言語別パスを確認。Cloud9提供状況とVS Code Web機能は各公式資料、ColabのGPU制限はGoogle公式案内で照合。Paiza Javaリンクを英語の新規Javaプロジェクトに統一し、一般リンクを英語トップページに変更。Rust/Java関連記事の各言語版ファイルの存在を確認。その他の外部実行サービスについてはリンク先の実行動作までは試していない。"
         }
       },
-      "summary": "日本語原文と翻訳を照合し、サービスの現在の提供状態・ブラウザ機能・利用枠の説明を更新。終了済みCodeanywhereを候補一覧から除き、StackBlitz WebContainersを追加。Paizaの案内リンクを英語ページに統一した。",
+      "summary": "全13言語版を照合し、AWS Cloud9の新規顧客受付終了、VS Code Webのブラウザー内実行制約とRemote Tunnels、Colab GPUの利用条件を反映。2026年7月1日に終了したCodeanywhereの案内と説明を全版から削除し、タイトルから無条件の無料提供表現を除いた。Paizaの対象言語数を不確かな固定値から説明的な表現に直し、リンクを修正。JavaScript/C++の表示名と翻訳言語別内部リンクも整理した。",
       "limitations": [
-        "校閲者はCodex (AI)。翻訳言語ごとのネイティブ話者による校閲は未実施。",
-        "Paiza以外の一部外部サービスについて、リンク先の稼働状況や個別の実行テストは行っていない。",
-        "対象は現行の日本語原文と存在する12翻訳版。タイ語版は存在せず校閲対象外。公開と公開後確認は未実施。"
+        "校閲者はCodex (AI)。翻訳言語ごとのネイティブ話者による独立校閲は未実施。",
+        "Rust Playground、PlayCode、Haskell Playground、Swift Playground、OnlineGDB、CodePen、paiza.IOの全機能・稼働状況を個別に実行試験したわけではない。",
+        "対象は現存する日本語原文と12翻訳版。タイ語版は存在せず校閲対象外。公開と公開後確認は未実施。"
       ]
     },
     "post/オンラインのコード実行環境まとめ/index.es.md": {
       "source": "post/オンラインのコード実行環境まとめ/index.md",
-      "sourceHash": "236f1e6d25d3c38d52186fb95d215b1d11908001c40c22413ed344a768c8e50f",
-      "translationHash": "bf4d5b8af5f30399eea307740e61ce83e839a804eb0781cff65d00d876be4fda",
-      "reviewedAt": "2026-12-12",
+      "sourceHash": "18b8e151e648e4c7173e907953bb1bc138b20ec76fbda5d33e621c87c5c87a16",
+      "translationHash": "d43523fc98f3e0afaa10b156fbc4eb1b0231ad48d99cd14844905b29ce0b15b2",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "日本語原文とPython実行、ブラウザ内WebContainers、Cloud9の新規利用制限、vscode.devの実行機能制限、Paiza/CodePenの用途およびCodeanywhere終了情報を照合。全12翻訳版で同じサービス状態と利用上の制約が反映されることを確認した。"
+          "note": "日本語原文と12翻訳版について、サービスの役割、利用対象、Cloud9の新規利用停止日と既存顧客の扱い、VS Code Webのブラウザー内制約とRemote Tunnelsによるリモート実行の区別、Colab GPUの利用条件を照合した。終了したCodeanywhereの紹介を全版から削除した。"
         },
         "terminology": {
           "status": "checked",
-          "note": "各翻訳の本文でサービス名、Node.js、WebContainers、GPU利用枠、実行・デバッグ、無料利用制限の意味を確認。ネイティブ話者による独立校閲は未実施。"
+          "note": "各言語の本文・タイトルで、オンライン統合開発環境、ブラウザーサンドボックス、ターミナル、デバッガー、コンパイル、実行、Remote Tunnels、GPU利用上限の意味を確認。サービス名・言語名・日付・数値を確認した。ネイティブ話者による独立校閲は未実施。"
         },
         "mathematics": {
           "status": "not_applicable",
-          "note": "記事に数式・数学的主張はない。"
+          "note": "数式や数学的主張は含まれない。"
         },
         "code": {
           "status": "not_applicable",
-          "note": "実行可能なコード例はない。サービス名・言語名・URLのみ。"
+          "note": "実行可能なコード例は含まれない。サービス名、プログラミング言語名、実行環境の説明のみ。"
         },
         "links": {
           "status": "checked",
-          "note": "StackBlitz WebContainers、AWS Cloud9新規利用案内、VS Code Web、Colab利用情報、Codeanywhere終了告知を提供元資料と照合。Paizaの英語Java/Python実行URLが現行ページとして開くことを確認し、全翻訳版のリンクを英語ページに統一。Rust/Java関連記事の各言語版ファイルが存在すること、および13ページのレンダリングにおけるリンク表示を確認。Rust Playground、PlayCode、Haskell Playground、Swift Playground、OnlineGDB、CodePen各リンク先の個別動作確認は未実施。"
+          "note": "全版のリンク先URLと内部リンクの言語別パスを確認。Cloud9提供状況とVS Code Web機能は各公式資料、ColabのGPU制限はGoogle公式案内で照合。Paiza Javaリンクを英語の新規Javaプロジェクトに統一し、一般リンクを英語トップページに変更。Rust/Java関連記事の各言語版ファイルの存在を確認。その他の外部実行サービスについてはリンク先の実行動作までは試していない。"
         }
       },
-      "summary": "日本語原文と翻訳を照合し、サービスの現在の提供状態・ブラウザ機能・利用枠の説明を更新。終了済みCodeanywhereを候補一覧から除き、StackBlitz WebContainersを追加。Paizaの案内リンクを英語ページに統一した。",
+      "summary": "全13言語版を照合し、AWS Cloud9の新規顧客受付終了、VS Code Webのブラウザー内実行制約とRemote Tunnels、Colab GPUの利用条件を反映。2026年7月1日に終了したCodeanywhereの案内と説明を全版から削除し、タイトルから無条件の無料提供表現を除いた。Paizaの対象言語数を不確かな固定値から説明的な表現に直し、リンクを修正。JavaScript/C++の表示名と翻訳言語別内部リンクも整理した。",
       "limitations": [
-        "校閲者はCodex (AI)。翻訳言語ごとのネイティブ話者による校閲は未実施。",
-        "Paiza以外の一部外部サービスについて、リンク先の稼働状況や個別の実行テストは行っていない。",
-        "対象は現行の日本語原文と存在する12翻訳版。タイ語版は存在せず校閲対象外。公開と公開後確認は未実施。"
+        "校閲者はCodex (AI)。翻訳言語ごとのネイティブ話者による独立校閲は未実施。",
+        "Rust Playground、PlayCode、Haskell Playground、Swift Playground、OnlineGDB、CodePen、paiza.IOの全機能・稼働状況を個別に実行試験したわけではない。",
+        "対象は現存する日本語原文と12翻訳版。タイ語版は存在せず校閲対象外。公開と公開後確認は未実施。"
       ]
     },
     "post/オンラインのコード実行環境まとめ/index.fr.md": {
       "source": "post/オンラインのコード実行環境まとめ/index.md",
-      "sourceHash": "236f1e6d25d3c38d52186fb95d215b1d11908001c40c22413ed344a768c8e50f",
-      "translationHash": "8c77d92f62ba95cda28762def586f31013449d6998154a54b7d3b43387fe5c1b",
-      "reviewedAt": "2026-12-12",
+      "sourceHash": "18b8e151e648e4c7173e907953bb1bc138b20ec76fbda5d33e621c87c5c87a16",
+      "translationHash": "20c26c773722f3803cc74b0ae37832207e6e83ff4469fa47c204094b410fae58",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "日本語原文とPython実行、ブラウザ内WebContainers、Cloud9の新規利用制限、vscode.devの実行機能制限、Paiza/CodePenの用途およびCodeanywhere終了情報を照合。全12翻訳版で同じサービス状態と利用上の制約が反映されることを確認した。"
+          "note": "日本語原文と12翻訳版について、サービスの役割、利用対象、Cloud9の新規利用停止日と既存顧客の扱い、VS Code Webのブラウザー内制約とRemote Tunnelsによるリモート実行の区別、Colab GPUの利用条件を照合した。終了したCodeanywhereの紹介を全版から削除した。"
         },
         "terminology": {
           "status": "checked",
-          "note": "各翻訳の本文でサービス名、Node.js、WebContainers、GPU利用枠、実行・デバッグ、無料利用制限の意味を確認。ネイティブ話者による独立校閲は未実施。"
+          "note": "各言語の本文・タイトルで、オンライン統合開発環境、ブラウザーサンドボックス、ターミナル、デバッガー、コンパイル、実行、Remote Tunnels、GPU利用上限の意味を確認。サービス名・言語名・日付・数値を確認した。ネイティブ話者による独立校閲は未実施。"
         },
         "mathematics": {
           "status": "not_applicable",
-          "note": "記事に数式・数学的主張はない。"
+          "note": "数式や数学的主張は含まれない。"
         },
         "code": {
           "status": "not_applicable",
-          "note": "実行可能なコード例はない。サービス名・言語名・URLのみ。"
+          "note": "実行可能なコード例は含まれない。サービス名、プログラミング言語名、実行環境の説明のみ。"
         },
         "links": {
           "status": "checked",
-          "note": "StackBlitz WebContainers、AWS Cloud9新規利用案内、VS Code Web、Colab利用情報、Codeanywhere終了告知を提供元資料と照合。Paizaの英語Java/Python実行URLが現行ページとして開くことを確認し、全翻訳版のリンクを英語ページに統一。Rust/Java関連記事の各言語版ファイルが存在すること、および13ページのレンダリングにおけるリンク表示を確認。Rust Playground、PlayCode、Haskell Playground、Swift Playground、OnlineGDB、CodePen各リンク先の個別動作確認は未実施。"
+          "note": "全版のリンク先URLと内部リンクの言語別パスを確認。Cloud9提供状況とVS Code Web機能は各公式資料、ColabのGPU制限はGoogle公式案内で照合。Paiza Javaリンクを英語の新規Javaプロジェクトに統一し、一般リンクを英語トップページに変更。Rust/Java関連記事の各言語版ファイルの存在を確認。その他の外部実行サービスについてはリンク先の実行動作までは試していない。"
         }
       },
-      "summary": "日本語原文と翻訳を照合し、サービスの現在の提供状態・ブラウザ機能・利用枠の説明を更新。終了済みCodeanywhereを候補一覧から除き、StackBlitz WebContainersを追加。Paizaの案内リンクを英語ページに統一した。",
+      "summary": "全13言語版を照合し、AWS Cloud9の新規顧客受付終了、VS Code Webのブラウザー内実行制約とRemote Tunnels、Colab GPUの利用条件を反映。2026年7月1日に終了したCodeanywhereの案内と説明を全版から削除し、タイトルから無条件の無料提供表現を除いた。Paizaの対象言語数を不確かな固定値から説明的な表現に直し、リンクを修正。JavaScript/C++の表示名と翻訳言語別内部リンクも整理した。",
       "limitations": [
-        "校閲者はCodex (AI)。翻訳言語ごとのネイティブ話者による校閲は未実施。",
-        "Paiza以外の一部外部サービスについて、リンク先の稼働状況や個別の実行テストは行っていない。",
-        "対象は現行の日本語原文と存在する12翻訳版。タイ語版は存在せず校閲対象外。公開と公開後確認は未実施。"
+        "校閲者はCodex (AI)。翻訳言語ごとのネイティブ話者による独立校閲は未実施。",
+        "Rust Playground、PlayCode、Haskell Playground、Swift Playground、OnlineGDB、CodePen、paiza.IOの全機能・稼働状況を個別に実行試験したわけではない。",
+        "対象は現存する日本語原文と12翻訳版。タイ語版は存在せず校閲対象外。公開と公開後確認は未実施。"
       ]
     },
     "post/オンラインのコード実行環境まとめ/index.hi.md": {
       "source": "post/オンラインのコード実行環境まとめ/index.md",
-      "sourceHash": "236f1e6d25d3c38d52186fb95d215b1d11908001c40c22413ed344a768c8e50f",
-      "translationHash": "a685238287fa9d16781afa0f80c53da72ed8f2f905216bda84798fa60d9ca915",
-      "reviewedAt": "2026-12-12",
+      "sourceHash": "18b8e151e648e4c7173e907953bb1bc138b20ec76fbda5d33e621c87c5c87a16",
+      "translationHash": "930a8d281d9ab80ca6a803c37721491830c6e1049b0caf3850f560cf03cbe3c4",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "日本語原文とPython実行、ブラウザ内WebContainers、Cloud9の新規利用制限、vscode.devの実行機能制限、Paiza/CodePenの用途およびCodeanywhere終了情報を照合。全12翻訳版で同じサービス状態と利用上の制約が反映されることを確認した。"
+          "note": "日本語原文と12翻訳版について、サービスの役割、利用対象、Cloud9の新規利用停止日と既存顧客の扱い、VS Code Webのブラウザー内制約とRemote Tunnelsによるリモート実行の区別、Colab GPUの利用条件を照合した。終了したCodeanywhereの紹介を全版から削除した。"
         },
         "terminology": {
           "status": "checked",
-          "note": "各翻訳の本文でサービス名、Node.js、WebContainers、GPU利用枠、実行・デバッグ、無料利用制限の意味を確認。ネイティブ話者による独立校閲は未実施。"
+          "note": "各言語の本文・タイトルで、オンライン統合開発環境、ブラウザーサンドボックス、ターミナル、デバッガー、コンパイル、実行、Remote Tunnels、GPU利用上限の意味を確認。サービス名・言語名・日付・数値を確認した。ネイティブ話者による独立校閲は未実施。"
         },
         "mathematics": {
           "status": "not_applicable",
-          "note": "記事に数式・数学的主張はない。"
+          "note": "数式や数学的主張は含まれない。"
         },
         "code": {
           "status": "not_applicable",
-          "note": "実行可能なコード例はない。サービス名・言語名・URLのみ。"
+          "note": "実行可能なコード例は含まれない。サービス名、プログラミング言語名、実行環境の説明のみ。"
         },
         "links": {
           "status": "checked",
-          "note": "StackBlitz WebContainers、AWS Cloud9新規利用案内、VS Code Web、Colab利用情報、Codeanywhere終了告知を提供元資料と照合。Paizaの英語Java/Python実行URLが現行ページとして開くことを確認し、全翻訳版のリンクを英語ページに統一。Rust/Java関連記事の各言語版ファイルが存在すること、および13ページのレンダリングにおけるリンク表示を確認。Rust Playground、PlayCode、Haskell Playground、Swift Playground、OnlineGDB、CodePen各リンク先の個別動作確認は未実施。"
+          "note": "全版のリンク先URLと内部リンクの言語別パスを確認。Cloud9提供状況とVS Code Web機能は各公式資料、ColabのGPU制限はGoogle公式案内で照合。Paiza Javaリンクを英語の新規Javaプロジェクトに統一し、一般リンクを英語トップページに変更。Rust/Java関連記事の各言語版ファイルの存在を確認。その他の外部実行サービスについてはリンク先の実行動作までは試していない。"
         }
       },
-      "summary": "日本語原文と翻訳を照合し、サービスの現在の提供状態・ブラウザ機能・利用枠の説明を更新。終了済みCodeanywhereを候補一覧から除き、StackBlitz WebContainersを追加。Paizaの案内リンクを英語ページに統一した。",
+      "summary": "全13言語版を照合し、AWS Cloud9の新規顧客受付終了、VS Code Webのブラウザー内実行制約とRemote Tunnels、Colab GPUの利用条件を反映。2026年7月1日に終了したCodeanywhereの案内と説明を全版から削除し、タイトルから無条件の無料提供表現を除いた。Paizaの対象言語数を不確かな固定値から説明的な表現に直し、リンクを修正。JavaScript/C++の表示名と翻訳言語別内部リンクも整理した。",
       "limitations": [
-        "校閲者はCodex (AI)。翻訳言語ごとのネイティブ話者による校閲は未実施。",
-        "Paiza以外の一部外部サービスについて、リンク先の稼働状況や個別の実行テストは行っていない。",
-        "対象は現行の日本語原文と存在する12翻訳版。タイ語版は存在せず校閲対象外。公開と公開後確認は未実施。"
+        "校閲者はCodex (AI)。翻訳言語ごとのネイティブ話者による独立校閲は未実施。",
+        "Rust Playground、PlayCode、Haskell Playground、Swift Playground、OnlineGDB、CodePen、paiza.IOの全機能・稼働状況を個別に実行試験したわけではない。",
+        "対象は現存する日本語原文と12翻訳版。タイ語版は存在せず校閲対象外。公開と公開後確認は未実施。"
       ]
     },
     "post/オンラインのコード実行環境まとめ/index.id.md": {
       "source": "post/オンラインのコード実行環境まとめ/index.md",
-      "sourceHash": "236f1e6d25d3c38d52186fb95d215b1d11908001c40c22413ed344a768c8e50f",
-      "translationHash": "70d38a8596c9b41bfa70fc9fa5e03c3cd160bb996dab8f7a4beb40100afcf8c9",
-      "reviewedAt": "2026-12-12",
+      "sourceHash": "18b8e151e648e4c7173e907953bb1bc138b20ec76fbda5d33e621c87c5c87a16",
+      "translationHash": "983f2be78ae053c3cd8244bdd2b3cab0bf46f3987dca309d06793c89b1b5718a",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "日本語原文とPython実行、ブラウザ内WebContainers、Cloud9の新規利用制限、vscode.devの実行機能制限、Paiza/CodePenの用途およびCodeanywhere終了情報を照合。全12翻訳版で同じサービス状態と利用上の制約が反映されることを確認した。"
+          "note": "日本語原文と12翻訳版について、サービスの役割、利用対象、Cloud9の新規利用停止日と既存顧客の扱い、VS Code Webのブラウザー内制約とRemote Tunnelsによるリモート実行の区別、Colab GPUの利用条件を照合した。終了したCodeanywhereの紹介を全版から削除した。"
         },
         "terminology": {
           "status": "checked",
-          "note": "各翻訳の本文でサービス名、Node.js、WebContainers、GPU利用枠、実行・デバッグ、無料利用制限の意味を確認。ネイティブ話者による独立校閲は未実施。"
+          "note": "各言語の本文・タイトルで、オンライン統合開発環境、ブラウザーサンドボックス、ターミナル、デバッガー、コンパイル、実行、Remote Tunnels、GPU利用上限の意味を確認。サービス名・言語名・日付・数値を確認した。ネイティブ話者による独立校閲は未実施。"
         },
         "mathematics": {
           "status": "not_applicable",
-          "note": "記事に数式・数学的主張はない。"
+          "note": "数式や数学的主張は含まれない。"
         },
         "code": {
           "status": "not_applicable",
-          "note": "実行可能なコード例はない。サービス名・言語名・URLのみ。"
+          "note": "実行可能なコード例は含まれない。サービス名、プログラミング言語名、実行環境の説明のみ。"
         },
         "links": {
           "status": "checked",
-          "note": "StackBlitz WebContainers、AWS Cloud9新規利用案内、VS Code Web、Colab利用情報、Codeanywhere終了告知を提供元資料と照合。Paizaの英語Java/Python実行URLが現行ページとして開くことを確認し、全翻訳版のリンクを英語ページに統一。Rust/Java関連記事の各言語版ファイルが存在すること、および13ページのレンダリングにおけるリンク表示を確認。Rust Playground、PlayCode、Haskell Playground、Swift Playground、OnlineGDB、CodePen各リンク先の個別動作確認は未実施。"
+          "note": "全版のリンク先URLと内部リンクの言語別パスを確認。Cloud9提供状況とVS Code Web機能は各公式資料、ColabのGPU制限はGoogle公式案内で照合。Paiza Javaリンクを英語の新規Javaプロジェクトに統一し、一般リンクを英語トップページに変更。Rust/Java関連記事の各言語版ファイルの存在を確認。その他の外部実行サービスについてはリンク先の実行動作までは試していない。"
         }
       },
-      "summary": "日本語原文と翻訳を照合し、サービスの現在の提供状態・ブラウザ機能・利用枠の説明を更新。終了済みCodeanywhereを候補一覧から除き、StackBlitz WebContainersを追加。Paizaの案内リンクを英語ページに統一した。",
+      "summary": "全13言語版を照合し、AWS Cloud9の新規顧客受付終了、VS Code Webのブラウザー内実行制約とRemote Tunnels、Colab GPUの利用条件を反映。2026年7月1日に終了したCodeanywhereの案内と説明を全版から削除し、タイトルから無条件の無料提供表現を除いた。Paizaの対象言語数を不確かな固定値から説明的な表現に直し、リンクを修正。JavaScript/C++の表示名と翻訳言語別内部リンクも整理した。",
       "limitations": [
-        "校閲者はCodex (AI)。翻訳言語ごとのネイティブ話者による校閲は未実施。",
-        "Paiza以外の一部外部サービスについて、リンク先の稼働状況や個別の実行テストは行っていない。",
-        "対象は現行の日本語原文と存在する12翻訳版。タイ語版は存在せず校閲対象外。公開と公開後確認は未実施。"
+        "校閲者はCodex (AI)。翻訳言語ごとのネイティブ話者による独立校閲は未実施。",
+        "Rust Playground、PlayCode、Haskell Playground、Swift Playground、OnlineGDB、CodePen、paiza.IOの全機能・稼働状況を個別に実行試験したわけではない。",
+        "対象は現存する日本語原文と12翻訳版。タイ語版は存在せず校閲対象外。公開と公開後確認は未実施。"
       ]
     },
     "post/オンラインのコード実行環境まとめ/index.ko.md": {
       "source": "post/オンラインのコード実行環境まとめ/index.md",
-      "sourceHash": "236f1e6d25d3c38d52186fb95d215b1d11908001c40c22413ed344a768c8e50f",
-      "translationHash": "a56987a9c6652e73ae90991786cb89cd116f73929ffe54ac97d308a478562d18",
-      "reviewedAt": "2026-12-12",
+      "sourceHash": "18b8e151e648e4c7173e907953bb1bc138b20ec76fbda5d33e621c87c5c87a16",
+      "translationHash": "d05ce52b3a035e3bd02198cce4cad28210c1e290e210d957153db2b9f75dcf00",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "日本語原文とPython実行、ブラウザ内WebContainers、Cloud9の新規利用制限、vscode.devの実行機能制限、Paiza/CodePenの用途およびCodeanywhere終了情報を照合。全12翻訳版で同じサービス状態と利用上の制約が反映されることを確認した。"
+          "note": "日本語原文と12翻訳版について、サービスの役割、利用対象、Cloud9の新規利用停止日と既存顧客の扱い、VS Code Webのブラウザー内制約とRemote Tunnelsによるリモート実行の区別、Colab GPUの利用条件を照合した。終了したCodeanywhereの紹介を全版から削除した。"
         },
         "terminology": {
           "status": "checked",
-          "note": "各翻訳の本文でサービス名、Node.js、WebContainers、GPU利用枠、実行・デバッグ、無料利用制限の意味を確認。ネイティブ話者による独立校閲は未実施。"
+          "note": "各言語の本文・タイトルで、オンライン統合開発環境、ブラウザーサンドボックス、ターミナル、デバッガー、コンパイル、実行、Remote Tunnels、GPU利用上限の意味を確認。サービス名・言語名・日付・数値を確認した。ネイティブ話者による独立校閲は未実施。"
         },
         "mathematics": {
           "status": "not_applicable",
-          "note": "記事に数式・数学的主張はない。"
+          "note": "数式や数学的主張は含まれない。"
         },
         "code": {
           "status": "not_applicable",
-          "note": "実行可能なコード例はない。サービス名・言語名・URLのみ。"
+          "note": "実行可能なコード例は含まれない。サービス名、プログラミング言語名、実行環境の説明のみ。"
         },
         "links": {
           "status": "checked",
-          "note": "StackBlitz WebContainers、AWS Cloud9新規利用案内、VS Code Web、Colab利用情報、Codeanywhere終了告知を提供元資料と照合。Paizaの英語Java/Python実行URLが現行ページとして開くことを確認し、全翻訳版のリンクを英語ページに統一。Rust/Java関連記事の各言語版ファイルが存在すること、および13ページのレンダリングにおけるリンク表示を確認。Rust Playground、PlayCode、Haskell Playground、Swift Playground、OnlineGDB、CodePen各リンク先の個別動作確認は未実施。"
+          "note": "全版のリンク先URLと内部リンクの言語別パスを確認。Cloud9提供状況とVS Code Web機能は各公式資料、ColabのGPU制限はGoogle公式案内で照合。Paiza Javaリンクを英語の新規Javaプロジェクトに統一し、一般リンクを英語トップページに変更。Rust/Java関連記事の各言語版ファイルの存在を確認。その他の外部実行サービスについてはリンク先の実行動作までは試していない。"
         }
       },
-      "summary": "日本語原文と翻訳を照合し、サービスの現在の提供状態・ブラウザ機能・利用枠の説明を更新。終了済みCodeanywhereを候補一覧から除き、StackBlitz WebContainersを追加。Paizaの案内リンクを英語ページに統一した。",
+      "summary": "全13言語版を照合し、AWS Cloud9の新規顧客受付終了、VS Code Webのブラウザー内実行制約とRemote Tunnels、Colab GPUの利用条件を反映。2026年7月1日に終了したCodeanywhereの案内と説明を全版から削除し、タイトルから無条件の無料提供表現を除いた。Paizaの対象言語数を不確かな固定値から説明的な表現に直し、リンクを修正。JavaScript/C++の表示名と翻訳言語別内部リンクも整理した。",
       "limitations": [
-        "校閲者はCodex (AI)。翻訳言語ごとのネイティブ話者による校閲は未実施。",
-        "Paiza以外の一部外部サービスについて、リンク先の稼働状況や個別の実行テストは行っていない。",
-        "対象は現行の日本語原文と存在する12翻訳版。タイ語版は存在せず校閲対象外。公開と公開後確認は未実施。"
+        "校閲者はCodex (AI)。翻訳言語ごとのネイティブ話者による独立校閲は未実施。",
+        "Rust Playground、PlayCode、Haskell Playground、Swift Playground、OnlineGDB、CodePen、paiza.IOの全機能・稼働状況を個別に実行試験したわけではない。",
+        "対象は現存する日本語原文と12翻訳版。タイ語版は存在せず校閲対象外。公開と公開後確認は未実施。"
       ]
     },
     "post/オンラインのコード実行環境まとめ/index.pt.md": {
       "source": "post/オンラインのコード実行環境まとめ/index.md",
-      "sourceHash": "236f1e6d25d3c38d52186fb95d215b1d11908001c40c22413ed344a768c8e50f",
-      "translationHash": "a23ba325945d2f5833a3eebcf2dadd5eaf02537556aa64011741f6095b65ad5e",
-      "reviewedAt": "2026-12-12",
+      "sourceHash": "18b8e151e648e4c7173e907953bb1bc138b20ec76fbda5d33e621c87c5c87a16",
+      "translationHash": "255ada25367f795dbf157113950644dde82d69dac2cc43ec179c33abe226b3a6",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "日本語原文とPython実行、ブラウザ内WebContainers、Cloud9の新規利用制限、vscode.devの実行機能制限、Paiza/CodePenの用途およびCodeanywhere終了情報を照合。全12翻訳版で同じサービス状態と利用上の制約が反映されることを確認した。"
+          "note": "日本語原文と12翻訳版について、サービスの役割、利用対象、Cloud9の新規利用停止日と既存顧客の扱い、VS Code Webのブラウザー内制約とRemote Tunnelsによるリモート実行の区別、Colab GPUの利用条件を照合した。終了したCodeanywhereの紹介を全版から削除した。"
         },
         "terminology": {
           "status": "checked",
-          "note": "各翻訳の本文でサービス名、Node.js、WebContainers、GPU利用枠、実行・デバッグ、無料利用制限の意味を確認。ネイティブ話者による独立校閲は未実施。"
+          "note": "各言語の本文・タイトルで、オンライン統合開発環境、ブラウザーサンドボックス、ターミナル、デバッガー、コンパイル、実行、Remote Tunnels、GPU利用上限の意味を確認。サービス名・言語名・日付・数値を確認した。ネイティブ話者による独立校閲は未実施。"
         },
         "mathematics": {
           "status": "not_applicable",
-          "note": "記事に数式・数学的主張はない。"
+          "note": "数式や数学的主張は含まれない。"
         },
         "code": {
           "status": "not_applicable",
-          "note": "実行可能なコード例はない。サービス名・言語名・URLのみ。"
+          "note": "実行可能なコード例は含まれない。サービス名、プログラミング言語名、実行環境の説明のみ。"
         },
         "links": {
           "status": "checked",
-          "note": "StackBlitz WebContainers、AWS Cloud9新規利用案内、VS Code Web、Colab利用情報、Codeanywhere終了告知を提供元資料と照合。Paizaの英語Java/Python実行URLが現行ページとして開くことを確認し、全翻訳版のリンクを英語ページに統一。Rust/Java関連記事の各言語版ファイルが存在すること、および13ページのレンダリングにおけるリンク表示を確認。Rust Playground、PlayCode、Haskell Playground、Swift Playground、OnlineGDB、CodePen各リンク先の個別動作確認は未実施。"
+          "note": "全版のリンク先URLと内部リンクの言語別パスを確認。Cloud9提供状況とVS Code Web機能は各公式資料、ColabのGPU制限はGoogle公式案内で照合。Paiza Javaリンクを英語の新規Javaプロジェクトに統一し、一般リンクを英語トップページに変更。Rust/Java関連記事の各言語版ファイルの存在を確認。その他の外部実行サービスについてはリンク先の実行動作までは試していない。"
         }
       },
-      "summary": "日本語原文と翻訳を照合し、サービスの現在の提供状態・ブラウザ機能・利用枠の説明を更新。終了済みCodeanywhereを候補一覧から除き、StackBlitz WebContainersを追加。Paizaの案内リンクを英語ページに統一した。",
+      "summary": "全13言語版を照合し、AWS Cloud9の新規顧客受付終了、VS Code Webのブラウザー内実行制約とRemote Tunnels、Colab GPUの利用条件を反映。2026年7月1日に終了したCodeanywhereの案内と説明を全版から削除し、タイトルから無条件の無料提供表現を除いた。Paizaの対象言語数を不確かな固定値から説明的な表現に直し、リンクを修正。JavaScript/C++の表示名と翻訳言語別内部リンクも整理した。",
       "limitations": [
-        "校閲者はCodex (AI)。翻訳言語ごとのネイティブ話者による校閲は未実施。",
-        "Paiza以外の一部外部サービスについて、リンク先の稼働状況や個別の実行テストは行っていない。",
-        "対象は現行の日本語原文と存在する12翻訳版。タイ語版は存在せず校閲対象外。公開と公開後確認は未実施。"
+        "校閲者はCodex (AI)。翻訳言語ごとのネイティブ話者による独立校閲は未実施。",
+        "Rust Playground、PlayCode、Haskell Playground、Swift Playground、OnlineGDB、CodePen、paiza.IOの全機能・稼働状況を個別に実行試験したわけではない。",
+        "対象は現存する日本語原文と12翻訳版。タイ語版は存在せず校閲対象外。公開と公開後確認は未実施。"
       ]
     },
     "post/オンラインのコード実行環境まとめ/index.ru.md": {
       "source": "post/オンラインのコード実行環境まとめ/index.md",
-      "sourceHash": "236f1e6d25d3c38d52186fb95d215b1d11908001c40c22413ed344a768c8e50f",
-      "translationHash": "b9ea47539f940adf9b29dc33a9c30524dfed8066a234950995f15ae68bb4f4b6",
-      "reviewedAt": "2026-12-12",
+      "sourceHash": "18b8e151e648e4c7173e907953bb1bc138b20ec76fbda5d33e621c87c5c87a16",
+      "translationHash": "de8017a768f064af88220c56e2c8f9f10abce3fb062ebd94056cab9bf2d4478c",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "日本語原文とPython実行、ブラウザ内WebContainers、Cloud9の新規利用制限、vscode.devの実行機能制限、Paiza/CodePenの用途およびCodeanywhere終了情報を照合。全12翻訳版で同じサービス状態と利用上の制約が反映されることを確認した。"
+          "note": "日本語原文と12翻訳版について、サービスの役割、利用対象、Cloud9の新規利用停止日と既存顧客の扱い、VS Code Webのブラウザー内制約とRemote Tunnelsによるリモート実行の区別、Colab GPUの利用条件を照合した。終了したCodeanywhereの紹介を全版から削除した。"
         },
         "terminology": {
           "status": "checked",
-          "note": "各翻訳の本文でサービス名、Node.js、WebContainers、GPU利用枠、実行・デバッグ、無料利用制限の意味を確認。ネイティブ話者による独立校閲は未実施。"
+          "note": "各言語の本文・タイトルで、オンライン統合開発環境、ブラウザーサンドボックス、ターミナル、デバッガー、コンパイル、実行、Remote Tunnels、GPU利用上限の意味を確認。サービス名・言語名・日付・数値を確認した。ネイティブ話者による独立校閲は未実施。"
         },
         "mathematics": {
           "status": "not_applicable",
-          "note": "記事に数式・数学的主張はない。"
+          "note": "数式や数学的主張は含まれない。"
         },
         "code": {
           "status": "not_applicable",
-          "note": "実行可能なコード例はない。サービス名・言語名・URLのみ。"
+          "note": "実行可能なコード例は含まれない。サービス名、プログラミング言語名、実行環境の説明のみ。"
         },
         "links": {
           "status": "checked",
-          "note": "StackBlitz WebContainers、AWS Cloud9新規利用案内、VS Code Web、Colab利用情報、Codeanywhere終了告知を提供元資料と照合。Paizaの英語Java/Python実行URLが現行ページとして開くことを確認し、全翻訳版のリンクを英語ページに統一。Rust/Java関連記事の各言語版ファイルが存在すること、および13ページのレンダリングにおけるリンク表示を確認。Rust Playground、PlayCode、Haskell Playground、Swift Playground、OnlineGDB、CodePen各リンク先の個別動作確認は未実施。"
+          "note": "全版のリンク先URLと内部リンクの言語別パスを確認。Cloud9提供状況とVS Code Web機能は各公式資料、ColabのGPU制限はGoogle公式案内で照合。Paiza Javaリンクを英語の新規Javaプロジェクトに統一し、一般リンクを英語トップページに変更。Rust/Java関連記事の各言語版ファイルの存在を確認。その他の外部実行サービスについてはリンク先の実行動作までは試していない。"
         }
       },
-      "summary": "日本語原文と翻訳を照合し、サービスの現在の提供状態・ブラウザ機能・利用枠の説明を更新。終了済みCodeanywhereを候補一覧から除き、StackBlitz WebContainersを追加。Paizaの案内リンクを英語ページに統一した。",
+      "summary": "全13言語版を照合し、AWS Cloud9の新規顧客受付終了、VS Code Webのブラウザー内実行制約とRemote Tunnels、Colab GPUの利用条件を反映。2026年7月1日に終了したCodeanywhereの案内と説明を全版から削除し、タイトルから無条件の無料提供表現を除いた。Paizaの対象言語数を不確かな固定値から説明的な表現に直し、リンクを修正。JavaScript/C++の表示名と翻訳言語別内部リンクも整理した。",
       "limitations": [
-        "校閲者はCodex (AI)。翻訳言語ごとのネイティブ話者による校閲は未実施。",
-        "Paiza以外の一部外部サービスについて、リンク先の稼働状況や個別の実行テストは行っていない。",
-        "対象は現行の日本語原文と存在する12翻訳版。タイ語版は存在せず校閲対象外。公開と公開後確認は未実施。"
+        "校閲者はCodex (AI)。翻訳言語ごとのネイティブ話者による独立校閲は未実施。",
+        "Rust Playground、PlayCode、Haskell Playground、Swift Playground、OnlineGDB、CodePen、paiza.IOの全機能・稼働状況を個別に実行試験したわけではない。",
+        "対象は現存する日本語原文と12翻訳版。タイ語版は存在せず校閲対象外。公開と公開後確認は未実施。"
       ]
     },
     "post/オンラインのコード実行環境まとめ/index.zh-cn.md": {
       "source": "post/オンラインのコード実行環境まとめ/index.md",
-      "sourceHash": "236f1e6d25d3c38d52186fb95d215b1d11908001c40c22413ed344a768c8e50f",
-      "translationHash": "ff41321ccb538b24af001846de4ae1499656091368eb60484a8e06d10fa262af",
-      "reviewedAt": "2026-12-12",
+      "sourceHash": "18b8e151e648e4c7173e907953bb1bc138b20ec76fbda5d33e621c87c5c87a16",
+      "translationHash": "e33f139f974e7b00720fb952915ea738e4e6222a280c77b72d3b8cae845806f2",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "日本語原文とPython実行、ブラウザ内WebContainers、Cloud9の新規利用制限、vscode.devの実行機能制限、Paiza/CodePenの用途およびCodeanywhere終了情報を照合。全12翻訳版で同じサービス状態と利用上の制約が反映されることを確認した。"
+          "note": "日本語原文と12翻訳版について、サービスの役割、利用対象、Cloud9の新規利用停止日と既存顧客の扱い、VS Code Webのブラウザー内制約とRemote Tunnelsによるリモート実行の区別、Colab GPUの利用条件を照合した。終了したCodeanywhereの紹介を全版から削除した。"
         },
         "terminology": {
           "status": "checked",
-          "note": "各翻訳の本文でサービス名、Node.js、WebContainers、GPU利用枠、実行・デバッグ、無料利用制限の意味を確認。ネイティブ話者による独立校閲は未実施。"
+          "note": "各言語の本文・タイトルで、オンライン統合開発環境、ブラウザーサンドボックス、ターミナル、デバッガー、コンパイル、実行、Remote Tunnels、GPU利用上限の意味を確認。サービス名・言語名・日付・数値を確認した。ネイティブ話者による独立校閲は未実施。"
         },
         "mathematics": {
           "status": "not_applicable",
-          "note": "記事に数式・数学的主張はない。"
+          "note": "数式や数学的主張は含まれない。"
         },
         "code": {
           "status": "not_applicable",
-          "note": "実行可能なコード例はない。サービス名・言語名・URLのみ。"
+          "note": "実行可能なコード例は含まれない。サービス名、プログラミング言語名、実行環境の説明のみ。"
         },
         "links": {
           "status": "checked",
-          "note": "StackBlitz WebContainers、AWS Cloud9新規利用案内、VS Code Web、Colab利用情報、Codeanywhere終了告知を提供元資料と照合。Paizaの英語Java/Python実行URLが現行ページとして開くことを確認し、全翻訳版のリンクを英語ページに統一。Rust/Java関連記事の各言語版ファイルが存在すること、および13ページのレンダリングにおけるリンク表示を確認。Rust Playground、PlayCode、Haskell Playground、Swift Playground、OnlineGDB、CodePen各リンク先の個別動作確認は未実施。"
+          "note": "全版のリンク先URLと内部リンクの言語別パスを確認。Cloud9提供状況とVS Code Web機能は各公式資料、ColabのGPU制限はGoogle公式案内で照合。Paiza Javaリンクを英語の新規Javaプロジェクトに統一し、一般リンクを英語トップページに変更。Rust/Java関連記事の各言語版ファイルの存在を確認。その他の外部実行サービスについてはリンク先の実行動作までは試していない。"
         }
       },
-      "summary": "日本語原文と翻訳を照合し、サービスの現在の提供状態・ブラウザ機能・利用枠の説明を更新。終了済みCodeanywhereを候補一覧から除き、StackBlitz WebContainersを追加。Paizaの案内リンクを英語ページに統一した。",
+      "summary": "全13言語版を照合し、AWS Cloud9の新規顧客受付終了、VS Code Webのブラウザー内実行制約とRemote Tunnels、Colab GPUの利用条件を反映。2026年7月1日に終了したCodeanywhereの案内と説明を全版から削除し、タイトルから無条件の無料提供表現を除いた。Paizaの対象言語数を不確かな固定値から説明的な表現に直し、リンクを修正。JavaScript/C++の表示名と翻訳言語別内部リンクも整理した。",
       "limitations": [
-        "校閲者はCodex (AI)。翻訳言語ごとのネイティブ話者による校閲は未実施。",
-        "Paiza以外の一部外部サービスについて、リンク先の稼働状況や個別の実行テストは行っていない。",
-        "対象は現行の日本語原文と存在する12翻訳版。タイ語版は存在せず校閲対象外。公開と公開後確認は未実施。"
+        "校閲者はCodex (AI)。翻訳言語ごとのネイティブ話者による独立校閲は未実施。",
+        "Rust Playground、PlayCode、Haskell Playground、Swift Playground、OnlineGDB、CodePen、paiza.IOの全機能・稼働状況を個別に実行試験したわけではない。",
+        "対象は現存する日本語原文と12翻訳版。タイ語版は存在せず校閲対象外。公開と公開後確認は未実施。"
       ]
     },
     "post/オンラインのコード実行環境まとめ/index.zh-tw.md": {
       "source": "post/オンラインのコード実行環境まとめ/index.md",
-      "sourceHash": "236f1e6d25d3c38d52186fb95d215b1d11908001c40c22413ed344a768c8e50f",
-      "translationHash": "71393091eb76cd46d9ef3d2cfb2f1503e942ce9fa3c481874513584891483e36",
-      "reviewedAt": "2026-12-12",
+      "sourceHash": "18b8e151e648e4c7173e907953bb1bc138b20ec76fbda5d33e621c87c5c87a16",
+      "translationHash": "6a1dcd4d2f00f7e564b99d34a490f16b62976c9f10e2fed6d2aad629ed67a4b2",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "日本語原文とPython実行、ブラウザ内WebContainers、Cloud9の新規利用制限、vscode.devの実行機能制限、Paiza/CodePenの用途およびCodeanywhere終了情報を照合。全12翻訳版で同じサービス状態と利用上の制約が反映されることを確認した。"
+          "note": "日本語原文と12翻訳版について、サービスの役割、利用対象、Cloud9の新規利用停止日と既存顧客の扱い、VS Code Webのブラウザー内制約とRemote Tunnelsによるリモート実行の区別、Colab GPUの利用条件を照合した。終了したCodeanywhereの紹介を全版から削除した。"
         },
         "terminology": {
           "status": "checked",
-          "note": "各翻訳の本文でサービス名、Node.js、WebContainers、GPU利用枠、実行・デバッグ、無料利用制限の意味を確認。ネイティブ話者による独立校閲は未実施。"
+          "note": "各言語の本文・タイトルで、オンライン統合開発環境、ブラウザーサンドボックス、ターミナル、デバッガー、コンパイル、実行、Remote Tunnels、GPU利用上限の意味を確認。サービス名・言語名・日付・数値を確認した。ネイティブ話者による独立校閲は未実施。"
         },
         "mathematics": {
           "status": "not_applicable",
-          "note": "記事に数式・数学的主張はない。"
+          "note": "数式や数学的主張は含まれない。"
         },
         "code": {
           "status": "not_applicable",
-          "note": "実行可能なコード例はない。サービス名・言語名・URLのみ。"
+          "note": "実行可能なコード例は含まれない。サービス名、プログラミング言語名、実行環境の説明のみ。"
         },
         "links": {
           "status": "checked",
-          "note": "StackBlitz WebContainers、AWS Cloud9新規利用案内、VS Code Web、Colab利用情報、Codeanywhere終了告知を提供元資料と照合。Paizaの英語Java/Python実行URLが現行ページとして開くことを確認し、全翻訳版のリンクを英語ページに統一。Rust/Java関連記事の各言語版ファイルが存在すること、および13ページのレンダリングにおけるリンク表示を確認。Rust Playground、PlayCode、Haskell Playground、Swift Playground、OnlineGDB、CodePen各リンク先の個別動作確認は未実施。"
+          "note": "全版のリンク先URLと内部リンクの言語別パスを確認。Cloud9提供状況とVS Code Web機能は各公式資料、ColabのGPU制限はGoogle公式案内で照合。Paiza Javaリンクを英語の新規Javaプロジェクトに統一し、一般リンクを英語トップページに変更。Rust/Java関連記事の各言語版ファイルの存在を確認。その他の外部実行サービスについてはリンク先の実行動作までは試していない。"
         }
       },
-      "summary": "日本語原文と翻訳を照合し、サービスの現在の提供状態・ブラウザ機能・利用枠の説明を更新。終了済みCodeanywhereを候補一覧から除き、StackBlitz WebContainersを追加。Paizaの案内リンクを英語ページに統一した。",
+      "summary": "全13言語版を照合し、AWS Cloud9の新規顧客受付終了、VS Code Webのブラウザー内実行制約とRemote Tunnels、Colab GPUの利用条件を反映。2026年7月1日に終了したCodeanywhereの案内と説明を全版から削除し、タイトルから無条件の無料提供表現を除いた。Paizaの対象言語数を不確かな固定値から説明的な表現に直し、リンクを修正。JavaScript/C++の表示名と翻訳言語別内部リンクも整理した。",
       "limitations": [
-        "校閲者はCodex (AI)。翻訳言語ごとのネイティブ話者による校閲は未実施。",
-        "Paiza以外の一部外部サービスについて、リンク先の稼働状況や個別の実行テストは行っていない。",
-        "対象は現行の日本語原文と存在する12翻訳版。タイ語版は存在せず校閲対象外。公開と公開後確認は未実施。"
+        "校閲者はCodex (AI)。翻訳言語ごとのネイティブ話者による独立校閲は未実施。",
+        "Rust Playground、PlayCode、Haskell Playground、Swift Playground、OnlineGDB、CodePen、paiza.IOの全機能・稼働状況を個別に実行試験したわけではない。",
+        "対象は現存する日本語原文と12翻訳版。タイ語版は存在せず校閲対象外。公開と公開後確認は未実施。"
       ]
     }
   },

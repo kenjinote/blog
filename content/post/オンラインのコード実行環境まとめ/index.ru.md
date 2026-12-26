@@ -1,8 +1,8 @@
 ---
-title: '[По языкам] Работает в браузере! Сборник бесплатных онлайн-сред для выполнения программного кода'
-date: "2026-09-24T19:44:38+09:00"
+title: '[По языкам] Онлайн-среды программирования в браузере'
 slug: "ОнлайнのСреда выполнения кодаまとめ"
 date: 2023-04-09T14:01:00+09:00
+lastmod: 2026-12-26
 tags: ["онлайн", "среда выполнения кода", "программирование"]
 draft: false
 image: "img.webp"
@@ -16,7 +16,7 @@ description: 'Мы собрали удобные онлайн-среды вып�
 
 Google Colaboratory — это среда выполнения Python, которая может запускаться онлайн.
 
-- Также доступно использование GPU.
+- GPU может быть доступен, но доступность и ограничения зависят от ресурсов и интенсивности использования ([информация Google Colab](https://colab.research.google.com/notebooks/pro.ipynb)).
 - С помощью блокнотов Colab можно писать исполняемый код и форматированный текст (включая изображения, HTML, LaTeX и т. д.) в одном документе.
 
 Основан на Jupyter Notebook.
@@ -27,11 +27,11 @@ Google Colaboratory — это среда выполнения Python, кото�
 
 ## JavaScript
 
-- [Javascript Playground](https://playcode.io/)
+- [JavaScript Playground](https://playcode.io/)
 
 ## [Java](https://kenji.blog/ru/p/programming-languages-history-paradigm-evolution/)
 
-- [paiza.IO Online Java compiler](https://paiza.io/ja/projects/new?language=java)
+- [paiza.IO Online Java compiler](https://paiza.io/en/projects/new?language=java)
 
 ## Haskell
 
@@ -42,26 +42,22 @@ Google Colaboratory — это среда выполнения Python, кото�
 - [Online Swift Playground](https://online.swiftplayground.run/)
 
 ## C++
-- [C++ 14](https://www.onlinegdb.com/online_c++_compiler)
+- [C++ compiler](https://www.onlinegdb.com/online_c++_compiler)
 
 ## Другое
 
-- [AWS Cloud9](https://aws.amazon.com/jp/cloud9/)
+- [AWS Cloud9](https://aws.amazon.com/cloud9/)
 
-Онлайн-интегрированная среда разработки, предоставляемая Amazon AWS. Поставляется с предварительно упакованными инструментами для более чем 40 языков программирования, таких как Node.js, JavaScript, Python, PHP, Ruby, [Go](https://kenji.blog/ru/p/programming-languages-history-paradigm-evolution/), C++ и других.
+Интегрированная онлайн-среда разработки от Amazon Web Services. Она подходит для разработки на таких языках, как Node.js, JavaScript, Python, PHP, Ruby, [Go](https://kenji.blog/ru/p/programming-languages-history-paradigm-evolution/) и C++. С 25 июля 2024 года AWS Cloud9 недоступна новым клиентам, но существующие клиенты могут продолжать пользоваться сервисом ([объявление AWS](https://aws.amazon.com/blogs/devops/how-to-migrate-from-aws-cloud9-to-aws-ide-toolkits-or-aws-cloudshell/)). Обзор языков есть также в нашей статье о [языках программирования](https://kenji.blog/ru/p/programming-languages-history-paradigm-evolution/).
 
 - [Visual Studio Code for the Web](https://vscode.dev/)
 
-Онлайн-среда разработки от Microsoft. Однако невозможно выполнять или отлаживать языки, требующие компиляции.
+Среда разработки Microsoft, работающая в браузере. В песочнице браузера нет терминала и отладчика, поэтому компилировать, запускать и отлаживать приложения на Rust или Go непосредственно в браузере нельзя. Однако [Remote Tunnels](https://code.visualstudio.com/docs/remote/vscode-web) позволяет подключиться к другому компьютеру и использовать его вычислительные ресурсы.
 
-- [paiza.IO](https://paiza.io/projects/CGAcQLfW-IOXYy8Dq2OHBw?locale=ja-jp)
+- [paiza.IO](https://paiza.io/en/)
 
-Онлайн-среда выполнения, поддерживающая 24 основных языка, включая C, C++, [Java](https://kenji.blog/ru/p/programming-languages-history-paradigm-evolution/), Ruby, Python, PHP, Perl и др.
+Онлайн-среда выполнения для многих популярных языков, включая C, C++, [Java](https://kenji.blog/ru/p/programming-languages-history-paradigm-evolution/), Ruby, Python, PHP и Perl.
 
 - [CodePen](https://codepen.io/)
 
 Онлайн-среда выполнения для HTML, CSS и JavaScript.
-
-- [codeanywhere](https://codeanywhere.com/)
-
-Онлайн IDE. Вы можете делиться кодом и общаться в чате.
