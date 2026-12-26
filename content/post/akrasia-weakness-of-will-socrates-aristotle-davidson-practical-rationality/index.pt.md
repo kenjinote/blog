@@ -3,7 +3,7 @@ title: "Por que escolhemos o que sabemos ser pior? Akrasia, fraqueza da vontade 
 description: "Uma investigação filosófica e matemática sobre a akrasia (fraqueza da vontade): do intelectualismo socrático no Protágoras, a alma tripartida de Platão e o silogismo prático de Aristóteles aos juízos condicionais de Donald Davidson, às resoluções de Richard Holton, ao desconto hiperbólico V(D)=A/(1+kD) de George Ainslie e ao pré-compromisso de Ulisses em Jon Elster."
 slug: "akrasia-weakness-of-will-socrates-aristotle-davidson-practical-rationality"
 date: "2026-10-14T12:00:00+09:00"
-lastmod: "2026-12-26T17:19:52+09:00"
+lastmod: "2026-12-26T17:26:16+09:00"
 image: "eyecatch.jpg"
 categories:
   - "Filosofia"
@@ -213,7 +213,9 @@ $$\frac{50}{1 + 0.5(10 - t^*)} = \frac{100}{1 + 0.5(15 - t^*)} \implies 8.5 - 0.
 | $t = 9$ | $1$ | $6$ | <strong>$33.33$</strong> | $25.00$ | <strong>SS dominante (Inversão):</strong> Disparo hiperbólico e akrasia |
 | $t = 10$ | $0$ | $5$ | <strong>$50.00$</strong> | $28.57$ | <strong>Pico de SS:</strong> Indulgência imediata seguida de arrependimento |
 
-A neuroeconomia (McClure et al., *Science*, 2004) confirmou via fMRI que essa disputa opõe o <strong>sistema dopaminérgico mesolímbico $\beta$</strong> (estriado ventral, ativo quando $D \to 0$) ao <strong>sistema executivo frontoparietal $\delta$</strong> (dlPFC).
+A neuroeconomia de Samuel McClure e coautores (*Science*, 2004) estudou essa competição com fMRI. O chamado <strong>sistema $\beta$</strong> — circuitos dopaminérgicos mesolímbicos, incluindo o estriado ventral e o córtex pré-frontal medial (mPFC) — responde de forma seletiva a recompensas imediatas, quando $D\to0$. Ele se aproxima da parte apetitiva de Platão e do sistema Hot de Walter Mischel. O <strong>sistema $\delta$</strong> — incluindo o córtex pré-frontal dorsolateral (dlPFC) e o córtex parietal posterior (PPC) — compara valores de longo prazo mesmo quando há atraso; pode ser relacionado à parte racional de Platão, à arte da medida de Sócrates e ao juízo que considera todas as razões em Davidson.
+
+Assim, perto de $t=9$ ou $t=10$, o sistema $\delta$ ainda pode avaliar LL como melhor no conjunto, enquanto a resposta imediata do sistema $\beta$ captura a ação e favorece SS. A pessoa pode conservar a avaliação de longo prazo e, ainda assim, agir sob a força do motivo imediato.
 
 ### 4.2 Pré-compromisso (*Ulisses e as Sereias*) e agrupamento de escolhas (Bundling)
 
@@ -275,7 +277,12 @@ A sabedoria prática (φρόνησις) não exige confiar apenas na força de v
 
 ## 8. Conclusão: autoconhecimento e desenho do ambiente como sabedoria prática
 
-Ao longo deste artigo, acompanhamos um diálogo de 2.400 anos entre filosofia e ciência sobre o enigma da akrasia: por que escolhemos algo mesmo sabendo que é ruim? A proximidade temporal pode distorcer o valor subjetivo de prazeres e dores, como Sócrates observou no *Protágoras*; hoje, essa intuição é representada matematicamente pelo desconto hiperbólico. A mente combina sistemas que avaliam valores de longo prazo e respondem a recompensas perceptivas imediatas. Davidson esclarece como uma intenção pode divergir do juízo considerado em conjunto, enquanto Holton identifica a reconsideração precipitada de resoluções como uma forma central de fraqueza da vontade. A sabedoria prática consiste em reconhecer nossa vulnerabilidade previsível e, quando estamos tranquilos, preparar compromissos e regras pessoais claras que ajudem a proteger as escolhas futuras.
+Ao longo deste artigo, acompanhamos um diálogo de 2.400 anos entre filosofia e ciência sobre a akrasia — por que escolhemos algo mesmo sabendo que é pior? Quatro resultados ajudam a integrar essa discussão:
+
+1. <strong>Retomar a intuição de Sócrates:</strong> a proximidade temporal pode deformar o tamanho subjetivo de prazeres e dores. A economia comportamental expressa essa ilusão por meio do desconto hiperbólico $V(D)=A/(1+kD)$.
+2. <strong>Da filosofia antiga à neurociência:</strong> a mente não é uma calculadora única e fria. Sistemas que avaliam resultados de longo prazo interagem com sistemas motivacionais sensíveis às recompensas imediatas; a paixão também pode desviar a atenção da premissa particular do silogismo prático.
+3. <strong>Esclarecer a estrutura do juízo e da resolução:</strong> Davidson explica como um agente pode manter um juízo condicional que considera as razões disponíveis e, por interferência causal não racional, formar uma intenção incondicional contrária. Holton mostra que reconsiderar depressa demais uma resolução anterior sob tentação é uma forma central de fraqueza da vontade.
+4. <strong>Projetar proteção contra a tentação:</strong> autocontrole não depende apenas de esforço no instante crítico. A sabedoria prática consiste também em reconhecer, com calma, a própria vulnerabilidade e preparar pré-compromissos e regras pessoais claras que conectem a escolha de hoje aos objetivos futuros.
 
 ---
 

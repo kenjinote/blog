@@ -4,23 +4,23 @@
     "post/akrasia-weakness-of-will-socrates-aristotle-davidson-practical-rationality/index.pt.md": {
       "source": "post/akrasia-weakness-of-will-socrates-aristotle-davidson-practical-rationality/index.ja.md",
       "sourceHash": "3cc6aee21d672cd63ca83085f9a08799af9d2906378767d5a2f08be61b451e1c",
-      "translationHash": "d44e6c147d4d61000c369b8c88b74a93deca117e257e0201da05b1f8a4d5c657",
+      "translationHash": "41636f9c27e03ba9e768724e365170564c989c97cff778a9161bb9575aac8fa2",
       "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "summary": "Targeted AI re-review of current-source material missing from the Portuguese edition: restored Holton’s comparison, Rorty/Mele discussion, exponential value-ratio explanation, t=4 row, general bundling equation, conclusion, and source-aligned 14-item bibliography. Supplemental AI re-review on 2026-12-26 expanded the Davidson and Socrates arguments and added the exponential/hyperbolic comparison details, Laibson β–δ model, and interpretation of the instantaneous discount rate. This remains a partial article-wide review.",
+      "summary": "Completed an AI section-by-section comparison of the Portuguese article against the current Japanese source. Expanded and aligned the Socrates/Aristotle arguments, Davidson, Watson/Holton, Rorty/Mele, discounting equations and examples, neural-system explanation, precommitment/bundling strategies, conclusion, and all 14 bibliography entries. The review covers the exact local revisions recorded by these hashes; publication verification remains separate.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Targeted re-review against the current Japanese source. Restored Aristotle’s two akrasia subtypes, the distinction between possessing and actively using knowledge, and the practical syllogism’s perceptual-premise mechanism. Expanded the self-control section with the Ulysses story, three precommitment methods, Ainslie’s intertemporal bargaining, a five-choice bundling calculation, and lessons about clear rules and recovery after a lapse. Also restored Watson’s rejection of P2, valuation/motivation split, and compulsion dilemma; Holton’s planning-theory resolution and non-reconsideration rationale; and Rorty/Mele material. The 2026-12-26 pass expanded Socrates’ common value scale and temporal-perspective argument, plus the exponential/hyperbolic transition and empirical context. Supplemental comparison covered the full Davidson argument. Other article sections still require a full comparison."
+          "note": "Compared every Portuguese article section against the current Japanese source: the akrasia definition and examples; Socrates’ commensurable value scale and temporal illusion; Plato’s tripartite soul and Leontius; Aristotle’s character types, akrasia subtypes, knowledge states, and practical syllogism; Davidson’s complete P1/P2/P3 and conditional/unconditional argument; Watson and Holton; Rorty and Mele; exponential/hyperbolic discounting, numerical reversals, neural systems, precommitment and bundling; and the conclusion. Restored omitted reasoning and examples in the audited sections."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked Portuguese terms in the restored additions for akrasia, weakness of will, resolution/reconsideration, practical reasoning, attentional focus, Hot/Cool representations, and bundling. Supplemental 2026-12-26: checked Portuguese terminology for the inconsistent triad, prima facie and all-out judgments, total available reasons, Principle of Continence, and non-rational mental causation."
+          "note": "Checked terminology across the full article, including akrasia/incontinence, virtue/continence/intemperance, possession and exercise of knowledge, practical-syllogism premises, conditional and all-out judgments, valuation versus motivation, compulsion, resolutions and reconsideration, discounting and present bias, Hot/Cool representations, precommitment, and bundling."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Restored the full exponential value-ratio cancellation, hyperbolic value and instantaneous-rate interpretation, Laibson β–δ expression, t=4 row (SS=12.50, LL=15.38), and general bundling equation. Checked the cooling-off example at D_SS=4 (16.67<25.00) and the five-choice totals (LL≈52.68, SS≈50.73) against the Japanese source. Other mathematical passages remain to be checked. Supplemental 2026-12-26: restored and checked all four Davidson judgment expressions (r1, r2, total evidence E, and unconditional y ≻ x)."
+          "note": "Compared and checked the Davidson judgment expressions, Aristotle premise labels, complete exponential value-ratio cancellation, hyperbolic value and instantaneous-rate functions, β–δ expression, t*=7 crossing, t=0/4/7/9/10 values, cooling-off inequality, general bundling equation, and five-choice totals (LL≈52.68 > SS≈50.73) against the Japanese source."
         },
         "code": {
           "status": "checked",
@@ -28,16 +28,15 @@
         },
         "links": {
           "status": "checked",
-          "note": "Restored and compared the 14 bibliography entries with the current Japanese source. Hyperlinked destinations elsewhere in the article remain to be checked."
+          "note": "Compared all 14 bibliography entries against the current Japanese source. A scan found no Markdown or raw-URL hyperlinks in either article, so there are no in-article destinations to validate."
         }
       },
       "limitations": [
         "Review performed by Codex (AI); no human or native Portuguese editor has certified idiom or specialized philosophical terminology.",
-        "This pass compared the complete Davidson section. All other article sections still require comparison against the exact current Japanese source.",
         "The two Mermaid diagrams were checked structurally but not rendered in a browser; accessible and visual review remains pending.",
-        "Hyperlinked destinations and public deployed-page verification remain pending."
+        "Public deployed-page verification remains pending."
       ],
-      "scopeIncomplete": true
+      "scopeIncomplete": false
     }
   },
   "renderVerification": {
@@ -45,7 +44,7 @@
     "tool": "Hugo v0.139.0 extended",
     "scope": "Isolated content slice rendered the Japanese source and 12 existing translations (13 article routes; no Thai translation file exists for this article).",
     "result": "Exit 0; all 13 article routes rendered.",
-    "checks": "The isolated Hugo build rendered the Japanese source and 12 existing translations (13 article routes). The Portuguese route includes the expanded Davidson, Socrates, exponential/hyperbolic, Watson, Holton, Aristotle, and precommitment/bundling arguments; eight assertions passed for precommitment and bundle results. Earlier checks passed seven math, seven Watson/Holton, seven Aristotle, and five Socrates assertions. The repository-wide translation ledger check passed after restoring a tracked article bundle absent from the worktree. No Japanese-script text remains in the Portuguese edition. Mermaid edge structure matches the Japanese source.",
+    "checks": "The isolated Hugo build rendered the Japanese source and 12 existing translations (13 article routes). The Portuguese route includes the expanded Davidson, Socrates, exponential/hyperbolic, Watson, Holton, Aristotle, neural-system, and precommitment/bundling arguments. Eight assertions passed for precommitment/bundle results; earlier checks passed seven math, seven Watson/Holton, seven Aristotle, and five Socrates assertions. No Japanese-script text remains in the Portuguese edition. Mermaid edge structure matches the Japanese source.",
     "limitations": "This is an isolated article build, not a full-site integration build. Hugo emitted missing Portuguese theme-string warnings. No browser visual, accessibility, or deployed-page review was performed."
   }
 }
