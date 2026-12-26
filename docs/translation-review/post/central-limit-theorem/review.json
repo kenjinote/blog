@@ -321,7 +321,7 @@
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the complete Thai title, introduction, sections 1–7, and appendices 1–5 with the Japanese source. Claims about i.i.d. variables, finite positive variance, the Cauchy counterexample, and the interpretation of the CLT are aligned."
+      "note": "Compared the complete Thai title, introduction, sections 1–7, and appendices 1–5 with the Japanese source. Claims about i.i.d. variables, finite positive variance, the Cauchy counterexample, and the interpretation of the CLT are aligned. Opened the archived 1922 Lindeberg PDF and confirmed its title and author against the cited record."
         },
         "terminology": {
           "status": "checked",
@@ -337,16 +337,16 @@
         },
         "links": {
           "status": "checked",
-          "note": "Supplemental full-reference check on 2026-12-26: all eight Markdown link occurrences and seven unique destinations match the Japanese source in order. Four localized internal destinations and the MIT lecture PDF returned HTTP 200. The DOI route returned HTTP 503 from the Springer backend. The Zenodo record for the same Lindeberg article and DOI was readable through the web retrieval tool, but a direct HEAD request returned HTTP 403; it is linked as an alternative, with automated availability still uncertain. Supplemental 2026-12-26 recheck: Zenodo web retrieval shows the same 1922 Lindeberg article, matching DOI, and article.pdf (719.9 kB); the PDF itself was not opened and direct HTTP retrieval remains unverified."
+      "note": "Supplemental full-reference check on 2026-12-26: all eight Markdown link occurrences and seven unique destinations match the Japanese source in order. Four localized internal destinations and the MIT lecture PDF returned HTTP 200. The DOI route had previously returned HTTP 503 from the Springer backend. The Zenodo file endpoint returned HTTP 200 for article.pdf (719,886 bytes); the downloaded file’s MD5 a483cf64676185849426682e927c0ba9 matches the official API metadata, and extracted PDF text confirms J. W. Lindeberg and the cited German title. The current production Thai page returns HTTP 200 but does not contain the Zenodo alternate link from this reviewed branch."
         }
       },
-      "summary": "Full-text AI content review of the Thai central limit theorem edition against the current Japanese source. Restored one missing cross-reference and checked mathematical statements, Python, Mermaid structure, terminology, and references. Added the Zenodo archived PDF as a second access route for the Lindeberg 1922 reference after the Springer DOI endpoint returned HTTP 503. Added a Zenodo record/PDF link beside the Lindeberg DOI as an alternative access route after the publisher endpoint returned HTTP 503. Supplemental 2026-12-26: confirmed via Zenodo record-page retrieval that the alternate archive identifies the same 1922 paper and DOI and lists article.pdf; direct PDF retrieval remains unverified.",
+  "summary": "Full-text AI content review of the Thai central limit theorem edition against the current Japanese source. Restored one missing cross-reference and checked mathematical statements, Python, Mermaid structure, terminology, and references. Added a Zenodo record/PDF link beside the Lindeberg DOI as an alternative access route after the publisher endpoint returned HTTP 503. On 2026-12-26, retrieved the archived PDF with HTTP 200, matched its MD5 against Zenodo API metadata, and confirmed the paper’s author and title in extracted PDF text. Publication of the reviewed revision remains unconfirmed.",
       "limitations": [
         "AI review; no human or native Thai editor has certified idiom or specialized terminology.",
         "Isolated Hugo rendering for all 14 article pages succeeded; full-site integration at the current revision remains pending.",
         "Browser visual and assistive-technology review were not performed.",
-        "The public Thai page returned HTTP 200 but lacks the Zenodo alternate link in the reviewed local edition; the reviewed revision is not yet confirmed in production. Post-publication verification remains pending.",
-        "The DOI route previously returned HTTP 503; Zenodo record metadata and file listing are readable, but the PDF itself was not opened and direct HTTP file retrieval remains unverified."
+    "The public Thai page returned HTTP 200 but lacks the Zenodo alternate link in the reviewed local edition; the reviewed revision is not yet confirmed in production. Post-publication verification remains pending.",
+    "The DOI route previously returned HTTP 503. The Zenodo API file endpoint is now verified with HTTP 200 and a matching API checksum; browser-based PDF presentation was not assessed."
       ],
       "scopeIncomplete": true,
       "renderVerification": {
@@ -363,20 +363,20 @@
         "uniqueDestinations": 7,
         "http200": "Four localized internal article pages and the MIT lecture PDF.",
         "doi": "https://doi.org/10.1007/BF01494395 returned HTTP 503 after resolving to the Springer backend.",
-        "archive": "Web retrieval opened the Zenodo record and verified the matching 1922 paper, DOI, and article.pdf file listing (719.9 kB). Direct PDF retrieval remains unverified.",
-        "limitation": "The record metadata and file listing are verified; the PDF itself was not opened, and direct HTTP access previously returned 403.",
+    "archive": "Zenodo API file endpoint returned HTTP 200 for article.pdf (719,886 bytes). Downloaded file MD5 a483cf64676185849426682e927c0ba9 matches the API metadata. Extracted text from the 15-page PDF confirms J. W. Lindeberg and the cited title.",
+    "limitation": "The file endpoint and PDF text are verified; browser-based PDF presentation was not assessed.",
         "zenodoRecordPage": {
-          "checkedAt": "2026-12-26T15:35:13+09:00",
+      "checkedAt": "2026-12-26T16:20:06+09:00",
           "url": "https://zenodo.org/records/2412242",
           "observed": "The public record page was readable through web retrieval. It identifies J. W. Lindeberg, the title “Eine neue Herleitung des Exponentialgesetzes in der Wahrscheinlichkeitsrechnung”, DOI 10.1007/bf01494395, and lists article.pdf (719.9 kB).",
-          "limitation": "The article PDF was not opened or downloaded. A previous direct HTTP HEAD request to the record returned 403, so ordinary-browser file retrieval is not independently confirmed."
+      "limitation": "The PDF was retrieved from the official Zenodo API file endpoint and its checksum matches API metadata. Browser-based PDF presentation was not assessed."
         }
       },
       "publicPageVerification": {
-        "checkedAt": "2026-12-26T15:17:13+09:00",
+    "checkedAt": "2026-12-26T16:20:06+09:00",
         "url": "https://kenji.blog/th/p/central-limit-theorem/",
         "httpStatus": 200,
-        "observed": "The page returned HTML successfully. It did not contain the Zenodo alternate link present in the reviewed local Thai edition, so the reviewed revision is not reflected in the currently served page.",
+    "observed": "Rechecked the current production page: HTTP 200, with the Lindeberg DOI present but without the Zenodo alternate link in the reviewed local Thai edition. The reviewed revision is not reflected in the currently served page.",
         "result": "Pre-publication comparison only; post-publication verification of the reviewed revision remains pending."
       }
     },
