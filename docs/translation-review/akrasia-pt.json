@@ -4,15 +4,15 @@
     "post/akrasia-weakness-of-will-socrates-aristotle-davidson-practical-rationality/index.pt.md": {
       "source": "post/akrasia-weakness-of-will-socrates-aristotle-davidson-practical-rationality/index.ja.md",
       "sourceHash": "3cc6aee21d672cd63ca83085f9a08799af9d2906378767d5a2f08be61b451e1c",
-      "translationHash": "5ff7a2b54ec06fa615253c60ca31a9164ed5c207f7fd00d117508f5d90a65da8",
+      "translationHash": "2531f552234f35e4f99b9b53fc15dd360a483377ac41d7eb7193109ce0ca3a9b",
       "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "summary": "Targeted AI re-review of current-source material missing from the Portuguese edition: restored Holton’s comparison, Rorty/Mele discussion, exponential value-ratio explanation, t=4 row, general bundling equation, conclusion, and source-aligned 14-item bibliography. Supplemental AI re-review on 2026-12-26 expanded the Davidson section to preserve the current Japanese source’s P1/P2/P3 definitions, probability analogy, conflicting reasons, conditional versus unconditional judgments, and Continence principle. This remains a partial article-wide review.",
+      "summary": "Targeted AI re-review of current-source material missing from the Portuguese edition: restored Holton’s comparison, Rorty/Mele discussion, exponential value-ratio explanation, t=4 row, general bundling equation, conclusion, and source-aligned 14-item bibliography. Supplemental AI re-review on 2026-12-26 expanded the Davidson section and Socrates’ argument about the common value scale and temporal-perspective illusion. This remains a partial article-wide review.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Targeted re-review against the current Japanese source. Restored Holton’s three-case distinction, Rorty’s practical-reasoning stages, Mele’s attention/Hot-Cool discussion, and a concise conclusion. Full article-wide comparison against this source revision remains pending. Supplemental 2026-12-26 comparison covered the full Davidson argument: restored P1/P2/P3 definitions, the Hempel probability analogy, conflicting r1/r2 reasons, total-evidence and all-out judgments, and the Principle of Continence/mental partitioning. Other article sections still require a full comparison."
+          "note": "Targeted re-review against the current Japanese source. Restored Holton’s three-case distinction, Rorty’s practical-reasoning stages, Mele’s attention/Hot-Cool discussion, and a concise conclusion. The 2026-12-26 pass expanded Socrates’ argument about the common value scale, the apparent contradiction in 'knowing the worse but choosing pleasure', temporal-perspective illusion, and the art of measurement. Supplemental comparison covered the full Davidson argument: P1/P2/P3, Hempel’s probability analogy, conflicting r1/r2 reasons, total-evidence and all-out judgments, and the Principle of Continence/mental partitioning. Other article sections still require a full comparison."
         },
         "terminology": {
           "status": "checked",
@@ -45,7 +45,7 @@
     "tool": "Hugo v0.139.0 extended",
     "scope": "Isolated content slice rendered the Japanese source and 12 existing translations (13 article routes; no Thai translation file exists for this article).",
     "result": "Exit 0; all 13 article routes rendered.",
-    "checks": "The Portuguese page includes the expanded Davidson section, including the Hempel probability example and P3; no Japanese-script text remains in the Portuguese edition. Mermaid edge structure matches the Japanese source.",
+    "checks": "The isolated Hugo build rendered the Japanese source and 12 existing translations (13 article routes). The Portuguese route includes the expanded Davidson section and the 2026-12-26 Socrates argument; five rendered-output assertions passed. No Japanese-script text remains in the Portuguese edition. Mermaid edge structure matches the Japanese source.",
     "limitations": "This is an isolated article build, not a full-site integration build. Hugo emitted missing Portuguese theme-string warnings. No browser visual, accessibility, or deployed-page review was performed."
   }
 }

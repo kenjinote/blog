@@ -3,7 +3,7 @@ title: "Por que escolhemos o que sabemos ser pior? Akrasia, fraqueza da vontade 
 description: "Uma investigação filosófica e matemática sobre a akrasia (fraqueza da vontade): do intelectualismo socrático no Protágoras, a alma tripartida de Platão e o silogismo prático de Aristóteles aos juízos condicionais de Donald Davidson, às resoluções de Richard Holton, ao desconto hiperbólico V(D)=A/(1+kD) de George Ainslie e ao pré-compromisso de Ulisses em Jon Elster."
 slug: "akrasia-weakness-of-will-socrates-aristotle-davidson-practical-rationality"
 date: "2026-10-14T12:00:00+09:00"
-lastmod: "2026-12-26T15:49:14+09:00"
+lastmod: "2026-12-26T17:04:51+09:00"
 image: "eyecatch.jpg"
 categories:
   - "Filosofia"
@@ -40,9 +40,18 @@ Por que a akrasia estrita constitui um escândalo filosófico? Porque tanto a ps
 
 ### 2.1 A arte da medida em Sócrates e a ilusão da perspectiva temporal
 
-No *Protágoras* de Platão (352a–358d), Sócrates refuta a opinião da multidão (οἱ πολλοί) segundo a qual o conhecimento (ἐπιστήμη) é arrastado pelas paixões e prazeres "como um escravo (ἀνδράποδον)". Segundo o <strong>intelectualismo socrático</strong>, o verdadeiro conhecimento é soberano e <strong>"ninguém erra ou faz o mal voluntariamente" (οὐδεὶς ἑκὼν ἁμαρτάνει)</strong>.
+No *Protágoras* de Platão (352a–358d), Sócrates confronta a opinião comum (οἱ πολλοί). Para a maioria, o conhecimento (ἐπιστήμη) é frequentemente impotente e arrastado pelas paixões, pelo prazer, pela dor, pelo desejo e pelo medo, <strong>"como um escravo" (ἀνδράποδον)</strong>. Sócrates sustenta, ao contrário, que o conhecimento verdadeiro é a força que governa a pessoa: quem sabe de fato o que é melhor não pode ser vencido por outra coisa e agir contra esse saber. É o <strong>intelectualismo socrático</strong>, resumido no paradoxo de que <strong>"ninguém erra ou faz o mal voluntariamente" (οὐδεὶς ἑκὼν ἁμαρτάνει)</strong>.
 
-Por que, então, os seres humanos sacrificam continuamente um <strong>bem maior futuro (LL: Larger-Later)</strong> por um <strong>prazer menor imediato (SS: Smaller-Sooner)</strong>? Sócrates diagnostica uma <strong>ilusão de ótica da perspectiva temporal</strong>: assim como a proximidade espacial faz os objetos parecerem maiores do que são, a iminência temporal agiganta subjetivamente o prazer imediato diante da dor ou recompensa distante. No instante $t$, o próprio juízo avaliativo se inverte ($y \succ x$). A salvação de nossa vida reside, portanto, em uma ciência exata: a <strong>"arte da medida" (μετρητικὴ τέχνη)</strong>.
+Como essa tese explica o fenômeno cotidiano de ceder ao prazer e fazer algo ruim? O argumento de Sócrates começa com uma escala de valor comum e comparável: uma ação é boa quando, no conjunto, os prazeres, benefícios e a felicidade que trazem superam as dores; é ruim quando as perdas e sofrimentos finais — doença, pobreza ou desonra, por exemplo — superam esses ganhos. Se "bom" significa valor total positivo e "ruim", valor total negativo, a frase popular "sei que $y$ é ruim, mas fui vencido pelo prazer de $y$" se torna incoerente quando expressa numa única escala:
+
+* <strong>Reformulação em termos de bem:</strong> "A pessoa sabe que $y$ é ruim no conjunto, mas é vencida pelo bem que há em $y$ e o pratica."
+* <strong>Reformulação em termos de prazer e dor:</strong> "A pessoa sabe que $y$ trará grande sofrimento futuro, mas é vencida pelo pequeno prazer que tem diante de si."
+
+O que significa dizer que o prazer de $y$ venceu a dor que a ação trará? Só pode significar que, na balança, o prazer pareceu maior. Mas, se a pessoa reconhecesse naquele instante que $y$ é realmente pior no conjunto, escolher o prazer menor em vez do bem maior seria escolher menos em vez de mais na mesma escala. Para Sócrates, ninguém faz isso voluntariamente. Portanto, quando alguém troca objetivamente um <strong>bem maior e futuro (LL: Larger-Later)</strong> por um <strong>prazer menor e imediato (SS: Smaller-Sooner)</strong>, o juízo presente sobre os valores já foi distorcido.
+
+Essa distorção é a <strong>ilusão da perspectiva temporal</strong>. No *Protágoras* (356c–e), Sócrates compara a avaliação de prazeres e dores à visão: coisas do mesmo tamanho parecem maiores quando estão perto e menores quando estão longe. Se a felicidade dependesse de escolher o que dura mais e evitar o que dura menos, pergunta ele, o que salvaria nossa vida: uma capacidade que cria essa ilusão ou a <strong>"arte da medida" (μετρητικὴ τέχνη)</strong>? O prazer próximo — ficar acordado até tarde ou comer um doce que está à mão — cresce subjetivamente por sua proximidade; a fadiga de amanhã ou os danos à saúde anos depois parecem pequenos e distantes.
+
+Assim, para Sócrates, o que chamamos de fraqueza da vontade não é uma divisão simultânea entre um juízo correto e um desejo que o derrota. No instante da ação, a perspectiva temporal leva a pessoa a reescrever seu próprio juízo e a considerar $y$ melhor do que $x$. "Ceder ao prazer" é, nessa análise, uma forma de ignorância grave. A saída não é simplesmente cerrar os dentes e invocar força de vontade, mas adquirir conhecimento e uma técnica de medida que corrijam a distorção de valor criada pela distância temporal.
 
 ### 2.2 A alma tripartida de Platão e o Livro VII da *Ética a Nicômaco* de Aristóteles
 
