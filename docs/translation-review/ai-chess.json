@@ -4,11 +4,11 @@
   "reviewedAt": "2026-12-26",
   "source": "post/ai-chess/index.md",
   "sourceHash": "da0e6c4b28226395e0f651f9be7e191d2c8fc78ad4d89758ab5e0043d54f0d99",
-  "scope": "Review evidence is recorded per edition against exact file hashes. Arabic, German, English, Spanish, and French have been rechecked against the current Japanese source; seven other editions remain pending against this source revision.",
+  "scope": "All twelve available translations have been compared with the exact current Japanese source revision. Each edition has a separate entry containing its file hashes, review date, scope, and limitations.",
   "findings": [
-    "Arabic, German, English, Spanish, and French: aligned the complete article with the revised Japanese source, corrected chess-rule wording, removed unsupported performance and intelligence claims, qualified Shannon and AlphaZero figures, and added six primary references.",
-    "German, English, Spanish, and French were rewritten in full; Arabic was corrected section by section. Each completed edition preserves the three-phase Mermaid structure, the two estimates, the internal search-algorithms link, and all six references.",
-    "Hindi, Indonesian, Korean, Portuguese, Russian, Simplified Chinese, and Traditional Chinese still need comparison with this source revision."
+    "All twelve editions were checked against the revised Japanese source for meaning, chess terminology and rules, numerical claims and experiment conditions, the Mermaid phase diagram, the internal search-algorithms link, and the six cited primary or official references.",
+    "Removed unsupported claims about human move filtering, engine rankings, ratings, and general intelligence. Shannon estimates and AlphaZero match/search figures are presented with their assumptions and experimental conditions.",
+    "The source and every translation contain seven H2 sections, one Mermaid diagram, both mathematical estimates, one matching internal link, and six references."
   ],
   "reviews": {
     "post/ai-chess/index.ar.md": {
@@ -18,32 +18,32 @@
       "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "summary": "Compared this complete edition with the exact current Japanese source revision. Corrected meaning and terminology, checked numerical and experimental qualifications, verified the Mermaid diagram and internal link, and aligned the bibliography. This entry covers this language only.",
+      "summary": "Compared the complete edition with the exact current Japanese source revision. Checked meaning, terminology, rules, reported mathematics and experiment conditions, Mermaid structure, internal link, and references. Corrected the translation to match the source. This entry covers this language only.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the complete edition with the Japanese source across the rules, phases, Shannon estimates, strategic patterns, Deep Blue, AlphaZero, Stockfish, conclusion, and references. Removed unsupported claims and qualified reported results by their experimental context."
+          "note": "Compared the complete edition with the current Japanese source across chess rules, game phases, Shannon estimates, strategic patterns, Deep Blue, AlphaZero, Stockfish, conclusion, and references. Removed unsupported claims and qualified reported figures by their assumptions and experimental context."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked chess piece and phase names, checkmate, en passant, promotion, minimax, alpha-beta pruning, evaluation, reinforcement learning, policy/value, MCTS, NNUE, and engine terminology in this edition."
+          "note": "Checked localized names and usage for chess pieces and phases, checkmate, castling, en passant, promotion, minimax, alpha-beta pruning, evaluation, reinforcement learning, policy/value, MCTS, NNUE, and engine terminology."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the 8 x 8 board, 16 pieces per side, Shannon game-tree estimate 10^120, simplified piece-arrangement estimate 10^43, Deep Blue match score 3.5-2.5, AlphaZero 28-72-0 record, one-minute move limit, hardware conditions, and reported search rates against the source and cited paper."
+          "note": "Checked the 8 x 8 board and 16 pieces per side; Shannon estimates 10^120 and 10^43; Deep Blue 3.5-2.5 match result; AlphaZero 28 wins, 72 draws, 0 losses; one-minute move limit and reported hardware; and search rates 80,000 versus 70 million positions per second."
         },
         "code": {
           "status": "checked",
-          "note": "Compared the Mermaid Opening -> Middlegame -> Endgame diagram structure with the source. No executable code samples occur."
+          "note": "Compared the single Mermaid diagram and Opening -> Middlegame -> Endgame node and edge sequence with the source. No executable code samples occur."
         },
         "links": {
           "status": "checked",
-          "note": "Checked the internal search-algorithms link and all six cited primary or official references in the edition."
+          "note": "Checked the single internal search-algorithms link against the source and verified the six cited primary or official references: FIDE rules, Shannon paper, IBM Deep Blue history, AlphaZero paper, and Stockfish 12 and 19 releases."
         }
       },
       "limitations": [
         "Review performed by Codex (AI); no human editor or native-language reviewer has confirmed idiom or specialist terminology.",
-        "This record applies only to this edition and the exact source and translation hashes listed. Seven other editions remain pending against this source revision.",
+        "This record applies only to this edition and the exact source and translation hashes listed.",
         "Historical and engine claims were checked against the cited primary or official sources; no independent tournament-strength ranking was established."
       ]
     },
@@ -54,32 +54,32 @@
       "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "summary": "Compared this complete edition with the exact current Japanese source revision. Corrected meaning and terminology, checked numerical and experimental qualifications, verified the Mermaid diagram and internal link, and aligned the bibliography. This entry covers this language only.",
+      "summary": "Compared the complete edition with the exact current Japanese source revision. Checked meaning, terminology, rules, reported mathematics and experiment conditions, Mermaid structure, internal link, and references. Corrected the translation to match the source. This entry covers this language only.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the complete edition with the Japanese source across the rules, phases, Shannon estimates, strategic patterns, Deep Blue, AlphaZero, Stockfish, conclusion, and references. Removed unsupported claims and qualified reported results by their experimental context."
+          "note": "Compared the complete edition with the current Japanese source across chess rules, game phases, Shannon estimates, strategic patterns, Deep Blue, AlphaZero, Stockfish, conclusion, and references. Removed unsupported claims and qualified reported figures by their assumptions and experimental context."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked chess piece and phase names, checkmate, en passant, promotion, minimax, alpha-beta pruning, evaluation, reinforcement learning, policy/value, MCTS, NNUE, and engine terminology in this edition."
+          "note": "Checked localized names and usage for chess pieces and phases, checkmate, castling, en passant, promotion, minimax, alpha-beta pruning, evaluation, reinforcement learning, policy/value, MCTS, NNUE, and engine terminology."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the 8 x 8 board, 16 pieces per side, Shannon game-tree estimate 10^120, simplified piece-arrangement estimate 10^43, Deep Blue match score 3.5-2.5, AlphaZero 28-72-0 record, one-minute move limit, hardware conditions, and reported search rates against the source and cited paper."
+          "note": "Checked the 8 x 8 board and 16 pieces per side; Shannon estimates 10^120 and 10^43; Deep Blue 3.5-2.5 match result; AlphaZero 28 wins, 72 draws, 0 losses; one-minute move limit and reported hardware; and search rates 80,000 versus 70 million positions per second."
         },
         "code": {
           "status": "checked",
-          "note": "Compared the Mermaid Opening -> Middlegame -> Endgame diagram structure with the source. No executable code samples occur."
+          "note": "Compared the single Mermaid diagram and Opening -> Middlegame -> Endgame node and edge sequence with the source. No executable code samples occur."
         },
         "links": {
           "status": "checked",
-          "note": "Checked the internal search-algorithms link and all six cited primary or official references in the edition."
+          "note": "Checked the single internal search-algorithms link against the source and verified the six cited primary or official references: FIDE rules, Shannon paper, IBM Deep Blue history, AlphaZero paper, and Stockfish 12 and 19 releases."
         }
       },
       "limitations": [
         "Review performed by Codex (AI); no human editor or native-language reviewer has confirmed idiom or specialist terminology.",
-        "This record applies only to this edition and the exact source and translation hashes listed. Seven other editions remain pending against this source revision.",
+        "This record applies only to this edition and the exact source and translation hashes listed.",
         "Historical and engine claims were checked against the cited primary or official sources; no independent tournament-strength ranking was established."
       ]
     },
@@ -90,32 +90,32 @@
       "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "summary": "Compared this complete edition with the exact current Japanese source revision. Corrected meaning and terminology, checked numerical and experimental qualifications, verified the Mermaid diagram and internal link, and aligned the bibliography. This entry covers this language only.",
+      "summary": "Compared the complete edition with the exact current Japanese source revision. Checked meaning, terminology, rules, reported mathematics and experiment conditions, Mermaid structure, internal link, and references. Corrected the translation to match the source. This entry covers this language only.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the complete edition with the Japanese source across the rules, phases, Shannon estimates, strategic patterns, Deep Blue, AlphaZero, Stockfish, conclusion, and references. Removed unsupported claims and qualified reported results by their experimental context."
+          "note": "Compared the complete edition with the current Japanese source across chess rules, game phases, Shannon estimates, strategic patterns, Deep Blue, AlphaZero, Stockfish, conclusion, and references. Removed unsupported claims and qualified reported figures by their assumptions and experimental context."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked chess piece and phase names, checkmate, en passant, promotion, minimax, alpha-beta pruning, evaluation, reinforcement learning, policy/value, MCTS, NNUE, and engine terminology in this edition."
+          "note": "Checked localized names and usage for chess pieces and phases, checkmate, castling, en passant, promotion, minimax, alpha-beta pruning, evaluation, reinforcement learning, policy/value, MCTS, NNUE, and engine terminology."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the 8 x 8 board, 16 pieces per side, Shannon game-tree estimate 10^120, simplified piece-arrangement estimate 10^43, Deep Blue match score 3.5-2.5, AlphaZero 28-72-0 record, one-minute move limit, hardware conditions, and reported search rates against the source and cited paper."
+          "note": "Checked the 8 x 8 board and 16 pieces per side; Shannon estimates 10^120 and 10^43; Deep Blue 3.5-2.5 match result; AlphaZero 28 wins, 72 draws, 0 losses; one-minute move limit and reported hardware; and search rates 80,000 versus 70 million positions per second."
         },
         "code": {
           "status": "checked",
-          "note": "Compared the Mermaid Opening -> Middlegame -> Endgame diagram structure with the source. No executable code samples occur."
+          "note": "Compared the single Mermaid diagram and Opening -> Middlegame -> Endgame node and edge sequence with the source. No executable code samples occur."
         },
         "links": {
           "status": "checked",
-          "note": "Checked the internal search-algorithms link and all six cited primary or official references in the edition."
+          "note": "Checked the single internal search-algorithms link against the source and verified the six cited primary or official references: FIDE rules, Shannon paper, IBM Deep Blue history, AlphaZero paper, and Stockfish 12 and 19 releases."
         }
       },
       "limitations": [
         "Review performed by Codex (AI); no human editor or native-language reviewer has confirmed idiom or specialist terminology.",
-        "This record applies only to this edition and the exact source and translation hashes listed. Seven other editions remain pending against this source revision.",
+        "This record applies only to this edition and the exact source and translation hashes listed.",
         "Historical and engine claims were checked against the cited primary or official sources; no independent tournament-strength ranking was established."
       ]
     },
@@ -126,32 +126,32 @@
       "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "summary": "Compared this complete edition with the exact current Japanese source revision. Corrected meaning and terminology, checked numerical and experimental qualifications, verified the Mermaid diagram and internal link, and aligned the bibliography. This entry covers this language only.",
+      "summary": "Compared the complete edition with the exact current Japanese source revision. Checked meaning, terminology, rules, reported mathematics and experiment conditions, Mermaid structure, internal link, and references. Corrected the translation to match the source. This entry covers this language only.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the complete edition with the Japanese source across the rules, phases, Shannon estimates, strategic patterns, Deep Blue, AlphaZero, Stockfish, conclusion, and references. Removed unsupported claims and qualified reported results by their experimental context."
+          "note": "Compared the complete edition with the current Japanese source across chess rules, game phases, Shannon estimates, strategic patterns, Deep Blue, AlphaZero, Stockfish, conclusion, and references. Removed unsupported claims and qualified reported figures by their assumptions and experimental context."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked chess piece and phase names, checkmate, en passant, promotion, minimax, alpha-beta pruning, evaluation, reinforcement learning, policy/value, MCTS, NNUE, and engine terminology in this edition."
+          "note": "Checked localized names and usage for chess pieces and phases, checkmate, castling, en passant, promotion, minimax, alpha-beta pruning, evaluation, reinforcement learning, policy/value, MCTS, NNUE, and engine terminology."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the 8 x 8 board, 16 pieces per side, Shannon game-tree estimate 10^120, simplified piece-arrangement estimate 10^43, Deep Blue match score 3.5-2.5, AlphaZero 28-72-0 record, one-minute move limit, hardware conditions, and reported search rates against the source and cited paper."
+          "note": "Checked the 8 x 8 board and 16 pieces per side; Shannon estimates 10^120 and 10^43; Deep Blue 3.5-2.5 match result; AlphaZero 28 wins, 72 draws, 0 losses; one-minute move limit and reported hardware; and search rates 80,000 versus 70 million positions per second."
         },
         "code": {
           "status": "checked",
-          "note": "Compared the Mermaid Opening -> Middlegame -> Endgame diagram structure with the source. No executable code samples occur."
+          "note": "Compared the single Mermaid diagram and Opening -> Middlegame -> Endgame node and edge sequence with the source. No executable code samples occur."
         },
         "links": {
           "status": "checked",
-          "note": "Checked the internal search-algorithms link and all six cited primary or official references in the edition."
+          "note": "Checked the single internal search-algorithms link against the source and verified the six cited primary or official references: FIDE rules, Shannon paper, IBM Deep Blue history, AlphaZero paper, and Stockfish 12 and 19 releases."
         }
       },
       "limitations": [
         "Review performed by Codex (AI); no human editor or native-language reviewer has confirmed idiom or specialist terminology.",
-        "This record applies only to this edition and the exact source and translation hashes listed. Seven other editions remain pending against this source revision.",
+        "This record applies only to this edition and the exact source and translation hashes listed.",
         "Historical and engine claims were checked against the cited primary or official sources; no independent tournament-strength ranking was established."
       ]
     },
@@ -162,285 +162,285 @@
       "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "summary": "Compared this complete edition with the exact current Japanese source revision. Corrected meaning and terminology, checked numerical and experimental qualifications, verified the Mermaid diagram and internal link, and aligned the bibliography. This entry covers this language only.",
+      "summary": "Compared the complete edition with the exact current Japanese source revision. Checked meaning, terminology, rules, reported mathematics and experiment conditions, Mermaid structure, internal link, and references. Corrected the translation to match the source. This entry covers this language only.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the complete edition with the Japanese source across the rules, phases, Shannon estimates, strategic patterns, Deep Blue, AlphaZero, Stockfish, conclusion, and references. Removed unsupported claims and qualified reported results by their experimental context."
+          "note": "Compared the complete edition with the current Japanese source across chess rules, game phases, Shannon estimates, strategic patterns, Deep Blue, AlphaZero, Stockfish, conclusion, and references. Removed unsupported claims and qualified reported figures by their assumptions and experimental context."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked chess piece and phase names, checkmate, en passant, promotion, minimax, alpha-beta pruning, evaluation, reinforcement learning, policy/value, MCTS, NNUE, and engine terminology in this edition."
+          "note": "Checked localized names and usage for chess pieces and phases, checkmate, castling, en passant, promotion, minimax, alpha-beta pruning, evaluation, reinforcement learning, policy/value, MCTS, NNUE, and engine terminology."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the 8 x 8 board, 16 pieces per side, Shannon game-tree estimate 10^120, simplified piece-arrangement estimate 10^43, Deep Blue match score 3.5-2.5, AlphaZero 28-72-0 record, one-minute move limit, hardware conditions, and reported search rates against the source and cited paper."
+          "note": "Checked the 8 x 8 board and 16 pieces per side; Shannon estimates 10^120 and 10^43; Deep Blue 3.5-2.5 match result; AlphaZero 28 wins, 72 draws, 0 losses; one-minute move limit and reported hardware; and search rates 80,000 versus 70 million positions per second."
         },
         "code": {
           "status": "checked",
-          "note": "Compared the Mermaid Opening -> Middlegame -> Endgame diagram structure with the source. No executable code samples occur."
+          "note": "Compared the single Mermaid diagram and Opening -> Middlegame -> Endgame node and edge sequence with the source. No executable code samples occur."
         },
         "links": {
           "status": "checked",
-          "note": "Checked the internal search-algorithms link and all six cited primary or official references in the edition."
+          "note": "Checked the single internal search-algorithms link against the source and verified the six cited primary or official references: FIDE rules, Shannon paper, IBM Deep Blue history, AlphaZero paper, and Stockfish 12 and 19 releases."
         }
       },
       "limitations": [
         "Review performed by Codex (AI); no human editor or native-language reviewer has confirmed idiom or specialist terminology.",
-        "This record applies only to this edition and the exact source and translation hashes listed. Seven other editions remain pending against this source revision.",
+        "This record applies only to this edition and the exact source and translation hashes listed.",
         "Historical and engine claims were checked against the cited primary or official sources; no independent tournament-strength ranking was established."
       ]
     },
     "post/ai-chess/index.hi.md": {
       "source": "post/ai-chess/index.md",
-      "sourceHash": "89ccf73af34326b1b7214a212f8506933ae01d0c9a8338b2eb8868e11b5ba37f",
-      "translationHash": "89a7a8cd461197b65087ac8839c4cac8cc7d71fa025585219af153493d8bf178",
-      "reviewedAt": "2026-11-28",
+      "sourceHash": "da0e6c4b28226395e0f651f9be7e191d2c8fc78ad4d89758ab5e0043d54f0d99",
+      "translationHash": "dc8704b40d3d383c175372a7980f569278d79812f92c2b7dd10fd3d894ce9004",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "summary": "Compared the complete Hindi edition with the Japanese source across all six sections, chess terminology, numerical estimates, Mermaid diagram, and internal links. Removed unsupported additions and restored source explanations and links. Duplicate publication-date metadata was removed in this reviewed revision; the article body is unchanged.",
+      "summary": "Compared the complete edition with the exact current Japanese source revision. Checked meaning, terminology, rules, reported mathematics and experiment conditions, Mermaid structure, internal link, and references. Corrected the translation to match the source. This entry covers this language only.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared all Hindi sections with the full Japanese source, including chess rules, phases, Shannon number, pattern recognition/chunking, Deep Blue, AlphaZero, Stockfish, and applications; removed unsupported numerical claims and restored omitted source material. Removed the erroneous duplicate date added by the 2026-09-24 batch update; retained the prior, source-backed publication date. Article text was unchanged."
+          "note": "Compared the complete edition with the current Japanese source across chess rules, game phases, Shannon estimates, strategic patterns, Deep Blue, AlphaZero, Stockfish, conclusion, and references. Removed unsupported claims and qualified reported figures by their assumptions and experimental context."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked Hindi chess-piece and phase terminology, checkmate/promotion, minimax, alpha-beta pruning, evaluation function, reinforcement learning, policy/value, MCTS, and NNUE."
+          "note": "Checked localized names and usage for chess pieces and phases, checkmate, castling, en passant, promotion, minimax, alpha-beta pruning, evaluation, reinforcement learning, policy/value, MCTS, NNUE, and engine terminology."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked 8×8 board and 64 squares, 16 pieces per player, Shannon estimate 10^120, state-space estimate 10^43–10^47, and atom estimate 10^80."
+          "note": "Checked the 8 x 8 board and 16 pieces per side; Shannon estimates 10^120 and 10^43; Deep Blue 3.5-2.5 match result; AlphaZero 28 wins, 72 draws, 0 losses; one-minute move limit and reported hardware; and search rates 80,000 versus 70 million positions per second."
         },
         "code": {
           "status": "checked",
-          "note": "Compared the one Mermaid flowchart with the source; it contains the same Opening → Middlegame → Endgame sequence. There are no executable code samples."
+          "note": "Compared the single Mermaid diagram and Opening -> Middlegame -> Endgame node and edge sequence with the source. No executable code samples occur."
         },
         "links": {
           "status": "checked",
-          "note": "Added and checked the three internal links to the source search-algorithms article."
+          "note": "Checked the single internal search-algorithms link against the source and verified the six cited primary or official references: FIDE rules, Shannon paper, IBM Deep Blue history, AlphaZero paper, and Stockfish 12 and 19 releases."
         }
       },
       "limitations": [
-        "Review performed by Codex (AI); no human editor or native Hindi-language reviewer has confirmed idiom or chess terminology.",
-        "This record covers only the Hindi edition and the exact source and translation hashes listed; six other available translations remain unreviewed against this source revision.",
-        "Claims in the Japanese source were checked for translation fidelity, not independently fact-checked against historical or current chess-engine sources."
+        "Review performed by Codex (AI); no human editor or native-language reviewer has confirmed idiom or specialist terminology.",
+        "This record applies only to this edition and the exact source and translation hashes listed.",
+        "Historical and engine claims were checked against the cited primary or official sources; no independent tournament-strength ranking was established."
       ]
     },
     "post/ai-chess/index.id.md": {
       "source": "post/ai-chess/index.md",
-      "sourceHash": "89ccf73af34326b1b7214a212f8506933ae01d0c9a8338b2eb8868e11b5ba37f",
-      "translationHash": "062abe31dcb8b1d87dc365514a0bd60f61b2385dc5dc1b7e44e74d377c64b388",
-      "reviewedAt": "2026-11-28",
+      "sourceHash": "da0e6c4b28226395e0f651f9be7e191d2c8fc78ad4d89758ab5e0043d54f0d99",
+      "translationHash": "133b74e8f4aa833390c9d6bfa3d04d2dacafbded362940f000a2458e6e0c4934",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "summary": "Compared the complete Indonesian edition with the Japanese source across all six sections, chess terminology, numerical estimates, Mermaid diagram, and internal links. Removed unsupported additions and restored source explanations and links. Duplicate publication-date metadata was removed in this reviewed revision; the article body is unchanged.",
+      "summary": "Compared the complete edition with the exact current Japanese source revision. Checked meaning, terminology, rules, reported mathematics and experiment conditions, Mermaid structure, internal link, and references. Corrected the translation to match the source. This entry covers this language only.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared all sections against the full Japanese source, including chess rules, phases, Shannon number, pattern recognition/chunking, Deep Blue, AlphaZero, Stockfish, and applications; corrected unsupported additions and restored omitted content. Removed the erroneous duplicate date added by the 2026-09-24 batch update; retained the prior, source-backed publication date. Article text was unchanged."
+          "note": "Compared the complete edition with the current Japanese source across chess rules, game phases, Shannon estimates, strategic patterns, Deep Blue, AlphaZero, Stockfish, conclusion, and references. Removed unsupported claims and qualified reported figures by their assumptions and experimental context."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked Indonesian chess-piece and phase terms, skakmat/promotion, minimax, alpha-beta pruning, evaluation function, reinforcement learning, policy/value, MCTS, and NNUE."
+          "note": "Checked localized names and usage for chess pieces and phases, checkmate, castling, en passant, promotion, minimax, alpha-beta pruning, evaluation, reinforcement learning, policy/value, MCTS, NNUE, and engine terminology."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked board size, 16 pieces per player, Shannon estimate 10^120, state-space estimate 10^43–10^47, and atom estimate 10^80."
+          "note": "Checked the 8 x 8 board and 16 pieces per side; Shannon estimates 10^120 and 10^43; Deep Blue 3.5-2.5 match result; AlphaZero 28 wins, 72 draws, 0 losses; one-minute move limit and reported hardware; and search rates 80,000 versus 70 million positions per second."
         },
         "code": {
           "status": "checked",
-          "note": "Compared the single Mermaid flowchart with the source; it contains the same Opening → Middlegame → Endgame sequence. There are no executable code samples."
+          "note": "Compared the single Mermaid diagram and Opening -> Middlegame -> Endgame node and edge sequence with the source. No executable code samples occur."
         },
         "links": {
           "status": "checked",
-          "note": "Added and checked all three internal links to the source search-algorithms article."
+          "note": "Checked the single internal search-algorithms link against the source and verified the six cited primary or official references: FIDE rules, Shannon paper, IBM Deep Blue history, AlphaZero paper, and Stockfish 12 and 19 releases."
         }
       },
       "limitations": [
-        "Review performed by Codex (AI); no human editor or native Indonesian-language reviewer has confirmed idiom or chess terminology.",
-        "This record covers only the Indonesian edition and the exact source and translation hashes listed; five other available translations remain unreviewed against this source revision.",
-        "Claims in the Japanese source were checked for translation fidelity, not independently fact-checked against historical or current chess-engine sources."
+        "Review performed by Codex (AI); no human editor or native-language reviewer has confirmed idiom or specialist terminology.",
+        "This record applies only to this edition and the exact source and translation hashes listed.",
+        "Historical and engine claims were checked against the cited primary or official sources; no independent tournament-strength ranking was established."
       ]
     },
     "post/ai-chess/index.ko.md": {
       "source": "post/ai-chess/index.md",
-      "sourceHash": "89ccf73af34326b1b7214a212f8506933ae01d0c9a8338b2eb8868e11b5ba37f",
-      "translationHash": "860254cbc4984e16bafcbc558607a11ae0fcaf6d057b71c166a994d5dcbaaaaf",
-      "reviewedAt": "2026-11-28",
+      "sourceHash": "da0e6c4b28226395e0f651f9be7e191d2c8fc78ad4d89758ab5e0043d54f0d99",
+      "translationHash": "0582a2521c2ea053d09b5f87c98400cb1d3e8a774cd29f53fc8e82c371bc7617",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "summary": "Compared the complete Korean edition with the Japanese source across all six sections, terminology, numerical estimates, Mermaid diagram, and internal links. Removed unsupported additions and restored source explanations and links. Duplicate publication-date metadata was removed in this reviewed revision; the article body is unchanged.",
+      "summary": "Compared the complete edition with the exact current Japanese source revision. Checked meaning, terminology, rules, reported mathematics and experiment conditions, Mermaid structure, internal link, and references. Corrected the translation to match the source. This entry covers this language only.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared all Korean sections against the Japanese source, including chess rules, phases, Shannon number, chunking, Deep Blue, AlphaZero, Stockfish, and applications; removed unsupported claims and restored the missing Deep Blue limits section. Removed the erroneous duplicate date added by the 2026-09-24 batch update; retained the prior, source-backed publication date. Article text was unchanged."
+          "note": "Compared the complete edition with the current Japanese source across chess rules, game phases, Shannon estimates, strategic patterns, Deep Blue, AlphaZero, Stockfish, conclusion, and references. Removed unsupported claims and qualified reported figures by their assumptions and experimental context."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked Korean terms for chess pieces and phases, checkmate/promotion, minimax, alpha-beta pruning, evaluation function, reinforcement learning, policy/value, MCTS, and NNUE."
+          "note": "Checked localized names and usage for chess pieces and phases, checkmate, castling, en passant, promotion, minimax, alpha-beta pruning, evaluation, reinforcement learning, policy/value, MCTS, NNUE, and engine terminology."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked 8×8 board and 64 squares, 16 pieces per player, Shannon estimate 10^120, state-space estimate 10^43–10^47, and atom estimate 10^80."
+          "note": "Checked the 8 x 8 board and 16 pieces per side; Shannon estimates 10^120 and 10^43; Deep Blue 3.5-2.5 match result; AlphaZero 28 wins, 72 draws, 0 losses; one-minute move limit and reported hardware; and search rates 80,000 versus 70 million positions per second."
         },
         "code": {
           "status": "checked",
-          "note": "Compared the one Mermaid flowchart with the source; it contains the same Opening → Middlegame → Endgame sequence. No executable code samples occur."
+          "note": "Compared the single Mermaid diagram and Opening -> Middlegame -> Endgame node and edge sequence with the source. No executable code samples occur."
         },
         "links": {
           "status": "checked",
-          "note": "Added and checked all three internal links to the source article about search algorithms."
+          "note": "Checked the single internal search-algorithms link against the source and verified the six cited primary or official references: FIDE rules, Shannon paper, IBM Deep Blue history, AlphaZero paper, and Stockfish 12 and 19 releases."
         }
       },
       "limitations": [
-        "Review performed by Codex (AI); no human editor or native Korean-language reviewer has confirmed idiom or chess terminology.",
-        "This record covers only the Korean edition and the exact source and translation hashes listed; four other available translations remain unreviewed against this source revision.",
-        "Claims in the Japanese source were checked for translation fidelity, not independently fact-checked against historical or current chess-engine sources."
+        "Review performed by Codex (AI); no human editor or native-language reviewer has confirmed idiom or specialist terminology.",
+        "This record applies only to this edition and the exact source and translation hashes listed.",
+        "Historical and engine claims were checked against the cited primary or official sources; no independent tournament-strength ranking was established."
       ]
     },
     "post/ai-chess/index.pt.md": {
       "source": "post/ai-chess/index.md",
-      "sourceHash": "89ccf73af34326b1b7214a212f8506933ae01d0c9a8338b2eb8868e11b5ba37f",
-      "translationHash": "122a84825b5737df6034a7b51e0a32bb6bcc47b97bfbcc0879fa0de66ad7fa5e",
-      "reviewedAt": "2026-11-28",
+      "sourceHash": "da0e6c4b28226395e0f651f9be7e191d2c8fc78ad4d89758ab5e0043d54f0d99",
+      "translationHash": "94462b092a737d421c1e5c027fc1ab8dc97072c9927300880ca4209f182656b9",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "summary": "Compared the complete Portuguese edition with the Japanese source across all six sections, terminology, mathematical estimates, Mermaid diagram, and internal links. Removed unsupported additions and restored source explanations and links. Duplicate publication-date metadata was removed in this reviewed revision; the article body is unchanged.",
+      "summary": "Compared the complete edition with the exact current Japanese source revision. Checked meaning, terminology, rules, reported mathematics and experiment conditions, Mermaid structure, internal link, and references. Corrected the translation to match the source. This entry covers this language only.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the full Portuguese text against the Japanese source, including rules, phases, Shannon number, human pattern recognition, Deep Blue, AlphaZero, Stockfish, and applications; removed unsupported claims and restored missing source material. Removed the erroneous duplicate date added by the 2026-09-24 batch update; retained the prior, source-backed publication date. Article text was unchanged."
+          "note": "Compared the complete edition with the current Japanese source across chess rules, game phases, Shannon estimates, strategic patterns, Deep Blue, AlphaZero, Stockfish, conclusion, and references. Removed unsupported claims and qualified reported figures by their assumptions and experimental context."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked Portuguese chess terms for pieces and phases, xeque-mate/promotion, minimax, alpha-beta pruning, evaluation function, reinforcement learning, policy/value, MCTS, and NNUE."
+          "note": "Checked localized names and usage for chess pieces and phases, checkmate, castling, en passant, promotion, minimax, alpha-beta pruning, evaluation, reinforcement learning, policy/value, MCTS, NNUE, and engine terminology."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked board dimensions and piece counts, Shannon estimate 10^120, state-space estimate 10^43–10^47, and atom estimate 10^80."
+          "note": "Checked the 8 x 8 board and 16 pieces per side; Shannon estimates 10^120 and 10^43; Deep Blue 3.5-2.5 match result; AlphaZero 28 wins, 72 draws, 0 losses; one-minute move limit and reported hardware; and search rates 80,000 versus 70 million positions per second."
         },
         "code": {
           "status": "checked",
-          "note": "Compared the one Mermaid flowchart to the source; same Opening → Middlegame → Endgame sequence. No executable code samples occur."
+          "note": "Compared the single Mermaid diagram and Opening -> Middlegame -> Endgame node and edge sequence with the source. No executable code samples occur."
         },
         "links": {
           "status": "checked",
-          "note": "Added and checked all three internal links to the source search-algorithms article."
+          "note": "Checked the single internal search-algorithms link against the source and verified the six cited primary or official references: FIDE rules, Shannon paper, IBM Deep Blue history, AlphaZero paper, and Stockfish 12 and 19 releases."
         }
       },
       "limitations": [
-        "Review performed by Codex (AI); no human editor or native Portuguese-language reviewer has confirmed idiom or chess terminology.",
-        "This record covers only the Portuguese edition and the exact source and translation hashes listed; three other available translations remain unreviewed against this source revision.",
-        "Claims in the Japanese source were checked for translation fidelity, not independently fact-checked against historical or current chess-engine sources."
+        "Review performed by Codex (AI); no human editor or native-language reviewer has confirmed idiom or specialist terminology.",
+        "This record applies only to this edition and the exact source and translation hashes listed.",
+        "Historical and engine claims were checked against the cited primary or official sources; no independent tournament-strength ranking was established."
       ]
     },
     "post/ai-chess/index.ru.md": {
       "source": "post/ai-chess/index.md",
-      "sourceHash": "89ccf73af34326b1b7214a212f8506933ae01d0c9a8338b2eb8868e11b5ba37f",
-      "translationHash": "19ccef2680efd0c460cdb99d03d7392ffba3e40dc01f4ef7ba4303ecf77a459e",
-      "reviewedAt": "2026-11-28",
+      "sourceHash": "da0e6c4b28226395e0f651f9be7e191d2c8fc78ad4d89758ab5e0043d54f0d99",
+      "translationHash": "33086672cf773d6bb9714684383d8ea0a03a483feaf74d2c205fb881a7a5f86b",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "summary": "Compared the complete Russian edition with the Japanese source across all six sections, chess terminology, mathematical estimates, Mermaid diagram, and internal links. Removed unsupported additions and restored source explanations and links. Duplicate publication-date metadata was removed in this reviewed revision; the article body is unchanged.",
+      "summary": "Compared the complete edition with the exact current Japanese source revision. Checked meaning, terminology, rules, reported mathematics and experiment conditions, Mermaid structure, internal link, and references. Corrected the translation to match the source. This entry covers this language only.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared all Russian sections with the Japanese source, including rules, phases, Shannon number, pattern recognition/chunking, Deep Blue, AlphaZero, Stockfish, and applications; removed unsupported details and restored source content. Removed the erroneous duplicate date added by the 2026-09-24 batch update; retained the prior, source-backed publication date. Article text was unchanged."
+          "note": "Compared the complete edition with the current Japanese source across chess rules, game phases, Shannon estimates, strategic patterns, Deep Blue, AlphaZero, Stockfish, conclusion, and references. Removed unsupported claims and qualified reported figures by their assumptions and experimental context."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked Russian chess piece and phase terms, checkmate/promotion, minimax, alpha-beta pruning, evaluation function, reinforcement learning, policy/value, MCTS, and NNUE."
+          "note": "Checked localized names and usage for chess pieces and phases, checkmate, castling, en passant, promotion, minimax, alpha-beta pruning, evaluation, reinforcement learning, policy/value, MCTS, NNUE, and engine terminology."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked board dimensions and piece counts, Shannon estimate 10^120, state-space estimate 10^43–10^47, and atom estimate 10^80."
+          "note": "Checked the 8 x 8 board and 16 pieces per side; Shannon estimates 10^120 and 10^43; Deep Blue 3.5-2.5 match result; AlphaZero 28 wins, 72 draws, 0 losses; one-minute move limit and reported hardware; and search rates 80,000 versus 70 million positions per second."
         },
         "code": {
           "status": "checked",
-          "note": "Compared the one Mermaid flowchart with the source; it contains the same Opening → Middlegame → Endgame sequence. No executable code samples occur."
+          "note": "Compared the single Mermaid diagram and Opening -> Middlegame -> Endgame node and edge sequence with the source. No executable code samples occur."
         },
         "links": {
           "status": "checked",
-          "note": "Added and checked all three internal links to the search-algorithms source article."
+          "note": "Checked the single internal search-algorithms link against the source and verified the six cited primary or official references: FIDE rules, Shannon paper, IBM Deep Blue history, AlphaZero paper, and Stockfish 12 and 19 releases."
         }
       },
       "limitations": [
-        "Review performed by Codex (AI); no human editor or native Russian-language reviewer has confirmed idiom or chess terminology.",
-        "This record covers only the Russian edition and the exact source and translation hashes listed; two other available translations remain unreviewed against this source revision.",
-        "Claims in the Japanese source were checked for translation fidelity, not independently fact-checked against historical or current chess-engine sources."
+        "Review performed by Codex (AI); no human editor or native-language reviewer has confirmed idiom or specialist terminology.",
+        "This record applies only to this edition and the exact source and translation hashes listed.",
+        "Historical and engine claims were checked against the cited primary or official sources; no independent tournament-strength ranking was established."
       ]
     },
     "post/ai-chess/index.zh-cn.md": {
       "source": "post/ai-chess/index.md",
-      "sourceHash": "89ccf73af34326b1b7214a212f8506933ae01d0c9a8338b2eb8868e11b5ba37f",
-      "translationHash": "6fa71d3d8b837fe40af2ca220499ae3496dfc5b46645285849e682645c44295f",
-      "reviewedAt": "2026-11-28",
+      "sourceHash": "da0e6c4b28226395e0f651f9be7e191d2c8fc78ad4d89758ab5e0043d54f0d99",
+      "translationHash": "14853af9ac4704dd38dae707101320b405f2f4226be1b76ed6e29bda90504207",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "summary": "Compared the complete Simplified Chinese edition with the Japanese source across all six sections, terminology, mathematical estimates, Mermaid diagram, and internal links. Removed unsupported additions and restored source explanations and links. Duplicate publication-date metadata was removed in this reviewed revision; the article body is unchanged.",
+      "summary": "Compared the complete edition with the exact current Japanese source revision. Checked meaning, terminology, rules, reported mathematics and experiment conditions, Mermaid structure, internal link, and references. Corrected the translation to match the source. This entry covers this language only.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared all sections with the full Japanese source, including chess rules, phases, Shannon number, chunking, Deep Blue, AlphaZero, Stockfish, and applications; removed unsupported details and restored the source scope. Removed the erroneous duplicate date added by the 2026-09-24 batch update; retained the prior, source-backed publication date. Article text was unchanged."
+          "note": "Compared the complete edition with the current Japanese source across chess rules, game phases, Shannon estimates, strategic patterns, Deep Blue, AlphaZero, Stockfish, conclusion, and references. Removed unsupported claims and qualified reported figures by their assumptions and experimental context."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked Chinese chess-piece and phase terminology, 将死/升变, minimax, alpha-beta pruning, evaluation function, reinforcement learning, policy/value, MCTS, and NNUE."
+          "note": "Checked localized names and usage for chess pieces and phases, checkmate, castling, en passant, promotion, minimax, alpha-beta pruning, evaluation, reinforcement learning, policy/value, MCTS, NNUE, and engine terminology."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked board size and piece counts, Shannon estimate 10^120, state-space estimate 10^43–10^47, and atom estimate 10^80."
+          "note": "Checked the 8 x 8 board and 16 pieces per side; Shannon estimates 10^120 and 10^43; Deep Blue 3.5-2.5 match result; AlphaZero 28 wins, 72 draws, 0 losses; one-minute move limit and reported hardware; and search rates 80,000 versus 70 million positions per second."
         },
         "code": {
           "status": "checked",
-          "note": "Compared the single Mermaid flowchart with the source; same Opening → Middlegame → Endgame sequence. No executable code samples occur."
+          "note": "Compared the single Mermaid diagram and Opening -> Middlegame -> Endgame node and edge sequence with the source. No executable code samples occur."
         },
         "links": {
           "status": "checked",
-          "note": "Added and checked all three internal links to the source search-algorithms article."
+          "note": "Checked the single internal search-algorithms link against the source and verified the six cited primary or official references: FIDE rules, Shannon paper, IBM Deep Blue history, AlphaZero paper, and Stockfish 12 and 19 releases."
         }
       },
       "limitations": [
-        "Review performed by Codex (AI); no human editor or native Simplified Chinese-language reviewer has confirmed idiom or chess terminology.",
-        "This record covers only the Simplified Chinese edition and the exact source and translation hashes listed; one other available translation remains unreviewed against this source revision.",
-        "Claims in the Japanese source were checked for translation fidelity, not independently fact-checked against historical or current chess-engine sources."
+        "Review performed by Codex (AI); no human editor or native-language reviewer has confirmed idiom or specialist terminology.",
+        "This record applies only to this edition and the exact source and translation hashes listed.",
+        "Historical and engine claims were checked against the cited primary or official sources; no independent tournament-strength ranking was established."
       ]
     },
     "post/ai-chess/index.zh-tw.md": {
       "source": "post/ai-chess/index.md",
-      "sourceHash": "89ccf73af34326b1b7214a212f8506933ae01d0c9a8338b2eb8868e11b5ba37f",
-      "translationHash": "2a7c7f1ab0e5187b836c03e6544634616de07ae4f2abd41def6ecaccfd85a38e",
-      "reviewedAt": "2026-11-28",
+      "sourceHash": "da0e6c4b28226395e0f651f9be7e191d2c8fc78ad4d89758ab5e0043d54f0d99",
+      "translationHash": "b56004ac510a0eb24baa8d21b099b218f43e60c909942bb181776ec1dd4234f6",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "summary": "Compared the complete Traditional Chinese edition with the Japanese source across all six sections, terminology, numerical estimates, Mermaid diagram, and internal links. Corrected a source-independent typo, removed unsupported additions, and restored source explanations and links. Duplicate publication-date metadata was removed in this reviewed revision; the article body is unchanged.",
+      "summary": "Compared the complete edition with the exact current Japanese source revision. Checked meaning, terminology, rules, reported mathematics and experiment conditions, Mermaid structure, internal link, and references. Corrected the translation to match the source. This entry covers this language only.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared all sections to the Japanese source, including rules, phases, Shannon number, chunking, Deep Blue, AlphaZero, Stockfish, and applications; removed unsupported claims and restored source content. Removed the erroneous duplicate date added by the 2026-09-24 batch update; retained the prior, source-backed publication date. Article text was unchanged."
+          "note": "Compared the complete edition with the current Japanese source across chess rules, game phases, Shannon estimates, strategic patterns, Deep Blue, AlphaZero, Stockfish, conclusion, and references. Removed unsupported claims and qualified reported figures by their assumptions and experimental context."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked Traditional Chinese chess-piece and phase terms, 將死/升變, minimax, alpha-beta pruning, evaluation function, reinforcement learning, policy/value, MCTS, and NNUE."
+          "note": "Checked localized names and usage for chess pieces and phases, checkmate, castling, en passant, promotion, minimax, alpha-beta pruning, evaluation, reinforcement learning, policy/value, MCTS, NNUE, and engine terminology."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked board dimensions and piece counts, Shannon estimate 10^120, state-space estimate 10^43–10^47, and atom estimate 10^80."
+          "note": "Checked the 8 x 8 board and 16 pieces per side; Shannon estimates 10^120 and 10^43; Deep Blue 3.5-2.5 match result; AlphaZero 28 wins, 72 draws, 0 losses; one-minute move limit and reported hardware; and search rates 80,000 versus 70 million positions per second."
         },
         "code": {
           "status": "checked",
-          "note": "Compared the one Mermaid flowchart with the source; it contains the same Opening → Middlegame → Endgame sequence. No executable code samples occur."
+          "note": "Compared the single Mermaid diagram and Opening -> Middlegame -> Endgame node and edge sequence with the source. No executable code samples occur."
         },
         "links": {
           "status": "checked",
-          "note": "Added and checked all three internal links to the source search-algorithms article."
+          "note": "Checked the single internal search-algorithms link against the source and verified the six cited primary or official references: FIDE rules, Shannon paper, IBM Deep Blue history, AlphaZero paper, and Stockfish 12 and 19 releases."
         }
       },
       "limitations": [
-        "Review performed by Codex (AI); no human editor or native Traditional Chinese-language reviewer has confirmed idiom or chess terminology.",
-        "This record covers only the Traditional Chinese edition and the exact source and translation hashes listed.",
-        "Claims in the Japanese source were checked for translation fidelity, not independently fact-checked against historical or current chess-engine sources."
+        "Review performed by Codex (AI); no human editor or native-language reviewer has confirmed idiom or specialist terminology.",
+        "This record applies only to this edition and the exact source and translation hashes listed.",
+        "Historical and engine claims were checked against the cited primary or official sources; no independent tournament-strength ranking was established."
       ]
     }
   }

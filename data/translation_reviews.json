@@ -24738,7 +24738,7 @@
       "translationHash": "cc84dc66aa4c5947ce8aabd785f59ceabf98bd1944381e843ba8e479969b807b",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/ai-chess.json",
-      "evidenceHash": "25e030f845da77aa6a67e29167eaf070689bd3a8be618ad986b98843b652a729"
+      "evidenceHash": "5e53b5488412abbf27b1af5d7499c86bcabcaf07d453dd9688894bfc75a73613"
     },
     "post/ai-chess/index.de.md": {
       "source": "post/ai-chess/index.md",
@@ -24748,7 +24748,7 @@
       "translationHash": "ab48958e097ecea38fa269534d23631423e2aae9c2e9bc3c8b9f164970099772",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/ai-chess.json",
-      "evidenceHash": "e55f7079a6c4381913fd08a6b73564e30311c70b39a56e07b4cb7846c686a53c"
+      "evidenceHash": "6208d8388d234042371109f6cf8371d5b7b0de13d8282f328105c264be460af3"
     },
     "post/ai-chess/index.en.md": {
       "source": "post/ai-chess/index.md",
@@ -24758,7 +24758,7 @@
       "translationHash": "decf37a570226c11292a30652a4349a1b83e52259fd5f1e1b6f127f09ecc249f",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/ai-chess.json",
-      "evidenceHash": "aa1fa48786c954006d3e69e87a7e600a08963c7c3b4aadf2029a98ba8bb8b725"
+      "evidenceHash": "e2cd2bf2d52c574342b35ddb1bc543161d3c3e4a854f6472c43df483225a4848"
     },
     "post/ai-chess/index.es.md": {
       "source": "post/ai-chess/index.md",
@@ -24768,7 +24768,7 @@
       "translationHash": "f6d99a1cbe8a858fe1b255c3d4f91375ce4527fed37f53f5f685aefd601009ae",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/ai-chess.json",
-      "evidenceHash": "b192265ff9a43a17f8ce4df6039cdcef44d072467312d17b6269e343a43b0f20"
+      "evidenceHash": "f5dad507f79312cff6da4f772e878605c80aff6e8f0f63a10137af72a03b01a8"
     },
     "post/ai-chess/index.fr.md": {
       "source": "post/ai-chess/index.md",
@@ -24778,84 +24778,77 @@
       "translationHash": "1a6158ed27e9717274252cbca68e2f07892d68f89216f20ff0176f21c7d7c879",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/ai-chess.json",
-      "evidenceHash": "834ef26fb5fb1dda45b55615fe0d3e13e6b9c0de65329dfe713278295bcb5ed2"
+      "evidenceHash": "81740b4a1272d7f7c510b47fe71a0e72b76667102fb7263316685288aaf77562"
     },
     "post/ai-chess/index.hi.md": {
       "source": "post/ai-chess/index.md",
-      "reviewedAt": "2026-11-28",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
-      "sourceHash": "89ccf73af34326b1b7214a212f8506933ae01d0c9a8338b2eb8868e11b5ba37f",
-      "translationHash": "89a7a8cd461197b65087ac8839c4cac8cc7d71fa025585219af153493d8bf178",
+      "sourceHash": "da0e6c4b28226395e0f651f9be7e191d2c8fc78ad4d89758ab5e0043d54f0d99",
+      "translationHash": "dc8704b40d3d383c175372a7980f569278d79812f92c2b7dd10fd3d894ce9004",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/ai-chess.json",
-      "evidenceHash": "6f54e5410cf67b8a06af617a923d7c92e10c9336bc9997cdb7d710879f880d86",
-      "scopeIncomplete": true
+      "evidenceHash": "36c2c5083330969bc7e001b80bb45da47fac59dcd93cfe49fdb1fc3d35d3e243"
     },
     "post/ai-chess/index.id.md": {
       "source": "post/ai-chess/index.md",
-      "reviewedAt": "2026-11-28",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
-      "sourceHash": "89ccf73af34326b1b7214a212f8506933ae01d0c9a8338b2eb8868e11b5ba37f",
-      "translationHash": "062abe31dcb8b1d87dc365514a0bd60f61b2385dc5dc1b7e44e74d377c64b388",
+      "sourceHash": "da0e6c4b28226395e0f651f9be7e191d2c8fc78ad4d89758ab5e0043d54f0d99",
+      "translationHash": "133b74e8f4aa833390c9d6bfa3d04d2dacafbded362940f000a2458e6e0c4934",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/ai-chess.json",
-      "evidenceHash": "a7ebe106005fd9bbf0eb95c89c9c0ae2ecc51db1eee89c30ffb1d78a8d15a9a1",
-      "scopeIncomplete": true
+      "evidenceHash": "11f3a857de952abf532635b3134671d09ed61aa0a07c28b0647b41c96b6c666a"
     },
     "post/ai-chess/index.ko.md": {
       "source": "post/ai-chess/index.md",
-      "reviewedAt": "2026-11-28",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
-      "sourceHash": "89ccf73af34326b1b7214a212f8506933ae01d0c9a8338b2eb8868e11b5ba37f",
-      "translationHash": "860254cbc4984e16bafcbc558607a11ae0fcaf6d057b71c166a994d5dcbaaaaf",
+      "sourceHash": "da0e6c4b28226395e0f651f9be7e191d2c8fc78ad4d89758ab5e0043d54f0d99",
+      "translationHash": "0582a2521c2ea053d09b5f87c98400cb1d3e8a774cd29f53fc8e82c371bc7617",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/ai-chess.json",
-      "evidenceHash": "be0b19c6cd5a14d5bd29fb88b7683b8db39f25471cbfa452e072cf0f55771157",
-      "scopeIncomplete": true
+      "evidenceHash": "8c9c40860964386316de8b8e4bc57af2ed52519c2c4efdacf7a5b9aaa6a4c7ad"
     },
     "post/ai-chess/index.pt.md": {
       "source": "post/ai-chess/index.md",
-      "reviewedAt": "2026-11-28",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
-      "sourceHash": "89ccf73af34326b1b7214a212f8506933ae01d0c9a8338b2eb8868e11b5ba37f",
-      "translationHash": "122a84825b5737df6034a7b51e0a32bb6bcc47b97bfbcc0879fa0de66ad7fa5e",
+      "sourceHash": "da0e6c4b28226395e0f651f9be7e191d2c8fc78ad4d89758ab5e0043d54f0d99",
+      "translationHash": "94462b092a737d421c1e5c027fc1ab8dc97072c9927300880ca4209f182656b9",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/ai-chess.json",
-      "evidenceHash": "3c6daf5fa69be4e1a520bbb1dfdf9b922a4d8036d5d898a910437e275592eed0",
-      "scopeIncomplete": true
+      "evidenceHash": "1b2808e8114329e5497bc4d9494a225f274ea93ff6b89239ac70012c87ee0937"
     },
     "post/ai-chess/index.ru.md": {
       "source": "post/ai-chess/index.md",
-      "reviewedAt": "2026-11-28",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
-      "sourceHash": "89ccf73af34326b1b7214a212f8506933ae01d0c9a8338b2eb8868e11b5ba37f",
-      "translationHash": "19ccef2680efd0c460cdb99d03d7392ffba3e40dc01f4ef7ba4303ecf77a459e",
+      "sourceHash": "da0e6c4b28226395e0f651f9be7e191d2c8fc78ad4d89758ab5e0043d54f0d99",
+      "translationHash": "33086672cf773d6bb9714684383d8ea0a03a483feaf74d2c205fb881a7a5f86b",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/ai-chess.json",
-      "evidenceHash": "70803f2a9cae262b6caf000569ad22f6bfb28e51996b3940c4fef7a09353f113",
-      "scopeIncomplete": true
+      "evidenceHash": "bb22795cf2945d1e94cda4871ad1ddd0e32877f04f16440fa49dc0df36a1b8f0"
     },
     "post/ai-chess/index.zh-cn.md": {
       "source": "post/ai-chess/index.md",
-      "reviewedAt": "2026-11-28",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
-      "sourceHash": "89ccf73af34326b1b7214a212f8506933ae01d0c9a8338b2eb8868e11b5ba37f",
-      "translationHash": "6fa71d3d8b837fe40af2ca220499ae3496dfc5b46645285849e682645c44295f",
+      "sourceHash": "da0e6c4b28226395e0f651f9be7e191d2c8fc78ad4d89758ab5e0043d54f0d99",
+      "translationHash": "14853af9ac4704dd38dae707101320b405f2f4226be1b76ed6e29bda90504207",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/ai-chess.json",
-      "evidenceHash": "11a0037b118447051ade77c8d4ce52fe521fe474dddf18562149491b88b8dddc",
-      "scopeIncomplete": true
+      "evidenceHash": "1e424a060677828930575cda2aaf7a35c20f1b3f636971da5d99b045852d01fe"
     },
     "post/ai-chess/index.zh-tw.md": {
       "source": "post/ai-chess/index.md",
-      "reviewedAt": "2026-11-28",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
-      "sourceHash": "89ccf73af34326b1b7214a212f8506933ae01d0c9a8338b2eb8868e11b5ba37f",
-      "translationHash": "2a7c7f1ab0e5187b836c03e6544634616de07ae4f2abd41def6ecaccfd85a38e",
+      "sourceHash": "da0e6c4b28226395e0f651f9be7e191d2c8fc78ad4d89758ab5e0043d54f0d99",
+      "translationHash": "b56004ac510a0eb24baa8d21b099b218f43e60c909942bb181776ec1dd4234f6",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/ai-chess.json",
-      "evidenceHash": "14c7142276c3c647222a073e7c1b13229c04f6291b36aa7e6e4704e383fb77e0",
-      "scopeIncomplete": true
+      "evidenceHash": "82a85bf9c06f765900f77585b236868c269843709d0450d8d8e7510ad64e8390"
     },
     "post/ai-othello/index.en.md": {
       "source": "post/ai-othello/index.md",

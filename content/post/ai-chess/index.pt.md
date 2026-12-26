@@ -1,6 +1,6 @@
 ---
-title: "Jogos de Tabuleiro e IA: Regras do Xadrez, Padrões Estratégicos e de Deep Blue a AlphaZero"
-description: "Descubra a história da IA no xadrez: do número de Shannon e busca minimax à vitória do Deep Blue em 1997, AlphaZero e Stockfish NNUE."
+title: "Jogos de tabuleiro e IA: o xadrez, do Deep Blue aos dias atuais"
+description: "Uma visão das regras e da complexidade do xadrez e das arquiteturas de Deep Blue, AlphaZero e Stockfish, com contexto para os números e comparações publicados."
 slug: "ai-chess"
 date: "2026-09-24T19:44:38+09:00"
 image: "eyecatch.jpg"
@@ -9,110 +9,100 @@ categories: ["ai", "gaming"]
 tags: ["Chess", "Deep Blue", "Artificial Intelligence"]
 ---
 
-# Jogos de Tabuleiro e IA: Regras do Xadrez, Padrões Estratégicos e de Deep Blue a AlphaZero
+# Jogos de tabuleiro e IA: o xadrez, do Deep Blue aos dias atuais
 
-Na história da Inteligência Artificial (IA), os jogos de tabuleiro sempre foram considerados a «drosófila da pesquisa em IA»: um ambiente restrito, formal e perfeito para decifrar os mecanismos da inteligência humana e experimentar novos algoritmos. Entre todos os jogos clássicos, o xadrez ocupa a posição mais emblemática. Praticado globalmente por centenas de milhões de pessoas, ele impulsionou marcos determinantes na computação moderna.
+Jogos de tabuleiro são usados há muito tempo na pesquisa em inteligência artificial (IA) para estudar busca e tomada de decisão. O xadrez é um jogo determinístico, de soma zero, com informação perfeita e dois jogadores, e tem sido um tema importante na história da IA. Este artigo apresenta as regras básicas e as fases estratégicas do jogo e compara, com base em fontes primárias, os projetos distintos de Deep Blue, AlphaZero e Stockfish.
 
-Este artigo apresenta os fundamentos do xadrez, a complexidade de sua árvore de jogo, seus padrões estratégicos e a fascinante trajetória que vai das formulações de Claude Shannon à vitória histórica do Deep Blue sobre Garry Kasparov em 1997, culminando no aprendizado profundo do AlphaZero e nos motores neurais híbridos como o Stockfish NNUE.
+## 1. Regras e estrutura do xadrez
 
-## 1. Regras Fundamentais e Complexidade do Xadrez
+O xadrez é disputado em um tabuleiro de 8 × 8 casas. Cada jogador começa com 16 peças, e as brancas jogam primeiro. O objetivo é dar xeque-mate no rei adversário: atacá-lo sem que exista um lance legal que elimine a ameaça.
 
-O xadrez é um jogo para dois participantes, de soma zero, finito, determinista e de informação perfeita. O confronto ocorre em um tabuleiro de 64 casas ($8 \times 8$) com cores claras e escuras alternadas. Cada jogador controla um exército de 16 peças (as brancas iniciam o jogo), com o propósito soberano de encurralar o Rei adversário num ataque do qual não haja escapatória: o **xeque-mate (Checkmate)**.
+### Tipos de peças e movimentos
+Há seis tipos de peças, cada um com regras próprias de movimento:
+- **Rei**: move-se uma casa em qualquer direção, mas não pode ir para uma casa atacada por uma peça adversária.
+- **Dama**: move-se por qualquer número de casas na horizontal, vertical ou diagonal, desde que o caminho esteja livre.
+- **Torre**: move-se por qualquer número de casas na horizontal ou vertical, por um caminho livre.
+- **Bispo**: move-se por qualquer número de casas na diagonal, por um caminho livre.
+- **Cavalo**: avança duas casas na horizontal ou vertical e depois uma em ângulo reto. Pode saltar sobre outras peças.
+- **Peão**: avança uma casa, ou duas a partir da casa inicial quando permitido, e captura uma casa na diagonal para a frente. As regras especiais incluem a captura en passant e a promoção, na última fileira, a dama, torre, bispo ou cavalo.
 
-### Tipos de Peças e Vetores de Movimento
-O exército é composto por seis peças com mecânicas geométricas exclusivas:
-- **Rei (King)**: Move-se uma casa em qualquer direção. Sua captura encerra a partida.
-- **Dama / Rainha (Queen)**: A peça mais versátil e poderosa; move-se qualquer número de casas desocupadas em linha reta (fileiras, colunas ou diagonais).
-- **Torre (Rook)**: Desloca-se ortogonalmente ao longo de colunas e fileiras.
-- **Bispo (Bishop)**: Percorre diagonais, permanecendo vinculado a casas de uma mesma cor durante todo o jogo.
-- **Cavalo (Knight)**: Movimenta-se em «L» (duas casas em uma direção e uma perpendicular); é a única peça autorizada a saltar sobre outras.
-- **Peão (Pawn)**: Avança uma casa para a frente (duas no lance inaugural) e captura em diagonal. Conta com movimentos especiais como a captura en passant e a promoção ao alcançar a oitava fileira.
-
-### As Três Fases de uma Partida
-Uma partida divide-se estruturalmente em três etapas:
+### As três fases de uma partida
 
 ```mermaid
 flowchart TD
-    Opening["Abertura (The Opening)\nDesenvolvimento de peças, domínio central e segurança do rei com roque"] --> Middlegame["Meio-Jogo (The Middlegame)\nConfronto tático, estruturas de peões e manobras posicionalmente profundas"]
-    Middlegame --> Endgame["Final (The Endgame)\nSimplificação de peças, coroação de peões e cálculo milimétrico"]
+    Opening["Abertura (fase 1)\nDesenvolver peças, disputar o centro e proteger o rei"] --> Middlegame["Meio-jogo (fase 2)\nTática, planos posicionais e rupturas de peões"]
+    Middlegame --> Endgame["Final (fase 3)\nPromoção, reis ativos e cálculo preciso"]
 ```
 
-1. **Abertura (Opening)**: Mobilização rápida das peças para casas ativas, disputa pelo controle das casas centrais ($d4, e4, d5, e5$) e proteção do Rei via roque. Séculos de prática humana resultaram em extensas enciclopédias de aberturas (códigos ECO).
-2. **Meio-Jogo (Middlegame)**: Fase de combate aberto com peças desenvolvidas. Exige a síntese entre visão posicional a longo prazo (estrutura de peões, postos avançados) e golpes táticos imediatos (cravadas, garfos, sacrifícios).
-3. **Final (Endgame)**: A maioria das peças foi trocada. A promoção de peões em damas torna-se o fator decisivo, demandando cálculo rigoroso onde um único tempo define a vitória ou o empate.
+1. **Abertura**: os jogadores desenvolvem as peças, disputam casas centrais como d4, e4, d5 e e5 e muitas vezes fazem o roque para proteger o rei. Séculos de prática produziram uma ampla teoria de aberturas.
+2. **Meio-jogo**: as peças desenvolvidas entram em confronto. Planos posicionais sobre estrutura de peões, postos avançados e casas fracas se combinam com táticas como combinações e sacrifícios.
+3. **Final**: muitas peças já foram trocadas. Os peões e a atividade dos reis ganham importância especial, e uma promoção pode decidir a partida.
 
-### Complexidade da Árvore de Jogo: O Número de Shannon
+### Complexidade da árvore do jogo: a estimativa de Shannon
 
-Para compreender a barreira computacional do xadrez, em 1950 Claude Shannon calculou o número aproximado de partidas possíveis, o célebre **Número de Shannon**:
+Em um artigo de 1950, Claude Shannon usou uma estimativa do número médio de lances disponíveis para calcular em cerca de $10^{120}$ as variantes da árvore do jogo a partir da posição inicial. Trata-se de uma estimativa, não de uma contagem de partidas realmente jogadas. O artigo também apresenta uma estimativa simplificada de cerca de $10^{43}$ arranjos possíveis das peças. Uma posição completa inclui ainda informações como de quem é a vez, os direitos de roque e o direito de captura en passant.
 
-$$ \text{Complexidade da Árvore de Jogo} \approx 10^{120} $$
+Essas estimativas mostram por que uma busca exaustiva é impraticável. Elas não provam matematicamente que seja impossível resolver o xadrez.
 
-Por sua vez, a complexidade do espaço de estados (configurações possíveis no tabuleiro) é estimada em:
+## 2. Padrões estratégicos e julgamento humano
 
-$$ \text{Complexidade do Espaço de Estados} \approx 10^{43} \sim 10^{47} $$
+Como as pessoas lidam com tantas jogadas possíveis? Experiência e reconhecimento de padrões ajudam a identificar planos e lances candidatos relevantes sem examinar todas as continuações legais.
 
-Em face dos cerca de $10^{80}$ átomos existentes no universo observável, o número de Shannon evidencia que **o xadrez jamais será resolvido por busca exaustiva (força bruta)**. A inteligência computacional precisa podar caminhos inviáveis.
+A estratégia do xadrez combina duas dimensões relacionadas:
+- **Tática**: sequências curtas e forçadas que podem ganhar material ou levar ao xeque-mate. Temas comuns incluem cravada, garfo, ataque descoberto e desvio.
+- **Jogo posicional**: planejamento de longo prazo envolvendo estrutura de peões, postos avançados, colunas abertas, par de bispos e segurança do rei.
 
-## 2. Padrões Estratégicos e a Intuição Humana
+Durante boa parte da história da IA no xadrez, pesquisadores tentaram combinar busca com avaliação de características posicionais.
 
-Como os grandes mestres dominam essa complexidade? A psicologia cognitiva comprovou que o segredo reside no **reconhecimento de padrões (Pattern Recognition) e no agrupamento de blocos de informação (Chunking)**.
+## 3. Deep Blue: busca e hardware especializado
 
-Grandes mestres não calculam todos os lances legais; eles percebem o tabuleiro em padrões significativos assimilados após anos de estudo. Descartam instantaneamente 98% dos lances e concentram o raciocínio profundo em duas ou três variantes cruciais.
+Os primeiros programas de xadrez usavam o **algoritmo minimax** e a **poda alfa-beta**, uma otimização que ignora ramificações incapazes de afetar o resultado, junto a uma **função de avaliação** que atribui pontuações às posições. Esses métodos fazem parte da família de [algoritmos de busca](/p/search-algorithms-linear-binary-hash-table-principles/).
 
-O pensamento enxadrístico envolve:
-- **Tática (Tactics)**: Sequências forçadas que buscam ganho material imediato ou xeque-mate (cravadas, garfos, ataques descobertos).
-- **Jogo Posicional (Positional Play)**: Planejamento a longo prazo, exploração de debilidades de peões, domínio de colunas abertas e controle do espaço.
+### O projeto do Deep Blue
 
-Por décadas, o objetivo supremo da IA foi dotar os computadores dessa refinada intuição posicional humana.
+Em 1997, o Deep Blue, da IBM, venceu o então campeão mundial Garry Kasparov por 3,5 a 2,5 em um match de seis partidas. Foi o primeiro computador a derrotar um campeão mundial em atividade em um match disputado sob condições padrão de torneio.
 
-## 3. O Impacto do Deep Blue: A Vitória da Força Bruta
+O Deep Blue combinava um computador paralelo com chips de xadrez especializados e pesquisava, em média, cerca de 200 milhões de posições por segundo. Também usava uma função de avaliação projetada por pessoas, uma base de aberturas e bases de finais. Seu projeto combinava busca em larga escala com avaliação especializada e conhecimento de xadrez armazenado.
 
-Os primeiros motores baseavam-se no **algoritmo Minimax** com **poda alfa-beta (Alpha-Beta Pruning)**, guiados por uma **função de avaliação heurística** manual que atribuía pontos a peças e posicionamentos.
+### O que o resultado mostrou — e o que não mostrou
 
-### A Estrutura do Deep Blue
-Em maio de 1997, o supercomputador da IBM **Deep Blue** venceu o campeão mundial Garry Kasparov por $3\frac{1}{2} - 2\frac{1}{2}$ em um match de seis partidas.
+O match demonstrou a capacidade de um sistema computacional em um domínio específico de jogo. O Deep Blue não aprendeu sua política de jogadas por meio de autojogo; combinava busca, avaliação projetada por pessoas e hardware especializado. Uma vitória no xadrez não deve ser confundida com a aquisição de inteligência geral.
 
-O trunfo do Deep Blue residia na velocidade de cálculo por força bruta:
-- **Hardware Especializado**: Supercomputador IBM RS/6000 SP de 30 nós, equipado com 480 chips VLSI dedicados exclusivamente ao cálculo de xadrez.
-- **Velocidade de Busca**: Avaliava mais de **200 milhões de posições por segundo**, calculando de 6 a 8 lances à frente com frequência e até 20 lances em linhas forçadas.
-- **Bases de Conhecimento**: Função de avaliação com milhares de parâmetros refinados pelo grande mestre Joel Benjamin, somada a vastas bibliotecas de aberturas e tabelas de finais de 5 peças.
+## 4. A abordagem diferente do AlphaZero
 
-### Significado e Limites
-A vitória abalou o mundo, mas tratava-se de um triunfo da engenharia de hardware e da velocidade bruta. O Deep Blue não possuía inteligência adaptativa nem aprendia sozinho.
+Depois do Deep Blue, a pesquisa continuou combinando redes neurais e aprendizado por reforço com busca. O AlphaZero é um exemplo.
 
-## 4. Mudança de Paradigma: A Revolução do AlphaZero
+O artigo do AlphaZero de 2017 relatou 28 vitórias, 72 empates e nenhuma derrota do AlphaZero em uma avaliação de 100 partidas contra o Stockfish. Cada programa tinha um minuto por lance. O AlphaZero foi executado em uma máquina com quatro TPUs; o Stockfish usou 64 threads e uma tabela hash de 1 GB. A comparação vale para as condições específicas do experimento e não deve ser generalizada sem ressalvas para outro hardware ou controle de tempo.
 
-Por duas décadas após o Deep Blue, os motores evoluíram na busca alfa-beta tradicional (como o Stockfish). Contudo, em dezembro de 2017, o Google DeepMind apresentou o **AlphaZero**, revolucionando a IA.
+### Como o AlphaZero funcionava
 
-Em um match de 100 partidas contra o Stockfish 8, o AlphaZero obteve 28 vitórias, 72 empates e **nenhuma derrota**.
+O AlphaZero recebeu as regras do jogo, mas não conhecimento enxadrístico específico fornecido por pessoas. Por meio do aprendizado por reforço em autojogo, aprendeu uma política de jogadas e uma estimativa de valor das posições.
 
-### A Ruptura Algorítmica do AlphaZero
-O AlphaZero descartou todo o conhecimento prévio humano:
+1. **Aprendizado por autojogo**: aprendeu em muitas partidas contra si mesmo e atualizou as estimativas de política e valor com base nos resultados.
+2. **Redes neurais e busca**: a rede estimava o valor de uma posição e uma política de lances promissores para orientar a busca. Nas condições relatadas no artigo, o AlphaZero pesquisava cerca de 80 mil posições por segundo, enquanto o Stockfish pesquisava cerca de 70 milhões. São taxas de busca experimentais; não significam que o sistema raciocine como uma pessoa.
+3. **Busca em árvore de Monte Carlo (MCTS)**: combina estimativas de política e valor e prioriza ramificações promissoras. Os resultados dependem, entre outros fatores, da rede, do hardware e do tempo de busca.
 
-1. **Aprendizado por Reforço do Zero (Tabula Rasa)**: Não recebeu partidas humanas, livros de abertura ou tabelas de finais; apenas as regras do jogo.
-2. **Auto-aprendizado (Self-Play)**: Jogando milhões de partidas contra si mesmo, redescobriu a teoria do xadrez e desenvolveu ideias inéditas.
-3. **Rede Neural Profunda Dual**: Uma rede convolucional prevê as melhores jogadas (**Policy**) e avalia as chances de vitória da posição (**Value**).
-4. **Busca em Árvore Monte Carlo (MCTS)**: Enquanto o Stockfish 8 avaliava 60 milhões de posições por segundo, o AlphaZero analisava apenas **60.000 posições por segundo**. Guiado por sua intuição neural, calculava seletivamente as linhas mais promissoras, assemelhando-se à intuição humana.
+As partidas do AlphaZero incluíram lances que valorizavam a atividade das peças e fatores posicionais, chamando a atenção de pesquisadores e enxadristas. Lances individuais devem ser entendidos como produtos de aprendizado e busca, e não como prova de intuição humana ou de uma regra estratégica universal.
 
-Mestres internacionais ficaram maravilhados com o estilo do AlphaZero, caracterizado pela valorização da atividade das peças em detrimento do apego material, sacrificando peões e peças com audácia em prol de pressão contínua.
+## 5. Motores modernos e Stockfish
 
-## 5. A Era Moderna: A Hibridização com Stockfish NNUE
+Os resultados do AlphaZero não tornaram obsoletos os motores baseados em busca. O Stockfish continua combinando busca alfa-beta e avaliação por rede neural.
 
-O AlphaZero provou o valor das redes neurais, mas exigia supercomputadores TPU. A comunidade open-source criou uma solução elegante: a tecnologia **NNUE (Efficiently Updatable Neural Network)**.
+O Stockfish 12 introduziu a avaliação NNUE em 2020 e a combinou com a busca alfa-beta. Em setembro de 2026, o Stockfish 19 anunciou a rede SFNNv16 e atualizações nos métodos de treinamento. O Stockfish continua entre os motores mais fortes, embora a classificação dependa das condições da competição e do hardware. Também não é correto generalizar que NNUE sempre supera abordagens de aprendizado profundo puro.
 
-Originária do shogi computacional, a arquitetura NNUE foi incorporada ao Stockfish 12 em 2020:
-- Substituiu a avaliação heurística manual por uma rede neural leve treinada com centenas de milhões de posições.
-- Apoiada em instruções vetoriais de CPUs domésticas, a rede se atualiza em nanossegundos durante a poda alfa-beta, unindo velocidade brutal e intuição posicional profunda.
+## 6. Conclusão: pessoas e motores de xadrez
 
-Hoje, o **Stockfish 16+ NNUE** supera os **3500 pontos de rating Elo**, um patamar inalcançável para seres humanos (onde Magnus Carlsen atingiu o pico de 2882).
+A IA no xadrez evoluiu por abordagens diferentes: da busca com funções de avaliação projetadas por pessoas a sistemas que combinam aprendizado por autojogo, redes neurais e busca.
 
-## 6. Conclusão: A Coevolução entre Humanos e Inteligência Artificial
+Os motores são usados para analisar partidas e estudar aberturas. Suas análises podem ajudar a pesquisa, mas não substituem automaticamente a habilidade ou a compreensão humanas. Os lances candidatos devem ser interpretados considerando o limite de tempo, as configurações e a avaliação do motor.
 
-A evolução da IA no xadrez partiu de cálculos artesanais, passou pela força bruta e alcançou a autonomia do aprendizado profundo.
+Busca, aprendizado por reforço e redes neurais desenvolvidos na IA para jogos têm aplicações em outras áreas. Porém, resultados no xadrez não se transferem diretamente para a descoberta de medicamentos ou a previsão do tempo; cada campo precisa de dados, objetivos e métodos de validação próprios.
 
-Hoje, a máquina não é mais vista como uma rival, mas como uma mentora insubstituível:
-- Mestres e campeões mundiais preparam-se diariamente analisando variantes com engines neurais.
-- Linhas clássicas foram revitalizadas por manobras pioneiras de peões de torre ($h4/a4$).
-- As tecnologias desenvolvidas nas 64 casas do tabuleiro (MCTS, redes neurais e aprendizado por reforço) são aplicadas hoje no desdobramento de proteínas (AlphaFold), na ciência dos materiais e na otimização de redes de suprimentos.
+## 7. Referências
 
-Sobre o tabuleiro de xadrez, a inteligência humana e a artificial continuam enriquecendo-se mutuamente na busca contínua pelo conhecimento.
+- [Leis do Xadrez da FIDE](https://handbook.fide.com/chapter/E012023)
+- [Claude Shannon, “Programming a Computer for Playing Chess” (1950)](https://people.math.harvard.edu/~knill/various/queengambit/shannon_chess.pdf)
+- [IBM: Deep Blue](https://www.ibm.com/history/deep-blue)
+- [Silver et al., “Mastering Chess and Shogi by Self-Play with a General Reinforcement Learning Algorithm”](https://arxiv.org/abs/1712.01815)
+- [Stockfish 12: introdução do NNUE](https://stockfishchess.org/blog/2020/stockfish-12/)
+- [Lançamento do Stockfish 19](https://stockfishchess.org/blog/2026/stockfish-19/)
