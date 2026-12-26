@@ -4,7 +4,7 @@
     "post/akrasia-weakness-of-will-socrates-aristotle-davidson-practical-rationality/index.hi.md": {
       "source": "post/akrasia-weakness-of-will-socrates-aristotle-davidson-practical-rationality/index.ja.md",
       "sourceHash": "3cc6aee21d672cd63ca83085f9a08799af9d2906378767d5a2f08be61b451e1c",
-      "translationHash": "eccaaad88cad7f38b745612672f81f8e2ad434ef7ceb1aad6275f2c132a4eabc",
+      "translationHash": "d0e67a7b9e277e8319b4cb4ed0686125e9a53d73c3f80953833b8e96a6128efc",
       "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -12,15 +12,15 @@
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the introduction and the complete Socrates, Plato, and Aristotle sections against the current Japanese source. Restored the omitted procrastination example, Medea speech, paradox framing and article roadmap; Socrates’ shared-value-scale argument; Plato’s reasoning for the tripartite soul and full Leontius episode; and Aristotle’s distinction between virtue, continence, akrasia and vice, two akrasia subtypes, two senses of knowing, and the practical-syllogism explanation. Earlier targeted reviews covered the complete Davidson argument (P1/P2/P3, Hempel probability analogy, conflicting r1/r2 reasons, total-evidence and all-out judgments, and Principle of Continence/mental partitioning), plus Holton, Rorty, Mele, and the conclusion. Other article sections still require a full comparison."
+          "note": "Compared the introduction and the complete Socrates, Plato, Aristotle, Davidson, Watson, and Holton sections against the current Japanese source. Restored the omitted introduction and Socratic argument; Plato’s tripartite-soul reasoning and Leontius episode; Aristotle’s character distinctions, subtypes, senses of knowing, and practical syllogism; Davidson’s P1/P2/P3 argument and conditional/unconditional judgment distinction; Watson’s independent valuation and motivation systems and compulsion dilemma; and Holton’s two-level resolution, reason against reconsideration, and distinction between akrasia and diachronic weakness of will. Rorty/Mele, economics and conclusion material were checked in earlier targeted passes. Remaining sections still require a full comparison."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked Hindi philosophical terms in the introduction and Socrates/Plato/Aristotle sections, including akrasia, weakness of will, all-things-considered judgment, Socratic intellectualism, temporal perspective, Art of Measurement, tripartite soul, continence, vice, the two akrasia subtypes, and practical syllogism. Earlier targeted reviews checked Holton’s resolutions/reconsideration, practical reasoning, attentional focus, Hot/Cool representations, bundling, the inconsistent triad, prima facie and all-out judgments, total available reasons, and Principle of Continence. Terminology in the remaining sections still needs comparison."
+          "note": "Checked Hindi terms in the introduction, Socrates/Plato/Aristotle, Davidson, Watson, and Holton sections, including valuation vs motivation, resistance vs compulsion, resolutions, first-order intention, meta-level non-reconsideration, and diachronic weakness of will. Earlier targeted reviews checked Rorty/Mele, practical reasoning, attentional focus, Hot/Cool representations, bundling, the inconsistent triad, prima facie and all-out judgments, total available reasons, and Principle of Continence. Terminology in the remaining sections still needs comparison."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Compared the formal x ≻ y / y ≻ x relations in the introduction and Socrates section, and checked the Aristotle diagram’s U/P/C premise labels and their relation to the source argument. Earlier targeted reviews restored the exponential value-ratio equation, t=4 row (SS=12.50, LL=15.38), and the general bundling equation; recalculated N=4, tau=10 bundle values (LL≈52.68, SS≈50.73); and checked all four Davidson judgment expressions against the Japanese source. Other mathematical material remains to be compared."
+          "note": "Compared the x ≻ y / y ≻ x and Val(x)>Val(y) / Mot(y)>Mot(x) relations in the introduction, Socrates, and Watson sections, and checked the Aristotle diagram’s U/P/C premise labels. Earlier targeted reviews restored the exponential value-ratio equation, t=4 row (SS=12.50, LL=15.38), and the general bundling equation; recalculated N=4, tau=10 bundle values (LL≈52.68, SS≈50.73); and checked all four Davidson judgment expressions. Other mathematical material remains to be compared."
         },
         "code": {
           "status": "checked",
@@ -31,10 +31,10 @@
           "note": "Earlier comparison confirmed all 14 bibliography entries against the current Japanese source. This pass compared the cited Republic (436a–441c; 439e–440a), Nicomachean Ethics (1145a–1152a; 1150b19–28; 1147a18–24), Protagoras, and Medea/Ovid work and line references. Hyperlinked destinations elsewhere in the article remain to be rechecked."
         }
       },
-      "summary": "AI compared the Hindi translation with the current Japanese source section by section. This pass expanded the introduction and Socrates/Plato/Aristotle sections to restore the Medea speech and paradox framing; Socrates’ full shared-value-scale argument; Plato’s tripartite-soul reasoning and Leontius story; and Aristotle’s classifications, subtypes, knowledge distinction, and practical-syllogism account. Earlier passes expanded the Davidson section, Holton/Rorty/Mele discussion, mathematical explanation, conclusion, and bibliography. This remains a partial article-wide review.",
+      "summary": "AI compared the Hindi translation with the current Japanese source section by section. Recent passes expanded the introduction, Socrates/Plato/Aristotle, Davidson, Watson, and Holton sections to restore each argument’s intermediate steps, technical distinctions, and examples. Earlier passes covered Rorty/Mele, the economic models, conclusion, and bibliography. This remains a partial article-wide review.",
       "limitations": [
         "Review performed by Codex (AI); no human or native-language editor has certified idiom or specialized philosophical terminology.",
-        "The introduction and sections on Socrates, Plato, and Aristotle were compared in this pass, and selected later material was reviewed earlier. The remaining later sections still require comparison against the exact current Japanese source.",
+        "The introduction and sections on Socrates, Plato, Aristotle, Davidson, Watson, and Holton have now been compared. The economic models and remaining material still require a complete comparison against the exact current Japanese source.",
         "The two Mermaid diagrams were checked structurally but not rendered in a browser; accessible and visual review remains pending.",
         "Hyperlinked destinations and public deployed-page verification remain pending."
       ]
@@ -45,7 +45,7 @@
     "tool": "Hugo v0.139.0 extended",
     "scope": "Isolated content slice rendered the Japanese source and 12 existing translations (13 article routes; no Thai translation file exists for this article).",
     "result": "Exit 0; all 13 article routes rendered.",
-    "checks": "The revised localized introduction and Socrates/Plato/Aristotle sections appear in the Hindi route, including the Medea speech, Leontius episode, Aristotle’s two akrasia subtypes, and the Empedocles quotation. Earlier review also compared the revised Davidson section, four formal judgment expressions, and both Mermaid flowcharts against the Japanese source.",
+    "checks": "The revised introduction, Socrates/Plato/Aristotle, Davidson, Watson, and Holton sections appear in the Hindi route. Generated HTML was checked for the Medea speech, Leontius episode, Aristotle’s two akrasia subtypes, Empedocles quotation, Watson’s valuation/motivation distinction, and Holton’s meta-level non-reconsideration concept. Earlier review also compared the four Davidson judgment expressions and both Mermaid flowcharts against the Japanese source.",
     "limitations": "This is an isolated article build, not a full-site integration build. Hugo emitted missing Portuguese theme-string warnings. No browser visual, accessibility, or deployed-page review was performed."
   }
 }
