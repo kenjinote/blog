@@ -1,105 +1,106 @@
 ---
-title: "Board Games and AI: Othello Rules, Strategic Patterns, and the Road to Complete Analysis"
+title: "Board Games and AI: Othello Rules, Strategy, and the 2023 Weak Solution"
+description: "An overview of Othello rules, strategic ideas, and the 2023 proof that perfect play from the initial position results in a draw."
+slug: "ai-othello"
 date: "2026-09-24T19:44:38+09:00"
 image: "eyecatch.jpg"
 categories: ["ai", "gaming"]
 tags: ["Othello", "Reversi", "Artificial Intelligence"]
-slug: "ai-othello"
 ---
 
-# Board Games and AI: Othello Rules, Strategic Patterns, and the Road to Complete Analysis
+# Board Games and AI: Othello Rules, Strategy, and the 2023 Weak Solution
 
-"A minute to learn, a lifetime to master" — this famous catchphrase represents the globally beloved board game **Othello** (also known as Reversi). Played on an 8x8 grid with 64 double-sided discs of black and white, its structure is remarkably minimalistic, yet the diversity of positions it produces has captivated human intellect for generations.
+Othello, also known as Reversi, is a two-player board game played with black and white discs on an 8 × 8 board. When a move brackets the opponent's discs, the bracketed discs are flipped. The rules are simple, but choosing legal moves and calculating the endgame require strategy.
 
-In recent decades, driven by rapid advancements in artificial intelligence (AI), Othello has served alongside chess, shogi, and go as a foundational benchmark for algorithmic research. In this article, we examine the intrinsic complexity of Othello, analyze the core tactical and strategic principles developed by master players and computational engines, and explore the landmark breakthrough of 2023: the mathematical solving of Othello.
+This article introduces the rules, estimates of the game's size, search-based Othello AI, and several strategic concepts. It concludes with the weak solution reported in a 2023 paper by Hiroki Takizawa: from the initial position, the game-theoretic value under perfect play by both sides is a draw.
 
-## 1. Othello Rules and Game-Tree Complexity
+## 1. Othello rules and game-tree complexity
 
-The rules governing Othello are straightforward. Two players, Black and White, alternate placing discs on the board. Any opponent discs flanked in a continuous straight line (horizontal, vertical, or diagonal) between the newly placed disc and another disc of the current player's color are flipped. The objective is to finish the game with the majority of discs in your color.
+Black moves first, followed by White, and the players alternate. A move must place a disc so that one or more opponent discs lie in a straight line between the new disc and another disc of the current player's color, with no empty squares between them. The bracketed opponent discs are flipped. A player cannot move where no discs would be flipped. If a player has no legal move, they pass. The game ends when the board is full or neither player has a legal move. The player with more discs at the end wins.
 
 ```mermaid
 flowchart LR
-    Start["Black Turn"] --> Move["Place Disc"]
-    Move --> Flip["Flip Discs"]
-    Flip --> Check{Legal Moves Available?}
-    Check -- "Yes" --> Next["Opponent Turn"]
-    Check -- "No" --> Pass["Pass"]
+    Start["Black turn"] --> Move["Place a disc"]
+    Move --> Flip["Flip bracketed discs"]
+    Flip --> Check{Legal move available?}
+    Check -- Yes --> Next["Opponent's turn"]
+    Check -- No --> Pass["Pass"]
     Pass --> Next
 ```
 
-Beneath this accessible rule set lies a state space far beyond immediate human intuition. In computational game theory, complexity is assessed primarily through two metrics: **State-space complexity** and **Game-tree complexity**.
+Estimates of the number of board arrangements and game continuations are used to describe a game's scale. They are not necessarily exact counts of reachable positions or actual game records.
 
-In Othello, the estimated number of reachable legal board configurations (state-space complexity) is roughly $10^{28}$. The total number of unique paths from the initial setup to terminal configurations (game-tree complexity) is estimated at approximately $10^{58}$.
+In his 1994 doctoral thesis, L. V. Allis estimated Othello's state-space complexity at about $10^{28}$ and its game-tree complexity at about $10^{58}$.
 
 $$
-\text{Game-Tree Complexity} \approx 10^{58}
+\text{Game-tree complexity} \approx 10^{58}
 $$
 
-While this value is lower than that of chess (roughly $10^{123}$) or go (roughly $10^{360}$), it remains an astronomical figure. Exhaustive brute-force exploration across $10^{58}$ terminal branches is physically impossible even on modern high-performance computing clusters. Consequently, designing Othello AI has centered for decades on efficient search space pruning and high-fidelity heuristic evaluation functions.
+Enumerating every possible branch at this scale is impractical. Practical programs use search pruning and position evaluation. These complexity estimates alone do not measure the performance of any particular search method.
 
-## 2. History and Evolution of Othello AI
+## 2. Othello AI and its technical development
 
-Computational research on Othello began in the late 1970s. Early software relied predominantly on classical adversarial search algorithms: the **Minimax algorithm** enhanced by **Alpha-Beta pruning**.
+Research on Othello-playing programs dates back to the 1970s. Early programs relied mainly on the **minimax algorithm** and **alpha-beta pruning**, part of the broader family of [search algorithms](/p/search-algorithms-linear-binary-hash-table-principles/).
 
-### Minimax Algorithm and Alpha-Beta Pruning
-The minimax algorithm determines the optimal move by assuming that the opponent will always select the move that minimizes the current player's maximum payoff. Because exploring every possible sequence several plies deep leads to exponential branch explosions, alpha-beta pruning is employed to eliminate subtrees that cannot influence the final root decision, drastically cutting computation time.
+### Minimax and alpha-beta pruning
 
-### Evolution of Evaluation Functions
-Equally critical to deep search was the formulation of the evaluation function — the mathematical model assessing which player holds an advantage in non-terminal states. Early engines prioritized primitive heuristics, such as raw disc counts or static weights assigned to specific board squares (e.g., valuing corner squares highly).
+Minimax searches several moves ahead, assuming that each side chooses moves that maximize its own outcome. Alpha-beta pruning skips branches that cannot affect the final decision, reducing the amount of search required.
 
-During the 1990s, automated parameter optimization using machine learning techniques emerged. In particular, linear evaluation based on pattern tables (measuring configurations of disc arrangements across edges, corners, and localized clusters) was calibrated against millions of expert games and self-play sessions. This generation of AI rapidly surpassed the capabilities of human grandmasters. A defining historic milestone occurred in 1997, when Michael Buro's program **Logistello** defeated reigning human World Champion Takeshi Murakami with a clean 6–0 sweep.
+### The development of evaluation functions
 
-## 3. Profound Strategic Patterns in Othello
+An **evaluation function** assigns a numerical score to a position to estimate which side is better. Early programs used heuristics such as disc counts and the value of particular squares, including corners.
 
-Through decades of tournament play and algorithmic analysis, both human masters and game engines established core strategic tenets. Modern high-level Othello focuses not on maximizing disc counts early, but on board control, tempo, and stability.
+In the 1990s, machine-learning methods were used to adjust evaluation parameters automatically. Logistello, a program developed by Michael Buro, defeated then world champion Takeshi Murakami 6–0 in a six-game match in 1997. The result showed that leading Othello programs had surpassed human players in match play.
 
-### 1. Corner Control and Stable Discs
-The foundational tactical principle in Othello is capturing corners. Discs placed in any of the four corner squares can never be flipped for the remainder of the match. Such permanent stones are called **stable discs**. Securing a corner allows a player to anchor full edges and systematically build an impenetrable cluster of permanent discs.
+## 3. Strategic patterns in Othello
 
-### 2. Mobility Management
-In the mid-game phase, **mobility** (the count of legal moves available to a player) becomes the decisive strategic metric. The overriding objective of modern theory is maximizing one's own mobility while minimizing that of the adversary.
+Othello strategy involves more than the number of discs. The value of corners, legal-move options, and the layout of empty squares depends on the position and the stage of the game.
 
-By systematically stripping an opponent of options, they are eventually forced into playing "zugzwang" moves — conceding tactical sacrifices or placing discs on squares that grant the player easy access to corners and advantageous edges.
+### 1. Corners and stable discs
 
-### 3. Dangerous Squares: X-Squares and C-Squares
-Squares diagonally adjacent to corners are designated **X-squares**, while squares immediately adjacent to corners along the outer perimeter are known as **C-squares**. Playing into these squares early grants the opponent immediate or straightforward avenues to capture the adjacent corner. While beginners often avoid them categorically, grandmasters and advanced engines occasionally employ calculated sacrifices on C-squares to disrupt an opponent's mobility or wedge into perimeter stability.
+A disc placed in a corner cannot be flipped later. Such a disc is called a **stable disc**. Gaining a corner is often valuable, but the sequence required to take it and the rest of the position also matter.
 
-### 4. Parity (Even-Space Theory)
-In the endgame phase, **parity** dictates victory. The remaining empty squares on the board are distributed across isolated pockets. If a player ensures that an empty region contains an even number of squares, and responds whenever the opponent moves into that region, the player guarantees playing the final move in that zone. Capturing the terminal disc of a region often yields substantial disc flips that cannot be reversed.
+### 2. Mobility
 
-## 4. The 2023 Breakthrough: Complete Mathematical Resolution
+**Mobility** is the number of legal moves available in a position. Keeping one's own options open and reducing the opponent's options is a common midgame idea. Move count alone does not determine which side is better; endgame calculation and disc stability also matter.
 
-For decades, game theorists sought to answer the fundamental question: if both players choose flawless, mathematically perfect moves from move one, what is the theoretical outcome of Othello? Is it a win for Black (first player), a win for White (second player), or a draw?
+### 3. Risky squares: X-squares and C-squares
 
-In 2023, Japanese computer scientist **Hiroki Takizawa** published a landmark paper establishing that **Othello is weakly solved: with perfect play from both sides, the game ends in an exact draw (32–32)**.
+The square diagonally adjacent to a corner is an **X-square**; a square next to a corner along an edge is a **C-square**. Moving there can give the opponent a chance to take the corner, so these moves need careful evaluation. Their risk depends on the surrounding position; they are not always forbidden.
 
-### The Computational Approach
-Solving a game tree of $10^{58}$ nodes was not achieved through naive brute force. Built upon an optimized version of the open-source engine **Edax**, the proof utilized state-of-the-art alpha-beta search routines, highly tuned transposition tables, and extensive cloud-based distributed computation.
+### 4. Parity
 
-Key technical pillars enabling this solution include:
-1. **Aggressive Alpha-Beta Pruning with Heuristic Move Ordering**: High-accuracy pattern evaluation tables ensured that optimal branches were searched first, maximizing cutoff rates.
-2. **High-Speed Endgame Solvers**: Fast bitboard operations allowed exhaustive computation once the game reached remaining plies under 30 empty squares.
-3. **Distributed Cloud Infrastructure**: Computation was distributed across extensive cluster nodes over prolonged periods, systematically resolving each opening transposition.
+In the endgame, **parity** refers to considering the odd or even number of empty squares in separate regions, along with whose turn it is. Having the last move in a region can be useful, but parity alone does not guarantee a final move or a win. Legal moves, connections between regions, and disc flips must also be calculated.
 
-### Historic Context Among Solved Games
-In combinatorial game theory, resolution is categorized into tiers:
-- **Ultra-weakly solved**: The game-theoretic outcome (win, loss, or draw) from the initial state is proven without computing the complete strategic sequence.
-- **Weakly solved**: An explicit algorithm or sequence of moves is demonstrated that guarantees the theoretical outcome from the opening state.
-- **Strongly solved**: Perfect moves and outcomes can be computed in practical time from any reachable board state.
+## 4. The 2023 result: a weak solution of Othello
 
-Takizawa's achievement represents a **weak solution** of Othello. It stands as the most computationally significant board game resolution since Jonathan Schaeffer's team weakly solved Checkers (draughts) in 2007.
+For many years, researchers asked whether perfect play from the initial position would lead to a win for Black, a win for White, or a draw.
 
-## 5. The Future of AI and Combinatorial Games
+In 2023, Hiroki Takizawa's paper reported a **weak solution** of 8 × 8 Othello. It established that the game-theoretic value of the initial position is a draw under perfect play. The paper presents an optimal game record and a strategy that secures at least a draw when the opponent deviates. It states the result as a draw; it does not claim a specific final disc count of 32–32.
 
-The mathematical proof that Othello ends in a draw does not detract from its human appeal. For human players, the vastness of the state space remains functionally infinite, and competitive play continues to flourish across international tournaments.
+### How the proof was computed
 
-More broadly, the methodologies refined during the solving of Othello provide enduring insights for computational science. Techniques developed for search tree reduction, parallel workload distribution, and memory caching apply directly to real-world optimization problems, supply chain routing, automated theorem proving, and drug discovery.
+The proof did not enumerate all $10^{58}$ possible records. The author improved an alpha-beta search configuration, used the Edax program to solve positions with 36 empty squares, and combined those results to prove the value of the initial position. The computation used a computer cluster. The paper attributes the smaller-than-previously-estimated number of positions needed for the proof to its search configuration.
 
-The 64 squares of Othello reflect a harmonious intersection of human intuition and algorithmic precision — a timeless canvas where intellect and computational power elevate one another.
+### Categories of solved games
 
----
+Game solving is often described using these categories:
+- **Ultra-weak solution**: the game-theoretic value of the initial position is known, but no strategy to achieve it has been shown.
+- **Weak solution**: strategies are shown for both players to achieve the game-theoretic value from the initial position.
+- **Strong solution**: the value and optimal moves are known for every reachable position.
 
-*References*
-- Takizawa, H. (2023). "Othello is Solved". arXiv preprint arXiv:2310.19387.
-- Buro, M. (1997). "The Othello Match of the Year: Takeshi Murakami vs. Logistello".
-- Literature and Tournament Technical Reports from the World Othello Federation (WOF).
+The paper reports a weak solution, not a strong solution of every reachable position. The author does not claim that the program always turns an opponent's mistake into a win. The paper places this result among major game-solving challenges following the weak solution of checkers in 2007.
+
+## 5. AI and the future of board games
+
+Knowing that perfect play from the initial Othello position leads to a draw does not remove the game's appeal. Human and computer players still make mistakes, so actual games and competitions remain meaningful.
+
+The result shows how search algorithms and computing resources can be combined to prove an initial position's value and construct a strategy. [Search algorithms](/p/search-algorithms-linear-binary-hash-table-principles/) also have uses outside games, but techniques from solving Othello do not automatically transfer to drug discovery, logistics, or quantum computing. Each problem needs its own model and validation.
+
+Mobility and parity are useful ways to reason about positions, but they do not by themselves explain a perfect line of play. The weak solution required explicit search and proof.
+
+## 6. References
+
+- [Hiroki Takizawa, “Othello is Solved” (2023)](https://arxiv.org/abs/2310.19387)
+- [L. V. Allis, “Searching for Solutions in Games and Artificial Intelligence” (1994)](https://doi.org/10.26481/dis.19940923la)
+- [Michael Buro, “The Othello Match of the Year: Takeshi Murakami vs. Logistello” (1997)](https://doi.org/10.3233/ICG-1997-20311)

@@ -24852,25 +24852,23 @@
     },
     "post/ai-othello/index.en.md": {
       "source": "post/ai-othello/index.md",
-      "reviewedAt": "2026-11-28",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
-      "sourceHash": "ad23807e8b043bcc81ffaa6b56520111e134aac2f07ecce569b3629d9d5d1769",
-      "translationHash": "9e29524456fcae8994c40664472a80ce95e2d76f6a1d70bc8fcf0106d0bc242c",
+      "sourceHash": "22c19928392bf4c2b0987fac5c94be8f571e601def602da6e3759b186356fd35",
+      "translationHash": "3ff1541323a7cf3e89950b2f994bd6c3fbbb930c02e40fe894665e871bf02ef0",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/ai-othello.json",
-      "evidenceHash": "f4eaaadd723b7d3119581a7521db6e12fa0e490087c66c81d020d4a39a54f78e",
-      "scopeIncomplete": true
+      "evidenceHash": "a65fb5475ae3aedcb2e05785c6cf7ff79b2e00356633afda401ad0ca9e6f77d5"
     },
     "post/ai-othello/index.ar.md": {
       "source": "post/ai-othello/index.md",
-      "reviewedAt": "2026-11-28",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
-      "sourceHash": "ad23807e8b043bcc81ffaa6b56520111e134aac2f07ecce569b3629d9d5d1769",
-      "translationHash": "9de895baea6d842cbcd89c169aeb57c8e75cede46e423fe011b1ae1e56c664c7",
+      "sourceHash": "22c19928392bf4c2b0987fac5c94be8f571e601def602da6e3759b186356fd35",
+      "translationHash": "ef1578243f7e8262b5e3050995e64b134ab243b8b0c51a4ea967dee8d8fbf71e",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/ai-othello.json",
-      "evidenceHash": "e6c4ca5f493d52c6dd3c16455bae2f881ed9e1f191d119379a61a6164047f189",
-      "scopeIncomplete": true
+      "evidenceHash": "658ea54b46f1e5123af52deba4a386c25b80093424fe3e8915045057a3f91c2a"
     },
     "post/ai-othello/index.de.md": {
       "source": "post/ai-othello/index.md",
@@ -24885,14 +24883,13 @@
     },
     "post/ai-othello/index.es.md": {
       "source": "post/ai-othello/index.md",
-      "reviewedAt": "2026-11-28",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
-      "sourceHash": "ad23807e8b043bcc81ffaa6b56520111e134aac2f07ecce569b3629d9d5d1769",
-      "translationHash": "19d2528eed2a03fcdc03b4a40ecbaca8b0c5f937ce4010c6ba7e8502abd73248",
+      "sourceHash": "22c19928392bf4c2b0987fac5c94be8f571e601def602da6e3759b186356fd35",
+      "translationHash": "8558009c1a7aa25e52224ec4dec9266dcb2cc7a3dd285b2484211bac24df6ddc",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/ai-othello.json",
-      "evidenceHash": "9b1dff1b4cdf7baffeb1ad3d77e05cc9c473aa399b9ab701ddf8ad9637b323b2",
-      "scopeIncomplete": true
+      "evidenceHash": "341fb1ef8652366e8aa016be7635d6f2f4fbfd1b04060f0771a787ec3d46b4c8"
     },
     "post/ai-othello/index.fr.md": {
       "source": "post/ai-othello/index.md",
