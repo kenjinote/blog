@@ -1,101 +1,106 @@
 ---
-title: "Permainan Papan dan AI: Aturan Othello, Pola Strategis, dan Jalan Menuju Analisis Lengkap"
+title: "Permainan papan dan AI: aturan Othello dan solusi lemahnya pada 2023"
+description: "Pengantar aturan dan strategi Othello serta pembuktian pada 2023 bahwa permainan sempurna dari posisi awal berakhir seri."
+slug: "ai-othello"
 date: "2026-09-24T19:44:38+09:00"
 image: "eyecatch.jpg"
 categories: ["ai", "gaming"]
 tags: ["Othello", "Reversi", "Artificial Intelligence"]
-slug: "ai-othello"
 ---
 
-# Permainan Papan dan AI: Aturan Othello, Pola Strategis, dan Jalan Menuju Analisis Lengkap
+# Permainan papan dan AI: aturan Othello dan solusi lemahnya pada 2023
 
-"Satu menit untuk dipelajari, seumur hidup untuk dikuasai (A minute to learn, a lifetime to master)" — slogan terkenal ini menggambarkan esensi dari **Othello** (juga dikenal sebagai Reversi), salah satu permainan papan strategi abstrak paling digemari di dunia. Dengan papan berukuran 8x8 kotak dan 64 keping dua warna (hitam dan putih), strukturnya tampak sangat sederhana. Namun, dinamika posisi yang dihasilkannya telah memikat kecerdasan manusia selama lebih dari satu abad.
+Othello, yang juga dikenal sebagai Reversi, adalah permainan papan dua pemain dengan keping hitam dan putih di papan 8 × 8. Jika sebuah langkah menjepit keping lawan, keping yang terjepit dibalik. Aturannya sederhana, tetapi memilih langkah legal dan menghitung permainan akhir memerlukan strategi.
 
-Seiring pesatnya kemajuan kecerdasan buatan (AI), Othello bersama catur, shogi, dan go telah menjadi tolak ukur fundamental dalam penelitian algoritma pencarian. Artikel ini mengupas tuntas kompleksitas matematis Othello, pola strategis inti yang dikembangkan oleh para master dan mesin komputasi, serta terobosan bersejarah pada tahun 2023: pembuktian solusi matematis lengkap dari Othello.
+Artikel ini membahas aturan, perkiraan ukuran permainan, AI Othello berbasis pencarian, dan beberapa konsep strategi. Bagian akhir menjelaskan solusi lemah yang dilaporkan dalam makalah Hiroki Takizawa pada 2023: dari posisi awal, nilai teoretis permainan dengan permainan sempurna dari kedua pihak adalah seri.
 
-## 1. Aturan Othello dan Kompleksitas Pohon Permainan
+## 1. Aturan Othello dan kompleksitas pohon permainan
 
-Aturan Othello sangat lugas. Dua pemain, Hitam dan Putih, bergantian meletakkan keping di atas papan. Setiap keping lawan yang terhimpit dalam satu garis lurus kontinu (horizontal, vertikal, atau diagonal) antara keping yang baru diletakkan dan keping kawan lainnya akan dibalik menjadi warna pemain saat itu. Permainan berakhir ketika papan penuh atau kedua pemain tidak lagi memiliki langkah legal; pemain dengan keping terbanyak dinyatakan sebagai pemenang.
+Hitam bergerak lebih dahulu, lalu kedua pemain bergiliran. Sebuah langkah harus menempatkan keping sehingga satu atau lebih keping lawan berada pada garis lurus antara keping baru dan keping lain milik pemain, tanpa petak kosong di antaranya. Keping lawan yang terjepit dibalik. Pemain tidak boleh menaruh keping di tempat yang tidak membalik keping lawan. Jika tidak memiliki langkah legal, pemain harus lewat. Permainan berakhir ketika papan penuh atau kedua pemain tidak memiliki langkah legal. Pemain dengan keping terbanyak pada akhir permainan menang.
 
 ```mermaid
 flowchart LR
-    Start["Giliran Hitam"] --> Move["Letakkan Keping"]
-    Move --> Flip["Balikkan Keping"]
-    Flip --> Check{Ada Langkah Legal?}
-    Check -- "Ya" --> Next["Giliran Putih"]
-    Check -- "Tidak" --> Pass["Lewati (Pass)"]
+    Start["Giliran Hitam"] --> Move["Letakkan keping"]
+    Move --> Flip["Balik keping yang terjepit"]
+    Flip --> Check{Ada langkah legal?}
+    Check -- Ya --> Next["Giliran lawan"]
+    Check -- Tidak --> Pass["Lewat"]
     Pass --> Next
 ```
 
-Di balik aturan sederhana ini tersembunyi ruang pencarian yang sangat luas. Dalam teori permainan kombinatorial, skala permainan diukur melalui dua metrik utama: **kompleksitas ruang status** (State-space complexity) dan **kompleksitas pohon permainan** (Game-tree complexity).
+Perkiraan jumlah susunan papan dan kelanjutan permainan digunakan untuk menggambarkan skala suatu permainan. Angka tersebut belum tentu merupakan hitungan tepat atas posisi yang dapat dicapai atau partai yang benar-benar dimainkan.
 
-Pada Othello, perkiraan konfigurasi papan legal yang dapat dicapai (kompleksitas ruang status) adalah sekitar $10^{28}$. Sementara itu, jumlah seluruh variasi alur permainan dari posisi awal hingga akhir (kompleksitas pohon permainan) diperkirakan mencapai $10^{58}$.
+Dalam disertasi doktoralnya pada 1994, L. V. Allis memperkirakan kompleksitas ruang keadaan Othello sekitar $10^{28}$ dan kompleksitas pohon permainannya sekitar $10^{58}$.
 
 $$
-\text{Kompleksitas Pohon Permainan} \approx 10^{58}
+\text{Kompleksitas pohon permainan} \approx 10^{58}
 $$
 
-Meskipun angka ini lebih kecil dibandingkan catur (sekitar $10^{123}$) atau go (sekitar $10^{360}$), nilai tersebut tetaplah angka astronomis. Penjelajahan menyeluruh secara membabi buta (Brute-force) terhadap $10^{58}$ cabang tidak mungkin dilakukan bahkan dengan superkomputer modern tercanggih. Oleh karena itu, riset AI Othello selama beberapa dekade difokuskan pada pemangkasan cabang pencarian yang efisien dan perumusan fungsi evaluasi posisi yang akurat.
+Menghitung semua cabang pada skala ini tidak praktis. Program nyata menggunakan pemangkasan pencarian dan evaluasi posisi. Perkiraan kompleksitas ini saja tidak mengukur kinerja metode pencarian tertentu.
 
-## 2. Sejarah dan Evolusi Teknologi AI Othello
+## 2. AI Othello dan perkembangan teknisnya
 
-Penelitian komputasi Othello telah dimulai sejak akhir dekade 1970-an. Program-program awal mengandalkan algoritma pencarian adversarial klasik: **algoritma Minimax** yang dipadukan dengan **pemangkasan Alpha-Beta** (Alpha-beta pruning).
+Riset program yang bermain Othello sudah berlangsung sejak 1970-an. Program awal terutama menggunakan **algoritma minimax** dan **pemangkasan alpha-beta**, yang termasuk dalam keluarga [algoritma pencarian](/p/search-algorithms-linear-binary-hash-table-principles/).
 
-### Algoritma Minimax dan Pemangkasan Alpha-Beta
-Algoritma Minimax menentukan langkah terbaik dengan asumsi bahwa lawan akan selalu memilih respons yang paling merugikan bagi pemain saat ini. Karena eksplorasi mendalam memicu ledakan cabang eksponensial, pemangkasan Alpha-Beta membuang sub-pohon pencarian yang secara matematis tidak akan memengaruhi keputusan akhir, sehingga melipatgandakan kedalaman kalkulasi yang dapat dicapai.
+### Minimax dan pemangkasan alpha-beta
 
-### Evolusi Fungsi Evaluasi
-Sama krusialnya dengan algoritma pencarian adalah desain fungsi evaluasi (Evaluation function), yang memberikan skor numerik pada posisi papan non-terminal. Program generasi pertama menggunakan heuristik kaku, seperti menghitung jumlah keping fisik atau memberikan nilai statis pada kotak-kotak tertentu (seperti kotak sudut).
+Minimax menelusuri beberapa langkah ke depan dengan asumsi bahwa setiap pemain memilih langkah yang memaksimalkan hasilnya sendiri. Pemangkasan alpha-beta melewati cabang yang tidak dapat mengubah keputusan akhir sehingga jumlah pencarian berkurang.
 
-Memasuki dekade 1990-an, pendekatan pembelajaran mesin (Machine learning) diterapkan untuk mengkalibrasi parameter evaluasi secara otomatis. Evaluasi berbasis tabel pola (Pattern tables) memetakan pengaruh konfigurasi bidak di pinggir dan diagonal terhadap peluang kemenangan berdasarkan jutaan rekaman pertandingan master dan simulasi mandiri. Pada tahun 1997, program legendaris **Logistello** yang diciptakan Michael Buro menumbangkan juara dunia manusia saat itu, Takeshi Murakami, dengan skor telak 6–0.
+### Perkembangan fungsi evaluasi
 
-## 3. Pola Strategis Mendalam dalam Othello
+**Fungsi evaluasi** memberikan nilai numerik pada suatu posisi untuk memperkirakan pihak mana yang lebih unggul. Program awal menggunakan heuristik seperti jumlah keping dan nilai petak tertentu, misalnya sudut.
 
-Dari kolaborasi pengamatan master manusia dan algoritma mesin, terbentuklah prinsip-prinsip strategis modern. Othello tingkat tinggi tidak berfokus pada membalikkan keping sebanyak mungkin di awal, melainkan pada pengendalian ruang dan tempo:
+Pada 1990-an, metode pembelajaran mesin digunakan untuk menyesuaikan parameter evaluasi secara otomatis. Pada 1997, program Logistello yang dikembangkan Michael Buro mengalahkan juara dunia saat itu, Takeshi Murakami, dengan skor 6–0 dalam pertandingan enam gim. Hasil tersebut menunjukkan bahwa program Othello terkemuka telah melampaui pemain manusia dalam pertandingan.
 
-### 1. Nilai Sudut dan «Keping Stabil»
-Prinsip fundamental dalam Othello adalah menguasai empat sudut papan. Keping yang berada di sudut tidak akan pernah bisa dibalik lagi hingga permainan usai. Keping permanen ini disebut **keping stabil** (Stable discs). Menguasai sudut memungkinkan pemain mengunci barisan keping di sepanjang tepi papan secara aman.
+## 3. Pola strategi dalam Othello
 
-### 2. Manajemen Mobilitas (Mobility)
-Pada fase permainan tengah (midgame), faktor paling menentukan adalah **mobilitas** (jumlah langkah legal yang dimiliki pemain). Taktik modern berpusat pada memperbanyak opsi langkah sendiri sambil secara agresif membatasi opsi langkah lawan. Ketika lawan kehabisan kotak aman, mereka akan terjebak dalam kondisi zugzwang, terpaksa melangkah di kotak yang merugikan.
+Strategi Othello tidak hanya menyangkut jumlah keping. Nilai sudut, banyaknya langkah legal, dan susunan petak kosong bergantung pada posisi dan tahap permainan.
 
-### 3. Kotak Bahaya: Kotak X dan Kotak C
-Kotak yang bersebelahan secara diagonal dengan sudut disebut **kotak X**, sedangkan kotak di samping sudut sepanjang tepi disebut **kotak C**. Menempatkan keping di kotak ini secara prematur hampir selalu memberi jalan bagi lawan untuk merebut sudut. Pemain pemula wajib menghindarinya, meski pemain tingkat master atau AI terkadang melakukan pengorbanan terhitung di kotak C demi membatasi mobilitas lawan.
+### 1. Sudut dan keping stabil
 
-### 4. Paritas (Teori Kotak Genap)
-Pada babak akhir permainan (endgame), kemenangan ditentukan oleh **paritas** (Parity). Sisa kotak kosong biasanya terbagi menjadi beberapa kantong terisolasi. Jika seorang pemain memastikan suatu area memiliki jumlah kotak kosong genap dan selalu membalas langkah lawan di area tersebut, ia dijamin akan memainkan langkah terakhir di area itu, merebut pembalikan keping permanen yang menentukan skor akhir.
+Keping yang ditempatkan di sudut tidak dapat dibalik lagi. Keping semacam ini disebut **keping stabil**. Menguasai sudut sering kali menguntungkan, tetapi urutan langkah untuk mencapainya dan posisi keseluruhan juga perlu dinilai.
 
-## 4. Terobosan 2023: Pemecahan Matematis Lengkap Othello
+### 2. Mobilitas
 
-Selama beberapa dekade, teori permainan dihadapkan pada pertanyaan pamungkas: jika kedua pemain bermain secara sempurna tanpa cela, apakah hasil akhir teoretis dari Othello? Apakah kemenangan bagi Hitam, kemenangan bagi Putih, atau remis (seri)?
+**Mobilitas** adalah jumlah langkah legal yang tersedia pada suatu posisi. Pada pertengahan permainan, mempertahankan pilihan sendiri dan mengurangi pilihan lawan merupakan gagasan yang umum. Namun, jumlah langkah saja tidak menentukan pihak yang unggul; perhitungan akhir permainan dan kestabilan keping juga penting.
 
-Pada tahun 2023, ilmuwan komputer asal Jepang, **Hiroki Takizawa**, mempublikasikan makalah ilmiah yang membuktikan secara matematis: **Othello terpecahkan secara lemah (Weakly solved); jika kedua pihak bermain secara sempurna, permainan pasti berakhir dengan hasil imbang/seri (32–32)**.
+### 3. Petak berisiko: petak X dan C
 
-### Metodologi dan Pendekatan Komputasi
-Menyelesaikan pohon permainan berukuran $10^{58}$ simpul bukanlah hasil dari brute-force semata. Didukung versi optimal dari mesin sumber terbuka **Edax**, pembuktian ini memadukan:
-1. **Pencarian Alpha-Beta Berbantuan Tabel Pola**: Pengurutan langkah heuristik yang sangat akurat memungkinkan pemangkasan massal cabang yang tidak optimal.
-2. **Solver Endgame Berkecepatan Tinggi**: Operasi bitboard memungkinkan komputasi tuntas dalam hitungan detik ketika sisa kotak kosong di bawah 30 petak.
-3. **Komputasi Paralel Terdistribusi di Cloud**: Kluster komputasi berskala masif bekerja selama berbulan-bulan untuk memverifikasi setiap transposisi pembukaan secara sistematis.
+Petak yang bersebelahan secara diagonal dengan sudut disebut **petak X**; petak yang berada di tepi dan tepat di sebelah sudut disebut **petak C**. Bermain di sana dapat memberi lawan kesempatan mengambil sudut, sehingga langkah tersebut perlu dinilai dengan cermat. Risikonya bergantung pada posisi sekitar; petak-petak ini tidak selalu terlarang.
 
-### Klasifikasi Permainan Terpecahkan
-Dalam teori permainan kombinatorial, penyelesaian permainan dikelompokkan ke dalam tiga tingkatan:
-- **Terpecahkan Sangat Lemah (Ultra-weakly solved)**: Hasil akhir (menang, kalah, atau seri) dari posisi awal dibuktikan secara teoretis tanpa menyajikan urutan langkah lengkapnya.
-- **Terpecahkan Lemah (Weakly solved)**: Disajikan algoritma atau pohon langkah optimal yang menjamin hasil teoretis dari langkah pembuka.
-- **Terpecahkan Kuat (Strongly solved)**: Langkah terbaik dan hasil pasti dapat dihitung dalam waktu praktis dari posisi papan legal mana pun.
+### 4. Paritas
 
-Pencapaian Takizawa tergolong sebagai **solusi lemah**. Ini adalah pencapaian terbesar dalam kategori permainan papan tradisional dunia sejak tim Jonathan Schaeffer memecahkan permainan Dam (Checkers) pada tahun 2007.
+Dalam permainan akhir, **paritas** mempertimbangkan jumlah petak kosong yang genap atau ganjil di wilayah-wilayah terpisah, beserta giliran pemain. Mendapat langkah terakhir di suatu wilayah dapat menguntungkan, tetapi paritas saja tidak menjamin langkah terakhir atau kemenangan. Langkah legal, hubungan antarwilayah, dan pembalikan keping juga harus dihitung.
 
-## 5. Masa Depan AI dan Permainan Papan
+## 4. Hasil 2023: solusi lemah Othello
 
-Kenyataan bahwa Othello secara matematis berakhir imbang sama sekali tidak melunturkan pesonanya bagi manusia. Bagi pikiran manusia, ruang eksplorasi $10^{58}$ tetap tak terbatas, dan kejuaraan kompetitif dunia tetap menyuguhkan duel taktik yang memikat.
+Selama bertahun-tahun, peneliti mempertanyakan apakah permainan sempurna dari posisi awal akan menghasilkan kemenangan Hitam, kemenangan Putih, atau seri.
 
-Secara lebih luas, teknik yang disempurnakan dalam menyelesaikan Othello — pengurangan pohon pencarian, percepatan komputasi bitboard, dan penjadwalan kluster terdistribusi — memberikan kontribusi nyata bagi optimasi rute logistik, penemuan molekul obat-obatan baru, serta verifikasi sistem komputasi kuantum.
+Pada 2023, makalah Hiroki Takizawa melaporkan **solusi lemah** untuk Othello papan 8 × 8. Makalah tersebut membuktikan bahwa nilai teoretis posisi awal adalah seri jika kedua pihak bermain sempurna. Makalah itu menyajikan catatan permainan optimal dan strategi yang menjamin setidaknya hasil seri jika lawan menyimpang. Hasilnya dinyatakan sebagai seri; makalah tersebut tidak mengklaim jumlah akhir keping tertentu sebesar 32–32.
 
-Papan 64 kotak Othello berdiri sebagai saksi keharmonisan antara intuisi berpikir manusia dan ketepatan analitis kecerdasan buatan.
+### Cara pembuktiannya dihitung
 
----
+Pembuktian itu tidak menghitung seluruh $10^{58}$ catatan permainan yang mungkin. Penulis memperbaiki konfigurasi pencarian alpha-beta, menggunakan program Edax untuk menyelesaikan posisi dengan 36 petak kosong, lalu menggabungkan hasilnya untuk membuktikan nilai posisi awal. Perhitungannya dijalankan pada klaster komputer. Menurut makalah, konfigurasi pencarian membuat jumlah posisi yang diperlukan lebih sedikit daripada perkiraan sebelumnya.
 
-*Daftar Pustaka*
-- Takizawa, H. (2023). "Othello is Solved". arXiv preprint arXiv:2310.19387.
-- Buro, M. (1997). "The Othello Match of the Year: Takeshi Murakami vs. Logistello".
-- Dokumen teknis dan publikasi resmi World Othello Federation (WOF).
+### Kategori permainan yang telah diselesaikan
+
+Penyelesaian permainan sering dibagi ke dalam kategori berikut:
+- **Solusi ultra-lemah**: nilai teoretis posisi awal diketahui, tetapi strategi untuk mencapainya belum ditunjukkan.
+- **Solusi lemah**: strategi bagi kedua pemain ditunjukkan untuk mencapai nilai teoretis dari posisi awal.
+- **Solusi kuat**: nilai dan langkah optimal diketahui untuk setiap posisi yang dapat dicapai.
+
+Makalah tersebut melaporkan solusi lemah, bukan solusi kuat untuk semua posisi yang dapat dicapai. Penulis tidak menyatakan bahwa program selalu mengubah kesalahan lawan menjadi kemenangan. Makalah itu menempatkan hasil ini di antara tantangan besar penyelesaian permainan setelah solusi lemah untuk dam pada 2007.
+
+## 5. AI dan masa depan permainan papan
+
+Mengetahui bahwa permainan sempurna dari posisi awal berakhir seri tidak mengurangi daya tarik Othello. Manusia dan program masih dapat membuat kesalahan, sehingga partai dan kompetisi nyata tetap bermakna.
+
+Hasil ini menunjukkan cara menggabungkan algoritma pencarian dan sumber daya komputasi untuk membuktikan nilai posisi awal dan menyusun strategi. [Algoritma pencarian](/p/search-algorithms-linear-binary-hash-table-principles/) juga digunakan di luar permainan, tetapi teknik untuk menyelesaikan Othello tidak otomatis dapat diterapkan pada penemuan obat, logistik, atau komputasi kuantum. Setiap masalah memerlukan model dan validasinya sendiri.
+
+Mobilitas dan paritas membantu menalar posisi, tetapi keduanya saja tidak menjelaskan jalur permainan sempurna. Solusi lemah memerlukan pencarian dan pembuktian yang eksplisit.
+
+## 6. Referensi
+
+- [Hiroki Takizawa, “Othello is Solved” (2023)](https://arxiv.org/abs/2310.19387)
+- [L. V. Allis, “Searching for Solutions in Games and Artificial Intelligence” (1994)](https://doi.org/10.26481/dis.19940923la)
+- [Michael Buro, “The Othello Match of the Year: Takeshi Murakami vs. Logistello” (1997)](https://doi.org/10.3233/ICG-1997-20311)

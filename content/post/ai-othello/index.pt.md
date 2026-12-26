@@ -1,101 +1,106 @@
 ---
-title: "Jogos de tabuleiro e IA: Regras de Otelo, padrões estratégicos e o caminho para a resolução completa"
+title: "Jogos de tabuleiro e IA: regras do Othello e a solução fraca de 2023"
+description: "Uma introdução às regras e estratégias do Othello e à prova de 2023 de que o jogo perfeito desde a posição inicial termina empatado."
+slug: "ai-othello"
 date: "2026-09-24T19:44:38+09:00"
 image: "eyecatch.jpg"
 categories: ["ai", "gaming"]
 tags: ["Othello", "Reversi", "Artificial Intelligence"]
-slug: "ai-othello"
 ---
 
-# Jogos de tabuleiro e IA: Regras de Otelo, padrões estratégicos e o caminho para a resolução completa
+# Jogos de tabuleiro e IA: regras do Othello e a solução fraca de 2023
 
-"Um minuto para aprender, uma vida inteira para dominar (A minute to learn, a lifetime to master)" — este famoso lema sintetiza perfeitamente o encanto de **Otelo** (Othello / Reversi), um dos jogos de tabuleiro abstrato mais admirados do mundo. Com uma grelha de 8x8 casas e 64 peças bicolores de faces preta e branca, a sua estrutura é incrivelmente minimalista, mas as ramificações de jogo que dela emergem fascinam o intelecto humano há gerações.
+O Othello, também conhecido como Reversi, é um jogo de tabuleiro para duas pessoas, disputado com discos pretos e brancos em um tabuleiro 8 × 8. Quando uma jogada encurrala discos do adversário, eles são virados. As regras são simples, mas escolher jogadas legais e calcular o final exige estratégia.
 
-Com a aceleração dos avanços em inteligência artificial (IA), Otelo tornou-se, a par do xadrez, do shogi e do go, um dos parâmetros essenciais para medir a eficácia de algoritmos de exploração combinatória. Este artigo analisa a complexidade matemática do jogo, os padrões estratégicos estabelecidos por mestres e motores computacionais e o marco histórico de 2023: a resolução matemática completa de Otelo.
+Este artigo apresenta as regras, estimativas do tamanho do jogo, a IA de Othello baseada em busca e alguns conceitos estratégicos. Por fim, explica a solução fraca relatada em um artigo de Hiroki Takizawa publicado em 2023: a partir da posição inicial, o valor teórico do jogo com ambos os lados jogando perfeitamente é empate.
 
-## 1. Regras de Otelo e a complexidade da árvore de jogo
+## 1. Regras do Othello e complexidade da árvore do jogo
 
-As regras de Otelo são notavelmente diretas. Dois jogadores, Pretas e Brancas, alternam jogadas colocando peças no tabuleiro. Uma jogada consiste em posicionar uma peça de forma a cercar uma ou mais peças adversárias em linha reta contínua (horizontal, vertical ou diagonal) entre a nova peça e outra peça da sua cor. As peças cercadas são viradas para a cor de quem jogou. O jogo termina quando o tabuleiro fica cheio ou quando nenhum jogador pode mover; vence quem tiver o maior número de peças da sua cor.
+As pretas começam e, depois, os jogadores se alternam. Uma jogada deve colocar um disco de modo que um ou mais discos adversários fiquem em linha reta entre o novo disco e outro disco da própria cor, sem casas vazias entre eles. Os discos adversários encurralados são virados. Não é permitido jogar em uma casa onde nenhum disco seria virado. Se um jogador não tiver uma jogada legal, passa a vez. O jogo termina quando o tabuleiro fica cheio ou nenhum dos dois jogadores tem jogada legal. Vence quem tiver mais discos ao final.
 
 ```mermaid
 flowchart LR
-    Start["Vez das Pretas"] --> Move["Colocar peça"]
-    Move --> Flip["Virar peças"]
-    Flip --> Check{Jogada legal disponível?}
-    Check -- "Sim" --> Next["Vez das Brancas"]
-    Check -- "Não" --> Pass["Passar a vez"]
+    Start["Vez das pretas"] --> Move["Colocar disco"]
+    Move --> Flip["Virar discos encurralados"]
+    Flip --> Check{Há jogada legal?}
+    Check -- Sim --> Next["Vez do adversário"]
+    Check -- Não --> Pass["Passar"]
     Pass --> Next
 ```
 
-Sob esta aparente simplicidade, esconde-se um espaço de pesquisa que desafia a intuição humana. Na teoria combinatória dos jogos, a escala de um jogo é quantificada por duas métricas principais: a **complexidade do espaço de estados** (State-space complexity) e a **complexidade da árvore de jogo** (Game-tree complexity).
+Estimativas do número de configurações do tabuleiro e de continuações do jogo ajudam a descrever sua escala. Elas não são necessariamente contagens exatas das posições alcançáveis ou das partidas realmente disputadas.
 
-Em Otelo, o número estimado de configurações legais alcançáveis (complexidade do espaço de estados) é de cerca de $10^{28}$. Já o número total de caminhos possíveis desde a abertura até aos estados terminais (complexidade da árvore de jogo) é estimado em aproximadamente $10^{58}$.
+Em sua tese de doutorado de 1994, L. V. Allis estimou a complexidade do espaço de estados do Othello em cerca de $10^{28}$ e a complexidade da árvore do jogo em cerca de $10^{58}$.
 
 $$
-\text{Complexidade da árvore de jogo} \approx 10^{58}
+\text{Complexidade da árvore do jogo} \approx 10^{58}
 $$
 
-Embora este valor seja inferior ao do xadrez (cerca de $10^{123}$) ou ao do go (cerca de $10^{360}$), continua a ser um número astronómico. Percorrer $10^{58}$ ramificações por força bruta direta é fisicamente impossível nos supercomputadores atuais. Por isso, a investigação de IA em Otelo concentrou-se durante décadas em métodos eficientes de poda de ramos e na construção de funções heurísticas de avaliação refinadas.
+Enumerar todos os ramos possíveis nessa escala não é prático. Programas reais usam poda de busca e avaliação de posições. Essas estimativas, por si só, não medem o desempenho de um método de busca específico.
 
-## 2. História e evolução da IA em Otelo
+## 2. IA no Othello e sua evolução técnica
 
-A investigação computacional sobre Otelo teve início no final da década de 1970. Os primeiros programas apoiavam-se em algoritmos clássicos de pesquisa competitiva: o **algoritmo Minimax** combinado com a **poda Alfa-Beta** (Alpha-beta pruning).
+As pesquisas sobre programas que jogam Othello remontam à década de 1970. Os primeiros programas usavam principalmente o **algoritmo minimax** e a **poda alfa-beta**, que fazem parte da família de [algoritmos de busca](/p/search-algorithms-linear-binary-hash-table-principles/).
 
-### Algoritmo Minimax e poda Alfa-Beta
-O algoritmo Minimax calcula a jogada ótima assumindo que o oponente escolherá sempre a resposta que minimiza a vantagem do jogador ativo. Para evitar a explosão combinatória associada ao aumento da profundidade de cálculo, a poda Alfa-Beta elimina ramos inteiros da árvore que não podem influenciar a decisão final, expandindo consideravelmente o alcance da análise.
+### Minimax e poda alfa-beta
 
-### A evolução das funções de avaliação
-Tão vital quanto o motor de busca foi o desenvolvimento da função de avaliação, responsável por atribuir uma pontuação numérica a posições intermediárias. Os motores pioneiros utilizavam heurísticas simples, como a contagem bruta de peças ou pontuações estáticas em casas privilegiadas (como os cantos).
+O minimax examina vários lances à frente e supõe que cada lado escolhe o lance que maximiza seu próprio resultado. A poda alfa-beta ignora ramos que não podem alterar a decisão final, reduzindo a quantidade de busca necessária.
 
-Na década de 1990, a introdução de técnicas de aprendizagem automática revolucionou a afinação dos parâmetros. Através de tabelas de padrões (Pattern tables), o software passou a medir a correlação estatística entre configurações de bordas e diagonais e a probabilidade de vitória, analisando milhões de partidas de grandes mestres e sessões de auto-jogo. Em 1997, o programa **Logistello**, concebido por Michael Buro, derrotou o então campeão mundial humano Takeshi Murakami por expressivos 6 a 0, consolidando a superioridade dos algoritmos.
+### Evolução das funções de avaliação
 
-## 3. Padrões estratégicos fundamentais em Otelo
+Uma **função de avaliação** atribui uma pontuação numérica à posição para estimar qual lado está melhor. Os primeiros programas usavam heurísticas como a contagem de discos e o valor de determinadas casas, entre elas os cantos.
 
-Tanto os mestres humanos como os motores de IA desenvolveram princípios táticos essenciais. No Otelo de alto nível, o objetivo primordial não é virar o máximo de peças na fase inicial, mas sim consolidar estabilidade e controlo de tempo:
+Na década de 1990, métodos de aprendizado de máquina passaram a ajustar automaticamente os parâmetros de avaliação. Em 1997, o programa Logistello, desenvolvido por Michael Buro, derrotou o então campeão mundial Takeshi Murakami por 6 a 0 em um match de seis partidas. O resultado mostrou que os principais programas de Othello haviam superado os jogadores humanos em matches.
 
-### 1. Controlo dos cantos e «peças estáveis»
-O princípio basilar em Otelo é a conquista dos quatro cantos. Uma peça colocada num canto nunca mais poderá ser virada até ao fim da partida. Tais peças são denominadas **peças estáveis** (Stable discs). Assegurar um canto permite expandir faixas de peças invulneráveis ao longo das bordas do tabuleiro.
+## 3. Padrões estratégicos no Othello
 
-### 2. Gestão de mobilidade
-No meio-jogo, a **mobilidade** (o número de lances legais disponíveis) torna-se o indicador crucial. A regra de ouro é manter as opções próprias elevadas enquanto se restringe progressivamente o leque de escolhas do oponente. Ao ficar sem jogadas seguras, o adversário entra em "zugzwang", sendo forçado a efetuar lances desfavoráveis que cedem cantos e bordas.
+A estratégia no Othello não se resume à quantidade de discos. O valor dos cantos, as opções de jogadas legais e a distribuição das casas vazias variam conforme a posição e a fase do jogo.
 
-### 3. Casas perigosas: Casas X e casas C
-As casas situadas na diagonal imediata de um canto são denominadas **casas X**, e as casas adjacentes ao canto ao longo das bordas são as **casas C**. Ocupar estas casas prematuramente concede frequentemente ao oponente uma rota desimpedida para conquistar o canto adjacente. Embora os iniciantes as evitem sistematicamente, mestres e motores recorrem por vezes a sacrifícios calculados em casas C para estrangular a mobilidade adversária.
+### 1. Cantos e discos estáveis
 
-### 4. Paridade (Teoria dos espaços pares)
-Na fase final, a **paridade** decide o vencedor. O tabuleiro vazio divide-se frequentemente em regiões isoladas. Se um jogador assegurar que uma região tem um número par de casas livres e responder sempre que o adversário nela jogar, garante o direito de jogar a última peça nessa área, assegurando viragens finais decisivas.
+Um disco colocado em um canto não pode mais ser virado. Esse disco é chamado de **disco estável**. Conquistar um canto costuma ser valioso, mas também é preciso avaliar a sequência necessária para obtê-lo e o restante da posição.
 
-## 4. O avanço de 2023: A resolução matemática completa
+### 2. Mobilidade
 
-Durante décadas, permaneceu em aberto a questão elementar da teoria dos jogos: se ambos os jogadores jogarem com perfeição matemática absoluta, qual é o desfecho garantido de Otelo? Vitória das Pretas, vitória das Brancas ou empate?
+**Mobilidade** é o número de jogadas legais disponíveis em uma posição. No meio-jogo, conservar as próprias opções e reduzir as do adversário é uma ideia comum. A quantidade de jogadas, sozinha, não determina quem está melhor; o cálculo do final e a estabilidade dos discos também importam.
 
-Em 2023, o investigador japonês **Hiroki Takizawa** publicou a prova matemática definitiva: **Otelo está fracamente resolvido; sob jogo perfeito de ambas as partes, a partida termina invariavelmente empatada (32 a 32)**.
+### 3. Casas arriscadas: casas X e C
 
-### A abordagem computacional
-Resolver uma árvore de jogo com $10^{58}$ nós exigiu mais do que processamento bruto. Utilizando uma versão otimizada do motor de código aberto **Edax**, a demonstração baseou-se em:
-1. **Poda Alfa-Beta refinada por tabelas de padrões**: Ordenação heurística rigorosa para podar ramos subótimos de imediato.
-2. **Solucionadores ultra-rápidos de finais**: Uso de operações com tabuleiros de bits (Bitboards) para calcular exaustivamente qualquer posição com menos de 30 casas vazias em frações de segundo.
-3. **Computação distribuída em nuvem**: Agrupamentos de servidores processaram ininterruptamente durante meses todas as aberturas fundamentais.
+A casa na diagonal imediata de um canto é chamada de **casa X**; a casa na borda ao lado do canto é uma **casa C**. Jogar ali pode dar ao adversário a chance de conquistar o canto, por isso o lance deve ser avaliado com cuidado. O risco depende da posição ao redor; essas casas não são sempre proibidas.
 
-### Classificação de soluções na teoria dos jogos
-Distinguem-se três níveis de resolução em jogos combinatórios:
-- **Ultra-fracamente resolvido (Ultra-weakly solved)**: Determina-se formalmente o resultado (vitória, derrota ou empate) a partir da posição inicial sem especificar a árvore de variantes.
-- **Fracamente resolvido (Weakly solved)**: Demonstra-se uma árvore explícita de variantes ou um algoritmo que assegura o resultado teórico a partir da posição inicial.
-- **Fortemente resolvido (Strongly solved)**: É possível calcular o lance ótimo e o resultado garantido a partir de qualquer posição legal arbitrária.
+### 4. Paridade
 
-A demonstração de Takizawa corresponde a uma **resolução fraca**. É o maior triunfo em jogos de tabuleiro clássicos desde que a equipa de Jonathan Schaeffer resolveu as Damas (Checkers) em 2007.
+No final, **paridade** significa considerar se há um número par ou ímpar de casas vazias em regiões separadas, além de quem tem a vez. Fazer a última jogada em uma região pode ser vantajoso, mas a paridade, por si só, não garante a última jogada nem a vitória. Também é preciso calcular as jogadas legais, as conexões entre regiões e as viradas de discos.
 
-## 5. O futuro da IA e dos jogos de estratégia
+## 4. O resultado de 2023: uma solução fraca do Othello
 
-O facto de Otelo estar resolvido como empate não enfraquece a paixão pelo jogo. Para os humanos, a árvore de estados permanece funcionalmente inesgotável, e a cena competitiva global continua vibrante.
+Durante muitos anos, pesquisadores perguntaram se o jogo perfeito desde a posição inicial daria a vitória às pretas, às brancas ou terminaria empatado.
 
-No campo da ciência da computação, os métodos aperfeiçoados durante este projeto — compressão de árvores de busca, aceleração por bitboard e computação distribuída massiva — encontram aplicações diretas na resolução de problemas industriais complexos, na logística de distribuição, na biologia computacional e na simulação quântica.
+Em 2023, o artigo de Hiroki Takizawa relatou uma **solução fraca** do Othello em um tabuleiro 8 × 8. O trabalho demonstrou que o valor teórico da posição inicial é empate com jogo perfeito. O artigo apresenta uma partida ótima e uma estratégia que garante ao menos o empate caso o adversário se desvie. O resultado é descrito como empate; o artigo não afirma que a contagem final de discos seja exatamente 32–32.
 
-O tabuleiro de 64 casas de Otelo permanece como um testemunho duradouro do encontro harmónico entre a mente humana e a capacidade analítica da inteligência artificial.
+### Como a prova foi calculada
 
----
+A prova não enumerou todos os $10^{58}$ registros de jogo possíveis. O autor aprimorou a configuração da busca alfa-beta, usou o programa Edax para resolver posições com 36 casas vazias e combinou esses resultados para provar o valor da posição inicial. O cálculo foi executado em um cluster de computadores. Segundo o artigo, a configuração de busca reduziu o número de posições necessárias em relação às estimativas anteriores.
 
-*Referências bibliográficas*
-- Takizawa, H. (2023). "Othello is Solved". arXiv preprint arXiv:2310.19387.
-- Buro, M. (1997). "The Othello Match of the Year: Takeshi Murakami vs. Logistello".
-- Documentos técnicos e relatórios de campeonatos da Federação Mundial de Otelo (WOF).
+### Categorias de jogos resolvidos
+
+A resolução de jogos costuma ser descrita nestas categorias:
+- **Solução ultrafraca**: conhece-se o valor teórico da posição inicial, mas nenhuma estratégia para alcançá-lo foi apresentada.
+- **Solução fraca**: são apresentadas estratégias para que ambos os jogadores alcancem o valor teórico desde a posição inicial.
+- **Solução forte**: conhecem-se o valor e as jogadas ótimas de todas as posições alcançáveis.
+
+O artigo relata uma solução fraca, não uma solução forte de todas as posições alcançáveis. O autor não afirma que o programa sempre transforma um erro do adversário em vitória. O artigo situa esse resultado entre os grandes desafios de resolução de jogos posteriores à solução fraca das damas em 2007.
+
+## 5. IA e o futuro dos jogos de tabuleiro
+
+Saber que o jogo perfeito desde a posição inicial termina empatado não tira o apelo do Othello. Pessoas e programas ainda cometem erros, portanto partidas e competições reais continuam tendo sentido.
+
+O resultado mostra como combinar algoritmos de busca e recursos computacionais para provar o valor de uma posição inicial e construir uma estratégia. Os [algoritmos de busca](/p/search-algorithms-linear-binary-hash-table-principles/) também são usados fora dos jogos, mas as técnicas de resolução do Othello não se transferem automaticamente para a descoberta de medicamentos, a logística ou a computação quântica. Cada problema requer seu próprio modelo e validação.
+
+Mobilidade e paridade ajudam a analisar posições, mas não explicam sozinhas uma linha de jogo perfeita. A solução fraca exigiu busca e prova explícitas.
+
+## 6. Referências
+
+- [Hiroki Takizawa, “Othello is Solved” (2023)](https://arxiv.org/abs/2310.19387)
+- [L. V. Allis, “Searching for Solutions in Games and Artificial Intelligence” (1994)](https://doi.org/10.26481/dis.19940923la)
+- [Michael Buro, “The Othello Match of the Year: Takeshi Murakami vs. Logistello” (1997)](https://doi.org/10.3233/ICG-1997-20311)
