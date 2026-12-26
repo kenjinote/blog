@@ -25214,14 +25214,14 @@
     },
     "post/alfred-adler-individual-psychology-teleology/index.ar.md": {
       "source": "post/alfred-adler-individual-psychology-teleology/index.md",
-      "reviewedAt": "2026-11-25",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "sourceHash": "cc9ef755ac449833603ef374d85e49f69d520d5a91a8b2b7bd89f1c027aed092",
-      "translationHash": "752f6dc8e241e62585a172e473b41a8a5e318edaa518a105b86d8f35c8dc4a03",
+      "translationHash": "5623b2a4f607b4b65a94526a221eb4099911c7dcdaa3d8bd5d95311545c63d97",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/alfred-adler-individual-psychology-teleology-ar.json",
-      "evidenceHash": "7c442f15f3fb23e365bbe1003ba1b57d13c64f21e9f9db5dd6452e7b6f1093c0",
-      "scopeIncomplete": true
+      "evidenceHash": "98e2e2cff54bf106b7defc85c2165140312527b9420838bbcc8d7cab24365034",
+      "scopeIncomplete": false
     },
     "post/alfred-adler-individual-psychology-teleology/index.en.md": {
       "source": "post/alfred-adler-individual-psychology-teleology/index.md",
