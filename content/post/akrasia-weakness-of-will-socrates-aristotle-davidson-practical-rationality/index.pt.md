@@ -3,6 +3,7 @@ title: "Por que escolhemos o que sabemos ser pior? Akrasia, fraqueza da vontade 
 description: "Uma investigação filosófica e matemática sobre a akrasia (fraqueza da vontade): do intelectualismo socrático no Protágoras, a alma tripartida de Platão e o silogismo prático de Aristóteles aos juízos condicionais de Donald Davidson, às resoluções de Richard Holton, ao desconto hiperbólico V(D)=A/(1+kD) de George Ainslie e ao pré-compromisso de Ulisses em Jon Elster."
 slug: "akrasia-weakness-of-will-socrates-aristotle-davidson-practical-rationality"
 date: "2026-10-14T12:00:00+09:00"
+lastmod: "2026-12-26T15:49:14+09:00"
 image: "eyecatch.jpg"
 categories:
   - "Filosofia"
@@ -88,17 +89,38 @@ O agente acrático conserva a premissa maior universal $U_{\text{reason}}$, mas 
 ## 3. Os juízos condicionais de Davidson e a teoria das resoluções de Holton
 
 ### 3.1 Donald Davidson (1970): A tríade inconsistente
+Em 1970, <strong>Donald Davidson</strong>, no ensaio *How is Weakness of the Will Possible?*, apresentou a <strong>tríade inconsistente (P1, P2, P3)</strong>: três premissas sobre a ação intencional e o raciocínio prático que parecem incompatíveis. Inspirando-se na lógica da confirmação indutiva de Carl Hempel, Davidson distinguiu juízos condicionais de juízos incondicionais.
 
-Em *"How is Weakness of the Will Possible?"* (1970), <strong>Donald Davidson</strong> formula três princípios aparentemente incompatíveis (<strong>P1</strong>: querer fazer $x$ mais do que $y$ implica fazer $x$ intencionalmente; <strong>P2</strong>: julgar $x$ melhor do que $y$ implica querer $x$ mais do que $y$; <strong>P3</strong>: existem ações incontinentes).
+#### A tríade inconsistente (P1, P2, P3)
 
-Inspirando-se na lógica da confirmação probabilística de Carl Hempel, Davidson distingue os <strong>juízos condicionais (*prima facie*)</strong> dos <strong>juízos incondicionais (*all-out*)</strong>:
-1. O <strong>juízo "tudo considerado" (ATC)</strong> em P3 é logicamente um juízo condicional relativo ao conjunto total de razões disponíveis $\mathcal{E} = \{r_1, r_2, \dots, r_n\}$:
+* <strong>Proposição P1 — ligação entre desejo e ação intencional:</strong> se um agente deseja fazer $x$ mais do que $y$ e acredita que pode fazer livremente qualquer uma das duas coisas, então, se realizar uma delas intencionalmente, realizará $x$.
+* <strong>Proposição P2 — ligação entre juízo de valor e desejo:</strong> se um agente julga que é melhor fazer $x$ do que $y$, então deseja fazer $x$ mais do que $y$.
+* <strong>Proposição P3 — existência de ações incontinentes:</strong> há casos em que o agente julga que, considerando todas as coisas, é melhor fazer $x$ do que $y$, mas realiza intencionalmente $y$.
+
+Se P1 e P2 forem verdadeiras, P3 deveria ser falsa: ao julgar $x$ melhor, o agente desejaria mais $x$ e, pela P1, escolheria $x$ ao agir intencionalmente. Contudo, existem ações intencionais contrárias ao melhor juízo. Muitos filósofos tentaram resolver o conflito rejeitando uma das premissas: Sócrates e Richard Hare, por exemplo, negam ou enfraquecem P3; modelos platónicos de uma mente dividida e posições externalistas tendem a separar o juízo de que $x$ é melhor do desejo mais forte por $x$. Davidson sustenta que as três premissas captam verdades importantes e devem ser preservadas. Na sua teoria causal da ação, agir intencionalmente é agir de modo apropriado por razões do agente — pares de crenças e desejos —, e, no contexto prático, julgar que $x$ é melhor do que $y$ está ligado a uma atitude prática mais forte a favor de $x$.
+
+#### A distinção entre juízos condicionais e incondicionais
+
+Davidson usa uma analogia com juízos de probabilidade. Dada a evidência $e_1$ — “o céu está coberto por nuvens escuras” —, a hipótese $H$ — “vai chover em breve” — pode ter probabilidade elevada: $\text{pr}(H,e_1)=0.85$. Se acrescentarmos uma nova evidência $e_2$ — a pressão atmosférica está a subir rapidamente e o vento mudou para um vento norte seco —, a evidência total $e_1 \land e_2$ pode favorecer a hipótese de que não vai chover: $\text{pr}(\neg H,e_1 \land e_2)=0.90$. Não há contradição lógica entre os dois juízos, pois cada um está condicionado por um conjunto diferente de evidências. Da afirmação condicional sobre $H$ perante $e_1$ não se pode destacar, por *modus ponens*, a conclusão incondicional de que $H$ é altamente provável.
+
+Davidson considera que o raciocínio prático tem estrutura semelhante. Cada razão pode apoiar um juízo *prima facie*, isto é, condicional: perante aquela razão específica, uma ação é melhor do que outra.
+
+1. À luz da razão $r_1$ — “amanhã de manhã há uma apresentação importante e a falta de sono prejudicará seriamente o desempenho” —, dormir agora ($x$) é melhor do que continuar a ver o telemóvel ($y$):
+   $$\text{pf}(x \succ y,\; r_1)$$
+2. À luz da razão $r_2$ — “quero muito ver a continuação do vídeo e assisti-la agora será agradável” —, continuar a ver o telemóvel ($y$) é melhor do que dormir agora ($x$):
+   $$\text{pf}(y \succ x,\; r_2)$$
+3. Seja $\mathcal{E}=\{r_1,r_2,\dots,r_n\}$ o conjunto de todas as razões relevantes que o agente reconhece e pode considerar. Mesmo o juízo que pondera todas as coisas continua condicionado pelo conjunto total de razões:
    $$\text{pf}(x \succ y,\; \mathcal{E})$$
-2. Em contrapartida, a intenção final que rege P1 e P2 é um <strong>juízo incondicional (*sans phrase*)</strong>:
-   $$y \succ x$$
+4. Já a intenção que conduz à ação é um juízo final e incondicional, não condicionado por uma razão específica. Neste exemplo, o agente escolhe $y$:
+   $$y \succ x \quad (\text{incondicionalmente, } y \text{ é melhor})$$
 
-Manter simultaneamente $\text{pf}(x \succ y,\; \mathcal{E})$ e $y \succ x$ não gera contradição lógica formal. O agente acrático viola o <strong>princípio da continência (Principle of Continence)</strong> porque, por meio de uma <strong>partição mental (Mental Partitioning)</strong>, o desejo parcial $r_2$ atua como *"uma causa mental que não é uma razão"*.
+Assim, manter ao mesmo tempo o juízo condicional $\text{pf}(x \succ y,\mathcal{E})$ e o juízo incondicional $y \succ x$ não constitui uma contradição formal do tipo $A \land \neg A$. P1 e P2 aplicam-se ao juízo incondicional; em P3, o agente conserva o juízo condicional que considera todas as razões e forma uma intenção incondicional diferente. Esta distinção permite explicar como a incontinência é possível sem abandonar P1 ou P2.
 
+#### O princípio da continência e a partição mental
+
+A ausência de contradição não torna a akrasia racional. Assim como o <strong>princípio da evidência total</strong> de Rudolf Carnap exige que uma crença considere toda a evidência disponível, Davidson chama <strong>princípio da continência</strong> à norma correspondente para a razão prática: agir de acordo com o que se julga melhor à luz de todas as razões relevantes disponíveis, convertendo esse juízo num juízo incondicional. O agente acrático aceita essa norma e conserva $\text{pf}(x \succ y,\mathcal{E})$, mas a razão parcial $r_2$ provoca o juízo incondicional $y \succ x$ sem justificar que uma razão fraca vença o conjunto melhor de razões. Trata-se de uma <strong>causa mental que não é uma razão</strong>.
+
+Para Davidson, o agente pode ter uma razão para fazer $y$, mas não tem uma razão para permitir que essa razão mais fraca vença as razões melhores reunidas em $\mathcal{E}$. Para que essa causa não racional opere dentro da mesma mente, é necessária alguma <strong>partição mental</strong>, semelhante à que aparece na autoilusão: processos distintos podem manter coerência interna, enquanto entre eles ocorre interferência causal, e não uma relação de justificação inferencial.
 ### 3.2 Gary Watson (1977) e Richard Holton (1999)
 
 Enquanto <strong>Gary Watson</strong> rejeita P2 separando o <strong>sistema de valoração ($\text{Val}(x) > \text{Val}(y)$)</strong> do <strong>sistema motivacional ($\text{Mot}(y) > \text{Mot}(x)$)</strong>, <strong>Richard Holton</strong> (1999) mostra que a <strong>fraqueza da vontade</strong> comum é uma falha diacrônica: a <strong>reconsideração precipitada de uma resolução prévia</strong>, a qual combinava uma intenção de primeira ordem com uma metaintenção de *não reabrir a deliberação* sob tentação.
