@@ -48250,7 +48250,7 @@
       "translationHash": "87cd279e30a6fd17faa077f0bebd9481703c8a3b3b9fcee642914d951466c81e",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/central-limit-theorem/review.json",
-      "evidenceHash": "b628581fb53da2a901343ecd89c5a0d52c67170ad8c6a3c241de39a4f1193b89",
+      "evidenceHash": "f2654fe1ba2f368212772e9bbfee853170c659766f21f0e07db5b368a1d2d6ca",
       "scopeIncomplete": true
     },
     "post/cross-site-scripting-xss-csrf-security/index.th.md": {

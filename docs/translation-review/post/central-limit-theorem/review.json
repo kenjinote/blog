@@ -313,9 +313,9 @@
       "summary": "Full-text AI content review of the Thai central limit theorem edition against the current Japanese source. Restored one missing cross-reference and checked mathematical statements, Python, Mermaid structure, terminology, and references. Added the Zenodo archived PDF as a second access route for the Lindeberg 1922 reference after the Springer DOI endpoint returned HTTP 503. Added a Zenodo record/PDF link beside the Lindeberg DOI as an alternative access route after the publisher endpoint returned HTTP 503.",
       "limitations": [
         "AI review; no human or native Thai editor has certified idiom or specialized terminology.",
-        "Isolated Hugo rendering for all 14 article pages succeeded; full-site integration at the current revision and live deployed-page verification remain pending.",
+        "Isolated Hugo rendering for all 14 article pages succeeded; full-site integration at the current revision remains pending.",
         "Browser visual and assistive-technology review were not performed.",
-        "The isolated article build succeeded; full-site integration at the current revision, browser visual/accessibility review, and public deployment verification remain outstanding.",
+        "The public Thai page returned HTTP 200 but lacks the Zenodo alternate link in the reviewed local edition; the reviewed revision is not yet confirmed in production. Post-publication verification remains pending.",
         "The Springer DOI endpoint returned HTTP 503 and direct HEAD on Zenodo returned HTTP 403. A web-retrieved Zenodo record lists the same article and DOI; direct reader availability still needs confirmation."
       ],
       "scopeIncomplete": true,
@@ -335,6 +335,13 @@
         "doi": "https://doi.org/10.1007/BF01494395 returned HTTP 503 after resolving to the Springer backend.",
         "archive": "The Zenodo web record identifies J. W. Lindeberg’s 1922 paper and the same DOI and lists article.pdf. Direct HEAD request to https://zenodo.org/records/2412242 returned HTTP 403.",
         "limitation": "The DOI and archive endpoints rejected direct automated HEAD requests; the Zenodo page was readable through web retrieval. The archive link is included as an alternate route, but direct reader availability remains to be confirmed."
+      },
+      "publicPageVerification": {
+        "checkedAt": "2026-12-26T15:17:13+09:00",
+        "url": "https://kenji.blog/th/p/central-limit-theorem/",
+        "httpStatus": 200,
+        "observed": "The page returned HTML successfully. It did not contain the Zenodo alternate link present in the reviewed local Thai edition, so the reviewed revision is not reflected in the currently served page.",
+        "result": "Pre-publication comparison only; post-publication verification of the reviewed revision remains pending."
       }
     },
     "post/central-limit-theorem/index.zh-tw.md": {
