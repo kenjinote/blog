@@ -3,6 +3,7 @@ title: "¿Calcular sin contar números?: historia, física y renacimiento de las
 description: "Desde el mecanismo de Anticitera, el predictor de mareas de Lord Kelvin y el analizador diferencial de Vannevar Bush hasta los integradores con amplificadores operacionales (Op-Amp), el método bootstrap de Kelvin, el límite de ruido térmico de Johnson-Nyquist y el renacimiento moderno de la computación analógica en memoria (memristores) y fotónica para la IA."
 slug: "analog-computers-operational-amplifiers-differential-equations-continuous-computing"
 date: "2026-10-14T02:00:00+09:00"
+lastmod: 2026-12-26
 image: "eyecatch.jpg"
 categories:
   - "Informática y Ciencia"
@@ -142,9 +143,26 @@ Durante el programa Apolo, las <strong>computadoras híbridas (Hybrid Computers)
 
 ---
 
-## 6. El renacimiento en el siglo XXI: computación en memoria (AIMC), fotónica y chips neuromórficos
+## 6. La edad de oro de los ordenadores híbridos en el programa Apolo
+
+Durante las décadas de 1960 y 1970, los ingenieros aeroespaciales afrontaban un problema de cálculo que ni los equipos puramente analógicos ni los puramente digitales podían resolver por sí solos. Simular en tiempo real la dinámica de vuelo de seis grados de libertad, la vectorización del empuje con motores orientables y las vibraciones estructurales de flexión del Saturn V y del módulo lunar Apolo —para probar a astronautas y equipos reales mediante simulaciones hardware-in-the-loop (HILS)— superaba en varios órdenes de magnitud la capacidad de los grandes ordenadores digitales de la época. En cambio, integrar la trayectoria de navegación translunar a lo largo de 384.400 km exigía precisión digital de 64 bits para evitar que el cálculo pasara a cientos de kilómetros de la Luna.
+
+La solución fue el **ordenador híbrido**: un gran ordenador analógico de estado sólido, como el EAI 8800 o el Beckman 2200, se conectaba a un ordenador digital de alta precisión, como el SDS Sigma 7 o el IBM System/360, mediante convertidores multicanal y rápidos de analógico a digital (ADC) y de digital a analógico (DAC).
+
+1. **Subsistema analógico:** integraba continuamente y en tiempo real las ecuaciones diferenciales rígidas y de alta frecuencia de rotación, la hidráulica de los actuadores y las derivadas de estabilidad aerodinámica.
+2. **Subsistema digital:** calculaba con alta precisión las integrales de navegación orbital, evaluaba tablas aerodinámicas multivariables, gestionaba la lógica de la misión y ajustaba y calibraba automáticamente los potenciómetros analógicos entre simulaciones mediante servos y buses de atenuadores digitales.
+
+## 7. El renacimiento en el siglo XXI: computación en memoria (AIMC), fotónica y chips neuromórficos
 
 Hoy, ante el agotamiento de la ley de Moore y el muro energético del movimiento de datos entre memoria y procesador (<strong>cuello de botella de von Neumann</strong>) en el aprendizaje profundo y los grandes modelos de lenguaje (LLM), la computación analógica vive un renacimiento extraordinario:
 
 - <strong>Computación analógica en memoria (AIMC) con matrices de memristores</strong>: Más del $99\%$ del cómputo en IA consiste en multiplicaciones matriz-vector $y_i = \sum_{j=1}^N W_{ij} x_j$ que solo requieren $4\text{ a }8\text{ bits}$ de precisión. Al almacenar los pesos $W_{ij}$ como conductancias $G_{ij} = 1/R_{ij}$ en una matriz de memristores (ReRAM/PCM), la <strong>ley de Ohm</strong> ($I_{ij} = G_{ij} V_j$) y la <strong>ley de Kirchhoff</strong> ($I_i = \sum_j G_{ij} V_j$) ejecutan toda la multiplicación matricial en nanosegundos en tiempo $O(1)$ directamente dentro de la memoria.
 - <strong>Fotónica de silicio, chips neuromórficos y Neural ODEs</strong>: Los procesadores fotónicos usan interferencia láser en mallas de interferómetros de Mach-Zehnder (MZI) para multiplicar matrices a la velocidad de la luz; los circuitos <strong>neuromórficos subumbral (Subthreshold CMOS)</strong> de Carver Mead emulan directamente las ecuaciones diferenciales de los canales iónicos neuronales, y las <strong>Neural ODEs / redes neuronales líquidas</strong> unen las ecuaciones diferenciales continuas con la inteligencia artificial moderna.
+
+---
+
+## 8. Conclusión: la síntesis del cálculo discreto y continuo
+
+La historia del ordenador analógico nos deja una lección fundamental: **el cálculo no es solo una manipulación abstracta de símbolos discretos; en su raíz, es un proceso físico**.
+
+A mediados del siglo XX, la humanidad renunció a parte del paralelismo natural de las leyes físicas continuas a cambio de la inmunidad al ruido, la programabilidad y una precisión escalable arbitrariamente ($O(b)$) de la lógica digital. En el siglo XXI, ante el coste termodinámico de mover datos que afrontan las arquitecturas digitales, el futuro de la computación de alto rendimiento converge hacia una **nueva síntesis híbrida**: combinar la coordinación lógica robusta y la corrección de errores de los procesadores digitales con el paralelismo físico masivo, continuo y de muy bajo consumo de coprocesadores analógicos electrónicos, neuromórficos y fotónicos.

@@ -3,6 +3,7 @@ title: "Calculer sans compter les chiffres : histoire, physique et renaissance d
 description: "De la machine d'Anticythère, du prédicteur de marées de Lord Kelvin et de l'analyseur différentiel de Vannevar Bush aux intégrateurs à amplificateurs opérationnels (AOP), à la méthode bootstrap de Kelvin, aux limites du bruit thermique de Johnson-Nyquist et à la renaissance moderne du calcul analogique en mémoire (memristors) et photonique pour l'IA."
 slug: "analog-computers-operational-amplifiers-differential-equations-continuous-computing"
 date: "2026-10-14T02:00:00+09:00"
+lastmod: 2026-12-26
 image: "eyecatch.jpg"
 categories:
   - "Informatique & Sciences"
@@ -142,9 +143,26 @@ Lors du programme spatial Apollo, les <strong>calculateurs hybrides (Hybrid Comp
 
 ---
 
-## 6. La renaissance au XXIe siècle : calcul en mémoire (AIMC), photonique et puces neuromorphiques
+## 6. L’âge d’or des ordinateurs hybrides dans le programme Apollo
+
+Dans les années 1960 et 1970, les ingénieurs de l’aérospatiale faisaient face à un problème que ni les machines purement analogiques ni les machines purement numériques ne pouvaient résoudre seules. Simuler en temps réel la dynamique de vol à six degrés de liberté, l’orientation de la poussée par des moteurs montés sur cardan et les vibrations de flexion de la Saturn V et du module lunaire Apollo — afin de tester les astronautes et le matériel réel avec des simulations matérielles en boucle (HILS) — dépassait de plusieurs ordres de grandeur la vitesse des grands ordinateurs numériques de l’époque. À l’inverse, intégrer la trajectoire de navigation translunaire sur 384 400 km exigeait une précision numérique de 64 bits pour éviter de manquer la Lune de plusieurs centaines de kilomètres.
+
+La solution fut l’**ordinateur hybride** : un grand calculateur analogique à semi-conducteurs, tel que l’EAI 8800 ou le Beckman 2200, était relié à un calculateur numérique de haute précision, comme le SDS Sigma 7 ou l’IBM System/360, par des convertisseurs rapides multicanaux analogique-numérique (ADC) et numérique-analogique (DAC).
+
+1. **Sous-système analogique :** il intégrait en continu et en temps réel les équations différentielles raides et à haute fréquence de rotation, l’hydraulique des actionneurs et les dérivées de stabilité aérodynamique.
+2. **Sous-système numérique :** il calculait avec précision les intégrales de navigation orbitale, évaluait des tables aérodynamiques multivariables, gérait la logique de mission et réglait puis étalonnait automatiquement les potentiomètres analogiques entre les simulations, au moyen de servomécanismes et de bus d’atténuateurs numériques.
+
+## 7. La renaissance au XXIe siècle : calcul en mémoire (AIMC), photonique et puces neuromorphiques
 
 Aujourd'hui, face à la fin de la loi de Moore et au mur énergétique du transfert de données mémoire-processeur (<strong>goulot d'étranglement de von Neumann</strong>) dans l'apprentissage profond et les grands modèles de langage (LLM), le calcul analogique connaît une renaissance spectaculaire :
 
 - <strong>Calcul analogique en mémoire (AIMC) à matrices de memristors</strong> : Plus de $99\%$ des calculs d'IA consistent en multiplications matrice-vecteur $y_i = \sum_{j=1}^N W_{ij} x_j$ qui ne requièrent qu'une précision de $4\text{ à }8\text{ bits}$. En stockant les poids $W_{ij}$ sous forme de conductances $G_{ij} = 1/R_{ij}$ dans une grille de memristors (ReRAM/PCM), la <strong>loi d'Ohm</strong> ($I_{ij} = G_{ij} V_j$) et la <strong>loi des nœuds de Kirchhoff</strong> ($I_i = \sum_j G_{ij} V_j$) exécutent la multiplication matricielle entière en quelques nanosecondes en temps $O(1)$ directement dans la mémoire !
 - <strong>Photonique sur silicium, puces neuromorphiques et Neural ODEs</strong> : Les processeurs photoniques utilisent l'interférence laser dans des réseaux d'interféromètres de Mach-Zehnder (MZI) pour calculer à la vitesse de la lumière ; les circuits <strong>neuromorphiques sous le seuil (Subthreshold CMOS)</strong> de Carver Mead exploitent la physique exponentielle des transistors pour émuler directement les équations différentielles des neurones biologiques, tandis que les <strong>Neural ODEs et réseaux liquides</strong> réconcilient équations différentielles continues et intelligence artificielle moderne.
+
+---
+
+## 8. Conclusion : la synthèse du calcul discret et continu
+
+L’histoire de l’ordinateur analogique nous enseigne une idée fondamentale : **le calcul n’est pas seulement une manipulation abstraite de symboles discrets ; à sa racine, c’est un processus physique**.
+
+Au milieu du XXe siècle, l’humanité a renoncé au parallélisme naturel des lois physiques continues en échange de l’immunité au bruit, de la programmabilité et d’une précision extensible à volonté ($O(b)$) de la logique numérique. Au XXIe siècle, alors que les architectures numériques se heurtent au coût thermodynamique du déplacement des données, l’avenir du calcul haute performance converge vers une **nouvelle synthèse hybride** : associer la coordination logique robuste et la correction d’erreurs des processeurs numériques au parallélisme physique massif, continu et économe en énergie de coprocesseurs analogiques électroniques, neuromorphiques et photoniques.

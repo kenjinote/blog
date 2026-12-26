@@ -3,6 +3,7 @@ title: "Menghitung Tanpa Membilang Angka: Sejarah, Fisika, dan Kebangkitan Kompu
 description: "Dari mekanisme Antikythera, mesin prediksi pasang surut Lord Kelvin, dan penganalisis diferensial Vannevar Bush hingga integrator penguat operasional (Op-Amp), metode bootstrap umpan balik Kelvin, batas derau termal Johnson-Nyquist, serta kebangkitan komputasi analog dalam-memori (memristor) dan fotonik untuk AI."
 slug: "analog-computers-operational-amplifiers-differential-equations-continuous-computing"
 date: "2026-10-14T02:00:00+09:00"
+lastmod: 2026-12-26
 image: "eyecatch.jpg"
 categories:
   - "Ilmu Komputer & Sains"
@@ -142,9 +143,26 @@ Dalam program luar angkasa Apollo, <strong>Komputer Hibrida (Hybrid Computers)</
 
 ---
 
-## 6. Kebangkitan Abad ke-21: Komputasi Dalam-Memori (AIMC), Fotonika, dan Chip Neuromorfik
+## 6. Masa keemasan komputer hibrida dalam program Apollo
+
+Pada 1960-an dan 1970-an, para insinyur kedirgantaraan menghadapi persoalan komputasi yang tidak dapat diselesaikan sendirian oleh mesin analog murni maupun digital murni. Simulasi waktu nyata atas dinamika penerbangan enam derajat kebebasan (6-DoF), pengarah vektor dorong roket bergimbal, serta getaran lentur struktur Saturn V dan Modul Lunar Apollo—agar astronaut dan perangkat keras penerbangan sungguhan dapat diuji melalui simulasi hardware-in-the-loop (HILS)—melampaui kecepatan komputer mainframe digital era 1960-an dengan selisih beberapa orde besaran. Sebaliknya, integrasi lintasan navigasi transbulan sejauh 384.400 km membutuhkan presisi digital 64-bit agar perhitungan tidak meleset ratusan kilometer dari Bulan.
+
+Solusinya adalah **komputer hibrida**: komputer analog solid-state berskala besar seperti EAI 8800 atau Beckman 2200 dihubungkan dengan komputer digital presisi tinggi seperti SDS Sigma 7 atau IBM System/360 melalui konverter analog-ke-digital (ADC) dan digital-ke-analog (DAC) multikanal berkecepatan tinggi.
+
+1. **Subsistem analog** mengintegrasikan persamaan diferensial rotasi berfrekuensi tinggi dan kaku, hidraulika aktuator, serta turunan kestabilan aerodinamika secara kontinu dan waktu nyata.
+2. **Subsistem digital** menghitung integral navigasi orbit dengan presisi tinggi, mengevaluasi tabel aerodinamika multivariabel, mengelola logika misi, serta mengatur dan mengalibrasi potensiometer analog secara otomatis di antara simulasi melalui servo-set dan bus attenuator digital.
+
+## 7. Kebangkitan Abad ke-21: Komputasi Dalam-Memori (AIMC), Fotonika, dan Chip Neuromorfik
 
 Kini, saat Hukum Moore mendekati batas atomik dan model kecerdasan buatan (*Deep Learning* & LLM) menghadapi krisis energi akibat perpindahan data antara memori dan prosesor (<strong>kemacetan von Neumann</strong>), komputasi analog bangkit kembali secara spektakuler:
 
 - <strong>Analog In-Memory Computing (AIMC) dengan Crossbar Memristor</strong>: Lebih dari $99\%$ beban komputasi AI adalah perkalian matriks-vektor $y_i = \sum_{j=1}^N W_{ij} x_j$ yang hanya membutuhkan presisi rendah $4\text{–}8\text{ bit}$. Dengan menyimpan bobot $W_{ij}$ sebagai konduktansi $G_{ij} = 1/R_{ij}$ pada susunan memristor (ReRAM/PCM), <strong>Hukum Ohm</strong> ($I_{ij} = G_{ij} V_j$) dan <strong>Hukum Arus Kirchhoff</strong> ($I_i = \sum_j G_{ij} V_j$) mengeksekusi seluruh perkalian matriks dalam hitungan nanodetik dalam waktu $O(1)$ langsung di dalam sel memori!
 - <strong>Fotonika Silikon, Chip Neuromorfik, dan Neural ODE</strong>: Prosesor fotonik memanfaatkan interferensi laser pada jejaring interferometer Mach-Zehnder (MZI) untuk mengalikan matriks dengan kecepatan cahaya; rangkaian <strong>CMOS sub-ambang neuromorfik</strong> gagasan Carver Mead meniru langsung persamaan diferensial kanal ion neuron biologis, sementara <strong>Neural ODEs dan Liquid Neural Networks</strong> menyatukan kembali persamaan diferensial waktu-kontinu dengan kecerdasan buatan modern.
+
+---
+
+## 8. Kesimpulan: sintesis komputasi diskret dan kontinu
+
+Kisah komputer analog mengajarkan pelajaran mendasar: **komputasi bukan sekadar manipulasi abstrak atas simbol diskret; pada dasarnya, komputasi adalah proses fisik**.
+
+Pada pertengahan abad ke-20, manusia menukar sebagian paralelisme alami hukum fisika kontinu dengan ketahanan terhadap derau, kemampuan diprogram, dan presisi logika digital yang dapat diskalakan sebarang ($O(b)$). Kini pada abad ke-21, ketika arsitektur digital menghadapi biaya termodinamika pemindahan data, masa depan komputasi berkinerja tinggi bergerak menuju **sintesis hibrida baru**: menggabungkan orkestrasi logis dan koreksi kesalahan yang andal dari prosesor digital dengan paralelisme fisik masif, kontinu, dan hemat energi dari koprosesor analog elektronik, neuromorfik, dan fotonik.
