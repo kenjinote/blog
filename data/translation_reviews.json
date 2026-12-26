@@ -48275,13 +48275,13 @@
     },
     "post/biography-sun-tzu/index.th.md": {
       "source": "post/biography-sun-tzu/index.md",
-      "reviewedAt": "2026-11-28",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
-      "sourceHash": "0a15de18863aab1e5e48d309f3312d79a8b14254573a28a415435db60fdb2218",
-      "translationHash": "b91b444194aa299b343e535cdff895d6dd63651d04b962782fcae969612e8077",
+      "sourceHash": "398555108bcd1a6b60fdf0cd585c87312c34a0555b017580ead59a7b18ef86ad",
+      "translationHash": "70515c162ac73a43afd7a008cd8f9c1ed6416c797510c0982e9cf90b5a44ba8c",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/biography-sun-tzu/index.th.json",
-      "evidenceHash": "9958cf410bd93cef73cf7125e6cdbcf2cc888f735ea6f5eeab913dfbfe1ab2eb",
+      "evidenceHash": "ee7b6099cafa55ed2b1bbfd5a9690f01b037e9d96f1ed76ab2fb2b47293f8e4b",
       "scopeIncomplete": true
     },
     "post/ソースコードの行数/index.ar.md": {
