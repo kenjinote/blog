@@ -1,6 +1,6 @@
 ---
-title: "Brettspiele & KI: Schachregeln, strategische Muster und die Entwicklung von Deep Blue bis AlphaZero"
-description: "Erfahren Sie die Geschichte der Schach-KI: von der Shannon-Zahl und Minimax-Suche über den Triumph von Deep Blue 1997 bis zu AlphaZero und Stockfish NNUE."
+title: "Brettspiele und KI: Schach von Deep Blue bis heute"
+description: "Ein Überblick über Schachregeln und Komplexität sowie die Ansätze von Deep Blue, AlphaZero und Stockfish – mit Einordnung der berichteten Zahlen und Vergleiche."
 slug: "ai-chess"
 date: "2026-09-24T19:44:38+09:00"
 image: "eyecatch.jpg"
@@ -9,110 +9,100 @@ categories: ["ai", "gaming"]
 tags: ["Chess", "Deep Blue", "Artificial Intelligence"]
 ---
 
-# Brettspiele & KI: Schachregeln, strategische Muster und die Entwicklung von Deep Blue bis AlphaZero
+# Brettspiele und KI: Schach von Deep Blue bis heute
 
-In der Geschichte der Künstlichen Intelligenz (KI) dienten Brettspiele seit jeher als „Taufliege der KI-Forschung“: ein streng abgegrenztes, formales Labor, um die Mechanismen menschlicher Intelligenz zu entschlüsseln und neue Algorithmen zu erproben. Unter allen klassischen Spielen nimmt das Schachspiel eine herausragende Stellung ein. Als eines der weltweit meistgespielten Strategiespiele trieb Schach fundamentale Meilensteine der Informatik voran.
+Brettspiele werden in der KI-Forschung seit Langem genutzt, um Suche und Entscheidungsfindung zu untersuchen. Schach ist ein deterministisches Nullsummenspiel für zwei Personen mit vollständiger Information und war ein wichtiges Thema in der Geschichte der KI. Dieser Beitrag erläutert Grundregeln und strategische Spielphasen und vergleicht anhand von Primärquellen die unterschiedlichen Ansätze von Deep Blue, AlphaZero und Stockfish.
 
-Dieser Beitrag vermittelt eine fundierte Übersicht über die Grundregeln des Schachs, die Komplexität seines Spielbaums, strategische Muster sowie den epochalen Weg von Claude Shannons theoretischen Grundlagen über den historischen Sieg von IBMs Deep Blue 1997 bis hin zur Selbstlern-Revolution von AlphaZero und modernen hybriden Engines wie Stockfish NNUE.
+## 1. Schachregeln und Spielstruktur
 
-## 1. Grundregeln und Spielbaum-Komplexität des Schachs
+Schach wird auf einem Brett mit 8 × 8 Feldern gespielt. Beide Seiten beginnen mit 16 Figuren; Weiß zieht zuerst. Ziel ist es, den gegnerischen König mattzusetzen: Er steht im Angriff und es gibt keinen legalen Zug, der die Bedrohung beseitigt.
 
-Schach ist ein deterministisches, endliches Nullsummenspiel mit vollständiger Information für zwei Spieler. Gespielt wird auf einem quadratischen Brett mit 64 Feldern ($8 \times 8$) in abwechselnd hellen und dunklen Farben. Jeder Spieler führt eine Armee von 16 Figuren (Weiß zieht zuerst), mit dem Ziel, den gegnerischen König unausweichlich anzugreifen: das **Schachmatt (Checkmate)**.
+### Figuren und Zugregeln
+Es gibt sechs Figurenarten mit unterschiedlichen Zugregeln:
+- **König**: Zieht ein Feld in jede Richtung, darf aber kein von einer gegnerischen Figur angegriffenes Feld betreten.
+- **Dame**: Zieht beliebig weit waagerecht, senkrecht oder diagonal, sofern der Weg frei ist.
+- **Turm**: Zieht beliebig weit waagerecht oder senkrecht auf freiem Weg.
+- **Läufer**: Zieht beliebig weit diagonal auf freiem Weg.
+- **Springer**: Zieht zwei Felder waagerecht oder senkrecht und dann ein Feld im rechten Winkel. Er kann andere Figuren überspringen.
+- **Bauer**: Zieht ein Feld vorwärts oder, wenn erlaubt, vom Ausgangsfeld zwei Felder. Er schlägt ein Feld diagonal nach vorn. Sonderregeln sind en passant und die Umwandlung auf der letzten Reihe in Dame, Turm, Läufer oder Springer.
 
-### Figurenarten und Zuggeometrie
-Das Spiel umfasst sechs Figurenarten mit spezifischen Bewegungsregeln:
-- **König (King)**: Zieht ein Feld in jede Richtung; fällt der König, ist das Spiel verloren.
-- **Dame (Queen)**: Die stärkste Figur; zieht horizontal, vertikal und diagonal beliebig viele freie Felder.
-- **Turm (Rook)**: Zieht horizontal und vertikal entlang von Reihen und Linien.
-- **Läufer (Bishop)**: Zieht ausschließlich diagonal und bleibt dauerhaft an seine Feldfarbe gebunden.
-- **Springer (Knight)**: Zieht in L-Form (zwei Felder geradeaus, ein Feld quer); als einzige Figur kann er andere Figuren überspringen.
-- **Bauer (Pawn)**: Zieht ein Feld vorwärts (im ersten Zug wahlweise zwei Felder) und schlägt diagonal. Besitzt Spezialregeln wie das Schlagen en passant und die Bauernumwandlung (Promotion) auf der achten Reihe.
-
-### Die drei Phasen einer Partie
-Eine Schachpartie gliedert sich klassisch in drei Phasen:
+### Die drei Spielphasen
 
 ```mermaid
 flowchart TD
-    Opening["Die Eröffnung (Phase 1)\nFigurenentwicklung, Zentrumskontrolle & Königssicherheit per Rochade"] --> Middlegame["Das Mittelspiel (Phase 2)\nTaktische Gefechte, Bauernstrukturen & strategische Manöver"]
-    Middlegame --> Endgame["Das Endspiel (Phase 3)\nPräzise Berechnung, Bauernumwandlung & aktive Königsführung"]
+    Opening["Eröffnung (Phase 1)\nFiguren entwickeln, Zentrum umkämpfen, König sichern"] --> Middlegame["Mittelspiel (Phase 2)\nTaktik, positionelle Pläne und Bauernvorstöße"]
+    Middlegame --> Endgame["Endspiel (Phase 3)\nUmwandlung, aktive Könige und genaues Berechnen"]
 ```
 
-1. **Die Eröffnung (Opening)**: Schnelle Entwicklung der Leichtfiguren, Kampf um die vier Zentrumsfelder ($d4, e4, d5, e5$) und Sicherung des Königs durch die Rochade. Menschliche Großmeister haben im Laufe der Jahrhunderte ein gewaltiges Eröffnungsrepertoire (ECO-Klassifikation) geschaffen.
-2. **Das Mittelspiel (Middlegame)**: Nach Abschluss der Entwicklung entbrennt der Kampf. Diese Phase erfordert das harmonische Zusammenspiel aus positionellem Verständnis (Bauernketten, offene Linien, Vorposten) und taktischen Wendungen (Fesselungen, Gabeln, Figurenopfer).
-3. **Das Endspiel (Endgame)**: Die meisten Schwer- und Leichtfiguren wurden abgetauscht. Das Rennen um die Bauernumwandlung entscheidet die Partie; hier zählt exakteste Berechnung, da ein einziges Tempo über Sieg oder Remis entscheidet.
+1. **Eröffnung**: Die Figuren werden entwickelt, zentrale Felder wie d4, e4, d5 und e5 umkämpft und der König häufig durch die Rochade gesichert. Über Jahrhunderte ist eine umfangreiche Eröffnungstheorie entstanden.
+2. **Mittelspiel**: Die entwickelten Figuren treten gegeneinander an. Stellungspläne zu Bauernstruktur, Vorposten und schwachen Feldern verbinden sich mit Taktiken wie Kombinationen und Opfern.
+3. **Endspiel**: Viele Figuren sind abgetauscht. Bauern und aktive Könige werden besonders wichtig; eine Umwandlung kann die Partie entscheiden.
 
-### Die Spielbaum-Komplexität: Die Shannon-Zahl
+### Spielbaumkomplexität: Shannons Schätzung
 
-Wie gewaltig die rechnerische Herausforderung des Schachs für Computer ist, verdeutlicht die 1950 von Claude Shannon berechnete Zahl möglicher Zugfolgen – die **Shannon-Zahl**:
+In einer Arbeit von 1950 schätzte Claude Shannon mit einer durchschnittlichen Zahl möglicher Züge die Zahl der Varianten im Spielbaum ab der Anfangsstellung auf etwa $10^{120}$. Das ist eine Schätzung und keine Zählung tatsächlich gespielter Partien. Die Arbeit nennt außerdem eine vereinfachte Schätzung von etwa $10^{43}$ möglichen Figurenanordnungen. Eine vollständige Schachstellung enthält weitere Informationen, etwa wer am Zug ist sowie Rochade- und En-passant-Rechte.
 
-$$ \text{Spielbaum-Komplexität} \approx 10^{120} $$
+Diese Schätzungen veranschaulichen, warum eine vollständige Suche praktisch nicht durchführbar ist. Sie beweisen nicht mathematisch, dass Schach unlösbar wäre.
 
-Die Gesamtzahl aller theoretisch möglichen, legalen Brettstellungen (Zustandsraum-Komplexität) wird auf etwa geschätzt:
+## 2. Strategische Muster und menschliches Urteilsvermögen
 
-$$ \text{Zustandsraum-Komplexität} \approx 10^{43} \sim 10^{47} $$
+Wie gehen Menschen mit der großen Zahl möglicher Züge um? Erfahrung und Mustererkennung helfen, relevante Pläne und Kandidatenzüge zu finden, ohne jede legale Fortsetzung zu untersuchen.
 
-Verglichen mit der geschätzten Anzahl aller Atome im beobachtbaren Universum (rund $10^{80}$) belegt die Shannon-Zahl unmissverständlich: **Schach kann niemals durch vollständiges Durchrechnen aller Züge (Brute-Force) gelöst werden**. Intelligente Programme müssen den Suchbaum drastisch beschneiden.
+Schachstrategie verbindet zwei Dimensionen:
+- **Taktik**: Kurze, erzwungene Zugfolgen, die Material gewinnen oder zum Matt führen können. Häufige Motive sind Fesselung, Gabel, Spieß, Abzug und Ablenkung.
+- **Positionsspiel**: Langfristige Pläne zu Bauernstruktur, Vorposten, offenen Linien, Läuferpaar und Königssicherheit.
 
-## 2. Strategische Muster und menschliche Großmeister-Intuition
+Über einen großen Teil der Geschichte der Schach-KI versuchte die Forschung, Suche mit einer Bewertung positioneller Merkmale zu verbinden.
 
-Wie bewältigen menschliche Großmeister diese kombinatorische Explosion? Die Kognitionspsychologie (u. a. Herbert Simon) zeigte, dass dies auf **Mustererkennung (Pattern Recognition) und Chunking** beruht.
+## 3. Deep Blue: Suche und Spezialhardware
 
-Großmeister berechnen nicht jeden Zug: Sie erfassen Stellungsbilder intuitiv in Sinnzusammenhängen. Sie blenden 98 % aller legalen Züge unbewusst aus und vertiefen ihre Analyse nur auf zwei oder drei vielversprechende Varianten.
+Frühe Schachprogramme nutzten den **Minimax-Algorithmus** und **Alpha-Beta-Pruning** – eine Optimierung, die Zweige überspringt, die das Ergebnis nicht beeinflussen können – zusammen mit einer **Bewertungsfunktion** für Stellungen. Diese Verfahren gehören zur Familie der [Suchalgorithmen](/p/search-algorithms-linear-binary-hash-table-principles/).
 
-Das schachliche Denken vereint zwei Dimensionen:
-- **Taktik (Tactics)**: Kurzfristige Forcierserien zur Materialgewinnung oder Mattführung (Fesselung, Spieß, Abzugsschach).
-- **Positionsspiel (Positional Play)**: Langfristige Pläne wie die Schwächung der gegnerischen Bauernstruktur, Raumgewinn oder die Kontrolle strategischer Vorposten.
+### Deep Blues Aufbau
 
-Über Jahrzehnte bestand das Kernziel der KI-Forschung darin, diesen Sinn für Harmonie und Stellungsvorteile in Algorithmen zu fassen.
+1997 besiegte IBMs Deep Blue den amtierenden Weltmeister Garri Kasparow in einem Wettkampf über sechs Partien mit 3,5 zu 2,5. Es war der erste Computer, der einen amtierenden Weltmeister in einem Wettkampf unter üblichen Turnierbedingungen besiegte.
 
-## 3. Der Schock von Deep Blue: Die Ära der Rechenkraft
+Deep Blue kombinierte einen Parallelcomputer mit speziellen Schachchips und durchsuchte im Durchschnitt etwa 200 Millionen Stellungen pro Sekunde. Dazu kamen eine von Menschen entworfene Bewertungsfunktion, eine Eröffnungsdatenbank und Endspieldatenbanken. Das System verband umfangreiche Suche mit spezialisierter Bewertung und gespeichertem Schachwissen.
 
-Frühe Schachprogramme basierten auf dem **Minimax-Algorithmus**, der **Alpha-Beta-Suche (Alpha-Beta Pruning)** und einer manuell programmierten **Bewertungsfunktion (Evaluation Function)**, die Figurenwerte und Mobilität gewichtete.
+### Was das Ergebnis zeigte – und was nicht
 
-### Die Architektur von Deep Blue
-Im Mai 1997 besiegte der von IBM entwickelte Supercomputer **Deep Blue** den amtierenden Weltmeister Garry Kasparov in einem Sechs-Partien-Wettkampf mit $3\frac{1}{2} : 2\frac{1}{2}$ – ein globales Medienereignis.
+Der Wettkampf zeigte die Leistungsfähigkeit eines Computers in einer bestimmten Spielumgebung. Deep Blue lernte seine Spielstrategie nicht durch Selbstpartien, sondern kombinierte Suche, menschlich entworfene Bewertung und Spezialhardware. Ein Schachsieg ist nicht mit allgemeiner Intelligenz gleichzusetzen.
 
-Deep Blues Stärke basierte auf extremer Brute-Force-Hardware-Leistung:
-- **Spezialprozessoren**: Ein IBM RS/6000 SP Supercomputer mit 30 Rechenknoten und 480 eigens gefertigten VLSI-Schachchips.
-- **Berechnungsgeschwindigkeit**: Evaluierung von über **200 Millionen Stellungen pro Sekunde**, standardmäßig 6 bis 8 Züge im Voraus, in taktischen Zwangslagen über 20 Züge tief.
-- **Großmeister-Wissen**: Die Bewertungsfunktion enthielt tausende manuell kalibrierte Parameter, ergänzt durch eine Eröffnungsbibliothek mit Hunderttausenden Partien und Endspieldatenbanken für 5 Figuren.
+## 4. AlphaZeros anderer Ansatz
 
-### Bedeutung und Grenzen
-Kasparovs Niederlage galt als Zeitenwende. Doch Informatiker erkannten: Deep Blue dachte nicht im eigentlichen Sinne; er verstand kein Schach, sondern rechnete Variantenbäume in unvorstellbarer Geschwindigkeit durch. Es war der Triumph spezialisierter Ingenieurskunst, aber noch keine allgemeine lernfähige KI.
+Nach Deep Blue wurde weiter erforscht, wie neuronale Netze und bestärkendes Lernen mit Suche kombiniert werden können. AlphaZero ist ein Beispiel dafür.
 
-## 4. Der Paradigmenwechsel: AlphaZero
+Die AlphaZero-Arbeit von 2017 berichtete in einer Auswertung über 100 Partien gegen Stockfish von 28 Siegen, 72 Remis und keiner Niederlage für AlphaZero. Beide Programme hatten eine Minute pro Zug. AlphaZero lief auf einem Rechner mit vier TPUs; Stockfish verwendete 64 Threads und einen 1-GB-Hash. Der Vergleich gilt für die konkreten Versuchsbedingungen der Arbeit und lässt sich nicht unverändert auf andere Hardware oder Bedenkzeiten übertragen.
 
-Zwanzig Jahre lang dominierten verfeinerte Alpha-Beta-Engines auf Standardprozessoren (wie Stockfish). Doch im Dezember 2017 erschütterte Google DeepMind mit **AlphaZero** die Schachwelt.
+### Funktionsweise von AlphaZero
 
-In einem 100-Partien-Wettkampf gegen das damals weltweit stärkste Programm Stockfish 8 siegte AlphaZero überlegen mit 28 Siegen, 72 Remis und **null Niederlagen**.
+AlphaZero erhielt die Spielregeln, aber kein spezifisches menschliches Schachwissen. Durch bestärkendes Lernen aus Selbstpartien lernte es eine Zugpolitik und eine Stellungsbewertung.
 
-### Der algorithmische Durchbruch von AlphaZero
-AlphaZero brach radikal mit allen bisherigen Prinzipien:
+1. **Lernen durch Selbstpartien**: Das System lernte aus vielen Partien gegen sich selbst und aktualisierte Politik- und Wertschätzungen anhand der Ergebnisse.
+2. **Neuronale Netze und Suche**: Das Netz schätzte den Wert einer Stellung und eine Politik aussichtsreicher Züge, die die Suche leitete. Unter den Bedingungen der Arbeit durchsuchte AlphaZero etwa 80.000 Stellungen pro Sekunde, Stockfish etwa 70 Millionen. Das sind experimentelle Suchraten und bedeuten nicht, dass das System wie ein Mensch denkt.
+3. **Monte-Carlo-Baumsuche (MCTS)**: Sie kombiniert Politik- und Wertschätzungen und priorisiert aussichtsreiche Zweige. Ergebnisse hängen unter anderem von Netz, Hardware und Suchzeit ab.
 
-1. **Tabula-Rasa-Lernen**: AlphaZero erhielt weder Eröffnungsbücher noch Endspieldatenbanken oder menschliche Meisterpartien – lediglich die Grundregeln des Spiels.
-2. **Selbstspiel (Self-Play)**: Durch Millionen Partien gegen sich selbst lernte das System durch bestärkendes Lernen (Reinforcement Learning) innerhalb weniger Stunden die Prinzipien der Schachtheorie aus dem Nichts.
-3. **Duale tiefe neuronale Netze**: Ein tiefes Convolutional Neural Network liefert simultan die Zugbewertung (**Policy**, welche Züge vielversprechend sind) und die Stellungseinschätzung (**Value**, Siegwahrscheinlichkeit).
-4. **Monte-Carlo-Baumsuche (MCTS)**: Während Stockfish 8 rund 60 Millionen Stellungen pro Sekunde analysierte, prüfte AlphaZero lediglich etwa **60.000 Stellungen pro Sekunde**. Geleitet von neuronaler Intuition berechnete es nur hochrelevante Äste – ganz ähnlich einem menschlichen Großmeister.
+AlphaZeros Partien enthielten Züge, die Figurenaktivität und positionelle Faktoren betonten. Das zog die Aufmerksamkeit von Forschenden und Schachspielenden auf sich. Einzelne Züge sind als Ergebnis von Lernen und Suche zu verstehen, nicht als Beleg für menschliche Intuition oder eine allgemeingültige strategische Regel.
 
-AlphaZeros Spielweise verblüffte die Fachwelt: Es opferte scheinbar mühelos Bauern oder Figuren für langfristige Aktivität und Raumvorteile. Großmeister beschrieben seinen Stil als „überirdisch schön“.
+## 5. Moderne Engines und Stockfish
 
-## 5. Moderne hybride Schach-KI: Stockfish NNUE
+AlphaZeros Ergebnisse machten suchbasierte Engines nicht überflüssig. Stockfish kombiniert weiterhin Alpha-Beta-Suche mit neuronaler Stellungsbewertung.
 
-AlphaZero bewies die Überlegenheit neuronaler Stellungsbewertung, benötigte jedoch gewaltige Google-TPU-Rechenzentren. Die Open-Source-Gemeinschaft schuf daraufhin eine geniale Synthese: **NNUE (Efficiently Updatable Neural Network)**.
+Stockfish 12 führte 2020 die NNUE-Bewertung ein und verband sie mit Alpha-Beta-Suche. Im September 2026 kündigte Stockfish 19 das Netz SFNNv16 und Änderungen an den Trainingsmethoden an. Stockfish gehört weiterhin zu den stärksten Engines; die Rangfolge hängt jedoch von Wettbewerbsbedingungen und Hardware ab. Auch die pauschale Behauptung, NNUE sei reinem Deep Learning immer überlegen, ist nicht gerechtfertigt.
 
-Ursprünglich im Shogi entwickelt, wurde NNUE 2020 in Stockfish 12 integriert:
-- Es ersetzt alte handgeschriebene Bewertungsfunktionen durch ein kompaktes neuronales Netz, das auf Millionen Stellungen trainiert wurde.
-- Dank optimierter CPU-Vektorbefehle aktualisiert sich das Netz extrem schnell während der Alpha-Beta-Suche, was tiefste Suchtiefen mit feinster neuronaler Intuition verbindet.
+## 6. Fazit: Menschen und Schach-Engines
 
-Aktuelle Versionen wie **Stockfish 16+ NNUE** erreichen Elo-Werte von über **3500**, weit jenseits des menschlichen Rekords (Magnus Carlsen ca. 2882 Elo).
+Die Schach-KI entwickelte sich über unterschiedliche Ansätze: von Suche mit menschlich entworfenen Bewertungsfunktionen bis zu Systemen, die Lernen aus Selbstpartien, neuronale Netze und Suche verbinden.
 
-## 6. Fazit: Die Koevolution von Mensch und Maschine
+Engines werden zur Analyse von Partien und zum Studium von Eröffnungen eingesetzt. Ihre Analyse kann die Forschung unterstützen, ersetzt menschliches Können oder Verständnis aber nicht automatisch. Kandidatenzüge sollten mit Blick auf Bedenkzeit, Einstellungen und Bewertung der Engine eingeordnet werden.
 
-Die Evolution der Schach-KI entwickelte sich vom regelbasierten Formalismus über rohe Rechenkraft bis hin zum autonomen Deep Learning.
+Suche, bestärkendes Lernen und neuronale Netze aus der Spiele-KI haben Anwendungen in anderen Bereichen. Schachergebnisse lassen sich jedoch nicht unmittelbar auf Wirkstoffentwicklung oder Wettervorhersage übertragen; jedes Fachgebiet benötigt eigene Daten, Ziele und Prüfmethoden.
 
-Heute ist die KI kein Gegner mehr, sondern ein unersetzlicher Partner:
-- Großmeister nutzen neuronale Engines täglich zur Eröffnungsvorbereitung und Fehleranalyse.
-- Ungewöhnliche Züge (wie das Vorrücken von Randbauern $h4/a4$), die früher als fehlerhaft galten, wurden durch KI neu belebt.
-- Die im Schach gereiften Methoden (MCTS, Reinforcement Learning) revolutionieren heute Proteinfaltung (AlphaFold), Materialforschung und logistische Optimierungsprozesse.
+## 7. Quellen
 
-Auf den 64 Feldern des Schachbretts haben Mensch und Maschine gemeinsam neue Horizonte des Denkens erschlossen.
+- [FIDE Laws of Chess](https://handbook.fide.com/chapter/E012023)
+- [Claude Shannon, „Programming a Computer for Playing Chess“ (1950)](https://people.math.harvard.edu/~knill/various/queengambit/shannon_chess.pdf)
+- [IBM: Deep Blue](https://www.ibm.com/history/deep-blue)
+- [Silver et al., „Mastering Chess and Shogi by Self-Play with a General Reinforcement Learning Algorithm“](https://arxiv.org/abs/1712.01815)
+- [Stockfish 12: Einführung von NNUE](https://stockfishchess.org/blog/2020/stockfish-12/)
+- [Veröffentlichung von Stockfish 19](https://stockfishchess.org/blog/2026/stockfish-19/)
