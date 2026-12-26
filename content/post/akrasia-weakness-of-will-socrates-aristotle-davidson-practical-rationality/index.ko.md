@@ -102,6 +102,22 @@ flowchart TD
 * <strong>게리 왓슨(Gary Watson)</strong>은 데이비슨의 P2를 기각하고 <strong>평가 체계($\text{Val}(x) > \text{Val}(y)$)</strong>와 <strong>동기부여 체계($\text{Mot}(y) > \text{Mot}(x)$)</strong>를 분리했다.
 * <strong>리처드 홀턴(Richard Holton, 1999)</strong>은 일상적 의미의 <strong>‘의지박약’</strong>이 공시적 아크라시아가 아니라 <strong>사전에 내린 ‘결심(Resolution)’을 유혹 앞에서 너무 쉽게 재고(reconsider)하고 철회하는 통시적 실패</strong>임을 밝혔다. 결심은 (1) $x$를 하겠다는 1차 의도와 (2) 유혹이 와도 이를 다시 계산하거나 재심의하지 않겠다는 2차 메타 의도의 결합이기 때문이다.
 
+### 3.3 홀턴의 구분: 아크라시아와 의지박약
+
+홀턴은 지금의 최선 판단을 거스르는 행동과 이전에 세운 결심을 쉽게 포기하는 행동을 구별한다. 유혹이 닥친 뒤 판단 자체를 바꾸면 그 순간의 공시적 아크라시아는 아니지만, 평정할 때 세운 결심을 쉽게 재고했다면 의지박약일 수 있다. 반대로 도덕적 판단에 어긋나게 행동하더라도 이전 결심을 깨뜨리지 않은 경우가 있다.
+
+| 유형 | 현재 최선 판단의 위반(아크라시아) | 이전 결심의 성급한 포기(홀턴의 의지박약) | 예시 |
+| :--- | :--- | :--- | :--- |
+| 고전적 중첩 사례 | 있음: $x \succ y$라고 판단하면서 $y$를 행함 | 있음: $x$를 하겠다는 결심을 어김 | 밤늦게 휴대전화를 보지 않겠다고 결심했지만, 좋지 않은 선택임을 알면서도 봄. |
+| 아크라시아 없는 의지박약 | 없음: 유혹의 순간 판단이 $y \succ x$로 바뀜 | 있음: $x$에 대한 결심을 쉽게 재고하고 포기함 | 금연을 결심한 사람이 사교 모임에서 판단을 바꾸어 담배를 피움. |
+| 의지박약 없는 아크라시아 | 있음: 도덕적 판단에 반해 행동함 | 없음: 깨뜨린 이전 결심이 없음 | 조너선 베넷의 해석에서 허클베리 핀은 당시 사회의 왜곡된 도덕에 따라 짐을 밀고하는 것이 옳다고 여기지만, 우정 때문에 밀고하지 않음. |
+
+### 3.4 로티와 멜리: 실천적 추론의 단절과 주의의 역할
+
+<strong>아멜리 옥센버그 로티</strong>는 1980년 논문 “Where Does the Akratic Break Take Place?”에서 아크라시아가 실천적 추론의 여러 단계에서 생길 수 있다고 설명한다. 일반적 가치에 대한 헌신, 구체적 상황의 해석, 결정과 의도의 형성, 또는 결정에서 실제 신체 행동으로 옮겨 가는 단계가 그 예다.
+
+<strong>알프레드 멜리</strong>는 비합리성과 자기통제의 후퇴에 관한 저작(1987, 2012)에서 데이비드슨과 왓슨의 논의를 인지심리학과 연결했다. 여기에는 월터 미셸의 ‘뜨거운/차가운(Hot/Cool)’ 표상 구분도 포함된다. 이유에 대한 평가가 그와 같은 강도의 동기로 자동 전환되는 것은 아니다. 보상이 가까이 있다는 지각과 그 보상에 주의를 집중하는 일이 욕구를 더 강하게 만들 수 있다. 따라서 자기통제는 눈앞의 보상에 대한 감각적·정서적 주의에서 벗어나 더 추상적이고 장기적인 맥락에서 바라보는 데 도움을 받을 수 있다.
+
 ---
 
 ## 4. 행동경제학의 쌍곡할인(Hyperbolic Discounting)과 자기통제 전략
@@ -109,6 +125,12 @@ flowchart TD
 ### 4.1 사뮤엘슨의 지수할인 vs. 에인슬리의 쌍곡할인 수리 모델
 
 폴 사뮤엘슨(1937)의 표준 <strong>지수할인(Exponential Discounting)</strong> 모델 $U_{\text{exp}}(A, D) = A \cdot e^{-rD}$에서는 두 보상의 가치 비율이 시간 $t$와 무관하게 일정하므로 엄격한 <strong>시간 일관성(Time Consistency)</strong>이 성립한다. 그러나 <strong>조지 에인슬리(George Ainslie, 1975, 1992)</strong>가 입증했듯 실제 인간과 동물은 지연 시간 $D = T - t$에 반비례하는 <strong>쌍곡할인(Hyperbolic Discounting)</strong>을 따른다:
+
+지수할인 모델에서 더 크고 늦게 받는 보상(LL)과 더 작고 빨리 받는 보상(SS)의 현재가치 비율은 다음과 같다:
+
+$$\frac{U_{\text{exp}}(\text{LL}, t)}{U_{\text{exp}}(\text{SS}, t)} = \frac{A_{\text{LL}}}{A_{\text{SS}}} \cdot e^{-r(t_{\text{LL}} - t_{\text{SS}})}$$
+
+이 비율에서는 현재 평가 시점 $t$가 소거된다. 따라서 비교는 평가 시점이 아니라 두 보상 사이의 시간 간격에만 달려 있으며, 처음에 LL을 선호했다면 지수할인에서는 그 선호가 뒤집히지 않는다.
 
 $$V(D) = \frac{A}{1 + k D} = \frac{A}{1 + k(T - t)}, \qquad \rho(D) = -\frac{V'(D)}{V(D)} = \frac{k}{1 + k D}$$
 
@@ -119,6 +141,7 @@ $$\frac{50}{1 + 0.5(10 - t^*)} = \frac{100}{1 + 0.5(15 - t^*)} \implies 8.5 - 0.
 | 현재 시점 $t$ | SS 지연 $D_{\text{SS}}$ | LL 지연 $D_{\text{LL}}$ | SS 쌍곡가치 $V_{\text{SS}}(t)$ | LL 쌍곡가치 $V_{\text{LL}}(t)$ | 우위 선택지 및 심리적 상태 |
 | :---: | :---: | :---: | :---: | :---: | :--- |
 | $t = 0$ | $10$ | $15$ | $8.33$ | <strong>$11.76$</strong> | <strong>LL 우위</strong>: 냉정한 계획 및 결심 형성($\text{LL} \succ \text{SS}$) |
+| $t = 4$ | $6$ | $11$ | $12.50$ | <strong>$15.38$</strong> | <strong>LL 우위</strong>: 결심은 아직 흔들리지 않음 |
 | <strong>$t^* = 7$</strong> | <strong>$3$</strong> | <strong>$8$</strong> | <strong>$20.00$</strong> | <strong>$20.00$</strong> | <strong>선호 역전 교차점</strong>: 내적 갈등이 극에 달하는 분기점 |
 | $t = 9$ | $1$ | $6$ | <strong>$33.33$</strong> | $25.00$ | <strong>SS 우위 (선호 역전)</strong>: 충동 가치 급등 및 아크라시아 발생 |
 | $t = 10$ | $0$ | $5$ | <strong>$50.00$</strong> | $28.57$ | <strong>SS 폭발</strong>: 눈앞의 쾌락에 굴복 후 즉각적 후회 |
@@ -153,5 +176,36 @@ flowchart TD
 
 1. <strong>존 엘스터(Jon Elster, 1979)의 사전구속(Precommitment)</strong>: 세이렌의 섬에 접근하기 전 부하들의 귀를 밀랍으로 막고 자신을 돛대에 묶게 한 <strong>율리시즈(오디세우스)</strong>처럼, 냉정한 시점 $t_0$의 자아가 물리적 차단이나 패널티 계약($C=15$)을 통해 미래의 충동적 자아 $S_{t_1}$을 사전에 구속하는 전략이다.
 2. <strong>에인슬리의 선택 묶기(Bundling via Personal Rules)</strong>: 쌍곡함수는 지수함수보다 장기 꼬리(Tail)가 두껍다는 수학적 성질을 갖는다. 따라서 명확한 <strong>개인적 규칙(Bright-Line Rule)</strong>을 세워 오늘의 선택을 향후 주기 $\tau = 10$으로 반복되는 $N+1 = 5$회의 선택 전체에 대한 <strong>선례(Precedent)</strong>로 묶으면, 유혹 직전인 $t=9$에서도 다음이 성립한다:
+   $$V_{\text{bundle}}^{\text{LL}}(t) = \sum_{i=0}^{N} \frac{A_{\text{LL}}}{1 + k(D_{\text{LL}} + i \cdot \tau)}, \qquad V_{\text{bundle}}^{\text{SS}}(t) = \sum_{i=0}^{N} \frac{A_{\text{SS}}}{1 + k(D_{\text{SS}} + i \cdot \tau)}$$
    $$V_{\text{bundle}}^{\text{LL}}(9) = \sum_{i=0}^{4} \frac{100}{1 + 0.5(6 + 10i)} \approx \mathbf{52.68} > V_{\text{bundle}}^{\text{SS}}(9) = \sum_{i=0}^{4} \frac{50}{1 + 0.5(1 + 10i)} \approx \mathbf{50.73}$$
    단발 승부에서는 $25.00 < 33.33$으로 패배하던 이성이 5회의 선택을 묶는 것만으로 $52.68 > 50.73$의 역전승을 거둔다. 이는 왜 <strong>“오늘 딱 한 번만 예외”</strong>라는 자기기만이 치명적인지를 수학적으로 보여준다. 진정한 실천적 지혜(φρόνησις)는 새벽 3시의 정신력이 아니라, 냉정한 시간에 사전구속과 명확한 규칙의 아키텍처를 설계하는 기술이다.
+
+---
+
+## 5. 결론: 실천적 지혜와 환경 설계
+
+이 글은 “나쁘다는 것을 알면서도 왜 그것을 선택하는가?”라는 수수께끼를 둘러싼 약 2,400년간의 철학과 과학의 대화를 살펴보았다. 핵심 결론은 다음과 같다.
+
+1. <strong>소크라테스의 통찰을 현대적으로 되살리기:</strong> 시간적 근접성은 쾌락과 고통의 주관적 평가를 왜곡할 수 있으며, 행동경제학은 이를 쌍곡할인 함수 $V(D) = \frac{A}{1 + kD}$로 설명한다.
+2. <strong>플라톤과 아리스토텔레스에서 신경과학으로:</strong> 마음은 하나의 냉정한 계산기가 아니다. 장기적 가치를 추론하는 과정과 눈앞의 감각적 보상에 반응하는 동기 체계가 상호작용하며, 감정은 현재 상황에 해당하는 실천적 삼단논법의 소전제에 주의를 기울이는 일을 방해할 수 있다.
+3. <strong>데이비드슨과 홀턴의 논리 구조:</strong> 행위자는 모든 이유를 고려한 조건부 판단을 유지하면서도 그에 어긋나는 무조건적 의도를 형성할 수 있다. 홀턴에게 유혹 속에서 이전 결심을 너무 쉽게 재고하는 일은 의지박약의 핵심적 형태다.
+4. <strong>사전구속과 선택 묶기로 유혹에 대응하기:</strong> 유혹의 순간에 의지력만 믿는 것으로는 충분하지 않다. 실천적 지혜는 평온할 때 자신의 한계를 인정하고, 현재의 선택이 미래 목표와 연결되도록 환경과 개인 규칙을 미리 설계하는 일도 포함한다.
+
+---
+
+## 참고문헌
+
+* Plato. *Protagoras* (352a–358d) & *Republic* (Book IV, 436a–441c).
+* Aristotle. *Nicomachean Ethics* (Book VII, Chapters 1–10, 1145a–1152a).
+* Davidson, Donald (1970). “How is Weakness of the Will Possible?” In *Moral Concepts*, ed. Joel Feinberg, Oxford University Press; reprinted in *Essays on Actions and Events* (1980), Clarendon Press, pp. 21–42.
+* Davidson, Donald (1982). “Paradoxes of Irrationality.” In *Philosophical Essays on Freud*, ed. Richard Wollheim and James Hopkins, Cambridge University Press.
+* Watson, Gary (1977). “Scepticism about Weakness of Will.” *The Philosophical Review*, 86(3), 316–339.
+* Rorty, Amélie Oksenberg (1980). “Where Does the Akratic Break Take Place?” *Australasian Journal of Philosophy*, 58(4), 333–346.
+* Mele, Alfred R. (1987). *Irrationality: An Essay on Akrasia, Self-Deception, and Self-Control*. Oxford University Press.
+* Holton, Richard (1999). “Intention and Weakness of Will.” *The Journal of Philosophy*, 96(5), 241–262.
+* Ainslie, George (1975). “Specious Reward: A Behavioral Theory of Impulsiveness and Impulse Control.” *Psychological Bulletin*, 82(4), 463–496.
+* Ainslie, George (1992). *Picoeconomics: The Strategic Interaction of Successive Motivational States within the Person*. Cambridge University Press.
+* Elster, Jon (1979). *Ulysses and the Sirens: Studies in Rationality and Irrationality*. Cambridge University Press.
+* Schelling, Thomas C. (1984). *Choice and Consequence*. Harvard University Press.
+* Laibson, David (1997). “Golden Eggs and Hyperbolic Discounting.” *Quarterly Journal of Economics*, 112(2), 443–478.
+* McClure, Samuel M., Laibson, David I., Loewenstein, George, & Cohen, Jonathan D. (2004). “Separate Neural Systems Value Immediate and Delayed Monetary Rewards.” *Science*, 306(5695), 503–507.

@@ -3,39 +3,39 @@
   "reviews": {
     "post/akrasia-weakness-of-will-socrates-aristotle-davidson-practical-rationality/index.ko.md": {
       "source": "post/akrasia-weakness-of-will-socrates-aristotle-davidson-practical-rationality/index.ja.md",
-      "sourceHash": "2b8226675bf3882c8fb07bbc10bbb5d26ba38b3b45d0869106f85689fc64086b",
-      "translationHash": "4a6c3a9a562f52de81bc58d5cf094acdf3aebb6cf88fa79b018874b07ac10311",
-      "reviewedAt": "2026-11-25",
+      "sourceHash": "3cc6aee21d672cd63ca83085f9a08799af9d2906378767d5a2f08be61b451e1c",
+      "translationHash": "09dcdea93438e3a0cb5d516b9307fc515d14b139863c6fd1b0e692a2e2852bf0",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "summary": "Compared the complete Korean edition with the Japanese source for meaning, terminology, mathematics, diagrams/code, references and links. Expanded the conclusion to preserve the source synthesis and clarify the limits of behavioral and neuroeconomic evidence.",
+      "scopeIncomplete": true,
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the complete introduction, body sections (Korean combines several source sections under different numbering), conclusion and examples. Verified the strict three-part definition; Socratic and Medea framing; Plato/Aristotle distinctions and practical syllogism; Davidson’s triad and conditional judgments; Watson/Holton/Rorty/Mele; discounting arguments and limits of the McClure study; self-control strategies and conclusion. The introduction preserves the procrastination example and philosophical problem."
+          "note": "Targeted re-review against the current Japanese source. Added Holton’s three-case distinction, Rorty’s practical-reasoning stages, Mele’s attention/Hot-Cool discussion, and a four-point conclusion. Full article-wide comparison against this source revision remains pending."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked akrasia/의지박약 and continence, the Socratic measurement argument, Platonic soul parts, Aristotelian virtue/continence/akrasia/impetuosity, practical syllogism, conditional vs. unconditional judgment, valuation vs. motivation, resolution/reconsideration, exponential/hyperbolic discounting, precommitment and bundling."
+          "note": "Checked Korean terms in the restored additions for akrasia, weakness of will, resolution/reconsideration, practical reasoning, attentional focus, Hot/Cool representations, and bundling."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked exponential value-ratio cancellation, hyperbolic value/rate equations, the beta-delta notation, crossing time and t=0/4/7/9/10 table. Independently recalculated the table as SS/LL=(8.33/11.76, 12.50/15.38, 20/20, 33.33/25, 50/28.57) and the N=4, tau=10 bundle at t=9 as LL≈52.68 > SS≈50.73."
+          "note": "Restored the exponential value-ratio equation, t=4 row (SS=12.50, LL=15.38), and general bundling equation. Recalculated the N=4, tau=10 bundle totals (LL≈52.68, SS≈50.73). Other mathematical passages still need comparison with the current source."
         },
         "code": {
-          "status": "checked",
-          "note": "Compared both Mermaid diagrams with the source. The practical-syllogism graph has 7 nodes/6 edges and the self-control graph has 9 nodes/8 edges; labels and relationships correspond. No executable fenced code block occurs in either edition."
+          "status": "not_applicable",
+          "note": "No executable code occurs in the restored material. Existing Mermaid diagrams were not re-reviewed in this targeted pass."
         },
         "links": {
           "status": "checked",
-          "note": "Compared all 32 bibliography rows exactly against the Japanese source, including all seven Markdown DOI label/destination pairs. DOI landing-page content could not be independently fetched because publisher redirects/403 responses blocked retrieval."
+          "note": "Restored and compared the 14 bibliography entries with the current Japanese source. Hyperlinked destinations elsewhere in the article remain to be checked."
         }
       },
+      "summary": "Targeted AI re-review of current-source material missing from the Korean edition: restored Holton’s comparison, Rorty/Mele discussion, exponential value-ratio explanation, t=4 row, general bundling equation, conclusion, and source-aligned 14-item bibliography.",
       "limitations": [
-        "AI review by Codex; no human or native-speaker certification.",
-        "This evidence applies to the exact Japanese source and Korean translation hashes recorded here; subsequent edits make it stale.",
-        "Publisher DOI landing-page content was not independently fetched; identifiers, targets and bibliography parity were checked.",
-        "Public deployment/post-publication verification remain pending; other translations of this article and the site-wide review queue are incomplete."
+        "This is a partial review of additions and corrections; all other article sections still require comparison against the exact current Japanese source.",
+        "Review performed by AI; no human or native Korean editor has certified idiom or specialized philosophical terminology.",
+        "Full article link checking, rendered-page review, and public deployment verification remain outstanding."
       ]
     }
   }
