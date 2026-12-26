@@ -13,7 +13,7 @@ tags:
   - web-security
 image: eyecatch.jpg
 date: 2026-09-27T23:49:42+09:00
-lastmod: 2026-12-22T00:00:00+09:00
+lastmod: 2026-12-26T15:30:00+09:00
 ---
 
 ## Introduction
@@ -72,6 +72,11 @@ Cet exemple simplifié utilise une liste d’hôtes autorisés. La CSP est une c
 
 #### 3. Utilisation de l'attribut de Cookie HttpOnly
 En ajoutant l'attribut `HttpOnly` aux cookies qui stockent des éléments comme les ID de session, il devient impossible pour le JavaScript (ex: `document.cookie`) d'accéder à ce cookie. Cela n'empêche pas l'occurrence du XSS lui-même, mais c'est une mesure d'atténuation importante qui réduit considérablement le risque de détournement de session par le XSS.
+
+
+#### 4. API DOM sûres et assainissement du HTML
+
+Pour insérer uniquement du texte brut, utilisez des API DOM telles que `textContent`, qui n’interprètent pas la valeur comme du HTML ; ne transmettez pas de chaînes non fiables à des puits qui analysent le HTML, comme `innerHTML`. Si une fonctionnalité doit accepter du HTML enrichi, assainissez-le avant son insertion dans le DOM avec un outil maintenu tel que DOMPurify. Ne modifiez pas le balisage après l’assainissement et gardez l’outil à jour. Les attributs recevant une URL, comme `href` et `src`, exigent aussi de valider les schémas autorisés : ne comptez pas uniquement sur l’assainissement. Lorsque le navigateur le prend en charge, Trusted Types associé à CSP peut limiter les valeurs acceptées par les puits DOM concernés. Trusted Types n’assainit pas les données lui-même ; la politique doit toujours les valider ou les assainir correctement. Consultez aussi le [guide OWASP de prévention du XSS](https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html).
 
 ---
 

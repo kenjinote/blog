@@ -13,7 +13,7 @@ tags:
   - web-security
 image: eyecatch.jpg
 date: 2026-09-27T23:49:42+09:00
-lastmod: 2026-12-22T00:00:00+09:00
+lastmod: 2026-12-26T15:30:00+09:00
 ---
 
 ## مقدمة
@@ -72,6 +72,11 @@ Content-Security-Policy: default-src 'self'; script-src 'self' https://trusted.c
 
 #### 3. استخدام سمة HttpOnly للـ Cookie
 من خلال إضافة سمة `HttpOnly` إلى الـ Cookie التي تخزن معرفات الجلسة وغيرها، لن تتمكن JavaScript (مثل `document.cookie`) من الوصول إلى تلك الـ Cookie. هذا لا يمنع حدوث XSS بحد ذاته، ولكنه إجراء تخفيف مهم يقلل بشكل كبير من خطر اختطاف الجلسة بسبب XSS.
+
+
+#### 4. واجهات DOM الآمنة وتنقية HTML
+
+عند إدراج نص عادي فقط، استخدم واجهات DOM مثل `textContent` التي لا تفسّر القيمة على أنها HTML، ولا تمرّر سلاسل غير موثوقة إلى نقاط استقبال تحلّل HTML مثل `innerHTML`. إذا كانت الميزة تتطلب قبول HTML منسّق، فنقِّه قبل إدراجه في DOM باستخدام أداة صيانة مستمرة مثل DOMPurify. لا تعدّل الترميز بعد تنقيته، وحافظ على تحديث أداة التنقية. تحتاج السمات التي تستقبل عناوين URL مثل `href` و`src` أيضًا إلى التحقق من المخططات المسموح بها؛ فلا تعتمد على التنقية وحدها. عند دعم المتصفح، يمكن استخدام Trusted Types مع CSP لتقييد القيم التي تقبلها نقاط DOM المشمولة. لا تقوم Trusted Types بتنقية البيانات بنفسها؛ إذ يجب أن تتحقق السياسة من البيانات أو تنقيها على النحو المناسب. راجع أيضًا [دليل OWASP لمنع XSS](https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html).
 
 ---
 

@@ -13,7 +13,7 @@ tags:
   - web-security
 image: eyecatch.jpg
 date: 2026-09-27T23:49:42+09:00
-lastmod: 2026-12-22T00:00:00+09:00
+lastmod: 2026-12-26T15:30:00+09:00
 ---
 
 ## 引言
@@ -72,6 +72,11 @@ Content-Security-Policy: default-src 'self'; script-src 'self' https://trusted.c
 
 #### 3. 利用HttpOnly Cookie属性
 通过为存储会话ID等的Cookie添加 `HttpOnly` 属性，JavaScript (例如: `document.cookie`) 就无法访问该Cookie。这虽然不能防止XSS本身的发生，但它是一个大大降低因XSS导致会话劫持风险的重要缓解措施。
+
+
+#### 4. 安全的 DOM API 与 HTML 净化
+
+只需插入纯文本时，应使用 `textContent` 等不会把值解析为 HTML 的 DOM API；不要把不可信字符串传给 `innerHTML` 这类会解析 HTML 的接收点。如果功能确实需要接受富文本 HTML，应在插入 DOM 前使用 DOMPurify 等持续维护的 HTML 净化器处理。净化后不要再修改 HTML，并保持净化器为最新版本。`href`、`src` 等 URL 属性还需要校验允许的协议，因此不能只依赖净化。浏览器支持时，可将 Trusted Types 与 CSP 配合，限制受保护 DOM 接收点可接受的值。Trusted Types 本身不会净化数据，策略仍须进行适当的校验或净化。另请参阅 [OWASP XSS 防护备忘单](https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html)。
 
 ---
 

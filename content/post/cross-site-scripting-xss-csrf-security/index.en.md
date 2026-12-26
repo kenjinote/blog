@@ -13,7 +13,7 @@ tags:
   - web-security
 image: eyecatch.jpg
 date: 2026-09-27T23:49:42+09:00
-lastmod: 2026-12-22T00:00:00+09:00
+lastmod: 2026-12-26T15:30:00+09:00
 ---
 
 ## Introduction
@@ -72,6 +72,11 @@ This is a simplified host-allowlist example. CSP is an additional defense layer,
 
 #### 3. Utilizing the HttpOnly Cookie Attribute
 By adding the `HttpOnly` attribute to Cookies that store session IDs and the like, they can no longer be accessed from JavaScript (e.g., `document.cookie`). While this does not prevent XSS itself from occurring, it is an important mitigation that significantly reduces the risk of session hijacking via XSS.
+
+
+#### 4. Safe DOM APIs and HTML Sanitization
+
+When inserting plain text, use DOM APIs such as `textContent` that do not parse the value as HTML; do not pass untrusted strings to HTML-parsing sinks such as `innerHTML`. If a feature intentionally accepts rich HTML, sanitize it with a maintained HTML sanitizer such as DOMPurify before insertion. Do not modify the sanitized markup afterward, and keep the sanitizer up to date. URL-bearing attributes such as `href` and `src` also need scheme validation, so do not rely on sanitization alone. Where supported, Trusted Types used with CSP can restrict values accepted by covered DOM sinks. Trusted Types does not sanitize data by itself; the policy must still validate or sanitize it appropriately. See the [OWASP XSS Prevention Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html).
 
 ---
 

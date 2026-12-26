@@ -13,7 +13,7 @@ tags:
   - web-security
 image: eyecatch.jpg
 date: 2026-09-27T23:49:42+09:00
-lastmod: 2026-12-22T00:00:00+09:00
+lastmod: 2026-12-26T15:30:00+09:00
 ---
 
 ## はじめに
@@ -72,6 +72,11 @@ Content-Security-Policy: default-src 'self'; script-src 'self' https://trusted.c
 
 #### 3. HttpOnly Cookie属性の活用
 セッションIDなどを格納するCookieに `HttpOnly` 属性を付与することで、JavaScript (例: `document.cookie`) からそのCookieにアクセスできなくなります。これはXSS自体の発生を防ぐものではありませんが、XSSによるセッションハイジャックのリスクを大幅に低減させる重要な緩和策です。
+
+
+#### 4. 安全なDOM APIとHTMLサニタイズ
+
+プレーンテキストを挿入するだけなら、値をHTMLとして解析しない `textContent` などのDOM APIを使い、信頼できない文字列を `innerHTML` のようなHTML解析シンクへ渡さないでください。機能上、利用者がリッチHTMLを入力できる必要がある場合は、DOMへ挿入する前にDOMPurifyなど保守されているHTMLサニタイザーで処理します。サニタイズ後にHTMLを変更せず、サニタイザーも最新の状態に保ってください。`href` や `src` などURLを受け取る属性では、許可するスキームの検証も必要なので、サニタイズだけに依存しないでください。対応ブラウザーでは、CSPとTrusted Typesを組み合わせると、対象DOMシンクに渡せる値を制限できます。ただしTrusted Types自体はデータをサニタイズせず、ポリシー側で適切な検証またはサニタイズが必要です。[OWASPのXSS防止ガイド](https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html)も参照してください。
 
 ---
 

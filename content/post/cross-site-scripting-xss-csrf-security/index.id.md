@@ -13,7 +13,7 @@ tags:
   - web-security
 image: eyecatch.jpg
 date: 2026-09-27T23:49:42+09:00
-lastmod: 2026-12-22T00:00:00+09:00
+lastmod: 2026-12-26T15:30:00+09:00
 ---
 
 ## Pendahuluan
@@ -72,6 +72,11 @@ Ini adalah contoh sederhana dengan daftar host yang diizinkan. CSP merupakan lap
 
 #### 3. Pemanfaatan Atribut HttpOnly Cookie
 Dengan menambahkan atribut `HttpOnly` ke Cookie yang menyimpan ID sesi, Cookie tersebut tidak dapat diakses dari JavaScript (misalnya, `document.cookie`). Walaupun hal ini tidak mencegah terjadinya XSS itu sendiri, ini merupakan langkah mitigasi penting yang secara drastis mengurangi risiko pembajakan sesi karena XSS.
+
+
+#### 4. API DOM Aman dan Sanitasi HTML
+
+Jika hanya perlu menyisipkan teks biasa, gunakan API DOM seperti `textContent` yang tidak mengurai nilainya sebagai HTML; jangan teruskan string yang tidak tepercaya ke sink yang mengurai HTML seperti `innerHTML`. Jika fitur memang perlu menerima HTML kaya, bersihkan sebelum menyisipkannya ke DOM dengan sanitizer HTML yang terawat, seperti DOMPurify. Jangan mengubah markup setelah dibersihkan, dan selalu perbarui sanitizer. Atribut yang menerima URL seperti `href` dan `src` juga memerlukan validasi skema yang diizinkan; jangan hanya mengandalkan sanitasi. Jika didukung browser, Trusted Types bersama CSP dapat membatasi nilai yang diterima sink DOM yang dicakup. Trusted Types tidak membersihkan data dengan sendirinya; kebijakannya tetap harus memvalidasi atau membersihkan data dengan benar. Lihat juga [panduan pencegahan XSS OWASP](https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html).
 
 ---
 

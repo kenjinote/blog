@@ -13,7 +13,7 @@ tags:
   - web-security
 image: eyecatch.jpg
 date: 2026-09-27T23:49:42+09:00
-lastmod: 2026-12-22T00:00:00+09:00
+lastmod: 2026-12-26T15:30:00+09:00
 ---
 
 ## 시작하며
@@ -72,6 +72,11 @@ Content-Security-Policy: default-src 'self'; script-src 'self' https://trusted.c
 
 #### 3. HttpOnly Cookie 속성 활용
 세션 ID 등을 저장하는 Cookie에 `HttpOnly` 속성을 부여함으로써, JavaScript(예: `document.cookie`)에서 해당 Cookie에 접근할 수 없게 됩니다. 이는 XSS 자체의 발생을 막는 것은 아니지만, XSS로 인한 세션 하이재킹의 위험을 대폭 낮추는 중요한 완화책입니다.
+
+
+#### 4. 안전한 DOM API와 HTML 새니타이즈
+
+일반 텍스트만 삽입할 때는 값을 HTML로 해석하지 않는 `textContent` 같은 DOM API를 사용하고, 신뢰할 수 없는 문자열을 `innerHTML`처럼 HTML을 파싱하는 싱크에 전달하지 마세요. 기능상 리치 HTML 입력을 허용해야 한다면 DOM에 넣기 전에 DOMPurify처럼 지속적으로 유지 관리되는 HTML 새니타이저로 처리하세요. 처리 후 마크업을 다시 변경하지 말고 새니타이저도 최신 버전으로 유지해야 합니다. `href`, `src`처럼 URL을 받는 속성은 허용할 스킴도 검증해야 하므로 새니타이즈만 믿어서는 안 됩니다. 브라우저가 지원하는 경우 CSP와 함께 Trusted Types를 사용하면 보호 대상 DOM 싱크가 받는 값을 제한할 수 있습니다. Trusted Types 자체가 데이터를 새니타이즈하는 것은 아니므로 정책에서 적절히 검증하거나 새니타이즈해야 합니다. [OWASP XSS 방지 치트 시트](https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html)도 참고하세요.
 
 ---
 

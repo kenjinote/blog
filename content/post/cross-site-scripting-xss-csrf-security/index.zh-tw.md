@@ -13,7 +13,7 @@ tags:
   - web-security
 image: eyecatch.jpg
 date: 2026-09-27T23:49:42+09:00
-lastmod: 2026-12-22T00:00:00+09:00
+lastmod: 2026-12-26T15:30:00+09:00
 ---
 
 ## 前言
@@ -72,6 +72,11 @@ Content-Security-Policy: default-src 'self'; script-src 'self' https://trusted.c
 
 #### 3. 善用 HttpOnly Cookie 屬性
 為儲存 Session ID 等資訊的 Cookie 加上 `HttpOnly` 屬性後，就無法透過 JavaScript（例如：`document.cookie`）存取該 Cookie。雖然這無法防止 XSS 本身的發生，但它是大幅降低因 XSS 導致的 Session Hijacking 風險的重要緩解措施。
+
+
+#### 4. 安全的 DOM API 與 HTML 清理
+
+若只需插入純文字，請使用 `textContent` 等不會把值解析成 HTML 的 DOM API；不要將不可信字串傳入 `innerHTML` 這類會解析 HTML 的接收點。如果功能確實需要接受豐富 HTML，請在插入 DOM 前使用 DOMPurify 等持續維護的 HTML 清理工具處理。清理後不要再修改標記，並保持工具為最新版本。`href`、`src` 等接收 URL 的屬性也需要驗證允許的 scheme，因此不能只依賴清理。瀏覽器支援時，可搭配 CSP 使用 Trusted Types，限制受保護 DOM 接收點可接受的值。Trusted Types 本身不會清理資料，政策仍須適當驗證或清理資料。另請參閱 [OWASP XSS 防護備忘單](https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html)。
 
 ---
 

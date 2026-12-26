@@ -13,7 +13,7 @@ tags:
   - web-security
 image: eyecatch.jpg
 date: 2026-09-27T23:49:42+09:00
-lastmod: 2026-12-22T00:00:00+09:00
+lastmod: 2026-12-26T15:30:00+09:00
 ---
 
 ## परिचय
@@ -72,6 +72,11 @@ Content-Security-Policy: default-src 'self'; script-src 'self' https://trusted.c
 
 #### 3. HttpOnly Cookie विशेषता का उपयोग
 सत्र ID आदि को संग्रहीत करने वाली Cookie में `HttpOnly` विशेषता जोड़कर, JavaScript (जैसे `document.cookie`) से उस Cookie तक पहुंच को रोका जा सकता है। यह XSS की घटना को स्वयं नहीं रोकता है, लेकिन यह एक महत्वपूर्ण शमन उपाय है जो XSS के कारण सत्र अपहरण के जोखिम को काफी कम कर देता है।
+
+
+#### 4. सुरक्षित DOM API और HTML Sanitization
+
+केवल सादा पाठ डालना हो तो `textContent` जैसे DOM API इस्तेमाल करें, जो मान को HTML की तरह parse नहीं करते; अविश्वसनीय string को `innerHTML` जैसे HTML parse करने वाले sink में न भेजें। यदि सुविधा में rich HTML स्वीकार करना आवश्यक है, तो DOM में डालने से पहले DOMPurify जैसे नियमित रूप से maintained HTML sanitizer से उसे साफ़ करें। सफाई के बाद markup न बदलें और sanitizer को अद्यतन रखें। `href` और `src` जैसे URL attributes के लिए अनुमत scheme की अलग जाँच भी करें; केवल sanitization पर निर्भर न रहें। ब्राउज़र समर्थन होने पर CSP के साथ Trusted Types, कवर किए गए DOM sinks द्वारा स्वीकार किए जाने वाले मान सीमित कर सकता है। Trusted Types स्वयं डेटा sanitize नहीं करता; policy को उचित validation या sanitization करनी होगी। [OWASP की XSS रोकथाम मार्गदर्शिका](https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html) भी देखें।
 
 ---
 

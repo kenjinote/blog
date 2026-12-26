@@ -13,7 +13,7 @@ tags:
   - web-security
 image: eyecatch.jpg
 date: 2026-09-27T23:49:42+09:00
-lastmod: 2026-12-22T00:00:00+09:00
+lastmod: 2026-12-26T15:30:00+09:00
 ---
 
 ## Introdução
@@ -72,6 +72,11 @@ Este é um exemplo simplificado com uma lista de hosts permitidos. CSP é uma ca
 
 #### 3. Utilização do atributo Cookie HttpOnly
 Ao adicionar o atributo `HttpOnly` a cookies que armazenam IDs de sessão, etc., esses cookies não poderão ser acessados a partir do JavaScript (ex: `document.cookie`). Isso não impede que o XSS em si ocorra, mas é uma medida de mitigação importante que reduz significativamente o risco de sequestro de sessão por meio de XSS.
+
+
+#### 4. APIs DOM seguros e sanitização de HTML
+
+Quando precisar inserir apenas texto simples, use APIs do DOM como `textContent`, que não interpretam o valor como HTML; não passe strings não confiáveis para pontos de inserção que analisam HTML, como `innerHTML`. Se um recurso precisar aceitar HTML rico, sanitize-o antes de inseri-lo no DOM com uma ferramenta mantida, como DOMPurify. Não altere a marcação depois da sanitização e mantenha a ferramenta atualizada. Atributos que recebem URLs, como `href` e `src`, também exigem validação dos esquemas permitidos; não dependa apenas da sanitização. Quando houver suporte no navegador, Trusted Types em conjunto com CSP pode restringir os valores aceitos pelos pontos de inserção DOM cobertos. Trusted Types não sanitiza os dados por conta própria; a política ainda precisa validá-los ou sanitizá-los corretamente. Consulte também o [guia de prevenção de XSS da OWASP](https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html).
 
 ---
 

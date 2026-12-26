@@ -13,7 +13,7 @@ tags:
   - web-security
 image: eyecatch.jpg
 date: 2026-09-27T23:49:42+09:00
-lastmod: 2026-12-22T00:00:00+09:00
+lastmod: 2026-12-26T15:30:00+09:00
 ---
 
 ## Einführung
@@ -72,6 +72,11 @@ Dies ist ein vereinfachtes Beispiel mit einer Host-Allowlist. CSP ist eine zusä
 
 #### 3. Nutzung des HttpOnly Cookie-Attributs
 Durch das Hinzufügen des `HttpOnly`-Attributs zu Cookies, die Session-IDs etc. speichern, können diese Cookies nicht mehr aus JavaScript (z.B. `document.cookie`) aufgerufen werden. Dies verhindert nicht das Auftreten von XSS an sich, ist aber eine wichtige Schadensbegrenzungsmaßnahme, die das Risiko von Session Hijacking durch XSS erheblich verringert.
+
+
+#### 4. Sichere DOM-APIs und HTML-Bereinigung
+
+Wenn Sie nur einfachen Text einfügen, verwenden Sie DOM-APIs wie `textContent`, die den Wert nicht als HTML interpretieren. Übergeben Sie nicht vertrauenswürdige Zeichenfolgen nicht an HTML-verarbeitende Senken wie `innerHTML`. Muss eine Funktion bewusst Rich-HTML annehmen, bereinigen Sie es vor dem Einfügen in das DOM mit einem gepflegten HTML-Sanitizer wie DOMPurify. Ändern Sie das bereinigte Markup danach nicht und halten Sie den Sanitizer aktuell. Attribute mit URL-Werten wie `href` und `src` erfordern zusätzlich eine Prüfung der erlaubten Schemes; verlassen Sie sich nicht allein auf die Bereinigung. Wenn der Browser es unterstützt, kann Trusted Types zusammen mit CSP die Werte einschränken, die von den abgedeckten DOM-Senken akzeptiert werden. Trusted Types bereinigt Daten nicht selbst; die Richtlinie muss sie weiterhin angemessen prüfen oder bereinigen. Siehe auch das [OWASP XSS Prevention Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html).
 
 ---
 
