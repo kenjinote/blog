@@ -3,7 +3,7 @@ title: "Por que escolhemos o que sabemos ser pior? Akrasia, fraqueza da vontade 
 description: "Uma investigação filosófica e matemática sobre a akrasia (fraqueza da vontade): do intelectualismo socrático no Protágoras, a alma tripartida de Platão e o silogismo prático de Aristóteles aos juízos condicionais de Donald Davidson, às resoluções de Richard Holton, ao desconto hiperbólico V(D)=A/(1+kD) de George Ainslie e ao pré-compromisso de Ulisses em Jon Elster."
 slug: "akrasia-weakness-of-will-socrates-aristotle-davidson-practical-rationality"
 date: "2026-10-14T12:00:00+09:00"
-lastmod: "2026-12-26T17:06:48+09:00"
+lastmod: "2026-12-26T17:14:14+09:00"
 image: "eyecatch.jpg"
 categories:
   - "Filosofia"
@@ -132,7 +132,20 @@ A ausência de contradição não torna a akrasia racional. Assim como o <strong
 Para Davidson, o agente pode ter uma razão para fazer $y$, mas não tem uma razão para permitir que essa razão mais fraca vença as razões melhores reunidas em $\mathcal{E}$. Para que essa causa não racional opere dentro da mesma mente, é necessária alguma <strong>partição mental</strong>, semelhante à que aparece na autoilusão: processos distintos podem manter coerência interna, enquanto entre eles ocorre interferência causal, e não uma relação de justificação inferencial.
 ### 3.2 Gary Watson (1977) e Richard Holton (1999)
 
-Enquanto <strong>Gary Watson</strong> rejeita P2 separando o <strong>sistema de valoração ($\text{Val}(x) > \text{Val}(y)$)</strong> do <strong>sistema motivacional ($\text{Mot}(y) > \text{Mot}(x)$)</strong>, <strong>Richard Holton</strong> (1999) mostra que a <strong>fraqueza da vontade</strong> comum é uma falha diacrônica: a <strong>reconsideração precipitada de uma resolução prévia</strong>, a qual combinava uma intenção de primeira ordem com uma metaintenção de *não reabrir a deliberação* sob tentação.
+Em “Free Agency” (1975) e “Scepticism about Weakness of Will” (1977), <strong>Gary Watson</strong> questiona diretamente a proposição P2 de Davidson: julgar que $x$ é melhor não significa necessariamente desejar $x$ com mais força. Se alguém pergunta por que o agente não transforma seu juízo condicional, que considera todas as razões, num juízo incondicional por $x$, a resposta davidsoniana parece voltar à força causal do desejo por $y$. Watson pergunta se não seria mais claro distinguir dois sistemas:
+
+1. <strong>Sistema de valoração (Valuation System):</strong> ordena o que é bom e importante segundo os valores e padrões racionais do agente, por exemplo, $\text{Val}(x)>\text{Val}(y)$.
+2. <strong>Sistema motivacional (Motivational System):</strong> representa a força causal dos desejos e impulsos que põem o agente em movimento, por exemplo, $\text{Mot}(y)>\text{Mot}(x)$.
+
+Como valoração e motivação podem variar de modo independente, uma pessoa pode julgar sem reservas que $x$ é melhor ($\text{Val}(x)>\text{Val}(y)$) e, ao mesmo tempo, sentir um impulso causalmente mais forte por $y$ ($\text{Mot}(y)>\text{Mot}(x)$). Essa separação rejeita P2 sem negar que o agente mantenha seu juízo de valor.
+
+Surge então o <strong>dilema da compulsão</strong>: como distinguir akrasia de uma compulsão? Se o desejo por $y$ for literalmente <strong>irresistível</strong>, o caso se parece com um episódio patológico de compulsão ou dependência, e não com uma falha de autocontrole pela qual se pode responsabilizar o agente. Se for <strong>resistível</strong>, por que ele não resistiu? Watson responde que, nos casos comuns de fraqueza da vontade, o impulso ainda pode ser vencido por capacidades normais de autocontrole. O agente cede porque não desenvolveu suficientemente essas capacidades ou deixa de exercê-las naquela situação.
+
+<strong>Richard Holton</strong>, em “Intention and Weakness of Will” (1999) e *Willing, Wanting, Waiting* (2009), questiona a identificação tradicional entre fraqueza da vontade e akrasia sincrônica. No uso cotidiano, chamar alguém de fraco de vontade muitas vezes significa que a pessoa abandona com facilidade uma <strong>resolução</strong> tomada antes, quando a tentação aparece — uma falha diacrônica ao longo do tempo.
+
+Partindo da teoria de Michael Bratman sobre a intenção como plano, Holton distingue uma resolução de um plano comum. “Vou caminhar amanhã se o tempo estiver bom” é um plano; uma resolução também antecipa que, mais tarde, surgirá uma inclinação contrária e estabelece agora como o agente lidará com ela. A resolução tem duas camadas: (1) uma intenção de primeira ordem de fazer $x$ e (2) uma <strong>meta intenção de não reconsiderar</strong> essa intenção diante da tentação prevista.
+
+Não reabrir a deliberação pode ser racional porque, em $t_1$, diante da tentação — tarde da noite, numa festa ou quando está cansado —, a atenção e a avaliação podem ser enviesadas pela racionalização e pela miopia temporal. Começar de novo a comparação naquele momento facilita desculpas como “só hoje” ou “amanhã compenso”. Para Holton, a fraqueza da vontade característica consiste em reconsiderar e abandonar depressa demais uma resolução justamente sob a pressão que ela pretendia antecipar.
 
 ### 3.3 A distinção de Holton entre akrasia e fraqueza da vontade
 
