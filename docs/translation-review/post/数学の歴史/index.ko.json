@@ -2,44 +2,44 @@
   "version": 1,
   "article": "post/数学の歴史",
   "sourceLocale": "ja",
-  "reviewedAt": "2026-11-28",
+  "reviewedAt": "2026-12-26",
   "reviewer": "Codex (AI)",
   "reviews": {
     "post/数学の歴史/index.ko.md": {
       "source": "post/数学の歴史/index.md",
-      "sourceHash": "1904ff9653cdc243a84a5e40b1c421d256a78e91bcb2b89db654f305e99c6aa5",
-      "translationHash": "0cde2d23a53fdddf6279164b8afbf4b0d28e6c523cdbc99a7a25f8ecfaad4989",
-      "reviewedAt": "2026-11-28",
+      "sourceHash": "9ea8d2c2f531ded7b66ebc9a7a4c7b36debfb9575db6d0f92059f0864b6bf3e6",
+      "translationHash": "f3bae9314a8498541f1b0551c270bfda218e84f253582671a5197aa996495332",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the complete translation with the Japanese source; retained the three classical problems, spiral, curve/method list, and corrected distinction for Pappus’s hexagon theorem."
+          "note": "Compared the complete Korean edition with the Japanese source. Aligned the section label and description with the curves/methods list, added the missing Archimedes, Fermat, Descartes and Pythagoras links, and removed the empty timeline row."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked localized terms for straightedge-and-compass construction, squaring the circle, angle trisection, cube duplication, Archimedean spiral, and Pappus hexagon."
+          "note": "Checked 원의 작도 문제, 각의 삼등분, 정육면체 배적, 아르키메데스의 나선, curve names, 접선/법선 methods and chronology wording against the source."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Verified the general impossibility claims under the stated tool restriction and the three intersection pairs in Pappus’s hexagon theorem; no equations or derivations occur."
+          "note": "Compared the three construction prompts and Archimedean-spiral description with the Japanese source. Mathematical/historical claims were not independently fact-checked."
         },
         "code": {
           "status": "not_applicable",
-          "note": "No code blocks, configurations, or code examples occur."
+          "note": "No code, configuration, or diagrams occur in either edition."
         },
         "links": {
           "status": "checked",
-          "note": "Compared all seven historical/mathematical reference targets and checked any locale-specific internal links against existing translated bundles."
+          "note": "Checked the localized Archimedes links (two occurrences), Pythagoras, Descartes, and reference destinations against the source. The localized editions also link Fermat, whose name appears in the source list. Confirmed the corresponding local language bundles exist; external Wikipedia availability was not checked."
         }
       },
-      "summary": "Clarified the straightedge-and-compass restriction, separated the Pappus hexagon theorem from the curve/method list, replaced unsupported timeline entries with sourced milestones, and aligned all language versions.",
+      "summary": "日本語原文と全節を照合し、翻訳の不自然さ、内部リンクの不足、見出しと内容の不一致を修正しました。曲線・接線法・法線法の一覧に合わせ、旧「パップスの定理」見出しを原文から改め、空の年表行も削除しました。",
       "limitations": [
-        "AI review; no independent native-speaker or math-historian signoff is claimed.",
-        "Applies only to the exact source and translation hashes recorded here.",
-        "Thai translation is absent and was not reviewed.",
-        "Build, deployment, and post-publication checks remain pending."
+        "Reviewer was Codex (AI); no native-speaker signoff is claimed.",
+        "This record applies only to the exact source and translation hashes above.",
+        "Historical dates and mathematical historical claims were compared for translation fidelity but were not independently verified against historical sources.",
+        "External reference availability, full-site build, browser visual/accessibility review, deployment and post-publication inspection were not performed."
       ]
     }
   }

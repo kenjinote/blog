@@ -1,5 +1,5 @@
 ---
-title: 'Sejarah Matematika dan Masalah Sulit di Zaman Kuno: Mempelajari Tiga Masalah Konstruksi Besar dan Spiral Archimedes'
+title: "Sejarah Matematika dan Masalah Konstruksi Kuno: Tiga Masalah Klasik Yunani dan Spiral Archimedes"
 date: "2026-09-24T19:44:38+09:00"
 slug: "MatematikaのSejarah"
 date: 2023-07-22T15:25:10+09:00
@@ -7,7 +7,7 @@ tags: ["matematika", "sejarah"]
 draft: false
 image: "img.webp"
 categories: ["math-cryptography-quantum"]
-description: 'Kami akan mengulas sejarah matematika bersama dengan peristiwa dan kronologi kuno. Kami akan menjelaskan secara mendetail tentang penemuan penting dan jejak sejarah yang mendukung perkembangan matematika, seperti tiga masalah besar konstruksi dari zaman Yunani kuno (mengkuadratkan lingkaran, membagi tiga sudut, menggandakan kubus), Spiral Archimedes, dan Teorema Pappus.'
+description: 'Kami akan mengulas sejarah matematika bersama dengan peristiwa dan kronologi kuno. Kami akan menjelaskan secara mendetail tentang penemuan penting dan jejak sejarah yang mendukung perkembangan matematika, seperti tiga masalah besar konstruksi dari zaman Yunani kuno (mengkuadratkan lingkaran, membagi tiga sudut, menggandakan kubus), Spiral Archimedes, serta kurva-kurva bersejarah dan metode garis singgung dan garis normal.'
 ---
 
 ### Tiga masalah konstruksi Yunani Kuno
@@ -15,12 +15,12 @@ description: 'Kami akan mengulas sejarah matematika bersama dengan peristiwa dan
 2. Diberikan sudut sembarang, bagilah menjadi tiga bagian yang sama besar (Triseksi sudut)
 3. Diberikan sebuah kubus, buatlah kubus dengan volume dua kali lipat dari kubus tersebut (Menggandakan kubus)
 
-### Spiral [Archimedes](https://kenji.blog/id/p/archimedes/)
+### [Spiral Archimedes](https://kenji.blog/id/p/archimedes/)
 Pada sebuah bidang, putar sinar OB di sekitar titik tetap O dengan kecepatan seragam. Jika posisi awal adalah OA,
 dan titik P mulai bergerak dari O di sepanjang OB dengan kecepatan konstan pada saat yang sama ketika sinar mulai bergerak dari OA,
-maka garis yang digambar oleh titik P adalah spiral [Archimedes](https://kenji.blog/id/p/archimedes/).
+maka garis yang digambar oleh titik P adalah [spiral Archimedes](https://kenji.blog/id/p/archimedes/).
 
-### Teorema Pappus
+### Kurva serta Metode Garis Singgung dan Normal
 - Sikloid
 - Konkoid Nicomedes
 - Sisoid Diocles
@@ -35,7 +35,6 @@ maka garis yang digambar oleh titik P adalah spiral [Archimedes](https://kenji.b
 | Sekitar 2800 SM | Peradaban Lembah Indus menggunakan sistem ukuran dan berat desimal   |
 | Sekitar 2700 SM | Bangsa Mesir menggunakan tali dan triple [Pythagoras](https://kenji.blog/id/p/pythagoras/) untuk memeriksa sudut |
 | Sekitar 2500 SM | Sempoa (abacus), alat yang digunakan untuk menghitung, ditemukan        |
-| Sekitar 2500 SM |         |
 
 ### Referensi
 - [Sejarah matematika](https://id.wikipedia.org/wiki/Sejarah_matematika)

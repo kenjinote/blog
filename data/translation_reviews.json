@@ -48670,135 +48670,123 @@
     },
     "post/数学の歴史/index.ar.md": {
       "source": "post/数学の歴史/index.md",
-      "reviewedAt": "2026-11-28",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
-      "sourceHash": "1904ff9653cdc243a84a5e40b1c421d256a78e91bcb2b89db654f305e99c6aa5",
-      "translationHash": "fb72a3609cbc08c40903ec20171340e049a852087588b58cbf8c9585c6f23a3a",
+      "sourceHash": "9ea8d2c2f531ded7b66ebc9a7a4c7b36debfb9575db6d0f92059f0864b6bf3e6",
+      "translationHash": "13121f4c7edd135c2532529019f992e3d0fdeddd23f720596d84f33eea8f7e1b",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/数学の歴史/index.ar.json",
-      "evidenceHash": "18fa613fa2569af94338ea8bbcfa71b97e1afe53086707849c03dc53975c4d76",
-      "scopeIncomplete": true
+      "evidenceHash": "5db5c68aa62c45d11679fcd2adf6d58181f05f43018aa08d706c5e4dbbde826b"
     },
     "post/数学の歴史/index.de.md": {
       "source": "post/数学の歴史/index.md",
-      "reviewedAt": "2026-11-28",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
-      "sourceHash": "1904ff9653cdc243a84a5e40b1c421d256a78e91bcb2b89db654f305e99c6aa5",
-      "translationHash": "91a5c9acc6882f8440f9670f6e0189eefdbb8f5980e01080f8914ce0dfef0667",
+      "sourceHash": "9ea8d2c2f531ded7b66ebc9a7a4c7b36debfb9575db6d0f92059f0864b6bf3e6",
+      "translationHash": "1e5df5e6eb53033ebd77089e5a1b9fa61b163d086f14c65c0e45e118921e7f8c",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/数学の歴史/index.de.json",
-      "evidenceHash": "ed6977846dbddd1b546cff275dcc0f9084d85d33832cad541e57e3bf1361c7ce",
-      "scopeIncomplete": true
+      "evidenceHash": "c26b8e8aec1e6c74b93b284fbb7fa68dd3d91be6920df13776849f58eeb46d80"
     },
     "post/数学の歴史/index.en.md": {
       "source": "post/数学の歴史/index.md",
-      "reviewedAt": "2026-11-28",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
-      "sourceHash": "1904ff9653cdc243a84a5e40b1c421d256a78e91bcb2b89db654f305e99c6aa5",
-      "translationHash": "1e62dcd9ecc943d834043f655d1357b2910c6c07c43f460fd49371173f6aad02",
+      "sourceHash": "9ea8d2c2f531ded7b66ebc9a7a4c7b36debfb9575db6d0f92059f0864b6bf3e6",
+      "translationHash": "1088aef1135265679b8e8b494f6732bb1e1828961a56ed919bd7009dbbe7105a",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/数学の歴史/index.en.json",
-      "evidenceHash": "67604f225e4d6908ef7c3e2dedb2b10fcddfd59f1802f987365cc2d001eb2b20",
-      "scopeIncomplete": true
+      "evidenceHash": "2968bd5d8ca56b382ca11636b5c4ee2c9647739e8eacb3858a66c8518ee12bf8"
     },
     "post/数学の歴史/index.es.md": {
       "source": "post/数学の歴史/index.md",
-      "reviewedAt": "2026-11-28",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
-      "sourceHash": "1904ff9653cdc243a84a5e40b1c421d256a78e91bcb2b89db654f305e99c6aa5",
-      "translationHash": "7a6e0ba364829ec88257c672647dac209bb6b80d326b7adfb080df9b99f2ded6",
+      "sourceHash": "9ea8d2c2f531ded7b66ebc9a7a4c7b36debfb9575db6d0f92059f0864b6bf3e6",
+      "translationHash": "3486e408cb1272c04dca1a24847daf9103d46d6302fa464f126aa1a59e820a6e",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/数学の歴史/index.es.json",
-      "evidenceHash": "0f2ff7a64837d3435c37a3e441ccca48d41909b2a614cafc08fbacbbf1fd40d5",
-      "scopeIncomplete": true
+      "evidenceHash": "333067c4bb01468d742e6aec219c2a851d0e9b24968ed4a84c1ec2c47a504676"
     },
     "post/数学の歴史/index.fr.md": {
       "source": "post/数学の歴史/index.md",
-      "reviewedAt": "2026-11-28",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
-      "sourceHash": "1904ff9653cdc243a84a5e40b1c421d256a78e91bcb2b89db654f305e99c6aa5",
-      "translationHash": "3e7309cd87a9710d8b66aa8ef4dafd872f0031b1652ee2595b0a646dc842b152",
+      "sourceHash": "9ea8d2c2f531ded7b66ebc9a7a4c7b36debfb9575db6d0f92059f0864b6bf3e6",
+      "translationHash": "320e6191480678f5d48b1aab1dc6846b7d3acfeaa032b0a1d655da0a4fef2a09",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/数学の歴史/index.fr.json",
-      "evidenceHash": "3636838bdca189d9a7cb05666b079cdc08de8e374e0447b8786f508a79878d01",
-      "scopeIncomplete": true
+      "evidenceHash": "287c39075a670e72b80b9129a364f307c513184af2a4e63d4dd39a7f60d47bf3"
     },
     "post/数学の歴史/index.hi.md": {
       "source": "post/数学の歴史/index.md",
-      "reviewedAt": "2026-11-28",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
-      "sourceHash": "1904ff9653cdc243a84a5e40b1c421d256a78e91bcb2b89db654f305e99c6aa5",
-      "translationHash": "24ca349cefffaed46df1c24b4596c3afe386253570ccb4a78b19728e51548749",
+      "sourceHash": "9ea8d2c2f531ded7b66ebc9a7a4c7b36debfb9575db6d0f92059f0864b6bf3e6",
+      "translationHash": "55903ae1cb4f66b7aa455fed591292539dd7e7248d14226446b658110a598b44",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/数学の歴史/index.hi.json",
-      "evidenceHash": "6f60b8507dbd26959afb70d4993b884839c46b16f089ce957363ef64da4231de",
-      "scopeIncomplete": true
+      "evidenceHash": "43b8b988d6d29661f396f16693bf881eac88aceb3025f0cb57a3993d5d2435a1"
     },
     "post/数学の歴史/index.id.md": {
       "source": "post/数学の歴史/index.md",
-      "reviewedAt": "2026-11-28",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
-      "sourceHash": "1904ff9653cdc243a84a5e40b1c421d256a78e91bcb2b89db654f305e99c6aa5",
-      "translationHash": "4f76bd5b212b2b4e01da663ca5012a64f6a8caa569d4099efb9f081021bedbe1",
+      "sourceHash": "9ea8d2c2f531ded7b66ebc9a7a4c7b36debfb9575db6d0f92059f0864b6bf3e6",
+      "translationHash": "435125b39f9ad74a3554310216c1d7ba66231637eac28e422a0e0dc64c61da56",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/数学の歴史/index.id.json",
-      "evidenceHash": "c772636a6b70fcb944f5008ea476d910fb64901ebab76077f541732c01f83778",
-      "scopeIncomplete": true
+      "evidenceHash": "cdce0ff55f5bd28e5a3355218ab86cd9f8139e21fa80cceaf4b3eb0b1865297f"
     },
     "post/数学の歴史/index.ko.md": {
       "source": "post/数学の歴史/index.md",
-      "reviewedAt": "2026-11-28",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
-      "sourceHash": "1904ff9653cdc243a84a5e40b1c421d256a78e91bcb2b89db654f305e99c6aa5",
-      "translationHash": "0cde2d23a53fdddf6279164b8afbf4b0d28e6c523cdbc99a7a25f8ecfaad4989",
+      "sourceHash": "9ea8d2c2f531ded7b66ebc9a7a4c7b36debfb9575db6d0f92059f0864b6bf3e6",
+      "translationHash": "f3bae9314a8498541f1b0551c270bfda218e84f253582671a5197aa996495332",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/数学の歴史/index.ko.json",
-      "evidenceHash": "2299e226ffbb41d4d2bd11c40461019727a612f2fd39870f4364d1d3e0a1a035",
-      "scopeIncomplete": true
+      "evidenceHash": "97366cbc34e4366aa36ba51774ed1d26289bca7c158b7b8fa763ef30e476dc01"
     },
     "post/数学の歴史/index.pt.md": {
       "source": "post/数学の歴史/index.md",
-      "reviewedAt": "2026-11-28",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
-      "sourceHash": "1904ff9653cdc243a84a5e40b1c421d256a78e91bcb2b89db654f305e99c6aa5",
-      "translationHash": "692d244287317c1a82cbb0d7634f25954c269c42aa19c4d45b3a59a9589faf43",
+      "sourceHash": "9ea8d2c2f531ded7b66ebc9a7a4c7b36debfb9575db6d0f92059f0864b6bf3e6",
+      "translationHash": "9d00e2d69bf321ce01ba96e5de1eb5f64758bb1f7776f2773afa6d811fc95982",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/数学の歴史/index.pt.json",
-      "evidenceHash": "d4f0c7a31d87bc095efe1e910c9fc2d36af682e1bb5723e08c7b15fccf9ec550",
-      "scopeIncomplete": true
+      "evidenceHash": "c97a43257b59e01d08c8f640b532a0fb81e6c936f99a851414f1172c5b360706"
     },
     "post/数学の歴史/index.ru.md": {
       "source": "post/数学の歴史/index.md",
-      "reviewedAt": "2026-11-28",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
-      "sourceHash": "1904ff9653cdc243a84a5e40b1c421d256a78e91bcb2b89db654f305e99c6aa5",
-      "translationHash": "d18399263d096c76158ef96acf9454453affd192fa329ce3ec4de7545c15d0eb",
+      "sourceHash": "9ea8d2c2f531ded7b66ebc9a7a4c7b36debfb9575db6d0f92059f0864b6bf3e6",
+      "translationHash": "0465192dc4ae678d92cd78d66583c1f96f8b72e07f2c1e0df832ea9e35b4e410",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/数学の歴史/index.ru.json",
-      "evidenceHash": "e4d41a1064a2701015250b6e74a99438d9385975a2638bd4584139860f81dcb9",
-      "scopeIncomplete": true
+      "evidenceHash": "d497af3bad5f79c6d6af42d238f0dec7a8ebe1036a14e439aa1fe92bb85132e8"
     },
     "post/数学の歴史/index.zh-cn.md": {
       "source": "post/数学の歴史/index.md",
-      "reviewedAt": "2026-11-28",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
-      "sourceHash": "1904ff9653cdc243a84a5e40b1c421d256a78e91bcb2b89db654f305e99c6aa5",
-      "translationHash": "a05d3d5b63f84efe3032a1d1db5275625598d21db02831c47ffeb3175cd17bff",
+      "sourceHash": "9ea8d2c2f531ded7b66ebc9a7a4c7b36debfb9575db6d0f92059f0864b6bf3e6",
+      "translationHash": "4819d22843dc4b3bb81efd353148983bfa69a1fb1fd7d0677d8a20a656651f99",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/数学の歴史/index.zh-cn.json",
-      "evidenceHash": "8fb6c4623b584f4c2aa64c200e09fb93b27647a8098c1033ea7563b578040c89",
-      "scopeIncomplete": true
+      "evidenceHash": "91d344f365291a1c41332693946d4078b0dafe8e82cfe16b59897cc98819ed85"
     },
     "post/数学の歴史/index.zh-tw.md": {
       "source": "post/数学の歴史/index.md",
-      "reviewedAt": "2026-11-28",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
-      "sourceHash": "1904ff9653cdc243a84a5e40b1c421d256a78e91bcb2b89db654f305e99c6aa5",
-      "translationHash": "e43d9fd92d356c7efc81cbd4bba42aca2f7a564deb387745578e245b67ff1471",
+      "sourceHash": "9ea8d2c2f531ded7b66ebc9a7a4c7b36debfb9575db6d0f92059f0864b6bf3e6",
+      "translationHash": "9d7fe50ed3b0e8a747e436faaf8648db4b26b1eff6caf6b38d29b37b47bbef90",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/数学の歴史/index.zh-tw.json",
-      "evidenceHash": "d63759b5b77bdc3de9d0d82e8771d3950e8d1a2a03516f1507aca74857d057e3",
-      "scopeIncomplete": true
+      "evidenceHash": "957fd3238279cd6c819799d9378f57554709d222d1443c3c2c78df20580aec8a"
     },
     "post/steam-locomotive-mechanism/index.ar.md": {
       "source": "post/steam-locomotive-mechanism/index.md",
