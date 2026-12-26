@@ -102,6 +102,13 @@ class ReviewTest(unittest.TestCase):
         self.assertEqual(row["status"], "scope_incomplete")
         self.assertTrue(row["scopeIncomplete"])
 
+    def test_existing_thai_article_is_in_review_queue(self):
+        thai = self.root / "content/post/sample/index.th.md"
+        thai.write_text("คำแปล\n", encoding="utf-8")
+        row = next(row for row in reviews.rows(reviews.load_ledger()) if row["language"] == "th")
+        self.assertEqual(row["translation"], "post/sample/index.th.md")
+        self.assertEqual(row["status"], "unreviewed")
+
 
 if __name__ == "__main__":
     unittest.main()

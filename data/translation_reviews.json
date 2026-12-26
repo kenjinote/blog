@@ -48244,13 +48244,14 @@
     },
     "post/central-limit-theorem/index.th.md": {
       "source": "post/central-limit-theorem/index.md",
-      "reviewedAt": "2026-12-16",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "sourceHash": "3c9f641bcb5fa75c09f5e22349b492bcb8be4829782c3265b166e0c0e0fac3c6",
-      "translationHash": "daca7caefe11b82efb7dc6d54c5c1c8f0c19f53eff1f8c936fd48a740f64a2d6",
+      "translationHash": "a6d7ae361b47bac9d047957752a4e7aa7fcaccada3a4c360d659a5af20de65d4",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/central-limit-theorem/review.json",
-      "evidenceHash": "c7b0c1360a3eb20e8e00abd028022cbaa2c51ff1c6804e3e59663a68d272200b"
+      "evidenceHash": "8c16081661ac99c0a0a61806871e705a523f6f1099670c253087382ccff6a33f",
+      "scopeIncomplete": true
     },
     "post/cross-site-scripting-xss-csrf-security/index.th.md": {
       "source": "post/cross-site-scripting-xss-csrf-security/index.md",

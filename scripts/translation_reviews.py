@@ -16,7 +16,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 LEDGER = ROOT / "data/translation_reviews.json"
-LANGUAGES = ("en", "zh-cn", "es", "ko", "pt", "zh-tw", "hi", "fr", "de", "ar", "ru", "id")
+LANGUAGES = ("en", "zh-cn", "es", "ko", "pt", "zh-tw", "hi", "fr", "de", "ar", "ru", "id", "th")
 CHECKS = {"meaning", "terminology", "mathematics", "code", "links"}
 
 

@@ -189,39 +189,39 @@
     "post/central-limit-theorem/index.th.md": {
       "source": "post/central-limit-theorem/index.md",
       "sourceHash": "3c9f641bcb5fa75c09f5e22349b492bcb8be4829782c3265b166e0c0e0fac3c6",
-      "translationHash": "daca7caefe11b82efb7dc6d54c5c1c8f0c19f53eff1f8c936fd48a740f64a2d6",
-      "reviewedAt": "2026-12-16",
+      "translationHash": "a6d7ae361b47bac9d047957752a4e7aa7fcaccada3a4c360d659a5af20de65d4",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared this localized edition section by section with the Japanese source, including the i.i.d. assumptions, standardized sample mean, sampling interpretation, applications, proof outline and examples. Updated the diagram to show standardization before the normal-limit result."
+          "note": "Compared the complete Thai title, introduction, sections 1–7, and appendices 1–5 with the Japanese source. Claims about i.i.d. variables, finite positive variance, the Cauchy counterexample, and the interpretation of the CLT are aligned."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked the locale-specific terms for the central limit theorem, standardization, sample mean, variance, standard error, characteristic function, and convergence in distribution against the surrounding explanations."
+          "note": "Checked Thai terminology for the central limit theorem, i.i.d. sampling, standardization, standard error, characteristic functions, convergence in distribution, and the Lévy continuity theorem."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the four display equations against the Japanese source: CLT normalization, sample-mean expectation/variance/standard error, characteristic-function expansion, and limit. Verified the Cauchy and perfectly dependent counterexamples; the claims match the classical iid finite-variance theorem. Supplemental cross-edition check on 2026-12-19: all four displayed equations were compared across the Japanese source and 13 translations; eqs. 2–4 are identical, and eq. 1 differs only in the localized “as n tends to infinity” wording."
+          "note": "Compared all four displayed equations and their surrounding conditions with the source; normalized equation bodies match. Checked the Cauchy and dependent-identical-variable examples."
         },
         "code": {
           "status": "checked",
-          "note": "Compared the Python simulation AST across all 13 translations; executable statements are identical and differences are comments only. On 2026-12-19, executed the Japanese source block with CPython, NumPy and Matplotlib using the non-interactive Agg backend; it completed successfully. The expected non-interactive plt.show warning occurred; chart appearance was not visually checked."
+          "note": "The executable Python lines match the Japanese source after excluding localized comments. Reviewed the Mermaid diagram structure and labels; its five-node, four-edge sequence matches the source."
         },
         "links": {
           "status": "checked",
-          "note": "Checked localized internal links to the Gaussian distribution, Taylor series, law of large numbers and Cauchy article; all corresponding locale targets exist. The MIT lecture and Lindeberg DOI references are present."
+          "note": "All six Markdown link occurrences match the source in target and order. Added the previously missing second Cauchy article link. External destination availability was not re-fetched in this pass."
         }
       },
-      "summary": "Completed a full-scope AI comparison of the th edition against the Japanese source. Confirmed meaning, terminology, mathematics, code and links. Corrected the process diagram so readers standardize sample means before the CLT normal-limit conclusion. The translation remains subject to native-editor review. Revalidated the current edition hash on 2026-12-16, including the qualified theorem scope, the iid finite-variance diagram precondition, the law-of-large-numbers comparison, and the Lindeberg bibliography entry. Supplemental validation on 2026-12-19: rechecked the four display equations across all editions, confirmed identical executable Python ASTs in all 13 translations, and ran the shared source code successfully.",
+      "summary": "Full-text AI content review of the Thai central limit theorem edition against the current Japanese source. Restored one missing cross-reference and checked mathematical statements, Python, Mermaid structure, terminology, and references.",
       "limitations": [
-        "Reviewer was Codex (AI); a native-speaking editor has not signed off.",
-        "The Python source block ran successfully under the non-interactive Agg backend; visual review of the resulting figure, article browser rendering and assistive-technology behavior remain pending.",
-        "Rendered output has not yet received browser visual, screen-reader or deployed-page review.",
-        "The reviewed revisions and evidence are committed and pushed on branch codex/review-all-translations; the article has not been published, and deployed-page checks remain pending."
-      ]
+        "AI review; no human or native Thai editor has certified idiom or specialized terminology.",
+        "Hugo-rendered page and public publication verification remain outstanding.",
+        "External link destinations were compared with the source but not re-fetched for availability in this pass."
+      ],
+      "scopeIncomplete": true
     },
     "post/central-limit-theorem/index.zh-tw.md": {
       "source": "post/central-limit-theorem/index.md",
