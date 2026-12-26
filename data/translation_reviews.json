@@ -95296,7 +95296,7 @@
       "translationHash": "5f1c5074643ee25a62e89f797c744e2bd327fc6821e61593b3d6fa4658fd111d",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/web-security-basics-cors-csp/review.json",
-      "evidenceHash": "a6ec51bdb77e5b524ed4ff7cfb6e318f6d5df0ef413923690218c5d729392b92"
+      "evidenceHash": "a3223176c40a7bb0a4f880e93b6c6c8b6c4d6bdd31926010457ae3bb0fefc238"
     },
     "post/web-security-basics-cors-csp/index.en.md": {
       "source": "post/web-security-basics-cors-csp/index.md",
@@ -95306,7 +95306,7 @@
       "translationHash": "fae5d17ed7349e9633e72fc51daf7644f350e6493caf29aa75e02069bd951611",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/web-security-basics-cors-csp/review.json",
-      "evidenceHash": "e9542a6107ecdb5578cff73e8c3436141768ab2e3023d47fb1c903e0031666ec"
+      "evidenceHash": "ef2896f8be2a179e9867208b061693453bdd590f644e67a885b3e7bb49101303"
     },
     "post/web-security-basics-cors-csp/index.de.md": {
       "source": "post/web-security-basics-cors-csp/index.md",
@@ -95316,7 +95316,7 @@
       "translationHash": "325283a46d5b497e34b08ca7a14d04404187912f6b4544515203505dbeb2bbf8",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/web-security-basics-cors-csp/review.json",
-      "evidenceHash": "df7ba5fbe9d2484bb31713f6ec3cd457ec4346340500bf777ad8fa5cde0959b2"
+      "evidenceHash": "b2173667b2bc42cacfc285d0d99dd5b0717d3dc76f8d821791738c19e48e021f"
     },
     "post/web-security-basics-cors-csp/index.zh-cn.md": {
       "source": "post/web-security-basics-cors-csp/index.md",
@@ -95326,7 +95326,7 @@
       "translationHash": "698506deb83fe5c97ab8a01aa8599813950ee0fc3caae2a9650792a7f4ada645",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/web-security-basics-cors-csp/review.json",
-      "evidenceHash": "20e6a74a6d2fb0c545c32d47192988f6f682cef5e6dd723e089426907621e0a0"
+      "evidenceHash": "ca7dff5559cfa83853e233024dba0a39465f92abb689c7f17f13befa25fe5fef"
     },
     "post/web-security-basics-cors-csp/index.ko.md": {
       "source": "post/web-security-basics-cors-csp/index.md",
@@ -95336,7 +95336,7 @@
       "translationHash": "c1ec5ad7fc5754b9dffab1db8fb99aa7ec0d90eaabe674a6ea6df20a5adfe54c",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/web-security-basics-cors-csp/review.json",
-      "evidenceHash": "65a7c5c02dae20fefb45d26c3a4ec4b9ecd4ebc0c5d9e0959fc34cdc0a061067"
+      "evidenceHash": "7bad430ba03ca56665b25528ebe1fc60007c0d9b1ac64525395e8828af32af6e"
     },
     "post/web-security-basics-cors-csp/index.pt.md": {
       "source": "post/web-security-basics-cors-csp/index.md",
@@ -95346,7 +95346,7 @@
       "translationHash": "a2d37af5986c2f378583a509d6fd557fff7655410e0207e7958f6f4a611031cf",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/web-security-basics-cors-csp/review.json",
-      "evidenceHash": "c930c5aed33a9c06fa391d598cb9324acf275a6cde590d46576538d4ae81997c"
+      "evidenceHash": "fd51c55a4a9bb5d9487060480ed8d08ffbeb42d412ed8629de89677e04c42895"
     },
     "post/web-security-basics-cors-csp/index.fr.md": {
       "source": "post/web-security-basics-cors-csp/index.md",
@@ -95356,7 +95356,7 @@
       "translationHash": "f9a2fb6976d98a79e490128e9f9ebf206198457101a60d2623373b3f9d8bcbf1",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/web-security-basics-cors-csp/review.json",
-      "evidenceHash": "0d22ee02dfe3f850aa0486582f6a08e23ce311315bf0a28af17fdce563aa7f5d"
+      "evidenceHash": "d3948ce32dd2fd42c2132c8dd83166ba0704eccf52dc24a10ad77fbbd35c7253"
     },
     "post/web-security-basics-cors-csp/index.id.md": {
       "source": "post/web-security-basics-cors-csp/index.md",
@@ -95366,7 +95366,7 @@
       "translationHash": "be99a416b476431ca70fc3690fb7cbf8e631a02b2106d544ab1011c877b01a1c",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/web-security-basics-cors-csp/review.json",
-      "evidenceHash": "54def564da32507997d2cc1556d59df9fde8e1a40014b84848d7d7d9f5cb338d"
+      "evidenceHash": "c3c4d661efb75f6cad7b08f469c33a15352a6b9d48605c86801e20b2af2283ef"
     },
     "post/web-security-basics-cors-csp/index.hi.md": {
       "source": "post/web-security-basics-cors-csp/index.md",
@@ -95376,7 +95376,7 @@
       "translationHash": "010b0f8492946d2d01b42980aa597e099e59189d296df19f24a59bbc24bcfa14",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/web-security-basics-cors-csp/review.json",
-      "evidenceHash": "71a88c4ed9a86b8721d6ea3a6f2b472fb291f39688ec27092b6cd1cb05125b4f"
+      "evidenceHash": "83b6c836bf2c58cfd4cd612c63ccee57183061900035a9d01ea4f10fe97fe734"
     },
     "post/web-security-basics-cors-csp/index.ru.md": {
       "source": "post/web-security-basics-cors-csp/index.md",
@@ -95386,7 +95386,7 @@
       "translationHash": "e325b4ef28198967e1b2b705cddacd1ea84c9bc659dc7b22a54b1871bb8fc9b4",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/web-security-basics-cors-csp/review.json",
-      "evidenceHash": "90fe1299bbfaec1612f977c0551f26ab35b8fe42f24632dec32c2a617d3e1b66"
+      "evidenceHash": "020afacacbdd809f402db4e0073a97caf223d7cc07423c166830666fb59273f1"
     },
     "post/web-security-basics-cors-csp/index.zh-tw.md": {
       "source": "post/web-security-basics-cors-csp/index.md",
@@ -95396,7 +95396,7 @@
       "translationHash": "e0497810b0482d4b66d424b43eaf2d100e3c1e37d1afe6f655eaf516f46c612e",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/web-security-basics-cors-csp/review.json",
-      "evidenceHash": "e08ad18eb4dbce75466ae99fa751f32331b50607d1104173e66c80a68a2b8548"
+      "evidenceHash": "ddb8f94e81bcccd1f9d28f33eaacdbf3fb79e1b433833b1a13e45daafacdee03"
     },
     "post/web-security-basics-cors-csp/index.ar.md": {
       "source": "post/web-security-basics-cors-csp/index.md",
@@ -95406,7 +95406,7 @@
       "translationHash": "7333525b75baf27eee30bb35cfd1d41a2e58ebbf48617cef2a07a5b67c3b2bf5",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/web-security-basics-cors-csp/review.json",
-      "evidenceHash": "07c3f85ad48878347265dd8bf41e70238cc6afa53656e4039c3b8ec5597dd835"
+      "evidenceHash": "e7343f8abb455708139bececa4ef063cd67fb0675d37f70b1dc67f7d5514034f"
     },
     "post/web-application-vulnerability-owasp-top-10/index.en.md": {
       "source": "post/web-application-vulnerability-owasp-top-10/index.md",

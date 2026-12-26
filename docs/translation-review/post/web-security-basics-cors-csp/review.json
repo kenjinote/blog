@@ -35,8 +35,17 @@
         "Reviewer was Codex (AI); a native Spanish-speaking security editor has not signed off.",
         "Code examples were checked statically but not executed; Mermaid diagrams were not visually inspected in a browser.",
         "No browser visual, screen-reader, or accessibility review was performed.",
-        "The branch edits are pushed, but the public page showed older content at the last check. Production publication and post-publication verification remain pending."
-      ]
+        "The isolated article build succeeded on this revision; full-site integration and production publication/post-publication verification remain pending."
+      ],
+      "renderVerification": {
+        "date": "2026-12-26",
+        "engine": "Hugo v0.139.0",
+        "scope": "Isolated content bundle for web-security-basics-cors-csp; production/minified output.",
+        "result": "Exit 0; rendered Japanese source and all 12 existing translations (13 pages). No Thai article file exists.",
+        "htmlChecks": "Every page has 30 headings, 24 preformatted code blocks, four Mermaid diagrams, one HTTPS canonical URL, and 14 unique alternate links (13 editions plus x-default).",
+        "warnings": "Hugo emitted missing-i18n warnings for Portuguese UI keys. Portuguese labels were present in the rendered HTML; full-site warning diagnosis remains open.",
+        "limitations": "This verifies only the isolated article bundle. Full-site integration, browser visual/accessibility review, deployment, and public post-publication verification remain outstanding."
+      }
     },
     "post/web-security-basics-cors-csp/index.en.md": {
       "source": "post/web-security-basics-cors-csp/index.md",
@@ -72,8 +81,17 @@
         "Reviewer was Codex (AI); a native English-speaking security editor has not signed off.",
         "Code examples were checked statically but not executed; Mermaid diagrams were not visually inspected in a browser.",
         "No browser visual, screen-reader, or accessibility review was performed.",
-        "The branch edits are pushed, but the public page showed older content at the last check. Production publication and post-publication verification remain pending."
-      ]
+        "The isolated article build succeeded on this revision; full-site integration and production publication/post-publication verification remain pending."
+      ],
+      "renderVerification": {
+        "date": "2026-12-26",
+        "engine": "Hugo v0.139.0",
+        "scope": "Isolated content bundle for web-security-basics-cors-csp; production/minified output.",
+        "result": "Exit 0; rendered Japanese source and all 12 existing translations (13 pages). No Thai article file exists.",
+        "htmlChecks": "Every page has 30 headings, 24 preformatted code blocks, four Mermaid diagrams, one HTTPS canonical URL, and 14 unique alternate links (13 editions plus x-default).",
+        "warnings": "Hugo emitted missing-i18n warnings for Portuguese UI keys. Portuguese labels were present in the rendered HTML; full-site warning diagnosis remains open.",
+        "limitations": "This verifies only the isolated article bundle. Full-site integration, browser visual/accessibility review, deployment, and public post-publication verification remain outstanding."
+      }
     },
     "post/web-security-basics-cors-csp/index.de.md": {
       "source": "post/web-security-basics-cors-csp/index.md",
@@ -109,8 +127,17 @@
         "Reviewer was Codex (AI); a native German-speaking security editor has not signed off.",
         "Code examples were checked statically but not executed; Mermaid diagrams were not visually inspected in a browser.",
         "No browser visual, screen-reader, or accessibility review was performed.",
-        "The branch edits are pushed, but the public page still showed older content at the last check. Production publication and post-publication verification remain pending."
-      ]
+        "The isolated article build succeeded on this revision; full-site integration and production publication/post-publication verification remain pending."
+      ],
+      "renderVerification": {
+        "date": "2026-12-26",
+        "engine": "Hugo v0.139.0",
+        "scope": "Isolated content bundle for web-security-basics-cors-csp; production/minified output.",
+        "result": "Exit 0; rendered Japanese source and all 12 existing translations (13 pages). No Thai article file exists.",
+        "htmlChecks": "Every page has 30 headings, 24 preformatted code blocks, four Mermaid diagrams, one HTTPS canonical URL, and 14 unique alternate links (13 editions plus x-default).",
+        "warnings": "Hugo emitted missing-i18n warnings for Portuguese UI keys. Portuguese labels were present in the rendered HTML; full-site warning diagnosis remains open.",
+        "limitations": "This verifies only the isolated article bundle. Full-site integration, browser visual/accessibility review, deployment, and public post-publication verification remain outstanding."
+      }
     },
     "post/web-security-basics-cors-csp/index.zh-cn.md": {
       "source": "post/web-security-basics-cors-csp/index.md",
@@ -145,7 +172,7 @@
       "limitations": [
         "Reviewer is Codex (AI); no native-language security editor has signed off.",
         "Mermaid diagrams were checked statically, not visually rendered in a browser.",
-        "No full-site build, accessibility review, deployment, or post-publication verification was performed for this revision."
+        "The isolated article build succeeded; full-site integration, browser visual/accessibility review, deployment, and post-publication verification remain outstanding."
       ],
       "referencesChecked": [
         "OWASP XSS Prevention Cheat Sheet: https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html",
@@ -159,6 +186,15 @@
         "command": "not run after full Simplified Chinese article review",
         "status": "not verified",
         "reason": "No current rendered-page or deployed-page result is claimed."
+      },
+      "renderVerification": {
+        "date": "2026-12-26",
+        "engine": "Hugo v0.139.0",
+        "scope": "Isolated content bundle for web-security-basics-cors-csp; production/minified output.",
+        "result": "Exit 0; rendered Japanese source and all 12 existing translations (13 pages). No Thai article file exists.",
+        "htmlChecks": "Every page has 30 headings, 24 preformatted code blocks, four Mermaid diagrams, one HTTPS canonical URL, and 14 unique alternate links (13 editions plus x-default).",
+        "warnings": "Hugo emitted missing-i18n warnings for Portuguese UI keys. Portuguese labels were present in the rendered HTML; full-site warning diagnosis remains open.",
+        "limitations": "This verifies only the isolated article bundle. Full-site integration, browser visual/accessibility review, deployment, and public post-publication verification remain outstanding."
       }
     },
     "post/web-security-basics-cors-csp/index.ko.md": {
@@ -194,7 +230,7 @@
       "limitations": [
         "Reviewer is Codex (AI); no native-language security editor has signed off.",
         "Mermaid diagrams were checked statically, not visually rendered in a browser.",
-        "No full-site build, accessibility review, deployment, or post-publication verification was performed for this revision."
+        "The isolated article build succeeded; full-site integration, browser visual/accessibility review, deployment, and post-publication verification remain outstanding."
       ],
       "referencesChecked": [
         "OWASP XSS Prevention Cheat Sheet: https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html",
@@ -208,6 +244,15 @@
         "command": "not run after full Korean article review",
         "status": "not verified",
         "reason": "No current rendered-page or deployed-page result is claimed."
+      },
+      "renderVerification": {
+        "date": "2026-12-26",
+        "engine": "Hugo v0.139.0",
+        "scope": "Isolated content bundle for web-security-basics-cors-csp; production/minified output.",
+        "result": "Exit 0; rendered Japanese source and all 12 existing translations (13 pages). No Thai article file exists.",
+        "htmlChecks": "Every page has 30 headings, 24 preformatted code blocks, four Mermaid diagrams, one HTTPS canonical URL, and 14 unique alternate links (13 editions plus x-default).",
+        "warnings": "Hugo emitted missing-i18n warnings for Portuguese UI keys. Portuguese labels were present in the rendered HTML; full-site warning diagnosis remains open.",
+        "limitations": "This verifies only the isolated article bundle. Full-site integration, browser visual/accessibility review, deployment, and public post-publication verification remain outstanding."
       }
     },
     "post/web-security-basics-cors-csp/index.pt.md": {
@@ -243,7 +288,7 @@
       "limitations": [
         "Reviewer is Codex (AI); no native-language security editor has signed off.",
         "Mermaid diagrams were checked statically, not visually rendered in a browser.",
-        "No full-site build, accessibility review, deployment, or post-publication verification was performed for this revision."
+        "The isolated article build succeeded; full-site integration, browser visual/accessibility review, deployment, and post-publication verification remain outstanding."
       ],
       "referencesChecked": [
         "OWASP XSS Prevention Cheat Sheet: https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html",
@@ -257,6 +302,15 @@
         "command": "not run after full Portuguese article review",
         "status": "not verified",
         "reason": "No current rendered-page or deployed-page result is claimed."
+      },
+      "renderVerification": {
+        "date": "2026-12-26",
+        "engine": "Hugo v0.139.0",
+        "scope": "Isolated content bundle for web-security-basics-cors-csp; production/minified output.",
+        "result": "Exit 0; rendered Japanese source and all 12 existing translations (13 pages). No Thai article file exists.",
+        "htmlChecks": "Every page has 30 headings, 24 preformatted code blocks, four Mermaid diagrams, one HTTPS canonical URL, and 14 unique alternate links (13 editions plus x-default).",
+        "warnings": "Hugo emitted missing-i18n warnings for Portuguese UI keys. Portuguese labels were present in the rendered HTML; full-site warning diagnosis remains open.",
+        "limitations": "This verifies only the isolated article bundle. Full-site integration, browser visual/accessibility review, deployment, and public post-publication verification remain outstanding."
       }
     },
     "post/web-security-basics-cors-csp/index.fr.md": {
@@ -292,7 +346,7 @@
       "limitations": [
         "Reviewer is Codex (AI); no native-language security editor has signed off.",
         "Mermaid diagrams were checked statically, not visually rendered in a browser.",
-        "No full-site build, accessibility review, deployment, or post-publication verification was performed for this revision."
+        "The isolated article build succeeded; full-site integration, browser visual/accessibility review, deployment, and post-publication verification remain outstanding."
       ],
       "referencesChecked": [
         "OWASP XSS Prevention Cheat Sheet: https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html",
@@ -306,6 +360,15 @@
         "command": "not run after full French article review",
         "status": "not verified",
         "reason": "No current rendered-page or deployed-page result is claimed."
+      },
+      "renderVerification": {
+        "date": "2026-12-26",
+        "engine": "Hugo v0.139.0",
+        "scope": "Isolated content bundle for web-security-basics-cors-csp; production/minified output.",
+        "result": "Exit 0; rendered Japanese source and all 12 existing translations (13 pages). No Thai article file exists.",
+        "htmlChecks": "Every page has 30 headings, 24 preformatted code blocks, four Mermaid diagrams, one HTTPS canonical URL, and 14 unique alternate links (13 editions plus x-default).",
+        "warnings": "Hugo emitted missing-i18n warnings for Portuguese UI keys. Portuguese labels were present in the rendered HTML; full-site warning diagnosis remains open.",
+        "limitations": "This verifies only the isolated article bundle. Full-site integration, browser visual/accessibility review, deployment, and public post-publication verification remain outstanding."
       }
     },
     "post/web-security-basics-cors-csp/index.id.md": {
@@ -342,8 +405,17 @@
         "Reviewer was Codex (AI); a native Indonesian-speaking security editor has not signed off.",
         "Code examples were checked statically but not executed; Mermaid diagrams were not visually inspected in a browser.",
         "No browser visual, screen-reader, or accessibility review was performed.",
-        "No site build or production post-publication verification was performed."
-      ]
+        "The isolated article bundle build succeeded; full-site integration and production post-publication verification remain outstanding."
+      ],
+      "renderVerification": {
+        "date": "2026-12-26",
+        "engine": "Hugo v0.139.0",
+        "scope": "Isolated content bundle for web-security-basics-cors-csp; production/minified output.",
+        "result": "Exit 0; rendered Japanese source and all 12 existing translations (13 pages). No Thai article file exists.",
+        "htmlChecks": "Every page has 30 headings, 24 preformatted code blocks, four Mermaid diagrams, one HTTPS canonical URL, and 14 unique alternate links (13 editions plus x-default).",
+        "warnings": "Hugo emitted missing-i18n warnings for Portuguese UI keys. Portuguese labels were present in the rendered HTML; full-site warning diagnosis remains open.",
+        "limitations": "This verifies only the isolated article bundle. Full-site integration, browser visual/accessibility review, deployment, and public post-publication verification remain outstanding."
+      }
     },
     "post/web-security-basics-cors-csp/index.hi.md": {
       "source": "post/web-security-basics-cors-csp/index.md",
@@ -379,8 +451,17 @@
         "Reviewer was Codex (AI); a native Hindi-speaking security editor has not signed off.",
         "Code examples were checked statically but not executed; Mermaid diagrams were not visually inspected in a browser.",
         "No browser visual, screen-reader, or accessibility review was performed.",
-        "No site build or production post-publication verification was performed."
-      ]
+        "The isolated article bundle build succeeded; full-site integration and production post-publication verification remain outstanding."
+      ],
+      "renderVerification": {
+        "date": "2026-12-26",
+        "engine": "Hugo v0.139.0",
+        "scope": "Isolated content bundle for web-security-basics-cors-csp; production/minified output.",
+        "result": "Exit 0; rendered Japanese source and all 12 existing translations (13 pages). No Thai article file exists.",
+        "htmlChecks": "Every page has 30 headings, 24 preformatted code blocks, four Mermaid diagrams, one HTTPS canonical URL, and 14 unique alternate links (13 editions plus x-default).",
+        "warnings": "Hugo emitted missing-i18n warnings for Portuguese UI keys. Portuguese labels were present in the rendered HTML; full-site warning diagnosis remains open.",
+        "limitations": "This verifies only the isolated article bundle. Full-site integration, browser visual/accessibility review, deployment, and public post-publication verification remain outstanding."
+      }
     },
     "post/web-security-basics-cors-csp/index.ru.md": {
       "source": "post/web-security-basics-cors-csp/index.md",
@@ -416,8 +497,17 @@
         "Reviewer was Codex (AI); a native Russian-speaking security editor has not signed off.",
         "Code examples were checked statically but not executed; Mermaid diagrams were not visually inspected in a browser.",
         "No browser visual, screen-reader, or accessibility review was performed.",
-        "No site build or production post-publication verification was performed."
-      ]
+        "The isolated article bundle build succeeded; full-site integration and production post-publication verification remain outstanding."
+      ],
+      "renderVerification": {
+        "date": "2026-12-26",
+        "engine": "Hugo v0.139.0",
+        "scope": "Isolated content bundle for web-security-basics-cors-csp; production/minified output.",
+        "result": "Exit 0; rendered Japanese source and all 12 existing translations (13 pages). No Thai article file exists.",
+        "htmlChecks": "Every page has 30 headings, 24 preformatted code blocks, four Mermaid diagrams, one HTTPS canonical URL, and 14 unique alternate links (13 editions plus x-default).",
+        "warnings": "Hugo emitted missing-i18n warnings for Portuguese UI keys. Portuguese labels were present in the rendered HTML; full-site warning diagnosis remains open.",
+        "limitations": "This verifies only the isolated article bundle. Full-site integration, browser visual/accessibility review, deployment, and public post-publication verification remain outstanding."
+      }
     },
     "post/web-security-basics-cors-csp/index.zh-tw.md": {
       "source": "post/web-security-basics-cors-csp/index.md",
@@ -453,8 +543,17 @@
         "Reviewer was Codex (AI); a native Traditional Chinese-speaking security editor has not signed off.",
         "Code examples were checked statically but not executed; Mermaid diagrams were not visually inspected in a browser.",
         "No browser visual, screen-reader, or accessibility review was performed.",
-        "No site build or production post-publication verification was performed."
-      ]
+        "The isolated article bundle build succeeded; full-site integration and production post-publication verification remain outstanding."
+      ],
+      "renderVerification": {
+        "date": "2026-12-26",
+        "engine": "Hugo v0.139.0",
+        "scope": "Isolated content bundle for web-security-basics-cors-csp; production/minified output.",
+        "result": "Exit 0; rendered Japanese source and all 12 existing translations (13 pages). No Thai article file exists.",
+        "htmlChecks": "Every page has 30 headings, 24 preformatted code blocks, four Mermaid diagrams, one HTTPS canonical URL, and 14 unique alternate links (13 editions plus x-default).",
+        "warnings": "Hugo emitted missing-i18n warnings for Portuguese UI keys. Portuguese labels were present in the rendered HTML; full-site warning diagnosis remains open.",
+        "limitations": "This verifies only the isolated article bundle. Full-site integration, browser visual/accessibility review, deployment, and public post-publication verification remain outstanding."
+      }
     },
     "post/web-security-basics-cors-csp/index.ar.md": {
       "source": "post/web-security-basics-cors-csp/index.md",
@@ -490,8 +589,17 @@
         "Reviewer was Codex (AI); a native Arabic-speaking security editor has not signed off.",
         "Code examples were checked statically but not executed; Mermaid diagrams were not visually inspected in a browser.",
         "No browser visual, screen-reader, or accessibility review was performed.",
-        "No site build or production post-publication verification was performed."
-      ]
+        "The isolated article bundle build succeeded; full-site integration and production post-publication verification remain outstanding."
+      ],
+      "renderVerification": {
+        "date": "2026-12-26",
+        "engine": "Hugo v0.139.0",
+        "scope": "Isolated content bundle for web-security-basics-cors-csp; production/minified output.",
+        "result": "Exit 0; rendered Japanese source and all 12 existing translations (13 pages). No Thai article file exists.",
+        "htmlChecks": "Every page has 30 headings, 24 preformatted code blocks, four Mermaid diagrams, one HTTPS canonical URL, and 14 unique alternate links (13 editions plus x-default).",
+        "warnings": "Hugo emitted missing-i18n warnings for Portuguese UI keys. Portuguese labels were present in the rendered HTML; full-site warning diagnosis remains open.",
+        "limitations": "This verifies only the isolated article bundle. Full-site integration, browser visual/accessibility review, deployment, and public post-publication verification remain outstanding."
+      }
     }
   },
   "buildVerification": {
