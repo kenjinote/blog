@@ -24974,8 +24974,7 @@
       "translationHash": "49becffb44b41b0b931c782234c3fcc236ccd6463d0c40297f5d28494c8ccef0",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/ai-shogi.json",
-      "evidenceHash": "0b1e747a5035ee799571b5a5e72756411db1e1d06491dc42c6bd7c877e507754",
-      "scopeIncomplete": true
+      "evidenceHash": "0b1e747a5035ee799571b5a5e72756411db1e1d06491dc42c6bd7c877e507754"
     },
     "post/ai-shogi/index.ar.md": {
       "source": "post/ai-shogi/index.md",
@@ -24985,8 +24984,7 @@
       "translationHash": "da137d0e7cd35a49e534fe006a5d66f34184fe159c110bd8ce96c4c248b436c1",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/ai-shogi.json",
-      "evidenceHash": "ee2eaa592747078c0924a5ee70e404ddabffad08054da9dd42ee08a0238e30e3",
-      "scopeIncomplete": true
+      "evidenceHash": "ee2eaa592747078c0924a5ee70e404ddabffad08054da9dd42ee08a0238e30e3"
     },
     "post/ai-shogi/index.de.md": {
       "source": "post/ai-shogi/index.md",
@@ -24996,8 +24994,7 @@
       "translationHash": "919a593c9cd01c30bdb3844ea0b174a4d397dba38d1727ee27b71ebac7050dcd",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/ai-shogi.json",
-      "evidenceHash": "f85f5fe0af7454a32cfebce68dcddd2fdde4b450994a52c68b2d1f4c958230bf",
-      "scopeIncomplete": true
+      "evidenceHash": "f85f5fe0af7454a32cfebce68dcddd2fdde4b450994a52c68b2d1f4c958230bf"
     },
     "post/ai-shogi/index.es.md": {
       "source": "post/ai-shogi/index.md",
