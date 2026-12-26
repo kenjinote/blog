@@ -263,5 +263,33 @@
       "The live site still serves the earlier diagram and Appendix 2 wording; reviewed branch changes have not been published to production.",
       "Browser visual review, production deployment and post-publication confirmation remain pending."
     ]
+  },
+  "latestLinkReview": {
+    "date": "2026-12-26",
+    "finding": "Added the Zenodo archived article record/PDF beside the Lindeberg DOI in the Japanese source and all 13 translations. Four internal links and the MIT PDF returned HTTP 200; DOI returned HTTP 503; Zenodo page was readable through web retrieval but direct HEAD returned HTTP 403.",
+    "sourceHash": "84a64c6c5ff2cc4b114b99d96e56e3054678639ec68ebbdf28ec0d4d3ec281a9",
+    "translationHashes": {
+      "post/central-limit-theorem/index.en.md": "d47389486fd52118b164f1792d7eee2eedfaf2641ee51d312b9bd82c8c3b58e4",
+      "post/central-limit-theorem/index.zh-cn.md": "a61e49a040a5b3e38ec2622a3a70be73065d9c6de858dc7465a48a188a44c830",
+      "post/central-limit-theorem/index.es.md": "7310e55644c44d0990e59de837fe2cfdd7b123b19135bb8a1943e02d94d9a5c9",
+      "post/central-limit-theorem/index.ko.md": "1576fe6728b0581c60b767c32161425a4620f9c160e963b09e7bfc4d6872faf6",
+      "post/central-limit-theorem/index.pt.md": "c429e16a7553043ea5aacb63a4ffa6eb92307ce21b939b569ddc0ecd00585c12",
+      "post/central-limit-theorem/index.th.md": "87cd279e30a6fd17faa077f0bebd9481703c8a3b3b9fcee642914d951466c81e",
+      "post/central-limit-theorem/index.zh-tw.md": "de0961369b6fe96d2a18009116036fc06b0e944018926f1b484e2ffbaf8c446d",
+      "post/central-limit-theorem/index.hi.md": "731ba7133efbd3d70f8043c9dfea9a8dcb33d64326638b21091da83648c765fe",
+      "post/central-limit-theorem/index.fr.md": "87422435f54751a22b325c3d4896eedbe260c87bd36686bebadf4d2e42a746bd",
+      "post/central-limit-theorem/index.de.md": "22b92bce0035894b56eecc58e6ac7285729c4976a735930a4793638c3a8ebc42",
+      "post/central-limit-theorem/index.ar.md": "62866aff92702ff2d5129840b9d23bb38e3ec92da1c5397f16d2eeb5fff09b97",
+      "post/central-limit-theorem/index.ru.md": "45f7c73d454dc9032a3fcce1e88ac695ca80e692b15ba3e57068a7cfdd360d7d",
+      "post/central-limit-theorem/index.id.md": "f70d7bd24665e5d3db13e023f8495919c43661021759569a05a1fc12a1a9d515"
+    },
+    "status": "AI re-review recorded. DOI and archive endpoint direct availability and production publication checks remain pending."
+  },
+  "latestTargetBuild": {
+    "date": "2026-12-26",
+    "hugoVersion": "v0.139.0 extended",
+    "result": "pass",
+    "generatedLocalizedArticlePages": 14,
+    "checks": "All 14 pages contain 23 headings, 3 pre blocks, 1 Mermaid diagram, HTTPS canonical, and 15 unique alternate links; every page contains the DOI and Zenodo archive URLs."
   }
 }

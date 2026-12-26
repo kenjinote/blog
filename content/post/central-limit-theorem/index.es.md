@@ -157,4 +157,4 @@ La distribución de [Cauchy](https://kenji.blog/es/p/cauchy/) no tiene media fin
 
 - [MIT 18.05: Central Limit Theorem and the Law of Large Numbers](https://math.mit.edu/~dav/05.dir/class6-prep.pdf)
 
-- J. W. Lindeberg, «Eine neue Herleitung des Exponentialgesetzes in der Wahrscheinlichkeitsrechnung», *Mathematische Zeitschrift* 15 (1922), 211–225. [DOI](https://doi.org/10.1007/BF01494395)
+- J. W. Lindeberg, «Eine neue Herleitung des Exponentialgesetzes in der Wahrscheinlichkeitsrechnung», *Mathematische Zeitschrift* 15 (1922), 211–225. [DOI](https://doi.org/10.1007/BF01494395) · [Zenodo PDF](https://zenodo.org/records/2412242)

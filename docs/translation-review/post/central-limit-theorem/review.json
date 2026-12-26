@@ -3,9 +3,9 @@
   "reviews": {
     "post/central-limit-theorem/index.en.md": {
       "source": "post/central-limit-theorem/index.md",
-      "sourceHash": "3c9f641bcb5fa75c09f5e22349b492bcb8be4829782c3265b166e0c0e0fac3c6",
-      "translationHash": "0714e6e59ee70948e15b8456d9e7c902e03cefd2b784c6ceb29dff8e293b3044",
-      "reviewedAt": "2026-12-16",
+      "sourceHash": "84a64c6c5ff2cc4b114b99d96e56e3054678639ec68ebbdf28ec0d4d3ec281a9",
+      "translationHash": "d47389486fd52118b164f1792d7eee2eedfaf2641ee51d312b9bd82c8c3b58e4",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
@@ -27,22 +27,41 @@
         },
         "links": {
           "status": "checked",
-          "note": "Checked localized internal links to the Gaussian distribution, Taylor series, law of large numbers and Cauchy article; all corresponding locale targets exist. The MIT lecture and Lindeberg DOI references are present."
+          "note": "Supplemental full-reference check on 2026-12-26: all eight Markdown link occurrences and seven unique destinations match the Japanese source in order. Four localized internal destinations and the MIT lecture PDF returned HTTP 200. The DOI route returned HTTP 503 from the Springer backend. The Zenodo record for the same Lindeberg article and DOI was readable through the web retrieval tool, but a direct HEAD request returned HTTP 403; it is linked as an alternative, with automated availability still uncertain."
         }
       },
-      "summary": "Completed a full-scope AI comparison of the en edition against the Japanese source. Confirmed meaning, terminology, mathematics, code and links. Corrected the process diagram so readers standardize sample means before the CLT normal-limit conclusion. The translation remains subject to native-editor review. Revalidated the current edition hash on 2026-12-16, including the qualified theorem scope, the iid finite-variance diagram precondition, the law-of-large-numbers comparison, and the Lindeberg bibliography entry. Supplemental validation on 2026-12-19: rechecked the four display equations across all editions, confirmed identical executable Python ASTs in all 13 translations, and ran the shared source code successfully.",
+      "summary": "Completed a full-scope AI comparison of the en edition against the Japanese source. Confirmed meaning, terminology, mathematics, code and links. Corrected the process diagram so readers standardize sample means before the CLT normal-limit conclusion. The translation remains subject to native-editor review. Revalidated the current edition hash on 2026-12-16, including the qualified theorem scope, the iid finite-variance diagram precondition, the law-of-large-numbers comparison, and the Lindeberg bibliography entry. Supplemental validation on 2026-12-19: rechecked the four display equations across all editions, confirmed identical executable Python ASTs in all 13 translations, and ran the shared source code successfully. Added the Zenodo archived PDF as a second access route for the Lindeberg 1922 reference after the Springer DOI endpoint returned HTTP 503. Added a Zenodo record/PDF link beside the Lindeberg DOI as an alternative access route after the publisher endpoint returned HTTP 503.",
       "limitations": [
         "Reviewer was Codex (AI); a native-speaking editor has not signed off.",
         "The Python source block ran successfully under the non-interactive Agg backend; visual review of the resulting figure, article browser rendering and assistive-technology behavior remain pending.",
         "Rendered output has not yet received browser visual, screen-reader or deployed-page review.",
-        "The reviewed revisions and evidence are committed and pushed on branch codex/review-all-translations; the article has not been published, and deployed-page checks remain pending."
-      ]
+        "The reviewed revisions and evidence are committed and pushed on branch codex/review-all-translations; the article has not been published, and deployed-page checks remain pending.",
+        "The isolated article build succeeded; full-site integration at the current revision, browser visual/accessibility review, and public deployment verification remain outstanding.",
+        "The Springer DOI endpoint returned HTTP 503 and direct HEAD on Zenodo returned HTTP 403. A web-retrieved Zenodo record lists the same article and DOI; direct reader availability still needs confirmation."
+      ],
+      "linkAvailabilityCheck": {
+        "date": "2026-12-26",
+        "linkOccurrences": 8,
+        "uniqueDestinations": 7,
+        "http200": "Four localized internal article pages and the MIT lecture PDF.",
+        "doi": "https://doi.org/10.1007/BF01494395 returned HTTP 503 after resolving to the Springer backend.",
+        "archive": "The Zenodo web record identifies J. W. Lindeberg’s 1922 paper and the same DOI and lists article.pdf. Direct HEAD request to https://zenodo.org/records/2412242 returned HTTP 403.",
+        "limitation": "The DOI and archive endpoints rejected direct automated HEAD requests; the Zenodo page was readable through web retrieval. The archive link is included as an alternate route, but direct reader availability remains to be confirmed."
+      },
+      "renderVerification": {
+        "date": "2026-12-26",
+        "tool": "Hugo v0.139.0 extended",
+        "command": "Isolated article content slice; --minify --buildFuture --baseURL https://kenji.blog/; non-article kinds disabled.",
+        "result": "Exit 0; Japanese source and all 13 translations rendered (14 HTML pages).",
+        "htmlChecks": "Each page has 23 headings, three preformatted blocks (two code samples and one Mermaid diagram), an HTTPS canonical URL, and 15 unique alternate links (14 configured locales plus x-default). The DOI and Zenodo links are present once each on every page.",
+        "limitations": "This is an isolated article build, not a full-site integration build at the current branch revision. No browser visual/accessibility or deployed-page verification was performed."
+      }
     },
     "post/central-limit-theorem/index.zh-cn.md": {
       "source": "post/central-limit-theorem/index.md",
-      "sourceHash": "3c9f641bcb5fa75c09f5e22349b492bcb8be4829782c3265b166e0c0e0fac3c6",
-      "translationHash": "f4fe882500c019b0631b8c32396af6efc858a6ab70ca1b4e2e855046adf167de",
-      "reviewedAt": "2026-12-16",
+      "sourceHash": "84a64c6c5ff2cc4b114b99d96e56e3054678639ec68ebbdf28ec0d4d3ec281a9",
+      "translationHash": "a61e49a040a5b3e38ec2622a3a70be73065d9c6de858dc7465a48a188a44c830",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
@@ -64,22 +83,41 @@
         },
         "links": {
           "status": "checked",
-          "note": "Checked localized internal links to the Gaussian distribution, Taylor series, law of large numbers and Cauchy article; all corresponding locale targets exist. The MIT lecture and Lindeberg DOI references are present."
+          "note": "Supplemental full-reference check on 2026-12-26: all eight Markdown link occurrences and seven unique destinations match the Japanese source in order. Four localized internal destinations and the MIT lecture PDF returned HTTP 200. The DOI route returned HTTP 503 from the Springer backend. The Zenodo record for the same Lindeberg article and DOI was readable through the web retrieval tool, but a direct HEAD request returned HTTP 403; it is linked as an alternative, with automated availability still uncertain."
         }
       },
-      "summary": "Completed a full-scope AI comparison of the zh-cn edition against the Japanese source. Confirmed meaning, terminology, mathematics, code and links. Corrected the process diagram so readers standardize sample means before the CLT normal-limit conclusion. The translation remains subject to native-editor review. Revalidated the current edition hash on 2026-12-16, including the qualified theorem scope, the iid finite-variance diagram precondition, the law-of-large-numbers comparison, and the Lindeberg bibliography entry. Supplemental validation on 2026-12-19: rechecked the four display equations across all editions, confirmed identical executable Python ASTs in all 13 translations, and ran the shared source code successfully.",
+      "summary": "Completed a full-scope AI comparison of the zh-cn edition against the Japanese source. Confirmed meaning, terminology, mathematics, code and links. Corrected the process diagram so readers standardize sample means before the CLT normal-limit conclusion. The translation remains subject to native-editor review. Revalidated the current edition hash on 2026-12-16, including the qualified theorem scope, the iid finite-variance diagram precondition, the law-of-large-numbers comparison, and the Lindeberg bibliography entry. Supplemental validation on 2026-12-19: rechecked the four display equations across all editions, confirmed identical executable Python ASTs in all 13 translations, and ran the shared source code successfully. Added the Zenodo archived PDF as a second access route for the Lindeberg 1922 reference after the Springer DOI endpoint returned HTTP 503. Added a Zenodo record/PDF link beside the Lindeberg DOI as an alternative access route after the publisher endpoint returned HTTP 503.",
       "limitations": [
         "Reviewer was Codex (AI); a native-speaking editor has not signed off.",
         "The Python source block ran successfully under the non-interactive Agg backend; visual review of the resulting figure, article browser rendering and assistive-technology behavior remain pending.",
         "Rendered output has not yet received browser visual, screen-reader or deployed-page review.",
-        "The reviewed revisions and evidence are committed and pushed on branch codex/review-all-translations; the article has not been published, and deployed-page checks remain pending."
-      ]
+        "The reviewed revisions and evidence are committed and pushed on branch codex/review-all-translations; the article has not been published, and deployed-page checks remain pending.",
+        "The isolated article build succeeded; full-site integration at the current revision, browser visual/accessibility review, and public deployment verification remain outstanding.",
+        "The Springer DOI endpoint returned HTTP 503 and direct HEAD on Zenodo returned HTTP 403. A web-retrieved Zenodo record lists the same article and DOI; direct reader availability still needs confirmation."
+      ],
+      "linkAvailabilityCheck": {
+        "date": "2026-12-26",
+        "linkOccurrences": 8,
+        "uniqueDestinations": 7,
+        "http200": "Four localized internal article pages and the MIT lecture PDF.",
+        "doi": "https://doi.org/10.1007/BF01494395 returned HTTP 503 after resolving to the Springer backend.",
+        "archive": "The Zenodo web record identifies J. W. Lindeberg’s 1922 paper and the same DOI and lists article.pdf. Direct HEAD request to https://zenodo.org/records/2412242 returned HTTP 403.",
+        "limitation": "The DOI and archive endpoints rejected direct automated HEAD requests; the Zenodo page was readable through web retrieval. The archive link is included as an alternate route, but direct reader availability remains to be confirmed."
+      },
+      "renderVerification": {
+        "date": "2026-12-26",
+        "tool": "Hugo v0.139.0 extended",
+        "command": "Isolated article content slice; --minify --buildFuture --baseURL https://kenji.blog/; non-article kinds disabled.",
+        "result": "Exit 0; Japanese source and all 13 translations rendered (14 HTML pages).",
+        "htmlChecks": "Each page has 23 headings, three preformatted blocks (two code samples and one Mermaid diagram), an HTTPS canonical URL, and 15 unique alternate links (14 configured locales plus x-default). The DOI and Zenodo links are present once each on every page.",
+        "limitations": "This is an isolated article build, not a full-site integration build at the current branch revision. No browser visual/accessibility or deployed-page verification was performed."
+      }
     },
     "post/central-limit-theorem/index.es.md": {
       "source": "post/central-limit-theorem/index.md",
-      "sourceHash": "3c9f641bcb5fa75c09f5e22349b492bcb8be4829782c3265b166e0c0e0fac3c6",
-      "translationHash": "8cfc16de06159b7066d552bfec01c01ececc618ddd1a433301409f76f442e995",
-      "reviewedAt": "2026-12-16",
+      "sourceHash": "84a64c6c5ff2cc4b114b99d96e56e3054678639ec68ebbdf28ec0d4d3ec281a9",
+      "translationHash": "7310e55644c44d0990e59de837fe2cfdd7b123b19135bb8a1943e02d94d9a5c9",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
@@ -101,22 +139,41 @@
         },
         "links": {
           "status": "checked",
-          "note": "Checked localized internal links to the Gaussian distribution, Taylor series, law of large numbers and Cauchy article; all corresponding locale targets exist. The MIT lecture and Lindeberg DOI references are present."
+          "note": "Supplemental full-reference check on 2026-12-26: all eight Markdown link occurrences and seven unique destinations match the Japanese source in order. Four localized internal destinations and the MIT lecture PDF returned HTTP 200. The DOI route returned HTTP 503 from the Springer backend. The Zenodo record for the same Lindeberg article and DOI was readable through the web retrieval tool, but a direct HEAD request returned HTTP 403; it is linked as an alternative, with automated availability still uncertain."
         }
       },
-      "summary": "Completed a full-scope AI comparison of the es edition against the Japanese source. Confirmed meaning, terminology, mathematics, code and links. Corrected the process diagram so readers standardize sample means before the CLT normal-limit conclusion. The translation remains subject to native-editor review. Revalidated the current edition hash on 2026-12-16, including the qualified theorem scope, the iid finite-variance diagram precondition, the law-of-large-numbers comparison, and the Lindeberg bibliography entry. Supplemental validation on 2026-12-19: rechecked the four display equations across all editions, confirmed identical executable Python ASTs in all 13 translations, and ran the shared source code successfully.",
+      "summary": "Completed a full-scope AI comparison of the es edition against the Japanese source. Confirmed meaning, terminology, mathematics, code and links. Corrected the process diagram so readers standardize sample means before the CLT normal-limit conclusion. The translation remains subject to native-editor review. Revalidated the current edition hash on 2026-12-16, including the qualified theorem scope, the iid finite-variance diagram precondition, the law-of-large-numbers comparison, and the Lindeberg bibliography entry. Supplemental validation on 2026-12-19: rechecked the four display equations across all editions, confirmed identical executable Python ASTs in all 13 translations, and ran the shared source code successfully. Added the Zenodo archived PDF as a second access route for the Lindeberg 1922 reference after the Springer DOI endpoint returned HTTP 503. Added a Zenodo record/PDF link beside the Lindeberg DOI as an alternative access route after the publisher endpoint returned HTTP 503.",
       "limitations": [
         "Reviewer was Codex (AI); a native-speaking editor has not signed off.",
         "The Python source block ran successfully under the non-interactive Agg backend; visual review of the resulting figure, article browser rendering and assistive-technology behavior remain pending.",
         "Rendered output has not yet received browser visual, screen-reader or deployed-page review.",
-        "The reviewed revisions and evidence are committed and pushed on branch codex/review-all-translations; the article has not been published, and deployed-page checks remain pending."
-      ]
+        "The reviewed revisions and evidence are committed and pushed on branch codex/review-all-translations; the article has not been published, and deployed-page checks remain pending.",
+        "The isolated article build succeeded; full-site integration at the current revision, browser visual/accessibility review, and public deployment verification remain outstanding.",
+        "The Springer DOI endpoint returned HTTP 503 and direct HEAD on Zenodo returned HTTP 403. A web-retrieved Zenodo record lists the same article and DOI; direct reader availability still needs confirmation."
+      ],
+      "linkAvailabilityCheck": {
+        "date": "2026-12-26",
+        "linkOccurrences": 8,
+        "uniqueDestinations": 7,
+        "http200": "Four localized internal article pages and the MIT lecture PDF.",
+        "doi": "https://doi.org/10.1007/BF01494395 returned HTTP 503 after resolving to the Springer backend.",
+        "archive": "The Zenodo web record identifies J. W. Lindeberg’s 1922 paper and the same DOI and lists article.pdf. Direct HEAD request to https://zenodo.org/records/2412242 returned HTTP 403.",
+        "limitation": "The DOI and archive endpoints rejected direct automated HEAD requests; the Zenodo page was readable through web retrieval. The archive link is included as an alternate route, but direct reader availability remains to be confirmed."
+      },
+      "renderVerification": {
+        "date": "2026-12-26",
+        "tool": "Hugo v0.139.0 extended",
+        "command": "Isolated article content slice; --minify --buildFuture --baseURL https://kenji.blog/; non-article kinds disabled.",
+        "result": "Exit 0; Japanese source and all 13 translations rendered (14 HTML pages).",
+        "htmlChecks": "Each page has 23 headings, three preformatted blocks (two code samples and one Mermaid diagram), an HTTPS canonical URL, and 15 unique alternate links (14 configured locales plus x-default). The DOI and Zenodo links are present once each on every page.",
+        "limitations": "This is an isolated article build, not a full-site integration build at the current branch revision. No browser visual/accessibility or deployed-page verification was performed."
+      }
     },
     "post/central-limit-theorem/index.ko.md": {
       "source": "post/central-limit-theorem/index.md",
-      "sourceHash": "3c9f641bcb5fa75c09f5e22349b492bcb8be4829782c3265b166e0c0e0fac3c6",
-      "translationHash": "6bb3b41b518c4c09a1fdaa9f19761fc00fc1ceee9e8ca7e340d955c3a04648c6",
-      "reviewedAt": "2026-12-16",
+      "sourceHash": "84a64c6c5ff2cc4b114b99d96e56e3054678639ec68ebbdf28ec0d4d3ec281a9",
+      "translationHash": "1576fe6728b0581c60b767c32161425a4620f9c160e963b09e7bfc4d6872faf6",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
@@ -138,22 +195,41 @@
         },
         "links": {
           "status": "checked",
-          "note": "Checked localized internal links to the Gaussian distribution, Taylor series, law of large numbers and Cauchy article; all corresponding locale targets exist. The MIT lecture and Lindeberg DOI references are present."
+          "note": "Supplemental full-reference check on 2026-12-26: all eight Markdown link occurrences and seven unique destinations match the Japanese source in order. Four localized internal destinations and the MIT lecture PDF returned HTTP 200. The DOI route returned HTTP 503 from the Springer backend. The Zenodo record for the same Lindeberg article and DOI was readable through the web retrieval tool, but a direct HEAD request returned HTTP 403; it is linked as an alternative, with automated availability still uncertain."
         }
       },
-      "summary": "Completed a full-scope AI comparison of the ko edition against the Japanese source. Confirmed meaning, terminology, mathematics, code and links. Corrected the process diagram so readers standardize sample means before the CLT normal-limit conclusion. The translation remains subject to native-editor review. Revalidated the current edition hash on 2026-12-16, including the qualified theorem scope, the iid finite-variance diagram precondition, the law-of-large-numbers comparison, and the Lindeberg bibliography entry. Supplemental validation on 2026-12-19: rechecked the four display equations across all editions, confirmed identical executable Python ASTs in all 13 translations, and ran the shared source code successfully.",
+      "summary": "Completed a full-scope AI comparison of the ko edition against the Japanese source. Confirmed meaning, terminology, mathematics, code and links. Corrected the process diagram so readers standardize sample means before the CLT normal-limit conclusion. The translation remains subject to native-editor review. Revalidated the current edition hash on 2026-12-16, including the qualified theorem scope, the iid finite-variance diagram precondition, the law-of-large-numbers comparison, and the Lindeberg bibliography entry. Supplemental validation on 2026-12-19: rechecked the four display equations across all editions, confirmed identical executable Python ASTs in all 13 translations, and ran the shared source code successfully. Added the Zenodo archived PDF as a second access route for the Lindeberg 1922 reference after the Springer DOI endpoint returned HTTP 503. Added a Zenodo record/PDF link beside the Lindeberg DOI as an alternative access route after the publisher endpoint returned HTTP 503.",
       "limitations": [
         "Reviewer was Codex (AI); a native-speaking editor has not signed off.",
         "The Python source block ran successfully under the non-interactive Agg backend; visual review of the resulting figure, article browser rendering and assistive-technology behavior remain pending.",
         "Rendered output has not yet received browser visual, screen-reader or deployed-page review.",
-        "The reviewed revisions and evidence are committed and pushed on branch codex/review-all-translations; the article has not been published, and deployed-page checks remain pending."
-      ]
+        "The reviewed revisions and evidence are committed and pushed on branch codex/review-all-translations; the article has not been published, and deployed-page checks remain pending.",
+        "The isolated article build succeeded; full-site integration at the current revision, browser visual/accessibility review, and public deployment verification remain outstanding.",
+        "The Springer DOI endpoint returned HTTP 503 and direct HEAD on Zenodo returned HTTP 403. A web-retrieved Zenodo record lists the same article and DOI; direct reader availability still needs confirmation."
+      ],
+      "linkAvailabilityCheck": {
+        "date": "2026-12-26",
+        "linkOccurrences": 8,
+        "uniqueDestinations": 7,
+        "http200": "Four localized internal article pages and the MIT lecture PDF.",
+        "doi": "https://doi.org/10.1007/BF01494395 returned HTTP 503 after resolving to the Springer backend.",
+        "archive": "The Zenodo web record identifies J. W. Lindeberg’s 1922 paper and the same DOI and lists article.pdf. Direct HEAD request to https://zenodo.org/records/2412242 returned HTTP 403.",
+        "limitation": "The DOI and archive endpoints rejected direct automated HEAD requests; the Zenodo page was readable through web retrieval. The archive link is included as an alternate route, but direct reader availability remains to be confirmed."
+      },
+      "renderVerification": {
+        "date": "2026-12-26",
+        "tool": "Hugo v0.139.0 extended",
+        "command": "Isolated article content slice; --minify --buildFuture --baseURL https://kenji.blog/; non-article kinds disabled.",
+        "result": "Exit 0; Japanese source and all 13 translations rendered (14 HTML pages).",
+        "htmlChecks": "Each page has 23 headings, three preformatted blocks (two code samples and one Mermaid diagram), an HTTPS canonical URL, and 15 unique alternate links (14 configured locales plus x-default). The DOI and Zenodo links are present once each on every page.",
+        "limitations": "This is an isolated article build, not a full-site integration build at the current branch revision. No browser visual/accessibility or deployed-page verification was performed."
+      }
     },
     "post/central-limit-theorem/index.pt.md": {
       "source": "post/central-limit-theorem/index.md",
-      "sourceHash": "3c9f641bcb5fa75c09f5e22349b492bcb8be4829782c3265b166e0c0e0fac3c6",
-      "translationHash": "52cc76f4fb048513d2df21f20df04fd3477ec54d7ff6b30978ab21725e59f399",
-      "reviewedAt": "2026-12-16",
+      "sourceHash": "84a64c6c5ff2cc4b114b99d96e56e3054678639ec68ebbdf28ec0d4d3ec281a9",
+      "translationHash": "c429e16a7553043ea5aacb63a4ffa6eb92307ce21b939b569ddc0ecd00585c12",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
@@ -175,21 +251,40 @@
         },
         "links": {
           "status": "checked",
-          "note": "Checked localized internal links to the Gaussian distribution, Taylor series, law of large numbers and Cauchy article; all corresponding locale targets exist. The MIT lecture and Lindeberg DOI references are present."
+          "note": "Supplemental full-reference check on 2026-12-26: all eight Markdown link occurrences and seven unique destinations match the Japanese source in order. Four localized internal destinations and the MIT lecture PDF returned HTTP 200. The DOI route returned HTTP 503 from the Springer backend. The Zenodo record for the same Lindeberg article and DOI was readable through the web retrieval tool, but a direct HEAD request returned HTTP 403; it is linked as an alternative, with automated availability still uncertain."
         }
       },
-      "summary": "Completed a full-scope AI comparison of the pt edition against the Japanese source. Confirmed meaning, terminology, mathematics, code and links. Corrected the process diagram so readers standardize sample means before the CLT normal-limit conclusion. The translation remains subject to native-editor review. Revalidated the current edition hash on 2026-12-16, including the qualified theorem scope, the iid finite-variance diagram precondition, the law-of-large-numbers comparison, and the Lindeberg bibliography entry. Supplemental validation on 2026-12-19: rechecked the four display equations across all editions, confirmed identical executable Python ASTs in all 13 translations, and ran the shared source code successfully.",
+      "summary": "Completed a full-scope AI comparison of the pt edition against the Japanese source. Confirmed meaning, terminology, mathematics, code and links. Corrected the process diagram so readers standardize sample means before the CLT normal-limit conclusion. The translation remains subject to native-editor review. Revalidated the current edition hash on 2026-12-16, including the qualified theorem scope, the iid finite-variance diagram precondition, the law-of-large-numbers comparison, and the Lindeberg bibliography entry. Supplemental validation on 2026-12-19: rechecked the four display equations across all editions, confirmed identical executable Python ASTs in all 13 translations, and ran the shared source code successfully. Added the Zenodo archived PDF as a second access route for the Lindeberg 1922 reference after the Springer DOI endpoint returned HTTP 503. Added a Zenodo record/PDF link beside the Lindeberg DOI as an alternative access route after the publisher endpoint returned HTTP 503.",
       "limitations": [
         "Reviewer was Codex (AI); a native-speaking editor has not signed off.",
         "The Python source block ran successfully under the non-interactive Agg backend; visual review of the resulting figure, article browser rendering and assistive-technology behavior remain pending.",
         "Rendered output has not yet received browser visual, screen-reader or deployed-page review.",
-        "The reviewed revisions and evidence are committed and pushed on branch codex/review-all-translations; the article has not been published, and deployed-page checks remain pending."
-      ]
+        "The reviewed revisions and evidence are committed and pushed on branch codex/review-all-translations; the article has not been published, and deployed-page checks remain pending.",
+        "The isolated article build succeeded; full-site integration at the current revision, browser visual/accessibility review, and public deployment verification remain outstanding.",
+        "The Springer DOI endpoint returned HTTP 503 and direct HEAD on Zenodo returned HTTP 403. A web-retrieved Zenodo record lists the same article and DOI; direct reader availability still needs confirmation."
+      ],
+      "linkAvailabilityCheck": {
+        "date": "2026-12-26",
+        "linkOccurrences": 8,
+        "uniqueDestinations": 7,
+        "http200": "Four localized internal article pages and the MIT lecture PDF.",
+        "doi": "https://doi.org/10.1007/BF01494395 returned HTTP 503 after resolving to the Springer backend.",
+        "archive": "The Zenodo web record identifies J. W. Lindeberg’s 1922 paper and the same DOI and lists article.pdf. Direct HEAD request to https://zenodo.org/records/2412242 returned HTTP 403.",
+        "limitation": "The DOI and archive endpoints rejected direct automated HEAD requests; the Zenodo page was readable through web retrieval. The archive link is included as an alternate route, but direct reader availability remains to be confirmed."
+      },
+      "renderVerification": {
+        "date": "2026-12-26",
+        "tool": "Hugo v0.139.0 extended",
+        "command": "Isolated article content slice; --minify --buildFuture --baseURL https://kenji.blog/; non-article kinds disabled.",
+        "result": "Exit 0; Japanese source and all 13 translations rendered (14 HTML pages).",
+        "htmlChecks": "Each page has 23 headings, three preformatted blocks (two code samples and one Mermaid diagram), an HTTPS canonical URL, and 15 unique alternate links (14 configured locales plus x-default). The DOI and Zenodo links are present once each on every page.",
+        "limitations": "This is an isolated article build, not a full-site integration build at the current branch revision. No browser visual/accessibility or deployed-page verification was performed."
+      }
     },
     "post/central-limit-theorem/index.th.md": {
       "source": "post/central-limit-theorem/index.md",
-      "sourceHash": "3c9f641bcb5fa75c09f5e22349b492bcb8be4829782c3265b166e0c0e0fac3c6",
-      "translationHash": "a6d7ae361b47bac9d047957752a4e7aa7fcaccada3a4c360d659a5af20de65d4",
+      "sourceHash": "84a64c6c5ff2cc4b114b99d96e56e3054678639ec68ebbdf28ec0d4d3ec281a9",
+      "translationHash": "87cd279e30a6fd17faa077f0bebd9481703c8a3b3b9fcee642914d951466c81e",
       "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -208,26 +303,45 @@
         },
         "code": {
           "status": "checked",
-          "note": "The executable Python lines match the Japanese source after excluding localized comments. Reviewed the Mermaid diagram structure and labels; its five-node, four-edge sequence matches the source."
+          "note": "The executable Python lines match the Japanese source after excluding localized comments. Reviewed the Mermaid diagram structure and labels; its five-node, four-edge sequence matches the source. The isolated Hugo build rendered the Python and Mermaid blocks in all 14 edition pages; browser visual review is still pending."
         },
         "links": {
           "status": "checked",
-          "note": "All six Markdown link occurrences match the source in target and order. Added the previously missing second Cauchy article link. External destination availability was not re-fetched in this pass."
+          "note": "Supplemental full-reference check on 2026-12-26: all eight Markdown link occurrences and seven unique destinations match the Japanese source in order. Four localized internal destinations and the MIT lecture PDF returned HTTP 200. The DOI route returned HTTP 503 from the Springer backend. The Zenodo record for the same Lindeberg article and DOI was readable through the web retrieval tool, but a direct HEAD request returned HTTP 403; it is linked as an alternative, with automated availability still uncertain."
         }
       },
-      "summary": "Full-text AI content review of the Thai central limit theorem edition against the current Japanese source. Restored one missing cross-reference and checked mathematical statements, Python, Mermaid structure, terminology, and references.",
+      "summary": "Full-text AI content review of the Thai central limit theorem edition against the current Japanese source. Restored one missing cross-reference and checked mathematical statements, Python, Mermaid structure, terminology, and references. Added the Zenodo archived PDF as a second access route for the Lindeberg 1922 reference after the Springer DOI endpoint returned HTTP 503. Added a Zenodo record/PDF link beside the Lindeberg DOI as an alternative access route after the publisher endpoint returned HTTP 503.",
       "limitations": [
         "AI review; no human or native Thai editor has certified idiom or specialized terminology.",
-        "Hugo-rendered page and public publication verification remain outstanding.",
-        "External link destinations were compared with the source but not re-fetched for availability in this pass."
+        "Isolated Hugo rendering for all 14 article pages succeeded; full-site integration at the current revision and live deployed-page verification remain pending.",
+        "Browser visual and assistive-technology review were not performed.",
+        "The isolated article build succeeded; full-site integration at the current revision, browser visual/accessibility review, and public deployment verification remain outstanding.",
+        "The Springer DOI endpoint returned HTTP 503 and direct HEAD on Zenodo returned HTTP 403. A web-retrieved Zenodo record lists the same article and DOI; direct reader availability still needs confirmation."
       ],
-      "scopeIncomplete": true
+      "scopeIncomplete": true,
+      "renderVerification": {
+        "date": "2026-12-26",
+        "tool": "Hugo v0.139.0 extended",
+        "command": "Isolated article content slice; --minify --buildFuture --baseURL https://kenji.blog/; non-article kinds disabled.",
+        "result": "Exit 0; Japanese source and all 13 translations rendered (14 HTML pages).",
+        "htmlChecks": "Each page has 23 headings, three preformatted blocks (two code samples and one Mermaid diagram), an HTTPS canonical URL, and 15 unique alternate links (14 configured locales plus x-default). The DOI and Zenodo links are present once each on every page.",
+        "limitations": "This is an isolated article build, not a full-site integration build at the current branch revision. No browser visual/accessibility or deployed-page verification was performed."
+      },
+      "linkAvailabilityCheck": {
+        "date": "2026-12-26",
+        "linkOccurrences": 8,
+        "uniqueDestinations": 7,
+        "http200": "Four localized internal article pages and the MIT lecture PDF.",
+        "doi": "https://doi.org/10.1007/BF01494395 returned HTTP 503 after resolving to the Springer backend.",
+        "archive": "The Zenodo web record identifies J. W. Lindeberg’s 1922 paper and the same DOI and lists article.pdf. Direct HEAD request to https://zenodo.org/records/2412242 returned HTTP 403.",
+        "limitation": "The DOI and archive endpoints rejected direct automated HEAD requests; the Zenodo page was readable through web retrieval. The archive link is included as an alternate route, but direct reader availability remains to be confirmed."
+      }
     },
     "post/central-limit-theorem/index.zh-tw.md": {
       "source": "post/central-limit-theorem/index.md",
-      "sourceHash": "3c9f641bcb5fa75c09f5e22349b492bcb8be4829782c3265b166e0c0e0fac3c6",
-      "translationHash": "13348d5eea4d97efc8106a35920e07512643eb382a1a62b835961a8d2a21c9f0",
-      "reviewedAt": "2026-12-16",
+      "sourceHash": "84a64c6c5ff2cc4b114b99d96e56e3054678639ec68ebbdf28ec0d4d3ec281a9",
+      "translationHash": "de0961369b6fe96d2a18009116036fc06b0e944018926f1b484e2ffbaf8c446d",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
@@ -249,22 +363,41 @@
         },
         "links": {
           "status": "checked",
-          "note": "Checked localized internal links to the Gaussian distribution, Taylor series, law of large numbers and Cauchy article; all corresponding locale targets exist. The MIT lecture and Lindeberg DOI references are present."
+          "note": "Supplemental full-reference check on 2026-12-26: all eight Markdown link occurrences and seven unique destinations match the Japanese source in order. Four localized internal destinations and the MIT lecture PDF returned HTTP 200. The DOI route returned HTTP 503 from the Springer backend. The Zenodo record for the same Lindeberg article and DOI was readable through the web retrieval tool, but a direct HEAD request returned HTTP 403; it is linked as an alternative, with automated availability still uncertain."
         }
       },
-      "summary": "Completed a full-scope AI comparison of the zh-tw edition against the Japanese source. Confirmed meaning, terminology, mathematics, code and links. Corrected the process diagram so readers standardize sample means before the CLT normal-limit conclusion. The translation remains subject to native-editor review. Revalidated the current edition hash on 2026-12-16, including the qualified theorem scope, the iid finite-variance diagram precondition, the law-of-large-numbers comparison, and the Lindeberg bibliography entry. Supplemental validation on 2026-12-19: rechecked the four display equations across all editions, confirmed identical executable Python ASTs in all 13 translations, and ran the shared source code successfully.",
+      "summary": "Completed a full-scope AI comparison of the zh-tw edition against the Japanese source. Confirmed meaning, terminology, mathematics, code and links. Corrected the process diagram so readers standardize sample means before the CLT normal-limit conclusion. The translation remains subject to native-editor review. Revalidated the current edition hash on 2026-12-16, including the qualified theorem scope, the iid finite-variance diagram precondition, the law-of-large-numbers comparison, and the Lindeberg bibliography entry. Supplemental validation on 2026-12-19: rechecked the four display equations across all editions, confirmed identical executable Python ASTs in all 13 translations, and ran the shared source code successfully. Added the Zenodo archived PDF as a second access route for the Lindeberg 1922 reference after the Springer DOI endpoint returned HTTP 503. Added a Zenodo record/PDF link beside the Lindeberg DOI as an alternative access route after the publisher endpoint returned HTTP 503.",
       "limitations": [
         "Reviewer was Codex (AI); a native-speaking editor has not signed off.",
         "The Python source block ran successfully under the non-interactive Agg backend; visual review of the resulting figure, article browser rendering and assistive-technology behavior remain pending.",
         "Rendered output has not yet received browser visual, screen-reader or deployed-page review.",
-        "The reviewed revisions and evidence are committed and pushed on branch codex/review-all-translations; the article has not been published, and deployed-page checks remain pending."
-      ]
+        "The reviewed revisions and evidence are committed and pushed on branch codex/review-all-translations; the article has not been published, and deployed-page checks remain pending.",
+        "The isolated article build succeeded; full-site integration at the current revision, browser visual/accessibility review, and public deployment verification remain outstanding.",
+        "The Springer DOI endpoint returned HTTP 503 and direct HEAD on Zenodo returned HTTP 403. A web-retrieved Zenodo record lists the same article and DOI; direct reader availability still needs confirmation."
+      ],
+      "linkAvailabilityCheck": {
+        "date": "2026-12-26",
+        "linkOccurrences": 8,
+        "uniqueDestinations": 7,
+        "http200": "Four localized internal article pages and the MIT lecture PDF.",
+        "doi": "https://doi.org/10.1007/BF01494395 returned HTTP 503 after resolving to the Springer backend.",
+        "archive": "The Zenodo web record identifies J. W. Lindeberg’s 1922 paper and the same DOI and lists article.pdf. Direct HEAD request to https://zenodo.org/records/2412242 returned HTTP 403.",
+        "limitation": "The DOI and archive endpoints rejected direct automated HEAD requests; the Zenodo page was readable through web retrieval. The archive link is included as an alternate route, but direct reader availability remains to be confirmed."
+      },
+      "renderVerification": {
+        "date": "2026-12-26",
+        "tool": "Hugo v0.139.0 extended",
+        "command": "Isolated article content slice; --minify --buildFuture --baseURL https://kenji.blog/; non-article kinds disabled.",
+        "result": "Exit 0; Japanese source and all 13 translations rendered (14 HTML pages).",
+        "htmlChecks": "Each page has 23 headings, three preformatted blocks (two code samples and one Mermaid diagram), an HTTPS canonical URL, and 15 unique alternate links (14 configured locales plus x-default). The DOI and Zenodo links are present once each on every page.",
+        "limitations": "This is an isolated article build, not a full-site integration build at the current branch revision. No browser visual/accessibility or deployed-page verification was performed."
+      }
     },
     "post/central-limit-theorem/index.hi.md": {
       "source": "post/central-limit-theorem/index.md",
-      "sourceHash": "3c9f641bcb5fa75c09f5e22349b492bcb8be4829782c3265b166e0c0e0fac3c6",
-      "translationHash": "01cd59cac08700e4fcdef7ff1b73fe775be13ab23206c638df479889c66cd931",
-      "reviewedAt": "2026-12-16",
+      "sourceHash": "84a64c6c5ff2cc4b114b99d96e56e3054678639ec68ebbdf28ec0d4d3ec281a9",
+      "translationHash": "731ba7133efbd3d70f8043c9dfea9a8dcb33d64326638b21091da83648c765fe",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
@@ -286,22 +419,41 @@
         },
         "links": {
           "status": "checked",
-          "note": "Checked localized internal links to the Gaussian distribution, Taylor series, law of large numbers and Cauchy article; all corresponding locale targets exist. The MIT lecture and Lindeberg DOI references are present."
+          "note": "Supplemental full-reference check on 2026-12-26: all eight Markdown link occurrences and seven unique destinations match the Japanese source in order. Four localized internal destinations and the MIT lecture PDF returned HTTP 200. The DOI route returned HTTP 503 from the Springer backend. The Zenodo record for the same Lindeberg article and DOI was readable through the web retrieval tool, but a direct HEAD request returned HTTP 403; it is linked as an alternative, with automated availability still uncertain."
         }
       },
-      "summary": "Completed a full-scope AI comparison of the hi edition against the Japanese source. Confirmed meaning, terminology, mathematics, code and links. Corrected the process diagram so readers standardize sample means before the CLT normal-limit conclusion. The translation remains subject to native-editor review. Revalidated the current edition hash on 2026-12-16, including the qualified theorem scope, the iid finite-variance diagram precondition, the law-of-large-numbers comparison, and the Lindeberg bibliography entry. Supplemental validation on 2026-12-19: rechecked the four display equations across all editions, confirmed identical executable Python ASTs in all 13 translations, and ran the shared source code successfully.",
+      "summary": "Completed a full-scope AI comparison of the hi edition against the Japanese source. Confirmed meaning, terminology, mathematics, code and links. Corrected the process diagram so readers standardize sample means before the CLT normal-limit conclusion. The translation remains subject to native-editor review. Revalidated the current edition hash on 2026-12-16, including the qualified theorem scope, the iid finite-variance diagram precondition, the law-of-large-numbers comparison, and the Lindeberg bibliography entry. Supplemental validation on 2026-12-19: rechecked the four display equations across all editions, confirmed identical executable Python ASTs in all 13 translations, and ran the shared source code successfully. Added the Zenodo archived PDF as a second access route for the Lindeberg 1922 reference after the Springer DOI endpoint returned HTTP 503. Added a Zenodo record/PDF link beside the Lindeberg DOI as an alternative access route after the publisher endpoint returned HTTP 503.",
       "limitations": [
         "Reviewer was Codex (AI); a native-speaking editor has not signed off.",
         "The Python source block ran successfully under the non-interactive Agg backend; visual review of the resulting figure, article browser rendering and assistive-technology behavior remain pending.",
         "Rendered output has not yet received browser visual, screen-reader or deployed-page review.",
-        "The reviewed revisions and evidence are committed and pushed on branch codex/review-all-translations; the article has not been published, and deployed-page checks remain pending."
-      ]
+        "The reviewed revisions and evidence are committed and pushed on branch codex/review-all-translations; the article has not been published, and deployed-page checks remain pending.",
+        "The isolated article build succeeded; full-site integration at the current revision, browser visual/accessibility review, and public deployment verification remain outstanding.",
+        "The Springer DOI endpoint returned HTTP 503 and direct HEAD on Zenodo returned HTTP 403. A web-retrieved Zenodo record lists the same article and DOI; direct reader availability still needs confirmation."
+      ],
+      "linkAvailabilityCheck": {
+        "date": "2026-12-26",
+        "linkOccurrences": 8,
+        "uniqueDestinations": 7,
+        "http200": "Four localized internal article pages and the MIT lecture PDF.",
+        "doi": "https://doi.org/10.1007/BF01494395 returned HTTP 503 after resolving to the Springer backend.",
+        "archive": "The Zenodo web record identifies J. W. Lindeberg’s 1922 paper and the same DOI and lists article.pdf. Direct HEAD request to https://zenodo.org/records/2412242 returned HTTP 403.",
+        "limitation": "The DOI and archive endpoints rejected direct automated HEAD requests; the Zenodo page was readable through web retrieval. The archive link is included as an alternate route, but direct reader availability remains to be confirmed."
+      },
+      "renderVerification": {
+        "date": "2026-12-26",
+        "tool": "Hugo v0.139.0 extended",
+        "command": "Isolated article content slice; --minify --buildFuture --baseURL https://kenji.blog/; non-article kinds disabled.",
+        "result": "Exit 0; Japanese source and all 13 translations rendered (14 HTML pages).",
+        "htmlChecks": "Each page has 23 headings, three preformatted blocks (two code samples and one Mermaid diagram), an HTTPS canonical URL, and 15 unique alternate links (14 configured locales plus x-default). The DOI and Zenodo links are present once each on every page.",
+        "limitations": "This is an isolated article build, not a full-site integration build at the current branch revision. No browser visual/accessibility or deployed-page verification was performed."
+      }
     },
     "post/central-limit-theorem/index.fr.md": {
       "source": "post/central-limit-theorem/index.md",
-      "sourceHash": "3c9f641bcb5fa75c09f5e22349b492bcb8be4829782c3265b166e0c0e0fac3c6",
-      "translationHash": "611bdf5f0e4ce1af04981d8d6787f3ea3eff2487351d47f28d6f0d459b1a9074",
-      "reviewedAt": "2026-12-16",
+      "sourceHash": "84a64c6c5ff2cc4b114b99d96e56e3054678639ec68ebbdf28ec0d4d3ec281a9",
+      "translationHash": "87422435f54751a22b325c3d4896eedbe260c87bd36686bebadf4d2e42a746bd",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
@@ -323,22 +475,41 @@
         },
         "links": {
           "status": "checked",
-          "note": "Checked localized internal links to the Gaussian distribution, Taylor series, law of large numbers and Cauchy article; all corresponding locale targets exist. The MIT lecture and Lindeberg DOI references are present."
+          "note": "Supplemental full-reference check on 2026-12-26: all eight Markdown link occurrences and seven unique destinations match the Japanese source in order. Four localized internal destinations and the MIT lecture PDF returned HTTP 200. The DOI route returned HTTP 503 from the Springer backend. The Zenodo record for the same Lindeberg article and DOI was readable through the web retrieval tool, but a direct HEAD request returned HTTP 403; it is linked as an alternative, with automated availability still uncertain."
         }
       },
-      "summary": "Completed a full-scope AI comparison of the fr edition against the Japanese source. Confirmed meaning, terminology, mathematics, code and links. Corrected the process diagram so readers standardize sample means before the CLT normal-limit conclusion. The translation remains subject to native-editor review. Revalidated the current edition hash on 2026-12-16, including the qualified theorem scope, the iid finite-variance diagram precondition, the law-of-large-numbers comparison, and the Lindeberg bibliography entry. Supplemental validation on 2026-12-19: rechecked the four display equations across all editions, confirmed identical executable Python ASTs in all 13 translations, and ran the shared source code successfully.",
+      "summary": "Completed a full-scope AI comparison of the fr edition against the Japanese source. Confirmed meaning, terminology, mathematics, code and links. Corrected the process diagram so readers standardize sample means before the CLT normal-limit conclusion. The translation remains subject to native-editor review. Revalidated the current edition hash on 2026-12-16, including the qualified theorem scope, the iid finite-variance diagram precondition, the law-of-large-numbers comparison, and the Lindeberg bibliography entry. Supplemental validation on 2026-12-19: rechecked the four display equations across all editions, confirmed identical executable Python ASTs in all 13 translations, and ran the shared source code successfully. Added the Zenodo archived PDF as a second access route for the Lindeberg 1922 reference after the Springer DOI endpoint returned HTTP 503. Added a Zenodo record/PDF link beside the Lindeberg DOI as an alternative access route after the publisher endpoint returned HTTP 503.",
       "limitations": [
         "Reviewer was Codex (AI); a native-speaking editor has not signed off.",
         "The Python source block ran successfully under the non-interactive Agg backend; visual review of the resulting figure, article browser rendering and assistive-technology behavior remain pending.",
         "Rendered output has not yet received browser visual, screen-reader or deployed-page review.",
-        "The reviewed revisions and evidence are committed and pushed on branch codex/review-all-translations; the article has not been published, and deployed-page checks remain pending."
-      ]
+        "The reviewed revisions and evidence are committed and pushed on branch codex/review-all-translations; the article has not been published, and deployed-page checks remain pending.",
+        "The isolated article build succeeded; full-site integration at the current revision, browser visual/accessibility review, and public deployment verification remain outstanding.",
+        "The Springer DOI endpoint returned HTTP 503 and direct HEAD on Zenodo returned HTTP 403. A web-retrieved Zenodo record lists the same article and DOI; direct reader availability still needs confirmation."
+      ],
+      "linkAvailabilityCheck": {
+        "date": "2026-12-26",
+        "linkOccurrences": 8,
+        "uniqueDestinations": 7,
+        "http200": "Four localized internal article pages and the MIT lecture PDF.",
+        "doi": "https://doi.org/10.1007/BF01494395 returned HTTP 503 after resolving to the Springer backend.",
+        "archive": "The Zenodo web record identifies J. W. Lindeberg’s 1922 paper and the same DOI and lists article.pdf. Direct HEAD request to https://zenodo.org/records/2412242 returned HTTP 403.",
+        "limitation": "The DOI and archive endpoints rejected direct automated HEAD requests; the Zenodo page was readable through web retrieval. The archive link is included as an alternate route, but direct reader availability remains to be confirmed."
+      },
+      "renderVerification": {
+        "date": "2026-12-26",
+        "tool": "Hugo v0.139.0 extended",
+        "command": "Isolated article content slice; --minify --buildFuture --baseURL https://kenji.blog/; non-article kinds disabled.",
+        "result": "Exit 0; Japanese source and all 13 translations rendered (14 HTML pages).",
+        "htmlChecks": "Each page has 23 headings, three preformatted blocks (two code samples and one Mermaid diagram), an HTTPS canonical URL, and 15 unique alternate links (14 configured locales plus x-default). The DOI and Zenodo links are present once each on every page.",
+        "limitations": "This is an isolated article build, not a full-site integration build at the current branch revision. No browser visual/accessibility or deployed-page verification was performed."
+      }
     },
     "post/central-limit-theorem/index.de.md": {
       "source": "post/central-limit-theorem/index.md",
-      "sourceHash": "3c9f641bcb5fa75c09f5e22349b492bcb8be4829782c3265b166e0c0e0fac3c6",
-      "translationHash": "037744f25cd478115ba35489500952b395c87a530809545a3e7083621d8dad40",
-      "reviewedAt": "2026-12-16",
+      "sourceHash": "84a64c6c5ff2cc4b114b99d96e56e3054678639ec68ebbdf28ec0d4d3ec281a9",
+      "translationHash": "22b92bce0035894b56eecc58e6ac7285729c4976a735930a4793638c3a8ebc42",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
@@ -360,22 +531,41 @@
         },
         "links": {
           "status": "checked",
-          "note": "Checked localized internal links to the Gaussian distribution, Taylor series, law of large numbers and Cauchy article; all corresponding locale targets exist. The MIT lecture and Lindeberg DOI references are present."
+          "note": "Supplemental full-reference check on 2026-12-26: all eight Markdown link occurrences and seven unique destinations match the Japanese source in order. Four localized internal destinations and the MIT lecture PDF returned HTTP 200. The DOI route returned HTTP 503 from the Springer backend. The Zenodo record for the same Lindeberg article and DOI was readable through the web retrieval tool, but a direct HEAD request returned HTTP 403; it is linked as an alternative, with automated availability still uncertain."
         }
       },
-      "summary": "Completed a full-scope AI comparison of the de edition against the Japanese source. Confirmed meaning, terminology, mathematics, code and links. Corrected the process diagram so readers standardize sample means before the CLT normal-limit conclusion. The translation remains subject to native-editor review. Revalidated the current edition hash on 2026-12-16, including the qualified theorem scope, the iid finite-variance diagram precondition, the law-of-large-numbers comparison, and the Lindeberg bibliography entry. Supplemental validation on 2026-12-19: rechecked the four display equations across all editions, confirmed identical executable Python ASTs in all 13 translations, and ran the shared source code successfully.",
+      "summary": "Completed a full-scope AI comparison of the de edition against the Japanese source. Confirmed meaning, terminology, mathematics, code and links. Corrected the process diagram so readers standardize sample means before the CLT normal-limit conclusion. The translation remains subject to native-editor review. Revalidated the current edition hash on 2026-12-16, including the qualified theorem scope, the iid finite-variance diagram precondition, the law-of-large-numbers comparison, and the Lindeberg bibliography entry. Supplemental validation on 2026-12-19: rechecked the four display equations across all editions, confirmed identical executable Python ASTs in all 13 translations, and ran the shared source code successfully. Added the Zenodo archived PDF as a second access route for the Lindeberg 1922 reference after the Springer DOI endpoint returned HTTP 503. Added a Zenodo record/PDF link beside the Lindeberg DOI as an alternative access route after the publisher endpoint returned HTTP 503.",
       "limitations": [
         "Reviewer was Codex (AI); a native-speaking editor has not signed off.",
         "The Python source block ran successfully under the non-interactive Agg backend; visual review of the resulting figure, article browser rendering and assistive-technology behavior remain pending.",
         "Rendered output has not yet received browser visual, screen-reader or deployed-page review.",
-        "The reviewed revisions and evidence are committed and pushed on branch codex/review-all-translations; the article has not been published, and deployed-page checks remain pending."
-      ]
+        "The reviewed revisions and evidence are committed and pushed on branch codex/review-all-translations; the article has not been published, and deployed-page checks remain pending.",
+        "The isolated article build succeeded; full-site integration at the current revision, browser visual/accessibility review, and public deployment verification remain outstanding.",
+        "The Springer DOI endpoint returned HTTP 503 and direct HEAD on Zenodo returned HTTP 403. A web-retrieved Zenodo record lists the same article and DOI; direct reader availability still needs confirmation."
+      ],
+      "linkAvailabilityCheck": {
+        "date": "2026-12-26",
+        "linkOccurrences": 8,
+        "uniqueDestinations": 7,
+        "http200": "Four localized internal article pages and the MIT lecture PDF.",
+        "doi": "https://doi.org/10.1007/BF01494395 returned HTTP 503 after resolving to the Springer backend.",
+        "archive": "The Zenodo web record identifies J. W. Lindeberg’s 1922 paper and the same DOI and lists article.pdf. Direct HEAD request to https://zenodo.org/records/2412242 returned HTTP 403.",
+        "limitation": "The DOI and archive endpoints rejected direct automated HEAD requests; the Zenodo page was readable through web retrieval. The archive link is included as an alternate route, but direct reader availability remains to be confirmed."
+      },
+      "renderVerification": {
+        "date": "2026-12-26",
+        "tool": "Hugo v0.139.0 extended",
+        "command": "Isolated article content slice; --minify --buildFuture --baseURL https://kenji.blog/; non-article kinds disabled.",
+        "result": "Exit 0; Japanese source and all 13 translations rendered (14 HTML pages).",
+        "htmlChecks": "Each page has 23 headings, three preformatted blocks (two code samples and one Mermaid diagram), an HTTPS canonical URL, and 15 unique alternate links (14 configured locales plus x-default). The DOI and Zenodo links are present once each on every page.",
+        "limitations": "This is an isolated article build, not a full-site integration build at the current branch revision. No browser visual/accessibility or deployed-page verification was performed."
+      }
     },
     "post/central-limit-theorem/index.ar.md": {
       "source": "post/central-limit-theorem/index.md",
-      "sourceHash": "3c9f641bcb5fa75c09f5e22349b492bcb8be4829782c3265b166e0c0e0fac3c6",
-      "translationHash": "5f58cb0c483fe062c362917dd525bb992c8283c6c10dd1f9a9c5f9912d784ef3",
-      "reviewedAt": "2026-12-16",
+      "sourceHash": "84a64c6c5ff2cc4b114b99d96e56e3054678639ec68ebbdf28ec0d4d3ec281a9",
+      "translationHash": "62866aff92702ff2d5129840b9d23bb38e3ec92da1c5397f16d2eeb5fff09b97",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
@@ -397,22 +587,41 @@
         },
         "links": {
           "status": "checked",
-          "note": "Checked localized internal links to the Gaussian distribution, Taylor series, law of large numbers and Cauchy article; all corresponding locale targets exist. The MIT lecture and Lindeberg DOI references are present."
+          "note": "Supplemental full-reference check on 2026-12-26: all eight Markdown link occurrences and seven unique destinations match the Japanese source in order. Four localized internal destinations and the MIT lecture PDF returned HTTP 200. The DOI route returned HTTP 503 from the Springer backend. The Zenodo record for the same Lindeberg article and DOI was readable through the web retrieval tool, but a direct HEAD request returned HTTP 403; it is linked as an alternative, with automated availability still uncertain."
         }
       },
-      "summary": "Completed a full-scope AI comparison of the ar edition against the Japanese source. Confirmed meaning, terminology, mathematics, code and links. Corrected the process diagram so readers standardize sample means before the CLT normal-limit conclusion. The translation remains subject to native-editor review. Revalidated the current edition hash on 2026-12-16, including the qualified theorem scope, the iid finite-variance diagram precondition, the law-of-large-numbers comparison, and the Lindeberg bibliography entry. Supplemental validation on 2026-12-19: rechecked the four display equations across all editions, confirmed identical executable Python ASTs in all 13 translations, and ran the shared source code successfully.",
+      "summary": "Completed a full-scope AI comparison of the ar edition against the Japanese source. Confirmed meaning, terminology, mathematics, code and links. Corrected the process diagram so readers standardize sample means before the CLT normal-limit conclusion. The translation remains subject to native-editor review. Revalidated the current edition hash on 2026-12-16, including the qualified theorem scope, the iid finite-variance diagram precondition, the law-of-large-numbers comparison, and the Lindeberg bibliography entry. Supplemental validation on 2026-12-19: rechecked the four display equations across all editions, confirmed identical executable Python ASTs in all 13 translations, and ran the shared source code successfully. Added the Zenodo archived PDF as a second access route for the Lindeberg 1922 reference after the Springer DOI endpoint returned HTTP 503. Added a Zenodo record/PDF link beside the Lindeberg DOI as an alternative access route after the publisher endpoint returned HTTP 503.",
       "limitations": [
         "Reviewer was Codex (AI); a native-speaking editor has not signed off.",
         "The Python source block ran successfully under the non-interactive Agg backend; visual review of the resulting figure, article browser rendering and assistive-technology behavior remain pending.",
         "Rendered output has not yet received browser visual, screen-reader or deployed-page review.",
-        "The reviewed revisions and evidence are committed and pushed on branch codex/review-all-translations; the article has not been published, and deployed-page checks remain pending."
-      ]
+        "The reviewed revisions and evidence are committed and pushed on branch codex/review-all-translations; the article has not been published, and deployed-page checks remain pending.",
+        "The isolated article build succeeded; full-site integration at the current revision, browser visual/accessibility review, and public deployment verification remain outstanding.",
+        "The Springer DOI endpoint returned HTTP 503 and direct HEAD on Zenodo returned HTTP 403. A web-retrieved Zenodo record lists the same article and DOI; direct reader availability still needs confirmation."
+      ],
+      "linkAvailabilityCheck": {
+        "date": "2026-12-26",
+        "linkOccurrences": 8,
+        "uniqueDestinations": 7,
+        "http200": "Four localized internal article pages and the MIT lecture PDF.",
+        "doi": "https://doi.org/10.1007/BF01494395 returned HTTP 503 after resolving to the Springer backend.",
+        "archive": "The Zenodo web record identifies J. W. Lindeberg’s 1922 paper and the same DOI and lists article.pdf. Direct HEAD request to https://zenodo.org/records/2412242 returned HTTP 403.",
+        "limitation": "The DOI and archive endpoints rejected direct automated HEAD requests; the Zenodo page was readable through web retrieval. The archive link is included as an alternate route, but direct reader availability remains to be confirmed."
+      },
+      "renderVerification": {
+        "date": "2026-12-26",
+        "tool": "Hugo v0.139.0 extended",
+        "command": "Isolated article content slice; --minify --buildFuture --baseURL https://kenji.blog/; non-article kinds disabled.",
+        "result": "Exit 0; Japanese source and all 13 translations rendered (14 HTML pages).",
+        "htmlChecks": "Each page has 23 headings, three preformatted blocks (two code samples and one Mermaid diagram), an HTTPS canonical URL, and 15 unique alternate links (14 configured locales plus x-default). The DOI and Zenodo links are present once each on every page.",
+        "limitations": "This is an isolated article build, not a full-site integration build at the current branch revision. No browser visual/accessibility or deployed-page verification was performed."
+      }
     },
     "post/central-limit-theorem/index.ru.md": {
       "source": "post/central-limit-theorem/index.md",
-      "sourceHash": "3c9f641bcb5fa75c09f5e22349b492bcb8be4829782c3265b166e0c0e0fac3c6",
-      "translationHash": "a00a56fc18f6417f3f5cf60ed7e0738081cf603035213ece8c4c18529a59e40a",
-      "reviewedAt": "2026-12-16",
+      "sourceHash": "84a64c6c5ff2cc4b114b99d96e56e3054678639ec68ebbdf28ec0d4d3ec281a9",
+      "translationHash": "45f7c73d454dc9032a3fcce1e88ac695ca80e692b15ba3e57068a7cfdd360d7d",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
@@ -434,22 +643,41 @@
         },
         "links": {
           "status": "checked",
-          "note": "Checked localized internal links to the Gaussian distribution, Taylor series, law of large numbers and Cauchy article; all corresponding locale targets exist. The MIT lecture and Lindeberg DOI references are present."
+          "note": "Supplemental full-reference check on 2026-12-26: all eight Markdown link occurrences and seven unique destinations match the Japanese source in order. Four localized internal destinations and the MIT lecture PDF returned HTTP 200. The DOI route returned HTTP 503 from the Springer backend. The Zenodo record for the same Lindeberg article and DOI was readable through the web retrieval tool, but a direct HEAD request returned HTTP 403; it is linked as an alternative, with automated availability still uncertain."
         }
       },
-      "summary": "Completed a full-scope AI comparison of the ru edition against the Japanese source. Confirmed meaning, terminology, mathematics, code and links. Corrected the process diagram so readers standardize sample means before the CLT normal-limit conclusion. The translation remains subject to native-editor review. Revalidated the current edition hash on 2026-12-16, including the qualified theorem scope, the iid finite-variance diagram precondition, the law-of-large-numbers comparison, and the Lindeberg bibliography entry. Supplemental validation on 2026-12-19: rechecked the four display equations across all editions, confirmed identical executable Python ASTs in all 13 translations, and ran the shared source code successfully.",
+      "summary": "Completed a full-scope AI comparison of the ru edition against the Japanese source. Confirmed meaning, terminology, mathematics, code and links. Corrected the process diagram so readers standardize sample means before the CLT normal-limit conclusion. The translation remains subject to native-editor review. Revalidated the current edition hash on 2026-12-16, including the qualified theorem scope, the iid finite-variance diagram precondition, the law-of-large-numbers comparison, and the Lindeberg bibliography entry. Supplemental validation on 2026-12-19: rechecked the four display equations across all editions, confirmed identical executable Python ASTs in all 13 translations, and ran the shared source code successfully. Added the Zenodo archived PDF as a second access route for the Lindeberg 1922 reference after the Springer DOI endpoint returned HTTP 503. Added a Zenodo record/PDF link beside the Lindeberg DOI as an alternative access route after the publisher endpoint returned HTTP 503.",
       "limitations": [
         "Reviewer was Codex (AI); a native-speaking editor has not signed off.",
         "The Python source block ran successfully under the non-interactive Agg backend; visual review of the resulting figure, article browser rendering and assistive-technology behavior remain pending.",
         "Rendered output has not yet received browser visual, screen-reader or deployed-page review.",
-        "The reviewed revisions and evidence are committed and pushed on branch codex/review-all-translations; the article has not been published, and deployed-page checks remain pending."
-      ]
+        "The reviewed revisions and evidence are committed and pushed on branch codex/review-all-translations; the article has not been published, and deployed-page checks remain pending.",
+        "The isolated article build succeeded; full-site integration at the current revision, browser visual/accessibility review, and public deployment verification remain outstanding.",
+        "The Springer DOI endpoint returned HTTP 503 and direct HEAD on Zenodo returned HTTP 403. A web-retrieved Zenodo record lists the same article and DOI; direct reader availability still needs confirmation."
+      ],
+      "linkAvailabilityCheck": {
+        "date": "2026-12-26",
+        "linkOccurrences": 8,
+        "uniqueDestinations": 7,
+        "http200": "Four localized internal article pages and the MIT lecture PDF.",
+        "doi": "https://doi.org/10.1007/BF01494395 returned HTTP 503 after resolving to the Springer backend.",
+        "archive": "The Zenodo web record identifies J. W. Lindeberg’s 1922 paper and the same DOI and lists article.pdf. Direct HEAD request to https://zenodo.org/records/2412242 returned HTTP 403.",
+        "limitation": "The DOI and archive endpoints rejected direct automated HEAD requests; the Zenodo page was readable through web retrieval. The archive link is included as an alternate route, but direct reader availability remains to be confirmed."
+      },
+      "renderVerification": {
+        "date": "2026-12-26",
+        "tool": "Hugo v0.139.0 extended",
+        "command": "Isolated article content slice; --minify --buildFuture --baseURL https://kenji.blog/; non-article kinds disabled.",
+        "result": "Exit 0; Japanese source and all 13 translations rendered (14 HTML pages).",
+        "htmlChecks": "Each page has 23 headings, three preformatted blocks (two code samples and one Mermaid diagram), an HTTPS canonical URL, and 15 unique alternate links (14 configured locales plus x-default). The DOI and Zenodo links are present once each on every page.",
+        "limitations": "This is an isolated article build, not a full-site integration build at the current branch revision. No browser visual/accessibility or deployed-page verification was performed."
+      }
     },
     "post/central-limit-theorem/index.id.md": {
       "source": "post/central-limit-theorem/index.md",
-      "sourceHash": "3c9f641bcb5fa75c09f5e22349b492bcb8be4829782c3265b166e0c0e0fac3c6",
-      "translationHash": "0f7646de8cabc78c888f74234e0157faadfd607017ef25457c08d148315925ec",
-      "reviewedAt": "2026-12-16",
+      "sourceHash": "84a64c6c5ff2cc4b114b99d96e56e3054678639ec68ebbdf28ec0d4d3ec281a9",
+      "translationHash": "f70d7bd24665e5d3db13e023f8495919c43661021759569a05a1fc12a1a9d515",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
@@ -471,16 +699,35 @@
         },
         "links": {
           "status": "checked",
-          "note": "Checked localized internal links to the Gaussian distribution, Taylor series, law of large numbers and Cauchy article; all corresponding locale targets exist. The MIT lecture and Lindeberg DOI references are present."
+          "note": "Supplemental full-reference check on 2026-12-26: all eight Markdown link occurrences and seven unique destinations match the Japanese source in order. Four localized internal destinations and the MIT lecture PDF returned HTTP 200. The DOI route returned HTTP 503 from the Springer backend. The Zenodo record for the same Lindeberg article and DOI was readable through the web retrieval tool, but a direct HEAD request returned HTTP 403; it is linked as an alternative, with automated availability still uncertain."
         }
       },
-      "summary": "Completed a full-scope AI comparison of the id edition against the Japanese source. Confirmed meaning, terminology, mathematics, code and links. Corrected the process diagram so readers standardize sample means before the CLT normal-limit conclusion. The translation remains subject to native-editor review. Revalidated the current edition hash on 2026-12-16, including the qualified theorem scope, the iid finite-variance diagram precondition, the law-of-large-numbers comparison, and the Lindeberg bibliography entry. Supplemental validation on 2026-12-19: rechecked the four display equations across all editions, confirmed identical executable Python ASTs in all 13 translations, and ran the shared source code successfully.",
+      "summary": "Completed a full-scope AI comparison of the id edition against the Japanese source. Confirmed meaning, terminology, mathematics, code and links. Corrected the process diagram so readers standardize sample means before the CLT normal-limit conclusion. The translation remains subject to native-editor review. Revalidated the current edition hash on 2026-12-16, including the qualified theorem scope, the iid finite-variance diagram precondition, the law-of-large-numbers comparison, and the Lindeberg bibliography entry. Supplemental validation on 2026-12-19: rechecked the four display equations across all editions, confirmed identical executable Python ASTs in all 13 translations, and ran the shared source code successfully. Added the Zenodo archived PDF as a second access route for the Lindeberg 1922 reference after the Springer DOI endpoint returned HTTP 503. Added a Zenodo record/PDF link beside the Lindeberg DOI as an alternative access route after the publisher endpoint returned HTTP 503.",
       "limitations": [
         "Reviewer was Codex (AI); a native-speaking editor has not signed off.",
         "The Python source block ran successfully under the non-interactive Agg backend; visual review of the resulting figure, article browser rendering and assistive-technology behavior remain pending.",
         "Rendered output has not yet received browser visual, screen-reader or deployed-page review.",
-        "The reviewed revisions and evidence are committed and pushed on branch codex/review-all-translations; the article has not been published, and deployed-page checks remain pending."
-      ]
+        "The reviewed revisions and evidence are committed and pushed on branch codex/review-all-translations; the article has not been published, and deployed-page checks remain pending.",
+        "The isolated article build succeeded; full-site integration at the current revision, browser visual/accessibility review, and public deployment verification remain outstanding.",
+        "The Springer DOI endpoint returned HTTP 503 and direct HEAD on Zenodo returned HTTP 403. A web-retrieved Zenodo record lists the same article and DOI; direct reader availability still needs confirmation."
+      ],
+      "linkAvailabilityCheck": {
+        "date": "2026-12-26",
+        "linkOccurrences": 8,
+        "uniqueDestinations": 7,
+        "http200": "Four localized internal article pages and the MIT lecture PDF.",
+        "doi": "https://doi.org/10.1007/BF01494395 returned HTTP 503 after resolving to the Springer backend.",
+        "archive": "The Zenodo web record identifies J. W. Lindeberg’s 1922 paper and the same DOI and lists article.pdf. Direct HEAD request to https://zenodo.org/records/2412242 returned HTTP 403.",
+        "limitation": "The DOI and archive endpoints rejected direct automated HEAD requests; the Zenodo page was readable through web retrieval. The archive link is included as an alternate route, but direct reader availability remains to be confirmed."
+      },
+      "renderVerification": {
+        "date": "2026-12-26",
+        "tool": "Hugo v0.139.0 extended",
+        "command": "Isolated article content slice; --minify --buildFuture --baseURL https://kenji.blog/; non-article kinds disabled.",
+        "result": "Exit 0; Japanese source and all 13 translations rendered (14 HTML pages).",
+        "htmlChecks": "Each page has 23 headings, three preformatted blocks (two code samples and one Mermaid diagram), an HTTPS canonical URL, and 15 unique alternate links (14 configured locales plus x-default). The DOI and Zenodo links are present once each on every page.",
+        "limitations": "This is an isolated article build, not a full-site integration build at the current branch revision. No browser visual/accessibility or deployed-page verification was performed."
+      }
     }
   },
   "supplementalRevalidation": {

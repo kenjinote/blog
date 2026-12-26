@@ -8,123 +8,123 @@
   "reviews": {
     "post/central-limit-theorem/index.en.md": {
       "source": "post/central-limit-theorem/index.md",
-      "reviewedAt": "2026-12-16",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
-      "sourceHash": "3c9f641bcb5fa75c09f5e22349b492bcb8be4829782c3265b166e0c0e0fac3c6",
-      "translationHash": "0714e6e59ee70948e15b8456d9e7c902e03cefd2b784c6ceb29dff8e293b3044",
+      "sourceHash": "84a64c6c5ff2cc4b114b99d96e56e3054678639ec68ebbdf28ec0d4d3ec281a9",
+      "translationHash": "d47389486fd52118b164f1792d7eee2eedfaf2641ee51d312b9bd82c8c3b58e4",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/central-limit-theorem/review.json",
-      "evidenceHash": "ffddf874a1937b56d70cf2eadc47d4d4452b39638a6186954209eca4dfdc6631"
+      "evidenceHash": "8755f013b2e87823d57195c4f8154fe8098cd8a05c506c283fcff0b6d2cca734"
     },
     "post/central-limit-theorem/index.zh-cn.md": {
       "source": "post/central-limit-theorem/index.md",
-      "reviewedAt": "2026-12-16",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
-      "sourceHash": "3c9f641bcb5fa75c09f5e22349b492bcb8be4829782c3265b166e0c0e0fac3c6",
-      "translationHash": "f4fe882500c019b0631b8c32396af6efc858a6ab70ca1b4e2e855046adf167de",
+      "sourceHash": "84a64c6c5ff2cc4b114b99d96e56e3054678639ec68ebbdf28ec0d4d3ec281a9",
+      "translationHash": "a61e49a040a5b3e38ec2622a3a70be73065d9c6de858dc7465a48a188a44c830",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/central-limit-theorem/review.json",
-      "evidenceHash": "d42e38ff47662fd0f45bc37096caa5121baa8c8917987994376358ed78a09fe0"
+      "evidenceHash": "9acaab36ea146876c60c0a533f0e6ab18c5db990a5b9dbf0adb6165fed553bc0"
     },
     "post/central-limit-theorem/index.es.md": {
       "source": "post/central-limit-theorem/index.md",
-      "reviewedAt": "2026-12-16",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
-      "sourceHash": "3c9f641bcb5fa75c09f5e22349b492bcb8be4829782c3265b166e0c0e0fac3c6",
-      "translationHash": "8cfc16de06159b7066d552bfec01c01ececc618ddd1a433301409f76f442e995",
+      "sourceHash": "84a64c6c5ff2cc4b114b99d96e56e3054678639ec68ebbdf28ec0d4d3ec281a9",
+      "translationHash": "7310e55644c44d0990e59de837fe2cfdd7b123b19135bb8a1943e02d94d9a5c9",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/central-limit-theorem/review.json",
-      "evidenceHash": "d51e535ff6408845f3b26a016f1a7e8f2ba1182288fc50e89599855aa9b4bb0d"
+      "evidenceHash": "0856c217ef6a66bb18f91c774cc9858d8f08cbaa89169741edec409dbf72d159"
     },
     "post/central-limit-theorem/index.ko.md": {
       "source": "post/central-limit-theorem/index.md",
-      "reviewedAt": "2026-12-16",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
-      "sourceHash": "3c9f641bcb5fa75c09f5e22349b492bcb8be4829782c3265b166e0c0e0fac3c6",
-      "translationHash": "6bb3b41b518c4c09a1fdaa9f19761fc00fc1ceee9e8ca7e340d955c3a04648c6",
+      "sourceHash": "84a64c6c5ff2cc4b114b99d96e56e3054678639ec68ebbdf28ec0d4d3ec281a9",
+      "translationHash": "1576fe6728b0581c60b767c32161425a4620f9c160e963b09e7bfc4d6872faf6",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/central-limit-theorem/review.json",
-      "evidenceHash": "eee7c678030962567dd05e090022c2445143d75f4c233b208cf521836a836951"
+      "evidenceHash": "527f3ae4cff6a76d0033d38db7a2cceb2e0860ab74941303ca3e83371341d16c"
     },
     "post/central-limit-theorem/index.pt.md": {
       "source": "post/central-limit-theorem/index.md",
-      "reviewedAt": "2026-12-16",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
-      "sourceHash": "3c9f641bcb5fa75c09f5e22349b492bcb8be4829782c3265b166e0c0e0fac3c6",
-      "translationHash": "52cc76f4fb048513d2df21f20df04fd3477ec54d7ff6b30978ab21725e59f399",
+      "sourceHash": "84a64c6c5ff2cc4b114b99d96e56e3054678639ec68ebbdf28ec0d4d3ec281a9",
+      "translationHash": "c429e16a7553043ea5aacb63a4ffa6eb92307ce21b939b569ddc0ecd00585c12",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/central-limit-theorem/review.json",
-      "evidenceHash": "d379d164e6d75088221d1f83373e9f48babbd1c94bbdc37ae1369bdd5f7c325b"
+      "evidenceHash": "630d0a9b3ecb72875c5c519ba2b73902d8eade350e51c36a633410d078153622"
     },
     "post/central-limit-theorem/index.zh-tw.md": {
       "source": "post/central-limit-theorem/index.md",
-      "reviewedAt": "2026-12-16",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
-      "sourceHash": "3c9f641bcb5fa75c09f5e22349b492bcb8be4829782c3265b166e0c0e0fac3c6",
-      "translationHash": "13348d5eea4d97efc8106a35920e07512643eb382a1a62b835961a8d2a21c9f0",
+      "sourceHash": "84a64c6c5ff2cc4b114b99d96e56e3054678639ec68ebbdf28ec0d4d3ec281a9",
+      "translationHash": "de0961369b6fe96d2a18009116036fc06b0e944018926f1b484e2ffbaf8c446d",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/central-limit-theorem/review.json",
-      "evidenceHash": "6ad9b82469e198927ee817d3a9e9edfbcdf8ddfb4d1052f558ef69409bcde950"
+      "evidenceHash": "156e9dfe87c84d07cc73b411050e559f996f5a216402a91afbaf678ba7b5c5f6"
     },
     "post/central-limit-theorem/index.hi.md": {
       "source": "post/central-limit-theorem/index.md",
-      "reviewedAt": "2026-12-16",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
-      "sourceHash": "3c9f641bcb5fa75c09f5e22349b492bcb8be4829782c3265b166e0c0e0fac3c6",
-      "translationHash": "01cd59cac08700e4fcdef7ff1b73fe775be13ab23206c638df479889c66cd931",
+      "sourceHash": "84a64c6c5ff2cc4b114b99d96e56e3054678639ec68ebbdf28ec0d4d3ec281a9",
+      "translationHash": "731ba7133efbd3d70f8043c9dfea9a8dcb33d64326638b21091da83648c765fe",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/central-limit-theorem/review.json",
-      "evidenceHash": "3ce230d72853f6c780c4b18bbee5936ef6cb3d6ae48a17dd4ccdb4fa8456beeb"
+      "evidenceHash": "4e857e6d74d937be3b9739bcaab5f46a3de2be993ca394d328e56b80d9f657e0"
     },
     "post/central-limit-theorem/index.fr.md": {
       "source": "post/central-limit-theorem/index.md",
-      "reviewedAt": "2026-12-16",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
-      "sourceHash": "3c9f641bcb5fa75c09f5e22349b492bcb8be4829782c3265b166e0c0e0fac3c6",
-      "translationHash": "611bdf5f0e4ce1af04981d8d6787f3ea3eff2487351d47f28d6f0d459b1a9074",
+      "sourceHash": "84a64c6c5ff2cc4b114b99d96e56e3054678639ec68ebbdf28ec0d4d3ec281a9",
+      "translationHash": "87422435f54751a22b325c3d4896eedbe260c87bd36686bebadf4d2e42a746bd",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/central-limit-theorem/review.json",
-      "evidenceHash": "deeecac00b5172f88f9c201f846cdcbc274093ea542c72d92fbb2415f7738d69"
+      "evidenceHash": "471f2e97a6f336092f56645dda31f554c3e25026cd7002bec8cec5974471cea6"
     },
     "post/central-limit-theorem/index.de.md": {
       "source": "post/central-limit-theorem/index.md",
-      "reviewedAt": "2026-12-16",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
-      "sourceHash": "3c9f641bcb5fa75c09f5e22349b492bcb8be4829782c3265b166e0c0e0fac3c6",
-      "translationHash": "037744f25cd478115ba35489500952b395c87a530809545a3e7083621d8dad40",
+      "sourceHash": "84a64c6c5ff2cc4b114b99d96e56e3054678639ec68ebbdf28ec0d4d3ec281a9",
+      "translationHash": "22b92bce0035894b56eecc58e6ac7285729c4976a735930a4793638c3a8ebc42",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/central-limit-theorem/review.json",
-      "evidenceHash": "a2ee6dd96e1e55e097c852d7a9c2e614d609fea07f69289c6761e77def7d7440"
+      "evidenceHash": "7e1bfd2a2fddb88f0ace350cb75c0be62cdbd885622bf5f5179a89806a043e2e"
     },
     "post/central-limit-theorem/index.ar.md": {
       "source": "post/central-limit-theorem/index.md",
-      "reviewedAt": "2026-12-16",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
-      "sourceHash": "3c9f641bcb5fa75c09f5e22349b492bcb8be4829782c3265b166e0c0e0fac3c6",
-      "translationHash": "5f58cb0c483fe062c362917dd525bb992c8283c6c10dd1f9a9c5f9912d784ef3",
+      "sourceHash": "84a64c6c5ff2cc4b114b99d96e56e3054678639ec68ebbdf28ec0d4d3ec281a9",
+      "translationHash": "62866aff92702ff2d5129840b9d23bb38e3ec92da1c5397f16d2eeb5fff09b97",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/central-limit-theorem/review.json",
-      "evidenceHash": "9aa0aa1654852e8b882d5fab5211f456dbe07f448d63a4093a58d70df9ee7227"
+      "evidenceHash": "410b84ea945447f901e819a22006b8e1d5c2f305bcbacce0d03a1a906e3ecf91"
     },
     "post/central-limit-theorem/index.ru.md": {
       "source": "post/central-limit-theorem/index.md",
-      "reviewedAt": "2026-12-16",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
-      "sourceHash": "3c9f641bcb5fa75c09f5e22349b492bcb8be4829782c3265b166e0c0e0fac3c6",
-      "translationHash": "a00a56fc18f6417f3f5cf60ed7e0738081cf603035213ece8c4c18529a59e40a",
+      "sourceHash": "84a64c6c5ff2cc4b114b99d96e56e3054678639ec68ebbdf28ec0d4d3ec281a9",
+      "translationHash": "45f7c73d454dc9032a3fcce1e88ac695ca80e692b15ba3e57068a7cfdd360d7d",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/central-limit-theorem/review.json",
-      "evidenceHash": "d8bf28f2bf01f8f26844bd20bb97f68c9a263a64cf4d5200e20e45c53c0f525a"
+      "evidenceHash": "327309115a34419854c1ba1d7f29abcd5be3b0878a14409c8ca2b970d3a503ad"
     },
     "post/central-limit-theorem/index.id.md": {
       "source": "post/central-limit-theorem/index.md",
-      "reviewedAt": "2026-12-16",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
-      "sourceHash": "3c9f641bcb5fa75c09f5e22349b492bcb8be4829782c3265b166e0c0e0fac3c6",
-      "translationHash": "0f7646de8cabc78c888f74234e0157faadfd607017ef25457c08d148315925ec",
+      "sourceHash": "84a64c6c5ff2cc4b114b99d96e56e3054678639ec68ebbdf28ec0d4d3ec281a9",
+      "translationHash": "f70d7bd24665e5d3db13e023f8495919c43661021759569a05a1fc12a1a9d515",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/central-limit-theorem/review.json",
-      "evidenceHash": "e526586053c907c3a544994ee57153557a84a6ba7c8cb2a2b8cb547027ac41b5"
+      "evidenceHash": "b8a8ba74e7e405fe51d9561d6ececcb30ad235e00987aeddf41b0d18c78b4ed1"
     },
     "post/cross-site-scripting-xss-csrf-security/index.en.md": {
       "source": "post/cross-site-scripting-xss-csrf-security/index.md",
@@ -48246,11 +48246,11 @@
       "source": "post/central-limit-theorem/index.md",
       "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
-      "sourceHash": "3c9f641bcb5fa75c09f5e22349b492bcb8be4829782c3265b166e0c0e0fac3c6",
-      "translationHash": "a6d7ae361b47bac9d047957752a4e7aa7fcaccada3a4c360d659a5af20de65d4",
+      "sourceHash": "84a64c6c5ff2cc4b114b99d96e56e3054678639ec68ebbdf28ec0d4d3ec281a9",
+      "translationHash": "87cd279e30a6fd17faa077f0bebd9481703c8a3b3b9fcee642914d951466c81e",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/central-limit-theorem/review.json",
-      "evidenceHash": "8c16081661ac99c0a0a61806871e705a523f6f1099670c253087382ccff6a33f",
+      "evidenceHash": "b628581fb53da2a901343ecd89c5a0d52c67170ad8c6a3c241de39a4f1193b89",
       "scopeIncomplete": true
     },
     "post/cross-site-scripting-xss-csrf-security/index.th.md": {
