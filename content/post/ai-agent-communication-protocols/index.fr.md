@@ -1,6 +1,6 @@
 ---
 title: "Histoire des protocoles de communication entre agents IA"
-description: "De FIPA-ACL aux environnements multi-agents modernes (AutoGen, etc.). Nous explorons en profondeur l'évolution de la communication des agents et l'importance de sa normalisation."
+description: "De KQML et FIPA-ACL à A2A et MCP : histoire et normes actuelles de communication entre agents."
 date: 2026-09-27T13:55:36+09:00
 slug: ai-agent-communication-protocols
 categories:
@@ -17,9 +17,9 @@ image: eyecatch.jpg
 
 # Histoire des protocoles de communication entre agents IA
 
-Dans l'histoire de l'intelligence artificielle, le concept de **systèmes multi-agents (SMA)**, où plusieurs agents – des entités logicielles agissant de manière autonome – se rassemblent et collaborent pour résoudre des tâches complexes, n'est en aucun cas nouveau. Cependant, avec l'émergence des grands modèles de langage (LLM), les capacités des agents se sont considérablement améliorées, et les SMA modernes ont acquis une flexibilité et une adaptabilité sans précédent.
+Les **systèmes multi-agents (SMA)**, dans lesquels des agents logiciels coopèrent pour résoudre des tâches, existaient avant les grands modèles de langage (LLM). Les LLM ont ajouté la génération en langage naturel et l’usage flexible d’outils à certains agents, sans remplacer les messages structurés, les API ni les communications fondées sur des événements. Les systèmes combinent ces mécanismes selon leurs besoins.
 
-Dans cet article, nous expliquerons en détail l'histoire de l'évolution des protocoles de communication entre agents IA, des protocoles classiques comme FIPA-ACL et KQML aux mécanismes de messagerie dans les frameworks multi-agents modernes basés sur les LLM (AutoGen, CrewAI, etc.), ainsi que les perspectives de normalisation future.
+Cet article retrace la communication entre agents, de KQML et FIPA-ACL aux systèmes actuels fondés sur des LLM, et distingue les messages propres aux frameworks des protocoles ouverts A2A et MCP.
 
 ## 1. L'aube de la communication des agents : Partage des connaissances et transmission des intentions
 
@@ -27,12 +27,10 @@ Dans les années 1990, alors que l'ingénierie logicielle orientée agent était
 
 ### KQML (Knowledge Query and Manipulation Language)
 
-KQML est un langage et un protocole développés par un projet soutenu par la DARPA dans le but d'échanger des informations entre agents. La principale caractéristique de KQML est la séparation du contenu du message (la charge utile) et de l'« intention » (Performative) de ce message.
-Par exemple, en attachant au message des balises indiquant des intentions telles que `ask-if` (question), `tell` (notification), `subscribe` (abonnement), l'agent pouvait interpréter quel type d'action l'autre partie demandait.
-
+KQML est un langage et un protocole d’échange d’informations entre logiciels à base de connaissances, élaboré dans le cadre du Knowledge Sharing Effort soutenu par la DARPA.
 ### FIPA-ACL (Foundation for Intelligent Physical Agents - Agent Communication Language)
 
-**FIPA-ACL** est apparu pour surmonter les limites de KQML et fournir une sémantique plus rigoureuse. Normalisé par la FIPA (intégrée par la suite à l'IEEE), ce protocole a été conçu sur la base de la théorie des actes de langage (Speech Act Theory).
+**FIPA-ACL** est un langage de communication entre agents normalisé par la FIPA. Ses actes de message s’appuient sur la théorie des actes de langage et rendent explicite l’acte de communication visé.
 
 La structure d'un message FIPA-ACL est principalement composée des éléments suivants :
 
@@ -58,65 +56,67 @@ Ce qui précède est un exemple du célèbre **Contract Net Protocol (CNP)**. Le
 De la fin des années 2000 aux années 2010, avec l'évolution du Web, l'architecture logicielle est passée de la SOA (Architecture Orientée Services) à l'**architecture de microservices**.
 Durant cette période, la communication entre agents a commencé à s'appuyer davantage sur des technologies Web standard (HTTP/REST, WebSockets, files d'attente de messages, puis gRPC) plutôt que sur des protocoles propriétaires (comme FIPA-ACL).
 
-L'échange de données au format JSON est devenu courant, et chaque service (agent) a commencé à communiquer via des API. Bien que cela ait considérablement accru l'utilité des systèmes, la définition stricte des « intentions » ou des « ontologies » s'est perdue, le tout devenant dépendant des schémas de chaque API.
+Les API fondées sur JSON se sont généralisées pour intégrer les services. Leurs contrats sont souvent définis par des schémas d’API ; des actes de langage ou des ontologies communs peuvent manquer, mais l’explicitation de l’intention et du sens dépend de chaque conception.
+## 3. Agents LLM et communication entre frameworks
 
-## 3. L'essor des LLM et la communication des agents en langage naturel
+Les agents fondés sur des LLM peuvent dialoguer en langage naturel et utiliser des outils, mais la communication n’a pas évolué dans un seul sens, du JSON ou des API vers les prompts. Les systèmes combinent souvent des données de tâche structurées, l’état, les arguments d’outils et les événements avec du contenu en langage naturel.
 
-Dans les années 2020, l'apparition de modèles de langage à grande échelle (LLM) très performants tels que GPT-4 et Claude 3 a radicalement modifié la définition même d'un agent. Les « agents IA » modernes ne sont plus seulement des entités fonctionnant avec des algorithmes fixes, mais sont capables de comprendre le langage naturel, de raisonner et d'utiliser des outils (appels de fonctions).
+### AutoGen : exemple historique et successeur
 
-Par conséquent, les protocoles de communication entre agents **reviennent des « données structurées (JSON/XML) » aux « invites en langage naturel »**.
-
-### Le paradigme conversationnel avec AutoGen
-
-**AutoGen**, développé par Microsoft, est un framework dans lequel plusieurs agents LLM résolvent des tâches par le biais du dialogue. Dans AutoGen, les agents s'envoient des messages en langage naturel.
+**AutoGen**, développé par Microsoft, a été l’un des frameworks utilisés pour des applications où plusieurs agents dialoguent. Son dépôt a été archivé en novembre 2026 et n’est plus maintenu. Microsoft recommande Microsoft Agent Framework pour les nouveaux projets et publie un guide de migration pour les utilisateurs d’AutoGen. Le diagramme ci-dessous illustre une ancienne boucle de dialogue ; ce n’est pas un protocole universel de communication entre agents.
 
 ```mermaid
 graph LR
-    UserProxy["User Proxy Agent"] -- "Instructions de la tâche (Langage naturel)" --> Assistant["Assistant Agent (LLM)"]
+    UserProxy["User Proxy Agent"] -- "Consigne (langage naturel)" --> Assistant["Assistant Agent (LLM)"]
     Assistant -- "Proposition de code Python" --> UserProxy
-    UserProxy -- "Résultats d'exécution du code / Messages d'erreur" --> Assistant
+    UserProxy -- "Résultat d’exécution / message d’erreur" --> Assistant
     Assistant -- "Code corrigé" --> UserProxy
 ```
 
-Le « protocole » dans AutoGen n'est pas un schéma JSON explicite, mais **défini par les rôles (Role) et les règles de comportement décrits dans l'invite système (System Prompt) de l'agent**. Les agents utilisent l'historique des conversations (Context Window) comme mémoire partagée et déterminent leur prochaine action en déduisant le contexte.
+Les types de messages et le comportement des conversations dépendent du framework et de l’application. Les rôles et les prompts peuvent guider un agent, mais ne définissent pas à eux seuls un protocole interopérable.
 
-### CrewAI et la coordination basée sur les rôles
+### CrewAI et orchestration des tâches
 
-**CrewAI** est un framework qui donne aux agents des « Rôles (Role) », des « Objectifs (Goal) » et des « Histoires de fond (Backstory) » clairs, leur permettant de fonctionner en équipe.
-La communication dans CrewAI est structurée autour de la **délégation de tâches (Delegation)** et de la **transmission des résultats**. Même lors de l'échange d'informations entre agents, la base reste le langage naturel, combiné si nécessaire à des sorties structurées (comme des modèles Pydantic) pour alimenter les traitements ultérieurs.
+CrewAI permet d’organiser des agents autour de rôles et de tâches. L’application définit les descriptions des tâches et le format des résultats ; elle peut utiliser le langage naturel, des sorties structurées ou les deux. Il s’agit d’un modèle d’exécution propre au framework, et non d’un protocole commun à différents produits.
 
-### Le contrôle avec état (Stateful) par LangGraph
+### LangGraph et flux avec état
 
-**LangGraph** adopte une approche où le flux de contrôle des agents est défini par une structure de graphe (nœuds et arêtes) pour gérer l'état (State).
-La communication entre agents est représentée comme la mise à jour d'un « State (objet d'état) » qui circule dans le graphe. Il utilise une architecture proche du modèle Blackboard (Tableau noir), où un nœud (agent) met à jour le State, et le nœud suivant lit ce State pour effectuer son traitement.
+LangGraph est un framework et un runtime d’orchestration de flux définis par un état partagé, des nœuds et des arêtes. Il peut combiner des étapes déterministes et des étapes pilotées par un modèle. L’état partagé dans un graphe ne constitue pas, à lui seul, une norme de communication entre agents issus de frameworks différents.
 
-## 4. Les défis de communication des SMA modernes
+## 4. Enjeux de conception et interopérabilité
 
-Bien que la communication basée sur le langage naturel utilisant des LLM soit extrêmement flexible et facile à comprendre pour les humains, elle pose plusieurs défis du point de vue de l'ingénierie des systèmes.
+La communication entre agents doit concilier la souplesse du contenu et des données que les logiciels peuvent valider et acheminer.
 
-1. **Non-déterminisme et variations d'interprétation** : Le langage naturel étant ambigu, il existe toujours un risque que l'agent récepteur interprète mal l'intention du message (y compris via des hallucinations). Cela est dû à l'absence de Performative stricte comme on en trouvait dans FIPA-ACL.
-2. **Épuisement de la fenêtre de contexte** : Lors de communications sous forme de dialogue, si l'historique de la conversation s'allonge, cela surcharge la fenêtre de contexte du LLM, augmentant les coûts de traitement (consommation de tokens) et provoquant le problème de la perte d'informations importantes noyées au milieu (Lost in the Middle).
-3. **Manque de standardisation de la communication** : Actuellement, les mécanismes de communication et de gestion de l'état diffèrent selon les frameworks tels qu'AutoGen, CrewAI ou LangChain, et il n'existe pas de méthode standard pour relier des agents construits avec des frameworks différents.
+1. **Interprétation et validation** : les messages en langage naturel et les sorties des modèles peuvent être ambigus. Selon le besoin, on peut combiner données typées, validation de schéma, contrôle des autorisations et revue humaine.
+2. **Gestion de l’historique et du contexte** : conserver toute une conversation peut augmenter la taille des entrées et le coût. Les résumés et un état explicite sont utiles, mais il faut vérifier que les informations importantes ne sont pas perdues ou mal transmises.
+3. **Interopérabilité** : les frameworks et services diffèrent par leurs formats de message et le cycle de vie des tâches. Le protocole ouvert A2A fournit un modèle commun pour la communication entre agents, mais le support et l’adoption varient ; la compatibilité doit être vérifiée.
 
-## 5. Perspectives vers de nouveaux protocoles standard
+## 5. A2A et MCP traitent des connexions différentes
 
-Pour résoudre ces défis, la recherche d'un protocole de communication de nouvelle génération pour les agents IA a commencé.
+Les systèmes actuels combinent des métadonnées structurées et du contenu en langage naturel. A2A et MCP normalisent des aspects différents de ces échanges.
 
-### L'hybride de données structurées et de langage naturel
+### A2A : communication entre agents
 
-On s'attend à ce que la communication entre agents IA évolue vers un hybride combinant des « métadonnées structurées faciles à traiter par les machines (JSON, Schema) » et un « langage naturel facile à déduire pour les LLM (Context) ».
-Par exemple, un format qui possède un en-tête JSON standardisé (expéditeur, intention, ID de tâche de référence, etc.) comme enveloppe de message, et dont la charge utile contient le processus de raisonnement en langage naturel ou du code.
+Le protocole ouvert **Agent2Agent (A2A)** définit un modèle d’interaction commun entre agents indépendants, notamment la découverte de capacités et l’échange de tâches. L’existence d’une norme ne rend pas automatiquement compatibles les significations, les autorisations et les implémentations ; l’intégration et la validation restent nécessaires.
 
-### Le potentiel du MCP (Model Context Protocol)
+### MCP : applications d’IA et systèmes externes
 
-Récemment, le **MCP (Model Context Protocol)** a attiré l'attention en tant que norme pour connecter les LLM avec des outils et des sources de données externes. Bien qu'actuellement il se concentre principalement sur la liaison entre LLM et outils, il est possible que de tels protocoles soient étendus pour devenir des normes en matière de découverte (Discovery) des capacités et de délégation d'autorité dans la communication « agent à agent ».
+**MCP (Model Context Protocol)** est une norme ouverte qui relie des applications d’IA à des systèmes externes. Les serveurs MCP peuvent exposer des outils, des ressources et des prompts que les clients découvrent et utilisent. MCP a un rôle différent d’A2A, consacré aux échanges entre agents ; les deux peuvent être employés ensemble.
 
-### Réseaux d'agents décentralisés
+### Sécurité entre organisations
 
-En lien avec le Web3 et les technologies décentralisées, des protocoles (par exemple, le framework AEA de Fetch.ai) continuent d'évoluer pour permettre aux agents autonomes de communiquer, de négocier et d'effectuer des transactions en toute sécurité au-delà des frontières organisationnelles et des entreprises. Ici, la garantie d'identité des agents par des signatures cryptographiques et une messagerie résistante aux falsifications constituent une base fondamentale.
+Les échanges entre organisations exigent de définir clairement l’authentification, les autorisations, les limites de confiance, l’audit et la gestion des défaillances. Les signatures et la détection d’altération peuvent contribuer à la sécurité, mais ne prouvent pas à elles seules l’identité, les capacités ou le comportement sûr d’un agent.
 
 ## Conclusion
 
-Les protocoles de communication entre agents IA ont commencé avec des systèmes logiques stricts comme FIPA-ACL, ont traversé l'ère des API Web, et en sont maintenant aux dialogues flexibles basés sur le langage naturel grâce aux LLM.
+La communication entre agents a pris des formes différentes avec KQML et FIPA-ACL, les API Web et les systèmes fondés sur des LLM. Les messages structurés et le langage naturel coexistent toujours. A2A porte sur les interactions entre agents ; MCP relie les applications d’IA aux systèmes externes. Chaque conception doit préciser l’interopérabilité, l’authentification, les autorisations et la validation selon ses besoins.
 
-À l'avenir, un « protocole standard de nouvelle génération » sera nécessaire pour garantir la robustesse, l'interopérabilité et l'efficacité en tant que système tout en maintenant cette flexibilité. Un avenir où des agents aux philosophies de conception différentes seront orchestrés de manière autonome avec un langage et un protocole communs est à notre porte.
+## 6. Références
+
+- [KQML: A Language and Protocol for Knowledge and Information Exchange](https://research.cs.umbc.edu/kqml/papers/kbkshtml/kbks.html)
+- [A2A Protocol Specification v1.0](https://a2a-protocol.org/v1.0.0/specification/)
+- [Linux Foundation: Agent2Agent Protocol Project](https://www.linuxfoundation.org/press/linux-foundation-launches-the-agent2agent-protocol-project-to-enable-secure-intelligent-communication-between-ai-agents)
+- [Model Context Protocol: Introduction](https://modelcontextprotocol.io/docs/getting-started/intro)
+- [Microsoft Agent Framework overview](https://learn.microsoft.com/en-us/agent-framework/overview/)
+- [Migrate from AutoGen to Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-autogen/)
+- [LangGraph overview](https://docs.langchain.com/oss/python/langgraph/overview)

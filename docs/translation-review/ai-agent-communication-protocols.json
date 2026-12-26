@@ -1,37 +1,37 @@
 {
   "version": 1,
   "article": "AI agent communication protocols",
-  "reviewedAt": "2026-11-25",
-  "scope": "Completed full comparisons of all twelve available translations against the Japanese source: Arabic, German, English, Spanish, French, Hindi, Indonesian, Korean, Portuguese, Russian, Simplified Chinese, and Traditional Chinese. Each record applies only to its named language and exact source/translation hashes.",
+  "reviewedAt": "2026-12-26",
+  "scope": "Compared the complete Japanese source and all 12 translations across five content sections, the conclusion, two Mermaid diagrams, and seven references. Checked the history and terminology of KQML/FIPA-ACL, current LLM-framework communication, AutoGen status, LangGraph state semantics, A2A versus MCP roles, security caveats, and link consistency.",
   "reviews": {
     "post/ai-agent-communication-protocols/index.ar.md": {
       "source": "post/ai-agent-communication-protocols/index.md",
-      "sourceHash": "948c24382250bb712152e4cb44483399d566b7db45ee64825155dd72b792c1b8",
-      "translationHash": "6ff0f974e6dce4e048a65632661f47b2d27a5d19fd34e55b5bb35ffdbb8eab9b",
-      "reviewedAt": "2026-11-25",
+      "sourceHash": "3e19efc13d0f183e31bdd26594f7321f85600b95f059aab0133222b958c4e21e",
+      "translationHash": "f103f9c9c02cdb4d3750c5d53f0f7642fced8bd15c9b29795b16a2fa930bd8dc",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "summary": "Compared the complete Arabic edition with the Japanese source across all five numbered sections, conclusion, terminology, two diagrams, inline protocol terms, and link scope.",
+      "summary": "Compared the complete ar translation with the Japanese source across the history, current framework and protocol discussion, conclusion, two Mermaid diagrams, and seven references; recorded exact source and translation hashes.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the title, all five numbered sections and conclusion, including KQML/FIPA-ACL, REST/gRPC, AutoGen/CrewAI/LangGraph, current MAS challenges, and proposed protocol outlook, with the Japanese source."
+          "note": "Compared the full translation with the Japanese source, including historical context, current agent communication patterns, the A2A/MCP distinction, security qualifications, and conclusion."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked Arabic equivalents and preserved technical names for KQML, FIPA-ACL, performatives, Contract Net Protocol, REST/gRPC, AutoGen, CrewAI, LangGraph, MCP, and Fetch.ai AEA."
+          "note": "Checked KQML, FIPA-ACL, LLM agents, AutoGen, Microsoft Agent Framework, CrewAI, LangGraph, A2A, MCP, interoperability, authentication, and authorization terminology."
         },
         "mathematics": {
           "status": "not_applicable",
-          "note": "No mathematical formulas or calculations occur in the source or Arabic translation."
+          "note": "The article contains no mathematical formulas or calculations."
         },
         "code": {
           "status": "checked",
-          "note": "Compared both Mermaid diagrams’ nodes and directed edges with the source. Inline protocol tokens were checked; there are no executable code samples."
+          "note": "Compared both Mermaid diagrams with the Japanese source; no executable code examples are included."
         },
         "links": {
-          "status": "not_applicable",
-          "note": "The Japanese source and Arabic translation contain no hyperlinks or external references."
+          "status": "checked",
+          "note": "Compared the same seven reference targets across the Japanese source and all 12 translations. References cover KQML, A2A, MCP, Microsoft Agent Framework, AutoGen migration, and LangGraph documentation."
         }
       },
       "limitations": [
@@ -42,32 +42,32 @@
     },
     "post/ai-agent-communication-protocols/index.de.md": {
       "source": "post/ai-agent-communication-protocols/index.md",
-      "sourceHash": "948c24382250bb712152e4cb44483399d566b7db45ee64825155dd72b792c1b8",
-      "translationHash": "120a6d03526c272ee4999dcbbe6f8b7cc35331510b16e8ef1fc93acb16978d21",
-      "reviewedAt": "2026-11-25",
+      "sourceHash": "3e19efc13d0f183e31bdd26594f7321f85600b95f059aab0133222b958c4e21e",
+      "translationHash": "805ef2cabe02b1e959124da6707dd4ed5ee7b2b9ff396674f6d21a7150444982",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "summary": "Compared the complete German edition with the Japanese source across all five numbered sections, conclusion, terminology, two diagrams, inline protocol terms, and link scope.",
+      "summary": "Compared the complete de translation with the Japanese source across the history, current framework and protocol discussion, conclusion, two Mermaid diagrams, and seven references; recorded exact source and translation hashes.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared title, all numbered sections and conclusion, including KQML/FIPA-ACL, REST/gRPC, AutoGen/CrewAI/LangGraph, current MAS challenges, and proposed standardization outlook."
+          "note": "Compared the full translation with the Japanese source, including historical context, current agent communication patterns, the A2A/MCP distinction, security qualifications, and conclusion."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked German terms and retained technical names for KQML, FIPA-ACL performatives, Contract Net Protocol, microservices, REST/gRPC, AutoGen, CrewAI, LangGraph, MCP, and Fetch.ai AEA."
+          "note": "Checked KQML, FIPA-ACL, LLM agents, AutoGen, Microsoft Agent Framework, CrewAI, LangGraph, A2A, MCP, interoperability, authentication, and authorization terminology."
         },
         "mathematics": {
           "status": "not_applicable",
-          "note": "No mathematical formulas or calculations occur in the source or German translation."
+          "note": "The article contains no mathematical formulas or calculations."
         },
         "code": {
           "status": "checked",
-          "note": "Compared both Mermaid diagrams’ nodes and directed edges with the source. Checked inline protocol tokens; no executable code samples occur."
+          "note": "Compared both Mermaid diagrams with the Japanese source; no executable code examples are included."
         },
         "links": {
-          "status": "not_applicable",
-          "note": "The Japanese source and German translation contain no hyperlinks or external references."
+          "status": "checked",
+          "note": "Compared the same seven reference targets across the Japanese source and all 12 translations. References cover KQML, A2A, MCP, Microsoft Agent Framework, AutoGen migration, and LangGraph documentation."
         }
       },
       "limitations": [
@@ -78,32 +78,32 @@
     },
     "post/ai-agent-communication-protocols/index.en.md": {
       "source": "post/ai-agent-communication-protocols/index.md",
-      "sourceHash": "948c24382250bb712152e4cb44483399d566b7db45ee64825155dd72b792c1b8",
-      "translationHash": "f543a2b3bc31ce05732bce246ac8b1e9208e5b5db8c2d0580fa4fa92a30f37ce",
-      "reviewedAt": "2026-11-25",
+      "sourceHash": "3e19efc13d0f183e31bdd26594f7321f85600b95f059aab0133222b958c4e21e",
+      "translationHash": "ee7c470bd7c6555805c691f6dea2bd73372c1d0b90fcaef778912cf1123acd74",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "summary": "Compared the complete English edition with the Japanese source across all five numbered sections, conclusion, terminology, two diagrams, inline protocol terms, and link scope.",
+      "summary": "Compared the complete en translation with the Japanese source across the history, current framework and protocol discussion, conclusion, two Mermaid diagrams, and seven references; recorded exact source and translation hashes.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared title, all numbered sections and conclusion, including KQML/FIPA-ACL, REST/gRPC, AutoGen/CrewAI/LangGraph, MAS communication challenges, and protocol outlook."
+          "note": "Compared the full translation with the Japanese source, including historical context, current agent communication patterns, the A2A/MCP distinction, security qualifications, and conclusion."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked technical names and English renderings for KQML performatives, FIPA-ACL, Contract Net Protocol, REST/gRPC, AutoGen, CrewAI, LangGraph, MCP, and Fetch.ai AEA."
+          "note": "Checked KQML, FIPA-ACL, LLM agents, AutoGen, Microsoft Agent Framework, CrewAI, LangGraph, A2A, MCP, interoperability, authentication, and authorization terminology."
         },
         "mathematics": {
           "status": "not_applicable",
-          "note": "No mathematical formulas or calculations occur in the source or English translation."
+          "note": "The article contains no mathematical formulas or calculations."
         },
         "code": {
           "status": "checked",
-          "note": "Compared both Mermaid diagrams’ nodes and directed edges with the source. Checked inline protocol tokens; no executable code samples occur."
+          "note": "Compared both Mermaid diagrams with the Japanese source; no executable code examples are included."
         },
         "links": {
-          "status": "not_applicable",
-          "note": "The Japanese source and English translation contain no hyperlinks or external references."
+          "status": "checked",
+          "note": "Compared the same seven reference targets across the Japanese source and all 12 translations. References cover KQML, A2A, MCP, Microsoft Agent Framework, AutoGen migration, and LangGraph documentation."
         }
       },
       "limitations": [
@@ -114,32 +114,32 @@
     },
     "post/ai-agent-communication-protocols/index.es.md": {
       "source": "post/ai-agent-communication-protocols/index.md",
-      "sourceHash": "948c24382250bb712152e4cb44483399d566b7db45ee64825155dd72b792c1b8",
-      "translationHash": "3cff65e3a6d4902e5cbd11afd28d2fd92fb3d270da966f801ba0d64cd26fdbf6",
-      "reviewedAt": "2026-11-25",
+      "sourceHash": "3e19efc13d0f183e31bdd26594f7321f85600b95f059aab0133222b958c4e21e",
+      "translationHash": "8b7c637d4ad26bf3af288850e77a27e69a76e1f749766811b8188fd4deaed5c8",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "summary": "Compared the complete Spanish edition with the Japanese source across all five numbered sections, conclusion, terminology, two diagrams, inline protocol terms, and link scope.",
+      "summary": "Compared the complete es translation with the Japanese source across the history, current framework and protocol discussion, conclusion, two Mermaid diagrams, and seven references; recorded exact source and translation hashes.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the complete title, sections, conclusion, CNP example, microservices transition, AutoGen/CrewAI/LangGraph, MAS challenges, and proposed standards outlook."
+          "note": "Compared the full translation with the Japanese source, including historical context, current agent communication patterns, the A2A/MCP distinction, security qualifications, and conclusion."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked Spanish equivalents and preserved terms for KQML performatives, FIPA-ACL, Contract Net Protocol, REST/gRPC, AutoGen, CrewAI, LangGraph, MCP, and Fetch.ai AEA."
+          "note": "Checked KQML, FIPA-ACL, LLM agents, AutoGen, Microsoft Agent Framework, CrewAI, LangGraph, A2A, MCP, interoperability, authentication, and authorization terminology."
         },
         "mathematics": {
           "status": "not_applicable",
-          "note": "No mathematical formulas or calculations occur in the source or Spanish translation."
+          "note": "The article contains no mathematical formulas or calculations."
         },
         "code": {
           "status": "checked",
-          "note": "Compared both Mermaid diagrams’ nodes and directed edges with the source. Inline protocol tokens were checked; no executable code samples occur."
+          "note": "Compared both Mermaid diagrams with the Japanese source; no executable code examples are included."
         },
         "links": {
-          "status": "not_applicable",
-          "note": "The Japanese source and Spanish translation contain no hyperlinks or external references."
+          "status": "checked",
+          "note": "Compared the same seven reference targets across the Japanese source and all 12 translations. References cover KQML, A2A, MCP, Microsoft Agent Framework, AutoGen migration, and LangGraph documentation."
         }
       },
       "limitations": [
@@ -150,32 +150,32 @@
     },
     "post/ai-agent-communication-protocols/index.fr.md": {
       "source": "post/ai-agent-communication-protocols/index.md",
-      "sourceHash": "948c24382250bb712152e4cb44483399d566b7db45ee64825155dd72b792c1b8",
-      "translationHash": "910eac96e6442ed4095191aa9e6df479b8366f15d3b667c05b52f363aacf0e32",
-      "reviewedAt": "2026-11-25",
+      "sourceHash": "3e19efc13d0f183e31bdd26594f7321f85600b95f059aab0133222b958c4e21e",
+      "translationHash": "3347ad2f627cebe3e18a0996fe0b56e78b67076958153e1e6dd21473a2e2910d",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "summary": "Compared the complete French edition with the Japanese source across all five numbered sections, conclusion, terminology, two diagrams, inline protocol terms, and link scope.",
+      "summary": "Compared the complete fr translation with the Japanese source across the history, current framework and protocol discussion, conclusion, two Mermaid diagrams, and seven references; recorded exact source and translation hashes.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the complete title, sections, conclusion, CNP example, microservices transition, AutoGen/CrewAI/LangGraph, MAS challenges, and proposed protocol outlook."
+          "note": "Compared the full translation with the Japanese source, including historical context, current agent communication patterns, the A2A/MCP distinction, security qualifications, and conclusion."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked French terms and preserved technical names for KQML performatives, FIPA-ACL, Contract Net Protocol, REST/gRPC, AutoGen, CrewAI, LangGraph, MCP, and Fetch.ai AEA."
+          "note": "Checked KQML, FIPA-ACL, LLM agents, AutoGen, Microsoft Agent Framework, CrewAI, LangGraph, A2A, MCP, interoperability, authentication, and authorization terminology."
         },
         "mathematics": {
           "status": "not_applicable",
-          "note": "No mathematical formulas or calculations occur in the source or French translation."
+          "note": "The article contains no mathematical formulas or calculations."
         },
         "code": {
           "status": "checked",
-          "note": "Compared both Mermaid diagrams’ nodes and directed edges with the source. Inline protocol tokens were checked; no executable code samples occur."
+          "note": "Compared both Mermaid diagrams with the Japanese source; no executable code examples are included."
         },
         "links": {
-          "status": "not_applicable",
-          "note": "The Japanese source and French translation contain no hyperlinks or external references."
+          "status": "checked",
+          "note": "Compared the same seven reference targets across the Japanese source and all 12 translations. References cover KQML, A2A, MCP, Microsoft Agent Framework, AutoGen migration, and LangGraph documentation."
         }
       },
       "limitations": [
@@ -186,32 +186,32 @@
     },
     "post/ai-agent-communication-protocols/index.hi.md": {
       "source": "post/ai-agent-communication-protocols/index.md",
-      "sourceHash": "948c24382250bb712152e4cb44483399d566b7db45ee64825155dd72b792c1b8",
-      "translationHash": "14eb22dfd6a9bd53e657b9bb22b3367e7f8406a11c316e842daaa6a1fcfbf1b4",
-      "reviewedAt": "2026-11-25",
+      "sourceHash": "3e19efc13d0f183e31bdd26594f7321f85600b95f059aab0133222b958c4e21e",
+      "translationHash": "50a44defa71c9c7df3a2eb01ef4c8041c68ce113bdbf1a4fadc7a57e962e5abb",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "summary": "Compared the complete Hindi edition with the Japanese source across all five numbered sections, conclusion, terminology, two diagrams, inline protocol terms, and link scope.",
+      "summary": "Compared the complete hi translation with the Japanese source across the history, current framework and protocol discussion, conclusion, two Mermaid diagrams, and seven references; recorded exact source and translation hashes.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared title, all numbered sections and conclusion, KQML/FIPA-ACL, REST/gRPC, AutoGen/CrewAI/LangGraph, modern MAS challenges, and standardization outlook with the source."
+          "note": "Compared the full translation with the Japanese source, including historical context, current agent communication patterns, the A2A/MCP distinction, security qualifications, and conclusion."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked Hindi equivalents and preserved terms for KQML performatives, FIPA-ACL, Contract Net Protocol, microservices, REST/gRPC, AutoGen, CrewAI, LangGraph, MCP, and Fetch.ai AEA."
+          "note": "Checked KQML, FIPA-ACL, LLM agents, AutoGen, Microsoft Agent Framework, CrewAI, LangGraph, A2A, MCP, interoperability, authentication, and authorization terminology."
         },
         "mathematics": {
           "status": "not_applicable",
-          "note": "No mathematical formulas or calculations occur in the source or Hindi translation."
+          "note": "The article contains no mathematical formulas or calculations."
         },
         "code": {
           "status": "checked",
-          "note": "Compared both Mermaid diagrams’ nodes and directed edges with the source. Checked inline protocol tokens; no executable code samples occur."
+          "note": "Compared both Mermaid diagrams with the Japanese source; no executable code examples are included."
         },
         "links": {
-          "status": "not_applicable",
-          "note": "The Japanese source and Hindi translation contain no hyperlinks or external references."
+          "status": "checked",
+          "note": "Compared the same seven reference targets across the Japanese source and all 12 translations. References cover KQML, A2A, MCP, Microsoft Agent Framework, AutoGen migration, and LangGraph documentation."
         }
       },
       "limitations": [
@@ -222,32 +222,32 @@
     },
     "post/ai-agent-communication-protocols/index.id.md": {
       "source": "post/ai-agent-communication-protocols/index.md",
-      "sourceHash": "948c24382250bb712152e4cb44483399d566b7db45ee64825155dd72b792c1b8",
-      "translationHash": "0e2267433fb5b566783686d8c6267128ab210a5bb6bde8f5d73e10ab756683dc",
-      "reviewedAt": "2026-11-25",
+      "sourceHash": "3e19efc13d0f183e31bdd26594f7321f85600b95f059aab0133222b958c4e21e",
+      "translationHash": "ceeaa7245c38359037e5f5b542c3da7bae1a00d29c6c797676d02ffd98ef6175",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "summary": "Compared the complete Indonesian edition with the Japanese source across all five numbered sections, conclusion, terminology, two diagrams, inline protocol terms, and link scope.",
+      "summary": "Compared the complete id translation with the Japanese source across the history, current framework and protocol discussion, conclusion, two Mermaid diagrams, and seven references; recorded exact source and translation hashes.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared title, all sections and conclusion, KQML/FIPA-ACL, REST/gRPC, AutoGen/CrewAI/LangGraph, MAS communication challenges, and standardization outlook with the Japanese source."
+          "note": "Compared the full translation with the Japanese source, including historical context, current agent communication patterns, the A2A/MCP distinction, security qualifications, and conclusion."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked Indonesian terms and preserved names for KQML performatives, FIPA-ACL, Contract Net Protocol, REST/gRPC, AutoGen, CrewAI, LangGraph, MCP, and Fetch.ai AEA."
+          "note": "Checked KQML, FIPA-ACL, LLM agents, AutoGen, Microsoft Agent Framework, CrewAI, LangGraph, A2A, MCP, interoperability, authentication, and authorization terminology."
         },
         "mathematics": {
           "status": "not_applicable",
-          "note": "No mathematical formulas or calculations occur in the source or Indonesian translation."
+          "note": "The article contains no mathematical formulas or calculations."
         },
         "code": {
           "status": "checked",
-          "note": "Compared both Mermaid diagrams’ nodes and directed edges with the source. Checked inline protocol tokens; no executable code samples occur."
+          "note": "Compared both Mermaid diagrams with the Japanese source; no executable code examples are included."
         },
         "links": {
-          "status": "not_applicable",
-          "note": "The Japanese source and Indonesian translation contain no hyperlinks or external references."
+          "status": "checked",
+          "note": "Compared the same seven reference targets across the Japanese source and all 12 translations. References cover KQML, A2A, MCP, Microsoft Agent Framework, AutoGen migration, and LangGraph documentation."
         }
       },
       "limitations": [
@@ -258,32 +258,32 @@
     },
     "post/ai-agent-communication-protocols/index.ko.md": {
       "source": "post/ai-agent-communication-protocols/index.md",
-      "sourceHash": "948c24382250bb712152e4cb44483399d566b7db45ee64825155dd72b792c1b8",
-      "translationHash": "884543e3bfea69bfbffc06465d86505d04e943cf13c1da40def85906661da113",
-      "reviewedAt": "2026-11-25",
+      "sourceHash": "3e19efc13d0f183e31bdd26594f7321f85600b95f059aab0133222b958c4e21e",
+      "translationHash": "5d7b57ebf0c4cc7917db89dfe4ae79161e27ed87c8e78a9dde6b94faf4271771",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "summary": "Compared the complete Korean edition with the Japanese source across all five numbered sections, conclusion, terminology, two diagrams, inline protocol terms, and link scope. Clarified the description of modern agents in section 3.",
+      "summary": "Compared the complete ko translation with the Japanese source across the history, current framework and protocol discussion, conclusion, two Mermaid diagrams, and seven references; recorded exact source and translation hashes.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared title, all sections and conclusion, KQML/FIPA-ACL, REST/gRPC, AutoGen/CrewAI/LangGraph, MAS challenges, and the standardization outlook with the Japanese source."
+          "note": "Compared the full translation with the Japanese source, including historical context, current agent communication patterns, the A2A/MCP distinction, security qualifications, and conclusion."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked Korean terms and preserved names for KQML performatives, FIPA-ACL, Contract Net Protocol, REST/gRPC, AutoGen, CrewAI, LangGraph, MCP, and Fetch.ai AEA."
+          "note": "Checked KQML, FIPA-ACL, LLM agents, AutoGen, Microsoft Agent Framework, CrewAI, LangGraph, A2A, MCP, interoperability, authentication, and authorization terminology."
         },
         "mathematics": {
           "status": "not_applicable",
-          "note": "No mathematical formulas or calculations occur in the source or Korean translation."
+          "note": "The article contains no mathematical formulas or calculations."
         },
         "code": {
           "status": "checked",
-          "note": "Compared both Mermaid diagrams’ nodes and directed edges with the source. Checked inline protocol tokens; no executable code samples occur."
+          "note": "Compared both Mermaid diagrams with the Japanese source; no executable code examples are included."
         },
         "links": {
-          "status": "not_applicable",
-          "note": "The Japanese source and Korean translation contain no hyperlinks or external references."
+          "status": "checked",
+          "note": "Compared the same seven reference targets across the Japanese source and all 12 translations. References cover KQML, A2A, MCP, Microsoft Agent Framework, AutoGen migration, and LangGraph documentation."
         }
       },
       "limitations": [
@@ -294,32 +294,32 @@
     },
     "post/ai-agent-communication-protocols/index.pt.md": {
       "source": "post/ai-agent-communication-protocols/index.md",
-      "sourceHash": "948c24382250bb712152e4cb44483399d566b7db45ee64825155dd72b792c1b8",
-      "translationHash": "6030195345d3b1eecefef464c225951e79e96464f2234c38965bdfa5ae9430f6",
-      "reviewedAt": "2026-11-25",
+      "sourceHash": "3e19efc13d0f183e31bdd26594f7321f85600b95f059aab0133222b958c4e21e",
+      "translationHash": "c6c86d18ffd3056429d5932d8472bc5af9e2512fa0de174633ad4c9fec394810",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "summary": "Compared the complete Portuguese edition with the Japanese source across all five numbered sections, conclusion, terminology, two diagrams, inline protocol terms, and link scope. Clarified that modern agents are no longer limited to fixed algorithms.",
+      "summary": "Compared the complete pt translation with the Japanese source across the history, current framework and protocol discussion, conclusion, two Mermaid diagrams, and seven references; recorded exact source and translation hashes.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared title, all sections and conclusion, KQML/FIPA-ACL, REST/gRPC, AutoGen/CrewAI/LangGraph, MAS challenges, and the standardization outlook with the Japanese source."
+          "note": "Compared the full translation with the Japanese source, including historical context, current agent communication patterns, the A2A/MCP distinction, security qualifications, and conclusion."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked Portuguese terms and preserved names for KQML performatives, FIPA-ACL, Contract Net Protocol, REST/gRPC, AutoGen, CrewAI, LangGraph, MCP, and Fetch.ai AEA."
+          "note": "Checked KQML, FIPA-ACL, LLM agents, AutoGen, Microsoft Agent Framework, CrewAI, LangGraph, A2A, MCP, interoperability, authentication, and authorization terminology."
         },
         "mathematics": {
           "status": "not_applicable",
-          "note": "No mathematical formulas or calculations occur in the source or Portuguese translation."
+          "note": "The article contains no mathematical formulas or calculations."
         },
         "code": {
           "status": "checked",
-          "note": "Compared both Mermaid diagrams’ nodes and directed edges with the source. Checked inline protocol tokens; no executable code samples occur."
+          "note": "Compared both Mermaid diagrams with the Japanese source; no executable code examples are included."
         },
         "links": {
-          "status": "not_applicable",
-          "note": "The Japanese source and Portuguese translation contain no hyperlinks or external references."
+          "status": "checked",
+          "note": "Compared the same seven reference targets across the Japanese source and all 12 translations. References cover KQML, A2A, MCP, Microsoft Agent Framework, AutoGen migration, and LangGraph documentation."
         }
       },
       "limitations": [
@@ -330,32 +330,32 @@
     },
     "post/ai-agent-communication-protocols/index.ru.md": {
       "source": "post/ai-agent-communication-protocols/index.md",
-      "sourceHash": "948c24382250bb712152e4cb44483399d566b7db45ee64825155dd72b792c1b8",
-      "translationHash": "26a2a004cf71aa0fa3dbf681eab04ee6f88555152c637c2c9e2d89cb38643ed1",
-      "reviewedAt": "2026-11-25",
+      "sourceHash": "3e19efc13d0f183e31bdd26594f7321f85600b95f059aab0133222b958c4e21e",
+      "translationHash": "bd3f3cddb151e7f18b7d6faf6ebd52141aff28759e3615df639ce4f0cdfbbb8c",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "summary": "Compared the complete Russian edition with the Japanese source across all five numbered sections, conclusion, terminology, two diagrams, inline protocol terms, and link scope. Clarified that modern agents are no longer limited to fixed algorithms.",
+      "summary": "Compared the complete ru translation with the Japanese source across the history, current framework and protocol discussion, conclusion, two Mermaid diagrams, and seven references; recorded exact source and translation hashes.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared title, all sections and conclusion, KQML/FIPA-ACL, REST/gRPC, AutoGen/CrewAI/LangGraph, MAS challenges, and the standardization outlook with the Japanese source."
+          "note": "Compared the full translation with the Japanese source, including historical context, current agent communication patterns, the A2A/MCP distinction, security qualifications, and conclusion."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked Russian terms and preserved names for KQML performatives, FIPA-ACL, Contract Net Protocol, REST/gRPC, AutoGen, CrewAI, LangGraph, MCP, and Fetch.ai AEA."
+          "note": "Checked KQML, FIPA-ACL, LLM agents, AutoGen, Microsoft Agent Framework, CrewAI, LangGraph, A2A, MCP, interoperability, authentication, and authorization terminology."
         },
         "mathematics": {
           "status": "not_applicable",
-          "note": "No mathematical formulas or calculations occur in the source or Russian translation."
+          "note": "The article contains no mathematical formulas or calculations."
         },
         "code": {
           "status": "checked",
-          "note": "Compared both Mermaid diagrams’ nodes and directed edges with the source. Checked inline protocol tokens; no executable code samples occur."
+          "note": "Compared both Mermaid diagrams with the Japanese source; no executable code examples are included."
         },
         "links": {
-          "status": "not_applicable",
-          "note": "The Japanese source and Russian translation contain no hyperlinks or external references."
+          "status": "checked",
+          "note": "Compared the same seven reference targets across the Japanese source and all 12 translations. References cover KQML, A2A, MCP, Microsoft Agent Framework, AutoGen migration, and LangGraph documentation."
         }
       },
       "limitations": [
@@ -366,32 +366,32 @@
     },
     "post/ai-agent-communication-protocols/index.zh-cn.md": {
       "source": "post/ai-agent-communication-protocols/index.md",
-      "sourceHash": "948c24382250bb712152e4cb44483399d566b7db45ee64825155dd72b792c1b8",
-      "translationHash": "7186e5b364d14c7bc6f3537bc3d117b55832fdca9b19a8d744e4e23d73c6f0bc",
-      "reviewedAt": "2026-11-25",
+      "sourceHash": "3e19efc13d0f183e31bdd26594f7321f85600b95f059aab0133222b958c4e21e",
+      "translationHash": "9d6b0d89d7ba95ba52ab8ecb8210d194e9a95f859c3259a8b3406e93dc7b2847",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "summary": "Compared the complete Simplified Chinese edition with the Japanese source across all five numbered sections, conclusion, terminology, two diagrams, inline protocol terms, and link scope. Clarified that modern agents are no longer limited to fixed algorithms.",
+      "summary": "Compared the complete zh-cn translation with the Japanese source across the history, current framework and protocol discussion, conclusion, two Mermaid diagrams, and seven references; recorded exact source and translation hashes.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared title, all sections and conclusion, KQML/FIPA-ACL, REST/gRPC, AutoGen/CrewAI/LangGraph, MAS challenges, and the standardization outlook with the source."
+          "note": "Compared the full translation with the Japanese source, including historical context, current agent communication patterns, the A2A/MCP distinction, security qualifications, and conclusion."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked Simplified Chinese terms and preserved names for KQML performatives, FIPA-ACL, Contract Net Protocol, REST/gRPC, AutoGen, CrewAI, LangGraph, MCP, and Fetch.ai AEA."
+          "note": "Checked KQML, FIPA-ACL, LLM agents, AutoGen, Microsoft Agent Framework, CrewAI, LangGraph, A2A, MCP, interoperability, authentication, and authorization terminology."
         },
         "mathematics": {
           "status": "not_applicable",
-          "note": "No mathematical formulas or calculations occur in the source or Simplified Chinese translation."
+          "note": "The article contains no mathematical formulas or calculations."
         },
         "code": {
           "status": "checked",
-          "note": "Compared both Mermaid diagrams’ nodes and directed edges with the source. Checked inline protocol tokens; no executable code samples occur."
+          "note": "Compared both Mermaid diagrams with the Japanese source; no executable code examples are included."
         },
         "links": {
-          "status": "not_applicable",
-          "note": "The Japanese source and Simplified Chinese translation contain no hyperlinks or external references."
+          "status": "checked",
+          "note": "Compared the same seven reference targets across the Japanese source and all 12 translations. References cover KQML, A2A, MCP, Microsoft Agent Framework, AutoGen migration, and LangGraph documentation."
         }
       },
       "limitations": [
@@ -402,32 +402,32 @@
     },
     "post/ai-agent-communication-protocols/index.zh-tw.md": {
       "source": "post/ai-agent-communication-protocols/index.md",
-      "sourceHash": "948c24382250bb712152e4cb44483399d566b7db45ee64825155dd72b792c1b8",
-      "translationHash": "0599914da767363d961e506b1224d19d1d20926d9afcfff0f0dec80ece7bdaa8",
-      "reviewedAt": "2026-11-25",
+      "sourceHash": "3e19efc13d0f183e31bdd26594f7321f85600b95f059aab0133222b958c4e21e",
+      "translationHash": "1baed98ee0b3d7e3dde171ee0b759791db1d5a8c860749683e0b663141dec424",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "summary": "Compared the complete Traditional Chinese edition with the Japanese source across all five numbered sections, conclusion, terminology, two diagrams, inline protocol terms, and link scope.",
+      "summary": "Compared the complete zh-tw translation with the Japanese source across the history, current framework and protocol discussion, conclusion, two Mermaid diagrams, and seven references; recorded exact source and translation hashes.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared title, all sections and conclusion, KQML/FIPA-ACL, REST/gRPC, AutoGen/CrewAI/LangGraph, modern MAS challenges, and the standardization outlook with the Japanese source."
+          "note": "Compared the full translation with the Japanese source, including historical context, current agent communication patterns, the A2A/MCP distinction, security qualifications, and conclusion."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked Traditional Chinese terms and preserved names for KQML performatives, FIPA-ACL, Contract Net Protocol, REST/gRPC, AutoGen, CrewAI, LangGraph, MCP, and Fetch.ai AEA."
+          "note": "Checked KQML, FIPA-ACL, LLM agents, AutoGen, Microsoft Agent Framework, CrewAI, LangGraph, A2A, MCP, interoperability, authentication, and authorization terminology."
         },
         "mathematics": {
           "status": "not_applicable",
-          "note": "No mathematical formulas or calculations occur in the source or Traditional Chinese translation."
+          "note": "The article contains no mathematical formulas or calculations."
         },
         "code": {
           "status": "checked",
-          "note": "Compared both Mermaid diagrams’ nodes and directed edges with the source. Checked inline protocol tokens; no executable code samples occur."
+          "note": "Compared both Mermaid diagrams with the Japanese source; no executable code examples are included."
         },
         "links": {
-          "status": "not_applicable",
-          "note": "The Japanese source and Traditional Chinese translation contain no hyperlinks or external references."
+          "status": "checked",
+          "note": "Compared the same seven reference targets across the Japanese source and all 12 translations. References cover KQML, A2A, MCP, Microsoft Agent Framework, AutoGen migration, and LangGraph documentation."
         }
       },
       "limitations": [
@@ -438,9 +438,14 @@
     }
   },
   "findings": [
-    "Korean: clarified that modern agents are no longer limited to fixed algorithms, matching the Japanese source.",
-    "Portuguese: clarified that modern agents are not limited to fixed algorithms, matching the Japanese source.",
-    "Russian: clarified that modern agents are no longer limited to fixed algorithms, matching the Japanese source.",
-    "Simplified Chinese: clarified that modern agents are not limited to fixed algorithms, matching the Japanese source."
-  ]
+    "Qualified the history: LLM systems did not replace structured messages, APIs, or event-based communication with prompts; current designs combine formats.",
+    "Corrected the KQML and FIPA-ACL descriptions, and removed the overstatement that JSON APIs necessarily lose intent and ontology semantics.",
+    "Marked AutoGen as archived and unmaintained as of November 2026; explained Microsoft Agent Framework as the successor and the old conversation loop as a historical example.",
+    "Clarified that CrewAI task models and LangGraph graph state are framework-level execution designs, not cross-framework agent communication standards.",
+    "Replaced the claim that no agent-to-agent standard exists with a qualified description of A2A and its adoption and implementation limits.",
+    "Distinguished A2A agent-to-agent communication from MCP connections between AI applications and external systems; removed speculation that MCP is an A2A protocol.",
+    "Qualified security claims: signatures and tamper detection do not by themselves establish identity, authority, or safe behavior.",
+    "Added seven research and official protocol/framework references; the same seven targets appear in all editions."
+  ],
+  "sourceHash": "3e19efc13d0f183e31bdd26594f7321f85600b95f059aab0133222b958c4e21e"
 }

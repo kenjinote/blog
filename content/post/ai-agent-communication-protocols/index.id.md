@@ -1,6 +1,6 @@
 ---
 title: "Sejarah Protokol Komunikasi Antar Agen AI"
-description: "Dari FIPA-ACL hingga lingkungan multi-agen modern (AutoGen, dll.). Menggali lebih dalam tentang evolusi komunikasi agen dan pentingnya standardisasi."
+description: "Dari KQML dan FIPA-ACL hingga A2A dan MCP: sejarah serta standar komunikasi agen saat ini."
 date: 2026-09-27T13:55:36+09:00
 slug: ai-agent-communication-protocols
 categories:
@@ -17,9 +17,9 @@ image: eyecatch.jpg
 
 # Sejarah Protokol Komunikasi Antar Agen AI
 
-Dalam sejarah kecerdasan buatan, konsep **sistem multi-agen (MAS)**, di mana beberapa agen yang merupakan "entitas perangkat lunak yang beroperasi secara otonom" berkumpul dan berkolaborasi untuk memecahkan tugas-tugas kompleks, sama sekali bukanlah hal yang baru. Namun, dengan munculnya Large Language Models (LLM), kemampuan agen telah meningkat secara dramatis, dan MAS modern telah memperoleh fleksibilitas dan kemampuan beradaptasi yang belum pernah ada sebelumnya.
+**Sistem multiagen (MAS)**, tempat agen perangkat lunak bekerja sama untuk menyelesaikan tugas, telah ada sebelum model bahasa besar (LLM). LLM menambahkan generasi bahasa alami dan penggunaan alat yang fleksibel ke sebagian rancangan agen, tetapi tidak menggantikan pesan terstruktur, API, atau komunikasi berbasis peristiwa. Sistem menggabungkan mekanisme tersebut sesuai kebutuhan.
 
-Pada artikel ini, kita akan membahas secara detail sejarah evolusi protokol komunikasi antar agen AI, mulai dari protokol komunikasi agen klasik seperti FIPA-ACL dan KQML, hingga mekanisme perpesanan dalam kerangka kerja multi-agen berbasis LLM modern (seperti AutoGen, CrewAI), serta prospek untuk standardisasi di masa depan.
+Artikel ini menelusuri komunikasi antaragen dari KQML dan FIPA-ACL hingga sistem berbasis LLM saat ini, serta membedakan pesan khusus framework dari protokol terbuka A2A dan MCP.
 
 ## 1. Era Awal Komunikasi Agen: Berbagi Pengetahuan dan Penyampaian Niat
 
@@ -27,12 +27,10 @@ Pada tahun 1990-an, ketika rekayasa perangkat lunak berorientasi agen sedang dit
 
 ### KQML (Knowledge Query and Manipulation Language)
 
-KQML adalah bahasa dan protokol yang dikembangkan oleh proyek yang didukung DARPA dengan tujuan pertukaran informasi antar agen. Fitur terbesar KQML adalah memisahkan isi pesan (payload) dari "niat" (Performative) pesan tersebut.
-Misalnya, dengan melampirkan tag yang menunjukkan niat seperti `ask-if` (bertanya), `tell` (memberitahu), dan `subscribe` (berlangganan) ke sebuah pesan, agen dapat menginterpretasikan tindakan apa yang diminta oleh pihak lain.
-
+KQML adalah bahasa dan protokol pertukaran informasi di antara perangkat lunak berbasis pengetahuan, yang dikembangkan melalui Knowledge Sharing Effort yang didukung DARPA.
 ### FIPA-ACL (Foundation for Intelligent Physical Agents - Agent Communication Language)
 
-**FIPA-ACL** muncul untuk mengatasi keterbatasan KQML dan menyediakan semantik (semantics) yang lebih ketat. Protokol ini, yang distandarisasi oleh FIPA (yang kemudian diintegrasikan ke dalam IEEE), dirancang berdasarkan Teori Tindak Tutur (Speech Act Theory).
+**FIPA-ACL** adalah bahasa komunikasi agen yang distandardisasi oleh FIPA. Tindakan pesannya berlandaskan Speech Act Theory dan menyatakan tindakan komunikasi yang dimaksud secara eksplisit.
 
 Struktur pesan FIPA-ACL utamanya terdiri dari elemen-elemen berikut:
 
@@ -58,65 +56,67 @@ Di atas adalah contoh dari **Contract Net Protocol (CNP)** yang terkenal. Proses
 Dari akhir 2000-an hingga 2010-an, seiring dengan evolusi Web, arsitektur perangkat lunak beralih dari SOA (Service-Oriented Architecture) ke **arsitektur layanan mikro (microservices architecture)**.
 Di era ini, komunikasi antar agen menjadi lebih bergantung pada teknologi Web standar (HTTP/REST, WebSockets, message queue, dan kemudian gRPC) daripada protokol kepemilikan (seperti FIPA-ACL).
 
-Pertukaran data dalam format JSON menjadi arus utama, dan setiap layanan (agen) mulai berkomunikasi melalui API. Hal ini sangat meningkatkan kepraktisan sistem, tetapi pada saat yang sama, definisi ketat tentang "niat" dan "ontologi" hilang, dan itu menjadi bergantung pada skema setiap API.
+API berbasis JSON menjadi umum untuk integrasi layanan. Kontraknya sering ditentukan oleh skema API; tindakan tutur atau ontologi bersama mungkin tidak ada, tetapi kejelasan maksud dan makna bergantung pada desain tiap API.
+## 3. Agen LLM dan Komunikasi Antar-Framework
 
-## 3. Kebangkitan LLM dan Komunikasi Agen melalui Bahasa Alami
+Agen berbasis LLM dapat berdialog dalam bahasa alami dan menggunakan alat, tetapi komunikasi tidak bergeser satu arah dari JSON atau API ke prompt. Sistem nyata sering menggabungkan data tugas, status, argumen alat, dan peristiwa yang terstruktur dengan konten bahasa alami.
 
-Memasuki tahun 2020-an, dengan munculnya model bahasa besar (LLM) berperforma tinggi seperti GPT-4 dan Claude 3, definisi agen itu sendiri berubah secara dramatis. "Agen AI" modern tidak hanya beroperasi dengan algoritma tetap, tetapi telah menjadi entitas yang dapat memahami bahasa alami, bernalar, dan menggunakan alat (pemanggilan fungsi).
+### AutoGen: contoh historis dan penerusnya
 
-Seiring dengan ini, protokol komunikasi antar agen juga **sedang kembali dari "data terstruktur (JSON/XML)" ke "prompt bahasa alami"**.
-
-### Paradigma Dialog dengan AutoGen
-
-**AutoGen**, yang dikembangkan oleh Microsoft, adalah sebuah kerangka kerja di mana beberapa agen LLM menyelesaikan tugas melalui dialog. Di AutoGen, agen saling mengirim pesan dalam bahasa alami.
+**AutoGen** dari Microsoft adalah salah satu framework untuk aplikasi yang menggunakan percakapan antaragen. Repositorinya diarsipkan pada November 2026 dan tidak lagi dipelihara. Microsoft menyarankan Microsoft Agent Framework untuk proyek baru dan menyediakan panduan migrasi bagi pengguna AutoGen yang sudah ada. Diagram di bawah menunjukkan siklus percakapan historis, bukan protokol komunikasi agen yang universal.
 
 ```mermaid
 graph LR
     UserProxy["User Proxy Agent"] -- "Instruksi tugas (bahasa alami)" --> Assistant["Assistant Agent (LLM)"]
-    Assistant -- "Saran kode Python" --> UserProxy
-    UserProxy -- "Hasil eksekusi kode / Pesan error" --> Assistant
+    Assistant -- "Usulan kode Python" --> UserProxy
+    UserProxy -- "Hasil eksekusi / pesan kesalahan" --> Assistant
     Assistant -- "Kode yang diperbaiki" --> UserProxy
 ```
 
-"Protokol" dalam AutoGen bukanlah skema JSON eksplisit, tetapi didefinisikan oleh **peran (Role) dan aturan perilaku yang tertulis dalam sistem prompt agen**. Agen menggunakan riwayat percakapan (Context Window) sebagai memori bersama untuk bernalar tentang konteks dan menentukan tindakan selanjutnya.
+Jenis pesan dan perilaku percakapan bergantung pada framework dan aplikasi. Peran dan prompt dapat mengarahkan agen, tetapi tidak dengan sendirinya membentuk protokol yang interoperabel.
 
-### CrewAI dan Kolaborasi Berbasis Peran
+### CrewAI dan Orkestrasi Tugas
 
-**CrewAI** adalah kerangka kerja yang memberikan agen "peran (Role)", "tujuan (Goal)", dan "latar belakang cerita (Backstory)" yang jelas, dan membuat mereka berfungsi sebagai tim.
-Komunikasi dalam CrewAI disusun di sekitar **pendelegasian tugas (Delegation)** dan **serah terima hasil**. Saat agen bertukar informasi satu sama lain, basisnya adalah bahasa alami, dan jika perlu, output terstruktur (seperti model Pydantic) digabungkan untuk terhubung ke proses selanjutnya.
+CrewAI memungkinkan pengaturan agen berdasarkan peran dan tugas. Aplikasi menentukan deskripsi tugas dan format hasilnya; bahasa alami, keluaran terstruktur, atau keduanya dapat digunakan. Ini adalah model eksekusi di dalam framework, bukan protokol bersama antarproduk yang berbeda.
 
-### Kontrol Stateful dengan LangGraph
+### LangGraph dan Alur Kerja Stateful
 
-**LangGraph** mengambil pendekatan mendefinisikan alur kontrol agen dengan struktur grafik (node dan tepi) serta mengelola status (state).
-Komunikasi antar agen direpresentasikan sebagai pembaruan "State (objek status)" yang bersirkulasi di dalam grafik. Ini mengadopsi arsitektur yang dekat dengan model Blackboard (papan tulis), di mana satu node (agen) memperbarui State dan node berikutnya membaca State tersebut untuk melakukan pemrosesan.
+LangGraph adalah framework dan runtime orkestrasi untuk alur kerja yang ditentukan oleh state bersama, node, dan edge. LangGraph dapat menggabungkan langkah deterministik dengan langkah yang diarahkan model. State yang dibagi di dalam grafik bukan dengan sendirinya standar komunikasi antaragen dari framework yang berbeda.
 
-## 4. Tantangan Komunikasi yang Dihadapi oleh MAS Modern
+## 4. Tantangan Desain dan Interoperabilitas
 
-Komunikasi berbasis bahasa alami yang menggunakan LLM sangat fleksibel dan mudah dipahami oleh manusia, tetapi dari perspektif rekayasa sistem, beberapa tantangan telah muncul.
+Komunikasi agen perlu menyeimbangkan konten yang fleksibel dengan data yang dapat divalidasi dan diarahkan oleh perangkat lunak.
 
-1. **Non-determinisme dan perbedaan interpretasi**: Karena bahasa alami melibatkan ambiguitas, selalu ada risiko bahwa agen penerima salah memahami maksud pesan (termasuk halusinasi). Ini karena tidak ada Performative ketat seperti yang ada pada FIPA-ACL.
-2. **Kehabisan Context Window**: Saat berkomunikasi dalam format dialog, jika riwayat percakapan menjadi panjang, hal itu akan menekan context window LLM, meningkatkan biaya pemrosesan (konsumsi token), dan menyebabkan masalah di mana informasi penting terkubur (Lost in the Middle).
-3. **Kurangnya Standardisasi Komunikasi**: Saat ini, mekanisme komunikasi dan manajemen status berbeda-beda untuk setiap kerangka kerja, seperti AutoGen, CrewAI, dan LangChain, dan tidak ada cara standar untuk menghubungkan agen yang dibangun dengan kerangka kerja yang berbeda.
+1. **Interpretasi dan validasi**: Pesan bahasa alami dan keluaran model dapat bersifat ambigu. Bila perlu, gabungkan data bertipe, validasi skema, pemeriksaan izin, dan peninjauan manusia.
+2. **Pengelolaan riwayat dan konteks**: Menyimpan seluruh percakapan dapat memperbesar masukan dan biaya. Ringkasan dan state eksplisit membantu, tetapi tetap periksa apakah informasi penting hilang atau diteruskan secara keliru.
+3. **Interoperabilitas**: Framework dan layanan memiliki format pesan dan siklus tugas yang berbeda. Protokol terbuka A2A menyediakan model umum untuk komunikasi antaragen, tetapi dukungan dan adopsinya bervariasi sehingga kompatibilitas tetap perlu diperiksa.
 
-## 5. Prospek Menuju Protokol Standar Baru
+## 5. A2A dan MCP Menangani Koneksi yang Berbeda
 
-Untuk mengatasi tantangan ini, pencarian protokol komunikasi agen AI generasi berikutnya telah dimulai.
+Sistem saat ini menggabungkan metadata terstruktur dengan konten bahasa alami. A2A dan MCP menstandarkan bagian komunikasi yang berbeda.
 
-### Hibrida antara Data Terstruktur dan Bahasa Alami
+### A2A: Komunikasi Antaragen
 
-Komunikasi antar agen AI diperkirakan akan berkembang menjadi hibrida dari "metadata terstruktur yang mudah diproses oleh mesin (JSON, Schema)" dan "bahasa alami yang mudah dinalar oleh LLM (Context)".
-Misalnya, format yang memiliki header JSON terstandarisasi (pengirim, niat, ID tugas referensi, dll.) sebagai pembungkus pesan, dan berisi proses penalaran bahasa alami serta kode sebagai payload.
+Protokol terbuka **Agent2Agent (A2A)** menetapkan model interaksi umum bagi agen independen, termasuk penemuan kemampuan dan pertukaran tugas. Keberadaan standar tidak otomatis menyamakan makna, izin, atau implementasi antaragen; integrasi dan validasi tetap diperlukan.
 
-### Potensi MCP (Model Context Protocol)
+### MCP: Aplikasi AI dan Sistem Eksternal
 
-Baru-baru ini, **MCP (Model Context Protocol)** dan lainnya menarik perhatian sebagai standar untuk menghubungkan LLM dengan alat eksternal dan sumber data. Saat ini, fokus utamanya adalah kolaborasi antara LLM dan alat, tetapi protokol ini dapat diperluas dan menjadi standar untuk pengungkapan kemampuan (Discovery) dan pendelegasian wewenang dalam komunikasi "agen-ke-agen".
+**MCP (Model Context Protocol)** adalah standar terbuka untuk menghubungkan aplikasi AI dengan sistem eksternal. Server MCP dapat menyediakan alat, sumber daya, dan prompt agar ditemukan dan digunakan oleh klien. Peran MCP berbeda dari A2A yang berfokus pada komunikasi antaragen; keduanya dapat digunakan bersama.
 
-### Jaringan Agen Terdesentralisasi
+### Keamanan Lintas Organisasi
 
-Protokol untuk agen otonom agar dapat berkomunikasi dengan aman, bernegosiasi, dan melakukan pembayaran melintasi batas-batas organisasi dan perusahaan, dikombinasikan dengan Web3 dan teknologi terdesentralisasi (misalnya: kerangka kerja AEA dari Fetch.ai), juga terus berkembang. Di sini, jaminan identitas agen melalui tanda tangan kriptografi dan pengiriman pesan yang tahan terhadap gangguan menjadi fondasi yang penting.
+Komunikasi agen lintas organisasi memerlukan aturan yang jelas untuk autentikasi, otorisasi, batas kepercayaan, audit, dan penanganan kegagalan. Tanda tangan dan deteksi perubahan dapat menjadi bagian dari desain, tetapi tidak dengan sendirinya membuktikan identitas, kemampuan, atau perilaku aman suatu agen.
 
-## Penutup
+## Kesimpulan
 
-Protokol komunikasi antar agen AI dimulai dari sistem logika ketat seperti FIPA-ACL, melewati era Web API, dan saat ini telah mencapai dialog berbasis bahasa alami yang fleksibel oleh LLM.
+Komunikasi agen menggunakan mekanisme yang berbeda dalam KQML dan FIPA-ACL, API Web, serta sistem berbasis LLM. Pesan terstruktur dan bahasa alami tetap digunakan berdampingan. A2A menangani interaksi antaragen, sedangkan MCP menghubungkan aplikasi AI dengan sistem eksternal. Setiap rancangan perlu menetapkan interoperabilitas, autentikasi, otorisasi, dan validasi sesuai kebutuhannya.
 
-Di masa depan, sambil mempertahankan fleksibilitas ini, diperlukan "protokol standar generasi berikutnya" untuk menjamin ketahanan, interoperabilitas, dan efisiensi sebagai sebuah sistem. Masa depan di mana agen dengan filosofi desain yang berbeda diorkestrasi secara otonom menggunakan bahasa dan protokol yang sama sudah di depan mata.
+## 6. Referensi
+
+- [KQML: A Language and Protocol for Knowledge and Information Exchange](https://research.cs.umbc.edu/kqml/papers/kbkshtml/kbks.html)
+- [A2A Protocol Specification v1.0](https://a2a-protocol.org/v1.0.0/specification/)
+- [Linux Foundation: Agent2Agent Protocol Project](https://www.linuxfoundation.org/press/linux-foundation-launches-the-agent2agent-protocol-project-to-enable-secure-intelligent-communication-between-ai-agents)
+- [Model Context Protocol: Introduction](https://modelcontextprotocol.io/docs/getting-started/intro)
+- [Microsoft Agent Framework overview](https://learn.microsoft.com/en-us/agent-framework/overview/)
+- [Migrate from AutoGen to Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-autogen/)
+- [LangGraph overview](https://docs.langchain.com/oss/python/langgraph/overview)

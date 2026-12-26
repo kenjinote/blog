@@ -1,6 +1,6 @@
 ---
 title: "AI 代理間的通訊協定史"
-description: "從 FIPA-ACL 到現代多代理環境（如 AutoGen 等）。深入探討代理通訊的演進與標準化的重要性。"
+description: "從 KQML、FIPA-ACL 到 A2A、MCP：整理代理通訊的歷史與現行標準。"
 date: 2026-09-27T13:55:36+09:00
 slug: ai-agent-communication-protocols
 categories:
@@ -17,9 +17,9 @@ image: eyecatch.jpg
 
 # AI 代理間的通訊協定史
 
-在人工智慧的歷史中，由多個作為「自主運行的軟體實體」的代理集合而成，並協同解決複雜任務的**多代理系統（MAS）**概念，絕對不是什麼新鮮事。然而，隨著大型語言模型（LLM）的出現，代理的能力有了飛躍性的提升，現代的 MAS 獲得了前所未有的靈活性與適應力。
+多個軟體代理合作解決任務的**多代理系統（MAS）**早在大型語言模型（LLM）出現前就已存在。LLM 為部分代理設計加入自然語言生成與彈性使用工具的能力，但沒有取代結構化訊息、API 或事件式通訊。系統會依需求組合這些機制。
 
-本文將從古典的代理通訊協定如 FIPA-ACL 與 KQML，一直到現代基於 LLM 的多代理框架（如 AutoGen、CrewAI 等）中的訊息傳遞機制，詳細解說 AI 代理間通訊協定的演進歷史，以及對未來邁向標準化的展望。
+本文從 KQML 與 FIPA-ACL 梳理至現代 LLM 系統，並區分框架專屬訊息與目前的開放協定 A2A、MCP。
 
 ## 1. 代理通訊的黎明期：知識共享與意圖傳達
 
@@ -27,12 +27,10 @@ image: eyecatch.jpg
 
 ### KQML (Knowledge Query and Manipulation Language)
 
-KQML 是一個由 DARPA 贊助的專案所開發，旨在用於代理間資訊交換的語言與協定。KQML 最大的特色在於，它將訊息的內容（有效負載，Payload）與該訊息的「意圖」（Performative）分離開來。
-例如，透過在訊息中附加表示意圖的標籤，如 `ask-if`（詢問）、`tell`（通知）、`subscribe`（訂閱）等，代理就能解讀對方所要求的是什麼樣的行動。
-
+KQML 是知識型軟體之間交換資訊的語言與協定，源自 DARPA 支援的 Knowledge Sharing Effort。
 ### FIPA-ACL (Foundation for Intelligent Physical Agents - Agent Communication Language)
 
-為克服 KQML 的限制並提供更嚴謹的語義（Semantics），**FIPA-ACL** 應運而生。這個由 FIPA（後來併入 IEEE）所標準化的協定，是基於言語行為理論（Speech Act Theory）而設計。
+**FIPA-ACL** 是由 FIPA 標準化的代理通訊語言。其訊息行為以言語行為理論（Speech Act Theory）為基礎，明確表達預期的溝通行為。
 
 FIPA-ACL 訊息的結構主要由以下元素組成：
 
@@ -58,65 +56,67 @@ graph TD
 從 2000 年代後半到 2010 年代，隨著 Web 的進化，軟體架構也從 SOA（服務導向架構）轉型為**微服務架構**。
 在這個時代，代理間的通訊不再依賴專有的協定（如 FIPA-ACL），而是開始仰賴標準的 Web 技術（HTTP/REST、WebSockets、訊息佇列，以及後來的 gRPC）。
 
-以 JSON 格式進行資料交換成為主流，各個服務（代理）開始透過 API 進行通訊。這大幅提升了系統的實用性，但同時也失去了對「意圖」與「本體論」的嚴格定義，變成依賴各個 API 結構描述（Schema）的形式。
+以 JSON 為基礎的 API 廣泛用於服務整合。其契約常由 API 結構描述定義；系統可能沒有共用的言語行為或本體，但意圖與意義是否明確仍取決於各自的設計。
+## 3. LLM 代理與框架間通訊
 
-## 3. LLM 的崛起與基於自然語言的代理通訊
+以 LLM 為基礎的代理可以使用自然語言對話與工具，但通訊並未從 JSON 或 API 單向轉向提示詞。實際系統常把結構化的任務資料、狀態、工具參數與事件，和自然語言內容結合使用。
 
-進入 2020 年代，隨著 GPT-4 和 Claude 3 等高性能大型語言模型（LLM）的登場，代理的定義本身發生了劇烈的變化。現代的「AI 代理」不再只是以固定的演算法運作，而是成為了能理解自然語言、進行推論，並使用工具（函數呼叫）的實體。
+### AutoGen：歷史案例與後繼框架
 
-伴隨而來的是，代理間的通訊協定也正逐漸從**「結構化資料（JSON/XML）」回歸到「自然語言的提示詞（Prompt）」**。
-
-### AutoGen 的對話典範
-
-由微軟開發的 **AutoGen**，是一個讓多個 LLM 代理透過對話來解決任務的框架。在 AutoGen 中，代理們會以自然語言相互傳送訊息。
+Microsoft 的 **AutoGen** 曾是支援多代理對話應用的框架之一。其儲存庫於 2026 年 11 月封存，現已停止維護。Microsoft 建議新專案使用 Microsoft Agent Framework，並提供現有 AutoGen 使用者的遷移指南。下圖是歷史對話循環的示例，並非通用的代理通訊協定。
 
 ```mermaid
 graph LR
-    UserProxy["User Proxy Agent"] -- "任務指示 (自然語言)" --> Assistant["Assistant Agent (LLM)"]
-    Assistant -- "Python 程式碼的提案" --> UserProxy
-    UserProxy -- "程式碼的執行結果 / 錯誤訊息" --> Assistant
+    UserProxy["User Proxy Agent"] -- "任務指示（自然語言）" --> Assistant["Assistant Agent (LLM)"]
+    Assistant -- "Python 程式碼提案" --> UserProxy
+    UserProxy -- "執行結果 / 錯誤訊息" --> Assistant
     Assistant -- "修正後的程式碼" --> UserProxy
 ```
 
-AutoGen 中的「協定」並非明確的 JSON Schema，而是由**寫在代理系統提示詞中的角色（Role）與行為規則**來定義。代理會將對話紀錄（Context Window）作為共享記憶體來活用，一邊推論脈絡一邊決定下一步的行動。
+訊息類型與對話行為取決於框架和應用程式的設計。角色和提示詞可以引導代理，但本身並不能定義可互通的協定。
 
-### CrewAI 與基於角色的協作
+### CrewAI 與任務編排
 
-**CrewAI** 是一個賦予代理明確的「角色（Role）」、「目標（Goal）」以及「背景故事（Backstory）」，並讓它們作為一個團隊運作的框架。
-CrewAI 中的通訊主要由**任務的委派（Delegation）**與**結果的交接**構成。即使在代理間交換資訊，基礎依然是自然語言，並根據需要結合結構化的輸出（如 Pydantic 模型）以銜接後續的處理。
+CrewAI 可依角色和任務組織代理。任務描述與結果格式由應用程式決定，可使用自然語言、結構化輸出或兩者並用。這是框架內的執行模型，不是不同產品共用的通訊協定。
 
-### LangGraph 的有狀態控制
+### LangGraph 與有狀態工作流程
 
-**LangGraph** 採取了一種透過圖形結構（節點與邊）來定義代理的控制流程，並管理狀態（State）的方法。
-代理間的通訊表現為在圖中巡迴的「State（狀態物件）」的更新。某個節點（代理）更新了 State，接著下一個節點讀取該 State 並進行處理，這種架構近似於 Blackboard（黑板）模型。
+LangGraph 是一種編排框架與執行環境，透過共享狀態、節點和邊來定義工作流程，並可結合確定性步驟與模型驅動步驟。圖內共享的狀態本身並不是不同框架代理間的通訊標準。
 
-## 4. 現代 MAS 面臨的通訊挑戰
+## 4. 設計挑戰與互通性
 
-基於 LLM 的自然語言通訊，雖然極度靈活且易於人類理解，但從系統工程的角度來看，卻產生了幾個挑戰：
+代理通訊需要兼顧內容的彈性，以及軟體可驗證與路由的資料。
 
-1. **非決定性與解讀偏差**：由於自然語言帶有模糊性，接收端代理誤解訊息意圖（包含幻覺，Hallucination）的風險始終存在。這是因為缺乏了如同 FIPA-ACL 中那樣嚴格的 Performative。
-2. **上下文視窗（Context Window）枯竭**：在以對話形式進行通訊時，一旦對話紀錄變長，就會對 LLM 的上下文視窗造成壓力，除了增加處理成本（Token 消耗量），也會發生重要資訊被埋沒（Lost in the Middle）的問題。
-3. **缺乏通訊的標準化**：目前，AutoGen、CrewAI、LangChain 等每個框架的通訊與狀態管理機制各不相同，缺乏讓建構在不同框架上的代理彼此連結的標準手段。
+1. **解讀與驗證**：自然語言訊息和模型輸出可能有歧義。必要時可結合具型別資料、結構驗證、權限檢查與人工審核。
+2. **歷史記錄與上下文管理**：保留完整對話可能增加輸入量與成本。摘要和明確狀態有幫助，但仍需確認重要資訊沒有遺失或錯誤傳遞。
+3. **互通性**：不同框架和服務的訊息格式與任務生命週期各異。開放的 A2A 協定為代理間通訊提供共同模型，但實作支援與採用情況不同，仍需驗證相容性。
 
-## 5. 邁向新標準協定的展望
+## 5. A2A 與 MCP 處理不同連線
 
-為了解決這些挑戰，業界已經開始探索邁向次世代 AI 代理通訊協定的道路。
+目前的系統會結合結構化中繼資料與自然語言內容。A2A 與 MCP 標準化的是不同類型的通訊。
 
-### 結構化資料與自然語言的混合
+### A2A：代理間通訊
 
-預計 AI 代理間的通訊將會演化為「機器易於處理的結構化詮釋資料（JSON, Schema）」與「LLM 易於推論的自然語言（Context）」的混合體。
-例如，以標準化的 JSON 標頭（發送者、意圖、參考的任務 ID 等）作為訊息的包裝，並將包含自然語言推論過程或程式碼的內容作為有效負載。
+開放的 **Agent2Agent（A2A）**協定為獨立代理定義共同互動模型，包括能力探索與任務交換。標準的存在不會讓代理的語意、權限或實作自動相容，因此仍需整合與驗證。
 
-### MCP (Model Context Protocol) 的潛力
+### MCP：AI 應用程式與外部系統
 
-最近，作為連接 LLM 與外部工具・資料來源的標準規格，**MCP (Model Context Protocol)** 等技術備受矚目。雖然目前主要用於 LLM 與工具的整合，但這類協定若能延伸擴展，未來有可能成為「代理對代理」通訊中能力揭露（Discovery）與權限委派的標準規格。
+**MCP（Model Context Protocol）**是連接 AI 應用程式與外部系統的開放標準。MCP 伺服器可提供工具、資源和提示，讓用戶端探索與使用。MCP 與著重代理間通訊的 A2A 職責不同，兩者可以搭配使用。
 
-### 分散式代理網路
+### 跨組織安全
 
-結合 Web3 與分散式技術，讓跨越組織與企業邊界的自主代理能夠安全通訊，進行交涉或支付的協定（例：Fetch.ai 的 AEA 框架等）也在持續發展。在這裡，透過加密簽章保證代理的身分，以及具備防篡改能力的訊息傳遞，將成為重要的基礎。
+跨組織代理通訊需要明確規劃驗證、授權、信任邊界、稽核與故障處理。簽章和竄改偵測可以納入設計，但不能單獨證明代理身分、能力或行為安全。
 
 ## 結語
 
-AI 代理間的通訊協定，從如同 FIPA-ACL 般的嚴謹邏輯體系開始，歷經 Web API 時代，如今發展到了由 LLM 驅動的靈活自然語言對話。
+代理通訊在 KQML、FIPA-ACL、Web API 與 LLM 系統中採用過不同機制；結構化訊息與自然語言至今仍並存。A2A 處理代理間互動，MCP 則連接 AI 應用程式與外部系統。各系統仍需依自身需求設計互通性、驗證、授權與檢查機制。
 
-展望未來，我們需要的是一個既能維持這份靈活性，又能確保系統的強健性、互通性與效率的「次世代標準協定」。設計理念相異的代理們，能以共通的語言與協定進行自主編排的未來，已經近在眼前。
+## 6. 參考資料
+
+- [KQML: A Language and Protocol for Knowledge and Information Exchange](https://research.cs.umbc.edu/kqml/papers/kbkshtml/kbks.html)
+- [A2A Protocol Specification v1.0](https://a2a-protocol.org/v1.0.0/specification/)
+- [Linux Foundation: Agent2Agent Protocol Project](https://www.linuxfoundation.org/press/linux-foundation-launches-the-agent2agent-protocol-project-to-enable-secure-intelligent-communication-between-ai-agents)
+- [Model Context Protocol: Introduction](https://modelcontextprotocol.io/docs/getting-started/intro)
+- [Microsoft Agent Framework overview](https://learn.microsoft.com/en-us/agent-framework/overview/)
+- [Migrate from AutoGen to Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-autogen/)
+- [LangGraph overview](https://docs.langchain.com/oss/python/langgraph/overview)
