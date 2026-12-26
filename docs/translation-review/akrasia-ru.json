@@ -4,48 +4,47 @@
     "post/akrasia-weakness-of-will-socrates-aristotle-davidson-practical-rationality/index.ru.md": {
       "source": "post/akrasia-weakness-of-will-socrates-aristotle-davidson-practical-rationality/index.ja.md",
       "sourceHash": "3cc6aee21d672cd63ca83085f9a08799af9d2906378767d5a2f08be61b451e1c",
-      "translationHash": "457f49773fbf05b0eb6ada806ace29e0cc5637cbad26c0889b1533627b8cac6e",
+      "translationHash": "9ca10825ccd589179f21a023f1fd9a48b54751089b8c5e28efc0de685feadf0e",
       "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "summary": "Targeted AI re-review of current-source material missing from the Russian edition: restored Holton’s comparison, Rorty/Mele discussion, exponential value-ratio explanation, t=4 row, general bundling equation, conclusion, and source-aligned 14-item bibliography. Supplemental AI re-review on 2026-12-26 expanded the Davidson section to preserve the current Japanese source’s P1/P2/P3 definitions, probability analogy, conflicting reasons, conditional versus unconditional judgments, and Continence principle. This remains a partial article-wide review.",
+      "summary": "Full-section AI comparison of the Russian edition against the current Japanese source, sections 1–8. Restored omitted everyday and Medea examples, Socrates’ commensurable-value argument and temporal-perspective explanation, Laibson’s beta-delta model, and the two-system neuroscience explanation. Checked definitions, terminology, equations, numeric table, diagrams, conclusion, and bibliography. AI review only; native-language certification and production review remain pending.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Targeted re-review against the current Japanese source. Restored Holton’s three-case distinction, Rorty’s practical-reasoning stages, Mele’s attention/Hot-Cool discussion, and a concise conclusion. Full article-wide comparison against this source revision remains pending. Supplemental 2026-12-26 comparison covered the complete Davidson argument: restored P1/P2/P3 definitions, the Hempel probability analogy, conflicting r1/r2 reasons, total-evidence and all-out judgments, and the Principle of Continence/mental partitioning. Other article sections still require a full comparison."
+          "note": "Compared sections 1–8 against the current Japanese source: everyday cases and strict three-part definition; Socrates’ common value scale and perspective illusion; Plato’s tripartite soul and Leontius; Aristotle’s dispositions, knowledge states and practical syllogism; Davidson’s P1/P2/P3, probability analogy, conditional/unconditional judgments, Continence principle and mental partitioning; Watson, Holton, Rorty and Mele; exponential/hyperbolic discounting, beta-delta model and beta/delta neural systems; precommitment, bundling and conclusion. Restored omitted reasoning and examples in the Russian text."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked Russian terms in the restored additions for akrasia, weakness of will, resolution/reconsideration, practical reasoning, attentional focus, Hot/Cool representations, and bundling. Supplemental 2026-12-26: checked localized terminology for the inconsistent triad, prima facie and all-out judgments, total available reasons, Principle of Continence, and non-rational mental causation."
+          "note": "Checked Russian equivalents and source usage for akrasia/incontinence/weakness of will, Socratic intellectualism, Plato’s soul parts, Aristotelian character types and knowledge states, Davidson’s conditional and all-things-considered judgments, Continence, valuation/motivation, resolution/reconsideration, present bias, precommitment and bundling."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Restored the exponential value-ratio equation, t=4 row (SS=12.50, LL=15.38), and general bundling equation. Recalculated the N=4, tau=10 bundle totals (LL≈52.68, SS≈50.73). Other mathematical passages remain to be checked against the current source. Supplemental 2026-12-26: restored and checked all four Davidson judgment expressions (r1, r2, total evidence E, and unconditional y ≻ x) against the Japanese source; existing discounting and bundling formulas were not changed."
+          "note": "Compared Davidson’s formal judgment expressions and probability example; exponential discounting and LL/SS ratio; hyperbolic value and instantaneous discount rate; beta-delta notation; t*=7 derivation; table values at t=0,4,7,9,10; penalty inequality; and N=4 bundle totals (LL≈52.68, SS≈50.73). Display formatting is more compact than the source where equivalent values are stated in the table."
         },
         "code": {
           "status": "checked",
-          "note": "No executable code occurs. Supplemental 2026-12-26 static comparison confirmed both Mermaid flowcharts have the same edge structure as the Japanese source; browser rendering remains unverified."
+          "note": "No executable code occurs. Compared both Mermaid flowcharts structurally; each has six edges and the directed edge sets match the Japanese source. Browser layout and accessibility were not reviewed."
         },
         "links": {
           "status": "checked",
-          "note": "Restored and compared the 14 bibliography entries with the current Japanese source. Hyperlinked destinations elsewhere in the article remain to be checked."
+          "note": "No Markdown links or raw URLs occur in the two article bodies. All 14 bibliography entries match the current Japanese source."
         }
       },
       "limitations": [
         "Review performed by Codex (AI); no human or native-language editor has certified idiom or specialized philosophical terminology.",
-        "This pass compared the complete Davidson section. All other article sections still require comparison against the exact current Japanese source.",
-        "The two Mermaid diagrams were checked structurally but not rendered in a browser; accessible and visual review remains pending.",
-        "Hyperlinked destinations and public deployed-page verification remain pending."
+        "Both Mermaid diagrams were compared structurally but not visually rendered in a browser; accessibility review remains pending.",
+        "No public deployed-page or production browser verification was performed."
       ],
-      "scopeIncomplete": true
+      "scopeIncomplete": false
     }
   },
   "renderVerification": {
     "date": "2026-12-26",
     "tool": "Hugo v0.139.0 extended",
-    "scope": "Isolated content slice rendered the Japanese source and 12 existing translations (13 article routes; no Thai translation file exists for this article).",
-    "result": "Exit 0; all 13 article routes rendered.",
-    "checks": "The revised localized Davidson section appears in its language route. Four formal judgment expressions and both Mermaid flowcharts were compared against the Japanese source.",
-    "limitations": "This is an isolated article build, not a full-site integration build. Hugo emitted missing Portuguese theme-string warnings. No browser visual, accessibility, or deployed-page review was performed."
+    "scope": "Isolated content slice rendered the Japanese source and 12 existing translations (13 article routes; this article has no Thai translation file).",
+    "result": "Exit 0; isolated production-mode Hugo build completed.",
+    "checks": "The revised Russian article rendered in the Russian route. Article math, tables and both Mermaid blocks were present; source/translation structure, numeric values and diagram edges were separately compared.",
+    "limitations": "Isolated article build, not a full-site integration build. Hugo emitted expected missing-page/layout and Portuguese theme-string warnings from the slice setup. No browser visual, accessibility, or deployed-page review was performed."
   }
 }

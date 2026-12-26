@@ -25195,11 +25195,11 @@
       "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "sourceHash": "3cc6aee21d672cd63ca83085f9a08799af9d2906378767d5a2f08be61b451e1c",
-      "translationHash": "457f49773fbf05b0eb6ada806ace29e0cc5637cbad26c0889b1533627b8cac6e",
+      "translationHash": "9ca10825ccd589179f21a023f1fd9a48b54751089b8c5e28efc0de685feadf0e",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/akrasia-ru.json",
-      "evidenceHash": "7881a38ffa0a885cd31e6a042fb4ba71c45fa379604fd32fbb40f8b92114695f",
-      "scopeIncomplete": true
+      "evidenceHash": "8b7140f23bad228dd70a744a369bfd5cc8a9f56dc50bdd544ebe97289fdee828",
+      "scopeIncomplete": false
     },
     "post/akrasia-weakness-of-will-socrates-aristotle-davidson-practical-rationality/index.id.md": {
       "source": "post/akrasia-weakness-of-will-socrates-aristotle-davidson-practical-rationality/index.ja.md",
