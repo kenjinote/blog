@@ -4,7 +4,7 @@
     "post/akrasia-weakness-of-will-socrates-aristotle-davidson-practical-rationality/index.hi.md": {
       "source": "post/akrasia-weakness-of-will-socrates-aristotle-davidson-practical-rationality/index.ja.md",
       "sourceHash": "3cc6aee21d672cd63ca83085f9a08799af9d2906378767d5a2f08be61b451e1c",
-      "translationHash": "7c3fbba261393e91f4dd61dc2b65f1bbfa179c60eb529a96d3236fb4ad15abac",
+      "translationHash": "170965e5b7ffbd6a415fc8ed3671c87889ccf60cc4a35135745d8b39ed4924b4",
       "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -12,29 +12,29 @@
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Targeted re-review against the current Japanese source. Restored the Holton three-case comparison, Rorty’s four practical-reasoning stages, Mele’s attention/Hot-Cool discussion, and the four-point conclusion. Full article-wide comparison against this source revision remains pending. Supplemental 2026-12-26 comparison covered the complete Davidson argument: restored P1/P2/P3 definitions, the Hempel probability analogy, conflicting r1/r2 reasons, total-evidence and all-out judgments, and the Principle of Continence/mental partitioning. Other article sections still require a full comparison."
+          "note": "Compared the introduction and complete Socrates section against the current Japanese source. Restored the omitted procrastination example, the Medea speech, the rationale for the akrasia paradox, the article roadmap, and the Socratic argument from a shared value scale through the temporal-perspective illusion to the Art of Measurement. Earlier targeted reviews covered the complete Davidson argument (P1/P2/P3, Hempel probability analogy, conflicting r1/r2 reasons, total-evidence and all-out judgments, and the Principle of Continence/mental partitioning), plus Holton, Rorty, Mele, and the conclusion. The remaining article sections still require a full comparison."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked Hindi terms in restored material for akrasia, weakness of will, Holton’s resolutions/reconsideration, practical reasoning, attentional focus, Hot/Cool representations, and bundling. Supplemental 2026-12-26: checked localized terminology for the inconsistent triad, prima facie and all-out judgments, total available reasons, Principle of Continence, and non-rational mental causation."
+          "note": "Checked Hindi philosophical terms in the introduction and Socrates section, including akrasia, weakness of will, all-things-considered judgment, Socratic intellectualism, temporal perspective, and Art of Measurement. Earlier targeted reviews checked Holton’s resolutions/reconsideration, practical reasoning, attentional focus, Hot/Cool representations, bundling, the inconsistent triad, prima facie and all-out judgments, total available reasons, and Principle of Continence. Terminology in the remaining sections still needs comparison."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Restored the exponential value-ratio equation, t=4 row (SS=12.50, LL=15.38), and the general bundling equation. Recalculated the N=4, tau=10 bundle values (LL≈52.68, SS≈50.73). Other math sections remain to be checked against the current source. Supplemental 2026-12-26: restored and checked all four Davidson judgment expressions (r1, r2, total evidence E, and unconditional y ≻ x) against the Japanese source; existing discounting and bundling formulas were not changed."
+          "note": "Compared the formal x ≻ y / y ≻ x relations in the introduction and Socrates section. Earlier targeted reviews restored the exponential value-ratio equation, t=4 row (SS=12.50, LL=15.38), and the general bundling equation; recalculated N=4, tau=10 bundle values (LL≈52.68, SS≈50.73); and checked all four Davidson judgment expressions against the Japanese source. Other mathematical material remains to be compared."
         },
         "code": {
           "status": "checked",
-          "note": "No executable code occurs. Supplemental 2026-12-26 static comparison confirmed both Mermaid flowcharts have the same edge structure as the Japanese source; browser rendering remains unverified."
+          "note": "No executable code occurs. Earlier static comparison confirmed both Mermaid flowcharts have the same edge structure as the Japanese source; browser rendering remains unverified."
         },
         "links": {
           "status": "checked",
-          "note": "Restored and compared all 14 bibliography entries with the current Japanese source. Hyperlinked destinations elsewhere in the article remain to be rechecked."
+          "note": "Earlier comparison confirmed all 14 bibliography entries against the current Japanese source. This pass compared the cited Protagoras section reference and Medea/Ovid work and line references. Hyperlinked destinations elsewhere in the article remain to be rechecked."
         }
       },
-      "summary": "Targeted AI re-review of current-source material missing from the Hindi edition: restored Holton’s comparison, Rorty/Mele discussion, exponential value-ratio explanation, t=4 row, general bundling equation, conclusion, and the 14-item bibliography. Supplemental AI re-review on 2026-12-26 expanded the Davidson section to preserve the current Japanese source’s P1/P2/P3 definitions, probability analogy, conflicting reasons, conditional versus unconditional judgments, and Continence principle. This remains a partial article-wide review.",
+      "summary": "AI compared the Hindi translation with the current Japanese source section by section. This pass expanded the introduction and Socrates section to restore the Medea speech, paradox framing, article roadmap, and the omitted intermediate steps in Socrates’ shared-value-scale and temporal-perspective argument. Earlier passes expanded the Davidson section, Holton/Rorty/Mele discussion, mathematical explanation, conclusion, and bibliography. This remains a partial article-wide review.",
       "limitations": [
         "Review performed by Codex (AI); no human or native-language editor has certified idiom or specialized philosophical terminology.",
-        "This pass compared the complete Davidson section. All other article sections still require comparison against the exact current Japanese source.",
+        "The introduction and Socrates section were compared in this pass, and selected later material was reviewed in earlier passes. All remaining article sections still require comparison against the exact current Japanese source.",
         "The two Mermaid diagrams were checked structurally but not rendered in a browser; accessible and visual review remains pending.",
         "Hyperlinked destinations and public deployed-page verification remain pending."
       ]
