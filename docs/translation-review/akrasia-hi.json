@@ -3,39 +3,39 @@
   "reviews": {
     "post/akrasia-weakness-of-will-socrates-aristotle-davidson-practical-rationality/index.hi.md": {
       "source": "post/akrasia-weakness-of-will-socrates-aristotle-davidson-practical-rationality/index.ja.md",
-      "sourceHash": "2b8226675bf3882c8fb07bbc10bbb5d26ba38b3b45d0869106f85689fc64086b",
-      "translationHash": "9c5d8caef5ded85b71ef435fd3cf0226b040db953aad48bd9d19a5457f2ec29b",
-      "reviewedAt": "2026-11-25",
+      "sourceHash": "3cc6aee21d672cd63ca83085f9a08799af9d2906378767d5a2f08be61b451e1c",
+      "translationHash": "5a7d4f041de1c0d1ff7fd2bb10f5119343b74053ff7b53844de5a98232a6aaad",
+      "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "summary": "Compared the complete Hindi edition with the Japanese source across meaning, terminology, mathematics, diagrams/code, references and links. Restored the procrastination example, philosophical framing, Medea context and roadmap; returned an unsupported fixed penalty in the diagram to the source’s general condition.",
+      "scopeIncomplete": true,
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the complete Hindi edition by corresponding content (its five main sections combine the eight Japanese sections). Checked strict-akrasia conditions, Socratic/Medea/Ovid framing, Plato/Aristotle distinctions, Davidson, Watson/Holton/Rorty/Mele, economics/neuroeconomics, self-control strategies, and conclusion. Restored the omitted procrastination example and the judgment-to-action question/roadmap; translated the Medea lament and its context."
+          "note": "Targeted re-review against the current Japanese source. Restored the Holton three-case comparison, Rorty’s four practical-reasoning stages, Mele’s attention/Hot-Cool discussion, and the four-point conclusion. Full article-wide comparison against this source revision remains pending."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked consistent rendering of akrasia, weakness of will, continence, Socratic intellectualism/measurement, Platonic soul parts, Aristotelian character and practical syllogism, Davidson conditional/all-out judgments, Watson valuation/motivation, Holton resolution, exponential/hyperbolic discounting, precommitment and bundling."
+          "note": "Checked Hindi terms in restored material for akrasia, weakness of will, Holton’s resolutions/reconsideration, practical reasoning, attentional focus, Hot/Cool representations, and bundling."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked exponential ratio cancellation, hyperbolic value/rate functions, beta-delta notation, t*=7 and table values at t=0/4/7/9/10. Independently recalculated the table (SS/LL: 8.33/11.76, 12.50/15.38, 20/20, 33.33/25, 50/28.57) and the N=4, tau=10 bundle at t=9 (LL≈52.68, SS≈50.73)."
+          "note": "Restored the exponential value-ratio equation, t=4 row (SS=12.50, LL=15.38), and the general bundling equation. Recalculated the N=4, tau=10 bundle values (LL≈52.68, SS≈50.73). Other math sections remain to be checked against the current source."
         },
         "code": {
-          "status": "checked",
-          "note": "Compared both Mermaid diagrams with the source: practical-syllogism graph 7 actual nodes/6 edges; self-control graph 9 actual nodes/8 edges. Labels and edge relationships correspond. No executable fenced code block occurs in either edition."
+          "status": "not_applicable",
+          "note": "No executable code occurs in the restored material. Existing Mermaid diagrams were not re-reviewed in this targeted pass."
         },
         "links": {
           "status": "checked",
-          "note": "All 32 bibliography rows exactly match the Japanese source, including all seven Markdown DOI labels and target URLs. Publisher landing-page content could not be fetched via the review browser due to redirects/403 responses."
+          "note": "Restored and compared all 14 bibliography entries with the current Japanese source. Hyperlinked destinations elsewhere in the article remain to be rechecked."
         }
       },
+      "summary": "Targeted AI re-review of current-source material missing from the Hindi edition: restored Holton’s comparison, Rorty/Mele discussion, exponential value-ratio explanation, t=4 row, general bundling equation, conclusion, and the 14-item bibliography.",
       "limitations": [
-        "AI review by Codex; no human/native-speaker certification.",
-        "Evidence is tied to the exact source and Hindi translation hashes recorded here; later edits make it stale.",
-        "Publisher DOI landing-page content was not independently fetched; bibliography entries and link targets were compared.",
-        "Public deployment/post-publication verification remain pending; the other translations of this article and the site-wide queue remain incomplete."
+        "This is a partial review of additions and corrections; all other article sections still require comparison against the exact current Japanese source.",
+        "Review performed by AI; no human or native Hindi editor has certified idiom or philosophical terminology.",
+        "Full article link checking, rendered-page review, and public deployment verification remain outstanding."
       ]
     }
   }
