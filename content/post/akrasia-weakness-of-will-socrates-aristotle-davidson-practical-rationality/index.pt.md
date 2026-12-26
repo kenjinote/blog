@@ -3,7 +3,7 @@ title: "Por que escolhemos o que sabemos ser pior? Akrasia, fraqueza da vontade 
 description: "Uma investigação filosófica e matemática sobre a akrasia (fraqueza da vontade): do intelectualismo socrático no Protágoras, a alma tripartida de Platão e o silogismo prático de Aristóteles aos juízos condicionais de Donald Davidson, às resoluções de Richard Holton, ao desconto hiperbólico V(D)=A/(1+kD) de George Ainslie e ao pré-compromisso de Ulisses em Jon Elster."
 slug: "akrasia-weakness-of-will-socrates-aristotle-davidson-practical-rationality"
 date: "2026-10-14T12:00:00+09:00"
-lastmod: "2026-12-26T17:14:14+09:00"
+lastmod: "2026-12-26T17:17:25+09:00"
 image: "eyecatch.jpg"
 categories:
   - "Filosofia"
@@ -66,7 +66,11 @@ Na *Ética a Nicômaco* (Livro VII, 1145a–1152a), Aristóteles sistematiza qua
 | <strong>ἀκρασία</strong> | <strong>Incontinência / Akrasia</strong> | Correto (apreende o bem) | Impele ao prazer excessivo | <strong>Severo</strong> | Cede ao apetite; sente <strong>agudo remorso (μεταμέλεια)</strong> |
 | <strong>κακία / ἀκολασία</strong> | <strong>Vício / Intemperança</strong> (Vice) | Corrompido (adota o prazer como princípio) | Impele ao prazer excessivo | <strong>Nenhum</strong> | Escolhe o mal por escolha deliberada (προαίρεσις); <strong>sem remorso</strong> |
 
-Aristóteles distingue entre a <strong>posse disposicional (ἔχειν)</strong> do saber e seu <strong>exercício ativo (ἐνεργεῖν)</strong> dentro do <strong>silogismo prático</strong>:
+A distinção decisiva é entre o incontinente e o intemperante. O intemperante adotou como princípio que buscar o prazer imediato é o melhor modo de viver; por isso, age deliberadamente segundo um juízo corrompido e não sente conflito nem arrependimento. O agente acrático ainda conserva o princípio racional correto, mas cede ao apetite e, quando a paixão diminui, sente remorso. Aristóteles também distingue duas formas de akrasia (1150b19–28): a <strong>fraqueza (astheneia)</strong>, em que a pessoa delibera e conclui que deve fazer $x$, mas não consegue manter essa conclusão diante da paixão; e a <strong>impetuosidade (propeteia)</strong>, em que um temperamento sensível reage à percepção ou à imaginação e age antes que a deliberação racional se complete.
+
+Para responder à pergunta de Sócrates — se alguém sabe o que é correto, como pode agir contra esse saber? —, Aristóteles distingue entre <strong>possuir conhecimento</strong> e <strong>exercê-lo ativamente</strong>. Uma pessoa pode conservar o saber como capacidade ou hábito (ἔχειν) sem estar usando-o naquele momento; pode também dirigir a atenção a ele e pô-lo em atividade (θεωρεῖν / ἐνεργεῖν). Mesmo quem possui conhecimento pode, como alguém dormindo, delirando ou embriagado, não conseguir fazê-lo operar normalmente por causa de uma perturbação física ou emocional.
+
+O <strong>silogismo prático</strong> articula uma premissa universal — por exemplo, “doces consumidos tarde da noite prejudicam a saúde” — e uma premissa particular, perceptiva, sobre o caso diante do agente — “este bolo é um doce noturno prejudicial”. Imagine agora duas inferências práticas concorrentes:
 
 ```mermaid
 flowchart TD
@@ -91,7 +95,7 @@ flowchart TD
     Pathos -.->|"Obscurece a premissa menor perceptiva P_reason<br/>(Como um bêbado recitando versos de Empédocles)"| P1
 ```
 
-O agente acrático conserva a premissa maior universal $U_{\text{reason}}$, mas o surto passional (πάθος) obscurece a premissa menor perceptiva $P_{\text{reason}}$ enquanto ativa $P_{\text{appetite}}$ ("É doce!"). Mesmo que pronuncie máximas morais enquanto come, ele é <strong>"como os homens embriagados que recitam os versos de Empédocles"</strong> (1147a18–24).
+O agente acrático conserva a premissa universal $U_{\text{reason}}$, mas o surto passional (πάθος) obscurece a premissa perceptiva $P_{\text{reason}}$ — reconhecer este bolo como prejudicial — ao mesmo tempo que ativa $P_{\text{appetite}}$ — perceber que ele é doce. Essa percepção se liga diretamente à ação corporal de comer. Portanto, a pessoa ainda pode dizer “sei que isto me faz mal” sem empregar o conhecimento com toda a força prática que teria em um momento calmo. Aristóteles compara essas palavras a <strong>“um bêbado que recita os versos de Empédocles”</strong> (1147a18–24): a pessoa pronuncia o saber, mas naquele momento não o põe plenamente em ação.
 
 ---
 
