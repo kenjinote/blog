@@ -4,7 +4,7 @@
     "post/akrasia-weakness-of-will-socrates-aristotle-davidson-practical-rationality/index.hi.md": {
       "source": "post/akrasia-weakness-of-will-socrates-aristotle-davidson-practical-rationality/index.ja.md",
       "sourceHash": "3cc6aee21d672cd63ca83085f9a08799af9d2906378767d5a2f08be61b451e1c",
-      "translationHash": "d0e67a7b9e277e8319b4cb4ed0686125e9a53d73c3f80953833b8e96a6128efc",
+      "translationHash": "2e766f6392b8e2c43ffc40637aef684f0c1f48f3b2344a615ac321551d22866d",
       "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -12,15 +12,15 @@
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the introduction and the complete Socrates, Plato, Aristotle, Davidson, Watson, and Holton sections against the current Japanese source. Restored the omitted introduction and Socratic argument; Plato’s tripartite-soul reasoning and Leontius episode; Aristotle’s character distinctions, subtypes, senses of knowing, and practical syllogism; Davidson’s P1/P2/P3 argument and conditional/unconditional judgment distinction; Watson’s independent valuation and motivation systems and compulsion dilemma; and Holton’s two-level resolution, reason against reconsideration, and distinction between akrasia and diachronic weakness of will. Rorty/Mele, economics and conclusion material were checked in earlier targeted passes. Remaining sections still require a full comparison."
+          "note": "Compared the introduction and the complete Socrates, Plato, Aristotle, Davidson, Watson, Holton, behavioral-economics, and self-control-strategy sections against the current Japanese source. Restored the omitted introductory and classical arguments; Davidson’s P1/P2/P3 and conditional/unconditional judgment distinction; Watson’s valuation/motivation systems and compulsion dilemma; Holton’s two-level resolution and non-reconsideration argument; and the exponential/hyperbolic discounting derivation, worked value reversals, neural-model interpretation, Ulysses precommitment mechanisms, and personal-rule bundling analysis. Rorty/Mele, conclusion, and references were checked in earlier targeted passes. Remaining material still requires a full comparison."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked Hindi terms in the introduction, Socrates/Plato/Aristotle, Davidson, Watson, and Holton sections, including valuation vs motivation, resistance vs compulsion, resolutions, first-order intention, meta-level non-reconsideration, and diachronic weakness of will. Earlier targeted reviews checked Rorty/Mele, practical reasoning, attentional focus, Hot/Cool representations, bundling, the inconsistent triad, prima facie and all-out judgments, total available reasons, and Principle of Continence. Terminology in the remaining sections still needs comparison."
+          "note": "Checked Hindi philosophical/economic terms across the introduction, classical sections, Davidson, Watson, Holton, hyperbolic discounting, precommitment, and bundling, including valuation vs motivation, resolution/non-reconsideration, discount rate, present bias, β–δ model, self-binding, bright-line rule, and bundled choice. Earlier targeted reviews checked Rorty/Mele, practical reasoning, attentional focus, Hot/Cool representations, the inconsistent triad, prima facie and all-out judgments, total available reasons, and Principle of Continence. Terminology in the conclusion and references remains to be rechecked."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Compared the x ≻ y / y ≻ x and Val(x)>Val(y) / Mot(y)>Mot(x) relations in the introduction, Socrates, and Watson sections, and checked the Aristotle diagram’s U/P/C premise labels. Earlier targeted reviews restored the exponential value-ratio equation, t=4 row (SS=12.50, LL=15.38), and the general bundling equation; recalculated N=4, tau=10 bundle values (LL≈52.68, SS≈50.73); and checked all four Davidson judgment expressions. Other mathematical material remains to be compared."
+          "note": "Compared the x ≻ y / y ≻ x and Val/Mot relations, exponential discount ratio, hyperbolic value and instantaneous discount-rate functions, β–δ equation, worked t=0/t=7/t=9/t=10 values, crossing solution t*=7, all five table rows, penalty inequality, general bundling equation, and the five-choice bundle sums (LL≈52.68 > SS≈50.73) against the source. Other mathematical material remains to be compared."
         },
         "code": {
           "status": "checked",
@@ -31,10 +31,10 @@
           "note": "Earlier comparison confirmed all 14 bibliography entries against the current Japanese source. This pass compared the cited Republic (436a–441c; 439e–440a), Nicomachean Ethics (1145a–1152a; 1150b19–28; 1147a18–24), Protagoras, and Medea/Ovid work and line references. Hyperlinked destinations elsewhere in the article remain to be rechecked."
         }
       },
-      "summary": "AI compared the Hindi translation with the current Japanese source section by section. Recent passes expanded the introduction, Socrates/Plato/Aristotle, Davidson, Watson, and Holton sections to restore each argument’s intermediate steps, technical distinctions, and examples. Earlier passes covered Rorty/Mele, the economic models, conclusion, and bibliography. This remains a partial article-wide review.",
+      "summary": "AI compared the Hindi translation with the current Japanese source section by section. Recent passes expanded the introduction, classical philosophy, Davidson, Watson, Holton, and economic/self-control sections to restore intermediate reasoning, technical distinctions, formulas, worked examples, and strategy details. Rorty/Mele, conclusion, and bibliography were covered in earlier targeted passes. This remains a partial article-wide review.",
       "limitations": [
         "Review performed by Codex (AI); no human or native-language editor has certified idiom or specialized philosophical terminology.",
-        "The introduction and sections on Socrates, Plato, Aristotle, Davidson, Watson, and Holton have now been compared. The economic models and remaining material still require a complete comparison against the exact current Japanese source.",
+        "The introduction and sections on Socrates, Plato, Aristotle, Davidson, Watson, Holton, and economics/self-control strategies have been compared. Rorty/Mele, conclusion, and references have earlier targeted reviews; a final article-wide audit and deployed-page verification remain outstanding.",
         "The two Mermaid diagrams were checked structurally but not rendered in a browser; accessible and visual review remains pending.",
         "Hyperlinked destinations and public deployed-page verification remain pending."
       ]
@@ -45,7 +45,7 @@
     "tool": "Hugo v0.139.0 extended",
     "scope": "Isolated content slice rendered the Japanese source and 12 existing translations (13 article routes; no Thai translation file exists for this article).",
     "result": "Exit 0; all 13 article routes rendered.",
-    "checks": "The revised introduction, Socrates/Plato/Aristotle, Davidson, Watson, and Holton sections appear in the Hindi route. Generated HTML was checked for the Medea speech, Leontius episode, Aristotle’s two akrasia subtypes, Empedocles quotation, Watson’s valuation/motivation distinction, and Holton’s meta-level non-reconsideration concept. Earlier review also compared the four Davidson judgment expressions and both Mermaid flowcharts against the Japanese source.",
+    "checks": "The revised introduction, classical philosophy, Davidson, Watson, Holton, and economics/self-control sections appear in the Hindi route. Generated HTML was checked for the Medea speech, Leontius episode, Aristotle’s two akrasia subtypes, Empedocles quotation, valuation/motivation distinction, meta-level non-reconsideration, exponential/hyperbolic formulas, t*=7 reversal, t=9 values, neural-model explanation, precommitment, and five-choice bundle results. Earlier review also compared the four Davidson judgment expressions and both Mermaid flowcharts against the Japanese source.",
     "limitations": "This is an isolated article build, not a full-site integration build. Hugo emitted missing Portuguese theme-string warnings. No browser visual, accessibility, or deployed-page review was performed."
   }
 }
