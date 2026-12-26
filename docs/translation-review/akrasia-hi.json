@@ -4,7 +4,7 @@
     "post/akrasia-weakness-of-will-socrates-aristotle-davidson-practical-rationality/index.hi.md": {
       "source": "post/akrasia-weakness-of-will-socrates-aristotle-davidson-practical-rationality/index.ja.md",
       "sourceHash": "3cc6aee21d672cd63ca83085f9a08799af9d2906378767d5a2f08be61b451e1c",
-      "translationHash": "170965e5b7ffbd6a415fc8ed3671c87889ccf60cc4a35135745d8b39ed4924b4",
+      "translationHash": "eccaaad88cad7f38b745612672f81f8e2ad434ef7ceb1aad6275f2c132a4eabc",
       "reviewedAt": "2026-12-26",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -12,29 +12,29 @@
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the introduction and complete Socrates section against the current Japanese source. Restored the omitted procrastination example, the Medea speech, the rationale for the akrasia paradox, the article roadmap, and the Socratic argument from a shared value scale through the temporal-perspective illusion to the Art of Measurement. Earlier targeted reviews covered the complete Davidson argument (P1/P2/P3, Hempel probability analogy, conflicting r1/r2 reasons, total-evidence and all-out judgments, and the Principle of Continence/mental partitioning), plus Holton, Rorty, Mele, and the conclusion. The remaining article sections still require a full comparison."
+          "note": "Compared the introduction and the complete Socrates, Plato, and Aristotle sections against the current Japanese source. Restored the omitted procrastination example, Medea speech, paradox framing and article roadmap; Socrates’ shared-value-scale argument; Plato’s reasoning for the tripartite soul and full Leontius episode; and Aristotle’s distinction between virtue, continence, akrasia and vice, two akrasia subtypes, two senses of knowing, and the practical-syllogism explanation. Earlier targeted reviews covered the complete Davidson argument (P1/P2/P3, Hempel probability analogy, conflicting r1/r2 reasons, total-evidence and all-out judgments, and Principle of Continence/mental partitioning), plus Holton, Rorty, Mele, and the conclusion. Other article sections still require a full comparison."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked Hindi philosophical terms in the introduction and Socrates section, including akrasia, weakness of will, all-things-considered judgment, Socratic intellectualism, temporal perspective, and Art of Measurement. Earlier targeted reviews checked Holton’s resolutions/reconsideration, practical reasoning, attentional focus, Hot/Cool representations, bundling, the inconsistent triad, prima facie and all-out judgments, total available reasons, and Principle of Continence. Terminology in the remaining sections still needs comparison."
+          "note": "Checked Hindi philosophical terms in the introduction and Socrates/Plato/Aristotle sections, including akrasia, weakness of will, all-things-considered judgment, Socratic intellectualism, temporal perspective, Art of Measurement, tripartite soul, continence, vice, the two akrasia subtypes, and practical syllogism. Earlier targeted reviews checked Holton’s resolutions/reconsideration, practical reasoning, attentional focus, Hot/Cool representations, bundling, the inconsistent triad, prima facie and all-out judgments, total available reasons, and Principle of Continence. Terminology in the remaining sections still needs comparison."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Compared the formal x ≻ y / y ≻ x relations in the introduction and Socrates section. Earlier targeted reviews restored the exponential value-ratio equation, t=4 row (SS=12.50, LL=15.38), and the general bundling equation; recalculated N=4, tau=10 bundle values (LL≈52.68, SS≈50.73); and checked all four Davidson judgment expressions against the Japanese source. Other mathematical material remains to be compared."
+          "note": "Compared the formal x ≻ y / y ≻ x relations in the introduction and Socrates section, and checked the Aristotle diagram’s U/P/C premise labels and their relation to the source argument. Earlier targeted reviews restored the exponential value-ratio equation, t=4 row (SS=12.50, LL=15.38), and the general bundling equation; recalculated N=4, tau=10 bundle values (LL≈52.68, SS≈50.73); and checked all four Davidson judgment expressions against the Japanese source. Other mathematical material remains to be compared."
         },
         "code": {
           "status": "checked",
-          "note": "No executable code occurs. Earlier static comparison confirmed both Mermaid flowcharts have the same edge structure as the Japanese source; browser rendering remains unverified."
+          "note": "No executable code occurs. Earlier static comparison confirmed both Mermaid flowcharts have the same edge structure as the Japanese source; this pass checked that the Plato and Aristotle prose accurately explains the preserved diagrams. Browser rendering remains unverified."
         },
         "links": {
           "status": "checked",
-          "note": "Earlier comparison confirmed all 14 bibliography entries against the current Japanese source. This pass compared the cited Protagoras section reference and Medea/Ovid work and line references. Hyperlinked destinations elsewhere in the article remain to be rechecked."
+          "note": "Earlier comparison confirmed all 14 bibliography entries against the current Japanese source. This pass compared the cited Republic (436a–441c; 439e–440a), Nicomachean Ethics (1145a–1152a; 1150b19–28; 1147a18–24), Protagoras, and Medea/Ovid work and line references. Hyperlinked destinations elsewhere in the article remain to be rechecked."
         }
       },
-      "summary": "AI compared the Hindi translation with the current Japanese source section by section. This pass expanded the introduction and Socrates section to restore the Medea speech, paradox framing, article roadmap, and the omitted intermediate steps in Socrates’ shared-value-scale and temporal-perspective argument. Earlier passes expanded the Davidson section, Holton/Rorty/Mele discussion, mathematical explanation, conclusion, and bibliography. This remains a partial article-wide review.",
+      "summary": "AI compared the Hindi translation with the current Japanese source section by section. This pass expanded the introduction and Socrates/Plato/Aristotle sections to restore the Medea speech and paradox framing; Socrates’ full shared-value-scale argument; Plato’s tripartite-soul reasoning and Leontius story; and Aristotle’s classifications, subtypes, knowledge distinction, and practical-syllogism account. Earlier passes expanded the Davidson section, Holton/Rorty/Mele discussion, mathematical explanation, conclusion, and bibliography. This remains a partial article-wide review.",
       "limitations": [
         "Review performed by Codex (AI); no human or native-language editor has certified idiom or specialized philosophical terminology.",
-        "The introduction and Socrates section were compared in this pass, and selected later material was reviewed in earlier passes. All remaining article sections still require comparison against the exact current Japanese source.",
+        "The introduction and sections on Socrates, Plato, and Aristotle were compared in this pass, and selected later material was reviewed earlier. The remaining later sections still require comparison against the exact current Japanese source.",
         "The two Mermaid diagrams were checked structurally but not rendered in a browser; accessible and visual review remains pending.",
         "Hyperlinked destinations and public deployed-page verification remain pending."
       ]
@@ -45,7 +45,7 @@
     "tool": "Hugo v0.139.0 extended",
     "scope": "Isolated content slice rendered the Japanese source and 12 existing translations (13 article routes; no Thai translation file exists for this article).",
     "result": "Exit 0; all 13 article routes rendered.",
-    "checks": "The revised localized Davidson section appears in its language route. Four formal judgment expressions and both Mermaid flowcharts were compared against the Japanese source.",
+    "checks": "The revised localized introduction and Socrates/Plato/Aristotle sections appear in the Hindi route, including the Medea speech, Leontius episode, Aristotle’s two akrasia subtypes, and the Empedocles quotation. Earlier review also compared the revised Davidson section, four formal judgment expressions, and both Mermaid flowcharts against the Japanese source.",
     "limitations": "This is an isolated article build, not a full-site integration build. Hugo emitted missing Portuguese theme-string warnings. No browser visual, accessibility, or deployed-page review was performed."
   }
 }
