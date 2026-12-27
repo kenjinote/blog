@@ -1,0 +1,462 @@
+{
+  "version": 1,
+  "reviewer": "Codex (AI)",
+  "reviewedAt": "2026-12-28",
+  "scope": "Full article review of the Japanese source and all 12 current translations.",
+  "articles": {
+    "post/history-apollo-11-margaret-hamilton": {
+      "source": "post/history-apollo-11-margaret-hamilton/index.md",
+      "sourceHash": "c24db11560bed7396af99f3b94c7a5f3492c318fc0727305355328d99f5af067",
+      "translations": [
+        "post/history-apollo-11-margaret-hamilton/index.ar.md",
+        "post/history-apollo-11-margaret-hamilton/index.de.md",
+        "post/history-apollo-11-margaret-hamilton/index.en.md",
+        "post/history-apollo-11-margaret-hamilton/index.es.md",
+        "post/history-apollo-11-margaret-hamilton/index.fr.md",
+        "post/history-apollo-11-margaret-hamilton/index.hi.md",
+        "post/history-apollo-11-margaret-hamilton/index.id.md",
+        "post/history-apollo-11-margaret-hamilton/index.ko.md",
+        "post/history-apollo-11-margaret-hamilton/index.pt.md",
+        "post/history-apollo-11-margaret-hamilton/index.ru.md",
+        "post/history-apollo-11-margaret-hamilton/index.zh-cn.md",
+        "post/history-apollo-11-margaret-hamilton/index.zh-tw.md"
+      ]
+    }
+  },
+  "reviews": {
+    "post/history-apollo-11-margaret-hamilton/index.ar.md": {
+      "source": "post/history-apollo-11-margaret-hamilton/index.md",
+      "translation": "post/history-apollo-11-margaret-hamilton/index.ar.md",
+      "sourceHash": "8b39872c2b164558605a88f490cdd5b0072407cccb8317199c4229bffff6b790",
+      "translationHash": "0b5546b7482ce7a4df893767d5af81e5f661b6b8728815a99f452871060b4573",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Full edition compared with the Japanese source and complete English edition; section coverage, historical claims, attributions and technical meaning checked."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "AGC, memory types, Interpreter, Executive/Waitlist, alarm identifiers and localized technical terms checked."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "This article contains no equations or mathematical derivations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "One localized Mermaid sequence diagram per edition; labels and alarm/restart sequence checked; all 13 routes rendered without diagram errors."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Citation destinations checked; all 13 editions have the same 16 unique outbound URL targets."
+        }
+      },
+      "summary": "Verified Arabic prose, technical claims, alarms, diagram, citation targets; localized the source label.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "Publication verification is pending; this entry attests the reviewed local source and translation revisions only."
+      ]
+    },
+    "post/history-apollo-11-margaret-hamilton/index.de.md": {
+      "source": "post/history-apollo-11-margaret-hamilton/index.md",
+      "translation": "post/history-apollo-11-margaret-hamilton/index.de.md",
+      "sourceHash": "8b39872c2b164558605a88f490cdd5b0072407cccb8317199c4229bffff6b790",
+      "translationHash": "c587db008503c1af11d5271c63ddba51827a9337ab4ebcd2bfcff1e3214edfa6",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Full edition compared with the Japanese source and complete English edition; section coverage, historical claims, attributions and technical meaning checked."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "AGC, memory types, Interpreter, Executive/Waitlist, alarm identifiers and localized technical terms checked."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "This article contains no equations or mathematical derivations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "One localized Mermaid sequence diagram per edition; labels and alarm/restart sequence checked; all 13 routes rendered without diagram errors."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Citation destinations checked; all 13 editions have the same 16 unique outbound URL targets."
+        }
+      },
+      "summary": "Verified German prose, chronology, technical claims, alarms, diagram and citations; corrected overview scope in heading and description.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "Publication verification is pending; this entry attests the reviewed local source and translation revisions only."
+      ]
+    },
+    "post/history-apollo-11-margaret-hamilton/index.en.md": {
+      "source": "post/history-apollo-11-margaret-hamilton/index.md",
+      "translation": "post/history-apollo-11-margaret-hamilton/index.en.md",
+      "sourceHash": "8b39872c2b164558605a88f490cdd5b0072407cccb8317199c4229bffff6b790",
+      "translationHash": "c077c86a15b2800c0f873819df6716172b6fe3b31db579721195f78fa45ea8a8",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Full edition compared with the Japanese source and complete English edition; section coverage, historical claims, attributions and technical meaning checked."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "AGC, memory types, Interpreter, Executive/Waitlist, alarm identifiers and localized technical terms checked."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "This article contains no equations or mathematical derivations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "One localized Mermaid sequence diagram per edition; labels and alarm/restart sequence checked; all 13 routes rendered without diagram errors."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Citation destinations checked; all 13 editions have the same 16 unique outbound URL targets."
+        }
+      },
+      "summary": "Verified complete English edition against Japanese source; clarified description as overview of digitized AGC program listings.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "Publication verification is pending; this entry attests the reviewed local source and translation revisions only."
+      ]
+    },
+    "post/history-apollo-11-margaret-hamilton/index.es.md": {
+      "source": "post/history-apollo-11-margaret-hamilton/index.md",
+      "translation": "post/history-apollo-11-margaret-hamilton/index.es.md",
+      "sourceHash": "8b39872c2b164558605a88f490cdd5b0072407cccb8317199c4229bffff6b790",
+      "translationHash": "b76a8c5efdbb52123d4154208c13c1d22009d5d5ebeec907e29bc05932380480",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Full edition compared with the Japanese source and complete English edition; section coverage, historical claims, attributions and technical meaning checked."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "AGC, memory types, Interpreter, Executive/Waitlist, alarm identifiers and localized technical terms checked."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "This article contains no equations or mathematical derivations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "One localized Mermaid sequence diagram per edition; labels and alarm/restart sequence checked; all 13 routes rendered without diagram errors."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Citation destinations checked; all 13 editions have the same 16 unique outbound URL targets."
+        }
+      },
+      "summary": "Verified Spanish edition; corrected source-code scope wording in heading and description.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "Publication verification is pending; this entry attests the reviewed local source and translation revisions only."
+      ]
+    },
+    "post/history-apollo-11-margaret-hamilton/index.fr.md": {
+      "source": "post/history-apollo-11-margaret-hamilton/index.md",
+      "translation": "post/history-apollo-11-margaret-hamilton/index.fr.md",
+      "sourceHash": "8b39872c2b164558605a88f490cdd5b0072407cccb8317199c4229bffff6b790",
+      "translationHash": "672ecbac252091e99324aadf53088e604655d294b5b7a0d89f400572a6476105",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Full edition compared with the Japanese source and complete English edition; section coverage, historical claims, attributions and technical meaning checked."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "AGC, memory types, Interpreter, Executive/Waitlist, alarm identifiers and localized technical terms checked."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "This article contains no equations or mathematical derivations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "One localized Mermaid sequence diagram per edition; labels and alarm/restart sequence checked; all 13 routes rendered without diagram errors."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Citation destinations checked; all 13 editions have the same 16 unique outbound URL targets."
+        }
+      },
+      "summary": "Verified French edition; corrected source-code scope wording and diagram-label phrasing.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "Publication verification is pending; this entry attests the reviewed local source and translation revisions only."
+      ]
+    },
+    "post/history-apollo-11-margaret-hamilton/index.hi.md": {
+      "source": "post/history-apollo-11-margaret-hamilton/index.md",
+      "translation": "post/history-apollo-11-margaret-hamilton/index.hi.md",
+      "sourceHash": "8b39872c2b164558605a88f490cdd5b0072407cccb8317199c4229bffff6b790",
+      "translationHash": "5f8117725ea9314f790b683bd05c905c7ee4451f242e35068d61cf4fdb2a702c",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Full edition compared with the Japanese source and complete English edition; section coverage, historical claims, attributions and technical meaning checked."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "AGC, memory types, Interpreter, Executive/Waitlist, alarm identifiers and localized technical terms checked."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "This article contains no equations or mathematical derivations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "One localized Mermaid sequence diagram per edition; labels and alarm/restart sequence checked; all 13 routes rendered without diagram errors."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Citation destinations checked; all 13 editions have the same 16 unique outbound URL targets."
+        }
+      },
+      "summary": "Verified Hindi edition; checked chronology, figures, technical terms, alarm behavior, diagram and citations.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "Publication verification is pending; this entry attests the reviewed local source and translation revisions only."
+      ]
+    },
+    "post/history-apollo-11-margaret-hamilton/index.id.md": {
+      "source": "post/history-apollo-11-margaret-hamilton/index.md",
+      "translation": "post/history-apollo-11-margaret-hamilton/index.id.md",
+      "sourceHash": "8b39872c2b164558605a88f490cdd5b0072407cccb8317199c4229bffff6b790",
+      "translationHash": "7ba0fa924f08aff0de24d43e15778cc3dc99f57220e15cfd4be68f05b5ffe40d",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Full edition compared with the Japanese source and complete English edition; section coverage, historical claims, attributions and technical meaning checked."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "AGC, memory types, Interpreter, Executive/Waitlist, alarm identifiers and localized technical terms checked."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "This article contains no equations or mathematical derivations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "One localized Mermaid sequence diagram per edition; labels and alarm/restart sequence checked; all 13 routes rendered without diagram errors."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Citation destinations checked; all 13 editions have the same 16 unique outbound URL targets."
+        }
+      },
+      "summary": "Verified Indonesian edition; corrected source-code scope wording in heading and description.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "Publication verification is pending; this entry attests the reviewed local source and translation revisions only."
+      ]
+    },
+    "post/history-apollo-11-margaret-hamilton/index.ko.md": {
+      "source": "post/history-apollo-11-margaret-hamilton/index.md",
+      "translation": "post/history-apollo-11-margaret-hamilton/index.ko.md",
+      "sourceHash": "8b39872c2b164558605a88f490cdd5b0072407cccb8317199c4229bffff6b790",
+      "translationHash": "abd931f8107c5625bd8376a0f97df55ac0f07b20e3523dc172276deca3880d7a",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Full edition compared with the Japanese source and complete English edition; section coverage, historical claims, attributions and technical meaning checked."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "AGC, memory types, Interpreter, Executive/Waitlist, alarm identifiers and localized technical terms checked."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "This article contains no equations or mathematical derivations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "One localized Mermaid sequence diagram per edition; labels and alarm/restart sequence checked; all 13 routes rendered without diagram errors."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Citation destinations checked; all 13 editions have the same 16 unique outbound URL targets."
+        }
+      },
+      "summary": "Verified Korean edition; checked chronology, figures, technical terms, alarm behavior, diagram and citations.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "Publication verification is pending; this entry attests the reviewed local source and translation revisions only."
+      ]
+    },
+    "post/history-apollo-11-margaret-hamilton/index.pt.md": {
+      "source": "post/history-apollo-11-margaret-hamilton/index.md",
+      "translation": "post/history-apollo-11-margaret-hamilton/index.pt.md",
+      "sourceHash": "8b39872c2b164558605a88f490cdd5b0072407cccb8317199c4229bffff6b790",
+      "translationHash": "558de4358c1d2529b513866ea526e4f6d153e7d586a0621bdfd565a5cc0827f6",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Full edition compared with the Japanese source and complete English edition; section coverage, historical claims, attributions and technical meaning checked."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "AGC, memory types, Interpreter, Executive/Waitlist, alarm identifiers and localized technical terms checked."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "This article contains no equations or mathematical derivations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "One localized Mermaid sequence diagram per edition; labels and alarm/restart sequence checked; all 13 routes rendered without diagram errors."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Citation destinations checked; all 13 editions have the same 16 unique outbound URL targets."
+        }
+      },
+      "summary": "Verified Portuguese edition; checked chronology, figures, technical terms, alarm behavior, diagram and citations.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "Publication verification is pending; this entry attests the reviewed local source and translation revisions only."
+      ]
+    },
+    "post/history-apollo-11-margaret-hamilton/index.ru.md": {
+      "source": "post/history-apollo-11-margaret-hamilton/index.md",
+      "translation": "post/history-apollo-11-margaret-hamilton/index.ru.md",
+      "sourceHash": "8b39872c2b164558605a88f490cdd5b0072407cccb8317199c4229bffff6b790",
+      "translationHash": "7f383b1fd431ba76fcb3cc425e7430a9b56a152c677e870abea52cbbdc51da95",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Full edition compared with the Japanese source and complete English edition; section coverage, historical claims, attributions and technical meaning checked."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "AGC, memory types, Interpreter, Executive/Waitlist, alarm identifiers and localized technical terms checked."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "This article contains no equations or mathematical derivations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "One localized Mermaid sequence diagram per edition; labels and alarm/restart sequence checked; all 13 routes rendered without diagram errors."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Citation destinations checked; all 13 editions have the same 16 unique outbound URL targets."
+        }
+      },
+      "summary": "Verified Russian edition; clarified that the article covers digitized program listings.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "Publication verification is pending; this entry attests the reviewed local source and translation revisions only."
+      ]
+    },
+    "post/history-apollo-11-margaret-hamilton/index.zh-cn.md": {
+      "source": "post/history-apollo-11-margaret-hamilton/index.md",
+      "translation": "post/history-apollo-11-margaret-hamilton/index.zh-cn.md",
+      "sourceHash": "8b39872c2b164558605a88f490cdd5b0072407cccb8317199c4229bffff6b790",
+      "translationHash": "61072bacbe02c0522b9390b095fa1dff4ac95c8cb221b6a2cc575a4479b75aba",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Full edition compared with the Japanese source and complete English edition; section coverage, historical claims, attributions and technical meaning checked."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "AGC, memory types, Interpreter, Executive/Waitlist, alarm identifiers and localized technical terms checked."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "This article contains no equations or mathematical derivations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "One localized Mermaid sequence diagram per edition; labels and alarm/restart sequence checked; all 13 routes rendered without diagram errors."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Citation destinations checked; all 13 editions have the same 16 unique outbound URL targets."
+        }
+      },
+      "summary": "Verified Simplified Chinese edition; clarified overview scope and localized source-line punctuation.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "Publication verification is pending; this entry attests the reviewed local source and translation revisions only."
+      ]
+    },
+    "post/history-apollo-11-margaret-hamilton/index.zh-tw.md": {
+      "source": "post/history-apollo-11-margaret-hamilton/index.md",
+      "translation": "post/history-apollo-11-margaret-hamilton/index.zh-tw.md",
+      "sourceHash": "8b39872c2b164558605a88f490cdd5b0072407cccb8317199c4229bffff6b790",
+      "translationHash": "e2e574ad04fb66a63bdea2ec685171192103cc1701a04fe1872121c1be7aed92",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Full edition compared with the Japanese source and complete English edition; section coverage, historical claims, attributions and technical meaning checked."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "AGC, memory types, Interpreter, Executive/Waitlist, alarm identifiers and localized technical terms checked."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "This article contains no equations or mathematical derivations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "One localized Mermaid sequence diagram per edition; labels and alarm/restart sequence checked; all 13 routes rendered without diagram errors."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Citation destinations checked; all 13 editions have the same 16 unique outbound URL targets."
+        }
+      },
+      "summary": "Verified Traditional Chinese edition; clarified overview scope and localized source-line punctuation.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "Publication verification is pending; this entry attests the reviewed local source and translation revisions only."
+      ]
+    }
+  },
+  "buildEvidence": "docs/translation-review/post/history-apollo-11-margaret-hamilton/structure-visual-review-2026-12-28.json",
+  "publicationStatus": "pending"
+}

@@ -1,0 +1,142 @@
+{
+  "date": "2026-12-28",
+  "reviewer": "Codex (AI)",
+  "kind": "ai",
+  "article": "post/history-apollo-11-margaret-hamilton",
+  "scope": "Targeted fact-check and correction pass across the Japanese source and 12 translations: AGC specification, Apollo alarm cause/restart/controller response, Hamilton career and term attribution, source-code provenance, and modern-impact/release claims. Not a full-article review. Also reviewed the AGC hardware figures and Core Rope Memory claims in Japanese and 12 translations. Clarified that each 16-bit memory word contains 15 data bits and an odd-parity bit, and added NASA hardware-history citations to all localized specification lists.",
+  "checks": [
+    {
+      "finding": "The AGC operating clock rate was misstated as 2.048 MHz. Corrected to 1.024 MHz and distinguished the 2.048 MHz oscillator frequency.",
+      "source": "Apollo Guidance Computer Information Series, Block II AGC description, https://www.ibiblio.org/apollo/Documents/agcis_30_block_ii_agc.pdf#page=7"
+    },
+    {
+      "finding": "Removed unsupported altitude/timing and thousand-interrupts-per-second/100%-CPU claims. Corrected the cause to repeated jobs for unavailable rendezvous-radar data, core-set exhaustion for 1202, and a VAC-area request for the later 1201.",
+      "source": "NASA Apollo 11 Lunar Surface Journal, Program Alarms, https://history.nasa.gov/wp-content/uploads/static/history/alsj/a11/a11.1201-pa.html"
+    },
+    {
+      "finding": "Corrected restart semantics and the alarm interpretation. The AGC reinitialized and restarted selected programs at defined restart points; it did not simply save all state and restore only high-priority tasks. Corrected Steve Bales and Jack Garman attribution and the sequence diagram.",
+      "source": "NASA Apollo 11 Lunar Surface Journal, Program Alarms, https://history.nasa.gov/wp-content/uploads/static/history/alsj/a11/a11.1201-pa.html"
+    },
+    {
+      "finding": "Reframed Hamilton’s role around her own account of using “software engineering” to seek recognition for the work and credited the larger teams who developed Apollo flight-software methods and tools. Removed sole-creator claims in the conclusion.",
+      "source": "IEEE Computer Society, Margaret Hamilton: First Software Engineer, https://www.computer.org/publications/tech-news/events/what-to-know-about-the-scientist-who-invented-the-term-software-engineering"
+    },
+    {
+      "finding": "Corrected source-code provenance and identified both Apollo 11 program revisions: Command Module Comanche 055 and Lunar Module Luminary 099, digitized via Virtual AGC and MIT Museum.",
+      "source": "Apollo 11 AGC source repository, https://github.com/chrislgarry/Apollo-11"
+    },
+    {
+      "finding": "Replaced unsupported claims of direct influence on specific modern systems with a bounded summary of the 2003 NASA announcement; clarified that the code was online before the 2016 GitHub publicity and checked its humor examples against the source repository and Virtual AGC FAQ.",
+      "sources": [
+        "https://history.nasa.gov/wp-content/uploads/static/history/alsj/a11/a11Hamilton.html",
+        "https://www.ibiblio.org/apollo/faq.html",
+        "https://github.com/chrislgarry/Apollo-11"
+      ]
+    },
+    {
+      "finding": "Corrected Hamilton’s career sequence: mathematics BA in 1958, MIT weather software, SAGE work from 1961, Apollo programmer in 1965, and later leadership of crewed-mission flight software.",
+      "sources": [
+        "https://news.mit.edu/2026/margaret-hamilton-computing-pioneer-dies-1007",
+        "https://computerhistory.org/profile/margaret-hamilton/?key=margaret-hamilton"
+      ]
+    },
+    {
+      "finding": "Qualified the period context for software engineering. Replaced the broad claim that software was not engineering with Hamilton’s documented account that software lacked equal professional recognition and that her team developed methods for real-time flight software.",
+      "source": "IEEE Computer Society, https://www.computer.org/publications/tech-news/events/what-to-know-about-the-scientist-who-invented-the-term-software-engineering"
+    },
+    {
+      "finding": "Removed the unsupported stack-height and blood-and-sweat embellishment from the photo caption, described only the visible stack of software printouts, and replaced heroizing section headings with neutral headings.",
+      "source": "MIT News, https://news.mit.edu/2026/margaret-hamilton-computing-pioneer-dies-1007"
+    },
+    {
+      "finding": "Revised the Core Rope Memory description across all 13 versions: explained wire-pattern encoding and transformer operation, removed the unsupported radiation/bit-flip claim, clarified advance delivery and difficult post-sealing changes while noting factory fixes before completion, and attributed the LOL-method nickname to project recollections.",
+      "sources": [
+        "NASA, Computers in Spaceflight: The NASA Experience, Chapter 2.5, https://www.nasa.gov/wp-content/uploads/static/history/computers/Ch2-5.html",
+        "MIT, Apollo Guidance Computer Project conference recording, https://infinite.mit.edu/video/apollo-guidance-computer-project-mit-conference-series-part-3-11302001/"
+      ]
+    },
+    {
+      "finding": "Reviewed the full introduction across Japanese and 12 translations. Confirmed the date, landing site, and first lunar step; replaced the inaccurate broad vacuum-tube-to-transistor transition with AGC-specific integrated-circuit context; described Hamilton’s work as leadership within a team; removed the claim that she created software engineering and the inaccurate “thousands of words” promise.",
+      "sources": [
+        "NASA NSSDC Apollo 11 mission page, https://nssdc.gsfc.nasa.gov/planetary/lunar/apollo11info.html",
+        "NASA Apollo 11 mission report, https://ntrs.nasa.gov/api/citations/19740013403/downloads/19740013403.pdf#page=80",
+        "MIT, Margaret Hamilton obituary/history, https://news.mit.edu/2026/margaret-hamilton-computing-pioneer-dies-1007",
+        "Computer History Museum, Margaret Hamilton, https://computerhistory.org/profile/margaret-hamilton/?key=margaret-hamilton",
+        "IEEE Computer Society, https://www.computer.org/publications/tech-news/events/what-to-know-about-the-scientist-who-invented-the-term-software-engineering"
+      ]
+    },
+    {
+      "finding": "Revised section 2 across all 13 versions to explain the ground/onboard division: ground stations sent commands and data and received telemetry, while the two onboard AGCs handled real-time processing and time-critical spacecraft control.",
+      "source": "NASA Apollo News Reference, Guidance, Navigation, and Control, https://www.nasa.gov/wp-content/uploads/static/history/alsj/LM08_Guidance-Navigation-Control_ppGN1-48.pdf#page=41"
+    },
+    {
+      "finding": "Reviewed section 4 across all 13 versions. Replaced the inaccurate proprietary-assembly/RTOS-prototype account and misleading priority flowchart with sourced descriptions of AGC assembly plus the interpretive language, the storage/time trade-off, and the distinct Executive (priority-scheduled jobs) and Waitlist (time-scheduled tasks) mechanisms. Retained the corrected restart explanation and previously checked source-code provenance.",
+      "sources": [
+        "NASA, Computers in Spaceflight: The NASA Experience, Chapter 2.6, https://www.nasa.gov/wp-content/uploads/static/history/computers/Ch2-6.html",
+        "Apollo Guidance Computer memo on Executive and Waitlist, https://www.ibiblio.org/apollo/Documents/dg_memo_88.pdf#page=3",
+        "Apollo 11 AGC repository, https://github.com/chrislgarry/Apollo-11",
+        "NASA Apollo 11 Lunar Surface Journal, Program Alarms, https://history.nasa.gov/wp-content/uploads/static/history/alsj/a11/a11.1201-pa.html"
+      ]
+    },
+    {
+      "finding": "Revised the complete alarm account across all 13 versions using Peter Adler’s first-hand technical explanation in the NASA Apollo 11 Lunar Surface Journal. Distinguished 1202 (no core set available) from the later 1201 (no VAC area available), removed the false task-queue-overflow and hardware-failure framing, described restart/reinitialization and selected program resumption, corrected the diagram, and removed unsupported crash/perfection language. Retained the checked Garman/Bales account.",
+      "source": "NASA Apollo 11 Lunar Surface Journal, Program Alarms, https://history.nasa.gov/wp-content/uploads/static/history/alsj/a11/a11.1201-pa.html"
+    },
+    {
+      "finding": "Revised the conclusion across all 13 versions. Replaced the inaccurate “a few kilobytes” claim and subjective “most beautiful code” ranking with the documented fixed/erasable word capacities and a factual summary of the team effort. Retained the 2016 Presidential Medal of Freedom claim with the White House recipient announcement.",
+      "sources": [
+        "NASA, Apollo Guidance Computer subsystem description, https://ntrs.nasa.gov/api/citations/19700015154/downloads/19700015154.pdf?attachment=true#page=29",
+        "The White House, Presidential Medal of Freedom recipients, https://obamawhitehouse.archives.gov/the-press-office/2016/11/16/president-obama-names-recipients-presidential-medal-freedom/",
+        "IEEE Computer Society, https://www.computer.org/publications/tech-news/events/what-to-know-about-the-scientist-who-invented-the-term-software-engineering"
+      ]
+    },
+    {
+      "finding": "Completed the section 2 review across Japanese and 12 translations: onboard/ground responsibilities, clock and memory specifications, word parity, weight, and core-rope encoding/manufacture. Attributed the historical “Little Old Ladies” wording to some engineers in project recollections instead of calling it a method name.",
+      "sources": [
+        "NASA Apollo News Reference, https://www.nasa.gov/wp-content/uploads/static/history/alsj/LM08_Guidance-Navigation-Control_ppGN1-48.pdf#page=41",
+        "NASA Apollo Guidance Computer specifications, https://www.ibiblio.org/apollo/hrst/archive/1720.pdf#page=9",
+        "NASA, Computers in Spaceflight, https://www.nasa.gov/wp-content/uploads/static/history/computers/Ch2-5.html",
+        "MIT Apollo Guidance Computer conference recording, https://infinite.mit.edu/video/apollo-guidance-computer-project-mit-conference-series-part-3-11302001/"
+      ]
+    },
+    {
+      "finding": "Updated the section 3 heading in all 13 versions to describe Hamilton’s advocacy and the recognition of software engineering, avoiding an implication that she alone originated the term. Existing text on her career, team contribution, and photo context remains aligned with the cited MIT, CHM, and IEEE sources.",
+      "sources": [
+        "MIT, Margaret Hamilton, https://news.mit.edu/2026/margaret-hamilton-computing-pioneer-dies-1007",
+        "Computer History Museum, Margaret Hamilton, https://computerhistory.org/profile/margaret-hamilton/?key=margaret-hamilton",
+        "IEEE Computer Society, https://www.computer.org/publications/tech-news/events/what-to-know-about-the-scientist-who-invented-the-term-software-engineering"
+      ]
+    }
+  ],
+  "translationsReviewed": [
+    "index.ar.md",
+    "index.de.md",
+    "index.en.md",
+    "index.es.md",
+    "index.fr.md",
+    "index.hi.md",
+    "index.id.md",
+    "index.ko.md",
+    "index.md",
+    "index.pt.md",
+    "index.ru.md",
+    "index.zh-cn.md",
+    "index.zh-tw.md"
+  ],
+  "sha256": {
+    "index.ar.md": "682ff014407930d6a52f37541ccab480c02de30a46be6663b5b0cb5305e585cd",
+    "index.de.md": "f2cffa57f8bbec8ff687843e8ec83d6c488db02c42e0699b68b6664f3986cccf",
+    "index.en.md": "3ea64aedb48894f38fd15925b3c4c6052321121dde86f0b18775e5e7068f9f5d",
+    "index.es.md": "19e53193d44673003c4e5b23ae210d75673fda8388e74e025294d4a10ec405db",
+    "index.fr.md": "92f88f9502d5b751ae83fac22c89f2b51a6cb1c3819365f7a3fa0aad5d2802ee",
+    "index.hi.md": "2f7814197be8e000c4122bbd61a7c4bbc1ad39dad750062550fa78e84e18b89f",
+    "index.id.md": "279abc03cf02014076dcba63573ba39dc8d8c766821c03609d2653fe5d3e8a7c",
+    "index.ko.md": "c78787c90ad2fbb733fa719c7208711bf9ad92229621f0c9e03c43d5ae3828ed",
+    "index.md": "153d56c34f2eb2903a4775b9ef28af4a5ace6ceed989f2c6c7e95d3f325d9d0d",
+    "index.pt.md": "abd7d5aea61eda6b89575cdcf8a1fd2ea45c299adaccb8b1fe7165f58610cfc4",
+    "index.ru.md": "bc7ad0038c0a23dcc22bf02b6572118c6268f03b101004b988487ee0f936b7a5",
+    "index.zh-cn.md": "fcb0b02a37fb7dc8bff68172d6884d34fb243b12ee03ab951e5ec0b23ac8aba1",
+    "index.zh-tw.md": "0a7ae852f12e0ba90a47220a564f8f333d15d6723aa509a02c7e301478e1bc87"
+  },
+  "remaining": "Other claims and all-article translation fidelity still require review; no ledger entries marked current."
+}

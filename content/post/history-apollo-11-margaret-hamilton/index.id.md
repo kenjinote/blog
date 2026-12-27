@@ -1,150 +1,125 @@
 ---
 title: "Kode yang Membawa Umat Manusia ke Bulan: Margaret Hamilton dan Rekayasa Perangkat Lunak Apollo 11"
 date: "2026-09-24T19:44:38+09:00"
-description: "Pada tahun 1969, Apollo 11 berhasil melakukan pendaratan di bulan pertama bagi umat manusia. Di balik itu, terdapat perangkat lunak tangguh yang dikembangkan oleh Margaret Hamilton dan timnya. Kami akan membahas secara mendalam pencapaiannya yang meletakkan dasar bagi rekayasa perangkat lunak modern, dan keseluruhan kode sumber Apollo Guidance Computer (AGC)."
+description: "Pada tahun 1969, Apollo 11 berhasil melakukan pendaratan di bulan pertama bagi umat manusia. Di balik itu, terdapat perangkat lunak tangguh yang dikembangkan oleh Margaret Hamilton dan timnya. Kami akan membahas secara mendalam pencapaiannya yang meletakkan dasar bagi rekayasa perangkat lunak modern, serta gambaran umum kode sumber Apollo Guidance Computer (AGC)."
 slug: "history-apollo-11-margaret-hamilton"
 categories: ["history"]
 tags: ["apollo", "margaret-hamilton", "software-engineering"]
 image: "eyecatch.jpg"
 ---
 
-# 1. Pendahuluan: Tantangan yang Belum Pernah Terjadi Sebelumnya untuk Mendarat di Bulan
+## 1. Pendahuluan: Tantangan yang Belum Pernah Terjadi Sebelumnya untuk Mendarat di Bulan
 
-Pada tanggal 20 Juli 1969, Apollo 11 mendarat di Sea of Tranquility, dan Komandan [Neil Armstrong](/id/p/biography-neil-armstrong/) menjadi manusia pertama yang menginjakkan kaki di bulan. Pencapaian bersejarah ini tidak hanya merupakan hasil dari kemajuan perangkat keras seperti rekayasa roket, ilmu material, dan mekanika langit, tetapi juga merupakan kemenangan "perangkat lunak" yang sangat inovatif pada saat itu.
+Pada 20 Juli 1969 waktu musim panas Timur AS, wahana lunar Apollo 11 mendarat di Laut Ketenangan dan Komandan Neil Armstrong melangkah pertama kali ke permukaan Bulan. [Catatan misi NASA](https://nssdc.gsfc.nasa.gov/planetary/lunar/apollo11info.html) mendokumentasikan pendaratan dan kegiatan di permukaan.
 
-Di pusat pengembangan perangkat lunak ini adalah **Margaret Hamilton**, yang memimpin pengembangan perangkat lunak Apollo Guidance Computer (AGC) di Instrument Laboratory MIT (Massachusetts Institute of Technology). Pada masa itu, komputer adalah sekumpulan tabung vakum yang memenuhi ruangan besar, dan era miniaturisasi menggunakan transistor baru saja dimulai. Kapasitas memori sangat minim, dan kecepatan perhitungannya jauh lebih lambat dibandingkan dengan ponsel pintar modern.
+Apollo Guidance Computer (AGC) memandu modul lunar dan modul komando serta menggunakan sirkuit terpadu, teknologi yang saat itu masih relatif baru. Margaret Hamilton memimpin pengembangan perangkat lunak penerbangan di Instrumentation Laboratory MIT; pekerjaan itu dilakukan oleh tim yang mencakup dirinya dan rekan-rekannya. [MIT](https://news.mit.edu/2026/margaret-hamilton-computing-pioneer-dies-1007) [Computer History Museum](https://computerhistory.org/profile/margaret-hamilton/?key=margaret-hamilton) [Sejarah komputasi NASA](https://www.nasa.gov/wp-content/uploads/static/history/computers/Ch2-5.html)
 
-Dalam artikel ini, kita akan menggali ribuan kata secara mendalam tentang rincian teknis yang menakjubkan dari "kode sumber AGC" yang memandu Apollo 11 ke bulan, dan pencapaian Margaret Hamilton, yang menciptakan konsep "rekayasa perangkat lunak (software engineering)" yang sekarang kita gunakan dengan sangat wajar.
+Artikel ini membahas AGC, perangkat lunak penerbangannya, serta pekerjaan Hamilton bersama rekan-rekannya. Hamilton memperjuangkan pengakuan pengembangan perangkat lunak sebagai pekerjaan rekayasa, sementara tim Apollo mengembangkan praktik untuk melakukannya. [IEEE Computer Society](https://www.computer.org/publications/tech-news/events/what-to-know-about-the-scientist-who-invented-the-term-software-engineering)
 
----
+***
 
-# 2. Apa itu Apollo Guidance Computer (AGC)?
+## 2. Apa itu Apollo Guidance Computer (AGC)?
 
-Untuk mensukseskan misi Apollo, diperlukan sebuah sistem yang dapat mengendalikan sikap di luar angkasa, menghitung orbit, dan secara otomatis membantu pendaratan di bulan. Meskipun dimungkinkan untuk berkomunikasi dengan komputer mainframe di bumi dan meminta instruksi, risiko penundaan komunikasi (time lag) atau terputusnya komunikasi mengharuskan adanya komputer otonom di dalam pesawat ruang angkasa. Itulah **Apollo Guidance Computer (AGC)**.
+Sistem panduan, navigasi, dan kendali Apollo menggunakan data sensor dan sumber lain untuk menentukan posisi serta kecepatan wahana, lalu mengirim sinyal kendali ke sistem propulsi bila diperlukan. Stasiun bumi mengirim perintah dan data melalui radio serta menerima telemetri wahana. Untuk pemrosesan waktu nyata dan kendali onboard yang peka terhadap tenggat, AGC dipasang di modul komando maupun modul lunar. [NASA Apollo News Reference](https://www.nasa.gov/wp-content/uploads/static/history/alsj/LM08_Guidance-Navigation-Control_ppGN1-48.pdf#page=41)
 
-## Batasan Perangkat Keras dan Arsitektur Unik
+### Batasan Perangkat Keras dan Arsitektur Unik
 
 AGC adalah salah satu komputer terawal yang secara luas mengadopsi sirkuit terpadu (IC). Spesifikasinya sangat minim jika dibandingkan dengan standar modern.
 
-- **Frekuensi Clock**: 2.048 MHz
-- **RAM (Erasable Memory)**: 2,048 word (1 word = 16 bit, pada dasarnya hanya 4 kilobyte)
+- **Frekuensi Clock**: 1,024 MHz (osilator utama: 2,048 MHz)
+- **RAM (Erasable Memory)**: 2.048 word (setiap word 16 bit berisi 15 bit data dan 1 bit paritas ganjil; total sekitar 4 KiB)
 - **ROM (Fixed Memory)**: 36,864 word (sekitar 72 kilobyte)
 - **Berat**: Sekitar 32 kg
+[spesifikasi AGC dan sejarah komputasi NASA](https://www.nasa.gov/wp-content/uploads/static/history/computers/Ch2-5.html)
 
 Dengan sumber daya yang terbatas ini, ia harus melakukan perhitungan orbit waktu nyata, kontrol pendorong, rendering tampilan, dan pemrosesan input dari astronot secara bersamaan.
 
-## Core Rope Memory: Kode yang Dianyam Secara Fisik
+### Core Rope Memory: Kode yang Dianyam Secara Fisik
 
-Salah satu teknologi AGC yang paling khas adalah ROM yang disebut **"Core Rope Memory"** untuk menyimpan program.
-Ini adalah mekanisme untuk merepresentasikan data dengan secara fisik melewatkan kabel melalui inti magnetik (1) atau tidak melewatinya (0). Para pekerja wanita yang terampil (dikenal sebagai Little Old Ladies) menggunakan perangkat yang menyerupai alat tenun besar untuk secara harfiah "menganyam dengan tangan" rangkaian bit nol dan satu.
-Karena program yang dianyam secara fisik ditetapkan secara fisik, risiko kehilangan data (bit flip) bahkan di lingkungan ruang angkasa yang keras dan radiasi sangat rendah, dan memiliki keandalan yang tinggi. Namun, karena memperbaiki bug setelah selesai sangat sulit, kesempurnaan mutlak dituntut dari perangkat lunak tersebut.
+Pekerja terampil di Raytheon memasang kabel dengan tangan. Peserta proyek AGC kemudian mengenang bahwa beberapa insinyur menyebut para pekerja perempuan “Little Old Ladies”. [MIT AGC conference recording](https://infinite.mit.edu/video/apollo-guidance-computer-project-mit-conference-series-part-3-11302001/)
 
----
+Perangkat lunak untuk memori tetap harus diserahkan beberapa bulan sebelum misi agar rope dapat dibuat dan diuji. Mengubah modul yang sudah disegel sulit dan memerlukan pemasangan ulang kabel, meskipun kesalahan yang ditemukan sebelum produksi selesai masih dapat diperbaiki di pabrik. Karena itu, sulitnya mengubah rope mendorong verifikasi lebih awal, tetapi bukan jaminan harfiah bahwa perangkat lunak pasti sempurna. [Sejarah komputasi antariksa NASA](https://ntrs.nasa.gov/api/citations/19880069935/downloads/19880069935_Optimized.pdf#page=47)
+***
 
-# 3. Margaret Hamilton: Ibu dari Rekayasa Perangkat Lunak
+## 3. Margaret Hamilton dan rekayasa perangkat lunak
 
-Margaret Hamilton awalnya mengambil jurusan matematika dan filsafat. Pada awal 1960-an, ia terlibat dalam pengembangan perangkat lunak prediksi cuaca di bawah Edward Lorenz, dan kemudian berpartisipasi dalam pengembangan SAGE (sistem pertahanan udara) di Lincoln Laboratory MIT. Dan pada tahun 1965, ia diangkat sebagai kepala tim pengembangan perangkat lunak untuk misi Apollo.
+Hamilton belajar matematika di Earlham College dan meraih gelar sarjana pada 1958. Ia kemudian bekerja di MIT bersama Edward Lorenz mengembangkan perangkat lunak prakiraan cuaca, lalu bergabung dengan proyek SAGE di Lincoln Laboratory pada 1961. Ia masuk proyek Apollo sebagai programmer pada 1965 dan kemudian memimpin tim perangkat lunak penerbangan untuk misi berawak. [MIT](https://news.mit.edu/2026/margaret-hamilton-computing-pioneer-dies-1007) dan [Computer History Museum](https://computerhistory.org/profile/margaret-hamilton/?key=margaret-hamilton).
 
-## Lahirnya Istilah "Rekayasa Perangkat Lunak"
+### Hamilton dan pengakuan rekayasa perangkat lunak
 
-Pada waktu itu, pengembangan perangkat lunak belum diakui sebagai "sains" atau "rekayasa (engineering)". Meskipun metode desain yang ketat dan proses pengujian ada untuk pengembangan perangkat keras, perangkat lunak dipandang sebagai sesuatu yang dibuat secara ad-hoc oleh orang-orang yang disebut "pembuat kode (coder)".
+Pada awal proyek Apollo, pengembangan perangkat lunak belum memperoleh kedudukan profesional yang sama dengan rekayasa perangkat keras. Hamilton kemudian menceritakan bahwa timnya mengembangkan metode dan alat untuk perangkat lunak penerbangan waktu nyata. Pengalaman itu mendasari tuntutannya agar pengembangan perangkat lunak diakui sebagai pekerjaan rekayasa. [IEEE Computer Society](https://www.computer.org/publications/tech-news/events/what-to-know-about-the-scientist-who-invented-the-term-software-engineering).
 
-Hamilton sangat menyadari bahwa bug perangkat lunak tidak dapat diterima dalam misi seperti program Apollo, di mana nyawa manusia dan prestise nasional dipertaruhkan. Ia memperkenalkan ketelitian, metodologi pengujian, kontrol versi, dan proses jaminan kualitas yang setara dengan rekayasa perangkat keras ke dalam pengembangan perangkat lunak. Dialah yang mencetuskan istilah **"rekayasa perangkat lunak"** dan menetapkan pengembangan perangkat lunak sebagai bidang rekayasa yang sah.
+Hamilton memperjuangkan pengakuan pengembangan perangkat lunak sebagai disiplin rekayasa. Ia menjelaskan bahwa ia mulai menggunakan istilah “software engineering” untuk membedakan pekerjaan ini dari rekayasa perangkat keras dan menuntut pengakuan yang setara. Metode dan alat untuk perangkat lunak penerbangan Apollo dikembangkan oleh tim yang lebih besar. [IEEE Computer Society](https://www.computer.org/publications/tech-news/events/what-to-know-about-the-scientist-who-invented-the-term-software-engineering).
 
-Sebuah foto terkenal menunjukkan dirinya berdiri di samping tumpukan kode sumber Apollo yang dicetak. Tumpukan kertas yang setinggi dirinya itu adalah kristalisasi dari darah dan keringat yang mereka tulis dan verifikasi baris demi baris.
+Sebuah foto terkenal memperlihatkan Hamilton berdiri di samping tumpukan cetakan perangkat lunak Apollo. Foto itu memberi gambaran tentang banyaknya dokumentasi dalam pengembangan perangkat lunak penerbangan.
 
----
+***
 
-# 4. Keseluruhan Kode Sumber Apollo 11
+## 4. Gambaran Umum Kode Sumber Apollo 11
 
-Pada tahun 2003, kode sumber Apollo 11 (revisi yang disebut Comanche 55) didigitalkan oleh para peneliti MIT dan sekarang tersedia di GitHub. Membaca kode ini mengungkapkan kecerdikan yang luar biasa dan pandangan ke depan dari para insinyur saat itu.
+Kode sumber program modul komando Comanche 055 dan program modul lunar Luminary 099 didigitalisasi melalui Virtual AGC dan MIT Museum, lalu tersedia di GitHub. Transkripsi ini memperlihatkan metode kerja dan solusi praktis para insinyur pada masa itu. [Repositori sumber AGC Apollo 11](https://github.com/chrislgarry/Apollo-11).
 
-## Struktur Perakitan AGC
+### Bahasa Assembly AGC dan Interpreter
 
-Kode AGC ditulis dalam bahasa eksklusif yang disebut "bahasa perakitan AGC". Untuk menghemat memori yang terbatas sebanyak mungkin, set instruksi sangat dioptimalkan. Selain itu, mekanisme mesin virtual yang disebut Interpreter diimplementasikan untuk menyederhanakan perhitungan vektor dan matriks matematis. Ini memungkinkan perhitungan navigasi yang kompleks ditulis dengan kode pendek.
+Selain bahasa assembly, AGC menggunakan bahasa interpretif tingkat tinggi yang dikembangkan di MIT. Interpreter menjalankan instruksinya melalui rangkaian tautan subrutin dasar, sehingga operasi seperti perhitungan vektor dan matriks dapat ditulis secara ringkas. Cara ini menghemat ruang penyimpanan dibanding implementasi langsung dalam kode mesin, tetapi memerlukan waktu eksekusi lebih lama. [Sejarah komputasi NASA](https://www.nasa.gov/wp-content/uploads/static/history/computers/Ch2-6.html)
 
-## Penjadwalan Tugas Berbasis Prioritas (Executive Program)
+### Penjadwalan dengan Executive dan Waitlist
 
-Hal yang paling inovatif dari desain perangkat lunak AGC adalah pengenalan konsep sistem operasi waktu nyata (RTOS) yang disebut **"Asynchronous Executive (Eksekutif Asinkron)"**.
+Executive dan Waitlist pada AGC mengatur jenis pekerjaan yang berbeda. Executive mengelola hingga tujuh job yang menunggu berdasarkan prioritas yang ditetapkan sebelumnya, lalu menjalankan job berprioritas tertinggi. Waitlist mengelola hingga enam task terjadwal dalam waktu dekat; ketika waktunya tiba, task akan menyela job yang kurang mendesak. [Memo teknis AGC tentang Executive/Waitlist](https://www.ibiblio.org/apollo/Documents/dg_memo_88.pdf#page=3)
 
-Sistem ini, yang dapat dikatakan sebagai prototipe penjadwal tugas dari OS modern, memberikan "prioritas" ke setiap tugas.
+### Penanganan Kesalahan dan Mekanisme Restart (Fungsi BAILOUT)
 
-```mermaid
-graph TD
-    A["Menerima data masukan (sensor, radar, dll.)"] --> B{"Penentuan prioritas tugas"}
-    B -- "Prioritas tinggi (kontrol pendaratan, kontrol sikap)" --> C["Tambahkan ke antrean eksekusi langsung"]
-    B -- "Prioritas rendah (tampilan UI, pemrosesan latar belakang)" --> D["Tambahkan ke antrean tunggu"]
-    C --> E["Eksekusi tugas (alokasi CPU)"]
-    D --> F{"Apakah ada sumber daya yang tersisa?"}
-    F -- "Ya" --> E
-    F -- "Tidak (keadaan beban berlebih)" --> G["Buang/mulai ulang tugas prioritas rendah (alarm terjadi)"]
-```
+Saat terjadi beban berlebih, mekanisme restart menginisialisasi ulang komputer lalu memulai kembali program tertentu dari titik restart yang telah ditentukan dalam alur eksekusinya. Dengan demikian, pekerjaan penting dapat berlanjut tanpa memulai ulang tugas yang menyebabkan beban berlebih.
 
-Dengan siklus CPU yang terbatas, mustahil untuk memproses semua tugas secara berurutan pada waktu yang tepat. Jadi tim Hamilton merancang arsitektur di mana tugas yang lebih penting (seperti mengendalikan pendorong pendaratan) dapat mengganggu tugas yang kurang penting (seperti memperbarui tampilan astronot) untuk dieksekusi.
+Sumber: [NASA Apollo 11 Lunar Surface Journal, Program Alarms](https://history.nasa.gov/wp-content/uploads/static/history/alsj/a11/a11.1201-pa.html).
 
-## Penanganan Kesalahan dan Mekanisme Restart (Fungsi BAILOUT)
+## 5. Alarm Program Apollo 11: 1202 dan 1201
 
-Selain itu, mereka menggabungkan mekanisme fail-safe **"BAILOUT"** saat sistem kelebihan beban.
-Ketika komputer memegang tugas yang tidak dapat diproses, alih-alih merusak seluruh sistem, ia secara sukarela melakukan booting ulang (restart) setelah menyimpan status saat ini, dan memulihkan serta melanjutkan hanya tugas yang diprioritaskan secara tinggi. Pandangan ke depan inilah yang kemudian akan menyelamatkan Apollo 11 dari krisis yang mematikan.
+Saat penurunan akhir, AGC menampilkan alarm program 1202 lalu 1201. Keduanya menandakan Executive tidak dapat mengalokasikan area memori yang diperlukan.
 
----
+### Penyebab Alarm
 
-# 5. Alarm Program "1202" dan "1201" yang Menentukan
+Sakelar mode radar rendezvous yang salah konfigurasi membuat AGC berulang kali menjadwalkan job untuk memproses data radar yang sebenarnya tidak tersedia. Ketika tidak ada core set yang tersisa, alarm 1202 muncul. Alarm 1201 menyusul saat permintaan area VAC tidak dapat dipenuhi. Alarm ini bukan pembacaan penggunaan CPU.
 
-Pada 20 Juli 1969, tepat pada saat Modul Bulan Apollo 11 (Eagle) mulai turun menuju bulan, sebuah peristiwa bersejarah terjadi.
-Sekitar 3 menit sebelum pendaratan, di ketinggian sekitar 9.000 meter, sebuah alarm program dengan label **"1202"** berkedip di layar AGC. Diikuti oleh alarm **"1201"**.
+### Penanganan Restart dan Respons Awak
 
-## Krisis Putus Asa dan Kelainan Perangkat Keras
-
-Astronot Armstrong dan Aldrin, serta pusat kendali Houston, hampir panik. Arti dari alarm tersebut adalah "Executive Overflow", peringatan fatal yang berarti "kapasitas pemrosesan komputer telah melampaui batas dan tugas-tugas melimpah."
-Penyebabnya adalah kesalahan konfigurasi perangkat keras. Saklar untuk Radar Rendezvous (radar yang digunakan untuk berlabuh dengan Command Module) berada di posisi yang salah, secara terus-menerus mengirimkan ribuan sinyal interupsi yang tidak berarti ke AGC setiap detik. Penggunaan CPU melonjak menjadi 100% secara instan.
-
-## Saat Perangkat Lunak Menyelamatkan Dunia
-
-Biasanya, jika interupsi tidak normal ini berlanjut, komputer akan membeku atau macet, dan modul bulan akan kehilangan kendali dan menabrak bulan, atau terpaksa membatalkan pendaratan darurat (abort).
-
-Namun, perangkat lunak yang dirancang oleh tim Margaret Hamilton berfungsi dengan sempurna.
+Pada setiap alarm, AGC melakukan reboot dan inisialisasi ulang, lalu melanjutkan program terpilih dari titik restart yang telah ditentukan. Job radar penyebab masalah tidak dijalankan kembali. Jack Garman, yang telah menyiapkan daftar kode alarm, mengenali 1202 dan menyarankan agar penurunan dilanjutkan; Steve Bales memberi keputusan “Go.” [NASA Apollo 11 Lunar Surface Journal, Program Alarms](https://history.nasa.gov/wp-content/uploads/static/history/alsj/a11/a11.1201-pa.html).
 
 ```mermaid
 sequenceDiagram
-    participant R as "Radar Rendezvous"
-    participant A as "AGC (Perangkat Keras)"
-    participant E as "Eksekutif (OS/Penjadwal)"
-    participant D as "Tugas kontrol pendaratan (Prioritas tinggi)"
+    participant R as "Radar rendezvous"
+    participant A as "AGC"
+    participant E as "Executive"
+    participant S as "Logika restart"
+    participant D as "Panduan dan tampilan awak"
 
-    R->>A: "Mengirimkan sinyal pulsa tidak valid dalam jumlah besar (kebisingan)"
-    A->>E: "Permintaan interupsi tugas pemrosesan radar membanjiri"
-    E->>E: "Antrean tugas penuh, mendeteksi overflow"
-    E->>A: "Memicu alarm program 1202 / 1201"
-    E->>E: "Mulai ulang perangkat lunak (BAILOUT)"
-    E->>D: "Membuang prioritas rendah, hanya menjadwalkan ulang tugas kontrol pendaratan prioritas tinggi"
-    D->>A: "Melanjutkan pendaratan di bulan yang aman"
+    R->>A: "Setelan sakelar mengulang job data radar"
+    A->>E: "Permintaan job memakai core set hingga habis"
+    E->>A: "Core set kosong: alarm 1202"
+    E->>A: "Permintaan VAC berikutnya tak mendapat ruang: alarm 1201"
+    A->>S: "AGC reboot dan inisialisasi ulang"
+    S->>D: "Lanjutkan program terpilih, jangan ulangi job radar penyebab"
+    D->>A: "Lanjutkan panduan dan tampilan awak"
 ```
 
-Alarm 1202 bukanlah tanda bahwa komputer "mati", melainkan **laporan yang meyakinkan dari sistem bahwa "telah membuang tugas yang tidak perlu dan mengalihkan semua sumber daya ke kontrol pendaratan penting dan dimulai ulang."**
-Para insinyur di ruang kendali (Jack Garman dan Steve Bales) langsung mengerti bahwa alarm ini adalah hasil dari fitur fail-safe, dan membuat keputusan untuk "Go (Lanjutkan pendaratan)".
-
-Hasilnya, Eagle berhasil mendarat di bulan. Pesan bersejarah dari Komandan Armstrong, "Houston, Tranquility Base di sini. The Eagle has landed," dikirimkan ke Bumi.
-
----
-
-# 6. Pengaruh terhadap Pengembangan Perangkat Lunak Modern
+## 6. Pengaruh terhadap Pengembangan Perangkat Lunak Modern
 
 Kode Apollo 11 meninggalkan lebih dari sekadar fakta bahwa kita telah pergi ke bulan.
 
-## Pelopor Pemrosesan Asinkron dan Desain Fail-Safe
-Pemrosesan tugas asinkron dan konsep degradasi yang anggun (graceful degradation) selama keadaan tidak normal yang diimplementasikan oleh Hamilton dan timnya secara langsung terhubung ke desain sistem kontrol lalu lintas udara modern, perangkat medis, mobil tanpa pengemudi, dan bahkan layanan mikro (microservices) dalam infrastruktur cloud.
-Filosofi desainnya, yang didasarkan pada asumsi bahwa "kesalahan tak terduga pasti akan terjadi" dan bertujuan untuk "mempertahankan fungsi penting tanpa menjatuhkan sistem," membentuk fondasi SRE (Site Reliability Engineering) modern.
+### Pelopor Pemrosesan Asinkron dan Desain Fail-Safe
 
-## Reaksi Open Source dan Komunitas
-Ketika kode sumber Apollo 11 diunggah ke GitHub pada tahun 2016, pemrogram di seluruh dunia menjadi sangat antusias. Di dalam kode tersebut terdapat komentar-komentar yang memperlihatkan selera humor dan kemanusiaan dari para pengembang pada saat itu (misalnya, komentar yang memohon kepada astronot "tolong jangan lakukan hal-hal bodoh," dan kutipan dari Shakespeare), yang sangat menyentuh para insinyur modern.
+Dalam pengumuman NASA tahun 2003, perangkat lunak asinkron, penjadwalan prioritas, pengujian menyeluruh, dan keterlibatan manusia dalam pengambilan keputusan oleh tim Hamilton disebut sebagai dasar desain perangkat lunak andal modern. Contoh ini menunjukkan cara mengatur pekerjaan di bawah keterbatasan sumber daya, tetapi tidak membuktikan hubungan langsung dengan setiap sistem modern. [Pengumuman NASA](https://history.nasa.gov/wp-content/uploads/static/history/alsj/a11/a11Hamilton.html).
 
----
+### Reaksi Open Source dan Komunitas
 
-# 7. Kesimpulan: Wanita yang Menulis Ulang Alam Semesta dan Warisannya
+Kode tersebut sudah tersedia secara daring sebelum repositori GitHub Chris Garry menarik perhatian lebih luas pada 2016. Berkasnya memuat nama dan komentar jenaka, seperti BURN_BABY_BURN dan sebuah kutipan Shakespeare. [FAQ Virtual AGC](https://www.ibiblio.org/apollo/faq.html) dan [repositori Apollo 11](https://github.com/chrislgarry/Apollo-11).
 
-Margaret Hamilton tidak hanya menulis kode, tetapi juga menciptakan paradigma "rekayasa perangkat lunak" itu sendiri.
-Pada tahun 2016, Presiden Barack Obama memberikannya Medali Kebebasan Presiden (Presidential Medal of Freedom), penghargaan sipil tertinggi di Amerika Serikat, atas kontribusinya.
+***
 
-Kode sumber AGC Apollo 11 adalah salah satu kode paling indah dalam sejarah manusia, dijalin ke dalam memori hanya beberapa kilobyte, berisi kebijaksanaan manusia, pandangan ke depan, dan tekad yang kuat untuk mengatasi kegagalan.
-Di balik ponsel pintar dan internet yang kita gunakan setiap hari, semangat "rekayasa perangkat lunak" yang pernah dianyam oleh Margaret Hamilton saat ia menantang bulan, masih tetap hidup dengan pasti.
+## 7. Kesimpulan: karya dan warisan Hamilton
+
+Hamilton memimpin tim yang mengembangkan perangkat lunak penerbangan onboard Apollo dan memperjuangkan pengakuan pengembangan perangkat lunak sebagai pekerjaan rekayasa. Banyak insinyur dan peneliti berkontribusi pada metode Apollo dan perkembangan rekayasa perangkat lunak. [IEEE Computer Society](https://www.computer.org/publications/tech-news/events/what-to-know-about-the-scientist-who-invented-the-term-software-engineering)
+
+Pada 2016, Presiden Barack Obama menganugerahkan Presidential Medal of Freedom kepadanya, penghargaan sipil tertinggi di Amerika Serikat. [Pengumuman Gedung Putih](https://obamawhitehouse.archives.gov/the-press-office/2016/11/16/president-obama-names-recipients-presidential-medal-freedom/)
+
+AGC Apollo 11 memiliki 36.864 word memori tetap dan 2.048 word memori yang dapat dihapus. Sejarah perancangan dan pengujian perangkat lunak penerbangan di bawah batasan tersebut menunjukkan kerja sama Hamilton, rekan-rekannya, dan banyak pihak lain dalam mendukung operasi waktu nyata. [Spesifikasi AGC NASA](https://ntrs.nasa.gov/api/citations/19700015154/downloads/19700015154.pdf?attachment=true#page=29)

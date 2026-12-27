@@ -1,150 +1,125 @@
 ---
 title: "引領人類登月的程式碼：瑪格麗特·漢密爾頓與阿波羅11號的軟體工程"
 date: "2026-09-24T19:44:38+09:00"
-description: "1969年，阿波羅11號成功完成了人類首次登月。在其背後，是瑪格麗特·漢密爾頓及其團隊開發的強大軟體。我們將深入解析她為現代軟體工程奠定基礎的功績，以及阿波羅導航電腦（AGC）原始碼的全貌。"
+description: "1969年，阿波羅11號成功完成了人類首次登月。在其背後，是瑪格麗特·漢密爾頓及其團隊開發的強大軟體。我們將深入解析她為現代軟體工程奠定基礎的功績，以及阿波羅導航電腦（AGC）原始碼概覽。"
 slug: "history-apollo-11-margaret-hamilton"
 categories: ["history"]
 tags: ["apollo", "margaret-hamilton", "software-engineering"]
 image: "eyecatch.jpg"
 ---
 
-# 1. 前言：登月這項史無前例的挑戰
+## 1. 前言：登月這項史無前例的挑戰
 
-1969年7月20日，阿波羅11號降落於靜海，[尼爾·阿姆斯壯](/zh-tw/p/biography-neil-armstrong/)指令長成為人類史上第一位踏上月球表面的人。這項歷史性的偉大成就，不僅是火箭工程、材料科學、天體力學等硬體進步的結晶，同時也是在當時極具革命性的「軟體」的勝利。
+1969年7月20日（美國東部夏令時間），阿波羅11號登月艙在靜海著陸，指令長尼爾·阿姆斯壯踏出了月面第一步。[NASA 任務紀錄](https://nssdc.gsfc.nasa.gov/planetary/lunar/apollo11info.html)記載了著陸與艙外活動。
 
-處於軟體開發核心的，是在MIT（麻省理工學院）儀器實驗室負責領導阿波羅導航電腦（Apollo Guidance Computer，簡稱AGC）軟體開發的**瑪格麗特·漢密爾頓（Margaret Hamilton）**。當時的電腦剛從佔據巨大房間的真空管機器，開始過渡到使用電晶體的微型化時代。記憶體容量極小，計算速度與現代的智慧型手機更是無法相提並論。
+阿波羅導航電腦（AGC）負責引導登月艙與指令艙，並採用當時相對新興的積體電路技術。瑪格麗特·漢密爾頓在MIT儀器實驗室領導飛行軟體開發；這項工作由包括她及同事在內的更大團隊完成。[MIT](https://news.mit.edu/2026/margaret-hamilton-computing-pioneer-dies-1007) [電腦歷史博物館](https://computerhistory.org/profile/margaret-hamilton/?key=margaret-hamilton) [NASA 電腦史](https://www.nasa.gov/wp-content/uploads/static/history/computers/Ch2-5.html)
 
-本文將用數千字的篇幅，深入探討引領阿波羅11號登月的「AGC原始碼」中令人驚嘆的技術細節，以及瑪格麗特·漢密爾頓創造了我們現在習以為常的「軟體工程（Software Engineering）」概念的偉大功績。
+本文介紹AGC、飛行軟體，以及漢密爾頓和同事們的工作。漢密爾頓推動軟體開發獲得工程工作的認可，阿波羅團隊則在實務中建立了相關方法。[IEEE Computer Society](https://www.computer.org/publications/tech-news/events/what-to-know-about-the-scientist-who-invented-the-term-software-engineering)
 
----
+***
 
-# 2. 阿波羅導航電腦（AGC）是什麼
+## 2. 阿波羅導航電腦（AGC）是什麼
 
-為了讓阿波羅計畫取得成功，在太空中控制姿態、計算軌道並自動輔助月面著陸的系統是不可或缺的。雖然也可以透過與地球上的大型電腦通訊來獲取指示，但考慮到通訊延遲（time lag）和通訊中斷的風險，必須在太空船內搭載自主型的電腦。那就是**阿波羅導航電腦（AGC）**。
+阿波羅的導引、導航與控制系統會利用感測器等資料計算太空船的位置與速度，並在需要時向推進系統傳送控制訊號。地面站透過無線電傳送指令與資料，同時接收太空船遙測資訊。為了在太空船上進行即時處理及時間敏感的控制，指令艙和登月艙各裝有一部AGC。[NASA《阿波羅新聞參考資料》](https://www.nasa.gov/wp-content/uploads/static/history/alsj/LM08_Guidance-Navigation-Control_ppGN1-48.pdf#page=41)
 
-## 硬體限制與獨特的架構
+### 硬體限制與獨特的架構
 
 AGC 是最早大量採用積體電路（IC）的電腦之一。以現代的標準來看，其規格簡陋得令人吃驚。
 
-- **時脈頻率**: 2.048 MHz
-- **RAM (Erasable Memory)**: 2,048字組（1字組 = 16位元，實際僅約4 KB）
+- **時脈頻率**: 1.024 MHz（主振盪器頻率：2.048 MHz）
+- **RAM (Erasable Memory)**: 2,048字組（每個16位元字組含15個資料位元及1個奇同位元；總計約4 KiB）
 - **ROM (Fixed Memory)**: 36,864字組（約72 KB）
 - **重量**: 約32公斤
+[AGC 規格與 NASA 電腦史](https://www.nasa.gov/wp-content/uploads/static/history/computers/Ch2-5.html)
 
 在這樣有限的資源下，它必須同時處理即時的軌道計算、推進器控制、顯示器繪圖以及來自太空人的輸入。
 
-## 磁芯繩記憶體：物理編織的程式碼
+### 磁芯繩記憶體：物理編織的程式碼
 
-AGC 最具特色的技術之一，是用於儲存程式的 ROM，被稱為<strong>「磁芯繩記憶體（Core Rope Memory）」</strong>。
-這是一種根據導線是否物理性穿過（1）或不穿過（0）磁芯來表示資料的機制。熟練的女工們（被稱為 Little Old Ladies）使用類似巨大織布機的裝置，將由 0 和 1 組成的位元串字面意義上「手工編織」進去。
-一旦程式被編織完成，便在物理上固定下來，因此即使在輻射或太空嚴酷的環境下，資料遺失（位元翻轉）的風險也極低，具有高度的可靠性。然而，一旦完成，修正 bug 就會變得非常困難，因此軟體被要求必須具備絕對的完美。
+Raytheon 的熟練作業人員以手工穿引導線。AGC 計畫參與者後來回憶，有些工程師稱這些女作業人員為「Little Old Ladies」。 [MIT AGC conference recording](https://infinite.mit.edu/video/apollo-guidance-computer-project-mit-conference-series-part-3-11302001/)
 
----
+固定記憶體中的軟體必須在任務前數月交付，以便製造及測試磁芯繩。封裝後的模組不易修改，需要重新配線；但在製造完成前發現的錯誤，仍可在工廠修正。因此，修改困難促使團隊提早驗證軟體，卻不代表軟體字面上必須或能夠達到絕對完美。[NASA 太空運算史資料](https://ntrs.nasa.gov/api/citations/19880069935/downloads/19880069935_Optimized.pdf#page=47)
+***
 
-# 3. 瑪格麗特·漢密爾頓：軟體工程之母
+## 3. 瑪格麗特·漢密爾頓與軟體工程
 
-瑪格麗特·漢密爾頓最初主修數學和哲學。1960年代初，她在愛德華·羅倫茲（Edward Lorenz）麾下參與了氣象預測軟體的開發，之後又在 MIT 的林肯實驗室參與了 SAGE（防空系統）的開發。到了 1965 年，她被任命為阿波羅計畫軟體開發團隊的負責人。
+漢密爾頓在厄爾漢姆學院研讀數學，並於 1958 年取得學士學位。之後，她在 MIT 與愛德華·洛倫茲合作開發天氣預報軟體，並於 1961 年起參與林肯實驗室的 SAGE 計畫。她於 1965 年以程式設計師身分加入阿波羅計畫，後來領導載人任務的飛行軟體團隊。[MIT](https://news.mit.edu/2026/margaret-hamilton-computing-pioneer-dies-1007)與[Computer History Museum](https://computerhistory.org/profile/margaret-hamilton/?key=margaret-hamilton)。
 
-## 「軟體工程」一詞的誕生
+### 漢密爾頓與軟體工程的認可
 
-在當時，軟體開發並沒有被視為一門「科學」或「工程」。硬體的開發有著嚴格的設計手法和測試流程，但軟體卻被認為是由稱為「編碼員（Coder）」的人們以臨時（ad-hoc）方式編寫的東西。
+在阿波羅計畫初期，軟體開發尚未獲得與硬體工程同等的專業認可。漢密爾頓後來回憶，她的團隊為即時飛行軟體發展了方法與工具。這段經歷促使她主張應將軟體開發視為工程工作並給予相應認可。[IEEE Computer Society](https://www.computer.org/publications/tech-news/events/what-to-know-about-the-scientist-who-invented-the-term-software-engineering)。
 
-漢密爾頓深刻體認到，在像阿波羅計畫這種關乎人命與國家威信的任務中，軟體的 bug 是絕對不被允許的。她將與硬體工程同等嚴格的測試手法、版本控制以及品質保證流程引入了軟體開發中。正是她親自提倡了<strong>「軟體工程（Software Engineering）」</strong>一詞，並確立了軟體開發作為一門正當工程領域的地位。
+漢密爾頓主張軟體開發應作為工程學科獲得認可。她解釋自己開始使用「軟體工程」一詞，是為了將這項工作與硬體工程區分，並爭取應有的認可。阿波羅飛行軟體的方法與工具由更大的團隊共同開發。[IEEE Computer Society](https://www.computer.org/publications/tech-news/events/what-to-know-about-the-scientist-who-invented-the-term-software-engineering)。
 
-在一張著名的照片中，她站在堆積如山的阿波羅原始碼列印紙旁。那疊幾乎與她身高相仿的紙束，正是她們一行一行編寫並反覆驗證的血汗結晶。
+一張廣為人知的照片中，漢密爾頓站在一疊阿波羅軟體列印稿旁邊。這張照片呈現了飛行軟體開發所涉及的大量文件工作。
 
----
+***
 
-# 4. 阿波羅11號原始碼的全貌
+## 4. 阿波羅11號原始碼概覽
 
-2003年，MIT 的研究人員將阿波羅11號的原始碼（版本 Comanche 55）數位化，現在也在 GitHub 上公開。閱讀這份程式碼，當時工程師們非凡的巧思與遠見便躍然紙上。
+指令艙程式 Comanche 055 與登月艙程式 Luminary 099 的原始碼由 Virtual AGC 與 MIT Museum 參與數位化，並發布於 GitHub。這些轉錄內容呈現了當時工程師的工作方法與實務解決方案。[阿波羅 11 號 AGC 原始碼儲存庫](https://github.com/chrislgarry/Apollo-11)。
 
-## AGC 組合語言的結構
+### AGC 組合語言與 Interpreter
 
-AGC 的程式碼是用被稱為「AGC 組合語言」的專屬語言編寫的。為了將有限的記憶體節省到極致，指令集經過了高度最佳化。此外，為了簡化數學上的向量與矩陣計算，還實作了一個稱為直譯器（Interpreter）的虛擬機器機制。這使得他們能夠用簡短的程式碼來描述複雜的導航計算。
+AGC 除了組合語言，也使用由 MIT 開發的高階解譯語言。Interpreter 透過基本子程式呼叫鏈執行其指令，因此可以精簡描述向量與矩陣等運算。相較直接以機器碼實作，這種方式較省儲存空間，但執行時間較長。[NASA 電腦史](https://www.nasa.gov/wp-content/uploads/static/history/computers/Ch2-6.html)
 
-## 基於優先級的任務排程（Executive Program）
+### Executive 與 Waitlist 排程
 
-AGC 軟體設計中最具革命性的一點，是引入了被稱為<strong>「非同步執行程序（Asynchronous Executive）」</strong>的即時作業系統（RTOS）概念。
+AGC 的 Executive 和 Waitlist 分別協調不同類型的工作。Executive 依預先指定的優先級管理最多七個等待中的 job，並執行優先級最高者。Waitlist 管理近期最多六個依時間排定的 task；到達指定時間時，task 會中斷緊急程度較低的 job。[AGC Executive/Waitlist 技術備忘錄](https://www.ibiblio.org/apollo/Documents/dg_memo_88.pdf#page=3)
 
-這個系統可以說是現代 OS 任務排程器的雛形，為每個任務分配了「優先級」。
+### 錯誤處理與重啟機制（BAILOUT功能）
 
-```mermaid
-graph TD
-    A["接收輸入數據 (感測器, 雷達等)"] --> B{"任務優先級判定"}
-    B -- "高優先級 (著陸控制, 姿態控制)" --> C["加入立即執行佇列"]
-    B -- "低優先級 (UI顯示, 背景處理)" --> D["加入待機佇列"]
-    C --> E["執行任務 (CPU分配)"]
-    D --> F{"資源是否充足？"}
-    F -- "是" --> E
-    F -- "否 (過載狀態)" --> G["放棄並重啟低優先級任務 (觸發警報)"]
-```
+發生過載時，重新啟動處理會重新初始化電腦，並從執行流程中預先設定的重新啟動點恢復選定程式。如此一來，必要工作得以繼續，而造成過載的工作不會再次啟動。
 
-在有限的 CPU 週期內，依序處理所有任務是來不及的。因此，漢密爾頓的團隊設計了一種架構，讓更重要的任務（如著陸推進器控制）能夠中斷並優先於不重要的任務（如更新太空人的顯示器）執行。
+來源：[NASA Apollo 11 Lunar Surface Journal, Program Alarms](https://history.nasa.gov/wp-content/uploads/static/history/alsj/a11/a11.1201-pa.html)。
 
-## 錯誤處理與重啟機制（BAILOUT功能）
+## 5. 阿波羅11號程式警報：1202與1201
 
-此外，她們還加入了一個在系統過載時的失效安全（Fail-safe）機制——**「BAILOUT（緊急逃生）」**。
-當電腦承載了無法處理的任務量時，系統不會全面崩潰，而是保存當前狀態後主動重啟（Reboot），並且只還原高優先級的任務來恢復執行。這個先見之明，後來在阿波羅11號面臨絕命危機時拯救了它。
+最後下降期間，AGC先顯示1202程式警報，之後又出現1201。兩者都表示Executive無法配置所需的記憶體區域。
 
----
+### 警報原因
 
-# 5. 命運的「1202」與「1201」程式警報
+會合雷達的模式開關設定錯誤，使AGC反覆排程處理實際上不存在的雷達資料的job。可用的core set用盡後觸發1202警報。之後，一項要求無法取得所需的VAC區域，觸發1201。這些警報不是CPU使用率讀數。
 
-1969年7月20日，正當阿波羅11號的登月艙（鷹號）開始向月面降落時，歷史性的事件發生了。
-在著陸前約3分鐘，高度約9,000公尺處，AGC 的顯示器上閃爍起**「1202」**的程式警報。緊接著，**「1201」**警報也響起了。
+### 重新啟動處理與機組回應
 
-## 絕命危機與硬體異常
-
-太空人阿姆斯壯和艾德林，以及休士頓的控制室差點陷入恐慌。警報的意思是「執行程序溢出（Executive Overflow）」，這是一個致命的警告，意味著「電腦的處理能力超出極限，任務已經滿溢」。
-原因是硬體的設定錯誤。交會雷達（在與指令艙對接時使用的雷達）的開關處於錯誤的位置，導致雷達每秒向 AGC 發送數千次無意義的中斷訊號。CPU 使用率瞬間飆升至 100%。
-
-## 軟體拯救世界的瞬間
-
-在正常情況下，如果這種異常的中斷持續發生，電腦會凍結或崩潰，登月艙將失去控制並墜毀在月面上，或者被迫進行緊急逃生（中止任務）。
-
-然而，瑪格麗特·漢密爾頓團隊設計的軟體卻完美地發揮了作用。
+每次警報發生後，AGC都會重新啟動並初始化，再從預先指定的重新啟動點恢復選定程式。造成問題的雷達job不會再次啟動。負責準備警報代碼表的傑克·葛曼辨識出1202並建議繼續下降；史蒂夫·貝爾斯給出「Go」指令。 [NASA Apollo 11 Lunar Surface Journal, Program Alarms](https://history.nasa.gov/wp-content/uploads/static/history/alsj/a11/a11.1201-pa.html).
 
 ```mermaid
 sequenceDiagram
-    participant R as "交會雷達"
-    participant A as "AGC (硬體)"
-    participant E as "執行程序 (OS/排程器)"
-    participant D as "著陸控制任務 (高優先級)"
+    participant R as "會合雷達"
+    participant A as "AGC"
+    participant E as "Executive"
+    participant S as "重新啟動處理"
+    participant D as "導引與機組顯示"
 
-    R->>A: "大量發送無效脈衝訊號 (雜訊)"
-    A->>E: "雷達處理任務中斷請求湧入"
-    E->>E: "任務佇列溢出，檢測到過載"
-    E->>A: "發出 1202 / 1201 程式警報"
-    E->>E: "軟體重啟 (BAILOUT)"
-    E->>D: "捨棄低優先級，僅重新排程高優先級的著陸控制任務"
-    D->>A: "持續進行安全的月面著陸"
+    R->>A: "開關設定錯誤使雷達資料job反覆排程"
+    A->>E: "job要求占用core set直到沒有空位"
+    E->>A: "沒有可用core set：觸發1202"
+    E->>A: "後續VAC要求沒有空間：觸發1201"
+    A->>S: "AGC重新啟動並初始化"
+    S->>D: "恢復選定程式，不再啟動致因雷達job"
+    D->>A: "恢復導引與機組顯示"
 ```
 
-1202 警報並不是電腦「死機」的通知，而是系統傳來的一份可靠報告，告訴大家<strong>「已捨棄不必要的任務，將所有資源集中於重要的著陸控制並重新啟動」</strong>。
-控制室的工程師（傑克·加曼和史蒂夫·貝爾斯）瞬間明白這是失效安全功能所引發的警報，並做出了「Go（繼續著陸）」的決定。
-
-最終，鷹號平安降落於月球表面。阿姆斯壯指令長那句歷史性的名言「休士頓，這裡是靜海基地。鷹號已著陸」順利傳回了地球。
-
----
-
-# 6. 對現代軟體開發的影響
+## 6. 對現代軟體開發的影響
 
 阿波羅11號的程式碼留給我們的，不僅僅是登月這個事實。
 
-## 非同步處理與失效安全設計的先驅
-漢密爾頓等人實作的非同步任務處理，以及在異常時階段性降低功能（優雅降級，Graceful Degradation）的概念，直接影響了現代航空管制系統、醫療設備、自動駕駛汽車，甚至是雲端基礎設施中的微服務設計。
-建立在「無法預期的錯誤一定會發生」的前提下，採用「不讓系統崩潰並維持重要功能」的設計理念，正是現代 SRE（網站可靠性工程）的核心基礎。
+### 非同步處理與失效安全設計的先驅
 
-## 開源與社群的反響
-2016年阿波羅11號的原始碼被上傳到 GitHub 時，全世界的程式設計師都為之狂熱。在程式碼中，留有能窺見當時開發者幽默感與人情味的註解（例如，祈求太空人「拜託別做傻事」的註解，以及引用莎士比亞名言等），深深地感動了現代的工程師們。
+NASA 在 2003 年的公告中，將漢密爾頓團隊採用的非同步軟體、優先順序排程、端對端測試，以及人在決策流程中的參與，稱為現代可靠軟體設計的基礎。這些例子說明如何在資源受限時管理工作，但不能證明它們與每種現代系統都有直接傳承關係。[NASA 公告](https://history.nasa.gov/wp-content/uploads/static/history/alsj/a11/a11Hamilton.html)。
 
----
+### 開源與社群的反響
 
-# 7. 結論：改寫宇宙的女性與其遺產
+這些程式碼早已在網路上公開，克里斯·蓋瑞的 GitHub 儲存庫於 2016 年受到更多關注。檔案中有一些幽默的名稱與註解，例如 BURN_BABY_BURN，以及一段莎士比亞引文。[Virtual AGC 常見問題](https://www.ibiblio.org/apollo/faq.html)與[Apollo 11 程式碼儲存庫](https://github.com/chrislgarry/Apollo-11)。
 
-瑪格麗特·漢密爾頓不僅僅是編寫了程式碼，她更創造了「軟體工程」這個典範本身。
-2016年，巴拉克·歐巴馬總統為表彰她的功績，授予了她美國平民最高榮譽的「總統自由勳章」。
+***
 
-阿波羅11號的 AGC 原始碼，在短短幾 KB 的記憶體中，編織進了人類的智慧、遠見，以及克服失敗的堅強意志，是人類史上最美麗的程式碼之一。
-在我們每天使用的智慧型手機和網際網路背後，昔日瑪格麗特·漢密爾頓在挑戰月球時所孕育出的「軟體工程」精神，至今確實依然生生不息。
+## 7. 結語：漢密爾頓的工作與傳承
+
+漢密爾頓領導了阿波羅機載飛行軟體開發團隊，並推動軟體開發獲得工程工作的認可。許多工程師與研究人員都為阿波羅的方法及軟體工程的發展作出了貢獻。[IEEE Computer Society](https://www.computer.org/publications/tech-news/events/what-to-know-about-the-scientist-who-invented-the-term-software-engineering)
+
+2016年，巴拉克·歐巴馬總統授予她總統自由勳章，這是美國最高的平民榮譽。[白宮公告](https://obamawhitehouse.archives.gov/the-press-office/2016/11/16/president-obama-names-recipients-presidential-medal-freedom/)
+
+阿波羅11號AGC有36,864個固定記憶字組和2,048個可擦除記憶字組。在這些資源限制下設計並測試飛行軟體的歷史，呈現漢密爾頓、同事及許多其他參與者如何合作支援即時運作。[NASA的AGC規格](https://ntrs.nasa.gov/api/citations/19700015154/downloads/19700015154.pdf?attachment=true#page=29)

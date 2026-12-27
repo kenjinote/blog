@@ -1,0 +1,203 @@
+{
+  "version": 1,
+  "article": "post/history-apollo-11-margaret-hamilton",
+  "updatedAt": "2026-12-28",
+  "reviewer": "Codex (AI)",
+  "kind": "ai",
+  "status": "full_scope_ai_review_complete_publication_verification_pending_ledger_current",
+  "source": {
+    "file": "post/history-apollo-11-margaret-hamilton/index.md",
+    "sha256": "c24db11560bed7396af99f3b94c7a5f3492c318fc0727305355328d99f5af067"
+  },
+  "translations": {
+    "post/history-apollo-11-margaret-hamilton/index.ar.md": "491e3c7d4dab8f768180156abbf11ea2a3346bf0f18765be23650bde8c12ae0e",
+    "post/history-apollo-11-margaret-hamilton/index.de.md": "1bbfad94f041435e78f615089a5814a7609fb1083b5dda6082a722a4f2442321",
+    "post/history-apollo-11-margaret-hamilton/index.en.md": "5cabd82e0b61fa38638660712917f6422d052ca2ac7d3121930a9acde97f4aee",
+    "post/history-apollo-11-margaret-hamilton/index.es.md": "7e2392000cd4f0d7f91beafd4961968d62edaf623e13021ff099c42c4149b424",
+    "post/history-apollo-11-margaret-hamilton/index.fr.md": "61e9cdab4bdb122e162579722bf6e55e9a69bc2be42de75a90690a77ebf34000",
+    "post/history-apollo-11-margaret-hamilton/index.hi.md": "7323d0fb1f248b7a7e8dcd936d570bd2e71c28de360c0c9f7c50c2a1f9fd6f1a",
+    "post/history-apollo-11-margaret-hamilton/index.id.md": "e739c5ea89474d4ce560a99847371e039827d021a0ac8af04129563a8a3f1b0e",
+    "post/history-apollo-11-margaret-hamilton/index.ko.md": "16c0321eb51d4ca20b82723cd923d0462ea87b50e6317d10f83257da66ffdac9",
+    "post/history-apollo-11-margaret-hamilton/index.pt.md": "9a69fd6510edf291f5e9c82d0b96965939d6eacd07f0e6afdb453f5776e99e38",
+    "post/history-apollo-11-margaret-hamilton/index.ru.md": "ef4efab8500cb078200c1f538bcbd82d8005d2c2d1d67237e07e9bdd0761663f",
+    "post/history-apollo-11-margaret-hamilton/index.zh-cn.md": "33359699d935f161eef20610feb201d421f00c6069f666f7270ca800bbbe1195",
+    "post/history-apollo-11-margaret-hamilton/index.zh-tw.md": "747df6f36bc703768dfb789962d7ac618750748f921dc3726a0b3557cf8f174f"
+  },
+  "completedWork": "Corrected targeted factual claims across Japanese and 12 translations: AGC clock vs. oscillator; 1202/1201 cause, restart mechanics, controller roles, and sequence diagram; Hamilton attribution; Comanche 055/Luminary 099 provenance; bounded modern-impact claims; and the history/examples of online source-code publication. Updated the biography timeline and qualified early software-engineering context with MIT, CHM, and IEEE sources. Updated the biography timeline and qualified early software-engineering context with MIT, CHM, and IEEE sources; removed unsupported photo embellishment and neutralized section headings. Reviewed and revised the full introduction across Japanese and 12 translations, with NASA, MIT, CHM, and IEEE sources; clarified Hamilton’s team role and removed the inaccurate software-engineering origin claim. Corrected the section 2 explanation of ground communications versus onboard real-time guidance/control across all 13 versions and cited NASA technical documentation. Reviewed and revised section 4 across all 13 versions: AGC interpretive language, storage/time trade-off, and the separate Executive/Waitlist job and task schedulers; removed an inaccurate RTOS analogy and misleading diagram. Rewrote the 1202/1201 alarm explanation and sequence diagram in all 13 versions from the first-hand NASA Lunar Surface Journal account; distinguished core-set and VAC allocation failures and removed unsupported catastrophic/perfection claims. Reviewed and corrected the conclusion in all 13 versions, replacing the false few-kilobyte memory claim and aesthetic superlative with documented AGC capacities and sourced award details. Completed the section 2 review across all 13 versions and clarified the attribution of the historical nickname for the women who wired the core ropes. Adjusted the section 3 heading across all versions so it describes Hamilton’s role in recognition of software engineering without implying sole origin of the term. Replaced ambiguous in-body --- separators that turned prose into headings; standardized chapter/subsection heading levels as h2/h3 in all 13 editions. Rebuilt and checked all 13 routes, compared URL sets, and visually checked English and Japanese TOCs and restart diagrams. Reviewed the complete Arabic edition against the Japanese source and complete English edition; checked historical and technical claims, alarm behavior, diagram, section coverage, and citation targets; localized the remaining English source label. Reviewed the complete German edition against the Japanese source and full English edition; corrected the chapter 4 heading that overstated the source-code scope. Found and corrected the same overclaim in the Spanish heading; Spanish full-text review is still pending. Reviewed the complete Spanish edition against the Japanese source and full English edition; corrected the chapter 4 heading and front-matter description that overstated the scope of the available source code. Also corrected the German description to match its corrected overview heading. Reviewed the complete French edition against the Japanese source and full English edition; corrected the description’s source-code scope overclaim and two French diagram-label issues. Reviewed the complete Hindi edition against the Japanese source and full English edition for meaning, technical details, terminology, diagram, and citations. Reviewed the complete Indonesian edition against the Japanese source and full English edition; corrected the chapter 4 heading and description that overstated the source-code scope. Reviewed the complete Korean edition against the Japanese source and full English edition for meaning, technical details, terminology, diagram, and citation targets. Reviewed the complete Portuguese edition against the Japanese source and full English edition for meaning, terminology, chronology, hardware, alarms, diagram, and citation targets. Reviewed the complete Russian edition against the Japanese source and full English edition; corrected the description to match the article’s actual coverage of digitized AGC program listings. Reviewed the complete English edition against the Japanese source and clarified its description to refer to an overview of digitized AGC program listings. Reviewed the complete Simplified and Traditional Chinese editions; clarified that the code discussion is an overview and corrected localized citation punctuation. All 12 existing translations have now been reviewed against the Japanese source and complete English edition.",
+  "evidence": "post/history-apollo-11-margaret-hamilton/section-2-5-corrections-2026-12-28.json",
+  "pendingSections": [],
+  "pendingChecks": [
+    "production publication verification after a safe publish",
+    "other in-scope articles and translations under the full thread goal"
+  ],
+  "ledgerStatus": "All 12 current translation editions recorded as Codex (AI) reviews dated 2026-12-28 against the exact Japanese source and translation hashes in the ledger; translation_reviews.py check passed for the repository. Production publication verification remains pending.",
+  "translationFiles": 12,
+  "buildVerification": {
+    "date": "2026-12-28",
+    "reviewer": "Codex (AI)",
+    "scope": "Japanese source and all 12 existing translations (Arabic, German, English, Spanish, French, Hindi, Indonesian, Korean, Portuguese, Russian, Simplified Chinese, Traditional Chinese).",
+    "result": "pass: all 13 localized article pages rendered.",
+    "multilingualCheck": "120 pages; unique reciprocal hreflang and matching sidebar URLs.",
+    "browserCheck": "13 routes, 0 failures; one Mermaid diagram per route; 0 page errors, diagram errors, or duplicate IDs.",
+    "visualCheck": "English and Japanese viewports and restart diagrams reviewed; TOC hierarchy corrected.",
+    "structuralCheck": "7 chapter and 10 subsection headings per edition; 4 safe in-body separators; all editions share identical outbound citation targets.",
+    "warnings": [
+      "Article-only search/archive/JSON home layout warnings and Portuguese theme strings remain.",
+      "Production publication verification remains pending."
+    ]
+  },
+  "evidenceFiles": [
+    "post/history-apollo-11-margaret-hamilton/render-section-check-2026-12-28.json",
+    "post/history-apollo-11-margaret-hamilton/review.json",
+    "post/history-apollo-11-margaret-hamilton/section-2-5-corrections-2026-12-28.json",
+    "post/history-apollo-11-margaret-hamilton/structure-visual-review-2026-12-28.json"
+  ],
+  "translationReview_ar": {
+    "reviewer": "Codex (AI)",
+    "reviewedAt": "2026-12-28",
+    "source": "post/history-apollo-11-margaret-hamilton/index.md",
+    "sourceHash": "c24db11560bed7396af99f3b94c7a5f3492c318fc0727305355328d99f5af067",
+    "translation": "post/history-apollo-11-margaret-hamilton/index.ar.md",
+    "translationHash": "491e3c7d4dab8f768180156abbf11ea2a3346bf0f18765be23650bde8c12ae0e",
+    "scope": "Read the complete existing Arabic edition against the Japanese source and complete English edition; checked the chronology and attributions, AGC specifications, core-rope explanation, Executive/Waitlist distinction, 1202/1201 causes and restart behavior, Mermaid labels, source links, terminology, and section coverage. Localized the remaining standalone English source label.",
+    "urlTargetsMatch": true,
+    "mathBlocks": 0,
+    "mermaidBlocks": 1
+  },
+  "translationReview_de": {
+    "reviewer": "Codex (AI)",
+    "reviewedAt": "2026-12-28",
+    "source": "post/history-apollo-11-margaret-hamilton/index.md",
+    "sourceHash": "c24db11560bed7396af99f3b94c7a5f3492c318fc0727305355328d99f5af067",
+    "translation": "post/history-apollo-11-margaret-hamilton/index.de.md",
+    "translationHash": "1bbfad94f041435e78f615089a5814a7609fb1083b5dda6082a722a4f2442321",
+    "scope": "Read the complete German edition against the Japanese source and English edition; checked chronology, names, AGC capacities and timing, rope-memory manufacture, Executive/Waitlist scheduling, 1202/1201 alarm behavior, diagram, citations and technical terminology. Corrected chapter 4 heading from a claim of complete source code to an overview. The description was also corrected so it no longer implies that the repository contains the complete source code.",
+    "mathBlocks": 0,
+    "mermaidBlocks": 1,
+    "citationTargetsMatch": true
+  },
+  "translationReview_es": {
+    "reviewer": "Codex (AI)",
+    "reviewedAt": "2026-12-28",
+    "source": "post/history-apollo-11-margaret-hamilton/index.md",
+    "sourceHash": "c24db11560bed7396af99f3b94c7a5f3492c318fc0727305355328d99f5af067",
+    "translation": "post/history-apollo-11-margaret-hamilton/index.es.md",
+    "translationHash": "7e2392000cd4f0d7f91beafd4961968d62edaf623e13021ff099c42c4149b424",
+    "scope": "Read the complete Spanish edition against the Japanese source and complete English edition; checked chronology, names, AGC specifications, core-rope manufacturing, Executive/Waitlist distinction, 1202/1201 behavior, diagram, citations and terminology. Corrected the chapter 4 heading and description to describe an overview rather than the entirety of the source code.",
+    "mathBlocks": 0,
+    "mermaidBlocks": 1,
+    "citationTargetsMatch": true
+  },
+  "translationReview_fr": {
+    "reviewer": "Codex (AI)",
+    "reviewedAt": "2026-12-28",
+    "source": "post/history-apollo-11-margaret-hamilton/index.md",
+    "sourceHash": "c24db11560bed7396af99f3b94c7a5f3492c318fc0727305355328d99f5af067",
+    "translation": "post/history-apollo-11-margaret-hamilton/index.fr.md",
+    "translationHash": "61e9cdab4bdb122e162579722bf6e55e9a69bc2be42de75a90690a77ebf34000",
+    "scope": "Read the complete French edition against the Japanese source and complete English edition; checked chronology, names, AGC specifications, core-rope memory, Executive/Waitlist, alarm causes and handling, diagram, citations and terminology. Corrected the description overclaim, diagram punctuation, and crew-display wording.",
+    "mathBlocks": 0,
+    "mermaidBlocks": 1,
+    "citationTargetsMatch": true
+  },
+  "translationReview_hi": {
+    "reviewer": "Codex (AI)",
+    "reviewedAt": "2026-12-28",
+    "source": "post/history-apollo-11-margaret-hamilton/index.md",
+    "sourceHash": "c24db11560bed7396af99f3b94c7a5f3492c318fc0727305355328d99f5af067",
+    "translation": "post/history-apollo-11-margaret-hamilton/index.hi.md",
+    "translationHash": "7323d0fb1f248b7a7e8dcd936d570bd2e71c28de360c0c9f7c50c2a1f9fd6f1a",
+    "scope": "Read the complete Hindi edition against the Japanese source and complete English edition; checked chronology, people, AGC hardware and memory figures, fixed-memory manufacture, Executive/Waitlist behavior, 1202/1201 alarms, crew response, diagram labels, terminology and citations. The alarm-source label is localized.",
+    "mathBlocks": 0,
+    "mermaidBlocks": 1,
+    "citationTargetsMatch": true
+  },
+  "translationReview_id": {
+    "reviewer": "Codex (AI)",
+    "reviewedAt": "2026-12-28",
+    "source": "post/history-apollo-11-margaret-hamilton/index.md",
+    "sourceHash": "c24db11560bed7396af99f3b94c7a5f3492c318fc0727305355328d99f5af067",
+    "translation": "post/history-apollo-11-margaret-hamilton/index.id.md",
+    "translationHash": "e739c5ea89474d4ce560a99847371e039827d021a0ac8af04129563a8a3f1b0e",
+    "scope": "Read the complete Indonesian edition against the Japanese source and complete English edition; checked chronology, names, AGC specifications, core-rope manufacturing, Executive/Waitlist distinctions, 1202/1201 behavior, crew response, diagram, terminology and citations. Corrected the chapter 4 heading and description to describe an overview rather than all source code.",
+    "mathBlocks": 0,
+    "mermaidBlocks": 1,
+    "citationTargetsMatch": true
+  },
+  "translationReview_ko": {
+    "reviewer": "Codex (AI)",
+    "reviewedAt": "2026-12-28",
+    "source": "post/history-apollo-11-margaret-hamilton/index.md",
+    "sourceHash": "c24db11560bed7396af99f3b94c7a5f3492c318fc0727305355328d99f5af067",
+    "translation": "post/history-apollo-11-margaret-hamilton/index.ko.md",
+    "translationHash": "16c0321eb51d4ca20b82723cd923d0462ea87b50e6317d10f83257da66ffdac9",
+    "scope": "Read the complete Korean edition against the Japanese source and complete English edition; checked chronology, names, AGC hardware and memory figures, core-rope manufacture, Executive/Waitlist behavior, 1202/1201 causes and restart behavior, crew response, diagram, terminology and citations.",
+    "mathBlocks": 0,
+    "mermaidBlocks": 1,
+    "citationTargetsMatch": true
+  },
+  "translationReview_pt": {
+    "reviewer": "Codex (AI)",
+    "reviewedAt": "2026-12-28",
+    "source": "post/history-apollo-11-margaret-hamilton/index.md",
+    "sourceHash": "c24db11560bed7396af99f3b94c7a5f3492c318fc0727305355328d99f5af067",
+    "translation": "post/history-apollo-11-margaret-hamilton/index.pt.md",
+    "translationHash": "9a69fd6510edf291f5e9c82d0b96965939d6eacd07f0e6afdb453f5776e99e38",
+    "scope": "Read the complete Portuguese edition against the Japanese source and complete English edition; checked chronology, names, AGC specifications, core-rope manufacturing, Executive/Waitlist behavior, 1202/1201 causes and response, diagram labels, terms and citations.",
+    "mathBlocks": 0,
+    "mermaidBlocks": 1,
+    "citationTargetsMatch": true
+  },
+  "translationReview_ru": {
+    "reviewer": "Codex (AI)",
+    "reviewedAt": "2026-12-28",
+    "source": "post/history-apollo-11-margaret-hamilton/index.md",
+    "sourceHash": "c24db11560bed7396af99f3b94c7a5f3492c318fc0727305355328d99f5af067",
+    "translation": "post/history-apollo-11-margaret-hamilton/index.ru.md",
+    "translationHash": "ef4efab8500cb078200c1f538bcbd82d8005d2c2d1d67237e07e9bdd0761663f",
+    "scope": "Read the complete Russian edition against the Japanese source and complete English edition; checked chronology, people, AGC specifications, core-rope manufacture, Executive/Waitlist, alarm behavior and crew response, diagram, terminology and citations. Corrected the description to refer to digitized program listings rather than implying all AGC source code is included.",
+    "mathBlocks": 0,
+    "mermaidBlocks": 1,
+    "citationTargetsMatch": true
+  },
+  "translationReview_en": {
+    "reviewer": "Codex (AI)",
+    "reviewedAt": "2026-12-28",
+    "source": "post/history-apollo-11-margaret-hamilton/index.md",
+    "sourceHash": "c24db11560bed7396af99f3b94c7a5f3492c318fc0727305355328d99f5af067",
+    "translation": "post/history-apollo-11-margaret-hamilton/index.en.md",
+    "translationHash": "5cabd82e0b61fa38638660712917f6422d052ca2ac7d3121930a9acde97f4aee",
+    "scope": "Read the complete English edition against the Japanese source; checked chronology, attribution, AGC specifications and memory, core-rope manufacturing, Interpreter storage/time tradeoff, Executive/Waitlist distinction, 1202/1201 behavior, crew response, diagram, citations, terminology and section coverage. Reworded the description to make clear that the article presents an overview of digitized AGC program listings.",
+    "mathBlocks": 0,
+    "mermaidBlocks": 1,
+    "citationTargetsMatch": true
+  },
+  "translationReview_zh_cn": {
+    "reviewer": "Codex (AI)",
+    "reviewedAt": "2026-12-28",
+    "source": "post/history-apollo-11-margaret-hamilton/index.md",
+    "sourceHash": "c24db11560bed7396af99f3b94c7a5f3492c318fc0727305355328d99f5af067",
+    "translation": "post/history-apollo-11-margaret-hamilton/index.zh-cn.md",
+    "translationHash": "33359699d935f161eef20610feb201d421f00c6069f666f7270ca800bbbe1195",
+    "scope": "Read the complete Simplified Chinese edition against the Japanese source and English edition; checked chronology, names, AGC specifications, core-rope manufacturing, task scheduling, 1202/1201 behavior, crew response, diagrams, citations and terminology. Clarified source-code coverage as an overview and corrected source-line punctuation.",
+    "mathBlocks": 0,
+    "mermaidBlocks": 1,
+    "citationTargetsMatch": true
+  },
+  "translationReview_zh_tw": {
+    "reviewer": "Codex (AI)",
+    "reviewedAt": "2026-12-28",
+    "source": "post/history-apollo-11-margaret-hamilton/index.md",
+    "sourceHash": "c24db11560bed7396af99f3b94c7a5f3492c318fc0727305355328d99f5af067",
+    "translation": "post/history-apollo-11-margaret-hamilton/index.zh-tw.md",
+    "translationHash": "747df6f36bc703768dfb789962d7ac618750748f921dc3726a0b3557cf8f174f",
+    "scope": "Read the complete Traditional Chinese edition against the Japanese source and English edition; checked chronology, names, AGC specifications, core-rope manufacturing, task scheduling, 1202/1201 behavior, crew response, diagrams, citations and terminology. Clarified source-code coverage as an overview and corrected source-line punctuation.",
+    "mathBlocks": 0,
+    "mermaidBlocks": 1,
+    "citationTargetsMatch": true
+  },
+  "publication": {
+    "status": "pending",
+    "reason": "The article revisions have not yet been safely published and verified on the production site."
+  }
+}

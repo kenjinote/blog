@@ -1,0 +1,191 @@
+{
+  "date": "2026-12-28",
+  "reviewer": "Codex (AI)",
+  "kind": "ai",
+  "article": "post/history-apollo-11-margaret-hamilton",
+  "scope": "All 13 current editions; Markdown separator and heading structure; exact outbound URL set; isolated Hugo and browser render for all localized article routes; visual review of Japanese and English viewport and restart diagram.",
+  "findings": [
+    {
+      "issue": "A thematic separator written as --- directly after prose parsed that prose as a Setext heading, adding body text to the TOC in all editions.",
+      "fix": "Changed the four in-body separators in all 13 editions to *** while preserving front matter."
+    },
+    {
+      "issue": "Article chapter headings used h1 and subsection headings used h2, causing the theme TOC to omit chapter entries and restart numbering for each group.",
+      "fix": "Changed chapter headings to h2 and subsection headings to h3 across all 13 editions; the TOC now presents a single chapter sequence with nested subsections."
+    },
+    {
+      "issue": "The standalone label preceding the alarm-source citation remained in English in localized editions.",
+      "fix": "Localized the label in all 13 editions (for example, Arabic المصدر:, German Quelle:, and Chinese 来源：/來源：); English remains Source:."
+    },
+    {
+      "issue": "German rendered the chapter 4 title as if it claimed the complete Apollo 11 source code; Spanish used an emphatic “whole truth” wording.",
+      "fix": "German now says “an overview of the Apollo 11 source code”; Spanish now says “overview of the Apollo 11 source code,” matching the source and English heading."
+    },
+    {
+      "issue": "German and Spanish descriptions said or implied that the complete Apollo 11 source code was presented, while the article discusses two digitized program listings and an overview.",
+      "fix": "Both descriptions now say they provide an overview; the German and Spanish chapter 4 headings also use overview wording."
+    },
+    {
+      "issue": "French description overstated the available source-code scope; two diagram labels had awkward punctuation or phrasing.",
+      "fix": "Reworded the description as a high-level overview and corrected spacing and the label for the crew display."
+    },
+    {
+      "issue": "The Indonesian chapter 4 heading and description said the entire Apollo 11 source code was presented.",
+      "fix": "Both now describe an overview of the source code."
+    },
+    {
+      "issue": "The English description could be read as presenting the full AGC source code.",
+      "fix": "It now says the article provides an overview of the digitized AGC program listings."
+    },
+    {
+      "issue": "Simplified and Traditional Chinese descriptions/headings could imply a comprehensive source-code corpus, and their source-line punctuation contained an English period with an extra space.",
+      "fix": "Changed both to overview wording and normalized the source-line punctuation to Chinese typography."
+    }
+  ],
+  "structuralAudit": {
+    "editions": 13,
+    "chapterHeadingsPerEdition": 7,
+    "subsectionHeadingsPerEdition": 10,
+    "bodySeparatorCountPerEdition": 4,
+    "fencedBlocksPerEdition": 1,
+    "mermaidBlocksPerEdition": 1,
+    "uniqueOutboundUrlsPerEdition": 16,
+    "urlSetsMatchAcrossEditions": true
+  },
+  "verification": {
+    "hugo": "Hugo v0.139.0 extended --minify article-only build passed.",
+    "multilingual": "python scripts/check_multilingual.py .tmp/apollo-article-only-20261228/public passed: 120 pages; unique reciprocal hreflang and matching sidebar URLs.",
+    "browser": {
+      "tool": "scripts/check_reviewed_article_render.py",
+      "routes": 13,
+      "failed": 0,
+      "perRoute": "HTTP 200, one rendered Mermaid diagram, zero diagram or page errors, zero duplicate IDs after all corrections."
+    },
+    "visual": "Reviewed English and Japanese viewport and restart-diagram screenshots after the heading fix; TOC chapter order and nesting are correct."
+  },
+  "editionHashes": {
+    "index.ar.md": "491e3c7d4dab8f768180156abbf11ea2a3346bf0f18765be23650bde8c12ae0e",
+    "index.de.md": "1bbfad94f041435e78f615089a5814a7609fb1083b5dda6082a722a4f2442321",
+    "index.en.md": "5cabd82e0b61fa38638660712917f6422d052ca2ac7d3121930a9acde97f4aee",
+    "index.es.md": "7e2392000cd4f0d7f91beafd4961968d62edaf623e13021ff099c42c4149b424",
+    "index.fr.md": "61e9cdab4bdb122e162579722bf6e55e9a69bc2be42de75a90690a77ebf34000",
+    "index.hi.md": "7323d0fb1f248b7a7e8dcd936d570bd2e71c28de360c0c9f7c50c2a1f9fd6f1a",
+    "index.id.md": "e739c5ea89474d4ce560a99847371e039827d021a0ac8af04129563a8a3f1b0e",
+    "index.ko.md": "16c0321eb51d4ca20b82723cd923d0462ea87b50e6317d10f83257da66ffdac9",
+    "index.md": "c24db11560bed7396af99f3b94c7a5f3492c318fc0727305355328d99f5af067",
+    "index.pt.md": "9a69fd6510edf291f5e9c82d0b96965939d6eacd07f0e6afdb453f5776e99e38",
+    "index.ru.md": "ef4efab8500cb078200c1f538bcbd82d8005d2c2d1d67237e07e9bdd0761663f",
+    "index.zh-cn.md": "33359699d935f161eef20610feb201d421f00c6069f666f7270ca800bbbe1195",
+    "index.zh-tw.md": "747df6f36bc703768dfb789962d7ac618750748f921dc3726a0b3557cf8f174f"
+  },
+  "limitations": [
+    "Meaning and terminology still require a line-by-line cross-language review.",
+    "Production publication verification is pending."
+  ],
+  "arabicEditionReview": {
+    "reviewer": "Codex (AI)",
+    "reviewedAt": "2026-12-28",
+    "translationHash": "491e3c7d4dab8f768180156abbf11ea2a3346bf0f18765be23650bde8c12ae0e",
+    "scope": "Complete current Arabic text checked against the Japanese source and full English edition for meaning, terminology, chronology, hardware specifications, scheduler and alarm behavior, diagram, section coverage, and citations.",
+    "result": "No additional factual or technical mismatch found in this pass; the standalone source label was localized."
+  },
+  "germanEditionReview": {
+    "reviewer": "Codex (AI)",
+    "reviewedAt": "2026-12-28",
+    "translationHash": "1bbfad94f041435e78f615089a5814a7609fb1083b5dda6082a722a4f2442321",
+    "scope": "Complete German text reviewed against the Japanese source and complete English edition, including terminology, chronology, figures, links, alarms and diagram. The front-matter description was corrected to avoid implying a complete-source-code claim.",
+    "result": "Corrected heading overclaim; no further factual or technical mismatch found in this pass."
+  },
+  "spanishEditionReview": {
+    "reviewer": "Codex (AI)",
+    "reviewedAt": "2026-12-28",
+    "translationHash": "7e2392000cd4f0d7f91beafd4961968d62edaf623e13021ff099c42c4149b424",
+    "scope": "Complete Spanish text reviewed against the Japanese source and complete English edition for meaning, terminology, chronology, hardware details, scheduler and alarm behavior, diagram and citations.",
+    "result": "Corrected the overclaim in the chapter 4 heading and description; citation destinations match the other editions."
+  },
+  "frenchEditionReview": {
+    "reviewer": "Codex (AI)",
+    "reviewedAt": "2026-12-28",
+    "translationHash": "61e9cdab4bdb122e162579722bf6e55e9a69bc2be42de75a90690a77ebf34000",
+    "scope": "Complete French text reviewed against the Japanese source and complete English edition for meaning, terminology, chronology, hardware details, alarms, diagram, and citations.",
+    "result": "Corrected the overclaim and diagram wording; citation destinations match the other editions."
+  },
+  "hindiEditionReview": {
+    "reviewer": "Codex (AI)",
+    "reviewedAt": "2026-12-28",
+    "translationHash": "7323d0fb1f248b7a7e8dcd936d570bd2e71c28de360c0c9f7c50c2a1f9fd6f1a",
+    "scope": "Complete Hindi text reviewed against the Japanese source and complete English edition for meaning, terminology, chronology, hardware, alarms, diagram and citations.",
+    "result": "No material meaning or technical mismatch found in this pass."
+  },
+  "indonesianEditionReview": {
+    "reviewer": "Codex (AI)",
+    "reviewedAt": "2026-12-28",
+    "translationHash": "e739c5ea89474d4ce560a99847371e039827d021a0ac8af04129563a8a3f1b0e",
+    "scope": "Complete Indonesian text reviewed against the Japanese source and complete English edition for meaning, chronology, terminology, hardware, memory, scheduling, alarms, diagram, and citations.",
+    "result": "Corrected the source-code-scope overclaim; no other material mismatch found in this pass."
+  },
+  "koreanEditionReview": {
+    "reviewer": "Codex (AI)",
+    "reviewedAt": "2026-12-28",
+    "translationHash": "16c0321eb51d4ca20b82723cd923d0462ea87b50e6317d10f83257da66ffdac9",
+    "scope": "Complete Korean text reviewed against the Japanese source and complete English edition for meaning, terminology, chronology, AGC hardware, alarm behavior, diagram and citations.",
+    "result": "No material factual or technical mismatch found in this pass."
+  },
+  "portugueseEditionReview": {
+    "reviewer": "Codex (AI)",
+    "reviewedAt": "2026-12-28",
+    "translationHash": "9a69fd6510edf291f5e9c82d0b96965939d6eacd07f0e6afdb453f5776e99e38",
+    "scope": "Complete Portuguese edition reviewed against the Japanese source and complete English edition for meaning, terminology, chronology, hardware, alarm behavior, diagram and citations.",
+    "result": "No material factual or technical mismatch found in this pass."
+  },
+  "russianEditionReview": {
+    "reviewer": "Codex (AI)",
+    "reviewedAt": "2026-12-28",
+    "translationHash": "ef4efab8500cb078200c1f538bcbd82d8005d2c2d1d67237e07e9bdd0761663f",
+    "scope": "Complete Russian text reviewed against the Japanese source and complete English edition for meaning, chronology, technical terminology, memory figures, alarms, diagram and citations.",
+    "result": "Corrected the description overclaim; no other material mismatch found in this pass."
+  },
+  "englishEditionReview": {
+    "reviewer": "Codex (AI)",
+    "reviewedAt": "2026-12-28",
+    "translationHash": "5cabd82e0b61fa38638660712917f6422d052ca2ac7d3121930a9acde97f4aee",
+    "scope": "Complete English text reviewed against the Japanese source for meaning, attribution, chronology, hardware, interpreter, task scheduling, alarms, diagram, terminology and citations.",
+    "result": "Clarified description scope; no other material mismatch found in this pass."
+  },
+  "chineseEditionReviews": {
+    "zh-cn": {
+      "reviewer": "Codex (AI)",
+      "reviewedAt": "2026-12-28",
+      "translationHash": "33359699d935f161eef20610feb201d421f00c6069f666f7270ca800bbbe1195",
+      "scope": "Complete Simplified Chinese text compared with the Japanese source and complete English edition for chronology, terminology, hardware, alarms, diagram, and citations.",
+      "result": "Clarified overview scope and citation punctuation; no other material mismatch found."
+    },
+    "zh-tw": {
+      "reviewer": "Codex (AI)",
+      "reviewedAt": "2026-12-28",
+      "translationHash": "747df6f36bc703768dfb789962d7ac618750748f921dc3726a0b3557cf8f174f",
+      "scope": "Complete Traditional Chinese text compared with the Japanese source and complete English edition for chronology, terminology, hardware, alarms, diagram, and citations.",
+      "result": "Clarified overview scope and citation punctuation; no other material mismatch found."
+    }
+  },
+  "allTranslationsReviewed": {
+    "date": "2026-12-28",
+    "reviewer": "Codex (AI)",
+    "count": 12,
+    "translationHashes": {
+      "index.ar.md": "491e3c7d4dab8f768180156abbf11ea2a3346bf0f18765be23650bde8c12ae0e",
+      "index.de.md": "1bbfad94f041435e78f615089a5814a7609fb1083b5dda6082a722a4f2442321",
+      "index.en.md": "5cabd82e0b61fa38638660712917f6422d052ca2ac7d3121930a9acde97f4aee",
+      "index.es.md": "7e2392000cd4f0d7f91beafd4961968d62edaf623e13021ff099c42c4149b424",
+      "index.fr.md": "61e9cdab4bdb122e162579722bf6e55e9a69bc2be42de75a90690a77ebf34000",
+      "index.hi.md": "7323d0fb1f248b7a7e8dcd936d570bd2e71c28de360c0c9f7c50c2a1f9fd6f1a",
+      "index.id.md": "e739c5ea89474d4ce560a99847371e039827d021a0ac8af04129563a8a3f1b0e",
+      "index.ko.md": "16c0321eb51d4ca20b82723cd923d0462ea87b50e6317d10f83257da66ffdac9",
+      "index.pt.md": "9a69fd6510edf291f5e9c82d0b96965939d6eacd07f0e6afdb453f5776e99e38",
+      "index.ru.md": "ef4efab8500cb078200c1f538bcbd82d8005d2c2d1d67237e07e9bdd0761663f",
+      "index.zh-cn.md": "33359699d935f161eef20610feb201d421f00c6069f666f7270ca800bbbe1195",
+      "index.zh-tw.md": "747df6f36bc703768dfb789962d7ac618750748f921dc3726a0b3557cf8f174f"
+    },
+    "scope": "Meaning, terminology, chronology, AGC specifications, rope-memory implementation, Executive/Waitlist behavior, 1202/1201 alarm causes and recovery, crew decisions, diagram labels, and citation targets."
+  }
+}

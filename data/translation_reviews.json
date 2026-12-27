@@ -97523,6 +97523,126 @@
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/grovers-algorithm-quantum-search/ai-review.json",
       "evidenceHash": "5312f2e61d35d854d89778a36809749d0ec9f7820e38a24aaaaa6b4a45423638"
+    },
+    "post/history-apollo-11-margaret-hamilton/index.ar.md": {
+      "source": "post/history-apollo-11-margaret-hamilton/index.md",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "8b39872c2b164558605a88f490cdd5b0072407cccb8317199c4229bffff6b790",
+      "translationHash": "0b5546b7482ce7a4df893767d5af81e5f661b6b8728815a99f452871060b4573",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/history-apollo-11-margaret-hamilton/review.json",
+      "evidenceHash": "cc764d9dc8ba0dac670251a91a3b043c9f7a7565718f8a2f4f80076dc34a5149"
+    },
+    "post/history-apollo-11-margaret-hamilton/index.de.md": {
+      "source": "post/history-apollo-11-margaret-hamilton/index.md",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "8b39872c2b164558605a88f490cdd5b0072407cccb8317199c4229bffff6b790",
+      "translationHash": "c587db008503c1af11d5271c63ddba51827a9337ab4ebcd2bfcff1e3214edfa6",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/history-apollo-11-margaret-hamilton/review.json",
+      "evidenceHash": "e8eafd100bef499dc8ca9944f314f365c6229948e86f095e3a8dae44e3f73645"
+    },
+    "post/history-apollo-11-margaret-hamilton/index.en.md": {
+      "source": "post/history-apollo-11-margaret-hamilton/index.md",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "8b39872c2b164558605a88f490cdd5b0072407cccb8317199c4229bffff6b790",
+      "translationHash": "c077c86a15b2800c0f873819df6716172b6fe3b31db579721195f78fa45ea8a8",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/history-apollo-11-margaret-hamilton/review.json",
+      "evidenceHash": "e69bd966550ed5beb925ade8f5a8ab0663e1410d4ea6c2f6e9f899461a8148a2"
+    },
+    "post/history-apollo-11-margaret-hamilton/index.es.md": {
+      "source": "post/history-apollo-11-margaret-hamilton/index.md",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "8b39872c2b164558605a88f490cdd5b0072407cccb8317199c4229bffff6b790",
+      "translationHash": "b76a8c5efdbb52123d4154208c13c1d22009d5d5ebeec907e29bc05932380480",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/history-apollo-11-margaret-hamilton/review.json",
+      "evidenceHash": "ea74c82a54d7d8815e01cb4edcd02a9485efae6703ce911e08b88a55b5eefb36"
+    },
+    "post/history-apollo-11-margaret-hamilton/index.fr.md": {
+      "source": "post/history-apollo-11-margaret-hamilton/index.md",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "8b39872c2b164558605a88f490cdd5b0072407cccb8317199c4229bffff6b790",
+      "translationHash": "672ecbac252091e99324aadf53088e604655d294b5b7a0d89f400572a6476105",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/history-apollo-11-margaret-hamilton/review.json",
+      "evidenceHash": "464ffe2ed182065f4833f11e53aaa4620d7b5f863e086be9fa2ab9056b4bf964"
+    },
+    "post/history-apollo-11-margaret-hamilton/index.hi.md": {
+      "source": "post/history-apollo-11-margaret-hamilton/index.md",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "8b39872c2b164558605a88f490cdd5b0072407cccb8317199c4229bffff6b790",
+      "translationHash": "5f8117725ea9314f790b683bd05c905c7ee4451f242e35068d61cf4fdb2a702c",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/history-apollo-11-margaret-hamilton/review.json",
+      "evidenceHash": "0c84fbd6cbb672d55b12914efdfb68152a12df837f627c8b95665d897685cb0b"
+    },
+    "post/history-apollo-11-margaret-hamilton/index.id.md": {
+      "source": "post/history-apollo-11-margaret-hamilton/index.md",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "8b39872c2b164558605a88f490cdd5b0072407cccb8317199c4229bffff6b790",
+      "translationHash": "7ba0fa924f08aff0de24d43e15778cc3dc99f57220e15cfd4be68f05b5ffe40d",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/history-apollo-11-margaret-hamilton/review.json",
+      "evidenceHash": "269012651c99866ee9e4f3b036506f6a5a6855a05a5160062ea2abb956e66c20"
+    },
+    "post/history-apollo-11-margaret-hamilton/index.ko.md": {
+      "source": "post/history-apollo-11-margaret-hamilton/index.md",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "8b39872c2b164558605a88f490cdd5b0072407cccb8317199c4229bffff6b790",
+      "translationHash": "abd931f8107c5625bd8376a0f97df55ac0f07b20e3523dc172276deca3880d7a",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/history-apollo-11-margaret-hamilton/review.json",
+      "evidenceHash": "b00d71dd82f8757015d2574387fac4e6bae8ffab792bb1c86d5585586c7084cf"
+    },
+    "post/history-apollo-11-margaret-hamilton/index.pt.md": {
+      "source": "post/history-apollo-11-margaret-hamilton/index.md",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "8b39872c2b164558605a88f490cdd5b0072407cccb8317199c4229bffff6b790",
+      "translationHash": "558de4358c1d2529b513866ea526e4f6d153e7d586a0621bdfd565a5cc0827f6",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/history-apollo-11-margaret-hamilton/review.json",
+      "evidenceHash": "ed4bb1159a8b11059fb2dcb75d1760cbad02c09e4004624d2cb48c951ac220df"
+    },
+    "post/history-apollo-11-margaret-hamilton/index.ru.md": {
+      "source": "post/history-apollo-11-margaret-hamilton/index.md",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "8b39872c2b164558605a88f490cdd5b0072407cccb8317199c4229bffff6b790",
+      "translationHash": "7f383b1fd431ba76fcb3cc425e7430a9b56a152c677e870abea52cbbdc51da95",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/history-apollo-11-margaret-hamilton/review.json",
+      "evidenceHash": "a647ee741aa6cdd7cbbd22d5ba8d651e3a19808a9a7044ec8863d3869ab4eded"
+    },
+    "post/history-apollo-11-margaret-hamilton/index.zh-cn.md": {
+      "source": "post/history-apollo-11-margaret-hamilton/index.md",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "8b39872c2b164558605a88f490cdd5b0072407cccb8317199c4229bffff6b790",
+      "translationHash": "61072bacbe02c0522b9390b095fa1dff4ac95c8cb221b6a2cc575a4479b75aba",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/history-apollo-11-margaret-hamilton/review.json",
+      "evidenceHash": "996e3594f6160435549e5f4ace944831a6a2f15df6c8806609e19c4df65b0cba"
+    },
+    "post/history-apollo-11-margaret-hamilton/index.zh-tw.md": {
+      "source": "post/history-apollo-11-margaret-hamilton/index.md",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "8b39872c2b164558605a88f490cdd5b0072407cccb8317199c4229bffff6b790",
+      "translationHash": "e2e574ad04fb66a63bdea2ec685171192103cc1701a04fe1872121c1be7aed92",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/history-apollo-11-margaret-hamilton/review.json",
+      "evidenceHash": "933daaedba88044b73084d38618a17c1823896f20a1be1c1327537ab5a8c9edd"
     }
   },
   "updatedAt": "2026-12-22"

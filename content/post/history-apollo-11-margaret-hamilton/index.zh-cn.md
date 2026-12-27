@@ -1,150 +1,125 @@
 ---
 title: "指引人类登月的代码：玛格丽特·汉密尔顿与阿波罗11号的软件工程"
 date: "2026-09-24T19:44:38+09:00"
-description: "1969年，阿波罗11号成功实现了人类首次登月。在其背后，是玛格丽特·汉密尔顿及其团队开发的强大软件。我们将深入解析为现代软件工程奠定基础的她的功绩，以及阿波罗制导计算机（AGC）源代码的全貌。"
+description: "1969年，阿波罗11号成功实现了人类首次登月。在其背后，是玛格丽特·汉密尔顿及其团队开发的强大软件。我们将深入解析为现代软件工程奠定基础的她的功绩，以及阿波罗制导计算机（AGC）源代码概览。"
 slug: "history-apollo-11-margaret-hamilton"
 categories: ["history"]
 tags: ["apollo", "margaret-hamilton", "software-engineering"]
 image: "eyecatch.jpg"
 ---
 
-# 1. 简介：前所未有的登月挑战
+## 1. 简介：前所未有的登月挑战
 
-1969年7月20日，阿波罗11号在静海着陆，[尼尔·阿姆斯特朗](/zh-cn/p/biography-neil-armstrong/)船长成为首位踏上月球的人类。这一历史性壮举不仅是火箭工程、材料科学和天体力学等硬件进步的结晶，也是当时极具创新性的“软件”的胜利。
+1969年7月20日（美国东部夏令时），阿波罗11号登月舱在静海着陆，指令长尼尔·阿姆斯特朗迈出了月面第一步。[NASA任务记录](https://nssdc.gsfc.nasa.gov/planetary/lunar/apollo11info.html)记载了着陆和舱外活动。
 
-在软件开发的核心位置，是麻省理工学院（MIT）仪器实验室负责指挥阿波罗制导计算机（Apollo Guidance Computer，简称AGC）软件开发的**玛格丽特·汉密尔顿（Margaret Hamilton）**。在那个计算机从占据整个房间的真空管庞然大物刚刚开始使用晶体管实现小型化的时代，内存容量微乎其微，计算速度也远远落后于现代智能手机。
+阿波罗制导计算机（AGC）负责引导登月舱和指令舱，并采用了当时相对新兴的集成电路技术。玛格丽特·汉密尔顿在MIT仪器实验室领导飞行软件开发；这项工作由包括她和同事在内的更大团队完成。[MIT](https://news.mit.edu/2026/margaret-hamilton-computing-pioneer-dies-1007) [计算机历史博物馆](https://computerhistory.org/profile/margaret-hamilton/?key=margaret-hamilton) [NASA计算机史](https://www.nasa.gov/wp-content/uploads/static/history/computers/Ch2-5.html)
 
-本文将通过数千字的篇幅，深入探讨指引阿波罗11号登月的“AGC源代码”中令人惊叹的技术细节，以及玛格丽特·汉密尔顿在创立我们今天习以为常的“软件工程”概念方面的卓越贡献。
+本文介绍AGC、飞行软件，以及汉密尔顿和同事们的工作。汉密尔顿推动软件开发获得工程工作的认可，阿波罗团队则在实践中建立了相关方法。[IEEE Computer Society](https://www.computer.org/publications/tech-news/events/what-to-know-about-the-scientist-who-invented-the-term-software-engineering)
 
----
+***
 
-# 2. 什么是阿波罗制导计算机（AGC）
+## 2. 什么是阿波罗制导计算机（AGC）
 
-为了使阿波罗计划取得成功，一个能够控制太空姿态、计算轨道并自动辅助月面着陆的系统是必不可少的。虽然可以通过与地球上的大型计算机通信来获取指令，但考虑到通信延迟和中断的风险，飞船内必须配备一台自主型计算机。这就是**阿波罗制导计算机（AGC）**。
+阿波罗的制导、导航与控制系统利用传感器等信息计算飞船的位置和速度，并在需要时向推进系统发送控制信号。地面站通过无线电发送指令和数据，同时接收飞船遥测信息。为在飞船上进行实时处理和时间敏感的控制，指令舱和登月舱各装有一台AGC。[NASA《阿波罗新闻参考资料》](https://www.nasa.gov/wp-content/uploads/static/history/alsj/LM08_Guidance-Navigation-Control_ppGN1-48.pdf#page=41)
 
-## 硬件限制与独特的架构
+### 硬件限制与独特的架构
 
 AGC是最早大量采用集成电路（IC）的计算机之一。以现代标准来看，其配置极其简陋。
 
-- **时钟频率**: 2.048 MHz
-- **RAM (可擦写内存)**: 2,048字（1字 = 16位，实际仅约4KB）
+- **时钟频率**: 1.024 MHz（主振荡器频率：2.048 MHz）
+- **RAM (可擦写内存)**: 2,048字（每个16位字包含15个数据位和1个奇校验位；总计约4 KiB）
 - **ROM (固定内存)**: 36,864字（约72KB）
 - **重量**: 约32kg
+[AGC规格和NASA计算机史](https://www.nasa.gov/wp-content/uploads/static/history/computers/Ch2-5.html)
 
 在这样有限的资源下，AGC必须同时处理实时的轨道计算、推进器控制、显示器绘制以及来自宇航员的输入。
 
-## 磁芯绳内存：物理编织的代码
+### 磁芯绳内存：物理编织的代码
 
-AGC最具特色的技术之一是用于存储程序的ROM——**“磁芯绳内存（Core Rope Memory）”**。
-它的原理是通过导线是否穿过磁芯（1或0）来表示数据。熟练的女工们（被称为“Little Old Ladies”）使用类似巨大织布机的设备，字面意义上地将0和1的比特流“手工编织”进去。
-程序一旦编织完成就被物理固定，即使在充满辐射和恶劣太空环境中，数据丢失（比特翻转）的风险也极低，具有极高的可靠性。然而，一旦完成，修复Bug就变得极其困难，因此对软件的完美度要求极高。
+Raytheon的熟练工人手工穿引导线。AGC项目参与者后来回忆，一些工程师把这些女工称为“Little Old Ladies”。 [MIT AGC conference recording](https://infinite.mit.edu/video/apollo-guidance-computer-project-mit-conference-series-part-3-11302001/)
 
----
+固定内存中的软件必须在任务数月前交付，以便制造和测试磁芯绳。封装后的模块很难修改，需要重新布线；不过，在制造完成前发现的错误可以在工厂修正。因此，修改困难促使团队尽早验证软件，但并不意味着软件字面上必须或能够达到绝对完美。[NASA太空计算史资料](https://ntrs.nasa.gov/api/citations/19880069935/downloads/19880069935_Optimized.pdf#page=47)
+***
 
-# 3. 玛格丽特·汉密尔顿：软件工程之母
+## 3. 玛格丽特·汉密尔顿与软件工程
 
-玛格丽特·汉密尔顿最初主修数学和哲学。20世纪60年代初，她在爱德华·洛伦兹的指导下参与了天气预报软件的开发，随后加入MIT林肯实验室，参与了SAGE（防空系统）的开发。1965年，她被任命为阿波罗计划软件开发团队的负责人。
+汉密尔顿在厄尔汉姆学院学习数学，并于1958年获得学士学位。之后，她在MIT与爱德华·洛伦兹合作开发天气预报软件，并于1961年起参与林肯实验室的SAGE项目。她于1965年以程序员身份加入阿波罗项目，后来领导载人任务的飞行软件团队。[MIT](https://news.mit.edu/2026/margaret-hamilton-computing-pioneer-dies-1007)和[Computer History Museum](https://computerhistory.org/profile/margaret-hamilton/?key=margaret-hamilton)。
 
-## “软件工程”一词的诞生
+### 汉密尔顿与软件工程的认可
 
-当时，软件开发并未被视为一门“科学”或“工程”。虽然硬件开发有严格的设计方法和测试流程，但软件被认为是被称为“编码员”的人们临时编写的东西。
+在阿波罗计划早期，软件开发尚未获得与硬件工程同等的职业认可。汉密尔顿后来回忆，她的团队为实时飞行软件开发了方法和工具。这段经历促使她主张应将软件开发视为工程工作并给予相应认可。[IEEE Computer Society](https://www.computer.org/publications/tech-news/events/what-to-know-about-the-scientist-who-invented-the-term-software-engineering)。
 
-汉密尔顿深刻认识到，在像阿波罗计划这样关乎人命和国家威望的任务中，软件的Bug是不可容忍的。她将与硬件工程同等严格的测试方法、版本控制和质量保证流程引入到软件开发中。她亲自提出了<strong>“软件工程”</strong>一词，使软件开发确立为一门正当的工程学科。
+汉密尔顿主张软件开发应作为工程学科获得认可。她解释说，自己开始使用“软件工程”一词，是为了将这项工作与硬件工程区分开，并争取应有的认可。阿波罗飞行软件的方法和工具由更大的团队共同开发。[IEEE Computer Society](https://www.computer.org/publications/tech-news/events/what-to-know-about-the-scientist-who-invented-the-term-software-engineering)。
 
-在一张著名的照片中，她站在堆积如山的阿波罗源代码打印件旁。那一摞和她身高差不多的纸张，正是她们一行一行编写、反复验证的心血结晶。
+一张广为人知的照片中，汉密尔顿站在一摞阿波罗软件打印稿旁边。这张照片让人看到飞行软件开发所涉及的大量文档工作。
 
----
+***
 
-# 4. 阿波罗11号源代码全貌
+## 4. 阿波罗11号源代码概览
 
-2003年，MIT的研究人员将阿波罗11号的源代码（修订版Comanche 55）数字化，目前已在GitHub上公开。阅读这段代码，我们可以深刻体会到当时工程师们非凡的智慧与远见。
+指令舱程序Comanche 055和登月舱程序Luminary 099的源代码由Virtual AGC与MIT Museum参与数字化，并发布在GitHub上。这些转录文本展现了当时工程师的工作方法与实际解决方案。[阿波罗11号AGC源代码仓库](https://github.com/chrislgarry/Apollo-11)。
 
-## AGC汇编的结构
+### AGC汇编语言与Interpreter
 
-AGC的代码是用被称为“AGC汇编语言”的专属语言编写的。为了极度节省有限的内存，指令集被高度优化。此外，为了简化数学上的向量和矩阵计算，还实现了一个类似虚拟机的机制，称为解释器（Interpreter）。这使得用简短的代码编写复杂的导航计算成为可能。
+AGC除汇编语言外，还使用了MIT开发的高级解释型语言。Interpreter通过基本子程序调用链执行这些指令，因此可以紧凑地描述向量和矩阵等运算。与直接编写机器码相比，这种方式节省存储空间，但执行时间更长。[NASA计算机史](https://www.nasa.gov/wp-content/uploads/static/history/computers/Ch2-6.html)
 
-## 基于优先级的任务调度（Executive Program）
+### Executive与Waitlist调度
 
-AGC软件设计中最具革命性的一点是引入了实时操作系统（RTOS）概念，即<strong>“异步执行程序（Asynchronous Executive）”</strong>。
+AGC的Executive和Waitlist分别协调不同类型的工作。Executive按照预先设定的优先级管理最多七个等待中的job，并运行优先级最高的job。Waitlist管理近期最多六个按时间安排的task；到达执行时刻时，task会中断紧急程度较低的job。[AGC Executive/Waitlist技术备忘录](https://www.ibiblio.org/apollo/Documents/dg_memo_88.pdf#page=3)
 
-这个系统可以说是现代OS任务调度器的雏形，每个任务都被分配了“优先级”。
+### 错误处理与重启机制（BAILOUT功能）
 
-```mermaid
-graph TD
-    A["接收输入数据 (传感器, 雷达等)"] --> B{"任务优先级判定"}
-    B -- "高优先级 (着陆控制, 姿态控制)" --> C["添加至立即执行队列"]
-    B -- "低优先级 (UI显示, 后台处理)" --> D["添加至等待队列"]
-    C --> E["执行任务 (分配CPU)"]
-    D --> F{"资源是否充足?"}
-    F -- "是" --> E
-    F -- "否 (过载状态)" --> G["丢弃低优先级任务并重启 (触发警报)"]
-```
+发生过载时，重启处理会重新初始化计算机，并从执行流程中预先设定的重启点恢复选定程序。这样，必要工作可以继续，而导致过载的任务不会再次启动。
 
-在有限的CPU周期内，按顺序处理所有任务是来不及的。因此，汉密尔顿的团队设计了一种架构，允许更重要的任务（如着陆推进器的控制）中断并优先于次要任务（如宇航员显示器的更新）执行。
+来源：[NASA Apollo 11 Lunar Surface Journal, Program Alarms](https://history.nasa.gov/wp-content/uploads/static/history/alsj/a11/a11.1201-pa.html)。
 
-## 错误处理与重启机制（BAILOUT功能）
+## 5. 阿波罗11号程序警报：1202与1201
 
-此外，她们还内置了当系统过载时的故障安全机制<strong>“BAILOUT（紧急逃生）”</strong>。
-当计算机面临无法处理的任务量时，与其让整个系统崩溃，不如保存当前状态并自动重启，仅恢复高优先级的任务继续执行。这一远见卓识后来在阿波罗11号面临绝境时拯救了整个任务。
+最终下降过程中，AGC先显示1202程序警报，随后又显示1201。两者都表示Executive无法分配所需的内存区域。
 
----
+### 警报原因
 
-# 5. 命运的“1202”与“1201”程序警报
+交会雷达模式开关设置错误，使AGC反复安排处理实际上并不存在的雷达数据的job。可用的core set耗尽后触发了1202警报。之后，一项请求无法获得所需的VAC区域，触发了1201。这些警报不是CPU使用率读数。
 
-1969年7月20日，正当阿波罗11号登月舱（鹰号）开始向月面下降时，发生了一件历史性事件。
-在着陆前约3分钟，高度约9,000米处，AGC显示器上闪烁出**“1202”**程序警报。紧接着又响起了**“1201”**警报。
+### 重启处理与机组响应
 
-## 绝命危机与硬件异常
-
-宇航员阿姆斯特朗、奥尔德林以及休斯顿的控制室险些陷入恐慌。警报的含义是“执行程序溢出”，即“计算机处理能力达到极限，任务溢出”的致命警告。
-原因是硬件设置错误。交会对接雷达（与指令舱对接时使用的雷达）的开关处于错误位置，雷达每秒向AGC发送数千次无意义的中断信号。CPU使用率瞬间飙升至100%。
-
-## 软件拯救世界的瞬间
-
-通常情况下，如果这种异常中断持续，计算机会死机或崩溃，登月舱将失控坠毁在月面上，或者被迫紧急中止（Abort）。
-
-然而，玛格丽特·汉密尔顿团队设计的软件发挥了完美的功效。
+每次警报发生后，AGC都会重新启动并初始化，然后从预先设定的重启点恢复选定程序。造成问题的雷达job不会再次启动。负责准备警报代码表的杰克·加曼识别出1202并建议继续下降；史蒂夫·贝尔斯给出了“Go”指令。 [NASA Apollo 11 Lunar Surface Journal, Program Alarms](https://history.nasa.gov/wp-content/uploads/static/history/alsj/a11/a11.1201-pa.html).
 
 ```mermaid
 sequenceDiagram
-    participant R as "交会对接雷达"
-    participant A as "AGC (硬件)"
-    participant E as "执行程序 (OS/调度器)"
-    participant D as "着陆控制任务 (高优先级)"
+    participant R as "交会雷达"
+    participant A as "AGC"
+    participant E as "Executive"
+    participant S as "重启处理"
+    participant D as "制导与机组显示"
 
-    R->>A: "大量发送无效脉冲信号 (噪音)"
-    A->>E: "雷达处理任务的中断请求蜂拥而至"
-    E->>E: "任务队列溢出，检测到过载"
-    E->>A: "触发 1202 / 1201 程序警报"
-    E->>E: "软件重启 (BAILOUT)"
-    E->>D: "舍弃低优先级，仅重新调度高优先级着陆控制任务"
-    D->>A: "继续安全登月"
+    R->>A: "开关设置错误导致雷达数据job重复安排"
+    A->>E: "job请求占用core set直到没有空闲项"
+    E->>A: "无可用core set：触发1202"
+    E->>A: "后续VAC请求无空闲区域：触发1201"
+    A->>S: "AGC重新启动并初始化"
+    S->>D: "恢复选定程序，不再启动致因雷达job"
+    D->>A: "恢复制导和机组显示"
 ```
 
-1202警报并非宣告计算机“死亡”，而是**系统发出的可靠报告：“已丢弃不必要的任务，将所有资源倾注于重要的着陆控制并重启”**。
-控制室的工程师（杰克·加曼和史蒂夫·贝尔斯）瞬间明白这是故障安全机制在起作用，并下达了“Go（继续着陆）”的决定。
-
-结果，鹰号安全着陆在月面上。阿姆斯特朗船长那句历史性名言“休斯顿，这里是静海基地。鹰已着陆”传回了地球。
-
----
-
-# 6. 对现代软件开发的影响
+## 6. 对现代软件开发的影响
 
 阿波罗11号的代码留给我们的，不仅仅是登月这一事实。
 
-## 异步处理与故障安全设计的先驱
-汉密尔顿等人实现的异步任务处理和异常时的渐进式功能降级（Graceful Degradation）概念，直接影响了现代航空管制系统、医疗设备、自动驾驶汽车，甚至云基础设施中微服务的设计。
-建立在“意外错误必然发生”前提下，“不让系统宕机并维持重要功能”的设计理念，构成了现代SRE（站点可靠性工程）的核心。
+### 异步处理与故障安全设计的先驱
 
-## 开源与社区反响
-2016年阿波罗11号源代码上传至GitHub时，引发了全世界程序员的狂热。代码中保留了反映当时开发者幽默感和人情味的注释（例如祈求宇航员“拜托别做傻事”的注释，以及引用莎士比亚的名言等），让现代工程师们深受感动。
+NASA在2003年的公告中，将汉密尔顿团队采用的异步软件、优先级调度、端到端测试和人在决策环节中的参与，称为现代可靠软件设计的基础。这些例子说明了如何在资源受限时管理任务，但不能证明它们与每种现代系统都有直接传承关系。[NASA公告](https://history.nasa.gov/wp-content/uploads/static/history/alsj/a11/a11Hamilton.html)。
 
----
+### 开源与社区反响
 
-# 7. 结论：改写宇宙的女性及其遗产
+这些代码在克里斯·加里的GitHub仓库于2016年引起更多关注之前，就已在线公开。文件中有一些幽默的名称和注释，例如BURN_BABY_BURN，以及一段莎士比亚引文。[Virtual AGC常见问题](https://www.ibiblio.org/apollo/faq.html)和[Apollo 11代码仓库](https://github.com/chrislgarry/Apollo-11)。
 
-玛格丽特·汉密尔顿不仅编写了代码，更是创造了“软件工程”这一范式本身。
-2016年，巴拉克·奥巴马总统为表彰她的功绩，授予她美国平民最高荣誉“总统自由勋章”。
+***
 
-阿波罗11号的AGC源代码，在仅几KB的内存中，编织了人类的智慧、远见以及克服失败的顽强意志，是人类历史上最美的代码之一。
-在我们日常使用的智能手机和互联网背后，玛格丽特·汉密尔顿在挑战月球时创造的“软件工程”精神，依然在真切地跳动着。
+## 7. 结语：汉密尔顿的工作与遗产
+
+汉密尔顿领导了阿波罗机载飞行软件开发团队，并推动软件开发获得工程工作的认可。许多工程师和研究人员都为阿波罗的方法及软件工程的发展作出了贡献。[IEEE Computer Society](https://www.computer.org/publications/tech-news/events/what-to-know-about-the-scientist-who-invented-the-term-software-engineering)
+
+2016年，巴拉克·奥巴马总统向她颁发了总统自由勋章，这是美国最高的平民荣誉。[白宫公告](https://obamawhitehouse.archives.gov/the-press-office/2016/11/16/president-obama-names-recipients-presidential-medal-freedom/)
+
+阿波罗11号AGC拥有36,864个固定存储字和2,048个可擦写存储字。在这些资源限制下设计并测试飞行软件的历史，体现了汉密尔顿、同事和许多其他参与者为实时运行所作的协作。[NASA的AGC规格](https://ntrs.nasa.gov/api/citations/19700015154/downloads/19700015154.pdf?attachment=true#page=29)

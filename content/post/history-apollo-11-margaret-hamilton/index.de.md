@@ -1,150 +1,125 @@
 ---
 title: "Der Code, der die Menschheit zum Mond führte: Margaret Hamilton und die Softwareentwicklung von Apollo 11"
 date: "2026-09-24T19:44:38+09:00"
-description: "Im Jahr 1969 führte Apollo 11 die erste erfolgreiche bemannte Mondlandung durch. Dahinter stand robuste Software, entwickelt von Margaret Hamilton und ihrem Team. Wir erklären ihre Errungenschaften, die den Grundstein für die moderne Softwareentwicklung legten, sowie den vollständigen Quellcode des Apollo Guidance Computer (AGC)."
+description: "Im Jahr 1969 führte Apollo 11 die erste erfolgreiche bemannte Mondlandung durch. Dahinter stand robuste Software, entwickelt von Margaret Hamilton und ihrem Team. Wir erklären ihre Errungenschaften, die den Grundstein für die moderne Softwareentwicklung legten, sowie einen Überblick über den Quellcode des Apollo Guidance Computer (AGC)."
 slug: "history-apollo-11-margaret-hamilton"
 categories: ["history"]
 tags: ["apollo", "margaret-hamilton", "software-engineering"]
 image: "eyecatch.jpg"
 ---
 
-# 1. Einleitung: Die beispiellose Herausforderung der Mondlandung
+## 1. Einleitung: Die beispiellose Herausforderung der Mondlandung
 
-Am 20. Juli 1969 landete Apollo 11 im Meer der Ruhe und Kommandant [Neil Armstrong](/de/p/biography-neil-armstrong/) betrat als erster Mensch den Mond. Diese historische Meisterleistung war das Ergebnis hardwaretechnischer Fortschritte in Raketentechnik, Materialwissenschaft und Himmelsmechanik sowie ein Triumph der für damalige Verhältnisse äußerst innovativen "Software".
+Am 20. Juli 1969 (Eastern Daylight Time) landete die Mondfähre von Apollo 11 im Meer der Ruhe; Kommandant Neil Armstrong setzte den ersten Schritt auf die Mondoberfläche. Die [NASA-Missionsdaten](https://nssdc.gsfc.nasa.gov/planetary/lunar/apollo11info.html) dokumentieren Landung und Außeneinsatz.
 
-Im Zentrum dieser Softwareentwicklung stand **Margaret Hamilton**, die die Softwareentwicklung für den Apollo Guidance Computer (AGC) am Instrumentation Laboratory des MIT (Massachusetts Institute of Technology) leitete. Computer bestanden damals aus Röhren, die riesige Räume füllten, und die Miniaturisierung durch Transistoren hatte gerade erst begonnen. Die Speicherkapazität war winzig und die Rechengeschwindigkeit im Vergleich zu modernen Smartphones unvorstellbar langsam.
+Der Apollo Guidance Computer (AGC) war ein Bordcomputer zur Führung von Mond- und Kommandofähre und nutzte damals neue integrierte Schaltungen. Margaret Hamilton leitete am Instrumentation Laboratory des MIT die Entwicklung der Flugsoftware; umgesetzt wurde sie von einem Team, zu dem Hamilton und ihre Kolleginnen und Kollegen gehörten. [MIT](https://news.mit.edu/2026/margaret-hamilton-computing-pioneer-dies-1007) [Computer History Museum](https://computerhistory.org/profile/margaret-hamilton/?key=margaret-hamilton) [NASA-Computergeschichte](https://www.nasa.gov/wp-content/uploads/static/history/computers/Ch2-5.html)
 
-In diesem Artikel werden wir uns eingehend mit den erstaunlichen technischen Details des "AGC-Quellcodes", der Apollo 11 zum Mond führte, und den Errungenschaften von Margaret Hamilton befassen, die das Konzept des "Software Engineering", das wir heute für selbstverständlich halten, ins Leben gerufen hat.
+Dieser Artikel behandelt den Aufbau des AGC, seine Flugsoftware und die Arbeit Hamiltons und ihres Teams. Hamilton setzte sich dafür ein, Softwareentwicklung als Ingenieurarbeit anzuerkennen; das Apollo-Team entwickelte entsprechende Verfahren in der Praxis. [IEEE Computer Society](https://www.computer.org/publications/tech-news/events/what-to-know-about-the-scientist-who-invented-the-term-software-engineering)
 
----
+***
 
-# 2. Was ist der Apollo Guidance Computer (AGC)?
+## 2. Was ist der Apollo Guidance Computer (AGC)?
 
-Um das Apollo-Programm zum Erfolg zu führen, war ein System unerlässlich, das die Lage im Weltraum steuert, Flugbahnen berechnet und die Mondlandung automatisch unterstützt. Zwar hätte man mit Großrechnern auf der Erde kommunizieren können, um Anweisungen zu erhalten, aber aufgrund der Risiken von Kommunikationsverzögerungen (Lags) und -ausfällen war es notwendig, einen autonomen Computer an Bord des Raumschiffs zu haben. Das war der **Apollo Guidance Computer (AGC)**.
+Das Apollo-System für Führung, Navigation und Steuerung ermittelte anhand von Sensordaten die Position und Geschwindigkeit des Raumschiffs und gab bei Bedarf Steuersignale an die Antriebe aus. Bodenstationen übermittelten per Funk Befehle und Daten und empfingen Telemetrie aus dem Raumschiff. Für die Echtzeitverarbeitung und zeitkritische Steuerung an Bord gab es je einen AGC in der Kommando- und in der Mondfähre. [NASA Apollo News Reference](https://www.nasa.gov/wp-content/uploads/static/history/alsj/LM08_Guidance-Navigation-Control_ppGN1-48.pdf#page=41)
 
-## Hardware-Einschränkungen und eine einzigartige Architektur
+### Hardware-Einschränkungen und eine einzigartige Architektur
 
 Der AGC war einer der ersten Computer, der im großen Stil integrierte Schaltkreise (ICs) einsetzte. Seine Spezifikationen waren nach heutigen Maßstäben erschreckend gering:
 
-- **Taktfrequenz**: 2,048 MHz
-- **RAM (Erasable Memory)**: 2.048 Wörter (1 Wort = 16 Bit, effektiv nur etwa 4 Kilobyte)
+- **Taktfrequenz**: 1,024 MHz (Masteroszillator: 2,048 MHz)
+- **RAM (Erasable Memory)**: 2.048 Wörter (je 16-Bit-Wort: 15 Datenbits und 1 Bit für ungerade Parität; insgesamt etwa 4 KiB)
 - **ROM (Fixed Memory)**: 36.864 Wörter (ca. 72 Kilobyte)
 - **Gewicht**: ca. 32 kg
+[AGC-Daten und NASA-Computergeschichte](https://www.nasa.gov/wp-content/uploads/static/history/computers/Ch2-5.html)
 
 Mit diesen begrenzten Ressourcen musste er gleichzeitig Echtzeit-Flugbahnberechnungen, Triebwerkssteuerung, das Rendern von Displays und die Verarbeitung von Eingaben der Astronauten bewältigen.
 
-## Core Rope Memory: Physisch gewebter Code
+### Core Rope Memory: Physisch gewebter Code
 
-Eine der charakteristischsten Technologien des AGC ist der **"Core Rope Memory"**, ein ROM zur Speicherung von Programmen.
-Es handelte sich um ein System, bei dem Daten dadurch dargestellt wurden, ob ein Draht physisch durch einen Magnetkern geführt wurde (1) oder nicht (0). Hochqualifizierte Arbeiterinnen (oft "Little Old Ladies" genannt) verwendeten riesige webstuhlartige Geräte, um die Bitfolgen aus Nullen und Einsen buchstäblich "von Hand zu weben".
-Da ein einmal gewebtes Programm physisch fixiert ist, war das Risiko, dass Daten gelöscht werden (Bit-Flipping), selbst in der rauen Umgebung des Weltraums mit Strahlung äußerst gering, was eine hohe Zuverlässigkeit gewährleistete. Einmal fertiggestellt, war die Behebung von Fehlern jedoch extrem schwierig, so dass absolute Perfektion von der Software verlangt wurde.
+Geschulte Beschäftigte bei Raytheon fädelten die Drähte von Hand ein. Beteiligte am AGC-Projekt erinnerten sich später, dass einige Ingenieure die Arbeiterinnen „Little Old Ladies“ nannten. [MIT AGC conference recording](https://infinite.mit.edu/video/apollo-guidance-computer-project-mit-conference-series-part-3-11302001/)
 
----
+Die Software für den Festwertspeicher musste Monate vor einer Mission geliefert werden, damit die Seile hergestellt und getestet werden konnten. Eine Änderung an einem versiegelten Modul war schwierig und erforderte eine Neuverdrahtung; vor Abschluss der Fertigung entdeckte Fehler konnten jedoch im Werk behoben werden. Die schwierige Änderbarkeit erhöhte somit den Druck, früh gründlich zu prüfen, bedeutete aber keine wörtliche Garantie absoluter Fehlerfreiheit. [NASA-Geschichtsdarstellung](https://ntrs.nasa.gov/api/citations/19880069935/downloads/19880069935_Optimized.pdf#page=47)
+***
 
-# 3. Margaret Hamilton: Die Mutter der Softwareentwicklung
+## 3. Margaret Hamilton und Software Engineering
 
-Margaret Hamilton studierte zunächst Mathematik und Philosophie. In den frühen 1960er Jahren half sie unter Edward Lorenz bei der Entwicklung von Software zur Wettervorhersage und beteiligte sich später an der Entwicklung von SAGE (einem Luftverteidigungssystem) am Lincoln Laboratory des MIT. Und 1965 wurde sie zur Leiterin des Softwareentwicklungsteams für das Apollo-Programm ernannt.
+Hamilton studierte Mathematik am Earlham College und erwarb dort 1958 ihren Bachelorabschluss. Danach entwickelte sie am MIT mit Edward Lorenz Wettervorhersage-Software und arbeitete ab 1961 im Lincoln Laboratory am SAGE-System. 1965 begann sie als Programmiererin im Apollo-Projekt; später leitete sie das Flugsoftwareteam für bemannte Missionen. [MIT](https://news.mit.edu/2026/margaret-hamilton-computing-pioneer-dies-1007) und [Computer History Museum](https://computerhistory.org/profile/margaret-hamilton/?key=margaret-hamilton).
 
-## Die Geburt des Begriffs "Software Engineering"
+### Hamilton und die Anerkennung von Software Engineering
 
-Damals war die Softwareentwicklung noch nicht als "Wissenschaft" oder "Ingenieurwesen" anerkannt. Während es für die Hardwareentwicklung strenge Entwurfsmethoden und Testverfahren gab, wurde Software als etwas angesehen, das ad hoc von Leuten, die man "Coder" nannte, erstellt wurde.
+In den frühen Apollo-Jahren genoss die Softwareentwicklung noch nicht denselben beruflichen Stellenwert wie die Hardwaretechnik. Hamilton berichtete später, ihr Team habe Methoden und Werkzeuge für die Echtzeit-Flugsoftware entwickelt. Diese Erfahrung bestärkte ihre Forderung, Softwareentwicklung als Ingenieurarbeit anzuerkennen. [IEEE Computer Society](https://www.computer.org/publications/tech-news/events/what-to-know-about-the-scientist-who-invented-the-term-software-engineering).
 
-Hamilton erkannte sehr wohl, dass bei Missionen wie dem Apollo-Programm, bei denen Menschenleben und das nationale Prestige auf dem Spiel standen, Softwarefehler inakzeptabel waren. Sie führte die Strenge, die Testmethoden, die Versionskontrolle und die Qualitätssicherungsprozesse, die der Hardwareentwicklung entsprachen, in die Softwareentwicklung ein. Sie selbst prägte den Begriff **"Software Engineering"** und etablierte die Softwareentwicklung als legitimes Ingenieursgebiet.
+Hamilton setzte sich dafür ein, Softwareentwicklung als eigenständige Ingenieurdisziplin anzuerkennen. Sie sagte, sie habe den Ausdruck „Software Engineering“ verwendet, um diese Arbeit von der Hardwareentwicklung abzugrenzen und ihre Anerkennung einzufordern. Die Methoden und Werkzeuge für die Apollo-Flugsoftware entstanden durch die Arbeit größerer Teams. [IEEE Computer Society](https://www.computer.org/publications/tech-news/events/what-to-know-about-the-scientist-who-invented-the-term-software-engineering).
 
-Es gibt ein berühmtes Foto, auf dem sie neben einem Stapel ausgedrucktem Apollo-Quellcode steht. Dieser Papierstapel, der so groß ist wie sie selbst, ist das Ergebnis von Blut und Schweiß, das Zeile für Zeile geschrieben und wiederholt getestet wurde.
+Ein bekanntes Foto zeigt Hamilton neben einem Stapel Ausdrucke der Apollo-Software. Das Bild macht den Umfang der Dokumentation sichtbar, die mit der Entwicklung der Flugsoftware verbunden war.
 
----
+***
 
-# 4. Der vollständige Quellcode von Apollo 11
+## 4. Ein Überblick über den Apollo-11-Quellcode
 
-Im Jahr 2003 wurde der Quellcode von Apollo 11 (Revision Comanche 55) von Forschern am MIT digitalisiert und ist nun auch auf GitHub verfügbar. Wenn man diesen Code liest, wird der außergewöhnliche Einfallsreichtum und die Weitsicht der damaligen Ingenieure deutlich.
+Die Quelltexte der Kommandomodul-Software Comanche 055 und der Mondmodul-Software Luminary 099 wurden im Rahmen von Virtual AGC und MIT Museum digitalisiert und sind auf GitHub verfügbar. Sie geben Einblick in die Arbeitsweise und praktischen Lösungen der damaligen Entwickler. [Apollo-11-AGC-Quellcode](https://github.com/chrislgarry/Apollo-11).
 
-## AGC-Assembly-Struktur
+### AGC-Assemblersprache und Interpreter
 
-Der AGC-Code ist in einer eigenen Sprache namens "AGC Assembly Language" geschrieben. Um den extrem begrenzten Speicherplatz zu sparen, wurde der Befehlssatz stark optimiert. Um zudem mathematische Vektor- und Matrixberechnungen zu vereinfachen, wurde eine Art virtueller Maschinenmechanismus namens Interpreter implementiert. Dies ermöglichte es, komplexe Navigationsberechnungen in kurzem Code zu schreiben.
+Neben Assemblersprache verwendete die AGC eine von MIT entwickelte interpretative höhere Sprache. Der Interpreter führte deren Anweisungen über Verknüpfungen grundlegender Unterprogramme aus. So ließen sich Vektor- und Matrixoperationen kompakt beschreiben. Gegenüber einer direkten Umsetzung in Maschinencode sparte das Speicher, benötigte aber mehr Ausführungszeit. [NASA-Geschichte der Computertechnik](https://www.nasa.gov/wp-content/uploads/static/history/computers/Ch2-6.html)
 
-## Prioritätsbasierte Aufgabenplanung (Executive Program)
+### Ablaufplanung mit Executive und Waitlist
 
-Die revolutionärste Entwicklung im Software-Design des AGC war die Einführung des Konzepts eines Echtzeit-Betriebssystems (RTOS), das als **"Asynchronous Executive"** bezeichnet wird.
+Executive und Waitlist koordinierten in der AGC unterschiedliche Arten von Arbeit. Executive verwaltete bis zu sieben wartende Jobs nach vorab festgelegten Prioritäten und führte jeweils den höchstpriorisierten Job aus. Waitlist verwaltete bis zu sechs zeitgesteuerte Tasks für die nahe Zukunft; zum vorgesehenen Zeitpunkt unterbrach ein Task einen weniger dringlichen Job. [Technisches AGC-Memo zu Executive und Waitlist](https://www.ibiblio.org/apollo/Documents/dg_memo_88.pdf#page=3)
 
-In diesem System, das man als Prototyp moderner OS-Taskplaner bezeichnen kann, wurde jeder Aufgabe eine "Priorität" zugewiesen.
+### Fehlerbehandlung und Neustartmechanismus (BAILOUT-Funktion)
 
-```mermaid
-graph TD
-    A["Empfang von Eingabedaten (Sensoren, Radar usw.)"] --> B{"Beurteilung der Aufgabenpriorität"}
-    B -- "Hohe Priorität (Landesteuerung, Lageregelung)" --> C["Zur sofortigen Ausführungswarteschlange hinzufügen"]
-    B -- "Niedrige Priorität (UI-Anzeige, Hintergrundverarbeitung)" --> D["Zur Warteschlange hinzufügen"]
-    C --> E["Aufgabenausführung (CPU-Zuweisung)"]
-    D --> F{"Gibt es genügend Ressourcen?"}
-    F -- "Ja" --> E
-    F -- "Nein (Überlastzustand)" --> G["Aufgaben mit niedriger Priorität verwerfen/neu starten (Alarm generieren)"]
-```
+Bei einer Überlastung initialisierte die Neustartbehandlung den Computer neu und setzte ausgewählte Programme an festgelegten Wiederaufnahmepunkten ihres Ablaufs fort. So konnten wichtige Funktionen weiterlaufen, ohne die überlastungsauslösenden Jobs erneut zu starten.
 
-Es war nicht möglich, alle Aufgaben nacheinander innerhalb der begrenzten CPU-Zyklen zu verarbeiten. Daher entwarf Hamiltons Team eine Architektur, in der wichtigere Aufgaben (wie die Steuerung der Landetriebwerke) weniger wichtige Aufgaben (wie die Aktualisierung des Displays für die Astronauten) unterbrechen konnten.
+Quelle: [NASA Apollo 11 Lunar Surface Journal, Program Alarms](https://history.nasa.gov/wp-content/uploads/static/history/alsj/a11/a11.1201-pa.html).
 
-## Fehlerbehandlung und Neustartmechanismus (BAILOUT-Funktion)
+## 5. Apollo-11-Programmalarm 1202 und 1201
 
-Darüber hinaus bauten sie einen ausfallsicheren Mechanismus namens **"BAILOUT (Notausstieg)"** ein, der eingreift, wenn das System überlastet ist.
-Wenn der Computer mit Aufgaben überlastet war, die er nicht verarbeiten konnte, ließ er das gesamte System nicht abstürzen. Stattdessen speicherte er den aktuellen Zustand, führte selbstständig einen Neustart durch und stellte nur die Aufgaben mit hoher Priorität wieder her, um die Ausführung fortzusetzen. Diese Weitsicht sollte Apollo 11 später vor einer verzweifelten Krise bewahren.
+Während des Endanflugs zeigte der AGC zunächst Alarm 1202 und später 1201 an. Beide meldeten, dass Executive den benötigten Speicherbereich nicht zuweisen konnte.
 
----
+### Ursache der Alarme
 
-# 5. Die schicksalhaften Programmalarme "1202" und "1201"
+Wegen falsch eingestellter Modusschalter des Rendezvous-Radars plante der AGC wiederholt Jobs zur Verarbeitung von Radardaten ein, die tatsächlich nicht verfügbar waren. Als kein Core-Set mehr frei war, wurde Alarm 1202 ausgelöst. Später folgte 1201, weil für eine angeforderte VAC-Fläche kein Platz verfügbar war. Die Alarme waren keine Messwerte für eine CPU-Auslastung.
 
-Am 20. Juli 1969, genau in dem Moment, als die Mondlandefähre (Eagle) von Apollo 11 ihren Abstieg zur Mondoberfläche begann, ereignete sich ein historischer Vorfall.
-Etwa 3 Minuten vor der Landung, in einer Höhe von etwa 9.000 Metern, blinkte auf dem AGC-Display ein Programmalarm mit der Nummer **"1202"** auf. Darauf folgte der Alarm **"1201"**.
+### Neustart und Reaktion der Besatzung
 
-## Eine verzweifelte Krise und Hardwareanomalie
-
-Die Astronauten Armstrong und Aldrin sowie die Flugkontrolle in Houston gerieten fast in Panik. Die Alarme bedeuteten "Executive Overflow", also eine tödliche Warnung, dass "die Verarbeitungskapazität des Computers überschritten ist und die Aufgaben überlaufen".
-Die Ursache war ein Fehler in der Hardwarekonfiguration. Ein Schalter für das Rendezvous-Radar (das Radar, das beim Andocken an das Kommandomodul verwendet wird) befand sich in der falschen Position und schickte Tausende von sinnlosen Unterbrechungssignalen pro Sekunde an den AGC. Die CPU-Auslastung sprang sofort auf 100 %.
-
-## Der Moment, in dem Software die Welt rettete
-
-Normalerweise würde der Computer bei derart vielen ungewöhnlichen Unterbrechungen einfrieren oder abstürzen, und die Landefähre würde außer Kontrolle geraten, auf den Mond stürzen oder zu einem Notabbruch gezwungen sein.
-
-Die von Margaret Hamiltons Team entwickelte Software funktionierte jedoch einwandfrei.
+Bei jedem Alarm startete der AGC neu, initialisierte sich und nahm ausgewählte Programme an festgelegten Neustartpunkten wieder auf. Die problemverursachenden Radar-Jobs wurden nicht erneut gestartet. Jack Garman, der eine Alarmcodeliste vorbereitet hatte, erkannte 1202 und empfahl, den Landeanflug fortzusetzen; Steve Bales gab das „Go“. [NASA Apollo 11 Lunar Surface Journal, Program Alarms](https://history.nasa.gov/wp-content/uploads/static/history/alsj/a11/a11.1201-pa.html).
 
 ```mermaid
 sequenceDiagram
     participant R as "Rendezvous-Radar"
-    participant A as "AGC (Hardware)"
-    participant E as "Executive (OS/Scheduler)"
-    participant D as "Landesteuerungsaufgabe (Hohe Priorität)"
+    participant A as "AGC"
+    participant E as "Executive"
+    participant S as "Neustart"
+    participant D as "Flugführung und Crew-Anzeige"
 
-    R->>A: "Massenhaftes Senden ungültiger Impulssignale (Rauschen)"
-    A->>E: "Überflutung mit Unterbrechungsanforderungen von Radarverarbeitungsaufgaben"
-    E->>E: "Aufgabenwarteschlange läuft über, Overflow erkannt"
-    E->>A: "1202 / 1201 Programmalarm ausgeben"
-    E->>E: "Software-Neustart (BAILOUT)"
-    E->>D: "Niedrige Priorität verwerfen, nur Landesteuerungsaufgabe mit hoher Priorität neu planen"
-    D->>A: "Sichere Mondlandung fortsetzen"
+    R->>A: "Falsche Schalterstellung wiederholt Radar-Daten-Jobs"
+    A->>E: "Job-Anforderungen belegen Core-Sets, freie Sets gehen aus"
+    E->>A: "Kein Core-Set verfügbar: Alarm 1202"
+    E->>A: "Spätere VAC-Anforderung findet keinen Platz: Alarm 1201"
+    A->>S: "AGC startet neu und initialisiert sich"
+    S->>D: "Ausgewählte Programme an Neustartpunkten fortsetzen, Radar-Jobs auslassen"
+    D->>A: "Flugführung und Crew-Anzeige fortsetzen"
 ```
 
-Der 1202-Alarm war keine Nachricht, dass der Computer "tot" war, sondern ein **zuverlässiger Bericht des Systems, dass es unnötige Aufgaben verworfen und neu gestartet hatte, wobei alle Ressourcen auf die wichtige Landesteuerung konzentriert wurden**.
-Die Ingenieure im Kontrollraum (Jack Garman und Steve Bales) verstanden sofort, dass dieser Alarm auf eine ausfallsichere Funktion zurückzuführen war, und trafen die Entscheidung zum "Go" (Fortsetzung der Landung).
-
-Infolgedessen landete die Eagle sicher auf dem Mond. Die historische Botschaft von Kommandant Armstrong erreichte die Erde: "Houston, Tranquility Base here. The Eagle has landed."
-
----
-
-# 6. Auswirkungen auf die moderne Softwareentwicklung
+## 6. Auswirkungen auf die moderne Softwareentwicklung
 
 Der Code von Apollo 11 hat uns mehr hinterlassen als nur die Tatsache, dass wir zum Mond geflogen sind.
 
-## Vorreiter der asynchronen Verarbeitung und ausfallsicheren Gestaltung
-Die von Hamilton und ihrem Team implementierten Konzepte der asynchronen Aufgabenverarbeitung und der Graceful Degradation (schrittweise Funktionseinschränkung im Fehlerfall) sind direkt in das Design moderner Flugsicherungssysteme, medizinischer Geräte, selbstfahrender Autos und sogar von Microservices in Cloud-Infrastrukturen eingeflossen.
-Ihre Designphilosophie, die auf der Prämisse "Unerwartete Fehler passieren immer" basiert und das Ziel verfolgt, "wichtige Funktionen aufrechtzuerhalten, ohne das System zum Absturz zu bringen", bildet den Kern des modernen SRE (Site Reliability Engineering).
+### Vorreiter der asynchronen Verarbeitung und ausfallsicheren Gestaltung
 
-## Open Source und die Reaktion der Community
-Als der Quellcode von Apollo 11 im Jahr 2016 auf GitHub hochgeladen wurde, waren Programmierer auf der ganzen Welt begeistert. Der Code enthielt Kommentare, die Einblicke in den Humor und die Menschlichkeit der damaligen Entwickler gaben (wie z.B. ein Kommentar, der die Astronauten bat: "Bitte macht nichts Dummes", oder ein Zitat von Shakespeare), was bei modernen Ingenieuren tiefe Emotionen auslöste.
+In einer NASA-Mitteilung von 2003 wurden asynchrone Software, Prioritätsplanung, End-to-End-Tests und menschliche Entscheidungsbeteiligung als Bausteine moderner zuverlässiger Softwaregestaltung beschrieben. Diese Beispiele zeigen Prinzipien für Systeme unter Ressourcenbeschränkungen, belegen aber keine direkte Abstammung jedes modernen Systems. [NASA-Mitteilung](https://history.nasa.gov/wp-content/uploads/static/history/alsj/a11/a11Hamilton.html).
 
----
+### Open Source und die Reaktion der Community
 
-# 7. Fazit: Die Frau, die den Weltraum umschrieb, und ihr Vermächtnis
+Der Code war bereits online, bevor Chris Garrys GitHub-Repository 2016 größere Aufmerksamkeit erhielt. Die Dateien enthalten humorvolle Namen und Kommentare, darunter BURN_BABY_BURN und ein Shakespeare-Zitat. [Virtual-AGC-FAQ](https://www.ibiblio.org/apollo/faq.html) und [Apollo-11-Repository](https://github.com/chrislgarry/Apollo-11).
 
-Margaret Hamilton hat nicht nur Code geschrieben, sondern das Paradigma des "Software Engineering" selbst erschaffen.
-Im Jahr 2016 ehrte Präsident Barack Obama ihre Errungenschaften, indem er ihr die Presidential Medal of Freedom verlieh, die höchste zivile Auszeichnung in den Vereinigten Staaten.
+***
 
-Der AGC-Quellcode von Apollo 11 ist einer der schönsten Codes in der Geschichte der Menschheit, der in nur wenigen Kilobyte Speicher menschliche Weisheit, Weitsicht und den starken Willen, Fehler zu überwinden, einwebt.
-Selbst hinter den Smartphones und dem Internet, die wir jeden Tag nutzen, lebt der Geist des "Software Engineering", den Margaret Hamilton einst bei der Herausforderung des Mondes ins Leben rief, unbestreitbar weiter.
+## 7. Fazit: Hamiltons Arbeit und Vermächtnis
+
+Hamilton leitete das Team, das die Apollo-Flugsoftware an Bord entwickelte, und setzte sich dafür ein, Softwareentwicklung als Ingenieurarbeit anzuerkennen. Viele Ingenieure und Forschende trugen zu den Apollo-Verfahren und zur Entwicklung der Softwaretechnik bei. [IEEE Computer Society](https://www.computer.org/publications/tech-news/events/what-to-know-about-the-scientist-who-invented-the-term-software-engineering)
+
+2016 verlieh Präsident Barack Obama ihr die Presidential Medal of Freedom, die höchste zivile Auszeichnung der Vereinigten Staaten. [Mitteilung des Weißen Hauses](https://obamawhitehouse.archives.gov/the-press-office/2016/11/16/president-obama-names-recipients-presidential-medal-freedom/)
+
+Der AGC von Apollo 11 verfügte über 36.864 Wörter Festwertspeicher und 2.048 Wörter löschbaren Speicher. Die Entwicklung und Prüfung der Flugsoftware unter diesen knappen Bedingungen zeigt, wie Hamilton, ihre Kolleginnen und Kollegen sowie viele weitere Beteiligte gemeinsam den Echtzeitbetrieb unterstützten. [NASA-Angaben zum AGC](https://ntrs.nasa.gov/api/citations/19700015154/downloads/19700015154.pdf?attachment=true#page=29)
