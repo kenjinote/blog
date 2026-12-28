@@ -150,7 +150,6 @@ Pendant des décennies, l'imagerie cérébrale considérait que le cerveau n'ét
   │  - Fonctions : Activité cognitive au repos, pensée centrée  │
   │    sur le soi, vagabondage mental, mémoire autobiographique,│
   │    projection prospective dans l'avenir                     │
-  │  - Dépense énergétique : 60 % à 80 % de toute l'énergie      │
   │    métabolique cérébrale consommée en état de veille passive│
   └───────────────────────────────┬─────────────────────────────┘
                                   │ Anti-corrélation (Inhibition réciproque)

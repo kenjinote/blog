@@ -151,7 +151,6 @@ Durante décadas, as neuroimagens presumiam que o cérebro operava apenas quando
   │  - Funções: Cognição no estado de repouso, reflexão         │
   │    autorreferencial, devaneio mental, memória               │
   │    autobiográfica, projeção e simulação de cenários futuros │
-  │  - Consumo energético: Responde por 60% a 80% do gasto      │
   │    metabólico do encéfalo mesmo no repouso passivo          │
   └───────────────────────────────┬─────────────────────────────┘
                                   │ Anticorrelação (Inibição recíproca)

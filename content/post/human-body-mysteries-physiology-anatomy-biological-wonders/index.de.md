@@ -149,7 +149,6 @@ Lange Zeit ging man in der Hirnforschung davon aus, dass das Gehirn nur dann int
   │  - Funktionen: Kognition im Ruhezustand, selbstbezogene     │
   │    Gedanken, Mind-Wandering, autobiografisches Gedächtnis,  │
   │    Zukunftssimulation und Planung                           │
-  │  - Energieverbrauch: 60% bis 80% des gesamten metabolischen │
   │    Energiebedarfs des Gehirns entfallen auf den Ruhezustand │
   └───────────────────────────────┬─────────────────────────────┘
                                   │ Antikorrelation (reziproke Hemmung)

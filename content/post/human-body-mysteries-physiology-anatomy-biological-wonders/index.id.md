@@ -140,7 +140,6 @@ Neurosains konvensional sebelumnya berasumsi bahwa otak hanya aktif saat manusia
   │  · Fungsi: Aktivitas saraf spontan istirahat, pemikiran      │
   │            referensi diri, mind-wandering (melamun),        │
   │            mengingat memori autobiografi, simulasi masa depan│
-  │  · Konsumsi Energi: Menyerap 60% hingga 80% energi basal    │
   │                     total otak bahkan saat istirahat hening │
   └───────────────────────────────┬─────────────────────────────┘
                                   │ Korelasi Negatif (Saling Menginhibisi)

@@ -141,7 +141,6 @@ For decades, classical neuroimaging assumed that the brain was active only when 
   │  - Functional Roles: Resting-state cognition, self-         │
   │    referential thought, mind-wandering, autobiographical    │
   │    memory retrieval, prospection and future simulation      │
-  │  - Energy Consumption: 60% to 80% of total brain metabolic   │
   │    energy expenditure even in the absence of external tasks │
   └───────────────────────────────┬─────────────────────────────┘
                                   │ Anti-correlated (Mutual Inhibition)

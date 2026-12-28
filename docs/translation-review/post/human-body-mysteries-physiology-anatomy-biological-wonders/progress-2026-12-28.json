@@ -5,16 +5,19 @@
   "reviewedAt": "2026-12-28",
   "reviewer": "Codex (AI)",
   "sourceLocale": "ja",
-  "scope": "Structural inventory of the Japanese source and 12 translations; checked section and diagram counts, then compared the neuron-count title and opening claim in English against the Japanese source and the cited primary study. This is not a full article translation review.",
-  "sourceHash": "0ef418803f6fa91c493086b5d7a7f4a264a6de665d851a6434681664f47b89c5",
-  "englishTranslationHash": "6ebe5574f948b52ee5dcb4b16efc6ebb42d4403a05bd23c4a553a52b4859ff4b",
+  "scope": "Structural inventory of the Japanese source and 12 translations; checked section and diagram counts, then compared the neuron-count claim and DMN energy attribution across editions against the Japanese source and cited primary studies. This is not a full article translation review.",
+  "sourceHash": "81b2438abb2dfb4e3be1065f90b50e368b853bb04256c248b74c8f73cf83b3c2",
+  "englishTranslationHash": "2f58f94c6249d861a1cac5d090f427f163cd9da79d2af83452c3ad0cbc93fb4d",
   "findings": [
     "All 13 editions have 25 headings and 16 text-diagram blocks.",
     "The English section heading said 860 billion neurons while its paragraph and Japanese source said about 86 billion. Corrected the heading to 86 billion.",
-    "The English opening claim said adult human brain; the Japanese source specifies adult male. Corrected the English wording to adult male brain."
+    "The English opening claim said adult human brain; the Japanese source specifies adult male. Corrected the English wording to adult male brain.",
+    "All editions had a diagram attributing 60–80% of the brain energy budget to the DMN. Removed that attribution across the Japanese source and 12 translations. The estimate in Raichle and Snyder concerns brain-wide energy used to support neuronal communication, while a PET-fMRI study cautions that task-negative DMN BOLD responses do not imply corresponding metabolic decreases."
   ],
   "sources": [
-    "https://doi.org/10.1002/cne.21974"
+    "https://doi.org/10.1002/cne.21974",
+    "https://doi.org/10.1016/j.neuroimage.2007.02.041",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8271663/"
   ],
   "remaining": [
     "Read and compare the complete source and all 12 translations for meaning and omissions.",
@@ -27,5 +30,19 @@
     "The article has no Markdown hyperlinks in any edition.",
     "No full review records were added to data/translation_reviews.json because the article review is incomplete.",
     "The latest full-site Hugo build failed after about 10 minutes on template timeouts in related-content and article-list rendering."
-  ]
+  ],
+  "translationHashes": {
+    "ar": "295fc7b62425d046a83194a602bb884705937e48d9a5a8d822e4d800f6791cb1",
+    "de": "48e7b511206d40407c1e807b668b4193ee1221058cac255d4282b330d43b3926",
+    "en": "2f58f94c6249d861a1cac5d090f427f163cd9da79d2af83452c3ad0cbc93fb4d",
+    "es": "e13f209c82a95094270a0a383586962c9ac49a58f7db7cb07df0abe3b7cd5b37",
+    "fr": "5457832901ed6bb680bf820b24f96508e06bba423b5e44fb3fbdccb45004d8e8",
+    "hi": "e59e55ea4574ecd7d50e7108409afd9575b5ce02c996fd1b59f73044df4815bc",
+    "id": "eff77ec7c93fe65919963f3da4ac782aabc04eeafbfff94f3472da521dd768a4",
+    "ko": "0278c4b05c55620306d5c7ebde976ca4fe0e23b218f714645366f805b3b2fb7a",
+    "pt": "e392319c1632a04cab7115fff38207facfd0976491cdf329ac03823cecfe70bb",
+    "ru": "979b0dae52dd876c6c7d93a7f670eaf7d12a3852a891f60a223952ca7edb08ef",
+    "zh-cn": "0e06dca64cd6ad4a2d6b07c7193ab4f4522bc6064604af74996f4eda11cea0a5",
+    "zh-tw": "8f4820be5e058f256473bdb73ca97837116b7d89ac7121a0049574ac10c34813"
+  }
 }

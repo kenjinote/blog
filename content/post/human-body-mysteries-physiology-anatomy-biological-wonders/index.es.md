@@ -151,7 +151,6 @@ Durante largo tiempo se asumió que el cerebro solo se activaba al resolver tare
   │  - Funciones: Cognición en estado de reposo, pensamiento    │
   │    autorreferencial, divagación mental, memoria             │
   │    autobiográfica, simulación de escenarios futuros         │
-  │  - Gasto energético: Consume del 60% al 80% de toda la      │
   │    energía metabólica cerebral incluso en reposo pasivo     │
   └───────────────────────────────┬─────────────────────────────┘
                                   │ Anticorrelación (Inhibición recíproca)
