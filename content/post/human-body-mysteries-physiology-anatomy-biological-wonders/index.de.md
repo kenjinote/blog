@@ -364,7 +364,7 @@ Diese gigantische bioenergetische Leistung erbringen die **Mitochondrien**, von 
 3. **Der rotierende Nanomotor F1Fo-ATP-Synthase**:
    - Die zurückströmenden Protonen treiben den membrandurchspannenden c-Ring der Fo-Untereinheit wie eine Wasserturbine an (mit 100 bis 300 Umdrehungen pro Sekunde).
    - Die rotierende zentrale Gamma-Achse deformiert mechanisch die katalytischen Untereinheiten des F1-Kopfes und erzwingt so die Kondensation von ADP und anorganischem Phosphat (Pi) zu ATP.
-   - Dieser von Paul Boyer und John Walker aufgeklärte (Nobelpreis 1997) und von Kazuhiko Kinosita, Masasuke Yoshida und Hiroyuki Noji erstmals per Fluoreszenzmikroskopie gefilmte molekulare Motor arbeitet mit einem thermodynamischen Wirkungsgrad von nahezu 100%.
+Der Protonenfluss durch Fo dreht den c-Ring und die γ-Achse. Dadurch ändern sich die Konformationen der katalytischen Zentren von F1, was die ATP-Synthese ermöglicht. Paul Boyer und John Walker erhielten 1997 den Nobelpreis für Chemie für die Aufklärung des ATP-Synthesemechanismus. Im selben Jahr beobachteten Hiroyuki Noji, Masasuke Yoshida und Kazuhiko Kinosita die Rotation von F1 direkt an einzelnen Molekülen. Rotationsgeschwindigkeit und Energieeffizienz hängen von Bedingungen und Messdefinition ab; deshalb wird hier kein allgemeiner Wert angegeben.
 
 ### 5.2 Koordination von vegetativem Nervensystem und Endokrinium: Die HPA-Achse
 

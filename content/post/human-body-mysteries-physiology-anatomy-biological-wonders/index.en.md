@@ -357,7 +357,7 @@ This phenomenal bioenergetic turnover is executed by **Mitochondria**, organelle
 3. **The Rotary Nanomotor: F1Fo-ATP Synthase**:
    - Protons return to the matrix by passing through the hydrophobic Fo base embedded in the inner membrane, inducing mechanical torque that spins the oligomeric c-ring at hundreds of revolutions per second.
    - This rotation turns the asymmetrical central gamma shaft, which sequentially deforms the catalytic beta subunits of the soluble F1 headpiece through three successive conformational states: "Open" (ADP and Pi bind), "Loose" (substrates align), and "Tight" (spontaneous ATP condensation).
-   - Decoded by Paul Boyer and John Walker (1997 Nobel Prize in Chemistry) and visualized in real time via single-molecule fluorescent microscopy by Kazuhiko Kinosita, Masasuke Yoshida, and Hiroyuki Noji, this biological engine operates with an astonishing thermodynamic energy conversion efficiency approaching 100%.
+Proton flow through Fo rotates the c-ring and central shaft, driving conformational changes in F1 catalytic sites that promote ATP synthesis. Paul Boyer and John Walker received the 1997 Nobel Prize in Chemistry for elucidating the ATP synthesis mechanism. That year, Hiroyuki Noji, Masasuke Yoshida, and Kazuhiko Kinosita directly observed F1 rotation at the single-molecule level. Rotation rate and energy efficiency depend on conditions and measurement boundaries, so no universal value is given here.
 
 ### 5.2 Coordination of Endocrine and Autonomic Nervous Systems: The HPA Axis and Feedback Control
 

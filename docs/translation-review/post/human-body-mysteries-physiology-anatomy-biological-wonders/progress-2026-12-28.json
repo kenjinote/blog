@@ -6,8 +6,8 @@
   "reviewer": "Codex (AI)",
   "sourceLocale": "ja",
   "scope": "Structural inventory of the Japanese source and 12 translations; made targeted cross-locale corrections to neuron count, DMN energy attribution, immune shutdown timeline, V(D)J receptor diversity, and self-reactivity. Full article meaning, terminology, scientific claims, diagrams, and links remain under review.",
-  "sourceHash": "532913616af5f73abf69d377b33ce87ec76319c89b93c5642f17044e2c685c4e",
-  "englishTranslationHash": "bde71b2ca725619977914ad4485771d7337e6655c35e3ac9a001f86508c54ee6",
+  "sourceHash": "08ff456bb05ff197deb9112ac5994115433dd89c83e9127081535b79ab594cb1",
+  "englishTranslationHash": "aa6a97aeed783bededebff5f48c75c65e7bf479b7ff41aff266b96a7b58232f5",
   "findings": [
     "All 13 editions have 25 headings and 16 text-diagram blocks.",
     "The English section heading said 860 billion neurons while its paragraph and Japanese source said about 86 billion. Corrected the heading to 86 billion.",
@@ -18,7 +18,8 @@
     "Corrected a claim that a single lymphocyte clone is always selected. The source and translations now distinguish clonal selection from clonal response breadth: matching clones can expand, and responses to most antigens are polyclonal. Added the NCBI Bookshelf reference on lymphocyte clonal responses.",
     "Reworked the genome-composition diagram across the source and 12 translations: kept the approximate 1.5% coding / 98.5% noncoding split, removed percentages for introns, repeats, and regulatory DNA as if they were additive bins, and clarified that these categories can overlap. The NHGRI glossary notes that introns can contain regulatory sequences.",
     "Updated section 4.2 in the Japanese source and all 12 translations: replaced the claim that all cells have identical DNA with a qualified statement about broadly similar genomes and exceptions; clarified that epigenetics has varying definitions and that chromatin marks are not all stably inherited; made histone and DNA-methylation effects context-dependent; and described twin differences and age-related epigenetic drift without assigning a single cause.",
-    "Updated the final telomerase paragraph in section 4.3 across all 13 editions: retained the reported reactivation in over 90% of human tumors, noted alternative lengthening of telomeres (ALT), and removed the claim that telomere attrition is a simple timer determining individual lifespan."
+    "Updated the final telomerase paragraph in section 4.3 across all 13 editions: retained the reported reactivation in over 90% of human tumors, noted alternative lengthening of telomeres (ALT), and removed the claim that telomere attrition is a simple timer determining individual lifespan.",
+    "Revised the ATP synthase explanation in all 13 editions: removed the unsupported near-100% efficiency comparison and the description of ATP as mechanically compressed, and clarified that proton-driven rotation promotes conformational changes that catalyze ATP synthesis. Added the 1997 single-molecule observation and qualified rate/efficiency as condition- and measurement-dependent."
   ],
   "sources": [
     "https://doi.org/10.1002/cne.21974",
@@ -33,7 +34,9 @@
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC11614679/",
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC3871228/",
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC7377944/",
-    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3375693/"
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3375693/",
+    "https://doi.org/10.1038/386299a0",
+    "https://www.nobelprize.org/prizes/chemistry/1997/summary/"
   ],
   "remaining": [
     "Read and compare the complete source and all 12 translations for meaning and omissions.",
@@ -48,17 +51,17 @@
     "The latest full-site Hugo build failed after about 10 minutes on template timeouts in related-content and article-list rendering."
   ],
   "translationHashes": {
-    "ar": "10baa919102b223d0d4382974588fcc9e5fda50d828b98b4f36314fb3b53b789",
-    "de": "12fd19d937ad9943036023d6b4b710aa8689e45a6e6d58e684e2b9e1f9877bd9",
-    "en": "bde71b2ca725619977914ad4485771d7337e6655c35e3ac9a001f86508c54ee6",
-    "es": "6c2c8b8410ff97fd1fbf0917a21c51de51ed7e0ac0ae7fcdeeb92c0fa1a90a71",
-    "fr": "8273f56d412f43f87384476c15154b8684f1f7c8516961e02f8978a866a675d3",
-    "hi": "59756c1e4003cf9428d73745f638998ade9f066d713e279e9938359060a8c217",
-    "id": "9bc25c3faed6a052b9dcf45faa39fd39bda40c30cdc9e3885f04b91cd1a2e1e7",
-    "ko": "6086fbdfa94ddef128c32b144ff6c29cc24d6d1c5144daf657dc6f5ad5f5c068",
-    "pt": "7ad7c397c520fc98d31bf6e6bf1a26cd289ea5da8e2c5b7f3e4a9f8afe6f03e8",
-    "ru": "bb3ae69c58bb3eb908173122118e7cfc3847401b7a7c403e536e2bff07ed7565",
-    "zh-cn": "2f8dbe58cda9204422136401155b27c5ba590e66957c98cf91607a16d8bf4c91",
-    "zh-tw": "25e4110c701f8b293de064f1a9bb8516ffde421ce1fc1333ce430331768b38be"
+    "ar": "1affaa4f73cedd049db4956bb0c224cb390862006c82c064a654d42e347be7b8",
+    "de": "e62b75bb618ae06ddd022b2cb85a45be5ff340f0eab488532d0df4999584c39a",
+    "en": "aa6a97aeed783bededebff5f48c75c65e7bf479b7ff41aff266b96a7b58232f5",
+    "es": "6caf81fe8c7619c2b8dddb0d189b17641186bb4a0cafc5ec1bcd73985baf3723",
+    "fr": "7b0aec59d6bdf8886f7ccbb3c7a076aae29e0a39c7897536c1585f3413cc5215",
+    "hi": "76caaa316ddc73048511b56849c3167a1593fa7f516f13b4a75b5d9434123e87",
+    "id": "55c94d3f0d27a6f1192eb25a9b34aa74de79afc50dd02e59f974aeff1e0c06e2",
+    "ko": "acff1e471a1ba15e1f0ada520aac1edcf549a25db8a4f71421247143cad04c54",
+    "pt": "e1bcf963ea7cd2339d8643557a043874c646b70623172af48b262356421235cd",
+    "ru": "733d6f600aaf893ede8d8250064f7931cbe04cc945a6e7518b16d8a0b38e23b5",
+    "zh-cn": "a197605ca1341db6e0a3b9d684d5b14cb4ca098f229f1a6ee4ac9d2e8fc3972e",
+    "zh-tw": "65963db192c3a192f22afcddc36611ed15dfec493e52dd23d172222e84b088c3"
   }
 }

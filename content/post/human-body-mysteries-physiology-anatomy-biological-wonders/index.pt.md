@@ -366,7 +366,7 @@ O motor dessa prodigiosa bioenergética são as **Mitocôndrias**, presentes às
 3. **O nanomotor molecular rotativo: F1Fo-ATP sintase**:
    - Os prótons retornam à matriz fluindo através do canal Fo, forçando a rotação mecânica do anel c a velocidades estonteantes de 100 a 300 voltas por segundo.
    - Essa rotação torce o eixo central gamma, deformando periodicamente as subunidades catalíticas do domínio F1 pelos estados aberto, frouxo e apertado, condensando mecanicamente ADP e fosfato inorgânico (Pi) em ATP.
-   - Descrito por Paul Boyer e John Walker (Prêmio Nobel de 1997) e registrado em vídeo por microscopia de fluorescência por Kazuhiko Kinosita, Masasuke Yoshida e Hiroyuki Noji, esse mecanismo possui eficiência termodinâmica próxima de 100%.
+O fluxo de prótons através de Fo gira o anel c e o eixo central, promovendo mudanças conformacionais nos sítios catalíticos de F1 que favorecem a síntese de ATP. Paul Boyer e John Walker receberam o Nobel de Química de 1997 por esclarecerem o mecanismo de síntese de ATP. Naquele ano, Hiroyuki Noji, Masasuke Yoshida e Kazuhiko Kinosita observaram diretamente a rotação de F1 em molécula única. A velocidade de rotação e a eficiência energética dependem das condições e dos limites da medição; por isso, não se indica um valor universal.
 
 ### 5.2 Coordenação do sistema nervoso autônomo e sistema endócrino: O eixo HPA
 

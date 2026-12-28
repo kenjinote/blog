@@ -365,7 +365,7 @@ Cette formidable machinerie énergétique est assurée par les **Mitochondries**
 3. **Le moteur moléculaire rotatif : F1Fo-ATP synthase** :
    - Les protons refluent dans la matrice en s'écoulant à travers le canal Fo, faisant tournoyer l'anneau c à la vitesse de 100 à 300 tours par seconde.
    - Cette force mécanique entraîne l'axe central gamma, dont la rotation déforme successivement les sous-unités catalytiques beta du domaine F1 selon trois états : ouvert, lâche et serré, condensant mécaniquement l'ADP et le phosphate inorganique (Pi) en ATP.
-   - Élucidé par Paul Boyer et John Walker (prix Nobel 1997) et filmé au microscope de fluorescence par Kazuhiko Kinosita, Masasuke Yoshida et Hiroyuki Noji, ce nanomoteur tourne avec un rendement thermodynamique proche de 100 %.
+Le flux de protons à travers Fo fait tourner l’anneau c et l’axe central, entraînant des changements de conformation des sites catalytiques de F1 qui favorisent la synthèse d’ATP. Paul Boyer et John Walker ont reçu le prix Nobel de chimie 1997 pour l’élucidation du mécanisme de synthèse de l’ATP. La même année, Hiroyuki Noji, Masasuke Yoshida et Kazuhiko Kinosita ont observé directement la rotation de F1 à l’échelle d’une molécule unique. La vitesse de rotation et le rendement énergétique dépendent des conditions et des limites de mesure ; aucune valeur universelle n’est donc indiquée ici.
 
 ### 5.2 Synergie du système nerveux autonome et du système endocrinien : L'axe HPA
 

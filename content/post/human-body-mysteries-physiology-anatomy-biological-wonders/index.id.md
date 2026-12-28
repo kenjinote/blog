@@ -349,7 +349,7 @@ Organel nano yang memikul beban pembangkit energi raksasa ini adalah **"Mitokond
 
 3. **Motor Nano Molekuler Berputar: F1Fo-ATP Sintase**:
    - Proton bertekanan tinggi di ruang antarmembran meluncur kembali ke matriks melalui saluran subunit Fo layaknya turbin pembangkit listrik tenaga air, memutar cincin rotor-c secara mekanis dengan kecepatan 100 hingga 300 putaran per detik.
-   - Torsi putaran ini disalurkan melalui poros tengah (subunit gamma) ke kepala katalitik F1 di matriks, memicu perubahan konformasi siklis berulang yang memaksa penggabungan mekanis ADP dan fosfat anorganik (Pi) menjadi ATP. John Walker dan Paul Boyer menguraikan mekanisme rotasi ini (Hadiah Nobel Kimia 1997), dan Kazuhiko Kinosita bersama Masasuke Yoshida berhasil memfilmkan rotasi nyata motor nano ini di bawah mikroskop fluoresensi molekul tunggal. Efisiensi konversi energi termodinamikanya mendekati 100%, mengungguli mesin buatan manusia mana pun.
+Aliran proton melalui Fo memutar cincin-c dan poros pusat, sehingga memicu perubahan konformasi pada situs katalitik F1 dan mendukung sintesis ATP. Paul Boyer dan John Walker menerima Nobel Kimia 1997 atas penjelasan mekanisme sintesis ATP. Pada tahun yang sama, Hiroyuki Noji, Masasuke Yoshida, dan Kazuhiko Kinosita mengamati langsung rotasi F1 pada tingkat molekul tunggal. Kecepatan rotasi dan efisiensi energi bergantung pada kondisi serta batas pengukuran, sehingga tidak diberikan satu nilai universal.
 
 ### 5.2 Koordinasi Sistem Endokrin dan Sistem Saraf Otonom: Sumbu HPA dan Kontrol Umpan Balik
 
