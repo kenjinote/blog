@@ -1,0 +1,123 @@
+{
+  "version": 1,
+  "article": "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics",
+  "checkedAt": "2026-12-28",
+  "reviewer": "Codex (AI)",
+  "scope": "Section 2 compared end to end in the Japanese source and all 12 translated editions: hypothesis framing, the 2000 single-seta measurement, the 2002 GaAs/Si toe-shear comparison, limits of inference, and inline primary links.",
+  "source": "content/post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ja.md",
+  "sourceHash": "c1c0b1913330eb035cf010f3e23fe4e3d9b1ea051b11081dcd8d929cfccc7aa5",
+  "translationHashes": {
+    "content/post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ar.md": "fae93d5da2cef0eda4ede33889f3bb3e07fbbcd6e88140da3c635fe382b8f474",
+    "content/post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.de.md": "9fca807fe160c0ee85ee2d3e85d4917ca0f0fd9251a3f742f677168686801a52",
+    "content/post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.en.md": "6b5843e3289b7a45ff5120555906a920e8421e860f1be060e4c62795b6a770ac",
+    "content/post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.es.md": "327c20136014cebce2a350f18212ceb0971998030282846c743399af5f1fc366",
+    "content/post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.fr.md": "0b2f08ca4f4580a4d8cd0e498fe600757ec9db82255f0ad2793834e52a819643",
+    "content/post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.hi.md": "c4d36f1d47419090789fbbb1329ccdc8834d4da23859e5fc48a093a1aa3ce8c6",
+    "content/post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.id.md": "159054924c465c24d2b693565908d40664479c39e809a7189fade33ddfe2720d",
+    "content/post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ko.md": "1404c36718cc8a46add52ef07f5d787e6fa92dec8d7f24660df66ff312a63ddc",
+    "content/post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.pt.md": "b7857854d259bdafef632c9f7488ddc4518a4ce8d1c472a991905c3833210cce",
+    "content/post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ru.md": "b419a08adaa25b0821364086d66daca4752d11a9e01caf8eb89b77906aeef757",
+    "content/post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.zh-cn.md": "977d8b1802c40e6cd42414c688dc5825a82e005c6f75e55194d53568b02639ab",
+    "content/post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.zh-tw.md": "84d0df58d5879639c169d181d13ca0a923c0194f5911a0518d5b72b6b275b537"
+  },
+  "editions": [
+    {
+      "edition": "index.ar.md",
+      "sectionPresent": true,
+      "bodyParagraphs": 4,
+      "studyLinks": 2,
+      "hasCodeOrDiagram": false
+    },
+    {
+      "edition": "index.de.md",
+      "sectionPresent": true,
+      "bodyParagraphs": 4,
+      "studyLinks": 2,
+      "hasCodeOrDiagram": false
+    },
+    {
+      "edition": "index.en.md",
+      "sectionPresent": true,
+      "bodyParagraphs": 4,
+      "studyLinks": 2,
+      "hasCodeOrDiagram": false
+    },
+    {
+      "edition": "index.es.md",
+      "sectionPresent": true,
+      "bodyParagraphs": 4,
+      "studyLinks": 2,
+      "hasCodeOrDiagram": false
+    },
+    {
+      "edition": "index.fr.md",
+      "sectionPresent": true,
+      "bodyParagraphs": 4,
+      "studyLinks": 2,
+      "hasCodeOrDiagram": false
+    },
+    {
+      "edition": "index.hi.md",
+      "sectionPresent": true,
+      "bodyParagraphs": 4,
+      "studyLinks": 2,
+      "hasCodeOrDiagram": false
+    },
+    {
+      "edition": "index.id.md",
+      "sectionPresent": true,
+      "bodyParagraphs": 4,
+      "studyLinks": 2,
+      "hasCodeOrDiagram": false
+    },
+    {
+      "edition": "index.ko.md",
+      "sectionPresent": true,
+      "bodyParagraphs": 4,
+      "studyLinks": 2,
+      "hasCodeOrDiagram": false
+    },
+    {
+      "edition": "index.pt.md",
+      "sectionPresent": true,
+      "bodyParagraphs": 4,
+      "studyLinks": 2,
+      "hasCodeOrDiagram": false
+    },
+    {
+      "edition": "index.ru.md",
+      "sectionPresent": true,
+      "bodyParagraphs": 4,
+      "studyLinks": 2,
+      "hasCodeOrDiagram": false
+    },
+    {
+      "edition": "index.zh-cn.md",
+      "sectionPresent": true,
+      "bodyParagraphs": 4,
+      "studyLinks": 2,
+      "hasCodeOrDiagram": false
+    },
+    {
+      "edition": "index.zh-tw.md",
+      "sectionPresent": true,
+      "bodyParagraphs": 4,
+      "studyLinks": 2,
+      "hasCodeOrDiagram": false
+    }
+  ],
+  "verifiedClaims": [
+    "The 2000 single-seta result is stated as mean maximum adhesive force 194 ± 25 μN (n=28), after approximately 5 μm sliding and appropriate orientation/normal preload; whole-animal force is labeled extrapolation.",
+    "The 2002 live-toe comparison states 0.213 ± 0.007 N/mm² on hydrophobic GaAs and 0.218 ± 0.008 N/mm² on Si, with no significant difference (P > 0.5).",
+    "Conclusions stay within tested conditions: the experiments support a van der Waals contribution and do not rule out all secondary humidity or mechanical effects on all surfaces.",
+    "All 12 editions preserve the two inline primary-study links; the section contains no executable code, diagrams, or displayed equations."
+  ],
+  "primarySources": [
+    "https://doi.org/10.1038/35015073",
+    "https://doi.org/10.1073/pnas.192252799"
+  ],
+  "limitations": [
+    "AI translation review; independent native-language proofreading remains outstanding.",
+    "This audit covers Section 2 only; article-wide translation comparison and deployed rendering remain incomplete."
+  ]
+}
