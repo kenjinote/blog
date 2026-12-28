@@ -185,7 +185,7 @@ Estruturas matemáticas contemporâneas — como a **Teoria da Informação Inte
 
 ### 3.1 Barreiras em camadas da imunidade inata e adaptativa
 
-O organismo humano subsiste cercado por incontáveis microrganismos oportunistas — bactérias, vírus, fungos e parasitas. Se a vigilância imunológica vacilasse por alguns dias, patógenos oportunistas consumiriam os tecidos do hospedeiro. A couraça biológica humana é construída em dois níveis integrados: a ancestral **«Imunidade Inata»** e a refinada **«Imunidade Adaptativa»** dos vertebrados.
+O organismo humano subsiste cercado por incontáveis microrganismos oportunistas — bactérias, vírus, fungos e parasitas.  A couraça biológica humana é construída em dois níveis integrados: a ancestral **«Imunidade Inata»** e a refinada **«Imunidade Adaptativa»** dos vertebrados.
 
 ```
 [Cronologia e arquitetura de defesa estratificada do sistema imune]

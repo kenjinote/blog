@@ -183,7 +183,7 @@ Theoretische Modelle wie Giulio Tononis **Integrierte Informationstheorie (IIT)*
 
 ### 3.1 Gestaffelte Schutzbarrieren aus angeborener und adaptiver Immunität
 
-Der menschliche Körper existiert in einer Umwelt, die von Myriaden potenzieller Krankheitserreger – Bakterien, Viren, Pilzen und Parasiten – bevölkert ist. Würde das Immunsystem auch nur für wenige Tage ausfallen, würden opportunistische Mikroorganismen das Gewebe rasch überwältigen. Das menschliche Abwehrsystem besteht aus einer raffinierten zweistufigen Sicherheitsarchitektur: der evolutionär uralten **"angeborenen Immunität"** und der bei Wirbeltieren hochentwickelten **"adaptiven Immunität"**.
+Der menschliche Körper existiert in einer Umwelt, die von Myriaden potenzieller Krankheitserreger – Bakterien, Viren, Pilzen und Parasiten – bevölkert ist.  Das menschliche Abwehrsystem besteht aus einer raffinierten zweistufigen Sicherheitsarchitektur: der evolutionär uralten **"angeborenen Immunität"** und der bei Wirbeltieren hochentwickelten **"adaptiven Immunität"**.
 
 ```
 [Zeitachse und Schichtenarchitektur des Immunsystems]

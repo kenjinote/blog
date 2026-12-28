@@ -175,7 +175,7 @@ Pioneering neuroscientific frameworks—such as Giulio Tononi's **Integrated Inf
 
 ### 3.1 Layered Defense Barriers of Innate and Adaptive Immunity
 
-The human organism exists in an environment teeming with billions of opportunistic pathogens—bacteria, viruses, fungi, and multicellular parasites. Should the immune system fail for even a brief interval, opportunistic microorganisms would consume the host within days. The body's defense relies on an exquisite, layered architecture: ancient evolutionary **"Innate Immunity"** coupled with vertebrate-specific **"Adaptive Immunity."**
+The human organism exists in an environment teeming with billions of opportunistic pathogens—bacteria, viruses, fungi, and multicellular parasites.  The body's defense relies on an exquisite, layered architecture: ancient evolutionary **"Innate Immunity"** coupled with vertebrate-specific **"Adaptive Immunity."**
 
 ```
 [Temporal Timeline and Layered Defense Architecture of the Immune System]

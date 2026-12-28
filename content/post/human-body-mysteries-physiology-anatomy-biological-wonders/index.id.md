@@ -174,7 +174,7 @@ Upaya-upaya pemodelan matematis seperti "Integrated Information Theory (IIT)" ol
 
 ### 3.1 Dinding Pertahanan Berlapis Imunitas Bawaan dan Adaptif
 
-Tubuh manusia hidup di tengah lautan mikroorganisme patogen eksternal yang tak terhitung jumlahnya: bakteri, virus, jamur, dan parasit. Jika sistem kekebalan tubuh berhenti bekerja bahkan hanya untuk beberapa detik, bakteri oportunistik akan melahap tubuh dalam beberapa hari. Sistem pertahanan tubuh dibangun melalui kombinasi dua lapis yang sangat terintegrasi: **"Imunitas Bawaan (Innate Immunity)"** yang diwarisi dari sejarah evolusi purba, dan **"Imunitas Adaptif (Adaptive Immunity)"** yang berevolusi secara revolusioner pada vertebrata berahang.
+Tubuh manusia hidup di tengah lautan mikroorganisme patogen eksternal yang tak terhitung jumlahnya: bakteri, virus, jamur, dan parasit.  Sistem pertahanan tubuh dibangun melalui kombinasi dua lapis yang sangat terintegrasi: **"Imunitas Bawaan (Innate Immunity)"** yang diwarisi dari sejarah evolusi purba, dan **"Imunitas Adaptif (Adaptive Immunity)"** yang berevolusi secara revolusioner pada vertebrata berahang.
 
 ```
 【Kronologi Waktu dan Arsitektur Pertahanan Berlapis Sistem Imun】

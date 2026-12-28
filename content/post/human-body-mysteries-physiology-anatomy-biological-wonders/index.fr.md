@@ -184,7 +184,7 @@ Des théories d'avant-garde, telles que la **Théorie de l'information intégré
 
 ### 3.1 Barrières échelonnées de l'immunité innée et de l'immunité adaptative
 
-L'organisme humain évolue dans une biosphère saturée de milliards de micro-organismes opportunistes — bactéries, virus, champignons microscopiques et parasites. Si le système immunitaire cessait de fonctionner ne serait-ce que quelques jours, les pathogènes envahiraient l'organisme de façon létale. La ligne de défense humaine s'organise selon un diptyque d'une précision remarquable : l'**« Immunité innée »**, héritée d'un lointain passé évolutif, couplée à l'**« Immunité adaptative »**, apanage hautement perfectionné des vertébrés.
+L'organisme humain évolue dans une biosphère saturée de milliards de micro-organismes opportunistes — bactéries, virus, champignons microscopiques et parasites.  La ligne de défense humaine s'organise selon un diptyque d'une précision remarquable : l'**« Immunité innée »**, héritée d'un lointain passé évolutif, couplée à l'**« Immunité adaptative »**, apanage hautement perfectionné des vertébrés.
 
 ```
 [Chronologie et architecture défensive multicouche du système immunitaire]

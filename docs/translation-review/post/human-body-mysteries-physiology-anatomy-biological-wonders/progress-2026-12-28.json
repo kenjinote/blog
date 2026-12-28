@@ -6,18 +6,20 @@
   "reviewer": "Codex (AI)",
   "sourceLocale": "ja",
   "scope": "Structural inventory of the Japanese source and 12 translations; checked section and diagram counts, then compared the neuron-count claim and DMN energy attribution across editions against the Japanese source and cited primary studies. This is not a full article translation review.",
-  "sourceHash": "81b2438abb2dfb4e3be1065f90b50e368b853bb04256c248b74c8f73cf83b3c2",
-  "englishTranslationHash": "2f58f94c6249d861a1cac5d090f427f163cd9da79d2af83452c3ad0cbc93fb4d",
+  "sourceHash": "7063ba4dbd2b1e0040b416a3cb2df675ae028d1456f082e952fa53081137f895",
+  "englishTranslationHash": "daf182bec683bdbe082bf1de62d7f6f1e7f3eb80c7d8950d72a8c85a9afee8a3",
   "findings": [
     "All 13 editions have 25 headings and 16 text-diagram blocks.",
     "The English section heading said 860 billion neurons while its paragraph and Japanese source said about 86 billion. Corrected the heading to 86 billion.",
     "The English opening claim said adult human brain; the Japanese source specifies adult male. Corrected the English wording to adult male brain.",
-    "All editions had a diagram attributing 60–80% of the brain energy budget to the DMN. Removed that attribution across the Japanese source and 12 translations. The estimate in Raichle and Snyder concerns brain-wide energy used to support neuronal communication, while a PET-fMRI study cautions that task-negative DMN BOLD responses do not imply corresponding metabolic decreases."
+    "All editions had a diagram attributing 60–80% of the brain energy budget to the DMN. Removed that attribution across the Japanese source and 12 translations. The estimate in Raichle and Snyder concerns brain-wide energy used to support neuronal communication, while a PET-fMRI study cautions that task-negative DMN BOLD responses do not imply corresponding metabolic decreases.",
+    "Removed the unsupported deterministic claim that a seconds-long immune-system shutdown would cause death within days from the Japanese source and all 12 translations. CDC describes primary immunodeficiencies as more than 400 conditions with widely varying severity and infection risk, supporting a qualified account rather than a universal timeline."
   ],
   "sources": [
     "https://doi.org/10.1002/cne.21974",
     "https://doi.org/10.1016/j.neuroimage.2007.02.041",
-    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8271663/"
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8271663/",
+    "https://www.cdc.gov/primary-immunodeficiency/about/"
   ],
   "remaining": [
     "Read and compare the complete source and all 12 translations for meaning and omissions.",
@@ -32,17 +34,17 @@
     "The latest full-site Hugo build failed after about 10 minutes on template timeouts in related-content and article-list rendering."
   ],
   "translationHashes": {
-    "ar": "295fc7b62425d046a83194a602bb884705937e48d9a5a8d822e4d800f6791cb1",
-    "de": "48e7b511206d40407c1e807b668b4193ee1221058cac255d4282b330d43b3926",
-    "en": "2f58f94c6249d861a1cac5d090f427f163cd9da79d2af83452c3ad0cbc93fb4d",
-    "es": "e13f209c82a95094270a0a383586962c9ac49a58f7db7cb07df0abe3b7cd5b37",
-    "fr": "5457832901ed6bb680bf820b24f96508e06bba423b5e44fb3fbdccb45004d8e8",
-    "hi": "e59e55ea4574ecd7d50e7108409afd9575b5ce02c996fd1b59f73044df4815bc",
-    "id": "eff77ec7c93fe65919963f3da4ac782aabc04eeafbfff94f3472da521dd768a4",
-    "ko": "0278c4b05c55620306d5c7ebde976ca4fe0e23b218f714645366f805b3b2fb7a",
-    "pt": "e392319c1632a04cab7115fff38207facfd0976491cdf329ac03823cecfe70bb",
-    "ru": "979b0dae52dd876c6c7d93a7f670eaf7d12a3852a891f60a223952ca7edb08ef",
-    "zh-cn": "0e06dca64cd6ad4a2d6b07c7193ab4f4522bc6064604af74996f4eda11cea0a5",
-    "zh-tw": "8f4820be5e058f256473bdb73ca97837116b7d89ac7121a0049574ac10c34813"
+    "ar": "1c28a0ef6b271f58798ba6b7812572a94cfb6d9044493bd1cbc34217c91621a0",
+    "de": "02bcfce2531c46816b99bbceab109decfc681965fec8180450acd99c46fbc51d",
+    "en": "daf182bec683bdbe082bf1de62d7f6f1e7f3eb80c7d8950d72a8c85a9afee8a3",
+    "es": "5f527856b52b31b5e32303dc2a18e16902fa76f42c0e0c418797de17b27feeb4",
+    "fr": "eeaa5ae2f827220fad34e9641c29fa73349c07ce16cbd1560bb314f218cd8138",
+    "hi": "fb08c6550dc88deccc7e25c8809fa21a5973f7b96c19bac2810bed037f4aa8c3",
+    "id": "c6dc4d857fc7ee4f6e506cb8ca69bd457263557a654e99c209d69957241b609e",
+    "ko": "726b47a2c01b7d0a225e3760e2afee9ffcdcf329142464436d51e3b94807e37b",
+    "pt": "e4435f490606649a6e9d5583f3f05f98d03820f8aa4f6d83535eaca488eb511c",
+    "ru": "6862a074bd74d20c59dd1c0e05f167de64cfd4298e0a55ddd03876020dc232a1",
+    "zh-cn": "8a32d50384938d6bc1839b072f9dd15a7d287072ce3fe6b8652a6441496db573",
+    "zh-tw": "de5121f74f7155a98555159b1e85cf3c3fd19b9334c9d17b7efbda2b9f71508d"
   }
 }

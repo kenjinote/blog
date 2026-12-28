@@ -185,7 +185,7 @@ Propuestas como la **Teoría de la Información Integrada (IIT)** de Giulio Tono
 
 ### 3.1 Barreras escalonadas de la inmunidad innata y adaptativa
 
-El cuerpo humano sobrevive inmerso en un entorno repleto de patógenos microscópicos: bacterias, virus, hongos y parásitos. Si el sistema inmunitario se interrumpiera por unos pocos días, microorganismos oportunistas colonizarían y colapsarían el organismo sin remedio. Nuestra protección se articula en una formidable doble barrera: la ancestral **«Inmunidad innata»** y la altamente evolucionada **«Inmunidad adaptativa»** de los vertebrados.
+El cuerpo humano sobrevive inmerso en un entorno repleto de patógenos microscópicos: bacterias, virus, hongos y parásitos.  Nuestra protección se articula en una formidable doble barrera: la ancestral **«Inmunidad innata»** y la altamente evolucionada **«Inmunidad adaptativa»** de los vertebrados.
 
 ```
 [Cronología y arquitectura defensiva estratificada del sistema inmunitario]
