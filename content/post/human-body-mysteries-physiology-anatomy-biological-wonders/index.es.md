@@ -326,11 +326,7 @@ La telomerasa añade repeticiones teloméricas. Está activa en células germina
 
 ### 5.1 Bioquímica mitocondrial: El prodigio del nanomotor rotatorio de la ATP sintasa
 
-La moneda energética molecular universal de la fisiología humana es el **Trifosfato de Adenosina (ATP)**. Un individuo adulto en reposo sintetiza e hidroliza a diario **entre 50 y 70 kilogramos de ATP —una cantidad equivalente a su peso corporal total**.
-
-No obstante, la reserva instantánea global de ATP en todo el organismo ronda tan solo unos 50 gramos. Por ende, cada molécula de ATP debe ser producida, utilizada y recompuesta más de 1.000 veces al día en un torbellino catalítico incesante.
-
-Esta hazaña energética recae en las **Mitocondrias**, presentes por centenares o millares en casi cada célula nucleada. Surgieron hace 1.500 a 2.000 millones de años a partir de la endosimbiosis de una alfaproteobacteria aeróbica en el interior de una célula arqueana hospedadora ancestral (teoría endosimbiótica).
+El ATP (trifosfato de adenosina) es un importante portador de energía que utilizan las células. Algunas estimaciones sitúan la resíntesis diaria de ATP en adultos en unos 50–70 kg; se trata de una estimación de la cantidad total que se regenera y utiliza repetidamente, no de la cantidad almacenada simultáneamente en el cuerpo. Dividirla por una estimación del depósito de ATP no demuestra que todas las moléculas completen el mismo número de ciclos. Las mitocondrias realizan la fosforilación oxidativa en muchas células, pero su número y masa varían ampliamente según el tipo y estado celular.
 
 ```
 [Fosforilación oxidativa y nanomotor rotatorio F1Fo-ATP sintasa en la membrana interna]
@@ -349,7 +345,7 @@ Esta hazaña energética recae en las **Mitocondrias**, presentes por centenares
                              ┌──────────────────────────────────┐
                              │    ATP sintasa F1Fo (Complejo V) │
                              │ - H+ fluyen por el rotor Fo      │
-                             │ - Anillo c rota a 100-300 rps    │
+                             La velocidad de giro varía según las condiciones
                              │ - Eje gamma deforma cíclicamente │
                              │   los centros catalíticos F1     │
                              │ - ADP + Pi ──> ¡Síntesis de ATP! │
@@ -364,7 +360,7 @@ Esta hazaña energética recae en las **Mitocondrias**, presentes por centenares
    - Esta corriente impulsa a los complejos I, III y IV a bombear protones (H+) al espacio intermembrana, creando un gradiente de 150 a 200 mV y una diferencia de pH: la **fuerza protón-motriz**.
 
 3. **El nanomotor molecular rotatorio: F1Fo-ATP sintasa**:
-   - Los protones descienden a la matriz cruzando el conducto Fo, lo que induce la rotación física del anillo c a velocidades de 100 a 300 vueltas por segundo.
+   - La velocidad de giro varía según las condiciones
    - El giro del eje central gamma impone sucesivas deformaciones a las subunidades catalíticas del dominio F1, alternando entre conformaciones abierta, laxa y apretada, fusionando mecánicamente ADP y fosfato inorgánico (Pi) en ATP.
 El flujo de protones por Fo hace girar el anillo c y el eje central, lo que induce cambios conformacionales en los sitios catalíticos de F1 y favorece la síntesis de ATP. Paul Boyer y John Walker recibieron el Nobel de Química de 1997 por esclarecer el mecanismo de síntesis de ATP. Ese año, Hiroyuki Noji, Masasuke Yoshida y Kazuhiko Kinosita observaron directamente la rotación de F1 a escala de molécula única. La velocidad de giro y la eficiencia energética dependen de las condiciones y de cómo se midan; por ello no se da un valor universal.
 

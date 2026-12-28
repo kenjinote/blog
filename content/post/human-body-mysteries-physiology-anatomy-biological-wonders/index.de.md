@@ -324,11 +324,7 @@ Telomerase fügt Telomerwiederholungen an. Sie ist in Keimzellen und einigen Sta
 
 ### 5.1 Mitochondriale Biochemie: Das Wunder des rotierenden ATP-Synthase-Motors
 
-Die universelle Energiewährung aller physiologischen Prozesse des Körpers ist **Adenosintriphosphat (ATP)**. Ein erwachsener Mensch setzt täglich die unfassbare Menge von **50 bis 70 Kilogramm ATP um – eine Masse, die dem gesamten eigenen Körpergewicht entspricht**.
-
-Gleichzeitig beträgt der tatsächliche Gesamtbestand an freiem ATP im gesamten Körper zu jedem beliebigen Zeitpunkt lediglich rund 50 Gramm. Folglich muss jedes einzelne ATP-Molekül im Schnitt mehr als 1.000 Mal pro Tag synthetisiert, hydrolysiert und erneut regeneriert werden.
-
-Diese gigantische bioenergetische Leistung erbringen die **Mitochondrien**, von denen hunderte bis tausende in fast jeder kernhaltigen Zelle arbeiten. Sie entstanden vor ca. 1,5 bis 2,0 Milliarden Jahren durch die Endosymbiose eines aeroben Alphaproteobakteriums mit einer urtümlichen Wirtszelle (Endosymbiontentheorie).
+ATP (Adenosintriphosphat) ist ein wichtiger Energieträger, den Zellen nutzen. Für Erwachsene wird die täglich neu synthetisierte ATP-Menge teils auf etwa 50 bis 70 kg geschätzt. Das ist eine Schätzung des gesamten wiederholt gebildeten und verbrauchten ATP, nicht der gleichzeitig im Körper gespeicherten Menge. Aus dem Verhältnis zum geschätzten ATP-Pool folgt nicht, dass jedes ATP-Molekül gleich oft umgesetzt wird. Mitochondrien übernehmen in vielen Zellen die oxidative Phosphorylierung; ihre Zahl und Masse unterscheiden sich jedoch stark je nach Zelltyp und Zustand.
 
 ```
 [Oxidative Phosphorylierung und der rotierende F1Fo-ATP-Synthase-Motor]
@@ -347,7 +343,7 @@ Diese gigantische bioenergetische Leistung erbringen die **Mitochondrien**, von 
                              ┌──────────────────────────────────┐
                              │    F1Fo-ATP-Synthase (Komplex V) │
                              │ - H+ strömen durch den Fo-Kanal  │
-                             │ - c-Ring rotiert mit 100-300 U/s │
+                             Die Drehzahl hängt von den Bedingungen ab
                              │ - Zentrale Gamma-Achse verformt  │
                              │   zyklisch die F1-Katalysezentren│
                              │ - ADP + Pi ──> ATP-Synthese!     │
@@ -362,7 +358,7 @@ Diese gigantische bioenergetische Leistung erbringen die **Mitochondrien**, von 
    - Die freiwerdende Redoxenergie nutzen die Komplexe I, III und IV, um Protonen (H+) aus der Matrix in den Intermembranraum zu pumpen. Es baut sich eine starke elektrische Spannung (ca. 150 bis 200 mV) und ein pH-Gradient auf (**protonenmotorische Kraft**).
 
 3. **Der rotierende Nanomotor F1Fo-ATP-Synthase**:
-   - Die zurückströmenden Protonen treiben den membrandurchspannenden c-Ring der Fo-Untereinheit wie eine Wasserturbine an (mit 100 bis 300 Umdrehungen pro Sekunde).
+   - Die Drehzahl hängt von den Bedingungen ab
    - Die rotierende zentrale Gamma-Achse deformiert mechanisch die katalytischen Untereinheiten des F1-Kopfes und erzwingt so die Kondensation von ADP und anorganischem Phosphat (Pi) zu ATP.
 Der Protonenfluss durch Fo dreht den c-Ring und die γ-Achse. Dadurch ändern sich die Konformationen der katalytischen Zentren von F1, was die ATP-Synthese ermöglicht. Paul Boyer und John Walker erhielten 1997 den Nobelpreis für Chemie für die Aufklärung des ATP-Synthesemechanismus. Im selben Jahr beobachteten Hiroyuki Noji, Masasuke Yoshida und Kazuhiko Kinosita die Rotation von F1 direkt an einzelnen Molekülen. Rotationsgeschwindigkeit und Energieeffizienz hängen von Bedingungen und Messdefinition ab; deshalb wird hier kein allgemeiner Wert angegeben.
 

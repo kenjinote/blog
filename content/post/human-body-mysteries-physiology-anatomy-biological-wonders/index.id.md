@@ -312,9 +312,7 @@ Telomerase menambahkan pengulangan telomer. Enzim ini aktif pada sel germinal se
 
 ### 5.1 Biokimia Mitokondria: Keajaiban Motor Molekuler Rotasi ATP
 
-Mata uang energi universal yang menggerakkan seluruh aktivitas kehidupan manusia adalah **"ATP (Adenosin Trifosfat)"**. Berat total ATP yang dikonsumsi oleh seorang dewasa dalam tempo 24 jam mencapai angka fantastis: **"Setara dengan berat badannya sendiri, yaitu sekitar 50 hingga 70 kilogram"**. Namun, kolam cadangan ATP aktual yang berada di dalam tubuh pada waktu tertentu hanya berjumlah sekitar 50 gram. Artinya, setiap molekul ATP harus disintesis dan dihidrolisis (dipecah menjadi ADP dan Pi) secara siklik lebih dari 1000 kali setiap hari dengan kecepatan tinggi.
-
-Organel nano yang memikul beban pembangkit energi raksasa ini adalah **"Mitokondria"**, yang berjumlah ratusan hingga ribuan di dalam setiap sel eukariotik. Organel ini berasal dari peristiwa endosimbiosis sekitar 1,5 hingga 2 miliar tahun lalu ketika bakteri aerob purba (berkerabat dengan α-proteobakteri) ditelan oleh sel inang anaerob kuno (Teori Endosimbiosis).
+ATP (adenosin trifosfat) merupakan pembawa energi utama yang digunakan sel. Beberapa perkiraan menyebut sintesis ulang ATP pada orang dewasa sekitar 50–70 kg per hari; angka ini memperkirakan total ATP yang berulang kali dibentuk kembali dan digunakan, bukan jumlah yang tersimpan dalam tubuh pada satu waktu. Membaginya dengan perkiraan kumpulan ATP tidak membuktikan bahwa setiap molekul ATP berputar dengan jumlah yang sama. Mitokondria menjalankan fosforilasi oksidatif di banyak sel, tetapi jumlah dan massanya sangat bervariasi menurut jenis dan keadaan sel.
 
 ```
 【Fosforilasi Oksidatif Membran Dalam Mitokondria dan Rotasi Motor ATP Sintase (F1Fo)】

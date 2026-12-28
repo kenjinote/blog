@@ -6,8 +6,8 @@
   "reviewer": "Codex (AI)",
   "sourceLocale": "ja",
   "scope": "Structural inventory of the Japanese source and 12 translations; made targeted cross-locale corrections to neuron count, DMN energy attribution, immune shutdown timeline, V(D)J receptor diversity, and self-reactivity. Full article meaning, terminology, scientific claims, diagrams, and links remain under review.",
-  "sourceHash": "08ff456bb05ff197deb9112ac5994115433dd89c83e9127081535b79ab594cb1",
-  "englishTranslationHash": "aa6a97aeed783bededebff5f48c75c65e7bf479b7ff41aff266b96a7b58232f5",
+  "sourceHash": "68398b33d977d75e036080516737a323ebc29664cfb5c2ceae3fc094a97fb242",
+  "englishTranslationHash": "0a06a92e4b93a9fb4d866db268bb6d5e1db19146928f50683cbb9d5fb6d520a0",
   "findings": [
     "All 13 editions have 25 headings and 16 text-diagram blocks.",
     "The English section heading said 860 billion neurons while its paragraph and Japanese source said about 86 billion. Corrected the heading to 86 billion.",
@@ -19,7 +19,9 @@
     "Reworked the genome-composition diagram across the source and 12 translations: kept the approximate 1.5% coding / 98.5% noncoding split, removed percentages for introns, repeats, and regulatory DNA as if they were additive bins, and clarified that these categories can overlap. The NHGRI glossary notes that introns can contain regulatory sequences.",
     "Updated section 4.2 in the Japanese source and all 12 translations: replaced the claim that all cells have identical DNA with a qualified statement about broadly similar genomes and exceptions; clarified that epigenetics has varying definitions and that chromatin marks are not all stably inherited; made histone and DNA-methylation effects context-dependent; and described twin differences and age-related epigenetic drift without assigning a single cause.",
     "Updated the final telomerase paragraph in section 4.3 across all 13 editions: retained the reported reactivation in over 90% of human tumors, noted alternative lengthening of telomeres (ALT), and removed the claim that telomere attrition is a simple timer determining individual lifespan.",
-    "Revised the ATP synthase explanation in all 13 editions: removed the unsupported near-100% efficiency comparison and the description of ATP as mechanically compressed, and clarified that proton-driven rotation promotes conformational changes that catalyze ATP synthesis. Added the 1997 single-molecule observation and qualified rate/efficiency as condition- and measurement-dependent."
+    "Revised the ATP synthase explanation in all 13 editions: removed the unsupported near-100% efficiency comparison and the description of ATP as mechanically compressed, and clarified that proton-driven rotation promotes conformational changes that catalyze ATP synthesis. Added the 1997 single-molecule observation and qualified rate/efficiency as condition- and measurement-dependent.",
+    "Revised the opening of section 5.1 in all editions: framed the reported 50–70 kg per-day ATP resynthesis as an estimate of repeated turnover, not stored ATP, and clarified that dividing by a pool estimate does not mean each molecule cycles identically. Clarified that mitochondrial abundance varies by cell type and state.",
+    "Removed fixed, context-free ATP synthase rotation-rate claims from the 5.1 diagrams and text, and stated that rate depends on conditions. Earlier in the same section, removed the unsupported near-100% energy-efficiency claim and replaced the mechanical-compression account with proton-driven conformational catalysis."
   ],
   "sources": [
     "https://doi.org/10.1002/cne.21974",
@@ -36,7 +38,9 @@
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC7377944/",
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC3375693/",
     "https://doi.org/10.1038/386299a0",
-    "https://www.nobelprize.org/prizes/chemistry/1997/summary/"
+    "https://www.nobelprize.org/prizes/chemistry/1997/summary/",
+    "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=105606",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4988970/"
   ],
   "remaining": [
     "Read and compare the complete source and all 12 translations for meaning and omissions.",
@@ -51,17 +55,17 @@
     "The latest full-site Hugo build failed after about 10 minutes on template timeouts in related-content and article-list rendering."
   ],
   "translationHashes": {
-    "ar": "1affaa4f73cedd049db4956bb0c224cb390862006c82c064a654d42e347be7b8",
-    "de": "e62b75bb618ae06ddd022b2cb85a45be5ff340f0eab488532d0df4999584c39a",
-    "en": "aa6a97aeed783bededebff5f48c75c65e7bf479b7ff41aff266b96a7b58232f5",
-    "es": "6caf81fe8c7619c2b8dddb0d189b17641186bb4a0cafc5ec1bcd73985baf3723",
-    "fr": "7b0aec59d6bdf8886f7ccbb3c7a076aae29e0a39c7897536c1585f3413cc5215",
-    "hi": "76caaa316ddc73048511b56849c3167a1593fa7f516f13b4a75b5d9434123e87",
-    "id": "55c94d3f0d27a6f1192eb25a9b34aa74de79afc50dd02e59f974aeff1e0c06e2",
-    "ko": "acff1e471a1ba15e1f0ada520aac1edcf549a25db8a4f71421247143cad04c54",
-    "pt": "e1bcf963ea7cd2339d8643557a043874c646b70623172af48b262356421235cd",
-    "ru": "733d6f600aaf893ede8d8250064f7931cbe04cc945a6e7518b16d8a0b38e23b5",
-    "zh-cn": "a197605ca1341db6e0a3b9d684d5b14cb4ca098f229f1a6ee4ac9d2e8fc3972e",
-    "zh-tw": "65963db192c3a192f22afcddc36611ed15dfec493e52dd23d172222e84b088c3"
+    "ar": "61171bf0c2ee1bc278dfcd676e69980c624579e6eebab1ea6be17ba2bb5bbc4e",
+    "de": "85bdd3a6a549ad386fe0dc91e43b697f8388a0063e373f0bb74726bc62d89a1c",
+    "en": "0a06a92e4b93a9fb4d866db268bb6d5e1db19146928f50683cbb9d5fb6d520a0",
+    "es": "7a8afbad13c0a26f813085f839af09d52c5625f1a7d84cff6dea6a3fadfb46f1",
+    "fr": "f37bfe7fc5faca90a09549157f1bfe1bf5b4983c5067184bc488d5edd78fd851",
+    "hi": "1c9ff095901f2867730ab3ca2ba23f0fa66b6d7cceabeff1b6f75e879af53a1b",
+    "id": "a3097b8c445b20adc0e7b5ec047093e6435cde2beefa9273ff5e13ae4503b042",
+    "ko": "398e16c03fdd0e932e23ea7702214865f6677dec66cf96c31209cf49bb0dc067",
+    "pt": "9b799aa31e69ba5e501a83996a7460ff6bf3db2075b20189abff35c526b5e6b4",
+    "ru": "0c5c5667618734c8daecf1d9598f1ef3f5014b5bd7a82cf2fd7f0677c41edcb1",
+    "zh-cn": "8ddda45f405fba238483350ef83b87a6560b60875c572d1ad29d1438e25b73e5",
+    "zh-tw": "58b9b7a0a758919bb5ddb110cc8bb1a1aa5088a309d4d526a31d21ad4eed4e4b"
   }
 }

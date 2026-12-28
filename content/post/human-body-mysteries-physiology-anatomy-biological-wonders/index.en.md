@@ -316,11 +316,7 @@ Telomerase adds telomere repeats. It is active in germ cells and some stem and p
 
 ### 5.1 Mitochondrial Biochemistry: Wonders of the Rotary Molecular Motor Synthesizing ATP
 
-The universal chemical energy currency powering every physiological process in the human body is **Adenosine Triphosphate (ATP)**. An adult human at rest synthesizes and hydrolyzes a staggering **50 to 70 kilograms of ATP per day—a mass roughly equivalent to the individual's entire body weight**.
-
-Yet, the total instantaneous pool of ATP within the entire human body at any given millisecond is merely around 50 grams. Consequently, every single ATP molecule is recycled, charged, and dephosphorylated back to ADP more than 1,000 times every 24 hours.
-
-This phenomenal bioenergetic turnover is executed by **Mitochondria**, organelles present in quantities of hundreds to thousands within nearly every nucleated cell. Mitochondria arose approximately 1.5 to 2.0 billion years ago when an aerobic alpha-proteobacterial ancestor entered an endosymbiotic relationship with an ancient archaebacterial host (the Endosymbiotic Theory).
+ATP (adenosine triphosphate) is a major energy carrier used by cells. Estimates sometimes put adult ATP resynthesis at about 50–70 kg per day; this is an estimate of the total ATP repeatedly regenerated and used, not the amount stored in the body at one time. Dividing it by an estimate of the ATP pool does not show that every ATP molecule cycles the same number of times. Mitochondria carry out oxidative phosphorylation in many cells, but their number and mass vary widely by cell type and state.
 
 ```
 [Oxidative Phosphorylation and F1Fo-ATP Synthase Rotary Motor in the Inner Mitochondrial Membrane]
@@ -339,7 +335,7 @@ This phenomenal bioenergetic turnover is executed by **Mitochondria**, organelle
                              ┌──────────────────────────────────┐
                              │    F1Fo-ATP Synthase (Complex V) │
                              │ - Protons funnel down Fo rotor   │
-                             │ - c-ring spins at 100-300 rps!   │
+                             Rotation rate varies with conditions
                              │ - Central gamma shaft rotates,   │
                              │   driving cyclic conformations   │
                              │   in F1 beta-subunits            │
@@ -355,7 +351,7 @@ This phenomenal bioenergetic turnover is executed by **Mitochondria**, organelle
    - This vector pumping generates a massive transmembrane electrical potential (~150 to 200 mV, inside negative) and a trans-bilayer pH differential, collectively establishing the **electrochemical proton gradient (proton-motive force)**.
 
 3. **The Rotary Nanomotor: F1Fo-ATP Synthase**:
-   - Protons return to the matrix by passing through the hydrophobic Fo base embedded in the inner membrane, inducing mechanical torque that spins the oligomeric c-ring at hundreds of revolutions per second.
+   - Rotation rate varies with conditions
    - This rotation turns the asymmetrical central gamma shaft, which sequentially deforms the catalytic beta subunits of the soluble F1 headpiece through three successive conformational states: "Open" (ADP and Pi bind), "Loose" (substrates align), and "Tight" (spontaneous ATP condensation).
 Proton flow through Fo rotates the c-ring and central shaft, driving conformational changes in F1 catalytic sites that promote ATP synthesis. Paul Boyer and John Walker received the 1997 Nobel Prize in Chemistry for elucidating the ATP synthesis mechanism. That year, Hiroyuki Noji, Masasuke Yoshida, and Kazuhiko Kinosita directly observed F1 rotation at the single-molecule level. Rotation rate and energy efficiency depend on conditions and measurement boundaries, so no universal value is given here.
 

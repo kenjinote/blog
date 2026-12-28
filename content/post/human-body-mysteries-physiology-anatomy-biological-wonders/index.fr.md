@@ -325,11 +325,7 @@ La télomérase ajoute des répétitions télomériques. Elle est active dans le
 
 ### 5.1 Biochimie mitochondriale : Les prodiges du moteur moléculaire rotatif de l'ATP synthase
 
-L'ATP (**Adénosine Triphosphate**) est la devise énergétique universelle de tous les processus biologiques humains. Un être humain adulte au repos consomme et hydrolyse chaque jour **entre 50 et 70 kilogrammes d'ATP — une masse équivalant à son propre poids corporel**.
-
-Pourtant, la quantité totale d'ATP libre présente dans tout l'organisme à un instant donné n'est que d'environ 50 grammes. Cela signifie que chaque molécule d'ATP est synthétisée, utilisée et régénérée plus de 1 000 fois toutes les 24 heures.
-
-Cette formidable machinerie énergétique est assurée par les **Mitochondries**, présentes à raison de centaines ou de milliers d'unités par cellule. Elles sont nées il y a 1,5 à 2 milliards d'années de l'incorporation endosymbiotique d'une alpha-protéobactérie aérobie au sein d'une cellule hôte archéenne ancestrale (théorie endosymbiotique).
+L’ATP (adénosine triphosphate) est un important vecteur d’énergie utilisé par les cellules. Certaines estimations évaluent à environ 50–70 kg par jour la resynthèse d’ATP chez l’adulte ; il s’agit de la quantité totale régénérée et utilisée à plusieurs reprises, et non de la quantité stockée dans l’organisme à un instant donné. La diviser par une estimation du stock d’ATP ne montre pas que chaque molécule effectue le même nombre de cycles. Les mitochondries assurent la phosphorylation oxydative dans de nombreuses cellules, mais leur nombre et leur masse varient fortement selon le type et l’état cellulaires.
 
 ```
 [Phosphorylation oxydative et moteur rotatif de l'ATP synthase F1Fo dans la membrane interne]
@@ -348,7 +344,7 @@ Cette formidable machinerie énergétique est assurée par les **Mitochondries**
                              ┌──────────────────────────────────┐
                              │    ATP synthase F1Fo (Complexe V)│
                              │ - H+ traversent le rotor Fo      │
-                             │ - Anneau c tourne à 100-300 tr/s │
+                             La vitesse de rotation varie selon les conditions
                              │ - Axe central gamma déforme les  │
                              │   sites catalytiques F1          │
                              │ - ADP + Pi ──> Synthèse d'ATP !  │
