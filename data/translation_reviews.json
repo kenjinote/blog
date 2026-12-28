@@ -128,36 +128,36 @@
     },
     "post/cross-site-scripting-xss-csrf-security/index.en.md": {
       "source": "post/cross-site-scripting-xss-csrf-security/index.md",
-      "reviewedAt": "2026-12-28",
+      "reviewedAt": "2026-12-29",
       "reviewer": "Codex (AI)",
       "sourceHash": "3ac521458b83784003257f4e87a82cf8c7ad8e366fc34ed8985220f8385e89e3",
       "translationHash": "134c78d96e6535075253e8771788754bfe2e9807c7d02f8d0adfbcacd308d1ee",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/cross-site-scripting-xss-csrf-security/review.json",
-      "evidenceHash": "e5003e98453881d36b343dc012dbd4583fce69a1a0fc77822d6a3708719dc2a6",
-      "scopeIncomplete": true
+      "evidenceHash": "a5085c75410f7a0a9a22610cd54f44ac26fc17e787735419193e675afe33caef",
+      "scopeIncomplete": false
     },
     "post/cross-site-scripting-xss-csrf-security/index.zh-cn.md": {
       "source": "post/cross-site-scripting-xss-csrf-security/index.md",
-      "reviewedAt": "2026-12-28",
+      "reviewedAt": "2026-12-29",
       "reviewer": "Codex (AI)",
       "sourceHash": "3ac521458b83784003257f4e87a82cf8c7ad8e366fc34ed8985220f8385e89e3",
       "translationHash": "a03fe72ba8bcec2607ce39f9e248253bc1d6ceb6961cf2075660cfefc5a46e7f",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/cross-site-scripting-xss-csrf-security/review.json",
-      "evidenceHash": "2f31026f6cd01a89aa2dad3bfaa04d9e2eda788b81d18ca7b60e27b173f5c32b",
-      "scopeIncomplete": true
+      "evidenceHash": "eaa0722c0246bed548233c8432b7813b555a05c68bb342231661ba8209bb0860",
+      "scopeIncomplete": false
     },
     "post/cross-site-scripting-xss-csrf-security/index.zh-tw.md": {
       "source": "post/cross-site-scripting-xss-csrf-security/index.md",
-      "reviewedAt": "2026-12-28",
+      "reviewedAt": "2026-12-29",
       "reviewer": "Codex (AI)",
       "sourceHash": "3ac521458b83784003257f4e87a82cf8c7ad8e366fc34ed8985220f8385e89e3",
       "translationHash": "66fe90b9f89ed6edcb35812f2ff26ebf288a094d80bd22318fa46933fc456f97",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/cross-site-scripting-xss-csrf-security/review.json",
-      "evidenceHash": "ef9d531c39445f8d80f2633904e3b4adb5e9b0e9b547028cd04bfa06fb9ad4d6",
-      "scopeIncomplete": true
+      "evidenceHash": "3929020e867f03bc4b3d2ad7e81ba138753523d1b8224eb5f34edf36988184ea",
+      "scopeIncomplete": false
     },
     "post/history-of-unicode-encoding/index.en.md": {
       "source": "post/history-of-unicode-encoding/index.md",
@@ -194,102 +194,102 @@
     },
     "post/cross-site-scripting-xss-csrf-security/index.es.md": {
       "source": "post/cross-site-scripting-xss-csrf-security/index.md",
-      "reviewedAt": "2026-12-28",
+      "reviewedAt": "2026-12-29",
       "reviewer": "Codex (AI)",
       "sourceHash": "3ac521458b83784003257f4e87a82cf8c7ad8e366fc34ed8985220f8385e89e3",
       "translationHash": "b271eee677faedb50477c985e7412377896c1d9569ed4f2c9165281326ae5483",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/cross-site-scripting-xss-csrf-security/review.json",
-      "evidenceHash": "8d7b901a406408b58d2fb4573eebd23cca1b50ecc5404b3967f90122fcd3c6cb",
-      "scopeIncomplete": true
+      "evidenceHash": "7aed66b1bca41218058b5786680fbdb4efb350d74cf060afdef455e851aa34b9",
+      "scopeIncomplete": false
     },
     "post/cross-site-scripting-xss-csrf-security/index.ko.md": {
       "source": "post/cross-site-scripting-xss-csrf-security/index.md",
-      "reviewedAt": "2026-12-28",
+      "reviewedAt": "2026-12-29",
       "reviewer": "Codex (AI)",
       "sourceHash": "3ac521458b83784003257f4e87a82cf8c7ad8e366fc34ed8985220f8385e89e3",
       "translationHash": "b17c289296327f7ec8cebd9b97a92ebd68f9fd3b5edf10a9d9ea17b20140b017",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/cross-site-scripting-xss-csrf-security/review.json",
-      "evidenceHash": "d295630c9292aea62249e64b0acb44c5a4dd155020263a54ef93ea4536be700b",
-      "scopeIncomplete": true
+      "evidenceHash": "9d3a6e0b313e021d084a26f6e0ed3f3eeaaa51fd4f2f859d38c7035388fa6d58",
+      "scopeIncomplete": false
     },
     "post/cross-site-scripting-xss-csrf-security/index.pt.md": {
       "source": "post/cross-site-scripting-xss-csrf-security/index.md",
-      "reviewedAt": "2026-12-28",
+      "reviewedAt": "2026-12-29",
       "reviewer": "Codex (AI)",
       "sourceHash": "3ac521458b83784003257f4e87a82cf8c7ad8e366fc34ed8985220f8385e89e3",
       "translationHash": "0b8fb65556fa3cdd08957c7264c30babf3350ec893e16774e7159f483d6c7542",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/cross-site-scripting-xss-csrf-security/review.json",
-      "evidenceHash": "bbe3196a0ee790bde70362072e56930cd084ca0ae6ebc7be651631f17394558f",
-      "scopeIncomplete": true
+      "evidenceHash": "dffe6d722d458f5a5509ae225bb9c18b9ecd2be983e521dd1c8203cbc310bff4",
+      "scopeIncomplete": false
     },
     "post/cross-site-scripting-xss-csrf-security/index.hi.md": {
       "source": "post/cross-site-scripting-xss-csrf-security/index.md",
-      "reviewedAt": "2026-12-28",
+      "reviewedAt": "2026-12-29",
       "reviewer": "Codex (AI)",
       "sourceHash": "3ac521458b83784003257f4e87a82cf8c7ad8e366fc34ed8985220f8385e89e3",
       "translationHash": "6e1369b0ba90ae77c51280c4e55f8f28519d98a1119fcaf61adc3b2910772af1",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/cross-site-scripting-xss-csrf-security/review.json",
-      "evidenceHash": "1ebc041536936fac2ee42c6ac60e60e4aefde788cf9089d4c7b68a3182620b9c",
-      "scopeIncomplete": true
+      "evidenceHash": "6f5e63a277db8e8bdbde22d0a7ac108025b5ab4eb26d43b628ae1923cdfecda6",
+      "scopeIncomplete": false
     },
     "post/cross-site-scripting-xss-csrf-security/index.fr.md": {
       "source": "post/cross-site-scripting-xss-csrf-security/index.md",
-      "reviewedAt": "2026-12-28",
+      "reviewedAt": "2026-12-29",
       "reviewer": "Codex (AI)",
       "sourceHash": "3ac521458b83784003257f4e87a82cf8c7ad8e366fc34ed8985220f8385e89e3",
       "translationHash": "53ac8ea199a7be94e8a34e9755ed04daeace76a1f228af26af044a4a498a34a3",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/cross-site-scripting-xss-csrf-security/review.json",
-      "evidenceHash": "292518b63c971c7de87a7bc66282fa62b55f77f24516924ce5331cea57ac4996",
-      "scopeIncomplete": true
+      "evidenceHash": "c3167e8b6e96692a971e7eec7bec225190b2bb4e114b40db18492de45ac98525",
+      "scopeIncomplete": false
     },
     "post/cross-site-scripting-xss-csrf-security/index.de.md": {
       "source": "post/cross-site-scripting-xss-csrf-security/index.md",
-      "reviewedAt": "2026-12-28",
+      "reviewedAt": "2026-12-29",
       "reviewer": "Codex (AI)",
       "sourceHash": "3ac521458b83784003257f4e87a82cf8c7ad8e366fc34ed8985220f8385e89e3",
       "translationHash": "5380e59ca630f22b051e16969a3bc35f23e8bd10aec0f879c377af0730ec1b1a",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/cross-site-scripting-xss-csrf-security/review.json",
-      "evidenceHash": "3aefe2863ef376710ff4981831ad76565ea26d774df9618beeacec6006b7879c",
-      "scopeIncomplete": true
+      "evidenceHash": "d42c5778c0be43058234299705bc542579f9a9083f1760608d75ce6c9ef07d69",
+      "scopeIncomplete": false
     },
     "post/cross-site-scripting-xss-csrf-security/index.ar.md": {
       "source": "post/cross-site-scripting-xss-csrf-security/index.md",
-      "reviewedAt": "2026-12-28",
+      "reviewedAt": "2026-12-29",
       "reviewer": "Codex (AI)",
       "sourceHash": "3ac521458b83784003257f4e87a82cf8c7ad8e366fc34ed8985220f8385e89e3",
       "translationHash": "74d0c9347c92fd6ccf613e2fcb4037060852ed2bc5b371939182e17268eba463",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/cross-site-scripting-xss-csrf-security/review.json",
-      "evidenceHash": "483cf0343eeebf87d71915b64e3ce6fa0f6b16c479ed2c699657c10c7117b6ad",
-      "scopeIncomplete": true
+      "evidenceHash": "417e079eb73c1f70239ae396698146a7ad09e49227e149fa5bb7bc722584fe5a",
+      "scopeIncomplete": false
     },
     "post/cross-site-scripting-xss-csrf-security/index.ru.md": {
       "source": "post/cross-site-scripting-xss-csrf-security/index.md",
-      "reviewedAt": "2026-12-28",
+      "reviewedAt": "2026-12-29",
       "reviewer": "Codex (AI)",
       "sourceHash": "3ac521458b83784003257f4e87a82cf8c7ad8e366fc34ed8985220f8385e89e3",
       "translationHash": "9114ef92802e22c20ed673396fb0ec9d6d2eb0021b625d5bd19c7019fd708e76",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/cross-site-scripting-xss-csrf-security/review.json",
-      "evidenceHash": "513de1b1a6140b363e06bb842847aaf50de49e8268dbb62e0a986422cbc2b46e",
-      "scopeIncomplete": true
+      "evidenceHash": "f7998468604cabcd3047b9ac776609c48af36330c4bec746353bb22614bf4304",
+      "scopeIncomplete": false
     },
     "post/cross-site-scripting-xss-csrf-security/index.id.md": {
       "source": "post/cross-site-scripting-xss-csrf-security/index.md",
-      "reviewedAt": "2026-12-28",
+      "reviewedAt": "2026-12-29",
       "reviewer": "Codex (AI)",
       "sourceHash": "3ac521458b83784003257f4e87a82cf8c7ad8e366fc34ed8985220f8385e89e3",
       "translationHash": "d3527266506f5c94fcc3ca51e0a2ac8bbf29077e325ba45e46e3c9e69e55119d",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/cross-site-scripting-xss-csrf-security/review.json",
-      "evidenceHash": "7e4b49e3688e242a09f1e36d3d50bbe5f2d30bd9d2012ebfee36b6a8bcbddfd2",
-      "scopeIncomplete": true
+      "evidenceHash": "dcb7c5c501bc88287c6488cb14978ee321ac6bbf85d08b18d80a939bc49eb166",
+      "scopeIncomplete": false
     },
     "post/history-of-unicode-encoding/index.es.md": {
       "source": "post/history-of-unicode-encoding/index.md",
@@ -48329,14 +48329,14 @@
     },
     "post/cross-site-scripting-xss-csrf-security/index.th.md": {
       "source": "post/cross-site-scripting-xss-csrf-security/index.md",
-      "reviewedAt": "2026-12-28",
+      "reviewedAt": "2026-12-29",
       "reviewer": "Codex (AI)",
       "sourceHash": "3ac521458b83784003257f4e87a82cf8c7ad8e366fc34ed8985220f8385e89e3",
       "translationHash": "b89306f27745e15568092a04b8dc5403e51195b920860716d2870ed7bfe83485",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/cross-site-scripting-xss-csrf-security/review.json",
-      "evidenceHash": "ac5f358a944c5395a86c9cd30eab8452217cec69245b92329594b7b5a2c93b41",
-      "scopeIncomplete": true
+      "evidenceHash": "e675ffe787aa339bd9da957d1dd3c6415535c0c8cbdbdb4630c35278b77e34b7",
+      "scopeIncomplete": false
     },
     "post/history-of-unicode-encoding/index.th.md": {
       "source": "post/history-of-unicode-encoding/index.md",
@@ -96165,5 +96165,5 @@
       "evidenceHash": "f9d3765e20951eafb44ac678b09b9076aaa0f454b04c9ad6ade0134874bd03ec"
     }
   },
-  "updatedAt": "2026-12-28"
+  "updatedAt": "2026-12-29"
 }
