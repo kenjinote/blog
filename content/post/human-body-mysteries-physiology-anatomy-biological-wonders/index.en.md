@@ -53,11 +53,11 @@ Drawing upon cutting-edge discoveries across modern molecular biology, neuroscie
 
 ---
 
-## 2. Neuroscience of the Brain and Consciousness: 860 Billion Neurons and the Emergence of Mind and Consciousness
+## 2. Neuroscience of the Brain and Consciousness: 86 Billion Neurons and the Emergence of Mind and Consciousness
 
 ### 2.1 Electrochemical Signaling of Neurons and the Hodgkin-Huxley Mechanism
 
-The adult human brain harbors approximately 86 billion neurons alongside an approximately equal number of non-neuronal glial cells (astrocytes, oligodendrocytes, and microglia). Each neuron establishes thousands to tens of thousands of synaptic connections with neighboring cells, forming an astronomical connectome of 100 to 500 trillion synapses across the entire cerebrum. This synaptic density dwarfs the number of stars in the Milky Way galaxy (estimated at 100 to 400 billion).
+The adult male brain harbors approximately 86 billion neurons alongside an approximately equal number of non-neuronal glial cells (astrocytes, oligodendrocytes, and microglia). Each neuron establishes thousands to tens of thousands of synaptic connections with neighboring cells, forming an astronomical connectome of 100 to 500 trillion synapses across the entire cerebrum. This synaptic density dwarfs the number of stars in the Milky Way galaxy (estimated at 100 to 400 billion).
 
 Information transmission across neural circuits relies on the alternating interconversion between **"electrical signals (action potentials)"** traversing the cell membrane and **"chemical signals (neurotransmitters)"** crossing the synaptic cleft.
 

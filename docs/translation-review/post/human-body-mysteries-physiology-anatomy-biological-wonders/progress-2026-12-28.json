@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "article": "post/human-body-mysteries-physiology-anatomy-biological-wonders",
+  "status": "partial_review_in_progress",
+  "reviewedAt": "2026-12-28",
+  "reviewer": "Codex (AI)",
+  "sourceLocale": "ja",
+  "scope": "Structural inventory of the Japanese source and 12 translations; checked section and diagram counts, then compared the neuron-count title and opening claim in English against the Japanese source and the cited primary study. This is not a full article translation review.",
+  "sourceHash": "0ef418803f6fa91c493086b5d7a7f4a264a6de665d851a6434681664f47b89c5",
+  "englishTranslationHash": "6ebe5574f948b52ee5dcb4b16efc6ebb42d4403a05bd23c4a553a52b4859ff4b",
+  "findings": [
+    "All 13 editions have 25 headings and 16 text-diagram blocks.",
+    "The English section heading said 860 billion neurons while its paragraph and Japanese source said about 86 billion. Corrected the heading to 86 billion.",
+    "The English opening claim said adult human brain; the Japanese source specifies adult male. Corrected the English wording to adult male brain."
+  ],
+  "sources": [
+    "https://doi.org/10.1002/cne.21974"
+  ],
+  "remaining": [
+    "Read and compare the complete source and all 12 translations for meaning and omissions.",
+    "Verify terminology, all numerical and scientific claims, diagrams, and internal/external links.",
+    "Check the remaining translations against current primary sources where needed.",
+    "Run a viable content-slice build and verify the published routes after integration."
+  ],
+  "limitations": [
+    "AI review only; no native-language editorial sign-off.",
+    "The article has no Markdown hyperlinks in any edition.",
+    "No full review records were added to data/translation_reviews.json because the article review is incomplete.",
+    "The latest full-site Hugo build failed after about 10 minutes on template timeouts in related-content and article-list rendering."
+  ]
+}
