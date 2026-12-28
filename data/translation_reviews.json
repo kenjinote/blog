@@ -93993,10 +93993,10 @@
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "sourceHash": "c1c0b1913330eb035cf010f3e23fe4e3d9b1ea051b11081dcd8d929cfccc7aa5",
-      "translationHash": "396fd8737fde347c696b07de6755e721aa4a536f585685dec82d97fb050b016f",
+      "translationHash": "1582b066b83330a4402216b0ec37f604706a3632406a8cda3727b66aee019b97",
       "reviewKind": "ai",
-      "evidence": "docs/translation-review/post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/section-7-1-7-2-review-records-2026-12-28.json",
-      "evidenceHash": "2e2df24e1f91e37eca16eb33610e1d5f2621ae1c437cdf65a7424b1dda84025c",
+      "evidence": "docs/translation-review/post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/arabic-recovery-audit-2026-12-28.json",
+      "evidenceHash": "736765d41e221714242d982e2c9d961edc5d0bf609ce1aab5fb60fb52a61fea7",
       "scopeIncomplete": true
     },
     "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.de.md": {

@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ar.md": {
+      "reviewKind": "ai",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "source": "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ja.md",
+      "sourceHash": "c1c0b1913330eb035cf010f3e23fe4e3d9b1ea051b11081dcd8d929cfccc7aa5",
+      "translationHash": "1582b066b83330a4402216b0ec37f604706a3632406a8cda3727b66aee019b97",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Restored Arabic Sections 3–6 from the preserved pre-regression article copy; compared the section structure and Section 6 claims against the Japanese source, including the distinction between general film peeling and measured frictional adhesion. Full article-wide semantic review remains pending."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked restored hierarchical-seta, contact-splitting, directional-adhesion, and toe-release terms against the corresponding Japanese headings and article structure; native-language proofreading remains pending."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the restored Kendall energy terms, peel equation, and measured detachment angles against Japanese source values; target render reports 190 math spans and zero math errors for Arabic."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The article contains no executable code."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Arabic bibliography has 31 entries and matches the Japanese bibliography text exactly; Arabic and Japanese external URL destination sets match. Target render reports HTTP 200 for all 13 editions."
+        }
+      },
+      "summary": "Recovered the Arabic article sections and missing directional-adhesion diagram from a preserved copy, kept the current reviewed Sections 7.1–7.2 and bibliography, and checked the 13-edition targeted render. This record does not claim a complete article translation review.",
+      "limitations": [
+        "AI-authored; native Arabic proofreading remains needed.",
+        "Full semantic, terminology, equation, and citation review of every article section remains incomplete.",
+        "Only a targeted article render was checked; deployment verification remains pending."
+      ]
+    }
+  }
+}
