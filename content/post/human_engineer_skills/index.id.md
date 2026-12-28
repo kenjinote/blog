@@ -120,17 +120,13 @@ Perangkat lunak modern telah berevolusi dari monolit yang berjalan pada satu ser
 
 ### 4.1 Teorema CAP dan Penilaian Trade-off
 
-Saat merancang [sistem terdistribusi](/id/p/cap-theorem-distributed-systems-tradeoff/), insinyur selalu dihadapkan pada "Teorema CAP". Teorema CAP adalah prinsip yang menyatakan bahwa sebuah [sistem terdistribusi](/id/p/cap-theorem-distributed-systems-tradeoff/) hanya dapat memenuhi dua dari tiga karakteristik berikut secara bersamaan:
+Teorema CAP tidak berarti bahwa sistem selalu dapat memilih sembarang dua dari tiga sifat. Dalam formalisasi Gilbert dan Lynch, saat terjadi partisi jaringan, layanan tidak dapat menjamin konsistensi linearizable dan ketersediaan secara bersamaan. Di sini, ketersediaan berarti setiap permintaan ke node yang tidak gagal memperoleh respons. Toleransi partisi menjelaskan perilaku sistem ketika komunikasi antarkelompok node tertunda atau hilang.
 
-- **[Consistency](https://kenji.blog/id/p/cap-theorem-distributed-systems-tradeoff/) (Konsistensi)**: Apakah semua node melihat data yang sama pada waktu yang sama?
-- **[Availability](https://kenji.blog/id/p/cap-theorem-distributed-systems-tradeoff/) (Ketersediaan)**: Apakah sistem terus merespons meskipun beberapa node mengalami kegagalan?
-- **[Partition Tolerance](https://kenji.blog/id/p/cap-theorem-distributed-systems/) (Toleransi Partisi)**: Apakah sistem terus beroperasi meskipun terjadi pemisahan (partisi) jaringan?
+- **Consistency (konsistensi)**: hasil baca dan tulis setara dengan satu eksekusi berurutan yang valid (linearizability)
+- **Availability (ketersediaan)**: permintaan ke node yang tidak gagal tetap memperoleh respons saat terjadi partisi
+- **Partition Tolerance (toleransi partisi)**: sistem memiliki perilaku yang terdefinisi meskipun komunikasi antar-node terpartisi, tertunda, atau hilang
 
-$$ P(\text{[Availability](https://kenji.blog/id/p/cap-theorem-distributed-systems-tradeoff/)} \cup \text{[Consistency](https://kenji.blog/id/p/cap-theorem-distributed-systems-tradeoff/)}) | \text{PartitionTolerance} $$
-
-Karena pemisahan (Partition) jaringan tidak dapat dihindari di jaringan nyata, insinyur harus membuat penilaian trade-off yang ketat dan berkaitan langsung dengan kebutuhan bisnis, seperti "Sistem pembayaran ini memprioritaskan Consistency (Konsistensi) dan akan menghentikan layanan jika terjadi kegagalan (CP)" atau "Timeline SNS ini memprioritaskan Availability (Ketersediaan) dan mentolerir inkonsistensi data sementara (AP)."
-
-Meskipun AI dapat menulis "kode yang memprioritaskan C" atau "kode yang memprioritaskan A", ia tidak dapat secara otonom membuat keputusan yang melibatkan risiko bisnis tentang "mana yang harus diprioritaskan."
+Saat terjadi partisi, desain yang mengutamakan konsistensi (CP) dapat menunda atau menolak sebagian permintaan demi menjaga konsistensi. Desain yang mengutamakan ketersediaan (AP) dapat merespons dari masing-masing sisi dengan nilai lama atau bertentangan, lalu menyelaraskannya kemudian. CP dan AP menjelaskan pilihan desain saat partisi; keduanya bukan label mutlak yang selalu membatasi setiap sistem atau permintaan pada pilihan tetap dua sifat.
 
 ### 4.2 Komunikasi Asinkron dan Konsistensi Akhir ([Eventual Consistency](https://kenji.blog/id/p/cap-theorem-distributed-systems-tradeoff/))
 

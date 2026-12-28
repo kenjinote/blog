@@ -120,17 +120,13 @@ Les logiciels modernes ont évolué de monolithes fonctionnant sur un seul serve
 
 ### 4.1 Théorème CAP et décisions de compromis
 
-Lors de la conception de [systèmes distribués](/fr/p/cap-theorem-distributed-systems-tradeoff/), les ingénieurs sont constamment confrontés au "théorème CAP". Le théorème CAP est un principe stipulant qu'un système distribué ne peut satisfaire simultanément que deux des trois propriétés suivantes :
+Le théorème CAP ne signifie pas qu’un système peut toujours choisir deux propriétés quelconques parmi trois. Dans la formalisation de Gilbert et Lynch, lors d’une partition réseau, un service ne peut pas garantir à la fois la cohérence linéarisable et la disponibilité. Ici, la disponibilité signifie que chaque requête adressée à un nœud non défaillant reçoit une réponse. La tolérance au partitionnement décrit le fonctionnement lorsque la communication entre groupes de nœuds est retardée ou perdue.
 
-- **[Consistency](https://kenji.blog/fr/p/cap-theorem-distributed-systems-tradeoff/) (Cohérence)** : Tous les nœuds voient-ils les mêmes données au même moment ?
-- **[Availability](https://kenji.blog/fr/p/cap-theorem-distributed-systems-tradeoff/) (Disponibilité)** : Le système continue-t-il de répondre même si certains nœuds tombent en panne ?
-- **[Partition Tolerance](https://kenji.blog/fr/p/cap-theorem-distributed-systems/) (Tolérance au partitionnement)** : Le système continue-t-il de fonctionner même s'il y a une rupture du réseau ?
+- **Consistency (cohérence)** : les lectures et écritures équivalent à une exécution séquentielle valide unique (linéarisabilité)
+- **Availability (disponibilité)** : les requêtes adressées aux nœuds non défaillants reçoivent une réponse pendant la partition
+- **Partition Tolerance (tolérance au partitionnement)** : le système a un comportement défini malgré une communication coupée, retardée ou perdue entre les nœuds
 
-$$ P(\text{[Availability](https://kenji.blog/fr/p/cap-theorem-distributed-systems-tradeoff/)} \cup \text{[Consistency](https://kenji.blog/fr/p/cap-theorem-distributed-systems-tradeoff/)}) | \text{PartitionTolerance} $$
-
-Dans les réseaux réels, le partitionnement (Partition) est inévitable, de sorte que les ingénieurs doivent prendre des décisions de compromis strictes directement liées aux exigences métier, telles que "Ce système de paiement donne la priorité à la cohérence et arrêtera le service en cas de panne (CP)" ou "La timeline de ce réseau social donne la priorité à la disponibilité et tolère des incohérences de données temporaires (AP)".
-
-L'IA peut écrire "du code qui privilégie C" ou "du code qui privilégie A", mais elle ne peut pas prendre de manière autonome la décision de "lequel privilégier", décision qui implique des risques métier.
+Pendant une partition, une conception privilégiant la cohérence (CP) peut retarder ou refuser certaines requêtes pour la préserver. Une conception privilégiant la disponibilité (AP) peut répondre de chaque côté avec des valeurs périmées ou contradictoires, à réconcilier ensuite. CP et AP décrivent des choix de conception en cas de partition ; ce ne sont pas des étiquettes absolues qui imposent à tout système ou à toute requête de choisir deux propriétés.
 
 ### 4.2 Communication asynchrone et cohérence à terme ([Eventual Consistency](https://kenji.blog/fr/p/cap-theorem-distributed-systems-tradeoff/))
 

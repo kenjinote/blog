@@ -1,0 +1,534 @@
+{
+  "version": 1,
+  "article": "post/human_engineer_skills",
+  "reviews": {
+    "post/human_engineer_skills/index.ar.md": {
+      "source": "post/human_engineer_skills/index.md",
+      "translation": "post/human_engineer_skills/index.ar.md",
+      "sourceHash": "f7ba104dab2eefa0afab9a1e0c5ebaaa220354b0cf1dd4fee4fa842a3e88263c",
+      "translationHash": "d7e002889ea7d75219f777dfeaaf00aeca30336227722e011a556dfd74678a27",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "summary": "Targeted AI review of the CAP section in the Japanese source and all 12 translations. Corrected the theorem statement and definitions, removed an invalid equation, and clarified CP/AP as design choices during a partition. The rest of the article remains unreviewed.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared and corrected the CAP theorem explanation in the Japanese source and all 12 translations. Other article sections remain unchecked."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked CAP, linearizability, availability, partition tolerance, and the CP/AP partition-time tradeoff in the revised section."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Removed the malformed CAP equation and replaced the inaccurate any-two claim with the partition-time impossibility statement. Other article formulas and value models were not reviewed."
+        },
+        "code": {
+          "status": "checked",
+          "note": "The revised CAP section contains no code example. Mermaid diagrams and other technical examples elsewhere were not reviewed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the localized CAP article link in the section heading and used the Gilbert-Lynch paper as the authority for the corrected CAP statement. Other links in the article were not checked."
+        }
+      },
+      "limitations": [
+        "Partial review only: only the CAP section was compared across editions.",
+        "The remainder of the article, including LLM claims, DDD, observability, examples, value model, code diagrams, and other links, remains unchecked.",
+        "No build or rendered-page review was performed."
+      ],
+      "references": [
+        {
+          "title": "Gilbert and Lynch, Brewer’s Conjecture and the Feasibility of Consistent, Available, Partition-Tolerant Web Services",
+          "url": "https://groups.csail.mit.edu/tds/papers/Gilbert/Brewer2.pdf"
+        }
+      ]
+    },
+    "post/human_engineer_skills/index.de.md": {
+      "source": "post/human_engineer_skills/index.md",
+      "translation": "post/human_engineer_skills/index.de.md",
+      "sourceHash": "f7ba104dab2eefa0afab9a1e0c5ebaaa220354b0cf1dd4fee4fa842a3e88263c",
+      "translationHash": "2ed79151316a913eb35e260179d50ea8c4a3e4fa84c5eccc4006c4cbdb843cdf",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "summary": "Targeted AI review of the CAP section in the Japanese source and all 12 translations. Corrected the theorem statement and definitions, removed an invalid equation, and clarified CP/AP as design choices during a partition. The rest of the article remains unreviewed.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared and corrected the CAP theorem explanation in the Japanese source and all 12 translations. Other article sections remain unchecked."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked CAP, linearizability, availability, partition tolerance, and the CP/AP partition-time tradeoff in the revised section."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Removed the malformed CAP equation and replaced the inaccurate any-two claim with the partition-time impossibility statement. Other article formulas and value models were not reviewed."
+        },
+        "code": {
+          "status": "checked",
+          "note": "The revised CAP section contains no code example. Mermaid diagrams and other technical examples elsewhere were not reviewed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the localized CAP article link in the section heading and used the Gilbert-Lynch paper as the authority for the corrected CAP statement. Other links in the article were not checked."
+        }
+      },
+      "limitations": [
+        "Partial review only: only the CAP section was compared across editions.",
+        "The remainder of the article, including LLM claims, DDD, observability, examples, value model, code diagrams, and other links, remains unchecked.",
+        "No build or rendered-page review was performed."
+      ],
+      "references": [
+        {
+          "title": "Gilbert and Lynch, Brewer’s Conjecture and the Feasibility of Consistent, Available, Partition-Tolerant Web Services",
+          "url": "https://groups.csail.mit.edu/tds/papers/Gilbert/Brewer2.pdf"
+        }
+      ]
+    },
+    "post/human_engineer_skills/index.en.md": {
+      "source": "post/human_engineer_skills/index.md",
+      "translation": "post/human_engineer_skills/index.en.md",
+      "sourceHash": "f7ba104dab2eefa0afab9a1e0c5ebaaa220354b0cf1dd4fee4fa842a3e88263c",
+      "translationHash": "ec55ece2e5c05f5e9153c8d680130a4c8fc7c62f212147d5e90a96a3fab8321c",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "summary": "Targeted AI review of the CAP section in the Japanese source and all 12 translations. Corrected the theorem statement and definitions, removed an invalid equation, and clarified CP/AP as design choices during a partition. The rest of the article remains unreviewed.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared and corrected the CAP theorem explanation in the Japanese source and all 12 translations. Other article sections remain unchecked."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked CAP, linearizability, availability, partition tolerance, and the CP/AP partition-time tradeoff in the revised section."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Removed the malformed CAP equation and replaced the inaccurate any-two claim with the partition-time impossibility statement. Other article formulas and value models were not reviewed."
+        },
+        "code": {
+          "status": "checked",
+          "note": "The revised CAP section contains no code example. Mermaid diagrams and other technical examples elsewhere were not reviewed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the localized CAP article link in the section heading and used the Gilbert-Lynch paper as the authority for the corrected CAP statement. Other links in the article were not checked."
+        }
+      },
+      "limitations": [
+        "Partial review only: only the CAP section was compared across editions.",
+        "The remainder of the article, including LLM claims, DDD, observability, examples, value model, code diagrams, and other links, remains unchecked.",
+        "No build or rendered-page review was performed."
+      ],
+      "references": [
+        {
+          "title": "Gilbert and Lynch, Brewer’s Conjecture and the Feasibility of Consistent, Available, Partition-Tolerant Web Services",
+          "url": "https://groups.csail.mit.edu/tds/papers/Gilbert/Brewer2.pdf"
+        }
+      ]
+    },
+    "post/human_engineer_skills/index.es.md": {
+      "source": "post/human_engineer_skills/index.md",
+      "translation": "post/human_engineer_skills/index.es.md",
+      "sourceHash": "f7ba104dab2eefa0afab9a1e0c5ebaaa220354b0cf1dd4fee4fa842a3e88263c",
+      "translationHash": "fce8691e61d981fb21d80f75a58b01f998ea4a6c79e60344a05e5f87c86b3d55",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "summary": "Targeted AI review of the CAP section in the Japanese source and all 12 translations. Corrected the theorem statement and definitions, removed an invalid equation, and clarified CP/AP as design choices during a partition. The rest of the article remains unreviewed.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared and corrected the CAP theorem explanation in the Japanese source and all 12 translations. Other article sections remain unchecked."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked CAP, linearizability, availability, partition tolerance, and the CP/AP partition-time tradeoff in the revised section."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Removed the malformed CAP equation and replaced the inaccurate any-two claim with the partition-time impossibility statement. Other article formulas and value models were not reviewed."
+        },
+        "code": {
+          "status": "checked",
+          "note": "The revised CAP section contains no code example. Mermaid diagrams and other technical examples elsewhere were not reviewed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the localized CAP article link in the section heading and used the Gilbert-Lynch paper as the authority for the corrected CAP statement. Other links in the article were not checked."
+        }
+      },
+      "limitations": [
+        "Partial review only: only the CAP section was compared across editions.",
+        "The remainder of the article, including LLM claims, DDD, observability, examples, value model, code diagrams, and other links, remains unchecked.",
+        "No build or rendered-page review was performed."
+      ],
+      "references": [
+        {
+          "title": "Gilbert and Lynch, Brewer’s Conjecture and the Feasibility of Consistent, Available, Partition-Tolerant Web Services",
+          "url": "https://groups.csail.mit.edu/tds/papers/Gilbert/Brewer2.pdf"
+        }
+      ]
+    },
+    "post/human_engineer_skills/index.fr.md": {
+      "source": "post/human_engineer_skills/index.md",
+      "translation": "post/human_engineer_skills/index.fr.md",
+      "sourceHash": "f7ba104dab2eefa0afab9a1e0c5ebaaa220354b0cf1dd4fee4fa842a3e88263c",
+      "translationHash": "7631604ee6d68ec0c653f7dbd5bd2191031b06af75f1a8a2b6fba0424e711100",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "summary": "Targeted AI review of the CAP section in the Japanese source and all 12 translations. Corrected the theorem statement and definitions, removed an invalid equation, and clarified CP/AP as design choices during a partition. The rest of the article remains unreviewed.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared and corrected the CAP theorem explanation in the Japanese source and all 12 translations. Other article sections remain unchecked."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked CAP, linearizability, availability, partition tolerance, and the CP/AP partition-time tradeoff in the revised section."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Removed the malformed CAP equation and replaced the inaccurate any-two claim with the partition-time impossibility statement. Other article formulas and value models were not reviewed."
+        },
+        "code": {
+          "status": "checked",
+          "note": "The revised CAP section contains no code example. Mermaid diagrams and other technical examples elsewhere were not reviewed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the localized CAP article link in the section heading and used the Gilbert-Lynch paper as the authority for the corrected CAP statement. Other links in the article were not checked."
+        }
+      },
+      "limitations": [
+        "Partial review only: only the CAP section was compared across editions.",
+        "The remainder of the article, including LLM claims, DDD, observability, examples, value model, code diagrams, and other links, remains unchecked.",
+        "No build or rendered-page review was performed."
+      ],
+      "references": [
+        {
+          "title": "Gilbert and Lynch, Brewer’s Conjecture and the Feasibility of Consistent, Available, Partition-Tolerant Web Services",
+          "url": "https://groups.csail.mit.edu/tds/papers/Gilbert/Brewer2.pdf"
+        }
+      ]
+    },
+    "post/human_engineer_skills/index.hi.md": {
+      "source": "post/human_engineer_skills/index.md",
+      "translation": "post/human_engineer_skills/index.hi.md",
+      "sourceHash": "f7ba104dab2eefa0afab9a1e0c5ebaaa220354b0cf1dd4fee4fa842a3e88263c",
+      "translationHash": "c81d1d29d99497c5fc2145a3ad48a8145698cf9f2459529112a2f778f1fc83c6",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "summary": "Targeted AI review of the CAP section in the Japanese source and all 12 translations. Corrected the theorem statement and definitions, removed an invalid equation, and clarified CP/AP as design choices during a partition. The rest of the article remains unreviewed.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared and corrected the CAP theorem explanation in the Japanese source and all 12 translations. Other article sections remain unchecked."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked CAP, linearizability, availability, partition tolerance, and the CP/AP partition-time tradeoff in the revised section."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Removed the malformed CAP equation and replaced the inaccurate any-two claim with the partition-time impossibility statement. Other article formulas and value models were not reviewed."
+        },
+        "code": {
+          "status": "checked",
+          "note": "The revised CAP section contains no code example. Mermaid diagrams and other technical examples elsewhere were not reviewed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the localized CAP article link in the section heading and used the Gilbert-Lynch paper as the authority for the corrected CAP statement. Other links in the article were not checked."
+        }
+      },
+      "limitations": [
+        "Partial review only: only the CAP section was compared across editions.",
+        "The remainder of the article, including LLM claims, DDD, observability, examples, value model, code diagrams, and other links, remains unchecked.",
+        "No build or rendered-page review was performed."
+      ],
+      "references": [
+        {
+          "title": "Gilbert and Lynch, Brewer’s Conjecture and the Feasibility of Consistent, Available, Partition-Tolerant Web Services",
+          "url": "https://groups.csail.mit.edu/tds/papers/Gilbert/Brewer2.pdf"
+        }
+      ]
+    },
+    "post/human_engineer_skills/index.id.md": {
+      "source": "post/human_engineer_skills/index.md",
+      "translation": "post/human_engineer_skills/index.id.md",
+      "sourceHash": "f7ba104dab2eefa0afab9a1e0c5ebaaa220354b0cf1dd4fee4fa842a3e88263c",
+      "translationHash": "8a953e73b500ef04ea8969842056505e581870a5c7b4ad58381919fadce640d3",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "summary": "Targeted AI review of the CAP section in the Japanese source and all 12 translations. Corrected the theorem statement and definitions, removed an invalid equation, and clarified CP/AP as design choices during a partition. The rest of the article remains unreviewed.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared and corrected the CAP theorem explanation in the Japanese source and all 12 translations. Other article sections remain unchecked."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked CAP, linearizability, availability, partition tolerance, and the CP/AP partition-time tradeoff in the revised section."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Removed the malformed CAP equation and replaced the inaccurate any-two claim with the partition-time impossibility statement. Other article formulas and value models were not reviewed."
+        },
+        "code": {
+          "status": "checked",
+          "note": "The revised CAP section contains no code example. Mermaid diagrams and other technical examples elsewhere were not reviewed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the localized CAP article link in the section heading and used the Gilbert-Lynch paper as the authority for the corrected CAP statement. Other links in the article were not checked."
+        }
+      },
+      "limitations": [
+        "Partial review only: only the CAP section was compared across editions.",
+        "The remainder of the article, including LLM claims, DDD, observability, examples, value model, code diagrams, and other links, remains unchecked.",
+        "No build or rendered-page review was performed."
+      ],
+      "references": [
+        {
+          "title": "Gilbert and Lynch, Brewer’s Conjecture and the Feasibility of Consistent, Available, Partition-Tolerant Web Services",
+          "url": "https://groups.csail.mit.edu/tds/papers/Gilbert/Brewer2.pdf"
+        }
+      ]
+    },
+    "post/human_engineer_skills/index.ko.md": {
+      "source": "post/human_engineer_skills/index.md",
+      "translation": "post/human_engineer_skills/index.ko.md",
+      "sourceHash": "f7ba104dab2eefa0afab9a1e0c5ebaaa220354b0cf1dd4fee4fa842a3e88263c",
+      "translationHash": "54aef2131f8ff24ada0f460f78b79db5810350cfd009cbe7003fdeca5c86f015",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "summary": "Targeted AI review of the CAP section in the Japanese source and all 12 translations. Corrected the theorem statement and definitions, removed an invalid equation, and clarified CP/AP as design choices during a partition. The rest of the article remains unreviewed.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared and corrected the CAP theorem explanation in the Japanese source and all 12 translations. Other article sections remain unchecked."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked CAP, linearizability, availability, partition tolerance, and the CP/AP partition-time tradeoff in the revised section."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Removed the malformed CAP equation and replaced the inaccurate any-two claim with the partition-time impossibility statement. Other article formulas and value models were not reviewed."
+        },
+        "code": {
+          "status": "checked",
+          "note": "The revised CAP section contains no code example. Mermaid diagrams and other technical examples elsewhere were not reviewed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the localized CAP article link in the section heading and used the Gilbert-Lynch paper as the authority for the corrected CAP statement. Other links in the article were not checked."
+        }
+      },
+      "limitations": [
+        "Partial review only: only the CAP section was compared across editions.",
+        "The remainder of the article, including LLM claims, DDD, observability, examples, value model, code diagrams, and other links, remains unchecked.",
+        "No build or rendered-page review was performed."
+      ],
+      "references": [
+        {
+          "title": "Gilbert and Lynch, Brewer’s Conjecture and the Feasibility of Consistent, Available, Partition-Tolerant Web Services",
+          "url": "https://groups.csail.mit.edu/tds/papers/Gilbert/Brewer2.pdf"
+        }
+      ]
+    },
+    "post/human_engineer_skills/index.pt.md": {
+      "source": "post/human_engineer_skills/index.md",
+      "translation": "post/human_engineer_skills/index.pt.md",
+      "sourceHash": "f7ba104dab2eefa0afab9a1e0c5ebaaa220354b0cf1dd4fee4fa842a3e88263c",
+      "translationHash": "b487c5c080965b9e0ef43afd3b34409c86ef16b8952386067620e93b081331bf",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "summary": "Targeted AI review of the CAP section in the Japanese source and all 12 translations. Corrected the theorem statement and definitions, removed an invalid equation, and clarified CP/AP as design choices during a partition. The rest of the article remains unreviewed.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared and corrected the CAP theorem explanation in the Japanese source and all 12 translations. Other article sections remain unchecked."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked CAP, linearizability, availability, partition tolerance, and the CP/AP partition-time tradeoff in the revised section."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Removed the malformed CAP equation and replaced the inaccurate any-two claim with the partition-time impossibility statement. Other article formulas and value models were not reviewed."
+        },
+        "code": {
+          "status": "checked",
+          "note": "The revised CAP section contains no code example. Mermaid diagrams and other technical examples elsewhere were not reviewed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the localized CAP article link in the section heading and used the Gilbert-Lynch paper as the authority for the corrected CAP statement. Other links in the article were not checked."
+        }
+      },
+      "limitations": [
+        "Partial review only: only the CAP section was compared across editions.",
+        "The remainder of the article, including LLM claims, DDD, observability, examples, value model, code diagrams, and other links, remains unchecked.",
+        "No build or rendered-page review was performed."
+      ],
+      "references": [
+        {
+          "title": "Gilbert and Lynch, Brewer’s Conjecture and the Feasibility of Consistent, Available, Partition-Tolerant Web Services",
+          "url": "https://groups.csail.mit.edu/tds/papers/Gilbert/Brewer2.pdf"
+        }
+      ]
+    },
+    "post/human_engineer_skills/index.ru.md": {
+      "source": "post/human_engineer_skills/index.md",
+      "translation": "post/human_engineer_skills/index.ru.md",
+      "sourceHash": "f7ba104dab2eefa0afab9a1e0c5ebaaa220354b0cf1dd4fee4fa842a3e88263c",
+      "translationHash": "7ab6035fda367fba4b97f10c52b84c6dd612fad601c2811d8fc789bf9cf85f96",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "summary": "Targeted AI review of the CAP section in the Japanese source and all 12 translations. Corrected the theorem statement and definitions, removed an invalid equation, and clarified CP/AP as design choices during a partition. The rest of the article remains unreviewed.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared and corrected the CAP theorem explanation in the Japanese source and all 12 translations. Other article sections remain unchecked."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked CAP, linearizability, availability, partition tolerance, and the CP/AP partition-time tradeoff in the revised section."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Removed the malformed CAP equation and replaced the inaccurate any-two claim with the partition-time impossibility statement. Other article formulas and value models were not reviewed."
+        },
+        "code": {
+          "status": "checked",
+          "note": "The revised CAP section contains no code example. Mermaid diagrams and other technical examples elsewhere were not reviewed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the localized CAP article link in the section heading and used the Gilbert-Lynch paper as the authority for the corrected CAP statement. Other links in the article were not checked."
+        }
+      },
+      "limitations": [
+        "Partial review only: only the CAP section was compared across editions.",
+        "The remainder of the article, including LLM claims, DDD, observability, examples, value model, code diagrams, and other links, remains unchecked.",
+        "No build or rendered-page review was performed."
+      ],
+      "references": [
+        {
+          "title": "Gilbert and Lynch, Brewer’s Conjecture and the Feasibility of Consistent, Available, Partition-Tolerant Web Services",
+          "url": "https://groups.csail.mit.edu/tds/papers/Gilbert/Brewer2.pdf"
+        }
+      ]
+    },
+    "post/human_engineer_skills/index.zh-cn.md": {
+      "source": "post/human_engineer_skills/index.md",
+      "translation": "post/human_engineer_skills/index.zh-cn.md",
+      "sourceHash": "f7ba104dab2eefa0afab9a1e0c5ebaaa220354b0cf1dd4fee4fa842a3e88263c",
+      "translationHash": "f61e223213aa22b9e8a910b6f6dd3b01e8586c4f885219695709788135db5932",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "summary": "Targeted AI review of the CAP section in the Japanese source and all 12 translations. Corrected the theorem statement and definitions, removed an invalid equation, and clarified CP/AP as design choices during a partition. The rest of the article remains unreviewed.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared and corrected the CAP theorem explanation in the Japanese source and all 12 translations. Other article sections remain unchecked."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked CAP, linearizability, availability, partition tolerance, and the CP/AP partition-time tradeoff in the revised section."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Removed the malformed CAP equation and replaced the inaccurate any-two claim with the partition-time impossibility statement. Other article formulas and value models were not reviewed."
+        },
+        "code": {
+          "status": "checked",
+          "note": "The revised CAP section contains no code example. Mermaid diagrams and other technical examples elsewhere were not reviewed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the localized CAP article link in the section heading and used the Gilbert-Lynch paper as the authority for the corrected CAP statement. Other links in the article were not checked."
+        }
+      },
+      "limitations": [
+        "Partial review only: only the CAP section was compared across editions.",
+        "The remainder of the article, including LLM claims, DDD, observability, examples, value model, code diagrams, and other links, remains unchecked.",
+        "No build or rendered-page review was performed."
+      ],
+      "references": [
+        {
+          "title": "Gilbert and Lynch, Brewer’s Conjecture and the Feasibility of Consistent, Available, Partition-Tolerant Web Services",
+          "url": "https://groups.csail.mit.edu/tds/papers/Gilbert/Brewer2.pdf"
+        }
+      ]
+    },
+    "post/human_engineer_skills/index.zh-tw.md": {
+      "source": "post/human_engineer_skills/index.md",
+      "translation": "post/human_engineer_skills/index.zh-tw.md",
+      "sourceHash": "f7ba104dab2eefa0afab9a1e0c5ebaaa220354b0cf1dd4fee4fa842a3e88263c",
+      "translationHash": "fece3b9ae329866eb4067e445644978427e46b4dc431f2481004be9fcc93571e",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "summary": "Targeted AI review of the CAP section in the Japanese source and all 12 translations. Corrected the theorem statement and definitions, removed an invalid equation, and clarified CP/AP as design choices during a partition. The rest of the article remains unreviewed.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared and corrected the CAP theorem explanation in the Japanese source and all 12 translations. Other article sections remain unchecked."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked CAP, linearizability, availability, partition tolerance, and the CP/AP partition-time tradeoff in the revised section."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Removed the malformed CAP equation and replaced the inaccurate any-two claim with the partition-time impossibility statement. Other article formulas and value models were not reviewed."
+        },
+        "code": {
+          "status": "checked",
+          "note": "The revised CAP section contains no code example. Mermaid diagrams and other technical examples elsewhere were not reviewed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the localized CAP article link in the section heading and used the Gilbert-Lynch paper as the authority for the corrected CAP statement. Other links in the article were not checked."
+        }
+      },
+      "limitations": [
+        "Partial review only: only the CAP section was compared across editions.",
+        "The remainder of the article, including LLM claims, DDD, observability, examples, value model, code diagrams, and other links, remains unchecked.",
+        "No build or rendered-page review was performed."
+      ],
+      "references": [
+        {
+          "title": "Gilbert and Lynch, Brewer’s Conjecture and the Feasibility of Consistent, Available, Partition-Tolerant Web Services",
+          "url": "https://groups.csail.mit.edu/tds/papers/Gilbert/Brewer2.pdf"
+        }
+      ]
+    }
+  }
+}

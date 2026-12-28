@@ -120,17 +120,13 @@ Moderne Software hat sich von Monolithen, die auf einem einzigen Server laufen, 
 
 ### 4.1 CAP-Theorem und Kompromissentscheidungen
 
-Beim Entwurf verteilter Systeme werden Ingenieure immer mit dem „CAP-Theorem“ konfrontiert. Das CAP-Theorem ist das Prinzip, dass ein verteiltes System nur zwei der folgenden drei Eigenschaften gleichzeitig erfüllen kann:
+Das CAP-Theorem bedeutet nicht, dass ein System jederzeit beliebige zwei von drei Eigenschaften auswählen kann. In der Formalisierung von Gilbert und Lynch kann ein Dienst während einer Netzwerkpartition weder linearisierbare Konsistenz noch Verfügbarkeit zugleich garantieren. Verfügbarkeit bedeutet hier, dass jede Anfrage an einen nicht ausgefallenen Knoten eine Antwort erhält. Partitionstoleranz beschreibt den Betrieb bei verzögerter oder verlorener Kommunikation zwischen Knotengruppen.
 
-- **[Consistency](https://kenji.blog/de/p/cap-theorem-distributed-systems-tradeoff/) (Konsistenz)**: Sehen alle Knoten gleichzeitig dieselben Daten?
-- **[Availability](https://kenji.blog/de/p/cap-theorem-distributed-systems-tradeoff/) (Verfügbarkeit)**: Antwortet das System weiterhin, auch wenn ein Teil der Knoten ausfällt?
-- **[Partition Tolerance](https://kenji.blog/de/p/cap-theorem-distributed-systems/) (Ausfalltoleranz/Netzwerkpartitionierung)**: Funktioniert das System auch bei Netzwerkunterbrechungen weiter?
+- **Consistency (Konsistenz)**: Lese- und Schreibvorgänge entsprechen einer gültigen sequentiellen Ausführung (Linearizierbarkeit)
+- **Availability (Verfügbarkeit)**: Anfragen an nicht ausgefallene Knoten erhalten auch während einer Partition eine Antwort
+- **Partition Tolerance (Partitionstoleranz)**: Das System hat ein definiertes Verhalten, obwohl Kommunikation zwischen Knoten verzögert wird oder ausfällt
 
-$$ P(\text{[Availability](https://kenji.blog/de/p/cap-theorem-distributed-systems-tradeoff/)} \cup \text{[Consistency](https://kenji.blog/de/p/cap-theorem-distributed-systems-tradeoff/)}) | \text{PartitionTolerance} $$
-
-Da Partitionen in realen Netzwerken unvermeidlich sind, müssen Ingenieure strenge Kompromissentscheidungen treffen, die direkt mit den Geschäftsanforderungen verknüpft sind, wie z.B. „Dieses Zahlungssystem priorisiert Konsistenz und stoppt den Dienst im Fehlerfall (CP)“ oder „Die Timeline dieses sozialen Netzwerks priorisiert Verfügbarkeit und toleriert vorübergehende Dateninkonsistenzen (AP)“.
-
-Eine KI kann zwar „Code schreiben, der C priorisiert“ oder „Code, der A priorisiert“, aber sie kann nicht autonom die mit Geschäftsrisiken verbundene Entscheidung treffen, „welches von beiden priorisiert werden sollte“.
+Während einer Partition kann ein konsistenzorientierter Entwurf (CP) Anfragen verzögern oder ablehnen, um die Konsistenz zu bewahren. Ein verfügbarkeitsorientierter Entwurf (AP) kann von beiden Seiten aus mit veralteten oder widersprüchlichen Werten antworten, die später abgeglichen werden. CP und AP bezeichnen Entwurfsentscheidungen während einer Partition; sie teilen nicht jedes System oder jede Anfrage pauschal in eine feste Auswahl von zwei Eigenschaften ein.
 
 ### 4.2 Asynchrone Kommunikation und [Eventual Consistency](https://kenji.blog/de/p/cap-theorem-distributed-systems-tradeoff/)
 

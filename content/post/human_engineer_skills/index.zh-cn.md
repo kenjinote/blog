@@ -120,17 +120,13 @@ flowchart TD
 
 ### 4.1 [CAP定理](https://kenji.blog/zh-cn/p/cap-theorem-distributed-systems/)与权衡判断
 
-在设计[分布式系统](/zh-cn/p/cap-theorem-distributed-systems-tradeoff/)时，工程师始终要面临“[CAP定理](https://kenji.blog/zh-cn/p/cap-theorem-distributed-systems-tradeoff/)”。CAP定理指出，[分布式系统](/zh-cn/p/cap-theorem-distributed-systems-tradeoff/)在以下三个特性中，同时只能满足两个。
+CAP 定理并不意味着系统可以随时从三种属性中任意选择两种。按照 Gilbert 和 Lynch 的形式化定义，网络分区期间，服务无法同时保证线性一致性与可用性。这里的可用性是指发往未故障节点的每个请求都能得到响应。分区容错描述的是节点组之间通信延迟或丢失时系统的行为。
 
-- **[Consistency](https://kenji.blog/zh-cn/p/cap-theorem-distributed-systems-tradeoff/)（一致性）**: 所有节点在同一时间是否能看到相同的数据
-- **[Availability](https://kenji.blog/zh-cn/p/cap-theorem-distributed-systems-tradeoff/)（可用性）**: 即使部分节点发生故障，系统是否还能继续响应
-- **[Partition Tolerance](https://kenji.blog/zh-cn/p/cap-theorem-distributed-systems/)（分区容错性）**: 在网络发生分区时，系统是否还能继续运行
+- **Consistency（一致性）**：读写结果等价于一个有效的顺序执行（线性一致性）
+- **Availability（可用性）**：分区期间发往未故障节点的请求仍能得到响应
+- **Partition Tolerance（分区容错）**：即使节点间通信被分区、延迟或丢失，系统仍有明确的行为定义
 
-$$ P(\text{[Availability](https://kenji.blog/zh-cn/p/cap-theorem-distributed-systems-tradeoff/)} \cup \text{[Consistency](https://kenji.blog/zh-cn/p/cap-theorem-distributed-systems-tradeoff/)}) | \text{PartitionTolerance} $$
-
-在实际网络中，网络分区（Partition）是不可避免的，因此工程师必须做出直接关系到业务需求的严苛的权衡判断，例如“这个支付系统优先考虑一致性（Consistency），在发生故障时停止服务（CP）”，“这个社交网络的动态消息优先考虑可用性（Availability），容忍短暂的数据不一致（AP）”。
-
-AI也许能写出“优先考虑C的代码”或“优先考虑A的代码”，但它无法自主决定“应该优先考虑哪一个”这种包含业务风险的决策。
+分区期间，优先保证一致性的设计（CP）可能会延迟或拒绝部分请求，以维持一致性。优先保证可用性的设计（AP）可能从分区两侧返回过期或冲突的值，之后再进行协调。CP 和 AP 描述的是分区期间的设计取舍；它们不是把所有系统或请求一概归为固定二选一的绝对标签。
 
 ### 4.2 异步通信与最终一致性（[Eventual Consistency](https://kenji.blog/zh-cn/p/cap-theorem-distributed-systems-tradeoff/)）
 

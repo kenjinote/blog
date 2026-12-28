@@ -119,17 +119,13 @@ Modern software is evolving from monoliths running on a single server to cloud-n
 
 ### 4.1 The [CAP Theorem](https://kenji.blog/en/p/cap-theorem-distributed-systems/) and Judging Trade-offs
 
-When designing a distributed system, engineers constantly confront the "[CAP Theorem](https://kenji.blog/en/p/cap-theorem-distributed-systems-tradeoff/)." The CAP Theorem is the principle that a distributed system can only satisfy two out of the following three properties simultaneously:
+The CAP theorem does not mean that a system can always choose any two of three properties. In the Gilbert–Lynch formalization, during a network partition a service cannot guarantee both linearizable consistency and availability. Here, availability means that every request to a non-failing node receives a response. Partition tolerance describes operation when communication between node groups is delayed or lost.
 
-- **[Consistency](https://kenji.blog/en/p/cap-theorem-distributed-systems-tradeoff/)**: Does every node see the same data at the same time?
-- **[Availability](https://kenji.blog/en/p/cap-theorem-distributed-systems-tradeoff/)**: Does the system continue to respond even if some nodes fail?
-- **[Partition Tolerance](https://kenji.blog/en/p/cap-theorem-distributed-systems/)**: Does the system continue to operate even if a network partition occurs?
+- **Consistency**: read and write results are equivalent to one valid sequential execution (linearizability)
+- **Availability**: requests to non-failing nodes receive responses during a partition
+- **Partition tolerance**: the system has defined behavior despite partitioned, delayed, or lost communication between nodes
 
-$$ P(\text{[Availability](https://kenji.blog/en/p/cap-theorem-distributed-systems-tradeoff/)} \cup \text{[Consistency](https://kenji.blog/en/p/cap-theorem-distributed-systems-tradeoff/)}) | \text{PartitionTolerance} $$
-
-Since partitions are unavoidable in real-world networks, engineers must make severe trade-off decisions directly tied to business requirements, such as "This payment system prioritizes Consistency, so we stop the service during a failure (CP)" or "This SNS timeline prioritizes Availability, so we tolerate temporary data inconsistency (AP)."
-
-While AI can write "code that prioritizes C" or "code that prioritizes A", it cannot autonomously make the decision of "which should be prioritized," a decision that involves business risks.
+During a partition, a consistency-first design (CP) may delay or reject some requests to preserve consistency. An availability-first design (AP) may respond from each side with stale or conflicting values, which can be reconciled later. CP and AP describe partition-time design choices; they are not blanket labels that reduce every system or request to a fixed two-property choice.
 
 ### 4.2 [Asynchronous](https://kenji.blog/en/p/event-driven-architecture-async/) Communication and Eventual [Consistency](https://kenji.blog/en/p/cap-theorem-distributed-systems-tradeoff/)
 

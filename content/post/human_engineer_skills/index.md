@@ -120,17 +120,13 @@ AIに「システム全体を作って」と指示するのではなく、人間
 
 ### 4.1 [CAP定理](https://kenji.blog/p/cap-theorem-distributed-systems/)とトレードオフの判断
 
-[分散システム](https://kenji.blog/p/cap-theorem-distributed-systems-tradeoff/)を設計する際、エンジニアは常に「[CAP定理](https://kenji.blog/p/cap-theorem-distributed-systems-tradeoff/)」に直面します。CAP定理とは、[分散システム](/p/cap-theorem-distributed-systems-tradeoff/)は以下の3つの特性のうち、同時に2つしか満たすことができないという原則です。
+CAP定理は「三つのうち常に二つだけを選ぶ」という意味ではありません。GilbertとLynchの形式化では、ネットワーク分断が起きている間、サービスは線形化可能な一貫性と可用性を同時に保証できません。ここでいう可用性は、障害していないノードへの各要求が応答を得ることを指します。分断耐性は、ノード間の通信が遅延または失われる状況を想定する性質です。
 
-- **[Consistency](https://kenji.blog/p/cap-theorem-distributed-systems-tradeoff/)（一貫性）**: すべてのノードで同時に同じデータが見えるか
-- **[Availability](https://kenji.blog/p/cap-theorem-distributed-systems-tradeoff/)（可用性）**: ノードの一部に障害が起きてもシステムが応答し続けるか
-- **[Partition Tolerance](https://kenji.blog/p/cap-theorem-distributed-systems/)（分断耐性）**: ネットワークの分断が発生してもシステムが動作し続けるか
+- **Consistency（一貫性）**: 読み書きの結果が、単一の正しい逐次実行と整合する（線形化可能である）こと
+- **Availability（可用性）**: 障害していないノードへの要求が、分断中も応答を得ること
+- **Partition Tolerance（分断耐性）**: ノード間の通信が分断・遅延・損失しても、システムの振る舞いを定義すること
 
-$$ P(\text{[Availability](https://kenji.blog/p/cap-theorem-distributed-systems-tradeoff/)} \cup \text{[Consistency](https://kenji.blog/p/cap-theorem-distributed-systems-tradeoff/)}) | \text{PartitionTolerance} $$
-
-実際のネットワークでは分断（Partition）は避けられないため、エンジニアは「この決済システムはConsistencyを優先して、障害時はサービスを停止する（CP）」「このSNSのタイムラインはAvailabilityを優先して、一時的なデータの不整合を許容する（AP）」といった、ビジネス要件に直結するシビアなトレードオフ判断を下さなければなりません。
-
-AIは「Cを優先するコード」や「Aを優先するコード」を書くことはできても、「どちらを優先すべきか」というビジネスリスクを含んだ決定を自律的に行うことはできません。
+分断中に一貫性を保つ設計（CP）では、整合性を守るため一部の要求を待たせたり拒否したりする場合があります。応答を優先する設計（AP）では、分断された側が古い値や競合する値を返すことがあり、後で調整します。CP/APは個々の要求やシステム全体を常に二択に分類するラベルではなく、分断時の設計判断を表します。
 
 ### 4.2 非同期通信と結果整合性（[Eventual Consistency](https://kenji.blog/p/cap-theorem-distributed-systems-tradeoff/)）
 

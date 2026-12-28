@@ -98039,6 +98039,138 @@
       "evidence": "docs/translation-review/post/hugo_tailwindcss導入/review.json",
       "evidenceHash": "84ac23769eea735e8efe5804bba38240822c34dc0639e8fd171306dc5dc06d98",
       "scopeIncomplete": true
+    },
+    "post/human_engineer_skills/index.ar.md": {
+      "source": "post/human_engineer_skills/index.md",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "f7ba104dab2eefa0afab9a1e0c5ebaaa220354b0cf1dd4fee4fa842a3e88263c",
+      "translationHash": "d7e002889ea7d75219f777dfeaaf00aeca30336227722e011a556dfd74678a27",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/human_engineer_skills/review.json",
+      "evidenceHash": "c9b2bdba35afe1c5094664facd296e26f0fd1460c891063ddbe39b9d5dd6feda",
+      "scopeIncomplete": true
+    },
+    "post/human_engineer_skills/index.de.md": {
+      "source": "post/human_engineer_skills/index.md",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "f7ba104dab2eefa0afab9a1e0c5ebaaa220354b0cf1dd4fee4fa842a3e88263c",
+      "translationHash": "2ed79151316a913eb35e260179d50ea8c4a3e4fa84c5eccc4006c4cbdb843cdf",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/human_engineer_skills/review.json",
+      "evidenceHash": "4b20a019460a58f411b8afbad5da94b58263ce6c0b46eb468e7518cfae58aa45",
+      "scopeIncomplete": true
+    },
+    "post/human_engineer_skills/index.en.md": {
+      "source": "post/human_engineer_skills/index.md",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "f7ba104dab2eefa0afab9a1e0c5ebaaa220354b0cf1dd4fee4fa842a3e88263c",
+      "translationHash": "ec55ece2e5c05f5e9153c8d680130a4c8fc7c62f212147d5e90a96a3fab8321c",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/human_engineer_skills/review.json",
+      "evidenceHash": "bed528bb220a5ac6471d94a5fcd248c1727e3127223102252819e7ac19e50a46",
+      "scopeIncomplete": true
+    },
+    "post/human_engineer_skills/index.es.md": {
+      "source": "post/human_engineer_skills/index.md",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "f7ba104dab2eefa0afab9a1e0c5ebaaa220354b0cf1dd4fee4fa842a3e88263c",
+      "translationHash": "fce8691e61d981fb21d80f75a58b01f998ea4a6c79e60344a05e5f87c86b3d55",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/human_engineer_skills/review.json",
+      "evidenceHash": "e198584423f248c3021f8e172c01e600d7f29cc86961f4971488d4c9300d232f",
+      "scopeIncomplete": true
+    },
+    "post/human_engineer_skills/index.fr.md": {
+      "source": "post/human_engineer_skills/index.md",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "f7ba104dab2eefa0afab9a1e0c5ebaaa220354b0cf1dd4fee4fa842a3e88263c",
+      "translationHash": "7631604ee6d68ec0c653f7dbd5bd2191031b06af75f1a8a2b6fba0424e711100",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/human_engineer_skills/review.json",
+      "evidenceHash": "960c6f51290289caa38fc61afdfb69a530438c2c030ae4e39382d6698e90b58c",
+      "scopeIncomplete": true
+    },
+    "post/human_engineer_skills/index.hi.md": {
+      "source": "post/human_engineer_skills/index.md",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "f7ba104dab2eefa0afab9a1e0c5ebaaa220354b0cf1dd4fee4fa842a3e88263c",
+      "translationHash": "c81d1d29d99497c5fc2145a3ad48a8145698cf9f2459529112a2f778f1fc83c6",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/human_engineer_skills/review.json",
+      "evidenceHash": "068e2fab683106882ba98afbbab8d65ea9f12130ea3f97d8dadcab8521902625",
+      "scopeIncomplete": true
+    },
+    "post/human_engineer_skills/index.id.md": {
+      "source": "post/human_engineer_skills/index.md",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "f7ba104dab2eefa0afab9a1e0c5ebaaa220354b0cf1dd4fee4fa842a3e88263c",
+      "translationHash": "8a953e73b500ef04ea8969842056505e581870a5c7b4ad58381919fadce640d3",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/human_engineer_skills/review.json",
+      "evidenceHash": "cd79171d0d7671de8763886dcaf099e135c394f92ce56eb8294068eda98a56c1",
+      "scopeIncomplete": true
+    },
+    "post/human_engineer_skills/index.ko.md": {
+      "source": "post/human_engineer_skills/index.md",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "f7ba104dab2eefa0afab9a1e0c5ebaaa220354b0cf1dd4fee4fa842a3e88263c",
+      "translationHash": "54aef2131f8ff24ada0f460f78b79db5810350cfd009cbe7003fdeca5c86f015",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/human_engineer_skills/review.json",
+      "evidenceHash": "d4054f292fda5ad6e2dc0199c7093014b6bf97a51845d79ae94dd752dbb21486",
+      "scopeIncomplete": true
+    },
+    "post/human_engineer_skills/index.pt.md": {
+      "source": "post/human_engineer_skills/index.md",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "f7ba104dab2eefa0afab9a1e0c5ebaaa220354b0cf1dd4fee4fa842a3e88263c",
+      "translationHash": "b487c5c080965b9e0ef43afd3b34409c86ef16b8952386067620e93b081331bf",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/human_engineer_skills/review.json",
+      "evidenceHash": "4a22657947bdcf001df095c8466ee231193fa09dcd7e0e86ea2083f37e13a81b",
+      "scopeIncomplete": true
+    },
+    "post/human_engineer_skills/index.ru.md": {
+      "source": "post/human_engineer_skills/index.md",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "f7ba104dab2eefa0afab9a1e0c5ebaaa220354b0cf1dd4fee4fa842a3e88263c",
+      "translationHash": "7ab6035fda367fba4b97f10c52b84c6dd612fad601c2811d8fc789bf9cf85f96",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/human_engineer_skills/review.json",
+      "evidenceHash": "7f4f22ce1e4aea1b5602afe345efb8be4c24c2d23368558992befff6501724e5",
+      "scopeIncomplete": true
+    },
+    "post/human_engineer_skills/index.zh-cn.md": {
+      "source": "post/human_engineer_skills/index.md",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "f7ba104dab2eefa0afab9a1e0c5ebaaa220354b0cf1dd4fee4fa842a3e88263c",
+      "translationHash": "f61e223213aa22b9e8a910b6f6dd3b01e8586c4f885219695709788135db5932",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/human_engineer_skills/review.json",
+      "evidenceHash": "db073056a287c254a1dd87e8c888cd58a135568317cd88163feda857b726c75f",
+      "scopeIncomplete": true
+    },
+    "post/human_engineer_skills/index.zh-tw.md": {
+      "source": "post/human_engineer_skills/index.md",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "f7ba104dab2eefa0afab9a1e0c5ebaaa220354b0cf1dd4fee4fa842a3e88263c",
+      "translationHash": "fece3b9ae329866eb4067e445644978427e46b4dc431f2481004be9fcc93571e",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/human_engineer_skills/review.json",
+      "evidenceHash": "560bff9d58cb7d3b02919865a379b949b531c6301ac7c0d6a528dbede73f103d",
+      "scopeIncomplete": true
     }
   },
   "updatedAt": "2026-12-28"

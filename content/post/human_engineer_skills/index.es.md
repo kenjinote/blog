@@ -120,17 +120,13 @@ El software moderno ha evolucionado desde monolitos que se ejecutan en un solo s
 
 ### 4.1 Teorema CAP y juicio de compensaciones (trade-offs)
 
-Al diseñar [sistemas distribuidos](/es/p/cap-theorem-distributed-systems-tradeoff/), los ingenieros siempre enfrentan el "Teorema CAP". El teorema CAP es el principio de que un sistema distribuido solo puede satisfacer simultáneamente dos de las tres propiedades siguientes:
+El teorema CAP no significa que un sistema pueda elegir siempre dos propiedades cualesquiera de tres. En la formalización de Gilbert y Lynch, durante una partición de red un servicio no puede garantizar a la vez la consistencia linealizable y la disponibilidad. Aquí, disponibilidad significa que cada solicitud a un nodo que no ha fallado obtiene respuesta. La tolerancia a particiones describe el funcionamiento cuando la comunicación entre grupos de nodos se retrasa o se pierde.
 
-- **[Consistency](https://kenji.blog/es/p/cap-theorem-distributed-systems-tradeoff/) (Consistencia)**: ¿Se ven los mismos datos al mismo tiempo en todos los nodos?
-- **[Availability](https://kenji.blog/es/p/cap-theorem-distributed-systems-tradeoff/) (Disponibilidad)**: ¿Sigue respondiendo el sistema incluso si fallan algunos de los nodos?
-- **[Partition Tolerance](https://kenji.blog/es/p/cap-theorem-distributed-systems/) (Tolerancia a particiones)**: ¿Continúa funcionando el sistema incluso si ocurre una división en la red?
+- **Consistency (consistencia)**: las lecturas y escrituras equivalen a una única ejecución secuencial válida (linealizabilidad)
+- **Availability (disponibilidad)**: las solicitudes a nodos que no han fallado reciben respuesta durante una partición
+- **Partition Tolerance (tolerancia a particiones)**: el sistema tiene un comportamiento definido aunque la comunicación entre nodos se divida, se retrase o se pierda
 
-$$ P(\text{[Availability](https://kenji.blog/es/p/cap-theorem-distributed-systems-tradeoff/)} \cup \text{[Consistency](https://kenji.blog/es/p/cap-theorem-distributed-systems-tradeoff/)}) | \text{PartitionTolerance} $$
-
-Dado que las particiones (Partition) de red son inevitables en redes reales, los ingenieros deben tomar decisiones de compensación severas que están directamente vinculadas a los requisitos del negocio, como "Este sistema de pago prioriza la Consistencia y en caso de fallo detiene el servicio (CP)" o "La línea de tiempo de esta red social prioriza la Disponibilidad y tolera inconsistencias temporales en los datos (AP)".
-
-La IA puede escribir "código que prioriza C" o "código que prioriza A", pero no puede tomar de manera autónoma la decisión de "cuál priorizar" que incluye el riesgo empresarial.
+Durante una partición, un diseño que prioriza la consistencia (CP) puede retrasar o rechazar algunas solicitudes para conservarla. Uno que prioriza la disponibilidad (AP) puede responder desde cada lado con valores obsoletos o contradictorios, que se reconcilian después. CP y AP describen decisiones de diseño durante una partición; no son etiquetas absolutas que reduzcan todo sistema o solicitud a elegir siempre dos propiedades.
 
 ### 4.2 Comunicación asíncrona y Consistencia Eventual ([Eventual Consistency](https://kenji.blog/es/p/cap-theorem-distributed-systems-tradeoff/))
 

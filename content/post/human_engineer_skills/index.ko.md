@@ -120,17 +120,13 @@ AI에게 "시스템 전체를 만들어 줘"라고 지시하는 것이 아니라
 
 ### 4.1 CAP 정리와 트레이드오프의 판단
 
-[분산 시스템](/ko/p/cap-theorem-distributed-systems-tradeoff/)을 설계할 때, 엔지니어는 항상 'CAP 정리'에 직면합니다. CAP 정리란 [분산 시스템](/ko/p/cap-theorem-distributed-systems-tradeoff/)은 아래의 3가지 특성 중 동시에 2가지만을 만족시킬 수 있다는 원칙입니다.
+CAP 정리는 시스템이 세 가지 속성 중 언제나 임의의 두 가지를 선택할 수 있다는 뜻이 아닙니다. Gilbert와 Lynch의 정식화에 따르면 네트워크 분할이 발생한 동안 서비스는 선형화 가능성(linearizability)과 가용성을 동시에 보장할 수 없습니다. 여기서 가용성은 장애가 나지 않은 노드에 보낸 모든 요청이 응답을 받는다는 뜻입니다. 분할 내성은 노드 그룹 간 통신이 지연되거나 손실되는 상황에서의 동작을 설명합니다.
 
-- **[Consistency](https://kenji.blog/ko/p/cap-theorem-distributed-systems-tradeoff/)(일관성)**: 모든 노드에서 동시에 같은 데이터가 보이는가
-- **[Availability](https://kenji.blog/ko/p/cap-theorem-distributed-systems-tradeoff/)(가용성)**: 노드의 일부에 장애가 발생해도 시스템이 계속해서 응답하는가
-- **[Partition Tolerance](https://kenji.blog/ko/p/cap-theorem-distributed-systems/)(분할 내성)**: 네트워크 분할이 발생해도 시스템이 계속해서 동작하는가
+- **Consistency(일관성)**: 읽기와 쓰기의 결과가 하나의 유효한 순차 실행과 동등함(선형화 가능성)
+- **Availability(가용성)**: 분할 중에도 장애가 나지 않은 노드에 보낸 요청이 응답을 받음
+- **Partition Tolerance(분할 내성)**: 노드 간 통신이 분할·지연·손실되어도 시스템 동작이 정의되어 있음
 
-$$ P(\text{[Availability](https://kenji.blog/ko/p/cap-theorem-distributed-systems-tradeoff/)} \cup \text{[Consistency](https://kenji.blog/ko/p/cap-theorem-distributed-systems-tradeoff/)}) | \text{PartitionTolerance} $$
-
-실제 네트워크에서는 분할(Partition)을 피할 수 없기 때문에, 엔지니어는 "이 결제 시스템은 Consistency를 우선하여 장애 발생 시 서비스를 중단한다(CP)", "이 SNS의 타임라인은 Availability를 우선하여 일시적인 데이터 불일치를 허용한다(AP)"와 같은, 비즈니스 요건과 직결되는 엄격한 트레이드오프 판단을 내려야 합니다.
-
-AI는 "C를 우선하는 코드"나 "A를 우선하는 코드"를 작성할 수는 있어도, "어느 쪽을 우선해야 하는가"라는 비즈니스 리스크를 포함한 결정을 자율적으로 내릴 수는 없습니다.
+분할 중 일관성을 우선하는 설계(CP)는 일관성을 지키기 위해 일부 요청을 지연하거나 거부할 수 있습니다. 가용성을 우선하는 설계(AP)는 양쪽에서 오래되었거나 서로 충돌하는 값을 응답한 뒤 나중에 조정할 수 있습니다. CP와 AP는 분할 시점의 설계 선택을 설명하며, 모든 시스템이나 요청을 언제나 두 속성의 고정된 조합으로 분류하는 절대적 꼬리표가 아닙니다.
 
 ### 4.2 비동기 통신과 결과적 일관성([Eventual Consistency](https://kenji.blog/ko/p/cap-theorem-distributed-systems-tradeoff/))
 
