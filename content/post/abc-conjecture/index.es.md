@@ -46,7 +46,7 @@ El repositorio público fija Lean 4.36.0. El último commit listado compila con 
 
 Si abc fuera cierta, implicaría el último teorema de Fermat: no existen soluciones enteras positivas de $x^n+y^n=z^n$ para $n\ge3$. Es una consecuencia condicional, no significa que el teorema de Fermat siga sin demostrarse: Andrew Wiles y otros ya lo probaron.
 
-Supongamos que existiera una solución $x,y,z$ coprima dos a dos. Para todo entero positivo $k$, $(x^{nk},y^{nk},z^{nk})$ también sería un triple coprimo cuya suma cumple la ecuación. Su radical seguiría siendo el mismo, $\operatorname{rad}(x^{nk}y^{nk}z^{nk})=\operatorname{rad}(xyz)$, mientras que $z^{nk}$ crecería sin límite. Así se obtendrían infinitos triples que violarían la cota abc para cualquier $\varepsilon>0$ fijo, una contradicción.
+Supongamos que existiera una solución $x,y,z$ coprima dos a dos. Para todo entero positivo $k$, $(x^{nk},y^{nk},z^{nk})$ también sería una terna de enteros positivos, coprimos dos a dos, que satisface la misma ecuación de suma. Su radical seguiría siendo el mismo, $\operatorname{rad}(x^{nk}y^{nk}z^{nk})=\operatorname{rad}(xyz)$, mientras que $z^{nk}$ crecería sin límite. Así se obtendrían infinitos triples que violarían la cota abc para cualquier $\varepsilon>0$ fijo, una contradicción.
 
 [Archivo de enunciados Lean (Levent Alpöge)](https://alpo.ge/statements_only.tar.gz); [Análisis independiente (Michael O. Rubinstein, Universidad de Waterloo)](https://www.math.uwaterloo.ca/~mrubinst/alpoge_41_statements/)
 

@@ -46,7 +46,7 @@ The public repository pins Lean 4.36.0. Its latest listed commit builds on 4.36.
 
 If true, ABC would imply Fermat’s Last Theorem: there are no positive integer solutions to $x^n+y^n=z^n$ for $n\ge3$. This is a conditional consequence, not a claim that Fermat’s theorem remains unproved; Andrew Wiles and others already proved it. Here is the short implication.
 
-Suppose a pairwise coprime solution $x,y,z$ existed. For every positive integer $k$, $(x^{nk},y^{nk},z^{nk})$ would also be a coprime addition triple. Its radical would stay fixed, $\operatorname{rad}(x^{nk}y^{nk}z^{nk})=\operatorname{rad}(xyz)$, while $z^{nk}$ would grow without bound. Thus infinitely many triples would violate the ABC upper bound for any fixed $\varepsilon>0$, a contradiction.
+Suppose a pairwise coprime solution $x,y,z$ existed. For every positive integer $k$, $(x^{nk},y^{nk},z^{nk})$ would also be a pairwise coprime positive-integer triple satisfying the same addition equation. Its radical would stay fixed, $\operatorname{rad}(x^{nk}y^{nk}z^{nk})=\operatorname{rad}(xyz)$, while $z^{nk}$ would grow without bound. Thus infinitely many triples would violate the ABC upper bound for any fixed $\varepsilon>0$, a contradiction.
 
 [Archive of Lean statements (Levent Alpöge)](https://alpo.ge/statements_only.tar.gz); [Independent account (Michael O. Rubinstein, University of Waterloo)](https://www.math.uwaterloo.ca/~mrubinst/alpoge_41_statements/)
 

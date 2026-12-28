@@ -6131,11 +6131,11 @@
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "sourceHash": "fbf53a2516526baf58a25d7c4c2978a3912247f30dd3c5f957bd56d608e85e8c",
-      "translationHash": "cc8af9a606a57b169a7025d6950fb0ee5ea63dcc59818f83dec8b1baa8c5fa87",
+      "translationHash": "df9cdfeef155cb9e76920137da8f8f870d0c90b69409baa683072a86be1bbcaf",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/abc-conjecture/review.json",
-      "evidenceHash": "900e202c83393fc622194f14fdb8b4a66a54124030f95ee20e8db93d5659bd58"
+      "evidenceHash": "f415fcc40b4079090608436bb881c546238793e87c64e462ce96f4e6df354ca7",
+      "scopeIncomplete": true
     },
     "post/abc-conjecture/index.zh-cn.md": {
       "source": "post/abc-conjecture/index.md",
@@ -6144,20 +6144,20 @@
       "sourceHash": "fbf53a2516526baf58a25d7c4c2978a3912247f30dd3c5f957bd56d608e85e8c",
       "translationHash": "295a17f7e52c6c26c1079e2d4914147009d0e6eba28e6ce89843486f8469390f",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/abc-conjecture/review.json",
-      "evidenceHash": "a71f5399537dbf78775059c5d70bc730cce1914e49603e3710446501de8b07db"
+      "evidenceHash": "26b1f492aafffc86a65304c81a0832b0bc52c86a27d7bdf4f7c08a500c8d4adf",
+      "scopeIncomplete": true
     },
     "post/abc-conjecture/index.es.md": {
       "source": "post/abc-conjecture/index.md",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "sourceHash": "fbf53a2516526baf58a25d7c4c2978a3912247f30dd3c5f957bd56d608e85e8c",
-      "translationHash": "cde2b2bdfb12db51032764500a777c4e5523314e9ba2e3e32874a7b27737c5d6",
+      "translationHash": "c4dfc88d25b066f8bc12907b86463da33b94641743eb1c42bb354face28b4a40",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/abc-conjecture/review.json",
-      "evidenceHash": "11da9598c6932a5553d5ee22d0c9e0a79e55ace68ed847767dcaf3e2311a274c"
+      "evidenceHash": "f28e855a20e82f57e86627a23c2fcb3a678155c11e49808ef53f0f4cded6c783",
+      "scopeIncomplete": true
     },
     "post/abc-conjecture/index.ko.md": {
       "source": "post/abc-conjecture/index.md",
@@ -6166,20 +6166,20 @@
       "sourceHash": "fbf53a2516526baf58a25d7c4c2978a3912247f30dd3c5f957bd56d608e85e8c",
       "translationHash": "eee54923eab74c4bc6ab993684d1afb94b9a03e87dd9faab46274501e2b4467d",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/abc-conjecture/review.json",
-      "evidenceHash": "d696059df8466c223657a94cd6f424ad5eae7d8e4078c97f1cc37913252d3969"
+      "evidenceHash": "46551252550f97a0b919e40d91e45485ff07082006a2c13e1e3e5bcb0a1ad9dd",
+      "scopeIncomplete": true
     },
     "post/abc-conjecture/index.pt.md": {
       "source": "post/abc-conjecture/index.md",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "sourceHash": "fbf53a2516526baf58a25d7c4c2978a3912247f30dd3c5f957bd56d608e85e8c",
-      "translationHash": "30df6901c76bb75a091f0e49965e0f117cd0cf62b8cba4be8077c427722b76ca",
+      "translationHash": "67d6012a83dfbd9ce95124a90e201d5156cd10d75c585ffd13cbcf00ea5eea01",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/abc-conjecture/review.json",
-      "evidenceHash": "c75d82ba0f7a8708eb8ea4f00320c49a0720723c2df105f6065b14e29649a311"
+      "evidenceHash": "c71355d19aa3bc05dd40ae5edbf984e2c91ef32516433429eefa686038ef8ed7",
+      "scopeIncomplete": true
     },
     "post/abc-conjecture/index.zh-tw.md": {
       "source": "post/abc-conjecture/index.md",
@@ -6188,9 +6188,9 @@
       "sourceHash": "fbf53a2516526baf58a25d7c4c2978a3912247f30dd3c5f957bd56d608e85e8c",
       "translationHash": "428785bf1056fb01c05fe1d722dc144a47c0a49a1d725ed4244bbba186de3c49",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/abc-conjecture/review.json",
-      "evidenceHash": "e3714567bc660798dee2ff87922e693734f0939f10cf573160855078af201689"
+      "evidenceHash": "aa6f72c8f169232d6eae938dee4cfb544f70b5ad75e38baa0c34365c6bd80f06",
+      "scopeIncomplete": true
     },
     "post/abc-conjecture/index.hi.md": {
       "source": "post/abc-conjecture/index.md",
@@ -6199,31 +6199,31 @@
       "sourceHash": "fbf53a2516526baf58a25d7c4c2978a3912247f30dd3c5f957bd56d608e85e8c",
       "translationHash": "d4799b763b87e4fc6164cb6f874946b5be70b82edf75b48fb4080079f0e31353",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/abc-conjecture/review.json",
-      "evidenceHash": "41f7b00648162f20f84328566b3df7d7c5892e1b1a65c755622102ef119ba0ec"
+      "evidenceHash": "4e083db14331c900efe0b2acd387c61d1fb7511a249cc2afc45f134494a9ff5e",
+      "scopeIncomplete": true
     },
     "post/abc-conjecture/index.fr.md": {
       "source": "post/abc-conjecture/index.md",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "sourceHash": "fbf53a2516526baf58a25d7c4c2978a3912247f30dd3c5f957bd56d608e85e8c",
-      "translationHash": "41d27583bc7f4f307d2a2014253d420f41efa56f41b5480f3b6887759e3d7327",
+      "translationHash": "5f28329edcb9e94c2fb42e5c5ddad11c5bfa3974c61bf9632b4fe5276ad096c5",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/abc-conjecture/review.json",
-      "evidenceHash": "dd5f578eff13fea5761436945f1f491bd71b1e61ac4ab9e348668dd654374e9b"
+      "evidenceHash": "e62bdef0f8ee672ac1f0e24fb5cfd20486603dc38e139853c7f2a9a510496775",
+      "scopeIncomplete": true
     },
     "post/abc-conjecture/index.de.md": {
       "source": "post/abc-conjecture/index.md",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "sourceHash": "fbf53a2516526baf58a25d7c4c2978a3912247f30dd3c5f957bd56d608e85e8c",
-      "translationHash": "7157f54c90ef8f72367bb02d2e13033b16b62ac7475da8d14047e6a1f1b13d87",
+      "translationHash": "ee836aa607eb1074ecfdfe9deeb11670b1e5f550a05989362faa028dad7cbfda",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/abc-conjecture/review.json",
-      "evidenceHash": "c9ace96b4fa0274f0f01a55e499a566c9d1eed726321f9c7101c42baec07e532"
+      "evidenceHash": "4cdf6c4aa0879b55605df663c69a2690fdf59a87e2ad27a103649e4a7ef7fe37",
+      "scopeIncomplete": true
     },
     "post/abc-conjecture/index.ar.md": {
       "source": "post/abc-conjecture/index.md",
@@ -6232,20 +6232,20 @@
       "sourceHash": "fbf53a2516526baf58a25d7c4c2978a3912247f30dd3c5f957bd56d608e85e8c",
       "translationHash": "88785668fcf346edcf2519bc9f14f8d30cee6c28cc7a5040ef545026b6b115ad",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/abc-conjecture/review.json",
-      "evidenceHash": "c9dfee8be205b02007ee63bc93fd874010eb4e8af1ffbb8a9b8574f9d89686a1"
+      "evidenceHash": "4feeb56c00aca0bfb856b813b887db7f2db7913e2e252654b562752d53a06205",
+      "scopeIncomplete": true
     },
     "post/abc-conjecture/index.ru.md": {
       "source": "post/abc-conjecture/index.md",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "sourceHash": "fbf53a2516526baf58a25d7c4c2978a3912247f30dd3c5f957bd56d608e85e8c",
-      "translationHash": "c7de064d3e624b911a1fb22b4e0112a4436b2757da3f8b7fdadd453275d2bc50",
+      "translationHash": "d5e7f352e51975e5373205b14a8eea2de837116d4c814ce4151956ca0c3427b2",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/abc-conjecture/review.json",
-      "evidenceHash": "00e97d81b481f0bdf1eb2a887759b482ec5c8cffc5cce7c8e875c037a2c9e580"
+      "evidenceHash": "4a93bd9084775d727cd39e74fa374349e212587a5bd4da7d3eb036d3f8392392",
+      "scopeIncomplete": true
     },
     "post/abc-conjecture/index.id.md": {
       "source": "post/abc-conjecture/index.md",
@@ -6254,9 +6254,9 @@
       "sourceHash": "fbf53a2516526baf58a25d7c4c2978a3912247f30dd3c5f957bd56d608e85e8c",
       "translationHash": "9f9e7e9eeccc58a5a5f1cecc4ede9b445c87d3e05f80aa0e34c7149531f4de1b",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/abc-conjecture/review.json",
-      "evidenceHash": "d9260a8f5f86867d8d843b5c58ce22d72daa41659f55cdf6cf4b3d06fd042780"
+      "evidenceHash": "8c31d14ad6859be52d3107603d63deff78cda37c07e699c980c9c1c0470e21bc",
+      "scopeIncomplete": true
     },
     "post/accelerometer-sensor-mechanism/index.en.md": {
       "source": "post/accelerometer-sensor-mechanism/index.md",
@@ -98201,9 +98201,9 @@
       "sourceHash": "fbf53a2516526baf58a25d7c4c2978a3912247f30dd3c5f957bd56d608e85e8c",
       "translationHash": "5140a898aac3f32b04920da5393b7db8e023674e4fafd18e4f62c8b93bc95965",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/abc-conjecture/review.json",
-      "evidenceHash": "0b64b22349f4beceb51f0c69e45823cb3eec45a441bcf369cbf498f3d68a11e4"
+      "evidenceHash": "d2b3eb9fc0cae98079f75c83aa5075215cc5b6c5728c96b67f6ea2bc15da5948",
+      "scopeIncomplete": true
     }
   },
   "updatedAt": "2026-12-28"

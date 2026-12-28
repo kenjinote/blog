@@ -46,7 +46,7 @@ Das öffentliche Repository legt Lean 4.36.0 fest. Der neueste aufgeführte Comm
 
 Aus der abc-Vermutung würde Fermats letzter Satz folgen: Für $n\ge3$ gibt es keine positiven ganzzahligen Lösungen von $x^n+y^n=z^n$. Das ist eine bedingte Folgerung und bedeutet nicht, dass Fermats Satz noch unbewiesen wäre; Andrew Wiles und andere haben ihn bereits bewiesen.
 
-Angenommen, es gäbe eine paarweise teilerfremde Lösung $x,y,z$. Dann wäre für jede positive ganze Zahl $k$ auch $(x^{nk},y^{nk},z^{nk})$ ein teilerfremdes Additionstripel. Sein Radikal bliebe gleich, $\operatorname{rad}(x^{nk}y^{nk}z^{nk})=\operatorname{rad}(xyz)$, während $z^{nk}$ unbegrenzt wüchse. Damit gäbe es unendlich viele Tripel, die für jedes feste $\varepsilon>0$ die abc-Schranke verletzen – ein Widerspruch.
+Angenommen, es gäbe eine paarweise teilerfremde Lösung $x,y,z$. Dann wäre für jede positive ganze Zahl $k$ auch $(x^{nk},y^{nk},z^{nk})$ ein paarweise teilerfremdes Tripel positiver ganzer Zahlen, das dieselbe Additionsgleichung erfüllt. Sein Radikal bliebe gleich, $\operatorname{rad}(x^{nk}y^{nk}z^{nk})=\operatorname{rad}(xyz)$, während $z^{nk}$ unbegrenzt wüchse. Damit gäbe es unendlich viele Tripel, die für jedes feste $\varepsilon>0$ die abc-Schranke verletzen – ein Widerspruch.
 
 [Archiv der Lean-Aussagen (Levent Alpöge)](https://alpo.ge/statements_only.tar.gz); [Unabhängige Beschreibung (Michael O. Rubinstein, University of Waterloo)](https://www.math.uwaterloo.ca/~mrubinst/alpoge_41_statements/)
 

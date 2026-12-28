@@ -46,7 +46,7 @@ O repositório público fixa o Lean 4.36.0. O commit mais recente listado compil
 
 Se for verdadeira, a conjectura ABC implica o Último Teorema de Fermat: não há soluções inteiras positivas para $x^n+y^n=z^n$ quando $n\ge3$. Trata-se de uma consequência condicional, não de afirmar que o teorema de Fermat continua sem prova; Andrew Wiles e outros já o demonstraram.
 
-Suponha que existisse uma solução $x,y,z$ coprima dois a dois. Para todo inteiro positivo $k$, $(x^{nk},y^{nk},z^{nk})$ também seria um triplo de soma coprimo. Seu radical permaneceria constante, $\operatorname{rad}(x^{nk}y^{nk}z^{nk})=\operatorname{rad}(xyz)$, enquanto $z^{nk}$ cresceria sem limite. Assim, haveria infinitos triplos que violariam a cota ABC para qualquer $\varepsilon>0$ fixo, uma contradição.
+Suponha que existisse uma solução $x,y,z$ coprima dois a dois. Para todo inteiro positivo $k$, $(x^{nk},y^{nk},z^{nk})$ também seria um trio de inteiros positivos, coprimos dois a dois, que satisfaz a mesma equação de soma. Seu radical permaneceria constante, $\operatorname{rad}(x^{nk}y^{nk}z^{nk})=\operatorname{rad}(xyz)$, enquanto $z^{nk}$ cresceria sem limite. Assim, haveria infinitos triplos que violariam a cota ABC para qualquer $\varepsilon>0$ fixo, uma contradição.
 
 [Arquivo de enunciados Lean (Levent Alpöge)](https://alpo.ge/statements_only.tar.gz); [Análise independente (Michael O. Rubinstein, Universidade de Waterloo)](https://www.math.uwaterloo.ca/~mrubinst/alpoge_41_statements/)
 

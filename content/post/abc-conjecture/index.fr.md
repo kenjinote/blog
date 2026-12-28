@@ -46,7 +46,7 @@ Le dépôt public fixe Lean 4.36.0. Le dernier commit répertorié se compile av
 
 Si elle est vraie, la conjecture abc impliquerait le dernier théorème de Fermat : l’équation $x^n+y^n=z^n$ n’a pas de solution en entiers positifs pour $n\ge3$. C’est une conséquence conditionnelle, et non l’affirmation que le théorème de Fermat n’a pas été démontré : Andrew Wiles et d’autres l’ont déjà prouvé.
 
-Supposons qu’une solution $x,y,z$ première entre eux deux à deux existe. Pour tout entier positif $k$, $(x^{nk},y^{nk},z^{nk})$ serait également un triplet d’addition premier entre eux. Son radical resterait fixe, $\operatorname{rad}(x^{nk}y^{nk}z^{nk})=\operatorname{rad}(xyz)$, tandis que $z^{nk}$ croîtrait sans borne. On obtiendrait ainsi une infinité de triplets qui violeraient la borne abc pour tout $\varepsilon>0$ fixé, ce qui est contradictoire.
+Supposons qu’il existe une solution $x,y,z$ composée d’entiers positifs premiers entre eux deux à deux. Pour tout entier positif $k$, $(x^{nk},y^{nk},z^{nk})$ serait également un triplet d’entiers positifs premiers entre eux deux à deux, satisfaisant la même équation de somme. Son radical resterait fixe, $\operatorname{rad}(x^{nk}y^{nk}z^{nk})=\operatorname{rad}(xyz)$, tandis que $z^{nk}$ croîtrait sans borne. On obtiendrait ainsi une infinité de triplets qui violeraient la borne abc pour tout $\varepsilon>0$ fixé, ce qui est contradictoire.
 
 [Archive des énoncés Lean (Levent Alpöge)](https://alpo.ge/statements_only.tar.gz); [Analyse indépendante (Michael O. Rubinstein, Université de Waterloo)](https://www.math.uwaterloo.ca/~mrubinst/alpoge_41_statements/)
 
