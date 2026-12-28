@@ -471,26 +471,26 @@ The ENS orchestrates gastrointestinal motility (peristalsis), local blood perfus
               └───────┬─────────────────────▲───────┘
                       │                     │
     (Descending)      │                     │ (Ascending Afferent Pathways)
-    - Sympathetic/HPA │                     │ - Vagus Nerve (80-90% sensory afferents)
+     - Vagal afferents (~80%)
     - Cortisol flux   │                     │ - Systemic circulation of cytokines
     - Altered gut     │                     │ - Microbial metabolites (SCFAs, indole)
       permeability    ▼                     │
               ┌─────────────────────┴───────┐
               │     Gastrointestinal Tract  │
-Gut microbes contribute to nutrient processing, immunity, and gut–brain communication, supporting host health.
+              │ Gut microbes and enteric nervous system │
               │   Enteric Nervous System)   │
               └─────────────────────────────┘
 ```
 
 The gut-brain communication matrix is supported by three primary pathways:
 1. **The Vagus Nerve Pathway (Neural)**:
-   - The vagus nerve (Cranial Nerve X) serves as the primary parasympathetic conduit connecting the brainstem to abdominal viscera. Crucially, **80% to 90% of all vagal nerve fibers are sensory afferents**, transmitting visceral sensory data upward from the gut mucosa directly to the nucleus tractus solitarii (NTS) in the medulla oblongata, rather than broadcasting motor commands downward.
+    - The vagus nerve carries signals in both directions; about 80% of its fibers are considered afferent, carrying information from viscera toward the brainstem. This is an approximate anatomical proportion, not evidence that every gut-microbial signal travels directly through the vagus.
+
 2. **The Neurotransmitter and Humoral Pathway**:
-   - **Serotonin (5-Hydroxytryptamine / 5-HT)** is an indispensable neurotransmitter regulating emotional stability, sleep architecture, and pain thresholds. Astonishingly, **approximately 90% of total bodily serotonin is synthesized in the gut** by specialized enterochromaffin (EC) cells residing in the intestinal mucosa (the brain contains only about 2% of the body's serotonin reserve).
-   - Germ-free mice display severely diminished expression of tryptophan hydroxylase 1 (Tph1), the rate-limiting enzyme in peripheral serotonin synthesis, proving that gut microbes directly stimulate serotonin production. Furthermore, gut bacteria produce gamma-aminobutyric acid (GABA), dopamine, and precursors that cross the mucosal barrier.
+    - About 90% of peripheral serotonin is produced mainly by intestinal enterochromaffin cells, but peripheral serotonin does not cross the blood–brain barrier; the brain makes its own serotonin. Evidence that gut microbes influence peripheral serotonin pathways comes mainly from animal studies. Bacteria can produce neurotransmitters, but this does not mean those molecules reach the brain directly. Indirect routes involving the ENS, vagus, immune signaling, metabolites, and precursors are under study.
+
 3. **The Immune and Inflammatory Pathway**:
-   - Disruption of the commensal ecosystem (gut dysbiosis) compromises the integrity of mucosal tight junctions, increasing intestinal permeability—a state clinically known as "leaky gut."
-   - The trans-epithelial leakage of Gram-negative bacterial **lipopolysaccharide (LPS / endotoxin)** into the bloodstream provokes chronic, low-grade systemic inflammation. Circulating pro-inflammatory cytokines breach the blood-brain barrier (BBB), activating microglial cells and neurotoxic reactive astrocytes. This neuroinflammation is increasingly recognized as a driving pathophysiological factor in major depressive disorder, generalized anxiety, Alzheimer's disease, and Parkinson's disease.
+    - Changes in gut microbiota or barrier function have been associated with inflammatory markers in some neurological disorders, but a full causal chain has not been established in humans. LPS does not appear to cross the blood–brain barrier in significant amounts; it may affect inflammatory signaling through brain endothelium or the immune system.
 
 Everyday idioms such as "gut feeling," "butterflies in the stomach," and "visceral reaction" are rooted in genuine, evolutionary neuro-microbial physiology.
 

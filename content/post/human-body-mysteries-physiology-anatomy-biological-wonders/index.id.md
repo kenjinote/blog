@@ -456,28 +456,26 @@ ENS sanggup mengatur motilitas peristaltik usus, sekresi getah pencernaan, dan s
                      │                     │
    (Sinyal Turun /   │                     │ (Sinyal Naik /
     Desenden)        │                     │  Asenden Sensorik)
-   · Saraf Simpatis/ │                     │ · Serat Aferen N. Vagus (80~90%)
+     - Serabut aferen vagus (~80%)
      Parasimpatis    │                     │ · Sitokin Pro-inflamasi (Peredaran Darah)
    · Sumbu HPA       │                     │ · Metabolit Bakteri (SCFA, Neurotransmiter)
      (Kortisol)      │                     │
    · Permeabilitas   ▼                     │
              ┌─────────────────────┴───────┐
              │       Dinding Usus·Mikrobioma       │
-Mikroba usus berkontribusi pada pengolahan nutrisi, imunitas, dan komunikasi usus-otak, serta mendukung kesehatan inang.
+              │ Mikroba usus dan sistem saraf enterik │
              └─────────────────────────────────────┘
 ```
 
 Tiga pilar jalan raya penghubung Sumbu Otak-Usus:
 1. **Jalur Saraf Vagus (Neural Highway)**:
-   - Saraf kranial ke-X (Nervus Vagus) yang menghubungkan otak dengan organ viseral perut memiliki 80% hingga 90% serat yang merupakan "serat sensorik aferen yang mengirim informasi dari usus ke otak", bukan sebaliknya. Rangsangan metabolit mikroba usus diteruskan langsung via saraf vagus menuju nukleus traktus solitarius di medula oblongata otak.
+    - Saraf vagus membawa sinyal dua arah; sekitar 80% serabutnya diperkirakan aferen dan membawa informasi dari organ dalam ke batang otak. Ini perkiraan anatomi, bukan bukti bahwa semua sinyal mikroba usus berjalan langsung melalui vagus.
 
 2. **Jalur Neurotransmiter dan Endokrin**:
-   - Neurotransmiter pengatur suasana hati, ketenangan emosional, dan siklus tidur, **"Serotonin (5-HT)"**, sebanyak **"sekitar 90% diproduksi di sel enterokromafin (EC) usus"** (otak hanya memuat ~2% total serotonin tubuh).
-   - Eksperimen pada mencit bebas kuman (germ-free) membuktikan bahwa tanpa stimulasi dari bakteri usus tertentu, ekspresi enzim triptofan hidroksilase 1 (Tph1) merosot drastis. Selain itu, GABA dan prekursor dopamin juga disintesis oleh metabolit mikrobioma.
+    - Sekitar 90% serotonin perifer terutama diproduksi oleh sel enterochromaffin usus, tetapi serotonin perifer tidak melewati sawar darah-otak; otak membuat serotoninnya sendiri. Bukti bahwa mikroba usus memengaruhi jalur serotonin perifer terutama berasal dari penelitian hewan. Bakteri dapat menghasilkan neurotransmiter, tetapi hal itu tidak berarti molekulnya langsung mencapai otak. Jalur tidak langsung melalui ENS, vagus, sinyal imun, metabolit, dan prekursor masih diteliti.
 
 3. **Jalur Imun dan Neuroinflamasi**:
-   - Pola makan buruk atau stres berkepanjangan merusak keseimbangan mikroba (disbiosis), melonggarkan sambungan rapat epitel usus dan menyebabkan "Sindrom Usus Bocor (Leaky Gut)".
-   - Endotoksin bakteri (lipopolisakarida LPS) merembes ke aliran darah sistemik, menyulut inflamasi tingkat rendah kronis di seluruh tubuh. Mediator inflamasi ini mengikis integritas Sawar Darah-Otak (Blood-Brain Barrier / BBB), memicu aktivasi mikroglia dan astrosit yang berujung pada neuroinflamasi, melipatgandakan risiko depresi klinis, gangguan kecemasan, penyakit Alzheimer, dan Parkinson.
+    - Perubahan mikrobiota atau sawar usus dikaitkan dengan penanda peradangan pada beberapa gangguan neurologis, tetapi rantai sebab-akibat lengkap belum dibuktikan pada manusia. LPS tampaknya tidak menembus sawar darah-otak dalam jumlah bermakna; LPS dapat memengaruhi sinyal peradangan melalui endotel otak atau sistem imun.
 
 Ungkapan sehari-hari seperti "sakit hati hingga mulas", "gut feeling" (firasat mendalam), bukanlah sekadar metafora sastra, melainkan ekspresi fisiologis nyata dari interaksi mendalam antara otak kedua di perut dan pikiran kita.
 

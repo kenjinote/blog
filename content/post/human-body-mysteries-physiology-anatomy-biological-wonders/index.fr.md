@@ -478,7 +478,7 @@ Le SNE régule de façon autonome le péristaltisme, les sécrétions digestives
               └───────┬─────────────────────▲───────┘
                       │                     │
     (Voies descendantes)                    │ (Voies afférentes ascendantes)
-    - Système sympathique/HPA               │ - Nerf vague (80 à 90 % de fibres sensitives)
+     - Afférences vagales (~80 %)
     - Afflux de cortisol                    │ - Cytokines via la circulation générale
     - Altération de la                      │ - Métabolites microbiens (AGCC, dérivés indolés)
       perméabilité    ▼                     │
@@ -491,13 +491,13 @@ Les microbes intestinaux participent à l’utilisation des nutriments, à l’i
 
 Trois voies maîtresses composent cet axe :
 1. **La voie vagale (neuronale)** :
-   - Le nerf vague (Xème paire crânienne) relie le tronc cérébral aux viscères abdominaux. Fait marquant : **80 % à 90 % de ses fibres sont des afférences sensitives**, relayant en temps réel les informations de la muqueuse intestinale vers le noyau du tractus solitaire (NTS) du bulbe rachidien.
+    - Le nerf vague transmet des signaux dans les deux sens ; environ 80 % de ses fibres seraient afférentes et transporteraient des informations des viscères vers le tronc cérébral. C’est une proportion approximative, qui ne signifie pas que tous les signaux microbiens intestinaux passent directement par le vague.
+
 2. **La voie humorale et des neurotransmetteurs** :
-   - La **sérotonine (5-hydroxytryptamine / 5-HT)** est un régulateur clé de l'humeur, du sommeil et de la motricité. Or, **environ 90 % de la sérotonine corporelle est produite dans l'intestin** par les cellules entérochromaffines (EC) de la muqueuse colique (le cerveau n'en contient que 2 %).
-   - Chez des souris axéniques (sans germes), l'expression de la tryptophane hydroxylase 1 (Tph1) chute drastiquement, attestant du rôle moteur des bactéries sur cette synthèse. Les bactéries intestinales sécrètent également du GABA et des précurseurs dopaminergiques.
+    - Environ 90 % de la sérotonine périphérique est principalement produite par les cellules entérochromaffines intestinales, mais elle ne traverse pas la barrière hémato-encéphalique ; le cerveau produit sa propre sérotonine. Les données sur l’influence des microbes intestinaux sur les voies périphériques de la sérotonine proviennent surtout d’études animales. Des bactéries peuvent produire des neurotransmetteurs sans que cela prouve leur arrivée directe au cerveau. Des voies indirectes via le système nerveux entérique, le vague, l’immunité, des métabolites ou des précurseurs sont étudiées.
+
 3. **La voie immunitaire et inflammatoire** :
-   - Une rupture d'équilibre du microbiote (dysbiose) disloque les jonctions serrées de la muqueuse, déclenchant le syndrome d'hyperperméabilité intestinale (« leaky gut »).
-   - La fuite d'endotoxines bactériennes (**lipopolysaccharides / LPS**) dans le flux sanguin provoque une inflammation chronique systémique à bas bruit. Ces cytokines franchissent la barrière hémato-encéphalique (BHE) et activent la microglie cérébrale, une neuro-inflammation incriminée dans la genèse de la dépression, des troubles anxieux, de la maladie d'Alzheimer et de la maladie de Parkinson.
+    - Des changements du microbiote ou de la barrière intestinale ont été associés à des marqueurs inflammatoires de certains troubles neurologiques, mais une chaîne causale complète n’est pas établie chez l’humain. Le LPS ne semble pas traverser la barrière hémato-encéphalique en quantité importante ; il pourrait influencer les signaux inflammatoires par l’endothélium cérébral ou le système immunitaire.
 
 Les métaphores populaires évoquant les « nœuds au ventre » ou les « décisions prises aux tripes » illustrent avec pertinence cette physiologie neuro-microbienne.
 

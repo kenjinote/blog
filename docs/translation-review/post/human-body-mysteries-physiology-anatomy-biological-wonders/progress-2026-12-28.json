@@ -6,8 +6,8 @@
   "reviewer": "Codex (AI)",
   "sourceLocale": "ja",
   "scope": "Structural inventory of the Japanese source and 12 translations; made targeted cross-locale corrections to neuron count, DMN energy attribution, immune shutdown timeline, V(D)J receptor diversity, and self-reactivity. Full article meaning, terminology, scientific claims, diagrams, and links remain under review.",
-  "sourceHash": "bf5849fd8ea52d93a195e0011d3266b11b01fe571a2f4f77b7198c44d153bd00",
-  "englishTranslationHash": "dbf5ec3fc4389203bd2df7cb427bf5445741ccc5c2e996a6a5730edc9e8e7979",
+  "sourceHash": "8cfe73263713ca2c0ba33ea4b44a0aa7eebdfcd6b9ddd6e4e4809459b8dd4efd",
+  "englishTranslationHash": "6eaf412bb89985d030b38f224b73b4dbe38eb279323dd6c1d7a4f6ea8e71ad1f",
   "findings": [
     "All 13 editions have 25 headings and 16 text-diagram blocks.",
     "The English section heading said 860 billion neurons while its paragraph and Japanese source said about 86 billion. Corrected the heading to 86 billion.",
@@ -24,7 +24,8 @@
     "Removed fixed, context-free ATP synthase rotation-rate claims from the 5.1 diagrams and text, and stated that rate depends on conditions. Earlier in the same section, removed the unsupported near-100% energy-efficiency claim and replaced the mechanical-compression account with proton-driven conformational catalysis.",
     "Revised section 5.2 in all 13 editions: removed the fixed 70–140 mg/dL fasting-to-post-meal range and the claim that insulin is the only glucose-lowering hormone. The text now notes normal variation with meals, activity, and time, identifies insulin as the principal glucose-lowering hormone, and describes glucagon/epinephrine and somatostatin roles.",
     "Revised section 5.3 across all 13 editions: qualified lifetime heartbeat totals as estimates depending on heart rate and lifespan, removed the unsupported 200-million-liter lifetime figure, and replaced the often repeated 100,000 km vessel-length figure with a caveat that it is based on an older model and likely too high. Included the newer model-based 9,000–19,000 km microvessel estimate and labeled it as an estimate, not direct measurement.",
-    "Updated section 6.1 across all 13 editions: replaced the outdated 100-trillion/1.5–2 kg claim with the 2016 estimate of about 38 trillion bacteria and 0.2 kg for a 70 kg reference man; described bacteria and human-cell counts as the same order of magnitude; qualified species richness and gene-catalog comparisons by methods and sampled populations; and presented the holobiont as a research framework rather than settled universal consensus. Updated summaries, diagram label, and conclusion accordingly."
+    "Updated section 6.1 across all 13 editions: replaced the outdated 100-trillion/1.5–2 kg claim with the 2016 estimate of about 38 trillion bacteria and 0.2 kg for a 70 kg reference man; described bacteria and human-cell counts as the same order of magnitude; qualified species richness and gene-catalog comparisons by methods and sampled populations; and presented the holobiont as a research framework rather than settled universal consensus. Updated summaries, diagram label, and conclusion accordingly.",
+    "Revised section 6.2 across all 13 editions: qualified vagal afferent fibers at about 80%; distinguished peripheral gut serotonin from brain serotonin and noted peripheral serotonin does not cross the blood–brain barrier; limited claims about microbial neurotransmitters to indirect, still-studied pathways; and replaced the direct LPS-to-brain/disease causal claim with the current evidence that human causal chains are unestablished and LPS does not cross the BBB in significant amounts."
   ],
   "sources": [
     "https://doi.org/10.1002/cne.21974",
@@ -52,7 +53,11 @@
     "https://doi.org/10.1371/journal.pbio.1002533",
     "https://doi.org/10.1038/nature08821",
     "https://doi.org/10.3920/BM2015.0007",
-    "https://doi.org/10.1016/j.cell.2016.01.013"
+    "https://doi.org/10.1016/j.cell.2016.01.013",
+    "https://doi.org/10.1152/physrev.00018.2018",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8234057/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10316519/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11829548/"
   ],
   "remaining": [
     "Read and compare the complete source and all 12 translations for meaning and omissions.",
@@ -67,17 +72,17 @@
     "The latest full-site Hugo build failed after about 10 minutes on template timeouts in related-content and article-list rendering."
   ],
   "translationHashes": {
-    "ar": "a6d0532ea05a1a5570e6a67f73f2bc0fffc383531848589ba976a394c8a08c82",
-    "de": "ab383c52cdf57e28743aea0be7fcd03e01ef95b6b65988c7e5ce02d870bf84cb",
-    "en": "dbf5ec3fc4389203bd2df7cb427bf5445741ccc5c2e996a6a5730edc9e8e7979",
-    "es": "03e5e2e34ccd476692b10d066bcae064f04bc4f5063bc64a3fb910535f0ffd20",
-    "fr": "9eddcca990285dca6a2ad0561c6b33556ca609356ca8bb1e4e28fea82cb57cd2",
-    "hi": "af9d706ed6efa1604519480b967310aa11fd6e003f115076201af9b48675d487",
-    "id": "8b1e8948266ddde609eec52fa349a1287c160bd25d0d5eadceb1390cfee91811",
-    "ko": "30e8fb6e40efa31245c1f2f8b16dfdf6d1395d8db0a0b88d9dd448cb0ca02cc9",
-    "pt": "65eb68dd376e8f96c9a03424e75ae7bec7f9f81a993a7e621d2ba3c99e2dcb85",
-    "ru": "a15ceb25624179aca6860337f90081b138dbe8c43dc33ff7861b89c76b47fee9",
-    "zh-cn": "543ec7c1fd1502ccbf061acfc79d0ece21a8c31f211832cffdfeedb8b4f0bafb",
-    "zh-tw": "ee45f230e8230b2a7b961566d93c628740a11d222881b0a831fc49d645560b43"
+    "ar": "2e8245ebe1d618f9542830893df22b7d2f33298d7f2493b07803091c22b859b2",
+    "de": "928974f51b4b6ff204c12dfd239ff64b90ee398ae3851579b2ffae1217ce69f3",
+    "en": "6eaf412bb89985d030b38f224b73b4dbe38eb279323dd6c1d7a4f6ea8e71ad1f",
+    "es": "7ab2fca090b4cf0230782407646b8d05523fbb6a43c06ec6f520e606ff98f8f9",
+    "fr": "8f59d057a84d6bbb7a0b0c2f450faf6408fd952e4dc516e9ace901f6a7c83d95",
+    "hi": "28b23851d0a90fb46d40c965ff5cb48938a222293aab932a5ae44637ec6c0ac1",
+    "id": "cccb005314e84fe2d75b452384d3ba9923cfbe007e38e1e8ba2cbfcf2d480506",
+    "ko": "7708f8bc2c14638f7a4c5ce6b7204894b6c1538343dcf192d5c4f9ac5cb0f727",
+    "pt": "bc1e36873ef3b421f380af81c7927d26772e2dc0089e2806ac479fe2231fa08b",
+    "ru": "8a2c01d5fe2a5d5e32ec8716a9c4ef1136990b2018dc2341b61367089ba82795",
+    "zh-cn": "9cf393a20e0af60b67186a4fc82e79a4c10519d00d35ef92da9418e7eb7f7cce",
+    "zh-tw": "1f03c0483d59e1664833f38223c0f3bd77e6385c22cc5ca70f7256d808c1a3ae"
   }
 }

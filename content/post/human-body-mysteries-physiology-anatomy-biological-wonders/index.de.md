@@ -477,26 +477,26 @@ Das ENS steuert Peristaltik, Enzymsekretion und lokale Durchblutung völlig auta
               └───────┬─────────────────────▲───────┘
                       │                     │
     (Absteigend)      │                     │ (Aufsteigende Signalwege)
-    - Sympathikus/HPA │                     │ - Nervus vagus (80-90% sensorische Afferenzen)
+     - Vagale Afferenzen (ca. 80%)
     - Cortisolausstoß │                     │ - Zytokine über den Blutkreislauf
     - Veränderte Darm-│                     │ - Mikrobielle Metaboliten (SCFA, Indole)
       permeabilität   ▼                     │
               ┌─────────────────────┴───────┐
               │     Gastrointestinaltrakt   │
-Darmmikroben wirken an Nährstoffverwertung, Immunität und der Darm-Hirn-Kommunikation mit und tragen zur Gesundheit des Wirts bei.
+              │ Darmmikroben und enterisches Nervensystem │
               │   enterisches Nervensystem) │
               └─────────────────────────────┘
 ```
 
 Die Kommunikation verläuft über drei Hauptachsen:
 1. **Der Vagusnerv-Signalweg (neuronal)**:
-   - Der Nervus vagus (X. Hirnnerv) verbindet das Stammhirn mit den Bauchorganen. Entscheidend ist: **80% bis 90% der Vagusnervfasern sind sensorische Afferenzen**, die viszerale Signale aus dem Darm nach oben zum Nucleus tractus solitarii (NTS) leiten, anstatt motorische Befehle nach unten zu senden.
+    - Der Vagusnerv leitet Signale in beide Richtungen; etwa 80 % seiner Fasern gelten als afferent und übertragen Informationen aus den Organen zum Hirnstamm. Das ist ein anatomischer Näherungswert und bedeutet nicht, dass alle Signale der Darmmikroben direkt über den Vagus laufen.
+
 2. **Der Neurotransmitter- und humorale Signalweg**:
-   - Der Neurotransmitter **Serotonin (5-Hydroxytryptamin / 5-HT)** steuert Stimmung, Schlaf und Schmerzverarbeitung. Überraschenderweise werden **rund 90% des gesamten Serotonins im Körper im Darm synthetisiert** – von enterochromaffinen Zellen (EC-Zellen) der Darmschleimhaut (im Gehirn befinden sich lediglich ca. 2%).
-   - Keimfreie Mäuse weisen eine stark reduzierte Expression der Tryptophanhydroxylase 1 (Tph1) auf, was beweist, dass Darmbakterien die Serotoninproduktion unmittelbar stimulieren. Auch GABA und Dopaminvorstufen werden mikrobiell gebildet.
+    - Rund 90 % des peripheren Serotonins werden überwiegend von enterochromaffinen Darmzellen gebildet. Peripheres Serotonin überquert jedoch nicht die Blut-Hirn-Schranke; das Gehirn bildet sein Serotonin selbst. Hinweise auf einen Einfluss von Darmmikroben auf periphere Serotoninwege stammen vor allem aus Tierstudien. Bakterien können Neurotransmitter bilden, doch daraus folgt nicht, dass diese direkt ins Gehirn gelangen. Indirekte Wege über ENS, Vagus, Immunprozesse, Metaboliten und Vorstufen werden untersucht.
+
 3. **Der immunologische und entzündliche Signalweg**:
-   - Gerät die Darmflora aus dem Gleichgewicht (Dysbiose), lockern sich die zellulären Verbindungen der Schleimhaut (Leaky-Gut-Syndrom).
-   - Das Übertreten bakterieller Endotoxine (Lipopolysaccharide / LPS) in den Blutkreislauf provoziert chronische, systemische Entzündungsprozesse. Zirkulierende Zytokine überwinden die Blut-Hirn-Schranke und aktivieren Mikroglia und Astrozyten im Zentralnervensystem – ein Mechanismus, der maßgeblich an der Pathogenese von Depressionen, Angststörungen, Morbus Alzheimer und Morbus Parkinson beteiligt ist.
+    - Veränderungen der Darmmikrobiota oder Darmbarriere werden mit Entzündungsmarkern bei neurologischen Erkrankungen in Verbindung gebracht. Eine vollständige Kausalkette ist beim Menschen jedoch nicht belegt. LPS scheint die Blut-Hirn-Schranke nicht in relevanter Menge zu passieren; mögliche Entzündungssignale können über Hirnendothel und Immunsystem vermittelt werden.
 
 Redewendungen wie "aus dem Bauch heraus entscheiden" oder "Bauchgefühl" beschreiben eine tief verankerte biologische Realität.
 

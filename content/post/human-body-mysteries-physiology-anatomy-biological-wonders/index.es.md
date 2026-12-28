@@ -479,7 +479,7 @@ El SNE regula de manera independiente el peristaltismo, la secreción de jugos d
               └───────┬─────────────────────▲───────┘
                       │                     │
     (Vías descendentes)                     │ (Vías aferentes sensoriales)
-    - Sistema simpático/HPA                 │ - Nervio vago (80-90% de fibras sensitivas)
+     - Aferencias vagales (~80%)
     - Flujo de cortisol                     │ - Citoquinas a través de la circulación
     - Alteración de la                      │ - Metabolitos bacterianos (AGCC, indoles)
       permeabilidad   ▼                     │
@@ -492,13 +492,13 @@ Los microbios intestinales contribuyen al procesamiento de nutrientes, la inmuni
 
 Esta comunicación descansa en tres vías troncales:
 1. **La vía vagal (neural)**:
-   - El nervio vago (par craneal X) interconecta el tronco encefálico con las vísceras. Crucialmente: **del 80% al 90% de sus fibras nerviosas son aferentes sensoriales**, dedicadas a elevar señales desde la mucosa entérica hacia el núcleo del tracto solitario (NTS), en vez de transmitir órdenes motrices hacia abajo.
+    - El nervio vago transmite señales en ambas direcciones; se estima que cerca del 80 % de sus fibras son aferentes y llevan información de las vísceras al tronco encefálico. Es una proporción aproximada y no demuestra que todas las señales microbianas intestinales viajen directamente por el vago.
+
 2. **La vía humoral y de neurotransmisores**:
-   - La **serotonina (5-hidroxitriptamina / 5-HT)** es un neurotransmisor decisivo para la estabilidad del ánimo y el ciclo circadiano. Sorprendentemente, **alrededor del 90% de la serotonina total del organismo se sintetiza en el intestino**, fabricada por las células enterocromafines (EC) de la mucosa colónica (el cerebro retiene solo un 2%).
-   - Ratones criados sin gérmenes manifiestan una marcada bajada en triptófano hidroxilasa 1 (Tph1), certificando que las bacterias son imprescindibles para esta producción. Asimismo, modulan la síntesis de GABA y dopamina.
+    - Alrededor del 90 % de la serotonina periférica se produce principalmente en células enterocromafines intestinales, pero no atraviesa la barrera hematoencefálica; el cerebro sintetiza la suya. Las pruebas de que los microbios influyen en las vías periféricas de serotonina proceden sobre todo de animales. Algunas bacterias producen neurotransmisores, pero eso no implica que lleguen directamente al cerebro. Se estudian vías indirectas mediante el ENS, el vago, la inmunidad, metabolitos y precursores.
+
 3. **La vía inmunitaria e inflamatoria**:
-   - Cuando se fractura el equilibrio microbiano (disbiosis), las uniones estrechas se desmoronan (síndrome de permeabilidad intestinal aumentada o «leaky gut»).
-   - El vertido de endotoxinas bacterianas (**lipopolisacárido / LPS**) al torrente sanguíneo alimenta una inflamación crónica de bajo grado. Estas citoquinas atraviesan la barrera hematoencefálica (BHE) estimulando a la microglía cerebral, provocando neuroinflamación implicada en la depresión mayor, la ansiedad, la enfermedad de Alzheimer y el Parkinson.
+    - Se han asociado cambios en la microbiota o la barrera intestinal con marcadores inflamatorios de algunos trastornos neurológicos, pero no se ha establecido una cadena causal completa en humanos. El LPS no parece atravesar la barrera hematoencefálica en cantidades significativas; podría influir en señales inflamatorias mediante el endotelio cerebral o el sistema inmunitario.
 
 Metáforas como «tener mariposas en el estómago» o «decidir con las tripas» responden a una realidad fisiológica incuestionable.
 
