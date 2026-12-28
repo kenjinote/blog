@@ -1,6 +1,6 @@
 ---
 title: "Masalah 100 Tahanan: Bagaimana Strategi Siklus Meningkatkan Peluang Selamat dari 0,0000000000000000000000000000008% Menjadi 31,18%"
-description: "Eksplorasi matematis Masalah 100 Tahanan (Miltersen 2003): dekomposisi siklus saling lepas pada grup simetris, teorema pencacahan siklus panjang 1/ℓ, bilangan harmonik, limit 1 - ln 2 ≈ 31,18%, dan penggandengan risiko tanpa komunikasi."
+description: "Eksplorasi matematis Masalah 100 Tahanan: dekomposisi siklus saling lepas pada grup simetris, teorema pencacahan siklus panjang 1/ℓ, bilangan harmonik, limit 1 - ln 2 ≈ 30,69%, dan penggandengan risiko tanpa komunikasi."
 slug: "hundred-prisoners-problem-permutation-cycles-harmonic-numbers-probability"
 date: "2026-10-14T12:00:00+09:00"
 image: "eyecatch.jpg"
@@ -18,7 +18,7 @@ draft: false
 
 ## Pendahuluan: Keajaiban Paling Kontraintuitif dalam Teori Probabilitas
 
-Pada 2003, ilmuwan komputer Denmark <strong>Peter Bro Miltersen</strong> memperkenalkan teka-teki terkenal <strong>Masalah 100 Tahanan (100 Prisoners Problem)</strong>:
+Dalam makalah tahun 2003 tentang kompleksitas cell-probe, Anna Gál dan Peter Bro Miltersen membahas permainan pencarian tim terkait yang memakai kotak dan slip berwarna. Mereka mencatat bahwa Sven Skyum menunjukkan protokol dengan peluang keberhasilan yang tetap di atas suatu konstanta positif ketika jumlah kotak dan slip sama, lalu membiarkan konstruksinya sebagai latihan. Permainan ini merupakan pendahulu dekat <strong>Masalah 100 Tahanan</strong> modern, tetapi aturannya tidak identik. [Makalah 2003](https://brics.dk/RS/03/44/BRICS-RS-03-44.pdf).
 - $100$ terpidana mati diberi nomor $1$ sampai $100$. Di sebuah ruangan terdapat $100$ kotak tertutup berisi kertas bernomor $1$ sampai $100$ yang dikocok secara acak (sebuah permutasi $\sigma \in S_{100}$).
 - <strong>Aturan</strong>: Setiap tahanan masuk sendirian secara bergiliran dan boleh membuka paling banyak <strong>$50$ kotak</strong> untuk menemukan nomornya sendiri. Ruangan dikembalikan ke kondisi semula dan <strong>segala komunikasi dilarang setelah permainan dimulai</strong> (tetapi strategi boleh disepakati sebelumnya).
 - <strong>Vonis</strong>: Hanya jika <strong>ke-$100$ tahanan semuanya menemukan nomor mereka</strong>, semuanya dibebaskan; jika <strong>satu orang saja gagal</strong>, ke-$100$ tahanan dieksekusi.

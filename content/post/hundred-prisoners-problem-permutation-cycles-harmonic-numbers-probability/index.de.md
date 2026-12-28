@@ -1,6 +1,6 @@
 ---
 title: "Das Problem der 100 Gefangenen: Wie Zyklensuche die Überlebenschance von 0,0000000000000000000000000000008 % auf 31,18 % hebt"
-description: "Mathematische Analyse des 100-Gefangenen-Problems (Miltersen 2003): Disjunkte Zyklendarstellung der symmetrischen Gruppe, Abzählung langer Zyklen 1/ℓ, harmonische Zahlen und der Grenzwert 1 - ln 2 ≈ 31,18 % sowie Risikokopplung ohne Kommunikation."
+description: "Mathematische Analyse des 100-Gefangenen-Problems: Disjunkte Zyklendarstellung der symmetrischen Gruppe, Abzählung langer Zyklen 1/ℓ, harmonische Zahlen und der Grenzwert 1 - ln 2 ≈ 30,69 % sowie Risikokopplung ohne Kommunikation."
 slug: "hundred-prisoners-problem-permutation-cycles-harmonic-numbers-probability"
 date: "2026-10-14T12:00:00+09:00"
 image: "eyecatch.jpg"
@@ -18,7 +18,7 @@ draft: false
 
 ## Einleitung: Das kontraintuitivste Wunder der Wahrscheinlichkeitstheorie
 
-2003 stellte der dänische Informatiker <strong>Peter Bro Miltersen</strong> das berühmte <strong>Problem der 100 Gefangenen</strong> vor:
+Anna Gál und Peter Bro Miltersen behandelten 2003 in einer Arbeit zur Cell-Probe-Komplexität ein verwandtes Team-Suchspiel mit Boxen und farbigen Zetteln. Sie berichten, Sven Skyum habe auf ein Protokoll hingewiesen, dessen Erfolgswahrscheinlichkeit bei gleicher Zahl von Boxen und Zetteln durch eine positive Konstante nach unten begrenzt ist; die Konstruktion blieb eine Übung. Das Spiel ist ein naher Vorläufer des heutigen <strong>Problems der 100 Gefangenen</strong>, hat aber andere Regeln. [Die Arbeit von 2003](https://brics.dk/RS/03/44/BRICS-RS-03-44.pdf).
 - $100$ zum Tode verurteilte Gefangene tragen die Nummern $1$ bis $100$. In einem Raum stehen $100$ verschlossene Schubladen, in denen die Nummern $1$ bis $100$ zufällig verteilt liegen (eine Permutation $\sigma \in S_{100}$).
 - <strong>Regel</strong>: Jeder Gefangene betritt einzeln den Raum und darf höchstens <strong>$50$ Schubladen</strong> öffnen, um seine eigene Nummer zu finden. Danach wird der Raum exakt in den Ausgangszustand versetzt; <strong>jede Kommunikation nach Spielbeginn ist ausgeschlossen</strong> (vorher darf eine Strategie vereinbart werden).
 - <strong>Überlebensbedingung</strong>: Nur wenn <strong>alle $100$ Gefangenen</strong> ihre Nummer finden, werden alle begnadigt; scheitert auch nur <strong>ein Einziger</strong>, werden alle hingerichtet.

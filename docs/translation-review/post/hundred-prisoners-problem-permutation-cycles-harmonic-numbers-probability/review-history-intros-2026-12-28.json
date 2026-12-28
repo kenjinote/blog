@@ -1,0 +1,396 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/hundred-prisoners-problem-permutation-cycles-harmonic-numbers-probability/index.de.md": {
+      "reviewKind": "ai",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "source": "post/hundred-prisoners-problem-permutation-cycles-harmonic-numbers-probability/index.ja.md",
+      "sourceHash": "ad1023b08c4d97b73f6871e6b155bc877a5da3d61176ce0ec05f38717f0b3ec8",
+      "translationHash": "7d33d03cf92999f23163526b3b3da19d7fc94669848452b5898aa63a28fa7394",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the revised historical introduction with the Japanese source and the primary 2003 paper; the remaining article body has not been reviewed."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the localized terms and names for cell-probe complexity, team-search game, boxes, colored slips, and the modern 100-prisoner problem in the edited introduction."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Corrected the asymptotic limit in metadata to 30.69% (or 30.685%) and removed the false claim that 31.18% exceeds one third where present; the article-wide math audit remains pending."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "These editions contain no Python code."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added a link to the primary 2003 BRICS paper. The current targeted Hugo render passed for all 13 available editions with two diagrams and no page, math, or diagram errors."
+        }
+      },
+      "summary": "Corrected the historical framing and asymptotic percentage in the metadata, and removed the one-third overstatement in the Chinese edition. This record covers the introduction and metadata only.",
+      "limitations": [
+        "AI-authored; native-language proofreading remains needed.",
+        "The full translation has not been reviewed section by section.",
+        "Only the introduction and metadata were edited; mathematical derivations, remaining terminology, and citations are pending.",
+        "The localized editions are substantially shorter than the Japanese source and omit source sections; completeness remains pending.",
+        "No deployed-page verification was performed."
+      ]
+    },
+    "post/hundred-prisoners-problem-permutation-cycles-harmonic-numbers-probability/index.es.md": {
+      "reviewKind": "ai",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "source": "post/hundred-prisoners-problem-permutation-cycles-harmonic-numbers-probability/index.ja.md",
+      "sourceHash": "ad1023b08c4d97b73f6871e6b155bc877a5da3d61176ce0ec05f38717f0b3ec8",
+      "translationHash": "7fb89bdd817b3bcea255a6919c517766be43a1df9cdb2f7158b7cc0f74a94ba4",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the revised historical introduction with the Japanese source and the primary 2003 paper; the remaining article body has not been reviewed."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the localized terms and names for cell-probe complexity, team-search game, boxes, colored slips, and the modern 100-prisoner problem in the edited introduction."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Corrected the asymptotic limit in metadata to 30.69% (or 30.685%) and removed the false claim that 31.18% exceeds one third where present; the article-wide math audit remains pending."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "These editions contain no Python code."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added a link to the primary 2003 BRICS paper. The current targeted Hugo render passed for all 13 available editions with two diagrams and no page, math, or diagram errors."
+        }
+      },
+      "summary": "Corrected the historical framing and asymptotic percentage in the metadata, and removed the one-third overstatement in the Chinese edition. This record covers the introduction and metadata only.",
+      "limitations": [
+        "AI-authored; native-language proofreading remains needed.",
+        "The full translation has not been reviewed section by section.",
+        "Only the introduction and metadata were edited; mathematical derivations, remaining terminology, and citations are pending.",
+        "The localized editions are substantially shorter than the Japanese source and omit source sections; completeness remains pending.",
+        "No deployed-page verification was performed."
+      ]
+    },
+    "post/hundred-prisoners-problem-permutation-cycles-harmonic-numbers-probability/index.fr.md": {
+      "reviewKind": "ai",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "source": "post/hundred-prisoners-problem-permutation-cycles-harmonic-numbers-probability/index.ja.md",
+      "sourceHash": "ad1023b08c4d97b73f6871e6b155bc877a5da3d61176ce0ec05f38717f0b3ec8",
+      "translationHash": "9786245a06a8bd494878b13d64d6bc43bd31af020f70cdd26b66a9ca3aa50f52",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the revised historical introduction with the Japanese source and the primary 2003 paper; the remaining article body has not been reviewed."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the localized terms and names for cell-probe complexity, team-search game, boxes, colored slips, and the modern 100-prisoner problem in the edited introduction."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Corrected the asymptotic limit in metadata to 30.69% (or 30.685%) and removed the false claim that 31.18% exceeds one third where present; the article-wide math audit remains pending."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "These editions contain no Python code."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added a link to the primary 2003 BRICS paper. The current targeted Hugo render passed for all 13 available editions with two diagrams and no page, math, or diagram errors."
+        }
+      },
+      "summary": "Corrected the historical framing and asymptotic percentage in the metadata, and removed the one-third overstatement in the Chinese edition. This record covers the introduction and metadata only.",
+      "limitations": [
+        "AI-authored; native-language proofreading remains needed.",
+        "The full translation has not been reviewed section by section.",
+        "Only the introduction and metadata were edited; mathematical derivations, remaining terminology, and citations are pending.",
+        "The localized editions are substantially shorter than the Japanese source and omit source sections; completeness remains pending.",
+        "No deployed-page verification was performed."
+      ]
+    },
+    "post/hundred-prisoners-problem-permutation-cycles-harmonic-numbers-probability/index.hi.md": {
+      "reviewKind": "ai",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "source": "post/hundred-prisoners-problem-permutation-cycles-harmonic-numbers-probability/index.ja.md",
+      "sourceHash": "ad1023b08c4d97b73f6871e6b155bc877a5da3d61176ce0ec05f38717f0b3ec8",
+      "translationHash": "7fbdc2afff2026b5000c5e49cf6b726d27f6d3bf3b156b82f47aabcb9436d943",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the revised historical introduction with the Japanese source and the primary 2003 paper; the remaining article body has not been reviewed."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the localized terms and names for cell-probe complexity, team-search game, boxes, colored slips, and the modern 100-prisoner problem in the edited introduction."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Corrected the asymptotic limit in metadata to 30.69% (or 30.685%) and removed the false claim that 31.18% exceeds one third where present; the article-wide math audit remains pending."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "These editions contain no Python code."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added a link to the primary 2003 BRICS paper. The current targeted Hugo render passed for all 13 available editions with two diagrams and no page, math, or diagram errors."
+        }
+      },
+      "summary": "Corrected the historical framing and asymptotic percentage in the metadata, and removed the one-third overstatement in the Chinese edition. This record covers the introduction and metadata only.",
+      "limitations": [
+        "AI-authored; native-language proofreading remains needed.",
+        "The full translation has not been reviewed section by section.",
+        "Only the introduction and metadata were edited; mathematical derivations, remaining terminology, and citations are pending.",
+        "The localized editions are substantially shorter than the Japanese source and omit source sections; completeness remains pending.",
+        "No deployed-page verification was performed."
+      ]
+    },
+    "post/hundred-prisoners-problem-permutation-cycles-harmonic-numbers-probability/index.id.md": {
+      "reviewKind": "ai",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "source": "post/hundred-prisoners-problem-permutation-cycles-harmonic-numbers-probability/index.ja.md",
+      "sourceHash": "ad1023b08c4d97b73f6871e6b155bc877a5da3d61176ce0ec05f38717f0b3ec8",
+      "translationHash": "50dea1647956294e3c17263e132027752411b2209f3e133cc6e905882063aedc",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the revised historical introduction with the Japanese source and the primary 2003 paper; the remaining article body has not been reviewed."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the localized terms and names for cell-probe complexity, team-search game, boxes, colored slips, and the modern 100-prisoner problem in the edited introduction."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Corrected the asymptotic limit in metadata to 30.69% (or 30.685%) and removed the false claim that 31.18% exceeds one third where present; the article-wide math audit remains pending."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "These editions contain no Python code."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added a link to the primary 2003 BRICS paper. The current targeted Hugo render passed for all 13 available editions with two diagrams and no page, math, or diagram errors."
+        }
+      },
+      "summary": "Corrected the historical framing and asymptotic percentage in the metadata, and removed the one-third overstatement in the Chinese edition. This record covers the introduction and metadata only.",
+      "limitations": [
+        "AI-authored; native-language proofreading remains needed.",
+        "The full translation has not been reviewed section by section.",
+        "Only the introduction and metadata were edited; mathematical derivations, remaining terminology, and citations are pending.",
+        "The localized editions are substantially shorter than the Japanese source and omit source sections; completeness remains pending.",
+        "No deployed-page verification was performed."
+      ]
+    },
+    "post/hundred-prisoners-problem-permutation-cycles-harmonic-numbers-probability/index.ko.md": {
+      "reviewKind": "ai",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "source": "post/hundred-prisoners-problem-permutation-cycles-harmonic-numbers-probability/index.ja.md",
+      "sourceHash": "ad1023b08c4d97b73f6871e6b155bc877a5da3d61176ce0ec05f38717f0b3ec8",
+      "translationHash": "63131994cb0fbcd44cdd7afa8893904b165e2d55c66934accb70df490afae7d0",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the revised historical introduction with the Japanese source and the primary 2003 paper; the remaining article body has not been reviewed."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the localized terms and names for cell-probe complexity, team-search game, boxes, colored slips, and the modern 100-prisoner problem in the edited introduction."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Corrected the asymptotic limit in metadata to 30.69% (or 30.685%) and removed the false claim that 31.18% exceeds one third where present; the article-wide math audit remains pending."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "These editions contain no Python code."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added a link to the primary 2003 BRICS paper. The current targeted Hugo render passed for all 13 available editions with two diagrams and no page, math, or diagram errors."
+        }
+      },
+      "summary": "Corrected the historical framing and asymptotic percentage in the metadata, and removed the one-third overstatement in the Chinese edition. This record covers the introduction and metadata only.",
+      "limitations": [
+        "AI-authored; native-language proofreading remains needed.",
+        "The full translation has not been reviewed section by section.",
+        "Only the introduction and metadata were edited; mathematical derivations, remaining terminology, and citations are pending.",
+        "The localized editions are substantially shorter than the Japanese source and omit source sections; completeness remains pending.",
+        "No deployed-page verification was performed."
+      ]
+    },
+    "post/hundred-prisoners-problem-permutation-cycles-harmonic-numbers-probability/index.pt.md": {
+      "reviewKind": "ai",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "source": "post/hundred-prisoners-problem-permutation-cycles-harmonic-numbers-probability/index.ja.md",
+      "sourceHash": "ad1023b08c4d97b73f6871e6b155bc877a5da3d61176ce0ec05f38717f0b3ec8",
+      "translationHash": "6735f12cfd676b86362b046af05b587949fe22333d6ac7b320ed7fa2cd78a131",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the revised historical introduction with the Japanese source and the primary 2003 paper; the remaining article body has not been reviewed."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the localized terms and names for cell-probe complexity, team-search game, boxes, colored slips, and the modern 100-prisoner problem in the edited introduction."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Corrected the asymptotic limit in metadata to 30.69% (or 30.685%) and removed the false claim that 31.18% exceeds one third where present; the article-wide math audit remains pending."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "These editions contain no Python code."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added a link to the primary 2003 BRICS paper. The current targeted Hugo render passed for all 13 available editions with two diagrams and no page, math, or diagram errors."
+        }
+      },
+      "summary": "Corrected the historical framing and asymptotic percentage in the metadata, and removed the one-third overstatement in the Chinese edition. This record covers the introduction and metadata only.",
+      "limitations": [
+        "AI-authored; native-language proofreading remains needed.",
+        "The full translation has not been reviewed section by section.",
+        "Only the introduction and metadata were edited; mathematical derivations, remaining terminology, and citations are pending.",
+        "The localized editions are substantially shorter than the Japanese source and omit source sections; completeness remains pending.",
+        "No deployed-page verification was performed."
+      ]
+    },
+    "post/hundred-prisoners-problem-permutation-cycles-harmonic-numbers-probability/index.ru.md": {
+      "reviewKind": "ai",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "source": "post/hundred-prisoners-problem-permutation-cycles-harmonic-numbers-probability/index.ja.md",
+      "sourceHash": "ad1023b08c4d97b73f6871e6b155bc877a5da3d61176ce0ec05f38717f0b3ec8",
+      "translationHash": "03c01d8c11be4438ebce38d8b4806481a4bfd0c43802903fc1bd65926f7dc3dc",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the revised historical introduction with the Japanese source and the primary 2003 paper; the remaining article body has not been reviewed."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the localized terms and names for cell-probe complexity, team-search game, boxes, colored slips, and the modern 100-prisoner problem in the edited introduction."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Corrected the asymptotic limit in metadata to 30.69% (or 30.685%) and removed the false claim that 31.18% exceeds one third where present; the article-wide math audit remains pending."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "These editions contain no Python code."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added a link to the primary 2003 BRICS paper. The current targeted Hugo render passed for all 13 available editions with two diagrams and no page, math, or diagram errors."
+        }
+      },
+      "summary": "Corrected the historical framing and asymptotic percentage in the metadata, and removed the one-third overstatement in the Chinese edition. This record covers the introduction and metadata only.",
+      "limitations": [
+        "AI-authored; native-language proofreading remains needed.",
+        "The full translation has not been reviewed section by section.",
+        "Only the introduction and metadata were edited; mathematical derivations, remaining terminology, and citations are pending.",
+        "The localized editions are substantially shorter than the Japanese source and omit source sections; completeness remains pending.",
+        "No deployed-page verification was performed."
+      ]
+    },
+    "post/hundred-prisoners-problem-permutation-cycles-harmonic-numbers-probability/index.zh-cn.md": {
+      "reviewKind": "ai",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "source": "post/hundred-prisoners-problem-permutation-cycles-harmonic-numbers-probability/index.ja.md",
+      "sourceHash": "ad1023b08c4d97b73f6871e6b155bc877a5da3d61176ce0ec05f38717f0b3ec8",
+      "translationHash": "5e486a856b3b69d1a40f974c9d4ebbccf8a5f7b3d273adbc597cc09af448dc68",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the revised historical introduction with the Japanese source and the primary 2003 paper; the remaining article body has not been reviewed."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the localized terms and names for cell-probe complexity, team-search game, boxes, colored slips, and the modern 100-prisoner problem in the edited introduction."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Corrected the asymptotic limit in metadata to 30.69% (or 30.685%) and removed the false claim that 31.18% exceeds one third where present; the article-wide math audit remains pending."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "These editions contain no Python code."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added a link to the primary 2003 BRICS paper. The current targeted Hugo render passed for all 13 available editions with two diagrams and no page, math, or diagram errors."
+        }
+      },
+      "summary": "Corrected the historical framing and asymptotic percentage in the metadata, and removed the one-third overstatement in the Chinese edition. This record covers the introduction and metadata only.",
+      "limitations": [
+        "AI-authored; native-language proofreading remains needed.",
+        "The full translation has not been reviewed section by section.",
+        "Only the introduction and metadata were edited; mathematical derivations, remaining terminology, and citations are pending.",
+        "The localized editions are substantially shorter than the Japanese source and omit source sections; completeness remains pending.",
+        "No deployed-page verification was performed."
+      ]
+    },
+    "post/hundred-prisoners-problem-permutation-cycles-harmonic-numbers-probability/index.zh-tw.md": {
+      "reviewKind": "ai",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "source": "post/hundred-prisoners-problem-permutation-cycles-harmonic-numbers-probability/index.ja.md",
+      "sourceHash": "ad1023b08c4d97b73f6871e6b155bc877a5da3d61176ce0ec05f38717f0b3ec8",
+      "translationHash": "296b9a3efa990a90fde0be9dbbc5b4280942926c7ad1b2e34ee8e6b3b72087f3",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the revised historical introduction with the Japanese source and the primary 2003 paper; the remaining article body has not been reviewed."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the localized terms and names for cell-probe complexity, team-search game, boxes, colored slips, and the modern 100-prisoner problem in the edited introduction."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Corrected the asymptotic limit in metadata to 30.69% (or 30.685%) and removed the false claim that 31.18% exceeds one third where present; the article-wide math audit remains pending."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "These editions contain no Python code."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added a link to the primary 2003 BRICS paper. The current targeted Hugo render passed for all 13 available editions with two diagrams and no page, math, or diagram errors."
+        }
+      },
+      "summary": "Corrected the historical framing and asymptotic percentage in the metadata, and removed the one-third overstatement in the Chinese edition. This record covers the introduction and metadata only.",
+      "limitations": [
+        "AI-authored; native-language proofreading remains needed.",
+        "The full translation has not been reviewed section by section.",
+        "Only the introduction and metadata were edited; mathematical derivations, remaining terminology, and citations are pending.",
+        "The localized editions are substantially shorter than the Japanese source and omit source sections; completeness remains pending.",
+        "No deployed-page verification was performed."
+      ]
+    }
+  },
+  "renderReport": "docs/translation-review/post/hundred-prisoners-problem-permutation-cycles-harmonic-numbers-probability/render-2026-12-28-translated-history-correction.json"
+}

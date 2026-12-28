@@ -1,6 +1,6 @@
 ---
 title: "Le problème des 100 prisonniers : comment la chasse aux cycles fait passer la survie de 0,0000000000000000000000000000008 % à 31,18 %"
-description: "Analyse mathématique du problème des 100 prisonniers (Miltersen 2003) : décomposition en cycles disjoints du groupe symétrique, dénombrement des grands cycles 1/ℓ, nombres harmoniques, limite 1 - ln 2 ≈ 31,18 % et couplage des risques sans communication."
+description: "Analyse mathématique du problème des 100 prisonniers : décomposition en cycles disjoints du groupe symétrique, dénombrement des grands cycles 1/ℓ, nombres harmoniques, limite 1 - ln 2 ≈ 30,69 % et couplage des risques sans communication."
 slug: "hundred-prisoners-problem-permutation-cycles-harmonic-numbers-probability"
 date: "2026-10-14T12:00:00+09:00"
 image: "eyecatch.jpg"
@@ -18,7 +18,7 @@ draft: false
 
 ## Introduction : Le miracle le plus contre-intuitif des probabilités
 
-En 2003, l'informaticien danois <strong>Peter Bro Miltersen</strong> a présenté une énigme devenue célèbre, le <strong>problème des 100 prisonniers</strong> :
+Dans un article de 2003 sur la complexité cell-probe, Anna Gál et Peter Bro Miltersen ont étudié un jeu d’équipe apparenté avec des boîtes et des billets colorés. Ils y rapportent que Sven Skyum avait signalé un protocole dont la probabilité de réussite reste supérieure à une constante positive lorsque le nombre de boîtes égale celui des billets, et en laissent la construction comme exercice. Ce jeu est un précurseur proche du moderne <strong>problème des 100 prisonniers</strong>, mais les règles diffèrent. [Article de 2003](https://brics.dk/RS/03/44/BRICS-RS-03-44.pdf).
 - $100$ condamnés à mort sont numérotés de $1$ à $100$. Dans une pièce se trouvent $100$ boîtes fermées contenant chacune un numéro de $1$ à $100$ mélangé aléatoirement (une permutation $\sigma \in S_{100}$).
 - <strong>Règle</strong> : Chaque prisonnier entre seul à son tour et peut ouvrir au plus <strong>$50$ boîtes</strong> pour trouver son propre numéro. Les boîtes sont refermées à l'identique après son passage et <strong>toute communication est strictement impossible après le début du jeu</strong> (mais une stratégie commune peut être fixée avant).
 - <strong>Verdict</strong> : Si les <strong>$100$ prisonniers trouvent tous leur numéro</strong>, tous sont graciés ; si <strong>un seul échoue</strong>, les $100$ sont exécutés.

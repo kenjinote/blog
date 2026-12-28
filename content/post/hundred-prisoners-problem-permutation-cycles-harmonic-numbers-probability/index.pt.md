@@ -1,6 +1,6 @@
 ---
 title: "O problema dos 100 prisioneiros: como seguir ciclos eleva a sobrevivência de 0,0000000000000000000000000000008% para 31,18%"
-description: "Análise matemática do problema dos 100 prisioneiros (Miltersen 2003): decomposição em ciclos disjuntos do grupo simétrico, contagem de ciclos longos 1/ℓ, números harmônicos, limite 1 - ln 2 ≈ 31,18% e acoplamento de riscos sem comunicação."
+description: "Análise matemática do problema dos 100 prisioneiros: decomposição em ciclos disjuntos do grupo simétrico, contagem de ciclos longos 1/ℓ, números harmônicos, limite 1 - ln 2 ≈ 30,69% e acoplamento de riscos sem comunicação."
 slug: "hundred-prisoners-problem-permutation-cycles-harmonic-numbers-probability"
 date: "2026-10-14T12:00:00+09:00"
 image: "eyecatch.jpg"
@@ -18,7 +18,7 @@ draft: false
 
 ## Introdução: O milagre mais contraintuitivo da probabilidade
 
-Em 2003, o cientista da computação dinamarquês <strong>Peter Bro Miltersen</strong> apresentou o famoso <strong>problema dos 100 prisioneiros</strong>:
+Em um artigo de 2003 sobre complexidade cell-probe, Anna Gál e Peter Bro Miltersen estudaram um jogo relacionado de busca em equipe, com caixas e papéis coloridos. Eles registraram que Sven Skyum havia apontado um protocolo cuja probabilidade de sucesso fica acima de uma constante positiva quando o número de caixas é igual ao de papéis, e deixaram sua construção como exercício. Esse jogo é um precursor próximo do moderno <strong>problema dos 100 prisioneiros</strong>, mas as regras não são idênticas. [Artigo de 2003](https://brics.dk/RS/03/44/BRICS-RS-03-44.pdf).
 - $100$ condenados à morte são numerados de $1$ a $100$. Em uma sala há $100$ caixas fechadas contendo os números de $1$ a $100$ embaralhados aleatoriamente (uma permutação $\sigma \in S_{100}$).
 - <strong>Regra</strong>: Cada prisioneiro entra sozinho por vez e pode abrir no máximo <strong>$50$ caixas</strong> procurando seu próprio número. Ao sair, a sala é deixada exatamente como estava e <strong>toda comunicação é proibida após o início</strong> (mas uma estratégia pode ser combinada antes).
 - <strong>Condição de sobrevivência</strong>: Somente se <strong>todos os $100$ prisioneiros encontrarem seu número</strong> todos são libertados; se <strong>um único falhar</strong>, todos os $100$ são executados.

@@ -1,6 +1,6 @@
 ---
 title: "El problema de los 100 prisioneros: cómo seguir ciclos eleva la supervivencia del 0,0000000000000000000000000000008 % al 31,18 %"
-description: "Análisis matemático del problema de los 100 prisioneros (Miltersen 2003): descomposición en ciclos disjuntos del grupo simétrico, conteo de ciclos largos 1/ℓ, números armónicos, límite 1 - ln 2 ≈ 31,18 % y acoplamiento de riesgos sin comunicación."
+description: "Análisis matemático del problema de los 100 prisioneros: descomposición en ciclos disjuntos del grupo simétrico, conteo de ciclos largos 1/ℓ, números armónicos, límite 1 - ln 2 ≈ 30,69 % y acoplamiento de riesgos sin comunicación."
 slug: "hundred-prisoners-problem-permutation-cycles-harmonic-numbers-probability"
 date: "2026-10-14T12:00:00+09:00"
 image: "eyecatch.jpg"
@@ -18,7 +18,7 @@ draft: false
 
 ## Introducción: El milagro más contraintuitivo de la probabilidad
 
-En 2003, el científico de la computación danés <strong>Peter Bro Miltersen</strong> planteó el célebre <strong>problema de los 100 prisioneros</strong>:
+En un trabajo de 2003 sobre complejidad cell-probe, Anna Gál y Peter Bro Miltersen estudiaron un juego de búsqueda en equipo relacionado, con cajas y papeletas de colores. Allí indicaron que Sven Skyum había señalado un protocolo cuya probabilidad de éxito se mantiene por encima de una constante positiva cuando hay el mismo número de cajas y papeletas, y dejaron su construcción como ejercicio. Es un antecedente cercano del moderno <strong>problema de los 100 prisioneros</strong>, pero sus reglas no son idénticas. [Trabajo de 2003](https://brics.dk/RS/03/44/BRICS-RS-03-44.pdf).
 - $100$ condenados a muerte están numerados del $1$ al $100$. En una sala hay $100$ cajas cerradas que contienen los números del $1$ al $100$ distribuidos al azar (una permutación $\sigma \in S_{100}$).
 - <strong>Regla</strong>: Cada prisionero entra solo por turno y puede abrir hasta <strong>$50$ cajas</strong> buscando su propio número. Al salir, la sala queda exactamente igual y <strong>está prohibida toda comunicación una vez iniciado el proceso</strong> (aunque pueden acordar una estrategia antes de empezar).
 - <strong>Condición de vida o muerte</strong>: Solo si <strong>los $100$ prisioneros encuentran su número</strong> se salvan todos; si <strong>uno solo falla</strong>, los $100$ son ejecutados.

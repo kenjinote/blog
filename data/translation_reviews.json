@@ -97665,6 +97665,116 @@
       "evidence": "docs/translation-review/post/hundred-prisoners-problem-permutation-cycles-harmonic-numbers-probability/review-ar-2026-12-28.json",
       "evidenceHash": "7c64cef944c79546604a52d72dbc389b516a46a3a5eafeec84dd4524950dd898",
       "scopeIncomplete": true
+    },
+    "post/hundred-prisoners-problem-permutation-cycles-harmonic-numbers-probability/index.de.md": {
+      "source": "post/hundred-prisoners-problem-permutation-cycles-harmonic-numbers-probability/index.ja.md",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "ad1023b08c4d97b73f6871e6b155bc877a5da3d61176ce0ec05f38717f0b3ec8",
+      "translationHash": "7d33d03cf92999f23163526b3b3da19d7fc94669848452b5898aa63a28fa7394",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/hundred-prisoners-problem-permutation-cycles-harmonic-numbers-probability/review-history-intros-2026-12-28.json",
+      "evidenceHash": "eb54a23db9f7c4ef7d621ec11d3e30af5848cef6a7a368bcc3bc6c7b91bd7f54",
+      "scopeIncomplete": true
+    },
+    "post/hundred-prisoners-problem-permutation-cycles-harmonic-numbers-probability/index.es.md": {
+      "source": "post/hundred-prisoners-problem-permutation-cycles-harmonic-numbers-probability/index.ja.md",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "ad1023b08c4d97b73f6871e6b155bc877a5da3d61176ce0ec05f38717f0b3ec8",
+      "translationHash": "7fb89bdd817b3bcea255a6919c517766be43a1df9cdb2f7158b7cc0f74a94ba4",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/hundred-prisoners-problem-permutation-cycles-harmonic-numbers-probability/review-history-intros-2026-12-28.json",
+      "evidenceHash": "aac6da9e88c683084e5313bab101dc60f436b469a99fa25328f79b549a19d6bd",
+      "scopeIncomplete": true
+    },
+    "post/hundred-prisoners-problem-permutation-cycles-harmonic-numbers-probability/index.fr.md": {
+      "source": "post/hundred-prisoners-problem-permutation-cycles-harmonic-numbers-probability/index.ja.md",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "ad1023b08c4d97b73f6871e6b155bc877a5da3d61176ce0ec05f38717f0b3ec8",
+      "translationHash": "9786245a06a8bd494878b13d64d6bc43bd31af020f70cdd26b66a9ca3aa50f52",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/hundred-prisoners-problem-permutation-cycles-harmonic-numbers-probability/review-history-intros-2026-12-28.json",
+      "evidenceHash": "b8d070cfdd4e26c58347f5fa7f07f979de5b4f4f0cac618c428d5f7afc20d0ef",
+      "scopeIncomplete": true
+    },
+    "post/hundred-prisoners-problem-permutation-cycles-harmonic-numbers-probability/index.hi.md": {
+      "source": "post/hundred-prisoners-problem-permutation-cycles-harmonic-numbers-probability/index.ja.md",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "ad1023b08c4d97b73f6871e6b155bc877a5da3d61176ce0ec05f38717f0b3ec8",
+      "translationHash": "7fbdc2afff2026b5000c5e49cf6b726d27f6d3bf3b156b82f47aabcb9436d943",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/hundred-prisoners-problem-permutation-cycles-harmonic-numbers-probability/review-history-intros-2026-12-28.json",
+      "evidenceHash": "1284c180101f79d71469a36e619985887f3edc3f25c914b0de35917e3f0d8c63",
+      "scopeIncomplete": true
+    },
+    "post/hundred-prisoners-problem-permutation-cycles-harmonic-numbers-probability/index.id.md": {
+      "source": "post/hundred-prisoners-problem-permutation-cycles-harmonic-numbers-probability/index.ja.md",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "ad1023b08c4d97b73f6871e6b155bc877a5da3d61176ce0ec05f38717f0b3ec8",
+      "translationHash": "50dea1647956294e3c17263e132027752411b2209f3e133cc6e905882063aedc",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/hundred-prisoners-problem-permutation-cycles-harmonic-numbers-probability/review-history-intros-2026-12-28.json",
+      "evidenceHash": "aa5630a785c36f10ea3ed4ab059fb386ac86c655672034ff99f7690f9fb3f35a",
+      "scopeIncomplete": true
+    },
+    "post/hundred-prisoners-problem-permutation-cycles-harmonic-numbers-probability/index.ko.md": {
+      "source": "post/hundred-prisoners-problem-permutation-cycles-harmonic-numbers-probability/index.ja.md",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "ad1023b08c4d97b73f6871e6b155bc877a5da3d61176ce0ec05f38717f0b3ec8",
+      "translationHash": "63131994cb0fbcd44cdd7afa8893904b165e2d55c66934accb70df490afae7d0",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/hundred-prisoners-problem-permutation-cycles-harmonic-numbers-probability/review-history-intros-2026-12-28.json",
+      "evidenceHash": "8aec5e383af54eeb69106e113b0624ab768021f413f07d27e2546b3728b5b3f2",
+      "scopeIncomplete": true
+    },
+    "post/hundred-prisoners-problem-permutation-cycles-harmonic-numbers-probability/index.pt.md": {
+      "source": "post/hundred-prisoners-problem-permutation-cycles-harmonic-numbers-probability/index.ja.md",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "ad1023b08c4d97b73f6871e6b155bc877a5da3d61176ce0ec05f38717f0b3ec8",
+      "translationHash": "6735f12cfd676b86362b046af05b587949fe22333d6ac7b320ed7fa2cd78a131",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/hundred-prisoners-problem-permutation-cycles-harmonic-numbers-probability/review-history-intros-2026-12-28.json",
+      "evidenceHash": "a2a8e2ef36e3c8022d3b2ca114a1dd97a889db9117f8b4f5df0858bcec3135c6",
+      "scopeIncomplete": true
+    },
+    "post/hundred-prisoners-problem-permutation-cycles-harmonic-numbers-probability/index.ru.md": {
+      "source": "post/hundred-prisoners-problem-permutation-cycles-harmonic-numbers-probability/index.ja.md",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "ad1023b08c4d97b73f6871e6b155bc877a5da3d61176ce0ec05f38717f0b3ec8",
+      "translationHash": "03c01d8c11be4438ebce38d8b4806481a4bfd0c43802903fc1bd65926f7dc3dc",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/hundred-prisoners-problem-permutation-cycles-harmonic-numbers-probability/review-history-intros-2026-12-28.json",
+      "evidenceHash": "f39ee0b127364644e9ca6af1047cebc33dfb78cc7b857cb518a4df1924a89d95",
+      "scopeIncomplete": true
+    },
+    "post/hundred-prisoners-problem-permutation-cycles-harmonic-numbers-probability/index.zh-cn.md": {
+      "source": "post/hundred-prisoners-problem-permutation-cycles-harmonic-numbers-probability/index.ja.md",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "ad1023b08c4d97b73f6871e6b155bc877a5da3d61176ce0ec05f38717f0b3ec8",
+      "translationHash": "5e486a856b3b69d1a40f974c9d4ebbccf8a5f7b3d273adbc597cc09af448dc68",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/hundred-prisoners-problem-permutation-cycles-harmonic-numbers-probability/review-history-intros-2026-12-28.json",
+      "evidenceHash": "b62efe520c5be2a2ae43ac8793051fe9ceb2503e455db41be9a066343644b313",
+      "scopeIncomplete": true
+    },
+    "post/hundred-prisoners-problem-permutation-cycles-harmonic-numbers-probability/index.zh-tw.md": {
+      "source": "post/hundred-prisoners-problem-permutation-cycles-harmonic-numbers-probability/index.ja.md",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "ad1023b08c4d97b73f6871e6b155bc877a5da3d61176ce0ec05f38717f0b3ec8",
+      "translationHash": "296b9a3efa990a90fde0be9dbbc5b4280942926c7ad1b2e34ee8e6b3b72087f3",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/hundred-prisoners-problem-permutation-cycles-harmonic-numbers-probability/review-history-intros-2026-12-28.json",
+      "evidenceHash": "592bcd8f94e63680a4b8c160a3e12dde2a03b2465e4ac785719f98260f3c9532",
+      "scopeIncomplete": true
     }
   },
   "updatedAt": "2026-12-28"
