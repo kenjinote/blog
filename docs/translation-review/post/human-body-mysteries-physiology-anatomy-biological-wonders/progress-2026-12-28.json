@@ -6,8 +6,8 @@
   "reviewer": "Codex (AI)",
   "sourceLocale": "ja",
   "scope": "Structural inventory of the Japanese source and 12 translations; made targeted cross-locale corrections to neuron count, DMN energy attribution, immune shutdown timeline, V(D)J receptor diversity, and self-reactivity. Full article meaning, terminology, scientific claims, diagrams, and links remain under review.",
-  "sourceHash": "df3a5f4c306e11b19c958413b25b6a300728e8880acd5782945cb81f9b234506",
-  "englishTranslationHash": "53235af7f9eea3d6eba35c775572e33d7cc8df064fe6493543bbf3f11f99fc2e",
+  "sourceHash": "55baa0ee8f213e39a6b829c25ef8c74514d6dbdce54c35905f5de6af898158f5",
+  "englishTranslationHash": "8104b95bf5cf6001edb790cd22b735e6c169ddbc72c4d0db78eeaceafaa69659",
   "findings": [
     "All 13 editions have 25 headings and 16 text-diagram blocks.",
     "The English section heading said 860 billion neurons while its paragraph and Japanese source said about 86 billion. Corrected the heading to 86 billion.",
@@ -22,7 +22,8 @@
     "Revised the ATP synthase explanation in all 13 editions: removed the unsupported near-100% efficiency comparison and the description of ATP as mechanically compressed, and clarified that proton-driven rotation promotes conformational changes that catalyze ATP synthesis. Added the 1997 single-molecule observation and qualified rate/efficiency as condition- and measurement-dependent.",
     "Revised the opening of section 5.1 in all editions: framed the reported 50–70 kg per-day ATP resynthesis as an estimate of repeated turnover, not stored ATP, and clarified that dividing by a pool estimate does not mean each molecule cycles identically. Clarified that mitochondrial abundance varies by cell type and state.",
     "Removed fixed, context-free ATP synthase rotation-rate claims from the 5.1 diagrams and text, and stated that rate depends on conditions. Earlier in the same section, removed the unsupported near-100% energy-efficiency claim and replaced the mechanical-compression account with proton-driven conformational catalysis.",
-    "Revised section 5.2 in all 13 editions: removed the fixed 70–140 mg/dL fasting-to-post-meal range and the claim that insulin is the only glucose-lowering hormone. The text now notes normal variation with meals, activity, and time, identifies insulin as the principal glucose-lowering hormone, and describes glucagon/epinephrine and somatostatin roles."
+    "Revised section 5.2 in all 13 editions: removed the fixed 70–140 mg/dL fasting-to-post-meal range and the claim that insulin is the only glucose-lowering hormone. The text now notes normal variation with meals, activity, and time, identifies insulin as the principal glucose-lowering hormone, and describes glucagon/epinephrine and somatostatin roles.",
+    "Revised section 5.3 across all 13 editions: qualified lifetime heartbeat totals as estimates depending on heart rate and lifespan, removed the unsupported 200-million-liter lifetime figure, and replaced the often repeated 100,000 km vessel-length figure with a caveat that it is based on an older model and likely too high. Included the newer model-based 9,000–19,000 km microvessel estimate and labeled it as an estimate, not direct measurement."
   ],
   "sources": [
     "https://doi.org/10.1002/cne.21974",
@@ -43,7 +44,10 @@
     "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=105606",
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC4988970/",
     "https://www.ncbi.nlm.nih.gov/books/NBK545201/",
-    "https://www.ncbi.nlm.nih.gov/books/NBK555976/"
+    "https://www.ncbi.nlm.nih.gov/books/NBK555976/",
+    "https://doi.org/10.1016/j.cbpa.2020.110852",
+    "https://www.inserm.fr/actualite/des-millimetres-aux-kilometres-a-la-mesure-de-nos-vaisseaux-sanguins/",
+    "https://doi.org/10.1016/j.mpmed.2018.05.001"
   ],
   "remaining": [
     "Read and compare the complete source and all 12 translations for meaning and omissions.",
@@ -58,17 +62,17 @@
     "The latest full-site Hugo build failed after about 10 minutes on template timeouts in related-content and article-list rendering."
   ],
   "translationHashes": {
-    "ar": "e0ced193cd9d53144efc2d54e009adde00700852de4279c8796a695d6378404e",
-    "de": "eaf1e5854cfe6886c518dec030dfc5234d46d9e67fc1cbd499e843f08923d14b",
-    "en": "53235af7f9eea3d6eba35c775572e33d7cc8df064fe6493543bbf3f11f99fc2e",
-    "es": "2b042edec1bab8c108fa3ec7ac3d627860d5f375f7e81add6d70928ef1a6a78d",
-    "fr": "c954c6bed8f1ba16a11e58f8bb46a808b6856f8e8f54cf01c415de660e7decc4",
-    "hi": "fc384d922406f146da4661a3236db5893d228787a5dbcc7c278bf1fc1a88c191",
-    "id": "523413f1284c3e7314a3d990702b1a36657274f60ce37be42559e7d5877820d0",
-    "ko": "9f8a597f9f25be16731c8d7cf850457faf756f5a8d015c6e10fe3848f95d289e",
-    "pt": "4f9de2d7ab21d8167be968ea50c4b8c555b123de3ad91702d2726f6920ad3116",
-    "ru": "15bd89eece385fba95b992a0f254e9821cdb28e6139b77c9b50eff677ae8a55b",
-    "zh-cn": "3bd4c01400e35af9bc6aed53194f3be975ac0fd01ff8e7e35b76b8e6d2cb135d",
-    "zh-tw": "3ecdd9ce2ac0dbc166b69303111161d7fbab507b0ded44820b2e7a1fb6f5fe55"
+    "ar": "38d552bb66f202c3d8f01f6d72ce62e46aff4e1b153b30b6674d8594cc134967",
+    "de": "2293e8a5d2940579709ef07a3438a2a3257888b4ff03cdf39e65add965368cd9",
+    "en": "8104b95bf5cf6001edb790cd22b735e6c169ddbc72c4d0db78eeaceafaa69659",
+    "es": "aa31bc1b127775d015f48b48dc5c46d4acb585acf7e4483635bde890243f306d",
+    "fr": "7fa76f9819b7ab4f58c2a44305c1c3004b080dc278a31cbf9980187ed57ab7e3",
+    "hi": "c01a63221dcdd881f8a8c7a5a2e141d8c99cf810e7597f33f861c77f155d55d0",
+    "id": "5192c41314a4c11ec01a0c8f666716fd115dd9cf1888bbca2851b3dca4b03b36",
+    "ko": "9a8b84449c7205515cc1ee37e739a36e4d89cf7d24c3c8b0c60692888ad3d5c1",
+    "pt": "24b35582de622cff92b9f5fbe3df19d9912c0ae07b9ba081c5fc31a9ec2f9a00",
+    "ru": "cb489c70f5dea45c13f56584520eaca95ac3c0433e34458f525850f95a40470a",
+    "zh-cn": "08e33a4a20dff45176cfbc519fe3df9a6e4a68b458530f6b2a557f3a9856dcc4",
+    "zh-tw": "c4078be8b413b62262e43ca08443299392212d293d0ed85d4fcaadcc48d41944"
   }
 }

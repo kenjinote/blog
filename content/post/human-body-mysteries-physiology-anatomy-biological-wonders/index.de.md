@@ -396,7 +396,7 @@ Die Blutzuckerregulation ist ein Beispiel für negative Rückkopplung. Der Blutz
 
 ### 5.3 Gekoppelte Dynamik von Herz-Kreislauf- und Atmungssystem: Sauerstofftransport und Bohr-Effekt
 
-Im Laufe eines menschlichen Lebens schlägt das Herz etwa 2,5 bis 3 Milliarden Mal ohne Unterbrechung und pumpt rund 200 Millionen Liter Blut durch ein über 100.000 Kilometer langes Gefäßnetz – lang genug, um den Erdball zweieinhalb Mal zu umrunden.
+Das Herz schlägt ein Leben lang. Die Gesamtzahl der Herzschläge hängt von Herzfrequenz und Lebensdauer ab; etwa 2,5 bis 3 Milliarden ist eine grobe Schätzung für ein durchschnittliches Leben. Auch für die Gesamtlänge der Blutgefäße gibt es keinen einzelnen gesicherten Wert. Die verbreitete Schätzung von rund 100.000 km beruht auf einem älteren Modell und gilt wahrscheinlich als zu hoch; eine neuere Neubewertung schätzt die Gesamtlänge der Mikrogefäße auf etwa 9.000 bis 19.000 km. Das ist eine modellbasierte Spanne, keine präzise direkte Messung.
 
 Für den Sauerstofftransport ist das **Hämoglobin** verantwortlich, ein tetrameres Protein aus je zwei Alpha- und Beta-Globin-Ketten mit je einem eisenhaltigen Häm-Komplex. Hämoglobin bindet Sauerstoff in den Lungenalveolen bei hohem Sauerstoffpartialdruck (pO2 ca. 100 mmHg) mit hoher Affinität und gibt ihn im sauerstoffarmen Gewebe (pO2 unter 40 mmHg) rasch ab.
 

@@ -397,7 +397,7 @@ La regulación de la glucemia es un ejemplo de retroalimentación negativa. La g
 
 ### 5.3 Dinámica acoplada de los sistemas cardiovascular y respiratorio: Transporte de O2 y efecto Bohr
 
-A lo largo de una vida promedio, el corazón late entre 2.500 y 3.000 millones de veces sin detenerse jamás, impulsando unos 200 millones de litros de sangre por una red vascular de más de 100.000 kilómetros —longitud capaz de circunvalar la Tierra dos veces y media.
+El corazón late durante toda la vida. El total depende de la frecuencia cardíaca y de la longevidad; unos 2.500–3.000 millones de latidos es una estimación amplia para una vida promedio. Tampoco existe un único valor establecido para la longitud total de los vasos sanguíneos. La cifra difundida de unos 100.000 km procede de un modelo antiguo y probablemente es excesiva; una reevaluación reciente estimó entre 9.000 y 19.000 km de microvasos. Se trata de un intervalo basado en modelos, no de una medición directa precisa.
 
 El reparto de oxígeno depende de la **Hemoglobina**, proteína tetramérica integrada por dos cadenas alfa y dos beta, cada una provista de un grupo hemo con un átomo de hierro. La hemoglobina capta oxígeno con avidez en los alvéolos pulmonares (pO2 ~100 mmHg) y lo cede de inmediato en los tejidos periféricos donde la pO2 desciende de 40 mmHg.
 

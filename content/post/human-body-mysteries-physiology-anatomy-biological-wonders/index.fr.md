@@ -396,7 +396,7 @@ La régulation de la glycémie est un exemple de rétroaction négative. La glyc
 
 ### 5.3 Dynamique couplée des systèmes cardiovasculaire et respiratoire : Transport d'O2 et effet Bohr
 
-Tout au long d'une vie humaine, le cœur bat entre 2,5 et 3 milliards de fois sans jamais s'interrompre, propulsant près de 200 millions de litres de sang à travers 100 000 kilomètres de vaisseaux sanguins — de quoi encercler deux fois et demi la Terre.
+Le cœur bat tout au long de la vie. Le nombre total de battements dépend de la fréquence cardiaque et de la durée de vie ; environ 2,5 à 3 milliards est une estimation générale pour une vie moyenne. Il n’existe pas non plus de valeur unique établie pour la longueur totale des vaisseaux sanguins. L’estimation souvent citée d’environ 100 000 km repose sur un ancien modèle et est probablement trop élevée ; une réévaluation récente estime la longueur totale des microvaisseaux entre 9 000 et 19 000 km. Il s’agit d’une fourchette issue d’un modèle, et non d’une mesure directe précise.
 
 Le transport d'oxygène est pris en charge par l'**Hémoglobine**, une protéine tétramérique constituée de deux sous-unités alpha et deux bêta, contenant chacune un groupement hémique centré sur un atome de fer ferreux. L'hémoglobine s'associe à l'oxygène au niveau des alvéoles pulmonaires (pO2 ~100 mmHg) et le cède avec empressement aux tissus périphériques où la pO2 s'effondre en deçà de 40 mmHg.
 

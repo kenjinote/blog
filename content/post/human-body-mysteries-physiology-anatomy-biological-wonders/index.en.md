@@ -389,7 +389,7 @@ Blood glucose regulation is one example of negative feedback. Glucose levels var
 
 ### 5.3 Coupled Mechanics of the Cardiovascular and Respiratory Systems: Oxygen Transport and the Bohr Effect
 
-Over an average human lifespan, the muscular pump of the heart contracts 2.5 to 3.0 billion times without a single pause, propelling approximately 200 million liters of blood through a vascular network that spans over 100,000 kilometers—a distance long enough to circle the Earth two and a half times.
+The heart beats throughout life. The lifetime total depends on heart rate and lifespan; roughly 2.5–3 billion beats is a broad estimate for an average lifetime. There is also no single settled value for the total length of the body’s blood vessels. The often repeated estimate of about 100,000 km comes from an older model and is likely too high; a recent reassessment estimated total microvessel length at about 9,000–19,000 km. This is a model-based range, not a precise direct measurement.
 
 Oxygen transport relies on **Hemoglobin**, an allosteric tetrameric protein composed of two alpha-globin and two beta-globin subunits, each harboring an iron-protoporphyrin IX complex (heme). Hemoglobin binds oxygen reversibly: it displays high affinity within the oxygen-rich pulmonary alveoli (partial pressure of O2, pO2 ~100 mmHg) and readily unloads oxygen in metabolically active tissues where pO2 falls below 40 mmHg.
 

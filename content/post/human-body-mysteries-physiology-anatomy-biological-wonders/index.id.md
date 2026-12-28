@@ -382,7 +382,7 @@ Pengaturan glukosa darah merupakan salah satu contoh umpan balik negatif. Kadar 
 
 ### 5.3 Dinamika Kopling Sistem Sirkulasi dan Respirasi: Transportasi Oksigen dan Efek Bohr
 
-Jantung memompa darah tanpa istirahat selama hidup manusia sebanyak 2,5 hingga 3 miliar kali denyutan, mengalirkan lebih dari 200 juta liter darah (setara muatan satu kapal tanker raksasa) melintasi labirin pembuluh darah sepanjang 100.000 kilometer (cukup untuk mengelilingi khatulistiwa bumi dua setengah putaran).
+Jantung berdetak sepanjang hidup. Jumlah total denyut bergantung pada frekuensi jantung dan lama hidup; sekitar 2,5–3 miliar denyut merupakan perkiraan kasar untuk rentang hidup rata-rata. Panjang total pembuluh darah tubuh juga belum memiliki satu angka pasti. Perkiraan populer sekitar 100.000 km berasal dari model lama dan kemungkinan terlalu tinggi; penilaian ulang terbaru memperkirakan panjang total pembuluh mikro sekitar 9.000–19.000 km. Ini rentang berbasis model, bukan pengukuran langsung yang presisi.
 
 Protein pengangkut di dalam eritrosit, **"Hemoglobin"**, adalah protein tetramer yang tersusun atas dua rantai alfa dan dua rantai beta, di mana setiap subunit memegang cincin protoporfirin dengan ion besi bivalen (Heme) di intinya. Hemoglobin mengikat oksigen secara rakus di kapiler alveolus paru-paru yang bertekanan oksigen tinggi (~100 mmHg), dan melepaskannya dengan cepat saat mencapai jaringan perifer yang lapar oksigen (<40 mmHg).
 

@@ -397,7 +397,7 @@ A regulação da glicemia é um exemplo de retroalimentação negativa. A glicos
 
 ### 5.3 Dinâmica acoplada dos sistemas cardiovascular e respiratório: Transporte de O2 e efeito Bohr
 
-Ao longo da vida média de um indivíduo, o músculo cardíaco contrai-se entre 2,5 e 3 bilhões de vezes sem qualquer interrupção, propulsionando cerca de 200 milhões de litros de sangue através de 100.000 quilômetros de leito vascular — malha suficiente para dar a volta à Terra duas vezes e meia.
+O coração bate ao longo de toda a vida. O total de batimentos depende da frequência cardíaca e da longevidade; cerca de 2,5–3 bilhões é uma estimativa ampla para uma vida média. Também não há um único valor estabelecido para o comprimento total dos vasos sanguíneos. A estimativa repetida de cerca de 100.000 km vem de um modelo antigo e provavelmente é alta demais; uma reavaliação recente estimou o comprimento total dos microvasos entre 9.000 e 19.000 km. Trata-se de uma faixa baseada em modelo, não de uma medição direta precisa.
 
 O carreamento de oxigênio é capitaneado pela **Hemoglobina**, proteína tetramérica composta de duas cadeias alfa e duas beta, contendo cada qual um complexo ferro-protoporfirina IX (grupo heme). A hemoglobina capta oxigênio nos alvéolos pulmonares (pO2 ~100 mmHg) e o descarrega prontamente nos tecidos periféricos metabolicamente ativos onde a pO2 recua abaixo de 40 mmHg.
 
