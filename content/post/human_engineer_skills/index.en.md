@@ -53,7 +53,7 @@ Examples include calling a nonexistent library function or passing incompatible 
 
 AI does not automatically have access to physical constraints or business- and environment-specific facts. For example, the effect of payment latency on conversions or of a legacy database’s nightly batch job on transactions cannot be assessed reliably without trustworthy measurements and operational context.
 
-Given these technical and structural limitations, we can see that while AI is an extremely excellent tool for "rapidly generating code within a clearly defined, narrow scope (functions, classes, modules)", the act of "designing a whole system from ambiguous requirements and aligning it with real-world constraints" remains a uniquely human domain.
+AI can assist with code generation and system-design tasks. Its usefulness depends on the available context, tools, and workflow. When requirements are ambiguous or constrained by business and operational realities, engineers still need to elicit requirements, validate proposals, and remain accountable for decisions.
 
 ---
 

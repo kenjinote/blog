@@ -53,7 +53,7 @@ Beispiele sind Aufrufe nicht vorhandener Bibliotheksfunktionen oder inkompatible
 
 KI erhält physische Einschränkungen sowie geschäfts- und umgebungsspezifische Informationen nicht automatisch. Wie sich etwa eine Verzögerung bei der Zahlungsabwicklung auf Conversions oder ein nächtlicher Batchlauf in einer Legacy-Datenbank auf Transaktionen auswirkt, lässt sich ohne verlässliche Messdaten und Betriebskontext nicht zuverlässig beurteilen.
 
-Angesichts dieser technischen und strukturellen Grenzen erweist sich KI als ein hervorragendes Werkzeug zur „schnellen Generierung von Code für klar definierte, enge Bereiche (Funktionen, Klassen, Module)“. Die Fähigkeit jedoch, „aus vagen Anforderungen ein komplettes System zu entwerfen und dieses mit den Gegebenheiten der realen Welt abzugleichen“, bleibt ein Bereich, den nur Menschen beherrschen.
+KI kann sowohl bei der Codegenerierung als auch bei Systementwurfsaufgaben unterstützen. Ihr Nutzen hängt vom verfügbaren Kontext, den Werkzeugen und dem Arbeitsablauf ab. Bei unklaren Anforderungen oder geschäftlichen und betrieblichen Rahmenbedingungen müssen Ingenieurinnen und Ingenieure Anforderungen ermitteln, Vorschläge prüfen und die Verantwortung für Entscheidungen übernehmen.
 
 ---
 

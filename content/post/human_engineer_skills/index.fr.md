@@ -53,7 +53,7 @@ Il peut s’agir d’appeler une fonction de bibliothèque inexistante ou d’ut
 
 L’IA n’a pas automatiquement accès aux contraintes physiques ni aux informations propres à l’activité et à l’environnement. Par exemple, l’effet de la latence des paiements sur les conversions ou celui d’un traitement nocturne par lots d’une base de données ancienne sur les transactions ne peut pas être évalué de façon fiable sans mesures fiables et contexte opérationnel.
 
-Compte tenu de ces limites techniques et structurelles, il est clair que l'IA est un outil extrêmement excellent pour "générer rapidement du code pour un périmètre restreint et clairement défini (fonctions, classes, modules)", mais que "concevoir un système entier à partir d'exigences ambiguës et l'aligner sur les contraintes du monde réel" est un domaine que seuls les humains peuvent accomplir.
+L’IA peut aider à générer du code et à réaliser des tâches de conception de systèmes. Son utilité dépend du contexte, des outils et du processus disponibles. Lorsque les exigences sont ambiguës ou soumises à des contraintes métier et opérationnelles, les ingénieurs doivent les préciser, vérifier les propositions et assumer la responsabilité des décisions.
 
 ---
 

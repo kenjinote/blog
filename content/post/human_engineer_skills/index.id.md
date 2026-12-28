@@ -53,7 +53,7 @@ Contohnya adalah memanggil fungsi pustaka yang tidak ada atau menggunakan tipe y
 
 AI tidak otomatis memiliki akses ke batasan fisik atau fakta khusus bisnis dan lingkungan. Misalnya, dampak latensi pembayaran terhadap konversi atau dampak proses batch malam pada basis data lama terhadap transaksi tidak dapat dinilai secara andal tanpa pengukuran tepercaya dan konteks operasional.
 
-Berdasarkan batasan teknis dan struktural ini, terbukti bahwa AI sangat unggul sebagai "alat yang dengan cepat menghasilkan kode untuk cakupan yang sempit dan didefinisikan dengan jelas (fungsi, kelas, modul)", tetapi "merancang keseluruhan sistem dari persyaratan yang ambigu dan menyelaraskannya dengan batasan dunia nyata" adalah area yang hanya dapat dilakukan oleh manusia.
+AI dapat membantu menghasilkan kode maupun mengerjakan tugas desain sistem. Kegunaannya bergantung pada konteks, alat, dan alur kerja yang tersedia. Ketika persyaratan ambigu atau dibatasi kondisi bisnis dan operasional, para insinyur tetap perlu menggali persyaratan, memvalidasi usulan, dan bertanggung jawab atas keputusan.
 
 ---
 

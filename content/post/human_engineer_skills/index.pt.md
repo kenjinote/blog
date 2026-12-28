@@ -53,7 +53,7 @@ Exemplos incluem chamar uma função inexistente de uma biblioteca ou passar tip
 
 A IA não recebe automaticamente as restrições físicas nem informações específicas do negócio e do ambiente. Por exemplo, não é possível avaliar com confiança o efeito da latência de pagamentos nas conversões ou de um processamento em lote noturno de um banco de dados legado nas transações sem medições confiáveis e contexto operacional.
 
-Considerando essas limitações técnicas e estruturais, fica claro que a IA é uma ferramenta excelente para "gerar código rapidamente para escopos estreitos e claramente definidos (funções, classes, módulos)", mas "projetar um sistema inteiro a partir de requisitos ambíguos e alinhá-lo com as restrições do mundo real" é uma tarefa que apenas humanos podem realizar.
+A IA pode ajudar tanto na geração de código quanto em tarefas de projeto de sistemas. Sua utilidade depende do contexto, das ferramentas e do fluxo de trabalho disponíveis. Quando os requisitos são ambíguos ou sujeitos a restrições de negócio e operação, os engenheiros ainda precisam esclarecê-los, validar as propostas e assumir a responsabilidade pelas decisões.
 
 ---
 
