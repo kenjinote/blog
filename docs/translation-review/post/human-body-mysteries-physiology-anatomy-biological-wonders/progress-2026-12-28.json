@@ -2,7 +2,7 @@
   "version": 1,
   "article": "post/human-body-mysteries-physiology-anatomy-biological-wonders",
   "status": "partial_review_in_progress",
-  "reviewedAt": "2026-12-28",
+  "reviewedAt": "2026-12-29",
   "reviewer": "Codex (AI)",
   "sourceLocale": "ja",
   "scope": "Structural inventory of the Japanese source and 12 translations; made targeted cross-locale corrections to neuron count, DMN energy attribution, immune shutdown timeline, V(D)J receptor diversity, and self-reactivity. Full article meaning, terminology, scientific claims, diagrams, and links remain under review. Added a targeted cross-locale review of section 7.2 (iPS cells): potency terminology, the 2006 candidate-factor screen, reprogramming/epigenetic-memory claims, and clinical-use caveats. Added a targeted cross-locale review of section 7.1 (morphogen signaling and Hox genes), including limits of the Turing model, concentration-response simplifications, and lineage variation in Hox spatial colinearity. Also rechecked the opening framing of section 7.1 to avoid implying that the fertilized egg itself reads positional coordinates. Reviewed sections 3.1 and 3.3 across the Japanese source and all 12 translations, including neutrophil extracellular traps, antigen presentation, thymic selection, and peripheral tolerance. Rechecked the introduction across the Japanese source and all 12 translations, including reference-model cell counts, red-cell proportions, water fraction, and classification-dependent cell-type counts. Also reviewed section 2.2 across all 13 editions, covering activity-dependent LTP/LTD families and one NMDA-dependent LTP pathway, with limits on its relation to memory. Also reviewed section 2.3 across all 13 editions, qualifying the DMN’s associated cognitive processes, its relationship to task-related networks, and whole-brain energy use. Also reviewed section 2.4 across all 13 editions, distinguishing the philosophical hard-problem question from empirical theories and current comparative evidence. Also reviewed the conclusion across all 13 editions for unsupported quantitative claims, overstatement of biological mechanisms, duplicated text, and evolutionary framing. Also rechecked section 5.2 across all 13 editions, including timing claims, hypothalamic regulatory role, and HPA-axis feedback. Also reviewed section 5.3 across all 13 editions, including hemoglobin form and cooperativity, oxygen partial-pressure variability, and distinction between Bohr and other curve-shifting factors. Also reviewed section 2.1 across all 13 editions, including neuron/glia and synapse-count uncertainty, resting-potential mechanisms, action-potential initiation and refractory-period directionality, and Hodgkin-Huxley history. Also re-audited and rewrote section 6.1 across the Japanese source and 12 translations to remove taxonomy-based health generalizations and fixed SCFA effects, then updated per-edition hashes.",
@@ -43,7 +43,8 @@
     "Revised section 5.3 across all 13 editions: qualified heartbeat and vessel-length estimates; identified adult HbA as the predominant form; described cooperative reversible oxygen binding; and separated the Bohr effect (CO2/pH) from temperature and 2,3-BPG effects.",
     "Revised section 2.1 across all 13 editions: qualified neuron/glia estimates and total synapse counts; distinguished the Nernst equilibrium potential for one ion from multi-ion resting membrane voltage; described the Na+/K+ pump as maintaining gradients; located spike initiation near the axon initial segment; and qualified refractory-period directionality.",
     "Corrected the ATP-synthase binding-change state order in English (L binds substrates, T forms ATP, O releases product) and added Ryohei Yasuda to the 1997 F1 rotation-observation author list in all 13 editions.",
-    "Corrected the kanji for single-molecule rotation coauthor Hiroyuki Noji in the Japanese and Chinese editions; the full 1997 author list is retained across all editions."
+    "Corrected the kanji for single-molecule rotation coauthor Hiroyuki Noji in the Japanese and Chinese editions; the full 1997 author list is retained across all editions.",
+    "Terminology pass after the section 6.1 rewrite: restored the full term “holobiont” in Indonesian and added the English technical term beside both Chinese renderings for clarity."
   ],
   "sources": [
     "https://doi.org/10.1002/cne.21974",
@@ -133,11 +134,11 @@
     "es": "e0320e9e9044d208e49a15f8d5f13f023ff10d9d8293ec1192225358e6902d45",
     "fr": "e0350f5d88a33fb85b47697565251e2c1a3ae0e04c167a2750baef9abd516c2b",
     "hi": "1a257bca8ddb55dfab0405886ea32190d0d422aa6fdbf9e5c47f47f0e229aad8",
-    "id": "c238bcc82a332b80caa690df9c22c9362c0092d7c2b0756ae163ac005d108867",
+    "id": "6c00fd942d09ec7734bc83cb314919e4aca400c7704b16cc1785b9c2ff71efb5",
     "ko": "96942aac29c77cddc059a96661d02180fc563020e9410752dd8abea9ef7c9647",
     "pt": "d22d208f1bbed52ec5cfff52cbf42be10eca55e1c4c5e4201af2a19eeab52c9f",
     "ru": "9bbfe75f9fdbcefdf4422ba3dc62aec13b5426e40c62531181cbd7a37036896e",
-    "zh-cn": "d03c3f65c61c4b41e9409fcf904e76907a5946be32343d83c885543145cc2916",
-    "zh-tw": "1c556c2976aae2e1c9f1a5fbddc27aa56bb52309f1de0bf875b3b750300f6233"
+    "zh-cn": "90ee59f1833d3c619084f78120469d7d8b6463b89b31d437b8eb0424717d4895",
+    "zh-tw": "193d87337111cf6b28ba892a967d7919e37fb7652d1ce7fc75044d96c3559079"
   }
 }

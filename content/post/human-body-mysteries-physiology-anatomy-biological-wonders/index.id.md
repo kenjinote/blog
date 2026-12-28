@@ -316,11 +316,11 @@ Di jaringan, peningkatan CO2 dan penurunan pH cenderung mengurangi afinitas hemo
 
 ## 6. Sistem Pencernaan dan Mikrobioma Usus "Otak Kedua": Fungsi Fisiologis Sumbu Otak-Usus
 
-### 6.1 Mikrobiota Usus dan Perspektif Holobion
+### 6.1 Mikrobiota Usus dan Perspektif Holobiont
 
 Lumen usus terhubung dengan lingkungan luar dari mulut hingga anus, sementara mukosa membentuk batas dengan jaringan tubuh. Untuk “pria acuan” berbobot 70 kg, sebuah perkiraan menyebut jumlah bakteri dalam tubuh sekitar 38 triliun dengan massa total sekitar 0,2 kg. Ini adalah perkiraan untuk model acuan tertentu dan bergantung pada variasi individu serta metode penghitungan. Jumlah bakteri dan sel manusia berada pada orde besaran yang sama; bakteri tidak selalu jauh lebih banyak daripada sel manusia.
 
-Komposisi mikrobiota usus berbeda menurut individu, pola makan, usia, wilayah, dan metode pengukuran. Proporsi suatu filum atau genus saja tidak dapat digunakan untuk menyimpulkan kesehatan atau penyakit secara universal. “Holobion” adalah salah satu kerangka penelitian untuk mempertimbangkan inang bersama mikroba-mikrobanya; istilah ini bukan kesimpulan pasti bahwa keduanya membentuk satu unit fungsional dalam setiap konteks.
+Komposisi mikrobiota usus berbeda menurut individu, pola makan, usia, wilayah, dan metode pengukuran. Proporsi suatu filum atau genus saja tidak dapat digunakan untuk menyimpulkan kesehatan atau penyakit secara universal. “Holobiont” adalah salah satu kerangka penelitian untuk mempertimbangkan inang bersama mikroba-mikrobanya; istilah ini bukan kesimpulan pasti bahwa keduanya membentuk satu unit fungsional dalam setiap konteks.
 
 Mikroba usus memfermentasi karbohidrat yang sulit dicerna dan menghasilkan asam lemak rantai pendek (SCFA), termasuk asetat, propionat, dan butirat. Senyawa ini dapat digunakan dalam metabolisme epitel kolon dan juga bertindak sebagai sinyal melalui reseptor serta regulasi gen. Butirat merupakan bahan bakar penting bagi epitel kolon, tetapi kontribusi dan efeknya bergantung pada pola makan, kondisi usus, dan pengukuran; persentase tetap atau manfaat universal bagi seluruh tubuh tidak dapat diasumsikan. Banyak mekanisme, termasuk efek pada sistem imun, masih diteliti.
 
