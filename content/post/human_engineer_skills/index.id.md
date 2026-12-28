@@ -77,21 +77,19 @@ Komunikasi dengan pemangku kepentingan dan pemahaman atas konteks mereka tetap p
 
 ## 3. Keterampilan Khas Manusia ②: Domain-Driven Design (DDD) dan Pemodelan
 
-Setelah mengekstraksi persyaratan, senjata terkuat untuk menerjemahkannya ke dalam struktur perangkat lunak adalah "Domain-Driven Design (DDD)". Semakin banyak AI secara otomatis menghasilkan kode lokal, semakin penting konsep DDD tentang di mana harus menarik "batas" keseluruhan sistem.
+Domain-Driven Design (DDD) adalah pendekatan pemodelan perangkat lunak yang dapat membantu saat aturan domain atau batas antartim kompleks. Batas yang jelas dapat mengatur kebutuhan yang dikerjakan alat AI, tetapi tidak menjamin kode yang benar.
 
 ### 3.1 Perumusan Bahasa Ubiquitous (Ubiquitous Language)
 
-Dalam pengembangan sistem, jika ada perbedaan "makna kata" antara sisi bisnis dan sisi pengembangan, AI akan menghasilkan kode dalam konteks yang salah. Misalnya, kata "pengguna" mungkin merujuk pada "prospek" bagi departemen pemasaran, dan merujuk pada "akun yang sudah dikontrak" bagi dukungan pelanggan.
-Insinyur manusia harus merumuskan "Bahasa Ubiquitous" yang disatukan di seluruh proyek, dan menegakkannya di mana-mana, mulai dari nama kelas dan nama metode dalam kode, hingga prompt untuk AI.
+Perbedaan makna istilah di antara pemangku kepentingan dapat menimbulkan kebutuhan yang bertentangan, baik yang ditangani manusia maupun alat AI. Misalnya, “user” dapat berarti calon pelanggan bagi pemasaran dan akun yang sudah berkontrak bagi dukungan pelanggan.
+
+Dalam DDD, ubiquitous language disusun bersama di dalam setiap bounded context. Satu kosakata untuk seluruh sistem tidak selalu tepat jika istilah domain memiliki arti berbeda menurut konteks. Istilah perlu didokumentasikan dan digunakan secara konsisten dalam model, kode, serta instruksi untuk alat AI.
 
 ### 3.2 Desain Bounded Context (Konteks Terbatas)
 
-Mencoba merepresentasikan sistem besar dengan satu model pasti akan gagal. Dalam DDD, sistem dibagi menjadi batas-batas yang bermakna (Bounded Context).
-Misalnya, di situs e-commerce, konsep "Produk" (Product) memiliki atribut dan perilaku yang sama sekali berbeda antara konteks katalog (tampilan) dan konteks inventaris (manajemen).
+Memodelkan sistem besar dengan satu model dapat menjadi sulit ketika aturan domain berbeda. DDD memisahkan model ke dalam bounded context dengan batas eksplisit. Contohnya, “Product” dapat memiliki atribut dan perilaku yang berbeda dalam konteks katalog dan pengelolaan inventaris.
 
-Hanya ketika arsitek manusia menarik batas konteks yang benar dan memberikan AI spesifikasi serta prompt independen untuk setiap konteks, barulah AI dapat menghasilkan "kode berdasarkan pengetahuan domain yang benar."
-
-Diagram berikut menunjukkan pendekatan DDD dan pembagian peran di era AI.
+Batas dan kebutuhan yang jelas dapat memberi alat AI konteks yang lebih sempit dan relevan, tetapi tidak otomatis membuat kode yang dihasilkan benar. Pengujian, tinjauan desain, dan validasi terhadap kebutuhan bisnis tetap diperlukan.
 
 ```mermaid
 flowchart TD
@@ -108,11 +106,9 @@ flowchart TD
     style D fill:#f9f,stroke:#333,stroke-width:2px
 ```
 
-Paradigma dasar pengembangan perangkat lunak di masa depan bukanlah menginstruksikan AI untuk "membuat keseluruhan sistem", melainkan mendelegasikan implementasi ke AI terbatas pada batasan internal "Bounded Context" yang ditentukan oleh manusia.
+Membatasi tugas AI pada bounded context dengan kebutuhan yang jelas dapat berguna untuk pekerjaan tertentu. Pendekatan harus sesuai dengan sistem dan tim, serta hasilnya tetap perlu ditinjau; ini bukan aturan universal untuk semua pengembangan perangkat lunak.
 
 ---
-
-## 4. Keterampilan Khas Manusia ③: Desain Arsitektur dan Penskalaan Sistem Terdistribusi
 
 Perancangan sistem terdistribusi perlu mempertimbangkan interaksi antara kegagalan parsial, partisi, percobaan ulang, dan konsistensi data. Alat AI dapat membantu analisis dan implementasi, tetapi hasilnya tetap harus diperiksa terhadap kebutuhan sistem.
 

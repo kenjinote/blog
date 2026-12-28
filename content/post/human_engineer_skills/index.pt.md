@@ -77,21 +77,19 @@ A comunicação com as partes interessadas e a compreensão do contexto delas co
 
 ## 3. Habilidade humana ②: Design Orientado a Domínio (DDD) e Modelagem
 
-Depois de extrair os requisitos, a arma mais poderosa para refleti-los na estrutura do software é o "Design Orientado a Domínio (Domain-Driven Design: DDD)". Quanto mais a IA gera código local automaticamente, mais crítico se torna o conceito do DDD de onde traçar as "fronteiras" do sistema como um todo.
+Domain-Driven Design (DDD) é uma abordagem de modelagem de software que pode ajudar quando regras de domínio ou limites entre equipes são complexos. Limites claros podem organizar requisitos para ferramentas de IA, mas não garantem código correto.
 
 ### 3.1 Estabelecimento de uma Linguagem Ubíqua (Ubiquitous Language)
 
-No desenvolvimento de sistemas, se os significados das palavras estiverem desalinhados entre os times de negócios e de desenvolvimento, a IA gerará código no contexto errado. Por exemplo, a palavra "usuário" pode referir-se a um "lead (cliente em potencial)" para o departamento de marketing, enquanto para o suporte ao cliente significa "conta com contrato ativo".
-Os engenheiros humanos devem estabelecer uma "Linguagem Ubíqua" unificada em todo o projeto, e aplicá-la estritamente em tudo, desde nomes de classes e métodos até os prompts dados à IA.
+Diferenças no significado de termos entre as partes interessadas podem gerar requisitos conflitantes, seja a implementação feita por uma pessoa ou por uma ferramenta de IA. Por exemplo, “usuário” pode significar um cliente potencial para marketing e uma conta contratada para o suporte.
+
+No DDD, a linguagem ubíqua é definida em colaboração dentro de cada contexto delimitado. Um vocabulário único para todo o sistema nem sempre é adequado quando os termos do domínio variam conforme o contexto. Os termos devem ser documentados e usados de modo consistente nos modelos, no código e nas instruções dadas às ferramentas de IA.
 
 ### 3.2 Design de Contextos Delimitados (Bounded Context)
 
-Tentar representar um sistema massivo em um único modelo inevitavelmente falhará. No DDD, o sistema é dividido em fronteiras que fazem sentido (Bounded Contexts).
-Por exemplo, em um site de e-commerce, o conceito de "Produto (Product)" no contexto de catálogo (exibição) tem atributos e comportamentos completamente diferentes daqueles no contexto de estoque (gerenciamento).
+Representar um sistema grande com um único modelo pode ficar difícil quando as regras do domínio diferem. O DDD separa os modelos em contextos delimitados com fronteiras explícitas. Por exemplo, “Produto” pode ter atributos e comportamentos diferentes no catálogo e na gestão de estoque.
 
-Somente quando um arquiteto humano traça as fronteiras corretas de contexto e fornece especificações e prompts independentes à IA para cada um desses contextos, a IA consegue gerar "código baseado no conhecimento de domínio correto".
-
-A figura abaixo mostra a abordagem do DDD e a divisão de papéis na era da IA.
+Limites e requisitos claros podem fornecer à ferramenta de IA um contexto mais restrito e pertinente, mas não tornam o código gerado correto por si só. Testes, revisão de projeto e validação dos requisitos de negócio continuam necessários.
 
 ```mermaid
 flowchart TD
@@ -108,11 +106,9 @@ flowchart TD
     style D fill:#f9f,stroke:#333,stroke-width:2px
 ```
 
-O paradigma fundamental do desenvolvimento de software daqui para frente não é pedir à IA que "crie o sistema inteiro", mas delegar a implementação à IA limitando-a ao interior de "fronteiras de contexto" definidas por humanos.
+Limitar uma tarefa de IA a um contexto delimitado com requisitos claros pode ser útil em certos trabalhos. A abordagem deve se adequar ao sistema e à equipe, e os resultados precisam ser revisados; não é uma regra universal para todo desenvolvimento de software.
 
 ---
-
-## 4. Habilidade humana ③: Design de Arquitetura e Escalabilidade de Sistemas Distribuídos
 
 Projetar sistemas distribuídos exige considerar as interações entre falhas parciais, partições, novas tentativas e consistência de dados. Ferramentas de IA podem auxiliar na análise e implementação, mas os resultados ainda precisam ser verificados em relação aos requisitos do sistema.
 

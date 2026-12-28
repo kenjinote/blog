@@ -76,21 +76,19 @@ Communication with stakeholders and understanding their context remain important
 
 ## 3. Human-Specific Skill 2: Domain-Driven Design (DDD) and Modeling
 
-After eliciting requirements, the most powerful weapon for translating them into software structure is "Domain-Driven Design" (DDD). As AI increasingly generates local code automatically, the DDD concept of where to draw the "boundaries" of the overall system becomes vitally important.
+Domain-Driven Design (DDD) is an approach to software modeling that can help when domain rules or team boundaries are complex. Clear boundaries can organize requirements for AI tools to implement, but they do not guarantee correct code.
 
 ### 3.1 Establishing a Ubiquitous Language
 
-In system development, if the "meaning of words" differs between the business side and the development side, AI will generate code in the wrong context. For example, the word "user" might refer to a "lead (prospective customer)" for the marketing department, but to an "already-contracted account" for customer support.
-Human engineers must establish a unified "Ubiquitous Language" across the entire project, and enforce this language all the way down to class names, method names in code, and prompts to the AI.
+Different meanings of a term among stakeholders can lead to conflicting requirements, whether a person or an AI tool acts on them. For example, “user” might mean a prospect to marketing and a contracted account to customer support.
+
+In DDD, a ubiquitous language is developed collaboratively within each bounded context. A single vocabulary across the entire system is not always appropriate when domain terms differ by context. Terms should be documented and used consistently in models, code, and instructions given to AI tools.
 
 ### 3.2 Designing Bounded Contexts
 
-Attempting to represent a massive system with a single model will invariably fail. In DDD, a system is divided into meaningful boundaries (Bounded Contexts).
-For example, in an e-commerce site, the concept of a "Product" has completely different attributes and behaviors it should possess in the catalog (display) context versus the inventory (management) context.
+Representing a large system with one model can become difficult when domain rules differ. DDD separates models into bounded contexts with explicit boundaries. For example, “Product” may have different attributes and behavior in a catalog context than in an inventory-management context.
 
-Only when a human architect draws the correct context boundaries and assigns implementations to AI with independent prompts and specifications for each context, can the AI generate "code based on correct domain knowledge."
-
-The following diagram illustrates the DDD approach and the division of roles in the AI era.
+Clear boundaries and requirements can give an AI tool narrower, more relevant context, but they do not make generated code correct by themselves. Tests, design review, and validation against business requirements remain necessary.
 
 ```mermaid
 flowchart TD
@@ -107,11 +105,9 @@ flowchart TD
     style D fill:#f9f,stroke:#333,stroke-width:2px
 ```
 
-Rather than instructing AI to "build the entire system", humans will delegate implementation to AI strictly within the "context boundaries" they have defined. This will become the fundamental paradigm of software development going forward.
+Limiting an AI task to a bounded context with clear requirements can be useful for some work. The approach should fit the system and team, and results still need review; it is not a universal rule for all software development.
 
 ---
-
-## 4. Human-Specific Skill 3: [Distributed System](https://kenji.blog/en/p/cap-theorem-distributed-systems/) Architecture Design and Scaling
 
 Distributed-system design requires reasoning about interactions among partial failures, partitions, retries, and data consistency. AI tools can assist with analysis and implementation, but their results still need to be checked against system requirements.
 

@@ -5,8 +5,8 @@
     "post/human_engineer_skills/index.ar.md": {
       "source": "post/human_engineer_skills/index.md",
       "translation": "post/human_engineer_skills/index.ar.md",
-      "sourceHash": "3ab79fd5ec5d2f933c3112e98e890bb363aecea2d2e4e8fb8ef235b9c59026ce",
-      "translationHash": "36b1bc2449acd02d0b85f4d91dba18614366c4d3fd6cca85ad8d9ab852991bed",
+      "sourceHash": "b093f36158f9cbc6afb15ff9471682c02ebfcc662449bc1bd9bca4967f5b6998",
+      "translationHash": "966e5203d9683d77b0f7fe8d487e3cc71f86ebd8bb3ad9ab0b50a7b0fcc8ee0a",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -15,11 +15,11 @@
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared selected claims on attention, long-context retrieval, grounding, stakeholder communication, DDD framing, CAP, sync/async tradeoffs, observability, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
+          "note": "Compared selected claims on attention, long-context retrieval, grounding, stakeholder communication, DDD modeling and language, CAP, sync/async tradeoffs, observability, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked revised terms for dense self-attention, FlashAttention, Sparse Attention, selective state-space models, CAP properties, eventual consistency, Saga, CQRS, telemetry, OpenTelemetry, and least-privilege access."
+          "note": "Checked revised terms for dense self-attention, FlashAttention, Sparse Attention, selective state-space models, ubiquitous language, bounded contexts, CAP properties, eventual consistency, Saga, CQRS, telemetry, OpenTelemetry, and least-privilege access."
         },
         "mathematics": {
           "status": "checked",
@@ -27,16 +27,16 @@
         },
         "code": {
           "status": "checked",
-          "note": "Reviewed no executable code. Removed the unsupported time-share pie charts; the architecture Mermaid diagrams remain to be checked."
+          "note": "Reviewed no executable code. Removed unsupported time-share pie charts. The existing Mermaid architecture diagrams were preserved but not audited."
         },
         "links": {
           "status": "checked",
-          "note": "Removed an unrelated Terraform link and added source links for attention, FlashAttention, Mamba, long-context position effects, and OpenTelemetry. Checked the CAP heading link. Remaining article links have not all been verified."
+          "note": "Removed an unrelated Terraform link and added source links for attention, FlashAttention, Mamba, long-context position effects, and OpenTelemetry. Checked localized CAP and DDD source references in the evidence. Remaining article links have not all been verified."
         }
       },
       "limitations": [
         "Partial review only: selected claims across sections 1–7 were compared; the complete article was not reviewed sentence by sentence.",
-        "Some DDD details, the section 5 introduction, the remaining hallucination explanation, the Mermaid diagrams, all references, and remaining internal/external links need a full audit.",
+        "The section 5 introduction, the remaining hallucination explanation, Mermaid diagrams, references, and remaining internal/external links need a full audit.",
         "No build or rendered-page review was performed."
       ],
       "references": [
@@ -63,14 +63,18 @@
         {
           "title": "OpenTelemetry: What is OpenTelemetry?",
           "url": "https://opentelemetry.io/docs/what-is-opentelemetry/"
+        },
+        {
+          "title": "DDD Reference - Domain Language",
+          "url": "https://www.domainlanguage.com/ddd/reference/"
         }
       ]
     },
     "post/human_engineer_skills/index.de.md": {
       "source": "post/human_engineer_skills/index.md",
       "translation": "post/human_engineer_skills/index.de.md",
-      "sourceHash": "3ab79fd5ec5d2f933c3112e98e890bb363aecea2d2e4e8fb8ef235b9c59026ce",
-      "translationHash": "3e6cd723e1d370a9e1a8aa6dbce060f59c677a113e537253843c66a1e1e37a7a",
+      "sourceHash": "b093f36158f9cbc6afb15ff9471682c02ebfcc662449bc1bd9bca4967f5b6998",
+      "translationHash": "1f7aa2e840cdc2686e38c3795e3360e68db28e2597d96db5fddb4b7c16dd7796",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -79,11 +83,11 @@
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared selected claims on attention, long-context retrieval, grounding, stakeholder communication, DDD framing, CAP, sync/async tradeoffs, observability, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
+          "note": "Compared selected claims on attention, long-context retrieval, grounding, stakeholder communication, DDD modeling and language, CAP, sync/async tradeoffs, observability, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked revised terms for dense self-attention, FlashAttention, Sparse Attention, selective state-space models, CAP properties, eventual consistency, Saga, CQRS, telemetry, OpenTelemetry, and least-privilege access."
+          "note": "Checked revised terms for dense self-attention, FlashAttention, Sparse Attention, selective state-space models, ubiquitous language, bounded contexts, CAP properties, eventual consistency, Saga, CQRS, telemetry, OpenTelemetry, and least-privilege access."
         },
         "mathematics": {
           "status": "checked",
@@ -91,16 +95,16 @@
         },
         "code": {
           "status": "checked",
-          "note": "Reviewed no executable code. Removed the unsupported time-share pie charts; the architecture Mermaid diagrams remain to be checked."
+          "note": "Reviewed no executable code. Removed unsupported time-share pie charts. The existing Mermaid architecture diagrams were preserved but not audited."
         },
         "links": {
           "status": "checked",
-          "note": "Removed an unrelated Terraform link and added source links for attention, FlashAttention, Mamba, long-context position effects, and OpenTelemetry. Checked the CAP heading link. Remaining article links have not all been verified."
+          "note": "Removed an unrelated Terraform link and added source links for attention, FlashAttention, Mamba, long-context position effects, and OpenTelemetry. Checked localized CAP and DDD source references in the evidence. Remaining article links have not all been verified."
         }
       },
       "limitations": [
         "Partial review only: selected claims across sections 1–7 were compared; the complete article was not reviewed sentence by sentence.",
-        "Some DDD details, the section 5 introduction, the remaining hallucination explanation, the Mermaid diagrams, all references, and remaining internal/external links need a full audit.",
+        "The section 5 introduction, the remaining hallucination explanation, Mermaid diagrams, references, and remaining internal/external links need a full audit.",
         "No build or rendered-page review was performed."
       ],
       "references": [
@@ -127,14 +131,18 @@
         {
           "title": "OpenTelemetry: What is OpenTelemetry?",
           "url": "https://opentelemetry.io/docs/what-is-opentelemetry/"
+        },
+        {
+          "title": "DDD Reference - Domain Language",
+          "url": "https://www.domainlanguage.com/ddd/reference/"
         }
       ]
     },
     "post/human_engineer_skills/index.en.md": {
       "source": "post/human_engineer_skills/index.md",
       "translation": "post/human_engineer_skills/index.en.md",
-      "sourceHash": "3ab79fd5ec5d2f933c3112e98e890bb363aecea2d2e4e8fb8ef235b9c59026ce",
-      "translationHash": "8d45ae530843b0c3ae729ca7c8b60b85d9795cd0621452152ec7a8cdd06ba246",
+      "sourceHash": "b093f36158f9cbc6afb15ff9471682c02ebfcc662449bc1bd9bca4967f5b6998",
+      "translationHash": "9ae4902bf087bcbd06915c04ace353f2450d05e5c4e6a38379fef63d93985c29",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -143,11 +151,11 @@
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared selected claims on attention, long-context retrieval, grounding, stakeholder communication, DDD framing, CAP, sync/async tradeoffs, observability, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
+          "note": "Compared selected claims on attention, long-context retrieval, grounding, stakeholder communication, DDD modeling and language, CAP, sync/async tradeoffs, observability, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked revised terms for dense self-attention, FlashAttention, Sparse Attention, selective state-space models, CAP properties, eventual consistency, Saga, CQRS, telemetry, OpenTelemetry, and least-privilege access."
+          "note": "Checked revised terms for dense self-attention, FlashAttention, Sparse Attention, selective state-space models, ubiquitous language, bounded contexts, CAP properties, eventual consistency, Saga, CQRS, telemetry, OpenTelemetry, and least-privilege access."
         },
         "mathematics": {
           "status": "checked",
@@ -155,16 +163,16 @@
         },
         "code": {
           "status": "checked",
-          "note": "Reviewed no executable code. Removed the unsupported time-share pie charts; the architecture Mermaid diagrams remain to be checked."
+          "note": "Reviewed no executable code. Removed unsupported time-share pie charts. The existing Mermaid architecture diagrams were preserved but not audited."
         },
         "links": {
           "status": "checked",
-          "note": "Removed an unrelated Terraform link and added source links for attention, FlashAttention, Mamba, long-context position effects, and OpenTelemetry. Checked the CAP heading link. Remaining article links have not all been verified."
+          "note": "Removed an unrelated Terraform link and added source links for attention, FlashAttention, Mamba, long-context position effects, and OpenTelemetry. Checked localized CAP and DDD source references in the evidence. Remaining article links have not all been verified."
         }
       },
       "limitations": [
         "Partial review only: selected claims across sections 1–7 were compared; the complete article was not reviewed sentence by sentence.",
-        "Some DDD details, the section 5 introduction, the remaining hallucination explanation, the Mermaid diagrams, all references, and remaining internal/external links need a full audit.",
+        "The section 5 introduction, the remaining hallucination explanation, Mermaid diagrams, references, and remaining internal/external links need a full audit.",
         "No build or rendered-page review was performed."
       ],
       "references": [
@@ -191,14 +199,18 @@
         {
           "title": "OpenTelemetry: What is OpenTelemetry?",
           "url": "https://opentelemetry.io/docs/what-is-opentelemetry/"
+        },
+        {
+          "title": "DDD Reference - Domain Language",
+          "url": "https://www.domainlanguage.com/ddd/reference/"
         }
       ]
     },
     "post/human_engineer_skills/index.es.md": {
       "source": "post/human_engineer_skills/index.md",
       "translation": "post/human_engineer_skills/index.es.md",
-      "sourceHash": "3ab79fd5ec5d2f933c3112e98e890bb363aecea2d2e4e8fb8ef235b9c59026ce",
-      "translationHash": "c91d788e87102ea70fce1a417c0d242b45d35f2620602d5e223164069f489616",
+      "sourceHash": "b093f36158f9cbc6afb15ff9471682c02ebfcc662449bc1bd9bca4967f5b6998",
+      "translationHash": "e7aa75d0f9db58712d280ea32a392a09807f158823202b6236d81ea5f98d1b97",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -207,11 +219,11 @@
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared selected claims on attention, long-context retrieval, grounding, stakeholder communication, DDD framing, CAP, sync/async tradeoffs, observability, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
+          "note": "Compared selected claims on attention, long-context retrieval, grounding, stakeholder communication, DDD modeling and language, CAP, sync/async tradeoffs, observability, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked revised terms for dense self-attention, FlashAttention, Sparse Attention, selective state-space models, CAP properties, eventual consistency, Saga, CQRS, telemetry, OpenTelemetry, and least-privilege access."
+          "note": "Checked revised terms for dense self-attention, FlashAttention, Sparse Attention, selective state-space models, ubiquitous language, bounded contexts, CAP properties, eventual consistency, Saga, CQRS, telemetry, OpenTelemetry, and least-privilege access."
         },
         "mathematics": {
           "status": "checked",
@@ -219,16 +231,16 @@
         },
         "code": {
           "status": "checked",
-          "note": "Reviewed no executable code. Removed the unsupported time-share pie charts; the architecture Mermaid diagrams remain to be checked."
+          "note": "Reviewed no executable code. Removed unsupported time-share pie charts. The existing Mermaid architecture diagrams were preserved but not audited."
         },
         "links": {
           "status": "checked",
-          "note": "Removed an unrelated Terraform link and added source links for attention, FlashAttention, Mamba, long-context position effects, and OpenTelemetry. Checked the CAP heading link. Remaining article links have not all been verified."
+          "note": "Removed an unrelated Terraform link and added source links for attention, FlashAttention, Mamba, long-context position effects, and OpenTelemetry. Checked localized CAP and DDD source references in the evidence. Remaining article links have not all been verified."
         }
       },
       "limitations": [
         "Partial review only: selected claims across sections 1–7 were compared; the complete article was not reviewed sentence by sentence.",
-        "Some DDD details, the section 5 introduction, the remaining hallucination explanation, the Mermaid diagrams, all references, and remaining internal/external links need a full audit.",
+        "The section 5 introduction, the remaining hallucination explanation, Mermaid diagrams, references, and remaining internal/external links need a full audit.",
         "No build or rendered-page review was performed."
       ],
       "references": [
@@ -255,14 +267,18 @@
         {
           "title": "OpenTelemetry: What is OpenTelemetry?",
           "url": "https://opentelemetry.io/docs/what-is-opentelemetry/"
+        },
+        {
+          "title": "DDD Reference - Domain Language",
+          "url": "https://www.domainlanguage.com/ddd/reference/"
         }
       ]
     },
     "post/human_engineer_skills/index.fr.md": {
       "source": "post/human_engineer_skills/index.md",
       "translation": "post/human_engineer_skills/index.fr.md",
-      "sourceHash": "3ab79fd5ec5d2f933c3112e98e890bb363aecea2d2e4e8fb8ef235b9c59026ce",
-      "translationHash": "8329a729536002a50171bbe6db21ce0436a217f15d0f2c21a025d69fe9cbd223",
+      "sourceHash": "b093f36158f9cbc6afb15ff9471682c02ebfcc662449bc1bd9bca4967f5b6998",
+      "translationHash": "6b17201f2354691dab7b1a5effe01e5452c6c5bba521421c63c20bf77f87793e",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -271,11 +287,11 @@
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared selected claims on attention, long-context retrieval, grounding, stakeholder communication, DDD framing, CAP, sync/async tradeoffs, observability, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
+          "note": "Compared selected claims on attention, long-context retrieval, grounding, stakeholder communication, DDD modeling and language, CAP, sync/async tradeoffs, observability, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked revised terms for dense self-attention, FlashAttention, Sparse Attention, selective state-space models, CAP properties, eventual consistency, Saga, CQRS, telemetry, OpenTelemetry, and least-privilege access."
+          "note": "Checked revised terms for dense self-attention, FlashAttention, Sparse Attention, selective state-space models, ubiquitous language, bounded contexts, CAP properties, eventual consistency, Saga, CQRS, telemetry, OpenTelemetry, and least-privilege access."
         },
         "mathematics": {
           "status": "checked",
@@ -283,16 +299,16 @@
         },
         "code": {
           "status": "checked",
-          "note": "Reviewed no executable code. Removed the unsupported time-share pie charts; the architecture Mermaid diagrams remain to be checked."
+          "note": "Reviewed no executable code. Removed unsupported time-share pie charts. The existing Mermaid architecture diagrams were preserved but not audited."
         },
         "links": {
           "status": "checked",
-          "note": "Removed an unrelated Terraform link and added source links for attention, FlashAttention, Mamba, long-context position effects, and OpenTelemetry. Checked the CAP heading link. Remaining article links have not all been verified."
+          "note": "Removed an unrelated Terraform link and added source links for attention, FlashAttention, Mamba, long-context position effects, and OpenTelemetry. Checked localized CAP and DDD source references in the evidence. Remaining article links have not all been verified."
         }
       },
       "limitations": [
         "Partial review only: selected claims across sections 1–7 were compared; the complete article was not reviewed sentence by sentence.",
-        "Some DDD details, the section 5 introduction, the remaining hallucination explanation, the Mermaid diagrams, all references, and remaining internal/external links need a full audit.",
+        "The section 5 introduction, the remaining hallucination explanation, Mermaid diagrams, references, and remaining internal/external links need a full audit.",
         "No build or rendered-page review was performed."
       ],
       "references": [
@@ -319,14 +335,18 @@
         {
           "title": "OpenTelemetry: What is OpenTelemetry?",
           "url": "https://opentelemetry.io/docs/what-is-opentelemetry/"
+        },
+        {
+          "title": "DDD Reference - Domain Language",
+          "url": "https://www.domainlanguage.com/ddd/reference/"
         }
       ]
     },
     "post/human_engineer_skills/index.hi.md": {
       "source": "post/human_engineer_skills/index.md",
       "translation": "post/human_engineer_skills/index.hi.md",
-      "sourceHash": "3ab79fd5ec5d2f933c3112e98e890bb363aecea2d2e4e8fb8ef235b9c59026ce",
-      "translationHash": "465c26899f633e8cef7dd10435bab18e3d879c9dc827ae15f7a4a2f017e958de",
+      "sourceHash": "b093f36158f9cbc6afb15ff9471682c02ebfcc662449bc1bd9bca4967f5b6998",
+      "translationHash": "9e3827de3afc5780d1e12d903795c905f362468baa0ce6cb0ae436722030813d",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -335,11 +355,11 @@
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared selected claims on attention, long-context retrieval, grounding, stakeholder communication, DDD framing, CAP, sync/async tradeoffs, observability, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
+          "note": "Compared selected claims on attention, long-context retrieval, grounding, stakeholder communication, DDD modeling and language, CAP, sync/async tradeoffs, observability, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked revised terms for dense self-attention, FlashAttention, Sparse Attention, selective state-space models, CAP properties, eventual consistency, Saga, CQRS, telemetry, OpenTelemetry, and least-privilege access."
+          "note": "Checked revised terms for dense self-attention, FlashAttention, Sparse Attention, selective state-space models, ubiquitous language, bounded contexts, CAP properties, eventual consistency, Saga, CQRS, telemetry, OpenTelemetry, and least-privilege access."
         },
         "mathematics": {
           "status": "checked",
@@ -347,16 +367,16 @@
         },
         "code": {
           "status": "checked",
-          "note": "Reviewed no executable code. Removed the unsupported time-share pie charts; the architecture Mermaid diagrams remain to be checked."
+          "note": "Reviewed no executable code. Removed unsupported time-share pie charts. The existing Mermaid architecture diagrams were preserved but not audited."
         },
         "links": {
           "status": "checked",
-          "note": "Removed an unrelated Terraform link and added source links for attention, FlashAttention, Mamba, long-context position effects, and OpenTelemetry. Checked the CAP heading link. Remaining article links have not all been verified."
+          "note": "Removed an unrelated Terraform link and added source links for attention, FlashAttention, Mamba, long-context position effects, and OpenTelemetry. Checked localized CAP and DDD source references in the evidence. Remaining article links have not all been verified."
         }
       },
       "limitations": [
         "Partial review only: selected claims across sections 1–7 were compared; the complete article was not reviewed sentence by sentence.",
-        "Some DDD details, the section 5 introduction, the remaining hallucination explanation, the Mermaid diagrams, all references, and remaining internal/external links need a full audit.",
+        "The section 5 introduction, the remaining hallucination explanation, Mermaid diagrams, references, and remaining internal/external links need a full audit.",
         "No build or rendered-page review was performed."
       ],
       "references": [
@@ -383,14 +403,18 @@
         {
           "title": "OpenTelemetry: What is OpenTelemetry?",
           "url": "https://opentelemetry.io/docs/what-is-opentelemetry/"
+        },
+        {
+          "title": "DDD Reference - Domain Language",
+          "url": "https://www.domainlanguage.com/ddd/reference/"
         }
       ]
     },
     "post/human_engineer_skills/index.id.md": {
       "source": "post/human_engineer_skills/index.md",
       "translation": "post/human_engineer_skills/index.id.md",
-      "sourceHash": "3ab79fd5ec5d2f933c3112e98e890bb363aecea2d2e4e8fb8ef235b9c59026ce",
-      "translationHash": "45bf7ee1f00812b5b6849cd76517a5de1c7ddd481701064e8d0ae3da386110fd",
+      "sourceHash": "b093f36158f9cbc6afb15ff9471682c02ebfcc662449bc1bd9bca4967f5b6998",
+      "translationHash": "47c69d8bea6a0130860d90e0b60e0ddd3644e822e5c562a979423be1752954d5",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -399,11 +423,11 @@
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared selected claims on attention, long-context retrieval, grounding, stakeholder communication, DDD framing, CAP, sync/async tradeoffs, observability, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
+          "note": "Compared selected claims on attention, long-context retrieval, grounding, stakeholder communication, DDD modeling and language, CAP, sync/async tradeoffs, observability, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked revised terms for dense self-attention, FlashAttention, Sparse Attention, selective state-space models, CAP properties, eventual consistency, Saga, CQRS, telemetry, OpenTelemetry, and least-privilege access."
+          "note": "Checked revised terms for dense self-attention, FlashAttention, Sparse Attention, selective state-space models, ubiquitous language, bounded contexts, CAP properties, eventual consistency, Saga, CQRS, telemetry, OpenTelemetry, and least-privilege access."
         },
         "mathematics": {
           "status": "checked",
@@ -411,16 +435,16 @@
         },
         "code": {
           "status": "checked",
-          "note": "Reviewed no executable code. Removed the unsupported time-share pie charts; the architecture Mermaid diagrams remain to be checked."
+          "note": "Reviewed no executable code. Removed unsupported time-share pie charts. The existing Mermaid architecture diagrams were preserved but not audited."
         },
         "links": {
           "status": "checked",
-          "note": "Removed an unrelated Terraform link and added source links for attention, FlashAttention, Mamba, long-context position effects, and OpenTelemetry. Checked the CAP heading link. Remaining article links have not all been verified."
+          "note": "Removed an unrelated Terraform link and added source links for attention, FlashAttention, Mamba, long-context position effects, and OpenTelemetry. Checked localized CAP and DDD source references in the evidence. Remaining article links have not all been verified."
         }
       },
       "limitations": [
         "Partial review only: selected claims across sections 1–7 were compared; the complete article was not reviewed sentence by sentence.",
-        "Some DDD details, the section 5 introduction, the remaining hallucination explanation, the Mermaid diagrams, all references, and remaining internal/external links need a full audit.",
+        "The section 5 introduction, the remaining hallucination explanation, Mermaid diagrams, references, and remaining internal/external links need a full audit.",
         "No build or rendered-page review was performed."
       ],
       "references": [
@@ -447,14 +471,18 @@
         {
           "title": "OpenTelemetry: What is OpenTelemetry?",
           "url": "https://opentelemetry.io/docs/what-is-opentelemetry/"
+        },
+        {
+          "title": "DDD Reference - Domain Language",
+          "url": "https://www.domainlanguage.com/ddd/reference/"
         }
       ]
     },
     "post/human_engineer_skills/index.ko.md": {
       "source": "post/human_engineer_skills/index.md",
       "translation": "post/human_engineer_skills/index.ko.md",
-      "sourceHash": "3ab79fd5ec5d2f933c3112e98e890bb363aecea2d2e4e8fb8ef235b9c59026ce",
-      "translationHash": "759a9f7daa5a90ae7842c7494c412a1a4a158f078a2e2d690328bbe254d2fa2c",
+      "sourceHash": "b093f36158f9cbc6afb15ff9471682c02ebfcc662449bc1bd9bca4967f5b6998",
+      "translationHash": "4be637770d07de312ffeb45f360eaf68321654fd8a7c2d501290c160ccdb4510",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -463,11 +491,11 @@
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared selected claims on attention, long-context retrieval, grounding, stakeholder communication, DDD framing, CAP, sync/async tradeoffs, observability, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
+          "note": "Compared selected claims on attention, long-context retrieval, grounding, stakeholder communication, DDD modeling and language, CAP, sync/async tradeoffs, observability, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked revised terms for dense self-attention, FlashAttention, Sparse Attention, selective state-space models, CAP properties, eventual consistency, Saga, CQRS, telemetry, OpenTelemetry, and least-privilege access."
+          "note": "Checked revised terms for dense self-attention, FlashAttention, Sparse Attention, selective state-space models, ubiquitous language, bounded contexts, CAP properties, eventual consistency, Saga, CQRS, telemetry, OpenTelemetry, and least-privilege access."
         },
         "mathematics": {
           "status": "checked",
@@ -475,16 +503,16 @@
         },
         "code": {
           "status": "checked",
-          "note": "Reviewed no executable code. Removed the unsupported time-share pie charts; the architecture Mermaid diagrams remain to be checked."
+          "note": "Reviewed no executable code. Removed unsupported time-share pie charts. The existing Mermaid architecture diagrams were preserved but not audited."
         },
         "links": {
           "status": "checked",
-          "note": "Removed an unrelated Terraform link and added source links for attention, FlashAttention, Mamba, long-context position effects, and OpenTelemetry. Checked the CAP heading link. Remaining article links have not all been verified."
+          "note": "Removed an unrelated Terraform link and added source links for attention, FlashAttention, Mamba, long-context position effects, and OpenTelemetry. Checked localized CAP and DDD source references in the evidence. Remaining article links have not all been verified."
         }
       },
       "limitations": [
         "Partial review only: selected claims across sections 1–7 were compared; the complete article was not reviewed sentence by sentence.",
-        "Some DDD details, the section 5 introduction, the remaining hallucination explanation, the Mermaid diagrams, all references, and remaining internal/external links need a full audit.",
+        "The section 5 introduction, the remaining hallucination explanation, Mermaid diagrams, references, and remaining internal/external links need a full audit.",
         "No build or rendered-page review was performed."
       ],
       "references": [
@@ -511,14 +539,18 @@
         {
           "title": "OpenTelemetry: What is OpenTelemetry?",
           "url": "https://opentelemetry.io/docs/what-is-opentelemetry/"
+        },
+        {
+          "title": "DDD Reference - Domain Language",
+          "url": "https://www.domainlanguage.com/ddd/reference/"
         }
       ]
     },
     "post/human_engineer_skills/index.pt.md": {
       "source": "post/human_engineer_skills/index.md",
       "translation": "post/human_engineer_skills/index.pt.md",
-      "sourceHash": "3ab79fd5ec5d2f933c3112e98e890bb363aecea2d2e4e8fb8ef235b9c59026ce",
-      "translationHash": "9388860eedb51a7461b4e0d19efcf313b50a54ec796141e50cb0a826287706f3",
+      "sourceHash": "b093f36158f9cbc6afb15ff9471682c02ebfcc662449bc1bd9bca4967f5b6998",
+      "translationHash": "4bce15e2139ef4ff94683fd80a2127dd2c25c4a23e0f790ea3640a0a90656515",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -527,11 +559,11 @@
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared selected claims on attention, long-context retrieval, grounding, stakeholder communication, DDD framing, CAP, sync/async tradeoffs, observability, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
+          "note": "Compared selected claims on attention, long-context retrieval, grounding, stakeholder communication, DDD modeling and language, CAP, sync/async tradeoffs, observability, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked revised terms for dense self-attention, FlashAttention, Sparse Attention, selective state-space models, CAP properties, eventual consistency, Saga, CQRS, telemetry, OpenTelemetry, and least-privilege access."
+          "note": "Checked revised terms for dense self-attention, FlashAttention, Sparse Attention, selective state-space models, ubiquitous language, bounded contexts, CAP properties, eventual consistency, Saga, CQRS, telemetry, OpenTelemetry, and least-privilege access."
         },
         "mathematics": {
           "status": "checked",
@@ -539,16 +571,16 @@
         },
         "code": {
           "status": "checked",
-          "note": "Reviewed no executable code. Removed the unsupported time-share pie charts; the architecture Mermaid diagrams remain to be checked."
+          "note": "Reviewed no executable code. Removed unsupported time-share pie charts. The existing Mermaid architecture diagrams were preserved but not audited."
         },
         "links": {
           "status": "checked",
-          "note": "Removed an unrelated Terraform link and added source links for attention, FlashAttention, Mamba, long-context position effects, and OpenTelemetry. Checked the CAP heading link. Remaining article links have not all been verified."
+          "note": "Removed an unrelated Terraform link and added source links for attention, FlashAttention, Mamba, long-context position effects, and OpenTelemetry. Checked localized CAP and DDD source references in the evidence. Remaining article links have not all been verified."
         }
       },
       "limitations": [
         "Partial review only: selected claims across sections 1–7 were compared; the complete article was not reviewed sentence by sentence.",
-        "Some DDD details, the section 5 introduction, the remaining hallucination explanation, the Mermaid diagrams, all references, and remaining internal/external links need a full audit.",
+        "The section 5 introduction, the remaining hallucination explanation, Mermaid diagrams, references, and remaining internal/external links need a full audit.",
         "No build or rendered-page review was performed."
       ],
       "references": [
@@ -575,14 +607,18 @@
         {
           "title": "OpenTelemetry: What is OpenTelemetry?",
           "url": "https://opentelemetry.io/docs/what-is-opentelemetry/"
+        },
+        {
+          "title": "DDD Reference - Domain Language",
+          "url": "https://www.domainlanguage.com/ddd/reference/"
         }
       ]
     },
     "post/human_engineer_skills/index.ru.md": {
       "source": "post/human_engineer_skills/index.md",
       "translation": "post/human_engineer_skills/index.ru.md",
-      "sourceHash": "3ab79fd5ec5d2f933c3112e98e890bb363aecea2d2e4e8fb8ef235b9c59026ce",
-      "translationHash": "453fcd1f3e0b1ea2e8d113dd06478ff9a30f9b60d8debd986333ae9fc76d713d",
+      "sourceHash": "b093f36158f9cbc6afb15ff9471682c02ebfcc662449bc1bd9bca4967f5b6998",
+      "translationHash": "fd6c086f6700994f8139344a8c1c951645797378afeffa7acbae0c2f92920186",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -591,11 +627,11 @@
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared selected claims on attention, long-context retrieval, grounding, stakeholder communication, DDD framing, CAP, sync/async tradeoffs, observability, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
+          "note": "Compared selected claims on attention, long-context retrieval, grounding, stakeholder communication, DDD modeling and language, CAP, sync/async tradeoffs, observability, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked revised terms for dense self-attention, FlashAttention, Sparse Attention, selective state-space models, CAP properties, eventual consistency, Saga, CQRS, telemetry, OpenTelemetry, and least-privilege access."
+          "note": "Checked revised terms for dense self-attention, FlashAttention, Sparse Attention, selective state-space models, ubiquitous language, bounded contexts, CAP properties, eventual consistency, Saga, CQRS, telemetry, OpenTelemetry, and least-privilege access."
         },
         "mathematics": {
           "status": "checked",
@@ -603,16 +639,16 @@
         },
         "code": {
           "status": "checked",
-          "note": "Reviewed no executable code. Removed the unsupported time-share pie charts; the architecture Mermaid diagrams remain to be checked."
+          "note": "Reviewed no executable code. Removed unsupported time-share pie charts. The existing Mermaid architecture diagrams were preserved but not audited."
         },
         "links": {
           "status": "checked",
-          "note": "Removed an unrelated Terraform link and added source links for attention, FlashAttention, Mamba, long-context position effects, and OpenTelemetry. Checked the CAP heading link. Remaining article links have not all been verified."
+          "note": "Removed an unrelated Terraform link and added source links for attention, FlashAttention, Mamba, long-context position effects, and OpenTelemetry. Checked localized CAP and DDD source references in the evidence. Remaining article links have not all been verified."
         }
       },
       "limitations": [
         "Partial review only: selected claims across sections 1–7 were compared; the complete article was not reviewed sentence by sentence.",
-        "Some DDD details, the section 5 introduction, the remaining hallucination explanation, the Mermaid diagrams, all references, and remaining internal/external links need a full audit.",
+        "The section 5 introduction, the remaining hallucination explanation, Mermaid diagrams, references, and remaining internal/external links need a full audit.",
         "No build or rendered-page review was performed."
       ],
       "references": [
@@ -639,14 +675,18 @@
         {
           "title": "OpenTelemetry: What is OpenTelemetry?",
           "url": "https://opentelemetry.io/docs/what-is-opentelemetry/"
+        },
+        {
+          "title": "DDD Reference - Domain Language",
+          "url": "https://www.domainlanguage.com/ddd/reference/"
         }
       ]
     },
     "post/human_engineer_skills/index.zh-cn.md": {
       "source": "post/human_engineer_skills/index.md",
       "translation": "post/human_engineer_skills/index.zh-cn.md",
-      "sourceHash": "3ab79fd5ec5d2f933c3112e98e890bb363aecea2d2e4e8fb8ef235b9c59026ce",
-      "translationHash": "1d884cd72b43cb9937d5063d77241650c2bf0a80e3011b2f75ce60bf0c26565f",
+      "sourceHash": "b093f36158f9cbc6afb15ff9471682c02ebfcc662449bc1bd9bca4967f5b6998",
+      "translationHash": "313584b3d57e6517c6d99c20daa91aa8462f87d82dd64504615d8c9de38fe55a",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -655,11 +695,11 @@
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared selected claims on attention, long-context retrieval, grounding, stakeholder communication, DDD framing, CAP, sync/async tradeoffs, observability, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
+          "note": "Compared selected claims on attention, long-context retrieval, grounding, stakeholder communication, DDD modeling and language, CAP, sync/async tradeoffs, observability, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked revised terms for dense self-attention, FlashAttention, Sparse Attention, selective state-space models, CAP properties, eventual consistency, Saga, CQRS, telemetry, OpenTelemetry, and least-privilege access."
+          "note": "Checked revised terms for dense self-attention, FlashAttention, Sparse Attention, selective state-space models, ubiquitous language, bounded contexts, CAP properties, eventual consistency, Saga, CQRS, telemetry, OpenTelemetry, and least-privilege access."
         },
         "mathematics": {
           "status": "checked",
@@ -667,16 +707,16 @@
         },
         "code": {
           "status": "checked",
-          "note": "Reviewed no executable code. Removed the unsupported time-share pie charts; the architecture Mermaid diagrams remain to be checked."
+          "note": "Reviewed no executable code. Removed unsupported time-share pie charts. The existing Mermaid architecture diagrams were preserved but not audited."
         },
         "links": {
           "status": "checked",
-          "note": "Removed an unrelated Terraform link and added source links for attention, FlashAttention, Mamba, long-context position effects, and OpenTelemetry. Checked the CAP heading link. Remaining article links have not all been verified."
+          "note": "Removed an unrelated Terraform link and added source links for attention, FlashAttention, Mamba, long-context position effects, and OpenTelemetry. Checked localized CAP and DDD source references in the evidence. Remaining article links have not all been verified."
         }
       },
       "limitations": [
         "Partial review only: selected claims across sections 1–7 were compared; the complete article was not reviewed sentence by sentence.",
-        "Some DDD details, the section 5 introduction, the remaining hallucination explanation, the Mermaid diagrams, all references, and remaining internal/external links need a full audit.",
+        "The section 5 introduction, the remaining hallucination explanation, Mermaid diagrams, references, and remaining internal/external links need a full audit.",
         "No build or rendered-page review was performed."
       ],
       "references": [
@@ -703,14 +743,18 @@
         {
           "title": "OpenTelemetry: What is OpenTelemetry?",
           "url": "https://opentelemetry.io/docs/what-is-opentelemetry/"
+        },
+        {
+          "title": "DDD Reference - Domain Language",
+          "url": "https://www.domainlanguage.com/ddd/reference/"
         }
       ]
     },
     "post/human_engineer_skills/index.zh-tw.md": {
       "source": "post/human_engineer_skills/index.md",
       "translation": "post/human_engineer_skills/index.zh-tw.md",
-      "sourceHash": "3ab79fd5ec5d2f933c3112e98e890bb363aecea2d2e4e8fb8ef235b9c59026ce",
-      "translationHash": "5aba28c46e82cfc24f615923b52081c1dc83b12c913c86df664b2b8a04a63d50",
+      "sourceHash": "b093f36158f9cbc6afb15ff9471682c02ebfcc662449bc1bd9bca4967f5b6998",
+      "translationHash": "16d80d3ebe8bf6524342b10d457123745a291ee5ada77a9b369966eda60977d7",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -719,11 +763,11 @@
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared selected claims on attention, long-context retrieval, grounding, stakeholder communication, DDD framing, CAP, sync/async tradeoffs, observability, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
+          "note": "Compared selected claims on attention, long-context retrieval, grounding, stakeholder communication, DDD modeling and language, CAP, sync/async tradeoffs, observability, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked revised terms for dense self-attention, FlashAttention, Sparse Attention, selective state-space models, CAP properties, eventual consistency, Saga, CQRS, telemetry, OpenTelemetry, and least-privilege access."
+          "note": "Checked revised terms for dense self-attention, FlashAttention, Sparse Attention, selective state-space models, ubiquitous language, bounded contexts, CAP properties, eventual consistency, Saga, CQRS, telemetry, OpenTelemetry, and least-privilege access."
         },
         "mathematics": {
           "status": "checked",
@@ -731,16 +775,16 @@
         },
         "code": {
           "status": "checked",
-          "note": "Reviewed no executable code. Removed the unsupported time-share pie charts; the architecture Mermaid diagrams remain to be checked."
+          "note": "Reviewed no executable code. Removed unsupported time-share pie charts. The existing Mermaid architecture diagrams were preserved but not audited."
         },
         "links": {
           "status": "checked",
-          "note": "Removed an unrelated Terraform link and added source links for attention, FlashAttention, Mamba, long-context position effects, and OpenTelemetry. Checked the CAP heading link. Remaining article links have not all been verified."
+          "note": "Removed an unrelated Terraform link and added source links for attention, FlashAttention, Mamba, long-context position effects, and OpenTelemetry. Checked localized CAP and DDD source references in the evidence. Remaining article links have not all been verified."
         }
       },
       "limitations": [
         "Partial review only: selected claims across sections 1–7 were compared; the complete article was not reviewed sentence by sentence.",
-        "Some DDD details, the section 5 introduction, the remaining hallucination explanation, the Mermaid diagrams, all references, and remaining internal/external links need a full audit.",
+        "The section 5 introduction, the remaining hallucination explanation, Mermaid diagrams, references, and remaining internal/external links need a full audit.",
         "No build or rendered-page review was performed."
       ],
       "references": [
@@ -767,6 +811,10 @@
         {
           "title": "OpenTelemetry: What is OpenTelemetry?",
           "url": "https://opentelemetry.io/docs/what-is-opentelemetry/"
+        },
+        {
+          "title": "DDD Reference - Domain Language",
+          "url": "https://www.domainlanguage.com/ddd/reference/"
         }
       ]
     }

@@ -77,21 +77,19 @@ La comunicación con las partes interesadas y la comprensión de su contexto sig
 
 ## 3. Habilidad humana ②: Diseño Guiado por el Dominio (DDD) y modelado
 
-Una vez extraídos los requisitos, el arma más poderosa para traducirlos a la estructura del software es el "Diseño Guiado por el Dominio (Domain-Driven Design: DDD)". A medida que la IA genera automáticamente más código localizado, el concepto de DDD de dónde trazar los "límites" de todo el sistema se vuelve extremadamente importante.
+El diseño guiado por el dominio (DDD) es un enfoque de modelado de software que puede ayudar cuando las reglas del dominio o los límites entre equipos son complejos. Los límites claros organizan requisitos que las herramientas de IA pueden implementar, pero no garantizan que el código sea correcto.
 
 ### 3.1 Establecimiento del Lenguaje Ubicuo (Ubiquitous Language)
 
-En el desarrollo de sistemas, si el "significado de las palabras" difiere entre el lado del negocio y el lado del desarrollo, la IA generará código en el contexto equivocado. Por ejemplo, la palabra "usuario" podría referirse a un "cliente potencial (lead)" para el departamento de marketing, mientras que para atención al cliente podría referirse a una "cuenta contratada".
-Los ingenieros humanos deben establecer un "lenguaje ubicuo" unificado en todo el proyecto e imponer ese lenguaje en los nombres de clases del código, nombres de métodos, e incluso en los prompts para la IA.
+Las diferencias en el significado de un término entre las partes interesadas pueden generar requisitos contradictorios, tanto si actúa una persona como una herramienta de IA. Por ejemplo, «usuario» puede significar un cliente potencial para marketing y una cuenta contratada para soporte.
+
+En DDD, el lenguaje ubicuo se desarrolla en colaboración dentro de cada contexto delimitado. No siempre conviene imponer un único vocabulario a todo el sistema si los términos del dominio cambian según el contexto. Los términos deben documentarse y usarse de forma coherente en los modelos, el código y las instrucciones para herramientas de IA.
 
 ### 3.2 Diseño del Contexto Delimitado (Bounded Context)
 
-Intentar representar un sistema gigantesco con un solo modelo inevitablemente fracasará. En DDD, un sistema se divide en límites significativos (Bounded Context).
-Por ejemplo, en un sitio de comercio electrónico, el concepto de "Producto (Product)" tiene atributos y comportamientos completamente diferentes en el contexto del catálogo (visualización) frente al contexto del inventario (gestión).
+Representar un sistema grande con un solo modelo puede resultar difícil cuando las reglas del dominio difieren. DDD separa los modelos en contextos delimitados con fronteras explícitas. Por ejemplo, «Producto» puede tener atributos y comportamientos distintos en el catálogo y en la gestión de inventario.
 
-Solo cuando un arquitecto humano traza los límites de contexto correctos y proporciona a la IA prompts y especificaciones independientes para cada contexto, la IA puede generar "código basado en el conocimiento de dominio correcto".
-
-La siguiente figura muestra el enfoque y la división de roles en DDD en la era de la IA.
+Los límites y requisitos claros pueden proporcionar a una herramienta de IA un contexto más acotado y pertinente, pero no hacen que el código generado sea correcto por sí solo. Siguen siendo necesarias las pruebas, la revisión del diseño y la validación de los requisitos del negocio.
 
 ```mermaid
 flowchart TD
@@ -108,11 +106,9 @@ flowchart TD
     style D fill:#f9f,stroke:#333,stroke-width:2px
 ```
 
-En lugar de instruir a la IA para que "construya todo el sistema", se delega la implementación a la IA estrictamente dentro de los "límites de contexto" definidos por humanos. Este será el paradigma fundamental para el desarrollo de software en el futuro.
+Limitar una tarea de IA a un contexto delimitado con requisitos claros puede ser útil para ciertos trabajos. El enfoque debe ajustarse al sistema y al equipo, y los resultados deben revisarse; no es una regla universal para todo desarrollo de software.
 
 ---
-
-## 4. Habilidad humana ③: Diseño de arquitectura de sistemas distribuidos y escalamiento
 
 El diseño de sistemas distribuidos exige razonar sobre la interacción entre fallos parciales, particiones, reintentos y consistencia de datos. Las herramientas de IA pueden ayudar en el análisis y la implementación, pero sus resultados deben contrastarse con los requisitos del sistema.
 

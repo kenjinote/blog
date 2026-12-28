@@ -77,21 +77,19 @@ Die Kommunikation mit Stakeholdern und das Verständnis ihres Kontexts bleiben w
 
 ## 3. Menschliche Fähigkeit ②: Domain-Driven Design (DDD) und Modellierung
 
-Sobald die Anforderungen geklärt sind, ist das mächtigste Werkzeug, um sie in eine Softwarestruktur zu überführen, das „Domain-Driven Design (DDD)“. Je mehr KI lokalen Code automatisch generiert, desto wichtiger wird das DDD-Konzept, wo die „Grenzen“ des gesamten Systems gezogen werden.
+Domain-Driven Design (DDD) ist ein Ansatz zur Modellierung von Software und kann hilfreich sein, wenn Fachregeln oder Teamgrenzen komplex sind. Klare Grenzen ordnen Anforderungen, die KI-Werkzeuge umsetzen können, garantieren aber keinen korrekten Code.
 
 ### 3.1 Definition der allgegenwärtigen Sprache (Ubiquitous Language)
 
-Wenn bei der Systementwicklung die „Bedeutung von Wörtern“ zwischen der Geschäfts- und der Entwicklungsseite abweicht, generiert die KI Code in einem falschen Kontext. Beispielsweise kann das Wort „Nutzer“ für die Marketingabteilung „Lead (Interessent)“ und für den Kundensupport „Konto mit Vertrag“ bedeuten.
-Menschliche Ingenieure müssen eine „allgegenwärtige Sprache“ definieren, die im gesamten Projekt einheitlich ist, und sicherstellen, dass diese Sprache bis in die Klassennamen, Methodennamen und die Prompts an die KI konsequent angewendet wird.
+Unterschiedliche Bedeutungen eines Begriffs bei Beteiligten können zu widersprüchlichen Anforderungen führen – unabhängig davon, ob ein Mensch oder ein KI-Werkzeug sie umsetzt. „Nutzer“ kann im Marketing einen Lead und im Support ein vertraglich gebundenes Konto meinen.
+
+In DDD wird eine gemeinsame Sprache innerhalb jedes Bounded Context gemeinsam entwickelt. Ein einziges Vokabular für das gesamte System ist nicht immer sinnvoll, wenn Fachbegriffe je Kontext etwas anderes bedeuten. Begriffe werden dokumentiert und in Modellen, Code und KI-Anweisungen konsistent verwendet.
 
 ### 3.2 Entwurf von Kontextgrenzen (Bounded Context)
 
-Der Versuch, ein riesiges System durch ein einziges Modell darzustellen, wird unweigerlich scheitern. In DDD wird das System in sinnvolle Grenzen (Bounded Contexts) unterteilt.
-In einer E-Commerce-Website beispielsweise erfordert das Konzept des „Produkts“ im Katalogkontext (Anzeige) völlig andere Attribute und Verhaltensweisen als im Bestandskontext (Verwaltung).
+Ein großes System in einem einzigen Modell abzubilden, kann schwierig werden, wenn sich Fachregeln unterscheiden. DDD teilt Modelle in Bounded Contexts mit klaren Grenzen auf. So kann sich das Konzept „Produkt“ im Katalog in Eigenschaften und Verhalten vom Produkt in der Bestandsverwaltung unterscheiden.
 
-Nur wenn ein menschlicher Architekt die richtigen Kontextgrenzen zieht und der KI für jeden Kontext unabhängige Prompts und Spezifikationen gibt, kann die KI „Code basierend auf korrektem Domänenwissen“ generieren.
-
-Das folgende Diagramm zeigt den DDD-Ansatz und die Aufgabenverteilung im KI-Zeitalter.
+Klare Grenzen und Anforderungen geben einem KI-Werkzeug einen engeren, relevanteren Kontext, garantieren aber keinen korrekten Code. Tests, Design-Reviews und die Prüfung der Geschäftsanforderungen bleiben notwendig.
 
 ```mermaid
 flowchart TD
@@ -108,11 +106,9 @@ flowchart TD
     style D fill:#f9f,stroke:#333,stroke-width:2px
 ```
 
-Anstatt die KI anzuweisen, „das gesamte System zu erstellen“, delegiert der Mensch die Implementierung an die KI, jedoch ausschließlich innerhalb der von ihm definierten „Kontextgrenzen“. Dies wird das grundlegende Paradigma der zukünftigen Softwareentwicklung sein.
+Eine KI-Aufgabe auf einen Bounded Context mit klaren Anforderungen zu begrenzen, kann für bestimmte Arbeiten hilfreich sein. Das Vorgehen sollte zum System und Team passen; Ergebnisse sind zu prüfen, statt dies als allgemeine Regel für jede Softwareentwicklung anzunehmen.
 
 ---
-
-## 4. Menschliche Fähigkeit ③: Architekturdesign und Skalierung verteilter Systeme
 
 Der Entwurf verteilter Systeme erfordert die Betrachtung des Zusammenspiels von Teilausfällen, Partitionen, Wiederholungen und Datenkonsistenz. KI-Werkzeuge können Analyse und Implementierung unterstützen; Ergebnisse müssen jedoch gegen die Systemanforderungen geprüft werden.
 

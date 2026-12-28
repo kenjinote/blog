@@ -77,21 +77,19 @@ La communication avec les parties prenantes et la compréhension de leur context
 
 ## 3. Compétence humaine n°2 : Conception pilotée par le domaine (DDD) et Modélisation
 
-Une fois les exigences extraites, l'arme la plus puissante pour les intégrer dans la structure du logiciel est la "Conception pilotée par le domaine (Domain-Driven Design : DDD)". Plus l'IA générera automatiquement du code local, plus le concept de DDD, qui consiste à décider où tracer les "frontières" de l'ensemble du système, deviendra crucial.
+La conception pilotée par le domaine (DDD) est une approche de modélisation logicielle utile lorsque les règles métier ou les frontières entre équipes sont complexes. Des frontières claires peuvent organiser les besoins confiés aux outils d’IA, sans garantir que le code sera correct.
 
 ### 3.1 Élaboration d'un langage omniprésent (Ubiquitous Language)
 
-Dans le développement de systèmes, si le "sens des mots" diffère entre le côté métier et le côté développement, l'IA générera du code dans le mauvais contexte. Par exemple, le mot "utilisateur" peut faire référence à un "prospect (lead)" pour le service marketing, et à un "compte sous contrat" pour le support client.
-Les ingénieurs humains doivent élaborer un "langage omniprésent" unifié à l'échelle du projet et s'assurer que ce langage est appliqué partout, des noms de classes et de méthodes dans le code jusqu'aux prompts destinés à l'IA.
+Des différences de sens entre les parties prenantes peuvent produire des besoins contradictoires, qu’ils soient traités par une personne ou un outil d’IA. Par exemple, « utilisateur » peut désigner un prospect pour le marketing et un compte sous contrat pour le support.
+
+En DDD, le langage ubiquitaire est défini en collaboration dans chaque contexte délimité. Un vocabulaire unique pour tout le système n’est pas toujours adapté lorsque les termes métier varient selon le contexte. Les termes sont documentés et employés de façon cohérente dans les modèles, le code et les consignes données aux outils d’IA.
 
 ### 3.2 Conception des contextes bornés (Bounded Context)
 
-Essayer de représenter un système énorme avec un seul modèle est voué à l'échec. En DDD, le système est divisé en frontières significatives (Bounded Context).
-Par exemple, sur un site e-commerce, le concept de "Produit (Product)" a des attributs et des comportements complètement différents dans le contexte du catalogue (affichage) et dans le contexte de l'inventaire (gestion).
+Représenter un grand système dans un seul modèle peut devenir difficile lorsque les règles métier diffèrent. DDD sépare les modèles en contextes délimités aux frontières explicites. Par exemple, « Produit » peut avoir des attributs et comportements différents dans le catalogue et dans la gestion des stocks.
 
-Ce n'est que lorsque l'architecte humain trace les limites de contexte appropriées et fournit à l'IA des prompts et des spécifications indépendantes pour chaque contexte, que l'IA peut générer du "code basé sur une connaissance de domaine correcte".
-
-Le schéma ci-dessous montre l'approche DDD et la répartition des rôles à l'ère de l'IA.
+Des frontières et des besoins clairs donnent à un outil d’IA un contexte plus restreint et pertinent, mais ne garantissent pas à eux seuls la correction du code généré. Les tests, la revue de conception et la validation des besoins métier restent nécessaires.
 
 ```mermaid
 flowchart TD
@@ -108,11 +106,9 @@ flowchart TD
     style D fill:#f9f,stroke:#333,stroke-width:2px
 ```
 
-Au lieu d'ordonner à l'IA de "créer le système entier", déléguer l'implémentation à l'IA en la limitant à l'intérieur des "contextes bornés" définis par des humains. Ceci deviendra le paradigme fondamental du développement logiciel à l'avenir.
+Limiter une tâche confiée à l’IA à un contexte délimité et à des besoins clairs peut être utile dans certains cas. Cette approche doit convenir au système et à l’équipe, et les résultats doivent être vérifiés ; ce n’est pas une règle universelle de développement logiciel.
 
 ---
-
-## 4. Compétence humaine n°3 : Conception de l'architecture des systèmes distribués et mise à l'échelle
 
 La conception de systèmes distribués exige d’examiner les interactions entre pannes partielles, partitions, nouvelles tentatives et cohérence des données. Les outils d’IA peuvent aider à l’analyse et à l’implémentation, mais leurs résultats doivent être vérifiés au regard des exigences du système.
 
