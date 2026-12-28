@@ -1,6 +1,5 @@
 ---
-title: 'Hugoのテーマカスタマイズ：Tailwind CSSを導入する方法'
-date: "2026-09-24T19:44:38+09:00"
+HugoはGo製の静的サイトジェネレーターで、Tailwind CSSはユーティリティクラスからCSSを構成するフレームワークです。組み合わせると静的サイトのスタイルをビルド時に生成できます。実際のビルド時間はページ数、テンプレート、画像処理、依存関係、実行環境によって変わります。
 slug: 'hugo-tailwind-css-customization-guide'
 date: '2026-09-13T03:00:00+09:00'
 image: 'img/eyecatch.jpg'
@@ -12,14 +11,13 @@ tags: ["Hugo", "Tailwind CSS", "CSS", "Frontend"]
 
 # はじめに：静的サイトジェネレーターHugoとTailwind CSSの強力なシナジー
 
-現代のWebフロントエンド開発において、パフォーマンスと開発体験（DX：Developer Experience）の両立は、あらゆるプロジェクトにおいて最重要課題の一つです。静的サイトジェネレーター（SSG）の中で世界最速クラスのビルドスピードを誇る **Hugo** と、ユーティリティファーストという革新的なパラダイムを持ち込んだ **Tailwind CSS** を組み合わせることは、この課題に対する一つの究極の解答と言えます。
+HugoはGo製の静的サイトジェネレーターで、Tailwind CSSはユーティリティクラスからCSSを構成するフレームワークです。組み合わせると静的サイトのスタイルをビルド時に生成できます。実際のビルド時間はページ数、テンプレート、画像処理、依存関係、実行環境によって変わります。
 
-Hugoは[Go](https://kenji.blog/p/programming-languages-history-paradigm-evolution/)言語で記述されており、数千ページのサイトであってもわずか数秒、あるいはミリ秒単位でビルドを完了させる驚異的なパフォーマンスを持っています。一方、Tailwind CSSは事前に定義された無数のユーティリティクラス（`flex`, `text-center`, `mt-4`など）をHTMLに直接記述していくことで、CSSファイルとHTMLファイルの間を往復するコンテキストスイッチを無くし、デザインのイテレーションを高速化します。
+Hugoは[Go](https://kenji.blog/p/programming-languages-history-paradigm-evolution/)で書かれており、大規模なサイトを高速にビルドできる場合があります。ただし、実際の所要時間はサイト構成や実行環境によって変わるため、ページ数だけから秒数やミリ秒単位のビルドを断定できません。Tailwind CSSではユーティリティクラス（`flex`, `text-center`, `mt-4`など）をHTMLに直接記述でき、CSSファイルとの往復を減らしてデザインの反復を進めやすくします。
 
 本記事では、HugoのテーマにTailwind CSSを導入し、さらにPostCSSを用いた高度なアセット[パイプライン](https://kenji.blog/p/cicd-pipeline-github-actions-best-practices/)（Hugo Pipes）を構築する手順を、アーキテクチャの根幹から数学的な[パフォーマンス最適化](https://kenji.blog/p/web-vitals-frontend-performance-optimization-lcp-fid-cls/)の観点に至るまで、徹底的にかつ詳細に解説します。
 
 ---
-
 ## 1. ユーティリティファーストCSSとコンポーネント指向の変遷
 
 Tailwind CSSの導入手順に入る前に、なぜ私たちがTailwind CSSを使うべきなのか、その背景にあるCSS設計思想の歴史と進化について深く理解しておくことは非常に有益です。
@@ -56,8 +54,7 @@ Tailwind CSSの導入手順に入る前に、なぜ私たちがTailwind CSSを�
 
 1. **名前付けの枯渇と疲労**: 似たようなコンポーネントを作るたびに、新しいクラス名を考えなければなりません（例：`card-news`, `card-featured`など）。
 2. **CSSの肥大化**: 新しい機能を追加するたびにCSSの行数が増え続け、一度書かれたCSSは「どこで使われているか分からない」という恐怖から削除されることが少なくなり、デッドコードが蓄積していきます。
-3. **コンテキストスイッチ**: HTMLの構造とCSSのスタイルを別々のファイルで管理するため、エディタ上でタブを行き来する回数が指数関数的に増加します。
-
+3. **ファイル切り替え**: HTMLとCSSを別々に管理すると編集時にファイルを行き来する場合があります。負担はプロジェクトの規模と作業方法によって異なります。
 ### Tailwind CSSによるパラダイムシフト
 Tailwind CSSは、これらの問題を「ユーティリティクラスの組み合わせ」というアプローチで解決します。上記のカードコンポーネントは、Tailwind CSSを使用すると以下のようになります。
 
@@ -71,138 +68,77 @@ Tailwind CSSは、これらの問題を「ユーティリティクラスの組�
 </div>
 ```
 
-クラス名自体がスタイルの具体的な値（`p-6`は`padding: 1.5rem;`など）を表しているため、HTMLを見るだけで最終的なレンダリング結果を予測できます。さらに、TailwindのJIT（Just-In-Time）コンパイラによって、実際に使用されたクラスのみが本番用のCSSファイルに抽出されるため、CSSのファイルサイズは極限まで小さくなります。
+Tailwind v4は登録されたソースをスキャンし、候補となるクラスのCSSを生成します。クラス名を文字列の一部から動的に組み立てると検出されない場合があります。
 
 ---
 
 ## 2. Hugo PipesとPostCSSのアーキテクチャ
 
-HugoにTailwind CSSを統合するためには、 **Hugo Pipes** と呼ばれるアセット処理[パイプライン](https://kenji.blog/p/cicd-pipeline-github-actions-best-practices/)を理解する必要があります。Hugo Pipesは、Sass/SCSSのコンパイル、JavaScriptのバンドルとMinify、そして今回使用する **PostCSS** の実行など、アセットに関するあらゆる処理をHugo内部で完結させる強力な機能です。
-
-PostCSSは、JavaScriptプラグインを使用してCSSを変換するためのツールです。Tailwind CSS自体も、実はPostCSSのプラグインとして動作しています。
-
-### PostCSSによるAST（抽象構文木）変換メカニズム
-
-PostCSSがどのようにCSSを処理しているのかを理解することは、トラブルシューティングの際に大いに役立ちます。以下のMermaid図は、PostCSSがCSSファイルを読み込み、プラグインを通じて変換し、最終的なCSSを出力するまでのパイプラインを示しています。
+Hugo Pipesは`resources.PostCSS`を使ってPostCSSプラグインを実行し、CSSをHugoのアセット処理に組み込めます。Tailwind CSS v4ではPostCSSプラグインが`@tailwindcss/postcss`パッケージに分かれています。Tailwindは指定したソースからクラス候補を検出し、使われるユーティリティCSSを生成します。v4はimport処理とベンダープレフィックスも扱います。
 
 ```mermaid
 flowchart TD
-    A["Raw CSS (styles.css)"] -->|"Parser"| B["AST (Abstract Syntax Tree)"]
-    B --> C["Plugin 1: Tailwind CSS"]
-    C --> D["Plugin 2: Autoprefixer"]
-    D --> E["Plugin N: cssnano"]
-    E -->|"Stringifier"| F["Compiled & Optimized CSS"]
+    A["CSS source"] --> B["PostCSS parser"]
+    B --> C["@tailwindcss/postcss v4"]
+    C --> D["Scan registered sources"]
+    D --> E["Generate utility CSS"]
+    E --> F["Import handling and vendor prefixes"]
+    F --> G["Compiled CSS"]
 ```
-
-1. **Parser（パーサー）**: 入力された生のCSS文字列を解析し、プログラムで操作可能なデータ構造であるAST（抽象構文木）に変換します。
-2. **Plugins（プラグイン群）**:
-   - **Tailwind CSS**: テンプレートファイル（HTMLやMarkdown）をスキャンし、使用されているユーティリティクラスをAST上にノードとして追加します。また、`@tailwind`ディレクティブを展開します。
-   - **Autoprefixer**: `Can I Use`のデータベースを参照し、必要に応じてベンダープレフィックス（`-webkit-`, `-moz-`など）をASTのプロパティに追加します。
-3. **Stringifier（ストリンギファイア）**: 変換が完了したASTを、再びブラウザが解釈可能なCSS文字列に変換して出力します。
-
----
 
 ## 3. 環境構築と前提条件
 
-それでは、実際の導入手順に入っていきましょう。まずは必要なソフトウェアがインストールされているか確認します。
+### 前提条件
 
-### 必須要件
+PostCSSパイプラインには現在のHugo標準版、Node.js（LTS推奨）、npmを使います。Extended版はPostCSSの必須条件ではありません。Sass/SCSSを使う場合は、利用中のHugo版の要件を確認してください。
 
-1. **Hugo Extended Version**:
-   通常のHugoではなく、Sass/SCSS処理機能やネイティブでのPostCSS連携機能が含まれた **Extended版** が必須です。ターミナルで以下のコマンドを実行し、バージョン情報に`extended`という文字列が含まれていることを確認してください。
+### npmパッケージ
 
-   ```bash
-   hugo version
-   # 期待される出力例:
-   # hugo v0.121.2-4146... windows/amd64 BuildDate=... VendorInfo=gohugoio +extended
-   ```
+プロジェクトルート（`hugo.toml`と同じ階層）で初期化し、Tailwind v4のPostCSSプラグインとHugoが起動するCLIを開発依存に追加します。
 
-2. **Node.jsとnpm**:
-   Tailwind CSSやPostCSSなどの依存パッケージはNode.js上で動作します。Node.js（LTS版推奨）がインストールされていることを確認します。
-
-   ```bash
-   node -v
-   npm -v
-   ```
-
-### npmパッケージのインストール
-
-プロジェクトのルートディレクトリ（Hugoの設定ファイル`hugo.toml`がある階層）でnpmを初期化し、必要なパッケージをインストールします。
+Tailwind CSS v4は新しいCSS機能を利用します。対象ブラウザーのサポート範囲を導入前に確認してください。
 
 ```bash
-# package.jsonの生成
+hugo version
+node -v
+npm -v
 npm init -y
-
-# 開発依存パッケージとしてTailwind CSS, PostCSS, Autoprefixerをインストール
-npm install -D tailwindcss postcss postcss-cli autoprefixer
+npm install -D tailwindcss @tailwindcss/postcss postcss postcss-cli
 ```
-
-> [!IMPORTANT]
-> `postcss-cli`がインストールされていないと、Hugo内部からPostCSSを呼び出す際にエラーが発生する場合があります。Hugo Pipesは内部的に`postcss-cli`を使用するため、必ずインストールしておきましょう。
-
----
 
 ## 4. 設定ファイルの構築（PostCSS & Tailwind CSS）
 
-パッケージのインストールが完了したら、プロジェクトの挙動を制御する2つの重要な設定ファイルを作成します。プロジェクトのルートディレクトリに配置してください。
+### PostCSSとCSSの設定
 
-### tailwind.config.js の作成
+Tailwind v4は`tailwind.config.js`を自動では読み込みません。この例ではCSSの`@source`でHugoのMarkdown、レイアウト、テーマテンプレートを明示します。パスはCSSファイルからの相対パスです。動的な文字列連結で生成するクラスは検出されないため、完全なクラス名を記述するか、必要なソースを明示してください。
 
-ターミナルで以下のコマンドを実行すると、デフォルトの設定ファイルが生成されます。
+**File: `assets/css/main.css`**
 
-```bash
-npx tailwindcss init
-```
+```css
+@import "tailwindcss" source(none);
 
-生成された `tailwind.config.js` をエディタで開き、`content` プロパティを設定します。ここは非常に重要です。Tailwindはここで指定されたパスのファイルを解析し、使用されているクラスを抽出します。Hugoのプロジェクト構造に合わせて、レイアウトファイルやコンテンツファイルを正確に指定します。
+/* Paths are relative to assets/css/main.css. */
+@source "../../content";
+@source "../../layouts";
+@source "../../themes";
+@source "../../assets";
 
-```javascript
-/** @type {import('tailwindcss').Config} */
-module.exports = {
-  // Hugoのディレクトリ構造に合わせてスキャン対象を指定
-  content: [
-    "./content/**/*.md",
-    "./content/**/*.html",
-    "./layouts/**/*.html",
-    "./assets/**/*.js",
-    // もしテーマを使用している場合は、テーマのディレクトリも含める必要があります
-    // "./themes/my-theme/layouts/**/*.html",
-  ],
-  theme: {
-    extend: {
-      // カスタムカラーやフォントの拡張をここで行います
-      colors: {
-        'brand-primary': '#3490dc',
-        'brand-secondary': '#ffed4a',
-      },
-      fontFamily: {
-        'sans': ['Helvetica Neue', 'Arial', 'Hiragino Kaku Gothic ProN', 'Meiryo', 'sans-serif'],
-      }
-    },
-  },
-  plugins: [
-    // 必要に応じて公式プラグインを追加（例：Typographyプラグイン）
-    // require('@tailwindcss/typography'),
-  ],
-}
-```
-
-### postcss.config.js の作成
-
-次に、PostCSSがどのプラグインをどの順番で実行するかを定義する `postcss.config.js` をプロジェクトルートに作成します。
-
-```javascript
-module.exports = {
-  plugins: {
-    tailwindcss: {},
-    autoprefixer: {},
+@layer components {
+  .btn-primary {
+    @apply rounded bg-blue-600 px-4 py-2 font-bold text-white transition-colors hover:bg-blue-700;
   }
 }
 ```
 
-この設定により、HugoがPostCSSを呼び出した際、まずTailwind CSSの処理が行われ、その後にAutoprefixerによるベンダープレフィックスの付与が行われるようになります。
+**File: `postcss.config.js`**
 
----
+```javascript
+module.exports = {
+  plugins: {
+    "@tailwindcss/postcss": {},
+  },
+};
+```
 
 ## 5. HugoでのCSSアセット[パイプライン](https://kenji.blog/p/cicd-pipeline-github-actions-best-practices/)の構築
 
@@ -215,20 +151,17 @@ module.exports = {
 **ファイルパス: `assets/css/main.css`**
 
 ```css
-/* Tailwindのベーススタイル（リセットCSS等）の読み込み */
-@tailwind base;
+@import "tailwindcss" source(none);
 
-/* コンポーネントクラスの読み込み */
-@tailwind components;
+/* Paths are relative to assets/css/main.css. */
+@source "../../content";
+@source "../../layouts";
+@source "../../themes";
+@source "../../assets";
 
-/* ユーティリティクラスの読み込み */
-@tailwind utilities;
-
-/* 独自のカスタムCSSが必要な場合はここに追記可能ですが、
-   可能な限りtailwind.config.jsのextendで対応することを推奨します */
 @layer components {
   .btn-primary {
-    @apply bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded transition-colors duration-300;
+    @apply rounded bg-blue-600 px-4 py-2 font-bold text-white transition-colors hover:bg-blue-700;
   }
 }
 ```
@@ -248,9 +181,8 @@ module.exports = {
   <!-- assets/css/main.css を取得 -->
   {{ $css := resources.Get "css/main.css" }}
 
-  <!-- PostCSSのオプション定義 -->
-  {{ $options := dict "inlineImports" true }}
-  {{ $css = $css | resources.PostCSS $options }}
+  <!-- Process CSS with PostCSS -->
+  {{ $css = $css | resources.PostCSS }}
 
   <!-- 本番環境（Production）向けのアセット最適化パイプライン -->
   {{ if hugo.IsProduction }}
@@ -273,59 +205,29 @@ module.exports = {
 
 ```mermaid
 flowchart TD
-    A["assets/css/main.css"] -->|"resources.Get"| B["Hugo Memory Space"]
-    B -->|"resources.PostCSS"| C["PostCSS + Tailwind JIT Process"]
-    C --> D{"hugo.IsProduction ?"}
-    D -- Yes (本番環境) --> E["minify (空白・改行削除)"]
-    E --> F["fingerprint (ハッシュ計算)"]
-    F --> G["public/css/main.[hash].css (SRI付き)"]
-    D -- No (開発環境) --> H["public/css/main.css"]
+    A["assets/css/main.css"] --> B["Hugo resources.PostCSS"]
+    B --> C["Tailwind CSS v4 plugin"]
+    C --> D["Scan registered sources"]
+    D --> E["Generate utility CSS"]
+    E --> F["Minify and fingerprint in production"]
 ```
 
 1. **`resources.Get`**: `assets`ディレクトリ内の指定されたファイルを探し、メモリ上のリソースオブジェクトとしてロードします。
-2. **`resources.PostCSS`**: プロジェクトルートの`postcss.config.js`を参照し、CSSソースコードに対してTailwind CSSとAutoprefixerの処理を適用します。開発環境（`hugo server`）ではJITモードが働き、ファイル変更時に必要なクラスだけを高速に生成します。
+2. **`resources.PostCSS`**: HugoがプロジェクトルートのPostCSS設定を読み、`@tailwindcss/postcss`でソースをスキャンしてCSSを生成します。Tailwind v4ではimport処理とベンダープレフィックスが統合されているため、Autoprefixerは別途不要です。
 3. **`minify`**: 本番環境のビルド時（`hugo --environment production`など）に、不要な空白やコメントを削除し、ファイルサイズを最小化します。
 4. **`fingerprint`**: ファイルのコンテンツに基づいてSHAハッシュを計算し、ファイル名に付与します（例：`main.ab12cd...css`）。これにより、ブラウザの強力なキャッシュを利用しつつ、CSS更新時には確実に新しいファイルを読み込ませる「キャッシュバスティング」が実現します。
 5. **`integrity`**: Fingerprintによって計算されたハッシュ値を用いて、CDN等からの改ざんを防ぐSRI属性を出力します。
 
 ---
-
 ## 6. CSS最適化における数学的パフォーマンス分析
 
-Tailwind CSSを導入する最大のメリットの一つは、配信されるCSSファイルサイズの極小化です。これがウェブパフォーマンス（特にFirst Contentful [Paint](https://kenji.blog/p/browser-rendering-mechanism-dom-paint/): FCP）にどのような影響を与えるのか、数学的なモデルを用いて定量的に分析してみましょう。
+Tailwind CSSは検出されたクラス候補からCSSを生成しますが、配信CSSのサイズに一律の削減率やKB値はありません。テーマ、カスタムCSS、プラグイン、スキャン対象、使用クラスで変わります。
 
-### CSSファイルサイズの削減モデル
+簡易モデルとして、圧縮後の転送サイズを次のように表せます。圧縮率は実際のCSSとサーバー設定で測定してください。
 
-従来のCSSフレームワーク（Bootstrapなど）では、使用していないスタイルも含めて全量がロードされるため、ファイルサイズ $S_{original}$ は大きくなりがちです（約150KB〜200KB）。
-Tailwind CSSのJITコンパイラによる不要クラスのパージ（Purge）適用後のサイズを $S_{purged}$ とすると、削減率 $R_{purge}$ を用いて次のように表せます。
+$$ S_{wire} \approx S_{css} \times (1 - R_{compress}) $$
 
-$$
-S_{purged} = S_{original} \times (1 - R_{purge})
-$$
-
-典型的なプロジェクトでは、$R_{purge}$ は $0.9$ (90%削減) 近くに達し、$S_{purged}$ はわずか10KB〜20KB程度に収まります。
-
-さらに、配信時にはサーバー側でBrotliやGzipによる圧縮が行われます。圧縮率を $R_{compress}$（通常0.7〜0.8程度）とすると、ネットワークを流れる最終的なペイロードサイズ $S_{final}$ は以下の式で計算されます。
-
-$$
-S_{final} = S_{purged} \times (1 - R_{compress})
-$$
-
-### クリティカルレンダリングパスとネットワーク遅延
-
-ブラウザが画面に最初のコンテンツを描画するまでの時間（FCP）は、HTMLのダウンロード時間、CSSのダウンロード時間、そしてレンダリング時間の合計で近似できます。
-
-$$
-T_{FCP} \approx RTT + \frac{S_{HTML}}{BW} + RTT + \frac{S_{final}}{BW} + T_{render}
-$$
-
-ここで、
-- $RTT$ : Round Trip Time（サーバーとの往復通信遅延時間）
-- $BW$ : ネットワーク帯域幅（Bandwidth）
-
-モバイル回線など $BW$ が狭く、$RTT$ が大きい（遅延が大きい）環境において、$S_{final}$ を数キロバイト単位まで削ぎ落とすことができるTailwind CSSのアプローチは、$\frac{S_{final}}{BW}$ の項を極限までゼロに近づけ、驚異的なスコア（Google PageSpeed Insights等）を叩き出す原動力となります。
-
----
+First Contentful Paint（FCP）は、HTMLとレンダリングを妨げるCSSの取得、CSSの解析、描画などのクリティカルパスに左右されます。HTTP/2・HTTP/3、接続再利用、キャッシュ、CSSの読み込み方、端末も関係するため、単純なRTTの足し算では正確に表せません。CSS削減がFCPを助けるのは、CSS転送が実際のボトルネックである場合です。実サイトでCSSサイズとCore Web Vitalsを測定してください。
 
 ## 7. 開発サーバーの起動とホットリロードの確認
 
@@ -346,16 +248,14 @@ Markdownのコンテンツファイルや、Hugoのテンプレート（`layouts
 </div>
 ```
 
-ファイルを保存した瞬間、Hugoの強力なファイルウォッチャーとTailwindのJITコンパイラが連携し、ミリ秒単位でCSSが再構築され、ブラウザが自動的にリロードされる（ホットリロード）快感を味わうことができるはずです。
+保存後、HugoとPostCSSが変更を検出してCSSを再生成し、開発サーバーがブラウザーへ更新を通知します。再構築時間は監視対象、プラグイン、環境により異なり、ミリ秒や即時反映を保証するものではありません。
 
 ### トラブルシューティング：スタイルが反映されない場合
 
 もし変更が反映されない場合は、以下のポイントをチェックしてください。
 
-1. **`tailwind.config.js` の `content` パス設定**
-   スキャン対象のファイルパスが間違っていると、Tailwindはそのファイル内で使われているクラスを検知できず、CSSに出力しません。特にテーマを使用している場合、テーマディレクトリのパスが漏れていないか確認してください。
-2. **PostCSSエラー**
-   ターミナルのHugoサーバーのログに `Error: failed to transform resource: PostCSS not found` といったエラーが出ている場合、`npm install` が正しく実行されていないか、`postcss-cli` が不足している可能性があります。
+1. **Tailwind v4のソース検出**: `assets/css/main.css`からの`@source`相対パス、テーマのパス、完全なクラス名がソース内にあるかを確認します。
+2. **PostCSSエラー**: `postcss-cli`と`@tailwindcss/postcss`がインストールされ、プロジェクトルートの`postcss.config.js`が有効か確認します。
 3. **Hugoのキャッシュクリア**
    まれにHugoのキャッシュが原因で古いCSSが残ることがあります。サーバーを停止し、`hugo server --ignoreCache` で起動するか、OSの一時ディレクトリ（`/tmp/hugo_cache/` など）を削除してみてください。
 
@@ -363,56 +263,29 @@ Markdownのコンテンツファイルや、Hugoのテンプレート（`layouts
 
 ## 8. 本番環境向けビルドとさらなる高度化
 
-サイトを本番サーバー（Netlify, Vercel, GitHub Pages, Cloudflare Pagesなど）にデプロイする際は、環境変数を設定して本番用の最適化[パイプライン](https://kenji.blog/p/cicd-pipeline-github-actions-best-practices/)を走らせる必要があります。
+本番用CSSを生成するには、`hugo --minify --environment production`を実行します。Hugoの本番環境判定に`NODE_ENV`の設定は不要です。
 
-```bash
-# 本番ビルドコマンドの例
-NODE_ENV=production hugo --minify --environment production
-```
+### TypographyプラグインでMarkdownを装飾する
 
-`--environment production` フラグを付けることで、`head.html` 内の `{{ if hugo.IsProduction }}` ブ[ロック](https://kenji.blog/p/rdbms-transaction-acid-isolation-level-lock/)が実行され、CSSのMinify化とFingerprint付与が行われます。
+Markdownから生成された見出しや段落などにTypographyプラグインの既定スタイルを適用できます。Tailwind v4ではプラグインをCSSの`@plugin`ディレクティブで読み込みます。
 
-### Typographyプラグインを用いたMarkdownのスタイリング
-
-Hugoのようなブログやドキュメントサイトでは、Markdownから生成された純粋なHTML要素（`<h1>`, `<p>`, `<ul>`など）に直接クラスを付けることができません。このような場合に非常に役立つのが、Tailwind公式の **Typography プラグイン** です。
-
-1. プラグインのインストール
+1. インストール
    ```bash
    npm install -D @tailwindcss/typography
    ```
-
-2. `tailwind.config.js` に追加
-   ```javascript
-   module.exports = {
-     // ...
-     plugins: [
-       require('@tailwindcss/typography'),
-     ],
-   }
+2. `assets/css/main.css`に追加
+   ```css
+   @plugin "@tailwindcss/typography";
    ```
-
-3. テンプレートでの適用
-   記事の本文を出力する[コンテナ](https://kenji.blog/p/docker-container-namespace-cgroups-layers/)要素に `prose` クラス（およびお好みで色やサイズのバリアント）を付与するだけで、美しいデフォルトスタイルが適用されます。
-
+3. テンプレートで適用
    ```go-html-template
    <article class="prose prose-lg prose-blue mx-auto mt-10">
      {{ .Content }}
    </article>
    ```
 
-これにより、手書きで複雑なCSSセレクタ（`.article-content h2 { ... }`）を書く必要は一切なくなり、コンポーネントのモジュール性が完全に保たれます。
-
----
+`prose`はHTML要素にタイポグラフィ用のスタイルを適用するクラスです。実際の見た目はプラグインとテーマ設定に応じて調整してください。
 
 ## 9. まとめ：保守性の高いフロントエンドエコシステムの完成
 
-お疲れ様でした。これで、Hugoの超高速な静的サイト生成エンジンと、Tailwind CSSのモダンなスタイリング機能、そしてPostCSSの拡張性を備えた、完璧なWeb開発アセット[パイプライン](https://kenji.blog/p/cicd-pipeline-github-actions-best-practices/)が完成しました。
-
-このアーキテクチャの優れた点は、 **「設定は最初の一回だけで済む」** ということです。一度パイプラインを構築してしまえば、開発者はCSSファイルを開くことなく、直感的なユーティリティクラスをHTMLやMarkdownテンプレートに記述するだけで、複雑なUIを驚異的なスピードで組み上げていくことができます。
-
-また、出力されるCSSサイズが常に最小化されるため、Core [Web Vitals](https://kenji.blog/p/web-vitals-frontend-performance-optimization-lcp-fid-cls/)のスコア向上にも直結し、SEOの観点からも非常に有利に働きます。
-
-HugoとTailwind CSSの組み合わせは、個人の技術ブログから大規模な企業サイトまで、あらゆるプロジェクトにおいて「最良の選択肢」の一つであり続けるでしょう。ぜひ、この強力なツールチェーンを活用して、快適なWeb開発ライフを楽しんでください！
-
-
-
+Tailwind CSS v4はHugo PipesとPostCSSを通じて静的サイトのCSSを生成できます。導入時はPostCSSプラグイン、ソース検出、Hugoのリソース処理を同じバージョンに合わせて設定してください。生成CSSのサイズ、Core Web Vitals、開発時の再構築時間は環境で変わります。公開前にクラスの検出と表示を確認し、実サイトで計測してください。

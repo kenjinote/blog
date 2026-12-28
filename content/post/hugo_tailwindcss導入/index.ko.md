@@ -1,6 +1,5 @@
 ---
-title: 'Hugo 테마 커스터마이징: Tailwind CSS 도입 방법'
-date: "2026-09-24T19:44:38+09:00"
+Hugo는 Go 기반 정적 사이트 생성기이고 Tailwind CSS는 유틸리티 클래스로 스타일을 구성하는 프레임워크입니다. 빌드 시 스타일을 생성할 수 있으며 빌드 시간은 페이지, 템플릿, 이미지 처리, 의존성, 환경에 따라 달라집니다.
 slug: 'hugo-tailwind-css-customization-guide'
 date: '2026-09-13T03:00:00+09:00'
 image: 'img/eyecatch.jpg'
@@ -12,14 +11,13 @@ tags: ["Hugo", "Tailwind CSS", "CSS", "Frontend"]
 
 # 들어가며: 정적 사이트 생성기 Hugo와 Tailwind CSS의 강력한 시너지
 
-현대 웹 프론트엔드 개발에서 성능과 개발자 경험(DX: Developer Experience)의 양립은 모든 프로젝트에서 가장 중요한 과제 중 하나입니다. 정적 사이트 생성기(SSG) 중에서도 세계 최고 수준의 빌드 속도를 자랑하는 **Hugo** 와, 유틸리티 퍼스트라는 혁신적인 패러다임을 도입한 **Tailwind CSS** 를 결합하는 것은 이 과제에 대한 하나의 궁극적인 해답이라고 할 수 있습니다.
+Hugo는 Go 기반 정적 사이트 생성기이고 Tailwind CSS는 유틸리티 클래스로 스타일을 구성하는 프레임워크입니다. 빌드 시 스타일을 생성할 수 있으며 빌드 시간은 페이지, 템플릿, 이미지 처리, 의존성, 환경에 따라 달라집니다.
 
-Hugo는 [Go](https://kenji.blog/ko/p/programming-languages-history-paradigm-evolution/) 언어로 작성되어 있어, 수천 페이지의 사이트라도 단 몇 초 혹은 밀리초 단위로 빌드를 완료하는 경이로운 성능을 가지고 있습니다. 한편, Tailwind CSS는 사전에 정의된 무수히 많은 유틸리티 클래스(`flex`, `text-center`, `mt-4` 등)를 HTML에 직접 작성함으로써, CSS 파일과 HTML 파일 사이를 오가는 컨텍스트 스위칭을 없애고 디자인 이터레이션을 가속화합니다.
+Hugo는 [Go](https://kenji.blog/ko/p/programming-languages-history-paradigm-evolution/)로 작성되었으며 대규모 사이트를 빠르게 빌드할 수 있습니다. 다만 실제 빌드 시간은 사이트 구성과 빌드 환경에 따라 달라지므로 페이지 수만으로 몇 초 또는 밀리초 안에 끝난다고 단정할 수 없습니다. Tailwind CSS는 `flex`, `text-center`, `mt-4` 같은 유틸리티 클래스를 HTML에 직접 작성하게 해 CSS와 HTML 파일을 오가는 일을 줄이고 디자인 반복 작업을 쉽게 할 수 있습니다.
 
 본 기사에서는 Hugo 테마에 Tailwind CSS를 도입하고, 나아가 PostCSS를 이용한 고도화된 에셋 파이프라인(Hugo Pipes)을 구축하는 절차를 아키텍처의 근간부터 수학적인 성능 최적화 관점에 이르기까지 철저하고 상세하게 해설합니다.
 
 ---
-
 ## 1. 유틸리티 퍼스트 CSS와 컴포넌트 지향의 변천
 
 Tailwind CSS의 도입 절차에 들어가기 전에, 왜 우리가 Tailwind CSS를 사용해야 하는지, 그 배경에 있는 CSS 설계 사상의 역사와 진화에 대해 깊이 이해해 두는 것은 매우 유익합니다.
@@ -56,8 +54,7 @@ Tailwind CSS의 도입 절차에 들어가기 전에, 왜 우리가 Tailwind CSS
 
 1. **이름 짓기의 고갈과 피로**: 비슷한 컴포넌트를 만들 때마다 새로운 클래스명을 고민해야 합니다(예: `card-news`, `card-featured` 등).
 2. **CSS의 비대화**: 새로운 기능을 추가할 때마다 CSS의 줄 수가 계속 늘어나고, 한 번 작성된 CSS는 "어디서 사용되는지 모른다"는 두려움 때문에 삭제되는 일이 적어 데드 코드가 축적됩니다.
-3. **컨텍스트 스위칭**: HTML의 구조와 CSS의 스타일을 별도의 파일로 관리하기 때문에 에디터 상에서 탭을 오가는 횟수가 기하급수적으로 증가합니다.
-
+3. **파일 전환**: HTML과 CSS를 별도 파일로 관리하면 편집 중 파일을 오가야 할 수 있습니다. 부담은 프로젝트 규모와 작업 방식에 따라 달라집니다.
 ### Tailwind CSS에 의한 패러다임 시프트
 Tailwind CSS는 이러한 문제들을 '유틸리티 클래스의 조합'이라는 접근법으로 해결합니다. 위의 카드 컴포넌트는 Tailwind CSS를 사용하면 다음과 같이 됩니다.
 
@@ -71,138 +68,77 @@ Tailwind CSS는 이러한 문제들을 '유틸리티 클래스의 조합'이라�
 </div>
 ```
 
-클래스명 자체가 스타일의 구체적인 값(`p-6`는 `padding: 1.5rem;` 등)을 나타내고 있기 때문에, HTML을 보는 것만으로도 최종적인 렌더링 결과를 예측할 수 있습니다. 게다가 Tailwind의 JIT(Just-In-Time) 컴파일러에 의해 실제로 사용된 클래스만이 프로덕션용 CSS 파일로 추출되기 때문에 CSS의 파일 크기는 극한까지 작아집니다.
+Tailwind v4는 등록된 소스를 스캔해 감지된 클래스 후보의 CSS를 생성합니다. 문자열 조각으로 동적으로 조합한 클래스는 감지되지 않을 수 있습니다.
 
 ---
 
 ## 2. Hugo Pipes와 PostCSS의 아키텍처
 
-Hugo에 Tailwind CSS를 통합하기 위해서는 **Hugo Pipes** 라고 불리는 에셋 처리 파이프라인을 이해할 필요가 있습니다. Hugo Pipes는 Sass/SCSS 컴파일, JavaScript 번들링 및 Minify, 그리고 이번에 사용하는 **PostCSS** 실행 등 에셋과 관련된 모든 처리를 Hugo 내부에서 완결시키는 강력한 기능입니다.
-
-PostCSS는 JavaScript 플러그인을 사용하여 CSS를 변환하기 위한 도구입니다. Tailwind CSS 자체도 실은 PostCSS의 플러그인으로서 동작하고 있습니다.
-
-### PostCSS에 의한 AST(추상 구문 트리) 변환 메커니즘
-
-PostCSS가 어떻게 CSS를 처리하고 있는지를 이해하는 것은 트러블슈팅을 할 때 크게 도움이 됩니다. 다음의 Mermaid 다이어그램은 PostCSS가 CSS 파일을 읽어 들이고, 플러그인을 통해 변환하여 최종적인 CSS를 출력하기까지의 파이프라인을 보여줍니다.
+Hugo Pipes는 `resources.PostCSS`로 PostCSS 플러그인을 실행해 결과를 Hugo 자산 파이프라인에 포함할 수 있습니다. Tailwind CSS v4의 PostCSS 플러그인은 별도 패키지 `@tailwindcss/postcss`에 있습니다. Tailwind는 등록된 소스에서 클래스 후보를 감지하고 필요한 유틸리티 CSS를 생성합니다. v4는 import와 vendor prefix도 처리합니다.
 
 ```mermaid
 flowchart TD
-    A["원본 CSS (styles.css)"] -->|"Parser"| B["AST (추상 구문 트리)"]
-    B --> C["Plugin 1: Tailwind CSS"]
-    C --> D["Plugin 2: Autoprefixer"]
-    D --> E["Plugin N: cssnano"]
-    E -->|"Stringifier"| F["컴파일 및 최적화된 CSS"]
+    A["CSS source"] --> B["PostCSS parser"]
+    B --> C["@tailwindcss/postcss v4"]
+    C --> D["Scan registered sources"]
+    D --> E["Generate utility CSS"]
+    E --> F["Import handling and vendor prefixes"]
+    F --> G["Compiled CSS"]
 ```
-
-1. **Parser (파서)**: 입력된 원본 CSS 문자열을 분석하여, 프로그램으로 조작 가능한 데이터 구조인 AST(추상 구문 트리)로 변환합니다.
-2. **Plugins (플러그인들)**:
-   - **Tailwind CSS**: 템플릿 파일(HTML이나 Markdown)을 스캔하여, 사용되고 있는 유틸리티 클래스를 AST 상에 노드로 추가합니다. 또한 `@tailwind` 지시어를 전개합니다.
-   - **Autoprefixer**: `Can I Use` 데이터베이스를 참조하여, 필요에 따라 벤더 프리픽스(`-webkit-`, `-moz-` 등)를 AST의 속성에 추가합니다.
-3. **Stringifier (스트링기파이어)**: 변환이 완료된 AST를 다시 브라우저가 해석 가능한 CSS 문자열로 변환하여 출력합니다.
-
----
 
 ## 3. 환경 구축과 전제 조건
 
-그러면 실제 도입 절차로 들어가 보겠습니다. 먼저 필요한 소프트웨어가 설치되어 있는지 확인합니다.
+### 필수 조건
 
-### 필수 요건
+이 PostCSS 파이프라인에는 최신 Hugo standard 에디션, Node.js(LTS 권장), npm이면 충분합니다. PostCSS에 Hugo Extended는 필요하지 않습니다. Sass/SCSS를 사용한다면 Hugo 버전별 요구사항을 확인하세요.
 
-1. **Hugo Extended Version**:
-   일반적인 Hugo가 아닌, Sass/SCSS 처리 기능이나 네이티브 PostCSS 연동 기능이 포함된 **Extended 버전** 이 필수입니다. 터미널에서 다음 명령어를 실행하여 버전 정보에 `extended`라는 문자열이 포함되어 있는지 확인해 주세요.
+### npm 패키지
 
-   ```bash
-   hugo version
-   # 예상되는 출력 예시:
-   # hugo v0.121.2-4146... windows/amd64 BuildDate=... VendorInfo=gohugoio +extended
-   ```
+프로젝트 루트(`hugo.toml`과 같은 위치)에서 npm을 초기화하고 Tailwind v4 PostCSS 플러그인과 Hugo가 호출하는 CLI를 개발 의존성으로 설치합니다.
 
-2. **Node.js와 npm**:
-   Tailwind CSS나 PostCSS 등의 의존성 패키지는 Node.js 상에서 동작합니다. Node.js(LTS 버전 권장)가 설치되어 있는지 확인합니다.
-
-   ```bash
-   node -v
-   npm -v
-   ```
-
-### npm 패키지 설치
-
-프로젝트 루트 디렉토리(Hugo 설정 파일 `hugo.toml`이 있는 위치)에서 npm을 초기화하고, 필요한 패키지를 설치합니다.
+Tailwind CSS v4는 최신 CSS 기능을 사용합니다. 도입 전에 지원 브라우저 범위를 확인하세요.
 
 ```bash
-# package.json 생성
+hugo version
+node -v
+npm -v
 npm init -y
-
-# 개발 의존성 패키지로 Tailwind CSS, PostCSS, Autoprefixer 설치
-npm install -D tailwindcss postcss postcss-cli autoprefixer
+npm install -D tailwindcss @tailwindcss/postcss postcss postcss-cli
 ```
-
-> [!IMPORTANT]
-> `postcss-cli`가 설치되어 있지 않으면, Hugo 내부에서 PostCSS를 호출할 때 에러가 발생할 수 있습니다. Hugo Pipes는 내부적으로 `postcss-cli`를 사용하므로 반드시 설치해 두어야 합니다.
-
----
 
 ## 4. 설정 파일 구축 (PostCSS & Tailwind CSS)
 
-패키지 설치가 완료되면, 프로젝트의 동작을 제어할 2개의 중요한 설정 파일을 작성합니다. 프로젝트 루트 디렉토리에 배치해 주세요.
+### PostCSS 및 CSS 설정
 
-### tailwind.config.js 작성
+Tailwind v4는 `tailwind.config.js`를 자동으로 읽지 않습니다. 이 예제는 CSS `@source` 지시문으로 Hugo Markdown, 레이아웃, 테마 템플릿을 등록합니다. 경로는 CSS 파일 기준 상대 경로입니다. 문자열 조각을 이어 동적으로 만드는 클래스는 감지되지 않을 수 있으므로 완전한 클래스명을 쓰거나 소스를 명시적으로 등록하세요.
 
-터미널에서 다음 명령어를 실행하면 기본 설정 파일이 생성됩니다.
+**File: `assets/css/main.css`**
 
-```bash
-npx tailwindcss init
-```
+```css
+@import "tailwindcss" source(none);
 
-생성된 `tailwind.config.js`를 에디터로 열고, `content` 속성을 설정합니다. 이 부분은 매우 중요합니다. Tailwind는 여기서 지정된 경로의 파일을 분석하여 사용되고 있는 클래스를 추출합니다. Hugo의 프로젝트 구조에 맞춰 레이아웃 파일이나 콘텐츠 파일을 정확하게 지정합니다.
+/* Paths are relative to assets/css/main.css. */
+@source "../../content";
+@source "../../layouts";
+@source "../../themes";
+@source "../../assets";
 
-```javascript
-/** @type {import('tailwindcss').Config} */
-module.exports = {
-  // Hugo의 디렉토리 구조에 맞춰 스캔 대상을 지정
-  content: [
-    "./content/**/*.md",
-    "./content/**/*.html",
-    "./layouts/**/*.html",
-    "./assets/**/*.js",
-    // 테마를 사용하는 경우에는 테마의 디렉토리도 포함해야 합니다
-    // "./themes/my-theme/layouts/**/*.html",
-  ],
-  theme: {
-    extend: {
-      // 커스텀 색상이나 폰트 확장을 이곳에서 진행합니다
-      colors: {
-        'brand-primary': '#3490dc',
-        'brand-secondary': '#ffed4a',
-      },
-      fontFamily: {
-        'sans': ['Helvetica Neue', 'Arial', 'Hiragino Kaku Gothic ProN', 'Meiryo', 'sans-serif'],
-      }
-    },
-  },
-  plugins: [
-    // 필요에 따라 공식 플러그인 추가 (예: Typography 플러그인)
-    // require('@tailwindcss/typography'),
-  ],
-}
-```
-
-### postcss.config.js 작성
-
-다음으로, PostCSS가 어떤 플러그인을 어떤 순서로 실행할지를 정의하는 `postcss.config.js`를 프로젝트 루트에 작성합니다.
-
-```javascript
-module.exports = {
-  plugins: {
-    tailwindcss: {},
-    autoprefixer: {},
+@layer components {
+  .btn-primary {
+    @apply rounded bg-blue-600 px-4 py-2 font-bold text-white transition-colors hover:bg-blue-700;
   }
 }
 ```
 
-이 설정을 통해 Hugo가 PostCSS를 호출할 때, 먼저 Tailwind CSS 처리가 수행되고 그 다음에 Autoprefixer에 의한 벤더 프리픽스 부여가 진행됩니다.
+**File: `postcss.config.js`**
 
----
+```javascript
+module.exports = {
+  plugins: {
+    "@tailwindcss/postcss": {},
+  },
+};
+```
 
 ## 5. Hugo에서의 CSS 에셋 파이프라인 구축
 
@@ -215,20 +151,17 @@ module.exports = {
 **파일 경로: `assets/css/main.css`**
 
 ```css
-/* Tailwind의 기본 스타일(리셋 CSS 등) 불러오기 */
-@tailwind base;
+@import "tailwindcss" source(none);
 
-/* 컴포넌트 클래스 불러오기 */
-@tailwind components;
+/* Paths are relative to assets/css/main.css. */
+@source "../../content";
+@source "../../layouts";
+@source "../../themes";
+@source "../../assets";
 
-/* 유틸리티 클래스 불러오기 */
-@tailwind utilities;
-
-/* 독자적인 커스텀 CSS가 필요한 경우 여기에 추가할 수 있지만,
-   가능한 한 tailwind.config.js의 extend로 대응하는 것을 권장합니다 */
 @layer components {
   .btn-primary {
-    @apply bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded transition-colors duration-300;
+    @apply rounded bg-blue-600 px-4 py-2 font-bold text-white transition-colors hover:bg-blue-700;
   }
 }
 ```
@@ -248,9 +181,8 @@ module.exports = {
   <!-- assets/css/main.css 가져오기 -->
   {{ $css := resources.Get "css/main.css" }}
 
-  <!-- PostCSS의 옵션 정의 -->
-  {{ $options := dict "inlineImports" true }}
-  {{ $css = $css | resources.PostCSS $options }}
+  <!-- Process CSS with PostCSS -->
+  {{ $css = $css | resources.PostCSS }}
 
   <!-- 프로덕션 환경(Production)을 위한 에셋 최적화 파이프라인 -->
   {{ if hugo.IsProduction }}
@@ -273,59 +205,29 @@ module.exports = {
 
 ```mermaid
 flowchart TD
-    A["assets/css/main.css"] -->|"resources.Get"| B["Hugo 메모리 공간"]
-    B -->|"resources.PostCSS"| C["PostCSS + Tailwind JIT 처리"]
-    C --> D{"hugo.IsProduction ?"}
-    D -- Yes (프로덕션 환경) --> E["minify (공백·줄바꿈 삭제)"]
-    E --> F["fingerprint (해시 계산)"]
-    F --> G["public/css/main.[hash].css (SRI 포함)"]
-    D -- No (개발 환경) --> H["public/css/main.css"]
+    A["assets/css/main.css"] --> B["Hugo resources.PostCSS"]
+    B --> C["Tailwind CSS v4 plugin"]
+    C --> D["Scan registered sources"]
+    D --> E["Generate utility CSS"]
+    E --> F["Minify and fingerprint in production"]
 ```
 
 1. **`resources.Get`**: `assets` 디렉토리 내의 지정된 파일을 찾아 메모리 상의 리소스 객체로 로드합니다.
-2. **`resources.PostCSS`**: 프로젝트 루트의 `postcss.config.js`를 참조하여, CSS 소스 코드에 Tailwind CSS와 Autoprefixer 처리를 적용합니다. 개발 환경(`hugo server`)에서는 JIT 모드가 작동하여, 파일 변경 시 필요한 클래스만을 빠르게 생성합니다.
+2. **`resources.PostCSS`**: Hugo가 프로젝트 PostCSS 설정을 읽고 `@tailwindcss/postcss`로 소스를 스캔해 CSS를 생성합니다. Tailwind v4가 import와 vendor prefix를 처리하므로 Autoprefixer를 별도로 쓸 필요가 없습니다.
 3. **`minify`**: 프로덕션 환경 빌드 시(`hugo --environment production` 등)에 불필요한 공백이나 주석을 삭제하여 파일 크기를 최소화합니다.
 4. **`fingerprint`**: 파일의 내용에 기반하여 SHA 해시를 계산하고 파일명에 부여합니다(예: `main.ab12cd...css`). 이를 통해 브라우저의 강력한 캐시를 활용하면서 CSS 업데이트 시에는 확실하게 새로운 파일을 불러오게 하는 '캐시 버스팅'을 실현합니다.
 5. **`integrity`**: Fingerprint로 계산된 해시값을 사용하여 CDN 등에서의 위변조를 방지하는 SRI 속성을 출력합니다.
 
 ---
-
 ## 6. CSS 최적화에서의 수학적 성능 분석
 
-Tailwind CSS를 도입하는 가장 큰 장점 중 하나는 전송되는 CSS 파일 크기의 극소화입니다. 이것이 웹 성능(특히 First Contentful [Paint](https://kenji.blog/ko/p/browser-rendering-mechanism-dom-paint/): FCP)에 어떤 영향을 미치는지 수학적인 모델을 사용하여 정량적으로 분석해 보겠습니다.
+Tailwind는 감지된 클래스 후보를 바탕으로 CSS를 생성하지만, 보편적인 감소율이나 출력 크기는 없습니다. 결과는 테마, 사용자 CSS, 플러그인, 스캔 소스, 사용 클래스에 따라 달라집니다.
 
-### CSS 파일 크기 감소 모델
+단순 모델로 압축 후 전송 크기를 다음처럼 나타낼 수 있습니다. 실제 CSS와 서버 설정에서 압축률을 측정하세요.
 
-기존 CSS 프레임워크(Bootstrap 등)에서는 사용하지 않는 스타일까지 포함하여 전체가 로드되기 때문에 파일 크기 $S_{original}$이 커지기 쉽습니다(약 150KB〜200KB).
-Tailwind CSS의 JIT 컴파일러에 의한 불필요한 클래스 제거(Purge) 적용 후의 크기를 $S_{purged}$라고 하면, 감소율 $R_{purge}$를 사용하여 다음과 같이 나타낼 수 있습니다.
+$$ S_{wire} \approx S_{css} \times (1 - R_{compress}) $$
 
-$$
-S_{purged} = S_{original} \times (1 - R_{purge})
-$$
-
-일반적인 프로젝트에서 $R_{purge}$는 $0.9$(90% 감소) 가까이에 도달하며, $S_{purged}$는 불과 10KB〜20KB 정도 내에 머뭅니다.
-
-게다가 전송 시에는 서버 측에서 Brotli나 Gzip에 의한 압축이 이루어집니다. 압축률을 $R_{compress}$(통상적으로 약 0.7〜0.8)라고 하면 네트워크를 흐르는 최종 페이로드 크기 $S_{final}$은 다음 공식으로 계산됩니다.
-
-$$
-S_{final} = S_{purged} \times (1 - R_{compress})
-$$
-
-### 중요 렌더링 경로(Critical Rendering Path)와 네트워크 지연
-
-브라우저가 화면에 첫 콘텐츠를 그릴 때까지의 시간(FCP)은 HTML 다운로드 시간, CSS 다운로드 시간, 그리고 렌더링 시간의 합계로 근사할 수 있습니다.
-
-$$
-T_{FCP} \approx RTT + \frac{S_{HTML}}{BW} + RTT + \frac{S_{final}}{BW} + T_{render}
-$$
-
-여기서,
-- $RTT$: Round Trip Time (서버와의 왕복 통신 지연 시간)
-- $BW$: 네트워크 대역폭 (Bandwidth)
-
-모바일 환경 등 $BW$가 좁고 $RTT$가 큰(지연이 긴) 환경에서, $S_{final}$을 수 킬로바이트 단위까지 깎아낼 수 있는 Tailwind CSS의 접근 방식은 $\frac{S_{final}}{BW}$ 항을 극한까지 0에 가깝게 만들어, 경이로운 점수(Google PageSpeed Insights 등)를 내는 원동력이 됩니다.
-
----
+First Contentful Paint(FCP)는 HTML과 렌더링 차단 CSS 전달, CSS 파싱, 페인트 등 임계 경로에 좌우됩니다. HTTP/2·HTTP/3, 연결 재사용, 캐시, 스타일시트 로드, 기기도 영향을 주므로 RTT를 단순 합산하는 방식은 일반적으로 정확하지 않습니다. CSS 전송이 실제 병목일 때 CSS를 줄이면 FCP에 도움이 될 수 있습니다. 배포된 사이트에서 CSS 크기와 Core Web Vitals를 측정하세요.
 
 ## 7. 개발 서버 실행과 핫 리로드 확인
 
@@ -346,16 +248,14 @@ Markdown 콘텐츠 파일이나 Hugo 템플릿(`layouts/` 이하 파일)을 열�
 </div>
 ```
 
-파일을 저장하는 순간, Hugo의 강력한 파일 감시자와 Tailwind의 JIT 컴파일러가 연동하여 밀리초 단위로 CSS가 재구축되고, 브라우저가 자동으로 새로고침되는(핫 리로드) 쾌감을 맛볼 수 있을 것입니다.
+저장 후 Hugo와 PostCSS가 변경을 감지해 CSS를 다시 생성하고 개발 서버가 브라우저에 업데이트를 알릴 수 있습니다. 재생성 시간은 감시 파일, 플러그인, 환경에 따라 다르며 밀리초 또는 즉시 반영이 보장되지는 않습니다.
 
 ### 트러블슈팅: 스타일이 반영되지 않을 경우
 
 만약 변경 사항이 반영되지 않는다면 다음 사항들을 체크해 보세요.
 
-1. **`tailwind.config.js`의 `content` 경로 설정**
-   스캔 대상 파일 경로가 잘못되어 있으면 Tailwind는 해당 파일 내에서 사용 중인 클래스를 감지하지 못하여 CSS에 출력하지 않습니다. 특히 테마를 사용하는 경우 테마 디렉토리의 경로가 누락되지 않았는지 확인하세요.
-2. **PostCSS 에러**
-   터미널의 Hugo 서버 로그에 `Error: failed to transform resource: PostCSS not found` 같은 에러가 출력된다면, `npm install`이 제대로 실행되지 않았거나 `postcss-cli`가 부족할 가능성이 있습니다.
+1. **Tailwind v4 소스 감지**: `assets/css/main.css` 기준 `@source` 경로, 테마 경로, 스캔된 파일에 완전한 클래스명이 있는지 확인하세요.
+2. **PostCSS 오류**: `postcss-cli`와 `@tailwindcss/postcss` 설치 여부, 루트 `postcss.config.js`의 유효성을 확인하세요.
 3. **Hugo 캐시 삭제**
    드물게 Hugo의 캐시 문제로 오래된 CSS가 남는 경우가 있습니다. 서버를 끄고 `hugo server --ignoreCache`로 다시 실행하거나, OS의 임시 디렉토리(`/tmp/hugo_cache/` 등)를 삭제해 보세요.
 
@@ -363,56 +263,29 @@ Markdown 콘텐츠 파일이나 Hugo 템플릿(`layouts/` 이하 파일)을 열�
 
 ## 8. 프로덕션 환경용 빌드와 더욱 고도화된 설정
 
-사이트를 프로덕션 서버(Netlify, Vercel, GitHub Pages, Cloudflare Pages 등)에 배포할 때는, 환경 변수를 설정하여 프로덕션용 최적화 파이프라인을 실행해야 합니다.
+프로덕션 CSS를 만들려면 `hugo --minify --environment production`을 실행합니다. Hugo가 프로덕션 환경을 선택하는 데 `NODE_ENV`는 필요하지 않습니다.
 
-```bash
-# 프로덕션 빌드 명령어 예시
-NODE_ENV=production hugo --minify --environment production
-```
+### Typography 플러그인으로 Markdown 스타일링
 
-`--environment production` 플래그를 붙임으로써 `head.html` 안의 `{{ if hugo.IsProduction }}` 블록이 실행되며, CSS의 Minify화와 Fingerprint 부여가 수행됩니다.
+Typography 플러그인은 Markdown에서 생성된 제목, 문단 및 다른 HTML 요소에 기본 스타일을 적용할 수 있습니다. Tailwind v4에서는 CSS `@plugin` 지시문으로 플러그인을 불러옵니다.
 
-### Typography 플러그인을 활용한 Markdown 스타일링
-
-Hugo 같은 블로그나 문서 사이트에서는 Markdown에서 생성된 순수 HTML 요소(`<h1>`, `<p>`, `<ul>` 등)에 직접 클래스를 추가할 수 없습니다. 이러한 경우에 매우 유용한 것이 Tailwind 공식 **Typography 플러그인** 입니다.
-
-1. 플러그인 설치
+1. 설치
    ```bash
    npm install -D @tailwindcss/typography
    ```
-
-2. `tailwind.config.js`에 추가
-   ```javascript
-   module.exports = {
-     // ...
-     plugins: [
-       require('@tailwindcss/typography'),
-     ],
-   }
+2. `assets/css/main.css`에 추가
+   ```css
+   @plugin "@tailwindcss/typography";
    ```
-
 3. 템플릿에 적용
-   글 본문을 출력하는 컨테이너 요소에 `prose` 클래스(및 취향에 맞게 색상이나 크기의 변형)를 부여하는 것만으로 아름다운 기본 스타일이 적용됩니다.
-
    ```go-html-template
    <article class="prose prose-lg prose-blue mx-auto mt-10">
      {{ .Content }}
    </article>
    ```
 
-이것으로 손수 복잡한 CSS 선택자(`.article-content h2 { ... }`)를 작성할 필요가 전혀 없어지며, 컴포넌트의 모듈성이 완벽하게 유지됩니다.
-
----
+`prose` 클래스는 Markdown에서 생성된 HTML 요소에 스타일을 적용합니다. 사용하는 플러그인과 테마에 맞게 조정하세요.
 
 ## 9. 요약: 유지 보수성이 뛰어난 프론트엔드 생태계 완성
 
-수고하셨습니다. 이것으로 Hugo의 초고속 정적 사이트 생성 엔진과 Tailwind CSS의 모던한 스타일링 기능, 그리고 PostCSS의 확장성을 갖춘 완벽한 웹 개발 에셋 파이프라인이 완성되었습니다.
-
-이 아키텍처의 뛰어난 점은 **"설정은 처음 한 번으로 끝난다"** 는 것입니다. 한 번 파이프라인을 구축해 두면, 개발자는 CSS 파일을 열 필요 없이 직관적인 유틸리티 클래스를 HTML이나 Markdown 템플릿에 작성하는 것만으로 복잡한 UI를 놀라운 속도로 조립해 나갈 수 있습니다.
-
-또한 출력되는 CSS 크기가 항상 최소화되기 때문에 Core [Web Vitals](https://kenji.blog/ko/p/web-vitals-frontend-performance-optimization-lcp-fid-cls/) 점수 향상으로도 직결되며 SEO 관점에서도 매우 유리하게 작용합니다.
-
-Hugo와 Tailwind CSS의 조합은 개인 기술 블로그부터 대규모 기업 사이트까지 모든 프로젝트에서 '최고의 선택지' 중 하나로 계속 남을 것입니다. 부디 이 강력한 툴체인을 활용하여 쾌적한 웹 개발 라이프를 즐기시길 바랍니다!
-
-
-
+Tailwind CSS v4는 Hugo Pipes와 PostCSS를 통해 정적 사이트 CSS를 생성할 수 있습니다. PostCSS 플러그인, 소스 감지, Hugo 자산 파이프라인을 함께 맞춰 설정하세요. CSS 크기, Core Web Vitals, 개발 중 재빌드 시간은 프로젝트와 환경에 따라 달라집니다. 클래스 감지와 렌더링을 확인하고 배포된 사이트를 측정하세요.

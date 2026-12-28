@@ -249,8 +249,7 @@ jobs:
       - name: Setup Hugo
         uses: peaceiris/actions-hugo@v3.3.0
         with:
-          hugo-version: '0.160.1'
-          extended: true
+          hugo-version: '0.170.0'
       - name: Build
         run: hugo --minify
       - name: Upload artifact

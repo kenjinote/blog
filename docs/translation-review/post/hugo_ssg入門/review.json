@@ -5,8 +5,8 @@
     "post/hugo_ssg入門/index.ar.md": {
       "source": "post/hugo_ssg入門/index.md",
       "translation": "post/hugo_ssg入門/index.ar.md",
-      "sourceHash": "23aac151cf60cff8873817bd67e32bfa19c91c0dde6d01f15e800411a4bcd917",
-      "translationHash": "baebf1d0f43853bc31340408ffa5e645e3c2bb2d3dc36de026290203a1e9eca5",
+      "sourceHash": "ef0661009059442e4384b8a20031e05279584d6a9bc28006eae0feca3c76cb37",
+      "translationHash": "1398cb99606881a9af3811c7f840aaf1de999e86d691f3eaf72e84ce84003415",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -27,7 +27,7 @@
         },
         "code": {
           "status": "checked",
-          "note": "Updated the GitHub Pages workflow example to checkout@v6, configure-pages@v5, upload-pages-artifact@v4, deploy-pages@v4, and peaceiris/actions-hugo@v3.3.0 with a pinned Hugo version and scoped permissions. Workflow block is identical across all editions. It was not executed; other code blocks were not fully audited."
+          "note": "Updated the GitHub Pages workflow example to checkout@v6, configure-pages@v5, upload-pages-artifact@v4, deploy-pages@v4, and peaceiris/actions-hugo@v3.3.0 with Hugo v0.170.0 standard edition and scoped permissions; removed the obsolete Extended-edition input. Workflow block is identical across all editions. It was not executed; other code blocks were not fully audited."
         },
         "links": {
           "status": "checked",
@@ -67,14 +67,18 @@
         {
           "title": "Google: Core Web Vitals",
           "url": "https://developers.google.com/search/docs/appearance/core-web-vitals"
+        },
+        {
+          "title": "Hugo: Installation and editions",
+          "url": "https://gohugo.io/installation/linux/"
         }
       ]
     },
     "post/hugo_ssg入門/index.de.md": {
       "source": "post/hugo_ssg入門/index.md",
       "translation": "post/hugo_ssg入門/index.de.md",
-      "sourceHash": "23aac151cf60cff8873817bd67e32bfa19c91c0dde6d01f15e800411a4bcd917",
-      "translationHash": "2c03a67a2771404adb2231004d3f57aea6b69c717b119b7ecf37c98b2472b669",
+      "sourceHash": "ef0661009059442e4384b8a20031e05279584d6a9bc28006eae0feca3c76cb37",
+      "translationHash": "8223c1180a04c0c8671226164f94e817fda130fe1b567561416c4129aec1632d",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -95,7 +99,7 @@
         },
         "code": {
           "status": "checked",
-          "note": "Updated the GitHub Pages workflow example to checkout@v6, configure-pages@v5, upload-pages-artifact@v4, deploy-pages@v4, and peaceiris/actions-hugo@v3.3.0 with a pinned Hugo version and scoped permissions. Workflow block is identical across all editions. It was not executed; other code blocks were not fully audited."
+          "note": "Updated the GitHub Pages workflow example to checkout@v6, configure-pages@v5, upload-pages-artifact@v4, deploy-pages@v4, and peaceiris/actions-hugo@v3.3.0 with Hugo v0.170.0 standard edition and scoped permissions; removed the obsolete Extended-edition input. Workflow block is identical across all editions. It was not executed; other code blocks were not fully audited."
         },
         "links": {
           "status": "checked",
@@ -135,14 +139,18 @@
         {
           "title": "Google: Core Web Vitals",
           "url": "https://developers.google.com/search/docs/appearance/core-web-vitals"
+        },
+        {
+          "title": "Hugo: Installation and editions",
+          "url": "https://gohugo.io/installation/linux/"
         }
       ]
     },
     "post/hugo_ssg入門/index.en.md": {
       "source": "post/hugo_ssg入門/index.md",
       "translation": "post/hugo_ssg入門/index.en.md",
-      "sourceHash": "23aac151cf60cff8873817bd67e32bfa19c91c0dde6d01f15e800411a4bcd917",
-      "translationHash": "dd75a459ce8c61fc80c367a0234828f6a896f6c6adf3db54a4282ea276e02fb4",
+      "sourceHash": "ef0661009059442e4384b8a20031e05279584d6a9bc28006eae0feca3c76cb37",
+      "translationHash": "12cdfb3fa360e11044fa8269ab736befe5b9fe3d31a60add77560a744127fcf1",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -163,7 +171,7 @@
         },
         "code": {
           "status": "checked",
-          "note": "Updated the GitHub Pages workflow example to checkout@v6, configure-pages@v5, upload-pages-artifact@v4, deploy-pages@v4, and peaceiris/actions-hugo@v3.3.0 with a pinned Hugo version and scoped permissions. Workflow block is identical across all editions. It was not executed; other code blocks were not fully audited."
+          "note": "Updated the GitHub Pages workflow example to checkout@v6, configure-pages@v5, upload-pages-artifact@v4, deploy-pages@v4, and peaceiris/actions-hugo@v3.3.0 with Hugo v0.170.0 standard edition and scoped permissions; removed the obsolete Extended-edition input. Workflow block is identical across all editions. It was not executed; other code blocks were not fully audited."
         },
         "links": {
           "status": "checked",
@@ -203,14 +211,18 @@
         {
           "title": "Google: Core Web Vitals",
           "url": "https://developers.google.com/search/docs/appearance/core-web-vitals"
+        },
+        {
+          "title": "Hugo: Installation and editions",
+          "url": "https://gohugo.io/installation/linux/"
         }
       ]
     },
     "post/hugo_ssg入門/index.es.md": {
       "source": "post/hugo_ssg入門/index.md",
       "translation": "post/hugo_ssg入門/index.es.md",
-      "sourceHash": "23aac151cf60cff8873817bd67e32bfa19c91c0dde6d01f15e800411a4bcd917",
-      "translationHash": "5fc5535169b0eb3cc9f930ec3e6a10cd1114a26b9ad5ebc865b66ac2c84155c7",
+      "sourceHash": "ef0661009059442e4384b8a20031e05279584d6a9bc28006eae0feca3c76cb37",
+      "translationHash": "6d37729287c4e8b895e6f278390f5209742b92790af0591ef7839f0712a3d000",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -231,7 +243,7 @@
         },
         "code": {
           "status": "checked",
-          "note": "Updated the GitHub Pages workflow example to checkout@v6, configure-pages@v5, upload-pages-artifact@v4, deploy-pages@v4, and peaceiris/actions-hugo@v3.3.0 with a pinned Hugo version and scoped permissions. Workflow block is identical across all editions. It was not executed; other code blocks were not fully audited."
+          "note": "Updated the GitHub Pages workflow example to checkout@v6, configure-pages@v5, upload-pages-artifact@v4, deploy-pages@v4, and peaceiris/actions-hugo@v3.3.0 with Hugo v0.170.0 standard edition and scoped permissions; removed the obsolete Extended-edition input. Workflow block is identical across all editions. It was not executed; other code blocks were not fully audited."
         },
         "links": {
           "status": "checked",
@@ -271,14 +283,18 @@
         {
           "title": "Google: Core Web Vitals",
           "url": "https://developers.google.com/search/docs/appearance/core-web-vitals"
+        },
+        {
+          "title": "Hugo: Installation and editions",
+          "url": "https://gohugo.io/installation/linux/"
         }
       ]
     },
     "post/hugo_ssg入門/index.fr.md": {
       "source": "post/hugo_ssg入門/index.md",
       "translation": "post/hugo_ssg入門/index.fr.md",
-      "sourceHash": "23aac151cf60cff8873817bd67e32bfa19c91c0dde6d01f15e800411a4bcd917",
-      "translationHash": "5e3361af22a5de9a79207f2772e68ca3b56a951d0fd0643183472ba91f17e84e",
+      "sourceHash": "ef0661009059442e4384b8a20031e05279584d6a9bc28006eae0feca3c76cb37",
+      "translationHash": "de9b4dc8ffc5e01af4bbcfea6cd24e3d2f75da6ea495a6bce07a86ff2e89e786",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -299,7 +315,7 @@
         },
         "code": {
           "status": "checked",
-          "note": "Updated the GitHub Pages workflow example to checkout@v6, configure-pages@v5, upload-pages-artifact@v4, deploy-pages@v4, and peaceiris/actions-hugo@v3.3.0 with a pinned Hugo version and scoped permissions. Workflow block is identical across all editions. It was not executed; other code blocks were not fully audited."
+          "note": "Updated the GitHub Pages workflow example to checkout@v6, configure-pages@v5, upload-pages-artifact@v4, deploy-pages@v4, and peaceiris/actions-hugo@v3.3.0 with Hugo v0.170.0 standard edition and scoped permissions; removed the obsolete Extended-edition input. Workflow block is identical across all editions. It was not executed; other code blocks were not fully audited."
         },
         "links": {
           "status": "checked",
@@ -339,14 +355,18 @@
         {
           "title": "Google: Core Web Vitals",
           "url": "https://developers.google.com/search/docs/appearance/core-web-vitals"
+        },
+        {
+          "title": "Hugo: Installation and editions",
+          "url": "https://gohugo.io/installation/linux/"
         }
       ]
     },
     "post/hugo_ssg入門/index.hi.md": {
       "source": "post/hugo_ssg入門/index.md",
       "translation": "post/hugo_ssg入門/index.hi.md",
-      "sourceHash": "23aac151cf60cff8873817bd67e32bfa19c91c0dde6d01f15e800411a4bcd917",
-      "translationHash": "d5f9a9e053e76a6087ef95d28f195c3d37967215cf104ef8f8e135b917acc424",
+      "sourceHash": "ef0661009059442e4384b8a20031e05279584d6a9bc28006eae0feca3c76cb37",
+      "translationHash": "7f1113d7d0f3fe836da28b0d6f1c358992a9d007f4c6db66cee6e5ff50428448",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -367,7 +387,7 @@
         },
         "code": {
           "status": "checked",
-          "note": "Updated the GitHub Pages workflow example to checkout@v6, configure-pages@v5, upload-pages-artifact@v4, deploy-pages@v4, and peaceiris/actions-hugo@v3.3.0 with a pinned Hugo version and scoped permissions. Workflow block is identical across all editions. It was not executed; other code blocks were not fully audited."
+          "note": "Updated the GitHub Pages workflow example to checkout@v6, configure-pages@v5, upload-pages-artifact@v4, deploy-pages@v4, and peaceiris/actions-hugo@v3.3.0 with Hugo v0.170.0 standard edition and scoped permissions; removed the obsolete Extended-edition input. Workflow block is identical across all editions. It was not executed; other code blocks were not fully audited."
         },
         "links": {
           "status": "checked",
@@ -407,14 +427,18 @@
         {
           "title": "Google: Core Web Vitals",
           "url": "https://developers.google.com/search/docs/appearance/core-web-vitals"
+        },
+        {
+          "title": "Hugo: Installation and editions",
+          "url": "https://gohugo.io/installation/linux/"
         }
       ]
     },
     "post/hugo_ssg入門/index.id.md": {
       "source": "post/hugo_ssg入門/index.md",
       "translation": "post/hugo_ssg入門/index.id.md",
-      "sourceHash": "23aac151cf60cff8873817bd67e32bfa19c91c0dde6d01f15e800411a4bcd917",
-      "translationHash": "125a3e09250874620100fe2eed1bafd275be052d2bf64c6b8b70ecd7c6d6cd32",
+      "sourceHash": "ef0661009059442e4384b8a20031e05279584d6a9bc28006eae0feca3c76cb37",
+      "translationHash": "d6b8e3bf7a35e9f325b7a609623fbd24f03263bb6965776a0f46162ebe685a69",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -435,7 +459,7 @@
         },
         "code": {
           "status": "checked",
-          "note": "Updated the GitHub Pages workflow example to checkout@v6, configure-pages@v5, upload-pages-artifact@v4, deploy-pages@v4, and peaceiris/actions-hugo@v3.3.0 with a pinned Hugo version and scoped permissions. Workflow block is identical across all editions. It was not executed; other code blocks were not fully audited."
+          "note": "Updated the GitHub Pages workflow example to checkout@v6, configure-pages@v5, upload-pages-artifact@v4, deploy-pages@v4, and peaceiris/actions-hugo@v3.3.0 with Hugo v0.170.0 standard edition and scoped permissions; removed the obsolete Extended-edition input. Workflow block is identical across all editions. It was not executed; other code blocks were not fully audited."
         },
         "links": {
           "status": "checked",
@@ -475,14 +499,18 @@
         {
           "title": "Google: Core Web Vitals",
           "url": "https://developers.google.com/search/docs/appearance/core-web-vitals"
+        },
+        {
+          "title": "Hugo: Installation and editions",
+          "url": "https://gohugo.io/installation/linux/"
         }
       ]
     },
     "post/hugo_ssg入門/index.ko.md": {
       "source": "post/hugo_ssg入門/index.md",
       "translation": "post/hugo_ssg入門/index.ko.md",
-      "sourceHash": "23aac151cf60cff8873817bd67e32bfa19c91c0dde6d01f15e800411a4bcd917",
-      "translationHash": "2dd4d2d6c4f62b0919c31a34636bc543a9d3ff9d89a95a836e5e2d323d6d1809",
+      "sourceHash": "ef0661009059442e4384b8a20031e05279584d6a9bc28006eae0feca3c76cb37",
+      "translationHash": "0cf5e8f9d867f6bdc3555254f6b11ee83f9d60d8ad6984d6aa99b80471e5c8ab",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -503,7 +531,7 @@
         },
         "code": {
           "status": "checked",
-          "note": "Updated the GitHub Pages workflow example to checkout@v6, configure-pages@v5, upload-pages-artifact@v4, deploy-pages@v4, and peaceiris/actions-hugo@v3.3.0 with a pinned Hugo version and scoped permissions. Workflow block is identical across all editions. It was not executed; other code blocks were not fully audited."
+          "note": "Updated the GitHub Pages workflow example to checkout@v6, configure-pages@v5, upload-pages-artifact@v4, deploy-pages@v4, and peaceiris/actions-hugo@v3.3.0 with Hugo v0.170.0 standard edition and scoped permissions; removed the obsolete Extended-edition input. Workflow block is identical across all editions. It was not executed; other code blocks were not fully audited."
         },
         "links": {
           "status": "checked",
@@ -543,14 +571,18 @@
         {
           "title": "Google: Core Web Vitals",
           "url": "https://developers.google.com/search/docs/appearance/core-web-vitals"
+        },
+        {
+          "title": "Hugo: Installation and editions",
+          "url": "https://gohugo.io/installation/linux/"
         }
       ]
     },
     "post/hugo_ssg入門/index.pt.md": {
       "source": "post/hugo_ssg入門/index.md",
       "translation": "post/hugo_ssg入門/index.pt.md",
-      "sourceHash": "23aac151cf60cff8873817bd67e32bfa19c91c0dde6d01f15e800411a4bcd917",
-      "translationHash": "9c4bbc6e7c12f4b60a8ba7db8c852fff20a1c400d750646c81884c1264c9924b",
+      "sourceHash": "ef0661009059442e4384b8a20031e05279584d6a9bc28006eae0feca3c76cb37",
+      "translationHash": "ec6e271d74b5f412a8d43f8c573e28bb53fc16db1f5b2c476450617481cfae70",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -571,7 +603,7 @@
         },
         "code": {
           "status": "checked",
-          "note": "Updated the GitHub Pages workflow example to checkout@v6, configure-pages@v5, upload-pages-artifact@v4, deploy-pages@v4, and peaceiris/actions-hugo@v3.3.0 with a pinned Hugo version and scoped permissions. Workflow block is identical across all editions. It was not executed; other code blocks were not fully audited."
+          "note": "Updated the GitHub Pages workflow example to checkout@v6, configure-pages@v5, upload-pages-artifact@v4, deploy-pages@v4, and peaceiris/actions-hugo@v3.3.0 with Hugo v0.170.0 standard edition and scoped permissions; removed the obsolete Extended-edition input. Workflow block is identical across all editions. It was not executed; other code blocks were not fully audited."
         },
         "links": {
           "status": "checked",
@@ -611,14 +643,18 @@
         {
           "title": "Google: Core Web Vitals",
           "url": "https://developers.google.com/search/docs/appearance/core-web-vitals"
+        },
+        {
+          "title": "Hugo: Installation and editions",
+          "url": "https://gohugo.io/installation/linux/"
         }
       ]
     },
     "post/hugo_ssg入門/index.ru.md": {
       "source": "post/hugo_ssg入門/index.md",
       "translation": "post/hugo_ssg入門/index.ru.md",
-      "sourceHash": "23aac151cf60cff8873817bd67e32bfa19c91c0dde6d01f15e800411a4bcd917",
-      "translationHash": "83e28d9b48dbcd69d3c7fb842f7231f0ee1485a53632caaf3dcccbd3aef4fe6e",
+      "sourceHash": "ef0661009059442e4384b8a20031e05279584d6a9bc28006eae0feca3c76cb37",
+      "translationHash": "8c2922059b1abfeaaa4c9137026ec03c983ba180411f01dfff6b4b97ac2a1f57",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -639,7 +675,7 @@
         },
         "code": {
           "status": "checked",
-          "note": "Updated the GitHub Pages workflow example to checkout@v6, configure-pages@v5, upload-pages-artifact@v4, deploy-pages@v4, and peaceiris/actions-hugo@v3.3.0 with a pinned Hugo version and scoped permissions. Workflow block is identical across all editions. It was not executed; other code blocks were not fully audited."
+          "note": "Updated the GitHub Pages workflow example to checkout@v6, configure-pages@v5, upload-pages-artifact@v4, deploy-pages@v4, and peaceiris/actions-hugo@v3.3.0 with Hugo v0.170.0 standard edition and scoped permissions; removed the obsolete Extended-edition input. Workflow block is identical across all editions. It was not executed; other code blocks were not fully audited."
         },
         "links": {
           "status": "checked",
@@ -679,14 +715,18 @@
         {
           "title": "Google: Core Web Vitals",
           "url": "https://developers.google.com/search/docs/appearance/core-web-vitals"
+        },
+        {
+          "title": "Hugo: Installation and editions",
+          "url": "https://gohugo.io/installation/linux/"
         }
       ]
     },
     "post/hugo_ssg入門/index.zh-cn.md": {
       "source": "post/hugo_ssg入門/index.md",
       "translation": "post/hugo_ssg入門/index.zh-cn.md",
-      "sourceHash": "23aac151cf60cff8873817bd67e32bfa19c91c0dde6d01f15e800411a4bcd917",
-      "translationHash": "117f85ffe49aa0f1dfd9409de6221d512e24f72343bcd9516ff1fd6053f3561b",
+      "sourceHash": "ef0661009059442e4384b8a20031e05279584d6a9bc28006eae0feca3c76cb37",
+      "translationHash": "300e4f132dee0fb42be79d31f0819baa8b7e3bb997c5960dfd914f12a2415dde",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -707,7 +747,7 @@
         },
         "code": {
           "status": "checked",
-          "note": "Updated the GitHub Pages workflow example to checkout@v6, configure-pages@v5, upload-pages-artifact@v4, deploy-pages@v4, and peaceiris/actions-hugo@v3.3.0 with a pinned Hugo version and scoped permissions. Workflow block is identical across all editions. It was not executed; other code blocks were not fully audited."
+          "note": "Updated the GitHub Pages workflow example to checkout@v6, configure-pages@v5, upload-pages-artifact@v4, deploy-pages@v4, and peaceiris/actions-hugo@v3.3.0 with Hugo v0.170.0 standard edition and scoped permissions; removed the obsolete Extended-edition input. Workflow block is identical across all editions. It was not executed; other code blocks were not fully audited."
         },
         "links": {
           "status": "checked",
@@ -747,14 +787,18 @@
         {
           "title": "Google: Core Web Vitals",
           "url": "https://developers.google.com/search/docs/appearance/core-web-vitals"
+        },
+        {
+          "title": "Hugo: Installation and editions",
+          "url": "https://gohugo.io/installation/linux/"
         }
       ]
     },
     "post/hugo_ssg入門/index.zh-tw.md": {
       "source": "post/hugo_ssg入門/index.md",
       "translation": "post/hugo_ssg入門/index.zh-tw.md",
-      "sourceHash": "23aac151cf60cff8873817bd67e32bfa19c91c0dde6d01f15e800411a4bcd917",
-      "translationHash": "1fa556b16d73b773a65f2c319cd3d8e24e7f5b6fce5a2eebe999b9c139c394b3",
+      "sourceHash": "ef0661009059442e4384b8a20031e05279584d6a9bc28006eae0feca3c76cb37",
+      "translationHash": "40f1924810343af76f9c642ab89c22035508e8047a792b5b638f69aeec1983dd",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -775,7 +819,7 @@
         },
         "code": {
           "status": "checked",
-          "note": "Updated the GitHub Pages workflow example to checkout@v6, configure-pages@v5, upload-pages-artifact@v4, deploy-pages@v4, and peaceiris/actions-hugo@v3.3.0 with a pinned Hugo version and scoped permissions. Workflow block is identical across all editions. It was not executed; other code blocks were not fully audited."
+          "note": "Updated the GitHub Pages workflow example to checkout@v6, configure-pages@v5, upload-pages-artifact@v4, deploy-pages@v4, and peaceiris/actions-hugo@v3.3.0 with Hugo v0.170.0 standard edition and scoped permissions; removed the obsolete Extended-edition input. Workflow block is identical across all editions. It was not executed; other code blocks were not fully audited."
         },
         "links": {
           "status": "checked",
@@ -815,6 +859,10 @@
         {
           "title": "Google: Core Web Vitals",
           "url": "https://developers.google.com/search/docs/appearance/core-web-vitals"
+        },
+        {
+          "title": "Hugo: Installation and editions",
+          "url": "https://gohugo.io/installation/linux/"
         }
       ]
     }

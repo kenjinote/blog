@@ -1,6 +1,5 @@
 ---
-title: 'Hugo的主題自訂：導入Tailwind CSS的方法'
-date: "2026-09-24T19:44:38+09:00"
+Hugo 是以 Go 為基礎的靜態網站產生器，Tailwind CSS 透過工具類別組合樣式。兩者可在建置時產生樣式；建置時間取決於頁面數量、範本、圖片處理、相依套件與環境。
 slug: 'hugo-tailwind-css-customization-guide'
 date: '2026-09-13T03:00:00+09:00'
 image: 'img/eyecatch.jpg'
@@ -12,14 +11,13 @@ tags: ["Hugo", "Tailwind CSS", "CSS", "Frontend"]
 
 # 前言：靜態網站生成器Hugo與Tailwind CSS的強大協同效應
 
-在現代的Web前端開發中，兼顧效能與開發體驗（DX：Developer Experience）是所有專案中最重要的課題之一。將在靜態網站生成器（SSG）中擁有世界最快建置速度的 **Hugo** ，與引入了實用優先（Utility-First）這一革新典範的 **Tailwind CSS** 相結合，可以說是由此課題得出的一個終極解答。
+Hugo 是以 Go 為基礎的靜態網站產生器，Tailwind CSS 透過工具類別組合樣式。兩者可在建置時產生樣式；建置時間取決於頁面數量、範本、圖片處理、相依套件與環境。
 
-Hugo是使用[Go](https://kenji.blog/zh-tw/p/programming-languages-history-paradigm-evolution/)語言編寫的，即使是擁有數千個頁面的網站，也具備在短短幾秒，甚至毫秒級別內完成建置的驚人效能。另一方面，Tailwind CSS透過在HTML中直接寫入預先定義的無數個實用類別（例如：`flex`、`text-center`、`mt-4`等），消除了在CSS檔案與HTML檔案之間來回切換的上下文切換（Context Switch），從而加速了設計的迭代。
+Hugo 使用 [Go](https://kenji.blog/zh-tw/p/programming-languages-history-paradigm-evolution/) 撰寫，可以快速建置大型網站。不過，實際建置時間會因網站結構與建置環境而異，不能只憑頁面數量就斷言能在幾秒或幾毫秒內完成。Tailwind CSS 可將 `flex`、`text-center` 和 `mt-4` 等工具類別直接寫在 HTML 中，減少 CSS 與 HTML 檔案之間的切換，讓設計迭代更容易。
 
 本文將徹底且詳細地解說在Hugo主題中導入Tailwind CSS，並進一步使用PostCSS建立進階資源管道（Hugo Pipes）的步驟，內容涵蓋從架構的基礎到數學的效能最佳化觀點。
 
 ---
-
 ## 1. 實用優先CSS與元件導向的演變
 
 在進入Tailwind CSS的導入步驟之前，深入理解為什麼我們應該使用Tailwind CSS，以及其背景中的CSS設計思想歷史與演變，是非常有幫助的。
@@ -56,8 +54,7 @@ Hugo是使用[Go](https://kenji.blog/zh-tw/p/programming-languages-history-parad
 
 1. **命名枯竭與疲勞** ：每當製作類似的元件時，就必須思考新的類別名稱（例：`card-news`、`card-featured`等）。
 2. **CSS的肥大化** ：每當新增新功能時，CSS的行數就會持續增加，而一旦寫好的CSS因為害怕「不知道在哪裡被使用」，所以很少會被刪除，導致無效程式碼（Dead Code）不斷累積。
-3. **上下文切換** ：因為將HTML的結構與CSS的樣式分開在不同的檔案中管理，在編輯器上來回切換分頁的次數會呈指數級增加。
-
+3. **切換檔案**：HTML 和 CSS 分開管理時，編輯過程可能需要在檔案間切換。影響取決於專案規模和工作流程。
 ### Tailwind CSS帶來的典範轉移
 Tailwind CSS透過「實用類別的組合」這種方法來解決這些問題。如果使用Tailwind CSS，上述的卡片元件將會變成如下所示：
 
@@ -71,138 +68,77 @@ Tailwind CSS透過「實用類別的組合」這種方法來解決這些問題�
 </div>
 ```
 
-由於類別名稱本身就代表了樣式的具體數值（例如 `p-6` 是 `padding: 1.5rem;`），因此只需看HTML就能預測最終的渲染結果。此外，透過Tailwind的JIT（Just-In-Time）編譯器，只有實際被使用的類別才會被提取到正式環境用的CSS檔案中，所以CSS的檔案大小會被縮減到極致。
+Tailwind v4 會掃描已註冊的來源檔案，並為偵測到的類別候選產生 CSS。由字串片段動態組合的類別名稱可能無法偵測。
 
 ---
 
 ## 2. Hugo Pipes與PostCSS的架構
 
-為了將Tailwind CSS整合到Hugo中，必須理解被稱為 **Hugo Pipes** 的資源處理管道。Hugo Pipes是一個強大的功能，它能讓與資源相關的任何處理（如Sass/SCSS的編譯、JavaScript的打包與壓縮（Minify），以及本次將使用的 **PostCSS** 的執行等）都在Hugo內部完成。
-
-PostCSS是一個使用JavaScript外掛來轉換CSS的工具。事實上，Tailwind CSS本身也是作為PostCSS的外掛在運作。
-
-### 透過PostCSS進行的AST（抽象語法樹）轉換機制
-
-理解PostCSS是如何處理CSS的，對於進行疑難排解時會有很大的幫助。以下的Mermaid圖表顯示了PostCSS讀取CSS檔案、透過外掛進行轉換，直到輸出最終CSS的管道處理過程。
+Hugo Pipes 可透過 `resources.PostCSS` 執行 PostCSS 外掛，並將結果納入 Hugo 資源處理流程。Tailwind CSS v4 的 PostCSS 外掛位於獨立的 `@tailwindcss/postcss` 套件中。Tailwind 會從已註冊的來源檔案偵測類別名稱候選並產生對應的工具類 CSS。v4 也會處理匯入與瀏覽器前綴。
 
 ```mermaid
 flowchart TD
-    A["原始 CSS (styles.css)"] -->|"解析器 (Parser)"| B["AST (抽象語法樹)"]
-    B --> C["外掛 1: Tailwind CSS"]
-    C --> D["外掛 2: Autoprefixer"]
-    D --> E["外掛 N: cssnano"]
-    E -->|"字串化器 (Stringifier)"| F["編譯與最佳化後的 CSS"]
+    A["CSS source"] --> B["PostCSS parser"]
+    B --> C["@tailwindcss/postcss v4"]
+    C --> D["Scan registered sources"]
+    D --> E["Generate utility CSS"]
+    E --> F["Import handling and vendor prefixes"]
+    F --> G["Compiled CSS"]
 ```
-
-1. **Parser（解析器）** ：解析輸入的原始CSS字串，並將其轉換為可供程式操作的資料結構——AST（抽象語法樹）。
-2. **Plugins（外掛群）** ：
-   - **Tailwind CSS** ：掃描樣板檔案（HTML或Markdown），並將使用到的實用類別作為節點新增到AST上。此外，它也會展開 `@tailwind` 指令。
-   - **Autoprefixer** ：參考 `Can I Use` 的資料庫，並在必要時將供應商前綴（Vendor Prefix，如 `-webkit-`、`-moz-` 等）新增到AST的屬性中。
-3. **Stringifier（字串化器）** ：將轉換完成的AST重新轉換為瀏覽器可解析的CSS字串並輸出。
-
----
 
 ## 3. 環境建置與先決條件
 
-那麼，我們就進入實際的導入步驟吧。首先要確認是否已安裝必要的軟體。
+### 先決條件
 
-### 必備條件
+此 PostCSS 流程使用目前的 Hugo standard 版本、Node.js（建議 LTS）和 npm 即可。PostCSS 不要求 Hugo Extended。若使用 Sass/SCSS，請查看所用 Hugo 版本的要求。
 
-1. **Hugo Extended Version** ：
-   必須是包含Sass/SCSS處理功能與原生PostCSS整合功能的 **Extended版** ，而不是普通的Hugo版本。請在終端機中執行以下指令，並確認版本資訊中是否包含 `extended` 字串。
+### npm 套件
 
-   ```bash
-   hugo version
-   # 預期的輸出範例:
-   # hugo v0.121.2-4146... windows/amd64 BuildDate=... VendorInfo=gohugoio +extended
-   ```
+在專案根目錄（與 `hugo.toml` 同層）初始化 npm，並將 Tailwind v4 的 PostCSS 外掛及 Hugo 呼叫的 CLI 安裝為開發依賴套件。
 
-2. **Node.js與npm** ：
-   Tailwind CSS與PostCSS等依賴套件是在Node.js上運作的。請確認是否已安裝Node.js（建議使用LTS版）。
-
-   ```bash
-   node -v
-   npm -v
-   ```
-
-### 安裝npm套件
-
-在專案的根目錄（即Hugo設定檔 `hugo.toml` 所在的層級）初始化npm，並安裝必要的套件。
+Tailwind CSS v4 使用較新的 CSS 功能。採用前請確認其支援的瀏覽器範圍。
 
 ```bash
-# 產生 package.json
+hugo version
+node -v
+npm -v
 npm init -y
-
-# 安裝 Tailwind CSS、PostCSS、Autoprefixer 作為開發依賴套件
-npm install -D tailwindcss postcss postcss-cli autoprefixer
+npm install -D tailwindcss @tailwindcss/postcss postcss postcss-cli
 ```
-
-> [!IMPORTANT]
-> 如果沒有安裝 `postcss-cli`，在從Hugo內部呼叫PostCSS時可能會發生錯誤。因為Hugo Pipes在內部會使用 `postcss-cli`，所以請務必將其安裝。
-
----
 
 ## 4. 建立設定檔（PostCSS & Tailwind CSS）
 
-套件安裝完成後，接著要建立兩個控制專案行為的重要設定檔。請將它們放置在專案的根目錄。
+### PostCSS 與 CSS 設定
 
-### 建立 tailwind.config.js
+Tailwind v4 不會自動載入 `tailwind.config.js`。此範例使用 CSS `@source` 指示詞註冊 Hugo 的 Markdown、layouts 和主題範本。路徑相對於 CSS 檔案。由字串片段動態組合的類別名稱可能無法偵測；請使用完整類別名稱，或明確註冊其來源。
 
-在終端機中執行以下指令，將會產生預設的設定檔。
+**File: `assets/css/main.css`**
 
-```bash
-npx tailwindcss init
-```
+```css
+@import "tailwindcss" source(none);
 
-使用編輯器打開生成的 `tailwind.config.js`，並設定 `content` 屬性。這部分非常重要。Tailwind會解析這裡指定路徑的檔案，並提取被使用的類別。請配合Hugo的專案結構，準確地指定版面配置檔（[Layout](https://kenji.blog/zh-tw/p/browser-rendering-mechanism-dom-paint/)）和內容檔（Content）。
+/* Paths are relative to assets/css/main.css. */
+@source "../../content";
+@source "../../layouts";
+@source "../../themes";
+@source "../../assets";
 
-```javascript
-/** @type {import('tailwindcss').Config} */
-module.exports = {
-  // 配合Hugo的目錄結構指定掃描對象
-  content: [
-    "./content/**/*.md",
-    "./content/**/*.html",
-    "./layouts/**/*.html",
-    "./assets/**/*.js",
-    // 如果有使用主題，也必須包含主題的目錄
-    // "./themes/my-theme/layouts/**/*.html",
-  ],
-  theme: {
-    extend: {
-      // 在此擴充自訂顏色或字型
-      colors: {
-        'brand-primary': '#3490dc',
-        'brand-secondary': '#ffed4a',
-      },
-      fontFamily: {
-        'sans': ['Helvetica Neue', 'Arial', 'Hiragino Kaku Gothic ProN', 'Meiryo', 'sans-serif'],
-      }
-    },
-  },
-  plugins: [
-    // 視需要加入官方外掛（例如：Typography 外掛）
-    // require('@tailwindcss/typography'),
-  ],
-}
-```
-
-### 建立 postcss.config.js
-
-接著，在專案根目錄建立 `postcss.config.js`，用來定義PostCSS要以什麼順序執行哪些外掛。
-
-```javascript
-module.exports = {
-  plugins: {
-    tailwindcss: {},
-    autoprefixer: {},
+@layer components {
+  .btn-primary {
+    @apply rounded bg-blue-600 px-4 py-2 font-bold text-white transition-colors hover:bg-blue-700;
   }
 }
 ```
 
-透過這個設定，當Hugo呼叫PostCSS時，會先進行Tailwind CSS的處理，然後再由Autoprefixer賦予供應商前綴。
+**File: `postcss.config.js`**
 
----
+```javascript
+module.exports = {
+  plugins: {
+    "@tailwindcss/postcss": {},
+  },
+};
+```
 
 ## 5. 在Hugo中建立CSS資源管道
 
@@ -215,20 +151,17 @@ module.exports = {
 **檔案路徑：`assets/css/main.css`**
 
 ```css
-/* 載入Tailwind的基礎樣式（Reset CSS等） */
-@tailwind base;
+@import "tailwindcss" source(none);
 
-/* 載入元件類別 */
-@tailwind components;
+/* Paths are relative to assets/css/main.css. */
+@source "../../content";
+@source "../../layouts";
+@source "../../themes";
+@source "../../assets";
 
-/* 載入實用類別 */
-@tailwind utilities;
-
-/* 如果需要自有的客製化CSS，可以寫在這裡，
-   但建議盡可能透過 tailwind.config.js 的 extend 來處理 */
 @layer components {
   .btn-primary {
-    @apply bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded transition-colors duration-300;
+    @apply rounded bg-blue-600 px-4 py-2 font-bold text-white transition-colors hover:bg-blue-700;
   }
 }
 ```
@@ -248,9 +181,8 @@ module.exports = {
   <!-- 取得 assets/css/main.css -->
   {{ $css := resources.Get "css/main.css" }}
 
-  <!-- 定義PostCSS的選項 -->
-  {{ $options := dict "inlineImports" true }}
-  {{ $css = $css | resources.PostCSS $options }}
+  <!-- Process CSS with PostCSS -->
+  {{ $css = $css | resources.PostCSS }}
 
   <!-- 針對正式環境（Production）的資源最佳化管道 -->
   {{ if hugo.IsProduction }}
@@ -273,59 +205,29 @@ module.exports = {
 
 ```mermaid
 flowchart TD
-    A["assets/css/main.css"] -->|"resources.Get"| B["Hugo 記憶體空間"]
-    B -->|"resources.PostCSS"| C["PostCSS + Tailwind JIT 處理"]
-    C --> D{"hugo.IsProduction ?"}
-    D -- Yes (正式環境) --> E["minify (刪除空白與換行)"]
-    E --> F["fingerprint (雜湊計算)"]
-    F --> G["public/css/main.[hash].css (附帶 SRI)"]
-    D -- No (開發環境) --> H["public/css/main.css"]
+    A["assets/css/main.css"] --> B["Hugo resources.PostCSS"]
+    B --> C["Tailwind CSS v4 plugin"]
+    C --> D["Scan registered sources"]
+    D --> E["Generate utility CSS"]
+    E --> F["Minify and fingerprint in production"]
 ```
 
 1. **`resources.Get`**：尋找 `assets` 目錄內指定的檔案，並將其作為資源物件載入到記憶體中。
-2. **`resources.PostCSS`**：參考專案根目錄的 `postcss.config.js`，對CSS原始碼套用Tailwind CSS與Autoprefixer的處理。在開發環境（`hugo server`）中，JIT模式會啟動，在修改檔案時，能高速生成僅需的類別。
+2. **`resources.PostCSS`**：Hugo 讀取專案的 PostCSS 設定，並使用 `@tailwindcss/postcss` 掃描來源、產生 CSS。Tailwind v4 已包含匯入處理和瀏覽器前綴，不必另外加入 Autoprefixer。
 3. **`minify`**：在正式環境建置時（如 `hugo --environment production`），刪除不需要的空白與註解，將檔案大小最小化。
 4. **`fingerprint`**：根據檔案的內容計算SHA雜湊值，並附加到檔案名稱上（例：`main.ab12cd...css`）。藉此，在利用瀏覽器強大快取的同時，也能實現在CSS更新時確保讀取新檔案的「快取破壞（Cache Busting）」。
 5. **`integrity`**：使用Fingerprint計算出的雜湊值，輸出SRI屬性，以防止來自CDN等的竄改。
 
 ---
-
 ## 6. CSS最佳化中的數學效能分析
 
-導入Tailwind CSS最大的好處之一，就是能將傳輸的CSS檔案大小極小化。這會對網頁效能（特別是首次內容繪製：FCP）帶來什麼樣的影響呢？讓我們使用數學模型來進行量化分析。
+Tailwind 會根據偵測到的類別候選產生 CSS，但沒有普遍適用的縮減比例或輸出大小。結果取決於主題、自訂 CSS、外掛、掃描的來源檔案和使用的類別。
 
-### CSS檔案大小的縮減模型
+作為簡化模型，壓縮後的傳輸大小可表示如下。請根據實際 CSS 和伺服器設定測量壓縮率。
 
-在傳統的CSS框架（如Bootstrap等）中，因為包含未使用的樣式也會全部載入，檔案大小 $S_{original}$ 通常會很大（約150KB～200KB）。
-若將Tailwind CSS的JIT編譯器套用清除（Purge）不需要類別後的檔案大小設為 $S_{purged}$，使用縮減率 $R_{purge}$ 則可以表示如下：
+$$ S_{wire} \approx S_{css} \times (1 - R_{compress}) $$
 
-$$
-S_{purged} = S_{original} \times (1 - R_{purge})
-$$
-
-在典型的專案中，$R_{purge}$ 可接近 $0.9$（減少90%），而 $S_{purged}$ 僅有約10KB～20KB左右。
-
-此外，傳輸時伺服器端還會透過Brotli或Gzip進行壓縮。若將壓縮率設為 $R_{compress}$（通常在0.7～0.8左右），則網路上傳輸的最終負載大小 $S_{final}$ 透過以下公式計算：
-
-$$
-S_{final} = S_{purged} \times (1 - R_{compress})
-$$
-
-### 關鍵渲染路徑與網路延遲
-
-瀏覽器直到在畫面上繪製出最初內容為止的時間（FCP），可以由HTML的下載時間、CSS的下載時間，以及渲染時間的總和來近似計算。
-
-$$
-T_{FCP} \approx RTT + \frac{S_{HTML}}{BW} + RTT + \frac{S_{final}}{BW} + T_{render}
-$$
-
-這裡的：
-- $RTT$：Round Trip Time（與伺服器來回通訊的延遲時間）
-- $BW$：網路頻寬（Bandwidth）
-
-在如行動網路等 $BW$ 較窄且 $RTT$ 較大（延遲較高）的環境中，Tailwind CSS能將 $S_{final}$ 削減到數KB單位的方法，可以使 $\frac{S_{final}}{BW}$ 這一項極度逼近零，這正是能夠在Google PageSpeed Insights等工具中獲得驚人高分的動力來源。
-
----
+First Contentful Paint（FCP）取決於關鍵路徑：HTML 和阻擋繪製的 CSS 交付、CSS 解析與繪製。HTTP/2 或 HTTP/3、連線重用、快取、樣式表載入和裝置也會影響，因此單純相加 RTT 並非準確的通用模型。只有在 CSS 傳輸確實是瓶頸時，減少 CSS 才可能幫助 FCP。請在已發布的網站測量 CSS 大小和 Core Web Vitals。
 
 ## 7. 啟動開發伺服器與確認熱重載（Hot Reload）
 
@@ -346,16 +248,14 @@ hugo server -D
 </div>
 ```
 
-在儲存檔案的瞬間，Hugo強大的檔案監視器與Tailwind的JIT編譯器會互相配合，在毫秒級別內重新建置CSS，你應該能體驗到瀏覽器自動重新載入（熱重載）的快感。
+儲存後，Hugo 和 PostCSS 可以偵測變更、重新產生 CSS，並由開發伺服器通知瀏覽器更新。重建時間取決於監控的檔案、外掛和環境，不保證毫秒級或即時更新。
 
 ### 疑難排解：如果樣式沒有反映的情況
 
 如果變更沒有反映，請檢查以下幾點：
 
-1. **`tailwind.config.js` 的 `content` 路徑設定**
-   如果掃描對象的檔案路徑有誤，Tailwind就無法偵測到該檔案內使用的類別，也不會輸出到CSS中。特別是當有使用主題時，請確認是否遺漏了主題目錄的路徑。
-2. **PostCSS錯誤**
-   如果在終端機的Hugo伺服器日誌中出現如 `Error: failed to transform resource: PostCSS not found` 這樣的錯誤，可能是 `npm install` 沒有正確執行，或者是缺少了 `postcss-cli`。
+1. **Tailwind v4 來源偵測**：檢查相對於 `assets/css/main.css` 的 `@source` 路徑、主題路徑，以及掃描檔案中是否有完整類別名稱。
+2. **PostCSS 錯誤**：確認已安裝 `postcss-cli` 和 `@tailwindcss/postcss`，並檢查根目錄的 `postcss.config.js` 是否有效。
 3. **清除Hugo的快取**
    有時候會因為Hugo快取的原因而殘留舊的CSS。請停止伺服器，然後使用 `hugo server --ignoreCache` 來啟動，或是試著刪除OS的暫存目錄（例如 `/tmp/hugo_cache/`）。
 
@@ -363,56 +263,29 @@ hugo server -D
 
 ## 8. 針對正式環境的建置與進一步的進階設定
 
-將網站部署到正式伺服器（如Netlify、Vercel、GitHub Pages、Cloudflare Pages等）時，必須設定環境變數並執行正式環境用的最佳化管道。
+產生正式環境 CSS 時執行 `hugo --minify --environment production`。Hugo 不需要透過 `NODE_ENV` 選擇正式環境。
 
-```bash
-# 正式環境建置指令的範例
-NODE_ENV=production hugo --minify --environment production
-```
+### 使用 Typography 外掛設定 Markdown 樣式
 
-透過加上 `--environment production` 標籤，會執行 `head.html` 內的 `{{ if hugo.IsProduction }}` 區塊，進行CSS的壓縮（Minify）並賦予Fingerprint。
+Typography 外掛可以為 Markdown 產生的標題、段落和其他 HTML 元素套用預設樣式。Tailwind v4 透過 CSS `@plugin` 指示詞載入外掛。
 
-### 使用Typography外掛進行Markdown的樣式設定
-
-在像Hugo這類的部落格或文件網站中，無法直接對由Markdown生成的純HTML元素（如 `<h1>`、`<p>`、`<ul>` 等）加上類別。在這種情況下，非常有用的就是Tailwind官方的 **Typography 外掛** 。
-
-1. 安裝外掛
+1. 安裝
    ```bash
    npm install -D @tailwindcss/typography
    ```
-
-2. 新增到 `tailwind.config.js`
-   ```javascript
-   module.exports = {
-     // ...
-     plugins: [
-       require('@tailwindcss/typography'),
-     ],
-   }
+2. 加入 `assets/css/main.css`
+   ```css
+   @plugin "@tailwindcss/typography";
    ```
-
-3. 在樣板中套用
-   只要在輸出文章本文的容器元素上加上 `prose` 類別（以及個人喜好的顏色或尺寸變體），就能套用美麗的預設樣式。
-
+3. 在範本中套用
    ```go-html-template
    <article class="prose prose-lg prose-blue mx-auto mt-10">
      {{ .Content }}
    </article>
    ```
 
-這樣一來，就完全不需要手寫複雜的CSS選擇器（如 `.article-content h2 { ... }`），能完全保持元件的模組性。
-
----
+`prose` 類別會為 Markdown 產生的 HTML 元素設定樣式。請依使用的外掛和主題調整結果。
 
 ## 9. 總結：完成具高維護性的前端生態系統
 
-辛苦了。到這裡，具備Hugo超高速靜態網站生成引擎、Tailwind CSS現代化樣式設定功能，以及PostCSS擴充性的完美Web開發資源管道就完成了。
-
-這個架構的優點在於， **「設定只需在最初進行一次即可」** 。只要建立好管道，開發者就不需要打開CSS檔案，只需在HTML或Markdown樣板中寫入直觀的實用類別，就能以驚人的速度構建出複雜的UI。
-
-此外，由於輸出的CSS大小始終會被最小化，這將直接提升Core [Web Vitals](https://kenji.blog/zh-tw/p/web-vitals-frontend-performance-optimization-lcp-fid-cls/)的分數，從SEO的角度來看也非常有利。
-
-Hugo與Tailwind CSS的組合，從個人技術部落格到大型企業網站，在所有專案中都將會是「最佳選擇」之一。請務必活用這個強大的工具鏈，享受舒適的Web開發生活！
-
-
-
+Tailwind CSS v4 可透過 Hugo Pipes 和 PostCSS 為靜態網站產生 CSS。請協調設定 PostCSS 外掛、來源偵測和 Hugo 資源流程。CSS 大小、Core Web Vitals 與開發時重建耗時會因專案和環境而異。請檢查類別偵測和頁面呈現，並測量已發布的網站。

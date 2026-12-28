@@ -1,0 +1,822 @@
+{
+  "version": 1,
+  "article": "post/hugo_tailwindcss導入",
+  "reviews": {
+    "post/hugo_tailwindcss導入/index.ar.md": {
+      "source": "post/hugo_tailwindcss導入/index.md",
+      "translation": "post/hugo_tailwindcss導入/index.ar.md",
+      "sourceHash": "c34a7b038310f2349d8f77eca4adb2ab27a855ab69cb831271e8f368a2a928b0",
+      "translationHash": "8559ef59477303667f040fea74f0c0fccdad522ab0a00f402d4840245002208c",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "summary": "Targeted AI review of all 13 editions. Corrected the unsupported claim that Hugo builds thousands of pages in seconds or milliseconds and softened the claim that Tailwind eliminates file switching. Also updated Tailwind v4 PostCSS integration, Hugo requirements and source detection, plugin and Typography usage, performance claims, build/hot-reload timing, and operational guidance. Shared code signatures were aligned across editions; complete prose and all code samples were not reviewed sentence by sentence.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the introduction performance and workflow claims, revised Tailwind integration, Hugo requirements, performance analysis, development workflow, and summary blocks in Japanese and all 12 translations. Other prose remains unchecked."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Tailwind CSS v4, @tailwindcss/postcss, PostCSS CLI, Hugo Pipes, @source, @plugin, FCP, CSS transfer size, and Core Web Vitals terminology in the revised blocks."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Removed fixed purge/compression percentages and the oversimplified RTT-to-FCP equation. Retained only an explicitly simplified compressed-byte model with measured inputs; no performance results were asserted or generated."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Aligned the v4 package installation, PostCSS config, @import/@source CSS, Hugo resources.PostCSS template, production command, and Typography @plugin example across all editions. Code was reviewed statically but not executed; remaining sample code was not fully audited."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked that internal kenji.blog post links resolve to repository content slugs. Consulted the official Tailwind, Hugo, PostCSS CLI, and Google documentation listed here. External links outside these references and language-by-language link parity remain unverified."
+        }
+      },
+      "limitations": [
+        "Partial review only; not every sentence in the article was compared with its translation.",
+        "No npm install, Hugo build, PostCSS run, browser test, or visual review was performed.",
+        "Internal links were resolved against repository content metadata; external link availability and translation parity outside the reviewed blocks remain unverified."
+      ],
+      "references": [
+        {
+          "title": "Tailwind CSS: Install with PostCSS",
+          "url": "https://tailwindcss.com/docs/installation/using-postcss"
+        },
+        {
+          "title": "Tailwind CSS: Detecting classes in source files",
+          "url": "https://tailwindcss.com/docs/detecting-classes-in-source-files"
+        },
+        {
+          "title": "Tailwind CSS: Upgrade guide",
+          "url": "https://tailwindcss.com/docs/upgrade-guide"
+        },
+        {
+          "title": "Hugo: css.PostCSS",
+          "url": "https://gohugo.io/functions/css/postcss/"
+        },
+        {
+          "title": "Hugo: Install editions",
+          "url": "https://gohugo.io/installation/linux/"
+        },
+        {
+          "title": "PostCSS CLI README",
+          "url": "https://github.com/postcss/postcss-cli/blob/master/README.md"
+        },
+        {
+          "title": "Google: Core Web Vitals",
+          "url": "https://developers.google.com/search/docs/appearance/core-web-vitals"
+        }
+      ]
+    },
+    "post/hugo_tailwindcss導入/index.de.md": {
+      "source": "post/hugo_tailwindcss導入/index.md",
+      "translation": "post/hugo_tailwindcss導入/index.de.md",
+      "sourceHash": "c34a7b038310f2349d8f77eca4adb2ab27a855ab69cb831271e8f368a2a928b0",
+      "translationHash": "8ad332df3d76e7328b85ca6b0ae2e5a8d3e9d6f2d9baeebe9f2c7a8a945f8668",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "summary": "Targeted AI review of all 13 editions. Corrected the unsupported claim that Hugo builds thousands of pages in seconds or milliseconds and softened the claim that Tailwind eliminates file switching. Also updated Tailwind v4 PostCSS integration, Hugo requirements and source detection, plugin and Typography usage, performance claims, build/hot-reload timing, and operational guidance. Shared code signatures were aligned across editions; complete prose and all code samples were not reviewed sentence by sentence.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the introduction performance and workflow claims, revised Tailwind integration, Hugo requirements, performance analysis, development workflow, and summary blocks in Japanese and all 12 translations. Other prose remains unchecked."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Tailwind CSS v4, @tailwindcss/postcss, PostCSS CLI, Hugo Pipes, @source, @plugin, FCP, CSS transfer size, and Core Web Vitals terminology in the revised blocks."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Removed fixed purge/compression percentages and the oversimplified RTT-to-FCP equation. Retained only an explicitly simplified compressed-byte model with measured inputs; no performance results were asserted or generated."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Aligned the v4 package installation, PostCSS config, @import/@source CSS, Hugo resources.PostCSS template, production command, and Typography @plugin example across all editions. Code was reviewed statically but not executed; remaining sample code was not fully audited."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked that internal kenji.blog post links resolve to repository content slugs. Consulted the official Tailwind, Hugo, PostCSS CLI, and Google documentation listed here. External links outside these references and language-by-language link parity remain unverified."
+        }
+      },
+      "limitations": [
+        "Partial review only; not every sentence in the article was compared with its translation.",
+        "No npm install, Hugo build, PostCSS run, browser test, or visual review was performed.",
+        "Internal links were resolved against repository content metadata; external link availability and translation parity outside the reviewed blocks remain unverified."
+      ],
+      "references": [
+        {
+          "title": "Tailwind CSS: Install with PostCSS",
+          "url": "https://tailwindcss.com/docs/installation/using-postcss"
+        },
+        {
+          "title": "Tailwind CSS: Detecting classes in source files",
+          "url": "https://tailwindcss.com/docs/detecting-classes-in-source-files"
+        },
+        {
+          "title": "Tailwind CSS: Upgrade guide",
+          "url": "https://tailwindcss.com/docs/upgrade-guide"
+        },
+        {
+          "title": "Hugo: css.PostCSS",
+          "url": "https://gohugo.io/functions/css/postcss/"
+        },
+        {
+          "title": "Hugo: Install editions",
+          "url": "https://gohugo.io/installation/linux/"
+        },
+        {
+          "title": "PostCSS CLI README",
+          "url": "https://github.com/postcss/postcss-cli/blob/master/README.md"
+        },
+        {
+          "title": "Google: Core Web Vitals",
+          "url": "https://developers.google.com/search/docs/appearance/core-web-vitals"
+        }
+      ]
+    },
+    "post/hugo_tailwindcss導入/index.en.md": {
+      "source": "post/hugo_tailwindcss導入/index.md",
+      "translation": "post/hugo_tailwindcss導入/index.en.md",
+      "sourceHash": "c34a7b038310f2349d8f77eca4adb2ab27a855ab69cb831271e8f368a2a928b0",
+      "translationHash": "54b95a17764345fda73d798665d2f5066a674028959be665562f7f46d8b72949",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "summary": "Targeted AI review of all 13 editions. Corrected the unsupported claim that Hugo builds thousands of pages in seconds or milliseconds and softened the claim that Tailwind eliminates file switching. Also updated Tailwind v4 PostCSS integration, Hugo requirements and source detection, plugin and Typography usage, performance claims, build/hot-reload timing, and operational guidance. Shared code signatures were aligned across editions; complete prose and all code samples were not reviewed sentence by sentence.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the introduction performance and workflow claims, revised Tailwind integration, Hugo requirements, performance analysis, development workflow, and summary blocks in Japanese and all 12 translations. Other prose remains unchecked."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Tailwind CSS v4, @tailwindcss/postcss, PostCSS CLI, Hugo Pipes, @source, @plugin, FCP, CSS transfer size, and Core Web Vitals terminology in the revised blocks."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Removed fixed purge/compression percentages and the oversimplified RTT-to-FCP equation. Retained only an explicitly simplified compressed-byte model with measured inputs; no performance results were asserted or generated."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Aligned the v4 package installation, PostCSS config, @import/@source CSS, Hugo resources.PostCSS template, production command, and Typography @plugin example across all editions. Code was reviewed statically but not executed; remaining sample code was not fully audited."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked that internal kenji.blog post links resolve to repository content slugs. Consulted the official Tailwind, Hugo, PostCSS CLI, and Google documentation listed here. External links outside these references and language-by-language link parity remain unverified."
+        }
+      },
+      "limitations": [
+        "Partial review only; not every sentence in the article was compared with its translation.",
+        "No npm install, Hugo build, PostCSS run, browser test, or visual review was performed.",
+        "Internal links were resolved against repository content metadata; external link availability and translation parity outside the reviewed blocks remain unverified."
+      ],
+      "references": [
+        {
+          "title": "Tailwind CSS: Install with PostCSS",
+          "url": "https://tailwindcss.com/docs/installation/using-postcss"
+        },
+        {
+          "title": "Tailwind CSS: Detecting classes in source files",
+          "url": "https://tailwindcss.com/docs/detecting-classes-in-source-files"
+        },
+        {
+          "title": "Tailwind CSS: Upgrade guide",
+          "url": "https://tailwindcss.com/docs/upgrade-guide"
+        },
+        {
+          "title": "Hugo: css.PostCSS",
+          "url": "https://gohugo.io/functions/css/postcss/"
+        },
+        {
+          "title": "Hugo: Install editions",
+          "url": "https://gohugo.io/installation/linux/"
+        },
+        {
+          "title": "PostCSS CLI README",
+          "url": "https://github.com/postcss/postcss-cli/blob/master/README.md"
+        },
+        {
+          "title": "Google: Core Web Vitals",
+          "url": "https://developers.google.com/search/docs/appearance/core-web-vitals"
+        }
+      ]
+    },
+    "post/hugo_tailwindcss導入/index.es.md": {
+      "source": "post/hugo_tailwindcss導入/index.md",
+      "translation": "post/hugo_tailwindcss導入/index.es.md",
+      "sourceHash": "c34a7b038310f2349d8f77eca4adb2ab27a855ab69cb831271e8f368a2a928b0",
+      "translationHash": "4f19a3550016a31939bb8a3cc0eabd0c13d7db34e1a587731d0ea12cdce15bd1",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "summary": "Targeted AI review of all 13 editions. Corrected the unsupported claim that Hugo builds thousands of pages in seconds or milliseconds and softened the claim that Tailwind eliminates file switching. Also updated Tailwind v4 PostCSS integration, Hugo requirements and source detection, plugin and Typography usage, performance claims, build/hot-reload timing, and operational guidance. Shared code signatures were aligned across editions; complete prose and all code samples were not reviewed sentence by sentence.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the introduction performance and workflow claims, revised Tailwind integration, Hugo requirements, performance analysis, development workflow, and summary blocks in Japanese and all 12 translations. Other prose remains unchecked."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Tailwind CSS v4, @tailwindcss/postcss, PostCSS CLI, Hugo Pipes, @source, @plugin, FCP, CSS transfer size, and Core Web Vitals terminology in the revised blocks."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Removed fixed purge/compression percentages and the oversimplified RTT-to-FCP equation. Retained only an explicitly simplified compressed-byte model with measured inputs; no performance results were asserted or generated."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Aligned the v4 package installation, PostCSS config, @import/@source CSS, Hugo resources.PostCSS template, production command, and Typography @plugin example across all editions. Code was reviewed statically but not executed; remaining sample code was not fully audited."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked that internal kenji.blog post links resolve to repository content slugs. Consulted the official Tailwind, Hugo, PostCSS CLI, and Google documentation listed here. External links outside these references and language-by-language link parity remain unverified."
+        }
+      },
+      "limitations": [
+        "Partial review only; not every sentence in the article was compared with its translation.",
+        "No npm install, Hugo build, PostCSS run, browser test, or visual review was performed.",
+        "Internal links were resolved against repository content metadata; external link availability and translation parity outside the reviewed blocks remain unverified."
+      ],
+      "references": [
+        {
+          "title": "Tailwind CSS: Install with PostCSS",
+          "url": "https://tailwindcss.com/docs/installation/using-postcss"
+        },
+        {
+          "title": "Tailwind CSS: Detecting classes in source files",
+          "url": "https://tailwindcss.com/docs/detecting-classes-in-source-files"
+        },
+        {
+          "title": "Tailwind CSS: Upgrade guide",
+          "url": "https://tailwindcss.com/docs/upgrade-guide"
+        },
+        {
+          "title": "Hugo: css.PostCSS",
+          "url": "https://gohugo.io/functions/css/postcss/"
+        },
+        {
+          "title": "Hugo: Install editions",
+          "url": "https://gohugo.io/installation/linux/"
+        },
+        {
+          "title": "PostCSS CLI README",
+          "url": "https://github.com/postcss/postcss-cli/blob/master/README.md"
+        },
+        {
+          "title": "Google: Core Web Vitals",
+          "url": "https://developers.google.com/search/docs/appearance/core-web-vitals"
+        }
+      ]
+    },
+    "post/hugo_tailwindcss導入/index.fr.md": {
+      "source": "post/hugo_tailwindcss導入/index.md",
+      "translation": "post/hugo_tailwindcss導入/index.fr.md",
+      "sourceHash": "c34a7b038310f2349d8f77eca4adb2ab27a855ab69cb831271e8f368a2a928b0",
+      "translationHash": "e13d61c8a3257561043de5989d60b9db9aa211cd06bdc5d2d0c1a54f41423b53",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "summary": "Targeted AI review of all 13 editions. Corrected the unsupported claim that Hugo builds thousands of pages in seconds or milliseconds and softened the claim that Tailwind eliminates file switching. Also updated Tailwind v4 PostCSS integration, Hugo requirements and source detection, plugin and Typography usage, performance claims, build/hot-reload timing, and operational guidance. Shared code signatures were aligned across editions; complete prose and all code samples were not reviewed sentence by sentence.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the introduction performance and workflow claims, revised Tailwind integration, Hugo requirements, performance analysis, development workflow, and summary blocks in Japanese and all 12 translations. Other prose remains unchecked."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Tailwind CSS v4, @tailwindcss/postcss, PostCSS CLI, Hugo Pipes, @source, @plugin, FCP, CSS transfer size, and Core Web Vitals terminology in the revised blocks."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Removed fixed purge/compression percentages and the oversimplified RTT-to-FCP equation. Retained only an explicitly simplified compressed-byte model with measured inputs; no performance results were asserted or generated."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Aligned the v4 package installation, PostCSS config, @import/@source CSS, Hugo resources.PostCSS template, production command, and Typography @plugin example across all editions. Code was reviewed statically but not executed; remaining sample code was not fully audited."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked that internal kenji.blog post links resolve to repository content slugs. Consulted the official Tailwind, Hugo, PostCSS CLI, and Google documentation listed here. External links outside these references and language-by-language link parity remain unverified."
+        }
+      },
+      "limitations": [
+        "Partial review only; not every sentence in the article was compared with its translation.",
+        "No npm install, Hugo build, PostCSS run, browser test, or visual review was performed.",
+        "Internal links were resolved against repository content metadata; external link availability and translation parity outside the reviewed blocks remain unverified."
+      ],
+      "references": [
+        {
+          "title": "Tailwind CSS: Install with PostCSS",
+          "url": "https://tailwindcss.com/docs/installation/using-postcss"
+        },
+        {
+          "title": "Tailwind CSS: Detecting classes in source files",
+          "url": "https://tailwindcss.com/docs/detecting-classes-in-source-files"
+        },
+        {
+          "title": "Tailwind CSS: Upgrade guide",
+          "url": "https://tailwindcss.com/docs/upgrade-guide"
+        },
+        {
+          "title": "Hugo: css.PostCSS",
+          "url": "https://gohugo.io/functions/css/postcss/"
+        },
+        {
+          "title": "Hugo: Install editions",
+          "url": "https://gohugo.io/installation/linux/"
+        },
+        {
+          "title": "PostCSS CLI README",
+          "url": "https://github.com/postcss/postcss-cli/blob/master/README.md"
+        },
+        {
+          "title": "Google: Core Web Vitals",
+          "url": "https://developers.google.com/search/docs/appearance/core-web-vitals"
+        }
+      ]
+    },
+    "post/hugo_tailwindcss導入/index.hi.md": {
+      "source": "post/hugo_tailwindcss導入/index.md",
+      "translation": "post/hugo_tailwindcss導入/index.hi.md",
+      "sourceHash": "c34a7b038310f2349d8f77eca4adb2ab27a855ab69cb831271e8f368a2a928b0",
+      "translationHash": "570ee1d981167d2d1e560f8ea5146c1528405263050ed8844c49d28e26788674",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "summary": "Targeted AI review of all 13 editions. Corrected the unsupported claim that Hugo builds thousands of pages in seconds or milliseconds and softened the claim that Tailwind eliminates file switching. Also updated Tailwind v4 PostCSS integration, Hugo requirements and source detection, plugin and Typography usage, performance claims, build/hot-reload timing, and operational guidance. Shared code signatures were aligned across editions; complete prose and all code samples were not reviewed sentence by sentence.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the introduction performance and workflow claims, revised Tailwind integration, Hugo requirements, performance analysis, development workflow, and summary blocks in Japanese and all 12 translations. Other prose remains unchecked."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Tailwind CSS v4, @tailwindcss/postcss, PostCSS CLI, Hugo Pipes, @source, @plugin, FCP, CSS transfer size, and Core Web Vitals terminology in the revised blocks."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Removed fixed purge/compression percentages and the oversimplified RTT-to-FCP equation. Retained only an explicitly simplified compressed-byte model with measured inputs; no performance results were asserted or generated."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Aligned the v4 package installation, PostCSS config, @import/@source CSS, Hugo resources.PostCSS template, production command, and Typography @plugin example across all editions. Code was reviewed statically but not executed; remaining sample code was not fully audited."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked that internal kenji.blog post links resolve to repository content slugs. Consulted the official Tailwind, Hugo, PostCSS CLI, and Google documentation listed here. External links outside these references and language-by-language link parity remain unverified."
+        }
+      },
+      "limitations": [
+        "Partial review only; not every sentence in the article was compared with its translation.",
+        "No npm install, Hugo build, PostCSS run, browser test, or visual review was performed.",
+        "Internal links were resolved against repository content metadata; external link availability and translation parity outside the reviewed blocks remain unverified."
+      ],
+      "references": [
+        {
+          "title": "Tailwind CSS: Install with PostCSS",
+          "url": "https://tailwindcss.com/docs/installation/using-postcss"
+        },
+        {
+          "title": "Tailwind CSS: Detecting classes in source files",
+          "url": "https://tailwindcss.com/docs/detecting-classes-in-source-files"
+        },
+        {
+          "title": "Tailwind CSS: Upgrade guide",
+          "url": "https://tailwindcss.com/docs/upgrade-guide"
+        },
+        {
+          "title": "Hugo: css.PostCSS",
+          "url": "https://gohugo.io/functions/css/postcss/"
+        },
+        {
+          "title": "Hugo: Install editions",
+          "url": "https://gohugo.io/installation/linux/"
+        },
+        {
+          "title": "PostCSS CLI README",
+          "url": "https://github.com/postcss/postcss-cli/blob/master/README.md"
+        },
+        {
+          "title": "Google: Core Web Vitals",
+          "url": "https://developers.google.com/search/docs/appearance/core-web-vitals"
+        }
+      ]
+    },
+    "post/hugo_tailwindcss導入/index.id.md": {
+      "source": "post/hugo_tailwindcss導入/index.md",
+      "translation": "post/hugo_tailwindcss導入/index.id.md",
+      "sourceHash": "c34a7b038310f2349d8f77eca4adb2ab27a855ab69cb831271e8f368a2a928b0",
+      "translationHash": "704a43d56fd21c5be9321ef3b2130b7859ebd26932ba9d8824b1d6ae8b4ae38f",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "summary": "Targeted AI review of all 13 editions. Corrected the unsupported claim that Hugo builds thousands of pages in seconds or milliseconds and softened the claim that Tailwind eliminates file switching. Also updated Tailwind v4 PostCSS integration, Hugo requirements and source detection, plugin and Typography usage, performance claims, build/hot-reload timing, and operational guidance. Shared code signatures were aligned across editions; complete prose and all code samples were not reviewed sentence by sentence.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the introduction performance and workflow claims, revised Tailwind integration, Hugo requirements, performance analysis, development workflow, and summary blocks in Japanese and all 12 translations. Other prose remains unchecked."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Tailwind CSS v4, @tailwindcss/postcss, PostCSS CLI, Hugo Pipes, @source, @plugin, FCP, CSS transfer size, and Core Web Vitals terminology in the revised blocks."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Removed fixed purge/compression percentages and the oversimplified RTT-to-FCP equation. Retained only an explicitly simplified compressed-byte model with measured inputs; no performance results were asserted or generated."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Aligned the v4 package installation, PostCSS config, @import/@source CSS, Hugo resources.PostCSS template, production command, and Typography @plugin example across all editions. Code was reviewed statically but not executed; remaining sample code was not fully audited."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked that internal kenji.blog post links resolve to repository content slugs. Consulted the official Tailwind, Hugo, PostCSS CLI, and Google documentation listed here. External links outside these references and language-by-language link parity remain unverified."
+        }
+      },
+      "limitations": [
+        "Partial review only; not every sentence in the article was compared with its translation.",
+        "No npm install, Hugo build, PostCSS run, browser test, or visual review was performed.",
+        "Internal links were resolved against repository content metadata; external link availability and translation parity outside the reviewed blocks remain unverified."
+      ],
+      "references": [
+        {
+          "title": "Tailwind CSS: Install with PostCSS",
+          "url": "https://tailwindcss.com/docs/installation/using-postcss"
+        },
+        {
+          "title": "Tailwind CSS: Detecting classes in source files",
+          "url": "https://tailwindcss.com/docs/detecting-classes-in-source-files"
+        },
+        {
+          "title": "Tailwind CSS: Upgrade guide",
+          "url": "https://tailwindcss.com/docs/upgrade-guide"
+        },
+        {
+          "title": "Hugo: css.PostCSS",
+          "url": "https://gohugo.io/functions/css/postcss/"
+        },
+        {
+          "title": "Hugo: Install editions",
+          "url": "https://gohugo.io/installation/linux/"
+        },
+        {
+          "title": "PostCSS CLI README",
+          "url": "https://github.com/postcss/postcss-cli/blob/master/README.md"
+        },
+        {
+          "title": "Google: Core Web Vitals",
+          "url": "https://developers.google.com/search/docs/appearance/core-web-vitals"
+        }
+      ]
+    },
+    "post/hugo_tailwindcss導入/index.ko.md": {
+      "source": "post/hugo_tailwindcss導入/index.md",
+      "translation": "post/hugo_tailwindcss導入/index.ko.md",
+      "sourceHash": "c34a7b038310f2349d8f77eca4adb2ab27a855ab69cb831271e8f368a2a928b0",
+      "translationHash": "abbc2cc5d5bf590ed0c449593dd55f19f69f7d81a9b990813eee91b318fd4dca",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "summary": "Targeted AI review of all 13 editions. Corrected the unsupported claim that Hugo builds thousands of pages in seconds or milliseconds and softened the claim that Tailwind eliminates file switching. Also updated Tailwind v4 PostCSS integration, Hugo requirements and source detection, plugin and Typography usage, performance claims, build/hot-reload timing, and operational guidance. Shared code signatures were aligned across editions; complete prose and all code samples were not reviewed sentence by sentence.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the introduction performance and workflow claims, revised Tailwind integration, Hugo requirements, performance analysis, development workflow, and summary blocks in Japanese and all 12 translations. Other prose remains unchecked."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Tailwind CSS v4, @tailwindcss/postcss, PostCSS CLI, Hugo Pipes, @source, @plugin, FCP, CSS transfer size, and Core Web Vitals terminology in the revised blocks."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Removed fixed purge/compression percentages and the oversimplified RTT-to-FCP equation. Retained only an explicitly simplified compressed-byte model with measured inputs; no performance results were asserted or generated."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Aligned the v4 package installation, PostCSS config, @import/@source CSS, Hugo resources.PostCSS template, production command, and Typography @plugin example across all editions. Code was reviewed statically but not executed; remaining sample code was not fully audited."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked that internal kenji.blog post links resolve to repository content slugs. Consulted the official Tailwind, Hugo, PostCSS CLI, and Google documentation listed here. External links outside these references and language-by-language link parity remain unverified."
+        }
+      },
+      "limitations": [
+        "Partial review only; not every sentence in the article was compared with its translation.",
+        "No npm install, Hugo build, PostCSS run, browser test, or visual review was performed.",
+        "Internal links were resolved against repository content metadata; external link availability and translation parity outside the reviewed blocks remain unverified."
+      ],
+      "references": [
+        {
+          "title": "Tailwind CSS: Install with PostCSS",
+          "url": "https://tailwindcss.com/docs/installation/using-postcss"
+        },
+        {
+          "title": "Tailwind CSS: Detecting classes in source files",
+          "url": "https://tailwindcss.com/docs/detecting-classes-in-source-files"
+        },
+        {
+          "title": "Tailwind CSS: Upgrade guide",
+          "url": "https://tailwindcss.com/docs/upgrade-guide"
+        },
+        {
+          "title": "Hugo: css.PostCSS",
+          "url": "https://gohugo.io/functions/css/postcss/"
+        },
+        {
+          "title": "Hugo: Install editions",
+          "url": "https://gohugo.io/installation/linux/"
+        },
+        {
+          "title": "PostCSS CLI README",
+          "url": "https://github.com/postcss/postcss-cli/blob/master/README.md"
+        },
+        {
+          "title": "Google: Core Web Vitals",
+          "url": "https://developers.google.com/search/docs/appearance/core-web-vitals"
+        }
+      ]
+    },
+    "post/hugo_tailwindcss導入/index.pt.md": {
+      "source": "post/hugo_tailwindcss導入/index.md",
+      "translation": "post/hugo_tailwindcss導入/index.pt.md",
+      "sourceHash": "c34a7b038310f2349d8f77eca4adb2ab27a855ab69cb831271e8f368a2a928b0",
+      "translationHash": "668edbe506b53c3d4bcbe879379ca9be4056cc1318b30c89608d5e7d04d67ccf",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "summary": "Targeted AI review of all 13 editions. Corrected the unsupported claim that Hugo builds thousands of pages in seconds or milliseconds and softened the claim that Tailwind eliminates file switching. Also updated Tailwind v4 PostCSS integration, Hugo requirements and source detection, plugin and Typography usage, performance claims, build/hot-reload timing, and operational guidance. Shared code signatures were aligned across editions; complete prose and all code samples were not reviewed sentence by sentence.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the introduction performance and workflow claims, revised Tailwind integration, Hugo requirements, performance analysis, development workflow, and summary blocks in Japanese and all 12 translations. Other prose remains unchecked."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Tailwind CSS v4, @tailwindcss/postcss, PostCSS CLI, Hugo Pipes, @source, @plugin, FCP, CSS transfer size, and Core Web Vitals terminology in the revised blocks."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Removed fixed purge/compression percentages and the oversimplified RTT-to-FCP equation. Retained only an explicitly simplified compressed-byte model with measured inputs; no performance results were asserted or generated."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Aligned the v4 package installation, PostCSS config, @import/@source CSS, Hugo resources.PostCSS template, production command, and Typography @plugin example across all editions. Code was reviewed statically but not executed; remaining sample code was not fully audited."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked that internal kenji.blog post links resolve to repository content slugs. Consulted the official Tailwind, Hugo, PostCSS CLI, and Google documentation listed here. External links outside these references and language-by-language link parity remain unverified."
+        }
+      },
+      "limitations": [
+        "Partial review only; not every sentence in the article was compared with its translation.",
+        "No npm install, Hugo build, PostCSS run, browser test, or visual review was performed.",
+        "Internal links were resolved against repository content metadata; external link availability and translation parity outside the reviewed blocks remain unverified."
+      ],
+      "references": [
+        {
+          "title": "Tailwind CSS: Install with PostCSS",
+          "url": "https://tailwindcss.com/docs/installation/using-postcss"
+        },
+        {
+          "title": "Tailwind CSS: Detecting classes in source files",
+          "url": "https://tailwindcss.com/docs/detecting-classes-in-source-files"
+        },
+        {
+          "title": "Tailwind CSS: Upgrade guide",
+          "url": "https://tailwindcss.com/docs/upgrade-guide"
+        },
+        {
+          "title": "Hugo: css.PostCSS",
+          "url": "https://gohugo.io/functions/css/postcss/"
+        },
+        {
+          "title": "Hugo: Install editions",
+          "url": "https://gohugo.io/installation/linux/"
+        },
+        {
+          "title": "PostCSS CLI README",
+          "url": "https://github.com/postcss/postcss-cli/blob/master/README.md"
+        },
+        {
+          "title": "Google: Core Web Vitals",
+          "url": "https://developers.google.com/search/docs/appearance/core-web-vitals"
+        }
+      ]
+    },
+    "post/hugo_tailwindcss導入/index.ru.md": {
+      "source": "post/hugo_tailwindcss導入/index.md",
+      "translation": "post/hugo_tailwindcss導入/index.ru.md",
+      "sourceHash": "c34a7b038310f2349d8f77eca4adb2ab27a855ab69cb831271e8f368a2a928b0",
+      "translationHash": "913016900d060369fc5de1f12ba075d810485513a468d9f08cbbbca1a527d2b3",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "summary": "Targeted AI review of all 13 editions. Corrected the unsupported claim that Hugo builds thousands of pages in seconds or milliseconds and softened the claim that Tailwind eliminates file switching. Also updated Tailwind v4 PostCSS integration, Hugo requirements and source detection, plugin and Typography usage, performance claims, build/hot-reload timing, and operational guidance. Shared code signatures were aligned across editions; complete prose and all code samples were not reviewed sentence by sentence.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the introduction performance and workflow claims, revised Tailwind integration, Hugo requirements, performance analysis, development workflow, and summary blocks in Japanese and all 12 translations. Other prose remains unchecked."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Tailwind CSS v4, @tailwindcss/postcss, PostCSS CLI, Hugo Pipes, @source, @plugin, FCP, CSS transfer size, and Core Web Vitals terminology in the revised blocks."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Removed fixed purge/compression percentages and the oversimplified RTT-to-FCP equation. Retained only an explicitly simplified compressed-byte model with measured inputs; no performance results were asserted or generated."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Aligned the v4 package installation, PostCSS config, @import/@source CSS, Hugo resources.PostCSS template, production command, and Typography @plugin example across all editions. Code was reviewed statically but not executed; remaining sample code was not fully audited."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked that internal kenji.blog post links resolve to repository content slugs. Consulted the official Tailwind, Hugo, PostCSS CLI, and Google documentation listed here. External links outside these references and language-by-language link parity remain unverified."
+        }
+      },
+      "limitations": [
+        "Partial review only; not every sentence in the article was compared with its translation.",
+        "No npm install, Hugo build, PostCSS run, browser test, or visual review was performed.",
+        "Internal links were resolved against repository content metadata; external link availability and translation parity outside the reviewed blocks remain unverified."
+      ],
+      "references": [
+        {
+          "title": "Tailwind CSS: Install with PostCSS",
+          "url": "https://tailwindcss.com/docs/installation/using-postcss"
+        },
+        {
+          "title": "Tailwind CSS: Detecting classes in source files",
+          "url": "https://tailwindcss.com/docs/detecting-classes-in-source-files"
+        },
+        {
+          "title": "Tailwind CSS: Upgrade guide",
+          "url": "https://tailwindcss.com/docs/upgrade-guide"
+        },
+        {
+          "title": "Hugo: css.PostCSS",
+          "url": "https://gohugo.io/functions/css/postcss/"
+        },
+        {
+          "title": "Hugo: Install editions",
+          "url": "https://gohugo.io/installation/linux/"
+        },
+        {
+          "title": "PostCSS CLI README",
+          "url": "https://github.com/postcss/postcss-cli/blob/master/README.md"
+        },
+        {
+          "title": "Google: Core Web Vitals",
+          "url": "https://developers.google.com/search/docs/appearance/core-web-vitals"
+        }
+      ]
+    },
+    "post/hugo_tailwindcss導入/index.zh-cn.md": {
+      "source": "post/hugo_tailwindcss導入/index.md",
+      "translation": "post/hugo_tailwindcss導入/index.zh-cn.md",
+      "sourceHash": "c34a7b038310f2349d8f77eca4adb2ab27a855ab69cb831271e8f368a2a928b0",
+      "translationHash": "4c7131ab1114541d3e5eb2c35b4319196ea72dec2ab34841d01a34f248ed38de",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "summary": "Targeted AI review of all 13 editions. Corrected the unsupported claim that Hugo builds thousands of pages in seconds or milliseconds and softened the claim that Tailwind eliminates file switching. Also updated Tailwind v4 PostCSS integration, Hugo requirements and source detection, plugin and Typography usage, performance claims, build/hot-reload timing, and operational guidance. Shared code signatures were aligned across editions; complete prose and all code samples were not reviewed sentence by sentence.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the introduction performance and workflow claims, revised Tailwind integration, Hugo requirements, performance analysis, development workflow, and summary blocks in Japanese and all 12 translations. Other prose remains unchecked."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Tailwind CSS v4, @tailwindcss/postcss, PostCSS CLI, Hugo Pipes, @source, @plugin, FCP, CSS transfer size, and Core Web Vitals terminology in the revised blocks."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Removed fixed purge/compression percentages and the oversimplified RTT-to-FCP equation. Retained only an explicitly simplified compressed-byte model with measured inputs; no performance results were asserted or generated."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Aligned the v4 package installation, PostCSS config, @import/@source CSS, Hugo resources.PostCSS template, production command, and Typography @plugin example across all editions. Code was reviewed statically but not executed; remaining sample code was not fully audited."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked that internal kenji.blog post links resolve to repository content slugs. Consulted the official Tailwind, Hugo, PostCSS CLI, and Google documentation listed here. External links outside these references and language-by-language link parity remain unverified."
+        }
+      },
+      "limitations": [
+        "Partial review only; not every sentence in the article was compared with its translation.",
+        "No npm install, Hugo build, PostCSS run, browser test, or visual review was performed.",
+        "Internal links were resolved against repository content metadata; external link availability and translation parity outside the reviewed blocks remain unverified."
+      ],
+      "references": [
+        {
+          "title": "Tailwind CSS: Install with PostCSS",
+          "url": "https://tailwindcss.com/docs/installation/using-postcss"
+        },
+        {
+          "title": "Tailwind CSS: Detecting classes in source files",
+          "url": "https://tailwindcss.com/docs/detecting-classes-in-source-files"
+        },
+        {
+          "title": "Tailwind CSS: Upgrade guide",
+          "url": "https://tailwindcss.com/docs/upgrade-guide"
+        },
+        {
+          "title": "Hugo: css.PostCSS",
+          "url": "https://gohugo.io/functions/css/postcss/"
+        },
+        {
+          "title": "Hugo: Install editions",
+          "url": "https://gohugo.io/installation/linux/"
+        },
+        {
+          "title": "PostCSS CLI README",
+          "url": "https://github.com/postcss/postcss-cli/blob/master/README.md"
+        },
+        {
+          "title": "Google: Core Web Vitals",
+          "url": "https://developers.google.com/search/docs/appearance/core-web-vitals"
+        }
+      ]
+    },
+    "post/hugo_tailwindcss導入/index.zh-tw.md": {
+      "source": "post/hugo_tailwindcss導入/index.md",
+      "translation": "post/hugo_tailwindcss導入/index.zh-tw.md",
+      "sourceHash": "c34a7b038310f2349d8f77eca4adb2ab27a855ab69cb831271e8f368a2a928b0",
+      "translationHash": "d77a97efff94084f2ea3de15ba76b22fd58de2fc24bedb045acb260bdfd89cc7",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "summary": "Targeted AI review of all 13 editions. Corrected the unsupported claim that Hugo builds thousands of pages in seconds or milliseconds and softened the claim that Tailwind eliminates file switching. Also updated Tailwind v4 PostCSS integration, Hugo requirements and source detection, plugin and Typography usage, performance claims, build/hot-reload timing, and operational guidance. Shared code signatures were aligned across editions; complete prose and all code samples were not reviewed sentence by sentence.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the introduction performance and workflow claims, revised Tailwind integration, Hugo requirements, performance analysis, development workflow, and summary blocks in Japanese and all 12 translations. Other prose remains unchecked."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Tailwind CSS v4, @tailwindcss/postcss, PostCSS CLI, Hugo Pipes, @source, @plugin, FCP, CSS transfer size, and Core Web Vitals terminology in the revised blocks."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Removed fixed purge/compression percentages and the oversimplified RTT-to-FCP equation. Retained only an explicitly simplified compressed-byte model with measured inputs; no performance results were asserted or generated."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Aligned the v4 package installation, PostCSS config, @import/@source CSS, Hugo resources.PostCSS template, production command, and Typography @plugin example across all editions. Code was reviewed statically but not executed; remaining sample code was not fully audited."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked that internal kenji.blog post links resolve to repository content slugs. Consulted the official Tailwind, Hugo, PostCSS CLI, and Google documentation listed here. External links outside these references and language-by-language link parity remain unverified."
+        }
+      },
+      "limitations": [
+        "Partial review only; not every sentence in the article was compared with its translation.",
+        "No npm install, Hugo build, PostCSS run, browser test, or visual review was performed.",
+        "Internal links were resolved against repository content metadata; external link availability and translation parity outside the reviewed blocks remain unverified."
+      ],
+      "references": [
+        {
+          "title": "Tailwind CSS: Install with PostCSS",
+          "url": "https://tailwindcss.com/docs/installation/using-postcss"
+        },
+        {
+          "title": "Tailwind CSS: Detecting classes in source files",
+          "url": "https://tailwindcss.com/docs/detecting-classes-in-source-files"
+        },
+        {
+          "title": "Tailwind CSS: Upgrade guide",
+          "url": "https://tailwindcss.com/docs/upgrade-guide"
+        },
+        {
+          "title": "Hugo: css.PostCSS",
+          "url": "https://gohugo.io/functions/css/postcss/"
+        },
+        {
+          "title": "Hugo: Install editions",
+          "url": "https://gohugo.io/installation/linux/"
+        },
+        {
+          "title": "PostCSS CLI README",
+          "url": "https://github.com/postcss/postcss-cli/blob/master/README.md"
+        },
+        {
+          "title": "Google: Core Web Vitals",
+          "url": "https://developers.google.com/search/docs/appearance/core-web-vitals"
+        }
+      ]
+    }
+  }
+}
