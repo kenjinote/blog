@@ -307,7 +307,7 @@ ATP (Adenosintriphosphat) ist ein wichtiger Energieträger, den Zellen nutzen. F
 3. **Der rotierende Nanomotor F1Fo-ATP-Synthase**:
    - Die Drehzahl hängt von den Bedingungen ab
    - Die rotierende zentrale Gamma-Achse deformiert mechanisch die katalytischen Untereinheiten des F1-Kopfes und erzwingt so die Kondensation von ADP und anorganischem Phosphat (Pi) zu ATP.
-Der Protonenfluss durch Fo dreht den c-Ring und die γ-Achse. Dadurch ändern sich die Konformationen der katalytischen Zentren von F1, was die ATP-Synthese ermöglicht. Paul Boyer und John Walker erhielten 1997 den Nobelpreis für Chemie für die Aufklärung des ATP-Synthesemechanismus. Im selben Jahr beobachteten Hiroyuki Noji, Masasuke Yoshida und Kazuhiko Kinosita die Rotation von F1 direkt an einzelnen Molekülen. Rotationsgeschwindigkeit und Energieeffizienz hängen von Bedingungen und Messdefinition ab; deshalb wird hier kein allgemeiner Wert angegeben.
+Der Protonenfluss durch Fo dreht den c-Ring und die γ-Achse. Dadurch ändern sich die Konformationen der katalytischen Zentren von F1, was die ATP-Synthese ermöglicht. Paul Boyer und John Walker erhielten 1997 den Nobelpreis für Chemie für die Aufklärung des ATP-Synthesemechanismus. Im selben Jahr beobachteten Hiroyuki Noji, Ryohei Yasuda, Masasuke Yoshida und Kazuhiko Kinosita die Rotation von F1 direkt an einzelnen Molekülen. Rotationsgeschwindigkeit und Energieeffizienz hängen von Bedingungen und Messdefinition ab; deshalb wird hier kein allgemeiner Wert angegeben.
 
 ### 5.2 Abstimmung von endokrinem und autonomem Nervensystem: HPA-Achse und Rückkopplung
 

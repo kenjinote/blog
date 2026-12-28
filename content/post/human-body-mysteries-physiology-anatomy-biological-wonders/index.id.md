@@ -296,7 +296,7 @@ ATP (adenosin trifosfat) merupakan pembawa energi utama yang digunakan sel. Bebe
 
 3. **Motor Nano Molekuler Berputar: F1Fo-ATP Sintase**:
    - Proton bertekanan tinggi di ruang antarmembran meluncur kembali ke matriks melalui saluran subunit Fo layaknya turbin pembangkit listrik tenaga air, memutar cincin rotor-c secara mekanis dengan kecepatan 100 hingga 300 putaran per detik.
-Aliran proton melalui Fo memutar cincin-c dan poros pusat, sehingga memicu perubahan konformasi pada situs katalitik F1 dan mendukung sintesis ATP. Paul Boyer dan John Walker menerima Nobel Kimia 1997 atas penjelasan mekanisme sintesis ATP. Pada tahun yang sama, Hiroyuki Noji, Masasuke Yoshida, dan Kazuhiko Kinosita mengamati langsung rotasi F1 pada tingkat molekul tunggal. Kecepatan rotasi dan efisiensi energi bergantung pada kondisi serta batas pengukuran, sehingga tidak diberikan satu nilai universal.
+Aliran proton melalui Fo memutar cincin-c dan poros pusat, sehingga memicu perubahan konformasi pada situs katalitik F1 dan mendukung sintesis ATP. Paul Boyer dan John Walker menerima Nobel Kimia 1997 atas penjelasan mekanisme sintesis ATP. Pada tahun yang sama, Hiroyuki Noji, Ryohei Yasuda, Masasuke Yoshida, dan Kazuhiko Kinosita mengamati langsung rotasi F1 pada tingkat molekul tunggal. Kecepatan rotasi dan efisiensi energi bergantung pada kondisi serta batas pengukuran, sehingga tidak diberikan satu nilai universal.
 
 ### 5.2 Koordinasi Sistem Endokrin dan Saraf Otonom: Sumbu HPA dan Umpan Balik
 

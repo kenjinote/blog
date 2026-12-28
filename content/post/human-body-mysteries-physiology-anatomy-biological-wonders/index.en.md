@@ -300,8 +300,8 @@ ATP (adenosine triphosphate) is a major energy carrier used by cells. Estimates 
 
 3. **The Rotary Nanomotor: F1Fo-ATP Synthase**:
    - Rotation rate varies with conditions
-   - This rotation turns the asymmetrical central gamma shaft, which sequentially deforms the catalytic beta subunits of the soluble F1 headpiece through three successive conformational states: "Open" (ADP and Pi bind), "Loose" (substrates align), and "Tight" (spontaneous ATP condensation).
-Proton flow through Fo rotates the c-ring and central shaft, driving conformational changes in F1 catalytic sites that promote ATP synthesis. Paul Boyer and John Walker received the 1997 Nobel Prize in Chemistry for elucidating the ATP synthesis mechanism. That year, Hiroyuki Noji, Masasuke Yoshida, and Kazuhiko Kinosita directly observed F1 rotation at the single-molecule level. Rotation rate and energy efficiency depend on conditions and measurement boundaries, so no universal value is given here.
+   - This rotation turns the asymmetrical central gamma shaft, which sequentially deforms the catalytic beta subunits of the soluble F1 headpiece through three successive conformational states: "Loose" (ADP and Pi bind), "Tight" (ATP forms), and "Open" (ATP is released).
+Proton flow through Fo rotates the c-ring and central shaft, driving conformational changes in F1 catalytic sites that promote ATP synthesis. Paul Boyer and John Walker received the 1997 Nobel Prize in Chemistry for elucidating the ATP synthesis mechanism. That year, Hiroyuki Noji, Ryohei Yasuda, Masasuke Yoshida, and Kazuhiko Kinosita directly observed F1 rotation at the single-molecule level. Rotation rate and energy efficiency depend on conditions and measurement boundaries, so no universal value is given here.
 
 ### 5.2 Coordination of Endocrine and Autonomic Systems: The HPA Axis and Feedback
 

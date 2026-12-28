@@ -6,8 +6,8 @@
   "reviewer": "Codex (AI)",
   "sourceLocale": "ja",
   "scope": "Structural inventory of the Japanese source and 12 translations; made targeted cross-locale corrections to neuron count, DMN energy attribution, immune shutdown timeline, V(D)J receptor diversity, and self-reactivity. Full article meaning, terminology, scientific claims, diagrams, and links remain under review. Added a targeted cross-locale review of section 7.2 (iPS cells): potency terminology, the 2006 candidate-factor screen, reprogramming/epigenetic-memory claims, and clinical-use caveats. Added a targeted cross-locale review of section 7.1 (morphogen signaling and Hox genes), including limits of the Turing model, concentration-response simplifications, and lineage variation in Hox spatial colinearity. Also rechecked the opening framing of section 7.1 to avoid implying that the fertilized egg itself reads positional coordinates. Reviewed sections 3.1 and 3.3 across the Japanese source and all 12 translations, including neutrophil extracellular traps, antigen presentation, thymic selection, and peripheral tolerance. Rechecked the introduction across the Japanese source and all 12 translations, including reference-model cell counts, red-cell proportions, water fraction, and classification-dependent cell-type counts. Also reviewed section 2.2 across all 13 editions, covering activity-dependent LTP/LTD families and one NMDA-dependent LTP pathway, with limits on its relation to memory. Also reviewed section 2.3 across all 13 editions, qualifying the DMN’s associated cognitive processes, its relationship to task-related networks, and whole-brain energy use. Also reviewed section 2.4 across all 13 editions, distinguishing the philosophical hard-problem question from empirical theories and current comparative evidence. Also reviewed the conclusion across all 13 editions for unsupported quantitative claims, overstatement of biological mechanisms, duplicated text, and evolutionary framing. Also rechecked section 5.2 across all 13 editions, including timing claims, hypothalamic regulatory role, and HPA-axis feedback. Also reviewed section 5.3 across all 13 editions, including hemoglobin form and cooperativity, oxygen partial-pressure variability, and distinction between Bohr and other curve-shifting factors. Also reviewed section 2.1 across all 13 editions, including neuron/glia and synapse-count uncertainty, resting-potential mechanisms, action-potential initiation and refractory-period directionality, and Hodgkin-Huxley history.",
-  "sourceHash": "551f69584d47391f1bb9fbac5a5969cd1b1e2e53710d1f021e0c19aa3ed4b1c9",
-  "englishTranslationHash": "163826cd06bbf4d1281e83a15cd1c9079b558fa7867153e83de87358c5ac6542",
+  "sourceHash": "89973c2fd66f1c57cf953307b8153abd8c8fccff1f03d6c62ebf8f6977549979",
+  "englishTranslationHash": "3883c81af8e9555a731d06a96b8ef84e6d4d9086f9fb2545051a6cb73910b609",
   "findings": [
     "All 13 editions have 25 headings and 13 text-diagram blocks after schematic simplifications in sections 2.1, 5.2, and 5.3.",
     "The English section heading said 860 billion neurons while its paragraph and Japanese source said about 86 billion. Corrected the heading to 86 billion.",
@@ -41,7 +41,8 @@
     "Revised the conclusion across all 13 editions: removed unsupported per-second cell and immune decision counts, unsupported synapse and ATP-efficiency claims, and deterministic epigenetic framing; removed a duplicated microbiome sentence; and described evolution with adaptation, constraints, and trade-offs rather than perfect optimization.",
     "Revised section 5.2 across all 13 editions: qualified neural/hormonal timing and hypothalamic coordination; described CRH/AVP, ACTH, and cortisol feedback as reducing HPA-axis activity rather than instantly ending the response; retained qualified glucose regulation.",
     "Revised section 5.3 across all 13 editions: qualified heartbeat and vessel-length estimates; identified adult HbA as the predominant form; described cooperative reversible oxygen binding; and separated the Bohr effect (CO2/pH) from temperature and 2,3-BPG effects.",
-    "Revised section 2.1 across all 13 editions: qualified neuron/glia estimates and total synapse counts; distinguished the Nernst equilibrium potential for one ion from multi-ion resting membrane voltage; described the Na+/K+ pump as maintaining gradients; located spike initiation near the axon initial segment; and qualified refractory-period directionality."
+    "Revised section 2.1 across all 13 editions: qualified neuron/glia estimates and total synapse counts; distinguished the Nernst equilibrium potential for one ion from multi-ion resting membrane voltage; described the Na+/K+ pump as maintaining gradients; located spike initiation near the axon initial segment; and qualified refractory-period directionality.",
+    "Corrected the ATP-synthase binding-change state order in English (L binds substrates, T forms ATP, O releases product) and added Ryohei Yasuda to the 1997 F1 rotation-observation author list in all 13 editions."
   ],
   "sources": [
     "https://doi.org/10.1002/cne.21974",
@@ -124,17 +125,17 @@
     "The latest full-site Hugo build failed after about 10 minutes on template timeouts in related-content and article-list rendering."
   ],
   "translationHashes": {
-    "ar": "b0bfb3719b00b709e0b210711f7bad333e59906b6f5170ff3d5e87f1b0d176b0",
-    "de": "201374f008c5ca20900835d5c0b8f9167ee2b676633931ca9e88ba7dc97f2891",
-    "en": "163826cd06bbf4d1281e83a15cd1c9079b558fa7867153e83de87358c5ac6542",
-    "es": "6dd5166d2dc714d4850042b0f6edec4ed8832dd7494bad3cee43da811107fbe9",
-    "fr": "c224efa4755795cbff46627e3e55c1ff521ed2e71464734a4277935adf1a58da",
-    "hi": "340b2d5a35f7f537675b58fdd129c4e2dd88da0c812abbf607a07d9f5ecb1ee6",
-    "id": "156d2a9b9af01c8eff902b264b7a875c5b7499c49f37cd253a1fcedc8e599358",
-    "ko": "9b6b7fdd42ae30ce44153802c6cfcc896d2bb69e120716e15ee2531fee15b1b8",
-    "pt": "183216426473772625e0600347b8a6dc5ef0008f11458d9a1afc27f0eba85a22",
-    "ru": "ea55fd35559ad18f0e1f59afbba1244d4a841971df38d21d2e6ff4bfd45c2a1c",
-    "zh-cn": "a10026bbd891617a5d19dc38575e9e9e9f8fab6db24880805433a5256921efa3",
-    "zh-tw": "054631a0013a7234fac18bc8dc73191c624d1855225c63e9e4fd5cfe76454f35"
+    "ar": "045dd3facd7678473c82f59b4bcd7d31a76b30e3818e5cfcc74a0caeb1cb9176",
+    "de": "712cc7493be944ad359a00e6461d21cd51117d6e000d5d7d80f78e37cac5b5e5",
+    "en": "3883c81af8e9555a731d06a96b8ef84e6d4d9086f9fb2545051a6cb73910b609",
+    "es": "941d058c8344995812461e167dfca199405921c9233a848ed69adf2118424d08",
+    "fr": "33445b54ec608c7790c6b1b6963f12e944f64cdc580be4d7babbe39b59dc885e",
+    "hi": "827eb0c107ef0c7502777d1520154f2d71fe6b342ba81fd2116a5b5355ef939a",
+    "id": "d0751674aa67ef42a214cf8b2d4af642bf56940cd3b9d5e3104cdb7912460d44",
+    "ko": "39bba6df6ba4accdeb5990b7debe846ef5b0f865fc223fd9c3e833eec01c38cc",
+    "pt": "f061e181f148b9253d3edea9fc04caa357075a3dad9d4b37e4142ba337d613b6",
+    "ru": "b68bf5fe83193f2d86f90bd14af38fa86e76016972a3122e69cd53ef9db55263",
+    "zh-cn": "3a5fc4ac4766b41a56b33012dad33f32d0b5b14e21f91ba6cbb6ca44852c66e4",
+    "zh-tw": "d1ba64e669bc6e349b5518c9c55dab29e45f11658b7d7e6a6610ec7cdd59f56e"
   }
 }

@@ -310,7 +310,7 @@ El ATP (trifosfato de adenosina) es un importante portador de energía que utili
 3. **El nanomotor molecular rotatorio: F1Fo-ATP sintasa**:
    - La velocidad de giro varía según las condiciones
    - El giro del eje central gamma impone sucesivas deformaciones a las subunidades catalíticas del dominio F1, alternando entre conformaciones abierta, laxa y apretada, fusionando mecánicamente ADP y fosfato inorgánico (Pi) en ATP.
-El flujo de protones por Fo hace girar el anillo c y el eje central, lo que induce cambios conformacionales en los sitios catalíticos de F1 y favorece la síntesis de ATP. Paul Boyer y John Walker recibieron el Nobel de Química de 1997 por esclarecer el mecanismo de síntesis de ATP. Ese año, Hiroyuki Noji, Masasuke Yoshida y Kazuhiko Kinosita observaron directamente la rotación de F1 a escala de molécula única. La velocidad de giro y la eficiencia energética dependen de las condiciones y de cómo se midan; por ello no se da un valor universal.
+El flujo de protones por Fo hace girar el anillo c y el eje central, lo que induce cambios conformacionales en los sitios catalíticos de F1 y favorece la síntesis de ATP. Paul Boyer y John Walker recibieron el Nobel de Química de 1997 por esclarecer el mecanismo de síntesis de ATP. Ese año, Hiroyuki Noji, Ryohei Yasuda, Masasuke Yoshida y Kazuhiko Kinosita observaron directamente la rotación de F1 a escala de molécula única. La velocidad de giro y la eficiencia energética dependen de las condiciones y de cómo se midan; por ello no se da un valor universal.
 
 ### 5.2 Coordinación de los sistemas endocrino y nervioso autónomo: eje HPA y retroalimentación
 
