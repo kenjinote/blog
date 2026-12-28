@@ -97643,6 +97643,17 @@
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/history-apollo-11-margaret-hamilton/review.json",
       "evidenceHash": "933daaedba88044b73084d38618a17c1823896f20a1be1c1327537ab5a8c9edd"
+    },
+    "post/hundred-prisoners-problem-permutation-cycles-harmonic-numbers-probability/index.en.md": {
+      "source": "post/hundred-prisoners-problem-permutation-cycles-harmonic-numbers-probability/index.ja.md",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "ad1023b08c4d97b73f6871e6b155bc877a5da3d61176ce0ec05f38717f0b3ec8",
+      "translationHash": "90e70a78852df5857314307c303eb639dd06223da2db68e1beadfbaa9f4c7aed",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/hundred-prisoners-problem-permutation-cycles-harmonic-numbers-probability/review-en-2026-12-28.json",
+      "evidenceHash": "3f0d80528e2d7e810e63964e55850cbc1c2a0fa7b885b8f610f42d9ad5444929",
+      "scopeIncomplete": true
     }
   },
   "updatedAt": "2026-12-28"

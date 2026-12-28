@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/hundred-prisoners-problem-permutation-cycles-harmonic-numbers-probability/index.en.md": {
+      "reviewKind": "ai",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "source": "post/hundred-prisoners-problem-permutation-cycles-harmonic-numbers-probability/index.ja.md",
+      "sourceHash": "ad1023b08c4d97b73f6871e6b155bc877a5da3d61176ce0ec05f38717f0b3ec8",
+      "translationHash": "90e70a78852df5857314307c303eb639dd06223da2db68e1beadfbaa9f4c7aed",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the historical framing and the Step 4 failure-count explanation in English with the Japanese source and primary documents. Corrected the 2003 paper relationship and restricted the E[X]=50 claim to the two compared full-budget strategies."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked cell-probe game, boxes, colored slips, pointer-following, marginal probability, expectation, and the modern numbered-slip problem distinction in the edited passages."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Recomputed 1 - sum(k=51..100) 1/k = 0.3118278206898047, 1 - ln(2) = 0.30685281944005, and the pointer-strategy expected failure count sum(k/k)=50. The full article proof remains unaudited. The targeted Hugo render also passed for all 13 available editions, with two diagrams and no math, diagram, or page errors."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the Japanese and English Python simulation ASTs after normalizing text literals. Control flow and numeric logic match; the only non-text difference is the printed separator width (65 vs 68 characters)."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added and checked the primary 2003 BRICS paper link and the DOI for Curtin and Warshauer (2006), the cited optimality source. The targeted render returned HTTP 200 for all 13 pages."
+        }
+      },
+      "summary": "Corrected two verified overstatements in the English edition: the relation between the 2003 paper and the modern puzzle, and the claim that every strategy has exactly 50 expected failures. Clarified that the 100,000-trial simulation cannot confirm a 2^-100 survival probability.",
+      "limitations": [
+        "AI-authored; native English proofreading remains needed.",
+        "The full English article has not been checked section by section.",
+        "Other translations and the Japanese source still need article-wide review; this record covers the cited historical framing, expectation claim, and simulation interpretation only.",
+        "No deployed-page verification was performed for this article."
+      ]
+    }
+  },
+  "renderReport": "docs/translation-review/post/hundred-prisoners-problem-permutation-cycles-harmonic-numbers-probability/render-2026-12-28-after-en-correction.json"
+}

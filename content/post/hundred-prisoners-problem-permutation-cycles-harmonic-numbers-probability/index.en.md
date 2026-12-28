@@ -1,6 +1,6 @@
 ---
 title: "Why Can 100 Prisoners Survive Just by Changing How They Open Boxes? Permutation Cycles, Harmonic Numbers, and Correlation Coupling"
-description: "In Peter Bro Miltersen's famous 100 Prisoners Problem, independent random search yields a survival probability of 2^-100 (7.89 × 10^-31), yet Sven Skyum's pointer-following strategy boosts joint survival to 31.18%. We rigorously derive the exact harmonic number formula via disjoint cycle decomposition of the symmetric group S_2n and Cauchy's cycle formula, and resolve the information-theoretic paradox of how zero-communication correlation coupling bundles failures."
+description: "A mathematical analysis of the 100 Prisoners Problem, deriving its exact survival probability from permutation cycles and harmonic numbers, explaining how the strategy couples failures without communication, and placing the puzzle in context with Gál and Miltersen's related 2003 team-search game."
 slug: "hundred-prisoners-problem-permutation-cycles-harmonic-numbers-probability"
 date: "2026-10-14T12:00:00+09:00"
 image: "eyecatch.jpg"
@@ -18,7 +18,7 @@ draft: false
 
 ## 1. Introduction: The Chasm Between $2^{-100}$ and $31.18\%$
 
-In 2003, Danish computer scientist <strong>Peter Bro Miltersen</strong> of Aarhus University included a seemingly impossible probability puzzle in a joint paper with Anna Gál presented at the International Colloquium on Automata, Languages, and Programming (ICALP 2003: *"The Cell Probe Complexity of Succinct Data Structures"*). Now universally celebrated as the <strong>100 Prisoners Problem</strong>, this puzzle—along with its astonishing optimal solution discovered by Miltersen's colleague <strong>Sven Skyum</strong>—stands as one of the most counterintuitive triumphs in modern combinatorics, probability theory, and information science.
+In a 2003 paper on cell-probe complexity, Anna Gál and Peter Bro Miltersen studied a related team-search game with boxes and colored slips. They wrote that Sven Skyum had pointed out a strategy whose success probability stays bounded away from zero when the number of boxes equals the number of slips, and left its construction as an exercise. This is a close predecessor of the modern <strong>100 Prisoners Problem</strong>, but the rules are not identical. [Read the paper](https://brics.dk/RS/03/44/BRICS-RS-03-44.pdf).
 
 Let us first state the exact mathematical rules of the problem.
 
@@ -343,11 +343,11 @@ Individual prisoner $i$ still succeeds with probability $\frac{1}{2}$ and fails 
 
 Let $F_i$ be the event that prisoner $i$ fails ($P(F_i) = \frac{1}{2}$), and let $X_i = \mathbb{I}(F_i) \in \{0, 1\}$ be its indicator random variable. The total number of failing prisoners in a trial is $X = \sum_{i=1}^{2n} X_i$.
 
-By <strong>Linearity of Expectation</strong>—which holds unconditionally regardless of whether the variables $X_i$ are independent or correlated—the expected number of failing prisoners is an absolute invariant across *all* strategies:
+By <strong>Linearity of Expectation</strong>, the expected failure count is the sum of the individual failure probabilities, regardless of dependence. In the two strategies compared here—independent search and pointer-following—each prisoner has marginal failure probability $\frac{1}{2}$, so both have expected failure count $n = 50$. A strategy that uses fewer than $n$ openings can have a lower individual success probability and therefore a higher expected failure count; $50$ is not an invariant of every possible strategy:
 
 $$\mathbb{E}[X] = \mathbb{E}\left[\sum_{i=1}^{2n} X_i\right] = \sum_{i=1}^{2n} \mathbb{E}[X_i] = 2n \times \frac{1}{2} = n = 50$$
 
-No matter what strategy the prisoners invent, <strong>on average, exactly $50$ prisoners will fail per game</strong>.
+Under either strategy discussed here, <strong>the average is exactly $50$ failed prisoners per game</strong>.
 
 How, then, does the Pointer-Following Strategy maximize $P(X = 0)$ (the probability of *zero* failures) while holding the average number of failures fixed at $\mathbb{E}[X] = 50$?
 
@@ -389,7 +389,7 @@ flowchart TD
 
 ### Step 4: Curtin and Warshauer's Optimality Theorem (2006)
 
-Could an even cleverer strategy achieve $35\%$ or $40\%$? In 2006, mathematicians <strong>Eugene Curtin</strong> and <strong>Max Warshauer</strong> published a landmark proof in *The Mathematical Intelligencer* (*"The Locker Puzzle"*) establishing that the cycle-following strategy is <strong>strictly optimal</strong>:
+Could an even cleverer strategy achieve $35\%$ or $40\%$? In 2006, mathematicians <strong>Eugene Curtin</strong> and <strong>Max Warshauer</strong> published <em><a href="https://doi.org/10.1007/BF02986999">The Locker Puzzle</a></em> in <em>The Mathematical Intelligencer</em>, establishing that the cycle-following strategy is <strong>strictly optimal</strong>:
 
 > <strong>Theorem 2 (Curtin–Warshauer Optimality Theorem, 2006)</strong>
 > For the $2n$-prisoner problem with query limit $n$ and no communication, no deterministic or randomized strategy $S$ can achieve a joint survival probability exceeding that of the Pointer-Following Strategy:
@@ -518,7 +518,7 @@ Executing the script produces the following empirical results:
 [Sim]    Independent Search P(1 <= X <= 50): 0.5412 (Theory: ~0.5398)
 ```
 
-Every theoretical claim is confirmed:
+The simulation results are consistent with the theoretical analysis. A run of $100,000$ trials cannot empirically confirm the independent strategy's survival probability of $2^{-100}$; observing no surviving trial is expected at that scale:
 1. <strong>Empirical Convergence</strong>: Over $100,000$ random permutations, the cycle-following strategy achieves a $31.214\%$ collective survival rate, converging tightly to the analytical value $1 - (H_{100} - H_{50}) \approx 31.1828\%$.
 2. <strong>Conservation of Expected Failures</strong>: Both strategies yield an average of $\approx 50.0$ failing prisoners per trial, confirming Linearity of Expectation.
 3. <strong>Complete Elimination of $1 \le X \le 50$</strong>: Out of $100,000$ trials under the cycle strategy, <strong>not a single trial produced between $1$ and $50$ failures</strong> ($P(1 \le X \le 50) = 0$). Whenever failure occurred, at least $51$ prisoners failed in unison.
@@ -536,4 +536,4 @@ Let us synthesize the three pillars that explain why $100$ prisoners can raise t
 3. <strong>Information-Theoretic Correlation Coupling (Failure Bundling)</strong>:
    While each prisoner's marginal success probability remains $\frac{1}{2}$ and the expected number of failures remains $\mathbb{E}[X] = 50$, aligning everyone's trajectory with the shared permutation $\pi$ couples their fates. By bundling all failures into catastrophic $51$-to-$100$-prisoner collapses and vacating the $1 \le X \le 50$ regime, the prisoners carve out a $31.18\%$ sanctuary of zero failures—the absolute theoretical maximum proven by Curtin and Warshauer.
 
-Historically, Anna Gál and Peter Bro Miltersen formulated this puzzle while studying the <strong>cell probe complexity of succinct data structures</strong>: they hoped to prove a strong lower bound on how many memory cells an algorithm must probe by showing that multiple non-communicating queries could not all succeed with high probability when probing only half the memory. Sven Skyum's cycle-following solution shattered that assumption, demonstrating that shared structural randomness allows non-communicating query processes to correlate their successes to a degree that defies naive independence.
+The historical link is more specific: Gál and Miltersen's 2003 cell-probe paper describes a related team game with colored slips. It reports Skyum's observation that a constant-success protocol exists when the numbers of boxes and slips are equal, and leaves the construction as an exercise. The modern numbered-slip puzzle is closely related, but the paper does not state its rules exactly as given here.
