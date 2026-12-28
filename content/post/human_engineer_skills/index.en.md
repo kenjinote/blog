@@ -72,9 +72,7 @@ Even if you feed a prompt into an AI saying, "Write code for a system that incre
 2. **Scoping requirements**: Weighing technical feasibility against cost (ROI) and deciding "what not to do."
 3. **Formalizing specifications**: Translating ambiguous requirements into clear logical constraints (prompts or architecture blueprints) that AI can understand.
 
-This "high-level human-to-human communication and negotiation" is a highly personalized and valuable skill that AI can never replace.
-
----
+Communication with stakeholders and understanding their context remain important. AI tools can help summarize information and draft questions, but requirements still need to be validated and decisions made with accountable stakeholders.
 
 ## 3. Human-Specific Skill 2: Domain-Driven Design (DDD) and Modeling
 
@@ -129,8 +127,8 @@ AI can help compare options and surface risks, but choosing acceptable risks req
 
 ### 4.2 [Asynchronous](https://kenji.blog/en/p/event-driven-architecture-async/) Communication and Eventual [Consistency](https://kenji.blog/en/p/cap-theorem-distributed-systems-tradeoff/)
 
-As systems scale up, inter-service coordination transitions from synchronous communication via [REST API](https://kenji.blog/en/p/graphql-vs-rest-api-overfetching-type-safety/)s to asynchronous communication using message queues (such as Kafka or RabbitMQ). Here, data consistency shifts from immediate consistency to "Eventual [Consistency](https://kenji.blog/en/p/cap-theorem-distributed-systems-tradeoff/)."
-At what point should advanced architectural patterns like the Saga pattern or [CQRS](https://kenji.blog/en/p/event-driven-architecture-async/) (Command Query Responsibility Segregation) be introduced? Making these complex decisions and drawing the blueprint for the entire system is exactly where the true worth of a senior engineer shines.
+Distributed systems can use synchronous request-response communication such as REST or asynchronous events through message queues. A system does not have to switch to asynchronous communication just because it grows; the choice depends on latency, failure behavior, retries, ordering, and operational cost.
+Asynchronous systems may need to handle eventual consistency across services. Patterns such as Saga and CQRS can help with particular problems, but add complexity and should be introduced when there is a clear need.
 
 ```mermaid
 flowchart LR
@@ -152,8 +150,8 @@ The more AI-generated code there is, the higher the risk that "code nobody fully
 
 ### 5.1 Designing Observability
 
-To rapidly resolve system outages, simply pasting error logs into an AI is insufficient. In a microservices environment, a single request traverses dozens of services.
-Engineers must appropriately build the "three pillars of observability"—Logs, Metrics, and Traces—into the system. It is a human's role to utilize tools like OpenTelemetry to build a foundation that can pinpoint "which database query in which service is experiencing latency" through distributed tracing.
+A request may cross multiple services in a microservices environment, so isolated logs may not be enough to explain delays or failures. Correlation identifiers and distributed traces help connect events across services.
+Logs, metrics, and traces are often described as three common observability signals, not an exhaustive list. OpenTelemetry helps generate, collect, and export telemetry; other tools provide storage and visualization. Instrumentation should fit operational questions, privacy needs, and cost constraints.
 
 ### 5.2 Environment-Dependent Bugs and Chaos Engineering
 
@@ -166,43 +164,13 @@ As systems become more complex, the value of engineers possessing "low-level kno
 
 ## 6. The Value Function and Time Allocation of Engineers in the AI Era
 
-As discussed thus far, the skill set required of engineers in the AI era is undergoing a massive paradigm shift. If we model this mathematically, the value created by an engineer ($V$) could be expressed as follows:
+An engineer’s value and time allocation in the AI era cannot be represented by one universal formula or fixed percentages. They vary with the role, work, tools, and organizational practices. What matters is combining domain knowledge, requirements work, design, implementation, and verification while remaining accountable for outcomes that AI tools help produce.
 
-$$ V = \left( \sum_{i=1}^{n} \text{DomainKnowledge}_i + \text{ArchitectureSkill} + \text{ProblemSolving} \right) \times \text{AI\_Leverage}^{\alpha} $$
-
-Traditional "coding speed" and "syntax memory" have been eliminated from this formula. Instead, it is structured to generate exponential value by multiplying the "sum" of deep domain knowledge, architecture design skills, and complex problem-solving abilities by the leverage of mastering AI ($\text{AI\_Leverage}^{\alpha}$).
-
-This paradigm shift will also be clearly evident in how engineers use their time on a daily basis (time allocation).
-
-```mermaid
-pie title Engineer Time Allocation (Pre-AI)
-  "Coding / Fixing Syntax Errors": 50
-  "Requirements Definition / System Design": 20
-  "Implementing and Running Tests": 20
-  "Production Ops / Debugging": 10
-```
-
-```mermaid
-pie title Engineer Time Allocation (AI Era)
-  "Domain Modeling and Architecture Design": 40
-  "Prompting AI and Code Validation": 20
-  "Advanced Production Debugging and Ops": 30
-  "Self-Coding (Core Areas)": 10
-```
-
-In the AI era, engineers will be elevated from "code typists" to "conductors orchestrating the entire system." Precisely because AI will write massive amounts of code, the role of "reviewer" and "architect"—who monitors and governs whether the code is pointing in the right direction, satisfies security requirements, and aligns with the overall system architecture—will be demanded of all engineers, from junior to senior levels.
-
----
+If routine coding takes less time, more time may become available for requirements, design, code review, security checks, and operations. There are no standard percentages for this shift; each organization and project needs to measure its own work.
 
 ## 7. Conclusion: Don't Resist Evolution, Ride the Wave
 
-The "era of AI writing code" is not a threat to engineers, but the greatest opportunity in history. Just as the transition from assembly language to C occurred in the past, and just as the evolution from manual memory pointer management to [Java](https://kenji.blog/en/p/programming-languages-history-paradigm-evolution/)'s garbage collection took place, code generation by AI is simply "moving up one level of abstraction."
+The effects of AI-generated code vary with the role, tools, and working practices. These tools may speed up some implementation tasks, but they do not remove the need to understand problems, clarify requirements, design systems, verify code, and operate systems safely. Use AI as an aid and measure its impact in each team and project instead of assuming a fixed productivity gain.
 
-Engineers of the future will not be swayed by the trivial specifications of a particular programming language or framework upgrades, but will be able to concentrate their resources on more essential, higher-order human problem solving, such as: **"What is the business challenge?", "How should data be partitioned and integrated?", and "How do we rapidly recover when the system goes down?"**
-
-A true engineer is not someone who writes code, but someone who solves problems.
-Domain modeling, scalable architecture design, communication with stakeholders, and debugging complex systems. For those who continue to polish these "human-specific engineering skills," AI will not be an enemy that takes away jobs, but the ultimate partner that expands their own creativity and productivity tens of times over.
-
-
-
+Domain knowledge, design, testing, review, and operations remain practical skills. Professional growth means combining them with new tools, checking the tools’ outputs, and taking responsibility for the results.
 

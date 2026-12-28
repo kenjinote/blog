@@ -73,9 +73,7 @@ Mesmo se você colocar no prompt da IA "Escreva o código de um sistema que aume
 2. **Definição do escopo dos requisitos**: Ponderar a viabilidade técnica e o custo (ROI) para decidir o que "não fazer".
 3. **Formalização das especificações**: Converter exigências ambíguas em restrições lógicas claras que a IA possa entender (prompts ou diagramas de arquitetura).
 
-Esta "comunicação e negociação de alto nível entre humanos" é uma habilidade altamente valiosa e inerente às pessoas, que a IA nunca será capaz de substituir.
-
----
+A comunicação com as partes interessadas e a compreensão do contexto delas continuam importantes. Ferramentas de IA podem resumir informações e elaborar perguntas, mas os requisitos ainda precisam ser validados e as decisões tomadas com as pessoas responsáveis.
 
 ## 3. Habilidade humana ②: Design Orientado a Domínio (DDD) e Modelagem
 
@@ -130,8 +128,8 @@ A IA pode ajudar a comparar opções e explicitar riscos, mas escolher quais ris
 
 ### 4.2 Comunicação Assíncrona e Consistência Eventual ([Eventual Consistency](https://kenji.blog/pt/p/cap-theorem-distributed-systems-tradeoff/))
 
-Conforme os sistemas escalam, a interação entre serviços passa de comunicações síncronas via APIs REST para comunicações assíncronas usando filas de mensagens ([Kafka](https://kenji.blog/pt/p/event-driven-architecture-message-queue-kafka-rabbitmq/), [RabbitMQ](https://kenji.blog/pt/p/event-driven-architecture-message-queue-kafka-rabbitmq/), etc.). Nesses cenários, a consistência dos dados muda de imediata para "Consistência Eventual".
-Em que momento introduzir padrões de arquitetura avançados como o padrão Saga ou [CQRS](https://kenji.blog/pt/p/event-driven-architecture-async/) (Command Query Responsibility Segregation)? Fazer essas escolhas difíceis e elaborar a planta de todo o sistema é a verdadeira demonstração de valor de um engenheiro sênior.
+Sistemas distribuídos podem usar comunicação síncrona de solicitação e resposta, como REST, ou eventos assíncronos por filas de mensagens. O crescimento do sistema não exige, por si só, a mudança para comunicação assíncrona; a escolha depende da latência, do comportamento em falhas, de novas tentativas, da ordenação e do custo operacional.
+Sistemas assíncronos talvez precisem lidar com consistência eventual entre serviços. Padrões como Saga e CQRS podem ajudar em problemas específicos, mas aumentam a complexidade e devem ser adotados quando houver necessidade clara.
 
 ```mermaid
 flowchart LR
@@ -153,8 +151,8 @@ Quanto mais código for gerado por IA, maior o risco de rodar em produção "có
 
 ### 5.1 Design de Observabilidade (Observability)
 
-Para resolver falhas no sistema rapidamente, apenas colar logs de erro para a IA não é o suficiente. Em um ambiente de microsserviços, uma única requisição passa por dezenas de serviços.
-Os engenheiros precisam incorporar os "três pilares da observabilidade" - Logs, Métricas (Metrics) e Rastreamentos (Traces) - de forma apropriada no sistema. É papel humano construir uma base utilizando OpenTelemetry e afins para identificar via rastreamento distribuído "em qual serviço e em qual query de banco de dados está ocorrendo o atraso".
+Em um ambiente de microsserviços, uma solicitação pode atravessar vários serviços; por isso, logs isolados talvez não expliquem atrasos ou falhas. Identificadores de correlação e traces distribuídos ajudam a relacionar eventos entre serviços.
+Logs, métricas e traces costumam ser descritos como três sinais comuns de observabilidade, não como uma lista exaustiva. OpenTelemetry ajuda a gerar, coletar e exportar telemetria; outras ferramentas fazem o armazenamento e a visualização. A instrumentação deve atender às perguntas operacionais e considerar privacidade e custo.
 
 ### 5.2 Bugs Dependentes de Ambiente e Engenharia do Caos
 
@@ -167,43 +165,13 @@ Com ferramentas adequadas e permissões bem delimitadas, um agente de IA pode aj
 
 ## 6. A Função de Valor e a Alocação de Tempo do Engenheiro na Era da IA
 
-Como discutimos até aqui, o conjunto de habilidades exigidas de um engenheiro na era da IA sofreu uma grande mudança de paradigma. Modelando isso matematicamente, o valor criado pelos engenheiros ($V$) pode ser expresso da seguinte forma:
+O valor de um engenheiro e a distribuição do seu tempo na era da IA não podem ser representados por uma fórmula universal nem por percentuais fixos. Isso varia conforme o papel, o trabalho, as ferramentas e as práticas da organização. O importante é combinar conhecimento do domínio, esclarecimento de requisitos, projeto, implementação e verificação, mantendo a responsabilidade pelos resultados que recebem ajuda de ferramentas de IA.
 
-$$ V = \left( \sum_{i=1}^{n} \text{DomainKnowledge}_i + \text{ArchitectureSkill} + \text{ProblemSolving} \right) \times \text{AI\_Leverage}^{\alpha} $$
-
-Na fórmula acima, "velocidade de codificação" ou "memorização de sintaxes", outrora métricas importantes, foram descartadas. No lugar delas, o modelo reflete que o "somatório" do profundo conhecimento de domínio, capacidade de desenhar arquiteturas e aptidão para solucionar problemas complexos, multiplicado pela alavancagem em saber usar a IA ($\text{AI\_Leverage}^{\alpha}$), produzirá resultados exponenciais.
-
-Essa mudança de paradigma se refletirá claramente também no modo como o engenheiro gerencia o seu tempo diário (alocação de tempo).
-
-```mermaid
-pie title Alocação de Tempo do Engenheiro (Pré-IA)
-  "Codificação e Resolução de Erros de Sintaxe": 50
-  "Definição de Requisitos e Design de Sistemas": 20
-  "Implementação e Execução de Testes": 20
-  "Operações em Produção e Depuração": 10
-```
-
-```mermaid
-pie title Alocação de Tempo do Engenheiro (Era da IA)
-  "Modelagem de Domínio e Design de Arquitetura": 40
-  "Envio de Prompts à IA e Validação de Código": 20
-  "Depuração e Operação Avançada em Produção": 30
-  "Codificação Própria (Áreas Principais)": 10
-```
-
-Na era da IA, o engenheiro eleva-se de "digitador de código" para "maestro responsável por orquestrar todo o sistema". Exatamente porque a IA vai escrever uma imensidade de código, o papel de "revisor" e "arquiteto" — monitorar e orientar se esse código está no rumo certo, atende aos requisitos de segurança e condiz com a arquitetura do sistema inteiro — passará a ser exigido de todos os engenheiros, dos níveis juniores aos seniores.
-
----
+Se tarefas repetitivas de programação exigirem menos tempo, pode sobrar mais tempo para requisitos, projeto, revisão de código, verificações de segurança e operação. Não há percentuais padrão para essa mudança; cada organização e projeto precisa medir o próprio trabalho.
 
 ## 7. Conclusão: Navegar pela onda em vez de rejeitar a evolução
 
-A "era da IA que escreve código" não é uma ameaça para o engenheiro, mas sim a maior oportunidade da história. Assim como a passagem da linguagem Assembly para a linguagem C e a evolução do gerenciamento de [ponteiros](/pt/p/c-language-pointers-memory-management-stack-heap/) de memória para o [Garbage Collection](https://kenji.blog/pt/p/memory-management-garbage-collection/) no [Java](https://kenji.blog/pt/p/programming-languages-history-paradigm-evolution/), a geração de código por IA é apenas "mais uma elevação no nível de abstração".
+O efeito do código gerado por IA varia conforme o papel, as ferramentas e as práticas de trabalho. Essas ferramentas podem acelerar algumas tarefas de implementação, mas não eliminam a necessidade de entender problemas, esclarecer requisitos, projetar sistemas, verificar o código e operar sistemas com segurança. Use a IA como apoio e meça seu impacto em cada equipe e projeto, sem presumir um ganho fixo de produtividade.
 
-O engenheiro do futuro não se preocupará excessivamente com especificações minuciosas de linguagens de programação ou atualizações de versões de frameworks. Pelo contrário, ele concentrará seus recursos na resolução de problemas de mais alto nível e mais humanos, como **"Quais são os problemas do negócio?", "Como devemos segmentar e integrar os dados?"** e **"Como restaurar o sistema rapidamente caso ele saia do ar?"**.
-
-O verdadeiro engenheiro não é a pessoa que escreve o código, mas a pessoa que resolve o problema.
-Modelagem de domínio, desenho de arquiteturas escaláveis, comunicação com as partes envolvidas e depuração de sistemas complexos. Para os que continuarem aperfeiçoando essas "habilidades de engenheiro exclusivas dos humanos", a IA nunca será um inimigo que roubará seus empregos, mas o parceiro supremo capaz de multiplicar sua criatividade e produtividade em dezenas de vezes.
-
-
-
+Conhecimento do domínio, projeto, testes, revisão e operação continuam sendo habilidades práticas. O desenvolvimento profissional combina essas habilidades com novas ferramentas, verifica os resultados e assume responsabilidade por eles.
 

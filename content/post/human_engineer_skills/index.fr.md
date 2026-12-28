@@ -73,9 +73,7 @@ Même si vous entrez un prompt à l'IA lui demandant d' "écrire le code d'un sy
 2. **Définition du périmètre des exigences** : Peser la faisabilité technique et le coût (ROI), et décider de "ce qu'il ne faut pas faire".
 3. **Formalisation des spécifications** : Convertir les exigences ambiguës en contraintes logiques claires (prompts ou diagrammes d'architecture) que l'IA peut comprendre.
 
-Cette "communication et négociation de haut niveau d'humain à humain" est une compétence inhérente et très précieuse que l'IA ne pourra jamais remplacer.
-
----
+La communication avec les parties prenantes et la compréhension de leur contexte restent importantes. Les outils d’IA peuvent résumer des informations et proposer des questions, mais les besoins doivent être validés et les décisions prises avec les personnes responsables.
 
 ## 3. Compétence humaine n°2 : Conception pilotée par le domaine (DDD) et Modélisation
 
@@ -130,8 +128,8 @@ L’IA peut aider à comparer les options et à faire ressortir les risques, mai
 
 ### 4.2 Communication asynchrone et cohérence à terme ([Eventual Consistency](https://kenji.blog/fr/p/cap-theorem-distributed-systems-tradeoff/))
 
-À mesure que les systèmes se développent, la communication entre les services passe d'une communication synchrone via des API REST à une communication asynchrone à l'aide de files d'attente de messages ([Kafka](https://kenji.blog/fr/p/event-driven-architecture-message-queue-kafka-rabbitmq/), [RabbitMQ](https://kenji.blog/fr/p/event-driven-architecture-message-queue-kafka-rabbitmq/), etc.). Ici, la cohérence des données passe d'une cohérence immédiate à une "cohérence à terme (Eventual Consistency)".
-À quel moment faut-il introduire des modèles d'architecture avancés tels que le modèle Saga ou [CQRS](https://kenji.blog/fr/p/event-driven-architecture-async/) (Command Query Responsibility Segregation) ? Prendre ces décisions complexes et dessiner le plan directeur de l'ensemble du système est précisément la véritable valeur d'un ingénieur senior.
+Les systèmes distribués peuvent utiliser des échanges synchrones de requête-réponse comme REST ou des événements asynchrones via une file de messages. La croissance d’un système n’impose pas à elle seule le passage à l’asynchrone ; le choix dépend de la latence, du comportement en cas de panne, des nouvelles tentatives, de l’ordre et du coût d’exploitation.
+Les systèmes asynchrones peuvent nécessiter la gestion de la cohérence éventuelle entre services. Des modèles comme Saga et CQRS peuvent répondre à certains problèmes, mais ajoutent de la complexité ; il est préférable de les adopter lorsqu’un besoin clair le justifie.
 
 ```mermaid
 flowchart LR
@@ -153,8 +151,8 @@ Plus il y a de code généré par l'IA, plus le risque que "du code que personne
 
 ### 5.1 Conception de l'observabilité (Observability)
 
-Pour résoudre rapidement les pannes du système, il ne suffit pas de coller des journaux d'erreurs (logs) dans une IA. Dans un environnement de microservices, une seule requête traverse des dizaines de services.
-Les ingénieurs doivent intégrer de manière appropriée les "trois piliers de l'observabilité" que sont les journaux (Logs), les métriques (Metrics) et les traces (Traces) dans le système. C'est le rôle des humains de créer une infrastructure capable d'identifier "dans quelle requête de base de données de quel service la latence se produit", en utilisant le traçage distribué grâce à des outils comme OpenTelemetry.
+Dans un environnement de microservices, une requête peut traverser plusieurs services ; des journaux isolés ne suffisent donc pas toujours à expliquer les délais ou les pannes. Les identifiants de corrélation et les traces distribuées aident à relier les événements entre services.
+Les journaux, métriques et traces sont souvent présentés comme trois signaux courants d’observabilité, sans constituer une liste exhaustive. OpenTelemetry aide à générer, collecter et exporter la télémétrie ; d’autres outils assurent le stockage et la visualisation. L’instrumentation doit répondre aux besoins opérationnels tout en tenant compte de la confidentialité et du coût.
 
 ### 5.2 Bugs dépendants de l'environnement et ingénierie du chaos (Chaos Engineering)
 
@@ -167,43 +165,13 @@ Plus les systèmes deviennent complexes, plus la valeur des ingénieurs posséda
 
 ## 6. Fonction de valeur et allocation de temps de l'ingénieur à l'ère de l'IA
 
-Comme mentionné jusqu'à présent, les compétences requises [pour les ingénieurs](/fr/p/prompt-engineering-for-engineers/) à l'ère de l'IA subissent un changement de paradigme majeur. Si nous modélisons cela mathématiquement, la valeur créée par un ingénieur ($V$) peut être exprimée comme suit :
+La valeur d’un ingénieur et la répartition de son temps à l’ère de l’IA ne peuvent pas être décrites par une formule universelle ni par des pourcentages fixes. Elles varient selon le rôle, les tâches, les outils et les pratiques de l’organisation. L’essentiel est d’associer connaissance du domaine, clarification des besoins, conception, implémentation et vérification, tout en assumant la responsabilité des résultats auxquels les outils d’IA contribuent.
 
-$$ V = \left( \sum_{i=1}^{n} \text{DomainKnowledge}_i + \text{ArchitectureSkill} + \text{ProblemSolving} \right) \times \text{AI\_Leverage}^{\alpha} $$
-
-La "vitesse de codage" ou la "capacité de mémorisation de la syntaxe" traditionnelles sont exclues de cette formule. En revanche, le levier de la maîtrise de l'IA ($\text{AI\_Leverage}^{\alpha}$) est multiplié par la "somme" des connaissances approfondies du domaine, de la capacité de conception d'architecture et de la capacité de résolution de problèmes complexes, créant ainsi une structure qui génère une valeur exponentielle.
-
-Ce changement de paradigme se reflète également clairement dans l'utilisation quotidienne du temps (allocation de temps) des ingénieurs.
-
-```mermaid
-pie title Répartition du temps de l'ingénieur (Avant l'introduction de l'IA)
-  "Codage et résolution des erreurs de syntaxe": 50
-  "Définition des exigences et conception du système": 20
-  "Implémentation et exécution des tests": 20
-  "Exploitation et débogage en environnement de production": 10
-```
-
-```mermaid
-pie title Répartition du temps de l'ingénieur (À l'ère de l'IA)
-  "Modélisation de domaine et conception d'architecture": 40
-  "Prompting à l'IA et vérification du code": 20
-  "Débogage avancé et exploitation en production": 30
-  "Codage par soi-même (Domaines clés)": 10
-```
-
-À l'ère de l'IA, les ingénieurs passent de "dactylographes de code" à "chefs d'orchestre qui orchestrent l'ensemble du système". C'est précisément parce que l'IA écrit de grandes quantités de code que le rôle de "réviseur" et d'"architecte" — pour surveiller et contrôler si le code va dans la bonne direction, satisfait aux exigences de sécurité, et est cohérent avec l'architecture globale du système — est désormais exigé de tous les ingénieurs, du niveau junior au niveau senior.
-
----
+Si les tâches de programmation répétitives prennent moins de temps, davantage de temps peut être consacré aux besoins, à la conception, aux revues de code, aux contrôles de sécurité et à l’exploitation. Il n’existe toutefois pas de proportions standard ; chaque organisation et chaque projet doit mesurer sa propre répartition.
 
 ## 7. Conclusion : Ne pas refuser l'évolution, mais surfer sur la vague
 
-L'"ère où l'IA écrit du code" n'est pas une menace [pour les ingénieurs](/fr/p/prompt-engineering-for-engineers/), mais la plus grande opportunité de l'histoire. Tout comme le passage du langage d'assemblage au langage C a eu lieu autrefois, et l'évolution de la gestion des [pointeurs](/fr/p/c-language-pointers-memory-management-stack-heap/) de mémoire au garbage collection de [Java](https://kenji.blog/fr/p/programming-languages-history-paradigm-evolution/) s'est produite, la génération de code par l'IA n'est rien de plus qu'un "niveau d'abstraction supérieur".
+L’effet du code généré par l’IA varie selon le rôle, les outils et les pratiques de travail. Ces outils peuvent accélérer certaines tâches d’implémentation, mais ils ne suppriment pas le besoin de comprendre les problèmes, de clarifier les besoins, de concevoir les systèmes, de vérifier le code et d’exploiter les systèmes en sécurité. Il faut utiliser l’IA comme une aide et mesurer son impact dans chaque équipe et projet, plutôt que de supposer un gain de productivité fixe.
 
-Les ingénieurs de demain ne s'inquiéteront plus des spécifications détaillées d'un langage de programmation particulier ou des mises à jour des frameworks. Ils pourront concentrer leurs ressources sur une résolution de problèmes plus essentielle, de plus haut niveau et plus humaine, telle que **"Quel est le problème métier ?"**, **"Comment diviser et lier les données ?"**, ou **"Comment récupérer rapidement lorsque le système s'arrête ?"**.
-
-Un véritable ingénieur n'est pas quelqu'un qui écrit du code, mais quelqu'un qui résout des problèmes.
-La modélisation de domaine, la conception d'architectures évolutives, la communication avec les parties prenantes et le débogage de systèmes complexes. Pour ceux qui continuent à affiner ces "compétences d'ingénieur spécifiques aux humains", l'IA ne sera pas un ennemi qui vole leur travail, mais plutôt le partenaire le plus fort qui amplifiera leur créativité et leur productivité des dizaines de fois.
-
-
-
+La connaissance du domaine, la conception, les tests, la revue et l’exploitation restent des compétences pratiques. Évoluer professionnellement consiste à les associer aux nouveaux outils, à vérifier leurs résultats et à en assumer la responsabilité.
 

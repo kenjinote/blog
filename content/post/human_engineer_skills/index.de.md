@@ -73,9 +73,7 @@ Wenn man einer KI den Prompt „Schreibe Code für ein System, das den Umsatz st
 2. **Definition des Anforderungsbereichs (Scope)**: Technische Machbarkeit und Kosten (ROI) abwägen und entscheiden, „was nicht getan wird“.
 3. **Formalisierung von Spezifikationen**: Vage Anforderungen in klare, logische Einschränkungen (Prompts oder Architekturdiagramme) umwandeln, die von der KI verstanden werden können.
 
-Diese „fortgeschrittene Kommunikation und Verhandlung zwischen Menschen“ ist eine hochgradig personengebundene und wertvolle Fähigkeit, die KI niemals ersetzen kann.
-
----
+Die Kommunikation mit Stakeholdern und das Verständnis ihres Kontexts bleiben wichtig. KI-Werkzeuge können Informationen zusammenfassen und Fragen formulieren; das Verständnis der Anforderungen muss dennoch geprüft und Entscheidungen müssen mit den Verantwortlichen abgestimmt werden.
 
 ## 3. Menschliche Fähigkeit ②: Domain-Driven Design (DDD) und Modellierung
 
@@ -130,8 +128,8 @@ KI kann Optionen vergleichen und Risiken sichtbar machen. Die Entscheidung, welc
 
 ### 4.2 Asynchrone Kommunikation und [Eventual Consistency](https://kenji.blog/de/p/cap-theorem-distributed-systems-tradeoff/)
 
-Wenn Systeme größer werden, verlagert sich die Kommunikation zwischen Diensten von der synchronen Kommunikation über REST-APIs zur asynchronen Kommunikation über [Message Queue](https://kenji.blog/de/p/event-driven-architecture-message-queue-kafka-rabbitmq/)s (Kafka, [RabbitMQ](https://kenji.blog/de/p/event-driven-architecture-message-queue-kafka-rabbitmq/) usw.). Die Datenkonsistenz ändert sich hier von sofortiger Konsistenz zu „Eventual Consistency“ (letztendlicher Konsistenz).
-Wann sollten fortschrittliche Architekturmuster wie das Saga-Muster oder [CQRS](https://kenji.blog/de/p/event-driven-architecture-async/) (Command Query Responsibility Segregation) eingeführt werden? Solche komplexen Entscheidungen zu treffen und die Blaupause für das gesamte System zu entwerfen, ist die wahre Meisterleistung eines Senior-Engineers.
+In verteilten Systemen sind synchrone Anfrage-Antwort-Kommunikation wie REST und asynchrone Ereignisse über Nachrichtenwarteschlangen mögliche Optionen. Größere Systeme müssen nicht automatisch zu asynchroner Kommunikation wechseln; entscheidend sind Latenz, Fehlerverhalten, Wiederholungen, Reihenfolge und Betriebsaufwand.
+Asynchrone Systeme müssen möglicherweise Eventual Consistency zwischen Diensten behandeln. Muster wie Saga und CQRS können bei bestimmten Problemen helfen, erhöhen aber die Komplexität und sollten nur bei konkretem Bedarf eingesetzt werden.
 
 ```mermaid
 flowchart LR
@@ -153,8 +151,8 @@ Je mehr von KI generierter Code vorhanden ist, desto höher ist das Risiko, dass
 
 ### 5.1 Design der Observability (Beobachtbarkeit)
 
-Um Systemausfälle schnell beheben zu können, reicht es nicht aus, Fehlermeldungen in eine KI einzufügen. In einer [Microservices](https://kenji.blog/de/p/microservices-architecture-bff-api-gateway/)-Umgebung durchläuft eine einzige Anfrage Dutzende von Diensten.
-Ingenieure müssen die „drei Säulen der Observability“ – Logs, Metriken und Traces – angemessen in das System integrieren. Es ist die Aufgabe des Menschen, eine Infrastruktur aufzubauen, die Tools wie OpenTelemetry nutzt, um durch Distributed Tracing zu identifizieren, „in welcher Datenbankabfrage welchen Dienstes die Verzögerung auftritt“.
+In einer Microservice-Umgebung kann eine Anfrage mehrere Dienste durchlaufen. Einzelne Logs reichen deshalb nicht immer aus, um Verzögerungen oder Fehler zu verstehen. Korrelationskennungen und verteilte Traces helfen, Ereignisse über Dienste hinweg zu verknüpfen.
+Logs, Metriken und Traces werden häufig als drei wichtige Observability-Signale beschrieben, sind aber keine abschließende Liste. OpenTelemetry unterstützt die Erzeugung, Erfassung und den Export von Telemetriedaten; Speicherung und Darstellung übernehmen andere Werkzeuge. Die Instrumentierung sollte zu Betriebsfragen, Datenschutz und Kosten passen.
 
 ### 5.2 Umgebungsabhängige Bugs und Chaos Engineering
 
@@ -167,44 +165,13 @@ Je komplexer Systeme werden, desto schneller steigt der Wert von Ingenieuren, di
 
 ## 6. Die Wertfunktion von Ingenieuren und Zeiteinteilung im KI-Zeitalter
 
-Wie bisher dargelegt, haben sich die von Ingenieuren im KI-Zeitalter geforderten Fähigkeiten durch einen Paradigmenwechsel grundlegend gewandelt. Wenn man dies mathematisch modelliert, ließe sich der von einem Ingenieur geschaffene Wert ($V$) wie folgt ausdrücken:
+Der Wert von Ingenieurinnen und Ingenieuren und ihre Zeitverteilung im KI-Zeitalter lassen sich nicht durch eine allgemeingültige Formel oder feste Prozentwerte beschreiben. Sie hängen von Rolle, Aufgaben, Werkzeugen und Arbeitsweise der Organisation ab. Wichtig ist die Verbindung von Fachwissen, Anforderungsklärung, Entwurf, Implementierung und Prüfung sowie die Verantwortung für Ergebnisse, zu denen KI-Werkzeuge beitragen.
 
-$$ V = \left( \sum_{i=1}^{n} \text{DomainKnowledge}_i + \text{ArchitectureSkill} + \text{ProblemSolving} \right) \times \text{AI\_Leverage}^{\alpha} $$
-
-Die traditionelle „Programmiergeschwindigkeit“ oder „Erinnerung an die Syntax“ wurden aus dieser Formel entfernt. Stattdessen entsteht eine Struktur, die exponentiellen Wert generiert, indem die Hebelwirkung der effektiven KI-Nutzung ($\text{AI\_Leverage}^{\alpha}$) mit der „Summe“ aus tiefem Domänenwissen, Architekturdesign-Fähigkeiten und komplexer Problemlösungskapazität multipliziert wird.
-
-Dieser Paradigmenwechsel zeigt sich auch deutlich in der täglichen Zeiteinteilung (Time Allocation) von Ingenieuren.
-
-```mermaid
-pie title Zeiteinteilung eines Ingenieurs (vor der KI-Einführung)
-  "Codierung und Syntaxfehlerbehebung": 50
-  "Anforderungsdefinition und Systemdesign": 20
-  "Implementierung und Ausführung von Tests": 20
-  "Betrieb und Debugging in der Produktionsumgebung": 10
-```
-
-```mermaid
-pie title Zeiteinteilung eines Ingenieurs (im KI-Zeitalter)
-  "Domänenmodellierung und Architekturdesign": 40
-  "Prompting der KI und Code-Überprüfung": 20
-  "Fortgeschrittenes Debugging und Betrieb in der Produktionsumgebung": 30
-  "Eigenständiges Programmieren (Kernbereiche)": 10
-```
-
-Im KI-Zeitalter entwickelt sich der Ingenieur vom „Code-Schreibkraft (Typist)“ zum „Dirigenten, der das gesamte System orchestriert“. Gerade weil die KI große Mengen an Code schreibt, wird die Rolle als „Reviewer“ und „Architekt“, der überwacht und kontrolliert, ob der Code in die richtige Richtung weist, Sicherheitsanforderungen erfüllt und mit der gesamten Systemarchitektur übereinstimmt, für alle Ingenieure vom Junior bis zum Senior unverzichtbar.
-
----
+Wenn wiederkehrende Programmierarbeit weniger Zeit beansprucht, kann mehr Zeit für Anforderungen, Entwurf, Code-Reviews, Sicherheitsprüfungen und Betrieb verfügbar werden. Dafür gibt es jedoch keine allgemeingültigen Anteile; sie müssen je Organisation und Projekt gemessen werden.
 
 ## 7. Fazit: Die Welle reiten, anstatt die Evolution abzulehnen
 
-Das „Zeitalter der KI-Codegenerierung“ ist keine Bedrohung [für Ingenieure](/de/p/prompt-engineering-for-engineers/), sondern die größte Chance der Geschichte. So wie der Übergang von Assemblersprache zu C und die Entwicklung von der Speicherverwaltung mit Zeigern zur [Garbage Collection](https://kenji.blog/de/p/memory-management-garbage-collection/) in [Java](https://kenji.blog/de/p/programming-languages-history-paradigm-evolution/) stattfanden, ist die Codegenerierung durch KI lediglich ein weiterer Schritt, bei dem „das Abstraktionsniveau um eine Stufe gestiegen ist“.
+Wie sich KI-gestützte Codegenerierung auswirkt, hängt von Rolle, Werkzeugen und Arbeitsweise ab. Sie kann manche Implementierungsaufgaben beschleunigen, beseitigt aber nicht die Notwendigkeit, Probleme zu verstehen, Anforderungen zu klären, Systeme zu entwerfen, Code zu prüfen und Systeme sicher zu betreiben. KI sollte als Hilfsmittel eingesetzt werden; ihre Wirkung sollte in jedem Team und Projekt gemessen werden, statt eine feste Produktivitätssteigerung anzunehmen.
 
-Zukünftige Ingenieure sollten sich nicht über kleinere Spezifikationen einer bestimmten Programmiersprache oder Framework-Updates den Kopf zerbrechen, sondern ihre Ressourcen auf wichtigere, menschlichere Problemlösungen konzentrieren, wie: **„Was ist das Geschäftsproblem?“ **, ** „Wie sollten Daten aufgeteilt und verknüpft werden?“ ** und ** „Wie kann das System bei einem Ausfall schnell wiederhergestellt werden?“**
-
-Ein wahrer Ingenieur ist keine Person, die Code schreibt, sondern jemand, der Probleme löst.
-Für diejenigen, die weiterhin ihre „menschlichen Ingenieurfähigkeiten“ – Domänenmodellierung, skalierbares Architekturdesign, Kommunikation mit Stakeholdern und Debugging komplexer Systeme – verfeinern, wird die KI kein Feind sein, der Arbeitsplätze stiehlt, sondern der stärkste Partner, der ihre eigene Kreativität und Produktivität um ein Vielfaches steigert.
-
-
-
-
+Fachwissen, Entwurf, Tests, Reviews und Betrieb bleiben praktische Fähigkeiten. Berufliche Weiterentwicklung verbindet diese Fähigkeiten mit neuen Werkzeugen, überprüft deren Ergebnisse und übernimmt Verantwortung dafür.
 

@@ -73,9 +73,7 @@ Bahkan jika Anda memasukkan prompt "Tuliskan kode untuk sistem yang akan meningk
 2. **Definisi Ruang Lingkup Persyaratan**: Menimbang kelayakan teknis dan biaya (ROI), dan memutuskan "apa yang tidak akan dilakukan."
 3. **Formalisasi Spesifikasi**: Mengubah persyaratan yang ambigu menjadi batasan logis yang jelas (prompt atau diagram arsitektur) yang dapat dipahami oleh AI.
 
-"Komunikasi dan negosiasi tingkat tinggi antara manusia dan manusia" ini adalah keterampilan yang bergantung pada individu dan bernilai tinggi yang tidak akan pernah bisa digantikan oleh AI.
-
----
+Komunikasi dengan pemangku kepentingan dan pemahaman atas konteks mereka tetap penting. Alat AI dapat membantu merangkum informasi dan menyusun pertanyaan, tetapi kebutuhan tetap perlu divalidasi dan keputusan dibuat bersama pihak yang bertanggung jawab.
 
 ## 3. Keterampilan Khas Manusia ②: Domain-Driven Design (DDD) dan Pemodelan
 
@@ -130,8 +128,8 @@ AI dapat membantu membandingkan pilihan dan menampilkan risiko, tetapi penentuan
 
 ### 4.2 Komunikasi Asinkron dan Konsistensi Akhir ([Eventual Consistency](https://kenji.blog/id/p/cap-theorem-distributed-systems-tradeoff/))
 
-Ketika sistem menjadi berskala besar, koordinasi antar layanan beralih dari komunikasi sinkron melalui [REST API](https://kenji.blog/id/p/graphql-vs-rest-api-overfetching-type-safety/) ke komunikasi asinkron menggunakan message queue (seperti [Kafka, RabbitMQ](/id/p/event-driven-architecture-message-queue-kafka-rabbitmq/)). Konsistensi data di sini berubah dari konsistensi instan menjadi "konsistensi akhir" (Eventual [Consistency](https://kenji.blog/id/p/cap-theorem-distributed-systems-tradeoff/)).
-Kapan pola arsitektur tingkat lanjut seperti Saga Pattern atau [CQRS](https://kenji.blog/id/p/event-driven-architecture-async/) (Command Query Responsibility Segregation) harus diperkenalkan? Membuat keputusan kompleks ini dan menggambar cetak biru keseluruhan sistem adalah kompetensi utama dari insinyur senior (senior engineer).
+Sistem terdistribusi dapat menggunakan komunikasi permintaan-respons sinkron seperti REST atau peristiwa asinkron melalui antrean pesan. Sistem tidak harus beralih ke komunikasi asinkron hanya karena ukurannya bertambah; pilihan bergantung pada latensi, perilaku saat gagal, percobaan ulang, urutan, dan biaya operasional.
+Sistem asinkron mungkin perlu menangani konsistensi eventual antar-layanan. Pola seperti Saga dan CQRS dapat membantu masalah tertentu, tetapi menambah kompleksitas dan sebaiknya diterapkan bila ada kebutuhan yang jelas.
 
 ```mermaid
 flowchart LR
@@ -153,8 +151,8 @@ Semakin banyak kode yang dihasilkan oleh AI, semakin tinggi risiko bahwa "kode y
 
 ### 5.1 Desain Observabilitas (Kejelasan Sistem)
 
-Untuk mengatasi kegagalan sistem dengan cepat, sekadar menempelkan log kesalahan (error log) ke AI tidaklah cukup. Dalam lingkungan layanan mikro, satu permintaan melintasi puluhan layanan.
-Insinyur harus memasukkan "tiga pilar observabilitas" dengan tepat ke dalam sistem: Log (Logs), Metrik (Metrics), dan Jejak (Traces). Memanfaatkan alat seperti OpenTelemetry untuk membangun fondasi yang dapat mengidentifikasi "kueri database mana di layanan mana yang mengalami keterlambatan" melalui pelacakan terdistribusi (distributed tracing) adalah peran manusia.
+Dalam lingkungan microservices, satu permintaan dapat melewati beberapa layanan; log yang berdiri sendiri mungkin tidak cukup untuk menjelaskan keterlambatan atau kegagalan. ID korelasi dan distributed trace membantu menghubungkan peristiwa antar-layanan.
+Log, metrik, dan trace sering disebut sebagai tiga sinyal observabilitas yang umum, bukan daftar lengkap. OpenTelemetry membantu menghasilkan, mengumpulkan, dan mengekspor telemetri; alat lain menangani penyimpanan dan visualisasi. Instrumentasi perlu disesuaikan dengan kebutuhan operasi, privasi, dan biaya.
 
 ### 5.2 Bug Terkait Lingkungan dan Chaos Engineering
 
@@ -167,43 +165,13 @@ Semakin kompleks sebuah sistem, semakin tinggi nilai dari seorang insinyur yang 
 
 ## 6. Fungsi Nilai Insinyur dan Alokasi Waktu di Era AI
 
-Seperti yang telah dibahas sejauh ini, set keterampilan yang dibutuhkan oleh insinyur di era AI mengalami pergeseran paradigma (paradigm shift) yang besar. Jika kita memodelkannya dalam rumus matematika, nilai yang diciptakan oleh seorang insinyur ($V$) dapat dinyatakan sebagai berikut:
+Nilai seorang engineer dan alokasi waktunya di era AI tidak dapat diwakili oleh satu rumus universal atau persentase tetap. Hal itu bergantung pada peran, pekerjaan, alat, dan praktik organisasi. Yang penting adalah memadukan pengetahuan domain, klarifikasi kebutuhan, desain, implementasi, dan verifikasi, sambil tetap bertanggung jawab atas hasil yang dibantu oleh alat AI.
 
-$$ V = \left( \sum_{i=1}^{n} \text{DomainKnowledge}_i + \text{ArchitectureSkill} + \text{ProblemSolving} \right) \times \text{AI\_Leverage}^{\alpha} $$
-
-"Kecepatan coding" dan "Daya ingat sintaksis" tradisional telah dikecualikan dari rumus ini. Sebagai gantinya, "jumlah" dari pengetahuan domain yang mendalam, kemampuan desain arsitektur, dan kemampuan pemecahan masalah yang kompleks dikalikan dengan leverage dari penggunaan AI ($\text{AI\_Leverage}^{\alpha}$), menciptakan struktur yang menghasilkan nilai secara eksponensial.
-
-Pergeseran paradigma ini juga dengan jelas tercermin dalam bagaimana insinyur menggunakan waktu sehari-hari mereka (alokasi waktu).
-
-```mermaid
-pie title Alokasi Waktu Insinyur (Sebelum Adopsi AI)
-  "Pemecahan Error Sintaksis dan Pengkodean": 50
-  "Definisi Persyaratan dan Desain Sistem": 20
-  "Implementasi dan Eksekusi Pengujian": 20
-  "Operasi Lingkungan Produksi dan Debugging": 10
-```
-
-```mermaid
-pie title Alokasi Waktu Insinyur (Di Era AI)
-  "Pemodelan Domain dan Desain Arsitektur": 40
-  "Prompting ke AI dan Verifikasi Kode": 20
-  "Debugging Tingkat Lanjut dan Operasi di Produksi": 30
-  "Pengkodean Sendiri (Area Inti)": 10
-```
-
-Di era AI, insinyur ditingkatkan dari "pengetik kode" menjadi "konduktor yang mengorkestrasi keseluruhan sistem." Justru karena AI menulis kode dalam jumlah besar, peran sebagai "reviewer" dan "arsitek" yang memantau dan mengontrol apakah kode tersebut mengarah ke arah yang benar, apakah memenuhi persyaratan keamanan, dan apakah konsisten dengan arsitektur sistem secara keseluruhan, menjadi persyaratan bagi semua insinyur mulai dari tingkat junior hingga senior.
-
----
+Jika pekerjaan coding yang berulang membutuhkan lebih sedikit waktu, waktu tambahan mungkin dapat digunakan untuk kebutuhan, desain, peninjauan kode, pemeriksaan keamanan, dan operasi. Tidak ada persentase standar untuk perubahan ini; setiap organisasi dan proyek perlu mengukur pekerjaannya sendiri.
 
 ## 7. Kesimpulan: Jangan Menolak Evolusi, Kendarailah Gelombangnya
 
-"Era di mana AI menulis kode" bukanlah ancaman bagi insinyur, melainkan peluang terbesar dalam sejarah. Sama seperti transisi dari bahasa assembly ke bahasa C di masa lalu, atau evolusi dari manajemen [pointer](/id/p/c-language-pointers-memory-management-stack-heap/) memori ke garbage collection di [Java](https://kenji.blog/id/p/programming-languages-history-paradigm-evolution/), pembuatan kode oleh AI hanyalah "satu tingkat abstraksi yang naik."
+Dampak kode yang dihasilkan AI berbeda-beda menurut peran, alat, dan cara kerja. Alat tersebut dapat mempercepat sebagian tugas implementasi, tetapi tidak menghilangkan kebutuhan untuk memahami masalah, memperjelas kebutuhan, merancang sistem, memverifikasi kode, dan mengoperasikan sistem dengan aman. Gunakan AI sebagai alat bantu dan ukur dampaknya di setiap tim dan proyek, bukan mengasumsikan peningkatan produktivitas yang tetap.
 
-Insinyur masa depan tidak perlu khawatir tentang detail spesifikasi bahasa pemrograman tertentu atau pembaruan versi dari kerangka kerja (framework), tetapi dapat memusatkan sumber daya mereka pada penyelesaian masalah yang lebih esensial dan tingkat tinggi yang khas manusia, seperti **"Apa masalah bisnisnya?", "Bagaimana data harus dibagi dan dihubungkan?", dan "Bagaimana cara memulihkan dengan cepat saat sistem mati?"**
-
-Insinyur sejati bukanlah seseorang yang menulis kode, melainkan seseorang yang memecahkan masalah.
-Pemodelan domain, desain arsitektur yang dapat diskalakan, komunikasi dengan pemangku kepentingan, dan debugging sistem yang kompleks. Bagi mereka yang terus mengasah "keterampilan insinyur khas manusia" ini, AI bukan musuh yang mencuri pekerjaan, melainkan mitra terkuat yang akan melipatgandakan kreativitas dan produktivitas mereka puluhan kali lipat.
-
-
-
+Pengetahuan domain, desain, pengujian, peninjauan, dan operasi tetap menjadi keterampilan praktis. Pengembangan profesional berarti memadukan keterampilan tersebut dengan alat baru, memeriksa hasilnya, dan bertanggung jawab atas dampaknya.
 
