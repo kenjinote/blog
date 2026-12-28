@@ -143,7 +143,7 @@ flowchart LR
 
 ## 5. Keterampilan Khas Manusia ④: Debugging dan Troubleshooting Sistem Kompleks
 
-Semakin banyak kode yang dihasilkan oleh AI, semakin tinggi risiko bahwa "kode yang tidak sepenuhnya dipahami oleh siapa pun" akan berjalan di lingkungan produksi. Bahkan jika sistem berjalan tanpa masalah pada waktu normal, nilai sebenarnya dari seorang insinyur manusia akan diuji dalam pemecahan masalah ketika terjadi kegagalan (troubleshooting).
+Ketika volume kode yang dihasilkan AI bertambah, memahami dan meninjau setiap perubahan bisa menjadi lebih sulit, bergantung pada proses pengembangan dan kompleksitas sistem. Investigasi serta pemulihan insiden merupakan bagian dari pekerjaan rekayasa: insinyur membantu mempersempit penyebab, menilai dampak, dan menentukan respons.
 
 ### 5.1 Desain Observabilitas (Kejelasan Sistem)
 

@@ -143,7 +143,7 @@ flowchart LR
 
 ## 5. Compétence humaine n°4 : Débogage de systèmes complexes et dépannage
 
-Plus il y a de code généré par l'IA, plus le risque que "du code que personne ne comprend entièrement" s'exécute en environnement de production augmente. Même si tout fonctionne sans problème en temps normal, c'est lors du dépannage en cas de panne que la véritable valeur d'un ingénieur humain est mise à l'épreuve.
+Quand le volume de code généré par l’IA augmente, il peut devenir plus difficile de comprendre et de relire chaque changement, selon les processus de développement et la complexité du système. L’analyse et la résolution des incidents font partie du travail d’ingénierie : les ingénieurs contribuent à cerner les causes, évaluer l’impact et choisir une réponse.
 
 ### 5.1 Conception de l'observabilité (Observability)
 

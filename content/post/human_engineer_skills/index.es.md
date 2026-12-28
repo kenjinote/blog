@@ -143,7 +143,7 @@ flowchart LR
 
 ## 5. Habilidad humana ④: Depuración y resolución de problemas de sistemas complejos
 
-A medida que aumenta el código generado por IA, también lo hace el riesgo de que se ejecute en el entorno de producción "código que nadie entiende completamente". Incluso si funciona sin problemas en tiempos normales, el verdadero valor de los ingenieros humanos se pone a prueba al solucionar problemas durante un incidente.
+A medida que aumenta el volumen de código generado por IA, puede resultar más difícil comprender y revisar cada cambio, según los procesos de desarrollo y la complejidad del sistema. Investigar y resolver incidentes forma parte del trabajo de ingeniería: los ingenieros ayudan a acotar las causas, evaluar el impacto y decidir cómo responder.
 
 ### 5.1 Diseño de Observabilidad (Observability)
 

@@ -143,7 +143,7 @@ flowchart LR
 
 ## 5. Habilidade humana ④: Depuração e Resolução de Problemas em Sistemas Complexos
 
-Quanto mais código for gerado por IA, maior o risco de rodar em produção "código que ninguém entende totalmente". Em tempos normais, tudo pode rodar bem, mas na hora de resolver falhas é que o valor dos engenheiros humanos é realmente colocado à prova.
+À medida que aumenta o volume de código gerado por IA, pode ficar mais difícil compreender e revisar cada mudança, dependendo dos processos de desenvolvimento e da complexidade do sistema. Investigar e resolver incidentes faz parte do trabalho de engenharia: engenheiros ajudam a delimitar causas, avaliar impactos e escolher uma resposta.
 
 ### 5.1 Design de Observabilidade (Observability)
 

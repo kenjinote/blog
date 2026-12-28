@@ -5,17 +5,17 @@
     "post/human_engineer_skills/index.ar.md": {
       "source": "post/human_engineer_skills/index.md",
       "translation": "post/human_engineer_skills/index.ar.md",
-      "sourceHash": "71738f12717473c1960def817541fae47710460424e7f6c201c9df015875b9c8",
-      "translationHash": "c2f19dde0660196c1b15817222973746c59773ce0c58846afa55bb92fcb18016",
+      "sourceHash": "114374d57936068beaa3d047c902483a680f28375ad925bce72cc29e112760cc",
+      "translationHash": "79fd36a7206860884dadcff8163e30ce677ca7bf369680ebe7b3232f41f89822",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Targeted AI review across the Japanese source and 12 translations of selected LLM generation/hallucination, grounding, stakeholder, DDD, distributed-system, CAP, async-communication, observability, runtime-debugging, value/time-allocation, and conclusion passages. Corrected technical scope, removed unsupported metrics/value formulas, fixed a wrong link, and distinguished AI assistance from accountable review. Some article passages remain unchecked.",
+      "summary": "Targeted AI review across the Japanese source and 12 translations of selected LLM generation/hallucination, grounding, stakeholder, DDD, distributed-system, CAP, async-communication, observability, incident-response, runtime-debugging, value/time-allocation, and conclusion passages. Corrected technical scope, removed unsupported metrics/value formulas, qualified claims about AI-generated code and incident response, fixed a wrong link, and distinguished AI assistance from accountable review. Some article passages remain unchecked.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared selected claims on autoregressive generation, hallucination, attention, long-context retrieval, grounding, stakeholder communication, DDD, CAP, sync/async tradeoffs, observability, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
+          "note": "Compared selected claims on autoregressive generation, hallucination, attention, long-context retrieval, grounding, stakeholder communication, DDD, CAP, sync/async tradeoffs, observability, incident response, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
         },
         "terminology": {
           "status": "checked",
@@ -36,7 +36,7 @@
       },
       "limitations": [
         "Partial review only: selected claims across sections 1–7 were compared; the complete article was not reviewed sentence by sentence.",
-        "The section 5 introduction, some remaining LLM claims, Mermaid diagrams, article references, and remaining internal/external links need a full audit.",
+        "Some remaining LLM claims, Mermaid diagrams, article references, and remaining internal/external links need a full audit.",
         "No build or rendered-page review was performed."
       ],
       "references": [
@@ -77,17 +77,17 @@
     "post/human_engineer_skills/index.de.md": {
       "source": "post/human_engineer_skills/index.md",
       "translation": "post/human_engineer_skills/index.de.md",
-      "sourceHash": "71738f12717473c1960def817541fae47710460424e7f6c201c9df015875b9c8",
-      "translationHash": "b8de80a390b90fdb7b0269dbc4e182d8a1d3d8b8a082a42fbdc18e1cc9f74155",
+      "sourceHash": "114374d57936068beaa3d047c902483a680f28375ad925bce72cc29e112760cc",
+      "translationHash": "42ced48cf31b3e5bccfae34c1a9d4b87a9b2b2b31c5dcefd27fe238300652bb3",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Targeted AI review across the Japanese source and 12 translations of selected LLM generation/hallucination, grounding, stakeholder, DDD, distributed-system, CAP, async-communication, observability, runtime-debugging, value/time-allocation, and conclusion passages. Corrected technical scope, removed unsupported metrics/value formulas, fixed a wrong link, and distinguished AI assistance from accountable review. Some article passages remain unchecked.",
+      "summary": "Targeted AI review across the Japanese source and 12 translations of selected LLM generation/hallucination, grounding, stakeholder, DDD, distributed-system, CAP, async-communication, observability, incident-response, runtime-debugging, value/time-allocation, and conclusion passages. Corrected technical scope, removed unsupported metrics/value formulas, qualified claims about AI-generated code and incident response, fixed a wrong link, and distinguished AI assistance from accountable review. Some article passages remain unchecked.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared selected claims on autoregressive generation, hallucination, attention, long-context retrieval, grounding, stakeholder communication, DDD, CAP, sync/async tradeoffs, observability, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
+          "note": "Compared selected claims on autoregressive generation, hallucination, attention, long-context retrieval, grounding, stakeholder communication, DDD, CAP, sync/async tradeoffs, observability, incident response, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
         },
         "terminology": {
           "status": "checked",
@@ -108,7 +108,7 @@
       },
       "limitations": [
         "Partial review only: selected claims across sections 1–7 were compared; the complete article was not reviewed sentence by sentence.",
-        "The section 5 introduction, some remaining LLM claims, Mermaid diagrams, article references, and remaining internal/external links need a full audit.",
+        "Some remaining LLM claims, Mermaid diagrams, article references, and remaining internal/external links need a full audit.",
         "No build or rendered-page review was performed."
       ],
       "references": [
@@ -149,17 +149,17 @@
     "post/human_engineer_skills/index.en.md": {
       "source": "post/human_engineer_skills/index.md",
       "translation": "post/human_engineer_skills/index.en.md",
-      "sourceHash": "71738f12717473c1960def817541fae47710460424e7f6c201c9df015875b9c8",
-      "translationHash": "81976181337f82208f2b7e2d283259259d24fb7c3f78619ed94ab20125b733ef",
+      "sourceHash": "114374d57936068beaa3d047c902483a680f28375ad925bce72cc29e112760cc",
+      "translationHash": "7d264e73c50e22907cd9c91958a68eaed3d0fa4d7bb566f2560a9841b237ecaa",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Targeted AI review across the Japanese source and 12 translations of selected LLM generation/hallucination, grounding, stakeholder, DDD, distributed-system, CAP, async-communication, observability, runtime-debugging, value/time-allocation, and conclusion passages. Corrected technical scope, removed unsupported metrics/value formulas, fixed a wrong link, and distinguished AI assistance from accountable review. Some article passages remain unchecked.",
+      "summary": "Targeted AI review across the Japanese source and 12 translations of selected LLM generation/hallucination, grounding, stakeholder, DDD, distributed-system, CAP, async-communication, observability, incident-response, runtime-debugging, value/time-allocation, and conclusion passages. Corrected technical scope, removed unsupported metrics/value formulas, qualified claims about AI-generated code and incident response, fixed a wrong link, and distinguished AI assistance from accountable review. Some article passages remain unchecked.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared selected claims on autoregressive generation, hallucination, attention, long-context retrieval, grounding, stakeholder communication, DDD, CAP, sync/async tradeoffs, observability, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
+          "note": "Compared selected claims on autoregressive generation, hallucination, attention, long-context retrieval, grounding, stakeholder communication, DDD, CAP, sync/async tradeoffs, observability, incident response, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
         },
         "terminology": {
           "status": "checked",
@@ -180,7 +180,7 @@
       },
       "limitations": [
         "Partial review only: selected claims across sections 1–7 were compared; the complete article was not reviewed sentence by sentence.",
-        "The section 5 introduction, some remaining LLM claims, Mermaid diagrams, article references, and remaining internal/external links need a full audit.",
+        "Some remaining LLM claims, Mermaid diagrams, article references, and remaining internal/external links need a full audit.",
         "No build or rendered-page review was performed."
       ],
       "references": [
@@ -221,17 +221,17 @@
     "post/human_engineer_skills/index.es.md": {
       "source": "post/human_engineer_skills/index.md",
       "translation": "post/human_engineer_skills/index.es.md",
-      "sourceHash": "71738f12717473c1960def817541fae47710460424e7f6c201c9df015875b9c8",
-      "translationHash": "ae7098a4abaecacd01ce495c5c959b04963d04422abd21df3b1e9f8a9764c827",
+      "sourceHash": "114374d57936068beaa3d047c902483a680f28375ad925bce72cc29e112760cc",
+      "translationHash": "5d5fa1e74a556f86766e4665cd64317aa51988126b98e981cba32acbb8b75846",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Targeted AI review across the Japanese source and 12 translations of selected LLM generation/hallucination, grounding, stakeholder, DDD, distributed-system, CAP, async-communication, observability, runtime-debugging, value/time-allocation, and conclusion passages. Corrected technical scope, removed unsupported metrics/value formulas, fixed a wrong link, and distinguished AI assistance from accountable review. Some article passages remain unchecked.",
+      "summary": "Targeted AI review across the Japanese source and 12 translations of selected LLM generation/hallucination, grounding, stakeholder, DDD, distributed-system, CAP, async-communication, observability, incident-response, runtime-debugging, value/time-allocation, and conclusion passages. Corrected technical scope, removed unsupported metrics/value formulas, qualified claims about AI-generated code and incident response, fixed a wrong link, and distinguished AI assistance from accountable review. Some article passages remain unchecked.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared selected claims on autoregressive generation, hallucination, attention, long-context retrieval, grounding, stakeholder communication, DDD, CAP, sync/async tradeoffs, observability, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
+          "note": "Compared selected claims on autoregressive generation, hallucination, attention, long-context retrieval, grounding, stakeholder communication, DDD, CAP, sync/async tradeoffs, observability, incident response, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
         },
         "terminology": {
           "status": "checked",
@@ -252,7 +252,7 @@
       },
       "limitations": [
         "Partial review only: selected claims across sections 1–7 were compared; the complete article was not reviewed sentence by sentence.",
-        "The section 5 introduction, some remaining LLM claims, Mermaid diagrams, article references, and remaining internal/external links need a full audit.",
+        "Some remaining LLM claims, Mermaid diagrams, article references, and remaining internal/external links need a full audit.",
         "No build or rendered-page review was performed."
       ],
       "references": [
@@ -293,17 +293,17 @@
     "post/human_engineer_skills/index.fr.md": {
       "source": "post/human_engineer_skills/index.md",
       "translation": "post/human_engineer_skills/index.fr.md",
-      "sourceHash": "71738f12717473c1960def817541fae47710460424e7f6c201c9df015875b9c8",
-      "translationHash": "4662a1753bdc90f7e1d24c5e094dfd2793d99138b66b40c1b6febfe060e93f4d",
+      "sourceHash": "114374d57936068beaa3d047c902483a680f28375ad925bce72cc29e112760cc",
+      "translationHash": "d46e96992051d590d42fd76eae679db616b4ba3c1b4f075cbdfc50b25cc048ec",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Targeted AI review across the Japanese source and 12 translations of selected LLM generation/hallucination, grounding, stakeholder, DDD, distributed-system, CAP, async-communication, observability, runtime-debugging, value/time-allocation, and conclusion passages. Corrected technical scope, removed unsupported metrics/value formulas, fixed a wrong link, and distinguished AI assistance from accountable review. Some article passages remain unchecked.",
+      "summary": "Targeted AI review across the Japanese source and 12 translations of selected LLM generation/hallucination, grounding, stakeholder, DDD, distributed-system, CAP, async-communication, observability, incident-response, runtime-debugging, value/time-allocation, and conclusion passages. Corrected technical scope, removed unsupported metrics/value formulas, qualified claims about AI-generated code and incident response, fixed a wrong link, and distinguished AI assistance from accountable review. Some article passages remain unchecked.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared selected claims on autoregressive generation, hallucination, attention, long-context retrieval, grounding, stakeholder communication, DDD, CAP, sync/async tradeoffs, observability, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
+          "note": "Compared selected claims on autoregressive generation, hallucination, attention, long-context retrieval, grounding, stakeholder communication, DDD, CAP, sync/async tradeoffs, observability, incident response, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
         },
         "terminology": {
           "status": "checked",
@@ -324,7 +324,7 @@
       },
       "limitations": [
         "Partial review only: selected claims across sections 1–7 were compared; the complete article was not reviewed sentence by sentence.",
-        "The section 5 introduction, some remaining LLM claims, Mermaid diagrams, article references, and remaining internal/external links need a full audit.",
+        "Some remaining LLM claims, Mermaid diagrams, article references, and remaining internal/external links need a full audit.",
         "No build or rendered-page review was performed."
       ],
       "references": [
@@ -365,17 +365,17 @@
     "post/human_engineer_skills/index.hi.md": {
       "source": "post/human_engineer_skills/index.md",
       "translation": "post/human_engineer_skills/index.hi.md",
-      "sourceHash": "71738f12717473c1960def817541fae47710460424e7f6c201c9df015875b9c8",
-      "translationHash": "60d5745e8f888b637fa91cd4fc4fd5daf1bd2a468d70a753620bef91b488f8ec",
+      "sourceHash": "114374d57936068beaa3d047c902483a680f28375ad925bce72cc29e112760cc",
+      "translationHash": "3255140f6d40bea7340f8abee3d1682a9431d297d153ce7180de048c2f783beb",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Targeted AI review across the Japanese source and 12 translations of selected LLM generation/hallucination, grounding, stakeholder, DDD, distributed-system, CAP, async-communication, observability, runtime-debugging, value/time-allocation, and conclusion passages. Corrected technical scope, removed unsupported metrics/value formulas, fixed a wrong link, and distinguished AI assistance from accountable review. Some article passages remain unchecked.",
+      "summary": "Targeted AI review across the Japanese source and 12 translations of selected LLM generation/hallucination, grounding, stakeholder, DDD, distributed-system, CAP, async-communication, observability, incident-response, runtime-debugging, value/time-allocation, and conclusion passages. Corrected technical scope, removed unsupported metrics/value formulas, qualified claims about AI-generated code and incident response, fixed a wrong link, and distinguished AI assistance from accountable review. Some article passages remain unchecked.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared selected claims on autoregressive generation, hallucination, attention, long-context retrieval, grounding, stakeholder communication, DDD, CAP, sync/async tradeoffs, observability, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
+          "note": "Compared selected claims on autoregressive generation, hallucination, attention, long-context retrieval, grounding, stakeholder communication, DDD, CAP, sync/async tradeoffs, observability, incident response, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
         },
         "terminology": {
           "status": "checked",
@@ -396,7 +396,7 @@
       },
       "limitations": [
         "Partial review only: selected claims across sections 1–7 were compared; the complete article was not reviewed sentence by sentence.",
-        "The section 5 introduction, some remaining LLM claims, Mermaid diagrams, article references, and remaining internal/external links need a full audit.",
+        "Some remaining LLM claims, Mermaid diagrams, article references, and remaining internal/external links need a full audit.",
         "No build or rendered-page review was performed."
       ],
       "references": [
@@ -437,17 +437,17 @@
     "post/human_engineer_skills/index.id.md": {
       "source": "post/human_engineer_skills/index.md",
       "translation": "post/human_engineer_skills/index.id.md",
-      "sourceHash": "71738f12717473c1960def817541fae47710460424e7f6c201c9df015875b9c8",
-      "translationHash": "4132297c3e34fba7f1108cf8ecb6115f01e67c999026a519a00f123c94991d69",
+      "sourceHash": "114374d57936068beaa3d047c902483a680f28375ad925bce72cc29e112760cc",
+      "translationHash": "3fcbced8e04bcd435f0fc14684d1946c734205f29c3c0f6708c915353e0f9b59",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Targeted AI review across the Japanese source and 12 translations of selected LLM generation/hallucination, grounding, stakeholder, DDD, distributed-system, CAP, async-communication, observability, runtime-debugging, value/time-allocation, and conclusion passages. Corrected technical scope, removed unsupported metrics/value formulas, fixed a wrong link, and distinguished AI assistance from accountable review. Some article passages remain unchecked.",
+      "summary": "Targeted AI review across the Japanese source and 12 translations of selected LLM generation/hallucination, grounding, stakeholder, DDD, distributed-system, CAP, async-communication, observability, incident-response, runtime-debugging, value/time-allocation, and conclusion passages. Corrected technical scope, removed unsupported metrics/value formulas, qualified claims about AI-generated code and incident response, fixed a wrong link, and distinguished AI assistance from accountable review. Some article passages remain unchecked.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared selected claims on autoregressive generation, hallucination, attention, long-context retrieval, grounding, stakeholder communication, DDD, CAP, sync/async tradeoffs, observability, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
+          "note": "Compared selected claims on autoregressive generation, hallucination, attention, long-context retrieval, grounding, stakeholder communication, DDD, CAP, sync/async tradeoffs, observability, incident response, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
         },
         "terminology": {
           "status": "checked",
@@ -468,7 +468,7 @@
       },
       "limitations": [
         "Partial review only: selected claims across sections 1–7 were compared; the complete article was not reviewed sentence by sentence.",
-        "The section 5 introduction, some remaining LLM claims, Mermaid diagrams, article references, and remaining internal/external links need a full audit.",
+        "Some remaining LLM claims, Mermaid diagrams, article references, and remaining internal/external links need a full audit.",
         "No build or rendered-page review was performed."
       ],
       "references": [
@@ -509,17 +509,17 @@
     "post/human_engineer_skills/index.ko.md": {
       "source": "post/human_engineer_skills/index.md",
       "translation": "post/human_engineer_skills/index.ko.md",
-      "sourceHash": "71738f12717473c1960def817541fae47710460424e7f6c201c9df015875b9c8",
-      "translationHash": "64fd401c0e2993731cbca85b5b3538eee7d437e095df678e796c233c09eb2d49",
+      "sourceHash": "114374d57936068beaa3d047c902483a680f28375ad925bce72cc29e112760cc",
+      "translationHash": "e717c8aaad959a3e439dab10d16092a1ce321c4e0b4a43b92b60f36738471dba",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Targeted AI review across the Japanese source and 12 translations of selected LLM generation/hallucination, grounding, stakeholder, DDD, distributed-system, CAP, async-communication, observability, runtime-debugging, value/time-allocation, and conclusion passages. Corrected technical scope, removed unsupported metrics/value formulas, fixed a wrong link, and distinguished AI assistance from accountable review. Some article passages remain unchecked.",
+      "summary": "Targeted AI review across the Japanese source and 12 translations of selected LLM generation/hallucination, grounding, stakeholder, DDD, distributed-system, CAP, async-communication, observability, incident-response, runtime-debugging, value/time-allocation, and conclusion passages. Corrected technical scope, removed unsupported metrics/value formulas, qualified claims about AI-generated code and incident response, fixed a wrong link, and distinguished AI assistance from accountable review. Some article passages remain unchecked.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared selected claims on autoregressive generation, hallucination, attention, long-context retrieval, grounding, stakeholder communication, DDD, CAP, sync/async tradeoffs, observability, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
+          "note": "Compared selected claims on autoregressive generation, hallucination, attention, long-context retrieval, grounding, stakeholder communication, DDD, CAP, sync/async tradeoffs, observability, incident response, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
         },
         "terminology": {
           "status": "checked",
@@ -540,7 +540,7 @@
       },
       "limitations": [
         "Partial review only: selected claims across sections 1–7 were compared; the complete article was not reviewed sentence by sentence.",
-        "The section 5 introduction, some remaining LLM claims, Mermaid diagrams, article references, and remaining internal/external links need a full audit.",
+        "Some remaining LLM claims, Mermaid diagrams, article references, and remaining internal/external links need a full audit.",
         "No build or rendered-page review was performed."
       ],
       "references": [
@@ -581,17 +581,17 @@
     "post/human_engineer_skills/index.pt.md": {
       "source": "post/human_engineer_skills/index.md",
       "translation": "post/human_engineer_skills/index.pt.md",
-      "sourceHash": "71738f12717473c1960def817541fae47710460424e7f6c201c9df015875b9c8",
-      "translationHash": "8ab97cd49ab65d1125db8b2f876eadcef02321ab7a539e49dd5e712d6d809e9a",
+      "sourceHash": "114374d57936068beaa3d047c902483a680f28375ad925bce72cc29e112760cc",
+      "translationHash": "0c1fa9cf03280c5ac08c48953bad5509f3870d86e34d71aee73d4d6c6c92920d",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Targeted AI review across the Japanese source and 12 translations of selected LLM generation/hallucination, grounding, stakeholder, DDD, distributed-system, CAP, async-communication, observability, runtime-debugging, value/time-allocation, and conclusion passages. Corrected technical scope, removed unsupported metrics/value formulas, fixed a wrong link, and distinguished AI assistance from accountable review. Some article passages remain unchecked.",
+      "summary": "Targeted AI review across the Japanese source and 12 translations of selected LLM generation/hallucination, grounding, stakeholder, DDD, distributed-system, CAP, async-communication, observability, incident-response, runtime-debugging, value/time-allocation, and conclusion passages. Corrected technical scope, removed unsupported metrics/value formulas, qualified claims about AI-generated code and incident response, fixed a wrong link, and distinguished AI assistance from accountable review. Some article passages remain unchecked.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared selected claims on autoregressive generation, hallucination, attention, long-context retrieval, grounding, stakeholder communication, DDD, CAP, sync/async tradeoffs, observability, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
+          "note": "Compared selected claims on autoregressive generation, hallucination, attention, long-context retrieval, grounding, stakeholder communication, DDD, CAP, sync/async tradeoffs, observability, incident response, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
         },
         "terminology": {
           "status": "checked",
@@ -612,7 +612,7 @@
       },
       "limitations": [
         "Partial review only: selected claims across sections 1–7 were compared; the complete article was not reviewed sentence by sentence.",
-        "The section 5 introduction, some remaining LLM claims, Mermaid diagrams, article references, and remaining internal/external links need a full audit.",
+        "Some remaining LLM claims, Mermaid diagrams, article references, and remaining internal/external links need a full audit.",
         "No build or rendered-page review was performed."
       ],
       "references": [
@@ -653,17 +653,17 @@
     "post/human_engineer_skills/index.ru.md": {
       "source": "post/human_engineer_skills/index.md",
       "translation": "post/human_engineer_skills/index.ru.md",
-      "sourceHash": "71738f12717473c1960def817541fae47710460424e7f6c201c9df015875b9c8",
-      "translationHash": "939269ad07f3b228a242e52c9adbaabea6182d2f21c260729ef4f0c2c4019475",
+      "sourceHash": "114374d57936068beaa3d047c902483a680f28375ad925bce72cc29e112760cc",
+      "translationHash": "59858659ba8625bc90b0fb28af77ce3e9506c4284a697ab6bd0b455b589deff3",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Targeted AI review across the Japanese source and 12 translations of selected LLM generation/hallucination, grounding, stakeholder, DDD, distributed-system, CAP, async-communication, observability, runtime-debugging, value/time-allocation, and conclusion passages. Corrected technical scope, removed unsupported metrics/value formulas, fixed a wrong link, and distinguished AI assistance from accountable review. Some article passages remain unchecked.",
+      "summary": "Targeted AI review across the Japanese source and 12 translations of selected LLM generation/hallucination, grounding, stakeholder, DDD, distributed-system, CAP, async-communication, observability, incident-response, runtime-debugging, value/time-allocation, and conclusion passages. Corrected technical scope, removed unsupported metrics/value formulas, qualified claims about AI-generated code and incident response, fixed a wrong link, and distinguished AI assistance from accountable review. Some article passages remain unchecked.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared selected claims on autoregressive generation, hallucination, attention, long-context retrieval, grounding, stakeholder communication, DDD, CAP, sync/async tradeoffs, observability, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
+          "note": "Compared selected claims on autoregressive generation, hallucination, attention, long-context retrieval, grounding, stakeholder communication, DDD, CAP, sync/async tradeoffs, observability, incident response, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
         },
         "terminology": {
           "status": "checked",
@@ -684,7 +684,7 @@
       },
       "limitations": [
         "Partial review only: selected claims across sections 1–7 were compared; the complete article was not reviewed sentence by sentence.",
-        "The section 5 introduction, some remaining LLM claims, Mermaid diagrams, article references, and remaining internal/external links need a full audit.",
+        "Some remaining LLM claims, Mermaid diagrams, article references, and remaining internal/external links need a full audit.",
         "No build or rendered-page review was performed."
       ],
       "references": [
@@ -725,17 +725,17 @@
     "post/human_engineer_skills/index.zh-cn.md": {
       "source": "post/human_engineer_skills/index.md",
       "translation": "post/human_engineer_skills/index.zh-cn.md",
-      "sourceHash": "71738f12717473c1960def817541fae47710460424e7f6c201c9df015875b9c8",
-      "translationHash": "aa8ffee867dc733064126968afb2e6606680bba0e6828105a63d3d604cfd468c",
+      "sourceHash": "114374d57936068beaa3d047c902483a680f28375ad925bce72cc29e112760cc",
+      "translationHash": "dc038e4bfa0d22c45e26a08896ad4b499e0fc1427d2d72e9b5a1dd0d758afffa",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Targeted AI review across the Japanese source and 12 translations of selected LLM generation/hallucination, grounding, stakeholder, DDD, distributed-system, CAP, async-communication, observability, runtime-debugging, value/time-allocation, and conclusion passages. Corrected technical scope, removed unsupported metrics/value formulas, fixed a wrong link, and distinguished AI assistance from accountable review. Some article passages remain unchecked.",
+      "summary": "Targeted AI review across the Japanese source and 12 translations of selected LLM generation/hallucination, grounding, stakeholder, DDD, distributed-system, CAP, async-communication, observability, incident-response, runtime-debugging, value/time-allocation, and conclusion passages. Corrected technical scope, removed unsupported metrics/value formulas, qualified claims about AI-generated code and incident response, fixed a wrong link, and distinguished AI assistance from accountable review. Some article passages remain unchecked.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared selected claims on autoregressive generation, hallucination, attention, long-context retrieval, grounding, stakeholder communication, DDD, CAP, sync/async tradeoffs, observability, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
+          "note": "Compared selected claims on autoregressive generation, hallucination, attention, long-context retrieval, grounding, stakeholder communication, DDD, CAP, sync/async tradeoffs, observability, incident response, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
         },
         "terminology": {
           "status": "checked",
@@ -756,7 +756,7 @@
       },
       "limitations": [
         "Partial review only: selected claims across sections 1–7 were compared; the complete article was not reviewed sentence by sentence.",
-        "The section 5 introduction, some remaining LLM claims, Mermaid diagrams, article references, and remaining internal/external links need a full audit.",
+        "Some remaining LLM claims, Mermaid diagrams, article references, and remaining internal/external links need a full audit.",
         "No build or rendered-page review was performed."
       ],
       "references": [
@@ -797,17 +797,17 @@
     "post/human_engineer_skills/index.zh-tw.md": {
       "source": "post/human_engineer_skills/index.md",
       "translation": "post/human_engineer_skills/index.zh-tw.md",
-      "sourceHash": "71738f12717473c1960def817541fae47710460424e7f6c201c9df015875b9c8",
-      "translationHash": "60f90a2002948de61e69903329f57a0069ff22cf03ed113fc0250facd2429770",
+      "sourceHash": "114374d57936068beaa3d047c902483a680f28375ad925bce72cc29e112760cc",
+      "translationHash": "6da78e1973523777ef8546b18165ad244242eaaae0adafeee36ea87d9c5cac9a",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Targeted AI review across the Japanese source and 12 translations of selected LLM generation/hallucination, grounding, stakeholder, DDD, distributed-system, CAP, async-communication, observability, runtime-debugging, value/time-allocation, and conclusion passages. Corrected technical scope, removed unsupported metrics/value formulas, fixed a wrong link, and distinguished AI assistance from accountable review. Some article passages remain unchecked.",
+      "summary": "Targeted AI review across the Japanese source and 12 translations of selected LLM generation/hallucination, grounding, stakeholder, DDD, distributed-system, CAP, async-communication, observability, incident-response, runtime-debugging, value/time-allocation, and conclusion passages. Corrected technical scope, removed unsupported metrics/value formulas, qualified claims about AI-generated code and incident response, fixed a wrong link, and distinguished AI assistance from accountable review. Some article passages remain unchecked.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared selected claims on autoregressive generation, hallucination, attention, long-context retrieval, grounding, stakeholder communication, DDD, CAP, sync/async tradeoffs, observability, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
+          "note": "Compared selected claims on autoregressive generation, hallucination, attention, long-context retrieval, grounding, stakeholder communication, DDD, CAP, sync/async tradeoffs, observability, incident response, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
         },
         "terminology": {
           "status": "checked",
@@ -828,7 +828,7 @@
       },
       "limitations": [
         "Partial review only: selected claims across sections 1–7 were compared; the complete article was not reviewed sentence by sentence.",
-        "The section 5 introduction, some remaining LLM claims, Mermaid diagrams, article references, and remaining internal/external links need a full audit.",
+        "Some remaining LLM claims, Mermaid diagrams, article references, and remaining internal/external links need a full audit.",
         "No build or rendered-page review was performed."
       ],
       "references": [

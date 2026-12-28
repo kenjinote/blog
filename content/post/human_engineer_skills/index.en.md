@@ -142,7 +142,7 @@ flowchart LR
 
 ## 5. Human-Specific Skill 4: Debugging and Troubleshooting Complex Systems
 
-The more AI-generated code there is, the higher the risk that "code nobody fully understands" runs in the production environment. While it may run smoothly in normal times, the true value of human engineers is tested during troubleshooting when an outage occurs.
+As the volume of AI-generated code grows, teams may find it harder to understand and review every change, depending on their processes and system complexity. Incident investigation and recovery are part of engineering work: engineers help narrow down causes, assess impact, and choose a response.
 
 ### 5.1 Designing Observability
 

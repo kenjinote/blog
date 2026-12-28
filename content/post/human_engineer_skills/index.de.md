@@ -143,7 +143,7 @@ flowchart LR
 
 ## 5. Menschliche Fähigkeit ④: Debugging komplexer Systeme und Fehlerbehebung
 
-Je mehr von KI generierter Code vorhanden ist, desto höher ist das Risiko, dass Code in der Produktionsumgebung läuft, den „niemand vollständig versteht“. Auch wenn das System im Normalbetrieb reibungslos funktioniert, zeigt sich der wahre Wert eines menschlichen Ingenieurs bei der Fehlerbehebung im Falle eines Ausfalls.
+Mit wachsendem Umfang KI-generierten Codes kann es je nach Entwicklungsprozessen und Systemkomplexität schwieriger werden, jede Änderung vollständig zu verstehen und zu prüfen. Die Untersuchung und Behebung von Störungen gehört zur Softwareentwicklung: Ingenieurinnen und Ingenieure grenzen Ursachen ein, bewerten Auswirkungen und entscheiden über Maßnahmen.
 
 ### 5.1 Design der Observability (Beobachtbarkeit)
 
