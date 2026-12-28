@@ -207,10 +207,10 @@ El cuerpo humano sobrevive inmerso en un entorno repleto de patógenos microscó
 1. **Reconocimiento de patrones en la inmunidad innata**:
    - Los centinelas inmunitarios (neutrófilos, macrófagos y células dendríticas) expresan **Receptores de Reconocimiento de Patrones (PRR)** que detectan estructuras moleculares exclusivas de microbios, llamadas **Patrones Moleculares Asociados a Patógenos (PAMP)** —como el lipopolisacárido bacteriano (LPS), los peptidoglucanos o el ARN vírico bicatenario.
    - Entre ellos sobresalen los **Receptores tipo Toll (TLR)**, descubiertos en la mosca del vinagre y reconocidos en mamíferos por Jules Hoffmann y Bruce Beutler (Premio Nobel 2011).
-   - Al detectar invasores, los neutrófilos cruzan el endotelio capilar mediante quimiotaxis, fagocitan a los gérmenes, desatan un estallido respiratorio de especies reactivas de oxígeno (ROS) y despliegan **Trampas Extracelulares de Neutrófilos (NET)** —mallas de ADN impregnadas de enzimas bactericidas que aprisionan y destruyen patógenos físicamente.
+   - Los neutrófilos migran al tejido inflamado y responden a los microbios mediante fagocitosis y liberación de especies reactivas de oxígeno. En algunos contextos también liberan trampas extracelulares de neutrófilos (NET), redes de ADN y proteínas antimicrobianas que pueden capturar microbios. Las NET pueden contribuir a la defensa, pero su formación excesiva también puede favorecer daño tisular e inflamación.
 
 2. **El puente hacia la inmunidad adaptativa: Presentación antigénica**:
-   - Las **células dendríticas (DC)** procesan los antígenos fagocitados en pequeños péptidos y los exhiben en su membrana plasmática montados sobre el **Complejo Mayor de Histocompatibilidad de clase II (MHC-II)**.
+   - Las células dendríticas procesan los antígenos capturados y suelen presentar péptidos mediante MHC de clase II a los linfocitos T CD4. Algunas también presentan antígenos exógenos mediante MHC de clase I a los linfocitos T CD8 (presentación cruzada). La activación inicial de linfocitos T vírgenes en los ganglios requiere señales adicionales, incluida la coestimulación, además del reconocimiento del antígeno.
    - A continuación viajan por vasos linfáticos hacia los ganglios linfáticos regionales, activando a los linfocitos T vírgenes. Ralph Steinman descifró este puente indispensable al descubrir las células dendríticas (Premio Nobel 2011).
 
 ### 3.2 Recombinación somática V(D)J y la teoría de la selección clonal
@@ -245,29 +245,27 @@ Como la reorganización de los genes de los receptores incluye elementos aleator
 El cuerpo realiza un implacable cribado en el **Timo**, órgano bilobulado emplazado tras el esternón, mediante el proceso de **educación tímica**.
 
 ```
-[Doble cribado de linfocitos T en el timo (Educación tímica)]
+[Selección de linfocitos T en el timo (esquema)]
 
-Timocitos inmaduros migrados desde la médula ósea
+Linfocitos T inmaduros procedentes de la médula ósea
   │
   ▼
-[Corteza tímica: Selección positiva]
-  - ¿Reconoce el receptor T (TCR) el MHC propio con afinidad adecuada?
-  - NO ──> Muerte celular por apoptosis (alrededor del 90% es descartado)
-  - SÍ ──> Supera la prueba y avanza a la médula
+[ Corteza: selección positiva ]
+  - ¿Reconoce el receptor T un péptido presentado por el MHC propio con una intensidad adecuada?
+  - Las células que no reciben señales de supervivencia ──> mueren
+  - Las que superan la selección ──> pasan a la médula
   │
   ▼
-[Médula tímica: Selección negativa]
-  - ¿Reacciona el TCR con excesiva avidez contra péptidos propios?
-  - * ¡El factor de transcripción AIRE fuerza la expresión ectópica de miles
-    de antígenos tisulares periféricos directamente en el timo!
-  - Reacción autorreactiva intensa ──> Apoptosis fulminante (selección negativa)
-  - Tolerancia hacia lo propio     ──> ¡Aprobado! Pasa a la circulación periférica
+[ Médula: selección negativa y otros destinos ]
+  - Muchas células con fuerte autorreactividad ──> se eliminan
+  - Las células epiteliales medulares expresan antígenos restringidos a tejidos; participan AIRE y FEZF2
+  - Algunas células autorreactivas ──> pueden diferenciarse en T reguladoras (Treg)
   │
   ▼
-¡Apenas entre el 2% y el 3% de los timocitos iniciales supera el proceso!
+Los linfocitos T seleccionados salen a la periferia (la proporción eliminada varía según la etapa y el método)
 ```
 
-Para neutralizar a los linfocitos autorreactivos que eluden esta selección central, el organismo cuenta en los tejidos con las **células T reguladoras (Treg)**, descubiertas por **Shimon Sakaguchi**. Definidas por el factor de transcripción Foxp3 y la expresión elevada de CD25, sofocan a los linfocitos autorreactivos y previenen enfermedades autoinmunes. La frontera entre lo propio y lo extraño es el resultado de un riguroso sacrificio celular y de múltiples puntos de control inmunológico.
+Las Treg son una población de linfocitos T que expresa Foxp3 y ayuda a mantener la tolerancia inmunitaria periférica. Regulan la respuesta mediante varios mecanismos, entre ellos citocinas supresoras, efectos de CTLA-4 sobre las células presentadoras de antígeno y el consumo de IL-2. La tolerancia depende de la selección tímica y de controles periféricos adicionales, como la supresión y la menor capacidad de respuesta; estos mecanismos reducen el riesgo, pero no garantizan que nunca aparezca autoinmunidad.
 
 ---
 

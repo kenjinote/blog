@@ -207,10 +207,10 @@ O organismo humano subsiste cercado por incontáveis microrganismos oportunistas
 1. **Reconhecimento de padrões na imunidade inata**:
    - As células sentinelas (neutrófilos, macrófagos e células dendríticas) possuem **Receptores de Reconhecimento de Padrões (PRR)** que detectam arranjos moleculares invariantes em microrganismos, chamados **Padrões Moleculares Associados a Patógenos (PAMP)** — como o lipopolissacarídeo bacteriano (LPS), peptideoglicanos e RNA viral fita dupla.
    - Destacam-se os **Receptores do tipo Toll (TLR)**, descobertos na mosca-das-frutas e comprovados em mamíferos por Jules Hoffmann e Bruce Beutler (Prêmio Nobel de 2011).
-   - Ao captar invasores, neutrófilos atravessam o endotélio por quimiotaxia, fagocitam patógenos, geram uma explosão de espécies reativas de oxigênio (ROS) e lançam **Armadilhas Extracelulares de Neutrófilos (NETs)** — teias de cromatina frouxa permeadas de enzimas antimicrobianas que laçam e neutralizam germes fisicamente.
+   - Os neutrófilos migram para o tecido inflamado e respondem aos micróbios por fagocitose e liberação de espécies reativas de oxigênio. Em algumas situações, também liberam armadilhas extracelulares de neutrófilos (NETs), redes de DNA e proteínas antimicrobianas capazes de capturar micróbios. As NETs podem ajudar na defesa, mas sua formação excessiva também pode contribuir para lesões nos tecidos e inflamação.
 
 2. **A ponte para a imunidade adaptativa: Apresentação de antígenos**:
-   - As **células dendríticas (DC)** teciduais fagocitam os corpos estranhos, clivam-nos em peptídeos e os exibem na superfície celular acoplados a moléculas do **Complexo Principal de Histocompatibilidade de classe II (MHC-II)**.
+   - As células dendríticas processam os antígenos capturados e geralmente apresentam peptídeos por moléculas de MHC de classe II aos linfócitos T CD4. Algumas também fazem apresentação cruzada de antígenos externos por MHC de classe I aos linfócitos T CD8. A ativação inicial de linfócitos T virgens nos linfonodos requer sinais adicionais, incluindo coestimulação, além do reconhecimento do antígeno.
    - Elas migram pelos vasos linfáticos até os linfonodos para apresentar o antígeno aos linfócitos T virgens. A descoberta seminal das células dendríticas por Ralph Steinman desvendou o elo de transição entre a resposta inata e a resposta adquirida (Prêmio Nobel de 2011).
 
 ### 3.2 Recombinação somática V(D)J e a teoria da seleção clonal
@@ -245,29 +245,27 @@ Como o rearranjo dos genes dos receptores contém elementos aleatórios, alguns 
 O corpo impõe uma rigorosa triagem no **Timo**, órgão bilobulado localizado atrás do osso esterno, em um processo conhecido como **educação tímica**.
 
 ```
-[Triagem em duas fases dos linfócitos T no timo (Educação tímica)]
+[Seleção de células T no timo (esquema)]
 
-Timócitos imaturos vindos da medula óssea
+Células T imaturas provenientes da medula óssea
   │
   ▼
-[Córtex tímico: Seleção positiva]
-  - O receptor de célula T (TCR) reconhece o MHC próprio com afinidade correta?
-  - NÃO ──> Morte celular por apoptose (cerca de 90% eliminados)
-  - SIM ──> Sobrevivência e avanço para a medula
+[ Córtex: seleção positiva ]
+  - O receptor da célula T reconhece um peptídeo apresentado pelo MHC próprio com intensidade adequada?
+  - Células sem sinal de sobrevivência ──> morrem
+  - Células selecionadas ──> seguem para a medula
   │
   ▼
-[Medula tímica: Seleção negativa]
-  - O TCR reage com avidez destrutiva contra peptídeos próprios?
-  - * O fator de transcrição AIRE induz a expressão ectópica de milhares de
-    antígenos de tecidos periféricos diretamente no microambiente tímico!
-  - Forte autorreatividade ──> Destruição por apoptose (seleção negativa)
-  - Tolerante ao próprio   ──> Aprovado! O linfócito T maduro entra na circulação
+[ Medula: seleção negativa e outros destinos ]
+  - Muitas células fortemente autorreativas ──> são removidas
+  - Células epiteliais medulares expressam antígenos restritos a tecidos; AIRE e FEZF2 contribuem
+  - Algumas células autorreativas ──> podem se diferenciar em células T reguladoras (Treg)
   │
   ▼
-Apenas 2% a 3% dos timócitos originais sobrevivem a esse filtro!
+Células T selecionadas seguem para a periferia (a proporção eliminada varia com a etapa e o método)
 ```
 
-Para sufocar os raros clones autorreativos que escapam desse crivo central, o organismo conta nos tecidos periféricos com as **células T reguladoras (Treg)**, descritas por **Shimon Sakaguchi**. Definidas pelo fator de transcrição Foxp3 e altos níveis de CD25, elas inibem linfócitos autorreativos e impedem o desencadeamento de doenças autoimunes. A separação entre o próprio e o não-próprio decorre de um sacrifício celular permanente e de múltiplas travas moleculares de segurança.
+As Treg são uma população de células T que expressa Foxp3 e ajuda a manter a tolerância imunológica periférica. Elas regulam respostas por vários mecanismos, incluindo citocinas supressoras, efeitos de CTLA-4 sobre células apresentadoras de antígeno e uso de IL-2. A tolerância depende da seleção no timo e de outros controles periféricos, como supressão e menor reatividade; esses mecanismos reduzem o risco, mas não garantem que a autoimunidade nunca ocorra.
 
 ---
 

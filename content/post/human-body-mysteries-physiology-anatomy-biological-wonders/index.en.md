@@ -197,10 +197,10 @@ The human organism exists in an environment teeming with billions of opportunist
 1. **Pattern Recognition in Innate Immunity**:
    - Innate immune sentinels (neutrophils, macrophages, and dendritic cells) express germline-encoded **Pattern Recognition Receptors (PRRs)** that detect invariant molecular structures unique to microbes, termed **Pathogen-Associated Molecular Patterns (PAMPs)**—such as bacterial lipopolysaccharide (LPS), peptidoglycans, flagellin, and viral double-stranded RNA.
    - The preeminent PRRs are **Toll-Like Receptors (TLRs)**, originally discovered as developmental genes in *Drosophila* and subsequently shown by Jules Hoffmann and Bruce Beutler to be the primary microbial sensors in mammals (2011 Nobel Prize in Physiology or Medicine).
-   - Upon encountering pathogens, neutrophils extravasate from post-capillary venules guided by chemokine gradients, engulf microbes via phagocytosis, unleash cytotoxic reactive oxygen species (ROS) via the respiratory burst, and cast **Neutrophil Extracellular Traps (NETs)**—decondensed chromatin fibers impregnated with antimicrobial enzymes that physically entrap and neutralize pathogens.
+   - Neutrophils move into inflamed tissue and respond to microbes through phagocytosis and release of reactive oxygen species. In some settings they also release neutrophil extracellular traps (NETs), webs of DNA and antimicrobial proteins that can capture microbes. NETs can aid defense, but excessive formation can contribute to tissue injury and inflammation.
 
 2. **The Critical Bridge: Antigen Presentation**:
-   - Tissue-resident **Dendritic Cells (DCs)** act as the vigilant scouts of the immune system. They phagocytose foreign antigens, process them into short oligopeptides, and display them on surface **Major Histocompatibility Complex Class II (MHC-II)** molecules.
+   - Dendritic cells process captured antigens and commonly present peptides on MHC class II to CD4 T cells. Some dendritic cells also cross-present exogenous antigens on MHC class I to CD8 T cells. Priming naive T cells in a lymph node requires additional signals, including costimulation, as well as antigen recognition.
    - Dendritic cells migrate via afferent lymphatic vessels into draining lymph nodes, where they present the antigen to naive T cells, delivering costimulatory signals that initiate the adaptive immune response. The discovery of dendritic cells by Ralph Steinman solved the fundamental puzzle of how innate sensing orchestrates adaptive immunity (2011 Nobel Prize).
 
 ### 3.2 Gene Rearrangement (V(D)J Recombination) and Clonal Selection Theory
@@ -235,29 +235,27 @@ Because receptor-gene rearrangement includes random elements, some lymphocytes c
 The body enforces rigorous immunological quality control within the **Thymus**, a bi-lobed organ nestled behind the sternum, through a process known as **Thymic Education**.
 
 ```
-[Two-Stage T-Cell Screening in the Thymus (Thymic Education)]
+[Thymic T-cell selection (schematic)]
 
-Immature Thymocytes migrating from Bone Marrow
+Immature T cells from bone marrow
   │
   ▼
-[Thymic Cortex: Positive Selection]
-  - Can the T-cell receptor (TCR) recognize self-MHC with moderate affinity?
-  - NO  ──> Apoptosis by neglect (cell death, ~90% eliminated)
-  - YES ──> Cell survival; advances to the medulla
+[ Cortex: positive selection ]
+  - Can the T-cell receptor recognize peptide presented by self-MHC with an appropriate strength?
+  - Cells that receive no survival signal ──> die
+  - Cells that pass selection ──> move to the medulla
   │
   ▼
-[Thymic Medulla: Negative Selection]
-  - Does the TCR react with dangerously high affinity to self-peptides?
-  - * The Autoimmune Regulator (AIRE) transcription factor drives ectopic
-    expression of thousands of peripheral tissue-specific antigens inside the thymus!
-  - Strong self-reactivity ──> Deletion via apoptosis (negative selection)
-  - Non-autoreactive     ──> Qualified! Matures and enters systemic circulation
+[ Medulla: negative selection and related outcomes ]
+  - Many strongly self-reactive cells ──> are removed
+  - Medullary epithelial cells express tissue-restricted antigens; AIRE and FEZF2 contribute
+  - Some self-reactive cells ──> may differentiate into regulatory T cells (Tregs)
   │
   ▼
-Only 2% to 3% of initial thymocytes survive this gauntlet!
+Selected T cells leave for the periphery (the fraction lost varies by stage and method)
 ```
 
-Autoreactive T-cell clones that escape central tolerance in the thymus are neutralized in peripheral tissues by a specialized immunosuppressive lineage: **Regulatory T cells (Tregs)**, discovered by **Shimon Sakaguchi**. Characterized by the lineage-defining transcription factor Foxp3, Tregs constitutively express high levels of CTLA-4 and IL-2 receptor alpha (CD25), absorbing growth cytokines and directly suppressing autoreactive effector lymphocytes. The demarcation between self and non-self is maintained through unrelenting cellular selection and multi-layered immunological checkpoints.
+Tregs are a Foxp3-expressing T-cell population that helps maintain peripheral immune tolerance. They regulate immune responses through several mechanisms, including suppressive cytokines, CTLA-4-mediated effects on antigen-presenting cells, and use of IL-2. Self-tolerance depends on thymic selection and additional peripheral controls such as suppression and reduced responsiveness; these mechanisms lower risk but do not guarantee that autoimmunity will never occur.
 
 ---
 

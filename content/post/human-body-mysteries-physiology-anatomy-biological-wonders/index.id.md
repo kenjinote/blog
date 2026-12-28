@@ -194,10 +194,10 @@ Tubuh manusia hidup di tengah lautan mikroorganisme patogen eksternal yang tak t
 1. **Pengenalan Pola Imunitas Bawaan**:
    - Garis pertahanan pertama (neutrofil, makrofag, sel dendritik) dilengkapi dengan **"Pattern Recognition Receptors (PRR)"** yang secara bawaan mengenali tanda molekuler lestari yang dimiliki bersama oleh patogen mikroba (PAMPs: Pathogen-Associated Molecular Patterns, seperti lipopolisakarida LPS bakteri, peptidoglikan, RNA rantai ganda virus).
    - Sensor utama **"Toll-Like Receptor (TLR)"** awalnya diidentifikasi dalam perkembangan embrio lalat buah, sebelum Jules Hoffmann dan Bruce Beutler membuktikan perannya sebagai sensor patogen vital pada mamalia (Hadiah Nobel Fisiologi atau Kedokteran 2011).
-   - Saat patogen menerobos, neutrofil berimigrasi menembus endotel kapiler menuju fokus infeksi dipandu oleh kemokin. Selain fagositosis agresif dan semburan reactive oxygen species (ROS), neutrofil melancarkan aksi bunuh diri terprogram dengan melepaskan "Neutrophil Extracellular Traps (NETs)"—jaring perangkap fisik yang terbuat dari benang DNA kromatin sendiri yang dilapisi peptida antimikroba untuk menjerat dan membunuh patogen.
+   - Neutrofil bermigrasi ke jaringan yang meradang dan merespons mikroba melalui fagositosis serta pelepasan spesies oksigen reaktif. Dalam kondisi tertentu, neutrofil juga melepaskan perangkap ekstraseluler neutrofil (NET), jaring DNA dan protein antimikroba yang dapat menangkap mikroba. NET dapat membantu pertahanan, tetapi pembentukannya yang berlebihan juga dapat berkontribusi pada kerusakan jaringan dan peradangan.
 
 2. **Jembatan Menuju Imunitas Adaptif: Presentasi Antigen**:
-   - "Sel Dendritik (Dendritic Cell)" yang bertugas di jaringan perifer menelan dan mencerna patogen, lalu memajang fragmen peptida antigeniknya pada alur molekul **"MHC Kelas II"** di permukaan membrannya.
+   - Sel dendritik memproses antigen yang ditangkap dan biasanya menyajikan peptida melalui MHC kelas II kepada sel T CD4. Sebagian sel dendritik juga melakukan presentasi silang antigen dari luar sel melalui MHC kelas I kepada sel T CD8. Aktivasi awal sel T naif di kelenjar getah bening memerlukan sinyal tambahan, termasuk kostimulasi, selain pengenalan antigen.
    - Sel dendritik kemudian bermigrasi melalui pembuluh limfatik menuju kelenjar getah bening regional untuk mempresentasikan antigen tersebut kepada sel T naif, menyalakan sakelar aktivasi imunitas adaptif. Penemuan sel dendritik oleh Ralph Steinman memecahkan mata rantai penghubung antara imunitas bawaan dan adaptif.
 
 ### 3.2 Rekombinasi Genetik (Rekombinasi V(D)J) dan Teori Seleksi Klonal
@@ -232,28 +232,27 @@ Karena penataan ulang gen reseptor melibatkan unsur acak, beberapa limfosit dapa
 Di dalam organ **"Timus (Thymus)"** yang terletak di belakang tulang dada, diselenggarakan proses penyaringan dan seleksi yang paling kejam dalam biologi (edukasi timus):
 
 ```
-【Dua Tahap Ujian Ketat Sel T di Timus (Edukasi Timus)】
+[Seleksi sel T di timus (skema)]
 
-Sel T imatur yang bermigrasi dari sumsum tulang
+Sel T imatur dari sumsum tulang
   │
   ▼
-[Korteks Timus: Seleksi Positif (Positive Selection)]
-  · Kriteria: Apakah reseptor sel T dapat mengenali molekul MHC sendiri dengan afinitas wajar?
-  · TIDAK ──> Dinyatakan tidak berguna, diinduksi apoptosis (kematian sel, ~90% gugur)
-  · YA ──> Lulus, dipromosikan melangkah ke medula timus
+[ Korteks: seleksi positif ]
+  - Apakah reseptor sel T mengenali peptida yang disajikan MHC sendiri dengan kekuatan yang sesuai?
+  - Sel yang tidak menerima sinyal bertahan hidup ──> mati
+  - Sel yang lolos seleksi ──> bergerak ke medula
   │
   ▼
-[Medula Timus: Seleksi Negatif (Negative Selection)]
-  · Kriteria: Apakah sel T mengikat autoantigen tubuh (insulin, mielin, dll.) terlalu kuat?
-  · ※ Faktor Kunci: Gen AIRE memicu sel epitel medula timus mengekspresikan seluruh antigen spesifik organ tubuh!
-  · Mengikat autoantigen dengan kuat ──> Terdeteksi berbahaya, dieksekusi melalui apoptosis
-  · Tidak bereaksi terhadap autoantigen ──> Lulus! Dilepaskan sebagai sel T matang ke sirkulasi perifer
+[ Medula: seleksi negatif dan jalur lain ]
+  - Banyak sel yang sangat reaktif terhadap diri sendiri ──> disingkirkan
+  - Sel epitel medula mengekspresikan antigen terbatas jaringan; AIRE dan FEZF2 turut berperan
+  - Sebagian sel autoreaktif ──> dapat berdiferensiasi menjadi sel T regulator (Treg)
   │
   ▼
-Hanya "2% hingga 3%" elit dari kumpulan awal yang berhasil keluar hidup-hidup dari timus!
+Sel T yang terseleksi keluar ke perifer (proporsi yang hilang bergantung tahap dan metode)
 ```
 
-Bagi segelintir sel T autoreaktif yang lolos dari seleksi ketat timus (toleransi sentral), sistem pertahanan perifer dijaga oleh **"Sel T Regulator (Treg: Regulatory T cell)"** yang ditemukan oleh imunolog Jepang **Shimon Sakaguchi**. Sel Treg secara konsisten mengekspresikan faktor transkripsi Foxp3 dan mensekresikan sitokin imunosupresif (IL-10, TGF-beta) serta menyerap IL-2 secara kompetitif, menginjak rem sekuat tenaga untuk meredam respons autoimun yang merusak (toleransi perifer). Pembedaan diri dan non-diri dibangun di atas eliminasi seluler tanpa ampun dan mekanisme keamanan berlapis ganda.
+Treg adalah populasi sel T yang mengekspresikan Foxp3 dan membantu menjaga toleransi imun perifer. Treg mengatur respons melalui beberapa mekanisme, termasuk sitokin penekan, efek CTLA-4 pada sel penyaji antigen, dan penggunaan IL-2. Toleransi diri bergantung pada seleksi di timus dan kontrol perifer lain seperti penekanan dan penurunan respons; mekanisme ini mengurangi risiko, tetapi tidak menjamin autoimunitas tidak terjadi.
 
 ---
 

@@ -206,10 +206,10 @@ L'organisme humain évolue dans une biosphère saturée de milliards de micro-or
 1. **Reconnaissance des motifs dans l'immunité innée** :
    - Les sentinelles immunitaires (neutrophiles, macrophages, cellules dendritiques) expriment des **récepteurs de reconnaissance de motifs (PRR : Pattern Recognition Receptors)** qui identifient des signatures moléculaires conservées chez les microbes, les **PAMP (Pathogen-Associated Molecular Patterns)** — comme les lipopolysaccharides (LPS), les peptidoglycanes ou l'ARN viral double brin.
    - Les plus célèbres sont les **récepteurs Toll-like (TLR)**, identifiés chez la drosophile puis chez les mammifères par Jules Hoffmann et Bruce Beutler (prix Nobel 2011).
-   - Guidés par des gradients de chimiokines, les polynucléaires neutrophiles traversent la paroi vasculaire, englobent les microbes par phagocytose, génèrent un déluge d'espèces réactives de l'oxygène (ROS) et projettent des **NET (Neutrophil Extracellular Traps)** — des filets d'ADN décorés d'enzymes antimicrobiennes qui capturent et neutralisent physiquement les envahisseurs.
+   - Les neutrophiles migrent vers les tissus enflammés et combattent les microbes par phagocytose et libération d’espèces réactives de l’oxygène. Dans certains contextes, ils libèrent aussi des pièges extracellulaires de neutrophiles (NET), des réseaux d’ADN et de protéines antimicrobiennes capables de capturer des microbes. Les NET peuvent contribuer à la défense, mais leur formation excessive peut aussi favoriser des lésions tissulaires et l’inflammation.
 
 2. **La passerelle vers l'immunité adaptative : La présentation de l'antigène** :
-   - Les **cellules dendritiques (DC)** patrouillant dans les tissus capturent les corps étrangers, les dégradent en petits peptides et les exposent à leur surface membranaire sur les molécules du **Complexe Majeur d'Histocompatibilité de classe II (CMH-II)**.
+   - Les cellules dendritiques traitent les antigènes capturés et présentent généralement des peptides par le CMH de classe II aux lymphocytes T CD4. Certaines présentent aussi des antigènes exogènes par le CMH de classe I aux lymphocytes T CD8 (présentation croisée). L’activation initiale des lymphocytes T naïfs dans un ganglion nécessite, outre la reconnaissance de l’antigène, d’autres signaux dont la costimulation.
    - Elles cheminent ensuite par voie lymphatique vers les ganglions de drainage pour présenter ces antigènes aux lymphocytes T naïfs. La découverte de ce rôle pivot par Ralph Steinman a comblé le chaînon manquant entre défenses innées et acquises (prix Nobel 2011).
 
 ### 3.2 Recombinaison somatique V(D)J et théorie de la sélection clonale
@@ -244,29 +244,27 @@ Comme le réarrangement des gènes des récepteurs comporte une part d’aléato
 Cette sélection s'opère au sein du **Thymus**, un organe logé derrière le sternum, selon un programme draconien appelé **éducation thymique**.
 
 ```
-[Double crible de sélection des lymphocytes T dans le thymus]
+[Sélection des lymphocytes T dans le thymus (schéma)]
 
-Thymocytes immatures issus de la moelle osseuse
+Lymphocytes T immatures issus de la moelle osseuse
   │
   ▼
-[Cortex thymique : Sélection positive]
-  - Le récepteur T (TCR) reconnaît-il le CMH du soi avec une affinité convenable ?
-  - NON ──> Mort cellulaire par apoptose (environ 90 % d'élimination)
-  - OUI ──> Survie et migration vers la médullaire
+[ Cortex : sélection positive ]
+  - Le récepteur T reconnaît-il un peptide présenté par le CMH du soi avec une intensité adéquate ?
+  - Les cellules sans signal de survie ──> meurent
+  - Les cellules sélectionnées ──> passent dans la médulla
   │
   ▼
-[Médullaire thymique : Sélection négative]
-  - Le TCR réagit-il de façon trop agressive contre les auto-antigènes ?
-  - * Le facteur de transcription AIRE (Autoimmune Regulator) force l'expression
-    ectopique de milliers d'antigènes tissulaires périphériques au cœur du thymus !
-  - Réaction auto-immune violente ──> Élimination par apoptose (sélection négative)
-  - Aucune réactivité destructrice ──> Validation ! La cellule T mature passe dans le sang
+[ Médulla : sélection négative et autres devenirs ]
+  - De nombreuses cellules fortement autoréactives ──> sont éliminées
+  - Les cellules épithéliales médullaires expriment des antigènes restreints à certains tissus ; AIRE et FEZF2 y contribuent
+  - Certaines cellules autoréactives ──> peuvent devenir des lymphocytes T régulateurs (Treg)
   │
   ▼
-Seuls 2 % à 3 % des lymphocytes T initiaux franchissent cette épreuve !
+Les lymphocytes T sélectionnés gagnent la périphérie (la proportion éliminée varie selon le stade et la méthode)
 ```
 
-Pour neutraliser les cellules autoréactives qui s'échappent dans la circulation périphérique, l'organisme déploie les **lymphocytes T régulateurs (Treg)**, découverts par **Shimon Sakaguchi**. Portant le facteur de transcription Foxp3 et de forts taux de récepteur CD25, ils inhibent les lymphocytes autoréactifs et jugulent l'inflammation. La séparation entre le soi et le non-soi découle ainsi d'une sélection cellulaire impitoyable et d'une cascade continue de verrous moléculaires.
+Les Treg sont une population de lymphocytes T exprimant Foxp3 qui contribue à la tolérance immunitaire périphérique. Elles régulent les réponses par plusieurs mécanismes, dont des cytokines suppressives, des effets de CTLA-4 sur les cellules présentatrices d’antigène et l’utilisation de l’IL-2. La tolérance repose sur la sélection thymique et d’autres contrôles périphériques, comme la suppression et la diminution de la réactivité ; ces mécanismes réduisent le risque sans garantir l’absence d’auto-immunité.
 
 ---
 

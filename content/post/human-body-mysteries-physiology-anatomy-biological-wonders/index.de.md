@@ -205,10 +205,10 @@ Der menschliche Körper existiert in einer Umwelt, die von Myriaden potenzieller
 1. **Mustererkennung der angeborenen Abwehr**:
    - Zellen der angeborenen Immunität (Neutrophile, Makrophagen, dendritische Zellen) besitzen keimbahncodierte **Mustererkennungsrezeptoren (PRRs: Pattern Recognition Receptors)**. Diese erkennen evolutionär hochkonservierte mikrobielle Strukturen, sogenannte **Pathogen-Associated Molecular Patterns (PAMPs)** – etwa Lipopolysaccharide (LPS), Peptidoglykane oder virale doppelsträngige RNA.
    - Wichtigste Vertreter sind die **Toll-like-Rezeptoren (TLR)**, die ursprünglich bei *Drosophila* entdeckt und später von Jules Hoffmann und Bruce Beutler als maßgebliche Säugetier-Sensoren entschlüsselt wurden (Nobelpreis 2011).
-   - Treffen neutrophile Granulozyten am Infektionsort ein, phagozytieren sie Erreger, setzen reaktive Sauerstoffspezies (ROS) frei und werfen **Neutrophil Extracellular Traps (NETs)** aus – netzartige Gebilde aus dekondensierter DNA und antibakteriellen Enzymen, die Pathogene physikalisch verstricken und abtöten.
+   - Neutrophile wandern in entzündetes Gewebe und reagieren auf Mikroben durch Phagozytose und die Freisetzung reaktiver Sauerstoffspezies. Unter bestimmten Bedingungen setzen sie außerdem neutrophile extrazelluläre Fallen (NETs) frei, Netze aus DNA und antimikrobiellen Proteinen, die Mikroben einfangen können. NETs können der Abwehr dienen, ihre übermäßige Bildung kann jedoch Gewebeschäden und Entzündungen begünstigen.
 
 2. **Die Brücke zur adaptiven Abwehr: Antigenpräsentation**:
-   - Im Gewebe patrouillierende **dendritische Zellen (DC)** phagozytieren Krankheitserreger, prozessieren sie zu kurzen Peptidfragmenten und präsentieren diese auf **MHC-Klasse-II-Molekülen** an ihrer Zelloberfläche.
+   - Dendritische Zellen verarbeiten aufgenommene Antigene und präsentieren Peptide häufig über MHC-Klasse II an CD4-T-Zellen. Einige dendritische Zellen präsentieren exogene Antigene auch kreuzweise über MHC-Klasse I an CD8-T-Zellen. Für die Aktivierung naiver T-Zellen im Lymphknoten sind neben der Antigenerkennung weitere Signale, einschließlich Kostimulation, erforderlich.
    - Die dendritischen Zellen wandern über Lymphgefäße in die regionalen Lymphknoten und aktivieren dort naive T-Zellen. Ralph Steinman klärte mit der Entdeckung der dendritischen Zellen dieses Bindeglied zwischen angeborener und erworbener Immunität auf (Nobelpreis 2011).
 
 ### 3.2 V(D)J-Rekombination und die Klonselektionstheorie
@@ -243,29 +243,27 @@ Da die Umlagerung der Rezeptorgene teilweise zufällig erfolgt, können auch Lym
 Im **Thymus**, einem hinter dem Brustbein gelegenen lymphatischen Organ, unterliegen heranreifende T-Zellen einer extrem rigiden Selektion (**Thymus-Ausbildung**).
 
 ```
-[Zweistufige T-Zell-Selektion im Thymus]
+[T-Zell-Selektion im Thymus (Schema)]
 
-Unreife Thymozyten aus dem Knochenmark
+Unreife T-Zellen aus dem Knochenmark
   │
   ▼
-[Thymuskortex: Positive Selektion]
-  - Erkennt der T-Zell-Rezeptor (TCR) körpereigene MHC-Moleküle mit adäquater Affinität?
-  - NEIN ──> Apoptose durch Vernachlässigung (ca. 90% sterben ab)
-  - JA   ──> Überleben; Weiterleitung in die Medulla
+[ Kortex: positive Selektion ]
+  - Erkennt der T-Zell-Rezeptor ein vom eigenen MHC präsentiertes Peptid mit geeigneter Stärke?
+  - Zellen ohne Überlebenssignal ──> sterben
+  - Zellen nach bestandener Selektion ──> wandern in die Medulla
   │
   ▼
-[Thymusmedulla: Negative Selektion]
-  - Bindet der TCR zu stark an körpereigene Selbst-Peptide?
-  - * Der Transkriptionsfaktor AIRE (Autoimmun-Regulator) sorgt für die ektopische
-    Expression Tausender organspezifischer Antigene direkt im Thymus!
-  - Starke Selbstreaktivität ──> Apoptotische Auslöschung (negative Selektion)
-  - Keine Selbstreaktivität  ──> Bestanden! Reife T-Zelle wandert in die Peripherie
+[ Medulla: negative Selektion und weitere Wege ]
+  - Viele stark selbstreaktive Zellen ──> werden entfernt
+  - Medulläre Epithelzellen exprimieren gewebespezifische Antigene; AIRE und FEZF2 wirken daran mit
+  - Einige selbstreaktive Zellen ──> können zu regulatorischen T-Zellen (Tregs) werden
   │
   ▼
-Lediglich 2% bis 3% der ursprünglichen Thymozyten überleben diesen Prozess!
+Selektierte T-Zellen gelangen in die Peripherie (der Anteil hängt von Stadium und Methode ab)
 ```
 
-Für jene autoreaktiven T-Zellen, die dieser zentralen Selektion entkommen, existiert in der Peripherie ein strikter Schutzmechanismus: die von **Shimon Sakaguchi** entdeckten **regulatorischen T-Zellen (Treg)**. Gekennzeichnet durch den Transkriptionsfaktor Foxp3, unterdrücken sie autoreaktive Effektorzellen direkt und verhindern Autoimmunkrankheiten. Die Unterscheidung zwischen Selbst und Nicht-Selbst beruht somit auf gnadenloser zellulärer Selektion und vielschichtigen Kontrollpunkten.
+Tregs sind eine Foxp3-exprimierende T-Zell-Population und tragen zur peripheren Immuntoleranz bei. Sie regulieren Immunreaktionen über mehrere Mechanismen, darunter suppressive Zytokine, CTLA-4-vermittelte Wirkungen auf antigenpräsentierende Zellen und die Nutzung von IL-2. Selbsttoleranz beruht auf der Selektion im Thymus und weiteren peripheren Kontrollen wie Suppression und verringerter Reaktionsbereitschaft. Diese Mechanismen senken das Risiko, garantieren aber nicht, dass keine Autoimmunität auftritt.
 
 ---
 
