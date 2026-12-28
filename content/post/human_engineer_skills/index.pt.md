@@ -139,6 +139,8 @@ flowchart LR
     Order --> DB3["DB de Pedidos"]
 ```
 
+Este é um exemplo simplificado de decomposição orientada a eventos. Garantias de entrega, tratamento de duplicatas, ordenação, consistência entre gravações no banco de dados e publicação de eventos, além de ações compensatórias, exigem um projeto separado.
+
 ---
 
 ## 5. Habilidade humana ④: Depuração e Resolução de Problemas em Sistemas Complexos
@@ -154,8 +156,10 @@ Logs, métricas e traces costumam ser descritos como três sinais comuns de obse
 
 A análise estática, sozinha, pode não revelar esses problemas em tempo de execução; telemetria operacional e testes reproduzíveis ou de carga também são importantes.
 
+A engenharia do caos define indicadores mensuráveis do comportamento normal, introduz perturbações controladas —como falhas ou latência— e compara o comportamento observado com uma hipótese para revelar fragilidades. Os experimentos devem ser monitorados e ter o raio de impacto limitado ([princípios](https://principlesofchaos.org/)).
+
 Com ferramentas adequadas e permissões bem delimitadas, um agente de IA pode ajudar a analisar telemetria ou executar diagnósticos restritos. O acesso à produção deve seguir o princípio do menor privilégio, exigir aprovação humana e ser auditável.
-À medida que os sistemas ficam mais complexos, o valor dos engenheiros que dominam "conhecimentos de baixo nível", como infraestrutura física, protocolos de rede e otimização de kernel do OS, aliados a uma "intuição forte para gerar hipóteses", aumenta vertiginosamente.
+Conhecimentos de baixo nível e investigação orientada por hipóteses podem ajudar em alguns incidentes, mas a especialização necessária depende do sistema e do tipo de falha.
 
 ---
 

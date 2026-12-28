@@ -5,17 +5,17 @@
     "post/human_engineer_skills/index.ar.md": {
       "source": "post/human_engineer_skills/index.md",
       "translation": "post/human_engineer_skills/index.ar.md",
-      "sourceHash": "114374d57936068beaa3d047c902483a680f28375ad925bce72cc29e112760cc",
-      "translationHash": "79fd36a7206860884dadcff8163e30ce677ca7bf369680ebe7b3232f41f89822",
+      "sourceHash": "e36de3b739b1ffdf9c2c665a53dac95d3c45e969e176f9c463d9e6c283aefa9e",
+      "translationHash": "1c61fe0a1bc8c8f36ef275d339d5cc46bbdcd8d012ea87ff8758fdb3e56f396a",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Targeted AI review across the Japanese source and 12 translations of selected LLM generation/hallucination, grounding, stakeholder, DDD, distributed-system, CAP, async-communication, observability, incident-response, runtime-debugging, value/time-allocation, and conclusion passages. Corrected technical scope, removed unsupported metrics/value formulas, qualified claims about AI-generated code and incident response, fixed a wrong link, and distinguished AI assistance from accountable review. Some article passages remain unchecked.",
+      "summary": "Targeted AI review across the Japanese source and 12 translations of selected LLM generation/hallucination, grounding, stakeholder, DDD, distributed-system, CAP, async-communication, observability, chaos-engineering, incident-response, runtime-debugging, value/time-allocation, and conclusion passages. Corrected technical scope, removed unsupported metrics/value formulas, qualified claims about AI-generated code and engineer expertise, clarified the event-driven diagram, fixed links, and distinguished AI assistance from accountable review. Some article passages remain unchecked.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared selected claims on autoregressive generation, hallucination, attention, long-context retrieval, grounding, stakeholder communication, DDD, CAP, sync/async tradeoffs, observability, incident response, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
+          "note": "Compared selected claims on autoregressive generation, hallucination, attention, long-context retrieval, grounding, stakeholder communication, DDD, CAP, sync/async tradeoffs, observability, chaos engineering, incident response, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
         },
         "terminology": {
           "status": "checked",
@@ -27,16 +27,16 @@
         },
         "code": {
           "status": "checked",
-          "note": "Reviewed no executable code. Removed unsupported time-share pie charts. The existing Mermaid architecture diagrams were preserved but not audited."
+          "note": "No executable code was reviewed. Both Mermaid diagrams were checked for structure and translated labels; the event-driven diagram is now identified as simplified and calls out delivery, duplicate, ordering, persistence/publication consistency, and compensation concerns omitted from the example."
         },
         "links": {
           "status": "checked",
-          "note": "Removed an unrelated Terraform link and added source links for attention, FlashAttention, Mamba, long-context position effects, and OpenTelemetry. The evidence includes references for DDD and hallucination claims. Remaining article links have not all been verified."
+          "note": "Checked revised internal links where changed and added the Principles of Chaos Engineering reference. Remaining article links have not all been verified."
         }
       },
       "limitations": [
         "Partial review only: selected claims across sections 1–7 were compared; the complete article was not reviewed sentence by sentence.",
-        "Some remaining LLM claims, Mermaid diagrams, article references, and remaining internal/external links need a full audit.",
+        "Some remaining LLM claims, article references, and remaining internal/external links need a full audit.",
         "No build or rendered-page review was performed."
       ],
       "references": [
@@ -71,23 +71,27 @@
         {
           "title": "Why language models hallucinate",
           "url": "https://openai.com/index/why-language-models-hallucinate/"
+        },
+        {
+          "title": "Principles of Chaos Engineering",
+          "url": "https://principlesofchaos.org/"
         }
       ]
     },
     "post/human_engineer_skills/index.de.md": {
       "source": "post/human_engineer_skills/index.md",
       "translation": "post/human_engineer_skills/index.de.md",
-      "sourceHash": "114374d57936068beaa3d047c902483a680f28375ad925bce72cc29e112760cc",
-      "translationHash": "42ced48cf31b3e5bccfae34c1a9d4b87a9b2b2b31c5dcefd27fe238300652bb3",
+      "sourceHash": "e36de3b739b1ffdf9c2c665a53dac95d3c45e969e176f9c463d9e6c283aefa9e",
+      "translationHash": "98662a9c8065124e3923db97e91460b05b6992ae54eeefcfbc7d79bfea7ed669",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Targeted AI review across the Japanese source and 12 translations of selected LLM generation/hallucination, grounding, stakeholder, DDD, distributed-system, CAP, async-communication, observability, incident-response, runtime-debugging, value/time-allocation, and conclusion passages. Corrected technical scope, removed unsupported metrics/value formulas, qualified claims about AI-generated code and incident response, fixed a wrong link, and distinguished AI assistance from accountable review. Some article passages remain unchecked.",
+      "summary": "Targeted AI review across the Japanese source and 12 translations of selected LLM generation/hallucination, grounding, stakeholder, DDD, distributed-system, CAP, async-communication, observability, chaos-engineering, incident-response, runtime-debugging, value/time-allocation, and conclusion passages. Corrected technical scope, removed unsupported metrics/value formulas, qualified claims about AI-generated code and engineer expertise, clarified the event-driven diagram, fixed links, and distinguished AI assistance from accountable review. Some article passages remain unchecked.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared selected claims on autoregressive generation, hallucination, attention, long-context retrieval, grounding, stakeholder communication, DDD, CAP, sync/async tradeoffs, observability, incident response, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
+          "note": "Compared selected claims on autoregressive generation, hallucination, attention, long-context retrieval, grounding, stakeholder communication, DDD, CAP, sync/async tradeoffs, observability, chaos engineering, incident response, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
         },
         "terminology": {
           "status": "checked",
@@ -99,16 +103,16 @@
         },
         "code": {
           "status": "checked",
-          "note": "Reviewed no executable code. Removed unsupported time-share pie charts. The existing Mermaid architecture diagrams were preserved but not audited."
+          "note": "No executable code was reviewed. Both Mermaid diagrams were checked for structure and translated labels; the event-driven diagram is now identified as simplified and calls out delivery, duplicate, ordering, persistence/publication consistency, and compensation concerns omitted from the example."
         },
         "links": {
           "status": "checked",
-          "note": "Removed an unrelated Terraform link and added source links for attention, FlashAttention, Mamba, long-context position effects, and OpenTelemetry. The evidence includes references for DDD and hallucination claims. Remaining article links have not all been verified."
+          "note": "Checked revised internal links where changed and added the Principles of Chaos Engineering reference. Remaining article links have not all been verified."
         }
       },
       "limitations": [
         "Partial review only: selected claims across sections 1–7 were compared; the complete article was not reviewed sentence by sentence.",
-        "Some remaining LLM claims, Mermaid diagrams, article references, and remaining internal/external links need a full audit.",
+        "Some remaining LLM claims, article references, and remaining internal/external links need a full audit.",
         "No build or rendered-page review was performed."
       ],
       "references": [
@@ -143,23 +147,27 @@
         {
           "title": "Why language models hallucinate",
           "url": "https://openai.com/index/why-language-models-hallucinate/"
+        },
+        {
+          "title": "Principles of Chaos Engineering",
+          "url": "https://principlesofchaos.org/"
         }
       ]
     },
     "post/human_engineer_skills/index.en.md": {
       "source": "post/human_engineer_skills/index.md",
       "translation": "post/human_engineer_skills/index.en.md",
-      "sourceHash": "114374d57936068beaa3d047c902483a680f28375ad925bce72cc29e112760cc",
-      "translationHash": "7d264e73c50e22907cd9c91958a68eaed3d0fa4d7bb566f2560a9841b237ecaa",
+      "sourceHash": "e36de3b739b1ffdf9c2c665a53dac95d3c45e969e176f9c463d9e6c283aefa9e",
+      "translationHash": "f39da128f8ad423e38d8a2b3f49626d0a41250a6c42cc89ece8e9f4cbf816ae3",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Targeted AI review across the Japanese source and 12 translations of selected LLM generation/hallucination, grounding, stakeholder, DDD, distributed-system, CAP, async-communication, observability, incident-response, runtime-debugging, value/time-allocation, and conclusion passages. Corrected technical scope, removed unsupported metrics/value formulas, qualified claims about AI-generated code and incident response, fixed a wrong link, and distinguished AI assistance from accountable review. Some article passages remain unchecked.",
+      "summary": "Targeted AI review across the Japanese source and 12 translations of selected LLM generation/hallucination, grounding, stakeholder, DDD, distributed-system, CAP, async-communication, observability, chaos-engineering, incident-response, runtime-debugging, value/time-allocation, and conclusion passages. Corrected technical scope, removed unsupported metrics/value formulas, qualified claims about AI-generated code and engineer expertise, clarified the event-driven diagram, fixed links, and distinguished AI assistance from accountable review. Some article passages remain unchecked.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared selected claims on autoregressive generation, hallucination, attention, long-context retrieval, grounding, stakeholder communication, DDD, CAP, sync/async tradeoffs, observability, incident response, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
+          "note": "Compared selected claims on autoregressive generation, hallucination, attention, long-context retrieval, grounding, stakeholder communication, DDD, CAP, sync/async tradeoffs, observability, chaos engineering, incident response, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
         },
         "terminology": {
           "status": "checked",
@@ -171,16 +179,16 @@
         },
         "code": {
           "status": "checked",
-          "note": "Reviewed no executable code. Removed unsupported time-share pie charts. The existing Mermaid architecture diagrams were preserved but not audited."
+          "note": "No executable code was reviewed. Both Mermaid diagrams were checked for structure and translated labels; the event-driven diagram is now identified as simplified and calls out delivery, duplicate, ordering, persistence/publication consistency, and compensation concerns omitted from the example."
         },
         "links": {
           "status": "checked",
-          "note": "Removed an unrelated Terraform link and added source links for attention, FlashAttention, Mamba, long-context position effects, and OpenTelemetry. The evidence includes references for DDD and hallucination claims. Remaining article links have not all been verified."
+          "note": "Checked revised internal links where changed and added the Principles of Chaos Engineering reference. Remaining article links have not all been verified."
         }
       },
       "limitations": [
         "Partial review only: selected claims across sections 1–7 were compared; the complete article was not reviewed sentence by sentence.",
-        "Some remaining LLM claims, Mermaid diagrams, article references, and remaining internal/external links need a full audit.",
+        "Some remaining LLM claims, article references, and remaining internal/external links need a full audit.",
         "No build or rendered-page review was performed."
       ],
       "references": [
@@ -215,23 +223,27 @@
         {
           "title": "Why language models hallucinate",
           "url": "https://openai.com/index/why-language-models-hallucinate/"
+        },
+        {
+          "title": "Principles of Chaos Engineering",
+          "url": "https://principlesofchaos.org/"
         }
       ]
     },
     "post/human_engineer_skills/index.es.md": {
       "source": "post/human_engineer_skills/index.md",
       "translation": "post/human_engineer_skills/index.es.md",
-      "sourceHash": "114374d57936068beaa3d047c902483a680f28375ad925bce72cc29e112760cc",
-      "translationHash": "5d5fa1e74a556f86766e4665cd64317aa51988126b98e981cba32acbb8b75846",
+      "sourceHash": "e36de3b739b1ffdf9c2c665a53dac95d3c45e969e176f9c463d9e6c283aefa9e",
+      "translationHash": "8b115bc97060a0e66a03f43bef1939de1a60b13dbd7be9e5159a7e3c79d91c63",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Targeted AI review across the Japanese source and 12 translations of selected LLM generation/hallucination, grounding, stakeholder, DDD, distributed-system, CAP, async-communication, observability, incident-response, runtime-debugging, value/time-allocation, and conclusion passages. Corrected technical scope, removed unsupported metrics/value formulas, qualified claims about AI-generated code and incident response, fixed a wrong link, and distinguished AI assistance from accountable review. Some article passages remain unchecked.",
+      "summary": "Targeted AI review across the Japanese source and 12 translations of selected LLM generation/hallucination, grounding, stakeholder, DDD, distributed-system, CAP, async-communication, observability, chaos-engineering, incident-response, runtime-debugging, value/time-allocation, and conclusion passages. Corrected technical scope, removed unsupported metrics/value formulas, qualified claims about AI-generated code and engineer expertise, clarified the event-driven diagram, fixed links, and distinguished AI assistance from accountable review. Some article passages remain unchecked.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared selected claims on autoregressive generation, hallucination, attention, long-context retrieval, grounding, stakeholder communication, DDD, CAP, sync/async tradeoffs, observability, incident response, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
+          "note": "Compared selected claims on autoregressive generation, hallucination, attention, long-context retrieval, grounding, stakeholder communication, DDD, CAP, sync/async tradeoffs, observability, chaos engineering, incident response, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
         },
         "terminology": {
           "status": "checked",
@@ -243,16 +255,16 @@
         },
         "code": {
           "status": "checked",
-          "note": "Reviewed no executable code. Removed unsupported time-share pie charts. The existing Mermaid architecture diagrams were preserved but not audited."
+          "note": "No executable code was reviewed. Both Mermaid diagrams were checked for structure and translated labels; the event-driven diagram is now identified as simplified and calls out delivery, duplicate, ordering, persistence/publication consistency, and compensation concerns omitted from the example."
         },
         "links": {
           "status": "checked",
-          "note": "Removed an unrelated Terraform link and added source links for attention, FlashAttention, Mamba, long-context position effects, and OpenTelemetry. The evidence includes references for DDD and hallucination claims. Remaining article links have not all been verified."
+          "note": "Checked revised internal links where changed and added the Principles of Chaos Engineering reference. Remaining article links have not all been verified."
         }
       },
       "limitations": [
         "Partial review only: selected claims across sections 1–7 were compared; the complete article was not reviewed sentence by sentence.",
-        "Some remaining LLM claims, Mermaid diagrams, article references, and remaining internal/external links need a full audit.",
+        "Some remaining LLM claims, article references, and remaining internal/external links need a full audit.",
         "No build or rendered-page review was performed."
       ],
       "references": [
@@ -287,23 +299,27 @@
         {
           "title": "Why language models hallucinate",
           "url": "https://openai.com/index/why-language-models-hallucinate/"
+        },
+        {
+          "title": "Principles of Chaos Engineering",
+          "url": "https://principlesofchaos.org/"
         }
       ]
     },
     "post/human_engineer_skills/index.fr.md": {
       "source": "post/human_engineer_skills/index.md",
       "translation": "post/human_engineer_skills/index.fr.md",
-      "sourceHash": "114374d57936068beaa3d047c902483a680f28375ad925bce72cc29e112760cc",
-      "translationHash": "d46e96992051d590d42fd76eae679db616b4ba3c1b4f075cbdfc50b25cc048ec",
+      "sourceHash": "e36de3b739b1ffdf9c2c665a53dac95d3c45e969e176f9c463d9e6c283aefa9e",
+      "translationHash": "077098434bbba04849fa4dbe8e105ad0be31266107968c2f18a368b5b1a02a07",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Targeted AI review across the Japanese source and 12 translations of selected LLM generation/hallucination, grounding, stakeholder, DDD, distributed-system, CAP, async-communication, observability, incident-response, runtime-debugging, value/time-allocation, and conclusion passages. Corrected technical scope, removed unsupported metrics/value formulas, qualified claims about AI-generated code and incident response, fixed a wrong link, and distinguished AI assistance from accountable review. Some article passages remain unchecked.",
+      "summary": "Targeted AI review across the Japanese source and 12 translations of selected LLM generation/hallucination, grounding, stakeholder, DDD, distributed-system, CAP, async-communication, observability, chaos-engineering, incident-response, runtime-debugging, value/time-allocation, and conclusion passages. Corrected technical scope, removed unsupported metrics/value formulas, qualified claims about AI-generated code and engineer expertise, clarified the event-driven diagram, fixed links, and distinguished AI assistance from accountable review. Some article passages remain unchecked.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared selected claims on autoregressive generation, hallucination, attention, long-context retrieval, grounding, stakeholder communication, DDD, CAP, sync/async tradeoffs, observability, incident response, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
+          "note": "Compared selected claims on autoregressive generation, hallucination, attention, long-context retrieval, grounding, stakeholder communication, DDD, CAP, sync/async tradeoffs, observability, chaos engineering, incident response, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
         },
         "terminology": {
           "status": "checked",
@@ -315,16 +331,16 @@
         },
         "code": {
           "status": "checked",
-          "note": "Reviewed no executable code. Removed unsupported time-share pie charts. The existing Mermaid architecture diagrams were preserved but not audited."
+          "note": "No executable code was reviewed. Both Mermaid diagrams were checked for structure and translated labels; the event-driven diagram is now identified as simplified and calls out delivery, duplicate, ordering, persistence/publication consistency, and compensation concerns omitted from the example."
         },
         "links": {
           "status": "checked",
-          "note": "Removed an unrelated Terraform link and added source links for attention, FlashAttention, Mamba, long-context position effects, and OpenTelemetry. The evidence includes references for DDD and hallucination claims. Remaining article links have not all been verified."
+          "note": "Checked revised internal links where changed and added the Principles of Chaos Engineering reference. Remaining article links have not all been verified."
         }
       },
       "limitations": [
         "Partial review only: selected claims across sections 1–7 were compared; the complete article was not reviewed sentence by sentence.",
-        "Some remaining LLM claims, Mermaid diagrams, article references, and remaining internal/external links need a full audit.",
+        "Some remaining LLM claims, article references, and remaining internal/external links need a full audit.",
         "No build or rendered-page review was performed."
       ],
       "references": [
@@ -359,23 +375,27 @@
         {
           "title": "Why language models hallucinate",
           "url": "https://openai.com/index/why-language-models-hallucinate/"
+        },
+        {
+          "title": "Principles of Chaos Engineering",
+          "url": "https://principlesofchaos.org/"
         }
       ]
     },
     "post/human_engineer_skills/index.hi.md": {
       "source": "post/human_engineer_skills/index.md",
       "translation": "post/human_engineer_skills/index.hi.md",
-      "sourceHash": "114374d57936068beaa3d047c902483a680f28375ad925bce72cc29e112760cc",
-      "translationHash": "3255140f6d40bea7340f8abee3d1682a9431d297d153ce7180de048c2f783beb",
+      "sourceHash": "e36de3b739b1ffdf9c2c665a53dac95d3c45e969e176f9c463d9e6c283aefa9e",
+      "translationHash": "ef1a35ecab0234ad1dec9c07b1362e0c493077f0c6c5a98c1a8d6fe338e15918",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Targeted AI review across the Japanese source and 12 translations of selected LLM generation/hallucination, grounding, stakeholder, DDD, distributed-system, CAP, async-communication, observability, incident-response, runtime-debugging, value/time-allocation, and conclusion passages. Corrected technical scope, removed unsupported metrics/value formulas, qualified claims about AI-generated code and incident response, fixed a wrong link, and distinguished AI assistance from accountable review. Some article passages remain unchecked.",
+      "summary": "Targeted AI review across the Japanese source and 12 translations of selected LLM generation/hallucination, grounding, stakeholder, DDD, distributed-system, CAP, async-communication, observability, chaos-engineering, incident-response, runtime-debugging, value/time-allocation, and conclusion passages. Corrected technical scope, removed unsupported metrics/value formulas, qualified claims about AI-generated code and engineer expertise, clarified the event-driven diagram, fixed links, and distinguished AI assistance from accountable review. Some article passages remain unchecked.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared selected claims on autoregressive generation, hallucination, attention, long-context retrieval, grounding, stakeholder communication, DDD, CAP, sync/async tradeoffs, observability, incident response, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
+          "note": "Compared selected claims on autoregressive generation, hallucination, attention, long-context retrieval, grounding, stakeholder communication, DDD, CAP, sync/async tradeoffs, observability, chaos engineering, incident response, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
         },
         "terminology": {
           "status": "checked",
@@ -387,16 +407,16 @@
         },
         "code": {
           "status": "checked",
-          "note": "Reviewed no executable code. Removed unsupported time-share pie charts. The existing Mermaid architecture diagrams were preserved but not audited."
+          "note": "No executable code was reviewed. Both Mermaid diagrams were checked for structure and translated labels; the event-driven diagram is now identified as simplified and calls out delivery, duplicate, ordering, persistence/publication consistency, and compensation concerns omitted from the example."
         },
         "links": {
           "status": "checked",
-          "note": "Removed an unrelated Terraform link and added source links for attention, FlashAttention, Mamba, long-context position effects, and OpenTelemetry. The evidence includes references for DDD and hallucination claims. Remaining article links have not all been verified."
+          "note": "Checked revised internal links where changed and added the Principles of Chaos Engineering reference. Remaining article links have not all been verified."
         }
       },
       "limitations": [
         "Partial review only: selected claims across sections 1–7 were compared; the complete article was not reviewed sentence by sentence.",
-        "Some remaining LLM claims, Mermaid diagrams, article references, and remaining internal/external links need a full audit.",
+        "Some remaining LLM claims, article references, and remaining internal/external links need a full audit.",
         "No build or rendered-page review was performed."
       ],
       "references": [
@@ -431,23 +451,27 @@
         {
           "title": "Why language models hallucinate",
           "url": "https://openai.com/index/why-language-models-hallucinate/"
+        },
+        {
+          "title": "Principles of Chaos Engineering",
+          "url": "https://principlesofchaos.org/"
         }
       ]
     },
     "post/human_engineer_skills/index.id.md": {
       "source": "post/human_engineer_skills/index.md",
       "translation": "post/human_engineer_skills/index.id.md",
-      "sourceHash": "114374d57936068beaa3d047c902483a680f28375ad925bce72cc29e112760cc",
-      "translationHash": "3fcbced8e04bcd435f0fc14684d1946c734205f29c3c0f6708c915353e0f9b59",
+      "sourceHash": "e36de3b739b1ffdf9c2c665a53dac95d3c45e969e176f9c463d9e6c283aefa9e",
+      "translationHash": "db8487331ba90669caf2fec3b64f4ed4fd768b393b4b8222d16a4c9e63d7bdc2",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Targeted AI review across the Japanese source and 12 translations of selected LLM generation/hallucination, grounding, stakeholder, DDD, distributed-system, CAP, async-communication, observability, incident-response, runtime-debugging, value/time-allocation, and conclusion passages. Corrected technical scope, removed unsupported metrics/value formulas, qualified claims about AI-generated code and incident response, fixed a wrong link, and distinguished AI assistance from accountable review. Some article passages remain unchecked.",
+      "summary": "Targeted AI review across the Japanese source and 12 translations of selected LLM generation/hallucination, grounding, stakeholder, DDD, distributed-system, CAP, async-communication, observability, chaos-engineering, incident-response, runtime-debugging, value/time-allocation, and conclusion passages. Corrected technical scope, removed unsupported metrics/value formulas, qualified claims about AI-generated code and engineer expertise, clarified the event-driven diagram, fixed links, and distinguished AI assistance from accountable review. Some article passages remain unchecked.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared selected claims on autoregressive generation, hallucination, attention, long-context retrieval, grounding, stakeholder communication, DDD, CAP, sync/async tradeoffs, observability, incident response, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
+          "note": "Compared selected claims on autoregressive generation, hallucination, attention, long-context retrieval, grounding, stakeholder communication, DDD, CAP, sync/async tradeoffs, observability, chaos engineering, incident response, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
         },
         "terminology": {
           "status": "checked",
@@ -459,16 +483,16 @@
         },
         "code": {
           "status": "checked",
-          "note": "Reviewed no executable code. Removed unsupported time-share pie charts. The existing Mermaid architecture diagrams were preserved but not audited."
+          "note": "No executable code was reviewed. Both Mermaid diagrams were checked for structure and translated labels; the event-driven diagram is now identified as simplified and calls out delivery, duplicate, ordering, persistence/publication consistency, and compensation concerns omitted from the example."
         },
         "links": {
           "status": "checked",
-          "note": "Removed an unrelated Terraform link and added source links for attention, FlashAttention, Mamba, long-context position effects, and OpenTelemetry. The evidence includes references for DDD and hallucination claims. Remaining article links have not all been verified."
+          "note": "Checked revised internal links where changed and added the Principles of Chaos Engineering reference. Remaining article links have not all been verified."
         }
       },
       "limitations": [
         "Partial review only: selected claims across sections 1–7 were compared; the complete article was not reviewed sentence by sentence.",
-        "Some remaining LLM claims, Mermaid diagrams, article references, and remaining internal/external links need a full audit.",
+        "Some remaining LLM claims, article references, and remaining internal/external links need a full audit.",
         "No build or rendered-page review was performed."
       ],
       "references": [
@@ -503,23 +527,27 @@
         {
           "title": "Why language models hallucinate",
           "url": "https://openai.com/index/why-language-models-hallucinate/"
+        },
+        {
+          "title": "Principles of Chaos Engineering",
+          "url": "https://principlesofchaos.org/"
         }
       ]
     },
     "post/human_engineer_skills/index.ko.md": {
       "source": "post/human_engineer_skills/index.md",
       "translation": "post/human_engineer_skills/index.ko.md",
-      "sourceHash": "114374d57936068beaa3d047c902483a680f28375ad925bce72cc29e112760cc",
-      "translationHash": "e717c8aaad959a3e439dab10d16092a1ce321c4e0b4a43b92b60f36738471dba",
+      "sourceHash": "e36de3b739b1ffdf9c2c665a53dac95d3c45e969e176f9c463d9e6c283aefa9e",
+      "translationHash": "0c81bb1492ad756bf1a2e9512244ea008bdd951005bb20c030214df2d5988304",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Targeted AI review across the Japanese source and 12 translations of selected LLM generation/hallucination, grounding, stakeholder, DDD, distributed-system, CAP, async-communication, observability, incident-response, runtime-debugging, value/time-allocation, and conclusion passages. Corrected technical scope, removed unsupported metrics/value formulas, qualified claims about AI-generated code and incident response, fixed a wrong link, and distinguished AI assistance from accountable review. Some article passages remain unchecked.",
+      "summary": "Targeted AI review across the Japanese source and 12 translations of selected LLM generation/hallucination, grounding, stakeholder, DDD, distributed-system, CAP, async-communication, observability, chaos-engineering, incident-response, runtime-debugging, value/time-allocation, and conclusion passages. Corrected technical scope, removed unsupported metrics/value formulas, qualified claims about AI-generated code and engineer expertise, clarified the event-driven diagram, fixed links, and distinguished AI assistance from accountable review. Some article passages remain unchecked.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared selected claims on autoregressive generation, hallucination, attention, long-context retrieval, grounding, stakeholder communication, DDD, CAP, sync/async tradeoffs, observability, incident response, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
+          "note": "Compared selected claims on autoregressive generation, hallucination, attention, long-context retrieval, grounding, stakeholder communication, DDD, CAP, sync/async tradeoffs, observability, chaos engineering, incident response, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
         },
         "terminology": {
           "status": "checked",
@@ -531,16 +559,16 @@
         },
         "code": {
           "status": "checked",
-          "note": "Reviewed no executable code. Removed unsupported time-share pie charts. The existing Mermaid architecture diagrams were preserved but not audited."
+          "note": "No executable code was reviewed. Both Mermaid diagrams were checked for structure and translated labels; the event-driven diagram is now identified as simplified and calls out delivery, duplicate, ordering, persistence/publication consistency, and compensation concerns omitted from the example."
         },
         "links": {
           "status": "checked",
-          "note": "Removed an unrelated Terraform link and added source links for attention, FlashAttention, Mamba, long-context position effects, and OpenTelemetry. The evidence includes references for DDD and hallucination claims. Remaining article links have not all been verified."
+          "note": "Checked revised internal links where changed and added the Principles of Chaos Engineering reference. Remaining article links have not all been verified."
         }
       },
       "limitations": [
         "Partial review only: selected claims across sections 1–7 were compared; the complete article was not reviewed sentence by sentence.",
-        "Some remaining LLM claims, Mermaid diagrams, article references, and remaining internal/external links need a full audit.",
+        "Some remaining LLM claims, article references, and remaining internal/external links need a full audit.",
         "No build or rendered-page review was performed."
       ],
       "references": [
@@ -575,23 +603,27 @@
         {
           "title": "Why language models hallucinate",
           "url": "https://openai.com/index/why-language-models-hallucinate/"
+        },
+        {
+          "title": "Principles of Chaos Engineering",
+          "url": "https://principlesofchaos.org/"
         }
       ]
     },
     "post/human_engineer_skills/index.pt.md": {
       "source": "post/human_engineer_skills/index.md",
       "translation": "post/human_engineer_skills/index.pt.md",
-      "sourceHash": "114374d57936068beaa3d047c902483a680f28375ad925bce72cc29e112760cc",
-      "translationHash": "0c1fa9cf03280c5ac08c48953bad5509f3870d86e34d71aee73d4d6c6c92920d",
+      "sourceHash": "e36de3b739b1ffdf9c2c665a53dac95d3c45e969e176f9c463d9e6c283aefa9e",
+      "translationHash": "00a73beccc89d5068b4684ead34df58bd3c5c3b74b4b285f1f5cc63fea8aa25e",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Targeted AI review across the Japanese source and 12 translations of selected LLM generation/hallucination, grounding, stakeholder, DDD, distributed-system, CAP, async-communication, observability, incident-response, runtime-debugging, value/time-allocation, and conclusion passages. Corrected technical scope, removed unsupported metrics/value formulas, qualified claims about AI-generated code and incident response, fixed a wrong link, and distinguished AI assistance from accountable review. Some article passages remain unchecked.",
+      "summary": "Targeted AI review across the Japanese source and 12 translations of selected LLM generation/hallucination, grounding, stakeholder, DDD, distributed-system, CAP, async-communication, observability, chaos-engineering, incident-response, runtime-debugging, value/time-allocation, and conclusion passages. Corrected technical scope, removed unsupported metrics/value formulas, qualified claims about AI-generated code and engineer expertise, clarified the event-driven diagram, fixed links, and distinguished AI assistance from accountable review. Some article passages remain unchecked.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared selected claims on autoregressive generation, hallucination, attention, long-context retrieval, grounding, stakeholder communication, DDD, CAP, sync/async tradeoffs, observability, incident response, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
+          "note": "Compared selected claims on autoregressive generation, hallucination, attention, long-context retrieval, grounding, stakeholder communication, DDD, CAP, sync/async tradeoffs, observability, chaos engineering, incident response, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
         },
         "terminology": {
           "status": "checked",
@@ -603,16 +635,16 @@
         },
         "code": {
           "status": "checked",
-          "note": "Reviewed no executable code. Removed unsupported time-share pie charts. The existing Mermaid architecture diagrams were preserved but not audited."
+          "note": "No executable code was reviewed. Both Mermaid diagrams were checked for structure and translated labels; the event-driven diagram is now identified as simplified and calls out delivery, duplicate, ordering, persistence/publication consistency, and compensation concerns omitted from the example."
         },
         "links": {
           "status": "checked",
-          "note": "Removed an unrelated Terraform link and added source links for attention, FlashAttention, Mamba, long-context position effects, and OpenTelemetry. The evidence includes references for DDD and hallucination claims. Remaining article links have not all been verified."
+          "note": "Checked revised internal links where changed and added the Principles of Chaos Engineering reference. Remaining article links have not all been verified."
         }
       },
       "limitations": [
         "Partial review only: selected claims across sections 1–7 were compared; the complete article was not reviewed sentence by sentence.",
-        "Some remaining LLM claims, Mermaid diagrams, article references, and remaining internal/external links need a full audit.",
+        "Some remaining LLM claims, article references, and remaining internal/external links need a full audit.",
         "No build or rendered-page review was performed."
       ],
       "references": [
@@ -647,23 +679,27 @@
         {
           "title": "Why language models hallucinate",
           "url": "https://openai.com/index/why-language-models-hallucinate/"
+        },
+        {
+          "title": "Principles of Chaos Engineering",
+          "url": "https://principlesofchaos.org/"
         }
       ]
     },
     "post/human_engineer_skills/index.ru.md": {
       "source": "post/human_engineer_skills/index.md",
       "translation": "post/human_engineer_skills/index.ru.md",
-      "sourceHash": "114374d57936068beaa3d047c902483a680f28375ad925bce72cc29e112760cc",
-      "translationHash": "59858659ba8625bc90b0fb28af77ce3e9506c4284a697ab6bd0b455b589deff3",
+      "sourceHash": "e36de3b739b1ffdf9c2c665a53dac95d3c45e969e176f9c463d9e6c283aefa9e",
+      "translationHash": "db2324a7f96d735b6d63d9ac72ff4a44ce6f5e76102bdc7d373155418fe2326c",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Targeted AI review across the Japanese source and 12 translations of selected LLM generation/hallucination, grounding, stakeholder, DDD, distributed-system, CAP, async-communication, observability, incident-response, runtime-debugging, value/time-allocation, and conclusion passages. Corrected technical scope, removed unsupported metrics/value formulas, qualified claims about AI-generated code and incident response, fixed a wrong link, and distinguished AI assistance from accountable review. Some article passages remain unchecked.",
+      "summary": "Targeted AI review across the Japanese source and 12 translations of selected LLM generation/hallucination, grounding, stakeholder, DDD, distributed-system, CAP, async-communication, observability, chaos-engineering, incident-response, runtime-debugging, value/time-allocation, and conclusion passages. Corrected technical scope, removed unsupported metrics/value formulas, qualified claims about AI-generated code and engineer expertise, clarified the event-driven diagram, fixed links, and distinguished AI assistance from accountable review. Some article passages remain unchecked.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared selected claims on autoregressive generation, hallucination, attention, long-context retrieval, grounding, stakeholder communication, DDD, CAP, sync/async tradeoffs, observability, incident response, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
+          "note": "Compared selected claims on autoregressive generation, hallucination, attention, long-context retrieval, grounding, stakeholder communication, DDD, CAP, sync/async tradeoffs, observability, chaos engineering, incident response, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
         },
         "terminology": {
           "status": "checked",
@@ -675,16 +711,16 @@
         },
         "code": {
           "status": "checked",
-          "note": "Reviewed no executable code. Removed unsupported time-share pie charts. The existing Mermaid architecture diagrams were preserved but not audited."
+          "note": "No executable code was reviewed. Both Mermaid diagrams were checked for structure and translated labels; the event-driven diagram is now identified as simplified and calls out delivery, duplicate, ordering, persistence/publication consistency, and compensation concerns omitted from the example."
         },
         "links": {
           "status": "checked",
-          "note": "Removed an unrelated Terraform link and added source links for attention, FlashAttention, Mamba, long-context position effects, and OpenTelemetry. The evidence includes references for DDD and hallucination claims. Remaining article links have not all been verified."
+          "note": "Checked revised internal links where changed and added the Principles of Chaos Engineering reference. Remaining article links have not all been verified."
         }
       },
       "limitations": [
         "Partial review only: selected claims across sections 1–7 were compared; the complete article was not reviewed sentence by sentence.",
-        "Some remaining LLM claims, Mermaid diagrams, article references, and remaining internal/external links need a full audit.",
+        "Some remaining LLM claims, article references, and remaining internal/external links need a full audit.",
         "No build or rendered-page review was performed."
       ],
       "references": [
@@ -719,23 +755,27 @@
         {
           "title": "Why language models hallucinate",
           "url": "https://openai.com/index/why-language-models-hallucinate/"
+        },
+        {
+          "title": "Principles of Chaos Engineering",
+          "url": "https://principlesofchaos.org/"
         }
       ]
     },
     "post/human_engineer_skills/index.zh-cn.md": {
       "source": "post/human_engineer_skills/index.md",
       "translation": "post/human_engineer_skills/index.zh-cn.md",
-      "sourceHash": "114374d57936068beaa3d047c902483a680f28375ad925bce72cc29e112760cc",
-      "translationHash": "dc038e4bfa0d22c45e26a08896ad4b499e0fc1427d2d72e9b5a1dd0d758afffa",
+      "sourceHash": "e36de3b739b1ffdf9c2c665a53dac95d3c45e969e176f9c463d9e6c283aefa9e",
+      "translationHash": "2c10636954834114226118d74e6176cdfec87a5bcf6a81dcf99f6c389c1cfd34",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Targeted AI review across the Japanese source and 12 translations of selected LLM generation/hallucination, grounding, stakeholder, DDD, distributed-system, CAP, async-communication, observability, incident-response, runtime-debugging, value/time-allocation, and conclusion passages. Corrected technical scope, removed unsupported metrics/value formulas, qualified claims about AI-generated code and incident response, fixed a wrong link, and distinguished AI assistance from accountable review. Some article passages remain unchecked.",
+      "summary": "Targeted AI review across the Japanese source and 12 translations of selected LLM generation/hallucination, grounding, stakeholder, DDD, distributed-system, CAP, async-communication, observability, chaos-engineering, incident-response, runtime-debugging, value/time-allocation, and conclusion passages. Corrected technical scope, removed unsupported metrics/value formulas, qualified claims about AI-generated code and engineer expertise, clarified the event-driven diagram, fixed links, and distinguished AI assistance from accountable review. Some article passages remain unchecked.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared selected claims on autoregressive generation, hallucination, attention, long-context retrieval, grounding, stakeholder communication, DDD, CAP, sync/async tradeoffs, observability, incident response, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
+          "note": "Compared selected claims on autoregressive generation, hallucination, attention, long-context retrieval, grounding, stakeholder communication, DDD, CAP, sync/async tradeoffs, observability, chaos engineering, incident response, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
         },
         "terminology": {
           "status": "checked",
@@ -747,16 +787,16 @@
         },
         "code": {
           "status": "checked",
-          "note": "Reviewed no executable code. Removed unsupported time-share pie charts. The existing Mermaid architecture diagrams were preserved but not audited."
+          "note": "No executable code was reviewed. Both Mermaid diagrams were checked for structure and translated labels; the event-driven diagram is now identified as simplified and calls out delivery, duplicate, ordering, persistence/publication consistency, and compensation concerns omitted from the example."
         },
         "links": {
           "status": "checked",
-          "note": "Removed an unrelated Terraform link and added source links for attention, FlashAttention, Mamba, long-context position effects, and OpenTelemetry. The evidence includes references for DDD and hallucination claims. Remaining article links have not all been verified."
+          "note": "Checked revised internal links where changed and added the Principles of Chaos Engineering reference. Remaining article links have not all been verified."
         }
       },
       "limitations": [
         "Partial review only: selected claims across sections 1–7 were compared; the complete article was not reviewed sentence by sentence.",
-        "Some remaining LLM claims, Mermaid diagrams, article references, and remaining internal/external links need a full audit.",
+        "Some remaining LLM claims, article references, and remaining internal/external links need a full audit.",
         "No build or rendered-page review was performed."
       ],
       "references": [
@@ -791,23 +831,27 @@
         {
           "title": "Why language models hallucinate",
           "url": "https://openai.com/index/why-language-models-hallucinate/"
+        },
+        {
+          "title": "Principles of Chaos Engineering",
+          "url": "https://principlesofchaos.org/"
         }
       ]
     },
     "post/human_engineer_skills/index.zh-tw.md": {
       "source": "post/human_engineer_skills/index.md",
       "translation": "post/human_engineer_skills/index.zh-tw.md",
-      "sourceHash": "114374d57936068beaa3d047c902483a680f28375ad925bce72cc29e112760cc",
-      "translationHash": "6da78e1973523777ef8546b18165ad244242eaaae0adafeee36ea87d9c5cac9a",
+      "sourceHash": "e36de3b739b1ffdf9c2c665a53dac95d3c45e969e176f9c463d9e6c283aefa9e",
+      "translationHash": "cd24d5d1c968b9f602816741e2af611cd95d598591aa706f0e278117229edd06",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Targeted AI review across the Japanese source and 12 translations of selected LLM generation/hallucination, grounding, stakeholder, DDD, distributed-system, CAP, async-communication, observability, incident-response, runtime-debugging, value/time-allocation, and conclusion passages. Corrected technical scope, removed unsupported metrics/value formulas, qualified claims about AI-generated code and incident response, fixed a wrong link, and distinguished AI assistance from accountable review. Some article passages remain unchecked.",
+      "summary": "Targeted AI review across the Japanese source and 12 translations of selected LLM generation/hallucination, grounding, stakeholder, DDD, distributed-system, CAP, async-communication, observability, chaos-engineering, incident-response, runtime-debugging, value/time-allocation, and conclusion passages. Corrected technical scope, removed unsupported metrics/value formulas, qualified claims about AI-generated code and engineer expertise, clarified the event-driven diagram, fixed links, and distinguished AI assistance from accountable review. Some article passages remain unchecked.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared selected claims on autoregressive generation, hallucination, attention, long-context retrieval, grounding, stakeholder communication, DDD, CAP, sync/async tradeoffs, observability, incident response, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
+          "note": "Compared selected claims on autoregressive generation, hallucination, attention, long-context retrieval, grounding, stakeholder communication, DDD, CAP, sync/async tradeoffs, observability, chaos engineering, incident response, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
         },
         "terminology": {
           "status": "checked",
@@ -819,16 +863,16 @@
         },
         "code": {
           "status": "checked",
-          "note": "Reviewed no executable code. Removed unsupported time-share pie charts. The existing Mermaid architecture diagrams were preserved but not audited."
+          "note": "No executable code was reviewed. Both Mermaid diagrams were checked for structure and translated labels; the event-driven diagram is now identified as simplified and calls out delivery, duplicate, ordering, persistence/publication consistency, and compensation concerns omitted from the example."
         },
         "links": {
           "status": "checked",
-          "note": "Removed an unrelated Terraform link and added source links for attention, FlashAttention, Mamba, long-context position effects, and OpenTelemetry. The evidence includes references for DDD and hallucination claims. Remaining article links have not all been verified."
+          "note": "Checked revised internal links where changed and added the Principles of Chaos Engineering reference. Remaining article links have not all been verified."
         }
       },
       "limitations": [
         "Partial review only: selected claims across sections 1–7 were compared; the complete article was not reviewed sentence by sentence.",
-        "Some remaining LLM claims, Mermaid diagrams, article references, and remaining internal/external links need a full audit.",
+        "Some remaining LLM claims, article references, and remaining internal/external links need a full audit.",
         "No build or rendered-page review was performed."
       ],
       "references": [
@@ -863,6 +907,10 @@
         {
           "title": "Why language models hallucinate",
           "url": "https://openai.com/index/why-language-models-hallucinate/"
+        },
+        {
+          "title": "Principles of Chaos Engineering",
+          "url": "https://principlesofchaos.org/"
         }
       ]
     }

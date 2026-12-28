@@ -139,6 +139,8 @@ flowchart LR
     Order --> DB3["BD de commande"]
 ```
 
+Il s’agit d’un exemple simplifié de découpage événementiel. Les garanties de livraison, le traitement des doublons, l’ordre, la cohérence entre les écritures en base de données et la publication des événements, ainsi que les actions compensatoires doivent être conçus séparément.
+
 ---
 
 ## 5. Compétence humaine n°4 : Débogage de systèmes complexes et dépannage
@@ -154,8 +156,10 @@ Les journaux, métriques et traces sont souvent présentés comme trois signaux 
 
 L’analyse statique seule peut ne pas révéler ces problèmes à l’exécution ; la télémétrie opérationnelle et les tests reproductibles ou de charge sont également importants.
 
+L’ingénierie du chaos définit des indicateurs mesurables du fonctionnement normal, introduit des perturbations contrôlées comme des pannes ou de la latence, puis compare le comportement observé à une hypothèse pour révéler les faiblesses. Les expériences doivent être surveillées et leur rayon d’impact limité ([principes](https://principlesofchaos.org/)).
+
 Avec des outils adaptés et des autorisations limitées, un agent d’IA peut aider à analyser la télémétrie ou à effectuer des diagnostics restreints. L’accès à la production doit respecter le moindre privilège, être approuvé par une personne et être auditable.
-Plus les systèmes deviennent complexes, plus la valeur des ingénieurs possédant des "connaissances de bas niveau" - telles que l'infrastructure physique, les protocoles réseau et le réglage du noyau (kernel tuning) du système d'exploitation - ainsi que d'une "capacité de déduction d'hypothèses intuitive" monte en flèche.
+Les connaissances de bas niveau et l’analyse guidée par des hypothèses peuvent être utiles pour certains incidents, mais l’expertise nécessaire dépend du système et du type de panne.
 
 ---
 

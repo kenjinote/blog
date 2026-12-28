@@ -138,6 +138,8 @@ flowchart LR
     Order --> DB3["Order DB"]
 ```
 
+This is a simplified example of event-driven decomposition. Delivery guarantees, duplicate handling, ordering, consistency between database writes and event publication, and compensating actions require separate design.
+
 ---
 
 ## 5. Human-Specific Skill 4: Debugging and Troubleshooting Complex Systems
@@ -153,8 +155,10 @@ Logs, metrics, and traces are often described as three common observability sign
 
 Static analysis alone may not reveal these runtime problems; operational telemetry and reproducible or load tests are also important.
 
+Chaos engineering defines measurable indicators of normal behavior, introduces controlled disruptions such as failures or latency, and compares observed behavior with a hypothesis to uncover weaknesses. Experiments should have monitoring and a contained blast radius ([principles](https://principlesofchaos.org/)).
+
 With suitable tools and narrowly scoped permissions, an AI agent may help analyze telemetry or run constrained diagnostics. Production access should follow least privilege and require human approval and auditability.
-As systems become more complex, the value of engineers possessing "low-level knowledge" of physical infrastructure, network protocols, and OS kernel tuning, along with "intuitive hypothesis-driven reasoning skills", will skyrocket.
+Low-level knowledge and hypothesis-driven investigation can help in some incidents, but the expertise needed depends on the system and the type of failure.
 
 ---
 

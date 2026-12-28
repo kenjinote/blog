@@ -139,6 +139,8 @@ flowchart LR
     Order --> DB3["DB Pesanan"]
 ```
 
+Ini adalah contoh sederhana dari pemisahan berbasis peristiwa. Jaminan pengiriman, penanganan duplikasi, urutan, konsistensi antara pembaruan basis data dan penerbitan peristiwa, serta tindakan kompensasi perlu dirancang secara terpisah.
+
 ---
 
 ## 5. Keterampilan Khas Manusia ④: Debugging dan Troubleshooting Sistem Kompleks
@@ -154,8 +156,10 @@ Log, metrik, dan trace sering disebut sebagai tiga sinyal observabilitas yang um
 
 Analisis statis saja mungkin tidak menemukan masalah runtime ini; telemetri operasional serta pengujian yang dapat direproduksi atau pengujian beban juga penting.
 
+Chaos engineering menetapkan indikator terukur untuk perilaku normal, memasukkan gangguan terkendali seperti kegagalan atau latensi, lalu membandingkan perilaku yang diamati dengan hipotesis untuk menemukan kelemahan. Eksperimen perlu dipantau dan dibatasi dampaknya ([prinsip](https://principlesofchaos.org/)).
+
 Dengan alat yang sesuai dan izin yang dibatasi, agen AI dapat membantu menganalisis telemetri atau menjalankan diagnostik terbatas. Akses produksi harus mengikuti prinsip hak akses minimum, memerlukan persetujuan manusia, dan dapat diaudit.
-Semakin kompleks sebuah sistem, semakin tinggi nilai dari seorang insinyur yang memiliki "pengetahuan tingkat rendah (low-layer)" seperti infrastruktur fisik, protokol jaringan, dan OS kernel tuning, serta "kemampuan penalaran hipotesis intuitif."
+Pengetahuan tingkat rendah dan investigasi berbasis hipotesis dapat membantu dalam beberapa insiden, tetapi keahlian yang diperlukan bergantung pada sistem dan jenis kegagalannya.
 
 ---
 

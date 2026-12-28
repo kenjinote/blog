@@ -139,6 +139,8 @@ flowchart LR
     Order --> DB3["DB de pedidos"]
 ```
 
+Este es un ejemplo simplificado de una arquitectura basada en eventos. Las garantías de entrega, el tratamiento de duplicados, el orden, la coherencia entre las escrituras en la base de datos y la publicación de eventos, y las acciones compensatorias requieren un diseño aparte.
+
 ---
 
 ## 5. Habilidad humana ④: Depuración y resolución de problemas de sistemas complejos
@@ -154,8 +156,10 @@ Los registros, las métricas y las trazas suelen describirse como tres señales 
 
 El análisis estático por sí solo puede no detectar estos problemas de ejecución; también son importantes la telemetría operativa y las pruebas reproducibles o de carga.
 
+La ingeniería del caos define indicadores medibles del comportamiento normal, introduce perturbaciones controladas —como fallos o latencia— y compara el comportamiento observado con una hipótesis para descubrir debilidades. Los experimentos deben supervisarse y limitar su radio de impacto ([principios](https://principlesofchaos.org/)).
+
 Con herramientas adecuadas y permisos limitados, un agente de IA puede ayudar a analizar telemetría o ejecutar diagnósticos acotados. El acceso a producción debe seguir el principio de mínimo privilegio, contar con aprobación humana y poder auditarse.
-A medida que los sistemas se vuelven más complejos, el valor de los ingenieros que poseen "conocimiento de bajo nivel" — como infraestructura física, protocolos de red y ajuste del kernel del sistema operativo — así como "capacidad intuitiva de razonamiento deductivo", se dispara rápidamente.
+Los conocimientos de bajo nivel y la investigación guiada por hipótesis pueden ayudar en algunos incidentes, pero la experiencia necesaria depende del sistema y del tipo de fallo.
 
 ---
 

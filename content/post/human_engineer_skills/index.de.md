@@ -139,6 +139,8 @@ flowchart LR
     Order --> DB3["Bestell-DB"]
 ```
 
+Dies ist ein vereinfachtes Beispiel für eine ereignisgesteuerte Aufteilung. Zustellgarantien, der Umgang mit Duplikaten, Reihenfolge, die Abstimmung zwischen Datenbankänderungen und Ereignisveröffentlichung sowie kompensierende Maßnahmen müssen separat entworfen werden.
+
 ---
 
 ## 5. Menschliche Fähigkeit ④: Debugging komplexer Systeme und Fehlerbehebung
@@ -154,8 +156,10 @@ Logs, Metriken und Traces werden häufig als drei wichtige Observability-Signale
 
 Statische Analyse allein erkennt solche Laufzeitprobleme möglicherweise nicht; wichtig sind zusätzlich Telemetriedaten aus dem Betrieb sowie reproduzierbare Tests oder Lasttests.
 
+Chaos Engineering legt messbare Kennzahlen für das normale Verhalten fest, führt kontrollierte Störungen wie Ausfälle oder Verzögerungen ein und vergleicht das beobachtete Verhalten mit einer Hypothese, um Schwachstellen aufzudecken. Experimente sollten überwacht und in ihrer Auswirkung begrenzt werden ([Prinzipien](https://principlesofchaos.org/)).
+
 Ein KI-Agent kann mit geeigneten Werkzeugen und begrenzten Berechtigungen bei der Analyse von Telemetriedaten oder bei eingeschränkten Diagnosen helfen. Produktionszugriff sollte auf das nötige Minimum beschränkt, menschlich freigegeben und auditierbar sein.
-Je komplexer Systeme werden, desto schneller steigt der Wert von Ingenieuren, die über „Low-Level-Wissen“ (physische Infrastruktur, Netzwerkprotokolle, OS-Kernel-Tuning) und die Fähigkeit zu „intuitiver Hypothesenbildung“ verfügen.
+Kenntnisse auf niedriger Ebene und hypothesengeleitete Untersuchungen können bei manchen Störungen helfen; welche Fachkenntnisse erforderlich sind, hängt jedoch vom System und der Art des Fehlers ab.
 
 ---
 
