@@ -339,45 +339,19 @@ A composição da microbiota intestinal varia conforme a pessoa, a dieta, a idad
 Micróbios intestinais fermentam carboidratos difíceis de digerir e produzem ácidos graxos de cadeia curta (AGCC), como acetato, propionato e butirato. Esses compostos podem ser usados no metabolismo do epitélio do cólon e também atuar como sinais por meio de receptores e da regulação gênica. O butirato é um combustível importante para o epitélio colônico, mas sua contribuição e seus efeitos variam com a dieta, as condições intestinais e a medição; não se deve presumir uma porcentagem fixa nem um benefício universal para o organismo. Muitos mecanismos, inclusive efeitos imunológicos, continuam em estudo.
 
 Referências: Sender et al. (2016), <https://doi.org/10.1371/journal.pbio.1002533>; visão geral de AGCC, <https://pmc.ncbi.nlm.nih.gov/articles/PMC11407412/>.
-### 6.2 O eixo intestino-cérebro e a neuroquímica da síntese de serotonina
+### 6.2 Eixo intestino-cérebro e neuroquímica da serotonina
 
-O intestino é o único órgão periférico dotado de uma estrutura neural totalmente autônoma: o **Sistema Nervoso Entérico (SNE)**. Integrado por 100 a 500 milhões de neurônios articulados nos plexos mioentérico (Auerbach) e submucoso (Meissner) — contigente numérico comparável ao de toda a medula espinhal —, ele é frequentemente chamado de **«O Segundo Cérebro»**.
+O intestino contém uma extensa rede nervosa intrínseca chamada sistema nervoso entérico (SNE). Reflexos locais do SNE podem coordenar aspectos da motilidade digestiva e da secreção sem comandos contínuos do cérebro. Ao mesmo tempo, sinais simpáticos e parassimpáticos centrais regulam ou modulam funções como motilidade, secreção e fluxo sanguíneo. “Segundo cérebro” é uma metáfora para a complexidade do SNE, não uma afirmação de que ele desempenha as mesmas funções do cérebro.
 
-O SNE governa o peristaltismo, a liberação de secreções digestivas e o fluxo vascular regional de modo independente. Ao mesmo tempo, opera uma via ininterrupta de mão dupla com o encéfalo: o **Eixo Intestino-Cérebro (Gut-Brain Axis)**.
+O eixo intestino-cérebro descreve interações bidirecionais por vias nervosas, hormônios e metabólitos, além de sinais imunológicos. Nem todo sinal de origem microbiana passa diretamente pelo nervo vago, e as vias causais em humanos continuam em estudo.
 
-```
-[As três rodovias bidirecionais do eixo intestino-cérebro]
+1. **Via vagal:** Cerca de 80% das fibras vagais são consideradas aferentes, mas essa é uma proporção aproximada do nervo vago como um todo, não um percentual específico dos sinais de micróbios intestinais. Fibras aferentes levam informações viscerais ao tronco encefálico; fibras eferentes enviam sinais aos órgãos.
+2. **Serotonina e vias humorais:** Cerca de 90% da serotonina total do corpo é produzida principalmente por células enterocromafins intestinais. A serotonina periférica não atravessa a barreira hematoencefálica; o cérebro sintetiza sua própria serotonina. As evidências de que micróbios intestinais influenciam vias periféricas da serotonina vêm sobretudo de estudos com animais. A produção bacteriana de neurotransmissores não significa que essas moléculas cheguem diretamente ao cérebro. Vias indiretas pelo SNE, vago, sinais imunológicos, metabólitos e precursores ainda são estudadas.
+3. **Vias imunológicas e inflamatórias:** Mudanças na microbiota ou na barreira intestinal foram associadas a marcadores inflamatórios em alguns distúrbios neurológicos, mas uma cadeia causal completa não foi estabelecida em humanos. Acredita-se que o LPS não atravesse a barreira hematoencefálica em quantidade significativa; possíveis efeitos pelo endotélio cerebral ou pelo sistema imune continuam em estudo.
 
-              ┌─────────────────────────────────────┐
-              │      Córtex Cerebral & Sistema      │
-              │  (Emoção, Estresse, Humor, Cognição)│
-              └───────┬─────────────────────▲───────┘
-                      │                     │
-    (Vias descendentes)                     │ (Vias aferentes sensoriais)
-     - Aferências vagais (~80%)
-    - Secreção de cortisol                  │ - Citocinas pela corrente sanguínea
-    - Alteração da                          │ - Metabólitos microbianos (AGCC, indóis)
-      permeabilidade  ▼                     │
-              ┌─────────────────────┴───────┐
-              │     Trato Gastrointestinal  │
-Micróbios intestinais contribuem para o processamento de nutrientes, a imunidade e a comunicação intestino-cérebro, apoiando a saúde do hospedeiro.
-              │   e sistema nervoso ent.)   │
-              └─────────────────────────────┘
-```
+Expressões como “gut feeling” refletem experiências corporais, mas não constituem, por si só, evidência científica do eixo intestino-cérebro.
 
-A intercomunicação desdobra-se em três vias vitais:
-1. **A via vagal (neural)**:
-    - O nervo vago conduz sinais nos dois sentidos; estima-se que cerca de 80% de suas fibras sejam aferentes, levando informações das vísceras ao tronco encefálico. É uma proporção anatômica aproximada, não prova que todo sinal microbiano intestinal passe diretamente pelo vago.
-
-2. **A via humoral e de neurotransmissores**:
-    - Cerca de 90% da serotonina periférica é produzida principalmente por células enterocromafins intestinais, mas não atravessa a barreira hematoencefálica; o cérebro produz a sua própria. As evidências de que micróbios intestinais influenciam vias periféricas da serotonina vêm sobretudo de estudos em animais. Bactérias podem produzir neurotransmissores, mas isso não significa que cheguem diretamente ao cérebro. Estudam-se vias indiretas pelo ENS, vago, imunidade, metabólitos e precursores.
-
-3. **A via imunológica e inflamatória**:
-    - Alterações na microbiota ou na barreira intestinal foram associadas a marcadores inflamatórios em alguns distúrbios neurológicos, mas uma cadeia causal completa não foi estabelecida em humanos. O LPS aparentemente não atravessa a barreira hematoencefálica em quantidade significativa; pode afetar a sinalização inflamatória por meio do endotélio cerebral ou do sistema imune.
-
-Expressões populares como «frio na barriga» e «decisão tomada pelas vísceras» expressam uma rigorosa verdade neuro-microbiana.
-
----
+Referências: <https://doi.org/10.1152/physrev.00010.2025>; <https://doi.org/10.1152/physrev.00018.2018>; <https://www.jci.org/articles/view/196346>.
 
 ## 7. Biologia do desenvolvimento e medicina regenerativa: Da fertilização ao sistema multicelular
 

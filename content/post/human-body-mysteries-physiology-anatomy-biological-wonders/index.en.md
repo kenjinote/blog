@@ -330,45 +330,19 @@ Gut microbiota composition varies with the person, diet, age, geography, and mea
 Gut microbes ferment carbohydrates that are difficult to digest and produce short-chain fatty acids (SCFAs), including acetate, propionate, and butyrate. These compounds can be used in colonic epithelial metabolism and can also act as signals through receptors and gene regulation. Butyrate is an important fuel for colonic epithelium, but its contribution and effects vary with diet, gut conditions, and measurement; a fixed percentage or universal whole-body benefit should not be assumed. Many mechanisms, including immune effects, remain under study.
 
 References: Sender et al. (2016), <https://doi.org/10.1371/journal.pbio.1002533>; SCFA overview, <https://pmc.ncbi.nlm.nih.gov/articles/PMC11407412/>.
-### 6.2 The Gut-Brain Axis and Neurochemistry of Serotonin Production
+### 6.2 The Gut-Brain Axis and Serotonin Neurochemistry
 
-The human digestive tract is the only peripheral organ equipped with an autonomous intrinsic nervous system: the **Enteric Nervous System (ENS)**. Comprising between 100 million and 500 million neurons organized into the myenteric (Auerbach's) and submucosal (Meissner's) plexuses—a neural complement rivaling the entire spinal cord—the gut is widely designated **"The Second Brain."**
+The gut contains an extensive intrinsic neural network called the enteric nervous system (ENS). Local ENS reflexes can coordinate aspects of gastrointestinal motility and secretion without continuous commands from the brain. At the same time, central sympathetic and parasympathetic inputs regulate or modulate functions including motility, secretion, and blood flow. “Second brain” is a metaphor for the ENS’s complexity, not a claim that it performs the same functions as the brain.
 
-The ENS orchestrates gastrointestinal motility (peristalsis), local blood perfusion, and enzymatic secretions independently of central nervous system commands. Concurrently, a dense, bi-directional communication highway operates between the central brain and the gut: the **Gut-Brain Axis**.
+The gut-brain axis describes two-way interactions involving neural pathways, hormones and metabolites, and immune signals. Not every microbe-derived signal travels directly through the vagus nerve, and causal pathways in humans remain an active area of research.
 
-```
-[The Three Bidirectional Highways of the Gut-Brain Axis]
+1. **Vagal pathway:** About 80% of vagal fibers are considered afferent, but this is an approximate proportion for the vagus as a whole, not a percentage specific to gut-microbial signals. Afferent fibers carry visceral information toward the brainstem; efferent fibers carry signals toward organs.
+2. **Serotonin and humoral pathways:** About 90% of the body’s total serotonin is produced mainly by intestinal enterochromaffin cells. Peripheral serotonin does not cross the blood-brain barrier; the brain synthesizes its own serotonin. Evidence that gut microbes affect peripheral serotonin pathways comes mainly from animal studies. Bacterial production of neurotransmitters does not mean those molecules reach the brain directly. Indirect routes involving the ENS, vagus, immune signals, metabolites, and precursors are under study.
+3. **Immune and inflammatory pathways:** Changes in gut microbiota or barrier function have been associated with inflammatory markers in some neurological disorders, but a complete causal chain has not been established in humans. LPS is not thought to cross the blood-brain barrier in significant amounts; possible effects through brain endothelium or the immune system remain under study.
 
-              ┌─────────────────────────────────────┐
-              │      Cerebral Cortex & Limbic       │
-              │  (Emotion, Stress, Cognition, Mood) │
-              └───────┬─────────────────────▲───────┘
-                      │                     │
-    (Descending)      │                     │ (Ascending Afferent Pathways)
-     - Vagal afferents (~80%)
-    - Cortisol flux   │                     │ - Systemic circulation of cytokines
-    - Altered gut     │                     │ - Microbial metabolites (SCFAs, indole)
-      permeability    ▼                     │
-              ┌─────────────────────┴───────┐
-              │     Gastrointestinal Tract  │
-              │ Gut microbes and enteric nervous system │
-              │   Enteric Nervous System)   │
-              └─────────────────────────────┘
-```
+Expressions such as “gut feeling” reflect embodied experience; they are not, by themselves, scientific evidence for the gut-brain axis.
 
-The gut-brain communication matrix is supported by three primary pathways:
-1. **The Vagus Nerve Pathway (Neural)**:
-    - The vagus nerve carries signals in both directions; about 80% of its fibers are considered afferent, carrying information from viscera toward the brainstem. This is an approximate anatomical proportion, not evidence that every gut-microbial signal travels directly through the vagus.
-
-2. **The Neurotransmitter and Humoral Pathway**:
-    - About 90% of peripheral serotonin is produced mainly by intestinal enterochromaffin cells, but peripheral serotonin does not cross the blood–brain barrier; the brain makes its own serotonin. Evidence that gut microbes influence peripheral serotonin pathways comes mainly from animal studies. Bacteria can produce neurotransmitters, but this does not mean those molecules reach the brain directly. Indirect routes involving the ENS, vagus, immune signaling, metabolites, and precursors are under study.
-
-3. **The Immune and Inflammatory Pathway**:
-    - Changes in gut microbiota or barrier function have been associated with inflammatory markers in some neurological disorders, but a full causal chain has not been established in humans. LPS does not appear to cross the blood–brain barrier in significant amounts; it may affect inflammatory signaling through brain endothelium or the immune system.
-
-Everyday idioms such as "gut feeling," "butterflies in the stomach," and "visceral reaction" are rooted in genuine, evolutionary neuro-microbial physiology.
-
----
+References: <https://doi.org/10.1152/physrev.00010.2025>; <https://doi.org/10.1152/physrev.00018.2018>; <https://www.jci.org/articles/view/196346>.
 
 ## 7. Developmental Biology and Regenerative Medicine: From a Single Zygote to a Multicellular System
 

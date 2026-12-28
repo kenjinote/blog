@@ -339,45 +339,19 @@ La composición de la microbiota intestinal varía según la persona, la dieta, 
 Los microbios intestinales fermentan carbohidratos difíciles de digerir y producen ácidos grasos de cadena corta (AGCC), como acetato, propionato y butirato. Estos compuestos pueden utilizarse en el metabolismo del epitelio del colon y también actuar como señales mediante receptores y regulación génica. El butirato es un combustible importante para el epitelio colónico, pero su contribución y sus efectos varían según la dieta, las condiciones intestinales y la medición; no debe suponerse un porcentaje fijo ni un beneficio universal para todo el organismo. Muchos mecanismos, incluidos los efectos inmunitarios, siguen investigándose.
 
 Referencias: Sender et al. (2016), <https://doi.org/10.1371/journal.pbio.1002533>; revisión general de AGCC, <https://pmc.ncbi.nlm.nih.gov/articles/PMC11407412/>.
-### 6.2 El eje intestino-cerebro y la neuroquímica de la producción de serotonina
+### 6.2 Eje intestino-cerebro y neuroquímica de la serotonina
 
-El tubo digestivo es el único órgano periférico provisto de una red neuronal autónoma: el **Sistema Nervioso Entérico (SNE)**. Dotado de entre 100 y 500 millones de neuronas repartidas entre los plexos mientérico (Auerbach) y submucoso (Meissner) —número equiparable al de toda la médula espinal—, ha sido justamente bautizado como **«El segundo cerebro»**.
+El intestino contiene una extensa red nerviosa intrínseca denominada sistema nervioso entérico (SNE). Sus reflejos locales pueden coordinar aspectos de la motilidad digestiva y la secreción sin órdenes continuas del cerebro. Al mismo tiempo, las señales simpáticas y parasimpáticas centrales regulan o modulan funciones como la motilidad, la secreción y el flujo sanguíneo. «Segundo cerebro» es una metáfora de la complejidad del SNE, no significa que realice las mismas funciones que el cerebro.
 
-El SNE regula de manera independiente el peristaltismo, la secreción de jugos digestivos y la microcirculación. Al mismo tiempo, mantiene una fluida autopista bidireccional de comunicación con el encéfalo: el **Eje intestino-cerebro (Gut-Brain Axis)**.
+El eje intestino-cerebro describe interacciones bidireccionales por vías nerviosas, hormonas y metabolitos, y señales inmunitarias. No todas las señales de origen microbiano pasan directamente por el nervio vago, y las vías causales en humanos siguen investigándose.
 
-```
-[Las tres autopistas de comunicación del eje intestino-cerebro]
+1. **Vía vagal:** Se considera que cerca del 80 % de las fibras vagales son aferentes, pero es una proporción aproximada del nervio vago en conjunto, no un porcentaje específico de las señales microbianas intestinales. Las fibras aferentes llevan información visceral al tronco encefálico; las eferentes transmiten señales hacia los órganos.
+2. **Serotonina y vías humorales:** Cerca del 90 % de la serotonina total del organismo se produce principalmente en células enterocromafines intestinales. La serotonina periférica no atraviesa la barrera hematoencefálica; el cerebro sintetiza su propia serotonina. Las pruebas de que los microbios intestinales influyen en vías periféricas de serotonina proceden sobre todo de estudios en animales. Que las bacterias produzcan neurotransmisores no implica que esas moléculas lleguen directamente al cerebro. Se estudian vías indirectas mediante el SNE, el vago, señales inmunitarias, metabolitos y precursores.
+3. **Vías inmunitarias e inflamatorias:** Se han relacionado cambios en la microbiota o la barrera intestinal con marcadores inflamatorios en algunos trastornos neurológicos, pero en humanos no se ha establecido una cadena causal completa. No se considera que el LPS atraviese la barrera hematoencefálica en cantidades importantes; se investigan posibles efectos a través del endotelio cerebral o del sistema inmunitario.
 
-              ┌─────────────────────────────────────┐
-              │      Corteza cerebral y límbica     │
-              │  (Emoción, Estrés, Ánimo, Cognición)│
-              └───────┬─────────────────────▲───────┘
-                      │                     │
-    (Vías descendentes)                     │ (Vías aferentes sensoriales)
-     - Aferencias vagales (~80%)
-    - Flujo de cortisol                     │ - Citoquinas a través de la circulación
-    - Alteración de la                      │ - Metabolitos bacterianos (AGCC, indoles)
-      permeabilidad   ▼                     │
-              ┌─────────────────────┴───────┐
-              │     Tracto gastrointestinal │
-Los microbios intestinales contribuyen al procesamiento de nutrientes, la inmunidad y la comunicación intestino-cerebro, y apoyan la salud del huésped.
-              │   y sistema nervioso ent.)  │
-              └─────────────────────────────┘
-```
+Expresiones como «corazonada» reflejan experiencias corporales, pero por sí solas no constituyen evidencia científica del eje intestino-cerebro.
 
-Esta comunicación descansa en tres vías troncales:
-1. **La vía vagal (neural)**:
-    - El nervio vago transmite señales en ambas direcciones; se estima que cerca del 80 % de sus fibras son aferentes y llevan información de las vísceras al tronco encefálico. Es una proporción aproximada y no demuestra que todas las señales microbianas intestinales viajen directamente por el vago.
-
-2. **La vía humoral y de neurotransmisores**:
-    - Alrededor del 90 % de la serotonina periférica se produce principalmente en células enterocromafines intestinales, pero no atraviesa la barrera hematoencefálica; el cerebro sintetiza la suya. Las pruebas de que los microbios influyen en las vías periféricas de serotonina proceden sobre todo de animales. Algunas bacterias producen neurotransmisores, pero eso no implica que lleguen directamente al cerebro. Se estudian vías indirectas mediante el ENS, el vago, la inmunidad, metabolitos y precursores.
-
-3. **La vía inmunitaria e inflamatoria**:
-    - Se han asociado cambios en la microbiota o la barrera intestinal con marcadores inflamatorios de algunos trastornos neurológicos, pero no se ha establecido una cadena causal completa en humanos. El LPS no parece atravesar la barrera hematoencefálica en cantidades significativas; podría influir en señales inflamatorias mediante el endotelio cerebral o el sistema inmunitario.
-
-Metáforas como «tener mariposas en el estómago» o «decidir con las tripas» responden a una realidad fisiológica incuestionable.
-
----
+Referencias: <https://doi.org/10.1152/physrev.00010.2025>; <https://doi.org/10.1152/physrev.00018.2018>; <https://www.jci.org/articles/view/196346>.
 
 ## 7. Biología del desarrollo y medicina regenerativa: De un solo cigoto al sistema multicelular
 

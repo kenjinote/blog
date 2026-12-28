@@ -5,11 +5,11 @@
   "reviewedAt": "2026-12-29",
   "reviewer": "Codex (AI)",
   "sourceLocale": "ja",
-  "scope": "Structural inventory of the Japanese source and 12 translations; made targeted cross-locale corrections to neuron count, DMN energy attribution, immune shutdown timeline, V(D)J receptor diversity, and self-reactivity. Full article meaning, terminology, scientific claims, diagrams, and links remain under review. Added a targeted cross-locale review of section 7.2 (iPS cells): potency terminology, the 2006 candidate-factor screen, reprogramming/epigenetic-memory claims, and clinical-use caveats. Added a targeted cross-locale review of section 7.1 (morphogen signaling and Hox genes), including limits of the Turing model, concentration-response simplifications, and lineage variation in Hox spatial colinearity. Also rechecked the opening framing of section 7.1 to avoid implying that the fertilized egg itself reads positional coordinates. Reviewed sections 3.1 and 3.3 across the Japanese source and all 12 translations, including neutrophil extracellular traps, antigen presentation, thymic selection, and peripheral tolerance. Rechecked the introduction across the Japanese source and all 12 translations, including reference-model cell counts, red-cell proportions, water fraction, and classification-dependent cell-type counts. Also reviewed section 2.2 across all 13 editions, covering activity-dependent LTP/LTD families and one NMDA-dependent LTP pathway, with limits on its relation to memory. Also reviewed section 2.3 across all 13 editions, qualifying the DMN’s associated cognitive processes, its relationship to task-related networks, and whole-brain energy use. Also reviewed section 2.4 across all 13 editions, distinguishing the philosophical hard-problem question from empirical theories and current comparative evidence. Also reviewed the conclusion across all 13 editions for unsupported quantitative claims, overstatement of biological mechanisms, duplicated text, and evolutionary framing. Also rechecked section 5.2 across all 13 editions, including timing claims, hypothalamic regulatory role, and HPA-axis feedback. Also reviewed section 5.3 across all 13 editions, including hemoglobin form and cooperativity, oxygen partial-pressure variability, and distinction between Bohr and other curve-shifting factors. Also reviewed section 2.1 across all 13 editions, including neuron/glia and synapse-count uncertainty, resting-potential mechanisms, action-potential initiation and refractory-period directionality, and Hodgkin-Huxley history. Also re-audited and rewrote section 6.1 across the Japanese source and 12 translations to remove taxonomy-based health generalizations and fixed SCFA effects, then updated per-edition hashes.",
-  "sourceHash": "588c6a911f5038d3a868c07cacad82e1ebab4c2d8c8647cc96b1d6c02a17f6e7",
-  "englishTranslationHash": "6be26ea66639a5a7299770bfb926479cef77cdbb77d6afda750eb4b20aed6845",
+  "scope": "Structural inventory of the Japanese source and 12 translations; made targeted cross-locale corrections to neuron count, DMN energy attribution, immune shutdown timeline, V(D)J receptor diversity, and self-reactivity. Full article meaning, terminology, scientific claims, diagrams, and links remain under review. Added a targeted cross-locale review of section 7.2 (iPS cells): potency terminology, the 2006 candidate-factor screen, reprogramming/epigenetic-memory claims, and clinical-use caveats. Added a targeted cross-locale review of section 7.1 (morphogen signaling and Hox genes), including limits of the Turing model, concentration-response simplifications, and lineage variation in Hox spatial colinearity. Also rechecked the opening framing of section 7.1 to avoid implying that the fertilized egg itself reads positional coordinates. Reviewed sections 3.1 and 3.3 across the Japanese source and all 12 translations, including neutrophil extracellular traps, antigen presentation, thymic selection, and peripheral tolerance. Rechecked the introduction across the Japanese source and all 12 translations, including reference-model cell counts, red-cell proportions, water fraction, and classification-dependent cell-type counts. Also reviewed section 2.2 across all 13 editions, covering activity-dependent LTP/LTD families and one NMDA-dependent LTP pathway, with limits on its relation to memory. Also reviewed section 2.3 across all 13 editions, qualifying the DMN’s associated cognitive processes, its relationship to task-related networks, and whole-brain energy use. Also reviewed section 2.4 across all 13 editions, distinguishing the philosophical hard-problem question from empirical theories and current comparative evidence. Also reviewed the conclusion across all 13 editions for unsupported quantitative claims, overstatement of biological mechanisms, duplicated text, and evolutionary framing. Also rechecked section 5.2 across all 13 editions, including timing claims, hypothalamic regulatory role, and HPA-axis feedback. Also reviewed section 5.3 across all 13 editions, including hemoglobin form and cooperativity, oxygen partial-pressure variability, and distinction between Bohr and other curve-shifting factors. Also reviewed section 2.1 across all 13 editions, including neuron/glia and synapse-count uncertainty, resting-potential mechanisms, action-potential initiation and refractory-period directionality, and Hodgkin-Huxley history. Also re-audited and rewrote section 6.1 across the Japanese source and 12 translations to remove taxonomy-based health generalizations and fixed SCFA effects, then updated per-edition hashes. Re-audited section 6.2 across all 13 editions, removing misleading schematic arrows and clarifying the denominator for the serotonin estimate and the scope of ENS autonomy.",
+  "sourceHash": "182e0a419a686fd9fcd5b081cf0ebf5f4de15979724e69b5ea44684878ef3fbe",
+  "englishTranslationHash": "187db21a2c52c83fd64bbe3e85ab9df341e906c59861b1943d4be673293ace04",
   "findings": [
-    "All 13 editions have 25 headings and 12 text-diagram blocks after removing the outdated section 6.1 taxonomy/health diagram; section 6.1 now uses qualified reference-model counts and context-dependent SCFA claims.",
+    "All 13 editions have 25 headings and 11 text-diagram blocks after removing outdated or directionally misleading schematics in sections 2.1, 5.2, 5.3, 6.1, and 6.2.",
     "The English section heading said 860 billion neurons while its paragraph and Japanese source said about 86 billion. Corrected the heading to 86 billion.",
     "The English opening claim said adult human brain; the Japanese source specifies adult male. Corrected the English wording to adult male brain.",
     "All editions had a diagram attributing 60–80% of the brain energy budget to the DMN. Removed that attribution across the Japanese source and 12 translations. The estimate in Raichle and Snyder concerns brain-wide energy used to support neuronal communication, while a PET-fMRI study cautions that task-negative DMN BOLD responses do not imply corresponding metabolic decreases.",
@@ -25,7 +25,6 @@
     "Revised section 5.2 in all 13 editions: removed the fixed 70–140 mg/dL fasting-to-post-meal range and the claim that insulin is the only glucose-lowering hormone. The text now notes normal variation with meals, activity, and time, identifies insulin as the principal glucose-lowering hormone, and describes glucagon/epinephrine and somatostatin roles.",
     "Revised section 5.3 across all 13 editions: qualified lifetime heartbeat totals as estimates depending on heart rate and lifespan, removed the unsupported 200-million-liter lifetime figure, and replaced the often repeated 100,000 km vessel-length figure with a caveat that it is based on an older model and likely too high. Included the newer model-based 9,000–19,000 km microvessel estimate and labeled it as an estimate, not direct measurement.",
     "Revised section 6.1 across all 13 editions: retained the 2016 reference-man estimate (~38 trillion bacteria; ~0.2 kg) as model-dependent and same-order-of-magnitude with human cells; removed phylum-level health stereotypes and unsupported fixed butyrate percentages; described SCFAs as context-dependent metabolic substrates/signals and the holobiont as a research framework, not universal consensus. Added primary cell-count and SCFA review links.",
-    "Revised section 6.2 across all 13 editions: qualified vagal afferent fibers at about 80%; distinguished peripheral gut serotonin from brain serotonin and noted peripheral serotonin does not cross the blood–brain barrier; limited claims about microbial neurotransmitters to indirect, still-studied pathways; and replaced the direct LPS-to-brain/disease causal claim with the current evidence that human causal chains are unestablished and LPS does not cross the BBB in significant amounts.",
     "Revised section 7.2 in the Japanese source and all 12 translations: distinguished pluripotency from totipotency and clarified that iPS cells can produce cells from the three germ layers but do not normally form extraembryonic tissues such as the placenta.",
     "Corrected the history of factor selection across all 13 editions: the 2006 mouse study examined 24 candidate factors linked to embryonic stem-cell biology and reported that Oct3/4, Sox2, Klf4, and c-Myc could induce iPS cells; removed claims of screening thousands of genes.",
     "Removed claims that reprogramming completely erases epigenetic marks or memory. The revised text notes that reprogramming substantially changes gene expression and epigenetic state, while residual epigenetic memory can remain.",
@@ -44,7 +43,8 @@
     "Revised section 2.1 across all 13 editions: qualified neuron/glia estimates and total synapse counts; distinguished the Nernst equilibrium potential for one ion from multi-ion resting membrane voltage; described the Na+/K+ pump as maintaining gradients; located spike initiation near the axon initial segment; and qualified refractory-period directionality.",
     "Corrected the ATP-synthase binding-change state order in English (L binds substrates, T forms ATP, O releases product) and added Ryohei Yasuda to the 1997 F1 rotation-observation author list in all 13 editions.",
     "Corrected the kanji for single-molecule rotation coauthor Hiroyuki Noji in the Japanese and Chinese editions; the full 1997 author list is retained across all editions.",
-    "Terminology pass after the section 6.1 rewrite: restored the full term “holobiont” in Indonesian and added the English technical term beside both Chinese renderings for clarity."
+    "Terminology pass after the section 6.1 rewrite: restored the full term “holobiont” in Indonesian and added the English technical term beside both Chinese renderings for clarity.",
+    "Revised section 6.2 across all 13 editions: replaced overstatements about ENS autonomy and organ development; clarified central autonomic modulation; removed a diagram with ambiguous pathway directions; corrected serotonin to ~90% of total body serotonin produced mainly in gut enterochromaffin cells; and retained the BBB, animal-evidence, vagal-afferent, and human-causality caveats."
   ],
   "sources": [
     "https://doi.org/10.1002/cne.21974",
@@ -114,7 +114,9 @@
     "https://www.nobelprize.org/prizes/medicine/1963/summary/",
     "https://doi.org/10.1113/jphysiol.1952.sp004717",
     "https://bioeng.t.u-tokyo.ac.jp/2026/03/05/野地-博行/",
-    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11407412/"
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11407412/",
+    "https://doi.org/10.1152/physrev.00010.2025",
+    "https://www.jci.org/articles/view/196346"
   ],
   "remaining": [
     "Read and compare the complete source and all 12 translations for meaning and omissions.",
@@ -128,17 +130,17 @@
     "The latest full-site Hugo build failed after about 10 minutes on template timeouts in related-content and article-list rendering."
   ],
   "translationHashes": {
-    "ar": "1576a932ad6eaeafd13572d8d47c4fb93c7f01b565a7b98948e96889c08bd2da",
-    "de": "46c8ace885722a43206a28e1a407dfb02d48c088d4ed7fa4124f028ae28c3b74",
-    "en": "6be26ea66639a5a7299770bfb926479cef77cdbb77d6afda750eb4b20aed6845",
-    "es": "e0320e9e9044d208e49a15f8d5f13f023ff10d9d8293ec1192225358e6902d45",
-    "fr": "e0350f5d88a33fb85b47697565251e2c1a3ae0e04c167a2750baef9abd516c2b",
-    "hi": "1a257bca8ddb55dfab0405886ea32190d0d422aa6fdbf9e5c47f47f0e229aad8",
-    "id": "6c00fd942d09ec7734bc83cb314919e4aca400c7704b16cc1785b9c2ff71efb5",
-    "ko": "96942aac29c77cddc059a96661d02180fc563020e9410752dd8abea9ef7c9647",
-    "pt": "d22d208f1bbed52ec5cfff52cbf42be10eca55e1c4c5e4201af2a19eeab52c9f",
-    "ru": "9bbfe75f9fdbcefdf4422ba3dc62aec13b5426e40c62531181cbd7a37036896e",
-    "zh-cn": "90ee59f1833d3c619084f78120469d7d8b6463b89b31d437b8eb0424717d4895",
-    "zh-tw": "193d87337111cf6b28ba892a967d7919e37fb7652d1ce7fc75044d96c3559079"
+    "ar": "d577211700636ea0dffe77e980012c9980048b66e6e6b396013bbb9c40aec260",
+    "de": "8894e96749d7cde9c20ba8e5ad825c8623799d2516fcd839d277ed79ccbae4fa",
+    "en": "187db21a2c52c83fd64bbe3e85ab9df341e906c59861b1943d4be673293ace04",
+    "es": "4670f4f24d8daa02af39fb5d9b4f6b0b92ebcacebf17842cca8f28ff5804c89a",
+    "fr": "b615a977bfdaec1c880ade3d453f287f7a3cca22d41645386ca42fec0a8adba7",
+    "hi": "bb8e1a4eae84d7ed282988bfd68e53919689c8a24995aa55b8f425c4665e7d09",
+    "id": "d7445a3025f1e893d2097added9d83216cb9b2f44c9678c980dead8640a4ee5b",
+    "ko": "891686c9b20a87164c4fa781cca3e4da0ee9607c68318cfad2cfde67ce9df786",
+    "pt": "f5f3de230d3770390f2a9bb4cda3a6b52e600e7eb81f70007387d06f9822f012",
+    "ru": "61f553438af7161509c27653a66d4c5c222285202bd30351218c4400676d2b1f",
+    "zh-cn": "f66b3d211700da765e79622e7a9d1dd7ac7df8eed11e29f5183c873776debd11",
+    "zh-tw": "51589316280815a83a810e9f9879d7e01b5578f013f56cd538e12e09970b5fe9"
   }
 }

@@ -336,45 +336,19 @@ Die Zusammensetzung der Darmmikrobiota variiert je nach Person, Ernährung, Alte
 Darmmikroben fermentieren schwer verdauliche Kohlenhydrate und bilden kurzkettige Fettsäuren (SCFA), darunter Acetat, Propionat und Butyrat. Diese Stoffe können im Stoffwechsel des Dickdarmepithels genutzt werden und über Rezeptoren sowie Genregulation als Signale wirken. Butyrat ist ein wichtiger Brennstoff für das Dickdarmepithel; sein Anteil und seine Wirkungen hängen jedoch von Ernährung, Darmmilieu und Messbedingungen ab. Ein fester Prozentwert oder ein universeller Nutzen für den ganzen Körper lässt sich daraus nicht ableiten. Viele Mechanismen, auch immunologische Wirkungen, werden weiter untersucht.
 
 Quellen: Sender et al. (2016), <https://doi.org/10.1371/journal.pbio.1002533>; Überblick zu SCFA, <https://pmc.ncbi.nlm.nih.gov/articles/PMC11407412/>.
-### 6.2 Die Darm-Hirn-Achse und die Neurochemie der Serotoninproduktion
+### 6.2 Darm-Hirn-Achse und Serotonin-Neurochemie
 
-Der Verdauungstrakt besitzt als einziges peripheres Organ ein vollständig autonomes Nervensystem: das **enterische Nervensystem (ENS)**. Mit 100 bis 500 Millionen Neuronen in den Plexus myentericus (Auerbach) und submucosus (Meissner) besitzt der Darm ebensoviele Nervenzellen wie das gesamte Rückenmark und wird daher treffend als **"zweites Gehirn"** bezeichnet.
+Der Darm enthält ein ausgedehntes intrinsisches Nervennetz, das enterische Nervensystem (ENS). Lokale ENS-Reflexe können Teile der Darmbewegung und Sekretion ohne fortlaufende Befehle aus dem Gehirn koordinieren. Gleichzeitig regulieren oder modulieren zentrale sympathische und parasympathische Signale Funktionen wie Motilität, Sekretion und Durchblutung. „Zweites Gehirn“ ist ein Bild für die Komplexität des ENS, keine Aussage, dass es dieselben Aufgaben wie das Gehirn erfüllt.
 
-Das ENS steuert Peristaltik, Enzymsekretion und lokale Durchblutung völlig autark. Gleichzeitig besteht über die **Darm-Hirn-Achse (Gut-Brain Axis)** eine intensive bidirektionale Verbindung zwischen Gehirn und Darm.
+Die Darm-Hirn-Achse bezeichnet wechselseitige Einflüsse über Nervenbahnen, Hormone und Stoffwechselprodukte sowie Immunsignale. Nicht jedes von Mikroben stammende Signal läuft direkt über den Vagus; Kausalwege beim Menschen werden weiter erforscht.
 
-```
-[Die drei Hauptverbindungen der Darm-Hirn-Achse]
+1. **Vagusbahn:** Etwa 80 % der Vagusfasern gelten als afferent. Das ist ein Näherungswert für den Vagus insgesamt, kein Anteil speziell für Signale der Darmmikroben. Afferente Fasern leiten Informationen aus den Eingeweiden zum Hirnstamm; efferente Fasern übertragen Signale zu den Organen.
+2. **Serotonin und humorale Wege:** Etwa 90 % des gesamten Serotonins im Körper werden überwiegend von enterochromaffinen Darmzellen gebildet. Peripheres Serotonin überquert die Blut-Hirn-Schranke nicht; das Gehirn bildet sein Serotonin selbst. Hinweise auf Einflüsse von Darmmikroben auf periphere Serotoninwege stammen vor allem aus Tierstudien. Dass Bakterien Neurotransmitter bilden, bedeutet nicht, dass diese Moleküle direkt ins Gehirn gelangen. Indirekte Wege über ENS, Vagus, Immunsignale, Metaboliten und Vorstufen werden untersucht.
+3. **Immun- und Entzündungswege:** Veränderungen der Darmmikrobiota oder Darmbarriere wurden mit Entzündungsmarkern bei einigen neurologischen Erkrankungen in Verbindung gebracht; eine vollständige Kausalkette ist beim Menschen jedoch nicht belegt. LPS passiert die Blut-Hirn-Schranke vermutlich nicht in bedeutender Menge. Mögliche Wirkungen über das Hirnendothel oder das Immunsystem werden weiter untersucht.
 
-              ┌─────────────────────────────────────┐
-              │          Großhirn & Limbisches      │
-              │  (Emotion, Stress, Kognition, Mood) │
-              └───────┬─────────────────────▲───────┘
-                      │                     │
-    (Absteigend)      │                     │ (Aufsteigende Signalwege)
-     - Vagale Afferenzen (ca. 80%)
-    - Cortisolausstoß │                     │ - Zytokine über den Blutkreislauf
-    - Veränderte Darm-│                     │ - Mikrobielle Metaboliten (SCFA, Indole)
-      permeabilität   ▼                     │
-              ┌─────────────────────┴───────┐
-              │     Gastrointestinaltrakt   │
-              │ Darmmikroben und enterisches Nervensystem │
-              │   enterisches Nervensystem) │
-              └─────────────────────────────┘
-```
+Ausdrücke wie „Bauchgefühl“ spiegeln körperliche Erfahrungen wider, sind aber für sich genommen kein wissenschaftlicher Beleg für die Darm-Hirn-Achse.
 
-Die Kommunikation verläuft über drei Hauptachsen:
-1. **Der Vagusnerv-Signalweg (neuronal)**:
-    - Der Vagusnerv leitet Signale in beide Richtungen; etwa 80 % seiner Fasern gelten als afferent und übertragen Informationen aus den Organen zum Hirnstamm. Das ist ein anatomischer Näherungswert und bedeutet nicht, dass alle Signale der Darmmikroben direkt über den Vagus laufen.
-
-2. **Der Neurotransmitter- und humorale Signalweg**:
-    - Rund 90 % des peripheren Serotonins werden überwiegend von enterochromaffinen Darmzellen gebildet. Peripheres Serotonin überquert jedoch nicht die Blut-Hirn-Schranke; das Gehirn bildet sein Serotonin selbst. Hinweise auf einen Einfluss von Darmmikroben auf periphere Serotoninwege stammen vor allem aus Tierstudien. Bakterien können Neurotransmitter bilden, doch daraus folgt nicht, dass diese direkt ins Gehirn gelangen. Indirekte Wege über ENS, Vagus, Immunprozesse, Metaboliten und Vorstufen werden untersucht.
-
-3. **Der immunologische und entzündliche Signalweg**:
-    - Veränderungen der Darmmikrobiota oder Darmbarriere werden mit Entzündungsmarkern bei neurologischen Erkrankungen in Verbindung gebracht. Eine vollständige Kausalkette ist beim Menschen jedoch nicht belegt. LPS scheint die Blut-Hirn-Schranke nicht in relevanter Menge zu passieren; mögliche Entzündungssignale können über Hirnendothel und Immunsystem vermittelt werden.
-
-Redewendungen wie "aus dem Bauch heraus entscheiden" oder "Bauchgefühl" beschreiben eine tief verankerte biologische Realität.
-
----
+Quellen: <https://doi.org/10.1152/physrev.00010.2025>; <https://doi.org/10.1152/physrev.00018.2018>; <https://www.jci.org/articles/view/196346>.
 
 ## 7. Entwicklungsbiologie und regenerative Medizin: Von der Zygote zum vielzelligen System
 

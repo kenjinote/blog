@@ -338,45 +338,19 @@ La composition du microbiote intestinal varie selon les personnes, l’alimentat
 Les microbes intestinaux fermentent des glucides difficiles à digérer et produisent des acides gras à chaîne courte (AGCC), dont l’acétate, le propionate et le butyrate. Ces composés peuvent contribuer au métabolisme de l’épithélium colique et agir comme signaux par l’intermédiaire de récepteurs et de la régulation des gènes. Le butyrate est un carburant important de l’épithélium du côlon, mais sa contribution et ses effets varient selon l’alimentation, l’environnement intestinal et les méthodes de mesure ; aucun pourcentage fixe ni bénéfice universel pour tout l’organisme ne doit être supposé. De nombreux mécanismes, notamment immunitaires, restent à l’étude.
 
 Références : Sender et al. (2016), <https://doi.org/10.1371/journal.pbio.1002533> ; aperçu des AGCC, <https://pmc.ncbi.nlm.nih.gov/articles/PMC11407412/>.
-### 6.2 L'axe intestin-cerveau et la neurochimie de la synthèse de sérotonine
+### 6.2 Axe intestin-cerveau et neurochimie de la sérotonine
 
-Le tractus intestinal est le seul organe périphérique doté de son propre système nerveux autonome : le **système nerveux entérique (SNE)**. Rassemblant de 100 à 500 millions de neurones au sein des plexus myentérique (Auerbach) et sous-muqueux (Meissner) — autant que dans toute la moelle épinière —, il mérite pleinement son appellation de **« deuxième cerveau »**.
+L’intestin contient un vaste réseau nerveux intrinsèque appelé système nerveux entérique (SNE). Ses réflexes locaux peuvent coordonner certains aspects de la motricité digestive et des sécrétions sans commandes continues du cerveau. En parallèle, les signaux sympathiques et parasympathiques centraux régulent ou modulent des fonctions comme la motricité, les sécrétions et le débit sanguin. « Deuxième cerveau » est une métaphore de la complexité du SNE, et non l’affirmation qu’il remplit les mêmes fonctions que le cerveau.
 
-Le SNE régule de façon autonome le péristaltisme, les sécrétions digestives et la vascularisation locale. Parallèlement, une communication bidirectionnelle permanente unit l'encéphale et le tube digestif : l'**Axe intestin-cerveau (Gut-Brain Axis)**.
+L’axe intestin-cerveau désigne des interactions bidirectionnelles par les voies nerveuses, les hormones et métabolites, ainsi que les signaux immunitaires. Tous les signaux d’origine microbienne ne passent pas directement par le nerf vague et les voies causales chez l’humain restent à l’étude.
 
-```
-[Les trois grandes voies de communication de l'axe intestin-cerveau]
+1. **Voie vagale :** Environ 80 % des fibres vagales sont considérées comme afférentes. Cette proportion est approximative pour le nerf vague dans son ensemble, et non spécifique aux signaux microbiens intestinaux. Les fibres afférentes transportent des informations viscérales vers le tronc cérébral ; les fibres efférentes transmettent des signaux vers les organes.
+2. **Sérotonine et voies humorales :** Environ 90 % de la sérotonine totale de l’organisme est produite principalement par les cellules entérochromaffines intestinales. La sérotonine périphérique ne franchit pas la barrière hémato-encéphalique ; le cerveau synthétise sa propre sérotonine. Les données sur l’influence des microbes intestinaux sur les voies périphériques de la sérotonine proviennent surtout d’études animales. La production de neurotransmetteurs par des bactéries ne signifie pas que ces molécules atteignent directement le cerveau. Des voies indirectes impliquant le SNE, le vague, les signaux immunitaires, les métabolites et les précurseurs sont étudiées.
+3. **Voies immunitaires et inflammatoires :** Des changements du microbiote ou de la barrière intestinale ont été associés à des marqueurs inflammatoires dans certaines maladies neurologiques, mais une chaîne causale complète n’est pas établie chez l’humain. Le LPS ne franchirait pas la barrière hémato-encéphalique en quantité importante ; d’éventuels effets via l’endothélium cérébral ou le système immunitaire restent à l’étude.
 
-              ┌─────────────────────────────────────┐
-              │          Cortex & Système limbique  │
-              │   (Émotion, Stress, Humeur, Cognition)
-              └───────┬─────────────────────▲───────┘
-                      │                     │
-    (Voies descendantes)                    │ (Voies afférentes ascendantes)
-     - Afférences vagales (~80 %)
-    - Afflux de cortisol                    │ - Cytokines via la circulation générale
-    - Altération de la                      │ - Métabolites microbiens (AGCC, dérivés indolés)
-      perméabilité    ▼                     │
-              ┌─────────────────────┴───────┐
-              │     Tube digestif & microbiote
-Les microbes intestinaux participent à l’utilisation des nutriments, à l’immunité et à la communication intestin-cerveau, et contribuent à la santé de l’hôte.
-              │   et système nerveux entérique)
-              └─────────────────────────────┘
-```
+Des expressions comme « intuition viscérale » reflètent une expérience corporelle, mais ne constituent pas à elles seules une preuve scientifique de l’axe intestin-cerveau.
 
-Trois voies maîtresses composent cet axe :
-1. **La voie vagale (neuronale)** :
-    - Le nerf vague transmet des signaux dans les deux sens ; environ 80 % de ses fibres seraient afférentes et transporteraient des informations des viscères vers le tronc cérébral. C’est une proportion approximative, qui ne signifie pas que tous les signaux microbiens intestinaux passent directement par le vague.
-
-2. **La voie humorale et des neurotransmetteurs** :
-    - Environ 90 % de la sérotonine périphérique est principalement produite par les cellules entérochromaffines intestinales, mais elle ne traverse pas la barrière hémato-encéphalique ; le cerveau produit sa propre sérotonine. Les données sur l’influence des microbes intestinaux sur les voies périphériques de la sérotonine proviennent surtout d’études animales. Des bactéries peuvent produire des neurotransmetteurs sans que cela prouve leur arrivée directe au cerveau. Des voies indirectes via le système nerveux entérique, le vague, l’immunité, des métabolites ou des précurseurs sont étudiées.
-
-3. **La voie immunitaire et inflammatoire** :
-    - Des changements du microbiote ou de la barrière intestinale ont été associés à des marqueurs inflammatoires de certains troubles neurologiques, mais une chaîne causale complète n’est pas établie chez l’humain. Le LPS ne semble pas traverser la barrière hémato-encéphalique en quantité importante ; il pourrait influencer les signaux inflammatoires par l’endothélium cérébral ou le système immunitaire.
-
-Les métaphores populaires évoquant les « nœuds au ventre » ou les « décisions prises aux tripes » illustrent avec pertinence cette physiologie neuro-microbienne.
-
----
+Références : <https://doi.org/10.1152/physrev.00010.2025> ; <https://doi.org/10.1152/physrev.00018.2018> ; <https://www.jci.org/articles/view/196346>.
 
 ## 7. Biologie du développement et médecine régénérative : De l'œuf fécondé au système multicellulaire
 

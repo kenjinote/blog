@@ -325,46 +325,19 @@ Komposisi mikrobiota usus berbeda menurut individu, pola makan, usia, wilayah, d
 Mikroba usus memfermentasi karbohidrat yang sulit dicerna dan menghasilkan asam lemak rantai pendek (SCFA), termasuk asetat, propionat, dan butirat. Senyawa ini dapat digunakan dalam metabolisme epitel kolon dan juga bertindak sebagai sinyal melalui reseptor serta regulasi gen. Butirat merupakan bahan bakar penting bagi epitel kolon, tetapi kontribusi dan efeknya bergantung pada pola makan, kondisi usus, dan pengukuran; persentase tetap atau manfaat universal bagi seluruh tubuh tidak dapat diasumsikan. Banyak mekanisme, termasuk efek pada sistem imun, masih diteliti.
 
 Sumber: Sender et al. (2016), <https://doi.org/10.1371/journal.pbio.1002533>; tinjauan SCFA, <https://pmc.ncbi.nlm.nih.gov/articles/PMC11407412/>.
-### 6.2 Sumbu Otak-Usus (Gut-Brain Axis) dan Neurokimia Produksi Serotonin
+### 6.2 Sumbu Usus-Otak dan Neurokimia Serotonin
 
-Dalam perkembangan embriologi awal, diferensiasi pleksus saraf pada usus primitif terbentuk bahkan sebelum pematangan jaringan otak pusat. Dinding saluran cerna dipenuhi oleh 100 juta hingga 500 juta neuron—jumlah yang sebanding dengan jumlah neuron di seluruh sumsum tulang belakang. Oleh karena itu, sistem saraf enterik dijuluki sebagai **"Otak Kedua (The Second Brain / Enteric Nervous System ENS)"**.
+Usus memiliki jaringan saraf intrinsik yang luas, yaitu sistem saraf enterik (ENS). Refleks lokal ENS dapat mengoordinasikan sebagian gerak saluran cerna dan sekresi tanpa perintah terus-menerus dari otak. Pada saat yang sama, masukan simpatis dan parasimpatis dari pusat saraf mengatur atau memodulasi fungsi seperti motilitas, sekresi, dan aliran darah. “Otak kedua” adalah kiasan untuk kompleksitas ENS, bukan klaim bahwa ENS menjalankan fungsi yang sama dengan otak.
 
-ENS sanggup mengatur motilitas peristaltik usus, sekresi getah pencernaan, dan sirkulasi darah lokal secara otonom melalui lengkung refleks internal tanpa perlu menunggu perintah dari kepala. Selain itu, usus dan otak terhubung dalam jaringan komunikasi dua arah berkecepatan tinggi yang dinamakan **"Sumbu Otak-Usus (Gut-Brain Axis)"**.
+Sumbu usus-otak menggambarkan interaksi dua arah melalui jalur saraf, hormon dan metabolit, serta sinyal imun. Tidak semua sinyal yang berasal dari mikroba melewati saraf vagus secara langsung; jalur sebab-akibat pada manusia masih diteliti.
 
-```
-【Tiga Jalan Tol Super pada Sumbu Otak-Usus (Gut-Brain Axis)】
+1. **Jalur vagus:** Sekitar 80% serabut vagus dianggap aferen, tetapi ini perkiraan untuk saraf vagus secara keseluruhan, bukan persentase khusus sinyal mikroba usus. Serabut aferen membawa informasi dari organ dalam ke batang otak, sedangkan serabut eferen membawa sinyal ke organ.
+2. **Serotonin dan jalur humoral:** Sekitar 90% serotonin total tubuh terutama diproduksi oleh sel enterochromaffin di usus. Serotonin perifer tidak melewati sawar darah-otak; otak mensintesis serotoninnya sendiri. Bukti bahwa mikroba usus memengaruhi jalur serotonin perifer terutama berasal dari penelitian pada hewan. Bakteri yang menghasilkan neurotransmiter tidak berarti molekul itu langsung mencapai otak. Jalur tidak langsung melalui ENS, vagus, sinyal imun, metabolit, dan prekursor masih diteliti.
+3. **Jalur imun dan peradangan:** Perubahan mikrobiota atau penghalang usus dikaitkan dengan penanda peradangan pada beberapa gangguan neurologis, tetapi rangkaian sebab-akibat lengkap belum ditetapkan pada manusia. LPS diperkirakan tidak melewati sawar darah-otak dalam jumlah berarti; kemungkinan pengaruh melalui endotel otak atau sistem imun masih diteliti.
 
-             ┌─────────────────────────────────────┐
-             │            Otak·Sistem Limbik       │
-             │   (Emosi, Stres, Kognisi, Perilaku) │
-             └───────┬─────────────────────▲───────┘
-                     │                     │
-   (Sinyal Turun /   │                     │ (Sinyal Naik /
-    Desenden)        │                     │  Asenden Sensorik)
-     - Serabut aferen vagus (~80%)
-     Parasimpatis    │                     │ · Sitokin Pro-inflamasi (Peredaran Darah)
-   · Sumbu HPA       │                     │ · Metabolit Bakteri (SCFA, Neurotransmiter)
-     (Kortisol)      │                     │
-   · Permeabilitas   ▼                     │
-             ┌─────────────────────┴───────┐
-             │       Dinding Usus·Mikrobioma       │
-              │ Mikroba usus dan sistem saraf enterik │
-             └─────────────────────────────────────┘
-```
+Ungkapan seperti “gut feeling” mencerminkan pengalaman tubuh, tetapi bukan dengan sendirinya bukti ilmiah tentang sumbu usus-otak.
 
-Tiga pilar jalan raya penghubung Sumbu Otak-Usus:
-1. **Jalur Saraf Vagus (Neural Highway)**:
-    - Saraf vagus membawa sinyal dua arah; sekitar 80% serabutnya diperkirakan aferen dan membawa informasi dari organ dalam ke batang otak. Ini perkiraan anatomi, bukan bukti bahwa semua sinyal mikroba usus berjalan langsung melalui vagus.
-
-2. **Jalur Neurotransmiter dan Endokrin**:
-    - Sekitar 90% serotonin perifer terutama diproduksi oleh sel enterochromaffin usus, tetapi serotonin perifer tidak melewati sawar darah-otak; otak membuat serotoninnya sendiri. Bukti bahwa mikroba usus memengaruhi jalur serotonin perifer terutama berasal dari penelitian hewan. Bakteri dapat menghasilkan neurotransmiter, tetapi hal itu tidak berarti molekulnya langsung mencapai otak. Jalur tidak langsung melalui ENS, vagus, sinyal imun, metabolit, dan prekursor masih diteliti.
-
-3. **Jalur Imun dan Neuroinflamasi**:
-    - Perubahan mikrobiota atau sawar usus dikaitkan dengan penanda peradangan pada beberapa gangguan neurologis, tetapi rantai sebab-akibat lengkap belum dibuktikan pada manusia. LPS tampaknya tidak menembus sawar darah-otak dalam jumlah bermakna; LPS dapat memengaruhi sinyal peradangan melalui endotel otak atau sistem imun.
-
-Ungkapan sehari-hari seperti "sakit hati hingga mulas", "gut feeling" (firasat mendalam), bukanlah sekadar metafora sastra, melainkan ekspresi fisiologis nyata dari interaksi mendalam antara otak kedua di perut dan pikiran kita.
-
----
+Referensi: <https://doi.org/10.1152/physrev.00010.2025>; <https://doi.org/10.1152/physrev.00018.2018>; <https://www.jci.org/articles/view/196346>.
 
 ## 7. Biologi Perkembangan dan Pengobatan Regeneratif: Dari Satu Sel Telur yang Dibuahi Menuju Sistem Multiseluler
 
