@@ -19,15 +19,15 @@ image: "eyecatch.jpg"
 
 ## 1. Introduction : Le corps humain en tant que microcosme — Un ordre émergent tissé par 37 billions de cellules
 
-Le corps humain est la machine biologique autonome et décentralisée la plus raffinée, la plus complexe et la plus harmonieuse de l'univers connu. Il fonctionne grâce à la coopération coordonnée d'environ 37 billions de cellules (les estimations scientifiques récentes oscillent entre 30 et 37 billions).
+Les estimations du nombre de cellules du corps humain varient selon la corpulence et la méthode de comptage. Un modèle de référence souvent cité pour un adulte de 70 kg en estime le nombre à environ 30 000 milliards ; d’autres modèles donnent des valeurs plus élevées. Le corps est un système biologique intégré, formé par les interactions de nombreuses cellules et de nombreux tissus.
 
-À partir d'un ovule fécondé unique — le zygote —, des divisions cellulaires successives donnent naissance à plus de 200 lignées cellulaires hautement spécialisées. Celles-ci se différencient pour structurer des sous-systèmes physiologiques d'une précision chirurgicale : les systèmes squelettique, musculaire, cardiovasculaire, respiratoire, digestif, nerveux et immunitaire. Ces systèmes ne sont pas dirigés par un centre de commandement monolithique unique. C'est à travers des boucles de rétroaction biochimiques locales, des cascades de transduction de signaux autonomes, des réseaux dynamiques de régulation génétique et une matrice colossale de communication intercellulaire que s'auto-organise le phénomène d'ordre supérieur que nous appelons la « Vie ».
+À partir d’un ovule fécondé, les divisions et la différenciation produisent divers types cellulaires qui forment les tissus et les organes. L’histologie classique décrit souvent environ 200 types cellulaires, mais ce nombre dépend de leur définition et de leur classification ; les analyses unicellulaires distinguent de nombreux sous-types supplémentaires. La régulation ne dépend pas d’un centre de commande unique : les signaux locaux et les systèmes nerveux, endocrinien et immunitaire interagissent.
 
 ```
 [Hiérarchie des échelles et réseaux de systèmes complexes du corps humain]
 
 1. Niveau moléculaire et atomique (10^-10 m à 10^-9 m) :
-   - Molécules d'eau (H2O, environ 60 % de la masse corporelle), macromolécules biologiques
+   - Molécules d’eau (H2O ; en moyenne environ 60 % de la masse corporelle adulte, avec des variations selon l’âge et la composition corporelle)
      (protéines, lipides, glucides, acides nucléiques ADN/ARN), ions inorganiques
      (Na+, K+, Ca2+, Cl-, Mg2+)
    - Émergence de structures nanométriques via liaisons covalentes, liaisons hydrogène
@@ -38,8 +38,8 @@ Le corps humain est la machine biologique autonome et décentralisée la plus ra
      ribosomes, ATP synthase (nanomoteur rotatif moléculaire)
    - Compartimentation par bicouches lipidiques et maintien de gradients électrochimiques
 
-3. Niveau cellulaire (10^-6 m à 10^-5 m / environ 37 billions de cellules) :
-   - Érythrocytes (environ 25 billions de cellules, soit 84 % des cellules humaines),
+   3. Niveau cellulaire (10^-6 m à 10^-5 m / environ 30 000 milliards dans un modèle de référence de 70 kg) :
+   - Érythrocytes (environ 25 000 milliards, soit près de 84 % des cellules dans cette estimation de référence de 30 000 milliards), leucocytes et cellules immunitaires, cellules gliales, neurones, myocytes, cellules épithéliales, hépatocytes, etc.
      leucocytes et cellules immunitaires, cellules gliales, neurones, myocytes,
      hépatocytes, cellules épithéliales, etc.
    - Traitement de l'information médié par récepteurs membranaires, canaux ioniques

@@ -18,23 +18,23 @@ image: "eyecatch.jpg"
 
 ## 1. Pendahuluan: Tubuh Manusia sebagai Mikrokosmos——Tatanan Emergen yang Ditenun oleh 37 Triliun Sel
 
-Tubuh manusia adalah mesin biologis terdistribusi otonom yang paling canggih dan rumit di alam semesta yang kita ketahui, di mana sekitar 37 triliun sel (perkiraan ilmiah terkini berkisar antara 30 hingga 37 triliun) bekerja sama secara harmonis tanpa henti.
+Perkiraan jumlah sel dalam tubuh manusia berbeda menurut ukuran tubuh dan metode penghitungan. Model rujukan yang sering digunakan untuk orang dewasa berbobot 70 kg memperkirakan sekitar 30 triliun sel; model lain memberikan jumlah yang lebih tinggi. Tubuh adalah sistem biologis terpadu yang terbentuk melalui interaksi banyak sel dan jaringan.
 
-Bermula dari satu sel tunggal berupa sel telur yang telah dibuahi (zigot), sel tersebut membelah triliunan kali dan berdiferensiasi menjadi lebih dari 200 garis keturunan sel yang sangat terspesialisasi. Dari diferensiasi ini, terbangunlah subsistem-subsistem presisi tinggi: kerangka, otot, peredaran darah, pernapasan, pencernaan, saraf, dan sistem kekebalan tubuh. Sistem-sistem raksasa ini tidak dikendalikan secara sentralistis oleh satu menara komando tunggal dari atas ke bawah. Sebaliknya, interaksi loop umpan balik biokimia lokal, transduksi sinyal otonom terdistribusi, jaringan dinamis ekspresi gen, dan komunikasi antarsel yang rumit secara kolektif memunculkan fenomena berderajat tinggi yang disebut sebagai "Kehidupan (Life)".
+Dari satu sel telur yang dibuahi, pembelahan dan diferensiasi menghasilkan beragam jenis sel yang membentuk jaringan dan organ. Histologi klasik biasanya menyebut sekitar 200 jenis sel, tetapi jumlahnya bergantung pada definisi dan klasifikasi; studi sel tunggal dapat membedakan lebih banyak subtipe. Pengaturan tubuh tidak bergantung pada satu pusat komando saja: sinyal lokal serta sistem saraf, endokrin, dan imun saling berinteraksi.
 
 ```
 【Hierarki Skala dan Jaringan Sistem Kompleks Penyusun Tubuh Manusia】
 
 1. Tingkat Molekuler dan Atomik (10^-10 m hingga 10^-9 m):
-   · Molekul air (H2O, menyumbang ~60% berat badan), makromolekul biologis (protein, lipid, karbohidrat, asam nukleat DNA/RNA), ion anorganik (Na+, K+, Ca2+, Cl-, Mg2+)
+   - Molekul air (H2O; rata-rata sekitar 60% massa tubuh orang dewasa, bervariasi menurut usia dan komposisi tubuh)
    · Pembentukan struktur arsitektur skala nano melalui ikatan kovalen, ikatan hidrogen, dan interaksi hidrofobik
 
 2. Tingkat Organel dan Kompleks Molekuler (10^-8 m hingga 10^-7 m):
    · Inti sel (nukleus), mitokondria, retikulum endoplasma, aparatus Golgi, lisosom, ribosom, ATP sintase (motor molekuler nano berputar)
    · Kompartementalisasi oleh membran biologis dan pemeliharaan gradien potensial elektrokimia
 
-3. Tingkat Seluler (10^-6 m hingga 10^-5 m / Sekitar 37 Triliun Sel):
-   · Eritrosit (sel darah merah, ~84% dari total sel tubuh, berjumlah ~25 triliun), leukosit & sel imun, sel glia, neuron, sel otot, sel epitel, hepatosit, dll.
+   3. Tingkat sel (10^-6 m hingga 10^-5 m / sekitar 30 triliun dalam model rujukan dewasa 70 kg):
+   - Eritrosit (~25 triliun, sekitar 84% sel dalam perkiraan rujukan ~30 triliun tersebut), leukosit dan sel imun, sel glia, neuron, miosit, sel epitel, hepatosit, dll.
    · Pemrosesan informasi paralel berkecepatan tinggi melalui reseptor membran, saluran ion, dan pembawa pesan kedua (second messenger)
 
 4. Tingkat Jaringan dan Organ (10^-3 m hingga 10^-1 m):

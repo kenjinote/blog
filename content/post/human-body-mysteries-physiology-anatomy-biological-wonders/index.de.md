@@ -19,15 +19,15 @@ image: "eyecatch.jpg"
 
 ## 1. Einleitung: Der menschliche Körper als Mikrokosmos — Emergente Ordnung aus 37 Billionen Zellen
 
-Der menschliche Organismus ist die präziseste, komplexeste und am feinsten abgestimmte autonom-dezentrale biologische Maschine im bekannten Universum. Er funktioniert durch das hochgradig koordinierte Zusammenspiel von rund 37 Billionen Zellen (neuere wissenschaftliche Schätzungen liegen zwischen 30 und 37 Billionen).
+Schätzungen zur Zahl der Zellen im menschlichen Körper hängen von Körpergröße und Zählmethode ab. Ein häufig verwendetes Referenzmodell für einen 70-kg-Erwachsenen kommt auf etwa 30 Billionen Zellen; andere Modelle ergeben höhere Werte. Der Körper ist ein integriertes biologisches System, das durch Wechselwirkungen vieler Zellen und Gewebe entsteht.
 
-Ausgehend von einer einzigen befruchteten Eizelle – der Zygote – entstehen durch fortlaufende mitotische Zellteilungen mehr als 200 hochspezialisierte Zelllinien. Diese differenzieren sich aus, um hochkomplexe physiologische Subsysteme aufzubauen: das Skelett-, Muskel-, Kreislauf-, Atmungs-, Verdauungs-, Nerven- und Immunsystem. Diese Systeme werden nicht von einer einzigen zentralen Kommandozentrale monolithisch gesteuert. Vielmehr bringen sie durch lokale biochemische Rückkopplungsschleifen, autonom-dezentrale Signaltransduktionskaskaden, dynamische Genregulationsnetzwerke und ein gigantisches interzelluläres Kommunikationsnetzwerk jenes übergeordnete Phänomen hervor, das wir als "Leben" bezeichnen.
+Aus einer befruchteten Eizelle entstehen durch Teilung und Differenzierung verschiedene Zelltypen, die Gewebe und Organe bilden. In der klassischen Histologie werden oft etwa 200 Zelltypen beschrieben; die Zahl hängt jedoch davon ab, wie Zelltypen definiert und eingeteilt werden. Einzelzellanalysen unterscheiden viele weitere Untertypen. Die Regulation beruht nicht allein auf einer zentralen Kommandozentrale, sondern auf Wechselwirkungen lokaler Signale mit Nerven-, Hormon- und Immunsystem.
 
 ```
 [Skalenhierarchie und komplexe Systemnetzwerke des menschlichen Körpers]
 
 1. Molekulare und atomare Ebene (10^-10 m bis 10^-9 m):
-   - Wassermoleküle (H2O, ca. 60% der Gesamtkörpermasse), biologische Makromoleküle
+   - Wassermoleküle (H2O; im Erwachsenenalter im Mittel etwa 60 % der Körpermasse, abhängig von Alter und Körperzusammensetzung)
      (Proteine, Lipide, Kohlenhydrate, Nukleinsäuren DNA/RNA), anorganische Ionen
      (Na+, K+, Ca2+, Cl-, Mg2+)
    - Ausbildung von Nanostrukturen durch kovalente Bindungen, Wasserstoffbrücken
@@ -39,8 +39,8 @@ Ausgehend von einer einzigen befruchteten Eizelle – der Zygote – entstehen d
    - Kompartimentierung durch Lipiddoppelschichten und Aufrechterhaltung
      elektrochemischer Potenzialgradienten
 
-3. Zellebene (10^-6 m bis 10^-5 m / ca. 37 Billionen Zellen):
-   - Erythrozyten (ca. 25 Billionen Zellen, ca. 84% aller Körperzellen), Leukozyten
+   3. Zellebene (10^-6 m bis 10^-5 m / etwa 30 Billionen im 70-kg-Referenzmodell):
+   - Erythrozyten (etwa 25 Billionen, rund 84 % der Zellen in dieser Referenzschätzung von 30 Billionen), Leukozyten und Immunzellen, Gliazellen, Neuronen, Muskelzellen, Epithelzellen, Hepatozyten usw.
      und Immunzellen, Gliazellen, Neuronen, Myozyten, Epithelzellen, Hepatozyten etc.
    - Informationsverarbeitung über Membranrezeptoren, Ionenkanäle und Second Messenger
 

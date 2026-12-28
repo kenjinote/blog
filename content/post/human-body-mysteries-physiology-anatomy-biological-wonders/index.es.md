@@ -19,15 +19,15 @@ image: "eyecatch.jpg"
 
 ## 1. Introducción: El cuerpo humano como microcosmos — Un orden emergente tejido por 37 billones de células
 
-El cuerpo humano es la máquina biológica autónoma, distribuida y coordinada más exquisita, intrincada y fascinante del universo conocido. Funciona gracias a la cooperación armónica de aproximadamente 37 billones de células (las estimaciones científicas recientes oscilan entre 30 y 37 billones).
+Las estimaciones del número de células del cuerpo humano varían según el tamaño corporal y el método de recuento. Un modelo de referencia muy citado para un adulto de 70 kg calcula unos 30 billones de células; otros modelos dan cifras mayores. El cuerpo es un sistema biológico integrado, formado por las interacciones entre numerosas células y tejidos.
 
-A partir de una única célula —el óvulo fertilizado o cigoto—, sucesivas rondas de división celular dan lugar a más de 200 linajes celulares especializados. Estos se diferencian para estructurar subsistemas fisiológicos de asombrosa complejidad: los sistemas esquelético, muscular, cardiovascular, respiratorio, digestivo, nervioso e inmunitario. Dichos sistemas no están gobernados por una torre de control centralizada y monolítica. Muy al contrario, mediante bucles locales de retroalimentación bioquímica, cascadas descentralizadas de transducción de señales, redes dinámicas de regulación génica y una inmensa matriz de comunicación intercelular, hacen emerger de forma colectiva el fenómeno de orden superior que denominamos «Vida».
+A partir de un óvulo fecundado, la división y la diferenciación generan diversos tipos celulares que forman tejidos y órganos. La histología clásica suele describir unos 200 tipos celulares, pero la cifra depende de cómo se definan y clasifiquen; los estudios de célula única distinguen muchos más subtipos. La regulación corporal no depende de un único centro de mando: interactúan las señales locales y los sistemas nervioso, endocrino e inmunitario.
 
 ```
 [Jerarquía de escalas y redes de sistemas complejos del cuerpo humano]
 
 1. Nivel molecular y atómico (10^-10 m a 10^-9 m):
-   - Moléculas de agua (H2O, aprox. el 60% de la masa corporal), macromoléculas
+   - Moléculas de agua (H2O; en promedio, cerca del 60% de la masa corporal adulta, con variación por edad y composición corporal)
      biológicas (proteínas, lípidos, glúcidos, ácidos nucleicos ADN/ARN), iones
      inorgánicos (Na+, K+, Ca2+, Cl-, Mg2+)
    - Configuración de nanoestructuras mediante enlaces covalentes, puentes de
@@ -39,8 +39,8 @@ A partir de una única célula —el óvulo fertilizado o cigoto—, sucesivas r
    - Compartimentación mediante bicapas lipídicas y mantenimiento de gradientes
      electroquímicos
 
-3. Nivel celular (10^-6 m a 10^-5 m / aprox. 37 billones de células):
-   - Eritrocitos (unos 25 billones de células, aprox. el 84% de todas las células humanas),
+   3. Nivel celular (10^-6 m a 10^-5 m / unos 30 billones en un modelo de referencia de 70 kg):
+   - Eritrocitos (~25 billones, alrededor del 84% de las células en esa estimación de referencia de ~30 billones), leucocitos y células inmunitarias, glía, neuronas, miocitos, células epiteliales, hepatocitos, etc.
      leucocitos y células inmunitarias, células gliales, neuronas, miocitos,
      hepatocitos, células epiteliales, etc.
    - Procesamiento de información mediado por receptores de membrana, canales iónicos

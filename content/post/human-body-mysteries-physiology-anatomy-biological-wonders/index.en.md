@@ -19,23 +19,23 @@ image: "eyecatch.jpg"
 
 ## 1. Introduction: The Human Body as a Microcosm — Emergent Order Woven by 37 Trillion Cells
 
-The human body is the most exquisite, intricate, and autonomously distributed biological machine in the known universe, functioning through the harmonious cooperation of approximately 37 trillion cells (recent scientific estimates range between 30 and 37 trillion).
+Estimates of the number of cells in the human body vary with body size and counting methods. One widely cited 70 kg reference-adult model estimates about 30 trillion cells; other models give higher totals. The body is an integrated biological system formed by interactions among many cells and tissues.
 
-Starting from a single fertilized egg—a lone zygote—repeated rounds of cellular division give rise to more than 200 specialized cell lineages. These differentiate to construct sophisticated physiological subsystems: the skeleton, musculature, circulatory, respiratory, digestive, nervous, and immune systems. These systems are not governed by a single centralized command center. Instead, through localized biochemical feedback loops, autonomous decentralized signal transduction cascades, dynamic gene regulatory networks, and vast intercellular communication matrices, they collectively generate the higher-order emergent phenomenon we recognize as "Life."
+Development from a fertilized egg produces diverse cell types through division and differentiation, which build tissues and organs. Classical histology often describes about 200 cell types, but the count depends on how cell types are defined and classified; single-cell studies can distinguish many more subtypes. Regulation of the body does not depend on one command center alone: local signals and the nervous, endocrine, and immune systems interact.
 
 ```
 [Scale Hierarchy and Complex System Networks of the Human Body]
 
 1. Molecular and Atomic Level (10^-10 m to 10^-9 m):
-   - Water molecules (H2O, ~60% of total body mass), biological macromolecules (proteins, lipids, carbohydrates, nucleic acids DNA/RNA), inorganic ions (Na+, K+, Ca2+, Cl-, Mg2+)
+   - Water molecules (H2O; about 60% of adult body mass on average, varying with age and body composition)
    - Formation of nanoscale architectures through covalent bonds, hydrogen bonding, and hydrophobic interactions
 
 2. Organelle and Molecular Complex Level (10^-8 m to 10^-7 m):
    - Nucleus, mitochondria, endoplasmic reticulum, Golgi apparatus, lysosomes, ribosomes, ATP synthase (rotary molecular motor)
    - Compartmentalization via biological lipid bilayers and maintenance of electrochemical potential gradients
 
-3. Cellular Level (10^-6 m to 10^-5 m / ~37 trillion cells):
-   - Erythrocytes (~25 trillion cells, accounting for ~84% of all human cells), leukocytes and immune cells, glial cells, neurons, myocytes, epithelial cells, hepatocytes, etc.
+   3. Cellular level (10^-6 m to 10^-5 m / about 30 trillion in a 70 kg reference-adult model):
+   - Erythrocytes (~25 trillion, about 84% of cells in that ~30 trillion reference estimate), leukocytes and immune cells, glial cells, neurons, myocytes, epithelial cells, hepatocytes, etc.
    - Information processing mediated by membrane receptors, ion channels, and second messengers
 
 4. Tissue and Organ Level (10^-3 m to 10^-1 m):

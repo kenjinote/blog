@@ -5,9 +5,9 @@
   "reviewedAt": "2026-12-28",
   "reviewer": "Codex (AI)",
   "sourceLocale": "ja",
-  "scope": "Structural inventory of the Japanese source and 12 translations; made targeted cross-locale corrections to neuron count, DMN energy attribution, immune shutdown timeline, V(D)J receptor diversity, and self-reactivity. Full article meaning, terminology, scientific claims, diagrams, and links remain under review. Added a targeted cross-locale review of section 7.2 (iPS cells): potency terminology, the 2006 candidate-factor screen, reprogramming/epigenetic-memory claims, and clinical-use caveats. Added a targeted cross-locale review of section 7.1 (morphogen signaling and Hox genes), including limits of the Turing model, concentration-response simplifications, and lineage variation in Hox spatial colinearity. Also rechecked the opening framing of section 7.1 to avoid implying that the fertilized egg itself reads positional coordinates. Reviewed sections 3.1 and 3.3 across the Japanese source and all 12 translations, including neutrophil extracellular traps, antigen presentation, thymic selection, and peripheral tolerance.",
-  "sourceHash": "20c95643e58ab5007c4e24deb4546d3c5349c5f201b6424d4d010ad650a1094e",
-  "englishTranslationHash": "08e0668c37d474924bcd93bddeb8bac1613d93c5d0a3d5b944a003a34b47dac5",
+  "scope": "Structural inventory of the Japanese source and 12 translations; made targeted cross-locale corrections to neuron count, DMN energy attribution, immune shutdown timeline, V(D)J receptor diversity, and self-reactivity. Full article meaning, terminology, scientific claims, diagrams, and links remain under review. Added a targeted cross-locale review of section 7.2 (iPS cells): potency terminology, the 2006 candidate-factor screen, reprogramming/epigenetic-memory claims, and clinical-use caveats. Added a targeted cross-locale review of section 7.1 (morphogen signaling and Hox genes), including limits of the Turing model, concentration-response simplifications, and lineage variation in Hox spatial colinearity. Also rechecked the opening framing of section 7.1 to avoid implying that the fertilized egg itself reads positional coordinates. Reviewed sections 3.1 and 3.3 across the Japanese source and all 12 translations, including neutrophil extracellular traps, antigen presentation, thymic selection, and peripheral tolerance. Rechecked the introduction across the Japanese source and all 12 translations, including reference-model cell counts, red-cell proportions, water fraction, and classification-dependent cell-type counts.",
+  "sourceHash": "37d8f789b86d8fec96f12e57b7da3d2aa4d5f63d175a6ae16b1325f59a47e557",
+  "englishTranslationHash": "f28d37963e13f3e02020aa902fd0c75061caf410dfde43fb030f8a51566db8a8",
   "findings": [
     "All 13 editions have 25 headings and 16 text-diagram blocks.",
     "The English section heading said 860 billion neurons while its paragraph and Japanese source said about 86 billion. Corrected the heading to 86 billion.",
@@ -33,7 +33,8 @@
     "Revised section 7.1 across the Japanese source and all 12 translations: separated Turing's 1952 reaction-diffusion model from experimental evidence for morphogen gradients; qualified concentration/threshold diagrams and examples because responses depend on context, exposure, transport, tissue growth, and feedback; and described Hox spatial colinearity as common in many bilaterians but lineage-variable, distinguishing cnidarian Hox-related genes from the canonical bilaterian pattern.",
     "Revised section 7.1 across 13 editions: qualified the Turing reaction-diffusion model as a mathematical model rather than blanket experimental confirmation; made morphogen signaling and concentration-response claims context-dependent; removed the simplified thumb/index/little-finger threshold example; described Hox spatial colinearity as common but lineage-variable; and distinguished cnidarian Hox-related genes from the canonical bilaterian Hox pattern.",
     "Revised section 3.1 across all 13 editions: described NETs as context-dependent antimicrobial traps that can also contribute to tissue injury and inflammation when excessive; clarified MHC-II presentation to CD4 T cells and cross-presentation to CD8 T cells, with costimulation needed for naive T-cell priming.",
-    "Revised section 3.3 across all 13 editions: removed fixed 90%/2–3% thymic attrition figures; described positive and negative selection without treating thymic selection as a simple two-outcome filter; noted that AIRE and FEZF2 contribute to tissue-restricted antigen expression in medullary epithelial cells and that some self-reactive thymocytes may become Tregs; qualified Treg mechanisms and clarified that tolerance is not absolute."
+    "Revised section 3.3 across all 13 editions: removed fixed 90%/2–3% thymic attrition figures; described positive and negative selection without treating thymic selection as a simple two-outcome filter; noted that AIRE and FEZF2 contribute to tissue-restricted antigen expression in medullary epithelial cells and that some self-reactive thymocytes may become Tregs; qualified Treg mechanisms and clarified that tolerance is not absolute.",
+    "Revised section 1 across all editions: described total cell counts as model- and body-size-dependent (about 30 trillion in a commonly cited 70 kg reference model), aligned the ~25 trillion / ~84% erythrocyte estimate to that 30 trillion reference, qualified average body-water fraction by age and composition, and described ~200 cell types as a classical classification whose count depends on definitions. Removed the unsupported 'most complex in the known universe' framing and clarified that body regulation arises from interacting systems rather than a single central controller."
   ],
   "sources": [
     "https://doi.org/10.1002/cne.21974",
@@ -77,7 +78,10 @@
     "https://www.ncbi.nlm.nih.gov/books/NBK459455/",
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC8069328/",
     "https://doi.org/10.1111/j.1600-065X.2011.01008.x",
-    "https://doi.org/10.1016/j.cell.2015.10.013"
+    "https://doi.org/10.1016/j.cell.2015.10.013",
+    "https://www.nationalacademies.org/read/10925/chapter/6",
+    "https://doi.org/10.1016/j.cr.2017.09.001",
+    "https://doi.org/10.1038/s41597-026-06642-4"
   ],
   "remaining": [
     "Read and compare the complete source and all 12 translations for meaning and omissions.",
@@ -92,17 +96,17 @@
     "The latest full-site Hugo build failed after about 10 minutes on template timeouts in related-content and article-list rendering."
   ],
   "translationHashes": {
-    "ar": "853b851dada002366df2d9055bb840e555d3b544532fc8dee5ebe383c8c39c54",
-    "de": "9dc4efefff1fbf9184382dfd01fadb55ad24610c147b43201e10f12f9b14b151",
-    "en": "08e0668c37d474924bcd93bddeb8bac1613d93c5d0a3d5b944a003a34b47dac5",
-    "es": "43726b44ff1d1f9bf59b797183bc59f874b6e098a4d36e838189c698ef21a3d9",
-    "fr": "1f11492e3e5135589f0e418e4e541fe7ab96855381da81ca3d79e5d4011ec0db",
-    "hi": "fec5db389bfabfef02f4c3991e6176b9012a8d91c4acab13a94f87b9ee7840a5",
-    "id": "b5e84d71e4cbafda373635d2af02d619ee2573bf6996411e9575b0c3c41fae10",
-    "ko": "6ce258ea1ae26e1985fc75a997ea1ae187011d615ee1691b40f996d665754d2f",
-    "pt": "b908582254efa05eab5746c8865af16e5a2eb2c8494ba4d293d372d355bedc70",
-    "ru": "cd0dc6a3ba865084717a2b574dc30e15c371a748119c27a11eece9bfa9bca752",
-    "zh-cn": "966708cccd8a40a016d692c2cd907cff64b3f07e479e10ee0773de9ce8bbeb5e",
-    "zh-tw": "c311bc061d2407bcd0669ca9dab6aa9ac47fb6d0b0b0d1882cee53b7e2329683"
+    "ar": "f07daa83044241ad71f7ea693b80c816bd9fe3306118199d5dccc7e2a53bf53c",
+    "de": "9a0d36f79e3d30f79de9baf70988fdb8e2461d27c867cbe469c5dbf0fc1743ec",
+    "en": "f28d37963e13f3e02020aa902fd0c75061caf410dfde43fb030f8a51566db8a8",
+    "es": "1948f2d27ecf12f842292d6c748561cc5c1bef44dd3ee492fe064874f00d036c",
+    "fr": "302bcd37483567e536a291eb49301c228ecb77191e91cb9164b13d6ef05d8e9a",
+    "hi": "633271a0c797ffe8b8bdff60b20c8209936530466c3f6b545fc556f268eda91c",
+    "id": "28147f28adf0e1662b4871e520c4fab270bd692b3c042ebf5e2fe0c987990e9d",
+    "ko": "7139927b9bf703012447e948a677043b30ea86dfd7ea4ff8d4abc3872bf68852",
+    "pt": "79cf38c02c24be2ed11043fb9d9f72962d4fb7ac7e35b98e20ad34d27ebe052b",
+    "ru": "db55cfcff5bc7e547864a2355c3cbfb74702b1b21ad754fe1080cc269c83a36b",
+    "zh-cn": "fa3759608a8b0829ff242516b5ff11e5bc3eed016b06cc469e2b68cfa5241c9b",
+    "zh-tw": "a5b4ffd7942c3d5b09712a9dbe6d2d010701a9554ab3cd9027c7aa43608692a2"
   }
 }
