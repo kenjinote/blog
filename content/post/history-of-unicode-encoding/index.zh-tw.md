@@ -23,7 +23,7 @@ ASCII使用7位元（0〜127）來定義英文字母的大寫與小寫、數字�
 
 ## 2. 巴別塔：在地化編碼與「亂碼」的時代
 
-隨著電腦普及到世界各地，各國將7位元ASCII擴充為8位元，使用新增的位元組值128至255，或開發各自的多位元組編碼。
+隨著電腦普及到世界各地，出現了保留ASCII的0至127範圍、並將字元配置到128至255位元組值的8位元編碼；此外也發展出獨立的多位元組編碼。
 
 - **ISO-8859系列**: 專為歐洲語言設計的8位元編碼群（如ISO-8859-1和Latin-1等）。
 - **Shift_JIS (SJIS)**: 在日本的個人電腦（尤其是MS-DOS和Windows）上廣泛普及，混合了單字節字元（如半形片假名）和雙字節字元（漢字、平假名）的方式。
@@ -75,8 +75,8 @@ Unicode定義了一組722個日本行動通訊業者使用的Emoji字元。其�
 
 ```mermaid
 graph TD
-    A["👨 (U+1F468)"] -- "+ ZWJ (U+200D) +" --> B["🌾 (U+1F33E)"]
-    B -- "結合" --> C["👨‍🌾 (農夫)"]
+    E_A["👨 (U+1F468)"] -- "透過 ZWJ (U+200D) 結合" --> E_B["🌾 (U+1F33E)"]
+    E_B -- "結合" --> E_C["👨‍🌾 (農夫)"]
 ```
 
 ## 結語：將人類知識連結至未來的基礎
@@ -95,3 +95,4 @@ Unicode標準收錄了古埃及聖書體、楔形文字、少數語言文字與�
 - [Unicode Standard Annex #29: Unicode Text Segmentation](https://unicode.org/reports/tr29/)
 - [IETF RFC 3629: UTF-8](https://www.rfc-editor.org/rfc/rfc3629.html)
 - [MDN: String.length](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/length)
+- [Unicode Technical Report #17: Character Encoding Model](https://www.unicode.org/reports/tr17/)

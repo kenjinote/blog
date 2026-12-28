@@ -128,243 +128,267 @@
     },
     "post/cross-site-scripting-xss-csrf-security/index.en.md": {
       "source": "post/cross-site-scripting-xss-csrf-security/index.md",
-      "reviewedAt": "2026-12-19",
+      "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
-      "sourceHash": "2515096a2a52b3ca6c95aff831b547d2bcbb9bd6e7aeaba71dc614ce9ff94770",
-      "translationHash": "d78be72cc7f561cbae067a24ecef72af45e44c0b921303bdd386baed3775082e",
+      "sourceHash": "3ac521458b83784003257f4e87a82cf8c7ad8e366fc34ed8985220f8385e89e3",
+      "translationHash": "134c78d96e6535075253e8771788754bfe2e9807c7d02f8d0adfbcacd308d1ee",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/cross-site-scripting-xss-csrf-security/review.json",
-      "evidenceHash": "db0f60befbb3fa48bfc6eba7ea9f3f87c3a75ab318dd4babe9660656a5b14739"
+      "evidenceHash": "38c4d6822ff42df999af6d7bad6238e886d4996040c37373121b249ebaa5e498",
+      "scopeIncomplete": true
     },
     "post/cross-site-scripting-xss-csrf-security/index.zh-cn.md": {
       "source": "post/cross-site-scripting-xss-csrf-security/index.md",
-      "reviewedAt": "2026-12-19",
+      "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
-      "sourceHash": "2515096a2a52b3ca6c95aff831b547d2bcbb9bd6e7aeaba71dc614ce9ff94770",
-      "translationHash": "cf3b43313460446fe5cdf1635a965ddc0886aefdcfdeab4af8fc5c1cbf50bf52",
+      "sourceHash": "3ac521458b83784003257f4e87a82cf8c7ad8e366fc34ed8985220f8385e89e3",
+      "translationHash": "a03fe72ba8bcec2607ce39f9e248253bc1d6ceb6961cf2075660cfefc5a46e7f",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/cross-site-scripting-xss-csrf-security/review.json",
-      "evidenceHash": "f0a4a919d44f68b9661603cd9faf78d4a5a940013b44512265ec75b242e2a734"
+      "evidenceHash": "38c4d6822ff42df999af6d7bad6238e886d4996040c37373121b249ebaa5e498",
+      "scopeIncomplete": true
     },
     "post/cross-site-scripting-xss-csrf-security/index.zh-tw.md": {
       "source": "post/cross-site-scripting-xss-csrf-security/index.md",
-      "reviewedAt": "2026-12-19",
+      "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
-      "sourceHash": "2515096a2a52b3ca6c95aff831b547d2bcbb9bd6e7aeaba71dc614ce9ff94770",
-      "translationHash": "4c29ab9d7b24d7585326c0adf233d0ee1b957e023214c30f3ff6186ddff2be40",
+      "sourceHash": "3ac521458b83784003257f4e87a82cf8c7ad8e366fc34ed8985220f8385e89e3",
+      "translationHash": "66fe90b9f89ed6edcb35812f2ff26ebf288a094d80bd22318fa46933fc456f97",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/cross-site-scripting-xss-csrf-security/review.json",
-      "evidenceHash": "b93db6dfd4955e762b3d2fc4ac396a1b63f08eba98265a5776519268963fa746"
+      "evidenceHash": "38c4d6822ff42df999af6d7bad6238e886d4996040c37373121b249ebaa5e498",
+      "scopeIncomplete": true
     },
     "post/history-of-unicode-encoding/index.en.md": {
       "source": "post/history-of-unicode-encoding/index.md",
-      "reviewedAt": "2026-12-15",
+      "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
-      "sourceHash": "189e520a5bc0d003cbb80cade44dc0625034260a85595fefdf370311a5196d4c",
-      "translationHash": "3668878100cae8a1a1b85afd63a9d47f70715120753acff39109867a9131e057",
+      "sourceHash": "481db915aefb564d6ee77fe98c73c06805d78c1ea863775a8ef31a4b6888441a",
+      "translationHash": "5cec7e7b0321aee7c199b1065cb23357e7e70a59fdf98bfaf0e924506e4a503b",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/history-of-unicode-encoding/review.json",
-      "evidenceHash": "b7c4dd203a4752a2954010f93bad8ac22594e11b303e33f4f960882575d0beec"
+      "evidenceHash": "4c4f64d91ab42d98be5499ff8b33bc10cce79cfe3744354534497015f71fa51e",
+      "scopeIncomplete": false
     },
     "post/history-of-unicode-encoding/index.zh-cn.md": {
       "source": "post/history-of-unicode-encoding/index.md",
-      "reviewedAt": "2026-12-15",
+      "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
-      "sourceHash": "189e520a5bc0d003cbb80cade44dc0625034260a85595fefdf370311a5196d4c",
-      "translationHash": "ae00e97d7df06d8315e5f32c76f5a40abc321ea770d4bdaaea527764273cd1e3",
+      "sourceHash": "481db915aefb564d6ee77fe98c73c06805d78c1ea863775a8ef31a4b6888441a",
+      "translationHash": "49ebf5a283559af20062e2a383eafadb591cba9a788703146701c579782787de",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/history-of-unicode-encoding/review.json",
-      "evidenceHash": "bd72e11baa16152c942b34a8be07626f2a609b6249e143abb59260668ce9b97b"
+      "evidenceHash": "4c4f64d91ab42d98be5499ff8b33bc10cce79cfe3744354534497015f71fa51e",
+      "scopeIncomplete": false
     },
     "post/history-of-unicode-encoding/index.zh-tw.md": {
       "source": "post/history-of-unicode-encoding/index.md",
-      "reviewedAt": "2026-12-15",
+      "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
-      "sourceHash": "189e520a5bc0d003cbb80cade44dc0625034260a85595fefdf370311a5196d4c",
-      "translationHash": "6e07f82f8d41153d9ab04bc3480138255498664f414f9f95918a27dec95284ca",
+      "sourceHash": "481db915aefb564d6ee77fe98c73c06805d78c1ea863775a8ef31a4b6888441a",
+      "translationHash": "90d42d4b8204a0cd3b7defdbe7b057674773feeb32bf79a26a79a7379fb9a16d",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/history-of-unicode-encoding/review.json",
-      "evidenceHash": "54834ec951091df802adc37a330a30455a784df9a4758a4ebcf30b7acee42990"
+      "evidenceHash": "4c4f64d91ab42d98be5499ff8b33bc10cce79cfe3744354534497015f71fa51e",
+      "scopeIncomplete": false
     },
     "post/cross-site-scripting-xss-csrf-security/index.es.md": {
       "source": "post/cross-site-scripting-xss-csrf-security/index.md",
-      "reviewedAt": "2026-12-19",
+      "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
-      "sourceHash": "2515096a2a52b3ca6c95aff831b547d2bcbb9bd6e7aeaba71dc614ce9ff94770",
-      "translationHash": "71f262c3ccadfaf3bbfc367c32a55fdc50ef6c3b727627ecb3bf73b70268774e",
+      "sourceHash": "3ac521458b83784003257f4e87a82cf8c7ad8e366fc34ed8985220f8385e89e3",
+      "translationHash": "b271eee677faedb50477c985e7412377896c1d9569ed4f2c9165281326ae5483",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/cross-site-scripting-xss-csrf-security/review.json",
-      "evidenceHash": "121d0415e522da5351e859baa04cc483a71b581a062437d0d18469da9aeb9239"
+      "evidenceHash": "38c4d6822ff42df999af6d7bad6238e886d4996040c37373121b249ebaa5e498",
+      "scopeIncomplete": true
     },
     "post/cross-site-scripting-xss-csrf-security/index.ko.md": {
       "source": "post/cross-site-scripting-xss-csrf-security/index.md",
-      "reviewedAt": "2026-12-19",
+      "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
-      "sourceHash": "2515096a2a52b3ca6c95aff831b547d2bcbb9bd6e7aeaba71dc614ce9ff94770",
-      "translationHash": "36118f8902cefafdd0bbb385956625599e97afa6cb8247caf359730e6194ad27",
+      "sourceHash": "3ac521458b83784003257f4e87a82cf8c7ad8e366fc34ed8985220f8385e89e3",
+      "translationHash": "b17c289296327f7ec8cebd9b97a92ebd68f9fd3b5edf10a9d9ea17b20140b017",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/cross-site-scripting-xss-csrf-security/review.json",
-      "evidenceHash": "1d895b75a8fedaa9feb2253060094009cdbf3bbffaad08223ab8087fa10ecea0"
+      "evidenceHash": "38c4d6822ff42df999af6d7bad6238e886d4996040c37373121b249ebaa5e498",
+      "scopeIncomplete": true
     },
     "post/cross-site-scripting-xss-csrf-security/index.pt.md": {
       "source": "post/cross-site-scripting-xss-csrf-security/index.md",
-      "reviewedAt": "2026-12-19",
+      "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
-      "sourceHash": "2515096a2a52b3ca6c95aff831b547d2bcbb9bd6e7aeaba71dc614ce9ff94770",
-      "translationHash": "181b2d39d7d098b17825901c744fb51a624d5cfbc08562419a185f8ed1d159b8",
+      "sourceHash": "3ac521458b83784003257f4e87a82cf8c7ad8e366fc34ed8985220f8385e89e3",
+      "translationHash": "0b8fb65556fa3cdd08957c7264c30babf3350ec893e16774e7159f483d6c7542",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/cross-site-scripting-xss-csrf-security/review.json",
-      "evidenceHash": "a0a555f0ea28f8687d282a3db4045fee4e92f0b38170a8810d4fe00e20cc236b"
+      "evidenceHash": "38c4d6822ff42df999af6d7bad6238e886d4996040c37373121b249ebaa5e498",
+      "scopeIncomplete": true
     },
     "post/cross-site-scripting-xss-csrf-security/index.hi.md": {
       "source": "post/cross-site-scripting-xss-csrf-security/index.md",
-      "reviewedAt": "2026-12-19",
+      "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
-      "sourceHash": "2515096a2a52b3ca6c95aff831b547d2bcbb9bd6e7aeaba71dc614ce9ff94770",
-      "translationHash": "c24faf4f03aefa66d252d92cb982e70890bbb6d60d13f8aab6fcfc99ed19df2d",
+      "sourceHash": "3ac521458b83784003257f4e87a82cf8c7ad8e366fc34ed8985220f8385e89e3",
+      "translationHash": "6e1369b0ba90ae77c51280c4e55f8f28519d98a1119fcaf61adc3b2910772af1",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/cross-site-scripting-xss-csrf-security/review.json",
-      "evidenceHash": "57347b382fa36cb601dd6156f3413924177fa3f175cb37eaee558073852b7256"
+      "evidenceHash": "38c4d6822ff42df999af6d7bad6238e886d4996040c37373121b249ebaa5e498",
+      "scopeIncomplete": true
     },
     "post/cross-site-scripting-xss-csrf-security/index.fr.md": {
       "source": "post/cross-site-scripting-xss-csrf-security/index.md",
-      "reviewedAt": "2026-12-19",
+      "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
-      "sourceHash": "2515096a2a52b3ca6c95aff831b547d2bcbb9bd6e7aeaba71dc614ce9ff94770",
-      "translationHash": "a34257fd6c2f3014cbd47bb42d9cab75acff3a6656001306469f15cf108f7dc8",
+      "sourceHash": "3ac521458b83784003257f4e87a82cf8c7ad8e366fc34ed8985220f8385e89e3",
+      "translationHash": "53ac8ea199a7be94e8a34e9755ed04daeace76a1f228af26af044a4a498a34a3",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/cross-site-scripting-xss-csrf-security/review.json",
-      "evidenceHash": "7862fdd30261cf689157d6b5e3aff217f1983f624bfc2a31b0c473e466f16004"
+      "evidenceHash": "38c4d6822ff42df999af6d7bad6238e886d4996040c37373121b249ebaa5e498",
+      "scopeIncomplete": true
     },
     "post/cross-site-scripting-xss-csrf-security/index.de.md": {
       "source": "post/cross-site-scripting-xss-csrf-security/index.md",
-      "reviewedAt": "2026-12-19",
+      "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
-      "sourceHash": "2515096a2a52b3ca6c95aff831b547d2bcbb9bd6e7aeaba71dc614ce9ff94770",
-      "translationHash": "eb5ce70890886b33ccdc21f23ef995592da72e17f4d6e1b1ecbb1abe00718151",
+      "sourceHash": "3ac521458b83784003257f4e87a82cf8c7ad8e366fc34ed8985220f8385e89e3",
+      "translationHash": "5380e59ca630f22b051e16969a3bc35f23e8bd10aec0f879c377af0730ec1b1a",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/cross-site-scripting-xss-csrf-security/review.json",
-      "evidenceHash": "8de35a735daafd712822ffd82610802e559bfd2455d298ed62f177f908844ea7"
+      "evidenceHash": "38c4d6822ff42df999af6d7bad6238e886d4996040c37373121b249ebaa5e498",
+      "scopeIncomplete": true
     },
     "post/cross-site-scripting-xss-csrf-security/index.ar.md": {
       "source": "post/cross-site-scripting-xss-csrf-security/index.md",
-      "reviewedAt": "2026-12-19",
+      "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
-      "sourceHash": "2515096a2a52b3ca6c95aff831b547d2bcbb9bd6e7aeaba71dc614ce9ff94770",
-      "translationHash": "aa0cc75fc1ff639adda4e6ac5e371a9d4c79a7b7136987143495fd60d09b441f",
+      "sourceHash": "3ac521458b83784003257f4e87a82cf8c7ad8e366fc34ed8985220f8385e89e3",
+      "translationHash": "74d0c9347c92fd6ccf613e2fcb4037060852ed2bc5b371939182e17268eba463",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/cross-site-scripting-xss-csrf-security/review.json",
-      "evidenceHash": "0b779a0bb388004b3fab14405af2ba872967e2d4cbd45b73169c20150bded243"
+      "evidenceHash": "38c4d6822ff42df999af6d7bad6238e886d4996040c37373121b249ebaa5e498",
+      "scopeIncomplete": true
     },
     "post/cross-site-scripting-xss-csrf-security/index.ru.md": {
       "source": "post/cross-site-scripting-xss-csrf-security/index.md",
-      "reviewedAt": "2026-12-19",
+      "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
-      "sourceHash": "2515096a2a52b3ca6c95aff831b547d2bcbb9bd6e7aeaba71dc614ce9ff94770",
-      "translationHash": "6238879a563f1c51052e8a42f28331d4f4141822d226f4565c066fc6a62cd497",
+      "sourceHash": "3ac521458b83784003257f4e87a82cf8c7ad8e366fc34ed8985220f8385e89e3",
+      "translationHash": "9114ef92802e22c20ed673396fb0ec9d6d2eb0021b625d5bd19c7019fd708e76",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/cross-site-scripting-xss-csrf-security/review.json",
-      "evidenceHash": "8ea38d273bad1d60347e36796d13bcd0da579d2dce217fbbdd2cf3a8b179dc36"
+      "evidenceHash": "38c4d6822ff42df999af6d7bad6238e886d4996040c37373121b249ebaa5e498",
+      "scopeIncomplete": true
     },
     "post/cross-site-scripting-xss-csrf-security/index.id.md": {
       "source": "post/cross-site-scripting-xss-csrf-security/index.md",
-      "reviewedAt": "2026-12-19",
+      "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
-      "sourceHash": "2515096a2a52b3ca6c95aff831b547d2bcbb9bd6e7aeaba71dc614ce9ff94770",
-      "translationHash": "f393876661e83dc37993978f6baab36c61a6cdf3199e5d64817ecd26b212a765",
+      "sourceHash": "3ac521458b83784003257f4e87a82cf8c7ad8e366fc34ed8985220f8385e89e3",
+      "translationHash": "d3527266506f5c94fcc3ca51e0a2ac8bbf29077e325ba45e46e3c9e69e55119d",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/cross-site-scripting-xss-csrf-security/review.json",
-      "evidenceHash": "9970c8e73d9fe3cef02e8bd3fb14de77cfc7924aadcfa664e8f8d1b85a3ff864"
+      "evidenceHash": "38c4d6822ff42df999af6d7bad6238e886d4996040c37373121b249ebaa5e498",
+      "scopeIncomplete": true
     },
     "post/history-of-unicode-encoding/index.es.md": {
       "source": "post/history-of-unicode-encoding/index.md",
-      "reviewedAt": "2026-12-15",
+      "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
-      "sourceHash": "189e520a5bc0d003cbb80cade44dc0625034260a85595fefdf370311a5196d4c",
-      "translationHash": "da3f91791445137bc6017ac527dad09bd63ca8377cc496f887fdd14d983dada8",
+      "sourceHash": "481db915aefb564d6ee77fe98c73c06805d78c1ea863775a8ef31a4b6888441a",
+      "translationHash": "c0ae293f79765ea320c2cb1b518bceb93a5ec209eb355d5933261921409a49f5",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/history-of-unicode-encoding/review.json",
-      "evidenceHash": "0be34a96418cfc34014484d9263946df46cfb92ccde8ca55d515d3e70f2a04d7"
+      "evidenceHash": "4c4f64d91ab42d98be5499ff8b33bc10cce79cfe3744354534497015f71fa51e",
+      "scopeIncomplete": false
     },
     "post/history-of-unicode-encoding/index.ko.md": {
       "source": "post/history-of-unicode-encoding/index.md",
-      "reviewedAt": "2026-12-15",
+      "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
-      "sourceHash": "189e520a5bc0d003cbb80cade44dc0625034260a85595fefdf370311a5196d4c",
-      "translationHash": "45fb5c6b993004381c884b8622fd8c7a67fe9931ccf0f6114e531423f1bef4ab",
+      "sourceHash": "481db915aefb564d6ee77fe98c73c06805d78c1ea863775a8ef31a4b6888441a",
+      "translationHash": "c76f8969b2a65f02c42fca3888acf59b4c2adecc7cd88cd65a39195f5cba5902",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/history-of-unicode-encoding/review.json",
-      "evidenceHash": "5791913c281d7edcce243cfd664020516aebfba02f63e4af7ba8d1ac57f20494"
+      "evidenceHash": "4c4f64d91ab42d98be5499ff8b33bc10cce79cfe3744354534497015f71fa51e",
+      "scopeIncomplete": false
     },
     "post/history-of-unicode-encoding/index.pt.md": {
       "source": "post/history-of-unicode-encoding/index.md",
-      "reviewedAt": "2026-12-15",
+      "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
-      "sourceHash": "189e520a5bc0d003cbb80cade44dc0625034260a85595fefdf370311a5196d4c",
-      "translationHash": "368dbfba1919a69b56fd8a401c166f96a7f9f072d94f276252a18017b2378f9c",
+      "sourceHash": "481db915aefb564d6ee77fe98c73c06805d78c1ea863775a8ef31a4b6888441a",
+      "translationHash": "a7326f94b4c057c1b3f8781f8f640daa6a61fcc8e078cf0b4cdd9ffd49b77ea7",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/history-of-unicode-encoding/review.json",
-      "evidenceHash": "db556c0104742d59476fce3eafac444d31559883b2e4550090abc65391760d0d"
+      "evidenceHash": "4c4f64d91ab42d98be5499ff8b33bc10cce79cfe3744354534497015f71fa51e",
+      "scopeIncomplete": false
     },
     "post/history-of-unicode-encoding/index.hi.md": {
       "source": "post/history-of-unicode-encoding/index.md",
-      "reviewedAt": "2026-12-15",
+      "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
-      "sourceHash": "189e520a5bc0d003cbb80cade44dc0625034260a85595fefdf370311a5196d4c",
-      "translationHash": "8e193fb349c7b23ee245c47e5fc3f9c6ac63ad6d46eabe5838f02b2ce0035e92",
+      "sourceHash": "481db915aefb564d6ee77fe98c73c06805d78c1ea863775a8ef31a4b6888441a",
+      "translationHash": "7489ad10cd91d023a22bddc2b4540959469dcf17b78583bfe165ded48cfa1360",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/history-of-unicode-encoding/review.json",
-      "evidenceHash": "72184898fe981c82f55377e41dc32dd9a4b267852f6774d5b1282128b69b89c1"
+      "evidenceHash": "4c4f64d91ab42d98be5499ff8b33bc10cce79cfe3744354534497015f71fa51e",
+      "scopeIncomplete": false
     },
     "post/history-of-unicode-encoding/index.fr.md": {
       "source": "post/history-of-unicode-encoding/index.md",
-      "reviewedAt": "2026-12-15",
+      "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
-      "sourceHash": "189e520a5bc0d003cbb80cade44dc0625034260a85595fefdf370311a5196d4c",
-      "translationHash": "da66eb5d3a39523229c64f75c3a08e41896ceeaac1d50fd8c3259ce4094815ef",
+      "sourceHash": "481db915aefb564d6ee77fe98c73c06805d78c1ea863775a8ef31a4b6888441a",
+      "translationHash": "ad42603d289973446b2d9ab441b3c1e1f3c0de9066cf8e4e5fde3e13eaf3f0b2",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/history-of-unicode-encoding/review.json",
-      "evidenceHash": "1e07771eba70a596416be05273e7da04be33dcf586436c20211b2c84b4c5a28f"
+      "evidenceHash": "4c4f64d91ab42d98be5499ff8b33bc10cce79cfe3744354534497015f71fa51e",
+      "scopeIncomplete": false
     },
     "post/history-of-unicode-encoding/index.de.md": {
       "source": "post/history-of-unicode-encoding/index.md",
-      "reviewedAt": "2026-12-15",
+      "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
-      "sourceHash": "189e520a5bc0d003cbb80cade44dc0625034260a85595fefdf370311a5196d4c",
-      "translationHash": "20f679bf99fb8f88b2a90a467a9813cb2dbd37a22402fc9d033e5c4129843e24",
+      "sourceHash": "481db915aefb564d6ee77fe98c73c06805d78c1ea863775a8ef31a4b6888441a",
+      "translationHash": "aa43dbdc9372ebffc88f13252403f6cf094da3d635cd1549deb52672261e7849",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/history-of-unicode-encoding/review.json",
-      "evidenceHash": "481ba2d65b4920cb514117680e372b6af11620780db7c49f3915ce793087fa15"
+      "evidenceHash": "4c4f64d91ab42d98be5499ff8b33bc10cce79cfe3744354534497015f71fa51e",
+      "scopeIncomplete": false
     },
     "post/history-of-unicode-encoding/index.ar.md": {
       "source": "post/history-of-unicode-encoding/index.md",
-      "reviewedAt": "2026-12-16",
+      "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
-      "sourceHash": "189e520a5bc0d003cbb80cade44dc0625034260a85595fefdf370311a5196d4c",
-      "translationHash": "e15bf08d569684cca786802c45822f32cba9c409297bb798f2303d93a365b4af",
+      "sourceHash": "481db915aefb564d6ee77fe98c73c06805d78c1ea863775a8ef31a4b6888441a",
+      "translationHash": "35ac745249a3ea8ecda1721040550f741def682074d52ff1d2dd48b83021ec95",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/history-of-unicode-encoding/review.json",
-      "evidenceHash": "c65a6e0d0660b0f1f2c00c397b978809d966bda4dd2f3d7cc7e4f90e403ceae9"
+      "evidenceHash": "4c4f64d91ab42d98be5499ff8b33bc10cce79cfe3744354534497015f71fa51e",
+      "scopeIncomplete": false
     },
     "post/history-of-unicode-encoding/index.ru.md": {
       "source": "post/history-of-unicode-encoding/index.md",
-      "reviewedAt": "2026-12-15",
+      "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
-      "sourceHash": "189e520a5bc0d003cbb80cade44dc0625034260a85595fefdf370311a5196d4c",
-      "translationHash": "04180ecf270c3ae1c6dd26fe20420ccf953af218c51850ac2879b40eaf66f8d7",
+      "sourceHash": "481db915aefb564d6ee77fe98c73c06805d78c1ea863775a8ef31a4b6888441a",
+      "translationHash": "3f0e4adf3f8b5f00d0b167cdac95cbd777e3aefa9ee15534abd8dddd792284e8",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/history-of-unicode-encoding/review.json",
-      "evidenceHash": "70c6cd2276a3f99f81a7ca41be750bb6d7ec003137bf9002e6b570515dd0b6d0"
+      "evidenceHash": "4c4f64d91ab42d98be5499ff8b33bc10cce79cfe3744354534497015f71fa51e",
+      "scopeIncomplete": false
     },
     "post/history-of-unicode-encoding/index.id.md": {
       "source": "post/history-of-unicode-encoding/index.md",
-      "reviewedAt": "2026-12-15",
+      "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
-      "sourceHash": "189e520a5bc0d003cbb80cade44dc0625034260a85595fefdf370311a5196d4c",
-      "translationHash": "6ddf2611a49c651cd5b58d5cae2df5b06276a6a471dd3e6657c0171c72457e52",
+      "sourceHash": "481db915aefb564d6ee77fe98c73c06805d78c1ea863775a8ef31a4b6888441a",
+      "translationHash": "d3fbc652ab375dad289ac1836aee751e0cb69d98a2f85930c53653af3f46e79d",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/history-of-unicode-encoding/review.json",
-      "evidenceHash": "5b08a3b19615f2da5adb420393983062a59df8133d5d2fcabcc0b6b1da3c5c49"
+      "evidenceHash": "4c4f64d91ab42d98be5499ff8b33bc10cce79cfe3744354534497015f71fa51e",
+      "scopeIncomplete": false
     },
     "post/law-of-large-numbers/index.en.md": {
       "source": "post/law-of-large-numbers/index.md",
@@ -48305,23 +48329,25 @@
     },
     "post/cross-site-scripting-xss-csrf-security/index.th.md": {
       "source": "post/cross-site-scripting-xss-csrf-security/index.md",
-      "reviewedAt": "2026-12-19",
+      "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
-      "sourceHash": "2515096a2a52b3ca6c95aff831b547d2bcbb9bd6e7aeaba71dc614ce9ff94770",
-      "translationHash": "71337dc4e9fca60fecf907e681d70c9e7d02cb7cf527064dd4d87338d776c523",
+      "sourceHash": "3ac521458b83784003257f4e87a82cf8c7ad8e366fc34ed8985220f8385e89e3",
+      "translationHash": "b89306f27745e15568092a04b8dc5403e51195b920860716d2870ed7bfe83485",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/cross-site-scripting-xss-csrf-security/review.json",
-      "evidenceHash": "96cc305a006451a23c6c1057f3f7947ed6ffac23881595913301644704104953"
+      "evidenceHash": "38c4d6822ff42df999af6d7bad6238e886d4996040c37373121b249ebaa5e498",
+      "scopeIncomplete": true
     },
     "post/history-of-unicode-encoding/index.th.md": {
       "source": "post/history-of-unicode-encoding/index.md",
-      "reviewedAt": "2026-12-16",
+      "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
-      "sourceHash": "189e520a5bc0d003cbb80cade44dc0625034260a85595fefdf370311a5196d4c",
-      "translationHash": "6abcbd0fcd8b9bb85aee52ae423f6b27d496de6d30c0efed008de5f98a7e1fcb",
+      "sourceHash": "481db915aefb564d6ee77fe98c73c06805d78c1ea863775a8ef31a4b6888441a",
+      "translationHash": "2bc5a7e2cfe9773e677b680d0f179b24362e83c469a1b1189db9eea1bfebbaa0",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/history-of-unicode-encoding/review.json",
-      "evidenceHash": "f97321e5924cac302c863212da1da1b72ff895dca387a326c929f77687cba97b"
+      "evidenceHash": "4c4f64d91ab42d98be5499ff8b33bc10cce79cfe3744354534497015f71fa51e",
+      "scopeIncomplete": false
     },
     "post/biography-sun-tzu/index.th.md": {
       "source": "post/biography-sun-tzu/index.md",
@@ -96139,5 +96165,5 @@
       "evidenceHash": "f9d3765e20951eafb44ac678b09b9076aaa0f454b04c9ad6ade0134874bd03ec"
     }
   },
-  "updatedAt": "2026-12-22"
+  "updatedAt": "2026-12-28"
 }

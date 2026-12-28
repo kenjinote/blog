@@ -1,0 +1,132 @@
+[
+  {
+    "translation": "post/history-of-unicode-encoding/index.en.md",
+    "sourceHash": "481db915aefb564d6ee77fe98c73c06805d78c1ea863775a8ef31a4b6888441a",
+    "translationHash": "5cec7e7b0321aee7c199b1065cb23357e7e70a59fdf98bfaf0e924506e4a503b",
+    "url": "https://kenji.blog/en/p/history-of-unicode-encoding/",
+    "localBodyHash": "7d3b27851b7fb33fa6de90f7c493bd7f3343ec05e33290cf07f08d3a100f8b51",
+    "httpStatus": 200,
+    "publishedBodyHash": "7d3b27851b7fb33fa6de90f7c493bd7f3343ec05e33290cf07f08d3a100f8b51",
+    "status": "verified"
+  },
+  {
+    "translation": "post/history-of-unicode-encoding/index.zh-cn.md",
+    "sourceHash": "481db915aefb564d6ee77fe98c73c06805d78c1ea863775a8ef31a4b6888441a",
+    "translationHash": "49ebf5a283559af20062e2a383eafadb591cba9a788703146701c579782787de",
+    "url": "https://kenji.blog/zh-cn/p/history-of-unicode-encoding/",
+    "localBodyHash": "f9b03e4cd3bb7cc55f15d80d527df3c5652bb2d0c68f6f47d7f315019cd15838",
+    "httpStatus": 200,
+    "publishedBodyHash": "f9b03e4cd3bb7cc55f15d80d527df3c5652bb2d0c68f6f47d7f315019cd15838",
+    "status": "verified"
+  },
+  {
+    "translation": "post/history-of-unicode-encoding/index.zh-tw.md",
+    "sourceHash": "481db915aefb564d6ee77fe98c73c06805d78c1ea863775a8ef31a4b6888441a",
+    "translationHash": "90d42d4b8204a0cd3b7defdbe7b057674773feeb32bf79a26a79a7379fb9a16d",
+    "url": "https://kenji.blog/zh-tw/p/history-of-unicode-encoding/",
+    "localBodyHash": "7a6a586e385298f9e00634c7fe8828c78eb89c38b2626878b0954bd9b95ab810",
+    "httpStatus": 200,
+    "publishedBodyHash": "7a6a586e385298f9e00634c7fe8828c78eb89c38b2626878b0954bd9b95ab810",
+    "status": "verified"
+  },
+  {
+    "translation": "post/history-of-unicode-encoding/index.es.md",
+    "sourceHash": "481db915aefb564d6ee77fe98c73c06805d78c1ea863775a8ef31a4b6888441a",
+    "translationHash": "c0ae293f79765ea320c2cb1b518bceb93a5ec209eb355d5933261921409a49f5",
+    "url": "https://kenji.blog/es/p/history-of-unicode-encoding/",
+    "localBodyHash": "7e430100042472788157f9664bbf37af8fa3f235a1baebe239145c1a21337697",
+    "httpStatus": 200,
+    "publishedBodyHash": "7e430100042472788157f9664bbf37af8fa3f235a1baebe239145c1a21337697",
+    "status": "verified"
+  },
+  {
+    "translation": "post/history-of-unicode-encoding/index.ko.md",
+    "sourceHash": "481db915aefb564d6ee77fe98c73c06805d78c1ea863775a8ef31a4b6888441a",
+    "translationHash": "c76f8969b2a65f02c42fca3888acf59b4c2adecc7cd88cd65a39195f5cba5902",
+    "url": "https://kenji.blog/ko/p/history-of-unicode-encoding/",
+    "localBodyHash": "dbeb64db369813b9fdc9b699ad0784cab600a61fe89dd89df1c3ad881212cf90",
+    "httpStatus": 200,
+    "publishedBodyHash": "dbeb64db369813b9fdc9b699ad0784cab600a61fe89dd89df1c3ad881212cf90",
+    "status": "verified"
+  },
+  {
+    "translation": "post/history-of-unicode-encoding/index.pt.md",
+    "sourceHash": "481db915aefb564d6ee77fe98c73c06805d78c1ea863775a8ef31a4b6888441a",
+    "translationHash": "a7326f94b4c057c1b3f8781f8f640daa6a61fcc8e078cf0b4cdd9ffd49b77ea7",
+    "url": "https://kenji.blog/pt/p/history-of-unicode-encoding/",
+    "localBodyHash": "ecaadf6611fff5b69f5d04241b3510e5678f67988083268591b088e3d5e4396e",
+    "httpStatus": 200,
+    "publishedBodyHash": "ecaadf6611fff5b69f5d04241b3510e5678f67988083268591b088e3d5e4396e",
+    "status": "verified"
+  },
+  {
+    "translation": "post/history-of-unicode-encoding/index.hi.md",
+    "sourceHash": "481db915aefb564d6ee77fe98c73c06805d78c1ea863775a8ef31a4b6888441a",
+    "translationHash": "7489ad10cd91d023a22bddc2b4540959469dcf17b78583bfe165ded48cfa1360",
+    "url": "https://kenji.blog/hi/p/history-of-unicode-encoding/",
+    "localBodyHash": "4bf6f5f559a9a3d6405dc0e24688915a02f1b7d1f56aa912df6de2063e87d7d9",
+    "httpStatus": 200,
+    "publishedBodyHash": "4bf6f5f559a9a3d6405dc0e24688915a02f1b7d1f56aa912df6de2063e87d7d9",
+    "status": "verified"
+  },
+  {
+    "translation": "post/history-of-unicode-encoding/index.fr.md",
+    "sourceHash": "481db915aefb564d6ee77fe98c73c06805d78c1ea863775a8ef31a4b6888441a",
+    "translationHash": "ad42603d289973446b2d9ab441b3c1e1f3c0de9066cf8e4e5fde3e13eaf3f0b2",
+    "url": "https://kenji.blog/fr/p/history-of-unicode-encoding/",
+    "localBodyHash": "6ab11d4c98bec6629442ccade25abf1b5fcf003aee173fe6be1270a0d8ae7abe",
+    "httpStatus": 200,
+    "publishedBodyHash": "6ab11d4c98bec6629442ccade25abf1b5fcf003aee173fe6be1270a0d8ae7abe",
+    "status": "verified"
+  },
+  {
+    "translation": "post/history-of-unicode-encoding/index.de.md",
+    "sourceHash": "481db915aefb564d6ee77fe98c73c06805d78c1ea863775a8ef31a4b6888441a",
+    "translationHash": "aa43dbdc9372ebffc88f13252403f6cf094da3d635cd1549deb52672261e7849",
+    "url": "https://kenji.blog/de/p/history-of-unicode-encoding/",
+    "localBodyHash": "54e2a10a80e14d477df22bc8349b28adda92dae9783917c7977db4b18471152a",
+    "httpStatus": 200,
+    "publishedBodyHash": "54e2a10a80e14d477df22bc8349b28adda92dae9783917c7977db4b18471152a",
+    "status": "verified"
+  },
+  {
+    "translation": "post/history-of-unicode-encoding/index.ar.md",
+    "sourceHash": "481db915aefb564d6ee77fe98c73c06805d78c1ea863775a8ef31a4b6888441a",
+    "translationHash": "35ac745249a3ea8ecda1721040550f741def682074d52ff1d2dd48b83021ec95",
+    "url": "https://kenji.blog/ar/p/history-of-unicode-encoding/",
+    "localBodyHash": "5eef92d1bc83dfb19fd68cb6a5f8954857467702d7e7e629f3aac74f6d63546f",
+    "httpStatus": 200,
+    "publishedBodyHash": "5eef92d1bc83dfb19fd68cb6a5f8954857467702d7e7e629f3aac74f6d63546f",
+    "status": "verified"
+  },
+  {
+    "translation": "post/history-of-unicode-encoding/index.ru.md",
+    "sourceHash": "481db915aefb564d6ee77fe98c73c06805d78c1ea863775a8ef31a4b6888441a",
+    "translationHash": "3f0e4adf3f8b5f00d0b167cdac95cbd777e3aefa9ee15534abd8dddd792284e8",
+    "url": "https://kenji.blog/ru/p/history-of-unicode-encoding/",
+    "localBodyHash": "ab3f90af43a8eb461a94422cea526c2400240ae78d184910f6b14916c5db43cf",
+    "httpStatus": 200,
+    "publishedBodyHash": "ab3f90af43a8eb461a94422cea526c2400240ae78d184910f6b14916c5db43cf",
+    "status": "verified"
+  },
+  {
+    "translation": "post/history-of-unicode-encoding/index.id.md",
+    "sourceHash": "481db915aefb564d6ee77fe98c73c06805d78c1ea863775a8ef31a4b6888441a",
+    "translationHash": "d3fbc652ab375dad289ac1836aee751e0cb69d98a2f85930c53653af3f46e79d",
+    "url": "https://kenji.blog/id/p/history-of-unicode-encoding/",
+    "localBodyHash": "7e38c5b323e82bcf98f39ce776de3d0c48ef8fc62894c459c0258876964f2d27",
+    "httpStatus": 200,
+    "publishedBodyHash": "7e38c5b323e82bcf98f39ce776de3d0c48ef8fc62894c459c0258876964f2d27",
+    "status": "verified"
+  },
+  {
+    "translation": "post/history-of-unicode-encoding/index.th.md",
+    "sourceHash": "481db915aefb564d6ee77fe98c73c06805d78c1ea863775a8ef31a4b6888441a",
+    "translationHash": "2bc5a7e2cfe9773e677b680d0f179b24362e83c469a1b1189db9eea1bfebbaa0",
+    "url": "https://kenji.blog/th/p/history-of-unicode-encoding/",
+    "localBodyHash": "e1f8b5521bd78e4c6ea646abf1be0a6cfb5e33194ae65c672436b21f362b17cc",
+    "httpStatus": 200,
+    "publishedBodyHash": "e1f8b5521bd78e4c6ea646abf1be0a6cfb5e33194ae65c672436b21f362b17cc",
+    "status": "verified"
+  }
+]

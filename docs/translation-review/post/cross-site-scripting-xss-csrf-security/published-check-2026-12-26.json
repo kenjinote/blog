@@ -1,0 +1,132 @@
+[
+  {
+    "translation": "post/cross-site-scripting-xss-csrf-security/index.en.md",
+    "sourceHash": "2515096a2a52b3ca6c95aff831b547d2bcbb9bd6e7aeaba71dc614ce9ff94770",
+    "translationHash": "d78be72cc7f561cbae067a24ecef72af45e44c0b921303bdd386baed3775082e",
+    "url": "https://kenji.blog/en/p/cross-site-scripting-xss-csrf-security/",
+    "localBodyHash": "c4859b76be8c4f19deefbb9315084268ea1fabbdda392cff36f1e135fb58f414",
+    "httpStatus": 200,
+    "publishedBodyHash": "c4859b76be8c4f19deefbb9315084268ea1fabbdda392cff36f1e135fb58f414",
+    "status": "verified"
+  },
+  {
+    "translation": "post/cross-site-scripting-xss-csrf-security/index.zh-cn.md",
+    "sourceHash": "2515096a2a52b3ca6c95aff831b547d2bcbb9bd6e7aeaba71dc614ce9ff94770",
+    "translationHash": "cf3b43313460446fe5cdf1635a965ddc0886aefdcfdeab4af8fc5c1cbf50bf52",
+    "url": "https://kenji.blog/zh-cn/p/cross-site-scripting-xss-csrf-security/",
+    "localBodyHash": "c30f0a5a7e2fe6a5ac875d0fa4c204bec992e9df863a71a8fc00144ac5cdeea9",
+    "httpStatus": 200,
+    "publishedBodyHash": "c30f0a5a7e2fe6a5ac875d0fa4c204bec992e9df863a71a8fc00144ac5cdeea9",
+    "status": "verified"
+  },
+  {
+    "translation": "post/cross-site-scripting-xss-csrf-security/index.zh-tw.md",
+    "sourceHash": "2515096a2a52b3ca6c95aff831b547d2bcbb9bd6e7aeaba71dc614ce9ff94770",
+    "translationHash": "4c29ab9d7b24d7585326c0adf233d0ee1b957e023214c30f3ff6186ddff2be40",
+    "url": "https://kenji.blog/zh-tw/p/cross-site-scripting-xss-csrf-security/",
+    "localBodyHash": "8217f76c3f79dc2aa5b3ad079bf2332ed3f4cbd8f1d55332cff37a422c67c674",
+    "httpStatus": 200,
+    "publishedBodyHash": "8217f76c3f79dc2aa5b3ad079bf2332ed3f4cbd8f1d55332cff37a422c67c674",
+    "status": "verified"
+  },
+  {
+    "translation": "post/cross-site-scripting-xss-csrf-security/index.es.md",
+    "sourceHash": "2515096a2a52b3ca6c95aff831b547d2bcbb9bd6e7aeaba71dc614ce9ff94770",
+    "translationHash": "71f262c3ccadfaf3bbfc367c32a55fdc50ef6c3b727627ecb3bf73b70268774e",
+    "url": "https://kenji.blog/es/p/cross-site-scripting-xss-csrf-security/",
+    "localBodyHash": "41d9d2726c4f90d5ba998c7fc3883c9610f9c6e16e80a082300991f34ce6222a",
+    "httpStatus": 200,
+    "publishedBodyHash": "41d9d2726c4f90d5ba998c7fc3883c9610f9c6e16e80a082300991f34ce6222a",
+    "status": "verified"
+  },
+  {
+    "translation": "post/cross-site-scripting-xss-csrf-security/index.ko.md",
+    "sourceHash": "2515096a2a52b3ca6c95aff831b547d2bcbb9bd6e7aeaba71dc614ce9ff94770",
+    "translationHash": "36118f8902cefafdd0bbb385956625599e97afa6cb8247caf359730e6194ad27",
+    "url": "https://kenji.blog/ko/p/cross-site-scripting-xss-csrf-security/",
+    "localBodyHash": "48f63998d06b68292c9e621e9b2662ddcb2b228dd574fb8a27260af8670be4f1",
+    "httpStatus": 200,
+    "publishedBodyHash": "48f63998d06b68292c9e621e9b2662ddcb2b228dd574fb8a27260af8670be4f1",
+    "status": "verified"
+  },
+  {
+    "translation": "post/cross-site-scripting-xss-csrf-security/index.pt.md",
+    "sourceHash": "2515096a2a52b3ca6c95aff831b547d2bcbb9bd6e7aeaba71dc614ce9ff94770",
+    "translationHash": "181b2d39d7d098b17825901c744fb51a624d5cfbc08562419a185f8ed1d159b8",
+    "url": "https://kenji.blog/pt/p/cross-site-scripting-xss-csrf-security/",
+    "localBodyHash": "3057d22a667363c8472749f72363e54eb14360653379a09267e61677831e29df",
+    "httpStatus": 200,
+    "publishedBodyHash": "3057d22a667363c8472749f72363e54eb14360653379a09267e61677831e29df",
+    "status": "verified"
+  },
+  {
+    "translation": "post/cross-site-scripting-xss-csrf-security/index.hi.md",
+    "sourceHash": "2515096a2a52b3ca6c95aff831b547d2bcbb9bd6e7aeaba71dc614ce9ff94770",
+    "translationHash": "c24faf4f03aefa66d252d92cb982e70890bbb6d60d13f8aab6fcfc99ed19df2d",
+    "url": "https://kenji.blog/hi/p/cross-site-scripting-xss-csrf-security/",
+    "localBodyHash": "514728b616fef2d2efe841b397a66d6f29e7ef4bc394d6d2e7230fbcd9c04b88",
+    "httpStatus": 200,
+    "publishedBodyHash": "514728b616fef2d2efe841b397a66d6f29e7ef4bc394d6d2e7230fbcd9c04b88",
+    "status": "verified"
+  },
+  {
+    "translation": "post/cross-site-scripting-xss-csrf-security/index.fr.md",
+    "sourceHash": "2515096a2a52b3ca6c95aff831b547d2bcbb9bd6e7aeaba71dc614ce9ff94770",
+    "translationHash": "a34257fd6c2f3014cbd47bb42d9cab75acff3a6656001306469f15cf108f7dc8",
+    "url": "https://kenji.blog/fr/p/cross-site-scripting-xss-csrf-security/",
+    "localBodyHash": "7a34a2f951469e370da23b10ea2e156fcc656164d84b9d8457d5e6fe053e4400",
+    "httpStatus": 200,
+    "publishedBodyHash": "7a34a2f951469e370da23b10ea2e156fcc656164d84b9d8457d5e6fe053e4400",
+    "status": "verified"
+  },
+  {
+    "translation": "post/cross-site-scripting-xss-csrf-security/index.de.md",
+    "sourceHash": "2515096a2a52b3ca6c95aff831b547d2bcbb9bd6e7aeaba71dc614ce9ff94770",
+    "translationHash": "eb5ce70890886b33ccdc21f23ef995592da72e17f4d6e1b1ecbb1abe00718151",
+    "url": "https://kenji.blog/de/p/cross-site-scripting-xss-csrf-security/",
+    "localBodyHash": "4376e7dc8ae2779b550bf72c0adec8b99a155717cb8c3023d2ebcce8bfe861c5",
+    "httpStatus": 200,
+    "publishedBodyHash": "4376e7dc8ae2779b550bf72c0adec8b99a155717cb8c3023d2ebcce8bfe861c5",
+    "status": "verified"
+  },
+  {
+    "translation": "post/cross-site-scripting-xss-csrf-security/index.ar.md",
+    "sourceHash": "2515096a2a52b3ca6c95aff831b547d2bcbb9bd6e7aeaba71dc614ce9ff94770",
+    "translationHash": "aa0cc75fc1ff639adda4e6ac5e371a9d4c79a7b7136987143495fd60d09b441f",
+    "url": "https://kenji.blog/ar/p/cross-site-scripting-xss-csrf-security/",
+    "localBodyHash": "5ea30c6c7155be526b5b3a78d3c112ba60e9237241f0d31bcdce48e818d55433",
+    "httpStatus": 200,
+    "publishedBodyHash": "5ea30c6c7155be526b5b3a78d3c112ba60e9237241f0d31bcdce48e818d55433",
+    "status": "verified"
+  },
+  {
+    "translation": "post/cross-site-scripting-xss-csrf-security/index.ru.md",
+    "sourceHash": "2515096a2a52b3ca6c95aff831b547d2bcbb9bd6e7aeaba71dc614ce9ff94770",
+    "translationHash": "6238879a563f1c51052e8a42f28331d4f4141822d226f4565c066fc6a62cd497",
+    "url": "https://kenji.blog/ru/p/cross-site-scripting-xss-csrf-security/",
+    "localBodyHash": "78924e5c486001a2ff7435cfec28b197596ad878643e9b0d3d863b8d6414c8b6",
+    "httpStatus": 200,
+    "publishedBodyHash": "78924e5c486001a2ff7435cfec28b197596ad878643e9b0d3d863b8d6414c8b6",
+    "status": "verified"
+  },
+  {
+    "translation": "post/cross-site-scripting-xss-csrf-security/index.id.md",
+    "sourceHash": "2515096a2a52b3ca6c95aff831b547d2bcbb9bd6e7aeaba71dc614ce9ff94770",
+    "translationHash": "f393876661e83dc37993978f6baab36c61a6cdf3199e5d64817ecd26b212a765",
+    "url": "https://kenji.blog/id/p/cross-site-scripting-xss-csrf-security/",
+    "localBodyHash": "ee221f1a99d64689a12235e2e92f99f79b8dc69f308335b4476558f6b368cf4c",
+    "httpStatus": 200,
+    "publishedBodyHash": "ee221f1a99d64689a12235e2e92f99f79b8dc69f308335b4476558f6b368cf4c",
+    "status": "verified"
+  },
+  {
+    "translation": "post/cross-site-scripting-xss-csrf-security/index.th.md",
+    "sourceHash": "2515096a2a52b3ca6c95aff831b547d2bcbb9bd6e7aeaba71dc614ce9ff94770",
+    "translationHash": "71337dc4e9fca60fecf907e681d70c9e7d02cb7cf527064dd4d87338d776c523",
+    "url": "https://kenji.blog/th/p/cross-site-scripting-xss-csrf-security/",
+    "localBodyHash": "e6ea70844979d7c4ed47ecd5fda2ff2a15a2b4e3db24b03c56419c4a229ea6a8",
+    "httpStatus": 200,
+    "publishedBodyHash": "e6ea70844979d7c4ed47ecd5fda2ff2a15a2b4e3db24b03c56419c4a229ea6a8",
+    "status": "verified"
+  }
+]

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "article": "post/history-of-unicode-encoding",
+  "reviewedAt": "2026-12-28",
+  "reviewer": "Codex (AI)",
+  "source": "post/history-of-unicode-encoding/index.md",
+  "sourceHash": "481db915aefb564d6ee77fe98c73c06805d78c1ea863775a8ef31a4b6888441a",
+  "translations": {
+    "post/history-of-unicode-encoding/index.ar.md": "35ac745249a3ea8ecda1721040550f741def682074d52ff1d2dd48b83021ec95",
+    "post/history-of-unicode-encoding/index.de.md": "aa43dbdc9372ebffc88f13252403f6cf094da3d635cd1549deb52672261e7849",
+    "post/history-of-unicode-encoding/index.en.md": "5cec7e7b0321aee7c199b1065cb23357e7e70a59fdf98bfaf0e924506e4a503b",
+    "post/history-of-unicode-encoding/index.es.md": "c0ae293f79765ea320c2cb1b518bceb93a5ec209eb355d5933261921409a49f5",
+    "post/history-of-unicode-encoding/index.fr.md": "ad42603d289973446b2d9ab441b3c1e1f3c0de9066cf8e4e5fde3e13eaf3f0b2",
+    "post/history-of-unicode-encoding/index.hi.md": "7489ad10cd91d023a22bddc2b4540959469dcf17b78583bfe165ded48cfa1360",
+    "post/history-of-unicode-encoding/index.id.md": "d3fbc652ab375dad289ac1836aee751e0cb69d98a2f85930c53653af3f46e79d",
+    "post/history-of-unicode-encoding/index.ko.md": "c76f8969b2a65f02c42fca3888acf59b4c2adecc7cd88cd65a39195f5cba5902",
+    "post/history-of-unicode-encoding/index.pt.md": "a7326f94b4c057c1b3f8781f8f640daa6a61fcc8e078cf0b4cdd9ffd49b77ea7",
+    "post/history-of-unicode-encoding/index.ru.md": "3f0e4adf3f8b5f00d0b167cdac95cbd777e3aefa9ee15534abd8dddd792284e8",
+    "post/history-of-unicode-encoding/index.th.md": "2bc5a7e2cfe9773e677b680d0f179b24362e83c469a1b1189db9eea1bfebbaa0",
+    "post/history-of-unicode-encoding/index.zh-cn.md": "49ebf5a283559af20062e2a383eafadb591cba9a788703146701c579782787de",
+    "post/history-of-unicode-encoding/index.zh-tw.md": "90d42d4b8204a0cd3b7defdbe7b057674773feeb32bf79a26a79a7379fb9a16d"
+  },
+  "scope": "Targeted revalidation of the ASCII history explanation and both Mermaid diagrams across Japanese and all 13 translations; also checked current render and publication evidence against the current file hashes.",
+  "findings": [
+    "The text distinguishes the 7-bit ASCII standard (0–127) from separate 8-bit encodings that preserved those values and assigned characters to 128–255.",
+    "The first Mermaid example preserves the Shift_JIS byte sequence and Windows-1252 mojibake example.",
+    "The second diagram consistently represents U+1F468 + U+200D + U+1F33E as the farmer emoji.",
+    "All 14 local rendered editions have zero diagram and math errors. All 13 localized production routes returned HTTP 200 and their rendered article-body hashes match the sealed local output; evidence hashes match the current reviewed source and translations."
+  ],
+  "evidence": [
+    "post/history-of-unicode-encoding/render-check-mermaid-fix-2026-12-26.json",
+    "post/history-of-unicode-encoding/published-check-2026-12-26.json"
+  ],
+  "limitations": [
+    "This targeted audit does not replace the recorded full article review. Native-language editorial sign-off remains outstanding."
+  ]
+}

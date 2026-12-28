@@ -1,0 +1,506 @@
+[
+  {
+    "lang": "ar",
+    "diagrams": 2,
+    "equations": 0,
+    "mathErrors": 0,
+    "diagramErrors": 0,
+    "diagramErrorDetails": [],
+    "diagramEdgeMarkers": [
+      [
+        null,
+        "url(#mermaid-1798222669646_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222669646_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222669646_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222669705_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222669705_flowchart-v2-pointEnd)"
+      ]
+    ],
+    "duplicateIds": 0,
+    "duplicateIdValues": [],
+    "path": "ar/p/history-of-unicode-encoding/index.html",
+    "expectedDiagrams": 2,
+    "httpStatus": 200,
+    "pageErrors": []
+  },
+  {
+    "lang": "de",
+    "diagrams": 2,
+    "equations": 0,
+    "mathErrors": 0,
+    "diagramErrors": 0,
+    "diagramErrorDetails": [],
+    "diagramEdgeMarkers": [
+      [
+        null,
+        "url(#mermaid-1798222670613_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222670613_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222670613_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222670667_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222670667_flowchart-v2-pointEnd)"
+      ]
+    ],
+    "duplicateIds": 0,
+    "duplicateIdValues": [],
+    "path": "de/p/history-of-unicode-encoding/index.html",
+    "expectedDiagrams": 2,
+    "httpStatus": 200,
+    "pageErrors": []
+  },
+  {
+    "lang": "en",
+    "diagrams": 2,
+    "equations": 0,
+    "mathErrors": 0,
+    "diagramErrors": 0,
+    "diagramErrorDetails": [],
+    "diagramEdgeMarkers": [
+      [
+        null,
+        "url(#mermaid-1798222671364_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222671364_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222671364_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222671423_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222671423_flowchart-v2-pointEnd)"
+      ]
+    ],
+    "duplicateIds": 0,
+    "duplicateIdValues": [],
+    "path": "en/p/history-of-unicode-encoding/index.html",
+    "expectedDiagrams": 2,
+    "httpStatus": 200,
+    "pageErrors": []
+  },
+  {
+    "lang": "es",
+    "diagrams": 2,
+    "equations": 0,
+    "mathErrors": 0,
+    "diagramErrors": 0,
+    "diagramErrorDetails": [],
+    "diagramEdgeMarkers": [
+      [
+        null,
+        "url(#mermaid-1798222672250_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222672250_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222672250_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222672310_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222672310_flowchart-v2-pointEnd)"
+      ]
+    ],
+    "duplicateIds": 0,
+    "duplicateIdValues": [],
+    "path": "es/p/history-of-unicode-encoding/index.html",
+    "expectedDiagrams": 2,
+    "httpStatus": 200,
+    "pageErrors": []
+  },
+  {
+    "lang": "fr",
+    "diagrams": 2,
+    "equations": 0,
+    "mathErrors": 0,
+    "diagramErrors": 0,
+    "diagramErrorDetails": [],
+    "diagramEdgeMarkers": [
+      [
+        null,
+        "url(#mermaid-1798222673125_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222673125_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222673125_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222673183_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222673183_flowchart-v2-pointEnd)"
+      ]
+    ],
+    "duplicateIds": 0,
+    "duplicateIdValues": [],
+    "path": "fr/p/history-of-unicode-encoding/index.html",
+    "expectedDiagrams": 2,
+    "httpStatus": 200,
+    "pageErrors": []
+  },
+  {
+    "lang": "hi",
+    "diagrams": 2,
+    "equations": 0,
+    "mathErrors": 0,
+    "diagramErrors": 0,
+    "diagramErrorDetails": [],
+    "diagramEdgeMarkers": [
+      [
+        null,
+        "url(#mermaid-1798222674019_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222674019_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222674019_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222674072_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222674072_flowchart-v2-pointEnd)"
+      ]
+    ],
+    "duplicateIds": 0,
+    "duplicateIdValues": [],
+    "path": "hi/p/history-of-unicode-encoding/index.html",
+    "expectedDiagrams": 2,
+    "httpStatus": 200,
+    "pageErrors": []
+  },
+  {
+    "lang": "id",
+    "diagrams": 2,
+    "equations": 0,
+    "mathErrors": 0,
+    "diagramErrors": 0,
+    "diagramErrorDetails": [],
+    "diagramEdgeMarkers": [
+      [
+        null,
+        "url(#mermaid-1798222674863_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222674863_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222674863_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222674915_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222674915_flowchart-v2-pointEnd)"
+      ]
+    ],
+    "duplicateIds": 0,
+    "duplicateIdValues": [],
+    "path": "id/p/history-of-unicode-encoding/index.html",
+    "expectedDiagrams": 2,
+    "httpStatus": 200,
+    "pageErrors": []
+  },
+  {
+    "lang": "ko",
+    "diagrams": 2,
+    "equations": 0,
+    "mathErrors": 0,
+    "diagramErrors": 0,
+    "diagramErrorDetails": [],
+    "diagramEdgeMarkers": [
+      [
+        null,
+        "url(#mermaid-1798222675749_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222675749_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222675749_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222675802_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222675802_flowchart-v2-pointEnd)"
+      ]
+    ],
+    "duplicateIds": 0,
+    "duplicateIdValues": [],
+    "path": "ko/p/history-of-unicode-encoding/index.html",
+    "expectedDiagrams": 2,
+    "httpStatus": 200,
+    "pageErrors": []
+  },
+  {
+    "lang": "ja",
+    "diagrams": 2,
+    "equations": 0,
+    "mathErrors": 0,
+    "diagramErrors": 0,
+    "diagramErrorDetails": [],
+    "diagramEdgeMarkers": [
+      [
+        null,
+        "url(#mermaid-1798222676650_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222676650_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222676650_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222676705_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222676705_flowchart-v2-pointEnd)"
+      ]
+    ],
+    "duplicateIds": 0,
+    "duplicateIdValues": [],
+    "path": "p/history-of-unicode-encoding/index.html",
+    "expectedDiagrams": 2,
+    "httpStatus": 200,
+    "pageErrors": []
+  },
+  {
+    "lang": "pt",
+    "diagrams": 2,
+    "equations": 0,
+    "mathErrors": 0,
+    "diagramErrors": 0,
+    "diagramErrorDetails": [],
+    "diagramEdgeMarkers": [
+      [
+        null,
+        "url(#mermaid-1798222677472_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222677472_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222677472_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222677524_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222677524_flowchart-v2-pointEnd)"
+      ]
+    ],
+    "duplicateIds": 0,
+    "duplicateIdValues": [],
+    "path": "pt/p/history-of-unicode-encoding/index.html",
+    "expectedDiagrams": 2,
+    "httpStatus": 200,
+    "pageErrors": []
+  },
+  {
+    "lang": "ru",
+    "diagrams": 2,
+    "equations": 0,
+    "mathErrors": 0,
+    "diagramErrors": 0,
+    "diagramErrorDetails": [],
+    "diagramEdgeMarkers": [
+      [
+        null,
+        "url(#mermaid-1798222678335_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222678335_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222678335_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222678386_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222678386_flowchart-v2-pointEnd)"
+      ]
+    ],
+    "duplicateIds": 0,
+    "duplicateIdValues": [],
+    "path": "ru/p/history-of-unicode-encoding/index.html",
+    "expectedDiagrams": 2,
+    "httpStatus": 200,
+    "pageErrors": []
+  },
+  {
+    "lang": "th-TH",
+    "diagrams": 2,
+    "equations": 0,
+    "mathErrors": 0,
+    "diagramErrors": 0,
+    "diagramErrorDetails": [],
+    "diagramEdgeMarkers": [
+      [
+        null,
+        "url(#mermaid-1798222679203_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222679203_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222679203_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222679252_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222679252_flowchart-v2-pointEnd)"
+      ]
+    ],
+    "duplicateIds": 0,
+    "duplicateIdValues": [],
+    "path": "th/p/history-of-unicode-encoding/index.html",
+    "expectedDiagrams": 2,
+    "httpStatus": 200,
+    "pageErrors": []
+  },
+  {
+    "lang": "zh-cn",
+    "diagrams": 2,
+    "equations": 0,
+    "mathErrors": 0,
+    "diagramErrors": 0,
+    "diagramErrorDetails": [],
+    "diagramEdgeMarkers": [
+      [
+        null,
+        "url(#mermaid-1798222679911_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222679911_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222679911_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222679974_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222679974_flowchart-v2-pointEnd)"
+      ]
+    ],
+    "duplicateIds": 0,
+    "duplicateIdValues": [],
+    "path": "zh-cn/p/history-of-unicode-encoding/index.html",
+    "expectedDiagrams": 2,
+    "httpStatus": 200,
+    "pageErrors": []
+  },
+  {
+    "lang": "zh-tw",
+    "diagrams": 2,
+    "equations": 0,
+    "mathErrors": 0,
+    "diagramErrors": 0,
+    "diagramErrorDetails": [],
+    "diagramEdgeMarkers": [
+      [
+        null,
+        "url(#mermaid-1798222680799_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222680799_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222680799_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222680851_flowchart-v2-pointEnd)"
+      ],
+      [
+        null,
+        "url(#mermaid-1798222680851_flowchart-v2-pointEnd)"
+      ]
+    ],
+    "duplicateIds": 0,
+    "duplicateIdValues": [],
+    "path": "zh-tw/p/history-of-unicode-encoding/index.html",
+    "expectedDiagrams": 2,
+    "httpStatus": 200,
+    "pageErrors": []
+  }
+]

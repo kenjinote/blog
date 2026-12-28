@@ -23,7 +23,7 @@ ASCII used 7 bits (0 to 127) to define uppercase and lowercase alphabets, number
 
 ## 2. The Tower of Babel: The Era of Local Encodings and "Mojibake"
 
-As computers spread around the world, countries extended 7-bit ASCII to 8 bits, using the additional byte values 128 through 255, or developed their own multibyte encodings.
+As computers spread around the world, 8-bit encodings emerged that preserved the ASCII range 0–127 while assigning characters to byte values 128–255; separate multibyte encodings also developed.
 
 - **ISO-8859 series**: A group of 8-bit encodings designed for European languages (like ISO-8859-1 and Latin-1).
 - **Shift_JIS (SJIS)**: A method widely popularized in Japanese personal computers (especially MS-DOS and Windows) that mixes 1-byte characters (like half-width Katakana) and 2-byte characters (Kanji and Hiragana).
@@ -75,8 +75,8 @@ With the introduction of Emoji, Unicode evolved beyond the bounds of mere "chara
 
 ```mermaid
 graph TD
-    A["👨 (U+1F468)"] -- "+ ZWJ (U+200D) +" --> B["🌾 (U+1F33E)"]
-    B -- "Combine" --> C["👨‍🌾 (Farmer)"]
+    E_A["👨 (U+1F468)"] -- "Join with ZWJ (U+200D)" --> E_B["🌾 (U+1F33E)"]
+    E_B -- "Combine" --> E_C["👨‍🌾 (Farmer)"]
 ```
 
 ## Conclusion: A Foundation Connecting Human Knowledge to the Future
@@ -95,3 +95,4 @@ Behind the "😂" we casually send, hides the drama of these engineers' decades-
 - [Unicode Standard Annex #29: Unicode Text Segmentation](https://unicode.org/reports/tr29/)
 - [IETF RFC 3629: UTF-8](https://www.rfc-editor.org/rfc/rfc3629.html)
 - [MDN: String.length](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/length)
+- [Unicode Technical Report #17: Character Encoding Model](https://www.unicode.org/reports/tr17/)

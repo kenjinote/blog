@@ -23,7 +23,7 @@ lastmod: 2026-12-15T00:00:00+09:00
 
 ## 2. برج بابل: عصر الترميزات المحلية و"تشوه الرموز"
 
-مع انتشار الكمبيوتر، وسّعت بلدان مختلفة ASCII من 7 إلى 8 بتات باستخدام قيم البايت الإضافية من 128 إلى 255، أو طورت ترميزات خاصة متعددة البايتات.
+مع انتشار الحواسيب، ظهرت ترميزات 8 بت تحافظ على توافق نطاق ASCII من 0 إلى 127 وتُسند محارف إلى قيم البايت من 128 إلى 255، إلى جانب ترميزات مستقلة متعددة البايتات.
 
 - **عائلة ISO-8859**: مجموعة من ترميزات الـ 8 بت المصممة للغات الأوروبية (مثل ISO-8859-1 و Latin-1).
 - **Shift_JIS (SJIS)**: طريقة مستخدمة على نطاق واسع في أجهزة الكمبيوتر الشخصية اليابانية (خاصة في MS-DOS و Windows) تمزج بين أحرف البايت الواحد (مثل كاتاكانا نصف العرض) وأحرف البايت المزدوج (الكانجي والهيراغانا).
@@ -75,8 +75,8 @@ graph TD
 
 ```mermaid
 graph TD
-    A["👨 (U+1F468)"] -- "+ ZWJ (U+200D) +" --> B["🌾 (U+1F33E)"]
-    B -- "دمج" --> C["👨‍🌾 (مزارع)"]
+    E_A["👨 (U+1F468)"] -- "دمج عبر ZWJ (U+200D)" --> E_B["🌾 (U+1F33E)"]
+    E_B -- "دمج" --> E_C["👨‍🌾 (مزارع)"]
 ```
 
 ## الخاتمة: أساس يربط المعرفة البشرية بالمستقبل
@@ -95,3 +95,4 @@ graph TD
 - [Unicode Standard Annex #29: Unicode Text Segmentation](https://unicode.org/reports/tr29/)
 - [IETF RFC 3629: UTF-8](https://www.rfc-editor.org/rfc/rfc3629.html)
 - [MDN: String.length](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/length)
+- [Unicode Technical Report #17: Character Encoding Model](https://www.unicode.org/reports/tr17/)

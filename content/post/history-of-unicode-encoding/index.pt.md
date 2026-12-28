@@ -23,7 +23,7 @@ O ASCII usava 7 bits (0 a 127) para definir letras maiúsculas e minúsculas do 
 
 ## 2. A Torre de Babel: Codificações Locais e a Era do "Mojibake"
 
-À medida que os computadores se espalhavam pelo mundo, os países estenderam o ASCII de 7 bits para 8 bits, usando os valores de byte adicionais de 128 a 255, ou desenvolveram suas próprias codificações multibyte.
+À medida que os computadores se espalhavam pelo mundo, surgiram codificações de 8 bits que preservavam a faixa ASCII de 0 a 127 e atribuíam caracteres aos valores de byte de 128 a 255; também foram desenvolvidas codificações multibyte independentes.
 
 - **Série ISO-8859**: Um grupo de codificações de 8 bits projetado para línguas europeias (como ISO-8859-1 e Latin-1).
 - **Shift_JIS (SJIS)**: Um esquema amplamente difundido em PCs japoneses (especialmente MS-DOS e Windows) que misturava caracteres de 1 byte (como katakana de meia largura) e caracteres de 2 bytes (kanji e hiragana).
@@ -75,8 +75,8 @@ Com a introdução dos emojis, o Unicode foi além dos meros "caracteres", evolu
 
 ```mermaid
 graph TD
-    A["👨 (U+1F468)"] -- "+ ZWJ (U+200D) +" --> B["🌾 (U+1F33E)"]
-    B -- "Combinação" --> C["👨‍🌾 (Agricultor)"]
+    E_A["👨 (U+1F468)"] -- "Junção por ZWJ (U+200D)" --> E_B["🌾 (U+1F33E)"]
+    E_B -- "Combinação" --> E_C["👨‍🌾 (Agricultor)"]
 ```
 
 ## Conclusão: A Fundação para Conectar o Conhecimento Humano ao Futuro
@@ -95,3 +95,4 @@ Por trás do "😂" que enviamos casualmente, esconde-se o drama dessas décadas
 - [Unicode Standard Annex #29: Unicode Text Segmentation](https://unicode.org/reports/tr29/)
 - [IETF RFC 3629: UTF-8](https://www.rfc-editor.org/rfc/rfc3629.html)
 - [MDN: String.length](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/length)
+- [Unicode Technical Report #17: Character Encoding Model](https://www.unicode.org/reports/tr17/)
