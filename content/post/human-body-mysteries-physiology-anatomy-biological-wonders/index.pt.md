@@ -330,44 +330,15 @@ Nos tecidos, mais CO2 e pH mais baixo tendem a reduzir a afinidade da hemoglobin
 
 ## 6. O sistema digestório e o «segundo cérebro»: Papel do microbioma e do eixo intestino-cérebro
 
-### 6.1 Microbiota intestinal e perspectiva do holobionte
+### 6.1 Microbiota intestinal e a perspectiva do holobionte
 
-O lúmen intestinal se comunica com o ambiente externo da boca ao ânus, enquanto a mucosa forma uma fronteira com os tecidos do corpo. Para um “homem de referência” de 70 kg, uma estimativa calcula cerca de 38 trilhões de bactérias no organismo, com massa total próxima de 0,2 kg. Esses valores dependem da pessoa e do método; 100 trilhões e 1,5–2 kg não são números universais. As estimativas de espécies também variam conforme as amostras e os métodos de análise.
+O lúmen intestinal se comunica com o ambiente externo da boca ao ânus, enquanto a mucosa forma uma barreira com os tecidos do corpo. Para um “homem de referência” de 70 kg, uma estimativa calcula cerca de 38 trilhões de bactérias no corpo, com massa total próxima de 0,2 kg. Trata-se de uma estimativa para um modelo de referência específico, sujeita a variações individuais e ao método de contagem. Os números de bactérias e de células humanas são da mesma ordem de grandeza; as bactérias não são sempre muito mais numerosas.
 
-Nessa estimativa, a quantidade de bactérias está na mesma ordem de grandeza que as cerca de 30 trilhões de células humanas; elas nem sempre as superam amplamente. Catálogos de genes microbianos intestinais contêm milhões de genes, mas a comparação com genes humanos depende da definição dos catálogos e das populações amostradas. “Holobionte” é uma das estruturas conceituais de pesquisa para considerar o hospedeiro junto com seus micróbios, não uma afirmação fixa de que formem a mesma unidade funcional em toda pessoa e contexto.
+A composição da microbiota intestinal varia conforme a pessoa, a dieta, a idade, a região e o método de medição. A proporção de um filo ou gênero, por si só, não permite inferir saúde ou doença de forma universal. “Holobionte” é uma das estruturas conceituais de pesquisa que consideram o hospedeiro junto com seus micróbios; não é uma conclusão estabelecida de que formem uma única unidade funcional em todo contexto.
 
-```
-[Principais filos da microbiota intestinal e impactos fisiológicos]
+Micróbios intestinais fermentam carboidratos difíceis de digerir e produzem ácidos graxos de cadeia curta (AGCC), como acetato, propionato e butirato. Esses compostos podem ser usados no metabolismo do epitélio do cólon e também atuar como sinais por meio de receptores e da regulação gênica. O butirato é um combustível importante para o epitélio colônico, mas sua contribuição e seus efeitos variam com a dieta, as condições intestinais e a medição; não se deve presumir uma porcentagem fixa nem um benefício universal para o organismo. Muitos mecanismos, inclusive efeitos imunológicos, continuam em estudo.
 
-1. Filo Bacteroidetes:
-   - Bactérias anaeróbias estritas Gram-negativas (gêneros Bacteroides, Prevotella).
-   - Degradam polissacarídeos vegetais complexos e fibras em ácidos graxos de cadeia
-     curta (AGCC). Comumente enriquecidas em indivíduos com dietas ricas em fibras.
-
-2. Filo Firmicutes:
-   - Bactérias anaeróbias estritas Gram-positivas (Clostridium, Faecalibacterium prausnitzii,
-     Lactobacillus, Ruminococcus).
-   - Alta capacidade de colheita calórica; fundamentais produtoras de butirato, o principal
-     combustível dos colonócitos e forte indutor de células T reguladoras.
-
-3. Filo Actinobacteria:
-   - Bactérias Gram-positivas, notadamente o gênero Bifidobacterium, preponderante em lactentes.
-   - Fermentam oligossacarídeos liberando acetato e lactato, acidificando a luz intestinal
-     e bloqueando a fixação de enteropatógenos.
-
-4. Filo Proteobacteria:
-   - Anaeróbias facultativas como Escherichia coli, Salmonella e Klebsiella.
-   - Residuais no cólon sadio (<1-2%), proliferam desordenadamente durante a inflamação
-     mucosa (marcador patognomônico de disbiose).
-
-```
-
-Bactérias comensais digerem polissacarídeos resistentes às enzimas humanas, produzindo **Ácidos Graxos de Cadeia Curta (AGCC: butirato, propionato e acetato)**:
-- O **butirato** atende a cerca de 70% da demanda energética das células epiteliais do cólon e veda as junções de oclusão (claudinas e ocludinas).
-- O **propionato** viaja pela veia porta até o fígado atenuando a gliconeogênese e a síntese de lipídios.
-- O **acetato** cai na circulação geral, regulando a saciedade no hipotálamo e estimulando os hormônios intestinais GLP-1 e PYY.
-- Além disso, o butirato age como um potente **inibidor de histona desacetilases (HDAC)**, estimulando a diferenciação de células T reguladoras (Treg) e mitigando inflamações alérgicas e autoimunes.
-
+Referências: Sender et al. (2016), <https://doi.org/10.1371/journal.pbio.1002533>; visão geral de AGCC, <https://pmc.ncbi.nlm.nih.gov/articles/PMC11407412/>.
 ### 6.2 O eixo intestino-cérebro e a neuroquímica da síntese de serotonina
 
 O intestino é o único órgão periférico dotado de uma estrutura neural totalmente autônoma: o **Sistema Nervoso Entérico (SNE)**. Integrado por 100 a 500 milhões de neurônios articulados nos plexos mioentérico (Auerbach) e submucoso (Meissner) — contigente numérico comparável ao de toda a medula espinhal —, ele é frequentemente chamado de **«O Segundo Cérebro»**.

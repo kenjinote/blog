@@ -327,43 +327,15 @@ Mehr CO2 und ein niedrigerer pH-Wert senken im Gewebe tendenziell die Sauerstoff
 
 ## 6. Das Verdauungssystem und das "zweite Gehirn": Biologische Funktionen von Darmmikrobiom und Darm-Hirn-Achse
 
-### 6.1 Darmmikrobiota und die Perspektive des „Holobionten“
+### 6.1 Darmmikrobiota und die Perspektive des Holobionten
 
-Das Darmlumen ist vom Mund bis zum After mit der Außenwelt verbunden; die Schleimhaut bildet zugleich eine Grenze zum Körpergewebe. Für einen 70 kg schweren „Referenzmenschen“ schätzte eine Studie die Zahl der Bakterien im Körper auf etwa 38 Billionen und ihre Gesamtmasse auf rund 0,2 kg. Diese Werte hängen von Person und Schätzmethode ab; 100 Billionen und 1,5–2 kg sind daher keine allgemein gültigen Zahlen. Auch Schätzungen der Artenzahl variieren nach Proben und Analysemethode.
+Das Darmlumen ist vom Mund bis zum After mit der Außenwelt verbunden; die Schleimhaut bildet zugleich eine Grenze zum Körpergewebe. Für einen „Referenzmann“ mit 70 kg schätzt eine Studie die Zahl der Bakterien im Körper auf etwa 38 Billionen und ihre Gesamtmasse auf etwa 0,2 kg. Dies ist eine Schätzung für ein bestimmtes Referenzmodell und hängt von individuellen Unterschieden und Zählmethoden ab. Die Zahlen von Bakterien- und menschlichen Zellen liegen in derselben Größenordnung; Bakterien überwiegen menschliche Zellen also nicht immer deutlich.
 
-Nach dieser Schätzung liegt die Bakterienzahl in derselben Größenordnung wie die geschätzten 30 Billionen menschlichen Zellen; Bakterien übertreffen sie also nicht stets deutlich. Kataloge von Darmmikrobengenen umfassen Millionen Gene, doch das Verhältnis zu menschlichen Genen hängt von Definition und Stichprobe ab. „Holobiont“ ist ein Forschungsrahmen, der Wirt und Mikroben gemeinsam betrachtet, und keine für alle Menschen und Situationen feststehende funktionelle Einheit.
+Die Zusammensetzung der Darmmikrobiota variiert je nach Person, Ernährung, Alter, Region und Messverfahren. Aus dem relativen Anteil eines Stammes oder einer Gattung allein lassen sich Gesundheit oder Krankheit nicht allgemein ableiten. „Holobiont“ ist ein Forschungsansatz, der Wirt und Mikroorganismen gemeinsam betrachtet; er bedeutet nicht, dass beide in jedem Kontext nachweislich eine einzige funktionelle Einheit bilden.
 
-```
-[Hauptstämme des menschlichen Darmmikrobioms und ihre physiologische Bedeutung]
+Darmmikroben fermentieren schwer verdauliche Kohlenhydrate und bilden kurzkettige Fettsäuren (SCFA), darunter Acetat, Propionat und Butyrat. Diese Stoffe können im Stoffwechsel des Dickdarmepithels genutzt werden und über Rezeptoren sowie Genregulation als Signale wirken. Butyrat ist ein wichtiger Brennstoff für das Dickdarmepithel; sein Anteil und seine Wirkungen hängen jedoch von Ernährung, Darmmilieu und Messbedingungen ab. Ein fester Prozentwert oder ein universeller Nutzen für den ganzen Körper lässt sich daraus nicht ableiten. Viele Mechanismen, auch immunologische Wirkungen, werden weiter untersucht.
 
-1. Stamm Bacteroidetes:
-   - Überwiegend gramnegative obligate Anaerobier (Gattungen Bacteroides, Prevotella).
-   - Verstoffwechseln komplexe pflanzliche Polysaccharide zu kurzkettigen Fettsäuren (SCFA).
-     Häufig vermehrt bei ballaststoffreicher Ernährung.
-
-2. Stamm Firmicutes:
-   - Überwiegend grampositive obligate Anaerobier (Clostridium, Faecalibacterium prausnitzii,
-     Lactobacillus etc.).
-   - Hohe Energieausbeute aus der Nahrung; Hauptproduzenten von Butyrat (Buttersäure),
-     der wichtigsten Energiequelle für Kolonozyten und Induktor mukosaler Tregs.
-
-3. Stamm Actinobacteria:
-   - Grampositive Anaerobier, insbesondere die im Säuglingsdarm dominierende Gattung Bifidobacterium.
-   - Bilden Acetat und Laktat, senken den pH-Wert und hemmen enterale Pathogene.
-
-4. Stamm Proteobacteria:
-   - Fakultativ anaerobe Bakterien wie Escherichia coli, Salmonella und Klebsiella.
-   - Im gesunden Darm in geringer Zahl vorhanden (<1-2%), proliferieren jedoch explosionsartig
-     bei Schleimhautentzündungen (Kernelement der intestinalen Dysbiose).
-
-```
-
-Kommensale Darmbakterien fermentieren unverdauliche Ballaststoffe zu **kurzkettigen Fettsäuren (SCFA: Butyrat, Propionat, Acetat)**:
-- **Butyrat** liefert rund 70% der Energie für das Kolonepithel und stärkt die Tight Junctions (Claudine, Occludine) der Darmschleimhaut.
-- **Propionat** gelangt über die Pfortader in die Leber und dämpft dort Glukoneogenese und Cholesterinsynthese.
-- **Acetat** reguliert über den peripheren Blutkreislauf hypothalamische Appetitsignale und stimuliert die Ausschüttung von GLP-1 und PYY aus enteroendokrinen L-Zellen.
-- Darüber hinaus wirkt Butyrat als **Histon-Deacetylase-Inhibitor (HDAC-Inhibitor)** und fördert die epigenetische Differenzierung entzündungsdämpfender regulatorischer T-Zellen (Treg), wodurch Allergien und Autoimmunreaktionen unterdrückt werden.
-
+Quellen: Sender et al. (2016), <https://doi.org/10.1371/journal.pbio.1002533>; Überblick zu SCFA, <https://pmc.ncbi.nlm.nih.gov/articles/PMC11407412/>.
 ### 6.2 Die Darm-Hirn-Achse und die Neurochemie der Serotoninproduktion
 
 Der Verdauungstrakt besitzt als einziges peripheres Organ ein vollständig autonomes Nervensystem: das **enterische Nervensystem (ENS)**. Mit 100 bis 500 Millionen Neuronen in den Plexus myentericus (Auerbach) und submucosus (Meissner) besitzt der Darm ebensoviele Nervenzellen wie das gesamte Rückenmark und wird daher treffend als **"zweites Gehirn"** bezeichnet.

@@ -318,33 +318,13 @@ Di jaringan, peningkatan CO2 dan penurunan pH cenderung mengurangi afinitas hemo
 
 ### 6.1 Mikrobiota Usus dan Perspektif Holobion
 
-Lumen saluran pencernaan terhubung dengan lingkungan luar dari mulut hingga anus, sementara mukosa membentuk batas dengan jaringan tubuh. Untuk “manusia acuan” berbobot 70 kg, sebuah perkiraan menyebut sekitar 38 triliun bakteri di dalam tubuh dengan massa total sekitar 0,2 kg. Angka ini bergantung pada individu dan metode estimasi; 100 triliun bakteri dan massa 1,5–2 kg bukan nilai universal. Perkiraan jumlah spesies juga berubah menurut sampel dan metode analisis.
+Lumen usus terhubung dengan lingkungan luar dari mulut hingga anus, sementara mukosa membentuk batas dengan jaringan tubuh. Untuk “pria acuan” berbobot 70 kg, sebuah perkiraan menyebut jumlah bakteri dalam tubuh sekitar 38 triliun dengan massa total sekitar 0,2 kg. Ini adalah perkiraan untuk model acuan tertentu dan bergantung pada variasi individu serta metode penghitungan. Jumlah bakteri dan sel manusia berada pada orde besaran yang sama; bakteri tidak selalu jauh lebih banyak daripada sel manusia.
 
-Menurut perkiraan tersebut, jumlah bakteri berada pada orde yang sama dengan sekitar 30 triliun sel manusia; bakteri tidak selalu jauh lebih banyak. Katalog gen mikroba usus memuat jutaan gen, tetapi perbandingan dengan gen manusia bergantung pada definisi katalog dan populasi yang disampel. “Holobion” adalah salah satu kerangka penelitian untuk melihat inang bersama mikrobanya, bukan klaim bahwa keduanya selalu menjadi satu unit fungsional yang tetap pada setiap orang dan keadaan.
+Komposisi mikrobiota usus berbeda menurut individu, pola makan, usia, wilayah, dan metode pengukuran. Proporsi suatu filum atau genus saja tidak dapat digunakan untuk menyimpulkan kesehatan atau penyakit secara universal. “Holobion” adalah salah satu kerangka penelitian untuk mempertimbangkan inang bersama mikroba-mikrobanya; istilah ini bukan kesimpulan pasti bahwa keduanya membentuk satu unit fungsional dalam setiap konteks.
 
-```
-【Filum Utama Mikrobiota Usus dan Dampak Fisiologisnya】
+Mikroba usus memfermentasi karbohidrat yang sulit dicerna dan menghasilkan asam lemak rantai pendek (SCFA), termasuk asetat, propionat, dan butirat. Senyawa ini dapat digunakan dalam metabolisme epitel kolon dan juga bertindak sebagai sinyal melalui reseptor serta regulasi gen. Butirat merupakan bahan bakar penting bagi epitel kolon, tetapi kontribusi dan efeknya bergantung pada pola makan, kondisi usus, dan pengukuran; persentase tetap atau manfaat universal bagi seluruh tubuh tidak dapat diasumsikan. Banyak mekanisme, termasuk efek pada sistem imun, masih diteliti.
 
-1. Filum Bacteroidetes:
-   · Sebagian besar basil anaerob obligat Gram-negatif (seperti genus Bacteroides).
-   · Mengurai serat pangan kompleks dan polisakarida sulit cerna menjadi asam lemak rantai pendek (SCFA). Proporsinya cenderung lebih tinggi pada individu berpostur ramping.
-
-2. Filum Firmicutes:
-   · Sebagian besar bakteri anaerob obligat Gram-positif (Clostridium, Lactobacillus, Faecalibacterium).
-   · Sangat efisien mengekstraksi energi dari makanan. Spesies penghasil asam butirat di filum ini sangat vital untuk integritas epitel usus dan induksi sel T regulator (Treg) anti-inflamasi.
-
-3. Filum Actinobacteria:
-   · Didominasi oleh genus Bifidobacterium yang mendominasi saluran usus bayi menyusui.
-   · Menghasilkan asam asetat dan asam laktat, mengasamkan pH usus untuk mencegah kolonisasi kuman patogen berbahaya.
-
-4. Filum Proteobacteria:
-   · Mencakup Escherichia coli, Salmonella, dan bakteri patogen oportunistik lainnya.
-   · Dalam mikrobioma yang sehat proporsinya sangat sedikit (< beberapa persen); dapat meledak tidak terkendali saat ekosistem usus terganggu (Disbiosis).
-
-```
-
-Mikroba usus memfermentasi serat larut dan oligosakarida yang tidak dapat dipecah oleh enzim pencernaan manusia, memproduksi metabolit penting: **"Asam Lemak Rantai Pendek (SCFA: Short-Chain Fatty Acids, terutama butirat, propionat, dan asetat)"**. SCFA bukan sekadar sumber energi bagi sel epitel kolon (butirat menyuplai lebih dari 70% energi epitel usus besar), tetapi juga memperkokoh taut kedap seluler (tight junctions) untuk menjaga integritas sawar usus, merangsang sekresi inkretin GLP-1 untuk metabolisme glukosa, dan menghambat enzim HDAC secara epigenetik guna mendorong diferensiasi sel T regulator (Treg), mencegah autoimunitas dan alergi sistemik.
-
+Sumber: Sender et al. (2016), <https://doi.org/10.1371/journal.pbio.1002533>; tinjauan SCFA, <https://pmc.ncbi.nlm.nih.gov/articles/PMC11407412/>.
 ### 6.2 Sumbu Otak-Usus (Gut-Brain Axis) dan Neurokimia Produksi Serotonin
 
 Dalam perkembangan embriologi awal, diferensiasi pleksus saraf pada usus primitif terbentuk bahkan sebelum pematangan jaringan otak pusat. Dinding saluran cerna dipenuhi oleh 100 juta hingga 500 juta neuron—jumlah yang sebanding dengan jumlah neuron di seluruh sumsum tulang belakang. Oleh karena itu, sistem saraf enterik dijuluki sebagai **"Otak Kedua (The Second Brain / Enteric Nervous System ENS)"**.

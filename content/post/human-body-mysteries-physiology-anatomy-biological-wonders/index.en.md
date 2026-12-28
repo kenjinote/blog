@@ -323,42 +323,13 @@ In tissues, higher CO2 and lower pH tend to reduce hemoglobin’s oxygen affinit
 
 ### 6.1 Gut Microbiota and the Holobiont Perspective
 
-The gut lumen connects to the outside environment from mouth to anus, while the mucosa forms a boundary with body tissues. For a 70-kg “reference man,” one estimate puts the number of bacteria in the body at about 38 trillion and their total mass at about 0.2 kg. These estimates depend on the person and method, so 100 trillion bacteria and 1.5–2 kg are not universal values. Species counts also vary with sampling and analysis methods.
+The gut lumen connects to the outside environment from mouth to anus, while the mucosa forms a boundary with body tissues. For a 70 kg “reference man,” one estimate puts the number of bacteria in the body at about 38 trillion and their total mass at about 0.2 kg. This is an estimate for a particular reference model and depends on individual variation and counting methods. Bacterial and human-cell counts are of the same order of magnitude; bacteria do not always greatly outnumber human cells.
 
-Under this estimate, bacterial cells are of the same order as the roughly 30 trillion human cells; they do not always greatly outnumber them. Gut microbial gene catalogs contain millions of genes, but comparisons with human genes depend on how catalogs and sampled populations are defined. “Holobiont” is one research framework for considering a host together with its microbes, not a fixed claim that they form the same functional unit in every person or context.
+Gut microbiota composition varies with the person, diet, age, geography, and measurement method. The relative abundance of a phylum or genus alone cannot be used to infer health or disease universally. “Holobiont” is one research framework for considering a host together with its microbes; it is not a settled conclusion that they form one functional unit in every context.
 
-```
-[Major Phyla of the Human Gut Microbiota and Physiological Impacts]
+Gut microbes ferment carbohydrates that are difficult to digest and produce short-chain fatty acids (SCFAs), including acetate, propionate, and butyrate. These compounds can be used in colonic epithelial metabolism and can also act as signals through receptors and gene regulation. Butyrate is an important fuel for colonic epithelium, but its contribution and effects vary with diet, gut conditions, and measurement; a fixed percentage or universal whole-body benefit should not be assumed. Many mechanisms, including immune effects, remain under study.
 
-1. Phylum Bacteroidetes:
-   - Predominantly Gram-negative obligate anaerobes (e.g., genus Bacteroides, Prevotella).
-   - Specialize in fermenting complex plant polysaccharides and dietary fibers into short-chain
-     fatty acids (SCFAs). Typically enriched in individuals consuming high-fiber diets.
-
-2. Phylum Firmicutes:
-   - Predominantly Gram-positive obligate anaerobes (e.g., Clostridium, Faecalibacterium prausnitzii,
-     Lactobacillus, Ruminococcus).
-   - Highly efficient at dietary energy harvest; key producers of Butyrate, an essential fuel
-     for colonocytes and a potent inducer of mucosal regulatory T cells (Tregs).
-
-3. Phylum Actinobacteria:
-   - Gram-positive anaerobes, most notably the genus Bifidobacterium, which dominates the infant gut.
-   - Ferment oligosaccharides to yield acetate and lactate, lowering luminal pH and inhibiting
-     the colonization of enteropathogens.
-
-4. Phylum Proteobacteria:
-   - Facultative anaerobes including Escherichia coli, Salmonella, and Klebsiella.
-   - Represent a minor fraction (<1-2%) in a healthy intestine, but bloom dramatically during mucosal
-     inflammation, serving as a signature biomarker of gut dysbiosis.
-
-```
-
-Commensal gut bacteria ferment non-digestible dietary fibers and resistant starches that escape human digestive enzymes, yielding **Short-Chain Fatty Acids (SCFAs: butyrate, propionate, and acetate)**. These SCFAs are pivotal physiological signaling molecules:
-- **Butyrate** supplies approximately 70% of the baseline metabolic energy consumed by the colonic epithelium and reinforces mucosal tight-junction integrity (claudins, occludins).
-- **Propionate** travels through the portal vein to the liver, inhibiting hepatic gluconeogenesis and lipogenesis.
-- **Acetate** enters peripheral circulation, modulating appetite signaling via hypothalamic pathways and stimulating the release of glucagon-like peptide-1 (GLP-1) and peptide YY (PYY) from enteroendocrine L-cells.
-- Crucially, butyrate acts as an epigenetic **histone deacetylase (HDAC) inhibitor**, inducing Foxp3 expression to promote the differentiation of peripheral regulatory T cells (Tregs), thereby suppressing systemic allergic responses and autoimmune pathology.
-
+References: Sender et al. (2016), <https://doi.org/10.1371/journal.pbio.1002533>; SCFA overview, <https://pmc.ncbi.nlm.nih.gov/articles/PMC11407412/>.
 ### 6.2 The Gut-Brain Axis and Neurochemistry of Serotonin Production
 
 The human digestive tract is the only peripheral organ equipped with an autonomous intrinsic nervous system: the **Enteric Nervous System (ENS)**. Comprising between 100 million and 500 million neurons organized into the myenteric (Auerbach's) and submucosal (Meissner's) plexuses—a neural complement rivaling the entire spinal cord—the gut is widely designated **"The Second Brain."**

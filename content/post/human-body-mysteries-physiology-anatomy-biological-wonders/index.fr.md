@@ -331,42 +331,13 @@ Dans les tissus, davantage de CO2 et un pH plus bas tendent à réduire l’affi
 
 ### 6.1 Microbiote intestinal et perspective de l’holobionte
 
-La lumière intestinale communique avec l’extérieur de la bouche à l’anus, tandis que la muqueuse forme une interface avec les tissus de l’organisme. Pour un « homme de référence » de 70 kg, une estimation situe les bactéries du corps autour de 38 billions et leur masse totale à environ 0,2 kg. Ces valeurs dépendent de la personne et de la méthode ; 100 billions et 1,5–2 kg ne sont donc pas des chiffres universels. Les estimations du nombre d’espèces varient aussi selon les échantillons et les analyses.
+La lumière intestinale communique avec l’extérieur de la bouche à l’anus, tandis que la muqueuse forme une limite avec les tissus de l’organisme. Pour un « homme de référence » de 70 kg, une estimation évalue à environ 38 000 milliards le nombre de bactéries dans le corps et à environ 0,2 kg leur masse totale. Il s’agit d’une estimation pour un modèle de référence précis, qui dépend des variations individuelles et des méthodes de comptage. Les nombres de bactéries et de cellules humaines sont du même ordre de grandeur ; les bactéries ne dépassent donc pas toujours largement les cellules humaines.
 
-Selon cette estimation, le nombre de bactéries est du même ordre que celui des quelque 30 billions de cellules humaines ; il ne lui est pas toujours largement supérieur. Les catalogues de gènes microbiens intestinaux comptent des millions de gènes, mais la comparaison avec les gènes humains dépend de la définition des catalogues et des populations échantillonnées. « Holobionte » est un cadre de recherche qui considère ensemble l’hôte et ses microbes, et non l’affirmation d’une même unité fonctionnelle dans toutes les personnes et situations.
+La composition du microbiote intestinal varie selon les personnes, l’alimentation, l’âge, la région et la méthode de mesure. La proportion d’un phylum ou d’un genre ne permet pas, à elle seule, de déduire universellement l’état de santé ou une maladie. « Holobionte » est un cadre de recherche qui considère ensemble l’hôte et ses microbes ; ce terme n’établit pas qu’ils forment une seule unité fonctionnelle dans tous les contextes.
 
-```
-[Principaux embranchements du microbiote intestinal et impacts physiologiques]
+Les microbes intestinaux fermentent des glucides difficiles à digérer et produisent des acides gras à chaîne courte (AGCC), dont l’acétate, le propionate et le butyrate. Ces composés peuvent contribuer au métabolisme de l’épithélium colique et agir comme signaux par l’intermédiaire de récepteurs et de la régulation des gènes. Le butyrate est un carburant important de l’épithélium du côlon, mais sa contribution et ses effets varient selon l’alimentation, l’environnement intestinal et les méthodes de mesure ; aucun pourcentage fixe ni bénéfice universel pour tout l’organisme ne doit être supposé. De nombreux mécanismes, notamment immunitaires, restent à l’étude.
 
-1. Phylum Bacteroidetes :
-   - Bactéries anaérobies strictes à Gram négatif (genres Bacteroides, Prevotella).
-   - Dégradent les polysaccharides végétaux et fibres alimentaires en acides gras à chaîne
-     courte (AGCC). Prédominent souvent chez les sujets consommant beaucoup de fibres.
-
-2. Phylum Firmicutes :
-   - Bactéries anaérobies strictes à Gram positif (Clostridium, Faecalibacterium prausnitzii,
-     Lactobacillus, Ruminococcus).
-   - Extraction calorique très efficace ; producteurs majeurs de butyrate, carburant primordial
-     des colonocytes et inducteur de lymphocytes T régulateurs.
-
-3. Phylum Actinobacteria :
-   - Bactéries à Gram positif, notamment le genre Bifidobacterium dominant chez le nourrisson.
-   - Fermentent les oligosaccharides en acétate et lactate, acidifiant le côlon pour refouler
-     les pathogènes entériques.
-
-4. Phylum Proteobacteria :
-   - Anaérobies facultatives (Escherichia coli, Salmonella, Klebsiella).
-   - Minoritaires chez l'adulte sain (<1-2 %), mais proliférant massivement lors des états
-     inflammatoires intestinaux (marqueur clé de la dysbiose).
-
-```
-
-Les bactéries commensales fermentent les fibres alimentaires indigestibles pour former des **acides gras à chaîne courte (AGCC : butyrate, propionate, acétate)** :
-- Le **butyrate** comble près de 70 % des besoins énergétiques de l'épithélium colique et fortifie les jonctions serrées (claudines, occludines).
-- Le **propionate** est capté par le foie pour juguler la néoglucogenèse et la synthèse des lipides.
-- L'**acétate** circule dans tout l'organisme, agissant sur les récepteurs hypothalamiques de l'appétit et favorisant la libération d'incrétines (GLP-1, PYY).
-- De plus, le butyrate agit comme un puissant **inhibiteur des histones désacétylases (HDAC)**, induisant la différenciation des lymphocytes T régulateurs (Treg) pour endiguer les allergies et l'auto-immunité.
-
+Références : Sender et al. (2016), <https://doi.org/10.1371/journal.pbio.1002533> ; aperçu des AGCC, <https://pmc.ncbi.nlm.nih.gov/articles/PMC11407412/>.
 ### 6.2 L'axe intestin-cerveau et la neurochimie de la synthèse de sérotonine
 
 Le tractus intestinal est le seul organe périphérique doté de son propre système nerveux autonome : le **système nerveux entérique (SNE)**. Rassemblant de 100 à 500 millions de neurones au sein des plexus myentérique (Auerbach) et sous-muqueux (Meissner) — autant que dans toute la moelle épinière —, il mérite pleinement son appellation de **« deuxième cerveau »**.
