@@ -215,9 +215,9 @@ O organismo humano subsiste cercado por incontáveis microrganismos oportunistas
 
 ### 3.2 Recombinação somática V(D)J e a teoria da seleção clonal
 
-A capacidade mais formidável da imunidade adquirida consiste em produzir anticorpos e receptores sob medida com afinidade química para praticamente qualquer configuração molecular concebível — englobando compostos sintéticos e cepas virais mutantes que nunca haviam surgido no planeta.
+Uma característica central da imunidade adaptativa é a diversidade de seus receptores de antígeno. A recombinação V(D)J e outros processos geram linfócitos com receptores diferentes. Quando um antígeno aparece, os clones cujos receptores se ligam a ele podem ser selecionados e expandidos. O repertório pode incluir receptores para estruturas moleculares ainda não encontradas, mas uma resposta madura de anticorpos exige ativação e proliferação celular; ela não surge instantaneamente.
 
-Entretanto, o genoma humano dispõe de apenas cerca de 20.000 genes codificadores de proteínas. Como essa biblioteca restrita é capaz de forjar um repertório imunitário apto a discriminar mais de $10^{11}$ (cem bilhões) de antígenos diferentes? Esse mistério foi solucionado por **Susumu Tonegawa**, que elucidou o mecanismo da **recombinação somática de genes V(D)J** (Prêmio Nobel de Fisiologia ou Medicina de 1987).
+O genoma humano contém apenas cerca de 20.000 genes codificadores de proteínas, mas a diversidade de receptores não se limita a um receptor por gene. A recombinação V(D)J, a diversidade juncional e o pareamento de cadeias pesadas e leves ampliam o repertório. Susumu Tonegawa esclareceu o papel da recombinação somática V(D)J na diversidade dos anticorpos e recebeu o Prêmio Nobel de Fisiologia ou Medicina em 1987.
 
 ```
 [Recombinação somática V(D)J demonstrada por Susumu Tonegawa]
@@ -232,16 +232,15 @@ DNA recombinado do linfócito B maduro:
         ▲
         └── Diversidade juncional: Inserção aleatória de nucleotídeos N (pela TdT)
             e deleções, seguidas da hipermutação somática nos centros germinativos
-            ──> Repertório astronômico (>10^11 a 10^14 anticorpos distintos)!
 ```
 
-As regiões variáveis dos anticorpos encontram-se fragmentadas no genoma em segmentos V (Variável), D (Diversidade) e J (Junção). Durante a maturação dos linfócitos na medula óssea, as endonucleases **RAG-1 e RAG-2** clivam e reúnem esses pedaços aleatoriamente. Para além disso, a enzima TdT injeta nucleotídeos avulsos nas junções de corte, elevando exponencialmente a diversidade combinatória. Em vigência de resposta imune, a hipermutação somática nos centros germinativos acelera a taxa de mutação em um milhão de vezes, permitindo a seleção por afinidade de anticorpos com atração picomolar.
+As regiões variáveis dos anticorpos são montadas quando segmentos gênicos V, D e J se reorganizam em células B em desenvolvimento. A adição e a remoção de nucleotídeos nas junções criam diversidade juncional adicional. Esses mecanismos geram um repertório muito amplo, porém finito. Após a ativação das células B, a hipermutação somática acrescenta novas variantes, algumas selecionadas por se ligarem melhor ao antígeno.
 
 Conforme estabelecido pela **Teoria da Seleção Clonal** de Frank Macfarlane Burnet, nosso corpo não desenha um anticorpo adotando o antígeno invasor como molde. Em vez disso, ele dispõe previamente de uma vasta coleção de clones linfocitários; ao adentrar, o antígeno liga-se ao clone preexistente cujo receptor é complementar, deflagrando sua proliferação clonal explosiva e a secreção massiva de anticorpos.
 
 ### 3.3 Estabelecimento da autotolerância: Educação tímica e células T reguladoras (Treg)
 
-A criação aleatória de receptores hipervariáveis acarreta o risco inevitável de gerar células com forte avidez por constituintes do próprio corpo (autoantígenos). Como o organismo evita a autodestruição autoimune?
+Como o rearranjo dos genes dos receptores contém elementos aleatórios, alguns linfócitos podem reagir a autoantígenos. Como o organismo impede que essas células ataquem seus próprios tecidos?
 
 O corpo impõe uma rigorosa triagem no **Timo**, órgão bilobulado localizado atrás do osso esterno, em um processo conhecido como **educação tímica**.
 

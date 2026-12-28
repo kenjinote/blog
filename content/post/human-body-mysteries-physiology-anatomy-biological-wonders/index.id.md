@@ -202,9 +202,9 @@ Tubuh manusia hidup di tengah lautan mikroorganisme patogen eksternal yang tak t
 
 ### 3.2 Rekombinasi Genetik (Rekombinasi V(D)J) dan Teori Seleksi Klonal
 
-Karakteristik paling mencengangkan dari imunitas adaptif adalah kemampuannya: **"Mampu merakit antibodi dan reseptor sel T yang sangat spesifik dan presisi tinggi secara instan terhadap molekul kimia sintetis buatan atau mutasi virus baru yang belum pernah ada sebelumnya dalam sejarah evolusi bumi."**
+Salah satu ciri utama imunitas adaptif adalah keragaman reseptor antigennya. Rekombinasi V(D)J dan proses lain menghasilkan limfosit dengan reseptor yang beragam. Setelah antigen hadir, klon yang reseptornya mengikat antigen tersebut dapat terseleksi dan berkembang biak. Repertoar ini dapat mencakup reseptor bagi struktur molekul yang belum pernah ditemui, tetapi respons antibodi matang memerlukan aktivasi dan proliferasi sel; respons itu tidak muncul seketika.
 
-Genom manusia hanya memiliki sekitar 20.000 gen pengode protein. Kendati demikian, sistem imun sanggup menghasilkan lebih dari 10^11 hingga 10^14 variasi reseptor pengenal antigen yang berbeda. Ilmuwan Jepang **Susumu Tonegawa** memecahkan paradoks matematika genetik ini melalui penemuannya tentang **"Rekombinasi Genetik V(D)J (Somatic Recombination)"** yang dianugerahi Hadiah Nobel Fisiologi atau Kedokteran tahun 1987.
+Genom manusia hanya memiliki sekitar 20.000 gen pengode protein, tetapi keragaman reseptor tidak terbatas pada satu reseptor per gen. Rekombinasi V(D)J, keragaman pada sambungan, serta pasangan rantai berat dan ringan memperluas repertoar. Susumu Tonegawa menjelaskan peran rekombinasi V(D)J somatik dalam keragaman antibodi dan menerima Hadiah Nobel Fisiologi atau Kedokteran pada 1987.
 
 ```
 【Rekombinasi Gen V(D)J yang Diungkap oleh Susumu Tonegawa】
@@ -219,16 +219,15 @@ DNA Sel B Matang Terekombinasi:
         ▲
         └─ Penyisipan & delesi nukleotida acak pada titik sambungan (Junctional Diversity)
            serta Hipermutasi Somatik (Somatic Hypermutation) di germinal center
-           ──> Menghasilkan repertoar variabel antibodi 10^11 hingga 10^14 struktur!
 ```
 
-Gen yang mengodekan wilayah variabel pengikat antigen antibodi tersusun terpisah-pisah di dalam DNA kromosom sebagai segmen "V (Variable)", "D (Diversity)", dan "J (Joining)". Selama pematangan limfosit, kompleks enzim rekombinase RAG1 dan RAG2 memotong dan menyambung segmen-segmen DNA yang terpisah ini secara acak dan permanen. Pada sambungan antarfragmen, enzim transferase menambahkan atau memangkas nukleotida secara acak (junctional diversity), menciptakan kombinasi struktural yang tak terhingga secara matematis.
+Bagian variabel antibodi tersusun ketika segmen gen V, D, dan J mengalami penataan ulang pada sel B yang berkembang. Penambahan dan penghapusan nukleotida di titik sambungan menambah keragaman sambungan. Mekanisme ini menghasilkan repertoar yang sangat besar, tetapi terbatas. Setelah sel B diaktifkan, hipermutasi somatik menambah varian; sebagian dipilih karena berikatan lebih kuat dengan antigen.
 
 Sesuai dengan **"Teori Seleksi Klonal (Clonal Selection Theory)"** yang dirumuskan oleh ahli imunologi Australia Frank Macfarlane Burnet: dari kumpulan limfosit berkeragaman masif yang telah disiapkan sebelumnya dalam tubuh, hanya satu klon spesifik yang reseptornya secara kebetulan cocok dengan antigen penyerbu yang akan terpilih, dipicu untuk berproliferasi secara eksplosif (ekspansi klonal), dan memproduksi antibodi spesifik secara masif ke peredaran darah.
 
 ### 3.3 Pembentukan Toleransi Diri: Edukasi Timus dan Sel T Regulator (Treg)
 
-Menghasilkan variasi reseptor antigen tanpa batas secara acak berarti pasti melahirkan limfosit berbahaya yang mengenali dan menyerang komponen tubuh sendiri (autoantigen). Mengapa tubuh kita tidak menghancurkan dirinya sendiri?
+Karena penataan ulang gen reseptor melibatkan unsur acak, beberapa limfosit dapat bereaksi terhadap antigen diri. Bagaimana tubuh mencegah sel-sel tersebut menyerang jaringannya sendiri?
 
 Di dalam organ **"Timus (Thymus)"** yang terletak di belakang tulang dada, diselenggarakan proses penyaringan dan seleksi yang paling kejam dalam biologi (edukasi timus):
 

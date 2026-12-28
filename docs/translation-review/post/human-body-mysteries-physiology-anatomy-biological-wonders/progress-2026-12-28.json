@@ -5,21 +5,23 @@
   "reviewedAt": "2026-12-28",
   "reviewer": "Codex (AI)",
   "sourceLocale": "ja",
-  "scope": "Structural inventory of the Japanese source and 12 translations; checked section and diagram counts, then compared the neuron-count claim and DMN energy attribution across editions against the Japanese source and cited primary studies. This is not a full article translation review.",
-  "sourceHash": "7063ba4dbd2b1e0040b416a3cb2df675ae028d1456f082e952fa53081137f895",
-  "englishTranslationHash": "daf182bec683bdbe082bf1de62d7f6f1e7f3eb80c7d8950d72a8c85a9afee8a3",
+  "scope": "Structural inventory of the Japanese source and 12 translations; made targeted cross-locale corrections to neuron count, DMN energy attribution, immune shutdown timeline, V(D)J receptor diversity, and self-reactivity. Full article meaning, terminology, scientific claims, diagrams, and links remain under review.",
+  "sourceHash": "20905e3599a4277f64b05dab80b60ae6dc3e1f66d6acda2b5eae80310bf878b5",
+  "englishTranslationHash": "e9c5a1ea9e4eca4082a7c43447a555c7ba32857b107a6a3680ffc957f0db44b1",
   "findings": [
     "All 13 editions have 25 headings and 16 text-diagram blocks.",
     "The English section heading said 860 billion neurons while its paragraph and Japanese source said about 86 billion. Corrected the heading to 86 billion.",
     "The English opening claim said adult human brain; the Japanese source specifies adult male. Corrected the English wording to adult male brain.",
     "All editions had a diagram attributing 60–80% of the brain energy budget to the DMN. Removed that attribution across the Japanese source and 12 translations. The estimate in Raichle and Snyder concerns brain-wide energy used to support neuronal communication, while a PET-fMRI study cautions that task-negative DMN BOLD responses do not imply corresponding metabolic decreases.",
-    "Removed the unsupported deterministic claim that a seconds-long immune-system shutdown would cause death within days from the Japanese source and all 12 translations. CDC describes primary immunodeficiencies as more than 400 conditions with widely varying severity and infection risk, supporting a qualified account rather than a universal timeline."
+    "Removed the unsupported deterministic claim that a seconds-long immune-system shutdown would cause death within days from the Japanese source and all 12 translations. CDC describes primary immunodeficiencies as more than 400 conditions with widely varying severity and infection risk, supporting a qualified account rather than a universal timeline.",
+    "Rewrote section 3.2 in the Japanese source and all 12 translations to distinguish receptor specificities from antigens, describe clone selection/expansion, and avoid implying that a mature antibody response is immediate. Removed the unsupported 10^11–10^14 count from the diagram. Rewrote the V(D)J mechanism as very large but finite, and clarified that random rearrangement can produce self-reactive lymphocytes. Reference: NCBI Bookshelf, The Generation of Diversity in Immunoglobulins."
   ],
   "sources": [
     "https://doi.org/10.1002/cne.21974",
     "https://doi.org/10.1016/j.neuroimage.2007.02.041",
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC8271663/",
-    "https://www.cdc.gov/primary-immunodeficiency/about/"
+    "https://www.cdc.gov/primary-immunodeficiency/about/",
+    "https://www.ncbi.nlm.nih.gov/books/NBK27140/"
   ],
   "remaining": [
     "Read and compare the complete source and all 12 translations for meaning and omissions.",
@@ -34,17 +36,17 @@
     "The latest full-site Hugo build failed after about 10 minutes on template timeouts in related-content and article-list rendering."
   ],
   "translationHashes": {
-    "ar": "1c28a0ef6b271f58798ba6b7812572a94cfb6d9044493bd1cbc34217c91621a0",
-    "de": "02bcfce2531c46816b99bbceab109decfc681965fec8180450acd99c46fbc51d",
-    "en": "daf182bec683bdbe082bf1de62d7f6f1e7f3eb80c7d8950d72a8c85a9afee8a3",
-    "es": "5f527856b52b31b5e32303dc2a18e16902fa76f42c0e0c418797de17b27feeb4",
-    "fr": "eeaa5ae2f827220fad34e9641c29fa73349c07ce16cbd1560bb314f218cd8138",
-    "hi": "fb08c6550dc88deccc7e25c8809fa21a5973f7b96c19bac2810bed037f4aa8c3",
-    "id": "c6dc4d857fc7ee4f6e506cb8ca69bd457263557a654e99c209d69957241b609e",
-    "ko": "726b47a2c01b7d0a225e3760e2afee9ffcdcf329142464436d51e3b94807e37b",
-    "pt": "e4435f490606649a6e9d5583f3f05f98d03820f8aa4f6d83535eaca488eb511c",
-    "ru": "6862a074bd74d20c59dd1c0e05f167de64cfd4298e0a55ddd03876020dc232a1",
-    "zh-cn": "8a32d50384938d6bc1839b072f9dd15a7d287072ce3fe6b8652a6441496db573",
-    "zh-tw": "de5121f74f7155a98555159b1e85cf3c3fd19b9334c9d17b7efbda2b9f71508d"
+    "ar": "2de01d31e46cf3bf70a3abac1d855c1bf678195d928d05398a0035353cee99f3",
+    "de": "47812402034ee654ab7186e9198a8c5cc00e3a0c8e6f8557900363f6316ea80b",
+    "en": "e9c5a1ea9e4eca4082a7c43447a555c7ba32857b107a6a3680ffc957f0db44b1",
+    "es": "e1532b417ddde142dffd26de39d8dc6491795ec462096e4efc8b41e69e61b53a",
+    "fr": "e55585096b1a536caed8a977120d201f6f9ff7651141eb1bf34bdb72d6fd5c2f",
+    "hi": "cde73c06ac6f7189886ee5801b36387ce813abe3a06125888ccd56c64502d012",
+    "id": "4d58172feb5b12a9965991dd68661f6d1cda4f9aecdeb1dd108e5ec6c72750ec",
+    "ko": "458c20f17efb96d8403c8518d9d8bdd14ed83f1f3e47361b6594f2f4224a0c62",
+    "pt": "d67cef1e9a9391937d7dfbf1a76d07d1eda0daab8cfeff2e7ca098437cf17166",
+    "ru": "abfec69947d25879156129dc049cf63e7da10cda1f0a9c37787e37f77dae1225",
+    "zh-cn": "71eb5e63a84b6e165c39fb2f83c0ab9b2e66a07d51ccaba1344d33273e204747",
+    "zh-tw": "33aa0d328b1f560b533da658d8202a2b7ae256278b90403d264344f4d407f5ce"
   }
 }

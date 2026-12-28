@@ -213,9 +213,9 @@ Der menschliche Körper existiert in einer Umwelt, die von Myriaden potenzieller
 
 ### 3.2 V(D)J-Rekombination und die Klonselektionstheorie
 
-Die bemerkenswerteste Eigenschaft des adaptiven Immunsystems liegt darin, dass es hochspezifische Antikörper und Rezeptoren gegen praktisch jede erdenkliche molekulare Struktur formen kann – einschließlich synthetischer Chemikalien und mutierter Viren, die in der Evolutionsgeschichte der Erde noch nie existiert haben.
+Ein zentrales Merkmal der adaptiven Immunität ist die Vielfalt ihrer Antigenrezeptoren. Durch V(D)J-Rekombination und weitere Prozesse entstehen Lymphozyten mit unterschiedlichen Rezeptoren. Nach dem Kontakt mit einem Antigen können passende Klone ausgewählt und vermehrt werden. Das Repertoire kann auch Rezeptoren für zuvor unbekannte Molekülstrukturen enthalten; eine ausgereifte Antikörperantwort erfordert jedoch Zellaktivierung und Vermehrung und entsteht nicht sofort.
 
-Das menschliche Genom besitzt jedoch lediglich etwa 20.000 proteincodierende Gene. Wie kann dieser begrenzte Bauplan eine Rezeptorvielfalt hervorbringen, die über $10^{11}$ (hundert Milliarden) verschiedene Antigene hochspezifisch bindet? Dieses biologische Rätsel löste **Susumu Tonegawa** mit der Entdeckung der **somatischen V(D)J-Rekombination** (Nobelpreis für Physiologie oder Medizin 1987).
+Das menschliche Genom enthält nur etwa 20.000 proteincodierende Gene, doch die Rezeptorvielfalt ist nicht auf einen Rezeptor pro Gen beschränkt. V(D)J-Rekombination, junctionale Diversität und die Paarung schwerer und leichter Ketten erweitern das Repertoire. Susumu Tonegawa klärte die Rolle der somatischen V(D)J-Rekombination bei der Antikörpervielfalt auf und erhielt dafür 1987 den Nobelpreis für Physiologie oder Medizin.
 
 ```
 [V(D)J-Rekombination nach Susumu Tonegawa (somatische Genumlagerung)]
@@ -230,16 +230,15 @@ Umgelagerte funktionelle B-Zell-DNA:
         ▲
         └── Verknüpfungsdiversität: Zufällige Hinzufügung (N-Nukleotide via TdT)
             und Deletion von Nukleotiden, gefolgt von somatischer Hypermutation
-            ──> Astronomische Antikörpervielfalt (10^11 bis 10^14 Varianten)!
 ```
 
-Die variablen Regionen der Antikörper liegen in der Keimbahn als getrennte Gensegmente vor: V- (Variable), D- (Diversity) und J-Segmente (Joining). Während der B-Zell-Reifung im Knochenmark schneiden die Enzyme **RAG-1 und RAG-2** diese Segmente heraus und fügen sie irreversibel zusammen. Durch die ungenaue Verknüpfung und das zufällige Einfügen zusätzlicher Nukleotide durch das Enzym TdT entsteht eine gewaltige Verknüpfungsdiversität. Bei einer Immunantwort sorgt die somatische Hypermutation in den Keimzentren für eine millionenfach erhöhte Mutationsrate, wodurch Antikörper mit pikomolarer Bindungsaffinität selektiert werden (Affinitätsreifung).
+Variable Antikörperregionen entstehen, wenn sich V-, D- und J-Gensegmente in sich entwickelnden B-Zellen neu anordnen. Das Hinzufügen und Entfernen von Nukleotiden an den Verbindungsstellen erzeugt zusätzliche junctionale Diversität. So entsteht ein sehr großes, aber endliches Repertoire. Nach der Aktivierung von B-Zellen schafft die somatische Hypermutation weitere Varianten; einige werden wegen ihrer stärkeren Antigenbindung ausgewählt.
 
 Entsprechend der von Frank Macfarlane Burnet postulierten **Klonselektionstheorie** bildet der Körper Antikörper nicht nach dem Bauplan des Antigens, sondern wählt aus einem riesigen Repertoire vorgefertigter Lymphozytenklone exakt jenen aus, dessen Rezeptor zufällig zum Antigen passt, und stimuliert diesen zu massiver klonaler Vermehrung.
 
 ### 3.3 Etablierung der Selbsttoleranz: Thymus-Ausbildung und regulatorische T-Zellen (Treg)
 
-Die zufallsgesteuerte Generierung von Antigenrezeptoren erzeugt zwangsläufig Klone, die körpereigene Strukturen (Selbstantigene) erkennen und attackieren würden. Wie verhindert der Körper tödliche Autoimmunreaktionen?
+Da die Umlagerung der Rezeptorgene teilweise zufällig erfolgt, können auch Lymphozyten entstehen, die auf Selbstantigene reagieren. Wie verhindert der Körper, dass sie eigenes Gewebe angreifen?
 
 Im **Thymus**, einem hinter dem Brustbein gelegenen lymphatischen Organ, unterliegen heranreifende T-Zellen einer extrem rigiden Selektion (**Thymus-Ausbildung**).
 

@@ -215,9 +215,9 @@ El cuerpo humano sobrevive inmerso en un entorno repleto de patógenos microscó
 
 ### 3.2 Recombinación somática V(D)J y la teoría de la selección clonal
 
-El logro más extraordinario de la inmunidad adaptativa es su pericia para diseñar anticuerpos y receptores con afinidades extremas hacia cualquier estructura molecular imaginable —incluso ante sustancias químicas artificiales o virus mutantes jamás vistos en la historia evolutiva del planeta.
+Una característica clave de la inmunidad adaptativa es la diversidad de sus receptores de antígeno. La recombinación V(D)J y otros procesos generan linfocitos con distintos receptores. Cuando aparece un antígeno, pueden seleccionarse y expandirse los clones cuyos receptores se unen a él. El repertorio puede incluir receptores para estructuras moleculares nunca encontradas, pero una respuesta madura de anticuerpos requiere activación y proliferación celular; no aparece al instante.
 
-El genoma humano posee únicamente alrededor de 20.000 genes codificantes de proteínas. ¿Cómo engendra este modesto repertorio una diversidad receptora capaz de reconocer más de $10^{11}$ (cien mil millones) de determinantes antigénicos diferentes? Esta paradoja fue dilucidada por **Susumu Tonegawa** al desentrañar el mecanismo de la **recombinación somática V(D)J** (Premio Nobel de Fisiología o Medicina en 1987).
+El genoma humano contiene solo unos 20.000 genes codificantes de proteínas, pero la diversidad de receptores no se limita a uno por gen. La recombinación V(D)J, la diversidad de unión y el emparejamiento de cadenas pesadas y ligeras amplían el repertorio. Susumu Tonegawa esclareció el papel de la recombinación somática V(D)J en la diversidad de anticuerpos y recibió el Premio Nobel de Fisiología o Medicina de 1987.
 
 ```
 [Recombinación génica somática V(D)J descubierta por Susumu Tonegawa]
@@ -232,16 +232,15 @@ ADN recombinado del linfocito B funcional:
         ▲
         └── Diversidad de unión: Inserción aleatoria de nucleótidos N (por TdT)
             y deleciones, continuada por la hipermutación somática
-            ──> ¡Repertorio astronómico (>10^11 a 10^14 variantes de anticuerpos)!
 ```
 
-Los fragmentos que codifican las regiones variables de los anticuerpos yacen inconexos en el ADN: segmentos V (Variable), D (Diversidad) y J (Unión). Durante la maduración de los linfocitos en la médula ósea, las enzimas **RAG-1 y RAG-2** escinden y sueldan estos segmentos al azar para constituir un gen coherente. Paralelamente, la enzima TdT añade nucleótidos aleatorios en las zonas de sutura, multiplicando la variabilidad de forma astronómica. Durante una respuesta activa, la hipermutación somática en los centros germinales eleva la tasa de mutación en un factor de un millón, seleccionando por afinidad anticuerpos de unión picomolar.
+Las regiones variables de los anticuerpos se ensamblan cuando los segmentos génicos V, D y J se recombinan en los linfocitos B en desarrollo. La adición y eliminación de nucleótidos en las uniones genera diversidad adicional. Estos mecanismos producen un repertorio enorme, pero finito. Tras activarse los linfocitos B, la hipermutación somática añade nuevas variantes, algunas de las cuales se seleccionan por unirse mejor al antígeno.
 
 De acuerdo con la **Teoría de la Selección Clonal** de Frank Macfarlane Burnet, el cuerpo no fabrica un anticuerpo copiando la silueta del patógeno. Dispone, en cambio, de un inmenso muestrario preexistente de clones linfocitarios; cuando un antígeno irrumpe, selecciona al clon específico cuyo receptor encaja con él, desencadenando su proliferación masiva y la síntesis torrencial de anticuerpos.
 
 ### 3.3 Establecimiento de la autotolerancia: Educación tímica y células T reguladoras (Treg)
 
-Crear receptores hipervariables al azar engendra inevitablemente clones con avidez destructiva hacia los componentes de nuestro propio cuerpo (autoantígenos). ¿Cómo evita el organismo aniquilarse a sí mismo mediante autoinmunidad?
+Como la reorganización de los genes de los receptores incluye elementos aleatorios, pueden surgir linfocitos que reaccionen frente a autoantígenos. ¿Cómo evita el organismo que ataquen sus propios tejidos?
 
 El cuerpo realiza un implacable cribado en el **Timo**, órgano bilobulado emplazado tras el esternón, mediante el proceso de **educación tímica**.
 

@@ -214,9 +214,9 @@ L'organisme humain évolue dans une biosphère saturée de milliards de micro-or
 
 ### 3.2 Recombinaison somatique V(D)J et théorie de la sélection clonale
 
-La prouesse la plus stupéfiante de l'immunité adaptative réside dans sa capacité à produire des récepteurs et des anticorps d'une affinité extrême dirigés contre n'importe quelle molécule — y compris des composés chimiques de synthèse ou des virus mutants n'ayant jamais existé dans l'histoire de la Terre.
+Une caractéristique essentielle de l’immunité adaptative est la diversité de ses récepteurs antigéniques. La recombinaison V(D)J et d’autres mécanismes produisent des lymphocytes porteurs de récepteurs variés. Lorsqu’un antigène apparaît, les clones dont les récepteurs s’y lient peuvent être sélectionnés et se multiplier. Le répertoire peut contenir des récepteurs capables de reconnaître des structures moléculaires jamais rencontrées, mais une réponse anticorps mature exige l’activation et la prolifération des cellules ; elle n’apparaît pas instantanément.
 
-Le génome humain ne compte pourtant qu'environ 20 000 gènes codant pour des protéines. Comment ce stock génétique modeste parvient-il à générer un répertoire immunologique capable de reconnaître plus de $10^{11}$ (cent milliards) d'antigènes distincts ? Cette énigme fondamentale a été résolue par **Susumu Tonegawa**, qui a démontré le mécanisme de la **recombinaison génique somatique V(D)J** (prix Nobel de physiologie ou médecine en 1987).
+Le génome humain ne contient qu’environ 20 000 gènes codant des protéines, mais la diversité des récepteurs ne se limite pas à un récepteur par gène. La recombinaison V(D)J, la diversité jonctionnelle et l’association des chaînes lourdes et légères élargissent le répertoire. Susumu Tonegawa a établi le rôle de la recombinaison somatique V(D)J dans la diversité des anticorps, une découverte récompensée par le prix Nobel de physiologie ou médecine en 1987.
 
 ```
 [Recombinaison somatique V(D)J mise en lumière par Susumu Tonegawa]
@@ -231,16 +231,15 @@ ADN réarrangé du lymphocyte B fonctionnel :
         ▲
         └── Diversité jonctionnelle : Insertion aléatoire de nucléotides N (par la TdT)
             et délétions, suivies de l'hypermutation somatique dans les centres germinatifs
-            ──> Répertoire astronomique (10^11 à 10^14 anticorps distincts) !
 ```
 
-Les segments codant pour les parties variables des récepteurs sont morcelés sur l'ADN en régions V (Variable), D (Diversité) et J (Jonction). Au cours de la maturation des lymphocytes dans la moelle osseuse, les recombinases **RAG-1 et RAG-2** coupent et recollent ces fragments au hasard pour assembler un gène fonctionnel unique. De surcroît, l'enzyme TdT insère des nucléotides non codés au niveau des jonctions, démultipliant la diversité combinatoire. Lors de la réponse immunitaire, l'hypermutation somatique au sein des centres germinatifs élève le taux de mutation d'un facteur un million, sélectionnant par affinité des anticorps d'une avidité picomolaire.
+Les régions variables des anticorps sont assemblées lorsque les segments géniques V, D et J se réarrangent dans les lymphocytes B en développement. Des ajouts et des pertes de nucléotides aux jonctions créent une diversité jonctionnelle supplémentaire. Ces mécanismes produisent un répertoire immense, mais fini. Après l’activation des lymphocytes B, l’hypermutation somatique ajoute d’autres variantes, dont certaines sont sélectionnées pour leur meilleure liaison à l’antigène.
 
 Conformément à la **théorie de la sélection clonale** formulée par Frank Macfarlane Burnet, l'organisme ne fabrique pas un anticorps « sur mesure » d'après le modèle de l'antigène. Il dispose d'un catalogue préexistant gigantesque de clones lymphocytaires ; lorsqu'un antigène pénètre, il sélectionne le clone exprimant le récepteur complémentaire, stimulant son expansion clonale massive et la sécrétion torrentielle d'anticorps.
 
 ### 3.3 Établissement de la tolérance au soi : Éducation thymique et lymphocytes T régulateurs (Treg)
 
-Générer des récepteurs antigéniques par recombinaison aléatoire crée inévitablement des cellules immunitaires capables de s'attaquer aux constituants de notre propre organisme (auto-antigènes). Comment le corps prévient-il son autodestruction auto-immune ?
+Comme le réarrangement des gènes des récepteurs comporte une part d’aléatoire, certains lymphocytes peuvent réagir contre des autoantigènes. Comment l’organisme empêche-t-il ces cellules d’attaquer ses propres tissus?
 
 Cette sélection s'opère au sein du **Thymus**, un organe logé derrière le sternum, selon un programme draconien appelé **éducation thymique**.
 

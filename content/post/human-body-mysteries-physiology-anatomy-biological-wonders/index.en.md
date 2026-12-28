@@ -205,9 +205,9 @@ The human organism exists in an environment teeming with billions of opportunist
 
 ### 3.2 Gene Rearrangement (V(D)J Recombination) and Clonal Selection Theory
 
-The most astonishing capability of adaptive immunity is its ability to generate high-affinity antibodies and antigen receptors against virtually any conceivable antigen—including novel synthetic chemical structures and newly evolved viral strains that never previously existed on Earth.
+A defining feature of adaptive immunity is the diversity of its antigen receptors. V(D)J recombination and related processes generate lymphocytes with different receptors. After an antigen appears, clones whose receptors bind it can be selected and expanded. The repertoire may include receptors for previously unseen molecular structures, but a mature antibody response requires cell activation and proliferation; it does not appear instantly.
 
-The human genome contains only about 20,000 protein-coding genes. How can this modest genetic library generate an immune repertoire capable of recognizing over $10^{11}$ (one hundred billion) distinct antigenic determinants? This biological paradox was resolved by **Susumu Tonegawa**, who uncovered the mechanism of **somatic V(D)J gene recombination** (1987 Nobel Prize in Physiology or Medicine).
+The human genome contains only about 20,000 protein-coding genes, but receptor diversity is not limited to one receptor per gene. V(D)J recombination, junctional diversity, and pairing of heavy and light chains all expand the repertoire. Susumu Tonegawa revealed the role of somatic V(D)J recombination in antibody diversity and received the 1987 Nobel Prize in Physiology or Medicine.
 
 ```
 [V(D)J Somatic Gene Recombination Decoded by Susumu Tonegawa]
@@ -222,16 +222,15 @@ Recombined Functional B-cell DNA:
         ▲
         └── Junctional diversity: Random nucleotide insertions (N-nucleotides by TdT)
             and deletions, followed by Somatic Hypermutation in germinal centers
-            ──> Astronomical repertoire (>10^11 to 10^14 distinct antibody variants)!
 ```
 
-Antibody variable regions are encoded by fragmented gene segments: Variable (V), Diversity (D), and Joining (J) segments. During lymphocyte ontogeny in the bone marrow, the recombination activating genes **RAG-1 and RAG-2** introduce site-specific double-strand DNA breaks, randomly assembling single V, D, and J segments into a contiguous coding exon. Furthermore, terminal deoxynucleotidyl transferase (TdT) inserts random non-templated nucleotides at the junctional seams, generating immense junctional diversity. During active immune responses, somatic hypermutation in germinal centers introduces point mutations at rates a million times higher than background genomic mutation, allowing affinity maturation to forge antibodies with picomolar binding affinities.
+Antibody variable regions are assembled when V, D, and J gene segments rearrange in developing B cells. Nucleotide additions and deletions at the joins add junctional diversity. These mechanisms create a very large, but finite, repertoire. After B-cell activation, somatic hypermutation adds further variants, some of which are selected for stronger antigen binding.
 
 As articulated by Australian immunologist Frank Macfarlane Burnet in his **Clonal Selection Theory**, the body does not synthesize antibodies using the foreign antigen as a blueprint. Rather, an enormous pre-existing pool of diverse lymphocyte clones awaits in the periphery; when an antigen enters, it selectively binds to the pre-existing clone possessing a matching receptor, triggering its explosive clonal proliferation and high-titer antibody secretion.
 
 ### 3.3 Establishment of Self-Tolerance: Thymic Education and Regulatory T Cells (Tregs)
 
-The generation of randomized, hypervariable antigen receptors inevitably creates dangerous autoreactive clones that could target the host's own tissues. What prevents the immune system from mounting catastrophic autoimmune destruction against itself?
+Because receptor-gene rearrangement includes random elements, some lymphocytes can react to self-antigens. How does the body prevent them from attacking its own tissues?
 
 The body enforces rigorous immunological quality control within the **Thymus**, a bi-lobed organ nestled behind the sternum, through a process known as **Thymic Education**.
 
