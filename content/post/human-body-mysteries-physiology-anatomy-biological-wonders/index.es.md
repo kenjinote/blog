@@ -189,6 +189,8 @@ Las regiones variables de los anticuerpos se ensamblan cuando los segmentos gén
 
 Según la teoría de selección clonal de Burnet, un antígeno activa los linfocitos cuyos receptores se unen a él, y uno o varios clones compatibles pueden proliferar y diferenciarse. La respuesta de anticuerpos frente a la mayoría de los antígenos es policlonal: participan varios clones de células B que reconocen epítopos distintos.
 
+**References:** [The Generation of Antibody Diversity (NCBI Bookshelf)](https://www.ncbi.nlm.nih.gov/books/NBK26860/); [Susumu Tonegawa, Nobel Lecture](https://www.nobelprize.org/uploads/2018/06/tonegawa-lecture.pdf).
+
 ### 3.3 Establecimiento de la autotolerancia: Educación tímica y células T reguladoras (Treg)
 
 Como la reorganización de los genes de los receptores incluye elementos aleatorios, pueden surgir linfocitos que reaccionen frente a autoantígenos. ¿Cómo evita el organismo que ataquen sus propios tejidos?

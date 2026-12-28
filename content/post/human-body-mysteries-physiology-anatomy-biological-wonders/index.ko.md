@@ -174,6 +174,8 @@ DMN에 포함되는 영역은 자기 관련 사고, 자전적 기억, 미래 사
 
 버넷의 클론 선택설에 따르면 항원은 자신에게 결합하는 수용체를 가진 림프구를 활성화하며, 이에 맞는 하나 이상의 클론이 증식하고 분화할 수 있다. 대부분의 항원에 대한 항체 반응은 다클론성으로, 서로 다른 에피토프를 인식하는 여러 B세포 클론이 함께 관여한다.
 
+**References:** [The Generation of Antibody Diversity (NCBI Bookshelf)](https://www.ncbi.nlm.nih.gov/books/NBK26860/); [Susumu Tonegawa, Nobel Lecture](https://www.nobelprize.org/uploads/2018/06/tonegawa-lecture.pdf).
+
 ### 3.3 자기 관용의 확립: 흉선 교육과 조절 T세포(Treg)
 
 수용체 유전자 재배열에는 무작위적인 요소가 있으므로 자기 항원에 반응하는 림프구도 생길 수 있다. 인체는 이 세포들이 자신의 조직을 공격하지 않도록 어떻게 막을까?

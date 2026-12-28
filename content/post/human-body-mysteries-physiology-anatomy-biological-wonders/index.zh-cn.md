@@ -174,6 +174,8 @@ Marcus Raichle及其同事的研究使默认模式网络（DMN）受到关注。
 
 根据伯内特的克隆选择学说，抗原会激活受体能够与之结合的淋巴细胞，一个或多个匹配的克隆随后可以增殖并分化。针对大多数抗原的抗体应答是多克隆的：多个识别不同表位的B细胞克隆共同参与。
 
+**References:** [The Generation of Antibody Diversity (NCBI Bookshelf)](https://www.ncbi.nlm.nih.gov/books/NBK26860/); [Susumu Tonegawa, Nobel Lecture](https://www.nobelprize.org/uploads/2018/06/tonegawa-lecture.pdf).
+
 ### 3.3 自身耐受的建立：胸腺教育与调节性T细胞（Treg）
 
 由于受体基因重排包含随机因素，也可能产生能够识别自身抗原的淋巴细胞。人体如何防止这些细胞攻击自身组织？

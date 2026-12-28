@@ -189,6 +189,8 @@ As regiões variáveis dos anticorpos são montadas quando segmentos gênicos V,
 
 Segundo a teoria da seleção clonal de Burnet, um antígeno ativa os linfócitos cujos receptores se ligam a ele, e um ou mais clones compatíveis podem proliferar e se diferenciar. A resposta de anticorpos à maioria dos antígenos é policlonal: vários clones de células B reconhecem epítopos distintos e contribuem para a resposta.
 
+**References:** [The Generation of Antibody Diversity (NCBI Bookshelf)](https://www.ncbi.nlm.nih.gov/books/NBK26860/); [Susumu Tonegawa, Nobel Lecture](https://www.nobelprize.org/uploads/2018/06/tonegawa-lecture.pdf).
+
 ### 3.3 Estabelecimento da autotolerância: Educação tímica e células T reguladoras (Treg)
 
 Como o rearranjo dos genes dos receptores contém elementos aleatórios, alguns linfócitos podem reagir a autoantígenos. Como o organismo impede que essas células ataquem seus próprios tecidos?

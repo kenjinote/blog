@@ -188,6 +188,8 @@ Les régions variables des anticorps sont assemblées lorsque les segments géni
 
 Selon la théorie de la sélection clonale de Burnet, un antigène active les lymphocytes dont les récepteurs s’y lient, et un ou plusieurs clones correspondants peuvent proliférer et se différencier. La réponse anticorps à la plupart des antigènes est polyclonale : plusieurs clones de lymphocytes B reconnaissent des épitopes différents et y contribuent.
 
+**References:** [The Generation of Antibody Diversity (NCBI Bookshelf)](https://www.ncbi.nlm.nih.gov/books/NBK26860/); [Susumu Tonegawa, Nobel Lecture](https://www.nobelprize.org/uploads/2018/06/tonegawa-lecture.pdf).
+
 ### 3.3 Établissement de la tolérance au soi : Éducation thymique et lymphocytes T régulateurs (Treg)
 
 Comme le réarrangement des gènes des récepteurs comporte une part d’aléatoire, certains lymphocytes peuvent réagir contre des autoantigènes. Comment l’organisme empêche-t-il ces cellules d’attaquer ses propres tissus?

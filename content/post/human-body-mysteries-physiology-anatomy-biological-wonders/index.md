@@ -175,6 +175,8 @@ DMNに含まれる領域は、自己に関する思考、自伝的記憶の想�
 
 クローン選択説では、抗原はそれに結合する受容体を持つリンパ球を活性化し、該当する1つまたは複数のクローンが増殖・分化する。多くの抗原への抗体応答はポリクローナルで、異なるエピトープを認識する複数のB細胞クローンが関与する。
 
+**References:** [The Generation of Antibody Diversity (NCBI Bookshelf)](https://www.ncbi.nlm.nih.gov/books/NBK26860/); [Susumu Tonegawa, Nobel Lecture](https://www.nobelprize.org/uploads/2018/06/tonegawa-lecture.pdf).
+
 ### 3.3 自己寛容の樹立：胸腺教育と制御性T細胞（Treg）
 
 受容体遺伝子の再構成にはランダムな要素があるため、自己抗原に反応するリンパ球が生じることもある。人体はどのようにして、自分自身への攻撃を防いでいるのだろうか？

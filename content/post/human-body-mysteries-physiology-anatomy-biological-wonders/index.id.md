@@ -176,6 +176,8 @@ Bagian variabel antibodi tersusun ketika segmen gen V, D, dan J mengalami penata
 
 Menurut teori seleksi klonal Burnet, antigen mengaktifkan limfosit yang reseptornya mengikat antigen tersebut; satu atau beberapa klon yang sesuai dapat berkembang biak dan berdiferensiasi. Respons antibodi terhadap sebagian besar antigen bersifat poliklonal: beberapa klon sel B yang mengenali epitop berbeda ikut berperan.
 
+**References:** [The Generation of Antibody Diversity (NCBI Bookshelf)](https://www.ncbi.nlm.nih.gov/books/NBK26860/); [Susumu Tonegawa, Nobel Lecture](https://www.nobelprize.org/uploads/2018/06/tonegawa-lecture.pdf).
+
 ### 3.3 Pembentukan Toleransi Diri: Edukasi Timus dan Sel T Regulator (Treg)
 
 Karena penataan ulang gen reseptor melibatkan unsur acak, beberapa limfosit dapat bereaksi terhadap antigen diri. Bagaimana tubuh mencegah sel-sel tersebut menyerang jaringannya sendiri?

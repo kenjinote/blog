@@ -174,6 +174,8 @@ Marcus Raichle及其同事的研究使預設模式網路（DMN）受到關注。
 
 根據伯內特的克隆選擇學說，抗原會活化受體能與其結合的淋巴球，一個或多個相符的克隆接著可增殖並分化。針對大多數抗原的抗體反應是多克隆的：多個辨識不同表位的B細胞克隆共同參與。
 
+**References:** [The Generation of Antibody Diversity (NCBI Bookshelf)](https://www.ncbi.nlm.nih.gov/books/NBK26860/); [Susumu Tonegawa, Nobel Lecture](https://www.nobelprize.org/uploads/2018/06/tonegawa-lecture.pdf).
+
 ### 3.3 自身耐受的建立：胸腺教育與調節型T細胞（Treg）
 
 由於受體基因重排含有隨機因素，也可能產生會辨識自體抗原的淋巴球。人體如何防止這些細胞攻擊自身組織？

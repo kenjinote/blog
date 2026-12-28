@@ -179,6 +179,8 @@ Antibody variable regions are assembled when V, D, and J gene segments rearrange
 
 In Burnet’s clonal selection theory, an antigen activates lymphocytes whose receptors bind it, and one or more matching clones can expand and differentiate. Responses to most antigens are polyclonal: multiple B-cell clones recognize different epitopes and contribute antibodies.
 
+**References:** [The Generation of Antibody Diversity (NCBI Bookshelf)](https://www.ncbi.nlm.nih.gov/books/NBK26860/); [Susumu Tonegawa, Nobel Lecture](https://www.nobelprize.org/uploads/2018/06/tonegawa-lecture.pdf).
+
 ### 3.3 Establishment of Self-Tolerance: Thymic Education and Regulatory T Cells (Tregs)
 
 Because receptor-gene rearrangement includes random elements, some lymphocytes can react to self-antigens. How does the body prevent them from attacking its own tissues?

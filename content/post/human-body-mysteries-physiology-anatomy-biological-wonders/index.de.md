@@ -186,6 +186,8 @@ Variable Antikörperregionen entstehen, wenn sich V-, D- und J-Gensegmente in si
 
 Nach Burnets Klonselektionstheorie aktiviert ein Antigen Lymphozyten, deren Rezeptoren daran binden; ein oder mehrere passende Klone können sich vermehren und differenzieren. Die Antikörperantwort auf die meisten Antigene ist polyklonal: Mehrere B-Zell-Klone erkennen unterschiedliche Epitope und tragen zur Antwort bei.
 
+**References:** [The Generation of Antibody Diversity (NCBI Bookshelf)](https://www.ncbi.nlm.nih.gov/books/NBK26860/); [Susumu Tonegawa, Nobel Lecture](https://www.nobelprize.org/uploads/2018/06/tonegawa-lecture.pdf).
+
 ### 3.3 Etablierung der Selbsttoleranz: Thymus-Ausbildung und regulatorische T-Zellen (Treg)
 
 Da die Umlagerung der Rezeptorgene teilweise zufällig erfolgt, können auch Lymphozyten entstehen, die auf Selbstantigene reagieren. Wie verhindert der Körper, dass sie eigenes Gewebe angreifen?
