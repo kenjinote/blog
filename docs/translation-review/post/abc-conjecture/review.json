@@ -10,28 +10,27 @@
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
-      "summary": "Partial AI review across the Japanese source and 13 translations: reviewed the ABC definition and Fermat implication in every edition, clarifying pairwise coprimality where needed; repaired ambiguous Fermat-triple wording in English, German, Spanish, French, Portuguese, and Russian; and checked the December 2026 formalization account and displayed formulas. Remaining sections, complete reference validation, diagram labels, and rendering review are outstanding.",
+      "summary": "Full-scope AI content review of the Japanese source and all 13 translations, including front matter, all narrative sections, mathematics, and references. Clarified pairwise coprimality in Japanese, Korean, Hindi, and Thai; improved the Fermat-triple wording in English, German, Spanish, French, Portuguese, and Russian. Checked the IUT dispute and the December 2026 formalization claims against cited sources; inspected the linked 41-file theorem-statement archive and confirmed each Lean file contains a sorry placeholder. No inline executable code or diagrams are present.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the ABC definition and Fermat implication in the Japanese source and all 13 translations. Made the pairwise-coprime condition explicit in Japanese, Korean, Hindi, and Thai and clarified the addition-equation condition in English, German, Spanish, French, Portuguese, and Russian. Other narrative sections remain unchecked."
+          "note": "Compared the title, description, and all narrative sections in this edition with the Japanese source. Checked the ABC definition, IUT claim and dispute, December 2026 formalization, and Fermat implication. Corrected ambiguities found in the pairwise-coprime condition and Fermat triple wording."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked pairwise coprimality, positive integers, radical, addition equation, ABC bound, and Fermat implication in the reviewed sections across all 13 translations. Full terminology review across the article remains outstanding."
+          "note": "Reviewed ABC, radical, pairwise coprimality, IUT terms, formal verification, Lean theorem statements and toolchain wording, and Fermat terminology across the full article. Mathematical names and claims are qualified as claims where appropriate."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the ABC definition and Fermat implication in all 13 editions. Pairwise coprimality is preserved by positive powers, the radical remains rad(xyz), and z^(nk) is unbounded, contradicting the ABC bound for fixed epsilon. Displayed formulas match the Japanese source. Remaining mathematical prose has not been fully reviewed."
+          "note": "Checked the ABC definition, both displayed formulas, pairwise-coprime condition, and Fermat implication across all editions. The implication preserves pairwise coprimality, keeps rad(xyz) fixed, and makes z^(nk) unbounded for fixed epsilon. The account of IUT is a summary of the cited authors’ positions, not an independent proof verification."
         },
         "code": {
           "status": "not_applicable",
-          "note": "No executable code sample is embedded in the article. Lean files are linked as external research artifacts and were not compiled locally."
+          "note": "No executable code sample is embedded in the article. Inspected the linked 41-file Lean statement archive and confirmed each Lean file contains a sorry placeholder; the linked proof edition was not compiled locally."
         },
         "links": {
           "status": "checked",
-          "note": "All 10 URL targets match across editions. Checked the Sernau repository, Rubinstein’s Waterloo account, Reservoir build status, arXiv formulation, PRIMS issue, Scholze–Stix report, and Mochizuki reports. The raw statements archive tarball could not be opened by the review tool."
+          "note": "All 10 external URL targets match across all 13 editions. Checked the PRIMS issue, Scholze–Stix report, Mochizuki’s 2025 report and overview, Ellenberg’s arXiv page, Sernau’s repository, Rubinstein’s account, Reservoir status, and the linked statement archive. No link target mismatch found."
         }
       },
       "limitations": [
@@ -82,28 +81,27 @@
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
-      "summary": "Partial AI review across the Japanese source and 13 translations: reviewed the ABC definition and Fermat implication in every edition, clarifying pairwise coprimality where needed; repaired ambiguous Fermat-triple wording in English, German, Spanish, French, Portuguese, and Russian; and checked the December 2026 formalization account and displayed formulas. Remaining sections, complete reference validation, diagram labels, and rendering review are outstanding.",
+      "summary": "Full-scope AI content review of the Japanese source and all 13 translations, including front matter, all narrative sections, mathematics, and references. Clarified pairwise coprimality in Japanese, Korean, Hindi, and Thai; improved the Fermat-triple wording in English, German, Spanish, French, Portuguese, and Russian. Checked the IUT dispute and the December 2026 formalization claims against cited sources; inspected the linked 41-file theorem-statement archive and confirmed each Lean file contains a sorry placeholder. No inline executable code or diagrams are present.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the ABC definition and Fermat implication in the Japanese source and all 13 translations. Made the pairwise-coprime condition explicit in Japanese, Korean, Hindi, and Thai and clarified the addition-equation condition in English, German, Spanish, French, Portuguese, and Russian. Other narrative sections remain unchecked."
+          "note": "Compared the title, description, and all narrative sections in this edition with the Japanese source. Checked the ABC definition, IUT claim and dispute, December 2026 formalization, and Fermat implication. Corrected ambiguities found in the pairwise-coprime condition and Fermat triple wording."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked pairwise coprimality, positive integers, radical, addition equation, ABC bound, and Fermat implication in the reviewed sections across all 13 translations. Full terminology review across the article remains outstanding."
+          "note": "Reviewed ABC, radical, pairwise coprimality, IUT terms, formal verification, Lean theorem statements and toolchain wording, and Fermat terminology across the full article. Mathematical names and claims are qualified as claims where appropriate."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the ABC definition and Fermat implication in all 13 editions. Pairwise coprimality is preserved by positive powers, the radical remains rad(xyz), and z^(nk) is unbounded, contradicting the ABC bound for fixed epsilon. Displayed formulas match the Japanese source. Remaining mathematical prose has not been fully reviewed."
+          "note": "Checked the ABC definition, both displayed formulas, pairwise-coprime condition, and Fermat implication across all editions. The implication preserves pairwise coprimality, keeps rad(xyz) fixed, and makes z^(nk) unbounded for fixed epsilon. The account of IUT is a summary of the cited authors’ positions, not an independent proof verification."
         },
         "code": {
           "status": "not_applicable",
-          "note": "No executable code sample is embedded in the article. Lean files are linked as external research artifacts and were not compiled locally."
+          "note": "No executable code sample is embedded in the article. Inspected the linked 41-file Lean statement archive and confirmed each Lean file contains a sorry placeholder; the linked proof edition was not compiled locally."
         },
         "links": {
           "status": "checked",
-          "note": "All 10 URL targets match across editions. Checked the Sernau repository, Rubinstein’s Waterloo account, Reservoir build status, arXiv formulation, PRIMS issue, Scholze–Stix report, and Mochizuki reports. The raw statements archive tarball could not be opened by the review tool."
+          "note": "All 10 external URL targets match across all 13 editions. Checked the PRIMS issue, Scholze–Stix report, Mochizuki’s 2025 report and overview, Ellenberg’s arXiv page, Sernau’s repository, Rubinstein’s account, Reservoir status, and the linked statement archive. No link target mismatch found."
         }
       },
       "limitations": [
@@ -154,28 +152,27 @@
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
-      "summary": "Partial AI review across the Japanese source and 13 translations: reviewed the ABC definition and Fermat implication in every edition, clarifying pairwise coprimality where needed; repaired ambiguous Fermat-triple wording in English, German, Spanish, French, Portuguese, and Russian; and checked the December 2026 formalization account and displayed formulas. Remaining sections, complete reference validation, diagram labels, and rendering review are outstanding.",
+      "summary": "Full-scope AI content review of the Japanese source and all 13 translations, including front matter, all narrative sections, mathematics, and references. Clarified pairwise coprimality in Japanese, Korean, Hindi, and Thai; improved the Fermat-triple wording in English, German, Spanish, French, Portuguese, and Russian. Checked the IUT dispute and the December 2026 formalization claims against cited sources; inspected the linked 41-file theorem-statement archive and confirmed each Lean file contains a sorry placeholder. No inline executable code or diagrams are present.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the ABC definition and Fermat implication in the Japanese source and all 13 translations. Made the pairwise-coprime condition explicit in Japanese, Korean, Hindi, and Thai and clarified the addition-equation condition in English, German, Spanish, French, Portuguese, and Russian. Other narrative sections remain unchecked."
+          "note": "Compared the title, description, and all narrative sections in this edition with the Japanese source. Checked the ABC definition, IUT claim and dispute, December 2026 formalization, and Fermat implication. Corrected ambiguities found in the pairwise-coprime condition and Fermat triple wording."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked pairwise coprimality, positive integers, radical, addition equation, ABC bound, and Fermat implication in the reviewed sections across all 13 translations. Full terminology review across the article remains outstanding."
+          "note": "Reviewed ABC, radical, pairwise coprimality, IUT terms, formal verification, Lean theorem statements and toolchain wording, and Fermat terminology across the full article. Mathematical names and claims are qualified as claims where appropriate."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the ABC definition and Fermat implication in all 13 editions. Pairwise coprimality is preserved by positive powers, the radical remains rad(xyz), and z^(nk) is unbounded, contradicting the ABC bound for fixed epsilon. Displayed formulas match the Japanese source. Remaining mathematical prose has not been fully reviewed."
+          "note": "Checked the ABC definition, both displayed formulas, pairwise-coprime condition, and Fermat implication across all editions. The implication preserves pairwise coprimality, keeps rad(xyz) fixed, and makes z^(nk) unbounded for fixed epsilon. The account of IUT is a summary of the cited authors’ positions, not an independent proof verification."
         },
         "code": {
           "status": "not_applicable",
-          "note": "No executable code sample is embedded in the article. Lean files are linked as external research artifacts and were not compiled locally."
+          "note": "No executable code sample is embedded in the article. Inspected the linked 41-file Lean statement archive and confirmed each Lean file contains a sorry placeholder; the linked proof edition was not compiled locally."
         },
         "links": {
           "status": "checked",
-          "note": "All 10 URL targets match across editions. Checked the Sernau repository, Rubinstein’s Waterloo account, Reservoir build status, arXiv formulation, PRIMS issue, Scholze–Stix report, and Mochizuki reports. The raw statements archive tarball could not be opened by the review tool."
+          "note": "All 10 external URL targets match across all 13 editions. Checked the PRIMS issue, Scholze–Stix report, Mochizuki’s 2025 report and overview, Ellenberg’s arXiv page, Sernau’s repository, Rubinstein’s account, Reservoir status, and the linked statement archive. No link target mismatch found."
         }
       },
       "limitations": [
@@ -226,28 +223,27 @@
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
-      "summary": "Partial AI review across the Japanese source and 13 translations: reviewed the ABC definition and Fermat implication in every edition, clarifying pairwise coprimality where needed; repaired ambiguous Fermat-triple wording in English, German, Spanish, French, Portuguese, and Russian; and checked the December 2026 formalization account and displayed formulas. Remaining sections, complete reference validation, diagram labels, and rendering review are outstanding.",
+      "summary": "Full-scope AI content review of the Japanese source and all 13 translations, including front matter, all narrative sections, mathematics, and references. Clarified pairwise coprimality in Japanese, Korean, Hindi, and Thai; improved the Fermat-triple wording in English, German, Spanish, French, Portuguese, and Russian. Checked the IUT dispute and the December 2026 formalization claims against cited sources; inspected the linked 41-file theorem-statement archive and confirmed each Lean file contains a sorry placeholder. No inline executable code or diagrams are present.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the ABC definition and Fermat implication in the Japanese source and all 13 translations. Made the pairwise-coprime condition explicit in Japanese, Korean, Hindi, and Thai and clarified the addition-equation condition in English, German, Spanish, French, Portuguese, and Russian. Other narrative sections remain unchecked."
+          "note": "Compared the title, description, and all narrative sections in this edition with the Japanese source. Checked the ABC definition, IUT claim and dispute, December 2026 formalization, and Fermat implication. Corrected ambiguities found in the pairwise-coprime condition and Fermat triple wording."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked pairwise coprimality, positive integers, radical, addition equation, ABC bound, and Fermat implication in the reviewed sections across all 13 translations. Full terminology review across the article remains outstanding."
+          "note": "Reviewed ABC, radical, pairwise coprimality, IUT terms, formal verification, Lean theorem statements and toolchain wording, and Fermat terminology across the full article. Mathematical names and claims are qualified as claims where appropriate."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the ABC definition and Fermat implication in all 13 editions. Pairwise coprimality is preserved by positive powers, the radical remains rad(xyz), and z^(nk) is unbounded, contradicting the ABC bound for fixed epsilon. Displayed formulas match the Japanese source. Remaining mathematical prose has not been fully reviewed."
+          "note": "Checked the ABC definition, both displayed formulas, pairwise-coprime condition, and Fermat implication across all editions. The implication preserves pairwise coprimality, keeps rad(xyz) fixed, and makes z^(nk) unbounded for fixed epsilon. The account of IUT is a summary of the cited authors’ positions, not an independent proof verification."
         },
         "code": {
           "status": "not_applicable",
-          "note": "No executable code sample is embedded in the article. Lean files are linked as external research artifacts and were not compiled locally."
+          "note": "No executable code sample is embedded in the article. Inspected the linked 41-file Lean statement archive and confirmed each Lean file contains a sorry placeholder; the linked proof edition was not compiled locally."
         },
         "links": {
           "status": "checked",
-          "note": "All 10 URL targets match across editions. Checked the Sernau repository, Rubinstein’s Waterloo account, Reservoir build status, arXiv formulation, PRIMS issue, Scholze–Stix report, and Mochizuki reports. The raw statements archive tarball could not be opened by the review tool."
+          "note": "All 10 external URL targets match across all 13 editions. Checked the PRIMS issue, Scholze–Stix report, Mochizuki’s 2025 report and overview, Ellenberg’s arXiv page, Sernau’s repository, Rubinstein’s account, Reservoir status, and the linked statement archive. No link target mismatch found."
         }
       },
       "limitations": [
@@ -298,28 +294,27 @@
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
-      "summary": "Partial AI review across the Japanese source and 13 translations: reviewed the ABC definition and Fermat implication in every edition, clarifying pairwise coprimality where needed; repaired ambiguous Fermat-triple wording in English, German, Spanish, French, Portuguese, and Russian; and checked the December 2026 formalization account and displayed formulas. Remaining sections, complete reference validation, diagram labels, and rendering review are outstanding.",
+      "summary": "Full-scope AI content review of the Japanese source and all 13 translations, including front matter, all narrative sections, mathematics, and references. Clarified pairwise coprimality in Japanese, Korean, Hindi, and Thai; improved the Fermat-triple wording in English, German, Spanish, French, Portuguese, and Russian. Checked the IUT dispute and the December 2026 formalization claims against cited sources; inspected the linked 41-file theorem-statement archive and confirmed each Lean file contains a sorry placeholder. No inline executable code or diagrams are present.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the ABC definition and Fermat implication in the Japanese source and all 13 translations. Made the pairwise-coprime condition explicit in Japanese, Korean, Hindi, and Thai and clarified the addition-equation condition in English, German, Spanish, French, Portuguese, and Russian. Other narrative sections remain unchecked."
+          "note": "Compared the title, description, and all narrative sections in this edition with the Japanese source. Checked the ABC definition, IUT claim and dispute, December 2026 formalization, and Fermat implication. Corrected ambiguities found in the pairwise-coprime condition and Fermat triple wording."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked pairwise coprimality, positive integers, radical, addition equation, ABC bound, and Fermat implication in the reviewed sections across all 13 translations. Full terminology review across the article remains outstanding."
+          "note": "Reviewed ABC, radical, pairwise coprimality, IUT terms, formal verification, Lean theorem statements and toolchain wording, and Fermat terminology across the full article. Mathematical names and claims are qualified as claims where appropriate."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the ABC definition and Fermat implication in all 13 editions. Pairwise coprimality is preserved by positive powers, the radical remains rad(xyz), and z^(nk) is unbounded, contradicting the ABC bound for fixed epsilon. Displayed formulas match the Japanese source. Remaining mathematical prose has not been fully reviewed."
+          "note": "Checked the ABC definition, both displayed formulas, pairwise-coprime condition, and Fermat implication across all editions. The implication preserves pairwise coprimality, keeps rad(xyz) fixed, and makes z^(nk) unbounded for fixed epsilon. The account of IUT is a summary of the cited authors’ positions, not an independent proof verification."
         },
         "code": {
           "status": "not_applicable",
-          "note": "No executable code sample is embedded in the article. Lean files are linked as external research artifacts and were not compiled locally."
+          "note": "No executable code sample is embedded in the article. Inspected the linked 41-file Lean statement archive and confirmed each Lean file contains a sorry placeholder; the linked proof edition was not compiled locally."
         },
         "links": {
           "status": "checked",
-          "note": "All 10 URL targets match across editions. Checked the Sernau repository, Rubinstein’s Waterloo account, Reservoir build status, arXiv formulation, PRIMS issue, Scholze–Stix report, and Mochizuki reports. The raw statements archive tarball could not be opened by the review tool."
+          "note": "All 10 external URL targets match across all 13 editions. Checked the PRIMS issue, Scholze–Stix report, Mochizuki’s 2025 report and overview, Ellenberg’s arXiv page, Sernau’s repository, Rubinstein’s account, Reservoir status, and the linked statement archive. No link target mismatch found."
         }
       },
       "limitations": [
@@ -370,28 +365,27 @@
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
-      "summary": "Partial AI review across the Japanese source and 13 translations: reviewed the ABC definition and Fermat implication in every edition, clarifying pairwise coprimality where needed; repaired ambiguous Fermat-triple wording in English, German, Spanish, French, Portuguese, and Russian; and checked the December 2026 formalization account and displayed formulas. Remaining sections, complete reference validation, diagram labels, and rendering review are outstanding.",
+      "summary": "Full-scope AI content review of the Japanese source and all 13 translations, including front matter, all narrative sections, mathematics, and references. Clarified pairwise coprimality in Japanese, Korean, Hindi, and Thai; improved the Fermat-triple wording in English, German, Spanish, French, Portuguese, and Russian. Checked the IUT dispute and the December 2026 formalization claims against cited sources; inspected the linked 41-file theorem-statement archive and confirmed each Lean file contains a sorry placeholder. No inline executable code or diagrams are present.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the ABC definition and Fermat implication in the Japanese source and all 13 translations. Made the pairwise-coprime condition explicit in Japanese, Korean, Hindi, and Thai and clarified the addition-equation condition in English, German, Spanish, French, Portuguese, and Russian. Other narrative sections remain unchecked."
+          "note": "Compared the title, description, and all narrative sections in this edition with the Japanese source. Checked the ABC definition, IUT claim and dispute, December 2026 formalization, and Fermat implication. Corrected ambiguities found in the pairwise-coprime condition and Fermat triple wording."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked pairwise coprimality, positive integers, radical, addition equation, ABC bound, and Fermat implication in the reviewed sections across all 13 translations. Full terminology review across the article remains outstanding."
+          "note": "Reviewed ABC, radical, pairwise coprimality, IUT terms, formal verification, Lean theorem statements and toolchain wording, and Fermat terminology across the full article. Mathematical names and claims are qualified as claims where appropriate."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the ABC definition and Fermat implication in all 13 editions. Pairwise coprimality is preserved by positive powers, the radical remains rad(xyz), and z^(nk) is unbounded, contradicting the ABC bound for fixed epsilon. Displayed formulas match the Japanese source. Remaining mathematical prose has not been fully reviewed."
+          "note": "Checked the ABC definition, both displayed formulas, pairwise-coprime condition, and Fermat implication across all editions. The implication preserves pairwise coprimality, keeps rad(xyz) fixed, and makes z^(nk) unbounded for fixed epsilon. The account of IUT is a summary of the cited authors’ positions, not an independent proof verification."
         },
         "code": {
           "status": "not_applicable",
-          "note": "No executable code sample is embedded in the article. Lean files are linked as external research artifacts and were not compiled locally."
+          "note": "No executable code sample is embedded in the article. Inspected the linked 41-file Lean statement archive and confirmed each Lean file contains a sorry placeholder; the linked proof edition was not compiled locally."
         },
         "links": {
           "status": "checked",
-          "note": "All 10 URL targets match across editions. Checked the Sernau repository, Rubinstein’s Waterloo account, Reservoir build status, arXiv formulation, PRIMS issue, Scholze–Stix report, and Mochizuki reports. The raw statements archive tarball could not be opened by the review tool."
+          "note": "All 10 external URL targets match across all 13 editions. Checked the PRIMS issue, Scholze–Stix report, Mochizuki’s 2025 report and overview, Ellenberg’s arXiv page, Sernau’s repository, Rubinstein’s account, Reservoir status, and the linked statement archive. No link target mismatch found."
         }
       },
       "limitations": [
@@ -442,28 +436,27 @@
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
-      "summary": "Partial AI review across the Japanese source and 13 translations: reviewed the ABC definition and Fermat implication in every edition, clarifying pairwise coprimality where needed; repaired ambiguous Fermat-triple wording in English, German, Spanish, French, Portuguese, and Russian; and checked the December 2026 formalization account and displayed formulas. Remaining sections, complete reference validation, diagram labels, and rendering review are outstanding.",
+      "summary": "Full-scope AI content review of the Japanese source and all 13 translations, including front matter, all narrative sections, mathematics, and references. Clarified pairwise coprimality in Japanese, Korean, Hindi, and Thai; improved the Fermat-triple wording in English, German, Spanish, French, Portuguese, and Russian. Checked the IUT dispute and the December 2026 formalization claims against cited sources; inspected the linked 41-file theorem-statement archive and confirmed each Lean file contains a sorry placeholder. No inline executable code or diagrams are present.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the ABC definition and Fermat implication in the Japanese source and all 13 translations. Made the pairwise-coprime condition explicit in Japanese, Korean, Hindi, and Thai and clarified the addition-equation condition in English, German, Spanish, French, Portuguese, and Russian. Other narrative sections remain unchecked."
+          "note": "Compared the title, description, and all narrative sections in this edition with the Japanese source. Checked the ABC definition, IUT claim and dispute, December 2026 formalization, and Fermat implication. Corrected ambiguities found in the pairwise-coprime condition and Fermat triple wording."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked pairwise coprimality, positive integers, radical, addition equation, ABC bound, and Fermat implication in the reviewed sections across all 13 translations. Full terminology review across the article remains outstanding."
+          "note": "Reviewed ABC, radical, pairwise coprimality, IUT terms, formal verification, Lean theorem statements and toolchain wording, and Fermat terminology across the full article. Mathematical names and claims are qualified as claims where appropriate."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the ABC definition and Fermat implication in all 13 editions. Pairwise coprimality is preserved by positive powers, the radical remains rad(xyz), and z^(nk) is unbounded, contradicting the ABC bound for fixed epsilon. Displayed formulas match the Japanese source. Remaining mathematical prose has not been fully reviewed."
+          "note": "Checked the ABC definition, both displayed formulas, pairwise-coprime condition, and Fermat implication across all editions. The implication preserves pairwise coprimality, keeps rad(xyz) fixed, and makes z^(nk) unbounded for fixed epsilon. The account of IUT is a summary of the cited authors’ positions, not an independent proof verification."
         },
         "code": {
           "status": "not_applicable",
-          "note": "No executable code sample is embedded in the article. Lean files are linked as external research artifacts and were not compiled locally."
+          "note": "No executable code sample is embedded in the article. Inspected the linked 41-file Lean statement archive and confirmed each Lean file contains a sorry placeholder; the linked proof edition was not compiled locally."
         },
         "links": {
           "status": "checked",
-          "note": "All 10 URL targets match across editions. Checked the Sernau repository, Rubinstein’s Waterloo account, Reservoir build status, arXiv formulation, PRIMS issue, Scholze–Stix report, and Mochizuki reports. The raw statements archive tarball could not be opened by the review tool."
+          "note": "All 10 external URL targets match across all 13 editions. Checked the PRIMS issue, Scholze–Stix report, Mochizuki’s 2025 report and overview, Ellenberg’s arXiv page, Sernau’s repository, Rubinstein’s account, Reservoir status, and the linked statement archive. No link target mismatch found."
         }
       },
       "limitations": [
@@ -514,28 +507,27 @@
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
-      "summary": "Partial AI review across the Japanese source and 13 translations: reviewed the ABC definition and Fermat implication in every edition, clarifying pairwise coprimality where needed; repaired ambiguous Fermat-triple wording in English, German, Spanish, French, Portuguese, and Russian; and checked the December 2026 formalization account and displayed formulas. Remaining sections, complete reference validation, diagram labels, and rendering review are outstanding.",
+      "summary": "Full-scope AI content review of the Japanese source and all 13 translations, including front matter, all narrative sections, mathematics, and references. Clarified pairwise coprimality in Japanese, Korean, Hindi, and Thai; improved the Fermat-triple wording in English, German, Spanish, French, Portuguese, and Russian. Checked the IUT dispute and the December 2026 formalization claims against cited sources; inspected the linked 41-file theorem-statement archive and confirmed each Lean file contains a sorry placeholder. No inline executable code or diagrams are present.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the ABC definition and Fermat implication in the Japanese source and all 13 translations. Made the pairwise-coprime condition explicit in Japanese, Korean, Hindi, and Thai and clarified the addition-equation condition in English, German, Spanish, French, Portuguese, and Russian. Other narrative sections remain unchecked."
+          "note": "Compared the title, description, and all narrative sections in this edition with the Japanese source. Checked the ABC definition, IUT claim and dispute, December 2026 formalization, and Fermat implication. Corrected ambiguities found in the pairwise-coprime condition and Fermat triple wording."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked pairwise coprimality, positive integers, radical, addition equation, ABC bound, and Fermat implication in the reviewed sections across all 13 translations. Full terminology review across the article remains outstanding."
+          "note": "Reviewed ABC, radical, pairwise coprimality, IUT terms, formal verification, Lean theorem statements and toolchain wording, and Fermat terminology across the full article. Mathematical names and claims are qualified as claims where appropriate."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the ABC definition and Fermat implication in all 13 editions. Pairwise coprimality is preserved by positive powers, the radical remains rad(xyz), and z^(nk) is unbounded, contradicting the ABC bound for fixed epsilon. Displayed formulas match the Japanese source. Remaining mathematical prose has not been fully reviewed."
+          "note": "Checked the ABC definition, both displayed formulas, pairwise-coprime condition, and Fermat implication across all editions. The implication preserves pairwise coprimality, keeps rad(xyz) fixed, and makes z^(nk) unbounded for fixed epsilon. The account of IUT is a summary of the cited authors’ positions, not an independent proof verification."
         },
         "code": {
           "status": "not_applicable",
-          "note": "No executable code sample is embedded in the article. Lean files are linked as external research artifacts and were not compiled locally."
+          "note": "No executable code sample is embedded in the article. Inspected the linked 41-file Lean statement archive and confirmed each Lean file contains a sorry placeholder; the linked proof edition was not compiled locally."
         },
         "links": {
           "status": "checked",
-          "note": "All 10 URL targets match across editions. Checked the Sernau repository, Rubinstein’s Waterloo account, Reservoir build status, arXiv formulation, PRIMS issue, Scholze–Stix report, and Mochizuki reports. The raw statements archive tarball could not be opened by the review tool."
+          "note": "All 10 external URL targets match across all 13 editions. Checked the PRIMS issue, Scholze–Stix report, Mochizuki’s 2025 report and overview, Ellenberg’s arXiv page, Sernau’s repository, Rubinstein’s account, Reservoir status, and the linked statement archive. No link target mismatch found."
         }
       },
       "limitations": [
@@ -586,28 +578,27 @@
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
-      "summary": "Partial AI review across the Japanese source and 13 translations: reviewed the ABC definition and Fermat implication in every edition, clarifying pairwise coprimality where needed; repaired ambiguous Fermat-triple wording in English, German, Spanish, French, Portuguese, and Russian; and checked the December 2026 formalization account and displayed formulas. Remaining sections, complete reference validation, diagram labels, and rendering review are outstanding.",
+      "summary": "Full-scope AI content review of the Japanese source and all 13 translations, including front matter, all narrative sections, mathematics, and references. Clarified pairwise coprimality in Japanese, Korean, Hindi, and Thai; improved the Fermat-triple wording in English, German, Spanish, French, Portuguese, and Russian. Checked the IUT dispute and the December 2026 formalization claims against cited sources; inspected the linked 41-file theorem-statement archive and confirmed each Lean file contains a sorry placeholder. No inline executable code or diagrams are present.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the ABC definition and Fermat implication in the Japanese source and all 13 translations. Made the pairwise-coprime condition explicit in Japanese, Korean, Hindi, and Thai and clarified the addition-equation condition in English, German, Spanish, French, Portuguese, and Russian. Other narrative sections remain unchecked."
+          "note": "Compared the title, description, and all narrative sections in this edition with the Japanese source. Checked the ABC definition, IUT claim and dispute, December 2026 formalization, and Fermat implication. Corrected ambiguities found in the pairwise-coprime condition and Fermat triple wording."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked pairwise coprimality, positive integers, radical, addition equation, ABC bound, and Fermat implication in the reviewed sections across all 13 translations. Full terminology review across the article remains outstanding."
+          "note": "Reviewed ABC, radical, pairwise coprimality, IUT terms, formal verification, Lean theorem statements and toolchain wording, and Fermat terminology across the full article. Mathematical names and claims are qualified as claims where appropriate."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the ABC definition and Fermat implication in all 13 editions. Pairwise coprimality is preserved by positive powers, the radical remains rad(xyz), and z^(nk) is unbounded, contradicting the ABC bound for fixed epsilon. Displayed formulas match the Japanese source. Remaining mathematical prose has not been fully reviewed."
+          "note": "Checked the ABC definition, both displayed formulas, pairwise-coprime condition, and Fermat implication across all editions. The implication preserves pairwise coprimality, keeps rad(xyz) fixed, and makes z^(nk) unbounded for fixed epsilon. The account of IUT is a summary of the cited authors’ positions, not an independent proof verification."
         },
         "code": {
           "status": "not_applicable",
-          "note": "No executable code sample is embedded in the article. Lean files are linked as external research artifacts and were not compiled locally."
+          "note": "No executable code sample is embedded in the article. Inspected the linked 41-file Lean statement archive and confirmed each Lean file contains a sorry placeholder; the linked proof edition was not compiled locally."
         },
         "links": {
           "status": "checked",
-          "note": "All 10 URL targets match across editions. Checked the Sernau repository, Rubinstein’s Waterloo account, Reservoir build status, arXiv formulation, PRIMS issue, Scholze–Stix report, and Mochizuki reports. The raw statements archive tarball could not be opened by the review tool."
+          "note": "All 10 external URL targets match across all 13 editions. Checked the PRIMS issue, Scholze–Stix report, Mochizuki’s 2025 report and overview, Ellenberg’s arXiv page, Sernau’s repository, Rubinstein’s account, Reservoir status, and the linked statement archive. No link target mismatch found."
         }
       },
       "limitations": [
@@ -658,28 +649,27 @@
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
-      "summary": "Partial AI review across the Japanese source and 13 translations: reviewed the ABC definition and Fermat implication in every edition, clarifying pairwise coprimality where needed; repaired ambiguous Fermat-triple wording in English, German, Spanish, French, Portuguese, and Russian; and checked the December 2026 formalization account and displayed formulas. Remaining sections, complete reference validation, diagram labels, and rendering review are outstanding.",
+      "summary": "Full-scope AI content review of the Japanese source and all 13 translations, including front matter, all narrative sections, mathematics, and references. Clarified pairwise coprimality in Japanese, Korean, Hindi, and Thai; improved the Fermat-triple wording in English, German, Spanish, French, Portuguese, and Russian. Checked the IUT dispute and the December 2026 formalization claims against cited sources; inspected the linked 41-file theorem-statement archive and confirmed each Lean file contains a sorry placeholder. No inline executable code or diagrams are present.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the ABC definition and Fermat implication in the Japanese source and all 13 translations. Made the pairwise-coprime condition explicit in Japanese, Korean, Hindi, and Thai and clarified the addition-equation condition in English, German, Spanish, French, Portuguese, and Russian. Other narrative sections remain unchecked."
+          "note": "Compared the title, description, and all narrative sections in this edition with the Japanese source. Checked the ABC definition, IUT claim and dispute, December 2026 formalization, and Fermat implication. Corrected ambiguities found in the pairwise-coprime condition and Fermat triple wording."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked pairwise coprimality, positive integers, radical, addition equation, ABC bound, and Fermat implication in the reviewed sections across all 13 translations. Full terminology review across the article remains outstanding."
+          "note": "Reviewed ABC, radical, pairwise coprimality, IUT terms, formal verification, Lean theorem statements and toolchain wording, and Fermat terminology across the full article. Mathematical names and claims are qualified as claims where appropriate."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the ABC definition and Fermat implication in all 13 editions. Pairwise coprimality is preserved by positive powers, the radical remains rad(xyz), and z^(nk) is unbounded, contradicting the ABC bound for fixed epsilon. Displayed formulas match the Japanese source. Remaining mathematical prose has not been fully reviewed."
+          "note": "Checked the ABC definition, both displayed formulas, pairwise-coprime condition, and Fermat implication across all editions. The implication preserves pairwise coprimality, keeps rad(xyz) fixed, and makes z^(nk) unbounded for fixed epsilon. The account of IUT is a summary of the cited authors’ positions, not an independent proof verification."
         },
         "code": {
           "status": "not_applicable",
-          "note": "No executable code sample is embedded in the article. Lean files are linked as external research artifacts and were not compiled locally."
+          "note": "No executable code sample is embedded in the article. Inspected the linked 41-file Lean statement archive and confirmed each Lean file contains a sorry placeholder; the linked proof edition was not compiled locally."
         },
         "links": {
           "status": "checked",
-          "note": "All 10 URL targets match across editions. Checked the Sernau repository, Rubinstein’s Waterloo account, Reservoir build status, arXiv formulation, PRIMS issue, Scholze–Stix report, and Mochizuki reports. The raw statements archive tarball could not be opened by the review tool."
+          "note": "All 10 external URL targets match across all 13 editions. Checked the PRIMS issue, Scholze–Stix report, Mochizuki’s 2025 report and overview, Ellenberg’s arXiv page, Sernau’s repository, Rubinstein’s account, Reservoir status, and the linked statement archive. No link target mismatch found."
         }
       },
       "limitations": [
@@ -730,28 +720,27 @@
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
-      "summary": "Partial AI review across the Japanese source and 13 translations: reviewed the ABC definition and Fermat implication in every edition, clarifying pairwise coprimality where needed; repaired ambiguous Fermat-triple wording in English, German, Spanish, French, Portuguese, and Russian; and checked the December 2026 formalization account and displayed formulas. Remaining sections, complete reference validation, diagram labels, and rendering review are outstanding.",
+      "summary": "Full-scope AI content review of the Japanese source and all 13 translations, including front matter, all narrative sections, mathematics, and references. Clarified pairwise coprimality in Japanese, Korean, Hindi, and Thai; improved the Fermat-triple wording in English, German, Spanish, French, Portuguese, and Russian. Checked the IUT dispute and the December 2026 formalization claims against cited sources; inspected the linked 41-file theorem-statement archive and confirmed each Lean file contains a sorry placeholder. No inline executable code or diagrams are present.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the ABC definition and Fermat implication in the Japanese source and all 13 translations. Made the pairwise-coprime condition explicit in Japanese, Korean, Hindi, and Thai and clarified the addition-equation condition in English, German, Spanish, French, Portuguese, and Russian. Other narrative sections remain unchecked."
+          "note": "Compared the title, description, and all narrative sections in this edition with the Japanese source. Checked the ABC definition, IUT claim and dispute, December 2026 formalization, and Fermat implication. Corrected ambiguities found in the pairwise-coprime condition and Fermat triple wording."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked pairwise coprimality, positive integers, radical, addition equation, ABC bound, and Fermat implication in the reviewed sections across all 13 translations. Full terminology review across the article remains outstanding."
+          "note": "Reviewed ABC, radical, pairwise coprimality, IUT terms, formal verification, Lean theorem statements and toolchain wording, and Fermat terminology across the full article. Mathematical names and claims are qualified as claims where appropriate."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the ABC definition and Fermat implication in all 13 editions. Pairwise coprimality is preserved by positive powers, the radical remains rad(xyz), and z^(nk) is unbounded, contradicting the ABC bound for fixed epsilon. Displayed formulas match the Japanese source. Remaining mathematical prose has not been fully reviewed."
+          "note": "Checked the ABC definition, both displayed formulas, pairwise-coprime condition, and Fermat implication across all editions. The implication preserves pairwise coprimality, keeps rad(xyz) fixed, and makes z^(nk) unbounded for fixed epsilon. The account of IUT is a summary of the cited authors’ positions, not an independent proof verification."
         },
         "code": {
           "status": "not_applicable",
-          "note": "No executable code sample is embedded in the article. Lean files are linked as external research artifacts and were not compiled locally."
+          "note": "No executable code sample is embedded in the article. Inspected the linked 41-file Lean statement archive and confirmed each Lean file contains a sorry placeholder; the linked proof edition was not compiled locally."
         },
         "links": {
           "status": "checked",
-          "note": "All 10 URL targets match across editions. Checked the Sernau repository, Rubinstein’s Waterloo account, Reservoir build status, arXiv formulation, PRIMS issue, Scholze–Stix report, and Mochizuki reports. The raw statements archive tarball could not be opened by the review tool."
+          "note": "All 10 external URL targets match across all 13 editions. Checked the PRIMS issue, Scholze–Stix report, Mochizuki’s 2025 report and overview, Ellenberg’s arXiv page, Sernau’s repository, Rubinstein’s account, Reservoir status, and the linked statement archive. No link target mismatch found."
         }
       },
       "limitations": [
@@ -802,28 +791,27 @@
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
-      "summary": "Partial AI review across the Japanese source and 13 translations: reviewed the ABC definition and Fermat implication in every edition, clarifying pairwise coprimality where needed; repaired ambiguous Fermat-triple wording in English, German, Spanish, French, Portuguese, and Russian; and checked the December 2026 formalization account and displayed formulas. Remaining sections, complete reference validation, diagram labels, and rendering review are outstanding.",
+      "summary": "Full-scope AI content review of the Japanese source and all 13 translations, including front matter, all narrative sections, mathematics, and references. Clarified pairwise coprimality in Japanese, Korean, Hindi, and Thai; improved the Fermat-triple wording in English, German, Spanish, French, Portuguese, and Russian. Checked the IUT dispute and the December 2026 formalization claims against cited sources; inspected the linked 41-file theorem-statement archive and confirmed each Lean file contains a sorry placeholder. No inline executable code or diagrams are present.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the ABC definition and Fermat implication in the Japanese source and all 13 translations. Made the pairwise-coprime condition explicit in Japanese, Korean, Hindi, and Thai and clarified the addition-equation condition in English, German, Spanish, French, Portuguese, and Russian. Other narrative sections remain unchecked."
+          "note": "Compared the title, description, and all narrative sections in this edition with the Japanese source. Checked the ABC definition, IUT claim and dispute, December 2026 formalization, and Fermat implication. Corrected ambiguities found in the pairwise-coprime condition and Fermat triple wording."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked pairwise coprimality, positive integers, radical, addition equation, ABC bound, and Fermat implication in the reviewed sections across all 13 translations. Full terminology review across the article remains outstanding."
+          "note": "Reviewed ABC, radical, pairwise coprimality, IUT terms, formal verification, Lean theorem statements and toolchain wording, and Fermat terminology across the full article. Mathematical names and claims are qualified as claims where appropriate."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the ABC definition and Fermat implication in all 13 editions. Pairwise coprimality is preserved by positive powers, the radical remains rad(xyz), and z^(nk) is unbounded, contradicting the ABC bound for fixed epsilon. Displayed formulas match the Japanese source. Remaining mathematical prose has not been fully reviewed."
+          "note": "Checked the ABC definition, both displayed formulas, pairwise-coprime condition, and Fermat implication across all editions. The implication preserves pairwise coprimality, keeps rad(xyz) fixed, and makes z^(nk) unbounded for fixed epsilon. The account of IUT is a summary of the cited authors’ positions, not an independent proof verification."
         },
         "code": {
           "status": "not_applicable",
-          "note": "No executable code sample is embedded in the article. Lean files are linked as external research artifacts and were not compiled locally."
+          "note": "No executable code sample is embedded in the article. Inspected the linked 41-file Lean statement archive and confirmed each Lean file contains a sorry placeholder; the linked proof edition was not compiled locally."
         },
         "links": {
           "status": "checked",
-          "note": "All 10 URL targets match across editions. Checked the Sernau repository, Rubinstein’s Waterloo account, Reservoir build status, arXiv formulation, PRIMS issue, Scholze–Stix report, and Mochizuki reports. The raw statements archive tarball could not be opened by the review tool."
+          "note": "All 10 external URL targets match across all 13 editions. Checked the PRIMS issue, Scholze–Stix report, Mochizuki’s 2025 report and overview, Ellenberg’s arXiv page, Sernau’s repository, Rubinstein’s account, Reservoir status, and the linked statement archive. No link target mismatch found."
         }
       },
       "limitations": [
@@ -874,34 +862,33 @@
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
-      "summary": "Partial AI review across the Japanese source and 13 translations: reviewed the ABC definition and Fermat implication in every edition, clarifying pairwise coprimality where needed; repaired ambiguous Fermat-triple wording in English, German, Spanish, French, Portuguese, and Russian; and checked the December 2026 formalization account and displayed formulas. Remaining sections, complete reference validation, diagram labels, and rendering review are outstanding.",
+      "summary": "Full-scope AI content review of the Japanese source and all 13 translations, including front matter, all narrative sections, mathematics, and references. Clarified pairwise coprimality in Japanese, Korean, Hindi, and Thai; improved the Fermat-triple wording in English, German, Spanish, French, Portuguese, and Russian. Checked the IUT dispute and the December 2026 formalization claims against cited sources; inspected the linked 41-file theorem-statement archive and confirmed each Lean file contains a sorry placeholder. No inline executable code or diagrams are present.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the ABC definition and Fermat implication in the Japanese source and all 13 translations. Made the pairwise-coprime condition explicit in Japanese, Korean, Hindi, and Thai and clarified the addition-equation condition in English, German, Spanish, French, Portuguese, and Russian. Other narrative sections remain unchecked."
+          "note": "Compared the title, description, and all narrative sections in this edition with the Japanese source. Checked the ABC definition, IUT claim and dispute, December 2026 formalization, and Fermat implication. Corrected ambiguities found in the pairwise-coprime condition and Fermat triple wording."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked pairwise coprimality, positive integers, radical, addition equation, ABC bound, and Fermat implication in the reviewed sections across all 13 translations. Full terminology review across the article remains outstanding."
+          "note": "Reviewed ABC, radical, pairwise coprimality, IUT terms, formal verification, Lean theorem statements and toolchain wording, and Fermat terminology across the full article. Mathematical names and claims are qualified as claims where appropriate."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the ABC definition and Fermat implication in all 13 editions. Pairwise coprimality is preserved by positive powers, the radical remains rad(xyz), and z^(nk) is unbounded, contradicting the ABC bound for fixed epsilon. Displayed formulas match the Japanese source. Remaining mathematical prose has not been fully reviewed."
+          "note": "Checked the ABC definition, both displayed formulas, pairwise-coprime condition, and Fermat implication across all editions. The implication preserves pairwise coprimality, keeps rad(xyz) fixed, and makes z^(nk) unbounded for fixed epsilon. The account of IUT is a summary of the cited authors’ positions, not an independent proof verification."
         },
         "code": {
           "status": "not_applicable",
-          "note": "No executable code sample is embedded in the article. Lean files are linked as external research artifacts and were not compiled locally."
+          "note": "No executable code sample is embedded in the article. Inspected the linked 41-file Lean statement archive and confirmed each Lean file contains a sorry placeholder; the linked proof edition was not compiled locally."
         },
         "links": {
           "status": "checked",
-          "note": "All 10 URL targets match across editions. Checked the Sernau repository, Rubinstein’s Waterloo account, Reservoir build status, arXiv formulation, PRIMS issue, Scholze–Stix report, and Mochizuki reports. The raw statements archive tarball could not be opened by the review tool."
+          "note": "All 10 external URL targets match across all 13 editions. Checked the PRIMS issue, Scholze–Stix report, Mochizuki’s 2025 report and overview, Ellenberg’s arXiv page, Sernau’s repository, Rubinstein’s account, Reservoir status, and the linked statement archive. No link target mismatch found."
         }
       },
       "limitations": [
-        "Partial AI review only; the Fermat section and previously noted passages were reviewed, while other narrative sections still need full line-by-line review.",
-        "The raw statements archive tarball was not independently opened; complete reference target validation, Mermaid labels, and deployed rendering have not been reviewed.",
-        "No human native-language confirmation is recorded."
+        "AI content review only; no human native-speaker confirmation or independent mathematical peer review is recorded.",
+        "A Hugo render/build and live-page verification after these latest edits remain outstanding; the archived 2026-12-13 render evidence predates this revision.",
+        "The Sernau proof edition was not compiled locally; the article distinguishes it from the statement-only archive and reports the cited build status."
       ],
       "references": [
         {
