@@ -42,12 +42,12 @@ Einige Tests zur Suche und Beantwortung von Fragen in langen Kontexten zeigen, d
 
 ### 1.2 Eigenschaften von probabilistischen generativen Modellen und „Halluzinationen“
 
-Das Wesen eines [LLM](https://kenji.blog/de/p/large-language-models-llm-transformer-prompt-engineering/) ist ein „probabilistisches generatives Modell“, das basierend auf dem eingegebenen Kontext (Prompt) und den bisherigen Generierungsergebnissen das Token vorhersagt, das mit der höchsten Wahrscheinlichkeit als Nächstes erscheint.
+Autoregressive große Sprachmodelle schätzen auf Grundlage des bisherigen Kontexts eine Wahrscheinlichkeitsverteilung für das nächste Token. Das Decoding-Verfahren bestimmt, ob das wahrscheinlichste Token ausgewählt oder ein Token gezogen wird; daher ist das Token mit der höchsten Wahrscheinlichkeit nicht immer die Ausgabe.
 
 $$ P(w_t | w_{1:t-1}) = \text{softmax}(W \cdot h_t) $$
 
-Das Modell hat aus riesigen Trainingsdaten lediglich die „statistischen Ko-Okkurrenz-Beziehungen von Wörtern“ gelernt und versteht weder die „Bedeutung (Semantics)“ des generierten Codes noch die „Auswirkungen der Ausführungsergebnisse in der realen Welt“. Dadurch entstehen „Halluzinationen“.
-Bugs, bei denen nicht existierende, fiktive Bibliotheksfunktionen aufgerufen werden oder Variablen übergeben werden, deren Typen nicht ganz übereinstimmen, sind lediglich das Ergebnis davon, dass das LLM eine „grammatikalisch plausibel wirkende (hochwahrscheinliche) Token-Sequenz“ generiert hat.
+Modelle lernen Muster und Repräsentationen aus Trainingsdaten, doch das garantiert weder die Richtigkeit jeder Antwort noch eine verlässliche und aktuelle Grundlage. Sie können plausibel wirkenden, aber falschen Text oder Code erzeugen; das wird häufig als Halluzination bezeichnet. Ursachen sind nicht auf Wort-Kookkurrenzen beschränkt, sondern können auch Daten, Kontext, Decoding und Bewertung umfassen.
+Beispiele sind Aufrufe nicht vorhandener Bibliotheksfunktionen oder inkompatible Typen. Solche Ausgaben müssen anhand der Dokumentation und durch Tests geprüft werden; sie sind keine zwangsläufige Folge eines einzigen Generierungsmechanismus.
 
 ### 1.3 Fehlen von Real-World Grounding
 

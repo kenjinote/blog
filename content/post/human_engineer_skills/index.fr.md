@@ -42,12 +42,12 @@ Certains tests de recherche d’information et de réponse aux questions dans de
 
 ### 1.2 Caractéristiques des modèles génératifs probabilistes et "Hallucinations"
 
-L'essence d'un LLM est un "modèle génératif probabiliste" qui prédit le jeton avec la plus grande probabilité d'apparaître ensuite, en fonction du contexte entré (prompt) et des résultats générés jusqu'à présent.
+Les grands modèles de langage autorégressifs estiment une distribution de probabilité sur le prochain jeton à partir du contexte précédent. La méthode de décodage détermine si le jeton le plus probable est choisi ou si un jeton est échantillonné ; le jeton le plus probable n’est donc pas toujours celui qui est produit.
 
 $$ P(w_t | w_{1:t-1}) = \text{softmax}(W \cdot h_t) $$
 
-Le modèle n'a appris que les "relations de cooccurrence statistiques des mots" à partir d'une quantité massive de données d'entraînement, et ne comprend pas le "sens (Semantics)" ou "l'impact des résultats d'exécution dans le monde réel" du code généré. C'est ce qui provoque des "hallucinations".
-Les bugs tels que l'appel d'une fonction de bibliothèque inexistante ou la transmission de variables dont les types ne correspondent pas tout à fait, ne sont que le résultat d'un LLM générant une "séquence de jetons grammaticalement plausible (avec une forte probabilité)".
+Les modèles apprennent des motifs et des représentations à partir des données d’entraînement, mais cela ne garantit ni la véracité de chaque réponse ni son ancrage dans des informations fiables et à jour. Ils peuvent générer du texte ou du code plausible mais faux, phénomène souvent appelé hallucination. Ses causes ne se limitent pas à la cooccurrence des mots : les données, le contexte, le décodage et l’évaluation peuvent aussi intervenir.
+Il peut s’agir d’appeler une fonction de bibliothèque inexistante ou d’utiliser des types incompatibles. Ces sorties doivent être vérifiées avec la documentation et des tests ; elles ne découlent pas inévitablement d’un mécanisme unique de génération.
 
 ### 1.3 Absence d'ancrage dans le monde réel (Grounding)
 

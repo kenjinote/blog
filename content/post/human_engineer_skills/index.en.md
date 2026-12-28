@@ -42,12 +42,12 @@ Some long-context retrieval and question-answering tests find position-sensitive
 
 ### 1.2 Characteristics of Probabilistic Generative Models and "Hallucinations"
 
-The true nature of an LLM is a "probabilistic generative model" that predicts the token with the highest probability of appearing next, based on the input context (prompt) and the generation results so far.
+Autoregressive large language models estimate a probability distribution over the next token given the preceding context. The decoding method determines whether the highest-probability token is chosen or a token is sampled, so the most probable token is not always the output.
 
 $$ P(w_t | w_{1:t-1}) = \text{softmax}(W \cdot h_t) $$
 
-The model merely learns "statistical co-occurrence relationships of words" from vast amounts of training data, and does not understand the "Semantics" of the generated code or the "real-world implications of the execution results." This is what causes "hallucinations."
-Bugs such as calling imaginary library functions that do not exist, or passing variables with subtly mismatched types, are simply the result of the LLM generating a "grammatically plausible (high probability) sequence of tokens."
+Models learn patterns and representations from training data, but this does not guarantee that every answer is true or grounded in reliable, current information. They can generate plausible-looking but false text or code, commonly called hallucination. Causes are not limited to word co-occurrence; data, context, decoding, and evaluation can also matter.
+Examples include calling a nonexistent library function or passing incompatible types. Such output should be checked against documentation and tests; it is not an inevitable result of one single generation mechanism.
 
 ### 1.3 Lack of Real-World Grounding
 

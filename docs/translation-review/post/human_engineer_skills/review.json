@@ -5,21 +5,21 @@
     "post/human_engineer_skills/index.ar.md": {
       "source": "post/human_engineer_skills/index.md",
       "translation": "post/human_engineer_skills/index.ar.md",
-      "sourceHash": "b093f36158f9cbc6afb15ff9471682c02ebfcc662449bc1bd9bca4967f5b6998",
-      "translationHash": "966e5203d9683d77b0f7fe8d487e3cc71f86ebd8bb3ad9ab0b50a7b0fcc8ee0a",
+      "sourceHash": "71738f12717473c1960def817541fae47710460424e7f6c201c9df015875b9c8",
+      "translationHash": "c2f19dde0660196c1b15817222973746c59773ce0c58846afa55bb92fcb18016",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Targeted AI review across the Japanese source and 12 translations of selected LLM, grounding, stakeholder, DDD, distributed-system, CAP, async-communication, observability, runtime-debugging, value/time-allocation, and conclusion passages. Corrected technical scope, removed unsupported metrics and value formulas, fixed a wrong link, and distinguished AI assistance from accountable review. Some article passages remain unchecked.",
+      "summary": "Targeted AI review across the Japanese source and 12 translations of selected LLM generation/hallucination, grounding, stakeholder, DDD, distributed-system, CAP, async-communication, observability, runtime-debugging, value/time-allocation, and conclusion passages. Corrected technical scope, removed unsupported metrics/value formulas, fixed a wrong link, and distinguished AI assistance from accountable review. Some article passages remain unchecked.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared selected claims on attention, long-context retrieval, grounding, stakeholder communication, DDD modeling and language, CAP, sync/async tradeoffs, observability, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
+          "note": "Compared selected claims on autoregressive generation, hallucination, attention, long-context retrieval, grounding, stakeholder communication, DDD, CAP, sync/async tradeoffs, observability, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked revised terms for dense self-attention, FlashAttention, Sparse Attention, selective state-space models, ubiquitous language, bounded contexts, CAP properties, eventual consistency, Saga, CQRS, telemetry, OpenTelemetry, and least-privilege access."
+          "note": "Checked revised terms for next-token distributions, decoding, hallucination, dense self-attention, FlashAttention, Sparse Attention, selective state-space models, ubiquitous language, bounded contexts, CAP, eventual consistency, Saga, CQRS, telemetry, OpenTelemetry, and least-privilege access."
         },
         "mathematics": {
           "status": "checked",
@@ -31,12 +31,12 @@
         },
         "links": {
           "status": "checked",
-          "note": "Removed an unrelated Terraform link and added source links for attention, FlashAttention, Mamba, long-context position effects, and OpenTelemetry. Checked localized CAP and DDD source references in the evidence. Remaining article links have not all been verified."
+          "note": "Removed an unrelated Terraform link and added source links for attention, FlashAttention, Mamba, long-context position effects, and OpenTelemetry. The evidence includes references for DDD and hallucination claims. Remaining article links have not all been verified."
         }
       },
       "limitations": [
         "Partial review only: selected claims across sections 1–7 were compared; the complete article was not reviewed sentence by sentence.",
-        "The section 5 introduction, the remaining hallucination explanation, Mermaid diagrams, references, and remaining internal/external links need a full audit.",
+        "The section 5 introduction, some remaining LLM claims, Mermaid diagrams, article references, and remaining internal/external links need a full audit.",
         "No build or rendered-page review was performed."
       ],
       "references": [
@@ -67,27 +67,31 @@
         {
           "title": "DDD Reference - Domain Language",
           "url": "https://www.domainlanguage.com/ddd/reference/"
+        },
+        {
+          "title": "Why language models hallucinate",
+          "url": "https://openai.com/index/why-language-models-hallucinate/"
         }
       ]
     },
     "post/human_engineer_skills/index.de.md": {
       "source": "post/human_engineer_skills/index.md",
       "translation": "post/human_engineer_skills/index.de.md",
-      "sourceHash": "b093f36158f9cbc6afb15ff9471682c02ebfcc662449bc1bd9bca4967f5b6998",
-      "translationHash": "1f7aa2e840cdc2686e38c3795e3360e68db28e2597d96db5fddb4b7c16dd7796",
+      "sourceHash": "71738f12717473c1960def817541fae47710460424e7f6c201c9df015875b9c8",
+      "translationHash": "b8de80a390b90fdb7b0269dbc4e182d8a1d3d8b8a082a42fbdc18e1cc9f74155",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Targeted AI review across the Japanese source and 12 translations of selected LLM, grounding, stakeholder, DDD, distributed-system, CAP, async-communication, observability, runtime-debugging, value/time-allocation, and conclusion passages. Corrected technical scope, removed unsupported metrics and value formulas, fixed a wrong link, and distinguished AI assistance from accountable review. Some article passages remain unchecked.",
+      "summary": "Targeted AI review across the Japanese source and 12 translations of selected LLM generation/hallucination, grounding, stakeholder, DDD, distributed-system, CAP, async-communication, observability, runtime-debugging, value/time-allocation, and conclusion passages. Corrected technical scope, removed unsupported metrics/value formulas, fixed a wrong link, and distinguished AI assistance from accountable review. Some article passages remain unchecked.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared selected claims on attention, long-context retrieval, grounding, stakeholder communication, DDD modeling and language, CAP, sync/async tradeoffs, observability, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
+          "note": "Compared selected claims on autoregressive generation, hallucination, attention, long-context retrieval, grounding, stakeholder communication, DDD, CAP, sync/async tradeoffs, observability, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked revised terms for dense self-attention, FlashAttention, Sparse Attention, selective state-space models, ubiquitous language, bounded contexts, CAP properties, eventual consistency, Saga, CQRS, telemetry, OpenTelemetry, and least-privilege access."
+          "note": "Checked revised terms for next-token distributions, decoding, hallucination, dense self-attention, FlashAttention, Sparse Attention, selective state-space models, ubiquitous language, bounded contexts, CAP, eventual consistency, Saga, CQRS, telemetry, OpenTelemetry, and least-privilege access."
         },
         "mathematics": {
           "status": "checked",
@@ -99,12 +103,12 @@
         },
         "links": {
           "status": "checked",
-          "note": "Removed an unrelated Terraform link and added source links for attention, FlashAttention, Mamba, long-context position effects, and OpenTelemetry. Checked localized CAP and DDD source references in the evidence. Remaining article links have not all been verified."
+          "note": "Removed an unrelated Terraform link and added source links for attention, FlashAttention, Mamba, long-context position effects, and OpenTelemetry. The evidence includes references for DDD and hallucination claims. Remaining article links have not all been verified."
         }
       },
       "limitations": [
         "Partial review only: selected claims across sections 1–7 were compared; the complete article was not reviewed sentence by sentence.",
-        "The section 5 introduction, the remaining hallucination explanation, Mermaid diagrams, references, and remaining internal/external links need a full audit.",
+        "The section 5 introduction, some remaining LLM claims, Mermaid diagrams, article references, and remaining internal/external links need a full audit.",
         "No build or rendered-page review was performed."
       ],
       "references": [
@@ -135,27 +139,31 @@
         {
           "title": "DDD Reference - Domain Language",
           "url": "https://www.domainlanguage.com/ddd/reference/"
+        },
+        {
+          "title": "Why language models hallucinate",
+          "url": "https://openai.com/index/why-language-models-hallucinate/"
         }
       ]
     },
     "post/human_engineer_skills/index.en.md": {
       "source": "post/human_engineer_skills/index.md",
       "translation": "post/human_engineer_skills/index.en.md",
-      "sourceHash": "b093f36158f9cbc6afb15ff9471682c02ebfcc662449bc1bd9bca4967f5b6998",
-      "translationHash": "9ae4902bf087bcbd06915c04ace353f2450d05e5c4e6a38379fef63d93985c29",
+      "sourceHash": "71738f12717473c1960def817541fae47710460424e7f6c201c9df015875b9c8",
+      "translationHash": "81976181337f82208f2b7e2d283259259d24fb7c3f78619ed94ab20125b733ef",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Targeted AI review across the Japanese source and 12 translations of selected LLM, grounding, stakeholder, DDD, distributed-system, CAP, async-communication, observability, runtime-debugging, value/time-allocation, and conclusion passages. Corrected technical scope, removed unsupported metrics and value formulas, fixed a wrong link, and distinguished AI assistance from accountable review. Some article passages remain unchecked.",
+      "summary": "Targeted AI review across the Japanese source and 12 translations of selected LLM generation/hallucination, grounding, stakeholder, DDD, distributed-system, CAP, async-communication, observability, runtime-debugging, value/time-allocation, and conclusion passages. Corrected technical scope, removed unsupported metrics/value formulas, fixed a wrong link, and distinguished AI assistance from accountable review. Some article passages remain unchecked.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared selected claims on attention, long-context retrieval, grounding, stakeholder communication, DDD modeling and language, CAP, sync/async tradeoffs, observability, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
+          "note": "Compared selected claims on autoregressive generation, hallucination, attention, long-context retrieval, grounding, stakeholder communication, DDD, CAP, sync/async tradeoffs, observability, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked revised terms for dense self-attention, FlashAttention, Sparse Attention, selective state-space models, ubiquitous language, bounded contexts, CAP properties, eventual consistency, Saga, CQRS, telemetry, OpenTelemetry, and least-privilege access."
+          "note": "Checked revised terms for next-token distributions, decoding, hallucination, dense self-attention, FlashAttention, Sparse Attention, selective state-space models, ubiquitous language, bounded contexts, CAP, eventual consistency, Saga, CQRS, telemetry, OpenTelemetry, and least-privilege access."
         },
         "mathematics": {
           "status": "checked",
@@ -167,12 +175,12 @@
         },
         "links": {
           "status": "checked",
-          "note": "Removed an unrelated Terraform link and added source links for attention, FlashAttention, Mamba, long-context position effects, and OpenTelemetry. Checked localized CAP and DDD source references in the evidence. Remaining article links have not all been verified."
+          "note": "Removed an unrelated Terraform link and added source links for attention, FlashAttention, Mamba, long-context position effects, and OpenTelemetry. The evidence includes references for DDD and hallucination claims. Remaining article links have not all been verified."
         }
       },
       "limitations": [
         "Partial review only: selected claims across sections 1–7 were compared; the complete article was not reviewed sentence by sentence.",
-        "The section 5 introduction, the remaining hallucination explanation, Mermaid diagrams, references, and remaining internal/external links need a full audit.",
+        "The section 5 introduction, some remaining LLM claims, Mermaid diagrams, article references, and remaining internal/external links need a full audit.",
         "No build or rendered-page review was performed."
       ],
       "references": [
@@ -203,27 +211,31 @@
         {
           "title": "DDD Reference - Domain Language",
           "url": "https://www.domainlanguage.com/ddd/reference/"
+        },
+        {
+          "title": "Why language models hallucinate",
+          "url": "https://openai.com/index/why-language-models-hallucinate/"
         }
       ]
     },
     "post/human_engineer_skills/index.es.md": {
       "source": "post/human_engineer_skills/index.md",
       "translation": "post/human_engineer_skills/index.es.md",
-      "sourceHash": "b093f36158f9cbc6afb15ff9471682c02ebfcc662449bc1bd9bca4967f5b6998",
-      "translationHash": "e7aa75d0f9db58712d280ea32a392a09807f158823202b6236d81ea5f98d1b97",
+      "sourceHash": "71738f12717473c1960def817541fae47710460424e7f6c201c9df015875b9c8",
+      "translationHash": "ae7098a4abaecacd01ce495c5c959b04963d04422abd21df3b1e9f8a9764c827",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Targeted AI review across the Japanese source and 12 translations of selected LLM, grounding, stakeholder, DDD, distributed-system, CAP, async-communication, observability, runtime-debugging, value/time-allocation, and conclusion passages. Corrected technical scope, removed unsupported metrics and value formulas, fixed a wrong link, and distinguished AI assistance from accountable review. Some article passages remain unchecked.",
+      "summary": "Targeted AI review across the Japanese source and 12 translations of selected LLM generation/hallucination, grounding, stakeholder, DDD, distributed-system, CAP, async-communication, observability, runtime-debugging, value/time-allocation, and conclusion passages. Corrected technical scope, removed unsupported metrics/value formulas, fixed a wrong link, and distinguished AI assistance from accountable review. Some article passages remain unchecked.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared selected claims on attention, long-context retrieval, grounding, stakeholder communication, DDD modeling and language, CAP, sync/async tradeoffs, observability, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
+          "note": "Compared selected claims on autoregressive generation, hallucination, attention, long-context retrieval, grounding, stakeholder communication, DDD, CAP, sync/async tradeoffs, observability, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked revised terms for dense self-attention, FlashAttention, Sparse Attention, selective state-space models, ubiquitous language, bounded contexts, CAP properties, eventual consistency, Saga, CQRS, telemetry, OpenTelemetry, and least-privilege access."
+          "note": "Checked revised terms for next-token distributions, decoding, hallucination, dense self-attention, FlashAttention, Sparse Attention, selective state-space models, ubiquitous language, bounded contexts, CAP, eventual consistency, Saga, CQRS, telemetry, OpenTelemetry, and least-privilege access."
         },
         "mathematics": {
           "status": "checked",
@@ -235,12 +247,12 @@
         },
         "links": {
           "status": "checked",
-          "note": "Removed an unrelated Terraform link and added source links for attention, FlashAttention, Mamba, long-context position effects, and OpenTelemetry. Checked localized CAP and DDD source references in the evidence. Remaining article links have not all been verified."
+          "note": "Removed an unrelated Terraform link and added source links for attention, FlashAttention, Mamba, long-context position effects, and OpenTelemetry. The evidence includes references for DDD and hallucination claims. Remaining article links have not all been verified."
         }
       },
       "limitations": [
         "Partial review only: selected claims across sections 1–7 were compared; the complete article was not reviewed sentence by sentence.",
-        "The section 5 introduction, the remaining hallucination explanation, Mermaid diagrams, references, and remaining internal/external links need a full audit.",
+        "The section 5 introduction, some remaining LLM claims, Mermaid diagrams, article references, and remaining internal/external links need a full audit.",
         "No build or rendered-page review was performed."
       ],
       "references": [
@@ -271,27 +283,31 @@
         {
           "title": "DDD Reference - Domain Language",
           "url": "https://www.domainlanguage.com/ddd/reference/"
+        },
+        {
+          "title": "Why language models hallucinate",
+          "url": "https://openai.com/index/why-language-models-hallucinate/"
         }
       ]
     },
     "post/human_engineer_skills/index.fr.md": {
       "source": "post/human_engineer_skills/index.md",
       "translation": "post/human_engineer_skills/index.fr.md",
-      "sourceHash": "b093f36158f9cbc6afb15ff9471682c02ebfcc662449bc1bd9bca4967f5b6998",
-      "translationHash": "6b17201f2354691dab7b1a5effe01e5452c6c5bba521421c63c20bf77f87793e",
+      "sourceHash": "71738f12717473c1960def817541fae47710460424e7f6c201c9df015875b9c8",
+      "translationHash": "4662a1753bdc90f7e1d24c5e094dfd2793d99138b66b40c1b6febfe060e93f4d",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Targeted AI review across the Japanese source and 12 translations of selected LLM, grounding, stakeholder, DDD, distributed-system, CAP, async-communication, observability, runtime-debugging, value/time-allocation, and conclusion passages. Corrected technical scope, removed unsupported metrics and value formulas, fixed a wrong link, and distinguished AI assistance from accountable review. Some article passages remain unchecked.",
+      "summary": "Targeted AI review across the Japanese source and 12 translations of selected LLM generation/hallucination, grounding, stakeholder, DDD, distributed-system, CAP, async-communication, observability, runtime-debugging, value/time-allocation, and conclusion passages. Corrected technical scope, removed unsupported metrics/value formulas, fixed a wrong link, and distinguished AI assistance from accountable review. Some article passages remain unchecked.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared selected claims on attention, long-context retrieval, grounding, stakeholder communication, DDD modeling and language, CAP, sync/async tradeoffs, observability, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
+          "note": "Compared selected claims on autoregressive generation, hallucination, attention, long-context retrieval, grounding, stakeholder communication, DDD, CAP, sync/async tradeoffs, observability, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked revised terms for dense self-attention, FlashAttention, Sparse Attention, selective state-space models, ubiquitous language, bounded contexts, CAP properties, eventual consistency, Saga, CQRS, telemetry, OpenTelemetry, and least-privilege access."
+          "note": "Checked revised terms for next-token distributions, decoding, hallucination, dense self-attention, FlashAttention, Sparse Attention, selective state-space models, ubiquitous language, bounded contexts, CAP, eventual consistency, Saga, CQRS, telemetry, OpenTelemetry, and least-privilege access."
         },
         "mathematics": {
           "status": "checked",
@@ -303,12 +319,12 @@
         },
         "links": {
           "status": "checked",
-          "note": "Removed an unrelated Terraform link and added source links for attention, FlashAttention, Mamba, long-context position effects, and OpenTelemetry. Checked localized CAP and DDD source references in the evidence. Remaining article links have not all been verified."
+          "note": "Removed an unrelated Terraform link and added source links for attention, FlashAttention, Mamba, long-context position effects, and OpenTelemetry. The evidence includes references for DDD and hallucination claims. Remaining article links have not all been verified."
         }
       },
       "limitations": [
         "Partial review only: selected claims across sections 1–7 were compared; the complete article was not reviewed sentence by sentence.",
-        "The section 5 introduction, the remaining hallucination explanation, Mermaid diagrams, references, and remaining internal/external links need a full audit.",
+        "The section 5 introduction, some remaining LLM claims, Mermaid diagrams, article references, and remaining internal/external links need a full audit.",
         "No build or rendered-page review was performed."
       ],
       "references": [
@@ -339,27 +355,31 @@
         {
           "title": "DDD Reference - Domain Language",
           "url": "https://www.domainlanguage.com/ddd/reference/"
+        },
+        {
+          "title": "Why language models hallucinate",
+          "url": "https://openai.com/index/why-language-models-hallucinate/"
         }
       ]
     },
     "post/human_engineer_skills/index.hi.md": {
       "source": "post/human_engineer_skills/index.md",
       "translation": "post/human_engineer_skills/index.hi.md",
-      "sourceHash": "b093f36158f9cbc6afb15ff9471682c02ebfcc662449bc1bd9bca4967f5b6998",
-      "translationHash": "9e3827de3afc5780d1e12d903795c905f362468baa0ce6cb0ae436722030813d",
+      "sourceHash": "71738f12717473c1960def817541fae47710460424e7f6c201c9df015875b9c8",
+      "translationHash": "60d5745e8f888b637fa91cd4fc4fd5daf1bd2a468d70a753620bef91b488f8ec",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Targeted AI review across the Japanese source and 12 translations of selected LLM, grounding, stakeholder, DDD, distributed-system, CAP, async-communication, observability, runtime-debugging, value/time-allocation, and conclusion passages. Corrected technical scope, removed unsupported metrics and value formulas, fixed a wrong link, and distinguished AI assistance from accountable review. Some article passages remain unchecked.",
+      "summary": "Targeted AI review across the Japanese source and 12 translations of selected LLM generation/hallucination, grounding, stakeholder, DDD, distributed-system, CAP, async-communication, observability, runtime-debugging, value/time-allocation, and conclusion passages. Corrected technical scope, removed unsupported metrics/value formulas, fixed a wrong link, and distinguished AI assistance from accountable review. Some article passages remain unchecked.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared selected claims on attention, long-context retrieval, grounding, stakeholder communication, DDD modeling and language, CAP, sync/async tradeoffs, observability, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
+          "note": "Compared selected claims on autoregressive generation, hallucination, attention, long-context retrieval, grounding, stakeholder communication, DDD, CAP, sync/async tradeoffs, observability, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked revised terms for dense self-attention, FlashAttention, Sparse Attention, selective state-space models, ubiquitous language, bounded contexts, CAP properties, eventual consistency, Saga, CQRS, telemetry, OpenTelemetry, and least-privilege access."
+          "note": "Checked revised terms for next-token distributions, decoding, hallucination, dense self-attention, FlashAttention, Sparse Attention, selective state-space models, ubiquitous language, bounded contexts, CAP, eventual consistency, Saga, CQRS, telemetry, OpenTelemetry, and least-privilege access."
         },
         "mathematics": {
           "status": "checked",
@@ -371,12 +391,12 @@
         },
         "links": {
           "status": "checked",
-          "note": "Removed an unrelated Terraform link and added source links for attention, FlashAttention, Mamba, long-context position effects, and OpenTelemetry. Checked localized CAP and DDD source references in the evidence. Remaining article links have not all been verified."
+          "note": "Removed an unrelated Terraform link and added source links for attention, FlashAttention, Mamba, long-context position effects, and OpenTelemetry. The evidence includes references for DDD and hallucination claims. Remaining article links have not all been verified."
         }
       },
       "limitations": [
         "Partial review only: selected claims across sections 1–7 were compared; the complete article was not reviewed sentence by sentence.",
-        "The section 5 introduction, the remaining hallucination explanation, Mermaid diagrams, references, and remaining internal/external links need a full audit.",
+        "The section 5 introduction, some remaining LLM claims, Mermaid diagrams, article references, and remaining internal/external links need a full audit.",
         "No build or rendered-page review was performed."
       ],
       "references": [
@@ -407,27 +427,31 @@
         {
           "title": "DDD Reference - Domain Language",
           "url": "https://www.domainlanguage.com/ddd/reference/"
+        },
+        {
+          "title": "Why language models hallucinate",
+          "url": "https://openai.com/index/why-language-models-hallucinate/"
         }
       ]
     },
     "post/human_engineer_skills/index.id.md": {
       "source": "post/human_engineer_skills/index.md",
       "translation": "post/human_engineer_skills/index.id.md",
-      "sourceHash": "b093f36158f9cbc6afb15ff9471682c02ebfcc662449bc1bd9bca4967f5b6998",
-      "translationHash": "47c69d8bea6a0130860d90e0b60e0ddd3644e822e5c562a979423be1752954d5",
+      "sourceHash": "71738f12717473c1960def817541fae47710460424e7f6c201c9df015875b9c8",
+      "translationHash": "4132297c3e34fba7f1108cf8ecb6115f01e67c999026a519a00f123c94991d69",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Targeted AI review across the Japanese source and 12 translations of selected LLM, grounding, stakeholder, DDD, distributed-system, CAP, async-communication, observability, runtime-debugging, value/time-allocation, and conclusion passages. Corrected technical scope, removed unsupported metrics and value formulas, fixed a wrong link, and distinguished AI assistance from accountable review. Some article passages remain unchecked.",
+      "summary": "Targeted AI review across the Japanese source and 12 translations of selected LLM generation/hallucination, grounding, stakeholder, DDD, distributed-system, CAP, async-communication, observability, runtime-debugging, value/time-allocation, and conclusion passages. Corrected technical scope, removed unsupported metrics/value formulas, fixed a wrong link, and distinguished AI assistance from accountable review. Some article passages remain unchecked.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared selected claims on attention, long-context retrieval, grounding, stakeholder communication, DDD modeling and language, CAP, sync/async tradeoffs, observability, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
+          "note": "Compared selected claims on autoregressive generation, hallucination, attention, long-context retrieval, grounding, stakeholder communication, DDD, CAP, sync/async tradeoffs, observability, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked revised terms for dense self-attention, FlashAttention, Sparse Attention, selective state-space models, ubiquitous language, bounded contexts, CAP properties, eventual consistency, Saga, CQRS, telemetry, OpenTelemetry, and least-privilege access."
+          "note": "Checked revised terms for next-token distributions, decoding, hallucination, dense self-attention, FlashAttention, Sparse Attention, selective state-space models, ubiquitous language, bounded contexts, CAP, eventual consistency, Saga, CQRS, telemetry, OpenTelemetry, and least-privilege access."
         },
         "mathematics": {
           "status": "checked",
@@ -439,12 +463,12 @@
         },
         "links": {
           "status": "checked",
-          "note": "Removed an unrelated Terraform link and added source links for attention, FlashAttention, Mamba, long-context position effects, and OpenTelemetry. Checked localized CAP and DDD source references in the evidence. Remaining article links have not all been verified."
+          "note": "Removed an unrelated Terraform link and added source links for attention, FlashAttention, Mamba, long-context position effects, and OpenTelemetry. The evidence includes references for DDD and hallucination claims. Remaining article links have not all been verified."
         }
       },
       "limitations": [
         "Partial review only: selected claims across sections 1–7 were compared; the complete article was not reviewed sentence by sentence.",
-        "The section 5 introduction, the remaining hallucination explanation, Mermaid diagrams, references, and remaining internal/external links need a full audit.",
+        "The section 5 introduction, some remaining LLM claims, Mermaid diagrams, article references, and remaining internal/external links need a full audit.",
         "No build or rendered-page review was performed."
       ],
       "references": [
@@ -475,27 +499,31 @@
         {
           "title": "DDD Reference - Domain Language",
           "url": "https://www.domainlanguage.com/ddd/reference/"
+        },
+        {
+          "title": "Why language models hallucinate",
+          "url": "https://openai.com/index/why-language-models-hallucinate/"
         }
       ]
     },
     "post/human_engineer_skills/index.ko.md": {
       "source": "post/human_engineer_skills/index.md",
       "translation": "post/human_engineer_skills/index.ko.md",
-      "sourceHash": "b093f36158f9cbc6afb15ff9471682c02ebfcc662449bc1bd9bca4967f5b6998",
-      "translationHash": "4be637770d07de312ffeb45f360eaf68321654fd8a7c2d501290c160ccdb4510",
+      "sourceHash": "71738f12717473c1960def817541fae47710460424e7f6c201c9df015875b9c8",
+      "translationHash": "64fd401c0e2993731cbca85b5b3538eee7d437e095df678e796c233c09eb2d49",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Targeted AI review across the Japanese source and 12 translations of selected LLM, grounding, stakeholder, DDD, distributed-system, CAP, async-communication, observability, runtime-debugging, value/time-allocation, and conclusion passages. Corrected technical scope, removed unsupported metrics and value formulas, fixed a wrong link, and distinguished AI assistance from accountable review. Some article passages remain unchecked.",
+      "summary": "Targeted AI review across the Japanese source and 12 translations of selected LLM generation/hallucination, grounding, stakeholder, DDD, distributed-system, CAP, async-communication, observability, runtime-debugging, value/time-allocation, and conclusion passages. Corrected technical scope, removed unsupported metrics/value formulas, fixed a wrong link, and distinguished AI assistance from accountable review. Some article passages remain unchecked.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared selected claims on attention, long-context retrieval, grounding, stakeholder communication, DDD modeling and language, CAP, sync/async tradeoffs, observability, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
+          "note": "Compared selected claims on autoregressive generation, hallucination, attention, long-context retrieval, grounding, stakeholder communication, DDD, CAP, sync/async tradeoffs, observability, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked revised terms for dense self-attention, FlashAttention, Sparse Attention, selective state-space models, ubiquitous language, bounded contexts, CAP properties, eventual consistency, Saga, CQRS, telemetry, OpenTelemetry, and least-privilege access."
+          "note": "Checked revised terms for next-token distributions, decoding, hallucination, dense self-attention, FlashAttention, Sparse Attention, selective state-space models, ubiquitous language, bounded contexts, CAP, eventual consistency, Saga, CQRS, telemetry, OpenTelemetry, and least-privilege access."
         },
         "mathematics": {
           "status": "checked",
@@ -507,12 +535,12 @@
         },
         "links": {
           "status": "checked",
-          "note": "Removed an unrelated Terraform link and added source links for attention, FlashAttention, Mamba, long-context position effects, and OpenTelemetry. Checked localized CAP and DDD source references in the evidence. Remaining article links have not all been verified."
+          "note": "Removed an unrelated Terraform link and added source links for attention, FlashAttention, Mamba, long-context position effects, and OpenTelemetry. The evidence includes references for DDD and hallucination claims. Remaining article links have not all been verified."
         }
       },
       "limitations": [
         "Partial review only: selected claims across sections 1–7 were compared; the complete article was not reviewed sentence by sentence.",
-        "The section 5 introduction, the remaining hallucination explanation, Mermaid diagrams, references, and remaining internal/external links need a full audit.",
+        "The section 5 introduction, some remaining LLM claims, Mermaid diagrams, article references, and remaining internal/external links need a full audit.",
         "No build or rendered-page review was performed."
       ],
       "references": [
@@ -543,27 +571,31 @@
         {
           "title": "DDD Reference - Domain Language",
           "url": "https://www.domainlanguage.com/ddd/reference/"
+        },
+        {
+          "title": "Why language models hallucinate",
+          "url": "https://openai.com/index/why-language-models-hallucinate/"
         }
       ]
     },
     "post/human_engineer_skills/index.pt.md": {
       "source": "post/human_engineer_skills/index.md",
       "translation": "post/human_engineer_skills/index.pt.md",
-      "sourceHash": "b093f36158f9cbc6afb15ff9471682c02ebfcc662449bc1bd9bca4967f5b6998",
-      "translationHash": "4bce15e2139ef4ff94683fd80a2127dd2c25c4a23e0f790ea3640a0a90656515",
+      "sourceHash": "71738f12717473c1960def817541fae47710460424e7f6c201c9df015875b9c8",
+      "translationHash": "8ab97cd49ab65d1125db8b2f876eadcef02321ab7a539e49dd5e712d6d809e9a",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Targeted AI review across the Japanese source and 12 translations of selected LLM, grounding, stakeholder, DDD, distributed-system, CAP, async-communication, observability, runtime-debugging, value/time-allocation, and conclusion passages. Corrected technical scope, removed unsupported metrics and value formulas, fixed a wrong link, and distinguished AI assistance from accountable review. Some article passages remain unchecked.",
+      "summary": "Targeted AI review across the Japanese source and 12 translations of selected LLM generation/hallucination, grounding, stakeholder, DDD, distributed-system, CAP, async-communication, observability, runtime-debugging, value/time-allocation, and conclusion passages. Corrected technical scope, removed unsupported metrics/value formulas, fixed a wrong link, and distinguished AI assistance from accountable review. Some article passages remain unchecked.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared selected claims on attention, long-context retrieval, grounding, stakeholder communication, DDD modeling and language, CAP, sync/async tradeoffs, observability, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
+          "note": "Compared selected claims on autoregressive generation, hallucination, attention, long-context retrieval, grounding, stakeholder communication, DDD, CAP, sync/async tradeoffs, observability, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked revised terms for dense self-attention, FlashAttention, Sparse Attention, selective state-space models, ubiquitous language, bounded contexts, CAP properties, eventual consistency, Saga, CQRS, telemetry, OpenTelemetry, and least-privilege access."
+          "note": "Checked revised terms for next-token distributions, decoding, hallucination, dense self-attention, FlashAttention, Sparse Attention, selective state-space models, ubiquitous language, bounded contexts, CAP, eventual consistency, Saga, CQRS, telemetry, OpenTelemetry, and least-privilege access."
         },
         "mathematics": {
           "status": "checked",
@@ -575,12 +607,12 @@
         },
         "links": {
           "status": "checked",
-          "note": "Removed an unrelated Terraform link and added source links for attention, FlashAttention, Mamba, long-context position effects, and OpenTelemetry. Checked localized CAP and DDD source references in the evidence. Remaining article links have not all been verified."
+          "note": "Removed an unrelated Terraform link and added source links for attention, FlashAttention, Mamba, long-context position effects, and OpenTelemetry. The evidence includes references for DDD and hallucination claims. Remaining article links have not all been verified."
         }
       },
       "limitations": [
         "Partial review only: selected claims across sections 1–7 were compared; the complete article was not reviewed sentence by sentence.",
-        "The section 5 introduction, the remaining hallucination explanation, Mermaid diagrams, references, and remaining internal/external links need a full audit.",
+        "The section 5 introduction, some remaining LLM claims, Mermaid diagrams, article references, and remaining internal/external links need a full audit.",
         "No build or rendered-page review was performed."
       ],
       "references": [
@@ -611,27 +643,31 @@
         {
           "title": "DDD Reference - Domain Language",
           "url": "https://www.domainlanguage.com/ddd/reference/"
+        },
+        {
+          "title": "Why language models hallucinate",
+          "url": "https://openai.com/index/why-language-models-hallucinate/"
         }
       ]
     },
     "post/human_engineer_skills/index.ru.md": {
       "source": "post/human_engineer_skills/index.md",
       "translation": "post/human_engineer_skills/index.ru.md",
-      "sourceHash": "b093f36158f9cbc6afb15ff9471682c02ebfcc662449bc1bd9bca4967f5b6998",
-      "translationHash": "fd6c086f6700994f8139344a8c1c951645797378afeffa7acbae0c2f92920186",
+      "sourceHash": "71738f12717473c1960def817541fae47710460424e7f6c201c9df015875b9c8",
+      "translationHash": "939269ad07f3b228a242e52c9adbaabea6182d2f21c260729ef4f0c2c4019475",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Targeted AI review across the Japanese source and 12 translations of selected LLM, grounding, stakeholder, DDD, distributed-system, CAP, async-communication, observability, runtime-debugging, value/time-allocation, and conclusion passages. Corrected technical scope, removed unsupported metrics and value formulas, fixed a wrong link, and distinguished AI assistance from accountable review. Some article passages remain unchecked.",
+      "summary": "Targeted AI review across the Japanese source and 12 translations of selected LLM generation/hallucination, grounding, stakeholder, DDD, distributed-system, CAP, async-communication, observability, runtime-debugging, value/time-allocation, and conclusion passages. Corrected technical scope, removed unsupported metrics/value formulas, fixed a wrong link, and distinguished AI assistance from accountable review. Some article passages remain unchecked.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared selected claims on attention, long-context retrieval, grounding, stakeholder communication, DDD modeling and language, CAP, sync/async tradeoffs, observability, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
+          "note": "Compared selected claims on autoregressive generation, hallucination, attention, long-context retrieval, grounding, stakeholder communication, DDD, CAP, sync/async tradeoffs, observability, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked revised terms for dense self-attention, FlashAttention, Sparse Attention, selective state-space models, ubiquitous language, bounded contexts, CAP properties, eventual consistency, Saga, CQRS, telemetry, OpenTelemetry, and least-privilege access."
+          "note": "Checked revised terms for next-token distributions, decoding, hallucination, dense self-attention, FlashAttention, Sparse Attention, selective state-space models, ubiquitous language, bounded contexts, CAP, eventual consistency, Saga, CQRS, telemetry, OpenTelemetry, and least-privilege access."
         },
         "mathematics": {
           "status": "checked",
@@ -643,12 +679,12 @@
         },
         "links": {
           "status": "checked",
-          "note": "Removed an unrelated Terraform link and added source links for attention, FlashAttention, Mamba, long-context position effects, and OpenTelemetry. Checked localized CAP and DDD source references in the evidence. Remaining article links have not all been verified."
+          "note": "Removed an unrelated Terraform link and added source links for attention, FlashAttention, Mamba, long-context position effects, and OpenTelemetry. The evidence includes references for DDD and hallucination claims. Remaining article links have not all been verified."
         }
       },
       "limitations": [
         "Partial review only: selected claims across sections 1–7 were compared; the complete article was not reviewed sentence by sentence.",
-        "The section 5 introduction, the remaining hallucination explanation, Mermaid diagrams, references, and remaining internal/external links need a full audit.",
+        "The section 5 introduction, some remaining LLM claims, Mermaid diagrams, article references, and remaining internal/external links need a full audit.",
         "No build or rendered-page review was performed."
       ],
       "references": [
@@ -679,27 +715,31 @@
         {
           "title": "DDD Reference - Domain Language",
           "url": "https://www.domainlanguage.com/ddd/reference/"
+        },
+        {
+          "title": "Why language models hallucinate",
+          "url": "https://openai.com/index/why-language-models-hallucinate/"
         }
       ]
     },
     "post/human_engineer_skills/index.zh-cn.md": {
       "source": "post/human_engineer_skills/index.md",
       "translation": "post/human_engineer_skills/index.zh-cn.md",
-      "sourceHash": "b093f36158f9cbc6afb15ff9471682c02ebfcc662449bc1bd9bca4967f5b6998",
-      "translationHash": "313584b3d57e6517c6d99c20daa91aa8462f87d82dd64504615d8c9de38fe55a",
+      "sourceHash": "71738f12717473c1960def817541fae47710460424e7f6c201c9df015875b9c8",
+      "translationHash": "aa8ffee867dc733064126968afb2e6606680bba0e6828105a63d3d604cfd468c",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Targeted AI review across the Japanese source and 12 translations of selected LLM, grounding, stakeholder, DDD, distributed-system, CAP, async-communication, observability, runtime-debugging, value/time-allocation, and conclusion passages. Corrected technical scope, removed unsupported metrics and value formulas, fixed a wrong link, and distinguished AI assistance from accountable review. Some article passages remain unchecked.",
+      "summary": "Targeted AI review across the Japanese source and 12 translations of selected LLM generation/hallucination, grounding, stakeholder, DDD, distributed-system, CAP, async-communication, observability, runtime-debugging, value/time-allocation, and conclusion passages. Corrected technical scope, removed unsupported metrics/value formulas, fixed a wrong link, and distinguished AI assistance from accountable review. Some article passages remain unchecked.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared selected claims on attention, long-context retrieval, grounding, stakeholder communication, DDD modeling and language, CAP, sync/async tradeoffs, observability, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
+          "note": "Compared selected claims on autoregressive generation, hallucination, attention, long-context retrieval, grounding, stakeholder communication, DDD, CAP, sync/async tradeoffs, observability, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked revised terms for dense self-attention, FlashAttention, Sparse Attention, selective state-space models, ubiquitous language, bounded contexts, CAP properties, eventual consistency, Saga, CQRS, telemetry, OpenTelemetry, and least-privilege access."
+          "note": "Checked revised terms for next-token distributions, decoding, hallucination, dense self-attention, FlashAttention, Sparse Attention, selective state-space models, ubiquitous language, bounded contexts, CAP, eventual consistency, Saga, CQRS, telemetry, OpenTelemetry, and least-privilege access."
         },
         "mathematics": {
           "status": "checked",
@@ -711,12 +751,12 @@
         },
         "links": {
           "status": "checked",
-          "note": "Removed an unrelated Terraform link and added source links for attention, FlashAttention, Mamba, long-context position effects, and OpenTelemetry. Checked localized CAP and DDD source references in the evidence. Remaining article links have not all been verified."
+          "note": "Removed an unrelated Terraform link and added source links for attention, FlashAttention, Mamba, long-context position effects, and OpenTelemetry. The evidence includes references for DDD and hallucination claims. Remaining article links have not all been verified."
         }
       },
       "limitations": [
         "Partial review only: selected claims across sections 1–7 were compared; the complete article was not reviewed sentence by sentence.",
-        "The section 5 introduction, the remaining hallucination explanation, Mermaid diagrams, references, and remaining internal/external links need a full audit.",
+        "The section 5 introduction, some remaining LLM claims, Mermaid diagrams, article references, and remaining internal/external links need a full audit.",
         "No build or rendered-page review was performed."
       ],
       "references": [
@@ -747,27 +787,31 @@
         {
           "title": "DDD Reference - Domain Language",
           "url": "https://www.domainlanguage.com/ddd/reference/"
+        },
+        {
+          "title": "Why language models hallucinate",
+          "url": "https://openai.com/index/why-language-models-hallucinate/"
         }
       ]
     },
     "post/human_engineer_skills/index.zh-tw.md": {
       "source": "post/human_engineer_skills/index.md",
       "translation": "post/human_engineer_skills/index.zh-tw.md",
-      "sourceHash": "b093f36158f9cbc6afb15ff9471682c02ebfcc662449bc1bd9bca4967f5b6998",
-      "translationHash": "16d80d3ebe8bf6524342b10d457123745a291ee5ada77a9b369966eda60977d7",
+      "sourceHash": "71738f12717473c1960def817541fae47710460424e7f6c201c9df015875b9c8",
+      "translationHash": "60f90a2002948de61e69903329f57a0069ff22cf03ed113fc0250facd2429770",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Targeted AI review across the Japanese source and 12 translations of selected LLM, grounding, stakeholder, DDD, distributed-system, CAP, async-communication, observability, runtime-debugging, value/time-allocation, and conclusion passages. Corrected technical scope, removed unsupported metrics and value formulas, fixed a wrong link, and distinguished AI assistance from accountable review. Some article passages remain unchecked.",
+      "summary": "Targeted AI review across the Japanese source and 12 translations of selected LLM generation/hallucination, grounding, stakeholder, DDD, distributed-system, CAP, async-communication, observability, runtime-debugging, value/time-allocation, and conclusion passages. Corrected technical scope, removed unsupported metrics/value formulas, fixed a wrong link, and distinguished AI assistance from accountable review. Some article passages remain unchecked.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared selected claims on attention, long-context retrieval, grounding, stakeholder communication, DDD modeling and language, CAP, sync/async tradeoffs, observability, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
+          "note": "Compared selected claims on autoregressive generation, hallucination, attention, long-context retrieval, grounding, stakeholder communication, DDD, CAP, sync/async tradeoffs, observability, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked revised terms for dense self-attention, FlashAttention, Sparse Attention, selective state-space models, ubiquitous language, bounded contexts, CAP properties, eventual consistency, Saga, CQRS, telemetry, OpenTelemetry, and least-privilege access."
+          "note": "Checked revised terms for next-token distributions, decoding, hallucination, dense self-attention, FlashAttention, Sparse Attention, selective state-space models, ubiquitous language, bounded contexts, CAP, eventual consistency, Saga, CQRS, telemetry, OpenTelemetry, and least-privilege access."
         },
         "mathematics": {
           "status": "checked",
@@ -779,12 +823,12 @@
         },
         "links": {
           "status": "checked",
-          "note": "Removed an unrelated Terraform link and added source links for attention, FlashAttention, Mamba, long-context position effects, and OpenTelemetry. Checked localized CAP and DDD source references in the evidence. Remaining article links have not all been verified."
+          "note": "Removed an unrelated Terraform link and added source links for attention, FlashAttention, Mamba, long-context position effects, and OpenTelemetry. The evidence includes references for DDD and hallucination claims. Remaining article links have not all been verified."
         }
       },
       "limitations": [
         "Partial review only: selected claims across sections 1–7 were compared; the complete article was not reviewed sentence by sentence.",
-        "The section 5 introduction, the remaining hallucination explanation, Mermaid diagrams, references, and remaining internal/external links need a full audit.",
+        "The section 5 introduction, some remaining LLM claims, Mermaid diagrams, article references, and remaining internal/external links need a full audit.",
         "No build or rendered-page review was performed."
       ],
       "references": [
@@ -815,6 +859,10 @@
         {
           "title": "DDD Reference - Domain Language",
           "url": "https://www.domainlanguage.com/ddd/reference/"
+        },
+        {
+          "title": "Why language models hallucinate",
+          "url": "https://openai.com/index/why-language-models-hallucinate/"
         }
       ]
     }

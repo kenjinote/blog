@@ -42,12 +42,12 @@ Beberapa pengujian pencarian informasi dan tanya-jawab dengan konteks panjang me
 
 ### 1.2 Karakteristik Model Generatif Probabilistik dan "Halusinasi"
 
-Inti dari LLM adalah "model generatif probabilistik" yang memprediksi token dengan probabilitas kemunculan tertinggi berikutnya berdasarkan konteks (prompt) yang dimasukkan dan hasil yang dihasilkan sejauh ini.
+Model bahasa besar autoregresif memperkirakan distribusi probabilitas token berikutnya berdasarkan konteks sebelumnya. Metode decoding menentukan apakah token dengan probabilitas tertinggi dipilih atau token diambil melalui sampling; jadi token paling mungkin tidak selalu menjadi keluaran.
 
 $$ P(w_t | w_{1:t-1}) = \text{softmax}(W \cdot h_t) $$
 
-Model hanya mempelajari "hubungan kemunculan bersama statistik dari kata-kata" dari data pelatihan yang sangat besar, dan tidak memahami "makna (Semantics)" dari kode yang dihasilkan atau "dampak dari hasil eksekusi di dunia nyata." Hal ini memicu terjadinya "Halusinasi" (Hallucination).
-Bug seperti memanggil fungsi pustaka fiktif yang tidak ada atau meneruskan variabel dengan tipe yang sedikit tidak cocok tidak lain adalah hasil dari LLM yang menghasilkan "urutan token yang secara tata bahasa tampak masuk akal (probabilitas tinggi)."
+Model mempelajari pola dan representasi dari data pelatihan, tetapi hal itu tidak menjamin setiap jawaban benar atau berlandaskan informasi tepercaya dan terbaru. Model dapat menghasilkan teks atau kode yang tampak masuk akal tetapi salah; hal ini umum disebut halusinasi. Penyebabnya tidak terbatas pada kemunculan bersama kata, tetapi juga dapat mencakup data, konteks, decoding, dan evaluasi.
+Contohnya adalah memanggil fungsi pustaka yang tidak ada atau menggunakan tipe yang tidak kompatibel. Keluaran seperti itu perlu diperiksa dengan dokumentasi dan pengujian; hal tersebut bukan akibat yang pasti dari satu mekanisme generasi saja.
 
 ### 1.3 Kurangnya Grounding di Dunia Nyata
 

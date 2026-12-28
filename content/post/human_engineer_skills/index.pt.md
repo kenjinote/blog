@@ -42,12 +42,12 @@ Alguns testes de recuperação e perguntas e respostas com contextos longos most
 
 ### 1.2 Características dos modelos generativos probabilísticos e as "Alucinações"
 
-A essência de um LLM é um "modelo generativo probabilístico" que prevê o token com a maior probabilidade de aparecer em seguida, com base no contexto de entrada (prompt) e nos resultados gerados até o momento.
+Modelos de linguagem grandes autorregressivos estimam uma distribuição de probabilidade para o próximo token com base no contexto anterior. O método de decodificação determina se o token mais provável é escolhido ou se um token é amostrado; portanto, o token de maior probabilidade nem sempre é a saída.
 
 $$ P(w_t | w_{1:t-1}) = \text{softmax}(W \cdot h_t) $$
 
-O modelo apenas aprende "relações estatísticas de co-ocorrência de palavras" a partir de uma enorme quantidade de dados de treinamento; ele não entende a "semântica (Semantics)" do código gerado nem os "impactos da execução no mundo real". O resultado disso são as "Alucinações (Hallucinations)".
-Bugs como chamar uma função de biblioteca fictícia que não existe ou passar uma variável com um tipo que não corresponde perfeitamente, são simplesmente o resultado do LLM gerando "uma sequência de tokens que parece gramaticalmente plausível (com alta probabilidade)".
+Os modelos aprendem padrões e representações a partir dos dados de treinamento, mas isso não garante que toda resposta seja verdadeira nem fundamentada em informações confiáveis e atuais. Eles podem gerar texto ou código aparentemente plausível, mas falso; isso costuma ser chamado de alucinação. As causas não se limitam à coocorrência de palavras: dados, contexto, decodificação e avaliação também podem influenciar.
+Exemplos incluem chamar uma função inexistente de uma biblioteca ou passar tipos incompatíveis. Essas saídas devem ser verificadas com documentação e testes; não são uma consequência inevitável de um único mecanismo de geração.
 
 ### 1.3 A falta de ancoragem no mundo real (Grounding)
 

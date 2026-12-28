@@ -42,12 +42,12 @@ Algunas pruebas de recuperación y respuesta a preguntas con contextos largos mu
 
 ### 1.2 Características de los modelos generativos probabilísticos y "Alucinaciones"
 
-La esencia de un LLM es ser un "modelo generativo probabilístico" que predice el token con la mayor probabilidad de aparecer a continuación, basado en el contexto de entrada (prompt) y los resultados generados previamente.
+Los modelos de lenguaje autorregresivos estiman una distribución de probabilidad sobre el siguiente token a partir del contexto anterior. El método de decodificación determina si se elige el token más probable o se toma una muestra; por eso, el token de mayor probabilidad no siempre es el que se genera.
 
 $$ P(w_t | w_{1:t-1}) = \text{softmax}(W \cdot h_t) $$
 
-El modelo simplemente está aprendiendo la "co-ocurrencia estadística de las palabras" a partir de cantidades masivas de datos de entrenamiento, y no entiende la "Semántica" (Semantics) del código generado ni "el impacto en el mundo real de los resultados de ejecución". Esto es lo que causa las "alucinaciones" (Hallucinations).
-Los errores como llamar a funciones de bibliotecas ficticias que no existen o pasar variables que no coinciden sutilmente en tipo, son simplemente el resultado de que el LLM genera "una secuencia de tokens que parece gramaticalmente correcta (tiene alta probabilidad)".
+Los modelos aprenden patrones y representaciones de los datos de entrenamiento, pero eso no garantiza que cada respuesta sea verdadera ni que se base en información fiable y actual. Pueden generar texto o código verosímil pero falso, fenómeno que suele llamarse alucinación. Sus causas no se limitan a la coocurrencia de palabras; también pueden influir los datos, el contexto, la decodificación y la evaluación.
+Algunos ejemplos son invocar una función de biblioteca inexistente o usar tipos incompatibles. Conviene comprobar esas salidas con la documentación y pruebas; no son una consecuencia inevitable de un único mecanismo de generación.
 
 ### 1.3 Falta de anclaje en el mundo real (Grounding)
 
