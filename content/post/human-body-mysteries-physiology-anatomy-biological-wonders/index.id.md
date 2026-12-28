@@ -1,6 +1,6 @@
 ---
 title: "Misteri Tubuh Manusia dan Sistem Kehidupan Presisi Super: Keajaiban 37 Triliun Sel yang Ditenun oleh Otak, Imunitas, Genom, dan Homeostasis"
-description: "Dari kesadaran dan DMN yang dimunculkan oleh 86 miliar neuron, jaringan imun dan teori seleksi klonal yang membedakan diri dan non-diri secara ketat, metilasi DNA dan epigenetika, motor molekuler sintesis ATP mitokondria yang berputar, hingga 100 triliun mikrobioma usus dan sumbu otak-usus, bedah tuntas mikrokosmos tubuh manusia dari batas terdepan fisiologi dan biologi molekuler modern."
+description: "Ulasan tubuh manusia melalui neurosains, imunitas, genetika, metabolisme, mikrobiota usus, dan perkembangan."
 date: "2026-10-03T21:10:00+09:00"
 slug: "human-body-mysteries-physiology-anatomy-biological-wonders"
 categories:
@@ -412,11 +412,11 @@ Lebih mengagumkan lagi, pada jaringan otot yang bekerja keras, produksi asam lak
 
 ## 6. Sistem Pencernaan dan Mikrobioma Usus "Otak Kedua": Fungsi Fisiologis Sumbu Otak-Usus
 
-### 6.1 100 Triliun Bakteri Simbiotik: Teori Superorganisme (Holobiont) Tubuh Manusia
+### 6.1 Mikrobiota Usus dan Perspektif Holobion
 
-Saluran gastrointestinal manusia yang membentang dari rongga mulut, esofagus, lambung, usus halus, usus besar hingga anus memiliki panjang sekitar 9 meter. Secara topologi geometris, lumen rongga pencernaan sebenarnya adalah lingkungan "luar tubuh". Di dalam terowongan lembap dan hangat ini berdiam koloni mikrobioma raksasa yang terdiri dari **sekitar 100 triliun mikroorganisme, berbobot 1,5 hingga 2,0 kg, dan mencakup lebih dari 1000 spesies berbeda**, yang dikenal sebagai **"Mikrobioma Usus (Gut Flora)"**.
+Lumen saluran pencernaan terhubung dengan lingkungan luar dari mulut hingga anus, sementara mukosa membentuk batas dengan jaringan tubuh. Untuk “manusia acuan” berbobot 70 kg, sebuah perkiraan menyebut sekitar 38 triliun bakteri di dalam tubuh dengan massa total sekitar 0,2 kg. Angka ini bergantung pada individu dan metode estimasi; 100 triliun bakteri dan massa 1,5–2 kg bukan nilai universal. Perkiraan jumlah spesies juga berubah menurut sampel dan metode analisis.
 
-Jumlah sel mikroorganisme simbiotik ini melampaui jumlah total sel tubuh manusia sendiri (37 triliun sel); koleksi metagenomik bakteri ini menyimpan informasi genetik unik lebih dari 100 kali lipat repertoar genom manusia. Biologi modern tidak lagi memandang manusia sebagai entitas mamalia murni yang terisolasi, melainkan sebagai ekosistem terpadu di mana sel inang eukariotik dan triliunan mikroba prokariotik hidup berdampingan—sebuah **"Superorganisme (Holobiont)"**.
+Menurut perkiraan tersebut, jumlah bakteri berada pada orde yang sama dengan sekitar 30 triliun sel manusia; bakteri tidak selalu jauh lebih banyak. Katalog gen mikroba usus memuat jutaan gen, tetapi perbandingan dengan gen manusia bergantung pada definisi katalog dan populasi yang disampel. “Holobion” adalah salah satu kerangka penelitian untuk melihat inang bersama mikrobanya, bukan klaim bahwa keduanya selalu menjadi satu unit fungsional yang tetap pada setiap orang dan keadaan.
 
 ```
 【Filum Utama Mikrobiota Usus dan Dampak Fisiologisnya】
@@ -463,7 +463,7 @@ ENS sanggup mengatur motilitas peristaltik usus, sekresi getah pencernaan, dan s
    · Permeabilitas   ▼                     │
              ┌─────────────────────┴───────┐
              │       Dinding Usus·Mikrobioma       │
-             │ (100 Triliun Kuman·Otak Kedua ENS)  │
+Mikroba usus berkontribusi pada pengolahan nutrisi, imunitas, dan komunikasi usus-otak, serta mendukung kesehatan inang.
              └─────────────────────────────────────┘
 ```
 
@@ -550,7 +550,7 @@ Eksistensi yang kita sebut sebagai "diri kita" bukanlah sebongkah materi statis 
 - 86 miliar neuron memercikkan badai elektrokimia melintasi 100 triliun sinaps, menyalakan api kesadaran dan pemikiran;
 - Sel-sel imun membuat ratusan miliar keputusan kritis membedakan "diri dan non-diri" setiap menit;
 - Triliunan motor nano mitokondria berputar tanpa lelah, mensintesis setara berat badan kita dalam bentuk ATP setiap hari;
-- 100 triliun mikroba usus secara diam-diam memelihara stabilitas emosi, metabolisme, dan kekebalan tubuh melalui sumbu otak-usus;
+Mikroba usus berperan dalam pengolahan nutrisi, imunitas, dan komunikasi usus-otak.
 - Modifikasi epigenetik yang dinamis menerjemahkan pengalaman hidup dan fluktuasi lingkungan luar ke dalam ekspresi genomik secara real-time.
 
 Setiap struktur anatomis dan jalur biokimia di dalam tubuh manusia adalah mahakarya optimasi ekstrem yang ditempa oleh 4 miliar tahun evolusi, seleksi alam, dan trial-and-error biologi. Kemajuan pesat biologi molekuler, biokimia, dan neurosains modern terus menyingkap tirai misteri kehidupan; namun semakin dalam sains membongkarnya, yang terbentang bukanlah kesederhanaan mekanistis belaka, melainkan simfoni keteraturan dan keselarasan yang semakin agung dan memesona.

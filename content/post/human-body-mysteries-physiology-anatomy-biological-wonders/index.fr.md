@@ -1,6 +1,6 @@
 ---
 title: "Mystères du corps humain et systèmes biologiques d'ultra-haute précision : Le miracle des 37 billions de cellules tissé par le cerveau, l'immunité, le génome et l'homéostasie"
-description: "De la conscience et du DMN émergeant de 86 milliards de neurones au réseau immunitaire et à la sélection clonale distinguant le soi du non-soi, en passant par la méthylation de l'ADN, l'épigénétique, les moteurs rotatifs d'ATP synthase mitochondriale, et les 100 billions de bactéries du microbiote intestinal avec l'axe intestin-cerveau : une dissection approfondie du microcosme humain aux frontières de la physiologie moderne et de la biologie moléculaire."
+description: "Une vue d’ensemble du corps humain à travers les neurosciences, l’immunité, la génétique, le métabolisme, le microbiote intestinal et le développement."
 date: "2026-10-03T21:10:00+09:00"
 slug: "human-body-mysteries-physiology-anatomy-biological-wonders"
 categories:
@@ -426,11 +426,11 @@ Dans les tissus en plein effort métabolique, l'accumulation d'acide lactique et
 
 ## 6. L'appareil digestif et le « deuxième cerveau » : Fonctions biologiques du microbiote et de l'axe intestin-cerveau
 
-### 6.1 Les 100 billions de micro-organismes symbiotiques : La théorie de l'holobionte
+### 6.1 Microbiote intestinal et perspective de l’holobionte
 
-D'un point de vue topologique, la lumière du tube digestif humain — un canal musculaire d'environ 9 mètres s'étirant de la bouche à l'anus — constitue un milieu extérieur. Cette vaste interface muqueuse héberge **environ 100 billions de micro-organismes symbiotiques, pesant 1,5 à 2,0 kg et réunissant plus de 1 000 espèces bactériennes distinctes**. Cet écosystème est nommé **Microbiote intestinal**.
+La lumière intestinale communique avec l’extérieur de la bouche à l’anus, tandis que la muqueuse forme une interface avec les tissus de l’organisme. Pour un « homme de référence » de 70 kg, une estimation situe les bactéries du corps autour de 38 billions et leur masse totale à environ 0,2 kg. Ces valeurs dépendent de la personne et de la méthode ; 100 billions et 1,5–2 kg ne sont donc pas des chiffres universels. Les estimations du nombre d’espèces varient aussi selon les échantillons et les analyses.
 
-Le nombre de cellules bactériennes hébergées équivaut ou surpasse les 37 billions de cellules de notre propre corps, et leur réservoir génétique collectif (le métagénome) totalise plus de 3 millions de gènes — soit 100 fois la taille de notre génome. La biologie moderne appréhende désormais l'être humain comme un **Holobionte (Superorganisme)** : une entité composite dont le métabolisme, l'immunité et la physiologie sont indissociables de ses symbiotes bactériens.
+Selon cette estimation, le nombre de bactéries est du même ordre que celui des quelque 30 billions de cellules humaines ; il ne lui est pas toujours largement supérieur. Les catalogues de gènes microbiens intestinaux comptent des millions de gènes, mais la comparaison avec les gènes humains dépend de la définition des catalogues et des populations échantillonnées. « Holobionte » est un cadre de recherche qui considère ensemble l’hôte et ses microbes, et non l’affirmation d’une même unité fonctionnelle dans toutes les personnes et situations.
 
 ```
 [Principaux embranchements du microbiote intestinal et impacts physiologiques]
@@ -484,7 +484,7 @@ Le SNE régule de façon autonome le péristaltisme, les sécrétions digestives
       perméabilité    ▼                     │
               ┌─────────────────────┴───────┐
               │     Tube digestif & microbiote
-              │   (100 billions de microbes │
+Les microbes intestinaux participent à l’utilisation des nutriments, à l’immunité et à la communication intestin-cerveau, et contribuent à la santé de l’hôte.
               │   et système nerveux entérique)
               └─────────────────────────────┘
 ```
@@ -574,7 +574,7 @@ Ce que nous désignons par le « Soi » n'est pas un monument matériel immobile
 - 86 milliards de neurones orchestrent des milliards d'impulsions à travers 100 billions de synapses pour alimenter la flamme de la pensée consciente ;
 - Le système immunitaire tranche chaque seconde des milliards de dilemmes entre le soi et le non-soi avec une acuité moléculaire infaillible ;
 - Des billions de nanomoteurs mitochondriaux fabriquent quotidiennement l'équivalent de notre poids corporel en ATP avec une efficacité thermodynamique optimale ;
-- 100 billions de micro-organismes partenaires veillent silencieusement sur notre humeur, notre métabolisme et notre immunité ;
+Les microbes intestinaux participent à l’utilisation des nutriments, à l’immunité et à la communication intestin-cerveau.
 - Des altérations épigénétiques dynamiques traduisent en temps réel notre histoire, nos émotions et nos nourritures dans la partition vivante de nos gènes.
 
 Chaque organe, chaque cellule et chaque cascade enzymatique représente le couronnement de près de quatre milliards d'années d'évolution et de sélection naturelle. À mesure que les neurosciences, la biophysique et la génomique lèvent le voile sur ces mécanismes, ce qui apparaît n'est pas une froide mécanique simpliste, mais une admiration renouvelée pour l'ordre, la beauté et l'harmonie souveraine du vivant.

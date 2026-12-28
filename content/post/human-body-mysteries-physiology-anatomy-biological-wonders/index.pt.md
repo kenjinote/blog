@@ -1,6 +1,6 @@
 ---
 title: "Mistérios do Corpo Humano e Sistemas Biológicos de Ultraprecisão: O Milagre de 37 Trilhões de Células Tecido pelo Cérebro, Imunidade, Genoma e Homeostase"
-description: "Da consciência e da DMN emergindo de 86 bilhões de neurônios à rede imunológica e à seleção clonal que distinguem rigorosamente o próprio do não-próprio, metilação do DNA e epigenética, motores rotativos de ATP sintase mitocondrial, até os 100 trilhões de bactérias intestinais e o eixo intestino-cérebro: uma dissecação exaustiva do microcosmo humano nas fronteiras da fisiologia moderna e da biologia molecular."
+description: "Uma visão geral do corpo humano pela neurociência, imunidade, genética, metabolismo, microbiota intestinal e desenvolvimento."
 date: "2026-10-03T21:10:00+09:00"
 slug: "human-body-mysteries-physiology-anatomy-biological-wonders"
 categories:
@@ -427,11 +427,11 @@ Em tecidos que trabalham intensamente, a combustão aeróbica gera gás carbôni
 
 ## 6. O sistema digestório e o «segundo cérebro»: Papel do microbioma e do eixo intestino-cérebro
 
-### 6.1 Os 100 trilhões de microrganismos simbióticos: O ser humano como holobionte
+### 6.1 Microbiota intestinal e perspectiva do holobionte
 
-Do ponto de vista topológico, o interior do canal alimentar — um tubo muscular de aproximadamente 9 metros da cavidade oral ao ânus — é uma extensão do meio externo. Essa interface mucosa abriga **cerca de 100 trilhões de microrganismos simbióticos, com peso conjunto de 1,5 a 2,0 kg e mais de 1.000 espécies bacterianas distintas**. Este bioma é denominado **Microbiota Intestinal**.
+O lúmen intestinal se comunica com o ambiente externo da boca ao ânus, enquanto a mucosa forma uma fronteira com os tecidos do corpo. Para um “homem de referência” de 70 kg, uma estimativa calcula cerca de 38 trilhões de bactérias no organismo, com massa total próxima de 0,2 kg. Esses valores dependem da pessoa e do método; 100 trilhões e 1,5–2 kg não são números universais. As estimativas de espécies também variam conforme as amostras e os métodos de análise.
 
-A contagem celular microbiana iguala ou supera as 37 trilhões de células do corpo humano, e seu reservatório metagenômico conjunto soma mais de 3 milhões de genes — 100 vezes o tamanho do genoma humano. A biologia contemporânea reconhece o ser humano como um **Holobionte (Superorganismo)**: uma comunidade viva integrada cuja fisiologia, metabolismo e imunidade dependem intrinsecamente de seus parceiros microbianos.
+Nessa estimativa, a quantidade de bactérias está na mesma ordem de grandeza que as cerca de 30 trilhões de células humanas; elas nem sempre as superam amplamente. Catálogos de genes microbianos intestinais contêm milhões de genes, mas a comparação com genes humanos depende da definição dos catálogos e das populações amostradas. “Holobionte” é uma das estruturas conceituais de pesquisa para considerar o hospedeiro junto com seus micróbios, não uma afirmação fixa de que formem a mesma unidade funcional em toda pessoa e contexto.
 
 ```
 [Principais filos da microbiota intestinal e impactos fisiológicos]
@@ -485,7 +485,7 @@ O SNE governa o peristaltismo, a liberação de secreções digestivas e o fluxo
       permeabilidade  ▼                     │
               ┌─────────────────────┴───────┐
               │     Trato Gastrointestinal  │
-              │  (100 trilhões de micróbios │
+Micróbios intestinais contribuem para o processamento de nutrientes, a imunidade e a comunicação intestino-cérebro, apoiando a saúde do hospedeiro.
               │   e sistema nervoso ent.)   │
               └─────────────────────────────┘
 ```
@@ -575,7 +575,7 @@ Aquilo que chamamos de «Nós mesmos» não é uma entidade material estática, 
 - 86 bilhões de neurônios orquestram trilhões de descargas elétricas em 100 trilhões de sinapses, alimentando a chama sublime do pensamento e da consciência;
 - O sistema imunológico toma bilhões de decisões de vida ou morte a cada instante, distinguindo o próprio do não-próprio com precisão molecular;
 - Trilhões de nanomotores mitocondriais produzem diariamente nosso peso corporal em ATP com rendimento energético incomparável;
-- 100 trilhões de micro-organismos parceiros modulam em silêncio nossa imunidade, disposição psicológica e nutrição celular;
+Micróbios intestinais participam do processamento de nutrientes, da imunidade e da comunicação intestino-cérebro.
 - Dinâmicas modificações epigenéticas traduzem cotidianamente nossas vivências, dietas e ambientes na partitura viva de nossos genes.
 
 Cada órgão, célula e mecanismo enzimático é o fruto mais maduro de quatro bilhões de anos de evolução biológica contínua e seleção natural. À medida que as ciências biomédicas e a neurobiologia desvendam essas engrenagens, o que transparece não é um reducionismo desprovido de encanto, mas um fascínio reverente pela suprema harmonia, ordem e beleza que governam a vida.

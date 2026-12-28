@@ -1,6 +1,6 @@
 ---
 title: "Los misterios del cuerpo humano y los sistemas biológicos de ultraprecisión: El milagro de 37 billones de células forjado por el cerebro, la inmunidad, el genoma y la homeostasis"
-description: "Desde la consciencia y la RND que emergen de 86.000 millones de neuronas, la red inmunológica y la selección clonal que discriminan estrictamente lo propio de lo extraño, la metilación del ADN y la epigenética, el motor rotatorio de la ATP sintasa mitocondrial, hasta los 100 billones de bacterias intestinales y el eje intestino-cerebro: una disección exhaustiva del microcosmos humano en los límites de la fisiología moderna y la biología molecular."
+description: "Una revisión del cuerpo humano desde la neurociencia, la inmunidad, la genética, el metabolismo, la microbiota intestinal y el desarrollo."
 date: "2026-10-03T21:10:00+09:00"
 slug: "human-body-mysteries-physiology-anatomy-biological-wonders"
 categories:
@@ -427,11 +427,11 @@ En los tejidos con intenso trabajo metabólico, la combustión celular produce d
 
 ## 6. El sistema digestivo y el «segundo cerebro»: Funciones biológicas de la microbiota y el eje intestino-cerebro
 
-### 6.1 Los 100 billones de microorganismos simbióticos: El ser humano como holobionte
+### 6.1 Microbiota intestinal y perspectiva del holobionte
 
-Desde una perspectiva geométrica, el interior del tubo digestivo —un conducto muscular de unos 9 metros desde la boca hasta el ano— es un espacio extracorpóreo. Esta superficie mucosa convive con **unos 100 billones de microorganismos simbióticos, con un peso conjunto de 1,5 a 2,0 kg y más de 1.000 especies bacterianas distintas**. Este bioma recibe el nombre de **Microbiota intestinal**.
+La luz intestinal comunica con el exterior desde la boca hasta el ano, mientras que la mucosa forma una frontera con los tejidos del cuerpo. Para un «hombre de referencia» de 70 kg, una estimación sitúa las bacterias del organismo en unos 38 billones y su masa total en torno a 0,2 kg. Son valores dependientes de la persona y del método; 100 billones y 1,5–2 kg no son cifras universales. Las estimaciones del número de especies también varían según las muestras y el análisis.
 
-La suma de células bacterianas iguala o desborda los 37 billones de células somáticas del hospedador, y su acervo genético acumulado (el metagenoma) agrupa más de 3 millones de genes únicos —más de 100 veces el genoma humano. La ciencia biológica actual conceptualiza al ser humano como un **Holobionte (Superorganismo)**: una comunidad biológica híbrida cuya fisiología, inmunidad y nutrición no pueden entenderse al margen de sus simbiontes bacterianos.
+Según esa estimación, el número de bacterias es del mismo orden que los aproximadamente 30 billones de células humanas; no siempre las supera ampliamente. Los catálogos de genes microbianos intestinales contienen millones de genes, pero la comparación con los genes humanos depende de cómo se definan los catálogos y las poblaciones muestreadas. «Holobionte» es un marco de investigación para considerar conjuntamente al huésped y sus microbios, no una afirmación fija de que formen la misma unidad funcional en toda persona y situación.
 
 ```
 [Principales filos de la microbiota intestinal humana e impacto en la salud]
@@ -485,7 +485,7 @@ El SNE regula de manera independiente el peristaltismo, la secreción de jugos d
       permeabilidad   ▼                     │
               ┌─────────────────────┴───────┐
               │     Tracto gastrointestinal │
-              │  (100 billones de microbios │
+Los microbios intestinales contribuyen al procesamiento de nutrientes, la inmunidad y la comunicación intestino-cerebro, y apoyan la salud del huésped.
               │   y sistema nervioso ent.)  │
               └─────────────────────────────┘
 ```
@@ -575,7 +575,7 @@ Eso que concebimos como «nuestro Yo» no es un monolito inerte, sino un deslumb
 - 86.000 millones de neuronas canalizan miles de millones de descargas a través de 100 billones de sinapsis, manteniendo encendida la llama de la consciencia;
 - El sistema inmunitario ejecuta cada instante miles de millones de veredictos discriminando lo propio de lo extraño con precisión molecular;
 - Billones de nanorotores mitocondriales sintetizan a diario nuestro propio peso corporal en ATP con un rendimiento casi perfecto;
-- 100 billones de socios microscópicos modulan en silencio nuestras emociones, nuestro sistema defensivo y nuestra tasa metabólica;
+Los microbios intestinales participan en el metabolismo de nutrientes, la inmunidad y la comunicación intestino-cerebro.
 - Marcas epigenéticas maleables plasman día a día nuestras vivencias, dietas y emociones en la expresión viva de nuestros genes.
 
 Cada órgano, cada célula y cada engranaje metabólico es el fruto cumbre de cuatro mil millones de años de evolución ininterrumpida y selección natural. A medida que la biología moderna y la neurociencia descorren los velos de estos enigmas, lo que brota no es una fría mecanicidad desprovista de sentido, sino una veneración más honda por el orden supremo, la belleza y la armonía que laten en el corazón de la vida.

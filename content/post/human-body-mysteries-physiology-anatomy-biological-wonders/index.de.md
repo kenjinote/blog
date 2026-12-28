@@ -1,6 +1,6 @@
 ---
 title: "Die Geheimnisse des menschlichen Körpers und ultrapräzise Lebenssysteme: Das Wunder von 37 Billionen Zellen aus Gehirn, Immunität, Genom und Homöostase"
-description: "Vom Bewusstsein und dem DMN, die aus 86 Milliarden Neuronen hervorgehen, über das strikt zwischen Selbst und Nicht-Selbst unterscheidende Immunnetzwerk und die Klonselektionstheorie, DNA-Methylierung und Epigenetik, den rotierenden ATP-Synthase-Motor der Mitochondrien bis hin zu 100 Billionen Darmbakterien und der Darm-Hirn-Achse: eine tiefgehende Analyse des menschlichen Mikrokosmos an den Grenzen der modernen Physiologie und Molekularbiologie."
+description: "Ein Überblick über den menschlichen Körper aus Sicht von Neurowissenschaft, Immunität, Genetik, Stoffwechsel, Darmmikrobiota und Entwicklung."
 date: "2026-10-03T21:10:00+09:00"
 slug: "human-body-mysteries-physiology-anatomy-biological-wonders"
 categories:
@@ -426,11 +426,11 @@ In intensiv arbeitenden Geweben entstehen durch die Zellatmung vermehrt Kohlendi
 
 ## 6. Das Verdauungssystem und das "zweite Gehirn": Biologische Funktionen von Darmmikrobiom und Darm-Hirn-Achse
 
-### 6.1 Die 100 Billionen symbiotischen Mikroorganismen: Der Mensch als Holobiont
+### 6.1 Darmmikrobiota und die Perspektive des „Holobionten“
 
-Geometrisch betrachtet ist das Innere des rund 9 Meter langen Verdauungstrakts von der Mundhöhle bis zum After ein Außenraum des Körpers. In diesem Hohlraum siedelt eine gigantische Lebensgemeinschaft aus **rund 100 Billionen Mikroorganismen mit einem Gewicht von 1,5 bis 2,0 kg und über 1.000 verschiedenen Bakterienarten**. Man bezeichnet dieses Ökosystem als **Darmmikrobiom (Darmflora)**.
+Das Darmlumen ist vom Mund bis zum After mit der Außenwelt verbunden; die Schleimhaut bildet zugleich eine Grenze zum Körpergewebe. Für einen 70 kg schweren „Referenzmenschen“ schätzte eine Studie die Zahl der Bakterien im Körper auf etwa 38 Billionen und ihre Gesamtmasse auf rund 0,2 kg. Diese Werte hängen von Person und Schätzmethode ab; 100 Billionen und 1,5–2 kg sind daher keine allgemein gültigen Zahlen. Auch Schätzungen der Artenzahl variieren nach Proben und Analysemethode.
 
-Die Zahl der mikrobiellen Mitbewohner übertrifft die ca. 37 Billionen körpereigenen Zellen, und ihr kollektives Genom (Metagenom) umfasst mehr als 3 Millionen Gene – über das 100-Fache des menschlichen Genoms. Die moderne Biologie begreift den Menschen daher als **Holobionten (Superorganismus)**: ein vielgestaltiges Meta-Wesen, dessen Stoffwechsel, Immunsystem und neurologische Funktionen untrennbar mit seinen mikrobiellen Symbiosepartnern verwoben sind.
+Nach dieser Schätzung liegt die Bakterienzahl in derselben Größenordnung wie die geschätzten 30 Billionen menschlichen Zellen; Bakterien übertreffen sie also nicht stets deutlich. Kataloge von Darmmikrobengenen umfassen Millionen Gene, doch das Verhältnis zu menschlichen Genen hängt von Definition und Stichprobe ab. „Holobiont“ ist ein Forschungsrahmen, der Wirt und Mikroben gemeinsam betrachtet, und keine für alle Menschen und Situationen feststehende funktionelle Einheit.
 
 ```
 [Hauptstämme des menschlichen Darmmikrobioms und ihre physiologische Bedeutung]
@@ -483,7 +483,7 @@ Das ENS steuert Peristaltik, Enzymsekretion und lokale Durchblutung völlig auta
       permeabilität   ▼                     │
               ┌─────────────────────┴───────┐
               │     Gastrointestinaltrakt   │
-              │  (100 Billionen Mikroben &  │
+Darmmikroben wirken an Nährstoffverwertung, Immunität und der Darm-Hirn-Kommunikation mit und tragen zur Gesundheit des Wirts bei.
               │   enterisches Nervensystem) │
               └─────────────────────────────┘
 ```
@@ -573,7 +573,7 @@ Das, was wir als "Ich" begreifen, ist kein statisches, starres Gebilde, sondern 
 - 86 Milliarden Neuronen entfachen über 100 Billionen Synapsen ein permanentes Feuerwerk elektrochemischer Impulse, das das Licht des Bewusstseins nährt;
 - Das Immunsystem fällt in jeder Millisekunde Milliarden lebensentscheidende Urteile über Selbst und Nicht-Selbst;
 - Billionen mitochondrialer Nanomotoren erzeugen tagtäglich unser gesamtes Körpergewicht an ATP mit nahezu perfekter Energieeffizienz;
-- 100 Billionen mikrobielle Partner regulieren unbemerkt unsere Stimmung, unsere Immunabwehr und unseren Stoffwechsel;
+Darmmikroben sind an Nährstoffverwertung, Immunität und Darm-Hirn-Kommunikation beteiligt.
 - Dynamische epigenetische Markierungen übersetzen unsere Lebenserfahrungen, Ernährung und Umwelt kontinuierlich in lebendige Genexpressionsmuster.
 
 Jedes Organell, jeder Zelltyp und jeder biochemische Reflex ist das Resultat von fast vier Milliarden Jahren evolutionärer Auslese und Optimierung. Mit jedem Schleier, den die moderne Molekularbiologie, Biophysik und Neurobiologie lüftet, offenbart sich kein banaler Mechanismus, sondern eine umso tiefere Ehrfurcht vor der unfassbaren Eleganz, Ordnung und Harmonie lebendiger Systeme.

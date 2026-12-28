@@ -6,8 +6,8 @@
   "reviewer": "Codex (AI)",
   "sourceLocale": "ja",
   "scope": "Structural inventory of the Japanese source and 12 translations; made targeted cross-locale corrections to neuron count, DMN energy attribution, immune shutdown timeline, V(D)J receptor diversity, and self-reactivity. Full article meaning, terminology, scientific claims, diagrams, and links remain under review.",
-  "sourceHash": "55baa0ee8f213e39a6b829c25ef8c74514d6dbdce54c35905f5de6af898158f5",
-  "englishTranslationHash": "8104b95bf5cf6001edb790cd22b735e6c169ddbc72c4d0db78eeaceafaa69659",
+  "sourceHash": "bf5849fd8ea52d93a195e0011d3266b11b01fe571a2f4f77b7198c44d153bd00",
+  "englishTranslationHash": "dbf5ec3fc4389203bd2df7cb427bf5445741ccc5c2e996a6a5730edc9e8e7979",
   "findings": [
     "All 13 editions have 25 headings and 16 text-diagram blocks.",
     "The English section heading said 860 billion neurons while its paragraph and Japanese source said about 86 billion. Corrected the heading to 86 billion.",
@@ -23,7 +23,8 @@
     "Revised the opening of section 5.1 in all editions: framed the reported 50–70 kg per-day ATP resynthesis as an estimate of repeated turnover, not stored ATP, and clarified that dividing by a pool estimate does not mean each molecule cycles identically. Clarified that mitochondrial abundance varies by cell type and state.",
     "Removed fixed, context-free ATP synthase rotation-rate claims from the 5.1 diagrams and text, and stated that rate depends on conditions. Earlier in the same section, removed the unsupported near-100% energy-efficiency claim and replaced the mechanical-compression account with proton-driven conformational catalysis.",
     "Revised section 5.2 in all 13 editions: removed the fixed 70–140 mg/dL fasting-to-post-meal range and the claim that insulin is the only glucose-lowering hormone. The text now notes normal variation with meals, activity, and time, identifies insulin as the principal glucose-lowering hormone, and describes glucagon/epinephrine and somatostatin roles.",
-    "Revised section 5.3 across all 13 editions: qualified lifetime heartbeat totals as estimates depending on heart rate and lifespan, removed the unsupported 200-million-liter lifetime figure, and replaced the often repeated 100,000 km vessel-length figure with a caveat that it is based on an older model and likely too high. Included the newer model-based 9,000–19,000 km microvessel estimate and labeled it as an estimate, not direct measurement."
+    "Revised section 5.3 across all 13 editions: qualified lifetime heartbeat totals as estimates depending on heart rate and lifespan, removed the unsupported 200-million-liter lifetime figure, and replaced the often repeated 100,000 km vessel-length figure with a caveat that it is based on an older model and likely too high. Included the newer model-based 9,000–19,000 km microvessel estimate and labeled it as an estimate, not direct measurement.",
+    "Updated section 6.1 across all 13 editions: replaced the outdated 100-trillion/1.5–2 kg claim with the 2016 estimate of about 38 trillion bacteria and 0.2 kg for a 70 kg reference man; described bacteria and human-cell counts as the same order of magnitude; qualified species richness and gene-catalog comparisons by methods and sampled populations; and presented the holobiont as a research framework rather than settled universal consensus. Updated summaries, diagram label, and conclusion accordingly."
   ],
   "sources": [
     "https://doi.org/10.1002/cne.21974",
@@ -47,7 +48,11 @@
     "https://www.ncbi.nlm.nih.gov/books/NBK555976/",
     "https://doi.org/10.1016/j.cbpa.2020.110852",
     "https://www.inserm.fr/actualite/des-millimetres-aux-kilometres-a-la-mesure-de-nos-vaisseaux-sanguins/",
-    "https://doi.org/10.1016/j.mpmed.2018.05.001"
+    "https://doi.org/10.1016/j.mpmed.2018.05.001",
+    "https://doi.org/10.1371/journal.pbio.1002533",
+    "https://doi.org/10.1038/nature08821",
+    "https://doi.org/10.3920/BM2015.0007",
+    "https://doi.org/10.1016/j.cell.2016.01.013"
   ],
   "remaining": [
     "Read and compare the complete source and all 12 translations for meaning and omissions.",
@@ -62,17 +67,17 @@
     "The latest full-site Hugo build failed after about 10 minutes on template timeouts in related-content and article-list rendering."
   ],
   "translationHashes": {
-    "ar": "38d552bb66f202c3d8f01f6d72ce62e46aff4e1b153b30b6674d8594cc134967",
-    "de": "2293e8a5d2940579709ef07a3438a2a3257888b4ff03cdf39e65add965368cd9",
-    "en": "8104b95bf5cf6001edb790cd22b735e6c169ddbc72c4d0db78eeaceafaa69659",
-    "es": "aa31bc1b127775d015f48b48dc5c46d4acb585acf7e4483635bde890243f306d",
-    "fr": "7fa76f9819b7ab4f58c2a44305c1c3004b080dc278a31cbf9980187ed57ab7e3",
-    "hi": "c01a63221dcdd881f8a8c7a5a2e141d8c99cf810e7597f33f861c77f155d55d0",
-    "id": "5192c41314a4c11ec01a0c8f666716fd115dd9cf1888bbca2851b3dca4b03b36",
-    "ko": "9a8b84449c7205515cc1ee37e739a36e4d89cf7d24c3c8b0c60692888ad3d5c1",
-    "pt": "24b35582de622cff92b9f5fbe3df19d9912c0ae07b9ba081c5fc31a9ec2f9a00",
-    "ru": "cb489c70f5dea45c13f56584520eaca95ac3c0433e34458f525850f95a40470a",
-    "zh-cn": "08e33a4a20dff45176cfbc519fe3df9a6e4a68b458530f6b2a557f3a9856dcc4",
-    "zh-tw": "c4078be8b413b62262e43ca08443299392212d293d0ed85d4fcaadcc48d41944"
+    "ar": "a6d0532ea05a1a5570e6a67f73f2bc0fffc383531848589ba976a394c8a08c82",
+    "de": "ab383c52cdf57e28743aea0be7fcd03e01ef95b6b65988c7e5ce02d870bf84cb",
+    "en": "dbf5ec3fc4389203bd2df7cb427bf5445741ccc5c2e996a6a5730edc9e8e7979",
+    "es": "03e5e2e34ccd476692b10d066bcae064f04bc4f5063bc64a3fb910535f0ffd20",
+    "fr": "9eddcca990285dca6a2ad0561c6b33556ca609356ca8bb1e4e28fea82cb57cd2",
+    "hi": "af9d706ed6efa1604519480b967310aa11fd6e003f115076201af9b48675d487",
+    "id": "8b1e8948266ddde609eec52fa349a1287c160bd25d0d5eadceb1390cfee91811",
+    "ko": "30e8fb6e40efa31245c1f2f8b16dfdf6d1395d8db0a0b88d9dd448cb0ca02cc9",
+    "pt": "65eb68dd376e8f96c9a03424e75ae7bec7f9f81a993a7e621d2ba3c99e2dcb85",
+    "ru": "a15ceb25624179aca6860337f90081b138dbe8c43dc33ff7861b89c76b47fee9",
+    "zh-cn": "543ec7c1fd1502ccbf061acfc79d0ece21a8c31f211832cffdfeedb8b4f0bafb",
+    "zh-tw": "ee45f230e8230b2a7b961566d93c628740a11d222881b0a831fc49d645560b43"
   }
 }

@@ -1,6 +1,6 @@
 ---
 title: "Mysteries of the Human Body and Ultra-Precise Biological Systems: The Miracle of 37 Trillion Cells Woven by Brain, Immunity, Genome, and Homeostasis"
-description: "From consciousness and the DMN emerging from 86 billion neurons, the immune network and clonal selection strictly distinguishing self from non-self, DNA methylation and epigenetics, mitochondrial rotary ATP synthase motors, to the 100 trillion gut microbiota and the gut-brain axis: an exhaustive dissection of the microcosm of the human body at the frontiers of modern physiology and molecular biology."
+description: "An overview of the human body through neuroscience, immunity, genetics, metabolism, gut microbiota, and development."
 date: "2026-10-03T21:10:00+09:00"
 slug: "human-body-mysteries-physiology-anatomy-biological-wonders"
 categories:
@@ -419,11 +419,11 @@ In actively metabolizing tissues (such as exercising skeletal muscle), cellular 
 
 ## 6. The Digestive System and the "Second Brain": Biological Functions of the Gut Microbiome and the Gut-Brain Axis
 
-### 6.1 The 100 Trillion Symbiotic Microbiota: Human Superorganism (Holobiont) Theory
+### 6.1 Gut Microbiota and the Holobiont Perspective
 
-Topologically, the lumen of the human gastrointestinal tract—a continuous muscular tube approximately 9 meters in length extending from the oral cavity to the anus—is outside the body's internal tissue boundary. This internal mucosal interface is home to **approximately 100 trillion symbiotic microorganisms, weighing 1.5 to 2.0 kilograms and representing more than 1,000 distinct bacterial species**. This complex ecosystem is known as the **Gut Microbiota (Gut Microbiome)**.
+The gut lumen connects to the outside environment from mouth to anus, while the mucosa forms a boundary with body tissues. For a 70-kg “reference man,” one estimate puts the number of bacteria in the body at about 38 trillion and their total mass at about 0.2 kg. These estimates depend on the person and method, so 100 trillion bacteria and 1.5–2 kg are not universal values. Species counts also vary with sampling and analysis methods.
 
-The number of bacterial cells in the gut matches or exceeds the host's own 37 trillion somatic cells, and the collective microbial gene pool (the gut metagenome) contains over 3 million unique genes—more than 100 times the size of the human genome. Modern biological science views the human being not as an isolated biological entity, but as a **Holobiont (Superorganism)**—a composite meta-organism whose physiology, metabolism, and immunity are inextricably intertwined with its microbial symbionts.
+Under this estimate, bacterial cells are of the same order as the roughly 30 trillion human cells; they do not always greatly outnumber them. Gut microbial gene catalogs contain millions of genes, but comparisons with human genes depend on how catalogs and sampled populations are defined. “Holobiont” is one research framework for considering a host together with its microbes, not a fixed claim that they form the same functional unit in every person or context.
 
 ```
 [Major Phyla of the Human Gut Microbiota and Physiological Impacts]
@@ -477,7 +477,7 @@ The ENS orchestrates gastrointestinal motility (peristalsis), local blood perfus
       permeability    ▼                     │
               ┌─────────────────────┴───────┐
               │     Gastrointestinal Tract  │
-              │  (100 Trillion Microbes &   │
+Gut microbes contribute to nutrient processing, immunity, and gut–brain communication, supporting host health.
               │   Enteric Nervous System)   │
               └─────────────────────────────┘
 ```
@@ -567,7 +567,7 @@ What we designate as the "Self" is not a static, inert assembly of physical matt
 - 86 billion neurons ignite trillions of action potentials across 100 trillion synapses, sustaining the radiant flame of conscious awareness and subjective thought;
 - The immune network makes billions of life-or-death decisions each moment, untangling friend from foe with molecular precision;
 - Trillions of mitochondrial rotary nanomotors generate our entire body weight in ATP every day with thermodynamic efficiency nearing perfection;
-- 100 trillion microbial symbionts metabolize nutrients and modulate our emotional resilience, immune tolerance, and neurological well-being;
+Gut microbes participate in host nutrient processing, immunity, and gut–brain communication.
 - Dynamic epigenetic chromatin modifications constantly translate our life experiences, diets, and stressors into living gene expression patterns.
 
 Every organelle, cell type, and biochemical reflex within the human body represents the pinnacle of four billion years of continuous evolutionary refinement through natural selection. As the vanguard of modern molecular biology, biophysics, and neurobiology pulls back the veil on these ancient physiological mysteries, what emerges is not a dry, mechanistic reductionism, but a deeper reverence for the astonishing order, interconnectivity, and beauty inherent in living systems.
