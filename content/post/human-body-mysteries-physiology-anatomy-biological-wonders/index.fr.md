@@ -342,66 +342,21 @@ L’ATP (adénosine triphosphate) est un important vecteur d’énergie utilisé
    - Cette force mécanique entraîne l'axe central gamma, dont la rotation déforme successivement les sous-unités catalytiques beta du domaine F1 selon trois états : ouvert, lâche et serré, condensant mécaniquement l'ADP et le phosphate inorganique (Pi) en ATP.
 Le flux de protons à travers Fo fait tourner l’anneau c et l’axe central, entraînant des changements de conformation des sites catalytiques de F1 qui favorisent la synthèse d’ATP. Paul Boyer et John Walker ont reçu le prix Nobel de chimie 1997 pour l’élucidation du mécanisme de synthèse de l’ATP. La même année, Hiroyuki Noji, Masasuke Yoshida et Kazuhiko Kinosita ont observé directement la rotation de F1 à l’échelle d’une molécule unique. La vitesse de rotation et le rendement énergétique dépendent des conditions et des limites de mesure ; aucune valeur universelle n’est donc indiquée ici.
 
-### 5.2 Synergie du système nerveux autonome et du système endocrinien : L'axe HPA
+### 5.2 Coordination des systèmes endocrinien et nerveux autonome : axe HPA et rétroaction
 
-L'équilibre homéostasique repose sur la coordination du **système nerveux autonome** (sympathique et parasympathique, réagissant à l'échelle de la milliseconde) et du **système endocrinien** (hormones humorales agissant sur des minutes, des heures ou des jours).
+Le système nerveux autonome et le système endocrinien coopèrent pour l’homéostasie et les réponses au stress. Les réponses nerveuses sont souvent rapides, mais le début et la durée des effets hormonaux varient selon l’hormone et le contexte ; l’opposition « millisecondes contre jours » est trop simpliste. L’hypothalamus relie les fonctions nerveuses et endocriniennes, influence l’activité autonome et régule plusieurs axes endocriniens par l’intermédiaire de l’hypophyse.
 
-Le centre intégrateur suprême est l'**Hypothalamus**, situé au cœur du diencéphale, qui supervise la régulation viscérale et orchestre le système hormonal par l'intermédiaire de l'hypophyse.
+Dans la voie HPA, la CRH hypothalamique (et, dans certains contextes, l’AVP) stimule l’antéhypophyse ; l’ACTH favorise la libération de cortisol par le cortex surrénalien. La rétroaction du cortisol au niveau de l’hypothalamus, de l’hypophyse et d’autres sites réduit l’activité de l’axe, sans arrêter immédiatement toute la réponse.
 
-```
-[Rétrocontrôle négatif de l'axe hypothalamo-hypophyso-surrénalien (HPA) lors du stress]
+La glycémie est également régulée par rétroaction et varie selon les repas, l’activité et l’heure. L’insuline est la principale hormone qui abaisse la glycémie. Le glucagon et l’adrénaline tendent à l’augmenter ; la somatostatine et d’autres signaux participent aussi à sa régulation.
 
-                 [Agent stresseur physique ou psychologique]
-                               │
-                               ▼
-                         [Hypothalamus]
-                               │ Sécrétion de corticolibérine (CRH)
-                               ▼
-                     [Adénohypophyse / Hypophyse antérieure]
-                               │ Sécrétion d'adrénocorticotrophine (ACTH)
-                               ▼
-                       [Cortex surrénalien]
-                               │ Sécrétion de cortisol (glucocorticoïde)
-                               ├─────────────────────────────────┐
-                               ▼                                 ▼
-             [Réponses systémiques adaptatives]        [Boucle de rétrocontrôle négatif]
-             - Néoglucogenèse hépatique (énergie)      - Le cortisol sanguin se lie aux
-             - Effet anti-inflammatoire et immunofrein   récepteurs de l'hypothalamus et
-             - Hausse tensionnelle et vigilance          de l'hypophyse, stoppant la CRH
-                                                         et l'ACTH ──> Rétablissement
-```
+### 5.3 Physiologie cardiovasculaire et respiratoire : transport de l’oxygène et effet Bohr
 
-La régulation de la glycémie est un exemple de rétroaction négative. La glycémie varie selon les repas, l’activité et le moment de la journée ; elle ne reste donc pas dans une même plage étroite du jeûne à l’après-repas. L’insuline est la principale hormone qui la fait baisser ; le glucagon et l’adrénaline favorisent surtout la libération de glucose par le foie. D’autres hormones, dont la somatostatine, participent aussi à cette régulation : l’insuline n’est donc pas la seule hormone ayant un effet hypoglycémiant.
+Le nombre total de battements au cours de la vie dépend de la fréquence cardiaque et de la longévité ; 2,5 à 3 milliards est une estimation. Il n’existe pas de valeur unique établie pour la longueur totale des vaisseaux sanguins. L’ancienne estimation d’environ 100 000 km est probablement trop élevée ; des modèles récents évaluent la longueur totale des microvaisseaux à environ 9 000–19 000 km, sans qu’il s’agisse d’une mesure directe précise.
 
-### 5.3 Dynamique couplée des systèmes cardiovasculaire et respiratoire : Transport d'O2 et effet Bohr
+L’hémoglobine A (HbA), la forme prédominante chez l’adulte, comprend deux sous-unités alpha et deux bêta, chacune dotée d’un hème pouvant fixer une molécule d’oxygène. La fixation est coopérative et réversible, d’où une courbe de dissociation sigmoïde. La pression partielle d’oxygène diffère entre les poumons et les tissus périphériques et varie selon le lieu et l’état physiologique.
 
-Le cœur bat tout au long de la vie. Le nombre total de battements dépend de la fréquence cardiaque et de la durée de vie ; environ 2,5 à 3 milliards est une estimation générale pour une vie moyenne. Il n’existe pas non plus de valeur unique établie pour la longueur totale des vaisseaux sanguins. L’estimation souvent citée d’environ 100 000 km repose sur un ancien modèle et est probablement trop élevée ; une réévaluation récente estime la longueur totale des microvaisseaux entre 9 000 et 19 000 km. Il s’agit d’une fourchette issue d’un modèle, et non d’une mesure directe précise.
-
-Le transport d'oxygène est pris en charge par l'**Hémoglobine**, une protéine tétramérique constituée de deux sous-unités alpha et deux bêta, contenant chacune un groupement hémique centré sur un atome de fer ferreux. L'hémoglobine s'associe à l'oxygène au niveau des alvéoles pulmonaires (pO2 ~100 mmHg) et le cède avec empressement aux tissus périphériques où la pO2 s'effondre en deçà de 40 mmHg.
-
-```
-[Allostérie de l'hémoglobine et courbe de dissociation de l'oxygène (Effet Bohr)]
-
-  Saturation en oxygène (%)
-   100 |                 /─────────── Capillaires alvéolaires (pH élevé, faible CO2 : Charge)
-       |               /
-    80 |             /  <── Déplacement de la courbe vers la DROITE (Effet Bohr)
-       |           /       Tissus métaboliquement actifs (pH acide, excès CO2, chaleur)
-    60 |          /        ──> Chute d'affinité libérant une immense quantité d'O2 !
-       |        /
-    40 |      /
-       |    /
-    20 |  /
-       |/
-     0 +-------------------------------------------> Pression partielle d'oxygène (pO2, mmHg)
-       0    20    40    60    80   100
-```
-
-L'hémoglobine possède une **coopérativité allostérique** : la fixation d'un premier O2 déplace le fer dans le plan de l'hème et fait basculer la structure tétramérique de l'état tendu (T, faible affinité) vers l'état relâché (R, haute affinité), décuplant l'affinité des autres sous-unités et dessinant une courbe de dissociation sigmoïde.
-
-Dans les tissus en plein effort métabolique, l'accumulation d'acide lactique et de CO2 abaisse le pH local et réchauffe le milieu. Les protons H+ et le CO2 se lient à l'hémoglobine désoxygénée, stabilisant l'état T et refoulant la courbe vers la droite (**Effet Bohr**). Conjugué au 2,3-diphosphoglycérate (2,3-DPG), ce mécanisme physico-chimique permet d'acheminer l'oxygène là où la demande métabolique est la plus impérieuse.
-
----
+Dans les tissus, davantage de CO2 et un pH plus bas tendent à réduire l’affinité de l’hémoglobine pour l’oxygène : c’est l’effet Bohr. Une température plus élevée et une augmentation du 2,3-BPG dans les globules rouges déplacent aussi la courbe vers la droite, mais ce sont des facteurs distincts. Ces changements peuvent contribuer à la libération d’oxygène dans les tissus.
 
 ## 6. L'appareil digestif et le « deuxième cerveau » : Fonctions biologiques du microbiote et de l'axe intestin-cerveau
 

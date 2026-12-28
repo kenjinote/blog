@@ -334,67 +334,21 @@ ATP (adenosine triphosphate) is a major energy carrier used by cells. Estimates 
    - This rotation turns the asymmetrical central gamma shaft, which sequentially deforms the catalytic beta subunits of the soluble F1 headpiece through three successive conformational states: "Open" (ADP and Pi bind), "Loose" (substrates align), and "Tight" (spontaneous ATP condensation).
 Proton flow through Fo rotates the c-ring and central shaft, driving conformational changes in F1 catalytic sites that promote ATP synthesis. Paul Boyer and John Walker received the 1997 Nobel Prize in Chemistry for elucidating the ATP synthesis mechanism. That year, Hiroyuki Noji, Masasuke Yoshida, and Kazuhiko Kinosita directly observed F1 rotation at the single-molecule level. Rotation rate and energy efficiency depend on conditions and measurement boundaries, so no universal value is given here.
 
-### 5.2 Coordination of Endocrine and Autonomic Nervous Systems: The HPA Axis and Feedback Control
+### 5.2 Coordination of Endocrine and Autonomic Systems: The HPA Axis and Feedback
 
-Systemic homeostasis depends upon the seamless, bi-directional cross-talk between the **Autonomic Nervous System** (sympathetic and parasympathetic divisions, executing millisecond-level neural adjustments) and the **Endocrine System** (humoral hormones, orchestrating sustained control over minutes, hours, and days).
+The autonomic nervous and endocrine systems work together in homeostasis and stress responses. Neural responses are often fast, but the onset and duration of hormone effects vary by hormone and context; they cannot be divided neatly into “milliseconds versus days.” The hypothalamus is one regulatory region linking neural and endocrine functions: it influences autonomic activity and regulates several endocrine axes through the pituitary.
 
-The master neuroendocrine coordinator is the **Hypothalamus**, situated at the base of the diencephalon. The hypothalamus senses internal autonomic parameters and translates neural inputs into hormonal outputs via the pituitary gland.
+In the HPA stress-response pathway, hypothalamic CRH (and, in some contexts, AVP) stimulates the anterior pituitary, whose ACTH promotes cortisol release from the adrenal cortex. Cortisol feedback at the hypothalamus, pituitary, and other sites reduces axis activity; it does not instantly shut the response off completely.
 
-```
-[Negative Feedback Dynamics of the Hypothalamic-Pituitary-Adrenal (HPA) Axis Under Stress]
+Blood glucose is also regulated by feedback and varies with meals, activity, and time of day. Insulin is the principal glucose-lowering hormone. Glucagon and epinephrine often act to raise blood glucose, and somatostatin and other signals also contribute to regulation.
 
-               [Physical / Psychological Stressor]
-                               │
-                               ▼
-                        [Hypothalamus]
-                               │ Secretion of Corticotropin-Releasing Hormone (CRH)
-                               ▼
-                     [Anterior Pituitary]
-                               │ Secretion of Adrenocorticotropic Hormone (ACTH)
-                               ▼
-                       [Adrenal Cortex]
-                               │ Synthesis and secretion of Cortisol (Glucocorticoid)
-                               ├─────────────────────────────────┐
-                               ▼                                 ▼
-             [Adaptive Systemic Effects]               [Negative Feedback Loop]
-             - Hepatic gluconeogenesis (energy supply) - Circulating cortisol binds
-             - Suppression of non-essential functions  glucocorticoid receptors in the
-               (anti-inflammatory, immune suppression)   hypothalamus and pituitary,
-             - Elevated vascular tone, heightened      shutting down CRH and ACTH release
-               vigilance and cardiovascular output     ──> Restores homeostatic baseline
-```
+### 5.3 Coupled Cardiovascular and Respiratory Physiology: Oxygen Transport and the Bohr Effect
 
-Blood glucose regulation is one example of negative feedback. Glucose levels vary with meals, activity, and time of day, so they do not stay within one narrow range from fasting through after-meal states. Insulin is the principal hormone that lowers blood glucose; glucagon and epinephrine mainly promote glucose release from the liver. Other hormones, including somatostatin, also affect regulation, so insulin is not the only hormone with a glucose-lowering effect.
+Lifetime heartbeat totals vary with heart rate and lifespan; roughly 2.5–3 billion is an estimate. There is no single settled value for total blood-vessel length. The older estimate of about 100,000 km is likely too high; recent model-based work estimates total microvessel length at about 9,000–19,000 km, not as a precise direct measurement.
 
-### 5.3 Coupled Mechanics of the Cardiovascular and Respiratory Systems: Oxygen Transport and the Bohr Effect
+Adult hemoglobin A (HbA) contains two alpha and two beta subunits, each with a heme that can bind one oxygen molecule. Oxygen binding is cooperative and reversible, producing a sigmoidal dissociation curve. Oxygen partial pressure differs between the lungs and peripheral tissues, and actual values vary with location and physiological state.
 
-The heart beats throughout life. The lifetime total depends on heart rate and lifespan; roughly 2.5–3 billion beats is a broad estimate for an average lifetime. There is also no single settled value for the total length of the body’s blood vessels. The often repeated estimate of about 100,000 km comes from an older model and is likely too high; a recent reassessment estimated total microvessel length at about 9,000–19,000 km. This is a model-based range, not a precise direct measurement.
-
-Oxygen transport relies on **Hemoglobin**, an allosteric tetrameric protein composed of two alpha-globin and two beta-globin subunits, each harboring an iron-protoporphyrin IX complex (heme). Hemoglobin binds oxygen reversibly: it displays high affinity within the oxygen-rich pulmonary alveoli (partial pressure of O2, pO2 ~100 mmHg) and readily unloads oxygen in metabolically active tissues where pO2 falls below 40 mmHg.
-
-```
-[Hemoglobin Allostery and the Oxygen Dissociation Curve (The Bohr Effect)]
-
-  Oxygen Saturation (%)
-   100 |                 /─────────── Alveolar Capillaries (High pH, Low CO2, 37°C: O2 Loading)
-       |               /
-    80 |             /  <── Curve shifts Right (Bohr Effect)
-       |           /       Metabolically Active Tissues (Low pH, High CO2, Heat, 2,3-BPG)
-    60 |          /        ──> Decreased affinity unleashes massive O2 delivery!
-       |        /
-    40 |      /
-       |    /
-    20 |  /
-       |/
-     0 +-------------------------------------------> Partial Pressure of Oxygen (pO2, mmHg)
-       0    20    40    60    80   100
-```
-
-Hemoglobin exhibits **allosteric cooperativity**. In the deoxygenated "T" (Tense) state, its affinity for oxygen is low. When a single oxygen molecule binds to one heme iron, it draws the iron atom into the porphyrin plane, triggering a structural cascade that propagates across subunit interfaces to transition the tetramer into the "R" (Relaxed) state. This structural shift increases the oxygen affinity of the remaining subunits by several hundred-fold, giving the oxygen equilibrium curve its characteristic sigmoidal (S-shaped) profile.
-
-In actively metabolizing tissues (such as exercising skeletal muscle), cellular respiration generates carbon dioxide (CO2) and hydrogen ions (protons, H+), causing localized acidosis and elevated temperature. Protons and CO2 bind preferentially to specific allosteric sites on deoxyhemoglobin, stabilizing the low-affinity T-state and shifting the oxygen dissociation curve to the right (**The Bohr Effect**). Concurrently, red blood cells synthesize 2,3-bisphosphoglycerate (2,3-BPG), which docks into the central cavity of the tetramer to promote oxygen unloading. This elegant thermodynamic mechanism ensures that oxygen is delivered selectively to tissues with the highest metabolic demand.
-
----
+In tissues, higher CO2 and lower pH tend to reduce hemoglobin’s oxygen affinity; this is the Bohr effect. Higher temperature and increased 2,3-BPG in red blood cells also shift the curve to the right, but are distinct factors. These changes can contribute to oxygen unloading in tissues.
 
 ## 6. The Digestive System and the "Second Brain": Biological Functions of the Gut Microbiome and the Gut-Brain Axis
 

@@ -343,66 +343,21 @@ O ATP (trifosfato de adenosina) é um dos principais transportadores de energia 
    - Essa rotação torce o eixo central gamma, deformando periodicamente as subunidades catalíticas do domínio F1 pelos estados aberto, frouxo e apertado, condensando mecanicamente ADP e fosfato inorgânico (Pi) em ATP.
 O fluxo de prótons através de Fo gira o anel c e o eixo central, promovendo mudanças conformacionais nos sítios catalíticos de F1 que favorecem a síntese de ATP. Paul Boyer e John Walker receberam o Nobel de Química de 1997 por esclarecerem o mecanismo de síntese de ATP. Naquele ano, Hiroyuki Noji, Masasuke Yoshida e Kazuhiko Kinosita observaram diretamente a rotação de F1 em molécula única. A velocidade de rotação e a eficiência energética dependem das condições e dos limites da medição; por isso, não se indica um valor universal.
 
-### 5.2 Coordenação do sistema nervoso autônomo e sistema endócrino: O eixo HPA
+### 5.2 Coordenação dos sistemas endócrino e nervoso autônomo: eixo HPA e retroalimentação
 
-A manutenção da estabilidade fisiológica é assegurada pela ação conjunta do **sistema nervoso autônomo** (ramos simpático e parassimpático, executando correções em milissegundos) e do **sistema endócrino** (hormônios de dispersão sanguínea, exercendo controle ao longo de minutos, horas e dias).
+Os sistemas nervoso autônomo e endócrino atuam juntos na homeostase e nas respostas ao estresse. As respostas nervosas costumam ser rápidas, mas o início e a duração dos efeitos hormonais variam conforme o hormônio e o contexto; não devem ser divididos rigidamente em “milissegundos versus dias”. O hipotálamo conecta funções nervosas e endócrinas, influencia a atividade autônoma e regula vários eixos endócrinos por meio da hipófise.
 
-O centro superior de integração é o **Hipotálamo**, situado na base do diencéfalo, que avalia as variáveis viscerais e comanda as glândulas corporais por meio da hipófise.
+Na via HPA, o CRH hipotalâmico (e, em alguns contextos, o AVP) estimula a hipófise anterior; o ACTH favorece a liberação de cortisol pelo córtex adrenal. A retroalimentação do cortisol no hipotálamo, na hipófise e em outros locais reduz a atividade do eixo, mas não interrompe toda a resposta imediatamente.
 
-```
-[Alça de feedback negativo do eixo hipotálamo-hipófise-adrenal (HPA) sob estresse]
+A glicose no sangue também é regulada por retroalimentação e varia com refeições, atividade e horário. A insulina é o principal hormônio que reduz a glicemia. Glucagon e epinefrina costumam elevá-la; somatostatina e outros sinais também participam da regulação.
 
-                [Estressor físico ou psicológico]
-                               │
-                               ▼
-                         [Hipotálamo]
-                               │ Liberação de hormônio liberador de corticotrofina (CRH)
-                               ▼
-                     [Adeno-hipófise / Hipófise anterior]
-                               │ Liberação de hormônio adrenocorticotrófico (ACTH)
-                               ▼
-                       [Córtex adrenal / suprarrenal]
-                               │ Síntese e secreção de cortisol (glicocorticoide)
-                               ├─────────────────────────────────┐
-                               ▼                                 ▼
-             [Respostas corporais adaptativas]         [Circuito de feedback negativo]
-             - Gliconeogênese hepática (energia)       - O cortisol circulante liga-se
-             - Ação anti-inflamatória e imunofreio       a receptores no hipotálamo e na
-             - Elevação tensional e hipervigilância      hipófise, desligando o CRH e ACTH
-                                                         ──> Retorno à homeostase
-```
+### 5.3 Fisiologia cardiovascular e respiratória: transporte de oxigênio e efeito Bohr
 
-A regulação da glicemia é um exemplo de retroalimentação negativa. A glicose no sangue varia com as refeições, a atividade e o horário; por isso, não permanece em uma única faixa estreita do jejum ao período após comer. A insulina é o principal hormônio que reduz a glicemia; glucagon e adrenalina promovem sobretudo a liberação de glicose pelo fígado. Outros hormônios, como a somatostatina, também participam da regulação, portanto a insulina não é o único hormônio com efeito de redução da glicose.
+O total de batimentos ao longo da vida depende da frequência cardíaca e da longevidade; cerca de 2,5 a 3 bilhões é uma estimativa. Não há um valor único estabelecido para o comprimento total dos vasos. A antiga estimativa de aproximadamente 100.000 km provavelmente é alta demais; modelos recentes estimam de 9.000 a 19.000 km de microvasos, sem que isso seja uma medição direta precisa.
 
-### 5.3 Dinâmica acoplada dos sistemas cardiovascular e respiratório: Transporte de O2 e efeito Bohr
+A hemoglobina A (HbA), predominante em adultos, contém duas subunidades alfa e duas beta, cada uma com um heme capaz de ligar uma molécula de oxigênio. A ligação é cooperativa e reversível, formando uma curva de dissociação sigmoide. A pressão parcial de oxigênio difere entre os pulmões e os tecidos periféricos e varia conforme o local e o estado fisiológico.
 
-O coração bate ao longo de toda a vida. O total de batimentos depende da frequência cardíaca e da longevidade; cerca de 2,5–3 bilhões é uma estimativa ampla para uma vida média. Também não há um único valor estabelecido para o comprimento total dos vasos sanguíneos. A estimativa repetida de cerca de 100.000 km vem de um modelo antigo e provavelmente é alta demais; uma reavaliação recente estimou o comprimento total dos microvasos entre 9.000 e 19.000 km. Trata-se de uma faixa baseada em modelo, não de uma medição direta precisa.
-
-O carreamento de oxigênio é capitaneado pela **Hemoglobina**, proteína tetramérica composta de duas cadeias alfa e duas beta, contendo cada qual um complexo ferro-protoporfirina IX (grupo heme). A hemoglobina capta oxigênio nos alvéolos pulmonares (pO2 ~100 mmHg) e o descarrega prontamente nos tecidos periféricos metabolicamente ativos onde a pO2 recua abaixo de 40 mmHg.
-
-```
-[Cooperatividade da hemoglobina e curva de dissociação de oxigênio (Efeito Bohr)]
-
-  Saturação de oxigênio (%)
-   100 |                 /─────────── Capilares alveolares (pH alcalino, baixo CO2: Carregamento)
-       |               /
-    80 |             /  <── Curva desvia para a DIREITA (Efeito Bohr)
-       |           /       Tecidos em esforço metabólico (pH ácido, alto CO2, calor)
-    60 |          /        ──> Afinidade em queda livre descarrega imenso volume de O2!
-       |        /
-    40 |      /
-       |    /
-    20 |  /
-       |/
-     0 +-------------------------------------------> Pressão parcial de oxigênio (pO2, mmHg)
-       0    20    40    60    80   100
-```
-
-A hemoglobina apresenta **cooperatividade alostérica**: a fixação da primeira molécula de O2 puxa o átomo de ferro para o plano da porfirina, deflagrando uma mudança conformacional do estado tenso (T, baixa afinidade) para o estado relaxado (R, alta afinidade), multiplicando a atração das outras subunidades e originando a clássica curva sigmoide.
-
-Em tecidos que trabalham intensamente, a combustão aeróbica gera gás carbônico (CO2) e íons hidrogênio (H+), acidificando o meio e aumentando a temperatura. Os prótons e o CO2 acoplam-se à desoxi-hemoglobina, estabilizando o estado T e empurrando a curva de dissociação para a direita (**Efeito Bohr**). Em harmonia com o 2,3-bisfosfoglicerato (2,3-BPG), essa engrenagem físico-química direciona o oxigênio exatamente aos tecidos mais ávidos de respiração celular.
-
----
+Nos tecidos, mais CO2 e pH mais baixo tendem a reduzir a afinidade da hemoglobina pelo oxigênio; esse é o efeito Bohr. Temperatura mais alta e aumento de 2,3-BPG nas hemácias também deslocam a curva para a direita, mas são fatores distintos. Essas mudanças podem contribuir para a liberação de oxigênio nos tecidos.
 
 ## 6. O sistema digestório e o «segundo cérebro»: Papel do microbioma e do eixo intestino-cérebro
 

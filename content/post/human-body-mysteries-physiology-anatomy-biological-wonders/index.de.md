@@ -340,67 +340,21 @@ ATP (Adenosintriphosphat) ist ein wichtiger Energieträger, den Zellen nutzen. F
    - Die rotierende zentrale Gamma-Achse deformiert mechanisch die katalytischen Untereinheiten des F1-Kopfes und erzwingt so die Kondensation von ADP und anorganischem Phosphat (Pi) zu ATP.
 Der Protonenfluss durch Fo dreht den c-Ring und die γ-Achse. Dadurch ändern sich die Konformationen der katalytischen Zentren von F1, was die ATP-Synthese ermöglicht. Paul Boyer und John Walker erhielten 1997 den Nobelpreis für Chemie für die Aufklärung des ATP-Synthesemechanismus. Im selben Jahr beobachteten Hiroyuki Noji, Masasuke Yoshida und Kazuhiko Kinosita die Rotation von F1 direkt an einzelnen Molekülen. Rotationsgeschwindigkeit und Energieeffizienz hängen von Bedingungen und Messdefinition ab; deshalb wird hier kein allgemeiner Wert angegeben.
 
-### 5.2 Koordination von vegetativem Nervensystem und Endokrinium: Die HPA-Achse
+### 5.2 Abstimmung von endokrinem und autonomem Nervensystem: HPA-Achse und Rückkopplung
 
-Die Erhaltung der Homöostase stützt sich auf das eng verzahnte Zusammenwirken des **vegetativen Nervensystems** (Sympathikus und Parasympathikus für blitzschnelle Reaktionen im Millisekundenbereich) und des **Hormonsystems** (humorale Botenstoffe für nachhaltige Steuerungen über Minuten, Stunden und Tage).
+Das autonome Nervensystem und das endokrine System arbeiten bei Homöostase und Stressreaktionen zusammen. Neuronale Reaktionen sind oft schnell; Beginn und Dauer hormoneller Wirkungen unterscheiden sich jedoch je nach Hormon und Situation. Eine starre Gegenüberstellung „Millisekunden versus Tage“ wäre irreführend. Der Hypothalamus verbindet neuronale und endokrine Regulation, beeinflusst autonome Aktivität und reguliert über die Hypophyse mehrere Hormonachsen.
 
-Oberstes Integrationszentrum ist der **Hypothalamus** im Zwischenhirn. Er registriert vegetative Parameter und steuert über die Hypophyse die peripheren Hormondrüsen.
+Im HPA-Stressweg stimuliert hypothalamisches CRH (in manchen Situationen auch AVP) den Hypophysenvorderlappen. Dessen ACTH fördert die Cortisolfreisetzung aus der Nebennierenrinde. Die Cortisol-Rückkopplung am Hypothalamus, an der Hypophyse und an weiteren Stellen verringert die Aktivität der Achse, beendet die Reaktion aber nicht sofort vollständig.
 
-```
-[Stressreaktion und negative Rückkopplung der HPA-Achse]
+Auch der Blutzucker wird durch Rückkopplung reguliert und schwankt mit Mahlzeiten, Aktivität und Tageszeit. Insulin ist das wichtigste blutzuckersenkende Hormon. Glukagon und Adrenalin erhöhen den Blutzucker häufig; Somatostatin und weitere Signale wirken ebenfalls an der Regulation mit.
 
-                 [Physischer oder psychischer Stressor]
-                               │
-                               ▼
-                         [Hypothalamus]
-                               │ Freisetzung von CRH (Corticotropin-Releasing-Hormon)
-                               ▼
-                     [Hypophysenvorderlappen]
-                               │ Freisetzung von ACTH (Adrenocorticotropes Hormon)
-                               ▼
-                       [Nebennierenrinde]
-                               │ Synthese und Ausschüttung von Cortisol
-                               ├─────────────────────────────────┐
-                               ▼                                 ▼
-             [Adaptive Körperreaktionen]               [Negative Rückkopplung]
-             - Glukoneogenese in der Leber (Energie)   - Zirkulierendes Cortisol
-             - Entzündungshemmung und Immunbremse        hemmt im Hypothalamus und
-             - Blutdrucksteigerung, Wachheit             in der Hypophyse die weitere
-                                                         CRH- und ACTH-Ausschüttung
-                                                         ──> Rückkehr zum Ausgangswert
-```
+### 5.3 Herz-Kreislauf- und Atemphysiologie: Sauerstofftransport und Bohr-Effekt
 
-Die Blutzuckerregulation ist ein Beispiel für negative Rückkopplung. Der Blutzucker schwankt je nach Mahlzeiten, Bewegung und Tageszeit und bleibt daher nicht vom Nüchternzustand bis nach dem Essen in einem einheitlichen engen Bereich. Insulin ist das wichtigste blutzuckersenkende Hormon; Glukagon und Adrenalin fördern vor allem die Glukosefreisetzung aus der Leber. Auch andere Hormone wie Somatostatin wirken an der Regulation mit, daher ist Insulin nicht das einzige Hormon mit blutzuckersenkender Wirkung.
+Die Zahl der Herzschläge im Leben hängt von Herzfrequenz und Lebensdauer ab; etwa 2,5 bis 3 Milliarden ist eine Schätzung. Für die Gesamtlänge der Blutgefäße gibt es keinen gesicherten Einzelwert. Die ältere Schätzung von rund 100.000 km ist wahrscheinlich zu hoch; neuere Modelle schätzen die Gesamtlänge der Mikrogefäße auf etwa 9.000 bis 19.000 km, nicht als präzise direkte Messung.
 
-### 5.3 Gekoppelte Dynamik von Herz-Kreislauf- und Atmungssystem: Sauerstofftransport und Bohr-Effekt
+Hämoglobin A (HbA), die vorherrschende Form bei Erwachsenen, besteht aus zwei Alpha- und zwei Beta-Untereinheiten mit je einer Hämgruppe, die ein Sauerstoffmolekül binden kann. Die Bindung ist kooperativ und reversibel; dadurch entsteht eine sigmoidale Dissoziationskurve. Der Sauerstoffpartialdruck unterscheidet sich zwischen Lunge und peripherem Gewebe und variiert je nach Ort und physiologischem Zustand.
 
-Das Herz schlägt ein Leben lang. Die Gesamtzahl der Herzschläge hängt von Herzfrequenz und Lebensdauer ab; etwa 2,5 bis 3 Milliarden ist eine grobe Schätzung für ein durchschnittliches Leben. Auch für die Gesamtlänge der Blutgefäße gibt es keinen einzelnen gesicherten Wert. Die verbreitete Schätzung von rund 100.000 km beruht auf einem älteren Modell und gilt wahrscheinlich als zu hoch; eine neuere Neubewertung schätzt die Gesamtlänge der Mikrogefäße auf etwa 9.000 bis 19.000 km. Das ist eine modellbasierte Spanne, keine präzise direkte Messung.
-
-Für den Sauerstofftransport ist das **Hämoglobin** verantwortlich, ein tetrameres Protein aus je zwei Alpha- und Beta-Globin-Ketten mit je einem eisenhaltigen Häm-Komplex. Hämoglobin bindet Sauerstoff in den Lungenalveolen bei hohem Sauerstoffpartialdruck (pO2 ca. 100 mmHg) mit hoher Affinität und gibt ihn im sauerstoffarmen Gewebe (pO2 unter 40 mmHg) rasch ab.
-
-```
-[Allosterische Sauerstoffbindungskurve des Hämoglobins (Bohr-Effekt)]
-
-  Sauerstoffsättigung (%)
-   100 |                 /─────────── Alveolen (hoher pH, niedriges CO2, kühler: Beladung)
-       |               /
-    80 |             /  <── Rechtsverschiebung der Kurve (Bohr-Effekt)
-       |           /       Stoffwechselaktives Gewebe (niedriger pH, viel CO2, Wärme)
-    60 |          /        ──> Sinkende Affinität setzt massiv Sauerstoff frei!
-       |        /
-    40 |      /
-       |    /
-    20 |  /
-       |/
-     0 +-------------------------------------------> Sauerstoffpartialdruck (pO2, mmHg)
-       0    20    40    60    80   100
-```
-
-Hämoglobin zeigt **allosterische Kooperativität**: Die Bindung des ersten O2-Moleküls an ein Häm-Eisen zieht dieses in die Porphyrinebene, was eine Konformationsänderung vom T-Zustand ("Tense", geringe Affinität) in den R-Zustand ("Relaxed", hohe Affinität) auslöst. Dies vervielfacht die Sauerstoffaffinität der übrigen Untereinheiten und erzeugt die typische sigmoide (S-förmige) Bindungskurve.
-
-In intensiv arbeitenden Geweben entstehen durch die Zellatmung vermehrt Kohlendioxid (CO2) und Protonen (H+), wodurch das Milieu azidotisch wird und die Temperatur ansteigt. Protonen und CO2 binden allosterisch an Desoxyhämoglobin und verschieben die Sauerstoffbindungskurve nach rechts (**Bohr-Effekt**). Zusammen mit dem Erythrozyten-Metaboliten 2,3-Bisphosphoglycerat (2,3-BPG) sorgt dieser Mechanismus dafür, dass stoffwechselaktive Gewebe automatisch mit der größten Menge Sauerstoff versorgt werden.
-
----
+Mehr CO2 und ein niedrigerer pH-Wert senken im Gewebe tendenziell die Sauerstoffaffinität des Hämoglobins; das ist der Bohr-Effekt. Höhere Temperatur und mehr 2,3-BPG in roten Blutkörperchen verschieben die Kurve ebenfalls nach rechts, sind aber eigenständige Faktoren. Diese Veränderungen können die Sauerstoffabgabe im Gewebe begünstigen.
 
 ## 6. Das Verdauungssystem und das "zweite Gehirn": Biologische Funktionen von Darmmikrobiom und Darm-Hirn-Achse
 

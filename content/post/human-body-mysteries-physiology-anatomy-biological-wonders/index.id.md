@@ -329,66 +329,21 @@ ATP (adenosin trifosfat) merupakan pembawa energi utama yang digunakan sel. Bebe
    - Proton bertekanan tinggi di ruang antarmembran meluncur kembali ke matriks melalui saluran subunit Fo layaknya turbin pembangkit listrik tenaga air, memutar cincin rotor-c secara mekanis dengan kecepatan 100 hingga 300 putaran per detik.
 Aliran proton melalui Fo memutar cincin-c dan poros pusat, sehingga memicu perubahan konformasi pada situs katalitik F1 dan mendukung sintesis ATP. Paul Boyer dan John Walker menerima Nobel Kimia 1997 atas penjelasan mekanisme sintesis ATP. Pada tahun yang sama, Hiroyuki Noji, Masasuke Yoshida, dan Kazuhiko Kinosita mengamati langsung rotasi F1 pada tingkat molekul tunggal. Kecepatan rotasi dan efisiensi energi bergantung pada kondisi serta batas pengukuran, sehingga tidak diberikan satu nilai universal.
 
-### 5.2 Koordinasi Sistem Endokrin dan Sistem Saraf Otonom: Sumbu HPA dan Kontrol Umpan Balik
+### 5.2 Koordinasi Sistem Endokrin dan Saraf Otonom: Sumbu HPA dan Umpan Balik
 
-Kestabilan lingkungan dalam tubuh dipelihara melalui kerja sama harmonis antara "Sistem Saraf Otonom (Simpatis dan Parasimpatis)" yang merespons dalam hitungan milidetik melalui impuls listrik, dan "Sistem Endokrin (Hormon)" yang bekerja secara berkesinambungan melalui peredaran darah dalam skala menit, jam, hingga bulan.
+Sistem saraf otonom dan sistem endokrin bekerja bersama dalam homeostasis dan respons stres. Respons saraf sering cepat, tetapi awal dan lamanya efek hormon berbeda menurut hormon dan konteks; keduanya tidak tepat dibagi secara kaku sebagai “milidetik versus berhari-hari.” Hipotalamus menghubungkan fungsi saraf dan endokrin, memengaruhi aktivitas otonom, serta mengatur beberapa sumbu endokrin melalui pituitari.
 
-Panglima pengatur tertingginya berada di **"Hipotalamus (Hypothalamus)"** di dasar diensefalon. Hipotalamus berfungsi sebagai pusat komando saraf vegetatif sekaligus mengendalikan kelenjar pituitari (hipofisis), yang memimpin seluruh kelenjar endokrin tubuh (tiroid, korteks adrenal, gonad).
+Pada jalur HPA, CRH dari hipotalamus (dan AVP dalam konteks tertentu) merangsang pituitari anterior; ACTH mendorong pelepasan kortisol dari korteks adrenal. Umpan balik kortisol pada hipotalamus, pituitari, dan lokasi lain mengurangi aktivitas sumbu, tetapi tidak langsung menghentikan seluruh respons.
 
-```
-【Respons Stres Sumbu HPA (Hipotalamus-Pituitari-Korteks Adrenal) dan Umpan Balik Negatif】
+Glukosa darah juga diatur melalui umpan balik dan berubah menurut makanan, aktivitas, serta waktu. Insulin adalah hormon utama yang menurunkan glukosa darah. Glukagon dan epinefrin sering mendorong kenaikannya; somatostatin dan sinyal lain juga berperan.
 
-             [Pemicu Stres Akut Mental / Fisik Berat]
-                        │
-                        ▼
-                  [Hipotalamus]
-                        │ Mensekresi CRH (Corticotropin-Releasing Hormone)
-                        ▼
-                  [Pituitari Anterior]
-                        │ Melepaskan ACTH (Adrenocorticotropic Hormone) ke darah
-                        ▼
-                  [Korteks Adrenal]
-                        │ Memproduksi Kortisol (Glukokortikoid)
-                        ├─────────────────────────────────┐
-                        ▼                                 ▼
-            【Respons Pertahanan Tubuh】         【Mekanisme Umpan Balik Negatif】
-            · Glukoneogenesis, glukosa melonjak    · Kortisol bebas berlebih menekan
-            · Meredam inflamasi & imunitas        kembali hipotalamus dan pituitari,
-            · Vasokonstriksi, tekanan darah naik  menghentikan sekresi CRH & ACTH!
-            · Menekan fungsi non-esensial cerna   ──> Mencegah badai stres berlebih
-```
+### 5.3 Fisiologi Kardiovaskular dan Pernapasan: Transport Oksigen dan Efek Bohr
 
-Pengaturan glukosa darah merupakan salah satu contoh umpan balik negatif. Kadar glukosa berubah menurut makanan, aktivitas, dan waktu, sehingga tidak selalu berada dalam satu rentang sempit dari keadaan puasa hingga setelah makan. Insulin adalah hormon utama yang menurunkan glukosa darah; glukagon dan epinefrin terutama mendorong pelepasan glukosa dari hati. Hormon lain, termasuk somatostatin, juga memengaruhi pengaturan ini, sehingga insulin bukan satu-satunya hormon dengan efek penurunan glukosa.
+Jumlah denyut jantung sepanjang hidup bergantung pada frekuensi jantung dan usia; sekitar 2,5–3 miliar adalah perkiraan. Tidak ada satu angka pasti untuk panjang total pembuluh darah. Perkiraan lama sekitar 100.000 km kemungkinan terlalu tinggi; model terbaru memperkirakan panjang mikropembuluh sekitar 9.000–19.000 km, bukan sebagai pengukuran langsung yang presisi.
 
-### 5.3 Dinamika Kopling Sistem Sirkulasi dan Respirasi: Transportasi Oksigen dan Efek Bohr
+Hemoglobin A (HbA), bentuk utama pada orang dewasa, terdiri atas dua subunit alfa dan dua beta, masing-masing dengan heme yang dapat mengikat satu molekul oksigen. Pengikatan bersifat kooperatif dan reversibel sehingga kurva disosiasi berbentuk sigmoid. Tekanan parsial oksigen berbeda antara paru-paru dan jaringan perifer serta berubah menurut lokasi dan keadaan fisiologis.
 
-Jantung berdetak sepanjang hidup. Jumlah total denyut bergantung pada frekuensi jantung dan lama hidup; sekitar 2,5–3 miliar denyut merupakan perkiraan kasar untuk rentang hidup rata-rata. Panjang total pembuluh darah tubuh juga belum memiliki satu angka pasti. Perkiraan populer sekitar 100.000 km berasal dari model lama dan kemungkinan terlalu tinggi; penilaian ulang terbaru memperkirakan panjang total pembuluh mikro sekitar 9.000–19.000 km. Ini rentang berbasis model, bukan pengukuran langsung yang presisi.
-
-Protein pengangkut di dalam eritrosit, **"Hemoglobin"**, adalah protein tetramer yang tersusun atas dua rantai alfa dan dua rantai beta, di mana setiap subunit memegang cincin protoporfirin dengan ion besi bivalen (Heme) di intinya. Hemoglobin mengikat oksigen secara rakus di kapiler alveolus paru-paru yang bertekanan oksigen tinggi (~100 mmHg), dan melepaskannya dengan cepat saat mencapai jaringan perifer yang lapar oksigen (<40 mmHg).
-
-```
-【Kooperativitas Hemoglobin dan Kurva Disosiasi Oksigen (Efek Bohr)】
-
-  Saturasi Oksigen (%)
-   100 |                 /─────────── Lingkungan Alveolus (pH tinggi, CO2 rendah, dingin: Afinitas O2 tinggi)
-       |               /
-    80 |             /  <── Kurva Bergeser ke Kanan (Efek Bohr)
-       |           /       Jaringan Otot Aktif (pH asam rendah, CO2 tinggi, panas, 2,3-BPG naik)
-    60 |          /        ──> Afinitas O2 anjlok drastis, melepaskan O2 masif ke sel!
-       |        /
-    40 |      /
-       |    /
-    20 |  /
-       |/
-     0 +-------------------------------------------> Tekanan Parsial O2 (mmHg)
-       0    20    40    60    80   100
-```
-
-Hemoglobin menunjukkan sifat **"Alosterik (Kooperativitas Pengikatan)"**: pengikatan O2 pertama pada satu gugus heme menggeser struktur subunit dari bentuk Tegang (T-state) ke Santai (R-state), melipatgandakan afinitas subunit lainnya terhadap O2, menghasilkan kurva disosiasi berbentuk sigmoid (huruf S) yang anggun.
-
-Lebih mengagumkan lagi, pada jaringan otot yang bekerja keras, produksi asam laktat dan CO2 melimpah menurunkan pH mikro (asidosis) disertai pelepasan panas. Ketika proton (H+) dan CO2 berikatan pada sisi spesifik molekul hemoglobin, konformasi berubah kembali ke T-state, menggeser kurva disosiasi oksigen ke kanan (**Efek Bohr**). Ini meruntuhkan afinitas hemoglobin terhadap oksigen, secara otomatis menumpahkan pasokan oksigen dalam jumlah masif tepat ke jaringan yang paling membutuhkannya—sebuah sistem optimasi mandiri fisikokimia yang luar biasa tanpa perlu campur tangan komando otak.
-
----
+Di jaringan, peningkatan CO2 dan penurunan pH cenderung mengurangi afinitas hemoglobin terhadap oksigen; inilah efek Bohr. Suhu lebih tinggi dan peningkatan 2,3-BPG dalam sel darah merah juga menggeser kurva ke kanan, tetapi merupakan faktor berbeda. Perubahan ini dapat membantu pelepasan oksigen di jaringan.
 
 ## 6. Sistem Pencernaan dan Mikrobioma Usus "Otak Kedua": Fungsi Fisiologis Sumbu Otak-Usus
 

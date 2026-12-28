@@ -343,66 +343,21 @@ El ATP (trifosfato de adenosina) es un importante portador de energía que utili
    - El giro del eje central gamma impone sucesivas deformaciones a las subunidades catalíticas del dominio F1, alternando entre conformaciones abierta, laxa y apretada, fusionando mecánicamente ADP y fosfato inorgánico (Pi) en ATP.
 El flujo de protones por Fo hace girar el anillo c y el eje central, lo que induce cambios conformacionales en los sitios catalíticos de F1 y favorece la síntesis de ATP. Paul Boyer y John Walker recibieron el Nobel de Química de 1997 por esclarecer el mecanismo de síntesis de ATP. Ese año, Hiroyuki Noji, Masasuke Yoshida y Kazuhiko Kinosita observaron directamente la rotación de F1 a escala de molécula única. La velocidad de giro y la eficiencia energética dependen de las condiciones y de cómo se midan; por ello no se da un valor universal.
 
-### 5.2 Coordinación del sistema nervioso autónomo y el endocrino: El eje HPA
+### 5.2 Coordinación de los sistemas endocrino y nervioso autónomo: eje HPA y retroalimentación
 
-La estabilidad fisiológica se cimenta en la coordinación sincronizada del **sistema nervioso autónomo** (ramas simpática y parasimpática, con tiempos de respuesta en milisegundos) y el **sistema endocrino** (mensajeros hormonales con acciones sostenidas durante minutos, horas y días).
+El sistema nervioso autónomo y el endocrino colaboran en la homeostasis y las respuestas al estrés. Las respuestas nerviosas suelen ser rápidas, pero el inicio y la duración de los efectos hormonales varían según la hormona y el contexto; no se pueden dividir rígidamente en «milisegundos frente a días». El hipotálamo conecta funciones nerviosas y endocrinas, influye en la actividad autónoma y regula varios ejes endocrinos por medio de la hipófisis.
 
-El núcleo maestro de integración es el **Hipotálamo**, en el diencéfalo, que computa las variables autonómicas y modula a las glándulas periféricas mediante el control de la hipófisis.
+En la vía HPA, la CRH hipotalámica (y, en algunos contextos, la AVP) estimula la hipófisis anterior; la ACTH promueve la liberación de cortisol desde la corteza suprarrenal. La retroalimentación del cortisol en el hipotálamo, la hipófisis y otros sitios reduce la actividad del eje, pero no detiene toda la respuesta de inmediato.
 
-```
-[Retroalimentación negativa del eje hipotálamo-hipofisario-adrenal (HPA) ante el estrés]
+La glucosa sanguínea también se regula mediante retroalimentación y varía con las comidas, la actividad y la hora del día. La insulina es la principal hormona que reduce la glucemia. El glucagón y la epinefrina suelen elevarla; la somatostatina y otras señales también contribuyen a su regulación.
 
-                [Estresor físico o psicológico]
-                               │
-                               ▼
-                         [Hipotálamo]
-                               │ Secreción de hormona liberadora de corticotropina (CRH)
-                               ▼
-                     [Hipófisis anterior / Adenohipófisis]
-                               │ Secreción de hormona adrenocorticotrópica (ACTH)
-                               ▼
-                       [Corteza suprarrenal]
-                               │ Síntesis y secreción de cortisol (glucocorticoide)
-                               ├─────────────────────────────────┐
-                               ▼                                 ▼
-             [Respuestas sistémicas adaptativas]       [Bucle de retroalimentación negativa]
-             - Gluconeogénesis hepática (energía)      - El cortisol sanguíneo se fija
-             - Supresión inflamatoria e inmunofreno      a receptores del hipotálamo y la
-             - Aumento tensional y vigilancia alerta     hipófisis, inhibiendo CRH y ACTH
-                                                         ──> Retorno a la normalidad
-```
+### 5.3 Fisiología cardiovascular y respiratoria: transporte de oxígeno y efecto Bohr
 
-La regulación de la glucemia es un ejemplo de retroalimentación negativa. La glucosa en sangre varía según las comidas, la actividad y la hora del día; por ello no permanece en un único intervalo estrecho desde el ayuno hasta después de comer. La insulina es la principal hormona que la reduce; el glucagón y la adrenalina favorecen sobre todo la liberación hepática de glucosa. Otras hormonas, como la somatostatina, también intervienen, de modo que la insulina no es la única con efecto hipoglucemiante.
+El total de latidos de toda una vida depende de la frecuencia cardíaca y la longevidad; entre 2.500 y 3.000 millones es una estimación. No existe un valor único establecido para la longitud total de los vasos sanguíneos. La antigua cifra de unos 100.000 km probablemente es demasiado alta; modelos recientes estiman entre 9.000 y 19.000 km de microvasos, no como una medición directa precisa.
 
-### 5.3 Dinámica acoplada de los sistemas cardiovascular y respiratorio: Transporte de O2 y efecto Bohr
+La hemoglobina A (HbA), predominante en adultos, contiene dos subunidades alfa y dos beta, cada una con un grupo hemo capaz de unir una molécula de oxígeno. La unión es cooperativa y reversible, por lo que la curva de disociación tiene forma sigmoidea. La presión parcial de oxígeno difiere entre los pulmones y los tejidos periféricos, y varía según el lugar y el estado fisiológico.
 
-El corazón late durante toda la vida. El total depende de la frecuencia cardíaca y de la longevidad; unos 2.500–3.000 millones de latidos es una estimación amplia para una vida promedio. Tampoco existe un único valor establecido para la longitud total de los vasos sanguíneos. La cifra difundida de unos 100.000 km procede de un modelo antiguo y probablemente es excesiva; una reevaluación reciente estimó entre 9.000 y 19.000 km de microvasos. Se trata de un intervalo basado en modelos, no de una medición directa precisa.
-
-El reparto de oxígeno depende de la **Hemoglobina**, proteína tetramérica integrada por dos cadenas alfa y dos beta, cada una provista de un grupo hemo con un átomo de hierro. La hemoglobina capta oxígeno con avidez en los alvéolos pulmonares (pO2 ~100 mmHg) y lo cede de inmediato en los tejidos periféricos donde la pO2 desciende de 40 mmHg.
-
-```
-[Alosterismo de la hemoglobina y curva de disociación del oxígeno (Efecto Bohr)]
-
-  Saturación de oxígeno (%)
-   100 |                 /─────────── Capilares alveolares (pH alcalino, bajo CO2: Carga de O2)
-       |               /
-    80 |             /  <── Desviación de la curva hacia la DERECHA (Efecto Bohr)
-       |           /       Tejidos en actividad metabólica (pH ácido, alto CO2, calor)
-    60 |          /        ──> ¡La caída de afinidad desencadena un aporte masivo de O2!
-       |        /
-    40 |      /
-       |    /
-    20 |  /
-       |/
-     0 +-------------------------------------------> Presión parcial de oxígeno (pO2, mmHg)
-       0    20    40    60    80   100
-```
-
-La hemoglobina posee **cooperatividad alostérica**: al unirse la primera molécula de O2, el hierro entra en el plano de la porfirina provocando una alteración conformacional del estado tenso (T, baja afinidad) al estado relajado (R, alta afinidad), multiplicando la avidez de las restantes subunidades y trazando una curva sigmoidea característica.
-
-En los tejidos con intenso trabajo metabólico, la combustión celular produce dióxido de carbono (CO2) e iones de hidrógeno (H+), acidificando el microentorno y elevando la temperatura. Los protones y el CO2 se unen a la desoxihemoglobina, estabilizando el estado T y desplazando la curva hacia la derecha (**Efecto Bohr**). Junto con el 2,3-bisfosfoglicerato (2,3-BPG), este mecanismo biofísico garantiza que el oxígeno se descargue exactamente donde la exigencia metabólica es más acuciante.
-
----
+En los tejidos, más CO2 y un pH más bajo tienden a reducir la afinidad de la hemoglobina por el oxígeno; esto es el efecto Bohr. Una temperatura mayor y más 2,3-BPG en los glóbulos rojos también desplazan la curva a la derecha, pero son factores distintos. Estos cambios pueden contribuir a la descarga de oxígeno en los tejidos.
 
 ## 6. El sistema digestivo y el «segundo cerebro»: Funciones biológicas de la microbiota y el eje intestino-cerebro
 
