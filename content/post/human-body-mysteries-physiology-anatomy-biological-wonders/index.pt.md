@@ -510,28 +510,26 @@ Expressões populares como «frio na barriga» e «decisão tomada pelas víscer
 
 ### 7.1 Mecânica molecular da morfogênese: Gradientes de morfógenos e genes Hox
 
-Como um único óvulo fertilizado esférico, medindo míseros 100 micrômetros (0,1 mm) de diâmetro, orienta seus eixos espaciais tridimensionais (anteroposterior, dorsoventral, látero-lateral) e posiciona com rigor geométrico olhos, membros, câmaras cardíacas e vísceras?
+Como as interações celulares e os sinais, durante o desenvolvimento a partir de um único óvulo fertilizado, ajudam a estabelecer os eixos corporais e a organizar tecidos e órgãos?
 
-Esse planejamento embriológico, antecipado em 1952 por Alan Turing através de equações de reação-difusão, foi desvendado pela biologia molecular moderna por meio dos **gradientes de morfógenos**.
+Em 1952, Alan Turing propôs um modelo matemático no qual a reação e a difusão de substâncias químicas em interação poderiam gerar padrões biológicos. É uma classe importante de modelos para a morfogênese, mas não prova experimentalmente todos os gradientes de morfógenos nem explica sozinha o desenvolvimento.
 
 ```
-[Gradientes de concentração de morfógenos e informação posicional celular]
-
- Concentração de morfógeno
-   Alta |   [Centro organizador secretor]
-        |   * * * * *
-        |   * * * *
-        |   * * *
-        |   * *         ─── Limiar A (Concentração >= A ──> Estrutura A, ex: Polegar)
-        |   *
-        |   . . . .     ─── Limiar B (Concentração >= B ──> Estrutura B, ex: Indicador)
-   Baixa|   . .         ─── Limiar C (Concentração <= C ──> Estrutura C, ex: Mínimo)
-        +---------------------------------------------------------> Distância no tecido
+  Concentração do sinal
+    Alta |  [Fonte do sinal]
+         |  * * * * *
+         |  * * * *
+         |  * * *
+         |  * *   ── Faixa alta → padrão de expressão A
+         |  *
+         |  . . . ── Faixa intermediária → padrão de expressão B
+    Baixa |  . .   ── Faixa baixa → padrão de expressão C
+         +--------------------------------→ Distância no tecido
 ```
 
-Grupamentos celulares embrionários especializados (centros organizadores) secretam proteínas sinalizadoras, os **Morfógenos** (famílias BMP, Wnt, Sonic Hedgehog / Shh, FGF). Ao difundirem-se pelo tecido, estabelecem gradientes contínuos de concentração. As células progenitoras decodificam a dosagem local por receptores de membrana: exceder o limiar A dispara um programa transcricional mestre; exposições entre A e B disparam uma rota alternativa. Dessa forma, as células convertem um gradiente químico contínuo em fronteiras anatômicas nítidas.
+Em alguns contextos do desenvolvimento, moléculas como BMP, Wnt, Sonic Hedgehog (Shh) e FGF atuam como morfógenos e contribuem para a informação posicional. A resposta celular pode depender da concentração, do tempo de exposição e de outros fatores. Campos reais também dependem de produção, difusão, degradação, transporte, receptores, crescimento do tecido e retroalimentação; um limiar simples não determina sozinho um órgão ou dedo.
 
-Ademais, a identidade dos segmentos ao longo do eixo corporal crânio-caudal (demarcando vértebras cervicais, torácicas, lombares e sacrais) é regulada pelos conservados **genes Hox (genes homeobox)**. Eles ostentam a notável **colinearidade espacial (Spatial Colinearity)**: a ordenação linear dos genes no cromossomo (de 3' para 5') é uma réplica perfeita de sua expressão anatômica ao longo do embrião, da cabeça à cauda. Esse arranjo ordenado vem sendo preservado há centenas de milhões de anos, desde os cnidários até os seres humanos.
+Os genes Hox codificam fatores de transcrição e ajudam a estabelecer identidades regionais ao longo do eixo anteroposterior. Em muitos bilatérios, a ordem dos genes em um agrupamento Hox relaciona-se aos domínios de expressão da região anterior para a posterior; esse padrão é chamado colinearidade espacial. A relação varia entre linhagens e não se aplica da mesma forma a todos os animais. Cnidários têm genes relacionados aos Hox, mas sua organização e expressão nem sempre correspondem ao padrão bilatério canônico.
 
 ### 7.2 Células-tronco pluripotentes e os fatores de Yamanaka: O milagre da reprogramação
 

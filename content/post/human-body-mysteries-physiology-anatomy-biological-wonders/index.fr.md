@@ -509,28 +509,26 @@ Les métaphores populaires évoquant les « nœuds au ventre » ou les « décis
 
 ### 7.1 Mécanique moléculaire de la morphogenèse : Gradients de morphogènes et gènes Hox
 
-Comment un œuf fécondé unique, sphère microscopique de seulement 100 micromètres (0,1 mm) de diamètre, parvient-il à définir ses axes tridimensionnels (antéro-postérieur, dorso-ventral, médio-latéral) et à positionner avec une rigueur absolue yeux, membres, cavités cardiaques et viscères ?
+Comment les interactions cellulaires et les signaux, au cours du développement à partir d’un unique ovule fécondé, contribuent-ils à établir les axes du corps et à organiser les tissus et les organes ?
 
-La logique géométrique de l'embryogenèse, théorisée en 1952 par Alan Turing par ses systèmes de réaction-diffusion, a été confirmée en biologie moléculaire par la mise en évidence des **gradients de morphogènes**.
+En 1952, Alan Turing a proposé un modèle mathématique où la réaction et la diffusion de substances chimiques en interaction peuvent produire des motifs biologiques. C’est une famille importante de modèles pour la morphogenèse, mais elle ne prouve pas expérimentalement tous les gradients de morphogènes et n’explique pas seule le développement.
 
 ```
-[Gradients de morphogènes et détermination positionnelle du destin cellulaire]
-
- Concentration de morphogène
-   Élevée |   [Centre organisateur sécréteur]
-          |   * * * * *
-          |   * * * *
-          |   * * *
-          |   * *         ─── Seuil A (Concentration >= A ──> Structure A, ex : Pouce)
-          |   *
-          |   . . . .     ─── Seuil B (Concentration >= B ──> Structure B, ex : Index)
-   Faible |   . .         ─── Seuil C (Concentration <= C ──> Structure C, ex : Auriculaire)
-          +---------------------------------------------------------> Distance dans le tissu
+  Concentration du signal
+    Élevée |  [Source du signal]
+         |  * * * * *
+         |  * * * *
+         |  * * *
+         |  * *   ── Niveau élevé → profil d’expression A
+         |  *
+         |  . . . ── Niveau intermédiaire → profil d’expression B
+    Faible |  . .   ── Niveau faible → profil d’expression C
+         +--------------------------------→ Distance dans le tissu
 ```
 
-Les centres organisateurs embryonnaires sécrètent des protéines diffusibles, les **Morphogènes** (familles BMP, Wnt, Sonic Hedgehog / Shh, FGF). En diffusant, ces molécules établissent un gradient de concentration continu. Les cellules réceptrices évaluent leur niveau d'exposition via leurs récepteurs membranaires : franchir le seuil A allume un programme génétique maître ; une dose comprise entre A et B enclenche une alternative. Les cellules convertissent ainsi un gradient chimique continu en territoires anatomiques parfaitement compartimentés.
+Dans certains contextes du développement, des molécules comme BMP, Wnt, Sonic Hedgehog (Shh) et FGF agissent comme morphogènes et contribuent à l’information positionnelle. La réponse cellulaire peut dépendre de la concentration, de la durée d’exposition et d’autres facteurs. Les champs réels dépendent aussi de la production, diffusion, dégradation, transport, réponse des récepteurs, croissance des tissus et rétroactions ; un seuil simple ne détermine pas à lui seul un organe ou un doigt.
 
-Parallèlement, la régionalisation de l'axe longitudinal (déterminant l'identité cervicale, thoracique, lombaire ou sacrée) est orchestrée par les **gènes Hox (gènes homéotiques)**. Ils présentent une propriété fascinante : la **colinéarité spatiale (Spatial Colinearity)**. Leur agencement physique sur le chromosome (de 3' vers 5') reflète rigoureusement leur ordre d'expression spatiale le long du corps de l'embryon, de la tête vers la queue. Ce schéma architectural s'est maintenu inchangé depuis les cnidaires jusqu'à l'espèce humaine depuis des centaines de millions d'années.
+Les gènes Hox codent des facteurs de transcription et contribuent à établir des identités régionales le long de l’axe antéro-postérieur. Chez de nombreux bilatériens, l’ordre des gènes dans un groupe Hox est lié à leurs domaines d’expression de l’avant vers l’arrière, phénomène appelé colinéarité spatiale. Cette relation varie selon les lignées et ne s’applique pas uniformément à tous les animaux. Les cnidaires possèdent des gènes apparentés aux Hox, dont l’organisation et l’expression ne correspondent pas toujours au schéma bilatérien canonique.
 
 ### 7.2 Cellules souches pluripotentes et facteurs de Yamanaka : Le miracle de la reprogrammation
 

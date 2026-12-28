@@ -510,28 +510,26 @@ Metáforas como «tener mariposas en el estómago» o «decidir con las tripas»
 
 ### 7.1 Mecánica molecular de la morfogénesis: Gradientes de morfógenos y genes Hox
 
-¿Cómo logra una solitaria célula esférica de tan solo 100 micrómetros (0,1 mm) de diámetro definir sus ejes tridimensionales (anteroposterior, dorsoventral, mediolateral) y disponer en coordenadas exactas ojos, brazos, cámaras cardíacas y vísceras?
+¿Cómo ayudan las interacciones celulares y las señales, durante el desarrollo a partir de un único óvulo fecundado, a establecer los ejes corporales y organizar tejidos y órganos?
 
-Esta arquitectura embriológica, anticipada formalmente por Alan Turing en 1952 mediante sus modelos de reacción-difusión, ha sido verificada por la biología contemporánea a través de los **gradientes de morfógenos**.
+En 1952, Alan Turing propuso un modelo matemático en el que la reacción y difusión de sustancias químicas que interactúan podían generar patrones biológicos. Es una clase importante de modelos para la morfogénesis, pero no demuestra experimentalmente todos los gradientes de morfógenos ni explica por sí sola el desarrollo.
 
 ```
-[Gradientes de concentración de morfógenos y determinación posicional]
-
- Concentración de morfógeno
-   Alta |   [Centro organizador secretor]
-        |   * * * * *
-        |   * * * *
-        |   * * *
-        |   * *         ─── Umbral A (Concentración >= A ──> Estructura A, ej. Pulgar)
-        |   *
-        |   . . . .     ─── Umbral B (Concentración >= B ──> Estructura B, ej. Índice)
-   Baja |   . .         ─── Umbral C (Concentración <= C ──> Estructura C, ej. Meñique)
-        +---------------------------------------------------------> Distancia en el tejido
+  Concentración de señal
+    Alta |  [Fuente de señal]
+         |  * * * * *
+         |  * * * *
+         |  * * *
+         |  * *   ── Rango alto → patrón de expresión A
+         |  *
+         |  . . . ── Rango intermedio → patrón de expresión B
+    Baja |  . .   ── Rango bajo → patrón de expresión C
+         +--------------------------------→ Distancia en el tejido
 ```
 
-Determinados conglomerados celulares embrionarios (centros organizadores) segregan proteínas difusibles, los **Morfógenos** (familias BMP, Wnt, Sonic Hedgehog / Shh, FGF). Al propagarse por el tejido, crean gradientes de concentración continuos. Las células diana leen estos niveles mediante receptores de membrana: superar el umbral A desata una cascada de transcripción maestra específica; niveles intermedios disparan otra vía. De este modo, un gradiente físico continuo se transforma en demarcaciones anatómicas nítidas.
+En algunos contextos del desarrollo, moléculas como BMP, Wnt, Sonic Hedgehog (Shh) y FGF actúan como morfógenos y contribuyen a la información posicional. La respuesta celular puede depender de la concentración, el tiempo de exposición y otros factores. Los campos reales también dependen de producción, difusión, degradación, transporte, receptores, crecimiento del tejido y retroalimentación; un umbral simple no determina por sí solo un órgano o un dedo.
 
-Asimismo, la identidad longitudinal del cuerpo (delimitando las vértebras cervicales, torácicas, lumbares o sacras) viene pautada por los ancestrales **genes Hox (genes homeobox)**. Presentan la prodigiosa propiedad de la **colinealidad espacial (Spatial Colinearity)**: el orden de disposición de los genes a lo largo del cromosoma (de 3' a 5') es un calco directo del orden espacial de sus dominios de expresión a lo largo del cuerpo del embrión, desde la cabeza hasta la cola. Esta estricta congruencia se ha preservado a lo largo de cientos de millones de años, desde los cnidarios hasta el ser humano.
+Los genes Hox codifican factores de transcripción y contribuyen a establecer identidades regionales a lo largo del eje anteroposterior. En muchos bilaterios, el orden de los genes en un grupo Hox se relaciona con sus dominios de expresión de anterior a posterior, patrón llamado colinealidad espacial. Esta relación varía entre linajes y no se aplica igual a todos los animales. Los cnidarios tienen genes relacionados con Hox, pero su organización y expresión no siempre coinciden con el patrón bilateriano canónico.
 
 ### 7.2 Células madre pluripotentes y los factores de Yamanaka: El milagro de la reprogramación
 

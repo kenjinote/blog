@@ -5,9 +5,9 @@
   "reviewedAt": "2026-12-28",
   "reviewer": "Codex (AI)",
   "sourceLocale": "ja",
-  "scope": "Structural inventory of the Japanese source and 12 translations; made targeted cross-locale corrections to neuron count, DMN energy attribution, immune shutdown timeline, V(D)J receptor diversity, and self-reactivity. Full article meaning, terminology, scientific claims, diagrams, and links remain under review. Added a targeted cross-locale review of section 7.2 (iPS cells): potency terminology, the 2006 candidate-factor screen, reprogramming/epigenetic-memory claims, and clinical-use caveats.",
-  "sourceHash": "94e637e78aa3ccaf0c167ad344e06bcd67ffcf869f9ef2527267ebf8bbdbed32",
-  "englishTranslationHash": "dadae27fead33182dff3c76541694313cac13fef7904d100ee2868b158be3fe8",
+  "scope": "Structural inventory of the Japanese source and 12 translations; made targeted cross-locale corrections to neuron count, DMN energy attribution, immune shutdown timeline, V(D)J receptor diversity, and self-reactivity. Full article meaning, terminology, scientific claims, diagrams, and links remain under review. Added a targeted cross-locale review of section 7.2 (iPS cells): potency terminology, the 2006 candidate-factor screen, reprogramming/epigenetic-memory claims, and clinical-use caveats. Added a targeted cross-locale review of section 7.1 (morphogen signaling and Hox genes), including limits of the Turing model, concentration-response simplifications, and lineage variation in Hox spatial colinearity.",
+  "sourceHash": "6c2579e92456a9b40ace68bd7a9b2682458abaeadde7041f5ad8b8a0cdcac756",
+  "englishTranslationHash": "fd741371c538961d40cdef7bd192a3ee5a1d272f262d26f86d731b10bfafb31a",
   "findings": [
     "All 13 editions have 25 headings and 16 text-diagram blocks.",
     "The English section heading said 860 billion neurons while its paragraph and Japanese source said about 86 billion. Corrected the heading to 86 billion.",
@@ -29,7 +29,8 @@
     "Revised section 7.2 in the Japanese source and all 12 translations: distinguished pluripotency from totipotency and clarified that iPS cells can produce cells from the three germ layers but do not normally form extraembryonic tissues such as the placenta.",
     "Corrected the history of factor selection across all 13 editions: the 2006 mouse study examined 24 candidate factors linked to embryonic stem-cell biology and reported that Oct3/4, Sox2, Klf4, and c-Myc could induce iPS cells; removed claims of screening thousands of genes.",
     "Removed claims that reprogramming completely erases epigenetic marks or memory. The revised text notes that reprogramming substantially changes gene expression and epigenetic state, while residual epigenetic memory can remain.",
-    "Qualified section 7.2's medical-application claims across all editions: patient-derived cells may reduce some immune-compatibility concerns but do not guarantee no rejection or clinical benefit; cell-therapy use needs safety and efficacy evidence, and partial reprogramming remains a research area."
+    "Qualified section 7.2's medical-application claims across all editions: patient-derived cells may reduce some immune-compatibility concerns but do not guarantee no rejection or clinical benefit; cell-therapy use needs safety and efficacy evidence, and partial reprogramming remains a research area.",
+    "Revised section 7.1 across the Japanese source and all 12 translations: separated Turing's 1952 reaction-diffusion model from experimental evidence for morphogen gradients; qualified concentration/threshold diagrams and examples because responses depend on context, exposure, transport, tissue growth, and feedback; and described Hox spatial colinearity as common in many bilaterians but lineage-variable, distinguishing cnidarian Hox-related genes from the canonical bilaterian pattern."
   ],
   "sources": [
     "https://doi.org/10.1002/cne.21974",
@@ -65,7 +66,10 @@
     "https://doi.org/10.1016/j.cell.2006.07.024",
     "https://doi.org/10.1016/j.cell.2007.11.019",
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC4665075/",
-    "https://stemcells.nih.gov/info/basics/stc-basics/"
+    "https://stemcells.nih.gov/info/basics/stc-basics/",
+    "https://doi.org/10.1098/rstb.1952.0012",
+    "https://doi.org/10.1038/35101500",
+    "https://doi.org/10.1016/j.cub.2006.03.036"
   ],
   "remaining": [
     "Read and compare the complete source and all 12 translations for meaning and omissions.",
@@ -80,17 +84,17 @@
     "The latest full-site Hugo build failed after about 10 minutes on template timeouts in related-content and article-list rendering."
   ],
   "translationHashes": {
-    "ar": "199f39dc39aad07c9398ec6dd447dcb229071b90dcd0879166d40b43cc37c877",
-    "de": "392073a800d7f295dfccf1c8843b135ff8c5102d6285d7e9b71849f2c7a87724",
-    "en": "dadae27fead33182dff3c76541694313cac13fef7904d100ee2868b158be3fe8",
-    "es": "f10f8923e246655e991a332fdfec970c2cf7b7cb6b88c59f90f404e9642a4c8e",
-    "fr": "b12edf143ba6593dd8f8c7a5fc361a19a99dede4b52d796e3c8b16b7736e41e3",
-    "hi": "7cd1621533bb989acda2eccae792f0550f8db49672d35bb16144cdf17445f04a",
-    "id": "8995c8515abd203119639e2a3544d29ed3542c559e814240ad9ca665efea8662",
-    "ko": "39eee81774a8e29932477aabc038378a2bf6d8f713d2b08427f7e4f0afa3077f",
-    "pt": "db274359cd03f307f5ac0a6bbe43ea063ab8682a174ddde7702438d803ff4365",
-    "ru": "5a97ca5463a487e98ff95d7e79cec518dab6fb3e82f016cdc85f751f8a43aebf",
-    "zh-cn": "cfb33ea6c81fc88b1c6abeab3ea4fd594ab402a8dd0d6b0655df0a5b78e8f269",
-    "zh-tw": "daafb8a224de159f7041b74191df2f31f67bf90c0874fcc4e254b5debbaaef6c"
+    "ar": "107d48e95acef2cb3d56086ce37e075b931a5f93f0d0334460a766ed22a71809",
+    "de": "1ddd2502a12b6d9814cfc6e4de7ec2c991dafa530301842cc374ce1f27c31dcd",
+    "en": "fd741371c538961d40cdef7bd192a3ee5a1d272f262d26f86d731b10bfafb31a",
+    "es": "6a537aed3616c870dcefd6774c37b0fe7fd011c1fb6a06cbcdbd0ed70d90237f",
+    "fr": "528dcad9fd5a05c86bdda1f1726ad2eb966f7ecaf4b0462c32124d6e0b5ca088",
+    "hi": "85df3bc772821beee403edc5abf002a596d826974443e7196b4d62c4f8149295",
+    "id": "419c997f2e4004fc8fc6ab4e15d109b91a81d030e9c485d139ae3a4de7c8cc17",
+    "ko": "03424fdcc56865fd0884bacfa78de8b3ad51d2236d021494a9acab7c54966807",
+    "pt": "bb916b3863ca63cc30e826eee436b2c18b7fe3de083eeec00a43a33a69da61ed",
+    "ru": "18439cd5a0831e773d2ee5cfd5ec01446e53d16199da768928c6bd52da24824b",
+    "zh-cn": "23fab431097c8ec7eb2990073795212c5a29233b17d22d81bcde3f3d42b03669",
+    "zh-tw": "72e9a935d7065ada9df9bcca51a1126d2d4fa5abd38c15af39f8ed011a856885"
   }
 }

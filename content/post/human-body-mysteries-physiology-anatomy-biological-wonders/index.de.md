@@ -508,28 +508,26 @@ Redewendungen wie "aus dem Bauch heraus entscheiden" oder "Bauchgefühl" beschre
 
 ### 7.1 Molekularmechanik der Morphogenese: Morphogengradienten und Hox-Gene
 
-Wie gelingt es einer einzelnen kugelförmigen Zygote von gerade einmal 100 Mikrometern (0,1 mm) Durchmesser, dreidimensionale Raumachsen (anterior-posterior, dorsal-ventral, links-rechts) zu etablieren und an den exakten Positionen Augen, Gliedmaßen, Herz und Verdauungstrakt auszubilden?
+Wie tragen Zellinteraktionen und Signale während der Entwicklung aus einer einzigen befruchteten Eizelle dazu bei, Körperachsen festzulegen und Gewebe und Organe anzuordnen?
 
-Die geometrische Blaupause der Morphogenese, 1952 von Alan Turing durch Reaktions-Diffusions-Gleichungen vorhergesagt, wurde durch die moderne Molekularbiologie im Konzept der **Morphogengradienten** entschlüsselt.
+Der Mathematiker Alan Turing schlug 1952 ein mathematisches Modell vor, in dem Reaktion und Diffusion zusammenwirkender chemischer Stoffe biologische Muster erzeugen können. Es ist eine wichtige Modellklasse für die Morphogenese, aber kein experimenteller Beweis für alle Morphogengradienten und keine einheitliche Erklärung der Entwicklung.
 
 ```
-[Morphogen-Konzentrationsgradienten und Positionsinformation]
-
- Morphogenkonzentration
-   Hoch |   [Morphogen-Signalzentrum]
-        |   * * * * *
-        |   * * * *
-        |   * * *
-        |   * *         ─── Schwellenwert A (Konzentration >= A ──> Struktur A, z. B. Daumen)
-        |   *
-        |   . . . .     ─── Schwellenwert B (Konzentration >= B ──> Struktur B, z. B. Zeigefinger)
-   Niedr|   . .         ─── Schwellenwert C (Konzentration <= C ──> Struktur C, z. B. kleiner Finger)
-        +---------------------------------------------------------> Distanz im Gewebe
+  Signalkonzentration
+    Hoch |  [Signalquelle]
+         |  * * * * *
+         |  * * * *
+         |  * * *
+         |  * *   ── Hoher Bereich → Expressionsmuster A
+         |  *
+         |  . . . ── Mittlerer Bereich → Expressionsmuster B
+    Niedrig |  . .   ── Niedriger Bereich → Expressionsmuster C
+         +--------------------------------→ Abstand im Gewebe
 ```
 
-Embryonale Organisatorzentren sezernieren Signalproteine, sogenannte **Morphogene** (wie BMPs, Wnts, Sonic Hedgehog / Shh und FGFs). Diese diffundieren durch das Gewebe und bauen stetige Konzentrationsgradienten auf. Noch undifferenzierte Vorläuferzellen messen die lokale Morphogenkonzentration über Membranrezeptoren: Überschreitet das Signal Schwellenwert A, wird ein spezifisches Master-Transkriptionsfaktor-Programm gestartet; bei Konzentrationen zwischen A und B ein alternatives. So übersetzen Zellen kontinuierliche chemische Gradienten in scharf abgegrenzte anatomische Gewebegrenzen.
+In manchen Entwicklungskontexten wirken Signalstoffe wie BMP, Wnt, Sonic Hedgehog (Shh) und FGF als Morphogene und tragen zur Positionsinformation bei. Die Zellantwort kann von Konzentration, Einwirkungsdauer und weiteren Faktoren abhängen. Reale Signalverteilungen hängen auch von Produktion, Diffusion, Abbau, Transport, Rezeptorantwort, Gewebewachstum und Rückkopplung ab; ein einfacher Schwellenwert legt nicht allein ein Organ oder einen Finger fest.
 
-Die Identität der Körpersegmente entlang der Längsachse (welches Segment bildet Halswirbel, welches Brust- oder Lendenwirbel) wird von den evolutionär uralten **Hox-Genen (Homöobox-Genen)** festgelegt. Sie zeigen **räumliche Kollinearität (Spatial Colinearity)**: Die physikalische Reihenfolge der Gene auf dem Chromosom (von 3' nach 5') entspricht exakt ihrer räumlichen Expressionsabfolge entlang der Körperachse von Kopf bis Steiß – eine geometrische Ordnung, die von Nesseltieren bis zum Menschen über Hunderte Millionen Jahre konserviert wurde.
+Hox-Gene codieren Transkriptionsfaktoren und tragen dazu bei, regionale Identitäten entlang der anterior-posterioren Körperachse festzulegen. Bei vielen Bilateria hängt die Genreihenfolge im Hox-Cluster mit den Expressionsbereichen von anterior nach posterior zusammen; dies heißt räumliche Kollinearität. Der Zusammenhang variiert zwischen Abstammungslinien und gilt nicht universell in gleicher Form. Nesseltiere besitzen Hox-verwandte Gene, deren Organisation und Expression jedoch nicht immer dem kanonischen bilaterischen Muster entsprechen.
 
 ### 7.2 Pluripotente Stammzellen und die Yamanaka-Faktoren: Das Wunder der Reprogrammierung
 

@@ -487,28 +487,26 @@ Ungkapan sehari-hari seperti "sakit hati hingga mulas", "gut feeling" (firasat m
 
 ### 7.1 Dinamika Molekuler Morfogenesis: Gradien Morfogen dan Gen Hox
 
-Bagaimana sebuah sel telur bulat tunggal berdiameter hanya sekitar 100 mikrometer (0,1 mm) mampu mengenali sumbu tiga dimensi anterior-posterior, dorsal-ventral, dan kiri-kanan, lalu menempatkan mata, lengan, jantung, dan usus pada koordinat anatomis yang presisi tanpa cacat?
+Bagaimana interaksi antarsel dan sinyal selama perkembangan dari satu sel telur yang dibuahi membantu membentuk sumbu tubuh serta mengatur jaringan dan organ?
 
-Jawaban cetak biru topologi morfogenesis ini berakar pada teori gelombang reaksi-difusi yang diajukan oleh matematikawan Alan Turing pada tahun 1952, yang dalam era biologi molekuler modern dibuktikan oleh teori **"Gradien Konsentrasi Morfogen (Morphogen Gradient)"**.
+Pada 1952, Alan Turing mengusulkan model matematis bahwa reaksi dan difusi zat kimia yang berinteraksi dapat menghasilkan pola biologis. Ini kelas model penting untuk morfogenesis, tetapi bukan bukti eksperimental bagi semua gradien morfogen atau satu-satunya penjelasan perkembangan.
 
 ```
-【Gradien Konsentrasi Morfogen dan Penentuan Nasib Sel dalam Embriogenesis】
-
- Konsentrasi Morfogen
-   Tinggi |   [Pusat Pengatur / Sumber Sekresi]
-          |   * * * * *
-          |   * * * *
-          |   * * *
-          |   * *         ─── Ambang Batas A (Di atas ini ──> Bentuk Struktur A, misal: Ibu Jari)
-          |   *
-          |   . . . .     ─── Ambang Batas B (Di atas ini ──> Bentuk Struktur B, misal: Jari Telunjuk)
-   Rendah |   . .         ─── Ambang Batas C (Di bawah ini ──> Bentuk Struktur C, misal: Jari Kelingking)
-          +---------------------------------------------------------> Jarak Difusi Jaringan
+  Konsentrasi sinyal
+    Tinggi |  [Sumber sinyal]
+         |  * * * * *
+         |  * * * *
+         |  * * *
+         |  * *   ── Rentang tinggi → pola ekspresi A
+         |  *
+         |  . . . ── Rentang sedang → pola ekspresi B
+    Rendah |  . .   ── Rentang rendah → pola ekspresi C
+         +--------------------------------→ Jarak dalam jaringan
 ```
 
-Pada periode kritis perkembangan embrio, sekelompok sel khusus yang disebut "Organizer (Pengatur)" mensekresikan protein pensinyalan yang disebut morfogen (seperti famili Bmp, Wnt, Sonic hedgehog / Shh, Fgf). Morfogen berdifusi keluar membentuk gradien konsentrasi dari pekat ke encer. Sel-sel yang belum berdiferensiasi mengukur konsentrasi molar morfogen di lokasinya melalui reseptor membran; begitu konsentrasi melampaui ambang batas fisiologis tertentu, rangkaian faktor transkripsi spesifik diaktifkan, memandu sel memutuskan takdirnya sendiri menjadi lempeng saraf, tulang rangka, atau epidermis.
+Dalam beberapa konteks perkembangan, molekul seperti BMP, Wnt, Sonic hedgehog (Shh), dan FGF bertindak sebagai morfogen dan berkontribusi pada informasi posisi. Respons sel dapat bergantung pada konsentrasi, lama paparan, dan faktor lain. Medan sinyal nyata juga dipengaruhi produksi, difusi, degradasi, transportasi, reseptor, pertumbuhan jaringan, dan umpan balik; ambang sederhana saja tidak menentukan organ atau jari.
 
-Selain itu, master pengendali yang menentukan identitas segmen tubuh di sepanjang sumbu kepala hingga ekor (menetapkan bagian mana yang menjadi tulang leher, toraks, atau lumbal) adalah famili **"Gen Hox (Homeobox)"** yang sangat lestari dari cnidaria hingga manusia. Urutan fisik penataan gen Hox pada kromosom (dari ujung 3' ke 5') berkorelasi tepat secara spasial dengan urutan ekspresinya di sepanjang tubuh embrio dari kranial ke kaudal ("Kolinearitas Spasial / Spatial Colinearity")—sebuah keindahan geometris algoritma perkembangan kehidupan yang menakjubkan.
+Gen Hox mengode faktor transkripsi dan membantu menetapkan identitas regional sepanjang sumbu anterior-posterior hewan. Pada banyak hewan bilateria, urutan gen dalam klaster Hox berkaitan dengan wilayah ekspresi dari anterior ke posterior; pola ini disebut kolinearitas spasial. Hubungan tersebut bervariasi dan tidak berlaku sama untuk semua hewan. Cnidaria memiliki gen terkait Hox, tetapi organisasi dan ekspresinya tidak selalu sesuai dengan pola bilateria kanonis.
 
 ### 7.2 Sel Punca Pluripoten dan 4 Faktor Yamanaka: Keajaiban Pemrograman Ulang (Reprogramming)
 

@@ -502,28 +502,26 @@ Everyday idioms such as "gut feeling," "butterflies in the stomach," and "viscer
 
 ### 7.1 Molecular Mechanics of Morphogenesis: Morphogen Gradients and Hox Genes
 
-How does a single spherical fertilized egg, measuring a mere 100 micrometers (0.1 mm) in diameter, establish three-dimensional spatial coordinates—anterior-posterior, dorsal-ventral, and left-right—and precisely assemble the complex architecture of eyes, limbs, heart chambers, and digestive organs?
+How do cell interactions and signals during development from a single fertilized egg help establish body axes and organize tissues and organs?
 
-The geometric blueprint of embryonic morphogenesis was presaged mathematically by Alan Turing in 1952 via his reaction-diffusion model, and has been substantiated in modern molecular biology through the discovery of **Morphogen Gradients**.
+In 1952, Alan Turing proposed a mathematical model in which interacting reaction and diffusion of chemicals could generate biological patterns. It is an important class of models for morphogenesis, but it is not experimental proof of all morphogen gradients or a single explanation for development.
 
 ```
-[Morphogen Concentration Gradients and Positional Cell Fate Specification]
-
- Morphogen Concentration
-   High |   [Signaling Center / Organizer]
-        |   * * * * *
-        |   * * * *
-        |   * * *
-        |   * *         ─── Threshold A (Concentration >= A ──> Structure A, e.g., Thumb)
-        |   *
-        |   . . . .     ─── Threshold B (Concentration >= B ──> Structure B, e.g., Index Finger)
-    Low |   . .         ─── Threshold C (Concentration <= C ──> Structure C, e.g., Little Finger)
-        +---------------------------------------------------------> Distance Across Tissue Field
+  Signal concentration
+    High |  [Signal source]
+         |  * * * * *
+         |  * * * *
+         |  * * *
+         |  * *   ── Higher range → expression pattern A
+         |  *
+         |  . . . ── Intermediate range → expression pattern B
+    Low |  . .   ── Lower range → expression pattern C
+         +--------------------------------→ Distance across tissue
 ```
 
-During embryogenesis, specialized clusters of cells designated embryonic organizers secrete signaling proteins termed **Morphogens**—prominent families include Bone Morphogenetic Proteins (BMPs), Wnts, Sonic Hedgehog (Shh), and Fibroblast Growth Factors (FGFs). These signaling molecules diffuse outward through embryonic tissue, establishing continuous spatial concentration gradients. Pluripotent progenitor cells read their localized morphogen concentration via cell-surface receptors: exceeding Threshold A activates a distinct master transcription factor program; concentrations between Thresholds A and B trigger an alternative program; and sub-threshold exposures specify a default fate. In this manner, cells translate a smooth physical gradient into discrete, sharp anatomical boundaries.
+In some developmental contexts, signaling molecules such as BMP, Wnt, Sonic hedgehog (Shh), and FGF act as morphogens and contribute to positional information. Cellular responses can depend on concentration, exposure time, and other factors. Real signaling fields also depend on production, diffusion, degradation, transport, receptor responses, tissue growth, and feedback; a simple concentration threshold does not by itself specify an organ or digit.
 
-Furthermore, the regional identity of body segments along the anteroposterior axis (specifying cervical, thoracic, lumbar, and sacral structures) is governed by the evolutionary ancient **Hox Genes (Homeobox Genes)**. Hox clusters exhibit **Spatial Colinearity**: the physical arrangement of Hox genes along the chromosome from 3' to 5' corresponds strictly to their spatial domains of activation along the body axis from head to tail. This genomic and spatial correspondence has been conserved across hundreds of millions of years of metazoan evolution, from cnidarians to humans.
+Hox genes encode transcription factors that help establish regional identities along the anterior–posterior axis in animals. In many bilaterians, gene order in a Hox cluster is related to anterior-to-posterior expression domains, a pattern called spatial colinearity. This relationship varies across lineages and is not universal in the same form for every animal. Cnidarians have Hox-related genes, but their organization and expression do not always match the canonical bilaterian pattern.
 
 ### 7.2 Pluripotent Stem Cells and the Yamanaka 4 Factors: The Miracle of Reprogramming
 
