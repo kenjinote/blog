@@ -163,7 +163,7 @@ Conhecimentos de baixo nível e investigação orientada por hipóteses podem aj
 
 ---
 
-## 6. A Função de Valor e a Alocação de Tempo do Engenheiro na Era da IA
+## 6. O Valor dos Engenheiros e a Alocação de Tempo na Era da IA
 
 O valor de um engenheiro e a distribuição do seu tempo na era da IA não podem ser representados por uma fórmula universal nem por percentuais fixos. Isso varia conforme o papel, o trabalho, as ferramentas e as práticas da organização. O importante é combinar conhecimento do domínio, esclarecimento de requisitos, projeto, implementação e verificação, mantendo a responsabilidade pelos resultados que recebem ajuda de ferramentas de IA.
 

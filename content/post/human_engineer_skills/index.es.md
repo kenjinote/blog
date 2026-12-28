@@ -163,7 +163,7 @@ Los conocimientos de bajo nivel y la investigación guiada por hipótesis pueden
 
 ---
 
-## 6. La función de valor y la asignación de tiempo del ingeniero en la era de la IA
+## 6. El valor de los ingenieros y la distribución del tiempo en la era de la IA
 
 El valor de un ingeniero y su distribución del tiempo en la era de la IA no pueden representarse mediante una fórmula universal ni porcentajes fijos. Dependen del puesto, las tareas, las herramientas y las prácticas de la organización. Lo importante es combinar el conocimiento del dominio, la aclaración de requisitos, el diseño, la implementación y la verificación, y asumir la responsabilidad por los resultados a los que contribuyen las herramientas de IA.
 

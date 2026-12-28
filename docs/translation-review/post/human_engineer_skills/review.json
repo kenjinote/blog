@@ -5,17 +5,17 @@
     "post/human_engineer_skills/index.ar.md": {
       "source": "post/human_engineer_skills/index.md",
       "translation": "post/human_engineer_skills/index.ar.md",
-      "sourceHash": "313d65e36be0d18ae094e12772e67e1ae086cdb7041eccbaf2fcef9ddce9de1c",
-      "translationHash": "734559562e0118698648c753e942124a30fb69dbfc5e5ad89db0af0941a0c421",
+      "sourceHash": "a51ad312e66b18ef7212cdc93450d698582b600139478360c4f3b38ccd099482",
+      "translationHash": "e0ac1ec011c7aa709bb818f5853aafdcfe17ad07da94d1239b888c6c9fe63fa9",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Targeted AI review across the Japanese source and 12 translations of selected LLM generation/hallucination, grounding, ambiguous-requirement handling, stakeholder, DDD, distributed-system, CAP, async-communication, observability, chaos-engineering, incident-response, runtime-debugging, value/time-allocation, and conclusion passages. Corrected technical scope, removed unsupported metrics/value formulas, qualified claims about AI-generated code and uniquely human system design, clarified the event-driven diagram, fixed links, and distinguished AI assistance from accountable review. Some article passages remain unchecked.",
+      "summary": "Targeted AI review across the Japanese source and 12 translations of selected LLM generation/hallucination, grounding, ambiguous-requirement handling, stakeholder, DDD, distributed-system, CAP, async-communication, observability, chaos-engineering, incident-response, runtime-debugging, value/time-allocation, and conclusion passages. Corrected technical scope, removed unsupported metrics/value formulas, qualified claims about AI-generated code and uniquely human system design, clarified the event-driven diagram, aligned the section 6 heading with its revised prose, fixed links, and distinguished AI assistance from accountable review. Some article passages remain unchecked.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared selected claims on autoregressive generation, hallucination, attention, long-context retrieval, grounding, AI support for system design under ambiguous requirements, stakeholder communication, DDD, CAP, sync/async tradeoffs, observability, chaos engineering, incident response, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
+          "note": "Compared selected claims on autoregressive generation, hallucination, attention, long-context retrieval, grounding, AI support for system design under ambiguous requirements, stakeholder communication, DDD, CAP, sync/async tradeoffs, observability, chaos engineering, incident response, production diagnostics, and engineer value/time allocation. Remaining prose is unchecked."
         },
         "terminology": {
           "status": "checked",
@@ -81,17 +81,17 @@
     "post/human_engineer_skills/index.de.md": {
       "source": "post/human_engineer_skills/index.md",
       "translation": "post/human_engineer_skills/index.de.md",
-      "sourceHash": "313d65e36be0d18ae094e12772e67e1ae086cdb7041eccbaf2fcef9ddce9de1c",
-      "translationHash": "26fa2abacd1c215bf88041d9da3a42c2ac063056986d17458c6da6cf479b383f",
+      "sourceHash": "a51ad312e66b18ef7212cdc93450d698582b600139478360c4f3b38ccd099482",
+      "translationHash": "ae48819266cdaada4192134e372d5d9a5db277d10ac7d2b5c5c50160d6558cfd",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Targeted AI review across the Japanese source and 12 translations of selected LLM generation/hallucination, grounding, ambiguous-requirement handling, stakeholder, DDD, distributed-system, CAP, async-communication, observability, chaos-engineering, incident-response, runtime-debugging, value/time-allocation, and conclusion passages. Corrected technical scope, removed unsupported metrics/value formulas, qualified claims about AI-generated code and uniquely human system design, clarified the event-driven diagram, fixed links, and distinguished AI assistance from accountable review. Some article passages remain unchecked.",
+      "summary": "Targeted AI review across the Japanese source and 12 translations of selected LLM generation/hallucination, grounding, ambiguous-requirement handling, stakeholder, DDD, distributed-system, CAP, async-communication, observability, chaos-engineering, incident-response, runtime-debugging, value/time-allocation, and conclusion passages. Corrected technical scope, removed unsupported metrics/value formulas, qualified claims about AI-generated code and uniquely human system design, clarified the event-driven diagram, aligned the section 6 heading with its revised prose, fixed links, and distinguished AI assistance from accountable review. Some article passages remain unchecked.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared selected claims on autoregressive generation, hallucination, attention, long-context retrieval, grounding, AI support for system design under ambiguous requirements, stakeholder communication, DDD, CAP, sync/async tradeoffs, observability, chaos engineering, incident response, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
+          "note": "Compared selected claims on autoregressive generation, hallucination, attention, long-context retrieval, grounding, AI support for system design under ambiguous requirements, stakeholder communication, DDD, CAP, sync/async tradeoffs, observability, chaos engineering, incident response, production diagnostics, and engineer value/time allocation. Remaining prose is unchecked."
         },
         "terminology": {
           "status": "checked",
@@ -157,17 +157,17 @@
     "post/human_engineer_skills/index.en.md": {
       "source": "post/human_engineer_skills/index.md",
       "translation": "post/human_engineer_skills/index.en.md",
-      "sourceHash": "313d65e36be0d18ae094e12772e67e1ae086cdb7041eccbaf2fcef9ddce9de1c",
-      "translationHash": "b66d44fb7fe130fd179fddb05810bddfe3b7036c282cd354179f68b705531a13",
+      "sourceHash": "a51ad312e66b18ef7212cdc93450d698582b600139478360c4f3b38ccd099482",
+      "translationHash": "556a728748fa484a67ecc0c826f7ee281724c9bffea44056ffd7929b8693aa87",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Targeted AI review across the Japanese source and 12 translations of selected LLM generation/hallucination, grounding, ambiguous-requirement handling, stakeholder, DDD, distributed-system, CAP, async-communication, observability, chaos-engineering, incident-response, runtime-debugging, value/time-allocation, and conclusion passages. Corrected technical scope, removed unsupported metrics/value formulas, qualified claims about AI-generated code and uniquely human system design, clarified the event-driven diagram, fixed links, and distinguished AI assistance from accountable review. Some article passages remain unchecked.",
+      "summary": "Targeted AI review across the Japanese source and 12 translations of selected LLM generation/hallucination, grounding, ambiguous-requirement handling, stakeholder, DDD, distributed-system, CAP, async-communication, observability, chaos-engineering, incident-response, runtime-debugging, value/time-allocation, and conclusion passages. Corrected technical scope, removed unsupported metrics/value formulas, qualified claims about AI-generated code and uniquely human system design, clarified the event-driven diagram, aligned the section 6 heading with its revised prose, fixed links, and distinguished AI assistance from accountable review. Some article passages remain unchecked.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared selected claims on autoregressive generation, hallucination, attention, long-context retrieval, grounding, AI support for system design under ambiguous requirements, stakeholder communication, DDD, CAP, sync/async tradeoffs, observability, chaos engineering, incident response, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
+          "note": "Compared selected claims on autoregressive generation, hallucination, attention, long-context retrieval, grounding, AI support for system design under ambiguous requirements, stakeholder communication, DDD, CAP, sync/async tradeoffs, observability, chaos engineering, incident response, production diagnostics, and engineer value/time allocation. Remaining prose is unchecked."
         },
         "terminology": {
           "status": "checked",
@@ -233,17 +233,17 @@
     "post/human_engineer_skills/index.es.md": {
       "source": "post/human_engineer_skills/index.md",
       "translation": "post/human_engineer_skills/index.es.md",
-      "sourceHash": "313d65e36be0d18ae094e12772e67e1ae086cdb7041eccbaf2fcef9ddce9de1c",
-      "translationHash": "064cefcd5d9d0bbdc08af8313394f4682e4bd480ed07f440de259b774703552d",
+      "sourceHash": "a51ad312e66b18ef7212cdc93450d698582b600139478360c4f3b38ccd099482",
+      "translationHash": "f71d69dc3352bc921861149a72a63e92479609b8bb4af16e8ac998430806e16a",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Targeted AI review across the Japanese source and 12 translations of selected LLM generation/hallucination, grounding, ambiguous-requirement handling, stakeholder, DDD, distributed-system, CAP, async-communication, observability, chaos-engineering, incident-response, runtime-debugging, value/time-allocation, and conclusion passages. Corrected technical scope, removed unsupported metrics/value formulas, qualified claims about AI-generated code and uniquely human system design, clarified the event-driven diagram, fixed links, and distinguished AI assistance from accountable review. Some article passages remain unchecked.",
+      "summary": "Targeted AI review across the Japanese source and 12 translations of selected LLM generation/hallucination, grounding, ambiguous-requirement handling, stakeholder, DDD, distributed-system, CAP, async-communication, observability, chaos-engineering, incident-response, runtime-debugging, value/time-allocation, and conclusion passages. Corrected technical scope, removed unsupported metrics/value formulas, qualified claims about AI-generated code and uniquely human system design, clarified the event-driven diagram, aligned the section 6 heading with its revised prose, fixed links, and distinguished AI assistance from accountable review. Some article passages remain unchecked.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared selected claims on autoregressive generation, hallucination, attention, long-context retrieval, grounding, AI support for system design under ambiguous requirements, stakeholder communication, DDD, CAP, sync/async tradeoffs, observability, chaos engineering, incident response, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
+          "note": "Compared selected claims on autoregressive generation, hallucination, attention, long-context retrieval, grounding, AI support for system design under ambiguous requirements, stakeholder communication, DDD, CAP, sync/async tradeoffs, observability, chaos engineering, incident response, production diagnostics, and engineer value/time allocation. Remaining prose is unchecked."
         },
         "terminology": {
           "status": "checked",
@@ -309,17 +309,17 @@
     "post/human_engineer_skills/index.fr.md": {
       "source": "post/human_engineer_skills/index.md",
       "translation": "post/human_engineer_skills/index.fr.md",
-      "sourceHash": "313d65e36be0d18ae094e12772e67e1ae086cdb7041eccbaf2fcef9ddce9de1c",
-      "translationHash": "515a0b99dee2d0a61a12ff05d1ec2bd3d1035fc9c626bea76b478384fe75874d",
+      "sourceHash": "a51ad312e66b18ef7212cdc93450d698582b600139478360c4f3b38ccd099482",
+      "translationHash": "97b4d3c78cb37e95a0c5c949ef8a8553e11208976a4645f0fcab5496da1254fa",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Targeted AI review across the Japanese source and 12 translations of selected LLM generation/hallucination, grounding, ambiguous-requirement handling, stakeholder, DDD, distributed-system, CAP, async-communication, observability, chaos-engineering, incident-response, runtime-debugging, value/time-allocation, and conclusion passages. Corrected technical scope, removed unsupported metrics/value formulas, qualified claims about AI-generated code and uniquely human system design, clarified the event-driven diagram, fixed links, and distinguished AI assistance from accountable review. Some article passages remain unchecked.",
+      "summary": "Targeted AI review across the Japanese source and 12 translations of selected LLM generation/hallucination, grounding, ambiguous-requirement handling, stakeholder, DDD, distributed-system, CAP, async-communication, observability, chaos-engineering, incident-response, runtime-debugging, value/time-allocation, and conclusion passages. Corrected technical scope, removed unsupported metrics/value formulas, qualified claims about AI-generated code and uniquely human system design, clarified the event-driven diagram, aligned the section 6 heading with its revised prose, fixed links, and distinguished AI assistance from accountable review. Some article passages remain unchecked.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared selected claims on autoregressive generation, hallucination, attention, long-context retrieval, grounding, AI support for system design under ambiguous requirements, stakeholder communication, DDD, CAP, sync/async tradeoffs, observability, chaos engineering, incident response, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
+          "note": "Compared selected claims on autoregressive generation, hallucination, attention, long-context retrieval, grounding, AI support for system design under ambiguous requirements, stakeholder communication, DDD, CAP, sync/async tradeoffs, observability, chaos engineering, incident response, production diagnostics, and engineer value/time allocation. Remaining prose is unchecked."
         },
         "terminology": {
           "status": "checked",
@@ -385,17 +385,17 @@
     "post/human_engineer_skills/index.hi.md": {
       "source": "post/human_engineer_skills/index.md",
       "translation": "post/human_engineer_skills/index.hi.md",
-      "sourceHash": "313d65e36be0d18ae094e12772e67e1ae086cdb7041eccbaf2fcef9ddce9de1c",
-      "translationHash": "cf5413a060ba30cc560447bcb899a68212bc7eb299c603a3986e59d1d9184519",
+      "sourceHash": "a51ad312e66b18ef7212cdc93450d698582b600139478360c4f3b38ccd099482",
+      "translationHash": "e53ed333babf5a35cb534b0fe79f29641e09e58a0f38ea54f3ebffa0352021a1",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Targeted AI review across the Japanese source and 12 translations of selected LLM generation/hallucination, grounding, ambiguous-requirement handling, stakeholder, DDD, distributed-system, CAP, async-communication, observability, chaos-engineering, incident-response, runtime-debugging, value/time-allocation, and conclusion passages. Corrected technical scope, removed unsupported metrics/value formulas, qualified claims about AI-generated code and uniquely human system design, clarified the event-driven diagram, fixed links, and distinguished AI assistance from accountable review. Some article passages remain unchecked.",
+      "summary": "Targeted AI review across the Japanese source and 12 translations of selected LLM generation/hallucination, grounding, ambiguous-requirement handling, stakeholder, DDD, distributed-system, CAP, async-communication, observability, chaos-engineering, incident-response, runtime-debugging, value/time-allocation, and conclusion passages. Corrected technical scope, removed unsupported metrics/value formulas, qualified claims about AI-generated code and uniquely human system design, clarified the event-driven diagram, aligned the section 6 heading with its revised prose, fixed links, and distinguished AI assistance from accountable review. Some article passages remain unchecked.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared selected claims on autoregressive generation, hallucination, attention, long-context retrieval, grounding, AI support for system design under ambiguous requirements, stakeholder communication, DDD, CAP, sync/async tradeoffs, observability, chaos engineering, incident response, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
+          "note": "Compared selected claims on autoregressive generation, hallucination, attention, long-context retrieval, grounding, AI support for system design under ambiguous requirements, stakeholder communication, DDD, CAP, sync/async tradeoffs, observability, chaos engineering, incident response, production diagnostics, and engineer value/time allocation. Remaining prose is unchecked."
         },
         "terminology": {
           "status": "checked",
@@ -461,17 +461,17 @@
     "post/human_engineer_skills/index.id.md": {
       "source": "post/human_engineer_skills/index.md",
       "translation": "post/human_engineer_skills/index.id.md",
-      "sourceHash": "313d65e36be0d18ae094e12772e67e1ae086cdb7041eccbaf2fcef9ddce9de1c",
-      "translationHash": "e1fbf4e5041599b5341c10e2b4065fd6844d56415684dc7c9fb16fe990a226d5",
+      "sourceHash": "a51ad312e66b18ef7212cdc93450d698582b600139478360c4f3b38ccd099482",
+      "translationHash": "b1bfc80b9f3476eb50b9223397eb9e1af0a93cff8e61e4a6e0ea77c7059864e6",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Targeted AI review across the Japanese source and 12 translations of selected LLM generation/hallucination, grounding, ambiguous-requirement handling, stakeholder, DDD, distributed-system, CAP, async-communication, observability, chaos-engineering, incident-response, runtime-debugging, value/time-allocation, and conclusion passages. Corrected technical scope, removed unsupported metrics/value formulas, qualified claims about AI-generated code and uniquely human system design, clarified the event-driven diagram, fixed links, and distinguished AI assistance from accountable review. Some article passages remain unchecked.",
+      "summary": "Targeted AI review across the Japanese source and 12 translations of selected LLM generation/hallucination, grounding, ambiguous-requirement handling, stakeholder, DDD, distributed-system, CAP, async-communication, observability, chaos-engineering, incident-response, runtime-debugging, value/time-allocation, and conclusion passages. Corrected technical scope, removed unsupported metrics/value formulas, qualified claims about AI-generated code and uniquely human system design, clarified the event-driven diagram, aligned the section 6 heading with its revised prose, fixed links, and distinguished AI assistance from accountable review. Some article passages remain unchecked.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared selected claims on autoregressive generation, hallucination, attention, long-context retrieval, grounding, AI support for system design under ambiguous requirements, stakeholder communication, DDD, CAP, sync/async tradeoffs, observability, chaos engineering, incident response, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
+          "note": "Compared selected claims on autoregressive generation, hallucination, attention, long-context retrieval, grounding, AI support for system design under ambiguous requirements, stakeholder communication, DDD, CAP, sync/async tradeoffs, observability, chaos engineering, incident response, production diagnostics, and engineer value/time allocation. Remaining prose is unchecked."
         },
         "terminology": {
           "status": "checked",
@@ -537,17 +537,17 @@
     "post/human_engineer_skills/index.ko.md": {
       "source": "post/human_engineer_skills/index.md",
       "translation": "post/human_engineer_skills/index.ko.md",
-      "sourceHash": "313d65e36be0d18ae094e12772e67e1ae086cdb7041eccbaf2fcef9ddce9de1c",
-      "translationHash": "8db71f52a522275f47e147147815c44f71c76d49bc9dd7606ec994fedbfa5c44",
+      "sourceHash": "a51ad312e66b18ef7212cdc93450d698582b600139478360c4f3b38ccd099482",
+      "translationHash": "68adda51c6adb9675e72f8e5e2a359e65b9b1a122b817f0531a8efd16bf633e4",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Targeted AI review across the Japanese source and 12 translations of selected LLM generation/hallucination, grounding, ambiguous-requirement handling, stakeholder, DDD, distributed-system, CAP, async-communication, observability, chaos-engineering, incident-response, runtime-debugging, value/time-allocation, and conclusion passages. Corrected technical scope, removed unsupported metrics/value formulas, qualified claims about AI-generated code and uniquely human system design, clarified the event-driven diagram, fixed links, and distinguished AI assistance from accountable review. Some article passages remain unchecked.",
+      "summary": "Targeted AI review across the Japanese source and 12 translations of selected LLM generation/hallucination, grounding, ambiguous-requirement handling, stakeholder, DDD, distributed-system, CAP, async-communication, observability, chaos-engineering, incident-response, runtime-debugging, value/time-allocation, and conclusion passages. Corrected technical scope, removed unsupported metrics/value formulas, qualified claims about AI-generated code and uniquely human system design, clarified the event-driven diagram, aligned the section 6 heading with its revised prose, fixed links, and distinguished AI assistance from accountable review. Some article passages remain unchecked.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared selected claims on autoregressive generation, hallucination, attention, long-context retrieval, grounding, AI support for system design under ambiguous requirements, stakeholder communication, DDD, CAP, sync/async tradeoffs, observability, chaos engineering, incident response, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
+          "note": "Compared selected claims on autoregressive generation, hallucination, attention, long-context retrieval, grounding, AI support for system design under ambiguous requirements, stakeholder communication, DDD, CAP, sync/async tradeoffs, observability, chaos engineering, incident response, production diagnostics, and engineer value/time allocation. Remaining prose is unchecked."
         },
         "terminology": {
           "status": "checked",
@@ -613,17 +613,17 @@
     "post/human_engineer_skills/index.pt.md": {
       "source": "post/human_engineer_skills/index.md",
       "translation": "post/human_engineer_skills/index.pt.md",
-      "sourceHash": "313d65e36be0d18ae094e12772e67e1ae086cdb7041eccbaf2fcef9ddce9de1c",
-      "translationHash": "35412ec63cff755c1626b009eb99b2c2b8a913ca24dbe49d3c2c3367a88427d0",
+      "sourceHash": "a51ad312e66b18ef7212cdc93450d698582b600139478360c4f3b38ccd099482",
+      "translationHash": "5dbf032f31ef3e514baad2867b814afaf0cfbef8b2f8e9f3c60ecaa871710105",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Targeted AI review across the Japanese source and 12 translations of selected LLM generation/hallucination, grounding, ambiguous-requirement handling, stakeholder, DDD, distributed-system, CAP, async-communication, observability, chaos-engineering, incident-response, runtime-debugging, value/time-allocation, and conclusion passages. Corrected technical scope, removed unsupported metrics/value formulas, qualified claims about AI-generated code and uniquely human system design, clarified the event-driven diagram, fixed links, and distinguished AI assistance from accountable review. Some article passages remain unchecked.",
+      "summary": "Targeted AI review across the Japanese source and 12 translations of selected LLM generation/hallucination, grounding, ambiguous-requirement handling, stakeholder, DDD, distributed-system, CAP, async-communication, observability, chaos-engineering, incident-response, runtime-debugging, value/time-allocation, and conclusion passages. Corrected technical scope, removed unsupported metrics/value formulas, qualified claims about AI-generated code and uniquely human system design, clarified the event-driven diagram, aligned the section 6 heading with its revised prose, fixed links, and distinguished AI assistance from accountable review. Some article passages remain unchecked.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared selected claims on autoregressive generation, hallucination, attention, long-context retrieval, grounding, AI support for system design under ambiguous requirements, stakeholder communication, DDD, CAP, sync/async tradeoffs, observability, chaos engineering, incident response, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
+          "note": "Compared selected claims on autoregressive generation, hallucination, attention, long-context retrieval, grounding, AI support for system design under ambiguous requirements, stakeholder communication, DDD, CAP, sync/async tradeoffs, observability, chaos engineering, incident response, production diagnostics, and engineer value/time allocation. Remaining prose is unchecked."
         },
         "terminology": {
           "status": "checked",
@@ -689,17 +689,17 @@
     "post/human_engineer_skills/index.ru.md": {
       "source": "post/human_engineer_skills/index.md",
       "translation": "post/human_engineer_skills/index.ru.md",
-      "sourceHash": "313d65e36be0d18ae094e12772e67e1ae086cdb7041eccbaf2fcef9ddce9de1c",
-      "translationHash": "394a298501380a8718f27e5b0bbea7325e119e2f3c2bf9e4c2c7620ed9e64b7f",
+      "sourceHash": "a51ad312e66b18ef7212cdc93450d698582b600139478360c4f3b38ccd099482",
+      "translationHash": "175e705decaa7bb0171045e18011d3ad8df60dc73030c5fc8bafdba222768bb4",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Targeted AI review across the Japanese source and 12 translations of selected LLM generation/hallucination, grounding, ambiguous-requirement handling, stakeholder, DDD, distributed-system, CAP, async-communication, observability, chaos-engineering, incident-response, runtime-debugging, value/time-allocation, and conclusion passages. Corrected technical scope, removed unsupported metrics/value formulas, qualified claims about AI-generated code and uniquely human system design, clarified the event-driven diagram, fixed links, and distinguished AI assistance from accountable review. Some article passages remain unchecked.",
+      "summary": "Targeted AI review across the Japanese source and 12 translations of selected LLM generation/hallucination, grounding, ambiguous-requirement handling, stakeholder, DDD, distributed-system, CAP, async-communication, observability, chaos-engineering, incident-response, runtime-debugging, value/time-allocation, and conclusion passages. Corrected technical scope, removed unsupported metrics/value formulas, qualified claims about AI-generated code and uniquely human system design, clarified the event-driven diagram, aligned the section 6 heading with its revised prose, fixed links, and distinguished AI assistance from accountable review. Some article passages remain unchecked.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared selected claims on autoregressive generation, hallucination, attention, long-context retrieval, grounding, AI support for system design under ambiguous requirements, stakeholder communication, DDD, CAP, sync/async tradeoffs, observability, chaos engineering, incident response, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
+          "note": "Compared selected claims on autoregressive generation, hallucination, attention, long-context retrieval, grounding, AI support for system design under ambiguous requirements, stakeholder communication, DDD, CAP, sync/async tradeoffs, observability, chaos engineering, incident response, production diagnostics, and engineer value/time allocation. Remaining prose is unchecked."
         },
         "terminology": {
           "status": "checked",
@@ -765,17 +765,17 @@
     "post/human_engineer_skills/index.zh-cn.md": {
       "source": "post/human_engineer_skills/index.md",
       "translation": "post/human_engineer_skills/index.zh-cn.md",
-      "sourceHash": "313d65e36be0d18ae094e12772e67e1ae086cdb7041eccbaf2fcef9ddce9de1c",
-      "translationHash": "fde7d2c22127f9fab523879afe3bede83ed6c3f9f241d373c3927551bbebfa8d",
+      "sourceHash": "a51ad312e66b18ef7212cdc93450d698582b600139478360c4f3b38ccd099482",
+      "translationHash": "3d647da8708424bf5db5e2240b35ebd171a52c65a894b0b2fdb8df0f0234d75f",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Targeted AI review across the Japanese source and 12 translations of selected LLM generation/hallucination, grounding, ambiguous-requirement handling, stakeholder, DDD, distributed-system, CAP, async-communication, observability, chaos-engineering, incident-response, runtime-debugging, value/time-allocation, and conclusion passages. Corrected technical scope, removed unsupported metrics/value formulas, qualified claims about AI-generated code and uniquely human system design, clarified the event-driven diagram, fixed links, and distinguished AI assistance from accountable review. Some article passages remain unchecked.",
+      "summary": "Targeted AI review across the Japanese source and 12 translations of selected LLM generation/hallucination, grounding, ambiguous-requirement handling, stakeholder, DDD, distributed-system, CAP, async-communication, observability, chaos-engineering, incident-response, runtime-debugging, value/time-allocation, and conclusion passages. Corrected technical scope, removed unsupported metrics/value formulas, qualified claims about AI-generated code and uniquely human system design, clarified the event-driven diagram, aligned the section 6 heading with its revised prose, fixed links, and distinguished AI assistance from accountable review. Some article passages remain unchecked.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared selected claims on autoregressive generation, hallucination, attention, long-context retrieval, grounding, AI support for system design under ambiguous requirements, stakeholder communication, DDD, CAP, sync/async tradeoffs, observability, chaos engineering, incident response, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
+          "note": "Compared selected claims on autoregressive generation, hallucination, attention, long-context retrieval, grounding, AI support for system design under ambiguous requirements, stakeholder communication, DDD, CAP, sync/async tradeoffs, observability, chaos engineering, incident response, production diagnostics, and engineer value/time allocation. Remaining prose is unchecked."
         },
         "terminology": {
           "status": "checked",
@@ -841,17 +841,17 @@
     "post/human_engineer_skills/index.zh-tw.md": {
       "source": "post/human_engineer_skills/index.md",
       "translation": "post/human_engineer_skills/index.zh-tw.md",
-      "sourceHash": "313d65e36be0d18ae094e12772e67e1ae086cdb7041eccbaf2fcef9ddce9de1c",
-      "translationHash": "94145c2e2495ba867f6f7a8eaa838dac341d9f37ad0bb8a084772b0bab165d42",
+      "sourceHash": "a51ad312e66b18ef7212cdc93450d698582b600139478360c4f3b38ccd099482",
+      "translationHash": "f22fff12ca3f076e3a76cd542f7b8aa16eb00c50928071c984fad314427c8a1c",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Targeted AI review across the Japanese source and 12 translations of selected LLM generation/hallucination, grounding, ambiguous-requirement handling, stakeholder, DDD, distributed-system, CAP, async-communication, observability, chaos-engineering, incident-response, runtime-debugging, value/time-allocation, and conclusion passages. Corrected technical scope, removed unsupported metrics/value formulas, qualified claims about AI-generated code and uniquely human system design, clarified the event-driven diagram, fixed links, and distinguished AI assistance from accountable review. Some article passages remain unchecked.",
+      "summary": "Targeted AI review across the Japanese source and 12 translations of selected LLM generation/hallucination, grounding, ambiguous-requirement handling, stakeholder, DDD, distributed-system, CAP, async-communication, observability, chaos-engineering, incident-response, runtime-debugging, value/time-allocation, and conclusion passages. Corrected technical scope, removed unsupported metrics/value formulas, qualified claims about AI-generated code and uniquely human system design, clarified the event-driven diagram, aligned the section 6 heading with its revised prose, fixed links, and distinguished AI assistance from accountable review. Some article passages remain unchecked.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared selected claims on autoregressive generation, hallucination, attention, long-context retrieval, grounding, AI support for system design under ambiguous requirements, stakeholder communication, DDD, CAP, sync/async tradeoffs, observability, chaos engineering, incident response, production diagnostics, value/time allocation, and conclusion. Remaining prose is unchecked."
+          "note": "Compared selected claims on autoregressive generation, hallucination, attention, long-context retrieval, grounding, AI support for system design under ambiguous requirements, stakeholder communication, DDD, CAP, sync/async tradeoffs, observability, chaos engineering, incident response, production diagnostics, and engineer value/time allocation. Remaining prose is unchecked."
         },
         "terminology": {
           "status": "checked",

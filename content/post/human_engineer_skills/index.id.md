@@ -163,7 +163,7 @@ Pengetahuan tingkat rendah dan investigasi berbasis hipotesis dapat membantu dal
 
 ---
 
-## 6. Fungsi Nilai Insinyur dan Alokasi Waktu di Era AI
+## 6. Nilai Insinyur dan Alokasi Waktu di Era AI
 
 Nilai seorang engineer dan alokasi waktunya di era AI tidak dapat diwakili oleh satu rumus universal atau persentase tetap. Hal itu bergantung pada peran, pekerjaan, alat, dan praktik organisasi. Yang penting adalah memadukan pengetahuan domain, klarifikasi kebutuhan, desain, implementasi, dan verifikasi, sambil tetap bertanggung jawab atas hasil yang dibantu oleh alat AI.
 

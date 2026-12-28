@@ -162,7 +162,7 @@ Low-level knowledge and hypothesis-driven investigation can help in some inciden
 
 ---
 
-## 6. The Value Function and Time Allocation of Engineers in the AI Era
+## 6. Engineers’ Value and Time Allocation in the AI Era
 
 An engineer’s value and time allocation in the AI era cannot be represented by one universal formula or fixed percentages. They vary with the role, work, tools, and organizational practices. What matters is combining domain knowledge, requirements work, design, implementation, and verification while remaining accountable for outcomes that AI tools help produce.
 

@@ -163,7 +163,7 @@ Les connaissances de bas niveau et l’analyse guidée par des hypothèses peuve
 
 ---
 
-## 6. Fonction de valeur et allocation de temps de l'ingénieur à l'ère de l'IA
+## 6. Valeur des ingénieurs et répartition du temps à l’ère de l’IA
 
 La valeur d’un ingénieur et la répartition de son temps à l’ère de l’IA ne peuvent pas être décrites par une formule universelle ni par des pourcentages fixes. Elles varient selon le rôle, les tâches, les outils et les pratiques de l’organisation. L’essentiel est d’associer connaissance du domaine, clarification des besoins, conception, implémentation et vérification, tout en assumant la responsabilité des résultats auxquels les outils d’IA contribuent.
 

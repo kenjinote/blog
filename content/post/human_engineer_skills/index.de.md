@@ -163,7 +163,7 @@ Kenntnisse auf niedriger Ebene und hypothesengeleitete Untersuchungen können be
 
 ---
 
-## 6. Die Wertfunktion von Ingenieuren und Zeiteinteilung im KI-Zeitalter
+## 6. Der Beitrag von Ingenieurinnen und Ingenieuren und ihre Zeiteinteilung im KI-Zeitalter
 
 Der Wert von Ingenieurinnen und Ingenieuren und ihre Zeitverteilung im KI-Zeitalter lassen sich nicht durch eine allgemeingültige Formel oder feste Prozentwerte beschreiben. Sie hängen von Rolle, Aufgaben, Werkzeugen und Arbeitsweise der Organisation ab. Wichtig ist die Verbindung von Fachwissen, Anforderungsklärung, Entwurf, Implementierung und Prüfung sowie die Verantwortung für Ergebnisse, zu denen KI-Werkzeuge beitragen.
 
