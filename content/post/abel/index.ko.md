@@ -6,7 +6,7 @@ image: "eyecatch.jpg"
 categories: ["mathematics", "biography"]
 tags: ["아벨", "대수학", "역사", "수학"]
 date: "2026-09-20T19:20:00+09:00"
-lastmod: "2026-11-24T00:00:00+09:00"
+lastmod: "2026-12-28T00:00:00+09:00"
 ---
 # 닐스 헨리크 아벨: 생애와 수학적 업적
 
@@ -28,13 +28,13 @@ $$ ax^5+bx^4+cx^3+dx^2+ex+f=0,\qquad a\ne0 $$
 
 ## 파리 논문과 늦은 인정
 
-1826년 아벨은 대수 함수의 적분에 관한 대형 논문을 파리의 프랑스 과학 아카데미에 제출했습니다. 오귀스탱루이 코시와 아드리앵마리 르장드르가 심사자로 지정되었지만, 심사와 원고의 소재 확인은 지연되었습니다. 원고는 아벨 사후에 발견되어 1841년에 인쇄되었습니다. 아카데미는 1830년 이 논문에 상을 수여했습니다. 지연이 고의적인 방해였다고 입증하는 자료는 확인되지 않습니다.
+1826년 아벨은 대수 함수의 적분에 관한 대형 논문을 파리의 프랑스 과학 아카데미에 제출했습니다. 오귀스탱루이 코시와 아드리앵마리 르장드르가 심사자로 지정되었습니다. 원고는 1829년 파리에서 발견되었지만 다시 사라졌고, 이후 재발견되어 1841년 아카데미 학술지에 실렸습니다. 1830년 아카데미는 논문 하나에 수여한 것이 아니라 아벨과 야코비의 타원함수 연구를 인정해 그랑프리를 수여했습니다. 지연이 고의적인 방해였다고 입증하는 자료는 확인되지 않습니다.
 
 ## 그 밖의 수학적 연구
 
 아벨은 타원 함수, 무한급수, 대수 방정식에서도 중요한 업적을 남겼습니다. “아벨 군”은 연산이 교환법칙을 만족하는 군을 가리키는 후대의 명칭입니다. 아벨의 연구는 아벨 적분과 아벨 함수 이론에도 기여했습니다. 해석학의 아벨 극한 정리는 급수 $\sum_{n=0}^{\infty}a_n$이 수렴할 때 다음이 성립한다고 말합니다.
 
-$$ \lim_{r\to1^-}\sum_{n=0}^{\infty}a_n r^n=\sum_{n=0}^{\infty}a_n. $$
+$$ \lim_{r\to1^-}\sum_{n=0}^{\infty}a_n r^n=\sum_{n=0}^{\infty}a_n $$
 
 ## 노르웨이 귀국과 마지막 시기
 
@@ -48,3 +48,5 @@ $$ \lim_{r\to1^-}\sum_{n=0}^{\infty}a_n r^n=\sum_{n=0}^{\infty}a_n. $$
 - [아벨상: 말년](https://abelprize.no/page/biography-niels-henrik-abel-his-last-years)
 - [Store norske leksikon: Niels Henrik Abel](https://snl.no/Niels_Henrik_Abel)
 - [MacTutor: Niels Abel](https://mathshistory.st-andrews.ac.uk/Biographies/Abel/)
+
+- [아벨상: 아벨의 유산](https://abelprize.no/page/biography-niels-henrik-abel-legacy-abel)

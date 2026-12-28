@@ -6,7 +6,7 @@ image: "eyecatch.jpg"
 categories: ["mathematics", "biography"]
 tags: ["Abel", "Algèbre", "Histoire", "Mathématiques"]
 date: "2026-09-20T19:20:00+09:00"
-lastmod: "2026-11-24T00:00:00+09:00"
+lastmod: "2026-12-28T00:00:00+09:00"
 ---
 # Niels Henrik Abel : vie et contributions mathématiques
 
@@ -28,13 +28,13 @@ En 1825, Abel partit étudier en Europe grâce à une bourse du gouvernement. Il
 
 ## Le mémoire de Paris et une reconnaissance tardive
 
-En 1826, Abel soumit à l'Académie des sciences de France, à Paris, un important mémoire sur les intégrales de fonctions algébriques. Augustin-Louis Cauchy et Adrien-Marie Legendre furent désignés comme rapporteurs, mais l'examen et la localisation du manuscrit prirent du retard. Le manuscrit fut retrouvé après la mort d'Abel et imprimé en 1841. L'Académie lui décerna un prix en 1830. Les sources disponibles n'établissent pas que ce retard ait été une obstruction délibérée.
+En 1826, Abel soumit à l'Académie des sciences de France, à Paris, un important mémoire sur les intégrales de fonctions algébriques. Augustin-Louis Cauchy et Adrien-Marie Legendre furent désignés comme rapporteurs. Le manuscrit réapparut à Paris en 1829, puis fut de nouveau perdu ; retrouvé par la suite, il fut publié dans le journal de l'Académie en 1841. En 1830, l'Académie décerna son Grand Prix à Abel et Jacobi pour leurs travaux sur les fonctions elliptiques, et non au seul mémoire. Les sources disponibles n'établissent pas que le retard ait été une obstruction délibérée.
 
 ## Autres travaux mathématiques
 
 Abel contribua aussi de façon importante aux fonctions elliptiques, aux séries infinies et aux équations algébriques. « Groupe abélien » est une appellation postérieure pour un groupe dont l'opération est commutative. Ses recherches ont également contribué aux théories des intégrales et fonctions abéliennes. Le théorème de la limite d'Abel affirme que si la série $\sum_{n=0}^{\infty}a_n$ converge, alors
 
-$$ \lim_{r\to1^-}\sum_{n=0}^{\infty}a_n r^n=\sum_{n=0}^{\infty}a_n. $$
+$$ \lim_{r\to1^-}\sum_{n=0}^{\infty}a_n r^n=\sum_{n=0}^{\infty}a_n $$
 
 ## Retour en Norvège et dernières années
 
@@ -48,3 +48,5 @@ Abel rentra en Norvège en 1827 et poursuivit ses recherches tout en subvenant �
 - [Prix Abel : dernières années](https://abelprize.no/page/biography-niels-henrik-abel-his-last-years)
 - [Store norske leksikon : Niels Henrik Abel](https://snl.no/Niels_Henrik_Abel)
 - [MacTutor : Niels Abel](https://mathshistory.st-andrews.ac.uk/Biographies/Abel/)
+
+- [Prix Abel : l’héritage d’Abel](https://abelprize.no/page/biography-niels-henrik-abel-legacy-abel)

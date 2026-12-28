@@ -11888,123 +11888,123 @@
     },
     "post/abel/index.ar.md": {
       "source": "post/abel/index.md",
-      "reviewedAt": "2026-11-24",
+      "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
-      "sourceHash": "12ca1e35a48d0c74347319473abc01dd4715e987ba0b84c9450a434bc53dcf96",
-      "translationHash": "d1220dc3a7fc203d969eacb2aa4e23f1d5b7b53d2416f049d5247727c60985d3",
+      "sourceHash": "1e7aca146dd6db6bf27f4d3d0eb474506261d917787c74d027133a64f221dcbd",
+      "translationHash": "533b5e3785922246925969d4b8176b387b34f6bfb0a51ce15c38f766d4769db6",
       "reviewKind": "ai",
-      "evidence": "docs/translation-review/batch-104.json",
-      "evidenceHash": "4f44a436822b3b2b83ab8b139ff3395dc15bba971ef9e7b56388b380db37adb5"
+      "evidence": "docs/translation-review/post/abel/review.json",
+      "evidenceHash": "0bbc30d6a326bd7a038fee7ef43702ef8d7c8c8e6661035440036d7911f02fbd"
     },
     "post/abel/index.de.md": {
       "source": "post/abel/index.md",
-      "reviewedAt": "2026-11-24",
+      "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
-      "sourceHash": "12ca1e35a48d0c74347319473abc01dd4715e987ba0b84c9450a434bc53dcf96",
-      "translationHash": "75073a205151bc0ac5d3ea77f407c8d1cbd863475e380b5792cf340e90fca716",
+      "sourceHash": "1e7aca146dd6db6bf27f4d3d0eb474506261d917787c74d027133a64f221dcbd",
+      "translationHash": "dc9c4f890a27be65c5eb97606fe322ddcc740ca72e5d5551db6655fb5e834bf7",
       "reviewKind": "ai",
-      "evidence": "docs/translation-review/batch-104.json",
-      "evidenceHash": "7fd02c1fecd00ff419e6596b1a451d7c6d73bd838fa7032d72bbec3a261eabfa"
+      "evidence": "docs/translation-review/post/abel/review.json",
+      "evidenceHash": "73183df05d41f340642a0a55bf6683babadb91218afdfb0b2b55cfb5d7afb907"
     },
     "post/abel/index.en.md": {
       "source": "post/abel/index.md",
-      "reviewedAt": "2026-11-24",
+      "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
-      "sourceHash": "12ca1e35a48d0c74347319473abc01dd4715e987ba0b84c9450a434bc53dcf96",
-      "translationHash": "9b55e79cd893499dd7892b1b7eb90d571355744b17c05b82c9053398027b8f84",
+      "sourceHash": "1e7aca146dd6db6bf27f4d3d0eb474506261d917787c74d027133a64f221dcbd",
+      "translationHash": "ba222e0698a4a683abe919436f867eeb417896befae2413229e90d8026df9b63",
       "reviewKind": "ai",
-      "evidence": "docs/translation-review/batch-104.json",
-      "evidenceHash": "bac851f0c63f1e70adc629ee2b157327f3645b0f5b3368ca8d1b31712641cf6f"
+      "evidence": "docs/translation-review/post/abel/review.json",
+      "evidenceHash": "0c1c902f345125cbbcf86c37353594550e3b174993bd55a8a59804ba57e57cc1"
     },
     "post/abel/index.es.md": {
       "source": "post/abel/index.md",
-      "reviewedAt": "2026-11-24",
+      "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
-      "sourceHash": "12ca1e35a48d0c74347319473abc01dd4715e987ba0b84c9450a434bc53dcf96",
-      "translationHash": "edbe42fb50e93c7bbd3a5790ab548351f24c0a7a34e8943a9311788d26b21759",
+      "sourceHash": "1e7aca146dd6db6bf27f4d3d0eb474506261d917787c74d027133a64f221dcbd",
+      "translationHash": "dbe3a49df7678cee8a443a4eab4e60aaf2c616698b233e80c2d1e41bd4afdb37",
       "reviewKind": "ai",
-      "evidence": "docs/translation-review/batch-104.json",
-      "evidenceHash": "2ad392a65af1c22109a9224f33f741cd0dbcb962870521f55061fe4dde8e8c73"
+      "evidence": "docs/translation-review/post/abel/review.json",
+      "evidenceHash": "c0d9074c48b1ba2277d9f1d09148a2e7b83855a7fc09d3f34078ad13af857e3c"
     },
     "post/abel/index.fr.md": {
       "source": "post/abel/index.md",
-      "reviewedAt": "2026-11-24",
+      "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
-      "sourceHash": "12ca1e35a48d0c74347319473abc01dd4715e987ba0b84c9450a434bc53dcf96",
-      "translationHash": "02132a77e55a432f8caf35c448e4428076eae313439a9c0df5b05e673c50e32e",
+      "sourceHash": "1e7aca146dd6db6bf27f4d3d0eb474506261d917787c74d027133a64f221dcbd",
+      "translationHash": "157fe1ab2f85096020f3e6e5c160f8d99da57111b44fd4c90c56e7be946ecb9e",
       "reviewKind": "ai",
-      "evidence": "docs/translation-review/batch-104.json",
-      "evidenceHash": "ef762b781278206a24a49699f753215ec05b1c75d384475ee8a5c386dfa8b951"
+      "evidence": "docs/translation-review/post/abel/review.json",
+      "evidenceHash": "5f12b43a68999093de95b8f3fa5cbbb69e0bdd764eac3b68b9744872e8268e90"
     },
     "post/abel/index.hi.md": {
       "source": "post/abel/index.md",
-      "reviewedAt": "2026-11-24",
+      "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
-      "sourceHash": "12ca1e35a48d0c74347319473abc01dd4715e987ba0b84c9450a434bc53dcf96",
-      "translationHash": "3521bfdc353128e2d86f37fc1ab28d361d1d11a3de824f1a3ab1c2c970ddbccd",
+      "sourceHash": "1e7aca146dd6db6bf27f4d3d0eb474506261d917787c74d027133a64f221dcbd",
+      "translationHash": "a4ae09a6a8ddb213b1579fd367ac193d596775c4ec8bbd5b571af07cf01bc5ac",
       "reviewKind": "ai",
-      "evidence": "docs/translation-review/batch-104.json",
-      "evidenceHash": "0fa27f0bbedb6a7f88ae019d47bbfd7f802c04f49f9754a80b155f16d1c75fe4"
+      "evidence": "docs/translation-review/post/abel/review.json",
+      "evidenceHash": "1d4e659562ec06b4fd4cf3dbe8be060e48d6abd84899390f968505b7f14489d4"
     },
     "post/abel/index.id.md": {
       "source": "post/abel/index.md",
-      "reviewedAt": "2026-11-24",
+      "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
-      "sourceHash": "12ca1e35a48d0c74347319473abc01dd4715e987ba0b84c9450a434bc53dcf96",
-      "translationHash": "f6f482d8b28e6fe3af12e789bb76c3e71c3699b3c469399672a928b112b19ba8",
+      "sourceHash": "1e7aca146dd6db6bf27f4d3d0eb474506261d917787c74d027133a64f221dcbd",
+      "translationHash": "2457344e7da6e261fcf8c7e7701a2109172df53efa0dd4254fe2057969b3b697",
       "reviewKind": "ai",
-      "evidence": "docs/translation-review/batch-104.json",
-      "evidenceHash": "974b820cce95243faab9cf9b74e7cb4e2977db7bfa75c3ffbb89cc8e4ba2ef06"
+      "evidence": "docs/translation-review/post/abel/review.json",
+      "evidenceHash": "2c12fc02ee300e5a596ac750bd86a53a6b0ca3b8c6c292855b9b9f5d93738ba7"
     },
     "post/abel/index.ko.md": {
       "source": "post/abel/index.md",
-      "reviewedAt": "2026-11-24",
+      "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
-      "sourceHash": "12ca1e35a48d0c74347319473abc01dd4715e987ba0b84c9450a434bc53dcf96",
-      "translationHash": "51025b19261e35371c4b739df89eaa3cfd6edcdbb5d5cc786b32a0ad79b0efb4",
+      "sourceHash": "1e7aca146dd6db6bf27f4d3d0eb474506261d917787c74d027133a64f221dcbd",
+      "translationHash": "e955d4da77a839be4971b2160d5c07d6ea78950ad54611c74af76c046ed129d1",
       "reviewKind": "ai",
-      "evidence": "docs/translation-review/batch-104.json",
-      "evidenceHash": "10c7421eeb0cb428cfaf1c1da550c198e8fd748cc3dc5e535dddd27f5c89ec98"
+      "evidence": "docs/translation-review/post/abel/review.json",
+      "evidenceHash": "c1dc61b711dd2d1451a7b0917ba09bea88195cd90c8d78abca9ddbedcf22321d"
     },
     "post/abel/index.pt.md": {
       "source": "post/abel/index.md",
-      "reviewedAt": "2026-11-24",
+      "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
-      "sourceHash": "12ca1e35a48d0c74347319473abc01dd4715e987ba0b84c9450a434bc53dcf96",
-      "translationHash": "626184ee5dbe8ed9573ee65425f6148fe36d8939c0d4774169597ff558a65c1d",
+      "sourceHash": "1e7aca146dd6db6bf27f4d3d0eb474506261d917787c74d027133a64f221dcbd",
+      "translationHash": "498e51f30260b7b3d565da670621fb46b190c0c33b793f3d6f0e1531daa897b2",
       "reviewKind": "ai",
-      "evidence": "docs/translation-review/batch-104.json",
-      "evidenceHash": "05c808c480eba2dbc7e3ca681fd8fe9f6972845f9a860c4a7d665ef980461d52"
+      "evidence": "docs/translation-review/post/abel/review.json",
+      "evidenceHash": "d5d37db6b19b3b656a5b3ac5d6784aee0e4f3ad88cb066d1873e58a343ff9c4b"
     },
     "post/abel/index.ru.md": {
       "source": "post/abel/index.md",
-      "reviewedAt": "2026-11-24",
+      "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
-      "sourceHash": "12ca1e35a48d0c74347319473abc01dd4715e987ba0b84c9450a434bc53dcf96",
-      "translationHash": "a05ec1fa0150d68196a320f884feeb2753247ea1cb495b49f98bf861c0509608",
+      "sourceHash": "1e7aca146dd6db6bf27f4d3d0eb474506261d917787c74d027133a64f221dcbd",
+      "translationHash": "debbe126ff11b6d61ec53961bc405e1277e6b21edb41a8c5aa870c7e6053d32b",
       "reviewKind": "ai",
-      "evidence": "docs/translation-review/batch-104.json",
-      "evidenceHash": "6045ac75100dc291ab4f02d4265518d83c01416e7354f26cb0f3cf979fc1c32b"
+      "evidence": "docs/translation-review/post/abel/review.json",
+      "evidenceHash": "e632f84a6a9b9cb9fe0a7c6b23974fae58a604bb710e8f8d1dd3d32d0e4225dd"
     },
     "post/abel/index.zh-cn.md": {
       "source": "post/abel/index.md",
-      "reviewedAt": "2026-11-24",
+      "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
-      "sourceHash": "12ca1e35a48d0c74347319473abc01dd4715e987ba0b84c9450a434bc53dcf96",
-      "translationHash": "6921e378648a5594890963dfd17073bba8deaf413e33917eb2ae221119055b9e",
+      "sourceHash": "1e7aca146dd6db6bf27f4d3d0eb474506261d917787c74d027133a64f221dcbd",
+      "translationHash": "c9aed89e08645f73b68fcb98b40ea29b60c1f86cdc9ded65088d8980666ee5ac",
       "reviewKind": "ai",
-      "evidence": "docs/translation-review/batch-104.json",
-      "evidenceHash": "b6fa135f03a0be7a3116394617a326dc5e21c267b06f5289e4857c0c35a14d7b"
+      "evidence": "docs/translation-review/post/abel/review.json",
+      "evidenceHash": "558a4d5e1fe31d36b114e2663b10d46ed4d2e50fff4527e40b295e56507b392e"
     },
     "post/abel/index.zh-tw.md": {
       "source": "post/abel/index.md",
-      "reviewedAt": "2026-11-24",
+      "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
-      "sourceHash": "12ca1e35a48d0c74347319473abc01dd4715e987ba0b84c9450a434bc53dcf96",
-      "translationHash": "05d4796544017bedf1be541692936c540aff66497a3b47792c2b1a59865ff94c",
+      "sourceHash": "1e7aca146dd6db6bf27f4d3d0eb474506261d917787c74d027133a64f221dcbd",
+      "translationHash": "a858a3fecbe49df09cea6105dfa3008e6d360b45d0aa100fbf48a4a97282a624",
       "reviewKind": "ai",
-      "evidence": "docs/translation-review/batch-104.json",
-      "evidenceHash": "ce702b0b3ca1ae1471009661d464179429d398014aff560537fa0616eee25c50"
+      "evidence": "docs/translation-review/post/abel/review.json",
+      "evidenceHash": "7a5cf73615458e057870f1f60e16436b5abbe354951bf00c6e81510a69c7d8db"
     },
     "post/Ollamaを使ったローカルLLMの簡単構築とAPI連携/index.ar.md": {
       "source": "post/Ollamaを使ったローカルLLMの簡単構築とAPI連携/index.md",
@@ -98191,6 +98191,16 @@
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/abc-conjecture/review.json",
       "evidenceHash": "4030b673aca33449951f20e8d956a24fea4ccd2d8ebe72f71ba8f778417870c3"
+    },
+    "post/abel/index.th.md": {
+      "source": "post/abel/index.md",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "1e7aca146dd6db6bf27f4d3d0eb474506261d917787c74d027133a64f221dcbd",
+      "translationHash": "ea2e8eb2bbf8c20779294d499a66ffc9e6d76acb3a737d23f32ebaf26586e493",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/abel/review.json",
+      "evidenceHash": "1bb37b989c22230b506099ffbaf04d7b80461274be88c7efa8b33642e73b41ae"
     }
   },
   "updatedAt": "2026-12-28"

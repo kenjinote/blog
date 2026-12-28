@@ -6,7 +6,7 @@ image: "eyecatch.jpg"
 categories: ["mathematics", "biography"]
 tags: ["阿贝尔", "代数", "历史", "数学"]
 date: "2026-09-20T19:20:00+09:00"
-lastmod: "2026-11-24T00:00:00+09:00"
+lastmod: "2026-12-28T00:00:00+09:00"
 ---
 # 尼尔斯·亨里克·阿贝尔：生平与数学贡献
 
@@ -28,13 +28,13 @@ $$ ax^5+bx^4+cx^3+dx^2+ex+f=0,\qquad a\ne0 $$
 
 ## 巴黎论文与迟来的认可
 
-1826 年，阿贝尔向巴黎法国科学院提交了一篇关于代数函数积分的重要长篇论文。奥古斯丁-路易·柯西和阿德里安-马里·勒让德被指定为评审，但审查和寻找手稿的过程延误了。手稿在阿贝尔去世后才被找到，并于 1841 年印行。科学院于 1830 年授予该论文奖项。现有资料不能证明延误是蓄意阻挠。
+1826年，阿贝尔向巴黎法国科学院提交了一篇关于代数函数积分的重要长篇论文。奥古斯丁-路易·柯西和阿德里安-马里·勒让德被指定为评审。手稿于1829年在巴黎露面，随后再次遗失；后来重新找到，并于1841年刊载在科学院期刊上。1830年，科学院将大奖授予阿贝尔和雅可比，以表彰他们在椭圆函数方面的工作，而不是只授予这篇论文。现有资料不能证明延误是蓄意阻挠。
 
 ## 其他数学工作
 
 阿贝尔还对椭圆函数、无穷级数和代数方程作出了重要贡献。“阿贝尔群”是后来对运算满足交换律的群的称呼。他的研究也推动了阿贝尔积分和阿贝尔函数理论的发展。分析学中的阿贝尔极限定理指出，若级数 $\sum_{n=0}^{\infty}a_n$ 收敛，则
 
-$$ \lim_{r\to1^-}\sum_{n=0}^{\infty}a_n r^n=\sum_{n=0}^{\infty}a_n. $$
+$$ \lim_{r\to1^-}\sum_{n=0}^{\infty}a_n r^n=\sum_{n=0}^{\infty}a_n $$
 
 ## 回到挪威与晚年
 
@@ -48,3 +48,5 @@ $$ \lim_{r\to1^-}\sum_{n=0}^{\infty}a_n r^n=\sum_{n=0}^{\infty}a_n. $$
 - [阿贝尔奖：晚年](https://abelprize.no/page/biography-niels-henrik-abel-his-last-years)
 - [Store norske leksikon：Niels Henrik Abel](https://snl.no/Niels_Henrik_Abel)
 - [MacTutor：Niels Abel](https://mathshistory.st-andrews.ac.uk/Biographies/Abel/)
+
+- [阿贝尔奖：阿贝尔的遗产](https://abelprize.no/page/biography-niels-henrik-abel-legacy-abel)

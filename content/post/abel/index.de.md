@@ -6,7 +6,7 @@ image: "eyecatch.jpg"
 categories: ["mathematics", "biography"]
 tags: ["Abel", "Algebra", "Geschichte", "Mathematik"]
 date: "2026-09-20T19:20:00+09:00"
-lastmod: "2026-11-24T00:00:00+09:00"
+lastmod: "2026-12-28T00:00:00+09:00"
 ---
 # Niels Henrik Abel: Leben und mathematische Beiträge
 
@@ -28,13 +28,13 @@ gibt es keinen endlichen Radikalausdruck, der für beliebige Koeffizienten funkt
 
 ## Die Pariser Abhandlung und verspätete Anerkennung
 
-1826 reichte Abel der Französischen Akademie der Wissenschaften in Paris eine umfangreiche Abhandlung über Integrale algebraischer Funktionen ein. Augustin-Louis Cauchy und Adrien-Marie Legendre wurden als Gutachter eingesetzt; Prüfung und Wiederauffinden des Manuskripts verzögerten sich jedoch. Das Manuskript wurde nach Abels Tod gefunden und 1841 gedruckt. Die Akademie verlieh der Abhandlung 1830 einen Preis. Die verfügbaren Quellen belegen keine absichtliche Behinderung.
+1826 reichte Abel bei der Französischen Akademie der Wissenschaften in Paris eine umfangreiche Abhandlung über Integrale algebraischer Funktionen ein. Augustin-Louis Cauchy und Adrien-Marie Legendre wurden als Gutachter eingesetzt. Das Manuskript tauchte 1829 in Paris auf, ging jedoch erneut verloren; nach seiner Wiederauffindung wurde es 1841 in der Zeitschrift der Akademie gedruckt. 1830 verlieh die Akademie Abel und Jacobi ihren Großen Preis für ihre Arbeiten zu elliptischen Funktionen, nicht der Abhandlung allein. Die verfügbaren Quellen belegen keine absichtliche Behinderung.
 
 ## Weitere mathematische Arbeiten
 
 Abel leistete auch wichtige Beiträge zu elliptischen Funktionen, unendlichen Reihen und algebraischen Gleichungen. „Abelsche Gruppe“ ist eine spätere Bezeichnung für eine Gruppe mit kommutativer Verknüpfung. Abels Forschung prägte zudem die Theorien der Abelschen Integrale und Funktionen. Abels Grenzwertsatz besagt: Wenn die Reihe $\sum_{n=0}^{\infty}a_n$ konvergiert, gilt
 
-$$ \lim_{r\to1^-}\sum_{n=0}^{\infty}a_n r^n=\sum_{n=0}^{\infty}a_n. $$
+$$ \lim_{r\to1^-}\sum_{n=0}^{\infty}a_n r^n=\sum_{n=0}^{\infty}a_n $$
 
 ## Rückkehr nach Norwegen und letzte Jahre
 
@@ -48,3 +48,5 @@ Abel kehrte 1827 nach Norwegen zurück und forschte weiter, während er seinen L
 - [Abel-Preis: letzte Jahre](https://abelprize.no/page/biography-niels-henrik-abel-his-last-years)
 - [Store norske leksikon: Niels Henrik Abel](https://snl.no/Niels_Henrik_Abel)
 - [MacTutor: Niels Abel](https://mathshistory.st-andrews.ac.uk/Biographies/Abel/)
+
+- [Abelpreis: Abels Vermächtnis](https://abelprize.no/page/biography-niels-henrik-abel-legacy-abel)

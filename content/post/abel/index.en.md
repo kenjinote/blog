@@ -6,7 +6,7 @@ image: "eyecatch.jpg"
 categories: ["mathematics", "biography"]
 tags: ["Abel", "Algebra", "History", "Math"]
 date: "2026-09-20T19:20:00+09:00"
-lastmod: "2026-11-24T00:00:00+09:00"
+lastmod: "2026-12-28T00:00:00+09:00"
 ---
 # Niels Henrik Abel: life and mathematical contributions
 
@@ -28,13 +28,13 @@ In 1825, Abel set out on a study trip with a government scholarship. After chang
 
 ## The Paris memoir and delayed recognition
 
-In 1826, Abel submitted a major memoir on integrals of algebraic functions to the French Academy of Sciences in Paris. Augustin-Louis Cauchy and Adrien-Marie Legendre were appointed as referees, but the review and recovery of the manuscript were delayed. The manuscript was found after Abel's death and printed in 1841. The Academy awarded the memoir a prize in 1830. The available sources do not establish that the delay was deliberate obstruction.
+In 1826, Abel submitted a major memoir on integrals of algebraic functions to the French Academy of Sciences in Paris. Augustin-Louis Cauchy and Adrien-Marie Legendre were appointed as referees. The manuscript came to light in Paris in 1829 but disappeared again; after it was rediscovered, it was printed in the Academy's journal in 1841. In 1830, the Academy awarded its Grand Prix to Abel and Jacobi for their work on elliptic functions, not to the memoir alone. The available sources do not establish that the delay was deliberate obstruction.
 
 ## Other mathematical work
 
 Abel also made important contributions to elliptic functions, infinite series, and algebraic equations. “Abelian group” is a later name for a group whose operation is commutative. Abel's research also helped shape the theories of Abelian integrals and Abelian functions. Abel's limit theorem in analysis states that if the series $\sum_{n=0}^{\infty}a_n$ converges, then
 
-$$ \lim_{r\to1^-}\sum_{n=0}^{\infty}a_n r^n=\sum_{n=0}^{\infty}a_n. $$
+$$ \lim_{r\to1^-}\sum_{n=0}^{\infty}a_n r^n=\sum_{n=0}^{\infty}a_n $$
 
 ## Return to Norway and final years
 
@@ -48,3 +48,5 @@ Abel returned to Norway in 1827 and continued working while supporting himself t
 - [Abel Prize: his last years](https://abelprize.no/page/biography-niels-henrik-abel-his-last-years)
 - [Store norske leksikon: Niels Henrik Abel](https://snl.no/Niels_Henrik_Abel)
 - [MacTutor: Niels Abel](https://mathshistory.st-andrews.ac.uk/Biographies/Abel/)
+
+- [Abel Prize: the legacy of Abel](https://abelprize.no/page/biography-niels-henrik-abel-legacy-abel)

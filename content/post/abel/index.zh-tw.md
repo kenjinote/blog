@@ -6,7 +6,7 @@ image: "eyecatch.jpg"
 categories: ["mathematics", "biography"]
 tags: ["阿貝爾", "代數", "歷史", "數學"]
 date: "2026-09-20T19:20:00+09:00"
-lastmod: "2026-11-24T00:00:00+09:00"
+lastmod: "2026-12-28T00:00:00+09:00"
 ---
 # 尼爾斯·亨里克·阿貝爾：生平與數學貢獻
 
@@ -28,13 +28,13 @@ $$ ax^5+bx^4+cx^3+dx^2+ex+f=0,\qquad a\ne0 $$
 
 ## 巴黎論文與遲來的肯定
 
-1826 年，阿貝爾向巴黎法國科學院提交一篇關於代數函數積分的重要長篇論文。奧古斯丁-路易·柯西與阿德里安-馬里·勒讓德獲指定為評審，但審查與尋找手稿的過程延誤了。手稿在阿貝爾去世後才被找到，並於 1841 年印行。科學院於 1830 年頒獎肯定這篇論文。現有資料無法證明延誤是蓄意阻撓。
+1826 年，阿貝爾向巴黎法國科學院提交一篇關於代數函數積分的重要長篇論文。奧古斯丁-路易·柯西與阿德里安-馬里·勒讓德獲指定為評審。手稿於 1829 年在巴黎重現，之後又再次遺失；後來重新尋獲，並於 1841 年刊載在學院期刊上。1830 年，學院將大獎授予阿貝爾與雅可比，以表彰兩人在橢圓函數方面的研究，而非只授予這篇論文。現有資料無法證明延誤是蓄意阻撓。
 
 ## 其他數學工作
 
 阿貝爾也對橢圓函數、無窮級數和代數方程作出重要貢獻。「阿貝爾群」是後來對運算符合交換律之群的稱呼。他的研究也推動了阿貝爾積分與阿貝爾函數理論。分析學的阿貝爾極限定理指出，若級數 $\sum_{n=0}^{\infty}a_n$ 收斂，則
 
-$$ \lim_{r\to1^-}\sum_{n=0}^{\infty}a_n r^n=\sum_{n=0}^{\infty}a_n. $$
+$$ \lim_{r\to1^-}\sum_{n=0}^{\infty}a_n r^n=\sum_{n=0}^{\infty}a_n $$
 
 ## 返回挪威與晚年
 
@@ -48,3 +48,5 @@ $$ \lim_{r\to1^-}\sum_{n=0}^{\infty}a_n r^n=\sum_{n=0}^{\infty}a_n. $$
 - [阿貝爾獎：晚年](https://abelprize.no/page/biography-niels-henrik-abel-his-last-years)
 - [Store norske leksikon：Niels Henrik Abel](https://snl.no/Niels_Henrik_Abel)
 - [MacTutor：Niels Abel](https://mathshistory.st-andrews.ac.uk/Biographies/Abel/)
+
+- [阿貝爾獎：阿貝爾的傳承](https://abelprize.no/page/biography-niels-henrik-abel-legacy-abel)

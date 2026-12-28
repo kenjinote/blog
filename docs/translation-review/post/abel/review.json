@@ -1,0 +1,486 @@
+{
+  "version": 1,
+  "article": "post/abel",
+  "reviews": {
+    "post/abel/index.ar.md": {
+      "source": "post/abel/index.md",
+      "translation": "post/abel/index.ar.md",
+      "sourceHash": "1e7aca146dd6db6bf27f4d3d0eb474506261d917787c74d027133a64f221dcbd",
+      "translationHash": "533b5e3785922246925969d4b8176b387b34f6bfb0a51ce15c38f766d4769db6",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Full-scope AI content review of the Japanese source and all 13 translations, including metadata, every narrative section, both mathematical displays, and references. Corrected the Paris memoir timeline and clarified that Abel and Jacobi received the 1830 Grand Prix for work on elliptic functions, not for the Paris memoir alone. Moved the Abel Prize legacy link out of malformed YAML front matter into the reference list in all 14 editions; localized the Indonesian link label. Formula blocks and all seven external URL targets now match across editions.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared title, description, and all six narrative sections in this edition with the Japanese source. Checked the quintic theorem’s scope, Paris memoir timeline, 1830 prize attribution, Abel’s mathematical work, and final years. Corrected the prize description to specify elliptic-function work."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed terminology for quintic equations, radicals, Abel–Ruffini, elliptic functions, Abelian groups and integrals, the Paris memoir, Academy Grand Prix, and biography terms across the full article."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared both display formulas across all 14 editions: the general quintic and Abel limit theorem match exactly. Checked the prose distinction that the Abel–Ruffini theorem rules out a general radical formula while individual quintics may still be solvable by radicals."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code sample or diagram is embedded in the article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All seven external URL targets match across all 14 editions and appear in body references, outside front matter. Checked the Abel Prize biography sources, Store norske leksikon, and MacTutor; the Abel Prize source supports the Paris memoir timeline, while official historical material identifies the 1830 award as recognizing work on elliptic functions."
+        }
+      },
+      "limitations": [
+        "Partial AI review only; the entire article has not been proofread line by line in all languages.",
+        "No native-speaker confirmation is recorded.",
+        "The other bibliography URLs and rendered production pages were not exhaustively checked."
+      ]
+    },
+    "post/abel/index.de.md": {
+      "source": "post/abel/index.md",
+      "translation": "post/abel/index.de.md",
+      "sourceHash": "1e7aca146dd6db6bf27f4d3d0eb474506261d917787c74d027133a64f221dcbd",
+      "translationHash": "dc9c4f890a27be65c5eb97606fe322ddcc740ca72e5d5551db6655fb5e834bf7",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Full-scope AI content review of the Japanese source and all 13 translations, including metadata, every narrative section, both mathematical displays, and references. Corrected the Paris memoir timeline and clarified that Abel and Jacobi received the 1830 Grand Prix for work on elliptic functions, not for the Paris memoir alone. Moved the Abel Prize legacy link out of malformed YAML front matter into the reference list in all 14 editions; localized the Indonesian link label. Formula blocks and all seven external URL targets now match across editions.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared title, description, and all six narrative sections in this edition with the Japanese source. Checked the quintic theorem’s scope, Paris memoir timeline, 1830 prize attribution, Abel’s mathematical work, and final years. Corrected the prize description to specify elliptic-function work."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed terminology for quintic equations, radicals, Abel–Ruffini, elliptic functions, Abelian groups and integrals, the Paris memoir, Academy Grand Prix, and biography terms across the full article."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared both display formulas across all 14 editions: the general quintic and Abel limit theorem match exactly. Checked the prose distinction that the Abel–Ruffini theorem rules out a general radical formula while individual quintics may still be solvable by radicals."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code sample or diagram is embedded in the article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All seven external URL targets match across all 14 editions and appear in body references, outside front matter. Checked the Abel Prize biography sources, Store norske leksikon, and MacTutor; the Abel Prize source supports the Paris memoir timeline, while official historical material identifies the 1830 award as recognizing work on elliptic functions."
+        }
+      },
+      "limitations": [
+        "Partial AI review only; the entire article has not been proofread line by line in all languages.",
+        "No native-speaker confirmation is recorded.",
+        "The other bibliography URLs and rendered production pages were not exhaustively checked."
+      ]
+    },
+    "post/abel/index.en.md": {
+      "source": "post/abel/index.md",
+      "translation": "post/abel/index.en.md",
+      "sourceHash": "1e7aca146dd6db6bf27f4d3d0eb474506261d917787c74d027133a64f221dcbd",
+      "translationHash": "ba222e0698a4a683abe919436f867eeb417896befae2413229e90d8026df9b63",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Full-scope AI content review of the Japanese source and all 13 translations, including metadata, every narrative section, both mathematical displays, and references. Corrected the Paris memoir timeline and clarified that Abel and Jacobi received the 1830 Grand Prix for work on elliptic functions, not for the Paris memoir alone. Moved the Abel Prize legacy link out of malformed YAML front matter into the reference list in all 14 editions; localized the Indonesian link label. Formula blocks and all seven external URL targets now match across editions.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared title, description, and all six narrative sections in this edition with the Japanese source. Checked the quintic theorem’s scope, Paris memoir timeline, 1830 prize attribution, Abel’s mathematical work, and final years. Corrected the prize description to specify elliptic-function work."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed terminology for quintic equations, radicals, Abel–Ruffini, elliptic functions, Abelian groups and integrals, the Paris memoir, Academy Grand Prix, and biography terms across the full article."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared both display formulas across all 14 editions: the general quintic and Abel limit theorem match exactly. Checked the prose distinction that the Abel–Ruffini theorem rules out a general radical formula while individual quintics may still be solvable by radicals."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code sample or diagram is embedded in the article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All seven external URL targets match across all 14 editions and appear in body references, outside front matter. Checked the Abel Prize biography sources, Store norske leksikon, and MacTutor; the Abel Prize source supports the Paris memoir timeline, while official historical material identifies the 1830 award as recognizing work on elliptic functions."
+        }
+      },
+      "limitations": [
+        "Partial AI review only; the entire article has not been proofread line by line in all languages.",
+        "No native-speaker confirmation is recorded.",
+        "The other bibliography URLs and rendered production pages were not exhaustively checked."
+      ]
+    },
+    "post/abel/index.es.md": {
+      "source": "post/abel/index.md",
+      "translation": "post/abel/index.es.md",
+      "sourceHash": "1e7aca146dd6db6bf27f4d3d0eb474506261d917787c74d027133a64f221dcbd",
+      "translationHash": "dbe3a49df7678cee8a443a4eab4e60aaf2c616698b233e80c2d1e41bd4afdb37",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Full-scope AI content review of the Japanese source and all 13 translations, including metadata, every narrative section, both mathematical displays, and references. Corrected the Paris memoir timeline and clarified that Abel and Jacobi received the 1830 Grand Prix for work on elliptic functions, not for the Paris memoir alone. Moved the Abel Prize legacy link out of malformed YAML front matter into the reference list in all 14 editions; localized the Indonesian link label. Formula blocks and all seven external URL targets now match across editions.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared title, description, and all six narrative sections in this edition with the Japanese source. Checked the quintic theorem’s scope, Paris memoir timeline, 1830 prize attribution, Abel’s mathematical work, and final years. Corrected the prize description to specify elliptic-function work."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed terminology for quintic equations, radicals, Abel–Ruffini, elliptic functions, Abelian groups and integrals, the Paris memoir, Academy Grand Prix, and biography terms across the full article."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared both display formulas across all 14 editions: the general quintic and Abel limit theorem match exactly. Checked the prose distinction that the Abel–Ruffini theorem rules out a general radical formula while individual quintics may still be solvable by radicals."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code sample or diagram is embedded in the article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All seven external URL targets match across all 14 editions and appear in body references, outside front matter. Checked the Abel Prize biography sources, Store norske leksikon, and MacTutor; the Abel Prize source supports the Paris memoir timeline, while official historical material identifies the 1830 award as recognizing work on elliptic functions."
+        }
+      },
+      "limitations": [
+        "Partial AI review only; the entire article has not been proofread line by line in all languages.",
+        "No native-speaker confirmation is recorded.",
+        "The other bibliography URLs and rendered production pages were not exhaustively checked."
+      ]
+    },
+    "post/abel/index.fr.md": {
+      "source": "post/abel/index.md",
+      "translation": "post/abel/index.fr.md",
+      "sourceHash": "1e7aca146dd6db6bf27f4d3d0eb474506261d917787c74d027133a64f221dcbd",
+      "translationHash": "157fe1ab2f85096020f3e6e5c160f8d99da57111b44fd4c90c56e7be946ecb9e",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Full-scope AI content review of the Japanese source and all 13 translations, including metadata, every narrative section, both mathematical displays, and references. Corrected the Paris memoir timeline and clarified that Abel and Jacobi received the 1830 Grand Prix for work on elliptic functions, not for the Paris memoir alone. Moved the Abel Prize legacy link out of malformed YAML front matter into the reference list in all 14 editions; localized the Indonesian link label. Formula blocks and all seven external URL targets now match across editions.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared title, description, and all six narrative sections in this edition with the Japanese source. Checked the quintic theorem’s scope, Paris memoir timeline, 1830 prize attribution, Abel’s mathematical work, and final years. Corrected the prize description to specify elliptic-function work."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed terminology for quintic equations, radicals, Abel–Ruffini, elliptic functions, Abelian groups and integrals, the Paris memoir, Academy Grand Prix, and biography terms across the full article."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared both display formulas across all 14 editions: the general quintic and Abel limit theorem match exactly. Checked the prose distinction that the Abel–Ruffini theorem rules out a general radical formula while individual quintics may still be solvable by radicals."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code sample or diagram is embedded in the article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All seven external URL targets match across all 14 editions and appear in body references, outside front matter. Checked the Abel Prize biography sources, Store norske leksikon, and MacTutor; the Abel Prize source supports the Paris memoir timeline, while official historical material identifies the 1830 award as recognizing work on elliptic functions."
+        }
+      },
+      "limitations": [
+        "Partial AI review only; the entire article has not been proofread line by line in all languages.",
+        "No native-speaker confirmation is recorded.",
+        "The other bibliography URLs and rendered production pages were not exhaustively checked."
+      ]
+    },
+    "post/abel/index.hi.md": {
+      "source": "post/abel/index.md",
+      "translation": "post/abel/index.hi.md",
+      "sourceHash": "1e7aca146dd6db6bf27f4d3d0eb474506261d917787c74d027133a64f221dcbd",
+      "translationHash": "a4ae09a6a8ddb213b1579fd367ac193d596775c4ec8bbd5b571af07cf01bc5ac",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Full-scope AI content review of the Japanese source and all 13 translations, including metadata, every narrative section, both mathematical displays, and references. Corrected the Paris memoir timeline and clarified that Abel and Jacobi received the 1830 Grand Prix for work on elliptic functions, not for the Paris memoir alone. Moved the Abel Prize legacy link out of malformed YAML front matter into the reference list in all 14 editions; localized the Indonesian link label. Formula blocks and all seven external URL targets now match across editions.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared title, description, and all six narrative sections in this edition with the Japanese source. Checked the quintic theorem’s scope, Paris memoir timeline, 1830 prize attribution, Abel’s mathematical work, and final years. Corrected the prize description to specify elliptic-function work."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed terminology for quintic equations, radicals, Abel–Ruffini, elliptic functions, Abelian groups and integrals, the Paris memoir, Academy Grand Prix, and biography terms across the full article."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared both display formulas across all 14 editions: the general quintic and Abel limit theorem match exactly. Checked the prose distinction that the Abel–Ruffini theorem rules out a general radical formula while individual quintics may still be solvable by radicals."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code sample or diagram is embedded in the article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All seven external URL targets match across all 14 editions and appear in body references, outside front matter. Checked the Abel Prize biography sources, Store norske leksikon, and MacTutor; the Abel Prize source supports the Paris memoir timeline, while official historical material identifies the 1830 award as recognizing work on elliptic functions."
+        }
+      },
+      "limitations": [
+        "Partial AI review only; the entire article has not been proofread line by line in all languages.",
+        "No native-speaker confirmation is recorded.",
+        "The other bibliography URLs and rendered production pages were not exhaustively checked."
+      ]
+    },
+    "post/abel/index.id.md": {
+      "source": "post/abel/index.md",
+      "translation": "post/abel/index.id.md",
+      "sourceHash": "1e7aca146dd6db6bf27f4d3d0eb474506261d917787c74d027133a64f221dcbd",
+      "translationHash": "2457344e7da6e261fcf8c7e7701a2109172df53efa0dd4254fe2057969b3b697",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Full-scope AI content review of the Japanese source and all 13 translations, including metadata, every narrative section, both mathematical displays, and references. Corrected the Paris memoir timeline and clarified that Abel and Jacobi received the 1830 Grand Prix for work on elliptic functions, not for the Paris memoir alone. Moved the Abel Prize legacy link out of malformed YAML front matter into the reference list in all 14 editions; localized the Indonesian link label. Formula blocks and all seven external URL targets now match across editions.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared title, description, and all six narrative sections in this edition with the Japanese source. Checked the quintic theorem’s scope, Paris memoir timeline, 1830 prize attribution, Abel’s mathematical work, and final years. Corrected the prize description to specify elliptic-function work."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed terminology for quintic equations, radicals, Abel–Ruffini, elliptic functions, Abelian groups and integrals, the Paris memoir, Academy Grand Prix, and biography terms across the full article."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared both display formulas across all 14 editions: the general quintic and Abel limit theorem match exactly. Checked the prose distinction that the Abel–Ruffini theorem rules out a general radical formula while individual quintics may still be solvable by radicals."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code sample or diagram is embedded in the article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All seven external URL targets match across all 14 editions and appear in body references, outside front matter. Checked the Abel Prize biography sources, Store norske leksikon, and MacTutor; the Abel Prize source supports the Paris memoir timeline, while official historical material identifies the 1830 award as recognizing work on elliptic functions."
+        }
+      },
+      "limitations": [
+        "Partial AI review only; the entire article has not been proofread line by line in all languages.",
+        "No native-speaker confirmation is recorded.",
+        "The other bibliography URLs and rendered production pages were not exhaustively checked."
+      ]
+    },
+    "post/abel/index.ko.md": {
+      "source": "post/abel/index.md",
+      "translation": "post/abel/index.ko.md",
+      "sourceHash": "1e7aca146dd6db6bf27f4d3d0eb474506261d917787c74d027133a64f221dcbd",
+      "translationHash": "e955d4da77a839be4971b2160d5c07d6ea78950ad54611c74af76c046ed129d1",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Full-scope AI content review of the Japanese source and all 13 translations, including metadata, every narrative section, both mathematical displays, and references. Corrected the Paris memoir timeline and clarified that Abel and Jacobi received the 1830 Grand Prix for work on elliptic functions, not for the Paris memoir alone. Moved the Abel Prize legacy link out of malformed YAML front matter into the reference list in all 14 editions; localized the Indonesian link label. Formula blocks and all seven external URL targets now match across editions.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared title, description, and all six narrative sections in this edition with the Japanese source. Checked the quintic theorem’s scope, Paris memoir timeline, 1830 prize attribution, Abel’s mathematical work, and final years. Corrected the prize description to specify elliptic-function work."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed terminology for quintic equations, radicals, Abel–Ruffini, elliptic functions, Abelian groups and integrals, the Paris memoir, Academy Grand Prix, and biography terms across the full article."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared both display formulas across all 14 editions: the general quintic and Abel limit theorem match exactly. Checked the prose distinction that the Abel–Ruffini theorem rules out a general radical formula while individual quintics may still be solvable by radicals."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code sample or diagram is embedded in the article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All seven external URL targets match across all 14 editions and appear in body references, outside front matter. Checked the Abel Prize biography sources, Store norske leksikon, and MacTutor; the Abel Prize source supports the Paris memoir timeline, while official historical material identifies the 1830 award as recognizing work on elliptic functions."
+        }
+      },
+      "limitations": [
+        "Partial AI review only; the entire article has not been proofread line by line in all languages.",
+        "No native-speaker confirmation is recorded.",
+        "The other bibliography URLs and rendered production pages were not exhaustively checked."
+      ]
+    },
+    "post/abel/index.pt.md": {
+      "source": "post/abel/index.md",
+      "translation": "post/abel/index.pt.md",
+      "sourceHash": "1e7aca146dd6db6bf27f4d3d0eb474506261d917787c74d027133a64f221dcbd",
+      "translationHash": "498e51f30260b7b3d565da670621fb46b190c0c33b793f3d6f0e1531daa897b2",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Full-scope AI content review of the Japanese source and all 13 translations, including metadata, every narrative section, both mathematical displays, and references. Corrected the Paris memoir timeline and clarified that Abel and Jacobi received the 1830 Grand Prix for work on elliptic functions, not for the Paris memoir alone. Moved the Abel Prize legacy link out of malformed YAML front matter into the reference list in all 14 editions; localized the Indonesian link label. Formula blocks and all seven external URL targets now match across editions.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared title, description, and all six narrative sections in this edition with the Japanese source. Checked the quintic theorem’s scope, Paris memoir timeline, 1830 prize attribution, Abel’s mathematical work, and final years. Corrected the prize description to specify elliptic-function work."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed terminology for quintic equations, radicals, Abel–Ruffini, elliptic functions, Abelian groups and integrals, the Paris memoir, Academy Grand Prix, and biography terms across the full article."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared both display formulas across all 14 editions: the general quintic and Abel limit theorem match exactly. Checked the prose distinction that the Abel–Ruffini theorem rules out a general radical formula while individual quintics may still be solvable by radicals."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code sample or diagram is embedded in the article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All seven external URL targets match across all 14 editions and appear in body references, outside front matter. Checked the Abel Prize biography sources, Store norske leksikon, and MacTutor; the Abel Prize source supports the Paris memoir timeline, while official historical material identifies the 1830 award as recognizing work on elliptic functions."
+        }
+      },
+      "limitations": [
+        "Partial AI review only; the entire article has not been proofread line by line in all languages.",
+        "No native-speaker confirmation is recorded.",
+        "The other bibliography URLs and rendered production pages were not exhaustively checked."
+      ]
+    },
+    "post/abel/index.ru.md": {
+      "source": "post/abel/index.md",
+      "translation": "post/abel/index.ru.md",
+      "sourceHash": "1e7aca146dd6db6bf27f4d3d0eb474506261d917787c74d027133a64f221dcbd",
+      "translationHash": "debbe126ff11b6d61ec53961bc405e1277e6b21edb41a8c5aa870c7e6053d32b",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Full-scope AI content review of the Japanese source and all 13 translations, including metadata, every narrative section, both mathematical displays, and references. Corrected the Paris memoir timeline and clarified that Abel and Jacobi received the 1830 Grand Prix for work on elliptic functions, not for the Paris memoir alone. Moved the Abel Prize legacy link out of malformed YAML front matter into the reference list in all 14 editions; localized the Indonesian link label. Formula blocks and all seven external URL targets now match across editions.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared title, description, and all six narrative sections in this edition with the Japanese source. Checked the quintic theorem’s scope, Paris memoir timeline, 1830 prize attribution, Abel’s mathematical work, and final years. Corrected the prize description to specify elliptic-function work."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed terminology for quintic equations, radicals, Abel–Ruffini, elliptic functions, Abelian groups and integrals, the Paris memoir, Academy Grand Prix, and biography terms across the full article."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared both display formulas across all 14 editions: the general quintic and Abel limit theorem match exactly. Checked the prose distinction that the Abel–Ruffini theorem rules out a general radical formula while individual quintics may still be solvable by radicals."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code sample or diagram is embedded in the article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All seven external URL targets match across all 14 editions and appear in body references, outside front matter. Checked the Abel Prize biography sources, Store norske leksikon, and MacTutor; the Abel Prize source supports the Paris memoir timeline, while official historical material identifies the 1830 award as recognizing work on elliptic functions."
+        }
+      },
+      "limitations": [
+        "Partial AI review only; the entire article has not been proofread line by line in all languages.",
+        "No native-speaker confirmation is recorded.",
+        "The other bibliography URLs and rendered production pages were not exhaustively checked."
+      ]
+    },
+    "post/abel/index.th.md": {
+      "source": "post/abel/index.md",
+      "translation": "post/abel/index.th.md",
+      "sourceHash": "1e7aca146dd6db6bf27f4d3d0eb474506261d917787c74d027133a64f221dcbd",
+      "translationHash": "ea2e8eb2bbf8c20779294d499a66ffc9e6d76acb3a737d23f32ebaf26586e493",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Full-scope AI content review of the Japanese source and all 13 translations, including metadata, every narrative section, both mathematical displays, and references. Corrected the Paris memoir timeline and clarified that Abel and Jacobi received the 1830 Grand Prix for work on elliptic functions, not for the Paris memoir alone. Moved the Abel Prize legacy link out of malformed YAML front matter into the reference list in all 14 editions; localized the Indonesian link label. Formula blocks and all seven external URL targets now match across editions.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared title, description, and all six narrative sections in this edition with the Japanese source. Checked the quintic theorem’s scope, Paris memoir timeline, 1830 prize attribution, Abel’s mathematical work, and final years. Corrected the prize description to specify elliptic-function work."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed terminology for quintic equations, radicals, Abel–Ruffini, elliptic functions, Abelian groups and integrals, the Paris memoir, Academy Grand Prix, and biography terms across the full article."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared both display formulas across all 14 editions: the general quintic and Abel limit theorem match exactly. Checked the prose distinction that the Abel–Ruffini theorem rules out a general radical formula while individual quintics may still be solvable by radicals."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code sample or diagram is embedded in the article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All seven external URL targets match across all 14 editions and appear in body references, outside front matter. Checked the Abel Prize biography sources, Store norske leksikon, and MacTutor; the Abel Prize source supports the Paris memoir timeline, while official historical material identifies the 1830 award as recognizing work on elliptic functions."
+        }
+      },
+      "limitations": [
+        "Partial AI review only; the entire article has not been proofread line by line in all languages.",
+        "No native-speaker confirmation is recorded.",
+        "The other bibliography URLs and rendered production pages were not exhaustively checked."
+      ]
+    },
+    "post/abel/index.zh-cn.md": {
+      "source": "post/abel/index.md",
+      "translation": "post/abel/index.zh-cn.md",
+      "sourceHash": "1e7aca146dd6db6bf27f4d3d0eb474506261d917787c74d027133a64f221dcbd",
+      "translationHash": "c9aed89e08645f73b68fcb98b40ea29b60c1f86cdc9ded65088d8980666ee5ac",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Full-scope AI content review of the Japanese source and all 13 translations, including metadata, every narrative section, both mathematical displays, and references. Corrected the Paris memoir timeline and clarified that Abel and Jacobi received the 1830 Grand Prix for work on elliptic functions, not for the Paris memoir alone. Moved the Abel Prize legacy link out of malformed YAML front matter into the reference list in all 14 editions; localized the Indonesian link label. Formula blocks and all seven external URL targets now match across editions.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared title, description, and all six narrative sections in this edition with the Japanese source. Checked the quintic theorem’s scope, Paris memoir timeline, 1830 prize attribution, Abel’s mathematical work, and final years. Corrected the prize description to specify elliptic-function work."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed terminology for quintic equations, radicals, Abel–Ruffini, elliptic functions, Abelian groups and integrals, the Paris memoir, Academy Grand Prix, and biography terms across the full article."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared both display formulas across all 14 editions: the general quintic and Abel limit theorem match exactly. Checked the prose distinction that the Abel–Ruffini theorem rules out a general radical formula while individual quintics may still be solvable by radicals."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code sample or diagram is embedded in the article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All seven external URL targets match across all 14 editions and appear in body references, outside front matter. Checked the Abel Prize biography sources, Store norske leksikon, and MacTutor; the Abel Prize source supports the Paris memoir timeline, while official historical material identifies the 1830 award as recognizing work on elliptic functions."
+        }
+      },
+      "limitations": [
+        "Partial AI review only; the entire article has not been proofread line by line in all languages.",
+        "No native-speaker confirmation is recorded.",
+        "The other bibliography URLs and rendered production pages were not exhaustively checked."
+      ]
+    },
+    "post/abel/index.zh-tw.md": {
+      "source": "post/abel/index.md",
+      "translation": "post/abel/index.zh-tw.md",
+      "sourceHash": "1e7aca146dd6db6bf27f4d3d0eb474506261d917787c74d027133a64f221dcbd",
+      "translationHash": "a858a3fecbe49df09cea6105dfa3008e6d360b45d0aa100fbf48a4a97282a624",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Full-scope AI content review of the Japanese source and all 13 translations, including metadata, every narrative section, both mathematical displays, and references. Corrected the Paris memoir timeline and clarified that Abel and Jacobi received the 1830 Grand Prix for work on elliptic functions, not for the Paris memoir alone. Moved the Abel Prize legacy link out of malformed YAML front matter into the reference list in all 14 editions; localized the Indonesian link label. Formula blocks and all seven external URL targets now match across editions.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared title, description, and all six narrative sections in this edition with the Japanese source. Checked the quintic theorem’s scope, Paris memoir timeline, 1830 prize attribution, Abel’s mathematical work, and final years. Corrected the prize description to specify elliptic-function work."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed terminology for quintic equations, radicals, Abel–Ruffini, elliptic functions, Abelian groups and integrals, the Paris memoir, Academy Grand Prix, and biography terms across the full article."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared both display formulas across all 14 editions: the general quintic and Abel limit theorem match exactly. Checked the prose distinction that the Abel–Ruffini theorem rules out a general radical formula while individual quintics may still be solvable by radicals."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code sample or diagram is embedded in the article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All seven external URL targets match across all 14 editions and appear in body references, outside front matter. Checked the Abel Prize biography sources, Store norske leksikon, and MacTutor; the Abel Prize source supports the Paris memoir timeline, while official historical material identifies the 1830 award as recognizing work on elliptic functions."
+        }
+      },
+      "limitations": [
+        "AI content review only; no human native-speaker confirmation or independent mathematical peer review is recorded.",
+        "A Hugo render/build and live-page verification after these latest edits remain outstanding."
+      ]
+    }
+  }
+}

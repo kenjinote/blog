@@ -6,7 +6,7 @@ image: "eyecatch.jpg"
 categories: ["mathematics", "biography"]
 tags: ["Abel", "Aljabar", "Sejarah", "Matematika"]
 date: "2026-09-20T19:20:00+09:00"
-lastmod: "2026-11-24T00:00:00+09:00"
+lastmod: "2026-12-28T00:00:00+09:00"
 ---
 # Niels Henrik Abel: kehidupan dan kontribusi matematis
 
@@ -28,13 +28,13 @@ Pada 1825, Abel berangkat untuk belajar di Eropa dengan beasiswa pemerintah. Ia 
 
 ## Memoar Paris dan pengakuan yang terlambat
 
-Pada 1826, Abel mengirim memoar besar tentang integral fungsi aljabar ke Akademi Ilmu Pengetahuan Prancis di Paris. Augustin-Louis Cauchy dan Adrien-Marie Legendre ditunjuk sebagai penilai, tetapi pemeriksaan dan penemuan kembali naskah tertunda. Naskah ditemukan setelah Abel wafat dan dicetak pada 1841. Akademi memberi memoar itu penghargaan pada 1830. Sumber yang tersedia tidak membuktikan bahwa keterlambatan tersebut disengaja.
+Pada 1826, Abel mengirim memoar panjang tentang integral fungsi aljabar ke Akademi Ilmu Pengetahuan Prancis di Paris. Augustin-Louis Cauchy dan Adrien-Marie Legendre ditunjuk sebagai penilai. Naskah itu ditemukan di Paris pada 1829, tetapi kemudian hilang lagi; setelah ditemukan kembali, naskah tersebut dicetak dalam jurnal Akademi pada 1841. Pada 1830, Akademi menganugerahkan Grand Prix kepada Abel dan Jacobi atas karya mereka tentang fungsi eliptik, bukan kepada memoar itu saja. Sumber yang tersedia tidak membuktikan bahwa keterlambatan tersebut merupakan penghalangan yang disengaja.
 
 ## Karya matematika lainnya
 
 Abel juga memberi kontribusi penting pada fungsi eliptik, deret tak hingga, dan persamaan aljabar. “Grup Abelian” adalah sebutan yang muncul kemudian untuk grup dengan operasi komutatif. Riset Abel juga membantu membentuk teori integral dan fungsi Abelian. Teorema limit Abel menyatakan bahwa jika deret $\sum_{n=0}^{\infty}a_n$ konvergen, maka
 
-$$ \lim_{r\to1^-}\sum_{n=0}^{\infty}a_n r^n=\sum_{n=0}^{\infty}a_n. $$
+$$ \lim_{r\to1^-}\sum_{n=0}^{\infty}a_n r^n=\sum_{n=0}^{\infty}a_n $$
 
 ## Kembali ke Norwegia dan tahun-tahun terakhir
 
@@ -48,3 +48,5 @@ Abel kembali ke Norwegia pada 1827 dan terus meneliti sambil menghidupi diri den
 - [Abel Prize: tahun-tahun terakhir](https://abelprize.no/page/biography-niels-henrik-abel-his-last-years)
 - [Store norske leksikon: Niels Henrik Abel](https://snl.no/Niels_Henrik_Abel)
 - [MacTutor: Niels Abel](https://mathshistory.st-andrews.ac.uk/Biographies/Abel/)
+
+- [Hadiah Abel: Warisan Abel](https://abelprize.no/page/biography-niels-henrik-abel-legacy-abel)
