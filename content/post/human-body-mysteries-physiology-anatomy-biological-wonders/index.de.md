@@ -217,28 +217,29 @@ Tregs sind eine Foxp3-exprimierende T-Zell-Population und tragen zur peripheren 
 
 ## 4. DNA, Genom und Epigenetik: Statischer Code und dynamischer Lebensausdruck
 
-### 4.1 Die 3 Milliarden Basenpaare des menschlichen Genoms
+### 4.1 Rund 3 Milliarden Basenpaare im menschlichen Genom
 
-Jede kernhaltige Zelle des menschlichen Körpers birgt etwa 3 Milliarden Basenpaare genomischer DNA von jedem Elternteil (insgesamt 6 Milliarden Basenpaare im diploiden Chromosomensatz). Zieht man die DNA einer einzelnen Zelle zu einem Faden aus, misst sie rund 2 Meter. Verknüpft man die DNA aller 37 Billionen Körperzellen zu einem einzigen Strang, ergibt sich eine astronomische Länge von etwa 70 Milliarden Kilometern – genug, um die Strecke von der Erde zur Sonne hunderte Male hin und zurück zu überbrücken.
+Ein haploider Satz des menschlichen Kerngenoms umfasst etwa 3 Milliarden Basenpaare. Eine typische diploide kernhaltige Körperzelle besitzt zwei Sätze, insgesamt etwa 6 Milliarden Basenpaare. Häufig wird geschätzt, dass die DNA im Zellkern ausgestreckt ungefähr 2 Meter lang wäre; die Menge variiert jedoch je nach Zelltyp und Chromosomenkopienzahl. Diese Länge mit der Gesamtzahl aller Körperzellen zu multiplizieren, ist nicht sinnvoll: Viele Zellen, darunter rote Blutkörperchen, haben keinen Zellkern, und die DNA-Menge ist nicht in jeder Zelle gleich.
 
 ```
-[Zusammensetzung und Landschaft des menschlichen Genoms]
+[Überblick über das menschliche Kerngenom]
 
-Gesamtes Humangenom (ca. 3,0 x 10^9 Basenpaare, 100%)
-  ├─ Proteincodierende Exons: Lediglich ca. 1,5% (ca. 20.000 Gene)
-  └─ Nicht-codierende DNA (früher fälschlich als "Junk-DNA" bezeichnet): ca. 98,5%
-       ├─ Introns (nicht-codierende Sequenzen innerhalb von Genen)
-       ├─ Repetitive Sequenzen (Transposon-Fossilien, LINEs, SINEs)
-       ├─ Regulatorische Regionen (Promotoren, Enhancer, Silencer, Isolatoren)
-       └─ Nicht-codierende RNAs (miRNAs, lncRNAs: epigenetische Schaltmoleküle)
+Ein haploider Satz: etwa 3 Milliarden Basenpaare
+Typische diploide Zelle: etwa 6 Milliarden Basenpaare
+  ├─ Exom (protein-codierende Exons): etwa 1,5 % des Genoms
+  └─ Nicht-codierende DNA: etwa 98,5 %
+       ├─ Introns
+       ├─ Wiederholungssequenzen
+       ├─ an der Genregulation beteiligte Sequenzen
+       └─ unter anderem RNA-bildende Bereiche
+
+Protein-codierende Gene des Menschen: etwa 20.000 (Schätzung abhängig von Definition und Annotation)
+Hinweis: Diese Kategorien schließen sich nicht gegenseitig aus. Für einen Teil der nicht-codierenden DNA sind Funktionen bekannt; für viele Bereiche ist keine Funktion gesichert.
 ```
 
-Hinweis: Diese Beispiele können sich überschneiden (regulatorische Sequenzen können etwa in Introns liegen) und bilden daher keine disjunkten Prozentanteile.
+Das Exom umfasst alle Exons und macht etwa 1,5 % des Genoms aus. Für das menschliche Genom werden ungefähr 20.000 protein-codierende Gene geschätzt; Definitionen und Annotationen können diese Zahl verändern. Die Zahl der Gene allein erklärt die biologische Komplexität nicht. Alternatives Spleißen kann aus einem Gen unterschiedliche RNA- und Proteinisoformen entstehen lassen; auch vielfältige Mechanismen der Genregulation tragen dazu bei. Allerdings ist nicht jede nicht-codierende DNA regulatorisch, und diese Mechanismen allein erklären die Komplexität eines Organismus nicht.
 
-
-Das 2003 vollendete Humangenomprojekt offenbarte ein frappierendes Ergebnis: Der Mensch besitzt lediglich rund 20.000 proteincodierende Gene – kaum mehr als der Fadenwurm (*Caenorhabditis elegans*, ca. 20.000 Gene) und nur unwesentlich mehr als die Fruchtfliege (*Drosophila*, ca. 14.000 Gene).
-
-Die enorme Komplexität des Menschen entspringt dem **alternativen Spleißen**, durch das aus einer einzigen Prä-mRNA eine Vielzahl funktionell unterschiedlicher Proteinisoformen erzeugt werden kann, sowie dem gigantischen regulatorischen Netzwerk der nicht-codierenden DNA, das wie ein hochdifferenzierter biologischer Prozessor bestimmt, wann, wo und in welchem Maße Gene abgelesen werden.
+Quellen: <https://www.genome.gov/about-genomics/fact-sheets/Deoxyribonucleic-Acid-Fact-Sheet>; <https://www.genome.gov/genetics-glossary/Exome>; <https://www.genome.gov/genetics-glossary/Non-Coding-DNA>.
 
 ### 4.2 Epigenetik: Wie Zellschicksale ohne Veränderung der DNA-Sequenz besiegelt werden
 

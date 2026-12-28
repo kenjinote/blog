@@ -220,28 +220,29 @@ As Treg são uma população de células T que expressa Foxp3 e ajuda a manter a
 
 ## 4. DNA, genoma e epigenética: Código estático e plasticidade da expressão viva
 
-### 4.1 O panorama dos 3 bilhões de pares de bases do genoma humano
+### 4.1 Cerca de 3 Bilhões de Pares de Bases no Genoma Humano
 
-Cada célula somática nucleada do organismo resguarda aproximadamente 3 bilhões de pares de bases de DNA herdados de cada genitor (totalizando 6 bilhões de pares de bases em células diploides). Se a dupla hélice de uma única célula fosse desenrolada, ela mediria cerca de 2 metros. Unindo em um único filamento o DNA de todas as 37 trilhões de células humanas, obteríamos 70 bilhões de quilômetros — distância suficiente para cobrir centenas de viagens de ida e volta entre a Terra e o Sol.
+Um conjunto haploide do genoma nuclear humano contém cerca de 3 bilhões de pares de bases. Uma célula somática nucleada diploide típica tem dois conjuntos, totalizando cerca de 6 bilhões de pares de bases. Estima-se com frequência que o DNA de um núcleo celular teria aproximadamente 2 metros se fosse desenrolado, mas a quantidade varia conforme o tipo de célula e o número de cópias cromossômicas. Não é adequado multiplicar esse comprimento pelo número total de células do corpo: muitas células, inclusive as hemácias, não têm núcleo, e a quantidade de DNA não é igual em todas as células.
 
 ```
-[Composição e arquitetura do genoma humano]
+[Visão geral do genoma nuclear humano]
 
-Genoma humano completo (~3,0 x 10^9 pares de bases, 100%)
-  ├─ Éxons codificadores de proteínas: Apenas ~1,5% (~20.000 genes)
-  └─ DNA não codificante (outrora apelidado erroneamente de «DNA lixo»): ~98,5%
-       ├─ Íntrons (sequências intercaladas não traduzidas nos genes)
-       ├─ Sequências repetitivas (fósseis de transposons, LINEs, SINEs)
-       ├─ Elementos reguladores (promotores, acentuadores, silenciadores)
-       └─ RNAs não codificantes (miRNAs, lncRNAs: mestres da regulação epigenética)
+Um conjunto haploide: cerca de 3 bilhões de pares de bases
+Célula diploide típica: cerca de 6 bilhões de pares de bases
+  ├─ Exoma (éxons codificadores de proteínas): cerca de 1,5% do genoma
+  └─ DNA não codificador: cerca de 98,5%
+       ├─ Íntrons
+       ├─ Sequências repetitivas
+       ├─ Sequências envolvidas na regulação gênica
+       └─ Regiões que produzem RNA, entre outras
+
+Genes humanos codificadores de proteínas: cerca de 20.000 (estimativa dependente de definições e anotação)
+Nota: Essas categorias não são mutuamente exclusivas. Algumas funções do DNA não codificador são conhecidas; muitas regiões não têm função estabelecida.
 ```
 
-Nota: Estes exemplos podem se sobrepor (por exemplo, sequências reguladoras podem estar dentro de íntrons), portanto não são parcelas mutuamente exclusivas de uma divisão percentual.
+O exoma é o conjunto de todos os éxons e corresponde a cerca de 1,5% do genoma. Estima-se que o genoma humano tenha aproximadamente 20.000 genes codificadores de proteínas, mas a contagem pode variar conforme as definições e a anotação. A quantidade de genes, por si só, não explica a complexidade biológica. O splicing alternativo é um dos processos que podem gerar diferentes isoformas de RNA e proteínas a partir de um gene; diversos mecanismos de regulação gênica também contribuem. No entanto, nem todo DNA não codificador tem função reguladora, e esses mecanismos, por si só, não explicam a complexidade de um organismo.
 
-
-A conclusão do Projeto Genoma Humano em 2003 expôs um paradoxo: a contagem global de genes codificadores de proteínas em nossa espécie gira em torno de modestos 20.000 — valor praticamente igual ao do verme nematódeo microscópico (*Caenorhabditis elegans*, ~20.000 genes) e pouco superior ao da mosca-da-fruta (*Drosophila*, ~14.000 genes).
-
-A extraordinária complexidade da fisiologia humana decorre do **splicing alternativo** — em que um único transcrito de pré-mRNA é montado em múltiplas isoformas de proteínas distintas — e da colossal rede de controle abrigada nos 98,5% de DNA não codificante, que atua como um imenso computador genômico determinando quando, onde e em que intensidade cada gene deve se expressar.
+Referências: <https://www.genome.gov/about-genomics/fact-sheets/Deoxyribonucleic-Acid-Fact-Sheet>; <https://www.genome.gov/genetics-glossary/Exome>; <https://www.genome.gov/genetics-glossary/Non-Coding-DNA>.
 
 ### 4.2 Epigenética: Como o destino celular se define sem alterar a sequência de DNA
 

@@ -210,28 +210,29 @@ Tregs are a Foxp3-expressing T-cell population that helps maintain peripheral im
 
 ## 4. DNA, the Genome, and Epigenetics: Static Code and Dynamic Life Expression
 
-### 4.1 The 3-Billion Base Pair Landscape of the Human Genome
+### 4.1 About 3 Billion Base Pairs in the Human Genome
 
-Every nucleated somatic cell in the human body houses approximately 3 billion base pairs of genomic DNA inherited from each parent (totaling 6 billion base pairs in diploid cells). If uncoiled and stretched end-to-end, the DNA inside a single microscopic cell nucleus measures approximately 2 meters in length. Threading together the DNA from all 37 trillion cells across the entire human body would yield an astronomical strand roughly 70 billion kilometers long—capable of spanning the distance between the Earth and the Sun hundreds of times.
+One haploid set of the human nuclear genome contains about 3 billion base pairs. A typical diploid nucleated somatic cell has two sets, about 6 billion base pairs in total. A common estimate is that the DNA in one cell nucleus would extend to roughly 2 meters if uncoiled, though the amount varies by cell type and chromosome copy number. Multiplying this length by the total number of cells in the body is not appropriate: many cells, including red blood cells, lack nuclei, and DNA content is not identical in every cell.
 
 ```
-[Composition and Genomic Landscape of the Human Genome]
+[Overview of the Human Nuclear Genome]
 
-Total Human Genome (~3.0 x 10^9 base pairs, 100%)
-  ├─ Protein-coding exons: A mere ~1.5% (~20,000 distinct genes)
-  └─ Non-coding DNA (historically mischaracterized as "junk DNA"): ~98.5%
-       ├─ Introns (non-coding intervening sequences within genes)
-       ├─ Repetitive sequences (transposon fossils, LINEs, SINEs, retrotransposons)
-       ├─ Regulatory elements (promoters, enhancers, silencers, insulators)
-       └─ Non-coding RNAs (miRNAs, lncRNAs, circRNAs, snRNAs: master epigenetic regulators)
+One haploid set: about 3 billion base pairs
+Typical diploid cell: about 6 billion base pairs
+  ├─ Exome (protein-coding exons): about 1.5% of the genome
+  └─ Non-coding DNA: about 98.5%
+       ├─ Introns
+       ├─ Repetitive sequences
+       ├─ Sequences involved in gene regulation
+       └─ Regions that produce RNA, among others
+
+Human protein-coding genes: about 20,000 (an estimate that depends on definitions and annotation)
+Note: These categories are not mutually exclusive. Some non-coding DNA has known functions; much remains without an established function.
 ```
 
-Note: These examples can overlap (for example, regulatory sequences can lie within introns), so they are not mutually exclusive parts of a percentage breakdown.
+The exome is the set of all exons and accounts for about 1.5% of the genome. The human genome is estimated to contain about 20,000 protein-coding genes, though definitions and annotation can change the count. Gene number alone does not explain biological complexity. Alternative splicing is one process that can produce different RNA and protein isoforms from a gene, and varied gene-regulatory mechanisms also contribute. However, not all non-coding DNA is regulatory, and these mechanisms alone do not account for organismal complexity.
 
-
-The completion of the Human Genome Project in 2003 revealed an astonishing biological paradox: the total number of protein-coding genes in the human genome is only about 20,000—virtually identical to the microscopic nematode roundworm (*Caenorhabditis elegans*, ~20,000 genes) and only marginally greater than the common fruit fly (*Drosophila melanogaster*, ~14,000 genes).
-
-How does human morphological and cognitive complexity arise from a gene count scarcely larger than that of a 1-millimeter worm? The answer lies in **alternative splicing**—whereby a single pre-mRNA transcript is spliced into multiple divergent protein isoforms—and in the vast regulatory architecture encompassing the 98.5% non-coding genome, which functions as an immensely complex genetic computer regulating when, where, and to what degree each gene is expressed.
+References: <https://www.genome.gov/about-genomics/fact-sheets/Deoxyribonucleic-Acid-Fact-Sheet>; <https://www.genome.gov/genetics-glossary/Exome>; <https://www.genome.gov/genetics-glossary/Non-Coding-DNA>.
 
 ### 4.2 Epigenetics: Mechanisms Deciding Cellular Fate Without Altering DNA Sequence
 

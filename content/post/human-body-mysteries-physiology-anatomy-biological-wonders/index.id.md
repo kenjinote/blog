@@ -207,28 +207,29 @@ Treg adalah populasi sel T yang mengekspresikan Foxp3 dan membantu menjaga toler
 
 ## 4. DNA, Genom, dan Epigenetika: Kode Statis dan Ekspresi Kehidupan Dinamis
 
-### 4.1 Lanskap 3 Miliar Pasangan Basa Genom Manusia
+### 4.1 Sekitar 3 Miliar Pasang Basa dalam Genom Manusia
 
-Setiap sel bernukleus di dalam tubuh manusia memuat genom diploid yang diwarisi dari ayah dan ibu, terdiri dari sekitar 3 miliar pasangan basa (total 6 miliar pasangan basa). Jika rantai DNA dari satu nukleus sel direntangkan secara lurus, panjang fisiknya mencapai sekitar 2 meter. Bila seluruh DNA dari 37 triliun sel tubuh disambungkan ujung ke ujung, panjangnya mencapai sekitar 70 miliar kilometer—jarak yang cukup untuk bolak-balik antara Bumi dan Matahari ratusan kali.
+Satu set haploid genom inti manusia berisi sekitar 3 miliar pasang basa. Sel somatik berinti yang biasanya diploid memiliki dua set, total sekitar 6 miliar pasang basa. DNA dalam satu inti sel diperkirakan dapat mencapai sekitar 2 meter jika diurai dan direntangkan, tetapi jumlahnya bervariasi menurut jenis sel dan jumlah salinan kromosom. Panjang ini tidak tepat dikalikan dengan jumlah seluruh sel tubuh: banyak sel, termasuk sel darah merah, tidak memiliki inti, dan kandungan DNA tidak sama pada setiap sel.
 
 ```
-【Komposisi Lanskap Urutan Genom Manusia】
+[Gambaran umum genom inti manusia]
 
-Total Genom Manusia (~3 Miliar Pasangan Basa, 100%)
-  ├─ Daerah Ekson Pengode Protein: Hanya "~1,5%" (~20.000 gen fungsional)
-  └─ DNA Non-Pengode (Dahulu keliru disebut sebagai "Junk DNA"): ~98,5%
-       ├─ Intron (Sekuen non-translasi di dalam gen)
-       ├─ Sekuen Berulang (Transposon, LINE, SINE, Retrotransposon)
-       ├─ Elemen Regulator Cis (Promotor, Enhancer, Silencer, Insulator)
-       └─ RNA Non-Pengode (Gen pengendali ekspresi: miRNA, lncRNA, circRNA)
+Satu set haploid: sekitar 3 miliar pasang basa
+Sel diploid tipikal: sekitar 6 miliar pasang basa
+  ├─ Eksom (ekson pengode protein): sekitar 1,5% genom
+  └─ DNA nonpengode: sekitar 98,5%
+       ├─ Intron
+       ├─ Sekuens berulang
+       ├─ Sekuens yang terlibat dalam regulasi gen
+       └─ Wilayah penghasil RNA, antara lain
+
+Gen pengode protein manusia: sekitar 20.000 (perkiraan bergantung pada definisi dan anotasi)
+Catatan: kategori ini tidak saling eksklusif. Sebagian DNA nonpengode diketahui memiliki fungsi; banyak wilayah lain belum memiliki fungsi yang mapan.
 ```
 
-Catatan: Contoh-contoh ini dapat saling tumpang tindih (misalnya, sekuen regulator dapat berada di dalam intron), sehingga bukan bagian-bagian yang saling terpisah dalam suatu perincian persentase.
+Eksom adalah kumpulan semua ekson dan mencakup sekitar 1,5% genom. Genom manusia diperkirakan memiliki sekitar 20.000 gen pengode protein, tetapi jumlahnya dapat berubah menurut definisi dan anotasi. Jumlah gen saja tidak menjelaskan kompleksitas biologis. Penyambungan alternatif adalah salah satu proses yang dapat menghasilkan berbagai isoform RNA dan protein dari satu gen; beragam mekanisme pengaturan ekspresi gen juga berkontribusi. Namun, tidak semua DNA nonpengode berfungsi sebagai pengatur, dan mekanisme tersebut saja tidak menjelaskan kompleksitas organisme.
 
-
-Proyek Genom Manusia (Human Genome Project) yang rampung pada tahun 2003 menyingkapkan fakta mencengangkan: jumlah gen pengode protein manusia hanya sekitar 20.000, jumlah yang hampir sama dengan cacing gilig nematoda sederhana (*C. elegans*, ~20.000 gen) dan tidak jauh melampaui lalat buah (~14.000 gen).
-
-Bagaimana manusia mencapai bentuk morfologi yang begitu agung dan kecerdasan intelektual yang tinggi dengan jumlah gen yang setara dengan cacing? Jawabannya terletak pada **"Splicing Alternatif (Alternative Splicing)"** yang memungkinkan satu gen memproduksi berbagai isoform protein berbeda, serta jaringan regulasi ekspresi berlapis-lapis dalam ruang dan waktu yang diatur oleh 98,5% wilayah DNA non-pengode.
+Referensi: <https://www.genome.gov/about-genomics/fact-sheets/Deoxyribonucleic-Acid-Fact-Sheet>; <https://www.genome.gov/genetics-glossary/Exome>; <https://www.genome.gov/genetics-glossary/Non-Coding-DNA>.
 
 ### 4.2 Epigenetika: Mekanisme Penentu Nasib Tanpa Mengubah Urutan DNA
 

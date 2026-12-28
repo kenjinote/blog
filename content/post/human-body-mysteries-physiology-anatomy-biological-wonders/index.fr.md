@@ -219,28 +219,29 @@ Les Treg sont une population de lymphocytes T exprimant Foxp3 qui contribue à l
 
 ## 4. ADN, génome et épigénétique : Code statique et dynamisme de l'expression vivante
 
-### 4.1 Le panorama des 3 milliards de paires de bases du génome humain
+### 4.1 Environ 3 milliards de paires de bases dans le génome humain
 
-Chaque cellule somatique nucléée de notre corps renferme environ 3 milliards de paires de bases d'ADN reçues de chaque parent (soit 6 milliards au sein du génome diploïde). Déroulée, la double hélice d'une seule cellule mesure près de 2 mètres de long. Bout à bout, l'ADN des 37 billions de cellules de notre organisme atteindrait 70 milliards de kilomètres — assez pour couvrir des centaines d'allers-retours entre la Terre et le Soleil.
+Un jeu haploïde du génome nucléaire humain comprend environ 3 milliards de paires de bases. Une cellule somatique nucléée diploïde typique possède deux jeux, soit environ 6 milliards de paires de bases. On estime couramment que l’ADN du noyau d’une cellule mesurerait près de 2 mètres s’il était déroulé, mais cette quantité varie selon le type cellulaire et le nombre de copies chromosomiques. Il n’est pas pertinent de multiplier cette longueur par le nombre total de cellules du corps : de nombreuses cellules, dont les globules rouges, n’ont pas de noyau, et la quantité d’ADN n’est pas identique dans toutes les cellules.
 
 ```
-[Composition et architecture du génome humain]
+[Vue d’ensemble du génome nucléaire humain]
 
-Génome humain global (~3,0 x 10^9 paires de bases, 100 %)
-  ├─ Exons codant pour des protéines : À peine ~1,5 % (~20 000 gènes)
-  └─ ADN non codant (jadis qualifié à tort d'« ADN poubelle ») : ~98,5 %
-       ├─ Introns (séquences non traduites intercalées dans les gènes)
-       ├─ Éléments répétés (fossiles de transposons, LINE, SINE, rétrotransposons)
-       ├─ Régions régulatrices (promoteurs, enhancers, silencieux, isolateurs)
-       └─ ARN non codants (miARN, lncARN, snARN : régulateurs épigénétiques majeurs)
+Un jeu haploïde : environ 3 milliards de paires de bases
+Cellule diploïde typique : environ 6 milliards de paires de bases
+  ├─ Exome (exons codant des protéines) : environ 1,5 % du génome
+  └─ ADN non codant : environ 98,5 %
+       ├─ Introns
+       ├─ Séquences répétées
+       ├─ Séquences participant à la régulation des gènes
+       └─ Régions produisant des ARN, entre autres
+
+Gènes humains codant des protéines : environ 20 000 (estimation dépendant des définitions et de l’annotation)
+Remarque : ces catégories ne s’excluent pas mutuellement. Certaines fonctions de l’ADN non codant sont connues, mais beaucoup de régions n’ont pas de fonction établie.
 ```
 
-Remarque : ces exemples peuvent se chevaucher (des séquences régulatrices peuvent notamment se trouver dans des introns) ; ils ne constituent donc pas des parts exclusives d’une répartition en pourcentages.
+L’exome correspond à l’ensemble des exons et représente environ 1,5 % du génome. Le génome humain compterait environ 20 000 gènes codant des protéines, mais le décompte varie selon les définitions et l’annotation. Le nombre de gènes ne suffit pas à expliquer la complexité biologique. L’épissage alternatif peut produire plusieurs isoformes d’ARN et de protéines à partir d’un gène ; divers mécanismes de régulation de l’expression contribuent aussi à la diversité. Toutefois, tout l’ADN non codant n’a pas un rôle régulateur, et ces mécanismes ne suffisent pas à eux seuls à expliquer la complexité d’un organisme.
 
-
-L'achèvement du Projet Génome Humain en 2003 a révélé un résultat déconcertant : le génome humain ne comprend qu'environ 20 000 gènes codant pour des protéines — soit un nombre identique à celui du ver nématode microscopique (*Caenorhabditis elegans*, ~20 000 gènes) et à peine supérieur à celui de la mouche du vinaigre (*Drosophila*, ~14 000 gènes).
-
-Cette complexité humaine provient de l'**épissage alternatif** — par lequel un transcrit primaire pré-messager donne naissance à une multitude d'isoformes protéiques différentes — et de l'immense réseau régulateur niché dans les 98,5 % d'ADN non codant, véritable ordinateur génomique contrôlant où, quand et avec quelle intensité chaque gène est activé.
+Références : <https://www.genome.gov/about-genomics/fact-sheets/Deoxyribonucleic-Acid-Fact-Sheet> ; <https://www.genome.gov/genetics-glossary/Exome> ; <https://www.genome.gov/genetics-glossary/Non-Coding-DNA>.
 
 ### 4.2 L'épigénétique : Comment le destin cellulaire se décide sans altérer la séquence d'ADN
 

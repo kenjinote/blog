@@ -220,28 +220,29 @@ Las Treg son una población de linfocitos T que expresa Foxp3 y ayuda a mantener
 
 ## 4. ADN, genoma y epigenética: Código estático y plasticidad vital
 
-### 4.1 El mapa de los 3.000 millones de pares de bases del genoma humano
+### 4.1 Unos 3.000 millones de pares de bases en el genoma humano
 
-Cada célula somática con núcleo de nuestro cuerpo custodia alrededor de 3.000 millones de pares de bases de ADN heredados de cada progenitor (un total de 6.000 millones de pares de bases en estado diploide). Si estiráramos el ADN de un solo núcleo celular, mediría cerca de 2 metros de longitud. Uniendo en un solo filamento el ADN de los 37 billones de células de un ser humano, alcanzaría 70.000 millones de kilómetros —distancia suficiente para ir y volver del Sol cientos de veces.
+Un conjunto haploide del genoma nuclear humano contiene unos 3.000 millones de pares de bases. Una célula somática nucleada diploide típica tiene dos conjuntos, unos 6.000 millones de pares de bases en total. Se suele estimar que el ADN de un núcleo celular mediría cerca de 2 metros si se extendiera, aunque la cantidad varía según el tipo celular y el número de copias cromosómicas. No es adecuado multiplicar esa longitud por el número total de células del cuerpo: muchas células, incluidos los glóbulos rojos, no tienen núcleo, y la cantidad de ADN no es igual en todas las células.
 
 ```
-[Composición y mapa funcional del genoma humano]
+[Panorama del genoma nuclear humano]
 
-Genoma humano global (~3,0 x 10^9 pares de bases, 100%)
-  ├─ Exones codificantes de proteínas: Apenas ~1,5% (~20.000 genes)
-  └─ ADN no codificante (antiguamente tildado de forma errónea de «ADN basura»): ~98,5%
-       ├─ Intrones (secuencias intermedias no traducidas de los genes)
-       ├─ Elementos repetitivos (fósiles de transposones, LINE, SINE)
-       ├─ Secuencias reguladoras (promotores, potenciadores, silenciadores)
-       └─ ARN no codificantes (miARN, lncARN: moduladores epigenéticos maestros)
+Un conjunto haploide: unos 3.000 millones de pares de bases
+Célula diploide típica: unos 6.000 millones de pares de bases
+  ├─ Exoma (exones codificantes de proteínas): alrededor del 1,5 % del genoma
+  └─ ADN no codificante: alrededor del 98,5 %
+       ├─ Intrones
+       ├─ Secuencias repetitivas
+       ├─ Secuencias que participan en la regulación génica
+       └─ Regiones que producen ARN, entre otras
+
+Genes humanos codificantes de proteínas: unos 20.000 (estimación dependiente de definiciones y anotación)
+Nota: Las categorías no son mutuamente excluyentes. Se conocen funciones de parte del ADN no codificante; para muchas regiones no hay una función establecida.
 ```
 
-Nota: Estos ejemplos pueden solaparse (por ejemplo, las secuencias reguladoras pueden encontrarse dentro de intrones), por lo que no son partes excluyentes de un desglose porcentual.
+El exoma es el conjunto de todos los exones y representa cerca del 1,5 % del genoma. Se estima que el genoma humano contiene unos 20.000 genes codificantes de proteínas, aunque el recuento puede variar con las definiciones y la anotación. El número de genes por sí solo no explica la complejidad biológica. El empalme alternativo es uno de los procesos que pueden producir distintas isoformas de ARN y proteínas a partir de un gen; también contribuyen diversos mecanismos de regulación génica. Sin embargo, no todo el ADN no codificante es regulador, y estos mecanismos por sí solos no explican la complejidad de un organismo.
 
-
-La conclusión del Proyecto Genoma Humano en 2003 arrojó una paradoja desconcertante: el número total de genes humanos codificantes de proteínas ronda apenas los 20.000 —cifra casi idéntica a la del diminuto nematodo (*Caenorhabditis elegans*, ~20.000 genes) y apenas superior a la de la mosca de la fruta (*Drosophila*, ~14.000 genes).
-
-Nuestra asombrosa complejidad emana del **empalme alternativo (splicing alternativo)** —por el cual un único transcrito de pre-ARNm genera múltiples isoformas proteicas funcionales— y del vasto sistema de control distribuido en el 98,5% de ADN no codificante, que funciona como un ordenador genómico que decide cuándo, dónde y con qué intensidad se expresa cada gen.
+Referencias: <https://www.genome.gov/about-genomics/fact-sheets/Deoxyribonucleic-Acid-Fact-Sheet>; <https://www.genome.gov/genetics-glossary/Exome>; <https://www.genome.gov/genetics-glossary/Non-Coding-DNA>.
 
 ### 4.2 Epigenética: Cómo se decide el destino celular sin alterar la secuencia de ADN
 
