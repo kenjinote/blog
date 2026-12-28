@@ -2,20 +2,20 @@
   "version": 1,
   "article": "post/biography-abraham-lincoln",
   "sourceLocale": "default",
-  "reviewedAt": "2026-11-26",
+  "reviewedAt": "2026-12-28",
   "reviewer": "Codex (AI)",
   "reviews": {
     "post/biography-abraham-lincoln/index.ar.md": {
       "source": "post/biography-abraham-lincoln/index.md",
-      "sourceHash": "57604e436ac2d0cb93e78c0eddfbf3b22b853c0b5a3de188ee5b8e31c3cfd0b2",
-      "translationHash": "a3780f873daf30b93ff67997c7b176fe307135cb4b10ea1f7e31426084d15fc7",
-      "reviewedAt": "2026-11-26",
+      "sourceHash": "63ab75672a1374422cea4a1ca508b0c7005491c498523c57e0ed459f741aefd8",
+      "translationHash": "2638d0030a112c74d878db896ec66554dea42b131de3cc77ae9289d611feb90c",
+      "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Read the complete Arabic edition against the Japanese source. Corrected the Emancipation Proclamation scope: it applied to designated areas still in rebellion and did not abolish slavery nationwide; added the 13th Amendment distinction. Corrected the implication that Lee’s April 9, 1865 surrender ended the whole war, and aligned the Arabic flowchart with the amendment chronology. Compared the remaining biography, offices, speeches, and assassination narrative with the source; no other material meaning divergence was found."
+          "note": "Read the complete Arabic edition against the Japanese source. Corrected the Emancipation Proclamation scope: it applied to designated areas still in rebellion and did not abolish slavery nationwide; added the 13th Amendment distinction. Corrected the implication that Lee’s April 9, 1865 surrender ended the whole war, and aligned the Arabic flowchart with the amendment chronology. Compared the remaining biography, offices, speeches, and assassination narrative with the source; no other material meaning divergence was found. Rechecked the revised emancipation scope and Appomattox timeline against the National Archives and National Park Service on 2026-12-28. Corrected the diagram so Lincoln’s April 14 assassination precedes the 13th Amendment’s December 6 ratification, which ended slavery nationwide. Checked both citations and all front matter; see biography-abraham-lincoln-post-2026-12-28.json."
         },
         "terminology": {
           "status": "checked",
@@ -39,19 +39,20 @@
         "Reviewer is an AI system; independent Arabic-native-speaker review is not claimed.",
         "Evidence applies only to the exact source and translation hashes recorded; later edits invalidate it.",
         "The source article itself was corrected before review; the Arabic edition was checked against that revised source."
-      ]
+      ],
+      "scopeIncomplete": true
     },
     "post/biography-abraham-lincoln/index.de.md": {
       "source": "post/biography-abraham-lincoln/index.md",
-      "sourceHash": "57604e436ac2d0cb93e78c0eddfbf3b22b853c0b5a3de188ee5b8e31c3cfd0b2",
-      "translationHash": "0a835c560c12768eb9e67e87ef951991df3d5b0b103888922721b84170a25963",
-      "reviewedAt": "2026-11-26",
+      "sourceHash": "63ab75672a1374422cea4a1ca508b0c7005491c498523c57e0ed459f741aefd8",
+      "translationHash": "f185eec03aedf9f272bd36534e2ce4a02cea76644769a3456044fbf70bf00b46",
+      "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the complete German edition against the corrected Japanese source. Corrected the Emancipation Proclamation’s geographic/legal scope, explained the 13th Amendment distinction and ratification chronology, and corrected the claim that the entire Civil War ended on April 9, 1865. Checked the remaining biographical and speech narrative for material divergence."
+          "note": "Compared the complete German edition against the corrected Japanese source. Corrected the Emancipation Proclamation’s geographic/legal scope, explained the 13th Amendment distinction and ratification chronology, and corrected the claim that the entire Civil War ended on April 9, 1865. Checked the remaining biographical and speech narrative for material divergence. Rechecked the revised emancipation scope and Appomattox timeline against the National Archives and National Park Service on 2026-12-28. Corrected the diagram so Lincoln’s April 14 assassination precedes the 13th Amendment’s December 6 ratification, which ended slavery nationwide. Checked both citations and all front matter; see biography-abraham-lincoln-post-2026-12-28.json."
         },
         "terminology": {
           "status": "checked",
@@ -75,19 +76,20 @@
         "Reviewer is an AI system; no independent German-native-speaker review is claimed.",
         "Evidence applies only to exact source and translation hashes recorded; later edits invalidate it.",
         "Historical citations were checked against the cited official National Archives and National Park Service pages."
-      ]
+      ],
+      "scopeIncomplete": true
     },
     "post/biography-abraham-lincoln/index.en.md": {
       "source": "post/biography-abraham-lincoln/index.md",
-      "sourceHash": "57604e436ac2d0cb93e78c0eddfbf3b22b853c0b5a3de188ee5b8e31c3cfd0b2",
-      "translationHash": "1f67f474416ab4d16b9011acfe34396f44b6ba84d6ba7e82ddf3bbd66f3118d1",
-      "reviewedAt": "2026-11-26",
+      "sourceHash": "63ab75672a1374422cea4a1ca508b0c7005491c498523c57e0ed459f741aefd8",
+      "translationHash": "c5c82f3ca67a73b5f543b606f9b16eba21764d0f9144a39cc07fca3d965f35ed",
+      "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the complete English edition with the corrected Japanese source. Clarified that the Emancipation Proclamation applied to designated areas still in rebellion, not every enslaved person nationwide, and that the 13th Amendment completed nationwide abolition. Corrected the implication that Lee’s April 9, 1865 surrender ended the entire Civil War; aligned the diagram with the amendment chronology. Checked the other biography and Gettysburg passages for meaning."
+          "note": "Compared the complete English edition with the corrected Japanese source. Clarified that the Emancipation Proclamation applied to designated areas still in rebellion, not every enslaved person nationwide, and that the 13th Amendment completed nationwide abolition. Corrected the implication that Lee’s April 9, 1865 surrender ended the entire Civil War; aligned the diagram with the amendment chronology. Checked the other biography and Gettysburg passages for meaning. Rechecked the revised emancipation scope and Appomattox timeline against the National Archives and National Park Service on 2026-12-28. Corrected the diagram so Lincoln’s April 14 assassination precedes the 13th Amendment’s December 6 ratification, which ended slavery nationwide. Checked both citations and all front matter; see biography-abraham-lincoln-post-2026-12-28.json."
         },
         "terminology": {
           "status": "checked",
@@ -111,19 +113,20 @@
         "Reviewer is an AI system; no independent human copyedit is claimed.",
         "This review applies only to the exact source and translation hashes recorded; later edits invalidate it.",
         "Primary-source claims were checked against the linked U.S. National Archives and National Park Service pages."
-      ]
+      ],
+      "scopeIncomplete": true
     },
     "post/biography-abraham-lincoln/index.es.md": {
       "source": "post/biography-abraham-lincoln/index.md",
-      "sourceHash": "57604e436ac2d0cb93e78c0eddfbf3b22b853c0b5a3de188ee5b8e31c3cfd0b2",
-      "translationHash": "b0f1740616003b4829641b4be24d4898db853ed447c874e71aaf2d578bc90d85",
-      "reviewedAt": "2026-11-26",
+      "sourceHash": "63ab75672a1374422cea4a1ca508b0c7005491c498523c57e0ed459f741aefd8",
+      "translationHash": "b9eca88e1719b34dfbd97bfc54e4a17a25e4a3bf7f189915b125b9077aa19e80",
+      "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the full Spanish edition with the corrected Japanese source. Clarified the Proclamation’s scope to designated rebellious areas, distinguished nationwide abolition by the 13th Amendment, and corrected the implication that the war ended with Lee’s April 9, 1865 surrender. Aligned the flowchart with the 1865 amendment. Checked the remaining political and biographical narrative for material divergence."
+          "note": "Compared the full Spanish edition with the corrected Japanese source. Clarified the Proclamation’s scope to designated rebellious areas, distinguished nationwide abolition by the 13th Amendment, and corrected the implication that the war ended with Lee’s April 9, 1865 surrender. Aligned the flowchart with the 1865 amendment. Checked the remaining political and biographical narrative for material divergence. Rechecked the revised emancipation scope and Appomattox timeline against the National Archives and National Park Service on 2026-12-28. Corrected the diagram so Lincoln’s April 14 assassination precedes the 13th Amendment’s December 6 ratification, which ended slavery nationwide. Checked both citations and all front matter; see biography-abraham-lincoln-post-2026-12-28.json."
         },
         "terminology": {
           "status": "checked",
@@ -147,19 +150,20 @@
         "Reviewer is an AI system; independent Spanish-native-speaker review is not claimed.",
         "Evidence applies to the exact source and Spanish revision hashes recorded; later edits invalidate it.",
         "Primary-source claims were checked against the linked official National Archives and National Park Service pages."
-      ]
+      ],
+      "scopeIncomplete": true
     },
     "post/biography-abraham-lincoln/index.fr.md": {
       "source": "post/biography-abraham-lincoln/index.md",
-      "sourceHash": "57604e436ac2d0cb93e78c0eddfbf3b22b853c0b5a3de188ee5b8e31c3cfd0b2",
-      "translationHash": "b429ad5103861cdb8db31c91b8017adff60b2c7966b68c27e1a8a3e5fe2417d1",
-      "reviewedAt": "2026-11-26",
+      "sourceHash": "63ab75672a1374422cea4a1ca508b0c7005491c498523c57e0ed459f741aefd8",
+      "translationHash": "328b515f1a31e591f83df4ece6b2b47c21b201e9c459fd6791473931b352a895",
+      "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the complete French edition with the revised Japanese source. Corrected the Proclamation’s scope to designated areas still in rebellion, its limits in loyal border states and the role of the 13th Amendment; corrected the claim that the full Civil War ended on April 9, 1865. Aligned the flowchart with ratification timing and checked the remaining biography and Gettysburg account."
+          "note": "Compared the complete French edition with the revised Japanese source. Corrected the Proclamation’s scope to designated areas still in rebellion, its limits in loyal border states and the role of the 13th Amendment; corrected the claim that the full Civil War ended on April 9, 1865. Aligned the flowchart with ratification timing and checked the remaining biography and Gettysburg account. Rechecked the revised emancipation scope and Appomattox timeline against the National Archives and National Park Service on 2026-12-28. Corrected the diagram so Lincoln’s April 14 assassination precedes the 13th Amendment’s December 6 ratification, which ended slavery nationwide. Checked both citations and all front matter; see biography-abraham-lincoln-post-2026-12-28.json."
         },
         "terminology": {
           "status": "checked",
@@ -183,19 +187,20 @@
         "Reviewer is an AI system; independent French-native-speaker review is not claimed.",
         "This record applies only to the exact source and translation hashes recorded; later edits invalidate it.",
         "Historical claims were checked against the linked official National Archives and National Park Service pages."
-      ]
+      ],
+      "scopeIncomplete": true
     },
     "post/biography-abraham-lincoln/index.hi.md": {
       "source": "post/biography-abraham-lincoln/index.md",
-      "sourceHash": "57604e436ac2d0cb93e78c0eddfbf3b22b853c0b5a3de188ee5b8e31c3cfd0b2",
-      "translationHash": "40f1b7fa7b579548b3e112cb514b21bc3dbb4ce1bae6ae2faeb77ee9303d7b6f",
-      "reviewedAt": "2026-11-26",
+      "sourceHash": "63ab75672a1374422cea4a1ca508b0c7005491c498523c57e0ed459f741aefd8",
+      "translationHash": "fb8c33ae76a370aab5647750f471e88e5719a8d2533c50fb3cb757e0b0b4f01e",
+      "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the complete Hindi edition with the corrected Japanese source. Clarified that the Emancipation Proclamation applied to designated areas still in rebellion, distinguished the 13th Amendment, and corrected the implication that the entire Civil War ended on April 9, 1865. Updated the Mermaid chronology and checked the remaining biography and Gettysburg speech for material meaning."
+          "note": "Compared the complete Hindi edition with the corrected Japanese source. Clarified that the Emancipation Proclamation applied to designated areas still in rebellion, distinguished the 13th Amendment, and corrected the implication that the entire Civil War ended on April 9, 1865. Updated the Mermaid chronology and checked the remaining biography and Gettysburg speech for material meaning. Rechecked the revised emancipation scope and Appomattox timeline against the National Archives and National Park Service on 2026-12-28. Corrected the diagram so Lincoln’s April 14 assassination precedes the 13th Amendment’s December 6 ratification, which ended slavery nationwide. Checked both citations and all front matter; see biography-abraham-lincoln-post-2026-12-28.json."
         },
         "terminology": {
           "status": "checked",
@@ -219,19 +224,20 @@
         "Reviewer is an AI system; independent Hindi-native-speaker review is not claimed.",
         "Evidence applies only to exact source and translation revisions identified by hashes; later edits invalidate it.",
         "Historical claims were checked against linked official National Archives and National Park Service pages."
-      ]
+      ],
+      "scopeIncomplete": true
     },
     "post/biography-abraham-lincoln/index.id.md": {
       "source": "post/biography-abraham-lincoln/index.md",
-      "sourceHash": "57604e436ac2d0cb93e78c0eddfbf3b22b853c0b5a3de188ee5b8e31c3cfd0b2",
-      "translationHash": "fa7f6868fbf587f26e276c08b4326c0a91a93a9833ce329682bdcbf8049c7290",
-      "reviewedAt": "2026-11-26",
+      "sourceHash": "63ab75672a1374422cea4a1ca508b0c7005491c498523c57e0ed459f741aefd8",
+      "translationHash": "9a49eecbc497534a1bff12794a90004124ff9bab8c04e3542d2da9bcc04a7855",
+      "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the full Indonesian edition with the corrected Japanese source. Clarified the designated rebellious-area scope and limits of the Emancipation Proclamation, distinguished nationwide abolition under the 13th Amendment, and corrected the claim that the Civil War ended on Lee’s April 9 surrender. Updated the flowchart and checked the remaining biography and Gettysburg narrative."
+          "note": "Compared the full Indonesian edition with the corrected Japanese source. Clarified the designated rebellious-area scope and limits of the Emancipation Proclamation, distinguished nationwide abolition under the 13th Amendment, and corrected the claim that the Civil War ended on Lee’s April 9 surrender. Updated the flowchart and checked the remaining biography and Gettysburg narrative. Rechecked the revised emancipation scope and Appomattox timeline against the National Archives and National Park Service on 2026-12-28. Corrected the diagram so Lincoln’s April 14 assassination precedes the 13th Amendment’s December 6 ratification, which ended slavery nationwide. Checked both citations and all front matter; see biography-abraham-lincoln-post-2026-12-28.json."
         },
         "terminology": {
           "status": "checked",
@@ -255,19 +261,20 @@
         "Reviewer is an AI system; no independent Indonesian-native-speaker review is claimed.",
         "Evidence applies only to the exact source and Indonesian revision hashes recorded; later edits invalidate it.",
         "Historical claims were checked against the linked official National Archives and National Park Service pages."
-      ]
+      ],
+      "scopeIncomplete": true
     },
     "post/biography-abraham-lincoln/index.ko.md": {
       "source": "post/biography-abraham-lincoln/index.md",
-      "sourceHash": "57604e436ac2d0cb93e78c0eddfbf3b22b853c0b5a3de188ee5b8e31c3cfd0b2",
-      "translationHash": "ecd8803399cdbae3f50a0f6f8a7c4f0719fc6b4e6b199bda537994e550df8c9b",
-      "reviewedAt": "2026-11-26",
+      "sourceHash": "63ab75672a1374422cea4a1ca508b0c7005491c498523c57e0ed459f741aefd8",
+      "translationHash": "02a2e41bafae00335d501870a5246aadc616a1182c174c6cc5fd2715a86e1f20",
+      "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the complete Korean edition against the corrected Japanese source. Clarified the Emancipation Proclamation’s designated-area scope and the 13th Amendment’s nationwide role; corrected the implication that the Civil War ended on April 9, 1865. Aligned the flowchart with ratification timing and checked the remaining biography and Gettysburg material."
+          "note": "Compared the complete Korean edition against the corrected Japanese source. Clarified the Emancipation Proclamation’s designated-area scope and the 13th Amendment’s nationwide role; corrected the implication that the Civil War ended on April 9, 1865. Aligned the flowchart with ratification timing and checked the remaining biography and Gettysburg material. Rechecked the revised emancipation scope and Appomattox timeline against the National Archives and National Park Service on 2026-12-28. Corrected the diagram so Lincoln’s April 14 assassination precedes the 13th Amendment’s December 6 ratification, which ended slavery nationwide. Checked both citations and all front matter; see biography-abraham-lincoln-post-2026-12-28.json."
         },
         "terminology": {
           "status": "checked",
@@ -291,19 +298,20 @@
         "Reviewer is an AI system; no independent Korean-native-speaker review is claimed.",
         "Evidence applies only to the exact source and translation revisions identified by hashes; subsequent edits invalidate it.",
         "Historical claims were checked against the linked official National Archives and National Park Service pages."
-      ]
+      ],
+      "scopeIncomplete": true
     },
     "post/biography-abraham-lincoln/index.pt.md": {
       "source": "post/biography-abraham-lincoln/index.md",
-      "sourceHash": "57604e436ac2d0cb93e78c0eddfbf3b22b853c0b5a3de188ee5b8e31c3cfd0b2",
-      "translationHash": "493a366cf207c20070730ef5bf4c431298970e60e4c938a13e2459cfbb1bc293",
-      "reviewedAt": "2026-11-26",
+      "sourceHash": "63ab75672a1374422cea4a1ca508b0c7005491c498523c57e0ed459f741aefd8",
+      "translationHash": "1ff78f34d3e263cab5c9c05d3bb2122574474816a6092eb65004c09df6f10448",
+      "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the full Portuguese edition with the corrected Japanese source. Clarified the Emancipation Proclamation’s application only to designated areas still in rebellion and the nationwide role of the 13th Amendment; corrected the claim that the war ended on April 9, 1865. Updated the flowchart and checked the remaining biographical narrative."
+          "note": "Compared the full Portuguese edition with the corrected Japanese source. Clarified the Emancipation Proclamation’s application only to designated areas still in rebellion and the nationwide role of the 13th Amendment; corrected the claim that the war ended on April 9, 1865. Updated the flowchart and checked the remaining biographical narrative. Rechecked the revised emancipation scope and Appomattox timeline against the National Archives and National Park Service on 2026-12-28. Corrected the diagram so Lincoln’s April 14 assassination precedes the 13th Amendment’s December 6 ratification, which ended slavery nationwide. Checked both citations and all front matter; see biography-abraham-lincoln-post-2026-12-28.json."
         },
         "terminology": {
           "status": "checked",
@@ -327,19 +335,20 @@
         "Reviewer is an AI system; independent Portuguese-native-speaker review is not claimed.",
         "This evidence applies only to the exact source and translation hashes recorded; subsequent edits invalidate it.",
         "Historical claims were checked against linked official National Archives and National Park Service sources."
-      ]
+      ],
+      "scopeIncomplete": true
     },
     "post/biography-abraham-lincoln/index.ru.md": {
       "source": "post/biography-abraham-lincoln/index.md",
-      "sourceHash": "57604e436ac2d0cb93e78c0eddfbf3b22b853c0b5a3de188ee5b8e31c3cfd0b2",
-      "translationHash": "c2172a9deb889362acc1cc4ae4a7c1351cca0827024bcafaba86656f1844d251",
-      "reviewedAt": "2026-11-26",
+      "sourceHash": "63ab75672a1374422cea4a1ca508b0c7005491c498523c57e0ed459f741aefd8",
+      "translationHash": "94267196cb9c4fe6d0862bc6d6f656fae4dfea5d46a88f3339b64f1a6093fa45",
+      "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the complete Russian edition against the revised Japanese source. Clarified that the Emancipation Proclamation applied to designated rebellious areas, not all enslaved people nationwide, and distinguished the 13th Amendment. Corrected the claim that the entire war ended upon Lee’s April 9 surrender; updated the Mermaid chronology. Checked the rest of the biography and Gettysburg speech for material divergence."
+          "note": "Compared the complete Russian edition against the revised Japanese source. Clarified that the Emancipation Proclamation applied to designated rebellious areas, not all enslaved people nationwide, and distinguished the 13th Amendment. Corrected the claim that the entire war ended upon Lee’s April 9 surrender; updated the Mermaid chronology. Checked the rest of the biography and Gettysburg speech for material divergence. Rechecked the revised emancipation scope and Appomattox timeline against the National Archives and National Park Service on 2026-12-28. Corrected the diagram so Lincoln’s April 14 assassination precedes the 13th Amendment’s December 6 ratification, which ended slavery nationwide. Checked both citations and all front matter; see biography-abraham-lincoln-post-2026-12-28.json."
         },
         "terminology": {
           "status": "checked",
@@ -363,19 +372,20 @@
         "Reviewer is an AI system; no independent Russian-native-speaker review is claimed.",
         "This record covers only the exact source and translation hashes recorded; later edits invalidate it.",
         "Historical claims were checked against linked official National Archives and National Park Service pages."
-      ]
+      ],
+      "scopeIncomplete": true
     },
     "post/biography-abraham-lincoln/index.zh-cn.md": {
       "source": "post/biography-abraham-lincoln/index.md",
-      "sourceHash": "57604e436ac2d0cb93e78c0eddfbf3b22b853c0b5a3de188ee5b8e31c3cfd0b2",
-      "translationHash": "c97b71dea941c8e7485e57fb66a686d37b76cc974f1483cf29867c8f3b891c1a",
-      "reviewedAt": "2026-11-26",
+      "sourceHash": "63ab75672a1374422cea4a1ca508b0c7005491c498523c57e0ed459f741aefd8",
+      "translationHash": "321caa7d8d6292af73bd425f3259aa58305afbd564d0567a7839fbad5af94a27",
+      "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the complete Simplified Chinese edition against the revised Japanese source. Clarified that the Emancipation Proclamation applied only to designated areas still in rebellion, not loyal border states or the whole country, and distinguished abolition under the 13th Amendment. Corrected the claim that the entire war ended with Lee’s April 9 surrender and aligned the flowchart."
+          "note": "Compared the complete Simplified Chinese edition against the revised Japanese source. Clarified that the Emancipation Proclamation applied only to designated areas still in rebellion, not loyal border states or the whole country, and distinguished abolition under the 13th Amendment. Corrected the claim that the entire war ended with Lee’s April 9 surrender and aligned the flowchart. Rechecked the revised emancipation scope and Appomattox timeline against the National Archives and National Park Service on 2026-12-28. Corrected the diagram so Lincoln’s April 14 assassination precedes the 13th Amendment’s December 6 ratification, which ended slavery nationwide. Checked both citations and all front matter; see biography-abraham-lincoln-post-2026-12-28.json."
         },
         "terminology": {
           "status": "checked",
@@ -399,19 +409,20 @@
         "Reviewer is an AI system; independent Simplified-Chinese native-speaker review is not claimed.",
         "Evidence applies only to the exact source and translation hashes recorded; later edits invalidate it.",
         "Historical claims were checked against linked official U.S. sources."
-      ]
+      ],
+      "scopeIncomplete": true
     },
     "post/biography-abraham-lincoln/index.zh-tw.md": {
       "source": "post/biography-abraham-lincoln/index.md",
-      "sourceHash": "57604e436ac2d0cb93e78c0eddfbf3b22b853c0b5a3de188ee5b8e31c3cfd0b2",
-      "translationHash": "98fb750c3ffc2bbb08c169233502ce0cdf4da8f52d5f21396d210839f59eab34",
-      "reviewedAt": "2026-11-26",
+      "sourceHash": "63ab75672a1374422cea4a1ca508b0c7005491c498523c57e0ed459f741aefd8",
+      "translationHash": "b0eaaffcf4df26b98c143b2b5d1618d360ba46841e2fa1bce435671a96135a0b",
+      "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the Traditional Chinese edition with the revised Japanese source using the fully reviewed Simplified Chinese edition as the semantic reference. Generated the Taiwan Traditional edition with OpenCC s2twp, then checked preservation of the corrected Proclamation scope, the 13th Amendment, post-Appomattox war chronology, flowchart, dates, and citations."
+          "note": "Compared the Traditional Chinese edition with the revised Japanese source using the fully reviewed Simplified Chinese edition as the semantic reference. Generated the Taiwan Traditional edition with OpenCC s2twp, then checked preservation of the corrected Proclamation scope, the 13th Amendment, post-Appomattox war chronology, flowchart, dates, and citations. Rechecked the revised emancipation scope and Appomattox timeline against the National Archives and National Park Service on 2026-12-28. Corrected the diagram so Lincoln’s April 14 assassination precedes the 13th Amendment’s December 6 ratification, which ended slavery nationwide. Checked both citations and all front matter; see biography-abraham-lincoln-post-2026-12-28.json."
         },
         "terminology": {
           "status": "checked",
@@ -435,7 +446,15 @@
         "Reviewer is an AI system; independent Traditional-Chinese native-speaker review is not claimed.",
         "This version was converted from the reviewed Simplified Chinese edition with OpenCC s2twp and checked; it is not an independent second translation.",
         "Evidence applies only to the exact source and translation hashes recorded; later edits invalidate it."
-      ]
+      ],
+      "scopeIncomplete": true
     }
-  }
+  },
+  "sourceHash": "63ab75672a1374422cea4a1ca508b0c7005491c498523c57e0ed459f741aefd8",
+  "scope": "The complete Japanese source and all twelve translations had a full semantic, terminology, code/diagram, and link review on 2026-11-26. On 2026-12-28, rechecked the revised Emancipation Proclamation scope, Appomattox chronology, 13th Amendment ratification date, Mermaid graph chronology, front matter, and official citations across all editions. Full-site integration and post-publication verification for this revision remain pending.",
+  "remaining": [
+    "Run full-site build against current hashes and verify the published 13 routes after deployment.",
+    "Native-language editorial sign-off remains outstanding."
+  ],
+  "postRevisionAudit": "docs/translation-review/biography-abraham-lincoln-post-2026-12-28.json"
 }

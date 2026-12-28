@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "article": "post/biography-abraham-lincoln",
+  "reviewedAt": "2026-12-28",
+  "reviewer": "Codex (AI)",
+  "source": "post/biography-abraham-lincoln/index.md",
+  "sourceHash": "63ab75672a1374422cea4a1ca508b0c7005491c498523c57e0ed459f741aefd8",
+  "translations": {
+    "post/biography-abraham-lincoln/index.ar.md": "2638d0030a112c74d878db896ec66554dea42b131de3cc77ae9289d611feb90c",
+    "post/biography-abraham-lincoln/index.de.md": "f185eec03aedf9f272bd36534e2ce4a02cea76644769a3456044fbf70bf00b46",
+    "post/biography-abraham-lincoln/index.en.md": "c5c82f3ca67a73b5f543b606f9b16eba21764d0f9144a39cc07fca3d965f35ed",
+    "post/biography-abraham-lincoln/index.es.md": "b9eca88e1719b34dfbd97bfc54e4a17a25e4a3bf7f189915b125b9077aa19e80",
+    "post/biography-abraham-lincoln/index.fr.md": "328b515f1a31e591f83df4ece6b2b47c21b201e9c459fd6791473931b352a895",
+    "post/biography-abraham-lincoln/index.hi.md": "fb8c33ae76a370aab5647750f471e88e5719a8d2533c50fb3cb757e0b0b4f01e",
+    "post/biography-abraham-lincoln/index.id.md": "9a49eecbc497534a1bff12794a90004124ff9bab8c04e3542d2da9bcc04a7855",
+    "post/biography-abraham-lincoln/index.ko.md": "02a2e41bafae00335d501870a5246aadc616a1182c174c6cc5fd2715a86e1f20",
+    "post/biography-abraham-lincoln/index.pt.md": "1ff78f34d3e263cab5c9c05d3bb2122574474816a6092eb65004c09df6f10448",
+    "post/biography-abraham-lincoln/index.ru.md": "94267196cb9c4fe6d0862bc6d6f656fae4dfea5d46a88f3339b64f1a6093fa45",
+    "post/biography-abraham-lincoln/index.zh-cn.md": "321caa7d8d6292af73bd425f3259aa58305afbd564d0567a7839fbad5af94a27",
+    "post/biography-abraham-lincoln/index.zh-tw.md": "b0eaaffcf4df26b98c143b2b5d1618d360ba46841e2fa1bce435671a96135a0b"
+  },
+  "scope": "Targeted source-to-translation revalidation of all 13 editions after the local historical correction: Emancipation Proclamation scope, Appomattox surrender chronology, 13th Amendment ratification timing, flowchart, front matter, and citations.",
+  "findings": [
+    "The Emancipation Proclamation applied to designated areas still in rebellion, not loyal border states, and did not abolish slavery nationwide.",
+    "Lee surrendered at Appomattox on April 9, 1865; the Civil War did not end that day and other Confederate forces surrendered later.",
+    "The 13th Amendment was ratified on December 6, 1865, after Lincoln’s assassination on April 14, 1865. The Mermaid graph now shows that order in every edition.",
+    "The National Archives and National Park Service links are present in the source and all twelve translations.",
+    "All 13 front matters parse as YAML, contain a valid date/lastmod/title/description/slug, and have no UTF-8 BOM."
+  ],
+  "sources": [
+    "https://www.archives.gov/milestone-documents/emancipation-proclamation",
+    "https://www.archives.gov/milestone-documents/13th-amendment",
+    "https://www.nps.gov/apco/learn/historyculture/surrender-events-after-appomattox.htm"
+  ],
+  "limitations": [
+    "Full-site build and post-publication verification against this revision are pending. Native-language editorial sign-off remains outstanding."
+  ]
+}

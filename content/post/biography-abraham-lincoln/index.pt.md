@@ -1,12 +1,12 @@
 ---
 title: "Abraham Lincoln: A Vida e a Filosofia do 'Grande Emancipador' que Liderou uma Nação Dividida"
 date: "2026-09-24T19:44:38+09:00"
-date: 2026-09-23T19:46:03+09:00
+lastmod: 2026-12-28T00:00:00+09:00
 categories: ["biography"]
 tags: ["abraham-lincoln", "history"]
 image: "eyecatch.jpg"
 slug: "biography-abraham-lincoln"
-description: "O 16º presidente dos Estados Unidos, Abraham Lincoln. Amplamente conhecido como o \"Pai da Emancipação\", ele foi o homem que superou a maior crise desde a f"
+description: "Biografia de Abraham Lincoln: vida, Guerra Civil, Proclamação de Emancipação e legado político."
 ---
 
 {{< figure src="abraham-lincoln.webp" alt="Abraham Lincoln" caption="Abraham Lincoln" class="portrait-half" width="1154" height="1600" loading="lazy" >}}
@@ -35,7 +35,7 @@ Em abril de 1861, apenas um mês após a posse de Lincoln, eclodiu a Guerra Civi
 
 ## Ponto de Virada Histórico: A Proclamação de Emancipação e o Discurso de Gettysburg
 
-À medida que a guerra se prolongava, Lincoln tomou uma decisão importante. Em 1 de janeiro de 1863, ele emitiu a "Proclamação de Emancipação". Isso declarou legalmente que os escravos nos estados do Sul que estavam em estado de rebelião seriam libertados. Embora esta declaração não tenha libertado imediatamente todos os escravos, teve o significado histórico de elevar o propósito da guerra da simples "manutenção da União" para uma "luta pela liberdade humana e dignidade".
+À medida que a guerra se prolongava, Lincoln tomou uma decisão importante. Em 1º de janeiro de 1863, publicou a Proclamação de Emancipação. Ela se aplicava às pessoas escravizadas nas áreas designadas que ainda estavam em rebelião; não abrangia os estados fronteiriços leais à União nem aboliu a escravidão em todo o país. A 13ª Emenda foi necessária para extingui-la nacionalmente ([Arquivo Nacional dos EUA](https://www.archives.gov/milestone-documents/13th-amendment)). Ainda assim, a proclamação acrescentou a emancipação à preservação da União entre os objetivos históricos da guerra.
 
 Em novembro do mesmo ano, ele fez um breve discurso que ficaria para a história na cerimônia de dedicação do Cemitério Nacional dos Soldados em Gettysburg, Pensilvânia, o local de uma batalha feroz. Este é o chamado "Discurso de Gettysburg". Lá ele reafirmou os ideais do nascimento e da liberdade da nação e apelou que a missão dos que ficaram era garantir que "o governo do povo, pelo povo, para o povo" não desaparecesse da face da terra. Este discurso de cerca de dois minutos expressa lindamente a essência da democracia americana e será transmitido para sempre à posteridade.
 
@@ -53,16 +53,16 @@ graph TD
     E --> G["Discurso de Gettysburg (1863)"]
     F --> H["Mudança Moral da Guerra"]
     G --> I["Redefinindo os Ideais Democráticos"]
-    H --> J["Abolição da Escravidão (13ª Emenda)"]
+    H --> J["13ª Emenda ratificada; escravidão abolida nacionalmente (6 dez. 1865)"]
     I --> K["Preservação da União"]
-    J --> L["Assassinato (1865)"]
-    K --> L
+    L --> J
+    K --> L["Assassinato (14 abr. 1865)"]
     L --> M["Legado Global Duradouro de Liberdade"]
 ```
 
 ## Assassinato e Impacto nas Gerações Futuras: Um Ideal Imortal
 
-Em 9 de abril de 1865, o General Lee do Exército Confederado se rendeu, e a trágica Guerra Civil, que durou quatro anos, finalmente chegou ao fim. Lincoln alcançou os dois enormes propósitos de preservar a União e abolir a escravidão. Ele estava determinado a abordar a reconstrução pós-guerra (Reconstrução) com uma atitude de tolerância: "com malícia para com ninguém, com caridade para com todos".
+Em 9 de abril de 1865, o general Lee se rendeu em Appomattox, um marco importante no caminho para o fim da guerra. A Guerra Civil não terminou por completo naquele dia: outras forças confederadas se renderam nas semanas e meses seguintes, conforme registra o Serviço Nacional de Parques dos EUA ([NPS](https://www.nps.gov/apco/learn/historyculture/surrender-events-after-appomattox.htm)). Lincoln buscou preservar a União e promoveu a abolição por meio da 13ª Emenda.
 
 No entanto, essa alegria pela paz durou pouco. Apenas cinco dias após a rendição, em 14 de abril de 1865, enquanto assistia a uma peça no Teatro Ford em Washington, D.C., Lincoln foi morto a tiros pelo ator John Wilkes Booth, um simpatizante do Sul, e morreu na manhã seguinte. Ele tinha 56 anos de idade. Ele deixou este mundo sem ver uma nação unificada.
 

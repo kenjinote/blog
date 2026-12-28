@@ -1,12 +1,12 @@
 ---
 title: "Abraham Lincoln: Vida y filosofía del 'Gran Emancipador' que guio a una nación dividida"
 date: "2026-09-24T19:44:38+09:00"
-date: 2026-09-23T19:46:03+09:00
+lastmod: 2026-12-28T00:00:00+09:00
 categories: ["biography"]
 tags: ["abraham-lincoln", "history"]
 image: "eyecatch.jpg"
 slug: "biography-abraham-lincoln"
-description: "El 16º presidente de los Estados Unidos, Abraham Lincoln. Ampliamente conocido como el \"Padre de la Emancipación\", es la figura que superó la Guerra Civil,"
+description: "Biografía de Abraham Lincoln: su vida, la Guerra Civil, la Proclamación de Emancipación y su legado político."
 ---
 
 {{< figure src="abraham-lincoln.webp" alt="Abraham Lincoln" caption="Abraham Lincoln" class="portrait-half" width="1154" height="1600" loading="lazy" >}}
@@ -35,7 +35,7 @@ En abril de 1861, apenas un mes después de la toma de posesión de Lincoln, est
 
 ## Punto de inflexión histórico: La Proclamación de Emancipación y el Discurso de Gettysburg
 
-A medida que la guerra se prolongaba, Lincoln tomó una decisión trascendental. El 1 de enero de 1863, emitió la "Proclamación de Emancipación" (Emancipation Proclamation). Con esto, se declaró legalmente la liberación de los esclavos en los estados del Sur que se encontraban en rebelión. Aunque esta proclamación no liberó inmediatamente a todos los esclavos, tuvo el significado histórico de elevar el objetivo de la guerra de una mera "preservación de la Unión" a una "lucha por la libertad y la dignidad humana".
+A medida que la guerra se prolongaba, Lincoln tomó una decisión trascendental. El 1 de enero de 1863 emitió la «Proclamación de Emancipación». La proclamación se aplicaba a las personas esclavizadas en las zonas designadas que seguían en rebelión; no se aplicaba a los estados fronterizos leales ni abolió la esclavitud en todo el país. Para abolirla en todo Estados Unidos fue necesaria la Decimotercera Enmienda ([Archivos Nacionales de EE. UU.](https://www.archives.gov/milestone-documents/13th-amendment)). Aun así, la proclamación añadió la emancipación a la preservación de la Unión como objetivo histórico de la guerra.
 
 En noviembre de ese mismo año, durante la ceremonia de dedicación del Cementerio Nacional de los Caídos en Gettysburg, Pensilvania, lugar de una feroz batalla, pronunció un breve discurso que pasaría a la historia: el llamado "Discurso de Gettysburg". Allí reafirmó el nacimiento de la nación y los ideales de libertad, y apeló a que la misión de los que quedaron es asegurar que "el gobierno del pueblo, por el pueblo, para el pueblo" (Government of the people, by the people, for the people) no desaparezca de la faz de la tierra. Este discurso de aproximadamente dos minutos capturó magistralmente la esencia de la democracia estadounidense y será recordado eternamente por las generaciones venideras.
 
@@ -53,16 +53,16 @@ graph TD
     E --> G["Discurso de Gettysburg (1863)"]
     F --> H["Cambio moral de la guerra"]
     G --> I["Redefinición de los ideales democráticos"]
-    H --> J["Abolición de la esclavitud (13ª Enmienda)"]
+    H --> J["Ratificación de la Decimotercera Enmienda; abolición nacional (6 dic. 1865)"]
     I --> K["Preservación de la Unión"]
-    J --> L["Asesinato (1865)"]
-    K --> L
+    L --> J
+    K --> L["Asesinato (14 abr. 1865)"]
     L --> M["Legado global perdurable de libertad"]
 ```
 
 ## Asesinato e impacto en la posteridad: Ideales inmortales
 
-El 9 de abril de 1865, el general Lee del ejército confederado se rindió, y la trágica Guerra Civil, que duró cuatro años, finalmente llegó a su fin. Lincoln había logrado sus dos gigantescos objetivos: la preservación de la Unión y la abolición de la esclavitud. Estaba decidido a afrontar la reconstrucción de la posguerra (Reconstruction) con una actitud tolerante, declarando: "con malicia hacia nadie, con caridad para todos".
+El 9 de abril de 1865, el general Lee se rindió en Appomattox, un importante punto de inflexión hacia el final de la guerra. La Guerra Civil no terminó por completo ese día: otras fuerzas confederadas se rindieron durante las semanas y los meses siguientes, como documenta el Servicio de Parques Nacionales de EE. UU. ([NPS](https://www.nps.gov/apco/learn/historyculture/surrender-events-after-appomattox.htm)). Lincoln trabajó para preservar la Unión y promovió la abolición mediante la Decimotercera Enmienda. Estaba decidido a afrontar la reconstrucción de la posguerra (Reconstruction) con una actitud tolerante, declarando: "con malicia hacia nadie, con caridad para todos".
 
 Sin embargo, esa alegría de paz duró poco. Apenas cinco días después de la rendición, el 14 de abril de 1865, mientras veía una obra en el Teatro Ford en Washington D.C., Lincoln fue asesinado por una bala disparada por John Wilkes Booth, un actor simpatizante del Sur, y falleció a la mañana siguiente. Tenía 56 años. Dejó este mundo sin poder ver a la nación unificada.
 

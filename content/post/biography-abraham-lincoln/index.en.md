@@ -1,12 +1,12 @@
 ---
 title: "Abraham Lincoln: The Life and Philosophy of the 'Great Emancipator' Who Led a Divided Nation"
 date: "2026-09-24T19:44:38+09:00"
-date: 2026-09-23T19:46:03+09:00
+lastmod: 2026-12-28T00:00:00+09:00
 categories: ["biography"]
 tags: ["abraham-lincoln", "history"]
 image: "eyecatch.jpg"
 slug: "biography-abraham-lincoln"
-description: "Abraham Lincoln, the 16th President of the United States. Widely known as the \"Father of Emancipation,\" he is the figure who overcame the American Civil Wa"
+description: "A concise biography of Abraham Lincoln, his wartime policies, the Civil War, emancipation, and his legacy."
 ---
 
 {{< figure src="abraham-lincoln.webp" alt="Abraham Lincoln" caption="Abraham Lincoln" class="portrait-half" width="1154" height="1600" loading="lazy" >}}
@@ -35,7 +35,7 @@ In April 1861, just one month after Lincoln's inauguration, the American Civil W
 
 ## A Historical Turning Point: The Emancipation Proclamation and the Gettysburg Address
 
-As the war prolonged, Lincoln made a momentous decision. On January 1, 1863, he issued the "Emancipation Proclamation." This legally declared the freedom of slaves in the Southern states that were in rebellion. While this proclamation did not immediately free all slaves, it held historical significance by elevating the purpose of the war from merely "preserving the Union" to a "fight for human freedom and dignity."
+As the war prolonged, Lincoln made a momentous decision. On January 1, 1863, he issued the "Emancipation Proclamation." The proclamation applied to enslaved people in designated areas still in rebellion; it did not apply to loyal border states and did not abolish slavery nationwide. The 13th Amendment was needed to end slavery throughout the United States ([U.S. National Archives](https://www.archives.gov/milestone-documents/13th-amendment)). The proclamation nevertheless changed the meaning of the war by adding emancipation to the goal of preserving the Union.
 
 In November of the same year, at the dedication ceremony for the National Cemetery in Gettysburg, Pennsylvania—a site of fierce fighting—he delivered a short speech that would go down in history: the "Gettysburg Address." Here, he reaffirmed the birth of the nation and the ideals of freedom, appealing that ensuring "government of the people, by the people, for the people" shall not perish from the earth was the very mission of those left behind. This approximately two-minute speech perfectly captured the essence of American democracy and will be eternally remembered by future generations.
 
@@ -53,16 +53,16 @@ graph TD
     E --> G["Gettysburg Address (1863)"]
     F --> H["Moral Shift of the War"]
     G --> I["Redefining Democratic Ideals"]
-    H --> J["Abolition of Slavery (13th Amendment)"]
+    H --> J["13th Amendment ratified; slavery abolished nationwide (Dec. 6, 1865)"]
     I --> K["Preservation of the Union"]
-    J --> L["Assassination (1865)"]
-    K --> L
+    L --> J
+    K --> L["Assassination (Apr. 14, 1865)"]
     L --> M["Enduring Global Legacy of Freedom"]
 ```
 
 ## Assassination and Impact on Future Generations: Immortal Ideals
 
-On April 9, 1865, Confederate General Robert E. Lee surrendered, finally bringing an end to the tragic four-year-long American Civil War. Lincoln had achieved his two colossal goals: preserving the Union and abolishing slavery. As he faced post-war Reconstruction, he was determined to approach it with a forgiving attitude of "with malice toward none, with charity for all."
+On April 9, 1865, Confederate General Robert E. Lee surrendered at Appomattox, a major turning point toward the end of the war. The entire Civil War did not end that day: other Confederate forces surrendered over the following weeks and months, as the National Park Service documents ([U.S. National Park Service](https://www.nps.gov/apco/learn/historyculture/surrender-events-after-appomattox.htm)). Lincoln worked to preserve the Union and advanced abolition through the 13th Amendment. As he faced post-war Reconstruction, he was determined to approach it with a forgiving attitude of "with malice toward none, with charity for all."
 
 However, this joy of peace was short-lived. On April 14, 1865, just five days after the surrender, while attending a play at Ford's Theatre in Washington, D.C., Lincoln was struck by an assassin's bullet from John Wilkes Booth, an actor and Southern sympathizer. He passed away the following morning at the age of 56. He departed this world without being able to see the nation reunified.
 

@@ -1,12 +1,12 @@
 ---
 title: "Abraham Lincoln : La vie et la philosophie du « Grand Émancipateur » qui a guidé une nation divisée"
 date: "2026-09-24T19:44:38+09:00"
-date: 2026-09-23T19:46:03+09:00
+lastmod: 2026-12-28T00:00:00+09:00
 categories: ["biography"]
 tags: ["abraham-lincoln", "history"]
 image: "eyecatch.jpg"
 slug: "biography-abraham-lincoln"
-description: "Abraham Lincoln, 16e président des États-Unis. Largement connu comme le « Père de l'émancipation des esclaves », il est l'homme qui a surmonté la guerre de"
+description: "Biographie d’Abraham Lincoln : sa vie politique, la guerre de Sécession, la Proclamation d’émancipation et son héritage."
 ---
 
 {{< figure src="abraham-lincoln.webp" alt="Abraham Lincoln" caption="Abraham Lincoln" class="portrait-half" width="1154" height="1600" loading="lazy" >}}
@@ -35,7 +35,7 @@ En avril 1861, un mois seulement après l'investiture de Lincoln, la guerre de S
 
 ## Un tournant historique : La proclamation d'émancipation et le discours de Gettysburg
 
-Alors que la guerre se prolongeait, Lincoln a pris une décision majeure. Le 1er janvier 1863, il a publié la « Proclamation d'émancipation » (Emancipation Proclamation). Celle-ci déclarait légalement libres les esclaves dans les États du Sud en rébellion. Bien que cette proclamation n'ait pas libéré tous les esclaves immédiatement, elle avait une importance historique en élevant le but de la guerre de la simple « préservation de l'Union » à une « lutte pour la liberté et la dignité humaine ».
+Alors que la guerre se prolongeait, Lincoln prit une décision majeure. Le 1er janvier 1863, il publia la « Proclamation d’émancipation ». Celle-ci s’appliquait aux personnes réduites en esclavage dans les zones désignées qui étaient encore en rébellion; elle ne concernait pas les États frontaliers restés dans l’Union et n’abolissait pas l’esclavage à l’échelle nationale. Le treizième amendement était nécessaire pour l’abolir dans tout le pays ([Archives nationales des États-Unis](https://www.archives.gov/milestone-documents/13th-amendment)). La proclamation ajouta néanmoins l’émancipation à la préservation de l’Union parmi les objectifs historiques de la guerre.
 
 En novembre de la même année, lors de la cérémonie de consécration du cimetière militaire national de Gettysburg, en Pennsylvanie, un site de bataille féroce, il a prononcé un court discours resté dans l'histoire. Il s'agit du fameux « Discours de Gettysburg ». Il y a réaffirmé la naissance de la nation et les idéaux de liberté, et a plaidé pour que la mission des survivants soit de s'assurer que le « gouvernement du peuple, par le peuple, pour le peuple (Government of the people, by the people, for the people) » ne disparaisse pas de la terre. Ce discours d'environ deux minutes exprime brillamment l'essence de la démocratie américaine et sera transmis pour l'éternité.
 
@@ -53,16 +53,16 @@ graph TD
     E --> G["Discours de Gettysburg (1863)"]
     F --> H["Changement moral de la guerre"]
     G --> I["Redéfinition des idéaux démocratiques"]
-    H --> J["Abolition de l'esclavage (13e amendement)"]
+    H --> J["13e amendement ratifié ; abolition nationale de l’esclavage (6 déc. 1865)"]
     I --> K["Préservation de l'Union"]
-    J --> L["Assassinat (1865)"]
-    K --> L
+    L --> J
+    K --> L["Assassinat (14 avr. 1865)"]
     L --> M["Héritage mondial durable de la liberté"]
 ```
 
 ## L'assassinat et l'impact sur la postérité : Un idéal immortel
 
-Le 9 avril 1865, le général Lee des forces confédérées se rend, mettant enfin un terme à la tragique guerre de Sécession qui avait duré quatre ans. Lincoln a atteint ses deux objectifs colossaux : préserver l'Union et abolir l'esclavage. En vue de la reconstruction d'après-guerre (Reconstruction), il était résolu à faire preuve de tolérance, « sans malveillance envers quiconque, avec charité pour tous ».
+Le 9 avril 1865, le général Lee se rendit à Appomattox, étape décisive vers la fin de la guerre. La guerre de Sécession ne prit pas entièrement fin ce jour-là : d’autres forces confédérées se rendirent au cours des semaines et des mois suivants, comme le documente le Service des parcs nationaux des États-Unis ([NPS](https://www.nps.gov/apco/learn/historyculture/surrender-events-after-appomattox.htm)). Lincoln œuvra à préserver l’Union et fit avancer l’abolition par le treizième amendement.
 
 Cependant, cette joie de la paix fut de courte durée. Le 14 avril 1865, seulement cinq jours après la reddition, alors qu'il assistait à une pièce de théâtre au théâtre Ford de Washington D.C., Lincoln a été abattu par l'acteur John Wilkes Booth, un sympathisant du Sud, et a rendu son dernier soupir le lendemain matin. Il avait 56 ans. Il a quitté ce monde sans voir la nation unifiée.
 

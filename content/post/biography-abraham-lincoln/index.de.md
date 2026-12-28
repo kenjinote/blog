@@ -1,12 +1,12 @@
 ---
 title: "Abraham Lincoln: Leben und Philosophie des „Großen Befreiers“, der eine gespaltene Nation führte"
 date: "2026-09-24T19:44:38+09:00"
-date: 2026-09-23T19:46:03+09:00
+lastmod: 2026-12-28T00:00:00+09:00
 categories: ["biography"]
 tags: ["abraham-lincoln", "history"]
 image: "eyecatch.jpg"
 slug: "biography-abraham-lincoln"
-description: "Abraham Lincoln, der 16. Präsident der Vereinigten Staaten von Amerika. Er ist weithin als der „Vater der Sklavenbefreiung“ bekannt und der Mann, der den B"
+description: "Ein Überblick über Abraham Lincolns Leben und Politik, den Bürgerkrieg, die Emanzipationsproklamation und sein Vermächtnis."
 ---
 
 {{< figure src="abraham-lincoln.webp" alt="Abraham Lincoln" caption="Abraham Lincoln" class="portrait-half" width="1154" height="1600" loading="lazy" >}}
@@ -35,7 +35,7 @@ Im April 1861, nur einen Monat nach Lincolns Amtsantritt, brach der Amerikanisch
 
 ## Historischer Wendepunkt: Die Emanzipationsproklamation und die Gettysburg-Rede
 
-Während der Krieg sich hinzog, traf Lincoln eine schwerwiegende Entscheidung. Am 1. Januar 1863 erließ er die „Emanzipationsproklamation“ (Emancipation Proclamation). Damit wurde die Befreiung der Sklaven in den rebellierenden Südstaaten rechtlich erklärt. Obwohl diese Proklamation nicht sofort alle Sklaven befreite, hatte sie die historische Bedeutung, dass sie das Ziel des Krieges von der bloßen „Erhaltung der Union“ zu einem „Kampf für menschliche Freiheit und Würde“ erhob.
+Während der Krieg sich hinzog, traf Lincoln eine schwerwiegende Entscheidung. Am 1. Januar 1863 erließ er die „Emanzipationsproklamation“ (Emancipation Proclamation). Die Proklamation galt für versklavte Menschen in den darin bezeichneten Gebieten, die sich weiterhin im Aufstand befanden. Sie galt nicht für die loyalen Grenzstaaten und beendete die Sklaverei nicht sofort landesweit. Für ihre Abschaffung in den gesamten Vereinigten Staaten war der 13. Zusatzartikel erforderlich ([US-Nationalarchiv](https://www.archives.gov/milestone-documents/13th-amendment)). Die Proklamation veränderte die Kriegsziele historisch und ergänzte den Erhalt der Union um die Frage der menschlichen Freiheit.
 
 Im November desselben Jahres hielt er bei der Einweihung des Nationalfriedhofs in Gettysburg, Pennsylvania, das Schauplatz heftiger Kämpfe gewesen war, eine kurze Rede, die in die Geschichte eingehen sollte. Dies ist die sogenannte „Gettysburg-Rede“. Darin bekräftigte er die Geburt der Nation und die Ideale der Freiheit und appellierte, dass es die Mission der Hinterbliebenen sei, dafür zu sorgen, dass „die Regierung des Volkes, durch das Volk und für das Volk“ nicht von der Erde verschwindet. Diese etwa zweiminütige Rede brachte die Essenz der amerikanischen Demokratie brillant zum Ausdruck und wird der Nachwelt für immer in Erinnerung bleiben.
 
@@ -53,16 +53,16 @@ graph TD
     E --> G["Gettysburg-Rede (1863)"]
     F --> H["Moralischer Wandel des Krieges"]
     G --> I["Neudefinition demokratischer Ideale"]
-    H --> J["Abschaffung der Sklaverei (13. Zusatzartikel)"]
+    H --> J["13. Zusatzartikel ratifiziert; Sklaverei landesweit abgeschafft (6. Dez. 1865)"]
     I --> K["Erhaltung der Union"]
-    J --> L["Ermordung (1865)"]
-    K --> L
+    L --> J
+    K --> L["Ermordung (14. Apr. 1865)"]
     L --> M["Anhaltendes globales Vermächtnis der Freiheit"]
 ```
 
 ## Ermordung und Einfluss auf die Nachwelt: Unsterbliche Ideale
 
-Am 9. April 1865 kapitulierte General Lee von der Konföderierten Armee, und der vierjährige, tragische Bürgerkrieg endete schließlich. Lincoln hatte seine beiden großen Ziele erreicht: die Erhaltung der Union und die Abschaffung der Sklaverei. Für den Wiederaufbau (Reconstruction) nach dem Krieg war er entschlossen, mit einer toleranten Haltung vorzugehen: „Mit Groll gegen niemanden, mit Nächstenliebe für alle“.
+Am 9. April 1865 kapitulierte General Lee in Appomattox. Dies war ein entscheidender Wendepunkt auf dem Weg zum Ende des Bürgerkriegs, doch der gesamte Krieg endete nicht an diesem Tag. Weitere konföderierte Truppen kapitulierten in den folgenden Wochen und Monaten; der US-National Park Service dokumentiert mehrere dieser Kapitulationen ([US-National Park Service](https://www.nps.gov/apco/learn/historyculture/surrender-events-after-appomattox.htm)). Lincoln setzte sich für den Erhalt der Union ein und trieb die Abschaffung der Sklaverei durch den 13. Zusatzartikel voran. Für den Wiederaufbau (Reconstruction) nach dem Krieg war er entschlossen, mit einer toleranten Haltung vorzugehen: „Mit Groll gegen niemanden, mit Nächstenliebe für alle“.
 
 Doch die Freude über diesen Frieden war nur von kurzer Dauer. Nur fünf Tage nach der Kapitulation, am 14. April 1865, wurde Lincoln beim Besuch einer Vorstellung im Ford’s Theatre in Washington, D.C. von dem Südstaaten-Sympathisanten und Schauspieler John Wilkes Booth niedergeschossen und starb am nächsten Morgen. Er wurde 56 Jahre alt. Ohne eine geeinte Nation erlebt zu haben, verstarb er.
 

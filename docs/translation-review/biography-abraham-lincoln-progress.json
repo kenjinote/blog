@@ -1,0 +1,190 @@
+{
+  "status": "article_translation_review_complete_full_site_build_and_postpublication_check_pending",
+  "checkedAt": "2026-12-28",
+  "reviewer": "Codex (AI)",
+  "reviewLedgerUpdated": true,
+  "article": "post/biography-abraham-lincoln",
+  "sourceLocale": "default",
+  "locales": {
+    "default": {
+      "path": "content/post/biography-abraham-lincoln/index.md",
+      "bytes": 9324,
+      "sha256": "63ab75672a1374422cea4a1ca508b0c7005491c498523c57e0ed459f741aefd8",
+      "h2": 5,
+      "h3": 1,
+      "mermaid": 1,
+      "mathBlocks": 0,
+      "links": 2
+    },
+    "en": {
+      "path": "content/post/biography-abraham-lincoln/index.en.md",
+      "bytes": 7945,
+      "sha256": "c5c82f3ca67a73b5f543b606f9b16eba21764d0f9144a39cc07fca3d965f35ed",
+      "h2": 5,
+      "h3": 1,
+      "mermaid": 1,
+      "mathBlocks": 0,
+      "links": 2
+    },
+    "zh-cn": {
+      "path": "content/post/biography-abraham-lincoln/index.zh-cn.md",
+      "bytes": 6895,
+      "sha256": "321caa7d8d6292af73bd425f3259aa58305afbd564d0567a7839fbad5af94a27",
+      "h2": 5,
+      "h3": 1,
+      "mermaid": 1,
+      "mathBlocks": 0,
+      "links": 2
+    },
+    "es": {
+      "path": "content/post/biography-abraham-lincoln/index.es.md",
+      "bytes": 8723,
+      "sha256": "b9eca88e1719b34dfbd97bfc54e4a17a25e4a3bf7f189915b125b9077aa19e80",
+      "h2": 5,
+      "h3": 1,
+      "mermaid": 1,
+      "mathBlocks": 0,
+      "links": 2
+    },
+    "ko": {
+      "path": "content/post/biography-abraham-lincoln/index.ko.md",
+      "bytes": 8461,
+      "sha256": "02a2e41bafae00335d501870a5246aadc616a1182c174c6cc5fd2715a86e1f20",
+      "h2": 5,
+      "h3": 1,
+      "mermaid": 1,
+      "mathBlocks": 0,
+      "links": 2
+    },
+    "pt": {
+      "path": "content/post/biography-abraham-lincoln/index.pt.md",
+      "bytes": 8145,
+      "sha256": "1ff78f34d3e263cab5c9c05d3bb2122574474816a6092eb65004c09df6f10448",
+      "h2": 5,
+      "h3": 1,
+      "mermaid": 1,
+      "mathBlocks": 0,
+      "links": 2
+    },
+    "zh-tw": {
+      "path": "content/post/biography-abraham-lincoln/index.zh-tw.md",
+      "bytes": 6874,
+      "sha256": "b0eaaffcf4df26b98c143b2b5d1618d360ba46841e2fa1bce435671a96135a0b",
+      "h2": 5,
+      "h3": 1,
+      "mermaid": 1,
+      "mathBlocks": 0,
+      "links": 2
+    },
+    "hi": {
+      "path": "content/post/biography-abraham-lincoln/index.hi.md",
+      "bytes": 17505,
+      "sha256": "fb8c33ae76a370aab5647750f471e88e5719a8d2533c50fb3cb757e0b0b4f01e",
+      "h2": 5,
+      "h3": 1,
+      "mermaid": 1,
+      "mathBlocks": 0,
+      "links": 2
+    },
+    "fr": {
+      "path": "content/post/biography-abraham-lincoln/index.fr.md",
+      "bytes": 8684,
+      "sha256": "328b515f1a31e591f83df4ece6b2b47c21b201e9c459fd6791473931b352a895",
+      "h2": 5,
+      "h3": 1,
+      "mermaid": 1,
+      "mathBlocks": 0,
+      "links": 2
+    },
+    "de": {
+      "path": "content/post/biography-abraham-lincoln/index.de.md",
+      "bytes": 8785,
+      "sha256": "f185eec03aedf9f272bd36534e2ce4a02cea76644769a3456044fbf70bf00b46",
+      "h2": 5,
+      "h3": 1,
+      "mermaid": 1,
+      "mathBlocks": 0,
+      "links": 2
+    },
+    "ar": {
+      "path": "content/post/biography-abraham-lincoln/index.ar.md",
+      "bytes": 11434,
+      "sha256": "2638d0030a112c74d878db896ec66554dea42b131de3cc77ae9289d611feb90c",
+      "h2": 5,
+      "h3": 1,
+      "mermaid": 1,
+      "mathBlocks": 0,
+      "links": 2
+    },
+    "ru": {
+      "path": "content/post/biography-abraham-lincoln/index.ru.md",
+      "bytes": 13480,
+      "sha256": "94267196cb9c4fe6d0862bc6d6f656fae4dfea5d46a88f3339b64f1a6093fa45",
+      "h2": 5,
+      "h3": 1,
+      "mermaid": 1,
+      "mathBlocks": 0,
+      "links": 2
+    },
+    "id": {
+      "path": "content/post/biography-abraham-lincoln/index.id.md",
+      "bytes": 8131,
+      "sha256": "9a49eecbc497534a1bff12794a90004124ff9bab8c04e3542d2da9bcc04a7855",
+      "h2": 5,
+      "h3": 1,
+      "mermaid": 1,
+      "mathBlocks": 0,
+      "links": 2
+    }
+  },
+  "findings": [
+    "The Japanese source had duplicate date metadata and overstated the date of the Civil War’s end; corrected these before review.",
+    "The Emancipation Proclamation scope was clarified against National Archives documentation: it applied to designated rebellious areas and did not itself abolish slavery nationwide.",
+    "Arabic is the first locale reviewed against the current Japanese source; remaining translations have not yet been marked reviewed.",
+    "German was fully compared with the corrected Japanese source on 2026-11-26. Ten translations remain unreviewed.",
+    "English was fully compared with the corrected Japanese source on 2026-11-26. Nine translations remain unreviewed.",
+    "Spanish was fully compared with the corrected Japanese source on 2026-11-26. Eight translations remain unreviewed.",
+    "French was fully compared with the revised Japanese source on 2026-11-26. Seven translations remain unreviewed.",
+    "Hindi was fully compared with the corrected Japanese source on 2026-11-26. Six translations remain unreviewed.",
+    "Indonesian was fully compared with the corrected Japanese source on 2026-11-26. Five translations remain unreviewed.",
+    "Korean was fully compared with the corrected Japanese source on 2026-11-26. Four translations remain unreviewed.",
+    "Portuguese was fully compared with the corrected Japanese source on 2026-11-26. Three translations remain unreviewed.",
+    "Russian was fully compared with the revised Japanese source on 2026-11-26. Two translations remain unreviewed.",
+    "Simplified Chinese was fully compared with the revised Japanese source on 2026-11-26. One translation remains unreviewed.",
+    "All 12 translated editions were fully compared with the current Japanese source and recorded on 2026-11-26; sitewide review is still in progress."
+  ],
+  "completedThisTurn": [
+    "Corrected malformed duplicate date metadata in the Japanese source.",
+    "Corrected the source’s implication that the entire Civil War ended on April 9, 1865; added National Archives and National Park Service references for abolition scope and surrender chronology.",
+    "Reviewed the complete Arabic edition against the corrected Japanese source, updated the affected emancipation and war-ending passages, and verified the staged Hugo output.",
+    "Reviewed the German translation after fixing the Japanese source and Arabic edition: corrected Emancipation Proclamation scope, the post-Appomattox war chronology, metadata, and flowchart; checked terms and official-source citations.",
+    "Reviewed English against the corrected source: clarified the Emancipation Proclamation and 13th Amendment, corrected the end-of-war timeline and flowchart, repaired metadata, and passed the 104-page staged multilingual build.",
+    "Reviewed Spanish against the revised source, corrected the Proclamation scope, Civil War chronology, metadata and flowchart, then generated the article and passed the 104-page multilingual check.",
+    "Reviewed French against the revised source, corrected the Proclamation scope, post-Appomattox chronology, date/description metadata and flowchart, then passed the 104-page staged multilingual build.",
+    "Reviewed Hindi against the revised source, corrected the Emancipation Proclamation scope, post-Appomattox chronology, metadata and flowchart, then passed the 104-page staged multilingual validation.",
+    "Reviewed Indonesian against the revised source, corrected Proclamation scope, Civil War end chronology, metadata and Mermaid node, then generated the page and passed the 104-page multilingual verifier.",
+    "Reviewed Korean against the revised source, corrected emancipation scope, post-Appomattox timeline, duplicate date metadata and flowchart, then passed the staged 104-page multilingual validation.",
+    "Reviewed Portuguese against the revised source, corrected the Emancipation Proclamation scope, war chronology, duplicate date/description metadata and flowchart; Hugo article build and multilingual verifier passed.",
+    "Reviewed Russian against the revised source, corrected emancipation scope, the post-Appomattox chronology, metadata and Mermaid chronology; the 104-page staged Hugo multilingual build passed.",
+    "Reviewed Simplified Chinese against the corrected source, corrected Proclamation scope and Civil War chronology, and passed the 104-page staged multilingual build.",
+    "Completed Traditional Chinese using the reviewed Simplified Chinese text as semantic source; converted to Taiwan Traditional with OpenCC s2twp, checked locale terms/script, and passed the 104-page multilingual build.",
+    "Rechecked the Emancipation Proclamation scope and the end-of-war chronology in the Japanese source and all 12 translations against the U.S. National Archives and National Park Service.",
+    "Fixed the flowchart chronology across all 13 editions: Lincoln’s April 14, 1865 assassination now precedes the 13th Amendment’s December 6, 1865 ratification.",
+    "Removed UTF-8 BOMs, synchronized lastmod metadata to 2026-12-28, and parsed all 13 front matters successfully."
+  ],
+  "remaining": "All 12 translations have a complete AI content review. Full-site build and post-publication checks for the current revision remain pending; the rest of the sitewide article queue remains open.",
+  "reviewedLocales": [
+    "ar",
+    "de",
+    "en",
+    "es",
+    "fr",
+    "hi",
+    "id",
+    "ko",
+    "pt",
+    "ru",
+    "zh-cn",
+    "zh-tw"
+  ]
+}
