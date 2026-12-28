@@ -248,6 +248,8 @@ Definisi epigenetika dapat berbeda antarbidang. Di sini, istilah ini merujuk pad
 
 Pola makan, paparan tembakau, aktivitas fisik, stres, dan tidur dapat berkaitan dengan perubahan pada sebagian penanda epigenetik. Namun, perbedaan kesehatan atau sifat pada kembar tidak dapat dijelaskan oleh perbedaan epigenetik saja. Pergeseran epigenetik teramati seiring usia; faktor lingkungan, acak, dan genetik dapat berkontribusi, sementara kaitannya dengan penyakit berbeda menurut sifat yang diteliti.
 
+**References:** [An operational definition of epigenetics](https://pmc.ncbi.nlm.nih.gov/articles/PMC3959995/); [DNA methylation: roles in mammalian development](https://www.nature.com/articles/nrg3354).
+
 ### 4.3 Telomer dan Senesens Replikatif: Batas Hayflick
 
 Sel normal pun dapat memiliki kapasitas proliferasi yang terbatas dalam kultur. Pada 1961, Leonard Hayflick dan Paul Moorhead melaporkan bahwa galur fibroblas diploid normal yang berasal dari janin manusia berhenti berproliferasi setelah sekitar 50 kali subkultur. Pengamatan ini dikenal sebagai batas Hayflick; bukan berarti semua sel berhenti membelah setelah jumlah pembelahan yang sama.

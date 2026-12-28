@@ -251,6 +251,8 @@ The definition of epigenetics varies across fields. Here, it refers to regulatio
 
 Diet, tobacco exposure, physical activity, stress, and sleep can be associated with changes in some epigenetic marks. However, differences in the health or traits of twins cannot be explained by epigenetic differences alone. Epigenetic drift is observed with age, with environmental, stochastic, and genetic factors potentially contributing; its relationship to disease varies by trait.
 
+**References:** [An operational definition of epigenetics](https://pmc.ncbi.nlm.nih.gov/articles/PMC3959995/); [DNA methylation: roles in mammalian development](https://www.nature.com/articles/nrg3354).
+
 ### 4.3 Telomeres and Replicative Senescence: The Hayflick Limit
 
 Even normal cells can have a finite proliferative capacity in culture. In 1961, Leonard Hayflick and Paul Moorhead reported that normal diploid fibroblast strains derived from human fetuses stopped proliferating after roughly 50 subcultivations. This observation is known as the Hayflick limit; it does not mean that every cell stops dividing after the same number of divisions.

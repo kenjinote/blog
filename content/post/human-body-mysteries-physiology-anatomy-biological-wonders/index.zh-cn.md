@@ -245,6 +245,8 @@ Treg是表达Foxp3、帮助维持外周免疫耐受的一类T细胞。它们通�
 
 饮食、烟草暴露、运动、压力和睡眠可能与部分表观遗传标记的变化有关。不过，双胞胎在健康或性状上的差异不能仅用表观遗传差异解释。随着年龄增长可观察到表观遗传漂移，环境、随机变化和遗传因素都可能参与其中；它与疾病的关系因具体性状而异。
 
+**References:** [An operational definition of epigenetics](https://pmc.ncbi.nlm.nih.gov/articles/PMC3959995/); [DNA methylation: roles in mammalian development](https://www.nature.com/articles/nrg3354).
+
 ### 4.3 端粒与复制性衰老：海弗利克极限
 
 正常细胞在培养条件下也可能具有有限的增殖能力。1961年，Leonard Hayflick和Paul Moorhead报告称，来自人类胎儿的正常二倍体成纤维细胞株在约50次传代后停止增殖。这一观察被称为海弗利克极限，但不表示所有细胞都会在相同分裂次数后停止。

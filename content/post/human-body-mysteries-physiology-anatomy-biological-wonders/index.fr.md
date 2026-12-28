@@ -260,6 +260,8 @@ La définition de l’épigénétique varie selon les disciplines. Ici, elle dé
 
 L’alimentation, le tabac, l’activité physique, le stress et le sommeil peuvent être associés à des changements de certaines marques épigénétiques. Toutefois, les différences de santé ou de traits entre jumeaux ne s’expliquent pas uniquement par des différences épigénétiques. Une dérive épigénétique est observée avec l’âge; des facteurs environnementaux, aléatoires et génétiques peuvent y contribuer, et son lien avec les maladies varie selon le caractère.
 
+**References:** [An operational definition of epigenetics](https://pmc.ncbi.nlm.nih.gov/articles/PMC3959995/); [DNA methylation: roles in mammalian development](https://www.nature.com/articles/nrg3354).
+
 ### 4.3 Télomères et sénescence réplicative : la limite de Hayflick
 
 Même les cellules normales peuvent avoir une capacité de prolifération limitée en culture. En 1961, Leonard Hayflick et Paul Moorhead ont rapporté que des souches diploïdes normales de fibroblastes fœtaux humains cessaient de proliférer après environ 50 passages. Cette observation est appelée limite de Hayflick ; elle ne signifie pas que toutes les cellules cessent de se diviser après le même nombre de divisions.

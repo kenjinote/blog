@@ -261,6 +261,8 @@ A definição de epigenética varia entre áreas. Aqui, ela se refere à regula�
 
 Alimentação, tabagismo, atividade física, estresse e sono podem estar associados a mudanças em algumas marcas epigenéticas. No entanto, diferenças de saúde ou de características entre gêmeos não podem ser explicadas apenas por diferenças epigenéticas. Observa-se deriva epigenética com a idade, à qual fatores ambientais, aleatórios e genéticos podem contribuir; sua relação com doenças varia conforme a característica.
 
+**References:** [An operational definition of epigenetics](https://pmc.ncbi.nlm.nih.gov/articles/PMC3959995/); [DNA methylation: roles in mammalian development](https://www.nature.com/articles/nrg3354).
+
 ### 4.3 Telômeros e Senescência Replicativa: o Limite de Hayflick
 
 Mesmo células normais podem ter capacidade proliferativa limitada em cultura. Em 1961, Leonard Hayflick e Paul Moorhead relataram que linhagens diploides normais de fibroblastos fetais humanos paravam de proliferar após cerca de 50 subcultivos. Essa observação é conhecida como limite de Hayflick; ela não significa que todas as células parem de se dividir após o mesmo número de divisões.

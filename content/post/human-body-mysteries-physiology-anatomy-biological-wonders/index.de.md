@@ -258,6 +258,8 @@ Der Begriff Epigenetik wird je nach Fachgebiet unterschiedlich definiert. Hier b
 
 Ernährung, Rauchen, Bewegung, Stress und Schlaf können mit Veränderungen bestimmter epigenetischer Markierungen zusammenhängen. Unterschiede in Gesundheit oder Merkmalen eineiiger Zwillinge lassen sich jedoch nicht allein dadurch erklären. Epigenetischer Drift wird mit dem Alter beobachtet; Umwelt, Zufall und genetische Faktoren können dazu beitragen, und der Zusammenhang mit Krankheiten unterscheidet sich je nach Merkmal.
 
+**References:** [An operational definition of epigenetics](https://pmc.ncbi.nlm.nih.gov/articles/PMC3959995/); [DNA methylation: roles in mammalian development](https://www.nature.com/articles/nrg3354).
+
 ### 4.3 Telomere und replikative Seneszenz: Die Hayflick-Grenze
 
 Auch normale Zellen können in Kultur nur begrenzt proliferieren. Leonard Hayflick und Paul Moorhead berichteten 1961, dass normale diploide Fibroblastenstämme aus menschlichen Feten nach ungefähr 50 Passagen nicht weiter proliferierten. Diese Beobachtung wird als Hayflick-Grenze bezeichnet; sie bedeutet nicht, dass jede Zelle nach derselben Zahl von Teilungen aufhört.
