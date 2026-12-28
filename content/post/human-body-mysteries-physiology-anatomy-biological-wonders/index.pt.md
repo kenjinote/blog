@@ -309,7 +309,7 @@ O ATP (trifosfato de adenosina) é um dos principais transportadores de energia 
    - O acetil-CoA proveniente de carboidratos e lipídios é oxidado na matriz mitocondrial, reduzindo coenzimas a carreadores eletrônicos de alta energia: NADH e FADH2.
 
 2. **A cadeia transportadora de elétrons e a força próton-motriz**:
-   - Os elétrons de alta energia de NADH e FADH2 percorrem os complexos I a IV até o oxigênio molecular (O2), que se reduz a água (H2O) — razão fundamental da nossa respiração pulmonar.
+   - Elétrons do NADH entram na cadeia pelo complexo I, enquanto elétrons do succinato entram pelo complexo II. Eles passam pela ubiquinona e pelo citocromo c até o complexo IV, onde o oxigênio (O2) é reduzido a água (H2O).
    - A força próton-motriz reúne componentes elétrico e de gradiente de pH, ambos variáveis conforme o estado celular e o método de medição; por isso, não há uma tensão única que possa ser generalizada. O complexo II transfere elétrons do succinato para a ubiquinona, mas não bombeia prótons.
 
 3. **O nanomotor molecular rotativo: F1Fo-ATP sintase**:

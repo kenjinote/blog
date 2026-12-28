@@ -306,7 +306,7 @@ ATP (Adenosintriphosphat) ist ein wichtiger Energieträger, den Zellen nutzen. F
    - Aus dem Abbau von Glukose und Fettsäuren stammendes Acetyl-CoA wird in der mitochondrialen Matrix oxidiert. Dabei werden die energiereichen Reduktionsäquivalente NADH und FADH2 generiert.
 
 2. **Die Atmungskette und die protonenmotorische Kraft**:
-   - Die Elektronen von NADH und FADH2 fließen kaskadenartig über die Komplexe I bis IV zum Sauerstoff (O2), der zu Wasser (H2O) reduziert wird (der biochemische Grund für unsere Atmung).
+   - Elektronen aus NADH treten über Komplex I in die Atmungskette ein, Elektronen aus Succinat über Komplex II. Über Ubichinon und Cytochrom c gelangen sie zu Komplex IV, wo Sauerstoff (O2) zu Wasser (H2O) reduziert wird.
    - Die protonenmotorische Kraft umfasst sowohl das Membranpotential als auch den pH-Gradienten; beide Größen hängen vom Zellzustand und von der Messmethode ab. Daher lässt sich kein einzelner Spannungswert verallgemeinern. Komplex II überträgt Elektronen aus Succinat auf Ubichinon, pumpt aber keine Protonen.
 
 3. **Der rotierende Nanomotor F1Fo-ATP-Synthase**:

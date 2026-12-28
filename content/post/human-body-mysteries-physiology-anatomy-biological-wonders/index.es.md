@@ -309,7 +309,7 @@ El ATP (trifosfato de adenosina) es un importante portador de energía que utili
    - El acetil-CoA procedente de glúcidos y ácidos grasos se oxida en la matriz mitocondrial produciendo electrones de alta energía transportados por NADH y FADH2.
 
 2. **La cadena respiratoria y la fuerza protón-motriz**:
-   - Los electrones de NADH y FADH2 se canalizan a través de los complejos I a IV hasta el oxígeno (O2), que se reduce a agua (H2O), revelando el porqué último de nuestra respiración.
+   - Los electrones del NADH entran en la cadena por el complejo I, mientras que los del succinato lo hacen por el complejo II. Pasan por la ubiquinona y el citocromo c hasta el complejo IV, donde el oxígeno (O2) se reduce a agua (H2O).
    - La fuerza protón-motriz combina un componente eléctrico y otro asociado al gradiente de pH; ambos varían según el estado celular y el método de medición, por lo que no hay un voltaje único generalizable. El complejo II transfiere electrones del succinato a la ubiquinona, pero no bombea protones.
 
 3. **El nanomotor molecular rotatorio: F1Fo-ATP sintasa**:

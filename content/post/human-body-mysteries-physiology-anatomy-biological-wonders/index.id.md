@@ -295,7 +295,7 @@ ATP (adenosin trifosfat) merupakan pembawa energi utama yang digunakan sel. Bebe
    - Asetil-CoA yang dihasilkan dari glikolisis atau beta-oksidasi asam lemak masuk ke matriks mitokondria, didegradasi secara enzimatik untuk menghasilkan senyawa pembawa elektron berenergi tinggi: "NADH" dan "FADH2".
 
 2. **Rantai Transpor Elektron dan Gradien Proton Elektrokimia**:
-   - Kompleks protein I hingga IV yang tertanam pada membran dalam menyalurkan elektron menuruni gradien potensial redoks hingga diterima oleh akseptor akhir molekul oksigen (O2), mereduksinya menjadi air (H2O). Inilah alasan biologis mendasar mengapa manusia harus bernapas menghirup oksigen.
+   - Elektron dari NADH memasuki rantai melalui kompleks I, sedangkan elektron dari suksinat masuk melalui kompleks II. Keduanya melewati ubikuinon dan sitokrom c menuju kompleks IV, tempat oksigen (O2) direduksi menjadi air (H2O).
    - Energi bebas yang dilepaskan selama aliran elektron digunakan oleh Kompleks I, III, dan IV untuk memompa proton (H+) dari matriks ke ruang antarmembran.
    - Gaya gerak proton mencakup komponen listrik dan gradien pH; keduanya berubah menurut keadaan sel dan metode pengukuran, sehingga tidak ada satu nilai tegangan yang berlaku umum. Kompleks II memindahkan elektron dari suksinat ke ubikuinon, tetapi tidak memompa proton.
 

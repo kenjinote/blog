@@ -308,7 +308,7 @@ L’ATP (adénosine triphosphate) est un important vecteur d’énergie utilisé
    - L'acétyl-CoA issu du catabolisme des glucides et des acides gras pénètre dans la matrice mitochondriale où il est oxydé, générant les coenzymes réduites riches en énergie NADH et FADH2.
 
 2. **La chaîne de transport des électrons et la force proton-motrice** :
-   - Les électrons à haut potentiel du NADH et du FADH2 transitent le long des complexes respiratoires I à IV jusqu'à l'oxygène moléculaire (O2), réduit en eau (H2O), expliquant ainsi l'impérieuse nécessité vitale de respirer.
+   - Les électrons provenant du NADH entrent dans la chaîne au complexe I ; ceux provenant du succinate y entrent au complexe II. Ils passent ensuite par la coenzyme Q et le cytochrome c vers le complexe IV ; le dioxygène (O2) y est réduit en eau (H2O).
    - La force proton-motrice comporte une composante électrique et une composante liée au gradient de pH ; toutes deux varient selon la condition cellulaire et la méthode de mesure. Aucune valeur unique de tension ne peut donc être généralisée. Le complexe II transfère les électrons du succinate vers ubiquinone, mais ne pompe pas de protons.
 
 3. **Le moteur moléculaire rotatif : F1Fo-ATP synthase** :

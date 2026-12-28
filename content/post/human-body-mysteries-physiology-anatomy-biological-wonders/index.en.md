@@ -299,7 +299,7 @@ ATP (adenosine triphosphate) is a major energy carrier used by cells. Estimates 
    - Acetyl-CoA derived from glycolysis and fatty acid beta-oxidation enters the mitochondrial matrix, where it is oxidized to CO2, reducing electron carrier coenzymes to yield high-energy NADH and FADH2.
 
 2. **The Electron Transport Chain and Proton-Motive Force**:
-   - High-energy electrons from NADH and FADH2 are transferred down a redox cascade across respiratory Complexes I, II, III, and IV, terminating at molecular oxygen (O2), which is reduced to water (H2O). This electron flow provides the driving energy for Complexes I, III, and IV to pump protons (H+) from the matrix into the intermembrane space.
+   - Electrons from NADH enter the chain at complex I, while electrons from succinate enter at complex II. They pass through ubiquinone and cytochrome c to complex IV, where oxygen (O2) is reduced to water (H2O).
    - The proton-motive force has electrical and pH-gradient components, and both vary with cell state and measurement method, so there is no single voltage to generalize. Complex II transfers electrons from succinate to ubiquinone but does not pump protons.
 
 3. **The Rotary Nanomotor: F1Fo-ATP Synthase**:
