@@ -1,10 +1,10 @@
 {
   "version": 1,
   "article": "post/cross-site-scripting-xss-csrf-security",
-  "updatedAt": "2026-12-28",
+  "updatedAt": "2026-12-29",
   "reviewer": "Codex (AI)",
   "kind": "ai",
-  "status": "full_scope_ai_review_complete_current_full_site_build_and_published_check_pending_after_local_revision",
+  "status": "full_scope_ai_review_complete_current_full_site_build_and_published_check_passed",
   "source": {
     "file": "post/cross-site-scripting-xss-csrf-security/index.md",
     "hash": "3ac521458b83784003257f4e87a82cf8c7ad8e366fc34ed8985220f8385e89e3",
@@ -69,24 +69,40 @@
       "Manual visual and assistive-technology review remains outstanding."
     ],
     "fullSiteIntegration": {
-      "commit": "975813c3297be2357226a452f080f1158911a9bb",
+      "commit": "5c77442b5cc162fdfcbbf44bb894fdbed94dac68",
       "hugoVersion": "v0.139.0 extended",
-      "command": "hugo --source <clean worktree at commit> --destination <fresh output directory> --minify",
+      "command": "hugo --source <clean worktree> --destination <fresh output directory> --minify",
       "localeCount": 14,
-      "generatedHTMLPages": 91570,
-      "priorityArticleRoutes": 42,
-      "routeCheck": "All 3 priority articles present in ja, ar, de, en, es, fr, hi, id, ko, pt, ru, th, zh-cn and zh-tw.",
-      "thaiCheck": "Central Limit Theorem Thai page has lang=th-TH and Thai body text.",
+      "xssRouteCount": 14,
+      "routeCheck": "All 14 XSS routes were generated and inspected for CSP directive and OWASP links.",
+      "exitCode": 0,
+      "durationMs": 1561980,
       "notes": [
-        "Full-site build completed and emitted the 14-locale page summary.",
-        "Hugo warned about missing search/archive layouts and Portuguese theme strings; these warnings were not fatal.",
-        "Browser visual/accessibility and deployed-page checks remain pending."
-      ]
+        "Build ran against XSS source and translation hashes matching the current review ledger.",
+        "Non-fatal missing search/archive layout and Portuguese theme translation warnings remain.",
+        "Production/deployed-page verification and manual visual/accessibility review remain pending.",
+        "Production checks completed against all 14 locale routes; separate manual visual and assistive-technology review remains outstanding."
+      ],
+      "publishedCheck": "All 14 live XSS routes returned HTTP 200 and contained the CSP example and OWASP links."
     },
     "currentRevisionVerification": {
-      "status": "pending_after_local_revision_change",
+      "status": "passed_current_reviewed_hashes",
+      "commit": "5c77442b5cc162fdfcbbf44bb894fdbed94dac68",
+      "hugoVersion": "v0.139.0 extended",
+      "command": "hugo --source D:\\xss-build-5c77442 --destination D:\\xss-build-output-5c77442 --minify",
       "sourceHash": "3ac521458b83784003257f4e87a82cf8c7ad8e366fc34ed8985220f8385e89e3",
-      "note": "Existing full-site build evidence uses an older source hash. Rebuild the full site from the current reviewed hashes after the revision is committed."
+      "translationHashesMatch": true,
+      "localeCount": 14,
+      "xssRouteCount": 14,
+      "renderedChecks": "All 14 localized XSS routes exist. Each rendered page contains the Content-Security-Policy directive and OWASP reference links. The fresh full-site build exited 0 after 1,561,980 ms; Hugo emitted non-fatal missing search/archive layout and Portuguese theme-string warnings.",
+      "publishedCheck": {
+        "status": "passed",
+        "checkedAt": "2026-12-29",
+        "localeCount": 14,
+        "httpStatus": "GET returned 200 for ja, ar, de, en, es, fr, hi, id, ko, pt, ru, th, zh-cn, zh-tw.",
+        "renderedMarkers": "All 14 live pages contain the Content-Security-Policy example and OWASP reference links."
+      },
+      "note": "The full-site build commit matches the reviewed XSS source and translation hashes. The latest changes to other articles are outside this XSS check."
     }
   },
   "integration": {
