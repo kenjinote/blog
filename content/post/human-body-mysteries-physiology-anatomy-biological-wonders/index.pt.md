@@ -298,32 +298,17 @@ A extraordinária complexidade da fisiologia humana decorre do **splicing altern
 
 ### 4.2 Epigenética: Como o destino celular se define sem alterar a sequência de DNA
 
-Queratinócitos da pele, cardiomiócitos ventriculares, fotorreceptores da retina e neurônios corticais contêm exatamente o mesmo código de DNA genômico. Como células providas do mesmo manual adquirem morfologias e funções tão díspares, conservando-as fielmente ao longo de toda a vida?
+Na maioria das células somáticas, as sequências do genoma são bastante semelhantes, mas há exceções, como mutações somáticas e rearranjos gênicos em algumas células imunes. As diferenças de forma e função celular relacionam-se sobretudo aos genes ativos e ao estado de cada célula.
 
-A elucidação vem da **Epigenética**. Ela abrange alterações hereditárias na atividade de expressão gênica e na arquitetura da cromatina que ocorrem sem que haja qualquer mudança na sequência primária de nucleotídeos do DNA.
+A definição de epigenética varia entre áreas. Aqui, ela se refere à regulação de estados de expressão gênica que não podem ser explicados apenas por mudanças na sequência do DNA, incluindo estados mantidos ao longo das divisões celulares. A metilação do DNA e as modificações de histonas participam desses mecanismos, mas nem toda modificação da cromatina é estável ou herdável.
 
 ```
-[Bases moleculares do controle epigenético: Metilação e modificações de histonas]
-
-1. Metilação do DNA:
-   - Adição covalente de um grupo metil (-CH3) ao carbono 5 da citosina
-     em dinucleotídeos CpG (ilhas CpG).
-   - Conduzida por DNA metiltransferases (DNMT1, DNMT3A, DNMT3B).
-   - A metilação de promotores impede a fixação de fatores de transcrição
-     ──> Silenciamento gênico estável e vigoroso.
-
-2. Modificações pós-traducionais de histonas:
-   - O filamento de DNA envolve-se em ~147 pares de bases sobre um octâmero de
-     histonas (duas de cada: H2A, H2B, H3, H4), estruturando os nucleossomos.
-   - As caudas amino-terminais sofrem modificações covalentes reversíveis:
-     - Acetilação de histonas (catalisada por HATs): Anula cargas positivas das
-       lisinas, relaxando a atração com o esqueleto fosfodiéster do DNA ──> A cromatina
-       abre-se em eucromatina, a transcrição é ATIVADA (ON).
-     - Desacetilação de histonas (catalisada por HDACs): Restaura as cargas positivas,
-       compactando a cromatina em heterocromatina densa ──> Transcrição BLOQUEADA (OFF).
+[Exemplos de regulação epigenética: metilação do DNA e modificações de histonas]
+- Metilação do DNA: adição de um grupo metil à citosina. Em vertebrados, é comum em sítios CpG; a metilação de promotores costuma estar associada à redução da transcrição, mas o efeito depende da região e do contexto celular.
+- Modificações de histonas: incluem acetilação e metilação das caudas das histonas. A relação com a transcrição depende do tipo e da localização da modificação e do contexto celular; não há uma regra universal de ligar ou desligar.
 ```
 
-As assinaturas epigenéticas são dinamicamente reescritas por variáveis ambientais: qualidade da dieta, sedentarismo versus exercício físico, tabagismo, substâncias tóxicas, estresse crônico e padrões de sono. Gêmeos monozigóticos (idênticos) compartilham genes idênticos ao nascer, mas distanciam-se ao envelhecer em suas propensões a patologias e ritmos de senescência orgânica em função da bifurcação progressiva de suas marcas de metilação (**deriva epigenética**).
+Alimentação, tabagismo, atividade física, estresse e sono podem estar associados a mudanças em algumas marcas epigenéticas. No entanto, diferenças de saúde ou de características entre gêmeos não podem ser explicadas apenas por diferenças epigenéticas. Observa-se deriva epigenética com a idade, à qual fatores ambientais, aleatórios e genéticos podem contribuir; sua relação com doenças varia conforme a característica.
 
 ### 4.3 Telômeros e longevidade celular: O limite de Hayflick
 
@@ -333,7 +318,7 @@ O relógio biológico que determina esse teto são os **Telômeros**, localizado
 
 Devido à incapacidade intrínseca da DNA polimerase de replicar a porção terminal da fita descontínua após o descarte do primer de RNA (**problema da replicação terminal**), cada divisão celular corrói de 50 a 100 pares de bases do telômero. Ao atingirem um patamar crítico de encurtamento, a via de dano ao DNA p53-p21 é disparada, conduzindo a célula à **senescência celular** definitiva ou à apoptose.
 
-A enzima **Telomerase**, identificada por Elizabeth Blackburn, Carol Greider e Jack Szostak (Prêmio Nobel de 2009), carrega um molde de RNA interno capaz de reestender os telômeros. Não obstante, ela é deliberadamente inativada na quase totalidade dos tecidos somáticos adultos, permanecendo ativa apenas em células germinativas, células-tronco e em cerca de 90% das linhagens celulares cancerosas imortalizadas. O desgaste telomérico atua como um indispensável escudo antitumoral, trocando a longevidade celular ilimitada pela proteção do organismo contra o câncer.
+A telomerase acrescenta repetições teloméricas. Ela é ativa em células germinativas e em algumas células-tronco e progenitoras, mas tem baixa atividade na maioria das células somáticas. Sua reativação foi relatada em mais de 90% dos tumores humanos, enquanto alguns usam um mecanismo alternativo de alongamento dos telômeros (ALT). A dinâmica dos telômeros participa do envelhecimento e do câncer, mas não determina por si só a longevidade individual.
 
 ---
 

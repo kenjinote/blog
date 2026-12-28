@@ -297,32 +297,17 @@ Cette complexité humaine provient de l'**épissage alternatif** — par lequel 
 
 ### 4.2 L'épigénétique : Comment le destin cellulaire se décide sans altérer la séquence d'ADN
 
-Un kératinocyte cutané, un cardiomyocyte ventriculaire, un photorécepteur rétinien et un neurone pyramidal cérébral partagent une séquence d'ADN rigoureusement identique. Comment des cellules dotées du même plan peuvent-elles adopter des identités fonctionnelles et morphologiques aussi contrastées, et les transmettre fidèlement à leur descendance ?
+La séquence du génome est globalement similaire dans la plupart des cellules somatiques, mais il existe des exceptions, notamment les mutations somatiques et le réarrangement de gènes dans certaines cellules immunitaires. Les différences de forme et de fonction cellulaires dépendent surtout des gènes actifs et de l’état de chaque cellule.
 
-Ce mystère est résolu par l'**Épigénétique**. Elle regroupe les modifications héréditaires de l'expression génique et de la compaction chromatinienne s'opérant sans la moindre modification de la séquence nucléotidique de l'ADN.
+La définition de l’épigénétique varie selon les disciplines. Ici, elle désigne la régulation d’états d’expression génique qui ne s’expliquent pas par les seules modifications de la séquence d’ADN, y compris ceux qui se maintiennent au fil des divisions cellulaires. La méthylation de l’ADN et les modifications des histones participent à ces mécanismes, mais toute modification de la chromatine n’est pas stable ni héréditaire.
 
 ```
-[Bases moléculaires de la régulation épigénétique : Méthylation et modifications d'histones]
-
-1. Méthylation de l'ADN :
-   - Greffe d'un groupement méthyle (-CH3) sur le carbone 5 de la cytosine
-     au sein des îlots CpG.
-   - Réalisée par les ADN méthyltransférases (DNMT1, DNMT3A, DNMT3B).
-   - La méthylation du promoteur bloque les facteurs de transcription
-     ──> Extinction transcriptionnelle solide et durable (silencing).
-
-2. Modifications post-traductionnelles des histones :
-   - L'ADN s'enroule sur ~147 paires de bases autour d'un octamère d'histones
-     (deux de chaque : H2A, H2B, H3, H4) formant les nucléosomes.
-   - Les queues N-terminales subissent des modifications réversibles :
-     - Acétylation des histones (médiée par les HAT) : Neutralise les charges positives
-       des lysines, relâchant l'attraction électrostatique avec l'ADN ──> La chromatine
-       s'ouvre en euchromatine, la transcription est ACTIVE (ON).
-     - Désacétylation des histones (médiée par les HDAC) : Rétablit les charges positives,
-       la chromatine se condense en hétérochromatine dense ──> Transcription BLOQUÉE (OFF).
+[Exemples de régulation épigénétique : méthylation de l’ADN et modifications des histones]
+- Méthylation de l’ADN : ajout d’un groupe méthyle à la cytosine. Chez les vertébrés, elle est fréquente aux sites CpG ; la méthylation des promoteurs est souvent associée à une transcription réduite, mais son effet dépend de la région et du contexte cellulaire.
+- Modifications des histones : elles comprennent notamment l’acétylation et la méthylation de leurs queues. Leur lien avec la transcription dépend du type et de l’emplacement de la modification ainsi que du contexte cellulaire ; il n’existe pas de règle universelle marche/arrêt.
 ```
 
-Les marques épigénétiques sont modulées par notre environnement : alimentation, exercice physique, consommation de tabac, toxiques environnementaux, stress chronique et cycles du sommeil. Des vrais jumeaux (monozygotes) naissent avec un capital génétique identique mais s'écartent avec l'âge en matière de susceptibilité aux pathologies et de trajectoire de vieillissement en raison de la divergence progressive de leurs méthylations d'ADN (**dérive épigénétique**).
+L’alimentation, le tabac, l’activité physique, le stress et le sommeil peuvent être associés à des changements de certaines marques épigénétiques. Toutefois, les différences de santé ou de traits entre jumeaux ne s’expliquent pas uniquement par des différences épigénétiques. Une dérive épigénétique est observée avec l’âge; des facteurs environnementaux, aléatoires et génétiques peuvent y contribuer, et son lien avec les maladies varie selon le caractère.
 
 ### 4.3 Télomères et longévité cellulaire : La limite de Hayflick
 
@@ -332,7 +317,7 @@ Ce compte-tours cellulaire est matérialisé par les **Télomères**, situés au
 
 En raison de l'impossibilité pour l'ADN polymérase de dupliquer l'extrémité 5' du brin retardé après élimination de l'amorce d'ARN (**problème de la réplication terminale**), chaque division cellulaire ampute le télomère de 50 à 100 paires de bases. À un stade critique d'érosion, la voie de réponse aux dommages de l'ADN (p53-p21) s'enclenche, basculant la cellule dans la **sénescence cellulaire** ou l'apoptose.
 
-L'enzyme **Télomérase**, caractérisée par Elizabeth Blackburn, Carol Greider et Jack Szostak (prix Nobel 2009), dispose d'un modèle d'ARN interne restaurant la longueur des télomères. Toutefois, l'expression de la télomérase est éteinte dans la quasi-totalité des tissus somatiques adultes, restant confinée aux cellules germinales, aux cellules souches et à près de 90 % des cellules cancéreuses immortalisées. L'attrition télomérique constitue ainsi un rempart antitumoral fondamental, sacrifiant l'immortalité cellulaire individuelle pour prémunir l'organisme contre les tumeurs malignes.
+La télomérase ajoute des répétitions télomériques. Elle est active dans les cellules germinales et certaines cellules souches ou progénitrices, mais son activité est faible dans la plupart des cellules somatiques. Sa réactivation a été observée dans plus de 90 % des tumeurs humaines, tandis que certaines utilisent un mécanisme alternatif d’allongement des télomères (ALT). La dynamique des télomères contribue au vieillissement et au cancer, sans déterminer à elle seule la durée de vie individuelle.
 
 ---
 

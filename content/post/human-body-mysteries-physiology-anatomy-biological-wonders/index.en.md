@@ -288,34 +288,17 @@ How does human morphological and cognitive complexity arise from a gene count sc
 
 ### 4.2 Epigenetics: Mechanisms Deciding Cellular Fate Without Altering DNA Sequence
 
-A skin keratinocyte, a cardiac ventricular myocyte, a retinal photoreceptor, and a cerebral pyramidal neuron all contain identical genomic DNA sequences. How can cells bearing the exact same genetic blueprint acquire vastly divergent morphologies, lifespans, and specialized functions, and preserve those distinct identities throughout an individual's lifetime?
+Most somatic cells have broadly similar genome sequences, but exceptions include somatic mutations and gene rearrangements in some immune cells. Differences in cell form and function are supported mainly by differences in which genes are active and in cellular state.
 
-The answer is governed by **Epigenetics**. Epigenetics refers to heritable alterations in gene expression and chromatin accessibility that occur without altering the underlying nucleotide sequence of genomic DNA.
+The definition of epigenetics varies across fields. Here, it refers to regulation of gene-expression states that cannot be explained by DNA-sequence changes alone, including states maintained through cell divisions. DNA methylation and histone modifications participate in these mechanisms, but not every chromatin modification is stable or inherited.
 
 ```
-[Molecular Foundations of Epigenetic Regulation: DNA Methylation and Histone Modification]
-
-1. DNA Methylation:
-   - Addition of a covalent methyl group (-CH3) to the 5th carbon of cytosine within
-     CpG dinucleotides (CpG islands).
-   - Catalyzed by DNA methyltransferases (DNMT1, DNMT3A, DNMT3B).
-   - Promoter hypermethylation sterically prevents transcription factor binding and recruits
-     methyl-CpG-binding domain proteins ──> Robust, stable gene silencing.
-
-2. Histone Post-Translational Modifications:
-   - Genomic DNA wraps ~147 base pairs around an octamer of core histone proteins
-     (two each of H2A, H2B, H3, and H4) to form fundamental nucleosome units.
-   - Protruding N-terminal histone tails undergo reversible covalent modifications:
-     - Histone Acetylation (catalyzed by Histone Acetyltransferases / HATs): Neutralizes
-       positive charges on lysine residues, weakening electrostatic attraction to the negatively
-       charged DNA backbone. Chromatin relaxes into an open conformation (Euchromatin)
-       ──> Transcription is activated (ON).
-     - Histone Deacetylation (catalyzed by Histone Deacetylases / HDACs): Restores positive
-       charges, causing chromatin to condense tightly into heterochromatin
-       ──> Transcription is repressed (OFF).
+[Examples of epigenetic regulation: DNA methylation and histone modifications]
+- DNA methylation: addition of a methyl group to cytosine. In vertebrates it is common at CpG sites; promoter methylation is often associated with lower transcription, but its effect depends on genomic region and cellular context.
+- Histone modifications: examples include acetylation and methylation of histone tails. Their relationship to transcription depends on the modification, its location, and cellular context; there is no universal on/off rule.
 ```
 
-Epigenetic marks are dynamically modulated by environmental factors—including nutritional status, physical activity, tobacco exposure, toxicological agents, chronic psychological stress, and circadian rhythm disruption. Monozygotic (identical) twins share identical genetic sequences at birth, yet diverge markedly in disease susceptibilities, metabolic rates, and biological aging trajectories as they grow older. This divergence is driven by the cumulative branching of their DNA methylation and histone landscape, a phenomenon known as **epigenetic drift**.
+Diet, tobacco exposure, physical activity, stress, and sleep can be associated with changes in some epigenetic marks. However, differences in the health or traits of twins cannot be explained by epigenetic differences alone. Epigenetic drift is observed with age, with environmental, stochastic, and genetic factors potentially contributing; its relationship to disease varies by trait.
 
 ### 4.3 Telomeres and Cellular Lifespan: The Hayflick Limit
 
@@ -325,7 +308,7 @@ The molecular counting mechanism that dictates the Hayflick limit is the **Telom
 
 Due to the biophysical limitations of semi-conservative DNA replication—specifically the inability of DNA polymerase to synthesize the terminal 5' end of the lagging strand following RNA primer excision (the **end-replication problem**)—somatic cells lose approximately 50 to 100 base pairs of telomeric DNA with each round of division. When telomeres shorten to a critically uncapped threshold, a sustained DNA damage response triggers the p53-p21 pathway, thrusting the cell into permanent **cellular senescence** or apoptotic cell death.
 
-The ribonucleoprotein enzyme **Telomerase**, discovered by Elizabeth Blackburn, Carol Greider, and Jack Szostak (2009 Nobel Prize in Physiology or Medicine), contains an internal RNA template that reverse-transcribes telomeric repeats, maintaining chromosome length. However, telomerase expression is strictly repressed in the vast majority of human somatic tissues, remaining active only in germline cells, embryonic stem cells, select adult stem cell niches, and in ~90% of malignant, immortalized human cancer cells. Telomere attrition evolved as an indispensable tumor-suppressor barrier, trading individual cellular longevity against protection from uncontrolled neoplastic transformation.
+Telomerase adds telomere repeats. It is active in germ cells and some stem and progenitor cells, but has low activity in most somatic cells. Reactivation has been reported in more than 90% of human tumors, while some tumors use an alternative lengthening of telomeres mechanism (ALT). Telomere dynamics contribute to aging and cancer biology, but they are not a simple molecular timer that determines an individual’s lifespan.
 
 ---
 

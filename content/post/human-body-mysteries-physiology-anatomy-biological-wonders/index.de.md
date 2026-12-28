@@ -296,31 +296,17 @@ Die enorme Komplexität des Menschen entspringt dem **alternativen Spleißen**, 
 
 ### 4.2 Epigenetik: Wie Zellschicksale ohne Veränderung der DNA-Sequenz besiegelt werden
 
-Hautzellen, Herzmuskelzellen, Netzhautrezeptoren und kortikale Neuronen tragen exakt dieselbe DNA-Sequenz in ihren Zellkernen. Wie können Zellen mit identischem Bauplan derart unterschiedliche Morphologien und Funktionen ausbilden und zeitlebens beibehalten?
+In den meisten Körperzellen ist die Genomsequenz weitgehend gleich. Es gibt jedoch Ausnahmen, etwa somatische Mutationen und die Genumlagerung in bestimmten Immunzellen. Unterschiede in Gestalt und Funktion der Zellen beruhen vor allem auf unterschiedlichen aktiven Genen und Zellzuständen.
 
-Die Antwort liefert die **Epigenetik**. Sie beschreibt vererbbare Veränderungen der Genexpressionsaktivität und Chromatinstruktur, die nicht auf Veränderungen der primären Basensequenz der DNA beruhen.
+Der Begriff Epigenetik wird je nach Fachgebiet unterschiedlich definiert. Hier bezeichnet er die Regulation von Genexpressionszuständen, die sich nicht allein durch Veränderungen der DNA-Sequenz erklären lässt; dazu zählen auch Zustände, die über Zellteilungen hinweg erhalten bleiben. DNA-Methylierung und Histonmodifikationen wirken daran mit, doch nicht jede Chromatinmodifikation ist stabil oder vererbbar.
 
 ```
-[Molekulare Grundlagen der Epigenetik: DNA-Methylierung und Histonmodifikation]
-
-1. DNA-Methylierung:
-   - Kovalente Übertragung einer Methylgruppe (-CH3) auf das 5. Kohlenstoffatom
-     von Cytosin in CpG-Dinukleotiden (CpG-Inseln).
-   - Katalysiert durch DNA-Methyltransferasen (DNMT1, DNMT3A, DNMT3B).
-   - Methylierung im Promotorbereich verhindert die Bindung von Transkriptionsfaktoren
-     ──> Dauerhafte Gen-Stilllegung (Silencing).
-
-2. Histonmodifikationen:
-   - Die DNA ist um ein Oktamer aus Histonproteinen (je zwei H2A, H2B, H3, H4) gewickelt
-     (ca. 147 Basenpaare pro Nukleosom).
-   - Histon-Acetylierung (HAT-katalysiert): Neutralisiert die positive Ladung an Lysinen,
-     lockert die elektrostatische Anziehung zur negativ geladenen DNA ──> Chromatin
-     öffnet sich zu Euchromatin, Transkription ist AKTIV (ON).
-   - Histon-Deacetylierung (HDAC-katalysiert): Stellt die positive Ladung wieder her,
-     das Chromatin kondensiert zu Heterochromatin ──> Transkription ist INAKTIV (OFF).
+[Beispiele epigenetischer Regulation: DNA-Methylierung und Histonmodifikationen]
+- DNA-Methylierung: An Cytosin wird eine Methylgruppe angefügt. Bei Wirbeltieren tritt sie häufig an CpG-Stellen auf; Promotormethylierung ist oft mit geringerer Transkription verbunden, ihre Wirkung hängt jedoch von Region und Zellzustand ab.
+- Histonmodifikationen: Dazu gehören Acetylierung und Methylierung von Histonschwänzen. Ihr Zusammenhang mit der Transkription hängt von Art und Position der Modifikation sowie vom Zellzustand ab; eine allgemeine Ein-Aus-Regel gibt es nicht.
 ```
 
-Epigenetische Markierungen reagieren dynamisch auf Umwelteinflüsse wie Ernährung, körperliche Aktivität, Tabakkonsum, Schadstoffe, psychischen Stress und Schlafqualität. Eineiige Zwillinge teilen bei der Geburt ein identisches Erbgut, entwickeln jedoch im Laufe des Lebens oft unterschiedliche Krankheitsrisiken und Alterungsmuster, weil ihre epigenetischen Methylierungsmuster mit den Jahren divergieren (**epigenetische Drift**).
+Ernährung, Rauchen, Bewegung, Stress und Schlaf können mit Veränderungen bestimmter epigenetischer Markierungen zusammenhängen. Unterschiede in Gesundheit oder Merkmalen eineiiger Zwillinge lassen sich jedoch nicht allein dadurch erklären. Epigenetischer Drift wird mit dem Alter beobachtet; Umwelt, Zufall und genetische Faktoren können dazu beitragen, und der Zusammenhang mit Krankheiten unterscheidet sich je nach Merkmal.
 
 ### 4.3 Telomere und die zelluläre Lebensspanne: Die Hayflick-Grenze
 
@@ -330,7 +316,7 @@ Als zelluläre "Zähluhr" fungieren die **Telomere** an den Enden der linearen C
 
 Da die DNA-Polymerase bei der Replikation des Folgestrangs das äußerste 5'-Ende nach Entfernung des RNA-Primers nicht vervollständigen kann (**Endreplikationsproblem**), verkürzen sich die Telomere bei jeder Zellteilung um 50 bis 100 Basenpaare. Unterschreiten die Telomere eine kritische Länge, wird über die p53-p21-Signalkaskade ein DNA-Schadenssignal ausgelöst, das die Zelle in den dauerhaften Wachstumsstillstand (**Zellseneszenz**) oder in die Apoptose treibt.
 
-Das Enzym **Telomerase**, entdeckt von Elizabeth Blackburn, Carol Greider und Jack Szostak (Nobelpreis 2009), kann verkürzte Telomere wieder verlängern. In den meisten somatischen Zellen des Erwachsenen ist die Telomerase jedoch strikt abgeschaltet (aktiv bleibt sie nur in Keimzellen, adulten Stammzellen und in rund 90% aller unsterblichen Krebszellen). Die Telomerverkürzung fungiert als unverzichtbare Schutzbarriere gegen unkontrolliertes Tumorwachstum – ein evolutionärer Kompromiss zwischen Krebsschutz und begrenzter zellulärer Lebensspanne.
+Telomerase fügt Telomerwiederholungen an. Sie ist in Keimzellen und einigen Stamm- und Vorläuferzellen aktiv, in den meisten somatischen Zellen jedoch nur gering. Bei mehr als 90 % menschlicher Tumoren wurde eine Reaktivierung beschrieben; manche Tumoren nutzen stattdessen einen alternativen Telomerverlängerungsmechanismus (ALT). Telomerdynamik beeinflusst Alterungs- und Krebsprozesse, ist aber keine einfache molekulare Uhr für die individuelle Lebensdauer.
 
 ---
 

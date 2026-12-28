@@ -284,26 +284,17 @@ Bagaimana manusia mencapai bentuk morfologi yang begitu agung dan kecerdasan int
 
 ### 4.2 Epigenetika: Mekanisme Penentu Nasib Tanpa Mengubah Urutan DNA
 
-Sel keratinosit kulit, sel otot kardiak yang berdenyut, sel fotoreseptor retina, dan neuron piramidal korteks serebral memiliki cetak biru urutan DNA genomik yang persis 100% identik. Memiliki kode sumber yang sama, bagaimana mungkin sel-sel ini berdiferensiasi menjadi morfologi dan fungsi yang sangat kontras dan mempertahankan identitas tersebut selama puluhan tahun?
+Pada sebagian besar sel somatik, urutan genom relatif serupa, tetapi ada pengecualian seperti mutasi somatik dan penataan ulang gen pada sebagian sel imun. Perbedaan bentuk dan fungsi sel terutama berkaitan dengan gen yang aktif dan keadaan masing-masing sel.
 
-Jawaban atas misteri ini diungkap oleh disiplin **"Epigenetika (Epigenetics)"**. Epigenetika adalah studi tentang mekanisme yang mengatur aktivitas transkripsi gen secara dinamis melalui modifikasi kimiawi struktur kromatin tanpa mengubah urutan basa nukleotida DNA itu sendiri, dan pola ekspresi ini dapat diwariskan ke sel anak melalui pembelahan mitosis.
+Definisi epigenetika dapat berbeda antarbidang. Di sini, istilah ini merujuk pada pengaturan keadaan ekspresi gen yang tidak dapat dijelaskan hanya oleh perubahan urutan DNA, termasuk keadaan yang bertahan selama pembelahan sel. Metilasi DNA dan modifikasi histon berperan dalam mekanisme tersebut, tetapi tidak semua modifikasi kromatin bersifat stabil atau diwariskan.
 
 ```
-【Pilar Molekuler Regulasi Epigenetik: Metilasi DNA dan Modifikasi Histon】
-
-1. Metilasi DNA (DNA Methylation):
-   · Terjadi pada pulau CpG (sitosin berdampingan guanin), gugus metil (-CH3) ditambahkan pada karbon posisi 5 cincin sitosin.
-   · Dikatalisis oleh enzim DNA Metiltransferase (keluarga DNMT).
-   · Hipermetilasi pada daerah promotor gen ──> Menghambat pengikatan faktor transkripsi, memadatkan kromatin, membungkam gen secara permanen ("Silencing").
-
-2. Modifikasi Histon (Histone Modification):
-   · DNA melilit oktamer protein histon (masing-masing 2 molekul H2A, H2B, H3, H4) sepanjang ~147 pasang basa membentuk "Nukleosom".
-   · Ekor asam amino histon yang menjulur (histone tails) kaya akan residu lisin yang dapat mengalami asetilasi, metilasi, dan fosforilasi.
-   · Asetilasi Histon (dikatalisis oleh HAT): Menetralkan muatan positif lisin, melemahkan tarikan elektrostatik terhadap DNA bermuatan negatif, membuka lipatan kromatin (Eukromatin) ──> Mesin transkripsi masuk, gen "Aktif Menyala (ON)".
-   · Deasetilasi Histon (dikatalisis oleh HDAC): Kromatin memadat dan menggumpal rapat (Heterokromatin) ──> Transkripsi gen "Terkunci Tertutup (OFF)".
+[Contoh regulasi epigenetik: metilasi DNA dan modifikasi histon]
+- Metilasi DNA: penambahan gugus metil pada sitosin. Pada vertebrata, proses ini umum terjadi di situs CpG; metilasi promotor sering berkaitan dengan transkripsi yang lebih rendah, tetapi dampaknya bergantung pada wilayah genom dan keadaan sel.
+- Modifikasi histon: contohnya asetilasi dan metilasi pada ekor histon. Hubungannya dengan transkripsi bergantung pada jenis dan lokasi modifikasi serta keadaan sel; tidak ada aturan ON/OFF yang berlaku universal.
 ```
 
-Tanda epigenetik bersifat plastis dan dapat ditulis ulang secara dinamis oleh faktor gaya hidup eksternal (pola makan, olahraga teratur, paparan asap rokok, stres psikologis kronis, ritme tidur sirkadian). Kembar identik yang terlahir dengan kode genetik sama persis akan menunjukkan profil kerentanan penyakit, laju penuaan biologis, dan temperamen yang kian berbeda seiring bertambahnya usia akibat percabangan tanda metilasi mereka (Hanyutan Epigenetik / Epigenetic Drift).
+Pola makan, paparan tembakau, aktivitas fisik, stres, dan tidur dapat berkaitan dengan perubahan pada sebagian penanda epigenetik. Namun, perbedaan kesehatan atau sifat pada kembar tidak dapat dijelaskan oleh perbedaan epigenetik saja. Pergeseran epigenetik teramati seiring usia; faktor lingkungan, acak, dan genetik dapat berkontribusi, sementara kaitannya dengan penyakit berbeda menurut sifat yang diteliti.
 
 ### 4.3 Telomer dan Rentang Hidup Sel: Batas Hayflick
 
@@ -313,7 +304,7 @@ Penghitung mundur jatah pembelahan sel ini terletak di ujung kromosom dalam wuju
 
 Akibat ketidakmampuan DNA polimerase mereplikasi ujung untai tertinggal (lagging strand) secara tuntas setelah pelepasan primer RNA (Masalah Replikasi Ujung / End-Replication Problem), telomer memendek secara ireversibel sebanyak 50 hingga 100 pasang basa pada setiap siklus pembelahan sel. Ketika telomer terkikis hingga mencapai ambang batas kritis, respons kerusakan DNA (jalur p53-p21) terpicu, memaksa sel memasuki masa pensiun permanen yang disebut "Senesens Seluler (Cellular Senescence)" atau memicu apoptosis.
 
-Enzim **"Telomerase"** yang ditemukan oleh Elizabeth Blackburn dan timnya (Hadiah Nobel Fisiologi atau Kedokteran 2009) mampu memperpanjang dan memperbaiki telomer, tetapi ekspresinya dimatikan pada sebagian besar sel somatik manusia dewasa (telomerase hanya aktif pada sel punca gamet, sel punca hematopoietik, dan lebih dari 90% sel kanker ganas). Terkikisnya telomer adalah harga evolusioner mahal yang dibayar tubuh manusia untuk mencegah proliferasi kanker tak terkendali, sekaligus menjadi jam molekuler yang membatasi rentang hidup biologis individu.
+Telomerase menambahkan pengulangan telomer. Enzim ini aktif pada sel germinal serta sebagian sel punca dan progenitor, tetapi aktivitasnya rendah pada sebagian besar sel somatik. Aktivasi kembali dilaporkan pada lebih dari 90% tumor manusia, sementara sebagian tumor menggunakan mekanisme pemanjangan telomer alternatif (ALT). Dinamika telomer berperan dalam penuaan dan biologi kanker, tetapi tidak menentukan umur seseorang secara sederhana.
 
 ---
 
