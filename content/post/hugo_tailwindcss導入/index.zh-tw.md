@@ -56,7 +56,7 @@ Hugo 使用 [Go](https://kenji.blog/zh-tw/p/programming-languages-history-paradi
 2. **CSS的肥大化** ：每當新增新功能時，CSS的行數就會持續增加，而一旦寫好的CSS因為害怕「不知道在哪裡被使用」，所以很少會被刪除，導致無效程式碼（Dead Code）不斷累積。
 3. **切換檔案**：HTML 和 CSS 分開管理時，編輯過程可能需要在檔案間切換。影響取決於專案規模和工作流程。
 ### Tailwind CSS帶來的典範轉移
-Tailwind CSS透過「實用類別的組合」這種方法來解決這些問題。如果使用Tailwind CSS，上述的卡片元件將會變成如下所示：
+Tailwind CSS 透過組合工具類別，可以減輕其中部分問題。上方的卡片元件可以用 Tailwind CSS 寫成如下形式：
 
 ```html
 <div class="rounded-lg shadow-md bg-white overflow-hidden">

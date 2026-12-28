@@ -56,7 +56,7 @@ Hugo 使用 [Go](https://kenji.blog/zh-cn/p/programming-languages-history-paradi
 2. **CSS体积膨胀** ：每次添加新功能，CSS的代码行数就会不断增加，而且一旦写好的CSS往往因为害怕“不知道在哪里被使用了”而不敢删除，导致死代码（Dead Code）不断积累。
 3. **切换文件**：HTML 和 CSS 分开管理时，编辑过程中可能需要在文件间切换。影响取决于项目规模和工作流程。
 ### Tailwind CSS带来的范式转变
-Tailwind CSS通过“效用类的组合”这种方法来解决这些问题。上述的卡片组件如果使用Tailwind CSS，会变成如下形式：
+Tailwind CSS 通过组合工具类，可以缓解其中一些问题。上面的卡片组件可以用 Tailwind CSS 写成这样：
 
 ```html
 <div class="rounded-lg shadow-md bg-white overflow-hidden">

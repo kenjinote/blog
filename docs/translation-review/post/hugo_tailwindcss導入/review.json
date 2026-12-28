@@ -5,17 +5,17 @@
     "post/hugo_tailwindcss導入/index.ar.md": {
       "source": "post/hugo_tailwindcss導入/index.md",
       "translation": "post/hugo_tailwindcss導入/index.ar.md",
-      "sourceHash": "c34a7b038310f2349d8f77eca4adb2ab27a855ab69cb831271e8f368a2a928b0",
-      "translationHash": "8559ef59477303667f040fea74f0c0fccdad522ab0a00f402d4840245002208c",
+      "sourceHash": "abe4b2022f654d23e8d5d9cf899b0e6788b06d42c8b08495b6ebe58847d47c24",
+      "translationHash": "57c324d011b52c7d6af76e7c9c0d4a2bae278ee54e736e12ff05fbeff723c472",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Targeted AI review of all 13 editions. Corrected the unsupported claim that Hugo builds thousands of pages in seconds or milliseconds and softened the claim that Tailwind eliminates file switching. Also updated Tailwind v4 PostCSS integration, Hugo requirements and source detection, plugin and Typography usage, performance claims, build/hot-reload timing, and operational guidance. Shared code signatures were aligned across editions; complete prose and all code samples were not reviewed sentence by sentence.",
+      "summary": "Targeted AI review of all 13 editions. Corrected the unsupported claim that Hugo builds thousands of pages in seconds or milliseconds, softened the claim that Tailwind solves all BEM/CSS workflow problems, and qualified the stated benefit as reducing some file switching and design friction. Also updated Tailwind v4 PostCSS integration, Hugo requirements and source detection, plugin and Typography usage, performance claims, build/hot-reload timing, and operational guidance. Shared code signatures were aligned across editions; complete prose and all code samples were not reviewed sentence by sentence.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the introduction performance and workflow claims, revised Tailwind integration, Hugo requirements, performance analysis, development workflow, and summary blocks in Japanese and all 12 translations. Other prose remains unchecked."
+          "note": "Compared the introduction performance and workflow claims, the section 1 BEM/Tailwind comparison, revised Tailwind integration, Hugo requirements, performance analysis, development workflow, and summary blocks in Japanese and all 12 translations. Other prose remains unchecked."
         },
         "terminology": {
           "status": "checked",
@@ -73,17 +73,17 @@
     "post/hugo_tailwindcss導入/index.de.md": {
       "source": "post/hugo_tailwindcss導入/index.md",
       "translation": "post/hugo_tailwindcss導入/index.de.md",
-      "sourceHash": "c34a7b038310f2349d8f77eca4adb2ab27a855ab69cb831271e8f368a2a928b0",
-      "translationHash": "8ad332df3d76e7328b85ca6b0ae2e5a8d3e9d6f2d9baeebe9f2c7a8a945f8668",
+      "sourceHash": "abe4b2022f654d23e8d5d9cf899b0e6788b06d42c8b08495b6ebe58847d47c24",
+      "translationHash": "197ce4d214b38b3de5f305a5096776ef9314bee0ddab8853cfea6a382f5a84e5",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Targeted AI review of all 13 editions. Corrected the unsupported claim that Hugo builds thousands of pages in seconds or milliseconds and softened the claim that Tailwind eliminates file switching. Also updated Tailwind v4 PostCSS integration, Hugo requirements and source detection, plugin and Typography usage, performance claims, build/hot-reload timing, and operational guidance. Shared code signatures were aligned across editions; complete prose and all code samples were not reviewed sentence by sentence.",
+      "summary": "Targeted AI review of all 13 editions. Corrected the unsupported claim that Hugo builds thousands of pages in seconds or milliseconds, softened the claim that Tailwind solves all BEM/CSS workflow problems, and qualified the stated benefit as reducing some file switching and design friction. Also updated Tailwind v4 PostCSS integration, Hugo requirements and source detection, plugin and Typography usage, performance claims, build/hot-reload timing, and operational guidance. Shared code signatures were aligned across editions; complete prose and all code samples were not reviewed sentence by sentence.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the introduction performance and workflow claims, revised Tailwind integration, Hugo requirements, performance analysis, development workflow, and summary blocks in Japanese and all 12 translations. Other prose remains unchecked."
+          "note": "Compared the introduction performance and workflow claims, the section 1 BEM/Tailwind comparison, revised Tailwind integration, Hugo requirements, performance analysis, development workflow, and summary blocks in Japanese and all 12 translations. Other prose remains unchecked."
         },
         "terminology": {
           "status": "checked",
@@ -141,17 +141,17 @@
     "post/hugo_tailwindcss導入/index.en.md": {
       "source": "post/hugo_tailwindcss導入/index.md",
       "translation": "post/hugo_tailwindcss導入/index.en.md",
-      "sourceHash": "c34a7b038310f2349d8f77eca4adb2ab27a855ab69cb831271e8f368a2a928b0",
-      "translationHash": "54b95a17764345fda73d798665d2f5066a674028959be665562f7f46d8b72949",
+      "sourceHash": "abe4b2022f654d23e8d5d9cf899b0e6788b06d42c8b08495b6ebe58847d47c24",
+      "translationHash": "b78a753e9d44331512e9cd8288e3356524931c81d789e848118ae902b18aed84",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Targeted AI review of all 13 editions. Corrected the unsupported claim that Hugo builds thousands of pages in seconds or milliseconds and softened the claim that Tailwind eliminates file switching. Also updated Tailwind v4 PostCSS integration, Hugo requirements and source detection, plugin and Typography usage, performance claims, build/hot-reload timing, and operational guidance. Shared code signatures were aligned across editions; complete prose and all code samples were not reviewed sentence by sentence.",
+      "summary": "Targeted AI review of all 13 editions. Corrected the unsupported claim that Hugo builds thousands of pages in seconds or milliseconds, softened the claim that Tailwind solves all BEM/CSS workflow problems, and qualified the stated benefit as reducing some file switching and design friction. Also updated Tailwind v4 PostCSS integration, Hugo requirements and source detection, plugin and Typography usage, performance claims, build/hot-reload timing, and operational guidance. Shared code signatures were aligned across editions; complete prose and all code samples were not reviewed sentence by sentence.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the introduction performance and workflow claims, revised Tailwind integration, Hugo requirements, performance analysis, development workflow, and summary blocks in Japanese and all 12 translations. Other prose remains unchecked."
+          "note": "Compared the introduction performance and workflow claims, the section 1 BEM/Tailwind comparison, revised Tailwind integration, Hugo requirements, performance analysis, development workflow, and summary blocks in Japanese and all 12 translations. Other prose remains unchecked."
         },
         "terminology": {
           "status": "checked",
@@ -209,17 +209,17 @@
     "post/hugo_tailwindcss導入/index.es.md": {
       "source": "post/hugo_tailwindcss導入/index.md",
       "translation": "post/hugo_tailwindcss導入/index.es.md",
-      "sourceHash": "c34a7b038310f2349d8f77eca4adb2ab27a855ab69cb831271e8f368a2a928b0",
-      "translationHash": "4f19a3550016a31939bb8a3cc0eabd0c13d7db34e1a587731d0ea12cdce15bd1",
+      "sourceHash": "abe4b2022f654d23e8d5d9cf899b0e6788b06d42c8b08495b6ebe58847d47c24",
+      "translationHash": "e0a9578091de011e63df4117261d908de0e9d627e9b5933f5df76d538ababe24",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Targeted AI review of all 13 editions. Corrected the unsupported claim that Hugo builds thousands of pages in seconds or milliseconds and softened the claim that Tailwind eliminates file switching. Also updated Tailwind v4 PostCSS integration, Hugo requirements and source detection, plugin and Typography usage, performance claims, build/hot-reload timing, and operational guidance. Shared code signatures were aligned across editions; complete prose and all code samples were not reviewed sentence by sentence.",
+      "summary": "Targeted AI review of all 13 editions. Corrected the unsupported claim that Hugo builds thousands of pages in seconds or milliseconds, softened the claim that Tailwind solves all BEM/CSS workflow problems, and qualified the stated benefit as reducing some file switching and design friction. Also updated Tailwind v4 PostCSS integration, Hugo requirements and source detection, plugin and Typography usage, performance claims, build/hot-reload timing, and operational guidance. Shared code signatures were aligned across editions; complete prose and all code samples were not reviewed sentence by sentence.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the introduction performance and workflow claims, revised Tailwind integration, Hugo requirements, performance analysis, development workflow, and summary blocks in Japanese and all 12 translations. Other prose remains unchecked."
+          "note": "Compared the introduction performance and workflow claims, the section 1 BEM/Tailwind comparison, revised Tailwind integration, Hugo requirements, performance analysis, development workflow, and summary blocks in Japanese and all 12 translations. Other prose remains unchecked."
         },
         "terminology": {
           "status": "checked",
@@ -277,17 +277,17 @@
     "post/hugo_tailwindcss導入/index.fr.md": {
       "source": "post/hugo_tailwindcss導入/index.md",
       "translation": "post/hugo_tailwindcss導入/index.fr.md",
-      "sourceHash": "c34a7b038310f2349d8f77eca4adb2ab27a855ab69cb831271e8f368a2a928b0",
-      "translationHash": "e13d61c8a3257561043de5989d60b9db9aa211cd06bdc5d2d0c1a54f41423b53",
+      "sourceHash": "abe4b2022f654d23e8d5d9cf899b0e6788b06d42c8b08495b6ebe58847d47c24",
+      "translationHash": "e38900ab315a66d86b376e9a3569a1b78413282259ee4e1d13c1e8cce6864f82",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Targeted AI review of all 13 editions. Corrected the unsupported claim that Hugo builds thousands of pages in seconds or milliseconds and softened the claim that Tailwind eliminates file switching. Also updated Tailwind v4 PostCSS integration, Hugo requirements and source detection, plugin and Typography usage, performance claims, build/hot-reload timing, and operational guidance. Shared code signatures were aligned across editions; complete prose and all code samples were not reviewed sentence by sentence.",
+      "summary": "Targeted AI review of all 13 editions. Corrected the unsupported claim that Hugo builds thousands of pages in seconds or milliseconds, softened the claim that Tailwind solves all BEM/CSS workflow problems, and qualified the stated benefit as reducing some file switching and design friction. Also updated Tailwind v4 PostCSS integration, Hugo requirements and source detection, plugin and Typography usage, performance claims, build/hot-reload timing, and operational guidance. Shared code signatures were aligned across editions; complete prose and all code samples were not reviewed sentence by sentence.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the introduction performance and workflow claims, revised Tailwind integration, Hugo requirements, performance analysis, development workflow, and summary blocks in Japanese and all 12 translations. Other prose remains unchecked."
+          "note": "Compared the introduction performance and workflow claims, the section 1 BEM/Tailwind comparison, revised Tailwind integration, Hugo requirements, performance analysis, development workflow, and summary blocks in Japanese and all 12 translations. Other prose remains unchecked."
         },
         "terminology": {
           "status": "checked",
@@ -345,17 +345,17 @@
     "post/hugo_tailwindcss導入/index.hi.md": {
       "source": "post/hugo_tailwindcss導入/index.md",
       "translation": "post/hugo_tailwindcss導入/index.hi.md",
-      "sourceHash": "c34a7b038310f2349d8f77eca4adb2ab27a855ab69cb831271e8f368a2a928b0",
-      "translationHash": "570ee1d981167d2d1e560f8ea5146c1528405263050ed8844c49d28e26788674",
+      "sourceHash": "abe4b2022f654d23e8d5d9cf899b0e6788b06d42c8b08495b6ebe58847d47c24",
+      "translationHash": "c94409f0096067b6e8b4a59c4af296b7b1c717844a247d0aae7804f6cd50be01",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Targeted AI review of all 13 editions. Corrected the unsupported claim that Hugo builds thousands of pages in seconds or milliseconds and softened the claim that Tailwind eliminates file switching. Also updated Tailwind v4 PostCSS integration, Hugo requirements and source detection, plugin and Typography usage, performance claims, build/hot-reload timing, and operational guidance. Shared code signatures were aligned across editions; complete prose and all code samples were not reviewed sentence by sentence.",
+      "summary": "Targeted AI review of all 13 editions. Corrected the unsupported claim that Hugo builds thousands of pages in seconds or milliseconds, softened the claim that Tailwind solves all BEM/CSS workflow problems, and qualified the stated benefit as reducing some file switching and design friction. Also updated Tailwind v4 PostCSS integration, Hugo requirements and source detection, plugin and Typography usage, performance claims, build/hot-reload timing, and operational guidance. Shared code signatures were aligned across editions; complete prose and all code samples were not reviewed sentence by sentence.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the introduction performance and workflow claims, revised Tailwind integration, Hugo requirements, performance analysis, development workflow, and summary blocks in Japanese and all 12 translations. Other prose remains unchecked."
+          "note": "Compared the introduction performance and workflow claims, the section 1 BEM/Tailwind comparison, revised Tailwind integration, Hugo requirements, performance analysis, development workflow, and summary blocks in Japanese and all 12 translations. Other prose remains unchecked."
         },
         "terminology": {
           "status": "checked",
@@ -413,17 +413,17 @@
     "post/hugo_tailwindcss導入/index.id.md": {
       "source": "post/hugo_tailwindcss導入/index.md",
       "translation": "post/hugo_tailwindcss導入/index.id.md",
-      "sourceHash": "c34a7b038310f2349d8f77eca4adb2ab27a855ab69cb831271e8f368a2a928b0",
-      "translationHash": "704a43d56fd21c5be9321ef3b2130b7859ebd26932ba9d8824b1d6ae8b4ae38f",
+      "sourceHash": "abe4b2022f654d23e8d5d9cf899b0e6788b06d42c8b08495b6ebe58847d47c24",
+      "translationHash": "be52b89ef8def90eb7600eaa4270430582df60dab666c1c5329efc494594e12f",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Targeted AI review of all 13 editions. Corrected the unsupported claim that Hugo builds thousands of pages in seconds or milliseconds and softened the claim that Tailwind eliminates file switching. Also updated Tailwind v4 PostCSS integration, Hugo requirements and source detection, plugin and Typography usage, performance claims, build/hot-reload timing, and operational guidance. Shared code signatures were aligned across editions; complete prose and all code samples were not reviewed sentence by sentence.",
+      "summary": "Targeted AI review of all 13 editions. Corrected the unsupported claim that Hugo builds thousands of pages in seconds or milliseconds, softened the claim that Tailwind solves all BEM/CSS workflow problems, and qualified the stated benefit as reducing some file switching and design friction. Also updated Tailwind v4 PostCSS integration, Hugo requirements and source detection, plugin and Typography usage, performance claims, build/hot-reload timing, and operational guidance. Shared code signatures were aligned across editions; complete prose and all code samples were not reviewed sentence by sentence.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the introduction performance and workflow claims, revised Tailwind integration, Hugo requirements, performance analysis, development workflow, and summary blocks in Japanese and all 12 translations. Other prose remains unchecked."
+          "note": "Compared the introduction performance and workflow claims, the section 1 BEM/Tailwind comparison, revised Tailwind integration, Hugo requirements, performance analysis, development workflow, and summary blocks in Japanese and all 12 translations. Other prose remains unchecked."
         },
         "terminology": {
           "status": "checked",
@@ -481,17 +481,17 @@
     "post/hugo_tailwindcss導入/index.ko.md": {
       "source": "post/hugo_tailwindcss導入/index.md",
       "translation": "post/hugo_tailwindcss導入/index.ko.md",
-      "sourceHash": "c34a7b038310f2349d8f77eca4adb2ab27a855ab69cb831271e8f368a2a928b0",
-      "translationHash": "abbc2cc5d5bf590ed0c449593dd55f19f69f7d81a9b990813eee91b318fd4dca",
+      "sourceHash": "abe4b2022f654d23e8d5d9cf899b0e6788b06d42c8b08495b6ebe58847d47c24",
+      "translationHash": "33cc4e2c881dc4a58206327b72f782fb8b61024ade700c1bf37d13d3b950d37e",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Targeted AI review of all 13 editions. Corrected the unsupported claim that Hugo builds thousands of pages in seconds or milliseconds and softened the claim that Tailwind eliminates file switching. Also updated Tailwind v4 PostCSS integration, Hugo requirements and source detection, plugin and Typography usage, performance claims, build/hot-reload timing, and operational guidance. Shared code signatures were aligned across editions; complete prose and all code samples were not reviewed sentence by sentence.",
+      "summary": "Targeted AI review of all 13 editions. Corrected the unsupported claim that Hugo builds thousands of pages in seconds or milliseconds, softened the claim that Tailwind solves all BEM/CSS workflow problems, and qualified the stated benefit as reducing some file switching and design friction. Also updated Tailwind v4 PostCSS integration, Hugo requirements and source detection, plugin and Typography usage, performance claims, build/hot-reload timing, and operational guidance. Shared code signatures were aligned across editions; complete prose and all code samples were not reviewed sentence by sentence.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the introduction performance and workflow claims, revised Tailwind integration, Hugo requirements, performance analysis, development workflow, and summary blocks in Japanese and all 12 translations. Other prose remains unchecked."
+          "note": "Compared the introduction performance and workflow claims, the section 1 BEM/Tailwind comparison, revised Tailwind integration, Hugo requirements, performance analysis, development workflow, and summary blocks in Japanese and all 12 translations. Other prose remains unchecked."
         },
         "terminology": {
           "status": "checked",
@@ -549,17 +549,17 @@
     "post/hugo_tailwindcss導入/index.pt.md": {
       "source": "post/hugo_tailwindcss導入/index.md",
       "translation": "post/hugo_tailwindcss導入/index.pt.md",
-      "sourceHash": "c34a7b038310f2349d8f77eca4adb2ab27a855ab69cb831271e8f368a2a928b0",
-      "translationHash": "668edbe506b53c3d4bcbe879379ca9be4056cc1318b30c89608d5e7d04d67ccf",
+      "sourceHash": "abe4b2022f654d23e8d5d9cf899b0e6788b06d42c8b08495b6ebe58847d47c24",
+      "translationHash": "e4521c10b5957be9f504f50a84aedf24797201481156834ecfc31db7f640d798",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Targeted AI review of all 13 editions. Corrected the unsupported claim that Hugo builds thousands of pages in seconds or milliseconds and softened the claim that Tailwind eliminates file switching. Also updated Tailwind v4 PostCSS integration, Hugo requirements and source detection, plugin and Typography usage, performance claims, build/hot-reload timing, and operational guidance. Shared code signatures were aligned across editions; complete prose and all code samples were not reviewed sentence by sentence.",
+      "summary": "Targeted AI review of all 13 editions. Corrected the unsupported claim that Hugo builds thousands of pages in seconds or milliseconds, softened the claim that Tailwind solves all BEM/CSS workflow problems, and qualified the stated benefit as reducing some file switching and design friction. Also updated Tailwind v4 PostCSS integration, Hugo requirements and source detection, plugin and Typography usage, performance claims, build/hot-reload timing, and operational guidance. Shared code signatures were aligned across editions; complete prose and all code samples were not reviewed sentence by sentence.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the introduction performance and workflow claims, revised Tailwind integration, Hugo requirements, performance analysis, development workflow, and summary blocks in Japanese and all 12 translations. Other prose remains unchecked."
+          "note": "Compared the introduction performance and workflow claims, the section 1 BEM/Tailwind comparison, revised Tailwind integration, Hugo requirements, performance analysis, development workflow, and summary blocks in Japanese and all 12 translations. Other prose remains unchecked."
         },
         "terminology": {
           "status": "checked",
@@ -617,17 +617,17 @@
     "post/hugo_tailwindcss導入/index.ru.md": {
       "source": "post/hugo_tailwindcss導入/index.md",
       "translation": "post/hugo_tailwindcss導入/index.ru.md",
-      "sourceHash": "c34a7b038310f2349d8f77eca4adb2ab27a855ab69cb831271e8f368a2a928b0",
-      "translationHash": "913016900d060369fc5de1f12ba075d810485513a468d9f08cbbbca1a527d2b3",
+      "sourceHash": "abe4b2022f654d23e8d5d9cf899b0e6788b06d42c8b08495b6ebe58847d47c24",
+      "translationHash": "ea679615f58418eaf643a9cd06a2b0c31a0547316d7762bd1dc0d90bb7e175be",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Targeted AI review of all 13 editions. Corrected the unsupported claim that Hugo builds thousands of pages in seconds or milliseconds and softened the claim that Tailwind eliminates file switching. Also updated Tailwind v4 PostCSS integration, Hugo requirements and source detection, plugin and Typography usage, performance claims, build/hot-reload timing, and operational guidance. Shared code signatures were aligned across editions; complete prose and all code samples were not reviewed sentence by sentence.",
+      "summary": "Targeted AI review of all 13 editions. Corrected the unsupported claim that Hugo builds thousands of pages in seconds or milliseconds, softened the claim that Tailwind solves all BEM/CSS workflow problems, and qualified the stated benefit as reducing some file switching and design friction. Also updated Tailwind v4 PostCSS integration, Hugo requirements and source detection, plugin and Typography usage, performance claims, build/hot-reload timing, and operational guidance. Shared code signatures were aligned across editions; complete prose and all code samples were not reviewed sentence by sentence.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the introduction performance and workflow claims, revised Tailwind integration, Hugo requirements, performance analysis, development workflow, and summary blocks in Japanese and all 12 translations. Other prose remains unchecked."
+          "note": "Compared the introduction performance and workflow claims, the section 1 BEM/Tailwind comparison, revised Tailwind integration, Hugo requirements, performance analysis, development workflow, and summary blocks in Japanese and all 12 translations. Other prose remains unchecked."
         },
         "terminology": {
           "status": "checked",
@@ -685,17 +685,17 @@
     "post/hugo_tailwindcss導入/index.zh-cn.md": {
       "source": "post/hugo_tailwindcss導入/index.md",
       "translation": "post/hugo_tailwindcss導入/index.zh-cn.md",
-      "sourceHash": "c34a7b038310f2349d8f77eca4adb2ab27a855ab69cb831271e8f368a2a928b0",
-      "translationHash": "4c7131ab1114541d3e5eb2c35b4319196ea72dec2ab34841d01a34f248ed38de",
+      "sourceHash": "abe4b2022f654d23e8d5d9cf899b0e6788b06d42c8b08495b6ebe58847d47c24",
+      "translationHash": "7994f869584d1e30915234c616ffb8c51dae68d6e955b782d8d31e63798c490c",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Targeted AI review of all 13 editions. Corrected the unsupported claim that Hugo builds thousands of pages in seconds or milliseconds and softened the claim that Tailwind eliminates file switching. Also updated Tailwind v4 PostCSS integration, Hugo requirements and source detection, plugin and Typography usage, performance claims, build/hot-reload timing, and operational guidance. Shared code signatures were aligned across editions; complete prose and all code samples were not reviewed sentence by sentence.",
+      "summary": "Targeted AI review of all 13 editions. Corrected the unsupported claim that Hugo builds thousands of pages in seconds or milliseconds, softened the claim that Tailwind solves all BEM/CSS workflow problems, and qualified the stated benefit as reducing some file switching and design friction. Also updated Tailwind v4 PostCSS integration, Hugo requirements and source detection, plugin and Typography usage, performance claims, build/hot-reload timing, and operational guidance. Shared code signatures were aligned across editions; complete prose and all code samples were not reviewed sentence by sentence.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the introduction performance and workflow claims, revised Tailwind integration, Hugo requirements, performance analysis, development workflow, and summary blocks in Japanese and all 12 translations. Other prose remains unchecked."
+          "note": "Compared the introduction performance and workflow claims, the section 1 BEM/Tailwind comparison, revised Tailwind integration, Hugo requirements, performance analysis, development workflow, and summary blocks in Japanese and all 12 translations. Other prose remains unchecked."
         },
         "terminology": {
           "status": "checked",
@@ -753,17 +753,17 @@
     "post/hugo_tailwindcss導入/index.zh-tw.md": {
       "source": "post/hugo_tailwindcss導入/index.md",
       "translation": "post/hugo_tailwindcss導入/index.zh-tw.md",
-      "sourceHash": "c34a7b038310f2349d8f77eca4adb2ab27a855ab69cb831271e8f368a2a928b0",
-      "translationHash": "d77a97efff94084f2ea3de15ba76b22fd58de2fc24bedb045acb260bdfd89cc7",
+      "sourceHash": "abe4b2022f654d23e8d5d9cf899b0e6788b06d42c8b08495b6ebe58847d47c24",
+      "translationHash": "ca49f3d675be46664357e1b998764f640e1928b10b18ed75083dd093d92cc052",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Targeted AI review of all 13 editions. Corrected the unsupported claim that Hugo builds thousands of pages in seconds or milliseconds and softened the claim that Tailwind eliminates file switching. Also updated Tailwind v4 PostCSS integration, Hugo requirements and source detection, plugin and Typography usage, performance claims, build/hot-reload timing, and operational guidance. Shared code signatures were aligned across editions; complete prose and all code samples were not reviewed sentence by sentence.",
+      "summary": "Targeted AI review of all 13 editions. Corrected the unsupported claim that Hugo builds thousands of pages in seconds or milliseconds, softened the claim that Tailwind solves all BEM/CSS workflow problems, and qualified the stated benefit as reducing some file switching and design friction. Also updated Tailwind v4 PostCSS integration, Hugo requirements and source detection, plugin and Typography usage, performance claims, build/hot-reload timing, and operational guidance. Shared code signatures were aligned across editions; complete prose and all code samples were not reviewed sentence by sentence.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the introduction performance and workflow claims, revised Tailwind integration, Hugo requirements, performance analysis, development workflow, and summary blocks in Japanese and all 12 translations. Other prose remains unchecked."
+          "note": "Compared the introduction performance and workflow claims, the section 1 BEM/Tailwind comparison, revised Tailwind integration, Hugo requirements, performance analysis, development workflow, and summary blocks in Japanese and all 12 translations. Other prose remains unchecked."
         },
         "terminology": {
           "status": "checked",

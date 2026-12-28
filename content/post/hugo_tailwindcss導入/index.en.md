@@ -56,7 +56,7 @@ While such BEM (Block Element Modifier) based design works when the project scal
 2. **CSS Bloat**: The number of CSS lines continues to increase every time a new feature is added, and once written, CSS is rarely deleted out of fear that "we don't know where it's used," leading to an accumulation of dead code.
 3. **File switching**: Keeping HTML and CSS separately can require switching files while editing. The impact depends on project size and workflow.
 ### Paradigm Shift by Tailwind CSS
-Tailwind CSS solves these problems with the approach of "combining utility classes." Using Tailwind CSS, the above card component looks like this:
+Tailwind CSS can address some of these challenges by combining utility classes. The card component above can be written with Tailwind CSS as follows:
 
 ```html
 <div class="rounded-lg shadow-md bg-white overflow-hidden">

@@ -56,7 +56,7 @@ Esse tipo de design baseado em BEM (Block Element Modifier) funciona bem quando 
 2. **Inchaço do CSS**: Toda vez que um novo recurso é adicionado, as linhas de CSS aumentam. Devido ao medo de não saber "onde o CSS está sendo usado", o código raramente é excluído, acumulando código morto (dead code).
 3. **Troca de arquivos**: Manter HTML e CSS separados pode exigir alternar entre arquivos durante a edição. O impacto depende do tamanho do projeto e do fluxo de trabalho.
 ### A Mudança de Paradigma pelo Tailwind CSS
-O Tailwind CSS resolve esses problemas com a abordagem de "combinação de classes utilitárias". O componente de cartão acima ficaria assim usando o Tailwind CSS:
+O Tailwind CSS pode reduzir alguns desses problemas por meio da combinação de classes utilitárias. O componente de cartão acima pode ser escrito com Tailwind CSS assim:
 
 ```html
 <div class="rounded-lg shadow-md bg-white overflow-hidden">

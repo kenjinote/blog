@@ -56,7 +56,7 @@ Tailwind CSS의 도입 절차에 들어가기 전에, 왜 우리가 Tailwind CSS
 2. **CSS의 비대화**: 새로운 기능을 추가할 때마다 CSS의 줄 수가 계속 늘어나고, 한 번 작성된 CSS는 "어디서 사용되는지 모른다"는 두려움 때문에 삭제되는 일이 적어 데드 코드가 축적됩니다.
 3. **파일 전환**: HTML과 CSS를 별도 파일로 관리하면 편집 중 파일을 오가야 할 수 있습니다. 부담은 프로젝트 규모와 작업 방식에 따라 달라집니다.
 ### Tailwind CSS에 의한 패러다임 시프트
-Tailwind CSS는 이러한 문제들을 '유틸리티 클래스의 조합'이라는 접근법으로 해결합니다. 위의 카드 컴포넌트는 Tailwind CSS를 사용하면 다음과 같이 됩니다.
+Tailwind CSS는 유틸리티 클래스를 조합해 이러한 문제 중 일부를 줄이는 데 도움이 될 수 있습니다. 위 카드 컴포넌트는 Tailwind CSS로 다음과 같이 작성할 수 있습니다.
 
 ```html
 <div class="rounded-lg shadow-md bg-white overflow-hidden">

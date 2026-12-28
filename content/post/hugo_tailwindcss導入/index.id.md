@@ -56,7 +56,7 @@ Desain berbasis BEM (Block Element Modifier) seperti ini berfungsi baik saat uku
 2. **Pembengkakan CSS**: Setiap kali fitur baru ditambahkan, baris CSS terus bertambah. Karena rasa takut "tidak tahu di mana CSS tersebut digunakan", kode jarang dihapus, dan dead code menumpuk.
 3. **Berpindah berkas**: Memisahkan HTML dan CSS dapat mengharuskan perpindahan berkas saat mengedit. Dampaknya bergantung pada ukuran proyek dan alur kerja.
 ### Pergeseran Paradigma oleh Tailwind CSS
-Tailwind CSS memecahkan masalah ini dengan pendekatan "kombinasi kelas utilitas". Komponen kartu di atas akan terlihat seperti ini jika menggunakan Tailwind CSS.
+Tailwind CSS dapat mengurangi sebagian masalah tersebut dengan menggabungkan utility class. Komponen kartu di atas dapat ditulis dengan Tailwind CSS seperti berikut:
 
 ```html
 <div class="rounded-lg shadow-md bg-white overflow-hidden">

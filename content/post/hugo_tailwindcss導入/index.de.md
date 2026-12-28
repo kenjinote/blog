@@ -56,7 +56,7 @@ Dieser auf BEM (Block Element Modifier) basierende Entwurf funktioniert bei klei
 2. **Aufblähen von CSS**: Die Anzahl der CSS-Zeilen wächst mit jeder neuen Funktion, und einmal geschriebenes CSS wird selten gelöscht, aus Angst, man wisse nicht, "wo es verwendet wird", wodurch sich toter Code ansammelt.
 3. **Dateiwechsel**: Getrennte HTML- und CSS-Dateien können beim Bearbeiten Wechsel zwischen Dateien erfordern. Der Aufwand hängt von Projektgröße und Arbeitsablauf ab.
 ### Paradigmenwechsel durch Tailwind CSS
-Tailwind CSS löst diese Probleme durch einen Ansatz, der auf der "Kombination von Utility-Klassen" basiert. Wenn wir Tailwind CSS auf die obige Kartenkomponente anwenden, sieht das so aus:
+Tailwind CSS kann einige dieser Herausforderungen mindern, indem Utility-Klassen kombiniert werden. Mit Tailwind CSS lässt sich die obige Kartenkomponente so schreiben:
 
 ```html
 <div class="rounded-lg shadow-md bg-white overflow-hidden">
