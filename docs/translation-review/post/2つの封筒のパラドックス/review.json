@@ -11,15 +11,15 @@
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Partial AI review of the mathematical article: verified core conditional-probability and expectation arguments; checked the prose of sections 7 and 8 across the Japanese source and all 13 translations; confirmed all 18 displayed formula blocks and two diagram topologies; corrected doubled LaTeX command escapes in the Thai edition; and checked cited probability sources/internal links. Other narrative sections, localized diagram labels, and full terminology still need review.",
+      "summary": "Partial AI review of the mathematical article: verified core conditional-probability and expectation arguments; compared prose in sections 7–9 across the Japanese source and all 13 translations; confirmed all 18 displayed formula blocks and two diagram topologies; corrected doubled LaTeX command escapes in the Thai edition; and checked cited probability sources and internal links. Other narrative sections, localized diagram labels, and full terminology still need review.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the infinite-mean discrete counterexample and signed-expectation distinction in section 7, plus the continuous-density/change-of-variables argument in section 8, across the Japanese source and all 13 translations. A Thai edition doubled three LaTeX command escapes in section 7; these were corrected. Remaining narrative sections are unchecked."
+          "note": "Compared sections 7–9 across the Japanese source and all 13 translations: the proper infinite-mean discrete example and signed-expectation distinction, the continuous-density/change-of-variables argument, and switching-ratio/decision conclusions. The Thai edition had three doubled LaTeX command escapes in section 7; these were corrected. Other narrative sections remain unchecked."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked language-specific terms in sections 7–8 for proper normalization, infinite mean, support, conditional expectation, positive/negative parts, undefined signed expectation, continuous density, and change of variables. Other sections remain unchecked."
+          "note": "Checked language-specific terms in sections 7–9 for proper normalization, infinite mean, support, conditional expectation, positive/negative parts, undefined signed expectation, continuous density, change of variables, reciprocal ratios, and risk/utility. Other sections remain unchecked."
         },
         "mathematics": {
           "status": "checked",
@@ -35,7 +35,7 @@
         }
       },
       "limitations": [
-        "Partial AI review only: sections 7 and 8 narrative were compared across all editions; other prose sections and full language-specific terminology remain unchecked.",
+        "Partial AI review only: sections 7–9 narrative were compared across all editions; other prose sections and full language-specific terminology remain unchecked.",
         "Localized Mermaid labels and deployed rendering have not been reviewed.",
         "No human native-language confirmation is recorded."
       ]
@@ -49,15 +49,15 @@
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Partial AI review of the mathematical article: verified core conditional-probability and expectation arguments; checked the prose of sections 7 and 8 across the Japanese source and all 13 translations; confirmed all 18 displayed formula blocks and two diagram topologies; corrected doubled LaTeX command escapes in the Thai edition; and checked cited probability sources/internal links. Other narrative sections, localized diagram labels, and full terminology still need review.",
+      "summary": "Partial AI review of the mathematical article: verified core conditional-probability and expectation arguments; compared prose in sections 7–9 across the Japanese source and all 13 translations; confirmed all 18 displayed formula blocks and two diagram topologies; corrected doubled LaTeX command escapes in the Thai edition; and checked cited probability sources and internal links. Other narrative sections, localized diagram labels, and full terminology still need review.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the infinite-mean discrete counterexample and signed-expectation distinction in section 7, plus the continuous-density/change-of-variables argument in section 8, across the Japanese source and all 13 translations. A Thai edition doubled three LaTeX command escapes in section 7; these were corrected. Remaining narrative sections are unchecked."
+          "note": "Compared sections 7–9 across the Japanese source and all 13 translations: the proper infinite-mean discrete example and signed-expectation distinction, the continuous-density/change-of-variables argument, and switching-ratio/decision conclusions. The Thai edition had three doubled LaTeX command escapes in section 7; these were corrected. Other narrative sections remain unchecked."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked language-specific terms in sections 7–8 for proper normalization, infinite mean, support, conditional expectation, positive/negative parts, undefined signed expectation, continuous density, and change of variables. Other sections remain unchecked."
+          "note": "Checked language-specific terms in sections 7–9 for proper normalization, infinite mean, support, conditional expectation, positive/negative parts, undefined signed expectation, continuous density, change of variables, reciprocal ratios, and risk/utility. Other sections remain unchecked."
         },
         "mathematics": {
           "status": "checked",
@@ -73,7 +73,7 @@
         }
       },
       "limitations": [
-        "Partial AI review only: sections 7 and 8 narrative were compared across all editions; other prose sections and full language-specific terminology remain unchecked.",
+        "Partial AI review only: sections 7–9 narrative were compared across all editions; other prose sections and full language-specific terminology remain unchecked.",
         "Localized Mermaid labels and deployed rendering have not been reviewed.",
         "No human native-language confirmation is recorded."
       ]
@@ -87,15 +87,15 @@
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Partial AI review of the mathematical article: verified core conditional-probability and expectation arguments; checked the prose of sections 7 and 8 across the Japanese source and all 13 translations; confirmed all 18 displayed formula blocks and two diagram topologies; corrected doubled LaTeX command escapes in the Thai edition; and checked cited probability sources/internal links. Other narrative sections, localized diagram labels, and full terminology still need review.",
+      "summary": "Partial AI review of the mathematical article: verified core conditional-probability and expectation arguments; compared prose in sections 7–9 across the Japanese source and all 13 translations; confirmed all 18 displayed formula blocks and two diagram topologies; corrected doubled LaTeX command escapes in the Thai edition; and checked cited probability sources and internal links. Other narrative sections, localized diagram labels, and full terminology still need review.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the infinite-mean discrete counterexample and signed-expectation distinction in section 7, plus the continuous-density/change-of-variables argument in section 8, across the Japanese source and all 13 translations. A Thai edition doubled three LaTeX command escapes in section 7; these were corrected. Remaining narrative sections are unchecked."
+          "note": "Compared sections 7–9 across the Japanese source and all 13 translations: the proper infinite-mean discrete example and signed-expectation distinction, the continuous-density/change-of-variables argument, and switching-ratio/decision conclusions. The Thai edition had three doubled LaTeX command escapes in section 7; these were corrected. Other narrative sections remain unchecked."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked language-specific terms in sections 7–8 for proper normalization, infinite mean, support, conditional expectation, positive/negative parts, undefined signed expectation, continuous density, and change of variables. Other sections remain unchecked."
+          "note": "Checked language-specific terms in sections 7–9 for proper normalization, infinite mean, support, conditional expectation, positive/negative parts, undefined signed expectation, continuous density, change of variables, reciprocal ratios, and risk/utility. Other sections remain unchecked."
         },
         "mathematics": {
           "status": "checked",
@@ -111,7 +111,7 @@
         }
       },
       "limitations": [
-        "Partial AI review only: sections 7 and 8 narrative were compared across all editions; other prose sections and full language-specific terminology remain unchecked.",
+        "Partial AI review only: sections 7–9 narrative were compared across all editions; other prose sections and full language-specific terminology remain unchecked.",
         "Localized Mermaid labels and deployed rendering have not been reviewed.",
         "No human native-language confirmation is recorded."
       ]
@@ -125,15 +125,15 @@
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Partial AI review of the mathematical article: verified core conditional-probability and expectation arguments; checked the prose of sections 7 and 8 across the Japanese source and all 13 translations; confirmed all 18 displayed formula blocks and two diagram topologies; corrected doubled LaTeX command escapes in the Thai edition; and checked cited probability sources/internal links. Other narrative sections, localized diagram labels, and full terminology still need review.",
+      "summary": "Partial AI review of the mathematical article: verified core conditional-probability and expectation arguments; compared prose in sections 7–9 across the Japanese source and all 13 translations; confirmed all 18 displayed formula blocks and two diagram topologies; corrected doubled LaTeX command escapes in the Thai edition; and checked cited probability sources and internal links. Other narrative sections, localized diagram labels, and full terminology still need review.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the infinite-mean discrete counterexample and signed-expectation distinction in section 7, plus the continuous-density/change-of-variables argument in section 8, across the Japanese source and all 13 translations. A Thai edition doubled three LaTeX command escapes in section 7; these were corrected. Remaining narrative sections are unchecked."
+          "note": "Compared sections 7–9 across the Japanese source and all 13 translations: the proper infinite-mean discrete example and signed-expectation distinction, the continuous-density/change-of-variables argument, and switching-ratio/decision conclusions. The Thai edition had three doubled LaTeX command escapes in section 7; these were corrected. Other narrative sections remain unchecked."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked language-specific terms in sections 7–8 for proper normalization, infinite mean, support, conditional expectation, positive/negative parts, undefined signed expectation, continuous density, and change of variables. Other sections remain unchecked."
+          "note": "Checked language-specific terms in sections 7–9 for proper normalization, infinite mean, support, conditional expectation, positive/negative parts, undefined signed expectation, continuous density, change of variables, reciprocal ratios, and risk/utility. Other sections remain unchecked."
         },
         "mathematics": {
           "status": "checked",
@@ -149,7 +149,7 @@
         }
       },
       "limitations": [
-        "Partial AI review only: sections 7 and 8 narrative were compared across all editions; other prose sections and full language-specific terminology remain unchecked.",
+        "Partial AI review only: sections 7–9 narrative were compared across all editions; other prose sections and full language-specific terminology remain unchecked.",
         "Localized Mermaid labels and deployed rendering have not been reviewed.",
         "No human native-language confirmation is recorded."
       ]
@@ -163,15 +163,15 @@
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Partial AI review of the mathematical article: verified core conditional-probability and expectation arguments; checked the prose of sections 7 and 8 across the Japanese source and all 13 translations; confirmed all 18 displayed formula blocks and two diagram topologies; corrected doubled LaTeX command escapes in the Thai edition; and checked cited probability sources/internal links. Other narrative sections, localized diagram labels, and full terminology still need review.",
+      "summary": "Partial AI review of the mathematical article: verified core conditional-probability and expectation arguments; compared prose in sections 7–9 across the Japanese source and all 13 translations; confirmed all 18 displayed formula blocks and two diagram topologies; corrected doubled LaTeX command escapes in the Thai edition; and checked cited probability sources and internal links. Other narrative sections, localized diagram labels, and full terminology still need review.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the infinite-mean discrete counterexample and signed-expectation distinction in section 7, plus the continuous-density/change-of-variables argument in section 8, across the Japanese source and all 13 translations. A Thai edition doubled three LaTeX command escapes in section 7; these were corrected. Remaining narrative sections are unchecked."
+          "note": "Compared sections 7–9 across the Japanese source and all 13 translations: the proper infinite-mean discrete example and signed-expectation distinction, the continuous-density/change-of-variables argument, and switching-ratio/decision conclusions. The Thai edition had three doubled LaTeX command escapes in section 7; these were corrected. Other narrative sections remain unchecked."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked language-specific terms in sections 7–8 for proper normalization, infinite mean, support, conditional expectation, positive/negative parts, undefined signed expectation, continuous density, and change of variables. Other sections remain unchecked."
+          "note": "Checked language-specific terms in sections 7–9 for proper normalization, infinite mean, support, conditional expectation, positive/negative parts, undefined signed expectation, continuous density, change of variables, reciprocal ratios, and risk/utility. Other sections remain unchecked."
         },
         "mathematics": {
           "status": "checked",
@@ -187,7 +187,7 @@
         }
       },
       "limitations": [
-        "Partial AI review only: sections 7 and 8 narrative were compared across all editions; other prose sections and full language-specific terminology remain unchecked.",
+        "Partial AI review only: sections 7–9 narrative were compared across all editions; other prose sections and full language-specific terminology remain unchecked.",
         "Localized Mermaid labels and deployed rendering have not been reviewed.",
         "No human native-language confirmation is recorded."
       ]
@@ -201,15 +201,15 @@
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Partial AI review of the mathematical article: verified core conditional-probability and expectation arguments; checked the prose of sections 7 and 8 across the Japanese source and all 13 translations; confirmed all 18 displayed formula blocks and two diagram topologies; corrected doubled LaTeX command escapes in the Thai edition; and checked cited probability sources/internal links. Other narrative sections, localized diagram labels, and full terminology still need review.",
+      "summary": "Partial AI review of the mathematical article: verified core conditional-probability and expectation arguments; compared prose in sections 7–9 across the Japanese source and all 13 translations; confirmed all 18 displayed formula blocks and two diagram topologies; corrected doubled LaTeX command escapes in the Thai edition; and checked cited probability sources and internal links. Other narrative sections, localized diagram labels, and full terminology still need review.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the infinite-mean discrete counterexample and signed-expectation distinction in section 7, plus the continuous-density/change-of-variables argument in section 8, across the Japanese source and all 13 translations. A Thai edition doubled three LaTeX command escapes in section 7; these were corrected. Remaining narrative sections are unchecked."
+          "note": "Compared sections 7–9 across the Japanese source and all 13 translations: the proper infinite-mean discrete example and signed-expectation distinction, the continuous-density/change-of-variables argument, and switching-ratio/decision conclusions. The Thai edition had three doubled LaTeX command escapes in section 7; these were corrected. Other narrative sections remain unchecked."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked language-specific terms in sections 7–8 for proper normalization, infinite mean, support, conditional expectation, positive/negative parts, undefined signed expectation, continuous density, and change of variables. Other sections remain unchecked."
+          "note": "Checked language-specific terms in sections 7–9 for proper normalization, infinite mean, support, conditional expectation, positive/negative parts, undefined signed expectation, continuous density, change of variables, reciprocal ratios, and risk/utility. Other sections remain unchecked."
         },
         "mathematics": {
           "status": "checked",
@@ -225,7 +225,7 @@
         }
       },
       "limitations": [
-        "Partial AI review only: sections 7 and 8 narrative were compared across all editions; other prose sections and full language-specific terminology remain unchecked.",
+        "Partial AI review only: sections 7–9 narrative were compared across all editions; other prose sections and full language-specific terminology remain unchecked.",
         "Localized Mermaid labels and deployed rendering have not been reviewed.",
         "No human native-language confirmation is recorded."
       ]
@@ -239,15 +239,15 @@
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Partial AI review of the mathematical article: verified core conditional-probability and expectation arguments; checked the prose of sections 7 and 8 across the Japanese source and all 13 translations; confirmed all 18 displayed formula blocks and two diagram topologies; corrected doubled LaTeX command escapes in the Thai edition; and checked cited probability sources/internal links. Other narrative sections, localized diagram labels, and full terminology still need review.",
+      "summary": "Partial AI review of the mathematical article: verified core conditional-probability and expectation arguments; compared prose in sections 7–9 across the Japanese source and all 13 translations; confirmed all 18 displayed formula blocks and two diagram topologies; corrected doubled LaTeX command escapes in the Thai edition; and checked cited probability sources and internal links. Other narrative sections, localized diagram labels, and full terminology still need review.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the infinite-mean discrete counterexample and signed-expectation distinction in section 7, plus the continuous-density/change-of-variables argument in section 8, across the Japanese source and all 13 translations. A Thai edition doubled three LaTeX command escapes in section 7; these were corrected. Remaining narrative sections are unchecked."
+          "note": "Compared sections 7–9 across the Japanese source and all 13 translations: the proper infinite-mean discrete example and signed-expectation distinction, the continuous-density/change-of-variables argument, and switching-ratio/decision conclusions. The Thai edition had three doubled LaTeX command escapes in section 7; these were corrected. Other narrative sections remain unchecked."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked language-specific terms in sections 7–8 for proper normalization, infinite mean, support, conditional expectation, positive/negative parts, undefined signed expectation, continuous density, and change of variables. Other sections remain unchecked."
+          "note": "Checked language-specific terms in sections 7–9 for proper normalization, infinite mean, support, conditional expectation, positive/negative parts, undefined signed expectation, continuous density, change of variables, reciprocal ratios, and risk/utility. Other sections remain unchecked."
         },
         "mathematics": {
           "status": "checked",
@@ -263,7 +263,7 @@
         }
       },
       "limitations": [
-        "Partial AI review only: sections 7 and 8 narrative were compared across all editions; other prose sections and full language-specific terminology remain unchecked.",
+        "Partial AI review only: sections 7–9 narrative were compared across all editions; other prose sections and full language-specific terminology remain unchecked.",
         "Localized Mermaid labels and deployed rendering have not been reviewed.",
         "No human native-language confirmation is recorded."
       ]
@@ -277,15 +277,15 @@
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Partial AI review of the mathematical article: verified core conditional-probability and expectation arguments; checked the prose of sections 7 and 8 across the Japanese source and all 13 translations; confirmed all 18 displayed formula blocks and two diagram topologies; corrected doubled LaTeX command escapes in the Thai edition; and checked cited probability sources/internal links. Other narrative sections, localized diagram labels, and full terminology still need review.",
+      "summary": "Partial AI review of the mathematical article: verified core conditional-probability and expectation arguments; compared prose in sections 7–9 across the Japanese source and all 13 translations; confirmed all 18 displayed formula blocks and two diagram topologies; corrected doubled LaTeX command escapes in the Thai edition; and checked cited probability sources and internal links. Other narrative sections, localized diagram labels, and full terminology still need review.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the infinite-mean discrete counterexample and signed-expectation distinction in section 7, plus the continuous-density/change-of-variables argument in section 8, across the Japanese source and all 13 translations. A Thai edition doubled three LaTeX command escapes in section 7; these were corrected. Remaining narrative sections are unchecked."
+          "note": "Compared sections 7–9 across the Japanese source and all 13 translations: the proper infinite-mean discrete example and signed-expectation distinction, the continuous-density/change-of-variables argument, and switching-ratio/decision conclusions. The Thai edition had three doubled LaTeX command escapes in section 7; these were corrected. Other narrative sections remain unchecked."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked language-specific terms in sections 7–8 for proper normalization, infinite mean, support, conditional expectation, positive/negative parts, undefined signed expectation, continuous density, and change of variables. Other sections remain unchecked."
+          "note": "Checked language-specific terms in sections 7–9 for proper normalization, infinite mean, support, conditional expectation, positive/negative parts, undefined signed expectation, continuous density, change of variables, reciprocal ratios, and risk/utility. Other sections remain unchecked."
         },
         "mathematics": {
           "status": "checked",
@@ -301,7 +301,7 @@
         }
       },
       "limitations": [
-        "Partial AI review only: sections 7 and 8 narrative were compared across all editions; other prose sections and full language-specific terminology remain unchecked.",
+        "Partial AI review only: sections 7–9 narrative were compared across all editions; other prose sections and full language-specific terminology remain unchecked.",
         "Localized Mermaid labels and deployed rendering have not been reviewed.",
         "No human native-language confirmation is recorded."
       ]
@@ -315,15 +315,15 @@
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Partial AI review of the mathematical article: verified core conditional-probability and expectation arguments; checked the prose of sections 7 and 8 across the Japanese source and all 13 translations; confirmed all 18 displayed formula blocks and two diagram topologies; corrected doubled LaTeX command escapes in the Thai edition; and checked cited probability sources/internal links. Other narrative sections, localized diagram labels, and full terminology still need review.",
+      "summary": "Partial AI review of the mathematical article: verified core conditional-probability and expectation arguments; compared prose in sections 7–9 across the Japanese source and all 13 translations; confirmed all 18 displayed formula blocks and two diagram topologies; corrected doubled LaTeX command escapes in the Thai edition; and checked cited probability sources and internal links. Other narrative sections, localized diagram labels, and full terminology still need review.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the infinite-mean discrete counterexample and signed-expectation distinction in section 7, plus the continuous-density/change-of-variables argument in section 8, across the Japanese source and all 13 translations. A Thai edition doubled three LaTeX command escapes in section 7; these were corrected. Remaining narrative sections are unchecked."
+          "note": "Compared sections 7–9 across the Japanese source and all 13 translations: the proper infinite-mean discrete example and signed-expectation distinction, the continuous-density/change-of-variables argument, and switching-ratio/decision conclusions. The Thai edition had three doubled LaTeX command escapes in section 7; these were corrected. Other narrative sections remain unchecked."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked language-specific terms in sections 7–8 for proper normalization, infinite mean, support, conditional expectation, positive/negative parts, undefined signed expectation, continuous density, and change of variables. Other sections remain unchecked."
+          "note": "Checked language-specific terms in sections 7–9 for proper normalization, infinite mean, support, conditional expectation, positive/negative parts, undefined signed expectation, continuous density, change of variables, reciprocal ratios, and risk/utility. Other sections remain unchecked."
         },
         "mathematics": {
           "status": "checked",
@@ -339,7 +339,7 @@
         }
       },
       "limitations": [
-        "Partial AI review only: sections 7 and 8 narrative were compared across all editions; other prose sections and full language-specific terminology remain unchecked.",
+        "Partial AI review only: sections 7–9 narrative were compared across all editions; other prose sections and full language-specific terminology remain unchecked.",
         "Localized Mermaid labels and deployed rendering have not been reviewed.",
         "No human native-language confirmation is recorded."
       ]
@@ -353,15 +353,15 @@
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Partial AI review of the mathematical article: verified core conditional-probability and expectation arguments; checked the prose of sections 7 and 8 across the Japanese source and all 13 translations; confirmed all 18 displayed formula blocks and two diagram topologies; corrected doubled LaTeX command escapes in the Thai edition; and checked cited probability sources/internal links. Other narrative sections, localized diagram labels, and full terminology still need review.",
+      "summary": "Partial AI review of the mathematical article: verified core conditional-probability and expectation arguments; compared prose in sections 7–9 across the Japanese source and all 13 translations; confirmed all 18 displayed formula blocks and two diagram topologies; corrected doubled LaTeX command escapes in the Thai edition; and checked cited probability sources and internal links. Other narrative sections, localized diagram labels, and full terminology still need review.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the infinite-mean discrete counterexample and signed-expectation distinction in section 7, plus the continuous-density/change-of-variables argument in section 8, across the Japanese source and all 13 translations. A Thai edition doubled three LaTeX command escapes in section 7; these were corrected. Remaining narrative sections are unchecked."
+          "note": "Compared sections 7–9 across the Japanese source and all 13 translations: the proper infinite-mean discrete example and signed-expectation distinction, the continuous-density/change-of-variables argument, and switching-ratio/decision conclusions. The Thai edition had three doubled LaTeX command escapes in section 7; these were corrected. Other narrative sections remain unchecked."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked language-specific terms in sections 7–8 for proper normalization, infinite mean, support, conditional expectation, positive/negative parts, undefined signed expectation, continuous density, and change of variables. Other sections remain unchecked."
+          "note": "Checked language-specific terms in sections 7–9 for proper normalization, infinite mean, support, conditional expectation, positive/negative parts, undefined signed expectation, continuous density, change of variables, reciprocal ratios, and risk/utility. Other sections remain unchecked."
         },
         "mathematics": {
           "status": "checked",
@@ -377,7 +377,7 @@
         }
       },
       "limitations": [
-        "Partial AI review only: sections 7 and 8 narrative were compared across all editions; other prose sections and full language-specific terminology remain unchecked.",
+        "Partial AI review only: sections 7–9 narrative were compared across all editions; other prose sections and full language-specific terminology remain unchecked.",
         "Localized Mermaid labels and deployed rendering have not been reviewed.",
         "No human native-language confirmation is recorded."
       ]
@@ -391,15 +391,15 @@
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Partial AI review of the mathematical article: verified core conditional-probability and expectation arguments; checked the prose of sections 7 and 8 across the Japanese source and all 13 translations; confirmed all 18 displayed formula blocks and two diagram topologies; corrected doubled LaTeX command escapes in the Thai edition; and checked cited probability sources/internal links. Other narrative sections, localized diagram labels, and full terminology still need review.",
+      "summary": "Partial AI review of the mathematical article: verified core conditional-probability and expectation arguments; compared prose in sections 7–9 across the Japanese source and all 13 translations; confirmed all 18 displayed formula blocks and two diagram topologies; corrected doubled LaTeX command escapes in the Thai edition; and checked cited probability sources and internal links. Other narrative sections, localized diagram labels, and full terminology still need review.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the infinite-mean discrete counterexample and signed-expectation distinction in section 7, plus the continuous-density/change-of-variables argument in section 8, across the Japanese source and all 13 translations. A Thai edition doubled three LaTeX command escapes in section 7; these were corrected. Remaining narrative sections are unchecked."
+          "note": "Compared sections 7–9 across the Japanese source and all 13 translations: the proper infinite-mean discrete example and signed-expectation distinction, the continuous-density/change-of-variables argument, and switching-ratio/decision conclusions. The Thai edition had three doubled LaTeX command escapes in section 7; these were corrected. Other narrative sections remain unchecked."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked language-specific terms in sections 7–8 for proper normalization, infinite mean, support, conditional expectation, positive/negative parts, undefined signed expectation, continuous density, and change of variables. Other sections remain unchecked."
+          "note": "Checked language-specific terms in sections 7–9 for proper normalization, infinite mean, support, conditional expectation, positive/negative parts, undefined signed expectation, continuous density, change of variables, reciprocal ratios, and risk/utility. Other sections remain unchecked."
         },
         "mathematics": {
           "status": "checked",
@@ -415,7 +415,7 @@
         }
       },
       "limitations": [
-        "Partial AI review only: sections 7 and 8 narrative were compared across all editions; other prose sections and full language-specific terminology remain unchecked.",
+        "Partial AI review only: sections 7–9 narrative were compared across all editions; other prose sections and full language-specific terminology remain unchecked.",
         "Localized Mermaid labels and deployed rendering have not been reviewed.",
         "No human native-language confirmation is recorded."
       ]
@@ -429,15 +429,15 @@
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Partial AI review of the mathematical article: verified core conditional-probability and expectation arguments; checked the prose of sections 7 and 8 across the Japanese source and all 13 translations; confirmed all 18 displayed formula blocks and two diagram topologies; corrected doubled LaTeX command escapes in the Thai edition; and checked cited probability sources/internal links. Other narrative sections, localized diagram labels, and full terminology still need review.",
+      "summary": "Partial AI review of the mathematical article: verified core conditional-probability and expectation arguments; compared prose in sections 7–9 across the Japanese source and all 13 translations; confirmed all 18 displayed formula blocks and two diagram topologies; corrected doubled LaTeX command escapes in the Thai edition; and checked cited probability sources and internal links. Other narrative sections, localized diagram labels, and full terminology still need review.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the infinite-mean discrete counterexample and signed-expectation distinction in section 7, plus the continuous-density/change-of-variables argument in section 8, across the Japanese source and all 13 translations. A Thai edition doubled three LaTeX command escapes in section 7; these were corrected. Remaining narrative sections are unchecked."
+          "note": "Compared sections 7–9 across the Japanese source and all 13 translations: the proper infinite-mean discrete example and signed-expectation distinction, the continuous-density/change-of-variables argument, and switching-ratio/decision conclusions. The Thai edition had three doubled LaTeX command escapes in section 7; these were corrected. Other narrative sections remain unchecked."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked language-specific terms in sections 7–8 for proper normalization, infinite mean, support, conditional expectation, positive/negative parts, undefined signed expectation, continuous density, and change of variables. Other sections remain unchecked."
+          "note": "Checked language-specific terms in sections 7–9 for proper normalization, infinite mean, support, conditional expectation, positive/negative parts, undefined signed expectation, continuous density, change of variables, reciprocal ratios, and risk/utility. Other sections remain unchecked."
         },
         "mathematics": {
           "status": "checked",
@@ -453,7 +453,7 @@
         }
       },
       "limitations": [
-        "Partial AI review only: sections 7 and 8 narrative were compared across all editions; other prose sections and full language-specific terminology remain unchecked.",
+        "Partial AI review only: sections 7–9 narrative were compared across all editions; other prose sections and full language-specific terminology remain unchecked.",
         "Localized Mermaid labels and deployed rendering have not been reviewed.",
         "No human native-language confirmation is recorded."
       ]
@@ -467,15 +467,15 @@
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Partial AI review of the mathematical article: verified core conditional-probability and expectation arguments; checked the prose of sections 7 and 8 across the Japanese source and all 13 translations; confirmed all 18 displayed formula blocks and two diagram topologies; corrected doubled LaTeX command escapes in the Thai edition; and checked cited probability sources/internal links. Other narrative sections, localized diagram labels, and full terminology still need review.",
+      "summary": "Partial AI review of the mathematical article: verified core conditional-probability and expectation arguments; compared prose in sections 7–9 across the Japanese source and all 13 translations; confirmed all 18 displayed formula blocks and two diagram topologies; corrected doubled LaTeX command escapes in the Thai edition; and checked cited probability sources and internal links. Other narrative sections, localized diagram labels, and full terminology still need review.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the infinite-mean discrete counterexample and signed-expectation distinction in section 7, plus the continuous-density/change-of-variables argument in section 8, across the Japanese source and all 13 translations. A Thai edition doubled three LaTeX command escapes in section 7; these were corrected. Remaining narrative sections are unchecked."
+          "note": "Compared sections 7–9 across the Japanese source and all 13 translations: the proper infinite-mean discrete example and signed-expectation distinction, the continuous-density/change-of-variables argument, and switching-ratio/decision conclusions. The Thai edition had three doubled LaTeX command escapes in section 7; these were corrected. Other narrative sections remain unchecked."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked language-specific terms in sections 7–8 for proper normalization, infinite mean, support, conditional expectation, positive/negative parts, undefined signed expectation, continuous density, and change of variables. Other sections remain unchecked."
+          "note": "Checked language-specific terms in sections 7–9 for proper normalization, infinite mean, support, conditional expectation, positive/negative parts, undefined signed expectation, continuous density, change of variables, reciprocal ratios, and risk/utility. Other sections remain unchecked."
         },
         "mathematics": {
           "status": "checked",
@@ -491,7 +491,7 @@
         }
       },
       "limitations": [
-        "Partial AI review only: sections 7 and 8 narrative were compared across all editions; other prose sections and full language-specific terminology remain unchecked.",
+        "Partial AI review only: sections 7–9 narrative were compared across all editions; other prose sections and full language-specific terminology remain unchecked.",
         "Localized Mermaid labels and deployed rendering have not been reviewed.",
         "No human native-language confirmation is recorded."
       ]
